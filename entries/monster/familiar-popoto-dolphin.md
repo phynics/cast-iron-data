@@ -31,11 +31,10 @@ _This sleek mammal has a short snout and black, white, and gray markings along i
 ::: statblock
 Challenge rating: 1/3
 Type: animal
-blindsense: 30
 Initiative: +3
 Alignment: Neutral
 Perception: +5
-Senses: Low-light vision
+Senses: Blindsense 30 ft., Low-light vision
 Size: small
 Experience points: 135
 :::

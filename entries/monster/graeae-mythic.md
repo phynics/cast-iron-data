@@ -23,7 +23,7 @@ fortitude = "+3"
 reflex = "+8"
 will = "+8"
 melee = "2 claw +8 (1d6+2)"
-special_attacks = "luck ripple"
+special_attacks = "luck ripple~mythic power (2/day, surge +1d6)"
 special_qualities = "coven, fate casting"
 abilities = ["14", "17", "12", "23", "13", "8"]
 +++
@@ -36,13 +36,12 @@ eyeball she clutches in her claws._
 ::: statblock
 Challenge rating: 5
 Mythic rank: 2
-blindsense: 30
 Initiative: +3
 Size: medium
 Type: Monstrous humanoid
 Alignment: Neutral evil
 Perception: +10
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Evil, Mythic
 Experience points: 1,600
 :::
@@ -67,9 +66,8 @@ Weaknesses: eye of the graeae
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-M Power: 2/day, surge +1d6
 Melee: 2 claw +8 (1d6+2)
-Spec Att: luck ripple
+Spec Att: luck ripple, mythic power (2/day, surge +1d6)
 :::
 
 ::: statblock

@@ -24,17 +24,17 @@ fortitude = "+3"
 reflex = "+3"
 will = "+3"
 melee = "swarm (1d6 plus 1 acid)"
+special_attacks = "distraction (DC 11)"
 special_qualities = "hive mind, primitive sight, telepathic sensitivity"
 abilities = ["3", "15", "10", "3", "14", "2"]
 +++
 
 ::: statblock
 Challenge rating: 2
-blindsight: 30
 Initiative: +2
 Alignment: Neutral
 Perception: +8
-Senses: Darkvision 30 ft.
+Senses: Blindsight 30 ft., Darkvision 30 ft.
 Subtype: Swarm
 Size: tiny
 Type: vermin
@@ -60,7 +60,7 @@ Weaknesses: ooze-vermin hybrid
 
 ::: statblock
 Speed: 15 ft., climb 15 ft.
-Distraction: 11
+Spec Att: distraction (DC 11)
 Melee: swarm (1d6 plus 1 acid)
 Reach: 0
 Space: 10

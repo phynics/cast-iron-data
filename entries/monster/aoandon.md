@@ -53,7 +53,7 @@ Hit points: 152 (16d10+64)
 Fort: +14
 Ref: +12
 Will: +12
-Incorporeal: present
+Defensive abilities: incorporeal
 :::
 
 ### Offense

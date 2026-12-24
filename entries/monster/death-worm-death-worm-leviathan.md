@@ -24,6 +24,7 @@ reflex = "+12"
 will = "+5"
 melee = "bite +20 (4d6+12/19-20 plus grab and poison)"
 ranged = "electrical jolt +14 (touch 8d6 electricity)"
+special_attacks = "breath weapon (60-ft. line, 15d6 acid damage, Reflex DC 22 for half, usable every 1d4 rounds)~fast swallow~swallow whole (2d6+18 acid damage, AC 17, 15 hp)"
 abilities = ["26", "16", "21", "3", "11", "6"]
 +++
 
@@ -36,8 +37,7 @@ Initiative: +7
 Type: Magical beast
 Alignment: Neutral
 Perception: +13
-Senses: Darkvision 60 ft., Low-light vision
-tremorsense: 60
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 60 ft.
 Experience points: 12,800
 :::
 
@@ -60,13 +60,11 @@ Immune: acid, electricity, poison
 
 ::: statblock
 Speed: 30 ft., burrow 30 ft.
-Br Weap: 60-ft. line, 15d6 acid damage, Reflex DC 22 for half, usable every 1d4 rounds
-F Swallow: present
+Spec Att: breath weapon (60-ft. line, 15d6 acid damage, Reflex DC 22 for half, usable every 1d4 rounds), fast swallow, swallow whole (2d6+18 acid damage, AC 17, 15 hp)
 Melee: bite +20 (4d6+12/19-20 plus [grab](ref/umr/grab) and poison)
 Ranged: electrical jolt +14 (touch 8d6 electricity)
 Reach: 20
 Space: 20
-Swallow: 2d6+18 acid damage, AC 17, 15 hp
 :::
 
 ### Statistics

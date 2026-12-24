@@ -18,12 +18,12 @@ subtypes = ["evil", "extraplanar", "kyton", "lawful"]
 size = "tiny"
 alignment = "lawful evil"
 ac = "17/15/14"
-hp = "19~3d10+3"
+hp = "19 (3d10+3); regeneration 2 (good weapons and spells, silver weapons)"
 fortitude = "+2"
 reflex = "+8"
 will = "+4"
 melee = "gore +4 (1d4-1 plus bleed)"
-special_attacks = "unnerving gaze (30 ft., DC 9)"
+special_attacks = "bleed (1d2)~unnerving gaze (30 ft., DC 9)"
 abilities = ["8", "17", "12", "13", "12", "7"]
 +++
 
@@ -49,24 +49,22 @@ Armor class: 17
 Touch: 15
 Flat-footed: 14
 AC modifiers: +3 Dex, +2 natural, +2 size
-Hit points: 19 (3d10+3)
+Hit points: 19 (3d10+3); [regeneration](ref/umr/regeneration) 2 (good weapons and spells, silver weapons)
 Fort: +2
 Ref: +8
 Will: +4
 Dr: 5/good or silver
 Immune: cold
-Regen: 2 (good weapons and spells, silver weapons)
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft., fly 50 ft. (perfect)
-Bleed: 1d2
 Melee: gore +4 (1d4-1 plus bleed)
 Reach: 0
 Space: 2-1/2
-Spec Att: unnerving gaze (30 ft., DC 9)
+Spec Att: bleed (1d2), unnerving gaze (30 ft., DC 9)
 :::
 
 ::: statblock

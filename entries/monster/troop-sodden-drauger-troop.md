@@ -25,7 +25,7 @@ reflex = "+7"
 will = "+9"
 melee = "troop (3d6+5 plus nausea)"
 ranged = "vomiting deluge (2d8, DC 17)"
-special_attacks = "opportunist mauler~sodden field"
+special_attacks = "opportunist mauler~sodden field~sneak attack +2d6"
 abilities = ["21", "14", "-", "12", "14", "17"]
 +++
 
@@ -55,9 +55,8 @@ Hit points: 93 (11d8+44)
 Fort: +6
 Ref: +7
 Will: +9
-Defensive abilities: troop traits
+Defensive abilities: evasion, troop traits
 Dr: 5/bludgeoning or slashing
-Evasion: present
 Immune: [undead traits](ref/umr/undead-traits)
 Resist: fire 10
 :::
@@ -69,9 +68,8 @@ Speed: 30 ft., swim 30 ft.
 Melee: troop (3d6+5 plus nausea)
 Ranged: vomiting deluge (2d8, DC 17)
 Reach: 5
-Sneak: +2d6
 Space: 20
-Spec Att: opportunist mauler, sodden field
+Spec Att: opportunist mauler, sodden field, sneak attack +2d6
 :::
 
 ::: statblock

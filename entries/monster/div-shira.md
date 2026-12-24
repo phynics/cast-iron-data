@@ -26,7 +26,7 @@ fortitude = "+11"
 reflex = "+15"
 will = "+14"
 melee = "bite +21 (1d8+9/19-20), 2 claws +21 (1d8+9 plus grab)"
-special_attacks = "consume essence~dusty pelt"
+special_attacks = "consume essence~dusty pelt~rake (2 claws +21, 1d8+9)"
 abilities = ["28", "25", "25", "13", "22", "20"]
 +++
 
@@ -67,10 +67,9 @@ Sr: 23
 ::: statblock
 Speed: 50 ft.
 Melee: bite +21 (1d8+9/19-20), 2 claws +21 (1d8+9 plus [grab](ref/umr/grab))
-Rake: 2 claws +21, 1d8+9
 Reach: 10
 Space: 10
-Spec Att: consume essence, dusty pelt
+Spec Att: consume essence, dusty pelt, rake (2 claws +21, 1d8+9)
 :::
 
 ::: statblock

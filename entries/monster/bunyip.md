@@ -24,7 +24,7 @@ fortitude = "+5"
 reflex = "+7"
 will = "+1"
 melee = "bite +7 (1d8+1/19-20 plus bleed)"
-special_attacks = "blood frenzy~roar"
+special_attacks = "bleed (1d6)~blood frenzy~roar"
 special_qualities = "amphibious"
 abilities = ["13", "16", "13", "2", "11", "7"]
 +++
@@ -40,7 +40,7 @@ Type: Magical beast
 Size: medium
 Alignment: Neutral
 Perception: +8
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Keen scent 180 ft., Low-light vision
 Subtype: Aquatic
 Experience points: 800
 :::
@@ -62,9 +62,8 @@ Will: +1
 
 ::: statblock
 Speed: 10 ft., swim 50 ft.
-Bleed: 1d6
 Melee: bite +7 (1d8+1/19-20 plus bleed)
-Spec Att: blood frenzy, roar
+Spec Att: bleed (1d6), blood frenzy, roar
 :::
 
 ### Statistics

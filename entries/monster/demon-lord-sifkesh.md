@@ -18,7 +18,7 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "49/43/36"
-hp = "666~31d10+496"
+hp = "666 (31d10+496); regeneration 30 (deific or mythic)"
 fortitude = "+30"
 reflex = "+33"
 will = "+30"
@@ -51,14 +51,13 @@ Armor class: 49
 Touch: 43
 Flat-footed: 36
 AC modifiers: +4 deflection, +12 Dex, +1 dodge, +6 natural, +16 profane
-Hit points: 666 (31d10+496)
+Hit points: 666 (31d10+496); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +30
 Ref: +33
 Will: +30
 Defensive abilities: critical healing, _[freedom of movement](ref/spell/freedom-of-movement)_, heretical
 Dr: 20/cold iron, epic, and good
 Immune: ability damage and drain, bleed, charm and compulsion effects, death effects, electricity, energy drain, petrification, poison, slashing weapons
-Regen: 30 (deific or mythic)
 Resist: acid 30, cold 30, fire 30
 Sr: 39
 :::

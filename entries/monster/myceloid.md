@@ -55,7 +55,7 @@ Will: +4
 Dr: 5/slashing
 Immune: [plant traits](ref/umr/plant-traits)
 Resist: cold 10, fire 10, sonic 10
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense

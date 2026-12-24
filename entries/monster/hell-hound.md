@@ -24,6 +24,7 @@ fortitude = "+6"
 reflex = "+5"
 will = "+1"
 melee = "bite +5 (1d8+1 plus 1d6 fire)"
+special_attacks = "breath weapon (10-ft. cone, once every 2d4 rounds, 2d6 fire damage, Reflex DC 14 for half)"
 abilities = ["13", "13", "15", "6", "10", "6"]
 +++
 
@@ -54,14 +55,14 @@ Fort: +6
 Ref: +5
 Will: +1
 Immune: fire
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft.
-Br Weap: 10-ft. cone, once every 2d4 rounds, 2d6 fire damage, Reflex DC 14 for half
+Spec Att: breath weapon (10-ft. cone, once every 2d4 rounds, 2d6 fire damage, Reflex DC 14 for half)
 Melee: bite +5 (1d8+1 plus 1d6 fire)
 :::
 

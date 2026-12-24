@@ -64,10 +64,9 @@ Resist: acid 10, cold 10
 ### Offense
 
 ::: statblock
-Speed: 20 ft., burrow 20 ft.
+Speed: 20 ft., burrow 20 ft.; earth glide
 Melee: bite +17 (2d6+7 plus rend armor), bite +17 (1d6+7), 2 claws +17 (1d6+7)
 Reach: 10
-Sp Extra: earth glide
 Space: 10
 Spec Att: adamantine bite, searing spew
 :::

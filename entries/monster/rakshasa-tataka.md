@@ -61,10 +61,9 @@ Sr: 30
 ### Offense
 
 ::: statblock
-Speed: 40 ft.
+Speed: 40 ft.; _[air walk](ref/spell/air-walk)_
 Melee: unarmed strike +24/+19/+14/+9 (2d6+7/19-20), bite +19 (1d8+3)
 Reach: 10
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 10
 Spec Att: detect thoughts (DC 24), martial artist
 :::

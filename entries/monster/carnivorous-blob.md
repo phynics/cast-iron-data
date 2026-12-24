@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+5"
 will = "+0"
 melee = "slam +17 (8d6+19 plus 1d4 Con drain and grab)"
-special_attacks = "absorb flesh"
+special_attacks = "absorb flesh~constrict (8d6+19 plus 1d4 Con drain)"
 abilities = ["36", "11", "24", "-", "1", "1"]
 +++
 
@@ -32,14 +32,13 @@ amorphous pseudopods in all directions._
 
 ::: statblock
 Challenge rating: 13
-blindsight: 60
 Size: colossal
 Initiative: +0
 Alignment: Neutral
 Type: ooze
 Perception: -5
-tremorsense: 120
 Experience points: 25,600
+Senses: Blindsight 60 ft., Tremorsense 120 ft.
 :::
 
 ### Defense
@@ -53,23 +52,21 @@ Hit points: 184 (16d8+112)
 Fort: +12
 Ref: +5
 Will: +0
-Defensive abilities: reactive strike
+Defensive abilities: reactive strike, split (sonic or slashing, 32 hp)
 Dr: 10/-
 Immune: acid, [ooze traits](ref/umr/ooze-traits)
 Resist: electricity 30, fire 30
-Split: sonic or slashing, 32 hp
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft., climb 20 ft., swim 20 ft.
-Constrict: 8d6+19 plus 1d4 Con drain
 Melee: slam +17 (8d6+19 plus 1d4 Con drain and [grab](ref/umr/grab))
 Reach: 30
 Space: 30
-Spec Att: absorb flesh
+Spec Att: absorb flesh, constrict (8d6+19 plus 1d4 Con drain)
 :::
 
 ### Statistics
@@ -78,7 +75,7 @@ Spec Att: absorb flesh
 Ability scores: Str 36, Dex 11, Con 24, Int -, Wis 1, Cha 1
 Base attack bonus: +12
 Combat maneuver bonus: +33 (+37 grapple)
-Combat maneuver defense: 37 (can't be tripped)
+Combat maneuver defense: 43 (can't be tripped)
 Skills: Climb +21, Swim +21
 :::
 

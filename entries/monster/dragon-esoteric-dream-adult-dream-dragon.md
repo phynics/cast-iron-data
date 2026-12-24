@@ -24,7 +24,7 @@ fortitude = "+15"
 reflex = "+12"
 will = "+14"
 melee = "bite +23 (2d8+10), 2 claws +22 (2d6+7), 2 wings +20 (1d8+3), tail slap +20 (2d6+10)"
-special_attacks = "crush~sleeping breath 1/day"
+special_attacks = "breath weapon (40-ft. cone, DC 23, 12d6 electricity)~crush~sleeping breath 1/day"
 special_qualities = "change shape"
 abilities = ["25", "11", "20", "20", "19", "22"]
 +++
@@ -63,12 +63,11 @@ Sr: 25
 
 ::: statblock
 Speed: 40 ft., fly 200 ft. (poor)
-Br Weap: 40-ft. cone, DC 23, 12d6 electricity
 Melee: bite +23 (2d8+10), 2 claws +22 (2d6+7), 2 wings +20 (1d8+3), tail slap +20 (2d6+10)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: crush, sleeping breath 1/day
+Spec Att: breath weapon (40-ft. cone, DC 23, 12d6 electricity), crush, sleeping breath 1/day
 :::
 
 ::: statblock

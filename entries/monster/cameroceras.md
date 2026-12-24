@@ -24,7 +24,7 @@ fortitude = "+15"
 reflex = "+12"
 will = "+10"
 melee = "tentacles +19 (4d8+9/19-20 plus grab), bite +19 (2d8+9/19-20)"
-special_attacks = "enwrap"
+special_attacks = "constrict (4d8+13)~enwrap"
 special_qualities = "pressure adaptation, shell, tentacles"
 abilities = ["28", "14", "21", "2", "17", "5"]
 +++
@@ -37,10 +37,9 @@ Challenge rating: 11
 Type: animal
 Size: huge
 Initiative: +6
-Keen Scent: present
 Alignment: Neutral
 Perception: +15
-Senses: Low-light vision
+Senses: Keen scent, Low-light vision
 Subtype: Aquatic
 Experience points: 12,800
 :::
@@ -61,13 +60,11 @@ Will: +10
 ### Offense
 
 ::: statblock
-Speed: 5 ft., swim 20 ft.
-Constrict: 4d8+13
-Jet: 90
+Speed: 5 ft., swim 20 ft.; jet 90 ft.
 Melee: tentacles +19 (4d8+9/19-20 plus [grab](ref/umr/grab)), bite +19 (2d8+9/19-20)
 Reach: 15
 Space: 15
-Spec Att: enwrap
+Spec Att: constrict (4d8+13), enwrap
 :::
 
 ### Statistics

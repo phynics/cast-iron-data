@@ -18,11 +18,12 @@ creature_type = "undead"
 size = "medium"
 alignment = "chaotic evil"
 ac = "26/14/26"
-hp = "157~15d8+90"
+hp = "157 (15d8+90); fast healing 3"
 fortitude = "+9"
 reflex = "+7"
 will = "+9"
 melee = "2 melee touch +13 (1d8 negative energy)"
+special_attacks = "channel negative energy (5/day, DC 22, 8d6)"
 abilities = ["12", "11", "-", "7", "6", "15"]
 +++
 
@@ -35,10 +36,9 @@ Challenge rating: 12
 aura: sacrilegious aura
 Alignment: Chaotic evil
 Initiative: +4
-lifesense: 60
 Size: medium
 Perception: +10
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense 60 ft.
 Type: undead
 Experience points: 19,200
 :::
@@ -50,12 +50,11 @@ Armor class: 26
 Touch: 14
 Flat-footed: 26
 AC modifiers: +12 natural, +4 profane
-Hit points: 157 (15d8+90)
+Hit points: 157 (15d8+90); [fast healing](ref/umr/fast-healing) 3
 Fort: +9
 Ref: +7
 Will: +9
-Chan Res: +4
-Fh: 3
+Defensive abilities: channel resistance +4
 Immune: [undead traits](ref/umr/undead-traits)
 :::
 
@@ -63,7 +62,7 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 30 ft.
-Ch N En: 5/day, DC 22, 8d6
+Spec Att: channel negative energy (5/day, DC 22, 8d6)
 Melee: 2 melee touch +13 (1d8 negative energy)
 :::
 

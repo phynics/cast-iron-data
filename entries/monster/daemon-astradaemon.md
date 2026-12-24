@@ -26,7 +26,7 @@ fortitude = "+12"
 reflex = "+17"
 will = "+14"
 melee = "bite +23 (2d6+5 plus energy drain and grab), 2 claws +23 (1d8+5 plus energy drain), tail slap +18 (1d12+2 plus energy drain)"
-special_attacks = "devour soul"
+special_attacks = "devour soul~energy drain (1 level, DC 25)"
 abilities = ["21", "25", "24", "14", "15", "24"]
 +++
 
@@ -68,12 +68,11 @@ Sr: 27
 
 ::: statblock
 Speed: 90 ft., fly 90 ft. (good)
-E Drain: 1 level, DC 25
 Melee: bite +23 (2d6+5 plus energy drain and [grab](ref/umr/grab)), 2 claws +23 (1d8+5 plus energy drain), tail slap +18 (1d12+2 plus energy drain)
 Reach: 10
 Reach P: 15 ft. with tail
 Space: 10
-Spec Att: devour soul
+Spec Att: devour soul, energy drain (1 level, DC 25)
 :::
 
 ::: statblock

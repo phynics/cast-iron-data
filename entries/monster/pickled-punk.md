@@ -23,7 +23,7 @@ fortitude = "+1"
 reflex = "+1"
 will = "+4"
 melee = "bite +4 (1d3-4 plus attach)"
-special_attacks = "death throes~irritant"
+special_attacks = "attach~death throes~irritant"
 special_qualities = "opportune"
 abilities = ["3", "13", "-", "4", "12", "13"]
 +++
@@ -60,11 +60,10 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 15 ft.
-Attach: present
 Melee: bite +4 (1d3-4 plus attach)
 Reach: 0
 Space: 2-1/2
-Spec Att: death throes, irritant
+Spec Att: attach, death throes, irritant
 :::
 
 ### Statistics

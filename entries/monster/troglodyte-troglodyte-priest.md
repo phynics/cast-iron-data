@@ -25,7 +25,7 @@ reflex = "+0"
 will = "+5"
 melee = "+1 obsidian spiked gauntlet +10 (1d4+6), bite +3 (1d4+5), claw +3 (1d4+5) or bite +8 (1d4+5), 2 claws +8 (1d4+5)"
 ranged = "javelin +2 (1d6+5)"
-special_attacks = "fury of the Abyss (+1, 5/day)"
+special_attacks = "channel negative energy (4/day, DC 14, 2d6)~fury of the Abyss (+1, 5/day)"
 abilities = ["20", "9", "12", "10", "15", "13"]
 +++
 
@@ -64,10 +64,9 @@ Will: +5
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: 4/day, DC 14, 2d6
 Melee: +1 obsidian spiked gauntlet +10 (1d4+6), bite +3 (1d4+5), claw +3 (1d4+5) or bite +8 (1d4+5), 2 claws +8 (1d4+5)
 Ranged: javelin +2 (1d6+5)
-Spec Att: fury of the Abyss (+1, 5/day)
+Spec Att: channel negative energy (4/day, DC 14, 2d6), fury of the Abyss (+1, 5/day)
 :::
 
 ::: statblock

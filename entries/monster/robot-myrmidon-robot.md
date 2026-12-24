@@ -28,7 +28,7 @@ reflex = "+12"
 will = "+10"
 melee = "2 claws +22 (1d6+8 plus grab), 2 quantum lashes +22 touch (1d10 force/19-20)"
 ranged = "integrated laser rifle +16 touch (2d10 fire)"
-special_attacks = "combined arms~rockets"
+special_attacks = "combined arms~constrict (1d6+8)~rockets"
 abilities = ["27", "15", "-", "12", "14", "1"]
 +++
 
@@ -58,22 +58,20 @@ Fort: +10
 Ref: +12
 Will: +10
 Defensive abilities: [hardness](ref/umr/hardness) 10, resilient
-Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
-Weaknesses: vulnerable to critical hits
+Immune: cold, [construct traits](ref/umr/construct-traits)
+Weaknesses: vulnerable to critical hits, vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft., fly 90 ft. (perfect)
-Constrict: 1d6+8
 Melee: 2 claws +22 (1d6+8 plus [grab](ref/umr/grab)), 2 quantum lashes +22 touch (1d10 force/19-20)
 Ranged: integrated laser rifle +16 touch (2d10 fire)
 Reach: 5
 Reach P: 20 ft. with quantum lash
 Space: 10
-Spec Att: combined arms, rockets
+Spec Att: combined arms, constrict (1d6+8), rockets
 :::
 
 ### Statistics

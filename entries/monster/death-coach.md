@@ -36,10 +36,9 @@ Challenge rating: 14
 aura: aura of doom (30 ft., DC 26)
 Size: huge
 Initiative: +14
-Lifesense: present
 Alignment: Neutral evil
 Perception: +30
-Senses: Darkvision 60 ft., Deathwatch
+Senses: Darkvision 60 ft., Deathwatch, Lifesense
 Subtype: Incorporeal
 Type: undead
 Experience points: 38,400
@@ -56,18 +55,16 @@ Hit points: 212 (17d8+136)
 Fort: +13
 Ref: +15
 Will: +14
-Chan Res: +4
+Defensive abilities: channel resistance +4, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 40 ft., fly 30 ft. (average)
+Speed: 40 ft., fly 30 ft. (average); soulbound gallop
 Melee: incorporeal touch +20 (17d6 negative energy)
 Reach: 15
-Sp Extra: soulbound gallop
 Space: 15
 Spec Att: collect soul
 :::

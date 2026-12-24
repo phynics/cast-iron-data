@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+11"
 will = "+10"
 melee = "2 incorporeal claws +17 (5d8 plus bleed)"
+special_attacks = "bleed (1d8)~blood drain (1d6 Constitution)"
 abilities = ["-", "25", "-", "11", "8", "22"]
 +++
 
@@ -53,9 +54,8 @@ Hit points: 147 (14d8+84)
 Fort: +10
 Ref: +11
 Will: +10
-Chan Res: +4
+Defensive abilities: incorporeal, channel resistance +4
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 Weaknesses: cold iron
 :::
 
@@ -63,8 +63,7 @@ Weaknesses: cold iron
 
 ::: statblock
 Speed: fly 30 ft. (perfect)
-B Drain: 1d6 Constitution
-Bleed: 1d8
+Spec Att: bleed (1d8), blood drain (1d6 Constitution)
 Melee: 2 incorporeal claws +17 (5d8 plus bleed)
 :::
 

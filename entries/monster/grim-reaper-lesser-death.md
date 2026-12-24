@@ -23,6 +23,7 @@ fortitude = "+17"
 reflex = "+19"
 will = "+20"
 melee = "+2 keen scythe +30/+30/+25/+20/+15 (2d4+14/19-20/×4 plus energy drain)"
+special_attacks = "energy drain (2 levels, DC 29)"
 abilities = ["27", "30", "-", "15", "23", "24"]
 +++
 
@@ -52,7 +53,7 @@ Hit points: 276 (24d8+168)
 Fort: +17
 Ref: +19
 Will: +20
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Immune: [undead traits](ref/umr/undead-traits)
 Sr: 27
 :::
@@ -60,10 +61,9 @@ Sr: 27
 ### Offense
 
 ::: statblock
-Speed: 60 ft.
-E Drain: 2 levels, DC 29
+Speed: 60 ft.; _[air walk](ref/spell/air-walk)_
+Spec Att: energy drain (2 levels, DC 29)
 Melee: +2 keen scythe +30/+30/+25/+20/+15 (2d4+14/19-20/×4 plus energy drain)
-Sp Extra: _[air walk](ref/spell/air-walk)_
 :::
 
 ::: statblock

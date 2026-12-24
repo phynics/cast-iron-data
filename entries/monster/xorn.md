@@ -37,9 +37,8 @@ Size: medium
 Alignment: Neutral
 Type: outsider
 Perception: +14
-Senses: All-around vision, Darkvision 60 ft.
+Senses: All-around vision, Darkvision 60 ft., Tremorsense 60 ft.
 Subtype: Earth, Extraplanar
-tremorsense: 60
 Experience points: 2,400
 :::
 
@@ -62,9 +61,8 @@ Resist: electricity 10
 ### Offense
 
 ::: statblock
-Speed: 20 ft., burrow 20 ft.
+Speed: 20 ft., burrow 20 ft.; earth glide
 Melee: bite +10 (4d6+3), 3 claws +10 (1d4+3)
-Sp Extra: earth glide
 :::
 
 ### Statistics

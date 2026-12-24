@@ -53,8 +53,7 @@ Hit points: 345 (30d8+210)
 Fort: +19
 Ref: +11
 Will: +32
-Amorph: present
-Chan Res: +4
+Defensive abilities: amorphous, channel resistance +4
 Dr: 15/magic and slashing
 Immune: critical hits, precision damage, [turning](ref/feat/turn-undead), [undead traits](ref/umr/undead-traits)
 Sr: 30

@@ -34,14 +34,12 @@ creature's body, leaking a steady stream of putrescent slime._
 
 ::: statblock
 Challenge rating: 7
-blindsense: 30
 Type: construct
 Initiative: -1
 Size: large
 Alignment: Neutral
 Perception: -4
-Senses: Darkvision 60 ft., Low-light vision
-tremorsense: 90
+Senses: Blindsense 30 ft., Darkvision 60 ft., Low-light vision, Tremorsense 90 ft.
 Experience points: 3,200
 :::
 
@@ -190,14 +188,13 @@ stories go on to describe guardians with powerful abilities.
 
 ::: statblock
 Challenge rating: 7
-blindsense: 30
 Initiative: -2
 Size: large
 Alignment: Neutral
 Type: ooze
 Perception: -4
-tremorsense: 90
 Experience points: 3,200
+Senses: Blindsense 30 ft., Tremorsense 90 ft.
 :::
 
 ### Defense
@@ -218,11 +215,10 @@ Immune: disease, [ooze traits](ref/umr/ooze-traits)
 
 ::: statblock
 Speed: 20 ft., climb 10 ft., swim 10 ft.
-Engulf: DC 22, 6d6 acid plus disease
 Melee: slam +13 (1d12+12 plus 1d6 acid and disease)
 Reach: 10
 Space: 10
-Spec Att: disease
+Spec Att: disease, engulf (DC 22, 6d6 acid plus disease)
 :::
 
 ### Statistics

@@ -58,10 +58,9 @@ Will: -1
 ### Offense
 
 ::: statblock
-Speed: 30 ft., climb 10 ft.
+Speed: 30 ft., climb 10 ft.; glide
 Melee: bite -2 (1d3-4)
 Reach: 0
-Sp Extra: glide
 Space: 2-1/2
 :::
 

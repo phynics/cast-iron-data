@@ -82,7 +82,7 @@ Combat maneuver bonus: +5
 Combat maneuver defense: 14
 Feats: Deceitful, Dodge, Iron Will, Mobility
 Skills: Bluff +17, Diplomacy +15, Disguise +17, Escape Artist +14, Knowledge (nobility) +8, Perform (any one) +15, Sleight of Hand +14
-Languages: Common, Dwarven, Elven, Gm, Halfling, Sylvan
+Languages: Common, Dwarven, Elven, Gnome, Halfling, Sylvan
 :::
 
 ### Ecology

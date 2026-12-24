@@ -18,12 +18,12 @@ subtypes = ["chaotic", "evil", "Great Old One"]
 size = "colossal"
 alignment = "chaotic evil"
 ac = "49/29/44"
-hp = "774~36d8+612"
+hp = "774 (36d8+612); fast healing 30"
 fortitude = "+29"
 reflex = "+29"
 will = "+33"
 melee = "2 claws +42 (4d6+23/19-20 plus grab), 4 tentacles +42 (2d10+34/19-20 plus grab)"
-special_attacks = "cleaving claws~dreams of madness~powerful blows (tentacle)~tentacles"
+special_attacks = "cleaving claws~constrict (3d6+23)~dreams of madness~mythic power (10/day, surge +1d12)~powerful blows (tentacle)~tentacles~trample (2d8+30, DC 51)"
 special_qualities = "compression, greater starflight, otherworldly insight"
 abilities = ["56", "21", "45", "31", "36", "34"]
 +++
@@ -51,13 +51,12 @@ Armor class: 49
 Touch: 29
 Flat-footed: 44
 AC modifiers: +12 deflection, +5 Dex, +10 insight, +20 natural, -8 size
-Hit points: 774 (36d8+612)
+Hit points: 774 (36d8+612); [fast healing](ref/umr/fast-healing) 30
 Fort: +29
 Ref: +29
 Will: +33
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, immortality, insanity (DC 40), non-euclidean
 Dr: 20/epic and lawful
-Fh: 30
 Immune: ability damage, ability drain, aging, cold, death effects, disease, energy drain, mind-affecting effects, paralysis, and petrification
 Resist: acid 30, electricity 30, fire 30, sonic 30
 Sr: 41
@@ -67,13 +66,10 @@ Sr: 41
 
 ::: statblock
 Speed: 60 ft., swim 60 ft., fly 200 ft. (average)
-Constrict: 3d6+23
-M Power: 10/day, surge +1d12
 Melee: 2 claws +42 (4d6+23/19-20 plus [grab](ref/umr/grab)), 4 tentacles +42 (2d10+34/19-20 plus grab)
 Reach: 40
 Space: 40
-Spec Att: cleaving claws, dreams of madness, powerful blows (tentacle), tentacles
-Trample: 2d8+30, DC 51
+Spec Att: cleaving claws, constrict (3d6+23), dreams of madness, mythic power (10/day, surge +1d12), powerful blows (tentacle), tentacles, trample (2d8+30, DC 51)
 :::
 
 ::: statblock

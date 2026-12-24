@@ -18,11 +18,12 @@ subtypes = ["air", "kami", "native"]
 size = "huge"
 alignment = "chaotic neutral"
 ac = "32/13/27"
-hp = "264~23d10+138"
+hp = "264 (23d10+138); fast healing 15"
 fortitude = "+19"
 reflex = "+12"
 will = "+18"
 melee = "2 slams +30 (2d8+9 plus cacophonous blow)"
+special_attacks = "trample (2d8+13 plus cacophonous blow, DC 30)"
 special_qualities = "merge with ward, storm ward"
 abilities = ["28", "21", "22", "16", "17", "25"]
 +++
@@ -49,12 +50,11 @@ Armor class: 32
 Touch: 13
 Flat-footed: 27
 AC modifiers: +5 Dex, +19 natural, -2 size
-Hit points: 264 (23d10+138)
+Hit points: 264 (23d10+138); [fast healing](ref/umr/fast-healing) 15
 Fort: +19
 Ref: +12
 Will: +18
 Dr: 15/cold iron
-Fh: 15
 Immune: bleed, electricity, mind-affecting effects, petrification, polymorph, sonic
 Resist: acid 10, fire 10
 Sr: 28
@@ -68,7 +68,7 @@ Speed: 30 ft., fly 60 ft. (perfect)
 Melee: 2 slams +30 (2d8+9 plus cacophonous blow)
 Reach: 15
 Space: 15
-Trample: 2d8+13 plus cacophonous blow, DC 30
+Spec Att: trample (2d8+13 plus cacophonous blow, DC 30)
 :::
 
 ::: statblock

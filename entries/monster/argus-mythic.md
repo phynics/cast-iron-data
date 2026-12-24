@@ -24,7 +24,7 @@ reflex = "+6"
 will = "+9"
 melee = "2 claws +20 (3d6+14 plus grab), bite +19 (2d8+14)"
 ranged = "rock +8 (3d6+14)"
-special_attacks = "accurate strikes~eye gouge~fascinating gaze"
+special_attacks = "accurate strikes~constrict (3d6+14)~eye gouge~fascinating gaze~mythic power (6/day, surge +1d8)~rend (2 claws, 3d6+21)~rock throwing (200 ft.)"
 abilities = ["39", "14", "23", "13", "12", "10"]
 +++
 
@@ -58,27 +58,22 @@ Hit points: 184 (13d8+126)
 Fort: +10
 Ref: +6
 Will: +9
-Defensive abilities: absolute readiness
+Defensive abilities: absolute readiness, rock catching
 Dr: 10/epic
 Immune: blindness, dazzled
 Resist: cold 30, fire 30
-Rock Ct: present
-Vulner: fascination and _[sleep](ref/spell/sleep)_
+Weaknesses: vulnerable to fascination and _[sleep](ref/spell/sleep)_
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft.
-Constrict: 3d6+14
-M Power: 6/day, surge +1d8
 Melee: 2 claws +20 (3d6+14 plus [grab](ref/umr/grab)), bite +19 (2d8+14)
 Ranged: rock +8 (3d6+14)
 Reach: 20
-Rend: 2 claws, 3d6+21
-Rock Th: 200 ft.
 Space: 20
-Spec Att: accurate strikes, eye gouge, fascinating gaze
+Spec Att: accurate strikes, constrict (3d6+14), eye gouge, fascinating gaze, mythic power (6/day, surge +1d8), rend (2 claws, 3d6+21), rock throwing (200 ft.)
 :::
 
 ::: statblock

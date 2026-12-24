@@ -24,9 +24,9 @@ fortitude = "+25"
 reflex = "+19"
 will = "+23"
 melee = "bite +40 (4d6+22/19-20 plus bleed), 2 claws +40 (2d8+15/19-20 plus bleed), tail slap +37 (2d8+22/19-20), 2 wings +37 (2d6+7)"
-special_attacks = "abyssal juggernaut~bleed 10~corrosion~crush~dissolution~flatten~foul acid~tail sweep"
+special_attacks = "abyssal juggernaut~bleed 10~breath weapon (60-ft. cone, 20d10 acid, Reflex DC 33 half)~corrosion~crush~dissolution~flatten~foul acid~tail sweep~trample (4d6+22 plus bleed, DC 39)"
 special_qualities = "planar infusion (300 ft.)"
-abilities = ["41", "8", "29", "22", "25", "16"]
+abilities = ["41", "8", "29", "22", "25", "26"]
 +++
 
 _This dark-scaled dragon has massive claws, and foul-smelling acid drips from its saber teeth._
@@ -64,13 +64,11 @@ Sr: 32
 
 ::: statblock
 Speed: 60 ft., burrow 30 ft., fly 250 ft. (clumsy)
-Br Weap: 60-ft. cone, 20d10 acid, Reflex DC 33 half
 Melee: bite +40 (4d6+22/19-20 plus bleed), 2 claws +40 (2d8+15/19-20 plus bleed), tail slap +37 (2d8+22/19-20), 2 wings +37 (2d6+7)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 20
-Spec Att: abyssal juggernaut, bleed 10, corrosion, crush, dissolution, flatten, foul acid, tail sweep
-Trample: 4d6+22 plus bleed, DC 39
+Spec Att: abyssal juggernaut, bleed 10, breath weapon (60-ft. cone, 20d10 acid, Reflex DC 33 half), corrosion, crush, dissolution, flatten, foul acid, tail sweep, trample (4d6+22 plus bleed, DC 39)
 :::
 
 ::: statblock
@@ -90,7 +88,7 @@ Cantrips: At will: bleed (DC 18), create water, detect magic, detect poison, gui
 ### Statistics
 
 ::: statblock
-Ability scores: Str 41, Dex 8, Con 29, Int 22, Wis 25, Cha 16
+Ability scores: Str 41, Dex 8, Con 29, Int 22, Wis 25, Cha 26
 Base attack bonus: +28
 Combat maneuver bonus: +47
 Combat maneuver defense: 56 (60 vs. trip)

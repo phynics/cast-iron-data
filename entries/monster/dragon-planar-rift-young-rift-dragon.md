@@ -24,7 +24,7 @@ fortitude = "+14"
 reflex = "+12"
 will = "+12"
 melee = "bite +22 (2d6+12/19-20 plus bleed), 2 claws +21 (1d8+8 plus bleed), tail slap +19 (1d8+12), 2 wings +19 (1d6+4)"
-special_attacks = "bleed 3~corrosion~foul acid"
+special_attacks = "bleed 3~breath weapon (40-ft. cone, 6d10 acid, Reflex DC 22 half)~corrosion~foul acid~trample (2d6+12 plus bleed, DC 25)"
 abilities = ["27", "12", "21", "14", "17", "18"]
 +++
 
@@ -60,13 +60,11 @@ Immune: acid, disease, nausea, paralysis, poison, sleep, stun
 
 ::: statblock
 Speed: 60 ft., burrow 30 ft., fly 200 ft. (poor)
-Br Weap: 40-ft. cone, 6d10 acid, Reflex DC 22 half
 Melee: bite +22 (2d6+12/19-20 plus bleed), 2 claws +21 (1d8+8 plus bleed), tail slap +19 (1d8+12), 2 wings +19 (1d6+4)
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 10
-Spec Att: bleed 3, corrosion, foul acid
-Trample: 2d6+12 plus bleed, DC 25
+Spec Att: bleed 3, breath weapon (40-ft. cone, 6d10 acid, Reflex DC 22 half), corrosion, foul acid, trample (2d6+12 plus bleed, DC 25)
 :::
 
 ::: statblock

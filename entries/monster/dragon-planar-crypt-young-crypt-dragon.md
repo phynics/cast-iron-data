@@ -24,7 +24,7 @@ fortitude = "+13"
 reflex = "+10"
 will = "+14"
 melee = "bite +20 (2d6+9/19-20), 2 claws +19 (1d8+6), tail slap +17 (1d8+9), 2 wings +17 (1d6+3)"
-special_attacks = "decaying breath~inexorable attacks~rotting breath (1d2 negative levels)"
+special_attacks = "breath weapon (40-ft. cone, 6d10 negative energy, Reflex DC 21 half)~decaying breath~inexorable attacks~rotting breath (1d2 negative levels)"
 special_qualities = "compression"
 abilities = ["23", "12", "19", "16", "21", "16"]
 +++
@@ -62,12 +62,11 @@ Defensive abilities: grave endurance
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (poor)
-Br Weap: 40-ft. cone, 6d10 negative energy, Reflex DC 21 half
 Melee: bite +20 (2d6+9/19-20), 2 claws +19 (1d8+6), tail slap +17 (1d8+9), 2 wings +17 (1d6+3)
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 10
-Spec Att: decaying breath, inexorable attacks, rotting breath (1d2 negative levels)
+Spec Att: breath weapon (40-ft. cone, 6d10 negative energy, Reflex DC 21 half), decaying breath, inexorable attacks, rotting breath (1d2 negative levels)
 :::
 
 ::: statblock

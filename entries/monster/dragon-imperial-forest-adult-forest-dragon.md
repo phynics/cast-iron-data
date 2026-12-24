@@ -24,7 +24,7 @@ fortitude = "+16"
 reflex = "+10"
 will = "+15"
 melee = "bite +25 (2d8+13), 2 claws +24 (2d6+9), gore +24 (2d6+13), tail slap +22 (2d6+13)"
-special_attacks = "crush (DC 24, 2d8+13)"
+special_attacks = "breath weapon (50-ft. cone, 12d6 piercing damage, DC 24)~crush (DC 24, 2d8+13)"
 special_qualities = "change shape, sound imitation, woodland stride"
 abilities = ["29", "10", "22", "16", "17", "16"]
 +++
@@ -37,9 +37,8 @@ Type: dragon
 Size: huge
 Initiative: +4
 Perception: +23
-Senses: Dragon senses
+Senses: Dragon senses, Tremorsense 60 ft.
 Subtype: Earth
-tremorsense: 60
 Experience points: 38,400
 :::
 
@@ -63,12 +62,11 @@ Sr: 25
 
 ::: statblock
 Speed: 40 ft., burrow 20 ft., climb 30 ft., fly 200 ft. (poor)
-Br Weap: 50-ft. cone, 12d6 piercing damage, DC 24
 Melee: bite +25 (2d8+13), 2 claws +24 (2d6+9), gore +24 (2d6+13), tail slap +22 (2d6+13)
 Reach: 10
 Reach P: 15 ft. with bite and gore
 Space: 15
-Spec Att: crush (DC 24, 2d8+13)
+Spec Att: breath weapon (50-ft. cone, 12d6 piercing damage, DC 24), crush (DC 24, 2d8+13)
 :::
 
 ::: statblock

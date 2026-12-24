@@ -18,7 +18,7 @@ creature_type = "aberration"
 size = "medium"
 alignment = "neutral evil"
 ac = "23/17/16"
-hp = "110~13d8+52"
+hp = "110 (13d8+52); fast healing 10"
 fortitude = "+8"
 reflex = "+10"
 will = "+10"
@@ -47,13 +47,12 @@ Armor class: 23
 Touch: 17
 Flat-footed: 16
 AC modifiers: +6 Dex, +1 dodge, +6 natural
-Hit points: 110 (13d8+52)
+Hit points: 110 (13d8+52); [fast healing](ref/umr/fast-healing) 10
 Fort: +8
 Ref: +10
 Will: +10
-Amorph: present
+Defensive abilities: amorphous
 Dr: 15/-
-Fh: 10
 Immune: disease, poison, paralysis, sleep, stunning
 :::
 

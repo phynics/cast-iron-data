@@ -22,6 +22,7 @@ fortitude = "+17"
 reflex = "+11"
 will = "+7"
 melee = "bite +23 (4d6+15/19-20 plus grab), tail slap +18 (2d8+7)"
+special_attacks = "swallow whole (4d6+15 bludgeoning damage, AC 20, 16 hp)"
 special_qualities = "hold breath"
 abilities = ["41", "12", "21", "2", "11", "6"]
 +++
@@ -32,12 +33,11 @@ filled with sharp teeth._
 ::: statblock
 Challenge rating: 12
 Type: animal
-blindsense: 60
 Size: gargantuan
 Initiative: +5
 Alignment: Neutral
 Perception: +25
-Senses: Low-light vision
+Senses: Blindsense 60 ft., Low-light vision
 Experience points: 19,200
 :::
 
@@ -61,7 +61,7 @@ Speed: swim 40 ft.
 Melee: bite +23 (4d6+15/19-20 plus [grab](ref/umr/grab)), tail slap +18 (2d8+7)
 Reach: 20
 Space: 20
-Swallow: 4d6+15 bludgeoning damage, AC 20, 16 hp
+Spec Att: swallow whole (4d6+15 bludgeoning damage, AC 20, 16 hp)
 :::
 
 ### Statistics

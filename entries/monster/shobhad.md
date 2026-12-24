@@ -55,14 +55,14 @@ Hit points: 47 (5d10+20)
 Fort: +5
 Ref: +5
 Will: +4
-Ferocity: present
+Defensive abilities: ferocity
 Resist: cold 5
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor)
 Melee: longsword +5 (2d6+5/19-20), longsword +5 (2d6+2/19-20), 2 slams +4 (1d6+2)
 Ranged: shobhad longrifle +6 (2d6/×4) or 2 javelins +5 (1d8+5)
 Reach: 10

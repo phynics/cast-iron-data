@@ -25,7 +25,7 @@ reflex = "+9"
 will = "+5; +2 vs. ongoing effects"
 melee = "mwk longspear +8 (1d8+4/×3), bite +2 (1d6+3) or 2 claws +7 (1d4+3), bite +7 (1d6+3)"
 ranged = "mwk underwater heavy crossbow +8 (1d10/19-20)"
-special_attacks = "blood frenzy~combat style (two-handed weapon)"
+special_attacks = "blood frenzy~combat style (two-handed weapon)~favored enemy (elves +2)"
 special_qualities = "track +1, wild empathy +0"
 abilities = ["17", "17", "18", "14", "15", "6"]
 +++
@@ -37,13 +37,12 @@ piscine head features a toothy maw._
 
 ::: statblock
 Challenge rating: 4
-blindsense: 30
 Initiative: +3
 Alignment: Lawful evil
 Size: medium
 Type: Monstrous humanoid
 Perception: +9
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Aquatic
 Experience points: 1,200
 :::
@@ -66,10 +65,9 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 
 ::: statblock
 Speed: 5 ft., swim 80 ft.
-Fav En: elves +2
 Melee: mwk longspear +8 (1d8+4/×3), bite +2 (1d6+3) or 2 claws +7 (1d4+3), bite +7 (1d6+3)
 Ranged: mwk underwater heavy crossbow +8 (1d10/19-20)
-Spec Att: [blood frenzy](ref/monster/sahuagin), combat style (two-handed weapon)
+Spec Att: [blood frenzy](ref/monster/sahuagin), combat style (two-handed weapon), favored enemy (elves +2)
 :::
 
 ### Tactics

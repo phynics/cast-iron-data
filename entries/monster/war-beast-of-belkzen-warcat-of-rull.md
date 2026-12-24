@@ -22,6 +22,7 @@ fortitude = "+17"
 reflex = "+14"
 will = "+7"
 melee = "bite +22 (2d6+12 plus grab), 2 claw +22 (1d8+12/19-20 plus rend)"
+special_attacks = "pounce~rend (2 claws, 1d8+18)~trample (2d8, DC 30)"
 abilities = ["35", "18", "24", "2", "11", "5"]
 +++
 
@@ -57,11 +58,9 @@ Will: +7
 ::: statblock
 Speed: 50 ft., climb 20 ft.
 Melee: bite +22 (2d6+12 plus [grab](ref/umr/grab)), 2 claw +22 (1d8+12/19-20 plus rend)
-Pounce: present
+Spec Att: pounce, rend (2 claws, 1d8+18), trample (2d8, DC 30)
 Reach: 15
-Rend: 2 claws, 1d8+18
 Space: 15
-Trample: 2d8, DC 30
 :::
 
 ### Statistics

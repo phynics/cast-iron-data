@@ -23,7 +23,7 @@ fortitude = "+3"
 reflex = "+8"
 will = "+6"
 melee = "scepter +6 (1d6+3), bite +5 (1d6+2 plus paralysis)"
-special_attacks = "death throes~scepter"
+special_attacks = "death throes~paralysis (1d4 rounds, DC 14)~scepter"
 special_qualities = "tooth eater"
 abilities = ["14", "18", "15", "11", "15", "14"]
 +++
@@ -63,8 +63,7 @@ Sr: 14
 ::: statblock
 Speed: 20 ft., fly 50 ft. (perfect)
 Melee: scepter +6 (1d6+3), bite +5 (1d6+2 plus paralysis)
-Paralysis: 1d4 rounds, DC 14
-Spec Att: death throes, scepter
+Spec Att: death throes, paralysis (1d4 rounds, DC 14), scepter
 :::
 
 ::: statblock

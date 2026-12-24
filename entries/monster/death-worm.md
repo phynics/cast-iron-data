@@ -24,6 +24,7 @@ reflex = "+7"
 will = "+4"
 melee = "bite +11 (2d8+6 plus poison)"
 ranged = "electrical jolt +8 ranged touch (4d6 electricity)"
+special_attacks = "breath weapon (30-ft. line, 8d6 acid damage, Reflex DC 17 for half, usable every 1d4 rounds)"
 abilities = ["18", "13", "16", "3", "11", "5"]
 +++
 
@@ -37,8 +38,7 @@ Size: large
 Type: Magical beast
 Alignment: Neutral
 Perception: +11
-Senses: Darkvision 60 ft., Low-light vision
-tremorsense: 60
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 60 ft.
 Experience points: 2,400
 :::
 
@@ -61,7 +61,7 @@ Immune: acid, electricity, poison
 
 ::: statblock
 Speed: 20 ft., burrow 20 ft.
-Br Weap: 30-ft. line, 8d6 acid damage, Reflex DC 17 for half, usable every 1d4 rounds
+Spec Att: breath weapon (30-ft. line, 8d6 acid damage, Reflex DC 17 for half, usable every 1d4 rounds)
 Melee: bite +11 (2d8+6 plus poison)
 Ranged: electrical jolt +8 ranged touch (4d6 electricity)
 Reach: 5

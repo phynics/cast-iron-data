@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+2"
 will = "+1"
 melee = "bite +5 (1d6+2), bristles +0 (1d4+1 plus poison)"
-special_attacks = "poison"
+special_attacks = "poison~web (+4 ranged, DC 12, 3 hp)"
 special_qualities = "compression"
 abilities = ["14", "13", "13", "-", "11", "2"]
 +++
@@ -61,8 +61,7 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 30 ft., climb 30 ft.
 Melee: bite +5 (1d6+2), bristles +0 (1d4+1 plus poison)
-Spec Att: poison
-Web: +4 ranged, DC 12, 3 hp
+Spec Att: poison, web (+4 ranged, DC 12, 3 hp)
 :::
 
 ### Statistics

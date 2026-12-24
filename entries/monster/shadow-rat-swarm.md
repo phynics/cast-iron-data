@@ -26,6 +26,7 @@ fortitude = "+4"
 reflex = "+6"
 will = "+6"
 melee = "swarm (2d6 plus 1d4 Strength damage and disease)"
+special_attacks = "distraction (DC 15)"
 abilities = ["6", "15", "-", "2", "12", "15"]
 +++
 
@@ -63,7 +64,7 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 40 ft., climb 15 ft.
-Distraction: 15
+Spec Att: distraction (DC 15)
 Melee: swarm (2d6 plus 1d4 [Strength damage](ref/rule/ability-damage-drain) and disease)
 Reach: 0
 Space: 10

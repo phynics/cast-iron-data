@@ -25,6 +25,7 @@ reflex = "+6"
 will = "+4; +4 vs. poison"
 melee = "mwk longsword +5 (1d8+2/19-20), mwk short sword +5 (1d6+1/19-20)"
 ranged = "shortbow +6 (1d6/×3)"
+special_attacks = "sneak attack +1d6"
 abilities = ["14", "15", "12", "13", "10", "9"]
 +++
 
@@ -67,7 +68,7 @@ Sr: 14
 Speed: 40 ft., fly 40 ft. (good)
 Melee: mwk longsword +5 (1d8+2/19-20), mwk short sword +5 (1d6+1/19-20)
 Ranged: shortbow +6 (1d6/×3)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ::: statblock

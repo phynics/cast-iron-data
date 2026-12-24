@@ -23,7 +23,7 @@ fortitude = "+25"
 reflex = "+18"
 will = "+13"
 melee = "+1 longsword +24/+19/+14/+9 (2d6+8/17-20), 5 +1 longswords +24 (2d6+4/17-20), tail slap +17 (2d6+3 plus grab) or 6 slams +22 (1d8+7), tail slap +17 (2d6+3 plus grab)"
-special_attacks = "infuse weapon~multiweapon mastery"
+special_attacks = "constrict (tail slap, 2d6+10 plus crushing coils)~infuse weapon~multiweapon mastery"
 abilities = ["25", "19", "32", "18", "18", "25"]
 +++
 
@@ -64,11 +64,10 @@ Sr: 28
 
 ::: statblock
 Speed: 40 ft.
-Constrict: tail slap, 2d6+10 plus crushing coils
 Melee: +1 longsword +24/+19/+14/+9 (2d6+8/17-20), 5 +1 longswords +24 (2d6+4/17-20), tail slap +17 (2d6+3 plus [grab](ref/umr/grab)) or 6 slams +22 (1d8+7), tail slap +17 (2d6+3 plus grab)
 Reach: 10
 Space: 10
-Spec Att: infuse weapon, multiweapon mastery
+Spec Att: constrict (tail slap, 2d6+10 plus crushing coils), infuse weapon, multiweapon mastery
 :::
 
 ::: statblock

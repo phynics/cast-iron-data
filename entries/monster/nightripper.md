@@ -19,12 +19,12 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "42/25/31"
-hp = "526~27d10+378"
+hp = "526 (27d10+378); regeneration 15 (good weapons or spells)"
 fortitude = "+27"
 reflex = "+30"
 will = "+25"
 melee = "+5 vorpal bastard sword +43/+38/+33/+28 (1d10+18/17-20), claw +31 (2d6+4/19-20 plus 2d6 bleed), 2 talons +31 (1d6+4/19-20 plus 2d6 bleed)"
-special_attacks = "curse of living death~slowing gaze,~swift cuts~sword mastery"
+special_attacks = "curse of living death~slowing gaze~sneak attack +3d6~swift cuts~sword mastery"
 special_qualities = "nascent demon lord traits"
 abilities = ["29", "32", "39", "18", "23", "24"]
 +++
@@ -52,13 +52,12 @@ Armor class: 42
 Touch: 25
 Flat-footed: 31
 AC modifiers: +4 deflection, +11 Dex, +17 natural
-Hit points: 526 (27d10+378)
+Hit points: 526 (27d10+378); [regeneration](ref/umr/regeneration) 15 (good weapons or spells)
 Fort: +27
 Ref: +30
 Will: +25
 Dr: 15/cold iron and good
 Immune: charm and compulsion effects, death effects, electricity, poison
-Regen: 15 (good weapons or spells)
 Resist: acid 30, cold 30, fire 30
 Sr: 35
 :::
@@ -70,9 +69,8 @@ Speed: 60 ft.
 Melee: +5 vorpal bastard sword +43/+38/+33/+28 (1d10+18/17-20), claw +31 (2d6+4/19-20 plus 2d6 bleed), 2 talons +31 (1d6+4/19-20 plus 2d6 bleed)
 Reach: 5
 Reach P: 15 ft. with talons
-Sneak: +3d6
 Space: 5
-Spec Att: curse of living death, slowing gaze,, swift cuts, sword mastery
+Spec Att: curse of living death, slowing gaze, sneak attack +3d6, swift cuts, sword mastery
 :::
 
 ::: statblock

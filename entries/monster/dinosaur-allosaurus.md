@@ -22,6 +22,7 @@ fortitude = "+11"
 reflex = "+8"
 will = "+7"
 melee = "bite +14 (2d6+8/19-20 plus grab), 2 claws +14 (1d8+8)"
+special_attacks = "pounce~rake (2 talons +14, 1d8+8)"
 abilities = ["26", "13", "19", "2", "15", "10"]
 +++
 
@@ -57,8 +58,7 @@ Will: +7
 ::: statblock
 Speed: 50 ft.
 Melee: bite +14 (2d6+8/19-20 plus [grab](ref/umr/grab)), 2 claws +14 (1d8+8)
-Pounce: present
-Rake: 2 talons +14, 1d8+8
+Spec Att: pounce, rake (2 talons +14, 1d8+8)
 Reach: 15
 Space: 15
 :::

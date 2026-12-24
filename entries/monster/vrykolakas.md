@@ -27,7 +27,7 @@ fortitude = "+10"
 reflex = "+10"
 will = "+12"
 melee = "bite +17 (1d6+8 plus energy drain), 2 claws +18 (1d8+8)"
-special_attacks = "create spawn"
+special_attacks = "create spawn~energy drain (1 level, DC 22)~rend (2 claws, 1d6+12)"
 special_qualities = "change shape (as its previously living humanoid form; alter self), feral possession"
 abilities = ["26", "19", "-", "7", "18", "23"]
 +++
@@ -59,19 +59,17 @@ Hit points: 126 (12d8+72)
 Fort: +10
 Ref: +10
 Will: +12
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Immune: [undead traits](ref/umr/undead-traits)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., climb 20 ft.
-E Drain: 1 level, DC 22
 Melee: bite +17 (1d6+8 plus energy drain), 2 claws +18 (1d8+8)
-Rend: 2 claws, 1d6+12
-Spec Att: create spawn
+Spec Att: create spawn, energy drain (1 level, DC 22), rend (2 claws, 1d6+12)
 :::
 
 ::: statblock

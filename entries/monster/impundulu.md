@@ -24,7 +24,7 @@ fortitude = "+13"
 reflex = "+14"
 will = "+10"
 melee = "bite +19 (1d6+4 plus 1d6 bleed and 1d6 electricity), 2 talons +19 (1d4+4 plus 1d6 electricity and grab), 2 hook +13 (1d4+2 plus 1d6 electricity)"
-special_attacks = "electrical discharge"
+special_attacks = "bleed (1d6)~breath weapon (60-ft. line, 8d6 electricity, Reflex DC 21 half, usable every 1d4 rounds)~electrical discharge"
 special_qualities = "change shape (one humanoid), shaman form"
 abilities = ["18", "21", "19", "15", "18", "20"]
 +++
@@ -67,11 +67,9 @@ Sr: 22
 ### Offense
 
 ::: statblock
-Speed: 20 ft., fly 60 ft. (good), (30 ft. in humanoid form)
-Bleed: 1d6
-Br Weap: 60-ft. line, 8d6 electricity, Reflex DC 21 half, usable every 1d4 rounds
+Speed: 20 ft., fly 60 ft. (good) (30 ft. in humanoid form)
 Melee: bite +19 (1d6+4 plus 1d6 bleed and 1d6 electricity), 2 talons +19 (1d4+4 plus 1d6 electricity and [grab](ref/umr/grab)), 2 hook +13 (1d4+2 plus 1d6 electricity)
-Spec Att: electrical discharge
+Spec Att: bleed (1d6), breath weapon (60-ft. line, 8d6 electricity, Reflex DC 21 half, usable every 1d4 rounds), electrical discharge
 :::
 
 ::: statblock

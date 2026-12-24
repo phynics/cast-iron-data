@@ -37,7 +37,6 @@ of latent malignancy._
 ::: statblock
 Challenge rating: 10
 aura: lassitude (300 ft., DC 22)
-blindsense: 120
 Alignment: Chaotic neutral
 Size: huge
 Initiative: +12
@@ -45,6 +44,7 @@ Type: ooze
 Perception: +18
 Subtype: Incorporeal
 Experience points: 9,600
+Senses: Blindsense 120 ft.
 :::
 
 ### Defense
@@ -58,9 +58,8 @@ Hit points: 126 (12d8+72)
 Fort: +10
 Ref: +14
 Will: +10
-Amorph: present
+Defensive abilities: amorphous, incorporeal
 Immune: acid, cold, fire, mind-affecting effects, [ooze traits](ref/umr/ooze-traits), poison, sonic
-Incorporeal: present
 Sr: 21
 Weaknesses: susceptible to force effects
 :::

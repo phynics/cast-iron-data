@@ -58,7 +58,7 @@ Will: +6
 Defensive abilities: infused heart
 Dr: 10/adamantine
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense

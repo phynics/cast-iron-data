@@ -21,7 +21,7 @@ subtypes = ["extraplanar", "herald", "lawful"]
 size = "medium"
 alignment = "lawful neutral"
 ac = "37/35/26"
-hp = "178~17d10+85"
+hp = "178 (17d10+85); regeneration 15 (chaotic)"
 fortitude = "+10"
 reflex = "+20"
 will = "+20"
@@ -37,13 +37,12 @@ adorned with metal rings._
 
 ::: statblock
 Challenge rating: 15
-blindsight: 30
 Initiative: +10
 Alignment: Lawful neutral
 Size: medium
 Type: outsider
 Perception: +30
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 30 ft., Darkvision 60 ft., Low-light vision
 Subtype: Extraplanar, Herald, Lawful
 Experience points: 51,200
 :::
@@ -55,14 +54,13 @@ Armor class: 37
 Touch: 35
 Flat-footed: 26
 AC modifiers: +10 Dex, +1 dodge, +4 monk, +10 Wis, +2 natural
-Hit points: 178 (17d10+85)
+Hit points: 178 (17d10+85); [regeneration](ref/umr/regeneration) 15 (chaotic)
 Fort: +10
 Ref: +20
 Will: +20
 Dr: 10/chaotic
 Immune: disease, poison
-Improved evasion: present
-Regen: 15 (chaotic)
+Defensive abilities: improved evasion
 Resist: acid 30, cold 30, electricity 30, fire 30, sonic 30
 Sr: 26
 :::

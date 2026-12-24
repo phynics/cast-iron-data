@@ -91,7 +91,7 @@ Combat maneuver defense: 12
 Feats: Brew Potion, Extra Bombs, Throw Anything
 Skills: Acrobatics +3, Craft (trapmaking) +9, Disable Device +6, Escape Artist +3, Knowledge (engineering) +4, Perception +3, Profession (miner) +3, Stealth +10
 Racial Modifiers: +2 Craft (trapmaking), +2 Perception, +2 Profession (miner)
-Languages: Common, Draconic, Gm, Goblin
+Languages: Common, Draconic, Gnome, Goblin
 Special qualities: alchemy (alchemy crafting +2, identify potions), crafty, mutagen (+4/-2, +2 natural, 20 minutes), [poison use](ref/ability/poison-use)
 Combat gear: potion of invisibility, acid, 3 alchemist's fire
 Other gear: chain shirt, mwk spear, sling, 8 gp

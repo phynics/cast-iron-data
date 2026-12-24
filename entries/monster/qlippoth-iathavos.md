@@ -18,7 +18,7 @@ subtypes = ["chaotic", "evil", "extraplanar", "qlippoth"]
 size = "colossal"
 alignment = "chaotic evil"
 ac = "37/7/37"
-hp = "372~24d10+240"
+hp = "372 (24d10+240); fast healing 15"
 fortitude = "+28"
 reflex = "+15"
 will = "+28"
@@ -50,13 +50,12 @@ Armor class: 37
 Touch: 7
 Flat-footed: 37
 AC modifiers: +4 deflection, -1 Dex, +2 insight, +30 natural, -8 size
-Hit points: 372 (24d10+240)
+Hit points: 372 (24d10+240); [fast healing](ref/umr/fast-healing) 15
 Fort: +28
 Ref: +15
 Will: +28
 Defensive abilities: ichor, never surprised or flat-footed
 Dr: 15/cold iron and lawful
-Fh: 15
 Immune: cold, poison, mind-affecting effects
 Resist: acid 30, electricity 10, fire 10
 Sr: 31

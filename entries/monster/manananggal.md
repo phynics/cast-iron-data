@@ -23,6 +23,7 @@ fortitude = "+7"
 reflex = "+8"
 will = "+10"
 melee = "bite +11 (1d8+4), 2 claws +12 (1d8+4 plus grab)"
+special_attacks = "blood drain (1d2 Constitution)"
 special_qualities = "separate"
 abilities = ["19", "17", "-", "12", "16", "19"]
 +++
@@ -61,7 +62,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity), vulnerable to light 
 
 ::: statblock
 Speed: 30 ft., fly 100 ft. (good)
-B Drain: 1d2 Constitution
+Spec Att: blood drain (1d2 Constitution)
 Melee: bite +11 (1d8+4), 2 claws +12 (1d8+4 plus [grab](ref/umr/grab))
 :::
 

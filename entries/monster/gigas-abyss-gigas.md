@@ -25,6 +25,7 @@ reflex = "+8"
 will = "+10"
 melee = "mwk adamantine warhammer +25/+20/+15 (4d6+19/19-20/×3), bite +19 (2d8+6 plus wrenching spasms)"
 ranged = "rock +13 (4d6+19)"
+special_attacks = "rock throwing (160 ft.)"
 special_qualities = "planar empowerment"
 abilities = ["37", "12", "28", "20", "17", "15"]
 +++
@@ -37,7 +38,6 @@ effortlessly._
 
 ::: statblock
 Challenge rating: 16
-blindsight: 100
 Alignment: Chaotic evil
 Size: gargantuan
 Type: humanoid
@@ -45,6 +45,7 @@ Initiative: +5
 Perception: +27
 Subtype: Chaotic, Evil, Extraplanar, Giant
 Experience points: 76,800
+Senses: Blindsight 100 ft.
 :::
 
 ### Defense
@@ -61,17 +62,17 @@ Will: +10
 Dr: 3/-, 10/lawful
 Immune: electricity
 Resist: acid 10, cold 10, fire 10, sonic 10
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 60 ft., (50 ft. in armor)
+Speed: 60 ft. (50 ft. in armor)
 Melee: mwk adamantine warhammer +25/+20/+15 (4d6+19/19-20/×3), bite +19 (2d8+6 plus wrenching spasms)
 Ranged: rock +13 (4d6+19)
 Reach: 20
-Rock Th: 160 ft.
+Spec Att: rock throwing (160 ft.)
 Space: 20
 :::
 

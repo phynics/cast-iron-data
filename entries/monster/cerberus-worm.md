@@ -24,7 +24,7 @@ fortitude = "+18"
 reflex = "+13"
 will = "+6"
 melee = "3 bites +22 (2d8+9 plus grab), tail slap +17 (2d8+4)"
-special_attacks = "wreathe in poison"
+special_attacks = "swallow whole (2d8+13 acid damage, AC 20, 22 hp)~wreathe in poison"
 abilities = ["28", "12", "27", "8", "9", "9"]
 +++
 
@@ -67,8 +67,7 @@ Speed: 20 ft., swim 60 ft.
 Melee: 3 bites +22 (2d8+9 plus [grab](ref/umr/grab)), tail slap +17 (2d8+4)
 Reach: 20
 Space: 20
-Spec Att: wreathe in poison
-Swallow: 2d8+13 acid damage, AC 20, 22 hp
+Spec Att: swallow whole (2d8+13 acid damage, AC 20, 22 hp), wreathe in poison
 :::
 
 ### Statistics

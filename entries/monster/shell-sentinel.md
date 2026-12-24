@@ -18,12 +18,12 @@ creature_type = "construct"
 size = "medium"
 alignment = "lawful evil"
 ac = "18/14/14"
-hp = "58~7d10+20"
+hp = "58 (7d10+20); fast healing 5"
 fortitude = "+2"
 reflex = "+8"
 will = "+4"
 melee = "4 talons +10 (1d6+2/18-20 plus 1 bleed and poison)"
-special_attacks = "poison cloud"
+special_attacks = "poison cloud~pounce"
 special_qualities = "discorporate, sense the masters"
 abilities = ["14", "19", "-", "3", "15", "6"]
 +++
@@ -50,13 +50,12 @@ Armor class: 18
 Touch: 14
 Flat-footed: 14
 AC modifiers: +4 Dex, +4 natural
-Hit points: 58 (7d10+20)
+Hit points: 58 (7d10+20); [fast healing](ref/umr/fast-healing) 5
 Fort: +2
 Ref: +8
 Will: +4
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, sharpened edges
 Dr: 5/bludgeoning
-Fh: 5
 Immune: fire, [construct traits](ref/umr/construct-traits)
 Resist: electricity 10
 Weaknesses: fragile frame
@@ -67,8 +66,7 @@ Weaknesses: fragile frame
 ::: statblock
 Speed: 5 ft., swim 30 ft.
 Melee: 4 talons +10 (1d6+2/18-20 plus 1 bleed and poison)
-Pounce: present
-Spec Att: poison cloud
+Spec Att: poison cloud, pounce
 :::
 
 ::: statblock

@@ -26,7 +26,7 @@ fortitude = "+4"
 reflex = "+9"
 will = "+6"
 melee = "bite +10 (1d6+3 plus bleed), 2 claws +10 (1d6+3 plus grab)"
-special_attacks = "dust cloud~fell shriek"
+special_attacks = "bleed (1d4)~blood drain (1 Constitution)~dust cloud~fell shriek~powerful charge (claw, 2d6+6)"
 abilities = ["16", "18", "15", "9", "13", "10"]
 +++
 
@@ -34,13 +34,12 @@ _This bat-like humanoid has a lean, muscular body covered with fur and two large
 
 ::: statblock
 Challenge rating: 5
-blindsense: 60
 Initiative: +8
 Size: medium
 Type: Monstrous humanoid
 Alignment: Neutral evil
 Perception: +14
-Senses: Darkvision 60 ft., Scent
+Senses: Blindsense 60 ft., Darkvision 60 ft., Scent
 Experience points: 1,600
 :::
 
@@ -61,11 +60,8 @@ Will: +6
 
 ::: statblock
 Speed: 30 ft., fly 40 ft. (good)
-B Drain: 1 Constitution
-Bleed: 1d4
 Melee: bite +10 (1d6+3 plus bleed), 2 claws +10 (1d6+3 plus [grab](ref/umr/grab))
-Pow Ch: claw, 2d6+6
-Spec Att: dust cloud, fell shriek
+Spec Att: bleed (1d4), blood drain (1 Constitution), dust cloud, fell shriek, powerful charge (claw, 2d6+6)
 :::
 
 ### Statistics

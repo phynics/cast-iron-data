@@ -23,7 +23,7 @@ fortitude = "+3"
 reflex = "+3"
 will = "+1"
 melee = "2 slams +3 (1d4+1 plus bleed)"
-special_attacks = "1~breakage"
+special_attacks = "bleed 1~breakage"
 special_qualities = "camouflage"
 abilities = ["12", "15", "11", "-", "10", "8"]
 +++
@@ -36,9 +36,8 @@ Initiative: +2
 Size: medium
 Alignment: Neutral
 Perception: +0
-Senses: Scent
+Senses: Scent, Tremorsense 10 ft.
 Type: plant
-tremorsense: 10
 Experience points: 400
 :::
 
@@ -55,18 +54,17 @@ Ref: +3
 Will: +1
 Immune: mind-affecting effects
 Resist: electricity 5, fire 5
-Vulner: acid
+Weaknesses: vulnerable to acid
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 5 ft.
-Bleed: present
 Melee: 2 slams +3 (1d4+1 plus bleed)
 Reach: 10
 Space: 5
-Spec Att: 1, breakage
+Spec Att: bleed 1, breakage
 :::
 
 ### Statistics

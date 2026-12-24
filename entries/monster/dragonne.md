@@ -26,7 +26,7 @@ fortitude = "+9"
 reflex = "+9"
 will = "+4"
 melee = "bite +13 (1d8+5), 2 claws +13 (1d6+5)"
-special_attacks = "roar"
+special_attacks = "pounce~roar"
 abilities = ["21", "17", "17", "6", "12", "12"]
 +++
 
@@ -62,10 +62,9 @@ Will: +4
 ::: statblock
 Speed: 40 ft., fly 30 ft. (poor)
 Melee: bite +13 (1d8+5), 2 claws +13 (1d6+5)
-Pounce: present
 Reach: 10
 Space: 10
-Spec Att: roar
+Spec Att: pounce, roar
 :::
 
 ### Statistics

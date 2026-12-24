@@ -53,8 +53,7 @@ Hit points: 82 (11d8+33)
 Fort: +6
 Ref: +13
 Will: +6
-Defensive abilities: troop traits
-Evasion: present
+Defensive abilities: evasion, troop traits
 :::
 
 ### Offense

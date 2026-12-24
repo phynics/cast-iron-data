@@ -23,7 +23,7 @@ fortitude = "+17"
 reflex = "+12"
 will = "+7; +2 vs. poison"
 melee = "bite +20 (2d6+9/19-20), 2 talons +20 (1d8+9), tail barbs +18 (1d6+4 plus poison)"
-special_attacks = "poison"
+special_attacks = "poison~pounce"
 abilities = ["28", "15", "21", "2", "15", "6"]
 +++
 
@@ -59,11 +59,10 @@ Will: +7; +2 vs. poison
 ::: statblock
 Speed: 40 ft.
 Melee: bite +20 (2d6+9/19-20), 2 talons +20 (1d8+9), tail barbs +18 (1d6+4 plus poison)
-Pounce: present
 Reach: 10
 Reach P: 5 ft. with talons
 Space: 10
-Spec Att: poison
+Spec Att: poison, pounce
 :::
 
 ### Statistics

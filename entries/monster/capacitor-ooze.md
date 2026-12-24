@@ -33,13 +33,13 @@ _Electricity crackles and arcs from this undulating mass of orange slime._
 ::: statblock
 Challenge rating: 11
 aura: osmotic drain (10 ft., DC 25)
-blindsight: 120
 Initiative: -5
 Size: medium
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 12,800
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

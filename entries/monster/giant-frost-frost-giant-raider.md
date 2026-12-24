@@ -19,13 +19,13 @@ subtypes = ["cold", "giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "23/8/23"
-hp = "227~14d8+2d12+146~16"
+hp = "227 (16 HD; 14d8+2d12+146)"
 fortitude = "+22"
 reflex = "+5"
 will = "+10"
 melee = "+1 greataxe +27/+22/+17 (3d6+22/×3)"
 ranged = "rock +11 (1d8+21)"
-special_attacks = "rage (13 rounds/day)~rage powers (knockback)"
+special_attacks = "rage (13 rounds/day)~rage powers (knockback)~rock throwing (120 ft.)"
 special_qualities = "fast movement"
 abilities = ["39", "11", "28", "10", "16", "8"]
 +++
@@ -51,14 +51,13 @@ Armor class: 23
 Touch: 8
 Flat-footed: 23
 AC modifiers: +5 armor, +1 deflection, +10 natural, -2 rage, -1 size
-Hit points: 227 (14d8+2d12+146\~16)
+Hit points: 227 (16 HD; 14d8+2d12+146)
 Fort: +22
 Ref: +5
 Will: +10
 Immune: cold
-Rock Ct: present
-Uncanny dodge: present
-Vulner: fire
+Defensive abilities: rock catching, uncanny dodge
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -68,9 +67,8 @@ Speed: 50 ft.
 Melee: +1 greataxe +27/+22/+17 (3d6+22/×3)
 Ranged: rock +11 (1d8+21)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: rage (13 rounds/day), rage powers ([knockback](ref/ragepower/knockback))
+Spec Att: rage (13 rounds/day), rage powers ([knockback](ref/ragepower/knockback)), rock throwing (120 ft.)
 :::
 
 ### Tactics

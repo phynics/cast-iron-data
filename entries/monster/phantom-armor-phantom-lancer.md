@@ -23,6 +23,7 @@ reflex = "+5"
 will = "+6"
 melee = "mwk lance +9/+4 (1d8+4/×3)"
 ranged = "longbow +7/+2 (1d8/×3)"
+special_attacks = "trample (1d6+4, DC 17)"
 special_qualities = "armor rider, freeze"
 abilities = ["17", "15", "-", "7", "11", "18"]
 +++
@@ -49,7 +50,7 @@ Hit points: 76 (9d8+36)
 Fort: +7
 Ref: +5
 Will: +6
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Immune: [undead traits](ref/umr/undead-traits)
 :::
 
@@ -61,7 +62,7 @@ Melee: mwk lance +9/+4 (1d8+4/×3)
 Ranged: longbow +7/+2 (1d8/×3)
 Reach: 10
 Space: 10
-Trample: 1d6+4, DC 17
+Spec Att: trample (1d6+4, DC 17)
 :::
 
 ### Statistics

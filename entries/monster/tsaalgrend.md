@@ -26,7 +26,7 @@ fortitude = "+5"
 reflex = "+3"
 will = "+1"
 melee = "bite +5 (1d4+2 plus grab), 2 tendrils +3 (1d4+1 plus grab)"
-special_attacks = "spores"
+special_attacks = "grab (Medium)~spores"
 abilities = ["15", "15", "15", "3", "10", "8"]
 +++
 
@@ -57,17 +57,15 @@ Ref: +3
 Will: +1
 Immune: [plant traits](ref/umr/plant-traits)
 Resist: acid 5, electricity 5
-Vulner: fire
-Weaknesses: [light blindness](ref/umr/light-blindness)
+Weaknesses: [light blindness](ref/umr/light-blindness), vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft., climb 10 ft., fly 40 ft. (poor)
-Grab: Medium
 Melee: bite +5 (1d4+2 plus grab), 2 tendrils +3 (1d4+1 plus grab)
-Spec Att: spores
+Spec Att: grab (Medium), spores
 :::
 
 ### Statistics

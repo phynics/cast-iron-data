@@ -21,7 +21,7 @@ subtypes = ["aquatic"]
 size = "gargantuan"
 alignment = "lawful evil"
 ac = "33/15/24"
-hp = "300~24d8+192"
+hp = "300 (24d8+192); fast healing 10"
 fortitude = "+18"
 reflex = "+19"
 will = "+19"
@@ -52,11 +52,10 @@ Armor class: 33
 Touch: 15
 Flat-footed: 24
 AC modifiers: +4 armor, +9 Dex, +14 natural, -4 size
-Hit points: 300 (24d8+192)
+Hit points: 300 (24d8+192); [fast healing](ref/umr/fast-healing) 10
 Fort: +18
 Ref: +19
 Will: +19
-Fh: 10
 Immune: electricity, mind-affecting effects
 Resist: cold 20
 Sr: 29

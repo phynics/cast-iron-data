@@ -19,12 +19,13 @@ subtypes = ["cold", "giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "26/10/26"
-hp = "204~14d8+6d6+120~20"
+hp = "204 (20 HD; 14d8+6d6+120)"
 fortitude = "+17"
 reflex = "+8"
 will = "+11"
 melee = "mwk morningstar +21/+16/+11 (2d6+12) or 2 slams +20 (1d8+8 plus 1d6 cold)"
 ranged = "rock +12 (1d8+12 plus 1d6 cold)"
+special_attacks = "rock throwing (120 ft.)"
 special_qualities = "icewalker"
 abilities = ["26", "11", "22", "14", "14", "16"]
 +++
@@ -50,13 +51,13 @@ Armor class: 26
 Touch: 10
 Flat-footed: 26
 AC modifiers: +2 armor, +1 deflection, +10 natural, +4 shield, -1 size
-Hit points: 204 (14d8+6d6+120\~20)
+Hit points: 204 (20 HD; 14d8+6d6+120)
 Fort: +17
 Ref: +8
 Will: +11
 Immune: cold
-Rock Ct: present
-Vulner: fire
+Defensive abilities: rock catching
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -66,7 +67,7 @@ Speed: 40 ft.
 Melee: mwk morningstar +21/+16/+11 (2d6+12) or 2 slams +20 (1d8+8 plus 1d6 cold)
 Ranged: rock +12 (1d8+12 plus 1d6 cold)
 Reach: 10
-Rock Th: 120 ft.
+Spec Att: rock throwing (120 ft.)
 Space: 10
 :::
 

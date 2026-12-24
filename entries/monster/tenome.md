@@ -61,9 +61,8 @@ Weaknesses: obscuring grapple
 ### Offense
 
 ::: statblock
-Speed: 30 ft.
+Speed: 30 ft.; burst of speed
 Melee: bite +8 (1d6+2), 2 claws +8 (1d4+2 plus [grab](ref/umr/grab))
-Sp Extra: burst of speed
 Spec Att: bone drink, terrifying gaze
 :::
 

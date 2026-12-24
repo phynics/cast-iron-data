@@ -26,7 +26,7 @@ fortitude = "+5"
 reflex = "+4"
 will = "-2"
 melee = "tentacle +5 (1d4+4 plus pull)"
-special_attacks = "pit"
+special_attacks = "pit~pull (tentacle, 5 ft.)"
 special_qualities = "transparent"
 abilities = ["16", "16", "19", "2", "5", "1"]
 +++
@@ -36,13 +36,12 @@ their own accord._
 
 ::: statblock
 Challenge rating: 2
-blindsight: 60
 Initiative: +3
 Size: medium
 Alignment: Neutral
 Type: ooze
 Perception: +2
-Senses: Breach sense
+Senses: Blindsight 60 ft., Breach sense
 Experience points: 600
 :::
 
@@ -66,10 +65,9 @@ Weaknesses: breach vulnerability
 ::: statblock
 Speed: 10 ft.
 Melee: tentacle +5 (1d4+4 plus pull)
-Pull: tentacle, 5 ft.
 Reach: 10
 Space: 5
-Spec Att: pit
+Spec Att: pit, pull (tentacle, 5 ft.)
 :::
 
 ### Statistics

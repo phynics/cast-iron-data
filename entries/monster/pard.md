@@ -53,10 +53,8 @@ Fort: +5
 Ref: +11
 Will: +2; +4 vs. poison
 Dr: 5/magic
-Evasion: present
-Improved uncanny dodge: present
+Defensive abilities: evasion, improved uncanny dodge, uncanny dodge
 Resist: electricity 10, fire 10
-Uncanny dodge: present
 :::
 
 ### Offense

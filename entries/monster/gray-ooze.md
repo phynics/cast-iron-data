@@ -23,7 +23,7 @@ fortitude = "+9"
 reflex = "-4"
 will = "-4"
 melee = "slam +6 (1d6+4 plus 1d6 acid and grab)"
-special_attacks = "acid"
+special_attacks = "acid~constrict (1d6+1 plus 1d6 acid)"
 special_qualities = "transparent"
 abilities = ["16", "1", "26", "-", "1", "1"]
 +++
@@ -33,13 +33,13 @@ more as a terrible pseudopod lashes out._
 
 ::: statblock
 Challenge rating: 4
-blindsight: 60
 Initiative: -5
 Size: medium
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 1,200
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -60,9 +60,8 @@ Immune: cold, fire, [ooze traits](ref/umr/ooze-traits)
 
 ::: statblock
 Speed: 10 ft.
-Constrict: 1d6+1 plus 1d6 acid
 Melee: slam +6 (1d6+4 plus 1d6 acid and [grab](ref/umr/grab))
-Spec Att: acid
+Spec Att: acid, constrict (1d6+1 plus 1d6 acid)
 :::
 
 ### Statistics

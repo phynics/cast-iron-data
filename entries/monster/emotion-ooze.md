@@ -33,13 +33,13 @@ _This viscous blob of brightly colored goo quivers and pulses in a curious manne
 ::: statblock
 Challenge rating: 6
 aura: emotion (DC 20)
-blindsense: 120
 Initiative: -3
 Size: medium
 Alignment: Neutral
 Type: ooze
 Perception: +2
 Experience points: 2,400
+Senses: Blindsense 120 ft.
 :::
 
 ### Defense
@@ -53,7 +53,7 @@ Hit points: 76 (9d8+36)
 Fort: +13
 Ref: +6
 Will: +11
-Amorph: present
+Defensive abilities: amorphous
 Immune: mind-affecting effects, [ooze traits](ref/umr/ooze-traits)
 :::
 

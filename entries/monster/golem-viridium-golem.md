@@ -23,6 +23,7 @@ fortitude = "+9"
 reflex = "+14"
 will = "+9"
 melee = "sword +38 (4d6+12/19-20 plus bleed and disease), shield +38 (4d6+12/×3 plus disease and stun), 2 slams +38 (2d6+12 plus disease)"
+special_attacks = "bleed (4d6)"
 abilities = ["35", "20", "-", "-", "11", "1"]
 +++
 
@@ -59,7 +60,7 @@ Immune: [construct traits](ref/umr/construct-traits), magic
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 4d6
+Spec Att: bleed (4d6)
 Melee: sword +38 (4d6+12/19-20 plus bleed and disease), shield +38 (4d6+12/×3 plus disease and stun), 2 slams +38 (2d6+12 plus disease)
 Reach: 15
 Space: 15

@@ -55,15 +55,14 @@ Hit points: 52 (7d8+21)
 Fort: +5
 Ref: +7
 Will: +6
-Defensive abilities: rejuvenation
+Defensive abilities: incorporeal, rejuvenation
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 30 ft., fly 30 ft. (perfect), (while corporeal)
+Speed: 30 ft., fly 30 ft. (perfect) (while corporeal)
 Melee: incorporeal touch +10 (4d6 plus despair) or 2 bites +10 (1d10+5 plus despair) (while corporeal)
 Spec Att: despair
 :::

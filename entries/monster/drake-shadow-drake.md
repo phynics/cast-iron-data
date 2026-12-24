@@ -56,8 +56,7 @@ Ref: +8
 Will: +4
 Defensive abilities: shadow blend
 Immune: cold, paralysis, and sleep
-Vulner: fire
-Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
+Weaknesses: [light sensitivity](ref/umr/light-sensitivity), vulnerable to fire
 :::
 
 ### Offense

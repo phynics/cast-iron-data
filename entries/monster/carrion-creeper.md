@@ -37,9 +37,8 @@ Initiative: +7
 Size: large
 Alignment: Neutral
 Perception: +9
-Senses: Low-light vision
+Senses: Low-light vision, Tremorsense 30 ft.
 Type: plant
-tremorsense: 30
 Experience points: 9,600
 :::
 
@@ -62,7 +61,7 @@ Immune: [plant traits](ref/umr/plant-traits)
 ::: statblock
 Speed: 30 ft., climb 30 ft.
 Melee: 4 vines +17 (2d6+4/19-20 plus [grab](ref/umr/grab))
-Reach: 10
+Reach: 15
 Space: 10
 Spec Att: brutal pull, efficient grappler, whirlwind of thorns
 :::

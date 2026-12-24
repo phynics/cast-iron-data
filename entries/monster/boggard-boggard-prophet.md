@@ -19,7 +19,7 @@ subtypes = ["boggard"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "13/10/13"
-hp = "59~3d8+4d6+32~7"
+hp = "59 (7 HD; 3d8+4d6+32)"
 fortitude = "+8"
 reflex = "+2"
 will = "+5; +2 vs. poison"
@@ -51,7 +51,7 @@ Armor class: 13
 Touch: 10
 Flat-footed: 13
 AC modifiers: +1 deflection, -1 Dex, +3 natural
-Hit points: 59 (3d8+4d6+32\~7)
+Hit points: 59 (7 HD; 3d8+4d6+32)
 Fort: +8
 Ref: +2
 Will: +5; +2 vs. poison

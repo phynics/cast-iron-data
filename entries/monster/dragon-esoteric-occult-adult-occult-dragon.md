@@ -23,6 +23,7 @@ fortitude = "+13"
 reflex = "+9"
 will = "+14"
 melee = "bite +18 (2d6+10), 2 claws +18 (1d8+7), 2 wings +16 (1d6+3), tail slap +16 (1d8+10)"
+special_attacks = "breath weapon (40-ft. cone, DC 21, 12d6 cold or fire)"
 special_qualities = "change shape"
 abilities = ["24", "12", "21", "20", "18", "17"]
 +++
@@ -59,7 +60,7 @@ Sr: 21
 
 ::: statblock
 Speed: 40 ft., fly 200 ft. (poor)
-Br Weap: 40-ft. cone, DC 21, 12d6 cold or fire
+Spec Att: breath weapon (40-ft. cone, DC 21, 12d6 cold or fire)
 Melee: bite +18 (2d6+10), 2 claws +18 (1d8+7), 2 wings +16 (1d6+3), tail slap +16 (1d8+10)
 Reach: 5
 Reach P: 10 ft. with bite

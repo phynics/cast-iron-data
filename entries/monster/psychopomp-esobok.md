@@ -26,7 +26,7 @@ fortitude = "+6"
 reflex = "+4"
 will = "+6"
 melee = "bite +6 (1d6+2 plus grab), 2 claws +6 (1d4+2)"
-special_attacks = "wrench spirit"
+special_attacks = "pounce~wrench spirit"
 special_qualities = "spirit touch"
 abilities = ["14", "17", "14", "5", "14", "15"]
 +++
@@ -67,8 +67,7 @@ Resist: cold 10, electricity 10
 ::: statblock
 Speed: 40 ft.
 Melee: bite +6 (1d6+2 plus [grab](ref/umr/grab)), 2 claws +6 (1d4+2)
-Pounce: present
-Spec Att: wrench spirit
+Spec Att: pounce, wrench spirit
 :::
 
 ::: statblock

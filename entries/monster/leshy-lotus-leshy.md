@@ -62,10 +62,9 @@ Immune: electricity, [plant traits](ref/umr/plant-traits), sonic
 ### Offense
 
 ::: statblock
-Speed: 30 ft.
+Speed: 30 ft.; lily pad stride
 Melee: slam +8 (1d4)
 Ranged: seed spray +8 (1d3 nonlethal/×3 plus dream pollen)
-Sp Extra: lily pad stride
 Spec Att: dream pollen, seed spray
 :::
 

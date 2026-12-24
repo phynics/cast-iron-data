@@ -17,13 +17,13 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "chaotic neutral"
 ac = "24/10/21"
-hp = "171~10d10+1d12+110~11"
+hp = "171 (11 HD; 10d10+1d12+110)"
 fortitude = "+15"
 reflex = "+11"
 will = "+13"
 melee = "+1 greatclub +20/+15/+10 (1d10+14), 2 claws +15 (1d8+5 plus grab), sting +15 (1d6+5 plus poison)"
 ranged = "throwing axe +13/+8/+3 (1d6+9)"
-special_attacks = "poison (DC 24)~rage (11 rounds/day)"
+special_attacks = "constrict (1d6+5)~poison (DC 24)~rage (11 rounds/day)"
 special_qualities = "fast movement, scorpion empathy +11, undersized weapons"
 abilities = ["28", "17", "29", "8", "16", "11"]
 +++
@@ -40,8 +40,7 @@ Initiative: +7
 Size: large
 Type: Monstrous humanoid
 Perception: +18
-Senses: Darkvision 60 ft.
-tremorsense: 30
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Experience points: 6,400
 :::
 
@@ -52,7 +51,7 @@ Armor class: 24
 Touch: 10
 Flat-footed: 21
 AC modifiers: +5 armor, +3 Dex, +9 natural, -2 rage, -1 size
-Hit points: 171 (10d10+1d12+110\~11)
+Hit points: 171 (11 HD; 10d10+1d12+110)
 Fort: +15
 Ref: +11
 Will: +13
@@ -62,12 +61,11 @@ Will: +13
 
 ::: statblock
 Speed: 45 ft.
-Constrict: 1d6+5
 Melee: +1 greatclub +20/+15/+10 (1d10+14), 2 claws +15 (1d8+5 plus [grab](ref/umr/grab)), sting +15 (1d6+5 plus poison)
 Ranged: throwing axe +13/+8/+3 (1d6+9)
 Reach: 10
 Space: 10
-Spec Att: poison (DC 24), rage (11 rounds/day)
+Spec Att: constrict (1d6+5), poison (DC 24), rage (11 rounds/day)
 :::
 
 ::: statblock

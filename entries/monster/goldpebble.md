@@ -25,6 +25,7 @@ reflex = "+8"
 will = "+3"
 melee = "bite +10 (1d8+5 plus grab and poison), tail slap +5 (1d8+2)"
 special_attacks = "chilling currents"
+special_qualities = "amphibious"
 abilities = ["21", "16", "17", "9", "12", "14"]
 +++
 
@@ -38,9 +39,8 @@ Size: large
 Type: Magical beast
 Alignment: Neutral
 Perception: +6
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense
 Subtype: Aquatic
-Tremorsense: present
 Experience points: 1,600
 :::
 
@@ -78,6 +78,7 @@ Combat maneuver defense: 25 (can't be tripped)
 Feats: Improved Initiative, Skill Focus (Stealth), Stealthy
 Skills: Escape Artist +5, Perception +6, Stealth +9, Swim +18
 Languages: Common (can't speak)
+Special qualities: amphibious
 :::
 
 ### Ecology

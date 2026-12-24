@@ -33,7 +33,7 @@ _An ape-like head with demonic features cast in black iron sits on six segmented
 ::: statblock
 Challenge rating: 5
 Type: construct
-Initiative: +9
+Initiative: +8
 Alignment: Neutral
 Perception: +5
 Senses: Darkvision 60 ft., Detect magic, Low-light vision

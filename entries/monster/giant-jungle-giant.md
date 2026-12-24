@@ -55,9 +55,8 @@ Hit points: 127 (15d8+60)
 Fort: +9
 Ref: +13
 Will: +7
-Defensive abilities: spell storing, warding tattoos
+Defensive abilities: rock catching, spell storing, warding tattoos
 Immune: disease, poison
-Rock Ct: present
 :::
 
 ### Offense

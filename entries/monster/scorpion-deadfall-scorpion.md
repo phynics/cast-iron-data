@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+5"
 will = "+5"
 melee = "2 claws +13 (1d8+8 plus grab), sting +13 (1d8+8 plus poison)"
-special_attacks = "sudden strike"
+special_attacks = "constrict (1d8+8)~sudden strike"
 abilities = ["27", "15", "20", "-", "14", "2"]
 +++
 
@@ -36,8 +36,7 @@ Size: huge
 Initiative: +2
 Alignment: Neutral
 Perception: +6
-Senses: Darkvision 60 ft.
-tremorsense: 60
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Type: vermin
 Experience points: 4,800
 :::
@@ -60,11 +59,10 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 50 ft.
-Constrict: 1d8+8
 Melee: 2 claws +13 (1d8+8 plus [grab](ref/umr/grab)), sting +13 (1d8+8 plus poison)
 Reach: 15
 Space: 15
-Spec Att: sudden strike
+Spec Att: constrict (1d8+8), sudden strike
 :::
 
 ### Statistics

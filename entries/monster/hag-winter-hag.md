@@ -27,6 +27,7 @@ fortitude = "+8"
 reflex = "+8"
 will = "+8"
 melee = "+2 frost quarterstaff +15/+10 (1d6+6 plus 1d6 cold) or 2 claws +13 (1d4+3)"
+special_attacks = "breath weapon (30-ft. cone, 4d6 cold and blinded for 1d6 rounds, Reflex DC 18 partial, usable every 1d4 round)"
 special_qualities = "ice staff, icewalking"
 abilities = ["17", "13", "16", "16", "13", "18"]
 +++
@@ -60,14 +61,14 @@ Will: +8
 Dr: 10/magic
 Immune: cold
 Sr: 18
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Br Weap: 30-ft. cone, 4d6 cold and blinded for 1d6 rounds, Reflex DC 18 partial, usable every 1d4 round
+Spec Att: breath weapon (30-ft. cone, 4d6 cold and blinded for 1d6 rounds, Reflex DC 18 partial, usable every 1d4 round)
 Melee: +2 [frost](ref/magic-enh/frost) quarterstaff +15/+10 (1d6+6 plus 1d6 cold) or 2 claws +13 (1d4+3)
 :::
 

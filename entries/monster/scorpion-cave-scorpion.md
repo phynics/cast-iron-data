@@ -23,6 +23,7 @@ fortitude = "+4"
 reflex = "+1"
 will = "+1"
 melee = "2 claws +2 (1d4), sting +2 (1d4 plus poison)"
+special_attacks = "rend (2 claws, 2d4)"
 abilities = ["11", "10", "13", "-", "10", "2"]
 +++
 
@@ -35,8 +36,7 @@ Initiative: +0
 Size: medium
 Alignment: Neutral
 Perception: +4
-Senses: Darkvision 60 ft.
-tremorsense: 60
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Type: vermin
 Experience points: 400
 :::
@@ -60,7 +60,7 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 60 ft., climb 40 ft.
 Melee: 2 claws +2 (1d4), sting +2 (1d4 plus poison)
-Rend: 2 claws, 2d4
+Spec Att: rend (2 claws, 2d4)
 :::
 
 ### Statistics

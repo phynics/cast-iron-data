@@ -22,6 +22,7 @@ fortitude = "+9"
 reflex = "+6"
 will = "+5"
 melee = "bite +10 (2d8+9)"
+special_attacks = "capsize (DC 25)"
 special_qualities = "hold breath"
 abilities = ["22", "13", "19", "2", "12", "6"]
 +++
@@ -57,7 +58,7 @@ Will: +5
 
 ::: statblock
 Speed: 15 ft., swim 50 ft.
-Capsize: 25
+Spec Att: capsize (DC 25)
 Melee: bite +10 (2d8+9)
 Reach: 10
 Space: 15

@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+6"
 will = "+7"
 melee = "bite +13 (1d8+9), 2 claws +13 (1d6+6), 2 wings +11 (1d4+3)"
+special_attacks = "breath weapon (30-ft. cone, DC 18, 6d6 acid)"
 abilities = ["23", "13", "20", "12", "14", "15"]
 +++
 
@@ -60,7 +61,7 @@ Sr: 17
 
 ::: statblock
 Speed: 60 ft., fly 150 ft. (average)
-Br Weap: 30-ft. cone, DC 18, 6d6 acid
+Spec Att: breath weapon (30-ft. cone, DC 18, 6d6 acid)
 Melee: bite +13 (1d8+9), 2 claws +13 (1d6+6), 2 wings +11 (1d4+3)
 Reach: 5
 Reach P: 10 ft. with bite

@@ -23,7 +23,7 @@ fortitude = "+3"
 reflex = "+6"
 will = "+3"
 melee = "bite +15 (2d4+7 plus grab), slam +15 (2d6+7)"
-special_attacks = "stir crazy"
+special_attacks = "stir crazy~swallow whole (1d2 Wisdom damage, AC 15, 9 hp)~trample (2d6+10, DC 22)"
 abilities = ["25", "17", "-", "-", "11", "16"]
 +++
 
@@ -52,9 +52,8 @@ Hit points: 95 (10d10+40)
 Fort: +3
 Ref: +6
 Will: +3
-Defensive abilities: dancing
+Defensive abilities: dancing evasion
 Dr: 5/adamantine
-Evasion: present
 Immune: acid, cold, [construct traits](ref/umr/construct-traits), magic
 :::
 
@@ -65,9 +64,7 @@ Speed: 30 ft.
 Melee: bite +15 (2d4+7 plus [grab](ref/umr/grab)), slam +15 (2d6+7)
 Reach: 15
 Space: 15
-Spec Att: stir crazy
-Swallow: 1d2 Wisdom damage, AC 15, 9 hp
-Trample: 2d6+10, DC 22
+Spec Att: stir crazy, swallow whole (1d2 Wisdom damage, AC 15, 9 hp), trample (2d6+10, DC 22)
 :::
 
 ### Statistics

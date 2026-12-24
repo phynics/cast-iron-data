@@ -23,6 +23,7 @@ fortitude = "+4"
 reflex = "+3"
 will = "+1"
 melee = "bite +1 (1d3), 2 claws +1 (1d2)"
+special_attacks = "blood rage"
 abilities = ["10", "13", "15", "2", "12", "6"]
 +++
 
@@ -57,7 +58,7 @@ Will: +1
 
 ::: statblock
 Speed: 30 ft., burrow 10 ft.
-Blood Rage: present
+Spec Att: blood rage
 Melee: bite +1 (1d3), 2 claws +1 (1d2)
 :::
 

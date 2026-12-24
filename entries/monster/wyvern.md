@@ -23,6 +23,7 @@ fortitude = "+9"
 reflex = "+6"
 will = "+8"
 melee = "sting +10 melee (1d6+4 plus poison), bite +10 melee (2d6+4 plus grab), 2 wings +5 (1d6+2)"
+special_attacks = "rake (2 talons +10, 1d6+4)"
 abilities = ["19", "12", "18", "7", "12", "9"]
 +++
 
@@ -61,6 +62,7 @@ Speed: 20 ft., fly 60 ft. (poor)
 Melee: sting +10 melee (1d6+4 plus poison), bite +10 melee (2d6+4 plus [grab](ref/umr/grab)), 2 wings +5 (1d6+2)
 Reach: 5
 Space: 10
+Spec Att: rake (2 talons +10, 1d6+4)
 :::
 
 ### Statistics

@@ -24,6 +24,7 @@ reflex = "+7"
 will = "+2"
 melee = "slam +24 (4d6+19 plus 4d6 electricity, 4d6 fire, and grab)"
 ranged = "1d4 plasma rays +11 touch (4d6 electricity plus 4d6 fire)"
+special_attacks = "constrict (4d6+19 plus 4d6 electricity and 4d6 fire)~engulf (DC 33, 4d6 electricity plus 4d6 fire)"
 special_qualities = "no breath"
 abilities = ["36", "11", "24", "-", "1", "1"]
 +++
@@ -34,13 +35,13 @@ lashes out with tendrils of blue light._
 ::: statblock
 Challenge rating: 16
 aura: magnetic pulse (30 ft., DC 27)
-blindsight: 60
 Size: gargantuan
 Initiative: +0
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 76,800
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -57,15 +58,14 @@ Will: +2
 Dr: 15/-
 Immune: acid, electricity, fire, bludgeoning and piercing damage, [ooze traits](ref/umr/ooze-traits)
 Resist: cold 30
-Split: slashing or sonic, 46 hp
+Defensive abilities: split (slashing or sonic, 46 hp)
 :::
 
 ### Offense
 
 ::: statblock
 Speed: fly 30 ft. (perfect)
-Constrict: 4d6+19 plus 4d6 electricity and 4d6 fire
-Engulf: DC 33, 4d6 electricity plus 4d6 fire
+Spec Att: constrict (4d6+19 plus 4d6 electricity and 4d6 fire), engulf (DC 33, 4d6 electricity plus 4d6 fire)
 Melee: slam +24 (4d6+19 plus 4d6 electricity, 4d6 fire, and [grab](ref/umr/grab))
 Ranged: 1d4 plasma rays +11 touch (4d6 electricity plus 4d6 fire)
 Reach: 20

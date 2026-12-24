@@ -19,13 +19,13 @@ subtypes = ["devil", "evil", "extraplanar", "lawful"]
 size = "medium"
 alignment = "lawful evil"
 ac = "27/15/22"
-hp = "162~13d10+91"
+hp = "162 (13d10+91); regeneration 5 (good weapons, good spells, rust)"
 fortitude = "+15"
 reflex = "+13"
 will = "+10"
 melee = "2 slams +19 (1d8+6), 2 wings +19 (2d6+6/17-20 plus bleed and disease)"
 ranged = "4 iron feathers +18 (1d6+6/19-20 plus disease)"
-special_attacks = "disease~iron feathers~slashing wings~vainglorious whispers"
+special_attacks = "bleed (1d4)~disease~iron feathers~slashing wings~vainglorious whispers"
 special_qualities = "slashing wings"
 abilities = ["23", "20", "24", "18", "19", "21"]
 +++
@@ -52,13 +52,12 @@ Armor class: 27
 Touch: 15
 Flat-footed: 22
 AC modifiers: +5 Dex, +12 natural
-Hit points: 162 (13d10+91)
+Hit points: 162 (13d10+91); [regeneration](ref/umr/regeneration) 5 (good weapons, good spells, rust)
 Fort: +15
 Ref: +13
 Will: +10
 Dr: 10/good
 Immune: fire, poison
-Regen: 5 (good weapons, good spells, rust)
 Resist: acid 10, cold 10
 Sr: 23
 Weaknesses: metallic
@@ -68,10 +67,9 @@ Weaknesses: metallic
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-Bleed: 1d4
 Melee: 2 slams +19 (1d8+6), 2 wings +19 (2d6+6/17-20 plus bleed and disease)
 Ranged: 4 iron feathers +18 (1d6+6/19-20 plus disease)
-Spec Att: disease, iron feathers, slashing wings, vainglorious whispers
+Spec Att: bleed (1d4), disease, iron feathers, slashing wings, vainglorious whispers
 :::
 
 ::: statblock

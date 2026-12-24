@@ -24,7 +24,7 @@ reflex = "+3"
 will = "+13"
 melee = "+1 falchion +15/+10 (2d4+7/18-20), +1 spear +14/+9 (1d8+5/×3)"
 ranged = "+1 spear +9 (1d8+5/×3)"
-special_attacks = "might of the gods (+11, 11 rounds/day)~scythe of evil (5 rounds, 1/day)"
+special_attacks = "channel negative energy (7/day, DC 17, 6d6)~might of the gods (+11, 11 rounds/day)~scythe of evil (5 rounds, 1/day)"
 abilities = ["18", "8", "14", "8", "16", "14"]
 +++
 
@@ -60,10 +60,9 @@ Dr: 10/adamantine (110 hp)
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: 7/day, DC 17, 6d6
 Melee: +1 falchion +15/+10 (2d4+7/18-20), +1 spear +14/+9 (1d8+5/×3)
 Ranged: +1 spear +9 (1d8+5/×3)
-Spec Att: might of the gods (+11, 11 rounds/day), scythe of evil (5 rounds, 1/day)
+Spec Att: channel negative energy (7/day, DC 17, 6d6), might of the gods (+11, 11 rounds/day), scythe of evil (5 rounds, 1/day)
 :::
 
 ::: statblock

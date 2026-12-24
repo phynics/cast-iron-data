@@ -26,6 +26,7 @@ fortitude = "+4"
 reflex = "+4"
 will = "+4"
 melee = "2 claws +18 (1d6+10/19-20 plus bleed)"
+special_attacks = "bleed (1d6)"
 special_qualities = "aquatic reconstruction, powerful blows (slam)"
 abilities = ["24", "11", "-", "-", "11", "1"]
 +++
@@ -63,7 +64,7 @@ Immune: [construct traits](ref/umr/construct-traits), magic
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1d6
+Spec Att: bleed (1d6)
 Melee: 2 claws +18 (1d6+10/19-20 plus bleed)
 Reach: 10
 Space: 10

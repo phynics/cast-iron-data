@@ -27,6 +27,7 @@ fortitude = "+9"
 reflex = "+9"
 will = "+4"
 melee = "bite +12 (2d6+5), claw +12 (1d8+5/19-20 plus grab)"
+special_attacks = "rake (2 claws +12, 1d4+5)"
 special_qualities = "amphibious, tenacious grapple, voice mimicry"
 abilities = ["20", "17", "17", "9", "14", "16"]
 +++
@@ -64,7 +65,7 @@ Will: +4
 ::: statblock
 Speed: 30 ft., swim 50 ft.
 Melee: bite +12 (2d6+5), claw +12 (1d8+5/19-20 plus [grab](ref/umr/grab))
-Rake: 2 claws +12, 1d4+5
+Spec Att: rake (2 claws +12, 1d4+5)
 Reach: 5
 Reach P: 10 ft. with tail
 Space: 10

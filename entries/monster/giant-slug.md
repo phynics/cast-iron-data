@@ -33,13 +33,13 @@ tastes the air for prey._
 
 ::: statblock
 Challenge rating: 8
-blindsight: 60
 Size: huge
 Initiative: -4
 Alignment: Neutral
 Perception: +0
 Type: vermin
 Experience points: 4,800
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

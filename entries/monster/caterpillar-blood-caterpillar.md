@@ -23,7 +23,7 @@ fortitude = "+7"
 reflex = "+1"
 will = "+1"
 melee = "bite +8 (2d6+6), bristles +3 (1d8+3 plus poison)"
-special_attacks = "poison"
+special_attacks = "poison~web (+2 ranged, DC 15, 5 hp)"
 special_qualities = "compression"
 abilities = ["22", "11", "17", "-", "11", "2"]
 +++
@@ -63,8 +63,7 @@ Speed: 30 ft., climb 30 ft.
 Melee: bite +8 (2d6+6), bristles +3 (1d8+3 plus poison)
 Reach: 10
 Space: 10
-Spec Att: poison
-Web: +2 ranged, DC 15, 5 hp
+Spec Att: poison, web (+2 ranged, DC 15, 5 hp)
 :::
 
 ### Statistics

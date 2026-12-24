@@ -26,6 +26,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+1"
 melee = "bite +3 (1d3-2 plus bleed 1)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "scroll use"
 abilities = ["6", "15", "13", "12", "10", "13"]
 +++
@@ -55,7 +56,7 @@ Hit points: 19 (3d10+3)
 Fort: +4
 Ref: +5
 Will: +1
-Evasion: present
+Defensive abilities: evasion
 Immune: disease, poison
 :::
 
@@ -65,7 +66,7 @@ Immune: disease, poison
 Speed: 30 ft., burrow 10 ft., climb 20 ft., swim 30 ft.
 Melee: bite +3 (1d3-2 plus bleed 1)
 Reach: 0
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 Space: 2-1/2
 :::
 

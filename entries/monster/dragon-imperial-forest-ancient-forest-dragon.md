@@ -24,7 +24,7 @@ fortitude = "+22"
 reflex = "+13"
 will = "+21"
 melee = "bite +35 (4d6+19/19-20), 2 claws +35 (2d8+13), gore +34 (2d8+19), tail slap +32 (2d8+19)"
-special_attacks = "crush (DC 32, 2d8+19)~destructive crush~tail sweep (2d6+19, DC 35)"
+special_attacks = "breath weapon (60-ft. cone, 20d6 piercing damage, DC 32)~crush (DC 32, 2d8+19)~destructive crush~tail sweep (2d6+19, DC 35)"
 special_qualities = "change shape, sound imitation, woodland stride"
 abilities = ["37", "8", "26", "20", "21", "20"]
 +++
@@ -37,9 +37,8 @@ Type: dragon
 Size: gargantuan
 Initiative: +3
 Perception: +33
-Senses: Dragon senses
+Senses: Dragon senses, Tremorsense 60 ft.
 Subtype: Earth
-tremorsense: 60
 Experience points: 204,800
 :::
 
@@ -63,12 +62,11 @@ Sr: 30
 
 ::: statblock
 Speed: 40 ft., burrow 20 ft., climb 30 ft., fly 250 ft. (clumsy)
-Br Weap: 60-ft. cone, 20d6 piercing damage, DC 32
 Melee: bite +35 (4d6+19/19-20), 2 claws +35 (2d8+13), gore +34 (2d8+19), tail slap +32 (2d8+19)
 Reach: 15
 Reach P: 20 ft. with bite and gore
 Space: 20
-Spec Att: crush (DC 32, 2d8+19), destructive crush, tail sweep (2d6+19, DC 35)
+Spec Att: breath weapon (60-ft. cone, 20d6 piercing damage, DC 32), crush (DC 32, 2d8+19), destructive crush, tail sweep (2d6+19, DC 35)
 :::
 
 ::: statblock

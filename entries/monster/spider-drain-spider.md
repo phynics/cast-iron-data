@@ -36,9 +36,8 @@ Challenge rating: 1/4
 Initiative: +2
 Alignment: Neutral
 Perception: +0
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Size: tiny
-tremorsense: 60
 Type: vermin
 Experience points: 100
 :::

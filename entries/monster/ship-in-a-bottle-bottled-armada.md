@@ -23,6 +23,7 @@ fortitude = "+2"
 reflex = "+7"
 will = "+4"
 melee = "swarm (2d6+4 plus distraction)"
+special_attacks = "distraction (DC 16)"
 special_qualities = "shatter swarm"
 abilities = ["16", "17", "-", "5", "14", "15"]
 +++
@@ -61,7 +62,7 @@ Immune: [construct traits](ref/umr/construct-traits)
 
 ::: statblock
 Speed: fly 40 ft. (perfect)
-Distraction: 16
+Spec Att: distraction (DC 16)
 Melee: swarm (2d6+4 plus distraction)
 :::
 

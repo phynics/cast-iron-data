@@ -32,13 +32,12 @@ interrupted by transparent membranes showing dark fluid within._
 
 ::: statblock
 Challenge rating: 6
-blindsense: 60
 Initiative: +0
 Size: medium
 Alignment: Neutral
 Type: outsider
 Perception: +18
-Senses: Thoughtsense
+Senses: Blindsense 60 ft., Thoughtsense
 Subtype: Extraplanar
 Experience points: 2,400
 :::

@@ -18,7 +18,7 @@ subtypes = ["cold", "oni", "giant", "native", "shapechanger"]
 size = "large"
 alignment = "chaotic evil"
 ac = "27/12/24"
-hp = "200~16d10+112"
+hp = "200 (16d10+112); regeneration 5 (fire or acid)"
 fortitude = "+17"
 reflex = "+7"
 will = "+12"
@@ -51,14 +51,13 @@ Armor class: 27
 Touch: 12
 Flat-footed: 24
 AC modifiers: +4 armor, +2 Dex, +1 dodge, +11 natural, -1 size
-Hit points: 200 (16d10+112)
+Hit points: 200 (16d10+112); [regeneration](ref/umr/regeneration) 5 (fire or acid)
 Fort: +17
 Ref: +7
 Will: +12
 Immune: cold
-Regen: 5 (fire or acid)
 Sr: 25
-Vulner: fire
+Weaknesses: vulnerability to fire
 :::
 
 ### Offense

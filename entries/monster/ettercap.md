@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+4"
 will = "+6"
 melee = "bite +5 (1d6+2 plus poison) and 2 claws +5 (1d4+2)"
-special_attacks = "traps"
+special_attacks = "traps~web (+6 ranged, DC 15, hp 4)"
 special_qualities = "spider empathy +7"
 abilities = ["14", "17", "17", "6", "15", "8"]
 +++
@@ -60,8 +60,7 @@ Will: +6
 ::: statblock
 Speed: 30 ft., climb 30 ft.
 Melee: bite +5 (1d6+2 plus poison) and 2 claws +5 (1d4+2)
-Spec Att: traps
-Web: +6 ranged, DC 15, hp 4
+Spec Att: traps, web (+6 ranged, DC 15, hp 4)
 :::
 
 ### Statistics

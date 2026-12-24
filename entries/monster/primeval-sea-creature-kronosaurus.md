@@ -22,6 +22,7 @@ fortitude = "+15"
 reflex = "+9"
 will = "+7"
 melee = "bite +19 (3d8+19/19-20 plus grab)"
+special_attacks = "swallow whole (3d6+12 damage, AC 18, 13 hp)"
 abilities = ["36", "13", "24", "2", "13", "9"]
 +++
 
@@ -59,7 +60,7 @@ Speed: swim 60 ft.
 Melee: bite +19 (3d8+19/19-20 plus [grab](ref/umr/grab))
 Reach: 20
 Space: 20
-Swallow: 3d6+12 damage, AC 18, 13 hp
+Spec Att: swallow whole (3d6+12 damage, AC 18, 13 hp)
 :::
 
 ### Statistics

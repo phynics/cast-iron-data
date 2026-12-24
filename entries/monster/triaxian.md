@@ -25,6 +25,7 @@ reflex = "+4"
 will = "+2"
 melee = "lance +2 (1d8+1/×3) or longsword +2 (1d8+1/19-20)"
 ranged = "composite longbow +3 (1d8+1/×3)"
+special_attacks = "favored enemy (dragons +2)"
 special_qualities = "seasoned, track +1, wild empathy +0"
 abilities = ["13", "14", "15", "10", "14", "8"]
 +++
@@ -64,7 +65,7 @@ Will: +2
 
 ::: statblock
 Speed: 20 ft.
-Fav En: dragons +2
+Spec Att: favored enemy (dragons +2)
 Melee: lance +2 (1d8+1/×3) or longsword +2 (1d8+1/19-20)
 Ranged: composite longbow +3 (1d8+1/×3)
 :::

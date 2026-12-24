@@ -52,9 +52,8 @@ Hit points: 65 (10d6+30)
 Fort: +6
 Ref: +12
 Will: +8
-Defensive abilities: cut in with care, elegant maneuvers
+Defensive abilities: cut in with care, elegant maneuvers, evasion
 Dr: 5/cold iron
-Evasion: present
 :::
 
 ### Offense

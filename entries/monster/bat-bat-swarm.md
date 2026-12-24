@@ -24,7 +24,7 @@ fortitude = "+3"
 reflex = "+7"
 will = "+3"
 melee = "swarm (1d6)"
-special_attacks = "wounding"
+special_attacks = "distraction (DC 11)~wounding"
 special_qualities = "swarm traits"
 abilities = ["3", "15", "11", "2", "14", "4"]
 +++
@@ -35,12 +35,11 @@ all of them hungry for blood._
 ::: statblock
 Challenge rating: 2
 Type: animal
-blindsense: 20
 Size: diminutive
 Initiative: +2
 Alignment: Neutral
 Perception: +15
-Senses: Low-light vision
+Senses: Blindsense 20 ft., Low-light vision
 Subtype: Swarm
 Experience points: 600
 :::
@@ -64,11 +63,10 @@ Immune: weapon damage
 
 ::: statblock
 Speed: 5 ft., fly 40 ft. (good)
-Distraction: 11
 Melee: swarm (1d6)
 Reach: 0
 Space: 10
-Spec Att: wounding
+Spec Att: distraction (DC 11), wounding
 :::
 
 ### Statistics

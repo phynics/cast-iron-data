@@ -23,6 +23,7 @@ fortitude = "+2"
 reflex = "+11"
 will = "+6"
 melee = "short sword +10 (1d4-1/19-20)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "poison use"
 abilities = ["8", "24", "13", "15", "15", "14"]
 +++
@@ -52,10 +53,8 @@ Hit points: 18 (4d6+4)
 Fort: +2
 Ref: +11
 Will: +6
-Defensive abilities: natural invisibility, supernatural speed
+Defensive abilities: evasion, natural invisibility, supernatural speed, uncanny dodge
 Dr: 5/cold iron
-Evasion: present
-Uncanny dodge: present
 Weaknesses: slow susceptibility
 :::
 
@@ -64,7 +63,7 @@ Weaknesses: slow susceptibility
 ::: statblock
 Speed: 120 ft.
 Melee: short sword +10 (1d4-1/19-20)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ::: statblock

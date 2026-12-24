@@ -24,7 +24,7 @@ fortitude = "+14"
 reflex = "+12"
 will = "+11"
 melee = "4 claws +20 (1d6+7), gore +20 (1d8+7/19-20/×3)"
-special_attacks = "blizzard"
+special_attacks = "blizzard~powerful charge (gore, 2d8+14/19-20/×3)"
 special_qualities = "icewalking"
 abilities = ["24", "13", "20", "13", "20", "21"]
 +++
@@ -57,8 +57,7 @@ Fort: +14
 Ref: +12
 Will: +11
 Immune: cold
-Vulner: fire
-Weaknesses: heat susceptible
+Weaknesses: heat susceptible, vulnerable to fire
 :::
 
 ### Offense
@@ -66,10 +65,9 @@ Weaknesses: heat susceptible
 ::: statblock
 Speed: 40 ft.
 Melee: 4 claws +20 (1d6+7), gore +20 (1d8+7/19-20/×3)
-Pow Ch: gore, 2d8+14/19-20/×3
 Reach: 10
 Space: 10
-Spec Att: blizzard
+Spec Att: blizzard, powerful charge (gore, 2d8+14/19-20/×3)
 :::
 
 ### Statistics

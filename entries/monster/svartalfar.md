@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+13"
 will = "+12"
 melee = "+1 longsword +9/+6 (1d8+4/19-20)"
-special_attacks = "bane~quickened spell strike"
+special_attacks = "bane~quickened spell strike~sneak attack +3d6"
 abilities = ["12", "21", "17", "18", "14", "21"]
 +++
 
@@ -65,8 +65,7 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 ::: statblock
 Speed: 40 ft.
 Melee: +1 longsword +9/+6 (1d8+4/19-20)
-Sneak: +3d6
-Spec Att: bane, quickened spell strike
+Spec Att: bane, quickened spell strike, sneak attack +3d6
 :::
 
 ::: statblock

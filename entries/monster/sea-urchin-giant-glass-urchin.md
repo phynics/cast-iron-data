@@ -34,9 +34,8 @@ Size: huge
 Initiative: -4
 Alignment: Neutral
 Perception: +6
-Senses: All-around vision, Low-light vision, Scent
+Senses: All-around vision, Low-light vision, Scent, Tremorsense 30 ft.
 Subtype: Aquatic
-tremorsense: 30
 Type: vermin
 Experience points: 6,400
 :::

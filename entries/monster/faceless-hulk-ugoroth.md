@@ -25,7 +25,7 @@ reflex = "+4"
 will = "+11"
 melee = "mwk greataxe +18/+13 (3d6+12/×3) or 2 slams +17 (1d6+12 plus grab)"
 ranged = "rock +10 (1d8+8)"
-special_attacks = "explosive expansion"
+special_attacks = "blood drain (1d2 Constitution)~explosive expansion~rock throwing (120 ft.)"
 special_qualities = "change shape (Large humanoid; alter self), compression, faceless"
 abilities = ["26", "11", "19", "16", "11", "16"]
 +++
@@ -58,20 +58,18 @@ Ref: +4
 Will: +11
 Dr: 10/piercing or slashing
 Resist: cold 5, fire 5
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft.
-B Drain: 1d2 Constitution
 Melee: mwk greataxe +18/+13 (3d6+12/×3) or 2 slams +17 (1d6+12 plus [grab](ref/umr/grab))
 Ranged: rock +10 (1d8+8)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: explosive expansion
+Spec Att: blood drain (1d2 Constitution), explosive expansion, rock throwing (120 ft.)
 :::
 
 ::: statblock

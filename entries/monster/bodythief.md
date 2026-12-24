@@ -23,7 +23,7 @@ fortitude = "+19"
 reflex = "+1"
 will = "+11"
 melee = "bite +23 (2d8+12 plus grab), 4 tentacles +21 (1d8+6 plus grab)"
-special_attacks = "transfer"
+special_attacks = "breath weapon (80-ft. line, 12d6 acid damage, Reflex DC 27 half, usable every 1d4 rounds)~swallow whole (4d6 acid damage plus absorb essence; AC 22, 23 hp)~transfer"
 special_qualities = "spawn pod creature"
 abilities = ["34", "1", "25", "21", "16", "14"]
 +++
@@ -62,13 +62,11 @@ Resist: cold 20
 
 ::: statblock
 Speed: 5 ft.
-Br Weap: 80-ft. line, 12d6 acid damage, Reflex DC 27 half, usable every 1d4 rounds
 Melee: bite +23 (2d8+12 plus [grab](ref/umr/grab)), 4 tentacles +21 (1d8+6 plus grab)
 Reach: 20
 Reach P: 40 ft. with tentacles
 Space: 20
-Spec Att: transfer
-Swallow: 4d6 acid damage plus absorb essence; AC 22, 23 hp
+Spec Att: breath weapon (80-ft. line, 12d6 acid damage, Reflex DC 27 half, usable every 1d4 rounds), swallow whole (4d6 acid damage plus absorb essence; AC 22, 23 hp), transfer
 :::
 
 ### Statistics

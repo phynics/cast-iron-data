@@ -23,7 +23,7 @@ fortitude = "+14"
 reflex = "+16"
 will = "+18"
 melee = "2 claws +29 (3d8+15/19-20), bite +28 (4d6+15)"
-special_attacks = "polar breach"
+special_attacks = "capsize~polar breach"
 special_qualities = "hold breath"
 abilities = ["40", "18", "24", "9", "19", "17"]
 +++
@@ -60,11 +60,10 @@ Immune: cold
 
 ::: statblock
 Speed: 10 ft., swim 80 ft.
-Capsize: present
 Melee: 2 claws +29 (3d8+15/19-20), bite +28 (4d6+15)
 Reach: 30
 Space: 30
-Spec Att: polar breach
+Spec Att: capsize, polar breach
 :::
 
 ::: statblock
@@ -82,7 +81,7 @@ Per day: 3/day: freezing sphere (DC 19)\
 Ability scores: Str 40, Dex 18, Con 24, Int 9, Wis 19, Cha 17
 Base attack bonus: +21
 Combat maneuver bonus: +44 (+46 bull rush)
-Combat maneuver defense: 8 (60 vs. bull rush, can't be tripped)
+Combat maneuver defense: 58 (60 vs. bull rush, can't be tripped)
 Feats: Awesome Blow, Combat Reflexes, Critical Focus, Dazing Assault, Improved Bull Rush, Improved Critical (claw), Improved Initiative, Iron Will, Power Attack, Staggering Critical, Weapon Focus (claw)
 Skills: Intimidate +17, Perception +28, Sense Motive +14, Swim +47
 Languages: Aquan

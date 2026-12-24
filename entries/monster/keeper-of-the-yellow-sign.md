@@ -23,6 +23,7 @@ fortitude = "+8"
 reflex = "+4"
 will = "+5"
 melee = "2 slams +12 (1d6+6) or entropic drain +11 touch (energy drain)"
+special_attacks = "energy drain (1 level, DC 17)"
 special_qualities = "Yellow Sign affinity"
 abilities = ["22", "15", "-", "13", "10", "19"]
 +++
@@ -53,7 +54,7 @@ Hit points: 66 (7d8+35)
 Fort: +8
 Ref: +4
 Will: +5
-Chan Res: +2
+Defensive abilities: channel resistance +2
 Dr: 5/magic or silver
 Immune: [undead traits](ref/umr/undead-traits)
 Weaknesses: sunlight powerlessness
@@ -63,7 +64,7 @@ Weaknesses: sunlight powerlessness
 
 ::: statblock
 Speed: 30 ft.
-E Drain: 1 level, DC 17
+Spec Att: energy drain (1 level, DC 17)
 Melee: 2 slams +12 (1d6+6) or entropic drain +11 touch (energy drain)
 :::
 

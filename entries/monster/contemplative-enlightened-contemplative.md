@@ -33,14 +33,12 @@ pulses with energy._
 
 ::: statblock
 Challenge rating: 5
-blindsight: 30
 Initiative: +5
 Size: medium
 Type: Monstrous humanoid
 Alignment: Neutral
 Perception: +17
-Senses: Darkvision 60 ft.
-thoughtsense: 60
+Senses: Blindsight 30 ft., Darkvision 60 ft., Thoughtsense 60 ft.
 Experience points: 1,600
 :::
 

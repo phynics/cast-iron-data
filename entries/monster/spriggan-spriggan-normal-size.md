@@ -25,6 +25,7 @@ reflex = "+5"
 will = "+1"
 melee = "mwk morningstar +5 (1d6-1)"
 ranged = "light crossbow +8 (1d6/19-20)"
+special_attacks = "sneak attack +2d6"
 special_qualities = "size alteration, spriggan magic, spriggan skills"
 abilities = ["9", "19", "12", "10", "10", "9"]
 +++
@@ -63,7 +64,7 @@ Will: +1
 Speed: 20 ft.
 Melee: mwk morningstar +5 (1d6-1)
 Ranged: light crossbow +8 (1d6/19-20)
-Sneak: +2d6
+Spec Att: sneak attack +2d6
 :::
 
 ::: statblock
@@ -83,7 +84,7 @@ Combat maneuver defense: 15
 Feats: Combat Reflexes, Weapon Focus (morningstar)
 Skills: Climb +1, Disable Device +11, Perception +7, Sleight of Hand +11, Stealth +15
 Racial Modifiers: +2 Climb, +2 Disable Device, +2 Perception, +2 Sleight of Hand, +2 Stealth
-Languages: Aklo, Gm
+Languages: Aklo, Gnome
 Special qualities: size alteration, spriggan magic, spriggan skills
 :::
 

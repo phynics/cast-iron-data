@@ -58,7 +58,7 @@ Immune: [construct traits](ref/umr/construct-traits)
 ### Offense
 
 ::: statblock
-Speed: 30 ft., fly 10 ft. (average)
+Speed: 30 ft., fly 10 ft.
 Melee: 2 ink blades +6 (1d6+2)
 :::
 

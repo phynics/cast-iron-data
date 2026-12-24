@@ -17,7 +17,7 @@ creature_type = "magical beast"
 size = "colossal"
 alignment = "chaotic evil"
 ac = "39/9/32"
-hp = "437~25d10+300"
+hp = "437 (25d10+300); regeneration 30"
 fortitude = "+26"
 reflex = "+20"
 will = "+12"
@@ -33,13 +33,12 @@ dozen different wings._
 ::: statblock
 Challenge rating: 22
 aura: [frightful presence](ref/umr/frightful-presence) (300 ft., DC 27)
-blindsense: 300
 Alignment: Chaotic evil
 Size: colossal
 Initiative: +10
 Type: Magical beast
 Perception: +20
-Senses: All-around vision, Darkvision 60 ft., Low-light vision, Scent
+Senses: All-around vision, Blindsense 300 ft., Darkvision 60 ft., Low-light vision, Scent
 Experience points: 614,400
 :::
 
@@ -50,13 +49,12 @@ Armor class: 39
 Touch: 9
 Flat-footed: 32
 AC modifiers: +6 Dex, +1 dodge, +30 natural, -8 size
-Hit points: 437 (25d10+300)
+Hit points: 437 (25d10+300); [regeneration](ref/umr/regeneration) 30
 Fort: +26
 Ref: +20
 Will: +12
 Dr: 15/epic
 Immune: ability damage, acid, bleed, disease, electricity, energy drain, mind-affecting effects, paralysis, permanent wounds, petrification, poison, polymorph
-Regen: 30
 Sr: 33
 :::
 

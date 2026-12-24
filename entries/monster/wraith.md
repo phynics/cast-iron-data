@@ -27,6 +27,7 @@ fortitude = "+6"
 reflex = "+4"
 will = "+6"
 melee = "incorporeal touch +6 (1d6 negative energy plus 1d6 Con drain)"
+special_attacks = "create spawn"
 abilities = ["-", "16", "-", "14", "14", "21"]
 +++
 
@@ -38,10 +39,9 @@ Challenge rating: 5
 aura: [unnatural aura](ref/umr/unnatural-aura) (30 ft.)
 Initiative: +7
 Alignment: Lawful evil
-Lifesense: present
 Size: medium
 Perception: +10
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Subtype: Incorporeal
 Type: undead
 Experience points: 1,600
@@ -58,9 +58,8 @@ Hit points: 47 (5d8+25)
 Fort: +6
 Ref: +4
 Will: +6
-Chan Res: +2
+Defensive abilities: channel resistance +2, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 Weaknesses: sunlight powerlessness
 :::
 
@@ -69,6 +68,7 @@ Weaknesses: sunlight powerlessness
 ::: statblock
 Speed: fly 60 ft. (good)
 Melee: incorporeal touch +6 (1d6 negative energy plus 1d6 Con drain)
+Spec Att: create spawn
 :::
 
 ### Statistics

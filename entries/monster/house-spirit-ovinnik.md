@@ -25,7 +25,7 @@ fortitude = "+3"
 reflex = "+7"
 will = "+6"
 melee = "2 claws +7 (1d3+1)"
-special_attacks = "luck touch"
+special_attacks = "luck touch~sneak attack +1d6"
 special_qualities = "compression"
 abilities = ["12", "17", "15", "9", "14", "16"]
 +++
@@ -64,8 +64,7 @@ Resist: fire 5
 ::: statblock
 Speed: 30 ft., climb 20 ft.
 Melee: 2 claws +7 (1d3+1)
-Sneak: +1d6
-Spec Att: luck touch
+Spec Att: luck touch, sneak attack +1d6
 :::
 
 ::: statblock

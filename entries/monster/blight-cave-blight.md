@@ -19,7 +19,7 @@ subtypes = ["blight"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "34/22/22"
-hp = "325~21d8+231"
+hp = "325 (21d8+231); fast healing 15"
 fortitude = "+18"
 reflex = "+19"
 will = "+18"
@@ -33,7 +33,6 @@ _Muscular tentacles ending in stalagmite-like stingers extend from this pale bro
 
 ::: statblock
 Challenge rating: 19
-blindsight: 120
 Alignment: Chaotic evil
 Initiative: +16
 Size: medium
@@ -41,6 +40,7 @@ Type: ooze
 Perception: +30
 Subtype: Blight
 Experience points: 204,800
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense
@@ -50,22 +50,20 @@ Armor class: 34
 Touch: 22
 Flat-footed: 22
 AC modifiers: +12 Dex, +12 natural
-Hit points: 325 (21d8+231)
+Hit points: 325 (21d8+231); [fast healing](ref/umr/fast-healing) 15
 Fort: +18
 Ref: +19
 Will: +18
 Defensive abilities: rejuvenation
-Fh: 15
 Immune: acid, [ooze traits](ref/umr/ooze-traits)
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 30 ft., burrow 30 ft., climb 30 ft.
+Speed: 30 ft., burrow 30 ft., climb 30 ft.; earth glide
 Melee: 4 stings +30 (2d8+15/19-20 plus petrification)
 Reach: 20
-Sp Extra: earth glide
 Space: 5
 Spec Att: irradiate domain
 :::

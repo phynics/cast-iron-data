@@ -19,7 +19,7 @@ subtypes = ["automaton", "extraplanar"]
 size = "large"
 alignment = "lawful neutral"
 ac = "24/14/22"
-hp = "127~13d10+56"
+hp = "127 (13d10+56); fast healing 15"
 fortitude = "+4"
 reflex = "+6"
 will = "+6"
@@ -51,13 +51,12 @@ Armor class: 24
 Touch: 14
 Flat-footed: 22
 AC modifiers: +2 Dex, +2 insight, +10 natural
-Hit points: 127 (13d10+56)
+Hit points: 127 (13d10+56); [fast healing](ref/umr/fast-healing) 15
 Fort: +4
 Ref: +6
 Will: +6
 Defensive abilities: warrior's resolve
 Dr: 10/adamantine
-Fh: 15
 Immune: [construct traits](ref/umr/construct-traits), electricity
 Resist: cold 10, sonic 10
 Sr: 21

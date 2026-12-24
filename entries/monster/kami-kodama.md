@@ -18,12 +18,12 @@ subtypes = ["kami", "native"]
 size = "small"
 alignment = "neutral"
 ac = "18/14/15"
-hp = "51~6d10+18"
+hp = "51 (6d10+18); fast healing 3"
 fortitude = "+10"
 reflex = "+6"
 will = "+4"
 melee = "2 claws +9 (1d3+2)"
-special_attacks = "distracting gaze"
+special_attacks = "distracting gaze~sneak attack +2d6"
 special_qualities = "merge with ward, ward (wild trees)"
 abilities = ["14", "13", "16", "11", "14", "17"]
 +++
@@ -50,12 +50,11 @@ Armor class: 18
 Touch: 14
 Flat-footed: 15
 AC modifiers: +1 Dex, +2 dodge, +4 natural, +1 size
-Hit points: 51 (6d10+18)
+Hit points: 51 (6d10+18); [fast healing](ref/umr/fast-healing) 3
 Fort: +10
 Ref: +6
 Will: +4
 Dr: 5/cold iron
-Fh: 3
 Immune: bleed, mind-affecting effects, petrification, polymorph
 Resist: acid 10, electricity 10, fire 10
 Sr: 16
@@ -66,8 +65,7 @@ Sr: 16
 ::: statblock
 Speed: 30 ft.
 Melee: 2 claws +9 (1d3+2)
-Sneak: +2d6
-Spec Att: distracting gaze
+Spec Att: distracting gaze, sneak attack +2d6
 :::
 
 ::: statblock

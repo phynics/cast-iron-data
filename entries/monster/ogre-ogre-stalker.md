@@ -25,6 +25,7 @@ reflex = "+5"
 will = "+2"
 melee = "mwk greatclub +12 (2d8+10)"
 ranged = "javelin +5 (1d8+7)"
+special_attacks = "sneak attack +2d6"
 special_qualities = "rogue talents (fast stealth), trapfinding +1"
 abilities = ["25", "12", "17", "8", "10", "5"]
 +++
@@ -57,8 +58,7 @@ Hit points: 52 (7d8+21)
 Fort: +8
 Ref: +5
 Will: +2
-Evasion: present
-Trap S: +1
+Defensive abilities: evasion, trap sense +1
 :::
 
 ### Offense
@@ -68,7 +68,7 @@ Speed: 40 ft.
 Melee: mwk greatclub +12 (2d8+10)
 Ranged: javelin +5 (1d8+7)
 Reach: 10
-Sneak: +2d6
+Spec Att: sneak attack +2d6
 Space: 10
 :::
 

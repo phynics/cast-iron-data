@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+1"
 will = "+1"
 melee = "slam +6 (1d3+3 plus grab)"
-special_attacks = "poison"
+special_attacks = "grab (Medium)~poison~powerful charge (slam, 2d4+3 plus grab)"
 abilities = ["14", "11", "15", "-", "10", "1"]
 +++
 
@@ -55,17 +55,15 @@ Will: +1
 Defensive abilities: all-around vision, barbs, flammable
 Dr: 5/slashing
 Immune: [plant traits](ref/umr/plant-traits)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Grab: Medium
 Melee: slam +6 (1d3+3 plus grab)
-Pow Ch: slam, 2d4+3 plus grab
-Spec Att: poison
+Spec Att: grab (Medium), poison, powerful charge (slam, 2d4+3 plus grab)
 :::
 
 ### Statistics

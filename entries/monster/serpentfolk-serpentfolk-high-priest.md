@@ -18,13 +18,13 @@ creature_type = "monstrous humanoid"
 size = "medium"
 alignment = "chaotic evil"
 ac = "28/13/25"
-hp = "182~5d10+10d8+110~15"
+hp = "182 (15 HD; 5d10+10d8+110)"
 fortitude = "+15"
 reflex = "+13"
 will = "+17"
 melee = "+3 unholy light mace +24/+19/+14/+9 (1d6+6), bite +16 (1d6+3 plus poison)"
 ranged = "mwk light crossbow +22 (1d8+3/19-20)"
-special_attacks = "scythe of evil (5 rounds, 1/day)~weapon master (10 rounds/day)"
+special_attacks = "channel negative energy (10/day, DC 22, 5d6)~scythe of evil (5 rounds, 1/day)~weapon master (10 rounds/day)"
 abilities = ["10", "23", "20", "16", "22", "20"]
 +++
 
@@ -48,7 +48,7 @@ Armor class: 28
 Touch: 13
 Flat-footed: 25
 AC modifiers: +8 armor, +3 Dex, +4 natural, +3 shield
-Hit points: 182 (5d10+10d8+110\~15)
+Hit points: 182 (15 HD; 5d10+10d8+110)
 Fort: +15
 Ref: +13
 Will: +17
@@ -60,10 +60,9 @@ Sr: 25
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: 10/day, DC 22, 5d6
 Melee: +3 unholy light mace +24/+19/+14/+9 (1d6+6), bite +16 (1d6+3 plus poison)
 Ranged: mwk light crossbow +22 (1d8+3/19-20)
-Spec Att: scythe of evil (5 rounds, 1/day), weapon master (10 rounds/day)
+Spec Att: channel negative energy (10/day, DC 22, 5d6), scythe of evil (5 rounds, 1/day), weapon master (10 rounds/day)
 :::
 
 ::: statblock

@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+6"
 will = "+5"
 ranged = "3 Maxim M1910 machine guns +15 (2d8/19-20), Hotchkiss 6 pounder +15 (8d6/×3)"
-special_attacks = "integrated weaponry~telekinesis~vicious"
+special_attacks = "integrated weaponry~telekinesis~vicious trample (6d6+18, DC 30)"
 special_qualities = "inexhaustible ammo"
 abilities = ["35", "12", "-", "13", "10", "9"]
 +++
@@ -64,8 +64,7 @@ Speed: 40 ft.
 Ranged: 3 Maxim M1910 machine guns +15 (2d8/19-20), Hotchkiss 6 pounder +15 (8d6/×3)
 Reach: 5
 Space: 15
-Spec Att: integrated weaponry, telekinesis, vicious
-Trample: 6d6+18, DC 30
+Spec Att: integrated weaponry, telekinesis, vicious trample (6d6+18, DC 30)
 :::
 
 ### Statistics

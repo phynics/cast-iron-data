@@ -24,7 +24,7 @@ fortitude = "+18"
 reflex = "+15"
 will = "+16; +4 vs. poison, +2 resistance vs. evil"
 melee = "swarm (5d6 plus distraction)"
-special_attacks = "3d6 firevibrating combustion"
+special_attacks = "distraction (DC 24)~heat (3d6 fire)~vibrating combustion"
 special_qualities = "controlled swarm, superlative healer"
 abilities = ["1", "28", "20", "12", "17", "19"]
 +++
@@ -67,12 +67,10 @@ Sr: 26
 
 ::: statblock
 Speed: fly 30 ft. (perfect)
-Distraction: 24
-Heat: 3d6 fire
 Melee: swarm (5d6 plus distraction)
 Reach: 0
 Space: 10
-Spec Att: 3d6 firevibrating combustion
+Spec Att: distraction (DC 24), heat (3d6 fire), vibrating combustion
 :::
 
 ::: statblock

@@ -33,13 +33,13 @@ voracity._
 ::: statblock
 Challenge rating: 6
 aura: bewitching brume (10 ft., DC 8)
-blindsight: 60
 Size: huge
 Initiative: -3
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 2,400
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

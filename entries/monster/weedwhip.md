@@ -34,12 +34,11 @@ heads._
 ::: statblock
 Challenge rating: 2
 aura: [stench](ref/umr/stench) (DC 12, 1 minute)
-blindsight: 30
 Initiative: +7
 Size: medium
 Alignment: Neutral
 Perception: +1
-Senses: Low-light vision
+Senses: Blindsight 30 ft., Low-light vision
 Type: plant
 Experience points: 600
 :::

@@ -57,10 +57,8 @@ Hit points: 175 (14d8+112)
 Fort: +11
 Ref: +10
 Will: +15
-Chan Res: +4
-Defensive abilities: rejuvenation
+Defensive abilities: channel resistance +4, rejuvenation, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense
@@ -89,7 +87,7 @@ Combat maneuver bonus: +16
 Combat maneuver defense: 33 (can't be tripped)
 Feats: Alertness, Flyby Attack, Improved Initiative^B^, Iron Will, Lunge, Skill Focus (Perform \[oratory\]), Step Up, Toughness
 Skills: Appraise +21, Bluff +24, Craft (alchemy) +10, Diplomacy +15, Fly +18, Knowledge (dungeoneering) +10, Knowledge (geography) +15, Knowledge (history) +15, Knowledge (local) +15, Knowledge (nature) +15, Knowledge (religion) +10, Perception +21, Perform (oratory) +30, Sense Motive +24
-Languages: xC, Polyglot, Sylvan; _speak with animals, speak with vermin_
+Languages: Common, Polyglot, Sylvan; _speak with animals, speak with vermin_
 Special qualities: unnatural aura
 :::
 

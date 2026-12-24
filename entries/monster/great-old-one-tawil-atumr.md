@@ -18,12 +18,12 @@ subtypes = ["chaotic", "extraplanar", "Great Old One"]
 size = "large"
 alignment = "chaotic neutral"
 ac = "49/37/35"
-hp = "752~35d10+560"
+hp = "752 (35d10+560); fast healing 30"
 fortitude = "+31"
 reflex = "+36"
 will = "+34"
 melee = "2 slams +51 (2d8+17 plus temporal displacement), 4 tentacles +49 (6d6+8/19-20 plus grab)"
-special_attacks = "command the ancient ones~dimensional dreams~merge lives~portal mastery"
+special_attacks = "command the ancient ones~constrict (6d6+25)~dimensional dreams~merge lives~mythic power (10/day, surge +1d12)~portal mastery"
 special_qualities = "otherworldly insight"
 abilities = ["44", "36", "43", "35", "32", "35"]
 +++
@@ -51,13 +51,11 @@ Armor class: 49
 Touch: 37
 Flat-footed: 35
 AC modifiers: +4 deflection, +13 Dex, +1 dodge, +10 insight, +12 natural, -1 size
-Hit points: 752 (35d10+560)
+Hit points: 752 (35d10+560); [fast healing](ref/umr/fast-healing) 30
 Fort: +31
 Ref: +36
 Will: +34
-Amorph: present
-Defensive abilities: dimensional fortification, _[freedom of movement](ref/spell/freedom-of-movement)_, immortality, insanity (DC 39)
-Fh: 30
+Defensive abilities: amorphous, dimensional fortification, _[freedom of movement](ref/spell/freedom-of-movement)_, immortality, insanity (DC 39)
 Immune: ability damage, ability drain, aging, cold, death effects, disease, energy drain, mind-affecting effects, paralysis, petrification, sonic
 Resist: acid 30, electricity 30, fire 30
 Sr: 41
@@ -67,13 +65,11 @@ Sr: 41
 
 ::: statblock
 Speed: 60 ft., fly 120 ft. (perfect)
-Constrict: 6d6+25
-M Power: 10/day, surge +1d12
 Melee: 2 slams +51 (2d8+17 plus temporal displacement), 4 tentacles +49 (6d6+8/19-20 plus [grab](ref/umr/grab))
 Reach: 10
 Reach P: 30 ft. with tentacles
 Space: 10
-Spec Att: command the ancient ones, dimensional dreams, merge lives, portal mastery
+Spec Att: command the ancient ones, constrict (6d6+25), dimensional dreams, merge lives, mythic power (10/day, surge +1d12), portal mastery
 :::
 
 ::: statblock

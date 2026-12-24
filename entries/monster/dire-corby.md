@@ -26,7 +26,7 @@ fortitude = "+2"
 reflex = "+4"
 will = "+3"
 melee = "2 claws +3 (1d4+1)"
-special_attacks = "leap"
+special_attacks = "leap~rend (2 claws, 1d4+1)"
 abilities = ["13", "12", "15", "7", "10", "8"]
 +++
 
@@ -55,7 +55,7 @@ Hit points: 15 (2d10+4)
 Fort: +2
 Ref: +4
 Will: +3
-Ferocity: present
+Defensive abilities: ferocity
 :::
 
 ### Offense
@@ -63,8 +63,7 @@ Ferocity: present
 ::: statblock
 Speed: 30 ft., climb 30 ft.
 Melee: 2 claws +3 (1d4+1)
-Rend: 2 claws, 1d4+1
-Spec Att: leap
+Spec Att: leap, rend (2 claws, 1d4+1)
 :::
 
 ### Statistics

@@ -23,6 +23,7 @@ fortitude = "+12"
 reflex = "+8"
 will = "+5"
 melee = "bite +15 (2d6+9 plus grab)"
+special_attacks = "breath weapon (20-foot line, 7d6 electricity damage, Reflex DC 20 for half, usable every 1d4 rounds)~constrict (2d6+9)~rake (6 claws +14, 1d4+6)~swallow whole (2d8+9 bludgeoning damage, AC 16, 10 hp)"
 abilities = ["23", "12", "21", "7", "14", "12"]
 +++
 
@@ -58,13 +59,10 @@ Immune: electricity
 
 ::: statblock
 Speed: 40 ft., climb 20 ft.
-Br Weap: 20-foot line, 7d6 electricity damage, Reflex DC 20 for half, usable every 1d4 rounds
-Constrict: 2d6+9
+Spec Att: breath weapon (20-foot line, 7d6 electricity damage, Reflex DC 20 for half, usable every 1d4 rounds), constrict (2d6+9), rake (6 claws +14, 1d4+6), swallow whole (2d8+9 bludgeoning damage, AC 16, 10 hp)
 Melee: bite +15 (2d6+9 plus [grab](ref/umr/grab))
-Rake: 6 claws +14, 1d4+6
 Reach: 10
 Space: 15
-Swallow: 2d8+9 bludgeoning damage, AC 16, 10 hp
 :::
 
 ### Statistics

@@ -24,7 +24,7 @@ fortitude = "+9"
 reflex = "+8"
 will = "+10"
 melee = "swarm (3d6 plus distraction)"
-special_attacks = "bone shards~chattering teeth~frightening scream"
+special_attacks = "bone shards~chattering teeth~distraction (DC 21)~frightening scream"
 abilities = ["5", "16", "-", "-", "13", "19"]
 +++
 
@@ -62,11 +62,10 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: fly 40 ft. (perfect)
-Distraction: 21
 Melee: swarm (3d6 plus distraction)
 Reach: 0
 Space: 10
-Spec Att: bone shards, chattering teeth, frightening scream
+Spec Att: bone shards, chattering teeth, distraction (DC 21), frightening scream
 :::
 
 ### Statistics

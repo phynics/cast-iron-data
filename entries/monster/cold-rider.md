@@ -22,7 +22,7 @@ subtypes = ["cold"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "22/13/19"
-hp = "97~13d6+52"
+hp = "97 (13d6+52); fast healing 5"
 fortitude = "+8"
 reflex = "+11"
 will = "+10"
@@ -51,24 +51,21 @@ Armor class: 22
 Touch: 13
 Flat-footed: 19
 AC modifiers: +9 armor, +3 Dex
-Hit points: 97 (13d6+52)
+Hit points: 97 (13d6+52); [fast healing](ref/umr/fast-healing) 5
 Fort: +8
 Ref: +11
 Will: +10
 Defensive abilities: implements of ice
-Fh: 5
 Immune: cold
 Sr: 19
-Vulner: fire and sonic
-Weaknesses: susceptible to _[shatter](ref/spell/shatter)_
+Weaknesses: vulnerable to fire and sonic, susceptible to _[shatter](ref/spell/shatter)_
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 30 ft.
+Speed: 30 ft.; icewalking
 Melee: +2 [icy burst](ref/magic-enh/icy-burst) glaive +12/+7 (1d10+6/×3 plus 1d6 cold), gore +4 (2d6+1 plus 1d6 cold)
-Sp Extra: icewalking
 :::
 
 ::: statblock

@@ -18,12 +18,12 @@ subtypes = ["air", "kaiju"]
 size = "colossal"
 alignment = "chaotic neutral"
 ac = "44/12/34"
-hp = "565~29d10+406"
+hp = "565 (29d10+406); fast healing 30"
 fortitude = "+30"
 reflex = "+25"
 will = "+19"
 melee = "2 bites +39 (4d6+27/19-20 plus 4d6 cold and grab), slam +39 (4d8+27/19-20 plus 4d6 cold and staggering strike)"
-special_attacks = "clinging frost~eye beams~freezing mist~hurl foe~penetrating cold~swift bite"
+special_attacks = "clinging frost~eye beams~fast swallow~freezing mist~hurl foe~penetrating cold~swallow whole (6d6 bludgeoning and 6d6 cold damage, AC 26, 56 hp)~swift bite"
 special_qualities = "massive, no breath, powerful blows (bite, slam), starflight"
 abilities = ["46", "29", "38", "3", "26", "21"]
 +++
@@ -38,9 +38,8 @@ Size: colossal
 Initiative: +13
 Type: Magical beast
 Perception: +28
-Senses: Low-light vision, Mistsight, See in darkness
+Senses: Low-light vision, Mistsight, See in darkness, Tremorsense 300 ft.
 Subtype: Air, Kaiju
-tremorsense: 300
 Experience points: 1,638,400
 :::
 
@@ -51,14 +50,12 @@ Armor class: 44
 Touch: 12
 Flat-footed: 34
 AC modifiers: +9 Dex, +1 dodge, +32 natural, -8 size
-Hit points: 565 (29d10+406)
+Hit points: 565 (29d10+406); [fast healing](ref/umr/fast-healing) 30
 Fort: +30
 Ref: +25
 Will: +19
-Defensive abilities: recovery
+Defensive abilities: ferocity, recovery
 Dr: 20/epic
-Ferocity: present
-Fh: 30
 Immune: ability damage, ability drain, cold, death effects, disease, energy drain, fear
 Resist: acid 30, electricity 30, fire 30, negative energy 30, sonic 30
 :::
@@ -67,12 +64,10 @@ Resist: acid 30, electricity 30, fire 30, negative energy 30, sonic 30
 
 ::: statblock
 Speed: 60 ft., burrow 100 ft., swim 100 ft., fly 100 ft. (average)
-F Swallow: present
 Melee: 2 bites +39 (4d6+27/19-20 plus 4d6 cold and [grab](ref/umr/grab)), slam +39 (4d8+27/19-20 plus 4d6 cold and staggering strike)
 Reach: 30
 Space: 30
-Spec Att: clinging frost, eye beams, freezing mist, hurl foe, penetrating cold, swift bite
-Swallow: 6d6 bludgeoning and 6d6 cold damage, AC 26, 56 hp
+Spec Att: clinging frost, eye beams, fast swallow, freezing mist, hurl foe, penetrating cold, swallow whole (6d6 bludgeoning and 6d6 cold damage, AC 26, 56 hp), swift bite
 :::
 
 ### Statistics

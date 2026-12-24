@@ -24,7 +24,7 @@ fortitude = "+11"
 reflex = "+7"
 will = "+4"
 melee = "swarm (3d6 plus distraction)"
-special_attacks = "algal bloom~cling (DC 18)"
+special_attacks = "algal bloom~cling (DC 18)~distraction (DC 18)"
 abilities = ["3", "16", "16", "-", "11", "5"]
 +++
 
@@ -35,7 +35,7 @@ Challenge rating: 8
 Size: diminutive
 Initiative: +3
 Alignment: Neutral
-Perception: +10
+Perception: +0
 Senses: Low-light vision
 Type: plant
 Subtype: Swarm
@@ -61,11 +61,10 @@ Immune: weapon damage, [plant traits](ref/umr/plant-traits)
 
 ::: statblock
 Speed: swim 20 ft.
-Distraction: 18
 Melee: swarm (3d6 plus distraction)
 Reach: 0
 Space: 10
-Spec Att: algal bloom, cling (DC 18)
+Spec Att: algal bloom, cling (DC 18), distraction (DC 18)
 :::
 
 ### Statistics

@@ -37,8 +37,8 @@ Size: medium
 Alignment: Neutral
 Perception: +0
 Type: plant
-tremorsense: 30
 Experience points: 600
+Senses: Tremorsense 30 ft.
 :::
 
 ### Defense

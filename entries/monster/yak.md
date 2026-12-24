@@ -22,7 +22,7 @@ fortitude = "+8"
 reflex = "+4"
 will = "+1"
 melee = "gore +10 (2d6+12)"
-special_attacks = "stampede (see aurochs)"
+special_attacks = "stampede (see aurochs)~trample (2d6+12, DC 20)"
 abilities = ["27", "10", "19", "2", "11", "4"]
 +++
 
@@ -60,8 +60,7 @@ Speed: 40 ft.
 Melee: gore +10 (2d6+12)
 Reach: 5
 Space: 10
-Spec Att: stampede (see [aurochs](ref/monster/herd-animal-aurochs))
-Trample: 2d6+12, DC 20
+Spec Att: stampede (see [aurochs](ref/monster/herd-animal-aurochs)), trample (2d6+12, DC 20)
 :::
 
 ### Statistics

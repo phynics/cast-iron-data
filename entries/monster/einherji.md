@@ -19,7 +19,7 @@ subtypes = ["extraplanar"]
 size = "medium"
 alignment = "chaotic neutral"
 ac = "24/13/21"
-hp = "123~13d10+52"
+hp = "123 (13d10+52); fast healing 5"
 fortitude = "+12"
 reflex = "+11"
 will = "+8"
@@ -51,13 +51,12 @@ Armor class: 24
 Touch: 13
 Flat-footed: 21
 AC modifiers: +7 armor, +3 Dex, +4 shield
-Hit points: 123 (13d10+52)
+Hit points: 123 (13d10+52); [fast healing](ref/umr/fast-healing) 5
 Fort: +12
 Ref: +11
 Will: +8
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 10/cold iron and lawful
-Fh: 5
 Immune: cold, disease, fear, poison
 Resist: acid 10, electricity 10, fire 10
 Sr: 21

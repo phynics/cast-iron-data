@@ -59,7 +59,7 @@ Will: +9
 Defensive abilities: all-around vision, [hardness](ref/umr/hardness) 10
 Immune: [construct traits](ref/umr/construct-traits)
 Resist: cold 10, fire 10
-Vulner: critical hits and electricity
+Weaknesses: vulnerable to critical hits and electricity
 :::
 
 ### Offense

@@ -18,12 +18,12 @@ subtypes = ["aquatic", "evil", "Great Old One"]
 size = "gargantuan"
 alignment = "neutral evil"
 ac = "44/26/34"
-hp = "602~28d8+476"
+hp = "602 (28d8+476); fast healing 20"
 fortitude = "+33"
 reflex = "+21"
 will = "+20"
 melee = "4 tentacles +35 (3d6+18/19-20 plus grab), bite +35 (4d8+18/19-20 plus dread decay)"
-special_attacks = "entangling shroud~infected dreams"
+special_attacks = "constrict (3d6+13)~entangling shroud~infected dreams~mythic power (10/day, surge +1d12)"
 special_qualities = "amphibious, compression, contagious lore, no breath, powerful tentacles"
 abilities = ["36", "30", "45", "19", "28", "25"]
 +++
@@ -34,12 +34,11 @@ in the wriggling mass, arrayed around a central draconic skull._
 ::: statblock
 Challenge rating: 26
 aura: unspeakable presence (300 ft., DC 31)
-blindsight: 60
 Size: gargantuan
 Initiative: +24
 Alignment: Neutral evil
 Perception: +40
-Senses: Low-light vision
+Senses: Blindsight 60 ft., Low-light vision
 Type: plant
 Subtype: Aquatic, Evil, Great Old One
 Experience points: 2,457,600
@@ -52,14 +51,12 @@ Armor class: 44
 Touch: 26
 Flat-footed: 34
 AC modifiers: +10 Dex, +10 insight, +18 natural, -4 size
-Hit points: 602 (28d8+476)
+Hit points: 602 (28d8+476); [fast healing](ref/umr/fast-healing) 20
 Fort: +33
 Ref: +21
 Will: +20
-Amorph: present
-Defensive abilities: all-around vision, immortality, insanity (DC 31)
+Defensive abilities: all-around vision, amorphous, immortality, insanity (DC 31)
 Dr: 15/epic and slashing
-Fh: 20
 Immune: ability damage, ability drain, aging, cold, death effects, disease, energy drain, mind-affecting effects, paralysis, petrification, [plant traits](ref/umr/plant-traits), poison
 Resist: acid 30, fire 30
 Sr: 37
@@ -68,14 +65,11 @@ Sr: 37
 ### Offense
 
 ::: statblock
-Speed: 40 ft., climb 40 ft., swim 60 ft.
-Constrict: 3d6+13
-M Power: 10/day, surge +1d12
+Speed: 40 ft., climb 40 ft., swim 60 ft.; _[air walk](ref/spell/air-walk)_
 Melee: 4 tentacles +35 (3d6+18/19-20 plus [grab](ref/umr/grab)), bite +35 (4d8+18/19-20 plus dread decay)
 Reach: 20
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 20
-Spec Att: entangling shroud, infected dreams
+Spec Att: constrict (3d6+13), entangling shroud, infected dreams, mythic power (10/day, surge +1d12)
 :::
 
 ::: statblock

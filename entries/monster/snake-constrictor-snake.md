@@ -23,6 +23,7 @@ fortitude = "+4"
 reflex = "+6"
 will = "+2"
 melee = "bite +5 (1d4+4 plus grab)"
+special_attacks = "constrict (1d4+4)"
 abilities = ["17", "17", "12", "1", "12", "2"]
 +++
 
@@ -57,7 +58,7 @@ Will: +2
 
 ::: statblock
 Speed: 20 ft., climb 20 ft., swim 20 ft.
-Constrict: 1d4+4
+Spec Att: constrict (1d4+4)
 Melee: bite +5 (1d4+4 plus [grab](ref/umr/grab))
 :::
 

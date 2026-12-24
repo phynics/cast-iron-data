@@ -18,13 +18,13 @@ subtypes = ["native"]
 size = "medium"
 alignment = "neutral evil"
 ac = "18/13/15"
-hp = "31~3d10+1d10+9~4"
+hp = "31 (4 HD; 3d10+1d10+9)"
 fortitude = "+5"
 reflex = "+8"
 will = "+3"
 melee = "mwk rhoka sword +10 (1d8+4/18-20), bite +3 (1d4+2)"
 ranged = "mwk dagger +9 (1d4+4/19-20)"
-special_attacks = "deeds (derring-do, dodging panache, opportune parry and riposte)~panache (4)~Strength damage"
+special_attacks = "blood drain (1 Con)~deeds (derring-do, dodging panache, opportune parry and riposte)~panache (4)~Strength damage"
 special_qualities = "daemonic pact, swashbuckler finesse"
 abilities = ["19", "16", "15", "16", "15", "18"]
 +++
@@ -53,7 +53,7 @@ Armor class: 18
 Touch: 13
 Flat-footed: 15
 AC modifiers: +3 armor, +3 Dex, +2 natural
-Hit points: 31 (3d10+1d10+9\~4)
+Hit points: 31 (4 HD; 3d10+1d10+9)
 Fort: +5
 Ref: +8
 Will: +3
@@ -67,10 +67,9 @@ Sr: 15
 
 ::: statblock
 Speed: 30 ft.
-B Drain: 1 Con
 Melee: mwk rhoka sword +10 (1d8+4/18-20), bite +3 (1d4+2)
 Ranged: mwk dagger +9 (1d4+4/19-20)
-Spec Att: deeds ([derring-do](ref/swashdeed/derring-do), [dodging panache](ref/swashdeed/dodging-panache), [opportune parry and riposte](ref/swashdeed/opportune-parry-and-riposte)), panache (4), Strength damage
+Spec Att: blood drain (1 Con), deeds ([derring-do](ref/swashdeed/derring-do), [dodging panache](ref/swashdeed/dodging-panache), [opportune parry and riposte](ref/swashdeed/opportune-parry-and-riposte)), panache (4), Strength damage
 :::
 
 ::: statblock

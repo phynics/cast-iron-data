@@ -23,6 +23,7 @@ fortitude = "+5"
 reflex = "+0"
 will = "+0"
 melee = "2 claws +2 (1d3), sting +2 (1d3 plus poison)"
+special_attacks = "pounce"
 abilities = ["10", "11", "14", "-", "10", "2"]
 +++
 
@@ -34,9 +35,8 @@ Challenge rating: 1/2
 Initiative: +0
 Alignment: Neutral
 Perception: +4
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Size: small
-tremorsense: 60
 Type: vermin
 Experience points: 200
 :::
@@ -60,7 +60,7 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 30 ft.
 Melee: 2 claws +2 (1d3), sting +2 (1d3 plus poison)
-Pounce: present
+Spec Att: pounce
 :::
 
 ### Statistics

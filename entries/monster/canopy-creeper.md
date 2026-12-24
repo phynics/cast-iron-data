@@ -18,13 +18,13 @@ creature_type = "plant"
 size = "huge"
 alignment = "neutral"
 ac = "23/11/20"
-hp = "150~12d8+96"
+hp = "150 (12d8+96); fast healing 2"
 fortitude = "+12"
 reflex = "+9"
 will = "+8"
 melee = "bite +16 (2d6+12)"
 ranged = "4 vine tendrils +10 (grab plus feed and pull)"
-special_attacks = "aerial attack"
+special_attacks = "aerial attack~pull (vine tendril, 30 feet)"
 special_qualities = "camouflage, vine tendrils"
 abilities = ["26", "16", "26", "2", "10", "10"]
 +++
@@ -52,11 +52,10 @@ Armor class: 23
 Touch: 11
 Flat-footed: 20
 AC modifiers: +3 Dex, +12 natural, -2 size
-Hit points: 150 (12d8+96)
+Hit points: 150 (12d8+96); [fast healing](ref/umr/fast-healing) 2
 Fort: +12
 Ref: +9
 Will: +8
-Fh: 2
 Immune: electricity, [plant traits](ref/umr/plant-traits)
 Resist: fire 10
 Weaknesses: cold
@@ -67,12 +66,11 @@ Weaknesses: cold
 ::: statblock
 Speed: 20 ft., climb 20 ft.
 Melee: bite +16 (2d6+12)
-Pull: vine tendril, 30 feet
 Ranged: 4 vine tendrils +10 ([grab](ref/umr/grab) plus feed and pull)
 Reach: 10
 Reach P: 100 ft. with vine tendrils
 Space: 15
-Spec Att: aerial attack
+Spec Att: aerial attack, pull (vine tendril, 30 feet)
 :::
 
 ### Statistics

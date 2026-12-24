@@ -24,7 +24,7 @@ reflex = "+15"
 will = "+16"
 melee = "reaper +37 (3d6+11/×4), siege pick +37 (2d6+11/×4), wrecking ball +37 (3d6+11 plus stun), 2 slams +37 (1d8+11)"
 ranged = "4 automatic crossbow bolts +32 (3d8/19-20), rock +33 (3d6+11)"
-special_attacks = "warmonger weaponry"
+special_attacks = "rock throwing (140 ft.)~warmonger weaponry"
 special_qualities = "fortified construction"
 abilities = ["32", "23", "-", "-", "25", "11"]
 +++
@@ -66,9 +66,8 @@ Melee: reaper +37 (3d6+11/×4), siege pick +37 (2d6+11/×4), wrecking ball +37 (
 Ranged: 4 automatic crossbow bolts +32 (3d8/19-20), rock +33 (3d6+11)
 Reach: 15
 Reach P: 30 ft. with wrecking ball
-Rock Th: 140 ft.
 Space: 15
-Spec Att: warmonger weaponry
+Spec Att: rock throwing (140 ft.), warmonger weaponry
 :::
 
 ### Statistics

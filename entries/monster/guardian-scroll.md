@@ -26,7 +26,7 @@ fortitude = "+1"
 reflex = "+5"
 will = "+1"
 melee = "slice +9 (1d4+3 plus 1d2 bleed and grab)"
-special_attacks = "smothering wrap"
+special_attacks = "bleed (1d2)~constrict (1d4+3)~grab (Medium)~smothering wrap"
 abilities = ["14", "15", "-", "4", "10", "12"]
 +++
 
@@ -56,21 +56,17 @@ Ref: +5
 Will: +1
 Dr: 5/magic
 Immune: bludgeoning, crushing, and falling damage, [construct traits](ref/umr/construct-traits)
-Vulner: fire
-Weaknesses: susceptible to mind-affecting effects
+Weaknesses: susceptible to mind-affecting effects, vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft., fly 40 ft. (perfect)
-Bleed: 1d2
-Constrict: 1d4+3
-Grab: Medium
 Melee: slice +9 (1d4+3 plus 1d2 bleed and grab)
 Reach: 0
 Space: 2-1/2
-Spec Att: smothering wrap
+Spec Att: bleed (1d2), constrict (1d4+3), grab (Medium), smothering wrap
 :::
 
 ### Statistics

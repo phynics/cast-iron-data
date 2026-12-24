@@ -18,7 +18,7 @@ subtypes = ["chaotic", "extraplanar", "protean", "shapechanger"]
 size = "tiny"
 alignment = "chaotic neutral"
 ac = "15/15/12"
-hp = "16~3d10"
+hp = "16 (3d10); fast healing 2"
 fortitude = "+1"
 reflex = "+6"
 will = "+2"
@@ -32,12 +32,11 @@ heat._
 
 ::: statblock
 Challenge rating: 2
-blindsense: 30
 Alignment: Chaotic neutral
 Initiative: +3
 Type: outsider
 Perception: +8
-Senses: Darkvision 30 ft., Detect law
+Senses: Blindsense 30 ft., Darkvision 30 ft., Detect law
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Size: tiny
 Experience points: 600
@@ -50,12 +49,11 @@ Armor class: 15
 Touch: 15
 Flat-footed: 12
 AC modifiers: +3 Dex, +2 size
-Hit points: 16 (3d10)
+Hit points: 16 (3d10); [fast healing](ref/umr/fast-healing) 2
 Fort: +1
 Ref: +6
 Will: +2
 Defensive abilities: amorphous anatomy, _[freedom of movement](ref/spell/freedom-of-movement)_
-Fh: 2
 Immune: acid
 Resist: electricity 10, sonic 10
 :::

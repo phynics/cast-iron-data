@@ -34,13 +34,12 @@ spraying blood._
 ::: statblock
 Challenge rating: 14
 aura: [frightful presence](ref/umr/frightful-presence) (30 ft., DC 22)
-blindsense: 200
 Initiative: +10
 Size: medium
 Alignment: Neutral evil
 Type: outsider
 Perception: +26
-Senses: Darkvision 60 ft.
+Senses: Blindsense 200 ft., Darkvision 60 ft.
 Subtype: Daemon, Evil, Extraplanar
 Experience points: 38,400
 :::
@@ -56,8 +55,7 @@ Hit points: 199 (19d10+95)
 Fort: +11
 Ref: +21
 Will: +15
-Amorph: present
-Defensive abilities: vertigo's grace
+Defensive abilities: amorphous, vertigo's grace
 Dr: 10/good
 Immune: acid, bludgeoning, death effects, disease, poison
 Resist: cold 10, electricity 10, fire 10

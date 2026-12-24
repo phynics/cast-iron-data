@@ -24,7 +24,7 @@ fortitude = "+5"
 reflex = "+10"
 will = "+8"
 melee = "bite +12 (1d8+4 plus grab and poison)"
-special_attacks = "poison"
+special_attacks = "constrict (1d8+4)~poison"
 special_qualities = "gift of the sea"
 abilities = ["16", "18", "17", "15", "15", "16"]
 +++
@@ -61,9 +61,8 @@ Will: +8
 
 ::: statblock
 Speed: 20 ft., fly 40 ft. (good)
-Constrict: 1d8+4
 Melee: bite +12 (1d8+4 plus [grab](ref/umr/grab) and poison)
-Spec Att: poison
+Spec Att: constrict (1d8+4), poison
 :::
 
 ::: statblock

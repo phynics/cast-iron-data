@@ -18,12 +18,12 @@ creature_type = "aberration"
 size = "large"
 alignment = "chaotic evil"
 ac = "26/12/23"
-hp = "150~15d8+2d12+70~17"
+hp = "150 (17 HD; 15d8+2d12+70)"
 fortitude = "+12"
 reflex = "+8"
 will = "+14"
 melee = "bite +20 (1d8+8), 4 claws +20 (1d6+8)"
-special_attacks = "rage (10 rounds/day)~rage power (no escape)"
+special_attacks = "rage (10 rounds/day)~rage power (no escape)~rend (2 claws, 1d6+12)"
 special_qualities = "compression, fast movement"
 abilities = ["27", "16", "18", "13", "20", "9"]
 +++
@@ -52,12 +52,12 @@ Armor class: 26
 Touch: 12
 Flat-footed: 23
 AC modifiers: +3 Dex, +14 natural, -1 size
-Hit points: 150 (15d8+2d12+70\~17)
+Hit points: 150 (17 HD; 15d8+2d12+70)
 Fort: +12
 Ref: +8
 Will: +14
 Immune: disease, poison
-Uncanny dodge: present
+Defensive abilities: uncanny dodge
 :::
 
 ### Offense
@@ -66,9 +66,8 @@ Uncanny dodge: present
 Speed: 50 ft., climb 20 ft.
 Melee: bite +20 (1d8+8), 4 claws +20 (1d6+8)
 Reach: 15
-Rend: 2 claws, 1d6+12
 Space: 10
-Spec Att: rage (10 rounds/day), rage power (no escape)
+Spec Att: rage (10 rounds/day), rage power (no escape), rend (2 claws, 1d6+12)
 :::
 
 ### Statistics

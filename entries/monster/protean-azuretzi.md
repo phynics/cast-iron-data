@@ -26,7 +26,7 @@ fortitude = "+6"
 reflex = "+10"
 will = "+7"
 melee = "bite +11 (1d4+3), 2 claws +10 (1d3+3), tail slap +8 (1d4+1 plus grab)"
-special_attacks = "mocking touch~spell pilfer"
+special_attacks = "constrict (1d4+3)~grab (Medium)~mocking touch~spell pilfer"
 special_qualities = "change shape (polymorph), mimic form"
 abilities = ["16", "21", "19", "16", "14", "17"]
 +++
@@ -36,12 +36,11 @@ reptilian maw is filled with tiny, sharp teeth._
 
 ::: statblock
 Challenge rating: 5
-blindsense: 30
 Alignment: Chaotic neutral
 Initiative: +9
 Type: outsider
 Perception: +11
-Senses: Darkvision 60 ft., Detect law
+Senses: Blindsense 30 ft., Darkvision 60 ft., Detect law
 Size: small
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Experience points: 1,600
@@ -69,10 +68,8 @@ Sr: 16
 
 ::: statblock
 Speed: 30 ft., swim 30 ft., fly 30 ft. (perfect)
-Constrict: 1d4+3
-Grab: Medium
 Melee: bite +11 (1d4+3), 2 claws +10 (1d3+3), tail slap +8 (1d4+1 plus grab)
-Spec Att: mocking touch, spell pilfer
+Spec Att: constrict (1d4+3), grab (Medium), mocking touch, spell pilfer
 :::
 
 ::: statblock

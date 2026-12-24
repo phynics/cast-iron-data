@@ -52,8 +52,7 @@ Fort: +3
 Ref: +8
 Will: +5
 Dr: 5/cold iron
-Vulner: sonic
-Weaknesses: music susceptibility
+Weaknesses: music susceptibility, vulnerable to sonic
 :::
 
 ### Offense
@@ -82,7 +81,7 @@ Combat maneuver defense: 16
 Feats: Agile Maneuvers, Improved Initiative, Weapon Finesse
 Skills: Bluff +10, Disable Device +9, Disguise +10, Perception +13, Sense Motive +9, Stealth +12, Survival +6
 Racial Modifiers: +4 Perception
-Languages: Common, Gm, Sylvan
+Languages: Common, Gnome, Sylvan
 :::
 
 ### Ecology

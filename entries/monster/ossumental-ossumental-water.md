@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+8"
 will = "+12"
 melee = "4 slams +21 (1d8+10/19-20)"
-special_attacks = "discorporate"
+special_attacks = "breath weapon (40-ft. cone, 6d6 bludgeoning and cold, Reflex DC 18 half, usable every 1d4 rounds)~discorporate"
 abilities = ["30", "17", "-", "9", "14", "21"]
 +++
 
@@ -59,11 +59,10 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 30 ft., swim 90 ft.
-Br Weap: 40-ft. cone, 6d6 bludgeoning and cold, Reflex DC 18 half, usable every 1d4 rounds
 Melee: 4 slams +21 (1d8+10/19-20)
 Reach: 10
 Space: 10
-Spec Att: discorporate
+Spec Att: breath weapon (40-ft. cone, 6d6 bludgeoning and cold, Reflex DC 18 half, usable every 1d4 rounds), discorporate
 :::
 
 ### Statistics

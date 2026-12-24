@@ -25,6 +25,7 @@ reflex = "+6"
 will = "+10"
 melee = "morningstar +22/+17/+12 (4d6+18) or 2 slams +22 (2d6+12)"
 ranged = "rock +12 (2d6+18)"
+special_attacks = "rock throwing (140 ft.)"
 special_qualities = "oversized weapon"
 abilities = ["35", "13", "23", "12", "16", "12"]
 +++
@@ -55,7 +56,7 @@ Hit points: 168 (16d8+96)
 Fort: +16
 Ref: +6
 Will: +10
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -65,7 +66,7 @@ Speed: 50 ft.
 Melee: morningstar +22/+17/+12 (4d6+18) or 2 slams +22 (2d6+12)
 Ranged: rock +12 (2d6+18)
 Reach: 15
-Rock Th: 140 ft.
+Spec Att: rock throwing (140 ft.)
 Space: 15
 :::
 

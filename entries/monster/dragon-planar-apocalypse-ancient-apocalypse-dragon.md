@@ -24,7 +24,7 @@ fortitude = "+24"
 reflex = "+17"
 will = "+25"
 melee = "bite +40 (4d6+24/19-20 plus grab), 2 claws +40 (2d8+16), tail slap +38 (2d8+24/19-20)"
-special_attacks = "blight coils~crush~soul reaver~tail sweep~virulence"
+special_attacks = "blight coils~breath weapon (60-ft. cone, 20d6 cold plus disease, DC 31)~constrict (4d6+24)~crush~soul reaver~tail sweep~virulence"
 special_qualities = "planar infusion (300 ft.)"
 abilities = ["43", "8", "27", "24", "25", "24"]
 +++
@@ -64,13 +64,11 @@ Sr: 32
 
 ::: statblock
 Speed: 60 ft., fly 250 ft. (clumsy)
-Br Weap: 60-ft. cone, 20d6 cold plus disease, DC 31
-Constrict: 4d6+24
 Melee: bite +40 (4d6+24/19-20 plus [grab](ref/umr/grab)), 2 claws +40 (2d8+16), tail slap +38 (2d8+24/19-20)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: blight coils, crush, soul reaver, tail sweep, virulence
+Spec Att: blight coils, breath weapon (60-ft. cone, 20d6 cold plus disease, DC 31), constrict (4d6+24), crush, soul reaver, tail sweep, virulence
 :::
 
 ::: statblock

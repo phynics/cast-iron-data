@@ -18,7 +18,7 @@ subtypes = ["evil", "extraplanar", "kyton", "lawful"]
 size = "colossal"
 alignment = "lawful evil"
 ac = "46/24/32"
-hp = "610~33d10+429"
+hp = "610 (33d10+429); regeneration 30 (deific or mythic)"
 fortitude = "+31"
 reflex = "+24"
 will = "+23"
@@ -51,14 +51,13 @@ Armor class: 46
 Touch: 24
 Flat-footed: 32
 AC modifiers: +13 Dex, +1 dodge, +22 natural, +8 profane, -8 size
-Hit points: 610 (33d10+429)
+Hit points: 610 (33d10+429); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +31
 Ref: +24
 Will: +23
 Defensive abilities: cloak of ice, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 20/epic, good, and silver
 Immune: charm effects, cold, compulsion effects, fear effects, nonlethal damage, pain, petrification, poison
-Regen: 30 (deific or mythic)
 Resist: acid 30, electricity 30
 Sr: 37
 :::

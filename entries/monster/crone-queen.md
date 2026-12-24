@@ -22,12 +22,12 @@ subtypes = ["cold"]
 size = "medium"
 alignment = "neutral evil"
 ac = "30/16/24"
-hp = "209~22d8+110"
+hp = "209 (22d8+110); fast healing 10"
 fortitude = "+13"
 reflex = "+14"
 will = "+18"
 melee = "ice staff +27/+22/+17/+12 (1d6+14 plus 1d6 cold and energy drain) or 2 claws +22 (1d6+6 plus 1d6 cold and energy drain)"
-special_attacks = "cold~hexes (blight, evil eye, hoarfrost, ice tomb, misfortune)~ice staff~unearthly cold"
+special_attacks = "cold~energy drain (2 levels, DC 25)~hexes (blight, evil eye, hoarfrost, ice tomb, misfortune)~ice staff~unearthly cold"
 abilities = ["23", "20", "-", "19", "17", "18"]
 +++
 
@@ -38,11 +38,10 @@ stretched over its icy bones._
 Challenge rating: 15
 aura: fear aura (30 ft., DC 25)
 Initiative: +9
-Lifesense: present
 Size: medium
 Alignment: Neutral evil
 Perception: +32
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Subtype: Cold
 Type: undead
 Experience points: 51,200
@@ -55,25 +54,23 @@ Armor class: 30
 Touch: 16
 Flat-footed: 24
 AC modifiers: +4 armor, +5 Dex, +1 Dodge, +10 natural
-Hit points: 209 (22d8+110)
+Hit points: 209 (22d8+110); [fast healing](ref/umr/fast-healing) 10
 Fort: +13
 Ref: +14
 Will: +18
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 10/cold iron and slashing
-Fh: 10
 Immune: cold, [undead traits](ref/umr/undead-traits)
 Sr: 26
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-E Drain: 2 levels, DC 25
 Melee: ice staff +27/+22/+17/+12 (1d6+14 plus 1d6 cold and energy drain) or 2 claws +22 (1d6+6 plus 1d6 cold and energy drain)
-Spec Att: cold, hexes ([blight](ref/hex/blight), [evil eye](ref/hex/evil-eye), [hoarfrost](ref/hex/hoarfrost), [ice tomb](ref/hex/ice-tomb), [misfortune](ref/hex/misfortune)), ice staff, unearthly cold
+Spec Att: cold, energy drain (2 levels, DC 25), hexes ([blight](ref/hex/blight), [evil eye](ref/hex/evil-eye), [hoarfrost](ref/hex/hoarfrost), [ice tomb](ref/hex/ice-tomb), [misfortune](ref/hex/misfortune)), ice staff, unearthly cold
 :::
 
 ::: statblock

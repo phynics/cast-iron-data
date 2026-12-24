@@ -24,6 +24,7 @@ reflex = "+2"
 will = "+7"
 melee = "mwk falchion +8 (2d4+4/18-20)"
 ranged = "javelin +5 (1d6+3)"
+special_attacks = "channel negative energy (6/day, DC 15, 2d6)"
 abilities = ["17", "12", "10", "8", "16", "12"]
 +++
 
@@ -58,7 +59,7 @@ Will: +7
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: 6/day, DC 15, 2d6
+Spec Att: channel negative energy (6/day, DC 15, 2d6)
 Melee: mwk falchion +8 (2d4+4/18-20)
 Ranged: javelin +5 (1d6+3)
 :::

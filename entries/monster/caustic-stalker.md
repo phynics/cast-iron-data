@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+13"
 will = "+4"
 melee = "2 slams +15 (1d6 plus chemical burn)"
-special_attacks = "chemical"
+special_attacks = "breath weapon (15-ft. cone, 5d6 acid damage plus poison, Reflex DC 18 half, usable every 1d4 rounds)~chemical burn (1d6, DC 18)"
 special_qualities = "misty form"
 abilities = ["-", "27", "20", "5", "14", "11"]
 +++
@@ -55,7 +55,7 @@ Hit points: 73 (7d10+35)
 Fort: +10
 Ref: +13
 Will: +4
-Amorph: present
+Defensive abilities: amorphous
 Dr: 5/-
 Immune: acid, [elemental](ref/subtype/elemental) traits
 Weaknesses: vulnerable to wind
@@ -65,10 +65,8 @@ Weaknesses: vulnerable to wind
 
 ::: statblock
 Speed: fly 40 ft. (perfect)
-Br Weap: 15-ft. cone, 5d6 acid damage plus poison, Reflex DC 18 half, usable every 1d4 rounds
-Burn: 1d6, DC 18
 Melee: 2 slams +15 (1d6 plus chemical burn)
-Spec Att: chemical
+Spec Att: breath weapon (15-ft. cone, 5d6 acid damage plus poison, Reflex DC 18 half, usable every 1d4 rounds), chemical burn (1d6, DC 18)
 :::
 
 ### Statistics

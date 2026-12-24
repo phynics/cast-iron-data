@@ -24,6 +24,7 @@ fortitude = "+6"
 reflex = "+12"
 will = "+12"
 melee = "swarm (4d6 plus distraction and 2d6 fire)"
+special_attacks = "distraction (DC 19)"
 special_qualities = "camouflage, transmit senses"
 abilities = ["12", "19", "-", "11", "18", "3"]
 +++
@@ -53,14 +54,14 @@ Ref: +12
 Will: +12
 Defensive abilities: all-around vision, [hardness](ref/umr/hardness) 10, swarm traits
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (perfect)
-Distraction: 19
+Spec Att: distraction (DC 19)
 Melee: swarm (4d6 plus distraction and 2d6 fire)
 Reach: 0
 Space: 10

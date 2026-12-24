@@ -23,6 +23,7 @@ fortitude = "+18"
 reflex = "+4"
 will = "+11"
 melee = "2 pincers +20 (2d8+10/19-20), 2 claws +20 (1d6+10), bite +20 (1d8+10)"
+special_attacks = "rend (2 pincers, 2d8+15)"
 abilities = ["31", "11", "31", "16", "16", "20"]
 +++
 
@@ -64,7 +65,7 @@ Sr: 24
 Speed: 40 ft.
 Melee: 2 pincers +20 (2d8+10/19-20), 2 claws +20 (1d6+10), bite +20 (1d8+10)
 Reach: 15
-Rend: 2 pincers, 2d8+15
+Spec Att: rend (2 pincers, 2d8+15)
 Space: 15
 :::
 

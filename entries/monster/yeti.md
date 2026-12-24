@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+6"
 will = "+6"
 melee = "2 claws +9 (1d6+4 plus 1d6 cold)"
-special_attacks = "frightful gaze"
+special_attacks = "cold~frightful gaze~rend (2 claws, 1d6+6 plus 1d6 cold)"
 abilities = ["19", "12", "15", "9", "12", "10"]
 +++
 
@@ -55,7 +55,7 @@ Fort: +6
 Ref: +6
 Will: +6
 Immune: cold
-Vulner: fire
+Weaknesses: vulnerability to fire
 :::
 
 ### Offense
@@ -64,9 +64,8 @@ Vulner: fire
 Speed: 40 ft., climb 30 ft.
 Melee: 2 claws +9 (1d6+4 plus 1d6 cold)
 Reach: 10
-Rend: 2 claws, 1d6+6 plus 1d6 cold
 Space: 10
-Spec Att: frightful gaze
+Spec Att: cold, frightful gaze, rend (2 claws, 1d6+6 plus 1d6 cold)
 :::
 
 ### Statistics

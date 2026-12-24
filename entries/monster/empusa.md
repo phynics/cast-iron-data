@@ -19,12 +19,12 @@ subtypes = ["chaotic", "extraplanar", "shapechanger"]
 size = "medium"
 alignment = "chaotic neutral"
 ac = "28/18/20"
-hp = "174~12d10+108"
+hp = "174 (12d10+108); fast healing 5"
 fortitude = "+17"
 reflex = "+16"
 will = "+10"
 melee = "lash +22/+17/+12 (1d6+5/×2 plus poison)"
-special_attacks = "lash"
+special_attacks = "lash~sneak attack +3d6"
 special_qualities = "change shape (elf; alter self)"
 abilities = ["17", "26", "29", "18", "22", "23"]
 +++
@@ -51,12 +51,11 @@ Armor class: 28
 Touch: 18
 Flat-footed: 20
 AC modifiers: +8 Dex, +10 natural
-Hit points: 174 (12d10+108)
+Hit points: 174 (12d10+108); [fast healing](ref/umr/fast-healing) 5
 Fort: +17
 Ref: +16
 Will: +10
 Dr: 10/lawful
-Fh: 5
 Immune: disease, electricity, poison
 Sr: 24
 :::
@@ -68,9 +67,8 @@ Speed: 30 ft., fly 60 ft. (good)
 Melee: lash +22/+17/+12 (1d6+5/×2 plus poison)
 Reach: 5
 Reach P: 10 ft. with lash
-Sneak: +3d6
 Space: 5
-Spec Att: lash
+Spec Att: lash, sneak attack +3d6
 :::
 
 ::: statblock

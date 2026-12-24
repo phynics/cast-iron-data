@@ -36,13 +36,12 @@ _This lanky ebon humanoid has bat-like wings, horns, and a long prehensile tail,
 
 ::: statblock
 Challenge rating: 4
-blindsight: 60
 Alignment: Chaotic neutral
 Initiative: +6
 Size: medium
 Type: Monstrous humanoid
 Perception: +6
-Senses: All-around vision, Darkvision 60 ft.
+Senses: All-around vision, Blindsight 60 ft., Darkvision 60 ft.
 Subtype: Extraplanar
 Experience points: 1,200
 :::

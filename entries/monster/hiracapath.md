@@ -24,7 +24,7 @@ fortitude = "+11"
 reflex = "+6"
 will = "+9"
 melee = "gore +14 (1d8+6), 2 hooves +12 (1d6+3)"
-special_attacks = "nonlethal mastery"
+special_attacks = "nonlethal mastery~powerful charge (gore, 2d8+9)"
 special_qualities = "glorious nimbus"
 abilities = ["22", "12", "21", "3", "16", "17"]
 +++
@@ -64,10 +64,9 @@ Resist: electricity 5, fire 5
 ::: statblock
 Speed: 40 ft.
 Melee: gore +14 (1d8+6), 2 hooves +12 (1d6+3)
-Pow Ch: gore, 2d8+9
 Reach: 5
 Space: 10
-Spec Att: nonlethal mastery
+Spec Att: nonlethal mastery, powerful charge (gore, 2d8+9)
 :::
 
 ::: statblock

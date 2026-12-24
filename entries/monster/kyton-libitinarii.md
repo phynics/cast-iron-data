@@ -18,7 +18,7 @@ subtypes = ["cold", "evil", "extraplanar", "kyton", "lawful"]
 size = "medium"
 alignment = "lawful evil"
 ac = "28/17/21"
-hp = "184~16d10+96"
+hp = "184 (16d10+96); regeneration 5 (good weapons and spells, silver weapons)"
 fortitude = "+16"
 reflex = "+17"
 will = "+13"
@@ -50,24 +50,23 @@ Armor class: 28
 Touch: 17
 Flat-footed: 21
 AC modifiers: +7 Dex, +11 natural
-Hit points: 184 (16d10+96)
+Hit points: 184 (16d10+96); [regeneration](ref/umr/regeneration) 5 (good weapons and spells, silver weapons)
 Fort: +16
 Ref: +17
 Will: +13
 Defensive abilities: icy fiend
 Dr: 10/good or silver
 Immune: cold
-Regen: 5 (good weapons and spells, silver weapons)
 Sr: 24
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 30 ft.
+Speed: 30 ft.; _[air walk](ref/spell/air-walk)_
 Melee: 2 claws +22 (2d6+6 plus 2d6 cold), 2 chains +22 (1d8+6)
 Ranged: 4 icicles +23 (1d8+6/19-20/×3 plus 2d6 cold)
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Spec Att: perfect freeze, unnerving gaze (30 ft., DC 21)
 :::
 

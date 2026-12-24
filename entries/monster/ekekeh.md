@@ -35,10 +35,9 @@ Challenge rating: 4
 Type: fey
 Initiative: +7
 Size: large
-Lifesense: present
 Alignment: Neutral good
 Perception: +9
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Lifesense, Low-light vision
 Subtype: Aquatic
 Experience points: 1,200
 :::
@@ -63,10 +62,9 @@ Resist: cold 5
 ### Offense
 
 ::: statblock
-Speed: swim 80 ft.
+Speed: swim 80 ft.; telekinetic levitation
 Melee: bite +6 (1d8+1 plus 3d6 electricity)
 Reach: 5
-Sp Extra: telekinetic levitation
 Space: 10
 :::
 

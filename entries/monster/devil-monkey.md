@@ -24,6 +24,7 @@ reflex = "+9"
 will = "+5"
 melee = "bite +15 (2d8+15 plus puncture armor)"
 ranged = "rock +8 (1d8+10)"
+special_attacks = "rock throwing (30 ft.)"
 abilities = ["31", "17", "16", "2", "15", "10"]
 +++
 
@@ -61,7 +62,7 @@ Speed: 40 ft.
 Melee: bite +15 (2d8+15 plus puncture armor)
 Ranged: rock +8 (1d8+10)
 Reach: 15
-Rock Th: 30 ft.
+Spec Att: rock throwing (30 ft.)
 Space: 15
 :::
 

@@ -19,12 +19,13 @@ subtypes = ["sasquatch"]
 size = "medium"
 alignment = "lawful neutral"
 ac = "16/14/12"
-hp = "56~3d8+3d10+27~6"
+hp = "56 (6 HD; 3d8+3d10+27)"
 fortitude = "+8"
 reflex = "+10"
 will = "+4"
 melee = "+1 greatclub +13 (1d10+10) or slam +11 (1d4+9)"
 ranged = "rock +10 (1d6+6)"
+special_attacks = "rock throwing (120 ft.)"
 special_qualities = "favored terrain (forest +4, mountain +2), live in comfort, pungency, track +1, wild empathy +2, woodland stride"
 abilities = ["22", "19", "18", "11", "14", "9"]
 +++
@@ -53,7 +54,7 @@ Armor class: 16
 Touch: 14
 Flat-footed: 12
 AC modifiers: +4 Dex, +2 natural
-Hit points: 56 (3d8+3d10+27\~6)
+Hit points: 56 (6 HD; 3d8+3d10+27)
 Fort: +8
 Ref: +10
 Will: +4
@@ -65,7 +66,7 @@ Will: +4
 Speed: 40 ft.
 Melee: +1 greatclub +13 (1d10+10) or slam +11 (1d4+9)
 Ranged: rock +10 (1d6+6)
-Rock Th: 120 ft.
+Spec Att: rock throwing (120 ft.)
 :::
 
 ### Statistics

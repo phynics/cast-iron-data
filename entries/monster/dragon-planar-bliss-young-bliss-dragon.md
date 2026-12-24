@@ -24,7 +24,7 @@ fortitude = "+14"
 reflex = "+10"
 will = "+12"
 melee = "bite +19 (2d6+9), 2 claws +20 (1d8+6/19-20), tail slap +14 (1d8+9), 2 wings +14 (1d6+3)"
-special_attacks = "subduing strikes"
+special_attacks = "breath weapon (80-ft. line, 6d10 electricity, DC 22)~subduing strikes"
 special_qualities = "change shape, lay on hands (7d6, 12/day)"
 abilities = ["23", "12", "21", "16", "17", "20"]
 +++
@@ -38,7 +38,7 @@ Initiative: +5
 Size: large
 Alignment: Neutral good
 Perception: +24
-Senses: Dragon sense
+Senses: Dragon senses
 Subtype: Extraplanar, Good
 Experience points: 19,200
 :::
@@ -61,12 +61,11 @@ Immune: ability damage, ability drain, electricity, paralysis, petrification, sl
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (poor)
-Br Weap: 80-ft. line, 6d10 electricity, DC 22
 Melee: bite +19 (2d6+9), 2 claws +20 (1d8+6/19-20), tail slap +14 (1d8+9), 2 wings +14 (1d6+3)
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 10
-Spec Att: subduing strikes
+Spec Att: breath weapon (80-ft. line, 6d10 electricity, DC 22), subduing strikes
 :::
 
 ::: statblock

@@ -26,7 +26,7 @@ fortitude = "+14"
 reflex = "+8"
 will = "+11"
 melee = "bite +18 (2d6+8), 2 claws +18 (1d6+8), tail slap +13 (3d6+4 plus poison)"
-special_attacks = "poison~quill barrage"
+special_attacks = "breath weapon (50-ft. line, 6d6 fire damage, Reflex DC 20 half, usable every 1d4 rounds)~poison~quill barrage"
 abilities = ["27", "12", "21", "6", "15", "12"]
 +++
 
@@ -55,9 +55,8 @@ Hit points: 126 (11d12+55)
 Fort: +14
 Ref: +8
 Will: +11
-Defensive abilities: quills
+Defensive abilities: ferocity, quills
 Dr: 5/magic
-Ferocity: present
 Immune: fire, paralysis, sleep
 Sr: 21
 Weaknesses: vulnerable tail
@@ -67,11 +66,10 @@ Weaknesses: vulnerable tail
 
 ::: statblock
 Speed: 30 ft., swim 30 ft.
-Br Weap: 50-ft. line, 6d6 fire damage, Reflex DC 20 half, usable every 1d4 rounds
 Melee: bite +18 (2d6+8), 2 claws +18 (1d6+8), tail slap +13 (3d6+4 plus poison)
 Reach: 10
 Space: 10
-Spec Att: poison, quill barrage
+Spec Att: breath weapon (50-ft. line, 6d6 fire damage, Reflex DC 20 half, usable every 1d4 rounds), poison, quill barrage
 :::
 
 ### Statistics

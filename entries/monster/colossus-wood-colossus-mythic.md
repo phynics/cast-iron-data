@@ -18,12 +18,12 @@ subtypes = ["colossus", "mythic"]
 size = "gargantuan"
 alignment = "neutral"
 ac = "35/5/35"
-hp = "237~18d10+138"
+hp = "237 (18d10+138); fast healing 20"
 fortitude = "+6"
 reflex = "+7"
 will = "+9"
 melee = "3 slams +31 (2d12+17) or stomp +31 (4d12+25 plus pinning stomp)"
-special_attacks = "mythic quickening~pinning stomp"
+special_attacks = "mythic power (6/day, surge +1d8)~mythic quickening~pinning stomp"
 special_qualities = "alternate form, mythic creation, mythic resilience"
 abilities = ["45", "9", "-", "5", "12", "16"]
 +++
@@ -54,27 +54,24 @@ Armor class: 35
 Touch: 5
 Flat-footed: 35
 AC modifiers: -1 Dex, +30 natural, -4 size
-Hit points: 237 (18d10+138)
+Hit points: 237 (18d10+138); [fast healing](ref/umr/fast-healing) 20
 Fort: +6
 Ref: +7
 Will: +9
 Dr: 10/epic
-Fh: 20
 Immune: [construct traits](ref/umr/construct-traits)
-Sec Save: present
-Vulner: fire
+Defensive abilities: second save
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 60 ft.
-M Power: 6/day, surge +1d8
+Speed: 60 ft.; woodland stride
 Melee: 3 slams +31 (2d12+17) or stomp +31 (4d12+25 plus pinning stomp)
 Reach: 20
-Sp Extra: woodland stride
 Space: 20
-Spec Att: mythic quickening, pinning stomp
+Spec Att: mythic power (6/day, surge +1d8), mythic quickening, pinning stomp
 :::
 
 ### Statistics

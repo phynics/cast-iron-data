@@ -33,12 +33,11 @@ shell along with several hooked legs._
 
 ::: statblock
 Challenge rating: 5
-blindsense: 30
 Alignment: Chaotic evil
 Initiative: +4
 Type: outsider
 Perception: +10
-Senses: Darkvision 60 ft., Detect chaos, Detect evil, Scent
+Senses: Blindsense 30 ft., Darkvision 60 ft., Detect chaos, Detect evil, Scent
 Size: small
 Subtype: Aquatic, Chaotic, Evil, Extraplanar, Qlippoth
 Experience points: 1,600
@@ -82,7 +81,7 @@ Per day: 1/day: invisibility
 
 ::: statblock
 Ability scores: Str 15, Dex 10, Con 17, Int 6, Wis 13, Cha 12
-Base attack bonus: +5
+Base attack bonus: +6
 Combat maneuver bonus: +7
 Combat maneuver defense: 17 (can't be tripped)
 Feats: Improved Initiative, Lightning Reflexes, Weapon Focus (bite)

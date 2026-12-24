@@ -23,7 +23,7 @@ fortitude = "+2"
 reflex = "+7"
 will = "+4"
 melee = "2 claws +5 (1d4+1)"
-special_attacks = "steal skin"
+special_attacks = "sneak attack +1d6~steal skin"
 abilities = ["12", "17", "13", "16", "10", "17"]
 +++
 
@@ -59,8 +59,7 @@ Will: +4
 ::: statblock
 Speed: 30 ft.
 Melee: 2 claws +5 (1d4+1)
-Sneak: +1d6
-Spec Att: steal skin
+Spec Att: sneak attack +1d6, steal skin
 :::
 
 ### Statistics

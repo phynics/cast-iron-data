@@ -23,7 +23,7 @@ fortitude = "+11"
 reflex = "+5"
 will = "+9"
 melee = "bite +12 (1d8+6), 4 tentacles +8 (1d4+3 plus grab)"
-special_attacks = "braincloud~horrific appearance (DC 15)"
+special_attacks = "braincloud~horrific appearance (DC 15)~constrict (1d4+6)"
 abilities = ["22", "16", "23", "12", "19", "15"]
 +++
 
@@ -56,18 +56,17 @@ Will: +9
 Dr: 10/cold iron or lawful
 Immune: cold, poison, mind-affecting effects
 Resist: acid 10, electricity 10, fire 10
-Uncanny dodge: present
+Defensive abilities: uncanny dodge
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Constrict: 1d4+6
 Melee: bite +12 (1d8+6), 4 tentacles +8 (1d4+3 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: braincloud, horrific appearance (DC 15)
+Spec Att: braincloud, horrific appearance (DC 15), constrict (1d4+6)
 :::
 
 ::: statblock

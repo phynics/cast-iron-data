@@ -25,7 +25,7 @@ reflex = "+11"
 will = "+12"
 melee = "mwk ranseur +24/+19/+14 (4d6+19)"
 ranged = "rock +14 (2d6+19 plus 6d6 fire)"
-special_attacks = "hurl fireball"
+special_attacks = "hurl fireball~rock throwing (140 ft.)"
 special_qualities = "planar empowerment"
 abilities = ["37", "16", "26", "20", "22", "15"]
 +++
@@ -61,7 +61,7 @@ Will: +12
 Dr: 10/chaotic
 Immune: fire
 Resist: acid 10, cold 10, electricity 10, sonic 10
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -71,9 +71,8 @@ Speed: 60 ft.
 Melee: mwk ranseur +24/+19/+14 (4d6+19)
 Ranged: rock +14 (2d6+19 plus 6d6 fire)
 Reach: 20
-Rock Th: 140 ft.
 Space: 20
-Spec Att: hurl fireball
+Spec Att: hurl fireball, rock throwing (140 ft.)
 :::
 
 ::: statblock

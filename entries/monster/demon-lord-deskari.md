@@ -18,7 +18,7 @@ subtypes = ["chaotic", "demon", "earth", "evil", "extraplanar"]
 size = "gargantuan"
 alignment = "chaotic evil"
 ac = "47/32/37"
-hp = "742~33d10+561"
+hp = "742 (33d10+561); regeneration 30 (epic and good or deific)"
 fortitude = "+31"
 reflex = "+32"
 will = "+32"
@@ -51,14 +51,13 @@ Armor class: 47
 Touch: 32
 Flat-footed: 37
 AC modifiers: +4 deflection, +10 Dex, +15 natural, +12 profane, -4 size
-Hit points: 742 (33d10+561)
+Hit points: 742 (33d10+561); [regeneration](ref/umr/regeneration) 30 (epic and good or deific)
 Fort: +31
 Ref: +32
 Will: +32
 Defensive abilities: Abyssal resurrection, all-around vision, _[freedom of movement](ref/spell/freedom-of-movement)_, rasping armor
 Dr: 20/cold iron, epic, and good
 Immune: ability damage and drain, charm and compulsion effects, death effects, electricity, energy drain, petrification, poison
-Regen: 30 (epic and good or deific)
 Resist: acid 30, cold 30, fire 30
 Sr: 40
 :::

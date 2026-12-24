@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+7"
 will = "+10"
 melee = "bite +13 (2d6+6), 2 claws +14 (1d8+4), 2 wings +11 (1d6+2), tail slap +11 (1d8+6)"
+special_attacks = "breath weapon (40-ft. cone, 6d8 electricity, DC 18)"
 abilities = ["18", "11", "17", "12", "16", "15"]
 +++
 
@@ -60,7 +61,7 @@ Immune: electricity, paralysis, sleep
 
 ::: statblock
 Speed: 40 ft., swim 40 ft., fly 200 ft. (poor)
-Br Weap: 40-ft. cone, 6d8 electricity, DC 18
+Spec Att: breath weapon (40-ft. cone, 6d8 electricity, DC 18)
 Melee: bite +13 (2d6+6), 2 claws +14 (1d8+4), 2 wings +11 (1d6+2), tail slap +11 (1d8+6)
 :::
 

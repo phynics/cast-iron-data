@@ -25,18 +25,17 @@ fortitude = "+1"
 reflex = "+1"
 will = "+4"
 melee = "slam +3 (1d4 plus grab)"
-special_attacks = "engulfing drop"
+special_attacks = "constrict (1d4)~engulfing drop~strangle"
 abilities = ["10", "12", "12", "3", "13", "9"]
 +++
 
 ::: statblock
 Challenge rating: 2
 Type: aberration
-blindsense: 10
 Initiative: +1
 Alignment: Neutral
 Perception: +8
-Senses: Darkvision 60 ft., Scent
+Senses: Blindsense 10 ft., Darkvision 60 ft., Scent
 Size: tiny
 Experience points: 600
 :::
@@ -52,7 +51,7 @@ Hit points: 11 (2d8+2)
 Fort: +1
 Ref: +1
 Will: +4
-Amorph: present
+Defensive abilities: amorphous
 Immune: sleep effects
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity), susceptible to alcohol
 :::
@@ -61,12 +60,10 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity), susceptible to alcoh
 
 ::: statblock
 Speed: 10 ft., climb 5 ft.
-Constrict: 1d4
 Melee: slam +3 (1d4 plus [grab](ref/umr/grab))
 Reach: 0
 Space: 2-1/2
-Spec Att: engulfing drop
-Strangle: present
+Spec Att: constrict (1d4), engulfing drop, strangle
 :::
 
 ### Statistics

@@ -18,7 +18,7 @@ creature_type = "plant"
 size = "gargantuan"
 alignment = "neutral"
 ac = "39/12/33"
-hp = "356~23d8+253"
+hp = "356 (23d8+253); fast healing 15"
 fortitude = "+23"
 reflex = "+15"
 will = "+19"
@@ -38,9 +38,7 @@ Initiative: +10
 Alignment: Neutral
 Perception: +40
 Type: plant
-Senses: Detect thoughts, Low-light vision
-thoughtsense: 60
-tremorsense: 120
+Senses: Detect thoughts (DC 21), Low-light vision, Thoughtsense 60 ft., Tremorsense 120 ft.
 Experience points: 307,200
 :::
 
@@ -51,12 +49,11 @@ Armor class: 39
 Touch: 12
 Flat-footed: 33
 AC modifiers: +6 Dex, +27 natural, -4 size
-Hit points: 356 (23d8+253)
+Hit points: 356 (23d8+253); [fast healing](ref/umr/fast-healing) 15
 Fort: +23
 Ref: +15
 Will: +19
 Dr: 15/cold iron and slashing
-Fh: 15
 Immune: daze, [plant traits](ref/umr/plant-traits)
 Resist: cold 30, electricity 30, fire 30
 :::
@@ -97,7 +94,7 @@ Combat maneuver bonus: +35
 Combat maneuver defense: 51 (can't be tripped)
 Feats: Ability Focus (hope theft), Alertness, Combat Reflexes, Greater Spell Focus (divination), Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Quicken Spell, Spell Focus (divination), Toughness, Weapon Focus (slam)
 Skills: Bluff +32, Diplomacy +32, Knowledge (arcana, history, nature) +29, Perception +40, Sense Motive +37, Spellcraft +29
-Languages: Aklo, Common, Elven, Giant, Gm, Sylvan; [telepathy](ref/umr/telepathy) 300 ft.
+Languages: Aklo, Common, Elven, Giant, Gnome, Sylvan; [telepathy](ref/umr/telepathy) 300 ft.
 :::
 
 ### Ecology

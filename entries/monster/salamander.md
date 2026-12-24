@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+7"
 will = "+6"
 melee = "spear +11/+6 (1d8+4/×3 plus 1d6 fire), tail slap +6 (2d6+1 plus 1d6 fire and grab)"
-special_attacks = "heat"
+special_attacks = "constrict (2d6+4 plus 1d6 fire)~heat"
 abilities = ["16", "13", "18", "14", "15", "13"]
 +++
 
@@ -56,19 +56,18 @@ Ref: +7
 Will: +6
 Dr: 10/magic
 Immune: fire
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft.
-Constrict: 2d6+4 plus 1d6 fire
 Melee: spear +11/+6 (1d8+4/×3 plus 1d6 fire), tail slap +6 (2d6+1 plus 1d6 fire and [grab](ref/umr/grab))
 Reach: 5
 Reach P: 10 ft. with tail
 Space: 5
-Spec Att: heat
+Spec Att: constrict (2d6+4 plus 1d6 fire), heat
 :::
 
 ### Statistics

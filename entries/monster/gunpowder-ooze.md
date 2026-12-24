@@ -27,7 +27,7 @@ reflex = "+6"
 will = "+1"
 melee = "slam +23 (2d6+13 plus grab and gunpowder residue)"
 ranged = "blast +14 touch (4d6+7 plus gunpowder residue)"
-special_attacks = "blast~combust~gunpowder residue"
+special_attacks = "blast~combust~constrict (2d6+13)~gunpowder residue"
 abilities = ["28", "11", "24", "-", "1", "1"]
 +++
 
@@ -56,20 +56,19 @@ Fort: +13
 Ref: +6
 Will: +1
 Immune: cold, [ooze traits](ref/umr/ooze-traits)
-Split: slashing or fire, 46 hp
-Vulner: fire
+Defensive abilities: split (slashing or fire, 46 hp)
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft., climb 20 ft.
-Constrict: 2d6+13
 Melee: slam +23 (2d6+13 plus [grab](ref/umr/grab) and gunpowder residue)
 Ranged: blast +14 touch (4d6+7 plus gunpowder residue)
 Reach: 10
 Space: 10
-Spec Att: blast, combust, gunpowder residue
+Spec Att: blast, combust, constrict (2d6+13), gunpowder residue
 :::
 
 ### Statistics

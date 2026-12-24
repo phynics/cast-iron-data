@@ -19,7 +19,7 @@ subtypes = ["incorporeal"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "16/15/12"
-hp = "60~8d8+24"
+hp = "60 (8d8+24); fast healing 0 (see special abilities)"
 fortitude = "+5"
 reflex = "+5"
 will = "+9"
@@ -51,14 +51,12 @@ Armor class: 16
 Touch: 15
 Flat-footed: 12
 AC modifiers: +3 deflection, +3 Dex
-Hit points: 60 (8d8+24)
+Hit points: 60 (8d8+24); [fast healing](ref/umr/fast-healing) 0 (see special abilities)
 Fort: +5
 Ref: +5
 Will: +9
-Chan Res: +3
-Fh: 0 (see special abilities)
 Immune: haunts
-Incorporeal: present
+Defensive abilities: channel resistance +3, incorporeal
 :::
 
 ### Offense

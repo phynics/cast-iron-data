@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+9"
 will = "+7"
 melee = "2 slams +10 (1d8+4) or mwk scimitar +11/+6 (1d8+4/18-20)"
-special_attacks = "air mastery"
+special_attacks = "air mastery~whirlwind (1/10 minutes, 10-50 ft. tall, 1d8+4 damage, DC 17)"
 abilities = ["18", "19", "14", "14", "15", "15"]
 +++
 
@@ -63,8 +63,7 @@ Speed: 20 ft., fly 60 ft. (perfect)
 Melee: 2 slams +10 (1d8+4) or mwk scimitar +11/+6 (1d8+4/18-20)
 Reach: 10
 Space: 10
-Spec Att: air mastery
-Whirlwind: 1/10 minutes, 10-50 ft. tall, 1d8+4 damage, DC 17
+Spec Att: air mastery, whirlwind (1/10 minutes, 10-50 ft. tall, 1d8+4 damage, DC 17)
 :::
 
 ::: statblock

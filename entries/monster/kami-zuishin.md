@@ -18,7 +18,7 @@ subtypes = ["kami", "native"]
 size = "medium"
 alignment = "lawful good"
 ac = "23/13/20"
-hp = "123~13d10+52"
+hp = "123 (13d10+52); fast healing 5"
 fortitude = "+8"
 reflex = "+13"
 will = "+14"
@@ -50,12 +50,11 @@ Armor class: 23
 Touch: 13
 Flat-footed: 20
 AC modifiers: +6 armor, +3 Dex, +4 natural
-Hit points: 123 (13d10+52)
+Hit points: 123 (13d10+52); [fast healing](ref/umr/fast-healing) 5
 Fort: +8
 Ref: +13
 Will: +14
 Dr: 10/cold iron
-Fh: 5
 Immune: bleed, mind-affecting effects, petrification, polymorph
 Resist: acid 10, electricity 10, fire 10
 Sr: 21

@@ -25,6 +25,7 @@ reflex = "+2"
 will = "+3"
 melee = "greatclub +14/+9 (2d8+10) or 2 slams +13 (1d8+7)"
 ranged = "rock +6 (1d8+10)"
+special_attacks = "rock throwing (120 ft.)"
 abilities = ["25", "8", "19", "6", "10", "7"]
 +++
 
@@ -54,17 +55,17 @@ Hit points: 85 (10d8+40)
 Fort: +11
 Ref: +2
 Will: +3
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor)
 Melee: greatclub +14/+9 (2d8+10) or 2 slams +13 (1d8+7)
 Ranged: rock +6 (1d8+10)
 Reach: 10
-Rock Th: 120 ft.
+Spec Att: rock throwing (120 ft.)
 Space: 10
 :::
 

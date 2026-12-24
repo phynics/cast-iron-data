@@ -27,7 +27,7 @@ fortitude = "+13"
 reflex = "+11"
 will = "+5"
 melee = "2 tendrils +16 (2d8+7 plus grab), bite +15 (1d8+7)"
-special_attacks = "suffocate"
+special_attacks = "constrict (2d8+7)~grab~pull (tendril, 5 ft.)~strangle~suffocate"
 special_qualities = "freeze, water dependency"
 abilities = ["25", "20", "21", "1", "12", "6"]
 +++
@@ -60,22 +60,18 @@ Will: +5
 Defensive abilities: all-around vision
 Dr: 5/slashing
 Immune: [plant traits](ref/umr/plant-traits)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 5 ft., climb 10 ft., swim 20 ft.
-Constrict: 2d8+7
-Grab: present
 Melee: 2 tendrils +16 (2d8+7 plus grab), bite +15 (1d8+7)
-Pull: tendril, 5 ft.
 Reach: 10
 Reach P: 5 ft. with bite
 Space: 10
-Spec Att: suffocate
-Strangle: present
+Spec Att: constrict (2d8+7), grab, pull (tendril, 5 ft.), strangle, suffocate
 :::
 
 ### Statistics

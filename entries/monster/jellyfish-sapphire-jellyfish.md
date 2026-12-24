@@ -34,12 +34,11 @@ bell vibrates with an electrical charge._
 
 ::: statblock
 Challenge rating: 11
-blindsense: 30
 Size: huge
 Initiative: +4
 Alignment: Neutral
 Perception: +1
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Aquatic
 Type: vermin
 Experience points: 12,800
@@ -56,7 +55,7 @@ Hit points: 138 (12d8+84)
 Fort: +15
 Ref: +8
 Will: +5
-Amorph: present
+Defensive abilities: amorphous
 Dr: 10/piercing or slashing
 Immune: electricity, mind-affecting effects
 :::

@@ -32,7 +32,7 @@ fortitude = "+3"
 reflex = "+2"
 will = "+5"
 melee = "slam +4 (1d4+1 plus energy drain)"
-special_attacks = "create spawn"
+special_attacks = "create spawn~energy drain (1 level, DC 14)"
 special_qualities = "create spawn"
 abilities = ["12", "12", "-", "11", "13", "15"]
 +++
@@ -70,9 +70,8 @@ Weaknesses: resurrection vulnerability
 
 ::: statblock
 Speed: 30 ft.
-E Drain: 1 level, DC 14
 Melee: slam +4 (1d4+1 plus energy drain)
-Spec Att: create spawn
+Spec Att: create spawn, energy drain (1 level, DC 14)
 :::
 
 ### Statistics

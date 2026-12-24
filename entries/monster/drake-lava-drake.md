@@ -55,7 +55,7 @@ Fort: +11
 Ref: +10
 Will: +8
 Immune: fire, paralysis, sleep
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense

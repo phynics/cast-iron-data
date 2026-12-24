@@ -22,7 +22,7 @@ fortitude = "+5"
 reflex = "+6"
 will = "+8"
 melee = "bite +10 (2d8+7 plus disease and paralysis)"
-special_attacks = "screech"
+special_attacks = "screech~paralysis (1d4+1 rounds, DC 16)"
 abilities = ["21", "17", "-", "8", "15", "14"]
 +++
 
@@ -31,13 +31,13 @@ green glow._
 
 ::: statblock
 Challenge rating: 5
-blindsense: 120
 Alignment: Chaotic evil
 Initiative: +7
 Size: large
 Perception: +14
 Type: undead
 Experience points: 1,600
+Senses: Blindsense 120 ft.
 :::
 
 ### Defense
@@ -59,10 +59,9 @@ Immune: [undead traits](ref/umr/undead-traits)
 ::: statblock
 Speed: 20 ft., fly 40 ft. (good)
 Melee: bite +10 (2d8+7 plus disease and paralysis)
-Paralysis: 1d4+1 rounds, DC 16
 Reach: 5
 Space: 10
-Spec Att: screech
+Spec Att: screech, paralysis (1d4+1 rounds, DC 16)
 :::
 
 ### Statistics

@@ -18,7 +18,7 @@ creature_type = "undead"
 size = "medium"
 alignment = "lawful evil"
 ac = "21/11/20"
-hp = "85~10d8+40"
+hp = "85 (10d8+40); fast healing 5"
 fortitude = "+7"
 reflex = "+5"
 will = "+12"
@@ -33,13 +33,13 @@ of menace._
 ::: statblock
 Challenge rating: 7
 aura: [frightful presence](ref/umr/frightful-presence) (30 ft., DC 19)
-blindsight: 60
 Initiative: +2
 Alignment: Lawful evil
 Size: medium
 Perception: +16
 Type: undead
 Experience points: 3,200
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -49,12 +49,11 @@ Armor class: 21
 Touch: 11
 Flat-footed: 20
 AC modifiers: +10 armor, +1 Dex
-Hit points: 85 (10d8+40)
+Hit points: 85 (10d8+40); [fast healing](ref/umr/fast-healing) 5
 Fort: +7
 Ref: +5
 Will: +12
-Chan Res: +4
-Fh: 5
+Defensive abilities: channel resistance +4
 Immune: [undead traits](ref/umr/undead-traits)
 Sr: 18
 :::
@@ -62,7 +61,7 @@ Sr: 18
 ### Offense
 
 ::: statblock
-Speed: 30 ft., (20 ft. in armor)
+Speed: 30 ft. (20 ft. in armor)
 Melee: +1 [keen](ref/magic-enh/keen) longsword +14/+9 (1d8+6/17-20 plus 1d6 cold)
 Spec Att: chilling blade, death's calling, summon mount
 :::

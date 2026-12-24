@@ -19,7 +19,7 @@ subtypes = ["chaotic", "evil", "extraplanar"]
 size = "colossal"
 alignment = "chaotic evil"
 ac = "37/7/32"
-hp = "362~25d10+225"
+hp = "362 (25d10+225); fast healing 20"
 fortitude = "+19"
 reflex = "+21"
 will = "+21"
@@ -34,13 +34,12 @@ a massive fanged mouth._
 
 ::: statblock
 Challenge rating: 20
-blindsight: 60
 Alignment: Chaotic evil
 Size: colossal
 Initiative: +9
 Type: outsider
 Perception: +33
-Senses: Darkvision 60 ft.
+Senses: Blindsight 60 ft., Darkvision 60 ft.
 Subtype: Chaotic, Evil, Extraplanar
 Experience points: 307,200
 :::
@@ -52,13 +51,12 @@ Armor class: 37
 Touch: 7
 Flat-footed: 32
 AC modifiers: +5 Dex, +30 natural, -8 size
-Hit points: 362 (25d10+225)
+Hit points: 362 (25d10+225); [fast healing](ref/umr/fast-healing) 20
 Fort: +19
 Ref: +21
 Will: +21
 Defensive abilities: caustic ichor, planar anchor, twisting coils
 Dr: 15/adamantine and lawful
-Fh: 20
 Immune: ability damage, ability drain, acid, disease, mind-affecting effects, poison
 Sr: 31
 :::

@@ -24,7 +24,7 @@ fortitude = "+4"
 reflex = "+9"
 will = "+9"
 melee = "swarm (3d6 plus digest and distraction)"
-special_attacks = "digest"
+special_attacks = "digest~distraction (DC 16)"
 abilities = ["4", "16", "-", "3", "9", "11"]
 +++
 
@@ -54,8 +54,7 @@ Hit points: 54 (12d8)
 Fort: +4
 Ref: +9
 Will: +9
-Amorph: present
-Defensive abilities: swarm traits
+Defensive abilities: amorphous, swarm traits
 Immune: [undead traits](ref/umr/undead-traits)
 Resist: acid 10
 :::
@@ -64,11 +63,10 @@ Resist: acid 10
 
 ::: statblock
 Speed: 30 ft., climb 20 ft., swim 20 ft.
-Distraction: 16
 Melee: swarm (3d6 plus digest and distraction)
 Reach: 0
 Space: 10
-Spec Att: digest
+Spec Att: digest, distraction (DC 16)
 :::
 
 ### Statistics

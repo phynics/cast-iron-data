@@ -23,6 +23,7 @@ fortitude = "+8"
 reflex = "+3"
 will = "+6; +4 vs. poison"
 melee = "mwk quarterstaff +6 (1d4) or bite +5 (1d8 plus paralysis), 2 claws +5 (1d3)"
+special_attacks = "paralysis (1 round, DC 16)"
 special_qualities = "dust child, hold breath, lay on hands (2d6, 3/day), wild empathy +1"
 abilities = ["11", "9", "19", "10", "20", "12"]
 +++
@@ -36,7 +37,7 @@ Initiative: -1
 Alignment: Neutral good
 Type: outsider
 Perception: +12
-Senses: Darkvision 120 ft., Detect snares and pits, Low-light vision
+Senses: Darkvision 120 ft., Detect snares and pits, Low-light vision, Tremorsense 30 ft.
 Size: small
 Subtype: Agathion, Extraplanar, Good
 Experience points: 800
@@ -65,7 +66,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity), revulsion
 ::: statblock
 Speed: 20 ft., burrow 40 ft.
 Melee: mwk quarterstaff +6 (1d4) or bite +5 (1d8 plus paralysis), 2 claws +5 (1d3)
-Paralysis: 1 round, DC 16
+Spec Att: paralysis (1 round, DC 16)
 :::
 
 ::: statblock

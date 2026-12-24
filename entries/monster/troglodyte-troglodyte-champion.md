@@ -19,7 +19,7 @@ subtypes = ["reptilian"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "23/11/22"
-hp = "82~2d8+6d10+40~8"
+hp = "82 (8 HD; 2d8+6d10+40)"
 fortitude = "+13"
 reflex = "+4"
 will = "+4 (+2 vs. fear)"
@@ -55,7 +55,7 @@ Armor class: 23
 Touch: 11
 Flat-footed: 22
 AC modifiers: +6 armor, +1 Dex, +6 natural
-Hit points: 82 (2d8+6d10+40\~8)
+Hit points: 82 (8 HD; 2d8+6d10+40)
 Fort: +13
 Ref: +4
 Will: +4 (+2 vs. fear)

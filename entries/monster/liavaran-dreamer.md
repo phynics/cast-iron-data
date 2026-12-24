@@ -18,11 +18,12 @@ creature_type = "aberration"
 size = "large"
 alignment = "neutral"
 ac = "19/9/19"
-hp = "104~11d8+55"
+hp = "104 (11d8+55); regeneration 2 (acid)"
 fortitude = "+8"
 reflex = "+5"
 will = "+13"
 melee = "2 slams +13 (1d6+5 plus grab)"
+special_attacks = "constrict (1d6+5)~engulf (DC 20, 1d6 acid and paralysis)"
 special_qualities = "atavistic fury, sense ley line"
 abilities = ["21", "11", "20", "8", "18", "15"]
 +++
@@ -33,12 +34,11 @@ tentacles dangling down in a line._
 ::: statblock
 Challenge rating: 8
 Type: aberration
-blindsense: 120
 Initiative: +0
 Size: large
 Alignment: Neutral
 Perception: +18
-Senses: Darkvision 60 ft.
+Senses: Blindsense 120 ft., Darkvision 60 ft.
 Experience points: 4,800
 :::
 
@@ -49,13 +49,11 @@ Armor class: 19
 Touch: 9
 Flat-footed: 19
 AC modifiers: +10 natural, -1 size
-Hit points: 104 (11d8+55)
+Hit points: 104 (11d8+55); [regeneration](ref/umr/regeneration) 2 (acid)
 Fort: +8
 Ref: +5
 Will: +13
-Amorph: present
-Defensive abilities: lulling thoughts
-Regen: 2 (acid)
+Defensive abilities: amorphous, lulling thoughts
 Weaknesses: ley line dependency
 :::
 
@@ -63,8 +61,7 @@ Weaknesses: ley line dependency
 
 ::: statblock
 Speed: fly 40 ft. (good)
-Constrict: 1d6+5
-Engulf: DC 20, 1d6 acid and paralysis
+Spec Att: constrict (1d6+5), engulf (DC 20, 1d6 acid and paralysis)
 Melee: 2 slams +13 (1d6+5 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10

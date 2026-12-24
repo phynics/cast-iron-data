@@ -24,7 +24,7 @@ fortitude = "+27"
 reflex = "+22"
 will = "+21; +4 vs. poison"
 melee = "2 claws +40 (3d6+12/18-20/×3), 2 wings +37 (3d6+4)"
-special_attacks = "channel positive energy~coruscating charge~sacred slasher~twin talons"
+special_attacks = "channel positive energy~coruscating charge~pounce~rend (2 claws, 3d6+12)~sacred slasher~twin talons"
 special_qualities = "benevolent mercy, lay on hands (10d6, 10/day, as a 20th-level paladin)"
 abilities = ["26", "36", "35", "19", "23", "24"]
 +++
@@ -57,7 +57,7 @@ Fort: +27
 Ref: +22
 Will: +21; +4 vs. poison
 Dr: 15/silver and evil
-Evasion: present
+Defensive abilities: evasion
 Immune: electricity, petrification
 Resist: cold 10, sonic 10
 Sr: 34
@@ -68,11 +68,9 @@ Sr: 34
 ::: statblock
 Speed: 40 ft., fly 180 ft. (good)
 Melee: 2 claws +40 (3d6+12/18-20/×3), 2 wings +37 (3d6+4)
-Pounce: present
 Reach: 10
-Rend: 2 claws, 3d6+12
 Space: 10
-Spec Att: [channel positive energy](ref/ability/channel-energy), coruscating charge, sacred slasher, twin talons
+Spec Att: [channel positive energy](ref/ability/channel-energy), coruscating charge, pounce, rend (2 claws, 3d6+12), sacred slasher, twin talons
 :::
 
 ::: statblock

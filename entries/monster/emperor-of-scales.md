@@ -19,12 +19,12 @@ subtypes = ["chaotic", "evil", "native"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "30/15/23"
-hp = "225~18d10+126"
+hp = "225 (18d10+126); regeneration 5 (electricity)"
 fortitude = "+19"
 reflex = "+13"
 will = "+15"
 melee = "bite +24 (2d8+8/19-20 plus poison and grab), 8 snakebites +22 (1d6+4 plus poison)"
-special_attacks = "acidic gore~poison"
+special_attacks = "acidic gore~poison~swallow whole (2d8+12 plus poison, AC 17, 22 hp)"
 special_qualities = "command snakes"
 abilities = ["26", "24", "23", "13", "19", "22"]
 +++
@@ -55,13 +55,12 @@ Armor class: 30
 Touch: 15
 Flat-footed: 23
 AC modifiers: +7 Dex, +15 natural, -2 size
-Hit points: 225 (18d10+126)
+Hit points: 225 (18d10+126); [regeneration](ref/umr/regeneration) 5 (electricity)
 Fort: +19
 Ref: +13
 Will: +15
 Dr: 15/good and silver
 Immune: acid, fire, mind-affecting effects, paralysis, poison, vorpal weapons
-Regen: 5 (electricity)
 Sr: 26
 :::
 
@@ -73,8 +72,7 @@ Melee: bite +24 (2d8+8/19-20 plus poison and [grab](ref/umr/grab)), 8 snakebites
 Reach: 10
 Reach P: 15 ft. with snakebites
 Space: 15
-Spec Att: acidic gore, poison
-Swallow: 2d8+12 plus poison, AC 17, 22 hp
+Spec Att: acidic gore, poison, swallow whole (2d8+12 plus poison, AC 17, 22 hp)
 :::
 
 ::: statblock

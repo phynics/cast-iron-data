@@ -52,8 +52,7 @@ Fort: +2
 Ref: +2
 Will: +2
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: slashing
-Weaknesses: defect (crude stitching)
+Weaknesses: defect (crude stitching), vulnerable to slashing
 :::
 
 ### Offense

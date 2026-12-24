@@ -18,7 +18,7 @@ creature_type = "magical beast"
 size = "tiny"
 alignment = "neutral good"
 ac = "16/14/14"
-hp = "22~3d10+6"
+hp = "22 (3d10+6); fast healing 2"
 fortitude = "+5"
 reflex = "+5"
 will = "+2"
@@ -48,11 +48,10 @@ Armor class: 16
 Touch: 14
 Flat-footed: 14
 AC modifiers: +2 Dex, +2 natural, +2 size
-Hit points: 22 (3d10+6)
+Hit points: 22 (3d10+6); [fast healing](ref/umr/fast-healing) 2
 Fort: +5
 Ref: +5
 Will: +2
-Fh: 2
 Immune: poison
 Resist: acid 5, electricity 5
 Sr: 13

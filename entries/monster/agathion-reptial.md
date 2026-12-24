@@ -36,7 +36,7 @@ Initiative: +7
 Alignment: Neutral good
 Type: outsider
 Perception: +11
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Scent
 Size: small
 Subtype: Agathion, Extraplanar, Good
 Experience points: 1,200

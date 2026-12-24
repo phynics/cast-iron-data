@@ -23,6 +23,7 @@ fortitude = "+13"
 reflex = "+13"
 will = "+7"
 melee = "bite +17 (2d6+6 plus energy drain), bite +17 (1d4+6 plus poison), 2 claws +17 (1d6+6)"
+special_attacks = "energy drain (2 levels, DC 16)~pounce"
 special_qualities = "cloud form"
 abilities = ["22", "21", "20", "7", "17", "10"]
 +++
@@ -58,9 +59,8 @@ Will: +7
 
 ::: statblock
 Speed: 30 ft.
-E Drain: 2 levels, DC 16
+Spec Att: energy drain (2 levels, DC 16), pounce
 Melee: bite +17 (2d6+6 plus energy drain), bite +17 (1d4+6 plus poison), 2 claws +17 (1d6+6)
-Pounce: present
 Reach: 10
 Space: 10
 :::

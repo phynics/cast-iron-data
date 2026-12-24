@@ -24,7 +24,7 @@ reflex = "+11"
 will = "+11"
 melee = "bite +18 (2d4+7/19-20), 2 hooves +13 (1d8+10)"
 ranged = "4 spines +14 (1d6+8)"
-special_attacks = "spines"
+special_attacks = "pounce~spines~trample (1d8+10, DC 23)"
 special_qualities = "change shape (Small or Medium humanoid; alter self), powerful blows (hooves), sound mimicry (sounds and voices)"
 abilities = ["24", "16", "19", "11", "16", "19"]
 +++
@@ -61,12 +61,10 @@ Will: +11
 ::: statblock
 Speed: 40 ft.
 Melee: bite +18 (2d4+7/19-20), 2 hooves +13 (1d8+10)
-Pounce: present
 Ranged: 4 spines +14 (1d6+8)
 Reach: 10
 Space: 10
-Spec Att: spines
-Trample: 1d8+10, DC 23
+Spec Att: pounce, spines, trample (1d8+10, DC 23)
 :::
 
 ::: statblock

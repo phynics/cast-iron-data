@@ -33,11 +33,10 @@ the fungus has formed thorny growths._
 ::: statblock
 Challenge rating: 12
 Initiative: +10
-Lifesense: present
 Size: medium
 Alignment: Neutral
 Perception: +22
-Senses: Low-light vision
+Senses: Lifesense, Low-light vision
 Type: plant
 Experience points: 19,200
 :::

@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+2"
 will = "+2"
 melee = "tentacle +8 (2d8+5 plus grab), tendrils +3 touch (poison)"
-special_attacks = "poison"
+special_attacks = "blood drain (1d2 Con damage)~poison"
 special_qualities = "compression"
 abilities = ["20", "13", "16", "-", "13", "1"]
 +++
@@ -55,7 +55,7 @@ Hit points: 37 (5d8+15)
 Fort: +7
 Ref: +2
 Will: +2
-Amorph: present
+Defensive abilities: amorphous
 Dr: 5/piercing or slashing
 Immune: mind-affecting effects
 :::
@@ -64,11 +64,10 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: swim 10 ft.
-B Drain: 1d2 Con damage
 Melee: tentacle +8 (2d8+5 plus [grab](ref/umr/grab)), tendrils +3 touch (poison)
 Reach: 10
 Space: 5
-Spec Att: poison
+Spec Att: blood drain (1d2 Con damage), poison
 :::
 
 ### Statistics

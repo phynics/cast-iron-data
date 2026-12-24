@@ -61,10 +61,9 @@ Will: +1
 ### Offense
 
 ::: statblock
-Speed: 30 ft., fly 20 ft. (clumsy)
+Speed: 30 ft., fly 20 ft. (clumsy); drift
 Melee: bite -2 (1d3-4)
 Reach: 0
-Sp Extra: drift
 Space: 2-1/2
 :::
 

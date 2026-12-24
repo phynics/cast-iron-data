@@ -19,12 +19,12 @@ subtypes = ["evil", "extraplanar"]
 size = "large"
 alignment = "neutral evil"
 ac = "24/10/23"
-hp = "147~13d12+56"
+hp = "147~14d12+56"
 fortitude = "+13"
 reflex = "+12"
 will = "+12"
 melee = "bite +22 (2d6+13 plus grab), 2 claws +22 (1d8+9), tail slap +20 (1d8+13/19-20)"
-special_attacks = "blight coils~virulence"
+special_attacks = "breath weapon (40-ft. cone, 6d6 cold plus disease, DC 21)~constrict (2d6+13)~blight coils~virulence"
 abilities = ["29", "12", "19", "16", "17", "16"]
 +++
 
@@ -37,7 +37,7 @@ Initiative: +5
 Size: large
 Alignment: Neutral evil
 Perception: +20
-Senses: Dragon sense
+Senses: Dragon senses
 Subtype: Evil, Extraplanar
 Experience points: 19,200
 :::
@@ -49,7 +49,7 @@ Armor class: 24
 Touch: 10
 Flat-footed: 23
 AC modifiers: +1 Dex, +14 natural, -1 size
-Hit points: 147 (13d12+56)
+Hit points: 147 (14d12+56)
 Fort: +13
 Ref: +12
 Will: +12
@@ -60,13 +60,11 @@ Immune: cold, death effects, disease, paralysis, poison, sleep
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (poor)
-Br Weap: 40-ft. cone, 6d6 cold plus disease, DC 21
-Constrict: 2d6+13
 Melee: bite +22 (2d6+13 plus [grab](ref/umr/grab)), 2 claws +22 (1d8+9), tail slap +20 (1d8+13/19-20)
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 10
-Spec Att: blight coils, virulence
+Spec Att: breath weapon (40-ft. cone, 6d6 cold plus disease, DC 21), constrict (2d6+13), blight coils, virulence
 :::
 
 ::: statblock

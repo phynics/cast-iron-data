@@ -25,6 +25,7 @@ reflex = "+2"
 will = "+0"
 melee = "slam -1 (1d3-2 plus ensnare)"
 ranged = "seed +3 (1 plus ensnare)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "change shape (Small gourd; tree shape), keepsake, verdant burst"
 abilities = ["6", "15", "14", "6", "11", "15"]
 +++
@@ -64,7 +65,7 @@ Immune: electricity, sonic, [plant traits](ref/umr/plant-traits)
 Speed: 20 ft.
 Melee: slam -1 (1d3-2 plus ensnare)
 Ranged: seed +3 (1 plus ensnare)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ::: statblock
@@ -83,7 +84,7 @@ Combat maneuver bonus: -3
 Combat maneuver defense: 9
 Feats: Toughness
 Skills: Perception +4, Stealth +6 (+10 in plains and undergrowth), Survival +0 (+4 in plains and undergrowth)
-Racial Modifiers: +4 Stealth
+Racial Modifiers: +4 Stealth and Survival in plains and undergrowth
 Languages: Druidic, Sylvan; _plantspeech_ (gourds)
 Special qualities: [change shape](ref/umr/change-shape) (Small gourd; [tree shape](ref/spell/tree-shape)), keepsake, verdant burst
 :::

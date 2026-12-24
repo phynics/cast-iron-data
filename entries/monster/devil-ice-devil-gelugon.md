@@ -19,7 +19,7 @@ subtypes = ["devil", "evil", "extraplanar", "lawful"]
 size = "large"
 alignment = "lawful evil"
 ac = "32/14/27"
-hp = "161~14d10+84"
+hp = "161 (14d10+84); regeneration 5 (good weapons, good spells)"
 fortitude = "+15"
 reflex = "+14"
 will = "+12"
@@ -49,13 +49,12 @@ Armor class: 32
 Touch: 14
 Flat-footed: 27
 AC modifiers: +5 Dex, +18 natural, -1 size
-Hit points: 161 (14d10+84)
+Hit points: 161 (14d10+84); [regeneration](ref/umr/regeneration) 5 (good weapons, good spells)
 Fort: +15
 Ref: +14
 Will: +12
 Dr: 10/good
 Immune: fire, cold, poison
-Regen: 5 (good weapons, good spells)
 Resist: acid 10
 Sr: 24
 :::

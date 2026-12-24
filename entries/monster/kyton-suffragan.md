@@ -18,11 +18,11 @@ subtypes = ["evil", "extraplanar", "kyton", "lawful"]
 size = "medium"
 alignment = "lawful evil"
 ac = "18/14/14"
-hp = "51~6d10+18"
+hp = "51 (6d10+18); regeneration 2 (good weapons and spells, silver weapons)"
 fortitude = "+5"
 reflex = "+8"
 will = "+8"
-melee = "4 bladed limbs (1d6+1 plus trip)"
+melee = "4 bladed limbs +8 (1d6+1 plus trip)"
 special_qualities = "configuration of chains, slow fall"
 abilities = ["13", "16", "17", "11", "16", "14"]
 +++
@@ -49,13 +49,12 @@ Armor class: 18
 Touch: 14
 Flat-footed: 14
 AC modifiers: +3 Dex, +1 dodge, +4 natural
-Hit points: 51 (6d10+18)
+Hit points: 51 (6d10+18); [regeneration](ref/umr/regeneration) 2 (good weapons and spells, silver weapons)
 Fort: +5
 Ref: +8
 Will: +8
 Dr: 5/good or silver
 Immune: cold
-Regen: 2 (good weapons and spells, silver weapons)
 Sr: 16
 :::
 
@@ -63,7 +62,7 @@ Sr: 16
 
 ::: statblock
 Speed: 30 ft., climb 30 ft.
-Melee: 4 bladed limbs (1d6+1 plus [trip](ref/umr/trip))
+Melee: 4 bladed limbs +8 (1d6+1 plus [trip](ref/umr/trip))
 :::
 
 ### Statistics

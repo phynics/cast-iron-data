@@ -19,7 +19,7 @@ subtypes = ["goblinoid"]
 size = "large"
 alignment = "chaotic evil"
 ac = "23/10/19"
-hp = "99~3d8+5d12+48~8"
+hp = "99 (8 HD; 3d8+5d12+48)"
 fortitude = "+12"
 reflex = "+8"
 will = "+5"
@@ -54,12 +54,11 @@ Armor class: 23
 Touch: 10
 Flat-footed: 19
 AC modifiers: +7 armor, +3 Dex, +6 natural, -2 rage, -1 size
-Hit points: 99 (3d8+5d12+48\~8)
+Hit points: 99 (8 HD; 3d8+5d12+48)
 Fort: +12
 Ref: +8
 Will: +5
-Improved uncanny dodge: present
-Trap S: +1
+Defensive abilities: improved uncanny dodge, trap sense +1
 :::
 
 ### Offense

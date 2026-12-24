@@ -25,7 +25,7 @@ reflex = "+8"
 will = "+3"
 melee = "mwk battleaxe +10/+5 (1d8+3/×3)"
 ranged = "+1 composite shortbow +10/+5 (1d6+4/×3)"
-special_attacks = "combat style (archery)"
+special_attacks = "combat style (archery)~favored enemy (dwarves +4, humans +2)"
 special_qualities = "favored terrain (mountain +2), hunter's bond (companions), track +3, weapon familiarity, wild empathy +4"
 abilities = ["17", "16", "12", "8", "12", "6"]
 +++
@@ -55,7 +55,7 @@ Hit points: 49 (6d10+12)
 Fort: +6
 Ref: +8
 Will: +3
-Ferocity: present
+Defensive abilities: ferocity
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 
@@ -63,10 +63,9 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 
 ::: statblock
 Speed: 30 ft.
-Fav En: dwarves +4, humans +2
 Melee: mwk battleaxe +10/+5 (1d8+3/×3)
 Ranged: +1 composite shortbow +10/+5 (1d6+4/×3)
-Spec Att: combat style (archery)
+Spec Att: combat style (archery), favored enemy (dwarves +4, humans +2)
 :::
 
 ::: statblock

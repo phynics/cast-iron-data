@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+6"
 will = "+2"
 melee = "swarm (2d6 plus poison)"
-special_attacks = "blood drain"
+special_attacks = "blood drain~distraction (DC 15)"
 abilities = ["1", "18", "15", "-", "10", "2"]
 +++
 
@@ -33,7 +33,6 @@ enveloping its victim._
 
 ::: statblock
 Challenge rating: 4
-blindsight: 30
 Size: diminutive
 Initiative: +4
 Alignment: Neutral
@@ -41,6 +40,7 @@ Perception: +0
 Subtype: Aquatic, Swarm
 Type: vermin
 Experience points: 1,200
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense
@@ -62,11 +62,10 @@ Weaknesses: susceptible to salt (see [giant leech](ref/monster/leech-giant-leech
 
 ::: statblock
 Speed: 5 ft., swim 30 ft.
-Distraction: 15
 Melee: swarm (2d6 plus poison)
 Reach: 0
 Space: 10
-Spec Att: blood drain
+Spec Att: blood drain, distraction (DC 15)
 :::
 
 ### Statistics

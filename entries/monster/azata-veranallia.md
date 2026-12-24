@@ -26,7 +26,7 @@ fortitude = "+28"
 reflex = "+20"
 will = "+26"
 melee = "+3 icy burst sickle +35/+30/+25/+20 (1d8+12/19-20 plus 1d6 cold), 4 vines +32 (1d8+9/19-20 plus grab)"
-special_attacks = "autumnal embrace~winter sickle"
+special_attacks = "autumnal embrace~constrict (1d8+9)~winter sickle"
 special_qualities = "bounteous caster, rebirth"
 abilities = ["28", "26", "31", "18", "27", "29"]
 +++
@@ -42,9 +42,8 @@ Initiative: +12
 Size: large
 Type: outsider
 Perception: +35
-Senses: Darkvision 60 ft., Detect animals or plants, Detect evil, Low-light vision, True seeing
+Senses: Darkvision 60 ft., Detect animals or plants, Detect evil, Low-light vision, Tremorsense 60 ft., True seeing
 Subtype: Azata, Chaotic, Extraplanar, Good
-tremorsense: 60
 Experience points: 307,200
 :::
 
@@ -68,14 +67,12 @@ Sr: 31
 ### Offense
 
 ::: statblock
-Speed: 50 ft.
-Constrict: 1d8+9
+Speed: 50 ft.; _[air walk](ref/spell/air-walk)_
 Melee: +3 [icy burst](ref/magic-enh/icy-burst) sickle +35/+30/+25/+20 (1d8+12/19-20 plus 1d6 cold), 4 vines +32 (1d8+9/19-20 plus [grab](ref/umr/grab))
 Reach: 5
 Reach P: 10 ft. with vines
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 10
-Spec Att: autumnal embrace, winter sickle
+Spec Att: autumnal embrace, constrict (1d8+9), winter sickle
 :::
 
 ::: statblock

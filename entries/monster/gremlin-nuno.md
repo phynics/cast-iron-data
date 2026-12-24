@@ -12,7 +12,7 @@ page = "132"
 
 [fields]
 kind = "creature"
-cr = "1/2"
+cr = "1/4"
 creature_type = "fey"
 size = "tiny"
 alignment = "neutral evil"
@@ -31,14 +31,14 @@ _This withered, eyeless little creature has a mushroom cap for a head, and a str
 frames his toothless grin._
 
 ::: statblock
-Challenge rating: 1/2
+Challenge rating: 1/4
 Type: fey
 Initiative: +2
 Alignment: Neutral evil
 Perception: +6
 Size: tiny
-tremorsense: 30
-Experience points: 200
+Experience points: 100
+Senses: Tremorsense 30 ft.
 :::
 
 ### Defense

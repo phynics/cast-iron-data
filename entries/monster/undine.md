@@ -25,6 +25,7 @@ reflex = "+2"
 will = "+5"
 melee = "trident +0 (1d8)"
 ranged = "sling +2 (1d4)"
+special_attacks = "channel positive energy (7/day, DC 12, 1d6)"
 special_qualities = "water affinity"
 abilities = ["11", "14", "8", "10", "17", "14"]
 +++
@@ -63,11 +64,10 @@ Resist: cold 5
 ### Offense
 
 ::: statblock
-Speed: 30 ft.
-Ch P En: 7/day, DC 12, 1d6
+Speed: 30 ft.; 20 ft. in armor, swim 30 ft.
+Spec Att: channel positive energy (7/day, DC 12, 1d6)
 Melee: trident +0 (1d8)
 Ranged: sling +2 (1d4)
-Sp Extra: 20 ft. in armor, swim 30 ft.
 :::
 
 ::: statblock

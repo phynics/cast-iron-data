@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "-3"
 will = "-3"
 melee = "slam +9 (2d6+9 plus grab and nausea)"
-special_attacks = "create spawn"
+special_attacks = "create spawn~constrict (2d6+9)"
 special_qualities = "decompose, water dependency"
 abilities = ["22", "1", "20", "-", "1", "1"]
 +++
@@ -63,11 +63,10 @@ Resist: cold 10, electricity 10
 
 ::: statblock
 Speed: 20 ft., swim 40 ft.
-Constrict: 2d6+9
 Melee: slam +9 (2d6+9 plus [grab](ref/umr/grab) and nausea)
 Reach: 5
 Space: 10
-Spec Att: create spawn
+Spec Att: create spawn, constrict (2d6+9)
 :::
 
 ### Statistics

@@ -24,7 +24,7 @@ fortitude = "+15"
 reflex = "+13"
 will = "+10"
 melee = "bite +25 (4d10+15 plus 4d6 cold)"
-special_attacks = "death throes~trill"
+special_attacks = "breath weapon (60-ft. cone, 15d6 cold damage, Reflex DC 23 half, usable once per hour)~death throes~trill"
 special_qualities = "cold"
 abilities = ["31", "16", "21", "2", "16", "11"]
 +++
@@ -56,18 +56,17 @@ Fort: +15
 Ref: +13
 Will: +10
 Immune: cold
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., burrow 10 ft.
-Br Weap: 60-ft. cone, 15d6 cold damage, Reflex DC 23 half, usable once per hour
 Melee: bite +25 (4d10+15 plus 4d6 cold)
 Reach: 10
 Space: 15
-Spec Att: death throes, trill
+Spec Att: breath weapon (60-ft. cone, 15d6 cold damage, Reflex DC 23 half, usable once per hour), death throes, trill
 :::
 
 ### Statistics

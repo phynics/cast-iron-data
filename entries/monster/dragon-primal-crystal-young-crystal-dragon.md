@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+9"
 will = "+6"
 melee = "bite +10 (1d8+4), 2 claws +10 (1d6+3), 2 wings +5 (1d4+1)"
+special_attacks = "breath weapon (30-ft. cone, 6d4 sonic, DC 16)"
 special_qualities = "razor sharp"
 abilities = ["17", "14", "17", "12", "13", "18"]
 +++
@@ -38,9 +39,8 @@ Type: dragon
 Initiative: +2
 Size: medium
 Perception: +11
-Senses: Dragon senses
+Senses: Dragon senses, Tremorsense 30 ft.
 Subtype: Earth, Extraplanar
-tremorsense: 30
 Experience points: 2,400
 :::
 
@@ -62,7 +62,7 @@ Immune: paralysis, sleep, sonic
 
 ::: statblock
 Speed: 60 ft., burrow 30 ft., climb 30 ft., fly 150 ft. (average)
-Br Weap: 30-ft. cone, 6d4 sonic, DC 16
+Spec Att: breath weapon (30-ft. cone, 6d4 sonic, DC 16)
 Melee: bite +10 (1d8+4), 2 claws +10 (1d6+3), 2 wings +5 (1d4+1)
 Reach: 5
 Reach P: 10 ft. with bite

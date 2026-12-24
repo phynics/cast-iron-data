@@ -27,7 +27,7 @@ fortitude = "+9"
 reflex = "+15"
 will = "+16"
 melee = "binding contract (whip) +20/+15/+10 (1d4+7 plus bleed and grab), gore +11 (2d6+1)"
-special_attacks = "binding contract~impale (2d8+4)"
+special_attacks = "binding contract~bleed (1d6)~impale (2d8+4)"
 special_qualities = "infernal contract, infernal investment"
 abilities = ["17", "25", "20", "24", "23", "22"]
 +++
@@ -68,12 +68,11 @@ Sr: 21
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1d6
 Melee: binding contract (whip) +20/+15/+10 (1d4+7 plus bleed and [grab](ref/umr/grab)), gore +11 (2d6+1)
 Reach: 5
 Reach P: 10 ft. with binding contract
 Space: 5
-Spec Att: binding contract, impale (2d8+4)
+Spec Att: binding contract, bleed (1d6), impale (2d8+4)
 :::
 
 ::: statblock
@@ -95,7 +94,7 @@ Combat maneuver bonus: +16
 Combat maneuver defense: 34
 Feats: Alertness, Deceitful, Dodge, Improved Initiative, Iron Will, Mobility, Persuasive
 Skills: Bluff +26, Diplomacy +26, Disguise +8, Intimidate +26, Knowledge (arcana) +23, Knowledge (nobility) +20, Knowledge (planes) +23, Knowledge (religion) +23, Linguistics +20, Perception +26, Profession (scribe) +19, Sense Motive +26, Sleight of Hand +20, Spellcraft +20
-Languages: Abyssal, Aklo, Aquan, Auran, Celestial, Common, Draconic, Dwarven, Elven, Giant, Gm, Goblin, Gnoll, Halfling, Ignan, Infernal, Orc, Sylvan, Terran, Undercommon; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
+Languages: Abyssal, Aklo, Aquan, Auran, Celestial, Common, Draconic, Dwarven, Elven, Giant, Gnome, Goblin, Gnoll, Halfling, Ignan, Infernal, Orc, Sylvan, Terran, Undercommon; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
 Special qualities: infernal contract, infernal investment
 :::
 

@@ -37,13 +37,12 @@ form._
 ::: statblock
 Challenge rating: 15
 aura: energy channel (30 ft., DC 26)
-blindsense: 60
 Initiative: +12
 Size: medium
 Alignment: Neutral
 Type: outsider
 Perception: +25
-Senses: Arcane sight, Darkvision 60 ft.
+Senses: Arcane sight 120 ft., Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Herald, Incorporeal
 Experience points: 51,200
 :::
@@ -60,7 +59,7 @@ Fort: +18
 Ref: +13
 Will: +17; +2 vs. chaos/evil/good/law
 Immune: poison
-Incorporeal: present
+Defensive abilities: incorporeal
 Resist: acid 30, cold 30, divine power 30 (such as from _[flame strike](ref/spell/flame-strike)_), electricity 30, fire 30, sonic 30
 Sr: 31
 :::

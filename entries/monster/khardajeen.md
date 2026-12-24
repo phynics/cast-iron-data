@@ -54,8 +54,7 @@ Hit points: 210 (20d8+120)
 Fort: +12
 Ref: +15
 Will: +18
-Amorph: present
-Defensive abilities: [darkvision](ref/rule/darkvision) adaptation
+Defensive abilities: amorphous, [darkvision](ref/rule/darkvision) adaptation
 :::
 
 ### Offense

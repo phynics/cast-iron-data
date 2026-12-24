@@ -56,9 +56,8 @@ Defensive abilities: wary reaction
 ### Offense
 
 ::: statblock
-Speed: 50 ft.
+Speed: 50 ft.; nimble footing
 Melee: gore +5 (1d6+2), 2 hooves +0 (1d4+1)
-Sp Extra: nimble footing
 :::
 
 ### Statistics

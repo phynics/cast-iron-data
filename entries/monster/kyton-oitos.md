@@ -18,11 +18,12 @@ subtypes = ["evil", "extraplanar", "kyton", "lawful"]
 size = "medium"
 alignment = "lawful evil"
 ac = "25/15/20"
-hp = "149~13d10+78"
+hp = "149 (13d10+78); regeneration 5 (good)"
 fortitude = "+14"
 reflex = "+11"
 will = "+15"
 melee = "2 claws +17 (1d6+11/19-20 plus 2d6 cold), lash +17 (2d4+11 plus 2d6 cold)"
+special_attacks = "golden bones~unnerving gaze (DC 21)"
 special_qualities = "dark traveler"
 abilities = ["19", "20", "23", "19", "20", "20"]
 +++
@@ -49,13 +50,12 @@ Armor class: 25
 Touch: 15
 Flat-footed: 20
 AC modifiers: +5 Dex, +10 natural
-Hit points: 149 (13d10+78)
+Hit points: 149 (13d10+78); [regeneration](ref/umr/regeneration) 5 (good)
 Fort: +14
 Ref: +11
 Will: +15
 Dr: 10/bludgeoning and silver or bludgeoning and good
 Immune: cold
-Regen: 5 (good)
 Sr: 22
 :::
 
@@ -64,6 +64,9 @@ Sr: 22
 ::: statblock
 Speed: 40 ft., fly 60 ft. (good)
 Melee: 2 claws +17 (1d6+11/19-20 plus 2d6 cold), lash +17 (2d4+11 plus 2d6 cold)
+Spec Att: golden bones, unnerving gaze (DC 21)
+Space: 5
+Reach: 5 ft. (10 ft. with lash)
 :::
 
 ::: statblock

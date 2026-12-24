@@ -34,13 +34,13 @@ pulses with dim light._
 
 ::: statblock
 Challenge rating: 1/3
-blindsight: 30
 Type: construct
 Initiative: +2
 Alignment: Neutral
 Perception: +2
 Size: tiny
 Experience points: 135
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense

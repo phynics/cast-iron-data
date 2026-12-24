@@ -24,6 +24,7 @@ fortitude = "+3"
 reflex = "+8"
 will = "+6"
 melee = "bite +7 (1d4+1), 2 claws +7 (1d3+1)"
+special_attacks = "rend (2 claws, 1d4+1)~sneak attack +1d6"
 special_qualities = "puppet strings"
 abilities = ["12", "19", "14", "13", "15", "16"]
 +++
@@ -34,7 +35,7 @@ arms._
 
 ::: statblock
 Challenge rating: 4
-aura: revelation (10 ft.)
+aura: revelation (10 ft., DC 15)
 Alignment: Chaotic evil
 Initiative: +8
 Type: outsider
@@ -66,8 +67,7 @@ Sr: 15
 ::: statblock
 Speed: 30 ft., climb 20 ft.
 Melee: bite +7 (1d4+1), 2 claws +7 (1d3+1)
-Rend: 2 claws, 1d4+1
-Sneak: +1d6
+Spec Att: rend (2 claws, 1d4+1), sneak attack +1d6
 :::
 
 ::: statblock

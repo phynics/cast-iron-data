@@ -23,7 +23,7 @@ fortitude = "+14"
 reflex = "+11"
 will = "+8"
 melee = "gore +21 (2d8+9 plus rampant growth), bite +21 (2d8+9)"
-special_attacks = "rampant growth"
+special_attacks = "powerful charge (gore, 4d8+13)~rampant growth"
 special_qualities = "thorny body, verdant glide"
 abilities = ["28", "19", "18", "12", "17", "15"]
 +++
@@ -56,7 +56,7 @@ Ref: +11
 Will: +8
 Immune: [plant traits](ref/umr/plant-traits)
 Resist: cold 10
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -64,10 +64,9 @@ Vulner: fire
 ::: statblock
 Speed: 40 ft.
 Melee: gore +21 (2d8+9 plus rampant growth), bite +21 (2d8+9)
-Pow Ch: gore, 4d8+13
 Reach: 10
 Space: 10
-Spec Att: rampant growth
+Spec Att: powerful charge (gore, 4d8+13), rampant growth
 :::
 
 ::: statblock

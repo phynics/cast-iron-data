@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+7"
 will = "+4"
 melee = "bite +7 (2d4+3), tail slap +2 (1d4+1)"
-special_attacks = "caustic mucus"
+special_attacks = "caustic mucus~pounce"
 special_qualities = "amphibious, speed surge"
 abilities = ["17", "16", "15", "8", "10", "9"]
 +++
@@ -64,8 +64,7 @@ Resist: acid 20
 ::: statblock
 Speed: 20 ft., swim 30 ft., fly 60 ft. (average)
 Melee: bite +7 (2d4+3), tail slap +2 (1d4+1)
-Pounce: present
-Spec Att: caustic mucus
+Spec Att: caustic mucus, pounce
 :::
 
 ### Statistics

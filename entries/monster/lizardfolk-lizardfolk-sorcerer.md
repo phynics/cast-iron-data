@@ -19,12 +19,12 @@ subtypes = ["reptilian"]
 size = "medium"
 alignment = "chaotic neutral"
 ac = "21/11/21"
-hp = "97~2d8+11d6+50~13"
+hp = "97 (13 HD; 2d8+11d6+50)"
 fortitude = "+10"
 reflex = "+7"
 will = "+10"
 melee = "2 claws +10 (1d6+3 plus 1d6 acid), bite +5 (1d4+1)"
-special_attacks = "claws (1d4+3 plus 1d6 acid, treated as magic weapons, 7 rounds/day)"
+special_attacks = "breath weapon (60-foot line, 11d6 acid, DC 19, 1/day)~claws (1d4+3 plus 1d6 acid, treated as magic weapons, 7 rounds/day)"
 special_qualities = "bloodline arcana (spells that deal acid damage deal +1 damage per die), hold breath"
 abilities = ["17", "10", "15", "11", "8", "18"]
 +++
@@ -49,7 +49,7 @@ Armor class: 21
 Touch: 11
 Flat-footed: 21
 AC modifiers: +4 armor, +1 deflection, +6 natural
-Hit points: 97 (2d8+11d6+50\~13)
+Hit points: 97 (13 HD; 2d8+11d6+50)
 Fort: +10
 Ref: +7
 Will: +10
@@ -60,9 +60,8 @@ Resist: acid 10
 
 ::: statblock
 Speed: 30 ft., swim 15 ft.
-Br Weap: 60-foot line, 11d6 acid, DC 19, 1/day
 Melee: 2 claws +10 (1d6+3 plus 1d6 acid), bite +5 (1d4+1)
-Spec Att: claws (1d4+3 plus 1d6 acid, treated as magic weapons, 7 rounds/day)
+Spec Att: breath weapon (60-foot line, 11d6 acid, DC 19, 1/day), claws (1d4+3 plus 1d6 acid, treated as magic weapons, 7 rounds/day)
 :::
 
 ::: statblock

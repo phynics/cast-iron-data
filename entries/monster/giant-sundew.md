@@ -23,6 +23,7 @@ fortitude = "+15"
 reflex = "+16"
 will = "+9"
 melee = "2 slams +21 (2d6+10/19-20 plus 1d6 acid and adhesive)"
+special_attacks = "constrict (2d6+10 plus 1d6 acid)"
 abilities = ["31", "26", "18", "1", "12", "6"]
 +++
 
@@ -35,9 +36,8 @@ Size: huge
 Initiative: +12
 Alignment: Neutral
 Perception: +28
-Senses: Low-light vision
+Senses: Low-light vision, Tremorsense 60 ft.
 Type: plant
-tremorsense: 60
 Experience points: 19,200
 :::
 
@@ -61,7 +61,7 @@ Immune: acid, [plant traits](ref/umr/plant-traits)
 
 ::: statblock
 Speed: 20 ft.
-Constrict: 2d6+10 plus 1d6 acid
+Spec Att: constrict (2d6+10 plus 1d6 acid)
 Melee: 2 slams +21 (2d6+10/19-20 plus 1d6 acid and adhesive)
 Reach: 15
 Space: 15

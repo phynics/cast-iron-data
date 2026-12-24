@@ -18,7 +18,7 @@ subtypes = ["kami", "native"]
 size = "medium"
 alignment = "neutral good"
 ac = "30/20/22"
-hp = "210~20d10+100"
+hp = "210 (20d10+100); fast healing 10"
 fortitude = "+11"
 reflex = "+23"
 will = "+16"
@@ -49,12 +49,11 @@ Armor class: 30
 Touch: 20
 Flat-footed: 22
 AC modifiers: +6 Dex, +2 dodge, +2 insight, +10 natural
-Hit points: 210 (20d10+100)
+Hit points: 210 (20d10+100); [fast healing](ref/umr/fast-healing) 10
 Fort: +11
 Ref: +23
 Will: +16
 Dr: 10/cold iron and evil
-Fh: 10
 Immune: bleed, mind-affecting effects, petrification, polymorph
 Resist: acid 10, electricity 10, fire 10
 Sr: 26
@@ -63,7 +62,7 @@ Sr: 26
 ### Offense
 
 ::: statblock
-Speed: 60 ft., fly 90 ft. (good, 60 ft. without _[haste](ref/spell/haste)_), (30 ft. without _[haste](ref/spell/haste)_)
+Speed: 60 ft., fly 90 ft. (good) (30 ft., fly 60 ft. \[good\] without _[haste](ref/spell/haste)_)
 Melee: +2 quarterstaff +24/+24/+19/+14/+9 (1d6+4 plus touch of ages), +2 quarterstaff +24/+19/+14 (1d6+3 plus touch of ages) or touch +23 (touch of ages)
 :::
 

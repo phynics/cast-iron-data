@@ -19,12 +19,12 @@ subtypes = ["air", "fire", "native"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "34/17/25"
-hp = "350~20d10+240"
+hp = "350 (20d10+240); regeneration 15 (cold)"
 fortitude = "+18"
 reflex = "+20"
 will = "+20"
 melee = "bite +29 (4d6+11 plus 4d6 fire), 2 claws +29 (2d8+11/19-20 plus 4d6 fire)"
-special_attacks = "dream haunting~howl~wendigo psychosis"
+special_attacks = "dream haunting~howl~rend (2 claws, 2d8+16 plus 4d6 fire and 1d4 Cha damage)~wendigo psychosis"
 special_qualities = "no breath"
 abilities = ["33", "27", "35", "24", "22", "26"]
 +++
@@ -38,13 +38,12 @@ flesh._
 
 ::: statblock
 Challenge rating: 19
-blindsight: 60
 Alignment: Chaotic evil
 Size: huge
 Initiative: +12
 Type: outsider
 Perception: +29
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 60 ft., Darkvision 60 ft., Low-light vision
 Subtype: Air, Fire, Native
 Experience points: 204,800
 :::
@@ -56,15 +55,14 @@ Armor class: 34
 Touch: 17
 Flat-footed: 25
 AC modifiers: +8 Dex, +1 dodge, +17 natural, -2 size
-Hit points: 350 (20d10+240)
+Hit points: 350 (20d10+240); [regeneration](ref/umr/regeneration) 15 (cold)
 Fort: +18
 Ref: +20
 Will: +20
 Dr: 15/cold iron and magic
 Immune: fire, fear
-Regen: 15 (cold)
 Sr: 30
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
@@ -73,9 +71,8 @@ Vulner: cold
 Speed: 30 ft., fly 120 ft. (perfect)
 Melee: bite +29 (4d6+11 plus 4d6 fire), 2 claws +29 (2d8+11/19-20 plus 4d6 fire)
 Reach: 15
-Rend: 2 claws, 2d8+16 plus 4d6 fire and 1d4 Cha damage
 Space: 15
-Spec Att: dream haunting, howl, wendigo psychosis
+Spec Att: dream haunting, howl, rend (2 claws, 2d8+16 plus 4d6 fire and 1d4 Cha damage), wendigo psychosis
 :::
 
 ::: statblock

@@ -23,7 +23,7 @@ fortitude = "+20"
 reflex = "+13"
 will = "+6"
 melee = "bite +24 (4d6+17 plus poison), 2 claws +24 (2d8+17 plus grab), 2 whip legs +19 touch (1d4, see below)"
-special_attacks = "poison~poison cloud"
+special_attacks = "constrict (2d8+17)~poison~poison cloud"
 abilities = ["44", "24", "27", "-", "11", "3"]
 +++
 
@@ -59,12 +59,11 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 60 ft., climb 30 ft.
-Constrict: 2d8+17
 Melee: bite +24 (4d6+17 plus poison), 2 claws +24 (2d8+17 plus [grab](ref/umr/grab)), 2 whip legs +19 touch (1d4, see below)
 Reach: 30
 Reach P: 50 ft. with claws and whip legs
 Space: 30
-Spec Att: poison, poison cloud
+Spec Att: constrict (2d8+17), poison, poison cloud
 :::
 
 ### Statistics

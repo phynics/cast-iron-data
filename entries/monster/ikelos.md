@@ -56,8 +56,7 @@ Hit points: 67 (9d10+18)
 Fort: +7
 Ref: +7
 Will: +9
-Defensive abilities: dream-phased
-Incorporeal: present
+Defensive abilities: dream-phased, incorporeal
 Weaknesses: fear dependency
 :::
 

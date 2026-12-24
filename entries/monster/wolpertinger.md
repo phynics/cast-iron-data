@@ -23,6 +23,7 @@ fortitude = "+5"
 reflex = "+5"
 will = "+1"
 melee = "bite +6 (1d3-1 plus bleed 1d4), gore +6 (1d3-1)"
+special_attacks = "bleed (1d4)"
 abilities = ["9", "14", "15", "4", "13", "6"]
 +++
 
@@ -56,7 +57,7 @@ Will: +1
 
 ::: statblock
 Speed: 40 ft., fly 40 ft. (average)
-Bleed: 1d4
+Spec Att: bleed (1d4)
 Melee: bite +6 (1d3-1 plus bleed 1d4), gore +6 (1d3-1)
 Reach: 0
 Space: 2-1/2

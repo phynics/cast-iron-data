@@ -25,7 +25,8 @@ hp = "59~7d8+28"
 fortitude = "+8 (+10 vs. nonmagical disease)"
 reflex = "+5"
 will = "+3"
-melee = "bite +8 (2d8+12)"
+melee = "bite +8 (2d8+6)"
+special_attacks = "capsize~trample (1d8+6, DC 17)"
 special_qualities = "hold breath"
 abilities = ["19", "10", "16", "2", "13", "5"]
 +++
@@ -62,11 +63,10 @@ Defensive abilities: blood sweat
 
 ::: statblock
 Speed: 40 ft.
-Capsize: present
-Melee: bite +8 (2d8+12)
+Spec Att: capsize, trample (1d8+6, DC 17)
+Melee: bite +8 (2d8+6)
 Reach: 5
 Space: 10
-Trample: 1d8+6, DC 17
 :::
 
 ### Statistics

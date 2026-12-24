@@ -55,7 +55,7 @@ Hit points: 18 (2d8+6)
 Fort: +5
 Ref: +5
 Will: +5; +2 vs. spells
-Evasion: present
+Defensive abilities: evasion
 Immune: paralysis, phantasms, poison
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::

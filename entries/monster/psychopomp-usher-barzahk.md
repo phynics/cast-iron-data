@@ -18,7 +18,7 @@ subtypes = ["extraplanar", "psychopomp", "shapechanger"]
 size = "medium"
 alignment = "neutral"
 ac = "46/26/35"
-hp = "676~33d10+495"
+hp = "676 (33d10+495); regeneration 30 (deific or mythic)"
 fortitude = "+33"
 reflex = "+23"
 will = "+31"
@@ -50,15 +50,13 @@ Armor class: 46
 Touch: 26
 Flat-footed: 35
 AC modifiers: +4 armor, +5 deflection, +10 Dex, +1 dodge, +16 natural
-Hit points: 676 (33d10+495)
+Hit points: 676 (33d10+495); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +33
 Ref: +23
 Will: +31
-Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, ominous bird of yore, uncertain rustling, [usher traits](ref/umr/psychopomp-usher-traits), walk with death
+Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, improved evasion, ominous bird of yore, uncertain rustling, [usher traits](ref/umr/psychopomp-usher-traits), walk with death
 Dr: 20/adamantine and epic
 Immune: ability damage, ability drain, acid, charm, compulsion, death effects, disease, energy drain, necromancy effects, petrification, poison
-Improved evasion: present
-Regen: 30 (deific or mythic)
 Resist: cold 30, electricity 30
 Sr: 39
 :::

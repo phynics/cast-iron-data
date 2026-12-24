@@ -24,7 +24,7 @@ fortitude = "+18"
 reflex = "+14"
 will = "+19"
 melee = "bite +30 (2d8+18 plus grab), 2 claws +30 (2d6+12), tail slap +28 (2d6+18/19-20)"
-special_attacks = "blight coils~crush~virulence"
+special_attacks = "blight coils~breath weapon (50-ft. cone, 12d6 cold plus disease, DC 25)~constrict (2d8+18)~crush~virulence"
 special_qualities = "planar infusion (180 ft.)"
 abilities = ["35", "10", "23", "20", "21", "20"]
 +++
@@ -64,13 +64,11 @@ Sr: 27
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (poor)
-Br Weap: 50-ft. cone, 12d6 cold plus disease, DC 25
-Constrict: 2d8+18
 Melee: bite +30 (2d8+18 plus [grab](ref/umr/grab)), 2 claws +30 (2d6+12), tail slap +28 (2d6+18/19-20)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: blight coils, crush, virulence
+Spec Att: blight coils, breath weapon (50-ft. cone, 12d6 cold plus disease, DC 25), constrict (2d8+18), crush, virulence
 :::
 
 ::: statblock
@@ -88,7 +86,7 @@ Cantrips: At will: bleed (DC 15), detect magic, detect poison, guidance, light, 
 ::: statblock
 Ability scores: Str 35, Dex 10, Con 23, Int 20, Wis 21, Cha 20
 Base attack bonus: +20
-Combat maneuver bonus: +24
+Combat maneuver bonus: +34
 Combat maneuver defense: 44 (48 vs. trip)
 Feats: Cleave, Critical Focus, Improved Critical (tail slap), Improved Initiative, Iron Will, Lightning Reflexes, Lunge, Multiattack, Power Attack, Tiring Critical
 Skills: Bluff +28, Fly +15, Intimidate +28, Knowledge (planes, religion) +28, Perception +28, Sense Motive +28, Spellcraft +28, Stealth +15, Survival +28, Use Magic Device +28

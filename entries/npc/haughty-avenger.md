@@ -34,6 +34,7 @@ hp: 21 (3d10)
 Fort: +5
 Ref: +5
 Will: +6; +2 vs. enchantments
+Immune: disease, fear, sleep
 :::
 
 ### Offense

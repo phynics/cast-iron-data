@@ -26,7 +26,7 @@ fortitude = "+15"
 reflex = "+11"
 will = "+14"
 melee = "bite +21 (2d6+12 plus 4d6 acid), 4 tentacles +19 (1d8+6 plus grab)"
-special_attacks = "acid spray"
+special_attacks = "acid spray~constrict (1d8+6)"
 special_qualities = "no breath"
 abilities = ["34", "17", "28", "12", "17", "11"]
 +++
@@ -41,8 +41,7 @@ Initiative: +7
 Size: large
 Alignment: Neutral evil
 Perception: +26
-Senses: Darkvision 60 ft.
-tremorsense: 60
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Experience points: 19,200
 :::
 
@@ -60,19 +59,18 @@ Will: +14
 Defensive abilities: resistant evolution
 Dr: 10/slashing
 Immune: acid, cold
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., burrow 20 ft.
-Constrict: 1d8+6
 Melee: bite +21 (2d6+12 plus 4d6 acid), 4 tentacles +19 (1d8+6 plus [grab](ref/umr/grab))
 Reach: 10
 Reach P: 15 ft. with tentacles
 Space: 10
-Spec Att: acid spray
+Spec Att: acid spray, constrict (1d8+6)
 :::
 
 ### Statistics

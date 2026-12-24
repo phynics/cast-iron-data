@@ -18,7 +18,7 @@ creature_type = "outsider"
 size = "gargantuan"
 alignment = "lawful neutral"
 ac = "41/26/32"
-hp = "429~26d10+286"
+hp = "429 (26d10+286); regeneration 15 (chaotic spells and effects)"
 fortitude = "+19"
 reflex = "+23"
 will = "+27"
@@ -32,13 +32,12 @@ single red eye._
 
 ::: statblock
 Challenge rating: 22
-blindsight: 120
 Size: gargantuan
 Initiative: +12
 Alignment: Lawful neutral
 Type: outsider
 Perception: +51
-Senses: See in darkness, True seeing
+Senses: Blindsight 120 ft., See in darkness, True seeing
 Experience points: 614,400
 :::
 
@@ -49,25 +48,22 @@ Armor class: 41
 Touch: 26
 Flat-footed: 32
 AC modifiers: +8 Dex, +1 dodge, +11 Wis, +15 natural, -4 size
-Hit points: 429 (26d10+286)
+Hit points: 429 (26d10+286); [regeneration](ref/umr/regeneration) 15 (chaotic spells and effects)
 Fort: +19
 Ref: +23
 Will: +27
-Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
+Defensive abilities: evasion, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 15/chaotic
-Evasion: present
 Immune: blindness, daze, divination effects, force effects, mind-affecting effects
-Regen: 15 (chaotic spells and effects)
 Sr: 33
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 60 ft.
+Speed: 60 ft.; _[air walk](ref/spell/air-walk)_
 Melee: 6 talons +32 (2d8+10/19-20 plus stasis)
 Reach: 30
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 20
 :::
 

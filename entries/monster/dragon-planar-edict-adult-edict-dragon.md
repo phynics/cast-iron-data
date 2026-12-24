@@ -19,12 +19,12 @@ subtypes = ["extraplanar", "lawful"]
 size = "huge"
 alignment = "lawful neutral"
 ac = "32/7/32"
-hp = "270~20d10+140"
+hp = "270~20d12+140"
 fortitude = "+19"
 reflex = "+13"
 will = "+19"
 melee = "bite +28 (2d8+15/19-20), 2 claws +28 (2d6+10), tail slap +23 (scrivener), 2 wings +29 (1d8+10)"
-special_attacks = "crush~hindering shards~powerful wings~scrivener~tail sweep"
+special_attacks = "breath weapon (100-foot line, 12d10 slashing damage, Reflex DC 27 half)~crush~hindering shards~powerful wings~scrivener~tail sweep"
 special_qualities = "planar infusion (180 ft.)"
 abilities = ["31", "8", "25", "20", "25", "20"]
 +++
@@ -49,7 +49,7 @@ Armor class: 32
 Touch: 7
 Flat-footed: 32
 AC modifiers: -1 Dex, +23 natural, +2 shield, -2 size
-Hit points: 270 (20d10+140)
+Hit points: 270 (20d12+140)
 Fort: +19
 Ref: +13
 Will: +19
@@ -63,12 +63,11 @@ Sr: 29
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (poor)
-Br Weap: 100-foot line, 12d10 slashing damage, Reflex DC 27 half
 Melee: bite +28 (2d8+15/19-20), 2 claws +28 (2d6+10), tail slap +23 (scrivener), 2 wings +29 (1d8+10)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: crush, hindering shards, powerful wings, scrivener, tail sweep
+Spec Att: breath weapon (100-foot line, 12d10 slashing damage, Reflex DC 27 half), crush, hindering shards, powerful wings, scrivener, tail sweep
 :::
 
 ::: statblock

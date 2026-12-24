@@ -24,7 +24,7 @@ fortitude = "+18"
 reflex = "+14"
 will = "+19"
 melee = "bite +28 (2d8+13/19-20), 2 claws +27 (2d6+9), tail slap +25 (2d6+13), 2 wings +25 (1d8+4)"
-special_attacks = "crush~decaying breath~entombing crush~inexorable attacks~rotting breath (1d2 negative levels)"
+special_attacks = "breath weapon (50-ft. cone, 12d10 negative energy, Reflex DC 26 half)~crush~decaying breath~entombing crush~inexorable attacks~rotting breath (1d2 negative levels)"
 special_qualities = "compression, planar infusion (180 ft.)"
 abilities = ["29", "10", "23", "20", "25", "20"]
 +++
@@ -65,12 +65,11 @@ Sr: 27
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (poor)
-Br Weap: 50-ft. cone, 12d10 negative energy, Reflex DC 26 half
 Melee: bite +28 (2d8+13/19-20), 2 claws +27 (2d6+9), tail slap +25 (2d6+13), 2 wings +25 (1d8+4)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: crush, decaying breath, entombing crush, inexorable attacks, rotting breath (1d2 negative levels)
+Spec Att: breath weapon (50-ft. cone, 12d10 negative energy, Reflex DC 26 half), crush, decaying breath, entombing crush, inexorable attacks, rotting breath (1d2 negative levels)
 :::
 
 ::: statblock

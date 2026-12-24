@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+11"
 will = "+13"
 melee = "bite +16 (1d8+7 plus disease and paralysis), 2 claws +17 (1d6+7 plus paralysis)"
+special_attacks = "rend (2 claws, 1d6+10)~sneak attack +2d6"
 special_qualities = "erudite"
 abilities = ["24", "24", "-", "17", "20", "23"]
 +++
@@ -54,7 +55,7 @@ Hit points: 126 (12d8+72)
 Fort: +10
 Ref: +11
 Will: +13
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Immune: cold, [undead traits](ref/umr/undead-traits)
 :::
 
@@ -63,8 +64,7 @@ Immune: cold, [undead traits](ref/umr/undead-traits)
 ::: statblock
 Speed: 30 ft., burrow 30 ft., climb 30 ft.
 Melee: bite +16 (1d8+7 plus disease and paralysis), 2 claws +17 (1d6+7 plus paralysis)
-Rend: 2 claws, 1d6+10
-Sneak: +2d6
+Spec Att: rend (2 claws, 1d6+10), sneak attack +2d6
 :::
 
 ### Statistics

@@ -19,13 +19,13 @@ subtypes = ["reptilian"]
 size = "medium"
 alignment = "neutral"
 ac = "18/11/17"
-hp = "33~2d8+2d10+13~4"
+hp = "33 (4 HD; 2d8+2d10+13)"
 fortitude = "+9"
 reflex = "+4"
 will = "+1"
 melee = "2 claws +6 (1d6+3), bite +4 (1d4+1)"
 ranged = "mwk longbow +5 (1d8/×3)"
-special_attacks = "combat style (natural weapon)"
+special_attacks = "combat style (natural weapon)~favored enemy (humans +2)"
 special_qualities = "hold breath, track +1, wild empathy +1"
 abilities = ["17", "12", "17", "9", "12", "8"]
 +++
@@ -50,7 +50,7 @@ Armor class: 18
 Touch: 11
 Flat-footed: 17
 AC modifiers: +2 armor, +1 Dex, +5 natural
-Hit points: 33 (2d8+2d10+13\~4)
+Hit points: 33 (4 HD; 2d8+2d10+13)
 Fort: +9
 Ref: +4
 Will: +1
@@ -60,10 +60,9 @@ Will: +1
 
 ::: statblock
 Speed: 30 ft., swim 15 ft.
-Fav En: humans +2
 Melee: 2 claws +6 (1d6+3), bite +4 (1d4+1)
 Ranged: mwk longbow +5 (1d8/×3)
-Spec Att: combat style (natural weapon)
+Spec Att: combat style (natural weapon), favored enemy (humans +2)
 :::
 
 ### Tactics

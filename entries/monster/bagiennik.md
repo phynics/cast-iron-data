@@ -38,7 +38,7 @@ Alignment: Chaotic neutral
 Type: fey
 Initiative: +2
 Perception: +19
-Senses: Disease, Scent
+Senses: Disease scent
 Size: small
 Subtype: Aquatic
 Experience points: 2,400

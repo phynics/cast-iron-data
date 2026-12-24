@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+8"
 will = "+9"
 melee = "bite +18 (3d6+8), 2 claws +18 (2d6+8)"
-special_attacks = "breath weapon"
+special_attacks = "breath weapon~capsize"
 abilities = ["27", "10", "19", "12", "13", "12"]
 +++
 
@@ -60,11 +60,10 @@ Immune: fire, sleep, paralysis
 
 ::: statblock
 Speed: 20 ft., swim 30 ft.
-Capsize: present
 Melee: bite +18 (3d6+8), 2 claws +18 (2d6+8)
 Reach: 10
 Space: 15
-Spec Att: breath weapon
+Spec Att: breath weapon, capsize
 :::
 
 ### Statistics

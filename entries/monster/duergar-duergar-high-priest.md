@@ -25,6 +25,7 @@ reflex = "+4"
 will = "+13; +2 vs. spells"
 melee = "+1 heavy mace +12/+7 (1d8+2)"
 ranged = "mwk light crossbow +10 (1d8/19-20)"
+special_attacks = "channel negative energy (4/day, DC 17, 7d6)"
 special_qualities = "slow and steady, stability"
 abilities = ["13", "10", "14", "8", "20", "12"]
 +++
@@ -61,11 +62,10 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 ### Offense
 
 ::: statblock
-Speed: 20 ft.
-Ch N En: 4/day, DC 17, 7d6
+Speed: 20 ft.; _[freedom of movement](ref/spell/freedom-of-movement)_
+Spec Att: channel negative energy (4/day, DC 17, 7d6)
 Melee: +1 heavy mace +12/+7 (1d8+2)
 Ranged: mwk light crossbow +10 (1d8/19-20)
-Sp Extra: _[freedom of movement](ref/spell/freedom-of-movement)_
 :::
 
 ::: statblock

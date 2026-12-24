@@ -27,7 +27,7 @@ fortitude = "+5"
 reflex = "+3"
 will = "+3"
 melee = "swarm (2d6 plus disease and bleed)"
-special_attacks = "disease (malaria, DC 13)"
+special_attacks = "bleed (1d6)~disease (malaria, DC 13)~distraction (DC 13)"
 abilities = ["1", "13", "10", "-", "12", "9"]
 +++
 
@@ -64,12 +64,10 @@ Immune: mind-affecting effects, weapon damage
 
 ::: statblock
 Speed: 5 ft., fly 40 ft. (good)
-Bleed: 1d6
-Distraction: 13
 Melee: swarm (2d6 plus disease and bleed)
 Reach: 5
 Space: 10
-Spec Att: disease (malaria, DC 13)
+Spec Att: bleed (1d6), disease (malaria, DC 13), distraction (DC 13)
 :::
 
 ### Statistics

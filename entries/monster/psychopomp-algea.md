@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+20"
 will = "+16"
 melee = "swarm (3d6 plus distraction)"
-special_attacks = "drain magic~soul cage"
+special_attacks = "distraction (DC 22)~drain magic~soul cage"
 special_qualities = "spirit touch"
 abilities = ["8", "30", "23", "15", "23", "26"]
 +++
@@ -65,11 +65,10 @@ Sr: 22
 
 ::: statblock
 Speed: 20 ft., fly 80 ft. (good)
-Distraction: 22
 Melee: swarm (3d6 plus distraction)
 Reach: 0
 Space: 10
-Spec Att: drain magic, soul cage
+Spec Att: distraction (DC 22), drain magic, soul cage
 :::
 
 ::: statblock

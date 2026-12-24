@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+5"
 will = "+5"
 melee = "2 claws +25 (2d12+9 plus bleed)"
-special_attacks = "obsidian spray"
+special_attacks = "bleed (2d6)~obsidian spray"
 special_qualities = "death throes"
 abilities = ["28", "10", "-", "-", "11", "1"]
 +++
@@ -62,11 +62,10 @@ Immune: [construct traits](ref/umr/construct-traits), magic
 
 ::: statblock
 Speed: 20 ft.
-Bleed: 2d6
 Melee: 2 claws +25 (2d12+9 plus bleed)
 Reach: 10
 Space: 10
-Spec Att: obsidian spray
+Spec Att: bleed (2d6), obsidian spray
 :::
 
 ### Statistics

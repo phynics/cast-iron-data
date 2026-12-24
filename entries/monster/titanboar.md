@@ -23,6 +23,7 @@ fortitude = "+11"
 reflex = "+6"
 will = "+6"
 melee = "gore +12 (2d6+10)"
+special_attacks = "blood rage~powerful charge (gore +14, 4d6+20)"
 abilities = ["25", "10", "21", "2", "13", "10"]
 +++
 
@@ -51,16 +52,15 @@ Hit points: 94 (9d8+54)
 Fort: +11
 Ref: +6
 Will: +6
-Ferocity: present
+Defensive abilities: ferocity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft.
-Blood Rage: present
+Spec Att: blood rage, powerful charge (gore +14, 4d6+20)
 Melee: gore +12 (2d6+10)
-Pow Ch: gore +14, 4d6+20
 Reach: 5
 Space: 10
 :::

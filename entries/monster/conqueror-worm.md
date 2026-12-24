@@ -23,7 +23,7 @@ fortitude = "+21"
 reflex = "+18"
 will = "+24"
 melee = "bite +31 (6d8+18/19-20 plus 8d6 acid), slam +31 (4d10+18/19-20)"
-special_attacks = "mental invader"
+special_attacks = "breath weapon (100-ft. line, 20d8 acid, Reflex DC 34 half, usable every 1d4 rounds)~fast swallow~mental invader~swallow whole (8d6 bludgeoning and 8d6 acid damage, AC 24, 40 hp)"
 special_qualities = "deific"
 abilities = ["47", "24", "30", "31", "22", "29"]
 +++
@@ -38,8 +38,7 @@ Size: colossal
 Initiative: +11
 Alignment: Neutral evil
 Perception: +37
-Senses: Darkvision 60 ft., True seeing
-tremorsense: 120
+Senses: Darkvision 60 ft., Tremorsense 120 ft., True seeing
 Experience points: 409,600
 :::
 
@@ -63,15 +62,11 @@ Sr: 32
 ### Offense
 
 ::: statblock
-Speed: 60 ft., burrow 30 ft.
-Br Weap: 100-ft. line, 20d8 acid, Reflex DC 34 half, usable every 1d4 rounds
-F Swallow: present
+Speed: 60 ft., burrow 30 ft.; _[air walk](ref/spell/air-walk)_
 Melee: bite +31 (6d8+18/19-20 plus 8d6 acid), slam +31 (4d10+18/19-20)
 Reach: 30
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 30
-Spec Att: mental invader
-Swallow: 8d6 bludgeoning and 8d6 acid damage, AC 24, 40 hp
+Spec Att: breath weapon (100-ft. line, 20d8 acid, Reflex DC 34 half, usable every 1d4 rounds), fast swallow, mental invader, swallow whole (8d6 bludgeoning and 8d6 acid damage, AC 24, 40 hp)
 :::
 
 ::: statblock
@@ -107,7 +102,7 @@ Combat maneuver bonus: +47
 Combat maneuver defense: 64 (can't be tripped)
 Feats: Combat Casting, Great Fortitude, Hidden Presence, Improved Critical (bite, slam), Improved Great Fortitude, Improved Initiative, Intrusive Presence, Iron Will, Lightning Reflexes, Logical Spell, Manipulative Presence, Quicken Spell, Vital Strike
 Skills: Bluff +37, Diplomacy +37, Intimidate +40, Knowledge (arcana, engineering, geography, history, local, nobility, religion) +38, Perception +37, Sense Motive +34, Spellcraft +41, Use Magic Device +37
-Languages: Abyssal, Aklo, Celestial, Common, Draconic, Dwarven, Elven, Gm, Halfling, Infernal, Terran, Undercommon; [telepathy](ref/umr/telepathy) 200 ft.
+Languages: Abyssal, Aklo, Celestial, Common, Draconic, Dwarven, Elven, Gnome, Halfling, Infernal, Terran, Undercommon; [telepathy](ref/umr/telepathy) 200 ft.
 Special qualities: deific
 :::
 

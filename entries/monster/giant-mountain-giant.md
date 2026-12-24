@@ -25,7 +25,7 @@ reflex = "+12"
 will = "+20"
 melee = "+2 warhammer +27/+22/+17/+12 (4d6+17/19-20/×3), +1 dagger +26 (2d6+16/19-20) or 2 slams +27 (2d6+15)"
 ranged = "rock +18 (4d6+15)"
-special_attacks = "devour~impale"
+special_attacks = "devour~impale~rock throwing (160 ft.)~swallow whole (3d6+11 bludgeoning, AC 18, 29 hp)"
 abilities = ["41", "21", "29", "16", "24", "16"]
 +++
 
@@ -57,7 +57,7 @@ Fort: +18
 Ref: +12
 Will: +20
 Immune: cold, fear, mind-affecting effects, poison
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -67,10 +67,8 @@ Speed: 50 ft.
 Melee: +2 warhammer +27/+22/+17/+12 (4d6+17/19-20/×3), +1 dagger +26 (2d6+16/19-20) or 2 slams +27 (2d6+15)
 Ranged: rock +18 (4d6+15)
 Reach: 20
-Rock Th: 160 ft.
 Space: 20
-Spec Att: devour, impale
-Swallow: 3d6+11 bludgeoning, AC 18, 29 hp
+Spec Att: devour, impale, rock throwing (160 ft.), swallow whole (3d6+11 bludgeoning, AC 18, 29 hp)
 :::
 
 ::: statblock

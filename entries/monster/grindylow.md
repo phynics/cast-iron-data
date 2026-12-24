@@ -25,6 +25,7 @@ reflex = "+2"
 will = "+2"
 melee = "spear +2 (1d6+1/×3), bite -2 (1d3)"
 ranged = "spear +3 (1d6+1/×3)"
+special_attacks = "tangling tentacles"
 special_qualities = "amphibious"
 abilities = ["12", "14", "13", "9", "10", "9"]
 +++
@@ -60,10 +61,10 @@ Will: +2
 ### Offense
 
 ::: statblock
-Speed: 15 ft., swim 30 ft.
-Jet: 200
+Speed: 15 ft., swim 30 ft.; jet 200 ft.
 Melee: spear +2 (1d6+1/×3), bite -2 (1d3)
 Ranged: spear +3 (1d6+1/×3)
+Spec Att: tangling tentacles
 :::
 
 ### Statistics

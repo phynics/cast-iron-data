@@ -25,7 +25,7 @@ reflex = "+10"
 will = "+10"
 melee = "2 claws +14 (1d4+2 plus poison)"
 ranged = "2 quills +15 (1d4+2 plus poison)"
-special_attacks = "spawn undead"
+special_attacks = "sneak attack +3d6~spawn undead"
 special_qualities = "change shape (porcupine; beast shape II)"
 abilities = ["14", "18", "19", "15", "14", "19"]
 +++
@@ -64,8 +64,7 @@ Immune: poison
 Speed: 30 ft.
 Melee: 2 claws +14 (1d4+2 plus poison)
 Ranged: 2 quills +15 (1d4+2 plus poison)
-Sneak: +3d6
-Spec Att: spawn undead
+Spec Att: sneak attack +3d6, spawn undead
 :::
 
 ::: statblock

@@ -24,6 +24,7 @@ fortitude = "+9"
 reflex = "+10"
 will = "+4"
 melee = "swarm (2d6 plus bleed and distraction)"
+special_attacks = "bleed (2d6)~distraction (DC 17)"
 abilities = ["12", "15", "17", "1", "12", "2"]
 +++
 
@@ -32,9 +33,8 @@ _Within this mass of primeval fish glint innumerable savagely gnashing teeth._
 ::: statblock
 Challenge rating: 6
 Type: animal
-blindsense: 30
 Initiative: +6
-Keen Scent: present
+Senses: Blindsense 30 ft., Keen scent
 Alignment: Neutral
 Perception: +6
 Subtype: Aquatic, Swarm
@@ -60,8 +60,7 @@ Defensive abilities: swarm traits
 
 ::: statblock
 Speed: swim 40 ft.
-Bleed: 2d6
-Distraction: 17
+Spec Att: bleed (2d6), distraction (DC 17)
 Melee: swarm (2d6 plus bleed and distraction)
 Reach: 0
 Space: 10

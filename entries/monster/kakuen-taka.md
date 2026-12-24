@@ -24,7 +24,7 @@ fortitude = "+17"
 reflex = "+20"
 will = "+10"
 melee = "swarm (5d6 plus dimensional snare and distraction), 2 slams +19 (5d6)"
-special_attacks = "consume flesh"
+special_attacks = "consume flesh~trample (5d6, DC 20)"
 abilities = ["10", "23", "16", "6", "13", "13"]
 +++
 
@@ -67,8 +67,7 @@ Melee: swarm (5d6 plus dimensional snare and distraction), 2 slams +19 (5d6)
 Reach: 0
 Reach P: 10 ft. with slam
 Space: 15
-Spec Att: consume flesh
-Trample: 5d6, DC 20
+Spec Att: consume flesh, trample (5d6, DC 20)
 :::
 
 ### Statistics

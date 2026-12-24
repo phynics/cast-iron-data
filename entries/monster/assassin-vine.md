@@ -23,7 +23,7 @@ fortitude = "+7"
 reflex = "+1"
 will = "+2"
 melee = "slam +7 (1d8+7 plus grab)"
-special_attacks = "entangle"
+special_attacks = "constrict (1d8+7)~entangle"
 special_qualities = "camouflage"
 abilities = ["20", "10", "16", "-", "13", "9"]
 +++
@@ -33,12 +33,11 @@ ground in an unnatural slither._
 
 ::: statblock
 Challenge rating: 3
-blindsight: 30
 Initiative: +0
 Size: large
 Alignment: Neutral
 Perception: +1
-Senses: Low-light vision
+Senses: Blindsight 30 ft., Low-light vision
 Type: plant
 Experience points: 800
 :::
@@ -62,11 +61,10 @@ Resist: cold 10 and fire 10
 
 ::: statblock
 Speed: 5 ft.
-Constrict: 1d8+7
 Melee: slam +7 (1d8+7 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: entangle
+Spec Att: constrict (1d8+7), entangle
 :::
 
 ### Statistics

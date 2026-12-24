@@ -35,8 +35,7 @@ Initiative: +0
 Size: medium
 Alignment: Neutral
 Perception: +1
-Senses: Darkvision 60 ft., Scent
-tremorsense: 60
+Senses: Darkvision 60 ft., Scent, Tremorsense 60 ft.
 Type: vermin
 Experience points: 800
 :::

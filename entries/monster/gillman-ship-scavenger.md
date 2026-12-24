@@ -24,7 +24,7 @@ reflex = "+7"
 will = "+3; +2 vs. non-aboleth enchantments, -2 vs. aboleth enchantments"
 melee = "+1 shortspear +8/+3 (1d6+3), mwk short sword +7 (1d6+2/19-20)"
 ranged = "shortspear +9/+4 (1d6+2)"
-special_attacks = "combat style (two-weapon)"
+special_attacks = "combat style (two-weapon)~favored enemy (animals +2, aquatic humanoids +4)"
 special_qualities = "amphibious, favored terrain (water +2), hunter's bond (companions), track +3, wild empathy +6"
 abilities = ["14", "15", "14", "10", "12", "10"]
 +++
@@ -64,10 +64,9 @@ Weaknesses: water dependent
 
 ::: statblock
 Speed: 30 ft., swim 30 ft.
-Fav En: animals +2, aquatic humanoids +4
 Melee: +1 shortspear +8/+3 (1d6+3), mwk short sword +7 (1d6+2/19-20)
 Ranged: shortspear +9/+4 (1d6+2)
-Spec Att: combat style (two-weapon)
+Spec Att: combat style (two-weapon), favored enemy (animals +2, aquatic humanoids +4)
 :::
 
 ::: statblock

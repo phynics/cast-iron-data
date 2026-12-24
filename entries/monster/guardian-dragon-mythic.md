@@ -23,7 +23,7 @@ fortitude = "+25"
 reflex = "+16"
 will = "+24"
 melee = "2 claws +36 (2d8+14), bite +36 (4d6+21 plus grab and poison), 2 wings +34 (2d6+7), tail slap +34 (2d8+21 plus grab)"
-special_attacks = "agonizing venom~lingering poisonous cloud~poison"
+special_attacks = "agonizing venom~breath weapon (60-ft. cone, 2d4 Con damage from poison, Fortitude DC 33 half, usable every 1d4 rounds)~constrict (2d8+21)~fast swallow~lingering poisonous cloud~mythic power (10/day, surge +1d12)~poison~swallow whole (6d6 bludgeoning damage plus poison, AC 25, 52 hp)"
 special_qualities = "amphibious, heroic challenge, mythic immortality, recuperation, secret lair, vengeful seeker"
 abilities = ["38", "13", "30", "15", "24", "25"]
 +++
@@ -37,13 +37,12 @@ like burnished gold._
 Challenge rating: 24
 Mythic rank: 10
 aura: frightful presence (300 ft., DC 30), security (1,000 ft.)
-blindsight: 120
 Type: dragon
 Size: gargantuan
 Initiative: +15, Mythic Improved Initiative
 Alignment: Neutral
 Perception: +44
-Senses: Darkvision 120 ft., Detect magic, Detect scrying, Low-light vision, Mistsight
+Senses: Blindsight 120 ft., Darkvision 120 ft., Detect magic, Detect scrying, Low-light vision, Mistsight
 Subtype: Aquatic, Mythic
 Experience points: 1,228,800
 :::
@@ -60,28 +59,21 @@ Fort: +25
 Ref: +16
 Will: +24
 Dr: 15/epic and magic
-Fortif: 50
+Defensive abilities: fortification (50%), poisonous blood (dragon bile), unstoppable
 Immune: ability damage, ability drain, curses, death effects, dragon traits, sleep, paralysis, poison
-P Blood: dragon bile
 Resist: acid 30, cold 30, electricity 30, fire 30, sonic 30
 Sr: 35
-Unstop: present
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 50 ft., climb 30 ft., swim 30 ft., fly 200 ft. (average)
-Br Weap: 60-ft. cone, 2d4 Con damage from poison, Fortitude DC 33 half, usable every 1d4 rounds
-Constrict: 2d8+21
-F Swallow: present
-M Power: 10/day, surge +1d12
 Melee: 2 claws +36 (2d8+14), bite +36 (4d6+21 plus [grab](ref/umr/grab) and poison), 2 wings +34 (2d6+7), tail slap +34 (2d8+21 plus grab)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: agonizing venom, lingering poisonous cloud, poison
-Swallow: 6d6 bludgeoning damage plus poison, AC 25, 52 hp
+Spec Att: agonizing venom, breath weapon (60-ft. cone, 2d4 Con damage from poison, Fortitude DC 33 half, usable every 1d4 rounds), constrict (2d8+21), fast swallow, lingering poisonous cloud, mythic power (10/day, surge +1d12), poison, swallow whole (6d6 bludgeoning damage plus poison, AC 25, 52 hp)
 :::
 
 ::: statblock

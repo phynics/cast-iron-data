@@ -34,12 +34,11 @@ neck._
 
 ::: statblock
 Challenge rating: 6
-blindsight: 60
 Alignment: Chaotic evil
 Type: fey
 Initiative: +5
 Perception: +15
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 60 ft., Darkvision 60 ft., Low-light vision
 Size: small
 Experience points: 2,400
 :::

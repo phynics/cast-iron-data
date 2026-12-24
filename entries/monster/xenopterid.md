@@ -23,7 +23,7 @@ fortitude = "+11"
 reflex = "+6"
 will = "+4"
 melee = "2 claws +13 (1d6+5 plus grab), bite +13 (1d6+5 plus poison)"
-special_attacks = "poison"
+special_attacks = "blood drain (1d2 Constitution)~poison"
 special_qualities = "entangling slime"
 abilities = ["20", "17", "19", "-", "12", "7"]
 +++
@@ -34,11 +34,10 @@ merely patterns on its head._
 ::: statblock
 Challenge rating: 7
 Initiative: +3
-Lifesense: present
 Size: medium
 Alignment: Neutral
 Perception: +1
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Type: vermin
 Experience points: 3,200
 :::
@@ -54,7 +53,7 @@ Hit points: 93 (11d8+44)
 Fort: +11
 Ref: +6
 Will: +4
-Ferocity: present
+Defensive abilities: ferocity
 Immune: mind-affecting effects
 :::
 
@@ -62,9 +61,8 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 40 ft., climb 20 ft., fly 20 ft. (clumsy)
-B Drain: 1d2 Constitution
 Melee: 2 claws +13 (1d6+5 plus [grab](ref/umr/grab)), bite +13 (1d6+5 plus poison)
-Spec Att: poison
+Spec Att: blood drain (1d2 Constitution), poison
 :::
 
 ### Statistics

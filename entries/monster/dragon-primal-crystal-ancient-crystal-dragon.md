@@ -24,7 +24,7 @@ fortitude = "+21"
 reflex = "+14"
 will = "+17"
 melee = "bite +30 (2d8+15/19-20), 2 claws +29 (2d6+10), tail slap +27 (2d6+15), 2 wings +27 (1d8+5)"
-special_attacks = "crush"
+special_attacks = "breath weapon (50-ft. cone, DC 27, 20d4 sonic, DC 27)~crush"
 special_qualities = "razor sharp"
 abilities = ["31", "10", "25", "20", "21", "26"]
 +++
@@ -37,9 +37,8 @@ Type: dragon
 Size: huge
 Initiative: +4
 Perception: +29
-Senses: Dragon senses
+Senses: Dragon senses, Tremorsense 120 ft.
 Subtype: Earth, Extraplanar
-tremorsense: 120
 Experience points: 51,200
 :::
 
@@ -64,12 +63,11 @@ Sr: 26
 
 ::: statblock
 Speed: 60 ft., burrow 30 ft., climb 30 ft., fly 200 ft. (poor)
-Br Weap: 50-ft. cone, DC 27, 20d4 sonic, DC 27
 Melee: bite +30 (2d8+15/19-20), 2 claws +29 (2d6+10), tail slap +27 (2d6+15), 2 wings +27 (1d8+5)
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 10
-Spec Att: crush
+Spec Att: breath weapon (50-ft. cone, DC 27, 20d4 sonic, DC 27), crush
 :::
 
 ::: statblock

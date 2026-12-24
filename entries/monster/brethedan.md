@@ -21,11 +21,12 @@ creature_type = "aberration"
 size = "large"
 alignment = "neutral"
 ac = "17/9/17"
-hp = "66~7d8+35"
+hp = "66 (7d8+35); regeneration 2 (acid)"
 fortitude = "+7"
 reflex = "+2"
 will = "+9"
 melee = "2 slams +9 (1d6+4 plus grab)"
+special_attacks = "constrict (1d6+4)~engulf (DC 17, 1d6 acid and paralysis)"
 special_qualities = "adaptation, combine"
 abilities = ["19", "11", "20", "12", "14", "11"]
 +++
@@ -36,12 +37,11 @@ dangling down beneath it._
 ::: statblock
 Challenge rating: 5
 Type: aberration
-blindsense: 120
 Initiative: +0
 Size: large
 Alignment: Neutral
 Perception: +12
-Senses: Darkvision 60 ft.
+Senses: Blindsense 120 ft., Darkvision 60 ft.
 Experience points: 1,600
 :::
 
@@ -52,20 +52,18 @@ Armor class: 17
 Touch: 9
 Flat-footed: 17
 AC modifiers: +8 natural, -1 size
-Hit points: 66 (7d8+35)
+Hit points: 66 (7d8+35); [regeneration](ref/umr/regeneration) 2 (acid)
 Fort: +7
 Ref: +2
 Will: +9
-Amorph: present
-Regen: 2 (acid)
+Defensive abilities: amorphous
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 0 ft., fly 30 ft. (good)
-Constrict: 1d6+4
-Engulf: DC 17, 1d6 acid and [paralysis](ref/rule/paralysis)
+Spec Att: constrict (1d6+4), engulf (DC 17, 1d6 acid and [paralysis](ref/rule/paralysis))
 Melee: 2 slams +9 (1d6+4 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10

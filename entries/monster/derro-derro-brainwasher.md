@@ -19,13 +19,13 @@ subtypes = ["derro"]
 size = "small"
 alignment = "chaotic evil"
 ac = "22/16/17"
-hp = "39~3d8+2d8+17~5"
+hp = "39 (5 HD; 3d8+2d8+17)"
 fortitude = "+4"
 reflex = "+8"
 will = "+10"
 melee = "aklys +4 (1d6)"
 ranged = "repeating light crossbow +8 (1d6/19-20) or aklys +8 (1d6)"
-special_attacks = "bardic performance 17 rounds/day (countersong, distraction, fascinate [DC 16], inspire courage +1)"
+special_attacks = "bardic performance 17 rounds/day (countersong, distraction, fascinate [DC 16], inspire courage +1)~sneak attack +1d6"
 special_qualities = "bardic knowledge +1, madness, poison use, versatile performance (oratory)"
 abilities = ["11", "19", "16", "12", "7", "20"]
 +++
@@ -54,7 +54,7 @@ Armor class: 22
 Touch: 16
 Flat-footed: 17
 AC modifiers: +4 armor, +4 Dex, +1 dodge, +2 natural, +1 size
-Hit points: 39 (3d8+2d8+17\~5)
+Hit points: 39 (5 HD; 3d8+2d8+17)
 Fort: +4
 Ref: +8
 Will: +10
@@ -68,8 +68,7 @@ Weaknesses: vulnerability to sunlight
 Speed: 20 ft.
 Melee: aklys +4 (1d6)
 Ranged: repeating light crossbow +8 (1d6/19-20) or aklys +8 (1d6)
-Sneak: +1d6
-Spec Att: bardic performance 17 rounds/day ([countersong](ref/performance/countersong), [distraction](ref/performance/distraction), [fascinate](ref/performance/fascinate) \[DC 16\], [inspire courage](ref/performance/inspire-courage) +1)
+Spec Att: bardic performance 17 rounds/day ([countersong](ref/performance/countersong), [distraction](ref/performance/distraction), [fascinate](ref/performance/fascinate) \[DC 16\], [inspire courage](ref/performance/inspire-courage) +1), sneak attack +1d6
 :::
 
 ::: statblock

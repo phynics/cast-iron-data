@@ -18,7 +18,7 @@ creature_type = "construct"
 size = "medium"
 alignment = "neutral"
 ac = "15/9/15"
-hp = "47~4d10+1d6+21~5"
+hp = "47 (5 HD; 4d10+1d6+21)"
 fortitude = "+3"
 reflex = "+2"
 will = "+1"
@@ -47,12 +47,12 @@ Armor class: 15
 Touch: 9
 Flat-footed: 15
 AC modifiers: -1 Dex, +6 natural
-Hit points: 47 (4d10+1d6+21\~5)
+Hit points: 47 (5 HD; 4d10+1d6+21)
 Fort: +3
 Ref: +2
 Will: +1
 Immune: [construct traits](ref/umr/construct-traits), magic
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense

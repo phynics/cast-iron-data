@@ -23,7 +23,7 @@ fortitude = "+21"
 reflex = "+16"
 will = "+22"
 melee = "+2 keen wounding dagger +15/+10 (1d4+5/19-20), touch +8 (1d8+10 plus 5d6 negative energy plus paralysis)"
-special_attacks = "animate touch~channel negative energy (DC 29, 16/day)~immediate counterspell~mythic spells (2/day)~paralyzing touch (DC 39)~wild arcana"
+special_attacks = "animate touch~channel negative energy (DC 29, 16/day)~immediate counterspell~mythic power (12/day, surge +1d12)~mythic spells (2/day)~paralyzing touch (DC 39)~wild arcana"
 special_qualities = "arcane bond (amulet), life sight (40 feet, 20 rounds/day), mythic phylactery, perfect necromancer"
 abilities = ["14", "19", "-", "36", "14", "28"]
 +++
@@ -58,8 +58,7 @@ Hit points: 392 (20d6+320)
 Fort: +21
 Ref: +16
 Will: +22
-Chan Res: +12
-Defensive abilities: rejuvenation
+Defensive abilities: channel resistance +12, rejuvenation
 Dr: 15/bludgeoning and magic
 Immune: acid, [channel energy](ref/ability/channel-energy) from non-mythic sources, cold, electricity, [undead traits](ref/umr/undead-traits)
 Resist: half damage from positive energy
@@ -70,9 +69,8 @@ Sr: 42
 
 ::: statblock
 Speed: 30 ft.
-M Power: 12/day, surge +1d12
 Melee: +2 keen wounding dagger +15/+10 (1d4+5/19-20), touch +8 (1d8+10 plus 5d6 negative energy plus paralysis)
-Spec Att: animate touch, channel negative energy (DC 29, 16/day), immediate counterspell, mythic spells (2/day), paralyzing touch (DC 39), wild arcana
+Spec Att: animate touch, channel negative energy (DC 29, 16/day), immediate counterspell, mythic power (12/day, surge +1d12), mythic spells (2/day), paralyzing touch (DC 39), wild arcana
 :::
 
 ::: statblock

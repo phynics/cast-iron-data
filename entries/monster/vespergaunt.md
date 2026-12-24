@@ -36,13 +36,12 @@ vapor._
 ::: statblock
 Challenge rating: 12
 aura: madness (60 ft., DC 21)
-blindsight: 60
 Initiative: +9
 Size: medium
 Alignment: Neutral evil
 Type: ooze
 Perception: +19
-Senses: True seeing
+Senses: Blindsight 60 ft., True seeing
 Experience points: 19,200
 :::
 
@@ -57,8 +56,7 @@ Hit points: 195 (17d8+119)
 Fort: +14
 Ref: +12
 Will: +9
-Amorph: present
-Defensive abilities: all-around vision
+Defensive abilities: all-around vision, amorphous
 Dr: 10/aligned
 Immune: cold, [ooze traits](ref/umr/ooze-traits)
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)

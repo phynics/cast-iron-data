@@ -24,7 +24,7 @@ reflex = "+5"
 will = "+5"
 melee = "bite +13 (1d8+5 plus grab), 2 vines +13 (1d8+5 plus grab)"
 ranged = "toxin splash +9 (poison)"
-special_attacks = "poison"
+special_attacks = "poison~swallow whole (1d6 acid plus poison, AC 15, 7 hp)"
 special_qualities = "excavate, gushing wound"
 abilities = ["20", "12", "14", "-", "13", "6"]
 +++
@@ -38,9 +38,8 @@ Initiative: +1
 Size: large
 Alignment: Neutral
 Perception: +1
-Senses: Low-light vision
+Senses: Low-light vision, Tremorsense 30 ft.
 Type: plant
-tremorsense: 30
 Experience points: 3,200
 :::
 
@@ -68,8 +67,7 @@ Ranged: toxin splash +9 (poison)
 Reach: 10
 Reach P: 20 ft. with vine
 Space: 10
-Spec Att: poison
-Swallow: 1d6 acid plus poison, AC 15, 7 hp
+Spec Att: poison, swallow whole (1d6 acid plus poison, AC 15, 7 hp)
 :::
 
 ### Statistics

@@ -24,7 +24,7 @@ fortitude = "+8"
 reflex = "-1"
 will = "-1"
 melee = "slam +11 (3d8+4/18-20 plus pull)"
-special_attacks = "razor sharp"
+special_attacks = "engulf (DC 20, 6d8 piercing/slashing and 2d6 acid)~pull (slam, 5 ft.)~razor sharp"
 special_qualities = "freeze (as geode)"
 abilities = ["16", "1", "18", "-", "1", "1"]
 +++
@@ -35,15 +35,14 @@ as large as a human head._
 ::: statblock
 Challenge rating: 9
 aura: hypnotic lure (30 ft., DC 18)
-blindsight: 30
 Size: huge
 Initiative: -5
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Subtype: Earth, Extraplanar
-tremorsense: 60
 Experience points: 6,400
+Senses: Blindsight 30 ft., Tremorsense 60 ft.
 :::
 
 ### Defense
@@ -60,20 +59,17 @@ Will: -1
 Dr: 10/-
 Immune: acid, cold, [ooze traits](ref/umr/ooze-traits)
 Resist: electricity 20, fire 20
-Vulner: sonic
-Weaknesses: brittle
+Weaknesses: brittle, vulnerable to sonic
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 5 ft., burrow 5 ft.
-Engulf: DC 20, 6d8 piercing/slashing and 2d6 acid
 Melee: slam +11 (3d8+4/18-20 plus pull)
-Pull: slam, 5 ft.
 Reach: 15
 Space: 15
-Spec Att: razor sharp
+Spec Att: engulf (DC 20, 6d8 piercing/slashing and 2d6 acid), pull (slam, 5 ft.), razor sharp
 :::
 
 ### Statistics

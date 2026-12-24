@@ -39,7 +39,7 @@ Size: medium
 Alignment: Neutral good
 Type: outsider
 Perception: +14
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, See invisibility
 Subtype: Agathion, Aquatic, Extraplanar, Good
 Experience points: 3,200
 :::
@@ -55,7 +55,7 @@ Hit points: 85 (9d10+36)
 Fort: +10
 Ref: +7
 Will: +10; +4 vs. movement effects and poison
-Defensive abilities: protective shell, underwater movility
+Defensive abilities: protective shell, underwater mobility
 Dr: 10/evil and silver
 Immune: cold, electricity, petrification
 Resist: sonic 10

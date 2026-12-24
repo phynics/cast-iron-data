@@ -19,7 +19,7 @@ subtypes = ["giant"]
 size = "gargantuan"
 alignment = "chaotic evil"
 ac = "29/10/25"
-hp = "218~19d8+133"
+hp = "218 (19d8+133); regeneration 15 (electricity)"
 fortitude = "+17"
 reflex = "+10"
 will = "+10"
@@ -34,7 +34,6 @@ taut as if in perpetual convulsion._
 
 ::: statblock
 Challenge rating: 15
-blindsight: 120
 Alignment: Chaotic evil
 Size: gargantuan
 Type: humanoid
@@ -42,6 +41,7 @@ Initiative: +8
 Perception: +12
 Subtype: Giant
 Experience points: 51,200
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense
@@ -51,13 +51,12 @@ Armor class: 29
 Touch: 10
 Flat-footed: 25
 AC modifiers: +4 Dex, +19 natural, -4 size
-Hit points: 218 (19d8+133)
+Hit points: 218 (19d8+133); [regeneration](ref/umr/regeneration) 15 (electricity)
 Fort: +17
 Ref: +10
 Will: +10
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
 Immune: gaze attacks, mind-affecting effects, sonic, visual effects
-Regen: 15 (electricity)
 Resist: cold 10, electricity 10
 Weaknesses: [blind](ref/misc/blinded)
 :::

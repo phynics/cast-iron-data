@@ -19,7 +19,7 @@ subtypes = ["automaton", "extraplanar"]
 size = "medium"
 alignment = "lawful neutral"
 ac = "29/14/25"
-hp = "130~20d10+20"
+hp = "130 (20d10+20); fast healing 10"
 fortitude = "+6"
 reflex = "+14"
 will = "+10"
@@ -52,13 +52,12 @@ Armor class: 29
 Touch: 14
 Flat-footed: 25
 AC modifiers: +4 Dex, +15 natural
-Hit points: 130 (20d10+20)
+Hit points: 130 (20d10+20); [fast healing](ref/umr/fast-healing) 10
 Fort: +6
 Ref: +14
 Will: +10
 Defensive abilities: all-around vision, sharpshooter's sense
 Dr: 15/adamantine
-Fh: 10
 Immune: [construct traits](ref/umr/construct-traits), electricity
 Resist: cold 10, sonic 10
 Sr: 26

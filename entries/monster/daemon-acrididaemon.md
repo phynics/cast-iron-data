@@ -23,7 +23,7 @@ fortitude = "+17"
 reflex = "+18"
 will = "+11"
 melee = "bite +20 (2d6+5/19-20), 2 claws +20 (1d8+5)"
-special_attacks = "biting locusts"
+special_attacks = "biting locusts~distraction (DC 25; biting locusts attack only)"
 special_qualities = "swarmlike"
 abilities = ["20", "23", "24", "14", "18", "21"]
 +++
@@ -63,12 +63,11 @@ Sr: 25
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-Distraction: DC 25; biting locusts attack only
 Melee: bite +20 (2d6+5/19-20), 2 claws +20 (1d8+5)
 Reach: 10
 Reach P: 5 ft. with bite
 Space: 10
-Spec Att: biting locusts
+Spec Att: biting locusts, distraction (DC 25; biting locusts attack only)
 :::
 
 ::: statblock

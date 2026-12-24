@@ -39,9 +39,8 @@ Size: gargantuan
 Initiative: +3
 Alignment: Neutral evil
 Perception: +9
-Senses: Darkvision 60 ft., See invisibility
+Senses: Darkvision 60 ft., See invisibility, Tremorsense 120 ft.
 Subtype: Aquatic
-tremorsense: 120
 Experience points: 51,200
 :::
 
@@ -65,10 +64,9 @@ Sr: 26
 ### Offense
 
 ::: statblock
-Speed: 30 ft., swim 40 ft.
+Speed: 30 ft., swim 40 ft.; _[air walk](ref/spell/air-walk)_
 Melee: 2 claws +24 (3d6+16/19-20 plus pain), bite +24 (2d6+16 plus pain)
 Reach: 20
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 20
 Spec Att: breath weapon, pain
 :::

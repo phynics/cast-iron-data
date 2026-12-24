@@ -23,7 +23,7 @@ fortitude = "+16"
 reflex = "+9"
 will = "+11"
 melee = "bite +25 (2d6+8), 2 claws +25 (1d8+8), gore +25 (2d6+8 plus push)"
-special_attacks = "ambush~burrowing charge~quick strike~skull-splitting roar"
+special_attacks = "ambush~burrowing charge~push (gore, 10 ft.)~quick strike~skull-splitting roar"
 abilities = ["26", "7", "20", "4", "17", "7"]
 +++
 
@@ -37,8 +37,7 @@ Size: huge
 Initiative: -2
 Type: Magical beast
 Perception: +16
-Senses: Darkvision 60 ft., Low-light vision
-tremorsense: 120
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 120 ft.
 Experience points: 38,400
 :::
 
@@ -53,9 +52,8 @@ Hit points: 218 (19d10+114)
 Fort: +16
 Ref: +9
 Will: +11
-Defensive abilities: hardened body
+Defensive abilities: ferocity, hardened body
 Dr: 5/adamantine
-Ferocity: present
 :::
 
 ### Offense
@@ -63,10 +61,9 @@ Ferocity: present
 ::: statblock
 Speed: 50 ft., burrow 30 ft.
 Melee: bite +25 (2d6+8), 2 claws +25 (1d8+8), gore +25 (2d6+8 plus push)
-Push: gore, 10 ft.
 Reach: 15
 Space: 15
-Spec Att: ambush, burrowing charge, quick strike, skull-splitting roar
+Spec Att: ambush, burrowing charge, push (gore, 10 ft.), quick strike, skull-splitting roar
 :::
 
 ### Statistics

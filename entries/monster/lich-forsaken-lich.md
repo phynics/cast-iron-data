@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+3"
 will = "+12"
 melee = "+1 scythe +15/+10 (2d4+8/19-20/×4)"
-special_attacks = "disembodied strike (1d8+5); hand of the acolyte (8/day)~soul lash (DC 19; 5d6)"
+special_attacks = "channel negative energy (9/day, DC 19, 6d6)~disembodied strike (1d8+5)~hand of the acolyte (8/day)~soul lash (DC 19; 5d6)"
 special_qualities = "death's embrace"
 abilities = ["20", "10", "-", "13", "21", "18"]
 +++
@@ -59,8 +59,7 @@ Hit points: 97 (11d8+44)
 Fort: +7
 Ref: +3
 Will: +12
-Chan Res: +4
-Defensive abilities: soul shield, spell storm
+Defensive abilities: channel resistance +4, soul shield, spell storm
 Dr: 15/bludgeoning and magic
 Immune: cold, electricity, [undead traits](ref/umr/undead-traits)
 :::
@@ -69,9 +68,8 @@ Immune: cold, electricity, [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: 9/day, DC 19, 6d6
 Melee: +1 scythe +15/+10 (2d4+8/19-20/×4)
-Spec Att: disembodied strike (1d8+5); hand of the acolyte (8/day), soul lash (DC 19; 5d6)
+Spec Att: channel negative energy (9/day, DC 19, 6d6), disembodied strike (1d8+5), hand of the acolyte (8/day), soul lash (DC 19; 5d6)
 :::
 
 ::: statblock

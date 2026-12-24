@@ -56,8 +56,7 @@ Defensive abilities: ink cloud (5-ft. radius)
 ### Offense
 
 ::: statblock
-Speed: 20 ft., swim 30 ft.
-Jet: 60
+Speed: 20 ft., swim 30 ft.; jet 60 ft.
 Melee: bite +7 (1d2-1 plus poison), tentacles +5 ([grab](ref/umr/grab))
 Reach: 0
 Space: 2-1/2

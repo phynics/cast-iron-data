@@ -32,13 +32,12 @@ ground. Stirring crescendos and moving fanfares can be heard throughout its melo
 ::: statblock
 Challenge rating: 9
 aura: courageous inspiration (90 ft.)
-blindsight: 90
 Type: construct
 Initiative: +4
 Size: large
 Alignment: Neutral
 Perception: +0
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 90 ft., Darkvision 60 ft., Low-light vision
 Experience points: 6,400
 :::
 
@@ -53,11 +52,9 @@ Hit points: 107 (14d10+30)
 Fort: +4
 Ref: +8
 Will: +4
-Amorph: present
-Defensive abilities: natural invisibility
+Defensive abilities: amorphous, natural invisibility
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: sonic
-Weaknesses: dissonance
+Weaknesses: dissonance, vulnerable to sonic
 :::
 
 ### Offense

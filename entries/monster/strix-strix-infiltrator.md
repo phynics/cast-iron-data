@@ -57,7 +57,7 @@ Hit points: 22 (4d8+4)
 Fort: +1
 Ref: +7
 Will: +3; +2 bonus vs. poison, +2 bonus vs. illusion spells or effects
-Trap S: +1
+Defensive abilities: trap sense +1
 :::
 
 ### Offense

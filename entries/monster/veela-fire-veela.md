@@ -56,7 +56,7 @@ Will: +6
 Dr: 10/magic
 Immune: fire
 Sr: 18
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
@@ -81,7 +81,7 @@ Per day: 3/day: cure serious wounds, suggestion (DC 18)\
 ::: statblock
 Ability scores: Str 20, Dex 17, Con 19, Int 14, Wis 11, Cha 20
 Base attack bonus: +9
-Combat maneuver bonus: +12
+Combat maneuver bonus: +14
 Combat maneuver defense: 27
 Feats: Ability Focus (beckoning dance), Combat Reflexes, Double Slice, Improved Two-Weapon Fighting, Two-Weapon Fighting
 Skills: Acrobatics +15, Bluff +17, Diplomacy +17, Knowledge (any one) +14, Perception +12, Perform (dance) +21, Sense Motive +12, Stealth +15

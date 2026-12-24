@@ -37,11 +37,10 @@ luminescent green eyes._
 Challenge rating: 19
 Alignment: Chaotic neutral
 Type: fey
-greensight: 60
 Initiative: +11
 Size: medium
 Perception: +37
-Senses: Low-light vision, Mistsight, Scent, See in darkness
+Senses: Greensight 60 ft., Low-light vision, Mistsight, Scent, See in darkness
 Subtype: Wild hunt
 Experience points: 204,800
 :::

@@ -54,7 +54,7 @@ Hit points: 25 (3d8+12)
 Fort: +5
 Ref: -1
 Will: +5
-Chan Res: +2
+Defensive abilities: channel resistance +2
 Dr: 5/slashing
 Immune: [undead traits](ref/umr/undead-traits)
 Weaknesses: loathing

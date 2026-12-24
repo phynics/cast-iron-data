@@ -60,8 +60,7 @@ Fort: +2
 Ref: +4
 Will: +5
 Immune: fire, [undead traits](ref/umr/undead-traits)
-Vulner: cold
-Weaknesses: susceptible to water
+Weaknesses: susceptible to water, vulnerable to cold
 :::
 
 ### Offense

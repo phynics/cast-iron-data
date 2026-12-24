@@ -61,8 +61,7 @@ Resist: acid 10, cold 10
 ### Offense
 
 ::: statblock
-Speed: 5 ft., swim 60 ft.
-Jet: 320
+Speed: 5 ft., swim 60 ft.; jet 320 ft.
 Melee: tentacles +20 (6d6+11 plus [grab](ref/umr/grab))
 Reach: 30
 Space: 30

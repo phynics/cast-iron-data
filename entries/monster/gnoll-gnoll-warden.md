@@ -19,13 +19,13 @@ subtypes = ["gnoll"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "22/14/18"
-hp = "89~2d8+9d10+31~11"
+hp = "89 (11 HD; 2d8+9d10+31)"
 fortitude = "+13"
 reflex = "+11"
 will = "+6"
 melee = "+1 scimitar +15/+10 (1d6+5/18-20)"
 ranged = "+1 composite longbow +15/+10 (1d8+5/×3)"
-special_attacks = "combat style (archery)~hunter's tricks 5/day (aiding attack, hateful attack, trick shot)"
+special_attacks = "combat style (archery)~favored enemy (dwarves +2, humans +4)~hunter's tricks 5/day (aiding attack, hateful attack, trick shot)"
 special_qualities = "favored terrain (desert +4, jungle +2), hunter's bond (companions), swift tracker, track +4, wild empathy +7, woodland stride"
 abilities = ["18", "17", "15", "10", "13", "6"]
 +++
@@ -51,21 +51,20 @@ Armor class: 22
 Touch: 14
 Flat-footed: 18
 AC modifiers: +6 armor, +3 Dex, +1 dodge, +2 natural
-Hit points: 89 (2d8+9d10+31\~11)
+Hit points: 89 (11 HD; 2d8+9d10+31)
 Fort: +13
 Ref: +11
 Will: +6
-Evasion: present
+Defensive abilities: evasion
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft.
-Fav En: dwarves +2, humans +4
 Melee: +1 scimitar +15/+10 (1d6+5/18-20)
 Ranged: +1 composite longbow +15/+10 (1d8+5/×3)
-Spec Att: combat style (archery), hunter's tricks 5/day (aiding attack, hateful attack, trick shot)
+Spec Att: combat style (archery), favored enemy (dwarves +2, humans +4), hunter's tricks 5/day (aiding attack, hateful attack, trick shot)
 :::
 
 ### Statistics

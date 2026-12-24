@@ -24,7 +24,7 @@ fortitude = "+19"
 reflex = "+14"
 will = "+16"
 melee = "bite +30 (4d10+18/19-20 plus 2d6 fire), tail slap +25 (6d6+9 plus 2d6 fire)"
-special_attacks = "magma spray"
+special_attacks = "capsize~magma spray"
 special_qualities = "elemental heart, no breath"
 abilities = ["46", "14", "25", "6", "27", "13"]
 +++
@@ -33,13 +33,12 @@ _Waves of searing heat ripple from the stony, gem-encrusted hide of this enormou
 
 ::: statblock
 Challenge rating: 16
-blindsense: 60
 Size: colossal
 Initiative: +6
 Type: Magical beast
 Alignment: Neutral
 Perception: +16
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 60 ft., Darkvision 60 ft., Low-light vision
 Subtype: Extraplanar
 Experience points: 76,800
 :::
@@ -59,18 +58,17 @@ Defensive abilities: flaming body
 Dr: 15/adamantine and piercing
 Immune: fire, paralysis, poison, sleep
 Resist: cold 15
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense
 
 ::: statblock
 Speed: burrow 20 ft., swim 60 ft., fly 20 ft. (clumsy)
-Capsize: present
 Melee: bite +30 (4d10+18/19-20 plus 2d6 fire), tail slap +25 (6d6+9 plus 2d6 fire)
 Reach: 30
 Space: 30
-Spec Att: magma spray
+Spec Att: capsize, magma spray
 :::
 
 ::: statblock

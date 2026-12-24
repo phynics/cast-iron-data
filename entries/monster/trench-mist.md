@@ -22,7 +22,7 @@ subtypes = ["air"]
 size = "gargantuan"
 alignment = "neutral evil"
 ac = "12/12/6"
-hp = "127~15d8+60"
+hp = "127 (15d8+60); fast healing 5"
 fortitude = "+8"
 reflex = "+10"
 will = "+10"
@@ -40,10 +40,9 @@ Challenge rating: 10
 Type: aberration
 Size: gargantuan
 Initiative: +9
-Lifesense: present
 Alignment: Neutral evil
 Perception: +25
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Subtype: Air
 Experience points: 9,600
 :::
@@ -55,14 +54,12 @@ Armor class: 12
 Touch: 12
 Flat-footed: 6
 AC modifiers: +5 Dex, +1 dodge, -4 size
-Hit points: 127 (15d8+60)
+Hit points: 127 (15d8+60); [fast healing](ref/umr/fast-healing) 5
 Fort: +8
 Ref: +10
 Will: +10
-Amorph: present
-Defensive abilities: negative energy affinity
+Defensive abilities: amorphous, negative energy affinity
 Dr: 10/magic
-Fh: 5
 Immune: acid, electricity, sonic
 :::
 

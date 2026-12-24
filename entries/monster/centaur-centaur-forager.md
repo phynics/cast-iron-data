@@ -18,13 +18,13 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "neutral"
 ac = "17/12/14"
-hp = "69~4d10+3d10+31~7"
+hp = "69 (7 HD; 4d10+3d10+31)"
 fortitude = "+8"
 reflex = "+10"
 will = "+8"
 melee = "greatsword +10/+5 (2d6+6/19-20), 2 hooves +5 (1d6+2)"
 ranged = "mwk composite longbow +10/+5 (1d8+4/×3)"
-special_attacks = "combat style (archery)"
+special_attacks = "combat style (archery)~favored enemy (animals +2)"
 special_qualities = "favored terrain (forest +2), track +1, undersized weapons, wild empathy +3"
 abilities = ["19", "16", "19", "11", "16", "10"]
 +++
@@ -52,7 +52,7 @@ Armor class: 17
 Touch: 12
 Flat-footed: 14
 AC modifiers: +3 armor, +3 Dex, +2 natural, -1 size
-Hit points: 69 (4d10+3d10+31\~7)
+Hit points: 69 (7 HD; 4d10+3d10+31)
 Fort: +8
 Ref: +10
 Will: +8
@@ -62,12 +62,11 @@ Will: +8
 
 ::: statblock
 Speed: 50 ft.
-Fav En: animals +2
 Melee: greatsword +10/+5 (2d6+6/19-20), 2 hooves +5 (1d6+2)
 Ranged: mwk composite longbow +10/+5 (1d8+4/×3)
 Reach: 5
 Space: 10
-Spec Att: combat style (archery)
+Spec Att: combat style (archery), favored enemy (animals +2)
 :::
 
 ### Statistics

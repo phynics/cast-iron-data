@@ -18,12 +18,12 @@ creature_type = "dragon"
 size = "gargantuan"
 alignment = "chaotic evil"
 ac = "35/13/28"
-hp = "290~20d12+160"
+hp = "290 (20d12+160); regeneration 10 (cold iron)"
 fortitude = "+20"
 reflex = "+21"
 will = "+17"
 melee = "bite +29 (3d8+13/19-20 plus poison), 2 claws +29 (2d6+13), tail +24 (3d6+6 plus grab)"
-special_attacks = "breath weapon~death curse"
+special_attacks = "breath weapon~constrict (tail, 2d6+19)~death curse"
 abilities = ["37", "24", "26", "5", "20", "27"]
 +++
 
@@ -48,14 +48,13 @@ Armor class: 35
 Touch: 13
 Flat-footed: 28
 AC modifiers: +7 Dex, +22 natural, -4 size
-Hit points: 290 (20d12+160)
+Hit points: 290 (20d12+160); [regeneration](ref/umr/regeneration) 10 (cold iron)
 Fort: +20
 Ref: +21
 Will: +17
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 15/cold iron
 Immune: acid, curse effects, energy drain, mind-affecting effects, negative energy, paralysis, poison, sleep
-Regen: 10 (cold iron)
 Sr: 29
 :::
 
@@ -63,11 +62,10 @@ Sr: 29
 
 ::: statblock
 Speed: 40 ft., climb 40 ft., fly 100 ft. (average)
-Constrict: tail, 2d6+19
 Melee: bite +29 (3d8+13/19-20 plus poison), 2 claws +29 (2d6+13), tail +24 (3d6+6 plus [grab](ref/umr/grab))
 Reach: 20
 Space: 20
-Spec Att: breath weapon, death curse
+Spec Att: breath weapon, constrict (tail, 2d6+19), death curse
 :::
 
 ### Statistics

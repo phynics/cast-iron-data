@@ -22,7 +22,7 @@ fortitude = "+3"
 reflex = "+6"
 will = "+4"
 melee = "gore +10 (1d2-3)"
-special_attacks = "ink spray"
+special_attacks = "ink spray~sneak attack +2d6"
 special_qualities = "change shape (golden pen)"
 abilities = ["4", "17", "10", "13", "12", "13"]
 +++
@@ -31,13 +31,12 @@ _The feet and tongue of this minuscule gold-scaled dragon are stained with ink._
 
 ::: statblock
 Challenge rating: 2
-blindsight: 60
 Size: diminutive
 Type: dragon
 Initiative: +7
 Alignment: Neutral
 Perception: +7
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 60 ft., Darkvision 60 ft., Low-light vision
 Experience points: 600
 :::
 
@@ -61,9 +60,8 @@ Immune: paralysis, sleep
 Speed: 10 ft., fly 80 ft. (average)
 Melee: gore +10 (1d2-3)
 Reach: 0
-Sneak: +2d6
 Space: 1
-Spec Att: ink spray
+Spec Att: ink spray, sneak attack +2d6
 :::
 
 ::: statblock

@@ -19,13 +19,13 @@ subtypes = ["aquatic"]
 size = "large"
 alignment = "lawful evil"
 ac = "23/8/23"
-hp = "121~2d10+7d8+79~9"
+hp = "121 (9 HD; 2d10+7d8+79)"
 fortitude = "+13"
 reflex = "+6"
 will = "+13"
 melee = "+1 spear +13/+8 (2d6+8/×3), bite +6 (1d8+5)"
 ranged = "mwk underwater heavy crossbow +6 (2d8/19-20)"
-special_attacks = "blood frenzy~destructive smite (+3, 8/day)"
+special_attacks = "blood frenzy~channel negative energy (5/day, DC 13, 4d6)~destructive smite (+3, 8/day)"
 special_qualities = "agile feet (8/day)"
 abilities = ["20", "9", "26", "14", "20", "11"]
 +++
@@ -37,13 +37,12 @@ piscine head features a toothy maw._
 
 ::: statblock
 Challenge rating: 9
-blindsense: 30
 Initiative: -1
 Size: large
 Alignment: Lawful evil
 Type: Monstrous humanoid
 Perception: +12
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Aquatic
 Experience points: 6,400
 :::
@@ -55,7 +54,7 @@ Armor class: 23
 Touch: 8
 Flat-footed: 23
 AC modifiers: +7 armor, -1 Dex, +8 natural, -1 size
-Hit points: 121 (2d10+7d8+79\~9)
+Hit points: 121 (9 HD; 2d10+7d8+79)
 Fort: +13
 Ref: +6
 Will: +13
@@ -66,10 +65,9 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 
 ::: statblock
 Speed: 30 ft., swim 60 ft.
-Ch N En: 5/day, DC 13, 4d6
 Melee: +1 spear +13/+8 (2d6+8/×3), bite +6 (1d8+5)
 Ranged: mwk underwater heavy crossbow +6 (2d8/19-20)
-Spec Att: [blood frenzy](ref/monster/sahuagin), destructive smite (+3, 8/day)
+Spec Att: [blood frenzy](ref/monster/sahuagin), channel negative energy (5/day, DC 13, 4d6), destructive smite (+3, 8/day)
 :::
 
 ::: statblock

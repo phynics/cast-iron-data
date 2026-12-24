@@ -24,7 +24,7 @@ fortitude = "+17"
 reflex = "+16"
 will = "+16"
 melee = "bite +27 (2d8+12/19-20), 2 claws +26 (2d6+8), tail slap +25 (2d6+12/19-20 plus trip), 2 wings +24 (1d8+4)"
-special_attacks = "crush~delirium breath~lashing tail"
+special_attacks = "breath weapon (50-ft. cone, 12d10 sonic damage, Reflex DC 25 half)~crush~delirium breath~lashing tail"
 special_qualities = "change shape (3/day), planar infusion (180 ft.)"
 abilities = ["27", "14", "21", "20", "19", "22"]
 +++
@@ -65,12 +65,11 @@ Sr: 27
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (poor)
-Br Weap: 50-ft. cone, 12d10 sonic damage, Reflex DC 25 half
 Melee: bite +27 (2d8+12/19-20), 2 claws +26 (2d6+8), tail slap +25 (2d6+12/19-20 plus [trip](ref/umr/trip)), 2 wings +24 (1d8+4)
 Reach: 10
 Reach P: 15 ft. with bite and tail slap
 Space: 15
-Spec Att: crush, delirium breath, lashing tail
+Spec Att: breath weapon (50-ft. cone, 12d10 sonic damage, Reflex DC 25 half), crush, delirium breath, lashing tail
 :::
 
 ::: statblock

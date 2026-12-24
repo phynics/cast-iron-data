@@ -18,12 +18,12 @@ creature_type = "ooze"
 size = "medium"
 alignment = "neutral"
 ac = "25/17/18"
-hp = "138~12d8+84"
+hp = "138 (12d8+84); fast healing 5"
 fortitude = "+13"
 reflex = "+11"
 will = "+9"
 melee = "4 slams +17 (1d6+8 plus grab)"
-special_attacks = "create spawn~infect flesh"
+special_attacks = "constrict (1d6+8)~create spawn~infect flesh"
 special_qualities = "compression, merge"
 abilities = ["26", "24", "25", "-", "16", "1"]
 +++
@@ -38,8 +38,7 @@ Size: medium
 Alignment: Neutral
 Type: ooze
 Perception: +3
-Senses: All-around vision, Low-light vision
-tremorsense: 60
+Senses: All-around vision, Low-light vision, Tremorsense 60 ft.
 Experience points: 12,800
 :::
 
@@ -50,12 +49,11 @@ Armor class: 25
 Touch: 17
 Flat-footed: 18
 AC modifiers: +7 Dex, +8 natural
-Hit points: 138 (12d8+84)
+Hit points: 138 (12d8+84); [fast healing](ref/umr/fast-healing) 5
 Fort: +13
 Ref: +11
 Will: +9
 Dr: 5/-
-Fh: 5
 Immune: blindness, cold, deafness, disease, infestation, mind-affecting effects, [ooze traits](ref/umr/ooze-traits), sonic
 Resist: acid 10, electricity 10, fire 10
 Sr: 22
@@ -65,9 +63,8 @@ Sr: 22
 
 ::: statblock
 Speed: 30 ft., climb 30 ft., swim 30 ft.
-Constrict: 1d6+8
 Melee: 4 slams +17 (1d6+8 plus [grab](ref/umr/grab))
-Spec Att: create spawn, infect flesh
+Spec Att: constrict (1d6+8), create spawn, infect flesh
 :::
 
 ### Statistics

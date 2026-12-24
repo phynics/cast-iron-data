@@ -19,7 +19,7 @@ subtypes = ["robot"]
 size = "medium"
 alignment = "neutral"
 ac = "27/15/22"
-hp = "158~16d10+20~~50"
+hp = "158 (16d10+20 plus 50 hp force field)"
 fortitude = "+5"
 reflex = "+10"
 will = "+10"
@@ -50,12 +50,13 @@ Armor class: 27
 Touch: 15
 Flat-footed: 22
 AC modifiers: +5 Dex, +12 natural
-Hit points: 158 (16d10+20\~\~50)
+Hit points: 158 (16d10+20 plus 50 hp force field)
 Fort: +5
 Ref: +10
 Will: +10
 Defensive abilities: [hardness](ref/umr/hardness) 10
 Immune: [construct traits](ref/umr/construct-traits)
+Weaknesses: vulnerable to critical hits and electricity
 :::
 
 ### Offense

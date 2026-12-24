@@ -37,8 +37,7 @@ Alignment: Chaotic evil
 Initiative: +3
 Size: large
 Perception: +5
-Senses: Darkvision 120 ft.
-tremorsense: 60
+Senses: Darkvision 120 ft., Tremorsense 60 ft.
 Experience points: 1,600
 :::
 
@@ -53,7 +52,7 @@ Hit points: 59 (7d8+28)
 Fort: +6
 Ref: +5
 Will: +5
-Ferocity: present
+Defensive abilities: ferocity
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 

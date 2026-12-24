@@ -24,6 +24,7 @@ fortitude = "+5"
 reflex = "+7"
 will = "+6"
 melee = "bite +6 (1d3), 2 claws +6 (1d3 plus attach)"
+special_attacks = "breath weapon (5-ft. line, 2d6 fire damage, Reflex DC 13 for half, usable every 1d4 rounds)"
 special_qualities = "amphibious"
 abilities = ["11", "13", "13", "8", "14", "14"]
 +++
@@ -62,7 +63,7 @@ Immune: paralysis, sleep
 
 ::: statblock
 Speed: 10 ft., swim 60 ft., fly 30 ft. (average)
-Br Weap: 5-ft. line, 2d6 fire damage, Reflex DC 13 for half, usable every 1d4 rounds
+Spec Att: breath weapon (5-ft. line, 2d6 fire damage, Reflex DC 13 for half, usable every 1d4 rounds)
 Melee: bite +6 (1d3), 2 claws +6 (1d3 plus attach)
 Reach: 0
 Space: 2-1/2

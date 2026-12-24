@@ -26,7 +26,7 @@ fortitude = "+12"
 reflex = "+13"
 will = "+7"
 melee = "bite +19 (1d8+7/18-20/×3 plus bleed), 2 claws +19 (1d6+7/19-20)"
-special_attacks = "drain soul"
+special_attacks = "bleed (2d4+2)~blood drain (1d2 Con)~drain soul"
 special_qualities = "augmented critical, contagious gore"
 abilities = ["24", "21", "19", "10", "16", "15"]
 +++
@@ -68,10 +68,8 @@ Sr: 20
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-B Drain: 1d2 Con
-Bleed: 2d4+2
 Melee: bite +19 (1d8+7/18-20/×3 plus bleed), 2 claws +19 (1d6+7/19-20)
-Spec Att: drain soul
+Spec Att: bleed (2d4+2), blood drain (1d2 Con), drain soul
 :::
 
 ::: statblock

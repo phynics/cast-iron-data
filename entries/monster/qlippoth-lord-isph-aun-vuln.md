@@ -18,7 +18,7 @@ subtypes = ["chaotic", "evil", "extraplanar", "incorporeal", "qlippoth"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "44/32/31"
-hp = "546~28d10+392"
+hp = "546 (28d10+392); regeneration 15 (lawful)"
 fortitude = "+34"
 reflex = "+27"
 will = "+31"
@@ -50,15 +50,13 @@ Armor class: 44
 Touch: 32
 Flat-footed: 31
 AC modifiers: +12 armor, +9 deflection, +12 Dex, +1 dodge
-Hit points: 546 (28d10+392)
+Hit points: 546 (28d10+392); [regeneration](ref/umr/regeneration) 15 (lawful)
 Fort: +34
 Ref: +27
 Will: +31
-Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, reflect compulsion, soul shell
+Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, incorporeal, reflect compulsion, soul shell
 Dr: 15/cold iron and lawful
 Immune: cold, death effects, mind-affecting effects, poison
-Incorporeal: present
-Regen: 15 (lawful)
 Resist: acid 30, electricity 30, fire 30
 Sr: 36
 :::
@@ -94,7 +92,7 @@ Combat maneuver bonus: +40
 Combat maneuver defense: 60 (can't be tripped)
 Feats: Combat Casting, Combat Expertise, Combat Reflexes, Dodge, Flyby Attack, Improved Initiative, Improved Iron Will, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mass suggestion, mind fog), Skill Focus (Bluff)
 Skills: Acrobatics +40, Bluff +46, Diplomacy +37, Fly +51, Intimidate +37, Knowledge (arcana, history, local, nobility, religion) +38, Knowledge (planes) +41, Perception +40, Sense Motive +40, Spellcraft +38, Stealth +43, Use Magic Device +37
-Languages: xA; [telepathy](ref/umr/telepathy) 300 ft., _[tongues](ref/spell/tongues)_
+Languages: Abyssal; [telepathy](ref/umr/telepathy) 300 ft., _[tongues](ref/spell/tongues)_
 Faith: Isph-Aun-Vuln
 :::
 

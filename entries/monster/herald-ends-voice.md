@@ -18,7 +18,7 @@ subtypes = ["chaotic", "extraplanar"]
 size = "large"
 alignment = "chaotic neutral"
 ac = "31/15/27"
-hp = "225~18d10+126"
+hp = "225 (18d10+126); fast healing 5"
 fortitude = "+18"
 reflex = "+11"
 will = "+19"
@@ -50,12 +50,11 @@ Armor class: 31
 Touch: 15
 Flat-footed: 27
 AC modifiers: +3 Dex, +1 dodge, +2 insight, +16 natural, -1 size; never surprised or flat-footed
-Hit points: 225 (18d10+126)
+Hit points: 225 (18d10+126); [fast healing](ref/umr/fast-healing) 5
 Fort: +18
 Ref: +11
 Will: +19
 Dr: 10/law and magic
-Fh: 5
 Immune: confusion, insanity
 Resist: acid 30, cold 30, electricity 30, fire 30
 Sr: 26

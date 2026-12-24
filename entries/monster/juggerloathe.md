@@ -23,7 +23,7 @@ fortitude = "+19"
 reflex = "+14"
 will = "+12"
 melee = "2 bites +26 (3d8+11), 2 claws +26 (2d8+11)"
-special_attacks = "devour life~ejection~leaping shockwave"
+special_attacks = "devour life~ejection~leaping shockwave~swallow whole (AC 23, hp 30)~trample (2d8+11, DC 30)"
 abilities = ["32", "13", "26", "5", "19", "12"]
 +++
 
@@ -37,8 +37,7 @@ Size: gargantuan
 Initiative: +5
 Type: Magical beast
 Perception: +16
-Senses: Darkvision 120 ft., Low-light vision, Scent
-tremorsense: 120
+Senses: Darkvision 120 ft., Low-light vision, Scent, Tremorsense 120 ft.
 Experience points: 76,800
 :::
 
@@ -64,9 +63,7 @@ Speed: 40 ft., burrow 30 ft.
 Melee: 2 bites +26 (3d8+11), 2 claws +26 (2d8+11)
 Reach: 20
 Space: 20
-Spec Att: devour life, ejection, leaping shockwave
-Swallow: AC 23, hp 30
-Trample: 2d8+11, DC 30
+Spec Att: devour life, ejection, leaping shockwave, swallow whole (AC 23, hp 30), trample (2d8+11, DC 30)
 :::
 
 ### Statistics

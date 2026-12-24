@@ -18,12 +18,13 @@ creature_type = "monstrous humanoid"
 size = "colossal"
 alignment = "chaotic neutral"
 ac = "34/2/34"
-hp = "341~22d10+220"
+hp = "341 (22d10+220); fast healing 10"
 fortitude = "+17"
 reflex = "+16"
 will = "+22"
 melee = "longsword +29/+24/+19/+14 (6d6+22/17-20) or 2 slams +29 (2d8+15)"
 ranged = "rock +18 (2d8+22)"
+special_attacks = "breath weapon (60-ft. cone, 20d6 fire, DC 31, usable every 1d4 rounds)~rock throwing (180 ft.)"
 abilities = ["41", "16", "30", "11", "24", "21"]
 +++
 
@@ -49,11 +50,10 @@ Armor class: 34
 Touch: 2
 Flat-footed: 34
 AC modifiers: +8 armor, +24 natural, -8 size
-Hit points: 341 (22d10+220)
+Hit points: 341 (22d10+220); [fast healing](ref/umr/fast-healing) 10
 Fort: +17
 Ref: +16
 Will: +22
-Fh: 10
 Immune: blindness, death effects, fire, sonic
 Sr: 30
 :::
@@ -61,12 +61,11 @@ Sr: 30
 ### Offense
 
 ::: statblock
-Speed: 60 ft., (40 ft. in armor)
-Br Weap: 60-ft. cone, 20d6 fire, DC 31, usable every 1d4 rounds
+Speed: 60 ft. (40 ft. in armor)
+Spec Att: breath weapon (60-ft. cone, 20d6 fire, DC 31, usable every 1d4 rounds), rock throwing (180 ft.)
 Melee: longsword +29/+24/+19/+14 (6d6+22/17-20) or 2 slams +29 (2d8+15)
 Ranged: rock +18 (2d8+22)
 Reach: 30
-Rock Th: 180 ft.
 Space: 30
 :::
 

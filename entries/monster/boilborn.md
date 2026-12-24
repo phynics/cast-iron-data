@@ -31,13 +31,13 @@ _Like some taut pustule ready to burst, this mobile wound scuttles on a bristle 
 
 ::: statblock
 Challenge rating: 1
-blindsight: 30
 Initiative: -5
 Alignment: Neutral
 Type: ooze
 Perception: -4
 Size: tiny
 Experience points: 400
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense

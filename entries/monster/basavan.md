@@ -23,6 +23,8 @@ fortitude = "+14"
 reflex = "+16"
 will = "+18"
 melee = "quarterstaff +25/+20/+15/+10 (2d6+10) or 2 slams +25 (2d6+7)"
+ranged = "rock +23 (2d6+7)"
+special_attacks = "rock throwing (120 ft.)"
 special_qualities = "wilderness walker"
 abilities = ["25", "18", "22", "16", "19", "17"]
 +++
@@ -53,7 +55,7 @@ Fort: +14
 Ref: +16
 Will: +18
 Resist: cold 20, fire 20
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -62,8 +64,9 @@ Rock Ct: present
 Speed: 40 ft.
 Melee: quarterstaff +25/+20/+15/+10 (2d6+10) or 2 slams +25 (2d6+7)
 Reach: 15
-Rock Th: 120 ft.
+Spec Att: rock throwing (120 ft.)
 Space: 15
+Ranged: rock +23 (2d6+7)
 :::
 
 ::: statblock

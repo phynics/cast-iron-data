@@ -24,7 +24,7 @@ fortitude = "+17"
 reflex = "+5"
 will = "+16"
 melee = "4 tongues +22 (3d6+11/19-20 plus grab)"
-special_attacks = "mind thrust~psychic crush"
+special_attacks = "breath weapon (50-ft. cone, 14d10 acid, Reflex DC 29 half, once every 1d4 rounds; 30-ft. cone of black blood, 6d6 cold, Reflex DC 29 half, once every 1d4 rounds)~mind thrust~psychic crush~swallow whole (2d6+11 plus 2d6 acid, AC 23, hp 25)"
 special_qualities = "amphibious"
 abilities = ["32", "9", "28", "12", "15", "23"]
 +++
@@ -37,12 +37,11 @@ experimentation with the black blood has perverted the beast into a terrible new
 ::: statblock
 Challenge rating: 18
 Type: aberration
-blindsight: 100
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +2
 Perception: +25
-Senses: Trace teleport 60 ft.
+Senses: Blindsight 100 ft., Trace teleport 60 ft.
 Subtype: Aquatic
 Experience points: 153,600
 :::
@@ -67,12 +66,10 @@ Sr: 26
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-Br Weap: 50-ft. cone, 14d10 acid, Reflex DC 29 half, once every 1d4 rounds; 30-ft. cone of black blood, 6d6 cold, Reflex DC 29 half, once every 1d4 rounds
 Melee: 4 tongues +22 (3d6+11/19-20 plus [grab](ref/umr/grab))
 Reach: 20
 Space: 20
-Spec Att: mind thrust, psychic crush
-Swallow: 2d6+11 plus 2d6 acid, AC 23, hp 25
+Spec Att: breath weapon (50-ft. cone, 14d10 acid, Reflex DC 29 half, once every 1d4 rounds; 30-ft. cone of black blood, 6d6 cold, Reflex DC 29 half, once every 1d4 rounds), mind thrust, psychic crush, swallow whole (2d6+11 plus 2d6 acid, AC 23, hp 25)
 :::
 
 ::: statblock

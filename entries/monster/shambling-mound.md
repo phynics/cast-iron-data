@@ -23,6 +23,7 @@ fortitude = "+9"
 reflex = "+5"
 will = "+5"
 melee = "2 slams +11 (2d6+5 plus grab)"
+special_attacks = "constrict (2d6+7)"
 special_qualities = "electric fortitude"
 abilities = ["21", "10", "17", "7", "10", "9"]
 +++
@@ -60,7 +61,7 @@ Resist: fire 10
 
 ::: statblock
 Speed: 20 ft., swim 20 ft.
-Constrict: 2d6+7
+Spec Att: constrict (2d6+7)
 Melee: 2 slams +11 (2d6+5 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10

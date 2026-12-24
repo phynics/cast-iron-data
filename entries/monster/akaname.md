@@ -23,6 +23,7 @@ fortitude = "+2"
 reflex = "+2"
 will = "+4"
 melee = "tongue +4 (1d4+3 plus disease and distraction)"
+special_attacks = "distraction (DC 13)"
 special_qualities = "expert climber"
 abilities = ["15", "15", "15", "10", "12", "6"]
 +++
@@ -60,7 +61,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 
 ::: statblock
 Speed: 30 ft., climb 30 ft.
-Distraction: 13
+Spec Att: distraction (DC 13)
 Melee: tongue +4 (1d4+3 plus disease and distraction)
 :::
 

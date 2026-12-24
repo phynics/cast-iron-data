@@ -27,7 +27,7 @@ fortitude = "+10"
 reflex = "+18"
 will = "+13"
 melee = "2 claws +14 (1d6+8), tail slap +9 (1d8+4 plus bleed), 2 wings +9 (1d8+4 plus bleed)"
-special_attacks = "cold iron killer~shadow doubles"
+special_attacks = "bleed (2d6)~cold iron killer~shadow doubles~sneak attack +3d6"
 abilities = ["26", "28", "22", "17", "19", "25"]
 +++
 
@@ -35,13 +35,12 @@ _Cloaked by wings of darkness, this horrific, skeletal creature appears to burn 
 
 ::: statblock
 Challenge rating: 14
-blindsense: 120
 Type: fey
 Initiative: +13
 Size: large
 Alignment: Lawful evil
 Perception: +21
-Senses: Low-light vision
+Senses: Blindsense 120 ft., Low-light vision
 Subtype: Extraplanar
 Experience points: 38,400
 :::
@@ -64,12 +63,10 @@ Dr: 10/cold iron
 
 ::: statblock
 Speed: fly 90 ft. (perfect)
-Bleed: 2d6
 Melee: 2 claws +14 (1d6+8), tail slap +9 (1d8+4 plus bleed), 2 wings +9 (1d8+4 plus bleed)
 Reach: 5
-Sneak: +3d6
 Space: 10
-Spec Att: cold iron killer, shadow doubles
+Spec Att: bleed (2d6), cold iron killer, shadow doubles, sneak attack +3d6
 :::
 
 ::: statblock

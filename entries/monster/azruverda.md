@@ -24,7 +24,7 @@ reflex = "+7"
 will = "+15"
 melee = "bite +21 (2d6+11), 2 claws +21 (1d10+11)"
 ranged = "acid spit +13 touch (10d6 acid)"
-special_attacks = "acid spit"
+special_attacks = "acid spit~rend (2 claws, 1d10+11)"
 special_qualities = "vermin master"
 abilities = ["32", "15", "23", "14", "16", "25"]
 +++
@@ -39,8 +39,7 @@ Alignment: Chaotic good
 Size: huge
 Initiative: +2
 Perception: +22
-Senses: Darkvision 60 ft.
-tremorsense: 100
+Senses: Darkvision 60 ft., Tremorsense 100 ft.
 Experience points: 25,600
 :::
 
@@ -67,9 +66,8 @@ Speed: 50 ft., climb 30 ft.
 Melee: bite +21 (2d6+11), 2 claws +21 (1d10+11)
 Ranged: acid spit +13 touch (10d6 acid)
 Reach: 15
-Rend: 1d10+11
 Space: 15
-Spec Att: acid spit
+Spec Att: acid spit, rend (2 claws, 1d10+11)
 :::
 
 ::: statblock

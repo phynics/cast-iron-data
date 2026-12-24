@@ -24,7 +24,7 @@ fortitude = "+18"
 reflex = "+13"
 will = "+20"
 melee = "2 slams +27 (4d6+20/19-20), bite +26 (4d6+20)"
-special_attacks = "clashing rocks~fiery fault~rain of boulders"
+special_attacks = "capsize~clashing rocks~fiery fault~powerful charge (slam, 8d6+24)~push (slam, 10 ft.)~rain of boulders"
 abilities = ["50", "13", "34", "13", "28", "21"]
 +++
 
@@ -38,9 +38,8 @@ Size: colossal
 Initiative: +5
 Alignment: Neutral evil
 Perception: +31
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 120 ft.
 Subtype: Aquatic, Earth
-tremorsense: 120
 Experience points: 102,400
 :::
 
@@ -55,10 +54,9 @@ Hit points: 313 (19d8+228)
 Fort: +18
 Ref: +13
 Will: +20
-Defensive abilities: all-around vision, stony cover
+Defensive abilities: all-around vision, rock catching, stony cover
 Dr: 15/-
 Immune: cold, electricity, fire
-Rock Ct: present
 Sr: 28
 :::
 
@@ -66,13 +64,10 @@ Sr: 28
 
 ::: statblock
 Speed: 10 ft., swim 30 ft.
-Capsize: present
 Melee: 2 slams +27 (4d6+20/19-20), bite +26 (4d6+20)
-Pow Ch: slam, 8d6+24
-Push: slam, 10 ft.
 Reach: 30
 Space: 30
-Spec Att: clashing rocks, fiery fault, rain of boulders
+Spec Att: capsize, clashing rocks, fiery fault, powerful charge (slam, 8d6+24), push (slam, 10 ft.), rain of boulders
 :::
 
 ### Statistics

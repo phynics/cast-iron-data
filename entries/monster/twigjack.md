@@ -23,7 +23,7 @@ fortitude = "+3"
 reflex = "+7"
 will = "+6"
 melee = "spear +3 (1d4-1/×3) or 2 claws +7 (1d4-1)"
-special_attacks = "splinterspray"
+special_attacks = "sneak attack +2d6~splinterspray"
 special_qualities = "bramble jump, woodland stride"
 abilities = ["8", "16", "15", "11", "14", "13"]
 +++
@@ -53,7 +53,7 @@ Hit points: 27 (5d6+10)
 Fort: +3
 Ref: +7
 Will: +6
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -63,9 +63,8 @@ Speed: 30 ft.
 Melee: spear +3 (1d4-1/×3) or 2 claws +7 (1d4-1)
 Reach: 0
 Reach P: 5 ft. with spear
-Sneak: +2d6
 Space: 2-1/2
-Spec Att: splinterspray
+Spec Att: sneak attack +2d6, splinterspray
 :::
 
 ### Statistics

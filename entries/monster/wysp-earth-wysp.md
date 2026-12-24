@@ -37,10 +37,9 @@ Initiative: +1
 Alignment: Neutral
 Type: outsider
 Perception: +7
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Subtype: Earth, Elemental
 Size: tiny
-tremorsense: 30
 Experience points: 600
 :::
 

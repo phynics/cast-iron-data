@@ -23,8 +23,8 @@ hp = "60~8d8+24"
 fortitude = "+9"
 reflex = "+4"
 will = "+4"
-melee = "tongue +13 (2d6+12/-18-20 plus bleed)"
-special_attacks = "ambush strike"
+melee = "tongue +13 (2d6+12/18-20 plus bleed)"
+special_attacks = "ambush strike~bleed (1d6)"
 abilities = ["26", "14", "17", "-", "14", "9"]
 +++
 
@@ -63,11 +63,10 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 5 ft., swim 20 ft.
-Bleed: 1d6
-Melee: tongue +13 (2d6+12/-18-20 plus bleed)
+Melee: tongue +13 (2d6+12/18-20 plus bleed)
 Reach: 15
 Space: 10
-Spec Att: ambush strike
+Spec Att: ambush strike, bleed (1d6)
 :::
 
 ### Statistics

@@ -23,6 +23,7 @@ fortitude = "+14"
 reflex = "+12"
 will = "+7"
 melee = "bite +18 (1d6+5 plus grab), 4 claws +18 (1d4+5 plus grab)"
+special_attacks = "rake (4 claws +18, 1d4+5)"
 abilities = ["21", "18", "18", "2", "13", "11"]
 +++
 
@@ -51,7 +52,7 @@ Fort: +14
 Ref: +12
 Will: +7
 Dr: 10/piercing or slashing
-Ferocity: present
+Defensive abilities: ferocity
 Immune: poison
 Resist: fire 10
 :::
@@ -61,7 +62,7 @@ Resist: fire 10
 ::: statblock
 Speed: 30 ft., burrow 10 ft.
 Melee: bite +18 (1d6+5 plus [grab](ref/umr/grab)), 4 claws +18 (1d4+5 plus grab)
-Rake: 4 claws +18, 1d4+5
+Spec Att: rake (4 claws +18, 1d4+5)
 :::
 
 ### Statistics

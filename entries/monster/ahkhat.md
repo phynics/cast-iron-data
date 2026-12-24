@@ -41,10 +41,9 @@ Initiative: +5
 Alignment: Neutral
 Type: outsider
 Perception: +8
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Size: small
 Subtype: Earth, Elemental, Native
-tremorsense: 30
 Experience points: 1,200
 :::
 
@@ -65,10 +64,9 @@ Immune: elemental traits
 ### Offense
 
 ::: statblock
-Speed: 30 ft.
+Speed: 30 ft.; structural mobility
 Melee: 2 slams +8 (1d6+3)
 Ranged: urn +6 (1d4+3)
-Sp Extra: structural mobility
 :::
 
 ::: statblock

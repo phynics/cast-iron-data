@@ -65,7 +65,6 @@ Weaknesses: sensitive breath
 ::: statblock
 Speed: 30 ft.
 Melee: dagger -1 (1d4-1/19-20)
-Push: +3, 3/day
 Spec Att: phrenic amplification ([conjured armor](ref/phrenicamp/conjured-armor)), phrenic pool (3 points), physical [push](ref/umr/push) (+3, 3/day)
 :::
 

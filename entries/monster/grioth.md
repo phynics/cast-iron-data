@@ -35,13 +35,12 @@ _This silent bat-like humanoid has a long, rat-like tail and four narrow eyes._
 
 ::: statblock
 Challenge rating: 1
-blindsight: 20
 Alignment: Chaotic evil
 Initiative: +4
 Size: medium
 Type: Monstrous humanoid
 Perception: +6 (+10 in darkness)
-Senses: See in darkness
+Senses: Blindsight 20 ft., See in darkness
 Experience points: 400
 :::
 

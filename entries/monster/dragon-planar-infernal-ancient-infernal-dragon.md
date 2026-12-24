@@ -24,7 +24,7 @@ fortitude = "+24"
 reflex = "+16"
 will = "+25; +10 vs. divination"
 melee = "bite +39 (4d6+21/19-20), 2 claws +39 (2d8+14/19-20), tail slap +33 (2d8+21/19-20), 2 wings +33 (2d6+7)"
-special_attacks = "commanding voice~crush~damnation flames~oppressive heat~tail sweep"
+special_attacks = "breath weapon (120-ft. line, 20d10 hellfire damage, Reflex DC 32 half)~commanding voice~crush~damnation flames~oppressive heat~tail sweep"
 special_qualities = "planar infusion (300 ft.)"
 abilities = ["39", "6", "27", "28", "25", "24"]
 +++
@@ -65,12 +65,11 @@ Sr: 32
 
 ::: statblock
 Speed: 60 ft., fly 250 ft. (clumsy)
-Br Weap: 120-ft. line, 20d10 hellfire damage, Reflex DC 32 half
 Melee: bite +39 (4d6+21/19-20), 2 claws +39 (2d8+14/19-20), tail slap +33 (2d8+21/19-20), 2 wings +33 (2d6+7)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: commanding voice, crush, damnation flames, oppressive heat, tail sweep
+Spec Att: breath weapon (120-ft. line, 20d10 hellfire damage, Reflex DC 32 half), commanding voice, crush, damnation flames, oppressive heat, tail sweep
 :::
 
 ::: statblock
@@ -101,7 +100,7 @@ Ability scores: Str 39, Dex 6, Con 27, Int 28, Wis 25, Cha 24
 Base attack bonus: +28
 Combat maneuver bonus: +46
 Combat maneuver defense: 54 (58 vs. trip)
-Feats: Bleeding Critical, Combat Expertise, Critical Focus, Improved Critical (×4: bite, claw, tail slap), Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Power Attack, Quicken Spell, Weapon Focus (×2: bite, claw))
+Feats: Bleeding Critical, Combat Expertise, Critical Focus, Improved Critical (bite, claw, tail slap), Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Power Attack, Quicken Spell, Weapon Focus (bite, claw)
 Skills: Appraise +40, Bluff +38, Diplomacy +38, Fly +15, Intimidate +38, Knowledge (history, local, nobility, planes, religion) +40, Linguistics +40, Perception +38, Sense Motive +38, Spellcraft +40, Use Magic Device +38
 Languages: Common, Draconic, Infernal, plus any 28 others
 Special qualities: planar infusion (300 ft.)

@@ -32,12 +32,11 @@ _A long tail fitted with a barbed stinger trails from this flat, triangular fish
 ::: statblock
 Challenge rating: 1/2
 Type: animal
-blindsense: 30
 Initiative: +1
 Size: medium
 Alignment: Neutral
 Perception: +8
-Senses: Low-light vision
+Senses: Blindsense 30 ft., Low-light vision
 Subtype: Aquatic
 Experience points: 200
 :::

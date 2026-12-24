@@ -23,6 +23,7 @@ fortitude = "+4"
 reflex = "+3"
 will = "+2; +4 vs. poison"
 melee = "slam -1 (1d3-4)"
+special_attacks = "breath weapon (15-ft. line, 1d6 cold or 1d6 fire, Reflex DC 12 half, usable every 1d4 rounds)"
 special_qualities = "change shape (2 of the following forms: Small human-like angel, dove, dog, or Tiny fish; polymorph), perfect memory"
 abilities = ["3", "11", "12", "6", "11", "10"]
 +++
@@ -63,7 +64,7 @@ Resist: electricity 10, fire 10
 
 ::: statblock
 Speed: fly 60 ft. (perfect)
-Br Weap: 15-ft. line, 1d6 cold or 1d6 fire, Reflex DC 12 half, usable every 1d4 rounds
+Spec Att: breath weapon (15-ft. line, 1d6 cold or 1d6 fire, Reflex DC 12 half, usable every 1d4 rounds)
 Melee: slam -1 (1d3-4)
 :::
 

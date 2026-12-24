@@ -18,11 +18,12 @@ creature_type = "undead"
 size = "large"
 alignment = "chaotic evil"
 ac = "30/14/25"
-hp = "209~22d8+110"
+hp = "209 (22d8+110); fast healing 5"
 fortitude = "+12"
 reflex = "+12"
 will = "+15"
 melee = "2 claws +27 (3d6+11/19-20)"
+special_attacks = "bleed (1 Con drain)~rend (2 claws, 3d6+11 plus bleed and seize skin)"
 special_qualities = "wear skin"
 abilities = ["32", "20", "-", "9", "11", "21"]
 +++
@@ -49,13 +50,12 @@ Armor class: 30
 Touch: 14
 Flat-footed: 25
 AC modifiers: +5 Dex, +16 natural, -1 size
-Hit points: 209 (22d8+110)
+Hit points: 209 (22d8+110); [fast healing](ref/umr/fast-healing) 5
 Fort: +12
 Ref: +12
 Will: +15
-Chan Res: +2
+Defensive abilities: channel resistance +2
 Dr: 15/good and silver
-Fh: 5
 Immune: acid, [undead traits](ref/umr/undead-traits)
 :::
 
@@ -63,10 +63,9 @@ Immune: acid, [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1 Con drain
+Spec Att: bleed (1 Con drain), rend (2 claws, 3d6+11 plus bleed and seize skin)
 Melee: 2 claws +27 (3d6+11/19-20)
 Reach: 10
-Rend: 2 claws, 3d6+11 plus bleed and seize skin
 Space: 10
 :::
 

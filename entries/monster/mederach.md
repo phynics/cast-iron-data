@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+6"
 will = "+11"
 melee = "bite +17 (1d8+5 plus poison), 2 claws +16 (1d6+5)"
-special_attacks = "poison"
+special_attacks = "poison~web (+11 ranged, DC 20, 12 hp)"
 special_qualities = "change shape (Medium or Large animal only; beast shape II), peaceful intent, silver claws"
 abilities = ["21", "10", "18", "13", "16", "19"]
 +++
@@ -66,8 +66,7 @@ Speed: 40 ft., climb 20 ft.
 Melee: bite +17 (1d8+5 plus poison), 2 claws +16 (1d6+5)
 Reach: 10
 Space: 10
-Spec Att: poison
-Web: +11 ranged, DC 20, 12 hp
+Spec Att: poison, web (+11 ranged, DC 20, 12 hp)
 :::
 
 ::: statblock

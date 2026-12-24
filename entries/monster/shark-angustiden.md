@@ -23,7 +23,7 @@ fortitude = "+15"
 reflex = "+8"
 will = "+3"
 melee = "bite +13 (2d8+15/18-20 plus grab)"
-special_attacks = "powerful jaws"
+special_attacks = "grab~powerful jaws"
 abilities = ["31", "12", "23", "3", "10", "4"]
 +++
 
@@ -33,10 +33,9 @@ enough for a human to stand in, and its body stretches back more than 20 feet._
 ::: statblock
 Challenge rating: 7
 Type: animal
-blindsense: 30
 Size: gargantuan
 Initiative: +1
-Keen Scent: present
+Senses: Blindsense 30 ft., Keen scent
 Alignment: Neutral
 Perception: +19
 Subtype: Aquatic
@@ -60,11 +59,10 @@ Will: +3
 
 ::: statblock
 Speed: swim 90 ft.
-Grab: present
 Melee: bite +13 (2d8+15/18-20 plus grab)
 Reach: 5
 Space: 20
-Spec Att: powerful jaws
+Spec Att: grab, powerful jaws
 :::
 
 ### Statistics

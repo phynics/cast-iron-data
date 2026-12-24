@@ -24,6 +24,7 @@ reflex = "+11"
 will = "+8"
 melee = "mwk throwing axe +16/+11/+6 (1d8+5), 3 mwk throwing axes +16 (1d8+2), bite +11 (1d8+2) or bite +16 (1d8+5), 4 claws +16 (1d6+5 plus rend)"
 ranged = "4 mwk throwing axes +16 (1d8+5)"
+special_attacks = "rend (4 claws +16, 1d6+7)"
 special_qualities = "martial training"
 abilities = ["21", "17", "18", "12", "14", "14"]
 +++
@@ -62,11 +63,11 @@ Sr: 19
 ### Offense
 
 ::: statblock
-Speed: 30 ft., climb 30 ft., climb (40-ft. base)
+Speed: 30 ft., climb 30 ft. (40-ft. base)
 Melee: mwk throwing axe +16/+11/+6 (1d8+5), 3 mwk throwing axes +16 (1d8+2), bite +11 (1d8+2) or bite +16 (1d8+5), 4 claws +16 (1d6+5 plus rend)
 Ranged: 4 mwk throwing axes +16 (1d8+5)
 Reach: 5
-Rend: 4 claws +16, 1d6+7
+Spec Att: rend (4 claws +16, 1d6+7)
 Space: 10
 :::
 

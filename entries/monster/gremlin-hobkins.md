@@ -58,9 +58,8 @@ Dr: 5/cold iron
 ### Offense
 
 ::: statblock
-Speed: 30 ft.
+Speed: 30 ft.; minor levitation
 Melee: 2 claws +4 (1d4-1)
-Sp Extra: minor levitation
 Spec Att: collateral damage
 :::
 

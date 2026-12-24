@@ -23,6 +23,7 @@ fortitude = "+5"
 reflex = "+11"
 will = "+8"
 melee = "4 claws +11 (1d6+1 plus bleed)"
+special_attacks = "bleed (1d6)"
 special_qualities = "thicket stride"
 abilities = ["12", "18", "15", "10", "13", "17"]
 +++
@@ -34,10 +35,9 @@ each with fingers like long blades, and leaves circle its head like a crown._
 Challenge rating: 6
 Alignment: Chaotic neutral
 Type: fey
-greensight: 60
 Initiative: +4
 Perception: +14
-Senses: Low-light vision
+Senses: Greensight 60 ft., Low-light vision
 Size: small
 Experience points: 2,400
 :::
@@ -60,7 +60,7 @@ Defensive abilities: plant form
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1d6
+Spec Att: bleed (1d6)
 Melee: 4 claws +11 (1d6+1 plus bleed)
 :::
 

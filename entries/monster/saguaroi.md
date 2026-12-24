@@ -18,7 +18,7 @@ creature_type = "plant"
 size = "medium"
 alignment = "neutral"
 ac = "18/14/14"
-hp = "59~7d8+28"
+hp = "59 (7d8+28); regeneration 5 (fire)"
 fortitude = "+9"
 reflex = "+8"
 will = "+4"
@@ -49,13 +49,12 @@ Armor class: 18
 Touch: 14
 Flat-footed: 14
 AC modifiers: +4 Dex, +4 natural
-Hit points: 59 (7d8+28)
+Hit points: 59 (7d8+28); [regeneration](ref/umr/regeneration) 5 (fire)
 Fort: +9
 Ref: +8
 Will: +4
 Defensive abilities: needle hide
 Immune: [plant traits](ref/umr/plant-traits)
-Regen: 5 (fire)
 :::
 
 ### Offense

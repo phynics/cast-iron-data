@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+9"
 will = "+10"
 melee = "bite +18 (1d6+9/19-20 plus grab), 2 claws +18 (1d6+9), tail slap +14 (1d6+4 plus stunning shock)"
-special_attacks = "stunning shock~swim-by attack"
+special_attacks = "constrict (2d6+4)~stunning shock~swim-by attack"
 abilities = ["28", "21", "22", "12", "15", "11"]
 +++
 
@@ -34,12 +34,11 @@ long, powerful tail._
 ::: statblock
 Challenge rating: 10
 Type: aberration
-blindsight: 60
 Initiative: +5
 Size: medium
 Alignment: Neutral
 Perception: +22
-Senses: Darkvision 60 ft., Scent
+Senses: Blindsight 60 ft., Darkvision 60 ft., Scent
 Subtype: Aquatic
 Experience points: 9,600
 :::
@@ -64,12 +63,11 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 
 ::: statblock
 Speed: 30 ft., swim 60 ft.
-Constrict: 2d6+4
 Melee: bite +18 (1d6+9/19-20 plus [grab](ref/umr/grab)), 2 claws +18 (1d6+9), tail slap +14 (1d6+4 plus stunning shock)
 Reach: 5
 Reach P: 10 ft. with tail slap
 Space: 5
-Spec Att: stunning shock, swim-by attack
+Spec Att: constrict (2d6+4), stunning shock, swim-by attack
 :::
 
 ### Statistics

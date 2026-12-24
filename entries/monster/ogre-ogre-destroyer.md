@@ -19,13 +19,13 @@ subtypes = ["giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "24/10/24"
-hp = "107~4d8+7d10+51~11"
+hp = "107 (11 HD; 4d8+7d10+51)"
 fortitude = "+16"
 reflex = "+6"
 will = "+10"
 melee = "+1 greatsword +18/+13 (3d6+11/17-20)"
 ranged = "javelin +9/+4 (1d8+7)"
-special_attacks = "smite good 3/day (+2 attack and AC, +7 damage)"
+special_attacks = "channel negative energy (DC 15, 4d6)~smite good 3/day (+2 attack and AC, +7 damage)"
 special_qualities = "cruelties (fatigued, staggered), fiendish boon (fiendish rhinoceros servant), touch of corruption 5/day (3d6)"
 abilities = ["25", "10", "19", "6", "8", "14"]
 +++
@@ -54,7 +54,7 @@ Armor class: 24
 Touch: 10
 Flat-footed: 24
 AC modifiers: +9 armor, +1 deflection, +5 natural, -1 size
-Hit points: 107 (4d8+7d10+51\~11)
+Hit points: 107 (11 HD; 4d8+7d10+51)
 Fort: +16
 Ref: +6
 Will: +10
@@ -65,12 +65,11 @@ Immune: disease
 
 ::: statblock
 Speed: 30 ft.
-Ch N En: DC 15, 4d6
 Melee: +1 greatsword +18/+13 (3d6+11/17-20)
 Ranged: javelin +9/+4 (1d8+7)
 Reach: 10
 Space: 10
-Spec Att: smite good 3/day (+2 attack and AC, +7 damage)
+Spec Att: channel negative energy (DC 15, 4d6), smite good 3/day (+2 attack and AC, +7 damage)
 :::
 
 ### Statistics

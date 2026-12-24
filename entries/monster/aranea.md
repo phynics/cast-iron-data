@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+7"
 will = "+4"
 melee = "bite +8 (1d6 plus poison)"
-special_attacks = "(+8 ranged, DC 14, hp 5)"
+special_attacks = "web (+8 ranged, DC 14, hp 5)"
 special_qualities = "change shape (humanoid; alter self)"
 abilities = ["11", "17", "14", "14", "13", "16"]
 +++
@@ -61,8 +61,7 @@ Will: +4
 ::: statblock
 Speed: 50 ft., climb 30 ft.
 Melee: bite +8 (1d6 plus poison)
-Spec Att: (+8 ranged, DC 14, hp 5)
-Web: present
+Spec Att: web (+8 ranged, DC 14, hp 5)
 :::
 
 ::: statblock

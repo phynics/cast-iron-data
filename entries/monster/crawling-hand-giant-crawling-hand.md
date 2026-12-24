@@ -32,12 +32,11 @@ pulses and crawls with sickly boils._
 
 ::: statblock
 Challenge rating: 5
-blindsense: 30
 Initiative: +2
 Size: medium
 Alignment: Neutral evil
 Perception: +7
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Type: undead
 Experience points: 1,600
 :::

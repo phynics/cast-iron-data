@@ -23,7 +23,7 @@ fortitude = "+14"
 reflex = "+10"
 will = "+9"
 melee = "bite +21 (1d10+8), 2 claws +21 (2d6+8/19-20)"
-special_attacks = "frightening howl"
+special_attacks = "frightening howl~rend (2 claws, 2d6+8)"
 abilities = ["27", "12", "21", "2", "21", "12"]
 +++
 
@@ -63,9 +63,8 @@ Weaknesses: landbound
 Speed: 40 ft.
 Melee: bite +21 (1d10+8), 2 claws +21 (2d6+8/19-20)
 Reach: 15
-Rend: 2 claws, 2d6+8
 Space: 15
-Spec Att: frightening howl
+Spec Att: frightening howl, rend (2 claws, 2d6+8)
 :::
 
 ### Statistics

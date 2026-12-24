@@ -55,8 +55,7 @@ Hit points: 105 (10d10+50)
 Fort: +12
 Ref: +9
 Will: +9
-Amorph: present
-Defensive abilities: insane
+Defensive abilities: amorphous, insane
 Immune: mind-affecting effects, petrification, polymorph effects
 Resist: electricity 10
 Sr: 19

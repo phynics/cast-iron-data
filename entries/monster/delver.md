@@ -39,9 +39,8 @@ Size: huge
 Initiative: +7
 Alignment: Neutral
 Perception: +21
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Subtype: Earth
-tremorsense: 60
 Experience points: 6,400
 :::
 

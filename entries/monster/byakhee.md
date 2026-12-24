@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+4"
 will = "+7"
 melee = "2 claws +7 (1d4+3), bite +6 (1d6+3 plus grab)"
-special_attacks = "bloodlust"
+special_attacks = "blood drain (1d2 Constitution)~bloodlust"
 special_qualities = "low metabolism, no breath, starflight, Yellow Sign affinity"
 abilities = ["17", "16", "18", "10", "17", "15"]
 +++
@@ -60,9 +60,8 @@ Immune: cold, confusion and insanity effects, critical hits, hunger, sneak attac
 
 ::: statblock
 Speed: 30 ft., fly 50 ft. (good)
-B Drain: 1d2 Constitution
 Melee: 2 claws +7 (1d4+3), bite +6 (1d6+3 plus [grab](ref/umr/grab))
-Spec Att: bloodlust
+Spec Att: blood drain (1d2 Constitution), bloodlust
 :::
 
 ### Statistics

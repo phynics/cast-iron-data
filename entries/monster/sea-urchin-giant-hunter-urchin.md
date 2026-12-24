@@ -26,7 +26,7 @@ fortitude = "+5"
 reflex = "-4"
 will = "+0"
 melee = "tongue +3 (1d3+3 plus pull)"
-special_attacks = "spines (+3, 1d4+2 plus poison)"
+special_attacks = "spines (+3, 1d4+2 plus poison)~pull (tongue, 5 feet)"
 special_qualities = "amphibious"
 abilities = ["15", "3", "14", "-", "11", "2"]
 +++
@@ -40,9 +40,8 @@ Initiative: -4
 Size: medium
 Alignment: Neutral
 Perception: +4
-Senses: All-around vision, Low-light vision, Scent
+Senses: All-around vision, Low-light vision, Scent, Tremorsense 30 ft.
 Subtype: Aquatic
-tremorsense: 30
 Type: vermin
 Experience points: 400
 :::
@@ -67,11 +66,10 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 15 ft.
 Melee: tongue +3 (1d3+3 plus pull)
-Pull: tongue, 5 feet
 Reach: 5
 Reach P: 20 ft. with tongue
 Space: 5
-Spec Att: spines (+3, 1d4+2 plus poison)
+Spec Att: spines (+3, 1d4+2 plus poison), pull (tongue, 5 feet)
 :::
 
 ### Statistics

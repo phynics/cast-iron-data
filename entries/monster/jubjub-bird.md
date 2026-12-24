@@ -18,12 +18,12 @@ creature_type = "magical beast"
 size = "huge"
 alignment = "neutral"
 ac = "31/11/28"
-hp = "230~20d10+120"
+hp = "230 (20d10+120); fast healing 10"
 fortitude = "+18"
 reflex = "+14"
 will = "+11"
 melee = "bite +31 (3d6+19/19-20/×3 plus grab), 2 talons +31 (1d8+13)"
-special_attacks = "deadly bite~shriek"
+special_attacks = "deadly bite~shriek~swallow whole (3d6+19 bludgeoning plus 2d6 acid damage, AC 20, 23 hp)"
 special_qualities = "planar acclimation"
 abilities = ["37", "15", "22", "2", "16", "13"]
 +++
@@ -49,12 +49,11 @@ Armor class: 31
 Touch: 11
 Flat-footed: 28
 AC modifiers: +2 Dex, +1 dodge, +20 natural, -2 size
-Hit points: 230 (20d10+120)
+Hit points: 230 (20d10+120); [fast healing](ref/umr/fast-healing) 10
 Fort: +18
 Ref: +14
 Will: +11
 Defensive abilities: adaptive defense
-Fh: 10
 Immune: acid
 Sr: 26
 :::
@@ -67,8 +66,7 @@ Melee: bite +31 (3d6+19/19-20/×3 plus [grab](ref/umr/grab)), 2 talons +31 (1d8+
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 15
-Spec Att: deadly bite, shriek
-Swallow: 3d6+19 bludgeoning plus 2d6 acid damage, AC 20, 23 hp
+Spec Att: deadly bite, shriek, swallow whole (3d6+19 bludgeoning plus 2d6 acid damage, AC 20, 23 hp)
 :::
 
 ### Statistics

@@ -18,13 +18,13 @@ subtypes = ["extraplanar", "inevitable", "lawful"]
 size = "gargantuan"
 alignment = "lawful neutral"
 ac = "34/10/34"
-hp = "350~20d10+240"
+hp = "350 (20d10+240); regeneration 10 (chaotic)"
 fortitude = "+21"
 reflex = "+6"
 will = "+18"
 melee = "+2 brilliant energy starknife +28/+23/+18/+13 (2d6+13/19-20/×3), 3 +2 brilliant energy starknives +28 (2d6+7/19-20/×3) or 4 slams +27 (2d6+11)"
 ranged = "+2 brilliant energy starknife +19/+14/+9/+4 (2d6+13/19-20/×3)"
-special_attacks = "expeditious calculation~symbological attack"
+special_attacks = "expeditious calculation~pounce~symbological attack~trample (2d6+16, DC 31)"
 abilities = ["32", "11", "28", "19", "22", "23"]
 +++
 
@@ -51,14 +51,13 @@ Armor class: 34
 Touch: 10
 Flat-footed: 34
 AC modifiers: +4 deflection, +24 natural, -4 size
-Hit points: 350 (20d10+240)
+Hit points: 350 (20d10+240); [regeneration](ref/umr/regeneration) 10 (chaotic)
 Fort: +21
 Ref: +6
 Will: +18
 Defensive abilities: constructed, prudent positioning
 Dr: 15/chaotic
 Immune: electricity, fire
-Regen: 10 (chaotic)
 Resist: sonic 30
 Sr: 30
 :::
@@ -68,12 +67,10 @@ Sr: 30
 ::: statblock
 Speed: 50 ft., fly 40 ft. (good)
 Melee: +2 [brilliant energy](ref/magic-enh/brilliant-energy) starknife +28/+23/+18/+13 (2d6+13/19-20/×3), 3 +2 brilliant energy starknives +28 (2d6+7/19-20/×3) or 4 slams +27 (2d6+11)
-Pounce: present
 Ranged: +2 brilliant energy starknife +19/+14/+9/+4 (2d6+13/19-20/×3)
 Reach: 20
 Space: 20
-Spec Att: expeditious calculation, symbological attack
-Trample: 2d6+16, DC 31
+Spec Att: expeditious calculation, pounce, symbological attack, trample (2d6+16, DC 31)
 :::
 
 ::: statblock

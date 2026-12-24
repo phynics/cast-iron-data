@@ -19,12 +19,12 @@ subtypes = ["cold"]
 size = "large"
 alignment = "lawful neutral"
 ac = "22/15/20"
-hp = "93~6d10+5d8+38~11"
+hp = "93 (11 HD; 6d10+5d8+38)"
 fortitude = "+11"
 reflex = "+11"
 will = "+12; +2 vs. enchantments"
 melee = "2 +1 claws +17 (1d6+8/19-20 plus 1d6 cold) or +1 flurry of blows +16/+16/+11/+6 (1d6+8/19-20 plus 1d6 cold)"
-special_attacks = "flurry of blows~frightful gaze (DC 14)~stunning fist (6/day, DC 15)"
+special_attacks = "flurry of blows~frightful gaze (DC 14)~rend (2 claws, 1d6+10)~stunning fist (6/day, DC 15)"
 special_qualities = "fast movement, high jump, ki pool (5 points, magic), maneuver training, purity of body, slow fall 20 ft."
 abilities = ["24", "14", "17", "9", "16", "8"]
 +++
@@ -53,13 +53,13 @@ Armor class: 22
 Touch: 15
 Flat-footed: 20
 AC modifiers: +2 Dex, +1 monk, +3 Wis, +7 natural, -1 size
-Hit points: 93 (6d10+5d8+38\~11)
+Hit points: 93 (11 HD; 6d10+5d8+38)
 Fort: +11
 Ref: +11
 Will: +12; +2 vs. enchantments
-Evasion: present
+Defensive abilities: evasion
 Immune: cold, disease
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -68,9 +68,8 @@ Vulner: fire
 Speed: 50 ft., climb 30 ft.
 Melee: 2 +1 claws +17 (1d6+8/19-20 plus 1d6 cold) or +1 flurry of blows +16/+16/+11/+6 (1d6+8/19-20 plus 1d6 cold)
 Reach: 10
-Rend: 2 claws, 1d6+10
 Space: 10
-Spec Att: flurry of blows, frightful gaze (DC 14), stunning fist (6/day, DC 15)
+Spec Att: flurry of blows, frightful gaze (DC 14), rend (2 claws, 1d6+10), stunning fist (6/day, DC 15)
 :::
 
 ### Statistics

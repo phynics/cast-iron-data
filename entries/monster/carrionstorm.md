@@ -59,7 +59,7 @@ Ref: +0
 Will: +5
 Defensive abilities: swarm traits
 Immune: [undead traits](ref/umr/undead-traits)
-Vulner: channeled energy
+Weaknesses: vulnerable to channeled energy
 :::
 
 ### Offense

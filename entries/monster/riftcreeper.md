@@ -22,12 +22,13 @@ subtypes = ["extraplanar"]
 size = "gargantuan"
 alignment = "chaotic evil"
 ac = "30/14/22"
-hp = "217~15d8+150"
+hp = "217 (15d8+150); fast healing 10"
 fortitude = "+15"
 reflex = "+13"
 will = "+8"
 melee = "2 slams +24 (4d6+16 plus 2d6 acid and grab)"
 ranged = "6 strands +15 touch (2d6 acid plus attach)"
+special_attacks = "constrict (4d6+16 plus 2d6 acid)~pull (strand, 20 feet)"
 abilities = ["43", "27", "30", "7", "16", "10"]
 +++
 
@@ -36,15 +37,14 @@ air in search of prey._
 
 ::: statblock
 Challenge rating: 15
-blindsight: 60
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +12
 Type: ooze
 Perception: +3
 Subtype: Extraplanar
-tremorsense: 120
 Experience points: 51,200
+Senses: Blindsight 60 ft., Tremorsense 120 ft.
 :::
 
 ### Defense
@@ -54,25 +54,22 @@ Armor class: 30
 Touch: 14
 Flat-footed: 22
 AC modifiers: +8 Dex, +16 natural, -4 size
-Hit points: 217 (15d8+150)
+Hit points: 217 (15d8+150); [fast healing](ref/umr/fast-healing) 10
 Fort: +15
 Ref: +13
 Will: +8
 Defensive abilities: adaptive defenses
-Fh: 10
 Immune: ability damage, ability drain, acid, exhaustion, fatigue, [ooze traits](ref/umr/ooze-traits)
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 30 ft., climb 30 ft., swim 20 ft.
-Constrict: 4d6+16 plus 2d6 acid
+Speed: 30 ft., climb 30 ft., swim 20 ft.; gelatinous surge
+Spec Att: constrict (4d6+16 plus 2d6 acid), pull (strand, 20 feet)
 Melee: 2 slams +24 (4d6+16 plus 2d6 acid and [grab](ref/umr/grab))
-Pull: strand, 20 feet
 Ranged: 6 strands +15 touch (2d6 acid plus attach)
 Reach: 20
-Sp Extra: gelatinous surge
 Space: 20
 :::
 

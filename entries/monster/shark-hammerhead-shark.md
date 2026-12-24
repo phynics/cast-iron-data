@@ -33,9 +33,8 @@ with razor-sharp teeth._
 ::: statblock
 Challenge rating: 3
 Type: animal
-blindsense: 30
 Initiative: +7
-Keen Scent: present
+Senses: Blindsense 30 ft., Keen scent
 Size: large
 Alignment: Neutral
 Perception: +10

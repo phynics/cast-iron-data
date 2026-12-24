@@ -19,13 +19,13 @@ subtypes = ["boggard"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "18/11/17"
-hp = "53~3d8+3d10+24~6"
+hp = "53 (6 HD; 3d8+3d10+24)"
 fortitude = "+10"
 reflex = "+6"
 will = "+4"
 melee = "morningstar +9 (1d8+4), tongue +4 touch (sticky tongue)"
 ranged = "mwk composite longbow +8 (1d8+4/×3)"
-special_attacks = "combat style (archery)~terrifying croak (DC 12)"
+special_attacks = "combat style (archery)~favored enemy (reptilian humanoids +2)~terrifying croak (DC 12)"
 special_qualities = "favored terrain (swamp +2), hold breath, swamp stride, track +1, wild empathy +2"
 abilities = ["19", "13", "16", "8", "13", "8"]
 +++
@@ -51,7 +51,7 @@ Armor class: 18
 Touch: 11
 Flat-footed: 17
 AC modifiers: +4 armor, +1 Dex, +3 natural
-Hit points: 53 (3d8+3d10+24\~6)
+Hit points: 53 (6 HD; 3d8+3d10+24)
 Fort: +10
 Ref: +6
 Will: +4
@@ -61,10 +61,9 @@ Will: +4
 
 ::: statblock
 Speed: 20 ft., swim 30 ft.
-Fav En: reptilian humanoids +2
 Melee: morningstar +9 (1d8+4), tongue +4 touch (sticky tongue)
 Ranged: mwk composite longbow +8 (1d8+4/×3)
-Spec Att: combat style (archery), terrifying croak (DC 12)
+Spec Att: combat style (archery), favored enemy (reptilian humanoids +2), terrifying croak (DC 12)
 :::
 
 ### Statistics

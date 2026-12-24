@@ -18,12 +18,12 @@ creature_type = "undead"
 size = "medium"
 alignment = "chaotic evil"
 ac = "26/16/20"
-hp = "161~17d8+85"
+hp = "161 (17d8+85); fast healing 5 (see living form)"
 fortitude = "+10"
 reflex = "+12"
 will = "+13"
 melee = "bite +18 (2d6+1 plus bleed and paralysis), 2 claws +18 (2d6+1 plus bleed and paralysis)"
-special_attacks = "absorb blood~fear cone (60 ft., DC 23)~staggering gaze"
+special_attacks = "absorb blood~blood drain (1d4 Con)~fear cone (60 ft., DC 23)~paralysis (1d4 rounds, DC 23)~staggering gaze"
 special_qualities = "create spawn, living form"
 abilities = ["13", "20", "-", "11", "12", "21"]
 +++
@@ -35,10 +35,9 @@ fresh blood._
 Challenge rating: 12
 Alignment: Chaotic evil
 Initiative: +5
-Lifesense: present
 Size: medium
 Perception: +21
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Type: undead
 Experience points: 19,200
 :::
@@ -50,23 +49,21 @@ Armor class: 26
 Touch: 16
 Flat-footed: 20
 AC modifiers: +5 Dex, +1 dodge, +10 natural
-Hit points: 161 (17d8+85)
+Hit points: 161 (17d8+85); [fast healing](ref/umr/fast-healing) 5 (see living form)
 Fort: +10
 Ref: +12
 Will: +13
-Fh: 5 (see living form)
 Immune: [undead traits](ref/umr/undead-traits)
 Resist: cold 30
+Defensive abilities: channel resistance +4
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-B Drain: 1d4 Con
 Melee: bite +18 (2d6+1 plus bleed and paralysis), 2 claws +18 (2d6+1 plus bleed and paralysis)
-Paralysis: 1d4 rounds, DC 23
-Spec Att: absorb blood, fear cone (60 ft., DC 23), staggering gaze
+Spec Att: absorb blood, blood drain (1d4 Con), fear cone (60 ft., DC 23), paralysis (1d4 rounds, DC 23), staggering gaze
 :::
 
 ::: statblock

@@ -19,7 +19,7 @@ subtypes = ["blight"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "33/22/21"
-hp = "290~20d8+200"
+hp = "290 (20d8+200); fast healing 15"
 fortitude = "+18"
 reflex = "+19"
 will = "+12"
@@ -34,7 +34,6 @@ are tipped with thorny claws._
 
 ::: statblock
 Challenge rating: 18
-blindsight: 120
 Alignment: Chaotic evil
 Initiative: +15
 Size: medium
@@ -42,6 +41,7 @@ Type: ooze
 Perception: +26
 Subtype: Blight
 Experience points: 153,600
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense
@@ -51,12 +51,11 @@ Armor class: 33
 Touch: 22
 Flat-footed: 21
 AC modifiers: +11 Dex, +1 dodge, +11 natural
-Hit points: 290 (20d8+200)
+Hit points: 290 (20d8+200); [fast healing](ref/umr/fast-healing) 15
 Fort: +18
 Ref: +19
 Will: +12
 Defensive abilities: rejuvenation
-Fh: 15
 Immune: acid, [ooze traits](ref/umr/ooze-traits)
 :::
 

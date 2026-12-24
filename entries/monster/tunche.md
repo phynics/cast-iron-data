@@ -23,7 +23,7 @@ fortitude = "+15"
 reflex = "+19"
 will = "+19"
 melee = "bite +22 (2d8+11/19-20 plus poison), 4 claws +22 (3d6+11)"
-special_attacks = "poison"
+special_attacks = "poison~rend (2 claws, 3d6+16)"
 special_qualities = "change shape (Small or Medium humanoid; alter self), sound mimicry (sounds and voices)"
 abilities = ["33", "21", "24", "12", "20", "25"]
 +++
@@ -59,13 +59,11 @@ Dr: 15/cold iron and slashing
 ### Offense
 
 ::: statblock
-Speed: 50 ft., climb 20 ft., swim 20 ft.
+Speed: 50 ft., climb 20 ft., swim 20 ft.; feather step
 Melee: bite +22 (2d8+11/19-20 plus poison), 4 claws +22 (3d6+11)
 Reach: 15
-Rend: 2 claws, 3d6+16
-Sp Extra: feather step
 Space: 15
-Spec Att: poison
+Spec Att: poison, rend (2 claws, 3d6+16)
 :::
 
 ::: statblock

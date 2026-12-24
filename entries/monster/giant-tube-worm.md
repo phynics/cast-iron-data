@@ -24,7 +24,7 @@ fortitude = "+5"
 reflex = "+5"
 will = "+1"
 melee = "2 stings +4 (1d4+2 plus poison)"
-abilities = ["14", "28", "15", "-", "11", "3"]
+abilities = ["14", "18", "15", "-", "11", "3"]
 +++
 
 _Several thin tendrils extend aggressively from the open tip of this red tube made of a coralline
@@ -36,9 +36,8 @@ Initiative: +4
 Size: medium
 Alignment: Neutral
 Perception: +0
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Subtype: Aquatic
-tremorsense: 30
 Type: vermin
 Experience points: 600
 :::
@@ -68,7 +67,7 @@ Melee: 2 stings +4 (1d4+2 plus poison)
 ### Statistics
 
 ::: statblock
-Ability scores: Str 14, Dex 28, Con 15, Int -, Wis 11, Cha 3
+Ability scores: Str 14, Dex 18, Con 15, Int -, Wis 11, Cha 3
 Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 18 (can't be tripped)

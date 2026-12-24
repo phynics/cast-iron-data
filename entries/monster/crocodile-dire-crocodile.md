@@ -23,7 +23,7 @@ fortitude = "+15"
 reflex = "+8"
 will = "+8"
 melee = "bite +18 (3d6+13/19-20 plus grab) and tail slap +13 (4d8+6)"
-special_attacks = "death roll (3d6+19 plus trip)"
+special_attacks = "death roll (3d6+19 plus trip)~swallow whole (3d6+13, AC 16, 13 hp)"
 special_qualities = "hold breath"
 abilities = ["37", "10", "25", "1", "14", "2"]
 +++
@@ -58,13 +58,11 @@ Will: +8
 ### Offense
 
 ::: statblock
-Speed: 20 ft., swim 30 ft.
+Speed: 20 ft., swim 30 ft.; sprint
 Melee: bite +18 (3d6+13/19-20 plus [grab](ref/umr/grab)) and tail slap +13 (4d8+6)
 Reach: 15
-Sp Extra: sprint
 Space: 20
-Spec Att: death roll (3d6+19 plus [trip](ref/umr/trip))
-Swallow: 3d6+13, AC 16, 13 hp
+Spec Att: death roll (3d6+19 plus [trip](ref/umr/trip)), swallow whole (3d6+13, AC 16, 13 hp)
 :::
 
 ### Statistics

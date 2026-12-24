@@ -25,6 +25,7 @@ reflex = "+4"
 will = "+3; +2 vs. spells"
 melee = "short sword +1 (1d6+1/19-20) or sap +1 (1d6+1 nonlethal)"
 ranged = "mwk light crossbow +3 (1d8/19-20)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "slow and steady, stability, trapfinding +1"
 abilities = ["13", "15", "12", "12", "16", "4"]
 +++
@@ -64,7 +65,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 Speed: 20 ft.
 Melee: short sword +1 (1d6+1/19-20) or sap +1 (1d6+1 nonlethal)
 Ranged: mwk light crossbow +3 (1d8/19-20)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ::: statblock

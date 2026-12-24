@@ -18,7 +18,7 @@ creature_type = "magical beast"
 size = "large"
 alignment = "neutral"
 ac = "25/24/14"
-hp = "76~9d10+27"
+hp = "76 (9d10+27); fast healing 5"
 fortitude = "+9"
 reflex = "+16"
 will = "+8"
@@ -46,13 +46,11 @@ Armor class: 25
 Touch: 24
 Flat-footed: 14
 AC modifiers: +10 Dex, +1 dodge, +1 natural, +4 sacred, -1 size
-Hit points: 76 (9d10+27)
+Hit points: 76 (9d10+27); [fast healing](ref/umr/fast-healing) 5
 Fort: +9
 Ref: +16
 Will: +8
-Defensive abilities: freedom, sacred grace, unearthly speed
-Fh: 5
-Uncanny dodge: present
+Defensive abilities: freedom, sacred grace, uncanny dodge, unearthly speed
 :::
 
 ### Offense

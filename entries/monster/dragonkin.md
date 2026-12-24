@@ -26,6 +26,7 @@ fortitude = "+12"
 reflex = "+9"
 will = "+8"
 melee = "mwk glaive +18/+13 (2d8+12/×3), bite +13 (1d8+4) or bite +18 (1d8+8), 2 claws +17 (1d6+8)"
+special_attacks = "breath weapon (30-ft. cone, 9d6 fire damage, Reflex DC 20 half, usable every 1d4 rounds)"
 special_qualities = "rider bond"
 abilities = ["26", "15", "20", "11", "12", "17"]
 +++
@@ -62,7 +63,7 @@ Immune: fire, paralysis, sleep
 
 ::: statblock
 Speed: 40 ft., fly 120 ft. (good)
-Br Weap: 30-ft. cone, 9d6 fire damage, Reflex DC 20 half, usable every 1d4 rounds
+Spec Att: breath weapon (30-ft. cone, 9d6 fire damage, Reflex DC 20 half, usable every 1d4 rounds)
 Melee: mwk glaive +18/+13 (2d8+12/×3), bite +13 (1d8+4) or bite +18 (1d8+8), 2 claws +17 (1d6+8)
 Reach: 10
 Reach P: 15 ft. with glaive

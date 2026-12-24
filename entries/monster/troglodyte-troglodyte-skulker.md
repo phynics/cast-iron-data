@@ -25,6 +25,7 @@ reflex = "+4"
 will = "+1"
 melee = "mwk club +6 (1d6+3), bite +0 (1d4+1), claw +0 (1d4+1) or bite +5 (1d4+3), 2 claws +5 (1d4+3)"
 ranged = "javelin +3 (1d6+3)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "rogue talents (fast stealth), trapfinding +1"
 abilities = ["16", "13", "16", "8", "13", "9"]
 +++
@@ -58,7 +59,7 @@ Hit points: 30 (4d8+12)
 Fort: +6
 Ref: +4
 Will: +1
-Evasion: present
+Defensive abilities: evasion
 :::
 
 ### Offense
@@ -67,7 +68,7 @@ Evasion: present
 Speed: 30 ft.
 Melee: mwk club +6 (1d6+3), bite +0 (1d4+1), claw +0 (1d4+1) or bite +5 (1d4+3), 2 claws +5 (1d4+3)
 Ranged: javelin +3 (1d6+3)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ### Statistics

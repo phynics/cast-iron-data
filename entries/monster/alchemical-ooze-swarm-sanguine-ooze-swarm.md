@@ -23,7 +23,7 @@ fortitude = "+3"
 reflex = "-5"
 will = "-5"
 melee = "swarm (1 plus viscous)"
-special_attacks = "euphoric slime~viscous (DC 13)"
+special_attacks = "distraction (DC 13)~euphoric slime~viscous (DC 13)"
 abilities = ["12", "1", "16", "-", "1", "1"]
 +++
 
@@ -32,7 +32,6 @@ other and separating in a riot of oozing momentum._
 
 ::: statblock
 Challenge rating: 1/3
-blindsight: 60
 Initiative: -5
 Alignment: Neutral
 Type: ooze
@@ -40,6 +39,7 @@ Perception: -5
 Subtype: Swarm
 Size: tiny
 Experience points: 135
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -55,18 +55,17 @@ Ref: -5
 Will: -5
 Immune: [ooze traits](ref/umr/ooze-traits), swarm traits
 Resist: fire 5
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft., climb 10 ft., swim 10 ft.
-Distraction: 13
 Melee: swarm (1 plus viscous)
 Reach: 0
 Space: 10
-Spec Att: euphoric slime, viscous (DC 13)
+Spec Att: distraction (DC 13), euphoric slime, viscous (DC 13)
 :::
 
 ### Statistics

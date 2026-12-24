@@ -18,12 +18,12 @@ subtypes = ["chaotic", "evil", "Great Old One"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "48/37/31"
-hp = "731~34d8+578"
+hp = "731 (34d8+578); fast healing 25"
 fortitude = "+28"
 reflex = "+27"
 will = "+29"
 melee = "4 tattered lash +41 (2d8+7 plus bleed)"
-special_attacks = "fulvous dreams~reveal visage,~Yellow Sign"
+special_attacks = "bleed (1d6)~fulvous dreams~mythic power (10/day, surge +1d12)~reveal visage~sneak attack +10d6~Yellow Sign"
 special_qualities = "otherworldly insight"
 abilities = ["24", "43", "44", "35", "31", "36"]
 +++
@@ -51,13 +51,12 @@ Armor class: 48
 Touch: 37
 Flat-footed: 31
 AC modifiers: +16 Dex, +1 dodge, +10 insight, +11 natural
-Hit points: 731 (34d8+578)
+Hit points: 731 (34d8+578); [fast healing](ref/umr/fast-healing) 25
 Fort: +28
 Ref: +27
 Will: +29
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, immortality, insanity (DC 40)
 Dr: 15/epic and lawful
-Fh: 25
 Immune: ability damage, ability drain, aging, cold, death effects, disease, energy drain, mind-affecting effects, paralysis, petrification, sonic
 Resist: acid 30, electricity 30, fire 30
 Sr: 40
@@ -66,15 +65,11 @@ Sr: 40
 ### Offense
 
 ::: statblock
-Speed: 80 ft.
-Bleed: 1d6
-M Power: 10/day, surge +1d12
+Speed: 80 ft.; _[air walk](ref/spell/air-walk)_
 Melee: 4 tattered lash +41 (2d8+7 plus bleed)
 Reach: 40
-Sneak: +10d6
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 5
-Spec Att: fulvous dreams, reveal visage,, Yellow Sign
+Spec Att: bleed (1d6), fulvous dreams, mythic power (10/day, surge +1d12), reveal visage, sneak attack +10d6, Yellow Sign
 :::
 
 ::: statblock
@@ -97,7 +92,7 @@ Combat maneuver defense: 69 (can't be tripped)
 Feats: Agile Maneuvers, Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Greater Feint, Greater Vital Strike, Improved Critical (tattered lash), Improved Feint, Improved Vital Strike, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind), Spring Attack, Staggering Critical, Vital Strike, Weapon Finesse, Whirlwind Attack
 Skills: Acrobatics +53 (+73 when jumping), Bluff +47, Disguise +47, Intimidate +50, Knowledge (arcana, geography, history, local) +46, Knowledge (nobility) +49, Perception +47, Perform (act) +47, Sense Motive +44, Sleight of Hand +50, Spellcraft +49, Stealth +53, Use Magic Device +47
 Racial Modifiers: +20 Acrobatics when jumping
-Languages: xAk; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
+Languages: Aklo; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
 Special qualities: otherworldly insight
 Faith: Hastur
 :::

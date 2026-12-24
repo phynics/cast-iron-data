@@ -24,6 +24,7 @@ fortitude = "+5"
 reflex = "+2"
 will = "+1"
 melee = "2 claws +4 (1d4+2 plus grab)"
+special_attacks = "constrict (1d4+2)"
 special_qualities = "water dependency"
 abilities = ["15", "13", "14", "-", "10", "2"]
 +++
@@ -60,7 +61,7 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 30 ft., swim 20 ft.
-Constrict: 1d4+2
+Spec Att: constrict (1d4+2)
 Melee: 2 claws +4 (1d4+2 plus [grab](ref/umr/grab))
 :::
 

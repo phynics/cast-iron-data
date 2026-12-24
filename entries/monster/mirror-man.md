@@ -18,12 +18,13 @@ creature_type = "construct"
 size = "medium"
 alignment = "neutral evil"
 ac = "18/17/11"
-hp = "53~6d10+20"
+hp = "53 (6d10+20); fast healing 2"
 fortitude = "+2"
 reflex = "+8"
 will = "+4"
 melee = "+1 longsword +10/+5 (1d8+4/19-20)"
 ranged = "dagger +12/+7 (1d4+3/19-20)"
+special_attacks = "sneak attack +2d6"
 special_qualities = "alert master, mirror sight, scrying focus, soul mirror"
 abilities = ["16", "23", "-", "15", "15", "12"]
 +++
@@ -33,13 +34,12 @@ revealed - nothing but a featureless mirror, reflecting a hard, cold world._
 
 ::: statblock
 Challenge rating: 5
-blindsight: 60
 Type: construct
 Initiative: +6
 Size: medium
 Alignment: Neutral evil
 Perception: +12
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 60 ft., Darkvision 60 ft., Low-light vision
 Experience points: 1,600
 :::
 
@@ -50,12 +50,11 @@ Armor class: 18
 Touch: 17
 Flat-footed: 11
 AC modifiers: +6 Dex, +1 dodge, +1 natural
-Hit points: 53 (6d10+20)
+Hit points: 53 (6d10+20); [fast healing](ref/umr/fast-healing) 2
 Fort: +2
 Ref: +8
 Will: +4
 Dr: 5/bludgeoning
-Fh: 2
 Immune: blindness, gaze attacks, illusions of the pattern subschool, [construct traits](ref/umr/construct-traits)
 Weaknesses: susceptible to mind-affecting effects
 :::
@@ -66,7 +65,7 @@ Weaknesses: susceptible to mind-affecting effects
 Speed: 30 ft.
 Melee: +1 longsword +10/+5 (1d8+4/19-20)
 Ranged: dagger +12/+7 (1d4+3/19-20)
-Sneak: +2d6
+Spec Att: sneak attack +2d6
 :::
 
 ::: statblock

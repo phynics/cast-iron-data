@@ -18,11 +18,12 @@ creature_type = "magical beast"
 size = "huge"
 alignment = "neutral"
 ac = "15/9/14"
-hp = "47~5d10+20"
+hp = "47 (5d10+20); fast healing 5"
 fortitude = "+8"
 reflex = "+7"
 will = "+3"
 melee = "5 bites +6 (1d8+3)"
+special_attacks = "pounce"
 special_qualities = "hydra traits, regenerate head"
 abilities = ["17", "12", "18", "2", "11", "9"]
 +++
@@ -47,11 +48,10 @@ Armor class: 15
 Touch: 9
 Flat-footed: 14
 AC modifiers: +1 Dex, +6 natural, -2 size
-Hit points: 47 (5d10+20)
+Hit points: 47 (5d10+20); [fast healing](ref/umr/fast-healing) 5
 Fort: +8
 Ref: +7
 Will: +3
-Fh: 5
 :::
 
 ### Offense
@@ -59,7 +59,7 @@ Fh: 5
 ::: statblock
 Speed: 20 ft., swim 20 ft.
 Melee: 5 bites +6 (1d8+3)
-Pounce: present
+Spec Att: pounce
 Reach: 10
 Space: 15
 :::

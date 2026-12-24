@@ -23,7 +23,7 @@ fortitude = "+10"
 reflex = "+10"
 will = "+6"
 melee = "bite +15 (2d6+7 plus grab), 2 claws +16 (1d8+7 plus 1d6 bleed and grab)"
-special_attacks = "murderous claws"
+special_attacks = "murderous claws~pounce~rake (2 claws +16, 1d8+7 plus 1d6 bleed)"
 special_qualities = "creature of the night, focus of hate, jungle stealth"
 abilities = ["24", "18", "18", "3", "13", "11"]
 +++
@@ -62,11 +62,9 @@ Weaknesses: sunlight powerlessness (affected by daylight)
 ::: statblock
 Speed: 40 ft.
 Melee: bite +15 (2d6+7 plus [grab](ref/umr/grab)), 2 claws +16 (1d8+7 plus 1d6 bleed and grab)
-Pounce: present
-Rake: 2 claws +16, 1d8+7 plus 1d6 bleed
 Reach: 5
 Space: 10
-Spec Att: murderous claws
+Spec Att: murderous claws, pounce, rake (2 claws +16, 1d8+7 plus 1d6 bleed)
 :::
 
 ::: statblock

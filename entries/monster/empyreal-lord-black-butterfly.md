@@ -18,7 +18,7 @@ subtypes = ["azata", "chaotic", "extraplanar", "good"]
 size = "large"
 alignment = "chaotic good"
 ac = "46/34/31"
-hp = "676~33d10+495"
+hp = "676 (33d10+495); regeneration 30 (deific or mythic)"
 fortitude = "+26"
 reflex = "+33"
 will = "+28; +8 vs. mind-affecting effects"
@@ -35,13 +35,12 @@ with twinkling stars._
 ::: statblock
 Challenge rating: 28
 aura: primal aura (30 ft.)
-blindsense: 60
 Alignment: Chaotic good
 Initiative: +19
 Size: large
 Type: outsider
 Perception: +50
-Senses: Darkvision 60 ft., Detect aberration, Detect evil, Detect law, Low-light vision, See in darkness, True seeing
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect aberration, Detect evil, Detect law, Low-light vision, See in darkness, True seeing
 Subtype: Azata, Chaotic, Extraplanar, Good
 Experience points: 4,915,200
 :::
@@ -53,14 +52,13 @@ Armor class: 46
 Touch: 34
 Flat-footed: 31
 AC modifiers: +4 armor, +15 Dex, +10 insight, +8 natural, -1 size
-Hit points: 676 (33d10+495)
+Hit points: 676 (33d10+495); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +26
 Ref: +33
 Will: +28; +8 vs. mind-affecting effects
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic and evil
 Immune: ability damage, ability drain, charm effects, cold, compulsion effects, death effects, electricity, energy drain, petrification
-Regen: 30 (deific or mythic)
 Resist: fire 30, sonic 30
 Sr: 39
 :::

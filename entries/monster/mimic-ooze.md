@@ -23,8 +23,9 @@ fortitude = "+7"
 reflex = "+11"
 will = "-1"
 melee = "2 touches +12 (5d6 acid plus grab)"
-special_attacks = "enshroud~hypnotic flow"
-abilities = ["10", "24", "16", "1", "1", "14"]
+special_attacks = "enshroud~grab (Large)~hypnotic flow"
+special_qualities = "floating, pool"
+abilities = ["10", "24", "16", "1", "1", "13"]
 +++
 
 _The body of this humanoid-shaped ooze is composed of an oily, black liquid. Its body ripples as it
@@ -32,13 +33,13 @@ moves, and tendrils of hair flow around its expressionless face._
 
 ::: statblock
 Challenge rating: 9
-blindsight: 60
 Alignment: Chaotic neutral
 Initiative: +11
 Size: medium
 Type: ooze
 Perception: -5
 Experience points: 6,400
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -59,20 +60,20 @@ Immune: acid, mind-affecting effects, [ooze traits](ref/umr/ooze-traits), pierci
 
 ::: statblock
 Speed: 30 ft., climb 10 ft.
-Grab: Large
 Melee: 2 touches +12 (5d6 acid plus grab)
-Spec Att: enshroud, hypnotic flow
+Spec Att: enshroud, grab (Large), hypnotic flow
 :::
 
 ### Statistics
 
 ::: statblock
-Ability scores: Str 10, Dex 24, Con 16, Int 1, Wis 1, Cha 14
+Ability scores: Str 10, Dex 24, Con 16, Int 1, Wis 1, Cha 13
 Base attack bonus: +10
 Combat maneuver bonus: +17 (+21 grapple)
 Combat maneuver defense: 28 (can't be tripped)
 Feats: Agile Maneuvers, Combat Reflexes, Dodge, Improved Initiative, Step Up, Strike Back, Weapon Finesse
 Skills: Climb +15, Stealth +14
+Special qualities: floating, pool
 :::
 
 ### Ecology

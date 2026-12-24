@@ -36,8 +36,7 @@ Size: diminutive
 Initiative: +0
 Alignment: Neutral
 Perception: +0
-Senses: Low-light vision
-tremorsense: 15
+Senses: Low-light vision, Tremorsense 15 ft.
 Experience points: 50
 :::
 

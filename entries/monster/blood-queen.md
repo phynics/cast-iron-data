@@ -19,12 +19,12 @@ subtypes = ["native"]
 size = "gargantuan"
 alignment = "chaotic evil"
 ac = "38/6/38"
-hp = "471~23d10+345"
+hp = "471 (23d10+345); regeneration 10 (good)"
 fortitude = "+28"
 reflex = "+9"
 will = "+24"
 melee = "bite +29 (2d6+10), 5 stings +29 (2d6+10/19-20 plus 2d6 electricity), 6 tentacles +24 (2d8+5/19-20 plus grab)"
-special_attacks = "horrifying bellow~unholy gestation"
+special_attacks = "horrifying bellow~swallow whole (15d6 acid damage, AC 26, 47 hp)~unholy gestation"
 special_qualities = "blood link"
 abilities = ["30", "11", "40", "20", "29", "37"]
 +++
@@ -35,13 +35,12 @@ arch from its hindquarters._
 
 ::: statblock
 Challenge rating: 23
-blindsight: 120
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +4
 Type: outsider
 Perception: +39
-Senses: Surrogate senses
+Senses: Blindsight 120 ft., Surrogate senses
 Subtype: Native
 Experience points: 819,200
 :::
@@ -53,13 +52,12 @@ Armor class: 38
 Touch: 6
 Flat-footed: 38
 AC modifiers: +32 natural, -4 size
-Hit points: 471 (23d10+345)
+Hit points: 471 (23d10+345); [regeneration](ref/umr/regeneration) 10 (good)
 Fort: +28
 Ref: +9
 Will: +24
 Dr: 15/epic and lawful
 Immune: disease, electricity, mind-affecting effects, poison, sonic
-Regen: 10 (good)
 Sr: 34
 :::
 
@@ -70,8 +68,7 @@ Speed: 10 ft.
 Melee: bite +29 (2d6+10), 5 stings +29 (2d6+10/19-20 plus 2d6 electricity), 6 tentacles +24 (2d8+5/19-20 plus [grab](ref/umr/grab))
 Reach: 20
 Space: 20
-Spec Att: horrifying bellow, unholy gestation
-Swallow: 15d6 acid damage, AC 26, 47 hp
+Spec Att: horrifying bellow, swallow whole (15d6 acid damage, AC 26, 47 hp), unholy gestation
 :::
 
 ::: statblock

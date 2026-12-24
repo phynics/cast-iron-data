@@ -18,11 +18,12 @@ subtypes = ["elemental", "extraplanar", "mythic", "water"]
 size = "huge"
 alignment = "neutral"
 ac = "32/14/26"
-hp = "238~17d10+145"
+hp = "238 (17d10+145); fast healing 5"
 fortitude = "+12"
 reflex = "+18"
 will = "+18"
 melee = "4 slams +24 (2d6+9)"
+special_attacks = "capsize~mythic power (6/day, surge +1d8)"
 special_qualities = "alter luck, bonded harbor, boon, liquid form"
 abilities = ["28", "23", "20", "19", "22", "25"]
 +++
@@ -52,13 +53,12 @@ Armor class: 32
 Touch: 14
 Flat-footed: 26
 AC modifiers: +6 Dex, +18 natural, -2 size
-Hit points: 238 (17d10+145)
+Hit points: 238 (17d10+145); [fast healing](ref/umr/fast-healing) 5
 Fort: +12
 Ref: +18
 Will: +18
 Defensive abilities: transparency
 Dr: 10/epic
-Fh: 5
 Immune: elemental traits
 Resist: acid 20, cold 20
 :::
@@ -67,8 +67,7 @@ Resist: acid 20, cold 20
 
 ::: statblock
 Speed: 40 ft., swim 60 ft.
-Capsize: present
-M Power: 6/day, surge +1d8
+Spec Att: capsize, mythic power (6/day, surge +1d8)
 Melee: 4 slams +24 (2d6+9)
 Reach: 15
 Space: 15

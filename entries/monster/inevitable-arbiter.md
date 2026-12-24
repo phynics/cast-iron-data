@@ -18,7 +18,7 @@ subtypes = ["extraplanar", "inevitable", "lawful"]
 size = "tiny"
 alignment = "lawful neutral"
 ac = "16/15/13"
-hp = "15~2d10+4"
+hp = "15 (2d10+4); regeneration 2 (chaotic)"
 fortitude = "+5"
 reflex = "+3"
 will = "+3"
@@ -50,12 +50,11 @@ Armor class: 16
 Touch: 15
 Flat-footed: 13
 AC modifiers: +3 Dex, +1 natural, +2 size
-Hit points: 15 (2d10+4)
+Hit points: 15 (2d10+4); [regeneration](ref/umr/regeneration) 2 (chaotic)
 Fort: +5
 Ref: +3
 Will: +3
 Defensive abilities: constant vigilance, constructed
-Regen: 2 (chaotic)
 Sr: 13
 :::
 

@@ -19,7 +19,7 @@ subtypes = ["aquatic"]
 size = "medium"
 alignment = "lawful evil"
 ac = "22/13/19"
-hp = "52~2d10+6d8+14~8"
+hp = "52 (8 HD; 2d10+6d8+14)"
 fortitude = "+6"
 reflex = "+12"
 will = "+8"
@@ -37,13 +37,12 @@ piscine head features a toothy maw._
 
 ::: statblock
 Challenge rating: 7
-blindsense: 30
 Initiative: +3
 Alignment: Lawful evil
 Size: medium
 Type: Monstrous humanoid
 Perception: +13
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Aquatic
 Experience points: 3,200
 :::
@@ -55,13 +54,11 @@ Armor class: 22
 Touch: 13
 Flat-footed: 19
 AC modifiers: +3 armor, +3 Dex, +5 natural, +1 shield
-Hit points: 52 (2d10+6d8+14\~8)
+Hit points: 52 (8 HD; 2d10+6d8+14)
 Fort: +6
 Ref: +12
 Will: +8
-Evasion: present
-Trap S: +2
-Uncanny dodge: present
+Defensive abilities: evasion, trap sense +2, uncanny dodge
 Weaknesses: [light blindness](ref/umr/light-blindness)
 :::
 

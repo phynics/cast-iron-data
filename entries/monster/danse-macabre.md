@@ -39,10 +39,9 @@ Challenge rating: 14
 aura: dance of death (40 ft., DC 27)
 Initiative: +13
 Size: large
-lifesense: 60
 Alignment: Neutral evil
 Perception: +29
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense 60 ft.
 Subtype: Incorporeal
 Type: undead
 Experience points: 38,400
@@ -59,10 +58,8 @@ Hit points: 203 (14d8+140)
 Fort: +14
 Ref: +13
 Will: +17
-Chan Res: +4
-Defensive abilities: deathless
+Defensive abilities: incorporeal, deathless, channel resistance +4
 Immune: cold, [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 Sr: 25
 :::
 

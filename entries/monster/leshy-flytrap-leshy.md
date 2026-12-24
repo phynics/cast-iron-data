@@ -25,7 +25,7 @@ reflex = "+4"
 will = "+4"
 melee = "bite +7 (1d4+1 plus 1d4 acid and digest), 2 flytrap hands +7 (1d3+1 plus 1d3 acid and digest)"
 ranged = "acidic spittle +7 (1d4 acid and digest)"
-special_attacks = "digest"
+special_attacks = "digest~sneak attack +1d6"
 special_qualities = "amalgam, change shape (small flytrap; tree shape), verdant burst"
 abilities = ["12", "15", "14", "10", "15", "15"]
 +++
@@ -66,8 +66,7 @@ Resist: fire 5
 Speed: 20 ft.
 Melee: bite +7 (1d4+1 plus 1d4 acid and digest), 2 flytrap hands +7 (1d3+1 plus 1d3 acid and digest)
 Ranged: acidic spittle +7 (1d4 acid and digest)
-Sneak: +1d6
-Spec Att: digest
+Spec Att: digest, sneak attack +1d6
 :::
 
 ::: statblock

@@ -24,7 +24,7 @@ fortitude = "+16"
 reflex = "+17"
 will = "+20"
 melee = "bite +29 (2d6+13/19-20 plus 2d6 negative energy and energy drain), 2 claws +29 (1d10+13/19-20 plus 2d6 negative energy and energy drain)"
-special_attacks = "bone swarm~spawn skeleton~splintered ground"
+special_attacks = "bone swarm~energy drain (2 levels, DC 30)~spawn skeleton~splintered ground"
 abilities = ["36", "25", "-", "13", "23", "26"]
 +++
 
@@ -54,7 +54,7 @@ Hit points: 300 (24d8+192)
 Fort: +16
 Ref: +17
 Will: +20
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 15/bludgeoning
 Immune: cold, [undead traits](ref/umr/undead-traits)
 :::
@@ -63,11 +63,10 @@ Immune: cold, [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 40 ft., fly 80 ft. (good)
-E Drain: 2 levels, DC 30
 Melee: bite +29 (2d6+13/19-20 plus 2d6 negative energy and energy drain), 2 claws +29 (1d10+13/19-20 plus 2d6 negative energy and energy drain)
 Reach: 15
 Space: 15
-Spec Att: bone swarm, spawn skeleton, splintered ground
+Spec Att: bone swarm, energy drain (2 levels, DC 30), spawn skeleton, splintered ground
 :::
 
 ::: statblock

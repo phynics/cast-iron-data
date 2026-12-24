@@ -53,6 +53,7 @@ Fort: +3
 Ref: +5
 Will: +1
 Defensive abilities: drift
+Weaknesses: drift
 :::
 
 ### Offense

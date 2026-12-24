@@ -31,13 +31,13 @@ _Two slimy tentacles protrude from the sides of this brain-shaped mass of quiver
 ::: statblock
 Challenge rating: 7
 aura: psychic noise (10 ft., DC 19)
-blindsight: 60
 Initiative: +6
 Alignment: Neutral evil
 Type: ooze
 Perception: +11
 Size: tiny
 Experience points: 3,200
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -51,8 +51,7 @@ Hit points: 75 (10d8+30)
 Fort: +6
 Ref: +9
 Will: +6
-Defensive abilities: prescience
-Evasion: present
+Defensive abilities: evasion, prescience
 Immune: [ooze traits](ref/umr/ooze-traits)
 :::
 

@@ -26,6 +26,7 @@ fortitude = "+5"
 reflex = "+5"
 will = "+8"
 melee = "bite +15 (2d8+12)"
+special_attacks = "web (+9 ranged, DC 15, 11 hp)"
 special_qualities = "compression"
 abilities = ["26", "14", "-", "7", "13", "15"]
 +++
@@ -66,7 +67,7 @@ Speed: 30 ft., climb 20 ft.
 Melee: bite +15 (2d8+12)
 Reach: 10
 Space: 10
-Web: +9 ranged, DC 15, 11 hp
+Spec Att: web (+9 ranged, DC 15, 11 hp)
 :::
 
 ### Statistics

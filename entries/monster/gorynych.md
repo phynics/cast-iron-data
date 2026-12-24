@@ -18,11 +18,12 @@ creature_type = "dragon"
 size = "huge"
 alignment = "chaotic evil"
 ac = "28/10/26"
-hp = "212~17d12+102"
+hp = "212 (17d12+102); regeneration 5 (acid)"
 fortitude = "+16"
 reflex = "+14"
 will = "+15"
 melee = "3 bites +24 (2d8+8), 2 claws +23 (1d8+8)"
+special_attacks = "breath weapon (40-ft. cone, 5d6 fire, Reflex DC 24 half, usable every 1d4 rounds)"
 special_qualities = "multi-headed"
 abilities = ["27", "15", "22", "12", "17", "18"]
 +++
@@ -48,13 +49,12 @@ Armor class: 28
 Touch: 10
 Flat-footed: 26
 AC modifiers: +2 Dex, +18 natural, -2 size
-Hit points: 212 (17d12+102)
+Hit points: 212 (17d12+102); [regeneration](ref/umr/regeneration) 5 (acid)
 Fort: +16
 Ref: +14
 Will: +15
 Dr: 10/lawful
 Immune: fire, paralysis, poison, sleep
-Regen: 5 (acid)
 Sr: 26
 :::
 
@@ -62,7 +62,7 @@ Sr: 26
 
 ::: statblock
 Speed: 30 ft., swim 50 ft., fly 100 ft. (poor)
-Br Weap: 40-ft. cone, 5d6 fire, Reflex DC 24 for half, usable every 1d4 rounds
+Spec Att: breath weapon (40-ft. cone, 5d6 fire, Reflex DC 24 half, usable every 1d4 rounds)
 Melee: 3 bites +24 (2d8+8), 2 claws +23 (1d8+8)
 Reach: 10
 Reach P: 20 ft. with bite

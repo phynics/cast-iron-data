@@ -35,12 +35,11 @@ material._
 
 ::: statblock
 Challenge rating: 1
-blindsense: 60
 Initiative: +6
 Alignment: Neutral
 Type: outsider
 Perception: +5
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Size: small
 Subtype: Aether, Elemental, Extraplanar
 Experience points: 400
@@ -126,13 +125,12 @@ Plane near the borders of the Elemental Planes.
 
 ::: statblock
 Challenge rating: 3
-blindsense: 60
 Initiative: +8
 Size: medium
 Alignment: Neutral
 Type: outsider
 Perception: +7
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Aether, Elemental, Extraplanar
 Experience points: 800
 :::
@@ -182,13 +180,12 @@ Bonus feat.
 
 ::: statblock
 Challenge rating: 5
-blindsense: 60
 Initiative: +11
 Size: large
 Alignment: Neutral
 Type: outsider
 Perception: +11
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Aether, Elemental, Extraplanar
 Experience points: 1,600
 :::
@@ -241,13 +238,12 @@ Bonus feat.
 
 ::: statblock
 Challenge rating: 7
-blindsense: 60
 Size: huge
 Initiative: +13
 Alignment: Neutral
 Type: outsider
 Perception: +13
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Aether, Elemental, Extraplanar
 Experience points: 3,200
 :::
@@ -300,13 +296,12 @@ Bonus feat.
 
 ::: statblock
 Challenge rating: 9
-blindsense: 60
 Size: huge
 Initiative: +14
 Alignment: Neutral
 Type: outsider
 Perception: +16
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Aether, Elemental, Extraplanar
 Experience points: 6,400
 :::
@@ -359,13 +354,12 @@ Bonus feat.
 
 ::: statblock
 Challenge rating: 11
-blindsense: 60
 Size: huge
 Initiative: +15
 Alignment: Neutral
 Type: outsider
 Perception: +19
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Aether, Elemental, Extraplanar
 Experience points: 12,800
 :::

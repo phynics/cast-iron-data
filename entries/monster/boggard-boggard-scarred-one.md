@@ -19,7 +19,7 @@ subtypes = ["boggard"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "14/7/14"
-hp = "86~3d8+4d12+42~7"
+hp = "86 (7 HD; 3d8+4d12+42)"
 fortitude = "+13"
 reflex = "+3"
 will = "+5; +3 vs. magic"
@@ -51,12 +51,11 @@ Armor class: 14
 Touch: 7
 Flat-footed: 14
 AC modifiers: +4 armor, -1 Dex, +3 natural, -2 rage
-Hit points: 86 (3d8+4d12+42\~7)
+Hit points: 86 (7 HD; 3d8+4d12+42)
 Fort: +13
 Ref: +3
 Will: +5; +3 vs. magic
-Trap S: +1
-Uncanny dodge: present
+Defensive abilities: uncanny dodge, trap sense +1
 :::
 
 ### Offense

@@ -24,7 +24,7 @@ fortitude = "+11"
 reflex = "+8"
 will = "+8"
 melee = "bite +15 (2d6+9/19-20 plus 1d10 electricity), tail slap +9 (1d8+3 plus push)"
-special_attacks = "dazzling emergence~sandstorm breath~savage bite"
+special_attacks = "dazzling emergence~push (tail slap, 10 ft.)~sandstorm breath~savage bite"
 special_qualities = "speed surge"
 abilities = ["22", "15", "21", "8", "11", "12"]
 +++
@@ -39,9 +39,8 @@ Initiative: +6
 Size: large
 Alignment: Neutral evil
 Perception: +12
-Senses: Darkvision 60 ft., Low-light vision, Scent
+Senses: Darkvision 60 ft., Low-light vision, Scent, Tremorsense 30 ft.
 Subtype: Earth
-tremorsense: 30
 Experience points: 4,800
 :::
 
@@ -65,10 +64,9 @@ Resist: electricity 20
 ::: statblock
 Speed: 30 ft., burrow 20 ft., fly 60 ft. (average)
 Melee: bite +15 (2d6+9/19-20 plus 1d10 electricity), tail slap +9 (1d8+3 plus push)
-Push: tail slap, 10 ft.
 Reach: 10
 Space: 10
-Spec Att: dazzling emergence, sandstorm breath, savage bite
+Spec Att: dazzling emergence, push (tail slap, 10 ft.), sandstorm breath, savage bite
 :::
 
 ### Statistics

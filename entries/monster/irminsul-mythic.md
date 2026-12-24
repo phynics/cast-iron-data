@@ -18,11 +18,12 @@ subtypes = ["extraplanar", "mythic"]
 size = "gargantuan"
 alignment = "chaotic neutral"
 ac = "33/4/33"
-hp = "301~14d8+238"
+hp = "301 (14d8+238); regeneration 10 (cold iron)"
 fortitude = "+22"
 reflex = "+2"
 will = "+15"
 melee = "4 slams +14 (5d6+12)"
+special_attacks = "mythic power (7/day, surge +1d10)"
 special_qualities = "planar portal"
 abilities = ["27", "6", "32", "23", "28", "23"]
 +++
@@ -35,15 +36,14 @@ destination._
 ::: statblock
 Challenge rating: 17
 Mythic rank: 7
-blindsight: 120
 Alignment: Chaotic neutral
 Size: gargantuan
 Initiative: -2
 Perception: +32
 Type: plant
 Subtype: Extraplanar, Mythic
-tremorsense: 100
 Experience points: 102,400
+Senses: Blindsight 120 ft., Tremorsense 100 ft.
 :::
 
 ### Defense
@@ -53,13 +53,12 @@ Armor class: 33
 Touch: 4
 Flat-footed: 33
 AC modifiers: -2 Dex, +29 natural, -4 size
-Hit points: 301 (14d8+238)
+Hit points: 301 (14d8+238); [regeneration](ref/umr/regeneration) 10 (cold iron)
 Fort: +22
 Ref: +2
 Will: +15
 Dr: 10/epic
 Immune: cold, sonic, [plant traits](ref/umr/plant-traits)
-Regen: 10 (cold iron)
 Sr: 25
 :::
 
@@ -67,7 +66,7 @@ Sr: 25
 
 ::: statblock
 Speed: 10 ft.
-M Power: 7/day, surge +1d10
+Spec Att: mythic power (7/day, surge +1d10)
 Melee: 4 slams +14 (5d6+12)
 Reach: 20
 Space: 20

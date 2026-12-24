@@ -22,12 +22,12 @@ subtypes = ["div", "evil", "extraplanar"]
 size = "huge"
 alignment = "neutral evil"
 ac = "46/21/37"
-hp = "610~33d10+429"
+hp = "610 (33d10+429); regeneration 20 (mythic and epic or good)"
 fortitude = "+24"
 reflex = "+26"
 will = "+25"
 melee = "Ahriman's scourge +47/+42/+37/+32 (3d6+16/19-20/×3), bite +45 (3d6+8/19-20 plus grab and bottomless maw), claw +45 (1d8+8), gore +45 (2d6+8 plus crown of fourfold curses), 2 talons +45 (1d8+8)"
-special_attacks = "bottomless maw~consume essence~shake faith~symbolic prison"
+special_attacks = "bleed (2d6)~bottomless maw~consume essence~pounce~rend (2 claws, 1d8+24)~shake faith~symbolic prison"
 special_qualities = "Ahriman's scourge, Lord of All Divs, slaughtered slave"
 abilities = ["43", "26", "36", "19", "24", "35"]
 +++
@@ -55,14 +55,13 @@ Armor class: 46
 Touch: 21
 Flat-footed: 37
 AC modifiers: +8 Dex, +1 dodge, +15 natural, +14 profane, -2 size
-Hit points: 610 (33d10+429)
+Hit points: 610 (33d10+429); [regeneration](ref/umr/regeneration) 20 (mythic and epic or good)
 Fort: +24
 Ref: +26
 Will: +25
 Defensive abilities: freeing chains, skin of serpents
 Dr: 20/cold iron, epic, and good
 Immune: ability damage and drain, charm and compulsion effects, death effects, energy drain, fire, petrification, poison
-Regen: 20 (mythic and epic or good)
 Resist: acid 30, electricity 30
 Sr: 37 (41 vs. good)
 :::
@@ -71,14 +70,11 @@ Sr: 37 (41 vs. good)
 
 ::: statblock
 Speed: 40 ft., fly 60 ft. (perfect)
-Bleed: 2d6
 Melee: Ahriman's scourge +47/+42/+37/+32 (3d6+16/19-20/×3), bite +45 (3d6+8/19-20 plus [grab](ref/umr/grab) and bottomless maw), claw +45 (1d8+8), gore +45 (2d6+8 plus crown of fourfold curses), 2 talons +45 (1d8+8)
-Pounce: present
 Reach: 10
 Reach P: 15 ft. with Ahriman's scourge
-Rend: 2 claws, 1d8+24
 Space: 15
-Spec Att: bottomless maw, consume essence, shake faith, symbolic prison
+Spec Att: bleed (2d6), bottomless maw, consume essence, pounce, rend (2 claws, 1d8+24), shake faith, symbolic prison
 :::
 
 ::: statblock

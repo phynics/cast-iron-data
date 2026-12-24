@@ -37,10 +37,9 @@ Challenge rating: 10
 Type: dragon
 Initiative: +6
 Size: large
-lifesense: 60
 Alignment: Neutral
 Perception: +17
-Senses: Darkvision 60 ft., Low-light vision, Scent
+Senses: Darkvision 60 ft., Lifesense 60 ft., Low-light vision, Scent
 Subtype: Aether
 Experience points: 9,600
 :::

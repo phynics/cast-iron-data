@@ -21,7 +21,7 @@ creature_type = "plant"
 size = "small"
 alignment = "neutral evil"
 ac = "15/15/11"
-hp = "30~4d8+12"
+hp = "30 (4d8+12); fast healing 2"
 fortitude = "+7"
 reflex = "+4"
 will = "+2"
@@ -51,12 +51,11 @@ Armor class: 15
 Touch: 15
 Flat-footed: 11
 AC modifiers: +3 Dex, +1 dodge, +1 size
-Hit points: 30 (4d8+12)
+Hit points: 30 (4d8+12); [fast healing](ref/umr/fast-healing) 2
 Fort: +7
 Ref: +4
 Will: +2
 Defensive abilities: avoidance
-Fh: 2
 Immune: cold, [plant traits](ref/umr/plant-traits)
 Resist: acid 10
 Sr: 14

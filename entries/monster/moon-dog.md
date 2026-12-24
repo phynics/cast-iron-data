@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+10"
 will = "+9"
 melee = "bite +17 (1d6+6 plus trip)"
-special_attacks = "bay (DC 19)~lunar light"
+special_attacks = "bay (DC 19)~lunar light~sneak attack +6d6"
 special_qualities = "lick, plane shift"
 abilities = ["18", "15", "19", "15", "16", "16"]
 +++
@@ -63,11 +63,9 @@ Sr: 20
 ### Offense
 
 ::: statblock
-Speed: 50 ft.
+Speed: 50 ft.; 30 ft. while on two legs
 Melee: bite +17 (1d6+6 plus [trip](ref/umr/trip))
-Sneak: +6d6
-Sp Extra: 30 ft. while on two legs
-Spec Att: bay (DC 19), lunar light
+Spec Att: bay (DC 19), lunar light, sneak attack +6d6
 :::
 
 ::: statblock

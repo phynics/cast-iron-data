@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+7"
 will = "+4"
 melee = "mandibles +14 (4d8+9/19-20 plus grab)"
-special_attacks = "death throes~scalding spray"
+special_attacks = "blood drain (1d2 Con)~constrict (4d8+9)~death throes~mythic power (3/day, surge +1d6)~scalding spray~trample (2d8+9, DC 21)"
 abilities = ["23", "6", "20", "2", "13", "5"]
 +++
 
@@ -57,7 +57,7 @@ Fort: +12
 Ref: +7
 Will: +4
 Dr: 5/epic
-Ferocity: present
+Defensive abilities: ferocity
 Immune: acid
 :::
 
@@ -65,14 +65,10 @@ Immune: acid
 
 ::: statblock
 Speed: 30 ft., burrow 20 ft., climb 20 ft.
-B Drain: 1d2 Con
-Constrict: 4d8+9
-M Power: 3/day, surge +1d6
 Melee: mandibles +14 (4d8+9/19-20 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: death throes, scalding spray
-Trample: 2d8+9, DC 21
+Spec Att: blood drain (1d2 Con), constrict (4d8+9), death throes, mythic power (3/day, surge +1d6), scalding spray, trample (2d8+9, DC 21)
 :::
 
 ### Statistics

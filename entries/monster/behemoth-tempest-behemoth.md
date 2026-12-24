@@ -19,13 +19,13 @@ subtypes = ["air", "behemoth"]
 size = "colossal"
 alignment = "neutral"
 ac = "40/8/34"
-hp = "445~33d10+264"
+hp = "445 (33d10+264); regeneration 20"
 fortitude = "+26"
 reflex = "+23"
 will = "+16"
 melee = "bite +41 (4d6+16/19-20 plus bleed), 2 talons +41 (2d8+16 plus bleed), wings +36 (8d8+8)"
 ranged = "6 scales +31 (1d10+16/19-20 plus bleed)"
-special_attacks = "gale~ruinous~thunderbolt"
+special_attacks = "bleed (2d6)~gale~ruinous~thunderbolt"
 abilities = ["43", "21", "26", "3", "16", "14"]
 +++
 
@@ -34,13 +34,12 @@ bird-like monstrosity._
 
 ::: statblock
 Challenge rating: 22
-blindsense: 60
 Size: colossal
 Initiative: +9
 Type: Magical beast
 Alignment: Neutral
 Perception: +31
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Air, Behemoth
 Experience points: 614,400
 :::
@@ -52,28 +51,26 @@ Armor class: 40
 Touch: 8
 Flat-footed: 34
 AC modifiers: +5 Dex, +1 dodge, +32 natural, -8 size
-Hit points: 445 (33d10+264)
+Hit points: 445 (33d10+264); [regeneration](ref/umr/regeneration) 20
 Fort: +26
 Ref: +23
 Will: +16
 Dr: 15/epic
 Immune: ability damage, aging, bleed, disease, electricity, energy drain, fire, mind-affecting effects, negative levels, paralysis, permanent wounds, petrification, poison, polymorph
-Regen: 20
 Sr: 33
-Unstop: present
-Vulner: [miracles](ref/spell/miracle) and [wishes](ref/spell/wish)
+Defensive abilities: unstoppable
+Weaknesses: vulnerable to [miracles](ref/spell/miracle) and [wishes](ref/spell/wish)
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., fly 200 ft. (good)
-Bleed: 2d6
 Melee: bite +41 (4d6+16/19-20 plus bleed), 2 talons +41 (2d8+16 plus bleed), wings +36 (8d8+8)
 Ranged: 6 scales +31 (1d10+16/19-20 plus bleed)
 Reach: 30
 Space: 30
-Spec Att: gale, ruinous, thunderbolt
+Spec Att: bleed (2d6), gale, ruinous, thunderbolt
 :::
 
 ::: statblock
@@ -90,7 +87,7 @@ Ability scores: Str 43, Dex 21, Con 26, Int 3, Wis 16, Cha 14
 Base attack bonus: +33
 Combat maneuver bonus: +57
 Combat maneuver defense: 73
-Feats: Combat Reflexes, Dodge, Flyby Attack, Greater Vital Strike, Hover, Improved Critical (feathers), Improved Critical (bite), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Stance, Mobility, Power Attack, Snatch, Vital Strike, Weapon Focus (feathers), Wind Stance
+Feats: Combat Reflexes, Dodge, Flyby Attack, Greater Vital Strike, Hover, Improved Critical (bite), Improved Critical (scales), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Stance, Mobility, Power Attack, Snatch, Vital Strike, Weapon Focus (scales), Wind Stance
 Skills: Fly +29, Perception +31, Stealth -7, Survival +15
 Racial Modifiers: +20 Fly, +10 Perception
 :::

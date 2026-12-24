@@ -19,13 +19,13 @@ subtypes = ["cold", "giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "35/15/31"
-hp = "328~14d8+9d10+216~23"
+hp = "328 (23 HD; 14d8+9d10+216)"
 fortitude = "+26"
 reflex = "+17"
 will = "+13"
 melee = "+1 warhammer +27/+22/+17/+12 (2d6+12/×3), +1 warhammer +27/+22/+17 (2d6+12/×3)"
 ranged = "rock +22 (1d8+16) or +1 warhammer +24/+19 (2d6+1/×3)"
-special_attacks = "combat style (two-weapon)"
+special_attacks = "combat style (two-weapon)~favored enemy (giants +2, humans +4)~rock throwing (120 ft.)"
 special_qualities = "favored terrain (cold +4, forest +2), hunter's bond (companions), swift tracker, track +4, wild empathy +9, woodland stride"
 abilities = ["32", "19", "27", "12", "12", "10"]
 +++
@@ -51,27 +51,24 @@ Armor class: 35
 Touch: 15
 Flat-footed: 31
 AC modifiers: +9 armor, +2 deflection, +4 Dex, +11 natural, -1 size
-Hit points: 328 (14d8+9d10+216\~23)
+Hit points: 328 (23 HD; 14d8+9d10+216)
 Fort: +26
 Ref: +17
 Will: +13
-Evasion: present
+Defensive abilities: evasion, rock catching
 Immune: cold
-Rock Ct: present
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft.
-Fav En: giants +2, humans +4
 Melee: +1 warhammer +27/+22/+17/+12 (2d6+12/×3), +1 warhammer +27/+22/+17 (2d6+12/×3)
 Ranged: rock +22 (1d8+16) or +1 warhammer +24/+19 (2d6+1/×3)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: combat style (two-weapon)
+Spec Att: combat style (two-weapon), favored enemy (giants +2, humans +4), rock throwing (120 ft.)
 :::
 
 ::: statblock

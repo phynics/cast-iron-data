@@ -24,7 +24,7 @@ fortitude = "+8"
 reflex = "+12"
 will = "+10"
 melee = "bite +16 (1d8+5), 4 claws +17 (1d6+5/19-20)"
-special_attacks = "entropic ruin~voidfury"
+special_attacks = "entropic ruin~pounce~voidfury"
 special_qualities = "bond of the void"
 abilities = ["21", "18", "19", "2", "14", "9"]
 +++
@@ -37,11 +37,10 @@ spiky, manyjointed legs bend in unsettling ways._
 Challenge rating: 9
 Initiative: +8
 Size: large
-Lifesense: present
 Alignment: Neutral evil
 Type: outsider
 Perception: +9
-Senses: Darkvision 120 ft., Low-light vision
+Senses: Darkvision 120 ft., Lifesense, Low-light vision
 Subtype: Extraplanar
 Experience points: 6,400
 :::
@@ -68,8 +67,7 @@ Resist: acid 10, electricity 10, sonic 10
 ::: statblock
 Speed: 60 ft., fly 120 ft. (good)
 Melee: bite +16 (1d8+5), 4 claws +17 (1d6+5/19-20)
-Pounce: present
-Spec Att: entropic ruin, voidfury
+Spec Att: entropic ruin, pounce, voidfury
 :::
 
 ### Statistics

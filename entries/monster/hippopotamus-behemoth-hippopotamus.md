@@ -23,6 +23,7 @@ fortitude = "+14 (+16 vs. nonmagical disease)"
 reflex = "+8"
 will = "+7"
 melee = "bite +17 (4d8+13/19-20 plus grab)"
+special_attacks = "capsize~trample (2d6+13, DC 26)"
 special_qualities = "hold breath"
 abilities = ["29", "8", "20", "2", "13", "5"]
 +++
@@ -59,11 +60,10 @@ Defensive abilities: [blood sweat](ref/monster/hippopotamus)
 
 ::: statblock
 Speed: 50 ft.
-Capsize: present
+Spec Att: capsize, trample (2d6+13, DC 26)
 Melee: bite +17 (4d8+13/19-20 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Trample: 2d6+13, DC 26
 :::
 
 ### Statistics

@@ -24,6 +24,7 @@ fortitude = "+5"
 reflex = "+5"
 will = "+6"
 melee = "slam +10 (1d8+6 plus adhesive)"
+special_attacks = "constrict (slam, 1d8+6)"
 special_qualities = "mimic object"
 abilities = ["19", "12", "17", "10", "13", "10"]
 +++
@@ -61,7 +62,7 @@ Immune: acid
 
 ::: statblock
 Speed: 10 ft.
-Constrict: slam, 1d8+6
+Spec Att: constrict (slam, 1d8+6)
 Melee: slam +10 (1d8+6 plus adhesive)
 :::
 

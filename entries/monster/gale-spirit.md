@@ -36,9 +36,8 @@ Challenge rating: 6
 aura: [unnatural aura](ref/umr/unnatural-aura) (30 ft.)
 Alignment: Chaotic evil
 Initiative: +8
-Lifesense: present
 Perception: +9
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Size: small
 Subtype: Incorporeal
 Type: undead
@@ -57,7 +56,7 @@ Fort: +7
 Ref: +8
 Will: +5
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
+Defensive abilities: incorporeal
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 

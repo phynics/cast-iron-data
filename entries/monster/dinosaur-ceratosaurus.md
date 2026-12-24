@@ -22,6 +22,7 @@ fortitude = "+8"
 reflex = "+8"
 will = "+4"
 melee = "bite +12 (2d6+10 plus trip)"
+special_attacks = "blood rage"
 abilities = ["24", "15", "15", "2", "11", "10"]
 +++
 
@@ -49,14 +50,14 @@ Hit points: 52 (8d8+16)
 Fort: +8
 Ref: +8
 Will: +4
-Ferocity: present
+Defensive abilities: ferocity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft.
-Blood Rage: present
+Spec Att: blood rage
 Melee: bite +12 (2d6+10 plus [trip](ref/umr/trip))
 Reach: 10
 Space: 10

@@ -25,6 +25,7 @@ reflex = "+4"
 will = "+2"
 melee = "2 claws +4 (1d4+3)"
 ranged = "longbow +3 (1d8/×3)"
+special_attacks = "favored enemy (human +2)"
 special_qualities = "change shape, track +1, wild empathy +2"
 abilities = ["17", "14", "13", "8", "14", "8"]
 +++
@@ -62,7 +63,7 @@ Will: +2
 
 ::: statblock
 Speed: 30 ft.
-Fav En: human +2
+Spec Att: favored enemy (human +2)
 Melee: 2 claws +4 (1d4+3)
 Ranged: longbow +3 (1d8/×3)
 :::

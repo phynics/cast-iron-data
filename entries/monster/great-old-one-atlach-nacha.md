@@ -18,13 +18,13 @@ subtypes = ["evil", "Great Old One"]
 size = "huge"
 alignment = "neutral evil"
 ac = "46/32/32"
-hp = "688~32d8+544"
+hp = "688 (32d8+544); fast healing 25"
 fortitude = "+27"
 reflex = "+23"
 will = "+29"
 melee = "bite +39 touch (4d10+25/19-20 plus poison), 4 claws +39 (3d6+25/19-20)"
 ranged = "web +35 touch (special/×3)"
-special_attacks = "critical poisoning~dreams of futility~feed~penetrating bite~poison~powerful blows"
+special_attacks = "critical poisoning~dreams of futility~feed~mythic power (10/day, surge +1d12)~penetrating bite~poison~powerful blows~web (DC 43, 32 hp)"
 special_qualities = "otherworldly leap, swift construction"
 abilities = ["44", "36", "44", "29", "33", "28"]
 +++
@@ -52,13 +52,12 @@ Armor class: 46
 Touch: 32
 Flat-footed: 32
 AC modifiers: +13 Dex, +1 dodge, +10 insight, +14 natural, -2 size
-Hit points: 688 (32d8+544)
+Hit points: 688 (32d8+544); [fast healing](ref/umr/fast-healing) 25
 Fort: +27
 Ref: +23
 Will: +29
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, immortality, insanity (DC 35)
 Dr: 15/epic and lawful
-Fh: 25
 Immune: ability damage, ability drain, aging, cold, death effects, disease, energy drain, mind-affecting effects, paralysis, petrification, poison
 Resist: fire 30, sonic 30
 Sr: 39
@@ -68,13 +67,11 @@ Sr: 39
 
 ::: statblock
 Speed: 80 ft., climb 80 ft.
-M Power: 10/day, surge +1d12
 Melee: bite +39 touch (4d10+25/19-20 plus poison), 4 claws +39 (3d6+25/19-20)
 Ranged: web +35 touch (special/×3)
 Reach: 15
 Space: 15
-Spec Att: critical poisoning, dreams of futility, feed, penetrating bite, poison, powerful blows
-Web: DC 43, 32 hp
+Spec Att: critical poisoning, dreams of futility, feed, mythic power (10/day, surge +1d12), penetrating bite, poison, powerful blows, web (DC 43, 32 hp)
 :::
 
 ::: statblock

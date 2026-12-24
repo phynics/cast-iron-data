@@ -34,15 +34,13 @@ into terrifying jaws._
 
 ::: statblock
 Challenge rating: 9
-blindsense: 60
 Initiative: +9
 Size: medium
 Alignment: Neutral
 Type: outsider
 Perception: +20
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft., Thoughtsense 60 ft.
 Subtype: Extraplanar
-thoughtsense: 60
 Experience points: 6,400
 :::
 

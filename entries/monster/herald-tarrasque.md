@@ -21,13 +21,13 @@ subtypes = ["spawn of Rovagug"]
 size = "colossal"
 alignment = "chaotic evil"
 ac = "40/5/37"
-hp = "525~30d10+360"
+hp = "525 (30d10+360); regeneration 40"
 fortitude = "+31"
 reflex = "+22"
 will = "+12"
 melee = "bite +37 (4d8+15/15-20/×3 plus grab), 2 claws +37 (1d12+15), 2 gores +37 (1d10+15), tail slap +32 (3d8+7)"
 ranged = "6 spines +25 (2d10+15/×3)"
-special_attacks = "rush~spines"
+special_attacks = "rush~spines~swallow whole (6d6+22 plus 6d6 acid, AC 27, hp 52)"
 special_qualities = "carapace, hibernation, powerful leaper, unstoppable force"
 abilities = ["41", "16", "34", "3", "15", "14"]
 +++
@@ -55,13 +55,12 @@ Armor class: 40
 Touch: 5
 Flat-footed: 37
 AC modifiers: +3 Dex, +35 natural, -8 size
-Hit points: 525 (30d10+360)
+Hit points: 525 (30d10+360); [regeneration](ref/umr/regeneration) 40
 Fort: +31
 Ref: +22
 Will: +12
 Dr: 15/epic
 Immune: ability damage, ability drain, acid, bleed, disease, energy drain, fire, mind-affecting effects, paralysis, permanent wounds, petrification, poison, polymorph
-Regen: 40
 Sr: 36
 :::
 
@@ -74,8 +73,7 @@ Ranged: 6 spines +25 (2d10+15/×3)
 Reach: 30
 Reach P: 60 ft. with tail slap
 Space: 30
-Spec Att: rush, spines
-Swallow: 6d6+22 plus 6d6 acid, AC 27, hp 52
+Spec Att: rush, spines, swallow whole (6d6+22 plus 6d6 acid, AC 27, hp 52)
 :::
 
 ### Statistics

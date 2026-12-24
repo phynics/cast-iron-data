@@ -18,13 +18,13 @@ subtypes = ["chaotic", "evil", "extraplanar"]
 size = "colossal"
 alignment = "chaotic evil"
 ac = "42/4/40"
-hp = "516~24d10+384"
+hp = "516 (24d10+384); regeneration 10 (epic)"
 fortitude = "+30"
 reflex = "+12"
 will = "+18"
 melee = "+3 weapon +38/+33/+28/+23 (6d6+22 plus hundred-handed whirlwind) or slam +35 (4d8+28 plus stun)"
 ranged = "rock +22/+17/+12/+7 (8d8+31/18-20)"
-special_attacks = "stunning slam"
+special_attacks = "rock throwing (200 ft.)~stunning slam"
 special_qualities = "hands of war, planar leap"
 abilities = ["48", "15", "43", "22", "19", "24"]
 +++
@@ -51,28 +51,25 @@ Armor class: 42
 Touch: 4
 Flat-footed: 40
 AC modifiers: +8 armor, +2 Dex, +30 natural, -8 size
-Hit points: 516 (24d10+384)
+Hit points: 516 (24d10+384); [regeneration](ref/umr/regeneration) 10 (epic)
 Fort: +30
 Ref: +12
 Will: +18
 Defensive abilities: spell turning
 Dr: 20/epic and lawful
 Immune: aging, death effects, disease, mind-affecting effects
-Regen: 10 (epic)
 Sr: 35
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 60 ft.
+Speed: 60 ft.; _[air walk](ref/spell/air-walk)_
 Melee: +3 weapon +38/+33/+28/+23 (6d6+22 plus hundred-handed whirlwind) or slam +35 (4d8+28 plus stun)
 Ranged: rock +22/+17/+12/+7 (8d8+31/18-20)
 Reach: 30
-Rock Th: 200 ft.
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 30
-Spec Att: stunning slam
+Spec Att: rock throwing (200 ft.), stunning slam
 :::
 
 ::: statblock
@@ -91,7 +88,7 @@ Per day: 3/day: greater scrying (DC 24), heal, mass suggestion (DC 23)\
 Ability scores: Str 48, Dex 15, Con 43, Int 22, Wis 19, Cha 24
 Base attack bonus: +24
 Combat maneuver bonus: +51
-Combat maneuver defense: 71
+Combat maneuver defense: 63
 Feats: Alertness, Cleave, Combat Expertise, Critical Focus, Great Cleave, Greater Vital Strike, Improved Bull Rush, Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Vital Strike
 Skills: Acrobatics +29 (+41 when jumping), Bluff +34, Climb +46, Craft (any) +33, Diplomacy +31, Escape Artist +29, Intimidate +34, Knowledge (history) +30, Knowledge (planes) +33, Perception +35, Sense Motive +35, Survival +28
 Languages: Abyssal, Celestial, Common; [telepathy](ref/umr/telepathy) 300 ft.

@@ -34,13 +34,12 @@ wickedly barbed stinger._
 
 ::: statblock
 Challenge rating: 3
-blindsense: 30
 Initiative: +3 (+7 with hive mind)
 Alignment: Lawful neutral
 Size: medium
 Type: Monstrous humanoid
 Perception: +7 (+11 with hive mind)
-Senses: Darkvision 60 ft., Hive mind
+Senses: Blindsense 30 ft., Darkvision 60 ft., Hive mind
 Experience points: 800
 :::
 

@@ -19,12 +19,12 @@ subtypes = ["gnoll"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "21/10/21"
-hp = "122~2d8+10d10+46~12"
+hp = "122 (12 HD; 2d8+10d10+46)"
 fortitude = "+16"
 reflex = "+5"
 will = "+12"
 melee = "+1 human-bane falchion +19/+14/+9 (2d4+10/15-20)"
-special_attacks = "smite good 4/day (+1 attack and AC, +10 damage)"
+special_attacks = "channel negative energy (DC 16, 5d6)~smite good 4/day (+1 attack and AC, +10 damage)"
 special_qualities = "cruelties (fatigued, nauseated, staggered), fiendish boon (weapon +2, 2/day), touch of corruption (6/day, 5d6)"
 abilities = ["23", "10", "18", "6", "12", "13"]
 +++
@@ -51,7 +51,7 @@ Armor class: 21
 Touch: 10
 Flat-footed: 21
 AC modifiers: +10 armor, +1 natural
-Hit points: 122 (2d8+10d10+46\~12)
+Hit points: 122 (12 HD; 2d8+10d10+46)
 Fort: +16
 Ref: +5
 Will: +12
@@ -62,9 +62,8 @@ Immune: disease
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: DC 16, 5d6
 Melee: +1 human-bane falchion +19/+14/+9 (2d4+10/15-20)
-Spec Att: smite good 4/day (+1 attack and AC, +10 damage)
+Spec Att: channel negative energy (DC 16, 5d6), smite good 4/day (+1 attack and AC, +10 damage)
 :::
 
 ::: statblock

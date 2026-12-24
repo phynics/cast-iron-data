@@ -26,7 +26,7 @@ fortitude = "+3"
 reflex = "+0"
 will = "+7"
 melee = "2 roots +7 (1d6+5 plus 2 bleed and grab)"
-special_attacks = "bloody sap~drag under"
+special_attacks = "bleed (2)~bloody sap~drag under"
 special_qualities = "earth barrier"
 abilities = ["20", "8", "-", "-", "17", "15"]
 +++
@@ -40,8 +40,7 @@ Initiative: -1
 Size: large
 Alignment: Neutral evil
 Perception: +3
-Senses: Darkvision 60 ft.
-tremorsense: 30
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Type: undead
 Experience points: 1,200
 :::
@@ -57,8 +56,7 @@ Hit points: 32 (5d8+10)
 Fort: +3
 Ref: +0
 Will: +7
-Chan Res: +2
-Defensive abilities: bloodthirst
+Defensive abilities: bloodthirst, channel resistance +2
 Dr: 5/slashing
 Immune: [undead traits](ref/umr/undead-traits)
 :::
@@ -67,11 +65,10 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 5 ft., burrow 5 ft.
-Bleed: 2
 Melee: 2 roots +7 (1d6+5 plus 2 bleed and [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: bloody sap, drag under
+Spec Att: bleed (2), bloody sap, drag under
 :::
 
 ### Statistics

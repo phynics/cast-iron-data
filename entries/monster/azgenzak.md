@@ -24,7 +24,7 @@ fortitude = "+8"
 reflex = "+6"
 will = "+8"
 melee = "3 slams +11 (1d6+4 plus burn and grab)"
-special_attacks = "burning blindness~swarming pyrocules"
+special_attacks = "burn (1d6, DC 20)~burning blindness~constrict (1d6+4)~swallow whole (2d6 fire, AC 15, 9 hp)~swarming pyrocules"
 special_qualities = "amphibious, compression, inversion"
 abilities = ["18", "17", "20", "7", "13", "12"]
 +++
@@ -58,7 +58,7 @@ Hit points: 95 (10d8+50)
 Fort: +8
 Ref: +6
 Will: +8
-Amorph: present
+Defensive abilities: amorphous
 Immune: fire, poison
 :::
 
@@ -66,13 +66,10 @@ Immune: fire, poison
 
 ::: statblock
 Speed: 20 ft., swim 20 ft.
-Burn: 1d6, DC 20
-Constrict: 1d6+4
 Melee: 3 slams +11 (1d6+4 plus burn and [grab](ref/umr/grab))
 Reach: 5
 Space: 10
-Spec Att: burning blindness, swarming pyrocules
-Swallow: 2d6 fire, AC 15, 9 hp
+Spec Att: burn (1d6, DC 20), burning blindness, constrict (1d6+4), swallow whole (2d6 fire, AC 15, 9 hp), swarming pyrocules
 :::
 
 ### Statistics

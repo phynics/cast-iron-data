@@ -27,7 +27,7 @@ fortitude = "+11"
 reflex = "+7"
 will = "+11"
 melee = "+1 spear +12/+7 (1d8+8/×3 plus insidious mummy rot) or slam +11 (1d6+7 plus insidious mummy rot)"
-special_attacks = "channel rot~insidious mummy rot (DC 19)~sandstorm wrath (DC 19, 6d8 fire and slashing)~scythe of evil (4 rounds, 1/day)~undead mastery (DC 19)"
+special_attacks = "channel negative energy (8/day, DC 21, 5d6)~channel rot~insidious mummy rot (DC 19)~sandstorm wrath (DC 19, 6d8 fire and slashing)~scythe of evil (4 rounds, 1/day)~undead mastery (DC 19)"
 special_qualities = "eyes of darkness (4 rounds/day)"
 abilities = ["20", "14", "-", "10", "20", "20"]
 +++
@@ -61,8 +61,7 @@ Hit points: 103 (9d8+63)
 Fort: +11
 Ref: +7
 Will: +11
-Chan Res: +4
-Defensive abilities: rejuvenation
+Defensive abilities: channel resistance +4, rejuvenation
 Dr: 10/-
 Immune: cold, electricity, [undead traits](ref/umr/undead-traits)
 :::
@@ -71,9 +70,8 @@ Immune: cold, electricity, [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 30 ft.
-Ch N En: 8/day, DC 21, 5d6
 Melee: +1 spear +12/+7 (1d8+8/×3 plus insidious mummy rot) or slam +11 (1d6+7 plus insidious mummy rot)
-Spec Att: channel rot, insidious mummy rot (DC 19), sandstorm wrath (DC 19, 6d8 fire and slashing), scythe of evil (4 rounds, 1/day), undead mastery (DC 19)
+Spec Att: channel negative energy (8/day, DC 21, 5d6), channel rot, insidious mummy rot (DC 19), sandstorm wrath (DC 19, 6d8 fire and slashing), scythe of evil (4 rounds, 1/day), undead mastery (DC 19)
 :::
 
 ::: statblock

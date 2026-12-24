@@ -27,6 +27,7 @@ fortitude = "+13"
 reflex = "+3"
 will = "+5"
 melee = "2 claws +15 (1d8+8/19-20), sting +15 (1d6+8 plus poison)"
+special_attacks = "rend (2 claws, 1d6+12)"
 special_qualities = "amphibious"
 abilities = ["26", "9", "20", "-", "13", "2"]
 +++
@@ -37,9 +38,8 @@ Size: huge
 Initiative: +3
 Alignment: Neutral
 Perception: +1
-Senses: Low-light vision
+Senses: Low-light vision, Tremorsense 30 ft.
 Subtype: Aquatic
-tremorsense: 30
 Type: vermin
 Experience points: 6,400
 :::
@@ -66,7 +66,7 @@ Speed: 10 ft., swim 40 ft.
 Melee: 2 claws +15 (1d8+8/19-20), sting +15 (1d6+8 plus poison)
 Reach: 15
 Reach P: 20 ft. with sting
-Rend: 2 claws, 1d6+12
+Spec Att: rend (2 claws, 1d6+12)
 Space: 15
 :::
 

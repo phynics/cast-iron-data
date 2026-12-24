@@ -18,12 +18,12 @@ subtypes = ["devil", "evil", "extraplanar", "lawful"]
 size = "huge"
 alignment = "lawful evil"
 ac = "47/34/40"
-hp = "731~34d10+544"
+hp = "731 (34d10+544); regeneration 30 (deific or mythic)"
 fortitude = "+39"
 reflex = "+24"
 will = "+35; +8 vs. mind-affecting effects"
 melee = "Goreletch +46/+41/+36/+31 (3d6+18/19-20/×4), Ramithaine +46/+41 (3d6+18/17-20/×3), bite +42 (2d6+7 plus grab and burn), gore +42 (2d6+7 plus burn)"
-special_attacks = "barbed blademaster~incinerate~spirit of hellfire"
+special_attacks = "barbed blademaster~burn (2d6 hellfire, DC 43)~fast swallow~incinerate~spirit of hellfire~swallow whole (20d10 hellfire damage plus pain, AC 16, 73 hp)"
 special_qualities = "call weaponry, infernal fortress"
 abilities = ["40", "25", "42", "25", "34", "33"]
 +++
@@ -51,15 +51,13 @@ Armor class: 47
 Touch: 34
 Flat-footed: 40
 AC modifiers: +4 deflection, +7 Dex, +13 natural, +15 profane, -2 size
-Hit points: 731 (34d10+544)
+Hit points: 731 (34d10+544); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +39
 Ref: +24
 Will: +35; +8 vs. mind-affecting effects
-Defensive abilities: infernal resurrection, _[mind blank](ref/spell/mind-blank)_
+Defensive abilities: fortification (50%), infernal resurrection, _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
-Fortif: 50
 Immune: ability damage, ability drain, charm, compulsion, death effects, energy drain, fire, petrification, poison
-Regen: 30 (deific or mythic)
 Resist: acid 30, cold 30
 Sr: 40
 :::
@@ -67,15 +65,11 @@ Sr: 40
 ### Offense
 
 ::: statblock
-Speed: 40 ft.
-Burn: 2d6 hellfire, DC 43
-F Swallow: present
+Speed: 40 ft.; _[air walk](ref/spell/air-walk)_
 Melee: Goreletch +46/+41/+36/+31 (3d6+18/19-20/×4), Ramithaine +46/+41 (3d6+18/17-20/×3), bite +42 (2d6+7 plus [grab](ref/umr/grab) and burn), gore +42 (2d6+7 plus burn)
 Reach: 15
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 15
-Spec Att: barbed blademaster, incinerate, spirit of hellfire
-Swallow: 20d10 hellfire damage plus pain, AC 16, 73 hp
+Spec Att: barbed blademaster, burn (2d6 hellfire, DC 43), fast swallow, incinerate, spirit of hellfire, swallow whole (20d10 hellfire damage plus pain, AC 16, 73 hp)
 :::
 
 ::: statblock

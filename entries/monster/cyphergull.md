@@ -92,7 +92,7 @@ Special qualities: cypher synergy, devour scroll
 
 ::: statblock
 Environment: temperate coasts
-Organization: solitary, pair, flock (3-12), or colony
+Organization: solitary, pair, flock (3-11), or colony (12-36)
 Treasure: Incidental
 :::
 

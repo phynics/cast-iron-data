@@ -18,12 +18,12 @@ subtypes = ["chaotic", "evil", "Great Old One"]
 size = "colossal"
 alignment = "neutral evil"
 ac = "47/24/35"
-hp = "717~35d8+560"
+hp = "717 (35d8+560); fast healing 25"
 fortitude = "+29"
 reflex = "+24"
 will = "+30"
 melee = "3 bites +40 (4d6+21/19-20 plus grab), 6 tentacles +38 (2d8+10/19-20 plus grab)"
-special_attacks = "apocalyptic dreams~create mummified creature~overwhelming devastation"
+special_attacks = "apocalyptic dreams~constrict (2d8+31)~create mummified creature~fast swallow~mythic power (10/day, surge +1d12)~overwhelming devastation~pounce~swallow whole (10d6+31 bludgeoning plus 10d6 negative energy damage, AC 21, 71 hp)"
 special_qualities = "compression, Great Old One traits, otherworldly insight"
 abilities = ["52", "33", "43", "29", "32", "30"]
 +++
@@ -35,12 +35,11 @@ mountain of madness come to life._
 Challenge rating: 29
 Type: aberration
 aura: unspeakable presence (300 ft., DC 39)
-blindsight: 60
 Size: colossal
 Initiative: +25
 Alignment: Neutral evil
 Perception: +49
-Senses: Darkvision 60 ft., True seeing
+Senses: Blindsight 60 ft., Darkvision 60 ft., True seeing
 Subtype: Chaotic, Evil, Great Old One
 Experience points: 6,553,600
 :::
@@ -52,14 +51,12 @@ Armor class: 47
 Touch: 24
 Flat-footed: 35
 AC modifiers: +11 Dex, +1 dodge, +10 insight, +23 natural, -8 size
-Hit points: 717 (35d8+560)
+Hit points: 717 (35d8+560); [fast healing](ref/umr/fast-healing) 25
 Fort: +29
 Ref: +24
 Will: +30
-Amorph: present
-Defensive abilities: all-around vision, _[freedom of movement](ref/spell/freedom-of-movement)_, immortality, insanity (DC 37)
+Defensive abilities: all-around vision, amorphous, _[freedom of movement](ref/spell/freedom-of-movement)_, immortality, insanity (DC 37)
 Dr: 15/epic and lawful
-Fh: 25
 Immune: ability damage, ability drain, aging, cold, death effects, disease, electricity, energy drain, mind-affecting effects, negative energy, paralysis, and petrification
 Resist: fire 30
 Sr: 40
@@ -68,18 +65,12 @@ Sr: 40
 ### Offense
 
 ::: statblock
-Speed: 90 ft., swim 90 ft.
-Constrict: 2d8+31
-F Swallow: present
-M Power: 10/day, surge +1d12
+Speed: 90 ft., swim 90 ft.; _[air walk](ref/spell/air-walk)_
 Melee: 3 bites +40 (4d6+21/19-20 plus [grab](ref/umr/grab)), 6 tentacles +38 (2d8+10/19-20 plus grab)
-Pounce: present
 Reach: 30
 Reach P: 60 ft. with tentacles
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 30
-Spec Att: apocalyptic dreams, create mummified creature, overwhelming devastation
-Swallow: 10d6+31 bludgeoning plus 10d6 negative energy damage, AC 21, 71 hp
+Spec Att: apocalyptic dreams, constrict (2d8+31), create mummified creature, fast swallow, mythic power (10/day, surge +1d12), overwhelming devastation, pounce, swallow whole (10d6+31 bludgeoning plus 10d6 negative energy damage, AC 21, 71 hp)
 :::
 
 ::: statblock

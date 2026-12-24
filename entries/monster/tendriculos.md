@@ -18,11 +18,12 @@ creature_type = "plant"
 size = "huge"
 alignment = "neutral"
 ac = "19/7/19"
-hp = "76~9d8+36"
+hp = "76 (9d8+36); regeneration 10 (bludgeoning or fire)"
 fortitude = "+10"
 reflex = "+4"
 will = "+4"
 melee = "bite +11 (2d6+7 plus grab), 2 tentacles +6 (1d6+3 plus grab)"
+special_attacks = "paralysis (3d6 rounds, DC 18)~swallow whole (2d6 acid damage plus paralysis, AC 15, 7 hp)"
 abilities = ["24", "9", "18", "3", "8", "3"]
 +++
 
@@ -47,12 +48,11 @@ Armor class: 19
 Touch: 7
 Flat-footed: 19
 AC modifiers: -1 Dex, +12 natural, -2 size
-Hit points: 76 (9d8+36)
+Hit points: 76 (9d8+36); [regeneration](ref/umr/regeneration) 10 (bludgeoning or fire)
 Fort: +10
 Ref: +4
 Will: +4
 Immune: acid, [plant traits](ref/umr/plant-traits)
-Regen: 10 (bludgeoning or fire)
 :::
 
 ### Offense
@@ -60,10 +60,9 @@ Regen: 10 (bludgeoning or fire)
 ::: statblock
 Speed: 20 ft.
 Melee: bite +11 (2d6+7 plus [grab](ref/umr/grab)), 2 tentacles +6 (1d6+3 plus grab)
-Paralysis: 3d6 rounds, DC 18
+Spec Att: paralysis (3d6 rounds, DC 18), swallow whole (2d6 acid damage plus paralysis, AC 15, 7 hp)
 Reach: 15
 Space: 15
-Swallow: 2d6 acid damage plus paralysis, AC 15, 7 hp
 :::
 
 ### Statistics

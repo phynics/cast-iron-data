@@ -57,8 +57,7 @@ Ref: +5
 Will: +4
 Dr: 5/slashing
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: fire
-Weaknesses: ceremonial activation
+Weaknesses: ceremonial activation, vulnerability to fire
 :::
 
 ### Offense

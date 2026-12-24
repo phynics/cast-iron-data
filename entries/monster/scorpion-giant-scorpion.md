@@ -23,6 +23,7 @@ fortitude = "+7"
 reflex = "+1"
 will = "+1"
 melee = "2 claws +6 (1d6+4 plus grab), sting +6 (1d6+4 plus poison)"
+special_attacks = "constrict (1d6+4)"
 abilities = ["19", "10", "16", "-", "10", "2"]
 +++
 
@@ -35,8 +36,7 @@ Initiative: +0
 Size: large
 Alignment: Neutral
 Perception: +4
-Senses: Darkvision 60 ft.
-tremorsense: 60
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Type: vermin
 Experience points: 800
 :::
@@ -59,7 +59,7 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 50 ft.
-Constrict: 1d6+4
+Spec Att: constrict (1d6+4)
 Melee: 2 claws +6 (1d6+4 plus [grab](ref/umr/grab)), sting +6 (1d6+4 plus poison)
 Reach: 10
 Space: 10

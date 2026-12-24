@@ -24,6 +24,7 @@ fortitude = "+9"
 reflex = "+3"
 will = "+2"
 melee = "swarm (2d6 plus infestation)"
+special_attacks = "distraction (DC 17)"
 abilities = ["1", "13", "18", "-", "10", "13"]
 +++
 
@@ -32,7 +33,6 @@ by a rapidly lashing tendril._
 
 ::: statblock
 Challenge rating: 5
-blindsense: 60
 Size: fine
 Initiative: +1
 Alignment: Neutral
@@ -40,6 +40,7 @@ Perception: +0
 Type: plant
 Subtype: Swarm
 Experience points: 1,600
+Senses: Blindsense 60 ft.
 :::
 
 ### Defense
@@ -55,14 +56,14 @@ Ref: +3
 Will: +2
 Defensive abilities: swarm traits
 Immune: [plant traits](ref/umr/plant-traits), weapon damage
-Vulner: fire
+Weaknesses: vulnerability to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 5 ft., fly 30 ft. (perfect)
-Distraction: 17
+Spec Att: distraction (DC 17)
 Melee: swarm (2d6 plus infestation)
 Reach: 0
 Space: 10

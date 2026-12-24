@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+3"
 will = "+3"
 melee = "swarm (2d6 plus infestation)"
-special_attacks = "infestation~suffocation"
+special_attacks = "distraction (DC 14)~infestation~suffocation"
 abilities = ["2", "11", "10", "-", "11", "2"]
 +++
 
@@ -63,11 +63,10 @@ Weaknesses: swarm traits
 
 ::: statblock
 Speed: 0 ft., fly 60 ft. (good)
-Distraction: 14
 Melee: swarm (2d6 plus infestation)
 Reach: 0
 Space: 10
-Spec Att: infestation, suffocation
+Spec Att: distraction (DC 14), infestation, suffocation
 :::
 
 ### Statistics

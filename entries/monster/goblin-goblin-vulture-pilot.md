@@ -148,7 +148,7 @@ Hit points: 26 (4d8+8)
 Fort: +6
 Ref: +7
 Will: +3; +4 against disease
-Evasion: present
+Defensive abilities: evasion
 :::
 
 ### Offense

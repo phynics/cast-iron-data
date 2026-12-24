@@ -24,7 +24,7 @@ fortitude = "+36"
 reflex = "+30"
 will = "+24"
 melee = "bite +46 (10d8+30/19-20 plus disjoining bite and grab), slam +46 (10d6+30/19-20), tail slap +41 (6d10+30/19-20 plus dimensional vortex)"
-special_attacks = "disjoining bite~eye beams~hurl foe~inhalation~pierce immunities"
+special_attacks = "disjoining bite~eye beams~fast swallow~hurl foe~inhalation~pierce immunities~swallow whole"
 special_qualities = "labyrinthine innards, massive, planar acclimation, powerful blows (bite, slam, tail slap)"
 abilities = ["50", "33", "44", "15", "32", "31"]
 +++
@@ -66,12 +66,10 @@ Sr: 41
 
 ::: statblock
 Speed: swim 200 ft., fly 100 ft. (poor)
-F Swallow: present
 Melee: bite +46 (10d8+30/19-20 plus disjoining bite and [grab](ref/umr/grab)), slam +46 (10d6+30/19-20), tail slap +41 (6d10+30/19-20 plus dimensional vortex)
 Reach: 100
 Space: 100
-Spec Att: disjoining bite, eye beams, hurl foe, inhalation, pierce immunities
-Swallow: present
+Spec Att: disjoining bite, eye beams, fast swallow, hurl foe, inhalation, pierce immunities, swallow whole
 :::
 
 ::: statblock

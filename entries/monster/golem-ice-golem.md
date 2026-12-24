@@ -24,7 +24,7 @@ fortitude = "+2"
 reflex = "+1"
 will = "+2"
 melee = "2 slams +9 (1d6+3 plus 1d6 cold)"
-special_attacks = "cold (1d6)~icy destruction"
+special_attacks = "breath weapon (20-ft. cone, 3d6 cold damage, Reflex DC 13 half, usable once every 1d4 rounds)~cold (1d6)~icy destruction"
 abilities = ["16", "9", "-", "-", "11", "1"]
 +++
 
@@ -56,16 +56,15 @@ Ref: +1
 Will: +2
 Dr: 5/adamantine
 Immune: [construct traits](ref/umr/construct-traits), cold, magic
-Vulner: fire
+Weaknesses: vulnerability to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Br Weap: 20-ft. cone, 3d6 cold damage, Reflex DC 13 half, usable once every 1d4 rounds
 Melee: 2 slams +9 (1d6+3 plus 1d6 cold)
-Spec Att: cold (1d6), icy destruction
+Spec Att: breath weapon (20-ft. cone, 3d6 cold damage, Reflex DC 13 half, usable once every 1d4 rounds), cold (1d6), icy destruction
 :::
 
 ### Statistics

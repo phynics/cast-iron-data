@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+9"
 will = "+3"
 melee = "mwk dagger +10/+5 (1d4+2/19-20 plus black smear poison)"
-special_attacks = "death throes"
+special_attacks = "death throes~sneak attack +2d6"
 special_qualities = "poison use, shadow ritual"
 abilities = ["14", "17", "14", "13", "13", "18"]
 +++
@@ -61,8 +61,7 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 ::: statblock
 Speed: 30 ft.
 Melee: mwk dagger +10/+5 (1d4+2/19-20 plus black smear poison)
-Sneak: +2d6
-Spec Att: death throes
+Spec Att: death throes, sneak attack +2d6
 :::
 
 ::: statblock

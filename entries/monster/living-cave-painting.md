@@ -35,12 +35,12 @@ an eerie sense of life and otherworldly majesty._
 Challenge rating: 4
 Type: aberration
 aura: captivating artistry (30 ft., DC 15)
-blindsight: 30
 Initiative: +9
 Size: medium
 Alignment: Neutral
 Perception: +5
 Experience points: 1,200
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense
@@ -54,7 +54,7 @@ Hit points: 39 (6d8+12)
 Fort: +4
 Ref: +7
 Will: +6
-Amorph: present
+Defensive abilities: amorphous
 Immune: bleed, disease, paralysis, poison, stunning
 Weaknesses: vulnerable to _[erase](ref/spell/erase)_
 :::

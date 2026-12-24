@@ -23,6 +23,7 @@ fortitude = "+12"
 reflex = "+8"
 will = "+11"
 melee = "bite +20 (2d6+10/19-20 plus grab), 4 tentacles +18 (1d8+5 plus grab), tongue +18 (1d4+5 plus grab)"
+special_attacks = "constrict (tentacle, 1d6+10)~swallow whole (3d6+10 damage, AC 19, hp 18)"
 abilities = ["30", "13", "24", "2", "13", "11"]
 +++
 
@@ -32,12 +33,11 @@ huge tentacles thrash and writhe._
 ::: statblock
 Challenge rating: 13
 Type: aberration
-blindsight: 30
 Size: huge
 Initiative: +5
 Alignment: Neutral
 Perception: +16
-Senses: All-around vision, Darkvision 60 ft.
+Senses: All-around vision, Blindsight 30 ft., Darkvision 60 ft.
 Experience points: 25,600
 :::
 
@@ -61,12 +61,11 @@ Weaknesses: slowed by electricity
 
 ::: statblock
 Speed: 20 ft., swim 30 ft.
-Constrict: tentacle, 1d6+10
+Spec Att: constrict (tentacle, 1d6+10), swallow whole (3d6+10 damage, AC 19, hp 18)
 Melee: bite +20 (2d6+10/19-20 plus [grab](ref/umr/grab)), 4 tentacles +18 (1d8+5 plus grab), tongue +18 (1d4+5 plus grab)
 Reach: 15
 Reach P: 30 ft. with tongue
 Space: 15
-Swallow: 3d6+10 damage, AC 19, hp 18
 :::
 
 ### Statistics

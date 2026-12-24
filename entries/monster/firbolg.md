@@ -25,7 +25,7 @@ reflex = "+5"
 will = "+6"
 melee = "Huge greataxe +8 (3d8+7/×3)"
 ranged = "rock +5 (2d6+10)"
-special_attacks = "oversized weapons"
+special_attacks = "oversized weapons~rock throwing (120 ft.)"
 abilities = ["20", "13", "14", "15", "13", "14"]
 +++
 
@@ -64,9 +64,8 @@ Speed: 40 ft.
 Melee: Huge greataxe +8 (3d8+7/×3)
 Ranged: rock +5 (2d6+10)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: oversized weapons
+Spec Att: oversized weapons, rock throwing (120 ft.)
 :::
 
 ::: statblock

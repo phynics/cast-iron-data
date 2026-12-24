@@ -23,6 +23,7 @@ fortitude = "+21"
 reflex = "+12"
 will = "+15"
 melee = "bite +30 (4d6+11 plus disease), 2 claws +30 (2d8+11 plus disease), tail slap +24 (2d8+5 plus disease)"
+special_attacks = "breath weapon (60-ft. cone, 1d6 Str drain plus mummy rot, Fortitude DC 27 negates, usable every 1d4 rounds)"
 abilities = ["33", "11", "25", "18", "17", "20"]
 +++
 
@@ -63,7 +64,7 @@ Sr: 29
 
 ::: statblock
 Speed: 30 ft., fly 200 ft. (clumsy)
-Br Weap: 60-ft. cone, 1d6 Str drain plus mummy rot, Fortitude DC 27 negates, usable every 1d4 rounds
+Spec Att: breath weapon (60-ft. cone, 1d6 Str drain plus mummy rot, Fortitude DC 27 negates, usable every 1d4 rounds)
 Melee: bite +30 (4d6+11 plus disease), 2 claws +30 (2d8+11 plus disease), tail slap +24 (2d8+5 plus disease)
 Reach: 10
 Reach P: 15 ft. with bite

@@ -18,7 +18,7 @@ subtypes = ["aquatic", "earth"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "18/14/14"
-hp = "66~5d10+2d10+28~7"
+hp = "66 (7 HD; 5d10+2d10+28)"
 fortitude = "+8"
 reflex = "+10"
 will = "+3; +1 vs. fear,"
@@ -52,7 +52,7 @@ Armor class: 18
 Touch: 14
 Flat-footed: 14
 AC modifiers: +4 Dex, +4 natural
-Hit points: 66 (5d10+2d10+28\~7)
+Hit points: 66 (7 HD; 5d10+2d10+28)
 Fort: +8
 Ref: +10
 Will: +3; +1 vs. fear,

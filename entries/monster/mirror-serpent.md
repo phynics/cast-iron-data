@@ -59,7 +59,7 @@ Defensive abilities: natural invisibility, reflective skin
 Dr: 5/magic
 Resist: cold 5, electricity 5
 Sr: 16
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense

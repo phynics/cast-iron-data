@@ -57,9 +57,8 @@ Hit points: 225 (18d8+144); profane regeneration 5 (electricity or good)
 Fort: +13
 Ref: +16
 Will: +20
-Chan Res: +4
+Defensive abilities: channel resistance +4, incorporeal
 Immune: cold, [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 Resist: acid 10, fire 10
 :::
 

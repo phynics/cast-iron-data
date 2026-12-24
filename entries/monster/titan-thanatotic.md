@@ -24,7 +24,7 @@ reflex = "+15"
 will = "+20; +8 resistance vs. mind-affecting"
 melee = "+3 unholy battleaxe +37/+32/+27/+22 (6d6+22/19-20/×3), claw +29 (2d8+9) or 2 claws +34 (2d8+19)"
 ranged = "rock +16/+11/+6/+1 (4d6+28)"
-special_attacks = "godslayer~rock-throwing (100 ft.)"
+special_attacks = "godslayer~rock-throwing (100 ft.)~trample (2d8+28, DC 40)"
 special_qualities = "change shape (any humanoid; alter self)"
 abilities = ["49", "10", "41", "27", "20", "24"]
 +++
@@ -63,13 +63,12 @@ Sr: 33
 ### Offense
 
 ::: statblock
-Speed: 60 ft., (40 ft. in armor)
+Speed: 60 ft. (40 ft. in armor)
 Melee: +3 unholy battleaxe +37/+32/+27/+22 (6d6+22/19-20/×3), claw +29 (2d8+9) or 2 claws +34 (2d8+19)
 Ranged: rock +16/+11/+6/+1 (4d6+28)
 Reach: 30
 Space: 30
-Spec Att: godslayer, rock-throwing (100 ft.)
-Trample: 2d8+28, DC 40
+Spec Att: godslayer, rock-throwing (100 ft.), trample (2d8+28, DC 40)
 :::
 
 ::: statblock

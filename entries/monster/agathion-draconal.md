@@ -18,11 +18,12 @@ subtypes = ["agathion", "extraplanar", "good"]
 size = "large"
 alignment = "neutral good"
 ac = "36/18/33"
-hp = "324~24d10+192"
+hp = "324 (24d10+192); regeneration 10 (evil weapons and spells)"
 fortitude = "+22"
 reflex = "+16"
 will = "+17; +4 vs. poison, +4 resistance vs. evil"
 melee = "bite +36 (2d6+13 plus 1d6 energy), 2 claws +31 (1d8+6 plus 1d6 energy)"
+special_attacks = "breath weapon (120-ft. line, 20d6 energy damage, Reflex DC 30 half, usable once every 1d4 rounds)"
 special_qualities = "celestial focus, divine insight, lay on hands (10d6, 16/day, as a 20th-level paladin)"
 abilities = ["36", "15", "27", "24", "24", "23"]
 +++
@@ -33,13 +34,12 @@ a crown of horns._
 ::: statblock
 Challenge rating: 20
 aura: protective aura (20 ft.)
-blindsense: 60
 Initiative: +6
 Size: large
 Alignment: Neutral good
 Type: outsider
 Perception: +48
-Senses: Darkvision 120 ft., Low-light vision
+Senses: Blindsense 60 ft., Darkvision 120 ft., Low-light vision
 Subtype: Agathion, Extraplanar, Good
 Experience points: 307,200
 :::
@@ -51,13 +51,12 @@ Armor class: 36
 Touch: 18
 Flat-footed: 33
 AC modifiers: +2 Dex, +1 dodge, +6 insight, +18 natural, -1 size
-Hit points: 324 (24d10+192)
+Hit points: 324 (24d10+192); [regeneration](ref/umr/regeneration) 10 (evil weapons and spells)
 Fort: +22
 Ref: +16
 Will: +17; +4 vs. poison, +4 resistance vs. evil
 Dr: 15/evil and silver
 Immune: one energy type (see Celestial Focus), electricity, petrification
-Regen: 10 (evil weapons and spells)
 Resist: cold 10, sonic 10
 Sr: 31
 :::
@@ -66,7 +65,7 @@ Sr: 31
 
 ::: statblock
 Speed: 40 ft., fly 120 ft. (average)
-Br Weap: 120-ft. line, 20d6 energy damage, Reflex DC 30 half, usable once every 1d4 rounds
+Spec Att: breath weapon (120-ft. line, 20d6 energy damage, Reflex DC 30 half, usable once every 1d4 rounds)
 Melee: bite +36 (2d6+13 plus 1d6 energy), 2 claws +31 (1d8+6 plus 1d6 energy)
 Reach: 10
 Space: 10
@@ -111,7 +110,7 @@ Combat maneuver defense: 57 (can't be tripped)
 Feats: Alertness, Combat Casting, Dodge, Empower Spell, Greater Spell Penetration, Improved Initiative, Iron Will, Mobility, Power Attack, Quicken Spell, Skill Focus (Perception), Spell Penetration
 Skills: Acrobatics +25, Bluff +29, Diplomacy +26, Escape Artist +22, Heal +27, Intimidate +29, Knowledge (arcana) +30, Knowledge (nature) +27, Knowledge (planes) +34, Knowledge (religion) +31, Perception +48, Sense Motive +34, Spellcraft +27, Stealth +21, Use Magic Device +26
 Racial Modifiers: +4 Perception
-Languages: xCe, Draconic, Infernal; _speak with animals, truespeech_
+Languages: Celestial, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: celestial focus, divine insight, [lay on hands](ref/ability/lay-on-hands) (10d6, 16/day, as a 20th-level paladin)
 :::
 

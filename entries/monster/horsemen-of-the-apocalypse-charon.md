@@ -18,7 +18,7 @@ subtypes = ["daemon", "evil", "extraplanar"]
 size = "medium"
 alignment = "neutral evil"
 ac = "48/38/40"
-hp = "774~36d10+576"
+hp = "774 (36d10+576); regeneration 20 (deific or mythic)"
 fortitude = "+32"
 reflex = "+32"
 will = "+35"
@@ -36,12 +36,11 @@ cunning._
 Challenge rating: 30
 aura: [frightful presence](ref/umr/frightful-presence) (120 ft., DC 40), unholy aura (DC 30)
 Initiative: +12
-Lifesense: present
 Size: medium
 Alignment: Neutral evil
 Type: outsider
 Perception: +50
-Senses: Darkvision 60 ft., Detect good, True seeing
+Senses: Darkvision 60 ft., Detect good, Lifesense, True seeing
 Subtype: Daemon, Evil, Extraplanar
 Experience points: 9,830,400
 :::
@@ -53,14 +52,13 @@ Armor class: 48
 Touch: 38
 Flat-footed: 40
 AC modifiers: +4 deflection, +8 Dex, +10 natural, +16 profane
-Hit points: 774 (36d10+576)
+Hit points: 774 (36d10+576); [regeneration](ref/umr/regeneration) 20 (deific or mythic)
 Fort: +32
 Ref: +32
 Will: +35
 Defensive abilities: apocalyptic resurrection, _[freedom of movement](ref/spell/freedom-of-movement)_, negative energy affinity, Stygian bond
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, acid, death effects, disease, energy drain, mind-affecting effects, petrification, poison
-Regen: 20 (deific or mythic)
 Resist: cold 30, electricity 30, fire 30
 Sr: 41
 :::
@@ -68,11 +66,10 @@ Sr: 41
 ### Offense
 
 ::: statblock
-Speed: 50 ft., swim 30 ft.
+Speed: 50 ft., swim 30 ft.; _air walk, water walk_
 Melee: +5 spellstealing unholy quarterstaff +52/+47/+42/+37 (1d6+20/19-20 plus curse of ages), +5 spellstealing unholy quarterstaff +52/+47/+42 (1d6+20/19-20 plus curse of ages) or touch +51 (curse of ages)
 Ranged: 4 Stygian bolts +44 (10d6 plus memory loss)
 Reach: 5
-Sp Extra: _air walk, water walk_
 Space: 5
 Spec Att: curse of the ages, memory loss, Stygian bolt
 :::

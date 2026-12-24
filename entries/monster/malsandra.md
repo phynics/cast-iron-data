@@ -19,13 +19,13 @@ subtypes = ["aquatic"]
 size = "medium"
 alignment = "neutral evil"
 ac = "31/23/21"
-hp = "212~20d6+4d8+124~24"
+hp = "212 (24 HD; 20d6+4d8+124)"
 fortitude = "+14"
 reflex = "+25"
 will = "+15"
 melee = "+2 vicious frost rapier +24/+19/+14 (1d6+9/18-20 plus 1d6 frost plus 2d6), staggering touch +17 (stagger), 4 tresses +17 (2d6+3 plus grab)"
 ranged = "+1 hand crossbow +23 (1d4+1/19-20)"
-special_attacks = "beckoning call (DC 28),~staggering touch (DC 28)~tresses"
+special_attacks = "beckoning call (DC 28)~constrict (2d6+10)~sneak attack +2d6~staggering touch (DC 28)~tresses"
 special_qualities = "amphibious, rogue talents (combat trick, finesse rogue), trapfinding +2"
 abilities = ["24", "28", "21", "12", "11", "26"]
 +++
@@ -55,30 +55,26 @@ Armor class: 31
 Touch: 23
 Flat-footed: 21
 AC modifiers: +3 deflection, +9 Dex, +1 dodge, +8 natural
-Hit points: 212 (20d6+4d8+124\~24)
+Hit points: 212 (24 HD; 20d6+4d8+124)
 Fort: +14
 Ref: +25
 Will: +15
 Dr: 15/cold iron
-Evasion: present
+Defensive abilities: evasion, trap sense +1, uncanny dodge
 Immune: fire
 Sr: 27
-Trap S: +1
-Uncanny dodge: present
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., swim 60 ft.
-Constrict: 2d6+10
 Melee: +2 vicious frost rapier +24/+19/+14 (1d6+9/18-20 plus 1d6 frost plus 2d6), staggering touch +17 (stagger), 4 tresses +17 (2d6+3 plus [grab](ref/umr/grab))
 Ranged: +1 hand crossbow +23 (1d4+1/19-20)
 Reach: 5
 Reach P: 15 ft. with tresses
-Sneak: +2d6
 Space: 5
-Spec Att: beckoning call (DC 28),, staggering touch (DC 28), tresses
+Spec Att: beckoning call (DC 28), constrict (2d6+10), sneak attack +2d6, staggering touch (DC 28), tresses
 :::
 
 ::: statblock

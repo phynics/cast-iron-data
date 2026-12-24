@@ -30,7 +30,7 @@ fortitude = "+8"
 reflex = "+4"
 will = "+7"
 melee = "bite +10 (1d6+6), 2 claws +10 (1d4+6 plus bleed)"
-special_attacks = "cursed claws"
+special_attacks = "bleed (1)~cursed claws~rend (2 claws, 1d6+6)"
 special_qualities = "change shape (hyena; does not detect as undead in this form; beast shape I), genie-kin"
 abilities = ["22", "15", "-", "14", "15", "18"]
 +++
@@ -70,10 +70,8 @@ Resist: fire 10
 
 ::: statblock
 Speed: 40 ft., climb 20 ft.
-Bleed: 1
 Melee: bite +10 (1d6+6), 2 claws +10 (1d4+6 plus bleed)
-Rend: 2 claws, 1d6+6
-Spec Att: cursed claws
+Spec Att: bleed (1), cursed claws, rend (2 claws, 1d6+6)
 :::
 
 ### Statistics

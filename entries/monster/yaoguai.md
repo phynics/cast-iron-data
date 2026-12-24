@@ -18,11 +18,12 @@ creature_type = "magical beast"
 size = "huge"
 alignment = "neutral"
 ac = "18/8/18"
-hp = "84~8d10+40"
+hp = "84 (8d10+40); fast healing 5"
 fortitude = "+11"
 reflex = "+6"
 will = "+4; +4 vs. mind-affecting effects"
 melee = "bite +12 (2d6+6), claw +12 (1d8+6), tentacle +12 (1d8+6 plus grab)"
+special_attacks = "constrict (1d6+6)"
 special_qualities = "maker's gift (grab and constrict)"
 abilities = ["23", "10", "21", "2", "11", "8"]
 +++
@@ -48,13 +49,12 @@ Armor class: 18
 Touch: 8
 Flat-footed: 18
 AC modifiers: +10 natural, -2 size
-Hit points: 84 (8d10+40)
+Hit points: 84 (8d10+40); [fast healing](ref/umr/fast-healing) 5
 Fort: +11
 Ref: +6
 Will: +4; +4 vs. mind-affecting effects
 Dr: 5/-
-Fh: 5
-Fortif: 50
+Defensive abilities: fortification (50%)
 Immune: nauseated, sickened
 Sr: 18
 Weaknesses: polymorph susceptibility
@@ -64,7 +64,7 @@ Weaknesses: polymorph susceptibility
 
 ::: statblock
 Speed: 40 ft.
-Constrict: 1d6+6
+Spec Att: constrict (1d6+6)
 Melee: bite +12 (2d6+6), claw +12 (1d8+6), tentacle +12 (1d8+6 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 15

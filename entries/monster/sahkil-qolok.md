@@ -18,12 +18,12 @@ subtypes = ["evil", "extraplanar", "sahkil"]
 size = "large"
 alignment = "neutral evil"
 ac = "31/13/27"
-hp = "243~18d10+144"
+hp = "243 (18d10+144); fast healing 5"
 fortitude = "+16"
 reflex = "+17"
 will = "+17; +8 vs. mind-affecting effects"
 melee = "2 slams +26 (1d8+9), tongue +26 (2d6+9 plus grab), bite +26 (1d8+9), 2 claws +26 (1d6+9)"
-special_attacks = "instill phobia~look of fear (30 ft., DC 26)~spirit touch~tongue"
+special_attacks = "instill phobia~look of fear (30 ft., DC 26)~spirit touch~swallow whole (16d6 bludgeoning damage and frightened, AC 19, 24 hp)~tongue"
 special_qualities = "easy to call, emotional focus, skip between"
 abilities = ["28", "19", "27", "16", "22", "21"]
 +++
@@ -50,12 +50,11 @@ Armor class: 31
 Touch: 13
 Flat-footed: 27
 AC modifiers: +4 Dex, +18 natural, -1 size
-Hit points: 243 (18d10+144)
+Hit points: 243 (18d10+144); [fast healing](ref/umr/fast-healing) 5
 Fort: +16
 Ref: +17
 Will: +17; +8 vs. mind-affecting effects
 Dr: 10/good
-Fh: 5
 Immune: death effects, disease, divinations, fear effects, poison
 Resist: cold 10, electricity 10, sonic 10
 Sr: 27
@@ -69,8 +68,7 @@ Melee: 2 slams +26 (1d8+9), tongue +26 (2d6+9 plus [grab](ref/umr/grab)), bite +
 Reach: 10
 Reach P: 15 ft. with tongue, 5 ft. with bite
 Space: 10
-Spec Att: instill phobia, look of fear (30 ft., DC 26), spirit touch, tongue
-Swallow: 16d6 bludgeoning damage and frightened, AC 19, 24 hp
+Spec Att: instill phobia, look of fear (30 ft., DC 26), spirit touch, swallow whole (16d6 bludgeoning damage and frightened, AC 19, 24 hp), tongue
 :::
 
 ::: statblock

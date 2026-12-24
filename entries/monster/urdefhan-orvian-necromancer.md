@@ -18,12 +18,12 @@ subtypes = ["native"]
 size = "medium"
 alignment = "neutral evil"
 ac = "21/15/18"
-hp = "108~11d6+3d10+53~14"
+hp = "108 (14 HD; 11d6+3d10+53)"
 fortitude = "+13"
 reflex = "+11"
 will = "+14"
 melee = "mwk dagger +12/+7 (1d4+3/19-20), bite +6 (1d4+1)"
-special_attacks = "Strength damage"
+special_attacks = "blood drain (1 Con)~Strength damage"
 special_qualities = "arcane bond (ring of protection +2), daemonic pact, life sight 10 ft. (11 rounds/day), power over undead"
 abilities = ["17", "16", "17", "20", "15", "16"]
 +++
@@ -52,7 +52,7 @@ Armor class: 21
 Touch: 15
 Flat-footed: 18
 AC modifiers: +4 armor, +2 deflection, +3 Dex, +2 natural
-Hit points: 108 (11d6+3d10+53\~14)
+Hit points: 108 (14 HD; 11d6+3d10+53)
 Fort: +13
 Ref: +11
 Will: +14
@@ -66,9 +66,8 @@ Sr: 23
 
 ::: statblock
 Speed: 30 ft.
-B Drain: 1 Con
 Melee: mwk dagger +12/+7 (1d4+3/19-20), bite +6 (1d4+1)
-Spec Att: Strength damage
+Spec Att: blood drain (1 Con), Strength damage
 :::
 
 ::: statblock
@@ -101,7 +100,7 @@ Combat maneuver bonus: +11
 Combat maneuver defense: 26
 Feats: Arcane Armor Training, Combat Casting, Craft Wand, Great Fortitude, Greater Spell Focus (necromancy), Improved Channel, Iron Will, Reach Spell, Scribe Scroll, Spell Focus (necromancy), Turn Undead
 Skills: Bluff +13, Intimidate +14, Knowledge (arcana, dungeoneering, planes, religion) +20, Linguistics +18, Perception +11, Sense Motive +12, Spellcraft +22, Stealth +16
-Languages: Aboleth, Abyssal, Aklo, Common, Dark Folk, Dwarven, Elven, Gm, Goblin, Infernal, Orc, Orvian, Shae, Thassilonian, Undercommon, Yithian
+Languages: Aboleth, Abyssal, Aklo, Common, Dark Folk, Dwarven, Elven, Gnome, Goblin, Infernal, Orc, Orvian, Shae, Thassilonian, Undercommon, Yithian
 Special qualities: arcane bond (ring of protection +2), daemonic pact, life sight 10 ft. (11 rounds/day), power over undead
 Combat gear: scroll of summon monster V, wand of dimension door (22 charges)
 Other gear: +1 spell storing studded leather, mwk dagger, cloak of resistance +2, ring of protection +2, spellbook (contains all prepared spells, plus [animate dead](ref/spell/animate-dead), [create undead](ref/spell/create-undead), six 1st-level, four 2nd-level, three 3rd-level, three 4th-level, and two 5th-level spells of the GM's choice), 20 onyx gems (50 gp each)

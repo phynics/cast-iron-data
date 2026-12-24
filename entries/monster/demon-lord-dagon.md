@@ -18,12 +18,12 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar", "water"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "46/31/39"
-hp = "676~33d10+495"
+hp = "676 (33d10+495); regeneration 30 (deific or mythic)"
 fortitude = "+37"
 reflex = "+24"
 will = "+33"
 melee = "bite +48 (6d6+17/19-20 plus grab), 4 tentacles +43 (2d6+8/19-20 plus grab)"
-special_attacks = "breath weapon~command aquatic creature~poison"
+special_attacks = "breath weapon~command aquatic creature~constrict (2d6+25)~fast swallow~poison~swallow whole (transformation, AC 17, 67 hp)"
 special_qualities = "compression, demon lord traits"
 abilities = ["44", "25", "40", "29", "32", "31"]
 +++
@@ -51,14 +51,13 @@ Armor class: 46
 Touch: 31
 Flat-footed: 39
 AC modifiers: +4 deflection, +7 Dex, +15 natural, +12 profane, -2 size
-Hit points: 676 (33d10+495)
+Hit points: 676 (33d10+495); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +37
 Ref: +24
 Will: +33
 Defensive abilities: Abyssal resurrection, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 20/cold iron, epic, and good
 Immune: ability damage, ability drain, charm effects, compulsion effects, cold, death effects, electricity, energy drain, petrification, and poison
-Regen: 30 (deific or mythic)
 Resist: acid 30, fire 30
 Sr: 39
 :::
@@ -67,14 +66,11 @@ Sr: 39
 
 ::: statblock
 Speed: 40 ft., swim 120 ft.
-Constrict: 2d6+25
-F Swallow: present
 Melee: bite +48 (6d6+17/19-20 plus [grab](ref/umr/grab)), 4 tentacles +43 (2d6+8/19-20 plus grab)
 Reach: 15
 Reach P: 30 ft. with tentacle
 Space: 15
-Spec Att: breath weapon, command aquatic creature, poison
-Swallow: transformation, AC 17, 67 hp
+Spec Att: breath weapon, command aquatic creature, constrict (2d6+25), fast swallow, poison, swallow whole (transformation, AC 17, 67 hp)
 :::
 
 ::: statblock

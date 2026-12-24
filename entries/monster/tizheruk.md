@@ -26,6 +26,7 @@ fortitude = "+9"
 reflex = "+7"
 will = "+2"
 melee = "bite +12 (2d6+10 plus grab) or tongue +12 (grab and pull)"
+special_attacks = "pull (tongue, 15 ft.)~swallow whole (1d6 acid damage, AC 14, 5 hp)"
 special_qualities = "compression, see-through skin"
 abilities = ["24", "17", "21", "2", "13", "6"]
 +++
@@ -62,11 +63,10 @@ Will: +2
 ::: statblock
 Speed: 10 ft., swim 40 ft.
 Melee: bite +12 (2d6+10 plus [grab](ref/umr/grab)) or tongue +12 (grab and pull)
-Pull: tongue, 15 ft.
+Spec Att: pull (tongue, 15 ft.), swallow whole (1d6 acid damage, AC 14, 5 hp)
 Reach: 10
 Reach P: 20 ft. with tongue
 Space: 10
-Swallow: 1d6 acid damage, AC 14, 5 hp
 :::
 
 ### Statistics

@@ -19,12 +19,12 @@ subtypes = ["aquatic"]
 size = "gargantuan"
 alignment = "chaotic evil"
 ac = "30/12/24"
-hp = "248~16d12+144"
+hp = "248 (16d12+144); regeneration 10 (cold iron)"
 fortitude = "+19"
 reflex = "+18"
 will = "+15"
 melee = "bite +25 (2d8+13/19-20 plus poison), 2 claws +25 (2d6+13), tail +20 (2d6+6 plus grab)"
-special_attacks = "breath weapon~death curse"
+special_attacks = "breath weapon~constrict (tail, 2d6+19)~death curse"
 special_qualities = "amphibious"
 abilities = ["36", "23", "28", "5", "21", "26"]
 +++
@@ -51,14 +51,13 @@ Armor class: 30
 Touch: 12
 Flat-footed: 24
 AC modifiers: +6 Dex, +18 natural, -4 size
-Hit points: 248 (16d12+144)
+Hit points: 248 (16d12+144); [regeneration](ref/umr/regeneration) 10 (cold iron)
 Fort: +19
 Ref: +18
 Will: +15
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 15/cold iron
 Immune: cold, curse effects, mind-affecting effects, paralysis, poison, sleep
-Regen: 10 (cold iron)
 Sr: 27
 :::
 
@@ -66,11 +65,10 @@ Sr: 27
 
 ::: statblock
 Speed: 30 ft., swim 60 ft., fly 100 ft. (average)
-Constrict: tail, 2d6+19
 Melee: bite +25 (2d8+13/19-20 plus poison), 2 claws +25 (2d6+13), tail +20 (2d6+6 plus [grab](ref/umr/grab))
 Reach: 20
 Space: 20
-Spec Att: breath weapon, death curse
+Spec Att: breath weapon, constrict (tail, 2d6+19), death curse
 :::
 
 ### Statistics

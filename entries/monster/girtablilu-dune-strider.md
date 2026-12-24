@@ -17,13 +17,13 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "neutral"
 ac = "25/14/20"
-hp = "152~10d10+3d10+81~13"
+hp = "152 (13 HD; 10d10+3d10+81)"
 fortitude = "+12"
 reflex = "+14"
 will = "+12"
 melee = "mwk falchion +17/+12/+7 (2d4+6/18-20), 2 claws +11 (1d6+2 plus grab), sting +11 (1d6+2 plus poison)"
 ranged = "+1 composite longbow +17/+12/+7 (1d8+5/×3)"
-special_attacks = "combat style (archery)~poison"
+special_attacks = "combat style (archery)~constrict (1d6+5)~favored enemy (humans +2)~poison"
 special_qualities = "favored terrain (desert +2), scorpion empathy +13, track +1, undersized weapons, wild empathy +4"
 abilities = ["18", "19", "23", "10", "18", "13"]
 +++
@@ -40,8 +40,7 @@ Size: large
 Type: Monstrous humanoid
 Alignment: Neutral
 Perception: +24
-Senses: Darkvision 60 ft.
-tremorsense: 30
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Experience points: 12,800
 :::
 
@@ -52,7 +51,7 @@ Armor class: 25
 Touch: 14
 Flat-footed: 20
 AC modifiers: +3 armor, +4 Dex, +1 dodge, +8 natural, -1 size
-Hit points: 152 (10d10+3d10+81\~13)
+Hit points: 152 (13 HD; 10d10+3d10+81)
 Fort: +12
 Ref: +14
 Will: +12
@@ -62,13 +61,11 @@ Will: +12
 
 ::: statblock
 Speed: 50 ft.
-Constrict: 1d6+5
-Fav En: humans +2
 Melee: mwk falchion +17/+12/+7 (2d4+6/18-20), 2 claws +11 (1d6+2 plus [grab](ref/umr/grab)), sting +11 (1d6+2 plus poison)
 Ranged: +1 composite longbow +17/+12/+7 (1d8+5/×3)
 Reach: 10
 Space: 10
-Spec Att: combat style (archery), poison
+Spec Att: combat style (archery), constrict (1d6+5), favored enemy (humans +2), poison
 :::
 
 ::: statblock

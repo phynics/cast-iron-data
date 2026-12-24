@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+4"
 will = "+7"
 melee = "bite +6 (1d8+2 plus grab), 2 claws +7 (1d6+2 plus grab)"
-special_attacks = "stunning claw (4/day, DC 15)"
+special_attacks = "pounce~rake (2 claws +7, 1d6+2)~stunning claw (4/day, DC 15)"
 special_qualities = "fade"
 abilities = ["15", "13", "14", "10", "17", "10"]
 +++
@@ -66,11 +66,9 @@ Sr: 15
 ::: statblock
 Speed: 40 ft.
 Melee: bite +6 (1d8+2 plus [grab](ref/umr/grab)), 2 claws +7 (1d6+2 plus grab)
-Pounce: present
-Rake: 2 claws +7, 1d6+2
 Reach: 10
 Space: 10
-Spec Att: stunning claw (4/day, DC 15)
+Spec Att: pounce, rake (2 claws +7, 1d6+2), stunning claw (4/day, DC 15)
 :::
 
 ::: statblock

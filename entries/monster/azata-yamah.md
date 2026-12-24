@@ -27,7 +27,7 @@ reflex = "+10"
 will = "+7"
 melee = "+2 returning starknife +14/+9 (1d4+5/×3)"
 ranged = "+2 returning starknife +14 (1d4+5/×3)"
-special_attacks = "steal magic"
+special_attacks = "steal magic~sneak attack +1d6"
 special_qualities = "infused weapon"
 abilities = ["17", "20", "14", "13", "15", "20"]
 +++
@@ -69,8 +69,7 @@ Resist: cold 10, fire 10
 Speed: 30 ft., fly 100 ft. (perfect)
 Melee: +2 [returning](ref/magic-enh/returning) starknife +14/+9 (1d4+5/×3)
 Ranged: +2 returning starknife +14 (1d4+5/×3)
-Sneak: +1d6
-Spec Att: steal magic
+Spec Att: steal magic, sneak attack +1d6
 :::
 
 ::: statblock

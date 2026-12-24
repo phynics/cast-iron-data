@@ -34,13 +34,12 @@ two immense bat wings._
 
 ::: statblock
 Challenge rating: 18
-blindsense: 30
 Alignment: Chaotic evil
 Initiative: +11
 Size: medium
 Type: outsider
 Perception: +36
-Senses: Darkvision 60 ft., Detect good, Detect magic, See invisibility
+Senses: Blindsense 30 ft., Darkvision 60 ft., Detect good, Detect magic, See invisibility
 Subtype: Chaotic, Demodand, Evil, Extraplanar
 Experience points: 153,600
 :::

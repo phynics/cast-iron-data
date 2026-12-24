@@ -19,12 +19,12 @@ subtypes = ["augmented humanoid", "human"]
 size = "medium"
 alignment = "neutral evil"
 ac = "25/15/20"
-hp = "61~5d8+35"
+hp = "61 (5d8+35); fast healing 5"
 fortitude = "+7"
 reflex = "+10"
 will = "+5; +4 vs. bardic performance, language-dependent, and sonic"
 melee = "slam +7 (1d4+4 plus energy drain)"
-special_attacks = "bardic performance 24 rounds/day (countersong, distraction, fascinate [DC 18], inspire competence +2, inspire courage +2)~blood drain~children of the night~create spawn~dominate (DC 18)"
+special_attacks = "bardic performance 24 rounds/day (countersong, distraction, fascinate [DC 18], inspire competence +2, inspire courage +2)~blood drain~children of the night~create spawn~dominate (DC 18)~energy drain (2 levels, DC 18)"
 special_qualities = "bardic knowledge +2, change shape (dire bat or wolf; beast shape II), gaseous form, lore master 1/day, shadowless, spider climb, versatile performance (dance)"
 abilities = ["18", "18", "-", "15", "12", "22"]
 +++
@@ -50,13 +50,12 @@ Armor class: 25
 Touch: 15
 Flat-footed: 20
 AC modifiers: +4 armor, +4 Dex, +1 dodge, +6 natural
-Hit points: 61 (5d8+35)
+Hit points: 61 (5d8+35); [fast healing](ref/umr/fast-healing) 5
 Fort: +7
 Ref: +10
 Will: +5; +4 vs. bardic performance, language-dependent, and sonic
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 10/magic and silver
-Fh: 5
 Immune: [undead traits](ref/umr/undead-traits)
 Resist: cold 10, electricity 10
 Weaknesses: vampire weaknesses
@@ -66,9 +65,8 @@ Weaknesses: vampire weaknesses
 
 ::: statblock
 Speed: 30 ft.
-E Drain: 2 levels, DC 18
 Melee: slam +7 (1d4+4 plus energy drain)
-Spec Att: bardic performance 24 rounds/day ([countersong](ref/performance/countersong), [distraction](ref/performance/distraction), [fascinate](ref/performance/fascinate) \[DC 18\], [inspire competence](ref/performance/inspire-competence) +2, [inspire courage](ref/performance/inspire-courage) +2), blood drain, children of the night, create spawn, dominate (DC 18)
+Spec Att: bardic performance 24 rounds/day ([countersong](ref/performance/countersong), [distraction](ref/performance/distraction), [fascinate](ref/performance/fascinate) \[DC 18\], [inspire competence](ref/performance/inspire-competence) +2, [inspire courage](ref/performance/inspire-courage) +2), blood drain, children of the night, create spawn, dominate (DC 18), energy drain (2 levels, DC 18)
 :::
 
 ::: statblock

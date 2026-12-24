@@ -19,7 +19,7 @@ subtypes = ["extraplanar"]
 size = "large"
 alignment = "neutral evil"
 ac = "28/16/21"
-hp = "184~16d10+96"
+hp = "184 (16d10+96); fast healing 5"
 fortitude = "+16"
 reflex = "+16"
 will = "+11"
@@ -52,12 +52,11 @@ Armor class: 28
 Touch: 16
 Flat-footed: 21
 AC modifiers: +6 Dex, +1 dodge, +12 natural, -1 size
-Hit points: 184 (16d10+96)
+Hit points: 184 (16d10+96); [fast healing](ref/umr/fast-healing) 5
 Fort: +16
 Ref: +16
 Will: +11
 Dr: 10/magic
-Fh: 5
 Immune: bleed, cold, disease, mind-affecting effects, poison
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::

@@ -18,7 +18,7 @@ subtypes = ["chaotic", "evil", "extraplanar", "qlippoth"]
 size = "large"
 alignment = "chaotic evil"
 ac = "33/25/21"
-hp = "290~20d10+180"
+hp = "290 (20d10+180); fast healing 10"
 fortitude = "+25"
 reflex = "+30"
 will = "+18"
@@ -51,14 +51,12 @@ Armor class: 33
 Touch: 25
 Flat-footed: 21
 AC modifiers: +4 deflection, +12 Dex, +8 natural, -1 size
-Hit points: 290 (20d10+180)
+Hit points: 290 (20d10+180); [fast healing](ref/umr/fast-healing) 10
 Fort: +25
 Ref: +30
 Will: +18
-Defensive abilities: displacement, _[freedom of movement](ref/spell/freedom-of-movement)_
+Defensive abilities: displacement, evasion, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 15/cold iron and lawful
-Evasion: present
-Fh: 10
 Immune: acid, cold, poison, mind-affecting effects
 Resist: electricity 10, fire 10
 Sr: 25 vs. lawful spells and creatures

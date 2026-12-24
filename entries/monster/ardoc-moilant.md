@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+4"
 will = "+10"
 melee = "gore +21 (2d6+15/19-20), 2 vise-pincers +21 (1d8+10 plus grab)"
-special_attacks = "resounding burst~shovelhead~vise-pincers"
+special_attacks = "constrict (1d8+11)~resounding burst~shovelhead~trample (2d6+15, DC 26)~vise-pincers"
 special_qualities = "death throes, stable footing"
 abilities = ["31", "11", "-", "10", "18", "9"]
 +++
@@ -64,12 +64,10 @@ Weaknesses: thaumaturgical field
 
 ::: statblock
 Speed: 30 ft.
-Constrict: 1d8+11
 Melee: gore +21 (2d6+15/19-20), 2 vise-pincers +21 (1d8+10 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: resounding burst, shovelhead, vise-pincers
-Trample: 2d6+15, DC 26
+Spec Att: constrict (1d8+11), resounding burst, shovelhead, trample (2d6+15, DC 26), vise-pincers
 :::
 
 ### Statistics

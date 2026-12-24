@@ -23,6 +23,7 @@ fortitude = "+8"
 reflex = "+12"
 will = "+13"
 melee = "bite +15 (2d6+3), 2 claws +15 (1d8+3), tail +15 (1d8+1 plus grab)"
+special_attacks = "constrict (1d8+3)"
 special_qualities = "change shape (greater polymorph)"
 abilities = ["17", "18", "18", "23", "16", "19"]
 +++
@@ -32,13 +33,12 @@ _This anemic protean wears a wizard's robe and garish jewelry._
 ::: statblock
 Challenge rating: 9
 aura: spellwarp aura (30 ft.)
-blindsense: 30
 Alignment: Chaotic neutral
 Initiative: +8
 Size: medium
 Type: outsider
 Perception: +18
-Senses: Arcane sight, Darkvision 60 ft., Detect law
+Senses: Arcane sight, Blindsense 30 ft., Darkvision 60 ft., Detect law
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Experience points: 6,400
 :::
@@ -65,7 +65,7 @@ Sr: 20
 
 ::: statblock
 Speed: 30 ft., swim 30 ft., fly 30 ft. (perfect)
-Constrict: 1d8+3
+Spec Att: constrict (1d8+3)
 Melee: bite +15 (2d6+3), 2 claws +15 (1d8+3), tail +15 (1d8+1 plus [grab](ref/umr/grab))
 :::
 

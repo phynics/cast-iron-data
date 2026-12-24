@@ -18,13 +18,13 @@ subtypes = ["earth", "mythic"]
 size = "medium"
 alignment = "chaotic neutral"
 ac = "40/32/28"
-hp = "422~25d6+335"
+hp = "422 (25d6+335); regeneration 30 (air; see airbane)"
 fortitude = "+18"
 reflex = "+26"
 will = "+23; second save"
 melee = "earth whip +26/+21/+16 (10d6+20/19-20 bludgeoning, piercing, or slashing plus hex) or leaf whip +26/+21/+16 (20d6+30/19-20 slashing plus hex)"
 ranged = "earth blast +36 (10d6+30/19-20 bludgeoning, piercing, or slashing plus hex) or leaf blast +36 (20d6+40/19-20 slashing plus hex)"
-special_attacks = "infusions (bowling infusion, deadly earth, entangling infusion, extended range, fragmentation, grappling infusion, impale, kinetic whip, mobile blast, pushing infusion, snake, wall)~terrakinesis~witch of the fey"
+special_attacks = "infusions (bowling infusion, deadly earth, entangling infusion, extended range, fragmentation, grappling infusion, impale, kinetic whip, mobile blast, pushing infusion, snake, wall)~mythic power (10/day, +1d12)~terrakinesis~witch of the fey"
 special_qualities = "divine source, sylvan grace"
 abilities = ["28", "35", "30", "27", "28", "31"]
 +++
@@ -43,9 +43,8 @@ Type: fey
 Initiative: +26, Mythic Improved Initiative
 Size: medium
 Perception: +37
-Senses: Low-light vision
+Senses: Low-light vision, Tremorsense 120 ft.
 Subtype: Earth, Mythic
-tremorsense: 120
 Experience points: 409,600
 :::
 
@@ -56,29 +55,27 @@ Armor class: 40
 Touch: 32
 Flat-footed: 28
 AC modifiers: +10 deflection, +12 Dex, +8 natural
-Hit points: 422 (25d6+335)
+Hit points: 422 (25d6+335); [regeneration](ref/umr/regeneration) 30 (air; see airbane)
 Fort: +18
 Ref: +26
 Will: +23; second save
 Dr: 15/cold iron and epic
 Immune: daze, mind-affecting effects, stagger, stun
-Regen: 30 (air; see airbane)
 Resist: acid 30, cold 30, electricity 30, fire 30, sonic 30
 Sr: 32
+Weaknesses: airbane
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 60 ft., burrow 60 ft., climb 60 ft.
-M Power: 10/day, +1d12
+Speed: 60 ft., burrow 60 ft., climb 60 ft.; earth glide
 Melee: earth whip +26/+21/+16 (10d6+20/19-20 bludgeoning, piercing, or slashing plus hex) or leaf whip +26/+21/+16 (20d6+30/19-20 slashing plus hex)
 Ranged: earth blast +36 (10d6+30/19-20 bludgeoning, piercing, or slashing plus hex) or leaf blast +36 (20d6+40/19-20 slashing plus hex)
 Reach: 5
 Reach P: 10 ft. with earth whip or leaf whip
-Sp Extra: earth glide
 Space: 5
-Spec Att: infusions (bowling infusion, deadly earth, entangling infusion, extended range, fragmentation, grappling infusion, impale, kinetic whip, mobile blast, pushing infusion, snake, wall), terrakinesis, witch of the fey
+Spec Att: infusions (bowling infusion, deadly earth, entangling infusion, extended range, fragmentation, grappling infusion, impale, kinetic whip, mobile blast, pushing infusion, snake, wall), mythic power (10/day, +1d12), terrakinesis, witch of the fey
 :::
 
 ::: statblock

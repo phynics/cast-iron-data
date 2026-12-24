@@ -51,7 +51,7 @@ Hit points: 22 (3d8+9)
 Fort: +6
 Ref: +6
 Will: +3
-Evasion: present
+Defensive abilities: evasion
 :::
 
 ### Offense

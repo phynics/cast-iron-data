@@ -22,6 +22,7 @@ fortitude = "+17"
 reflex = "+12"
 will = "+10"
 melee = "bite +22 (6d6+25/19-20 plus grab)"
+special_attacks = "constrict (6d6+25)~fast swallow~swallow whole (6d6+25 bludgeoning, AC 22, 18 hp)"
 abilities = ["44", "14", "25", "2", "17", "8"]
 +++
 
@@ -56,12 +57,10 @@ Will: +10
 
 ::: statblock
 Speed: 30 ft., climb 30 ft., swim 30 ft.
-Constrict: 6d6+25
-F Swallow: present
+Spec Att: constrict (6d6+25), fast swallow, swallow whole (6d6+25 bludgeoning, AC 22, 18 hp)
 Melee: bite +22 (6d6+25/19-20 plus [grab](ref/umr/grab))
 Reach: 30
 Space: 30
-Swallow: 6d6+25 bludgeoning, AC 22, 18 hp
 :::
 
 ### Statistics

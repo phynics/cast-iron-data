@@ -23,7 +23,7 @@ hp = "115~11d10+55"
 fortitude = "+12"
 reflex = "+15"
 will = "+13"
-melee = "+1 shocking burst scorpion whip +12/+7/+2 (1d6+2 plus 1d6 electricity) or slam +14 (1d6+1)"
+melee = "+1 shocking burst scorpion whip +12/+7/+2 (1d6+2/18-20 plus 1d6 electricity) or slam +14 (1d6+1)"
 special_attacks = "lifeburst"
 special_qualities = "crackling whip, unearthly grace"
 abilities = ["12", "19", "20", "16", "15", "21"]
@@ -61,7 +61,7 @@ Immune: cold, electricity
 
 ::: statblock
 Speed: 30 ft., fly 40 ft. (good)
-Melee: +1 [shocking burst](ref/magic-enh/shocking-burst) scorpion whip +12/+7/+2 (1d6+2 plus 1d6 electricity) or slam +14 (1d6+1)
+Melee: +1 [shocking burst](ref/magic-enh/shocking-burst) scorpion whip +12/+7/+2 (1d6+2/18-20 plus 1d6 electricity) or slam +14 (1d6+1)
 Reach: 10
 Space: 10
 Spec Att: lifeburst

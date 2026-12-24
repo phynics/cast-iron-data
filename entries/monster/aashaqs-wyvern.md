@@ -23,6 +23,7 @@ fortitude = "+11"
 reflex = "+7"
 will = "+9"
 melee = "bite +13 (2d6+5 plus grab), 2 stings +13 (1d6+5 plus poison), 2 wings +8 (1d6+2)"
+special_attacks = "breath weapon (30-ft. cone, 6d6 fire damage plus fumes, Reflex DC 19 half, usable every 1d4 rounds)~rake (2 talons +16, 1d6+5)"
 special_qualities = "hold breath"
 abilities = ["21", "12", "20", "9", "12", "11"]
 +++
@@ -37,7 +38,7 @@ Type: dragon
 Initiative: +5
 Size: large
 Perception: +20
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Scent
 Experience points: 4,800
 :::
 
@@ -61,9 +62,8 @@ Sr: 19
 
 ::: statblock
 Speed: 20 ft., swim 40 ft., fly 60 ft. (poor)
-Br Weap: 30-ft. cone, 6d6 fire damage plus fumes, Reflex DC 19 half, usable every 1d4 rounds
+Spec Att: breath weapon (30-ft. cone, 6d6 fire damage plus fumes, Reflex DC 19 half, usable every 1d4 rounds), rake (2 talons +16, 1d6+5)
 Melee: bite +13 (2d6+5 plus [grab](ref/umr/grab)), 2 stings +13 (1d6+5 plus poison), 2 wings +8 (1d6+2)
-Rake: 2 talons +16, 1d6+5
 Reach: 5
 Space: 10
 :::

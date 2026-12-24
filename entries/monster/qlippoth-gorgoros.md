@@ -63,10 +63,9 @@ Sr: 20
 ### Offense
 
 ::: statblock
-Speed: 40 ft., burrow 40 ft.
+Speed: 40 ft., burrow 40 ft.; earth glide
 Melee: bite +21 (4d6+15)
 Reach: 10
-Sp Extra: earth glide
 Space: 10
 Spec Att: feast of stone, gaze, horrific appearance (DC 22), writhing tails
 :::

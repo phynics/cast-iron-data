@@ -26,7 +26,7 @@ fortitude = "+16"
 reflex = "+8"
 will = "+8"
 melee = "bite +24 (2d6+9/19-20), 2 claws +24 (1d8+9)"
-special_attacks = "roar"
+special_attacks = "rend (2 claws, 1d8+13)~roar"
 special_qualities = "flight, territorial"
 abilities = ["28", "6", "23", "3", "13", "12"]
 +++
@@ -66,9 +66,8 @@ Weaknesses: distracted by beauty
 Speed: 30 ft., fly 20 ft. (clumsy)
 Melee: bite +24 (2d6+9/19-20), 2 claws +24 (1d8+9)
 Reach: 10
-Rend: 2 claws, 1d8+13
 Space: 10
-Spec Att: roar
+Spec Att: rend (2 claws, 1d8+13), roar
 :::
 
 ### Statistics

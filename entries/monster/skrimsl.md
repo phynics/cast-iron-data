@@ -24,7 +24,7 @@ fortitude = "+15"
 reflex = "+14"
 will = "+13"
 melee = "bite +25 (4d6+10/19-20 plus 2d6 electricity and grab), tail slap +20 (2d10+5 plus 2d6 electricity)"
-special_attacks = "electricity field"
+special_attacks = "electricity field~swallow whole (3d6+10 bludgeoning plus 2d6 electricity damage, AC 18, 17 hp)"
 abilities = ["31", "18", "21", "4", "23", "18"]
 +++
 
@@ -66,8 +66,7 @@ Speed: 20 ft., swim 50 ft.
 Melee: bite +25 (4d6+10/19-20 plus 2d6 electricity and [grab](ref/umr/grab)), tail slap +20 (2d10+5 plus 2d6 electricity)
 Reach: 15
 Space: 15
-Spec Att: electricity field
-Swallow: 3d6+10 bludgeoning plus 2d6 electricity damage, AC 18, 17 hp
+Spec Att: electricity field, swallow whole (3d6+10 bludgeoning plus 2d6 electricity damage, AC 18, 17 hp)
 :::
 
 ::: statblock

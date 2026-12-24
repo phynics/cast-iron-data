@@ -26,6 +26,7 @@ fortitude = "+5"
 reflex = "+10"
 will = "+7; +4 vs. poison"
 melee = "bite +11 (1d4+1), 2 claws +11 (1d3+1)"
+special_attacks = "pounce"
 special_qualities = "bardic knowledge +7, lay on hands (3d6, 6/day, as a 7th-level paladin)"
 abilities = ["12", "16", "17", "19", "15", "16"]
 +++
@@ -68,7 +69,7 @@ Sr: 17
 ::: statblock
 Speed: 30 ft.
 Melee: bite +11 (1d4+1), 2 claws +11 (1d3+1)
-Pounce: present
+Spec Att: pounce
 :::
 
 ::: statblock

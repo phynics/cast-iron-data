@@ -24,6 +24,7 @@ reflex = "+7"
 will = "+7"
 melee = "mwk greataxe +10 (3d6+9/×3)"
 ranged = "rock +5 (1d8+6)"
+special_attacks = "rock throwing (100 ft.)"
 abilities = ["23", "14", "19", "7", "14", "8"]
 +++
 
@@ -63,7 +64,7 @@ Speed: 30 ft.
 Melee: mwk greataxe +10 (3d6+9/×3)
 Ranged: rock +5 (1d8+6)
 Reach: 10
-Rock Th: 100 ft.
+Spec Att: rock throwing (100 ft.)
 Space: 10
 :::
 

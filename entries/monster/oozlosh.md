@@ -19,13 +19,13 @@ subtypes = ["giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "28/15/24"
-hp = "209~12d8+10d8+110~22"
+hp = "209 (22 HD; 12d8+10d8+110)"
 fortitude = "+21"
 reflex = "+12"
 will = "+18"
 melee = "+1 trident +23/+18/+13/+8 (2d6+8) or 2 slams +22 (1d6+7)"
 ranged = "rock +19 (1d8+7)"
-special_attacks = "scythe of evil (5 rounds, 1/day)"
+special_attacks = "channel negative energy (7/day, DC 19, 5d6)~rock throwing (120 ft.)~scythe of evil (5 rounds, 1/day)"
 abilities = ["25", "19", "21", "12", "23", "14"]
 +++
 
@@ -53,25 +53,23 @@ Armor class: 28
 Touch: 15
 Flat-footed: 24
 AC modifiers: +3 armor, +2 deflection, +4 Dex, +10 natural, -1 size
-Hit points: 209 (12d8+10d8+110\~22)
+Hit points: 209 (22 HD; 12d8+10d8+110)
 Fort: +21
 Ref: +12
 Will: +18
 Resist: cold 10
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft.
-Ch N En: 7/day, DC 19, 5d6
 Melee: +1 trident +23/+18/+13/+8 (2d6+8) or 2 slams +22 (1d6+7)
 Ranged: rock +19 (1d8+7)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: scythe of evil (5 rounds, 1/day)
+Spec Att: channel negative energy (7/day, DC 19, 5d6), rock throwing (120 ft.), scythe of evil (5 rounds, 1/day)
 :::
 
 ::: statblock

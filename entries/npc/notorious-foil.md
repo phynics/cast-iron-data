@@ -80,7 +80,7 @@ Base Atk: +12
 CMB: +13
 CMD: 31
 Feats: [Arcane Strike](ref/feat/arcane-strike), [Deadly Aim](ref/feat/deadly-aim), [Dodge](ref/feat/dodge), [Mobility](ref/feat/mobility), [Point-Blank Shot](ref/feat/point-blank-shot), [Precise Shot](ref/feat/precise-shot), [Weapon Finesse](ref/feat/weapon-finesse), [Weapon Focus (rapier](ref/feat/weapon-focus), sling)
-Skills: Acrobatics +6 (+2 when jumping), Climb +3, Knowledge (arcane, dungeoneering, history, local, nature, nobility, planes) +12, Perception +14, Perform (act, oratory) +27, Perform (dance, sing) +22, Spellcraft +18, Stealth +28, Use Magic Device +22
+Skills: Acrobatics +6 (+2 when jumping), Climb +3, Knowledge (arcana, dungeoneering, history, local, nature, nobility, planes) +12, Perception +14, Perform (act, oratory) +27, Perform (dance, sing) +22, Spellcraft +18, Stealth +28, Use Magic Device +22
 Languages: Common, Halfling
 SQ: bardic knowledge +8, jack-of-all-trades (use any skill, all skills are class skills), lore master 3/day, versatile performance (act, dance, comedy, oratory)
 Combat Gear: scrolls of [bestow curse](ref/spell/bestow-curse) (2), scroll of [bull's strength](ref/spell/bulls-strength), wand of [magic missile](ref/spell/magic-missile) (CL 9th, 50 charges)

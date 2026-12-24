@@ -18,7 +18,7 @@ subtypes = ["augmented humanoid", "incorporeal"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "19/19/15"
-hp = "70~3d10+3d8+36~6"
+hp = "70 (6 HD; 3d10+3d8+36)"
 fortitude = "+9"
 reflex = "+9"
 will = "+5; +1 vs. fear"
@@ -49,16 +49,12 @@ Armor class: 19
 Touch: 19
 Flat-footed: 15
 AC modifiers: +5 deflection, +3 Dex, +1 dodge
-Hit points: 70 (3d10+3d8+36\~6)
+Hit points: 70 (6 HD; 3d10+3d8+36)
 Fort: +9
 Ref: +9
 Will: +5; +1 vs. fear
-Chan Res: +4
-Defensive abilities: bravery +1, rejuvenation
-Evasion: present
+Defensive abilities: bravery +1, channel resistance +4, evasion, trap sense +1, incorporeal, rejuvenation
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
-Trap S: +1
 :::
 
 ### Offense

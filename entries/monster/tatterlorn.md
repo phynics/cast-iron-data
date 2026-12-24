@@ -52,8 +52,7 @@ Hit points: 84 (8d8+48)
 Fort: +8
 Ref: +6
 Will: +9
-Chan Res: +2
-Defensive abilities: forsaken
+Defensive abilities: channel resistance +2, forsaken
 Immune: [undead traits](ref/umr/undead-traits)
 :::
 

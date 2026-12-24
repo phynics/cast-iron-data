@@ -58,6 +58,7 @@ SQ: size alteration, spriggan magic, spriggan skills
 Environment: any hills or forests
 Organization: solitary, pair, or mob (3-12)
 Treasure: NPC Gear (leather armor, masterwork morningstar, light crossbow with 10 bolts, other treasure)
+Senses: Low-light vision
 :::
 
 ## Special Abilities {#special-abilities}

@@ -19,12 +19,12 @@ subtypes = ["augmented humanoid", "human", "orc"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "21/14/16"
-hp = "136~9d12+72"
+hp = "136 (9d12+72); fast healing 5"
 fortitude = "+13"
 reflex = "+10"
 will = "+8"
 melee = "+1 greataxe +20/+15 (1d12+16/×3), bite +14 (1d4+5 plus energy drain), slam +15 (1d4+5 plus energy drain)"
-special_attacks = "blood drain~children of the night~create spawn~dominate (DC 20)~rage (24 rounds/day)~rage powers (animal fury, bleeding blow, no escape, powerful blow +3)"
+special_attacks = "blood drain~children of the night~create spawn~dominate (DC 20)~energy drain (2 levels, DC 20)~rage (24 rounds/day)~rage powers (animal fury, bleeding blow, no escape, powerful blow +3)"
 special_qualities = "change shape (dire bat or wolf; beast shape II), fast movement, gaseous form, orc blood, shadowless, spider climb"
 abilities = ["30", "18", "-", "10", "14", "22"]
 +++
@@ -50,18 +50,14 @@ Armor class: 21
 Touch: 14
 Flat-footed: 16
 AC modifiers: +1 deflection, +4 Dex, +1 dodge, +7 natural, -2 rage
-Hit points: 136 (9d12+72)
+Hit points: 136 (9d12+72); [fast healing](ref/umr/fast-healing) 5
 Fort: +13
 Ref: +10
 Will: +8
-Chan Res: +4
-Defensive abilities: orc ferocity
+Defensive abilities: channel resistance +4, improved uncanny dodge, orc ferocity, trap sense +3
 Dr: 10/magic and silver and **DR** 1/-
-Fh: 5
 Immune: [undead traits](ref/umr/undead-traits)
-Improved uncanny dodge: present
 Resist: cold 10, electricity 10
-Trap S: +3
 Weaknesses: vampire weaknesses
 :::
 
@@ -69,9 +65,8 @@ Weaknesses: vampire weaknesses
 
 ::: statblock
 Speed: 40 ft.
-E Drain: 2 levels, DC 20
 Melee: +1 greataxe +20/+15 (1d12+16/×3), bite +14 (1d4+5 plus energy drain), slam +15 (1d4+5 plus energy drain)
-Spec Att: blood drain, children of the night, create spawn, dominate (DC 20), rage (24 rounds/day), rage powers ([animal fury](ref/ragepower/animal-fury), [bleeding blow](ref/ragepower/bleeding-blow), [no escape](ref/ragepower/no-escape), [powerful blow](ref/ragepower/powerful-blow) +3)
+Spec Att: blood drain, children of the night, create spawn, dominate (DC 20), energy drain (2 levels, DC 20), rage (24 rounds/day), rage powers ([animal fury](ref/ragepower/animal-fury), [bleeding blow](ref/ragepower/bleeding-blow), [no escape](ref/ragepower/no-escape), [powerful blow](ref/ragepower/powerful-blow) +3)
 :::
 
 ### Tactics

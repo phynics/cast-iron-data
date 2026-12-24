@@ -18,11 +18,11 @@ subtypes = ["angel", "extraplanar", "good"]
 size = "large"
 alignment = "neutral good"
 ac = "38/38/30"
-hp = "387~25d10+250"
+hp = "387 (25d10+250); regeneration 15 (evil artifacts)"
 fortitude = "+24"
 reflex = "+18"
 will = "+24; +4 vs. poison, +4 resistance vs. evil"
-melee = "+1 holy merciful halberd +36/+31/+26/+21 (2d8+16/19-20/×3)"
+melee = "+1 holy merciful halberd +36/+31/+26/+21 (2d8+16/19-20/×3) or slam +34 (2d8+15)"
 ranged = "+1 holy merciful composite longbow +33/+28/+23/+18 (2d6+11/×3)"
 special_qualities = "change shape (alter self), empyrean insights, lucent arms, lucent body"
 abilities = ["30", "27", "30", "23", "30", "25"]
@@ -51,24 +51,22 @@ Armor class: 38
 Touch: 38
 Flat-footed: 30
 AC modifiers: +8 Dex, +7 insight, +14 sacred, -1 size; +4 deflection vs. evil
-Hit points: 387 (25d10+250)
+Hit points: 387 (25d10+250); [regeneration](ref/umr/regeneration) 15 (evil artifacts)
 Fort: +24
 Ref: +18
 Will: +24; +4 vs. poison, +4 resistance vs. evil
-Defensive abilities: heed no call
+Defensive abilities: heed no call, uncanny dodge
 Dr: 15/piercing and evil
 Immune: acid, cold, petrification
-Regen: 15 (evil artifacts)
 Resist: electricity 10, fire 10
 Sr: 31
-Uncanny dodge: present
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 50 ft., fly 120 ft. (good)
-Melee: +1 [holy](ref/magic-enh/holy) [merciful](ref/magic-enh/merciful) halberd +36/+31/+26/+21 (2d8+16/19-20/×3)
+Melee: +1 [holy](ref/magic-enh/holy) [merciful](ref/magic-enh/merciful) halberd +36/+31/+26/+21 (2d8+16/19-20/×3) or slam +34 (2d8+15)
 Ranged: +1 holy merciful composite longbow +33/+28/+23/+18 (2d6+11/×3)
 Reach: 10
 Space: 10

@@ -38,12 +38,11 @@ armor and weapons seem quite solid._
 
 ::: statblock
 Challenge rating: 8
-blindsense: 60
 Initiative: +3
 Alignment: Lawful evil
 Size: medium
 Perception: +17
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Incorporeal
 Type: undead
 Experience points: 4,800
@@ -60,10 +59,8 @@ Hit points: 93 (11d8+44)
 Fort: +7
 Ref: +6
 Will: +10
-Chan Res: +4
-Defensive abilities: rejuvenation
+Defensive abilities: channel resistance +4, incorporeal, rejuvenation
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 Resist: acid 5, fire 5
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
@@ -94,6 +91,7 @@ Combat maneuver defense: 25
 Feats: Combat Expertise, Deadly Aim, Improved Shield Bash, Shield Slam, Two-Weapon Fighting, Weapon Focus (longsword)
 Skills: Fly +15, Intimidate +18, Knowledge (religion) +10, Perception +17, Sense Motive +17, Survival +14
 Special qualities: Common
+Languages: Common
 :::
 
 ### Ecology

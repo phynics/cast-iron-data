@@ -19,7 +19,7 @@ subtypes = ["giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "15/10/14"
-hp = "32~5d8+10"
+hp = "32 (5d8+10); regeneration 5 (acid or fire)"
 fortitude = "+6"
 reflex = "+2"
 will = "+3"
@@ -50,11 +50,10 @@ Armor class: 15
 Touch: 10
 Flat-footed: 14
 AC modifiers: +1 Dex, +5 natural, -1 size
-Hit points: 32 (5d8+10)
+Hit points: 32 (5d8+10); [regeneration](ref/umr/regeneration) 5 (acid or fire)
 Fort: +6
 Ref: +2
 Will: +3
-Regen: 5 (acid or fire)
 :::
 
 ### Offense

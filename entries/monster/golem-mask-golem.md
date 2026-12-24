@@ -56,7 +56,7 @@ Ref: +6
 Will: +2
 Dr: 5/bludgeoning
 Immune: [construct traits](ref/umr/construct-traits), magic
-Vulner: sonic
+Weaknesses: vulnerability to sonic
 :::
 
 ### Offense

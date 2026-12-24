@@ -24,7 +24,7 @@ fortitude = "+19"
 reflex = "+9"
 will = "+17"
 melee = "+1 greataxe +26/+21/+16 (3d6+17/19-20/×3), gore +20 (1d8+5) or gore +25 (1d8+16)"
-special_attacks = "bronze mask~steel-shod hooves"
+special_attacks = "bronze mask~powerful charge (gore, 2d8+16)~steel-shod hooves~trample (2d6+16, DC 28)"
 special_qualities = "compression"
 abilities = ["33", "19", "30", "17", "26", "14"]
 +++
@@ -64,11 +64,9 @@ Resist: fire 20
 ::: statblock
 Speed: 30 ft.
 Melee: +1 greataxe +26/+21/+16 (3d6+17/19-20/×3), gore +20 (1d8+5) or gore +25 (1d8+16)
-Pow Ch: gore, 2d8+16
 Reach: 10
 Space: 10
-Spec Att: bronze mask, steel-shod hooves
-Trample: 2d6+16, DC 28
+Spec Att: bronze mask, powerful charge (gore, 2d8+16), steel-shod hooves, trample (2d6+16, DC 28)
 :::
 
 ### Statistics

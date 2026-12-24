@@ -24,7 +24,7 @@ fortitude = "+25"
 reflex = "+16"
 will = "+25"
 melee = "bite +38 (4d6+14/19-20), 2 claws +38 (2d8+14), tail slap +33 (sweeping scrawl), 2 wings +39 (2d6+7)"
-special_attacks = "crush~hindering shards~master scrivener~powerful wings~scrivener~sweeping scrawl~tail sweep"
+special_attacks = "breath weapon (120-foot line, 20d10 slashing damage, Reflex DC 33 half)~crush~hindering shards~master scrivener~powerful wings~scrivener~sweeping scrawl~tail sweep"
 special_qualities = "planar infusion (300 ft.)"
 abilities = ["39", "6", "29", "24", "29", "24"]
 +++
@@ -63,12 +63,11 @@ Sr: 34
 
 ::: statblock
 Speed: 60 ft., fly 250 ft. (clumsy)
-Br Weap: 120-foot line, 20d10 slashing damage, Reflex DC 33 half
 Melee: bite +38 (4d6+14/19-20), 2 claws +38 (2d8+14), tail slap +33 (sweeping scrawl), 2 wings +39 (2d6+7)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: crush, hindering shards, master scrivener, powerful wings, scrivener, sweeping scrawl, tail sweep
+Spec Att: breath weapon (120-foot line, 20d10 slashing damage, Reflex DC 33 half), crush, hindering shards, master scrivener, powerful wings, scrivener, sweeping scrawl, tail sweep
 :::
 
 ::: statblock

@@ -23,7 +23,7 @@ fortitude = "+36"
 reflex = "+26"
 will = "+31"
 melee = "Aizerghaul +52/+47/+42/+37 (2d8+28/19-20/×3), gore +40 (2d8+6 plus 2d6 fire plus burn), bite +40 (1d8+6)"
-special_attacks = "glaive mastery~scroll use"
+special_attacks = "burn (4d6 fire, DC 40)~glaive mastery~powerful charge (gore, 4d8+19 plus 2d6 fire and burn)~scroll use"
 special_qualities = "change shape (any animal, magical beast, or minotaur; greater polymorph), infernal brand, language mastery"
 abilities = ["36", "32", "38", "37", "29", "35"]
 +++
@@ -66,13 +66,11 @@ Sr: 38
 
 ::: statblock
 Speed: 50 ft., fly 50 ft. (good)
-Burn: 4d6 fire, DC 40
 Melee: Aizerghaul +52/+47/+42/+37 (2d8+28/19-20/×3), gore +40 (2d8+6 plus 2d6 fire plus burn), bite +40 (1d8+6)
-Pow Ch: gore, 4d8+19 plus 2d6 fire and burn
 Reach: 10
 Reach P: 20 ft. with glaive
 Space: 10
-Spec Att: glaive mastery, scroll use
+Spec Att: burn (4d6 fire, DC 40), glaive mastery, powerful charge (gore, 4d8+19 plus 2d6 fire and burn), scroll use
 :::
 
 ::: statblock

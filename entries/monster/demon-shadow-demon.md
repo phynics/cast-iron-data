@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+11"
 will = "+7"
 melee = "2 claws +11 touch (1d6 plus 1d6 cold), bite +11 touch (1d8 plus 1d6 cold)"
-special_attacks = "sprint~shadow blend"
+special_attacks = "pounce~sprint~shadow blend"
 abilities = ["-", "18", "17", "14", "14", "19"]
 +++
 
@@ -55,7 +55,7 @@ Ref: +11
 Will: +7
 Dr: 10/cold iron or good
 Immune: cold, electricity, poison
-Incorporeal: present
+Defensive abilities: incorporeal
 Resist: acid 10, fire 10
 Sr: 17
 Weaknesses: sunlight powerlessness
@@ -66,8 +66,7 @@ Weaknesses: sunlight powerlessness
 ::: statblock
 Speed: fly 40 ft. (perfect)
 Melee: 2 claws +11 touch (1d6 plus 1d6 cold), bite +11 touch (1d8 plus 1d6 cold)
-Pounce: present
-Spec Att: sprint, shadow blend
+Spec Att: pounce, sprint, shadow blend
 :::
 
 ::: statblock

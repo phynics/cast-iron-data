@@ -21,7 +21,7 @@ subtypes = ["asura", "evil", "extraplanar", "lawful"]
 size = "medium"
 alignment = "lawful evil"
 ac = "20/14/16"
-hp = "76~9d10+27"
+hp = "76 (9d10+27); regeneration 5 (good weapons, good spells)"
 fortitude = "+6"
 reflex = "+11"
 will = "+9; dual mind, +2 vs. enchantments"
@@ -53,13 +53,12 @@ Armor class: 20
 Touch: 14
 Flat-footed: 16
 AC modifiers: +3 Dex, +1 dodge, +6 natural
-Hit points: 76 (9d10+27)
+Hit points: 76 (9d10+27); [regeneration](ref/umr/regeneration) 5 (good weapons, good spells)
 Fort: +6
 Ref: +11
 Will: +9; dual mind, +2 vs. enchantments
 Dr: 5/good
 Immune: curse effects, disease, [flanking](ref/rule/flanking), poison
-Regen: 5 (good weapons, good spells)
 Resist: acid 10, electricity 10
 Sr: 18
 :::

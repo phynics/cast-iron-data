@@ -25,7 +25,7 @@ reflex = "+17"
 will = "+16"
 melee = "swarm (6d6+6 plus distraction)"
 ranged = "rock +29/+24/+19/+14 (6d6+6)"
-special_attacks = "landslide~powerful swarm~rumble"
+special_attacks = "distraction (DC 30)~landslide~powerful swarm~rock throwing (120 ft.)~rumble~trample (6d6+6, DC 26)"
 special_qualities = "mountaineer"
 abilities = ["18", "13", "27", "10", "22", "15"]
 +++
@@ -39,10 +39,9 @@ Alignment: Chaotic neutral
 Initiative: +1
 Type: outsider
 Perception: +33
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 120 ft.
 Subtype: Earth, Elemental, Extraplanar, Swarm
 Size: tiny
-tremorsense: 120
 Experience points: 204,800
 :::
 
@@ -67,14 +66,11 @@ Sr: 30
 
 ::: statblock
 Speed: 50 ft.
-Distraction: 30
 Melee: swarm (6d6+6 plus distraction)
 Ranged: rock +29/+24/+19/+14 (6d6+6)
 Reach: 0
-Rock Th: 120 ft.
 Space: 10
-Spec Att: landslide, powerful swarm, rumble
-Trample: 6d6+6, DC 26
+Spec Att: distraction (DC 30), landslide, powerful swarm, rock throwing (120 ft.), rumble, trample (6d6+6, DC 26)
 :::
 
 ::: statblock

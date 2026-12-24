@@ -24,7 +24,7 @@ fortitude = "+24"
 reflex = "+17"
 will = "+25"
 melee = "bite +38 (4d6+19/19-20), 2 claws +37 (2d8+13/19-20), tail slap +35 (2d8+19), 2 wings +35 (2d6+6)"
-special_attacks = "crush~decaying breath~entombing crush~inexorable attacks~lingering rot~rotting breath (1d6 negative levels)~tail sweep"
+special_attacks = "breath weapon (60-ft. cone, 20d10 negative energy, Reflex DC 32 half)~crush~decaying breath~entombing crush~inexorable attacks~lingering rot~rotting breath (1d6 negative levels)~tail sweep"
 special_qualities = "compression, planar infusion (300 ft.)"
 abilities = ["37", "8", "27", "24", "29", "24"]
 +++
@@ -65,12 +65,11 @@ Sr: 32
 
 ::: statblock
 Speed: 60 ft., fly 250 ft. (clumsy)
-Br Weap: 60-ft. cone, 20d10 negative energy, Reflex DC 32 half
 Melee: bite +38 (4d6+19/19-20), 2 claws +37 (2d8+13/19-20), tail slap +35 (2d8+19), 2 wings +35 (2d6+6)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: crush, decaying breath, entombing crush, inexorable attacks, lingering rot, rotting breath (1d6 negative levels), tail sweep
+Spec Att: breath weapon (60-ft. cone, 20d10 negative energy, Reflex DC 32 half), crush, decaying breath, entombing crush, inexorable attacks, lingering rot, rotting breath (1d6 negative levels), tail sweep
 :::
 
 ::: statblock
@@ -94,7 +93,7 @@ Ability scores: Str 37, Dex 8, Con 27, Int 24, Wis 29, Cha 24
 Base attack bonus: +28
 Combat maneuver bonus: +45
 Combat maneuver defense: 54 (58 vs. trip)
-Feats: Alertness, Critical Focus, Greater Vital Strike, Improved Critical (×2: bite, claw), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Multiattack, Snatch, Staggering Critical, Step Up, Vital Strike, Weapon Focus (bite)
+Feats: Alertness, Critical Focus, Greater Vital Strike, Improved Critical (bite, claw), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Multiattack, Snatch, Staggering Critical, Step Up, Vital Strike, Weapon Focus (bite)
 Skills: Bluff +38, Diplomacy +38, Fly +16, Intimidate +38, Knowledge (arcana, engineering, history, planes, religion) +38, Perception +44, Sense Motive +44, Spellcraft +38, Stealth +18
 Languages: Abyssal, Celestial, Common, Draconic, Infernal
 Special qualities: [compression](ref/umr/compression), planar infusion (300 ft.)

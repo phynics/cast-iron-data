@@ -23,6 +23,7 @@ fortitude = "+16"
 reflex = "+5"
 will = "+3"
 melee = "bite +15 (4d6+22/19-20)"
+special_attacks = "trample (2d8 + 22, DC 30)"
 special_qualities = "buoyant, shell, slow and steady (see giant tortoise)"
 abilities = ["40", "7", "24", "2", "11", "9"]
 +++
@@ -61,7 +62,7 @@ Speed: 20 ft.
 Melee: bite +15 (4d6+22/19-20)
 Reach: 30
 Space: 30
-Trample: 2d8 + 22, DC 30
+Spec Att: trample (2d8 + 22, DC 30)
 :::
 
 ### Statistics

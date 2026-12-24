@@ -26,7 +26,7 @@ fortitude = "+7"
 reflex = "+7"
 will = "+2"
 melee = "bite +8 (1d6+2 plus grab), 2 slam +8 (1d4+2 plus poison)"
-special_attacks = "shriek"
+special_attacks = "blood drain (1d2 Constitution)~shriek"
 abilities = ["15", "18", "17", "8", "13", "10"]
 +++
 
@@ -64,12 +64,11 @@ Weaknesses: vulnerable to supernatural darkness
 
 ::: statblock
 Speed: 40 ft., burrow 10 ft., climb 40 ft.
-B Drain: 1d2 Constitution
 Melee: bite +8 (1d6+2 plus [grab](ref/umr/grab)), 2 slam +8 (1d4+2 plus poison)
 Reach: 5
 Reach P: 10 ft. with slam
 Space: 5
-Spec Att: shriek
+Spec Att: blood drain (1d2 Constitution), shriek
 :::
 
 ### Statistics

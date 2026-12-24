@@ -24,6 +24,7 @@ fortitude = "+15"
 reflex = "+10"
 will = "+6"
 melee = "3 bites +20 (1d8+7 plus 1d8 fire plus cerberus's jaws)"
+special_attacks = "rend (2 bites, 1d8+10 or 3 bites, 1d8+14)"
 abilities = ["24", "12", "22", "6", "15", "8"]
 +++
 
@@ -63,7 +64,7 @@ Will: +6
 Speed: 30 ft.
 Melee: 3 bites +20 (1d8+7 plus 1d8 fire plus cerberus's jaws)
 Reach: 5
-Rend: 2 bites, 1d8+10 or 3 bites, 1d8+14
+Spec Att: rend (2 bites, 1d8+10 or 3 bites, 1d8+14)
 Space: 10
 :::
 

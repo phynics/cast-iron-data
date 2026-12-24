@@ -42,9 +42,8 @@ Initiative: +8
 Size: medium
 Alignment: Neutral evil
 Perception: +16
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Thoughtsense 60 ft.
 Subtype: Incorporeal
-thoughtsense: 60
 Type: undead
 Experience points: 3,200
 :::
@@ -60,9 +59,8 @@ Hit points: 84 (8d8+48)
 Fort: +8
 Ref: +6
 Will: +8
-Chan Res: +2
+Defensive abilities: channel resistance +2, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense

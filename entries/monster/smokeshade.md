@@ -54,7 +54,7 @@ Hit points: 22 (4d8+4)
 Fort: +2
 Ref: +5
 Will: +5
-Amorph: present
+Defensive abilities: amorphous
 Sr: 13
 :::
 

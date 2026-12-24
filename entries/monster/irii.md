@@ -19,7 +19,7 @@ subtypes = ["extraplanar", "shapechanger"]
 size = "medium"
 alignment = "lawful neutral or chaotic neutral"
 ac = "34/26/25"
-hp = "333~23d10+207"
+hp = "333 (23d10+207); fast healing 10"
 fortitude = "+16"
 reflex = "+22"
 will = "+18"
@@ -52,24 +52,21 @@ Armor class: 34
 Touch: 26
 Flat-footed: 25
 AC modifiers: +8 Dex, +1 dodge, +7 insight, +8 natural
-Hit points: 333 (23d10+207)
+Hit points: 333 (23d10+207); [fast healing](ref/umr/fast-healing) 10
 Fort: +16
 Ref: +22
 Will: +18
-Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, frozen moment, temporal insight, temporal mastery
+Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, frozen moment, improved evasion, temporal insight, temporal mastery
 Dr: 15/chaos or lawful (see text)
-Fh: 10
 Immune: disease, paralysis, slow, stun
-Improved evasion: present
 Sr: 30
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 60 ft., fly 90 ft. (perfect)
+Speed: 60 ft., fly 90 ft. (perfect) (30 ft., fly 60 ft. without _[haste](ref/spell/haste)_)
 Melee: 2 +2 adamantine longswords +31/+26/+21/+16 (1d8+10/17-20)
-Sp Extra: (30 ft., fly 60 ft. without _[haste](ref/spell/haste)_)
 Spec Att: curse of time, temporal manipulation
 :::
 

@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+9"
 will = "+6"
 melee = "2 claws +11 (1d4+2)"
-special_attacks = "detect thoughts (DC 17)"
+special_attacks = "detect thoughts (DC 17)~sneak attack +3d6"
 special_qualities = "beguiling dance, change shape (any humanoid; alter self), swift change"
 abilities = ["15", "19", "18", "12", "13", "18"]
 +++
@@ -63,8 +63,7 @@ Sr: 21
 ::: statblock
 Speed: 40 ft.
 Melee: 2 claws +11 (1d4+2)
-Sneak: +3d6
-Spec Att: detect thoughts (DC 17)
+Spec Att: detect thoughts (DC 17), sneak attack +3d6
 :::
 
 ::: statblock

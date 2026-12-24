@@ -18,12 +18,12 @@ subtypes = ["kaiju", "water"]
 size = "colossal"
 alignment = "chaotic neutral"
 ac = "47/13/36"
-hp = "717~35d8+560"
+hp = "717 (35d8+560); fast healing 30"
 fortitude = "+27"
 reflex = "+23"
 will = "+24"
 melee = "6 tentacles +40 (4d6+21/19-20 plus 2d6 acid and grab)"
-special_attacks = "acid beam~hurl foe~infuse terrain"
+special_attacks = "acid beam~constrict (4d6+31 plus 2d6 acid)~fast swallow~hurl foe~infuse terrain~swallow whole (10d6 acid and 10d6 bludgeoning damage, AC 27, 71 hp)"
 special_qualities = "massive"
 abilities = ["52", "31", "42", "3", "32", "27"]
 +++
@@ -39,9 +39,8 @@ Size: colossal
 Initiative: +14
 Type: ooze
 Perception: +32
-Senses: Darkvision 600 ft.
+Senses: Darkvision 600 ft., Tremorsense 600 ft.
 Subtype: Kaiju, Water
-tremorsense: 600
 Experience points: 6,553,600
 :::
 
@@ -52,14 +51,12 @@ Armor class: 47
 Touch: 13
 Flat-footed: 36
 AC modifiers: +10 Dex, +1 dodge, +34 natural, -8 size
-Hit points: 717 (35d8+560)
+Hit points: 717 (35d8+560); [fast healing](ref/umr/fast-healing) 30
 Fort: +27
 Ref: +23
 Will: +24
-Defensive abilities: absorb magic, recovery
+Defensive abilities: absorb magic, ferocity, recovery
 Dr: 20/epic
-Ferocity: present
-Fh: 30
 Immune: ability damage, ability drain, acid, death effects, disease, energy drain, fear, poison, [ooze traits](ref/umr/ooze-traits)
 Resist: acid 30, cold 30, electricity 30, fire 30, sonic 30, negative energy 30
 Sr: 40
@@ -69,13 +66,10 @@ Sr: 40
 
 ::: statblock
 Speed: 50 ft., climb 50 ft., swim 100 ft.
-Constrict: 4d6+31 plus 2d6 acid
-F Swallow: present
 Melee: 6 tentacles +40 (4d6+21/19-20 plus 2d6 acid and [grab](ref/umr/grab))
 Reach: 60
 Space: 80
-Spec Att: acid beam, hurl foe, infuse terrain
-Swallow: 10d6 acid and 10d6 bludgeoning damage, AC 27, 71 hp
+Spec Att: acid beam, constrict (4d6+31 plus 2d6 acid), fast swallow, hurl foe, infuse terrain, swallow whole (10d6 acid and 10d6 bludgeoning damage, AC 27, 71 hp)
 :::
 
 ### Statistics

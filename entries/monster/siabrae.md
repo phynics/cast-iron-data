@@ -27,7 +27,7 @@ fortitude = "+15"
 reflex = "+5"
 will = "+16; +4 vs. fey and plant-targeted effects"
 melee = "+2 defending quarterstaff +13/+8 (1d6+3), gore +11 (1d8+1 plus petrification [DC 23])"
-special_attacks = "blight mastery~wild shape 6/day Druid"
+special_attacks = "blight mastery~wild shape 6/day"
 special_qualities = "blightbond (Earth domain), nature sense, a thousand faces, trackless step, wild empathy +20, woodland stride"
 abilities = ["12", "9", "-", "12", "24", "22"]
 +++
@@ -43,9 +43,8 @@ Initiative: +3
 Size: medium
 Alignment: Neutral evil
 Perception: +32
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Subtype: Augmented humanoid, Earth
-tremorsense: 60
 Type: undead
 Experience points: 51,200
 :::
@@ -61,8 +60,7 @@ Hit points: 178 (14d8+112)
 Fort: +15
 Ref: +5
 Will: +16; +4 vs. fey and plant-targeted effects
-Chan Res: +4
-Defensive abilities: blighted rebirth
+Defensive abilities: blighted rebirth, channel resistance +4
 Dr: 10/adamantine and bludgeoning
 Immune: fire, poison, [undead traits](ref/umr/undead-traits)
 Resist: acid 20
@@ -71,10 +69,9 @@ Resist: acid 20
 ### Offense
 
 ::: statblock
-Speed: 30 ft., burrow 30 ft., (20 ft. in armor)
+Speed: 30 ft. (20 ft. in armor), burrow 30 ft.; earth glide
 Melee: +2 defending quarterstaff +13/+8 (1d6+3), gore +11 (1d8+1 plus petrification \[DC 23\])
-Sp Extra: earth glide
-Spec Att: blight mastery, wild shape 6/day Druid
+Spec Att: blight mastery, wild shape 6/day
 :::
 
 ::: statblock

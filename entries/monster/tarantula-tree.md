@@ -18,12 +18,12 @@ creature_type = "plant"
 size = "colossal"
 alignment = "chaotic neutral"
 ac = "34/12/24"
-hp = "325~26d8+208"
+hp = "325 (26d8+208); fast healing 20"
 fortitude = "+23"
 reflex = "+18"
 will = "+17"
 melee = "4 vines +28 (2d8+16/19-20 plus grab)"
-special_attacks = "encage"
+special_attacks = "constrict (2d8+16)~encage~trample (4d6+24, DC 39)"
 special_qualities = "freeze (as grove of trees)"
 abilities = ["42", "30", "26", "13", "25", "17"]
 +++
@@ -34,12 +34,10 @@ _This towering mass of vegetation balances itself upon several long and misshape
 Challenge rating: 19
 Alignment: Chaotic neutral
 Size: colossal
-greensight: 60
 Initiative: +14
 Perception: +36
-Senses: Low-light vision
+Senses: Greensight 60 ft., Low-light vision, Tremorsense 90 ft.
 Type: plant
-tremorsense: 90
 Experience points: 204,800
 :::
 
@@ -50,13 +48,12 @@ Armor class: 34
 Touch: 12
 Flat-footed: 24
 AC modifiers: +10 Dex, +22 natural, -8 size
-Hit points: 325 (26d8+208)
+Hit points: 325 (26d8+208); [fast healing](ref/umr/fast-healing) 20
 Fort: +23
 Ref: +18
 Will: +17
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 20/slashing
-Fh: 20
 Immune: [plant traits](ref/umr/plant-traits)
 :::
 
@@ -64,12 +61,10 @@ Immune: [plant traits](ref/umr/plant-traits)
 
 ::: statblock
 Speed: 40 ft.
-Constrict: 2d8+16
 Melee: 4 vines +28 (2d8+16/19-20 plus [grab](ref/umr/grab))
 Reach: 30
 Space: 30
-Spec Att: encage
-Trample: 4d6+24, DC 39
+Spec Att: constrict (2d8+16), encage, trample (4d6+24, DC 39)
 :::
 
 ::: statblock

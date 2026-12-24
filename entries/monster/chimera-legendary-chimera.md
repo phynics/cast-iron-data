@@ -23,6 +23,7 @@ fortitude = "+15"
 reflex = "+12"
 will = "+8"
 melee = "bite +23 (2d8+8/19-20 plus grab), bite +23 (2d6+8 plus burn), 2 claws +23 (1d8+8), gore +23 (2d6+8)"
+special_attacks = "breath weapon (60-ft. cone, 13d8 fire damage, Reflex DC 23 for half, usable every 1d4 rounds)~burn (2d8, DC 23)~swallow whole (2d6 bludgeoning plus 8d8 fire damage, AC 19, 17 hp)"
 abilities = ["27", "10", "21", "5", "12", "10"]
 +++
 
@@ -61,12 +62,10 @@ Sr: 24
 
 ::: statblock
 Speed: 30 ft.
-Br Weap: 60-ft. cone, 13d8 fire damage, Reflex DC 23 for half, usable every 1d4 rounds
-Burn: 2d8, DC 23
+Spec Att: breath weapon (60-ft. cone, 13d8 fire damage, Reflex DC 23 for half, usable every 1d4 rounds), burn (2d8, DC 23), swallow whole (2d6 bludgeoning plus 8d8 fire damage, AC 19, 17 hp)
 Melee: bite +23 (2d8+8/19-20 plus [grab](ref/umr/grab)), bite +23 (2d6+8 plus burn), 2 claws +23 (1d8+8), gore +23 (2d6+8)
 Reach: 10
 Space: 15
-Swallow: 2d6 bludgeoning plus 8d8 fire damage, AC 19, 17 hp
 :::
 
 ### Statistics

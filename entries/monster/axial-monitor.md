@@ -19,7 +19,7 @@ subtypes = ["extraplanar", "lawful"]
 size = "large"
 alignment = "lawful neutral"
 ac = "30/12/27"
-hp = "210~20d10+100"
+hp = "210 (20d10+100); regeneration 5 (chaotic or magic)"
 fortitude = "+17"
 reflex = "+11"
 will = "+18"
@@ -34,13 +34,12 @@ torsos are topped with a single head bearing three faces, each set in a bland, s
 
 ::: statblock
 Challenge rating: 15
-blindsight: 30
 Initiative: +7
 Size: large
 Alignment: Lawful neutral
 Type: outsider
 Perception: +41
-Senses: Darkvision 90 ft., True seeing
+Senses: Blindsight 30 ft., Darkvision 90 ft., True seeing
 Subtype: Extraplanar, Lawful
 Experience points: 51,200
 :::
@@ -52,13 +51,12 @@ Armor class: 30
 Touch: 12
 Flat-footed: 27
 AC modifiers: +6 armor, +3 Dex, +12 natural, -1 size
-Hit points: 210 (20d10+100)
+Hit points: 210 (20d10+100); [regeneration](ref/umr/regeneration) 5 (chaotic or magic)
 Fort: +17
 Ref: +11
 Will: +18
 Dr: 10/chaotic
 Immune: disease, electricity, mind-affecting effects
-Regen: 5 (chaotic or magic)
 Resist: cold 10, fire 10
 Sr: 26
 :::
@@ -66,7 +64,7 @@ Sr: 26
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor)
 Melee: +1 merciful greatclub +26/+21/+16/+11 (2d8+10), tentacle +20 (1d6+3 plus [grab](ref/umr/grab)), slam +20 (2d6+3 plus energized maul) or +1 axiomatic glaive +26 (2d8+10/×3), +1 merciful greatclub +26 (2d8+10), tentacle +25 (1d6+3 plus grab), slam +25 (2d6+3 plus energized maul)
 Reach: 10
 Reach P: 15 ft. with glaive and tentacle

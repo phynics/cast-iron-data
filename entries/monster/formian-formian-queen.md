@@ -18,7 +18,7 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "lawful neutral"
 ac = "32/6/32"
-hp = "276~24d10+144"
+hp = "276 (24d10+144); fast healing 10"
 fortitude = "+15"
 reflex = "+13"
 will = "+20"
@@ -33,14 +33,12 @@ brood._
 
 ::: statblock
 Challenge rating: 17
-blindsense: 30
 Initiative: +6 (+10 with hive mind)
 Size: large
 Alignment: Lawful neutral
 Type: Monstrous humanoid
 Perception: +35 (+39 with hive mind)
-Senses: Darkvision 60 ft., Hive mind
-tremorsense: 60
+Senses: Blindsense 30 ft., Darkvision 60 ft., Hive mind, Tremorsense 60 ft.
 Experience points: 102,400
 :::
 
@@ -51,12 +49,11 @@ Armor class: 32
 Touch: 6
 Flat-footed: 32
 AC modifiers: -3 Dex, +26 natural, -1 size
-Hit points: 276 (24d10+144)
+Hit points: 276 (24d10+144); [fast healing](ref/umr/fast-healing) 10
 Fort: +15
 Ref: +13
 Will: +20
 Dr: 10/-
-Fh: 10
 Resist: sonic 10
 :::
 

@@ -17,12 +17,12 @@ creature_type = "magical beast"
 size = "colossal"
 alignment = "chaotic evil"
 ac = "42/7/37"
-hp = "525~30d10+360"
+hp = "525 (30d10+360); regeneration 30"
 fortitude = "+29"
 reflex = "+24"
 will = "+22"
 melee = "bite +36 (4d8+14/19-20 plus 6d6 acid), 4 claws +36 (4d6+14/19-20)"
-special_attacks = "crush~devour magic~disease~thunderous steps~terrible claws"
+special_attacks = "crush~devour magic~disease~rend (2 claws, 4d8+21)~thunderous steps~trample (4d8+21, DC 39)~terrible claws"
 special_qualities = "hibernation, massive, no breath"
 abilities = ["38", "21", "35", "3", "30", "20"]
 +++
@@ -35,8 +35,7 @@ Size: colossal
 Initiative: +5
 Type: Magical beast
 Perception: +42
-Senses: Darkvision 600 ft., Low-light vision
-tremorsense: 600
+Senses: Darkvision 600 ft., Low-light vision, Tremorsense 600 ft.
 Experience points: 1,228,800
 :::
 
@@ -47,14 +46,13 @@ Armor class: 42
 Touch: 7
 Flat-footed: 37
 AC modifiers: +5 Dex, +35 natural, -8 size
-Hit points: 525 (30d10+360)
+Hit points: 525 (30d10+360); [regeneration](ref/umr/regeneration) 30
 Fort: +29
 Ref: +24
 Will: +22
 Defensive abilities: regeneration
 Dr: 15/epic
 Immune: ability damage, bleed, disease, energy drain, fire, mind-affecting effects, paralysis, permanent wounds, petrification, poison, polymorph, sonic
-Regen: 30
 Sr: 35
 :::
 
@@ -64,10 +62,8 @@ Sr: 35
 Speed: 60 ft., climb 60 ft., swim 40 ft., fly 90 ft. (poor)
 Melee: bite +36 (4d8+14/19-20 plus 6d6 acid), 4 claws +36 (4d6+14/19-20)
 Reach: 60
-Rend: 2 claws, 4d8+21
 Space: 60
-Spec Att: crush, devour magic, disease, thunderous steps, terrible claws
-Trample: 4d8+21, DC 39
+Spec Att: crush, devour magic, disease, rend (2 claws, 4d8+21), thunderous steps, trample (4d8+21, DC 39), terrible claws
 :::
 
 ### Statistics

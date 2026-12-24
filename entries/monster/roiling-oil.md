@@ -32,13 +32,13 @@ odor permeates the air around it._
 
 ::: statblock
 Challenge rating: 6
-blindsight: 60
 Initiative: -5
 Size: large
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 2,400
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

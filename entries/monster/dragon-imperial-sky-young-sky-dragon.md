@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+10"
 will = "+10"
 melee = "bite +14 (2d6+7), 2 claws +14 (1d8+5), gore +14 (1d8+7), tail slap +12 (1d8+7)"
+special_attacks = "breath weapon (40-ft. cone, 6d8 electricity damage, DC 18)"
 special_qualities = "borne aloft, change shape"
 abilities = ["21", "12", "17", "16", "17", "16"]
 +++
@@ -61,7 +62,7 @@ Immune: electricity, paralysis, sleep
 
 ::: statblock
 Speed: 40 ft., fly 200 ft. (good)
-Br Weap: 40-ft. cone, 6d8 electricity damage, DC 18
+Spec Att: breath weapon (40-ft. cone, 6d8 electricity damage, DC 18)
 Melee: bite +14 (2d6+7), 2 claws +14 (1d8+5), gore +14 (1d8+7), tail slap +12 (1d8+7)
 Reach: 5
 Reach P: 10 ft. with bite and gore

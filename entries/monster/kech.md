@@ -24,6 +24,7 @@ reflex = "+6"
 will = "+5"
 melee = "bite +5 (1d6+1), 2 claws +5 (1d4+1)"
 ranged = "longbow +6 (1d8/×3)"
+special_attacks = "rend (2 claws 1d4 +1)"
 abilities = ["13", "15", "12", "10", "12", "11"]
 +++
 
@@ -60,7 +61,7 @@ Will: +5
 Speed: 40 ft., climb 20 ft.
 Melee: bite +5 (1d6+1), 2 claws +5 (1d4+1)
 Ranged: longbow +6 (1d8/×3)
-Rend: 2 claws 1d4 +1
+Spec Att: rend (2 claws 1d4 +1)
 :::
 
 ::: statblock

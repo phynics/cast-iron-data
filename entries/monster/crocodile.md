@@ -58,10 +58,9 @@ Will: +2
 ### Offense
 
 ::: statblock
-Speed: 20 ft., swim 30 ft.
+Speed: 20 ft., swim 30 ft.; sprint
 Melee: bite +5 (1d8+4 plus [grab](ref/umr/grab)) and tail slap +0 (1d12+2)
 Reach: 5
-Sp Extra: sprint
 Space: 10
 Spec Att: death roll (1d8+6 plus [trip](ref/umr/trip))
 :::

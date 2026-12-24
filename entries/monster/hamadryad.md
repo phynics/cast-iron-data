@@ -18,7 +18,7 @@ creature_type = "fey"
 size = "medium"
 alignment = "chaotic good"
 ac = "29/17/22"
-hp = "190~20d6+120"
+hp = "190 (20d6+120); fast healing 5"
 fortitude = "+12"
 reflex = "+18"
 will = "+18"
@@ -48,12 +48,11 @@ Armor class: 29
 Touch: 17
 Flat-footed: 22
 AC modifiers: +6 Dex, +1 dodge, +12 natural
-Hit points: 190 (20d6+120)
+Hit points: 190 (20d6+120); [fast healing](ref/umr/fast-healing) 5
 Fort: +12
 Ref: +18
 Will: +18
 Dr: 10/cold iron
-Fh: 5
 Resist: acid 30, cold 30, electricity 30
 :::
 

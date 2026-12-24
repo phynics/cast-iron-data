@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+12"
 will = "+10"
 melee = "gore +14 (1d8+5), 2 hooves +8 (1d6+2)"
+special_attacks = "breath weapon (15-ft. cone, 5d6 fire damage, Reflex DC 18 half, usable every 1d4 rounds)~powerful charge (gore, 2d8+14)"
 abilities = ["20", "23", "18", "18", "21", "23"]
 +++
 
@@ -61,9 +62,8 @@ Sr: 18
 
 ::: statblock
 Speed: 60 ft., fly 120 ft. (good)
-Br Weap: 15-ft. cone, 5d6 fire damage, Reflex DC 18 for half, usable every 1d4 rounds
+Spec Att: breath weapon (15-ft. cone, 5d6 fire damage, Reflex DC 18 half, usable every 1d4 rounds), powerful charge (gore, 2d8+14)
 Melee: gore +14 (1d8+5), 2 hooves +8 (1d6+2)
-Pow Ch: gore, 2d8+14
 Reach: 5
 Space: 10
 :::

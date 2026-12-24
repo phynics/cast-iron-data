@@ -23,6 +23,7 @@ fortitude = "+3"
 reflex = "+6"
 will = "+2"
 melee = "1 bite +6 (1d4-2 plus bleed)"
+special_attacks = "bleed (1)~distraction (DC 11)"
 abilities = ["7", "17", "10", "2", "14", "10"]
 +++
 
@@ -58,8 +59,7 @@ Will: +2
 
 ::: statblock
 Speed: 10 ft., fly 50 ft. (average)
-Bleed: 1
-Distraction: 11
+Spec Att: bleed (1), distraction (DC 11)
 Melee: 1 bite +6 (1d4-2 plus bleed)
 :::
 

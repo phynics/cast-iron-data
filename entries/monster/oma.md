@@ -26,6 +26,7 @@ fortitude = "+23"
 reflex = "+10"
 will = "+7"
 melee = "bite +33 (4d6+21 plus 2d6 electricity and grab), tail slap +28 (4d6+10)"
+special_attacks = "capsize~swallow whole (6d6 acid damage, AC 25, 29hp)"
 special_qualities = "carrier, no breath, starflight"
 abilities = ["52", "7", "29", "2", "12", "5"]
 +++
@@ -62,11 +63,10 @@ Immune: cold, electricity, fire
 
 ::: statblock
 Speed: fly 200 ft. (average)
-Capsize: present
+Spec Att: capsize, swallow whole (6d6 acid damage, AC 25, 29hp)
 Melee: bite +33 (4d6+21 plus 2d6 electricity and [grab](ref/umr/grab)), tail slap +28 (4d6+10)
 Reach: 30
 Space: 30
-Swallow: 6d6 acid damage, AC 25, 29hp
 :::
 
 ### Statistics

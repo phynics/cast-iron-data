@@ -19,13 +19,13 @@ subtypes = ["robot"]
 size = "medium"
 alignment = "neutral"
 ac = "23/13/20"
-hp = "131~13d10+20~~40"
+hp = "131 (13d10+20 plus 40 hp force field)"
 fortitude = "+4"
 reflex = "+6"
 will = "+8"
 melee = "claw +19 (1d6+6 plus grab), 2 integrated nanite injectors +19 (1d4+6 plus harvest thoughts)"
 ranged = "integrated sonic rifle +15 ranged touch (3d6 sonic)"
-special_attacks = "harvest thoughts~integrated nanite injectors~integrated sonic rifle"
+special_attacks = "constrict (1d6+9)~harvest thoughts~integrated nanite injectors~integrated sonic rifle"
 abilities = ["22", "15", "-", "12", "15", "1"]
 +++
 
@@ -51,24 +51,23 @@ Armor class: 23
 Touch: 13
 Flat-footed: 20
 AC modifiers: +2 Dex, +1 dodge, +10 natural
-Hit points: 131 (13d10+20\~\~40)
+Hit points: 131 (13d10+20 plus 40 hp force field)
 Fort: +4
 Ref: +6
 Will: +8
 Defensive abilities: [hardness](ref/umr/hardness) 10
 Immune: [construct traits](ref/umr/construct-traits)
 Resist: acid 10, cold 10, fire 10
-Vulner: critical hits and electricity
+Weaknesses: vulnerable to critical hits and electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Constrict: 1d6+9
 Melee: claw +19 (1d6+6 plus [grab](ref/umr/grab)), 2 integrated nanite injectors +19 (1d4+6 plus harvest thoughts)
 Ranged: integrated sonic rifle +15 ranged touch (3d6 sonic)
-Spec Att: harvest thoughts, integrated nanite injectors, integrated sonic rifle
+Spec Att: constrict (1d6+9), harvest thoughts, integrated nanite injectors, integrated sonic rifle
 :::
 
 ### Statistics

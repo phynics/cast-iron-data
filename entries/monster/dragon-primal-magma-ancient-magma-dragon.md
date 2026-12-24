@@ -24,7 +24,7 @@ fortitude = "+22"
 reflex = "+13"
 will = "+21"
 melee = "bite +33 (2d8+18/19-20 plus 10 fire), 2 claws +33 (2d6+12/19-20), tail slap +31 (2d6+18), 2 wings +31 (1d8+6)"
-special_attacks = "crush~magma breath"
+special_attacks = "breath weapon (50-ft. cone, DC 28, 20d6 fire plus special)~crush~magma breath"
 special_qualities = "superheated"
 abilities = ["35", "10", "25", "22", "22", "21"]
 +++
@@ -56,19 +56,18 @@ Will: +21
 Dr: 15/magic
 Immune: fire, paralysis, sleep
 Sr: 28
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., fly 200 ft. (poor)
-Br Weap: 50-ft. cone, DC 28, 20d6 fire plus special
 Melee: bite +33 (2d8+18/19-20 plus 10 fire), 2 claws +33 (2d6+12/19-20), tail slap +31 (2d6+18), 2 wings +31 (1d8+6)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: crush, magma breath
+Spec Att: breath weapon (50-ft. cone, DC 28, 20d6 fire plus special), crush, magma breath
 :::
 
 ::: statblock
@@ -103,7 +102,7 @@ Combat maneuver bonus: +37
 Combat maneuver defense: 47 (51 vs. trip)
 Feats: Flyby Attack, Great Fortitude, Greater Vital Strike, Improved Bull Rush, Improved Critical (bite), Improved Critical (claws), Improved Initiative, Improved Vital Strike, Iron Will, Multiattack, Power Attack, Vital Strike
 Skills: Acrobatics +23 (+27 jump), Climb +38, Escape Artist +23, Fly +18, Intimidate +31, Knowledge (planes) +32, Perception +32, Sense Motive +32, Sleight of Hand +23, Stealth +18, Survival +32, Swim +38
-Languages: Common, Draconic, Dwarven, Elven, Gm, Halfling, Ignan
+Languages: Common, Draconic, Dwarven, Elven, Gnome, Halfling, Ignan
 Special qualities: superheated
 :::
 

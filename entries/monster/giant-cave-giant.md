@@ -25,6 +25,7 @@ reflex = "+3"
 will = "+3"
 melee = "battleaxe +12/+7 (2d6+9/×3) or 2 slams +11 (1d8+6)"
 ranged = "rock +6 (1d8+9)"
+special_attacks = "rock throwing (100 ft.)"
 special_qualities = "axe wielder"
 abilities = ["23", "10", "17", "6", "10", "7"]
 +++
@@ -55,19 +56,18 @@ Hit points: 67 (9d8+27)
 Fort: +9
 Ref: +3
 Will: +3
-Ferocity: present
-Rock Ct: present
+Defensive abilities: ferocity, rock catching
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor)
 Melee: battleaxe +12/+7 (2d6+9/×3) or 2 slams +11 (1d8+6)
 Ranged: rock +6 (1d8+9)
 Reach: 10
-Rock Th: 100 ft.
+Spec Att: rock throwing (100 ft.)
 Space: 10
 :::
 

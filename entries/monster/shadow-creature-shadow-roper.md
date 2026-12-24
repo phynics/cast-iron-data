@@ -24,7 +24,7 @@ reflex = "+5"
 will = "+13"
 melee = "bite +20 (4d8+18/19-20)"
 ranged = "6 strands +10 touch (1d6 Str)"
-special_attacks = "strands"
+special_attacks = "pull (strands, 5 ft.)~strands"
 abilities = ["34", "13", "29", "13", "16", "12"]
 +++
 
@@ -59,7 +59,7 @@ Dr: 10/magic
 Immune: electricity
 Resist: cold 15
 Sr: 27
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -67,11 +67,10 @@ Vulner: fire
 ::: statblock
 Speed: 10 ft.
 Melee: bite +20 (4d8+18/19-20)
-Pull: strands, 5 ft.
 Ranged: 6 strands +10 touch (1d6 Str)
 Reach: 10
 Space: 10
-Spec Att: strands
+Spec Att: pull (strands, 5 ft.), strands
 :::
 
 ### Statistics

@@ -24,7 +24,7 @@ fortitude = "+13"
 reflex = "+9"
 will = "+14; +3 vs. divination"
 melee = "bite +21 (2d6+10), 2 claws +21 (1d8+7/19-20), tail slap +15 (1d8+10), 2 wings +15 (1d6+3)"
-special_attacks = "oppressive heat"
+special_attacks = "breath weapon (80-ft. line, 6d10 hellfire damage, Reflex DC 21 half)~oppressive heat"
 abilities = ["25", "10", "19", "20", "17", "16"]
 +++
 
@@ -61,12 +61,11 @@ Immune: fire, hellfire, mind-affecting effects, paralysis, sleep
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (poor)
-Br Weap: 80-ft. line, 6d10 hellfire damage, Reflex DC 21 half
 Melee: bite +21 (2d6+10), 2 claws +21 (1d8+7/19-20), tail slap +15 (1d8+10), 2 wings +15 (1d6+3)
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 10
-Spec Att: oppressive heat
+Spec Att: breath weapon (80-ft. line, 6d10 hellfire damage, Reflex DC 21 half), oppressive heat
 :::
 
 ::: statblock

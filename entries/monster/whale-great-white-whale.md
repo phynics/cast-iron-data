@@ -23,7 +23,7 @@ fortitude = "+21"
 reflex = "+9"
 will = "+8"
 melee = "bite +25 (6d6+20/19-20), tail slap +20 (3d6+10)"
-special_attacks = "smashing breach"
+special_attacks = "capsize~smashing breach"
 special_qualities = "hold breath"
 abilities = ["50", "6", "27", "2", "11", "5"]
 +++
@@ -34,12 +34,11 @@ hide is laced with scars._
 ::: statblock
 Challenge rating: 14
 Type: animal
-blindsight: 120
 Size: colossal
 Initiative: -2
 Alignment: Neutral
 Perception: +13
-Senses: Low-light vision
+Senses: Blindsight 120 ft., Low-light vision
 Experience points: 38,400
 :::
 
@@ -60,11 +59,10 @@ Will: +8
 
 ::: statblock
 Speed: swim 40 ft.
-Capsize: present
 Melee: bite +25 (6d6+20/19-20), tail slap +20 (3d6+10)
 Reach: 30
 Space: 30
-Spec Att: smashing breach
+Spec Att: capsize, smashing breach
 :::
 
 ### Statistics

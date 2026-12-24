@@ -24,7 +24,7 @@ reflex = "+10"
 will = "+5"
 melee = "bite +14 (1d8+6 plus bleed), 2 talons +14 (1d6+6), 2 wings +9 (1d6+3 plus bleed)"
 ranged = "2 wing razors +10 (2d6+6 plus bleed)"
-special_attacks = "glare~wing razors"
+special_attacks = "bleed (1d6)~glare~wing razors"
 abilities = ["22", "15", "20", "2", "15", "17"]
 +++
 
@@ -55,19 +55,18 @@ Ref: +10
 Will: +5
 Dr: 10/magic and adamantine
 Immune: fire
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft., fly 120 ft. (poor)
-Bleed: 1d6
 Melee: bite +14 (1d8+6 plus bleed), 2 talons +14 (1d6+6), 2 wings +9 (1d6+3 plus bleed)
 Ranged: 2 wing razors +10 (2d6+6 plus bleed)
 Reach: 5
 Space: 10
-Spec Att: glare, wing razors
+Spec Att: bleed (1d6), glare, wing razors
 :::
 
 ### Statistics

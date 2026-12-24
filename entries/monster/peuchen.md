@@ -24,6 +24,7 @@ fortitude = "+13"
 reflex = "+14"
 will = "+9"
 melee = "bite +19 (2d6+9 plus 1d6 bleed, grab, and poison)"
+special_attacks = "bleed (1d6)~blood drain (1d2 Constitution)~constrict (2d6+9)"
 special_qualities = "change shape (Small, Medium, or Large herd animal; beast shape II)"
 abilities = ["22", "23", "20", "13", "16", "21"]
 +++
@@ -59,9 +60,7 @@ Will: +9
 
 ::: statblock
 Speed: 30 ft., fly 50 ft. (good)
-B Drain: 1d2 Constitution
-Bleed: 1d6
-Constrict: 2d6+9
+Spec Att: bleed (1d6), blood drain (1d2 Constitution), constrict (2d6+9)
 Melee: bite +19 (2d6+9 plus 1d6 bleed, [grab](ref/umr/grab), and poison)
 Reach: 5
 Reach P: 10 ft. with bite

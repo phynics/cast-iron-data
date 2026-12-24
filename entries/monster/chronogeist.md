@@ -25,6 +25,7 @@ reflex = "+17"
 will = "+17"
 melee = "2 incorporeal touches +24 touch (8d6 negative energy/19-20)"
 special_attacks = "disrupt time~temporal screech"
+special_qualities = "temporal rejuvenation"
 abilities = ["-", "33", "-", "10", "19", "25"]
 +++
 
@@ -35,10 +36,9 @@ a twisted mask of confusion and terror and its vestments surround it like a ghos
 Challenge rating: 14
 Alignment: Chaotic evil
 Initiative: +15
-Lifesense: present
 Size: medium
 Perception: +31
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Subtype: Incorporeal
 Type: undead
 Experience points: 38,400
@@ -55,9 +55,8 @@ Hit points: 207 (18d8+126)
 Fort: +13
 Ref: +17
 Will: +17
-Chan Res: +4
+Defensive abilities: channel resistance +4, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense
@@ -78,6 +77,7 @@ Combat maneuver defense: 42
 Feats: Combat Reflexes, Dodge, Flyby Attack, Improved Critical (incorporeal touch), Improved Initiative, Improved Iron Will, Iron Will, Mobility, Skill Focus (Perception)
 Skills: Fly +40, Intimidate +28, Perception +31, Sense Motive +25
 Languages: Thassilonian
+Special qualities: temporal rejuvenation
 :::
 
 ### Ecology {#stat-ecology}

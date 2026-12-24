@@ -39,9 +39,8 @@ Size: medium
 Alignment: Neutral evil
 Type: outsider
 Perception: +7
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Subtype: Earth, Elemental, Extraplanar
-tremorsense: 30
 Experience points: 800
 :::
 
@@ -56,7 +55,7 @@ Hit points: 30 (4d10+8)
 Fort: +6
 Ref: +5
 Will: +3
-Amorph: present
+Defensive abilities: amorphous
 Dr: 10/bludgeoning
 Immune: [elemental](ref/subtype/elemental) traits
 :::

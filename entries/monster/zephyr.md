@@ -24,7 +24,7 @@ fortitude = "+11"
 reflex = "+19"
 will = "+15"
 melee = "bite +16 (1d8+7 plus 2d6 sonic), 2 hooves +16 (1d8+7 plus 2d6 sonic)"
-special_attacks = "powerful hooves~thundering blows"
+special_attacks = "breath weapon (90-ft. cone, 6d6 sonic plus wind blast, Reflex DC 24 for half, usable every 1d4 rounds)~pounce~powerful hooves~thundering blows~trample (1d8+10 plus 2d6 sonic, DC 25)"
 special_qualities = "change shape (Large humanoid; alter self), wind resistance"
 abilities = ["25", "28", "23", "14", "20", "21"]
 +++
@@ -64,13 +64,10 @@ Resist: cold 10, sonic 10
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (perfect)
-Br Weap: 90-ft. cone, 6d6 sonic plus wind blast, Reflex DC 24 for half, usable every 1d4 rounds
 Melee: bite +16 (1d8+7 plus 2d6 sonic), 2 hooves +16 (1d8+7 plus 2d6 sonic)
-Pounce: present
 Reach: 5
 Space: 10
-Spec Att: powerful hooves, thundering blows
-Trample: 1d8+10 plus 2d6 sonic, DC 25
+Spec Att: breath weapon (90-ft. cone, 6d6 sonic plus wind blast, Reflex DC 24 for half, usable every 1d4 rounds), pounce, powerful hooves, thundering blows, trample (1d8+10 plus 2d6 sonic, DC 25)
 :::
 
 ::: statblock

@@ -24,6 +24,7 @@ fortitude = "+4"
 reflex = "+6"
 will = "+0"
 melee = "bite +6 (1d3-3 plus attach)"
+special_attacks = "attach~blood drain (1d2 Constitution)"
 abilities = ["5", "16", "12", "1", "10", "5"]
 +++
 
@@ -59,8 +60,7 @@ Defensive abilities: all-around vision
 
 ::: statblock
 Speed: 0 ft., swim 30 ft.
-Attach: present
-B Drain: 1d2 Constitution
+Spec Att: attach, blood drain (1d2 Constitution)
 Melee: bite +6 (1d3-3 plus attach)
 Reach: 0
 Space: 2-1/2

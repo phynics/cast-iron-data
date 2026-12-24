@@ -24,7 +24,7 @@ fortitude = "+17"
 reflex = "+12"
 will = "+12"
 melee = "bite +26 (2d8+10), 2 claws +26 (2d6+10), tail slap +21 (2d8+5), 2 wings +21 (1d8+5)"
-special_attacks = "entropic breath~maw of the Abyss"
+special_attacks = "breath weapon (100-ft. line, 16d6, Reflex DC 25 for half, usable every 1d4 rounds)~entropic breath~maw of the Abyss"
 abilities = ["31", "13", "22", "14", "13", "20"]
 +++
 
@@ -33,7 +33,6 @@ protrusions._
 
 ::: statblock
 Challenge rating: 15
-blindsight: 60
 Alignment: Chaotic evil
 Type: dragon
 Size: huge
@@ -41,6 +40,7 @@ Initiative: +5
 Perception: +22
 Subtype: Chaotic, Evil
 Experience points: 51,200
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -63,12 +63,11 @@ Sr: 26
 
 ::: statblock
 Speed: 30 ft., burrow 30 ft., swim 30 ft., fly 60 ft. (average)
-Br Weap: 100-ft. line, 16d6, Reflex DC 25 for half, usable every 1d4 rounds
 Melee: bite +26 (2d8+10), 2 claws +26 (2d6+10), tail slap +21 (2d8+5), 2 wings +21 (1d8+5)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: entropic breath, maw of the Abyss
+Spec Att: breath weapon (100-ft. line, 16d6, Reflex DC 25 for half, usable every 1d4 rounds), entropic breath, maw of the Abyss
 :::
 
 ::: statblock

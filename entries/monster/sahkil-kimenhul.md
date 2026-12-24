@@ -18,12 +18,12 @@ subtypes = ["evil", "extraplanar", "sahkil"]
 size = "huge"
 alignment = "neutral evil"
 ac = "37/17/28"
-hp = "362~25d10+225"
+hp = "362 (25d10+225); fast healing 20"
 fortitude = "+23"
 reflex = "+17"
 will = "+23; +8 vs. mind-affecting effects"
 melee = "3 bites +35 (2d8+11 plus grab), 4 claws +35 (1d8+11/19-20 plus 1d3 Charisma bleed)"
-special_attacks = "eternal fear~look of fear (120 ft., DC 32)~snatch between~spirit touch~unsettled mind"
+special_attacks = "bleed (1d3 Charisma)~eternal fear~look of fear (120 ft., DC 32)~snatch between~spirit touch~trample (2d8+16, DC 33)~unsettled mind"
 special_qualities = "easy to call, emotional focus, skip between"
 abilities = ["33", "29", "29", "22", "28", "26"]
 +++
@@ -50,13 +50,12 @@ Armor class: 37
 Touch: 17
 Flat-footed: 28
 AC modifiers: +9 Dex, +20 natural, -2 size
-Hit points: 362 (25d10+225)
+Hit points: 362 (25d10+225); [fast healing](ref/umr/fast-healing) 20
 Fort: +23
 Ref: +17
 Will: +23; +8 vs. mind-affecting effects
 Defensive abilities: all-around vision, _[mind blank](ref/spell/mind-blank)_
 Dr: 15/good
-Fh: 20
 Immune: death effects, disease, fear effects, poison
 Resist: cold 20, electricity 20, sonic 20
 Sr: 31
@@ -66,12 +65,10 @@ Sr: 31
 
 ::: statblock
 Speed: 50 ft., climb 50 ft.
-Bleed: 1d3 Charisma
 Melee: 3 bites +35 (2d8+11 plus [grab](ref/umr/grab)), 4 claws +35 (1d8+11/19-20 plus 1d3 Charisma bleed)
 Reach: 15
 Space: 15
-Spec Att: eternal fear, look of fear (120 ft., DC 32), snatch between, spirit touch, unsettled mind
-Trample: 2d8+16, DC 33
+Spec Att: bleed (1d3 Charisma), eternal fear, look of fear (120 ft., DC 32), snatch between, spirit touch, trample (2d8+16, DC 33), unsettled mind
 :::
 
 ::: statblock

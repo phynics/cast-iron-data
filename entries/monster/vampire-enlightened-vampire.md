@@ -19,12 +19,12 @@ subtypes = ["augmented humanoid", "human"]
 size = "medium"
 alignment = "lawful evil"
 ac = "34/25/28"
-hp = "108~11d8+55"
+hp = "108 (11d8+55); fast healing 5"
 fortitude = "+10"
 reflex = "+14"
 will = "+11; +2 vs. enchantments"
 melee = "unarmed strike +15/+10 (2d8+6/19-20 plus energy drain) or flurry of blows +15/+15/+10/+10/+5 (2d8+6/19-20 plus energy drain) or slam +14 (1d4+6 plus energy drain)"
-special_attacks = "blood drain~children of the night~create spawn~dominate (DC 18)~flurry of blows~life from a stone~life funnel~steal ki"
+special_attacks = "blood drain~children of the night~create spawn~dominate (DC 18)~energy drain (2 levels, DC 18)~flurry of blows~life from a stone~life funnel~steal ki"
 special_qualities = "change shape (dire bat or wolf; beast shape II), fast movement, gaseous form, high jump, ki pool (9 points, cold iron/lawful/magic), life funnel, maneuver training, shadowless, slow fall 50 ft., spider climb"
 abilities = ["22", "20", "-", "14", "18", "16"]
 +++
@@ -50,15 +50,13 @@ Armor class: 34
 Touch: 25
 Flat-footed: 28
 AC modifiers: +2 armor, +1 deflection, +5 Dex, +1 dodge, +4 monk, +4 Wis, +7 natural
-Hit points: 108 (11d8+55)
+Hit points: 108 (11d8+55); [fast healing](ref/umr/fast-healing) 5
 Fort: +10
 Ref: +14
 Will: +11; +2 vs. enchantments
-Chan Res: +4
+Defensive abilities: channel resistance +4, improved evasion
 Dr: 10/magic and silver
-Fh: 5
 Immune: disease, poison, [undead traits](ref/umr/undead-traits)
-Improved evasion: present
 Resist: cold 10, electricity 10
 Weaknesses: vampire weaknesses
 :::
@@ -67,9 +65,8 @@ Weaknesses: vampire weaknesses
 
 ::: statblock
 Speed: 60 ft.
-E Drain: 2 levels, DC 18
 Melee: unarmed strike +15/+10 (2d8+6/19-20 plus energy drain) or flurry of blows +15/+15/+10/+10/+5 (2d8+6/19-20 plus energy drain) or slam +14 (1d4+6 plus energy drain)
-Spec Att: blood drain, children of the night, create spawn, dominate (DC 18), flurry of blows, life from a stone, life funnel, steal ki
+Spec Att: blood drain, children of the night, create spawn, dominate (DC 18), energy drain (2 levels, DC 18), flurry of blows, life from a stone, life funnel, steal ki
 :::
 
 ### Tactics

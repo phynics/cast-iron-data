@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+12"
 will = "+3"
 melee = "bite +12 (1d8+10 plus 1d4 bleed)"
-special_attacks = "whorled jaw"
+special_attacks = "bleed (1d4)~whorled jaw"
 abilities = ["25", "18", "19", "3", "12", "4"]
 +++
 
@@ -34,9 +34,8 @@ brutal farther out._
 ::: statblock
 Challenge rating: 6
 Type: animal
-blindsense: 30
 Initiative: +8
-Keen Scent: present
+Senses: Blindsense 30 ft., Keen scent
 Size: large
 Alignment: Neutral
 Perception: +12
@@ -61,11 +60,10 @@ Will: +3
 
 ::: statblock
 Speed: swim 60 ft.
-Bleed: 1d4
 Melee: bite +12 (1d8+10 plus 1d4 bleed)
 Reach: 5
 Space: 10
-Spec Att: whorled jaw
+Spec Att: bleed (1d4), whorled jaw
 :::
 
 ### Statistics

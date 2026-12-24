@@ -19,12 +19,12 @@ subtypes = ["giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "21/11/18"
-hp = "125~6d8+2d12+80~8"
+hp = "125 (8 HD; 6d8+2d12+80); regeneration 5 (acid or fire)"
 fortitude = "+19"
 reflex = "+6"
 will = "+5; +2 vs. magic"
 melee = "bite +14 (1d8+9), 2 claws +15 (1d6+9)"
-special_attacks = "rage (14 rounds/day)~rage powers (superstition +2)"
+special_attacks = "rage (14 rounds/day)~rage powers (superstition +2)~rend (2 claws, 1d6+13)"
 special_qualities = "fast movement"
 abilities = ["29", "16", "31", "6", "11", "4"]
 +++
@@ -50,12 +50,11 @@ Armor class: 21
 Touch: 11
 Flat-footed: 18
 AC modifiers: +4 armor, +1 deflection, +3 Dex, +6 natural, -2 rage, -1 size
-Hit points: 125 (6d8+2d12+80\~8)
+Hit points: 125 (8 HD; 6d8+2d12+80); [regeneration](ref/umr/regeneration) 5 (acid or fire)
 Fort: +19
 Ref: +6
 Will: +5; +2 vs. magic
-Regen: 5 (acid or fire)
-Uncanny dodge: present
+Defensive abilities: uncanny dodge
 :::
 
 ### Offense
@@ -64,9 +63,8 @@ Uncanny dodge: present
 Speed: 40 ft.
 Melee: bite +14 (1d8+9), 2 claws +15 (1d6+9)
 Reach: 10
-Rend: 2 claws, 1d6+13
 Space: 10
-Spec Att: rage (14 rounds/day), rage powers ([superstition](ref/ragepower/superstition) +2)
+Spec Att: rage (14 rounds/day), rage powers ([superstition](ref/ragepower/superstition) +2), rend (2 claws, 1d6+13)
 :::
 
 ### Tactics

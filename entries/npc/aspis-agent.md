@@ -77,7 +77,7 @@ SQ: bardic knowledge +2, lore master 1/day, versatile performance (oratory)
 
 ::: statblock
 Environment: any (Vista)
-Organization: solitary, pair, or
+Organization: solitary, pair, or company (3-12)
 Treasure: [NPC gear](ref/rule/step-1-determine-treasure-budget) ([chain shirt](ref/eq-armor/chain-shirt), +1 [rapier](ref/eq-weapon/rapier), potions of [cure light wounds](ref/spell/cure-light-wounds) (2), [antitoxin](ref/eq-misc/antitoxin), [oil of taggit](ref/eq-poison/oil-of-taggit) (2), [sassone leaf residue](ref/eq-poison/sassone-leaf-residue) (2), other treasure)
 :::
 

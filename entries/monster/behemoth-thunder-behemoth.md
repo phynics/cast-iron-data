@@ -19,13 +19,13 @@ subtypes = ["behemoth", "earth"]
 size = "colossal"
 alignment = "neutral"
 ac = "35/0/35"
-hp = "337~25d10+200"
+hp = "337 (25d10+200); regeneration 20"
 fortitude = "+22"
 reflex = "+12"
 will = "+12"
 melee = "bite +33 (4d6+16 plus grab), gore +33 (4d6+16), 2 stomps +28 (2d8+8 plus trip)"
 ranged = "4 rocks +15 (3d6+24 plus stun)"
-special_attacks = "mighty roar~rock spitting~ruinous"
+special_attacks = "fast swallow~mighty roar~rock spitting~ruinous~swallow whole (4d6+24 bludgeoning and 4d6 fire damage, AC 27, 33 hp)~trample (2d8+24, DC 38)"
 abilities = ["43", "6", "26", "3", "14", "15"]
 +++
 
@@ -34,15 +34,13 @@ head._
 
 ::: statblock
 Challenge rating: 18
-blindsense: 60
 Size: colossal
 Initiative: -2
 Type: Magical beast
 Alignment: Neutral
 Perception: +27
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft., Tremorsense 60 ft.
 Subtype: Behemoth, Earth
-tremorsense: 60
 Experience points: 153,600
 :::
 
@@ -53,30 +51,26 @@ Armor class: 35
 Touch: 0
 Flat-footed: 35
 AC modifiers: -2 Dex, +35 natural, -8 size
-Hit points: 337 (25d10+200)
+Hit points: 337 (25d10+200); [regeneration](ref/umr/regeneration) 20
 Fort: +22
 Ref: +12
 Will: +12
 Dr: 15/epic
 Immune: ability damage, acid, aging, bleed, disease, energy drain, fire, mind-affecting effects, negative levels, paralysis, permanent wounds, petrification, poison, polymorph
-Regen: 20
 Sr: 29
-Unstop: present
-Vulner: [miracles](ref/spell/miracle) and [wishes](ref/spell/wish)
+Defensive abilities: unstoppable
+Weaknesses: vulnerable to [miracles](ref/spell/miracle) and [wishes](ref/spell/wish)
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., burrow 30 ft.
-F Swallow: present
 Melee: bite +33 (4d6+16 plus [grab](ref/umr/grab)), gore +33 (4d6+16), 2 stomps +28 (2d8+8 plus [trip](ref/umr/trip))
 Ranged: 4 rocks +15 (3d6+24 plus stun)
 Reach: 20
 Space: 30
-Spec Att: mighty roar, rock spitting, ruinous
-Swallow: 4d6+24 bludgeoning and 4d6 fire damage, AC 27, 33 hp
-Trample: 2d8+24, DC 38
+Spec Att: fast swallow, mighty roar, rock spitting, ruinous, swallow whole (4d6+24 bludgeoning and 4d6 fire damage, AC 27, 33 hp), trample (2d8+24, DC 38)
 :::
 
 ::: statblock

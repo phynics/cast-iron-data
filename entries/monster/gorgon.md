@@ -23,6 +23,7 @@ fortitude = "+13"
 reflex = "+6"
 will = "+7"
 melee = "gore +14 (2d8+7), 2 hooves +9 (1d6+3)"
+special_attacks = "breath weapon (60-foot cone, turn to stone, Fortitude DC 21 negates)~trample (2d8+10, DC 21)"
 abilities = ["24", "10", "24", "2", "16", "9"]
 +++
 
@@ -57,11 +58,10 @@ Will: +7
 
 ::: statblock
 Speed: 30 ft.
-Br Weap: 60-foot cone, turn to stone, Fortitude DC 21 negates
+Spec Att: breath weapon (60-foot cone, turn to stone, Fortitude DC 21 negates), trample (2d8+10, DC 21)
 Melee: gore +14 (2d8+7), 2 hooves +9 (1d6+3)
 Reach: 5
 Space: 10
-Trample: 2d8+10, DC 21
 :::
 
 ### Statistics

@@ -24,7 +24,7 @@ fortitude = "+5"
 reflex = "+8"
 will = "+3"
 melee = "swarm (1d6)"
-special_attacks = "blindness"
+special_attacks = "blindness~distraction (DC 13)"
 abilities = ["3", "15", "12", "2", "15", "7"]
 +++
 
@@ -61,11 +61,10 @@ Defensive abilities: swarm traits
 
 ::: statblock
 Speed: 10 ft., fly 40 ft. (average)
-Distraction: 13
 Melee: swarm (1d6)
 Reach: 0
 Space: 10
-Spec Att: blindness
+Spec Att: blindness, distraction (DC 13)
 :::
 
 ### Statistics

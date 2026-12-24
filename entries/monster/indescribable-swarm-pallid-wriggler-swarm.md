@@ -23,6 +23,7 @@ fortitude = "+3"
 reflex = "+3"
 will = "+5"
 melee = "swarm (1d6)"
+special_attacks = "distraction (DC 13)"
 special_qualities = "indescribable swarm (DC 13), snort"
 abilities = ["3", "15", "11", "2", "14", "4"]
 +++
@@ -33,12 +34,11 @@ constant, droning snorting._
 ::: statblock
 Challenge rating: 2
 Type: aberration
-blindsense: 30
 Size: diminutive
 Initiative: +2
 Alignment: Neutral evil
 Perception: +11
-Senses: Scent
+Senses: Blindsense 30 ft., Scent
 Subtype: Swarm
 Experience points: 600
 :::
@@ -62,7 +62,7 @@ Immune: weapon damage
 
 ::: statblock
 Speed: 10 ft., burrow 10 ft., fly 40 ft. (good)
-Distraction: 13
+Spec Att: distraction (DC 13)
 Melee: swarm (1d6)
 Reach: 0
 Space: 10

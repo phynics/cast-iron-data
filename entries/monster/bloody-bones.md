@@ -23,7 +23,7 @@ fortitude = "+9"
 reflex = "+13"
 will = "+12"
 melee = "bite +18 (1d8+8 plus bleed), 2 claws +18 (1d8+8/19-20 plus bleed)"
-special_attacks = "mirror jump"
+special_attacks = "bleed (1d6)~mirror jump~rend (2 claws, 1d8+8+12)"
 special_qualities = "hide in plain sight, unholy grace"
 abilities = ["27", "19", "-", "14", "16", "21"]
 +++
@@ -34,11 +34,10 @@ of fresh gore._
 ::: statblock
 Challenge rating: 10
 Initiative: +8
-Lifesense: present
 Size: medium
 Alignment: Neutral evil
 Perception: +20
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Type: undead
 Experience points: 9,600
 :::
@@ -54,7 +53,7 @@ Hit points: 133 (14d8+70)
 Fort: +9
 Ref: +13
 Will: +12
-Chan Res: +2
+Defensive abilities: channel resistance +2
 Dr: 10/bludgeoning
 Immune: [undead traits](ref/umr/undead-traits)
 :::
@@ -63,10 +62,8 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1d6
 Melee: bite +18 (1d8+8 plus bleed), 2 claws +18 (1d8+8/19-20 plus bleed)
-Rend: 2 claws, 1d8+8+12
-Spec Att: mirror jump
+Spec Att: bleed (1d6), mirror jump, rend (2 claws, 1d8+8+12)
 :::
 
 ::: statblock

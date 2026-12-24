@@ -19,7 +19,7 @@ subtypes = ["blight"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "30/18/22"
-hp = "229~17d8+153"
+hp = "229 (17d8+153); fast healing 10"
 fortitude = "+16"
 reflex = "+15"
 will = "+13"
@@ -35,7 +35,6 @@ two long, slimy, claw-tipped tentacles._
 ::: statblock
 Challenge rating: 15
 aura: [stench](ref/umr/stench) (30 ft., DC 23)
-blindsight: 120
 Alignment: Chaotic evil
 Initiative: +12
 Size: medium
@@ -43,6 +42,7 @@ Type: ooze
 Perception: +23
 Subtype: Blight
 Experience points: 51,200
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense
@@ -52,12 +52,11 @@ Armor class: 30
 Touch: 18
 Flat-footed: 22
 AC modifiers: +8 Dex, +12 natural
-Hit points: 229 (17d8+153)
+Hit points: 229 (17d8+153); [fast healing](ref/umr/fast-healing) 10
 Fort: +16
 Ref: +15
 Will: +13
 Defensive abilities: acidic spray, rejuvenation
-Fh: 10
 Immune: acid, [ooze traits](ref/umr/ooze-traits)
 :::
 

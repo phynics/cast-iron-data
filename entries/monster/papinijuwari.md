@@ -60,10 +60,9 @@ Immune: disease, poison
 ### Offense
 
 ::: statblock
-Speed: 20 ft., fly 60 ft. (average)
+Speed: 20 ft., fly 60 ft. (average); shooting star
 Melee: club +25/+20/+15 (2d6+24) or 2 slams +25 (2d6+16)
 Reach: 15
-Sp Extra: shooting star
 Space: 15
 Spec Att: devour disease
 :::

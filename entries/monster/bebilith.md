@@ -24,7 +24,7 @@ fortitude = "+15"
 reflex = "+11"
 will = "+7"
 melee = "bite +19 (2d6+9 plus rot) and 2 claws +19 (2d4+9/19-20)"
-special_attacks = "dismantle armor~penetrating strike"
+special_attacks = "dismantle armor~penetrating strike~web (+11 ranged, DC 23, 12 hp)"
 abilities = ["28", "12", "24", "11", "13", "13"]
 +++
 
@@ -64,8 +64,7 @@ Speed: 40 ft., climb 20 ft.
 Melee: bite +19 (2d6+9 plus rot) and 2 claws +19 (2d4+9/19-20)
 Reach: 15
 Space: 15
-Spec Att: dismantle armor, penetrating strike
-Web: +11 ranged, DC 23, 12 hp
+Spec Att: dismantle armor, penetrating strike, web (+11 ranged, DC 23, 12 hp)
 :::
 
 ::: statblock

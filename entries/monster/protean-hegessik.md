@@ -26,7 +26,7 @@ fortitude = "+17"
 reflex = "+13"
 will = "+16"
 melee = "bite +27 (2d8+11/19-20 plus warpwave), 2 claws +27 (1d8+11), tail slap +23 (2d6+5 plus grab)"
-special_attacks = "leaching gaze~telekinetic reach~warpwave (DC 25)"
+special_attacks = "constrict (2d6+16)~leaching gaze~telekinetic reach~warpwave (DC 25)"
 special_qualities = "change shape (greater polymorph)"
 abilities = ["32", "23", "25", "18", "22", "23"]
 +++
@@ -37,13 +37,12 @@ its back._
 ::: statblock
 Challenge rating: 15
 aura: maddening whispers (20 ft., DC 24)
-blindsense: 60
 Alignment: Chaotic neutral
 Initiative: +10
 Size: large
 Type: outsider
 Perception: +26
-Senses: Darkvision 60 ft., Detect law
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect law
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Experience points: 51,200
 :::
@@ -70,11 +69,10 @@ Sr: 26
 
 ::: statblock
 Speed: 30 ft., swim 30 ft., fly 30 ft. (average)
-Constrict: 2d6+16
 Melee: bite +27 (2d8+11/19-20 plus warpwave), 2 claws +27 (1d8+11), tail slap +23 (2d6+5 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: leaching gaze, telekinetic reach, warpwave (DC 25)
+Spec Att: constrict (2d6+16), leaching gaze, telekinetic reach, warpwave (DC 25)
 :::
 
 ::: statblock

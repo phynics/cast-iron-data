@@ -18,13 +18,13 @@ creature_type = "monstrous humanoid"
 size = "medium"
 alignment = "chaotic evil"
 ac = "24/17/18"
-hp = "118~7d10+7d10+42~14"
+hp = "118 (14 HD; 7d10+7d10+42)"
 fortitude = "+12"
 reflex = "+15"
 will = "+9"
 melee = "mwk morningstar +15/+10/+5 (1d8)"
 ranged = "+1 frost longbow +21/+16/+11 (1d8+1/×3 plus 1d6 cold)"
-special_attacks = "captivating song"
+special_attacks = "captivating song~favored enemy (evil outsiders +2, humans +4)"
 special_qualities = "favored terrain (desert +2), hunter's bond (companions), track +3, wild empathy +11, woodland stride"
 abilities = ["10", "20", "16", "7", "14", "19"]
 +++
@@ -52,7 +52,7 @@ Armor class: 24
 Touch: 17
 Flat-footed: 18
 AC modifiers: +6 armor, +1 deflection, +5 Dex, +1 dodge, +1 natural
-Hit points: 118 (7d10+7d10+42\~14)
+Hit points: 118 (14 HD; 7d10+7d10+42)
 Fort: +12
 Ref: +15
 Will: +9
@@ -62,10 +62,9 @@ Will: +9
 
 ::: statblock
 Speed: 30 ft., fly 80 ft. (average)
-Fav En: evil outsiders +2, humans +4
 Melee: mwk morningstar +15/+10/+5 (1d8)
 Ranged: +1 frost longbow +21/+16/+11 (1d8+1/×3 plus 1d6 cold)
-Spec Att: captivating song
+Spec Att: captivating song, favored enemy (evil outsiders +2, humans +4)
 :::
 
 ::: statblock

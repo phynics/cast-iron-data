@@ -18,7 +18,7 @@ creature_type = "plant"
 size = "colossal"
 alignment = "chaotic evil"
 ac = "34/10/26"
-hp = "333~23d8+230"
+hp = "333 (23d8+230); fast healing 10"
 fortitude = "+23"
 reflex = "+17"
 will = "+13"
@@ -33,14 +33,12 @@ dance in the cracks of its bark._
 
 ::: statblock
 Challenge rating: 19
-blindsight: 30
 Alignment: Chaotic evil
 Size: colossal
 Initiative: +8
 Perception: +32
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 30 ft., Darkvision 60 ft., Low-light vision, Tremorsense 30 ft.
 Type: plant
-tremorsense: 30
 Experience points: 204,800
 :::
 
@@ -51,17 +49,16 @@ Armor class: 34
 Touch: 10
 Flat-footed: 26
 AC modifiers: +8 Dex, +24 natural, -8 size
-Hit points: 333 (23d8+230)
+Hit points: 333 (23d8+230); [fast healing](ref/umr/fast-healing) 10
 Fort: +23
 Ref: +17
 Will: +13
 Defensive abilities: death throes, electrical jolt
 Dr: 15/cold iron and slashing
-Fh: 10
 Immune: electricity, [plant traits](ref/umr/plant-traits)
 Resist: cold 30, fire 30
 Sr: 30
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense

@@ -33,7 +33,6 @@ surrounding a soft, pale blue center._
 
 ::: statblock
 Challenge rating: 1
-blindsight: 30
 Initiative: +2
 Size: medium
 Alignment: Neutral
@@ -41,6 +40,7 @@ Perception: +0
 Subtype: Aquatic
 Type: vermin
 Experience points: 400
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense
@@ -54,8 +54,7 @@ Hit points: 16 (3d8+3)
 Fort: +4
 Ref: +3
 Will: +1
-Amorph: present
-Defensive abilities: anchored
+Defensive abilities: amorphous, anchored
 Immune: gaze attacks, mind-affecting effects, poison, vision-based effects
 :::
 

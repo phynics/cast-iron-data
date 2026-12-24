@@ -19,12 +19,12 @@ subtypes = ["chaotic", "evil", "native"]
 size = "large"
 alignment = "chaotic evil"
 ac = "24/12/21"
-hp = "115~12d10+48"
+hp = "114~12d10+48"
 fortitude = "+12"
 reflex = "+7"
 will = "+12"
 melee = "2 claws +17 (1d8+6/19-20 plus grab), gore +17 (2d6+6)"
-special_attacks = "disemboweling critical~harvest heart"
+special_attacks = "disemboweling critical~harvest heart~rend (2 claws, 2d6+6)"
 abilities = ["23", "16", "19", "17", "18", "20"]
 +++
 
@@ -50,7 +50,7 @@ Armor class: 24
 Touch: 12
 Flat-footed: 21
 AC modifiers: +3 Dex, +12 natural, -1 size
-Hit points: 115 (12d10+48)
+Hit points: 114 (12d10+48)
 Fort: +12
 Ref: +7
 Will: +12
@@ -66,9 +66,8 @@ Sr: 20
 Speed: 40 ft., climb 20 ft.
 Melee: 2 claws +17 (1d8+6/19-20 plus [grab](ref/umr/grab)), gore +17 (2d6+6)
 Reach: 10
-Rend: 2 claws, 2d6+6
 Space: 10
-Spec Att: disemboweling critical, harvest heart
+Spec Att: disemboweling critical, harvest heart, rend (2 claws, 2d6+6)
 :::
 
 ::: statblock

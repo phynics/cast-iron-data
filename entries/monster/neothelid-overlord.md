@@ -23,7 +23,7 @@ fortitude = "+20"
 reflex = "+12"
 will = "+24; +4 vs. psychic spells"
 melee = "6 tongues +32 (3d6+12/19-20 plus grab)"
-special_attacks = "coordinated attacks"
+special_attacks = "breath weapon (50-ft. cone, 18d10 acid, Reflex DC 34 half, once every 1d4 rounds)~coordinated attacks~swallow whole (2d6+12 plus 2d6 acid, AC 24, hp 40)"
 special_qualities = "divided consciousness"
 abilities = ["34", "11", "26", "24", "19", "25"]
 +++
@@ -35,12 +35,11 @@ tentacles._
 Challenge rating: 20
 Type: aberration
 aura: madness (60 ft., DC 33)
-blindsight: 100
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +4
 Perception: +43
-Senses: Trace teleport 60 ft.
+Senses: Blindsight 100 ft., Trace teleport 60 ft.
 Experience points: 307,200
 :::
 
@@ -64,12 +63,10 @@ Sr: 31
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-Br Weap: 50-ft. cone, 18d10 acid, Reflex DC 34 half, once every 1d4 rounds
 Melee: 6 tongues +32 (3d6+12/19-20 plus [grab](ref/umr/grab))
 Reach: 20
 Space: 20
-Spec Att: coordinated attacks
-Swallow: 2d6+12 plus 2d6 acid, AC 24, hp 40
+Spec Att: breath weapon (50-ft. cone, 18d10 acid, Reflex DC 34 half, once every 1d4 rounds), coordinated attacks, swallow whole (2d6+12 plus 2d6 acid, AC 24, hp 40)
 :::
 
 ::: statblock

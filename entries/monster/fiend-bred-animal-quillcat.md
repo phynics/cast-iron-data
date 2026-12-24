@@ -22,6 +22,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+1"
 melee = "bite +3 (1d4+1), tail slap +3 (1d4+1)"
+special_attacks = "pounce"
 special_qualities = "spiny tail"
 abilities = ["12", "15", "13", "2", "12", "9"]
 +++
@@ -58,7 +59,7 @@ Defensive abilities: quill defense
 ::: statblock
 Speed: 40 ft.
 Melee: bite +3 (1d4+1), tail slap +3 (1d4+1)
-Pounce: present
+Spec Att: pounce
 :::
 
 ### Statistics

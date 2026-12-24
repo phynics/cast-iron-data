@@ -18,12 +18,12 @@ subtypes = ["chaotic", "evil", "Great Old One", "incorporeal"]
 size = "gargantuan"
 alignment = "chaotic evil"
 ac = "47/47/31"
-hp = "752~35d8+595"
+hp = "752 (35d8+595); fast healing 30"
 fortitude = "+28"
 reflex = "+26"
 will = "+31"
 melee = "6 +5 tentacles +43 (5d6+18/19-20 plus grab)"
-special_attacks = "dreams of darkness~tentacles"
+special_attacks = "constrict (5d6+13)~dreams of darkness~engulf (DC 27, 20d6 negative energy and 1d4 negative levels)~mythic power (10/day, surge +1d12)~tentacles"
 special_qualities = "no breath"
 abilities = ["-", "40", "44", "33", "34", "37"]
 +++
@@ -51,15 +51,13 @@ Armor class: 47
 Touch: 47
 Flat-footed: 31
 AC modifiers: +13 deflection, +15 Dex, +1 dodge, +12 insight, -4 size
-Hit points: 752 (35d8+595)
+Hit points: 752 (35d8+595); [fast healing](ref/umr/fast-healing) 30
 Fort: +28
 Ref: +26
 Will: +31
-Defensive abilities: absorb light, immortality, insanity (DC 40)
+Defensive abilities: absorb light, immortality, incorporeal, insanity (DC 40)
 Dr: 20/epic and lawful
-Fh: 30
 Immune: ability damage, ability drain, acid, aging, blindness, cold, death effects, disease, energy drain, mind-affecting effects, paralysis, and petrification
-Incorporeal: present
 Resist: electricity 30, fire 30
 Sr: 41
 :::
@@ -68,14 +66,11 @@ Sr: 41
 
 ::: statblock
 Speed: fly 60 ft. (perfect)
-Constrict: 5d6+13
-Engulf: DC 27, 20d6 negative energy and 1d4 negative levels
-M Power: 10/day, surge +1d12
 Melee: 6 +5 tentacles +43 (5d6+18/19-20 plus [grab](ref/umr/grab))
 Reach: 20
 Reach P: 40 ft. with tentacle
 Space: 20
-Spec Att: dreams of darkness, tentacles
+Spec Att: constrict (5d6+13), dreams of darkness, engulf (DC 27, 20d6 negative energy and 1d4 negative levels), mythic power (10/day, surge +1d12), tentacles
 :::
 
 ::: statblock

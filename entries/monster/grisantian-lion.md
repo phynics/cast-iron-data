@@ -23,7 +23,7 @@ fortitude = "+16"
 reflex = "+15"
 will = "+8"
 melee = "bite +23 (3d6+13 plus grab), 2 claws +23 (1d8+9)"
-special_attacks = "powerful bite~tearing claws"
+special_attacks = "pounce~powerful bite~rake (2 claws +23, 1d8+9)~tearing claws"
 abilities = ["29", "21", "22", "4", "12", "11"]
 +++
 
@@ -61,11 +61,9 @@ Resist: fire 10
 ::: statblock
 Speed: 40 ft.
 Melee: bite +23 (3d6+13 plus [grab](ref/umr/grab)), 2 claws +23 (1d8+9)
-Pounce: present
-Rake: 2 claws +23, 1d8+9
 Reach: 10
 Space: 15
-Spec Att: powerful bite, tearing claws
+Spec Att: pounce, powerful bite, rake (2 claws +23, 1d8+9), tearing claws
 :::
 
 ### Statistics

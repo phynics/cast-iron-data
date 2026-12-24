@@ -24,6 +24,7 @@ fortitude = "+13"
 reflex = "+6"
 will = "+6"
 melee = "bite +17 (2d6+7/19-20 plus grab), tail slap +12 (2d6+3)"
+special_attacks = "constrict (2d6+7)"
 special_qualities = "amphibious, seasonal transformation"
 abilities = ["24", "8", "23", "1", "13", "8"]
 +++
@@ -35,9 +36,8 @@ Size: large
 Type: Magical beast
 Alignment: Neutral
 Perception: +11
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 30 ft.
 Subtype: Aquatic
-tremorsense: 30
 Experience points: 9,600
 :::
 
@@ -60,7 +60,7 @@ Resist: acid 10, fire 10
 
 ::: statblock
 Speed: 30 ft., burrow 10 ft., swim 10 ft.
-Constrict: 2d6+7
+Spec Att: constrict (2d6+7)
 Melee: bite +17 (2d6+7/19-20 plus [grab](ref/umr/grab)), tail slap +12 (2d6+3)
 Reach: 10
 Space: 10

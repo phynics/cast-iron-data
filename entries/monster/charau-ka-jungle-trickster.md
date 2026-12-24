@@ -18,7 +18,7 @@ subtypes = ["charau-ka"]
 size = "small"
 alignment = "chaotic evil"
 ac = "22/13/20"
-hp = "55~3d8+6d8+15~9"
+hp = "55 (9 HD; 3d8+6d8+15)"
 fortitude = "+4"
 reflex = "+10"
 will = "+8; +4 vs. bardic performance, language-dependent, and sonic"
@@ -52,7 +52,7 @@ Armor class: 22
 Touch: 13
 Flat-footed: 20
 AC modifiers: +4 armor, +2 Dex, +3 natural, +2 shield, +1 size
-Hit points: 55 (3d8+6d8+15\~9)
+Hit points: 55 (9 HD; 3d8+6d8+15)
 Fort: +4
 Ref: +10
 Will: +8; +4 vs. bardic performance, language-dependent, and sonic

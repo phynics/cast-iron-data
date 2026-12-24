@@ -57,7 +57,7 @@ Ref: +5
 Will: +2
 Immune: elemental traits
 Resist: cold or electricity 5
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense

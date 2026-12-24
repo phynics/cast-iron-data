@@ -24,7 +24,7 @@ fortitude = "+21"
 reflex = "+13"
 will = "+21"
 melee = "bite +33 (4d6+18/19-20), 2 claws +33 (2d8+12), tail slap +31 (2d8+18), 2 wings +31 (2d6+6)"
-special_attacks = "create shadows~crush~shadow breath (10 Str)~tail sweep"
+special_attacks = "breath weapon (60-ft. cone, 20d8 neg. energy, DC 29)~create shadows~crush~shadow breath (10 Str)~tail sweep"
 special_qualities = "ghost bane, umbral scion"
 abilities = ["35", "8", "25", "24", "25", "24"]
 +++
@@ -62,12 +62,11 @@ Sr: 30
 
 ::: statblock
 Speed: 40 ft., fly 250 ft. (clumsy)
-Br Weap: 60-ft. cone, 20d8 neg. energy, DC 29
 Melee: bite +33 (4d6+18/19-20), 2 claws +33 (2d8+12), tail slap +31 (2d8+18), 2 wings +31 (2d6+6)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: create shadows, crush, shadow breath (10 Str), tail sweep
+Spec Att: breath weapon (60-ft. cone, 20d8 neg. energy, DC 29), create shadows, crush, shadow breath (10 Str), tail sweep
 :::
 
 ::: statblock

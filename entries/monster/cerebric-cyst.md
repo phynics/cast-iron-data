@@ -37,9 +37,9 @@ Initiative: +6
 Alignment: Neutral evil
 Type: ooze
 Perception: +16
-thoughtsense: 30
 Size: tiny
 Experience points: 3,200
+Senses: Thoughtsense 30 ft.
 :::
 
 ### Defense
@@ -53,8 +53,7 @@ Hit points: 85 (10d8+40)
 Fort: +9
 Ref: +9
 Will: +11
-Defensive abilities: prescience
-Evasion: present
+Defensive abilities: evasion, prescience
 Immune: [ooze traits](ref/umr/ooze-traits)
 :::
 

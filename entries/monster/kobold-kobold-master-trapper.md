@@ -25,6 +25,7 @@ reflex = "+10"
 will = "+2"
 melee = "dagger +3 (1d3-1/19-20)"
 ranged = "mwk shortbow +9 (1d4/×3)"
+special_attacks = "sneak attack +3d6"
 special_qualities = "crafty, rogue talents (trap spotter, cunning trigger), trapfinding +2"
 abilities = ["8", "18", "12", "10", "13", "8"]
 +++
@@ -56,9 +57,7 @@ Hit points: 31 (5d8+5)
 Fort: +2
 Ref: +10
 Will: +2
-Evasion: present
-Trap S: +1
-Uncanny dodge: present
+Defensive abilities: evasion, trap sense +1, uncanny dodge
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 
@@ -68,7 +67,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 Speed: 30 ft.
 Melee: dagger +3 (1d3-1/19-20)
 Ranged: mwk shortbow +9 (1d4/×3)
-Sneak: +3d6
+Spec Att: sneak attack +3d6
 :::
 
 ### Tactics

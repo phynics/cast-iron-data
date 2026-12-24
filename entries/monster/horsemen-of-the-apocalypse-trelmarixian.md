@@ -18,12 +18,12 @@ subtypes = ["daemon", "evil", "extraplanar"]
 size = "medium"
 alignment = "neutral evil"
 ac = "45/35/36"
-hp = "656~32d10+480"
+hp = "656 (32d10+480); regeneration 20 (deific or mythic)"
 fortitude = "+29"
 reflex = "+31"
 will = "+33"
 melee = "3 bites +46 (4d6+21/19-20 plus energy drain), 2 claws +46 (3d8+14/19-20 plus grab)"
-special_attacks = "predecessor's rage~ravenous devourer~wail of the consumed"
+special_attacks = "energy drain (1 level, DC 36)~fast swallow~predecessor's rage~ravenous devourer~swallow whole (10d6 acid damage and 1d6 Wisdom drain, AC 15, 65 hp)~wail of the consumed"
 special_qualities = "Horseman traits"
 abilities = ["38", "29", "40", "31", "32", "31"]
 +++
@@ -51,15 +51,13 @@ Armor class: 45
 Touch: 35
 Flat-footed: 36
 AC modifiers: +4 deflection, +9 Dex, +10 natural, +12 profane
-Hit points: 656 (32d10+480)
+Hit points: 656 (32d10+480); [regeneration](ref/umr/regeneration) 20 (deific or mythic)
 Fort: +29
 Ref: +31
 Will: +33
-Amorph: present
-Defensive abilities: apocalyptic resurrection, _[freedom of movement](ref/spell/freedom-of-movement)_
+Defensive abilities: amorphous, apocalyptic resurrection, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, acid, charm effects, compulsion effects, death effects, disease, energy drain, petrification, poison
-Regen: 20 (deific or mythic)
 Resist: cold 30, electricity 30, fire 30
 Sr: 38
 :::
@@ -68,11 +66,8 @@ Sr: 38
 
 ::: statblock
 Speed: 30 ft., fly 30 ft. (average)
-E Drain: 1 level, DC 36
-F Swallow: present
 Melee: 3 bites +46 (4d6+21/19-20 plus energy drain), 2 claws +46 (3d8+14/19-20 plus [grab](ref/umr/grab))
-Spec Att: predecessor's rage, ravenous devourer, wail of the consumed
-Swallow: 10d6 acid damage and 1d6 Wisdom drain, AC 15, 65 hp
+Spec Att: energy drain (1 level, DC 36), fast swallow, predecessor's rage, ravenous devourer, swallow whole (10d6 acid damage and 1d6 Wisdom drain, AC 15, 65 hp), wail of the consumed
 :::
 
 ::: statblock

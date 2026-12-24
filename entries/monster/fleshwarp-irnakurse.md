@@ -25,7 +25,7 @@ fortitude = "+9"
 reflex = "+8"
 will = "+9"
 melee = "bite +8 14 (1d8+7), 4 tentacles +8 (1d6+3 plus mind lash)"
-special_attacks = "soul scream"
+special_attacks = "soul scream~rend (2 tentacles 2d6+10; 3 tentacles 3d6+10; 4 tentacles 4d6+10)"
 abilities = ["24", "17", "23", "8", "14", "18"]
 +++
 
@@ -63,9 +63,8 @@ Speed: 10 ft.
 Melee: bite +8 14 (1d8+7), 4 tentacles +8 (1d6+3 plus mind lash)
 Reach: 10
 Reach P: 15 ft. with tentacles
-Rend: 2 tentacles 2d6+10; 3 tentacles 3d6+10; 4 tentacles 4d6+10
 Space: 10
-Spec Att: soul scream
+Spec Att: soul scream, rend (2 tentacles 2d6+10; 3 tentacles 3d6+10; 4 tentacles 4d6+10)
 :::
 
 ### Statistics

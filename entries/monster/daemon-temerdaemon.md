@@ -67,10 +67,9 @@ Sr: 25
 ### Offense
 
 ::: statblock
-Speed: 30 ft.
+Speed: 30 ft.; air walk
 Melee: +1 scythe +23/+18/+13/+8 (2d4+8/19-20/×4 plus confusion), 2 claws +16 (1d4+2 plus confusion)
 Reach: 10
-Sp Extra: air walk
 Space: 10
 Spec Att: confusion
 :::

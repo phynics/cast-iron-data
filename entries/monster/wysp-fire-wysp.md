@@ -24,6 +24,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+2"
 melee = "2 tendrils +9 (1d3+2 plus burn)"
+special_attacks = "burn (1d6 fire, DC 14)"
 special_qualities = "living battery, servitor"
 abilities = ["10", "15", "12", "10", "13", "13"]
 +++
@@ -55,14 +56,14 @@ Fort: +4
 Ref: +5
 Will: +2
 Immune: elemental traits, fire
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 60 ft., fly 20 ft. (poor)
-Burn: 1d6 fire, DC 14
+Spec Att: burn (1d6 fire, DC 14)
 Melee: 2 tendrils +9 (1d3+2 plus burn)
 Reach: 0
 Space: 2-1/2

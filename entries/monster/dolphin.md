@@ -33,12 +33,11 @@ teeth._
 ::: statblock
 Challenge rating: 1/2
 Type: animal
-blindsight: 120
 Initiative: +2
 Size: medium
 Alignment: Neutral
 Perception: +9
-Senses: Low-light vision
+Senses: Blindsight 120 ft., Low-light vision
 Experience points: 200
 :::
 

@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+18"
 will = "+15"
 melee = "staggering touch +16 (stagger), 4 tresses +16 (2d6+5 plus grab)"
-special_attacks = "beckoning call~tresses"
+special_attacks = "beckoning call~constrict (2d6+7)~tresses"
 special_qualities = "amphibious"
 abilities = ["20", "23", "19", "12", "13", "24"]
 +++
@@ -64,12 +64,11 @@ Sr: 23
 
 ::: statblock
 Speed: 30 ft., swim 60 ft.
-Constrict: 2d6+7
 Melee: staggering touch +16 (stagger), 4 tresses +16 (2d6+5 plus [grab](ref/umr/grab))
 Reach: 5
 Reach P: 15 ft. with tresses
 Space: 5
-Spec Att: beckoning call, tresses
+Spec Att: beckoning call, constrict (2d6+7), tresses
 :::
 
 ::: statblock

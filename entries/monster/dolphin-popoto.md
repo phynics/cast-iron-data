@@ -33,11 +33,10 @@ rounded black dorsal fin._
 ::: statblock
 Challenge rating: 1/3
 Type: animal
-blindsight: 60
 Initiative: +3
 Alignment: Neutral
 Perception: +5
-Senses: Low-light vision
+Senses: Blindsight 60 ft., Low-light vision
 Size: small
 Experience points: 135
 :::

@@ -38,10 +38,9 @@ Initiative: +8
 Alignment: Neutral
 Type: outsider
 Perception: +18
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Thoughtsense 60 ft.
 Size: small
 Subtype: Extraplanar, Incorporeal
-thoughtsense: 60
 Experience points: 4,800
 :::
 
@@ -56,7 +55,7 @@ Hit points: 82 (11d10+22)
 Fort: +7
 Ref: +11
 Will: +11
-Incorporeal: present
+Defensive abilities: incorporeal
 Sr: 19
 :::
 

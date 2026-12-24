@@ -18,13 +18,13 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "48/41/35"
-hp = "774~36d10+576"
+hp = "774 (36d10+576); regeneration 30 (deific or mythic)"
 fortitude = "+32"
 reflex = "+37"
 will = "+35"
 melee = "2 claws +48 (1d8+12 plus 1d4 Cha drain), 3 stings +48 (2d6+12/19-20 plus poison), 2 hooves +43 (1d4+6 plus 1d6 fire and burn), 2 wings +43 (1d4+6)"
 ranged = "Shadowkiss +54/+49/+44/+39 (1d4+20/17-20 plus poison)"
-special_attacks = "cruel shot~domination~energy drain~poison~profane ascension"
+special_attacks = "burn (3d6 fire, DC 44)~cruel shot~domination~energy drain~poison~profane ascension~sneak attack +4d6"
 special_qualities = "change shape (any humanoid; alter self), swift transformation"
 abilities = ["34", "36", "42", "35", "32", "40"]
 +++
@@ -52,14 +52,13 @@ Armor class: 48
 Touch: 41
 Flat-footed: 35
 AC modifiers: +4 deflection, +13 Dex, +7 natural, +14 profane
-Hit points: 774 (36d10+576)
+Hit points: 774 (36d10+576); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +32
 Ref: +37
 Will: +35
 Defensive abilities: Abyssal resurrection, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 20/cold iron, epic, and lawful
 Immune: ability damage and drain, charm and compulsion effects, death effects, electricity, energy drain, fire, petrification, poison
-Regen: 30 (deific or mythic)
 Resist: acid 30, cold 30
 Sr: 41
 :::
@@ -68,11 +67,9 @@ Sr: 41
 
 ::: statblock
 Speed: 60 ft., fly 90 ft. (good)
-Burn: 3d6 fire, DC 44
 Melee: 2 claws +48 (1d8+12 plus 1d4 Cha drain), 3 stings +48 (2d6+12/19-20 plus poison), 2 hooves +43 (1d4+6 plus 1d6 fire and burn), 2 wings +43 (1d4+6)
 Ranged: Shadowkiss +54/+49/+44/+39 (1d4+20/17-20 plus poison)
-Sneak: +4d6
-Spec Att: cruel shot, domination, energy drain, poison, profane ascension
+Spec Att: burn (3d6 fire, DC 44), cruel shot, domination, energy drain, poison, profane ascension, sneak attack +4d6
 :::
 
 ::: statblock
@@ -94,7 +91,7 @@ Combat maneuver defense: 89
 Feats: Combat Expertise, Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Deadly Aim, Flyby Attack, Greater Feint, Improved Critical (hand crossbow), Improved Critical (sting), Improved Feint, Point-Blank Shot, Precise Shot, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mass suggestion), Rapid Reload (hand crossbow), Rapid Shot, Staggering Critical
 Skills: Acrobatics +52, Bluff +62, Diplomacy +54, Disguise +51, Fly +56, Intimidate +51, Knowledge (arcana, local, nobility) +48, Knowledge (planes, religion) +51, Perception +58, Perform (dance) +51, Sense Motive +50, Sleight of Hand +49, Spellcraft +48, Stealth +52, Use Magic Device +54
 Racial Modifiers: +8 Bluff, +8 Perception
-Languages: xA, Celestial, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 300 ft., _[tongues](ref/spell/tongues)_
+Languages: Abyssal, Celestial, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 300 ft., _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self)), swift transformation
 Faith: Nocticula
 :::

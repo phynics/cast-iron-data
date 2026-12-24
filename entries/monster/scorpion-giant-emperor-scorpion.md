@@ -23,7 +23,7 @@ fortitude = "+14"
 reflex = "+6"
 will = "+6"
 melee = "2 claws +18 (2d6+11 plus grab), sting +18 (2d6+11 plus poison)"
-special_attacks = "ambush pit~poison"
+special_attacks = "ambush pit~constrict (2d6+11)~poison~pounce"
 abilities = ["33", "13", "20", "-", "12", "2"]
 +++
 
@@ -36,8 +36,7 @@ Size: gargantuan
 Initiative: +1
 Alignment: Neutral
 Perception: +5
-Senses: Darkvision 60 ft.
-tremorsense: 60
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Type: vermin
 Experience points: 12,800
 :::
@@ -53,7 +52,7 @@ Hit points: 142 (15d8+75)
 Fort: +14
 Ref: +6
 Will: +6
-Ferocity: present
+Defensive abilities: ferocity
 Immune: mind-affecting effects
 :::
 
@@ -61,12 +60,10 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 50 ft., burrow 10 ft.
-Constrict: 2d6+11
 Melee: 2 claws +18 (2d6+11 plus [grab](ref/umr/grab)), sting +18 (2d6+11 plus poison)
-Pounce: present
 Reach: 20
 Space: 20
-Spec Att: ambush pit, poison
+Spec Att: ambush pit, constrict (2d6+11), poison, pounce
 :::
 
 ### Statistics

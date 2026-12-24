@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+3"
 will = "+1"
 melee = "3 slams +3 (1d4+1 plus bleed)"
-special_attacks = "blinding bloom"
+special_attacks = "blinding bloom~bleed (1d6)"
 special_qualities = "change foliage, root deep"
 abilities = ["12", "14", "13", "2", "11", "15"]
 +++
@@ -33,14 +33,12 @@ digs into the soft ground._
 
 ::: statblock
 Challenge rating: 2
-blindsight: 30
 Initiative: +2
 Size: medium
 Alignment: Neutral
 Perception: +4
-Senses: Low-light vision
+Senses: Blindsight 30 ft., Low-light vision, Tremorsense 60 ft.
 Type: plant
-tremorsense: 60
 Experience points: 600
 :::
 
@@ -62,9 +60,8 @@ Immune: [plant traits](ref/umr/plant-traits)
 
 ::: statblock
 Speed: 20 ft.
-Bleed: 1d6
 Melee: 3 slams +3 (1d4+1 plus bleed)
-Spec Att: blinding bloom
+Spec Att: blinding bloom, bleed (1d6)
 :::
 
 ### Statistics

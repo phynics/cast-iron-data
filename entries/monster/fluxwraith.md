@@ -35,11 +35,10 @@ encircle it, each fragment reflecting younger or older versions of itself._
 Challenge rating: 17
 aura: slow aura (30 ft.)
 Initiative: +13
-Lifesense: present
 Size: medium
 Alignment: Neutral evil
 Perception: +37
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Subtype: Incorporeal
 Type: undead
 Experience points: 102,400
@@ -56,9 +55,8 @@ Hit points: 273 (26d8+156)
 Fort: +14
 Ref: +17
 Will: +20
-Chan Res: +4
+Defensive abilities: channel resistance +4, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense

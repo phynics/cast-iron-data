@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+9"
 will = "+8"
 melee = "tentacles +15 (3d6 plus grab and withering)"
-special_attacks = "gnaw"
+special_attacks = "constrict (3d6 plus withering)~gnaw~pull (tentacles, 5 feet)"
 special_qualities = "compression, float, no breath"
 abilities = ["11", "21", "14", "18", "10", "19"]
 +++
@@ -39,7 +39,7 @@ Initiative: +9
 Size: medium
 Alignment: Neutral evil
 Perception: +28
-Senses: All-around vision, Darkvision 120 ft., Low-light vision
+Senses: All-around vision, Darkvision 120 ft., Low-light vision, See invisibility
 Experience points: 3,200
 :::
 
@@ -62,13 +62,11 @@ Immune: cold, disease, poison
 
 ::: statblock
 Speed: 5 ft., fly 50 ft. (good)
-Constrict: 3d6 plus withering
 Melee: tentacles +15 (3d6 plus [grab](ref/umr/grab) and withering)
-Pull: tentacles, 5 feet
 Reach: 5
 Reach P: 15 ft. with tentacles
 Space: 5
-Spec Att: gnaw
+Spec Att: constrict (3d6 plus withering), gnaw, pull (tentacles, 5 feet)
 :::
 
 ::: statblock

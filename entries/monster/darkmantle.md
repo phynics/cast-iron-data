@@ -20,9 +20,10 @@ alignment = "neutral"
 ac = "15/13/13"
 hp = "15~2d10+4"
 fortitude = "+5"
-reflex = "+3"
+reflex = "+5"
 will = "+0"
 melee = "slam +3 (1d4 plus grab)"
+special_attacks = "constrict (1d4+4)~grab (any size)"
 abilities = ["11", "15", "14", "2", "11", "10"]
 +++
 
@@ -31,12 +32,11 @@ tentacles connected by a fleshy web._
 
 ::: statblock
 Challenge rating: 1
-blindsight: 90
 Initiative: +6
 Type: Magical beast
 Alignment: Neutral
 Perception: +4
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 90 ft., Darkvision 60 ft., Low-light vision
 Size: small
 Experience points: 400
 :::
@@ -50,7 +50,7 @@ Flat-footed: 13
 AC modifiers: +2 Dex, +2 natural, +1 size
 Hit points: 15 (2d10+4)
 Fort: +5
-Ref: +3
+Ref: +5
 Will: +0
 :::
 
@@ -58,8 +58,7 @@ Will: +0
 
 ::: statblock
 Speed: 20 ft., fly 30 ft. (poor)
-Constrict: 1d4+4
-Grab: any size
+Spec Att: constrict (1d4+4), grab (any size)
 Melee: slam +3 (1d4 plus grab)
 :::
 

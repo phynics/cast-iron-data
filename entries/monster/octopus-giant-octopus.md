@@ -24,6 +24,7 @@ fortitude = "+11"
 reflex = "+12"
 will = "+7"
 melee = "bite +13 (1d8+5 plus poison), 8 tentacles +11 (1d4+2 plus grab)"
+special_attacks = "constrict (tentacle, 1d4+2)"
 abilities = ["20", "15", "17", "2", "12", "3"]
 +++
 
@@ -53,18 +54,18 @@ Hit points: 90 (12d8+36)
 Fort: +11
 Ref: +12
 Will: +7
-Ink: 30
+Defensive abilities: ink cloud (30-foot-radius sphere)
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 20 ft., swim 30 ft.
-Jet: 200
+Speed: 20 ft., swim 30 ft.; jet 200 ft.
 Melee: bite +13 (1d8+5 plus poison), 8 tentacles +11 (1d4+2 plus [grab](ref/umr/grab))
 Reach: 10
 Reach P: 20 ft. with tentacle
 Space: 10
+Spec Att: constrict (tentacle, 1d4+2)
 :::
 
 ### Statistics

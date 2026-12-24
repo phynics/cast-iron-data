@@ -25,6 +25,7 @@ reflex = "+6"
 will = "+7"
 melee = "greatclub +16/+11 (2d8+12) or 2 slams +16 (1d8+8)"
 ranged = "rock +11/+6 (1d8+12)"
+special_attacks = "rock throwing (180 ft.)"
 abilities = ["27", "15", "19", "10", "12", "10"]
 +++
 
@@ -64,7 +65,7 @@ Speed: 40 ft.
 Melee: greatclub +16/+11 (2d8+12) or 2 slams +16 (1d8+8)
 Ranged: rock +11/+6 (1d8+12)
 Reach: 10
-Rock Th: 180 ft.
+Spec Att: rock throwing (180 ft.)
 Space: 10
 :::
 

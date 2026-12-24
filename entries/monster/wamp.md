@@ -23,7 +23,7 @@ fortitude = "+9"
 reflex = "+4"
 will = "+6; +4 vs. attacks from undead"
 melee = "bite +10 (1d8+4 plus disease), 3 claws +10 (1d4+4)"
-special_attacks = "disease~swift infection"
+special_attacks = "disease~swift infection~trample (4d6+6, DC 18)"
 special_qualities = "blind, feign undeath"
 abilities = ["18", "15", "20", "14", "11", "13"]
 +++
@@ -34,12 +34,11 @@ eyeless face, pig-like snout, and toothy maw make for a disturbing visage._
 ::: statblock
 Challenge rating: 6
 Type: aberration
-blindsight: 60
 Alignment: Chaotic evil
 Initiative: +2
 Size: medium
 Perception: +11
-Senses: Scent
+Senses: Blindsight 60 ft., Scent
 Experience points: 2,400
 :::
 
@@ -62,8 +61,7 @@ Immune: disease, gaze attacks, paralysis, sight-based effects, visual effects an
 ::: statblock
 Speed: 30 ft.
 Melee: bite +10 (1d8+4 plus disease), 3 claws +10 (1d4+4)
-Spec Att: disease, swift infection
-Trample: 4d6+6, DC 18
+Spec Att: disease, swift infection, trample (4d6+6, DC 18)
 :::
 
 ### Statistics

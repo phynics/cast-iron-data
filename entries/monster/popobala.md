@@ -22,11 +22,12 @@ subtypes = ["shapechanger"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "29/17/22"
-hp = "225~18d10+126"
+hp = "225 (18d10+126); fast healing 10 (see harvester of sorrow)"
 fortitude = "+12"
 reflex = "+17"
 will = "+14"
 melee = "bite +25 (2d6+6 plus 1d4 Cha drain), 2 talons +25 (1d6+6 plus grab and popobala fever), 2 wings +20 (1d6+3)"
+special_attacks = "rend (2 talons, 2d6+9)"
 special_qualities = "horrid haunting, change shape (bat, dire bat, or humanoid; polymorph)"
 abilities = ["23", "22", "22", "17", "17", "22"]
 +++
@@ -37,13 +38,12 @@ eye in its noseless face._
 ::: statblock
 Challenge rating: 15
 aura: [frightful presence](ref/umr/frightful-presence) (30 ft., DC 25), [stench](ref/umr/stench) (DC 25, 1d6 minutes)
-blindsense: 60
 Alignment: Chaotic evil
 Initiative: +10
 Size: medium
 Type: Monstrous humanoid
 Perception: +24
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Shapechanger
 Experience points: 51,200
 :::
@@ -55,13 +55,12 @@ Armor class: 29
 Touch: 17
 Flat-footed: 22
 AC modifiers: +6 Dex, +1 dodge, +12 natural
-Hit points: 225 (18d10+126)
+Hit points: 225 (18d10+126); [fast healing](ref/umr/fast-healing) 10 (see harvester of sorrow)
 Fort: +12
 Ref: +17
 Will: +14
 Defensive abilities: harvester of sorrow
 Dr: 10/magic
-Fh: 10 (see harvester of sorrow)
 Immune: disease, nausea, poison, sickened, stunning
 :::
 
@@ -70,7 +69,7 @@ Immune: disease, nausea, poison, sickened, stunning
 ::: statblock
 Speed: 30 ft., climb 30 ft., fly 80 ft. (average)
 Melee: bite +25 (2d6+6 plus 1d4 Cha drain), 2 talons +25 (1d6+6 plus [grab](ref/umr/grab) and popobala fever), 2 wings +20 (1d6+3)
-Rend: 2 talons, 2d6+9
+Spec Att: rend (2 talons, 2d6+9)
 :::
 
 ::: statblock

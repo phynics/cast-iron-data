@@ -19,13 +19,13 @@ subtypes = ["gnoll"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "17/12/15"
-hp = "38~2d8+3d10+13~5"
+hp = "38 (5 HD; 2d8+3d10+13)"
 fortitude = "+9"
 reflex = "+6"
 will = "+3"
 melee = "spear +8 (1d8+6/×3)"
 ranged = "mwk composite longbow +8 (1d8+4/×3)"
-special_attacks = "combat style (archery)"
+special_attacks = "combat style (archery)~favored enemy (humans +2)"
 special_qualities = "favored terrain (desert +2), track +1, wild empathy +1"
 abilities = ["18", "15", "15", "8", "12", "6"]
 +++
@@ -51,7 +51,7 @@ Armor class: 17
 Touch: 12
 Flat-footed: 15
 AC modifiers: +4 armor, +2 Dex, +1 natural
-Hit points: 38 (2d8+3d10+13\~5)
+Hit points: 38 (5 HD; 2d8+3d10+13)
 Fort: +9
 Ref: +6
 Will: +3
@@ -61,10 +61,9 @@ Will: +3
 
 ::: statblock
 Speed: 30 ft.
-Fav En: humans +2
 Melee: spear +8 (1d8+6/×3)
 Ranged: mwk composite longbow +8 (1d8+4/×3)
-Spec Att: combat style (archery)
+Spec Att: combat style (archery), favored enemy (humans +2)
 :::
 
 ### Statistics

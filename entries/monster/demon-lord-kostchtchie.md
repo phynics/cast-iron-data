@@ -18,13 +18,13 @@ subtypes = ["chaotic", "cold", "demon", "evil", "extraplanar"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "44/30/38"
-hp = "604~31d10+434"
+hp = "604 (31d10+434); regeneration 30 (deific or mythic)"
 fortitude = "+35"
 reflex = "+20"
 will = "+31"
 melee = "+5 adamantine icy burst warhammer +53/+48/+43/+38 (3d6+24/19-20/×3 plus 1d6 cold), slam +48 (1d8+19 plus grab)"
 ranged = "rock +37/+32/+27/+22 (2d6+19)"
-special_attacks = "clutch foe~crushing blow~powerful slam~vengeful strike"
+special_attacks = "clutch foe~crushing blow~favored enemy (giants +4, humans +4, see below)~powerful slam~rock throwing (600 ft.)~vengeful strike"
 special_qualities = "demon lord traits"
 abilities = ["48", "23", "38", "25", "30", "27"]
 +++
@@ -52,31 +52,27 @@ Armor class: 44
 Touch: 30
 Flat-footed: 38
 AC modifiers: +4 deflection, +6 Dex, +14 natural, +12 profane, -2 size
-Hit points: 604 (31d10+434)
+Hit points: 604 (31d10+434); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +35
 Ref: +20
 Will: +31
-Defensive abilities: Abyssal resurrection, _[freedom of movement](ref/spell/freedom-of-movement)_
+Defensive abilities: Abyssal resurrection, _[freedom of movement](ref/spell/freedom-of-movement)_, rock catching
 Dr: 20/cold iron, epic, and good
 Immune: ability damage, ability drain, charm effects, compulsion effects, cold, death effects, electricity, energy drain, petrification, and poison
-Regen: 30 (deific or mythic)
 Resist: acid 30, fire 30
-Rock Ct: present
 Sr: 37
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 60 ft., climb 60 ft.
-Fav En: giants +4, humans +4, see below
 Melee: +5 adamantine icy burst warhammer +53/+48/+43/+38 (3d6+24/19-20/×3 plus 1d6 cold), slam +48 (1d8+19 plus [grab](ref/umr/grab))
 Ranged: rock +37/+32/+27/+22 (2d6+19)
 Reach: 15
-Rock Th: 600 ft.
 Space: 15
-Spec Att: clutch foe, crushing blow, powerful slam, vengeful strike
+Spec Att: clutch foe, crushing blow, favored enemy (giants +4, humans +4, see below), powerful slam, rock throwing (600 ft.), vengeful strike
 :::
 
 ::: statblock

@@ -23,6 +23,7 @@ fortitude = "+14"
 reflex = "+7"
 will = "+9"
 melee = "2 claws +18 (2d6+7/18-20/×3 plus grab and 1d6 bleed), tentacles +16 (1d10+3 plus poison)"
+special_attacks = "constrict (2d6+10)"
 special_qualities = "amphibious, augmented critical"
 abilities = ["25", "18", "24", "14", "15", "17"]
 +++
@@ -63,7 +64,7 @@ Sr: 21
 
 ::: statblock
 Speed: 30 ft., swim 50 ft.
-Constrict: 2d6+10
+Spec Att: constrict (2d6+10)
 Melee: 2 claws +18 (2d6+7/18-20/×3 plus [grab](ref/umr/grab) and 1d6 bleed), tentacles +16 (1d10+3 plus poison)
 :::
 

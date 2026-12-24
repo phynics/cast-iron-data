@@ -55,7 +55,7 @@ Fort: +13
 Ref: +16
 Will: +14
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
+Defensive abilities: incorporeal
 :::
 
 ### Offense

@@ -19,12 +19,13 @@ subtypes = ["giant"]
 size = "large"
 alignment = "neutral"
 ac = "29/15/24"
-hp = "226~12d8+10d6+137~22"
+hp = "226 (22 HD; 12d8+10d6+137)"
 fortitude = "+19"
 reflex = "+13"
 will = "+17"
 melee = "mwk greatclub +21/+16/+11 (2d8+10) or 2 slams +20 (1d8+7)"
 ranged = "rock +17/+12/+7 (1d8+10)"
+special_attacks = "rock throwing (180 ft.)"
 special_qualities = "bloodline arcana, rockseer"
 abilities = ["25", "19", "22", "10", "14", "22"]
 +++
@@ -41,9 +42,8 @@ Initiative: +4
 Size: large
 Alignment: Neutral
 Perception: +8
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 30 ft.
 Subtype: Giant
-tremorsense: 30
 Experience points: 38,400
 :::
 
@@ -54,7 +54,7 @@ Armor class: 29
 Touch: 15
 Flat-footed: 24
 AC modifiers: +2 armor, +1 deflection, +4 Dex, +1 dodge, +12 natural, -1 size
-Hit points: 226 (12d8+10d6+137\~22)
+Hit points: 226 (22 HD; 12d8+10d6+137)
 Fort: +19
 Ref: +13
 Will: +17
@@ -68,7 +68,7 @@ Speed: 40 ft.
 Melee: mwk greatclub +21/+16/+11 (2d8+10) or 2 slams +20 (1d8+7)
 Ranged: rock +17/+12/+7 (1d8+10)
 Reach: 10
-Rock Th: 180 ft.
+Spec Att: rock throwing (180 ft.)
 Space: 10
 :::
 

@@ -23,6 +23,7 @@ fortitude = "+6"
 reflex = "+0"
 will = "-4"
 melee = "slam +4 (1d6+4 plus disease)"
+special_attacks = "engulf (DC 14, 1d6+4 bludgeoning plus disease)"
 special_qualities = "freeze"
 abilities = ["16", "8", "21", "-", "1", "1"]
 +++
@@ -59,7 +60,7 @@ Resist: fire 10
 
 ::: statblock
 Speed: 20 ft.
-Engulf: DC 14, 1d6+4 bludgeoning plus disease
+Spec Att: engulf (DC 14, 1d6+4 bludgeoning plus disease)
 Melee: slam +4 (1d6+4 plus disease)
 Reach: 10
 Space: 10

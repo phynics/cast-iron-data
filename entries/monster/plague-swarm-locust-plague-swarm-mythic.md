@@ -18,12 +18,12 @@ subtypes = ["mythic", "swarm"]
 size = "fine"
 alignment = "neutral evil"
 ac = "31/23/26"
-hp = "216~21d10+101"
+hp = "216 (21d10+101); fast healing 5"
 fortitude = "+15"
 reflex = "+18"
 will = "+13; second save"
 melee = "swarm (5d6 plus 5d6 blight, devour, and distraction)"
-special_attacks = "devour"
+special_attacks = "devour~distraction (DC 23)~mythic power (8/day, surge +1d10)"
 special_qualities = "multiply (locust swarm with the devour ability)"
 abilities = ["6", "19", "12", "5", "18", "9"]
 +++
@@ -57,27 +57,23 @@ Armor class: 31
 Touch: 23
 Flat-footed: 26
 AC modifiers: +4 Dex, +1 dodge, +8 natural, +8 size
-Hit points: 216 (21d10+101)
+Hit points: 216 (21d10+101); [fast healing](ref/umr/fast-healing) 5
 Fort: +15
 Ref: +18
 Will: +13; second save
-Defensive abilities: reform, swarm traits
+Defensive abilities: reform, swarm traits, unstoppable
 Dr: 10/epic
-Fh: 5
 Immune: mind-affecting effects, weapon damage
-Unstop: present
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft., climb 10 ft., fly 40 ft. (good)
-Distraction: 23
-M Power: 8/day, surge +1d10
 Melee: swarm (5d6 plus 5d6 blight, devour, and distraction)
 Reach: 0
 Space: 20
-Spec Att: devour
+Spec Att: devour, distraction (DC 23), mythic power (8/day, surge +1d10)
 :::
 
 ### Statistics

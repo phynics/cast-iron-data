@@ -24,7 +24,7 @@ fortitude = "+16"
 reflex = "+13"
 will = "+7"
 melee = "2 claws +19 (2d6+6/×4), sting +17 (1d6+3 plus poison)"
-special_attacks = "poison"
+special_attacks = "poison~pounce"
 special_qualities = "amphibious, shoreline mastery"
 abilities = ["22", "18", "21", "3", "12", "9"]
 +++
@@ -64,10 +64,9 @@ Resist: cold 10
 ::: statblock
 Speed: 50 ft., swim 50 ft.
 Melee: 2 claws +19 (2d6+6/×4), sting +17 (1d6+3 plus poison)
-Pounce: present
 Reach: 10
 Space: 10
-Spec Att: poison
+Spec Att: poison, pounce
 :::
 
 ### Statistics

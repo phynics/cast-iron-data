@@ -23,7 +23,7 @@ fortitude = "-1"
 reflex = "+1"
 will = "+4"
 melee = "bite +4 (1d3-3 plus disease and paralysis)"
-special_attacks = "disease (DC 10)"
+special_attacks = "disease (DC 10)~paralysis (1d4+1 rounds, DC 10, elves are immune to this effect)"
 abilities = ["5", "12", "-", "2", "13", "8"]
 +++
 
@@ -31,13 +31,13 @@ _This bat-like creature has jagged points at the tips of its wings and a long, l
 
 ::: statblock
 Challenge rating: 1/2
-blindsense: 20
 Alignment: Chaotic evil
 Initiative: +1
 Perception: +5
 Size: tiny
 Type: undead
 Experience points: 200
+Senses: Blindsense 20 ft.
 :::
 
 ### Defense
@@ -51,7 +51,7 @@ Hit points: 7 (2d8-2)
 Fort: -1
 Ref: +1
 Will: +4
-Chan Res: +2
+Defensive abilities: channel resistance +2
 Immune: [undead traits](ref/umr/undead-traits)
 :::
 
@@ -60,10 +60,9 @@ Immune: [undead traits](ref/umr/undead-traits)
 ::: statblock
 Speed: 5 ft., fly 40 ft. (good)
 Melee: bite +4 (1d3-3 plus disease and paralysis)
-Paralysis: 1d4+1 rounds, DC 10, elves are immune to this effect
 Reach: 0
 Space: 2-1/2
-Spec Att: disease (DC 10)
+Spec Att: disease (DC 10), paralysis (1d4+1 rounds, DC 10, elves are immune to this effect)
 :::
 
 ### Statistics

@@ -18,7 +18,7 @@ subtypes = ["giant", "native", "oni", "shapechanger"]
 size = "large"
 alignment = "lawful evil"
 ac = "21/12/18"
-hp = "92~8d10+48"
+hp = "92 (8d10+48); regeneration 5 (fire or acid)"
 fortitude = "+12"
 reflex = "+5"
 will = "+10"
@@ -50,11 +50,10 @@ Armor class: 21
 Touch: 12
 Flat-footed: 18
 AC modifiers: +4 armor, +3 Dex, +5 natural, -1 size
-Hit points: 92 (8d10+48)
+Hit points: 92 (8d10+48); [regeneration](ref/umr/regeneration) 5 (fire or acid)
 Fort: +12
 Ref: +5
 Will: +10
-Regen: 5 (fire or acid)
 Sr: 19
 :::
 

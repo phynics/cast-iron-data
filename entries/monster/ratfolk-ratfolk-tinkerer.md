@@ -25,7 +25,7 @@ reflex = "+6"
 will = "-1"
 melee = "mwk dagger +6 (1d3/19-20)"
 ranged = "light crossbow +5 (1d6/19-20)"
-special_attacks = "swarming"
+special_attacks = "sneak attack +1d6~swarming"
 special_qualities = "rogue talents (finesse rogue), trapfinding +1"
 abilities = ["10", "17", "13", "16", "8", "10"]
 +++
@@ -58,7 +58,7 @@ Hit points: 16 (2d8+4)
 Fort: +1
 Ref: +6
 Will: -1
-Evasion: present
+Defensive abilities: evasion
 :::
 
 ### Offense
@@ -67,8 +67,7 @@ Evasion: present
 Speed: 20 ft.
 Melee: mwk dagger +6 (1d3/19-20)
 Ranged: light crossbow +5 (1d6/19-20)
-Sneak: +1d6
-Spec Att: swarming
+Spec Att: sneak attack +1d6, swarming
 :::
 
 ### Tactics
@@ -88,7 +87,7 @@ Combat maneuver bonus: +0
 Combat maneuver defense: 13
 Feats: Improved Initiative, Weapon Finesse
 Skills: Acrobatics +8 (+4 when jumping), Appraise +8, Climb +5, Craft (alchemy) +5, Disable Device +11, Escape Artist +8, Knowledge (dungeoneering) +7, Knowledge (local) +7, Perception +6, Sleight of Hand +8, Stealth +12, Swim +5, Use Magic Device +7
-Languages: Common, Gm, Goblin, Undercommon
+Languages: Common, Gnome, Goblin, Undercommon
 Special qualities: rogue talents ([finesse rogue](ref/talent/finesse-rogue)), [trapfinding](ref/ability/trapfinding) +1
 Combat gear: potion of cure light wounds, potion of pass without trace, acid, alchemist's fire, tanglefoot bag, 5 mwk bolts
 Other gear: leather armor, light crossbow with 10 bolts, mwk dagger, mwk thieves' tools, 121 gp

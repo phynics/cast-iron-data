@@ -27,7 +27,7 @@ fortitude = "+17"
 reflex = "+11"
 will = "+20"
 melee = "bite +23 (4d8+7), 3 tongues +23 (2d6+7/19-20 plus grab)"
-special_attacks = "possession"
+special_attacks = "blood drain (1d4 Con damage)~constrict (1d6+7)~possession~strangle"
 abilities = ["24", "23", "25", "25", "26", "24"]
 +++
 
@@ -67,14 +67,11 @@ Sr: 28
 
 ::: statblock
 Speed: 20 ft., fly 60 ft. (perfect)
-B Drain: 1d4 Con damage
-Constrict: 1d6+7
 Melee: bite +23 (4d8+7), 3 tongues +23 (2d6+7/19-20 plus [grab](ref/umr/grab))
 Reach: 10
 Reach P: 20 ft. with tongues
 Space: 10
-Spec Att: possession
-Strangle: present
+Spec Att: blood drain (1d4 Con damage), constrict (1d6+7), possession, strangle
 :::
 
 ::: statblock

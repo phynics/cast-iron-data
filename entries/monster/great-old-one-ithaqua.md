@@ -18,13 +18,13 @@ subtypes = ["air", "chaotic", "cold", "evil", "Great Old One"]
 size = "gargantuan"
 alignment = "chaotic evil"
 ac = "46/27/35"
-hp = "688~32d10+512"
+hp = "688 (32d10+512); fast healing 25"
 fortitude = "+26"
 reflex = "+30"
 will = "+28"
 melee = "2 slams +46 (4d6+18/19-20 plus grab)"
 ranged = "4 wind blasts +38 (8d6/19-20 plus hurl)"
-special_attacks = "arctic dreams~create wendigo~howl"
+special_attacks = "arctic dreams~create wendigo~howl~mythic power (10/day, surge +1d12)"
 special_qualities = "otherworldly insight, wind walk"
 abilities = ["46", "31", "42", "29", "31", "30"]
 +++
@@ -52,31 +52,27 @@ Armor class: 46
 Touch: 27
 Flat-footed: 35
 AC modifiers: +10 Dex, +1 dodge, +10 insight, +19 natural, -4 size
-Hit points: 688 (32d10+512)
+Hit points: 688 (32d10+512); [fast healing](ref/umr/fast-healing) 25
 Fort: +26
 Ref: +30
 Will: +28
 Defensive abilities: immortality, insanity (DC 36)
 Dr: 15/epic and lawful
-Fh: 25
 Immune: ability damage, ability drain, aging, cold, death effects, disease, energy drain, mind-affecting effects, paralysis, petrification, storms
 Resist: electricity 30, sonic 30
 Sr: 39
-Vulner: fire
-Weaknesses: arctic bound
+Weaknesses: arctic bound, vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 60 ft.
-M Power: 10/day, surge +1d12
+Speed: 60 ft.; _[air walk](ref/spell/air-walk)_
 Melee: 2 slams +46 (4d6+18/19-20 plus [grab](ref/umr/grab))
 Ranged: 4 wind blasts +38 (8d6/19-20 plus hurl)
 Reach: 20
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 20
-Spec Att: arctic dreams, create wendigo, howl
+Spec Att: arctic dreams, create wendigo, howl, mythic power (10/day, surge +1d12)
 :::
 
 ::: statblock

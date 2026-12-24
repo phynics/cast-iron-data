@@ -22,6 +22,7 @@ fortitude = "+8"
 reflex = "+8"
 will = "+4"
 melee = "bite +11 (1d10+4), 2 claws +11 (1d6+4)"
+special_attacks = "pounce~shriek"
 abilities = ["19", "14", "15", "6", "15", "10"]
 +++
 
@@ -58,6 +59,7 @@ Speed: 30 ft., fly 60 ft. (poor)
 Melee: bite +11 (1d10+4), 2 claws +11 (1d6+4)
 Reach: 5
 Space: 10
+Spec Att: pounce, shriek
 :::
 
 ### Statistics

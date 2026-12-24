@@ -24,6 +24,7 @@ fortitude = "+4"
 reflex = "+6"
 will = "+5"
 melee = "2 claws +5 (1d3+1 plus grab)"
+special_attacks = "grab (Medium)~rake (2 claws +5, 1d3+1)"
 special_qualities = "amphibious"
 abilities = ["12", "17", "13", "8", "15", "10"]
 +++
@@ -62,9 +63,8 @@ Weaknesses: head bowl
 
 ::: statblock
 Speed: 20 ft., swim 40 ft.
-Grab: Medium
+Spec Att: grab (Medium), rake (2 claws +5, 1d3+1)
 Melee: 2 claws +5 (1d3+1 plus grab)
-Rake: 2 claws +5, 1d3+1
 :::
 
 ### Statistics

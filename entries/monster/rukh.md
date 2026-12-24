@@ -26,6 +26,7 @@ fortitude = "+14"
 reflex = "+11"
 will = "+7"
 melee = "2 bites +23 (2d8+12 plus grab), 2 talons +23 (2d6+12)"
+special_attacks = "swallow whole (2d8+12 bludgeoning and 1d6 acid damage, AC 17, 14 hp)"
 abilities = ["34", "15", "20", "2", "13", "11"]
 +++
 
@@ -62,7 +63,7 @@ Speed: 40 ft., fly 80 ft. (average)
 Melee: 2 bites +23 (2d8+12 plus [grab](ref/umr/grab)), 2 talons +23 (2d6+12)
 Reach: 15
 Space: 20
-Swallow: 2d8+12 bludgeoning and 1d6 acid damage, AC 17, 14 hp
+Spec Att: swallow whole (2d8+12 bludgeoning and 1d6 acid damage, AC 17, 14 hp)
 :::
 
 ### Statistics

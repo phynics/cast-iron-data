@@ -24,7 +24,7 @@ fortitude = "+13"
 reflex = "+6"
 will = "+6"
 melee = "gore +16 (2d10+6/19-20 plus bleed), bite +16 (1d8+6)"
-special_attacks = "devour body and essence"
+special_attacks = "bleed (1d8)~devour body and essence~trample (2d10+9, DC 21)"
 abilities = ["23", "8", "22", "3", "12", "9"]
 +++
 
@@ -56,19 +56,17 @@ Ref: +6
 Will: +6
 Defensive abilities: infernal ferocity
 Immune: disease, fire
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft.
-Bleed: 1d8
 Melee: gore +16 (2d10+6/19-20 plus bleed), bite +16 (1d8+6)
 Reach: 10
 Space: 10
-Spec Att: devour body and essence
-Trample: 2d10+9, DC 21
+Spec Att: bleed (1d8), devour body and essence, trample (2d10+9, DC 21)
 :::
 
 ### Statistics

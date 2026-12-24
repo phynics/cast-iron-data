@@ -19,13 +19,13 @@ subtypes = ["extraplanar"]
 size = "medium"
 alignment = "neutral"
 ac = "24/16/18"
-hp = "104~11d10+44"
+hp = "104 (11d10+44); fast healing 10"
 fortitude = "+11"
 reflex = "+8"
 will = "+11; +2 vs. divine"
 melee = "+1 ghost touch spear +14/+9/+4 (1d8+4/×3 plus 1d6 fire), bite +8 (1d6+1 plus 1d6 fire)"
 ranged = "ray +16 ranged touch (by spell)"
-special_attacks = "positive energy"
+special_attacks = "breath weapon (60-ft. cone, 11d6 fire, Reflex DC 19 half, usable once every 1d4 rounds)~positive energy"
 abilities = ["14", "20", "19", "12", "15", "15"]
 +++
 
@@ -51,12 +51,11 @@ Armor class: 24
 Touch: 16
 Flat-footed: 18
 AC modifiers: +4 armor, +5 Dex, +1 dodge, +4 natural
-Hit points: 104 (11d10+44)
+Hit points: 104 (11d10+44); [fast healing](ref/umr/fast-healing) 10
 Fort: +11
 Ref: +8
 Will: +11; +2 vs. divine
 Defensive abilities: divine aversion, positive energy affinity
-Fh: 10
 Immune: death attacks, disease, energy drain, poison
 Resist: acid 10, cold 10, electricity 10, fire 10, sonic 10
 Sr: 20
@@ -66,10 +65,9 @@ Sr: 20
 
 ::: statblock
 Speed: 30 ft., fly 90 ft. (good)
-Br Weap: 60-ft. cone, 11d6 fire, Reflex DC 19 half, usable once every 1d4 rounds
 Melee: +1 [ghost touch](ref/magic-enh/ghost-touch-weapon) spear +14/+9/+4 (1d8+4/×3 plus 1d6 fire), bite +8 (1d6+1 plus 1d6 fire)
 Ranged: ray +16 ranged touch (by spell)
-Spec Att: positive energy
+Spec Att: breath weapon (60-ft. cone, 11d6 fire, Reflex DC 19 half, usable once every 1d4 rounds), positive energy
 :::
 
 ::: statblock

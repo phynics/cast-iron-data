@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+14"
 will = "+7"
 melee = "bite +30 (2d6+10), 4 tentacles +25 (1d8+5 plus grab)"
-special_attacks = "tenacious grappler"
+special_attacks = "constrict (1d8+5)~tenacious grappler"
 special_qualities = "enhanced senses, swift reactions, winding"
 abilities = ["31", "20", "-", "-", "11", "1"]
 +++
@@ -34,13 +34,12 @@ tentacles surrounding its octopus-like beak._
 
 ::: statblock
 Challenge rating: 14
-blindsense: 60
 Type: construct
 Size: huge
 Initiative: +9
 Alignment: Neutral
 Perception: +8
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 60 ft., Darkvision 60 ft., Low-light vision
 Subtype: Clockwork
 Experience points: 38,400
 :::
@@ -57,20 +56,19 @@ Fort: +7
 Ref: +14
 Will: +7
 Defensive abilities: deep dweller, reflective shell
-Dr: 10/adamantine and blugeoning
+Dr: 10/adamantine and bludgeoning
 Immune: cold, [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft., swim 40 ft.
-Constrict: 1d8+5
 Melee: bite +30 (2d6+10), 4 tentacles +25 (1d8+5 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: tenacious grappler
+Spec Att: constrict (1d8+5), tenacious grappler
 :::
 
 ### Statistics

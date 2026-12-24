@@ -22,7 +22,7 @@ fortitude = "+10"
 reflex = "+6"
 will = "+5"
 melee = "gore +11 (2d8+9)"
-special_attacks = "reflexive strike"
+special_attacks = "powerful charge (gore, 4d8+9)~reflexive strike"
 abilities = ["22", "13", "17", "2", "12", "7"]
 +++
 
@@ -51,7 +51,7 @@ Hit points: 52 (7d8+21)
 Fort: +10
 Ref: +6
 Will: +5
-Ferocity: present
+Defensive abilities: ferocity
 :::
 
 ### Offense
@@ -59,10 +59,9 @@ Ferocity: present
 ::: statblock
 Speed: 40 ft.
 Melee: gore +11 (2d8+9)
-Pow Ch: gore, 4d8+9
 Reach: 5
 Space: 10
-Spec Att: reflexive strike
+Spec Att: powerful charge (gore, 4d8+9), reflexive strike
 :::
 
 ### Statistics

@@ -78,7 +78,7 @@ Base Atk: +5
 CMB: +9
 CMD: 20 (24 vs. bull rush or trip)
 Feats: [Improved Unarmed Strike](ref/feat/improved-unarmed-strike), [Persuasive](ref/feat/persuasive), [Skill Focus](ref/feat/skill-focus) (Perform \[comedy\]), [Weapon Focus](ref/feat/weapon-focus) (unarmed strike)
-Skills: Bluff +14, Diplomacy +6, Intimidate +16, Knowledge (arcane, dungeoneering, geography, history, local, nature, religion) +8, Perception +10 (+12 to notice unusual stonework), Perform (comedy) +17, Perform (oratory) +14, Sense Motive +10
+Skills: Bluff +14, Diplomacy +6, Intimidate +16, Knowledge (arcana, dungeoneering, geography, history, local, nature, religion) +8, Perception +10 (+12 to notice unusual stonework), Perform (comedy) +17, Perform (oratory) +14, Sense Motive +10
 Languages: Common, Dwarven
 SQ: bardic knowledge +3, lore master 1/day, versatile performance (comedy, oratory)
 Combat Gear: [elixir of vision](ref/magic-wondrous/elixir-of-vision)

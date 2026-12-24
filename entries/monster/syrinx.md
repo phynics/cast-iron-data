@@ -23,7 +23,7 @@ hp = "5~1d6-1"
 fortitude = "-1"
 reflex = "-1"
 will = "+4; +2 vs. mind-affecting effects"
-melee = "quarterstaff -1 (1d6-1) Adept"
+melee = "quarterstaff -1 (1d6-1)"
 abilities = ["8", "8", "9", "12", "15", "11"]
 +++
 
@@ -61,7 +61,7 @@ Will: +4; +2 vs. mind-affecting effects
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (average)
-Melee: quarterstaff -1 (1d6-1) Adept
+Melee: quarterstaff -1 (1d6-1)
 :::
 
 ::: statblock

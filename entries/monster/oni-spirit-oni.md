@@ -18,7 +18,7 @@ subtypes = ["native", "oni"]
 size = "tiny"
 alignment = "lawful evil"
 ac = "17/16/13"
-hp = "19~3d10+3"
+hp = "19 (3d10+3); fast healing 2"
 fortitude = "+2"
 reflex = "+7"
 will = "+4"
@@ -50,11 +50,10 @@ Armor class: 17
 Touch: 16
 Flat-footed: 13
 AC modifiers: +4 Dex, +1 natural, +2 size
-Hit points: 19 (3d10+3)
+Hit points: 19 (3d10+3); [fast healing](ref/umr/fast-healing) 2
 Fort: +2
 Ref: +7
 Will: +4
-Fh: 2
 :::
 
 ### Offense

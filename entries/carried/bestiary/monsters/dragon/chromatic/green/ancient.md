@@ -64,7 +64,7 @@ Base Atk: +23
 CMB: +39
 CMD: 48 (52 vs. trip)
 Feats: Alertness, Bleeding Critical, Cleave, Critical Focus, Flyby Attack, Great Cleave, Improved Critical (bite, claws), Improved Sunder, Iron Will, Multiattack, Power Attack
-Skills: Fly +9, Knowledge (arcane) +31, Knowledge (local) +31, Knowledge (nature) +31, Knowledge (planes) +31, Perception +35, Spellcraft +31, Stealth +13, Survival +31, Swim +46, Use Magic Device +31
+Skills: Fly +9, Knowledge (arcana) +31, Knowledge (local) +31, Knowledge (nature) +31, Knowledge (planes) +31, Perception +35, Spellcraft +31, Stealth +13, Survival +31, Swim +46, Use Magic Device +31
 Languages: Abyssal, Common, Draconic, Elven, Giant, Sylvan
 SQ: camouflage, trackless step, water breathing, woodland stride
 :::

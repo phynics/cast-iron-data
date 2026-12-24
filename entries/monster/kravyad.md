@@ -24,7 +24,7 @@ reflex = "+9"
 will = "+6"
 melee = "bite +12 (2d6+4 plus 1d6 electricity), 2 claws +12 (1d6+4 plus 1d6 electricity)"
 special_attacks = "howl of hungry lightning"
-abilities = ["19", "1", "19", "5", "12", "16"]
+abilities = ["19", "16", "19", "5", "12", "16"]
 +++
 
 _Glowing motes of electricity dance over this massive ursine creature's hairless hide._
@@ -52,7 +52,7 @@ Hit points: 85 (9d10+36)
 Fort: +10
 Ref: +9
 Will: +6
-Ferocity: present
+Defensive abilities: ferocity
 Immune: electricity
 :::
 
@@ -69,7 +69,7 @@ Spec Att: howl of hungry lightning
 ### Statistics
 
 ::: statblock
-Ability scores: Str 19, Dex 1, Con 19, Int 5, Wis 12, Cha 16
+Ability scores: Str 19, Dex 16, Con 19, Int 5, Wis 12, Cha 16
 Base attack bonus: +9
 Combat maneuver bonus: +14
 Combat maneuver defense: 27 (31 vs. trip)

@@ -27,7 +27,7 @@ fortitude = "+5"
 reflex = "+5"
 will = "+5"
 melee = "3 claws +17 (1d8+7 plus entrap)"
-special_attacks = "encage"
+special_attacks = "encage~entrap (DC 15, 1d10 rounds, hardness 10, hp 10)"
 abilities = ["25", "11", "-", "2", "15", "2"]
 +++
 
@@ -42,8 +42,8 @@ Size: huge
 Initiative: +4
 Perception: +18
 Subtype: Extraplanar
-tremorsense: 60
 Experience points: 4,800
+Senses: Tremorsense 60 ft.
 :::
 
 ### Defense
@@ -67,11 +67,10 @@ Weaknesses: exposed mechanisms, living trap
 
 ::: statblock
 Speed: 10 ft.
-Entrap: DC 15, 1d10 rounds, [hardness](ref/umr/hardness) 10, hp 10
 Melee: 3 claws +17 (1d8+7 plus entrap)
 Reach: 15
 Space: 15
-Spec Att: encage
+Spec Att: encage, entrap (DC 15, 1d10 rounds, [hardness](ref/umr/hardness) 10, hp 10)
 :::
 
 ### Statistics

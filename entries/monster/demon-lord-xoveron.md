@@ -17,12 +17,12 @@ creature_type = "outsider"
 size = "huge"
 alignment = "chaotic evil"
 ac = "45/30/39"
-hp = "643~33d10+462"
+hp = "643 (33d10+462); regeneration 30 (mythic or deific)"
 fortitude = "+36"
 reflex = "+23"
 will = "+33"
 melee = "4 claws +48 (1d8+17/19-20), 4 bites +48 (2d6+17/19-20), sting +48 (1d8+17/19-20 plus poison)"
-special_attacks = "devastating blow~feed~poison~roar~shatter petrification~shockwave"
+special_attacks = "devastating blow~feed~poison~rend (2 claws, 2d8+25)~roar~shatter petrification~shockwave"
 abilities = ["44", "23", "38", "24", "32", "28"]
 +++
 
@@ -47,14 +47,13 @@ Armor class: 45
 Touch: 30
 Flat-footed: 39
 AC modifiers: +4 deflection, +6 Dex, +15 natural, +12 profane, -2 size
-Hit points: 643 (33d10+462)
+Hit points: 643 (33d10+462); [regeneration](ref/umr/regeneration) 30 (mythic or deific)
 Fort: +36
 Ref: +23
 Will: +33
 Defensive abilities: Abyssal resurrection, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 20/cold iron, good, and epic
 Immune: ability damage and drain, acid, charm and compulsion effects, death effects, electricity, level drain, petrification, poison
-Regen: 30 (mythic or deific)
 Resist: cold 30, fire 30
 Sr: 38
 :::
@@ -65,9 +64,8 @@ Sr: 38
 Speed: 50 ft., fly 80 ft. (good)
 Melee: 4 claws +48 (1d8+17/19-20), 4 bites +48 (2d6+17/19-20), sting +48 (1d8+17/19-20 plus poison)
 Reach: 15
-Rend: 2 claws, 2d8+25
 Space: 15
-Spec Att: devastating blow, feed, poison, roar, shatter petrification, shockwave
+Spec Att: devastating blow, feed, poison, rend (2 claws, 2d8+25), roar, shatter petrification, shockwave
 :::
 
 ::: statblock

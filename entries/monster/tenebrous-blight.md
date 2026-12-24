@@ -18,7 +18,7 @@ creature_type = "plant"
 size = "huge"
 alignment = "neutral"
 ac = "20/8/20"
-hp = "76~9d8+36"
+hp = "76 (9d8+36); regeneration 5 (acid)"
 fortitude = "+10"
 reflex = "+3"
 will = "+5"
@@ -34,12 +34,11 @@ around its enormous cap._
 ::: statblock
 Challenge rating: 6
 aura: tenebrous aura (30 ft.)
-blindsight: 60
 Size: huge
 Initiative: +0
 Alignment: Neutral
 Perception: +2
-Senses: Low-light vision, See in darkness
+Senses: Blindsight 60 ft., Low-light vision, See in darkness
 Type: plant
 Experience points: 2,400
 :::
@@ -51,12 +50,11 @@ Armor class: 20
 Touch: 8
 Flat-footed: 20
 AC modifiers: +12 natural, -2 size
-Hit points: 76 (9d8+36)
+Hit points: 76 (9d8+36); [regeneration](ref/umr/regeneration) 5 (acid)
 Fort: +10
 Ref: +3
 Will: +5
 Immune: fire, [plant traits](ref/umr/plant-traits)
-Regen: 5 (acid)
 :::
 
 ### Offense

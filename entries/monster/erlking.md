@@ -18,13 +18,13 @@ creature_type = "fey"
 size = "medium"
 alignment = "chaotic neutral"
 ac = "34/15/29"
-hp = "270~20d6+200"
+hp = "270 (20d6+200); fast healing 10"
 fortitude = "+15"
 reflex = "+20"
 will = "+17"
 melee = "+3 cold iron keen longsword +20/+20/+15 (1d8+12/17-20 plus bleed)"
 ranged = "+3 ironwood longbow +20/+20/+15 (1d8+3/×3 plus bleed)"
-special_attacks = "ironwood mastery"
+special_attacks = "bleed (1d6)~favored enemy (all humanoids +10)~ironwood mastery"
 special_qualities = "warrior fey"
 abilities = ["20", "25", "28", "19", "20", "21"]
 +++
@@ -50,13 +50,12 @@ Armor class: 34
 Touch: 15
 Flat-footed: 29
 AC modifiers: +7 armor, +4 Dex, +1 dodge, +12 natural; +2 deflection vs. evil or law
-Hit points: 270 (20d6+200)
+Hit points: 270 (20d6+200); [fast healing](ref/umr/fast-healing) 10
 Fort: +15
 Ref: +20
 Will: +17
-Defensive abilities: _[blur](ref/spell/blur)_, _[protection from evil](ref/spell/protection-from-evil)_ and _law_
+Defensive abilities: _[blur](ref/spell/blur)_, protection from good and law
 Dr: 10/cold iron
-Fh: 10
 Immune: poison
 Resist: acid 30, cold 30, electricity 30
 :::
@@ -65,11 +64,9 @@ Resist: acid 30, cold 30, electricity 30
 
 ::: statblock
 Speed: 70 ft., fly 90 ft. (good)
-Bleed: 1d6
-Fav En: all humanoids +10
 Melee: +3 [cold iron](ref/eq-material/cold-iron) [keen](ref/magic-enh/keen) longsword +20/+20/+15 (1d8+12/17-20 plus bleed)
 Ranged: +3 ironwood longbow +20/+20/+15 (1d8+3/×3 plus bleed)
-Spec Att: ironwood mastery
+Spec Att: bleed (1d6), favored enemy (all humanoids +10), ironwood mastery
 :::
 
 ::: statblock

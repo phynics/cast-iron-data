@@ -60,8 +60,7 @@ Resist: cold 10, electricity 10
 ### Offense
 
 ::: statblock
-Speed: 10 ft., climb 10 ft., swim 40 ft.
-Jet: 120
+Speed: 10 ft., climb 10 ft., swim 40 ft.; jet 120 ft.
 Melee: 4 tentacles +14 (1d6+2 plus calcifying sting)
 Reach: 15
 Space: 10

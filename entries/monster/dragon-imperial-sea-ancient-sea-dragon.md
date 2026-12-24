@@ -24,7 +24,7 @@ fortitude = "+22"
 reflex = "+14"
 will = "+20"
 melee = "bite +32 (4d6+18), 2 claws +32 (2d8+12), gore +32 (2d8+18), tail slap +29 (2d8+18)"
-special_attacks = "crush (DC 28, 4d6+18)~tail sweep (DC 28, 2d6+18)~torrent breath"
+special_attacks = "breath weapon (60-ft. cone, 20d6 fire damage, DC 28)~crush (DC 28, 4d6+18)~tail sweep (DC 28, 2d6+18)~torrent breath"
 special_qualities = "change shape, sea strider, unfettered swimmer, water breathing"
 abilities = ["35", "8", "25", "24", "25", "24"]
 +++
@@ -62,12 +62,11 @@ Sr: 28
 
 ::: statblock
 Speed: 40 ft., swim 100 ft., fly 250 ft. (clumsy)
-Br Weap: 60-ft. cone, 20d6 fire damage, DC 28
 Melee: bite +32 (4d6+18), 2 claws +32 (2d8+12), gore +32 (2d8+18), tail slap +29 (2d8+18)
 Reach: 15
 Reach P: 20 ft. with bite and gore
 Space: 20
-Spec Att: crush (DC 28, 4d6+18), tail sweep (DC 28, 2d6+18), torrent breath
+Spec Att: breath weapon (60-ft. cone, 20d6 fire damage, DC 28), crush (DC 28, 4d6+18), tail sweep (DC 28, 2d6+18), torrent breath
 :::
 
 ::: statblock
@@ -100,7 +99,7 @@ Combat maneuver bonus: +39
 Combat maneuver defense: 48 (52 vs. trip)
 Feats: Alertness, Flyby Attack, Great Fortitude, Improved Initiative, Lightning Reflexes, Lunge, Multiattack, Power Attack, Snatch, Weapon Focus (bite, claws, gore)
 Skills: Bluff +33, Diplomacy +33, Fly +11, Intimidate +33, Knowledge (arcana, geography, history, nature) +33, Perception +37, Sense Motive +37, Stealth +13, Survival +33, Swim +46
-Languages: Aquan, Auran, Celestial, Common, Draconic, Elven, Gm, Sylvan
+Languages: Aquan, Auran, Celestial, Common, Draconic, Elven, Gnome, Sylvan
 Special qualities: change shape, sea strider, unfettered swimmer, water breathing
 :::
 

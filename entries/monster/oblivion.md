@@ -18,12 +18,12 @@ creature_type = "ooze"
 size = "colossal"
 alignment = "neutral evil"
 ac = "36/15/23"
-hp = "377~26d8+260"
+hp = "377 (26d8+260); regeneration 15 (positive energy or inspiration)"
 fortitude = "+20"
 reflex = "+23"
 will = "+19"
 melee = "4 slams +27 (2d8+16/19-20 plus 2d6 negative energy and grab)"
-special_attacks = "annihilation~servants of entropy"
+special_attacks = "annihilation~constrict (4d8+24)~servants of entropy"
 special_qualities = "compression, master of annihilation"
 abilities = ["43", "36", "31", "7", "28", "21"]
 +++
@@ -34,13 +34,12 @@ coil and writhe beneath it._
 ::: statblock
 Challenge rating: 20
 aura: dubiety (60 ft.)
-blindsight: 120
 Size: colossal
 Initiative: +17
 Alignment: Neutral evil
 Type: ooze
 Perception: +17
-Senses: See in darkness
+Senses: Blindsight 120 ft., See in darkness
 Experience points: 307,200
 :::
 
@@ -51,14 +50,13 @@ Armor class: 36
 Touch: 15
 Flat-footed: 23
 AC modifiers: +13 Dex, +21 natural, -8 size
-Hit points: 377 (26d8+260)
+Hit points: 377 (26d8+260); [regeneration](ref/umr/regeneration) 15 (positive energy or inspiration)
 Fort: +20
 Ref: +23
 Will: +19
 Defensive abilities: all-around vision, negative energy affinity
 Dr: 15/epic and good
 Immune: annihilation, banishment, electricity, [ooze traits](ref/umr/ooze-traits)
-Regen: 15 (positive energy or inspiration)
 Resist: fire 30
 Sr: 31
 Weaknesses: susceptible to creation, talisman of the sphere
@@ -68,11 +66,10 @@ Weaknesses: susceptible to creation, talisman of the sphere
 
 ::: statblock
 Speed: 30 ft., burrow 30 ft., fly 30 ft. (perfect)
-Constrict: 4d8+24
 Melee: 4 slams +27 (2d8+16/19-20 plus 2d6 negative energy and [grab](ref/umr/grab))
 Reach: 60
 Space: 30
-Spec Att: annihilation, servants of entropy
+Spec Att: annihilation, constrict (4d8+24), servants of entropy
 :::
 
 ::: statblock

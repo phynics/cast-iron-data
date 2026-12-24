@@ -23,13 +23,12 @@ fortitude = "+5"
 reflex = "-4"
 will = "-4"
 melee = "swarm (1 plus 1d4 acid and viscous)"
-special_attacks = "corrosiove slime~viscous (DC 15)"
+special_attacks = "corrosive slime~distraction (DC 15)~viscous (DC 15)"
 abilities = ["16", "1", "19", "-", "1", "1"]
 +++
 
 ::: statblock
 Challenge rating: 2
-blindsight: 60
 Initiative: -5
 Alignment: Neutral
 Type: ooze
@@ -37,6 +36,7 @@ Perception: -5
 Subtype: Swarm
 Size: tiny
 Experience points: 600
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -52,18 +52,17 @@ Ref: -4
 Will: -4
 Immune: [ooze traits](ref/umr/ooze-traits), swarm traits
 Resist: acid 5
-Vulner: electricity
+Weaknesses: vulnerability to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft.
-Distraction: 15
 Melee: swarm (1 plus 1d4 acid and viscous)
 Reach: 0
 Space: 10
-Spec Att: corrosiove slime, viscous (DC 15)
+Spec Att: corrosive slime, distraction (DC 15), viscous (DC 15)
 :::
 
 ### Statistics

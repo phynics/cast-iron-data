@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+15"
 will = "+13"
 melee = "dagger +5 (1d4/19-20) or touch +5 (1d4 Cha damage)"
-special_attacks = "life drain"
+special_attacks = "life drain~mythic power (3/day, surge +1d6)"
 special_qualities = "change shape (any female humanoid), skill blessing, spell blessing, unearthly grace"
 abilities = ["10", "17", "18", "13", "12", "21"]
 +++
@@ -64,9 +64,8 @@ Dr: 10/cold iron and epic
 
 ::: statblock
 Speed: 30 ft., fly 30 ft. (good)
-M Power: 3/day, surge +1d6
 Melee: dagger +5 (1d4/19-20) or touch +5 (1d4 Cha damage)
-Spec Att: life drain
+Spec Att: life drain, mythic power (3/day, surge +1d6)
 :::
 
 ::: statblock

@@ -55,7 +55,7 @@ Fort: +5
 Ref: +6
 Will: +7
 Immune: fire, [undead traits](ref/umr/undead-traits)
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense

@@ -23,7 +23,7 @@ fortitude = "+15"
 reflex = "+13"
 will = "+11"
 melee = "2 frills +21 (2d6+8), gore +21 (1d8+8), bite +21 (2d6+8 plus sedative), tail slap +19 (1d8+4)"
-special_attacks = "prismatic pattern"
+special_attacks = "breath weapon (40-ft. line, sedative, Fort DC 23, usable every 1d4 rounds)~prismatic pattern"
 abilities = ["26", "19", "22", "9", "15", "14"]
 +++
 
@@ -59,11 +59,10 @@ Immune: paralysis, sleep
 
 ::: statblock
 Speed: 50 ft., fly 60 ft. (good)
-Br Weap: 40-ft. line, sedative, Fort DC 23, usable every 1d4 rounds
 Melee: 2 frills +21 (2d6+8), gore +21 (1d8+8), bite +21 (2d6+8 plus sedative), tail slap +19 (1d8+4)
 Reach: 10
 Space: 10
-Spec Att: prismatic pattern
+Spec Att: breath weapon (40-ft. line, sedative, Fort DC 23, usable every 1d4 rounds), prismatic pattern
 :::
 
 ### Statistics

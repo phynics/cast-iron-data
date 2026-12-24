@@ -18,12 +18,12 @@ creature_type = "plant"
 size = "colossal"
 alignment = "chaotic neutral"
 ac = "37/1/37"
-hp = "418~31d8+279"
+hp = "418 (31d8+279); fast healing 10"
 fortitude = "+26"
 reflex = "+11"
 will = "+19"
 melee = "bite +32 (6d6+16/19-20 plus grab), 4 tentacles +27 (3d8+8/19-20 plus grab)"
-special_attacks = "spore cough"
+special_attacks = "spore cough~constrict (3d8+16)~swallow whole (20d8 acid, AC 28, 41 hp)"
 abilities = ["42", "9", "29", "18", "28", "29"]
 +++
 
@@ -32,12 +32,11 @@ cavern._
 
 ::: statblock
 Challenge rating: 21
-blindsight: 240
 Alignment: Chaotic neutral
 Size: colossal
 Initiative: +3
 Perception: +43
-Senses: Low-light vision
+Senses: Blindsight 240 ft., Low-light vision
 Type: plant
 Experience points: 409,600
 :::
@@ -49,13 +48,12 @@ Armor class: 37
 Touch: 1
 Flat-footed: 37
 AC modifiers: -1 Dex, +36 natural, -8 size
-Hit points: 418 (31d8+279)
+Hit points: 418 (31d8+279); [fast healing](ref/umr/fast-healing) 10
 Fort: +26
 Ref: +11
 Will: +19
 Defensive abilities: grasping tendrils
 Dr: 10/epic
-Fh: 10
 Immune: [plant traits](ref/umr/plant-traits)
 Resist: acid 30
 :::
@@ -64,13 +62,11 @@ Resist: acid 30
 
 ::: statblock
 Speed: 40 ft., fly 30 ft. (perfect)
-Constrict: 3d8+16
 Melee: bite +32 (6d6+16/19-20 plus [grab](ref/umr/grab)), 4 tentacles +27 (3d8+8/19-20 plus grab)
 Reach: 30
 Reach P: 60 ft. with tentacle
 Space: 30
-Spec Att: spore cough
-Swallow: 20d8 acid, AC 28, 41 hp
+Spec Att: spore cough, constrict (3d8+16), swallow whole (20d8 acid, AC 28, 41 hp)
 :::
 
 ### Statistics

@@ -18,13 +18,13 @@ subtypes = ["kaiju", "water"]
 size = "colossal"
 alignment = "chaotic neutral"
 ac = "47/7/42"
-hp = "697~34d10+510"
+hp = "697 (34d10+510); fast healing 30"
 fortitude = "+34"
 reflex = "+24"
 will = "+23"
 melee = "bite +46 (8d6+20/19-20 plus grab), 2 claws +46 (4d8+20/19-20), 2 tail slaps +44 (6d6+10/19-20)"
 ranged = "firebolts +31 touch (damage variable; see below)"
-special_attacks = "breath weapon~hurl foe~reflexive breath"
+special_attacks = "breath weapon~ferocity~fast swallow~hurl foe~reflexive breath~swallow whole (10d6 bludgeoning and 10d6 fire damage, AC 30, 69 hp)~trample (4d8+30, DC 47)"
 special_qualities = "massive"
 abilities = ["50", "21", "41", "3", "30", "26"]
 +++
@@ -51,14 +51,12 @@ Armor class: 47
 Touch: 7
 Flat-footed: 42
 AC modifiers: +5 Dex, +40 natural, -8 size
-Hit points: 697 (34d10+510)
+Hit points: 697 (34d10+510); [fast healing](ref/umr/fast-healing) 30
 Fort: +34
 Ref: +24
 Will: +23
-Defensive abilities: absorb energy, recovery
+Defensive abilities: absorb energy, ferocity, recovery
 Dr: 20/epic
-Ferocity: present
-Fh: 30
 Immune: ability damage, ability drain, death effects, disease, energy drain, fire, and fear
 Resist: acid 30, cold 30, electricity 30, negative energy 30, sonic 30
 Weaknesses: susceptible to song
@@ -68,15 +66,11 @@ Weaknesses: susceptible to song
 
 ::: statblock
 Speed: 100 ft., swim 100 ft.
-F Swallow: present
-Ferocity: present
 Melee: bite +46 (8d6+20/19-20 plus [grab](ref/umr/grab)), 2 claws +46 (4d8+20/19-20), 2 tail slaps +44 (6d6+10/19-20)
 Ranged: firebolts +31 touch (damage variable; see below)
 Reach: 60
 Space: 60
-Spec Att: breath weapon, hurl foe, reflexive breath
-Swallow: 10d6 bludgeoning and 10d6 fire damage, AC 30, 69 hp
-Trample: 4d8+30, DC 47
+Spec Att: breath weapon, ferocity, fast swallow, hurl foe, reflexive breath, swallow whole (10d6 bludgeoning and 10d6 fire damage, AC 30, 69 hp), trample (4d8+30, DC 47)
 :::
 
 ### Statistics

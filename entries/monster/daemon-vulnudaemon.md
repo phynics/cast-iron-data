@@ -23,6 +23,7 @@ fortitude = "+6"
 reflex = "+5"
 will = "+6"
 melee = "short sword +10/+5 (1d4+2/19-20 plus bleed), bite +5 (1d3+1)"
+special_attacks = "bleed (1d4)~sneak attack +1d6"
 abilities = ["14", "17", "13", "12", "13", "16"]
 +++
 
@@ -62,9 +63,8 @@ Resist: cold 10, electricity 10, fire 10
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1d4
+Spec Att: bleed (1d4), sneak attack +1d6
 Melee: short sword +10/+5 (1d4+2/19-20 plus bleed), bite +5 (1d3+1)
-Sneak: +1d6
 :::
 
 ::: statblock

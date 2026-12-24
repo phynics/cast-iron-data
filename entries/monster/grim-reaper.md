@@ -24,7 +24,7 @@ fortitude = "+26"
 reflex = "+29"
 will = "+32"
 melee = "+5 keen adamantine scythe +40/+40/+35/+30/+25 (2d4+18/19-20/×4 plus death strike and energy drain)"
-special_attacks = "death strike (DC 34)~final death"
+special_attacks = "death strike (DC 34)~energy drain (2 levels, DC 34)~final death"
 abilities = ["29", "30", "-", "15", "23", "26"]
 +++
 
@@ -54,8 +54,7 @@ Hit points: 400 (32d8+256)
 Fort: +26
 Ref: +29
 Will: +32
-Chan Res: +4
-Defensive abilities: death's grace
+Defensive abilities: channel resistance +4, death's grace
 Dr: 10/-
 Immune: [undead traits](ref/umr/undead-traits)
 Sr: 33
@@ -65,9 +64,8 @@ Sr: 33
 
 ::: statblock
 Speed: 60 ft., fly 90 ft. (perfect)
-E Drain: 2 levels, DC 34
 Melee: +5 keen adamantine scythe +40/+40/+35/+30/+25 (2d4+18/19-20/×4 plus death strike and energy drain)
-Spec Att: death strike (DC 34), final death
+Spec Att: death strike (DC 34), energy drain (2 levels, DC 34), final death
 :::
 
 ::: statblock

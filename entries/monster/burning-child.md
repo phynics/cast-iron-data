@@ -24,6 +24,7 @@ fortitude = "+9"
 reflex = "+12"
 will = "+11"
 melee = "slam +10 (1d4-2 plus burn)"
+special_attacks = "breath weapon (60-ft. cone, 10d6 fire damage, Reflex DC 21 half)~burn (2d8, DC 21)"
 special_qualities = "binary state"
 abilities = ["6", "17", "-", "10", "15", "18"]
 +++
@@ -54,18 +55,16 @@ Hit points: 150 (15d8+75)
 Fort: +9
 Ref: +12
 Will: +11
-Chan Res: +4
-Defensive abilities: final embrace
+Defensive abilities: channel resistance +4, final embrace
 Immune: fire, [undead traits](ref/umr/undead-traits)
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft.
-Br Weap: 60-ft. cone, 10d6 fire damage, Reflex DC 21 half
-Burn: 2d8, DC 21
+Spec Att: breath weapon (60-ft. cone, 10d6 fire damage, Reflex DC 21 half), burn (2d8, DC 21)
 Melee: slam +10 (1d4-2 plus burn)
 :::
 

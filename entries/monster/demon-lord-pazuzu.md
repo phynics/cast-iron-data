@@ -18,12 +18,12 @@ subtypes = ["air", "chaotic", "demon", "evil", "extraplanar"]
 size = "large"
 alignment = "chaotic evil"
 ac = "48/38/39"
-hp = "752~35d10+560"
+hp = "752 (35d10+560); regeneration 30 (deific or mythic)"
 fortitude = "+31"
 reflex = "+32"
 will = "+35"
 melee = "+5 anarchic keen unholy longsword +54/+49/+44/+39 (2d6+20/17-20), bite +49 (2d6+15), claw +49 (1d6+15), sting +49 (2d8+15 plus poison), 2 talons +49 (1d6+15)"
-special_attacks = "hear name~poison~possession~profane"
+special_attacks = "hear name~poison~possession~profane wishcraft~swarm master"
 special_qualities = "demon lord traits"
 abilities = ["40", "28", "42", "33", "34", "36"]
 +++
@@ -51,14 +51,13 @@ Armor class: 48
 Touch: 38
 Flat-footed: 39
 AC modifiers: +4 deflection, +9 Dex, +10 natural, +16 profane, -1 size
-Hit points: 752 (35d10+560)
+Hit points: 752 (35d10+560); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +31
 Ref: +32
 Will: +35
 Defensive abilities: Abyssal resurrection, avian mastery, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 20/cold iron, epic, and good
 Immune: ability damage, ability drain, charm effects, compulsion effects, cold, death effects, electricity, energy drain, petrification, and poison
-Regen: 30 (deific or mythic)
 Resist: acid 30, cold 30, fire 30
 Sr: 41
 :::
@@ -70,7 +69,7 @@ Speed: 60 ft., fly 150 ft. (perfect)
 Melee: +5 [anarchic](ref/magic-enh/anarchic) [keen](ref/magic-enh/keen) [unholy](ref/magic-enh/unholy) longsword +54/+49/+44/+39 (2d6+20/17-20), bite +49 (2d6+15), claw +49 (1d6+15), sting +49 (2d8+15 plus poison), 2 talons +49 (1d6+15)
 Reach: 10
 Space: 10
-Spec Att: hear name, poison, possession, profane
+Spec Att: hear name, poison, possession, profane wishcraft, swarm master
 :::
 
 ::: statblock

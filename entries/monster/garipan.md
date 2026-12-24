@@ -24,6 +24,7 @@ fortitude = "+13"
 reflex = "+8"
 will = "+11"
 melee = "bite +17 (1d6+3 plus burn), 2 claws +17 (1d8+3)"
+special_attacks = "breath weapon (30 ft. cone, 8d6 fire damage, Reflex DC 21 half, usable every 1d4 rounds)~burn (3d6, DC 21)~rend (2 claws, 1d8+4)"
 abilities = ["16", "15", "18", "13", "14", "13"]
 +++
 
@@ -56,17 +57,15 @@ Will: +11
 Dr: 5/-
 Immune: poison
 Resist: acid 5, cold 5, fire 5
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft., fly 50 ft. (good)
-Br Weap: 30 ft. cone, 8d6 fire damage, Reflex DC 21 half, usable every 1d4 rounds
-Burn: 3d6, DC 21
+Spec Att: breath weapon (30 ft. cone, 8d6 fire damage, Reflex DC 21 half, usable every 1d4 rounds), burn (3d6, DC 21), rend (2 claws, 1d8+4)
 Melee: bite +17 (1d6+3 plus burn), 2 claws +17 (1d8+3)
-Rend: 2 claws, 1d8+4
 :::
 
 ::: statblock

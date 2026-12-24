@@ -34,13 +34,12 @@ cobras for hair._
 
 ::: statblock
 Challenge rating: 20
-blindsight: 60
 Alignment: Chaotic evil
 Initiative: +15
 Size: medium
 Type: Monstrous humanoid
 Perception: +38
-Senses: Darkvision 120 ft., True seeing
+Senses: Blindsight 60 ft., Darkvision 120 ft., True seeing
 Experience points: 307,200
 :::
 
@@ -63,12 +62,11 @@ Immune: blindness, daze, petrification, poison, sonic
 ### Offense
 
 ::: statblock
-Speed: 60 ft., burrow 30 ft.
+Speed: 60 ft., burrow 30 ft.; earth glide
 Melee: viper rod +35/+30/+25/+20 (1d8+14 plus poison), 6 snake bites +28 (1d6+4 plus poison)
 Ranged: viper fangs +37/+32/+27/+22 (1d8+5/×3 plus poison)
 Reach: 5
 Reach P: 10 ft. with snake bites
-Sp Extra: earth glide
 Space: 5
 Spec Att: gaze, irresistible poison, poison, shattering shriek, snake independence, statue control, viper rod
 :::

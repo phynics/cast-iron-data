@@ -23,7 +23,7 @@ fortitude = "+8"
 reflex = "+13"
 will = "+10"
 melee = "scissors +12/+7 (1d6+1/19-20), needle +6 touch (hollow heart curse)"
-special_attacks = "needle~sorrowful gaze"
+special_attacks = "needle~sorrowful gaze~sneak attack +3d6"
 abilities = ["12", "21", "18", "17", "15", "22"]
 +++
 
@@ -60,8 +60,7 @@ Dr: 5/cold iron and piercing
 ::: statblock
 Speed: 30 ft.
 Melee: scissors +12/+7 (1d6+1/19-20), needle +6 touch (hollow heart curse)
-Sneak: +3d6
-Spec Att: needle, sorrowful gaze
+Spec Att: needle, sorrowful gaze, sneak attack +3d6
 :::
 
 ::: statblock

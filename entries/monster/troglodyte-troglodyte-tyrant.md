@@ -19,13 +19,13 @@ subtypes = ["reptilian"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "24/10/24"
-hp = "135~9d8+2d10+84~11"
+hp = "135 (11 HD; 9d8+2d10+84)"
 fortitude = "+17"
 reflex = "+6"
 will = "+10 (+1 vs. fear)"
 melee = "+1 battleaxe +15/+10 (1d8+6/×3), bite +8 (1d4+2), claw +8 (1d4+2) or bite +13 (1d4+5), 2 claws +13 (1d4+5)"
 ranged = "javelin +10/+5 (1d6+5)"
-special_attacks = "fury of the Abyss (+3, 8/day)"
+special_attacks = "channel negative energy (5/day, DC 15, 4d6)~fury of the Abyss (+3, 8/day)"
 abilities = ["20", "15", "22", "14", "20", "14"]
 +++
 
@@ -54,7 +54,7 @@ Armor class: 24
 Touch: 10
 Flat-footed: 24
 AC modifiers: +8 armor, +6 natural
-Hit points: 135 (9d8+2d10+84\~11)
+Hit points: 135 (11 HD; 9d8+2d10+84)
 Fort: +17
 Ref: +6
 Will: +10 (+1 vs. fear)
@@ -65,10 +65,9 @@ Defensive abilities: bravery +1
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: 5/day, DC 15, 4d6
 Melee: +1 battleaxe +15/+10 (1d8+6/×3), bite +8 (1d4+2), claw +8 (1d4+2) or bite +13 (1d4+5), 2 claws +13 (1d4+5)
 Ranged: javelin +10/+5 (1d6+5)
-Spec Att: fury of the Abyss (+3, 8/day)
+Spec Att: channel negative energy (5/day, DC 15, 4d6), fury of the Abyss (+3, 8/day)
 :::
 
 ::: statblock

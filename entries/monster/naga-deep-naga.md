@@ -23,6 +23,7 @@ fortitude = "+10"
 reflex = "+10"
 will = "+15"
 melee = "bite +20 (2d6+9/19-20 plus magical disruption), tail slap +17 (2d6+4)"
+special_attacks = "breath weapon (80-ft. line, 12d6 force damage plus magical disruption, Reflex DC 23 for half, usable every 1d4 rounds)"
 abilities = ["28", "21", "20", "13", "16", "17"]
 +++
 
@@ -60,7 +61,7 @@ Weaknesses: ley-line dependent
 
 ::: statblock
 Speed: 40 ft., burrow 20 ft., swim 20 ft.
-Br Weap: 80-ft. line, 12d6 force damage plus magical disruption, Reflex DC 23 for half, usable every 1d4 rounds
+Spec Att: breath weapon (80-ft. line, 12d6 force damage plus magical disruption, Reflex DC 23 for half, usable every 1d4 rounds)
 Melee: bite +20 (2d6+9/19-20 plus magical disruption), tail slap +17 (2d6+4)
 Reach: 15
 Space: 15

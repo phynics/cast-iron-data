@@ -24,7 +24,7 @@ fortitude = "+14"
 reflex = "+6"
 will = "+14"
 melee = "+1 morningstar +15/+10 (1d8+5), tongue +8 touch (sticky tongue)"
-special_attacks = "scythe of evil (5 rounds, 1/day)~terrifying croak (DC 15)"
+special_attacks = "channel negative energy (5/day, DC 17, 5d6)~scythe of evil (5 rounds, 1/day)~terrifying croak (DC 15)"
 special_qualities = "hold breath, priest-king, swamp stride"
 abilities = ["18", "9", "16", "10", "20", "14"]
 +++
@@ -61,9 +61,8 @@ Resist: cold 10
 
 ::: statblock
 Speed: 15 ft., swim 30 ft.
-Ch N En: 5/day, DC 17, 5d6
 Melee: +1 morningstar +15/+10 (1d8+5), tongue +8 touch (sticky tongue)
-Spec Att: scythe of evil (5 rounds, 1/day), terrifying croak (DC 15)
+Spec Att: channel negative energy (5/day, DC 17, 5d6), scythe of evil (5 rounds, 1/day), terrifying croak (DC 15)
 :::
 
 ::: statblock

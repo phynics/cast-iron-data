@@ -25,7 +25,7 @@ reflex = "+10"
 will = "+8"
 melee = "bite +20 (2d6+9/19-20), 2 slams +20 (1d8+9 plus grab)"
 ranged = "siphon dart +11 (2d6+9/19-20 plus poison)"
-special_attacks = "devastating bite~siphon jet"
+special_attacks = "devastating bite~siphon jet~swallow whole (4d8 acid damage, AC 19, 28 hp)~trample (1d8+13, DC 22)"
 abilities = ["28", "10", "23", "7", "18", "11"]
 +++
 
@@ -63,15 +63,12 @@ Immune: disease, poison
 ### Offense
 
 ::: statblock
-Speed: 20 ft., swim 60 ft.
-Jet: 300
+Speed: 20 ft., swim 60 ft.; jet 300 ft.
 Melee: bite +20 (2d6+9/19-20), 2 slams +20 (1d8+9 plus [grab](ref/umr/grab))
 Ranged: siphon dart +11 (2d6+9/19-20 plus poison)
 Reach: 15
 Space: 15
-Spec Att: devastating bite, siphon jet
-Swallow: 4d8 acid damage, AC 19, 28 hp
-Trample: 1d8+13, DC 22
+Spec Att: devastating bite, siphon jet, swallow whole (4d8 acid damage, AC 19, 28 hp), trample (1d8+13, DC 22)
 :::
 
 ### Statistics

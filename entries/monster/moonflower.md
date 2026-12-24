@@ -21,7 +21,7 @@ creature_type = "plant"
 size = "huge"
 alignment = "neutral"
 ac = "21/8/21"
-hp = "104~11d8+55"
+hp = "104 (11d8+55); fast healing 5"
 fortitude = "+12"
 reflex = "+3"
 will = "+4"
@@ -52,15 +52,14 @@ Armor class: 21
 Touch: 8
 Flat-footed: 21
 AC modifiers: +13 natural, -2 size
-Hit points: 104 (11d8+55)
+Hit points: 104 (11d8+55); [fast healing](ref/umr/fast-healing) 5
 Fort: +12
 Ref: +3
 Will: +4
 Dr: 10/slashing
-Fh: 5
 Immune: electricity, [plant traits](ref/umr/plant-traits)
 Resist: cold 10
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense

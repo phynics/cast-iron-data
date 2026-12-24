@@ -18,7 +18,7 @@ creature_type = "aberration"
 size = "large"
 alignment = "lawful neutral"
 ac = "23/10/22"
-hp = "105~14d8+42"
+hp = "105 (14d8+42); fast healing 5"
 fortitude = "+9"
 reflex = "+5"
 will = "+15"
@@ -34,12 +34,11 @@ a tentacled, spherical head._
 ::: statblock
 Challenge rating: 9
 Type: aberration
-blindsense: 60
 Initiative: +1
 Size: large
 Alignment: Lawful neutral
 Perception: +25
-Senses: All-around vision, Darkvision 60 ft.
+Senses: All-around vision, Blindsense 60 ft., Darkvision 60 ft.
 Experience points: 6,400
 :::
 
@@ -50,12 +49,11 @@ Armor class: 23
 Touch: 10
 Flat-footed: 22
 AC modifiers: +1 Dex, +13 natural, -1 size
-Hit points: 105 (14d8+42)
+Hit points: 105 (14d8+42); [fast healing](ref/umr/fast-healing) 5
 Fort: +9
 Ref: +5
 Will: +15
 Dr: 10/magic
-Fh: 5
 Resist: acid 10, cold 10, fire 10
 :::
 

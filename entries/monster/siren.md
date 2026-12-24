@@ -26,7 +26,7 @@ fortitude = "+7"
 reflex = "+11"
 will = "+6"
 melee = "2 talons +11 (1d6)"
-special_attacks = "bardic performance~siren's song"
+special_attacks = "bardic performance~siren's song~sneak attack +2d6"
 abilities = ["10", "17", "12", "14", "19", "21"]
 +++
 
@@ -62,8 +62,7 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
 Melee: 2 talons +11 (1d6)
-Sneak: +2d6
-Spec Att: bardic performance, siren's song
+Spec Att: bardic performance, siren's song, sneak attack +2d6
 :::
 
 ::: statblock

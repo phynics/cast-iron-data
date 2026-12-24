@@ -24,6 +24,7 @@ fortitude = "+11"
 reflex = "+11"
 will = "+4"
 melee = "+1 heavy flail +16/+11 (1d10+11/19-20) or 2 claws +15 (1d4+7/19-20)"
+special_attacks = "rend (2 claws, 1d4+10)"
 special_qualities = "change shape (Small or Medium humanoid; alter self), taint bloodline"
 abilities = ["24", "20", "21", "14", "15", "19"]
 +++
@@ -66,7 +67,7 @@ Sr: 18
 ::: statblock
 Speed: 30 ft.
 Melee: +1 heavy flail +16/+11 (1d10+11/19-20) or 2 claws +15 (1d4+7/19-20)
-Rend: 2 claws, 1d4+10
+Spec Att: rend (2 claws, 1d4+10)
 :::
 
 ::: statblock

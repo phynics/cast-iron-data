@@ -23,7 +23,7 @@ fortitude = "+28"
 reflex = "+25"
 will = "+23"
 melee = "bite +36 (6d6+17/19-20 plus poison), 2 claws +36 (2d8+17/19-20), gore +36 (4d6+17/19-20), tail slap +31 (4d6+8 plus grab)"
-special_attacks = "breath weapon~death curse"
+special_attacks = "breath weapon~constrict (tail, 4d6+8)~death curse"
 abilities = ["45", "30", "36", "18", "27", "29"]
 +++
 
@@ -62,11 +62,10 @@ Sr: 35
 
 ::: statblock
 Speed: 50 ft., burrow 30 ft., swim 50 ft., fly 100 ft. (average)
-Constrict: tail, 4d6+8
 Melee: bite +36 (6d6+17/19-20 plus poison), 2 claws +36 (2d8+17/19-20), gore +36 (4d6+17/19-20), tail slap +31 (4d6+8 plus [grab](ref/umr/grab))
 Reach: 30
 Space: 30
-Spec Att: breath weapon, death curse
+Spec Att: breath weapon, constrict (tail, 4d6+8), death curse
 :::
 
 ::: statblock

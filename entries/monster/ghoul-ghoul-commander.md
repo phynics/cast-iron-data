@@ -18,13 +18,13 @@ creature_type = "undead"
 size = "medium"
 alignment = "chaotic evil"
 ac = "21/13/18"
-hp = "99~2d8+7d10+52~9"
+hp = "99 (9 HD; 2d8+7d10+52)"
 fortitude = "+13"
 reflex = "+9"
 will = "+15"
 melee = "mwk greataxe +15/+10 (1d12+7/19-20/×3), bite +8 (1d6+2 plus disease and paralysis) or bite +13 (1d6+5 plus disease and paralysis), 2 claws +13 (1d6+5 plus paralysis)"
 ranged = "mwk composite shortbow +12/+7 (1d6+5/×3)"
-special_attacks = "disease (DC 15)"
+special_attacks = "channel negative energy (DC 17, 4d6)~disease (DC 15)~paralysis (1d4+1 rounds, DC 15, elves are immune to this effect)~smite good 3/day (+4 attack and AC, +7 damage)"
 special_qualities = "cruelties (fatigued, staggered), fiendish boon (fiendish dire boar servant), touch of corruption 7/day (3d6)"
 abilities = ["20", "17", "-", "13", "16", "18"]
 +++
@@ -50,11 +50,11 @@ Armor class: 21
 Touch: 13
 Flat-footed: 18
 AC modifiers: +6 armor, +3 Dex, +2 natural
-Hit points: 99 (2d8+7d10+52\~9)
+Hit points: 99 (9 HD; 2d8+7d10+52)
 Fort: +13
 Ref: +9
 Will: +15
-Chan Res: +2
+Defensive abilities: channel resistance +2
 Immune: disease, [undead traits](ref/umr/undead-traits)
 :::
 
@@ -62,11 +62,9 @@ Immune: disease, [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: DC 17, 4d6
 Melee: mwk greataxe +15/+10 (1d12+7/19-20/×3), bite +8 (1d6+2 plus disease and paralysis) or bite +13 (1d6+5 plus disease and paralysis), 2 claws +13 (1d6+5 plus paralysis)
-Paralysis: 1d4+1 rounds, DC 15, elves are immune to this effect), smite good 3/day (+4 attack and AC, +7 damage
 Ranged: mwk composite shortbow +12/+7 (1d6+5/×3)
-Spec Att: disease (DC 15)
+Spec Att: channel negative energy (DC 17, 4d6), disease (DC 15), paralysis (1d4+1 rounds, DC 15, elves are immune to this effect), smite good 3/day (+4 attack and AC, +7 damage)
 :::
 
 ::: statblock

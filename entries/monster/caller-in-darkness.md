@@ -55,7 +55,7 @@ Fort: +7
 Ref: +11
 Will: +10
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
+Defensive abilities: incorporeal
 Weaknesses: sunlight powerlessness
 :::
 

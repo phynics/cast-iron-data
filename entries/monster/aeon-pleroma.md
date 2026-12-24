@@ -18,7 +18,7 @@ subtypes = ["aeon", "extraplanar"]
 size = "large"
 alignment = "neutral"
 ac = "36/24/27"
-hp = "324~24d10+192"
+hp = "324 (24d10+192); fast healing 10"
 fortitude = "+24"
 reflex = "+18"
 will = "+26"
@@ -33,13 +33,12 @@ encompassed all the night sky._
 
 ::: statblock
 Challenge rating: 20
-blindsight: 120
 Initiative: +12
 Size: large
 Alignment: Neutral
 Type: outsider
 Perception: +41
-Senses: Darkvision 120 ft., True seeing
+Senses: Blindsight 120 ft., Darkvision 120 ft., True seeing
 Subtype: Aeon, Extraplanar
 Experience points: 307,200
 :::
@@ -51,11 +50,10 @@ Armor class: 36
 Touch: 24
 Flat-footed: 27
 AC modifiers: +6 deflection, +8 Dex, +1 dodge, +12 natural, -1 size
-Hit points: 324 (24d10+192)
+Hit points: 324 (24d10+192); [fast healing](ref/umr/fast-healing) 10
 Fort: +24
 Ref: +18
 Will: +26
-Fh: 10
 Immune: cold, critical hits, poison
 Resist: electricity 10, fire 10
 Sr: 31

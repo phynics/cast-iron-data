@@ -18,7 +18,7 @@ subtypes = ["aquatic"]
 size = "medium"
 alignment = "neutral"
 ac = "20/6/20"
-hp = "57~6d8+30"
+hp = "57 (6d8+30); regeneration 3 (fire, acid)"
 fortitude = "+10"
 reflex = "-2"
 will = "+3"
@@ -37,9 +37,8 @@ Initiative: -4
 Size: medium
 Alignment: Neutral
 Perception: +1
-Senses: All-around vision, Low-light vision, Scent
+Senses: All-around vision, Low-light vision, Scent, Tremorsense 30 ft.
 Subtype: Aquatic
-tremorsense: 30
 Type: vermin
 Experience points: 1,600
 :::
@@ -51,13 +50,12 @@ Armor class: 20
 Touch: 6
 Flat-footed: 20
 AC modifiers: -4 Dex, +14 natural
-Hit points: 57 (6d8+30)
+Hit points: 57 (6d8+30); [regeneration](ref/umr/regeneration) 3 (fire, acid)
 Fort: +10
 Ref: -2
 Will: +3
 Defensive abilities: stability
 Immune: mind-affecting effects
-Regen: 3 (fire, acid)
 :::
 
 ### Offense

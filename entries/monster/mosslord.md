@@ -18,7 +18,7 @@ creature_type = "plant"
 size = "large"
 alignment = "lawful evil"
 ac = "33/19/23"
-hp = "312~25d8+200"
+hp = "312 (25d8+200); regeneration 10 (cold)"
 fortitude = "+22"
 reflex = "+17"
 will = "+17"
@@ -32,13 +32,12 @@ and mouthless._
 
 ::: statblock
 Challenge rating: 18
-Greensight: present
 Initiative: +13
 Size: large
 Alignment: Lawful evil
 Perception: +35
 Type: plant
-Senses: Darkvision 60 ft., Low-light vision, See invisibility
+Senses: Darkvision 60 ft., Greensight, Low-light vision, See invisibility
 Experience points: 153,600
 :::
 
@@ -49,14 +48,13 @@ Armor class: 33
 Touch: 19
 Flat-footed: 23
 AC modifiers: +9 Dex, +1 dodge, +14 natural, -1 size
-Hit points: 312 (25d8+200)
+Hit points: 312 (25d8+200); [regeneration](ref/umr/regeneration) 10 (cold)
 Fort: +22
 Ref: +17
 Will: +17
 Defensive abilities: perennial
 Dr: 15/magic and slashing
 Immune: fire, [plant traits](ref/umr/plant-traits)
-Regen: 10 (cold)
 Resist: electricity 30
 :::
 

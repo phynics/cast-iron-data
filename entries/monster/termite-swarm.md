@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+5"
 will = "+4"
 melee = "swarm (3d6 plus 1d6 acid)"
-special_attacks = "gnaw~lingering sting"
+special_attacks = "distraction (DC 17)~gnaw~lingering sting"
 abilities = ["1", "15", "16", "-", "12", "7"]
 +++
 
@@ -36,9 +36,8 @@ Size: fine
 Initiative: +2
 Alignment: Neutral
 Perception: +1
-Senses: Darkvision 60 ft., Scent
+Senses: Darkvision 60 ft., Scent, Tremorsense 60 ft.
 Subtype: Swarm
-tremorsense: 60
 Type: vermin
 Experience points: 2,400
 :::
@@ -64,11 +63,10 @@ Weaknesses: blind
 
 ::: statblock
 Speed: 30 ft., burrow 20 ft.
-Distraction: 17
 Melee: swarm (3d6 plus 1d6 acid)
 Reach: 0
 Space: 1/2
-Spec Att: gnaw, lingering sting
+Spec Att: distraction (DC 17), gnaw, lingering sting
 :::
 
 ### Statistics

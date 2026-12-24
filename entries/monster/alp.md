@@ -23,7 +23,7 @@ fortitude = "+10"
 reflex = "+16"
 will = "+9"
 melee = "bite +17 (1d6+5), 2 claws +17 (1d4+5)"
-special_attacks = "crushing leap~nightmare rider"
+special_attacks = "blood drain (1d2 Constitution)~crushing leap~nightmare rider~sneak attack +2d6"
 special_qualities = "change shape (cat, dog, pig, snake, or butterfly; shapechange)"
 abilities = ["14", "27", "23", "10", "8", "17"]
 +++
@@ -63,10 +63,8 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 
 ::: statblock
 Speed: 30 ft.
-B Drain: 1d2 Constitution
 Melee: bite +17 (1d6+5), 2 claws +17 (1d4+5)
-Sneak: +2d6
-Spec Att: crushing leap, nightmare rider
+Spec Att: blood drain (1d2 Constitution), crushing leap, nightmare rider, sneak attack +2d6
 :::
 
 ::: statblock
@@ -84,7 +82,7 @@ Per day: 3/day: nightmare (DC 18), putrefy food and drink\
 ::: statblock
 Ability scores: Str 14, Dex 27, Con 23, Int 10, Wis 8, Cha 17
 Base attack bonus: +6
-Combat maneuver bonus: +12
+Combat maneuver bonus: +14
 Combat maneuver defense: 27
 Feats: Agile Maneuvers, Dodge, Improved Initiative, Iron Will, Mobility, Spring Attack, Weapon Finesse
 Skills: Acrobatics +24, Climb +18, Escape Artist +24, Intimidate +16, Perception +15, Stealth +24

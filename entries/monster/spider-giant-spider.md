@@ -23,6 +23,7 @@ fortitude = "+4"
 reflex = "+4"
 will = "+1"
 melee = "bite +2 (1d6 plus poison)"
+special_attacks = "web (+5 ranged, DC 12, hp 2)"
 abilities = ["11", "17", "12", "-", "10", "2"]
 +++
 
@@ -34,8 +35,7 @@ Initiative: +3
 Size: medium
 Alignment: Neutral
 Perception: +4
-Senses: Darkvision 60 ft.
-tremorsense: 60
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Type: vermin
 Experience points: 400
 :::
@@ -59,7 +59,7 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 30 ft., climb 30 ft.
 Melee: bite +2 (1d6 plus poison)
-Web: +5 ranged, DC 12, hp 2
+Spec Att: web (+5 ranged, DC 12, hp 2)
 :::
 
 ### Statistics

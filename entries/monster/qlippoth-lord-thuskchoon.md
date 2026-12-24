@@ -18,12 +18,12 @@ subtypes = ["chaotic", "evil", "extraplanar", "qlippoth"]
 size = "gargantuan"
 alignment = "chaotic evil"
 ac = "37/21/26"
-hp = "396~24d10+264"
+hp = "396 (24d10+264); regeneration 15 (lawful)"
 fortitude = "+23"
 reflex = "+28"
 will = "+27"
 melee = "bite +33 (6d8+13/19-20 plus 2d6 acid and grab), 4 talons 33 (2d6+13)"
-special_attacks = "horrific appearance (DC 27)"
+special_attacks = "breath weapon (120-ft. line, 20d10 acid damage, Reflex DC 33 half, every 1d4 rounds)~fast swallow~horrific appearance (DC 27)~swallow whole (10d6 bludgeoning damage, 10d6 acid damage, and 1d6 Intelligence damage; AC 18; 39 hp)"
 special_qualities = "entangling acid, false intellect, intellectual flash, no breath, trailing tar"
 abilities = ["36", "30", "33", "3", "28", "21"]
 +++
@@ -39,9 +39,8 @@ Size: gargantuan
 Initiative: +14
 Type: outsider
 Perception: +36
-Senses: Darkvision 60 ft., Detect good, Detect law, True seeing
+Senses: Darkvision 60 ft., Detect good, Detect law, Tremorsense 120 ft., True seeing
 Subtype: Chaotic, Evil, Extraplanar, Qlippoth
-tremorsense: 120
 Experience points: 409,600
 :::
 
@@ -52,14 +51,13 @@ Armor class: 37
 Touch: 21
 Flat-footed: 26
 AC modifiers: +4 deflection, +10 Dex, +1 dodge, +16 natural, -4 size
-Hit points: 396 (24d10+264)
+Hit points: 396 (24d10+264); [regeneration](ref/umr/regeneration) 15 (lawful)
 Fort: +23
 Ref: +28
 Will: +27
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 15/cold iron and lawful
 Immune: acid, cold, death effects, mind-affecting effects, poison
-Regen: 15 (lawful)
 Resist: electricity 30, fire 30
 Sr: 32
 Weaknesses: nearly mindless
@@ -69,13 +67,10 @@ Weaknesses: nearly mindless
 
 ::: statblock
 Speed: 40 ft., burrow 20 ft., fly 60 ft. (good)
-Br Weap: 120-ft. line, 20d10 acid damage, Reflex DC 33 half, every 1d4 rounds
-F Swallow: present
 Melee: bite +33 (6d8+13/19-20 plus 2d6 acid and [grab](ref/umr/grab)), 4 talons 33 (2d6+13)
 Reach: 20
 Space: 20
-Spec Att: horrific appearance (DC 27)
-Swallow: 10d6 bludgeoning damage, 10d6 acid damage, and 1d6 Intelligence damage; AC 18; 39 hp
+Spec Att: breath weapon (120-ft. line, 20d10 acid damage, Reflex DC 33 half, every 1d4 rounds), fast swallow, horrific appearance (DC 27), swallow whole (10d6 bludgeoning damage, 10d6 acid damage, and 1d6 Intelligence damage; AC 18; 39 hp)
 :::
 
 ::: statblock

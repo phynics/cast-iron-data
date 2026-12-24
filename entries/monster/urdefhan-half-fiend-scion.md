@@ -18,12 +18,12 @@ subtypes = ["native"]
 size = "medium"
 alignment = "neutral evil"
 ac = "23/12/21"
-hp = "157~12d8+3d10+87~15"
+hp = "157 (15 HD; 12d8+3d10+87)"
 fortitude = "+15"
 reflex = "+12"
 will = "+16"
 melee = "+1 vicious rhoka sword +20/+15/+10 (1d10+7/18-20 plus 2d6), bite +13 (1d6+3), claw +13 (1d4+3) or mwk silver light mace +19/+14/+9 (1d6+6), bite +13 (1d6+3), claw +13 (1d4+3)"
-special_attacks = "blessings 9/day~fervor 13/day (4d6)~sacred weapon (+3 1d10, 12 rounds/day)~smite good~Strength damage"
+special_attacks = "blessings 9/day~blood drain (1 Con)~channel negative energy (6/day, DC 23, 4d6)~fervor 13/day (4d6)~sacred weapon (+3 1d10, 12 rounds/day)~smite good~Strength damage"
 special_qualities = "blessings (evil: battle companion, unholy strike; war: battle lust,_war_mind), daemonic pact"
 abilities = ["23", "16", "19", "14", "24", "22"]
 +++
@@ -52,7 +52,7 @@ Armor class: 23
 Touch: 12
 Flat-footed: 21
 AC modifiers: +8 armor, +2 Dex, +3 natural
-Hit points: 157 (12d8+3d10+87\~15)
+Hit points: 157 (15 HD; 12d8+3d10+87)
 Fort: +15
 Ref: +12
 Will: +16
@@ -67,10 +67,8 @@ Sr: 26
 
 ::: statblock
 Speed: 20 ft., fly 45 ft. (good)
-B Drain: 1 Con
-Ch N En: 6/day, DC 23, 4d6
 Melee: +1 [vicious](ref/magic-enh/vicious) rhoka sword +20/+15/+10 (1d10+7/18-20 plus 2d6), bite +13 (1d6+3), claw +13 (1d4+3) or mwk silver light mace +19/+14/+9 (1d6+6), bite +13 (1d6+3), claw +13 (1d4+3)
-Spec Att: blessings 9/day, fervor 13/day (4d6), sacred weapon (+3 1d10, 12 rounds/day), smite good, Strength damage
+Spec Att: blessings 9/day, blood drain (1 Con), channel negative energy (6/day, DC 23, 4d6), fervor 13/day (4d6), sacred weapon (+3 1d10, 12 rounds/day), smite good, Strength damage
 :::
 
 ::: statblock

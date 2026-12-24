@@ -21,11 +21,12 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "lawful neutral"
 ac = "27/11/25"
-hp = "157~15d10+75"
+hp = "157 (15d10+75); fast healing 5"
 fortitude = "+12"
 reflex = "+11"
 will = "+11"
 melee = "+1 longsword +18/+13/+8 (2d6+8/17-20), +1 longsword +18 (2d6+8/17-20), 4 slams +16 (1d6+3)"
+special_attacks = "breath weapon (60-foot line, 14d6 energy damage, Reflex DC 22 half, usable 1/day)"
 abilities = ["25", "15", "20", "8", "14", "17"]
 +++
 
@@ -50,12 +51,11 @@ Armor class: 27
 Touch: 11
 Flat-footed: 25
 AC modifiers: +2 Dex, +12 natural, +4 shield, -1 size
-Hit points: 157 (15d10+75)
+Hit points: 157 (15d10+75); [fast healing](ref/umr/fast-healing) 5
 Fort: +12
 Ref: +11
 Will: +11
 Defensive abilities: defensive slam, energy absorption, suspend animation
-Fh: 5
 Immune: electricity, mind-affecting effects, negative energy
 Sr: 23
 :::
@@ -64,7 +64,7 @@ Sr: 23
 
 ::: statblock
 Speed: 30 ft.
-Br Weap: 60-foot line, 14d6 energy damage, Reflex DC 22 half, usable 1/day
+Spec Att: breath weapon (60-foot line, 14d6 energy damage, Reflex DC 22 half, usable 1/day)
 Melee: +1 longsword +18/+13/+8 (2d6+8/17-20), +1 longsword +18 (2d6+8/17-20), 4 slams +16 (1d6+3)
 Reach: 10
 Space: 10

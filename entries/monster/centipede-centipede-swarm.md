@@ -24,7 +24,7 @@ fortitude = "+5"
 reflex = "+7"
 will = "+3"
 melee = "swarm (2d6 plus poison)"
-special_attacks = "poison"
+special_attacks = "distraction (DC 13)~poison"
 abilities = ["1", "19", "8", "-", "10", "2"]
 +++
 
@@ -37,9 +37,8 @@ Size: diminutive
 Initiative: +4
 Alignment: Neutral
 Perception: +4
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Subtype: Swarm
-tremorsense: 30
 Type: vermin
 Experience points: 1,200
 :::
@@ -63,11 +62,10 @@ Immune: weapon damage
 
 ::: statblock
 Speed: 30 ft., climb 30 ft.
-Distraction: 13
 Melee: swarm (2d6 plus poison)
 Reach: 0
 Space: 10
-Spec Att: poison
+Spec Att: distraction (DC 13), poison
 :::
 
 ### Statistics

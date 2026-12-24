@@ -26,6 +26,7 @@ fortitude = "+2"
 reflex = "+2"
 will = "+5"
 melee = "bite +3 (1d6+1 plus disease and paralysis) and 2 claws +3 (1d6+1 plus paralysis)"
+special_attacks = "paralysis (1d4+1 rounds, DC 13, elves are immune to this effect)"
 abilities = ["13", "15", "-", "13", "14", "14"]
 +++
 
@@ -54,7 +55,7 @@ Hit points: 13 (2d8+4)
 Fort: +2
 Ref: +2
 Will: +5
-Chan Res: +2
+Defensive abilities: channel resistance +2
 :::
 
 ### Offense
@@ -62,7 +63,7 @@ Chan Res: +2
 ::: statblock
 Speed: 30 ft.
 Melee: bite +3 (1d6+1 plus disease and paralysis) and 2 claws +3 (1d6+1 plus paralysis)
-Paralysis: 1d4+1 rounds, DC 13, elves are immune to this effect
+Spec Att: paralysis (1d4+1 rounds, DC 13, elves are immune to this effect)
 :::
 
 ### Statistics

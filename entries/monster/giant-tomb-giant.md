@@ -28,6 +28,7 @@ reflex = "+7"
 will = "+10"
 melee = "mwk scythe +20/+15 (2d6+16/19-20/×4 plus energy drain) or 2 slams +19 (1d6+11 plus energy drain)"
 ranged = "rock +12 (1d8+11)"
+special_attacks = "energy drain (1 level, DC 18)~rock throwing (120 ft.)"
 special_qualities = "corpse stitcher, sinister synergy"
 abilities = ["32", "17", "26", "13", "19", "14"]
 +++
@@ -58,20 +59,18 @@ Hit points: 162 (13d8+104)
 Fort: +16
 Ref: +7
 Will: +10
-Defensive abilities: negative energy affinity
+Defensive abilities: negative energy affinity, rock catching
 Immune: death effects, paralysis
-Rock Ct: present
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. in armor)
-E Drain: 1 level, DC 18
+Speed: 40 ft. (30 ft. in armor)
+Spec Att: energy drain (1 level, DC 18), rock throwing (120 ft.)
 Melee: mwk scythe +20/+15 (2d6+16/19-20/×4 plus energy drain) or 2 slams +19 (1d6+11 plus energy drain)
 Ranged: rock +12 (1d8+11)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
 :::
 

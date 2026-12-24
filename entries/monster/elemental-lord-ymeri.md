@@ -18,7 +18,7 @@ subtypes = ["evil", "extraplanar", "fire"]
 size = "large"
 alignment = "neutral evil"
 ac = "46/22/33"
-hp = "610~33d10+429"
+hp = "610 (33d10+429); regeneration 30 (deific or mythic cold)"
 fortitude = "+23"
 reflex = "+30"
 will = "+24"
@@ -50,15 +50,15 @@ Armor class: 46
 Touch: 22
 Flat-footed: 33
 AC modifiers: +12 Dex, +1 dodge, +24 natural, -1 size
-Hit points: 610 (33d10+429)
+Hit points: 610 (33d10+429); [regeneration](ref/umr/regeneration) 30 (deific or mythic cold)
 Fort: +23
 Ref: +30
 Will: +24
 Dr: 15/-
 Immune: ability damage and drain, charm and compulsion effects, death effects, energy drain, fire, petrification
-Regen: 30 (deific or mythic cold)
 Sr: 39
-Vulner: cold
+Weaknesses: vulnerable to cold
+Defensive abilities: elemental revival, freedom of movement
 :::
 
 ### Offense

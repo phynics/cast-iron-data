@@ -37,13 +37,12 @@ shape, crackling with energy._
 
 ::: statblock
 Challenge rating: 9
-blindsense: 60
 Initiative: +4
 Type: Magical beast
 Size: medium
 Alignment: Neutral evil
 Perception: +10
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 60 ft., Darkvision 60 ft., Low-light vision
 Subtype: Aquatic
 Experience points: 6,400
 :::

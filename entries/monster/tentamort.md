@@ -23,6 +23,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+7"
 melee = "sting +6 (1d6+2 plus poison), tentacle +2 (1d6+1 plus grab)"
+special_attacks = "constrict (1d6+1)"
 abilities = ["15", "13", "14", "1", "14", "6"]
 +++
 
@@ -32,12 +33,11 @@ which are longer than the rest._
 ::: statblock
 Challenge rating: 4
 Type: aberration
-blindsense: 30
 Initiative: +5
 Size: medium
 Alignment: Neutral
 Perception: +11
-Senses: All-around vision, Darkvision 60 ft.
+Senses: All-around vision, Blindsense 30 ft., Darkvision 60 ft.
 Experience points: 1,200
 :::
 
@@ -58,7 +58,7 @@ Will: +7
 
 ::: statblock
 Speed: 20 ft., climb 20 ft.
-Constrict: 1d6+1
+Spec Att: constrict (1d6+1)
 Melee: sting +6 (1d6+2 plus poison), tentacle +2 (1d6+1 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 5

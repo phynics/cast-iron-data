@@ -26,7 +26,7 @@ fortitude = "+5"
 reflex = "-4"
 will = "-4"
 melee = "slam +6 (1d4+3 plus paralysis)"
-special_attacks = "spell channel"
+special_attacks = "paralysis (1d4 rounds, DC 16)~spell channel"
 special_qualities = "suction, transparent"
 abilities = ["12", "1", "18", "-", "1", "1"]
 +++
@@ -36,13 +36,13 @@ mass, ready to strike._
 
 ::: statblock
 Challenge rating: 3
-blindsight: 60
 Initiative: -5
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Size: small
 Experience points: 800
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -65,8 +65,7 @@ Resist: fire 5
 ::: statblock
 Speed: 20 ft., climb 20 ft.
 Melee: slam +6 (1d4+3 plus paralysis)
-Paralysis: 1d4 rounds, DC 16
-Spec Att: spell channel
+Spec Att: paralysis (1d4 rounds, DC 16), spell channel
 :::
 
 ### Statistics

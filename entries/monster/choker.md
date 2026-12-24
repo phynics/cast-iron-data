@@ -23,6 +23,7 @@ fortitude = "+2"
 reflex = "+3"
 will = "+4"
 melee = "2 tentacles +6 (1d4+3 plus grab)"
+special_attacks = "constrict (1d4+3)~grab (Large)~strangle"
 special_qualities = "quickness"
 abilities = ["16", "14", "13", "4", "13", "7"]
 +++
@@ -57,12 +58,10 @@ Will: +4
 
 ::: statblock
 Speed: 20 ft., climb 10 ft.
-Constrict: 1d4+3
-Grab: Large
+Spec Att: constrict (1d4+3), grab (Large), strangle
 Melee: 2 tentacles +6 (1d4+3 plus grab)
 Reach: 10
 Space: 5
-Strangle: present
 :::
 
 ### Statistics

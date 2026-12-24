@@ -19,13 +19,13 @@ subtypes = ["chaotic", "extraplanar", "good"]
 size = "medium"
 alignment = "chaotic good"
 ac = "30/13/27"
-hp = "195~17d10+102"
+hp = "195 (17d10+102); fast healing 10"
 fortitude = "+18"
 reflex = "+18"
 will = "+14"
 melee = "+3 anarchic morningstar +29/+24/+19/+14 (1d8+11)"
 ranged = "+1 anarchic dart +26/+21/+16/+11 (1d4+9)"
-special_attacks = "bloody rose"
+special_attacks = "bloody rose~favored enemy (evil outsiders +6, humans +2, lawful outsiders +8, undead +4)"
 special_qualities = "change shape (owl or mouse), martyr's blood, tactician"
 abilities = ["23", "23", "22", "22", "21", "24"]
 +++
@@ -54,12 +54,11 @@ Armor class: 30
 Touch: 13
 Flat-footed: 27
 AC modifiers: +10 armor, +3 Dex, +7 natural
-Hit points: 195 (17d10+102)
+Hit points: 195 (17d10+102); [fast healing](ref/umr/fast-healing) 10
 Fort: +18
 Ref: +18
 Will: +14
 Dr: 10/lawful
-Fh: 10
 Immune: fear
 Resist: acid 20, cold 20, electricity 20, fire 20
 :::
@@ -68,10 +67,9 @@ Resist: acid 20, cold 20, electricity 20, fire 20
 
 ::: statblock
 Speed: 30 ft., fly 30 ft. (average)
-Fav En: evil outsiders +6, humans +2, lawful outsiders +8, undead +4
 Melee: +3 [anarchic](ref/magic-enh/anarchic) morningstar +29/+24/+19/+14 (1d8+11)
 Ranged: +1 anarchic dart +26/+21/+16/+11 (1d4+9)
-Spec Att: bloody rose
+Spec Att: bloody rose, favored enemy (evil outsiders +6, humans +2, lawful outsiders +8, undead +4)
 :::
 
 ::: statblock

@@ -19,7 +19,7 @@ subtypes = ["extraplanar"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "25/18/17"
-hp = "123~13d8+65"
+hp = "123 (13d8+65); fast healing 10"
 fortitude = "+9"
 reflex = "+11"
 will = "+13"
@@ -51,12 +51,11 @@ Armor class: 25
 Touch: 18
 Flat-footed: 17
 AC modifiers: +7 Dex, +1 dodge, +7 natural
-Hit points: 123 (13d8+65)
+Hit points: 123 (13d8+65); [fast healing](ref/umr/fast-healing) 10
 Fort: +9
 Ref: +11
 Will: +13
 Defensive abilities: negative energy affinity
-Fh: 10
 Immune: cold, disease
 :::
 

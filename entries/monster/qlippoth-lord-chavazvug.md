@@ -18,12 +18,12 @@ subtypes = ["chaotic", "evil", "extraplanar", "qlippoth"]
 size = "colossal"
 alignment = "chaotic evil"
 ac = "39/14/31"
-hp = "437~25d10+300"
+hp = "437 (25d10+300); regeneration 15 (lawful)"
 fortitude = "+24"
 reflex = "+25"
 will = "+24"
-melee = "bites +30 (2d6+13/19-20 plus 2d6 fire and grab), 2 talons +30 (2d8+13/19-20 plus 2d6 fire)"
-special_attacks = "boiling spray~horrific appearance (DC 28)~slaughter demon"
+melee = "4 bites +30 (2d6+13/19-20 plus 2d6 fire and grab), 2 talons +30 (2d8+13/19-20 plus 2d6 fire)"
+special_attacks = "boiling spray~fast swallow~horrific appearance (DC 28)~slaughter demon~swallow whole (10d6 bludgeoning plus 10d6 fire damage, AC 22, 43 hp)"
 special_qualities = "tainted resurrection"
 abilities = ["36", "25", "34", "23", "23", "22"]
 +++
@@ -39,9 +39,8 @@ Size: colossal
 Initiative: +11
 Type: outsider
 Perception: +34
-Senses: Darkvision 60 ft., Detect good, Detect law, True seeing
+Senses: Darkvision 60 ft., Detect good, Detect law, Tremorsense 60 ft., True seeing
 Subtype: Chaotic, Evil, Extraplanar, Qlippoth
-tremorsense: 60
 Experience points: 614,400
 :::
 
@@ -52,14 +51,13 @@ Armor class: 39
 Touch: 14
 Flat-footed: 31
 AC modifiers: +4 deflection, +7 Dex, +1 dodge, +25 natural, -8 size
-Hit points: 437 (25d10+300)
+Hit points: 437 (25d10+300); [regeneration](ref/umr/regeneration) 15 (lawful)
 Fort: +24
 Ref: +25
 Will: +24
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, rejuvenation, searing flesh
 Dr: 15/cold iron and lawful
 Immune: cold, death effects, fire, mind-affecting effects, poison
-Regen: 15 (lawful)
 Resist: acid 30, electricity 30, fire 30
 Sr: 33
 :::
@@ -68,12 +66,10 @@ Sr: 33
 
 ::: statblock
 Speed: 60 ft., fly 60 ft. (good)
-F Swallow: present
-Melee: bites +30 (2d6+13/19-20 plus 2d6 fire and [grab](ref/umr/grab)), 2 talons +30 (2d8+13/19-20 plus 2d6 fire)
+Melee: 4 bites +30 (2d6+13/19-20 plus 2d6 fire and [grab](ref/umr/grab)), 2 talons +30 (2d8+13/19-20 plus 2d6 fire)
 Reach: 30
 Space: 30
-Spec Att: boiling spray, horrific appearance (DC 28), slaughter demon
-Swallow: 10d6 bludgeoning plus 10d6 fire damage, AC 22, 43 hp
+Spec Att: boiling spray, fast swallow, horrific appearance (DC 28), slaughter demon, swallow whole (10d6 bludgeoning plus 10d6 fire damage, AC 22, 43 hp)
 :::
 
 ::: statblock

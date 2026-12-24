@@ -37,13 +37,12 @@ abilities = ["20", "16", "20", "13", "12", "10"]
 
 ::: statblock
 Challenge rating: 13
-blindsense: 30
 Initiative: +3
 Alignment: Lawful evil
 Size: medium
 Type: Monstrous humanoid
 Perception: +16
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Aquatic
 Experience points: 25,600
 :::
@@ -149,6 +148,6 @@ CMB: +13
 CMD: 26
 Feats: [Dodge](ref/feat/dodge), [Improved Natural Attack](ref/feat/improved-natural-attack) (bite), [Iron Will](ref/feat/iron-will), [Lightning Reflexes](ref/feat/lightning-reflexes), Toughness
 Skills: Perception +12, Swim +18
-Languages: AquanX
+Languages: Aquan
 SQ: link
 :::

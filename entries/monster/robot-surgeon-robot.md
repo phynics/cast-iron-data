@@ -19,13 +19,13 @@ subtypes = ["robot"]
 size = "medium"
 alignment = "neutral"
 ac = "27/17/20"
-hp = "254~18d10+80~~75"
+hp = "254 (18d10+80 plus 75 hp force field)"
 fortitude = "+6"
 reflex = "+13"
 will = "+7"
 melee = "2 claws +25 (1d6+6 plus grab), 4 scalpels +25 (1d6+6/19-20), syringe +25 (1d4+6/19-20 plus poison)"
 ranged = "integrated surgical laser +25 touch (1d6 fire/19-20)"
-special_attacks = "syringe"
+special_attacks = "constrict (1d6+9)~sneak attack +3d6~syringe"
 special_qualities = "master surgeon, specialized programming"
 abilities = ["22", "25", "-", "14", "13", "1"]
 +++
@@ -53,24 +53,22 @@ Armor class: 27
 Touch: 17
 Flat-footed: 20
 AC modifiers: +7 Dex, +10 natural
-Hit points: 254 (18d10+80\~\~75)
+Hit points: 254 (18d10+80 plus 75 hp force field)
 Fort: +6
 Ref: +13
 Will: +7
 Defensive abilities: [hardness](ref/umr/hardness) 10
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: critical hits and electricity
+Weaknesses: vulnerable to critical hits and electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-Constrict: 1d6+9
 Melee: 2 claws +25 (1d6+6 plus [grab](ref/umr/grab)), 4 scalpels +25 (1d6+6/19-20), syringe +25 (1d4+6/19-20 plus poison)
 Ranged: integrated surgical laser +25 touch (1d6 fire/19-20)
-Sneak: +3d6
-Spec Att: syringe
+Spec Att: constrict (1d6+9), sneak attack +3d6, syringe
 :::
 
 ### Statistics

@@ -19,13 +19,13 @@ subtypes = ["fire", "giant"]
 size = "large"
 alignment = "lawful evil"
 ac = "35/14/32"
-hp = "313~15d8+9d10+197~24"
+hp = "313 (24 HD; 15d8+9d10+197)"
 fortitude = "+26"
 reflex = "+14"
 will = "+13"
 melee = "+2 flaming burst glaive +35/+30/+25/+20 (2d8+21/19-20/×3) or 2 slams +29 (1d8+10)"
 ranged = "rock +22/+17/+12/+7 (1d8+10 plus 1d6 fire and smoke)"
-special_attacks = "flexible flanker~heated rock~pole fighting -3~polearm training +2~steadfast pike +2"
+special_attacks = "flexible flanker~heated rock~pole fighting -3~polearm training +2~steadfast pike +2~rock throwing (120 ft.)"
 abilities = ["31", "16", "27", "13", "14", "16"]
 +++
 
@@ -53,13 +53,13 @@ Armor class: 35
 Touch: 14
 Flat-footed: 32
 AC modifiers: +11 armor, +2 deflection, +2 Dex, +1 dodge, +10 natural, -1 size
-Hit points: 313 (15d8+9d10+197\~24)
+Hit points: 313 (24 HD; 15d8+9d10+197)
 Fort: +26
 Ref: +14
 Will: +13
 Immune: fire
-Rock Ct: present
-Vulner: cold
+Defensive abilities: rock catching
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
@@ -69,9 +69,8 @@ Speed: 30 ft.
 Melee: +2 [flaming burst](ref/magic-enh/flaming-burst) glaive +35/+30/+25/+20 (2d8+21/19-20/×3) or 2 slams +29 (1d8+10)
 Ranged: rock +22/+17/+12/+7 (1d8+10 plus 1d6 fire and smoke)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: flexible flanker, heated rock, pole fighting -3, polearm training +2, steadfast pike +2
+Spec Att: flexible flanker, heated rock, pole fighting -3, polearm training +2, steadfast pike +2, rock throwing (120 ft.)
 :::
 
 ### Statistics

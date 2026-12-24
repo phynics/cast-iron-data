@@ -18,12 +18,12 @@ subtypes = ["chaotic", "evil", "Great Old One"]
 size = "large"
 alignment = "chaotic evil"
 ac = "47/30/36"
-hp = "742~33d8+594"
+hp = "742 (33d8+594); fast healing 25"
 fortitude = "+29"
 reflex = "+24"
 will = "+29"
 melee = "bite +42 (8d10+28/18-20/×3 plus feed), 2 claws +42 (5d6+28/18-20/×3 plus grab)"
-special_attacks = "consume spellcaster~create spawn~feed~outcast's dreams"
+special_attacks = "constrict (4d6+25)~consume spellcaster~create spawn~feed~mythic power (10/day, surge +1d12)~outcast's dreams"
 special_qualities = "adaptive spellcasting, item creation, powerful blows"
 abilities = ["48", "33", "46", "31", "32", "35"]
 +++
@@ -51,13 +51,12 @@ Armor class: 47
 Touch: 30
 Flat-footed: 36
 AC modifiers: +11 Dex, +10 insight, +17 natural, -1 size
-Hit points: 742 (33d8+594)
+Hit points: 742 (33d8+594); [fast healing](ref/umr/fast-healing) 25
 Fort: +29
 Ref: +24
 Will: +29
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, immortality, insanity (DC 38)
 Dr: 15/epic and lawful
-Fh: 25
 Immune: ability damage, ability drain, acid, aging, cold, death effects, disease, energy drain, mind-affecting effects, paralysis, petrification
 Resist: electricity 30, sonic 30
 Sr: 40
@@ -66,14 +65,11 @@ Sr: 40
 ### Offense
 
 ::: statblock
-Speed: 50 ft.
-Constrict: 4d6+25
-M Power: 10/day, surge +1d12
+Speed: 50 ft.; _[air walk](ref/spell/air-walk)_
 Melee: bite +42 (8d10+28/18-20/×3 plus feed), 2 claws +42 (5d6+28/18-20/×3 plus [grab](ref/umr/grab))
 Reach: 10
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 10
-Spec Att: consume spellcaster, create spawn, feed, outcast's dreams
+Spec Att: constrict (4d6+25), consume spellcaster, create spawn, feed, mythic power (10/day, surge +1d12), outcast's dreams
 :::
 
 ::: statblock

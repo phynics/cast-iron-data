@@ -23,6 +23,7 @@ fortitude = "+7"
 reflex = "+6"
 will = "+4"
 melee = "bite +8 (1d6+3), 2 talons +7 (1d6+3)"
+special_attacks = "pounce~rake (2 claws +7, 1d4+3)"
 abilities = ["16", "15", "16", "5", "13", "8"]
 +++
 
@@ -58,8 +59,7 @@ Will: +4
 ::: statblock
 Speed: 30 ft., fly 80 ft. (average)
 Melee: bite +8 (1d6+3), 2 talons +7 (1d6+3)
-Pounce: present
-Rake: 2 claws +7, 1d4+3
+Spec Att: pounce, rake (2 claws +7, 1d4+3)
 Reach: 5
 Space: 10
 :::

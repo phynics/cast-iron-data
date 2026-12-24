@@ -34,12 +34,11 @@ surprisingly swift scuttle._
 
 ::: statblock
 Challenge rating: 1/8
-blindsight: 30
 Size: diminutive
 Initiative: +2
 Alignment: Neutral
 Perception: +2
-Senses: Darkvision 30 ft.
+Senses: Blindsight 30 ft., Darkvision 30 ft.
 Type: vermin
 Experience points: 50
 :::

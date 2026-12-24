@@ -27,7 +27,7 @@ fortitude = "+6"
 reflex = "+14"
 will = "+11"
 melee = "bite +18 (2d4+4), 2 claws +18 (1d6+4 plus grab)"
-special_attacks = "detonate"
+special_attacks = "blood drain (1d2 Con)~detonate"
 special_qualities = "fiery form (DC 20), mask evil"
 abilities = ["18", "22", "15", "14", "17", "19"]
 +++
@@ -67,9 +67,8 @@ Sr: 19
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (perfect; in fiery form only)
-B Drain: 1d2 Con
 Melee: bite +18 (2d4+4), 2 claws +18 (1d6+4 plus [grab](ref/umr/grab))
-Spec Att: detonate
+Spec Att: blood drain (1d2 Con), detonate
 :::
 
 ::: statblock

@@ -24,7 +24,7 @@ fortitude = "+9"
 reflex = "+9"
 will = "+5"
 melee = "bite +12 (1d8+6 plus 1d6 electricity), tail slap +7 (1d8+3)"
-special_attacks = "ball lightning breath"
+special_attacks = "ball lightning breath~capsize"
 special_qualities = "amphibious, speed surge"
 abilities = ["23", "15", "18", "8", "10", "9"]
 +++
@@ -62,11 +62,10 @@ Immune: electricity, paralysis, sleep
 
 ::: statblock
 Speed: 20 ft., swim 60 ft., fly 60 ft. (average)
-Capsize: present
 Melee: bite +12 (1d8+6 plus 1d6 electricity), tail slap +7 (1d8+3)
 Reach: 10
 Space: 10
-Spec Att: ball lightning breath
+Spec Att: ball lightning breath, capsize
 :::
 
 ### Statistics

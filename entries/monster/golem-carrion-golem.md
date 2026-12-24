@@ -36,13 +36,12 @@ of death and decay._
 ::: statblock
 Challenge rating: 4
 aura: foul [stench](ref/umr/stench) (DC 12, 1 round)
-blindsense: 10
 Type: construct
 Initiative: +1
 Size: medium
 Alignment: Neutral
 Perception: +0
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 10 ft., Darkvision 60 ft., Low-light vision
 Experience points: 1,200
 :::
 

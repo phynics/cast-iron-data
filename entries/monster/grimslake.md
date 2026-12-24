@@ -22,12 +22,12 @@ subtypes = ["extraplanar"]
 size = "large"
 alignment = "chaotic evil"
 ac = "19/10/18"
-hp = "68~8d8+32"
+hp = "68 (8d8+32); fast healing 5"
 fortitude = "+6"
 reflex = "+5"
 will = "+10"
 melee = "bite +12 (2d6+7 plus grab), sting +12 (1d6+7 plus grab)"
-special_attacks = "marrow drain~penetrating jaws"
+special_attacks = "constrict (1d6+6)~marrow drain~penetrating jaws"
 abilities = ["24", "13", "19", "6", "14", "11"]
 +++
 
@@ -40,9 +40,8 @@ Alignment: Chaotic evil
 Initiative: +5
 Size: large
 Perception: +13
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Subtype: Extraplanar
-tremorsense: 30
 Experience points: 2,400
 :::
 
@@ -53,12 +52,11 @@ Armor class: 19
 Touch: 10
 Flat-footed: 18
 AC modifiers: +1 Dex, +9 natural, -1 size
-Hit points: 68 (8d8+32)
+Hit points: 68 (8d8+32); [fast healing](ref/umr/fast-healing) 5
 Fort: +6
 Ref: +5
 Will: +10
 Defensive abilities: slashing scales
-Fh: 5
 Immune: disease
 Resist: acid 10, fire 10
 :::
@@ -67,11 +65,10 @@ Resist: acid 10, fire 10
 
 ::: statblock
 Speed: 20 ft., burrow 20 ft., climb 20 ft.
-Constrict: 1d6+6
 Melee: bite +12 (2d6+7 plus [grab](ref/umr/grab)), sting +12 (1d6+7 plus grab)
 Reach: 10
 Space: 10
-Spec Att: marrow drain, penetrating jaws
+Spec Att: constrict (1d6+6), marrow drain, penetrating jaws
 :::
 
 ::: statblock

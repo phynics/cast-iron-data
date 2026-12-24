@@ -23,6 +23,7 @@ fortitude = "+5"
 reflex = "+5"
 will = "+1"
 melee = "bite +4 (1d6+4 plus grab)"
+special_attacks = "constrict (1d6+4)"
 special_qualities = "glide"
 abilities = ["16", "14", "15", "1", "10", "5"]
 +++
@@ -33,12 +34,11 @@ jaws._
 ::: statblock
 Challenge rating: 2
 Type: animal
-blindsight: 60
 Initiative: +6
 Size: large
 Alignment: Neutral
 Perception: +4
-Senses: Low-light vision
+Senses: Blindsight 60 ft., Low-light vision
 Experience points: 600
 :::
 
@@ -59,7 +59,7 @@ Will: +1
 
 ::: statblock
 Speed: 30 ft., climb 20 ft.
-Constrict: 1d6+4
+Spec Att: constrict (1d6+4)
 Melee: bite +4 (1d6+4 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10

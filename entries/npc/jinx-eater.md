@@ -13,6 +13,7 @@ page = "50"
 [fields]
 kind = "creature"
 cr = "2"
+special_qualities = "advanced rogue talents (rumormonger), gifted linguist, grand hoax, natural born liar, rogue talents (convincing lie), swordtrained"
 +++
 
 _Black feathers cover this crow-headed swashbuckler, his hands and legs ending in powerful talons.
@@ -63,7 +64,7 @@ CMD: 14
 Feats: [Improved Initiative](ref/feat/improved-initiative), [Weapon Finesse](ref/feat/weapon-finesse)
 Skills: Acrobatics +5, Bluff +7, Climb +1, Diplomacy +7, Escape Artist +9, Intimidate +7, Knowledge (local) +6, Linguistics +4, Perception +10, Sense Motive +8, Sleight of Hand +9, Stealth +11; Racial Modifiers +4 Linguistics, +2 Perception, +2 Stealth
 Languages: Common, Tengu
-SQ: advanced rogue talents ([rumormonger](ref/talent/rumormonger)), swordtrained
+SQ: advanced rogue talents ([rumormonger](ref/talent/rumormonger)), gifted linguist, grand hoax, natural born liar, rogue talents (convincing lie), swordtrained
 :::
 
 ### Ecology

@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+4"
 will = "+1"
 melee = "bite +4 (1d8+3 plus blood drain and disease)"
-special_attacks = "disease"
+special_attacks = "blood drain (1d2 Con)~disease"
 special_qualities = "uncanny leap (see giant flea)"
 abilities = ["13", "17", "13", "-", "11", "6"]
 +++
@@ -61,11 +61,10 @@ Immune: disease, mind-affecting effects
 
 ::: statblock
 Speed: 30 ft.
-B Drain: 1d2 Con
 Melee: bite +4 (1d8+3 plus blood drain and disease)
 Reach: 10
 Space: 10
-Spec Att: disease
+Spec Att: blood drain (1d2 Con), disease
 :::
 
 ### Statistics

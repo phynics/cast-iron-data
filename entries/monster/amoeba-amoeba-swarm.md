@@ -24,6 +24,7 @@ fortitude = "+0"
 reflex = "-5"
 will = "-5"
 melee = "swarm (1d6 acid plus distraction)"
+special_attacks = "distraction (DC 11)"
 special_qualities = "amphibious"
 abilities = ["1", "1", "10", "-", "1", "1"]
 +++
@@ -33,7 +34,6 @@ stink of rancid vinegar._
 
 ::: statblock
 Challenge rating: 1
-blindsight: 30
 Size: fine
 Initiative: -5
 Alignment: Neutral
@@ -41,6 +41,7 @@ Type: ooze
 Perception: -5
 Subtype: Swarm
 Experience points: 400
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense
@@ -62,7 +63,7 @@ Immune: weapon damage
 
 ::: statblock
 Speed: 10 ft., climb 10 ft., swim 20 ft.
-Distraction: 11
+Spec Att: distraction (DC 11)
 Melee: swarm (1d6 acid plus distraction)
 Reach: 0
 Space: 10

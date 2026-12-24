@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+1"
 will = "+5"
 melee = "2 tentacles +4 (1d6+3)"
-special_attacks = "leeching tendrils"
+special_attacks = "entrap (DC 14, 1d8 rounds, hardness 5, hp 8)~leeching tendrils"
 special_qualities = "hibernate"
 abilities = ["17", "10", "16", "3", "14", "3"]
 +++
@@ -38,8 +38,7 @@ Initiative: +0
 Size: large
 Alignment: Neutral
 Perception: +10
-Senses: Darkvision 60 ft.
-tremorsense: 30
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Experience points: 600
 :::
 
@@ -56,18 +55,17 @@ Ref: +1
 Will: +5
 Defensive abilities: carapace
 Resist: fire 5
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Entrap: DC 14, 1d8 rounds, [hardness](ref/umr/hardness) 5, hp 8
 Melee: 2 tentacles +4 (1d6+3)
 Reach: 10
 Space: 10
-Spec Att: leeching tendrils
+Spec Att: entrap (DC 14, 1d8 rounds, [hardness](ref/umr/hardness) 5, hp 8), leeching tendrils
 :::
 
 ### Statistics

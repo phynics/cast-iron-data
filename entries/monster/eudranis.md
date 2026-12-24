@@ -18,11 +18,12 @@ creature_type = "monstrous humanoid"
 size = "medium"
 alignment = "chaotic evil"
 ac = "20/12/18"
-hp = "59~4d8+3d10+25~7"
+hp = "59 (7 HD; 4d8+3d10+25)"
 fortitude = "+9"
 reflex = "+8"
 will = "+14"
 melee = "mwk falchion +9/+4 (2d4+3/18-20) or bite +3 (1d4+1)"
+special_attacks = "channel negative energy (3/day, DC 12, 2d6)~sneak attack +1d6"
 special_qualities = "+4 stealth in caverns, expert climber, leap attack, swarming"
 abilities = ["14", "16", "16", "7", "18", "10"]
 +++
@@ -50,7 +51,7 @@ Armor class: 20
 Touch: 12
 Flat-footed: 18
 AC modifiers: +7 armor, +2 Dex, +1 natural
-Hit points: 59 (4d8+3d10+25\~7)
+Hit points: 59 (7 HD; 4d8+3d10+25)
 Fort: +9
 Ref: +8
 Will: +14
@@ -61,10 +62,9 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 ### Offense
 
 ::: statblock
-Speed: 40 ft., climb 30 ft., (30 ft. in armor)
-Ch N En: 3/day, DC 12, 2d6
+Speed: 40 ft., climb 30 ft. (30 ft. in armor)
+Spec Att: channel negative energy (3/day, DC 12, 2d6), sneak attack +1d6
 Melee: mwk falchion +9/+4 (2d4+3/18-20) or bite +3 (1d4+1)
-Sneak: +1d6
 :::
 
 ::: statblock

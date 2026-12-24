@@ -24,7 +24,7 @@ reflex = "+21"
 will = "+25"
 melee = "+5 conductive dancing keen rapier +23/+18 (1d6+12/15-20), touch +13 (1d8+10 plus paralyzing touch)"
 ranged = "ray +16 (ranged touch)"
-special_attacks = "abundant casting~arcane metamastery (2 spell slots)~archmage arcana (arcane surge)~hand of the apprentice (17/day)~inspire minions~marshal's order (advance)~metamagic mastery (7/day)~paralyzing touch (DC 30)~surge of inspiration~words of valor"
+special_attacks = "abundant casting~arcane metamastery (2 spell slots)~archmage arcana (arcane surge)~hand of the apprentice (17/day)~inspire minions~marshal's order (advance)~metamagic mastery (7/day)~mythic power (18/day, surge +1d10)~paralyzing touch (DC 30)~surge of inspiration~words of valor"
 special_qualities = "amazing initiative, arcane bond (rapier), divine source (Evil, Nobility [Leadership subdomain], Protection [Defense subdomain]), exceptional resources, permanent spells, recuperation"
 abilities = ["24", "22", "-", "39", "18", "31"]
 +++
@@ -59,23 +59,19 @@ Hit points: 379 (20d6+307)
 Fort: +23
 Ref: +21
 Will: +25
-Chan Res: +4
-Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, hard to kill, mythic saving throws, rejuvenation
+Defensive abilities: channel resistance +4, fortification (50%), _[freedom of movement](ref/spell/freedom-of-movement)_, hard to kill, mythic saving throws, rejuvenation, unstoppable
 Dr: 15/bludgeoning and magic
-Fortif: 50
 Immune: cold, electricity, [undead traits](ref/umr/undead-traits)
 Sr: 23
-Unstop: present
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., fly 40 ft. (average)
-M Power: 18/day, surge +1d10
 Melee: +5 [conductive](ref/magic-enh/conductive) [dancing](ref/magic-enh/dancing) [keen](ref/magic-enh/keen) rapier +23/+18 (1d6+12/15-20), touch +13 (1d8+10 plus paralyzing touch)
 Ranged: ray +16 (ranged touch)
-Spec Att: abundant casting, arcane metamastery (2 spell slots), archmage arcana (arcane surge), hand of the apprentice (17/day), inspire minions, marshal's order (advance), metamagic mastery (7/day), paralyzing touch (DC 30), surge of inspiration, words of valor
+Spec Att: abundant casting, arcane metamastery (2 spell slots), archmage arcana (arcane surge), hand of the apprentice (17/day), inspire minions, marshal's order (advance), metamagic mastery (7/day), mythic power (18/day, surge +1d10), paralyzing touch (DC 30), surge of inspiration, words of valor
 :::
 
 ::: statblock
@@ -114,7 +110,7 @@ Combat maneuver defense: 39
 Feats: Arcane Strike, Craft Wondrous Item, Dual Path, Empower Spell, Extend Spell, Greater Spell Focus (enchantment), Improved Initiative, Iron Will, Leadership, Lightning Reflexes, Mythic Spell Lore, Quicken Spell, Persistent Spell, Scribe Scroll, Spell Focus (enchantment), Spell Focus (necromancy), Spell Perfection (fireball), Toughness
 Skills: Appraise +18, Bluff +11, Craft (alchemy) +18, Diplomacy +31, Disguise +24, Fly +19, Handle Animal +11, Intimidate +33, Knowledge (arcana, dungeoneering, engineering, history, local, nobility, planes, religion) +38, Knowledge (geography, nature) +32, Linguistics +27, Perception +40, Sense Motive +17, Spellcraft +37, Stealth +35, Use Magic Device +31
 Racial Modifiers: +8 Perception, +8 Sense Motive, +8 Stealth
-Languages: Abyssal, Aklo, Ancient Osiriani, Aquan, Auran, Azlanti, Celestial, Common, Draconic, Dwarven, Elven, Giant, Gnoll, Gm, Goblin, Halfling, Ignan, Infernal, Kelish, Orc, Osiriani, Sylvan, Terran, Undercommon
+Languages: Abyssal, Aklo, Ancient Osiriani, Aquan, Auran, Azlanti, Celestial, Common, Draconic, Dwarven, Elven, Giant, Gnoll, Gnome, Goblin, Halfling, Ignan, Infernal, Kelish, Orc, Osiriani, Sylvan, Terran, Undercommon
 Special qualities: amazing initiative, arcane bond (rapier), divine source (Evil, Nobility \[Leadership subdomain\], Protection \[Defense subdomain\]), exceptional resources, permanent spells, recuperation
 Combat gear: Arazni's staff of the magi, Harlot's Kiss, lesser maximize metamagic rod, [pearls of power](ref/magic-wondrous/pearl-of-power-3rd) (2, 3rd level), scroll of greater scrying, scroll of teleport, scroll of tongues, wand of inflict light wounds (50 charges)
 Other gear: +5 arrow deflection mithral buckler, amulet of natural armor +5, belt of physical might +6 (Str, Dex), cloak of resistance +5, dusty rose prism ioun stone, eyes of the eagle, handy haversack, headband of mental superiority +6, pale green ioun stone, ring of freedom of movement, ring of protection +5, spellbook (includes all sorcerer/wizard spells, plus unique spells Arazni personally researched), diamond worth 25,000 gp

@@ -23,7 +23,7 @@ fortitude = "+15"
 reflex = "+14"
 will = "+13"
 melee = "bite +23 (4d6+15/19-20 plus grab and trip)"
-special_attacks = "soul bite~trip"
+special_attacks = "grab~soul bite~trip"
 abilities = ["30", "21", "22", "15", "23", "16"]
 +++
 
@@ -58,11 +58,10 @@ Will: +13
 
 ::: statblock
 Speed: 50 ft.
-Grab: present
 Melee: bite +23 (4d6+15/19-20 plus grab and trip)
 Reach: 10
 Space: 15
-Spec Att: soul bite, trip
+Spec Att: grab, soul bite, trip
 :::
 
 ::: statblock

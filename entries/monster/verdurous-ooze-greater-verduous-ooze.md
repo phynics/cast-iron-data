@@ -23,7 +23,7 @@ fortitude = "+13"
 reflex = "+0"
 will = "+0"
 melee = "slam +17 (1d8+10 plus 1d8 acid and grab)"
-special_attacks = "acid~enliven"
+special_attacks = "acid~constrict (1d8+10 plus 1d8 acid)~enliven"
 abilities = ["24", "1", "26", "-", "1", "1"]
 +++
 
@@ -34,14 +34,13 @@ forward with an ameboid life._
 ::: statblock
 Challenge rating: 11
 aura: sleep (60 ft., DC 24)
-blindsight: 60
 Initiative: -5
 Size: large
 Alignment: Neutral
 Type: ooze
 Perception: -5
-tremorsense: 60
 Experience points: 12,800
+Senses: Blindsight 60 ft., Tremorsense 60 ft.
 :::
 
 ### Defense
@@ -63,11 +62,10 @@ Immune: acid, fire, mind-affecting effects, [ooze traits](ref/umr/ooze-traits), 
 
 ::: statblock
 Speed: 40 ft.
-Constrict: 1d8+10 plus 1d8 acid
 Melee: slam +17 (1d8+10 plus 1d8 acid and [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: acid, enliven
+Spec Att: acid, constrict (1d8+10 plus 1d8 acid), enliven
 :::
 
 ### Statistics

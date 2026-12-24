@@ -55,7 +55,7 @@ Hit points: 65 (10d8+20)
 Fort: +9
 Ref: +2
 Will: +4
-Ferocity: present
+Defensive abilities: ferocity
 :::
 
 ### Offense

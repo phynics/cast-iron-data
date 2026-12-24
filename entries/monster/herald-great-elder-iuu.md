@@ -24,6 +24,7 @@ reflex = "+8"
 will = "+15"
 melee = "+3 adamantine corrosive warhammer +27/+22/+17/+12 (2d6+12/×3 plus 1d6 acid)"
 ranged = "adamantine rock +19/+14/+9/+4 (1d8+9)"
+special_attacks = "rock throwing (200 ft.)"
 special_qualities = "stone giant blood, summon boulders"
 abilities = ["29", "17", "27", "14", "16", "16"]
 +++
@@ -68,7 +69,7 @@ Speed: 30 ft.
 Melee: +3 adamantine corrosive warhammer +27/+22/+17/+12 (2d6+12/×3 plus 1d6 acid)
 Ranged: adamantine rock +19/+14/+9/+4 (1d8+9)
 Reach: 10
-Rock Th: 200 ft.
+Spec Att: rock throwing (200 ft.)
 Space: 10
 :::
 

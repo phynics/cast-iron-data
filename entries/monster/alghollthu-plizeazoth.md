@@ -39,9 +39,8 @@ Size: huge
 Initiative: +8
 Alignment: Neutral evil
 Perception: +10
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Thoughtsense 60 ft.
 Subtype: Aquatic
-thoughtsense: 60
 Experience points: 19,200
 :::
 
@@ -56,7 +55,7 @@ Hit points: 157 (15d8+90)
 Fort: +13
 Ref: +11
 Will: +13
-Amorph: present
+Defensive abilities: amorphous
 Immune: mind-affecting effects, pain effects
 Resist: cold 10
 Sr: 23

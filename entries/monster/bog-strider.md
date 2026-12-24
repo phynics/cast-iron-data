@@ -40,8 +40,7 @@ Size: medium
 Type: Monstrous humanoid
 Alignment: Neutral
 Perception: +6
-Senses: Darkvision 60 ft.
-tremorsense: 120 ft. (in water)
+Senses: Darkvision 60 ft., Tremorsense 120 ft. (in water)
 Experience points: 600
 :::
 
@@ -61,10 +60,9 @@ Will: +4
 ### Offense
 
 ::: statblock
-Speed: 30 ft.
+Speed: 30 ft.; water stride 50 ft.
 Melee: spear +4 (1d8+3/×3), bite -1 (1d6+1) or 2 claws +4 (1d4+2), bite +4 (1d6+2)
 Ranged: spear +4 (1d8+2/×3) or mwk net +5 ranged touch (entangle)
-Sp Other: water stride 50 ft.
 :::
 
 ### Statistics

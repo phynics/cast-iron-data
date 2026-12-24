@@ -24,7 +24,7 @@ fortitude = "+5"
 reflex = "+3"
 will = "+3"
 melee = "swarm (2d6 plus poison)"
-special_attacks = "poison"
+special_attacks = "distraction (DC 13)~poison"
 special_qualities = "swarm traits, vermin traits"
 abilities = ["1", "13", "10", "-", "12", "9"]
 +++
@@ -62,11 +62,10 @@ Immune: weapon damage
 
 ::: statblock
 Speed: 5 ft., fly 40 ft. (good)
-Distraction: 13
 Melee: swarm (2d6 plus poison)
 Reach: 0
 Space: 10
-Spec Att: poison
+Spec Att: distraction (DC 13), poison
 :::
 
 ### Statistics

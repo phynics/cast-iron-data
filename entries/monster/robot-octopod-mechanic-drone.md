@@ -25,7 +25,7 @@ reflex = "+10"
 will = "+2"
 melee = "8 slams +22 (1d4+6/19-20 plus grab)"
 ranged = "2 integrated laser pistols +19 touch (2d6 fire)"
-special_attacks = "combined arms"
+special_attacks = "combined arms~constrict (1d6+6)"
 special_qualities = "integrated weaponry, mass repair, mechanical expertise, reboot system, repair station"
 abilities = ["22", "16", "-", "15", "5", "5"]
 +++
@@ -58,20 +58,18 @@ Ref: +10
 Will: +2
 Defensive abilities: [hardness](ref/umr/hardness) 10
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
-Weaknesses: vulnerable to critical hits
+Weaknesses: vulnerable to critical hits, vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., climb 30 ft.
-Constrict: 1d6+6
 Melee: 8 slams +22 (1d4+6/19-20 plus [grab](ref/umr/grab))
 Ranged: 2 integrated laser pistols +19 touch (2d6 fire)
 Reach: 10
 Space: 5
-Spec Att: combined arms
+Spec Att: combined arms, constrict (1d6+6)
 :::
 
 ### Statistics

@@ -24,7 +24,7 @@ reflex = "+6"
 will = "+4"
 melee = "dagger +5 (1d4+2/19-20)"
 ranged = "dagger +5 (1d4+2/19-20)"
-special_attacks = "improvised weaponry,~steal eyesight"
+special_attacks = "improvised weaponry~sneak attack +1d6~steal eyesight"
 abilities = ["14", "15", "11", "10", "10", "7"]
 +++
 
@@ -32,13 +32,13 @@ _This eerie creature resembles a human with oddly segmented limbs, waxen skin, a
 
 ::: statblock
 Challenge rating: 1
-blindsight: 60
 Type: fey
 Initiative: +2
 Size: medium
 Alignment: Neutral
 Perception: +7
 Experience points: 400
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -62,8 +62,7 @@ Weaknesses: blind
 Speed: 30 ft.
 Melee: dagger +5 (1d4+2/19-20)
 Ranged: dagger +5 (1d4+2/19-20)
-Sneak: +1d6
-Spec Att: improvised weaponry,, steal eyesight
+Spec Att: improvised weaponry, sneak attack +1d6, steal eyesight
 :::
 
 ### Statistics

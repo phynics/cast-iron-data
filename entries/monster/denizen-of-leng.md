@@ -27,6 +27,7 @@ fortitude = "+11"
 reflex = "+11"
 will = "+6"
 melee = "bite +14 (1d6+2 plus 1d6 Dexterity drain), 2 claws +14 (1d4+2)"
+special_attacks = "sneak attack +5d6"
 abilities = ["14", "18", "19", "18", "17", "21"]
 +++
 
@@ -67,7 +68,7 @@ Sr: 19
 ::: statblock
 Speed: 40 ft.
 Melee: bite +14 (1d6+2 plus 1d6 Dexterity drain), 2 claws +14 (1d4+2)
-Sneak: +5d6
+Spec Att: sneak attack +5d6
 :::
 
 ::: statblock

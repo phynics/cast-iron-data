@@ -35,13 +35,12 @@ a high, scarred brow devoid of nose or eyes._
 
 ::: statblock
 Challenge rating: 7
-blindsight: 30 ft. (120 ft. with gem eye)
 Initiative: +7
 Alignment: Lawful evil
 Size: medium
 Type: Monstrous humanoid
 Perception: +23
-Senses: Scent, True seeing with gem eye
+Senses: Blindsight 30 ft. (120 ft. with gem eye), Scent, True seeing with gem eye
 Experience points: 3,200
 :::
 

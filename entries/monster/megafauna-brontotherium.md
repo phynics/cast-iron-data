@@ -22,6 +22,7 @@ fortitude = "+13"
 reflex = "+7"
 will = "+8"
 melee = "slam +17 (3d6+18)"
+special_attacks = "powerful charge (slam, 6d6+18)~trample (3d6+18, DC 27)"
 abilities = ["34", "11", "22", "2", "17", "7"]
 +++
 
@@ -56,10 +57,9 @@ Will: +8
 ::: statblock
 Speed: 40 ft.
 Melee: slam +17 (3d6+18)
-Pow Ch: slam, 6d6+18
+Spec Att: powerful charge (slam, 6d6+18), trample (3d6+18, DC 27)
 Reach: 15
 Space: 15
-Trample: 3d6+18, DC 27
 :::
 
 ### Statistics

@@ -39,9 +39,8 @@ Alignment: Lawful good
 Size: medium
 Type: outsider
 Perception: +16
-Senses: Darkvision 60 ft., Detect evil
+Senses: Darkvision 60 ft., Detect evil, Thoughtsense 60 ft.
 Subtype: Archon, Extraplanar, Good, Lawful
-thoughtsense: 60
 Experience points: 6,400
 :::
 
@@ -84,7 +83,7 @@ Per day: 3/day: instigate psychic duel (DC 16), magic circle against evil, plane
 ::: statblock
 Ability scores: Str 22, Dex 21, Con 23, Int 16, Wis 18, Cha 19
 Base attack bonus: +9
-Combat maneuver bonus: +14
+Combat maneuver bonus: +15
 Combat maneuver defense: 30
 Feats: Improved Initiative, Iron Will, Toughness, Weapon Focus (quarterstaff), Weapon Specialization (quarterstaff)
 Skills: Bluff +16, Diplomacy +16, Fly +21, Intimidate +16, Knowledge (local) +15, Knowledge (religion) +12, Perception +16, Sense Motive +16, Spellcraft +15

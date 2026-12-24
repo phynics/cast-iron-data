@@ -64,7 +64,7 @@ Sr: 24
 ### Offense
 
 ::: statblock
-Speed: 40 ft., fly 40 ft. (average)
+Speed: 60 ft., fly 60 ft. (average) (40 ft., fly 40 ft. \[average\] in armor)
 Melee: mwk short sword +27/+22/+17/+12 (1d6+9/19-20), mwk short sword +27/+22/+17 (1d6+4/19-20), bite +22 (1d8+4)
 Spec Att: adhesion, faith-stealing strike (DC 22)
 :::

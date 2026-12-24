@@ -35,11 +35,10 @@ looks unsettlingly like that of a gnome._
 
 ::: statblock
 Challenge rating: 8
-greensight: 60
 Initiative: +9
 Alignment: Neutral evil
 Perception: +19
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Greensight 60 ft.
 Size: small
 Subtype: Incorporeal
 Type: undead
@@ -58,7 +57,7 @@ Fort: +8
 Ref: +8
 Will: +10
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
+Defensive abilities: incorporeal
 Sr: 19
 Weaknesses: compelling knock, nature dependent
 :::
@@ -87,7 +86,7 @@ Combat maneuver bonus: +12
 Combat maneuver defense: 27
 Feats: Alertness, Combat Reflexes, Flyby Attack, Improved Initiative, Iron Will, Weapon Focus (touch)
 Skills: Fly +21, Intimidate +19, Knowledge (nature) +12, Perception +19, Sense Motive +12, Stealth +17
-Languages: Common, Gm, Sylvan
+Languages: Common, Gnome, Sylvan
 Special qualities: possess tree
 :::
 

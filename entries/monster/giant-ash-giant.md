@@ -25,7 +25,7 @@ reflex = "+6"
 will = "+5"
 melee = "Huge club +20/+15 (2d6+11 plus disease), slam +15 (1d8+5 plus disease) or 2 slams +20 (1d8+11 plus disease)"
 ranged = "rock +12 (1d8+16 plus disease)"
-special_attacks = "disease"
+special_attacks = "disease~rock throwing (120 ft.)"
 special_qualities = "oversized weapon, vermin empathy +14"
 abilities = ["33", "14", "23", "9", "12", "10"]
 +++
@@ -57,19 +57,18 @@ Fort: +15
 Ref: +6
 Will: +5
 Immune: disease, poison
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor)
 Melee: Huge club +20/+15 (2d6+11 plus disease), slam +15 (1d8+5 plus disease) or 2 slams +20 (1d8+11 plus disease)
 Ranged: rock +12 (1d8+16 plus disease)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: disease
+Spec Att: disease, rock throwing (120 ft.)
 :::
 
 ### Statistics

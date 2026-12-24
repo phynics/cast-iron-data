@@ -25,6 +25,7 @@ reflex = "+14"
 will = "+4"
 melee = "+1 short sword +15/+10 (1d6+6/17-20) or mwk dagger +13/+8 (1d4+5/19-20)"
 ranged = "mwk dagger +12 (1d4+5/19-20)"
+special_attacks = "sneak attack +3d6"
 special_qualities = "hide in plain sight, ki pool (5), ninja tricks (fast stealth, stand up), no trace +1, poison use, rogue talent (slow reactions), shadow jump (40 ft./day), stalker, summon shadow"
 abilities = ["20", "18", "14", "8", "10", "12"]
 +++
@@ -57,8 +58,7 @@ Hit points: 82 (12d8+29)
 Fort: +6
 Ref: +14
 Will: +4
-Evasion: present
-Improved uncanny dodge: present
+Defensive abilities: evasion, improved uncanny dodge
 :::
 
 ### Offense
@@ -67,7 +67,7 @@ Improved uncanny dodge: present
 Speed: 30 ft.
 Melee: +1 short sword +15/+10 (1d6+6/17-20) or mwk dagger +13/+8 (1d4+5/19-20)
 Ranged: mwk dagger +12 (1d4+5/19-20)
-Sneak: +3d6
+Spec Att: sneak attack +3d6
 :::
 
 ::: statblock

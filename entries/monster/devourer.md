@@ -27,7 +27,7 @@ fortitude = "+9"
 reflex = "+7"
 will = "+12"
 melee = "2 claws +18 (1d8+9 plus energy drain)"
-special_attacks = "devour soul"
+special_attacks = "devour soul~energy drain (1 level, DC 20)"
 abilities = ["28", "16", "-", "19", "16", "21"]
 +++
 
@@ -66,11 +66,10 @@ Sr: 22
 
 ::: statblock
 Speed: 30 ft., fly 20 ft. (perfect)
-E Drain: 1 level, DC 20
 Melee: 2 claws +18 (1d8+9 plus energy drain)
 Reach: 10
 Space: 10
-Spec Att: devour soul
+Spec Att: devour soul, energy drain (1 level, DC 20)
 :::
 
 ::: statblock

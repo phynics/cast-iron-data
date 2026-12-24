@@ -22,12 +22,12 @@ subtypes = ["incorporeal"]
 size = "medium"
 alignment = "lawful evil"
 ac = "30/30/26"
-hp = "200~16d8+128"
+hp = "200 (16d8+128); fast healing 20"
 fortitude = "+13"
 reflex = "+11"
 will = "+17"
 melee = "incorporeal touch +17 (1d6 Charisma drain), 4 chains +23 (2d4+7/19-20 plus 1 Charisma drain)"
-special_attacks = "5 ft. (30 ft. with chains)"
+special_attacks = "chain spirit~chains~Charisma drain~create spawn"
 special_qualities = "spectral bindings"
 abilities = ["-", "19", "-", "15", "20", "27"]
 +++
@@ -54,14 +54,12 @@ Armor class: 30
 Touch: 30
 Flat-footed: 26
 AC modifiers: +8 deflection, +4 Dex, +8 profane
-Hit points: 200 (16d8+128)
+Hit points: 200 (16d8+128); [fast healing](ref/umr/fast-healing) 20
 Fort: +13
 Ref: +11
 Will: +17
-Defensive abilities: spirit anchor
-Fh: 20
+Defensive abilities: incorporeal, spirit anchor
 Immune: positive energy, [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense
@@ -72,7 +70,7 @@ Melee: incorporeal touch +17 (1d6 Charisma drain), 4 chains +23 (2d4+7/19-20 plu
 Reach: 5
 Reach P: 30 ft. with chains
 Space: 5
-Spec Att: 5 ft. (30 ft. with chains)
+Spec Att: chain spirit, chains, Charisma drain, create spawn
 :::
 
 ### Statistics

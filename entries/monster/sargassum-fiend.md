@@ -24,6 +24,7 @@ fortitude = "+15"
 reflex = "+8"
 will = "+4"
 melee = "2 slams +16 (2d8+7 plus grab)"
+special_attacks = "constrict (2d8+10)~grab (Huge)"
 abilities = ["25", "14", "20", "2", "11", "15"]
 +++
 
@@ -33,15 +34,14 @@ algae, continually changing._
 ::: statblock
 Challenge rating: 9
 aura: mirage (300 ft., DC 18)
-blindsense: 60
 Initiative: +6
 Size: large
 Alignment: Neutral
 Perception: +11
 Type: plant
 Subtype: Aquatic
-tremorsense: 120
 Experience points: 6,400
+Senses: Blindsense 60 ft., Tremorsense 120 ft.
 :::
 
 ### Defense
@@ -64,8 +64,7 @@ Resist: cold 10
 
 ::: statblock
 Speed: 20 ft., climb 20 ft., swim 40 ft.
-Constrict: 2d8+10
-Grab: Huge
+Spec Att: constrict (2d8+10), grab (Huge)
 Melee: 2 slams +16 (2d8+7 plus grab)
 Reach: 10
 Space: 10

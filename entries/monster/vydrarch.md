@@ -23,7 +23,7 @@ fortitude = "+16"
 reflex = "+14"
 will = "+12"
 melee = "2 bites +26 (2d8+10/19-20 plus grab), tail slap +23 (2d8+5 plus poison spines)"
-special_attacks = "veil of fog"
+special_attacks = "capsize~swallow whole (4d6+15 bludgeoning damage, AC 20, 19 hp)~veil of fog"
 special_qualities = "amphibious"
 abilities = ["30", "17", "20", "7", "22", "15"]
 +++
@@ -61,13 +61,11 @@ Immune: poison, sleep
 
 ::: statblock
 Speed: 20 ft., swim 60 ft.
-Capsize: present
 Melee: 2 bites +26 (2d8+10/19-20 plus [grab](ref/umr/grab)), tail slap +23 (2d8+5 plus poison spines)
 Reach: 20
 Reach P: 30 ft. with bite
 Space: 20
-Spec Att: veil of fog
-Swallow: 4d6+15 bludgeoning damage, AC 20, 19 hp
+Spec Att: capsize, swallow whole (4d6+15 bludgeoning damage, AC 20, 19 hp), veil of fog
 :::
 
 ### Statistics

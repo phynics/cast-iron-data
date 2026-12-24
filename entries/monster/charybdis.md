@@ -19,12 +19,12 @@ subtypes = ["aquatic"]
 size = "gargantuan"
 alignment = "chaotic neutral"
 ac = "28/5/28"
-hp = "184~16d8+112"
+hp = "184 (16d8+112); fast healing 10"
 fortitude = "+12"
 reflex = "+6"
 will = "+14"
 melee = "bite +20 (2d8+12/19-20 plus grab), 2 claws +20 (2d6+12)"
-special_attacks = "rending claws~vortex"
+special_attacks = "fast swallow~rending claws~swallow whole (6d6 bludgeoning damage plus 6d6 acid damage, AC 21, hp 18)~vortex"
 abilities = ["34", "9", "25", "4", "19", "6"]
 +++
 
@@ -34,12 +34,11 @@ hungrily from the center of a whirlpool._
 ::: statblock
 Challenge rating: 13
 Type: aberration
-blindsight: 60
 Alignment: Chaotic neutral
 Size: gargantuan
 Initiative: +3
 Perception: +23
-Senses: Darkvision 120 ft.
+Senses: Blindsight 60 ft., Darkvision 120 ft.
 Subtype: Aquatic
 Experience points: 25,600
 :::
@@ -51,11 +50,10 @@ Armor class: 28
 Touch: 5
 Flat-footed: 28
 AC modifiers: -1 Dex, +23 natural, -4 size
-Hit points: 184 (16d8+112)
+Hit points: 184 (16d8+112); [fast healing](ref/umr/fast-healing) 10
 Fort: +12
 Ref: +6
 Will: +14
-Fh: 10
 Immune: acid
 Resist: cold 20
 :::
@@ -64,12 +62,10 @@ Resist: cold 20
 
 ::: statblock
 Speed: 20 ft., swim 50 ft.
-F Swallow: present
 Melee: bite +20 (2d8+12/19-20 plus [grab](ref/umr/grab)), 2 claws +20 (2d6+12)
 Reach: 20
 Space: 20
-Spec Att: rending claws, vortex
-Swallow: 6d6 bludgeoning damage plus 6d6 acid damage, AC 21, hp 18
+Spec Att: fast swallow, rending claws, swallow whole (6d6 bludgeoning damage plus 6d6 acid damage, AC 21, hp 18), vortex
 :::
 
 ### Statistics

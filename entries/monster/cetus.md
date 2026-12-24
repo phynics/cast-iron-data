@@ -19,12 +19,12 @@ subtypes = ["aquatic", "water"]
 size = "colossal"
 alignment = "chaotic neutral"
 ac = "28/16/22"
-hp = "184~16d12+80"
+hp = "184 (16d12+80); regeneration 10 (petrification)"
 fortitude = "+17"
 reflex = "+15"
 will = "+14; -4 vs. petrification"
 melee = "bite +26 (6d6+27 plus grab)"
-special_attacks = "dispelling bite~impossible leap"
+special_attacks = "constrict (6d6+27)~dispelling bite~fast swallow~impossible leap~rake (2 claws +26, 4d6+18)~swallow whole (8d6+24 damage, AC 17, 20 hp)"
 special_qualities = "amphibious"
 abilities = ["46", "21", "20", "5", "18", "27"]
 +++
@@ -40,9 +40,8 @@ Size: colossal
 Type: dragon
 Initiative: +5
 Perception: +23
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 120 ft.
 Subtype: Aquatic, Water
-tremorsense: 120
 Experience points: 25,600
 :::
 
@@ -53,14 +52,13 @@ Armor class: 28
 Touch: 16
 Flat-footed: 22
 AC modifiers: +8 deflection, +5 Dex, +1 Dodge, +12 natural, -8 size
-Hit points: 184 (16d12+80)
+Hit points: 184 (16d12+80); [regeneration](ref/umr/regeneration) 10 (petrification)
 Fort: +17
 Ref: +15
 Will: +14; -4 vs. petrification
 Defensive abilities: ocean's aegis
 Dr: 5/-
 Immune: paralysis, sleep
-Regen: 10 (petrification)
 Sr: 24
 Weaknesses: vulnerable to petrification
 :::
@@ -69,14 +67,10 @@ Weaknesses: vulnerable to petrification
 
 ::: statblock
 Speed: 20 ft., swim 120 ft.
-Constrict: 6d6+27
-F Swallow: present
 Melee: bite +26 (6d6+27 plus [grab](ref/umr/grab))
-Rake: 2 claws +26, 4d6+18
 Reach: 30
 Space: 30
-Spec Att: dispelling bite, impossible leap
-Swallow: 8d6+24 damage, AC 17, 20 hp
+Spec Att: constrict (6d6+27), dispelling bite, fast swallow, impossible leap, rake (2 claws +26, 4d6+18), swallow whole (8d6+24 damage, AC 17, 20 hp)
 :::
 
 ::: statblock

@@ -18,12 +18,12 @@ subtypes = ["extraplanar", "herald"]
 size = "large"
 alignment = "neutral"
 ac = "31/13/27"
-hp = "147~18d10+48"
+hp = "147 (18d10+48); fast healing 10"
 fortitude = "+8"
 reflex = "+12"
 will = "+12"
 melee = "bite +27 (6d8+13 plus grab and 6d8 acid or electricity)"
-special_attacks = "lyre of building"
+special_attacks = "breath weapon (120-ft. line, 12d8 acid or electricity damage, Reflex DC 19 half, usable every 1d4 rounds)~constrict (6d8 plus 6d8 acid or electricity)~entrap (DC 19, 1d10 rounds, hardness 8, hp 20)~lyre of building"
 special_qualities = "always armed, change size, create soldiers, double damage against objects, emissary, integrated masterwork tools, master of crafting"
 abilities = ["29", "19", "-", "21", "18", "16"]
 +++
@@ -51,12 +51,11 @@ Armor class: 31
 Touch: 13
 Flat-footed: 27
 AC modifiers: +4 Dex, +18 natural, -1 size
-Hit points: 147 (18d10+48)
+Hit points: 147 (18d10+48); [fast healing](ref/umr/fast-healing) 10
 Fort: +8
 Ref: +12
 Will: +12
 Dr: 10/adamantine and magic
-Fh: 10
 Immune: acid, [construct traits](ref/umr/construct-traits)
 Resist: cold 30, fire 30
 Sr: 26
@@ -66,13 +65,10 @@ Sr: 26
 
 ::: statblock
 Speed: 40 ft., burrow 20 ft., climb 20 ft.
-Br Weap: 120-ft. line, 12d8 acid or electricity damage, Reflex DC 19 half, usable every 1d4 rounds
-Constrict: 6d8 plus 6d8 acid or electricity
-Entrap: DC 19, 1d10 rounds, [hardness](ref/umr/hardness) 8, hp 20
 Melee: bite +27 (6d8+13 plus [grab](ref/umr/grab) and 6d8 acid or electricity)
 Reach: 10
 Space: 10
-Spec Att: lyre of building
+Spec Att: breath weapon (120-ft. line, 12d8 acid or electricity damage, Reflex DC 19 half, usable every 1d4 rounds), constrict (6d8 plus 6d8 acid or electricity), entrap (DC 19, 1d10 rounds, [hardness](ref/umr/hardness) 8, hp 20), lyre of building
 :::
 
 ::: statblock

@@ -59,8 +59,7 @@ Defensive abilities: gaseous, natural invisibility
 Dr: 10/magic
 Immune: acid, [elemental](ref/subtype/elemental) traits
 Resist: cold 10, electricity 10, fire 10
-Vulner: sonic
-Weaknesses: vulnerability to magic wind
+Weaknesses: vulnerability to magic wind, vulnerability to sonic
 :::
 
 ### Offense

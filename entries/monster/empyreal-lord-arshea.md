@@ -18,12 +18,12 @@ subtypes = ["angel", "extraplanar", "good"]
 size = "medium"
 alignment = "neutral good"
 ac = "48/48/35"
-hp = "697~34d10+510"
+hp = "697 (34d10+510); regeneration 30 (deific or mythic)"
 fortitude = "+26"
 reflex = "+31"
 will = "+31; +4 vs. poison"
 melee = "+5 disruption holy merciful flail +54/+49/+44/+39 (1d8+33/19-20), 2 wings +44 (2d6+20), slam +44 (1d4+20)"
-special_attacks = "endless dance"
+special_attacks = "endless dance~pounce"
 special_qualities = "fulfillment, nomadic, seed of life, unlimited abandon, empyreal lord traits"
 abilities = ["40", "34", "41", "31", "34", "37"]
 +++
@@ -33,13 +33,12 @@ _Blue-gray wings extend over the jeweled bangles and gossamer veils of this andr
 ::: statblock
 Challenge rating: 29
 aura: primal aura (30 ft.), protective aura (20 ft.)
-blindsense: 60
 Initiative: +16
 Size: medium
 Alignment: Neutral good
 Type: outsider
 Perception: +49
-Senses: Darkvision 60 ft., Detect evil, Low-light vision, True seeing
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect evil, Low-light vision, True seeing
 Subtype: Angel, Extraplanar, Good
 Experience points: 6,553,600
 :::
@@ -51,14 +50,13 @@ Armor class: 48
 Touch: 48
 Flat-footed: 35
 AC modifiers: +12 Dex, +1 dodge, +12 insight, +13 sacred
-Hit points: 697 (34d10+510)
+Hit points: 697 (34d10+510); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +26
 Ref: +31
 Will: +31; +4 vs. poison
 Defensive abilities: adoration, flawless form, freedom's call
 Dr: 20/epic and evil
 Immune: ability damage, ability drain, acid, charm effects, cold, compulsion effects, daze, death effects, energy drain, petrification
-Regen: 30 (deific or mythic)
 Resist: electricity 30, fire 30
 Sr: 40
 :::
@@ -68,8 +66,7 @@ Sr: 40
 ::: statblock
 Speed: 60 ft., fly 120 ft. (good)
 Melee: +5 disruption holy merciful flail +54/+49/+44/+39 (1d8+33/19-20), 2 wings +44 (2d6+20), slam +44 (1d4+20)
-Pounce: present
-Spec Att: endless dance
+Spec Att: endless dance, pounce
 :::
 
 ::: statblock

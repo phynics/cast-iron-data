@@ -24,6 +24,7 @@ fortitude = "+9"
 reflex = "+13"
 will = "+14"
 melee = "bite +16 (1d8+7 plus grab and poison)"
+special_attacks = "constrict (1d8+7)"
 abilities = ["20", "16", "20", "17", "19", "17"]
 +++
 
@@ -58,7 +59,7 @@ Will: +14
 
 ::: statblock
 Speed: 20 ft., fly 60 ft. (good)
-Constrict: 1d8+7
+Spec Att: constrict (1d8+7)
 Melee: bite +16 (1d8+7 plus [grab](ref/umr/grab) and poison)
 Reach: 5
 Space: 10

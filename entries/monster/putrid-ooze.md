@@ -23,11 +23,11 @@ alignment = "neutral"
 ac = "7/7/7"
 hp = "172~15d8+105"
 fortitude = "+12"
-reflex = "+14"
+reflex = "+4"
 will = "+0"
 melee = "slam +20 (6d6+16 plus 2d6 acid and grab)"
 ranged = "splatter +8 (10d6 acid)"
-special_attacks = "putrid acid~splatter"
+special_attacks = "constrict (6d6+16 plus 2d6 acid)~putrid acid~splatter"
 abilities = ["32", "9", "24", "-", "1", "1"]
 +++
 
@@ -35,13 +35,13 @@ _Masses of carrion and debris break the inky surface of this enormous, undulatin
 
 ::: statblock
 Challenge rating: 11
-blindsight: 60
 Size: huge
 Initiative: -1
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 12,800
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -53,7 +53,7 @@ Flat-footed: 7
 AC modifiers: -1 Dex, -2 size
 Hit points: 172 (15d8+105)
 Fort: +12
-Ref: +14
+Ref: +4
 Will: +0
 Dr: 10/-
 Immune: [ooze traits](ref/umr/ooze-traits)
@@ -64,12 +64,11 @@ Resist: electricity 20, fire 20
 
 ::: statblock
 Speed: 30 ft., climb 20 ft., swim 30 ft.
-Constrict: 6d6+16 plus 2d6 acid
 Melee: slam +20 (6d6+16 plus 2d6 acid and [grab](ref/umr/grab))
 Ranged: splatter +8 (10d6 acid)
 Reach: 10
 Space: 15
-Spec Att: putrid acid, splatter
+Spec Att: constrict (6d6+16 plus 2d6 acid), putrid acid, splatter
 :::
 
 ### Statistics

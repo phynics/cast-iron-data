@@ -23,6 +23,7 @@ fortitude = "+1"
 reflex = "+6"
 will = "+5"
 melee = "rapier +8 (1d2-2/18-20)"
+special_attacks = "sneak attack +1d6"
 abilities = ["6", "17", "13", "11", "14", "18"]
 +++
 
@@ -60,7 +61,7 @@ Dr: 2/cold iron
 Speed: 20 ft., fly 50 ft. (good)
 Melee: rapier +8 (1d2-2/18-20)
 Reach: 0
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 Space: 1
 :::
 

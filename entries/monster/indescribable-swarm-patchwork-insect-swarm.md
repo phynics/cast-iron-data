@@ -23,6 +23,7 @@ fortitude = "+3"
 reflex = "-1"
 will = "+1"
 melee = "swarm (1d6)"
+special_attacks = "distraction (DC 11)"
 special_qualities = "indescribable swarm (DC 11)"
 abilities = ["3", "9", "11", "-", "12", "4"]
 +++
@@ -61,7 +62,7 @@ Immune: mind-affecting effects, weapon damage
 
 ::: statblock
 Speed: 20 ft., burrow 20 ft.
-Distraction: 11
+Spec Att: distraction (DC 11)
 Melee: swarm (1d6)
 Reach: 0
 Space: 10

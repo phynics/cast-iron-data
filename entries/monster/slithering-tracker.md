@@ -23,6 +23,7 @@ fortitude = "+7"
 reflex = "+5"
 will = "+1"
 melee = "2 slams +7 (1d6+3 plus grab and paralysis)"
+special_attacks = "blood drain (1d2 Constitution)~grab (Colossal)"
 special_qualities = "transparent"
 abilities = ["16", "18", "23", "11", "10", "1"]
 +++
@@ -32,13 +33,13 @@ attack._
 
 ::: statblock
 Challenge rating: 4
-blindsense: 60
 Initiative: +4
 Alignment: Neutral
 Type: ooze
 Perception: +7
 Size: small
 Experience points: 1,200
+Senses: Blindsense 60 ft.
 :::
 
 ### Defense
@@ -59,8 +60,7 @@ Immune: mind-affecting effects, [ooze traits](ref/umr/ooze-traits)
 
 ::: statblock
 Speed: 10 ft., climb 10 ft.
-B Drain: 1d2 Constitution
-Grab: Colossal
+Spec Att: blood drain (1d2 Constitution), grab (Colossal)
 Melee: 2 slams +7 (1d6+3 plus grab and paralysis)
 :::
 

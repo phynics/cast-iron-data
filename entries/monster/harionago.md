@@ -23,7 +23,7 @@ fortitude = "+10"
 reflex = "+9"
 will = "+12"
 melee = "2 claws +15 (1d6+4/19-20 plus paralysis), 4 hair barbs +12 (1d6+2/19-20 plus bleed)"
-special_attacks = "infectious laughter"
+special_attacks = "bleed (5)~infectious laughter~paralysis (1d4+1 rounds, DC 23)"
 abilities = ["19", "20", "-", "15", "17", "22"]
 +++
 
@@ -52,7 +52,7 @@ Hit points: 147 (14d8+84)
 Fort: +10
 Ref: +9
 Will: +12
-Chan Res: +2
+Defensive abilities: channel resistance +2
 Dr: 10/magic
 Immune: [undead traits](ref/umr/undead-traits)
 :::
@@ -61,13 +61,11 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 5
 Melee: 2 claws +15 (1d6+4/19-20 plus paralysis), 4 hair barbs +12 (1d6+2/19-20 plus bleed)
-Paralysis: 1d4+1 rounds, DC 23
 Reach: 5
 Reach P: 10 ft. with hair barbs
 Space: 5
-Spec Att: infectious laughter
+Spec Att: bleed (5), infectious laughter, paralysis (1d4+1 rounds, DC 23)
 :::
 
 ::: statblock

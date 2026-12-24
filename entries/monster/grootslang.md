@@ -26,7 +26,7 @@ fortitude = "+20"
 reflex = "+16"
 will = "+12"
 melee = "bite +30 (4d8+13/19-20), 2 stomps +27 (2d6+6), tail slap +27 (2d6+6)"
-special_attacks = "impaling bite~thunderous stomp (DC 28)"
+special_attacks = "impaling bite~thunderous stomp (DC 28)~trample (2d6+19, DC 33)"
 special_qualities = "aquatic elusion, hold breath"
 abilities = ["36", "19", "26", "15", "20", "15"]
 +++
@@ -67,8 +67,7 @@ Speed: 40 ft., swim 30 ft.
 Melee: bite +30 (4d8+13/19-20), 2 stomps +27 (2d6+6), tail slap +27 (2d6+6)
 Reach: 20
 Space: 20
-Spec Att: impaling bite, thunderous stomp (DC 28)
-Trample: 2d6+19, DC 33
+Spec Att: impaling bite, thunderous stomp (DC 28), trample (2d6+19, DC 33)
 :::
 
 ### Statistics

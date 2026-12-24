@@ -63,11 +63,10 @@ Immune: cold, electricity, fire
 ### Offense
 
 ::: statblock
-Speed: 35 ft., (50 ft. without armor)
+Speed: 35 ft. (50 ft. without armor); _[air walk](ref/spell/air-walk)_
 Melee: mwk longsword +27/+22/+17 (4d6+22/17-20) or 2 slams +26 (2d6+15)
 Ranged: mwk spear +12/+7/+2 (4d6+15/×3)
 Reach: 20
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 20
 Spec Att: command giants, runes, spark shower
 :::

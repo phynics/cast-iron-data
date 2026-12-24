@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+4"
 will = "+7"
 melee = "slam +10 (1d6+9 plus grab)"
-special_attacks = "muddy cloud"
+special_attacks = "blood drain (1d2 Constitution)~constrict (1d6+9)~muddy cloud"
 special_qualities = "amphibious, compression"
 abilities = ["22", "15", "18", "6", "15", "9"]
 +++
@@ -34,12 +34,11 @@ _The pink, fleshy underside of this flat, aquatic creature features a large circ
 ::: statblock
 Challenge rating: 5
 Type: aberration
-blindsense: 30
 Initiative: +6
 Size: large
 Alignment: Neutral
 Perception: +12
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Aquatic
 Experience points: 1,600
 :::
@@ -61,12 +60,10 @@ Will: +7
 
 ::: statblock
 Speed: 10 ft., swim 40 ft.
-B Drain: 1d2 Constitution
-Constrict: 1d6+9
 Melee: slam +10 (1d6+9 plus [grab](ref/umr/grab))
 Reach: 5
 Space: 10
-Spec Att: muddy cloud
+Spec Att: blood drain (1d2 Constitution), constrict (1d6+9), muddy cloud
 :::
 
 ### Statistics

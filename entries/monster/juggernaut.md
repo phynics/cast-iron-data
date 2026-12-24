@@ -18,12 +18,12 @@ creature_type = "construct"
 size = "gargantuan"
 alignment = "neutral"
 ac = "26/6/26"
-hp = "142~15d10+60"
+hp = "142 (15d10+60); fast healing 5"
 fortitude = "+5"
 reflex = "+5"
 will = "+9"
 melee = "slam +24 (4d6+19 plus wounding)"
-special_attacks = "soul-powered~vicious"
+special_attacks = "soul-powered~vicious trample (8d6+38 plus wounding, DC 30)"
 special_qualities = "keyed domains (Death, War), shrine"
 abilities = ["36", "11", "-", "-", "18", "1"]
 +++
@@ -48,12 +48,11 @@ Armor class: 26
 Touch: 6
 Flat-footed: 26
 AC modifiers: +20 natural, -4 size
-Hit points: 142 (15d10+60)
+Hit points: 142 (15d10+60); [fast healing](ref/umr/fast-healing) 5
 Fort: +5
 Ref: +5
 Will: +9
 Dr: 10/adamantine
-Fh: 5
 Immune: [construct traits](ref/umr/construct-traits)
 Sr: 22
 Weaknesses: faith-bound
@@ -66,8 +65,7 @@ Speed: 30 ft.
 Melee: slam +24 (4d6+19 plus wounding)
 Reach: 5
 Space: 20
-Spec Att: soul-powered, vicious
-Trample: 8d6+38 plus wounding, DC 30
+Spec Att: soul-powered, vicious trample (8d6+38 plus wounding, DC 30)
 :::
 
 ::: statblock

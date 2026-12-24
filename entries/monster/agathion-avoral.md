@@ -41,7 +41,7 @@ Size: medium
 Alignment: Neutral good
 Type: outsider
 Perception: +23
-Senses: Darkvision 60 ft., Detect magic, Low-light vision, True seeing
+Senses: Darkvision 60 ft., Detect magic, Low-light vision, See invisibility, True seeing
 Subtype: Agathion, Extraplanar, Good
 Experience points: 6,400
 :::
@@ -89,7 +89,7 @@ Combat maneuver defense: 29
 Feats: Dodge, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (magic missile), Flyby Attack, Weapon Finesse, Weapon Focus (claw)
 Skills: Bluff +10, Diplomacy +7, Fly +22, Handle Animal +9, Intimidate +15, Knowledge (any one) +14, Perception +23, Ride +7, Sense Motive +15, Spellcraft +11, Stealth +18
 Racial Modifiers: +8 Perception
-Languages: xCe, Draconic, Infernal; _speak with animals, truespeech_
+Languages: Celestial, Draconic, Infernal; _speak with animals, truespeech_
 Special qualities: [lay on hands](ref/ability/lay-on-hands) (4d6, 7/day, as a 9th-level paladin)
 :::
 

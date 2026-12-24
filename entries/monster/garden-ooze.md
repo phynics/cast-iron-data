@@ -33,13 +33,13 @@ independently from its sickly host._
 
 ::: statblock
 Challenge rating: 2
-blindsight: 60
 Initiative: +3
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Size: small
 Experience points: 600
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

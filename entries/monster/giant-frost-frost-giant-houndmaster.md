@@ -25,7 +25,7 @@ reflex = "+10"
 will = "+18"
 melee = "+1 greataxe +27/+22/+17/+12 (3d6+14/×3)"
 ranged = "rock +16 (1d8+13)"
-special_attacks = "snowcaster~wild shape 3/day"
+special_attacks = "rock throwing (120 ft.)~snowcaster~wild shape 3/day"
 special_qualities = "arctic native, icewalking, nature bond (animal companion), nature sense, wild empathy +12"
 abilities = ["28", "10", "20", "13", "23", "14"]
 +++
@@ -56,8 +56,8 @@ Fort: +22
 Ref: +10
 Will: +18
 Immune: cold, dazzled
-Rock Ct: present
-Vulner: fire
+Defensive abilities: rock catching
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -67,9 +67,8 @@ Speed: 30 ft.
 Melee: +1 greataxe +27/+22/+17/+12 (3d6+14/×3)
 Ranged: rock +16 (1d8+13)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: snowcaster, wild shape 3/day
+Spec Att: rock throwing (120 ft.), snowcaster, wild shape 3/day
 :::
 
 ::: statblock

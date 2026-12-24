@@ -24,7 +24,7 @@ fortitude = "+23"
 reflex = "+10"
 will = "+7"
 melee = "bite +25 (4d6+11 plus grab), tail slap +20 (4d6+5)"
-special_attacks = "watery grave"
+special_attacks = "capsize~swallow whole (4d6 acid damage, AC 24, 29 hp)~watery grave"
 special_qualities = "deep sea denizen, hibernate, hibernation of ages"
 abilities = ["32", "5", "27", "3", "7", "12"]
 +++
@@ -63,12 +63,10 @@ Will: +7
 
 ::: statblock
 Speed: 0 ft., swim 120 ft.
-Capsize: present
 Melee: bite +25 (4d6+11 plus [grab](ref/umr/grab)), tail slap +20 (4d6+5)
 Reach: 20
 Space: 150
-Spec Att: watery grave
-Swallow: 4d6 acid damage, AC 24, 29 hp
+Spec Att: capsize, swallow whole (4d6 acid damage, AC 24, 29 hp), watery grave
 :::
 
 ### Statistics

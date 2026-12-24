@@ -21,12 +21,12 @@ creature_type = "aberration"
 size = "huge"
 alignment = "chaotic evil"
 ac = "36/9/35"
-hp = "362~25d8+250"
+hp = "362 (25d8+250); regeneration 15 (fire)"
 fortitude = "+18"
 reflex = "+9"
 will = "+25; +8 vs. divination and mind-affecting"
 melee = "2 claws +32 (2d6+16/19-20), 6 tentacles +27 (1d8+8/19-20 plus grab)"
-special_attacks = "overwhelming mind"
+special_attacks = "constrict (1d8+8)~overwhelming mind"
 special_qualities = "compression, limited starflight, no breath"
 abilities = ["42", "13", "30", "23", "29", "24"]
 +++
@@ -38,12 +38,11 @@ writhing mass of tentacles._
 Challenge rating: 20
 Type: aberration
 aura: [frightful presence](ref/umr/frightful-presence) (150 ft., DC 29)
-blindsight: 30
 Alignment: Chaotic evil
 Size: huge
 Initiative: +5
 Perception: +37
-Senses: Darkvision 60 ft.
+Senses: Blindsight 30 ft., Darkvision 60 ft.
 Experience points: 307,200
 :::
 
@@ -54,13 +53,12 @@ Armor class: 36
 Touch: 9
 Flat-footed: 35
 AC modifiers: +1 Dex, +27 natural, -2 size
-Hit points: 362 (25d8+250)
+Hit points: 362 (25d8+250); [regeneration](ref/umr/regeneration) 15 (fire)
 Fort: +18
 Ref: +9
 Will: +25; +8 vs. divination and mind-affecting
 Defensive abilities: immortality, overwhelming mind
 Immune: cold, disease, poison
-Regen: 15 (fire)
 Sr: 31
 :::
 
@@ -68,11 +66,10 @@ Sr: 31
 
 ::: statblock
 Speed: 40 ft., swim 40 ft., fly 60 ft. (average)
-Constrict: 1d8+8
 Melee: 2 claws +32 (2d6+16/19-20), 6 tentacles +27 (1d8+8/19-20 plus [grab](ref/umr/grab))
 Reach: 30
 Space: 15
-Spec Att: overwhelming mind
+Spec Att: constrict (1d8+8), overwhelming mind
 :::
 
 ::: statblock

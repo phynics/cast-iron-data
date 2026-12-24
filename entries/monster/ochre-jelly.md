@@ -23,6 +23,7 @@ fortitude = "+8"
 reflex = "-3"
 will = "-3"
 melee = "slam +5 (2d4+3 plus 1d4 acid and grab)"
+special_attacks = "constrict (2d4+3 plus 1d4 acid)"
 abilities = ["14", "1", "22", "-", "1", "1"]
 +++
 
@@ -31,13 +32,13 @@ slow approach._
 
 ::: statblock
 Challenge rating: 5
-blindsight: 60
 Initiative: -5
 Size: large
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 1,600
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -59,7 +60,7 @@ Immune: electricity, mind-affecting effects, [ooze traits](ref/umr/ooze-traits),
 
 ::: statblock
 Speed: 10 ft., climb 10 ft.
-Constrict: 2d4+3 plus 1d4 acid
+Spec Att: constrict (2d4+3 plus 1d4 acid)
 Melee: slam +5 (2d4+3 plus 1d4 acid and [grab](ref/umr/grab))
 Reach: 5
 Space: 10

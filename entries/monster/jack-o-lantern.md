@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "-2"
 will = "+2"
 melee = "bite +3 (1d6+2), slam +3 (1d4+2 plus strangling entangle)"
-special_attacks = "explode~strangling ensnare (DC 14)"
+special_attacks = "breath weapon (20-ft. cone, 1d10 fire, Reflex DC 12 half, usable every 1d4 rounds)~explode~strangling ensnare (DC 14)"
 special_qualities = "pumpkin form"
 abilities = ["15", "7", "12", "2", "14", "7"]
 +++
@@ -38,9 +38,8 @@ Initiative: -2
 Size: medium
 Alignment: Neutral evil
 Perception: +7
-Senses: Low-light vision
+Senses: Low-light vision, Tremorsense 30 ft.
 Type: plant
-tremorsense: 30
 Experience points: 400
 :::
 
@@ -63,12 +62,11 @@ Resist: fire 15
 
 ::: statblock
 Speed: 15 ft.
-Br Weap: 20-ft. cone, 1d10 fire, Reflex DC 12 half, usable every 1d4 rounds
 Melee: bite +3 (1d6+2), slam +3 (1d4+2 plus strangling entangle)
 Reach: 5
 Reach P: 10 ft. with slam
 Space: 5
-Spec Att: explode, strangling ensnare (DC 14)
+Spec Att: breath weapon (20-ft. cone, 1d10 fire, Reflex DC 12 half, usable every 1d4 rounds), explode, strangling ensnare (DC 14)
 :::
 
 ### Statistics

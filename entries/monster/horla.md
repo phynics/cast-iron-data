@@ -24,7 +24,7 @@ fortitude = "+8"
 reflex = "+8"
 will = "+11"
 melee = "3 tentacles +15 (1d4+2)"
-special_attacks = "command somnambulist~ennui"
+special_attacks = "command somnambulist~ennui~sneak attack +2d6"
 abilities = ["14", "20", "21", "13", "18", "19"]
 +++
 
@@ -63,8 +63,7 @@ Immune: fear, fire, poison, sleep
 ::: statblock
 Speed: fly 30 ft. (good)
 Melee: 3 tentacles +15 (1d4+2)
-Sneak: +2d6
-Spec Att: command somnambulist, ennui
+Spec Att: command somnambulist, ennui, sneak attack +2d6
 :::
 
 ::: statblock

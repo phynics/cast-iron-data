@@ -24,7 +24,7 @@ fortitude = "+21"
 reflex = "+14"
 will = "+23; +4 vs. psychic spells"
 melee = "bite +33 (4d6+18), 2 claws +32 (2d8+12), 2 wings +30 (2d6+6), tail slap +30 (2d8+18)"
-special_attacks = "crush~staggering breath~tail sweep"
+special_attacks = "breath weapon (120-ft. line, DC 29, 20d6 damage)~crush~staggering breath~tail sweep"
 special_qualities = "change shape"
 abilities = ["35", "10", "24", "25", "24", "20"]
 +++
@@ -37,7 +37,7 @@ Size: gargantuan
 Initiative: +4
 Alignment: Neutral
 Perception: +34
-Senses: Dragon senses
+Senses: Dragon senses, See invisibility
 Senses: See invisibility
 Subtype: Extraplanar
 Experience points: 153,600
@@ -64,12 +64,11 @@ Sr: 30
 
 ::: statblock
 Speed: 40 ft., fly 250 ft. (clumsy)
-Br Weap: 120-ft. line, DC 29, 20d6 damage
 Melee: bite +33 (4d6+18), 2 claws +32 (2d8+12), 2 wings +30 (2d6+6), tail slap +30 (2d8+18)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: crush, staggering breath, tail sweep
+Spec Att: breath weapon (120-ft. line, DC 29, 20d6 damage), crush, staggering breath, tail sweep
 :::
 
 ::: statblock

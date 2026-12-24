@@ -23,7 +23,7 @@ fortitude = "+10"
 reflex = "+13"
 will = "+6"
 melee = "2 claws +16 (1d4+2), bite +16 (1d6+2)"
-special_attacks = "dweomer leap"
+special_attacks = "dweomer leap~pounce~rake (2 claws +11, 1d4+2)"
 special_qualities = "spell link"
 abilities = ["15", "23", "16", "13", "16", "16"]
 +++
@@ -59,9 +59,7 @@ Sr: 19
 ::: statblock
 Speed: 40 ft.
 Melee: 2 claws +16 (1d4+2), bite +16 (1d6+2)
-Pounce: present
-Rake: 2 claws +11, 1d4+2
-Spec Att: dweomer leap
+Spec Att: dweomer leap, pounce, rake (2 claws +11, 1d4+2)
 :::
 
 ::: statblock

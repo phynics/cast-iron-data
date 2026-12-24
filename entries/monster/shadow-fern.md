@@ -18,11 +18,12 @@ creature_type = "plant"
 size = "medium"
 alignment = "neutral"
 ac = "17/11/16"
-hp = "39~6d8+12"
+hp = "39 (6d8+12); fast healing 2"
 fortitude = "+7"
 reflex = "+3"
 will = "+4"
 melee = "2 slams +8 (1d6+4)"
+special_attacks = "poison~spore cloud"
 abilities = ["18", "13", "14", "-", "15", "2"]
 +++
 
@@ -46,11 +47,10 @@ Armor class: 17
 Touch: 11
 Flat-footed: 16
 AC modifiers: +1 Dex, +6 natural
-Hit points: 39 (6d8+12)
+Hit points: 39 (6d8+12); [fast healing](ref/umr/fast-healing) 2
 Fort: +7
 Ref: +3
 Will: +4
-Fh: 2
 Immune: cold, [plant traits](ref/umr/plant-traits)
 Resist: acid 5, electricity 5, fire 5
 Weaknesses: vulnerable to light
@@ -61,6 +61,7 @@ Weaknesses: vulnerable to light
 ::: statblock
 Speed: 10 ft.
 Melee: 2 slams +8 (1d6+4)
+Spec Att: poison, spore cloud
 :::
 
 ### Statistics

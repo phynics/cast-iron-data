@@ -23,7 +23,7 @@ fortitude = "+27"
 reflex = "+21"
 will = "+24; +8 vs. mind-affecting, second save"
 melee = "+3 axiomatic tetsubo +40/+40/+35/+30/+25 (6d8+30/19-20 ×5) or 3 slams +37 (2d8+27)"
-special_attacks = "devastator"
+special_attacks = "devastator~mythic power (9/day, surge +1d10)~rock throwing (120 ft.)~trample (4d8+27, DC 39)"
 special_qualities = "powerful blows (slam)"
 abilities = ["47", "34", "35", "27", "28", "34"]
 +++
@@ -57,25 +57,20 @@ Hit points: 545 (26d10+402)
 Fort: +27
 Ref: +21
 Will: +24; +8 vs. mind-affecting, second save
-Defensive abilities: iron resilience
+Defensive abilities: fortification (50%), iron resilience, unstoppable
 Dr: 20/epic
-Fortif: 50
 Immune: aging, daze, death effects, disease, divinations, stagger, stun
 Sr: 39
-Unstop: present
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 90 ft.
-M Power: 9/day, surge +1d10
 Melee: +3 axiomatic tetsubo +40/+40/+35/+30/+25 (6d8+30/19-20 ×5) or 3 slams +37 (2d8+27)
 Reach: 30
-Rock Th: 120 ft.
 Space: 30
-Spec Att: devastator
-Trample: 4d8+27, DC 39
+Spec Att: devastator, mythic power (9/day, surge +1d10), rock throwing (120 ft.), trample (4d8+27, DC 39)
 :::
 
 ::: statblock

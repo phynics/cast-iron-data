@@ -19,7 +19,7 @@ subtypes = ["good", "incorporeal", "lawful", "native"]
 size = "medium"
 alignment = "lawful good"
 ac = "17/17/14"
-hp = "39~6d10+6"
+hp = "39 (6d10+6); regeneration 1 (in statua)"
 fortitude = "+3"
 reflex = "+7"
 will = "+4"
@@ -51,11 +51,10 @@ Armor class: 17
 Touch: 17
 Flat-footed: 14
 AC modifiers: +2 deflection, +3 Dex, +2 size
-Hit points: 39 (6d10+6)
+Hit points: 39 (6d10+6); [regeneration](ref/umr/regeneration) 1 (in statua)
 Fort: +3
 Ref: +7
 Will: +4
-Regen: 1 (in statua)
 :::
 
 ### Offense

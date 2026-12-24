@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+6"
 will = "+4"
 melee = "2 slams +18 (2d6+7 plus grab)"
-special_attacks = "clutching sands~sand blast"
+special_attacks = "clutching sands~constrict (2d6+10)~sand blast"
 special_qualities = "compression"
 abilities = ["24", "15", "-", "-", "10", "1"]
 +++
@@ -53,21 +53,20 @@ Hit points: 96 (12d10+30)
 Fort: +4
 Ref: +6
 Will: +4
-Amorph: present
+Defensive abilities: amorphous
 Dr: 10/bludgeoning
 Immune: [construct traits](ref/umr/construct-traits), magic
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Constrict: 2d6+10
 Melee: 2 slams +18 (2d6+7 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: clutching sands, sand blast
+Spec Att: clutching sands, constrict (2d6+10), sand blast
 :::
 
 ### Statistics

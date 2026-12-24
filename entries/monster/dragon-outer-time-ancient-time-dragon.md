@@ -23,7 +23,7 @@ fortitude = "+24"
 reflex = "+17"
 will = "+21"
 melee = "bite +38 (4d6+21), 2 claws +38 (2d8+14/19-20), 2 wings +35 (2d6+7), tail slap +35 (2d8+21)"
-special_attacks = "crush~second chance~shifting breath (5 rounds)~tail sweep"
+special_attacks = "breath weapon (60-ft. cone, 20d10 electricity, DC 32)~crush~second chance~shifting breath (5 rounds)~tail sweep"
 special_qualities = "immortal, no breath, read the threads, starflight"
 abilities = ["38", "11", "28", "23", "22", "23"]
 +++
@@ -60,12 +60,11 @@ Sr: 31
 
 ::: statblock
 Speed: 50 ft., fly 250 ft. (clumsy)
-Br Weap: 60-ft. cone, 20d10 electricity, DC 32
 Melee: bite +38 (4d6+21), 2 claws +38 (2d8+14/19-20), 2 wings +35 (2d6+7), tail slap +35 (2d8+21)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: crush, second chance, shifting breath (5 rounds), tail sweep
+Spec Att: breath weapon (60-ft. cone, 20d10 electricity, DC 32), crush, second chance, shifting breath (5 rounds), tail sweep
 :::
 
 ::: statblock

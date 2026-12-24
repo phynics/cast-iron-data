@@ -34,13 +34,12 @@ _A hideous, pale, worm-like head pushes violently up and out of a corpulent man'
 
 ::: statblock
 Challenge rating: 3
-blindsense: 30
 Alignment: Chaotic evil
 Initiative: -1
 Size: medium
 Type: outsider
 Perception: +8
-Senses: Darkvision 60 ft., Scent
+Senses: Blindsense 30 ft., Darkvision 60 ft., Scent
 Subtype: Chaotic, Demon, Evil, Extraplanar
 Experience points: 800
 :::

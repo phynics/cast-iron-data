@@ -18,7 +18,7 @@ creature_type = "fey"
 size = "medium"
 alignment = "neutral evil"
 ac = "27/21/16"
-hp = "168~16d6+112"
+hp = "168 (16d6+112); fast healing 10"
 fortitude = "+14"
 reflex = "+21"
 will = "+16"
@@ -34,13 +34,12 @@ between her hands._
 ::: statblock
 Challenge rating: 12
 aura: banelight (60 ft.)
-blindsight: 60
 Type: fey
 Initiative: +15
 Size: medium
 Alignment: Neutral evil
 Perception: +25
-Senses: Low-light vision
+Senses: Blindsight 60 ft., Low-light vision
 Experience points: 19,200
 :::
 
@@ -51,12 +50,11 @@ Armor class: 27
 Touch: 21
 Flat-footed: 16
 AC modifiers: +11 Dex, +6 natural
-Hit points: 168 (16d6+112)
+Hit points: 168 (16d6+112); [fast healing](ref/umr/fast-healing) 10
 Fort: +14
 Ref: +21
 Will: +16
 Dr: 10/cold iron
-Fh: 10
 Immune: magic
 Weaknesses: susceptible to darkness
 :::

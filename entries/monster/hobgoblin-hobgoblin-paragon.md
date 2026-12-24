@@ -59,7 +59,7 @@ Fort: +13
 Ref: +13
 Will: +11; +2 vs. enchantments
 Immune: disease, poison
-Improved evasion: present
+Defensive abilities: improved evasion
 :::
 
 ### Offense

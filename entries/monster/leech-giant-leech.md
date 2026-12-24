@@ -34,12 +34,11 @@ teeth._
 
 ::: statblock
 Challenge rating: 2
-blindsight: 30
 Initiative: +1
 Size: medium
 Alignment: Neutral
 Perception: +0
-Senses: Scent
+Senses: Blindsight 30 ft., Scent
 Subtype: Aquatic
 Type: vermin
 Experience points: 600

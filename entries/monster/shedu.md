@@ -18,11 +18,12 @@ creature_type = "magical beast"
 size = "large"
 alignment = "lawful good"
 ac = "24/16/23"
-hp = "115~11d10+55"
+hp = "115 (11d10+55); fast healing 5"
 fortitude = "+12"
 reflex = "+14"
 will = "+11"
 melee = "gore +17 (2d8+7/19-20), 2 hooves +12 (1d6+3), 2 wings +12 (1d6+3)"
+special_attacks = "trample (2d6+10, DC 22)"
 abilities = ["24", "13", "20", "19", "22", "19"]
 +++
 
@@ -47,13 +48,12 @@ Armor class: 24
 Touch: 16
 Flat-footed: 23
 AC modifiers: +1 Dex, +6 insight, +8 natural, -1 size
-Hit points: 115 (11d10+55)
+Hit points: 115 (11d10+55); [fast healing](ref/umr/fast-healing) 5
 Fort: +12
 Ref: +14
 Will: +11
 Defensive abilities: prescience
 Dr: 10/evil
-Fh: 5
 Resist: electricity 10, fire 10
 Sr: 20
 :::
@@ -65,7 +65,7 @@ Speed: 30 ft., fly 60 ft. (good)
 Melee: gore +17 (2d8+7/19-20), 2 hooves +12 (1d6+3), 2 wings +12 (1d6+3)
 Reach: 5
 Space: 10
-Trample: 2d6+10, DC 22
+Spec Att: trample (2d6+10, DC 22)
 :::
 
 ::: statblock

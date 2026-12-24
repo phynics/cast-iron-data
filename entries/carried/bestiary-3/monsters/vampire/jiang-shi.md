@@ -17,7 +17,7 @@ subtypes = ["augmented humanoid"]
 size = "medium"
 alignment = "lawful evil"
 ac = "25, touch 22, flat-footed 18 (+6 Dex, +1 dodge, +3 natural, +1 monk, +4 Wis)"
-hp = "51 (5d8++25); fast healing 5"
+hp = "51 (5d8+25); fast healing 5"
 fortitude = "+8"
 reflex = "+11"
 will = "+9; +2 vs. enchantment"
@@ -38,7 +38,7 @@ Class Levels: monk 5
 Init: +10
 Senses: [blindsight](ref/rule/blindsight-and-blindsense) 60 ft. (breathing creatures only), [darkvision](ref/rule/darkvision) 60 ft.; Perception +22
 AC: 25, touch 22, flat-footed 18 (+6 Dex, +1 dodge, +3 natural, +1 monk, +4 Wis)
-hp: 51 (5d8++25); [fast healing](ref/umr/fast-healing) 5
+hp: 51 (5d8+25); [fast healing](ref/umr/fast-healing) 5
 Fort: +8
 Ref: +11
 Will: +9; +2 vs. enchantment

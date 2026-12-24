@@ -18,12 +18,12 @@ subtypes = ["daemon", "evil", "extraplanar"]
 size = "medium"
 alignment = "neutral evil"
 ac = "46/35/37"
-hp = "676~33d10+495"
+hp = "676 (33d10+495); regeneration 20 (deific or mythic)"
 fortitude = "+30"
 reflex = "+31"
 will = "+32"
 melee = "Lamentation of the Faithless +58/+58/+53/+48/+43 (2d6+36/17-20), 2 wings +46 (1d6+9 plus energy drain)"
-special_attacks = "eruptive arrival~fury of the forsaken"
+special_attacks = "energy drain (1 level, DC 36)~eruptive arrival~fury of the forsaken"
 special_qualities = "corrupted flames, Horseman traits, warmonger"
 abilities = ["46", "29", "40", "29", "30", "31"]
 +++
@@ -51,14 +51,13 @@ Armor class: 46
 Touch: 35
 Flat-footed: 37
 AC modifiers: +4 deflection, +9 Dex, +11 natural, +12 profane
-Hit points: 676 (33d10+495)
+Hit points: 676 (33d10+495); [regeneration](ref/umr/regeneration) 20 (deific or mythic)
 Fort: +30
 Ref: +31
 Will: +32
 Defensive abilities: apocalyptic resurrection, fire shield (warm shield), _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, acid, charm effects, compulsion effects, death effects, disease, energy drain, petrification, poison
-Regen: 20 (deific or mythic)
 Resist: cold 30, electricity 30, fire 30
 Sr: 39
 :::
@@ -67,9 +66,8 @@ Sr: 39
 
 ::: statblock
 Speed: 40 ft., fly 60 ft. (good)
-E Drain: 1 level, DC 36
 Melee: Lamentation of the Faithless +58/+58/+53/+48/+43 (2d6+36/17-20), 2 wings +46 (1d6+9 plus energy drain)
-Spec Att: eruptive arrival, fury of the forsaken
+Spec Att: energy drain (1 level, DC 36), eruptive arrival, fury of the forsaken
 :::
 
 ::: statblock

@@ -55,7 +55,7 @@ Hit points: 115 (11d8+66)
 Fort: +9
 Ref: +7
 Will: +11
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Immune: [undead traits](ref/umr/undead-traits)
 :::
 

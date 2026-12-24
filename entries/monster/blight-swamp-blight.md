@@ -19,7 +19,7 @@ subtypes = ["aquatic", "blight"]
 size = "medium"
 alignment = "lawful evil"
 ac = "32/20/22"
-hp = "275~19d8+190"
+hp = "275 (19d8+190); fast healing 15"
 fortitude = "+18"
 reflex = "+18"
 will = "+14"
@@ -35,7 +35,6 @@ five tentacles tipped with stingers._
 ::: statblock
 Challenge rating: 17
 aura: mosquitoes (10 ft., DC 26)
-blindsight: 120
 Initiative: +14
 Alignment: Lawful evil
 Size: medium
@@ -43,6 +42,7 @@ Type: ooze
 Perception: +25
 Subtype: Aquatic, Blight
 Experience points: 102,400
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense
@@ -52,12 +52,11 @@ Armor class: 32
 Touch: 20
 Flat-footed: 22
 AC modifiers: +10 Dex, +12 natural
-Hit points: 275 (19d8+190)
+Hit points: 275 (19d8+190); [fast healing](ref/umr/fast-healing) 15
 Fort: +18
 Ref: +18
 Will: +14
 Defensive abilities: rejuvenation
-Fh: 15
 Immune: acid, [ooze traits](ref/umr/ooze-traits)
 :::
 

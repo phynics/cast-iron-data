@@ -26,7 +26,7 @@ fortitude = "+3"
 reflex = "+9"
 will = "+4"
 melee = "mwk dagger +9 (1d3+2/19-20)"
-special_attacks = "frightening gaze~vault"
+special_attacks = "breath weapon (15-ft. cone, 2d6 fire damage, Reflex DC 14 half, usable every 2d4 rounds)~frightening gaze~vault~sneak attack +1d6"
 abilities = ["15", "21", "14", "10", "10", "13"]
 +++
 
@@ -61,10 +61,8 @@ Will: +4
 
 ::: statblock
 Speed: 40 ft.
-Br Weap: 15-ft. cone, 2d6 fire damage, Reflex DC 14 half, usable every 2d4 rounds
 Melee: mwk dagger +9 (1d3+2/19-20)
-Sneak: +1d6
-Spec Att: frightening gaze, vault
+Spec Att: breath weapon (15-ft. cone, 2d6 fire damage, Reflex DC 14 half, usable every 2d4 rounds), frightening gaze, vault, sneak attack +1d6
 :::
 
 ::: statblock

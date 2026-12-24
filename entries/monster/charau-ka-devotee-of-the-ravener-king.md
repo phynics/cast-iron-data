@@ -18,13 +18,13 @@ subtypes = ["charau-ka"]
 size = "small"
 alignment = "chaotic evil"
 ac = "22/14/20"
-hp = "65~3d8+5d8+29~8"
+hp = "65 (8 HD; 3d8+5d8+29)"
 fortitude = "+8"
 reflex = "+6"
 will = "+8"
 melee = "+1 spear +8 (1d6+2/×3), bite +2 (1d3+1)"
 ranged = "rock +9 (1d4+1, 19-20)"
-special_attacks = "shrieking frenzy~thrown-weapon mastery"
+special_attacks = "channel negative energy (6/day, DC 15, 3d6)~shrieking frenzy~thrown-weapon mastery"
 abilities = ["13", "15", "16", "8", "16", "16"]
 +++
 
@@ -52,7 +52,7 @@ Armor class: 22
 Touch: 14
 Flat-footed: 20
 AC modifiers: +5 armor, +1 deflection, +2 Dex, +3 natural, +1 size
-Hit points: 65 (3d8+5d8+29\~8)
+Hit points: 65 (8 HD; 3d8+5d8+29)
 Fort: +8
 Ref: +6
 Will: +8
@@ -62,10 +62,9 @@ Will: +8
 
 ::: statblock
 Speed: 20 ft., climb 30 ft.
-Ch N En: 6/day, DC 15, 3d6
 Melee: +1 spear +8 (1d6+2/×3), bite +2 (1d3+1)
 Ranged: rock +9 (1d4+1, 19-20)
-Spec Att: shrieking frenzy, thrown-weapon mastery
+Spec Att: channel negative energy (6/day, DC 15, 3d6), shrieking frenzy, thrown-weapon mastery
 :::
 
 ::: statblock

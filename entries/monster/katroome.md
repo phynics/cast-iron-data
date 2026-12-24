@@ -23,6 +23,7 @@ fortitude = "+3"
 reflex = "+5"
 will = "+2"
 melee = "slam +1 (1d3-2)"
+special_attacks = "web (+5 ranged, DC 11, 2 hp)"
 abilities = ["6", "15", "10", "14", "11", "13"]
 +++
 
@@ -57,7 +58,7 @@ Will: +2
 ::: statblock
 Speed: 20 ft., climb 20 ft.
 Melee: slam +1 (1d3-2)
-Web: +5 ranged, DC 11, 2 hp
+Spec Att: web (+5 ranged, DC 11, 2 hp)
 :::
 
 ::: statblock

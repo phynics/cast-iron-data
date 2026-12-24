@@ -25,6 +25,7 @@ reflex = "+8"
 will = "+8"
 melee = "mwk harpoon +12/+7 (1d8+6/×3), 2 hooves +5 (1d6+2)"
 ranged = "mwk harpoon +11 (1d8+4/×3) or javelin +9/+4 (1d6+4)"
+special_attacks = "pounce"
 special_qualities = "amphibious, undersized weapons"
 abilities = ["18", "17", "16", "13", "16", "15"]
 +++
@@ -62,7 +63,7 @@ Will: +8
 ::: statblock
 Speed: 5 ft., swim 60 ft.
 Melee: mwk harpoon +12/+7 (1d8+6/×3), 2 hooves +5 (1d6+2)
-Pounce: present
+Spec Att: pounce
 Ranged: mwk harpoon +11 (1d8+4/×3) or javelin +9/+4 (1d6+4)
 Reach: 5
 Space: 10

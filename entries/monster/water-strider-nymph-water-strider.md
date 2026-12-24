@@ -34,9 +34,8 @@ Challenge rating: 1/4
 Initiative: +2
 Alignment: Neutral
 Perception: +4
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 60 ft. (see [giant water strider](ref/monster/water-strider-giant-water-strider))
 Size: small
-tremorsense: 60 ft. (see [giant water strider](ref/monster/water-strider-giant-water-strider))
 Type: vermin
 Experience points: 100
 :::

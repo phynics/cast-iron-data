@@ -56,6 +56,7 @@ Fort: +2
 Ref: +3
 Will: -1 (+2 vs. disease and mind-affecting effects)
 Defensive abilities: negative energy affinity, resist level drain
+Weaknesses: light sensitivity
 :::
 
 ### Offense

@@ -27,7 +27,7 @@ fortitude = "+2"
 reflex = "+1"
 will = "+4"
 melee = "2 claws +2 (1d4 plus grab and poison)"
-special_attacks = "death frenzy"
+special_attacks = "death frenzy~constrict (1d4)"
 special_qualities = "amphibious"
 abilities = ["10", "13", "14", "5", "12", "13"]
 +++
@@ -58,7 +58,7 @@ Hit points: 13 (2d8+4)
 Fort: +2
 Ref: +1
 Will: +4
-Ferocity: present
+Defensive abilities: ferocity
 Resist: cold 5
 :::
 
@@ -66,9 +66,8 @@ Resist: cold 5
 
 ::: statblock
 Speed: 5 ft., swim 40 ft.
-Constrict: 1d4
 Melee: 2 claws +2 (1d4 plus [grab](ref/umr/grab) and poison)
-Spec Att: death frenzy
+Spec Att: death frenzy, constrict (1d4)
 :::
 
 ### Statistics

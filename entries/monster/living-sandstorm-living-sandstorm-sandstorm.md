@@ -24,7 +24,7 @@ fortitude = "+9"
 reflex = "+15"
 will = "+12"
 melee = "swarm (6d6 plus distraction)"
-special_attacks = "create sand~sand blast"
+special_attacks = "create sand~distraction (DC 22)~sand blast"
 special_qualities = "change shape (humanoid form or sandstorm form; polymorph)"
 abilities = ["1", "22", "21", "12", "12", "13"]
 +++
@@ -36,9 +36,8 @@ Initiative: +6
 Alignment: Neutral
 Type: outsider
 Perception: +18
-Senses: Darkvision 60 ft., Sandsight
+Senses: Darkvision 60 ft., Sandsight, Tremorsense 60 ft.
 Subtype: Earth, Elemental, Swarm
-tremorsense: 60
 Experience points: 12,800
 :::
 
@@ -62,11 +61,10 @@ Immune: [elemental](ref/subtype/elemental) traits, weapon damage
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-Distraction: 22
 Melee: swarm (6d6 plus distraction)
 Reach: 0
 Space: 5
-Spec Att: create sand, sand blast
+Spec Att: create sand, distraction (DC 22), sand blast
 :::
 
 ### Statistics

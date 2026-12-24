@@ -18,12 +18,12 @@ creature_type = "magical beast"
 size = "gargantuan"
 alignment = "chaotic evil"
 ac = "29/11/24"
-hp = "202~15d10+120"
+hp = "202 (15d10+120); fast healing 10"
 fortitude = "+17"
 reflex = "+14"
 will = "+11"
 melee = "bite +23 (2d6+12), tail slap +23 (2d8+12 plus grab), 2 wings +21 (2d6+6)"
-special_attacks = "crush~squeezing coils"
+special_attacks = "constrict (2d8+18)~crush~squeezing coils~swallow whole (2d6+18 bludgeoning plus 6d6 acid damage, AC 19, 20 hp)"
 special_qualities = "answer beckoning, contingency, hunter, manipulate magic, powerful tail"
 abilities = ["34", "20", "27", "15", "23", "20"]
 +++
@@ -49,13 +49,12 @@ Armor class: 29
 Touch: 11
 Flat-footed: 24
 AC modifiers: +5 Dex, +18 natural, -4 size
-Hit points: 202 (15d10+120)
+Hit points: 202 (15d10+120); [fast healing](ref/umr/fast-healing) 10
 Fort: +17
 Ref: +14
 Will: +11
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, no breath
 Dr: 10/magic and slashing
-Fh: 10
 Immune: acid, cold
 Sr: 25
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity), susceptible to sunlight
@@ -65,12 +64,10 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity), susceptible to sunli
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (perfect)
-Constrict: 2d8+18
 Melee: bite +23 (2d6+12), tail slap +23 (2d8+12 plus [grab](ref/umr/grab)), 2 wings +21 (2d6+6)
 Reach: 20
 Space: 20
-Spec Att: crush, squeezing coils
-Swallow: 2d6+18 bludgeoning plus 6d6 acid damage, AC 19, 20 hp
+Spec Att: constrict (2d8+18), crush, squeezing coils, swallow whole (2d6+18 bludgeoning plus 6d6 acid damage, AC 19, 20 hp)
 :::
 
 ::: statblock

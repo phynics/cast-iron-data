@@ -24,6 +24,7 @@ reflex = "+9"
 will = "+9"
 melee = "sickle +12/+7 (1d6+4) and gore +7 (1d6+2)"
 ranged = "mwk composite longbow +13/+8 (1d8+4/×3)"
+special_attacks = "powerful charge (gore, 2d6+6)"
 special_qualities = "favored terrain (forest +2), martial training, swift tracking"
 abilities = ["18", "17", "16", "11", "16", "15"]
 +++
@@ -63,7 +64,7 @@ Resist: cold 10, electricity 10
 ::: statblock
 Speed: 30 ft.
 Melee: sickle +12/+7 (1d6+4) and gore +7 (1d6+2)
-Pow Ch: gore, 2d6+6
+Spec Att: powerful charge (gore, 2d6+6)
 Ranged: mwk composite longbow +13/+8 (1d8+4/×3)
 :::
 

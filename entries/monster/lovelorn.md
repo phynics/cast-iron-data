@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+7"
 will = "+6"
 melee = "bite +9 (1d6+6/19-20 plus bleed and curse)"
-special_attacks = "cynic's bite~jagged maw"
+special_attacks = "bleed (1d6)~cynic's bite~jagged maw"
 special_qualities = "gloom"
 abilities = ["19", "18", "-", "7", "15", "16"]
 +++
@@ -33,11 +33,10 @@ spider. Blood oozes from the glistening organ._
 
 ::: statblock
 Challenge rating: 4
-blindsense: 30
 Alignment: Chaotic evil
 Initiative: +8
 Perception: +8
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Size: tiny
 Type: undead
 Experience points: 1,200
@@ -54,7 +53,7 @@ Hit points: 37 (5d8+15)
 Fort: +4
 Ref: +7
 Will: +6
-Chan Res: +2
+Defensive abilities: channel resistance +2
 Immune: [undead traits](ref/umr/undead-traits)
 :::
 
@@ -62,11 +61,10 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 30 ft., climb 30 ft.
-Bleed: 1d6
 Melee: bite +9 (1d6+6/19-20 plus bleed and curse)
 Reach: 0
 Space: 2-1/2
-Spec Att: cynic's bite, jagged maw
+Spec Att: bleed (1d6), cynic's bite, jagged maw
 :::
 
 ::: statblock

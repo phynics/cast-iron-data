@@ -23,7 +23,7 @@ fortitude = "+10"
 reflex = "+7"
 will = "+2"
 melee = "4 vines +10 (1d8+5 plus grab)"
-special_attacks = "hypnotic display~uproot"
+special_attacks = "constrict (1d8+5)~hypnotic display~uproot"
 abilities = ["20", "14", "19", "2", "9", "11"]
 +++
 
@@ -32,12 +32,11 @@ its base._
 
 ::: statblock
 Challenge rating: 6
-blindsight: 60
 Size: huge
 Initiative: +6
 Alignment: Neutral
 Perception: +11
-Senses: Low-light vision
+Senses: Blindsight 60 ft., Low-light vision
 Type: plant
 Experience points: 2,400
 :::
@@ -61,11 +60,10 @@ Immune: bludgeoning weapons, [plant traits](ref/umr/plant-traits), sonic
 
 ::: statblock
 Speed: 10 ft.
-Constrict: 1d8+5
 Melee: 4 vines +10 (1d8+5 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: hypnotic display, uproot
+Spec Att: constrict (1d8+5), hypnotic display, uproot
 :::
 
 ### Statistics

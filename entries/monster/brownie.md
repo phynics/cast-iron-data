@@ -82,7 +82,7 @@ Combat maneuver defense: 11
 Feats: Dodge, Improved Initiative, Weapon Finesse
 Skills: Acrobatics +8 (+4 jump), Bluff +7, Craft (any one) +6, Escape Artist +8, Handle Animal +4, Perception +8, Sense Motive +6, Stealth +16 (+20 in forest)
 Racial Modifiers: +2 Perception, +4 Stealth in forests
-Languages: Common, Elven, Gm, Sylvan
+Languages: Common, Elven, Gnome, Sylvan
 :::
 
 ### Ecology

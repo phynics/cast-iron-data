@@ -25,6 +25,7 @@ reflex = "+5"
 will = "+2"
 melee = "dagger -1 (1d4-1/19-20)"
 ranged = "dagger +3 (1d4-1/19-20)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "air affinity, trapfinding +1"
 abilities = ["8", "17", "10", "15", "14", "10"]
 +++
@@ -66,7 +67,7 @@ Resist: electricity 5
 Speed: 30 ft.
 Melee: dagger -1 (1d4-1/19-20)
 Ranged: dagger +3 (1d4-1/19-20)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ::: statblock

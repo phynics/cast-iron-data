@@ -37,12 +37,11 @@ spidery legs._
 ::: statblock
 Challenge rating: 9
 Type: aberration
-blindsense: 120
 Alignment: Chaotic evil
 Initiative: +4
 Size: large
 Perception: +19
-Senses: Darkvision 60 ft.
+Senses: Blindsense 120 ft., Darkvision 60 ft.
 Experience points: 6,400
 :::
 

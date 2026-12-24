@@ -27,7 +27,7 @@ fortitude = "+14"
 reflex = "+10"
 will = "+14"
 melee = "bite +27 (6d6+16/19-20), tail slap +21 (4d6+8)"
-special_attacks = "leviathan's call~resonant song~smashing breach"
+special_attacks = "capsize~leviathan's call~resonant song~smashing breach"
 abilities = ["42", "10", "-", "2", "11", "23"]
 +++
 
@@ -58,7 +58,7 @@ Hit points: 262 (25d8+150)
 Fort: +14
 Ref: +10
 Will: +14
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 15/bludgeoning
 Immune: [undead traits](ref/umr/undead-traits)
 :::
@@ -67,11 +67,10 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 15 ft., swim 60 ft.
-Capsize: present
 Melee: bite +27 (6d6+16/19-20), tail slap +21 (4d6+8)
 Reach: 30
 Space: 30
-Spec Att: leviathan's call, resonant song, smashing breach
+Spec Att: capsize, leviathan's call, resonant song, smashing breach
 :::
 
 ### Statistics

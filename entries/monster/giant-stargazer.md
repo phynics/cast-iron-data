@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+8"
 will = "+2"
 melee = "bite +8 (1d6+3 plus 1d6 electricity and grab)"
-special_attacks = "gulp~poison~shock"
+special_attacks = "fast swallow~gulp~poison~shock~swallow whole (1d8 bludgeoning damage, AC 11, 3 hp)"
 abilities = ["14", "19", "17", "2", "12", "3"]
 +++
 
@@ -62,13 +62,11 @@ Resist: electricity 10
 
 ::: statblock
 Speed: swim 30 ft.
-F Swallow: present
 Melee: bite +8 (1d6+3 plus 1d6 electricity and [grab](ref/umr/grab))
 Reach: 5
 Reach P: 10 ft. with gulp
 Space: 5
-Spec Att: gulp, poison, shock
-Swallow: 1d8 bludgeoning damage, AC 11, 3 hp
+Spec Att: fast swallow, gulp, poison, shock, swallow whole (1d8 bludgeoning damage, AC 11, 3 hp)
 :::
 
 ### Statistics

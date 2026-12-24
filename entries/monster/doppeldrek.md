@@ -19,7 +19,7 @@ subtypes = ["shapechanger"]
 size = "medium"
 alignment = "neutral"
 ac = "14/14/10"
-hp = "73~7d8+42"
+hp = "73 (7d8+42); fast healing 2"
 fortitude = "+8"
 reflex = "+6"
 will = "+4"
@@ -32,7 +32,6 @@ _The half-formed shape a snarling dog rises out of this pile of grayish foam._
 
 ::: statblock
 Challenge rating: 5
-blindsight: 60
 Initiative: +4
 Size: medium
 Alignment: Neutral
@@ -40,6 +39,7 @@ Type: ooze
 Perception: +2
 Subtype: Shapechanger
 Experience points: 1,600
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -49,11 +49,10 @@ Armor class: 14
 Touch: 14
 Flat-footed: 10
 AC modifiers: +4 Dex
-Hit points: 73 (7d8+42)
+Hit points: 73 (7d8+42); [fast healing](ref/umr/fast-healing) 2
 Fort: +8
 Ref: +6
 Will: +4
-Fh: 2
 Immune: [ooze traits](ref/umr/ooze-traits)
 :::
 

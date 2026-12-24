@@ -76,7 +76,7 @@ Base Atk: +9
 CMB: +11
 CMD: 24
 Feats: [Combat Reflexes](ref/feat/combat-reflexes), [Dodge](ref/feat/dodge), [Improved Critical](ref/feat/improved-critical) (spear), [Persuasive](ref/feat/persuasive), [Point-Blank Shot](ref/feat/point-blank-shot), [Power Attack](ref/feat/power-attack), [Vital Strike](ref/feat/vital-strike), [Weapon Focus](ref/feat/weapon-focus) (spear)
-Skills: Bluff +16, Diplomacy +6, Intimidate +6, Knowledge (arcane, dungeoneering, religion) +10, Knowledge (geography, nature) +15, Perception +10, Perform (dance, oratory, percussion) +20, Sense Motive +10, Spellcraft +10, Stealth +14, Use Magic Device +15
+Skills: Bluff +16, Diplomacy +6, Intimidate +6, Knowledge (arcana, dungeoneering, religion) +10, Knowledge (geography, nature) +15, Perception +10, Perform (dance, oratory, percussion) +20, Sense Motive +10, Spellcraft +10, Stealth +14, Use Magic Device +15
 Languages: Common
 SQ: bardic knowledge +6, jack-of-all-trades (use any skill), lore master 2/day, versatile performance (oratory, percussion, dance)
 Combat Gear: scrolls of [bull's strength](ref/spell/bulls-strength) (2), scroll of [fog cloud](ref/spell/fog-cloud), scroll of [web](ref/spell/web), wand of [magic missile](ref/spell/magic-missile) (CL 5th, 50 charges)

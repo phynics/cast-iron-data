@@ -19,12 +19,13 @@ subtypes = ["giant"]
 size = "huge"
 alignment = "chaotic neutral"
 ac = "29/9/28"
-hp = "207~18d8+126"
+hp = "207 (18d8+126); regeneration 10 (acid or fire)"
 fortitude = "+18"
 reflex = "+7"
 will = "+15"
 melee = "bite +24 (2d10+13), 2 claws +24 (2d6+13)"
 ranged = "rock +13/+8/+3 (2d8+19)"
+special_attacks = "rend (2 claws, 2d6+13)~rock throwing (120 ft.)"
 abilities = ["36", "13", "25", "7", "16", "8"]
 +++
 
@@ -50,14 +51,12 @@ Armor class: 29
 Touch: 9
 Flat-footed: 28
 AC modifiers: +1 Dex, +20 natural, -2 size
-Hit points: 207 (18d8+126)
+Hit points: 207 (18d8+126); [regeneration](ref/umr/regeneration) 10 (acid or fire)
 Fort: +18
 Ref: +7
 Will: +15
-Defensive abilities: stubborn
-Regen: 10 (acid or fire)
-Rock Ct: present
-Vulner: sonic
+Defensive abilities: rock catching, stubborn
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense
@@ -67,8 +66,7 @@ Speed: 40 ft., burrow 10 ft., climb 40 ft.
 Melee: bite +24 (2d10+13), 2 claws +24 (2d6+13)
 Ranged: rock +13/+8/+3 (2d8+19)
 Reach: 15
-Rend: 2 claws, 2d6+13
-Rock Th: 120 ft.
+Spec Att: rend (2 claws, 2d6+13), rock throwing (120 ft.)
 Space: 15
 :::
 

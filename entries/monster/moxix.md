@@ -24,6 +24,7 @@ fortitude = "+24"
 reflex = "+10"
 will = "+22"
 melee = "bite +29 (2d8+10/19-20), gore +29 (2d8+10), 4 slams +29 (2d6+10/19-20 plus grab)"
+special_attacks = "breath weapon (60-ft. cone, 16d6 acid damage plus disease, Reflex DC 32 halves, usable every 1d4 rounds)~constrict (2d6+10)~rend (2 slams, 2d6+15)"
 abilities = ["30", "17", "32", "15", "24", "25"]
 +++
 
@@ -33,13 +34,12 @@ stains its body._
 ::: statblock
 Challenge rating: 20
 aura: hopedrinker (60 ft.)
-blindsense: 60
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +3
 Type: outsider
 Perception: +33
-Senses: Darkvision 60 ft., See invisibility
+Senses: Blindsense 60 ft., Darkvision 60 ft., See invisibility
 Subtype: Chaotic, Demon, Evil, Extraplanar
 Experience points: 307,200
 :::
@@ -65,11 +65,9 @@ Resist: acid 20, cold 20, fire 20
 
 ::: statblock
 Speed: 40 ft.
-Br Weap: 60-ft. cone, 16d6 acid damage plus disease, Reflex DC 32 halves, usable every 1d4 rounds
-Constrict: 2d6+10
+Spec Att: breath weapon (60-ft. cone, 16d6 acid damage plus disease, Reflex DC 32 halves, usable every 1d4 rounds), constrict (2d6+10), rend (2 slams, 2d6+15)
 Melee: bite +29 (2d8+10/19-20), gore +29 (2d8+10), 4 slams +29 (2d6+10/19-20 plus [grab](ref/umr/grab))
 Reach: 20
-Rend: 2 slams, 2d6+15
 Space: 20
 :::
 

@@ -23,6 +23,7 @@ fortitude = "+10"
 reflex = "+8"
 will = "+3"
 melee = "bite +10 (2d6+9)"
+special_attacks = "sneak attack +2d6"
 special_qualities = "still predator"
 abilities = ["22", "15", "18", "2", "13", "9"]
 +++
@@ -60,7 +61,7 @@ Will: +3
 Speed: 30 ft., fly 60 ft. (average)
 Melee: bite +10 (2d6+9)
 Reach: 15
-Sneak: +2d6
+Spec Att: sneak attack +2d6
 Space: 15
 :::
 

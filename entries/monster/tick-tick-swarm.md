@@ -24,7 +24,7 @@ fortitude = "+13"
 reflex = "+7"
 will = "+5"
 melee = "swarm (4d6 plus disease, distraction, and blood drain)"
-special_attacks = "cling"
+special_attacks = "blood drain (1d4 Con)~cling~distraction (DC 21)"
 abilities = ["1", "14", "16", "-", "11", "1"]
 +++
 
@@ -62,10 +62,8 @@ Immune: mind-affecting effects, weapon damage
 
 ::: statblock
 Speed: 30 ft., climb 30 ft.
-B Drain: 1d4 Con
-Distraction: 21
 Melee: swarm (4d6 plus disease, distraction, and blood drain)
-Spec Att: cling
+Spec Att: blood drain (1d4 Con), cling, distraction (DC 21)
 :::
 
 ### Statistics

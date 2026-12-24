@@ -19,13 +19,13 @@ subtypes = ["chaotic", "extraplanar", "water"]
 size = "colossal"
 alignment = "chaotic neutral"
 ac = "30/6/30"
-hp = "297~18d10+198"
+hp = "297 (18d10+198); fast healing 10"
 fortitude = "+22"
 reflex = "+5"
 will = "+13"
 melee = "3 incorporeal touch +25 (3d6 plus 3d6 electricity and 3d6 fire)"
 ranged = "telekinesis +21 (varies)"
-special_attacks = "keelhaul"
+special_attacks = "keelhaul~swallow whole (1d10+7 damage, AC 22, 29 hp)"
 special_qualities = "fighter training, no breath"
 abilities = ["40", "8", "32", "9", "15", "17"]
 +++
@@ -38,12 +38,10 @@ Challenge rating: 15
 Alignment: Chaotic neutral
 Size: colossal
 Initiative: +3
-Keen Scent: present
 Type: outsider
 Perception: +23
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Keen scent, Tremorsense 60 ft.
 Subtype: Chaotic, Extraplanar, Water
-tremorsense: 60
 Experience points: 51,200
 :::
 
@@ -54,12 +52,11 @@ Armor class: 30
 Touch: 6
 Flat-footed: 30
 AC modifiers: +5 deflection, -1 Dex, +24 natural, -8 size
-Hit points: 297 (18d10+198)
+Hit points: 297 (18d10+198); [fast healing](ref/umr/fast-healing) 10
 Fort: +22
 Ref: +5
 Will: +13
 Dr: 10/lawful
-Fh: 10
 Resist: acid 30, cold 30, electricity 30, fire 10
 Sr: 26
 :::
@@ -67,14 +64,12 @@ Sr: 26
 ### Offense
 
 ::: statblock
-Speed: swim 60 ft.
+Speed: swim 60 ft.; rush
 Melee: 3 incorporeal touch +25 (3d6 plus 3d6 electricity and 3d6 fire)
 Ranged: telekinesis +21 (varies)
 Reach: 30
-Sp Extra: rush
 Space: 40
-Spec Att: keelhaul
-Swallow: 1d10+7 damage, AC 22, 29 hp
+Spec Att: keelhaul, swallow whole (1d10+7 damage, AC 22, 29 hp)
 :::
 
 ::: statblock

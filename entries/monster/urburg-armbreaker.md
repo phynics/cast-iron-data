@@ -19,7 +19,7 @@ subtypes = ["giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "27/8/26"
-hp = "218~10d8+6d12+134~16"
+hp = "218 (16 HD; 10d8+6d12+134)"
 fortitude = "+21"
 reflex = "+7"
 will = "+11"
@@ -55,12 +55,11 @@ Armor class: 27
 Touch: 8
 Flat-footed: 26
 AC modifiers: +9 armor, +1 Dex, +10 natural, -2 rage, -1 size
-Hit points: 218 (10d8+6d12+134\~16)
+Hit points: 218 (16 HD; 10d8+6d12+134)
 Fort: +21
 Ref: +7
 Will: +11
-Defensive abilities: improved tolerance, scarification, tolerance
-Rock Ct: present
+Defensive abilities: improved tolerance, rock catching, scarification, tolerance
 :::
 
 ### Offense

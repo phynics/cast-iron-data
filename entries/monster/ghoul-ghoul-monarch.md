@@ -18,12 +18,12 @@ creature_type = "undead"
 size = "medium"
 alignment = "chaotic evil"
 ac = "23/17/17"
-hp = "176~2d8+12d6+125~14"
+hp = "176 (14 HD; 2d8+12d6+125)"
 fortitude = "+10"
 reflex = "+12"
 will = "+14"
 melee = "bite +13 (1d6+1 plus disease and paralysis), 2 claws +13 (1d6+1 plus paralysis)"
-special_attacks = "disease (DC 23)"
+special_attacks = "disease (DC 23)~paralysis (1d4+1 rounds, DC 23, elves are immune to this effect)~ravenous frenzy (12/day)"
 special_qualities = "bloodline arcana (heal when casting necromancy spells)"
 abilities = ["13", "22", "-", "15", "16", "22"]
 +++
@@ -48,12 +48,11 @@ Armor class: 23
 Touch: 17
 Flat-footed: 17
 AC modifiers: +4 armor, +1 deflection, +6 Dex, +2 natural
-Hit points: 176 (2d8+12d6+125\~14)
+Hit points: 176 (14 HD; 2d8+12d6+125)
 Fort: +10
 Ref: +12
 Will: +14
-Chan Res: +2
-Defensive abilities: _[nondetection](ref/spell/nondetection)_
+Defensive abilities: channel resistance +2, _[nondetection](ref/spell/nondetection)_
 Immune: [undead traits](ref/umr/undead-traits)
 Resist: cold 10
 :::
@@ -63,8 +62,7 @@ Resist: cold 10
 ::: statblock
 Speed: 30 ft., burrow 10 ft.
 Melee: bite +13 (1d6+1 plus disease and paralysis), 2 claws +13 (1d6+1 plus paralysis)
-Paralysis: 1d4+1 rounds, DC 23, elves are immune to this effect), ravenous frenzy (12/day
-Spec Att: disease (DC 23)
+Spec Att: disease (DC 23), paralysis (1d4+1 rounds, DC 23, elves are immune to this effect), ravenous frenzy (12/day)
 :::
 
 ::: statblock

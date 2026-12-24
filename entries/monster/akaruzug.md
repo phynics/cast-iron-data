@@ -26,7 +26,7 @@ fortitude = "+8"
 reflex = "+11"
 will = "+10"
 melee = "2 claws +27 (2d6+8/19-20), gore +27 (2d8+8/19-20), 2 wings +22 (1d8+4)"
-special_attacks = "soul steel"
+special_attacks = "soul steal"
 special_qualities = "soul engine"
 abilities = ["26", "17", "-", "15", "18", "19"]
 +++
@@ -69,7 +69,7 @@ Speed: fly 40 ft. (perfect)
 Melee: 2 claws +27 (2d6+8/19-20), gore +27 (2d8+8/19-20), 2 wings +22 (1d8+4)
 Reach: 10
 Space: 10
-Spec Att: soul steel
+Spec Att: soul steal
 :::
 
 ::: statblock

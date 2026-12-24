@@ -25,7 +25,7 @@ hp = "138~12d8+84"
 fortitude = "+11"
 reflex = "+10"
 will = "+11"
-melee = "+2 unholy heavy mace +19/+14 (1d8+10/19-20 plus faith-stealing strike), slam +12 (1d8+5 plus faith-stealing strike) or 2 slams +17 (1d8+8 plus faith-stealing strike)"
+melee = "+2 unholy heavy mace +19/+14 (1d8+10 plus faith-stealing strike), slam +12 (1d8+5 plus faith-stealing strike) or 2 slams +17 (1d8+8 plus faith-stealing strike)"
 special_attacks = "faith-stealing strike"
 special_qualities = "cabal, herecite domains (Fire, Trickery), profane insight, unleash heresy"
 abilities = ["22", "19", "-", "14", "9", "21"]
@@ -57,8 +57,7 @@ Hit points: 138 (12d8+84)
 Fort: +11
 Ref: +10
 Will: +11
-Chan Res: +6
-Defensive abilities: profane insight
+Defensive abilities: channel resistance +6, profane insight
 Dr: 10/good
 Immune: [undead traits](ref/umr/undead-traits)
 Sr: 20 (24 vs. divine spells)
@@ -68,7 +67,7 @@ Sr: 20 (24 vs. divine spells)
 
 ::: statblock
 Speed: 40 ft.
-Melee: +2 [unholy](ref/magic-enh/unholy) heavy mace +19/+14 (1d8+10/19-20 plus faith-stealing strike), slam +12 (1d8+5 plus faith-stealing strike) or 2 slams +17 (1d8+8 plus faith-stealing strike)
+Melee: +2 [unholy](ref/magic-enh/unholy) heavy mace +19/+14 (1d8+10 plus faith-stealing strike), slam +12 (1d8+5 plus faith-stealing strike) or 2 slams +17 (1d8+8 plus faith-stealing strike)
 Spec Att: faith-stealing strike
 :::
 

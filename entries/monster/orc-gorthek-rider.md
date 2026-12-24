@@ -54,7 +54,7 @@ Hit points: 64 (7d10+21)
 Fort: +8
 Ref: +3
 Will: +3
-Ferocity: present
+Defensive abilities: ferocity
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 

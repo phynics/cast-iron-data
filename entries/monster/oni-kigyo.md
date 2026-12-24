@@ -18,12 +18,12 @@ subtypes = ["aquatic", "native", "oni", "shapechanger"]
 size = "medium"
 alignment = "lawful evil"
 ac = "19/13/16"
-hp = "66~7d10+28"
+hp = "66 (7d10+28); regeneration 5 (electricity or good spells)"
 fortitude = "+6"
 reflex = "+7"
 will = "+6"
 melee = "mwk trident +13/+8 (1d8+4)"
-ranged = "mwk triden +11 (1d8+4)"
+ranged = "mwk trident +11 (1d8+4)"
 special_attacks = "grasping eddy"
 special_qualities = "amphibious, change shape (Small or Medium humanoid; alter self), trident mastery, underwater grappler"
 abilities = ["19", "15", "18", "12", "13", "14"]
@@ -51,12 +51,11 @@ Armor class: 19
 Touch: 13
 Flat-footed: 16
 AC modifiers: +2 Dex, +1 dodge, +6 natural
-Hit points: 66 (7d10+28)
+Hit points: 66 (7d10+28); [regeneration](ref/umr/regeneration) 5 (electricity or good spells)
 Fort: +6
 Ref: +7
 Will: +6
 Immune: cold
-Regen: 5 (electricity or good spells)
 Sr: 17
 :::
 
@@ -65,7 +64,7 @@ Sr: 17
 ::: statblock
 Speed: 5 ft., swim 50 ft.
 Melee: mwk trident +13/+8 (1d8+4)
-Ranged: mwk triden +11 (1d8+4)
+Ranged: mwk trident +11 (1d8+4)
 Spec Att: grasping eddy
 :::
 

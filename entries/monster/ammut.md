@@ -24,7 +24,7 @@ fortitude = "+21"
 reflex = "+20"
 will = "+13"
 melee = "bite +31 (4d6+19/19-20 plus grab), 2 claws +31 (2d6+13)"
-special_attacks = "devour soul~powerful jaw~wasting curse"
+special_attacks = "breath weapon (30-ft. cone, 14d6 fire damage, Reflex DC 29 half, usable every 1d4 rounds)~devour soul~powerful jaw~swallow whole (3d6+13 bludgeoning plus 4d6 fire plus wasting curse, AC 20, 29 hp)~wasting curse"
 abilities = ["36", "22", "29", "11", "24", "29"]
 +++
 
@@ -40,9 +40,8 @@ Initiative: +10
 Alignment: Lawful evil
 Type: outsider
 Perception: +30
-Senses: Darkvision 60 ft., Scent, True seeing
+Senses: Darkvision 60 ft., Scent, Tremorsense 60 ft., True seeing
 Subtype: Evil, Native
-tremorsense: 60
 Experience points: 153,600
 :::
 
@@ -67,13 +66,11 @@ Sr: 29
 
 ::: statblock
 Speed: 40 ft.
-Br Weap: 30-ft. cone, 14d6 fire damage, Reflex DC 29 half, usable every 1d4 rounds
 Melee: bite +31 (4d6+19/19-20 plus [grab](ref/umr/grab)), 2 claws +31 (2d6+13)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: devour soul, powerful jaw, wasting curse
-Swallow: 3d6+13 bludgeoning plus 4d6 fire plus wasting curse, AC 20, 29 hp
+Spec Att: breath weapon (30-ft. cone, 14d6 fire damage, Reflex DC 29 half, usable every 1d4 rounds), devour soul, powerful jaw, swallow whole (3d6+13 bludgeoning plus 4d6 fire plus wasting curse, AC 20, 29 hp), wasting curse
 :::
 
 ::: statblock

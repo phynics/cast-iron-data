@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+8"
 will = "+3"
 melee = "bite +13 (2d6+9 plus 1d6 cold and grab)"
+special_attacks = "swallow whole (1d4 bludgeoning and 1d6 cold, AC 14, 7 hp)"
 abilities = ["23", "13", "20", "5", "12", "6"]
 +++
 
@@ -54,7 +55,7 @@ Fort: +10
 Ref: +8
 Will: +3
 Immune: cold
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -64,7 +65,7 @@ Speed: 30 ft., swim 15 ft.
 Melee: bite +13 (2d6+9 plus 1d6 cold and [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Swallow: 1d4 bludgeoning and 1d6 cold, AC 14, 7 hp
+Spec Att: swallow whole (1d4 bludgeoning and 1d6 cold, AC 14, 7 hp)
 :::
 
 ### Statistics

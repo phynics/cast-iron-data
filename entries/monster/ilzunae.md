@@ -24,7 +24,7 @@ fortitude = "+17"
 reflex = "+16"
 will = "+19; +4 vs. blindness and charm"
 melee = "bite +24 (1d6 plus 1d6 cold), 2 claws +24 (1d4 plus 1d6 cold)"
-special_attacks = "shadow blend~sprint"
+special_attacks = "channel negative energy (11/day, DC 25, 8d6)~pounce~shadow blend~sprint"
 special_qualities = "eyes of darkness (7 rounds/day)"
 abilities = ["-", "22", "22", "14", "20", "26"]
 +++
@@ -59,7 +59,7 @@ Ref: +16
 Will: +19; +4 vs. blindness and charm
 Dr: 10/cold iron or good
 Immune: cold, electricity, poison
-Incorporeal: present
+Defensive abilities: incorporeal
 Resist: acid 10, fire 10
 Sr: 17
 :::
@@ -68,10 +68,8 @@ Sr: 17
 
 ::: statblock
 Speed: fly 40 ft. (perfect)
-Ch N En: 11/day, DC 25, 8d6
 Melee: bite +24 (1d6 plus 1d6 cold), 2 claws +24 (1d4 plus 1d6 cold)
-Pounce: present
-Spec Att: shadow blend, sprint
+Spec Att: channel negative energy (11/day, DC 25, 8d6), pounce, shadow blend, sprint
 :::
 
 ::: statblock

@@ -24,7 +24,7 @@ fortitude = "+8"
 reflex = "+10"
 will = "+10"
 melee = "swarm (3d6)"
-special_attacks = "capitulating gaze~eye possession~multigaze"
+special_attacks = "capitulating gaze~distraction (DC 18)~eye possession~multigaze"
 special_qualities = "unavoidable gaze"
 abilities = ["4", "21", "17", "14", "17", "16"]
 +++
@@ -64,11 +64,10 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 
 ::: statblock
 Speed: 10 ft., fly 40 ft. (perfect)
-Distraction: 18
 Melee: swarm (3d6)
 Reach: 0
 Space: 10
-Spec Att: capitulating gaze, eye possession, multigaze
+Spec Att: capitulating gaze, distraction (DC 18), eye possession, multigaze
 :::
 
 ### Statistics

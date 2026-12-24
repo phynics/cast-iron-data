@@ -18,7 +18,7 @@ subtypes = ["angel", "extraplanar", "good", "lawful"]
 size = "huge"
 alignment = "lawful good"
 ac = "44/30/35"
-hp = "604~31d10+434"
+hp = "604 (31d10+434); regeneration 20 (deific or mythic)"
 fortitude = "+35"
 reflex = "+23"
 will = "+27; +4 vs. poison"
@@ -34,13 +34,12 @@ golden armor._
 ::: statblock
 Challenge rating: 26
 aura: holy aura (DC 27), primal aura (30 ft.), protective aura
-blindsense: 60
 Size: huge
 Initiative: +13
 Alignment: Lawful good
 Type: outsider
 Perception: +40
-Senses: Darkvision 60 ft., Detect evil, Low-light vision, True seeing
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect evil, Low-light vision, True seeing
 Subtype: Angel, Extraplanar, Good, Lawful
 Experience points: 2,457,600
 :::
@@ -52,14 +51,13 @@ Armor class: 44
 Touch: 30
 Flat-footed: 35
 AC modifiers: +14 armor, +4 deflection, +9 Dex, +9 sacred, -2 size
-Hit points: 604 (31d10+434)
+Hit points: 604 (31d10+434); [regeneration](ref/umr/regeneration) 20 (deific or mythic)
 Fort: +35
 Ref: +23
 Will: +27; +4 vs. poison
 Defensive abilities: golden armor, righteous mantle
 Dr: 20/epic and evil
 Immune: ability damage, ability drain, acid, charm effects, cold, compulsion effects, death effects, energy drain, fire, petrification
-Regen: 20 (deific or mythic)
 Resist: electricity 30
 Sr: 37
 :::

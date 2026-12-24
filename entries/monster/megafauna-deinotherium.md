@@ -25,7 +25,7 @@ fortitude = "+12"
 reflex = "+5"
 will = "+5"
 melee = "gore +13 (2d6+9), slam +13 (1d8+9)"
-special_attacks = "sweep"
+special_attacks = "sweep~trample (2d8+13, DC 23)"
 abilities = ["29", "9", "22", "2", "13", "4"]
 +++
 
@@ -63,8 +63,7 @@ Speed: 30 ft.
 Melee: gore +13 (2d6+9), slam +13 (1d8+9)
 Reach: 15
 Space: 15
-Spec Att: sweep
-Trample: 2d8+13, DC 23
+Spec Att: sweep, trample (2d8+13, DC 23)
 :::
 
 ### Statistics

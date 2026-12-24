@@ -24,7 +24,7 @@ fortitude = "+9"
 reflex = "+15"
 will = "+10"
 melee = "mwk trident +11/+6 (2d6+5), bite +10 (1d8+5 plus disease), 2 hooves +5 (1d6+2 plus disease)"
-special_attacks = "evil eye"
+special_attacks = "breath weapon (30-ft. cone, 10d6, Reflex DC 21 half, usable every 1d4 rounds)~evil eye~trample (1d6+7, DC 21)"
 special_qualities = "amphibious, undersized weapons"
 abilities = ["21", "20", "20", "13", "15", "18"]
 +++
@@ -67,12 +67,10 @@ Immune: poison, disease
 
 ::: statblock
 Speed: 50 ft., swim 50 ft.
-Br Weap: 30-ft. cone, 10d6, Reflex DC 21 half, usable every 1d4 rounds
 Melee: mwk trident +11/+6 (2d6+5), bite +10 (1d8+5 plus disease), 2 hooves +5 (1d6+2 plus disease)
 Reach: 5
 Space: 10
-Spec Att: evil eye
-Trample: 1d6+7, DC 21
+Spec Att: breath weapon (30-ft. cone, 10d6, Reflex DC 21 half, usable every 1d4 rounds), evil eye, trample (1d6+7, DC 21)
 :::
 
 ::: statblock

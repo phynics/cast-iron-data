@@ -18,12 +18,12 @@ subtypes = ["azata", "chaotic", "extraplanar", "good", "shapechanger"]
 size = "small"
 alignment = "chaotic good"
 ac = "16/13/14"
-hp = "39~6d10+6"
+hp = "39 (6d10+6); fast healing 1 (see below)"
 fortitude = "+3"
 reflex = "+7"
 will = "+7; +4 vs. poison"
 melee = "bite +9 (1d3-1 plus poison), 2 wings +4 (1d4-1)"
-special_attacks = "poison~starlight blast"
+special_attacks = "favored enemy (evil outsiders +2, vermin +2)~poison~starlight blast"
 special_qualities = "change shape (giant moth [use giant wasp stats]; vermin shape II)"
 abilities = ["9", "15", "12", "12", "15", "14"]
 +++
@@ -50,12 +50,11 @@ Armor class: 16
 Touch: 13
 Flat-footed: 14
 AC modifiers: +2 Dex, +3 natural, +1 size
-Hit points: 39 (6d10+6)
+Hit points: 39 (6d10+6); [fast healing](ref/umr/fast-healing) 1 (see below)
 Fort: +3
 Ref: +7
 Will: +7; +4 vs. poison
 Dr: 5/evil
-Fh: 1 (see below)
 Immune: electricity, petrification
 Resist: cold 10, fire 10
 Sr: 15
@@ -65,9 +64,8 @@ Sr: 15
 
 ::: statblock
 Speed: 20 ft., fly 40 ft. (good)
-Fav En: evil outsiders +2, vermin +2
 Melee: bite +9 (1d3-1 plus poison), 2 wings +4 (1d4-1)
-Spec Att: poison, starlight blast
+Spec Att: favored enemy (evil outsiders +2, vermin +2), poison, starlight blast
 :::
 
 ::: statblock

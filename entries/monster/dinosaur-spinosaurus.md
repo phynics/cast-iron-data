@@ -22,6 +22,7 @@ fortitude = "+16"
 reflex = "+16"
 will = "+9"
 melee = "bite +23 (2d8+12/19-20 plus grab), 2 claws +23 (2d6+12)"
+special_attacks = "pounce~swallow whole (2d8+12, AC 18, 17 hp)"
 special_qualities = "hold breath"
 abilities = ["34", "15", "18", "2", "13", "13"]
 +++
@@ -58,10 +59,9 @@ Will: +9
 ::: statblock
 Speed: 40 ft., swim 30 ft.
 Melee: bite +23 (2d8+12/19-20 plus [grab](ref/umr/grab)), 2 claws +23 (2d6+12)
-Pounce: present
+Spec Att: pounce, swallow whole (2d8+12, AC 18, 17 hp)
 Reach: 20
 Space: 20
-Swallow: 2d8+12, AC 18, 17 hp
 :::
 
 ### Statistics

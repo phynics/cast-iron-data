@@ -23,7 +23,7 @@ fortitude = "+19"
 reflex = "+12"
 will = "+12"
 melee = "bite +25 (2d6+11 plus grab), 4 vines +25 (1d8+11 plus bleed and grab)"
-special_attacks = "puppet ruler"
+special_attacks = "bleed (2d6)~blood drain (1d4 Constitution)~puppet ruler"
 abilities = ["33", "22", "25", "4", "18", "19"]
 +++
 
@@ -37,10 +37,8 @@ Size: huge
 Initiative: +10
 Alignment: Neutral
 Perception: +17
-Senses: Low-light vision
+Senses: Low-light vision, Thoughtsense, Tremorsense 120 ft.
 Type: plant
-Thoughtsense: present
-tremorsense: 120
 Experience points: 76,800
 :::
 
@@ -62,13 +60,11 @@ Immune: [plant traits](ref/umr/plant-traits)
 
 ::: statblock
 Speed: 10 ft.
-B Drain: 1d4 Constitution
-Bleed: 2d6
 Melee: bite +25 (2d6+11 plus [grab](ref/umr/grab)), 4 vines +25 (1d8+11 plus bleed and grab)
 Reach: 10
 Reach P: 20 ft. with vines
 Space: 15
-Spec Att: puppet ruler
+Spec Att: bleed (2d6), blood drain (1d4 Constitution), puppet ruler
 :::
 
 ::: statblock

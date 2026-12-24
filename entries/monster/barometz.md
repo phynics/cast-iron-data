@@ -23,6 +23,7 @@ fortitude = "+20"
 reflex = "+12"
 will = "+11"
 melee = "gore +23 (5d10+15/19-20)"
+special_attacks = "powerful charge (gore, 10d10+15)~trample (5d10+15, DC 31)"
 abilities = ["30", "21", "24", "2", "15", "9"]
 +++
 
@@ -59,10 +60,9 @@ Immune: electricity, [plant traits](ref/umr/plant-traits)
 ::: statblock
 Speed: 40 ft.
 Melee: gore +23 (5d10+15/19-20)
-Pow Ch: gore, 10d10+15
+Spec Att: powerful charge (gore, 10d10+15), trample (5d10+15, DC 31)
 Reach: 20
 Space: 20
-Trample: 5d10+15, DC 31
 :::
 
 ### Statistics

@@ -22,7 +22,7 @@ subtypes = ["chaotic", "evil", "extraplanar"]
 size = "large"
 alignment = "chaotic evil"
 ac = "22/13/18"
-hp = "114~12d10+48"
+hp = "114 (12d10+48); fast healing 2"
 fortitude = "+8"
 reflex = "+11"
 will = "+10"
@@ -30,7 +30,7 @@ melee = "bite +17 (1d8+5 plus 3d6 acid), 2 claws +16 (1d6+5)"
 ranged = "spit acid +14 ranged touch (5d6 acid)"
 special_attacks = "spit acid"
 special_qualities = "compression, swarm mother"
-abilities = ["20", "16", "18", "11", "14", "13"]
+abilities = ["21", "16", "18", "11", "14", "13"]
 +++
 
 _This vermin-like creature has iridescent, membranous wings and its many sharp teeth drip with
@@ -56,11 +56,10 @@ Armor class: 22
 Touch: 13
 Flat-footed: 18
 AC modifiers: +3 Dex, +1 dodge, +9 natural, -1 size
-Hit points: 114 (12d10+48)
+Hit points: 114 (12d10+48); [fast healing](ref/umr/fast-healing) 2
 Fort: +8
 Ref: +11
 Will: +10
-Fh: 2
 Immune: acid, poison
 Resist: electricity 10, fire 10
 Sr: 20
@@ -80,7 +79,7 @@ Spec Att: spit acid
 ### Statistics
 
 ::: statblock
-Ability scores: Str 20, Dex 16, Con 18, Int 11, Wis 14, Cha 13
+Ability scores: Str 21, Dex 16, Con 18, Int 11, Wis 14, Cha 13
 Base attack bonus: +12
 Combat maneuver bonus: +18
 Combat maneuver defense: 32

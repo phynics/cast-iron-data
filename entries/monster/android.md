@@ -27,6 +27,7 @@ fortitude = "+2"
 reflex = "+5"
 will = "+0; +4 vs. mind-affecting, paralysis, poison, and stun"
 melee = "rapier +3 (1d6+1/18-20)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "emotionless, exceptional senses, nanite surge, trapfinding +1"
 abilities = ["13", "17", "14", "14", "10", "6"]
 +++
@@ -68,7 +69,7 @@ Immune: disease, emotion, exhaustion, fatigue, fear, sleep
 ::: statblock
 Speed: 30 ft.
 Melee: rapier +3 (1d6+1/18-20)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ### Statistics

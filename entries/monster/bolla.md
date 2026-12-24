@@ -23,7 +23,7 @@ fortitude = "+17"
 reflex = "+14"
 will = "+12"
 melee = "bite +24 (4d8+8 plus grab and lethargy curse), tail slap +19 (2d6+4)"
-special_attacks = "darting strike~lethargy curse"
+special_attacks = "darting strike~lethargy curse~swallow whole (4d8+12 bludgeoning and lethargy curse, AC 19, 20 hp)"
 abilities = ["27", "16", "22", "13", "18", "19"]
 +++
 
@@ -65,8 +65,7 @@ Speed: 40 ft., burrow 30 ft.
 Melee: bite +24 (4d8+8 plus [grab](ref/umr/grab) and lethargy curse), tail slap +19 (2d6+4)
 Reach: 15
 Space: 15
-Spec Att: darting strike, lethargy curse
-Swallow: 4d8+12 bludgeoning and lethargy curse, AC 19, 20 hp
+Spec Att: darting strike, lethargy curse, swallow whole (4d8+12 bludgeoning and lethargy curse, AC 19, 20 hp)
 :::
 
 ::: statblock

@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+17"
 will = "+7"
 melee = "bite +34 (2d8+11/18-20/×3), 2 claws +34 (2d6+11 plus bleed), 2 wings +29 (1d8+5)"
-special_attacks = "explosive rend~overdrive"
+special_attacks = "bleed (2d8)~explosive rend~overdrive"
 special_qualities = "difficult to create, swift reactions, winding"
 abilities = ["32", "26", "-", "-", "11", "1"]
 +++
@@ -56,19 +56,18 @@ Ref: +17
 Will: +7
 Dr: 15/adamantine
 Immune: [construct traits](ref/umr/construct-traits), fire
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 2d8
 Melee: bite +34 (2d8+11/18-20/×3), 2 claws +34 (2d6+11 plus bleed), 2 wings +29 (1d8+5)
 Reach: 5
 Reach P: 10 ft. with wings
 Space: 5
-Spec Att: explosive rend, overdrive
+Spec Att: bleed (2d8), explosive rend, overdrive
 :::
 
 ### Statistics

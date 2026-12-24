@@ -57,8 +57,7 @@ Will: +2
 Dr: 5/magic
 Immune: cold, [construct traits](ref/umr/construct-traits)
 Sr: 14
-Vulner: fire
-Weaknesses: susceptible to mind-affecting effects
+Weaknesses: susceptible to mind-affecting effects, vulnerable to fire
 :::
 
 ### Offense

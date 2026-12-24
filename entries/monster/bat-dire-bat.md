@@ -32,12 +32,12 @@ two men with arms outstretched._
 ::: statblock
 Challenge rating: 2
 Type: animal
-blindsense: 40
 Initiative: +2
 Size: large
 Alignment: Neutral
 Perception: +12
 Experience points: 600
+Senses: Blindsense 40 ft.
 :::
 
 ### Defense

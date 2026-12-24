@@ -23,6 +23,7 @@ fortitude = "+7"
 reflex = "+2"
 will = "+2"
 melee = "bite +8 (2d8+6)"
+special_attacks = "trample (1d6+6, DC 17)"
 abilities = ["19", "10", "15", "-", "10", "9"]
 +++
 
@@ -61,7 +62,7 @@ Speed: 20 ft., fly 20 ft. (poor)
 Melee: bite +8 (2d8+6)
 Reach: 5
 Space: 10
-Trample: 1d6+6, DC 17
+Spec Att: trample (1d6+6, DC 17)
 :::
 
 ### Statistics

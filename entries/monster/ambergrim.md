@@ -23,6 +23,7 @@ fortitude = "+10"
 reflex = "-2"
 will = "-2"
 melee = "bite +9 (1d6+3 plus grab), slam +9 (2d4+3 plus grab)"
+special_attacks = "swallow whole (AC 10, 10 hp)"
 special_qualities = "preserve"
 abilities = ["16", "1", "24", "-", "1", "1"]
 +++
@@ -32,13 +33,12 @@ detritus of the forest churning within._
 
 ::: statblock
 Challenge rating: 6
-blindsight: 60
 Initiative: -5
 Size: medium
 Alignment: Neutral
 Type: ooze
 Perception: -5
-Senses: Low-light vision
+Senses: Blindsight 60 ft., Low-light vision
 Experience points: 2,400
 :::
 
@@ -61,7 +61,7 @@ Immune: bludgeoning damage, mind-affecting effects, [ooze traits](ref/umr/ooze-t
 ::: statblock
 Speed: 20 ft., climb 20 ft.
 Melee: bite +9 (1d6+3 plus [grab](ref/umr/grab)), slam +9 (2d4+3 plus grab)
-Swallow: AC 10, 10 hp
+Spec Att: swallow whole (AC 10, 10 hp)
 :::
 
 ### Statistics

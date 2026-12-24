@@ -24,7 +24,7 @@ fortitude = "+23"
 reflex = "+23"
 will = "+16"
 melee = "bite +36 (2d8+11/19-20 plus bleed), 4 claws +36 (2d6+11/19-20)"
-special_attacks = "Abyssal roar~faith-stealing strike (DC 27)~stunning descent"
+special_attacks = "Abyssal roar~bleed (2d6)~faith-stealing strike (DC 27)~rend (4 claws, 2d6+16)~stunning descent"
 special_qualities = "heretical soul"
 abilities = ["32", "25", "25", "6", "24", "17"]
 +++
@@ -34,13 +34,12 @@ and a toothy, toad-like head._
 
 ::: statblock
 Challenge rating: 20
-blindsense: 30
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +11
 Type: outsider
 Perception: +43
-Senses: Darkvision 60 ft., Detect good, Detect magic, True seeing
+Senses: Blindsense 30 ft., Darkvision 60 ft., Detect good, Detect magic, True seeing
 Subtype: Chaotic, Demodand, Evil, Extraplanar
 Experience points: 307,200
 :::
@@ -66,12 +65,10 @@ Sr: 31
 
 ::: statblock
 Speed: 40 ft., fly 60 ft. (average)
-Bleed: 2d6
 Melee: bite +36 (2d8+11/19-20 plus bleed), 4 claws +36 (2d6+11/19-20)
 Reach: 20
-Rend: 4 claws, 2d6+16
 Space: 20
-Spec Att: Abyssal roar, faith-stealing strike (DC 27), stunning descent
+Spec Att: Abyssal roar, bleed (2d6), faith-stealing strike (DC 27), rend (4 claws, 2d6+16), stunning descent
 :::
 
 ::: statblock

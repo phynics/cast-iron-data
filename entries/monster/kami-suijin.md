@@ -18,12 +18,12 @@ subtypes = ["kami", "native", "water"]
 size = "large"
 alignment = "neutral"
 ac = "30/12/27"
-hp = "207~18d10+108"
+hp = "207 (18d10+108); fast healing 7"
 fortitude = "+17"
 reflex = "+15"
 will = "+12"
 melee = "bite +24 (2d8+7/19-20), tail slap +19 (1d8+3 plus grab)"
-special_attacks = "whitewater barrier"
+special_attacks = "breath weapon (80-ft. line, 9d6 bludgeoning damage plus push, Reflex DC 25 for half, usable every 1d4 rounds)~constrict (1d8+3)~whitewater barrier"
 special_qualities = "merge with ward, ward (small body of water)"
 abilities = ["24", "15", "23", "18", "22", "19"]
 +++
@@ -50,12 +50,11 @@ Armor class: 30
 Touch: 12
 Flat-footed: 27
 AC modifiers: +2 Dex, +1 dodge, +18 natural, -1 size
-Hit points: 207 (18d10+108)
+Hit points: 207 (18d10+108); [fast healing](ref/umr/fast-healing) 7
 Fort: +17
 Ref: +15
 Will: +12
 Dr: 10/cold iron and evil
-Fh: 7
 Immune: bleed, mind-affecting effects, petrification, polymorph effects
 Resist: acid 10, electricity 10, fire 10
 Sr: 25
@@ -65,13 +64,11 @@ Sr: 25
 
 ::: statblock
 Speed: 30 ft., swim 60 ft., fly 60 ft. (perfect)
-Br Weap: 80-ft. line, 9d6 bludgeoning damage plus push, Reflex DC 25 for half, usable every 1d4 rounds
-Constrict: 1d8+3
 Melee: bite +24 (2d8+7/19-20), tail slap +19 (1d8+3 plus [grab](ref/umr/grab))
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 10
-Spec Att: whitewater barrier
+Spec Att: breath weapon (80-ft. line, 9d6 bludgeoning damage plus push, Reflex DC 25 for half, usable every 1d4 rounds), constrict (1d8+3), whitewater barrier
 :::
 
 ::: statblock

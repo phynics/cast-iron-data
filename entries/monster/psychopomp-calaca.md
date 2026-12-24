@@ -23,10 +23,10 @@ fortitude = "+7"
 reflex = "+10"
 will = "+11"
 melee = "2 slams +11 (1d8)"
-ranged = "+14 (1d8/×4)"
+ranged = "pistol +14 (1d8/×4)"
 special_attacks = "bardic performance~show stopper"
 special_qualities = "antique weapon, spirit touch"
-abilities = ["10", "17", "17", "16", "15", "19"]
+abilities = ["10", "17", "18", "16", "15", "19"]
 +++
 
 _This figure wears a fine suit, vest, gloves, and ascot and has a guitar at the ready. The
@@ -65,7 +65,7 @@ Resist: cold 10, electricity 10
 ::: statblock
 Speed: 30 ft.
 Melee: 2 slams +11 (1d8)
-Ranged: +14 (1d8/×4)
+Ranged: pistol +14 (1d8/×4)
 Spec Att: bardic performance, show stopper
 :::
 
@@ -81,7 +81,7 @@ Per day: 3/day: good hope, heroes' feast\
 ### Statistics
 
 ::: statblock
-Ability scores: Str 10, Dex 17, Con 17, Int 16, Wis 15, Cha 19
+Ability scores: Str 10, Dex 17, Con 18, Int 16, Wis 15, Cha 19
 Base attack bonus: +11
 Combat maneuver bonus: +11 (+13 disarm)
 Combat maneuver defense: 24 (26 vs. disarm)

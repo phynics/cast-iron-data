@@ -25,7 +25,7 @@ reflex = "+14"
 will = "+20"
 melee = "slam +28 (8d8+24 plus energy drain)"
 ranged = "4 bone cannons +15 (6d6+16/×4)"
-special_attacks = "ghostly boarders~spectral energy cannon"
+special_attacks = "energy drain (2 levels, DC 30)~ghostly boarders~spectral energy cannon~trample (8d8+24 plus energy drain, DC 39)"
 special_qualities = "unholy repair"
 abilities = ["42", "18", "-", "11", "20", "25"]
 +++
@@ -57,8 +57,7 @@ Hit points: 299 (26d8+182)
 Fort: +17
 Ref: +14
 Will: +20
-Chan Res: +4
-Defensive abilities: all-around vision, bound souls
+Defensive abilities: all-around vision, bound souls, channel resistance +4
 Immune: [undead traits](ref/umr/undead-traits)
 Sr: 29
 :::
@@ -67,13 +66,11 @@ Sr: 29
 
 ::: statblock
 Speed: swim 60 ft.
-E Drain: 2 levels, DC 30
 Melee: slam +28 (8d8+24 plus energy drain)
 Ranged: 4 bone cannons +15 (6d6+16/×4)
 Reach: 30
 Space: 30
-Spec Att: ghostly boarders, spectral energy cannon
-Trample: 8d8+24 plus energy drain, DC 39
+Spec Att: energy drain (2 levels, DC 30), ghostly boarders, spectral energy cannon, trample (8d8+24 plus energy drain, DC 39)
 :::
 
 ### Statistics

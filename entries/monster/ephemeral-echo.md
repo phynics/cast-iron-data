@@ -55,16 +55,14 @@ Hit points: 84 (8d8+48)
 Fort: +8
 Ref: +5
 Will: +7
-Chan Res: +4
-Defensive abilities: rejuvenation
+Defensive abilities: channel resistance +4, incorporeal, rejuvenation
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 30 ft., fly 30 ft. (perfect), (while corporeal)
+Speed: 30 ft., fly 30 ft. (perfect) (while corporeal)
 Melee: incorporeal touch +9 (1d6 cold plus 1d4 Charisma damage) or 2 slams +13 (1d6+6) (while corporeal)
 Spec Att: bewitching gaze
 :::

@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+6"
 will = "+3"
 melee = "bite +10 (1d8+8 plus bleed), tail slap +5 (1d6+4 plus grab)"
-special_attacks = "bleed 1d6"
+special_attacks = "bleed 1d6~constrict (1d6+8)"
 abilities = ["26", "12", "21", "1", "12", "7"]
 +++
 
@@ -60,11 +60,10 @@ Defensive abilities: anchor (see [giant seahorse](ref/monster/seahorse-giant-sea
 
 ::: statblock
 Speed: swim 40 ft.
-Constrict: 1d6+8
 Melee: bite +10 (1d8+8 plus bleed), tail slap +5 (1d6+4 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 15
-Spec Att: bleed 1d6
+Spec Att: bleed 1d6, constrict (1d6+8)
 :::
 
 ### Statistics

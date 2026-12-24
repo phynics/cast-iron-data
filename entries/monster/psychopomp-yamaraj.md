@@ -21,12 +21,12 @@ subtypes = ["extraplanar", "psychopomp"]
 size = "huge"
 alignment = "neutral"
 ac = "40/21/27"
-hp = "337~25d10+200"
+hp = "337 (25d10+200); fast healing 10"
 fortitude = "+22"
 reflex = "+20"
 will = "+25"
 melee = "bite +32 (2d6+9/19-20 plus grab and poison), 2 claws +32 (2d6+9), tail slap +30 (2d6+4), 2 wings +30 (1d8+4)"
-special_attacks = "poison"
+special_attacks = "breath weapon (60-ft. cone, 20d6 cold, Reflex DC 30 half, usable every 1d4 rounds; or beetles)~poison"
 special_qualities = "final judgment, spirit touch"
 abilities = ["28", "35", "27", "24", "28", "31"]
 +++
@@ -54,13 +54,12 @@ Armor class: 40
 Touch: 21
 Flat-footed: 27
 AC modifiers: +4 armor, +12 Dex, +1 dodge, +15 natural, -2 size
-Hit points: 337 (25d10+200)
+Hit points: 337 (25d10+200); [fast healing](ref/umr/fast-healing) 10
 Fort: +22
 Ref: +20
 Will: +25
 Defensive abilities: lightning drinker
 Dr: 15/adamantine
-Fh: 10
 Immune: cold, electricity, death effects, disease, poison
 Sr: 31
 :::
@@ -69,11 +68,10 @@ Sr: 31
 
 ::: statblock
 Speed: 40 ft., swim 40 ft., fly 60 ft. (good)
-Br Weap: 60-ft. cone, 20d6 cold, Reflex DC 30 half, usable every 1d4 rounds; or beetles
 Melee: bite +32 (2d6+9/19-20 plus [grab](ref/umr/grab) and poison), 2 claws +32 (2d6+9), tail slap +30 (2d6+4), 2 wings +30 (1d8+4)
 Reach: 15
 Space: 15
-Spec Att: poison
+Spec Att: breath weapon (60-ft. cone, 20d6 cold, Reflex DC 30 half, usable every 1d4 rounds; or beetles), poison
 :::
 
 ::: statblock

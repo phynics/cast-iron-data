@@ -25,7 +25,7 @@ reflex = "+11"
 will = "+2"
 melee = "2 claw +8 (1d3+1 plus 1d6 electricity), tail slap +3 (1d4 plus 1d6 electricity)"
 special_attacks = "shocking burst"
-special_qualities = "change shape, electric body"
+special_qualities = "change shape (Small animal only), electric body"
 abilities = ["12", "19", "16", "5", "11", "10"]
 +++
 
@@ -84,7 +84,7 @@ Combat maneuver defense: 20 (24 vs. trip)
 Feats: Combat Reflexes, Improved Initiative, Lightning Reflexes
 Skills: Acrobatics +10 (+14 when jumping), Fly +19, Perception +9
 Languages: Auran
-Special qualities: change shape, electric body
+Special qualities: change shape (Small animal only), electric body
 :::
 
 ### Ecology {#stat-ecology}

@@ -19,12 +19,12 @@ subtypes = ["reptilian"]
 size = "small"
 alignment = "lawful evil"
 ac = "26/15/22"
-hp = "72~5d10+4d8+23~9"
+hp = "72 (9 HD; 5d10+4d8+23)"
 fortitude = "+6"
 reflex = "+9"
 will = "+2 (+1 vs. fear)"
 melee = "+1 rapier +15/+10 (1d4+2/18-20)"
-special_attacks = "death attack (DC 12),~weapon training (light blades +1)"
+special_attacks = "death attack (DC 12)~sneak attack +3d6~weapon training (light blades +1)"
 special_qualities = "armor training 1, crafty, poison use, rogue talents (finesse rogue), trapfinding +1"
 abilities = ["11", "18", "12", "13", "10", "8"]
 +++
@@ -52,13 +52,11 @@ Armor class: 26
 Touch: 15
 Flat-footed: 22
 AC modifiers: +7 armor, +4 Dex, +1 natural, +3 shield, +1 size
-Hit points: 72 (5d10+4d8+23\~9)
+Hit points: 72 (9 HD; 5d10+4d8+23)
 Fort: +6
 Ref: +9
 Will: +2 (+1 vs. fear)
-Defensive abilities: bravery +1
-Evasion: present
-Trap S: +1
+Defensive abilities: bravery +1, evasion, trap sense +1
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 
@@ -67,8 +65,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 ::: statblock
 Speed: 30 ft.
 Melee: +1 rapier +15/+10 (1d4+2/18-20)
-Sneak: +3d6
-Spec Att: death attack (DC 12),, weapon training (light blades +1)
+Spec Att: death attack (DC 12), sneak attack +3d6, weapon training (light blades +1)
 :::
 
 ### Statistics

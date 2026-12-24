@@ -57,7 +57,7 @@ Ref: +8
 Will: +5
 Dr: 5/adamantine
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense

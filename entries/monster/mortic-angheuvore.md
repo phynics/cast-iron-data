@@ -56,7 +56,7 @@ Fort: +5
 Ref: +3
 Will: +2; +4 vs. mind-affecting effects
 Defensive abilities: death gasp, flesh consumption, negative energy affinity
-Vulner: _consecration_
+Weaknesses: vulnerable to _consecration_
 :::
 
 ### Offense

@@ -23,6 +23,7 @@ fortitude = "+6"
 reflex = "+5"
 will = "+1"
 melee = "slam +29 (3d6+15 plus burn)"
+special_attacks = "burn (2d6 fire, DC 20)~trample (3d6+15 plus burn, DC 30)"
 abilities = ["30", "8", "-", "-", "1", "1"]
 +++
 
@@ -60,11 +61,10 @@ Immune: [construct traits](ref/umr/construct-traits)
 
 ::: statblock
 Speed: 30 ft.
-Burn: 2d6 fire, DC 20
+Spec Att: burn (2d6 fire, DC 20), trample (3d6+15 plus burn, DC 30)
 Melee: slam +29 (3d6+15 plus burn)
 Reach: 5
 Space: 10
-Trample: 3d6+15 plus burn, DC 30
 :::
 
 ### Statistics

@@ -35,12 +35,11 @@ humanoid._
 ::: statblock
 Challenge rating: 8
 Type: aberration
-blindsense: 30
 Initiative: +7
 Size: medium
 Alignment: Neutral evil
 Perception: +12
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Aquatic
 Experience points: 4,800
 :::

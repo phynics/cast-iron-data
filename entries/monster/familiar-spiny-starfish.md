@@ -22,6 +22,7 @@ fortitude = "+4"
 reflex = "+1"
 will = "+0"
 melee = "slam -1 (1d2-3 plus grab)"
+special_attacks = "grab (Small)"
 special_qualities = "firm grip"
 abilities = ["4", "13", "14", "-", "11", "3"]
 +++
@@ -33,9 +34,8 @@ Challenge rating: 1/6
 Initiative: +1
 Alignment: Neutral
 Perception: +0
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 20 ft.
 Size: tiny
-tremorsense: 20
 Type: vermin
 Experience points: 65
 :::
@@ -59,7 +59,7 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 5 ft., climb 5 ft., swim 5 ft.
-Grab: Small
+Spec Att: grab (Small)
 Melee: slam -1 (1d2-3 plus grab)
 Reach: 0
 Space: 2-1/2

@@ -19,13 +19,13 @@ subtypes = ["giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "22/11/21"
-hp = "81~4d8+6d10+30~10"
+hp = "81 (10 HD; 4d8+6d10+30)"
 fortitude = "+13"
 reflex = "+10"
 will = "+6"
 melee = "mwk greatsword +18/+13 (3d6+12/19-20)"
 ranged = "mwk composite shortbow +10/+5 (1d8+8/×3)"
-special_attacks = "combat style (two-handed weapon)"
+special_attacks = "combat style (two-handed weapon)~favored enemy (animals +2, humans +4)"
 special_qualities = "favored terrain (forest +2), hunter's bond (wolf animal companion), track +3, wild empathy +3"
 abilities = ["26", "12", "17", "8", "10", "5"]
 +++
@@ -51,7 +51,7 @@ Armor class: 22
 Touch: 11
 Flat-footed: 21
 AC modifiers: +6 armor, +1 deflection, +1 Dex, +5 natural, -1 size
-Hit points: 81 (4d8+6d10+30\~10)
+Hit points: 81 (10 HD; 4d8+6d10+30)
 Fort: +13
 Ref: +10
 Will: +6
@@ -61,12 +61,11 @@ Will: +6
 
 ::: statblock
 Speed: 30 ft.
-Fav En: animals +2, humans +4
 Melee: mwk greatsword +18/+13 (3d6+12/19-20)
 Ranged: mwk composite shortbow +10/+5 (1d8+8/×3)
 Reach: 10
 Space: 10
-Spec Att: combat style (two-handed weapon)
+Spec Att: combat style (two-handed weapon), favored enemy (animals +2, humans +4)
 :::
 
 ### Tactics

@@ -24,6 +24,7 @@ fortitude = "+4"
 reflex = "+6"
 will = "+8"
 melee = "incorporeal touch +10 (1d8 plus energy drain and rend faith)"
+special_attacks = "energy drain (1 level, DC 16)"
 abilities = ["-", "18", "-", "10", "11", "14"]
 +++
 
@@ -52,9 +53,8 @@ Hit points: 52 (8d8+16)
 Fort: +4
 Ref: +6
 Will: +8
-Chan Res: +4
+Defensive abilities: channel resistance +4, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 Weaknesses: Razmiri aversion
 :::
 
@@ -62,7 +62,7 @@ Weaknesses: Razmiri aversion
 
 ::: statblock
 Speed: fly 60 ft. (perfect)
-E Drain: 1 level, DC 16
+Spec Att: energy drain (1 level, DC 16)
 Melee: incorporeal touch +10 (1d8 plus energy drain and rend faith)
 :::
 

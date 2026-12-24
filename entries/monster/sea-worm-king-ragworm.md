@@ -23,7 +23,7 @@ fortitude = "+17"
 reflex = "+14"
 will = "+8"
 melee = "bite +20 (2d8+13/19-20 plus grab), slam +20 (2d6+13 plus poison), tail slap +15 (2d8+6 plus poison)"
-special_attacks = "eversible pharynx~poison~vortex attack"
+special_attacks = "eversible pharynx~fast swallow~poison~swallow whole (4d6 bludgeoning damage, AC 16, 18 hp)~vortex attack"
 special_qualities = "compression"
 abilities = ["37", "28", "27", "-", "17", "2"]
 +++
@@ -37,9 +37,8 @@ Size: gargantuan
 Initiative: +9
 Alignment: Neutral
 Perception: +3
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Subtype: Aquatic
-tremorsense: 60
 Type: vermin
 Experience points: 25,600
 :::
@@ -62,13 +61,11 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 30 ft., burrow 20 ft., swim 40 ft.
-F Swallow: present
 Melee: bite +20 (2d8+13/19-20 plus [grab](ref/umr/grab)), slam +20 (2d6+13 plus poison), tail slap +15 (2d8+6 plus poison)
 Reach: 20
 Reach P: 25 ft. with bite
 Space: 20
-Spec Att: eversible pharynx, poison, vortex attack
-Swallow: 4d6 bludgeoning damage, AC 16, 18 hp
+Spec Att: eversible pharynx, fast swallow, poison, swallow whole (4d6 bludgeoning damage, AC 16, 18 hp), vortex attack
 :::
 
 ### Statistics

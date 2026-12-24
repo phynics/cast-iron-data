@@ -18,7 +18,7 @@ creature_type = "aberration"
 size = "large"
 alignment = "neutral"
 ac = "27/13/23"
-hp = "123~13d8+65"
+hp = "123 (13d8+65); fast healing 5"
 fortitude = "+10"
 reflex = "+9"
 will = "+15"
@@ -37,10 +37,9 @@ Type: aberration
 aura: [mental static](ref/umr/mental-static-aura) (30 ft., DC 22)
 Initiative: +7
 Size: large
-Lifesense: present
 Alignment: Neutral
 Perception: +21
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Experience points: 9,600
 :::
 
@@ -51,13 +50,12 @@ Armor class: 27
 Touch: 13
 Flat-footed: 23
 AC modifiers: +4 armor, +3 Dex, +1 dodge, +6 natural, +4 shield, -1 size
-Hit points: 123 (13d8+65)
+Hit points: 123 (13d8+65); [fast healing](ref/umr/fast-healing) 5
 Fort: +10
 Ref: +9
 Will: +15
-Amorph: present
+Defensive abilities: amorphous
 Dr: 5/-
-Fh: 5
 Sr: 21
 :::
 

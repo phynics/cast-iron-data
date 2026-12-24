@@ -21,7 +21,7 @@ ac = "16/11/16"
 hp = "39~6d8+12"
 fortitude = "+4"
 reflex = "+2"
-will = "+9"
+will = "+8"
 melee = "2 slams +8 (1d8+2)"
 ranged = "flotsam missile +5 (1d8+2)"
 special_qualities = "discorporate"
@@ -52,7 +52,7 @@ AC modifiers: +5 natural, +1 size
 Hit points: 39 (6d8+12)
 Fort: +4
 Ref: +2
-Will: +9
+Will: +8
 Defensive abilities: flotsam repair
 Dr: 5/slashing
 Immune: [undead traits](ref/umr/undead-traits)

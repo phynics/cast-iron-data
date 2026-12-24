@@ -19,11 +19,12 @@ subtypes = ["automaton", "extraplanar"]
 size = "medium"
 alignment = "lawful neutral"
 ac = "18/13/15"
-hp = "53~6d10+20"
+hp = "53 (6d10+20); fast healing 5"
 fortitude = "+1"
 reflex = "+4"
 will = "+3"
 melee = "bite +10 (1d6+4 plus grab), 2 claws +10 (1d4+4)"
+special_attacks = "pounce~rake (2 claws, 1d4+4)"
 special_qualities = "adaptive camouflage, automaton core, astral blink, intelligent construct"
 abilities = ["18", "16", "-", "13", "15", "12"]
 +++
@@ -50,12 +51,11 @@ Armor class: 18
 Touch: 13
 Flat-footed: 15
 AC modifiers: +3 Dex, +5 natural
-Hit points: 53 (6d10+20)
+Hit points: 53 (6d10+20); [fast healing](ref/umr/fast-healing) 5
 Fort: +1
 Ref: +4
 Will: +3
 Dr: 5/magic
-Fh: 5
 Immune: [construct traits](ref/umr/construct-traits), electricity
 Resist: cold 10, sonic 10
 Sr: 16
@@ -65,11 +65,9 @@ Weaknesses: vulnerable mind
 ### Offense
 
 ::: statblock
-Speed: 50 ft., climb 20 ft.
+Speed: 50 ft., climb 20 ft.; sprint
 Melee: bite +10 (1d6+4 plus [grab](ref/umr/grab)), 2 claws +10 (1d4+4)
-Pounce: present
-Rake: 2 claws, 1d4+4
-Sp Extra: sprint
+Spec Att: pounce, rake (2 claws, 1d4+4)
 :::
 
 ::: statblock

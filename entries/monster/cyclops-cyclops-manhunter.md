@@ -19,13 +19,13 @@ subtypes = ["giant"]
 size = "large"
 alignment = "neutral evil"
 ac = "21/10/20"
-hp = "80~10d8+2d10+24~12"
+hp = "80 (12 HD; 10d8+2d10+24)"
 fortitude = "+13"
 reflex = "+8"
 will = "+6"
 melee = "mwk greataxe +17/+12 (3d6+10/×3)"
 ranged = "+1 composite longbow +10/+5 (2d6+8/×3)"
-special_attacks = "combat style (two-handed weapon)"
+special_attacks = "combat style (two-handed weapon)~favored enemy (humans +2)"
 special_qualities = "flash of insight, track +1, wild empathy +2"
 abilities = ["25", "12", "15", "8", "15", "10"]
 +++
@@ -54,23 +54,22 @@ Armor class: 21
 Touch: 10
 Flat-footed: 20
 AC modifiers: +4 armor, +1 Dex, +7 natural, -1 size
-Hit points: 80 (10d8+2d10+24\~12)
+Hit points: 80 (12 HD; 10d8+2d10+24)
 Fort: +13
 Ref: +8
 Will: +6
-Ferocity: present
+Defensive abilities: ferocity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Fav En: humans +2
 Melee: mwk greataxe +17/+12 (3d6+10/×3)
 Ranged: +1 composite longbow +10/+5 (2d6+8/×3)
 Reach: 10
 Space: 10
-Spec Att: combat style (two-handed weapon)
+Spec Att: combat style (two-handed weapon), favored enemy (humans +2)
 :::
 
 ### Statistics

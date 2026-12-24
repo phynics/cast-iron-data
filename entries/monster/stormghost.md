@@ -21,12 +21,12 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "chaotic evil"
 ac = "30/18/21"
-hp = "212~17d10+119"
+hp = "212 (17d10+119); regeneration 5 (acid)"
 fortitude = "+12"
 reflex = "+18"
 will = "+12"
 melee = "bite +24 (1d8+8), 2 claws +24 (1d8+8/19-20 plus 1d6 electricity)"
-special_attacks = "impaling leap,~static blast"
+special_attacks = "impaling leap~sneak attack +3d6~static blast"
 special_qualities = "adaptive camouflage"
 abilities = ["27", "27", "24", "11", "14", "16"]
 +++
@@ -53,12 +53,11 @@ Armor class: 30
 Touch: 18
 Flat-footed: 21
 AC modifiers: +8 Dex, +1 dodge, +12 natural, -1 size
-Hit points: 212 (17d10+119)
+Hit points: 212 (17d10+119); [regeneration](ref/umr/regeneration) 5 (acid)
 Fort: +12
 Ref: +18
 Will: +12
 Immune: disease, electricity, poison
-Regen: 5 (acid)
 Resist: cold 10, fire 10
 :::
 
@@ -69,9 +68,8 @@ Speed: 50 ft., climb 30 ft.
 Melee: bite +24 (1d8+8), 2 claws +24 (1d8+8/19-20 plus 1d6 electricity)
 Reach: 5
 Reach P: 10 ft. with claws
-Sneak: +3d6
 Space: 10
-Spec Att: impaling leap,, static blast
+Spec Att: impaling leap, sneak attack +3d6, static blast
 :::
 
 ::: statblock

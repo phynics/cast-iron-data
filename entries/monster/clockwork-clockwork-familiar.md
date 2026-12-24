@@ -60,7 +60,7 @@ Will: +2
 Dr: 5/adamantine
 Immune: [construct traits](ref/umr/construct-traits)
 Resist: cold 10, fire 10
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense

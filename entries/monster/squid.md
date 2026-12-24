@@ -53,14 +53,13 @@ Hit points: 13 (3d8)
 Fort: +3
 Ref: +7
 Will: +2
-Ink: 5
+Defensive abilities: ink cloud (5-ft. radius)
 :::
 
 ### Offense
 
 ::: statblock
-Speed: swim 60 ft.
-Jet: 240
+Speed: swim 60 ft.; jet 240 ft.
 Melee: bite +4 (1d3+2), tentacles +2 (1d4+1 plus [grab](ref/umr/grab))
 :::
 

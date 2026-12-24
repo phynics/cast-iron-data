@@ -56,7 +56,7 @@ Hit points: 46 (5d8+20)
 Fort: +6
 Ref: +7
 Will: +7; +2 vs. enchantment, +4 vs. mind-affecting effects
-Evasion: present
+Defensive abilities: evasion
 Immune: disease
 :::
 

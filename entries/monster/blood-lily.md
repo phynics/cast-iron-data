@@ -25,7 +25,7 @@ reflex = "+9"
 will = "+3"
 melee = "2 slams +16 (2d6+4 plus poison and trip)"
 ranged = "4 petal spikes +16 (1d8/19-20 plus bleed)"
-special_attacks = "petal spikes~poison~trip"
+special_attacks = "bleed (1d8)~petal spikes~poison~trip"
 special_qualities = "amphibious"
 abilities = ["18", "19", "16", "2", "7", "9"]
 +++
@@ -39,10 +39,9 @@ Initiative: +4
 Size: large
 Alignment: Neutral
 Perception: +8
-Senses: Low-light vision
+Senses: Low-light vision, Tremorsense 60 ft.
 Type: plant
 Subtype: Aquatic
-tremorsense: 60
 Experience points: 9,600
 :::
 
@@ -65,13 +64,12 @@ Immune: [plant traits](ref/umr/plant-traits)
 
 ::: statblock
 Speed: 30 ft., swim 30 ft.
-Bleed: 1d8
 Melee: 2 slams +16 (2d6+4 plus poison and trip)
 Ranged: 4 petal spikes +16 (1d8/19-20 plus bleed)
 Reach: 10
 Reach P: 20 ft. with slam
 Space: 10
-Spec Att: petal spikes, poison, trip
+Spec Att: bleed (1d8), petal spikes, poison, trip
 :::
 
 ### Statistics

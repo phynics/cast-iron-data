@@ -19,7 +19,7 @@ subtypes = ["extraplanar", "shapechanger"]
 size = "medium"
 alignment = "neutral evil"
 ac = "15/14/11"
-hp = "19~3d10+3"
+hp = "19 (3d10+3); fast healing 1"
 fortitude = "+4"
 reflex = "+6"
 will = "+2"
@@ -50,13 +50,12 @@ Armor class: 15
 Touch: 14
 Flat-footed: 11
 AC modifiers: +3 Dex, +1 dodge, +1 natural
-Hit points: 19 (3d10+3)
+Hit points: 19 (3d10+3); [fast healing](ref/umr/fast-healing) 1
 Fort: +4
 Ref: +6
 Will: +2
-Fh: 1
 Resist: acid 5, fire 5
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense

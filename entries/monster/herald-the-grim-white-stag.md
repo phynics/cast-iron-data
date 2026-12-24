@@ -21,12 +21,12 @@ subtypes = ["extraplanar", "good", "lawful"]
 size = "colossal"
 alignment = "lawful good"
 ac = "25/5/22"
-hp = "225~18d10+126"
+hp = "225 (18d10+126); regeneration 5 (evil weapons and effects)"
 fortitude = "+18"
 reflex = "+13"
 will = "+7; +4 vs. poison, +4 resistance vs. evil"
 melee = "gore +25 (4d6+14/19-20 plus push), 2 hooves +19 (2d8+7)"
-special_attacks = "lay on hands (10/day, 9d6)"
+special_attacks = "lay on hands (10/day, 9d6)~push (gore, 10 ft.)~trample (2d8+21, DC 33)"
 special_qualities = "bugle, cascade of spears"
 abilities = ["39", "14", "25", "10", "13", "12"]
 +++
@@ -54,13 +54,12 @@ Armor class: 25
 Touch: 5
 Flat-footed: 22
 AC modifiers: +2 Dex, +1 dodge, +20 natural, -8 size; +4 deflection vs. evil
-Hit points: 225 (18d10+126)
+Hit points: 225 (18d10+126); [regeneration](ref/umr/regeneration) 5 (evil weapons and effects)
 Fort: +18
 Ref: +13
 Will: +7; +4 vs. poison, +4 resistance vs. evil
 Dr: 10/evil and silver
 Immune: electricity, petrification
-Regen: 5 (evil weapons and effects)
 Resist: cold 10, sonic 10
 Sr: 26
 :::
@@ -70,11 +69,9 @@ Sr: 26
 ::: statblock
 Speed: 40 ft.
 Melee: gore +25 (4d6+14/19-20 plus push), 2 hooves +19 (2d8+7)
-Push: gore, 10 ft.
 Reach: 20
 Space: 30
-Spec Att: lay on hands (10/day, 9d6)
-Trample: 2d8+21, DC 33
+Spec Att: lay on hands (10/day, 9d6), push (gore, 10 ft.), trample (2d8+21, DC 33)
 :::
 
 ::: statblock

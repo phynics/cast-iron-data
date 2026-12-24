@@ -22,7 +22,7 @@ fortitude = "+12"
 reflex = "+10"
 will = "+7"
 melee = "bite +18 (2d6+13 plus grab), tail slap +12 (2d8+6)"
-special_attacks = "snap bite"
+special_attacks = "constrict (2d6+13)~snap bite"
 special_qualities = "hold breath"
 abilities = ["36", "12", "21", "1", "15", "2"]
 +++
@@ -58,11 +58,10 @@ Will: +7
 
 ::: statblock
 Speed: 30 ft., swim 40 ft.
-Constrict: 2d6+13
 Melee: bite +18 (2d6+13 plus [grab](ref/umr/grab)), tail slap +12 (2d8+6)
 Reach: 20
 Space: 20
-Spec Att: snap bite
+Spec Att: constrict (2d6+13), snap bite
 :::
 
 ### Statistics

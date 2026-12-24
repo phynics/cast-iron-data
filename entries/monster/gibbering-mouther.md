@@ -23,7 +23,7 @@ fortitude = "+8"
 reflex = "+4"
 will = "+5"
 melee = "6 bites +7 (1d4 plus grab)"
-special_attacks = "blood drain~gibbering~ground manipulation~spittle (+6 ranged touch)"
+special_attacks = "blood drain~engulf (6d4 damage plus 2 Con damage, AC 13, hp 4)~gibbering~ground manipulation~spittle (+6 ranged touch)"
 abilities = ["10", "17", "24", "4", "13", "12"]
 +++
 
@@ -52,7 +52,7 @@ Hit points: 46 (4d8+28)
 Fort: +8
 Ref: +4
 Will: +5
-Amorph: present
+Defensive abilities: amorphous
 Dr: 5/bludgeoning
 Immune: critical hits, precision damage
 :::
@@ -61,9 +61,8 @@ Immune: critical hits, precision damage
 
 ::: statblock
 Speed: 10 ft., swim 20 ft.
-Engulf: 6d4 damage plus 2 Con damage, AC 13, hp 4
 Melee: 6 bites +7 (1d4 plus [grab](ref/umr/grab))
-Spec Att: blood drain, gibbering, ground manipulation, spittle (+6 ranged touch)
+Spec Att: blood drain, engulf (6d4 damage plus 2 Con damage, AC 13, hp 4), gibbering, ground manipulation, spittle (+6 ranged touch)
 :::
 
 ### Statistics

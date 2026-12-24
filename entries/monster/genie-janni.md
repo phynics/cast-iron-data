@@ -61,10 +61,9 @@ Resist: fire 10
 ### Offense
 
 ::: statblock
-Speed: 30 ft., fly 20 ft. (perfect)
+Speed: 30 ft., fly 20 ft. (perfect); 20 ft., fly 15 ft. (perfect) in chainmail
 Melee: scimitar +9/+4 (1d6+4/18-20)
 Ranged: composite longbow +8/+3 (1d8+3/×3)
-Sp Extra: 20 ft., fly 15 ft. (perfect) in chainmail
 Spec Att: change size
 :::
 

@@ -25,7 +25,7 @@ reflex = "+7"
 will = "+9; +2 vs. enchantments"
 melee = "+1 scimitar +16/+11 (1d6+5/15-20)"
 ranged = "heavy crossbow +12 (1d10/19-20)"
-special_attacks = "smite good 4/day (+3 attack and AC, +10 damage)"
+special_attacks = "channel negative energy (DC 18, 5d6)~smite good 4/day (+3 attack and AC, +10 damage)"
 special_qualities = "cruelties (dazed, nauseated, sickened, staggered), fiendish boon (weapon +2, 2/day), poison use, touch of corruption 8/day (5d6)"
 abilities = ["18", "12", "12", "12", "8", "16"]
 +++
@@ -67,10 +67,9 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: DC 18, 5d6
 Melee: +1 scimitar +16/+11 (1d6+5/15-20)
 Ranged: heavy crossbow +12 (1d10/19-20)
-Spec Att: smite good 4/day (+3 attack and AC, +10 damage)
+Spec Att: channel negative energy (DC 18, 5d6), smite good 4/day (+3 attack and AC, +10 damage)
 :::
 
 ::: statblock

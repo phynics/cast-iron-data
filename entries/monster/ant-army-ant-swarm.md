@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+5"
 will = "+3"
 melee = "swarm (3d6)"
-special_attacks = "cling~consume~(DC 15)"
+special_attacks = "cling~consume~distraction (DC 15)"
 abilities = ["1", "15", "10", "-", "10", "2"]
 +++
 
@@ -61,11 +61,10 @@ Immune: weapon damage
 
 ::: statblock
 Speed: 30 ft., climb 30 ft.
-Distraction: present
 Melee: swarm (3d6)
 Reach: 0
 Space: 10
-Spec Att: cling, consume, (DC 15)
+Spec Att: cling, consume, distraction (DC 15)
 :::
 
 ### Statistics

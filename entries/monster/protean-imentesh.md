@@ -21,12 +21,12 @@ subtypes = ["chaotic", "extraplanar", "protean", "shapechanger"]
 size = "large"
 alignment = "chaotic neutral"
 ac = "25/12/22"
-hp = "123~13d10+52"
+hp = "123 (13d10+52); fast healing 5"
 fortitude = "+12"
 reflex = "+7"
 will = "+14"
 melee = "bite +19 (2d6+7), 2 claws +19 (1d8+7), tail +17 (1d8+3 plus grab)"
-special_attacks = "inflict warpwave"
+special_attacks = "constrict (1d8+7)~inflict warpwave~sneak attack +4d6"
 special_qualities = "change shape (greater polymorph)"
 abilities = ["24", "17", "18", "23", "18", "21"]
 +++
@@ -36,13 +36,12 @@ claws._
 
 ::: statblock
 Challenge rating: 10
-blindsense: 30
 Alignment: Chaotic neutral
 Initiative: +7
 Size: large
 Type: outsider
 Perception: +20
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Experience points: 9,600
 :::
@@ -54,13 +53,12 @@ Armor class: 25
 Touch: 12
 Flat-footed: 22
 AC modifiers: +3 Dex, +13 natural, -1 size
-Hit points: 123 (13d10+52)
+Hit points: 123 (13d10+52); [fast healing](ref/umr/fast-healing) 5
 Fort: +12
 Ref: +7
 Will: +14
 Defensive abilities: amorphous anatomy, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 10/lawful
-Fh: 5
 Immune: acid, polymorph
 Resist: electricity 10, sonic 10
 Sr: 21
@@ -70,12 +68,10 @@ Sr: 21
 
 ::: statblock
 Speed: 30 ft., swim 30 ft., fly 30 ft. (perfect)
-Constrict: 1d8+7
 Melee: bite +19 (2d6+7), 2 claws +19 (1d8+7), tail +17 (1d8+3 plus [grab](ref/umr/grab))
 Reach: 10
-Sneak: +4d6
 Space: 10
-Spec Att: inflict warpwave
+Spec Att: constrict (1d8+7), inflict warpwave, sneak attack +4d6
 :::
 
 ::: statblock

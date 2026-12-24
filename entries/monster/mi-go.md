@@ -26,7 +26,7 @@ fortitude = "+10"
 reflex = "+7"
 will = "+4"
 melee = "4 claws +10 (1d4+3 plus grab)"
-special_attacks = "evisceration"
+special_attacks = "evisceration~grab~sneak attack +2d6"
 special_qualities = "deceptive, item creation, no breath, starflight"
 abilities = ["16", "20", "21", "25", "14", "15"]
 +++
@@ -36,12 +36,11 @@ and a tangle of spiky, clawed legs._
 
 ::: statblock
 Challenge rating: 6
-blindsight: 30
 Initiative: +5
 Size: medium
 Alignment: Neutral evil
 Perception: +12
-Senses: Low-light vision
+Senses: Blindsight 30 ft., Low-light vision
 Type: plant
 Experience points: 2,400
 :::
@@ -66,10 +65,8 @@ Resist: electricity 10, fire 10
 
 ::: statblock
 Speed: 30 ft., fly 50 ft. (good)
-Grab: present
 Melee: 4 claws +10 (1d4+3 plus grab)
-Sneak: +2d6
-Spec Att: evisceration
+Spec Att: evisceration, grab, sneak attack +2d6
 :::
 
 ### Statistics

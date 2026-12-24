@@ -41,8 +41,7 @@ Initiative: +4
 Type: Magical beast
 Alignment: Neutral
 Perception: +15
-Senses: Darkvision 60 ft., Low-light vision, Scent
-tremorsense: 30
+Senses: Darkvision 60 ft., Low-light vision, Scent, Tremorsense 30 ft.
 Experience points: 9,600
 :::
 
@@ -57,7 +56,7 @@ Hit points: 138 (12d10+72)
 Fort: +14
 Ref: +10
 Will: +5; +4 vs. mind-affecting effects
-Ferocity: present
+Defensive abilities: ferocity
 Resist: cold 20
 :::
 

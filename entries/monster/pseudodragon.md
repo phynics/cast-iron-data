@@ -31,12 +31,11 @@ tipped with a barbed stinger._
 
 ::: statblock
 Challenge rating: 1
-blindsense: 60
 Type: dragon
 Initiative: +2
 Alignment: Neutral good
 Perception: +6
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 60 ft., Darkvision 60 ft., Low-light vision
 Size: tiny
 Experience points: 400
 :::

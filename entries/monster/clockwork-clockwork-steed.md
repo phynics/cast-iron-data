@@ -24,7 +24,7 @@ fortitude = "+2"
 reflex = "+5"
 will = "+2"
 melee = "bite +14 (1d8+7), 2 hooves +9 (1d6+3)"
-special_attacks = "powerful kick"
+special_attacks = "powerful kick~trample (1d6+7, DC 21)"
 special_qualities = "difficult to create, swift reactions, winding"
 abilities = ["24", "13", "-", "-", "10", "1"]
 +++
@@ -55,7 +55,7 @@ Fort: +2
 Ref: +5
 Will: +2
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
@@ -65,8 +65,7 @@ Speed: 50 ft.
 Melee: bite +14 (1d8+7), 2 hooves +9 (1d6+3)
 Reach: 5
 Space: 10
-Spec Att: powerful kick
-Trample: 1d6+7, DC 21
+Spec Att: powerful kick, trample (1d6+7, DC 21)
 :::
 
 ### Statistics

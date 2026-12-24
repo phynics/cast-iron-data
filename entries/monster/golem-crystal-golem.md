@@ -36,8 +36,7 @@ Initiative: +1
 Size: large
 Alignment: Neutral
 Perception: +3
-Senses: Darkvision 60 ft., Low-light vision
-thoughtsense: 60
+Senses: Darkvision 60 ft., Low-light vision, Thoughtsense 60 ft.
 Experience points: 12,800
 :::
 

@@ -23,7 +23,7 @@ fortitude = "+7"
 reflex = "+9"
 will = "+8"
 melee = "bite +11 (1d8+9 plus grab)"
-special_attacks = "dimensional bark~howl"
+special_attacks = "constrict (1d8+9)~dimensional bark~howl"
 abilities = ["22", "15", "18", "6", "13", "15"]
 +++
 
@@ -58,11 +58,10 @@ Will: +8
 
 ::: statblock
 Speed: 50 ft.
-Constrict: 1d8+9
 Melee: bite +11 (1d8+9 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: dimensional bark, howl
+Spec Att: constrict (1d8+9), dimensional bark, howl
 :::
 
 ::: statblock

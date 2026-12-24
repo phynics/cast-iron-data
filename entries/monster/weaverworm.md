@@ -23,7 +23,7 @@ fortitude = "+7"
 reflex = "+7"
 will = "+9"
 melee = "1 bite +9 (2d6+7), 2 claws +9 (1d8+7 plus paralytic nails)"
-special_attacks = "drag~weaver's song~paralytic nails"
+special_attacks = "drag~weaver's song~paralytic nails~web (+11 ranged, DC 19, 10 hp)"
 abilities = ["24", "18", "18", "13", "14", "17"]
 +++
 
@@ -39,8 +39,7 @@ Size: huge
 Initiative: +18
 Alignment: Neutral evil
 Perception: +10
-Senses: Darkvision 60 ft.
-tremorsense: 30
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Experience points: 4,800
 :::
 
@@ -64,8 +63,7 @@ Speed: 30 ft., burrow 10 ft., climb 30 ft.
 Melee: 1 bite +9 (2d6+7), 2 claws +9 (1d8+7 plus paralytic nails)
 Reach: 15
 Space: 15
-Spec Att: drag, weaver's song, paralytic nails
-Web: +11 ranged, DC 19, 10 hp
+Spec Att: drag, weaver's song, paralytic nails, web (+11 ranged, DC 19, 10 hp)
 :::
 
 ### Statistics

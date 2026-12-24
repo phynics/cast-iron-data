@@ -23,6 +23,7 @@ fortitude = "+6"
 reflex = "+3"
 will = "+3"
 melee = "mwk halberd +10 (1d10+4/×3 plus disease), gore +3 (1d6+1) or gore +8 (1d6+4)"
+special_attacks = "powerful charge (gore, 3d6+4)"
 abilities = ["17", "14", "15", "8", "5", "6"]
 +++
 
@@ -63,7 +64,7 @@ Sr: 15
 ::: statblock
 Speed: 30 ft.
 Melee: mwk halberd +10 (1d10+4/×3 plus disease), gore +3 (1d6+1) or gore +8 (1d6+4)
-Pow Ch: gore, 3d6+4
+Spec Att: powerful charge (gore, 3d6+4)
 :::
 
 ::: statblock

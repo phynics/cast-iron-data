@@ -32,13 +32,13 @@ head and neck to just above his ankles._
 
 ::: statblock
 Challenge rating: 2
-blindsense: 60
 Type: humanoid
 Initiative: +1
 Size: medium
 Alignment: Neutral good
 Perception: +2
 Experience points: 600
+Senses: Blindsense 60 ft.
 :::
 
 ### Defense

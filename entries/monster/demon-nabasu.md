@@ -23,7 +23,7 @@ fortitude = "+9"
 reflex = "+9"
 will = "+9"
 melee = "2 claws +15 (1d6+6), bite +15 (1d8+6)"
-special_attacks = "consume life~death-stealing gaze"
+special_attacks = "consume life~death-stealing gaze~sneak attack +2d6"
 abilities = ["22", "17", "22", "15", "16", "19"]
 +++
 
@@ -64,8 +64,7 @@ Sr: 19
 ::: statblock
 Speed: 30 ft., fly 60 ft. (average)
 Melee: 2 claws +15 (1d6+6), bite +15 (1d8+6)
-Sneak: +2d6
-Spec Att: consume life, death-stealing gaze
+Spec Att: consume life, death-stealing gaze, sneak attack +2d6
 :::
 
 ::: statblock

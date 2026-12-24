@@ -18,11 +18,12 @@ subtypes = ["chaotic", "extraplanar", "good"]
 size = "colossal"
 alignment = "chaotic good"
 ac = "37/5/34"
-hp = "409~21d10+294"
+hp = "409 (21d10+294); regeneration 15 (evil)"
 fortitude = "+21"
 reflex = "+15"
 will = "+21; +8 resistance vs. mind-affecting"
 melee = "maul of the titans +33/+28/+23/+18 (6d8+28/17-20) or 2 slams +30 (2d8+17)"
+special_attacks = "trample (2d8+25, DC 37)"
 special_qualities = "change shape (any humanoid; alter self)"
 abilities = ["45", "16", "39", "21", "28", "24"]
 +++
@@ -49,24 +50,23 @@ Armor class: 37
 Touch: 5
 Flat-footed: 34
 AC modifiers: +9 armor, +3 Dex, +23 natural, -8 size
-Hit points: 409 (21d10+294)
+Hit points: 409 (21d10+294); [regeneration](ref/umr/regeneration) 15 (evil)
 Fort: +21
 Ref: +15
 Will: +21; +8 resistance vs. mind-affecting
 Dr: 15/evil
 Immune: aging, death effects, disease
-Regen: 15 (evil)
 Sr: 32
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 60 ft., (40 ft. in armor)
+Speed: 60 ft. (40 ft. in armor)
 Melee: maul of the titans +33/+28/+23/+18 (6d8+28/17-20) or 2 slams +30 (2d8+17)
 Reach: 30
 Space: 30
-Trample: 2d8+25, DC 37
+Spec Att: trample (2d8+25, DC 37)
 :::
 
 ::: statblock

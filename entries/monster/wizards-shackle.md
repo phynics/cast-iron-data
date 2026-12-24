@@ -34,11 +34,10 @@ _This eel-like creature has a thick, greasy body and a large, circular mouth ful
 ::: statblock
 Challenge rating: 1/2
 Type: aberration
-blindsight: 60
 Initiative: +0
 Alignment: Neutral
 Perception: +6
-Senses: Arcane sight
+Senses: Arcane sight, Blindsight 60 ft.
 Subtype: Aquatic
 Size: tiny
 Experience points: 200

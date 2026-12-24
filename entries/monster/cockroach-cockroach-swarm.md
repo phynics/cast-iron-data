@@ -24,6 +24,7 @@ fortitude = "+6"
 reflex = "+3"
 will = "+1"
 melee = "swarm (1d6)"
+special_attacks = "distraction (DC 14)"
 special_qualities = "hold breath"
 abilities = ["1", "15", "14", "-", "10", "2"]
 +++
@@ -37,9 +38,8 @@ Size: diminutive
 Initiative: +2
 Alignment: Neutral
 Perception: +4
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Subtype: Swarm
-tremorsense: 30
 Type: vermin
 Experience points: 600
 :::
@@ -64,7 +64,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity), swarm traits
 
 ::: statblock
 Speed: 20 ft., climb 20 ft., fly 30 ft. (poor)
-Distraction: 14
+Spec Att: distraction (DC 14)
 Melee: swarm (1d6)
 Reach: 0
 Space: 10

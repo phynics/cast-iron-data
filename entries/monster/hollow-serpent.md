@@ -22,12 +22,12 @@ subtypes = ["reptilian"]
 size = "large"
 alignment = "neutral evil"
 ac = "31/19/21"
-hp = "230~20d8+140"
+hp = "230 (20d8+140); fast healing 10"
 fortitude = "+14"
 reflex = "+17"
 will = "+18"
 melee = "bite +23 (4d10+10 plus grab)"
-special_attacks = "dissonant hiss~life-stealing coils"
+special_attacks = "channel negative energy (8d6, DC 24, 9/day)~constrict (4d10+10 plus energy drain)~dissonant hiss~energy drain (1 level, DC 26)~life-stealing coils"
 abilities = ["25", "29", "-", "6", "19", "22"]
 +++
 
@@ -42,10 +42,9 @@ Challenge rating: 16
 aura: desiccation (30 ft., 1d4 Cha damage, Fort DC 26 negates)
 Initiative: +9
 Size: large
-Lifesense: present
 Alignment: Neutral evil
 Perception: +17
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Subtype: Reptilian
 Type: undead
 Experience points: 76,800
@@ -58,13 +57,12 @@ Armor class: 31
 Touch: 19
 Flat-footed: 21
 AC modifiers: +9 Dex, +1 dodge, +12 natural, -1 size
-Hit points: 230 (20d8+140)
+Hit points: 230 (20d8+140); [fast healing](ref/umr/fast-healing) 10
 Fort: +14
 Ref: +17
 Will: +18
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 10/magic and silver
-Fh: 10
 Immune: [undead traits](ref/umr/undead-traits)
 Sr: 27
 :::
@@ -73,13 +71,10 @@ Sr: 27
 
 ::: statblock
 Speed: 50 ft., climb 50 ft.
-Ch N En: 8d6, DC 24, 9/day
-Constrict: 4d10+10 plus energy drain
-E Drain: 1 level, DC 26
 Melee: bite +23 (4d10+10 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: dissonant hiss, life-stealing coils
+Spec Att: channel negative energy (8d6, DC 24, 9/day), constrict (4d10+10 plus energy drain), dissonant hiss, energy drain (1 level, DC 26), life-stealing coils
 :::
 
 ::: statblock

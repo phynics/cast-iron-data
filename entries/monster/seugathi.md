@@ -21,7 +21,7 @@ creature_type = "aberration"
 size = "large"
 alignment = "chaotic evil"
 ac = "19/14/14"
-hp = "67~9d8+27"
+hp = "67 (9d8+27); fast healing 5"
 fortitude = "+6"
 reflex = "+8"
 will = "+9"
@@ -42,8 +42,7 @@ Alignment: Chaotic evil
 Initiative: +9
 Size: large
 Perception: +15
-Senses: Darkvision 120 ft., Detect thoughts
-tremorsense: 30
+Senses: Darkvision 120 ft., Detect thoughts, Tremorsense 30 ft.
 Experience points: 2,400
 :::
 
@@ -54,12 +53,11 @@ Armor class: 19
 Touch: 14
 Flat-footed: 14
 AC modifiers: +4 armor, +5 Dex, +1 natural, -1 size
-Hit points: 67 (9d8+27)
+Hit points: 67 (9d8+27); [fast healing](ref/umr/fast-healing) 5
 Fort: +6
 Ref: +8
 Will: +9
 Dr: 10/slashing or piercing
-Fh: 5
 Immune: mind-affecting effects, poison
 Sr: 17
 :::

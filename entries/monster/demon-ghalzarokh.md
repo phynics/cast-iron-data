@@ -22,8 +22,8 @@ hp = "218~19d10+114"
 fortitude = "+17"
 reflex = "+11"
 will = "+18"
-melee = "bite +25 (1d8+7), 4 claws +25 (2d4+7/19-20)"
-special_attacks = "project blame"
+melee = "bite +25 (2d8+7), 4 claws +25 (2d4+7/19-20)"
+special_attacks = "breath weapon (30-foot cone, once every 1d4 rounds, 10d6 acid and 10d6 fire, Reflex DC 25 half)~project blame~rend (2 claws, 2d4+10)"
 abilities = ["25", "16", "22", "16", "25", "22"]
 +++
 
@@ -63,12 +63,10 @@ Sr: 26
 
 ::: statblock
 Speed: 20 ft., burrow 20 ft., fly 50 ft. (poor)
-Br Weap: 30-foot cone, once every 1d4 rounds, 10d6 acid and 10d6 fire, Reflex DC 25 half
-Melee: bite +25 (1d8+7), 4 claws +25 (2d4+7/19-20)
+Melee: bite +25 (2d8+7), 4 claws +25 (2d4+7/19-20)
 Reach: 10
-Rend: 2 claws, 2d4+10
 Space: 10
-Spec Att: project blame
+Spec Att: breath weapon (30-foot cone, once every 1d4 rounds, 10d6 acid and 10d6 fire, Reflex DC 25 half), project blame, rend (2 claws, 2d4+10)
 :::
 
 ::: statblock

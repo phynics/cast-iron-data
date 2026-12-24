@@ -40,9 +40,8 @@ Size: large
 Alignment: Lawful neutral
 Type: outsider
 Perception: +14
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Subtype: Earth, Extraplanar
-tremorsense: 60
 Experience points: 3,200
 :::
 

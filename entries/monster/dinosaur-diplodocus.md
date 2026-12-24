@@ -22,6 +22,7 @@ fortitude = "+17"
 reflex = "+14"
 will = "+11"
 melee = "2 tail lashes +22 (4d6+15/19-20)"
+special_attacks = "trample (2d8+22, DC 35)"
 abilities = ["40", "14", "21", "2", "17", "11"]
 +++
 
@@ -59,7 +60,7 @@ Speed: 30 ft.
 Melee: 2 tail lashes +22 (4d6+15/19-20)
 Reach: 60
 Space: 30
-Trample: 2d8+22, DC 35
+Spec Att: trample (2d8+22, DC 35)
 :::
 
 ### Statistics

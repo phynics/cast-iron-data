@@ -28,12 +28,11 @@ abilities = ["1", "15", "6", "2", "14", "5"]
 ::: statblock
 Challenge rating: 1/8
 Type: animal
-blindsense: 20
 Size: diminutive
 Initiative: +2
 Alignment: Neutral
 Perception: +6
-Senses: Low-light vision
+Senses: Blindsense 20 ft., Low-light vision
 Experience points: 50
 :::
 

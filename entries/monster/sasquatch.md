@@ -25,6 +25,7 @@ reflex = "+5"
 will = "+1"
 melee = "club +8 (1d6+9) or slam +8 (1d4+9)"
 ranged = "rock +5 (1d4+9)"
+special_attacks = "rock throwing (120 ft.)"
 special_qualities = "pungency, woodland stride"
 abilities = ["22", "15", "16", "9", "10", "11"]
 +++
@@ -63,7 +64,7 @@ Will: +1
 Speed: 40 ft.
 Melee: club +8 (1d6+9) or slam +8 (1d4+9)
 Ranged: rock +5 (1d4+9)
-Rock Th: 120 ft.
+Spec Att: rock throwing (120 ft.)
 :::
 
 ### Statistics

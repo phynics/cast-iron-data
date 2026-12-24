@@ -26,7 +26,7 @@ fortitude = "+9"
 reflex = "+9"
 will = "+8"
 melee = "2 claws +14 (1d6+5), tongue +14 (1d6+7/19-20 plus grab)"
-special_attacks = "concussive gasp~suffocate~tongue"
+special_attacks = "concussive gasp~constrict (1d6+7)~strangle~suffocate~tongue"
 special_qualities = "no breath"
 abilities = ["21", "17", "18", "14", "15", "16"]
 +++
@@ -68,13 +68,11 @@ Sr: 18
 
 ::: statblock
 Speed: 30 ft.
-Constrict: 1d6+7
 Melee: 2 claws +14 (1d6+5), tongue +14 (1d6+7/19-20 plus [grab](ref/umr/grab))
 Reach: 5
 Reach P: 10 ft. with tongue
 Space: 5
-Spec Att: concussive gasp, suffocate, tongue
-Strangle: present
+Spec Att: concussive gasp, constrict (1d6+7), strangle, suffocate, tongue
 :::
 
 ::: statblock

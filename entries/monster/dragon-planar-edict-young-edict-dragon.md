@@ -24,7 +24,7 @@ fortitude = "+14"
 reflex = "+9"
 will = "+14"
 melee = "bite +20 (2d6+10), 2 claws +20 (1d8+7), tail slap +15 (scrivener), 2 wings +21 (1d6+7)"
-special_attacks = "powerful wings~scrivener"
+special_attacks = "breath weapon (80-foot line, 6d10 slashing damage, Reflex DC 22 half)~powerful wings~scrivener"
 abilities = ["25", "10", "21", "16", "21", "16"]
 +++
 
@@ -59,12 +59,11 @@ Immune: disease, fear, paralysis, poison, sleep
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (poor)
-Br Weap: 80-foot line, 6d10 slashing damage, Reflex DC 22 half
 Melee: bite +20 (2d6+10), 2 claws +20 (1d8+7), tail slap +15 (scrivener), 2 wings +21 (1d6+7)
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 10
-Spec Att: powerful wings, scrivener
+Spec Att: breath weapon (80-foot line, 6d10 slashing damage, Reflex DC 22 half), powerful wings, scrivener
 :::
 
 ::: statblock

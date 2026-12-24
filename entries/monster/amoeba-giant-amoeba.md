@@ -24,6 +24,7 @@ fortitude = "+3"
 reflex = "-5"
 will = "-5"
 melee = "slam +3 (1d3+1 plus 1d3 acid and grab)"
+special_attacks = "constrict (1d3+1 plus 1d3 acid)"
 special_qualities = "amphibious"
 abilities = ["12", "1", "16", "-", "1", "1"]
 +++
@@ -33,7 +34,6 @@ nucleus to be seen within._
 
 ::: statblock
 Challenge rating: 1
-blindsight: 30
 Initiative: -5
 Alignment: Neutral
 Type: ooze
@@ -41,6 +41,7 @@ Perception: -5
 Size: small
 Subtype: Aquatic
 Experience points: 400
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense
@@ -61,7 +62,7 @@ Immune: [ooze traits](ref/umr/ooze-traits)
 
 ::: statblock
 Speed: 10 ft., climb 10 ft., swim 20 ft.
-Constrict: 1d3+1 plus 1d3 acid
+Spec Att: constrict (1d3+1 plus 1d3 acid)
 Melee: slam +3 (1d3+1 plus 1d3 acid and [grab](ref/umr/grab))
 Reach: 5
 Space: 5

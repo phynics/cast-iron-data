@@ -23,7 +23,8 @@ fortitude = "+6"
 reflex = "+5"
 will = "+2"
 melee = "bite +6 (1d8+6 plus grab)"
-special_qualities = "throat sack"
+special_attacks = "swallow whole (1d6 acid damage, AC 12, 3 hp)"
+special_qualities = "throat sac"
 abilities = ["18", "13", "14", "2", "13", "7"]
 +++
 
@@ -61,7 +62,7 @@ Speed: 30 ft., fly 20 ft. (average)
 Melee: bite +6 (1d8+6 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Swallow: 1d6 acid damage, AC 12, 3 hp
+Spec Att: swallow whole (1d6 acid damage, AC 12, 3 hp)
 :::
 
 ### Statistics
@@ -73,7 +74,7 @@ Combat maneuver bonus: +8
 Combat maneuver defense: 20
 Feats: Dodge, Flyby Attack, Hover
 Skills: Acrobatics +5, Fly +3, Perception +6, Swim +8
-Special qualities: throat sack
+Special qualities: throat sac
 :::
 
 ### Ecology

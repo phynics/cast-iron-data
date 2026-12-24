@@ -18,11 +18,12 @@ creature_type = "ooze"
 size = "huge"
 alignment = "chaotic evil"
 ac = "22/22/13"
-hp = "126~12d8+72"
+hp = "126 (12d8+72); fast healing 10"
 fortitude = "+10"
 reflex = "+13"
 will = "+5"
 melee = "bite +17 (2d6+6 plus grab), 4 tentacles +17 (1d6+6)"
+special_attacks = "fast swallow~swallow whole (2d6+6 damage, AC 12, 12 hp)"
 special_qualities = "compression, freeze, improved swallow whole, tentacles"
 abilities = ["23", "29", "22", "15", "12", "15"]
 +++
@@ -33,14 +34,12 @@ into a dark gullet._
 ::: statblock
 Challenge rating: 10
 aura: tendrils (20 ft.)
-blindsight: 120
 Alignment: Chaotic evil
 Size: huge
 Initiative: +9
 Type: ooze
 Perception: +13
-Senses: All-around vision
-tremorsense: 240
+Senses: All-around vision, Blindsight 120 ft., Tremorsense 240 ft.
 Experience points: 9,600
 :::
 
@@ -51,12 +50,11 @@ Armor class: 22
 Touch: 22
 Flat-footed: 13
 AC modifiers: +5 deflection, +9 Dex, -2 size
-Hit points: 126 (12d8+72)
+Hit points: 126 (12d8+72); [fast healing](ref/umr/fast-healing) 10
 Fort: +10
 Ref: +13
 Will: +5
 Dr: 10/-
-Fh: 10
 Immune: acid, aging effects, [ooze traits](ref/umr/ooze-traits), piercing damage
 Resist: electricity 10
 Sr: 21
@@ -66,12 +64,11 @@ Sr: 21
 
 ::: statblock
 Speed: 40 ft., climb 20 ft., swim 40 ft.
-F Swallow: present
+Spec Att: fast swallow, swallow whole (2d6+6 damage, AC 12, 12 hp)
 Melee: bite +17 (2d6+6 plus [grab](ref/umr/grab)), 4 tentacles +17 (1d6+6)
 Reach: 15
 Reach P: 20 ft. with tentacle
 Space: 15
-Swallow: 2d6+6 damage, AC 12, 12 hp
 :::
 
 ### Statistics

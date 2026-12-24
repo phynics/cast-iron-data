@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+6"
 will = "+2; +4 vs. poison"
 melee = "bite +6 (1d3-4), 2 claws +6 (1d2-4)"
-special_attacks = "heroic strength"
+special_attacks = "heroic strength~pounce"
 special_qualities = "cat's luck, flight, lay on hands (1d6, 1/day, always as a 2nd-level paladin), spectral mist"
 abilities = ["3", "15", "12", "10", "12", "13"]
 +++
@@ -64,8 +64,7 @@ Sr: 13
 ::: statblock
 Speed: 30 ft., fly 90 ft. (good)
 Melee: bite +6 (1d3-4), 2 claws +6 (1d2-4)
-Pounce: present
-Spec Att: heroic strength
+Spec Att: heroic strength, pounce
 :::
 
 ::: statblock

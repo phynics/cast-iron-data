@@ -25,7 +25,7 @@ hp = "9~2d8"
 fortitude = "+0"
 reflex = "+1"
 will = "+1"
-melee = "+3 (1d3-3 plus 1 acid)"
+melee = "bite +3 (1d3-3 plus 1 acid)"
 abilities = ["4", "12", "-", "3", "9", "11"]
 +++
 
@@ -53,7 +53,7 @@ Hit points: 9 (2d8)
 Fort: +0
 Ref: +1
 Will: +1
-Amorph: present
+Defensive abilities: amorphous
 Immune: [undead traits](ref/umr/undead-traits)
 Resist: acid 5
 :::
@@ -62,7 +62,7 @@ Resist: acid 5
 
 ::: statblock
 Speed: 30 ft., climb 20 ft., swim 20 ft.
-Melee: +3 (1d3-3 plus 1 acid)
+Melee: bite +3 (1d3-3 plus 1 acid)
 Reach: 0
 Space: 2-1/2
 :::

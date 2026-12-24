@@ -27,7 +27,7 @@ fortitude = "+8"
 reflex = "+14"
 will = "+8"
 melee = "bite +35 (4d6+12), 2 claws +35 (2d8+12), tail slap +30 (2d6+6), 2 wings +30 (2d6+6)"
-special_attacks = "adamantine weapons~self-destruction"
+special_attacks = "adamantine weapons~breath weapon (100-ft. line, 14d6 fire damage, Reflex DC 22 half, usable every 1d4 rounds)~self-destruction"
 special_qualities = "difficult to create, efficient winding, swift reactions"
 abilities = ["34", "19", "-", "-", "11", "1"]
 +++
@@ -62,19 +62,18 @@ Dr: 15/adamantine
 Immune: [construct traits](ref/umr/construct-traits)
 Resist: fire 20
 Sr: 27
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 60 ft., swim 60 ft., fly 100 ft. (average)
-Br Weap: 100-ft. line, 14d6 fire damage, Reflex DC 22 half, usable every 1d4 rounds
 Melee: bite +35 (4d6+12), 2 claws +35 (2d8+12), tail slap +30 (2d6+6), 2 wings +30 (2d6+6)
 Reach: 15
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: adamantine weapons, self-destruction
+Spec Att: adamantine weapons, breath weapon (100-ft. line, 14d6 fire damage, Reflex DC 22 half, usable every 1d4 rounds), self-destruction
 :::
 
 ### Statistics

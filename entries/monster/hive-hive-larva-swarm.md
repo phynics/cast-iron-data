@@ -34,13 +34,11 @@ _This mass of writhing, maggot-like creatures secretes a caustic odor._
 ::: statblock
 Challenge rating: 5
 Type: aberration
-blindsense: 60
-blindsight: 10
 Size: fine
 Initiative: +2
 Alignment: Neutral
 Perception: +0
-Senses: Hive mind
+Senses: Blindsense 60 ft., Blindsight 10 ft., Hive mind
 Subtype: Hive, Swarm
 Experience points: 1,600
 :::

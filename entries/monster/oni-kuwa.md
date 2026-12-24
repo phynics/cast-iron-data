@@ -18,7 +18,7 @@ subtypes = ["human", "native", "oni", "shapechanger"]
 size = "medium"
 alignment = "lawful evil"
 ac = "19/10/19"
-hp = "42~5d10+15"
+hp = "42 (5d10+15); regeneration 5 (acid or fire)"
 fortitude = "+7"
 reflex = "+4"
 will = "+6"
@@ -50,18 +50,17 @@ Armor class: 19
 Touch: 10
 Flat-footed: 19
 AC modifiers: +8 armor, +1 natural
-Hit points: 42 (5d10+15)
+Hit points: 42 (5d10+15); [regeneration](ref/umr/regeneration) 5 (acid or fire)
 Fort: +7
 Ref: +4
 Will: +6
-Regen: 5 (acid or fire)
 Sr: 15
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 30 ft., (40 ft. without armor)
+Speed: 30 ft. (40 ft. without armor)
 Melee: mwk greatclub +10 (1d10+6) or 2 claws +9 (1d6+4)
 Ranged: mwk composite longbow +9 (1d8+4/×3)
 :::

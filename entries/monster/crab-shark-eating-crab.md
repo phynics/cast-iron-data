@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+4"
 will = "+3"
 melee = "2 claws +13 (1d8+9 plus grab)"
-special_attacks = "darting claw"
+special_attacks = "constrict (1d8+9)~darting claw"
 special_qualities = "water dependency"
 abilities = ["29", "14", "22", "-", "12", "2"]
 +++
@@ -62,11 +62,10 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 30 ft., swim 60 ft.
-Constrict: 1d8+9
 Melee: 2 claws +13 (1d8+9 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: darting claw
+Spec Att: constrict (1d8+9), darting claw
 :::
 
 ### Statistics

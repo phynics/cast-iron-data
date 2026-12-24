@@ -19,7 +19,7 @@ subtypes = ["gnoll"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "16/9/15"
-hp = "49~2d8+2d12+22~4"
+hp = "49 (4 HD; 2d8+2d12+22)"
 fortitude = "+11"
 reflex = "+1"
 will = "+3"
@@ -51,11 +51,11 @@ Armor class: 16
 Touch: 9
 Flat-footed: 15
 AC modifiers: +6 armor, +1 Dex, +1 natural, -2 rage
-Hit points: 49 (2d8+2d12+22\~4)
+Hit points: 49 (4 HD; 2d8+2d12+22)
 Fort: +11
 Ref: +1
 Will: +3
-Uncanny dodge: present
+Defensive abilities: uncanny dodge
 :::
 
 ### Offense

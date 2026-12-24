@@ -33,12 +33,11 @@ its wide mouth._
 ::: statblock
 Challenge rating: 1
 Type: animal
-blindsense: 30
 Initiative: +1
 Size: large
 Alignment: Neutral
 Perception: +6
-Senses: Low-light vision
+Senses: Blindsense 30 ft., Low-light vision
 Subtype: Aquatic
 Experience points: 400
 :::

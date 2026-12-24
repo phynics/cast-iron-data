@@ -23,7 +23,7 @@ fortitude = "+18"
 reflex = "+10"
 will = "+9"
 melee = "bite +23 (2d6+11 plus 1d8 bleed and rotting curse), 3 claws +23 (1d8+11 plus 1d8 bleed)"
-special_attacks = "horrific appearance (DC 21)"
+special_attacks = "bleed~horrific appearance (DC 21)"
 abilities = ["32", "9", "28", "5", "20", "19"]
 +++
 
@@ -32,13 +32,12 @@ webs of flesh._
 
 ::: statblock
 Challenge rating: 14
-blindsight: 30
 Alignment: Chaotic evil
 Size: huge
 Initiative: +3
 Type: outsider
 Perception: +22
-Senses: Darkvision 60 ft., Scent, True seeing
+Senses: Blindsight 30 ft., Darkvision 60 ft., Scent, True seeing
 Subtype: Chaotic, Evil, Extraplanar, Qlippoth
 Experience points: 38,400
 :::
@@ -67,7 +66,7 @@ Melee: bite +23 (2d6+11 plus 1d8 bleed and rotting curse), 3 claws +23 (1d8+11 p
 Reach: 15
 Reach P: 30 ft. with claws
 Space: 15
-Spec Att: horrific appearance (DC 21)
+Spec Att: bleed, horrific appearance (DC 21)
 :::
 
 ::: statblock

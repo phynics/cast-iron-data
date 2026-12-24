@@ -76,7 +76,7 @@ Base Atk: +14
 CMB: +14
 CMD: 31
 Feats: [Dodge](ref/feat/dodge), [Great Fortitude](ref/feat/great-fortitude), [Greater Spell Focus](ref/feat/greater-spell-focus) (enchantment), [Improved Initiative](ref/feat/improved-initiative), [Quicken Spell](ref/feat/quicken-spell), [Silent Spell](ref/feat/silent-spell), [Skill Focus](ref/feat/skill-focus) (Perform \[act\]), [Spell Focus](ref/feat/spell-focus) (enchantment), [Still Spell](ref/feat/still-spell), [Weapon Finesse](ref/feat/weapon-finesse), [Weapon Focus](ref/feat/weapon-focus) (rapier)
-Skills: Bluff +20, Diplomacy +26, Disable Device +24, Escape Artist +15, Knowledge (arcane, history, nature, nobility, planes) +15, Knowledge (local) +26, Perception +13, Perform (act) +35, Perform (dance, oratory) +25, Sense Motive +6, Spellcraft +20, Stealth +24, Use Magic Device +25
+Skills: Bluff +20, Diplomacy +26, Disable Device +24, Escape Artist +15, Knowledge (arcana, history, nature, nobility, planes) +15, Knowledge (local) +26, Perception +13, Perform (act) +35, Perform (dance, oratory) +25, Sense Motive +6, Spellcraft +20, Stealth +24, Use Magic Device +25
 Languages: Auran, Common, Draconic
 SQ: bardic knowledge +9, jack-of-all-trades (use any skill, all skills are class skills, take 10 on any skill), lore master 3/day, versatile performance (act, oratory, dance, string, percussion)
 Combat Gear: scrolls of [disintegrate](ref/spell/disintegrate) (3), scroll of [heal](ref/spell/heal), scroll of [restoration](ref/spell/restoration), scrolls of [teleport](ref/spell/teleport) (2)

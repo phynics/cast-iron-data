@@ -18,12 +18,12 @@ subtypes = ["extraplanar", "inevitable", "lawful"]
 size = "large"
 alignment = "lawful neutral"
 ac = "33/13/33"
-hp = "280~20d10+170"
+hp = "280 (20d10+170); regeneration 10 (chaotic)"
 fortitude = "+23"
 reflex = "+10"
 will = "+23"
 melee = "+1 axiomatic warhammer +28/+23/+18/+13 (2d6+9/19-20/×3)"
-special_attacks = "disperse the rabble~drastic measures~smite chaos 3/day (+8 damage)"
+special_attacks = "disperse the rabble~drastic measures~smite chaos 3/day (+8 damage)~trample (2d6+12, DC 28)"
 special_qualities = "judicious"
 abilities = ["27", "10", "24", "15", "24", "27"]
 +++
@@ -50,13 +50,12 @@ Armor class: 33
 Touch: 13
 Flat-footed: 33
 AC modifiers: +4 deflection, +20 natural, -1 size
-Hit points: 280 (20d10+170)
+Hit points: 280 (20d10+170); [regeneration](ref/umr/regeneration) 10 (chaotic)
 Fort: +23
 Ref: +10
 Will: +23
 Defensive abilities: constructed, unimpeachable
 Dr: 15/chaotic
-Regen: 10 (chaotic)
 :::
 
 ### Offense
@@ -66,8 +65,7 @@ Speed: 40 ft.
 Melee: +1 axiomatic warhammer +28/+23/+18/+13 (2d6+9/19-20/×3)
 Reach: 10
 Space: 10
-Spec Att: disperse the rabble, drastic measures, smite chaos 3/day (+8 damage)
-Trample: 2d6+12, DC 28
+Spec Att: disperse the rabble, drastic measures, smite chaos 3/day (+8 damage), trample (2d6+12, DC 28)
 :::
 
 ::: statblock

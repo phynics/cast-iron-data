@@ -19,7 +19,7 @@ subtypes = ["extraplanar"]
 size = "medium"
 alignment = "neutral evil"
 ac = "21/12/19"
-hp = "67~9d8+27"
+hp = "67 (9d8+27); regeneration 5 (acid)"
 fortitude = "+9"
 reflex = "+7"
 will = "+5"
@@ -50,12 +50,11 @@ Armor class: 21
 Touch: 12
 Flat-footed: 19
 AC modifiers: +2 Dex, +9 natural
-Hit points: 67 (9d8+27)
+Hit points: 67 (9d8+27); [regeneration](ref/umr/regeneration) 5 (acid)
 Fort: +9
 Ref: +7
 Will: +5
 Immune: [plant traits](ref/umr/plant-traits), poison
-Regen: 5 (acid)
 Resist: electricity 10, fire 10
 :::
 

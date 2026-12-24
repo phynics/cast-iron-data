@@ -58,9 +58,8 @@ Hit points: 263 (17d10+170)
 Fort: +19
 Ref: +23
 Will: +20
-Defensive abilities: profane grace
+Defensive abilities: evasion, profane grace
 Dr: 10/cold iron and good
-Evasion: present
 Immune: electricity, poison
 Resist: acid 10, cold 10, fire 10
 Sr: 28

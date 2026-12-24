@@ -33,7 +33,7 @@ features.
 
 ## Class Skills {#class-skills}
 
-An ancient lorekeeper adds Knowledge (arcane) and Knowledge (local) to her list of class skills.
+An ancient lorekeeper adds Knowledge (arcana) and Knowledge (local) to her list of class skills.
 Whenever she makes a Knowledge check of any kind about a question regarding elves (creatures of the
 elf subtype), the ancient lorekeeper adds half her class level on her check. This replaces the bonus
 skills the ancient lorekeeper gains from her mystery.

@@ -23,7 +23,7 @@ fortitude = "+8"
 reflex = "+3"
 will = "+6"
 melee = "2 slams +12 (1d8+8 plus paralysis)"
-special_attacks = "spine spray~spore cloud"
+special_attacks = "paralysis (1 round, DC 16)~spine spray~spore cloud"
 abilities = ["26", "6", "15", "7", "12", "9"]
 +++
 
@@ -32,12 +32,11 @@ blood-red globules that appear on the brink of rupturing._
 
 ::: statblock
 Challenge rating: 6
-blindsense: 30
 Size: huge
 Initiative: +2
 Alignment: Neutral evil
 Perception: +13
-Senses: Low-light vision
+Senses: Blindsense 30 ft., Low-light vision
 Type: plant
 Experience points: 2,400
 :::
@@ -62,10 +61,9 @@ Immune: [plant traits](ref/umr/plant-traits)
 ::: statblock
 Speed: 10 ft.
 Melee: 2 slams +12 (1d8+8 plus paralysis)
-Paralysis: 1 round, DC 16
 Reach: 15
 Space: 15
-Spec Att: spine spray, spore cloud
+Spec Att: paralysis (1 round, DC 16), spine spray, spore cloud
 :::
 
 ### Statistics

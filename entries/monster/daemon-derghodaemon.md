@@ -23,6 +23,7 @@ fortitude = "+15"
 reflex = "+14"
 will = "+7"
 melee = "5 claws +21 (1d6+8/19-20)"
+special_attacks = "rend (2 claws, 1d8+12 plus 2 Con damage)"
 special_qualities = "swarmwalking"
 abilities = ["27", "20", "22", "7", "17", "16"]
 +++
@@ -66,7 +67,7 @@ Sr: 23
 Speed: 40 ft.
 Melee: 5 claws +21 (1d6+8/19-20)
 Reach: 10
-Rend: 2 claws, 1d8+12 plus 2 Con damage
+Spec Att: rend (2 claws, 1d8+12 plus 2 Con damage)
 Space: 10
 :::
 

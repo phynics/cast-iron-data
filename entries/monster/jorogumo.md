@@ -24,7 +24,8 @@ fortitude = "+10"
 reflex = "+13"
 will = "+14"
 melee = "bite +20 (1d4+6/19-20 plus poison), 2 claws +20 (1d6+6)"
-special_qualities = "change shape (giant spider; vermin shape I), spider empathy +21, swift shapechanger."
+special_attacks = "sneak attack +3d6~web (+18 ranged, DC 23, 14 hp)"
+special_qualities = "change shape (giant spider; vermin shape I), spider empathy +21, swift shapechanger"
 abilities = ["22", "19", "22", "15", "17", "24"]
 +++
 
@@ -63,8 +64,7 @@ Immune: poison
 ::: statblock
 Speed: 30 ft., climb 50 ft., swim 40 ft.
 Melee: bite +20 (1d4+6/19-20 plus poison), 2 claws +20 (1d6+6)
-Sneak: +3d6
-Web: +18 ranged, DC 23, 14 hp
+Spec Att: sneak attack +3d6, web (+18 ranged, DC 23, 14 hp)
 :::
 
 ::: statblock
@@ -87,7 +87,7 @@ Feats: Dodge, Improved Critical (bite), Improved Iron Will, Iron Will, Mobility,
 Skills: Acrobatics +14, Bluff +19, Climb +29 (+37 with spider legs), Diplomacy +18, Perception +18, Perform (string) +10, Sense Motive +15, Stealth +19, Swim +14
 Racial Modifiers: +8 Climb with spider legs
 Languages: Aklo, Common, Sylvan
-Special qualities: [change shape](ref/umr/change-shape) (giant spider; [vermin shape I](ref/spell/vermin-shape-1)), spider empathy +21, swift shapechanger.
+Special qualities: [change shape](ref/umr/change-shape) (giant spider; [vermin shape I](ref/spell/vermin-shape-1)), spider empathy +21, swift shapechanger
 :::
 
 ### Ecology

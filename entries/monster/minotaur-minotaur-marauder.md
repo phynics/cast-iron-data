@@ -18,13 +18,13 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "chaotic evil"
 ac = "19/11/17"
-hp = "62~6d10+2d10+18~8"
+hp = "62 (8 HD; 6d10+2d10+18)"
 fortitude = "+6"
 reflex = "+10"
 will = "+6"
 melee = "+1 greataxe +12/+7 (3d6+7/×3), gore +11 (1d6+2)"
 ranged = "mwk composite longbow +11/+6 (2d6+6/×3)"
-special_attacks = "combat style (two-handed weapon)"
+special_attacks = "combat style (two-handed weapon)~favored enemy (monstrous humanoids +2)~powerful charge (gore, 1d6+17)"
 special_qualities = "track +1, wild empathy +2"
 abilities = ["19", "14", "13", "11", "12", "10"]
 +++
@@ -52,7 +52,7 @@ Armor class: 19
 Touch: 11
 Flat-footed: 17
 AC modifiers: +3 armor, +2 Dex, +5 natural, -1 size
-Hit points: 62 (6d10+2d10+18\~8)
+Hit points: 62 (8 HD; 6d10+2d10+18)
 Fort: +6
 Ref: +10
 Will: +6
@@ -63,13 +63,11 @@ Defensive abilities: natural cunning
 
 ::: statblock
 Speed: 30 ft.
-Fav En: monstrous humanoids +2
 Melee: +1 greataxe +12/+7 (3d6+7/×3), gore +11 (1d6+2)
-Pow Ch: gore, 1d6+17
 Ranged: mwk composite longbow +11/+6 (2d6+6/×3)
 Reach: 10
 Space: 10
-Spec Att: combat style (two-handed weapon)
+Spec Att: combat style (two-handed weapon), favored enemy (monstrous humanoids +2), powerful charge (gore, 1d6+17)
 :::
 
 ### Statistics

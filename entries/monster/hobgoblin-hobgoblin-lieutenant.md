@@ -25,7 +25,7 @@ reflex = "+7"
 will = "+3"
 melee = "2 mwk sickles +8 (1d6+3)"
 ranged = "longbow +7 (1d8/×3)"
-special_attacks = "combat style (two-weapon)"
+special_attacks = "combat style (two-weapon)~favored enemy (elves +2, humans +4)"
 special_qualities = "favored terrain (plains +2), hunter's bond (companions), track +2, wild empathy +4"
 abilities = ["16", "15", "16", "10", "12", "8"]
 +++
@@ -64,10 +64,9 @@ Will: +3
 
 ::: statblock
 Speed: 20 ft.
-Fav En: elves +2, humans +4
 Melee: 2 mwk sickles +8 (1d6+3)
 Ranged: longbow +7 (1d8/×3)
-Spec Att: combat style (two-weapon)
+Spec Att: combat style (two-weapon), favored enemy (elves +2, humans +4)
 :::
 
 ::: statblock

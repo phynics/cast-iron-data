@@ -27,6 +27,7 @@ fortitude = "+20"
 reflex = "+7"
 will = "+13"
 melee = "bite +20 (2d8+12), 2 claws +20 (2d6+12), tail slap +15 (2d8+6), 2 wings +15 (2d6+6)"
+special_attacks = "breath weapon (60-ft. cone, 18d6 bludgeoning plus entangle, Reflex DC 28 partial, usable every 1d4 rounds)~swallow whole (6d6 bludgeoning damage, AC 23, 24 hp)~trample (2d8+18, DC 30)"
 abilities = ["35", "11", "30", "16", "22", "26"]
 +++
 
@@ -39,10 +40,9 @@ Size: gargantuan
 Initiative: +4
 Alignment: Neutral
 Perception: +26
-Senses: Darkvision 120 ft., Low-light vision
+Senses: Darkvision 120 ft., Low-light vision, Tremorsense 60 ft.
 Type: plant
 Subtype: Extraplanar
-tremorsense: 60
 Experience points: 76,800
 :::
 
@@ -58,21 +58,18 @@ Fort: +20
 Ref: +7
 Will: +13
 Immune: sonic, [plant traits](ref/umr/plant-traits)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 40 ft., fly 100 ft. (poor)
-Br Weap: 60-ft. cone, 18d6 bludgeoning plus entangle, Reflex DC 28 partial, usable every 1d4 rounds
+Speed: 40 ft., fly 100 ft. (poor); forest step
+Spec Att: breath weapon (60-ft. cone, 18d6 bludgeoning plus entangle, Reflex DC 28 partial, usable every 1d4 rounds), swallow whole (6d6 bludgeoning damage, AC 23, 24 hp), trample (2d8+18, DC 30)
 Melee: bite +20 (2d8+12), 2 claws +20 (2d6+12), tail slap +15 (2d8+6), 2 wings +15 (2d6+6)
 Reach: 15
 Reach P: 20 ft. with tail
-Sp Extra: forest step
 Space: 20
-Swallow: 6d6 bludgeoning damage, AC 23, 24 hp
-Trample: 2d8+18, DC 30
 :::
 
 ::: statblock

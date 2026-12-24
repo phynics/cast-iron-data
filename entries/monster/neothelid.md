@@ -23,7 +23,7 @@ fortitude = "+15"
 reflex = "+4"
 will = "+16"
 melee = "4 tongues +21 (3d6+10/19-20 plus grab)"
-special_attacks = "mind thrust~psychic crush"
+special_attacks = "breath weapon (50-ft. cone, 14d10 acid, Reflex DC 27 half, once every 1d4 rounds)~mind thrust~psychic crush~swallow whole (2d6+10 plus 2d6 acid, AC 23, hp 23)"
 abilities = ["30", "7", "24", "16", "15", "21"]
 +++
 
@@ -33,12 +33,11 @@ head rises like a snake's._
 ::: statblock
 Challenge rating: 15
 Type: aberration
-blindsight: 100
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +2
 Perception: +25
-Senses: Trace teleport 60 ft.
+Senses: Blindsight 100 ft., Trace teleport 60 ft.
 Experience points: 51,200
 :::
 
@@ -61,12 +60,10 @@ Sr: 26
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-Br Weap: 50-ft. cone, 14d10 acid, Reflex DC 27 half, once every 1d4 rounds
 Melee: 4 tongues +21 (3d6+10/19-20 plus [grab](ref/umr/grab))
 Reach: 20
 Space: 20
-Spec Att: mind thrust, psychic crush
-Swallow: 2d6+10 plus 2d6 acid, AC 23, hp 23
+Spec Att: breath weapon (50-ft. cone, 14d10 acid, Reflex DC 27 half, once every 1d4 rounds), mind thrust, psychic crush, swallow whole (2d6+10 plus 2d6 acid, AC 23, hp 23)
 :::
 
 ::: statblock

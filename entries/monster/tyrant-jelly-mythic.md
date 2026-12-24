@@ -18,12 +18,12 @@ subtypes = ["mythic"]
 size = "large"
 alignment = "neutral"
 ac = "23/4/23"
-hp = "129~10d8+84"
+hp = "129 (10d8+84); fast healing 5"
 fortitude = "+11"
 reflex = "-2"
 will = "+6"
 melee = "slam +12 (6d6+6 plus 1d6 acid plus grab and poison)"
-special_attacks = "poison"
+special_attacks = "constrict (6d6+4 plus 1d6 acid plus grab and poison)~mythic power (3/day, surge +1d6)~poison"
 special_qualities = "compression, control vermin, create spawn, vermin empathy"
 abilities = ["18", "1", "22", "5", "12", "13"]
 +++
@@ -36,7 +36,6 @@ brain._
 ::: statblock
 Challenge rating: 9
 Mythic rank: 3
-blindsight: 60
 Initiative: +2, Mythic Improved Initiative
 Size: large
 Alignment: Neutral
@@ -44,6 +43,7 @@ Type: ooze
 Perception: +11
 Subtype: Mythic
 Experience points: 6,400
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -53,12 +53,11 @@ Armor class: 23
 Touch: 4
 Flat-footed: 23
 AC modifiers: -5 Dex, +29 natural, -1 size
-Hit points: 129 (10d8+84)
+Hit points: 129 (10d8+84); [fast healing](ref/umr/fast-healing) 5
 Fort: +11
 Ref: -2
 Will: +6
 Dr: 5/epic
-Fh: 5
 Immune: electricity, [ooze traits](ref/umr/ooze-traits), piercing damage, slashing damage
 :::
 
@@ -66,12 +65,10 @@ Immune: electricity, [ooze traits](ref/umr/ooze-traits), piercing damage, slashi
 
 ::: statblock
 Speed: 20 ft., climb 10 ft.
-Constrict: 6d6+4 plus 1d6 acid plus grab and poison
-M Power: 3/day, surge +1d6
 Melee: slam +12 (6d6+6 plus 1d6 acid plus [grab](ref/umr/grab) and poison)
 Reach: 5
 Space: 10
-Spec Att: poison
+Spec Att: constrict (6d6+4 plus 1d6 acid plus grab and poison), mythic power (3/day, surge +1d6), poison
 :::
 
 ::: statblock

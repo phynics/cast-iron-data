@@ -24,7 +24,7 @@ fortitude = "+3"
 reflex = "+7"
 will = "+5"
 melee = "swarm (2d6)"
-special_attacks = "clinging grasp (DC 15)~consume"
+special_attacks = "clinging grasp (DC 15)~consume~distraction (DC 14)"
 special_qualities = "scuttling swarm, water dependency"
 abilities = ["6", "14", "13", "3", "10", "7"]
 +++
@@ -61,11 +61,10 @@ Defensive abilities: swarm traits
 
 ::: statblock
 Speed: 20 ft., swim 30 ft.
-Distraction: 14
 Melee: swarm (2d6)
 Reach: 0
 Space: 10
-Spec Att: clinging grasp (DC 15), consume
+Spec Att: clinging grasp (DC 15), consume, distraction (DC 14)
 :::
 
 ### Statistics

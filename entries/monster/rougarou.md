@@ -25,6 +25,7 @@ reflex = "+4"
 will = "+1"
 melee = "bite +4 (1d6+4)"
 ranged = "longbow +3 (1d8/×3)"
+special_attacks = "favored enemy (humanoid [shapechanger] +2)"
 special_qualities = "change shape (wolf; beast shape I), track +1, wild empathy +0"
 abilities = ["16", "15", "13", "10", "12", "8"]
 +++
@@ -62,7 +63,7 @@ Will: +1
 
 ::: statblock
 Speed: 30 ft.
-Fav En: humanoid \[shapechanger\] +2
+Spec Att: favored enemy (humanoid \[shapechanger\] +2)
 Melee: bite +4 (1d6+4)
 Ranged: longbow +3 (1d8/×3)
 :::

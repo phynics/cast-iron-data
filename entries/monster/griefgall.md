@@ -23,7 +23,7 @@ fortitude = "+8"
 reflex = "+7"
 will = "+5"
 melee = "tendrils +12 (1d2-3 plus paralysis)"
-special_attacks = "parasitize"
+special_attacks = "paralysis (1d3 minutes, DC 16)~parasitize"
 special_qualities = "freeze, germinate"
 abilities = ["4", "19", "14", "4", "15", "15"]
 +++
@@ -62,11 +62,10 @@ Weaknesses: cold lethargy
 ::: statblock
 Speed: 5 ft., burrow 5 ft., climb 5 ft.
 Melee: tendrils +12 (1d2-3 plus paralysis)
-Paralysis: 1d3 minutes, DC 16
 Reach: 0
 Reach P: 5 ft. with tendrils
 Space: 2-1/2
-Spec Att: parasitize
+Spec Att: paralysis (1d3 minutes, DC 16), parasitize
 :::
 
 ::: statblock

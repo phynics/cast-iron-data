@@ -24,7 +24,7 @@ reflex = "+8"
 will = "+7"
 melee = "club +8 (1d4+6)"
 ranged = "rock +8 (1d6+4)"
-special_attacks = "animated hair~stunning laugh"
+special_attacks = "animated hair~stunning laugh~rock throwing (100 ft.)"
 special_qualities = "stone stride"
 abilities = ["19", "17", "14", "12", "14", "13"]
 +++
@@ -64,8 +64,7 @@ Sr: 15
 Speed: 30 ft.
 Melee: club +8 (1d4+6)
 Ranged: rock +8 (1d6+4)
-Rock Th: 100 ft.
-Spec Att: animated hair, stunning laugh
+Spec Att: animated hair, stunning laugh, rock throwing (100 ft.)
 :::
 
 ::: statblock

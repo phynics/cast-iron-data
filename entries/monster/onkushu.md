@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+15"
 will = "+14"
 melee = "2 slams +22 (2d6+7 plus burn), 2 wings +16 (1d6+3)"
-special_attacks = "wing buffet"
+special_attacks = "burn (2d6 fire, DC 22)~wing buffet"
 abilities = ["24", "19", "21", "18", "16", "21"]
 +++
 
@@ -54,23 +54,22 @@ Hit points: 172 (15d10+90)
 Fort: +10
 Ref: +15
 Will: +14
-Amorph: present
+Defensive abilities: amorphous
 Dr: 10/evil
 Immune: fire
 Resist: electricity 10
 Sr: 24
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-Burn: 2d6 fire, DC 22
 Melee: 2 slams +22 (2d6+7 plus burn), 2 wings +16 (1d6+3)
 Reach: 10
 Space: 10
-Spec Att: wing buffet
+Spec Att: burn (2d6 fire, DC 22), wing buffet
 :::
 
 ::: statblock

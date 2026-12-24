@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+3"
 will = "-4"
 melee = "slam +6 (2d4+6/19-20 plus 1d6 cold and grab)"
-special_attacks = "jagged slam~numbing touch"
+special_attacks = "constrict (2d4+6 plus 1d6 cold)~jagged slam~numbing touch"
 special_qualities = "crystalline"
 abilities = ["18", "16", "20", "-", "1", "1"]
 +++
@@ -33,7 +33,6 @@ _This transparent blue formation of ice is as forbidding as the serpent it resem
 
 ::: statblock
 Challenge rating: 4
-blindsense: 60
 Initiative: -5
 Size: large
 Alignment: Neutral
@@ -41,6 +40,7 @@ Type: ooze
 Perception: -5
 Subtype: Cold, Water
 Experience points: 1,200
+Senses: Blindsense 60 ft.
 :::
 
 ### Defense
@@ -55,18 +55,17 @@ Fort: +6
 Ref: +3
 Will: -4
 Immune: cold, [ooze traits](ref/umr/ooze-traits)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft., swim 20 ft.
-Constrict: 2d4+6 plus 1d6 cold
 Melee: slam +6 (2d4+6/19-20 plus 1d6 cold and [grab](ref/umr/grab))
 Reach: 5
 Space: 10
-Spec Att: jagged slam, numbing touch
+Spec Att: constrict (2d4+6 plus 1d6 cold), jagged slam, numbing touch
 :::
 
 ### Statistics

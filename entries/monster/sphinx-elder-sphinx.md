@@ -22,7 +22,7 @@ fortitude = "+18"
 reflex = "+15"
 will = "+19"
 melee = "2 claws +31 (2d6+14), 2 wings +26 (2d6+7)"
-special_attacks = "litany of riddles"
+special_attacks = "litany of riddles~pounce~rake (2 claws +31, 2d6+14)~trample (2d6+21, DC 34)"
 special_qualities = "enigma, sphinx monolith"
 abilities = ["39", "12", "23", "26", "30", "25"]
 +++
@@ -63,12 +63,9 @@ Sr: 27
 ::: statblock
 Speed: 40 ft., fly 60 ft. (poor)
 Melee: 2 claws +31 (2d6+14), 2 wings +26 (2d6+7)
-Pounce: present
-Rake: 2 claws +31, 2d6+14
 Reach: 15
 Space: 20
-Spec Att: litany of riddles
-Trample: 2d6+21, DC 34
+Spec Att: litany of riddles, pounce, rake (2 claws +31, 2d6+14), trample (2d6+21, DC 34)
 :::
 
 ::: statblock

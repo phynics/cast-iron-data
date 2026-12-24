@@ -36,12 +36,11 @@ single tusk protruding from its nose, easily as long as a human._
 ::: statblock
 Challenge rating: 3
 Type: animal
-blindsight: 120
 Initiative: +3
 Size: large
 Alignment: Neutral
 Perception: +12
-Senses: Low-light vision
+Senses: Blindsight 120 ft., Low-light vision
 Experience points: 800
 :::
 

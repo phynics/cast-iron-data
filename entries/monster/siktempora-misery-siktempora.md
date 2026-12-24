@@ -19,12 +19,12 @@ subtypes = ["chaotic", "evil", "extraplanar"]
 size = "large"
 alignment = "chaotic evil"
 ac = "27/19/22"
-hp = "168~16d10+80"
+hp = "168 (16d10+80); fast healing 10"
 fortitude = "+10"
 reflex = "+16"
 will = "+15"
 melee = "2 claws +21 (2d6+6/19-20 plus misery)"
-special_attacks = "burst of uncanny speed~savage the suffering,~telepathic wail"
+special_attacks = "burst of uncanny speed~savage the suffering~sneak attack +4d6~telepathic wail"
 special_qualities = "miserable source"
 abilities = ["22", "19", "20", "15", "21", "18"]
 +++
@@ -51,26 +51,22 @@ Armor class: 27
 Touch: 19
 Flat-footed: 22
 AC modifiers: +4 Dex, +1 dodge, +5 insight, +8 natural, -1 size
-Hit points: 168 (16d10+80)
+Hit points: 168 (16d10+80); [fast healing](ref/umr/fast-healing) 10
 Fort: +10
 Ref: +16
 Will: +15
-Defensive abilities: temporal sense
-Evasion: present
-Fh: 10
+Defensive abilities: evasion, temporal sense
 Immune: disease, mind-affecting effects, pain effects, poison
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 40 ft.
+Speed: 40 ft.; _[air walk](ref/spell/air-walk)_
 Melee: 2 claws +21 (2d6+6/19-20 plus misery)
 Reach: 15
-Sneak: +4d6
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 10
-Spec Att: burst of uncanny speed, savage the suffering,, telepathic wail
+Spec Att: burst of uncanny speed, savage the suffering, sneak attack +4d6, telepathic wail
 :::
 
 ::: statblock

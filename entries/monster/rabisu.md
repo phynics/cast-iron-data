@@ -23,6 +23,7 @@ fortitude = "+11"
 reflex = "+16"
 will = "+14"
 melee = "bite +17 (1d6+8 plus blood drain), 4 claws +18 (1d4+8 plus grab)"
+special_attacks = "blood drain (1d2 Constitution)"
 special_qualities = "blood frenzy"
 abilities = ["21", "24", "24", "19", "21", "22"]
 +++
@@ -62,7 +63,7 @@ Weaknesses: susceptible to salt
 
 ::: statblock
 Speed: 40 ft., fly 60 ft. (good)
-B Drain: 1d2 Constitution
+Spec Att: blood drain (1d2 Constitution)
 Melee: bite +17 (1d6+8 plus blood drain), 4 claws +18 (1d4+8 plus [grab](ref/umr/grab))
 :::
 

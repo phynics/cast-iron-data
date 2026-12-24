@@ -35,13 +35,12 @@ monstrosity._
 ::: statblock
 Challenge rating: 15
 aura: chainstorm (15 ft., DC 25)
-blindsight: 60
 Initiative: +7
 Size: large
 Alignment: Lawful evil
 Type: outsider
 Perception: +21
-Senses: Darkvision 60 ft., Low-light vision, Scent
+Senses: Blindsight 60 ft., Darkvision 60 ft., Low-light vision, Scent
 Subtype: Evil, Extraplanar, Kyton, Lawful
 Experience points: 51,200
 :::

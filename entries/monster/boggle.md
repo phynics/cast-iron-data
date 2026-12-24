@@ -86,7 +86,7 @@ Combat maneuver bonus: +8
 Combat maneuver defense: 25
 Feats: Combat Casting, Dodge, Iron Will, Mobility, Throw Anything, Weapon Finesse
 Skills: Acrobatics +21, Bluff +18, Climb +20, Escape Artist +15, Perception +14, Perform (comedy) +18, Sense Motive +14, Sleight of Hand +21
-Languages: Common, Gm, Sylvan
+Languages: Common, Gnome, Sylvan
 Special qualities: [change shape](ref/umr/change-shape) (calf, goat, and goose; [beast shape II](ref/spell/beast-shape-2))
 :::
 

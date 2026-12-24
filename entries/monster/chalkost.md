@@ -24,6 +24,7 @@ fortitude = "+7"
 reflex = "+1"
 will = "+7; +2 vs. poison, spells, and spell-like abilities"
 melee = "mwk cestus +9 (1d4+3/19-20 plus 1d6 electricity)"
+special_attacks = "breath weapon (5-ft. cone, 2d6 electricity, Reflex DC 15 for half, usable every 1d4 rounds)"
 special_qualities = "change shape (boar; beast shape I), copper boar form, dwarf blood, shock cestus"
 abilities = ["17", "10", "17", "10", "13", "8"]
 +++
@@ -63,7 +64,7 @@ Sr: 15
 
 ::: statblock
 Speed: 20 ft.
-Br Weap: 5-ft. cone, 2d6 electricity, Reflex DC 15 for half, usable every 1d4 rounds
+Spec Att: breath weapon (5-ft. cone, 2d6 electricity, Reflex DC 15 for half, usable every 1d4 rounds)
 Melee: mwk cestus +9 (1d4+3/19-20 plus 1d6 electricity)
 :::
 

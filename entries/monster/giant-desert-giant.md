@@ -25,7 +25,7 @@ reflex = "+11"
 will = "+5"
 melee = "mwk scimitars +16/+16/+11/+11 (1d8+8/15-20) or 2 slams +16 (1d8+8)"
 ranged = "rock +12 (1d8+12)"
-special_attacks = "scimitar training"
+special_attacks = "rock throwing (100 ft.)~scimitar training"
 special_qualities = "sandwalking"
 abilities = ["26", "17", "21", "13", "12", "10"]
 +++
@@ -57,7 +57,7 @@ Fort: +9
 Ref: +11
 Will: +5
 Immune: fire
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -67,9 +67,8 @@ Speed: 50 ft.
 Melee: mwk scimitars +16/+16/+11/+11 (1d8+8/15-20) or 2 slams +16 (1d8+8)
 Ranged: rock +12 (1d8+12)
 Reach: 10
-Rock Th: 100 ft.
 Space: 10
-Spec Att: scimitar training
+Spec Att: rock throwing (100 ft.), scimitar training
 :::
 
 ### Statistics

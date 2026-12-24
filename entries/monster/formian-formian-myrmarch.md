@@ -34,13 +34,12 @@ intelligence and confidence._
 
 ::: statblock
 Challenge rating: 10
-blindsense: 30
 Initiative: +8 (+12 with hive mind)
 Size: large
 Alignment: Lawful neutral
 Type: Monstrous humanoid
 Perception: +18 (+22 with hive mind)
-Senses: Darkvision 60 ft., Hive mind
+Senses: Blindsense 30 ft., Darkvision 60 ft., Hive mind
 Experience points: 9,600
 :::
 

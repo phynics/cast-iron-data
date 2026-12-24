@@ -23,6 +23,7 @@ fortitude = "+9"
 reflex = "+7"
 will = "+6"
 melee = "bite +12 (2d6+4), bite +12 (1d8+4), gore +12 (1d8+4), 2 claws +12 (1d6+4)"
+special_attacks = "breath weapon (usable every 1d4 rounds)"
 abilities = ["19", "12", "17", "4", "13", "10"]
 +++
 
@@ -57,7 +58,7 @@ Will: +6
 
 ::: statblock
 Speed: 30 ft., fly 50 ft. (poor)
-Br Weap: usable every 1d4 rounds
+Spec Att: breath weapon (usable every 1d4 rounds)
 Melee: bite +12 (2d6+4), bite +12 (1d8+4), gore +12 (1d8+4), 2 claws +12 (1d6+4)
 Reach: 5
 Space: 10

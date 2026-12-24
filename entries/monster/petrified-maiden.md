@@ -52,8 +52,9 @@ Hit points: 67 (9d8+27)
 Fort: +6
 Ref: +4
 Will: +6
-Chan Res: +2
-Defensive abilities: petrified body
+Defensive abilities: channel resistance +2, petrified body, reconstitution
+Immune: undead traits
+Sr: 17
 :::
 
 ### Offense

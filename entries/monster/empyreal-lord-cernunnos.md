@@ -18,13 +18,13 @@ subtypes = ["azata", "chaotic", "extraplanar", "good"]
 size = "large"
 alignment = "chaotic good"
 ac = "48/22/35"
-hp = "663~34d10+476"
+hp = "663 (34d10+476); regeneration 10 (evil artifacts, effects, and spells)"
 fortitude = "+25"
 reflex = "+31"
 will = "+25"
 melee = "+5 holy cold iron club +48/+43/+38/+33 (1d8+18/15-20), gore +43 (2d8+18)"
 ranged = "+5 evil outsider bane composite longbow +51/+46/+41/+36 (2d6+14/19-20/×4)"
-special_attacks = "greater slaying arrow~horned lord's charge~wild shape (as 20th level druid)"
+special_attacks = "greater slaying arrow~horned lord's charge~powerful charge (gore, 4d8+13 and horned lord's charge)~wild shape (as 20th level druid)"
 special_qualities = "change shape (any humanoid; alter self), empyreal lord traits, perfect archer, seed of life"
 abilities = ["29", "35", "39", "18", "22", "21"]
 +++
@@ -35,13 +35,12 @@ stare._
 ::: statblock
 Challenge rating: 30
 aura: primal (30 ft.)
-blindsense: 60
 Alignment: Chaotic good
 Initiative: +16
 Size: large
 Type: outsider
 Perception: +43
-Senses: Darkvision 60 ft., Detect evil, Detect poison, Discern lies, Low-light vision, True seeing
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect evil, Detect poison, Detect lies, Low-light vision, True seeing
 Subtype: Azata, Chaotic, Extraplanar, Good
 Experience points: 9,830,400
 :::
@@ -53,14 +52,13 @@ Armor class: 48
 Touch: 22
 Flat-footed: 35
 AC modifiers: +12 Dex, +1 dodge, +26 natural, -1 size
-Hit points: 663 (34d10+476)
+Hit points: 663 (34d10+476); [regeneration](ref/umr/regeneration) 10 (evil artifacts, effects, and spells)
 Fort: +25
 Ref: +31
 Will: +25
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, lightning rod, unbound
 Dr: 15/epic and evil
 Immune: ability damage, ability drain, charm effects, compulsion effects, death effects, electricity, energy drain, petrification
-Regen: 10 (evil artifacts, effects, and spells)
 Resist: cold 30, fire 30
 Sr: 41
 :::
@@ -70,11 +68,10 @@ Sr: 41
 ::: statblock
 Speed: 40 ft., fly 60 ft. (average)
 Melee: +5 holy cold iron club +48/+43/+38/+33 (1d8+18/15-20), gore +43 (2d8+18)
-Pow Ch: gore, 4d8+13 and horned lord's charge
 Ranged: +5 evil outsider bane composite longbow +51/+46/+41/+36 (2d6+14/19-20/×4)
 Reach: 10
 Space: 10
-Spec Att: greater slaying arrow, horned lord's charge, wild shape (as 20th level druid)
+Spec Att: greater slaying arrow, horned lord's charge, powerful charge (gore, 4d8+13 and horned lord's charge), wild shape (as 20th level druid)
 :::
 
 ::: statblock

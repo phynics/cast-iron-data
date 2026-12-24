@@ -24,7 +24,7 @@ fortitude = "+9"
 reflex = "+15"
 will = "+12"
 melee = "2 slams +24 (1d8+10 plus distraction)"
-special_attacks = "slashing sand"
+special_attacks = "distraction (DC 22)~slashing sand"
 special_qualities = "change shape (humanoid form or sandstorm form; polymorph), compression"
 abilities = ["31", "22", "21", "12", "12", "13"]
 +++
@@ -39,9 +39,8 @@ Size: medium
 Alignment: Neutral
 Type: outsider
 Perception: +18
-Senses: Darkvision 60 ft., Sandsight
+Senses: Darkvision 60 ft., Sandsight, Tremorsense 60 ft.
 Subtype: Earth, Elemental
-tremorsense: 60
 Experience points: 12,800
 :::
 
@@ -64,9 +63,8 @@ Immune: elemental traits
 
 ::: statblock
 Speed: 30 ft., burrow 30 ft.
-Distraction: 22
 Melee: 2 slams +24 (1d8+10 plus distraction)
-Spec Att: slashing sand
+Spec Att: distraction (DC 22), slashing sand
 :::
 
 ### Statistics

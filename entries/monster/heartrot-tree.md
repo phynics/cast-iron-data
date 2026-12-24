@@ -32,12 +32,11 @@ _Fungus drips from this grotesque tree's ridged bark as its branches wave like b
 
 ::: statblock
 Challenge rating: 13
-blindsense: 60
 Size: huge
 Initiative: +4
 Alignment: Neutral evil
 Perception: +14
-Senses: Low-light vision
+Senses: Blindsense 60 ft., Low-light vision
 Type: plant
 Experience points: 25,600
 :::

@@ -24,7 +24,7 @@ fortitude = "+25"
 reflex = "+17"
 will = "+23"
 melee = "bite +37 (4d6+19), 2 claws +38 (2d8+13/19-20), tail slap +32 (2d8+19), 2 wings +32 (2d6+6)"
-special_attacks = "crush~peacemaker~sedating sparks~subduing strikes~tail sweep"
+special_attacks = "breath weapon (120-ft. line, 20d10 electricity, DC 33)~crush~peacemaker~sedating sparks~subduing strikes~tail sweep"
 special_qualities = "change shape, lay on hands (14d6, 23/day), merciful, planar infusion (300 ft.)"
 abilities = ["37", "8", "29", "24", "25", "28"]
 +++
@@ -64,12 +64,11 @@ Sr: 32
 
 ::: statblock
 Speed: 60 ft., fly 250 ft. (clumsy)
-Br Weap: 120-ft. line, 20d10 electricity, DC 33
 Melee: bite +37 (4d6+19), 2 claws +38 (2d8+13/19-20), tail slap +32 (2d8+19), 2 wings +32 (2d6+6)
 Reach: 15
 Reach P: 20 ft. with bith
 Space: 20
-Spec Att: crush, peacemaker, sedating sparks, subduing strikes, tail sweep
+Spec Att: breath weapon (120-ft. line, 20d10 electricity, DC 33), crush, peacemaker, sedating sparks, subduing strikes, tail sweep
 :::
 
 ::: statblock

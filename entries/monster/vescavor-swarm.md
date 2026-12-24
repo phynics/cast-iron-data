@@ -27,7 +27,7 @@ fortitude = "+7"
 reflex = "+9"
 will = "+2"
 melee = "swarm (2d6 plus distraction)"
-special_attacks = "ravenous~traumatizing"
+special_attacks = "distraction (DC 15)~ravenous~traumatizing"
 abilities = ["7", "17", "16", "4", "13", "12"]
 +++
 
@@ -67,11 +67,10 @@ Sr: 16
 
 ::: statblock
 Speed: 30 ft., fly 40 ft. (good)
-Distraction: 15
 Melee: swarm (2d6 plus distraction)
 Reach: 0
 Space: 10
-Spec Att: ravenous, traumatizing
+Spec Att: distraction (DC 15), ravenous, traumatizing
 :::
 
 ### Statistics

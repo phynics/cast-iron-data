@@ -26,7 +26,7 @@ fortitude = "+3"
 reflex = "+7"
 will = "+5"
 melee = "bite +6 (1d4 plus grab)"
-special_attacks = "ego drain (1d4 Cha)~fragrant haze"
+special_attacks = "ego drain (1d4 Cha)~fragrant haze~grab (Medium)"
 abilities = ["10", "17", "14", "11", "12", "15"]
 +++
 
@@ -62,9 +62,8 @@ Dr: 5/cold iron
 
 ::: statblock
 Speed: 20 ft., fly 40 ft. (good)
-Grab: Medium
 Melee: bite +6 (1d4 plus grab)
-Spec Att: ego drain (1d4 Cha), fragrant haze
+Spec Att: ego drain (1d4 Cha), fragrant haze, grab (Medium)
 :::
 
 ### Statistics

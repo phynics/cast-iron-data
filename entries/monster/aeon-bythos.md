@@ -18,7 +18,7 @@ subtypes = ["aeon", "extraplanar"]
 size = "large"
 alignment = "neutral"
 ac = "31/18/26"
-hp = "207~18d10+108"
+hp = "207 (18d10+108); fast healing 10"
 fortitude = "+18"
 reflex = "+12"
 will = "+20"
@@ -33,13 +33,12 @@ in its torso._
 
 ::: statblock
 Challenge rating: 16
-blindsense: 60
 Initiative: +8
 Size: large
 Alignment: Neutral
 Type: outsider
 Perception: +30
-Senses: Darkvision 90 ft., Low-light vision
+Senses: Blindsense 60 ft., Darkvision 90 ft., Low-light vision
 Subtype: Aeon, Extraplanar
 Experience points: 76,800
 :::
@@ -51,11 +50,10 @@ Armor class: 31
 Touch: 18
 Flat-footed: 26
 AC modifiers: +4 deflection, +4 Dex, +1 dodge, +13 natural, -1 size
-Hit points: 207 (18d10+108)
+Hit points: 207 (18d10+108); [fast healing](ref/umr/fast-healing) 10
 Fort: +18
 Ref: +12
 Will: +20
-Fh: 10
 Immune: cold, critical hits, poison
 Resist: electricity 10, fire 10
 Sr: 27

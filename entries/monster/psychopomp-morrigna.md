@@ -21,7 +21,7 @@ subtypes = ["extraplanar", "psychopomp"]
 size = "medium"
 alignment = "neutral"
 ac = "28/13/25"
-hp = "171~18d10+72"
+hp = "171 (18d10+72); regeneration 5 (acid or fire)"
 fortitude = "+10"
 reflex = "+15"
 will = "+16"
@@ -53,13 +53,12 @@ Armor class: 28
 Touch: 13
 Flat-footed: 25
 AC modifiers: +8 armor, +3 Dex, +5 natural, +2 shield
-Hit points: 171 (18d10+72)
+Hit points: 171 (18d10+72); [regeneration](ref/umr/regeneration) 5 (acid or fire)
 Fort: +10
 Ref: +15
 Will: +16
 Dr: 10/adamantine
 Immune: death effects, disease, poison
-Regen: 5 (acid or fire)
 Resist: cold 10, electricity 10
 Sr: 24
 :::
@@ -67,7 +66,7 @@ Sr: 24
 ### Offense
 
 ::: statblock
-Speed: 40 ft., climb 15 ft., (30 ft. in armor)
+Speed: 40 ft., climb 15 ft. (30 ft. in armor)
 Melee: 2 slams +24 (2d6+6), 2 wrappings +19 (1d6+3 plus [grab](ref/umr/grab))
 Reach: 5
 Reach P: 10 ft. with wrappings

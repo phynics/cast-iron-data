@@ -57,7 +57,7 @@ Defensive abilities: frostfire spirit
 Dr: 5/magic
 Immune: cold or fire
 Sr: 15
-Vulner: cold or fire
+Weaknesses: vulnerable to cold or fire
 :::
 
 ### Offense

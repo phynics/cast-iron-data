@@ -23,6 +23,7 @@ fortitude = "+14"
 reflex = "+17"
 will = "+19"
 melee = "bite +26 (2d6+10 plus grab and poison)"
+special_attacks = "constrict (2d6+10)"
 abilities = ["24", "17", "22", "19", "20", "23"]
 +++
 
@@ -60,7 +61,7 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 20 ft., fly 60 ft. (average)
-Constrict: 2d6+10
+Spec Att: constrict (2d6+10)
 Melee: bite +26 (2d6+10 plus [grab](ref/umr/grab) and poison)
 Reach: 10
 Space: 10

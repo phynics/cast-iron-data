@@ -21,7 +21,7 @@ subtypes = ["angel", "extraplanar", "good", "herald", "shapechanger"]
 size = "large"
 alignment = "neutral good"
 ac = "29/13/25"
-hp = "187~15d10+105"
+hp = "187 (15d10+105); regeneration 10 (evil effects or weapons)"
 fortitude = "+18"
 reflex = "+13"
 will = "+13; +4 vs. poison, +4 resistance vs. evil"
@@ -55,16 +55,15 @@ Armor class: 29
 Touch: 13
 Flat-footed: 25
 AC modifiers: +4 Dex, +16 natural, -1 size; +4 deflection vs. evil
-Hit points: 187 (15d10+105)
+Hit points: 187 (15d10+105); [regeneration](ref/umr/regeneration) 10 (evil effects or weapons)
 Fort: +18
 Ref: +13
 Will: +13; +4 vs. poison, +4 resistance vs. evil
 Dr: 10/evil
 Immune: acid, cold, fire, petrification
-Regen: 10 (evil effects or weapons)
 Resist: electricity 10
 Sr: 26
-Uncanny dodge: present
+Defensive abilities: uncanny dodge
 :::
 
 ### Offense

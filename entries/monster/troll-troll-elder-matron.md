@@ -19,12 +19,12 @@ subtypes = ["giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "18/11/16"
-hp = "200~6d8+10d6+138~16"
+hp = "200 (16 HD; 6d8+10d6+138); regeneration 5 (acid or fire)"
 fortitude = "+17"
 reflex = "+8"
 will = "+12"
 melee = "bite +12 (1d8+4), 2 claws +12 (1d6+4)"
-special_attacks = "hexes (agony [10 rounds], cackle, evil eye [-4, 6 rounds], misfortune [2 rounds], slumber [10 rounds], water lung)"
+special_attacks = "hexes (agony [10 rounds], cackle, evil eye [-4, 6 rounds], misfortune [2 rounds], slumber [10 rounds], water lung)~rend (2 claws, 1d6+7)"
 special_qualities = "witch's familiar (bat)"
 abilities = ["19", "14", "27", "16", "11", "8"]
 +++
@@ -50,11 +50,10 @@ Armor class: 18
 Touch: 11
 Flat-footed: 16
 AC modifiers: +2 armor, +2 Dex, +5 natural, -1 size
-Hit points: 200 (6d8+10d6+138\~16)
+Hit points: 200 (16 HD; 6d8+10d6+138); [regeneration](ref/umr/regeneration) 5 (acid or fire)
 Fort: +17
 Ref: +8
 Will: +12
-Regen: 5 (acid or fire)
 :::
 
 ### Offense
@@ -63,9 +62,8 @@ Regen: 5 (acid or fire)
 Speed: 30 ft.
 Melee: bite +12 (1d8+4), 2 claws +12 (1d6+4)
 Reach: 10
-Rend: 2 claws, 1d6+7
 Space: 10
-Spec Att: hexes ([agony](ref/hex/agony) \[10 rounds\], [cackle](ref/hex/cackle), [evil eye](ref/hex/evil-eye) \[-4, 6 rounds\], [misfortune](ref/hex/misfortune) \[2 rounds\], [slumber](ref/hex/slumber) \[10 rounds\], [water lung](ref/hex/water-lung))
+Spec Att: hexes ([agony](ref/hex/agony) \[10 rounds\], [cackle](ref/hex/cackle), [evil eye](ref/hex/evil-eye) \[-4, 6 rounds\], [misfortune](ref/hex/misfortune) \[2 rounds\], [slumber](ref/hex/slumber) \[10 rounds\], [water lung](ref/hex/water-lung)), rend (2 claws, 1d6+7)
 :::
 
 ::: statblock

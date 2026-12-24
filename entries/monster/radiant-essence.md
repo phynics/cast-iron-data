@@ -23,7 +23,7 @@ fortitude = "+13"
 reflex = "+4"
 will = "+0"
 melee = "slam +22 (6d6+18 plus 2d6 acid and grab)"
-special_attacks = "acid~divine ectoplasm"
+special_attacks = "acid~constrict (6d6+18 plus 2d6 acid)~divine ectoplasm"
 abilities = ["34", "9", "26", "-", "1", "1"]
 +++
 
@@ -31,13 +31,12 @@ _Shimmering knots whirl and twist around a shining nucleus in this mound of gold
 
 ::: statblock
 Challenge rating: 13
-blindsight: 60
 Initiative: -1
 Size: large
 Alignment: Neutral good
 Type: ooze
 Perception: -5
-Senses: Sense evil
+Senses: Blindsight 60 ft., Sense evil
 Experience points: 25,600
 :::
 
@@ -59,11 +58,10 @@ Immune: [ooze traits](ref/umr/ooze-traits)
 
 ::: statblock
 Speed: 30 ft., climb 20 ft., swim 20 ft.
-Constrict: 6d6+18 plus 2d6 acid
 Melee: slam +22 (6d6+18 plus 2d6 acid and [grab](ref/umr/grab))
 Reach: 5
 Space: 10
-Spec Att: acid, divine ectoplasm
+Spec Att: acid, constrict (6d6+18 plus 2d6 acid), divine ectoplasm
 :::
 
 ### Statistics

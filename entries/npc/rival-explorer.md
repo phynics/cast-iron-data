@@ -77,7 +77,7 @@ Base Atk: +13
 CMB: +16
 CMD: 33
 Feats: [Acrobatic Steps](ref/feat/acrobatic-steps), [Critical Focus](ref/feat/critical-focus), [Dodge](ref/feat/dodge), [Improved Critical](ref/feat/improved-critical) (longsword), [Mobility](ref/feat/mobility), [Nimble Moves](ref/feat/nimble-moves), [Spring Attack](ref/feat/spring-attack), [Staggering Critical](ref/feat/staggering-critical), [Weapon Focus](ref/feat/weapon-focus) (longsword)
-Skills: Acrobatics +12 (+16 when jumping), Bluff +10, Climb +10, Diplomacy +10, Disable Device +20, Escape Artist +18, Intimidate +7, Knowledge (arcane, dungeoneering, geography, history, local, nature, planes, religion) +14, Perception +20, Perform (dance) +20, Perform (oratory) +13, Perform (sing) +18, Perform (string) +25, Spellcraft +15, Stealth +22, Use Magic Device +20
+Skills: Acrobatics +12 (+16 when jumping), Bluff +10, Climb +10, Diplomacy +10, Disable Device +20, Escape Artist +18, Intimidate +7, Knowledge (arcana, dungeoneering, geography, history, local, nature, planes, religion) +14, Perception +20, Perform (dance) +20, Perform (oratory) +13, Perform (sing) +18, Perform (string) +25, Spellcraft +15, Stealth +22, Use Magic Device +20
 Languages: Common, Draconic, Orc
 SQ: bardic knowledge +9, jack-of-all-trades (use any skill, all skills are class skills), lore master 3/day, orc blood, versatile performance (act, dance, oratory, string, wind), weapon familiarity
 Combat Gear: scrolls of [fireball](ref/spell/fireball) (2), scroll of [lesser restoration](ref/spell/restoration-lesser), scrolls of [lightning bolt](ref/spell/lightning-bolt) (2), scroll of [remove curse](ref/spell/remove-curse), wand of [cure moderate wounds](ref/spell/cure-moderate-wounds) (50 charges)

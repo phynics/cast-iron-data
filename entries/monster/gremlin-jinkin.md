@@ -25,7 +25,7 @@ fortitude = "+0"
 reflex = "+6"
 will = "+4"
 melee = "short sword +6 (1d3-4/19-20), bite +1 (1d2-4)"
-special_attacks = "tinker"
+special_attacks = "sneak attack +1d6~tinker"
 abilities = ["3", "19", "11", "14", "14", "15"]
 +++
 
@@ -64,9 +64,8 @@ Sr: 12
 Speed: 40 ft.
 Melee: short sword +6 (1d3-4/19-20), bite +1 (1d2-4)
 Reach: 0
-Sneak: +1d6
 Space: 2-1/2
-Spec Att: tinker
+Spec Att: sneak attack +1d6, tinker
 :::
 
 ::: statblock

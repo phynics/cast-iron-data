@@ -18,7 +18,7 @@ kind = "none"
 **Casting Time** 6 hours\
 **Components** V, S, M (a bronze seal embellished with acacia and quartz lacquer worth 500 gp), SC
 (up to 4)\
-**Skill Checks** Knowledge (arcane) DC 33, 3 successes; Knowledge (planes) DC 33, 3 successes\
+**Skill Checks** Knowledge (arcana) DC 33, 3 successes; Knowledge (planes) DC 33, 3 successes\
 **Range** touch\
 **Duration** 1 year\
 **Saving Throw** Will negates; **SR** yes\

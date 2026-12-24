@@ -19,13 +19,13 @@ subtypes = ["robot"]
 size = "large"
 alignment = "neutral"
 ac = "27/16/20"
-hp = "168~16d10+30~~50"
+hp = "168 (16d10+30 plus 50 hp force field)"
 fortitude = "+7"
 reflex = "+12"
 will = "+7"
 melee = "5 claws +21 (1d6+6/19-20 plus grab)"
 ranged = "integrated laser rifle +22 touch (2d6 fire)"
-special_attacks = "combined arms~efficient grappler"
+special_attacks = "combined arms~constrict (1d6+6)~efficient grappler"
 special_qualities = "item creation, salvage, scaling"
 abilities = ["22", "25", "-", "14", "15", "1"]
 +++
@@ -52,26 +52,25 @@ Armor class: 27
 Touch: 16
 Flat-footed: 20
 AC modifiers: +7 Dex, +11 natural, -1 size
-Hit points: 168 (16d10+30\~\~50)
+Hit points: 168 (16d10+30 plus 50 hp force field)
 Fort: +7
 Ref: +12
 Will: +7
 Defensive abilities: [hardness](ref/umr/hardness) 10
 Immune: [construct traits](ref/umr/construct-traits)
 Resist: cold 15, fire 15
-Vulner: critical hits and electricity
+Weaknesses: vulnerable to critical hits and electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., climb 20 ft.
-Constrict: 1d6+6
 Melee: 5 claws +21 (1d6+6/19-20 plus [grab](ref/umr/grab))
 Ranged: integrated laser rifle +22 touch (2d6 fire)
 Reach: 15
 Space: 10
-Spec Att: combined arms, efficient grappler
+Spec Att: combined arms, constrict (1d6+6), efficient grappler
 :::
 
 ### Statistics

@@ -23,6 +23,7 @@ fortitude = "+9"
 reflex = "+9"
 will = "+3"
 melee = "bite +10 (1d8+6 plus bleed, disease, and grab)"
+special_attacks = "bleed (2d4)~blood drain (1d2 Constitution)"
 abilities = ["18", "25", "17", "-", "13", "6"]
 +++
 
@@ -57,8 +58,7 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 20 ft., fly 60 ft. (good)
-B Drain: 1d2 Constitution
-Bleed: 2d4
+Spec Att: bleed (2d4), blood drain (1d2 Constitution)
 Melee: bite +10 (1d8+6 plus bleed, disease, and [grab](ref/umr/grab))
 :::
 

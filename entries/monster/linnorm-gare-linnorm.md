@@ -19,12 +19,12 @@ subtypes = ["aquatic"]
 size = "gargantuan"
 alignment = "chaotic evil"
 ac = "30/30/25"
-hp = "229~17d12+119"
+hp = "229 (17d12+119); regeneration 10 (cold iron)"
 fortitude = "+17"
 reflex = "+15"
 will = "+14"
 melee = "bite +26 (2d8+13/19-20 plus poison), 2 claws +26 (2d6+13), tail slap +21 (2d8+6 plus grab)"
-special_attacks = "death curse~poison"
+special_attacks = "breath weapon (60-ft. cone, 17d8 fire damage, Reflex DC 25 half, usable every 1d4 rounds)~constrict (tail, 2d8+19)~death curse~poison"
 special_qualities = "amphibious"
 abilities = ["36", "20", "25", "5", "18", "21"]
 +++
@@ -52,13 +52,12 @@ Armor class: 30
 Touch: 30
 Flat-footed: 25
 AC modifiers: +5 Dex, +19 natural, -4 size
-Hit points: 229 (17d12+119)
+Hit points: 229 (17d12+119); [regeneration](ref/umr/regeneration) 10 (cold iron)
 Fort: +17
 Ref: +15
 Will: +14
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
 Immune: curse effects, dragon traits, fire, mind-affecting effects, paralysis, poison, sleep
-Regen: 10 (cold iron)
 Sr: 26
 :::
 
@@ -66,12 +65,10 @@ Sr: 26
 
 ::: statblock
 Speed: 40 ft., swim 100 ft.
-Br Weap: 60-ft. cone, 17d8 fire damage, Reflex DC 25 half, usable every 1d4 rounds
-Constrict: tail, 2d8+19
 Melee: bite +26 (2d8+13/19-20 plus poison), 2 claws +26 (2d6+13), tail slap +21 (2d8+6 plus [grab](ref/umr/grab))
 Reach: 20
 Space: 20
-Spec Att: death curse, poison
+Spec Att: breath weapon (60-ft. cone, 17d8 fire damage, Reflex DC 25 half, usable every 1d4 rounds), constrict (tail, 2d8+19), death curse, poison
 :::
 
 ### Statistics

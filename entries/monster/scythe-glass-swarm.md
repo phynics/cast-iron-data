@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+13"
 will = "+6"
 melee = "swarm (4d6 plus 2d6 bleed)"
-special_attacks = "resonant flight~serrated wings"
+special_attacks = "distraction (DC 20)~resonant flight~serrated wings"
 special_qualities = "freeze"
 abilities = ["1", "25", "-", "-", "10", "1"]
 +++
@@ -56,18 +56,17 @@ Ref: +13
 Will: +6
 Defensive abilities: swarm traits
 Immune: acid, [construct traits](ref/umr/construct-traits), weapon damage
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., fly 50 ft. (perfect)
-Distraction: 20
 Melee: swarm (4d6 plus 2d6 bleed)
 Reach: 0
 Space: 10
-Spec Att: resonant flight, serrated wings
+Spec Att: distraction (DC 20), resonant flight, serrated wings
 :::
 
 ### Statistics

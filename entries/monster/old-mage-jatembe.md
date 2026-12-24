@@ -18,7 +18,7 @@ subtypes = ["human"]
 size = "medium"
 alignment = "neutral good"
 ac = "32/19/29"
-hp = "210~20d6+138"
+hp = "210 (20d6+138); regeneration 1"
 fortitude = "+16"
 reflex = "+15"
 will = "+25; +8 vs. mind-affecting"
@@ -53,13 +53,12 @@ Armor class: 32
 Touch: 19
 Flat-footed: 29
 AC modifiers: +8 armor, +5 deflection, +3 Dex, +1 insight, +5 natural
-Hit points: 210 (20d6+138)
+Hit points: 210 (20d6+138); [regeneration](ref/umr/regeneration) 1
 Fort: +16
 Ref: +15
 Will: +25; +8 vs. mind-affecting
 Defensive abilities: hard to kill, _[mind blank](ref/spell/mind-blank)_, mythic saving throws
 Dr: 10/epic
-Regen: 1
 :::
 
 ### Offense

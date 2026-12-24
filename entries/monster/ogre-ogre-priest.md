@@ -25,6 +25,7 @@ reflex = "-1"
 will = "+7"
 melee = "mwk greatsword +11 (3d6+10/19-20)"
 ranged = "javelin +1 (1d8+7)"
+special_attacks = "channel negative energy (1/day, DC 9, 1d6)"
 abilities = ["25", "6", "19", "8", "12", "7"]
 +++
 
@@ -62,7 +63,7 @@ Will: +7
 
 ::: statblock
 Speed: 30 ft.
-Ch N En: 1/day, DC 9, 1d6
+Spec Att: channel negative energy (1/day, DC 9, 1d6)
 Melee: mwk greatsword +11 (3d6+10/19-20)
 Ranged: javelin +1 (1d8+7)
 Reach: 10

@@ -33,14 +33,12 @@ skin._
 
 ::: statblock
 Challenge rating: 9
-blindsight: 60
 Size: huge
 Initiative: +5
 Alignment: Neutral
 Perception: +24
-Senses: Scent
+Senses: Blindsight 60 ft., Scent, Tremorsense 120 ft.
 Type: plant
-tremorsense: 120
 Experience points: 6,400
 :::
 

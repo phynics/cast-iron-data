@@ -40,6 +40,7 @@ Senses: Darkvision 60 ft.
 Subtype: Incorporeal
 Type: undead
 Experience points: 1,600
+aura: desperation (30 ft., DC 18)
 :::
 
 ### Defense
@@ -53,9 +54,9 @@ Hit points: 52 (7d8+21)
 Fort: +5
 Ref: +8
 Will: +7
-Chan Res: +2
+Defensive abilities: channel resistance +2, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
+Weaknesses: susceptible to wind
 :::
 
 ### Offense

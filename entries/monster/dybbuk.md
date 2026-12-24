@@ -53,10 +53,9 @@ Hit points: 207 (18d8+126)
 Fort: +13
 Ref: +17
 Will: +17
-Chan Res: +4
+Defensive abilities: incorporeal, channel resistance +4
 Dr: 10/good
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 Sr: 26
 :::
 

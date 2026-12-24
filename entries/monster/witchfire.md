@@ -58,9 +58,8 @@ Hit points: 115 (10d8+70)
 Fort: +10
 Ref: +11
 Will: +10
-Defensive abilities: witchflame
+Defensive abilities: incorporeal, witchflame
 Immune: fire, [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense

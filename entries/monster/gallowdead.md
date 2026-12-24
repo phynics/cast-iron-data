@@ -23,6 +23,7 @@ fortitude = "+13"
 reflex = "+12"
 will = "+17"
 melee = "spiked chain +26/+21/+16/+11 (2d4+10/19-20 plus chains of the dead) or 2 claws +25 (2d8+7)"
+special_attacks = "chains of the dead"
 abilities = ["24", "19", "-", "11", "16", "21"]
 +++
 
@@ -52,7 +53,7 @@ Hit points: 228 (24d8+120)
 Fort: +13
 Ref: +12
 Will: +17
-Chan Res: +6
+Defensive abilities: channel resistance +6
 Dr: 10/bludgeoning
 Immune: cold, [undead traits](ref/umr/undead-traits)
 :::
@@ -65,6 +66,7 @@ Melee: spiked chain +26/+21/+16/+11 (2d4+10/19-20 plus chains of the dead) or 2 
 Reach: 5
 Reach P: 10 ft. with spiked chain
 Space: 5
+Spec Att: chains of the dead
 :::
 
 ### Statistics

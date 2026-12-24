@@ -60,7 +60,7 @@ Base Atk: +15
 CMB: +25
 CMD: 35 (39 vs. trip)
 Feats: Alertness, Cleave, Flyby Attack, Great Cleave, Improved Critical (bite, claws), Iron Will, Power Attack
-Skills: Fly +10, Knowledge (arcane) +21, Knowledge (nature) +21, Perception +25, Spellcraft +21, Stealth +10, Survival +21, Swim +34, Use Magic Device +21
+Skills: Fly +10, Knowledge (arcana) +21, Knowledge (nature) +21, Perception +25, Spellcraft +21, Stealth +10, Survival +21, Swim +34, Use Magic Device +21
 Languages: Common, Draconic, Elven, Sylvan
 SQ: trackless step, water breathing, woodland stride
 :::

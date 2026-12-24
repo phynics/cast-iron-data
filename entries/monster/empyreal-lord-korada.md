@@ -18,7 +18,7 @@ subtypes = ["agathion", "extraplanar", "good"]
 size = "large"
 alignment = "neutral good"
 ac = "45/40/36"
-hp = "528~32d10+352"
+hp = "528 (32d10+352); regeneration 10 (evil artifacts, effects, and spells)"
 fortitude = "+21"
 reflex = "+30"
 will = "+30"
@@ -34,13 +34,12 @@ tails._
 ::: statblock
 Challenge rating: 26
 aura: primal (30 ft.)
-blindsense: 60
 Initiative: +22
 Size: large
 Alignment: Neutral good
 Type: outsider
 Perception: +46
-Senses: Darkvision 60 ft., Detect evil, Detect thoughts, Low-light vision
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect evil, Detect thoughts, Low-light vision
 Subtype: Agathion, Extraplanar, Good
 Experience points: 2,457,600
 :::
@@ -52,14 +51,13 @@ Armor class: 45
 Touch: 40
 Flat-footed: 36
 AC modifiers: +10 Dex, +1 dodge, +2 insight, +13 natural, -1 size, +6 sacred, +12 Wis
-Hit points: 528 (32d10+352)
+Hit points: 528 (32d10+352); [regeneration](ref/umr/regeneration) 10 (evil artifacts, effects, and spells)
 Fort: +21
 Ref: +30
 Will: +30
 Defensive abilities: never surprised
 Dr: 10/epic and evil
 Immune: ability damage, ability drain, charm effects, compulsion effects, death effects, disease, electricity, energy drain, petrification, poison
-Regen: 10 (evil artifacts, effects, and spells)
 Resist: cold 30, sonic 30
 Sr: 37
 :::
@@ -98,7 +96,7 @@ Combat maneuver defense: 84 (86 vs. disarm, grapple, or trip)
 Feats: Combat Expertise, Combat Reflexes, Dodge, Greater Trip, Improved Disarm, Improved Grapple, Improved Initiative, Improved Trip, Improved Unarmed Strike^B^, Lunge, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mirror image), Scorpion Style, Snatch Arrows, Spring Attack, Step Up, Stunning Fist^B^, Weapon Finesse
 Skills: Acrobatics +44 (+68 when jumping), Bluff +32, Climb +50, Diplomacy +45, Disguise +32, Escape Artist +26, Fly +8, Heal +27, Knowledge (arcana, geography, history, nature) +23, Knowledge (local) +22, Knowledge (planes, religion) +41, Perception +46, Sense Motive +46, Spellcraft +22, Stealth +40
 Racial Modifiers: +24 Acrobatics when jumping
-Languages: xCe, Infernal; _speak with animals, truespeech_
+Languages: Celestial, Infernal; _speak with animals, truespeech_
 Special qualities: abundant step, [change shape](ref/umr/change-shape) (avoral or any humanoid; [shapechange](ref/spell/shapechange)), combat style master, [empyreal lord traits](ref/umr/empyreal-lord-traits), ki pool (22 points; adamantine, epic, good, lawful, magic, mythic, silver), [lay on hands](ref/ability/lay-on-hands) (15d6, 29/day), seed of life, tranquil master
 Faith: Korada
 :::

@@ -55,7 +55,7 @@ Will: +1
 Dr: 5/slashing
 Immune: [construct traits](ref/umr/construct-traits)
 Resist: cold 10, electricity 10
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense

@@ -18,12 +18,12 @@ subtypes = ["evil", "extraplanar"]
 size = "large"
 alignment = "neutral evil"
 ac = "30/16/23"
-hp = "230~20d8+140"
+hp = "230 (20d8+140); fast healing 5 or 20 (see Devour Soul)"
 fortitude = "+13"
 reflex = "+16"
 will = "+18"
 melee = "bite +26 (5d6+17/19-20 plus 1d10 bleed, 1d6 Con drain, grab, and mummy rot [DC 26])"
-special_attacks = "devour soul"
+special_attacks = "breath weapon (60-ft. cone, 15d6 negative energy, Reflex DC 26 half, usable every 1d4 rounds)~channel negative energy (9/day, DC 19, 6d6)~devour soul~swallow whole (special acid damage, AC 17, 20 hp)"
 special_qualities = "deathless, true herald"
 abilities = ["33", "25", "-", "21", "20", "22"]
 +++
@@ -37,10 +37,9 @@ Challenge rating: 15
 aura: desecrate
 Initiative: +11
 Size: large
-Lifesense: present
 Alignment: Neutral evil
 Perception: +28
-Senses: Darkvision 60 ft., Scent
+Senses: Darkvision 60 ft., Lifesense, Scent
 Subtype: Evil, Extraplanar
 Type: undead
 Experience points: 51,200
@@ -53,13 +52,12 @@ Armor class: 30
 Touch: 16
 Flat-footed: 23
 AC modifiers: +7 Dex, +14 natural, -1 size
-Hit points: 230 (20d8+140)
+Hit points: 230 (20d8+140); [fast healing](ref/umr/fast-healing) 5 or 20 (see Devour Soul)
 Fort: +13
 Ref: +16
 Will: +18
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 15/bludgeoning and good
-Fh: 5 or 20 (see Devour Soul)
 Immune: cold, electricity, [undead traits](ref/umr/undead-traits)
 Resist: fire 30
 Sr: 26
@@ -69,13 +67,10 @@ Sr: 26
 
 ::: statblock
 Speed: 10 ft., fly 40 ft. (average)
-Br Weap: 60-ft. cone, 15d6 negative energy, Reflex DC 26 half, usable every 1d4 rounds
-Ch N En: 9/day, DC 19, 6d6
 Melee: bite +26 (5d6+17/19-20 plus 1d10 bleed, 1d6 Con drain, [grab](ref/umr/grab), and mummy rot \[DC 26\])
 Reach: 10
 Space: 10
-Spec Att: devour soul
-Swallow: special acid damage, AC 17, 20 hp
+Spec Att: breath weapon (60-ft. cone, 15d6 negative energy, Reflex DC 26 half, usable every 1d4 rounds), channel negative energy (9/day, DC 19, 6d6), devour soul, swallow whole (special acid damage, AC 17, 20 hp)
 :::
 
 ::: statblock

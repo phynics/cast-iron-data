@@ -23,7 +23,7 @@ fortitude = "+26"
 reflex = "+20"
 will = "+24"
 melee = "bite +41 (2d10+22/19-20), 2 claws +41 (2d8+15/19-20), gore +40 (2d10+22), tail slap +38 (2d10+22)"
-special_attacks = "cloud breath~crush~dragon attacks~lingering breath (4d6 cold, 9 rounds)~mists of madness~tail sweep (DC 34, 2d6+22)~wild arcana"
+special_attacks = "breath weapon (60-ft. cone, 25d6 cold, Reflex DC 34 for half, usable every 1d4 rounds)~cloud breath~crush~dragon attacks~lingering breath (4d6 cold, 9 rounds)~mists of madness~mythic power (9/day, surge +1d10)~tail sweep (DC 34, 2d6+22)~wild arcana"
 special_qualities = "change shape (pheasant, shellfish, swallow; beast shape III), competent caster, dragon cantrips, gaseous form, mirage castle, mythic spellcasting, pearl soul"
 abilities = ["41", "14", "30", "23", "22", "23"]
 +++
@@ -64,13 +64,11 @@ Sr: 35
 
 ::: statblock
 Speed: 50 ft., swim 80 ft., fly 250 ft. (average)
-Br Weap: 60-ft. cone, 25d6 cold, Reflex DC 34 for half, usable every 1d4 rounds
-M Power: 9/day, surge +1d10
 Melee: bite +41 (2d10+22/19-20), 2 claws +41 (2d8+15/19-20), gore +40 (2d10+22), tail slap +38 (2d10+22)
 Reach: 15
 Reach P: 20 ft. with bite and gore
 Space: 20
-Spec Att: cloud breath, crush, dragon attacks, lingering breath (4d6 cold, 9 rounds), mists of madness, tail sweep (DC 34, 2d6+22), wild arcana
+Spec Att: breath weapon (60-ft. cone, 25d6 cold, Reflex DC 34 for half, usable every 1d4 rounds), cloud breath, crush, dragon attacks, lingering breath (4d6 cold, 9 rounds), mists of madness, mythic power (9/day, surge +1d10), tail sweep (DC 34, 2d6+22), wild arcana
 :::
 
 ::: statblock

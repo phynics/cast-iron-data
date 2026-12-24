@@ -24,7 +24,7 @@ reflex = "+5"
 will = "+12"
 melee = "gore +23 (2d8+10 plus 1d6 piercing), 4 slams +24 (2d6+10/19-20 plus 1d6 piercing)"
 ranged = "4 rocks +14 (3d6+10)"
-special_attacks = "boulder barrage~ground pounder~punch through~wrecker"
+special_attacks = "boulder barrage~ground pounder~punch through~rend (2 slams, 6d6+15)~rock throwing (120 ft.)~trample (3d6+10, DC 28)~wrecker"
 abilities = ["30", "11", "26", "7", "14", "15"]
 +++
 
@@ -39,9 +39,8 @@ Size: gargantuan
 Initiative: +0
 Type: outsider
 Perception: +30
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Subtype: Chaotic, Demon, Evil, Extraplanar
-tremorsense: 60
 Experience points: 51,200
 :::
 
@@ -59,7 +58,7 @@ Will: +12
 Dr: 10/cold iron and good
 Immune: electricity, poison
 Resist: acid 10, cold 10, fire 10
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -69,11 +68,8 @@ Speed: 30 ft., climb 20 ft., fly 50 ft. (clumsy)
 Melee: gore +23 (2d8+10 plus 1d6 piercing), 4 slams +24 (2d6+10/19-20 plus 1d6 piercing)
 Ranged: 4 rocks +14 (3d6+10)
 Reach: 20
-Rend: 2 slams, 6d6+15
-Rock Th: 120 ft.
 Space: 20
-Spec Att: boulder barrage, ground pounder, punch through, wrecker
-Trample: 3d6+10, DC 28
+Spec Att: boulder barrage, ground pounder, punch through, rend (2 slams, 6d6+15), rock throwing (120 ft.), trample (3d6+10, DC 28), wrecker
 :::
 
 ::: statblock

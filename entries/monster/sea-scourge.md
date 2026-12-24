@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+1"
 will = "-2"
 melee = "2 slams +12 (1d6+7 plus 1d4 acid and grab)"
-special_attacks = "acid jet"
+special_attacks = "acid jet~constrict (1d6+7 plus 1d4 acid)~engulf (DC 21, 1d6 acid and paralysis)"
 special_qualities = "amphibious"
 abilities = ["24", "7", "18", "-", "1", "1"]
 +++
@@ -34,7 +34,6 @@ inexorably against the current._
 
 ::: statblock
 Challenge rating: 6
-blindsight: 60
 Initiative: -2
 Size: large
 Alignment: Neutral
@@ -42,6 +41,7 @@ Type: ooze
 Perception: -5
 Subtype: Aquatic
 Experience points: 2,400
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -55,7 +55,7 @@ Hit points: 76 (9d8+36)
 Fort: +7
 Ref: +1
 Will: -2
-Amorph: present
+Defensive abilities: amorphous
 Immune: acid, [ooze traits](ref/umr/ooze-traits)
 :::
 
@@ -63,12 +63,10 @@ Immune: acid, [ooze traits](ref/umr/ooze-traits)
 
 ::: statblock
 Speed: 10 ft., climb 10 ft., swim 20 ft.
-Constrict: 1d6+7 plus 1d4 acid
-Engulf: DC 21, 1d6 acid and paralysis
 Melee: 2 slams +12 (1d6+7 plus 1d4 acid and [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: acid jet
+Spec Att: acid jet, constrict (1d6+7 plus 1d4 acid), engulf (DC 21, 1d6 acid and paralysis)
 :::
 
 ### Statistics

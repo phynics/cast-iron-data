@@ -18,12 +18,12 @@ subtypes = ["evil", "extraplanar", "kyton", "lawful"]
 size = "huge"
 alignment = "lawful evil"
 ac = "30/10/28"
-hp = "243~18d10+144"
+hp = "243 (18d10+144); regeneration 5 (good weapons and spells, silver weapons)"
 fortitude = "+14"
 reflex = "+13"
 will = "+14"
 melee = "bite +24 (2d6+8), 2 chains +25 (2d8+8/19-20), 2 claws +24 (1d8+8), tail +19 (1d8+4)"
-special_attacks = "dancing chains~entrapping chains"
+special_attacks = "breath weapon (50-ft. cone, 2d8+8 piercing damage plus grab, Reflex DC 27 for half, usable every 1d4 rounds)~dancing chains~entrapping chains~pull (breath weapon, 10 feet)~rend (2 chains, 2d8+12)"
 abilities = ["26", "14", "26", "10", "12", "16"]
 +++
 
@@ -52,14 +52,13 @@ Armor class: 30
 Touch: 10
 Flat-footed: 28
 AC modifiers: +8 armor, +2 Dex, +12 natural, -2 size
-Hit points: 243 (18d10+144)
+Hit points: 243 (18d10+144); [regeneration](ref/umr/regeneration) 5 (good weapons and spells, silver weapons)
 Fort: +14
 Ref: +13
 Will: +14
 Defensive abilities: chain armor
 Dr: 10/silver or good
 Immune: cold, fear, poison
-Regen: 5 (good weapons and spells, silver weapons)
 Resist: acid 10, fire 10
 Sr: 27
 :::
@@ -68,13 +67,10 @@ Sr: 27
 
 ::: statblock
 Speed: 30 ft.
-Br Weap: 50-ft. cone, 2d8+8 piercing damage plus [grab](ref/umr/grab), Reflex DC 27 for half, usable every 1d4 rounds
 Melee: bite +24 (2d6+8), 2 chains +25 (2d8+8/19-20), 2 claws +24 (1d8+8), tail +19 (1d8+4)
-Pull: breath weapon, 10 feet
 Reach: 15
-Rend: 2 chains, 2d8+12
 Space: 15
-Spec Att: dancing chains, entrapping chains
+Spec Att: breath weapon (50-ft. cone, 2d8+8 piercing damage plus [grab](ref/umr/grab), Reflex DC 27 for half, usable every 1d4 rounds), dancing chains, entrapping chains, pull (breath weapon, 10 feet), rend (2 chains, 2d8+12)
 :::
 
 ::: statblock

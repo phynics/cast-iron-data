@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+4"
 will = "+3"
 melee = "3 slams +12 (1d8+5 plus grab), stomach +12 (1d6+5 plus grab)"
-special_attacks = "firm grip~stomach"
+special_attacks = "firm grip~stomach~swallow whole (2d6+7 bludgeoning, AC 15, 10 hp)"
 abilities = ["20", "13", "20", "-", "11", "3"]
 +++
 
@@ -37,9 +37,8 @@ Initiative: +1
 Size: large
 Alignment: Neutral
 Perception: +0
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Subtype: Aquatic
-tremorsense: 30
 Type: vermin
 Experience points: 4,800
 :::
@@ -67,8 +66,7 @@ Melee: 3 slams +12 (1d8+5 plus [grab](ref/umr/grab)), stomach +12 (1d6+5 plus gr
 Reach: 10
 Reach P: 20 ft. with stomach
 Space: 10
-Spec Att: firm grip, stomach
-Swallow: 2d6+7 bludgeoning, AC 15, 10 hp
+Spec Att: firm grip, stomach, swallow whole (2d6+7 bludgeoning, AC 15, 10 hp)
 :::
 
 ### Statistics

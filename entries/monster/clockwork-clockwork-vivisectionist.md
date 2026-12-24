@@ -58,7 +58,7 @@ Ref: +8
 Will: +3
 Dr: 10/bludgeoning
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense

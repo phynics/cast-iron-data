@@ -18,12 +18,12 @@ subtypes = ["asura", "evil", "extraplanar", "lawful"]
 size = "huge"
 alignment = "lawful evil"
 ac = "35/25/26"
-hp = "385~22d10+264"
+hp = "385 (22d10+264); regeneration 10 (good weapons, good spells)"
 fortitude = "+25"
 reflex = "+17"
 will = "+20; +2 vs. enchantment spells"
 melee = "bite +33 (2d6+13 plus grab and poison), 6 claws +33 (2d6+13 plus curse)"
-special_attacks = "curse of false wisdom~spirit blades (+29, 3d6+7/19-20)"
+special_attacks = "curse of false wisdom~spirit blades (+29, 3d6+7/19-20)~swallow whole (4d6+19 bludgeoning plus 4d8+12 acid damage, AC 15, 38 hp)"
 abilities = ["36", "26", "34", "25", "25", "31"]
 +++
 
@@ -50,13 +50,12 @@ Armor class: 35
 Touch: 25
 Flat-footed: 26
 AC modifiers: +5 deflection, +8 Dex, +1 dodge, +3 insight, +10 natural, -2 size
-Hit points: 385 (22d10+264)
+Hit points: 385 (22d10+264); [regeneration](ref/umr/regeneration) 10 (good weapons, good spells)
 Fort: +25
 Ref: +17
 Will: +20; +2 vs. enchantment spells
 Dr: 15/chaotic and good
 Immune: curse effects, disease, [flanking](ref/rule/flanking), poison, polymorph
-Regen: 10 (good weapons, good spells)
 Resist: acid 10, electricity 10
 Sr: 31
 :::
@@ -68,8 +67,7 @@ Speed: 50 ft., climb 50 ft., swim 50 ft., fly 50 ft. (perfect)
 Melee: bite +33 (2d6+13 plus [grab](ref/umr/grab) and poison), 6 claws +33 (2d6+13 plus curse)
 Reach: 15
 Space: 15
-Spec Att: curse of false wisdom, spirit blades (+29, 3d6+7/19-20)
-Swallow: 4d6+19 bludgeoning plus 4d8+12 acid damage, AC 15, 38 hp
+Spec Att: curse of false wisdom, spirit blades (+29, 3d6+7/19-20), swallow whole (4d6+19 bludgeoning plus 4d8+12 acid damage, AC 15, 38 hp)
 :::
 
 ::: statblock

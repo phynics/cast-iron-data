@@ -34,8 +34,6 @@ darts quickly forward, shouting curses and swinging its fists._
 
 ::: statblock
 Challenge rating: 3
-blindsense: 60
-blindsight: 30
 Alignment: Chaotic evil
 Initiative: +2
 Perception: +12
@@ -43,6 +41,7 @@ Size: small
 Subtype: Aquatic
 Type: undead
 Experience points: 800
+Senses: Blindsense 60 ft., Blindsight 30 ft.
 :::
 
 ### Defense
@@ -56,8 +55,7 @@ Hit points: 26 (4d8+8)
 Fort: +2
 Ref: +3
 Will: +6
-Chan Res: +2
-Defensive abilities: water diffusion
+Defensive abilities: channel resistance +2, water diffusion
 Dr: 5/slashing
 Immune: [undead traits](ref/umr/undead-traits)
 Resist: fire 10
@@ -67,9 +65,8 @@ Weaknesses: blind
 ### Offense
 
 ::: statblock
-Speed: 20 ft., swim 30 ft.
+Speed: 20 ft., swim 30 ft.; waverider
 Melee: bite +6 (1d4+2), 2 slams +6 (1d3+2)
-Sp Extra: waverider
 Spec Att: trickster's torment
 :::
 

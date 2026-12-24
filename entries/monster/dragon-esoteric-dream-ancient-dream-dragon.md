@@ -24,7 +24,7 @@ fortitude = "+21"
 reflex = "+15"
 will = "+22"
 melee = "bite +33 (4d6+16), 2 claws +32 (2d8+11), 2 wings +30 (2d6+5), tail slap +30 (2d8+16)"
-special_attacks = "crush~sleeping breath 3/day~tail sweep"
+special_attacks = "breath weapon (60-ft. cone, DC 29, 20d6)~crush~sleeping breath 3/day~tail sweep"
 special_qualities = "change shape, join dreamscape"
 abilities = ["33", "9", "24", "24", "23", "26"]
 +++
@@ -63,12 +63,11 @@ Sr: 30
 
 ::: statblock
 Speed: 40 ft., fly 250 ft. (clumsy)
-Br Weap: 60-ft. cone, DC 29, 20d6
 Melee: bite +33 (4d6+16), 2 claws +32 (2d8+11), 2 wings +30 (2d6+5), tail slap +30 (2d8+16)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: crush, sleeping breath 3/day, tail sweep
+Spec Att: breath weapon (60-ft. cone, DC 29, 20d6), crush, sleeping breath 3/day, tail sweep
 :::
 
 ::: statblock

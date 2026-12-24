@@ -57,9 +57,8 @@ Will: +0
 ### Offense
 
 ::: statblock
-Speed: 10 ft., swim 30 ft.
+Speed: 10 ft., swim 30 ft.; sprint
 Melee: bite +1 (1d4)
-Sp Extra: sprint
 :::
 
 ### Statistics

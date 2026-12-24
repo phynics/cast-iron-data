@@ -18,7 +18,7 @@ subtypes = ["goblinoid", "native", "oni", "shapechanger"]
 size = "medium"
 alignment = "lawful evil"
 ac = "18/12/16"
-hp = "57~6d10+24"
+hp = "57 (6d10+24); regeneration 3 (acid or fire)"
 fortitude = "+9"
 reflex = "+7"
 will = "+3"
@@ -50,11 +50,10 @@ Armor class: 18
 Touch: 12
 Flat-footed: 16
 AC modifiers: +2 armor, +2 Dex, +4 natural
-Hit points: 57 (6d10+24)
+Hit points: 57 (6d10+24); [regeneration](ref/umr/regeneration) 3 (acid or fire)
 Fort: +9
 Ref: +7
 Will: +3
-Regen: 3 (acid or fire)
 :::
 
 ### Offense

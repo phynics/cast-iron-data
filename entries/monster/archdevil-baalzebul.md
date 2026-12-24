@@ -18,9 +18,9 @@ subtypes = ["devil", "evil", "extraplanar", "lawful"]
 size = "large"
 alignment = "lawful evil"
 ac = "48/40/37"
-hp = "717~35d10+525"
+hp = "717 (35d10+525); regeneration 30 (deific or mythic)"
 fortitude = "+30"
-reflex = "+30"
+reflex = "+33"
 will = "+36; +8 vs. mind-affecting effects"
 melee = "+5 adamantine good-outsider-bane icy burst unholy longsword +53/+48/+43/+38 (2d6+24/17-20 plus 1d6 cold) or 2 slams +47 (8d6+13)"
 special_attacks = "biting blackflies~hellfrost~suffocating swarm"
@@ -33,13 +33,12 @@ _This swarm of droning black flies teems in the semblance of a winged angel with
 ::: statblock
 Challenge rating: 30
 aura: [frightful presence](ref/umr/frightful-presence) (120 ft., DC 39), shield of law (DC 30)
-blindsight: 120
 Initiative: +14
 Size: large
 Alignment: Lawful evil
 Type: outsider
 Perception: +49
-Senses: Darkvision 60 ft., Detect chaos, Detect good, See in darkness, True seeing
+Senses: Blindsight 120 ft., Darkvision 60 ft., Detect chaos, Detect good, See in darkness, True seeing
 Subtype: Devil, Evil, Extraplanar, Lawful
 Experience points: 9,830,400
 :::
@@ -51,14 +50,13 @@ Armor class: 48
 Touch: 40
 Flat-footed: 37
 AC modifiers: +4 deflection, +10 Dex, +1 dodge, +8 natural, +16 profane, -1 size
-Hit points: 717 (35d10+525)
+Hit points: 717 (35d10+525); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +30
-Ref: +30
+Ref: +33
 Will: +36; +8 vs. mind-affecting effects
 Defensive abilities: infernal resurrection, _[mind blank](ref/spell/mind-blank)_, swarm body, usurpation
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm, cold, compulsion, death effects, disease, energy drain, fire, petrification, poison
-Regen: 30 (deific or mythic)
 Resist: acid 30
 Sr: 41
 :::

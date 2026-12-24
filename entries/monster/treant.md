@@ -24,6 +24,7 @@ reflex = "+3"
 will = "+9"
 melee = "2 slams +17 (2d6+9/19-20)"
 ranged = "rock +7 (2d6+13)"
+special_attacks = "rock throwing (180 ft.)~trample (2d6+13, DC 25)"
 special_qualities = "animate trees, double damage against objects, treespeech"
 abilities = ["29", "8", "21", "12", "16", "13"]
 +++
@@ -55,7 +56,7 @@ Ref: +3
 Will: +9
 Dr: 10/slashing
 Immune: [plant traits](ref/umr/plant-traits)
-Vulner: fire
+Weaknesses: vulnerability to fire
 :::
 
 ### Offense
@@ -65,9 +66,8 @@ Speed: 30 ft.
 Melee: 2 slams +17 (2d6+9/19-20)
 Ranged: rock +7 (2d6+13)
 Reach: 15
-Rock Th: 180 ft.
+Spec Att: rock throwing (180 ft.), trample (2d6+13, DC 25)
 Space: 15
-Trample: 2d6+13, DC 25
 :::
 
 ### Statistics

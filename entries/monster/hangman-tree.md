@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+3"
 will = "+5"
 melee = "3 vines +11 (1d6+7 plus grab and pull)"
-special_attacks = "hallucinatory spores~vines"
+special_attacks = "constrict (1d6+7)~hallucinatory spores~pull (vine, 5 feet)~strangle~swallow whole (2d6+7 bludgeoning damage, AC 16, 8 hp)~vines"
 abilities = ["25", "8", "23", "7", "12", "10"]
 +++
 
@@ -32,13 +32,13 @@ into nooses, hang from its branches._
 
 ::: statblock
 Challenge rating: 7
-blindsight: 60
 Size: huge
 Initiative: +3
 Alignment: Neutral evil
 Perception: +11
 Type: plant
 Experience points: 3,200
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
@@ -54,21 +54,17 @@ Ref: +3
 Will: +5
 Immune: [plant traits](ref/umr/plant-traits)
 Sr: 18
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft.
-Constrict: 1d6+7
 Melee: 3 vines +11 (1d6+7 plus [grab](ref/umr/grab) and pull)
-Pull: vine, 5 feet
 Reach: 15
 Space: 15
-Spec Att: hallucinatory spores, vines
-Strangle: present
-Swallow: 2d6+7 bludgeoning damage, AC 16, 8 hp
+Spec Att: constrict (1d6+7), hallucinatory spores, pull (vine, 5 feet), strangle, swallow whole (2d6+7 bludgeoning damage, AC 16, 8 hp), vines
 :::
 
 ### Statistics

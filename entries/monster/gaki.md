@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+7"
 will = "+9"
 melee = "2 claws +9 (2d6+3), bite +9 (2d6+3 plus grab)"
-special_attacks = "fear cone (30 ft., DC 16)"
+special_attacks = "blood drain (1d2 Constitution)~fear cone (30 ft., DC 16)"
 abilities = ["16", "15", "-", "9", "12", "18"]
 +++
 
@@ -53,20 +53,18 @@ Fort: +5
 Ref: +7
 Will: +9
 Immune: [undead traits](ref/umr/undead-traits)
-Vulner: cold and fire
-Weaknesses: aversion to sun and moon, compulsive hunger
+Weaknesses: aversion to sun and moon, compulsive hunger, vulnerable to cold and fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., fly 30 ft. (average)
-B Drain: 1d2 Constitution
 Melee: 2 claws +9 (2d6+3), bite +9 (2d6+3 plus [grab](ref/umr/grab))
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 5
-Spec Att: fear cone (30 ft., DC 16)
+Spec Att: blood drain (1d2 Constitution), fear cone (30 ft., DC 16)
 :::
 
 ::: statblock

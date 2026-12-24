@@ -59,8 +59,7 @@ Will: +6
 ### Offense
 
 ::: statblock
-Speed: 30 ft., swim 40 ft.
-Jet: 200
+Speed: 30 ft., swim 40 ft.; jet 200 ft.
 Melee: mwk spear +11/+6 (1d8+4/×3), 2 tentacles +5 (1d4+1 plus [grab](ref/umr/grab))
 Ranged: mwk spear +12 (1d8+3/×3)
 Reach: 5

@@ -18,7 +18,7 @@ creature_type = "monstrous humanoid"
 size = "medium"
 alignment = "neutral evil"
 ac = "23/13/20"
-hp = "137~5d10+7d8+79~12"
+hp = "137 (12 HD; 5d10+7d8+79)"
 fortitude = "+11"
 reflex = "+11"
 will = "+16"
@@ -47,7 +47,7 @@ Armor class: 23
 Touch: 13
 Flat-footed: 20
 AC modifiers: +7 armor, +2 Dex, +1 dodge, +3 natural
-Hit points: 137 (5d10+7d8+79\~12)
+Hit points: 137 (12 HD; 5d10+7d8+79)
 Fort: +11
 Ref: +11
 Will: +16

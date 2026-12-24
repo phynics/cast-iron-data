@@ -23,7 +23,7 @@ fortitude = "+17"
 reflex = "+13"
 will = "+18"
 melee = "bite +27 (2d8+15/19-20), 2 claws +26 (2d6+10), gore +26 (2d6+15), tail slap +24 (2d6+15)"
-special_attacks = "crush (DC 25, 2d8+15)~violent retort"
+special_attacks = "breath weapon (50-ft. cone, 12d6 sonic damage, DC 25)~crush (DC 25, 2d8+15)~violent retort"
 special_qualities = "change shape, dogmatic discordance"
 abilities = ["31", "10", "23", "20", "21", "20"]
 +++
@@ -60,12 +60,11 @@ Sr: 26
 
 ::: statblock
 Speed: 50 ft., fly 200 ft. (poor)
-Br Weap: 50-ft. cone, 12d6 sonic damage, DC 25
 Melee: bite +27 (2d8+15/19-20), 2 claws +26 (2d6+10), gore +26 (2d6+15), tail slap +24 (2d6+15)
 Reach: 10
 Reach P: 15 ft. with bite and gore
 Space: 15
-Spec Att: crush (DC 25, 2d8+15), violent retort
+Spec Att: breath weapon (50-ft. cone, 12d6 sonic damage, DC 25), crush (DC 25, 2d8+15), violent retort
 :::
 
 ::: statblock

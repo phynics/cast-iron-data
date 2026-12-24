@@ -23,6 +23,7 @@ fortitude = "+2"
 reflex = "+0"
 will = "+2"
 melee = "claw +5 (1d1+1 plus grab)"
+special_attacks = "mark quarry~strangle"
 abilities = ["13", "11", "-", "2", "11", "14"]
 +++
 
@@ -31,12 +32,11 @@ a deformed spider._
 
 ::: statblock
 Challenge rating: 1/2
-blindsense: 30
 Size: diminutive
 Initiative: +0
 Alignment: Neutral evil
 Perception: +4
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Type: undead
 Experience points: 200
 :::
@@ -62,6 +62,7 @@ Speed: 40 ft., climb 40 ft.
 Melee: claw +5 (1d1+1 plus [grab](ref/umr/grab))
 Reach: 0
 Space: 1
+Spec Att: mark quarry, strangle
 :::
 
 ### Statistics

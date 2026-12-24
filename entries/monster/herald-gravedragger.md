@@ -18,13 +18,13 @@ subtypes = ["evil", "herald"]
 size = "large"
 alignment = "neutral evil"
 ac = "29/17/25"
-hp = "195~17d10+102"
+hp = "195 (17d10+102); fast healing 5"
 fortitude = "+15"
 reflex = "+18"
 will = "+17"
 melee = "+2 heavy pick +24/+19/+14/+9 (1d8+7/19-20/×4)"
 ranged = "+2 heavy pick +23/+18/+13/+8 (1d8+2/19-20/×4)"
-special_attacks = "bury alive~long arm of the reaper"
+special_attacks = "bury alive~long arm of the reaper~pull (heavy pick, 5 ft.)"
 special_qualities = "change shape (human; alter self)"
 abilities = ["20", "19", "22", "17", "16", "19"]
 +++
@@ -52,13 +52,12 @@ Armor class: 29
 Touch: 17
 Flat-footed: 25
 AC modifiers: +4 Dex, +4 luck, +12 natural, -1 size
-Hit points: 195 (17d10+102)
+Hit points: 195 (17d10+102); [fast healing](ref/umr/fast-healing) 5
 Fort: +15
 Ref: +18
 Will: +17
 Defensive abilities: unearthly luck
 Dr: 10/cold iron and magic
-Fh: 5
 Immune: fear
 Resist: cold 30, fire 30
 Sr: 26
@@ -69,11 +68,10 @@ Sr: 26
 ::: statblock
 Speed: 50 ft., fly 30 ft. (average)
 Melee: +2 heavy pick +24/+19/+14/+9 (1d8+7/19-20/×4)
-Pull: heavy pick, 5 ft.
 Ranged: +2 heavy pick +23/+18/+13/+8 (1d8+2/19-20/×4)
 Reach: 10
 Space: 10
-Spec Att: bury alive, long arm of the reaper
+Spec Att: bury alive, long arm of the reaper, pull (heavy pick, 5 ft.)
 :::
 
 ::: statblock

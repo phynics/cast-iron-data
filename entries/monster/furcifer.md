@@ -23,7 +23,7 @@ fortitude = "+15"
 reflex = "+16"
 will = "+12"
 melee = "bite +22 (2d6+6), 2 claws +22 (1d8+6), tail slap +17 (2d6+3) or tongue +22"
-special_attacks = "tongue"
+special_attacks = "pull (tongue, 10 ft.)~swallow whole (3d6+6, AC 17, hp 17)~tongue"
 abilities = ["22", "21", "18", "5", "19", "12"]
 +++
 
@@ -33,13 +33,12 @@ sickly-sweet scent fills the swirling air around it._
 ::: statblock
 Challenge rating: 13
 aura: deleriant aura (50 ft.)
-blindsense: 30
 Alignment: Chaotic neutral
 Size: huge
 Initiative: +9
 Type: Magical beast
 Perception: +16
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 30 ft., Darkvision 60 ft., Low-light vision
 Experience points: 25,600
 :::
 
@@ -54,11 +53,9 @@ Hit points: 171 (18d10+72)
 Fort: +15
 Ref: +16
 Will: +12
-Defensive abilities: all-around vision, displacement
-Evasion: present
+Defensive abilities: all-around vision, displacement, evasion, uncanny dodge
 Immune: illusions
-Uncanny dodge: present
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
@@ -66,12 +63,10 @@ Vulner: cold
 ::: statblock
 Speed: 40 ft., climb 40 ft.
 Melee: bite +22 (2d6+6), 2 claws +22 (1d8+6), tail slap +17 (2d6+3) or tongue +22
-Pull: tongue, 10 ft.
 Reach: 10
 Reach P: 25 ft. with tongue
 Space: 15
-Spec Att: tongue
-Swallow: 3d6+6, AC 17, hp 17
+Spec Att: pull (tongue, 10 ft.), swallow whole (3d6+6, AC 17, hp 17), tongue
 :::
 
 ### Statistics

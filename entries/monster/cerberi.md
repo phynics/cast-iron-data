@@ -27,6 +27,7 @@ fortitude = "+10"
 reflex = "+8"
 will = "+4"
 melee = "3 bites +11 (1d6+3 plus cerberus's jaws)"
+special_attacks = "rend (2 bites, 1d6+4 or 3 bites, 1d6+8)"
 abilities = ["16", "14", "19", "6", "15", "9"]
 +++
 
@@ -40,7 +41,7 @@ Alignment: Lawful evil
 Size: medium
 Type: outsider
 Perception: +15
-Senses: Soul scent
+Senses: Darkvision 60 ft., Soul scent
 Subtype: Evil, Extraplanar, Lawful
 Experience points: 2,400
 :::
@@ -63,7 +64,7 @@ Will: +4
 ::: statblock
 Speed: 40 ft.
 Melee: 3 bites +11 (1d6+3 plus cerberus's jaws)
-Rend: 2 bites, 1d6+4 or 3 bites, 1d6+8
+Spec Att: rend (2 bites, 1d6+4 or 3 bites, 1d6+8)
 :::
 
 ### Statistics

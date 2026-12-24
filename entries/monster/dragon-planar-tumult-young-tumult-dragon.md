@@ -24,7 +24,7 @@ fortitude = "+15"
 reflex = "+10"
 will = "+12"
 melee = "bite +20 (2d6+10), 2 claws +20 (1d8+7), tail slap +18 (1d8+10), 2 wings +19 (1d6+3)"
-special_attacks = "entropic breath~flexible breath"
+special_attacks = "breath weapon (40-ft. cone, 6d8 damage, DC 23)~entropic breath~flexible breath"
 abilities = ["25", "12", "23", "14", "17", "16"]
 +++
 
@@ -61,12 +61,11 @@ Immune: paralysis, sleep, warpproof
 
 ::: statblock
 Speed: 60 ft., climb 60 ft., swim 60 ft., fly 200 ft. (poor)
-Br Weap: 40-ft. cone, 6d8 damage, DC 23
 Melee: bite +20 (2d6+10), 2 claws +20 (1d8+7), tail slap +18 (1d8+10), 2 wings +19 (1d6+3)
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 10
-Spec Att: entropic breath, flexible breath
+Spec Att: breath weapon (40-ft. cone, 6d8 damage, DC 23), entropic breath, flexible breath
 :::
 
 ::: statblock

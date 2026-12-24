@@ -32,13 +32,12 @@ _This sleek, weasel-like rodent has exaggerated whiskers and six short but stout
 
 ::: statblock
 Challenge rating: 3
-blindsense: 10
 Initiative: +6
 Size: large
 Type: Magical beast
 Alignment: Neutral
 Perception: +9
-Senses: Darkvision 60 ft., Low-light vision, Scent
+Senses: Blindsense 10 ft., Darkvision 60 ft., Low-light vision, Scent
 Experience points: 800
 :::
 

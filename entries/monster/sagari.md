@@ -60,7 +60,7 @@ Will: +2
 ::: statblock
 Speed: 10 ft., fly 30 ft. (perfect)
 Melee: bite +1 (1d4-1), tentacle +1 (1d4-1)
-Reach: 2-1/2
+Reach: 0
 Space: 2-1/2
 Spec Att: baleful whinny, lashing strike
 :::

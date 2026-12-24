@@ -26,7 +26,7 @@ fortitude = "+26"
 reflex = "+12"
 will = "+22"
 melee = "+1 unholy ranseur +28/+23/+18/+13 (3d6+17/×3) or bite +27 (3d6+11 plus smoking wound), 2 claws +27 (1d8+11), tail slap +22 (2d8+5 plus stun)"
-special_attacks = "breath weapon"
+special_attacks = "breath weapon~trample (4d8+16, DC 30)"
 abilities = ["32", "14", "33", "18", "21", "23"]
 +++
 
@@ -71,8 +71,7 @@ Melee: +1 unholy ranseur +28/+23/+18/+13 (3d6+17/×3) or bite +27 (3d6+11 plus s
 Reach: 15
 Reach P: 30 ft. with ranseur
 Space: 15
-Spec Att: breath weapon
-Trample: 4d8+16, DC 30
+Spec Att: breath weapon, trample (4d8+16, DC 30)
 :::
 
 ::: statblock

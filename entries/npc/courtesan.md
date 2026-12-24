@@ -73,7 +73,7 @@ Base Atk: +9
 CMB: +8
 CMD: 23
 Feats: [Dodge](ref/feat/dodge), [Mobility](ref/feat/mobility), [Point-Blank Shot](ref/feat/point-blank-shot), [Precise Shot](ref/feat/precise-shot), [Quick Draw](ref/feat/quick-draw), [Skill Focus](ref/feat/skill-focus) (Perform \[dance\]), [Spell Focus](ref/feat/spell-focus) (enchantment)
-Skills: Appraise +10, Escape Artist +10, Knowledge (arcane, geography) +11, Knowledge (history) +12, Knowledge (local) +17, Knowledge (nobility) +16, Perception +13, Perform (dance) +26, Perform (string) +22, Perform (wind) +20, Sense Motive +12, Sleight of Hand +12, Spellcraft +10, Stealth +17
+Skills: Appraise +10, Escape Artist +10, Knowledge (arcana, geography) +11, Knowledge (history) +12, Knowledge (local) +17, Knowledge (nobility) +16, Perception +13, Perform (dance) +26, Perform (string) +22, Perform (wind) +20, Sense Motive +12, Sleight of Hand +12, Spellcraft +10, Stealth +17
 Languages: Common, Gnome
 SQ: bardic knowledge +6, jack-of-all-trades (use any skill), lore master 2/day, versatile performance (dance, string, wind)
 Combat Gear: potions of [mage armor](ref/spell/mage-armor) (3)

@@ -24,7 +24,7 @@ fortitude = "+4"
 reflex = "+8"
 will = "+5"
 melee = "lash +15 (1d4+5 plus trip), slam +15 (1d6+5 plus push)"
-special_attacks = "overclock"
+special_attacks = "overclock~push (slam, 10 ft.)"
 special_qualities = "swift reactions, tactical calculus, winding"
 abilities = ["19", "14", "-", "-", "13", "1"]
 +++
@@ -58,7 +58,7 @@ Ref: +8
 Will: +5
 Dr: 5/adamantine
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
@@ -66,11 +66,10 @@ Vulner: electricity
 ::: statblock
 Speed: 30 ft., climb 30 ft.
 Melee: lash +15 (1d4+5 plus [trip](ref/umr/trip)), slam +15 (1d6+5 plus push)
-Push: slam, 10 ft.
 Reach: 5
 Reach P: 10 ft. with lash
 Space: 5
-Spec Att: overclock
+Spec Att: overclock, push (slam, 10 ft.)
 :::
 
 ### Statistics

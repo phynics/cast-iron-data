@@ -37,13 +37,12 @@ piscine head features a toothy maw._
 
 ::: statblock
 Challenge rating: 2
-blindsense: 30
 Initiative: +1
 Alignment: Lawful evil
 Size: medium
 Type: Monstrous humanoid
 Perception: +6
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Aquatic
 Experience points: 600
 :::

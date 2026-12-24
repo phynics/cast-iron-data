@@ -23,6 +23,7 @@ fortitude = "+2"
 reflex = "+1"
 will = "+2"
 melee = "2 claws +13 (1d8+6 plus grab and poison)"
+special_attacks = "constrict (1d8+6)"
 abilities = ["22", "8", "-", "-", "11", "1"]
 +++
 
@@ -59,7 +60,7 @@ Immune: [construct traits](ref/umr/construct-traits)
 
 ::: statblock
 Speed: 30 ft.
-Constrict: 1d8+6
+Spec Att: constrict (1d8+6)
 Melee: 2 claws +13 (1d8+6 plus [grab](ref/umr/grab) and poison)
 Reach: 5
 Space: 10

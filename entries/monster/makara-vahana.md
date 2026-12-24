@@ -24,6 +24,7 @@ fortitude = "+15"
 reflex = "+9"
 will = "+7; +4 on **Will** saves vs. enchantment"
 melee = "gore +18 (2d8+12), slam +18 (2d6+12), bite +18 (2d6+12)"
+special_attacks = "trample (2d8+18, DC 27)"
 special_qualities = "amphibious, blended beast, rider bond (water breathing)"
 abilities = ["34", "14", "23", "12", "15", "9"]
 +++
@@ -66,7 +67,7 @@ Speed: 70 ft., swim 70 ft.
 Melee: gore +18 (2d8+12), slam +18 (2d6+12), bite +18 (2d6+12)
 Reach: 15
 Space: 15
-Trample: 2d8+18, DC 27
+Spec Att: trample (2d8+18, DC 27)
 :::
 
 ### Statistics
