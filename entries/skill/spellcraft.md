@@ -82,6 +82,7 @@ checks.
 |Prepare a spell from a borrowed spellbook|15 + spell level|
 |Identify the properties of a magic item using [detect magic](ref/spell/detect-magic)|15 + item's caster level|
 |Decipher a scroll|20 + spell level|
+|Craft a magic item|Varies by item|
 
 Spellcraft is also used in the [salvaging](ref/rule/salvaging) rules.
 

@@ -61,8 +61,9 @@ to maintain your obscured location.
 
 #### Creating a Diversion to Hide
 
-You can use Bluff to allow you to use Stealth. A successful Bluff check can give you the momentary
-diversion you need to attempt a Stealth check while people are aware of you.
+You can use Bluff to allow you to use Stealth. A successful Bluff check opposed by the viewer's
+[Sense Motive](ref/skill/sense-motive) can give you the momentary diversion you need to attempt a
+Stealth check while people are aware of you.
 
 ### Action
 
