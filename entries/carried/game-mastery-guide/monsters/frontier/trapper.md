@@ -22,7 +22,7 @@ fortitude = "+5"
 reflex = "+6"
 will = "+2"
 melee = "mwk battleaxe +7 (1d8+2/×3) or handaxe +6 (1d6+2/×3)"
-ranged = "mwk composite longbow +7 (1d8+1) or throwing axe +6 (1d6+2)"
+ranged = "mwk composite longbow +7 (1d8+1/×3) or throwing axe +6 (1d6+2)"
 special_attacks = "favored enemy (animals +2)"
 special_qualities = "favored terrain (woods +2), hunter's bond (badger animal companion), track +2, wild empathy +4"
 abilities = ["14", "15", "12", "10", "13", "10"]
@@ -44,7 +44,7 @@ Ref: +6
 Will: +2
 Speed: 30 ft.
 Melee: mwk battleaxe +7 (1d8+2/×3) or handaxe +6 (1d6+2/×3)
-Ranged: mwk composite longbow +7 (1d8+1) or throwing axe +6 (1d6+2)
+Ranged: mwk composite longbow +7 (1d8+1/×3) or throwing axe +6 (1d6+2)
 Special Attacks: favored enemy (animals +2)
 Ranger spells prepared: (CL 1st; concentration +2)\
 1st-_[charm animal](ref/spell/charm-animal)_ (DC 12)

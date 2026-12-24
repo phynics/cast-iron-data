@@ -20,7 +20,7 @@ weight = "20 lbs."
 
 ::: statblock
 Cost: 16,500 gp
-Type: Light
+Type: Heavy
 Weight: 20 lbs.
 Armor Bonus: +4 (compact) or +8 (expanded)
 Max Dex Bonus: +4 (compact) or +1 (expanded)
