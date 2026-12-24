@@ -2,7 +2,7 @@
 id = "ref/racial-trait/half-elf/alternate-racial-traits/jungle-affinity"
 kind = "racial_trait"
 title = "Jungle Affinity"
-source_ids = ["heroes-from-the-fringe"]
+source_ids = ["heroes-from-the-fringe", "bastards-of-golarion"]
 section = ["Races", "Half-Elves", "Ekujae Half-Elves (Wildborn)", "Alternate Racial Traits"]
 tags = ["alternate", "half elf"]
 relations = [
@@ -11,6 +11,9 @@ relations = [
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "21"
+[[sources]]
+publication = "bastards-of-golarion"
+page = "6"
 
 [fields]
 kind = "racial_trait"

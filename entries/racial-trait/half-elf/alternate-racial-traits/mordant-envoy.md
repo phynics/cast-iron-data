@@ -2,7 +2,7 @@
 id = "ref/racial-trait/half-elf/alternate-racial-traits/mordant-envoy"
 kind = "racial_trait"
 title = "Mordant Envoy"
-source_ids = ["heroes-from-the-fringe"]
+source_ids = ["heroes-from-the-fringe", "bastards-of-golarion"]
 section = ["Races", "Half-Elves", "Mordant Spire Half-Elves (Spireborn)", "Alternate Racial Traits"]
 tags = ["alternate", "half elf"]
 relations = [
@@ -11,6 +11,9 @@ relations = [
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "21"
+[[sources]]
+publication = "bastards-of-golarion"
+page = "7"
 
 [fields]
 kind = "racial_trait"

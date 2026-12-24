@@ -2,7 +2,7 @@
 id = "ref/racial-trait/half-orc/alternate-racial-traits/burning-assurance"
 kind = "racial_trait"
 title = "Burning Assurance"
-source_ids = ["heroes-from-the-fringe"]
+source_ids = ["heroes-from-the-fringe", "bastards-of-golarion"]
 section = ["Races", "Half-Orcs", "Desert Half-Orcs (Sandkin)", "Alternate Racial Traits"]
 tags = ["alternate", "half orc"]
 relations = [
@@ -11,6 +11,9 @@ relations = [
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "25"
+[[sources]]
+publication = "bastards-of-golarion"
+page = "12"
 
 [fields]
 kind = "racial_trait"

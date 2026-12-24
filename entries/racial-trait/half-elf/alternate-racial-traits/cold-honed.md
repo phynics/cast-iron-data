@@ -2,7 +2,7 @@
 id = "ref/racial-trait/half-elf/alternate-racial-traits/cold-honed"
 kind = "racial_trait"
 title = "Cold-Honed"
-source_ids = ["heroes-from-the-fringe"]
+source_ids = ["heroes-from-the-fringe", "bastards-of-golarion"]
 section = ["Races", "Half-Elves", "Snowcaster Half-Elves (Snowborn)", "Alternate Racial Traits"]
 tags = ["alternate", "half elf"]
 relations = [
@@ -11,6 +11,9 @@ relations = [
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "22"
+[[sources]]
+publication = "bastards-of-golarion"
+page = "7"
 
 [fields]
 kind = "racial_trait"

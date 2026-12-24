@@ -2,7 +2,7 @@
 id = "ref/racial-trait/half-orc/alternate-racial-traits/cliffside-charger"
 kind = "racial_trait"
 title = "Cliffside Charger"
-source_ids = ["heroes-from-the-fringe"]
+source_ids = ["heroes-from-the-fringe", "bastards-of-golarion"]
 section = ["Races", "Half-Orcs", "Mountain Half-Orcs (Cragkin)", "Alternate Racial Traits"]
 tags = ["alternate", "half orc"]
 relations = [
@@ -11,6 +11,9 @@ relations = [
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "26"
+[[sources]]
+publication = "bastards-of-golarion"
+page = "13"
 
 [fields]
 kind = "racial_trait"

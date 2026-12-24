@@ -2,7 +2,7 @@
 id = "ref/racial-trait/half-orc/alternate-racial-traits/evader"
 kind = "racial_trait"
 title = "Evader"
-source_ids = ["heroes-from-the-fringe"]
+source_ids = ["heroes-from-the-fringe", "bastards-of-golarion"]
 section = ["Races", "Half-Orcs", "Darklands Half-Orcs (Gloomkin)", "Alternate Racial Traits"]
 tags = ["alternate", "half orc"]
 relations = [
@@ -11,6 +11,9 @@ relations = [
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "24"
+[[sources]]
+publication = "bastards-of-golarion"
+page = "11"
 
 [fields]
 kind = "racial_trait"

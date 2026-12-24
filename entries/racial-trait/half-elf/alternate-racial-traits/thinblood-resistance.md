@@ -2,7 +2,7 @@
 id = "ref/racial-trait/half-elf/alternate-racial-traits/thinblood-resistance"
 kind = "racial_trait"
 title = "Thinblood Resistance"
-source_ids = ["heroes-from-the-fringe"]
+source_ids = ["heroes-from-the-fringe", "bastards-of-golarion"]
 section = ["Races", "Half-Elves", "Half-Drow (Darkborn)", "Alternate Racial Traits"]
 tags = ["alternate", "half elf"]
 relations = [
@@ -11,6 +11,9 @@ relations = [
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "20"
+[[sources]]
+publication = "bastards-of-golarion"
+page = "6"
 
 [fields]
 kind = "racial_trait"

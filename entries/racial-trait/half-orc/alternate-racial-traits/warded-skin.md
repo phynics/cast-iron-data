@@ -2,7 +2,7 @@
 id = "ref/racial-trait/half-orc/alternate-racial-traits/warded-skin"
 kind = "racial_trait"
 title = "Warded Skin"
-source_ids = ["heroes-from-the-fringe"]
+source_ids = ["heroes-from-the-fringe", "bastards-of-golarion"]
 section = ["Races", "Half-Orcs", "Jungle Half-Orcs (Rainkin)", "Alternate Racial Traits"]
 tags = ["alternate", "half orc"]
 relations = [
@@ -11,6 +11,9 @@ relations = [
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "25"
+[[sources]]
+publication = "bastards-of-golarion"
+page = "12"
 
 [fields]
 kind = "racial_trait"

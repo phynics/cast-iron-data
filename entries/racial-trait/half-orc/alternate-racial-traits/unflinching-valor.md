@@ -2,7 +2,7 @@
 id = "ref/racial-trait/half-orc/alternate-racial-traits/unflinching-valor"
 kind = "racial_trait"
 title = "Unflinching Valor"
-source_ids = ["heroes-from-the-fringe"]
+source_ids = ["heroes-from-the-fringe", "bastards-of-golarion"]
 section = ["Races", "Half-Orcs", "Winter Half-Orcs (Frostkin)", "Alternate Racial Traits"]
 tags = ["alternate", "half orc"]
 relations = [
@@ -11,6 +11,9 @@ relations = [
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "26"
+[[sources]]
+publication = "bastards-of-golarion"
+page = "13"
 
 [fields]
 kind = "racial_trait"
