@@ -282,7 +282,7 @@ _Alternate Spell-Like Ability_ [magic fang](ref/spell/magic-fang) 1/day
 
 ### Skinwalker Alternate Racial Traits
 
-#### Replaces Lifebound
+#### Alters Change Shape, Spell-Like Ability
 
 **Beast Talker**\
 **Sources:** Inner Sea Races pg 216\
