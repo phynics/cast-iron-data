@@ -17,13 +17,13 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "neutral"
 ac = "28/15/22"
-hp = "189~8d8+10d10+98~18"
+hp = "189 (18 HD; 8d8+10d10+98)"
 fortitude = "+10"
 reflex = "+21"
 will = "+12"
 melee = "+1 spear +20/+15/+10/+5 (1d8+7/×3 plus poison), 2 claws +17 (1d6+2 plus grab), sting +17 (1d6+2 plus poison)"
 ranged = "+1 composite shortbow +22/+17/+12/+7 (1d6+5/×3 plus poison) or +1 spear +22/+17/+12/+7 (1d8+7/×3 plus poison)"
-special_attacks = "poison (DC 24)~scout's charge~skirmisher"
+special_attacks = "constrict (1d6+4)~poison (DC 24)~scout's charge~skirmisher~sneak attack +4d6"
 special_qualities = "rogue talents (assault leader, lasting poison, survivalist, swift poison), scorpion empathy +18, trapfinding +4, undersized weapons"
 abilities = ["18", "23", "21", "14", "16", "13"]
 +++
@@ -51,25 +51,22 @@ Armor class: 28
 Touch: 15
 Flat-footed: 22
 AC modifiers: +3 armor, +5 Dex, +1 dodge, +10 natural, -1 size
-Hit points: 189 (8d8+10d10+98\~18)
+Hit points: 189 (18 HD; 8d8+10d10+98)
 Fort: +10
 Ref: +21
 Will: +12
-Evasion: present
-Trap S: +2
+Defensive abilities: evasion, trap sense +2
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 50 ft.
-Constrict: 1d6+4
 Melee: +1 spear +20/+15/+10/+5 (1d8+7/×3 plus poison), 2 claws +17 (1d6+2 plus [grab](ref/umr/grab)), sting +17 (1d6+2 plus poison)
 Ranged: +1 composite shortbow +22/+17/+12/+7 (1d6+5/×3 plus poison) or +1 spear +22/+17/+12/+7 (1d8+7/×3 plus poison)
 Reach: 10
-Sneak: +4d6
 Space: 10
-Spec Att: poison (DC 24), scout's charge, skirmisher
+Spec Att: constrict (1d6+4), poison (DC 24), scout's charge, skirmisher, sneak attack +4d6
 :::
 
 ::: statblock

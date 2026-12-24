@@ -23,7 +23,7 @@ fortitude = "+9"
 reflex = "+10"
 will = "+5"
 melee = "bite +13 (1d6+4 plus bleed), claws +12 (1d4+4)"
-special_attacks = "freewheeling charge"
+special_attacks = "freewheeling charge~bleed (1d6)"
 abilities = ["18", "19", "16", "5", "16", "17"]
 +++
 
@@ -61,9 +61,8 @@ Immune: disease, poison
 
 ::: statblock
 Speed: 40 ft., climb 10 ft.
-Bleed: 1d6
 Melee: bite +13 (1d6+4 plus bleed), claws +12 (1d4+4)
-Spec Att: freewheeling charge
+Spec Att: freewheeling charge, bleed (1d6)
 :::
 
 ::: statblock

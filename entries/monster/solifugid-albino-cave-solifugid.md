@@ -23,6 +23,7 @@ fortitude = "+8"
 reflex = "+3"
 will = "+2"
 melee = "bite +7 (1d8+3), 2 claws +7 (1d4+3)"
+special_attacks = "pounce~rend (2 claws, 1d6+4)"
 abilities = ["16", "13", "17", "-", "11", "2"]
 +++
 
@@ -59,8 +60,7 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 50 ft., climb 30 ft.
 Melee: bite +7 (1d8+3), 2 claws +7 (1d4+3)
-Pounce: present
-Rend: 2 claws, 1d6+4
+Spec Att: pounce, rend (2 claws, 1d6+4)
 :::
 
 ### Statistics

@@ -19,7 +19,7 @@ subtypes = ["automaton", "extraplanar"]
 size = "tiny"
 alignment = "lawful neutral"
 ac = "14/12/12"
-hp = "15~3d10"
+hp = "15 (3d10); fast healing 2"
 fortitude = "+1"
 reflex = "+3"
 will = "+1"
@@ -50,12 +50,11 @@ Armor class: 14
 Touch: 12
 Flat-footed: 12
 AC modifiers: +2 Dex, +2 natural
-Hit points: 15 (3d10)
+Hit points: 15 (3d10); [fast healing](ref/umr/fast-healing) 2
 Fort: +1
 Ref: +3
 Will: +1
 Dr: 5/adamantine
-Fh: 2
 Immune: [construct traits](ref/umr/construct-traits), electricity
 Resist: cold 10, sonic 10
 Weaknesses: vulnerable mind

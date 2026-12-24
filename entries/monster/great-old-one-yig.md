@@ -18,12 +18,12 @@ subtypes = ["chaotic", "Great Old One", "shapechanger"]
 size = "large"
 alignment = "chaotic neutral"
 ac = "45/30/34"
-hp = "635~31d10+465"
+hp = "635 (31d10+465); fast healing 20"
 fortitude = "+27"
 reflex = "+28"
 will = "+28"
 melee = "bite +44 (6d10+21/19-20 plus poison), 2 claws +44 (4d8+21/19-20), tail slap +44 (4d10+21/19-20 plus grab)"
-special_attacks = "curse of Yig~serpentine dreams"
+special_attacks = "constrict (4d10+21)~curse of Yig~mythic power (10/day, surge +1d12)~rend (2 claws, 4d8+21)~serpentine dreams"
 special_qualities = "change shape (any serpentine form; shapechange), devastating, otherworldly insight"
 abilities = ["38", "33", "41", "30", "33", "30"]
 +++
@@ -51,13 +51,12 @@ Armor class: 45
 Touch: 30
 Flat-footed: 34
 AC modifiers: +11 Dex, +10 insight, +15 natural, -1 size
-Hit points: 635 (31d10+465)
+Hit points: 635 (31d10+465); [fast healing](ref/umr/fast-healing) 20
 Fort: +27
 Ref: +28
 Will: +28
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, immortality, insanity (DC 35)
 Dr: 15/epic and lawful
-Fh: 20
 Immune: ability damage, ability drain, aging, cold, death effects, disease, energy drain, mind-affecting effects, paralysis, petrification, poison
 Resist: acid 30, fire 30
 Sr: 38
@@ -66,16 +65,12 @@ Sr: 38
 ### Offense
 
 ::: statblock
-Speed: 60 ft., climb 60 ft., swim 60 ft.
-Constrict: 4d10+21
-M Power: 10/day, surge +1d12
+Speed: 60 ft., climb 60 ft., swim 60 ft.; _[air walk](ref/spell/air-walk)_
 Melee: bite +44 (6d10+21/19-20 plus poison), 2 claws +44 (4d8+21/19-20), tail slap +44 (4d10+21/19-20 plus [grab](ref/umr/grab))
 Reach: 10
 Reach P: 20 ft. with tail slap
-Rend: 2 claws, 4d8+21
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 10
-Spec Att: curse of Yig, serpentine dreams
+Spec Att: constrict (4d10+21), curse of Yig, mythic power (10/day, surge +1d12), rend (2 claws, 4d8+21), serpentine dreams
 :::
 
 ::: statblock

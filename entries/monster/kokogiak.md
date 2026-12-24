@@ -23,7 +23,7 @@ fortitude = "+15"
 reflex = "+10"
 will = "+9"
 melee = "bite +23 (2d6+10 plus pull), 6 claws +24 (2d6+10/19-20)"
-special_attacks = "blizzard breath~forlorn gaze"
+special_attacks = "blizzard breath~forlorn gaze~pull (bite, 10 ft.)"
 special_qualities = "ice walker, penetrating sight, sound imitation"
 abilities = ["31", "13", "22", "13", "14", "16"]
 +++
@@ -63,11 +63,10 @@ Immune: cold, illusions
 ::: statblock
 Speed: 40 ft., burrow 20 ft., climb 20 ft., swim 20 ft.
 Melee: bite +23 (2d6+10 plus pull), 6 claws +24 (2d6+10/19-20)
-Pull: bite, 10 ft.
 Reach: 10
 Reach P: 20 ft. with bite
 Space: 15
-Spec Att: blizzard breath, forlorn gaze
+Spec Att: blizzard breath, forlorn gaze, pull (bite, 10 ft.)
 :::
 
 ::: statblock

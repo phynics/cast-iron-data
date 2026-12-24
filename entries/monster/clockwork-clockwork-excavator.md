@@ -24,7 +24,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+4"
 melee = "2 slams +21 (1d8+10 plus grab), drill +21 (2d6+10)"
-special_attacks = "explosive charge 3/day~pulverizing ray (30-ft. line, 6d8 sonic damage, Reflex DC 16 for half, usable every 1d4 rounds)"
+special_attacks = "explosive charge 3/day~pulverizing ray (30-ft. line, 6d8 sonic damage, Reflex DC 16 for half, usable every 1d4 rounds)~swallow whole (2d6 bludgeoning damage, AC 17, 11 hp)"
 special_qualities = "difficult to create, superior craftsmanship, swift reactions, winding"
 abilities = ["30", "8", "-", "-", "11", "7"]
 +++
@@ -59,7 +59,7 @@ Ref: +5
 Will: +4
 Dr: 10/adamantine
 Immune: acid, [construct traits](ref/umr/construct-traits), fire
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
@@ -69,8 +69,7 @@ Speed: 20 ft., burrow 10 ft.
 Melee: 2 slams +21 (1d8+10 plus [grab](ref/umr/grab)), drill +21 (2d6+10)
 Reach: 15
 Space: 15
-Spec Att: explosive charge 3/day, pulverizing ray (30-ft. line, 6d8 sonic damage, Reflex DC 16 for half, usable every 1d4 rounds)
-Swallow: 2d6 bludgeoning damage, AC 17, 11 hp
+Spec Att: explosive charge 3/day, pulverizing ray (30-ft. line, 6d8 sonic damage, Reflex DC 16 for half, usable every 1d4 rounds), swallow whole (2d6 bludgeoning damage, AC 17, 11 hp)
 :::
 
 ### Statistics

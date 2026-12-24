@@ -24,7 +24,7 @@ fortitude = "+9"
 reflex = "+7"
 will = "+7"
 melee = "bite +14 (1d8+7), 2 claws +13 (1d6+5/19-20), gore +13 (1d6+7)"
-special_attacks = "adamantine claws"
+special_attacks = "adamantine claws~breath weapon (60-ft. line, 6d6 fire damage, DC 17)"
 special_qualities = "change shape"
 abilities = ["21", "12", "17", "12", "13", "12"]
 +++
@@ -56,19 +56,18 @@ Fort: +9
 Ref: +7
 Will: +7
 Immune: fire, paralysis, sleep
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., burrow 30 ft., fly 150 ft. (average)
-Br Weap: 60-ft. line, 6d6 fire damage, DC 17
 Melee: bite +14 (1d8+7), 2 claws +13 (1d6+5/19-20), gore +13 (1d6+7)
 Reach: 5
 Reach P: 10 ft. with bite and gore
 Space: 5
-Spec Att: adamantine claws
+Spec Att: adamantine claws, breath weapon (60-ft. line, 6d6 fire damage, DC 17)
 :::
 
 ::: statblock

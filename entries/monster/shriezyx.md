@@ -24,12 +24,12 @@ creature_type = "aberration"
 size = "medium"
 alignment = "chaotic evil"
 ac = "17/13/14"
-hp = "38~7d8+7"
+hp = "38 (7d8+7); regeneration 3 (fire)"
 fortitude = "+5"
 reflex = "+5"
 will = "+6"
 melee = "bite +8 (1d6+1 plus poison), 4 claws +8 (1d4+1)"
-special_attacks = "slowing toxin"
+special_attacks = "slowing toxin~web (+8 ranged, DC 14, 7 hp)"
 abilities = ["13", "17", "12", "3", "12", "2"]
 +++
 
@@ -55,15 +55,13 @@ Armor class: 17
 Touch: 13
 Flat-footed: 14
 AC modifiers: +3 Dex, +4 natural
-Hit points: 38 (7d8+7)
+Hit points: 38 (7d8+7); [regeneration](ref/umr/regeneration) 3 (fire)
 Fort: +5
 Ref: +5
 Will: +6
-Ferocity: present
+Defensive abilities: ferocity
 Immune: mind-affecting effects
-Regen: 3 (fire)
-Vulner: fire
-Weaknesses: fear of fire
+Weaknesses: fear of fire, vulnerable to fire
 :::
 
 ### Offense
@@ -71,8 +69,7 @@ Weaknesses: fear of fire
 ::: statblock
 Speed: 30 ft., climb 30 ft.
 Melee: bite +8 (1d6+1 plus poison), 4 claws +8 (1d4+1)
-Spec Att: slowing toxin
-Web: +8 ranged, DC 14, 7 hp
+Spec Att: slowing toxin, web (+8 ranged, DC 14, 7 hp)
 :::
 
 ### Statistics

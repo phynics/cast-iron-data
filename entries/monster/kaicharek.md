@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+6"
 will = "+4"
 melee = "bite +7 (1d6+2 plus grab), 2 tentacles +2 (1d4+1 plus 1d4 bleed)"
-special_attacks = "impaling thrust~slashing talons"
+special_attacks = "blood drain (1 Constitution)~impaling thrust~slashing talons"
 special_qualities = "hidden feeding"
 abilities = ["14", "15", "16", "11", "13", "14"]
 +++
@@ -61,9 +61,8 @@ Will: +4
 
 ::: statblock
 Speed: 20 ft., burrow 20 ft., climb 20 ft.
-B Drain: 1 Constitution
 Melee: bite +7 (1d6+2 plus [grab](ref/umr/grab)), 2 tentacles +2 (1d4+1 plus 1d4 bleed)
-Spec Att: impaling thrust, slashing talons
+Spec Att: blood drain (1 Constitution), impaling thrust, slashing talons
 :::
 
 ::: statblock

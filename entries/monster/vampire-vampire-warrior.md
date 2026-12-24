@@ -19,7 +19,7 @@ subtypes = ["augmented humanoid", "vishkanya"]
 size = "medium"
 alignment = "lawful evil"
 ac = "25/15/20"
-hp = "78~7d10+35"
+hp = "78 (7d10+35); fast healing 5"
 fortitude = "+9"
 reflex = "+7"
 will = "+4 (+2 vs. fear); +2 vs. poison"
@@ -52,14 +52,12 @@ Armor class: 25
 Touch: 15
 Flat-footed: 20
 AC modifiers: +8 armor, +4 Dex, +1 dodge, +2 natural
-Hit points: 78 (7d10+35)
+Hit points: 78 (7d10+35); [fast healing](ref/umr/fast-healing) 5
 Fort: +9
 Ref: +7
 Will: +4 (+2 vs. fear); +2 vs. poison
-Chan Res: +4
-Defensive abilities: bravery +2prayer scroll
+Defensive abilities: bravery +2, channel resistance +4, prayer scroll
 Dr: 10/magic and slashing
-Fh: 5
 Immune: [undead traits](ref/umr/undead-traits)
 Resist: cold 20
 Weaknesses: jiang-shi weaknesses

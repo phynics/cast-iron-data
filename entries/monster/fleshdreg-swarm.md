@@ -24,6 +24,7 @@ fortitude = "+3"
 reflex = "+4"
 will = "+3"
 melee = "swarm (1d6 plus distraction)"
+special_attacks = "distraction (DC 13)"
 special_qualities = "arcane bite"
 abilities = ["2", "13", "15", "2", "11", "2"]
 +++
@@ -63,7 +64,7 @@ Sr: 13
 
 ::: statblock
 Speed: 30 ft., climb 10 ft.
-Distraction: 13
+Spec Att: distraction (DC 13)
 Melee: swarm (1d6 plus distraction)
 Reach: 0
 Space: 10

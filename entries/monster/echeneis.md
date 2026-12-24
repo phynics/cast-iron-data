@@ -24,7 +24,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+1"
 melee = "bite +5 (1d4+1 plus attach), tail slap +0 (1d4) or sucker +5 touch (attach), tail slap +0 (1d4)"
-special_attacks = "sap speed"
+special_attacks = "attach~sap speed"
 abilities = ["12", "11", "13", "2", "10", "13"]
 +++
 
@@ -60,9 +60,8 @@ Will: +1
 
 ::: statblock
 Speed: 5 ft., swim 20 ft.
-Attach: present
 Melee: bite +5 (1d4+1 plus attach), tail slap +0 (1d4) or sucker +5 touch (attach), tail slap +0 (1d4)
-Spec Att: sap speed
+Spec Att: attach, sap speed
 :::
 
 ### Statistics

@@ -23,6 +23,7 @@ fortitude = "+7"
 reflex = "+3"
 will = "+10"
 melee = "tentacle +13 (2d6+13 plus grab)"
+special_attacks = "constrict (2d6+9)"
 special_qualities = "no breath"
 abilities = ["28", "12", "20", "-", "20", "10"]
 +++
@@ -58,7 +59,7 @@ Resist: acid 10, fire 10
 
 ::: statblock
 Speed: 0 ft.
-Constrict: 2d6+9
+Spec Att: constrict (2d6+9)
 Melee: tentacle +13 (2d6+13 plus [grab](ref/umr/grab))
 Reach: 60
 Space: 5

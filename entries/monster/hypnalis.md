@@ -24,7 +24,7 @@ fortitude = "+5"
 reflex = "+7"
 will = "+6"
 melee = "bite +13 (1d6+9 plus grab and poison)"
-special_attacks = "poison~sneak attack +2d6"
+special_attacks = "constrict (1d6+9)~poison~sneak attack +2d6"
 special_qualities = "ghost touch fangs, phasing"
 abilities = ["22", "15", "16", "7", "13", "10"]
 +++
@@ -61,9 +61,8 @@ Will: +6
 
 ::: statblock
 Speed: 40 ft., fly 60 ft. (good)
-Constrict: 1d6+9
 Melee: bite +13 (1d6+9 plus [grab](ref/umr/grab) and poison)
-Spec Att: poison, [sneak attack](ref/ability/sneak-attack) +2d6
+Spec Att: constrict (1d6+9), poison, [sneak attack](ref/ability/sneak-attack) +2d6
 :::
 
 ### Statistics

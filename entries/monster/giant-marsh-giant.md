@@ -28,6 +28,7 @@ reflex = "+7"
 will = "+8"
 melee = "gaff +16/+11 (2d6+12) or 2 slams +16 (1d6+8)"
 ranged = "rock +12 (2d6+9)"
+special_attacks = "rock throwing (120 ft.)"
 abilities = ["27", "17", "19", "8", "15", "12"]
 +++
 
@@ -57,7 +58,7 @@ Hit points: 102 (12d8+48)
 Fort: +12
 Ref: +7
 Will: +8
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -67,7 +68,7 @@ Speed: 40 ft., swim 20 ft.
 Melee: gaff +16/+11 (2d6+12) or 2 slams +16 (1d6+8)
 Ranged: rock +12 (2d6+9)
 Reach: 10
-Rock Th: 120 ft.
+Spec Att: rock throwing (120 ft.)
 Space: 10
 :::
 

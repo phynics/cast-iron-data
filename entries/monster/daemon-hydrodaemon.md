@@ -24,6 +24,7 @@ reflex = "+9"
 will = "+3"
 melee = "bite +13 (1d8+4 plus grab), 2 claws +13 (1d6+4)"
 ranged = "sleep spittle +11 (sleep)"
+special_attacks = "rake (2 claws +13, 1d6+4)"
 special_qualities = "amphibious, glide"
 abilities = ["18", "15", "18", "9", "11", "14"]
 +++
@@ -65,7 +66,7 @@ Sr: 19
 ::: statblock
 Speed: 30 ft., swim 60 ft., fly 40 ft. (average; see glide, below)
 Melee: bite +13 (1d8+4 plus [grab](ref/umr/grab)), 2 claws +13 (1d6+4)
-Rake: 2 claws +13, 1d6+4
+Spec Att: rake (2 claws +13, 1d6+4)
 Ranged: sleep spittle +11 (sleep)
 Reach: 10
 Space: 10

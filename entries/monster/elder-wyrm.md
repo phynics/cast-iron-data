@@ -18,12 +18,12 @@ creature_type = "dragon"
 size = "colossal"
 alignment = "neutral"
 ac = "42/14/30"
-hp = "528~32d12+320"
+hp = "528 (32d12+320); fast healing 20"
 fortitude = "+28"
 reflex = "+30"
 will = "+24"
 melee = "2 bites +40 (4d8+16/19-20 plus myth-drinker), 2 claws +40 (2d8+16), 2 tail slaps +35 (4d6+8/19-20)"
-special_attacks = "breath weapon~godslayer~swift tail~synchronized strike~tail snap"
+special_attacks = "breath weapon~godslayer~rend (2 bites, 4d8+16 plus myth-drinker)~swift tail~synchronized strike~tail snap"
 special_qualities = "impossible coordination"
 abilities = ["43", "34", "30", "17", "22", "25"]
 +++
@@ -50,12 +50,11 @@ Armor class: 42
 Touch: 14
 Flat-footed: 30
 AC modifiers: +12 Dex, +28 natural, -8 size
-Hit points: 528 (32d12+320)
+Hit points: 528 (32d12+320); [fast healing](ref/umr/fast-healing) 20
 Fort: +28
 Ref: +30
 Will: +24
 Dr: 20/epic
-Fh: 20
 Immune: acid, charm, curses, electricity, fear, paralysis, petrification, sleep
 Resist: cold 30, fire 30, sonic 30
 Sr: 35
@@ -67,9 +66,8 @@ Sr: 35
 Speed: 50 ft., climb 50 ft., swim 50 ft., fly 250 ft. (poor)
 Melee: 2 bites +40 (4d8+16/19-20 plus myth-drinker), 2 claws +40 (2d8+16), 2 tail slaps +35 (4d6+8/19-20)
 Reach: 30
-Rend: 2 bites, 4d8+16 plus myth-drinker
 Space: 30
-Spec Att: breath weapon, godslayer, swift tail, synchronized strike, tail snap
+Spec Att: breath weapon, godslayer, rend (2 bites, 4d8+16 plus myth-drinker), swift tail, synchronized strike, tail snap
 :::
 
 ::: statblock

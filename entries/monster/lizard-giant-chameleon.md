@@ -22,7 +22,7 @@ fortitude = "+8"
 reflex = "+6"
 will = "+1"
 melee = "bite +5 (2d6+4) or tongue +5 touch (grab)"
-special_attacks = "tongue"
+special_attacks = "tongue~pull (tongue, 5 ft.)"
 abilities = ["16", "15", "18", "2", "11", "7"]
 +++
 
@@ -58,11 +58,10 @@ Will: +1
 ::: statblock
 Speed: 40 ft., climb 40 ft.
 Melee: bite +5 (2d6+4) or tongue +5 touch ([grab](ref/umr/grab))
-Pull: tongue, 5 ft.
 Reach: 10
 Reach P: 15 ft. with tongue
 Space: 10
-Spec Att: tongue
+Spec Att: tongue, pull (tongue, 5 ft.)
 :::
 
 ### Statistics

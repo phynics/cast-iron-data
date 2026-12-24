@@ -18,12 +18,12 @@ subtypes = ["asura", "evil", "extraplanar", "lawful"]
 size = "large"
 alignment = "lawful evil"
 ac = "30/12/27"
-hp = "207~18d10+108"
+hp = "207 (18d10+108); regeneration 10 (good spells, good weapons)"
 fortitude = "+17"
 reflex = "+11"
 will = "+15; +2 vs. enchantment spells"
 melee = "+1 punching dagger +23/+18/+13/+8 (1d6+8/19-20/×3), 3 +1 punching daggers +23 (1d6+4/19-20/×3), bite +19 (2d6+3) or bite +24 (2d6+7), 4 slams +24 (1d6+7)"
-special_attacks = "destructive blades~punitive penance~repentant rain"
+special_attacks = "destructive blades~punitive penance~rend (2 slams or 2 punching daggers, 4d6 bleed and punitive penance)~repentant rain"
 abilities = ["25", "16", "23", "13", "18", "22"]
 +++
 
@@ -50,13 +50,12 @@ Armor class: 30
 Touch: 12
 Flat-footed: 27
 AC modifiers: +3 Dex, +18 natural, -1 size
-Hit points: 207 (18d10+108)
+Hit points: 207 (18d10+108); [regeneration](ref/umr/regeneration) 10 (good spells, good weapons)
 Fort: +17
 Ref: +11
 Will: +15; +2 vs. enchantment spells
 Dr: 10/good
 Immune: curse effects, disease, poison
-Regen: 10 (good spells, good weapons)
 Resist: acid 10, electricity 10
 Sr: 26
 :::
@@ -67,9 +66,8 @@ Sr: 26
 Speed: 50 ft.
 Melee: +1 punching dagger +23/+18/+13/+8 (1d6+8/19-20/×3), 3 +1 punching daggers +23 (1d6+4/19-20/×3), bite +19 (2d6+3) or bite +24 (2d6+7), 4 slams +24 (1d6+7)
 Reach: 10
-Rend: 2 slams or 2 punching daggers, 4d6 bleed and punitive penance
 Space: 10
-Spec Att: destructive blades, punitive penance, repentant rain
+Spec Att: destructive blades, punitive penance, rend (2 slams or 2 punching daggers, 4d6 bleed and punitive penance), repentant rain
 :::
 
 ::: statblock

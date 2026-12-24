@@ -24,7 +24,7 @@ fortitude = "+21"
 reflex = "+15"
 will = "+23"
 melee = "bite +33 (4d6+18/19-20), 2 claws +32 (2d8+12), gore +32 (2d8+18), tail slap +30 (2d8+18)"
-special_attacks = "crush (DC 29; 4d6+18)~grounding breath~primal lightning~tail sweep (DC 29; 2d6+18)"
+special_attacks = "breath weapon (60-ft. cone, 20d8 electricity, DC 29)~crush (DC 29; 4d6+18)~grounding breath~primal lightning~tail sweep (DC 29; 2d6+18)"
 special_qualities = "borne aloft, change shape"
 abilities = ["35", "8", "25", "24", "25", "24"]
 +++
@@ -61,12 +61,11 @@ Sr: 29
 
 ::: statblock
 Speed: 40 ft., fly 250 ft. (perfect)
-Br Weap: 60-ft. cone, 20d8 electricity, DC 29
 Melee: bite +33 (4d6+18/19-20), 2 claws +32 (2d8+12), gore +32 (2d8+18), tail slap +30 (2d8+18)
 Reach: 15
 Reach P: 20 ft. with bite and gore
 Space: 20
-Spec Att: crush (DC 29; 4d6+18), grounding breath, primal lightning, tail sweep (DC 29; 2d6+18)
+Spec Att: breath weapon (60-ft. cone, 20d8 electricity, DC 29), crush (DC 29; 4d6+18), grounding breath, primal lightning, tail sweep (DC 29; 2d6+18)
 :::
 
 ::: statblock

@@ -19,13 +19,13 @@ subtypes = ["reptilian"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "19/12/17"
-hp = "69~2d8+5d10+33~7"
+hp = "69 (7 HD; 2d8+5d10+33)"
 fortitude = "+10"
 reflex = "+6"
 will = "+2"
 melee = "mwk club +10/+5 (1d6+3), bite +4 (1d4+1), claw +4 (1d4+1)"
 ranged = "javelin +8/+3 (1d6+3)"
-special_attacks = "combat style (mounted combat)"
+special_attacks = "combat style (mounted combat)~favored enemy (dwarves +2, humans +4)"
 special_qualities = "favored terrain (underground +2), hunter's bond (companions), track +2, wild empathy +4"
 abilities = ["16", "14", "16", "8", "13", "9"]
 +++
@@ -55,7 +55,7 @@ Armor class: 19
 Touch: 12
 Flat-footed: 17
 AC modifiers: +1 armor, +2 Dex, +6 natural
-Hit points: 69 (2d8+5d10+33\~7)
+Hit points: 69 (7 HD; 2d8+5d10+33)
 Fort: +10
 Ref: +6
 Will: +2
@@ -65,10 +65,9 @@ Will: +2
 
 ::: statblock
 Speed: 30 ft.
-Fav En: dwarves +2, humans +4
 Melee: mwk club +10/+5 (1d6+3), bite +4 (1d4+1), claw +4 (1d4+1)
 Ranged: javelin +8/+3 (1d6+3)
-Spec Att: combat style (mounted combat)
+Spec Att: combat style (mounted combat), favored enemy (dwarves +2, humans +4)
 :::
 
 ### Statistics

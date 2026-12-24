@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+2"
 will = "-1"
 melee = "1d4+2 slag blades +13 (1d8+6/19-20 plus 2d6 fire)"
-special_attacks = "excruciating molten form~slag blades"
+special_attacks = "excruciating burn (DC 16)~molten form~slag blades"
 special_qualities = "no breath"
 abilities = ["22", "6", "23", "-", "1", "1"]
 +++
@@ -59,19 +59,17 @@ Ref: +2
 Will: -1
 Dr: 5/magic
 Immune: acid, electricity, fire, [ooze traits](ref/umr/ooze-traits)
-Vulner: cold
-Weaknesses: vulnerable to water
+Weaknesses: vulnerable to water, vulnerability to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., burrow 20 ft.
-Burn: DC 16
 Melee: 1d4+2 slag blades +13 (1d8+6/19-20 plus 2d6 fire)
 Reach: 15
 Space: 15
-Spec Att: excruciating molten form, slag blades
+Spec Att: excruciating burn (DC 16), molten form, slag blades
 :::
 
 ### Statistics

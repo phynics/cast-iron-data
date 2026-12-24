@@ -23,7 +23,7 @@ fortitude = "+11"
 reflex = "+12"
 will = "+14"
 melee = "+2 quarterstaff +22/+17/+12 (1d6+9 plus energy drain) or 2 claws +20 (1d4+5 plus energy drain)"
-special_attacks = "draining weapon~fear gaze~soul crush"
+special_attacks = "draining weapon~energy drain (1 level, DC 21)~fear gaze~soul crush"
 abilities = ["21", "16", "23", "17", "17", "18"]
 +++
 
@@ -63,9 +63,8 @@ Sr: 24
 
 ::: statblock
 Speed: 30 ft.
-E Drain: 1 level, DC 21
 Melee: +2 quarterstaff +22/+17/+12 (1d6+9 plus energy drain) or 2 claws +20 (1d4+5 plus energy drain)
-Spec Att: draining weapon, fear gaze, soul crush
+Spec Att: draining weapon, energy drain (1 level, DC 21), fear gaze, soul crush
 :::
 
 ::: statblock

@@ -19,7 +19,7 @@ subtypes = ["clockwork"]
 size = "medium"
 alignment = "neutral"
 ac = "27/20/17"
-hp = "119~18d10+20"
+hp = "119 (18d10+20); fast healing 10"
 fortitude = "+6"
 reflex = "+16"
 will = "+6"
@@ -52,16 +52,14 @@ Armor class: 27
 Touch: 20
 Flat-footed: 17
 AC modifiers: +8 Dex, +2 dodge, +7 natural
-Hit points: 119 (18d10+20)
+Hit points: 119 (18d10+20); [fast healing](ref/umr/fast-healing) 10
 Fort: +6
 Ref: +16
 Will: +6
-Defensive abilities: rapid repair
+Defensive abilities: evasion, rapid repair
 Dr: 10/adamantine
-Evasion: present
-Fh: 10
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense

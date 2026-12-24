@@ -24,6 +24,7 @@ fortitude = "+8"
 reflex = "+7"
 will = "+3"
 melee = "2 claws +8 (1d6+4), sting +8 (1d4+4 plus poison)"
+special_attacks = "pounce"
 special_qualities = "amphibious"
 abilities = ["18", "17", "16", "-", "13", "2"]
 +++
@@ -60,7 +61,7 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 20 ft., swim 60 ft.
 Melee: 2 claws +8 (1d6+4), sting +8 (1d4+4 plus poison)
-Pounce: present
+Spec Att: pounce
 Reach: 10
 Reach P: 15 ft. with sting
 Space: 10

@@ -25,6 +25,7 @@ reflex = "+6"
 will = "+5"
 melee = "mwk spear +7 (1d8+3/×3), 2 claws +6 (1d6+2)"
 ranged = "mwk spear +7 (1d8+2/×3)"
+special_attacks = "rend (2 claws, 1d6+3)"
 special_qualities = "amphibious, arcane scavanger, undersized weapons"
 abilities = ["14", "15", "18", "14", "13", "15"]
 +++
@@ -64,7 +65,7 @@ Speed: 30 ft., swim 40 ft.
 Melee: mwk spear +7 (1d8+3/×3), 2 claws +6 (1d6+2)
 Ranged: mwk spear +7 (1d8+2/×3)
 Reach: 10
-Rend: 2 claws, 1d6+3
+Spec Att: rend (2 claws, 1d6+3)
 Space: 10
 :::
 

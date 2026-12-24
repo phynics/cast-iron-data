@@ -24,7 +24,7 @@ fortitude = "+24"
 reflex = "+16"
 will = "+25; +10 vs. divination"
 melee = "bite +39 (4d6+21/19-20), 2 claws +39 (2d8+14/19-20), tail slap +33 (2d8+21/19-20), 2 wings +33 (2d6+7)"
-special_attacks = "commanding voice~crush~damnation flames~oppressive heat~tail sweep"
+special_attacks = "breath weapon (120-ft. line, 20d10 hellfire damage, Reflex DC 32 half)~commanding voice~crush~damnation flames~oppressive heat~tail sweep"
 special_qualities = "planar infusion (300 ft.)"
 abilities = ["39", "6", "27", "28", "25", "24"]
 +++
@@ -65,12 +65,11 @@ Sr: 32
 
 ::: statblock
 Speed: 60 ft., fly 250 ft. (clumsy)
-Br Weap: 120-ft. line, 20d10 hellfire damage, Reflex DC 32 half
 Melee: bite +39 (4d6+21/19-20), 2 claws +39 (2d8+14/19-20), tail slap +33 (2d8+21/19-20), 2 wings +33 (2d6+7)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: commanding voice, crush, damnation flames, oppressive heat, tail sweep
+Spec Att: breath weapon (120-ft. line, 20d10 hellfire damage, Reflex DC 32 half), commanding voice, crush, damnation flames, oppressive heat, tail sweep
 :::
 
 ::: statblock

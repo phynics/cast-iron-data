@@ -19,7 +19,7 @@ subtypes = ["extraplanar"]
 size = "medium"
 alignment = "neutral evil"
 ac = "17/17/10"
-hp = "76~8d10+32"
+hp = "76 (8d10+32); fast healing 2"
 fortitude = "+10"
 reflex = "+8"
 will = "+8"
@@ -51,11 +51,10 @@ Armor class: 17
 Touch: 17
 Flat-footed: 10
 AC modifiers: +6 Dex, +1 dodge
-Hit points: 76 (8d10+32)
+Hit points: 76 (8d10+32); [fast healing](ref/umr/fast-healing) 2
 Fort: +10
 Ref: +8
 Will: +8
-Fh: 2
 Immune: cold
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::

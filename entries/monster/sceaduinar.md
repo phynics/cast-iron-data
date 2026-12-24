@@ -27,7 +27,7 @@ fortitude = "+10"
 reflex = "+11"
 will = "+5"
 melee = "bite +14 (1d6+3 plus 1d6 negative energy and energy drain), 2 wings +9 (1d6+1 plus 1d6 negative energy)"
-special_attacks = "entropic touch"
+special_attacks = "energy drain (1 level, DC 17)~entropic touch"
 abilities = ["17", "20", "18", "13", "14", "17"]
 +++
 
@@ -37,12 +37,11 @@ living, dark purple crystal._
 ::: statblock
 Challenge rating: 7
 Initiative: +5
-Lifesense: present
 Size: medium
 Alignment: Neutral evil
 Type: outsider
 Perception: +17
-Senses: Darkvision 120 ft., Low-light vision
+Senses: Darkvision 120 ft., Lifesense, Low-light vision
 Subtype: Extraplanar
 Experience points: 3,200
 :::
@@ -69,9 +68,8 @@ Sr: 18
 
 ::: statblock
 Speed: 40 ft., fly 90 ft. (good)
-E Drain: 1 level, DC 17
 Melee: bite +14 (1d6+3 plus 1d6 negative energy and energy drain), 2 wings +9 (1d6+1 plus 1d6 negative energy)
-Spec Att: entropic touch
+Spec Att: energy drain (1 level, DC 17), entropic touch
 :::
 
 ::: statblock

@@ -25,6 +25,7 @@ reflex = "+9"
 will = "+2"
 melee = "mwk dogslicer +8 (1d4/19-20), mwk dogslicer +8 (1d4/19-20)"
 ranged = "shortbow +9 (1d4/×3)"
+special_attacks = "sneak attack +3d6"
 special_qualities = "rogue talents (finesse rogue, surprise attack), trapfinding +2, weapon familiarity"
 abilities = ["11", "20", "14", "8", "12", "8"]
 +++
@@ -54,9 +55,7 @@ Hit points: 36 (5d8+10)
 Fort: +3
 Ref: +9
 Will: +2
-Evasion: present
-Trap S: +1
-Uncanny dodge: present
+Defensive abilities: evasion, trap sense +1, uncanny dodge
 :::
 
 ### Offense
@@ -65,7 +64,7 @@ Uncanny dodge: present
 Speed: 30 ft.
 Melee: mwk dogslicer +8 (1d4/19-20), mwk dogslicer +8 (1d4/19-20)
 Ranged: shortbow +9 (1d4/×3)
-Sneak: +3d6
+Spec Att: sneak attack +3d6
 :::
 
 ### Tactics

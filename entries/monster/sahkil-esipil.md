@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+4"
 will = "+4"
 melee = "bite +4 (1d4-1 plus grab), 2 claws +4 (1d3-1)"
-special_attacks = "bewildering assault~look of fear (30 ft., DC 14)~spirit touch"
+special_attacks = "bewildering assault~grab (Small)~look of fear (30 ft., DC 14)~spirit touch"
 special_qualities = "change shape (tiny cat or dog; beast shape II) easy to call, emotional focus"
 abilities = ["8", "16", "13", "9", "12", "12"]
 +++
@@ -63,9 +63,8 @@ Resist: cold 10, electricity 10, sonic 10
 
 ::: statblock
 Speed: 30 ft.
-Grab: Small
 Melee: bite +4 (1d4-1 plus grab), 2 claws +4 (1d3-1)
-Spec Att: bewildering assault, look of fear (30 ft., DC 14), spirit touch
+Spec Att: bewildering assault, grab (Small), look of fear (30 ft., DC 14), spirit touch
 :::
 
 ::: statblock

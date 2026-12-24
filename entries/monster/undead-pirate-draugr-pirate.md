@@ -18,11 +18,12 @@ subtypes = ["water"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "18/12/16"
-hp = "22~3d8+1d8+5~4"
+hp = "22 (4 HD; 3d8+1d8+5)"
 fortitude = "+2"
 reflex = "+5"
 will = "+4"
 melee = "mwk falcata +9 (1d8+5/19-20/×3 plus nausea) or slam +7 (1d10+5 plus nausea)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "trapfinding +1"
 abilities = ["21", "14", "-", "10", "12", "13"]
 +++
@@ -50,7 +51,7 @@ Armor class: 18
 Touch: 12
 Flat-footed: 16
 AC modifiers: +3 armor, +2 Dex, +2 natural, +1 shield
-Hit points: 22 (3d8+1d8+5\~4)
+Hit points: 22 (4 HD; 3d8+1d8+5)
 Fort: +2
 Ref: +5
 Will: +4
@@ -64,7 +65,7 @@ Resist: fire 10
 ::: statblock
 Speed: 30 ft., swim 30 ft.
 Melee: mwk falcata +9 (1d8+5/19-20/×3 plus nausea) or slam +7 (1d10+5 plus nausea)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ### Statistics

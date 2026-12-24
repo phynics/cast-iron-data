@@ -19,12 +19,12 @@ subtypes = ["aquatic"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "38/28/23"
-hp = "406~20d8+8d8+280~28"
+hp = "406 (28 HD; 20d8+8d8+280); fast healing 10"
 fortitude = "+22"
 reflex = "+22"
 will = "+27"
 melee = "3 bites +37 (1d8+12/19-20 plus bleed), 4 tentacles +35 (1d6+6 plus grab)"
-special_attacks = "deadly weather (8 rounds/day)~gale aura (8 rounds/day)"
+special_attacks = "bleed (1d6)~channel negative energy (10/day, DC 21, 4d6)~constrict (1d6+10)~deadly weather (8 rounds/day)~gale aura (8 rounds/day)"
 special_qualities = "amphibious, aura, change shape (1 humanoid form; alter self), undersized weapons"
 abilities = ["35", "38", "31", "18", "29", "24"]
 +++
@@ -56,15 +56,13 @@ Armor class: 38
 Touch: 28
 Flat-footed: 23
 AC modifiers: +5 deflection, +14 Dex, +1 dodge, +10 natural, -2 size
-Hit points: 406 (20d8+8d8+280\~28)
+Hit points: 406 (28 HD; 20d8+8d8+280); [fast healing](ref/umr/fast-healing) 10
 Fort: +22
 Ref: +22
 Will: +27
-Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
+Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, improved evasion
 Dr: 10/cold iron and lawful
-Fh: 10
 Immune: charm effects, cold, confusion and insanity effects
-Improved evasion: present
 Resist: acid 20, fire 20
 Sr: 31
 :::
@@ -73,13 +71,10 @@ Sr: 31
 
 ::: statblock
 Speed: 30 ft., swim 50 ft., fly 60 ft. (good)
-Bleed: 1d6
-Ch N En: 10/day, DC 21, 4d6
-Constrict: 1d6+10
 Melee: 3 bites +37 (1d8+12/19-20 plus bleed), 4 tentacles +35 (1d6+6 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: deadly weather (8 rounds/day), gale aura (8 rounds/day)
+Spec Att: bleed (1d6), channel negative energy (10/day, DC 21, 4d6), constrict (1d6+10), deadly weather (8 rounds/day), gale aura (8 rounds/day)
 :::
 
 ::: statblock

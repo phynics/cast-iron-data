@@ -18,7 +18,7 @@ subtypes = ["air", "chaotic", "demon", "evil", "extraplanar"]
 size = "large"
 alignment = "chaotic evil"
 ac = "48/38/39"
-hp = "752~35d10+560"
+hp = "752 (35d10+560); regeneration 30 (deific or mythic)"
 fortitude = "+31"
 reflex = "+32"
 will = "+35"
@@ -51,14 +51,13 @@ Armor class: 48
 Touch: 38
 Flat-footed: 39
 AC modifiers: +4 deflection, +9 Dex, +10 natural, +16 profane, -1 size
-Hit points: 752 (35d10+560)
+Hit points: 752 (35d10+560); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +31
 Ref: +32
 Will: +35
 Defensive abilities: Abyssal resurrection, avian mastery, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 20/cold iron, epic, and good
 Immune: ability damage, ability drain, charm effects, compulsion effects, cold, death effects, electricity, energy drain, petrification, and poison
-Regen: 30 (deific or mythic)
 Resist: acid 30, cold 30, fire 30
 Sr: 41
 :::

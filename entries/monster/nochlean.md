@@ -52,8 +52,7 @@ Fort: +3
 Ref: +8
 Will: +5
 Dr: 5/cold iron
-Vulner: sonic
-Weaknesses: music susceptibility
+Weaknesses: music susceptibility, vulnerable to sonic
 :::
 
 ### Offense

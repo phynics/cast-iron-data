@@ -24,7 +24,7 @@ fortitude = "+17"
 reflex = "+14"
 will = "+15"
 melee = "2 claws +23 (2d6+7), 2 wings +21 (2d6+3)"
-special_attacks = "dream dust~poison"
+special_attacks = "breath weapon (30-ft. cone, web, Reflex DC 25 negates, usable every 1d4 rounds)~dream dust~poison"
 special_qualities = "no breath (itself and riders)"
 abilities = ["25", "22", "23", "20", "18", "24"]
 +++
@@ -66,11 +66,10 @@ Sr: 26
 
 ::: statblock
 Speed: 30 ft., fly 120 ft. (average)
-Br Weap: 30-ft. cone, web, Reflex DC 25 negates, usable every 1d4 rounds
 Melee: 2 claws +23 (2d6+7), 2 wings +21 (2d6+3)
 Reach: 15
 Space: 15
-Spec Att: dream dust, poison
+Spec Att: breath weapon (30-ft. cone, web, Reflex DC 25 negates, usable every 1d4 rounds), dream dust, poison
 :::
 
 ::: statblock

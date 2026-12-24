@@ -18,12 +18,12 @@ creature_type = "plant"
 size = "colossal"
 alignment = "neutral"
 ac = "24/9/17"
-hp = "266~28d8+140"
+hp = "266 (28d8+140); fast healing 20"
 fortitude = "+21"
 reflex = "+16"
 will = "+16"
 melee = "4 tentacles +23 (2d8+10 plus grab and soporific spores)"
-special_attacks = "create undead~seamless reality~soporific spores"
+special_attacks = "constrict (2d8+10)~create undead~entrap (DC 29 plus soporific spores, 1d10 rounds, hardness 5, hp 10)~seamless reality~soporific spores"
 special_qualities = "spore explosion"
 abilities = ["31", "25", "20", "-", "24", "35"]
 +++
@@ -50,13 +50,12 @@ Armor class: 24
 Touch: 9
 Flat-footed: 17
 AC modifiers: +7 Dex, +15 natural, -8 size
-Hit points: 266 (28d8+140)
+Hit points: 266 (28d8+140); [fast healing](ref/umr/fast-healing) 20
 Fort: +21
 Ref: +16
 Will: +16
 Defensive abilities: all-around vision
 Dr: 20/magic and slashing
-Fh: 20
 Immune: [plant traits](ref/umr/plant-traits)
 Sr: 29
 :::
@@ -65,13 +64,11 @@ Sr: 29
 
 ::: statblock
 Speed: 5 ft., climb 5 ft.
-Constrict: 2d8+10
-Entrap: DC 29 plus soporific spores, 1d10 rounds, [hardness](ref/umr/hardness) 5, hp 10
 Melee: 4 tentacles +23 (2d8+10 plus [grab](ref/umr/grab) and soporific spores)
 Reach: 30
 Reach P: 50 ft. with tentacles
 Space: 30
-Spec Att: create undead, seamless reality, soporific spores
+Spec Att: constrict (2d8+10), create undead, entrap (DC 29 plus soporific spores, 1d10 rounds, [hardness](ref/umr/hardness) 5, hp 10), seamless reality, soporific spores
 :::
 
 ::: statblock

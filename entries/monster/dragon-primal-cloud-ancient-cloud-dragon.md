@@ -24,7 +24,7 @@ fortitude = "+21"
 reflex = "+12"
 will = "+21"
 melee = "bite +32 (4d6+16/19-20 plus 2d6 sonic), 2 claws +32 (2d8+11), tail slap +29 (2d8+16), 2 wings +29 (2d6+5)"
-special_attacks = "crush~tail sweep"
+special_attacks = "breath weapon (60-ft. cone, 20d8 electricity, DC 29)~crush~tail sweep"
 special_qualities = "cloud form (24 rounds/day)"
 abilities = ["32", "7", "25", "20", "24", "23"]
 +++
@@ -62,12 +62,11 @@ Sr: 29
 
 ::: statblock
 Speed: 40 ft., swim 40 ft., fly 250 ft. (clumsy)
-Br Weap: 60-ft. cone, 20d8 electricity, DC 29
 Melee: bite +32 (4d6+16/19-20 plus 2d6 sonic), 2 claws +32 (2d8+11), tail slap +29 (2d8+16), 2 wings +29 (2d6+5)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: crush, tail sweep
+Spec Att: breath weapon (60-ft. cone, 20d8 electricity, DC 29), crush, tail sweep
 :::
 
 ::: statblock

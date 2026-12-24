@@ -51,8 +51,7 @@ Hit points: 75 (10d8+30)
 Fort: +6
 Ref: +9
 Will: +6
-Defensive abilities: prescience
-Evasion: present
+Defensive abilities: evasion, prescience
 Immune: [ooze traits](ref/umr/ooze-traits)
 :::
 

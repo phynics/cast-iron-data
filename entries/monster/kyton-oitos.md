@@ -18,7 +18,7 @@ subtypes = ["evil", "extraplanar", "kyton", "lawful"]
 size = "medium"
 alignment = "lawful evil"
 ac = "25/15/20"
-hp = "149~13d10+78"
+hp = "149 (13d10+78); regeneration 5 (good)"
 fortitude = "+14"
 reflex = "+11"
 will = "+15"
@@ -49,13 +49,12 @@ Armor class: 25
 Touch: 15
 Flat-footed: 20
 AC modifiers: +5 Dex, +10 natural
-Hit points: 149 (13d10+78)
+Hit points: 149 (13d10+78); [regeneration](ref/umr/regeneration) 5 (good)
 Fort: +14
 Ref: +11
 Will: +15
 Dr: 10/bludgeoning and silver or bludgeoning and good
 Immune: cold
-Regen: 5 (good)
 Sr: 22
 :::
 

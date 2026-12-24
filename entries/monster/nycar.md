@@ -19,7 +19,7 @@ subtypes = ["aquatic"]
 size = "tiny"
 alignment = "chaotic neutral"
 ac = "16/15/13"
-hp = "22~3d12+3"
+hp = "22 (3d12+3); regeneration 1 (cold iron)"
 fortitude = "+4"
 reflex = "+6"
 will = "+3"
@@ -51,14 +51,13 @@ Armor class: 16
 Touch: 15
 Flat-footed: 13
 AC modifiers: +3 Dex, +1 natural, +2 size
-Hit points: 22 (3d12+3)
+Hit points: 22 (3d12+3); [regeneration](ref/umr/regeneration) 1 (cold iron)
 Fort: +4
 Ref: +6
 Will: +3
 Dr: 5/cold iron
-Ferocity: present
+Defensive abilities: ferocity
 Immune: paralysis, sleep
-Regen: 1 (cold iron)
 Resist: acid 5
 :::
 

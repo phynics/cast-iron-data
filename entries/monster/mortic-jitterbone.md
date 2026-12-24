@@ -57,7 +57,7 @@ Ref: +6
 Will: +4; +4 vs. mind-affecting effects
 Defensive abilities: death gasp, negative energy affinity
 Dr: 5/piercing or slashing
-Vulner: _consecration_
+Weaknesses: vulnerable to _consecration_
 :::
 
 ### Offense

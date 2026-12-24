@@ -19,12 +19,13 @@ subtypes = ["derro"]
 size = "small"
 alignment = "chaotic evil"
 ac = "23/15/19"
-hp = "82~3d8+7d8+37~10"
+hp = "82 (10 HD; 3d8+7d8+37)"
 fortitude = "+6"
 reflex = "+10"
 will = "+9"
 melee = "mwk sap +12/+7 (1d4+2 nonlethal)"
 ranged = "+1 repeating heavy crossbow +13/+8 (1d8+1 nonlethal/19-20) or net +12 touch (entangle)"
+special_attacks = "sneak attack +5d6"
 special_qualities = "madness, poison use, rogue talents (combat trick, surprise attack, weapon training), trapfinding +3"
 abilities = ["15", "18", "16", "10", "9", "18"]
 +++
@@ -53,14 +54,12 @@ Armor class: 23
 Touch: 15
 Flat-footed: 19
 AC modifiers: +5 armor, +4 Dex, +3 natural, +1 size
-Hit points: 82 (3d8+7d8+37\~10)
+Hit points: 82 (10 HD; 3d8+7d8+37)
 Fort: +6
 Ref: +10
 Will: +9
-Evasion: present
+Defensive abilities: evasion, trap sense +2, uncanny dodge
 Sr: 21
-Trap S: +2
-Uncanny dodge: present
 Weaknesses: vulnerability to sunlight
 :::
 
@@ -70,7 +69,7 @@ Weaknesses: vulnerability to sunlight
 Speed: 20 ft.
 Melee: mwk sap +12/+7 (1d4+2 nonlethal)
 Ranged: +1 repeating heavy crossbow +13/+8 (1d8+1 nonlethal/19-20) or net +12 touch (entangle)
-Sneak: +5d6
+Spec Att: sneak attack +5d6
 :::
 
 ::: statblock

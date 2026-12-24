@@ -23,6 +23,7 @@ fortitude = "+2"
 reflex = "+4"
 will = "+2"
 melee = "2 slams +10 (1d6+4), 2 wings +5 (1d4+2)"
+special_attacks = "breath weapon (60-ft. line, 6d6 fire damage, Reflex DC 13 half, usable every 1d4 rounds)"
 special_qualities = "metallic feathers"
 abilities = ["18", "15", "-", "-", "11", "1"]
 +++
@@ -61,7 +62,7 @@ Immune: [construct traits](ref/umr/construct-traits), fire
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (average)
-Br Weap: 60-ft. line, 6d6 fire damage, Reflex DC 13 half, usable every 1d4 rounds
+Spec Att: breath weapon (60-ft. line, 6d6 fire damage, Reflex DC 13 half, usable every 1d4 rounds)
 Melee: 2 slams +10 (1d6+4), 2 wings +5 (1d4+2)
 :::
 

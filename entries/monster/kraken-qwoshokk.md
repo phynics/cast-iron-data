@@ -23,7 +23,7 @@ fortitude = "+23"
 reflex = "+14"
 will = "+13"
 melee = "2 arms +31 (3d6+11/19-20 plus 1d6 electricity), bite +31 (2d8+11), 8 tentacles +29 (1d8+5)"
-special_attacks = "ink cloud~rend ship"
+special_attacks = "constrict (tentacles, 1d8+10)~ink cloud~rend ship"
 special_qualities = "tenacious grapple"
 abilities = ["32", "10", "29", "21", "20", "21"]
 +++
@@ -64,14 +64,12 @@ Sr: 31
 ### Offense
 
 ::: statblock
-Speed: 10 ft., swim 40 ft.
-Constrict: tentacles, 1d8+10
-Jet: 280
+Speed: 10 ft., swim 40 ft.; jet 280 ft.
 Melee: 2 arms +31 (3d6+11/19-20 plus 1d6 electricity), bite +31 (2d8+11), 8 tentacles +29 (1d8+5)
 Reach: 20
 Reach P: 60 ft. with arm, 40 ft. with tentacle
 Space: 20
-Spec Att: ink cloud, rend ship
+Spec Att: constrict (tentacles, 1d8+10), ink cloud, rend ship
 :::
 
 ::: statblock

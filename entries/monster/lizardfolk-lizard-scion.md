@@ -24,6 +24,7 @@ reflex = "+2"
 will = "+3"
 melee = "mwk trident +9 (2d6+3), bite +5 (1d8+1) or 2 claws +7 (1d6+3), bite +5 (1d8+1)"
 ranged = "mwk javelin +5 (1d8+3)"
+special_attacks = "blood rage"
 special_qualities = "hold breath, lizardfolk blood"
 abilities = ["16", "11", "14", "9", "12", "11"]
 +++
@@ -59,7 +60,7 @@ Will: +3
 
 ::: statblock
 Speed: 30 ft., swim 30 ft.
-Blood Rage: present
+Spec Att: blood rage
 Melee: mwk trident +9 (2d6+3), bite +5 (1d8+1) or 2 claws +7 (1d6+3), bite +5 (1d8+1)
 Ranged: mwk javelin +5 (1d8+3)
 Reach: 10

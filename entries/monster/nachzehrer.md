@@ -18,7 +18,7 @@ creature_type = "undead"
 size = "medium"
 alignment = "chaotic evil"
 ac = "27/15/22"
-hp = "161~14d8+98"
+hp = "161 (14d8+98); fast healing 5"
 fortitude = "+13"
 reflex = "+10"
 will = "+13"
@@ -49,13 +49,12 @@ Armor class: 27
 Touch: 15
 Flat-footed: 22
 AC modifiers: +4 Dex, +1 dodge, +12 natural
-Hit points: 161 (14d8+98)
+Hit points: 161 (14d8+98); [fast healing](ref/umr/fast-healing) 5
 Fort: +13
 Ref: +10
 Will: +13
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 15/cold iron and magic
-Fh: 5
 Immune: [undead traits](ref/umr/undead-traits)
 Resist: cold 10, electricity 10
 Weaknesses: bound to the grave

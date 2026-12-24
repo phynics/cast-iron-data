@@ -23,6 +23,7 @@ fortitude = "+7"
 reflex = "+7"
 will = "+6; +2 resistance vs. evil"
 melee = "gore +8 (1d8+4), 2 hooves +5 (1d3+2)"
+special_attacks = "powerful charge (gore, 2d8+8)"
 special_qualities = "magical strike, wild empathy +17"
 abilities = ["18", "17", "16", "11", "21", "24"]
 +++
@@ -61,7 +62,7 @@ Immune: charm, compulsion, poison
 ::: statblock
 Speed: 60 ft.
 Melee: gore +8 (1d8+4), 2 hooves +5 (1d3+2)
-Pow Ch: gore, 2d8+8
+Spec Att: powerful charge (gore, 2d8+8)
 Reach: 5
 Space: 10
 :::

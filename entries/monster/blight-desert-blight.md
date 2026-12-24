@@ -19,12 +19,12 @@ subtypes = ["blight"]
 size = "medium"
 alignment = "neutral evil"
 ac = "28/18/20"
-hp = "172~15d8+105"
+hp = "172 (15d8+105); fast healing 10"
 fortitude = "+12"
 reflex = "+14"
 will = "+11"
 melee = "3 tentacles +21 (2d6+10/19-20 plus grab)"
-special_attacks = "dehydration pulse~temperature extremes"
+special_attacks = "constrict (2d6+10)~dehydration pulse~temperature extremes"
 special_qualities = "cursed domain, favored terrain (desert)"
 abilities = ["30", "25", "24", "15", "18", "25"]
 +++
@@ -51,12 +51,11 @@ Armor class: 28
 Touch: 18
 Flat-footed: 20
 AC modifiers: +7 Dex, +1 dodge, +10 natural
-Hit points: 172 (15d8+105)
+Hit points: 172 (15d8+105); [fast healing](ref/umr/fast-healing) 10
 Fort: +12
 Ref: +14
 Will: +11
 Defensive abilities: rejuvenation
-Fh: 10
 Immune: acid, [ooze traits](ref/umr/ooze-traits)
 Resist: cold 20, fire 20
 :::
@@ -65,11 +64,10 @@ Resist: cold 20, fire 20
 
 ::: statblock
 Speed: 30 ft., burrow 30 ft.
-Constrict: 2d6+10
 Melee: 3 tentacles +21 (2d6+10/19-20 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 5
-Spec Att: dehydration pulse, temperature extremes
+Spec Att: constrict (2d6+10), dehydration pulse, temperature extremes
 :::
 
 ::: statblock

@@ -27,6 +27,7 @@ fortitude = "+4"
 reflex = "+10"
 will = "+9"
 melee = "2 claws +9 (1d3+1) or dagger +9 (1d3+1/19-20 plus poison)"
+special_attacks = "sneak attack +3d6"
 special_qualities = "daylight door, poison use, ritual gate"
 abilities = ["13", "18", "15", "14", "16", "17"]
 +++
@@ -67,7 +68,7 @@ Immune: blindness
 ::: statblock
 Speed: 30 ft., fly 30 ft. (average)
 Melee: 2 claws +9 (1d3+1) or dagger +9 (1d3+1/19-20 plus poison)
-Sneak: +3d6
+Spec Att: sneak attack +3d6
 :::
 
 ::: statblock

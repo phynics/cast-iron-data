@@ -19,7 +19,7 @@ subtypes = ["earth"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "24/15/19"
-hp = "94~5d10+5d10+40~10"
+hp = "94 (10 HD; 5d10+5d10+40)"
 fortitude = "+9"
 reflex = "+9"
 will = "+4; +1 vs. fear"
@@ -54,7 +54,7 @@ Armor class: 24
 Touch: 15
 Flat-footed: 19
 AC modifiers: +5 armor, +4 Dex, +1 dodge, +4 natural
-Hit points: 94 (5d10+5d10+40\~10)
+Hit points: 94 (10 HD; 5d10+5d10+40)
 Fort: +9
 Ref: +9
 Will: +4; +1 vs. fear

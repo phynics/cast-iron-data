@@ -24,6 +24,7 @@ fortitude = "+5"
 reflex = "+6"
 will = "+3"
 melee = "integrated drill +15 (1d6+5), slam +14 (1d6+5 plus grab), integrated laser torch +14 touch (1d6 fire)"
+special_attacks = "breath weapon (30-ft. cone, 3d6 acid plus poison, Reflex DC 15 half, usable every 1d4 rounds)"
 special_qualities = "reprogram terrain, technological wonders, terraform"
 abilities = ["20", "16", "-", "15", "11", "5"]
 +++
@@ -56,15 +57,14 @@ Will: +3
 Defensive abilities: [hardness](ref/umr/hardness) 10
 Immune: [construct traits](ref/umr/construct-traits)
 Resist: acid 5, cold 5, fire 15
-Vulner: electricity
-Weaknesses: vulnerable to critical hits
+Weaknesses: vulnerable to critical hits, vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., burrow 20 ft., climb 30 ft., swim 20 ft., fly 10 ft. (clumsy)
-Br Weap: 30-ft. cone, 3d6 acid plus poison, Reflex DC 15 half, usable every 1d4 rounds
+Spec Att: breath weapon (30-ft. cone, 3d6 acid plus poison, Reflex DC 15 half, usable every 1d4 rounds)
 Melee: integrated drill +15 (1d6+5), slam +14 (1d6+5 plus [grab](ref/umr/grab)), integrated laser torch +14 touch (1d6 fire)
 Reach: 10
 Space: 10

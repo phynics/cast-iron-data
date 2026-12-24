@@ -19,12 +19,12 @@ subtypes = ["aquatic"]
 size = "gargantuan"
 alignment = "chaotic neutral"
 ac = "37/13/30"
-hp = "402~23d10+276"
+hp = "402 (23d10+276); regeneration 20 (special)"
 fortitude = "+25"
 reflex = "+19"
 will = "+18; +8 vs. mind-affecting effects"
 melee = "ravenous bite +30 (3d6+16/19-20 plus grab), 4 bites +30 (2d6+11/19-20 plus grab), 2 claws +30 (2d6+11)"
-special_attacks = "devour~frightening roar~ravenous bite"
+special_attacks = "devour~fast swallow~frightening roar~grab (Colossal)~pounce~ravenous bite~swallow whole (see below, AC 22, 40 hp)~trample (2d8+16 plus grab, DC 32)"
 special_qualities = "amphibious, destructive, hibernation"
 abilities = ["32", "23", "34", "19", "28", "27"]
 +++
@@ -52,13 +52,12 @@ Armor class: 37
 Touch: 13
 Flat-footed: 30
 AC modifiers: +6 Dex, +1 dodge, +24 natural, -4 size
-Hit points: 402 (23d10+276)
+Hit points: 402 (23d10+276); [regeneration](ref/umr/regeneration) 20 (special)
 Fort: +25
 Ref: +19
 Will: +18; +8 vs. mind-affecting effects
 Dr: 15/cold iron and lawful
 Immune: disease, nonlethal damage, poison
-Regen: 20 (special)
 Resist: acid 20, cold 20, electricity 20, fire 20
 Sr: 32
 :::
@@ -66,17 +65,11 @@ Sr: 32
 ### Offense
 
 ::: statblock
-Speed: 60 ft., swim 60 ft.
-F Swallow: present
-Grab: Colossal
+Speed: 60 ft., swim 60 ft.; _[air walk](ref/spell/air-walk)_
 Melee: ravenous bite +30 (3d6+16/19-20 plus grab), 4 bites +30 (2d6+11/19-20 plus grab), 2 claws +30 (2d6+11)
-Pounce: present
 Reach: 20
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 20
-Spec Att: devour, frightening roar, ravenous bite
-Swallow: see below, AC 22, 40 hp
-Trample: 2d8+16 plus grab, DC 32
+Spec Att: devour, fast swallow, frightening roar, grab (Colossal), pounce, ravenous bite, swallow whole (see below, AC 22, 40 hp), trample (2d8+16 plus grab, DC 32)
 :::
 
 ::: statblock

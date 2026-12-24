@@ -23,7 +23,7 @@ fortitude = "+29"
 reflex = "+18"
 will = "+26"
 melee = "2 bites +28 (2d8+12/19-20 plus grab), 4 claws +28 (2d6+12 plus grab), gore +28 (2d8+12)"
-special_attacks = "drain soul~soul-drained breath"
+special_attacks = "drain soul~soul-drained breath~trample (2d8+18, DC 32)"
 special_qualities = "adamantine claws"
 abilities = ["35", "26", "37", "12", "26", "25"]
 +++
@@ -68,8 +68,7 @@ Speed: 40 ft., burrow 50 ft.
 Melee: 2 bites +28 (2d8+12/19-20 plus [grab](ref/umr/grab)), 4 claws +28 (2d6+12 plus grab), gore +28 (2d8+12)
 Reach: 20
 Space: 20
-Spec Att: drain soul, soul-drained breath
-Trample: 2d8+18, DC 32
+Spec Att: drain soul, soul-drained breath, trample (2d8+18, DC 32)
 :::
 
 ::: statblock

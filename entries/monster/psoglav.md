@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+17"
 will = "+11"
 melee = "bite +24 (1d8+13/17-20 plus curse), 2 claws +24 (1d6+9)"
-special_attacks = "consume prey~cursed bite"
+special_attacks = "consume prey~cursed bite~rend (2 claws, 1d6+13)"
 abilities = ["29", "26", "25", "10", "15", "10"]
 +++
 
@@ -60,8 +60,7 @@ Dr: 10/cold iron and piercing
 ::: statblock
 Speed: 40 ft.
 Melee: bite +24 (1d8+13/17-20 plus curse), 2 claws +24 (1d6+9)
-Rend: 2 claws, 1d6+13
-Spec Att: consume prey, cursed bite
+Spec Att: consume prey, cursed bite, rend (2 claws, 1d6+13)
 :::
 
 ::: statblock

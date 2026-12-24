@@ -18,12 +18,12 @@ subtypes = ["chaotic", "extraplanar", "protean", "shapechanger"]
 size = "huge"
 alignment = "chaotic neutral"
 ac = "27/15/20"
-hp = "149~13d10+78"
+hp = "149 (13d10+78); fast healing 5"
 fortitude = "+14"
 reflex = "+14"
 will = "+7"
 melee = "bite +20 (1d8+8/19-20 plus grab), 2 claws +19 (1d6+8), tail slap +14 (1d8+4 plus grab)"
-special_attacks = "warpwave breath (50-ft. cone, 10d6 acid damage plus warpwave, Reflex DC 22 half)"
+special_attacks = "constrict (1d8+12)~fast swallow~swallow whole (2d8 acid damage plus warpwave, AC 16, hp 14)~warpwave breath (50-ft. cone, 10d6 acid damage plus warpwave, Reflex DC 22 half)"
 special_qualities = "change shape (greater polymorph)"
 abilities = ["27", "22", "22", "13", "16", "17"]
 +++
@@ -52,13 +52,12 @@ Armor class: 27
 Touch: 15
 Flat-footed: 20
 AC modifiers: +6 Dex, +1 dodge, +12 natural, -2 size
-Hit points: 149 (13d10+78)
+Hit points: 149 (13d10+78); [fast healing](ref/umr/fast-healing) 5
 Fort: +14
 Ref: +14
 Will: +7
 Defensive abilities: amorphous anatomy, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 10/lawful
-Fh: 5
 Immune: acid, polymorph
 Resist: electricity 10, sonic 10
 Sr: 22
@@ -68,13 +67,10 @@ Sr: 22
 
 ::: statblock
 Speed: 30 ft., swim 30 ft., fly 30 ft. (perfect)
-Constrict: 1d8+12
-F Swallow: present
 Melee: bite +20 (1d8+8/19-20 plus [grab](ref/umr/grab)), 2 claws +19 (1d6+8), tail slap +14 (1d8+4 plus grab)
 Reach: 15
 Space: 15
-Spec Att: warpwave breath (50-ft. cone, 10d6 acid damage plus warpwave, Reflex DC 22 half)
-Swallow: 2d8 acid damage plus warpwave, AC 16, hp 14
+Spec Att: constrict (1d8+12), fast swallow, swallow whole (2d8 acid damage plus warpwave, AC 16, hp 14), warpwave breath (50-ft. cone, 10d6 acid damage plus warpwave, Reflex DC 22 half)
 :::
 
 ::: statblock

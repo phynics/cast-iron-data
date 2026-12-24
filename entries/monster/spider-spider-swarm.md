@@ -24,6 +24,7 @@ fortitude = "+3"
 reflex = "+3"
 will = "+0"
 melee = "swarm (1d6 plus poison and distraction)"
+special_attacks = "distraction (DC 11)"
 abilities = ["1", "17", "10", "-", "10", "2"]
 +++
 
@@ -61,7 +62,7 @@ Immune: mind-affecting effects, weapon damage
 
 ::: statblock
 Speed: 20 ft., climb 20 ft.
-Distraction: 11
+Spec Att: distraction (DC 11)
 Melee: swarm (1d6 plus poison and distraction)
 Reach: 0
 Space: 10

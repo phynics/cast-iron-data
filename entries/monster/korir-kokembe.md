@@ -23,6 +23,7 @@ fortitude = "+12"
 reflex = "+12"
 will = "+10"
 melee = "bite +18 (2d6+10 plus disease and grab), 2 claws +18 (2d6+7/19-20 plus grab), tail slap +13 (2d6+3 plus grab)"
+special_attacks = "constrict (2d6+7)~grab (Gargantuan)~rake (2 claws +18, 2d6+7/19-20)"
 special_qualities = "compression"
 abilities = ["25", "15", "18", "10", "14", "15"]
 +++
@@ -60,10 +61,8 @@ Immune: disease, dragon traits, magic paralysis and sleep
 
 ::: statblock
 Speed: 40 ft., climb 40 ft., swim 40 ft., fly 80 ft. (good)
-Constrict: 2d6+7
-Grab: Gargantuan
+Spec Att: constrict (2d6+7), grab (Gargantuan), rake (2 claws +18, 2d6+7/19-20)
 Melee: bite +18 (2d6+10 plus disease and grab), 2 claws +18 (2d6+7/19-20 plus grab), tail slap +13 (2d6+3 plus grab)
-Rake: 2 claws +18, 2d6+7/19-20
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 15

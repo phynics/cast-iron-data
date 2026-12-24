@@ -19,7 +19,7 @@ subtypes = ["munavri"]
 size = "medium"
 alignment = "chaotic good"
 ac = "19/15/14"
-hp = "55~2d6+4d10+22~6"
+hp = "55 (6 HD; 2d6+4d10+22)"
 fortitude = "+4"
 reflex = "+7"
 will = "+4"
@@ -54,7 +54,7 @@ Armor class: 19
 Touch: 15
 Flat-footed: 14
 AC modifiers: +4 armor, +3 Dex, +2 dodge
-Hit points: 55 (2d6+4d10+22\~6)
+Hit points: 55 (6 HD; 2d6+4d10+22)
 Fort: +4
 Ref: +7
 Will: +4

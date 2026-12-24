@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+0"
 will = "+5"
 melee = "3 bites +7 (1d6+1 plus poison)"
-special_attacks = "acid~horrific appearance~poison"
+special_attacks = "acid web (+4 ranged, DC 16, 5 hp)~horrific appearance~poison"
 special_qualities = "amphibious, compression"
 abilities = ["13", "8", "15", "8", "13", "12"]
 +++
@@ -54,8 +54,7 @@ Hit points: 37 (5d10+10)
 Fort: +6
 Ref: +0
 Will: +5
-Amorph: present
-Defensive abilities: all-around vision
+Defensive abilities: all-around vision, amorphous
 Dr: 5/cold iron or lawful
 Immune: cold, mind-affecting effects, poison
 Resist: acid 10, electricity 10, fire 10
@@ -67,8 +66,7 @@ Sr: 15
 ::: statblock
 Speed: 20 ft., swim 30 ft.
 Melee: 3 bites +7 (1d6+1 plus poison)
-Spec Att: acid, horrific appearance, poison
-Web: +4 ranged, DC 16, 5 hp
+Spec Att: acid web (+4 ranged, DC 16, 5 hp), horrific appearance, poison
 :::
 
 ::: statblock

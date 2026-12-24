@@ -19,11 +19,12 @@ subtypes = ["extraplanar", "good"]
 size = "gargantuan"
 alignment = "neutral good"
 ac = "38/38/31"
-hp = "406~28d12+224"
+hp = "406 (28d12+224); regeneration 20 (evil spells or effects)"
 fortitude = "+24"
 reflex = "+22"
 will = "+23"
 melee = "bite +34 (2d8+10/19-20), 4 claws +34 (2d6+10/19-20), tail slap +29 (2d8+5), 2 wings +29 (2d6+5)"
+special_attacks = "breath weapon (60-ft. cone, 25d6 fire and divine damage, Reflex DC 32 half)"
 special_qualities = "martyr's blessing"
 abilities = ["30", "23", "26", "21", "24", "23"]
 +++
@@ -52,14 +53,13 @@ Armor class: 38
 Touch: 38
 Flat-footed: 31
 AC modifiers: +6 Dex, +1 dodge, +25 natural, -4 size
-Hit points: 406 (28d12+224)
+Hit points: 406 (28d12+224); [regeneration](ref/umr/regeneration) 20 (evil spells or effects)
 Fort: +24
 Ref: +22
 Will: +23
 Defensive abilities: luminous scales
 Dr: 10/epic
 Immune: ability damage, ability drain, blindness, dazzled, energy drain, fire, mind-affecting effects, negative energy, paralysis, sleep
-Regen: 20 (evil spells or effects)
 Resist: acid 20, cold 20, electricity 20
 Sr: 32
 :::
@@ -68,7 +68,7 @@ Sr: 32
 
 ::: statblock
 Speed: 80 ft., fly 250 ft. (average)
-Br Weap: 60-ft. cone, 25d6 fire and divine damage, Reflex DC 32 half
+Spec Att: breath weapon (60-ft. cone, 25d6 fire and divine damage, Reflex DC 32 half)
 Melee: bite +34 (2d8+10/19-20), 4 claws +34 (2d6+10/19-20), tail slap +29 (2d8+5), 2 wings +29 (2d6+5)
 Reach: 20
 Space: 20

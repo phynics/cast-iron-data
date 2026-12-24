@@ -62,9 +62,8 @@ Resist: electricity 10
 ### Offense
 
 ::: statblock
-Speed: 20 ft., burrow 20 ft.
+Speed: 20 ft., burrow 20 ft.; earth glide
 Melee: bite +10 (4d6+3), 3 claws +10 (1d4+3)
-Sp Extra: earth glide
 :::
 
 ### Statistics

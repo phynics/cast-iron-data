@@ -24,6 +24,7 @@ reflex = "+5 (+1 vs. traps)"
 will = "+1"
 melee = "dagger +3 (1d3+2/19-20)"
 ranged = "dagger +4 (1d3+2/19-20)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "trapfinding +1"
 abilities = ["14", "17", "-", "15", "12", "6"]
 +++
@@ -63,7 +64,7 @@ Immune: [construct traits](ref/umr/construct-traits)
 Speed: 30 ft.
 Melee: dagger +3 (1d3+2/19-20)
 Ranged: dagger +4 (1d3+2/19-20)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ### Statistics

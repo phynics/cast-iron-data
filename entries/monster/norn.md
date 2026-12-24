@@ -18,12 +18,12 @@ creature_type = "fey"
 size = "large"
 alignment = "lawful neutral"
 ac = "33/21/31"
-hp = "270~20d6+200"
+hp = "270 (20d6+200); regeneration 10 (cold iron)"
 fortitude = "+18"
 reflex = "+18"
 will = "+21"
 melee = "shears +21/+21/+16 (1d8+12/15-20 plus energy drain), touch +11 (energy drain)"
-special_attacks = "shift fate~snip thread"
+special_attacks = "energy drain (2 levels, DC 30)~shift fate~snip thread"
 special_qualities = "change shape (humanoid; alter self or giant form II)"
 abilities = ["25", "14", "30", "21", "24", "31"]
 +++
@@ -50,14 +50,13 @@ Armor class: 33
 Touch: 21
 Flat-footed: 31
 AC modifiers: +7 armor, +2 Dex, +10 insight, +5 natural, -1 size
-Hit points: 270 (20d6+200)
+Hit points: 270 (20d6+200); [regeneration](ref/umr/regeneration) 10 (cold iron)
 Fort: +18
 Ref: +18
 Will: +21
 Defensive abilities: _[death ward](ref/spell/death-ward)_, fated, _[foresight](ref/spell/foresight)_, _[mind blank](ref/spell/mind-blank)_, never surprised or flat-footed
 Dr: 15/cold iron
 Immune: cold
-Regen: 10 (cold iron)
 Resist: acid 30, electricity 30, fire 30
 Sr: 29
 :::
@@ -66,11 +65,10 @@ Sr: 29
 
 ::: statblock
 Speed: 40 ft., (30 ft. with armor)
-E Drain: 2 levels, DC 30
 Melee: shears +21/+21/+16 (1d8+12/15-20 plus energy drain), touch +11 (energy drain)
 Reach: 10
 Space: 10
-Spec Att: shift fate, snip thread
+Spec Att: energy drain (2 levels, DC 30), shift fate, snip thread
 :::
 
 ::: statblock

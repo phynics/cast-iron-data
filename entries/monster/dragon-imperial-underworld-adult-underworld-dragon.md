@@ -24,7 +24,7 @@ fortitude = "+14"
 reflex = "+9"
 will = "+12"
 melee = "bite +22 (2d6+12), 2 claws +22 (1d8+8/19-20), gore +21 (1d8+12), tail slap +16 (1d8+12)"
-special_attacks = "adamantine claws"
+special_attacks = "adamantine claws~breath weapon (80-ft. line, 12d6 fire damage, DC 22)"
 special_qualities = "change shape, underworld burrower"
 abilities = ["27", "10", "21", "16", "17", "16"]
 +++
@@ -56,19 +56,18 @@ Will: +12
 Dr: 5/magic
 Immune: fire, paralysis, sleep
 Sr: 22
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., burrow 40 ft., fly 200 ft. (poor)
-Br Weap: 80-ft. line, 12d6 fire damage, DC 22
 Melee: bite +22 (2d6+12), 2 claws +22 (1d8+8/19-20), gore +21 (1d8+12), tail slap +16 (1d8+12)
 Reach: 5
 Reach P: 10 ft. with bite and gore
 Space: 10
-Spec Att: adamantine claws
+Spec Att: adamantine claws, breath weapon (80-ft. line, 12d6 fire damage, DC 22)
 :::
 
 ::: statblock

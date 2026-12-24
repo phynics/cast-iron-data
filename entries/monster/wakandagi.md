@@ -25,7 +25,7 @@ reflex = "+13"
 will = "+14"
 melee = "gore +25 (1d8+10), bite +25 (1d8+10), 2 hooves +23 (1d8+5), tail slap +23 (1d8+5)"
 ranged = "water bomb +21 touch (bull rush)"
-special_attacks = "water bomb"
+special_attacks = "capsize~pounce~powerful charge (gore, 2d8+15)~water bomb"
 abilities = ["30", "23", "24", "13", "19", "22"]
 +++
 
@@ -63,15 +63,12 @@ Sr: 25
 
 ::: statblock
 Speed: 40 ft., swim 80 ft.
-Capsize: present
 Melee: gore +25 (1d8+10), bite +25 (1d8+10), 2 hooves +23 (1d8+5), tail slap +23 (1d8+5)
-Pounce: present
-Pow Ch: gore, 2d8+15
 Ranged: water bomb +21 touch (bull rush)
 Reach: 5
 Reach P: 10 ft. with tail slap
 Space: 10
-Spec Att: water bomb
+Spec Att: capsize, pounce, powerful charge (gore, 2d8+15), water bomb
 :::
 
 ::: statblock

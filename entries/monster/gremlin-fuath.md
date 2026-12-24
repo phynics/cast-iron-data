@@ -57,8 +57,7 @@ Will: +3
 Dr: 5/cold iron
 Resist: cold 10
 Sr: 12
-Vulner: fire
-Weaknesses: vulnerable to sunlight
+Weaknesses: vulnerable to sunlight, vulnerability to fire
 :::
 
 ### Offense

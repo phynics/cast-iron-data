@@ -25,7 +25,7 @@ reflex = "+4"
 will = "+1"
 melee = "bite +2 (1d8+1), 2 claws +2 (1d6+1)"
 ranged = "rock +5 (1d8+1)"
-special_attacks = "soot breath"
+special_attacks = "soot breath~rock throwing (60 ft.)"
 special_qualities = "compression, inhale flames"
 abilities = ["13", "16", "15", "8", "11", "6"]
 +++
@@ -67,9 +67,8 @@ Speed: 30 ft., climb 20 ft.
 Melee: bite +2 (1d8+1), 2 claws +2 (1d6+1)
 Ranged: rock +5 (1d8+1)
 Reach: 10
-Rock Th: 60 ft.
 Space: 10
-Spec Att: soot breath
+Spec Att: soot breath, rock throwing (60 ft.)
 :::
 
 ### Statistics

@@ -23,7 +23,7 @@ fortitude = "+2"
 reflex = "+8"
 will = "+1"
 melee = "kukri +8 (1d3-1/18-20 plus black smear poison)"
-special_attacks = "death throes~poison use,~soul harvest"
+special_attacks = "death throes~poison use~sneak attack +2d6~soul harvest"
 special_qualities = "magical knack"
 abilities = ["9", "18", "12", "10", "11", "15"]
 +++
@@ -62,8 +62,7 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 ::: statblock
 Speed: 30 ft.
 Melee: kukri +8 (1d3-1/18-20 plus black smear poison)
-Sneak: +2d6
-Spec Att: death throes, poison use,, soul harvest
+Spec Att: death throes, poison use, sneak attack +2d6, soul harvest
 :::
 
 ::: statblock

@@ -24,7 +24,7 @@ reflex = "+21"
 will = "+25"
 melee = "+5 conductive dancing keen rapier +23/+18 (1d6+12/15-20), touch +13 (1d8+10 plus paralyzing touch)"
 ranged = "ray +16 (ranged touch)"
-special_attacks = "abundant casting~arcane metamastery (2 spell slots)~archmage arcana (arcane surge)~hand of the apprentice (17/day)~inspire minions~marshal's order (advance)~metamagic mastery (7/day)~paralyzing touch (DC 30)~surge of inspiration~words of valor"
+special_attacks = "abundant casting~arcane metamastery (2 spell slots)~archmage arcana (arcane surge)~hand of the apprentice (17/day)~inspire minions~marshal's order (advance)~metamagic mastery (7/day)~mythic power (18/day, surge +1d10)~paralyzing touch (DC 30)~surge of inspiration~words of valor"
 special_qualities = "amazing initiative, arcane bond (rapier), divine source (Evil, Nobility [Leadership subdomain], Protection [Defense subdomain]), exceptional resources, permanent spells, recuperation"
 abilities = ["24", "22", "-", "39", "18", "31"]
 +++
@@ -59,23 +59,19 @@ Hit points: 379 (20d6+307)
 Fort: +23
 Ref: +21
 Will: +25
-Chan Res: +4
-Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, hard to kill, mythic saving throws, rejuvenation
+Defensive abilities: channel resistance +4, fortification (50%), _[freedom of movement](ref/spell/freedom-of-movement)_, hard to kill, mythic saving throws, rejuvenation, unstoppable
 Dr: 15/bludgeoning and magic
-Fortif: 50
 Immune: cold, electricity, [undead traits](ref/umr/undead-traits)
 Sr: 23
-Unstop: present
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., fly 40 ft. (average)
-M Power: 18/day, surge +1d10
 Melee: +5 [conductive](ref/magic-enh/conductive) [dancing](ref/magic-enh/dancing) [keen](ref/magic-enh/keen) rapier +23/+18 (1d6+12/15-20), touch +13 (1d8+10 plus paralyzing touch)
 Ranged: ray +16 (ranged touch)
-Spec Att: abundant casting, arcane metamastery (2 spell slots), archmage arcana (arcane surge), hand of the apprentice (17/day), inspire minions, marshal's order (advance), metamagic mastery (7/day), paralyzing touch (DC 30), surge of inspiration, words of valor
+Spec Att: abundant casting, arcane metamastery (2 spell slots), archmage arcana (arcane surge), hand of the apprentice (17/day), inspire minions, marshal's order (advance), metamagic mastery (7/day), mythic power (18/day, surge +1d10), paralyzing touch (DC 30), surge of inspiration, words of valor
 :::
 
 ::: statblock

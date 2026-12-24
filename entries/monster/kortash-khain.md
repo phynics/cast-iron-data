@@ -17,13 +17,13 @@ creature_type = "undead"
 size = "medium"
 alignment = "chaotic evil"
 ac = "39/22/34"
-hp = "391~2d8+5d8+5d6+10d6+308~22"
+hp = "391 (22 HD; 2d8+5d8+5d6+10d6+308)"
 fortitude = "+25"
 reflex = "+17"
 will = "+34"
 melee = "bite +12 (1d6+1 plus disease and paralysis), 2 claws +12 (1d4+1 plus paralysis), staff of power +14/+9/+4 (1d6+3)"
 ranged = "ray +17 (by spell/19-20)"
-special_attacks = "alter channel~the blood is the life (13/day)~death's kiss (2 rounds, 14/day)~disease~divine surge (inspired spell)~eldritch breach~enduring blessing (1 minute/level)~faith's reach~lore keeper~spell synthesis"
+special_attacks = "alter channel~channel negative energy (15/day, DC 22, 3d6)~death's kiss (2 rounds, 14/day)~disease~divine surge (inspired spell)~eldritch breach~enduring blessing (1 minute/level)~faith's reach~lore keeper~mythic power (15/day, surge +1d8)~paralysis (1d4+1 rounds, DC 21, elves are immune to this effect)~spell synthesis~the blood is the life (13/day)"
 special_qualities = "amazing initiative, aura, bloodline arcana (+1 caster level with necromancy spells), combined spells (5th), exceptional wealth, ghoulish apotheosis (+4 Charisma), mythic spellcasting, recuperation"
 abilities = ["13", "21", "-", "17", "32", "31"]
 +++
@@ -52,12 +52,11 @@ Armor class: 39
 Touch: 22
 Flat-footed: 34
 AC modifiers: +5 armor, +5 deflection, +5 Dex, +2 luck, +7 natural, +5 shield
-Hit points: 391 (2d8+5d8+5d6+10d6+308\~22)
+Hit points: 391 (22 HD; 2d8+5d8+5d6+10d6+308)
 Fort: +25
 Ref: +17
 Will: +34
-Chan Res: +2
-Defensive abilities: _contingencies_, hard to kill, _[mind blank](ref/spell/mind-blank)_, mythic saving throws
+Defensive abilities: channel resistance +2, _contingencies_, hard to kill, _[mind blank](ref/spell/mind-blank)_, mythic saving throws
 Immune: [undead traits](ref/umr/undead-traits)
 :::
 
@@ -65,12 +64,9 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 30 ft.
-Ch N En: 15/day, DC 22, 3d6
-M Power: 15/day, surge +1d8
 Melee: bite +12 (1d6+1 plus disease and paralysis), 2 claws +12 (1d4+1 plus paralysis), staff of power +14/+9/+4 (1d6+3)
-Paralysis: 1d4+1 rounds, DC 21, elves are immune to this effect
 Ranged: ray +17 (by spell/19-20)
-Spec Att: alter channel, the blood is the life (13/day), death's kiss (2 rounds, 14/day), disease, divine surge (inspired spell), eldritch breach, enduring blessing (1 minute/level), faith's reach, lore keeper, spell synthesis
+Spec Att: alter channel, channel negative energy (15/day, DC 22, 3d6), death's kiss (2 rounds, 14/day), disease, divine surge (inspired spell), eldritch breach, enduring blessing (1 minute/level), faith's reach, lore keeper, mythic power (15/day, surge +1d8), paralysis (1d4+1 rounds, DC 21, elves are immune to this effect), spell synthesis, the blood is the life (13/day)
 :::
 
 ::: statblock

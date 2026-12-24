@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+16"
 will = "+15"
 melee = "bite +23 (1d6+7), 2 claws +23 (1d4+7 plus 1d4 Cha damage)"
-special_attacks = "create bloody bones"
+special_attacks = "create bloody bones~sneak attack +3d6"
 special_qualities = "bloody bones mastery, hidden terror"
 abilities = ["24", "23", "24", "18", "21", "21"]
 +++
@@ -63,11 +63,9 @@ Sr: 25
 ### Offense
 
 ::: statblock
-Speed: 40 ft.
+Speed: 40 ft.; _[air walk](ref/spell/air-walk)_
 Melee: bite +23 (1d6+7), 2 claws +23 (1d4+7 plus 1d4 Cha damage)
-Sneak: +3d6
-Sp Extra: _[air walk](ref/spell/air-walk)_
-Spec Att: create bloody bones
+Spec Att: create bloody bones, sneak attack +3d6
 :::
 
 ::: statblock

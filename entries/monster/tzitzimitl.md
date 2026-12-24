@@ -18,13 +18,13 @@ creature_type = "undead"
 size = "gargantuan"
 alignment = "neutral evil"
 ac = "35/11/30"
-hp = "319~22d8+220"
+hp = "319 (22d8+220); fast healing 15"
 fortitude = "+17"
 reflex = "+14"
 will = "+19"
 melee = "bite +26 (2d8+14 plus 3d6 electricity and energy drain), 2 claws +27 (2d6+14/19-20 plus 3d6 electricity)"
 ranged = "eye beam +17 touch (10d6 electricity and 10d6 force)"
-special_attacks = "eclipse"
+special_attacks = "eclipse~energy drain (2 levels, DC 31)"
 abilities = ["39", "21", "-", "20", "23", "30"]
 +++
 
@@ -49,14 +49,12 @@ Armor class: 35
 Touch: 11
 Flat-footed: 30
 AC modifiers: +5 Dex, +24 natural, -4 size
-Hit points: 319 (22d8+220)
+Hit points: 319 (22d8+220); [fast healing](ref/umr/fast-healing) 15
 Fort: +17
 Ref: +14
 Will: +19
-Chan Res: +4
-Defensive abilities: light to dark
+Defensive abilities: channel resistance +4, light to dark
 Dr: 15/bludgeoning and good
-Fh: 15
 Immune: cold, electricity, [undead traits](ref/umr/undead-traits)
 Resist: fire 15
 Sr: 30
@@ -66,12 +64,11 @@ Sr: 30
 
 ::: statblock
 Speed: 50 ft., fly 60 ft. (good)
-E Drain: 2 levels, DC 31
 Melee: bite +26 (2d8+14 plus 3d6 electricity and energy drain), 2 claws +27 (2d6+14/19-20 plus 3d6 electricity)
 Ranged: eye beam +17 touch (10d6 electricity and 10d6 force)
 Reach: 20
 Space: 20
-Spec Att: eclipse
+Spec Att: eclipse, energy drain (2 levels, DC 31)
 :::
 
 ::: statblock

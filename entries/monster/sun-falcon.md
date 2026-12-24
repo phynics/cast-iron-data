@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+8"
 will = "+6"
 melee = "2 talons +11 (1d3 plus 1d6 fire and burn)"
-special_attacks = "blinding flash"
+special_attacks = "blinding flash~breath weapon (30-ft. line, 3d6 fire, Reflex DC 14 half, usable every 1d4 rounds)~burn (1d6 fire, DC 14)"
 abilities = ["10", "17", "12", "5", "14", "15"]
 +++
 
@@ -57,19 +57,17 @@ Fort: +6
 Ref: +8
 Will: +6
 Immune: fire
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft., fly 60 ft. (good)
-Br Weap: 30-ft. line, 3d6 fire, Reflex DC 14 half, usable every 1d4 rounds
-Burn: 1d6 fire, DC 14
 Melee: 2 talons +11 (1d3 plus 1d6 fire and burn)
 Reach: 0
 Space: 2-1/2
-Spec Att: blinding flash
+Spec Att: blinding flash, breath weapon (30-ft. line, 3d6 fire, Reflex DC 14 half, usable every 1d4 rounds), burn (1d6 fire, DC 14)
 :::
 
 ### Statistics

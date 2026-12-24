@@ -60,8 +60,7 @@ Will: +14
 Defensive abilities: adaptive defense programming, dense structure, [hardness](ref/umr/hardness) 15, resilient
 Immune: [construct traits](ref/umr/construct-traits)
 Resist: electricity 30, fire 30
-Vulner: electricity
-Weaknesses: overclocked targeting, vulnerable to critical hits
+Weaknesses: overclocked targeting, vulnerable to critical hits, vulnerable to electricity
 :::
 
 ### Offense

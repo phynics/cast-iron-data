@@ -18,12 +18,12 @@ subtypes = ["evil", "extraplanar", "kyton", "lawful"]
 size = "large"
 alignment = "lawful evil"
 ac = "26/13/22"
-hp = "147~14d10+70"
+hp = "147 (14d10+70); regeneration 5 (good weapons and spells, silver weapons)"
 fortitude = "+14"
 reflex = "+9"
 will = "+17"
 melee = "4 claws +20 (1d8+7/19-20 plus bleed)"
-special_attacks = "poison~surgical strikes~unnerving gaze (30 ft.; DC 22)"
+special_attacks = "bleed (1d6)~poison~rend (2 claws, 1d8+7)~surgical strikes~unnerving gaze (30 ft.; DC 22)"
 abilities = ["24", "17", "21", "15", "22", "20"]
 +++
 
@@ -49,13 +49,12 @@ Armor class: 26
 Touch: 13
 Flat-footed: 22
 AC modifiers: +3 Dex, +1 dodge, +13 natural, -1 size
-Hit points: 147 (14d10+70)
+Hit points: 147 (14d10+70); [regeneration](ref/umr/regeneration) 5 (good weapons and spells, silver weapons)
 Fort: +14
 Ref: +9
 Will: +17
 Dr: 10/silver or good
 Immune: cold
-Regen: 5 (good weapons and spells, silver weapons)
 Sr: 23
 :::
 
@@ -63,12 +62,10 @@ Sr: 23
 
 ::: statblock
 Speed: 40 ft.
-Bleed: 1d6
 Melee: 4 claws +20 (1d8+7/19-20 plus bleed)
 Reach: 10
-Rend: 2 claws, 1d8+7
 Space: 10
-Spec Att: poison, surgical strikes, unnerving gaze (30 ft.; DC 22)
+Spec Att: bleed (1d6), poison, rend (2 claws, 1d8+7), surgical strikes, unnerving gaze (30 ft.; DC 22)
 :::
 
 ::: statblock

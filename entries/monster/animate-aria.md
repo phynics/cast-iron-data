@@ -53,11 +53,9 @@ Hit points: 107 (14d10+30)
 Fort: +4
 Ref: +8
 Will: +4
-Amorph: present
-Defensive abilities: natural invisibility
+Defensive abilities: amorphous, natural invisibility
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: sonic
-Weaknesses: dissonance
+Weaknesses: dissonance, vulnerable to sonic
 :::
 
 ### Offense

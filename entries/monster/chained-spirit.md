@@ -22,7 +22,7 @@ subtypes = ["incorporeal"]
 size = "medium"
 alignment = "lawful evil"
 ac = "30/30/26"
-hp = "200~16d8+128"
+hp = "200 (16d8+128); fast healing 20"
 fortitude = "+13"
 reflex = "+11"
 will = "+17"
@@ -54,14 +54,12 @@ Armor class: 30
 Touch: 30
 Flat-footed: 26
 AC modifiers: +8 deflection, +4 Dex, +8 profane
-Hit points: 200 (16d8+128)
+Hit points: 200 (16d8+128); [fast healing](ref/umr/fast-healing) 20
 Fort: +13
 Ref: +11
 Will: +17
-Defensive abilities: spirit anchor
-Fh: 20
+Defensive abilities: incorporeal, spirit anchor
 Immune: positive energy, [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense

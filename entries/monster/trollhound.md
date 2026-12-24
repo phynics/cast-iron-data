@@ -21,7 +21,7 @@ creature_type = "magical beast"
 size = "medium"
 alignment = "neutral"
 ac = "15/11/14"
-hp = "30~4d10+8"
+hp = "30 (4d10+8); regeneration 3 (acid or fire)"
 fortitude = "+6"
 reflex = "+5"
 will = "+1"
@@ -50,11 +50,10 @@ Armor class: 15
 Touch: 11
 Flat-footed: 14
 AC modifiers: +1 Dex, +4 natural
-Hit points: 30 (4d10+8)
+Hit points: 30 (4d10+8); [regeneration](ref/umr/regeneration) 3 (acid or fire)
 Fort: +6
 Ref: +5
 Will: +1
-Regen: 3 (acid or fire)
 :::
 
 ### Offense

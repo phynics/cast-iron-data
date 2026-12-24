@@ -24,6 +24,7 @@ reflex = "+15"
 will = "+21"
 melee = "+1 flaming burst keen longsword +25/+20/+15/+10 (1d8+8/17-20 plus 1d6 fire and burn)"
 ranged = "lava blast +24 (16d6 fire plus burn and entrap)"
+special_attacks = "entrap (DC 26, instantaneous, hardness 8, hp 30)~burn (2d6, DC 26)~trample (1d8+7, DC 24)"
 special_qualities = "heat stone, obsidian blade"
 abilities = ["20", "21", "24", "15", "18", "23"]
 +++
@@ -59,18 +60,16 @@ Dr: 10/cold iron and evil
 Immune: electricity, fire, petrification
 Resist: cold 10
 Sr: 28
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., fly 60 ft. (good)
-Burn: 2d6, DC 26
-Entrap: DC 26, instantaneous, [hardness](ref/umr/hardness) 8, hp 30
+Spec Att: entrap (DC 26, instantaneous, [hardness](ref/umr/hardness) 8, hp 30), burn (2d6, DC 26), trample (1d8+7, DC 24)
 Melee: +1 [flaming burst](ref/magic-enh/flaming-burst) [keen](ref/magic-enh/keen) longsword +25/+20/+15/+10 (1d8+8/17-20 plus 1d6 fire and burn)
 Ranged: lava blast +24 (16d6 fire plus burn and entrap)
-Trample: 1d8+7, DC 24
 :::
 
 ::: statblock

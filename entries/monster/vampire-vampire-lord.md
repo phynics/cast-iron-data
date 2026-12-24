@@ -19,12 +19,12 @@ subtypes = ["augmented humanoid", "elf", "human"]
 size = "medium"
 alignment = "neutral evil"
 ac = "28/14/25"
-hp = "150~14d8+84"
+hp = "150 (14d8+84); fast healing 5"
 fortitude = "+16"
 reflex = "+10"
 will = "+13; +2 vs. enchantments"
 melee = "+1 frost longsword +20/+15 (1d8+11/17-20 plus 2d6), slam +13 (1d4+8 plus energy drain)"
-special_attacks = "blood drain~children of the night~create spawn~dominate (DC 22)~greater spell combat~improved spell combat~spell combat (-2 attack, +2 concentration, double bonus)~spellstrike"
+special_attacks = "blood drain~children of the night~create spawn~dominate (DC 22)~energy drain (2 levels, DC 22)~greater spell combat~improved spell combat~spell combat (-2 attack, +2 concentration, double bonus)~spellstrike"
 special_qualities = "arcane pool (11 points, +4), change shape (dire bat or wolf; beast shape II), elf blood, fighter training (fighter level 7), gaseous form, heavy armor proficiency, improved spell recall, knowledge pool, magus arcana (accurate strike, concentrate, spell shield, spellbreaker) medium armor proficiency, shadowless, spider climb"
 abilities = ["26", "14", "-", "18", "15", "20"]
 +++
@@ -50,13 +50,12 @@ Armor class: 28
 Touch: 14
 Flat-footed: 25
 AC modifiers: +7 armor, +1 deflection, +2 Dex, +1 dodge, +7 natural
-Hit points: 150 (14d8+84)
+Hit points: 150 (14d8+84); [fast healing](ref/umr/fast-healing) 5
 Fort: +16
 Ref: +10
 Will: +13; +2 vs. enchantments
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 10/magic and silver
-Fh: 5
 Immune: sleep, [undead traits](ref/umr/undead-traits)
 Resist: cold 10, electricity 10
 Weaknesses: vampire weaknesses
@@ -66,9 +65,8 @@ Weaknesses: vampire weaknesses
 
 ::: statblock
 Speed: 20 ft.
-E Drain: 2 levels, DC 22
 Melee: +1 frost longsword +20/+15 (1d8+11/17-20 plus 2d6), slam +13 (1d4+8 plus energy drain)
-Spec Att: blood drain, children of the night, create spawn, dominate (DC 22), greater spell combat, improved spell combat, spell combat (-2 attack, +2 concentration, double bonus), spellstrike
+Spec Att: blood drain, children of the night, create spawn, dominate (DC 22), energy drain (2 levels, DC 22), greater spell combat, improved spell combat, spell combat (-2 attack, +2 concentration, double bonus), spellstrike
 :::
 
 ::: statblock

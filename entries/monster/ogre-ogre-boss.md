@@ -19,7 +19,7 @@ subtypes = ["giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "21/7/21"
-hp = "76~4d8+4d10+36~8"
+hp = "76 (8 HD; 4d8+4d10+36)"
 fortitude = "+12"
 reflex = "+0"
 will = "+5 (+1 vs. fear)"
@@ -53,7 +53,7 @@ Armor class: 21
 Touch: 7
 Flat-footed: 21
 AC modifiers: +9 armor, -2 Dex, +5 natural, -1 size
-Hit points: 76 (4d8+4d10+36\~8)
+Hit points: 76 (8 HD; 4d8+4d10+36)
 Fort: +12
 Ref: +0
 Will: +5 (+1 vs. fear)

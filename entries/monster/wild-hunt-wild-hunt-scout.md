@@ -25,7 +25,7 @@ reflex = "+23"
 will = "+21"
 melee = "force scimitar +18/+13/+8 touch (1d6+5 force/15-20)"
 ranged = "crystal +21 touch (3d6 force plus blindness)"
-special_attacks = "wild gaze (DC 27)"
+special_attacks = "sneak attack +4d6~wild gaze (DC 27)"
 special_qualities = "planar acclimation, wild hunt link"
 abilities = ["20", "29", "22", "17", "24", "21"]
 +++
@@ -68,8 +68,7 @@ Resist: electricity 10, fire 10
 Speed: 50 ft.
 Melee: force scimitar +18/+13/+8 touch (1d6+5 force/15-20)
 Ranged: crystal +21 touch (3d6 force plus blindness)
-Sneak: +4d6
-Spec Att: wild gaze (DC 27)
+Spec Att: sneak attack +4d6, wild gaze (DC 27)
 :::
 
 ::: statblock

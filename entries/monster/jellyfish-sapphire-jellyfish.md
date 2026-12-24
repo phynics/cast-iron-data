@@ -56,7 +56,7 @@ Hit points: 138 (12d8+84)
 Fort: +15
 Ref: +8
 Will: +5
-Amorph: present
+Defensive abilities: amorphous
 Dr: 10/piercing or slashing
 Immune: electricity, mind-affecting effects
 :::

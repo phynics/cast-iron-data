@@ -25,6 +25,7 @@ reflex = "+5"
 will = "+1"
 melee = "short sword +3 (1d4+1/19-20)"
 ranged = "dart +5 (1d3+1) or net +5 (special)"
+special_attacks = "favored enemy (vermin +2)"
 special_qualities = "swamp stride, track, wild empathy"
 abilities = ["12", "17", "13", "12", "12", "8"]
 +++
@@ -63,7 +64,7 @@ Will: +1
 
 ::: statblock
 Speed: 30 ft., climb 20 ft.
-Fav En: vermin +2
+Spec Att: favored enemy (vermin +2)
 Melee: short sword +3 (1d4+1/19-20)
 Ranged: dart +5 (1d3+1) or net +5 (special)
 :::

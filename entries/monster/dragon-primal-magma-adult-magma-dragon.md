@@ -24,6 +24,7 @@ fortitude = "+16"
 reflex = "+10"
 will = "+15"
 melee = "bite +22 (2d6+12/19-20 plus 6 fire), 2 claws +22 (1d8+8/19-20), tail slap +17 (1d8+12), 2 wings +17 (1d6+4)"
+special_attacks = "breath weapon (40-ft. cone, 12d6 fire, DC 22)"
 special_qualities = "superheated"
 abilities = ["27", "12", "21", "18", "18", "17"]
 +++
@@ -55,14 +56,14 @@ Will: +15
 Dr: 5/magic
 Immune: fire, paralysis, sleep
 Sr: 23
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., fly 200 ft. (poor)
-Br Weap: 40-ft. cone, 12d6 fire, DC 22
+Spec Att: breath weapon (40-ft. cone, 12d6 fire, DC 22)
 Melee: bite +22 (2d6+12/19-20 plus 6 fire), 2 claws +22 (1d8+8/19-20), tail slap +17 (1d8+12), 2 wings +17 (1d6+4)
 Reach: 5
 Reach P: 10 ft. with bite

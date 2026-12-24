@@ -24,6 +24,7 @@ fortitude = "+0"
 reflex = "+4"
 will = "+0"
 melee = "slam +1 (1d3-2 plus burn)"
+special_attacks = "burn (1d6 fire, DC 10)"
 special_qualities = "difficult to create, swift reflexes, winding"
 abilities = ["6", "14", "-", "-", "11", "1"]
 +++
@@ -55,14 +56,14 @@ Ref: +4
 Will: +0
 Dr: 10/adamantine
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Burn: 1d6 fire, DC 10
+Spec Att: burn (1d6 fire, DC 10)
 Melee: slam +1 (1d3-2 plus burn)
 Reach: 0
 Space: 2-1/2

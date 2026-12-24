@@ -24,6 +24,7 @@ fortitude = "+13"
 reflex = "+13"
 will = "+7"
 melee = "bite +19 (4d6+8/19-20 plus grab), tail slap +14 (2d8+4)"
+special_attacks = "swallow whole (3d6+12 bludgeoning damage, AC 16, 13 hp)"
 special_qualities = "water travel"
 abilities = ["26", "16", "21", "4", "13", "11"]
 +++
@@ -67,7 +68,7 @@ Melee: bite +19 (4d6+8/19-20 plus [grab](ref/umr/grab)), tail slap +14 (2d8+4)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 15
-Swallow: 3d6+12 bludgeoning damage, AC 16, 13 hp
+Spec Att: swallow whole (3d6+12 bludgeoning damage, AC 16, 13 hp)
 :::
 
 ### Statistics

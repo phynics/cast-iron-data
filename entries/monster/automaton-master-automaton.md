@@ -19,12 +19,12 @@ subtypes = ["automaton", "extraplanar"]
 size = "huge"
 alignment = "lawful neutral"
 ac = "38/20/34"
-hp = "377~25d10+240"
+hp = "377 (25d10+240); fast healing 20"
 fortitude = "+16"
 reflex = "+19"
 will = "+23"
 melee = "2 arcane hooks +33 (4d10+18/19-20)"
-special_attacks = "energy beam (90-ft. line or 60-ft. cone, DC 30, 20d6, usable every 1d3 rounds)"
+special_attacks = "energy beam (90-ft. line or 60-ft. cone, DC 30, 20d6, usable every 1d3 rounds)~rend (2 arcane hooks, 4d10+18)"
 abilities = ["28", "16", "-", "20", "21", "27"]
 +++
 
@@ -50,12 +50,11 @@ Armor class: 38
 Touch: 20
 Flat-footed: 34
 AC modifiers: +3 Dex, +1 dodge, +8 insight, +18 natural, -2 size
-Hit points: 377 (25d10+240)
+Hit points: 377 (25d10+240); [fast healing](ref/umr/fast-healing) 20
 Fort: +16
 Ref: +19
 Will: +23
 Defensive abilities: powerful core, reconstruction
-Fh: 20
 Immune: [construct traits](ref/umr/construct-traits), electricity
 Resist: cold 30, sonic 30
 Sr: 31
@@ -68,9 +67,8 @@ Weaknesses: vulnerable mind
 Speed: 60 ft., climb 30 ft., fly 60 ft. (average)
 Melee: 2 arcane hooks +33 (4d10+18/19-20)
 Reach: 15
-Rend: 2 arcane hooks, 4d10+18
 Space: 15
-Spec Att: energy beam (90-ft. line or 60-ft. cone, DC 30, 20d6, usable every 1d3 rounds)
+Spec Att: energy beam (90-ft. line or 60-ft. cone, DC 30, 20d6, usable every 1d3 rounds), rend (2 arcane hooks, 4d10+18)
 :::
 
 ::: statblock

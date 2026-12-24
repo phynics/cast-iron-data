@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+17"
 will = "+15"
 melee = "bite +22 (1d8+5 plus weakness), gore +22 (2d4+5), 4 talons +22 (1d6+5)"
-special_attacks = "ravage flesh"
+special_attacks = "rake (2 talons, 1d6+5)~ravage flesh"
 abilities = ["21", "24", "25", "18", "20", "21"]
 +++
 
@@ -65,8 +65,7 @@ Sr: 25
 ::: statblock
 Speed: 50 ft., burrow 20 ft., climb 40 ft.
 Melee: bite +22 (1d8+5 plus weakness), gore +22 (2d4+5), 4 talons +22 (1d6+5)
-Rake: 2 talons, 1d6+5
-Spec Att: ravage flesh
+Spec Att: rake (2 talons, 1d6+5), ravage flesh
 :::
 
 ::: statblock

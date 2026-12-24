@@ -19,12 +19,12 @@ subtypes = ["giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "24/14/20"
-hp = "102~6d8+2d10+64~8"
+hp = "102 (8 HD; 6d8+2d10+64); regeneration 5 (acid or fire)"
 fortitude = "+17"
 reflex = "+10"
 will = "+3"
 melee = "bite +12 (1d8+6), 2 claws +12 (1d6+6)"
-special_attacks = "combat style (natural weapon)"
+special_attacks = "combat style (natural weapon)~favored enemy (humans +2)~rend (2 claws, 1d6+9)"
 special_qualities = "track +1, wild empathy -1"
 abilities = ["23", "18", "27", "6", "11", "4"]
 +++
@@ -50,23 +50,20 @@ Armor class: 24
 Touch: 14
 Flat-footed: 20
 AC modifiers: +5 armor, +1 deflection, +4 Dex, +5 natural, -1 size
-Hit points: 102 (6d8+2d10+64\~8)
+Hit points: 102 (8 HD; 6d8+2d10+64); [regeneration](ref/umr/regeneration) 5 (acid or fire)
 Fort: +17
 Ref: +10
 Will: +3
-Regen: 5 (acid or fire)
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Fav En: humans +2
 Melee: bite +12 (1d8+6), 2 claws +12 (1d6+6)
 Reach: 10
-Rend: 2 claws, 1d6+9
 Space: 10
-Spec Att: combat style (natural weapon)
+Spec Att: combat style (natural weapon), favored enemy (humans +2), rend (2 claws, 1d6+9)
 :::
 
 ### Statistics

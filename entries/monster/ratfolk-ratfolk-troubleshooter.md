@@ -25,7 +25,7 @@ reflex = "+10"
 will = "+4"
 melee = "mwk rapier +10 (1d4/18-20)"
 ranged = "hand crossbow +9 (1d3/19-20)"
-special_attacks = "swarming"
+special_attacks = "sneak attack +3d6~swarming"
 special_qualities = "rogue talents (fast stealth, quick disable, trap spotter), trapfinding +3"
 abilities = ["11", "18", "14", "12", "12", "8"]
 +++
@@ -58,9 +58,7 @@ Hit points: 42 (6d8+12)
 Fort: +5
 Ref: +10
 Will: +4
-Evasion: present
-Trap S: +2
-Uncanny dodge: present
+Defensive abilities: evasion, trap sense +2, uncanny dodge
 :::
 
 ### Offense
@@ -69,8 +67,7 @@ Uncanny dodge: present
 Speed: 20 ft.
 Melee: mwk rapier +10 (1d4/18-20)
 Ranged: hand crossbow +9 (1d3/19-20)
-Sneak: +3d6
-Spec Att: swarming
+Spec Att: sneak attack +3d6, swarming
 :::
 
 ### Tactics

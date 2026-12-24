@@ -27,7 +27,7 @@ fortitude = "+9"
 reflex = "+8"
 will = "+12"
 melee = "bite +17 (1d8+8/19-20/×3), 4 tentacles +16 (1d6+4 plus grab)"
-special_attacks = "devastation"
+special_attacks = "blood drain (1d4 Con)~devastation"
 abilities = ["26", "15", "21", "17", "17", "20"]
 +++
 
@@ -70,11 +70,10 @@ Sr: 21
 
 ::: statblock
 Speed: 30 ft., climb 30 ft.
-B Drain: 1d4 Con
 Melee: bite +17 (1d8+8/19-20/×3), 4 tentacles +16 (1d6+4 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: devastation
+Spec Att: blood drain (1d4 Con), devastation
 :::
 
 ### Statistics

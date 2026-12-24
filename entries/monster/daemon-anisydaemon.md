@@ -24,7 +24,7 @@ fortitude = "+15"
 reflex = "+11"
 will = "+14"
 melee = "2 claws +23 (1d8+9), 2 bites +23 (2d6+9 plus bleed)"
-special_attacks = "devour soul~shadow possession"
+special_attacks = "bleed (1d4 Wisdom)~devour soul~shadow possession"
 special_qualities = "compression, hide in plain sight"
 abilities = ["28", "19", "22", "17", "16", "21"]
 +++
@@ -68,9 +68,8 @@ Weaknesses: sunlight weakness
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1d4 Wisdom
 Melee: 2 claws +23 (1d8+9), 2 bites +23 (2d6+9 plus bleed)
-Spec Att: devour soul, shadow possession
+Spec Att: bleed (1d4 Wisdom), devour soul, shadow possession
 :::
 
 ::: statblock

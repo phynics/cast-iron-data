@@ -55,7 +55,7 @@ Ref: +1
 Will: +1
 Dr: 5/slashing
 Immune: [ooze traits](ref/umr/ooze-traits)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense

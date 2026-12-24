@@ -55,9 +55,8 @@ Hit points: 52 (7d8+21)
 Fort: +5
 Ref: +7
 Will: +6
-Defensive abilities: rejuvenation
+Defensive abilities: incorporeal, rejuvenation
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense

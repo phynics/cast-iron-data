@@ -27,7 +27,7 @@ reflex = "+9"
 will = "+10"
 melee = "2 slams +29 (3d6+15) or stomp +29 (6d6+22 plus pinning stomp)"
 ranged = "rock +15 (3d6+22)"
-special_attacks = "mythic quickening~pinning stomp"
+special_attacks = "mythic power (4/day, surge +1d8)~mythic quickening~pinning stomp~rock throwing (120 ft.)"
 special_qualities = "alternate form, create rocks, mythic creation, mythic resilience"
 abilities = ["40", "13", "-", "10", "15", "13"]
 +++
@@ -62,24 +62,20 @@ Hit points: 199 (18d10+100)
 Fort: +6
 Ref: +9
 Will: +10
-Block At: present
+Defensive abilities: block attacks, fortification (50%)
 Dr: 10/epic
-Fortif: 50
 Immune: [construct traits](ref/umr/construct-traits)
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 50 ft.
-M Power: 4/day, surge +1d8
+Speed: 50 ft.; earth glide
 Melee: 2 slams +29 (3d6+15) or stomp +29 (6d6+22 plus pinning stomp)
 Ranged: rock +15 (3d6+22)
 Reach: 20
-Rock Th: 120 ft.
-Sp Extra: earth glide
 Space: 20
-Spec Att: mythic quickening, pinning stomp
+Spec Att: mythic power (4/day, surge +1d8), mythic quickening, pinning stomp, rock throwing (120 ft.)
 :::
 
 ::: statblock

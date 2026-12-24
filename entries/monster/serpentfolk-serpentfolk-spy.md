@@ -18,12 +18,13 @@ creature_type = "monstrous humanoid"
 size = "medium"
 alignment = "neutral evil"
 ac = "19/16/13"
-hp = "56~5d10+1d8+25~6"
+hp = "56 (6 HD; 5d10+1d8+25)"
 fortitude = "+7"
 reflex = "+12"
 will = "+5"
 melee = "+1 short sword +12 (1d6+2/19-20), bite +6 (1d6 plus poison) or mwk dagger +12 (1d4+1/19-20), bite +6 (1d6 plus poison)"
 ranged = "mwk hand crossbow +12 (1d4/19-20 plus black adder venom)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "trapfinding +1"
 abilities = ["12", "23", "19", "18", "13", "20"]
 +++
@@ -48,7 +49,7 @@ Armor class: 19
 Touch: 16
 Flat-footed: 13
 AC modifiers: +6 Dex, +3 natural
-Hit points: 56 (5d10+1d8+25\~6)
+Hit points: 56 (6 HD; 5d10+1d8+25)
 Fort: +7
 Ref: +12
 Will: +5
@@ -62,7 +63,7 @@ Sr: 16
 Speed: 30 ft.
 Melee: +1 short sword +12 (1d6+2/19-20), bite +6 (1d6 plus poison) or mwk dagger +12 (1d4+1/19-20), bite +6 (1d6 plus poison)
 Ranged: mwk hand crossbow +12 (1d4/19-20 plus black adder venom)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ::: statblock

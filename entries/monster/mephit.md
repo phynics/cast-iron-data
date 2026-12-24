@@ -19,11 +19,12 @@ subtypes = ["varies"]
 size = "small"
 alignment = "neutral"
 ac = "17/14/14"
-hp = "19~3d10+3"
+hp = "19 (3d10+3); fast healing 2"
 fortitude = "+2"
 reflex = "+5"
 will = "+3"
 melee = "2 claws +5 (1d3+1)"
+special_attacks = "breath weapon (15-foot cone, effect based on type, Reflex DC 13 for half)"
 abilities = ["13", "15", "12", "6", "11", "14"]
 +++
 
@@ -48,19 +49,18 @@ Armor class: 17
 Touch: 14
 Flat-footed: 14
 AC modifiers: +2 Dex, +1 dodge, +3 natural, +1 size
-Hit points: 19 (3d10+3)
+Hit points: 19 (3d10+3); [fast healing](ref/umr/fast-healing) 2
 Fort: +2
 Ref: +5
 Will: +3
 Dr: 5/magic
-Fh: 2
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., fly 40 ft. (average)
-Br Weap: 15-foot cone, effect based on type, Reflex DC 13 for half
+Spec Att: breath weapon (15-foot cone, effect based on type, Reflex DC 13 for half)
 Melee: 2 claws +5 (1d3+1)
 :::
 

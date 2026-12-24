@@ -58,7 +58,7 @@ Ref: +12
 Will: +14
 Immune: blind, dazzled, fire
 Resist: cold 30, electricity 30
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense

@@ -19,13 +19,13 @@ subtypes = ["aquatic", "behemoth", "water"]
 size = "colossal"
 alignment = "neutral"
 ac = "37/1/37"
-hp = "391 (29d10+232); regeneration 20"
+hp = "391 (29d10+232); regeneration 20; regeneration 20"
 fortitude = "+24"
 reflex = "+17"
 will = "+14"
 melee = "bite +39 (6d6+18/19-20 plus grab), 2 claws +39 (3d6+18), tail slap +34 (4d6+9 plus trip)"
 ranged = "water jet +20 (4d8+18/19-20 plus stun and push)"
-special_attacks = "ruinous"
+special_attacks = "capsize (DC 25)~fast swallow~push (water jet, 20 ft.)~rend (2 claws, 3d6+18)~ruinous~swallow whole (4d6+27 bludgeoning, AC 28, 39 hp)"
 special_qualities = "amphibious"
 abilities = ["47", "8", "27", "3", "16", "14"]
 +++
@@ -53,32 +53,26 @@ Armor class: 37
 Touch: 1
 Flat-footed: 37
 AC modifiers: -1 Dex, +36 natural, -8 size
-Hit points: 391 (29d10+232); regeneration 20
+Hit points: 391 (29d10+232); regeneration 20; [regeneration](ref/umr/regeneration) 20
 Fort: +24
 Ref: +17
 Will: +14
 Dr: 15/epic
 Immune: ability damage, aging, bleed, cold, disease, energy drain, fire, mind-affecting effects, negative levels, paralysis, permanent wounds, petrification, poison, polymorph
-Regen: 20
 Sr: 31
-Unstop: present
-Vulner: [miracles](ref/spell/miracle) and [wishes](ref/spell/wish)
+Defensive abilities: unstoppable
+Weaknesses: vulnerable to [miracles](ref/spell/miracle) and [wishes](ref/spell/wish)
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft., swim 200 ft.
-Capsize: 25
-F Swallow: present
 Melee: bite +39 (6d6+18/19-20 plus [grab](ref/umr/grab)), 2 claws +39 (3d6+18), tail slap +34 (4d6+9 plus [trip](ref/umr/trip))
-Push: water jet, 20 ft.
 Ranged: water jet +20 (4d8+18/19-20 plus stun and push)
 Reach: 20
-Rend: 2 claws, 3d6+18
 Space: 30
-Spec Att: ruinous
-Swallow: 4d6+27 bludgeoning, AC 28, 39 hp
+Spec Att: capsize (DC 25), fast swallow, push (water jet, 20 ft.), rend (2 claws, 3d6+18), ruinous, swallow whole (4d6+27 bludgeoning, AC 28, 39 hp)
 :::
 
 ::: statblock

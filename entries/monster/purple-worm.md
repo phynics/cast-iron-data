@@ -23,6 +23,7 @@ fortitude = "+17"
 reflex = "+8"
 will = "+4"
 melee = "bite +25 (4d8+12/19-20 plus grab), sting +25 (2d8+12 plus poison)"
+special_attacks = "swallow whole (4d8+18 bludgeoning damage, AC 21, 20 hp)"
 abilities = ["35", "6", "25", "1", "8", "8"]
 +++
 
@@ -61,7 +62,7 @@ Speed: 20 ft., burrow 20 ft., swim 10 ft.
 Melee: bite +25 (4d8+12/19-20 plus [grab](ref/umr/grab)), sting +25 (2d8+12 plus poison)
 Reach: 15
 Space: 20
-Swallow: 4d8+18 bludgeoning damage, AC 21, 20 hp
+Spec Att: swallow whole (4d8+18 bludgeoning damage, AC 21, 20 hp)
 :::
 
 ### Statistics

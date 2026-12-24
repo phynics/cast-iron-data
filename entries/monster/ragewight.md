@@ -24,7 +24,7 @@ reflex = "+5"
 will = "+10; +4 morale bonus vs. spells, supernatural abilities, and spell-like abilities"
 melee = "greatsword +12/+7 (2d6+6/17-20 plus energy drain), bite +7 (1d4+2 plus energy drain)"
 ranged = "javelin +10 (1d6+4)"
-special_attacks = "create spawn~rage powers (animal fury, intimidating glare, knockback, superstition, unexpected strike)"
+special_attacks = "create spawn~energy drain (1 level, DC 17)~rage powers (animal fury, intimidating glare, knockback, superstition, unexpected strike)"
 abilities = ["18", "14", "-", "11", "13", "17"]
 +++
 
@@ -59,10 +59,9 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 40 ft.
-E Drain: 1 level, DC 17
 Melee: greatsword +12/+7 (2d6+6/17-20 plus energy drain), bite +7 (1d4+2 plus energy drain)
 Ranged: javelin +10 (1d6+4)
-Spec Att: create spawn, rage powers ([animal fury](ref/ragepower/animal-fury), [intimidating glare](ref/ragepower/intimidating-glare), [knockback](ref/ragepower/knockback), [superstition](ref/ragepower/superstition), [unexpected strike](ref/ragepower/unexpected-strike))
+Spec Att: create spawn, energy drain (1 level, DC 17), rage powers ([animal fury](ref/ragepower/animal-fury), [intimidating glare](ref/ragepower/intimidating-glare), [knockback](ref/ragepower/knockback), [superstition](ref/ragepower/superstition), [unexpected strike](ref/ragepower/unexpected-strike))
 :::
 
 ### Tactics

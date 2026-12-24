@@ -56,8 +56,7 @@ Hit points: 199 (19d10+95)
 Fort: +11
 Ref: +21
 Will: +15
-Amorph: present
-Defensive abilities: vertigo's grace
+Defensive abilities: amorphous, vertigo's grace
 Dr: 10/good
 Immune: acid, bludgeoning, death effects, disease, poison
 Resist: cold 10, electricity 10, fire 10

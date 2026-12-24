@@ -23,7 +23,7 @@ fortitude = "+15"
 reflex = "+15"
 will = "+10"
 melee = "bite +25 (4d8+12 plus grab and poison), tail slap +20 (3d8+6)"
-special_attacks = "breath weapon~hypnotic sway~protean venom"
+special_attacks = "breath weapon~constrict (4d8+12)~hypnotic sway~protean venom"
 special_qualities = "hold breath"
 abilities = ["34", "17", "20", "13", "17", "20"]
 +++
@@ -62,9 +62,8 @@ Immune: electricity, poison
 
 ::: statblock
 Speed: 60 ft., swim 60 ft.
-Constrict: 4d8+12
 Melee: bite +25 (4d8+12 plus [grab](ref/umr/grab) and poison), tail slap +20 (3d8+6)
-Spec Att: breath weapon, hypnotic sway, protean venom
+Spec Att: breath weapon, constrict (4d8+12), hypnotic sway, protean venom
 :::
 
 ::: statblock

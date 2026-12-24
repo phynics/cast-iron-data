@@ -56,7 +56,7 @@ Fort: +9
 Ref: +17
 Will: +8
 Immune: cold
-Vulner: fire
+Weaknesses: vulnerability to fire
 :::
 
 ### Offense

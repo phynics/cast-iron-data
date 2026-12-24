@@ -18,7 +18,7 @@ subtypes = ["earth", "kami", "native"]
 size = "gargantuan"
 alignment = "neutral"
 ac = "34/14/26"
-hp = "348~24d10+216"
+hp = "348 (24d10+216); fast healing 20"
 fortitude = "+25"
 reflex = "+17"
 will = "+23"
@@ -50,12 +50,11 @@ Armor class: 34
 Touch: 14
 Flat-footed: 26
 AC modifiers: +7 Dex, +1 dodge, +20 natural, -4 size
-Hit points: 348 (24d10+216)
+Hit points: 348 (24d10+216); [fast healing](ref/umr/fast-healing) 20
 Fort: +25
 Ref: +17
 Will: +23
 Dr: 15/cold iron and bludgeoning
-Fh: 20
 Immune: bleed, mind-affecting effects, petrification, polymorph
 Resist: acid 10, electricity 10, fire 10
 Sr: 31
@@ -64,10 +63,9 @@ Sr: 31
 ### Offense
 
 ::: statblock
-Speed: 50 ft., burrow 40 ft.
+Speed: 50 ft., burrow 40 ft.; earth glide
 Melee: +5 quarterstaff +32/+27/+22/+17 (3d6+14), +5 quarterstaff +32 (3d6+9) or 2 slams +29 (2d10+9)
 Reach: 20
-Sp Extra: earth glide
 Space: 20
 :::
 

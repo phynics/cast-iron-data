@@ -19,13 +19,13 @@ subtypes = ["fire", "giant"]
 size = "large"
 alignment = "lawful evil"
 ac = "34/10/34"
-hp = "382~15d8+10d10+260~25"
+hp = "382 (25 HD; 15d8+10d10+260)"
 fortitude = "+26"
 reflex = "+10"
 will = "+14"
 melee = "+1 brilliant energy greatsword +36/+31/+26/+21 (3d6+22/17-20) or 2 slams +34 (1d8+14)"
 ranged = "rock +19 (1d8+21 plus 1d6 fire)"
-special_attacks = "combat style (two-handed weapon)~heated rock"
+special_attacks = "combat style (two-handed weapon)~favored enemy (animals +2, dragons +4, dwarves +4)~heated rock~rock throwing (120 ft.)"
 special_qualities = "favored terrain (mountain +4, underground +2), hunter's bond (companions), swift tracker, track +5, wild empathy +12, woodland stride"
 abilities = ["39", "7", "30", "13", "18", "14"]
 +++
@@ -51,27 +51,24 @@ Armor class: 34
 Touch: 10
 Flat-footed: 34
 AC modifiers: +11 armor, +3 deflection, -2 Dex, +13 natural, -1 size
-Hit points: 382 (15d8+10d10+260\~25)
+Hit points: 382 (25 HD; 15d8+10d10+260)
 Fort: +26
 Ref: +10
 Will: +14
-Evasion: present
+Defensive abilities: evasion, rock catching
 Immune: fire
-Rock Ct: present
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Fav En: animals +2, dragons +4, dwarves +4
 Melee: +1 brilliant energy greatsword +36/+31/+26/+21 (3d6+22/17-20) or 2 slams +34 (1d8+14)
 Ranged: rock +19 (1d8+21 plus 1d6 fire)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: combat style (two-handed weapon), heated rock
+Spec Att: combat style (two-handed weapon), favored enemy (animals +2, dragons +4, dwarves +4), heated rock, rock throwing (120 ft.)
 :::
 
 ::: statblock

@@ -19,12 +19,12 @@ subtypes = ["extraplanar"]
 size = "colossal"
 alignment = "neutral"
 ac = "34/4/32"
-hp = "310~20d10+200"
+hp = "310 (20d10+200); regeneration 5 (acid and fire)"
 fortitude = "+24"
 reflex = "+8"
 will = "+16"
 melee = "bite +24 (4d6+12/19-20 plus grab), 2 slams +24 (2d8+12), tail slap +19 (4d6+6)"
-special_attacks = "gulping tide"
+special_attacks = "fast swallow~gulping tide~swallow whole (4d6+18 damage, AC 25, 31 hp)"
 abilities = ["35", "14", "31", "6", "15", "14"]
 +++
 
@@ -51,13 +51,12 @@ Armor class: 34
 Touch: 4
 Flat-footed: 32
 AC modifiers: +2 Dex, +30 natural, -8 size
-Hit points: 310 (20d10+200)
+Hit points: 310 (20d10+200); [regeneration](ref/umr/regeneration) 5 (acid and fire)
 Fort: +24
 Ref: +8
 Will: +16
 Dr: 10/adamantine
 Immune: cold
-Regen: 5 (acid and fire)
 Resist: electricity 30, fire 30
 :::
 
@@ -65,12 +64,10 @@ Resist: electricity 30, fire 30
 
 ::: statblock
 Speed: fly 90 ft. (average)
-F Swallow: present
 Melee: bite +24 (4d6+12/19-20 plus [grab](ref/umr/grab)), 2 slams +24 (2d8+12), tail slap +19 (4d6+6)
 Reach: 30
 Space: 30
-Spec Att: gulping tide
-Swallow: 4d6+18 damage, AC 25, 31 hp
+Spec Att: fast swallow, gulping tide, swallow whole (4d6+18 damage, AC 25, 31 hp)
 :::
 
 ::: statblock

@@ -23,6 +23,7 @@ fortitude = "+9"
 reflex = "+9"
 will = "+15"
 melee = "2 claws +15 (1d6+6), 4 tentacles +11 (1d6+3)"
+special_attacks = "rend (2 tentacles, 1d6+9 plus Wisdom drain)"
 special_qualities = "compression, no breath"
 abilities = ["22", "17", "20", "19", "18", "25"]
 +++
@@ -52,7 +53,7 @@ Hit points: 133 (14d8+70)
 Fort: +9
 Ref: +9
 Will: +15
-Amorph: present
+Defensive abilities: amorphous
 Dr: 10/piercing or slashing
 Immune: cold, gaze attacks, illusions, poison
 Resist: electricity 30
@@ -62,11 +63,10 @@ Sr: 22
 ### Offense
 
 ::: statblock
-Speed: 50 ft., climb 20 ft.
+Speed: 50 ft., climb 20 ft.; _[air walk](ref/spell/air-walk)_
 Melee: 2 claws +15 (1d6+6), 4 tentacles +11 (1d6+3)
 Reach: 10
-Rend: 2 tentacles, 1d6+9 plus Wisdom drain
-Sp Extra: _[air walk](ref/spell/air-walk)_
+Spec Att: rend (2 tentacles, 1d6+9 plus Wisdom drain)
 Space: 10
 :::
 

@@ -25,7 +25,7 @@ reflex = "+4"
 will = "+7; +4 vs. poison"
 melee = "gore +7 (1d6+1 plus push)"
 ranged = "mwk longbow +9/+4 (1d8/×3)"
-special_attacks = "(gore, 10 ft.)"
+special_attacks = "push (gore, 10 ft.)"
 special_qualities = "favored terrain (forest +2), change shape (Large stag; beast shape II)"
 abilities = ["12", "15", "11", "10", "15", "10"]
 +++
@@ -66,9 +66,8 @@ Sr: 15
 ::: statblock
 Speed: 40 ft.
 Melee: gore +7 (1d6+1 plus push)
-Push: present
 Ranged: mwk longbow +9/+4 (1d8/×3)
-Spec Att: (gore, 10 ft.)
+Spec Att: push (gore, 10 ft.)
 :::
 
 ::: statblock

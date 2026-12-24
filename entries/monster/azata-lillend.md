@@ -23,7 +23,7 @@ fortitude = "+7"
 reflex = "+10"
 will = "+10"
 melee = "+1 longsword +12/+7 (2d6+8/19-20), tail slap +6 (2d6+2 plus grab)"
-special_attacks = "bardic performance (20 rounds/day)"
+special_attacks = "bardic performance (20 rounds/day)~constrict (2d6+5)"
 abilities = ["20", "17", "21", "14", "16", "19"]
 +++
 
@@ -61,11 +61,10 @@ Resist: cold 10, fire 10
 
 ::: statblock
 Speed: 30 ft., fly 70 ft. (average)
-Constrict: 2d6+5
 Melee: +1 longsword +12/+7 (2d6+8/19-20), tail slap +6 (2d6+2 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: bardic performance (20 rounds/day)
+Spec Att: bardic performance (20 rounds/day), constrict (2d6+5)
 :::
 
 ::: statblock

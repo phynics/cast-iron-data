@@ -26,7 +26,7 @@ fortitude = "+11"
 reflex = "+6"
 will = "+14"
 melee = "bite +22 (2d8+10 plus grab), 2 claws +23 (2d6+10/19-20)"
-special_attacks = "corpse consumption"
+special_attacks = "breath weapon (30-ft. cone, 12d6 bludgeoning damage, Reflex DC 24 half, usable every 1d4 rounds)~corpse consumption~swallow whole (6d6 bludgeoning damage, AC 20, 18 hp)"
 abilities = ["30", "11", "-", "6", "17", "21"]
 +++
 
@@ -56,7 +56,7 @@ Hit points: 180 (19d8+95)
 Fort: +11
 Ref: +6
 Will: +14
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 10/bludgeoning
 Immune: [undead traits](ref/umr/undead-traits)
 :::
@@ -65,12 +65,10 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 30 ft.
-Br Weap: 30-ft. cone, 12d6 bludgeoning damage, Reflex DC 24 half, usable every 1d4 rounds
 Melee: bite +22 (2d8+10 plus [grab](ref/umr/grab)), 2 claws +23 (2d6+10/19-20)
 Reach: 15
 Space: 15
-Spec Att: corpse consumption
-Swallow: 6d6 bludgeoning damage, AC 20, 18 hp
+Spec Att: breath weapon (30-ft. cone, 12d6 bludgeoning damage, Reflex DC 24 half, usable every 1d4 rounds), corpse consumption, swallow whole (6d6 bludgeoning damage, AC 20, 18 hp)
 :::
 
 ### Statistics

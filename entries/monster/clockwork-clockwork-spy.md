@@ -56,7 +56,7 @@ Fort: +0
 Ref: +3
 Will: +0
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense

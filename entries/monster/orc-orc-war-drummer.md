@@ -55,7 +55,7 @@ Hit points: 25 (4d8+4)
 Fort: +1
 Ref: +6
 Will: +4; +4 vs. bardic performance, language-dependent, and sonic
-Ferocity: present
+Defensive abilities: ferocity
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 

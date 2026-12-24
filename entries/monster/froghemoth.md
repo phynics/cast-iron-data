@@ -23,6 +23,7 @@ fortitude = "+12"
 reflex = "+8"
 will = "+11"
 melee = "bite +20 (2d6+10/19-20 plus grab), 4 tentacles +18 (1d8+5 plus grab), tongue +18 (1d4+5 plus grab)"
+special_attacks = "constrict (tentacle, 1d6+10)~swallow whole (3d6+10 damage, AC 19, hp 18)"
 abilities = ["30", "13", "24", "2", "13", "11"]
 +++
 
@@ -61,12 +62,11 @@ Weaknesses: slowed by electricity
 
 ::: statblock
 Speed: 20 ft., swim 30 ft.
-Constrict: tentacle, 1d6+10
+Spec Att: constrict (tentacle, 1d6+10), swallow whole (3d6+10 damage, AC 19, hp 18)
 Melee: bite +20 (2d6+10/19-20 plus [grab](ref/umr/grab)), 4 tentacles +18 (1d8+5 plus grab), tongue +18 (1d4+5 plus grab)
 Reach: 15
 Reach P: 30 ft. with tongue
 Space: 15
-Swallow: 3d6+10 damage, AC 19, hp 18
 :::
 
 ### Statistics

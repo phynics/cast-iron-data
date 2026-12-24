@@ -23,7 +23,7 @@ fortitude = "+21"
 reflex = "+16"
 will = "+21"
 melee = "bite +33 (4d6+18/19-20 plus obliterate), 2 claws +32 (2d8+12), 2 wings +30 (2d6+6), tail slap +30 (2d8+18)"
-special_attacks = "crush~obliterate (DC 29)~suffocating breath (DC 29)~tail sweep~void gaze (DC 29)"
+special_attacks = "breath weapon (60-ft. Cone, 20d8 cold, DC 29)~crush~obliterate (DC 29)~suffocating breath (DC 29)~tail sweep~void gaze (DC 29)"
 special_qualities = "agile, no breath, starflight"
 abilities = ["35", "10", "25", "24", "21", "24"]
 +++
@@ -60,12 +60,11 @@ Sr: 29
 
 ::: statblock
 Speed: 40 ft., fly 250 ft. (good)
-Br Weap: 60-ft. Cone, 20d8 cold, DC 29
 Melee: bite +33 (4d6+18/19-20 plus obliterate), 2 claws +32 (2d8+12), 2 wings +30 (2d6+6), tail slap +30 (2d8+18)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: crush, obliterate (DC 29), suffocating breath (DC 29), tail sweep, void gaze (DC 29)
+Spec Att: breath weapon (60-ft. Cone, 20d8 cold, DC 29), crush, obliterate (DC 29), suffocating breath (DC 29), tail sweep, void gaze (DC 29)
 :::
 
 ::: statblock

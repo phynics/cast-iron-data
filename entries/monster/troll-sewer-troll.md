@@ -19,11 +19,12 @@ subtypes = ["giant"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "14/12/12"
-hp = "19~3d8+6"
+hp = "19 (3d8+6); regeneration 2 (acid or fire)"
 fortitude = "+5"
 reflex = "+3"
 will = "+0"
 melee = "bite +3 (1d6+1), 2 claws +3 (1d4+1)"
+special_attacks = "rend (2 claws, 1d6+1)~sneak attack +1d6"
 special_qualities = "compression"
 abilities = ["13", "14", "15", "6", "9", "6"]
 +++
@@ -50,11 +51,10 @@ Armor class: 14
 Touch: 12
 Flat-footed: 12
 AC modifiers: +2 Dex, +2 natural
-Hit points: 19 (3d8+6)
+Hit points: 19 (3d8+6); [regeneration](ref/umr/regeneration) 2 (acid or fire)
 Fort: +5
 Ref: +3
 Will: +0
-Regen: 2 (acid or fire)
 Weaknesses: [light blindness](ref/umr/light-blindness)
 :::
 
@@ -65,8 +65,7 @@ Speed: 30 ft.
 Melee: bite +3 (1d6+1), 2 claws +3 (1d4+1)
 Reach: 5
 Reach P: 10 ft. with claws
-Rend: 2 claws, 1d6+1
-Sneak: +1d6
+Spec Att: rend (2 claws, 1d6+1), sneak attack +1d6
 Space: 5
 :::
 

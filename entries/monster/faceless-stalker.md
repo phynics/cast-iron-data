@@ -26,6 +26,7 @@ fortitude = "+5"
 reflex = "+4"
 will = "+6"
 melee = "mwk longsword +8 (1d8+4/19-20), slam +2 (1d6+2 plus grab)"
+special_attacks = "blood drain (1 Constitution)~sneak attack +2d6"
 special_qualities = "change shape (Medium humanoid; alter self), compression, faceless"
 abilities = ["18", "17", "18", "13", "15", "16"]
 +++
@@ -63,10 +64,9 @@ Dr: 5/piercing or slashing
 
 ::: statblock
 Speed: 30 ft.
-B Drain: 1 Constitution
+Spec Att: blood drain (1 Constitution), sneak attack +2d6
 Melee: mwk longsword +8 (1d8+4/19-20), slam +2 (1d6+2 plus [grab](ref/umr/grab))
 Reach: 10
-Sneak: +2d6
 Space: 5
 :::
 

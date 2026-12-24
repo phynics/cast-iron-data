@@ -18,11 +18,12 @@ creature_type = "aberration"
 size = "medium"
 alignment = "chaotic evil"
 ac = "18/14/14"
-hp = "52~7d8+21"
+hp = "52 (7d8+21); fast healing 3"
 fortitude = "+5"
 reflex = "+8"
 will = "+8"
 melee = "sting +11 (2d6+9/19-20 plus attach and poison)"
+special_attacks = "blood drain (1d2 Constitution)"
 special_qualities = "no breath"
 abilities = ["23", "18", "16", "7", "16", "15"]
 +++
@@ -49,12 +50,11 @@ Armor class: 18
 Touch: 14
 Flat-footed: 14
 AC modifiers: +4 Dex, +4 natural
-Hit points: 52 (7d8+21)
+Hit points: 52 (7d8+21); [fast healing](ref/umr/fast-healing) 3
 Fort: +5
 Ref: +8
 Will: +8
 Dr: 5/magic
-Fh: 3
 Immune: acid, cold, poison
 :::
 
@@ -62,7 +62,7 @@ Immune: acid, cold, poison
 
 ::: statblock
 Speed: 30 ft., climb 30 ft., fly 50 ft. (average)
-B Drain: 1d2 Constitution
+Spec Att: blood drain (1d2 Constitution)
 Melee: sting +11 (2d6+9/19-20 plus attach and poison)
 Reach: 10
 Space: 5

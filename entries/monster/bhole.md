@@ -26,7 +26,7 @@ fortitude = "+21"
 reflex = "+13"
 will = "+11"
 melee = "bite +29 (6d6+25/19-20 plus grab), slam +29 (3d8+25/19-20)"
-special_attacks = "breath weapon~overwhelming strength"
+special_attacks = "breath weapon~overwhelming strength~swallow whole (20d6 acid damage, AC 26, 29 hp)~trample (DC 37)"
 abilities = ["44", "8", "28", "3", "21", "23"]
 +++
 
@@ -67,9 +67,7 @@ Speed: 50 ft., burrow 50 ft.
 Melee: bite +29 (6d6+25/19-20 plus [grab](ref/umr/grab)), slam +29 (3d8+25/19-20)
 Reach: 60
 Space: 30
-Spec Att: breath weapon, overwhelming strength
-Swallow: 20d6 acid damage, AC 26, 29 hp
-Trample: DC 37
+Spec Att: breath weapon, overwhelming strength, swallow whole (20d6 acid damage, AC 26, 29 hp), trample (DC 37)
 :::
 
 ### Statistics

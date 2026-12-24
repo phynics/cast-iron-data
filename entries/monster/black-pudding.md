@@ -23,7 +23,7 @@ fortitude = "+9"
 reflex = "-2"
 will = "-2"
 melee = "slam +8 (2d6+4 plus 2d6 acid plus grab)"
-special_attacks = "corrosion"
+special_attacks = "constrict (2d6+4 plus 2d6 acid)~corrosion"
 special_qualities = "ooze traits, suction"
 abilities = ["16", "1", "22", "-", "1", "1"]
 +++
@@ -61,11 +61,10 @@ Immune: [ooze traits](ref/umr/ooze-traits)
 
 ::: statblock
 Speed: 20 ft., climb 20 ft.
-Constrict: 2d6+4 plus 2d6 acid
 Melee: slam +8 (2d6+4 plus 2d6 acid plus [grab](ref/umr/grab))
 Reach: 10
 Space: 15
-Spec Att: corrosion
+Spec Att: constrict (2d6+4 plus 2d6 acid), corrosion
 :::
 
 ### Statistics

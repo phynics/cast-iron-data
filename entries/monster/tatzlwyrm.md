@@ -29,7 +29,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+5"
 melee = "bite +5 (1d8+3 plus grab)"
-special_attacks = "poison gasp"
+special_attacks = "poison gasp~pounce~rake (2 claws +5, 1d4+2)"
 abilities = ["14", "15", "12", "5", "14", "11"]
 +++
 
@@ -66,9 +66,7 @@ Immune: paralysis, sleep
 ::: statblock
 Speed: 30 ft., climb 30 ft.
 Melee: bite +5 (1d8+3 plus [grab](ref/umr/grab))
-Pounce: present
-Rake: 2 claws +5, 1d4+2
-Spec Att: poison gasp
+Spec Att: poison gasp, pounce, rake (2 claws +5, 1d4+2)
 :::
 
 ### Statistics

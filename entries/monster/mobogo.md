@@ -22,12 +22,12 @@ subtypes = ["aquatic"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "24/10/22"
-hp = "136~13d10+65"
+hp = "136 (13d10+65); regeneration 5 (acid, cold, or fire)"
 fortitude = "+13"
 reflex = "+10"
 will = "+8"
 melee = "bite +20 (2d6+9), 2 slams +20 (1d8+9) or tongue +20 (1d6+9 plus grab and pull)"
-special_attacks = "crush (DC 21, 2d8+13)~vile croak"
+special_attacks = "crush (DC 21, 2d8+13)~pull (tongue, 5 ft.)~swallow whole (2d6+13 bludgeoning damage, AC 17, 13 hp)~vile croak"
 special_qualities = "amphibious, swamp stride"
 abilities = ["28", "15", "21", "6", "15", "16"]
 +++
@@ -54,11 +54,10 @@ Armor class: 24
 Touch: 10
 Flat-footed: 22
 AC modifiers: +2 Dex, +14 natural, -2 size
-Hit points: 136 (13d10+65)
+Hit points: 136 (13d10+65); [regeneration](ref/umr/regeneration) 5 (acid, cold, or fire)
 Fort: +13
 Ref: +10
 Will: +8
-Regen: 5 (acid, cold, or fire)
 :::
 
 ### Offense
@@ -66,12 +65,10 @@ Regen: 5 (acid, cold, or fire)
 ::: statblock
 Speed: 30 ft., swim 40 ft., fly 30 ft. (poor)
 Melee: bite +20 (2d6+9), 2 slams +20 (1d8+9) or tongue +20 (1d6+9 plus [grab](ref/umr/grab) and pull)
-Pull: tongue, 5 ft.
 Reach: 15
 Reach P: 45 ft. with tongue
 Space: 15
-Spec Att: crush (DC 21, 2d8+13), vile croak
-Swallow: 2d6+13 bludgeoning damage, AC 17, 13 hp
+Spec Att: crush (DC 21, 2d8+13), pull (tongue, 5 ft.), swallow whole (2d6+13 bludgeoning damage, AC 17, 13 hp), vile croak
 :::
 
 ::: statblock

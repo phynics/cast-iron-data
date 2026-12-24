@@ -25,7 +25,7 @@ reflex = "+5"
 will = "+7"
 melee = "2 slams +19 (1d8+11), bite +19 (2d6+11 plus poison) or heavy mace +19/+14 (3d6+11), bite +17 (2d6+5 plus poison)"
 ranged = "rock +10/+5 (2d6+16)"
-special_attacks = "swift claw"
+special_attacks = "rock throwing (140 ft.)~swift claw"
 abilities = ["32", "13", "25", "7", "12", "6"]
 +++
 
@@ -65,9 +65,8 @@ Speed: 50 ft.
 Melee: 2 slams +19 (1d8+11), bite +19 (2d6+11 plus poison) or heavy mace +19/+14 (3d6+11), bite +17 (2d6+5 plus poison)
 Ranged: rock +10/+5 (2d6+16)
 Reach: 15
-Rock Th: 140 ft.
 Space: 15
-Spec Att: swift claw
+Spec Att: rock throwing (140 ft.), swift claw
 :::
 
 ### Statistics

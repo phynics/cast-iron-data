@@ -28,7 +28,7 @@ reflex = "+12"
 will = "+11"
 melee = "mwk lance +22/+17/+12 (3d6+13/×3), gore +21 (2d6+9), 2 hooves +16 (1d8+4)"
 ranged = "mwk composite longbow +16/+11/+6 (3d6+9/×3)"
-special_attacks = "natural jouster~thunderous trample"
+special_attacks = "natural jouster~thunderous trample~trample (1d8+13, DC 26)"
 special_qualities = "skyrunner, undersized weapons"
 abilities = ["29", "17", "20", "10", "14", "11"]
 +++
@@ -60,7 +60,7 @@ Fort: +11
 Ref: +12
 Will: +11
 Immune: cold
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -72,8 +72,7 @@ Ranged: mwk composite longbow +16/+11/+6 (3d6+9/×3)
 Reach: 10
 Reach P: 20 ft. with lance
 Space: 15
-Spec Att: natural jouster, thunderous trample
-Trample: 1d8+13, DC 26
+Spec Att: natural jouster, thunderous trample, trample (1d8+13, DC 26)
 :::
 
 ### Statistics

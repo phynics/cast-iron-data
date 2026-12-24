@@ -23,6 +23,7 @@ fortitude = "+13"
 reflex = "+19"
 will = "+21"
 melee = "bite +28 (2d8+15 plus grab and poison)"
+special_attacks = "constrict (2d8+10)"
 special_qualities = "natural form, wild empathy +32"
 abilities = ["30", "20", "25", "18", "29", "27"]
 +++
@@ -64,7 +65,7 @@ Sr: 28
 
 ::: statblock
 Speed: 30 ft., fly 120 ft. (poor)
-Constrict: 2d8+10
+Spec Att: constrict (2d8+10)
 Melee: bite +28 (2d8+15 plus [grab](ref/umr/grab) and poison)
 Reach: 15
 Space: 15

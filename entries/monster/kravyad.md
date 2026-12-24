@@ -52,7 +52,7 @@ Hit points: 85 (9d10+36)
 Fort: +10
 Ref: +9
 Will: +6
-Ferocity: present
+Defensive abilities: ferocity
 Immune: electricity
 :::
 

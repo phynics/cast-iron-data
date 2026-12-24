@@ -17,11 +17,12 @@ creature_type = "magical beast"
 size = "huge"
 alignment = "neutral"
 ac = "22/10/20"
-hp = "138~12d10+72"
+hp = "138 (12d10+72); fast healing 12"
 fortitude = "+15"
 reflex = "+12"
 will = "+7"
 melee = "12 bites +14 (1d8+4 plus poison)"
+special_attacks = "breath weapon (15-ft. cone, cloudkill, Fort DC 21 partial, usable every 1d4 rounds)~pounce"
 special_qualities = "bloodspray, hydra traits, regenerate head"
 abilities = ["19", "14", "20", "2", "13", "11"]
 +++
@@ -49,12 +50,11 @@ Armor class: 22
 Touch: 10
 Flat-footed: 20
 AC modifiers: +2 Dex, +12 natural, -2 size
-Hit points: 138 (12d10+72)
+Hit points: 138 (12d10+72); [fast healing](ref/umr/fast-healing) 12
 Fort: +15
 Ref: +12
 Will: +7
 Dr: 10/cold iron
-Fh: 12
 Immune: disease, poison
 :::
 
@@ -62,9 +62,8 @@ Immune: disease, poison
 
 ::: statblock
 Speed: 20 ft., swim 20 ft.
-Br Weap: 15-ft. cone, cloudkill, Fort DC 21 partial, usable every 1d4 rounds
+Spec Att: breath weapon (15-ft. cone, cloudkill, Fort DC 21 partial, usable every 1d4 rounds), pounce
 Melee: 12 bites +14 (1d8+4 plus poison)
-Pounce: present
 Reach: 15
 Space: 20
 :::

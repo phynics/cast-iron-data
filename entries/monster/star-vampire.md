@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+4"
 will = "+11"
 melee = "3 talons +9 (1d4+4 plus bleed), bite +9 (1d6+4 plus grab)"
-special_attacks = "loathsome embrace"
+special_attacks = "blood drain (1d2 Constitution)~loathsome embrace"
 special_qualities = "compression, flight, no breath"
 abilities = ["19", "8", "16", "9", "16", "15"]
 +++
@@ -53,8 +53,7 @@ Hit points: 67 (9d8+27)
 Fort: +6
 Ref: +4
 Will: +11
-Amorph: present
-Defensive abilities: blood healing, partial invisibility
+Defensive abilities: amorphous, blood healing, partial invisibility
 Dr: 5/slashing
 Weaknesses: bleed effects
 :::
@@ -63,11 +62,10 @@ Weaknesses: bleed effects
 
 ::: statblock
 Speed: 20 ft., fly 40 ft. (perfect)
-B Drain: 1d2 Constitution
 Melee: 3 talons +9 (1d4+4 plus bleed), bite +9 (1d6+4 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: loathsome embrace
+Spec Att: blood drain (1d2 Constitution), loathsome embrace
 :::
 
 ### Statistics

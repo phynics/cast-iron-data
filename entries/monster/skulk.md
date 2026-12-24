@@ -25,6 +25,7 @@ reflex = "+5"
 will = "+3"
 melee = "short sword +2 (1d6/19-20)"
 ranged = "dagger +4 (1d4/19-20)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "camouflaged step, chameleon skin"
 abilities = ["11", "14", "13", "10", "14", "7"]
 +++
@@ -63,7 +64,7 @@ Will: +3
 Speed: 30 ft.
 Melee: short sword +2 (1d6/19-20)
 Ranged: dagger +4 (1d4/19-20)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ### Statistics

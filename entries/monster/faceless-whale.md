@@ -23,7 +23,7 @@ fortitude = "+22"
 reflex = "+8"
 will = "+7"
 melee = "bite +25 (6d6+17), tail slap +20 (4d6+8)"
-special_attacks = "resonant song"
+special_attacks = "capsize~resonant song~swallow whole (4d6 acid damage, AC 25, 24 hp)"
 special_qualities = "blind, hold breath"
 abilities = ["45", "6", "30", "4", "11", "5"]
 +++
@@ -61,12 +61,10 @@ Weaknesses: blind
 
 ::: statblock
 Speed: 0 ft., swim 40 ft.
-Capsize: present
 Melee: bite +25 (6d6+17), tail slap +20 (4d6+8)
 Reach: 30
 Space: 30
-Spec Att: resonant song
-Swallow: 4d6 acid damage, AC 25, 24 hp
+Spec Att: capsize, resonant song, swallow whole (4d6 acid damage, AC 25, 24 hp)
 :::
 
 ### Statistics

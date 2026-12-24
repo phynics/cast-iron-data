@@ -24,7 +24,7 @@ fortitude = "+9"
 reflex = "+0"
 will = "+0"
 melee = "slam +18 (7d8+9/18-20 plus entrap)"
-special_attacks = "crystallize~razor sharp"
+special_attacks = "crystallize~entrap (DC 22, 1d10 rounds, hardness 10, hp 10)~razor sharp"
 special_qualities = "freeze, split (critical hit from a bludgeoning or sonic attack, 15 hp)"
 abilities = ["22", "1", "18", "-", "1", "1"]
 +++
@@ -58,17 +58,15 @@ Will: +0
 Dr: 10/-
 Immune: cold, electricity, [ooze traits](ref/umr/ooze-traits)
 Resist: fire 20
-Vulner: sonic
-Weaknesses: brittle
+Weaknesses: brittle, vulnerable to sonic
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft., climb 10 ft.
-Entrap: DC 22, 1d10 rounds, [hardness](ref/umr/hardness) 10, hp 10
 Melee: slam +18 (7d8+9/18-20 plus entrap)
-Spec Att: crystallize, razor sharp
+Spec Att: crystallize, entrap (DC 22, 1d10 rounds, [hardness](ref/umr/hardness) 10, hp 10), razor sharp
 :::
 
 ### Statistics

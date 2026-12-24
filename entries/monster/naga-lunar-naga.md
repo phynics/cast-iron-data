@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+8"
 will = "+9"
 melee = "bite +7 (2d6+3 plus poison)"
-special_attacks = "hypnosis"
+special_attacks = "hypnosis~sneak attack +3d6"
 abilities = ["14", "19", "18", "13", "16", "17"]
 +++
 
@@ -60,9 +60,8 @@ Will: +9
 Speed: 40 ft.
 Melee: bite +7 (2d6+3 plus poison)
 Reach: 5
-Sneak: +3d6
 Space: 10
-Spec Att: hypnosis
+Spec Att: hypnosis, sneak attack +3d6
 :::
 
 ::: statblock

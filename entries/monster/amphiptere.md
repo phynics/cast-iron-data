@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+4"
 will = "+5"
 melee = "tail +9 (1d8+4), bite +8 (1d10+4 plus grab), 2 wings +3 (1d4+2)"
-special_attacks = "impale"
+special_attacks = "constrict (1d10+4)~impale"
 special_qualities = "limited flight"
 abilities = ["18", "11", "14", "7", "12", "9"]
 +++
@@ -60,12 +60,11 @@ Immune: paralysis, sleep
 
 ::: statblock
 Speed: 10 ft., fly 60 ft. (average)
-Constrict: 1d10+4
 Melee: tail +9 (1d8+4), bite +8 (1d10+4 plus [grab](ref/umr/grab)), 2 wings +3 (1d4+2)
 Reach: 5
 Reach P: 10 ft. with tail
 Space: 10
-Spec Att: impale
+Spec Att: constrict (1d10+4), impale
 :::
 
 ### Statistics

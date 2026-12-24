@@ -57,8 +57,7 @@ Hit points: 138 (12d8+84)
 Fort: +11
 Ref: +10
 Will: +11
-Chan Res: +6
-Defensive abilities: profane insight
+Defensive abilities: channel resistance +6, profane insight
 Dr: 10/good
 Immune: [undead traits](ref/umr/undead-traits)
 Sr: 20 (24 vs. divine spells)

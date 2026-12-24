@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+5"
 will = "+3"
 melee = "bite +4 (1d6+1 plus poison)"
-special_attacks = "poison"
+special_attacks = "poison~web (+11 ranged touch, DC 19, 10 hp, DR 5/slashing)"
 special_qualities = "moon spider webs"
 abilities = ["12", "15", "14", "5", "14", "7"]
 +++
@@ -61,8 +61,7 @@ Will: +3
 ::: statblock
 Speed: 30 ft., climb 30 ft.
 Melee: bite +4 (1d6+1 plus poison)
-Spec Att: poison
-Web: +11 ranged touch, DC 19, 10 hp, DR 5/slashing
+Spec Att: poison, web (+11 ranged touch, DC 19, 10 hp, DR 5/slashing)
 :::
 
 ::: statblock

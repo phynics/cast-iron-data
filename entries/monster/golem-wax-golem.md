@@ -56,7 +56,7 @@ Fort: +1
 Ref: +0
 Will: +1
 Immune: cold, [construct traits](ref/umr/construct-traits), magic
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense

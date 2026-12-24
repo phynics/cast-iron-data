@@ -17,7 +17,7 @@ creature_type = "magical beast"
 size = "colossal"
 alignment = "chaotic evil"
 ac = "39/9/32"
-hp = "437~25d10+300"
+hp = "437 (25d10+300); regeneration 30"
 fortitude = "+26"
 reflex = "+20"
 will = "+12"
@@ -50,13 +50,12 @@ Armor class: 39
 Touch: 9
 Flat-footed: 32
 AC modifiers: +6 Dex, +1 dodge, +30 natural, -8 size
-Hit points: 437 (25d10+300)
+Hit points: 437 (25d10+300); [regeneration](ref/umr/regeneration) 30
 Fort: +26
 Ref: +20
 Will: +12
 Dr: 15/epic
 Immune: ability damage, acid, bleed, disease, electricity, energy drain, mind-affecting effects, paralysis, permanent wounds, petrification, poison, polymorph
-Regen: 30
 Sr: 33
 :::
 

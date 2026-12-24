@@ -24,7 +24,7 @@ fortitude = "+17"
 reflex = "+21"
 will = "+18"
 melee = "2 claws +23 (1d6+11 plus 1d6 bleed), bite +23 (1d8+11/15-20 plus 1d6 bleed) or +5 cruel keen falchion +29/+29/+24/+19 (2d4+21/15-20 plus 1d6 bleed)"
-special_attacks = "bloodbird~raven hexes (agony, cackle, charm, dire prophecy, disguise, evil eye, misfortune, retribution, speak in dreams)~soul eater"
+special_attacks = "bleed (1d6)~bloodbird~raven hexes (agony, cackle, charm, dire prophecy, disguise, evil eye, misfortune, retribution, speak in dreams)~soul eater"
 special_qualities = "change shape (Small or Medium humanoid, peryton, wolf, or dire wolf; alter self or beast shape III), raven knight"
 abilities = ["32", "25", "26", "19", "20", "23"]
 +++
@@ -66,9 +66,8 @@ Sr: 27
 
 ::: statblock
 Speed: 60 ft., fly 110 ft. (average)
-Bleed: 1d6
 Melee: 2 claws +23 (1d6+11 plus 1d6 bleed), bite +23 (1d8+11/15-20 plus 1d6 bleed) or +5 [cruel](ref/magic-enh/cruel) [keen](ref/magic-enh/keen) falchion +29/+29/+24/+19 (2d4+21/15-20 plus 1d6 bleed)
-Spec Att: bloodbird, raven hexes (agony, cackle, charm, dire prophecy, disguise, evil eye, misfortune, retribution, speak in dreams), soul eater
+Spec Att: bleed (1d6), bloodbird, raven hexes (agony, cackle, charm, dire prophecy, disguise, evil eye, misfortune, retribution, speak in dreams), soul eater
 :::
 
 ::: statblock

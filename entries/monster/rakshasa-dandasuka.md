@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+9"
 will = "+6"
 melee = "bite +8 (1d6+1 plus bleed), 2 claws +8 (1d4+1)"
-special_attacks = "bleed 1d4~detect thoughts (DC 15)"
+special_attacks = "bleed 1d4~detect thoughts (DC 15)~sneak attack +1d6"
 special_qualities = "change shape (any humanoid; alter self)"
 abilities = ["13", "18", "16", "13", "12", "15"]
 +++
@@ -63,8 +63,7 @@ Sr: 20
 ::: statblock
 Speed: 30 ft., climb 20 ft.
 Melee: bite +8 (1d6+1 plus bleed), 2 claws +8 (1d4+1)
-Sneak: +1d6
-Spec Att: bleed 1d4, detect thoughts (DC 15)
+Spec Att: bleed 1d4, detect thoughts (DC 15), sneak attack +1d6
 :::
 
 ::: statblock

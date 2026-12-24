@@ -19,13 +19,13 @@ subtypes = ["giant"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "30/7/30"
-hp = "216~16d8+144"
+hp = "216 (16d8+144); regeneration 10 (acid or fire)"
 fortitude = "+16"
 reflex = "+6"
 will = "+13 (+17 vs. mind-affecting effects)"
 melee = "club +20/+15/+10 (2d6+10/19-20), bite +15 (2d6+5 plus grab), claw +15 (1d8+5 plus grab)"
 ranged = "rock +10 (2d8+15)"
-special_attacks = "all-seeing attacks~cacophonous roar"
+special_attacks = "all-seeing attacks~cacophonous roar~fast swallow~rock throwing (120 ft.)~swallow whole (4d6+15 bludgeoning, AC 21, 21 hp)"
 abilities = ["31", "8", "29", "10", "17", "6"]
 +++
 
@@ -51,27 +51,23 @@ Armor class: 30
 Touch: 7
 Flat-footed: 30
 AC modifiers: -1 Dex, +23 natural, -2 size
-Hit points: 216 (16d8+144)
+Hit points: 216 (16d8+144); [regeneration](ref/umr/regeneration) 10 (acid or fire)
 Fort: +16
 Ref: +6
 Will: +13 (+17 vs. mind-affecting effects)
 Defensive abilities: multiple minds
 Immune: confusion and insanity effects
-Regen: 10 (acid or fire)
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-F Swallow: present
 Melee: club +20/+15/+10 (2d6+10/19-20), bite +15 (2d6+5 plus [grab](ref/umr/grab)), claw +15 (1d8+5 plus grab)
 Ranged: rock +10 (2d8+15)
 Reach: 15
-Rock Th: 120 ft.
 Space: 15
-Spec Att: all-seeing attacks, cacophonous roar
-Swallow: 4d6+15 bludgeoning, AC 21, 21 hp
+Spec Att: all-seeing attacks, cacophonous roar, fast swallow, rock throwing (120 ft.), swallow whole (4d6+15 bludgeoning, AC 21, 21 hp)
 :::
 
 ### Statistics

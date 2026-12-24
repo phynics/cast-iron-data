@@ -24,7 +24,7 @@ fortitude = "+17"
 reflex = "+14"
 will = "+9"
 melee = "bite +26 (4d6+13/19-20), 2 claw +26 (2d8+13/19-20), tail slap +21 (2d8+6)"
-special_attacks = "miasmic breath~rip current"
+special_attacks = "capsize~miasmic breath~rip current"
 abilities = ["36", "18", "25", "2", "15", "13"]
 +++
 
@@ -63,12 +63,11 @@ Resist: fire 30
 
 ::: statblock
 Speed: 10 ft., swim 80 ft.
-Capsize: present
 Melee: bite +26 (4d6+13/19-20), 2 claw +26 (2d8+13/19-20), tail slap +21 (2d8+6)
 Reach: 20
 Reach P: 30 ft. with tail slap
 Space: 20
-Spec Att: miasmic breath, rip current
+Spec Att: capsize, miasmic breath, rip current
 :::
 
 ### Statistics

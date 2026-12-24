@@ -25,7 +25,7 @@ reflex = "+8"
 will = "+10"
 melee = "mwk trident +29/+24/+19 (3d6+22) or 2 slams +27 (2d6+15)"
 ranged = "rock +13 (2d8+22)"
-special_attacks = "conch focus"
+special_attacks = "conch focus~rock throwing (110 ft.)"
 special_qualities = "amphibious"
 abilities = ["40", "11", "25", "12", "15", "18"]
 +++
@@ -65,9 +65,8 @@ Speed: 50 ft., swim 40 ft.
 Melee: mwk trident +29/+24/+19 (3d6+22) or 2 slams +27 (2d6+15)
 Ranged: rock +13 (2d8+22)
 Reach: 15
-Rock Th: 110 ft.
 Space: 15
-Spec Att: conch focus
+Spec Att: conch focus, rock throwing (110 ft.)
 :::
 
 ::: statblock

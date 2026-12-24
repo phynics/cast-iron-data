@@ -18,12 +18,12 @@ subtypes = ["devil", "evil", "extraplanar", "lawful", "shapechanger"]
 size = "large"
 alignment = "lawful evil"
 ac = "45/35/35"
-hp = "643~33d10+462"
+hp = "643 (33d10+462); regeneration 30 (deific or mythic)"
 fortitude = "+29"
 reflex = "+31"
 will = "+34; +8 vs. mind-affecting effects"
 melee = "The Eclipsing Eye +49/+44/+39/+34 (2d6+22/19-20/×3), gore +39 (2d6+6)"
-special_attacks = "caustic wit~mortal gaze"
+special_attacks = "caustic wit~mortal gaze~sneak attack +6d6"
 special_qualities = "change shape (any humanoid; alter self), lord of iron, voice of command"
 abilities = ["34", "29", "38", "33", "30", "33"]
 +++
@@ -51,14 +51,13 @@ Armor class: 45
 Touch: 35
 Flat-footed: 35
 AC modifiers: +4 deflection, +9 Dex, +1 dodge, +10 natural, +12 profane, -1 size
-Hit points: 643 (33d10+462)
+Hit points: 643 (33d10+462); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +29
 Ref: +31
 Will: +34; +8 vs. mind-affecting effects
 Defensive abilities: infernal resurrection, _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm, compulsion, death effects, energy drain, fire, petrification, poison
-Regen: 30 (deific or mythic)
 Resist: acid 30, cold 30
 Sr: 38
 :::
@@ -69,9 +68,8 @@ Sr: 38
 Speed: 50 ft., fly 60 ft. (good)
 Melee: The Eclipsing Eye +49/+44/+39/+34 (2d6+22/19-20/×3), gore +39 (2d6+6)
 Reach: 10
-Sneak: +6d6
 Space: 10
-Spec Att: caustic wit, mortal gaze
+Spec Att: caustic wit, mortal gaze, sneak attack +6d6
 :::
 
 ::: statblock

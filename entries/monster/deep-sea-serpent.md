@@ -24,7 +24,7 @@ fortitude = "+22"
 reflex = "+20"
 will = "+12"
 melee = "bite +33 (6d10+14/19-20 plus grab), tail slap +33 (6d8+14/19-20 plus grab)"
-special_attacks = "powerful tail"
+special_attacks = "capsize~constrict (6d8+21)~powerful tail~swallow whole (10d6+21 bludgeoning damage, AC 21, 33 hp)"
 abilities = ["39", "20", "28", "2", "17", "11"]
 +++
 
@@ -62,15 +62,11 @@ Resist: fire 30
 ### Offense
 
 ::: statblock
-Speed: 10 ft., swim 50 ft.
-Capsize: present
-Constrict: 6d8+21
+Speed: 10 ft., swim 50 ft.; surge 400 ft.
 Melee: bite +33 (6d10+14/19-20 plus [grab](ref/umr/grab)), tail slap +33 (6d8+14/19-20 plus grab)
 Reach: 20
-Sp Extra: surge 400 ft.
 Space: 20
-Spec Att: powerful tail
-Swallow: 10d6+21 bludgeoning damage, AC 21, 33 hp
+Spec Att: capsize, constrict (6d8+21), powerful tail, swallow whole (10d6+21 bludgeoning damage, AC 21, 33 hp)
 :::
 
 ### Statistics

@@ -25,7 +25,7 @@ fortitude = "+10"
 reflex = "+5"
 will = "+11"
 melee = "slam +17 (3d6+15 plus grab)"
-special_attacks = "smother (see lurker above)"
+special_attacks = "constrict (3d6+15)~smother (see lurker above)"
 abilities = ["30", "12", "19", "14", "17", "13"]
 +++
 
@@ -52,7 +52,7 @@ Hit points: 123 (13d8+65)
 Fort: +10
 Ref: +5
 Will: +11
-Amorph: present
+Defensive abilities: amorphous
 Dr: 10/piercing or slashing
 Resist: cold 10, fire 10
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
@@ -62,11 +62,10 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 
 ::: statblock
 Speed: 10 ft., climb 5 ft.
-Constrict: 3d6+15
 Melee: slam +17 (3d6+15 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 15
-Spec Att: [smother](ref/umr/smother) (see [lurker above](ref/monster/lurking-ray-lurker-above))
+Spec Att: constrict (3d6+15), [smother](ref/umr/smother) (see [lurker above](ref/monster/lurking-ray-lurker-above))
 :::
 
 ### Statistics

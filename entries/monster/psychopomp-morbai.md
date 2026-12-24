@@ -23,6 +23,7 @@ fortitude = "+13"
 reflex = "+6"
 will = "+9"
 melee = "cane +10/+5 (1d4+1)"
+special_attacks = "channel energy (4/day, DC 17, 4d6)"
 special_qualities = "healer's muse, spirit touch, who lives and who dies"
 abilities = ["12", "18", "21", "14", "17", "13"]
 +++
@@ -64,7 +65,7 @@ Sr: 17
 
 ::: statblock
 Speed: 30 ft., fly 20 ft. (perfect)
-Ch En: 4/day, DC 17, 4d6
+Spec Att: channel energy (4/day, DC 17, 4d6)
 Melee: cane +10/+5 (1d4+1)
 :::
 

@@ -18,12 +18,12 @@ subtypes = ["mythic"]
 size = "gargantuan"
 alignment = "neutral"
 ac = "36/10/32"
-hp = "302~16d10+214"
+hp = "302 (16d10+214); regeneration 10 (cursed weapons)"
 fortitude = "+19"
 reflex = "+14"
 will = "+15; +8 vs. mind-affecting effects"
 melee = "gore +27 (2d8+15), 2 hooves +25 (2d6+7), tail slap +25 (2d8+7 plus grab)"
-special_attacks = "confounding coils~drag along"
+special_attacks = "confounding coils~constrict (2d6+22)~drag along~mythic power (7/day, surge +1d10)~trample (4d6+15, DC 27)"
 special_qualities = "questing beast"
 abilities = ["40", "19", "28", "5", "26", "13"]
 +++
@@ -53,17 +53,13 @@ Armor class: 36
 Touch: 10
 Flat-footed: 32
 AC modifiers: +4 Dex, +26 natural, -4 size
-Hit points: 302 (16d10+214)
+Hit points: 302 (16d10+214); [regeneration](ref/umr/regeneration) 10 (cursed weapons)
 Fort: +19
 Ref: +14
 Will: +15; +8 vs. mind-affecting effects
-Defensive abilities: apocalyptic wound
+Defensive abilities: apocalyptic wound, fortification (50%), poisonous blood (nightmare vapor), second save
 Dr: 15/epic
-Fortif: 50
 Immune: divination, fear
-P Blood: nightmare vapor
-Regen: 10 (cursed weapons)
-Sec Save: present
 Sr: 28
 :::
 
@@ -71,13 +67,10 @@ Sr: 28
 
 ::: statblock
 Speed: 30 ft., swim 30 ft.
-Constrict: 2d6+22
-M Power: 7/day, surge +1d10
 Melee: gore +27 (2d8+15), 2 hooves +25 (2d6+7), tail slap +25 (2d8+7 plus [grab](ref/umr/grab))
 Reach: 20
 Space: 20
-Spec Att: confounding coils, drag along
-Trample: 4d6+15, DC 27
+Spec Att: confounding coils, constrict (2d6+22), drag along, mythic power (7/day, surge +1d10), trample (4d6+15, DC 27)
 :::
 
 ::: statblock

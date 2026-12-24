@@ -58,7 +58,7 @@ Dr: 10/evil
 Immune: acid, cold, petrification
 Resist: electricity 10, fire 10
 Sr: 25
-Uncanny dodge: present
+Defensive abilities: uncanny dodge
 :::
 
 ### Offense

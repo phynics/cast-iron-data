@@ -27,7 +27,7 @@ fortitude = "+17"
 reflex = "+13"
 will = "+20"
 melee = "bite +25 (3d8+9 plus poison), 3 tail slaps +20 (2d8+4 plus grab)"
-special_attacks = "redirect spell"
+special_attacks = "constrict (2d6+9)~redirect spell"
 special_qualities = "change shape (any humanoid as a swift action, but always retains one serpentine trait that negates the bonus to Disguise checks; alter self)"
 abilities = ["29", "21", "21", "26", "22", "24"]
 +++
@@ -68,11 +68,10 @@ Sr: 26
 
 ::: statblock
 Speed: 40 ft., climb 20 ft.
-Constrict: 2d6+9
 Melee: bite +25 (3d8+9 plus poison), 3 tail slaps +20 (2d8+4 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 20
-Spec Att: redirect spell
+Spec Att: constrict (2d6+9), redirect spell
 :::
 
 ::: statblock

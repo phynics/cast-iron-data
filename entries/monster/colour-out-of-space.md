@@ -58,9 +58,8 @@ Hit points: 126 (12d8+72)
 Fort: +10
 Ref: +14
 Will: +10
-Amorph: present
+Defensive abilities: amorphous, incorporeal
 Immune: acid, cold, fire, mind-affecting effects, [ooze traits](ref/umr/ooze-traits), poison, sonic
-Incorporeal: present
 Sr: 21
 Weaknesses: susceptible to force effects
 :::

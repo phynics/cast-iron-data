@@ -19,7 +19,7 @@ subtypes = ["reptilian"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "21/11/21"
-hp = "100~8d8+2d12+46~10"
+hp = "100 (10 HD; 8d8+2d12+46)"
 fortitude = "+14"
 reflex = "+4"
 will = "+10; +2 vs. abilities of aberrations and oozes"
@@ -56,12 +56,12 @@ Armor class: 21
 Touch: 11
 Flat-footed: 21
 AC modifiers: +4 armor, +9 natural, -2 rage
-Hit points: 100 (8d8+2d12+46\~10)
+Hit points: 100 (10 HD; 8d8+2d12+46)
 Fort: +14
 Ref: +4
 Will: +10; +2 vs. abilities of aberrations and oozes
 Resist: fire 10
-Uncanny dodge: present
+Defensive abilities: uncanny dodge
 :::
 
 ### Offense

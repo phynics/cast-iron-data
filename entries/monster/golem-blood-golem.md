@@ -23,6 +23,7 @@ fortitude = "+2"
 reflex = "+6"
 will = "+4"
 melee = "2 slams +10 (2d6+2 plus bleed and grab)"
+special_attacks = "bleed (1d6)~blood drain (1d2 Con)~constrict (2d6+2 plus bleed)"
 special_qualities = "clotted skin, compression"
 abilities = ["14", "19", "-", "-", "14", "1"]
 +++
@@ -53,7 +54,7 @@ Hit points: 64 (8d10+20)
 Fort: +2
 Ref: +6
 Will: +4
-Amorph: present
+Defensive abilities: amorphous
 Dr: 5/bludgeoning
 Immune: [construct traits](ref/umr/construct-traits), magic
 Weaknesses: vulnerable to bleed
@@ -63,9 +64,7 @@ Weaknesses: vulnerable to bleed
 
 ::: statblock
 Speed: 10 ft.
-B Drain: 1d2 Con
-Bleed: 1d6
-Constrict: 2d6+2 plus bleed
+Spec Att: bleed (1d6), blood drain (1d2 Con), constrict (2d6+2 plus bleed)
 Melee: 2 slams +10 (2d6+2 plus bleed and [grab](ref/umr/grab))
 :::
 

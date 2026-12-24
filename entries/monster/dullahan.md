@@ -18,7 +18,7 @@ creature_type = "undead"
 size = "medium"
 alignment = "lawful evil"
 ac = "21/11/20"
-hp = "85~10d8+40"
+hp = "85 (10d8+40); fast healing 5"
 fortitude = "+7"
 reflex = "+5"
 will = "+12"
@@ -49,12 +49,11 @@ Armor class: 21
 Touch: 11
 Flat-footed: 20
 AC modifiers: +10 armor, +1 Dex
-Hit points: 85 (10d8+40)
+Hit points: 85 (10d8+40); [fast healing](ref/umr/fast-healing) 5
 Fort: +7
 Ref: +5
 Will: +12
-Chan Res: +4
-Fh: 5
+Defensive abilities: channel resistance +4
 Immune: [undead traits](ref/umr/undead-traits)
 Sr: 18
 :::

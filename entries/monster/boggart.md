@@ -26,7 +26,7 @@ fortitude = "+3"
 reflex = "+10"
 will = "+5"
 melee = "2 claws +9 (1d3+2)"
-special_attacks = "abduct"
+special_attacks = "abduct~sneak attack +1d6"
 abilities = ["15", "20", "13", "14", "10", "19"]
 +++
 
@@ -64,9 +64,8 @@ Dr: 5/cold iron
 Speed: 30 ft., swim 30 ft.
 Melee: 2 claws +9 (1d3+2)
 Reach: 10
-Sneak: +1d6
 Space: 5
-Spec Att: abduct
+Spec Att: abduct, sneak attack +1d6
 :::
 
 ::: statblock

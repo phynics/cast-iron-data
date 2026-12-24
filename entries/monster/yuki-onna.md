@@ -56,9 +56,8 @@ Fort: +9
 Ref: +7
 Will: +11
 Immune: cold, [undead traits](ref/umr/undead-traits)
-Incorporeal: present
-Vulner: fire
-Weaknesses: snow dependency
+Defensive abilities: incorporeal
+Weaknesses: vulnerable to fire, snow dependency
 :::
 
 ### Offense

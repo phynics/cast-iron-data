@@ -17,13 +17,13 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "lawful evil"
 ac = "29/14/24"
-hp = "141~8d10+5d10+70~13"
+hp = "141 (13 HD; 8d10+5d10+70)"
 fortitude = "+11"
 reflex = "+16"
 will = "+8"
 melee = "2 claws +16 (1d6+2), snake bite +16 (1d6+2 plus poison), tail slap +11 (1d8+1 plus grab) or mwk scimitar +15/+10/+5 (1d8+2/18-20)"
 ranged = "+2 seeking composite longbow +18/+13/+8 (2d6+4/×3)"
-special_attacks = "petrifying gaze"
+special_attacks = "constrict (1d8+1)~favored enemy (humans +2, monstrous humanoids +4)~petrifying gaze"
 special_qualities = "favored terrain (jungle +2), hunter's bond (constrictor snake), track +2, wild empathy +8"
 abilities = ["15", "19", "20", "10", "13", "17"]
 +++
@@ -51,7 +51,7 @@ Armor class: 29
 Touch: 14
 Flat-footed: 24
 AC modifiers: +6 armor, +4 Dex, +1 dodge, +9 natural, -1 size
-Hit points: 141 (8d10+5d10+70\~13)
+Hit points: 141 (13 HD; 8d10+5d10+70)
 Fort: +11
 Ref: +16
 Will: +8
@@ -63,13 +63,11 @@ Immune: poison
 
 ::: statblock
 Speed: 30 ft.
-Constrict: 1d8+1
-Fav En: humans +2, monstrous humanoids +4
 Melee: 2 claws +16 (1d6+2), snake bite +16 (1d6+2 plus poison), tail slap +11 (1d8+1 plus [grab](ref/umr/grab)) or mwk scimitar +15/+10/+5 (1d8+2/18-20)
 Ranged: +2 seeking composite longbow +18/+13/+8 (2d6+4/×3)
 Reach: 10
 Space: 10
-Spec Att: petrifying gaze
+Spec Att: constrict (1d8+1), favored enemy (humans +2, monstrous humanoids +4), petrifying gaze
 :::
 
 ::: statblock

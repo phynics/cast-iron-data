@@ -21,7 +21,7 @@ creature_type = "fey"
 size = "small"
 alignment = "neutral evil"
 ac = "20/15/16"
-hp = "60~8d6+32"
+hp = "60 (8d6+32); fast healing 3"
 fortitude = "+6"
 reflex = "+10"
 will = "+7"
@@ -51,12 +51,11 @@ Armor class: 20
 Touch: 15
 Flat-footed: 16
 AC modifiers: +2 armor, +4 Dex, +3 natural, +1 size
-Hit points: 60 (8d6+32)
+Hit points: 60 (8d6+32); [fast healing](ref/umr/fast-healing) 3
 Fort: +6
 Ref: +10
 Will: +7
 Dr: 10/cold iron
-Fh: 3
 Weaknesses: irreligious
 :::
 

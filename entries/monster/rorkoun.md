@@ -25,7 +25,7 @@ reflex = "+5"
 will = "+7"
 melee = "bite +11 (2d6+7 plus grab), tail slap +6 (2d6+3 plus grab)"
 ranged = "gob +6 (1d6 plus stuck)"
-special_attacks = "gob"
+special_attacks = "constrict (2d8+7)~gob"
 special_qualities = "deathwatch, squeeze"
 abilities = ["25", "14", "18", "9", "12", "10"]
 +++
@@ -59,19 +59,18 @@ Hit points: 76 (9d8+36)
 Fort: +9
 Ref: +5
 Will: +7
-Vulner: acid
+Weaknesses: vulnerability to acid
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., swim 40 ft.
-Constrict: 2d8+7
 Melee: bite +11 (2d6+7 plus [grab](ref/umr/grab)), tail slap +6 (2d6+3 plus grab)
 Ranged: gob +6 (1d6 plus stuck)
 Reach: 15
 Space: 15
-Spec Att: gob
+Spec Att: constrict (2d8+7), gob
 :::
 
 ### Statistics

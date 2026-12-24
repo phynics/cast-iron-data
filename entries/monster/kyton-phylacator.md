@@ -18,7 +18,7 @@ subtypes = ["evil", "extraplanar", "kyton", "lawful"]
 size = "medium"
 alignment = "lawful evil"
 ac = "32/12/30"
-hp = "297~18d10+198"
+hp = "297 (18d10+198); regeneration 15 (good weapons and spells, silver weapons)"
 fortitude = "+19"
 reflex = "+15"
 will = "+16"
@@ -51,13 +51,12 @@ Armor class: 32
 Touch: 12
 Flat-footed: 30
 AC modifiers: +6 armor, +2 Dex, +14 natural
-Hit points: 297 (18d10+198)
+Hit points: 297 (18d10+198); [regeneration](ref/umr/regeneration) 15 (good weapons and spells, silver weapons)
 Fort: +19
 Ref: +15
 Will: +16
 Dr: 15/good and silver
 Immune: cold, disease
-Regen: 15 (good weapons and spells, silver weapons)
 Sr: 29
 Weaknesses: iron chair (see text)
 :::

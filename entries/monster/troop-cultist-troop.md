@@ -19,11 +19,12 @@ subtypes = ["elf", "troop"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "21/16/15"
-hp = "144~17d8+68"
+hp = "144 (17d8+68); fast healing 5"
 fortitude = "+11"
 reflex = "+12"
 will = "+15; +2 vs. enchantments"
 melee = "troop (4d6+5 plus poison)"
+special_attacks = "channel negative energy (DC 14, 3d6)"
 special_qualities = "poison use, spellcasting"
 abilities = ["20", "21", "18", "10", "17", "15"]
 +++
@@ -49,12 +50,11 @@ Armor class: 21
 Touch: 16
 Flat-footed: 15
 AC modifiers: +5 armor, +5 Dex, +1 dodge
-Hit points: 144 (17d8+68)
+Hit points: 144 (17d8+68); [fast healing](ref/umr/fast-healing) 5
 Fort: +11
 Ref: +12
 Will: +15; +2 vs. enchantments
 Defensive abilities: swift healing, troop traits
-Fh: 5
 Immune: sleep
 Sr: 16
 Weaknesses: [light blindness](ref/umr/light-blindness)
@@ -64,7 +64,7 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 
 ::: statblock
 Speed: 30 ft.
-Ch N En: DC 14, 3d6
+Spec Att: channel negative energy (DC 14, 3d6)
 Melee: troop (4d6+5 plus poison)
 Reach: 5
 Space: 20

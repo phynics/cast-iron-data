@@ -24,7 +24,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+2"
 melee = "swarm (1d6 plus disease)"
-special_attacks = "disease"
+special_attacks = "disease~distraction (DC 12)"
 abilities = ["2", "15", "13", "2", "13", "2"]
 +++
 
@@ -61,11 +61,10 @@ Defensive abilities: swarm traits
 
 ::: statblock
 Speed: 15 ft., climb 15 ft., swim 15 ft.
-Distraction: 12
 Melee: swarm (1d6 plus disease)
 Reach: 0
 Space: 10
-Spec Att: disease
+Spec Att: disease, distraction (DC 12)
 :::
 
 ### Statistics

@@ -18,7 +18,7 @@ subtypes = ["aquatic", "giant", "native", "oni", "shapechanger", "water"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "32/11/29"
-hp = "297~22d10+176"
+hp = "297 (22d10+176); regeneration 10 (fire or good spells)"
 fortitude = "+21"
 reflex = "+10"
 will = "+18"
@@ -50,13 +50,12 @@ Armor class: 32
 Touch: 11
 Flat-footed: 29
 AC modifiers: +6 armor, +3 Dex, +15 natural, -2 size
-Hit points: 297 (22d10+176)
+Hit points: 297 (22d10+176); [regeneration](ref/umr/regeneration) 10 (fire or good spells)
 Fort: +21
 Ref: +10
 Will: +18
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
 Immune: acid
-Regen: 10 (fire or good spells)
 Sr: 29
 :::
 

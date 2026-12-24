@@ -24,6 +24,7 @@ fortitude = "+6"
 reflex = "+4"
 will = "+2"
 melee = "swarm (2d6)"
+special_attacks = "distraction (DC 14)"
 abilities = ["1", "14", "13", "-", "10", "2"]
 +++
 
@@ -60,7 +61,7 @@ Immune: mind-affecting effects, swarm traits, weapon damage
 
 ::: statblock
 Speed: 30 ft., swim 20 ft.
-Distraction: 14
+Spec Att: distraction (DC 14)
 Melee: swarm (2d6)
 Reach: 0
 Space: 10

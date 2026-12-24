@@ -19,7 +19,7 @@ subtypes = ["evil", "native"]
 size = "large"
 alignment = "neutral evil"
 ac = "43/35/31"
-hp = "565~29d10+406"
+hp = "565 (29d10+406); regeneration 25 (deific or mythic)"
 fortitude = "+23"
 reflex = "+28"
 will = "+28"
@@ -52,14 +52,13 @@ Armor class: 43
 Touch: 35
 Flat-footed: 31
 AC modifiers: +12 Dex, +8 natural, +14 profane, -1 size
-Hit points: 565 (29d10+406)
+Hit points: 565 (29d10+406); [regeneration](ref/umr/regeneration) 25 (deific or mythic)
 Fort: +23
 Ref: +28
 Will: +28
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm effects, cold, compulsion effects, death effects, disease, energy drain, mind-affecting effects, petrification, poison, sonic
-Regen: 25 (deific or mythic)
 Resist: acid 25, electricity 25, fire 25
 Sr: 36
 :::

@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+7"
 will = "+7"
 melee = "bite +15 (1d8+10), 2 claws +15 (1d6+7), 2 wings +13 (1d4+3)"
-special_attacks = "spectral attacks~spirit eater"
+special_attacks = "breath weapon (60-ft. line, DC 18, 6d8 force)~spectral attacks~spirit eater"
 special_qualities = "compression"
 abilities = ["24", "13", "18", "15", "12", "13"]
 +++
@@ -62,12 +62,11 @@ Sr: 18
 
 ::: statblock
 Speed: 40 ft., fly 150 ft. (average)
-Br Weap: 60-ft. line, DC 18, 6d8 force
 Melee: bite +15 (1d8+10), 2 claws +15 (1d6+7), 2 wings +13 (1d4+3)
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 5
-Spec Att: spectral attacks, spirit eater
+Spec Att: breath weapon (60-ft. line, DC 18, 6d8 force), spectral attacks, spirit eater
 :::
 
 ### Statistics

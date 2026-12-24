@@ -27,7 +27,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+9"
 melee = "incorporeal touch +10 (1d8 plus energy drain)"
-special_attacks = "create spawn"
+special_attacks = "create spawn~energy drain (2 levels, DC 16)"
 abilities = ["-", "16", "-", "14", "16", "15"]
 +++
 
@@ -58,8 +58,7 @@ Hit points: 52 (8d8+16)
 Fort: +4
 Ref: +5
 Will: +9
-Chan Res: +2
-Incorporeal: present
+Defensive abilities: incorporeal, channel resistance +2
 Weaknesses: resurrection vulnerability, sunlight powerlessness
 :::
 
@@ -67,9 +66,8 @@ Weaknesses: resurrection vulnerability, sunlight powerlessness
 
 ::: statblock
 Speed: fly 80 ft. (perfect)
-E Drain: 2 levels, DC 16
 Melee: incorporeal touch +10 (1d8 plus energy drain)
-Spec Att: create spawn
+Spec Att: create spawn, energy drain (2 levels, DC 16)
 :::
 
 ### Statistics

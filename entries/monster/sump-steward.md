@@ -18,7 +18,7 @@ creature_type = "plant"
 size = "large"
 alignment = "neutral"
 ac = "23/11/21"
-hp = "105~14d8+42"
+hp = "105 (14d8+42); regeneration 10 (acid or fire)"
 fortitude = "+12"
 reflex = "+8"
 will = "+8"
@@ -49,12 +49,11 @@ Armor class: 23
 Touch: 11
 Flat-footed: 21
 AC modifiers: +2 Dex, +12 natural, -1 size
-Hit points: 105 (14d8+42)
+Hit points: 105 (14d8+42); [regeneration](ref/umr/regeneration) 10 (acid or fire)
 Fort: +12
 Ref: +8
 Will: +8
 Immune: [plant traits](ref/umr/plant-traits)
-Regen: 10 (acid or fire)
 :::
 
 ### Offense

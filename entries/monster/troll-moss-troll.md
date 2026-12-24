@@ -19,7 +19,7 @@ subtypes = ["giant", "shapechanger"]
 size = "large"
 alignment = "chaotic evil"
 ac = "15/13/11"
-hp = "30~4d8+12"
+hp = "30 (4d8+12); regeneration 5 (fire)"
 fortitude = "+7"
 reflex = "+5"
 will = "+4"
@@ -50,13 +50,11 @@ Armor class: 15
 Touch: 13
 Flat-footed: 11
 AC modifiers: +4 Dex, +2 natural, -1 size
-Hit points: 30 (4d8+12)
+Hit points: 30 (4d8+12); [regeneration](ref/umr/regeneration) 5 (fire)
 Fort: +7
 Ref: +5
 Will: +4
-Regen: 5 (fire)
-Vulner: fire
-Weaknesses: fear of fire
+Weaknesses: fear of fire, vulnerable to fire
 :::
 
 ### Offense

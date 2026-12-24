@@ -18,7 +18,7 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar"]
 size = "tiny"
 alignment = "chaotic evil"
 ac = "16/14/14"
-hp = "16~3d10"
+hp = "16 (3d10); fast healing 2"
 fortitude = "+1"
 reflex = "+5"
 will = "+4"
@@ -49,12 +49,11 @@ Armor class: 16
 Touch: 14
 Flat-footed: 14
 AC modifiers: +2 Dex, +2 natural, +2 size
-Hit points: 16 (3d10)
+Hit points: 16 (3d10); [fast healing](ref/umr/fast-healing) 2
 Fort: +1
 Ref: +5
 Will: +4
 Dr: 5/cold iron or good
-Fh: 2
 Immune: electricity, poison
 Resist: acid 10, cold 10, fire 10
 :::

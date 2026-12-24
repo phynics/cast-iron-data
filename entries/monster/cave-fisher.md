@@ -24,6 +24,7 @@ reflex = "+2"
 will = "+1"
 melee = "2 claws +5 (1d4+3)"
 ranged = "filament +3 (drag)"
+special_attacks = "pull (filament, 10 feet)"
 abilities = ["17", "12", "17", "-", "10", "4"]
 +++
 
@@ -60,7 +61,7 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 20 ft., climb 20 ft.
 Melee: 2 claws +5 (1d4+3)
-Pull: filament, 10 feet
+Spec Att: pull (filament, 10 feet)
 Ranged: filament +3 (drag)
 :::
 

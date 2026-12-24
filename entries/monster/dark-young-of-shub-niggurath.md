@@ -23,7 +23,7 @@ fortitude = "+11"
 reflex = "+9"
 will = "+13"
 melee = "4 tentacles +19 (1d8+10/19-20 plus grab)"
-special_attacks = "sucking maws"
+special_attacks = "constrict (1d8+10)~sucking maws~trample (1d8+15, DC 27)"
 abilities = ["30", "17", "24", "16", "19", "21"]
 +++
 
@@ -62,12 +62,10 @@ Immune: acid, electricity, fire, poison
 
 ::: statblock
 Speed: 30 ft.
-Constrict: 1d8+10
 Melee: 4 tentacles +19 (1d8+10/19-20 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: sucking maws
-Trample: 1d8+15, DC 27
+Spec Att: constrict (1d8+10), sucking maws, trample (1d8+15, DC 27)
 :::
 
 ::: statblock

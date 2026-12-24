@@ -18,12 +18,12 @@ subtypes = ["aquatic", "extraplanar", "mythic", "shapechanger"]
 size = "colossal"
 alignment = "neutral"
 ac = "38/5/37"
-hp = "399~22d10+278"
+hp = "399 (22d10+278); fast healing 10"
 fortitude = "+22"
 reflex = "+18"
 will = "+14"
 melee = "bite +29 (4d8+14 plus grab and poison and pull or push), slam +29 (4d6+14)"
-special_attacks = "amazing initiative"
+special_attacks = "amazing initiative~constrict (4d8+21)~fast swallow~mythic power (8/day, surge +1d10)~pull (bite, 30 ft.)~push (bite, 30 ft.)~swallow whole (4d8 acid damage, AC 26, 39 hp)"
 special_qualities = "amphibious, change shape (any snake; polymorph), compression"
 abilities = ["38", "13", "28", "19", "20", "21"]
 +++
@@ -55,13 +55,12 @@ Armor class: 38
 Touch: 5
 Flat-footed: 37
 AC modifiers: +1 Dex, +2 insight, +33 natural, -8 size
-Hit points: 399 (22d10+278)
+Hit points: 399 (22d10+278); [fast healing](ref/umr/fast-healing) 10
 Fort: +22
 Ref: +18
 Will: +14
 Defensive abilities: mythic saving throws
 Dr: 10/epic and magic
-Fh: 10
 Immune: acid, cold, electricity, poison
 Resist: fire 10
 Sr: 32
@@ -71,16 +70,10 @@ Sr: 32
 
 ::: statblock
 Speed: 40 ft., burrow 40 ft., swim 90 ft., fly 20 ft. (average)
-Constrict: 4d8+21
-F Swallow: present
-M Power: 8/day, surge +1d10
 Melee: bite +29 (4d8+14 plus [grab](ref/umr/grab) and poison and pull or push), slam +29 (4d6+14)
-Pull: bite, 30 ft.
-Push: bite, 30 ft.
 Reach: 30
 Space: 30
-Spec Att: amazing initiative
-Swallow: 4d8 acid damage, AC 26, 39 hp
+Spec Att: amazing initiative, constrict (4d8+21), fast swallow, mythic power (8/day, surge +1d10), pull (bite, 30 ft.), push (bite, 30 ft.), swallow whole (4d8 acid damage, AC 26, 39 hp)
 :::
 
 ::: statblock

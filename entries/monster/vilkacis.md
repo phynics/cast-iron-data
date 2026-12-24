@@ -56,11 +56,9 @@ Hit points: 85 (10d8+4)
 Fort: +6
 Ref: +11
 Will: +9
-Chan Res: +2
-Defensive abilities: rejuvenation
+Defensive abilities: channel resistance +2, incorporeal, rejuvenation
 Dr: 10/silver
 Immune: cold, [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 Weaknesses: vulnerability to silver
 :::
 

@@ -24,7 +24,7 @@ fortitude = "+4"
 reflex = "+6"
 will = "+4"
 melee = "spear +6 (1d8+4/×3)"
-special_attacks = "sprint"
+special_attacks = "sneak attack +2d6~sprint"
 abilities = ["17", "20", "16", "11", "10", "11"]
 +++
 
@@ -64,8 +64,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 ::: statblock
 Speed: 10 ft., swim 40 ft.
 Melee: spear +6 (1d8+4/×3)
-Sneak: +2d6
-Spec Att: sprint
+Spec Att: sneak attack +2d6, sprint
 :::
 
 ### Statistics

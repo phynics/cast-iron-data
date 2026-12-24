@@ -23,6 +23,7 @@ fortitude = "+12"
 reflex = "+16"
 will = "+17"
 melee = "bite +25 (2d8+11/19-20 plus grab and poison), 2 wings +20 (1d8+5 plus burn and stoke flames)"
+special_attacks = "breath weapon (50-ft. cone, 12d6 fire, Reflex DC 25 half, usable every 1d4 rounds)~burn (2d6 fire, DC 25)~constrict (2d8+11 plus burn)"
 special_qualities = "holy fire"
 abilities = ["32", "19", "24", "17", "24", "23"]
 +++
@@ -62,9 +63,7 @@ Sr: 25
 
 ::: statblock
 Speed: 30 ft., fly 120 ft. (poor)
-Br Weap: 50-ft. cone, 12d6 fire, Reflex DC 25 half, usable every 1d4 rounds
-Burn: 2d6 fire, DC 25
-Constrict: 2d8+11 plus burn
+Spec Att: breath weapon (50-ft. cone, 12d6 fire, Reflex DC 25 half, usable every 1d4 rounds), burn (2d6 fire, DC 25), constrict (2d8+11 plus burn)
 Melee: bite +25 (2d8+11/19-20 plus [grab](ref/umr/grab) and poison), 2 wings +20 (1d8+5 plus burn and stoke flames)
 Reach: 15
 Space: 15

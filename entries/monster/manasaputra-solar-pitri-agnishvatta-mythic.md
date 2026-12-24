@@ -24,7 +24,7 @@ reflex = "+21"
 will = "+23; +2 vs. enchantment"
 melee = "4 slams +35 (3d6+12/19-20)"
 ranged = "4 disintegration rays +30 touch (10d6)"
-special_attacks = "disintegration rays~radiant transformation (DC 30)"
+special_attacks = "disintegration rays~mythic power (8/day, surge +1d10)~radiant transformation (DC 30)"
 special_qualities = "formless, mythic spell-like abilities, positive energy affinity, subjective appearance, unending"
 abilities = ["35", "25", "26", "24", "28", "27"]
 +++
@@ -68,10 +68,9 @@ Sr: 33
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (perfect)
-M Power: 8/day, surge +1d10
 Melee: 4 slams +35 (3d6+12/19-20)
 Ranged: 4 disintegration rays +30 touch (10d6)
-Spec Att: disintegration rays, radiant transformation (DC 30)
+Spec Att: disintegration rays, mythic power (8/day, surge +1d10), radiant transformation (DC 30)
 :::
 
 ::: statblock

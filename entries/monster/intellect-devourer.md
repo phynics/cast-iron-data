@@ -23,7 +23,7 @@ fortitude = "+7"
 reflex = "+8"
 will = "+8"
 melee = "4 claws +13 (1d4+1)"
-special_attacks = "body thief"
+special_attacks = "body thief~sneak attack +3d6"
 abilities = ["12", "23", "21", "16", "10", "17"]
 +++
 
@@ -65,8 +65,7 @@ Weaknesses: vulnerable to _[protection from evil](ref/spell/protection-from-evil
 ::: statblock
 Speed: 40 ft.
 Melee: 4 claws +13 (1d4+1)
-Sneak: +3d6
-Spec Att: body thief
+Spec Att: body thief, sneak attack +3d6
 :::
 
 ::: statblock

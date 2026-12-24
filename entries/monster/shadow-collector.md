@@ -23,7 +23,7 @@ fortitude = "+8"
 reflex = "+15"
 will = "+11"
 melee = "2 claws +15 (1d6+2)"
-special_attacks = "steal shadow~tear shadow"
+special_attacks = "sneak attack +3d6~steal shadow~tear shadow"
 special_qualities = "no shadow"
 abilities = ["14", "24", "19", "15", "17", "18"]
 +++
@@ -62,8 +62,7 @@ Sr: 19
 ::: statblock
 Speed: 40 ft.
 Melee: 2 claws +15 (1d6+2)
-Sneak: +3d6
-Spec Att: steal shadow, tear shadow
+Spec Att: sneak attack +3d6, steal shadow, tear shadow
 :::
 
 ::: statblock

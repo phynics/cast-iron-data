@@ -23,7 +23,7 @@ fortitude = "+9"
 reflex = "+6"
 will = "+2"
 melee = "2 slams +10 (1d6+4), bite +10 (1d6+4 plus bleed and 1d6 cold)"
-special_attacks = "bleed 1d4~mutilating gouge"
+special_attacks = "bleed 1d4~breath weapon (10-ft. cone, 3d6 cold, Reflex half DC 17, usable every 1d4 rounds)~mutilating gouge~powerful charge (slam, 2d6+6)"
 special_qualities = "icewalking"
 abilities = ["21", "13", "18", "10", "11", "14"]
 +++
@@ -58,17 +58,15 @@ Dr: 5/cold iron or good
 Immune: cold, electricity, poison
 Resist: acid 10, fire 10
 Sr: 16
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., climb 30 ft.
-Br Weap: 10-ft. cone, 3d6 cold, Reflex half DC 17, usable every 1d4 rounds
 Melee: 2 slams +10 (1d6+4), bite +10 (1d6+4 plus bleed and 1d6 cold)
-Pow Ch: slam, 2d6+6
-Spec Att: bleed 1d4, mutilating gouge
+Spec Att: bleed 1d4, breath weapon (10-ft. cone, 3d6 cold, Reflex half DC 17, usable every 1d4 rounds), mutilating gouge, powerful charge (slam, 2d6+6)
 :::
 
 ::: statblock

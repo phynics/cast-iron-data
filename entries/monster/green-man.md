@@ -19,13 +19,13 @@ subtypes = ["shapechanger"]
 size = "medium"
 alignment = "neutral"
 ac = "44/32/33"
-hp = "595~34d8+442"
+hp = "595 (34d8+442); regeneration 20 (deific or mythic)"
 fortitude = "+32"
 reflex = "+23"
 will = "+22"
 melee = "2 slams +40 (1d8+15/19-20 plus absorb magic), 6 vines +40 (2d6+15/19-20 plus grab)"
 ranged = "6 thorns +35 (2d6+15)"
-special_attacks = "absorb magic"
+special_attacks = "absorb magic~constrict (2d6+15)~grab (Colossal)"
 special_qualities = "change shape (Colossal or smaller tree; tree shape), deific, green empathy +43"
 abilities = ["40", "31", "36", "25", "32", "29"]
 +++
@@ -38,11 +38,10 @@ Challenge rating: 26
 aura: green caress (60 ft., DC 36)
 greensight: 60
 Initiative: +14
-Lifesense: present
 Size: medium
 Alignment: Neutral
 Perception: +11
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Greensight 60 ft., Lifesense, Low-light vision
 Type: plant
 Subtype: Shapechanger
 Experience points: 2,457,600
@@ -55,14 +54,13 @@ Armor class: 44
 Touch: 32
 Flat-footed: 33
 AC modifiers: +10 Dex, +1 dodge, +11 insight, +12 natural
-Hit points: 595 (34d8+442)
+Hit points: 595 (34d8+442); [regeneration](ref/umr/regeneration) 20 (deific or mythic)
 Fort: +32
 Ref: +23
 Will: +22
 Defensive abilities: wilderness insight
 Dr: 15/epic and slashing
 Immune: ability damage, ability drain, daze, electricity, petrification, [plant traits](ref/umr/plant-traits), stagger
-Regen: 20 (deific or mythic)
 Sr: 37
 :::
 
@@ -70,14 +68,12 @@ Sr: 37
 
 ::: statblock
 Speed: 40 ft., climb 40 ft.
-Constrict: 2d6+15
-Grab: Colossal
 Melee: 2 slams +40 (1d8+15/19-20 plus absorb magic), 6 vines +40 (2d6+15/19-20 plus grab)
 Ranged: 6 thorns +35 (2d6+15)
 Reach: 5
 Reach P: 30 ft. with vines
 Space: 5
-Spec Att: absorb magic
+Spec Att: absorb magic, constrict (2d6+15), grab (Colossal)
 :::
 
 ::: statblock

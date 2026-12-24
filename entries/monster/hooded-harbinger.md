@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+11"
 will = "+13"
 melee = "2 slams +20 (2d6+8/19-20 plus trip) or melee touch +20 (bloodless touch)"
-special_attacks = "manifest Yellow Sign~prophetic utterance"
+special_attacks = "channel negative energy (3/day, DC 21, command undead only)~manifest Yellow Sign~prophetic utterance"
 special_qualities = "terrible visage"
 abilities = ["26", "18", "21", "16", "13", "17"]
 +++
@@ -65,11 +65,10 @@ Sr: 23
 
 ::: statblock
 Speed: 30 ft.
-Ch N En: 3/day, DC 21, command undead only
 Melee: 2 slams +20 (2d6+8/19-20 plus [trip](ref/umr/trip)) or melee touch +20 (bloodless touch)
 Reach: 10
 Space: 5
-Spec Att: manifest Yellow Sign, prophetic utterance
+Spec Att: channel negative energy (3/day, DC 21, command undead only), manifest Yellow Sign, prophetic utterance
 :::
 
 ::: statblock

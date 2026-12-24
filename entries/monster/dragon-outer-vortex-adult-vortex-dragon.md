@@ -24,7 +24,7 @@ fortitude = "+17"
 reflex = "+13"
 will = "+14"
 melee = "bite +23 (2d8+12/19-20), 2 claws +23 (2d6+8), 2 wings +21 (1d8+4), tail slap +21 (2d6+12)"
-special_attacks = "crush~fragmented strike"
+special_attacks = "breath weapon (50-ft. cone, 12d8 fire, DC 23)~crush~fragmented strike"
 special_qualities = "agile, galactic emissary, no breath, starflight"
 abilities = ["27", "12", "21", "20", "19", "20"]
 +++
@@ -56,19 +56,18 @@ Will: +14
 Dr: 5/magic
 Immune: fire, paralysis, sleep
 Sr: 25
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (good)
-Br Weap: 50-ft. cone, 12d8 fire, DC 23
 Melee: bite +23 (2d8+12/19-20), 2 claws +23 (2d6+8), 2 wings +21 (1d8+4), tail slap +21 (2d6+12)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: crush, fragmented strike
+Spec Att: breath weapon (50-ft. cone, 12d8 fire, DC 23), crush, fragmented strike
 :::
 
 ::: statblock

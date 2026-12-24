@@ -26,7 +26,7 @@ fortitude = "+11"
 reflex = "+11"
 will = "+6"
 melee = "bite +14 (1d8+5), tail slap +11 (1d6+2 plus grab), 2 tentacles +11 (1d6+2 plus confusion)"
-special_attacks = "adaptive strike~coalesce chaos"
+special_attacks = "adaptive strike~coalesce chaos~constrict (1d6+5)"
 special_qualities = "change shape (polymorph)"
 abilities = ["20", "17", "20", "11", "16", "15"]
 +++
@@ -69,11 +69,10 @@ Sr: 18
 
 ::: statblock
 Speed: 30 ft., swim 30 ft., fly 30 ft. (perfect)
-Constrict: 1d6+5
 Melee: bite +14 (1d8+5), tail slap +11 (1d6+2 plus [grab](ref/umr/grab)), 2 tentacles +11 (1d6+2 plus confusion)
 Reach: 10
 Space: 10
-Spec Att: adaptive strike, coalesce chaos
+Spec Att: adaptive strike, coalesce chaos, constrict (1d6+5)
 :::
 
 ::: statblock

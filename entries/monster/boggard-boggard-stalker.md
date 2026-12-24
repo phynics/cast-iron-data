@@ -19,13 +19,13 @@ subtypes = ["boggard"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "19/12/18"
-hp = "95~3d8+7d10+44~10"
+hp = "95 (10 HD; 3d8+7d10+44)"
 fortitude = "+12"
 reflex = "+8"
 will = "+5"
 melee = "+1 handaxe +14/+9 (1d6+6/19-20/×3), +1 handaxe +14/+9 (1d6+6/19-20/×3), tongue +9 touch (sticky tongue)"
 ranged = "javelin +10 (1d6+5)"
-special_attacks = "combat style (two-weapon)~terrifying croak (DC 12)"
+special_attacks = "combat style (two-weapon)~favored enemy (dragons +2, humans +4)~terrifying croak (DC 12)"
 special_qualities = "favored terrain (swamp +2), hold breath, hunter's bond (companions), swamp stride, track +3, wild empathy +6, woodland stride"
 abilities = ["20", "13", "16", "8", "13", "8"]
 +++
@@ -51,7 +51,7 @@ Armor class: 19
 Touch: 12
 Flat-footed: 18
 AC modifiers: +4 armor, +1 deflection, +1 Dex, +3 natural
-Hit points: 95 (3d8+7d10+44\~10)
+Hit points: 95 (10 HD; 3d8+7d10+44)
 Fort: +12
 Ref: +8
 Will: +5
@@ -61,10 +61,9 @@ Will: +5
 
 ::: statblock
 Speed: 20 ft., swim 30 ft.
-Fav En: dragons +2, humans +4
 Melee: +1 handaxe +14/+9 (1d6+6/19-20/×3), +1 handaxe +14/+9 (1d6+6/19-20/×3), tongue +9 touch (sticky tongue)
 Ranged: javelin +10 (1d6+5)
-Spec Att: combat style (two-weapon), terrifying croak (DC 12)
+Spec Att: combat style (two-weapon), favored enemy (dragons +2, humans +4), terrifying croak (DC 12)
 :::
 
 ::: statblock

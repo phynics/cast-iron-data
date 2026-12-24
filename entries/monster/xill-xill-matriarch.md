@@ -25,7 +25,7 @@ reflex = "+10"
 will = "+12"
 melee = "mwk short sword +19/+14/+9 (1d6+5/19-20), mwk short sword +19/+14 (1d6+5/19-20), claw +18 (1d4+5 plus grab), bite +13 (1d3+2 plus paralysis) or 4 claws +18 (1d4+5 plus grab), bite +18 (1d3+5 plus paralysis)"
 ranged = "mwk composite longbow +18/+13/+8 (1d8+5/×3), mwk composite longbow +18/+13 (1d8+5/×3)"
-special_attacks = "implant"
+special_attacks = "implant~paralysis (1d4 hours, DC 20)"
 special_qualities = "matriarch weapon mastery, swift planewalk"
 abilities = ["21", "18", "18", "15", "18", "19"]
 +++
@@ -63,9 +63,8 @@ Will: +12
 ::: statblock
 Speed: 40 ft.
 Melee: mwk short sword +19/+14/+9 (1d6+5/19-20), mwk short sword +19/+14 (1d6+5/19-20), claw +18 (1d4+5 plus [grab](ref/umr/grab)), bite +13 (1d3+2 plus paralysis) or 4 claws +18 (1d4+5 plus grab), bite +18 (1d3+5 plus paralysis)
-Paralysis: 1d4 hours, DC 20
 Ranged: mwk composite longbow +18/+13/+8 (1d8+5/×3), mwk composite longbow +18/+13 (1d8+5/×3)
-Spec Att: implant
+Spec Att: implant, paralysis (1d4 hours, DC 20)
 :::
 
 ### Statistics

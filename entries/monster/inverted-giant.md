@@ -19,12 +19,12 @@ subtypes = ["giant"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "25/10/23"
-hp = "152~16d8+80"
+hp = "152 (16d8+80); fast healing 4"
 fortitude = "+15"
 reflex = "+7"
 will = "+7"
 melee = "bite +19 (2d8+9 plus grab), 2 claws +19 (1d8+9 plus 1d6 energy)"
-special_attacks = "runes"
+special_attacks = "grab (Large)~rock throwing (120 ft.)~runes~swallow whole (2d8+13 bludgeoning damage, AC 17, 15 hp)"
 abilities = ["29", "14", "20", "9", "11", "16"]
 +++
 
@@ -48,27 +48,23 @@ Armor class: 25
 Touch: 10
 Flat-footed: 23
 AC modifiers: +2 Dex, +15 natural, -2 size
-Hit points: 152 (16d8+80)
+Hit points: 152 (16d8+80); [fast healing](ref/umr/fast-healing) 4
 Fort: +15
 Ref: +7
 Will: +7
 Defensive abilities:
-Fh: 4
 Resist: cold 10, electricity 10, fire 10
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Grab: Large
 Melee: bite +19 (2d8+9 plus grab), 2 claws +19 (1d8+9 plus 1d6 energy)
 Reach: 15
-Rock Th: 120 ft.
 Space: 15
-Spec Att: runes
-Swallow: 2d8+13 bludgeoning damage, AC 17, 15 hp
+Spec Att: grab (Large), rock throwing (120 ft.), runes, swallow whole (2d8+13 bludgeoning damage, AC 17, 15 hp)
 :::
 
 ### Statistics

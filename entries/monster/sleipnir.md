@@ -23,6 +23,7 @@ fortitude = "+14"
 reflex = "+15"
 will = "+9"
 melee = "bite +19 (1d8+6), 4 hooves +17 (1d8+3)"
+special_attacks = "breath weapon (DC 22)~powerful charge (hooves, 2d8+12)~trample (1d8+9, DC 23)"
 abilities = ["22", "18", "21", "10", "17", "13"]
 +++
 
@@ -58,14 +59,11 @@ Resist: cold 10
 ### Offense
 
 ::: statblock
-Speed: 80 ft.
-Br Weap: DC 22
+Speed: 80 ft.; _[air walk](ref/spell/air-walk)_
+Spec Att: breath weapon (DC 22), powerful charge (hooves, 2d8+12), trample (1d8+9, DC 23)
 Melee: bite +19 (1d8+6), 4 hooves +17 (1d8+3)
-Pow Ch: hooves, 2d8+12
 Reach: 5
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 10
-Trample: 1d8+9, DC 23
 :::
 
 ::: statblock

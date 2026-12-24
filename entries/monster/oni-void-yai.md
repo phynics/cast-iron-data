@@ -18,13 +18,13 @@ subtypes = ["giant", "native", "oni", "shapechanger"]
 size = "huge"
 alignment = "lawful evil"
 ac = "36/9/35"
-hp = "379~23d10+253"
+hp = "379 (23d10+253); regeneration 15 (fire or good spells)"
 fortitude = "+24"
 reflex = "+9"
 will = "+21"
 melee = "mwk greatclub +39/+34/+29/+24 (3d8+25/19-20) or 2 slams +38 (2d6+17)"
 ranged = "void missile +23 touch (6d6 plus energy drain)"
-special_attacks = "commanding voice~void trap"
+special_attacks = "commanding voice~energy drain (2 levels, DC 28)~void trap"
 special_qualities = "change shape (Large, Huge, or Gargantuan humanoid; giant form II), void form"
 abilities = ["44", "15", "32", "18", "23", "25"]
 +++
@@ -51,26 +51,23 @@ Armor class: 36
 Touch: 9
 Flat-footed: 35
 AC modifiers: +9 armor, +1 Dex, +18 natural, -2 size
-Hit points: 379 (23d10+253)
+Hit points: 379 (23d10+253); [regeneration](ref/umr/regeneration) 15 (fire or good spells)
 Fort: +24
 Ref: +9
 Will: +21
 Immune: cold
-Regen: 15 (fire or good spells)
 Sr: 31
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 40 ft., fly 40 ft. (good)
-E Drain: 2 levels, DC 28
+Speed: 40 ft., fly 40 ft. (good); 60 ft., fly 60 ft. without armor
 Melee: mwk greatclub +39/+34/+29/+24 (3d8+25/19-20) or 2 slams +38 (2d6+17)
 Ranged: void missile +23 touch (6d6 plus energy drain)
 Reach: 15
-Sp Extra: 60 ft., fly 60 ft. without armor
 Space: 15
-Spec Att: commanding voice, void trap
+Spec Att: commanding voice, energy drain (2 levels, DC 28), void trap
 :::
 
 ::: statblock

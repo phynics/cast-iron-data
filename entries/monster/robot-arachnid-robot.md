@@ -56,8 +56,7 @@ Ref: +1
 Will: +1
 Immune: [construct traits](ref/umr/construct-traits)
 Resist: fire 5
-Vulner: electricity
-Weaknesses: fragile, vulnerable to critical hits
+Weaknesses: fragile, vulnerable to critical hits, vulnerable to electricity
 :::
 
 ### Offense

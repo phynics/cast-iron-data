@@ -24,6 +24,7 @@ fortitude = "+8"
 reflex = "+3"
 will = "+1"
 melee = "tentacles +3 (2d6+1 plus grab and poison)"
+special_attacks = "swallow whole (1d6+1 bludgeoning damage, AC 11, 3 hp)"
 special_qualities = "anchored, sightless"
 abilities = ["12", "15", "18", "-", "10", "2"]
 +++
@@ -54,7 +55,7 @@ Hit points: 34 (4d8+16)
 Fort: +8
 Ref: +3
 Will: +1
-Amorph: present
+Defensive abilities: amorphous
 Immune: gaze attacks, mind-affecting effects, poison, vision-based effects
 :::
 
@@ -65,7 +66,7 @@ Speed: 5 ft.
 Melee: tentacles +3 (2d6+1 plus [grab](ref/umr/grab) and poison)
 Reach: 10
 Space: 10
-Swallow: 1d6+1 bludgeoning damage, AC 11, 3 hp
+Spec Att: swallow whole (1d6+1 bludgeoning damage, AC 11, 3 hp)
 :::
 
 ### Statistics

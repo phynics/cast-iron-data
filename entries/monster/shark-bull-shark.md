@@ -34,11 +34,10 @@ Challenge rating: 2
 Type: animal
 blindsense: 30
 Initiative: +6
-Keen Scent: present
 Size: medium
 Alignment: Neutral
 Perception: +6
-Senses: Low-light vision
+Senses: Blindsense 30 ft., Keen scent, Low-light vision
 Subtype: Aquatic
 Experience points: 600
 :::

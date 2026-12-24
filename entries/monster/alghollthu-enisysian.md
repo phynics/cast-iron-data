@@ -23,7 +23,7 @@ fortitude = "+3"
 reflex = "+4"
 will = "+7"
 melee = "2 tentacles +4 (1d4 plus grab and slime)"
-special_attacks = "alghollthu's bane"
+special_attacks = "alghollthu's bane~grab (Large)"
 special_qualities = "change shape (Tiny or Small animal; greater polymorph), symbiotic bond"
 abilities = ["11", "16", "14", "13", "16", "12"]
 +++
@@ -63,11 +63,10 @@ Sr: 15
 
 ::: statblock
 Speed: 20 ft., swim 60 ft.
-Grab: Large
 Melee: 2 tentacles +4 (1d4 plus grab and slime)
 Reach: 10
 Space: 5
-Spec Att: alghollthu's bane
+Spec Att: alghollthu's bane, grab (Large)
 :::
 
 ::: statblock

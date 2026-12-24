@@ -24,7 +24,7 @@ fortitude = "+21"
 reflex = "+16"
 will = "+21"
 melee = "bite +34 (4d6+19), 2 claws +34 (2d8+13), 2 wings +32 (2d6+6), tail slap +32 (2d8+19)"
-special_attacks = "channel life (10/day)~channel radiation (DC 29)~crush~primal fire~tail sweep"
+special_attacks = "breath weapon (120-ft. line, 20d10 fire, DC 29)~channel life (10/day)~channel radiation (DC 29)~crush~primal fire~tail sweep"
 special_qualities = "no breath, starflight"
 abilities = ["36", "11", "24", "23", "20", "25"]
 +++
@@ -62,12 +62,11 @@ Sr: 29
 
 ::: statblock
 Speed: 50 ft., fly 250 ft. (clumsy)
-Br Weap: 120-ft. line, 20d10 fire, DC 29
 Melee: bite +34 (4d6+19), 2 claws +34 (2d8+13), 2 wings +32 (2d6+6), tail slap +32 (2d8+19)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: channel life (10/day), channel radiation (DC 29), crush, primal fire, tail sweep
+Spec Att: breath weapon (120-ft. line, 20d10 fire, DC 29), channel life (10/day), channel radiation (DC 29), crush, primal fire, tail sweep
 :::
 
 ::: statblock

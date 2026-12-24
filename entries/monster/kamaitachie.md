@@ -23,7 +23,7 @@ fortitude = "+13"
 reflex = "+17"
 will = "+16"
 melee = "4 claws +19 (1d6+12/19-20/×3 plus bleed and pain)"
-special_attacks = "deadly claws~delayed doom~pain"
+special_attacks = "bleed (1d6)~deadly claws~delayed doom~pain"
 abilities = ["12", "27", "28", "15", "24", "23"]
 +++
 
@@ -63,9 +63,8 @@ Sr: 24
 
 ::: statblock
 Speed: 30 ft., fly 120 ft. (perfect)
-Bleed: 1d6
 Melee: 4 claws +19 (1d6+12/19-20/×3 plus bleed and pain)
-Spec Att: deadly claws, delayed doom, pain
+Spec Att: bleed (1d6), deadly claws, delayed doom, pain
 :::
 
 ::: statblock

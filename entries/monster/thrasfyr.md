@@ -19,12 +19,12 @@ subtypes = ["fire"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "32/9/31"
-hp = "279~18d10+180"
+hp = "279 (18d10+180); regeneration 15 (acid or cold)"
 fortitude = "+21"
 reflex = "+14"
 will = "+15"
 melee = "2 bites +26 (2d6+10), 4 claws +26 (1d8+10), gore +26 (2d6+10)"
-special_attacks = "entangling chains"
+special_attacks = "breath weapon (80-foot cone, 20d8 fire damage, Reflex DC 29 half, usable once every 1d4 rounds)~entangling chains~powerful charge (gore, 4d8+24)"
 special_qualities = "master's bond, planar acclimation"
 abilities = ["30", "13", "31", "5", "24", "20"]
 +++
@@ -51,28 +51,25 @@ Armor class: 32
 Touch: 9
 Flat-footed: 31
 AC modifiers: +1 Dex, +23 natural, -2 size
-Hit points: 279 (18d10+180)
+Hit points: 279 (18d10+180); [regeneration](ref/umr/regeneration) 15 (acid or cold)
 Fort: +21
 Ref: +14
 Will: +15
 Dr: 15/cold iron and slashing
 Immune: fire, sonic
-Regen: 15 (acid or cold)
 Resist: electricity 30
 Sr: 28
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 50 ft., climb 50 ft.
-Br Weap: 80-foot cone, 20d8 fire damage, Reflex DC 29 half, usable once every 1d4 rounds
 Melee: 2 bites +26 (2d6+10), 4 claws +26 (1d8+10), gore +26 (2d6+10)
-Pow Ch: gore, 4d8+24
 Reach: 15
 Space: 15
-Spec Att: entangling chains
+Spec Att: breath weapon (80-foot cone, 20d8 fire damage, Reflex DC 29 half, usable once every 1d4 rounds), entangling chains, powerful charge (gore, 4d8+24)
 :::
 
 ::: statblock

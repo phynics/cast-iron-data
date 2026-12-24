@@ -19,13 +19,13 @@ subtypes = ["aquatic"]
 size = "medium"
 alignment = "lawful evil"
 ac = "19/10/19"
-hp = "57~2d10+4d8+28~6"
+hp = "57 (6 HD; 2d10+4d8+28)"
 fortitude = "+7"
 reflex = "+4"
 will = "+11; +2 vs. good"
 melee = "mwk trident +10 (1d8+6), bite +4 (1d4+2)"
 ranged = "mwk underwater heavy crossbow +6 (1d10/19-20)"
-special_attacks = "blood frenzy~destructive smite (+2, 7/day)"
+special_attacks = "blood frenzy~channel negative energy (3/day, DC 12, 2d6)~destructive smite (+2, 7/day)"
 abilities = ["18", "10", "17", "14", "18", "11"]
 +++
 
@@ -54,7 +54,7 @@ Armor class: 19
 Touch: 10
 Flat-footed: 19
 AC modifiers: +4 armor, +5 natural
-Hit points: 57 (2d10+4d8+28\~6)
+Hit points: 57 (6 HD; 2d10+4d8+28)
 Fort: +7
 Ref: +4
 Will: +11; +2 vs. good
@@ -65,10 +65,9 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 
 ::: statblock
 Speed: 30 ft., swim 60 ft.
-Ch N En: 3/day, DC 12, 2d6
 Melee: mwk trident +10 (1d8+6), bite +4 (1d4+2)
 Ranged: mwk underwater heavy crossbow +6 (1d10/19-20)
-Spec Att: [blood frenzy](ref/monster/sahuagin), destructive smite (+2, 7/day)
+Spec Att: [blood frenzy](ref/monster/sahuagin), channel negative energy (3/day, DC 12, 2d6), destructive smite (+2, 7/day)
 :::
 
 ::: statblock

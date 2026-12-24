@@ -36,11 +36,10 @@ aura: blood feast (30 ft.)
 blindsense: 30
 Size: huge
 Initiative: +2
-Keen Scent: present
 Alignment: Lawful evil
 Type: Magical beast
 Perception: +20
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 30 ft., Darkvision 60 ft., Keen scent, Low-light vision
 Experience points: 4,800
 :::
 

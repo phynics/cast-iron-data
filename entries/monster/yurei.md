@@ -52,9 +52,7 @@ Hit points: 157 (15d8+90)
 Fort: +11
 Ref: +14
 Will: +16
-Chan Res: +2
-Defensive abilities: flicker
-Evasion: present
+Defensive abilities: channel resistance +2, evasion, flicker
 Immune: cold, [undead traits](ref/umr/undead-traits)
 Sr: 23
 :::

@@ -23,7 +23,7 @@ fortitude = "+13"
 reflex = "+5"
 will = "+14"
 melee = "4 tongues +13 (2d6+8/19-20 plus grab)"
-special_attacks = "mind thrust (12d10, DC 23)~psychic crush (DC 23)"
+special_attacks = "breath weapon (50-ft. cone, 10d10 acid, Reflex DC 24 half, usable every 1d4 rounds)~mind thrust (12d10, DC 23)~psychic crush (DC 23)~swallow whole (1d8+8 plus 1d8 acid damage, AC 20, 17 hp)"
 abilities = ["26", "11", "22", "16", "15", "21"]
 +++
 
@@ -63,12 +63,10 @@ Sr: 24
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-Br Weap: 50-ft. cone, 10d10 acid, Reflex DC 24 half, usable every 1d4 rounds
 Melee: 4 tongues +13 (2d6+8/19-20 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: mind thrust (12d10, DC 23), psychic crush (DC 23)
-Swallow: 1d8+8 plus 1d8 acid damage, AC 20, 17 hp
+Spec Att: breath weapon (50-ft. cone, 10d10 acid, Reflex DC 24 half, usable every 1d4 rounds), mind thrust (12d10, DC 23), psychic crush (DC 23), swallow whole (1d8+8 plus 1d8 acid damage, AC 20, 17 hp)
 :::
 
 ::: statblock

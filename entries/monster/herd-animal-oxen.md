@@ -22,7 +22,7 @@ fortitude = "+6"
 reflex = "+3"
 will = "+1"
 melee = "gore +2 (1d8+6)"
-special_attacks = "stampede"
+special_attacks = "stampede~trample (2d6+9, DC 17)"
 special_qualities = "docile"
 abilities = ["23", "10", "17", "2", "11", "4"]
 +++
@@ -64,8 +64,7 @@ Speed: 40 ft.
 Melee: gore +2 (1d8+6)
 Reach: 5
 Space: 10
-Spec Att: stampede
-Trample: 2d6+6, DC 17
+Spec Att: stampede, trample (2d6+9, DC 17)
 :::
 
 ### Statistics

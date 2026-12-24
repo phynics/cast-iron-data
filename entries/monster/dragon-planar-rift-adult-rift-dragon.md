@@ -24,7 +24,7 @@ fortitude = "+19"
 reflex = "+14"
 will = "+17"
 melee = "bite +30 (2d8+16/19-20 plus bleed), 2 claws +29 (2d6+11 plus bleed), tail slap +27 (2d6+16/19-20), 2 wings +27 (1d8+5)"
-special_attacks = "abyssal juggernaut~bleed 6~corrosion~crush~foul acid"
+special_attacks = "abyssal juggernaut~bleed 6~breath weapon (50-ft. cone, 12d10 acid, Reflex DC 27 half)~corrosion~crush~foul acid~trample (2d8+16 plus bleed, DC 31)"
 special_qualities = "planar infusion (180 ft.)"
 abilities = ["33", "10", "25", "18", "21", "22"]
 +++
@@ -64,13 +64,11 @@ Sr: 27
 
 ::: statblock
 Speed: 60 ft., burrow 30 ft., fly 200 ft. (poor)
-Br Weap: 50-ft. cone, 12d10 acid, Reflex DC 27 half
 Melee: bite +30 (2d8+16/19-20 plus bleed), 2 claws +29 (2d6+11 plus bleed), tail slap +27 (2d6+16/19-20), 2 wings +27 (1d8+5)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: abyssal juggernaut, bleed 6, corrosion, crush, foul acid
-Trample: 2d8+16 plus bleed, DC 31
+Spec Att: abyssal juggernaut, bleed 6, breath weapon (50-ft. cone, 12d10 acid, Reflex DC 27 half), corrosion, crush, foul acid, trample (2d8+16 plus bleed, DC 31)
 :::
 
 ::: statblock

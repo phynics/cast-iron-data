@@ -26,7 +26,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+6"
 melee = "slam +8 (1d6+4), tail slap +3 (1d8+2 plus grab)"
-special_attacks = "adaptive strike~warpwave exit"
+special_attacks = "adaptive strike~constrict (1d8+4)~warpwave exit"
 special_qualities = "change shape (humanoid or monstrous humanoid; polymorph)"
 abilities = ["18", "13", "16", "11", "15", "14"]
 +++
@@ -68,11 +68,10 @@ Sr: 15
 
 ::: statblock
 Speed: 30 ft., swim 30 ft., fly 30 ft. (perfect)
-Constrict: 1d8+4
 Melee: slam +8 (1d6+4), tail slap +3 (1d8+2 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: adaptive strike, warpwave exit
+Spec Att: adaptive strike, constrict (1d8+4), warpwave exit
 :::
 
 ::: statblock

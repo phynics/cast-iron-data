@@ -24,7 +24,7 @@ reflex = "+3"
 will = "+9"
 melee = "2 slams +19 (4d6+12/19-20 plus grab)"
 ranged = "rock +6 (4d6+18)"
-special_attacks = "curse of barkflesh~shake the earth"
+special_attacks = "curse of barkflesh~rock throwing (240 ft.)~shake the earth~trample (4d6+18, DC 29)"
 special_qualities = "animate trees, double damage against objects"
 abilities = ["35", "8", "26", "14", "16", "18"]
 +++
@@ -56,7 +56,7 @@ Ref: +3
 Will: +9
 Dr: 10/slashing
 Immune: [plant traits](ref/umr/plant-traits)
-Vulner: fire
+Weaknesses: vulnerability to fire
 :::
 
 ### Offense
@@ -66,10 +66,8 @@ Speed: 40 ft.
 Melee: 2 slams +19 (4d6+12/19-20 plus [grab](ref/umr/grab))
 Ranged: rock +6 (4d6+18)
 Reach: 20
-Rock Th: 240 ft.
 Space: 20
-Spec Att: curse of barkflesh, shake the earth
-Trample: 4d6+18, DC 29
+Spec Att: curse of barkflesh, rock throwing (240 ft.), shake the earth, trample (4d6+18, DC 29)
 :::
 
 ::: statblock

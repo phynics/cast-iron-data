@@ -26,6 +26,7 @@ fortitude = "+3"
 reflex = "+7"
 will = "+1"
 melee = "bite +5 (1d6+3 plus grab)"
+special_attacks = "blood drain (1d2 Con)~grab"
 special_qualities = "compression"
 abilities = ["14", "19", "10", "2", "13", "11"]
 +++
@@ -61,8 +62,7 @@ Will: +1
 
 ::: statblock
 Speed: 40 ft.
-B Drain: 1d2 Con
-Grab: present
+Spec Att: blood drain (1d2 Con), grab
 Melee: bite +5 (1d6+3 plus grab)
 :::
 

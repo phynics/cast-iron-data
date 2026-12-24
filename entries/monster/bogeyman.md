@@ -23,7 +23,7 @@ fortitude = "+9"
 reflex = "+15"
 will = "+13"
 melee = "2 claws +13 (1d8+1/19-20)"
-special_attacks = "striking fear"
+special_attacks = "sneak attack +6d6~striking fear"
 abilities = ["12", "21", "14", "15", "16", "25"]
 +++
 
@@ -62,8 +62,7 @@ Sr: 21
 ::: statblock
 Speed: 30 ft.
 Melee: 2 claws +13 (1d8+1/19-20)
-Sneak: +6d6
-Spec Att: striking fear
+Spec Att: sneak attack +6d6, striking fear
 :::
 
 ::: statblock

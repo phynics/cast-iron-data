@@ -54,9 +54,9 @@ Hit points: 153 (18d8+72)
 Fort: +10
 Ref: +17
 Will: +15
-Amorph: present
+Defensive abilities: amorphous
 Immune: bleed, disease, magic, paralysis, poison, stunning
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense

@@ -19,7 +19,7 @@ subtypes = ["reptilian"]
 size = "medium"
 alignment = "chaotic neutral"
 ac = "19/10/17"
-hp = "66~2d8+4d12+26~6"
+hp = "66 (6 HD; 2d8+4d12+26)"
 fortitude = "+11"
 reflex = "+3"
 will = "+4"
@@ -50,12 +50,11 @@ Armor class: 19
 Touch: 10
 Flat-footed: 17
 AC modifiers: +4 armor, +2 Dex, +5 natural, -2 rage
-Hit points: 66 (2d8+4d12+26\~6)
+Hit points: 66 (6 HD; 2d8+4d12+26)
 Fort: +11
 Ref: +3
 Will: +4
-Trap S: +1
-Uncanny dodge: present
+Defensive abilities: trap sense +1, uncanny dodge
 :::
 
 ### Offense

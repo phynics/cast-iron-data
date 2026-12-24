@@ -56,7 +56,7 @@ Will: +6
 Dr: 10/magic
 Immune: fire
 Sr: 18
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense

@@ -19,12 +19,12 @@ subtypes = ["aquatic"]
 size = "gargantuan"
 alignment = "neutral"
 ac = "29/13/22"
-hp = "207~18d10+108"
+hp = "207 (18d10+108); fast healing 20"
 fortitude = "+17"
 reflex = "+18"
 will = "+12"
 melee = "bite +27 (3d6+13 plus poison), slam +27 (2d8+13/19-20 plus poison), tentacles +25 (2d6+6 plus grab and poison)"
-special_attacks = "self-evisceration~spiny slam~tentacle grip"
+special_attacks = "capsize~self-evisceration~spiny slam~swallow whole (6d6+19 bludgeoning damage, AC 18, 20 hp)~tentacle grip"
 abilities = ["36", "25", "22", "3", "18", "13"]
 +++
 
@@ -51,24 +51,21 @@ Armor class: 29
 Touch: 13
 Flat-footed: 22
 AC modifiers: +7 Dex, +16 natural, -4 size
-Hit points: 207 (18d10+108)
+Hit points: 207 (18d10+108); [fast healing](ref/umr/fast-healing) 20
 Fort: +17
 Ref: +18
 Will: +12
 Defensive abilities: collapse
-Fh: 20
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft., swim 120 ft.
-Capsize: present
 Melee: bite +27 (3d6+13 plus poison), slam +27 (2d8+13/19-20 plus poison), tentacles +25 (2d6+6 plus [grab](ref/umr/grab) and poison)
 Reach: 20
 Space: 20
-Spec Att: self-evisceration, spiny slam, tentacle grip
-Swallow: 6d6+19 bludgeoning damage, AC 18, 20 hp
+Spec Att: capsize, self-evisceration, spiny slam, swallow whole (6d6+19 bludgeoning damage, AC 18, 20 hp), tentacle grip
 :::
 
 ### Statistics

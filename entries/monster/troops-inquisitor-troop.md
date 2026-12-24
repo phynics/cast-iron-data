@@ -19,7 +19,7 @@ subtypes = ["human", "troop"]
 size = "medium"
 alignment = "lawful evil"
 ac = "22/13/20"
-hp = "114~12d8+60"
+hp = "114 (12d8+60); fast healing 5"
 fortitude = "+10"
 reflex = "+6"
 will = "+14"
@@ -49,12 +49,11 @@ Armor class: 22
 Touch: 13
 Flat-footed: 20
 AC modifiers: +9 armor, +2 Dex, +1 profane
-Hit points: 114 (12d8+60)
+Hit points: 114 (12d8+60); [fast healing](ref/umr/fast-healing) 5
 Fort: +10
 Ref: +6
 Will: +14
 Defensive abilities: judgment of protection, troop traits
-Fh: 5
 :::
 
 ### Offense

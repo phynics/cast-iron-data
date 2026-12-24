@@ -23,6 +23,7 @@ fortitude = "+6"
 reflex = "+5"
 will = "+5"
 melee = "greataxe +9/+4 (3d6+6/×3) and gore +4 (1d6+2)"
+special_attacks = "powerful charge (gore +11, 2d6+6)"
 abilities = ["19", "10", "15", "7", "10", "8"]
 +++
 
@@ -59,7 +60,7 @@ Defensive abilities: natural cunning
 ::: statblock
 Speed: 30 ft.
 Melee: greataxe +9/+4 (3d6+6/×3) and gore +4 (1d6+2)
-Pow Ch: gore +11, 2d6+6
+Spec Att: powerful charge (gore +11, 2d6+6)
 Reach: 10
 Space: 10
 :::

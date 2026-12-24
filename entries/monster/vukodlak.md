@@ -23,7 +23,7 @@ fortitude = "+3"
 reflex = "+3"
 will = "+5"
 melee = "bite +7 (1d8+7 plus grab)"
-special_attacks = "terrifying gaze"
+special_attacks = "blood drain (1d2 Constitution)~terrifying gaze"
 abilities = ["21", "15", "-", "6", "12", "14"]
 +++
 
@@ -62,11 +62,10 @@ Resist: cold 5, electricity 5
 
 ::: statblock
 Speed: 50 ft.
-B Drain: 1d2 Constitution
 Melee: bite +7 (1d8+7 plus [grab](ref/umr/grab))
 Reach: 5
 Space: 10
-Spec Att: terrifying gaze
+Spec Att: blood drain (1d2 Constitution), terrifying gaze
 :::
 
 ### Statistics

@@ -24,6 +24,7 @@ fortitude = "+3"
 reflex = "+4"
 will = "+0"
 melee = "swarm (1d6 plus blood drain and distraction)"
+special_attacks = "blood drain (1d2 Constitution)~distraction (DC 11)"
 special_qualities = "water walking"
 abilities = ["1", "18", "10", "-", "10", "2"]
 +++
@@ -63,12 +64,10 @@ Weaknesses: swarm traits
 ### Offense
 
 ::: statblock
-Speed: 10 ft., swim 20 ft.
-B Drain: 1d2 Constitution
-Distraction: 11
+Speed: 10 ft., swim 20 ft.; water walk 30 ft.
+Spec Att: blood drain (1d2 Constitution), distraction (DC 11)
 Melee: swarm (1d6 plus blood drain and distraction)
 Reach: 0
-Sp Extra: water walk 30 ft.
 Space: 10
 :::
 

@@ -21,12 +21,12 @@ subtypes = ["earth", "elemental", "extraplanar", "mythic"]
 size = "medium"
 alignment = "lawful neutral"
 ac = "38/21/27"
-hp = "317~19d10+213"
+hp = "317 (19d10+213); fast healing 5"
 fortitude = "+13"
 reflex = "+21"
 will = "+17"
 melee = "4 claws +29 (2d4+10/19-20 plus crystallization)"
-special_attacks = "crystal burst~crystallization,xiomorn spellcasting"
+special_attacks = "crystal burst~crystallization~mythic magic (3/day)~mythic power (10/day, surge +1d10)~rend (2 claws, 2d4+9)~xiomorn spellcasting"
 special_qualities = "item mastery, item shaper, secret of the Vault Seeds"
 abilities = ["22", "31", "25", "29", "18", "26"]
 +++
@@ -58,14 +58,12 @@ Armor class: 38
 Touch: 21
 Flat-footed: 27
 AC modifiers: +10 Dex, +1 dodge, +17 natural
-Hit points: 317 (19d10+213)
+Hit points: 317 (19d10+213); [fast healing](ref/umr/fast-healing) 5
 Fort: +13
 Ref: +21
 Will: +17
-Block At: present
+Defensive abilities: block attacks, fortification (50%)
 Dr: 10/adamantine, bludgeoning, and epic
-Fh: 5
-Fortif: 50
 Immune: elemental traits
 Sr: 31
 :::
@@ -73,13 +71,9 @@ Sr: 31
 ### Offense
 
 ::: statblock
-Speed: 40 ft., burrow 30 ft., climb 40 ft.
-M Magic: 3/day
-M Power: 10/day, surge +1d10
+Speed: 40 ft., burrow 30 ft., climb 40 ft.; earth glide
 Melee: 4 claws +29 (2d4+10/19-20 plus crystallization)
-Rend: 2 claws, 2d4+9
-Sp Extra: earth glide
-Spec Att: crystal burst, crystallization,xiomorn spellcasting
+Spec Att: crystal burst, crystallization, mythic magic (3/day), mythic power (10/day, surge +1d10), rend (2 claws, 2d4+9), xiomorn spellcasting
 :::
 
 ::: statblock

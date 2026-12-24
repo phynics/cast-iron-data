@@ -19,13 +19,13 @@ subtypes = ["fire", "giant"]
 size = "large"
 alignment = "lawful evil"
 ac = "24/10/23"
-hp = "197~15d8+2d10+119~17"
+hp = "197 (17 HD; 15d8+2d10+119)"
 fortitude = "+19"
 reflex = "+6"
 will = "+10"
 melee = "+2 glaive +24/+19/+14 (2d8+15/×3)"
 ranged = "rock +14 (1d8+13 plus 1d6 fire)"
-special_attacks = "heated rock~pole fighting -4"
+special_attacks = "heated rock~pole fighting -4~rock throwing (120 ft.)"
 abilities = ["29", "13", "25", "12", "16", "10"]
 +++
 
@@ -51,13 +51,13 @@ Armor class: 24
 Touch: 10
 Flat-footed: 23
 AC modifiers: +6 armor, +1 Dex, +8 natural, -1 size
-Hit points: 197 (15d8+2d10+119\~17)
+Hit points: 197 (17 HD; 15d8+2d10+119)
 Fort: +19
 Ref: +6
 Will: +10
 Immune: fire
-Rock Ct: present
-Vulner: cold
+Defensive abilities: rock catching
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
@@ -68,9 +68,8 @@ Melee: +2 glaive +24/+19/+14 (2d8+15/×3)
 Ranged: rock +14 (1d8+13 plus 1d6 fire)
 Reach: 20
 Reach P: 10 ft. with pole fighting
-Rock Th: 120 ft.
 Space: 10
-Spec Att: heated rock, pole fighting -4
+Spec Att: heated rock, pole fighting -4, rock throwing (120 ft.)
 :::
 
 ### Statistics

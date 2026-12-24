@@ -24,6 +24,7 @@ fortitude = "+3"
 reflex = "+7"
 will = "+2"
 melee = "bite +4 (1d3+2), tentacles +2 (1d4+1 plus grab)"
+special_attacks = "ink cloud (5)"
 abilities = ["15", "15", "11", "2", "12", "2"]
 +++
 
@@ -53,14 +54,13 @@ Hit points: 13 (3d8)
 Fort: +3
 Ref: +7
 Will: +2
-Ink: 5
+Spec Att: ink cloud (5)
 :::
 
 ### Offense
 
 ::: statblock
-Speed: swim 60 ft.
-Jet: 240
+Speed: swim 60 ft.; jet 240 ft.
 Melee: bite +4 (1d3+2), tentacles +2 (1d4+1 plus [grab](ref/umr/grab))
 :::
 

@@ -18,12 +18,12 @@ subtypes = ["extraplanar", "inevitable", "lawful"]
 size = "large"
 alignment = "lawful neutral"
 ac = "29/15/23"
-hp = "187~15d10+105"
+hp = "187 (15d10+105); regeneration 10 (chaotic)"
 fortitude = "+14"
 reflex = "+11"
 will = "+14"
 melee = "2 claws +21 (2d6+7), 2 slams +21 (1d6+7), 2 wings +21 (1d6+7)"
-special_attacks = "dismantling gaze~wings"
+special_attacks = "dismantling gaze~rend (2 wings, 2d6+10)~wings"
 abilities = ["24", "23", "20", "13", "20", "19"]
 +++
 
@@ -50,12 +50,11 @@ Armor class: 29
 Touch: 15
 Flat-footed: 23
 AC modifiers: +6 Dex, +14 natural, -1 size
-Hit points: 187 (15d10+105)
+Hit points: 187 (15d10+105); [regeneration](ref/umr/regeneration) 10 (chaotic)
 Fort: +14
 Ref: +11
 Will: +14
 Defensive abilities: all-around vision, constructed
-Regen: 10 (chaotic)
 Sr: 25
 :::
 
@@ -65,9 +64,8 @@ Sr: 25
 Speed: 30 ft., fly 60 ft. (average)
 Melee: 2 claws +21 (2d6+7), 2 slams +21 (1d6+7), 2 wings +21 (1d6+7)
 Reach: 10
-Rend: 2 wings, 2d6+10
 Space: 10
-Spec Att: dismantling gaze, wings
+Spec Att: dismantling gaze, rend (2 wings, 2d6+10), wings
 :::
 
 ::: statblock

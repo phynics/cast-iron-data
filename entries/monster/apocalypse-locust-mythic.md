@@ -23,7 +23,7 @@ fortitude = "+7"
 reflex = "+2"
 will = "+6"
 melee = "2 pincers +7 (1d8+3 plus grab), sting +11 (1d6+6 plus sting)"
-special_attacks = "abyssal torment~maddening buzz~sting"
+special_attacks = "abyssal torment~breath weapon (30-ft. line, 1d6 fire damage plus accursed brand, Will DC 15 negates, usable every 2d4 rounds)~constrict (1d8+9)~maddening buzz~mythic power (3/day, surge +1d6)~sting"
 abilities = ["22", "10", "14", "11", "13", "15"]
 +++
 
@@ -63,13 +63,10 @@ Dr: 5/epic
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-Br Weap: 30-ft. line, 1d6 fire damage plus accursed brand, Will DC 15 negates, usable every 2d4 rounds
-Constrict: 1d8+9
-M Power: 3/day, surge +1d6
 Melee: 2 pincers +7 (1d8+3 plus [grab](ref/umr/grab)), sting +11 (1d6+6 plus sting)
 Reach: 10
 Space: 10
-Spec Att: abyssal torment, maddening buzz, sting
+Spec Att: abyssal torment, breath weapon (30-ft. line, 1d6 fire damage plus accursed brand, Will DC 15 negates, usable every 2d4 rounds), constrict (1d8+9), maddening buzz, mythic power (3/day, surge +1d6), sting
 :::
 
 ::: statblock

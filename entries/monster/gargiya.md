@@ -24,7 +24,7 @@ fortitude = "+14"
 reflex = "+11"
 will = "+4"
 melee = "bite +20 (3d6+10/19-20 plus grab), tail slap +15 (2d6+5)"
-special_attacks = "boiling seas~dying gasp~scalding scales"
+special_attacks = "boiling seas~constrict (3d6+12)~dying gasp~scalding scales"
 abilities = ["31", "13", "23", "2", "10", "10"]
 +++
 
@@ -61,11 +61,10 @@ Immune: fire
 
 ::: statblock
 Speed: 20 ft., swim 50 ft.
-Constrict: 3d6+12
 Melee: bite +20 (3d6+10/19-20 plus [grab](ref/umr/grab)), tail slap +15 (2d6+5)
 Reach: 15
 Space: 15
-Spec Att: boiling seas, dying gasp, scalding scales
+Spec Att: boiling seas, constrict (3d6+12), dying gasp, scalding scales
 :::
 
 ### Statistics

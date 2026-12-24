@@ -25,7 +25,7 @@ reflex = "+9"
 will = "+4"
 melee = "2 slams +20 (1d6+8 plus burn)"
 ranged = "magma ball +14 (1d6+8 plus burn)"
-special_attacks = "death throes"
+special_attacks = "burn (1d6 fire, DC 20)~death throes"
 abilities = ["26", "13", "18", "5", "10", "11"]
 +++
 
@@ -57,18 +57,16 @@ Fort: +12
 Ref: +9
 Will: +4
 Immune: electricity, elemental traits, fire
-Vulner: water
-Weaknesses: vulnerable to cold
+Weaknesses: vulnerable to cold, vulnerable to water
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., swim 30 ft., swim (in molten rock only)
-Burn: 1d6 fire, DC 20
 Melee: 2 slams +20 (1d6+8 plus burn)
 Ranged: magma ball +14 (1d6+8 plus burn)
-Spec Att: death throes
+Spec Att: burn (1d6 fire, DC 20), death throes
 :::
 
 ### Statistics

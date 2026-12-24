@@ -28,7 +28,7 @@ reflex = "+4"
 will = "+5"
 melee = "bite +11 (1d8+4), 2 tentacles +6 (1d4+2 plus trip)"
 ranged = "water blast +7 touch (1d8 plus push)"
-special_attacks = "death flood"
+special_attacks = "death flood~push (water blast, 5 ft.)"
 special_qualities = "amphibious, muddy field"
 abilities = ["18", "8", "19", "12", "13", "15"]
 +++
@@ -66,9 +66,8 @@ Will: +5
 ::: statblock
 Speed: 30 ft., swim 60 ft.
 Melee: bite +11 (1d8+4), 2 tentacles +6 (1d4+2 plus [trip](ref/umr/trip))
-Push: water blast, 5 ft.
 Ranged: water blast +7 touch (1d8 plus push)
-Spec Att: death flood
+Spec Att: death flood, push (water blast, 5 ft.)
 :::
 
 ::: statblock

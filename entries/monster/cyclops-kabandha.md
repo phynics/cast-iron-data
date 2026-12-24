@@ -24,7 +24,7 @@ reflex = "+9"
 will = "+8"
 melee = "2 slams +19 (1d6+10), bite +19 (1d8+10)"
 ranged = "rock +13 (1d8+15)"
-special_attacks = "bounding stone"
+special_attacks = "bounding stone~rock throwing (60 ft.)"
 abilities = ["31", "17", "18", "10", "14", "13"]
 +++
 
@@ -53,7 +53,7 @@ Hit points: 119 (14d8+56)
 Fort: +13
 Ref: +9
 Will: +8
-Ferocity: present
+Defensive abilities: ferocity
 :::
 
 ### Offense
@@ -63,9 +63,8 @@ Speed: 30 ft.
 Melee: 2 slams +19 (1d6+10), bite +19 (1d8+10)
 Ranged: rock +13 (1d8+15)
 Reach: 10
-Rock Th: 60 ft.
 Space: 10
-Spec Att: bounding stone
+Spec Att: bounding stone, rock throwing (60 ft.)
 :::
 
 ::: statblock

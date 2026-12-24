@@ -27,7 +27,7 @@ reflex = "+13"
 will = "+8"
 melee = "bite +12 (1d4+1 plus 1d4 bleed), 2 claws +12 (1d3+1 plus 1d4 bleed)"
 ranged = "dagger +12 (1d3+1/19-20)"
-special_attacks = "curse of misery~horrific critical"
+special_attacks = "bleed (1d4)~blood rage~curse of misery~horrific critical~sneak attack +2d6"
 special_qualities = "change shape (Medium or Small land animal or humanoid; polymorph), sideways glance, sunlight transparency"
 abilities = ["13", "23", "18", "14", "12", "19"]
 +++
@@ -64,12 +64,9 @@ Dr: 5/cold iron
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1d4
-Blood Rage: present
 Melee: bite +12 (1d4+1 plus 1d4 bleed), 2 claws +12 (1d3+1 plus 1d4 bleed)
 Ranged: dagger +12 (1d3+1/19-20)
-Sneak: +2d6
-Spec Att: curse of misery, horrific critical
+Spec Att: bleed (1d4), blood rage, curse of misery, horrific critical, sneak attack +2d6
 :::
 
 ::: statblock

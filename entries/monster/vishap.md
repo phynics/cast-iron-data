@@ -24,7 +24,7 @@ fortitude = "+22"
 reflex = "+16"
 will = "+16"
 melee = "bite +30 (2d8+13/19-20 plus grab and poison), tail slap +28 (4d6+19), 2 wings +28 (2d8+6), 2 claws +30 (2d8+13 plus grab)"
-special_attacks = "poison"
+special_attacks = "breath weapon (60-ft. cone, 25d6 acid, Reflex DC 30 half, usable every 1d4 rounds)~constrict (2d8+13)~poison~swallow whole (10d6 bludgeoning damage, AC 25, 36 hp)"
 special_qualities = "vishapakar affinity"
 abilities = ["37", "15", "26", "18", "14", "25"]
 +++
@@ -65,16 +65,12 @@ Sr: 30
 ### Offense
 
 ::: statblock
-Speed: 50 ft., swim 100 ft., fly 200 ft. (average)
-Br Weap: 60-ft. cone, 25d6 acid, Reflex DC 30 half, usable every 1d4 rounds
-Constrict: 2d8+13
+Speed: 50 ft., fly 200 ft. (average), swim 100 ft.; ley swim
 Melee: bite +30 (2d8+13/19-20 plus [grab](ref/umr/grab) and poison), tail slap +28 (4d6+19), 2 wings +28 (2d8+6), 2 claws +30 (2d8+13 plus grab)
 Reach: 30
 Reach P: 40 ft. with bite
-Sp Extra: ley swim
 Space: 30
-Spec Att: poison
-Swallow: 10d6 bludgeoning damage, AC 25, 36 hp
+Spec Att: breath weapon (60-ft. cone, 25d6 acid, Reflex DC 30 half, usable every 1d4 rounds), constrict (2d8+13), poison, swallow whole (10d6 bludgeoning damage, AC 25, 36 hp)
 :::
 
 ::: statblock

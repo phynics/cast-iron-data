@@ -19,13 +19,13 @@ subtypes = ["robot"]
 size = "gargantuan"
 alignment = "neutral"
 ac = "26/6/26"
-hp = "245~20d10+60~~75"
+hp = "245 (20d10+60 plus 75 hp force field)"
 fortitude = "+6"
 reflex = "+6"
 will = "+7"
 melee = "2 slams +29 (2d6+13/19-20 plus 1d6 electricity)"
 ranged = "2 integrated heavy laser rifles +16 touch (4d10 fire)"
-special_attacks = "atomizer~charge fist~combined arms~electromagnetic pulse~vicious"
+special_attacks = "atomizer~charge fist~combined arms~electromagnetic pulse~vicious trample (6d6+19, DC 33)"
 abilities = ["36", "11", "-", "12", "13", "1"]
 +++
 
@@ -51,14 +51,14 @@ Armor class: 26
 Touch: 6
 Flat-footed: 26
 AC modifiers: +20 natural, -4 size
-Hit points: 245 (20d10+60\~\~75)
+Hit points: 245 (20d10+60 plus 75 hp force field)
 Fort: +6
 Ref: +6
 Will: +7
 Defensive abilities: [hardness](ref/umr/hardness) 10
 Immune: [construct traits](ref/umr/construct-traits)
 Resist: cold 20, electricity 20, fire 20
-Vulner: critical hits and electricity
+Weaknesses: vulnerable to critical hits and electricity
 :::
 
 ### Offense
@@ -69,8 +69,7 @@ Melee: 2 slams +29 (2d6+13/19-20 plus 1d6 electricity)
 Ranged: 2 integrated heavy laser rifles +16 touch (4d10 fire)
 Reach: 20
 Space: 20
-Spec Att: atomizer, charge fist, combined arms, electromagnetic pulse, vicious
-Trample: 6d6+19, DC 33
+Spec Att: atomizer, charge fist, combined arms, electromagnetic pulse, vicious trample (6d6+19, DC 33)
 :::
 
 ### Statistics

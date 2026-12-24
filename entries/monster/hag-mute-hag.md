@@ -62,7 +62,7 @@ Will: +13
 Dr: 10/cold iron and magic
 Immune: cold, acid, charm, fear, gaze attacks, sleep
 Sr: 22
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense

@@ -60,9 +60,8 @@ Dr: 5/cold iron
 ### Offense
 
 ::: statblock
-Speed: 30 ft., swim 40 ft.
+Speed: 30 ft., swim 40 ft.; _[water walk](ref/spell/water-walk)_
 Melee: 2 slams +8 (2d6)
-Sp Extra: _[water walk](ref/spell/water-walk)_
 Spec Att: drowning touch (DC 14)
 :::
 

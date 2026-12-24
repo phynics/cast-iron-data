@@ -24,7 +24,7 @@ fortitude = "+28"
 reflex = "+22"
 will = "+19"
 melee = "+4 ghost touch unholy heavy flail +31/+26/+21/+16 (2d8+14/17-20), 4 +3 ghost touch flails +29 (2d6+6/19-20), tail slap +20 (2d6+3)"
-special_attacks = "crushing coils~infuse weapon~multiweapon mastery"
+special_attacks = "constrict (tail slap, 2d6+10 plus crushing coils)~crushing coils~infuse weapon~multiweapon mastery"
 special_qualities = "bloodline arcana (corporeal undead affected by humanoid-affecting spells)"
 abilities = ["25", "23", "34", "20", "20", "30"]
 +++
@@ -59,7 +59,7 @@ Fort: +28
 Ref: +22
 Will: +19
 Dr: 10/cold iron and good
-Evasion: present
+Defensive abilities: evasion
 Immune: electricity, poison
 Resist: acid 10, cold 10, fire 10
 Sr: 28
@@ -69,11 +69,10 @@ Sr: 28
 
 ::: statblock
 Speed: 30 ft.
-Constrict: tail slap, 2d6+10 plus crushing coils
 Melee: +4 [ghost touch](ref/magic-enh/ghost-touch-weapon) unholy heavy flail +31/+26/+21/+16 (2d8+14/17-20), 4 +3 ghost touch flails +29 (2d6+6/19-20), tail slap +20 (2d6+3)
 Reach: 10
 Space: 10
-Spec Att: crushing coils, infuse weapon, multiweapon mastery
+Spec Att: constrict (tail slap, 2d6+10 plus crushing coils), crushing coils, infuse weapon, multiweapon mastery
 :::
 
 ::: statblock

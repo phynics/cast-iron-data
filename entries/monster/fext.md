@@ -26,6 +26,7 @@ fortitude = "+9"
 reflex = "+9"
 will = "+11"
 melee = "+1 bastard sword +20/+15/+10 (1d10+8/17-20) or slam +18 (1d4+10 plus energy drain)"
+special_attacks = "energy drain (1d4 levels, DC 21)"
 special_qualities = "unkillable"
 abilities = ["25", "18", "-", "13", "15", "18"]
 +++
@@ -65,7 +66,7 @@ Sr: 21
 
 ::: statblock
 Speed: 40 ft., (30 ft. in armor)
-E Drain: 1d4 levels, DC 21
+Spec Att: energy drain (1d4 levels, DC 21)
 Melee: +1 bastard sword +20/+15/+10 (1d10+8/17-20) or slam +18 (1d4+10 plus energy drain)
 :::
 

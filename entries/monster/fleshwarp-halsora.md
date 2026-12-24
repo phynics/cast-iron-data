@@ -22,7 +22,7 @@ fortitude = "+6"
 reflex = "+5"
 will = "+9"
 melee = "2 claws +13 (1d8+4 plus spores)"
-special_attacks = "acidic tears,~spores"
+special_attacks = "acidic tears~sneak attack +2d6~spores"
 abilities = ["19", "14", "17", "6", "11", "8"]
 +++
 
@@ -60,8 +60,7 @@ Immune: acid, disease
 ::: statblock
 Speed: 30 ft.
 Melee: 2 claws +13 (1d8+4 plus spores)
-Sneak: +2d6
-Spec Att: acidic tears,, spores
+Spec Att: acidic tears, sneak attack +2d6, spores
 :::
 
 ### Statistics

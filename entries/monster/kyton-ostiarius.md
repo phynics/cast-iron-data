@@ -21,12 +21,12 @@ subtypes = ["evil", "extraplanar", "kyton", "lawful"]
 size = "medium"
 alignment = "lawful evil"
 ac = "18/12/16"
-hp = "52~7d10+14"
+hp = "52 (7d10+14); regeneration 2 (good weapons and spells)"
 fortitude = "+7"
 reflex = "+4"
 will = "+11"
 melee = "2 touches +2 (1 plus bleed)"
-special_attacks = "compel courage~unnerving gaze (30 ft., DC 19)"
+special_attacks = "bleed (1d6)~compel courage~unnerving gaze (30 ft., DC 19)"
 special_qualities = "shadow traveler"
 abilities = ["10", "15", "14", "19", "18", "19"]
 +++
@@ -53,21 +53,19 @@ Armor class: 18
 Touch: 12
 Flat-footed: 16
 AC modifiers: +2 Dex, +2 natural, +4 shield
-Hit points: 52 (7d10+14)
+Hit points: 52 (7d10+14); [regeneration](ref/umr/regeneration) 2 (good weapons and spells)
 Fort: +7
 Ref: +4
 Will: +11
 Immune: cold, magic missile
-Regen: 2 (good weapons and spells)
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1d6
 Melee: 2 touches +2 (1 plus bleed)
-Spec Att: compel courage, unnerving gaze (30 ft., DC 19)
+Spec Att: bleed (1d6), compel courage, unnerving gaze (30 ft., DC 19)
 :::
 
 ::: statblock

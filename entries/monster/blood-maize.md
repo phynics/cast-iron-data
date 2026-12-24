@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+3"
 will = "+1"
 melee = "3 slams +3 (1d4+1 plus bleed)"
-special_attacks = "blinding bloom"
+special_attacks = "blinding bloom~bleed (1d6)"
 special_qualities = "change foliage, root deep"
 abilities = ["12", "14", "13", "2", "11", "15"]
 +++
@@ -62,9 +62,8 @@ Immune: [plant traits](ref/umr/plant-traits)
 
 ::: statblock
 Speed: 20 ft.
-Bleed: 1d6
 Melee: 3 slams +3 (1d4+1 plus bleed)
-Spec Att: blinding bloom
+Spec Att: blinding bloom, bleed (1d6)
 :::
 
 ### Statistics

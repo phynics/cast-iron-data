@@ -24,6 +24,7 @@ fortitude = "+23"
 reflex = "+19"
 will = "+10"
 melee = "bite +38 (6d6+17/19-20 plus 1d6 cold and grab), tail slap +33 (4d6+8 plus 1d6 cold and grab)"
+special_attacks = "breath weapon (30-ft. cone, 6d6 cold damage, Reflex DC 31 for half, usable every 1d4 rounds)~capsize~constrict (3d6+18)~swallow whole (4d8+18 bludgeoning damage, AC 21, 38 hp)"
 special_qualities = "amphibious"
 abilities = ["44", "16", "29", "2", "11", "13"]
 +++
@@ -66,13 +67,10 @@ Resist: fire 30
 
 ::: statblock
 Speed: 20 ft., swim 60 ft.
-Br Weap: 30-ft. cone, 6d6 cold damage, Reflex DC 31 for half, usable every 1d4 rounds
-Capsize: present
-Constrict: 3d6+18
+Spec Att: breath weapon (30-ft. cone, 6d6 cold damage, Reflex DC 31 for half, usable every 1d4 rounds), capsize, constrict (3d6+18), swallow whole (4d8+18 bludgeoning damage, AC 21, 38 hp)
 Melee: bite +38 (6d6+17/19-20 plus 1d6 cold and [grab](ref/umr/grab)), tail slap +33 (4d6+8 plus 1d6 cold and grab)
 Reach: 20
 Space: 30
-Swallow: 4d8+18 bludgeoning damage, AC 21, 38 hp
 :::
 
 ### Statistics

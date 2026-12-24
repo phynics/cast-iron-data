@@ -23,7 +23,7 @@ fortitude = "+7"
 reflex = "+4"
 will = "+6"
 melee = "2 claws +11 (1d8+6), gore +11 (1d8+6)"
-special_attacks = "smash and bash"
+special_attacks = "rend (2 claws, 1d8+9)~smash and bash"
 special_qualities = "blind, earth distortion"
 abilities = ["22", "9", "17", "6", "13", "6"]
 +++
@@ -63,9 +63,8 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 Speed: 30 ft., burrow 30 ft.
 Melee: 2 claws +11 (1d8+6), gore +11 (1d8+6)
 Reach: 10
-Rend: 2 claws, 1d8+9
 Space: 10
-Spec Att: smash and bash
+Spec Att: rend (2 claws, 1d8+9), smash and bash
 :::
 
 ### Statistics

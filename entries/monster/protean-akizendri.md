@@ -23,7 +23,7 @@ fortitude = "+3"
 reflex = "+7"
 will = "+6"
 melee = "bite +8 (1d6+2 plus 1d2 Wisdom damage), tail +7 (1d6+1 plus grab)"
-special_attacks = "garbled thoughts and twisted tongues"
+special_attacks = "constrict (1d6+2)~garbled thoughts and twisted tongues"
 special_qualities = "change shape (polymorph), text immersion"
 abilities = ["14", "17", "15", "15", "14", "14"]
 +++
@@ -65,9 +65,8 @@ Resist: electricity 10, sonic 10
 
 ::: statblock
 Speed: 30 ft., swim 30 ft., fly 30 ft. (perfect)
-Constrict: 1d6+2
 Melee: bite +8 (1d6+2 plus 1d2 Wisdom damage), tail +7 (1d6+1 plus [grab](ref/umr/grab))
-Spec Att: garbled thoughts and twisted tongues
+Spec Att: constrict (1d6+2), garbled thoughts and twisted tongues
 :::
 
 ::: statblock

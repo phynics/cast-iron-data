@@ -27,6 +27,7 @@ fortitude = "+9"
 reflex = "+16"
 will = "+10"
 melee = "mwk longsword +11 (1d8+9/19-20), bite +10 (1d8+6 plus disease), 2 hooves +5 (1d6+3 plus disease)"
+special_attacks = "breath weapon (30-ft. cone, 10d6 damage plus disease, Reflex DC 21 for half, usable every 1d4 rounds)~trample (1d6+9, DC 21)"
 special_qualities = "amphibious, undersized weapons"
 abilities = ["22", "24", "22", "13", "17", "21"]
 +++
@@ -66,11 +67,10 @@ Immune: disease, poison
 
 ::: statblock
 Speed: 50 ft., swim 50 ft.
-Br Weap: 30-ft. cone, 10d6 damage plus disease, Reflex DC 21 for half, usable every 1d4 rounds
+Spec Att: breath weapon (30-ft. cone, 10d6 damage plus disease, Reflex DC 21 for half, usable every 1d4 rounds), trample (1d6+9, DC 21)
 Melee: mwk longsword +11 (1d8+9/19-20), bite +10 (1d8+6 plus disease), 2 hooves +5 (1d6+3 plus disease)
 Reach: 5
 Space: 10
-Trample: 1d6+9, DC 21
 :::
 
 ::: statblock

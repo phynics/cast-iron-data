@@ -61,18 +61,16 @@ Will: +7
 Defensive abilities: [hardness](ref/umr/hardness) 10
 Immune: cold, [construct traits](ref/umr/construct-traits)
 Resist: electricity 30, fire 30
-Vulner: electricity
-Weaknesses: vulnerable to critical hits
+Weaknesses: vulnerable to critical hits, vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 50 ft., climb 30 ft.
+Speed: 50 ft., climb 30 ft.; booster jets
 Melee: 2 claws +28 (2d6+12/19-20)
 Ranged: 2 integrated chain guns +19 (8d6/×4)
 Reach: 20
-Sp Extra: booster jets
 Space: 20
 Spec Att: combined arms, plasma lance, suppressing fire
 :::

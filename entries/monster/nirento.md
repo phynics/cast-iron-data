@@ -23,7 +23,7 @@ fortitude = "+8"
 reflex = "+3"
 will = "+0"
 melee = "2 vines +7 (1d6+4 plus grab and trip)"
-special_attacks = "hypnotic display"
+special_attacks = "constrict (1d6+4)~hypnotic display"
 abilities = ["18", "14", "19", "2", "9", "11"]
 +++
 
@@ -61,11 +61,10 @@ Immune: [plant traits](ref/umr/plant-traits), sonic
 
 ::: statblock
 Speed: 10 ft.
-Constrict: 1d6+4
 Melee: 2 vines +7 (1d6+4 plus [grab](ref/umr/grab) and trip)
 Reach: 15
 Space: 10
-Spec Att: hypnotic display
+Spec Att: constrict (1d6+4), hypnotic display
 :::
 
 ### Statistics

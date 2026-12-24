@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+7"
 will = "+4"
 melee = "gore +21 (3d8+9/19-20), 2 chains +19 (2d6+4 plus grab)"
-special_attacks = "grasping chains~powerful drag"
+special_attacks = "grasping chains~powerful charge (gore, 6d8+16 or scooping charge)~powerful drag~swallow whole (2d6 fire damage, AC 18, 13 hp)~trample (2d6+8 plus grasping chains, DC 26)"
 abilities = ["28", "12", "-", "1", "11", "5"]
 +++
 
@@ -62,13 +62,10 @@ Immune: [construct traits](ref/umr/construct-traits), fire
 ::: statblock
 Speed: 40 ft.
 Melee: gore +21 (3d8+9/19-20), 2 chains +19 (2d6+4 plus [grab](ref/umr/grab))
-Pow Ch: gore, 6d8+16 or scooping charge
 Reach: 10
 Reach P: 20 ft. with chains
 Space: 15
-Spec Att: grasping chains, powerful drag
-Swallow: 2d6 fire damage, AC 18, 13 hp
-Trample: 2d6+8 plus grasping chains, DC 26
+Spec Att: grasping chains, powerful charge (gore, 6d8+16 or scooping charge), powerful drag, swallow whole (2d6 fire damage, AC 18, 13 hp), trample (2d6+8 plus grasping chains, DC 26)
 :::
 
 ### Statistics

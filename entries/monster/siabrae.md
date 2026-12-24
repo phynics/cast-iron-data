@@ -61,8 +61,7 @@ Hit points: 178 (14d8+112)
 Fort: +15
 Ref: +5
 Will: +16; +4 vs. fey and plant-targeted effects
-Chan Res: +4
-Defensive abilities: blighted rebirth
+Defensive abilities: blighted rebirth, channel resistance +4
 Dr: 10/adamantine and bludgeoning
 Immune: fire, poison, [undead traits](ref/umr/undead-traits)
 Resist: acid 20
@@ -71,9 +70,8 @@ Resist: acid 20
 ### Offense
 
 ::: statblock
-Speed: 30 ft., burrow 30 ft., (20 ft. in armor)
+Speed: 30 ft. (20 ft. in armor), burrow 30 ft.; earth glide
 Melee: +2 defending quarterstaff +13/+8 (1d6+3), gore +11 (1d8+1 plus petrification \[DC 23\])
-Sp Extra: earth glide
 Spec Att: blight mastery, wild shape 6/day Druid
 :::
 

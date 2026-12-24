@@ -19,7 +19,7 @@ subtypes = ["clockwork"]
 size = "medium"
 alignment = "neutral"
 ac = "16/14/12"
-hp = "31~2d10+20"
+hp = "31 (2d10+20); fast healing 2"
 fortitude = "+0"
 reflex = "+4"
 will = "+0"
@@ -51,13 +51,12 @@ Armor class: 16
 Touch: 14
 Flat-footed: 12
 AC modifiers: +2 Dex, +2 dodge, +2 natural
-Hit points: 31 (2d10+20)
+Hit points: 31 (2d10+20); [fast healing](ref/umr/fast-healing) 2
 Fort: +0
 Ref: +4
 Will: +0
-Fh: 2
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense

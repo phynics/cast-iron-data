@@ -23,6 +23,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+8"
 melee = "swarm (2d6 plus poison)"
+special_attacks = "distraction (DC 15)"
 special_qualities = "indescribable swarm (DC 15)"
 abilities = ["3", "17", "15", "2", "16", "6"]
 +++
@@ -59,7 +60,7 @@ Defensive abilities: all-around vision, ruptured membranes, swarm traits
 
 ::: statblock
 Speed: swim 40 ft.
-Distraction: 15
+Spec Att: distraction (DC 15)
 Melee: swarm (2d6 plus poison)
 Reach: 0
 Space: 10

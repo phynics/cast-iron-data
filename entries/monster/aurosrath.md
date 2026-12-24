@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+3"
 will = "+6"
 melee = "2 slams +8 (1d8+4 plus grab)"
-special_attacks = "suffocating wealth"
+special_attacks = "strangle~suffocating wealth"
 abilities = ["18", "13", "-", "11", "12", "17"]
 +++
 
@@ -65,8 +65,7 @@ Speed: 30 ft.
 Melee: 2 slams +8 (1d8+4 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: suffocating wealth
-Strangle: present
+Spec Att: strangle, suffocating wealth
 :::
 
 ### Statistics

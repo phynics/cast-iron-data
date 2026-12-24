@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+10"
 will = "+7"
 melee = "swarm (3d6 plus distraction and poison)"
-special_attacks = "inhabit"
+special_attacks = "distraction (DC 18)~inhabit"
 abilities = ["1", "22", "14", "6", "13", "9"]
 +++
 
@@ -63,11 +63,10 @@ Resist: fire 10
 
 ::: statblock
 Speed: 5 ft., fly 40 ft. (good)
-Distraction: 18
 Melee: swarm (3d6 plus distraction and poison)
 Reach: 0
 Space: 10
-Spec Att: inhabit
+Spec Att: distraction (DC 18), inhabit
 :::
 
 ### Statistics

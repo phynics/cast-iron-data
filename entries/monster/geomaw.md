@@ -23,7 +23,7 @@ fortitude = "+10"
 reflex = "+3"
 will = "+7"
 melee = "bite +14 (2d6+14)"
-special_attacks = "blood lantern~powerful bite"
+special_attacks = "blood lantern~fast swallow~powerful bite~swallow whole (2d6+14 plus 2d6 points of acid damage, AC 16, 10 hit points)"
 special_qualities = "freeze"
 abilities = ["24", "7", "20", "6", "11", "13"]
 +++
@@ -61,12 +61,10 @@ Weaknesses: blind, blood gorger
 
 ::: statblock
 Speed: 10 ft., burrow 20 ft.
-F Swallow: present
 Melee: bite +14 (2d6+14)
 Reach: 10
 Space: 10
-Spec Att: blood lantern, powerful bite
-Swallow: 2d6+14 plus 2d6 points of acid damage, AC 16, 10 hit points
+Spec Att: blood lantern, fast swallow, powerful bite, swallow whole (2d6+14 plus 2d6 points of acid damage, AC 16, 10 hit points)
 :::
 
 ### Statistics

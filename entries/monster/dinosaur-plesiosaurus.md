@@ -22,7 +22,7 @@ fortitude = "+5"
 reflex = "+6"
 will = "+3"
 melee = "bite +5 (2d6+6 plus 1 bleed)"
-special_attacks = "ambush attack +1d6"
+special_attacks = "ambush attack +1d6~bleed (1)"
 abilities = ["18", "17", "14", "2", "15", "9"]
 +++
 
@@ -33,11 +33,10 @@ head._
 Challenge rating: 2
 Type: animal
 Initiative: +7
-Keen Scent: present
 Size: large
 Alignment: Neutral
 Perception: +6
-Senses: Low-light vision, Scent
+Senses: Keen scent, Low-light vision, Scent
 Experience points: 600
 :::
 
@@ -58,11 +57,10 @@ Will: +3
 
 ::: statblock
 Speed: 5 ft., swim 60 ft.
-Bleed: 1
 Melee: bite +5 (2d6+6 plus 1 bleed)
 Reach: 10
 Space: 10
-Spec Att: ambush attack +1d6
+Spec Att: ambush attack +1d6, bleed (1)
 :::
 
 ### Statistics

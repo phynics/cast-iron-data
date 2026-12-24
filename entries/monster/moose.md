@@ -23,6 +23,7 @@ fortitude = "+8"
 reflex = "+6"
 will = "+3"
 melee = "gore +6 (1d8+4), 2 hooves +1 (1d6+2)"
+special_attacks = "powerful charge (gore, 2d8+6)"
 abilities = ["19", "15", "18", "2", "14", "7"]
 +++
 
@@ -58,7 +59,7 @@ Will: +3
 ::: statblock
 Speed: 40 ft.
 Melee: gore +6 (1d8+4), 2 hooves +1 (1d6+2)
-Pow Ch: gore, 2d8+6
+Spec Att: powerful charge (gore, 2d8+6)
 Reach: 5
 Space: 10
 :::

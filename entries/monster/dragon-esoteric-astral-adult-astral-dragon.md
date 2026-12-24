@@ -24,7 +24,7 @@ fortitude = "+15"
 reflex = "+11"
 will = "+17; +4 vs. psychic spells"
 melee = "bite +23 (2d8+12), 2 claws +22 (2d6+8), 2 wings +20 (1d8+4), tail slap +20 (2d6+12)"
-special_attacks = "crush"
+special_attacks = "breath weapon (100-ft. line, DC 23, 12d6 force)~crush"
 special_qualities = "change shape"
 abilities = ["27", "12", "20", "21", "20", "16"]
 +++
@@ -64,12 +64,11 @@ Sr: 24
 
 ::: statblock
 Speed: 40 ft., fly 200 ft. (poor)
-Br Weap: 100-ft. line, DC 23, 12d6 force
 Melee: bite +23 (2d8+12), 2 claws +22 (2d6+8), 2 wings +20 (1d8+4), tail slap +20 (2d6+12)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: crush
+Spec Att: breath weapon (100-ft. line, DC 23, 12d6 force), crush
 :::
 
 ::: statblock

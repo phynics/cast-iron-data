@@ -26,7 +26,7 @@ fortitude = "+15"
 reflex = "+10"
 will = "+12"
 melee = "bite +16 (2d6+6), 2 claws +16 (1d8+6), 4 tentacles +14 (1d6+3 and grab)"
-special_attacks = "bloodspray"
+special_attacks = "blood drain (1d4 Con)~bloodspray"
 abilities = ["22", "17", "26", "15", "17", "16"]
 +++
 
@@ -55,18 +55,17 @@ Hit points: 187 (15d8+120)
 Fort: +15
 Ref: +10
 Will: +12
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., climb 40 ft., fly 40 ft. (perfect)
-B Drain: 1d4 Con
 Melee: bite +16 (2d6+6), 2 claws +16 (1d8+6), 4 tentacles +14 (1d6+3 and [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: bloodspray
+Spec Att: blood drain (1d4 Con), bloodspray
 :::
 
 ### Statistics

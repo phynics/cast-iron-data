@@ -25,7 +25,7 @@ reflex = "+10"
 will = "+6"
 melee = "2 +1 claws +12 (1d6+6), +1 bite +12 (1d4+6)"
 ranged = "mwk underwater heavy crossbow +9 (1d10/19-20)"
-special_attacks = "blood frenzy~combat style (natural weapon)"
+special_attacks = "blood frenzy~combat style (natural weapon)~favored enemy (elves +2)"
 special_qualities = "favored terrain (water +2), hunter's bond (companions), track +2, wild empathy +5"
 abilities = ["20", "14", "17", "12", "13", "12"]
 +++
@@ -66,10 +66,9 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 
 ::: statblock
 Speed: 30 ft., swim 60 ft.
-Fav En: elves +2
 Melee: 2 +1 claws +12 (1d6+6), +1 bite +12 (1d4+6)
 Ranged: mwk underwater heavy crossbow +9 (1d10/19-20)
-Spec Att: [blood frenzy](ref/monster/sahuagin), combat style (natural weapon)
+Spec Att: [blood frenzy](ref/monster/sahuagin), combat style (natural weapon), favored enemy (elves +2)
 :::
 
 ::: statblock

@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+7"
 will = "+10"
 melee = "incorporeal touch +11 touch (1d8 plus curse of sorrowful wasting)"
-special_attacks = "curse of sorrowful wasting (DC 18)"
+special_attacks = "channel negative energy (7d6, DC 18, 6/day, as 7th-level cleric)~curse of sorrowful wasting (DC 18)"
 abilities = ["-", "19", "-", "11", "16", "17"]
 +++
 
@@ -54,9 +54,8 @@ Hit points: 75 (10d8+30)
 Fort: +6
 Ref: +7
 Will: +10
-Chan Res: +2
+Defensive abilities: channel resistance +2, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 Weaknesses: legacy of faith
 :::
 
@@ -64,9 +63,8 @@ Weaknesses: legacy of faith
 
 ::: statblock
 Speed: fly 60 ft. (average)
-Ch N En: 7d6, DC 18, 6/day, as 7th-level cleric
 Melee: incorporeal touch +11 touch (1d8 plus curse of sorrowful wasting)
-Spec Att: curse of sorrowful wasting (DC 18)
+Spec Att: channel negative energy (7d6, DC 18, 6/day, as 7th-level cleric), curse of sorrowful wasting (DC 18)
 :::
 
 ### Statistics

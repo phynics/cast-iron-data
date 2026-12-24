@@ -18,12 +18,12 @@ subtypes = ["aquatic", "chaotic", "evil", "Great Old One"]
 size = "large"
 alignment = "chaotic evil"
 ac = "46/30/35"
-hp = "676~33d8+528"
+hp = "676 (33d8+528); fast healing 25"
 fortitude = "+29"
 reflex = "+23"
 will = "+31"
 melee = "bite +41 (4d6+18/19-20 plus grab), 6 claws +41 (2d8+18/19-20 plus grab)"
-special_attacks = "apocalyptic dreams~feed"
+special_attacks = "apocalyptic dreams~constrict (2d8+18)~feed~grab (Huge)~mythic power (10/day, surge +1d12)~pounce"
 special_qualities = "always watching, amphibious, compression, eternal statue, otherworldly insight"
 abilities = ["46", "30", "43", "29", "32", "29"]
 +++
@@ -52,13 +52,12 @@ Armor class: 46
 Touch: 30
 Flat-footed: 35
 AC modifiers: +10 Dex, +1 dodge, +10 insight, +16 natural, -1 size
-Hit points: 676 (33d8+528)
+Hit points: 676 (33d8+528); [fast healing](ref/umr/fast-healing) 25
 Fort: +29
 Ref: +23
 Will: +31
 Defensive abilities: immortality, insanity (DC 35)
 Dr: 15/epic and lawful
-Fh: 25
 Immune: ability damage, ability drain, aging, cold, death effects, disease, energy drain, mind-affecting effects, paralysis, petrification, poison
 Resist: fire 30, sonic 30
 Sr: 39
@@ -67,16 +66,11 @@ Sr: 39
 ### Offense
 
 ::: statblock
-Speed: 60 ft., swim 60 ft.
-Constrict: 2d8+18
-Grab: Huge
-M Power: 10/day, surge +1d12
+Speed: 60 ft., swim 60 ft.; _[air walk](ref/spell/air-walk)_
 Melee: bite +41 (4d6+18/19-20 plus grab), 6 claws +41 (2d8+18/19-20 plus grab)
-Pounce: present
 Reach: 10
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 10
-Spec Att: apocalyptic dreams, feed
+Spec Att: apocalyptic dreams, constrict (2d8+18), feed, grab (Huge), mythic power (10/day, surge +1d12), pounce
 :::
 
 ::: statblock

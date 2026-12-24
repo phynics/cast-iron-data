@@ -23,6 +23,7 @@ fortitude = "+15"
 reflex = "+8"
 will = "+8"
 melee = "bite +18 (3d6+5), gore +18 (2d8+5/19-20), 2 hooves +16 (1d8+2)"
+special_attacks = "breath weapon (60-ft. cone, poison, Fortitude DC 23, usable every 1d4 rounds)~trample (4d6+7, DC 22)"
 abilities = ["20", "8", "22", "5", "15", "10"]
 +++
 
@@ -59,11 +60,10 @@ Sr: 23
 
 ::: statblock
 Speed: 40 ft., swim 20 ft.
-Br Weap: 60-ft. cone, poison, Fortitude DC 23, usable every 1d4 rounds
+Spec Att: breath weapon (60-ft. cone, poison, Fortitude DC 23, usable every 1d4 rounds), trample (4d6+7, DC 22)
 Melee: bite +18 (3d6+5), gore +18 (2d8+5/19-20), 2 hooves +16 (1d8+2)
 Reach: 15
 Space: 15
-Trample: 4d6+7, DC 22
 :::
 
 ### Statistics

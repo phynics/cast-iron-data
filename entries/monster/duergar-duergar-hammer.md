@@ -56,7 +56,7 @@ Fort: +11
 Ref: +14
 Will: +11; +2 vs. spells
 Immune: disease, paralysis, phantasms, poison
-Improved evasion: present
+Defensive abilities: improved evasion
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 

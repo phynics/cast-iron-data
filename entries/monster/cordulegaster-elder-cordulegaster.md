@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+5"
 will = "+8"
 melee = "bite +14 (2d6+9 plus grab and pull), tail slap +9 (1d8+3)"
-special_attacks = "extending jaw~gnaw~powerful bite~stygian bite (Will DC 15)"
+special_attacks = "extending jaw~gnaw~powerful bite~pull (bite, 10 ft.)~stygian bite (Will DC 15)"
 abilities = ["23", "11", "19", "12", "14", "8"]
 +++
 
@@ -61,14 +61,12 @@ Resist: cold 10, electricity 10, fire 10
 ### Offense
 
 ::: statblock
-Speed: 10 ft., swim 30 ft.
-Jet: 60
+Speed: 10 ft., swim 30 ft.; jet 60 ft.
 Melee: bite +14 (2d6+9 plus [grab](ref/umr/grab) and pull), tail slap +9 (1d8+3)
-Pull: bite, 10 ft.
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 10
-Spec Att: extending jaw, gnaw, powerful bite, stygian bite (Will DC 15)
+Spec Att: extending jaw, gnaw, powerful bite, pull (bite, 10 ft.), stygian bite (Will DC 15)
 :::
 
 ::: statblock

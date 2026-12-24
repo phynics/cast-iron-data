@@ -18,7 +18,7 @@ subtypes = ["chaotic", "evil", "extraplanar", "incorporeal", "qlippoth"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "44/32/31"
-hp = "546~28d10+392"
+hp = "546 (28d10+392); regeneration 15 (lawful)"
 fortitude = "+34"
 reflex = "+27"
 will = "+31"
@@ -50,15 +50,13 @@ Armor class: 44
 Touch: 32
 Flat-footed: 31
 AC modifiers: +12 armor, +9 deflection, +12 Dex, +1 dodge
-Hit points: 546 (28d10+392)
+Hit points: 546 (28d10+392); [regeneration](ref/umr/regeneration) 15 (lawful)
 Fort: +34
 Ref: +27
 Will: +31
-Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, reflect compulsion, soul shell
+Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, incorporeal, reflect compulsion, soul shell
 Dr: 15/cold iron and lawful
 Immune: cold, death effects, mind-affecting effects, poison
-Incorporeal: present
-Regen: 15 (lawful)
 Resist: acid 30, electricity 30, fire 30
 Sr: 36
 :::

@@ -24,7 +24,7 @@ fortitude = "+18"
 reflex = "+13"
 will = "+13"
 melee = "bite +29 (2d8+12 plus grab), 2 fins +28 (2d8+12 plus grab), tail slap +23 (2d8+6 plus grab)"
-special_attacks = "hooked appendages"
+special_attacks = "capsize~fast swallow~hooked appendages~swallow whole (3d6 bludgeoning damage, AC 20, 23 hp)"
 abilities = ["34", "13", "22", "13", "20", "9"]
 +++
 
@@ -36,10 +36,9 @@ Challenge rating: 15
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +1
-Keen Scent: present
 Type: Magical beast
 Perception: +28
-Senses: Darkvision 120 ft.
+Senses: Darkvision 120 ft., Keen scent
 Subtype: Aquatic
 Experience points: 51,200
 :::
@@ -62,14 +61,11 @@ Sr: 26
 
 ::: statblock
 Speed: swim 100 ft.
-Capsize: present
-F Swallow: present
 Melee: bite +29 (2d8+12 plus [grab](ref/umr/grab)), 2 fins +28 (2d8+12 plus grab), tail slap +23 (2d8+6 plus grab)
 Reach: 20
 Reach P: 30 ft. with tail slap
 Space: 20
-Spec Att: hooked appendages
-Swallow: 3d6 bludgeoning damage, AC 20, 23 hp
+Spec Att: capsize, fast swallow, hooked appendages, swallow whole (3d6 bludgeoning damage, AC 20, 23 hp)
 :::
 
 ### Statistics

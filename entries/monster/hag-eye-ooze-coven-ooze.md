@@ -22,7 +22,7 @@ fortitude = "+9"
 reflex = "-2"
 will = "-1"
 melee = "slam +11 (1d8+4/19-20)"
-special_attacks = "absorb flesh~hag eye ray"
+special_attacks = "absorb flesh~engulf (DC 18, 1d4 Con drain)~hag eye ray"
 special_qualities = "suction"
 abilities = ["16", "1", "22", "2", "3", "1"]
 +++
@@ -61,11 +61,10 @@ Resist: fire 10
 
 ::: statblock
 Speed: 30 ft., climb 20 ft.
-Engulf: DC 18, 1d4 Con drain
 Melee: slam +11 (1d8+4/19-20)
 Reach: 10
 Space: 10
-Spec Att: absorb flesh, hag eye ray
+Spec Att: absorb flesh, engulf (DC 18, 1d4 Con drain), hag eye ray
 :::
 
 ### Statistics

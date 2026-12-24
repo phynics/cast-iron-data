@@ -18,7 +18,7 @@ subtypes = ["extraplanar", "good", "herald", "shapechanger"]
 size = "large"
 alignment = "neutral good"
 ac = "30/20/25"
-hp = "184~16d10+96"
+hp = "184 (16d10+96); fast healing 5"
 fortitude = "+17"
 reflex = "+20"
 will = "+24"
@@ -52,12 +52,11 @@ Armor class: 30
 Touch: 20
 Flat-footed: 25
 AC modifiers: +6 deflection, +4 Dex, +1 dodge, +10 natural, -1 size
-Hit points: 184 (16d10+96)
+Hit points: 184 (16d10+96); [fast healing](ref/umr/fast-healing) 5
 Fort: +17
 Ref: +20
 Will: +24
 Dr: 10/evil
-Fh: 5
 Immune: fire, sonic
 Resist: acid 30, electricity 30
 Sr: 26

@@ -53,7 +53,7 @@ Hit points: 76 (9d8+36)
 Fort: +13
 Ref: +6
 Will: +11
-Amorph: present
+Defensive abilities: amorphous
 Immune: mind-affecting effects, [ooze traits](ref/umr/ooze-traits)
 :::
 

@@ -18,7 +18,7 @@ subtypes = ["aeon", "extraplanar"]
 size = "medium"
 alignment = "neutral"
 ac = "20/15/17"
-hp = "76~9d10+27"
+hp = "76 (9d10+27); fast healing 5"
 fortitude = "+9"
 reflex = "+5"
 will = "+12"
@@ -50,11 +50,10 @@ Armor class: 20
 Touch: 15
 Flat-footed: 17
 AC modifiers: +2 deflection, +2 Dex, +1 dodge, +5 natural
-Hit points: 76 (9d10+27)
+Hit points: 76 (9d10+27); [fast healing](ref/umr/fast-healing) 5
 Fort: +9
 Ref: +5
 Will: +12
-Fh: 5
 Immune: cold, critical hits, poison
 Resist: electricity 10, fire 10
 Sr: 18

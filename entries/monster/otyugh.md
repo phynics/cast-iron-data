@@ -23,6 +23,7 @@ fortitude = "+3"
 reflex = "+2"
 will = "+6"
 melee = "bite +7 (1d8+4 plus disease), 2 tentacles +3 (1d6+2 plus grab)"
+special_attacks = "constrict (tentacle, 1d6+2)"
 abilities = ["18", "10", "13", "5", "13", "6"]
 +++
 
@@ -58,7 +59,7 @@ Immune: disease
 
 ::: statblock
 Speed: 20 ft.
-Constrict: tentacle, 1d6+2
+Spec Att: constrict (tentacle, 1d6+2)
 Melee: bite +7 (1d8+4 plus disease), 2 tentacles +3 (1d6+2 plus [grab](ref/umr/grab))
 Reach: 10
 Reach P: 15 ft. with tentacle

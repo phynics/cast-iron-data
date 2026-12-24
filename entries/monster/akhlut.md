@@ -24,7 +24,7 @@ fortitude = "+16"
 reflex = "+13"
 will = "+10"
 melee = "bite +27 (4d8+15/15-20 plus 4d6 cold and grab)"
-special_attacks = "savage bite~shore storming"
+special_attacks = "savage bite~shore storming~swallow whole (2d8+15 bludgeoning damage plus 4d6 cold, AC 19, 18 hp)"
 special_qualities = "change shape (orca; beast shape III), hold breath, snow walking"
 abilities = ["31", "15", "20", "4", "15", "6"]
 +++
@@ -56,7 +56,7 @@ Ref: +13
 Will: +10
 Dr: 15/magic
 Immune: cold
-Vulner: fire
+Weaknesses: vulnerability to fire
 :::
 
 ### Offense
@@ -66,8 +66,7 @@ Speed: 40 ft., swim 60 ft.
 Melee: bite +27 (4d8+15/15-20 plus 4d6 cold and [grab](ref/umr/grab))
 Reach: 10
 Space: 15
-Spec Att: savage bite, shore storming
-Swallow: 2d8+15 bludgeoning damage plus 4d6 cold, AC 19, 18 hp
+Spec Att: savage bite, shore storming, swallow whole (2d8+15 bludgeoning damage plus 4d6 cold, AC 19, 18 hp)
 :::
 
 ::: statblock

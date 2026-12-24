@@ -17,12 +17,13 @@ creature_type = "undead"
 size = "medium"
 alignment = "neutral evil"
 ac = "18/12/16"
-hp = "38~2d8+3d6+18~5"
+hp = "38 (5 HD; 2d8+3d6+18)"
 fortitude = "+2"
 reflex = "+4"
 will = "+8"
 melee = "mwk dagger +5 (1d4+1/19-20), claw -1 (1d4) or 2 claws +4 (1d4+1) or spectral hand +6 touch (by touch spell)"
 ranged = "ray +4 ranged touch (by spell)"
+special_attacks = "channel negative energy (DC 13, 6/day, command undead only)"
 special_qualities = "arcane bond (skull)"
 abilities = ["12", "15", "-", "16", "12", "15"]
 +++
@@ -47,11 +48,11 @@ Armor class: 18
 Touch: 12
 Flat-footed: 16
 AC modifiers: +4 armor, +2 Dex, +2 natural
-Hit points: 38 (2d8+3d6+18\~5)
+Hit points: 38 (5 HD; 2d8+3d6+18)
 Fort: +2
 Ref: +4
 Will: +8
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 5/bludgeoning
 Immune: cold, [undead traits](ref/umr/undead-traits)
 :::
@@ -60,7 +61,7 @@ Immune: cold, [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 30 ft.
-Ch N En: DC 13, 6/day, command undead only
+Spec Att: channel negative energy (DC 13, 6/day, command undead only)
 Melee: mwk dagger +5 (1d4+1/19-20), claw -1 (1d4) or 2 claws +4 (1d4+1) or spectral hand +6 touch (by touch spell)
 Ranged: ray +4 ranged touch (by spell)
 :::

@@ -23,6 +23,7 @@ fortitude = "+6"
 reflex = "+6"
 will = "+9"
 melee = "1 bite +9 (1d6+3 plus paralysis), 2 claws +9 (1d6+3 plus paralysis) or incorporeal touch +10 (1d4 Con damage)"
+special_attacks = "paralysis (1d4+1 rounds, DC 18)"
 abilities = ["17", "19", "-", "13", "16", "18"]
 +++
 
@@ -61,7 +62,7 @@ Immune: [undead traits](ref/umr/undead-traits)
 ::: statblock
 Speed: 40 ft., fly 60 ft. (good)
 Melee: 1 bite +9 (1d6+3 plus [paralysis](ref/rule/paralysis)), 2 claws +9 (1d6+3 plus paralysis) or incorporeal touch +10 (1d4 [Con damage](ref/rule/ability-damage-drain))
-Paralysis: 1d4+1 rounds, DC 18
+Spec Att: paralysis (1d4+1 rounds, DC 18)
 :::
 
 ::: statblock

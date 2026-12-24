@@ -23,6 +23,7 @@ fortitude = "+3"
 reflex = "+8"
 will = "+8"
 melee = "2 tendrils +12 touch (3d6 electricity)"
+special_attacks = "engulf (DC 21, 1d6 Wis)"
 special_qualities = "change shape (Small or Medium humanoid; alter self), tethered"
 abilities = ["-", "21", "-", "10", "20", "23"]
 +++
@@ -60,7 +61,7 @@ Immune: [construct traits](ref/umr/construct-traits)
 
 ::: statblock
 Speed: fly 40 ft. (perfect)
-Engulf: DC 21, 1d6 Wis
+Spec Att: engulf (DC 21, 1d6 Wis)
 Melee: 2 tendrils +12 touch (3d6 electricity)
 Reach: 15
 Space: 15

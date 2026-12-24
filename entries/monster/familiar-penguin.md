@@ -62,9 +62,8 @@ Will: +1
 ### Offense
 
 ::: statblock
-Speed: 10 ft., swim 40 ft.
+Speed: 10 ft., swim 40 ft.; toboggan 30 ft.
 Melee: bite +0 (1d3-1)
-Sp Other: toboggan 30 ft.
 :::
 
 ### Statistics

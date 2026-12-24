@@ -24,7 +24,7 @@ fortitude = "+8"
 reflex = "+6"
 will = "+3"
 melee = "bite +8 (1d6+2 plus grab), 4 claws +9 (1d4+2)"
-special_attacks = "paralyzing gaze"
+special_attacks = "blood drain (1d2 Constitution)~paralyzing gaze"
 abilities = ["14", "12", "17", "3", "13", "12"]
 +++
 
@@ -55,16 +55,15 @@ Fort: +8
 Ref: +6
 Will: +3
 Immune: fire
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 5 ft., fly 60 ft. (good)
-B Drain: 1d2 Constitution
 Melee: bite +8 (1d6+2 plus [grab](ref/umr/grab)), 4 claws +9 (1d4+2)
-Spec Att: paralyzing gaze
+Spec Att: blood drain (1d2 Constitution), paralyzing gaze
 :::
 
 ### Statistics

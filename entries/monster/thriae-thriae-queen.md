@@ -18,7 +18,7 @@ creature_type = "monstrous humanoid"
 size = "huge"
 alignment = "lawful neutral"
 ac = "33/8/33"
-hp = "312~25d10+175"
+hp = "312 (25d10+175); fast healing 10"
 fortitude = "+15"
 reflex = "+14"
 will = "+21"
@@ -48,12 +48,11 @@ Armor class: 33
 Touch: 8
 Flat-footed: 33
 AC modifiers: +25 natural, -2 size
-Hit points: 312 (25d10+175)
+Hit points: 312 (25d10+175); [fast healing](ref/umr/fast-healing) 10
 Fort: +15
 Ref: +14
 Will: +21
 Defensive abilities: merope coat
-Fh: 10
 Immune: poison, sonic
 Resist: acid 20
 Sr: 29

@@ -23,6 +23,7 @@ fortitude = "+7"
 reflex = "+14"
 will = "+11"
 melee = "bite +16 (2d6+4), 2 claws +17 (1d6+4 plus grab)"
+special_attacks = "blood drain (1d2 Constitution)"
 special_qualities = "fiery form, mask evil"
 abilities = ["18", "22", "17", "14", "17", "19"]
 +++
@@ -61,7 +62,7 @@ Sr: 19
 
 ::: statblock
 Speed: 30 ft.
-B Drain: 1d2 Constitution
+Spec Att: blood drain (1d2 Constitution)
 Melee: bite +16 (2d6+4), 2 claws +17 (1d6+4 plus [grab](ref/umr/grab))
 :::
 

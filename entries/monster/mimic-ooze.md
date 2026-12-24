@@ -23,7 +23,7 @@ fortitude = "+7"
 reflex = "+11"
 will = "-1"
 melee = "2 touches +12 (5d6 acid plus grab)"
-special_attacks = "enshroud~hypnotic flow"
+special_attacks = "enshroud~grab (Large)~hypnotic flow"
 abilities = ["10", "24", "16", "1", "1", "14"]
 +++
 
@@ -59,9 +59,8 @@ Immune: acid, mind-affecting effects, [ooze traits](ref/umr/ooze-traits), pierci
 
 ::: statblock
 Speed: 30 ft., climb 10 ft.
-Grab: Large
 Melee: 2 touches +12 (5d6 acid plus grab)
-Spec Att: enshroud, hypnotic flow
+Spec Att: enshroud, grab (Large), hypnotic flow
 :::
 
 ### Statistics

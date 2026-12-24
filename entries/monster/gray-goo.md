@@ -27,7 +27,7 @@ fortitude = "+8"
 reflex = "+18"
 will = "+8"
 melee = "swarm (6d6 plus dismantle and distraction)"
-special_attacks = "dismantle~infest"
+special_attacks = "dismantle~distraction (DC 21)~infest"
 abilities = ["1", "30", "-", "5", "10", "1"]
 +++
 
@@ -64,11 +64,10 @@ Immune: [construct traits](ref/umr/construct-traits), weapon damage
 
 ::: statblock
 Speed: fly 50 ft. (perfect)
-Distraction: DC 21
 Melee: swarm (6d6 plus dismantle and distraction)
 Reach: 0
 Space: 10
-Spec Att: dismantle, infest
+Spec Att: dismantle, distraction (DC 21), infest
 :::
 
 ### Statistics

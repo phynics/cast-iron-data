@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+14"
 will = "+9"
 melee = "2 claws +14 (1d8+4 plus grab), tail +14 (2d6+4 nonlethal)"
-special_attacks = "glowsap"
+special_attacks = "glowsap~rake (4 claws +10, 1d6+3)"
 special_qualities = "navigational awareness, no breath, toxic flesh"
 abilities = ["18", "23", "18", "11", "17", "18"]
 +++
@@ -62,14 +62,12 @@ Sr: 20
 ### Offense
 
 ::: statblock
-Speed: 30 ft., fly 80 ft. (average)
+Speed: 30 ft., fly 80 ft. (average); starflight
 Melee: 2 claws +14 (1d8+4 plus [grab](ref/umr/grab)), tail +14 (2d6+4 nonlethal)
-Rake: 4 claws +10, 1d6+3
 Reach: 5
 Reach P: 15 ft. with tail
-Sp Extra: starflight
 Space: 15
-Spec Att: glowsap
+Spec Att: glowsap, rake (4 claws +10, 1d6+3)
 :::
 
 ::: statblock

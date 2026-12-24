@@ -24,7 +24,7 @@ reflex = "+6"
 will = "+5"
 melee = "claw +5 (1d3+3)"
 ranged = "thrown skull +5 (1d4+3 plus steal soul)"
-special_attacks = "steal soul"
+special_attacks = "mythic power (1/day, surge +1d6)~steal soul"
 abilities = ["6", "17", "10", "13", "14", "9"]
 +++
 
@@ -64,10 +64,9 @@ Will: +5
 
 ::: statblock
 Speed: 20 ft., climb 20 ft., fly 60 ft. (clumsy)
-M Power: 1/day, surge +1d6
 Melee: claw +5 (1d3+3)
 Ranged: thrown skull +5 (1d4+3 plus steal soul)
-Spec Att: steal soul
+Spec Att: mythic power (1/day, surge +1d6), steal soul
 :::
 
 ::: statblock

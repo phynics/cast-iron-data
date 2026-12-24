@@ -23,6 +23,7 @@ fortitude = "+17"
 reflex = "+7"
 will = "+7"
 melee = "tail slap +21 (4d6+21) or bite +21 (4d6+21)"
+special_attacks = "capsize"
 special_qualities = "hold breath"
 abilities = ["38", "6", "23", "2", "11", "5"]
 +++
@@ -59,7 +60,7 @@ Will: +7
 
 ::: statblock
 Speed: swim 40 ft.
-Capsize: present
+Spec Att: capsize
 Melee: tail slap +21 (4d6+21) or bite +21 (4d6+21)
 Reach: 20
 Space: 20

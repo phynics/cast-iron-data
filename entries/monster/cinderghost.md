@@ -19,11 +19,12 @@ subtypes = ["extraplanar", "fire", "incorporeal"]
 size = "medium"
 alignment = "neutral evil"
 ac = "20/20/15"
-hp = "85~9d8+45"
+hp = "85 (9d8+45); fast healing 5"
 fortitude = "+10"
 reflex = "+7"
 will = "+8"
 melee = "incorpreal touch +11 (1d8 plus desiccation)"
+special_attacks = "heat (3d6 fire)"
 abilities = ["-", "18", "-", "14", "14", "21"]
 +++
 
@@ -49,23 +50,20 @@ Armor class: 20
 Touch: 20
 Flat-footed: 15
 AC modifiers: +5 Deflection, +4 Dex, +1 Dodge
-Hit points: 85 (9d8+45)
+Hit points: 85 (9d8+45); [fast healing](ref/umr/fast-healing) 5
 Fort: +10
 Ref: +7
 Will: +8
-Chan Res: +2
-Defensive abilities: cleansing fire
-Fh: 5
+Defensive abilities: cleansing fire, incorporeal, channel resistance +2
 Immune: fire, [undead traits](ref/umr/undead-traits)
-Incorporeal: present
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: fly 80 ft. (perfect)
-Heat: 3d6 fire
+Spec Att: heat (3d6 fire)
 Melee: incorpreal touch +11 (1d8 plus desiccation)
 :::
 

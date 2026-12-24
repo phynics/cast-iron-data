@@ -57,8 +57,7 @@ Hit points: 195 (17d8+119)
 Fort: +14
 Ref: +12
 Will: +9
-Amorph: present
-Defensive abilities: all-around vision
+Defensive abilities: all-around vision, amorphous
 Dr: 10/aligned
 Immune: cold, [ooze traits](ref/umr/ooze-traits)
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)

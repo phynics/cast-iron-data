@@ -21,7 +21,7 @@ creature_type = "aberration"
 size = "small"
 alignment = "chaotic evil"
 ac = "18/14/15"
-hp = "68~8d8+32"
+hp = "68 (8d8+32); fast healing 2"
 fortitude = "+6"
 reflex = "+5"
 will = "+8"
@@ -52,12 +52,11 @@ Armor class: 18
 Touch: 14
 Flat-footed: 15
 AC modifiers: +4 armor, +3 Dex, +1 size
-Hit points: 68 (8d8+32)
+Hit points: 68 (8d8+32); [fast healing](ref/umr/fast-healing) 2
 Fort: +6
 Ref: +5
 Will: +8
 Defensive abilities: all-around vision
-Fh: 2
 Immune: cold, disease
 :::
 

@@ -19,7 +19,7 @@ subtypes = ["shapechanger"]
 size = "medium"
 alignment = "neutral"
 ac = "14/14/10"
-hp = "73~7d8+42"
+hp = "73 (7d8+42); fast healing 2"
 fortitude = "+8"
 reflex = "+6"
 will = "+4"
@@ -49,11 +49,10 @@ Armor class: 14
 Touch: 14
 Flat-footed: 10
 AC modifiers: +4 Dex
-Hit points: 73 (7d8+42)
+Hit points: 73 (7d8+42); [fast healing](ref/umr/fast-healing) 2
 Fort: +8
 Ref: +6
 Will: +4
-Fh: 2
 Immune: [ooze traits](ref/umr/ooze-traits)
 :::
 

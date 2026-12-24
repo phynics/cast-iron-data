@@ -17,13 +17,13 @@ creature_type = "magical beast"
 size = "colossal"
 alignment = "chaotic evil"
 ac = "39/3/38"
-hp = "472~27d10+324"
+hp = "472 (27d10+324); regeneration 30"
 fortitude = "+29"
 reflex = "+18"
 will = "+13"
 melee = "6 toothed tentacles +33 (2d10+13/19-20 plus grab)"
 ranged = "ray +20 (disintegrate/19-20)"
-special_attacks = "hungry gaze~spines"
+special_attacks = "hungry gaze~spines~swallow whole (2d10+13 plus 1d4 Str damage, AC 28, 47 hp)"
 special_qualities = "hibernation, unstoppable force"
 abilities = ["36", "13", "34", "5", "14", "21"]
 +++
@@ -51,13 +51,12 @@ Armor class: 39
 Touch: 3
 Flat-footed: 38
 AC modifiers: +1 Dex, +36 natural, -8 size
-Hit points: 472 (27d10+324)
+Hit points: 472 (27d10+324); [regeneration](ref/umr/regeneration) 30
 Fort: +29
 Ref: +18
 Will: +13
 Dr: 15/epic
 Immune: ability damage, acid, bleed, cold, disease, energy drain, mind-affecting effects, paralysis, permanent wounds, petrification, poison, polymorph
-Regen: 30
 Sr: 34
 :::
 
@@ -69,8 +68,7 @@ Melee: 6 toothed tentacles +33 (2d10+13/19-20 plus [grab](ref/umr/grab))
 Ranged: ray +20 (disintegrate/19-20)
 Reach: 30
 Space: 30
-Spec Att: hungry gaze, spines
-Swallow: 2d10+13 plus 1d4 Str damage, AC 28, 47 hp
+Spec Att: hungry gaze, spines, swallow whole (2d10+13 plus 1d4 Str damage, AC 28, 47 hp)
 :::
 
 ::: statblock

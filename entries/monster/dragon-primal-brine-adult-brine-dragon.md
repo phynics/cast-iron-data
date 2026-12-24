@@ -24,6 +24,7 @@ fortitude = "+13"
 reflex = "+11"
 will = "+12"
 melee = "bite +23 (2d6+15), 2 claws +23 (1d8+10), tail slap +18 (1d8+15), 2 wings +18 (1d6+5)"
+special_attacks = "breath weapon (80-ft. line, 12d6 acid, DC 21)"
 special_qualities = "water breathing"
 abilities = ["30", "11", "19", "19", "16", "17"]
 +++
@@ -61,7 +62,7 @@ Sr: 22
 
 ::: statblock
 Speed: 60 ft., swim 60 ft., fly 200 ft. (poor)
-Br Weap: 80-ft. line, 12d6 acid, DC 21
+Spec Att: breath weapon (80-ft. line, 12d6 acid, DC 21)
 Melee: bite +23 (2d6+15), 2 claws +23 (1d8+10), tail slap +18 (1d8+15), 2 wings +18 (1d6+5)
 Reach: 5
 Reach P: 10 ft. with bite

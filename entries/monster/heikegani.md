@@ -25,7 +25,7 @@ reflex = "+2"
 will = "+6"
 melee = "2 claws +9 (1d3+4 plus grab) or dagger +8 (1d3+4/19-20), claw +4 (1d3+2 plus grab)"
 ranged = "dagger +5 (1d3+4/19-20)"
-special_attacks = "challenge (2/day)~intimidating glare"
+special_attacks = "challenge (2/day)~constrict (1d3+4)~grab (Medium)~intimidating glare"
 abilities = ["18", "13", "18", "9", "14", "7"]
 +++
 
@@ -61,11 +61,9 @@ Will: +6
 
 ::: statblock
 Speed: 30 ft., swim 20 ft.
-Constrict: 1d3+4
-Grab: Medium
 Melee: 2 claws +9 (1d3+4 plus grab) or dagger +8 (1d3+4/19-20), claw +4 (1d3+2 plus grab)
 Ranged: dagger +5 (1d3+4/19-20)
-Spec Att: challenge (2/day), intimidating glare
+Spec Att: challenge (2/day), constrict (1d3+4), grab (Medium), intimidating glare
 :::
 
 ### Statistics

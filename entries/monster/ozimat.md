@@ -55,7 +55,7 @@ Fort: +16
 Ref: +17
 Will: +9
 Immune: [elemental](ref/subtype/elemental) traits
-Incorporeal: present
+Defensive abilities: incorporeal
 :::
 
 ### Offense

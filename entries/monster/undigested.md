@@ -53,7 +53,7 @@ Hit points: 9 (2d8)
 Fort: +0
 Ref: +1
 Will: +1
-Amorph: present
+Defensive abilities: amorphous
 Immune: [undead traits](ref/umr/undead-traits)
 Resist: acid 5
 :::

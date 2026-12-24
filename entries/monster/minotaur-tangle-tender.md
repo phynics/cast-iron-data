@@ -17,12 +17,13 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "neutral evil"
 ac = "23/13/20"
-hp = "133~8d8+6d10+64~14"
+hp = "133 (14 HD; 8d8+6d10+64)"
 fortitude = "+8"
 reflex = "+13"
 will = "+10"
 melee = "mwk short sword +15/+10/+5 (1d8+3/19-20), gore +14 (1d6+1)"
 ranged = "+1 repeating heavy crossbow +14/+9/+4 (2d8+1/19-20)"
+special_attacks = "powerful charge (gore +16, 2d6+4)~sneak attack +4d6"
 special_qualities = "careful disarm, rogue talents (fast stealth, trap spotter, cunning trigger, quick trapsmith), trap master, trapfinding +4"
 abilities = ["17", "14", "18", "12", "12", "8"]
 +++
@@ -50,13 +51,11 @@ Armor class: 23
 Touch: 13
 Flat-footed: 20
 AC modifiers: +5 armor, +1 deflection, +2 Dex, +1 dodge, +5 natural, -1 size
-Hit points: 133 (8d8+6d10+64\~14)
+Hit points: 133 (14 HD; 8d8+6d10+64)
 Fort: +8
 Ref: +13
 Will: +10
-Defensive abilities: natural cunning
-Evasion: present
-Trap S: +2
+Defensive abilities: evasion, natural cunning, trap sense +2
 :::
 
 ### Offense
@@ -64,10 +63,9 @@ Trap S: +2
 ::: statblock
 Speed: 30 ft.
 Melee: mwk short sword +15/+10/+5 (1d8+3/19-20), gore +14 (1d6+1)
-Pow Ch: gore +16, 2d6+4
+Spec Att: powerful charge (gore +16, 2d6+4), sneak attack +4d6
 Ranged: +1 repeating heavy crossbow +14/+9/+4 (2d8+1/19-20)
 Reach: 10
-Sneak: +4d6
 Space: 10
 :::
 

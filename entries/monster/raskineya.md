@@ -23,7 +23,7 @@ fortitude = "+16"
 reflex = "+11"
 will = "+15"
 melee = "bite +26 (2d8+15/19-20 plus 2d6 obliteration plus grab), 2 claws +24 (2d6+10), tail slap +22 (2d6+15), 2 wings +22 (1d8+5)"
-special_attacks = "crush~dual breath~dragon fury (1d8 cold)~gaze of the void (DC 23)~obliteration (DC 23)~suffocating breath (DC 23)"
+special_attacks = "breath weapon (50-ft. cone, 12d8 cold, Reflex DC 24 half, usable every 1d4 rounds)~crush~dual breath~dragon fury (1d8 cold)~fast swallow~gaze of the void (DC 23)~mythic power (6/day, surge +1d8)~obliteration (DC 23)~suffocating breath (DC 23)~swallow whole (2d8 cold damage plus suffocating void, AC 23, 26 hp)"
 special_qualities = "agile, breathless"
 abilities = ["31", "12", "23", "20", "17", "20"]
 +++
@@ -67,17 +67,12 @@ Sr: 30
 ### Offense
 
 ::: statblock
-Speed: 40 ft., fly 200 ft. (good)
-Br Weap: 50-ft. cone, 12d8 cold, Reflex DC 24 half, usable every 1d4 rounds
-F Swallow: present
-M Power: 6/day, surge +1d8
+Speed: 40 ft., fly 200 ft. (good); starflight
 Melee: bite +26 (2d8+15/19-20 plus 2d6 [obliteration](ref/family/dragon-outer-void) plus [grab](ref/umr/grab)), 2 claws +24 (2d6+10), tail slap +22 (2d6+15), 2 wings +22 (1d8+5)
 Reach: 10
 Reach P: 15 ft. with bite
-Sp Extra: starflight
 Space: 15
-Spec Att: crush, dual breath, dragon fury (1d8 cold), gaze of the void (DC 23), obliteration (DC 23), suffocating breath (DC 23)
-Swallow: 2d8 cold damage plus suffocating void, AC 23, 26 hp
+Spec Att: breath weapon (50-ft. cone, 12d8 cold, Reflex DC 24 half, usable every 1d4 rounds), crush, dual breath, dragon fury (1d8 cold), fast swallow, gaze of the void (DC 23), mythic power (6/day, surge +1d8), obliteration (DC 23), suffocating breath (DC 23), swallow whole (2d8 cold damage plus suffocating void, AC 23, 26 hp)
 :::
 
 ::: statblock

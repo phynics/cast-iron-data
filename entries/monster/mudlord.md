@@ -25,6 +25,7 @@ reflex = "+9"
 will = "+4"
 melee = "2 slams +13 (2d6+3 plus grab)"
 ranged = "mudball +12 touch (blindness)"
+special_attacks = "engulf (DC 17, 1d6+3 bludgeoning and smother)~smother"
 special_qualities = "compression, freeze (mud puddle)"
 abilities = ["17", "16", "14", "10", "13", "7"]
 +++
@@ -56,7 +57,7 @@ Hit points: 67 (9d10+18)
 Fort: +8
 Ref: +9
 Will: +4
-Amorph: present
+Defensive abilities: amorphous
 Dr: 10/magic
 Immune: [elemental](ref/subtype/elemental) traits
 Sr: 17
@@ -67,10 +68,9 @@ Weaknesses: vulnerable to magic
 
 ::: statblock
 Speed: 30 ft., swim 40 ft.
-Engulf: DC 17, 1d6+3 bludgeoning and smother
+Spec Att: engulf (DC 17, 1d6+3 bludgeoning and smother), smother
 Melee: 2 slams +13 (2d6+3 plus [grab](ref/umr/grab))
 Ranged: mudball +12 touch (blindness)
-Smother: present
 :::
 
 ### Statistics

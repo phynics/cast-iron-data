@@ -24,7 +24,7 @@ fortitude = "+4"
 reflex = "+10"
 will = "+7"
 melee = "swarm (2d6 plus distraction)"
-special_attacks = "angry glow~concentrated rush"
+special_attacks = "angry glow~concentrated rush~distraction (DC 16)"
 special_qualities = "mob mentality"
 abilities = ["3", "17", "12", "6", "11", "10"]
 +++
@@ -64,11 +64,10 @@ Immune: weapon damage
 
 ::: statblock
 Speed: 15 ft., fly 60 ft. (perfect)
-Distraction: 16
 Melee: swarm (2d6 plus distraction)
 Reach: 0
 Space: 10
-Spec Att: angry glow, concentrated rush
+Spec Att: angry glow, concentrated rush, distraction (DC 16)
 :::
 
 ::: statblock

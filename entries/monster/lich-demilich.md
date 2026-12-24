@@ -51,8 +51,7 @@ Hit points: 142 (15d8+75)
 Fort: +15
 Ref: +15
 Will: +21
-Chan Res: +5
-Defensive abilities: rejuvenation, unholy grace
+Defensive abilities: channel resistance +5, rejuvenation, unholy grace
 Dr: 20/-
 Immune: acid, cold, electricity, magic, polymorph, [undead traits](ref/umr/undead-traits)
 Weaknesses: torpor, vorpal susceptibility

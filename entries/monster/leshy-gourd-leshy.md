@@ -25,6 +25,7 @@ reflex = "+2"
 will = "+0"
 melee = "slam -1 (1d3-2 plus ensnare)"
 ranged = "seed +3 (1 plus ensnare)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "change shape (Small gourd; tree shape), keepsake, verdant burst"
 abilities = ["6", "15", "14", "6", "11", "15"]
 +++
@@ -64,7 +65,7 @@ Immune: electricity, sonic, [plant traits](ref/umr/plant-traits)
 Speed: 20 ft.
 Melee: slam -1 (1d3-2 plus ensnare)
 Ranged: seed +3 (1 plus ensnare)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ::: statblock

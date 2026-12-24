@@ -24,7 +24,7 @@ fortitude = "+19"
 reflex = "+14"
 will = "+18"
 melee = "bite +34 (2d8+21 plus 1d2 Str), 2 claws +34 (2d6+14), tail slap +29 (2d6+21), 2 wings +29 (1d8+7)"
-special_attacks = "crush~desiccating bite"
+special_attacks = "breath weapon (100-ft. line, 20d6 acid, DC 27)~capsize~crush~desiccating bite"
 special_qualities = "water breathing"
 abilities = ["38", "9", "23", "23", "20", "21"]
 +++
@@ -62,13 +62,11 @@ Sr: 27
 
 ::: statblock
 Speed: 60 ft., swim 60 ft., fly 200 ft. (poor)
-Br Weap: 100-ft. line, 20d6 acid, DC 27
-Capsize: present
 Melee: bite +34 (2d8+21 plus 1d2 Str), 2 claws +34 (2d6+14), tail slap +29 (2d6+21), 2 wings +29 (1d8+7)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: crush, desiccating bite
+Spec Att: breath weapon (100-ft. line, 20d6 acid, DC 27), capsize, crush, desiccating bite
 :::
 
 ::: statblock

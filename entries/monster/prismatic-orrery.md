@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+8"
 will = "+6"
 melee = "slam +21 (6d6+10 plus grab)"
-special_attacks = "blinding pulse~prismatic refraction (+17 ranged touch, DC 21, every 1d4 rounds)"
+special_attacks = "blinding pulse~constrict (6d6+10)~prismatic refraction (+17 ranged touch, DC 21, every 1d4 rounds)"
 abilities = ["25", "14", "-", "-", "10", "1"]
 +++
 
@@ -59,11 +59,10 @@ Immune: [construct traits](ref/umr/construct-traits)
 
 ::: statblock
 Speed: 0 ft., (cannot move)
-Constrict: 6d6+10
 Melee: slam +21 (6d6+10 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 20
-Spec Att: blinding pulse, prismatic refraction (+17 ranged touch, DC 21, every 1d4 rounds)
+Spec Att: blinding pulse, constrict (6d6+10), prismatic refraction (+17 ranged touch, DC 21, every 1d4 rounds)
 :::
 
 ::: statblock

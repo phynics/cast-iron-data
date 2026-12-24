@@ -23,6 +23,7 @@ fortitude = "+5"
 reflex = "+0"
 will = "+0"
 melee = "2 claws +2 (1d3), sting +2 (1d3 plus poison)"
+special_attacks = "pounce"
 abilities = ["10", "11", "14", "-", "10", "2"]
 +++
 
@@ -60,7 +61,7 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 30 ft.
 Melee: 2 claws +2 (1d3), sting +2 (1d3 plus poison)
-Pounce: present
+Spec Att: pounce
 :::
 
 ### Statistics

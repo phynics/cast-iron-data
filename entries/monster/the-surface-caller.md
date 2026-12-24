@@ -19,7 +19,7 @@ subtypes = ["elf"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "20/14/16"
-hp = "58~4d6+4d10+20~8"
+hp = "58 (8 HD; 4d6+4d10+20)"
 fortitude = "+5"
 reflex = "+9"
 will = "+6; +2 vs. charm, cold, enchantments, fear, fire, and sleep"
@@ -54,7 +54,7 @@ Armor class: 20
 Touch: 14
 Flat-footed: 16
 AC modifiers: +5 armor, +3 Dex, +1 dodge, +1 shield
-Hit points: 58 (4d6+4d10+20\~8)
+Hit points: 58 (8 HD; 4d6+4d10+20)
 Fort: +5
 Ref: +9
 Will: +6; +2 vs. charm, cold, enchantments, fear, fire, and sleep

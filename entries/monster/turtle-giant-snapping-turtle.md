@@ -23,6 +23,7 @@ fortitude = "+12"
 reflex = "+5"
 will = "+6"
 melee = "bite +16 (4d6+16 plus grab)"
+special_attacks = "swallow whole (2d8+16 bludgeoning, AC 23, 22 hp)"
 special_qualities = "armored stomach, hold breath, shell"
 abilities = ["32", "6", "21", "1", "13", "6"]
 +++
@@ -60,7 +61,7 @@ Speed: 20 ft., swim 20 ft.
 Melee: bite +16 (4d6+16 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 20
-Swallow: 2d8+16 bludgeoning, AC 23, 22 hp
+Spec Att: swallow whole (2d8+16 bludgeoning, AC 23, 22 hp)
 :::
 
 ### Statistics

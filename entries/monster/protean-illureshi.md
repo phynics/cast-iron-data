@@ -23,6 +23,7 @@ fortitude = "+8"
 reflex = "+12"
 will = "+13"
 melee = "bite +15 (2d6+3), 2 claws +15 (1d8+3), tail +15 (1d8+1 plus grab)"
+special_attacks = "constrict (1d8+3)"
 special_qualities = "change shape (greater polymorph)"
 abilities = ["17", "18", "18", "23", "16", "19"]
 +++
@@ -65,7 +66,7 @@ Sr: 20
 
 ::: statblock
 Speed: 30 ft., swim 30 ft., fly 30 ft. (perfect)
-Constrict: 1d8+3
+Spec Att: constrict (1d8+3)
 Melee: bite +15 (2d6+3), 2 claws +15 (1d8+3), tail +15 (1d8+1 plus [grab](ref/umr/grab))
 :::
 

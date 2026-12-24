@@ -52,7 +52,7 @@ Hit points: 76 (9d8+36)
 Fort: +7
 Ref: +5
 Will: +9
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 10/slashing
 Immune: [undead traits](ref/umr/undead-traits)
 Weaknesses: driftwood-dependent

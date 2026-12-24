@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+9"
 will = "+10; +4 vs. psychic spells"
 melee = "bite +15 (2d6+7), 2 claws +14 (1d8+5), 2 wings +12 (1d6+2), tail slap +12 (1d8+7)"
+special_attacks = "breath weapon (80-ft. line, DC 18, 6d6 force)"
 abilities = ["21", "14", "16", "17", "16", "12"]
 +++
 
@@ -63,7 +64,7 @@ Sr: 20
 
 ::: statblock
 Speed: 40 ft., fly 200 ft. (poor)
-Br Weap: 80-ft. line, DC 18, 6d6 force
+Spec Att: breath weapon (80-ft. line, DC 18, 6d6 force)
 Melee: bite +15 (2d6+7), 2 claws +14 (1d8+5), 2 wings +12 (1d6+2), tail slap +12 (1d8+7)
 Reach: 5
 Reach P: 10 ft. with bite

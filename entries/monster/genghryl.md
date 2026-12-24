@@ -23,7 +23,7 @@ fortitude = "+14"
 reflex = "+12"
 will = "+9"
 melee = "bite +20 (2d8+5), 4 tentacles +19 (1d8+2 plus grab or pull)"
-special_attacks = "disturbing vocalizations~sinkhole"
+special_attacks = "constrict (1d8+2)~disturbing vocalizations~pull (tentacle, 5 ft.)~sinkhole"
 special_qualities = "compression, lure tentacles"
 abilities = ["20", "15", "19", "6", "14", "15"]
 +++
@@ -62,13 +62,11 @@ Resist: acid 10, cold 10
 
 ::: statblock
 Speed: 20 ft., burrow 20 ft.
-Constrict: 1d8+2
 Melee: bite +20 (2d8+5), 4 tentacles +19 (1d8+2 plus [grab](ref/umr/grab) or pull)
-Pull: tentacle, 5 ft.
 Reach: 5
 Reach P: 10 ft. with tentacle
 Space: 10
-Spec Att: disturbing vocalizations, sinkhole
+Spec Att: constrict (1d8+2), disturbing vocalizations, pull (tentacle, 5 ft.), sinkhole
 :::
 
 ### Statistics

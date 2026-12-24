@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+7"
 will = "+7"
 melee = "2 slams +30 (3d8+19/19-20) or stomp (6d8+28 plus pinning stomp and suppressing stomp)"
-special_attacks = "mythic quickening"
+special_attacks = "mythic power (7/day, surge +1d10)~mythic quickening"
 special_qualities = "alternate form, blessing of the Gilded Host, mythic creation, mythic resilience"
 abilities = ["48", "13", "-", "7", "12", "11"]
 +++
@@ -65,11 +65,10 @@ Immune: [construct traits](ref/umr/construct-traits)
 
 ::: statblock
 Speed: 50 ft., climb 50 ft., swim 50 ft.
-M Power: 7/day, surge +1d10
 Melee: 2 slams +30 (3d8+19/19-20) or stomp (6d8+28 plus pinning stomp and suppressing stomp)
 Reach: 30
 Space: 30
-Spec Att: mythic quickening
+Spec Att: mythic power (7/day, surge +1d10), mythic quickening
 :::
 
 ::: statblock

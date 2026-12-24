@@ -18,7 +18,7 @@ subtypes = ["angel", "extraplanar", "good"]
 size = "large"
 alignment = "neutral good"
 ac = "44/11/42"
-hp = "363~22d10+242"
+hp = "363 (22d10+242); regeneration 15 (evil artifacts, effects, and spells)"
 fortitude = "+25"
 reflex = "+14"
 will = "+23; +4 vs. poison, +4 resistance vs. evil"
@@ -51,13 +51,12 @@ Armor class: 44
 Touch: 11
 Flat-footed: 42
 AC modifiers: +14 armor, +1 Dex, +1 dodge, +19 natural, -1 size; +4 deflection vs. evil
-Hit points: 363 (22d10+242)
+Hit points: 363 (22d10+242); [regeneration](ref/umr/regeneration) 15 (evil artifacts, effects, and spells)
 Fort: +25
 Ref: +14
 Will: +23; +4 vs. poison, +4 resistance vs. evil
 Dr: 15/epic and evil
 Immune: acid, cold, petrification
-Regen: 15 (evil artifacts, effects, and spells)
 Resist: electricity 10, fire 10
 Sr: 34
 :::
@@ -65,11 +64,10 @@ Sr: 34
 ### Offense
 
 ::: statblock
-Speed: 50 ft., fly 150 ft. (good)
+Speed: 50 ft., fly 150 ft. (good); 35 ft., fly 100 ft. (good) in armor
 Melee: +5 dancing greatsword +35/+30/+25/+20 (3d6+18) or slam +30 (2d8+13)
 Ranged: +5 composite longbow (+9 Str bonus) +31/+26/+21/+16 (2d6+14 plus slaying arrow)
 Reach: 10
-Sp Extra: 35 ft., fly 100 ft. (good) in armor
 Space: 10
 :::
 

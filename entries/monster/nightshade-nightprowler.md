@@ -23,7 +23,7 @@ fortitude = "+10"
 reflex = "+11"
 will = "+14"
 melee = "bite +18 (3d6+10/19-20 plus creeping dark and grab), 2 claws +18 (1d8+10 plus creeping dark)"
-special_attacks = "creeping dark~shadowpounce"
+special_attacks = "channel negative energy (DC 20, 5d6, 7/day)~creeping dark~rake (2 claws +18, 1d6+10)~shadowpounce"
 abilities = ["25", "20", "-", "14", "19", "19"]
 +++
 
@@ -64,12 +64,10 @@ Weaknesses: light aversion
 
 ::: statblock
 Speed: 50 ft.
-Ch N En: DC 20, 5d6, 7/day
 Melee: bite +18 (3d6+10/19-20 plus creeping dark and [grab](ref/umr/grab)), 2 claws +18 (1d8+10 plus creeping dark)
-Rake: 2 claws +18, 1d6+10
 Reach: 10
 Space: 10
-Spec Att: creeping dark, shadowpounce
+Spec Att: channel negative energy (DC 20, 5d6, 7/day), creeping dark, rake (2 claws +18, 1d6+10), shadowpounce
 :::
 
 ::: statblock

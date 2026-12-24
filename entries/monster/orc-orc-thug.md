@@ -25,6 +25,7 @@ reflex = "+7"
 will = "+0"
 melee = "mwk short sword +7 (1d6+3/19-20) or dagger +6 (1d4+4/19-20)"
 ranged = "dagger +6 (1d4+3/19-20)"
+special_attacks = "sneak attack +2d6"
 special_qualities = "rogue talents (bleeding attack +2, fast stealth), trapfinding +2, weapon familiarity"
 abilities = ["17", "16", "8", "12", "8", "10"]
 +++
@@ -54,10 +55,7 @@ Hit points: 25 (4d8+4)
 Fort: +0
 Ref: +7
 Will: +0
-Evasion: present
-Ferocity: present
-Trap S: +1
-Uncanny dodge: present
+Defensive abilities: evasion, ferocity, trap sense +1, uncanny dodge
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 
@@ -67,7 +65,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 Speed: 30 ft.
 Melee: mwk short sword +7 (1d6+3/19-20) or dagger +6 (1d4+4/19-20)
 Ranged: dagger +6 (1d4+3/19-20)
-Sneak: +2d6
+Spec Att: sneak attack +2d6
 :::
 
 ### Statistics

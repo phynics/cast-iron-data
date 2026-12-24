@@ -61,10 +61,9 @@ Sr: 15
 ### Offense
 
 ::: statblock
-Speed: 30 ft., swim 90 ft., fly 90 ft. (average)
+Speed: 30 ft., fly 90 ft. (average), swim 90 ft.; speed burst 200 ft.
 Melee: bite +7 (1d8+2), 2 wings +2 (1d6+1)
 Reach: 5
-Sp Extra: speed burst 200 ft.
 Space: 10
 :::
 

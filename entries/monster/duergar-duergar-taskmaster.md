@@ -25,6 +25,7 @@ reflex = "+11"
 will = "+7; +2 vs. spells"
 melee = "+1 short sword +11/+6 (1d6+2/19-20)"
 ranged = "+1 light slaver's crossbow +11 (1d4+1 nonlethal/19-20 plus entangle)"
+special_attacks = "sneak attack +3d6"
 special_qualities = "hide in plain sight, ironskinned, rogue talents (combat trick, fast stealth, finesse rogue, stand up), shadow jump (40 ft./day), slow and steady, stability, summon shadow, trapfinding +3"
 abilities = ["13", "17", "12", "12", "16", "4"]
 +++
@@ -54,10 +55,8 @@ Hit points: 64 (10d8+16)
 Fort: +5
 Ref: +11
 Will: +7; +2 vs. spells
-Evasion: present
+Defensive abilities: evasion, improved uncanny dodge, trap sense +2
 Immune: paralysis, phantasms, poison
-Improved uncanny dodge: present
-Trap S: +2
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 
@@ -67,7 +66,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 Speed: 20 ft.
 Melee: +1 short sword +11/+6 (1d6+2/19-20)
 Ranged: +1 light slaver's crossbow +11 (1d4+1 nonlethal/19-20 plus entangle)
-Sneak: +3d6
+Spec Att: sneak attack +3d6
 :::
 
 ::: statblock

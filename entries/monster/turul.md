@@ -19,13 +19,13 @@ subtypes = ["extraplanar"]
 size = "gargantuan"
 alignment = "neutral"
 ac = "34/10/30"
-hp = "350~28d10+196"
+hp = "350 (28d10+196); fast healing 15"
 fortitude = "+23"
 reflex = "+12"
 will = "+22"
 melee = "2 talons +39 (2d8+14/19-20), bite +38 (2d10+14/19-20)"
 ranged = "2 energy feathers +27/+27 (8d8 electricity or fire)"
-special_attacks = "adamantine attacks~deadly swoop~energy feathers~piercing scream"
+special_attacks = "adamantine attacks~deadly swoop~energy feathers~piercing scream~rend (2 talons, 2d8+21)"
 abilities = ["34", "17", "24", "17", "22", "21"]
 +++
 
@@ -50,11 +50,10 @@ Armor class: 34
 Touch: 10
 Flat-footed: 30
 AC modifiers: +3 Dex, +1 dodge, +24 natural, -4 size
-Hit points: 350 (28d10+196)
+Hit points: 350 (28d10+196); [fast healing](ref/umr/fast-healing) 15
 Fort: +23
 Ref: +12
 Will: +22
-Fh: 15
 Immune: death attacks, disease, energy drain, fire, poison
 Sr: 30
 :::
@@ -66,9 +65,8 @@ Speed: 40 ft., fly 120 ft. (good)
 Melee: 2 talons +39 (2d8+14/19-20), bite +38 (2d10+14/19-20)
 Ranged: 2 energy feathers +27/+27 (8d8 electricity or fire)
 Reach: 20
-Rend: 2 talons, 2d8+21
 Space: 20
-Spec Att: adamantine attacks, deadly swoop, energy feathers, piercing scream
+Spec Att: adamantine attacks, deadly swoop, energy feathers, piercing scream, rend (2 talons, 2d8+21)
 :::
 
 ::: statblock

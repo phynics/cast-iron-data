@@ -23,7 +23,7 @@ fortitude = "+2"
 reflex = "+3"
 will = "+4"
 melee = "bite +6 (1d4), 2 claws +6 (1d4 plus grab)"
-special_attacks = "control body~enshroud"
+special_attacks = "constrict (1d4)~control body~enshroud~grab (Medium)"
 special_qualities = "compression"
 abilities = ["10", "15", "-", "6", "10", "13"]
 +++
@@ -53,7 +53,7 @@ Hit points: 22 (4d8+4)
 Fort: +2
 Ref: +3
 Will: +4
-Amorph: present
+Defensive abilities: amorphous
 Immune: [undead traits](ref/umr/undead-traits)
 :::
 
@@ -61,10 +61,8 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: fly 40 ft. (average)
-Constrict: 1d4
-Grab: Medium
 Melee: bite +6 (1d4), 2 claws +6 (1d4 plus grab)
-Spec Att: control body, enshroud
+Spec Att: constrict (1d4), control body, enshroud, grab (Medium)
 :::
 
 ::: statblock

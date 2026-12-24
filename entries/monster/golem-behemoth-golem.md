@@ -23,7 +23,7 @@ fortitude = "+7"
 reflex = "+6"
 will = "+9"
 melee = "gore +31 (4d8+16), 2 slams +31 (3d6+16)"
-special_attacks = "quake"
+special_attacks = "quake~trample (3d6+24, DC 37)"
 special_qualities = "castle"
 abilities = ["42", "9", "-", "-", "15", "1"]
 +++
@@ -61,8 +61,7 @@ Speed: 30 ft.
 Melee: gore +31 (4d8+16), 2 slams +31 (3d6+16)
 Reach: 30
 Space: 30
-Spec Att: quake
-Trample: 3d6+24, DC 37
+Spec Att: quake, trample (3d6+24, DC 37)
 :::
 
 ### Statistics

@@ -54,7 +54,7 @@ Hit points: 39 (6d8+12)
 Fort: +4
 Ref: +7
 Will: +6
-Amorph: present
+Defensive abilities: amorphous
 Immune: bleed, disease, paralysis, poison, stunning
 Weaknesses: vulnerable to _[erase](ref/spell/erase)_
 :::

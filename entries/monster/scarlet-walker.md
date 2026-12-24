@@ -19,12 +19,12 @@ subtypes = ["evil", "extraplanar", "lawful"]
 size = "huge"
 alignment = "lawful evil"
 ac = "28/18/18"
-hp = "168~16d10+80"
+hp = "168 (16d10+80); fast healing 10"
 fortitude = "+10"
 reflex = "+19"
 will = "+15"
 melee = "2 claws +23 (2d6+7/19-20 plus bleed), tentacles +18 (4d6+3 plus bleed and paralysis)"
-special_attacks = "blood-draining gaze"
+special_attacks = "bleed (1d6)~blood-draining gaze~paralysis (1d4 rounds, DC 23)"
 special_qualities = "compression, no breath"
 abilities = ["24", "29", "21", "14", "20", "21"]
 +++
@@ -51,27 +51,24 @@ Armor class: 28
 Touch: 18
 Flat-footed: 18
 AC modifiers: +9 Dex, +1 dodge, +10 natural, -2 size
-Hit points: 168 (16d10+80)
+Hit points: 168 (16d10+80); [fast healing](ref/umr/fast-healing) 10
 Fort: +10
 Ref: +19
 Will: +15
-Evasion: present
-Fh: 10
+Defensive abilities: evasion
 Immune: acid, cold, poison
 Sr: 23
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., climb 40 ft.
-Bleed: 1d6
 Melee: 2 claws +23 (2d6+7/19-20 plus bleed), tentacles +18 (4d6+3 plus bleed and paralysis)
-Paralysis: 1d4 rounds, DC 23
 Reach: 30
 Space: 15
-Spec Att: blood-draining gaze
+Spec Att: bleed (1d6), blood-draining gaze, paralysis (1d4 rounds, DC 23)
 :::
 
 ::: statblock

@@ -52,7 +52,7 @@ Hit points: 76 (9d8+36)
 Fort: +7
 Ref: +9
 Will: +10
-Evasion: present
+Defensive abilities: evasion
 Immune: [undead traits](ref/umr/undead-traits)
 :::
 

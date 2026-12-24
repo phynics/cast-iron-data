@@ -27,7 +27,7 @@ fortitude = "+20"
 reflex = "+12"
 will = "+11"
 melee = "3 bites +27 (2d8+11/19-20), 8 tentacles +26 (1d8+5 plus grab)"
-special_attacks = "rend ship~vicious grapple"
+special_attacks = "constrict (1d8+5 plus poison)~rend ship~vicious grapple"
 special_qualities = "vicious grapple"
 abilities = ["32", "11", "26", "13", "21", "18"]
 +++
@@ -64,13 +64,11 @@ Immune: electricity, poison
 ### Offense
 
 ::: statblock
-Speed: 10 ft., swim 40 ft.
-Constrict: 1d8+5 plus poison
-Jet: 200
+Speed: 10 ft., swim 40 ft.; jet 200 ft.
 Melee: 3 bites +27 (2d8+11/19-20), 8 tentacles +26 (1d8+5 plus [grab](ref/umr/grab))
 Reach: 20
 Space: 20
-Spec Att: rend ship, vicious grapple
+Spec Att: constrict (1d8+5 plus poison), rend ship, vicious grapple
 :::
 
 ::: statblock

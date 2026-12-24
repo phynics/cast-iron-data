@@ -54,7 +54,7 @@ Hit points: 67 (9d8+27)
 Fort: +9
 Ref: +8
 Will: +7
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense

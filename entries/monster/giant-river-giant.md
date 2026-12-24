@@ -25,6 +25,7 @@ reflex = "+2"
 will = "+2"
 melee = "spear +11/+6 (2d6+7/×3) or 2 slams +10 (1d8+5)"
 ranged = "rock +6 (1d8+5)"
+special_attacks = "rock throwing (100 ft.)"
 special_qualities = "hold breath"
 abilities = ["20", "11", "19", "9", "10", "8"]
 +++
@@ -54,7 +55,7 @@ Hit points: 68 (8d8+32)
 Fort: +10
 Ref: +2
 Will: +2
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -64,7 +65,7 @@ Speed: 40 ft.
 Melee: spear +11/+6 (2d6+7/×3) or 2 slams +10 (1d8+5)
 Ranged: rock +6 (1d8+5)
 Reach: 10
-Rock Th: 100 ft.
+Spec Att: rock throwing (100 ft.)
 Space: 10
 :::
 

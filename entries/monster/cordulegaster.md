@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+4"
 will = "+8"
 melee = "bite +13 (2d6+9 plus grab and pull), tail slap +8 (1d8+3)"
-special_attacks = "extending jaw~gnaw~powerful bite~stygian bite (Will DC 13)"
+special_attacks = "extending jaw~gnaw~powerful bite~pull (bite, 10 ft.)~stygian bite (Will DC 13)"
 abilities = ["23", "11", "19", "6", "14", "6"]
 +++
 
@@ -60,14 +60,12 @@ Immune: waters of the River Styx
 ### Offense
 
 ::: statblock
-Speed: 10 ft., swim 30 ft.
-Jet: 60
+Speed: 10 ft., swim 30 ft.; jet 60 ft.
 Melee: bite +13 (2d6+9 plus [grab](ref/umr/grab) and pull), tail slap +8 (1d8+3)
-Pull: bite, 10 ft.
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 10
-Spec Att: extending jaw, gnaw, powerful bite, stygian bite (Will DC 13)
+Spec Att: extending jaw, gnaw, powerful bite, pull (bite, 10 ft.), stygian bite (Will DC 13)
 :::
 
 ### Statistics

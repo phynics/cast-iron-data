@@ -52,7 +52,7 @@ Hit points: 228 (24d8+120)
 Fort: +13
 Ref: +12
 Will: +17
-Chan Res: +6
+Defensive abilities: channel resistance +6
 Dr: 10/bludgeoning
 Immune: cold, [undead traits](ref/umr/undead-traits)
 :::

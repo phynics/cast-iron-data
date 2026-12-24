@@ -57,7 +57,7 @@ Ref: +0
 Will: +1
 Dr: 2/slashing
 Immune: cold, [plant traits](ref/umr/plant-traits)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense

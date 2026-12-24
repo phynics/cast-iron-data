@@ -31,6 +31,7 @@ reflex = "+4"
 will = "+4"
 melee = "rhoka sword +8 (1d8+6/18-20), bite +2 (1d4+2 plus 2 Str) or bite +7 (1d4+4 plus 2 Str)"
 ranged = "composite longbow +4 (1d8+4/×3)"
+special_attacks = "blood drain (1 Con)"
 special_qualities = "daemonic pact"
 abilities = ["19", "12", "17", "14", "13", "14"]
 +++
@@ -72,7 +73,7 @@ Sr: 14
 
 ::: statblock
 Speed: 30 ft.
-B Drain: 1 Con
+Spec Att: blood drain (1 Con)
 Melee: rhoka sword +8 (1d8+6/18-20), bite +2 (1d4+2 plus 2 Str) or bite +7 (1d4+4 plus 2 Str)
 Ranged: composite longbow +4 (1d8+4/×3)
 :::

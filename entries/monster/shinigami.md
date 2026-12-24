@@ -19,7 +19,7 @@ subtypes = ["extraplanar", "lawful"]
 size = "large"
 alignment = "lawful neutral"
 ac = "31/15/25"
-hp = "275~22d10+154"
+hp = "275 (22d10+154); fast healing 10"
 fortitude = "+20"
 reflex = "+12"
 will = "+19"
@@ -51,12 +51,11 @@ Armor class: 31
 Touch: 15
 Flat-footed: 25
 AC modifiers: +5 Dex, +1 dodge, +16 natural, -1 size
-Hit points: 275 (22d10+154)
+Hit points: 275 (22d10+154); [fast healing](ref/umr/fast-healing) 10
 Fort: +20
 Ref: +12
 Will: +19
 Dr: 10/chaotic and silver
-Fh: 10
 Immune: ability damage, ability drain, cold, death effects, disease, energy drain, negative energy, poison
 Resist: acid 10, fire 10
 Sr: 28

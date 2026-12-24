@@ -27,7 +27,7 @@ reflex = "+9"
 will = "+17"
 melee = "4 slams +21 (2d6+12 plus energy drain)"
 ranged = "1 scrap ball +12 (2d6+12)"
-special_attacks = "absorb dying creature"
+special_attacks = "absorb dying creature~energy drain (1 level, DC 26)~trample (2d6+18, DC 31)"
 special_qualities = "profane magic"
 abilities = ["34", "17", "-", "9", "22", "25"]
 +++
@@ -58,7 +58,7 @@ Hit points: 207 (18d8+126)
 Fort: +13
 Ref: +9
 Will: +17
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 10/bludgeoning and magic
 Immune: [undead traits](ref/umr/undead-traits)
 :::
@@ -67,13 +67,11 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 40 ft.
-E Drain: 1 level, DC 26
 Melee: 4 slams +21 (2d6+12 plus energy drain)
 Ranged: 1 scrap ball +12 (2d6+12)
 Reach: 5
 Space: 20
-Spec Att: absorb dying creature
-Trample: 2d6+18, DC 31
+Spec Att: absorb dying creature, energy drain (1 level, DC 26), trample (2d6+18, DC 31)
 :::
 
 ::: statblock

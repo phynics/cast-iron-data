@@ -18,12 +18,12 @@ creature_type = "monstrous humanoid"
 size = "medium"
 alignment = "chaotic evil"
 ac = "33/21/27"
-hp = "313~19d10+209"
+hp = "313 (19d10+209); regeneration 10 (positive energy)"
 fortitude = "+19"
 reflex = "+16"
 will = "+18"
 melee = "bite +29 (2d6+10), 4 claws +29 (1d8+10/19-20), sting +29 (1d6+10 plus poison)"
-special_attacks = "soul rend~swift spawning"
+special_attacks = "pounce~soul rend~swift spawning"
 abilities = ["23", "21", "32", "16", "21", "24"]
 +++
 
@@ -48,13 +48,12 @@ Armor class: 33
 Touch: 21
 Flat-footed: 27
 AC modifiers: +5 deflection, +5 Dex, +1 dodge, +12 natural
-Hit points: 313 (19d10+209)
+Hit points: 313 (19d10+209); [regeneration](ref/umr/regeneration) 10 (positive energy)
 Fort: +19
 Ref: +16
 Will: +18
 Defensive abilities: negative energy affinity
 Immune: death effects
-Regen: 10 (positive energy)
 Resist: cold 30, fire 30
 Sr: 29
 :::
@@ -64,8 +63,7 @@ Sr: 29
 ::: statblock
 Speed: 30 ft., fly 50 ft. (average)
 Melee: bite +29 (2d6+10), 4 claws +29 (1d8+10/19-20), sting +29 (1d6+10 plus poison)
-Pounce: present
-Spec Att: soul rend, swift spawning
+Spec Att: pounce, soul rend, swift spawning
 :::
 
 ::: statblock

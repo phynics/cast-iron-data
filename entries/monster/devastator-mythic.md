@@ -26,7 +26,7 @@ fortitude = "+14"
 reflex = "+20"
 will = "+18"
 melee = "4 vile arms +45 (2d8+18/19-20), 2 wings +40 (2d6+11/19-20 plus 2d6 bleed)"
-special_attacks = "destroyer~display of Strength~farwalker (2)~vile strikes"
+special_attacks = "bleed (2d6)~destroyer~display of Strength~farwalker (2)~mythic power (10/day, surge +1d10)~rend (2 vile arms, 2d8+24)~vile strikes"
 special_qualities = "always a chance, extra mythic power"
 abilities = ["37", "23", "-", "15", "18", "22"]
 +++
@@ -70,13 +70,10 @@ Sr: 33
 
 ::: statblock
 Speed: 50 ft., burrow 30 ft., fly 60 ft. (average)
-Bleed: 2d6
-M Power: 10/day, surge +1d10
 Melee: 4 vile arms +45 (2d8+18/19-20), 2 wings +40 (2d6+11/19-20 plus 2d6 bleed)
 Reach: 20
-Rend: 2 vile arms, 2d8+24
 Space: 20
-Spec Att: destroyer, display of Strength, farwalker (2), vile strikes
+Spec Att: bleed (2d6), destroyer, display of Strength, farwalker (2), mythic power (10/day, surge +1d10), rend (2 vile arms, 2d8+24), vile strikes
 :::
 
 ::: statblock

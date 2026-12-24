@@ -22,12 +22,12 @@ subtypes = ["aquatic"]
 size = "huge"
 alignment = "chaotic neutral"
 ac = "33/15/26"
-hp = "333~23d8+230"
+hp = "333 (23d8+230); fast healing 10"
 fortitude = "+19"
 reflex = "+14"
 will = "+15"
 melee = "4 slams +30 (3d6+15/19-20 plus grab)"
-special_attacks = "maddening cacophony"
+special_attacks = "constrict (3d6+15)~engulf (4d6+22 bludgeoning damage plus 8d6 acid damage, AC 19, hp 33)~maddening cacophony~trample (4d8+15, DC 36)"
 special_qualities = "amphibious"
 abilities = ["40", "24", "31", "5", "22", "13"]
 +++
@@ -55,12 +55,11 @@ Armor class: 33
 Touch: 15
 Flat-footed: 26
 AC modifiers: +7 Dex, +18 natural, -2 size
-Hit points: 333 (23d8+230)
+Hit points: 333 (23d8+230); [fast healing](ref/umr/fast-healing) 10
 Fort: +19
 Ref: +14
 Will: +15
 Dr: 10/-
-Fh: 10
 Immune: blindness, charm effects, cold, deafness, [ooze traits](ref/umr/ooze-traits), sonic
 Resist: acid 20, electricity 20, fire 20
 Sr: 30
@@ -70,13 +69,10 @@ Sr: 30
 
 ::: statblock
 Speed: 50 ft., climb 30 ft., swim 50 ft.
-Constrict: 3d6+15
-Engulf: 4d6+22 bludgeoning damage plus 8d6 acid damage, AC 19, hp 33
 Melee: 4 slams +30 (3d6+15/19-20 plus [grab](ref/umr/grab))
 Reach: 30
 Space: 15
-Spec Att: maddening cacophony
-Trample: 4d8+15, DC 36
+Spec Att: constrict (3d6+15), engulf (4d6+22 bludgeoning damage plus 8d6 acid damage, AC 19, hp 33), maddening cacophony, trample (4d8+15, DC 36)
 :::
 
 ### Statistics

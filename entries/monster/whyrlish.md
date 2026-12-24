@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+15"
 will = "+18"
 melee = "stings +23 (4d8+10 plus cnidocytes), 2 tentacles +23 (2d6+10 plus grab)"
-special_attacks = "electrical discharge"
+special_attacks = "electrical discharge~constrict (2d6+10)"
 special_qualities = "compression"
 abilities = ["31", "24", "23", "5", "22", "12"]
 +++
@@ -55,8 +55,7 @@ Hit points: 210 (20d8+120)
 Fort: +12
 Ref: +15
 Will: +18
-Amorph: present
-Defensive abilities: all-around vision
+Defensive abilities: all-around vision, amorphous
 Immune: ability drain, death effects, electricity, energy drain, fear, negative energy effects
 :::
 
@@ -64,11 +63,10 @@ Immune: ability drain, death effects, electricity, energy drain, fear, negative 
 
 ::: statblock
 Speed: 10 ft., fly 50 ft. (perfect)
-Constrict: 2d6+10
 Melee: stings +23 (4d8+10 plus cnidocytes), 2 tentacles +23 (2d6+10 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: electrical discharge
+Spec Att: electrical discharge, constrict (2d6+10)
 :::
 
 ### Statistics

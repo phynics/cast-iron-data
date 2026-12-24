@@ -25,6 +25,7 @@ reflex = "+1"
 will = "+5"
 melee = "battleaxe +5 (1d8+3/×3)"
 ranged = "javelin +1 (1d6+3)"
+special_attacks = "channel negative energy (4/day, DC 12, 2d6)"
 special_qualities = "weapon familiarity"
 abilities = ["17", "8", "12", "8", "13", "12"]
 +++
@@ -54,7 +55,7 @@ Hit points: 20 (3d8+3)
 Fort: +5
 Ref: +1
 Will: +5
-Ferocity: present
+Defensive abilities: ferocity
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 
@@ -62,7 +63,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: 4/day, DC 12, 2d6
+Spec Att: channel negative energy (4/day, DC 12, 2d6)
 Melee: battleaxe +5 (1d8+3/×3)
 Ranged: javelin +1 (1d6+3)
 :::

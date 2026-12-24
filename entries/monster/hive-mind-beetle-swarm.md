@@ -24,6 +24,7 @@ fortitude = "+16"
 reflex = "+15"
 will = "+9"
 melee = "swarm (8d6 electricity plus distraction)"
+special_attacks = "distraction (DC 24)"
 special_qualities = "reflexive dodge"
 abilities = ["1", "16", "14", "15", "12", "5"]
 +++
@@ -63,7 +64,7 @@ Weaknesses: exposed nerves
 
 ::: statblock
 Speed: 5 ft., fly 30 ft. (perfect)
-Distraction: 24
+Spec Att: distraction (DC 24)
 Melee: swarm (8d6 electricity plus distraction)
 Reach: 0
 Space: 10

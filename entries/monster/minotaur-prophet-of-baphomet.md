@@ -17,13 +17,13 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "chaotic evil"
 ac = "24/10/24"
-hp = "127~11d8+6d10+45~17"
+hp = "127 (17 HD; 11d8+6d10+45)"
 fortitude = "+14"
 reflex = "+12"
 will = "+18"
 melee = "+1 glaive +21/+16/+11 (2d8+10/19-20/×3), gore +19 (1d6+9)"
 ranged = "mwk light crossbow +14 (2d6/19-20)"
-special_attacks = "scythe of evil (5 rounds, 1/day)~might of the gods (+11, 11 rounds/day)"
+special_attacks = "channel negative energy (3/day, DC 15, 6d6)~scythe of evil (5 rounds, 1/day)~might of the gods (+11, 11 rounds/day)~powerful charge (gore, 2d6+9)"
 abilities = ["23", "10", "13", "9", "18", "10"]
 +++
 
@@ -50,7 +50,7 @@ Armor class: 24
 Touch: 10
 Flat-footed: 24
 AC modifiers: +8 armor, +1 deflection, +6 natural, -1 size
-Hit points: 127 (11d8+6d10+45\~17)
+Hit points: 127 (17 HD; 11d8+6d10+45)
 Fort: +14
 Ref: +12
 Will: +18
@@ -61,13 +61,11 @@ Defensive abilities: natural cunning
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: 3/day, DC 15, 6d6
 Melee: +1 glaive +21/+16/+11 (2d8+10/19-20/×3), gore +19 (1d6+9)
-Pow Ch: gore, 2d6+9
 Ranged: mwk light crossbow +14 (2d6/19-20)
 Reach: 10
 Space: 10
-Spec Att: scythe of evil (5 rounds, 1/day), might of the gods (+11, 11 rounds/day)
+Spec Att: channel negative energy (3/day, DC 15, 6d6), scythe of evil (5 rounds, 1/day), might of the gods (+11, 11 rounds/day), powerful charge (gore, 2d6+9)
 :::
 
 ::: statblock

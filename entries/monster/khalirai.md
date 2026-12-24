@@ -18,7 +18,7 @@ creature_type = "fey"
 size = "medium"
 alignment = "chaotic good"
 ac = "29/28/21"
-hp = "152~8d6+8d8+88~16"
+hp = "152 (16 HD; 8d6+8d8+88)"
 fortitude = "+18"
 reflex = "+25"
 will = "+27; +2 vs. death effects, disease, mind-affecting effects, poison, sleep effects, and stunning"
@@ -51,7 +51,7 @@ Armor class: 29
 Touch: 28
 Flat-footed: 21
 AC modifiers: +10 deflection, +7 Dex, +1 dodge, +1 natural
-Hit points: 152 (8d6+8d8+88\~16)
+Hit points: 152 (16 HD; 8d6+8d8+88)
 Fort: +18
 Ref: +25
 Will: +27; +2 vs. death effects, disease, mind-affecting effects, poison, sleep effects, and stunning

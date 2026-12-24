@@ -24,6 +24,7 @@ fortitude = "+21"
 reflex = "+15"
 will = "+17; +4 vs. psychic spells"
 melee = "bite +30 (2d6+10/19-20), 2 claws +29 (1d8+10), tail slap +27 (2d6+5), 2 wings +27 (1d8+5)"
+special_attacks = "breath weapon (100-ft. line, 20d6 fire, Reflex DC 27 half, usable every 1d4 rounds)"
 special_qualities = "dazzling presence, razor sharp"
 abilities = ["31", "12", "25", "20", "21", "26"]
 +++
@@ -58,14 +59,14 @@ Defensive abilities: all-around vision, psychic resilience, ray reflection
 Dr: 15/magic
 Immune: acid, electricity, paralysis, sleep
 Sr: 28
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 60 ft., climb 30 ft., fly 200 ft. (poor)
-Br Weap: 100-ft. line, 20d6 fire, Reflex DC 27 half, usable every 1d4 rounds
+Spec Att: breath weapon (100-ft. line, 20d6 fire, Reflex DC 27 half, usable every 1d4 rounds)
 Melee: bite +30 (2d6+10/19-20), 2 claws +29 (1d8+10), tail slap +27 (2d6+5), 2 wings +27 (1d8+5)
 Reach: 15
 Space: 15

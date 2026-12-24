@@ -24,6 +24,7 @@ fortitude = "+4"
 reflex = "+1"
 will = "+0"
 melee = "swarm (1d6 plus bleed and distraction)"
+special_attacks = "bleed (1)~distraction (DC 12)"
 special_qualities = "gestate"
 abilities = ["1", "12", "12", "-", "11", "1"]
 +++
@@ -62,8 +63,7 @@ Immune: mind-affecting effects, weapon damage
 
 ::: statblock
 Speed: 10 ft., fly 30 ft. (average)
-Bleed: 1
-Distraction: 12
+Spec Att: bleed (1), distraction (DC 12)
 Melee: swarm (1d6 plus bleed and distraction)
 Reach: 0
 Space: 10

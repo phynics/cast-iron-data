@@ -60,7 +60,7 @@ Fort: +18
 Ref: +13
 Will: +17; +2 vs. chaos/evil/good/law
 Immune: poison
-Incorporeal: present
+Defensive abilities: incorporeal
 Resist: acid 30, cold 30, divine power 30 (such as from _[flame strike](ref/spell/flame-strike)_), electricity 30, fire 30, sonic 30
 Sr: 31
 :::

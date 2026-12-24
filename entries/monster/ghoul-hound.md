@@ -20,7 +20,7 @@ fortitude = "+2"
 reflex = "+2"
 will = "+5"
 melee = "bite +5 (1d6+6 plus disease, paralysis, and trip)"
-special_attacks = "disease (DC 13)"
+special_attacks = "disease (DC 13)~paralysis (1d4+1 rounds, DC 13, elves are immune to this effect)"
 abilities = ["18", "15", "-", "2", "14", "14"]
 +++
 
@@ -50,7 +50,7 @@ Hit points: 13 (2d8+4)
 Fort: +2
 Ref: +2
 Will: +5
-Chan Res: +2
+Defensive abilities: channel resistance +2
 Immune: [undead traits](ref/umr/undead-traits)
 :::
 
@@ -59,8 +59,7 @@ Immune: [undead traits](ref/umr/undead-traits)
 ::: statblock
 Speed: 50 ft.
 Melee: bite +5 (1d6+6 plus disease, paralysis, and trip)
-Paralysis: 1d4+1 rounds, DC 13, elves are immune to this effect
-Spec Att: disease (DC 13)
+Spec Att: disease (DC 13), paralysis (1d4+1 rounds, DC 13, elves are immune to this effect)
 :::
 
 ### Statistics

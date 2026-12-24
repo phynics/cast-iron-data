@@ -27,7 +27,7 @@ fortitude = "+9"
 reflex = "+15"
 will = "+16"
 melee = "binding contract (whip) +20/+15/+10 (1d4+7 plus bleed and grab), gore +11 (2d6+1)"
-special_attacks = "binding contract~impale (2d8+4)"
+special_attacks = "binding contract~bleed (1d6)~impale (2d8+4)"
 special_qualities = "infernal contract, infernal investment"
 abilities = ["17", "25", "20", "24", "23", "22"]
 +++
@@ -68,12 +68,11 @@ Sr: 21
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1d6
 Melee: binding contract (whip) +20/+15/+10 (1d4+7 plus bleed and [grab](ref/umr/grab)), gore +11 (2d6+1)
 Reach: 5
 Reach P: 10 ft. with binding contract
 Space: 5
-Spec Att: binding contract, impale (2d8+4)
+Spec Att: binding contract, bleed (1d6), impale (2d8+4)
 :::
 
 ::: statblock

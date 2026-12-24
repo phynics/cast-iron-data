@@ -24,6 +24,7 @@ fortitude = "+6"
 reflex = "+3"
 will = "+1"
 melee = "swarm (1d6)"
+special_attacks = "distraction (DC 14)"
 special_qualities = "hold breath"
 abilities = ["1", "15", "14", "-", "10", "2"]
 +++
@@ -64,7 +65,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity), swarm traits
 
 ::: statblock
 Speed: 20 ft., climb 20 ft., fly 30 ft. (poor)
-Distraction: 14
+Spec Att: distraction (DC 14)
 Melee: swarm (1d6)
 Reach: 0
 Space: 10

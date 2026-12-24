@@ -23,7 +23,7 @@ fortitude = "+3"
 reflex = "+5"
 will = "+2"
 melee = "2 claws +7 (1d2-1), bite +7 (1d3-1)"
-special_attacks = "dweomer leap"
+special_attacks = "dweomer leap~pounce~rake (2 claws +6, 1d2-1)"
 abilities = ["9", "15", "10", "9", "12", "14"]
 +++
 
@@ -61,9 +61,7 @@ Sr: 14
 ::: statblock
 Speed: 20 ft.
 Melee: 2 claws +7 (1d2-1), bite +7 (1d3-1)
-Pounce: present
-Rake: 2 claws +6, 1d2-1
-Spec Att: dweomer leap
+Spec Att: dweomer leap, pounce, rake (2 claws +6, 1d2-1)
 :::
 
 ::: statblock

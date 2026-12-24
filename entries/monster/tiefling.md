@@ -25,6 +25,7 @@ reflex = "+5"
 will = "+1"
 melee = "short sword +3 (1d6+1/19-20)"
 ranged = "light crossbow +3 (1d8/19-20)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "fiendish sorcery, trapfinding"
 abilities = ["13", "17", "14", "12", "12", "6"]
 +++
@@ -66,7 +67,7 @@ Resist: cold 5, electricity 5, fire 5
 Speed: 30 ft.
 Melee: short sword +3 (1d6+1/19-20)
 Ranged: light crossbow +3 (1d8/19-20)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ::: statblock

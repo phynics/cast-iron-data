@@ -23,7 +23,7 @@ fortitude = "+14"
 reflex = "+14"
 will = "+18"
 melee = "3 claws +23 (2d6+8 plus bleed)"
-special_attacks = "forgotten one"
+special_attacks = "bleed (1d3 Int damage)~forgotten one"
 special_qualities = "compression, extension of all, glance of understanding, lore minder, void form"
 abilities = ["26", "19", "24", "25", "22", "21"]
 +++
@@ -65,11 +65,10 @@ Sr: 25
 
 ::: statblock
 Speed: 30 ft., fly 40 ft. (good)
-Bleed: 1d3 Int damage
 Melee: 3 claws +23 (2d6+8 plus bleed)
 Reach: 10
 Space: 10
-Spec Att: forgotten one
+Spec Att: bleed (1d3 Int damage), forgotten one
 :::
 
 ::: statblock

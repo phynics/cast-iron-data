@@ -19,13 +19,13 @@ subtypes = ["fire"]
 size = "colossal"
 alignment = "neutral"
 ac = "20/5/17"
-hp = "157~14d10+80"
+hp = "157 (14d10+80); fast healing 1"
 fortitude = "+4"
 reflex = "+7"
 will = "+4"
 melee = "2 slams +19 (2d8+13 plus burn and grab)"
 ranged = "burning brand +9 (4d6+13 plus burn)"
-special_attacks = "wicker cage"
+special_attacks = "burn (1d6 fire, DC 17)~wicker cage"
 special_qualities = "constant blaze"
 abilities = ["37", "16", "-", "-", "10", "7"]
 +++
@@ -51,26 +51,24 @@ Armor class: 20
 Touch: 5
 Flat-footed: 17
 AC modifiers: +3 Dex, +15 natural, -8 size
-Hit points: 157 (14d10+80)
+Hit points: 157 (14d10+80); [fast healing](ref/umr/fast-healing) 1
 Fort: +4
 Ref: +7
 Will: +4
 Defensive abilities: fire healing, [hardness](ref/umr/hardness) 5
-Fh: 1
 Immune: [construct traits](ref/umr/construct-traits), fire
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Burn: 1d6 fire, DC 17
 Melee: 2 slams +19 (2d8+13 plus burn and [grab](ref/umr/grab))
 Ranged: burning brand +9 (4d6+13 plus burn)
 Reach: 30
 Space: 30
-Spec Att: wicker cage
+Spec Att: burn (1d6 fire, DC 17), wicker cage
 :::
 
 ### Statistics

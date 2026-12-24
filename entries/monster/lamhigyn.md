@@ -27,7 +27,7 @@ fortitude = "+5"
 reflex = "+6"
 will = "+2"
 melee = "sting +10 (1d3+4 plus poison), 2 wings +5 (1d3+2 plus grab)"
-special_attacks = "poison~wrap wings"
+special_attacks = "constrict (1d3+1)~poison~wrap wings"
 abilities = ["18", "15", "13", "5", "12", "8"]
 +++
 
@@ -62,9 +62,8 @@ Will: +2
 
 ::: statblock
 Speed: 10 ft., fly 60 ft. (good)
-Constrict: 1d3+1
 Melee: sting +10 (1d3+4 plus poison), 2 wings +5 (1d3+2 plus [grab](ref/umr/grab))
-Spec Att: poison, wrap wings
+Spec Att: constrict (1d3+1), poison, wrap wings
 :::
 
 ### Statistics

@@ -25,6 +25,7 @@ reflex = "+5"
 will = "+1"
 melee = "mwk morningstar +5 (1d6-1)"
 ranged = "light crossbow +8 (1d6/19-20)"
+special_attacks = "sneak attack +2d6"
 special_qualities = "size alteration, spriggan magic, spriggan skills"
 abilities = ["9", "19", "12", "10", "10", "9"]
 +++
@@ -63,7 +64,7 @@ Will: +1
 Speed: 20 ft.
 Melee: mwk morningstar +5 (1d6-1)
 Ranged: light crossbow +8 (1d6/19-20)
-Sneak: +2d6
+Spec Att: sneak attack +2d6
 :::
 
 ::: statblock

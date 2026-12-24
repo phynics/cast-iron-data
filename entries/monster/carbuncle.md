@@ -55,7 +55,7 @@ Hit points: 13 (2d10+2)
 Fort: +4
 Ref: +1
 Will: +3
-Vulner: _[suggestion](ref/spell/suggestion)_
+Weaknesses: vulnerability to _[suggestion](ref/spell/suggestion)_
 :::
 
 ### Offense

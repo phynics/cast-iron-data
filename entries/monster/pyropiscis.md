@@ -25,7 +25,7 @@ reflex = "+9"
 will = "+5"
 melee = "bite +17 (2d8+10/19-20 plus burn and grab)"
 ranged = "lava bomb +11 (3d6 plus 2d6 fire)"
-special_attacks = "searing bite"
+special_attacks = "burn (1d6, DC 19)~searing bite"
 special_qualities = "hibernation"
 abilities = ["24", "14", "18", "2", "15", "6"]
 +++
@@ -59,21 +59,18 @@ Ref: +9
 Will: +5
 Dr: 5/adamantine
 Immune: fire
-Vulner: cold
-Weaknesses: lava dependency
+Weaknesses: lava dependency, vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 10 ft., burrow 60 ft., burrow (through lava or magma only)
-Burn: 1d6, DC 19
+Speed: 10 ft., burrow 60 ft. (through lava or magma only); sprint
 Melee: bite +17 (2d8+10/19-20 plus burn and [grab](ref/umr/grab))
 Ranged: lava bomb +11 (3d6 plus 2d6 fire)
 Reach: 10
-Sp Extra: sprint
 Space: 10
-Spec Att: searing bite
+Spec Att: burn (1d6, DC 19), searing bite
 :::
 
 ### Statistics

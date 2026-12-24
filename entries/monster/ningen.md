@@ -23,7 +23,7 @@ fortitude = "+14"
 reflex = "+16"
 will = "+18"
 melee = "2 claws +29 (3d8+15/19-20), bite +28 (4d6+15)"
-special_attacks = "polar breach"
+special_attacks = "capsize~polar breach"
 special_qualities = "hold breath"
 abilities = ["40", "18", "24", "9", "19", "17"]
 +++
@@ -60,11 +60,10 @@ Immune: cold
 
 ::: statblock
 Speed: 10 ft., swim 80 ft.
-Capsize: present
 Melee: 2 claws +29 (3d8+15/19-20), bite +28 (4d6+15)
 Reach: 30
 Space: 30
-Spec Att: polar breach
+Spec Att: capsize, polar breach
 :::
 
 ::: statblock

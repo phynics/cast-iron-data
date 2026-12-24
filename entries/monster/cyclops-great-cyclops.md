@@ -28,6 +28,7 @@ reflex = "+6"
 will = "+14"
 melee = "mwk greatclub +24/+19/+14 (3d8+19), gore +18 (1d8+6) or gore +23 (1d8+13), 2 slams +23 (2d6+13)"
 ranged = "rock +12 (2d6+19)"
+special_attacks = "powerful charge (gore, 4d8+24)~rock throwing (120 ft.)"
 special_qualities = "flash of brutality"
 abilities = ["36", "13", "25", "7", "14", "8"]
 +++
@@ -65,10 +66,9 @@ Will: +14
 ::: statblock
 Speed: 50 ft., (35 ft. in armor)
 Melee: mwk greatclub +24/+19/+14 (3d8+19), gore +18 (1d8+6) or gore +23 (1d8+13), 2 slams +23 (2d6+13)
-Pow Ch: gore, 4d8+24
+Spec Att: powerful charge (gore, 4d8+24), rock throwing (120 ft.)
 Ranged: rock +12 (2d6+19)
 Reach: 15
-Rock Th: 120 ft.
 Space: 15
 :::
 

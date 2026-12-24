@@ -55,7 +55,7 @@ Hit points: 126 (12d10+60)
 Fort: +9
 Ref: +13
 Will: +14
-Evasion: present
+Defensive abilities: evasion
 Immune: disease, mind-affecting effects
 Sr: 21
 :::

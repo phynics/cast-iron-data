@@ -19,7 +19,7 @@ subtypes = ["aquatic"]
 size = "medium"
 alignment = "neutral evil"
 ac = "23/11/20"
-hp = "123~2d10+7d12+61~9"
+hp = "123 (9 HD; 2d10+7d12+61)"
 fortitude = "+14"
 reflex = "+10"
 will = "+10"
@@ -55,13 +55,12 @@ Armor class: 23
 Touch: 11
 Flat-footed: 20
 AC modifiers: +3 armor, +3 Dex, +7 natural, -2 rage, +2 shield
-Hit points: 123 (2d10+7d12+61\~9)
+Hit points: 123 (9 HD; 2d10+7d12+61)
 Fort: +14
 Ref: +10
 Will: +10
 Dr: 1/-
-Improved uncanny dodge: present
-Trap S: +2
+Defensive abilities: improved uncanny dodge, trap sense +2
 Weaknesses: [light blindness](ref/umr/light-blindness)
 :::
 

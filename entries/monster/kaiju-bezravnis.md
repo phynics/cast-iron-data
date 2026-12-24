@@ -18,12 +18,12 @@ subtypes = ["earth", "kaiju"]
 size = "colossal"
 alignment = "chaotic neutral"
 ac = "44/7/39"
-hp = "615~30d10+450"
+hp = "615 (30d10+450); fast healing 30"
 fortitude = "+32"
 reflex = "+24"
 will = "+20"
 melee = "2 claws +40 (4d6+18/19-20 plus grab), 3 stings +40 (3d6+18/19-20 plus 2d6 fire and poison)"
-special_attacks = "burrowing charge~heat beam~hurl foe~poison"
+special_attacks = "burrowing charge~constrict (4d6+27)~heat beam~hurl foe~poison~trample (2d8+27, DC 43)~web (+27 ranged, DC 40, 30 hp)"
 special_qualities = "massive, no breath"
 abilities = ["47", "20", "40", "3", "26", "23"]
 +++
@@ -51,14 +51,12 @@ Armor class: 44
 Touch: 7
 Flat-footed: 39
 AC modifiers: +5 Dex, +37 natural, -8 size
-Hit points: 615 (30d10+450)
+Hit points: 615 (30d10+450); [fast healing](ref/umr/fast-healing) 30
 Fort: +32
 Ref: +24
 Will: +20
-Defensive abilities: recovery
+Defensive abilities: ferocity, recovery
 Dr: 20/epic
-Ferocity: present
-Fh: 30
 Immune: ability damage, ability drain, death effects, disease, energy drain, fear, fire
 Resist: acid 30, cold 30, electricity 30, negative energy 30, sonic 30
 :::
@@ -67,13 +65,10 @@ Resist: acid 30, cold 30, electricity 30, negative energy 30, sonic 30
 
 ::: statblock
 Speed: 100 ft., burrow 100 ft.
-Constrict: 4d6+27
 Melee: 2 claws +40 (4d6+18/19-20 plus [grab](ref/umr/grab)), 3 stings +40 (3d6+18/19-20 plus 2d6 fire and poison)
 Reach: 50
 Space: 50
-Spec Att: burrowing charge, heat beam, hurl foe, poison
-Trample: 2d8+27, DC 43
-Web: +27 ranged, DC 40, 30 hp
+Spec Att: burrowing charge, constrict (4d6+27), heat beam, hurl foe, poison, trample (2d8+27, DC 43), web (+27 ranged, DC 40, 30 hp)
 :::
 
 ### Statistics

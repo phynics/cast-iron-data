@@ -56,7 +56,7 @@ Hit points: 30 (4d10+8)
 Fort: +6
 Ref: +5
 Will: +3
-Amorph: present
+Defensive abilities: amorphous
 Dr: 10/bludgeoning
 Immune: [elemental](ref/subtype/elemental) traits
 :::

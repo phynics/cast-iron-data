@@ -24,7 +24,7 @@ reflex = "+6"
 will = "+3"
 melee = "bite +10 (1d6+5 plus poison), 2 limbs +5 (1d4+2)"
 ranged = "spittle +6 (1d6 acid plus entrap)"
-special_attacks = "implant~spittle"
+special_attacks = "entrap (DC 16, 1d4 rounds, hardness 3, hp 6)~implant~spittle"
 special_qualities = "freeze"
 abilities = ["21", "13", "16", "5", "12", "10"]
 +++
@@ -55,19 +55,18 @@ Fort: +8
 Ref: +6
 Will: +3
 Immune: acid
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., climb 10 ft.
-Entrap: DC 16, 1d4 rounds, [hardness](ref/umr/hardness) 3, hp 6
 Melee: bite +10 (1d6+5 plus poison), 2 limbs +5 (1d4+2)
 Ranged: spittle +6 (1d6 acid plus entrap)
 Reach: 5
 Space: 10
-Spec Att: implant, spittle
+Spec Att: entrap (DC 16, 1d4 rounds, [hardness](ref/umr/hardness) 3, hp 6), implant, spittle
 :::
 
 ### Statistics

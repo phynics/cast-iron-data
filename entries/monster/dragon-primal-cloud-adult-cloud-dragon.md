@@ -24,7 +24,7 @@ fortitude = "+15"
 reflex = "+9"
 will = "+15"
 melee = "bite +22 (2d8+10/19-20), 2 claws +22 (2d6+7), tail slap +19 (2d6+10), 2 wings +19 (1d8+3)"
-special_attacks = "crush"
+special_attacks = "breath weapon (50-ft. cone, 12d8 electricity, DC 23)~crush"
 special_qualities = "cloud form (16 rounds/day)"
 abilities = ["24", "9", "21", "16", "20", "19"]
 +++
@@ -62,12 +62,11 @@ Sr: 24
 
 ::: statblock
 Speed: 40 ft., swim 40 ft., fly 200 ft. (poor)
-Br Weap: 50-ft. cone, 12d8 electricity, DC 23
 Melee: bite +22 (2d8+10/19-20), 2 claws +22 (2d6+7), tail slap +19 (2d6+10), 2 wings +19 (1d8+3)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: crush
+Spec Att: breath weapon (50-ft. cone, 12d8 electricity, DC 23), crush
 :::
 
 ::: statblock

@@ -18,11 +18,12 @@ subtypes = ["mythic", "swarm"]
 size = "tiny"
 alignment = "lawful evil"
 ac = "25/17/20"
-hp = "152~16d10+64"
+hp = "152 (16d10+64); fast healing 5"
 fortitude = "+11"
 reflex = "+16"
 will = "+9; second save"
 melee = "swarm +14 (4d6-2 plus 4d6 blight, curse of lycanthropy, disease, and distraction)"
+special_attacks = "distraction (DC 19)~mythic power (8/day, surge +1d10)"
 special_qualities = "hivemind, multiply (rat swarm with curse of lycanthropy [Fort DC 12])"
 abilities = ["2", "19", "8", "19", "18", "15"]
 +++
@@ -56,22 +57,19 @@ Armor class: 25
 Touch: 17
 Flat-footed: 20
 AC modifiers: +4 Dex, +1 dodge, +8 natural, +2 size
-Hit points: 152 (16d10+64)
+Hit points: 152 (16d10+64); [fast healing](ref/umr/fast-healing) 5
 Fort: +11
 Ref: +16
 Will: +9; second save
-Defensive abilities: reform, swarm traits
+Defensive abilities: reform, swarm traits, unstoppable
 Dr: 10/epic
-Fh: 5
-Unstop: present
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., climb 30 ft., swim 30 ft.
-Distraction: 19
-M Power: 8/day, surge +1d10
+Spec Att: distraction (DC 19), mythic power (8/day, surge +1d10)
 Melee: swarm +14 (4d6-2 plus 4d6 blight, curse of lycanthropy, disease, and distraction)
 Reach: 0
 Space: 20

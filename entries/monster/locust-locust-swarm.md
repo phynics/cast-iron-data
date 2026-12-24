@@ -24,7 +24,7 @@ fortitude = "+4"
 reflex = "+3"
 will = "+1"
 melee = "swarm (1d6)"
-special_attacks = "devour~voracious (see giant locust)"
+special_attacks = "devour~distraction (DC 12)~voracious (see giant locust)"
 abilities = ["1", "15", "10", "-", "11", "2"]
 +++
 
@@ -61,11 +61,10 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 10 ft., climb 10 ft., fly 30 ft. (average)
-Distraction: 12
 Melee: swarm (1d6)
 Reach: 0
 Space: 10
-Spec Att: devour, voracious (see [giant locust](ref/monster/locust-giant-locust))
+Spec Att: devour, distraction (DC 12), voracious (see [giant locust](ref/monster/locust-giant-locust))
 :::
 
 ### Statistics

@@ -25,7 +25,7 @@ reflex = "+11"
 will = "+18"
 melee = "mwk flail +23/+18/+13 (3d6+11 plus disease), slam +17 (1d8+5 plus disease) or 2 slams +22 (1d8+11 plus disease)"
 ranged = "rock +17 (2d8+16) or corpse +17 (2d6+16 plus disease)"
-special_attacks = "hurl corpse"
+special_attacks = "hurl corpse~rock throwing (140 ft.)"
 abilities = ["32", "20", "25", "15", "20", "17"]
 +++
 
@@ -55,7 +55,7 @@ Fort: +15
 Ref: +11
 Will: +18
 Immune: disease
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -65,9 +65,8 @@ Speed: 50 ft.
 Melee: mwk flail +23/+18/+13 (3d6+11 plus disease), slam +17 (1d8+5 plus disease) or 2 slams +22 (1d8+11 plus disease)
 Ranged: rock +17 (2d8+16) or corpse +17 (2d6+16 plus disease)
 Reach: 15
-Rock Th: 140 ft.
 Space: 15
-Spec Att: hurl corpse
+Spec Att: hurl corpse, rock throwing (140 ft.)
 :::
 
 ::: statblock

@@ -24,7 +24,7 @@ reflex = "+6"
 will = "+7"
 melee = "flail +35/+30/+25/+20 (6d6+20/19-20) or stomp +35 (6d6+30 plus pinning stomp)"
 ranged = "2 heavy ballistae +14 (4d8/17-20/×3)"
-special_attacks = "mythic quickening~pinning stomp"
+special_attacks = "mythic power (8/day, surge +1d10)~mythic quickening~pinning stomp"
 special_qualities = "alternate form, mythic creation, mythic resilience, siege tower"
 abilities = ["51", "9", "-", "5", "10", "14"]
 +++
@@ -66,12 +66,11 @@ Immune: [construct traits](ref/umr/construct-traits), fire absorption
 
 ::: statblock
 Speed: 50 ft.
-M Power: 8/day, surge +1d10
 Melee: flail +35/+30/+25/+20 (6d6+20/19-20) or stomp +35 (6d6+30 plus pinning stomp)
 Ranged: 2 heavy ballistae +14 (4d8/17-20/×3)
 Reach: 30
 Space: 30
-Spec Att: mythic quickening, pinning stomp
+Spec Att: mythic power (8/day, surge +1d10), mythic quickening, pinning stomp
 :::
 
 ::: statblock

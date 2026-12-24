@@ -26,7 +26,7 @@ fortitude = "+4"
 reflex = "+3"
 will = "+6"
 melee = "bite +6 (1d8+3/×3 plus bleed), 2 claws +6 (1d4+3), sucking tentacles +1 (1d4+1 plus grab)"
-special_attacks = "aerial charge~sucking tentacles"
+special_attacks = "aerial charge~bleed (1d6)~sucking tentacles"
 abilities = ["17", "15", "16", "5", "14", "9"]
 +++
 
@@ -61,9 +61,8 @@ Will: +6
 
 ::: statblock
 Speed: 20 ft., fly 60 ft. (good)
-Bleed: 1d6
 Melee: bite +6 (1d8+3/×3 plus bleed), 2 claws +6 (1d4+3), sucking tentacles +1 (1d4+1 plus [grab](ref/umr/grab))
-Spec Att: aerial charge, sucking tentacles
+Spec Att: aerial charge, bleed (1d6), sucking tentacles
 :::
 
 ### Statistics

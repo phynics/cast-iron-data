@@ -19,7 +19,7 @@ subtypes = ["earth"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "21/15/16"
-hp = "104~11d8+55"
+hp = "104 (11d8+55); fast healing 5"
 fortitude = "+8"
 reflex = "+7"
 will = "+11"
@@ -51,13 +51,12 @@ Armor class: 21
 Touch: 15
 Flat-footed: 16
 AC modifiers: +4 Dex, +1 dodge, +6 natural
-Hit points: 104 (11d8+55)
+Hit points: 104 (11d8+55); [fast healing](ref/umr/fast-healing) 5
 Fort: +8
 Ref: +7
 Will: +11
-Chan Res: +2
+Defensive abilities: channel resistance +2
 Dr: 5/bludgeoning
-Fh: 5
 Immune: electricity, [undead traits](ref/umr/undead-traits)
 Resist: cold 10
 :::
@@ -65,9 +64,8 @@ Resist: cold 10
 ### Offense
 
 ::: statblock
-Speed: 30 ft., burrow 15 ft.
+Speed: 30 ft., burrow 15 ft.; earth glide
 Melee: bite +14 (1d8+6 plus misfortune), 2 slams +14 (1d6+6 plus misfortune)
-Sp Extra: earth glide
 :::
 
 ::: statblock

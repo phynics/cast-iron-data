@@ -26,7 +26,7 @@ fortitude = "+14"
 reflex = "+13"
 will = "+7"
 melee = "+1 scimitar +18/+13/+8 (1d6+7/15-20), claw +15 (1d8+3 plus bleed), pincer +15 (1d6+3 plus grab), sting +15 (1d4+3 plus poison)"
-special_attacks = "horrific appearance (DC 20)~oviposition"
+special_attacks = "bleed (1d6)~constrict (1d6+7)~horrific appearance (DC 20)~oviposition~web (+17 ranged, DC 22, 11 hp)"
 abilities = ["23", "23", "24", "13", "18", "20"]
 +++
 
@@ -66,13 +66,9 @@ Sr: 22
 ### Offense
 
 ::: statblock
-Speed: 40 ft., climb 40 ft.
-Bleed: 1d6
-Constrict: 1d6+7
+Speed: 40 ft., climb 40 ft.; _[air walk](ref/spell/air-walk)_
 Melee: +1 scimitar +18/+13/+8 (1d6+7/15-20), claw +15 (1d8+3 plus bleed), pincer +15 (1d6+3 plus [grab](ref/umr/grab)), sting +15 (1d4+3 plus poison)
-Sp Extra: _[air walk](ref/spell/air-walk)_
-Spec Att: horrific appearance (DC 20), oviposition
-Web: +17 ranged, DC 22, 11 hp
+Spec Att: bleed (1d6), constrict (1d6+7), horrific appearance (DC 20), oviposition, web (+17 ranged, DC 22, 11 hp)
 :::
 
 ::: statblock

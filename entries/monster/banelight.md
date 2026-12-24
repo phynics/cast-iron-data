@@ -18,7 +18,7 @@ creature_type = "fey"
 size = "medium"
 alignment = "neutral evil"
 ac = "27/21/16"
-hp = "168~16d6+112"
+hp = "168 (16d6+112); fast healing 10"
 fortitude = "+14"
 reflex = "+21"
 will = "+16"
@@ -51,12 +51,11 @@ Armor class: 27
 Touch: 21
 Flat-footed: 16
 AC modifiers: +11 Dex, +6 natural
-Hit points: 168 (16d6+112)
+Hit points: 168 (16d6+112); [fast healing](ref/umr/fast-healing) 10
 Fort: +14
 Ref: +21
 Will: +16
 Dr: 10/cold iron
-Fh: 10
 Immune: magic
 Weaknesses: susceptible to darkness
 :::

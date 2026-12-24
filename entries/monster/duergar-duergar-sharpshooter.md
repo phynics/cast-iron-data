@@ -25,6 +25,7 @@ reflex = "+4"
 will = "+2; +2 vs. spells"
 melee = "warhammer +3 (1d8+2/×3)"
 ranged = "mwk light crossbow +4 (1d8/19-20)"
+special_attacks = "favored enemy (dwarves +2)"
 special_qualities = "ironskinned, slow and steady, stability, track +1, wild empathy -2"
 abilities = ["14", "15", "14", "10", "15", "4"]
 +++
@@ -62,7 +63,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 
 ::: statblock
 Speed: 20 ft.
-Fav En: dwarves +2
+Spec Att: favored enemy (dwarves +2)
 Melee: warhammer +3 (1d8+2/×3)
 Ranged: mwk light crossbow +4 (1d8/19-20)
 :::

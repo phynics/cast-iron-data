@@ -19,7 +19,7 @@ subtypes = ["air", "elemental", "extraplanar"]
 size = "medium"
 alignment = "neutral"
 ac = "34/30/24"
-hp = "341~22d10+220"
+hp = "341 (22d10+220); regeneration 15 (earth; see earthbane)"
 fortitude = "+23"
 reflex = "+23"
 will = "+17"
@@ -53,14 +53,13 @@ Armor class: 34
 Touch: 30
 Flat-footed: 24
 AC modifiers: +10 deflection, +10 Dex, +4 natural
-Hit points: 341 (22d10+220)
+Hit points: 341 (22d10+220); [regeneration](ref/umr/regeneration) 15 (earth; see earthbane)
 Fort: +23
 Ref: +23
 Will: +17
 Defensive abilities: windblessed
 Dr: 15/-
 Immune: daze, electricity, [elemental](ref/subtype/elemental) traits
-Regen: 15 (earth; see earthbane)
 Resist: cold 30, fire 30
 Sr: 29
 Weaknesses: earthbane

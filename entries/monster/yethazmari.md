@@ -25,7 +25,7 @@ reflex = "+11"
 will = "+17"
 melee = "bite +25 (6d6+8/19-20), bite +25 (3d6+8/1 9-20 plus poison)"
 ranged = "poison gout +22 touch (6d10 acid plus poison)"
-special_attacks = "bay~poison"
+special_attacks = "bay~breath weapon (30-ft. cone, 12d10 fire and see below, Reflex DC 25 half, usable every 1d4 rounds)~poison"
 abilities = ["26", "20", "22", "17", "23", "22"]
 +++
 
@@ -65,12 +65,11 @@ Sr: 26
 
 ::: statblock
 Speed: 50 ft., fly 100 ft. (average)
-Br Weap: 30-ft. cone, 12d10 fire and see below, Reflex DC 25 half, usable every 1d4 rounds
 Melee: bite +25 (6d6+8/19-20), bite +25 (3d6+8/1 9-20 plus poison)
 Ranged: poison gout +22 touch (6d10 acid plus poison)
 Reach: 10
 Space: 10
-Spec Att: bay, poison
+Spec Att: bay, breath weapon (30-ft. cone, 12d10 fire and see below, Reflex DC 25 half, usable every 1d4 rounds), poison
 :::
 
 ::: statblock

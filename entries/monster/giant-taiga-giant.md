@@ -28,6 +28,7 @@ reflex = "+9"
 will = "+10"
 melee = "spear +19/+14/+9 (3d6+15/×3) or 2 slams +19 (1d8+10)"
 ranged = "rock +12 (2d6+15) or spear +11 (3d6+10/×3)"
+special_attacks = "rock throwing (140 ft.)"
 special_qualities = "spirit summoning"
 abilities = ["31", "14", "22", "12", "17", "15"]
 +++
@@ -59,7 +60,7 @@ Fort: +15
 Ref: +9
 Will: +10
 Immune: enchantment and illusion spells
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -69,7 +70,7 @@ Speed: 30 ft., (40 ft. without armor)
 Melee: spear +19/+14/+9 (3d6+15/×3) or 2 slams +19 (1d8+10)
 Ranged: rock +12 (2d6+15) or spear +11 (3d6+10/×3)
 Reach: 15
-Rock Th: 140 ft.
+Spec Att: rock throwing (140 ft.)
 Space: 15
 :::
 

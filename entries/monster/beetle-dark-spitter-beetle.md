@@ -23,6 +23,7 @@ fortitude = "+6"
 reflex = "+1"
 will = "+1"
 melee = "bite +6 (2d8+6)"
+special_attacks = "breath weapon (15-ft. cone, 2d4 acid damage, Reflex DC 14 half, usable once every 1d4 rounds)~trample (1d6+6, DC 16)"
 abilities = ["18", "11", "15", "-", "11", "6"]
 +++
 
@@ -58,11 +59,10 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 
 ::: statblock
 Speed: 30 ft.
-Br Weap: 15-ft. cone, 2d4 acid damage, Reflex DC 14 half, usable once every 1d4 rounds
+Spec Att: breath weapon (15-ft. cone, 2d4 acid damage, Reflex DC 14 half, usable once every 1d4 rounds), trample (1d6+6, DC 16)
 Melee: bite +6 (2d8+6)
 Reach: 5
 Space: 10
-Trample: 1d6+6, DC 16
 :::
 
 ### Statistics

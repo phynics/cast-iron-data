@@ -24,7 +24,7 @@ fortitude = "+11"
 reflex = "+8"
 will = "+5"
 melee = "swarm (4d6 plus distraction)"
-special_attacks = "devour~voracious"
+special_attacks = "devour~distraction (DC 19)~voracious"
 abilities = ["1", "18", "17", "-", "13", "2"]
 +++
 
@@ -61,11 +61,10 @@ Immune: mind-affecting effects, weapon damage
 
 ::: statblock
 Speed: 10 ft., climb 10 ft., fly 40 ft. (average)
-Distraction: 19
 Melee: swarm (4d6 plus distraction)
 Reach: 0
 Space: 10
-Spec Att: devour, voracious
+Spec Att: devour, distraction (DC 19), voracious
 :::
 
 ### Statistics

@@ -25,7 +25,7 @@ reflex = "+6"
 will = "+6"
 melee = "swarm +6 (2d6)"
 ranged = "acid spit +8 (2d4 acid)"
-special_attacks = "babble"
+special_attacks = "babble~distraction (DC 13)"
 abilities = ["10", "15", "10", "7", "12", "13"]
 +++
 
@@ -62,12 +62,11 @@ Will: +6
 
 ::: statblock
 Speed: 10 ft., fly 60 ft. (good)
-Distraction: 13
 Melee: swarm +6 (2d6)
 Ranged: acid spit +8 (2d4 acid)
 Reach: 0
 Space: 10
-Spec Att: babble
+Spec Att: babble, distraction (DC 13)
 :::
 
 ::: statblock

@@ -27,6 +27,7 @@ fortitude = "+9"
 reflex = "+11"
 will = "+14; +4 vs. mind-affecting effects"
 melee = "bite +20 (3d6+4 plus grab), 2 claws +20 (2d6+4/19-20), 2 wings +14 (1d8+2)"
+special_attacks = "breath weapon (30-ft. cone, 8d6 fire, Reflex DC 22 half, usable every 1d4 rounds)"
 special_qualities = "amphibious, snake empathy"
 abilities = ["19", "13", "18", "11", "14", "18"]
 +++
@@ -66,7 +67,7 @@ Resist: fire 10, sonic 10
 
 ::: statblock
 Speed: 30 ft., swim 50 ft., fly 40 ft. (poor)
-Br Weap: 30-ft. cone, 8d6 fire, Reflex DC 22 half, usable every 1d4 rounds
+Spec Att: breath weapon (30-ft. cone, 8d6 fire, Reflex DC 22 half, usable every 1d4 rounds)
 Melee: bite +20 (3d6+4 plus [grab](ref/umr/grab)), 2 claws +20 (2d6+4/19-20), 2 wings +14 (1d8+2)
 Reach: 10
 Space: 10

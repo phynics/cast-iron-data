@@ -23,7 +23,7 @@ fortitude = "+3"
 reflex = "+6"
 will = "+1"
 melee = "dagger +6 (1d3/19-20 plus poison)"
-special_attacks = "death throes"
+special_attacks = "death throes~sneak attack +1d6"
 special_qualities = "poison use, rag armor"
 abilities = ["11", "17", "14", "9", "10", "8"]
 +++
@@ -62,8 +62,7 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 ::: statblock
 Speed: 30 ft.
 Melee: dagger +6 (1d3/19-20 plus poison)
-Sneak: +1d6
-Spec Att: death throes
+Spec Att: death throes, sneak attack +1d6
 :::
 
 ::: statblock

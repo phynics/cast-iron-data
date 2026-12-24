@@ -19,7 +19,7 @@ subtypes = ["shapechanger"]
 size = "medium"
 alignment = "neutral evil"
 ac = "19/14/15"
-hp = "68~8d10+24"
+hp = "68 (8d10+24); fast healing 5"
 fortitude = "+9"
 reflex = "+10"
 will = "+7"
@@ -50,11 +50,10 @@ Armor class: 19
 Touch: 14
 Flat-footed: 15
 AC modifiers: +4 Dex, +5 natural
-Hit points: 68 (8d10+24)
+Hit points: 68 (8d10+24); [fast healing](ref/umr/fast-healing) 5
 Fort: +9
 Ref: +10
 Will: +7
-Fh: 5
 Immune: ability damage, ability drain, death effects, disease, energy drain, fear, negative energy
 :::
 

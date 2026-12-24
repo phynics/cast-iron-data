@@ -24,7 +24,7 @@ fortitude = "+19"
 reflex = "+12"
 will = "+17"
 melee = "bite +29 (2d8+15/19-20), 2 claws +28 (2d6+10), tail slap +26 (2d6+15), 2 wings +26 (1d8+5)"
-special_attacks = "crush~rebuking breath"
+special_attacks = "breath weapon (100-ft. line, 12d8 force damage, Reflex DC 27 half)~crush~rebuking breath"
 special_qualities = "graceful flight, heavenly aid, planar infusion (180 ft.), sacred space"
 abilities = ["31", "10", "25", "20", "21", "20"]
 +++
@@ -64,12 +64,11 @@ Sr: 27
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (average)
-Br Weap: 100-ft. line, 12d8 force damage, Reflex DC 27 half
 Melee: bite +29 (2d8+15/19-20), 2 claws +28 (2d6+10), tail slap +26 (2d6+15), 2 wings +26 (1d8+5)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: crush, rebuking breath
+Spec Att: breath weapon (100-ft. line, 12d8 force damage, Reflex DC 27 half), crush, rebuking breath
 :::
 
 ::: statblock

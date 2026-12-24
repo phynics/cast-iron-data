@@ -21,13 +21,13 @@ subtypes = ["air", "elemental", "extraplanar", "herald", "water"]
 size = "huge"
 alignment = "neutral"
 ac = "30/21/17"
-hp = "195~17d10+102"
+hp = "195 (17d10+102); fast healing 10"
 fortitude = "+16"
 reflex = "+22"
 will = "+9"
 melee = "2 slams +27 (2d10+9/19-20 plus 2d6 cold or electricity)"
 ranged = "2 energy rays +27/+22/+17/+12 touch (2d6 cold or electricity/18-20)"
-special_attacks = "drench~vortex (10-60 ft. high, DC 27)~water mastery"
+special_attacks = "drench~vortex (10-60 ft. high, DC 27)~water mastery~whirlwind (10-60 ft. high, DC 27)"
 special_qualities = "change shape (air or water elemental; elemental body IV)"
 abilities = ["28", "35", "22", "15", "15", "18"]
 +++
@@ -53,13 +53,12 @@ Armor class: 30
 Touch: 21
 Flat-footed: 17
 AC modifiers: +12 Dex, +1 dodge, +9 natural, -2 size
-Hit points: 195 (17d10+102)
+Hit points: 195 (17d10+102); [fast healing](ref/umr/fast-healing) 10
 Fort: +16
 Ref: +22
 Will: +9
 Defensive abilities: air mastery
 Dr: 15/-
-Fh: 10
 Immune: cold, electricity, [elemental](ref/subtype/elemental) traits
 :::
 
@@ -71,8 +70,7 @@ Melee: 2 slams +27 (2d10+9/19-20 plus 2d6 cold or electricity)
 Ranged: 2 energy rays +27/+22/+17/+12 touch (2d6 cold or electricity/18-20)
 Reach: 15
 Space: 15
-Spec Att: drench, vortex (10-60 ft. high, DC 27), water mastery
-Whirlwind: 10-60 ft. high, DC 27
+Spec Att: drench, vortex (10-60 ft. high, DC 27), water mastery, whirlwind (10-60 ft. high, DC 27)
 :::
 
 ::: statblock

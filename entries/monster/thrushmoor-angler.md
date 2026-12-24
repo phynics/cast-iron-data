@@ -19,12 +19,12 @@ subtypes = ["aquatic"]
 size = "medium"
 alignment = "chaotic neutral"
 ac = "22/11/21"
-hp = "105~10d10+50"
+hp = "105 (10d10+50); fast healing 5"
 fortitude = "+12"
 reflex = "+8"
 will = "+7"
 melee = "bite +16 (1d8+5/19-20 plus grab), 2 claws +15 (1d4+5)"
-special_attacks = "tantalizing lure"
+special_attacks = "swallow whole (2d6 acid plus 1d6 slashing damage, AC 15, 10 hp)~tantalizing lure"
 special_qualities = "amphibious, projected victim"
 abilities = ["21", "13", "20", "12", "14", "17"]
 +++
@@ -51,11 +51,10 @@ Armor class: 22
 Touch: 11
 Flat-footed: 21
 AC modifiers: +1 Dex, +11 natural
-Hit points: 105 (10d10+50)
+Hit points: 105 (10d10+50); [fast healing](ref/umr/fast-healing) 5
 Fort: +12
 Ref: +8
 Will: +7
-Fh: 5
 Resist: acid 10, cold 10
 :::
 
@@ -64,8 +63,7 @@ Resist: acid 10, cold 10
 ::: statblock
 Speed: 30 ft., swim 30 ft.
 Melee: bite +16 (1d8+5/19-20 plus [grab](ref/umr/grab)), 2 claws +15 (1d4+5)
-Spec Att: tantalizing lure
-Swallow: 2d6 acid plus 1d6 slashing damage, AC 15, 10 hp
+Spec Att: swallow whole (2d6 acid plus 1d6 slashing damage, AC 15, 10 hp), tantalizing lure
 :::
 
 ### Statistics

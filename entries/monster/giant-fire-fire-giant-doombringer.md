@@ -25,7 +25,7 @@ reflex = "+12"
 will = "+20; +4 vs. disease, death effects, mind-affecting effects, poison, sleep, stunning"
 melee = "+2 conductive flail +35/+30/+25/+20 (2d6+12)"
 ranged = "rock +25 (1d8+14 plus 1d6 fire)"
-special_attacks = "heated rock"
+special_attacks = "heated rock~rock throwing (120 ft.)"
 special_qualities = "oracle's curse (tongues), revelations (doomsayer [30 ft., swift action], erosion touch [16d6, 5/day], near death, pass the torch [4/day, up to 8 rounds], power of the fallen [6/day], spell blast)"
 abilities = ["31", "15", "23", "10", "16", "22"]
 +++
@@ -57,8 +57,8 @@ Ref: +12
 Will: +20; +4 vs. disease, death effects, mind-affecting effects, poison, sleep, stunning
 Dr: 2/-
 Immune: fire
-Rock Ct: present
-Vulner: cold
+Defensive abilities: rock catching
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
@@ -68,9 +68,8 @@ Speed: 30 ft.
 Melee: +2 conductive flail +35/+30/+25/+20 (2d6+12)
 Ranged: rock +25 (1d8+14 plus 1d6 fire)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: heated rock
+Spec Att: heated rock, rock throwing (120 ft.)
 :::
 
 ::: statblock

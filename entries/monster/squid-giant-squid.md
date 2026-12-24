@@ -24,6 +24,7 @@ fortitude = "+14"
 reflex = "+13"
 will = "+5"
 melee = "bite +14 (2d6+7), 2 arms +14 (1d6+7), tentacles +12 (4d6+3/19-20 plus grab)"
+special_attacks = "constrict (4d6+10)"
 abilities = ["25", "17", "19", "2", "12", "2"]
 +++
 
@@ -53,15 +54,13 @@ Hit points: 102 (12d8+48)
 Fort: +14
 Ref: +13
 Will: +5
-Ink: 20
+Spec Att: constrict (4d6+10)
 :::
 
 ### Offense
 
 ::: statblock
-Speed: swim 60 ft.
-Constrict: 4d6+10
-Jet: 260
+Speed: swim 60 ft.; jet 260 ft.
 Melee: bite +14 (2d6+7), 2 arms +14 (1d6+7), tentacles +12 (4d6+3/19-20 plus [grab](ref/umr/grab))
 Reach: 15
 Reach P: 30 ft. with arms and tentacles

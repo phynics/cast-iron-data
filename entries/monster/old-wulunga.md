@@ -24,7 +24,7 @@ fortitude = "+9"
 reflex = "+11"
 will = "+4"
 melee = "gore +11 (2d6+4/19-20 plus disease)"
-special_attacks = "disease~roar (DC 17)"
+special_attacks = "blood rage~disease~roar (DC 17)"
 abilities = ["17", "20", "17", "2", "15", "11"]
 +++
 
@@ -63,11 +63,10 @@ Will: +4
 
 ::: statblock
 Speed: 10 ft., swim 50 ft.
-Blood Rage: present
 Melee: gore +11 (2d6+4/19-20 plus disease)
 Reach: 10
 Space: 10
-Spec Att: disease, roar (DC 17)
+Spec Att: blood rage, disease, roar (DC 17)
 :::
 
 ### Statistics

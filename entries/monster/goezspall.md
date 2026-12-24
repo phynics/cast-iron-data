@@ -26,7 +26,7 @@ fortitude = "+17"
 reflex = "+12"
 will = "+10"
 melee = "4 claws +23 (1d8+8)"
-special_attacks = "scalding spray"
+special_attacks = "rend (2 claws, 1d8+12)~scalding spray"
 special_qualities = "compression, hibernate, no breath"
 abilities = ["26", "15", "25", "6", "20", "21"]
 +++
@@ -66,9 +66,8 @@ Resist: acid 15, electricity 15, sonic 15
 Speed: 40 ft., climb 10 ft., swim 20 ft.
 Melee: 4 claws +23 (1d8+8)
 Reach: 5
-Rend: 2 claws, 1d8+12
 Space: 10
-Spec Att: scalding spray
+Spec Att: rend (2 claws, 1d8+12), scalding spray
 :::
 
 ### Statistics

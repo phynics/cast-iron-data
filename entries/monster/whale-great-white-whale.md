@@ -23,7 +23,7 @@ fortitude = "+21"
 reflex = "+9"
 will = "+8"
 melee = "bite +25 (6d6+20/19-20), tail slap +20 (3d6+10)"
-special_attacks = "smashing breach"
+special_attacks = "capsize~smashing breach"
 special_qualities = "hold breath"
 abilities = ["50", "6", "27", "2", "11", "5"]
 +++
@@ -60,11 +60,10 @@ Will: +8
 
 ::: statblock
 Speed: swim 40 ft.
-Capsize: present
 Melee: bite +25 (6d6+20/19-20), tail slap +20 (3d6+10)
 Reach: 30
 Space: 30
-Spec Att: smashing breach
+Spec Att: capsize, smashing breach
 :::
 
 ### Statistics

@@ -19,13 +19,13 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar", "fire"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "42/35/31"
-hp = "553~27d10+405"
+hp = "553 (27d10+405); regeneration 15 (good)"
 fortitude = "+28"
 reflex = "+30"
 will = "+26"
 melee = "2 claws +36 (1d8+9 plus 4d6 fire and burn), tail slap +31 (2d6+4 plus 4d6 fire, burn, and grab), 2 wings +31 (1d8+4 plus 4d6 fire and burn)"
 ranged = "firebow +43/+38/+33/+28 (1d8+14/19-20/×3 plus 1d6 fire and burn)"
-special_attacks = "dream haunting~energy drain~fiery passion~profane benediction"
+special_attacks = "burn (8d6 fire, DC 38)~constrict (2d6+13 plus 4d6 fire and burn)~dream haunting~energy drain~fiery passion~profane benediction"
 special_qualities = "change shape (any humanoid; alter self), divine deception, nascent demon lord traits"
 abilities = ["29", "32", "40", "28", "25", "37"]
 +++
@@ -52,28 +52,25 @@ Armor class: 42
 Touch: 35
 Flat-footed: 31
 AC modifiers: +4 deflection, +11 Dex, +7 natural, +10 profane
-Hit points: 553 (27d10+405)
+Hit points: 553 (27d10+405); [regeneration](ref/umr/regeneration) 15 (good)
 Fort: +28
 Ref: +30
 Will: +26
 Defensive abilities: fire shield, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 15/cold iron and good
 Immune: charm and compulsion effects, death effects, disease, fire, electricity, poison
-Regen: 15 (good)
 Resist: acid 30, cold 30
 Sr: 36
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., fly 80 ft. (perfect)
-Burn: 8d6 fire, DC 38
-Constrict: 2d6+13 plus 4d6 fire and burn
 Melee: 2 claws +36 (1d8+9 plus 4d6 fire and burn), tail slap +31 (2d6+4 plus 4d6 fire, burn, and [grab](ref/umr/grab)), 2 wings +31 (1d8+4 plus 4d6 fire and burn)
 Ranged: firebow +43/+38/+33/+28 (1d8+14/19-20/×3 plus 1d6 fire and burn)
-Spec Att: dream haunting, energy drain, fiery passion, profane benediction
+Spec Att: burn (8d6 fire, DC 38), constrict (2d6+13 plus 4d6 fire and burn), dream haunting, energy drain, fiery passion, profane benediction
 :::
 
 ::: statblock

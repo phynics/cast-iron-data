@@ -19,12 +19,12 @@ subtypes = ["chaotic", "extraplanar"]
 size = "colossal"
 alignment = "chaotic neutral"
 ac = "50/30/42"
-hp = "740~40d10+520"
+hp = "740 (40d10+520); regeneration 35 (acid from a mythic spell or item)"
 fortitude = "+37"
 reflex = "+21"
 will = "+27"
 melee = "bite +49 (4d10+17/19-20 plus grab), 4 gores +49 (4d10+17/19-20), 2 slams +50 (4d10+17/19-20), trunk +47 (4d8+8 plus grab)"
-special_attacks = "ruinous tusks~weather sphere"
+special_attacks = "constrict (4d8+25)~ruinous tusks~swallow whole (4d10+17 damage, AC 20, 74 hp)~trample (4d10+25, DC 47)~weather sphere"
 special_qualities = "massive"
 abilities = ["44", "27", "37", "14", "17", "32"]
 +++
@@ -52,29 +52,24 @@ Armor class: 50
 Touch: 30
 Flat-footed: 42
 AC modifiers: +20 deflection, +8 Dex, +20 natural, -8 size
-Hit points: 740 (40d10+520)
+Hit points: 740 (40d10+520); [regeneration](ref/umr/regeneration) 35 (acid from a mythic spell or item)
 Fort: +37
 Ref: +21
 Will: +27
 Defensive abilities: guardian of Jandelay, ward against command, wards of Jandelay
 Dr: 20/epic
 Immune: ability damage, disease, energy drain, paralysis, petrification, poison, polymorph
-Regen: 35 (acid from a mythic spell or item)
 Sr: 41
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 120 ft.
-Constrict: 4d8+25
+Speed: 120 ft.; _[air walk](ref/spell/air-walk)_
 Melee: bite +49 (4d10+17/19-20 plus [grab](ref/umr/grab)), 4 gores +49 (4d10+17/19-20), 2 slams +50 (4d10+17/19-20), trunk +47 (4d8+8 plus grab)
 Reach: 80
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 80
-Spec Att: ruinous tusks, weather sphere
-Swallow: 4d10+17 damage, AC 20, 74 hp
-Trample: 4d10+25, DC 47
+Spec Att: constrict (4d8+25), ruinous tusks, swallow whole (4d10+17 damage, AC 20, 74 hp), trample (4d10+25, DC 47), weather sphere
 :::
 
 ::: statblock

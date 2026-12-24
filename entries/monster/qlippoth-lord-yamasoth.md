@@ -18,12 +18,12 @@ subtypes = ["chaotic", "evil", "extraplanar", "qlippoth"]
 size = "gargantuan"
 alignment = "chaotic evil"
 ac = "43/18/35"
-hp = "526~27d10+378"
+hp = "526 (27d10+378); regeneration 15 (lawful)"
 fortitude = "+33"
 reflex = "+28"
 will = "+18"
 melee = "maw +36 (2d10+13/19-20), 4 bites +36 (2d8+13/19-20), 6 tentacles +34 (2d6+6/19-20 plus grab)"
-special_attacks = "gaze weapon~horrific appearance (DC 29)~polymorph plague~tentacle transformation"
+special_attacks = "constrict (2d6+13)~gaze weapon~horrific appearance (DC 29)~polymorph plague~rend (4 bites, 2d8+19)~tentacle transformation"
 special_qualities = "qlippoth lord traits"
 abilities = ["36", "25", "38", "25", "21", "22"]
 +++
@@ -51,13 +51,12 @@ Armor class: 43
 Touch: 18
 Flat-footed: 35
 AC modifiers: +4 deflection, +7 Dex, +1 dodge, +25 natural, -4 size
-Hit points: 526 (27d10+378)
+Hit points: 526 (27d10+378); [regeneration](ref/umr/regeneration) 15 (lawful)
 Fort: +33
 Ref: +28
 Will: +18
 Dr: 15/cold iron and lawful
 Immune: cold, death effects, mind-affecting effects, poison
-Regen: 15 (lawful)
 Resist: acid 30, electricity 30, fire 30
 Sr: 35
 :::
@@ -66,13 +65,11 @@ Sr: 35
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-Constrict: 2d6+13
 Melee: maw +36 (2d10+13/19-20), 4 bites +36 (2d8+13/19-20), 6 tentacles +34 (2d6+6/19-20 plus [grab](ref/umr/grab))
 Reach: 20
 Reach P: 30 ft. with tentacles
-Rend: 4 bites, 2d8+19
 Space: 20
-Spec Att: gaze weapon, horrific appearance (DC 29), polymorph plague, tentacle transformation
+Spec Att: constrict (2d6+13), gaze weapon, horrific appearance (DC 29), polymorph plague, rend (4 bites, 2d8+19), tentacle transformation
 :::
 
 ::: statblock

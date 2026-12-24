@@ -19,13 +19,13 @@ subtypes = ["fire", "giant"]
 size = "large"
 alignment = "lawful evil"
 ac = "31/14/28"
-hp = "326~15d8+5d10+8d6+204~28"
+hp = "326 (28 HD; 15d8+5d10+8d6+204)"
 fortitude = "+22"
 reflex = "+10"
 will = "+16 (+1 vs. fear)"
 melee = "+1 dispelling furyborn heavy mace +32/+27/+22/+17 (2d6+12/19-20)"
 ranged = "rock +22 (1d8+15 plus 1d6 fire)"
-special_attacks = "heated rock~weapon training (hammers +1)"
+special_attacks = "heated rock~rock throwing (120 ft.)~weapon training (hammers +1)"
 special_qualities = "arcane bond (mace), armor training 1, bloodline arcana (+1 DC for metamagic spells that increase spell level), metamagic adept (2/day)"
 abilities = ["31", "15", "25", "17", "14", "20"]
 +++
@@ -52,14 +52,13 @@ Armor class: 31
 Touch: 14
 Flat-footed: 28
 AC modifiers: +7 armor, +2 deflection, +2 Dex, +1 dodge, +10 natural, -1 size
-Hit points: 326 (15d8+5d10+8d6+204\~28)
+Hit points: 326 (28 HD; 15d8+5d10+8d6+204)
 Fort: +22
 Ref: +10
 Will: +16 (+1 vs. fear)
-Defensive abilities: bravery +1
+Defensive abilities: bravery +1, rock catching
 Immune: fire
-Rock Ct: present
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
@@ -69,9 +68,8 @@ Speed: 40 ft.
 Melee: +1 dispelling furyborn heavy mace +32/+27/+22/+17 (2d6+12/19-20)
 Ranged: rock +22 (1d8+15 plus 1d6 fire)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: heated rock, weapon training (hammers +1)
+Spec Att: heated rock, rock throwing (120 ft.), weapon training (hammers +1)
 :::
 
 ::: statblock

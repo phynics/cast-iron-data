@@ -17,7 +17,7 @@ creature_type = "construct"
 size = "diminutive"
 alignment = "neutral"
 ac = "14/14/14"
-hp = "11~2d10"
+hp = "11 (2d10); regeneration 5 (on natural ground)"
 fortitude = "+0"
 reflex = "+0"
 will = "+1"
@@ -53,13 +53,12 @@ Armor class: 14
 Touch: 14
 Flat-footed: 14
 AC modifiers: +4 size
-Hit points: 11 (2d10)
+Hit points: 11 (2d10); [regeneration](ref/umr/regeneration) 5 (on natural ground)
 Fort: +0
 Ref: +0
 Will: +1
-Regen: 5 (on natural ground)
 Resist: cold 5, electricity 5
-Vulner: fire
+Weaknesses: vulnerability to fire
 :::
 
 ### Offense

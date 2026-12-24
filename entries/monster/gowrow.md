@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+8"
 will = "+9"
 melee = "bite +10 (2d6+4), tail +10 (1d8+4/19-20)"
-special_attacks = "aquatic combatant~swim-by attack"
+special_attacks = "aquatic combatant~breath weapon (30-ft. cone, 6d6 sonic damage, Reflex DC 15 half, usable every 1d4 rounds)~swim-by attack"
 special_qualities = "amphibious, hibernate"
 abilities = ["18", "16", "15", "9", "14", "11"]
 +++
@@ -62,11 +62,10 @@ Immune: paralysis, sleep, sonic
 
 ::: statblock
 Speed: 30 ft., swim 30 ft., fly 30 ft. (clumsy)
-Br Weap: 30-ft. cone, 6d6 sonic damage, Reflex DC 15 half, usable every 1d4 rounds
 Melee: bite +10 (2d6+4), tail +10 (1d8+4/19-20)
 Reach: 10
 Space: 10
-Spec Att: aquatic combatant, swim-by attack
+Spec Att: aquatic combatant, breath weapon (30-ft. cone, 6d6 sonic damage, Reflex DC 15 half, usable every 1d4 rounds), swim-by attack
 :::
 
 ### Statistics

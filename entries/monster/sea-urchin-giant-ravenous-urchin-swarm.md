@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+2"
 will = "+2"
 melee = "swarm +6 (2d6 plus poison)"
-special_attacks = "jet~underfoot"
+special_attacks = "distraction (DC 14)~jet~underfoot"
 special_qualities = "amphibious"
 abilities = ["1", "13", "10", "-", "13", "9"]
 +++
@@ -61,11 +61,10 @@ Resist: cold 5
 
 ::: statblock
 Speed: 10 ft., swim 20 ft.
-Distraction: 14
 Melee: swarm +6 (2d6 plus poison)
 Reach: 0
 Space: 10
-Spec Att: jet, underfoot
+Spec Att: distraction (DC 14), jet, underfoot
 :::
 
 ### Statistics

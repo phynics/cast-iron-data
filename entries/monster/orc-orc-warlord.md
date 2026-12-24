@@ -56,9 +56,7 @@ Fort: +9
 Ref: +4
 Will: +2
 Dr: 1/-
-Ferocity: present
-Improved uncanny dodge: present
-Trap S: +2
+Defensive abilities: ferocity, improved uncanny dodge, trap sense +2
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 

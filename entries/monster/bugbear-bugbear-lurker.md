@@ -25,6 +25,7 @@ reflex = "+12"
 will = "+3"
 melee = "+1 short sword +12/+7 (1d6+3/19-20)"
 ranged = "javelin +12 (1d6+2)"
+special_attacks = "sneak attack +4d6"
 special_qualities = "rogue talents (bleeding attack +4, fast stealth, surprise attack), stalker, trapfinding +3"
 abilities = ["14", "18", "16", "13", "10", "10"]
 +++
@@ -57,9 +58,7 @@ Hit points: 81 (10d8+37)
 Fort: +6
 Ref: +12
 Will: +3
-Evasion: present
-Trap S: +2
-Uncanny dodge: present
+Defensive abilities: evasion, trap sense +2, uncanny dodge
 :::
 
 ### Offense
@@ -68,7 +67,7 @@ Uncanny dodge: present
 Speed: 30 ft.
 Melee: +1 short sword +12/+7 (1d6+3/19-20)
 Ranged: javelin +12 (1d6+2)
-Sneak: +4d6
+Spec Att: sneak attack +4d6
 :::
 
 ### Tactics

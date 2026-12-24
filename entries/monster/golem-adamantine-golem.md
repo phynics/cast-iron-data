@@ -18,12 +18,12 @@ creature_type = "construct"
 size = "huge"
 alignment = "neutral"
 ac = "33/7/33"
-hp = "205~30d10+40"
+hp = "205 (30d10+40); fast healing 10"
 fortitude = "+10"
 reflex = "+9"
 will = "+10"
 melee = "2 slams +41 (6d10+13/19-20)"
-special_attacks = "destructive strike"
+special_attacks = "destructive strike~trample (6d10+19, DC 38)"
 abilities = ["36", "9", "-", "-", "11", "1"]
 +++
 
@@ -48,13 +48,12 @@ Armor class: 33
 Touch: 7
 Flat-footed: 33
 AC modifiers: -1 Dex, +26 natural, -2 size
-Hit points: 205 (30d10+40)
+Hit points: 205 (30d10+40); [fast healing](ref/umr/fast-healing) 10
 Fort: +10
 Ref: +9
 Will: +10
 Defensive abilities: indestructible
 Dr: 15/epic
-Fh: 10
 Immune: [construct traits](ref/umr/construct-traits), magic
 :::
 
@@ -65,8 +64,7 @@ Speed: 30 ft.
 Melee: 2 slams +41 (6d10+13/19-20)
 Reach: 15
 Space: 15
-Spec Att: destructive strike
-Trample: 6d10+19, DC 38
+Spec Att: destructive strike, trample (6d10+19, DC 38)
 :::
 
 ### Statistics

@@ -19,12 +19,12 @@ subtypes = ["extraplanar", "fire"]
 size = "large"
 alignment = "chaotic evil"
 ac = "32/14/27"
-hp = "290~20d8+200"
+hp = "290 (20d8+200); regeneration 15 (cold)"
 fortitude = "+16"
 reflex = "+11"
 will = "+13"
 melee = "+2 impervious transformative spear +28/+23/+18 (2d6+17/×3 plus 2d6 fire), tail slap +20 (3d6+5 plus 2d6 fire and grab)"
-special_attacks = "(2d6 fire)~lava trail"
+special_attacks = "constrict (3d6+15 plus 2d6 fire)~heat (2d6 fire)~lava trail"
 special_qualities = "prison forge"
 abilities = ["30", "21", "-", "23", "8", "31"]
 +++
@@ -52,30 +52,26 @@ Armor class: 32
 Touch: 14
 Flat-footed: 27
 AC modifiers: +5 Dex, +18 natural, -1 size
-Hit points: 290 (20d8+200)
+Hit points: 290 (20d8+200); [regeneration](ref/umr/regeneration) 15 (cold)
 Fort: +16
 Ref: +11
 Will: +13
-Chan Res: +4
-Defensive abilities: ashen cloudrejuvenation
+Defensive abilities: ashen cloud, channel resistance +4, rejuvenation
 Dr: 15/good
 Immune: fire, [undead traits](ref/umr/undead-traits)
-Regen: 15 (cold)
 Sr: 28
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft.
-Constrict: 3d6+15 plus 2d6 fire
-Heat: present
 Melee: +2 impervious transformative spear +28/+23/+18 (2d6+17/×3 plus 2d6 fire), tail slap +20 (3d6+5 plus 2d6 fire and [grab](ref/umr/grab))
 Reach: 10
 Reach P: 20 ft. with tail
 Space: 10
-Spec Att: (2d6 fire), lava trail
+Spec Att: constrict (3d6+15 plus 2d6 fire), heat (2d6 fire), lava trail
 :::
 
 ::: statblock

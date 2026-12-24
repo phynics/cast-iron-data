@@ -25,7 +25,7 @@ reflex = "+1"
 will = "+5"
 melee = "slam +6 (1d4+4 plus burn)"
 ranged = "lava ball +3 ranged touch (1d6 fire plus burn)"
-special_attacks = "eruption~lava ball"
+special_attacks = "burn (1d6, DC 13)~eruption~lava ball"
 abilities = ["16", "10", "-", "8", "13", "12"]
 +++
 
@@ -58,17 +58,16 @@ Ref: +1
 Will: +5
 Defensive abilities: molten heart
 Immune: fire, [undead traits](ref/umr/undead-traits)
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft.
-Burn: 1d6, DC 13
 Melee: slam +6 (1d4+4 plus burn)
 Ranged: lava ball +3 ranged touch (1d6 fire plus burn)
-Spec Att: eruption, lava ball
+Spec Att: burn (1d6, DC 13), eruption, lava ball
 :::
 
 ::: statblock

@@ -23,6 +23,7 @@ fortitude = "+4"
 reflex = "+3"
 will = "+5"
 melee = "bite +7 (1d6+3), tentacles +8 (2d4+3 plus grab)"
+special_attacks = "constrict (2d4+4)"
 special_qualities = "sound mimicry (voices), tentacles"
 abilities = ["16", "13", "15", "10", "11", "12"]
 +++
@@ -58,7 +59,7 @@ Will: +5
 
 ::: statblock
 Speed: 10 ft., climb 30 ft.
-Constrict: 2d4+4
+Spec Att: constrict (2d4+4)
 Melee: bite +7 (1d6+3), tentacles +8 (2d4+3 plus [grab](ref/umr/grab))
 Reach: 5
 Space: 5

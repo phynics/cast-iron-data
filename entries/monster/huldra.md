@@ -21,7 +21,7 @@ creature_type = "fey"
 size = "medium"
 alignment = "chaotic neutral"
 ac = "17/14/13"
-hp = "38~7d6+14"
+hp = "38 (7d6+14); regeneration 3 (acid or fire)"
 fortitude = "+4"
 reflex = "+8"
 will = "+7"
@@ -50,12 +50,11 @@ Armor class: 17
 Touch: 14
 Flat-footed: 13
 AC modifiers: +3 Dex, +1 dodge, +3 natural
-Hit points: 38 (7d6+14)
+Hit points: 38 (7d6+14); [regeneration](ref/umr/regeneration) 3 (acid or fire)
 Fort: +4
 Ref: +8
 Will: +7
 Immune: charm effects, compulsion effects
-Regen: 3 (acid or fire)
 Resist: cold 10
 :::
 

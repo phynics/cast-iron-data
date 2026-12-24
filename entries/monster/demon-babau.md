@@ -23,6 +23,7 @@ fortitude = "+10"
 reflex = "+6"
 will = "+5"
 melee = "2 claws +12 (1d6+5), bite +12 (1d6+5) or longspear +12/+7 (1d8+7/×3), bite +7 (1d6+2)"
+special_attacks = "sneak attack +2d6"
 abilities = ["21", "13", "20", "14", "13", "16"]
 +++
 
@@ -66,7 +67,7 @@ Speed: 30 ft.
 Melee: 2 claws +12 (1d6+5), bite +12 (1d6+5) or longspear +12/+7 (1d8+7/×3), bite +7 (1d6+2)
 Reach: 5
 Reach P: 10 ft. with longspear
-Sneak: +2d6
+Spec Att: sneak attack +2d6
 Space: 5
 :::
 

@@ -23,7 +23,7 @@ fortitude = "+18"
 reflex = "+10"
 will = "+14"
 melee = "2 claws +24 (2d6+6), gore +24 (2d6+6 plus 1d4 Wis), tail slap +19 (1d8+3)"
-special_attacks = "idolatry~labyrinthine mindtrap~mindrender~unspeakable truth"
+special_attacks = "idolatry~labyrinthine mindtrap~mindrender~powerful charge (gore, 4d6+12)~rend (2 claws, 2d6+9)~unspeakable truth"
 special_qualities = "change shape (Medium humanoid; polymorph), no breath"
 abilities = ["22", "19", "24", "23", "16", "23"]
 +++
@@ -65,9 +65,7 @@ Sr: 27
 ::: statblock
 Speed: 30 ft.
 Melee: 2 claws +24 (2d6+6), gore +24 (2d6+6 plus 1d4 Wis), tail slap +19 (1d8+3)
-Pow Ch: gore, 4d6+12
-Rend: 2 claws, 2d6+9
-Spec Att: idolatry, labyrinthine mindtrap, mindrender, unspeakable truth
+Spec Att: idolatry, labyrinthine mindtrap, mindrender, powerful charge (gore, 4d6+12), rend (2 claws, 2d6+9), unspeakable truth
 :::
 
 ::: statblock

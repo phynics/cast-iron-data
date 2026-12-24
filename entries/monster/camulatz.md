@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+11"
 will = "+6"
 melee = "bite +18 (2d6+6/19-20 plus 2d6 bleed), 2 talons +17 (1d6+6)"
-special_attacks = "decapitating strike~hypnotic display"
+special_attacks = "decapitating strike~hypnotic display~rend (2 talons, 1d6+9)"
 special_qualities = "sound mimicry"
 abilities = ["23", "17", "18", "8", "15", "14"]
 +++
@@ -62,9 +62,8 @@ Will: +6
 Speed: 10 ft., fly 80 ft. (average)
 Melee: bite +18 (2d6+6/19-20 plus 2d6 [bleed](ref/rule/bleed)), 2 talons +17 (1d6+6)
 Reach: 5
-Rend: 2 talons, 1d6+9
 Space: 10
-Spec Att: decapitating strike, hypnotic display
+Spec Att: decapitating strike, hypnotic display, rend (2 talons, 1d6+9)
 :::
 
 ::: statblock

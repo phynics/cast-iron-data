@@ -25,7 +25,7 @@ reflex = "+5"
 will = "+12"
 melee = "mwk light mace +8/+3 (1d4)"
 ranged = "light crossbow +7 (1d6/19-20)"
-special_attacks = "swarming"
+special_attacks = "channel positive energy (7/day, DC 16, 5d6)~swarming"
 special_qualities = "agile feet (7/day), aura of protection (+1 deflection, energy resistance 5, 9 rounds/day), +10 base speed from Travel domain"
 abilities = ["10", "10", "14", "12", "18", "14"]
 +++
@@ -64,10 +64,9 @@ Will: +12
 
 ::: statblock
 Speed: 40 ft.
-Ch P En: 7/day, DC 16, 5d6
 Melee: mwk light mace +8/+3 (1d4)
 Ranged: light crossbow +7 (1d6/19-20)
-Spec Att: swarming
+Spec Att: channel positive energy (7/day, DC 16, 5d6), swarming
 :::
 
 ::: statblock

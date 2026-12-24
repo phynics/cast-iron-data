@@ -57,10 +57,8 @@ Hit points: 175 (14d8+112)
 Fort: +11
 Ref: +10
 Will: +15
-Chan Res: +4
-Defensive abilities: rejuvenation
+Defensive abilities: channel resistance +4, rejuvenation, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense

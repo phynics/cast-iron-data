@@ -24,6 +24,7 @@ fortitude = "+5"
 reflex = "+0"
 will = "+5"
 melee = "mwk dagger +2 (1d4+1/19-20)"
+special_attacks = "channel negative energy (2/day, DC 9, 1d6)"
 special_qualities = "final change, sea longing, take to the water"
 abilities = ["13", "10", "17", "10", "16", "8"]
 +++
@@ -62,7 +63,7 @@ Will: +5
 
 ::: statblock
 Speed: 20 ft., swim 30 ft.
-Ch N En: 2/day, DC 9, 1d6
+Spec Att: channel negative energy (2/day, DC 9, 1d6)
 Melee: mwk dagger +2 (1d4+1/19-20)
 :::
 

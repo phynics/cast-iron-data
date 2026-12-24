@@ -220,9 +220,8 @@ Immune: [construct traits](ref/umr/construct-traits)
 
 ::: statblock
 Speed: 20 ft.
-Constrict: 1d6+9
+Spec Att: constrict (1d6+9), pull (slam, 5 ft.)
 Melee: slam +9 (1d6+9 plus [grab](ref/umr/grab))
-Pull: slam, 5 ft.
 Reach: 10
 Space: 10
 :::

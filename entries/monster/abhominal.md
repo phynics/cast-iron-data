@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+6"
 will = "+9"
 melee = "barbed tentacles +11 (3d6+6 plus bleed and grab and pull)"
-special_attacks = "tear"
+special_attacks = "bleed (1d4)~constrict (3d6+6 plus 1d4 Str damage)~pull (barbed tentacles, 15 ft.)~tear"
 special_qualities = "grip, hive hunt"
 abilities = ["18", "17", "-", "7", "16", "17"]
 +++
@@ -60,13 +60,10 @@ Immune: acid, cold, [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 40 ft., climb 40 ft., swim 30 ft.
-Bleed: 1d4
-Constrict: 3d6+6 plus 1d4 Str damage
 Melee: barbed tentacles +11 (3d6+6 plus bleed and [grab](ref/umr/grab) and pull)
-Pull: barbed tentacles, 15 ft.
 Reach: 15
 Space: 5
-Spec Att: tear
+Spec Att: bleed (1d4), constrict (3d6+6 plus 1d4 Str damage), pull (barbed tentacles, 15 ft.), tear
 :::
 
 ### Statistics

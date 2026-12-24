@@ -56,7 +56,7 @@ Fort: +9
 Ref: +3
 Will: +4
 Immune: gaze attacks, sight-based attacks, visual effects
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense

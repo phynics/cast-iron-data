@@ -23,7 +23,7 @@ fortitude = "+8"
 reflex = "+7"
 will = "+1"
 melee = "bite +6 (2d6+6 plus grab) or tongue +6 (grab)"
-special_attacks = "tongue"
+special_attacks = "fast swallow~pull (tongue, 5 ft.)~swallow whole (1d6 bludgeoning damage, AC 12, 3 hp)~tongue"
 abilities = ["19", "13", "18", "1", "10", "6"]
 +++
 
@@ -57,14 +57,11 @@ Will: +1
 
 ::: statblock
 Speed: 30 ft., climb 20 ft., swim 30 ft.
-F Swallow: present
 Melee: bite +6 (2d6+6 plus [grab](ref/umr/grab)) or tongue +6 (grab)
-Pull: tongue, 5 ft.
 Reach: 5
 Reach P: 15 ft. with tongue
 Space: 10
-Spec Att: tongue
-Swallow: 1d6 bludgeoning damage, AC 12, 3 hp
+Spec Att: fast swallow, pull (tongue, 5 ft.), swallow whole (1d6 bludgeoning damage, AC 12, 3 hp), tongue
 :::
 
 ### Statistics

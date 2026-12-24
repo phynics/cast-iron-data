@@ -23,7 +23,7 @@ fortitude = "+11"
 reflex = "+7"
 will = "+4"
 melee = "bite +13 (3d6+9 plus grab)"
-special_attacks = "heat"
+special_attacks = "heat~swallow whole (2d6+9 plus 8d6 fire, AC 15, hp 9)"
 abilities = ["22", "13", "21", "5", "12", "10"]
 +++
 
@@ -63,8 +63,7 @@ Speed: 30 ft., burrow 20 ft.
 Melee: bite +13 (3d6+9 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: heat
-Swallow: 2d6+9 plus 8d6 fire, AC 15, hp 9
+Spec Att: heat, swallow whole (2d6+9 plus 8d6 fire, AC 15, hp 9)
 :::
 
 ### Statistics

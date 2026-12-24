@@ -18,12 +18,13 @@ subtypes = ["derro"]
 size = "small"
 alignment = "chaotic evil"
 ac = "25/16/21"
-hp = "144~3d8+11d8+81~14"
+hp = "144 (14 HD; 3d8+11d8+81)"
 fortitude = "+12"
 reflex = "+11"
 will = "+8"
 melee = "aklys +13/+8 (1d6+2) or claw +13/+8 (1d4+3)"
 ranged = "mwk repeating light crossbow +15/+10 (1d6/19-20) or aklys +14 (1d6+2)"
+special_attacks = "sneak attack +7d6"
 special_qualities = "alchemy (alchemy crafting +11, identify potions), cruel anatomist, mutagen (+4/-2, +2 natural, 110 minutes), discoveries (infusion, monstrous graft [arm], monstrous graft [leg ×2], sleeper agent), madness, poison use, swift alchemy, swift poisoning, torturer's eye, torturous transformation"
 abilities = ["15", "17", "18", "18", "7", "14"]
 +++
@@ -52,7 +53,7 @@ Armor class: 25
 Touch: 16
 Flat-footed: 21
 AC modifiers: +6 armor, +1 deflection, +3 Dex, +1 dodge, +3 natural, +1 size
-Hit points: 144 (3d8+11d8+81\~14)
+Hit points: 144 (14 HD; 3d8+11d8+81)
 Fort: +12
 Ref: +11
 Will: +8
@@ -67,7 +68,7 @@ Weaknesses: vulnerability to sunlight
 Speed: 30 ft.
 Melee: aklys +13/+8 (1d6+2) or claw +13/+8 (1d4+3)
 Ranged: mwk repeating light crossbow +15/+10 (1d6/19-20) or aklys +14 (1d6+2)
-Sneak: +7d6
+Spec Att: sneak attack +7d6
 :::
 
 ::: statblock

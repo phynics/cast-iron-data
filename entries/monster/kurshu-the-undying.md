@@ -19,12 +19,12 @@ subtypes = ["evil", "extraplanar", "lawful"]
 size = "large"
 alignment = "lawful evil"
 ac = "30/17/24"
-hp = "229~17d10+136"
+hp = "229 (17d10+136); regeneration 5 (acid)"
 fortitude = "+20"
 reflex = "+11"
 will = "+17"
 melee = "2 slams +21 (1d6+5 plus 1d4 Intelligence drain), tail slap +16 (1d8+2 plus grab)"
-special_attacks = "power surge"
+special_attacks = "constrict (1d8+5)~power surge"
 special_qualities = "change shape (human; alter self), feed, spell-like crafting"
 abilities = ["20", "23", "26", "31", "20", "25"]
 +++
@@ -52,12 +52,11 @@ Armor class: 30
 Touch: 17
 Flat-footed: 24
 AC modifiers: +2 deflection, +6 Dex, +13 natural, -1 size
-Hit points: 229 (17d10+136)
+Hit points: 229 (17d10+136); [regeneration](ref/umr/regeneration) 5 (acid)
 Fort: +20
 Ref: +11
 Will: +17
 Dr: 10/cold iron and magic
-Regen: 5 (acid)
 Resist: cold 30, electricity 30, fire 30, sonic 30
 Sr: 26
 Weaknesses: divine separation
@@ -67,11 +66,10 @@ Weaknesses: divine separation
 
 ::: statblock
 Speed: 30 ft.
-Constrict: 1d8+5
 Melee: 2 slams +21 (1d6+5 plus 1d4 Intelligence drain), tail slap +16 (1d8+2 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: power surge
+Spec Att: constrict (1d8+5), power surge
 :::
 
 ::: statblock

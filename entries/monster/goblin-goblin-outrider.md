@@ -25,7 +25,7 @@ reflex = "+7"
 will = "+1"
 melee = "mwk dogslicer +5 (1d4+1/19-20)"
 ranged = "shortbow +7 (1d4/×3)"
-special_attacks = "combat style (mounted combat)"
+special_attacks = "combat style (mounted combat)~favored enemy (humans +2)"
 special_qualities = "track +1, wild empathy +0"
 abilities = ["13", "18", "13", "10", "12", "6"]
 +++
@@ -61,10 +61,9 @@ Will: +1
 
 ::: statblock
 Speed: 30 ft.
-Fav En: humans +2
 Melee: mwk dogslicer +5 (1d4+1/19-20)
 Ranged: shortbow +7 (1d4/×3)
-Spec Att: combat style (mounted combat)
+Spec Att: combat style (mounted combat), favored enemy (humans +2)
 :::
 
 ### Tactics

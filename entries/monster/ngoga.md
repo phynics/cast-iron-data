@@ -23,6 +23,7 @@ fortitude = "+10"
 reflex = "+11"
 will = "+6"
 melee = "bite +14 (1d8+6), 2 claws +14 (1d6+6)"
+special_attacks = "rend (2 claws, 1d6+9)"
 abilities = ["23", "20", "18", "2", "13", "9"]
 +++
 
@@ -54,11 +55,10 @@ Will: +6
 ### Offense
 
 ::: statblock
-Speed: 40 ft., climb 40 ft.
+Speed: 40 ft., climb 40 ft.; burst of speed
 Melee: bite +14 (1d8+6), 2 claws +14 (1d6+6)
 Reach: 10
-Rend: 2 claws, 1d6+9
-Sp Extra: burst of speed
+Spec Att: rend (2 claws, 1d6+9)
 Space: 10
 :::
 

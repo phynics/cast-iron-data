@@ -22,7 +22,7 @@ fortitude = "+12"
 reflex = "+11"
 will = "+9"
 melee = "2 slams +15 (1d6+8), tentacle +10 (1d8+4 plus grab)"
-special_attacks = "feeding"
+special_attacks = "constrict (1d8+4)~feeding"
 abilities = ["26", "23", "24", "7", "14", "17"]
 +++
 
@@ -59,9 +59,8 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 40 ft.
-Constrict: 1d8+4
 Melee: 2 slams +15 (1d6+8), tentacle +10 (1d8+4 plus [grab](ref/umr/grab))
-Spec Att: feeding
+Spec Att: constrict (1d8+4), feeding
 :::
 
 ### Statistics

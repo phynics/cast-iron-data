@@ -18,13 +18,13 @@ creature_type = "aberration"
 size = "small"
 alignment = "chaotic evil"
 ac = "28/23/16"
-hp = "107~9d8+63"
+hp = "107 (9d8+63); fast healing 5"
 fortitude = "+9"
 reflex = "+14"
 will = "+8"
 melee = "+1 returning dagger +19/+14 (1d3+1/19-20), 4 claws +16 (1d4)"
 ranged = "+1 returning dagger +19 (1d3+1/19-20)"
-special_attacks = "body thief"
+special_attacks = "body thief~sneak attack +7d6"
 special_qualities = "deformities (poor ability [Charisma]), mutations (celerity, extra arm, fast healing), prehensile proboscis"
 abilities = ["10", "32", "22", "20", "10", "12"]
 +++
@@ -53,18 +53,16 @@ Armor class: 28
 Touch: 23
 Flat-footed: 16
 AC modifiers: +11 Dex, +1 dodge, +5 natural, +1 size
-Hit points: 107 (9d8+63)
+Hit points: 107 (9d8+63); [fast healing](ref/umr/fast-healing) 5
 Fort: +9
 Ref: +14
 Will: +8
 Dr: 10/adamantine, 10/magic
-Evasion: present
-Fh: 5
+Defensive abilities: evasion, uncanny dodge
 Immune: fire, mind-affecting effects
 Resist: cold 20, electricity 20, sonic 20
 Sr: 23
-Uncanny dodge: present
-Vulner: [protection from evil](ref/spell/protection-from-evil)
+Weaknesses: vulnerable to [protection from evil](ref/spell/protection-from-evil)
 :::
 
 ### Offense
@@ -73,8 +71,7 @@ Vulner: [protection from evil](ref/spell/protection-from-evil)
 Speed: 40 ft.
 Melee: +1 [returning](ref/magic-enh/returning) dagger +19/+14 (1d3+1/19-20), 4 claws +16 (1d4)
 Ranged: +1 returning dagger +19 (1d3+1/19-20)
-Sneak: +7d6
-Spec Att: body thief
+Spec Att: body thief, sneak attack +7d6
 :::
 
 ::: statblock

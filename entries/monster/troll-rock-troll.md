@@ -19,11 +19,12 @@ subtypes = ["earth", "giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "19/10/18"
-hp = "80~7d8+49"
+hp = "80 (7d8+49); regeneration 5 (acid or sonic)"
 fortitude = "+12"
 reflex = "+3"
 will = "+3"
 melee = "bite +11 (1d8+7), 2 claw +12 (1d6+7)"
+special_attacks = "rend (2 claws, 1d6+9)"
 abilities = ["25", "12", "24", "5", "9", "6"]
 +++
 
@@ -49,11 +50,10 @@ Armor class: 19
 Touch: 10
 Flat-footed: 18
 AC modifiers: +1 Dex, +9 natural, -1 size
-Hit points: 80 (7d8+49)
+Hit points: 80 (7d8+49); [regeneration](ref/umr/regeneration) 5 (acid or sonic)
 Fort: +12
 Ref: +3
 Will: +3
-Regen: 5 (acid or sonic)
 Weaknesses: sunlight petrification
 :::
 
@@ -63,7 +63,7 @@ Weaknesses: sunlight petrification
 Speed: 30 ft.
 Melee: bite +11 (1d8+7), 2 claw +12 (1d6+7)
 Reach: 10
-Rend: 2 claws, 1d6+9
+Spec Att: rend (2 claws, 1d6+9)
 Space: 10
 :::
 

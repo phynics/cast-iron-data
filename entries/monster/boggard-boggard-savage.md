@@ -19,7 +19,7 @@ subtypes = ["boggard"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "15/8/15"
-hp = "61~3d8+2d12+30~5"
+hp = "61 (5 HD; 3d8+2d12+30)"
 fortitude = "+12"
 reflex = "+3"
 will = "+4"
@@ -51,11 +51,11 @@ Armor class: 15
 Touch: 8
 Flat-footed: 15
 AC modifiers: +4 armor, +3 natural, -2 rage
-Hit points: 61 (3d8+2d12+30\~5)
+Hit points: 61 (5 HD; 3d8+2d12+30)
 Fort: +12
 Ref: +3
 Will: +4
-Uncanny dodge: present
+Defensive abilities: uncanny dodge
 :::
 
 ### Offense

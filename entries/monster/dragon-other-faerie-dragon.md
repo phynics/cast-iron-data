@@ -26,6 +26,7 @@ fortitude = "+4"
 reflex = "+6"
 will = "+5"
 melee = "bite +4 (1d3-1)"
+special_attacks = "breath weapon (5-ft. cone, euphoria, Fort DC 12 negates, usable every 1d4 rounds)"
 abilities = ["9", "17", "13", "16", "14", "16"]
 +++
 
@@ -61,7 +62,7 @@ Sr: 13
 
 ::: statblock
 Speed: 10 ft., swim 30 ft., fly 60 ft. (perfect)
-Br Weap: 5-ft. cone, euphoria, Fort DC 12 negates, usable every 1d4 rounds
+Spec Att: breath weapon (5-ft. cone, euphoria, Fort DC 12 negates, usable every 1d4 rounds)
 Melee: bite +4 (1d3-1)
 Reach: 0
 Space: 2-1/2

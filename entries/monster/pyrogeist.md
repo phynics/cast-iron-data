@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+9"
 will = "+12"
 melee = "incorporeal touch +13 (10d6)"
-special_attacks = "pyrokinetic soul consumption"
+special_attacks = "breath weapon (30-ft. cone, 10d6 negative energy damage, Reflex DC 22 half, usable every 1d4 rounds)~pyrokinetic whirlwind (3/day, 10-30 ft. high, 10d6 negative energy damage, DC 15)~soul consumption"
 abilities = ["-", "23", "-", "17", "21", "24"]
 +++
 
@@ -54,22 +54,18 @@ Hit points: 126 (11d8+77)
 Fort: +10
 Ref: +9
 Will: +12
-Chan Res: +4
-Defensive abilities: rejuvenation
+Defensive abilities: channel resistance +4, incorporeal, rejuvenation
 Immune: fire, [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense
 
 ::: statblock
 Speed: fly 50 ft. (perfect)
-Br Weap: 30-ft. cone, 10d6 negative energy damage, Reflex DC 22 half, usable every 1d4 rounds
 Melee: incorporeal touch +13 (10d6)
 Reach: 10
 Space: 10
-Spec Att: pyrokinetic soul consumption
-Whirlwind: 3/day, 10-30 ft. high, 10d6 negative energy damage, DC 15
+Spec Att: breath weapon (30-ft. cone, 10d6 negative energy damage, Reflex DC 22 half, usable every 1d4 rounds), pyrokinetic whirlwind (3/day, 10-30 ft. high, 10d6 negative energy damage, DC 15), soul consumption
 :::
 
 ::: statblock

@@ -19,13 +19,13 @@ subtypes = ["air", "fire"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "40/14/34"
-hp = "455~26d12+286"
+hp = "455 (26d12+286); fast healing 15"
 fortitude = "+26"
 reflex = "+20"
 will = "+24"
 melee = "bite +37 (4d8+19/19-20/×3), 2 claws +37 (3d6+13/19-20 plus grab), tail slap +32 (2d8+19), 2 wings +32 (1d8+6)"
 ranged = "2 eye rays +29 touch (15d6 fire/19-20 plus burn)"
-special_attacks = "burble~eye rays~whiffling"
+special_attacks = "burble~burn (6d6, DC 34)~eye rays~whiffling"
 special_qualities = "planar acclimation"
 abilities = ["37", "20", "33", "12", "29", "26"]
 +++
@@ -54,29 +54,26 @@ Armor class: 40
 Touch: 14
 Flat-footed: 34
 AC modifiers: +5 Dex, +1 dodge, +26 natural, -2 size
-Hit points: 455 (26d12+286)
+Hit points: 455 (26d12+286); [fast healing](ref/umr/fast-healing) 15
 Fort: +26
 Ref: +20
 Will: +24
 Dr: 15/vorpal
-Fh: 15
 Immune: fire, paralysis, sleep
 Resist: acid 30, electricity 30, sonic 30
 Sr: 31
-Vulner: cold
-Weaknesses: fear of vorpal weapons
+Weaknesses: fear of vorpal weapons, vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., fly 80 ft. (poor)
-Burn: 6d6, DC 34
 Melee: bite +37 (4d8+19/19-20/×3), 2 claws +37 (3d6+13/19-20 plus [grab](ref/umr/grab)), tail slap +32 (2d8+19), 2 wings +32 (1d8+6)
 Ranged: 2 eye rays +29 touch (15d6 fire/19-20 plus burn)
 Reach: 15
 Space: 15
-Spec Att: burble, eye rays, whiffling
+Spec Att: burble, burn (6d6, DC 34), eye rays, whiffling
 :::
 
 ### Statistics

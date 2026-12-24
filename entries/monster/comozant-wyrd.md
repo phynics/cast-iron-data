@@ -58,9 +58,8 @@ Hit points: 27 (5d10)
 Fort: +1
 Ref: +9
 Will: +7
-Defensive abilities: plasma form
+Defensive abilities: incorporeal, plasma form
 Immune: cold, electricity, [elemental](ref/subtype/elemental) traits
-Incorporeal: present
 :::
 
 ### Offense

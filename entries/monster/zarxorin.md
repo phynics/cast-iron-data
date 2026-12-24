@@ -24,7 +24,7 @@ fortitude = "+18"
 reflex = "+16"
 will = "+18"
 melee = "bite +36 (6d8+16 plus grab), 2 slams +36 (4d6+16/19-20)"
-special_attacks = "joggle~menhir focus pool"
+special_attacks = "joggle~menhir focus pool~swallow whole (6d8+24 bludgeoning damage, AC 30, 70 hp)~trample (4d6+24, DC 40)"
 special_qualities = "freeze, hill retreat, stony stomach"
 abilities = ["42", "10", "25", "7", "11", "10"]
 +++
@@ -67,9 +67,7 @@ Speed: 30 ft.
 Melee: bite +36 (6d8+16 plus [grab](ref/umr/grab)), 2 slams +36 (4d6+16/19-20)
 Reach: 30
 Space: 30
-Spec Att: joggle, menhir focus pool
-Swallow: 6d8+24 bludgeoning damage, AC 30, 70 hp
-Trample: 4d6+24, DC 40
+Spec Att: joggle, menhir focus pool, swallow whole (6d8+24 bludgeoning damage, AC 30, 70 hp), trample (4d6+24, DC 40)
 :::
 
 ### Statistics

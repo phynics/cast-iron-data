@@ -25,7 +25,7 @@ reflex = "+10"
 will = "+3; +2 vs. enchantment"
 melee = "mwk short sword +10/+5 (1d6+2/19-20)"
 ranged = "+1 composite shortbow +11/+6 (1d6+3/×3 plus poison)"
-special_attacks = "deadly range (+20 feet)"
+special_attacks = "deadly range (+20 feet)~sneak attack +4d6"
 special_qualities = "poison use, rogue talents (bleeding attack +4, fast stealth, sniper's eye, surprise attack)"
 abilities = ["14", "18", "12", "10", "12", "10"]
 +++
@@ -57,9 +57,8 @@ Hit points: 55 (8d8+16)
 Fort: +3
 Ref: +10
 Will: +3; +2 vs. enchantment
-Evasion: present
+Defensive abilities: evasion, improved uncanny dodge
 Immune: sleep
-Improved uncanny dodge: present
 Sr: 14
 Weaknesses: [light blindness](ref/umr/light-blindness)
 :::
@@ -70,8 +69,7 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 Speed: 30 ft.
 Melee: mwk short sword +10/+5 (1d6+2/19-20)
 Ranged: +1 composite shortbow +11/+6 (1d6+3/×3 plus poison)
-Sneak: +4d6
-Spec Att: deadly range (+20 feet)
+Spec Att: deadly range (+20 feet), sneak attack +4d6
 :::
 
 ::: statblock

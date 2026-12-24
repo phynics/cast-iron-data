@@ -23,7 +23,7 @@ fortitude = "+16"
 reflex = "+12"
 will = "+6"
 melee = "bite +23 (2d6+8/19-20 plus 3d6 acid), 4 tentacles +21 (1d6+4 plus grab)"
-special_attacks = "captivating cloud"
+special_attacks = "captivating cloud~constrict (1d6+8)"
 abilities = ["26", "19", "19", "1", "10", "6"]
 +++
 
@@ -61,12 +61,11 @@ Weaknesses: cold lethargy
 
 ::: statblock
 Speed: 10 ft.
-Constrict: 1d6+8
 Melee: bite +23 (2d6+8/19-20 plus 3d6 acid), 4 tentacles +21 (1d6+4 plus [grab](ref/umr/grab))
 Reach: 10
 Reach P: 20 ft. with tentacle
 Space: 10
-Spec Att: captivating cloud
+Spec Att: captivating cloud, constrict (1d6+8)
 :::
 
 ### Statistics

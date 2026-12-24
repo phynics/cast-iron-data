@@ -18,7 +18,7 @@ creature_type = "plant"
 size = "gargantuan"
 alignment = "neutral"
 ac = "39/12/33"
-hp = "356~23d8+253"
+hp = "356 (23d8+253); fast healing 15"
 fortitude = "+23"
 reflex = "+15"
 will = "+19"
@@ -51,12 +51,11 @@ Armor class: 39
 Touch: 12
 Flat-footed: 33
 AC modifiers: +6 Dex, +27 natural, -4 size
-Hit points: 356 (23d8+253)
+Hit points: 356 (23d8+253); [fast healing](ref/umr/fast-healing) 15
 Fort: +23
 Ref: +15
 Will: +19
 Dr: 15/cold iron and slashing
-Fh: 15
 Immune: daze, [plant traits](ref/umr/plant-traits)
 Resist: cold 30, electricity 30, fire 30
 :::

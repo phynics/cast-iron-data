@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+13"
 will = "+14"
 melee = "bite +20 (1d4+6/19-20 plus poison), 2 claws +20 (1d6+6)"
+special_attacks = "sneak attack +3d6~web (+18 ranged, DC 23, 14 hp)"
 special_qualities = "change shape (giant spider; vermin shape I), spider empathy +21, swift shapechanger."
 abilities = ["22", "19", "22", "15", "17", "24"]
 +++
@@ -63,8 +64,7 @@ Immune: poison
 ::: statblock
 Speed: 30 ft., climb 50 ft., swim 40 ft.
 Melee: bite +20 (1d4+6/19-20 plus poison), 2 claws +20 (1d6+6)
-Sneak: +3d6
-Web: +18 ranged, DC 23, 14 hp
+Spec Att: sneak attack +3d6, web (+18 ranged, DC 23, 14 hp)
 :::
 
 ::: statblock

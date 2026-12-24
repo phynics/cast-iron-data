@@ -24,6 +24,7 @@ fortitude = "+5"
 reflex = "+6"
 will = "+3"
 melee = "bite +8 (1d4+3), 2 claws +7 (1d3+3)"
+special_attacks = "breath weapon (20-ft. line, 3d6 fire damage, Reflex DC 13 half, usable every 1d4 rounds)"
 abilities = ["16", "15", "12", "3", "9", "6"]
 +++
 
@@ -54,14 +55,14 @@ Fort: +5
 Ref: +6
 Will: +3
 Immune: dragon traits, fire, paralysis, sleep
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Br Weap: 20-ft. line, 3d6 fire damage, Reflex DC 13 half, usable every 1d4 rounds
+Spec Att: breath weapon (20-ft. line, 3d6 fire damage, Reflex DC 13 half, usable every 1d4 rounds)
 Melee: bite +8 (1d4+3), 2 claws +7 (1d3+3)
 :::
 

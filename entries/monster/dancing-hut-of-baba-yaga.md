@@ -21,11 +21,12 @@ creature_type = "construct"
 size = "huge"
 alignment = "neutral"
 ac = "34/20/22"
-hp = "188~27d10+40"
+hp = "188 (27d10+40); fast healing 20"
 fortitude = "+9"
 reflex = "+21"
 will = "+17"
 melee = "2 claws +38 (2d6+13 plus grab), slam +38 (2d8+13 plus grab)"
+special_attacks = "constrict (2d6+19)~fast swallow~swallow whole (see below)~trample (2d8+19, DC 36)"
 abilities = ["37", "34", "-", "-", "27", "25"]
 +++
 
@@ -52,14 +53,12 @@ Armor class: 34
 Touch: 20
 Flat-footed: 22
 AC modifiers: +12 Dex, +14 natural, -2 size
-Hit points: 188 (27d10+40)
+Hit points: 188 (27d10+40); [fast healing](ref/umr/fast-healing) 20
 Fort: +9
 Ref: +21
 Will: +17
-Defensive abilities: immortal structure
+Defensive abilities: evasion, immortal structure
 Dr: 15/adamantine
-Evasion: present
-Fh: 20
 Immune: [construct traits](ref/umr/construct-traits), gaze attacks, visual effects and illusions, sight-based attacks
 Sr: 28
 :::
@@ -68,13 +67,10 @@ Sr: 28
 
 ::: statblock
 Speed: 60 ft.
-Constrict: 2d6+19
-F Swallow: present
+Spec Att: constrict (2d6+19), fast swallow, swallow whole (see below), trample (2d8+19, DC 36)
 Melee: 2 claws +38 (2d6+13 plus [grab](ref/umr/grab)), slam +38 (2d8+13 plus grab)
 Reach: 15
 Space: 15
-Swallow: see below
-Trample: 2d8+19, DC 36
 :::
 
 ::: statblock

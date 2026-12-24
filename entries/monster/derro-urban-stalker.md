@@ -18,13 +18,13 @@ subtypes = ["derro"]
 size = "small"
 alignment = "chaotic evil"
 ac = "20/14/17"
-hp = "81~3d8+4d10+46~7"
+hp = "81 (7 HD; 3d8+4d10+46)"
 fortitude = "+11"
 reflex = "+8"
 will = "+6"
 melee = "+1 aklys +8/+3 (1d6+3), mwk spiked gauntlet +8 (1d3+1)"
 ranged = "dart +10 (1d3+2) or +1 aklys +11 (1d6+3)"
-special_attacks = "studied target +1 (1st, move action)"
+special_attacks = "sneak attack +2d6~studied target +1 (1st, move action)"
 special_qualities = "favored terrain (urban +2), madness, poison use, slayer talents (slowing strike, terrain mastery), track +2"
 abilities = ["15", "17", "22", "13", "5", "14"]
 +++
@@ -52,7 +52,7 @@ Armor class: 20
 Touch: 14
 Flat-footed: 17
 AC modifiers: +4 armor, +3 Dex, +2 natural, +1 size
-Hit points: 81 (3d8+4d10+46\~7)
+Hit points: 81 (7 HD; 3d8+4d10+46)
 Fort: +11
 Ref: +8
 Will: +6
@@ -66,8 +66,7 @@ Weaknesses: vulnerability to sunlight
 Speed: 20 ft.
 Melee: +1 aklys +8/+3 (1d6+3), mwk spiked gauntlet +8 (1d3+1)
 Ranged: dart +10 (1d3+2) or +1 aklys +11 (1d6+3)
-Sneak: +2d6
-Spec Att: studied target +1 (1st, move action)
+Spec Att: sneak attack +2d6, studied target +1 (1st, move action)
 :::
 
 ::: statblock

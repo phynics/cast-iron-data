@@ -23,6 +23,7 @@ fortitude = "+9"
 reflex = "+4"
 will = "+14"
 melee = "bite +17 (2d8+11 plus grab), claw +17 (2d6+11)"
+special_attacks = "swallow whole (5d6 acid damage, AC 16, 13 hp)"
 special_qualities = "alien vestment"
 abilities = ["32", "11", "21", "16", "21", "14"]
 +++
@@ -67,7 +68,7 @@ Speed: 30 ft., burrow 20 ft., climb 20 ft.
 Melee: bite +17 (2d8+11 plus [grab](ref/umr/grab)), claw +17 (2d6+11)
 Reach: 20
 Space: 20
-Swallow: 5d6 acid damage, AC 16, 13 hp
+Spec Att: swallow whole (5d6 acid damage, AC 16, 13 hp)
 :::
 
 ::: statblock

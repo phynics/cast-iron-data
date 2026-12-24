@@ -23,7 +23,7 @@ fortitude = "+19"
 reflex = "+8"
 will = "+8"
 melee = "2 claws +23 (2d8+13 plus grab), sting +23 (2d6+13 plus poison)"
-special_attacks = "rapid stinging"
+special_attacks = "constrict (2d8+19)~poison~rapid stinging"
 abilities = ["36", "10", "20", "-", "10", "2"]
 +++
 
@@ -60,11 +60,10 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 60 ft.
-Constrict: 2d8+19
 Melee: 2 claws +23 (2d8+13 plus [grab](ref/umr/grab)), sting +23 (2d6+13 plus poison)
 Reach: 30
 Space: 30
-Spec Att: rapid stinging
+Spec Att: constrict (2d8+19), poison, rapid stinging
 :::
 
 ### Statistics

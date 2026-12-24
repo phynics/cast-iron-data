@@ -35,10 +35,9 @@ a twisted mask of confusion and terror and its vestments surround it like a ghos
 Challenge rating: 14
 Alignment: Chaotic evil
 Initiative: +15
-Lifesense: present
 Size: medium
 Perception: +31
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Subtype: Incorporeal
 Type: undead
 Experience points: 38,400
@@ -55,9 +54,8 @@ Hit points: 207 (18d8+126)
 Fort: +13
 Ref: +17
 Will: +17
-Chan Res: +4
+Defensive abilities: channel resistance +4, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense

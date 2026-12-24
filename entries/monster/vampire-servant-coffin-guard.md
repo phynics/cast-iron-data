@@ -24,7 +24,7 @@ reflex = "+8"
 will = "+2; +2 vs. enchantments"
 melee = "mwk rapier +7 (1d6+1/18-20), mwk rapier +7 (1d6/18-20)"
 ranged = "mwk composite longbow +9 (1d8+2/×3)"
-special_attacks = "combat style (two-weapon)"
+special_attacks = "combat style (two-weapon)~favored enemy (humans +2)"
 special_qualities = "elven magic, favored terrain (urban +2), hunter's bond (companions), track +2, wild empathy +3"
 abilities = ["12", "18", "12", "12", "13", "8"]
 +++
@@ -61,10 +61,9 @@ Immune: sleep
 
 ::: statblock
 Speed: 30 ft.
-Fav En: humans +2
 Melee: mwk rapier +7 (1d6+1/18-20), mwk rapier +7 (1d6/18-20)
 Ranged: mwk composite longbow +9 (1d8+2/×3)
-Spec Att: combat style (two-weapon)
+Spec Att: combat style (two-weapon), favored enemy (humans +2)
 :::
 
 ::: statblock

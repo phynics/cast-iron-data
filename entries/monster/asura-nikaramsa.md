@@ -18,12 +18,12 @@ subtypes = ["asura", "evil", "extraplanar", "lawful"]
 size = "large"
 alignment = "lawful evil"
 ac = "29/17/21"
-hp = "200~16d10+112"
+hp = "200 (16d10+112); regeneration 10 (good)"
 fortitude = "+14"
 reflex = "+17"
 will = "+17; +2 vs. enchant."
 melee = "2 bites +20 (1d8+5), 2 claws +20 (1d6+5), 2 tongues +20 (1d6+5 plus trip)"
-special_attacks = "pervert miracle"
+special_attacks = "pervert miracle~rend (2 tongues, 1d6+7)"
 special_qualities = "savor heresy"
 abilities = ["20", "25", "25", "18", "25", "20"]
 +++
@@ -50,13 +50,12 @@ Armor class: 29
 Touch: 17
 Flat-footed: 21
 AC modifiers: +7 Dex, +1 dodge, +12 natural, -1 size
-Hit points: 200 (16d10+112)
+Hit points: 200 (16d10+112); [regeneration](ref/umr/regeneration) 10 (good)
 Fort: +14
 Ref: +17
 Will: +17; +2 vs. enchant.
 Dr: 10/good
 Immune: curses, disease, poison
-Regen: 10 (good)
 Resist: acid 10, electricity 10
 Sr: 25
 :::
@@ -68,9 +67,8 @@ Speed: 50 ft., fly 50 ft. (perfect)
 Melee: 2 bites +20 (1d8+5), 2 claws +20 (1d6+5), 2 tongues +20 (1d6+5 plus [trip](ref/umr/trip))
 Reach: 10
 Reach P: 20 ft. with tongues
-Rend: 2 tongues, 1d6+7
 Space: 10
-Spec Att: pervert miracle
+Spec Att: pervert miracle, rend (2 tongues, 1d6+7)
 :::
 
 ::: statblock

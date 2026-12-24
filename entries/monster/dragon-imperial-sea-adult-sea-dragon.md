@@ -24,7 +24,7 @@ fortitude = "+16"
 reflex = "+11"
 will = "+14"
 melee = "bite +22 (2d8+12), 2 claws +22 (2d6+8), gore +21 (2d6+12), tail slap +19 (2d6+12)"
-special_attacks = "crush (DC 22, 2d8+12)~torrent breath"
+special_attacks = "breath weapon (50-ft. cone, 12d6 fire damage, DC 22)~crush (DC 22, 2d8+12)~torrent breath"
 special_qualities = "change shape, unfettered swimmer, water breathing"
 abilities = ["27", "10", "21", "20", "21", "20"]
 +++
@@ -62,12 +62,11 @@ Sr: 23
 
 ::: statblock
 Speed: 40 ft., swim 80 ft., fly 200 ft. (poor)
-Br Weap: 50-ft. cone, 12d6 fire damage, DC 22
 Melee: bite +22 (2d8+12), 2 claws +22 (2d6+8), gore +21 (2d6+12), tail slap +19 (2d6+12)
 Reach: 10
 Reach P: 15 ft. with bite and gore
 Space: 15
-Spec Att: crush (DC 22, 2d8+12), torrent breath
+Spec Att: breath weapon (50-ft. cone, 12d6 fire damage, DC 22), crush (DC 22, 2d8+12), torrent breath
 :::
 
 ::: statblock

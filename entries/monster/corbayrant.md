@@ -18,13 +18,13 @@ creature_type = "magical beast"
 size = "huge"
 alignment = "chaotic evil"
 ac = "30/14/24"
-hp = "237~19d10+133"
+hp = "237 (19d10+133); regeneration 5 (cold)"
 fortitude = "+18"
 reflex = "+16"
 will = "+12"
 melee = "bite +27 (2d8+10 plus grab), sting +27 (2d8+10 plus poison), 2 spines +27 (2d6+10 plus contagious paralysis)"
 ranged = "4 spines +22 (2d8+10 plus contagious paralysis)"
-special_attacks = "contagious paralysis (1d4 minutes, DC 22)~poison"
+special_attacks = "contagious paralysis (1d4 minutes, DC 22)~poison~swallow whole (5d8 piercing plus contagious paralysis, AC 18, 23 hp)"
 special_qualities = "plantlike"
 abilities = ["31", "20", "25", "14", "19", "16"]
 +++
@@ -51,17 +51,16 @@ Armor class: 30
 Touch: 14
 Flat-footed: 24
 AC modifiers: +5 Dex, +1 dodge, +16 natural, -2 size
-Hit points: 237 (19d10+133)
+Hit points: 237 (19d10+133); [regeneration](ref/umr/regeneration) 5 (cold)
 Fort: +18
 Ref: +16
 Will: +12
 Defensive abilities: barbed defense
 Dr: 15/bludgeoning or slashing
 Immune: gaze attacks, mind-affecting effects, paralysis, poison, polymorph, sight-based effects, sleep effects, stunning, visual effects and illusions
-Regen: 5 (cold)
 Resist: fire 10
 Sr: 27
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
@@ -72,8 +71,7 @@ Melee: bite +27 (2d8+10 plus [grab](ref/umr/grab)), sting +27 (2d8+10 plus poiso
 Ranged: 4 spines +22 (2d8+10 plus contagious paralysis)
 Reach: 15
 Space: 15
-Spec Att: contagious paralysis (1d4 minutes, DC 22), poison
-Swallow: 5d8 piercing plus contagious paralysis, AC 18, 23 hp
+Spec Att: contagious paralysis (1d4 minutes, DC 22), poison, swallow whole (5d8 piercing plus contagious paralysis, AC 18, 23 hp)
 :::
 
 ### Statistics

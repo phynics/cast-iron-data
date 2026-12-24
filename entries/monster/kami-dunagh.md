@@ -18,7 +18,7 @@ subtypes = ["incorporeal", "kami", "native"]
 size = "medium"
 alignment = "lawful neutral"
 ac = "16/16/13"
-hp = "37~5d10+10"
+hp = "37 (5d10+10); fast healing 2"
 fortitude = "+3"
 reflex = "+7"
 will = "+7"
@@ -50,13 +50,12 @@ Armor class: 16
 Touch: 16
 Flat-footed: 13
 AC modifiers: +3 deflection, +3 Dex
-Hit points: 37 (5d10+10)
+Hit points: 37 (5d10+10); [fast healing](ref/umr/fast-healing) 2
 Fort: +3
 Ref: +7
 Will: +7
-Fh: 2
 Immune: bleed, mind-affecting effects, petrification, polymorph
-Incorporeal: present
+Defensive abilities: incorporeal
 Resist: acid 10, cold 10, electricity 10, fire 10
 :::
 

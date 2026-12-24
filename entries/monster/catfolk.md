@@ -25,6 +25,7 @@ reflex = "+5"
 will = "+0"
 melee = "longsword +3 (1d8+2/19-20)"
 ranged = "longbow +5 (1d8/×3)"
+special_attacks = "favored enemy (magical beasts +2)"
 special_qualities = "cat's luck, sprinter, track +1, wild empathy +2"
 abilities = ["14", "17", "12", "8", "11", "12"]
 +++
@@ -63,7 +64,7 @@ Will: +0
 
 ::: statblock
 Speed: 30 ft.
-Fav En: magical beasts +2
+Spec Att: favored enemy (magical beasts +2)
 Melee: longsword +3 (1d8+2/19-20)
 Ranged: longbow +5 (1d8/×3)
 :::

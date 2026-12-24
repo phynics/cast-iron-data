@@ -22,7 +22,7 @@ fortitude = "+3"
 reflex = "+6"
 will = "+4"
 melee = "gore +10 (1d2-3)"
-special_attacks = "ink spray"
+special_attacks = "ink spray~sneak attack +2d6"
 special_qualities = "change shape (golden pen)"
 abilities = ["4", "17", "10", "13", "12", "13"]
 +++
@@ -61,9 +61,8 @@ Immune: paralysis, sleep
 Speed: 10 ft., fly 80 ft. (average)
 Melee: gore +10 (1d2-3)
 Reach: 0
-Sneak: +2d6
 Space: 1
-Spec Att: ink spray
+Spec Att: ink spray, sneak attack +2d6
 :::
 
 ::: statblock

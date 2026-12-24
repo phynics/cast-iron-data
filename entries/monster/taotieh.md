@@ -23,6 +23,7 @@ fortitude = "+4"
 reflex = "+6"
 will = "+6"
 melee = "bite +23 (1d8+10 plus grab), 2 claws +23 (1d6+10 plus grab)"
+special_attacks = "pounce~rake (2 claws +23, 1d6+10)~swallow whole (suffocation, AC 18, hardness 8, 25 hp)"
 abilities = ["30", "15", "-", "-", "14", "1"]
 +++
 
@@ -54,7 +55,7 @@ Will: +6
 Dr: 10/adamantine
 Immune: [construct traits](ref/umr/construct-traits)
 Resist: acid 10, cold 10, electricity 10, fire 10
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense
@@ -62,11 +63,9 @@ Vulner: sonic
 ::: statblock
 Speed: 40 ft.
 Melee: bite +23 (1d8+10 plus [grab](ref/umr/grab)), 2 claws +23 (1d6+10 plus grab)
-Pounce: present
-Rake: 2 claws +23, 1d6+10
+Spec Att: pounce, rake (2 claws +23, 1d6+10), swallow whole (suffocation, AC 18, [hardness](ref/umr/hardness) 8, 25 hp)
 Reach: 5
 Space: 10
-Swallow: suffocation, AC 18, [hardness](ref/umr/hardness) 8, 25 hp
 :::
 
 ### Statistics

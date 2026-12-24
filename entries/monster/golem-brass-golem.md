@@ -26,6 +26,7 @@ fortitude = "+6"
 reflex = "+6"
 will = "+7"
 melee = "brass falchion +29 (3d6+11/18-20 plus 2d6 fire), slam +29 (2d6+11 plus 2d6 fire)"
+special_attacks = "breath weapon (DC 20)~heat (2d6 fire)"
 special_qualities = "death throes, brass falchion"
 abilities = ["32", "11", "-", "-", "13", "1"]
 +++
@@ -63,8 +64,7 @@ Immune: [construct traits](ref/umr/construct-traits), fire, magic
 
 ::: statblock
 Speed: 40 ft.
-Br Weap: DC 20
-Heat: 2d6 fire
+Spec Att: breath weapon (DC 20), heat (2d6 fire)
 Melee: brass falchion +29 (3d6+11/18-20 plus 2d6 fire), slam +29 (2d6+11 plus 2d6 fire)
 Reach: 15
 Space: 15

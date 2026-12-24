@@ -29,6 +29,7 @@ fortitude = "+9"
 reflex = "+6"
 will = "+12"
 melee = "bite +17 (1d8+7), 4 claws +17 (1d6+7)"
+special_attacks = "rend (2 claws, 1d6+10)"
 special_qualities = "compression"
 abilities = ["25", "12", "18", "11", "16", "11"]
 +++
@@ -67,7 +68,7 @@ Immune: disease, poison
 Speed: 40 ft., climb 20 ft.
 Melee: bite +17 (1d8+7), 4 claws +17 (1d6+7)
 Reach: 15
-Rend: 2 claws, 1d6+10
+Spec Att: rend (2 claws, 1d6+10)
 Space: 10
 :::
 

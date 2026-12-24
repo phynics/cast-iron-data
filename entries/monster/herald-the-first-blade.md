@@ -21,12 +21,12 @@ subtypes = ["chaotic", "extraplanar", "herald"]
 size = "large"
 alignment = "chaotic neutral"
 ac = "30/10/29"
-hp = "261~18d10+162"
+hp = "261 (18d10+162); regeneration 5 (adamantine)"
 fortitude = "+20"
 reflex = "+12"
 will = "+8"
 melee = "2 slams +29 (2d10+16/19-20 plus bleed)"
-special_attacks = "bladed slam~powerful blows"
+special_attacks = "bladed slam~bleed (1d10)~powerful blows"
 special_qualities = "change shape (swarm form; see below), lord of battle, no breath"
 abilities = ["32", "13", "28", "10", "15", "13"]
 +++
@@ -54,14 +54,13 @@ Armor class: 30
 Touch: 10
 Flat-footed: 29
 AC modifiers: +20 armor, +1 Dex, -1 size
-Hit points: 261 (18d10+162)
+Hit points: 261 (18d10+162); [regeneration](ref/umr/regeneration) 5 (adamantine)
 Fort: +20
 Ref: +12
 Will: +8
 Dr: 15/adamantine and law
-Fortif: 75
+Defensive abilities: fortification (75%)
 Immune: magic, poison
-Regen: 5 (adamantine)
 Resist: cold 10, sonic 10
 :::
 
@@ -69,11 +68,10 @@ Resist: cold 10, sonic 10
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1d10
 Melee: 2 slams +29 (2d10+16/19-20 plus bleed)
 Reach: 10
 Space: 10
-Spec Att: bladed slam, powerful blows
+Spec Att: bladed slam, bleed (1d10), powerful blows
 :::
 
 ::: statblock

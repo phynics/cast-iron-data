@@ -22,7 +22,7 @@ fortitude = "+9"
 reflex = "+7"
 will = "+5"
 melee = "bite +13 (1d8+7 plus disease and trip), 2 claws +13 (1d6+5)"
-special_attacks = "devour secret lore~disease~powerful bite~trip"
+special_attacks = "devour secret lore~disease~pounce~powerful bite~trip"
 abilities = ["20", "13", "17", "15", "14", "14"]
 +++
 
@@ -58,10 +58,9 @@ Immune: disease
 ::: statblock
 Speed: 30 ft., fly 60 ft. (poor)
 Melee: bite +13 (1d8+7 plus disease and trip), 2 claws +13 (1d6+5)
-Pounce: present
 Reach: 5
 Space: 10
-Spec Att: devour secret lore, disease, powerful bite, trip
+Spec Att: devour secret lore, disease, pounce, powerful bite, trip
 :::
 
 ::: statblock

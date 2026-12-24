@@ -24,7 +24,7 @@ fortitude = "+5"
 reflex = "+5"
 will = "+5"
 melee = "2 claws +6 (1d4+2), bite +6 (1d4+2 plus 1d6 fire)"
-special_attacks = "magma throwing"
+special_attacks = "magma throwing~rend (2 claws, 1d4+3)"
 special_qualities = "earth glide"
 abilities = ["15", "12", "14", "10", "13", "13"]
 +++
@@ -65,8 +65,7 @@ Weaknesses: vulnerability to cold and water
 ::: statblock
 Speed: 30 ft., burrow 10 ft.
 Melee: 2 claws +6 (1d4+2), bite +6 (1d4+2 plus 1d6 fire)
-Rend: 2 claws, 1d4+3
-Spec Att: magma throwing
+Spec Att: magma throwing, rend (2 claws, 1d4+3)
 :::
 
 ### Statistics

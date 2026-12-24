@@ -18,7 +18,7 @@ creature_type = "construct"
 size = "medium"
 alignment = "neutral"
 ac = "20/12/18"
-hp = "53~6d10+20"
+hp = "53 (6d10+20); fast healing 2"
 fortitude = "+2"
 reflex = "+4"
 will = "+3"
@@ -49,12 +49,11 @@ Armor class: 20
 Touch: 12
 Flat-footed: 18
 AC modifiers: +2 Dex, +8 natural
-Hit points: 53 (6d10+20)
+Hit points: 53 (6d10+20); [fast healing](ref/umr/fast-healing) 2
 Fort: +2
 Ref: +4
 Will: +3
 Dr: 5/adamantine
-Fh: 2
 Immune: [construct traits](ref/umr/construct-traits)
 Sr: 16
 Weaknesses: faith bound

@@ -27,7 +27,7 @@ fortitude = "+19"
 reflex = "+17"
 will = "+16"
 melee = "3 bites +27 (2d10+10/19-20 plus disease), tail +25 (2d8+10 plus grab)"
-special_attacks = "tenacious grapple"
+special_attacks = "breath weapon (60-ft. line, 16d6 cold damage, Reflex DC 27 half, usable every 1d4 rounds)~constrict (2d8+10)~rend (2 bites, 2d10+15)~tenacious grapple"
 abilities = ["30", "22", "27", "22", "21", "25"]
 +++
 
@@ -59,20 +59,17 @@ Ref: +17
 Will: +16
 Immune: cold, disease, paralysis, sleep
 Resist: acid 10, electricity 10
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., fly 90 ft. (good)
-Br Weap: 60-ft. line, 16d6 cold damage, Reflex DC 27 half, usable every 1d4 rounds
-Constrict: 2d8+10
 Melee: 3 bites +27 (2d10+10/19-20 plus disease), tail +25 (2d8+10 plus [grab](ref/umr/grab))
 Reach: 10
-Rend: 2 bites, 2d10+15
 Space: 10
-Spec Att: tenacious grapple
+Spec Att: breath weapon (60-ft. line, 16d6 cold damage, Reflex DC 27 half, usable every 1d4 rounds), constrict (2d8+10), rend (2 bites, 2d10+15), tenacious grapple
 :::
 
 ::: statblock

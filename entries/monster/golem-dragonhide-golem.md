@@ -23,7 +23,7 @@ fortitude = "+7"
 reflex = "+9"
 will = "+7"
 melee = "bite +31 (2d8+12), 2 claws +31 (2d6+12), tail slap +26 (2d6+18)"
-special_attacks = "berserk~powerful tail~rampage"
+special_attacks = "berserk~breath weapon (copper, red)~powerful tail~rampage"
 special_qualities = "draconic grafts (dragon-like senses, grafted head [copper], powerful tail)"
 abilities = ["34", "14", "-", "-", "11", "1"]
 +++
@@ -61,11 +61,10 @@ Immune: [construct traits](ref/umr/construct-traits), magic
 
 ::: statblock
 Speed: 50 ft.
-Br Weap: copper, red
 Melee: bite +31 (2d8+12), 2 claws +31 (2d6+12), tail slap +26 (2d6+18)
 Reach: 15
 Space: 15
-Spec Att: berserk, powerful tail, rampage
+Spec Att: berserk, breath weapon (copper, red), powerful tail, rampage
 :::
 
 ### Statistics

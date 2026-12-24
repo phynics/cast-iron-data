@@ -23,7 +23,7 @@ fortitude = "+21"
 reflex = "+12"
 will = "+9; +6 vs. charms and compulsions"
 melee = "gore +31 (4d8+16 plus push), 2 hooves +29 (2d8+11), tail slap +29 (2d6+5 plus push)"
-special_attacks = "destructive charge~thundering path~unstoppable force"
+special_attacks = "destructive charge~push (gore, tail slap, 10 ft.)~thundering path~trample (2d8+16)~unstoppable force"
 special_qualities = "bloody-minded"
 abilities = ["32", "9", "21", "2", "10", "7"]
 +++
@@ -61,12 +61,10 @@ Dr: 5/-
 ::: statblock
 Speed: 60 ft.
 Melee: gore +31 (4d8+16 plus push), 2 hooves +29 (2d8+11), tail slap +29 (2d6+5 plus push)
-Push: gore, tail slap, 10 ft.
 Reach: 15
 Reach P: 15 ft. with tail slap
 Space: 10
-Spec Att: destructive charge, thundering path, unstoppable force
-Trample: 2d8+16
+Spec Att: destructive charge, push (gore, tail slap, 10 ft.), thundering path, trample (2d8+16), unstoppable force
 :::
 
 ### Statistics

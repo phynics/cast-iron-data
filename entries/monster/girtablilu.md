@@ -24,6 +24,7 @@ reflex = "+11"
 will = "+9"
 melee = "mwk spear +15/+10 (1d8+7/×3), 2 claws +9 (1d6+2 plus grab), sting +9 (1d6+2 plus poison)"
 ranged = "mwk spear +12 (1d8+5/×3)"
+special_attacks = "constrict (1d6+5)"
 special_qualities = "scorpion empathy +10, undersized weapons"
 abilities = ["20", "15", "21", "10", "14", "11"]
 +++
@@ -59,7 +60,7 @@ Will: +9
 
 ::: statblock
 Speed: 50 ft.
-Constrict: 1d6+5
+Spec Att: constrict (1d6+5)
 Melee: mwk spear +15/+10 (1d8+7/×3), 2 claws +9 (1d6+2 plus [grab](ref/umr/grab)), sting +9 (1d6+2 plus poison)
 Ranged: mwk spear +12 (1d8+5/×3)
 Reach: 10

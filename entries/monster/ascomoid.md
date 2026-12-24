@@ -26,7 +26,7 @@ fortitude = "+8"
 reflex = "+3"
 will = "+2"
 melee = "slam +8 (2d8+6)"
-special_attacks = "poison~spores"
+special_attacks = "poison~spores~trample (2d8+6, DC 17)"
 abilities = ["18", "13", "17", "-", "11", "1"]
 +++
 
@@ -67,8 +67,7 @@ Speed: 40 ft.
 Melee: slam +8 (2d8+6)
 Reach: 5
 Space: 10
-Spec Att: poison, spores
-Trample: 2d8+6, DC 17
+Spec Att: poison, spores, trample (2d8+6, DC 17)
 :::
 
 ### Statistics

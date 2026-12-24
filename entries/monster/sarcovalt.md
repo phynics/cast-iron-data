@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+7"
 will = "+5"
 melee = "bite +9 (1d8+1 plus bleed, disease, and grab)"
-special_attacks = "detach head~disease"
+special_attacks = "bleed (1d6)~blood drain (1d2 Constitution)~detach head~disease"
 special_qualities = "disease swarm"
 abilities = ["12", "17", "16", "10", "13", "7"]
 +++
@@ -56,7 +56,7 @@ Fort: +6
 Ref: +7
 Will: +5
 Dr: 5/good or silver
-Ferocity: present
+Defensive abilities: ferocity
 Immune: disease
 Resist: acid 10, cold 10
 Sr: 15
@@ -66,12 +66,10 @@ Sr: 15
 
 ::: statblock
 Speed: 20 ft., climb 20 ft., fly 60 ft. (good)
-B Drain: 1d2 Constitution
-Bleed: 1d6
 Melee: bite +9 (1d8+1 plus bleed, disease, and [grab](ref/umr/grab))
 Reach: 0
 Space: 2-1/2
-Spec Att: detach head, disease
+Spec Att: bleed (1d6), blood drain (1d2 Constitution), detach head, disease
 :::
 
 ::: statblock

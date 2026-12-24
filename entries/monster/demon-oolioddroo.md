@@ -26,7 +26,7 @@ fortitude = "+11"
 reflex = "+16"
 will = "+16"
 melee = "2 claws +21 (1d4+2), tongue +21 (1d6+2 plus thought siphon)"
-special_attacks = "oviposition"
+special_attacks = "oviposition~sneak attack +3d6"
 abilities = ["14", "25", "24", "21", "24", "23"]
 +++
 
@@ -68,8 +68,7 @@ Sr: 24
 ::: statblock
 Speed: 30 ft., fly 40 ft. (perfect)
 Melee: 2 claws +21 (1d4+2), tongue +21 (1d6+2 plus thought siphon)
-Sneak: +3d6
-Spec Att: oviposition
+Spec Att: oviposition, sneak attack +3d6
 :::
 
 ::: statblock

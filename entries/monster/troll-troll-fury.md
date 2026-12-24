@@ -19,12 +19,12 @@ subtypes = ["giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "21/11/19"
-hp = "156~12d8+102"
+hp = "156 (12d8+102); regeneration 5 (acid or fire)"
 fortitude = "+19"
 reflex = "+7"
 will = "+13"
 melee = "bite +13 (1d8+6), 2 claws +13 (1d6+6)"
-special_attacks = "chosen prey (humans +2)~fire bolt (1d6+3 fire, 6/day)~wild shape 2/day"
+special_attacks = "chosen prey (humans +2)~fire bolt (1d6+3 fire, 6/day)~rend (2 claws, 1d6+7)~wild shape 2/day"
 special_qualities = "inspire fervor +2, nature bond (Fire domain), nature sense, trackless step, woodland stride"
 abilities = ["23", "14", "27", "8", "16", "4"]
 +++
@@ -50,11 +50,10 @@ Armor class: 21
 Touch: 11
 Flat-footed: 19
 AC modifiers: +5 armor, +2 Dex, +5 natural, -1 size
-Hit points: 156 (12d8+102)
+Hit points: 156 (12d8+102); [regeneration](ref/umr/regeneration) 5 (acid or fire)
 Fort: +19
 Ref: +7
 Will: +13
-Regen: 5 (acid or fire)
 Resist: fire 10
 :::
 
@@ -64,9 +63,8 @@ Resist: fire 10
 Speed: 20 ft.
 Melee: bite +13 (1d8+6), 2 claws +13 (1d6+6)
 Reach: 10
-Rend: 2 claws, 1d6+7
 Space: 10
-Spec Att: chosen prey (humans +2), fire bolt (1d6+3 fire, 6/day), wild shape 2/day
+Spec Att: chosen prey (humans +2), fire bolt (1d6+3 fire, 6/day), rend (2 claws, 1d6+7), wild shape 2/day
 :::
 
 ::: statblock

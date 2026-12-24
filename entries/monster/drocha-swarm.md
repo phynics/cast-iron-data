@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+7"
 will = "+8"
 melee = "swarm (4d6 plus blood drain)"
-special_attacks = "ghost touch jaws~project death"
+special_attacks = "blood drain (1d2 Con)~ghost touch jaws~project death"
 abilities = ["-", "18", "-", "-", "15", "19"]
 +++
 
@@ -55,18 +55,17 @@ Fort: +7
 Ref: +7
 Will: +8
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
+Defensive abilities: incorporeal
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 0 ft., fly 30 ft. (perfect)
-B Drain: 1d2 Con
 Melee: swarm (4d6 plus blood drain)
 Reach: 0
 Space: 10
-Spec Att: ghost touch jaws, project death
+Spec Att: blood drain (1d2 Con), ghost touch jaws, project death
 :::
 
 ### Statistics

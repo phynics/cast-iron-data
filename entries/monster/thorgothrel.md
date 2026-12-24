@@ -18,13 +18,13 @@ creature_type = "ooze"
 size = "large"
 alignment = "lawful evil"
 ac = "21/9/21"
-hp = "100~8d8+24~~40"
+hp = "100 (8d8+24 plus 40 hp force field)"
 fortitude = "+7"
 reflex = "+4"
 will = "+7"
 melee = "2 slams +11 (1d6+6 plus bleed)"
 ranged = "force ray +5 ranged touch (10d6 force)"
-special_attacks = "atavistic manipulation~force ray"
+special_attacks = "atavistic manipulation~bleed (1 Int damage)~force ray"
 special_qualities = "no breath, poisonous sublimation"
 abilities = ["22", "10", "17", "17", "16", "11"]
 +++
@@ -50,7 +50,7 @@ Armor class: 21
 Touch: 9
 Flat-footed: 21
 AC modifiers: +12 natural, -1 size
-Hit points: 100 (8d8+24\~\~40)
+Hit points: 100 (8d8+24 plus 40 hp force field)
 Fort: +7
 Ref: +4
 Will: +7
@@ -62,12 +62,11 @@ Resist: acid 10
 
 ::: statblock
 Speed: 20 ft.
-Bleed: 1 Int damage
 Melee: 2 slams +11 (1d6+6 plus bleed)
 Ranged: force ray +5 ranged touch (10d6 force)
 Reach: 10
 Space: 10
-Spec Att: atavistic manipulation, force ray
+Spec Att: atavistic manipulation, bleed (1 Int damage), force ray
 :::
 
 ### Statistics

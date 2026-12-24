@@ -23,7 +23,7 @@ fortitude = "+10"
 reflex = "+11"
 will = "+7"
 melee = "bite +14 (1d6+4/19-20), 2 claws +14 (1d4+4 plus grab)"
-special_attacks = "dune step~limber neck"
+special_attacks = "dune step~limber neck~pounce~rake (bite +14, 1d6+4; 2 claws +14, 1d4+4)"
 special_qualities = "far wanderer"
 abilities = ["19", "21", "18", "10", "14", "17"]
 +++
@@ -60,12 +60,10 @@ Will: +7
 ::: statblock
 Speed: 40 ft.
 Melee: bite +14 (1d6+4/19-20), 2 claws +14 (1d4+4 plus [grab](ref/umr/grab))
-Pounce: present
-Rake: bite +14, 1d6+4; 2 claws +14, 1d4+4
 Reach: 5
 Reach P: 15 ft. with bite
 Space: 5
-Spec Att: dune step, limber neck
+Spec Att: dune step, limber neck, pounce, rake (bite +14, 1d6+4; 2 claws +14, 1d4+4)
 :::
 
 ### Statistics

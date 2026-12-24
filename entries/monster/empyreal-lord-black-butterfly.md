@@ -18,7 +18,7 @@ subtypes = ["azata", "chaotic", "extraplanar", "good"]
 size = "large"
 alignment = "chaotic good"
 ac = "46/34/31"
-hp = "676~33d10+495"
+hp = "676 (33d10+495); regeneration 30 (deific or mythic)"
 fortitude = "+26"
 reflex = "+33"
 will = "+28; +8 vs. mind-affecting effects"
@@ -53,14 +53,13 @@ Armor class: 46
 Touch: 34
 Flat-footed: 31
 AC modifiers: +4 armor, +15 Dex, +10 insight, +8 natural, -1 size
-Hit points: 676 (33d10+495)
+Hit points: 676 (33d10+495); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +26
 Ref: +33
 Will: +28; +8 vs. mind-affecting effects
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic and evil
 Immune: ability damage, ability drain, charm effects, cold, compulsion effects, death effects, electricity, energy drain, petrification
-Regen: 30 (deific or mythic)
 Resist: fire 30, sonic 30
 Sr: 39
 :::

@@ -25,7 +25,7 @@ reflex = "+4"
 will = "+9"
 melee = "greatsword +21/+16/+11 (3d6+15) or 2 slams +20 (1d8+10)"
 ranged = "rock +10 (1d8+15 plus 1d6 fire)"
-special_attacks = "heated rock"
+special_attacks = "heated rock~rock throwing (120 ft.)"
 abilities = ["31", "9", "21", "10", "14", "10"]
 +++
 
@@ -56,8 +56,8 @@ Fort: +14
 Ref: +4
 Will: +9
 Immune: fire
-Rock Ct: present
-Vulner: cold
+Defensive abilities: rock catching
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
@@ -67,9 +67,8 @@ Speed: 40 ft., (30 ft. in armor)
 Melee: greatsword +21/+16/+11 (3d6+15) or 2 slams +20 (1d8+10)
 Ranged: rock +10 (1d8+15 plus 1d6 fire)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: heated rock
+Spec Att: heated rock, rock throwing (120 ft.)
 :::
 
 ### Statistics

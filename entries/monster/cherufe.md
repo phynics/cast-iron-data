@@ -25,7 +25,7 @@ reflex = "+14"
 will = "+10"
 melee = "2 claws +25 (2d6+8 plus burn), bite +25 (2d8+8 plus burn)"
 ranged = "rock +19 (2d8+10 plus burn)"
-special_attacks = "heat"
+special_attacks = "burn (2d6 fire, DC 24)~heat~rock throwing (120 ft.)"
 abilities = ["26", "13", "20", "11", "14", "11"]
 +++
 
@@ -57,20 +57,18 @@ Will: +10
 Defensive abilities: fire healing
 Dr: 10/-
 Immune: fire
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 50 ft., swim 30 ft.
-Burn: 2d6 fire, DC 24
 Melee: 2 claws +25 (2d6+8 plus burn), bite +25 (2d8+8 plus burn)
 Ranged: rock +19 (2d8+10 plus burn)
 Reach: 15
-Rock Th: 120 ft.
 Space: 15
-Spec Att: heat
+Spec Att: burn (2d6 fire, DC 24), heat, rock throwing (120 ft.)
 :::
 
 ::: statblock

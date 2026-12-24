@@ -23,6 +23,7 @@ fortitude = "+4"
 reflex = "+4"
 will = "+1"
 melee = "bite +4 (1d4-3 plus attach)"
+special_attacks = "blood drain (1 Str damage)"
 abilities = ["4", "14", "14", "1", "12", "2"]
 +++
 
@@ -57,7 +58,7 @@ Will: +1
 
 ::: statblock
 Speed: swim 30 ft.
-B Drain: 1 Str damage
+Spec Att: blood drain (1 Str damage)
 Melee: bite +4 (1d4-3 plus attach)
 Reach: 0
 Space: 2-1/2

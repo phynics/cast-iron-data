@@ -18,7 +18,7 @@ creature_type = "plant"
 size = "small"
 alignment = "neutral"
 ac = "20/17/14"
-hp = "85~10d8+40"
+hp = "85 (10d8+40); fast healing 5"
 fortitude = "+11"
 reflex = "+9"
 will = "+8"
@@ -50,11 +50,10 @@ Armor class: 20
 Touch: 17
 Flat-footed: 14
 AC modifiers: +6 Dex, +3 natural, +1 size
-Hit points: 85 (10d8+40)
+Hit points: 85 (10d8+40); [fast healing](ref/umr/fast-healing) 5
 Fort: +11
 Ref: +9
 Will: +8
-Fh: 5
 Immune: [plant traits](ref/umr/plant-traits)
 :::
 

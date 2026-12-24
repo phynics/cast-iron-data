@@ -27,7 +27,7 @@ fortitude = "+19"
 reflex = "+11"
 will = "+9"
 melee = "bite +24 (2d8+13/19-20 plus energy drain), 4 tentacles +19 (2d6+6 plus grab)"
-special_attacks = "breath of madness"
+special_attacks = "breath of madness~constrict (2d6+11)~energy drain (2 levels, DC 22)"
 special_qualities = "transdimensional tentacles, warp dimensions"
 abilities = ["37", "10", "31", "25", "18", "20"]
 +++
@@ -68,12 +68,10 @@ Sr: 26
 
 ::: statblock
 Speed: 20 ft., swim 60 ft.
-Constrict: 2d6+11
-E Drain: 2 levels, DC 22
 Melee: bite +24 (2d8+13/19-20 plus energy drain), 4 tentacles +19 (2d6+6 plus [grab](ref/umr/grab))
 Reach: 20
 Space: 20
-Spec Att: breath of madness
+Spec Att: breath of madness, constrict (2d6+11), energy drain (2 levels, DC 22)
 :::
 
 ::: statblock

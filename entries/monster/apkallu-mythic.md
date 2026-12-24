@@ -18,12 +18,12 @@ subtypes = ["extraplanar", "lawful", "mythic", "water"]
 size = "large"
 alignment = "lawful neutral"
 ac = "44/17/36"
-hp = "469~23d10+343"
+hp = "469 (23d10+343); regeneration 15 (chaotic spells and effects)"
 fortitude = "+24"
 reflex = "+27"
 will = "+21; second save"
 melee = "+2 axiomatic keen potent bronze spear +34/+29/+24/+19 (2d6+17/19-20/×3), bite +24 (1d8+5 plus mark of restraint)"
-special_attacks = "paralyzing gaze"
+special_attacks = "mythic power (9/day, surge +1d10)~paralyzing gaze"
 special_qualities = "archive, change shape (1 human form and 1 merfolk form; polymorph), mythic immortality, mythic spellcasting, mythic spell-like abilities, mythic spellpower (2/day)"
 abilities = ["30", "26", "33", "26", "27", "29"]
 +++
@@ -54,14 +54,13 @@ Armor class: 44
 Touch: 17
 Flat-footed: 36
 AC modifiers: +7 armor, +8 Dex, +20 natural, -1 size
-Hit points: 469 (23d10+343)
+Hit points: 469 (23d10+343); [regeneration](ref/umr/regeneration) 15 (chaotic spells and effects)
 Fort: +24
 Ref: +27
 Will: +21; second save
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, scale surplice
 Dr: 20/chaotic and epic
 Immune: daze, disease, electricity, petrification, poison
-Regen: 15 (chaotic spells and effects)
 Resist: cold 20
 Sr: 39
 :::
@@ -70,11 +69,10 @@ Sr: 39
 
 ::: statblock
 Speed: 40 ft., swim 40 ft., fly 80 ft. (average)
-M Power: 9/day, surge +1d10
 Melee: +2 axiomatic keen potent bronze spear +34/+29/+24/+19 (2d6+17/19-20/×3), bite +24 (1d8+5 plus mark of restraint)
 Reach: 10
 Space: 10
-Spec Att: paralyzing gaze
+Spec Att: mythic power (9/day, surge +1d10), paralyzing gaze
 :::
 
 ::: statblock

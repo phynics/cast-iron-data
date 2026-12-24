@@ -23,6 +23,7 @@ fortitude = "+5"
 reflex = "+6"
 will = "+1"
 melee = "bite +8 (1d4-3), 2 slams +8 (1d3-3)"
+special_attacks = "sneak attack +1d6"
 abilities = ["4", "16", "14", "7", "11", "13"]
 +++
 
@@ -58,7 +59,7 @@ Will: +1
 Speed: 30 ft., fly 30 ft. (good)
 Melee: bite +8 (1d4-3), 2 slams +8 (1d3-3)
 Reach: 0
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 Space: 2-1/2
 :::
 

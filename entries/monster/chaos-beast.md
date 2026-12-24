@@ -53,8 +53,7 @@ Hit points: 85 (9d10+36)
 Fort: +9
 Ref: +8
 Will: +4
-Amorph: present
-Defensive abilities: resistant to transformation
+Defensive abilities: amorphous, resistant to transformation
 Sr: 18
 :::
 

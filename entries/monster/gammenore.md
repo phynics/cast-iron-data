@@ -24,7 +24,7 @@ fortitude = "+11"
 reflex = "+11"
 will = "+7"
 melee = "claw +17 (1d6+6/19-20), pincer +17 (2d6+9 plus grab)"
-special_attacks = "ice spikes~oversized pincer"
+special_attacks = "constrict (2d6+9)~ice spikes~oversized pincer"
 abilities = ["23", "12", "16", "3", "16", "7"]
 +++
 
@@ -57,18 +57,17 @@ Ref: +11
 Will: +7
 Defensive abilities: shell of ice
 Immune: cold
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., climb 20 ft.
-Constrict: 2d6+9
 Melee: claw +17 (1d6+6/19-20), pincer +17 (2d6+9 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: ice spikes, oversized pincer
+Spec Att: constrict (2d6+9), ice spikes, oversized pincer
 :::
 
 ### Statistics

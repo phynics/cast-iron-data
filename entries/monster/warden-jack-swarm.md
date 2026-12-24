@@ -24,7 +24,7 @@ fortitude = "+1"
 reflex = "+3"
 will = "+1"
 melee = "swarm (1d6 plus distraction)"
-special_attacks = "topple~wounding spikes"
+special_attacks = "distraction (DC 12)~topple~wounding spikes"
 special_qualities = "tower access"
 abilities = ["4", "14", "-", "-", "11", "1"]
 +++
@@ -60,11 +60,10 @@ Immune: [construct traits](ref/umr/construct-traits), weapon damage, swarm trait
 
 ::: statblock
 Speed: 40 ft.
-Distraction: 12
 Melee: swarm (1d6 plus distraction)
 Reach: 0
 Space: 10
-Spec Att: topple, wounding spikes
+Spec Att: distraction (DC 12), topple, wounding spikes
 :::
 
 ::: statblock

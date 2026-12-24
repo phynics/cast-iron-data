@@ -19,12 +19,12 @@ subtypes = ["devil", "evil", "extraplanar", "lawful"]
 size = "large"
 alignment = "lawful evil"
 ac = "36/17/28"
-hp = "315~18d10+216"
+hp = "315 (18d10+216); regeneration 5 (good weapons or good spells)"
 fortitude = "+23"
 reflex = "+19"
 will = "+14"
 melee = "bite +29 (2d6+12 plus burn), 2 claw +29 (1d8+12 plus burn), gore +29 (2d8+12 plus burn), 2 wings +27 (1d8+6)"
-special_attacks = "hellfire"
+special_attacks = "burn (2d6, DC 31)~hellfire"
 abilities = ["34", "26", "35", "24", "23", "24"]
 +++
 
@@ -49,13 +49,12 @@ Armor class: 36
 Touch: 17
 Flat-footed: 28
 AC modifiers: +8 Dex, +19 natural, -1 size
-Hit points: 315 (18d10+216)
+Hit points: 315 (18d10+216); [regeneration](ref/umr/regeneration) 5 (good weapons or good spells)
 Fort: +23
 Ref: +19
 Will: +14
 Dr: 15/good and silver
 Immune: fire, poison
-Regen: 5 (good weapons or good spells)
 Resist: acid 10, cold 10
 Sr: 30
 :::
@@ -64,11 +63,10 @@ Sr: 30
 
 ::: statblock
 Speed: 30 ft., fly 80 ft. (good)
-Burn: 2d6, DC 31
 Melee: bite +29 (2d6+12 plus burn), 2 claw +29 (1d8+12 plus burn), gore +29 (2d8+12 plus burn), 2 wings +27 (1d8+6)
 Reach: 10
 Space: 10
-Spec Att: hellfire
+Spec Att: burn (2d6, DC 31), hellfire
 :::
 
 ::: statblock

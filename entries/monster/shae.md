@@ -53,8 +53,7 @@ Hit points: 38 (4d10+16)
 Fort: +8
 Ref: +7
 Will: +7
-Amorph: present
-Defensive abilities: _[blur](ref/spell/blur)_
+Defensive abilities: amorphous, _[blur](ref/spell/blur)_
 Immune: cold
 :::
 

@@ -24,7 +24,7 @@ reflex = "+20"
 will = "+14"
 melee = "bite +29 (1d6+1), 2 claws +29 (1d6+1)"
 ranged = "blinding orb +24 touch (10d8 plus blindness)"
-special_attacks = "blinding orb (DC 26)~release shining child"
+special_attacks = "blinding orb (DC 26)~pounce~rake (2 claws +29, 1d6+1)~release shining child~sneak attack +6d6"
 abilities = ["12", "21", "19", "4", "10", "21"]
 +++
 
@@ -62,11 +62,8 @@ Immune: blindness, fire, light effects
 ::: statblock
 Speed: 40 ft., climb 20 ft.
 Melee: bite +29 (1d6+1), 2 claws +29 (1d6+1)
-Pounce: present
-Rake: 2 claws +29, 1d6+1
 Ranged: blinding orb +24 touch (10d8 plus blindness)
-Sneak: +6d6
-Spec Att: blinding orb (DC 26), release shining child
+Spec Att: blinding orb (DC 26), pounce, rake (2 claws +29, 1d6+1), release shining child, sneak attack +6d6
 :::
 
 ::: statblock

@@ -23,6 +23,7 @@ fortitude = "+10"
 reflex = "+1"
 will = "-3"
 melee = "slam +7 (1d6+6)"
+special_attacks = "engulf (DC 17, 1d6+6 bludgeoning plus choking chaff)"
 special_qualities = "flammable"
 abilities = ["18", "8", "21", "-", "1", "1"]
 +++
@@ -54,17 +55,17 @@ Hit points: 57 (6d8+30)
 Fort: +10
 Ref: +1
 Will: -3
-Amorph: present
+Defensive abilities: amorphous
 Dr: 5/-
 Immune: [plant traits](ref/umr/plant-traits)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft., climb 20 ft.
-Engulf: DC 17, 1d6+6 bludgeoning plus choking chaff
+Spec Att: engulf (DC 17, 1d6+6 bludgeoning plus choking chaff)
 Melee: slam +7 (1d6+6)
 Reach: 5
 Space: 10

@@ -23,6 +23,7 @@ fortitude = "+16"
 reflex = "+3"
 will = "+3"
 melee = "bite +15 (4d6+24 plus poison)"
+special_attacks = "trample (6d6+24, DC 31)"
 special_qualities = "compression"
 abilities = ["43", "11", "29", "-", "10", "2"]
 +++
@@ -62,7 +63,7 @@ Speed: 60 ft., climb 60 ft.
 Melee: bite +15 (4d6+24 plus poison)
 Reach: 30
 Space: 30
-Trample: 6d6+24, DC 31
+Spec Att: trample (6d6+24, DC 31)
 :::
 
 ### Statistics

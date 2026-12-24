@@ -29,6 +29,7 @@ fortitude = "+8"
 reflex = "+6"
 will = "+6"
 melee = "bite +13 (1d6+7), 2 claws +13 (1d6+7 plus grab)"
+special_attacks = "rend (2 claws, 2d6+10)"
 abilities = ["25", "12", "18", "13", "13", "10"]
 +++
 
@@ -67,7 +68,7 @@ Sr: 17
 Speed: 40 ft.
 Melee: bite +13 (1d6+7), 2 claws +13 (1d6+7 plus [grab](ref/umr/grab))
 Reach: 10
-Rend: 2 claws, 2d6+10
+Spec Att: rend (2 claws, 2d6+10)
 Space: 10
 :::
 

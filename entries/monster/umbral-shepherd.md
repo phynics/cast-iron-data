@@ -53,7 +53,7 @@ Hit points: 39 (6d10+6)
 Fort: +3
 Ref: +9
 Will: +8
-Incorporeal: present
+Defensive abilities: incorporeal
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity), planebound
 :::
 

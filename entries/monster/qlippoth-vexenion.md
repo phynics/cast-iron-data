@@ -54,8 +54,7 @@ Hit points: 76 (8d10+32)
 Fort: +10
 Ref: +6
 Will: +9
-Amorph: present
-Defensive abilities: all-around vision
+Defensive abilities: all-around vision, amorphous
 Dr: 5/cold iron or lawful
 Immune: acid, cold, mind-affecting effects, poison
 Resist: electricity 10, fire 10

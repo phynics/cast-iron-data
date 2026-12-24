@@ -23,6 +23,7 @@ fortitude = "+3"
 reflex = "+5"
 will = "+1"
 melee = "bite +4 (1d6 plus grab)"
+special_attacks = "blood drain (1 Constitution)~constrict (1d6)"
 special_qualities = "compression, pit digger, smell gold"
 abilities = ["10", "15", "10", "3", "13", "11"]
 +++
@@ -58,8 +59,7 @@ Will: +1
 
 ::: statblock
 Speed: 40 ft., burrow 10 ft., climb 20 ft.
-B Drain: 1 Constitution
-Constrict: 1d6
+Spec Att: blood drain (1 Constitution), constrict (1d6)
 Melee: bite +4 (1d6 plus [grab](ref/umr/grab))
 :::
 

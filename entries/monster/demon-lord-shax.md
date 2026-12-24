@@ -18,13 +18,13 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "46/38/32"
-hp = "676~33d10+495"
+hp = "676 (33d10+495); regeneration 30 (deific or mythic)"
 fortitude = "+26"
 reflex = "+32"
 will = "+28"
 melee = "+5 unholy dagger +46/+41/+36/+31 (1d4+15/17-20), +5 unholy dagger +46/+41/+36/+31 (1d4+15/17-20), bite +38 (1d6+5)"
 ranged = "thrown surgical tool +47/+42/+37/+32 (1d6+10)"
-special_attacks = "command blood~frightful weapon prowess~painful cuts"
+special_attacks = "command blood~frightful weapon prowess~painful cuts~sneak attack +5d6"
 special_qualities = "master of lies"
 abilities = ["30", "39", "40", "30", "31", "31"]
 +++
@@ -52,14 +52,13 @@ Armor class: 46
 Touch: 38
 Flat-footed: 32
 AC modifiers: +14 Dex, +8 natural, +14 profane
-Hit points: 676 (33d10+495)
+Hit points: 676 (33d10+495); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +26
 Ref: +32
 Will: +28
 Defensive abilities: absorb blood, Abyssal resurrection, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 20/cold iron, epic, and good
 Immune: ability damage and drain, bleed, charm and compulsion effects, death effects, electricity, energy drain, poison, petrification
-Regen: 30 (deific or mythic)
 Resist: acid 30, cold 30, fire 30
 Sr: 39
 :::
@@ -70,8 +69,7 @@ Sr: 39
 Speed: 50 ft.
 Melee: +5 unholy dagger +46/+41/+36/+31 (1d4+15/17-20), +5 unholy dagger +46/+41/+36/+31 (1d4+15/17-20), bite +38 (1d6+5)
 Ranged: thrown surgical tool +47/+42/+37/+32 (1d6+10)
-Sneak: +5d6
-Spec Att: command blood, frightful weapon prowess, painful cuts
+Spec Att: command blood, frightful weapon prowess, painful cuts, sneak attack +5d6
 :::
 
 ::: statblock

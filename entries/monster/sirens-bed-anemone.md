@@ -24,7 +24,7 @@ fortitude = "+13"
 reflex = "+8"
 will = "+5"
 melee = "bite +16 (2d8+10 plus grab), sting +16 (2d4+10 plus poison), tentacles +11 (2d6+5 plus grab and poison)"
-special_attacks = "shriek"
+special_attacks = "constrict (2d6+10)~shriek~swallow whole (4d6+15 bludgeoning damage, AC 16, 11 hp)"
 special_qualities = "anchored, sightless (see coffin anemone)"
 abilities = ["30", "19", "18", "-", "13", "3"]
 +++
@@ -55,7 +55,7 @@ Hit points: 119 (14d8+56)
 Fort: +13
 Ref: +8
 Will: +5
-Amorph: present
+Defensive abilities: amorphous
 Immune: gaze attacks, mind-affecting effects, poison, sonic, vision-based attacks
 :::
 
@@ -63,13 +63,11 @@ Immune: gaze attacks, mind-affecting effects, poison, sonic, vision-based attack
 
 ::: statblock
 Speed: 10 ft.
-Constrict: 2d6+10
 Melee: bite +16 (2d8+10 plus [grab](ref/umr/grab)), sting +16 (2d4+10 plus poison), tentacles +11 (2d6+5 plus grab and poison)
 Reach: 20
 Reach P: 40 ft. with sting
 Space: 20
-Spec Att: shriek
-Swallow: 4d6+15 bludgeoning damage, AC 16, 11 hp
+Spec Att: constrict (2d6+10), shriek, swallow whole (4d6+15 bludgeoning damage, AC 16, 11 hp)
 :::
 
 ### Statistics

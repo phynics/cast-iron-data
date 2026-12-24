@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+6"
 will = "+9"
 melee = "2 claws +14 (2d6+7 plus grab)"
-special_attacks = "paralytic tentacles"
+special_attacks = "constrict (2d6+7)~paralytic tentacles"
 special_qualities = "amphibious"
 abilities = ["25", "16", "18", "10", "14", "5"]
 +++
@@ -62,11 +62,10 @@ Immune: poison
 
 ::: statblock
 Speed: 30 ft., swim 20 ft.
-Constrict: 2d6+7
 Melee: 2 claws +14 (2d6+7 plus [grab](ref/umr/grab))
 Reach: 5
 Space: 10
-Spec Att: paralytic tentacles
+Spec Att: constrict (2d6+7), paralytic tentacles
 :::
 
 ### Statistics

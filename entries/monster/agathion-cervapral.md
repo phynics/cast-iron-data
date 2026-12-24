@@ -23,6 +23,7 @@ fortitude = "+5"
 reflex = "+9"
 will = "+7; +4 vs. poison"
 melee = "gore +11 (1d6+2), mwk rapier +11/+6 (1d6+2/18-20)"
+special_attacks = "powerful charge (gore +11, 2d6+3)"
 special_qualities = "lay on hands (3d6, 5/day, as a 6th-level paladin), mental purge, mercies (diseased, fatigued)"
 abilities = ["14", "18", "17", "15", "15", "14"]
 +++
@@ -62,10 +63,9 @@ Sr: 16
 ### Offense
 
 ::: statblock
-Speed: 50 ft.
+Speed: 50 ft.; sprint
 Melee: gore +11 (1d6+2), mwk rapier +11/+6 (1d6+2/18-20)
-Pow Ch: gore +11, 2d6+3
-Sp Extra: sprint
+Spec Att: powerful charge (gore +11, 2d6+3)
 :::
 
 ::: statblock

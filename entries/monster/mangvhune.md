@@ -24,7 +24,7 @@ fortitude = "+16"
 reflex = "+14"
 will = "+8; +5 vs. poison"
 melee = "+2 corrosive bastard sword +24/+19/+14 (1d10+10/17-20 plus 1d6 acid), bite +22 (1d6+8), claw +22 (1d6+8)"
-special_attacks = "angel of death 1/day~death attack (DC 23)~quiet death~rogue talent (bleeding attack)~swift death 1/day~true death (DC 25)"
+special_attacks = "angel of death 1/day~death attack (DC 23)~quiet death~rogue talent (bleeding attack)~sneak attack +5d6~swift death 1/day~true death (DC 25)"
 special_qualities = "hidden weapons, hide in plain sight, improved uncanny dodge, poison use"
 abilities = ["26", "18", "26", "16", "13", "14"]
 +++
@@ -69,8 +69,7 @@ Sr: 17
 ::: statblock
 Speed: 20 ft.
 Melee: +2 [corrosive](ref/magic-enh/corrosive) bastard sword +24/+19/+14 (1d10+10/17-20 plus 1d6 acid), bite +22 (1d6+8), claw +22 (1d6+8)
-Sneak: +5d6
-Spec Att: angel of death 1/day, death attack (DC 23), quiet death, rogue talent ([bleeding attack](ref/talent/bleeding-attack)), swift death 1/day, true death (DC 25)
+Spec Att: angel of death 1/day, death attack (DC 23), quiet death, rogue talent ([bleeding attack](ref/talent/bleeding-attack)), sneak attack +5d6, swift death 1/day, true death (DC 25)
 :::
 
 ::: statblock

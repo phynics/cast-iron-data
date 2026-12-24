@@ -23,7 +23,7 @@ fortitude = "+11"
 reflex = "+9"
 will = "+12"
 melee = "3 bites +22 (2d6+10/19-20 plus poison), tentacle +20 (1d6+5 plus grab)"
-special_attacks = "poison~poison cloud~snake overrun"
+special_attacks = "constrict (1d6+10)~poison~poison cloud~snake overrun"
 abilities = ["31", "14", "22", "7", "14", "17"]
 +++
 
@@ -61,11 +61,10 @@ Weaknesses: serpentfolk pawn
 
 ::: statblock
 Speed: 40 ft.
-Constrict: 1d6+10
 Melee: 3 bites +22 (2d6+10/19-20 plus poison), tentacle +20 (1d6+5 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: poison, poison cloud, snake overrun
+Spec Att: constrict (1d6+10), poison, poison cloud, snake overrun
 :::
 
 ### Statistics

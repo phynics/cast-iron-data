@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+7"
 will = "+5"
 melee = "bite +21 (1d8+6), 2 hooves +16 (2d6+3 plus staggered)"
-special_attacks = "bone prison (ranged touch +17)~staggering stomp"
+special_attacks = "bone prison (ranged touch +17)~staggering stomp~trample (2d6+9, DC 24)"
 abilities = ["22", "15", "-", "-", "10", "1"]
 +++
 
@@ -64,8 +64,7 @@ Speed: 40 ft.
 Melee: bite +21 (1d8+6), 2 hooves +16 (2d6+3 plus staggered)
 Reach: 5
 Space: 10
-Spec Att: bone prison (ranged touch +17), staggering stomp
-Trample: 2d6+9, DC 24
+Spec Att: bone prison (ranged touch +17), staggering stomp, trample (2d6+9, DC 24)
 :::
 
 ### Statistics

@@ -29,7 +29,7 @@ fortitude = "+3"
 reflex = "+9"
 will = "+5"
 melee = "club +5 (1d6+2), bite +0 (1d4+1)"
-special_attacks = "leap attack,~swarming"
+special_attacks = "leap attack~sneak attack +1d6~swarming"
 special_qualities = "expert climber"
 abilities = ["14", "19", "15", "5", "14", "6"]
 +++
@@ -68,8 +68,7 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 ::: statblock
 Speed: 40 ft., climb 30 ft.
 Melee: club +5 (1d6+2), bite +0 (1d4+1)
-Sneak: +1d6
-Spec Att: leap attack,, swarming
+Spec Att: leap attack, sneak attack +1d6, swarming
 :::
 
 ### Statistics

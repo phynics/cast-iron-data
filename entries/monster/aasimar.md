@@ -25,7 +25,7 @@ reflex = "+0"
 will = "+5"
 melee = "heavy mace -1 (1d8-1)"
 ranged = "light crossbow +0 (1d8/19-20)"
-special_attacks = "rebuke death (1d4+1, 6/day); touch of good (6/day)"
+special_attacks = "channel positive energy (5/day, 1d6, DC 12)~rebuke death (1d4+1, 6/day)~touch of good (6/day)"
 abilities = ["8", "10", "14", "13", "17", "14"]
 +++
 
@@ -64,10 +64,9 @@ Resist: acid 5, cold 5, electricity 5
 
 ::: statblock
 Speed: 30 ft., (20 ft. in armor)
-Ch P En: 5/day, 1d6, DC 12
 Melee: heavy mace -1 (1d8-1)
 Ranged: light crossbow +0 (1d8/19-20)
-Spec Att: rebuke death (1d4+1, 6/day); touch of good (6/day)
+Spec Att: channel positive energy (5/day, 1d6, DC 12), rebuke death (1d4+1, 6/day), touch of good (6/day)
 :::
 
 ::: statblock

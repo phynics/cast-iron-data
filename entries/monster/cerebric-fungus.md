@@ -18,12 +18,12 @@ creature_type = "plant"
 size = "medium"
 alignment = "neutral"
 ac = "15/10/15"
-hp = "30~4d8+12"
+hp = "30 (4d8+12); fast healing 2"
 fortitude = "+7"
 reflex = "+1"
 will = "+6"
 melee = "bite +5 (1d6+2), 2 tendrils +3 (1d4+1 plus pull)"
-special_attacks = "star-shriek"
+special_attacks = "pull (tendril, 5 ft.)~star-shriek"
 abilities = ["14", "11", "16", "15", "20", "15"]
 +++
 
@@ -49,15 +49,14 @@ Armor class: 15
 Touch: 10
 Flat-footed: 15
 AC modifiers: +5 natural
-Hit points: 30 (4d8+12)
+Hit points: 30 (4d8+12); [fast healing](ref/umr/fast-healing) 2
 Fort: +7
 Ref: +1
 Will: +6
 Defensive abilities: otherworldly mind
-Fh: 2
 Immune: [plant traits](ref/umr/plant-traits)
 Resist: cold 5
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense
@@ -65,11 +64,10 @@ Vulner: sonic
 ::: statblock
 Speed: 30 ft.
 Melee: bite +5 (1d6+2), 2 tendrils +3 (1d4+1 plus pull)
-Pull: tendril, 5 ft.
 Reach: 5
 Reach P: 15 ft. with tendrils
 Space: 5
-Spec Att: star-shriek
+Spec Att: pull (tendril, 5 ft.), star-shriek
 :::
 
 ::: statblock

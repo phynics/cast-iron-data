@@ -23,7 +23,7 @@ fortitude = "+13"
 reflex = "+19"
 will = "+16"
 melee = "bite +23 (1d8+6 plus warpwave), 2 claws +23 (1d8+6), tail slap +18 (1d4+3 plus grab), 4 tentacles +18 (1d4+3 plus drain)"
-special_attacks = "draining tentacles~warpwave burst"
+special_attacks = "constrict (1d4+6)~draining tentacles~warpwave burst"
 special_qualities = "change shape (greater polymorph)"
 abilities = ["22", "25", "22", "21", "18", "21"]
 +++
@@ -66,9 +66,8 @@ Sr: 24
 
 ::: statblock
 Speed: 30 ft., swim 30 ft., fly 30 ft. (perfect)
-Constrict: 1d4+6
 Melee: bite +23 (1d8+6 plus warpwave), 2 claws +23 (1d8+6), tail slap +18 (1d4+3 plus [grab](ref/umr/grab)), 4 tentacles +18 (1d4+3 plus drain)
-Spec Att: draining tentacles, warpwave burst
+Spec Att: constrict (1d4+6), draining tentacles, warpwave burst
 :::
 
 ::: statblock

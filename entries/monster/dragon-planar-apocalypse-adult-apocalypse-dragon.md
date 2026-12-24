@@ -24,7 +24,7 @@ fortitude = "+18"
 reflex = "+14"
 will = "+19"
 melee = "bite +30 (2d8+18 plus grab), 2 claws +30 (2d6+12), tail slap +28 (2d6+18/19-20)"
-special_attacks = "blight coils~crush~virulence"
+special_attacks = "blight coils~breath weapon (50-ft. cone, 12d6 cold plus disease, DC 25)~constrict (2d8+18)~crush~virulence"
 special_qualities = "planar infusion (180 ft.)"
 abilities = ["35", "10", "23", "20", "21", "20"]
 +++
@@ -64,13 +64,11 @@ Sr: 27
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (poor)
-Br Weap: 50-ft. cone, 12d6 cold plus disease, DC 25
-Constrict: 2d8+18
 Melee: bite +30 (2d8+18 plus [grab](ref/umr/grab)), 2 claws +30 (2d6+12), tail slap +28 (2d6+18/19-20)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: blight coils, crush, virulence
+Spec Att: blight coils, breath weapon (50-ft. cone, 12d6 cold plus disease, DC 25), constrict (2d8+18), crush, virulence
 :::
 
 ::: statblock

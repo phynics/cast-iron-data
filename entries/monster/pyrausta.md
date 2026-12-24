@@ -19,11 +19,12 @@ subtypes = ["fire"]
 size = "diminutive"
 alignment = "chaotic neutral"
 ac = "16/16/14"
-hp = "5~1d12-1"
+hp = "5 (1d12-1); fast healing 1"
 fortitude = "+1"
 reflex = "+4"
 will = "+3"
 melee = "bite +7 (1d3-2 plus 1 fire)"
+special_attacks = "breath weapon (10-ft. cone, 1d4 fire, Reflex DC 9 half, usable every 1d4 rounds)"
 abilities = ["6", "15", "8", "5", "12", "13"]
 +++
 
@@ -49,21 +50,19 @@ Armor class: 16
 Touch: 16
 Flat-footed: 14
 AC modifiers: +2 Dex, +4 size
-Hit points: 5 (1d12-1)
+Hit points: 5 (1d12-1); [fast healing](ref/umr/fast-healing) 1
 Fort: +1
 Ref: +4
 Will: +3
-Fh: 1
 Immune: fire, paralysis, sleep
-Vulner: cold
-Weaknesses: heart of flame
+Weaknesses: heart of flame, vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft., fly 60 ft. (good)
-Br Weap: 10-ft. cone, 1d4 fire, Reflex DC 9 half, usable every 1d4 rounds
+Spec Att: breath weapon (10-ft. cone, 1d4 fire, Reflex DC 9 half, usable every 1d4 rounds)
 Melee: bite +7 (1d3-2 plus 1 fire)
 Reach: 0
 Space: 1

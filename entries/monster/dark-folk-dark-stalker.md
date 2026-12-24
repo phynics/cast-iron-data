@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+9"
 will = "+2"
 melee = "2 short swords +6/+6 (1d6+2 plus poison/19-20)"
-special_attacks = "death throes"
+special_attacks = "death throes~sneak attack +3d6"
 special_qualities = "poison use"
 abilities = ["14", "18", "14", "9", "11", "13"]
 +++
@@ -62,8 +62,7 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 ::: statblock
 Speed: 30 ft.
 Melee: 2 short swords +6/+6 (1d6+2 plus poison/19-20)
-Sneak: +3d6
-Spec Att: death throes
+Spec Att: death throes, sneak attack +3d6
 :::
 
 ::: statblock

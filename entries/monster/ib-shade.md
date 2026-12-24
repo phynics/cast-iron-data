@@ -56,7 +56,7 @@ Ref: +4
 Will: +7
 Defensive abilities:
 Immune: cold, [undead traits](ref/umr/undead-traits)
-Incorporeal: present
+Defensive abilities: incorporeal
 :::
 
 ### Offense

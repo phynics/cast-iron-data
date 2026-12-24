@@ -24,7 +24,7 @@ fortitude = "+5"
 reflex = "+6"
 will = "+3"
 melee = "bite +5 (1d4+1), sting +5 (1d4+1 plus 1 bleed and jagged sting)"
-special_attacks = "jagged sting~water leap"
+special_attacks = "bleed (1)~jagged sting~water leap"
 special_qualities = "amphibious"
 abilities = ["12", "16", "15", "7", "14", "13"]
 +++
@@ -61,9 +61,8 @@ Will: +3
 
 ::: statblock
 Speed: 20 ft., swim 30 ft., fly 20 ft. (clumsy)
-Bleed: 1
 Melee: bite +5 (1d4+1), sting +5 (1d4+1 plus 1 bleed and jagged sting)
-Spec Att: jagged sting, water leap
+Spec Att: bleed (1), jagged sting, water leap
 :::
 
 ### Statistics

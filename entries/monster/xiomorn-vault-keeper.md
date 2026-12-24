@@ -21,12 +21,12 @@ subtypes = ["earth", "elemental", "extraplanar"]
 size = "medium"
 alignment = "lawful neutral"
 ac = "28/19/19"
-hp = "200~16d10+112"
+hp = "200 (16d10+112); fast healing 5"
 fortitude = "+12"
 reflex = "+18"
 will = "+14"
 melee = "4 claws +24 (2d4+6/19-20 plus crystallization)"
-special_attacks = "crystal burst (DC 25)~crystallization (DC 25)"
+special_attacks = "crystal burst (DC 25)~crystallization (DC 25)~rend (2 claws, 2d4+9)"
 special_qualities = "item mastery"
 abilities = ["22", "27", "25", "27", "18", "24"]
 +++
@@ -54,12 +54,11 @@ Armor class: 28
 Touch: 19
 Flat-footed: 19
 AC modifiers: +8 Dex, +1 dodge, +9 natural
-Hit points: 200 (16d10+112)
+Hit points: 200 (16d10+112); [fast healing](ref/umr/fast-healing) 5
 Fort: +12
 Ref: +18
 Will: +14
 Dr: 10/adamantine and bludgeoning
-Fh: 5
 Immune: elemental traits
 Sr: 25
 :::
@@ -69,8 +68,7 @@ Sr: 25
 ::: statblock
 Speed: 40 ft., climb 40 ft.
 Melee: 4 claws +24 (2d4+6/19-20 plus crystallization)
-Rend: 2 claws, 2d4+9
-Spec Att: crystal burst (DC 25), crystallization (DC 25)
+Spec Att: crystal burst (DC 25), crystallization (DC 25), rend (2 claws, 2d4+9)
 :::
 
 ::: statblock

@@ -23,6 +23,7 @@ fortitude = "+12"
 reflex = "+11"
 will = "+17"
 melee = "bite +23 (4d10+18/19-20 plus 4d6 cold and magic drain)"
+special_attacks = "channel energy (7d6, DC 28, 8/day)"
 abilities = ["31", "18", "-", "18", "21", "21"]
 +++
 
@@ -63,7 +64,7 @@ Weaknesses: light aversion
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
-Ch En: 7d6, DC 28, 8/day
+Spec Att: channel energy (7d6, DC 28, 8/day)
 Melee: bite +23 (4d10+18/19-20 plus 4d6 cold and magic drain)
 Reach: 15
 Space: 15

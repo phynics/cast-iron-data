@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+9"
 will = "+3"
 melee = "swarm +7 (2d6-2 plus bleed)"
-special_attacks = "dazzle"
+special_attacks = "bleed (1)~dazzle~distraction (DC 15)"
 abilities = ["6", "19", "14", "2", "13", "11"]
 +++
 
@@ -65,12 +65,10 @@ Weaknesses: sonic
 
 ::: statblock
 Speed: 10 ft., fly 60 ft. (average)
-Bleed: 1
-Distraction: 15
 Melee: swarm +7 (2d6-2 plus bleed)
 Reach: 0
 Space: 10
-Spec Att: dazzle
+Spec Att: bleed (1), dazzle, distraction (DC 15)
 :::
 
 ### Statistics

@@ -24,6 +24,7 @@ fortitude = "+14"
 reflex = "+13"
 will = "+8"
 melee = "bite +17 (4d10+15/19-20 plus grab)"
+special_attacks = "swallow whole (2d6+15 damage, AC 17, 11 hp)"
 abilities = ["30", "15", "17", "1", "12", "10"]
 +++
 
@@ -36,7 +37,7 @@ Type: animal
 blindsense: 30
 Size: gargantuan
 Initiative: +6
-Keen Scent: present
+Senses: Blindsense 30 ft., Keen scent
 Alignment: Neutral
 Perception: +25
 Subtype: Aquatic
@@ -63,7 +64,7 @@ Speed: swim 60 ft.
 Melee: bite +17 (4d10+15/19-20 plus [grab](ref/umr/grab))
 Reach: 20
 Space: 20
-Swallow: 2d6+15 damage, AC 17, 11 hp
+Spec Att: swallow whole (2d6+15 damage, AC 17, 11 hp)
 :::
 
 ### Statistics

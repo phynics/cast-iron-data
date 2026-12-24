@@ -56,8 +56,7 @@ Ref: +0
 Will: +1
 Defensive abilities: [hardness](ref/umr/hardness) 5
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
-Weaknesses: fall to pieces, vulnerable to critical hits
+Weaknesses: fall to pieces, vulnerable to critical hits, vulnerable to electricity
 :::
 
 ### Offense

@@ -218,11 +218,10 @@ Immune: disease, [ooze traits](ref/umr/ooze-traits)
 
 ::: statblock
 Speed: 20 ft., climb 10 ft., swim 10 ft.
-Engulf: DC 22, 6d6 acid plus disease
 Melee: slam +13 (1d12+12 plus 1d6 acid and disease)
 Reach: 10
 Space: 10
-Spec Att: disease
+Spec Att: disease, engulf (DC 22, 6d6 acid plus disease)
 :::
 
 ### Statistics

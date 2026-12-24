@@ -24,7 +24,7 @@ fortitude = "+24"
 reflex = "+17"
 will = "+25"
 melee = "bite +38 (4d6+19/19-20), 2 claws +37 (2d8+13/19-20), tail slap +35 (2d8+19), 2 wings +35 (2d6+6)"
-special_attacks = "crush~decaying breath~entombing crush~inexorable attacks~lingering rot~rotting breath (1d6 negative levels)~tail sweep"
+special_attacks = "breath weapon (60-ft. cone, 20d10 negative energy, Reflex DC 32 half)~crush~decaying breath~entombing crush~inexorable attacks~lingering rot~rotting breath (1d6 negative levels)~tail sweep"
 special_qualities = "compression, planar infusion (300 ft.)"
 abilities = ["37", "8", "27", "24", "29", "24"]
 +++
@@ -65,12 +65,11 @@ Sr: 32
 
 ::: statblock
 Speed: 60 ft., fly 250 ft. (clumsy)
-Br Weap: 60-ft. cone, 20d10 negative energy, Reflex DC 32 half
 Melee: bite +38 (4d6+19/19-20), 2 claws +37 (2d8+13/19-20), tail slap +35 (2d8+19), 2 wings +35 (2d6+6)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: crush, decaying breath, entombing crush, inexorable attacks, lingering rot, rotting breath (1d6 negative levels), tail sweep
+Spec Att: breath weapon (60-ft. cone, 20d10 negative energy, Reflex DC 32 half), crush, decaying breath, entombing crush, inexorable attacks, lingering rot, rotting breath (1d6 negative levels), tail sweep
 :::
 
 ::: statblock

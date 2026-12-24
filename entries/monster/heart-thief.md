@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+7"
 will = "+12"
 melee = "2 claws +17 (1d8+6/19-20 plus grab), gore +17 (2d6+6)"
-special_attacks = "disemboweling critical~harvest heart"
+special_attacks = "disemboweling critical~harvest heart~rend (2 claws, 2d6+6)"
 abilities = ["23", "16", "19", "17", "18", "20"]
 +++
 
@@ -66,9 +66,8 @@ Sr: 20
 Speed: 40 ft., climb 20 ft.
 Melee: 2 claws +17 (1d8+6/19-20 plus [grab](ref/umr/grab)), gore +17 (2d6+6)
 Reach: 10
-Rend: 2 claws, 2d6+6
 Space: 10
-Spec Att: disemboweling critical, harvest heart
+Spec Att: disemboweling critical, harvest heart, rend (2 claws, 2d6+6)
 :::
 
 ::: statblock

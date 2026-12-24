@@ -26,7 +26,7 @@ fortitude = "+5"
 reflex = "+10"
 will = "+6"
 melee = "2 claws +20 (2d6+6/19-20 plus grab), sting +20 (1d10+6 plus poison)"
-special_attacks = "behead"
+special_attacks = "behead~constrict (2d6+9)"
 abilities = ["22", "16", "-", "5", "13", "12"]
 +++
 
@@ -66,11 +66,10 @@ Sr: 20
 
 ::: statblock
 Speed: 40 ft., climb 40 ft.
-Constrict: 2d6+9
 Melee: 2 claws +20 (2d6+6/19-20 plus [grab](ref/umr/grab)), sting +20 (1d10+6 plus poison)
 Reach: 10
 Space: 10
-Spec Att: behead
+Spec Att: behead, constrict (2d6+9)
 :::
 
 ### Statistics

@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+2"
 will = "+7"
 melee = "bite +6 (1d6+3 plus grab), sting +6 (1d4+3 plus red plague)"
-special_attacks = "gnaw into flesh (2d6+6 and 2 Str damage)~infest flesh"
+special_attacks = "gnaw into flesh (2d6+6 and 2 Str damage)~grab (Huge)~infest flesh"
 abilities = ["16", "12", "17", "4", "13", "7"]
 +++
 
@@ -61,9 +61,8 @@ Immune: disease
 
 ::: statblock
 Speed: 20 ft., fly 30 ft. (good)
-Grab: Huge
 Melee: bite +6 (1d6+3 plus grab), sting +6 (1d4+3 plus red plague)
-Spec Att: gnaw into flesh (2d6+6 and 2 Str damage), infest flesh
+Spec Att: gnaw into flesh (2d6+6 and 2 Str damage), grab (Huge), infest flesh
 :::
 
 ### Statistics

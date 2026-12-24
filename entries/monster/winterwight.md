@@ -19,11 +19,12 @@ subtypes = ["cold"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "32/16/26"
-hp = "270~20d8+180"
+hp = "270 (20d8+180); fast healing 10"
 fortitude = "+15"
 reflex = "+14"
 will = "+16"
 melee = "bite +30 (2d8+15 plus blightfire), 2 claws +30 (2d6+15 plus blightfire)"
+special_attacks = "rend (2 claws 2d8+22)"
 abilities = ["40", "23", "-", "11", "18", "29"]
 +++
 
@@ -50,16 +51,15 @@ Armor class: 32
 Touch: 16
 Flat-footed: 26
 AC modifiers: +6 Dex, +16 natural
-Hit points: 270 (20d8+180)
+Hit points: 270 (20d8+180); [fast healing](ref/umr/fast-healing) 10
 Fort: +15
 Ref: +14
 Will: +16
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 15/bludgeoning and good
-Fh: 10
 Immune: cold, [undead traits](ref/umr/undead-traits)
 Sr: 28
-Vulner: fire
+Weaknesses: vulnerability to fire
 :::
 
 ### Offense
@@ -67,7 +67,7 @@ Vulner: fire
 ::: statblock
 Speed: 30 ft.
 Melee: bite +30 (2d8+15 plus blightfire), 2 claws +30 (2d6+15 plus blightfire)
-Rend: 2 claws 2d8+22
+Spec Att: rend (2 claws 2d8+22)
 :::
 
 ::: statblock

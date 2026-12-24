@@ -18,7 +18,7 @@ subtypes = ["devil", "evil", "extraplanar", "lawful"]
 size = "large"
 alignment = "lawful evil"
 ac = "48/40/37"
-hp = "752~35d10+560"
+hp = "752 (35d10+560); regeneration 30 (deific or mythic)"
 fortitude = "+31"
 reflex = "+33"
 will = "+37; +8 vs. mind-affecting effects"
@@ -51,14 +51,13 @@ Armor class: 48
 Touch: 40
 Flat-footed: 37
 AC modifiers: +4 deflection, +10 Dex, +1 dodge, +8 natural, +16 profane, -1 size
-Hit points: 752 (35d10+560)
+Hit points: 752 (35d10+560); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +31
 Ref: +33
 Will: +37; +8 vs. mind-affecting effects
 Defensive abilities: ashen essence, _[freedom of movement](ref/spell/freedom-of-movement)_, infernal resurrection, _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, bleed, blindness, blood drain, charm, compulsion, critical hits, dazzled, deafness, death effects, energy drain, fire, petrification, poison, precision damage
-Regen: 30 (deific or mythic)
 Resist: acid 30, cold 30
 Sr: 41
 :::

@@ -18,7 +18,7 @@ subtypes = ["devil", "evil", "extraplanar", "lawful", "shapechanger"]
 size = "medium"
 alignment = "lawful evil"
 ac = "46/35/37"
-hp = "676~33d10+495"
+hp = "676 (33d10+495); regeneration 30 (deific or mythic)"
 fortitude = "+37"
 reflex = "+23"
 will = "+31; +8 vs. mind-affecting effects"
@@ -51,14 +51,13 @@ Armor class: 46
 Touch: 35
 Flat-footed: 37
 AC modifiers: +4 deflection, +8 Dex, +1 dodge, +11 natural, +12 profane
-Hit points: 676 (33d10+495)
+Hit points: 676 (33d10+495); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +37
 Ref: +23
 Will: +31; +8 vs. mind-affecting effects
 Defensive abilities: amorphous anatomy, infernal resurrection, _[mind blank](ref/spell/mind-blank)_, reflexive shapeshifter
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm, compulsion, death effects, energy drain, fire, petrification, poison, polymorph effects
-Regen: 30 (deific or mythic)
 Resist: acid 30, cold 30
 Sr: 39
 :::

@@ -27,6 +27,7 @@ fortitude = "+10"
 reflex = "+6"
 will = "+4"
 melee = "bite +9 (2d8+10 plus bleed)"
+special_attacks = "bleed (1d6)"
 abilities = ["25", "14", "19", "1", "16", "4"]
 +++
 
@@ -39,10 +40,9 @@ Type: animal
 blindsense: 30
 Size: huge
 Initiative: +6
-Keen Scent: present
 Alignment: Neutral
 Perception: +11
-Senses: Low-light vision
+Senses: Blindsense 30 ft., Keen scent, Low-light vision
 Subtype: Aquatic
 Experience points: 1,200
 :::
@@ -64,7 +64,7 @@ Will: +4
 
 ::: statblock
 Speed: swim 60 ft.
-Bleed: 1d6
+Spec Att: bleed (1d6)
 Melee: bite +9 (2d8+10 plus bleed)
 Reach: 10
 Space: 15

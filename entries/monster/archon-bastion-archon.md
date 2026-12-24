@@ -19,7 +19,7 @@ subtypes = ["archon", "extraplanar", "good", "lawful"]
 size = "huge"
 alignment = "lawful good"
 ac = "36/14/30"
-hp = "350~20d10+240"
+hp = "350 (20d10+240); fast healing 5"
 fortitude = "+24"
 reflex = "+14"
 will = "+19; +4 vs. poison"
@@ -52,13 +52,12 @@ Armor class: 36
 Touch: 14
 Flat-footed: 30
 AC modifiers: +6 Dex, +22 natural, -2 size
-Hit points: 350 (20d10+240)
+Hit points: 350 (20d10+240); [fast healing](ref/umr/fast-healing) 5
 Fort: +24
 Ref: +14
 Will: +19; +4 vs. poison
 Defensive abilities: all-around vision, entrench
 Dr: 15/bludgeoning and evil
-Fh: 5
 Immune: electricity, blindness, petrification
 Sr: 31
 :::
@@ -66,10 +65,9 @@ Sr: 31
 ### Offense
 
 ::: statblock
-Speed: 40 ft.
+Speed: 40 ft.; _[air walk](ref/spell/air-walk)_
 Melee: 4 slams +30 (4d6+12/19-20)
 Reach: 15
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 15
 Spec Att: holy beam, rending beam, smite evil
 :::

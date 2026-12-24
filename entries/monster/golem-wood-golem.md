@@ -53,7 +53,7 @@ Ref: +5
 Will: +5
 Dr: 5/adamantine
 Immune: [construct traits](ref/umr/construct-traits), magic
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense

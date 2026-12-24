@@ -24,7 +24,7 @@ fortitude = "+14"
 reflex = "+12"
 will = "+8"
 melee = "bite +21 (3d6+8/19-20 plus grab), tail slap +15 (2d6+4 plus grab)"
-special_attacks = "endless coils"
+special_attacks = "constrict (2d6+12)~endless coils"
 special_qualities = "eldritch gizzard, wave rider"
 abilities = ["26", "16", "21", "17", "14", "17"]
 +++
@@ -61,11 +61,10 @@ Sr: 21 (in water only)
 
 ::: statblock
 Speed: 20 ft., swim 80 ft.
-Constrict: 2d6+12
 Melee: bite +21 (3d6+8/19-20 plus [grab](ref/umr/grab)), tail slap +15 (2d6+4 plus grab)
 Reach: 15
 Space: 15
-Spec Att: endless coils
+Spec Att: constrict (2d6+12), endless coils
 :::
 
 ::: statblock

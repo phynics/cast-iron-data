@@ -17,13 +17,13 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "neutral"
 ac = "30/12/27"
-hp = "240~10d8+10d10+140~20"
+hp = "240 (20 HD; 10d8+10d10+140)"
 fortitude = "+19"
 reflex = "+14"
 will = "+21; +2 vs. gaze attacks and figment and pattern illusions"
 melee = "+1 spear +23/+18/+13/+8 (2d6+10/×3), 2 claws +21 (1d6+3 plus grab), sting +21 (1d6+3 plus poison)"
 ranged = "mwk sling +19/+14/+9/+4 (1d4+6) or +1 spear +19 (2d6+10/×3)"
-special_attacks = "poison (DC 27)~wild shape 4/day"
+special_attacks = "constrict (1d6+5)~poison (DC 27)~wild shape 4/day"
 special_qualities = "desert endurance, desert native +5, nature bond (Ruins domain), nature sense, sandwalker, scorpion empathy +20, shaded vision, undersized weapons, wild empathy +13"
 abilities = ["22", "14", "25", "12", "20", "16"]
 +++
@@ -51,7 +51,7 @@ Armor class: 30
 Touch: 12
 Flat-footed: 27
 AC modifiers: +8 armor, +2 Dex, +1 dodge, +10 natural, -1 size
-Hit points: 240 (10d8+10d10+140\~20)
+Hit points: 240 (20 HD; 10d8+10d10+140)
 Fort: +19
 Ref: +14
 Will: +21; +2 vs. gaze attacks and figment and pattern illusions
@@ -62,12 +62,11 @@ Immune: blinding and dazzling effects
 
 ::: statblock
 Speed: 35 ft.
-Constrict: 1d6+5
 Melee: +1 spear +23/+18/+13/+8 (2d6+10/×3), 2 claws +21 (1d6+3 plus [grab](ref/umr/grab)), sting +21 (1d6+3 plus poison)
 Ranged: mwk sling +19/+14/+9/+4 (1d4+6) or +1 spear +19 (2d6+10/×3)
 Reach: 10
 Space: 10
-Spec Att: poison (DC 27), wild shape 4/day
+Spec Att: constrict (1d6+5), poison (DC 27), wild shape 4/day
 :::
 
 ::: statblock

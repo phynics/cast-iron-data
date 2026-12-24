@@ -19,7 +19,7 @@ subtypes = ["giant"]
 size = "large"
 alignment = "neutral evil"
 ac = "29/14/25"
-hp = "210~10d8+10d10+110~20"
+hp = "210 (20 HD; 10d8+10d10+110)"
 fortitude = "+19"
 reflex = "+11"
 will = "+8; +3 vs. fear"
@@ -54,12 +54,11 @@ Armor class: 29
 Touch: 14
 Flat-footed: 25
 AC modifiers: +6 armor, +1 deflection, +3 Dex, +1 dodge, +9 natural, -1 size
-Hit points: 210 (10d8+10d10+110\~20)
+Hit points: 210 (20 HD; 10d8+10d10+110)
 Fort: +19
 Ref: +11
 Will: +8; +3 vs. fear
-Defensive abilities: bravery +3
-Ferocity: present
+Defensive abilities: bravery +3, ferocity
 :::
 
 ### Offense

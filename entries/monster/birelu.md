@@ -24,7 +24,7 @@ fortitude = "+11"
 reflex = "+14"
 will = "+7"
 melee = "gore +19 (1d8 plus 2d6 force), 2 claws +19 (1d6 plus 2d6 force)"
-special_attacks = "force of nature~spirit walk"
+special_attacks = "force of nature~powerful charge (gore, 2d8 plus 4d6 force)~spirit walk"
 abilities = ["-", "23", "16", "10", "13", "19"]
 +++
 
@@ -56,7 +56,7 @@ Fort: +11
 Ref: +14
 Will: +7
 Dr: 10/cold iron
-Incorporeal: present
+Defensive abilities: incorporeal
 Sr: 21
 :::
 
@@ -65,8 +65,7 @@ Sr: 21
 ::: statblock
 Speed: fly 50 ft. (perfect)
 Melee: gore +19 (1d8 plus 2d6 force), 2 claws +19 (1d6 plus 2d6 force)
-Pow Ch: gore, 2d8 plus 4d6 force
-Spec Att: force of nature, spirit walk
+Spec Att: force of nature, powerful charge (gore, 2d8 plus 4d6 force), spirit walk
 :::
 
 ::: statblock

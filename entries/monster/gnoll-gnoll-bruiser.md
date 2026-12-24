@@ -19,12 +19,13 @@ subtypes = ["gnoll"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "14/13/11"
-hp = "27~3d8+1d10+9~4"
+hp = "27 (4 HD; 3d8+1d10+9)"
 fortitude = "+7"
 reflex = "+4"
 will = "+1"
 melee = "greatclub +6 (1d10+6)"
 ranged = "javelin +4 (1d6+4)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "trapfinding +1"
 abilities = ["19", "14", "15", "6", "12", "8"]
 +++
@@ -50,7 +51,7 @@ Armor class: 14
 Touch: 13
 Flat-footed: 11
 AC modifiers: +2 Dex, +1 dodge, +1 natural
-Hit points: 27 (3d8+1d10+9\~4)
+Hit points: 27 (4 HD; 3d8+1d10+9)
 Fort: +7
 Ref: +4
 Will: +1
@@ -62,7 +63,7 @@ Will: +1
 Speed: 30 ft.
 Melee: greatclub +6 (1d10+6)
 Ranged: javelin +4 (1d6+4)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ### Tactics

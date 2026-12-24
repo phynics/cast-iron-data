@@ -57,7 +57,7 @@ Fort: +16
 Ref: +15
 Will: +21
 Immune: death effects
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense

@@ -24,6 +24,7 @@ fortitude = "+8"
 reflex = "+5"
 will = "+1"
 melee = "bite +11 (2d6+6 plus 2d6 acid)"
+special_attacks = "breath weapon (30-ft. line, 6d4 acid damage, Reflex DC 16 half, usable every 1d4 rounds)"
 abilities = ["18", "11", "16", "6", "9", "7"]
 +++
 
@@ -61,7 +62,7 @@ Immune: acid
 
 ::: statblock
 Speed: 20 ft., burrow 60 ft.
-Br Weap: 30-ft. line, 6d4 acid damage, Reflex DC 16 half, usable every 1d4 rounds
+Spec Att: breath weapon (30-ft. line, 6d4 acid damage, Reflex DC 16 half, usable every 1d4 rounds)
 Melee: bite +11 (2d6+6 plus 2d6 acid)
 Reach: 10
 Space: 10

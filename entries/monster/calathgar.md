@@ -55,7 +55,7 @@ Ref: +6
 Will: +4
 Defensive abilities: cold healing
 Immune: cold, [plant traits](ref/umr/plant-traits)
-Vulner: fire
+Weaknesses: fire vulnerability
 :::
 
 ### Offense

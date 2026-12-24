@@ -18,7 +18,7 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "neutral evil"
 ac = "37/19/27"
-hp = "396~24d10+264"
+hp = "396 (24d10+264); fast healing 15"
 fortitude = "+19"
 reflex = "+23"
 will = "+20"
@@ -50,13 +50,12 @@ Armor class: 37
 Touch: 19
 Flat-footed: 27
 AC modifiers: +9 Dex, +1 dodge, +18 natural, -1 size
-Hit points: 396 (24d10+264)
+Hit points: 396 (24d10+264); [fast healing](ref/umr/fast-healing) 15
 Fort: +19
 Ref: +23
 Will: +20
 Defensive abilities: limited immortality
 Dr: 15/epic and good
-Fh: 15
 Immune: ability damage, ability drain, aging, cold, death effects, disease, energy drain, fear effects, paralysis
 Sr: 32
 :::
@@ -64,11 +63,10 @@ Sr: 32
 ### Offense
 
 ::: statblock
-Speed: 60 ft.
+Speed: 60 ft.; _[air walk](ref/spell/air-walk)_
 Melee: +3 spiked chain +39/+34/+29/+24 (2d6+16/19-20 plus [grab](ref/umr/grab)), claw +31 (1d10+6 plus grab), gore +31 (2d8+6) or 2 claws +36 (1d10+13), gore +36 (2d8+13)
 Reach: 10
 Reach P: 20 ft. with chain
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 10
 Spec Att: capture, punish the naughty, regression
 :::

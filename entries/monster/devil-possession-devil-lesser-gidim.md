@@ -58,7 +58,7 @@ Fort: +8
 Ref: +10
 Will: +7
 Dr: 5/good
-Incorporeal: present
+Defensive abilities: incorporeal
 Resist: acid 10, cold 10
 Sr: 17
 Weaknesses: sunlight weakness

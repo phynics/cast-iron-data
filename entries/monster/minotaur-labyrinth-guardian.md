@@ -18,13 +18,13 @@ subtypes = ["augmented monstrous humanoid"]
 size = "large"
 alignment = "chaotic evil"
 ac = "29/10/28"
-hp = "60~6d8+1d10+28~7"
+hp = "60 (7 HD; 6d8+1d10+28)"
 fortitude = "+4"
 reflex = "+8"
 will = "+9"
 melee = "+1 bastard sword +15/+10 (2d8+8/19-20 plus 1d6 fire), slam +8 (1d6+3), gore +8 (1d6+3)"
 ranged = "mwk heavy crossbow +8 (2d8/19-20 plus 1d6 fire)"
-special_attacks = "channel destruction~devastating blast (4d6 fire, DC 16)~undead mastery (DC 16)"
+special_attacks = "channel destruction~devastating blast (4d6 fire, DC 16)~powerful charge (gore, 2d6+10)~undead mastery (DC 16)"
 special_qualities = "phantom mount, ruinous revivification"
 abilities = ["25", "12", "-", "14", "18", "16"]
 +++
@@ -54,12 +54,11 @@ Armor class: 29
 Touch: 10
 Flat-footed: 28
 AC modifiers: +10 armor, +1 Dex, +9 natural, -1 size
-Hit points: 60 (6d8+1d10+28\~7)
+Hit points: 60 (7 HD; 6d8+1d10+28)
 Fort: +4
 Ref: +8
 Will: +9
-Chan Res: +4
-Defensive abilities: natural cunning, rejuvenation
+Defensive abilities: channel resistance +4, natural cunning, rejuvenation
 Dr: 10/magic
 Immune: [undead traits](ref/umr/undead-traits)
 Sr: 19
@@ -70,11 +69,10 @@ Sr: 19
 ::: statblock
 Speed: 20 ft.
 Melee: +1 bastard sword +15/+10 (2d8+8/19-20 plus 1d6 fire), slam +8 (1d6+3), gore +8 (1d6+3)
-Pow Ch: gore, 2d6+10
 Ranged: mwk heavy crossbow +8 (2d8/19-20 plus 1d6 fire)
 Reach: 10
 Space: 10
-Spec Att: channel destruction, devastating blast (4d6 fire, DC 16), undead mastery (DC 16)
+Spec Att: channel destruction, devastating blast (4d6 fire, DC 16), powerful charge (gore, 2d6+10), undead mastery (DC 16)
 :::
 
 ### Statistics

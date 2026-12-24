@@ -54,7 +54,7 @@ Hit points: 85 (9d10+36)
 Fort: +10
 Ref: +10
 Will: +7
-Amorph: present
+Defensive abilities: amorphous
 Dr: 10/good or silver
 Immune: acid, death effects, disease, poison
 Resist: cold 10, electricity 10, fire 10

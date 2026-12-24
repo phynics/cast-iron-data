@@ -21,7 +21,7 @@ subtypes = ["extraplanar", "herald", "psychopomp", "shapechanger"]
 size = "medium"
 alignment = "neutral"
 ac = "31/23/27"
-hp = "199~19d10+95"
+hp = "199 (19d10+95); fast healing 5"
 fortitude = "+15"
 reflex = "+20"
 will = "+22"
@@ -55,12 +55,11 @@ Armor class: 31
 Touch: 23
 Flat-footed: 27
 AC modifiers: +4 deflection, +3 Dex, +1 dodge, +5 insight, +8 natural
-Hit points: 199 (19d10+95)
+Hit points: 199 (19d10+95); [fast healing](ref/umr/fast-healing) 5
 Fort: +15
 Ref: +20
 Will: +22
 Dr: 10/adamantine
-Fh: 5
 Immune: death effects, disease, electricity, mental control, poison, possession
 Resist: cold 10, fire 10
 Sr: 26

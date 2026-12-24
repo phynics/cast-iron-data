@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "-1"
 will = "-5"
 melee = "sting +2 (1d2 plus attach and memory lapse)"
-special_attacks = "memory lapse~siphon vitality"
+special_attacks = "attach~memory lapse~siphon vitality"
 special_qualities = "adaptive attachment, freeze (strip of flesh)"
 abilities = ["10", "9", "20", "-", "1", "1"]
 +++
@@ -60,11 +60,10 @@ Immune: [ooze traits](ref/umr/ooze-traits)
 
 ::: statblock
 Speed: 20 ft., climb 20 ft.
-Attach: present
 Melee: sting +2 (1d2 plus attach and memory lapse)
 Reach: 0
 Space: 2-1/2
-Spec Att: memory lapse, siphon vitality
+Spec Att: attach, memory lapse, siphon vitality
 :::
 
 ### Statistics

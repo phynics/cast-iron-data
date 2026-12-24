@@ -24,7 +24,7 @@ reflex = "+10"
 will = "+16"
 melee = "battleaxe +23/+18/+13 (3d6+15/19-20/×3) or 2 slams +23 (1d8+10 plus curse of frozen flesh)"
 ranged = "rock +16 (2d6+10)"
-special_attacks = "curse of frozen flesh~lingering curses"
+special_attacks = "curse of frozen flesh~lingering curses~rock throwing (120 ft.)"
 abilities = ["31", "14", "-", "12", "19", "19"]
 +++
 
@@ -53,7 +53,7 @@ Hit points: 190 (20d8+100)
 Fort: +10
 Ref: +10
 Will: +16
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Defensive abilities:
 Dr: 5/-
 Immune: cold, [undead traits](ref/umr/undead-traits)
@@ -67,9 +67,8 @@ Speed: 30 ft., (40 ft. without armor)
 Melee: battleaxe +23/+18/+13 (3d6+15/19-20/×3) or 2 slams +23 (1d8+10 plus curse of frozen flesh)
 Ranged: rock +16 (2d6+10)
 Reach: 15
-Rock Th: 120 ft.
 Space: 15
-Spec Att: curse of frozen flesh, lingering curses
+Spec Att: curse of frozen flesh, lingering curses, rock throwing (120 ft.)
 :::
 
 ::: statblock

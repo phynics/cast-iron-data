@@ -23,7 +23,7 @@ fortitude = "+15"
 reflex = "+19"
 will = "+9"
 melee = "bite +25 (1d6+4 plus siphon), 2 slams +25 (1d4+4)"
-special_attacks = "droning wings~siphon"
+special_attacks = "droning wings~siphon~sneak attack +4d6"
 abilities = ["19", "28", "20", "17", "18", "23"]
 +++
 
@@ -64,8 +64,7 @@ Sr: 23
 ::: statblock
 Speed: 30 ft., fly 60 ft. (good)
 Melee: bite +25 (1d6+4 plus siphon), 2 slams +25 (1d4+4)
-Sneak: +4d6
-Spec Att: droning wings, siphon
+Spec Att: droning wings, siphon, sneak attack +4d6
 :::
 
 ::: statblock

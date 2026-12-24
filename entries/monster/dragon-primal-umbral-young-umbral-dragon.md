@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+8"
 will = "+10"
 melee = "bite +15 (2d6+7/19-20), 2 claws +15 (1d8+5), 2 wings +13 (1d6+2), tail slap +13 (1d8+7)"
+special_attacks = "breath weapon (40-ft. cone, 6d8 neg. energy, DC 18)"
 special_qualities = "ghost bane, umbral scion"
 abilities = ["21", "12", "17", "16", "17", "16"]
 +++
@@ -61,7 +62,7 @@ Immune: cold, death effects, energy drain, paralysis, sleep
 
 ::: statblock
 Speed: 40 ft., fly 200 ft. (poor)
-Br Weap: 40-ft. cone, 6d8 neg. energy, DC 18
+Spec Att: breath weapon (40-ft. cone, 6d8 neg. energy, DC 18)
 Melee: bite +15 (2d6+7/19-20), 2 claws +15 (1d8+5), 2 wings +13 (1d6+2), tail slap +13 (1d8+7)
 Reach: 5
 Reach P: 10 ft. with bite

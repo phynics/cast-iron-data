@@ -19,12 +19,12 @@ subtypes = ["evil", "extraplanar"]
 size = "large"
 alignment = "neutral evil"
 ac = "43/23/33"
-hp = "555~30d10+390"
+hp = "555 (30d10+390); fast healing 20"
 fortitude = "+27"
 reflex = "+30"
 will = "+28"
 melee = "bite +39 (6d10+10/19-20 plus energy drain), 2 hooves +39 (8d8+15/19-20 plus energy drain)"
-special_attacks = "apocalyptic breath weapon~crushing hooves"
+special_attacks = "apocalyptic breath weapon~crushing hooves~trample (4d10+15 plus energy drain, DC 32)"
 special_qualities = "favor of the four"
 abilities = ["30", "28", "36", "13", "21", "25"]
 +++
@@ -51,13 +51,12 @@ Armor class: 43
 Touch: 23
 Flat-footed: 33
 AC modifiers: +4 deflection, +9 Dex, +1 dodge, +20 natural, -1 size
-Hit points: 555 (30d10+390)
+Hit points: 555 (30d10+390); [fast healing](ref/umr/fast-healing) 20
 Fort: +27
 Ref: +30
 Will: +28
 Defensive abilities: unyielding to oblivion
 Dr: 15/epic and good
-Fh: 20
 Immune: ability damage, ability drain, acid, death effects, disease, energy drain, negative levels, poison
 Resist: cold 30, electricity 30, fire 30
 Sr: 36
@@ -66,13 +65,11 @@ Sr: 36
 ### Offense
 
 ::: statblock
-Speed: 90 ft.
+Speed: 90 ft.; _[air walk](ref/spell/air-walk)_
 Melee: bite +39 (6d10+10/19-20 plus energy drain), 2 hooves +39 (8d8+15/19-20 plus energy drain)
 Reach: 10
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 10
-Spec Att: apocalyptic breath weapon, crushing hooves
-Trample: 4d10+15 plus energy drain, DC 32
+Spec Att: apocalyptic breath weapon, crushing hooves, trample (4d10+15 plus energy drain, DC 32)
 :::
 
 ::: statblock

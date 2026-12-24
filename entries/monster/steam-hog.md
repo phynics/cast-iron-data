@@ -23,7 +23,7 @@ fortitude = "+10"
 reflex = "+6"
 will = "+6"
 melee = "gore +14 (2d6+7 plus 1d6 fire), 2 hooves +9 (1d8+3)"
-special_attacks = "steam cloud"
+special_attacks = "steam cloud~trample (1d8+10, DC 21)"
 abilities = ["24", "11", "18", "1", "12", "9"]
 +++
 
@@ -53,7 +53,7 @@ Fort: +10
 Ref: +6
 Will: +6
 Dr: 2/-
-Ferocity: present
+Defensive abilities: ferocity
 Resist: fire 15
 :::
 
@@ -64,8 +64,7 @@ Speed: 30 ft., burrow 10 ft.
 Melee: gore +14 (2d6+7 plus 1d6 fire), 2 hooves +9 (1d8+3)
 Reach: 10
 Space: 15
-Spec Att: steam cloud
-Trample: 1d8+10, DC 21
+Spec Att: steam cloud, trample (1d8+10, DC 21)
 :::
 
 ### Statistics

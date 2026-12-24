@@ -25,6 +25,7 @@ reflex = "+5"
 will = "+2"
 melee = "dagger +3 (1d4+1/19-20), bite -2 (1d3)"
 ranged = "short bow +3 (1d6/×3)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "gifted linguist, swordtrained, trapfinding"
 abilities = ["12", "17", "12", "10", "15", "8"]
 +++
@@ -64,7 +65,7 @@ Will: +2
 Speed: 30 ft.
 Melee: dagger +3 (1d4+1/19-20), bite -2 (1d3)
 Ranged: short bow +3 (1d6/×3)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ### Statistics

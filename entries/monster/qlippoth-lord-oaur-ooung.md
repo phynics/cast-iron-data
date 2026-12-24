@@ -18,12 +18,12 @@ subtypes = ["aquatic", "chaotic", "evil", "extraplanar", "qlippoth"]
 size = "colossal"
 alignment = "chaotic evil"
 ac = "40/14/32"
-hp = "481~26d10+338"
+hp = "481 (26d10+338); regeneration 15 (lawful)"
 fortitude = "+32"
 reflex = "+27"
 will = "+18"
 melee = "slam +35 (6d6+17/19-20 plus poison), 6 tentacles +30 (2d8+8/19-20 plus grab and poison)"
-special_attacks = "blisterwomb~create spawn~horrific appearance (DC 29)"
+special_attacks = "blisterwomb~constrict (2d8+17 plus poison)~create spawn~horrific appearance (DC 29)"
 special_qualities = "amphibious, compression, massive, swarm mastery"
 abilities = ["44", "27", "36", "21", "23", "22"]
 +++
@@ -51,14 +51,13 @@ Armor class: 40
 Touch: 14
 Flat-footed: 32
 AC modifiers: +4 deflection, +8 Dex, +26 natural, -8 size
-Hit points: 481 (26d10+338)
+Hit points: 481 (26d10+338); [regeneration](ref/umr/regeneration) 15 (lawful)
 Fort: +32
 Ref: +27
 Will: +18
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, reactive swarms
 Dr: 15/cold iron and lawful
 Immune: cold, death effects, mind-affecting effects, poison
-Regen: 15 (lawful)
 Resist: cid 30, electricity 30, fire 30
 Sr: 34
 :::
@@ -67,12 +66,11 @@ Sr: 34
 
 ::: statblock
 Speed: 20 ft., swim 80 ft., fly 60 ft. (good)
-Constrict: 2d8+17 plus poison
 Melee: slam +35 (6d6+17/19-20 plus poison), 6 tentacles +30 (2d8+8/19-20 plus [grab](ref/umr/grab) and poison)
 Reach: 60
 Reach P: plus prodigious reach
 Space: 60
-Spec Att: blisterwomb, create spawn, horrific appearance (DC 29)
+Spec Att: blisterwomb, constrict (2d8+17 plus poison), create spawn, horrific appearance (DC 29)
 :::
 
 ::: statblock

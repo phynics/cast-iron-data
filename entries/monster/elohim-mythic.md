@@ -18,12 +18,12 @@ subtypes = ["extraplanar", "mythic"]
 size = "huge"
 alignment = "neutral"
 ac = "39/20/32"
-hp = "423~22d10+302"
+hp = "423 (22d10+302); regeneration 15 (epic weapons)"
 fortitude = "+26"
 reflex = "+13"
 will = "+24"
 melee = "2 claws +27 (2d8+7), 8 tentacles +22 (2d8+3 plus grab)"
-special_attacks = "mythic magic"
+special_attacks = "breath weapon (60-ft. cone, 20d8 electricity, Reflex DC 32 half, usable every 1d4 rounds)~constrict (2d8+10)~mythic magic~mythic power (6/day, surge +1d8)"
 special_qualities = "compression, create life, natural spellcasting, no breath, plantbringer"
 abilities = ["24", "22", "32", "25", "29", "25"]
 +++
@@ -54,14 +54,13 @@ Armor class: 39
 Touch: 20
 Flat-footed: 32
 AC modifiers: +6 Dex, +1 dodge, +5 insight, +19 natural, -2 size
-Hit points: 423 (22d10+302)
+Hit points: 423 (22d10+302); [regeneration](ref/umr/regeneration) 15 (epic weapons)
 Fort: +26
 Ref: +13
 Will: +24
 Dr: 15/epic
-Fortif: 50
+Defensive abilities: fortification (50%)
 Immune: electricity
-Regen: 15 (epic weapons)
 Resist: acid 30, cold 30, fire 30
 Sr: 34
 :::
@@ -70,13 +69,10 @@ Sr: 34
 
 ::: statblock
 Speed: 60 ft., swim 30 ft., fly 60 ft. (good)
-Br Weap: 60-ft. cone, 20d8 electricity, Reflex DC 32 half, usable every 1d4 rounds
-Constrict: 2d8+10
-M Power: 6/day, surge +1d8
 Melee: 2 claws +27 (2d8+7), 8 tentacles +22 (2d8+3 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: [mythic magic](ref/umr/mythic-magic)
+Spec Att: breath weapon (60-ft. cone, 20d8 electricity, Reflex DC 32 half, usable every 1d4 rounds), constrict (2d8+10), [mythic magic](ref/umr/mythic-magic), mythic power (6/day, surge +1d8)
 :::
 
 ::: statblock

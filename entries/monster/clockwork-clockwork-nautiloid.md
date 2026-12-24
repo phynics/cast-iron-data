@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+14"
 will = "+7"
 melee = "bite +30 (2d6+10), 4 tentacles +25 (1d8+5 plus grab)"
-special_attacks = "tenacious grappler"
+special_attacks = "constrict (1d8+5)~tenacious grappler"
 special_qualities = "enhanced senses, swift reactions, winding"
 abilities = ["31", "20", "-", "-", "11", "1"]
 +++
@@ -59,18 +59,17 @@ Will: +7
 Defensive abilities: deep dweller, reflective shell
 Dr: 10/adamantine and blugeoning
 Immune: cold, [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft., swim 40 ft.
-Constrict: 1d8+5
 Melee: bite +30 (2d6+10), 4 tentacles +25 (1d8+5 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: tenacious grappler
+Spec Att: constrict (1d8+5), tenacious grappler
 :::
 
 ### Statistics

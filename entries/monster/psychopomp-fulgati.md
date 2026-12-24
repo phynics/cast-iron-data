@@ -18,12 +18,13 @@ subtypes = ["extraplanar", "psychopomp"]
 size = "colossal"
 alignment = "neutral"
 ac = "32/5/29"
-hp = "312~25d10+175"
+hp = "312 (25d10+175); regeneration 10 (artifacts, epic, or mythic)"
 fortitude = "+21"
 reflex = "+11"
 will = "+20"
 melee = "gore +31 (3d6+14/19-20), 4 slams +31 (2d6+14)"
 ranged = "rock +29 (4d6+14)"
+special_attacks = "rend (2 slams, 2d8+21)~rock throwing (240 ft.)"
 special_qualities = "paramnesia, spirit touch"
 abilities = ["39", "16", "24", "7", "19", "16"]
 +++
@@ -52,14 +53,13 @@ Armor class: 32
 Touch: 5
 Flat-footed: 29
 AC modifiers: +3 Dex, +27 natural, -8 size
-Hit points: 312 (25d10+175)
+Hit points: 312 (25d10+175); [regeneration](ref/umr/regeneration) 10 (artifacts, epic, or mythic)
 Fort: +21
 Ref: +11
 Will: +20
 Defensive abilities: poisonous blood
 Dr: 10/adamantine
 Immune: cold, death effects, disease, electricity, poison
-Regen: 10 (artifacts, epic, or mythic)
 Resist: fire 15, sonic 15
 Sr: 29
 :::
@@ -67,13 +67,11 @@ Sr: 29
 ### Offense
 
 ::: statblock
-Speed: 50 ft., burrow 20 ft., climb 50 ft.
+Speed: 50 ft., burrow 20 ft., climb 50 ft.; _[air walk](ref/spell/air-walk)_
 Melee: gore +31 (3d6+14/19-20), 4 slams +31 (2d6+14)
 Ranged: rock +29 (4d6+14)
 Reach: 20
-Rend: 2 slams, 2d8+21
-Rock Th: 240 ft.
-Sp Extra: _[air walk](ref/spell/air-walk)_
+Spec Att: rend (2 slams, 2d8+21), rock throwing (240 ft.)
 Space: 30
 :::
 

@@ -26,7 +26,7 @@ fortitude = "+6"
 reflex = "+10"
 will = "+9"
 melee = "2 slams +15 (2d8+5 plus grab), tongue +10 melee touch (paralysis)"
-special_attacks = "create spawn"
+special_attacks = "create spawn~paralysis (1d4 minutes, DC 21)"
 abilities = ["21", "19", "-", "11", "10", "14"]
 +++
 
@@ -63,8 +63,7 @@ Immune: [undead traits](ref/umr/undead-traits)
 ::: statblock
 Speed: 30 ft.
 Melee: 2 slams +15 (2d8+5 plus [grab](ref/umr/grab)), tongue +10 melee touch (paralysis)
-Paralysis: 1d4 minutes, DC 21
-Spec Att: create spawn
+Spec Att: create spawn, paralysis (1d4 minutes, DC 21)
 :::
 
 ### Statistics

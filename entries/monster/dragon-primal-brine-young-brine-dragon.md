@@ -24,6 +24,7 @@ fortitude = "+8"
 reflex = "+7"
 will = "+7"
 melee = "bite +15 (1d8+10), 2 claws +15 (1d6+7), 2 wings +10 (1d4+3)"
+special_attacks = "breath weapon (60-ft. line, 6d6 acid, DC 16)"
 special_qualities = "water breathing"
 abilities = ["24", "13", "15", "15", "12", "13"]
 +++
@@ -61,7 +62,7 @@ Immune: acid, paralysis, sleep
 
 ::: statblock
 Speed: 60 ft., swim 60 ft., fly 150 ft. (average)
-Br Weap: 60-ft. line, 6d6 acid, DC 16
+Spec Att: breath weapon (60-ft. line, 6d6 acid, DC 16)
 Melee: bite +15 (1d8+10), 2 claws +15 (1d6+7), 2 wings +10 (1d4+3)
 :::
 

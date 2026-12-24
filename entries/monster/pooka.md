@@ -18,7 +18,7 @@ creature_type = "fey"
 size = "tiny"
 alignment = "chaotic neutral"
 ac = "16/15/13"
-hp = "18~4d6+4"
+hp = "18 (4d6+4); fast healing 2"
 fortitude = "+2"
 reflex = "+7"
 will = "+5"
@@ -49,12 +49,11 @@ Armor class: 16
 Touch: 15
 Flat-footed: 13
 AC modifiers: +3 Dex, +1 natural, +2 size
-Hit points: 18 (4d6+4)
+Hit points: 18 (4d6+4); [fast healing](ref/umr/fast-healing) 2
 Fort: +2
 Ref: +7
 Will: +5
 Dr: 5/cold iron or silver
-Fh: 2
 Sr: 13
 :::
 

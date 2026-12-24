@@ -24,7 +24,7 @@ fortitude = "+8"
 reflex = "+10"
 will = "+4"
 melee = "swarm (2d6 plus disease and distraction)"
-special_attacks = "disease~psychic spellcasting"
+special_attacks = "disease~distraction (DC 16)~psychic spellcasting"
 special_qualities = "hivemind nexus"
 abilities = ["2", "15", "14", "17", "13", "10"]
 +++
@@ -63,11 +63,10 @@ Defensive abilities: swarm traits
 
 ::: statblock
 Speed: 15 ft., climb 15 ft., swim 15 ft.
-Distraction: 16
 Melee: swarm (2d6 plus disease and distraction)
 Reach: 0
 Space: 10
-Spec Att: disease, psychic spellcasting
+Spec Att: disease, distraction (DC 16), psychic spellcasting
 :::
 
 ::: statblock

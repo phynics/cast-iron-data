@@ -24,6 +24,7 @@ fortitude = "+18"
 reflex = "+7"
 will = "+6"
 melee = "2 claws +16 (2d8+21 plus grab)"
+special_attacks = "constrict (2d8+21)"
 special_qualities = "powerful claws"
 abilities = ["38", "16", "28", "-", "14", "5"]
 +++
@@ -61,7 +62,7 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 30 ft., swim 40 ft.
-Constrict: 2d8+21
+Spec Att: constrict (2d8+21)
 Melee: 2 claws +16 (2d8+21 plus [grab](ref/umr/grab))
 Reach: 30
 Space: 30

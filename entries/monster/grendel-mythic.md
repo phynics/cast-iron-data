@@ -18,12 +18,12 @@ subtypes = ["mythic"]
 size = "large"
 alignment = "chaotic evil"
 ac = "34/13/30"
-hp = "340~20d10+230"
+hp = "340 (20d10+230); regeneration 10 (unarmed strikes or natural weapons)"
 fortitude = "+16"
 reflex = "+16"
 will = "+16"
 melee = "2 claws +32 (3d10+13/19-20 plus grab), bite +27 (4d8+6)"
-special_attacks = "brutal surge~gruesome dismemberment"
+special_attacks = "blood rage~brutal surge~gruesome dismemberment~mythic power (7/day, surge +1d10)"
 special_qualities = "display of strength"
 abilities = ["36", "19", "26", "9", "15", "8"]
 +++
@@ -54,27 +54,23 @@ Armor class: 34
 Touch: 13
 Flat-footed: 30
 AC modifiers: +4 Dex, +25 natural, -1 size
-Hit points: 340 (20d10+230)
+Hit points: 340 (20d10+230); [regeneration](ref/umr/regeneration) 10 (unarmed strikes or natural weapons)
 Fort: +16
 Ref: +16
 Will: +16
 Dr: 10/epic
-Ferocity: present
-Regen: 10 (unarmed strikes or natural weapons)
+Defensive abilities: ferocity, unstoppable
 Resist: acid 10, cold 10, fire 10
-Unstop: present
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft.
-Blood Rage: present
-M Power: 7/day, surge +1d10
 Melee: 2 claws +32 (3d10+13/19-20 plus [grab](ref/umr/grab)), bite +27 (4d8+6)
 Reach: 10
 Space: 10
-Spec Att: brutal surge, gruesome dismemberment
+Spec Att: blood rage, brutal surge, gruesome dismemberment, mythic power (7/day, surge +1d10)
 :::
 
 ### Statistics

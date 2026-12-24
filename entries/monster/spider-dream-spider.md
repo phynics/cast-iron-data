@@ -26,7 +26,7 @@ fortitude = "+3"
 reflex = "+2"
 will = "+1"
 melee = "bite +1 (1d4 plus poison)"
-special_attacks = "dream web~poison"
+special_attacks = "dream web~poison~web (+3 ranged, DC 11, 1 hp)"
 abilities = ["10", "15", "12", "-", "12", "11"]
 +++
 
@@ -62,8 +62,7 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 30 ft., climb 20 ft.
 Melee: bite +1 (1d4 plus poison)
-Spec Att: dream web, poison
-Web: +3 ranged, DC 11, 1 hp
+Spec Att: dream web, poison, web (+3 ranged, DC 11, 1 hp)
 :::
 
 ### Statistics

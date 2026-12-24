@@ -18,7 +18,7 @@ subtypes = ["devil", "evil", "extraplanar", "lawful"]
 size = "medium"
 alignment = "lawful evil"
 ac = "46/39/33"
-hp = "676~33d10+495"
+hp = "676 (33d10+495); regeneration 30 (deific or mythic)"
 fortitude = "+30"
 reflex = "+34"
 will = "+34; +8 vs. mind-affecting effects"
@@ -51,14 +51,13 @@ Armor class: 46
 Touch: 39
 Flat-footed: 33
 AC modifiers: +4 deflection, +12 Dex, +1 dodge, +7 natural, +12 profane
-Hit points: 676 (33d10+495)
+Hit points: 676 (33d10+495); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +30
 Ref: +34
 Will: +34; +8 vs. mind-affecting effects
 Defensive abilities: gleaming glory, infernal resurrection, _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, bleed, charm, compulsion, death effects, disease, energy drain, fire, necromancy effects, paralysis, petrification, poison, sleep effects, stunning
-Regen: 30 (deific or mythic)
 Resist: acid 30, cold 30
 Sr: 39
 :::
@@ -66,9 +65,8 @@ Sr: 39
 ### Offense
 
 ::: statblock
-Speed: 50 ft.
+Speed: 50 ft.; _[air walk](ref/spell/air-walk)_
 Melee: 4 claws +47 (1d6+14/19-20), gore +47 (2d8+14), 6 talons +47 (2d6+14/19-20)
-Sp Extra: _[air walk](ref/spell/air-walk)_
 :::
 
 ::: statblock

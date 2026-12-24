@@ -22,13 +22,13 @@ subtypes = ["shapechanger"]
 size = "medium"
 alignment = "neutral"
 ac = "30/18/22"
-hp = "195~17d8+119"
+hp = "195 (17d8+119); regeneration 5 (acid)"
 fortitude = "+12"
 reflex = "+14"
 will = "+11"
 melee = "2 morphic weapons +22 (2d8+10)"
 ranged = "morphic weapon +19 (2d8+10)"
-special_attacks = "store spells (chain lightning [DC 19], dispel magic, mage armor)"
+special_attacks = "sneak attack +3d6~store spells (chain lightning [DC 19], dispel magic, mage armor)"
 special_qualities = "morphic body, no breath, skill pool"
 abilities = ["30", "25", "24", "15", "18", "17"]
 +++
@@ -55,12 +55,11 @@ Armor class: 30
 Touch: 18
 Flat-footed: 22
 AC modifiers: +7 Dex, +1 dodge, +12 natural
-Hit points: 195 (17d8+119)
+Hit points: 195 (17d8+119); [regeneration](ref/umr/regeneration) 5 (acid)
 Fort: +12
 Ref: +14
 Will: +11
 Immune: [ooze traits](ref/umr/ooze-traits)
-Regen: 5 (acid)
 Sr: 25
 :::
 
@@ -70,8 +69,7 @@ Sr: 25
 Speed: 40 ft., climb 20 ft., swim 20 ft.
 Melee: 2 morphic weapons +22 (2d8+10)
 Ranged: morphic weapon +19 (2d8+10)
-Sneak: +3d6
-Spec Att: store spells (chain lightning \[DC 19\], dispel magic, mage armor)
+Spec Att: sneak attack +3d6, store spells (chain lightning \[DC 19\], dispel magic, mage armor)
 :::
 
 ### Statistics

@@ -18,7 +18,7 @@ subtypes = ["native", "oni", "reptilian", "shapechanger"]
 size = "large"
 alignment = "lawful evil"
 ac = "22/15/16"
-hp = "105~10d10+50"
+hp = "105 (10d10+50); regeneration 5 (cold, fire)"
 fortitude = "+8"
 reflex = "+12"
 will = "+11"
@@ -49,14 +49,13 @@ Armor class: 22
 Touch: 15
 Flat-footed: 16
 AC modifiers: +5 Dex, +1 dodge, +7 natural, -1 size
-Hit points: 105 (10d10+50)
+Hit points: 105 (10d10+50); [regeneration](ref/umr/regeneration) 5 (cold, fire)
 Fort: +8
 Ref: +12
 Will: +11
 Immune: acid, poison
-Regen: 5 (cold, fire)
 Sr: 19
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense

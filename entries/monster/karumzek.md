@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+6"
 will = "+2"
 melee = "bite +8 (1d8+3 plus poison)"
-special_attacks = "poison"
+special_attacks = "poison~sneak attack +1d6~web (+7 ranged, DC 14, 5 hp)"
 special_qualities = "change shape (Diminutive spider; vermin shape II), deft limbs"
 abilities = ["15", "14", "15", "8", "13", "10"]
 +++
@@ -65,9 +65,7 @@ Sr: 15
 ::: statblock
 Speed: 40 ft., climb 20 ft.
 Melee: bite +8 (1d8+3 plus poison)
-Sneak: +1d6
-Spec Att: poison
-Web: +7 ranged, DC 14, 5 hp
+Spec Att: poison, sneak attack +1d6, web (+7 ranged, DC 14, 5 hp)
 :::
 
 ::: statblock

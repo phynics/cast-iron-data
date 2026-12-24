@@ -19,11 +19,12 @@ subtypes = ["extraplanar"]
 size = "huge"
 alignment = "neutral"
 ac = "36/18/26"
-hp = "376~32d10+200"
+hp = "376 (32d10+200); fast healing 20"
 fortitude = "+10"
 reflex = "+20"
 will = "+10"
 melee = "2 slams +45 (5d10+22 plus energy drain)"
+special_attacks = "energy drain (2 levels, DC 26)"
 special_qualities = "powerful blows (slam), soul infused"
 abilities = ["40", "31", "-", "-", "11", "21"]
 +++
@@ -37,10 +38,9 @@ aura: soul siphon (100 ft.)
 Type: construct
 Size: huge
 Initiative: +10
-Lifesense: present
 Alignment: Neutral
 Perception: +0
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Lifesense, Low-light vision
 Subtype: Extraplanar
 Experience points: 307,200
 :::
@@ -52,12 +52,11 @@ Armor class: 36
 Touch: 18
 Flat-footed: 26
 AC modifiers: +10 Dex, +18 natural, -2 size
-Hit points: 376 (32d10+200)
+Hit points: 376 (32d10+200); [fast healing](ref/umr/fast-healing) 20
 Fort: +10
 Ref: +20
 Will: +10
 Dr: 15/epic
-Fh: 20
 Immune: [construct traits](ref/umr/construct-traits), magic
 :::
 
@@ -65,7 +64,7 @@ Immune: [construct traits](ref/umr/construct-traits), magic
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (perfect)
-E Drain: 2 levels, DC 26
+Spec Att: energy drain (2 levels, DC 26)
 Melee: 2 slams +45 (5d10+22 plus energy drain)
 Reach: 15
 Space: 15

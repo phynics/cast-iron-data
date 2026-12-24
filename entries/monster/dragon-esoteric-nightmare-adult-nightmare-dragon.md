@@ -24,7 +24,7 @@ fortitude = "+15"
 reflex = "+8"
 will = "+14"
 melee = "bite +22 (2d6+13), 2 claws +21 (1d8+9), 2 wings +19 (1d6+4), tail slap +19 (1d8+13)"
-special_attacks = "nightmare talons"
+special_attacks = "breath weapon (40-ft. cone, DC 23, 12d6 acid)~nightmare talons"
 special_qualities = "change shape"
 abilities = ["29", "11", "24", "16", "18", "19"]
 +++
@@ -62,12 +62,11 @@ Sr: 21
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (poor)
-Br Weap: 40-ft. cone, DC 23, 12d6 acid
 Melee: bite +22 (2d6+13), 2 claws +21 (1d8+9), 2 wings +19 (1d6+4), tail slap +19 (1d8+13)
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 10
-Spec Att: nightmare talons
+Spec Att: breath weapon (40-ft. cone, DC 23, 12d6 acid), nightmare talons
 :::
 
 ::: statblock

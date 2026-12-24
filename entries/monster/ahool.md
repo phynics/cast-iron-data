@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+11"
 will = "+8"
 melee = "bite +18 (2d6+7/19-20 plus grab), 2 claws +18 (1d6+7), tail +13 (1d8+3)"
-special_attacks = "snapping bite"
+special_attacks = "rend (2 claws, 1d6+10)~snapping bite"
 abilities = ["24", "17", "18", "7", "14", "11"]
 +++
 
@@ -52,7 +52,7 @@ Hit points: 114 (12d10+48)
 Fort: +12
 Ref: +11
 Will: +8
-Ferocity: present
+Defensive abilities: ferocity
 :::
 
 ### Offense
@@ -62,9 +62,8 @@ Speed: 20 ft., fly 60 ft. (average)
 Melee: bite +18 (2d6+7/19-20 plus [grab](ref/umr/grab)), 2 claws +18 (1d6+7), tail +13 (1d8+3)
 Reach: 5
 Reach P: 10 ft. with claws
-Rend: 2 claws, 1d6+10
 Space: 10
-Spec Att: snapping bite
+Spec Att: rend (2 claws, 1d6+10), snapping bite
 :::
 
 ### Statistics

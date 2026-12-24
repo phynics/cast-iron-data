@@ -23,6 +23,7 @@ fortitude = "+15"
 reflex = "+9"
 will = "+4"
 melee = "bite +17 (2d6+10/19-20/×3), 2 claws +17 (1d8+10)"
+special_attacks = "bleed (1d6)~pounce~rend (2 claws, 1d8+15)"
 special_qualities = "savage bite"
 abilities = ["31", "20", "25", "-", "11", "2"]
 +++
@@ -59,11 +60,9 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 50 ft., climb 30 ft.
-Bleed: 1d6
+Spec Att: bleed (1d6), pounce, rend (2 claws, 1d8+15)
 Melee: bite +17 (2d6+10/19-20/×3), 2 claws +17 (1d8+10)
-Pounce: present
 Reach: 15
-Rend: 2 claws, 1d8+15
 Space: 15
 :::
 

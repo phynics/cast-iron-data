@@ -18,7 +18,7 @@ subtypes = ["agathion", "extraplanar", "good"]
 size = "medium"
 alignment = "neutral good"
 ac = "31/15/26"
-hp = "261~18d10+162"
+hp = "261 (18d10+162); regeneration 5 (evil weapons and spells)"
 fortitude = "+15"
 reflex = "+15"
 will = "+13; +4 resistance vs. evil"
@@ -51,13 +51,12 @@ Armor class: 31
 Touch: 15
 Flat-footed: 26
 AC modifiers: +4 Dex, +1 dodge, +16 natural
-Hit points: 261 (18d10+162)
+Hit points: 261 (18d10+162); [regeneration](ref/umr/regeneration) 5 (evil weapons and spells)
 Fort: +15
 Ref: +15
 Will: +13; +4 resistance vs. evil
 Dr: 10/evil and silver
 Immune: electricity, petrification
-Regen: 5 (evil weapons and spells)
 Resist: cold 10, sonic 10
 :::
 

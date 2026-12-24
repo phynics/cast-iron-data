@@ -24,6 +24,7 @@ fortitude = "+5"
 reflex = "+4"
 will = "+2"
 melee = "slam +4 (1d6+1 plus burn)"
+special_attacks = "burn (1d6, DC 13)"
 abilities = ["13", "13", "15", "6", "12", "10"]
 +++
 
@@ -56,14 +57,14 @@ Fort: +5
 Ref: +4
 Will: +2
 Immune: fire, elemental
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., burrow 20 ft.
-Burn: 1d6, DC 13
+Spec Att: burn (1d6, DC 13)
 Melee: slam +4 (1d6+1 plus burn)
 :::
 

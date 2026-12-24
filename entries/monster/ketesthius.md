@@ -19,12 +19,12 @@ subtypes = ["aquatic"]
 size = "gargantuan"
 alignment = "lawful evil"
 ac = "28/13/24"
-hp = "200~16d10+112"
+hp = "200 (16d10+112); regeneration 10 (fire or acid)"
 fortitude = "+17"
 reflex = "+17"
 will = "+10"
 melee = "bite +22 (4d8+10/19-20 plus grab), 2 claws +22 (2d6+10/19-20)"
-special_attacks = "bigger inside"
+special_attacks = "bigger inside~fast swallow~grab (Gargantuan)~swallow whole (see text)"
 special_qualities = "amphibious"
 abilities = ["30", "25", "24", "5", "16", "11"]
 +++
@@ -50,25 +50,21 @@ Armor class: 28
 Touch: 13
 Flat-footed: 24
 AC modifiers: +7 Dex, +15 natural, -4 size
-Hit points: 200 (16d10+112)
+Hit points: 200 (16d10+112); [regeneration](ref/umr/regeneration) 10 (fire or acid)
 Fort: +17
 Ref: +17
 Will: +10
-Regen: 10 (fire or acid)
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft., swim 40 ft.
-F Swallow: present
-Grab: Gargantuan
 Melee: bite +22 (4d8+10/19-20 plus grab), 2 claws +22 (2d6+10/19-20)
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 20
-Spec Att: bigger inside
-Swallow: see text
+Spec Att: bigger inside, fast swallow, grab (Gargantuan), swallow whole (see text)
 :::
 
 ::: statblock

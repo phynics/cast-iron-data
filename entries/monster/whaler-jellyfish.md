@@ -24,7 +24,7 @@ fortitude = "+21"
 reflex = "+12"
 will = "+13"
 melee = "6 tentacles +20 (2d6+13 plus grab and poison)"
-special_attacks = "poison"
+special_attacks = "constrict (2d6+13)~poison"
 abilities = ["36", "23", "28", "-", "25", "1"]
 +++
 
@@ -54,8 +54,7 @@ Hit points: 270 (20d8+180)
 Fort: +21
 Ref: +12
 Will: +13
-Amorph: present
-Defensive abilities: aquatic transparency
+Defensive abilities: amorphous, aquatic transparency
 Dr: 20/piercing or slashing
 Immune: mind-affecting effects
 :::
@@ -64,11 +63,10 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: swim 30 ft.
-Constrict: 2d6+13
 Melee: 6 tentacles +20 (2d6+13 plus [grab](ref/umr/grab) and poison)
 Reach: 60
 Space: 30
-Spec Att: poison
+Spec Att: constrict (2d6+13), poison
 :::
 
 ### Statistics

@@ -25,6 +25,7 @@ reflex = "+2"
 will = "+3"
 melee = "slam +4 (1d4 plus degradation)"
 ranged = "filaments +5 (1 plus degradation)"
+special_attacks = "constrict (2d4 acid)"
 special_qualities = "change shape (Small lichen; tree shape), expert climber, verdant burst, weathering"
 abilities = ["11", "12", "15", "10", "15", "10"]
 +++
@@ -62,7 +63,7 @@ Immune: electricity, [plant traits](ref/umr/plant-traits), sonic
 
 ::: statblock
 Speed: 20 ft., climb 20 ft.
-Constrict: 2d4 acid
+Spec Att: constrict (2d4 acid)
 Melee: slam +4 (1d4 plus degradation)
 Ranged: filaments +5 (1 plus degradation)
 :::

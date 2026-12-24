@@ -55,7 +55,7 @@ Ref: +8
 Will: +13
 Dr: 10/-
 Immune: [undead traits](ref/umr/undead-traits)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense

@@ -18,11 +18,12 @@ subtypes = ["water"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "20/14/16"
-hp = "39~3d8+2d8+17~5"
+hp = "39 (5 HD; 3d8+2d8+17)"
 fortitude = "+4"
 reflex = "+8"
 will = "+6"
 melee = "mwk scimitar +12 (1d6+10/18-20 plus 1 negative level) or slam +10 (1d10+10 plus 1 negative level)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "rogue talents (bleeding attack +1), trapfinding +1"
 abilities = ["25", "18", "-", "14", "16", "17"]
 +++
@@ -48,12 +49,12 @@ Armor class: 20
 Touch: 14
 Flat-footed: 16
 AC modifiers: +2 armor, +4 Dex, +4 natural
-Hit points: 39 (3d8+2d8+17\~5)
+Hit points: 39 (5 HD; 3d8+2d8+17)
 Fort: +4
 Ref: +8
 Will: +6
 Dr: 5/bludgeoning or slashing
-Evasion: present
+Defensive abilities: evasion
 Immune: [undead traits](ref/umr/undead-traits)
 Resist: fire 10
 :::
@@ -63,7 +64,7 @@ Resist: fire 10
 ::: statblock
 Speed: 30 ft., swim 30 ft.
 Melee: mwk scimitar +12 (1d6+10/18-20 plus 1 negative level) or slam +10 (1d10+10 plus 1 negative level)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ::: statblock

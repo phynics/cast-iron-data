@@ -18,7 +18,7 @@ subtypes = ["aquatic", "devil", "evil", "extraplanar", "lawful"]
 size = "huge"
 alignment = "lawful evil"
 ac = "47/32/42"
-hp = "731~34d10+544"
+hp = "731 (34d10+544); regeneration 30 (deific or mythic)"
 fortitude = "+31"
 reflex = "+28"
 will = "+33; +8 vs. mind-affecting effects"
@@ -51,14 +51,13 @@ Armor class: 47
 Touch: 32
 Flat-footed: 42
 AC modifiers: +4 deflection, +5 Dex, +8 natural, +15 profane, +7 shield, -2 size
-Hit points: 731 (34d10+544)
+Hit points: 731 (34d10+544); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +31
 Ref: +28
 Will: +33; +8 vs. mind-affecting effects
 Defensive abilities: all-around vision, envenomed scales, infernal resurrection, _[mind blank](ref/spell/mind-blank)_, threefold body
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm, cold, compulsion, death effects, energy drain, fire, memory loss effects, petrification, poison
-Regen: 30 (deific or mythic)
 Resist: acid 30
 Sr: 40
 :::
@@ -66,10 +65,9 @@ Sr: 40
 ### Offense
 
 ::: statblock
-Speed: 50 ft., swim 50 ft.
+Speed: 50 ft., swim 50 ft.; _[air walk](ref/spell/air-walk)_
 Melee: +5 cruel dispelling burst unholy flail +47/+42/+37/+32 (3d6+19/19-20), +1 heavy shield +43/+38 (2d6+15/19-20), 3 claws +41 (1d6+7), 3 tail slaps +41 (2d6+7/19-20 plus poison)
 Reach: 15
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 15
 Spec Att: casterbane, corrupting caress, perceive destiny
 :::

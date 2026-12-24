@@ -23,6 +23,7 @@ fortitude = "+27"
 reflex = "+22"
 will = "+26"
 melee = "bite +34 (4d6+9/19-20 plus greater warpwave), 6 claws +34 (1d6+9 plus greater warpwave), 2 tail slaps +32 (1d8+4 plus grab)"
+special_attacks = "constrict (1d8+13)"
 special_qualities = "change shape (shapechange)"
 abilities = ["29", "31", "28", "24", "27", "28"]
 +++
@@ -65,7 +66,7 @@ Sr: 31
 
 ::: statblock
 Speed: 40 ft., swim 40 ft., fly 50 ft. (perfect)
-Constrict: 1d8+13
+Spec Att: constrict (1d8+13)
 Melee: bite +34 (4d6+9/19-20 plus greater warpwave), 6 claws +34 (1d6+9 plus greater warpwave), 2 tail slaps +32 (1d8+4 plus [grab](ref/umr/grab))
 :::
 

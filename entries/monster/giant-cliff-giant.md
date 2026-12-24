@@ -25,6 +25,7 @@ reflex = "+7"
 will = "+11"
 melee = "greatclub +17/+12 (2d8+12) or 2 slams +17 (1d8+8)"
 ranged = "rock +12 (1d8+8)"
+special_attacks = "rock throwing (120 ft.)"
 special_qualities = "earth attunement"
 abilities = ["26", "13", "21", "13", "14", "12"]
 +++
@@ -57,7 +58,7 @@ Fort: +9
 Ref: +7
 Will: +11
 Resist: acid 10, fire 10
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -67,7 +68,7 @@ Speed: 40 ft.
 Melee: greatclub +17/+12 (2d8+12) or 2 slams +17 (1d8+8)
 Ranged: rock +12 (1d8+8)
 Reach: 10
-Rock Th: 120 ft.
+Spec Att: rock throwing (120 ft.)
 Space: 10
 :::
 

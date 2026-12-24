@@ -23,6 +23,7 @@ fortitude = "+6"
 reflex = "+6"
 will = "+2; +2 vs. poison, spells, and spell-like abilities"
 melee = "gore +7 (1d8+6)"
+special_attacks = "powerful charge (gore, 2d8+6)"
 abilities = ["18", "15", "15", "2", "13", "8"]
 +++
 
@@ -52,8 +53,7 @@ Hit points: 30 (4d10+8)
 Fort: +6
 Ref: +6
 Will: +2; +2 vs. poison, spells, and [spell-like abilities](ref/umr/spell-like-abilities)
-Defensive abilities: hardy
-Ferocity: present
+Defensive abilities: ferocity, hardy
 Resist: cold 5, fire 5
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
@@ -63,7 +63,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 ::: statblock
 Speed: 30 ft., climb 20 ft.
 Melee: gore +7 (1d8+6)
-Pow Ch: gore, 2d8+6
+Spec Att: powerful charge (gore, 2d8+6)
 Reach: 5
 Space: 10
 :::

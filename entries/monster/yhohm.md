@@ -19,7 +19,7 @@ subtypes = ["extraplanar", "fire", "good"]
 size = "tiny"
 alignment = "neutral good"
 ac = "18/15/15"
-hp = "37~5d10+10"
+hp = "37 (5d10+10); regeneration 1 (cold or evil)"
 fortitude = "+6"
 reflex = "+3"
 will = "+6; +4 vs. poison"
@@ -51,17 +51,16 @@ Armor class: 18
 Touch: 15
 Flat-footed: 15
 AC modifiers: +2 Dex, +1 dodge, +3 natural, +2 size
-Hit points: 37 (5d10+10)
+Hit points: 37 (5d10+10); [regeneration](ref/umr/regeneration) 1 (cold or evil)
 Fort: +6
 Ref: +3
 Will: +6; +4 vs. poison
 Defensive abilities: self-resurrection
 Dr: 5/evil
 Immune: fire, petrification
-Regen: 1 (cold or evil)
 Resist: electricity 10
 Sr: 15
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense

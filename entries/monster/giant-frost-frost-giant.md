@@ -25,6 +25,7 @@ reflex = "+3"
 will = "+6"
 melee = "greataxe +18/+13 (3d6+13) or 2 slams +18 (1d8+9)"
 ranged = "rock +9 (1d8+13)"
+special_attacks = "rock throwing (120 ft.)"
 abilities = ["29", "9", "20", "10", "14", "11"]
 +++
 
@@ -55,8 +56,8 @@ Fort: +14
 Ref: +3
 Will: +6
 Immune: cold
-Rock Ct: present
-Vulner: fire
+Defensive abilities: rock catching
+Weaknesses: vulnerability to fire
 :::
 
 ### Offense
@@ -66,7 +67,7 @@ Speed: 40 ft.
 Melee: greataxe +18/+13 (3d6+13) or 2 slams +18 (1d8+9)
 Ranged: rock +9 (1d8+13)
 Reach: 10
-Rock Th: 120 ft.
+Spec Att: rock throwing (120 ft.)
 Space: 10
 :::
 

@@ -24,7 +24,7 @@ fortitude = "+14"
 reflex = "+10"
 will = "+16"
 melee = "bite +22 (2d6+12 plus burn, grab, and poison)"
-special_attacks = "poison"
+special_attacks = "breath weapon (60-ft. line, 6d6 fire and 6d6 electricity, Reflex DC 22 half, usable every 1d6 rounds)~burn (1d6 fire, DC 22)~constrict (2d6+12)~poison"
 special_qualities = "instrument of retribution"
 abilities = ["26", "20", "20", "23", "25", "23"]
 +++
@@ -63,13 +63,10 @@ Sr: 23
 
 ::: statblock
 Speed: 30 ft., fly 80 ft. (average)
-Br Weap: 60-ft. line, 6d6 fire and 6d6 electricity, Reflex DC 22 half, usable every 1d6 rounds
-Burn: 1d6 fire, DC 22
-Constrict: 2d6+12
 Melee: bite +22 (2d6+12 plus burn, [grab](ref/umr/grab), and poison)
 Reach: 10
 Space: 10
-Spec Att: poison
+Spec Att: breath weapon (60-ft. line, 6d6 fire and 6d6 electricity, Reflex DC 22 half, usable every 1d6 rounds), burn (1d6 fire, DC 22), constrict (2d6+12), poison
 :::
 
 ::: statblock

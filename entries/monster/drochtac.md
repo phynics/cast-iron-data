@@ -23,7 +23,7 @@ fortitude = "+2"
 reflex = "+4"
 will = "+4"
 melee = "bite +2 (1d6+1 plus paralysis), 2 claws +2 (1d4+1)"
-special_attacks = "surprise reach"
+special_attacks = "paralysis (1d4+1 rounds, DC 12)~surprise reach"
 special_qualities = "compression, revolting taste"
 abilities = ["12", "13", "12", "9", "12", "9"]
 +++
@@ -61,8 +61,7 @@ Dr: 2/cold iron
 ::: statblock
 Speed: 30 ft., climb 20 ft.
 Melee: bite +2 (1d6+1 plus paralysis), 2 claws +2 (1d4+1)
-Paralysis: 1d4+1 rounds, DC 12
-Spec Att: surprise reach
+Spec Att: paralysis (1d4+1 rounds, DC 12), surprise reach
 :::
 
 ### Statistics

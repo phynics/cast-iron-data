@@ -18,12 +18,12 @@ subtypes = ["fire", "kaiju"]
 size = "colossal"
 alignment = "chaotic evil"
 ac = "48/16/34"
-hp = "752~35d10+560"
+hp = "752 (35d10+560); fast healing 30"
 fortitude = "+35"
 reflex = "+32"
 will = "+23"
 melee = "3 bites +46 (6d6+26/19-20 plus burn), 2 wings +44 (3d8+16/19-20 plus burn), tail slap +46 (4d8+35/19-20/×3 plus burn)"
-special_attacks = "breath weapon~eruption~fire monsoon~improved hurl foe~kaijuslayer"
+special_attacks = "breath weapon~burn (2d6 fire, DC 43)~eruption~fire monsoon~improved hurl foe~kaijuslayer~rend (2 bites, 6d6+28; or 3 bites, 12d6+28)"
 special_qualities = "devastating, massive, powerful blows (tail slap)"
 abilities = ["48", "37", "42", "3", "30", "29"]
 +++
@@ -51,30 +51,25 @@ Armor class: 48
 Touch: 16
 Flat-footed: 34
 AC modifiers: +13 Dex, +1 dodge, +32 natural, -8 size
-Hit points: 752 (35d10+560)
+Hit points: 752 (35d10+560); [fast healing](ref/umr/fast-healing) 30
 Fort: +35
 Ref: +32
 Will: +23
-Defensive abilities: deflect cold, recovery
+Defensive abilities: deflect cold, ferocity, recovery
 Dr: 20/epic
-Ferocity: present
-Fh: 30
 Immune: ability damage, ability drain, death effects, disease, energy drain, fear, fire
 Resist: acid 30, cold 30, electricity 30, negative energy 30, sonic 30
-Vulner: cold
-Weaknesses: distracted when outnumbered
+Weaknesses: distracted when outnumbered, vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 80 ft., burrow 60 ft., fly 150 ft. (poor)
-Burn: 2d6 fire, DC 43
 Melee: 3 bites +46 (6d6+26/19-20 plus burn), 2 wings +44 (3d8+16/19-20 plus burn), tail slap +46 (4d8+35/19-20/×3 plus burn)
 Reach: 60
-Rend: 2 bites, 6d6+28; or 3 bites, 12d6+28
 Space: 60
-Spec Att: breath weapon, eruption, fire monsoon, improved hurl foe, kaijuslayer
+Spec Att: breath weapon, burn (2d6 fire, DC 43), eruption, fire monsoon, improved hurl foe, kaijuslayer, rend (2 bites, 6d6+28; or 3 bites, 12d6+28)
 :::
 
 ### Statistics

@@ -25,6 +25,7 @@ reflex = "+6"
 will = "+4"
 melee = "warhammer +15/+10 (2d6+12/×3) or 2 slams +14 (1d8+8)"
 ranged = "rock +8 (1d8+8)"
+special_attacks = "rock throwing (120 ft.)"
 special_qualities = "shattering blow"
 abilities = ["27", "12", "19", "10", "12", "10"]
 +++
@@ -56,7 +57,7 @@ Fort: +11
 Ref: +6
 Will: +4
 Resist: fire 30
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -66,7 +67,7 @@ Speed: 40 ft.
 Melee: warhammer +15/+10 (2d6+12/×3) or 2 slams +14 (1d8+8)
 Ranged: rock +8 (1d8+8)
 Reach: 10
-Rock Th: 120 ft.
+Spec Att: rock throwing (120 ft.)
 Space: 10
 :::
 

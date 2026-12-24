@@ -65,10 +65,9 @@ Resist: electricity 10, fire 10
 ### Offense
 
 ::: statblock
-Speed: 100 ft.
+Speed: 100 ft.; _[air walk](ref/spell/air-walk)_
 Melee: bite +21 (2d6+12), 2 hooves +19 (1d10+6 plus bleed)
 Reach: 10
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 10
 Spec Att: bewildering hoofbeats, bleed 1d6, deafening cry, wild gaze (DC 22)
 :::

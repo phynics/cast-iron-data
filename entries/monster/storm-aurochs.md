@@ -23,7 +23,7 @@ fortitude = "+13"
 reflex = "+10"
 will = "+12"
 melee = "gore +20 (2d8+15)"
-special_attacks = "stampede~storming charge"
+special_attacks = "powerful charge (gore, 4d8+30 plus 3d6 electricity)~stampede~storming charge~trample (3d8+15 plus 3d6 sonic, DC 26)"
 abilities = ["31", "15", "20", "3", "22", "8"]
 +++
 
@@ -62,11 +62,9 @@ Sr: 20
 ::: statblock
 Speed: 50 ft.
 Melee: gore +20 (2d8+15)
-Pow Ch: gore, 4d8+30 plus 3d6 electricity
 Reach: 15
 Space: 15
-Spec Att: stampede, storming charge
-Trample: 3d8+15 plus 3d6 sonic, DC 26
+Spec Att: powerful charge (gore, 4d8+30 plus 3d6 electricity), stampede, storming charge, trample (3d8+15 plus 3d6 sonic, DC 26)
 :::
 
 ::: statblock

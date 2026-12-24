@@ -35,7 +35,7 @@ Challenge rating: 2
 Type: animal
 blindsense: 30
 Initiative: +5
-Keen Scent: present
+Senses: Blindsense 30 ft., Keen scent
 Size: large
 Alignment: Neutral
 Perception: +8

@@ -19,7 +19,7 @@ subtypes = ["aquatic"]
 size = "medium"
 alignment = "neutral evil"
 ac = "17/12/15"
-hp = "36~2d10+1d12+13~3"
+hp = "36 (3 HD; 2d10+1d12+13)"
 fortitude = "+7"
 reflex = "+6"
 will = "+5"
@@ -55,7 +55,7 @@ Armor class: 17
 Touch: 12
 Flat-footed: 15
 AC modifiers: +2 Dex, +5 natural
-Hit points: 36 (2d10+1d12+13\~3)
+Hit points: 36 (3 HD; 2d10+1d12+13)
 Fort: +7
 Ref: +6
 Will: +5

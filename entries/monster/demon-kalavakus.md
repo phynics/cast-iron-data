@@ -23,7 +23,7 @@ fortitude = "+10"
 reflex = "+8"
 will = "+10"
 melee = "bite +16 (1d6+6), 2 claws +16 (1d8+6), gore +16 (2d6+6)"
-special_attacks = "enslave soul~horns"
+special_attacks = "enslave soul~horns~powerful charge (gore, 4d6+12)"
 abilities = ["22", "13", "24", "15", "17", "16"]
 +++
 
@@ -63,8 +63,7 @@ Sr: 21
 ::: statblock
 Speed: 30 ft.
 Melee: bite +16 (1d6+6), 2 claws +16 (1d8+6), gore +16 (2d6+6)
-Pow Ch: gore, 4d6+12
-Spec Att: enslave soul, horns
+Spec Att: enslave soul, horns, powerful charge (gore, 4d6+12)
 :::
 
 ::: statblock

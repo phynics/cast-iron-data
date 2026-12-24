@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+0"
 will = "-1"
 melee = "slam +13 (2d6+7 plus 2d6 acid and grab)"
+special_attacks = "constrict (2d6+7 plus 2d6 acid)"
 special_qualities = "compression, trap form"
 abilities = ["20", "3", "22", "-", "1", "1"]
 +++
@@ -60,7 +61,7 @@ Immune: acid, [ooze traits](ref/umr/ooze-traits)
 
 ::: statblock
 Speed: 20 ft., climb 20 ft.
-Constrict: 2d6+7 plus 2d6 acid
+Spec Att: constrict (2d6+7 plus 2d6 acid)
 Melee: slam +13 (2d6+7 plus 2d6 acid and [grab](ref/umr/grab))
 Reach: 10
 Space: 10

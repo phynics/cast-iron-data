@@ -64,10 +64,9 @@ Sr: 21
 ### Offense
 
 ::: statblock
-Speed: 40 ft., fly 90 ft. (good)
+Speed: 40 ft., fly 90 ft. (good); 30 ft., fly 60 ft. in armor
 Melee: +3 shortspear +16/+11 (1d8+10)
 Reach: 10
-Sp Extra: 30 ft., fly 60 ft. in armor
 Space: 10
 Spec Att: transpose ally
 :::

@@ -18,7 +18,7 @@ creature_type = "construct"
 size = "large"
 alignment = "chaotic evil"
 ac = "42/32/31"
-hp = "485~26d10+342"
+hp = "485 (26d10+342); fast healing 10"
 fortitude = "+20"
 reflex = "+19"
 will = "+20"
@@ -51,13 +51,12 @@ Armor class: 42
 Touch: 32
 Flat-footed: 31
 AC modifiers: +11 Dex, +10 natural, +12 profane, -1 size
-Hit points: 485 (26d10+342)
+Hit points: 485 (26d10+342); [fast healing](ref/umr/fast-healing) 10
 Fort: +20
 Ref: +19
 Will: +20
 Defensive abilities: divine antithesis
 Dr: 15/-
-Fh: 10
 Immune: [construct traits](ref/umr/construct-traits)
 Resist: acid 30, cold 30, electricity 30, fire 30
 Sr: 34

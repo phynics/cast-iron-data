@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+14"
 will = "+9"
 melee = "swarm (3d6 acid plus blistering slime and distraction)"
-special_attacks = "blistering slime~caustic cloud (10-ft.-radius burst, 8d6 acid, Reflex DC 20 half, usable every 1d4 rounds)"
+special_attacks = "blistering slime~caustic cloud (10-ft.-radius burst, 8d6 acid, Reflex DC 20 half, usable every 1d4 rounds)~distraction (DC 18)"
 special_qualities = "homing"
 abilities = ["3", "24", "16", "3", "11", "14"]
 +++
@@ -62,11 +62,10 @@ Immune: acid, paralysis, sleep, weapon damage
 
 ::: statblock
 Speed: 15 ft., fly 60 ft. (good)
-Distraction: 18
 Melee: swarm (3d6 acid plus blistering slime and distraction)
 Reach: 0
 Space: 10
-Spec Att: blistering slime, caustic cloud (10-ft.-radius burst, 8d6 acid, Reflex DC 20 half, usable every 1d4 rounds)
+Spec Att: blistering slime, caustic cloud (10-ft.-radius burst, 8d6 acid, Reflex DC 20 half, usable every 1d4 rounds), distraction (DC 18)
 :::
 
 ### Statistics

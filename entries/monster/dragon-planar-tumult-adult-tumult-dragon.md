@@ -24,7 +24,7 @@ fortitude = "+20"
 reflex = "+12"
 will = "+17"
 melee = "bite +29 (2d8+15), 2 claws +28 (2d6+10), tail slap +26 (2d6+15), 2 wings +27 (1d8+5)"
-special_attacks = "crush~entropic breath~flexible breath~vexing wings"
+special_attacks = "breath weapon (50-ft. cone, 12d8 damage, DC 28)~crush~entropic breath~flexible breath~vexing wings"
 special_qualities = "planar infusion (180 ft.)"
 abilities = ["31", "10", "27", "18", "21", "20"]
 +++
@@ -65,12 +65,11 @@ Sr: 27
 
 ::: statblock
 Speed: 60 ft., climb 60 ft., swim 60 ft., fly 200 ft. (poor)
-Br Weap: 50-ft. cone, 12d8 damage, DC 28
 Melee: bite +29 (2d8+15), 2 claws +28 (2d6+10), tail slap +26 (2d6+15), 2 wings +27 (1d8+5)
 Reach: 10
 Reach P: 15 ft. with bite
 Space: 15
-Spec Att: crush, entropic breath, flexible breath, vexing wings
+Spec Att: breath weapon (50-ft. cone, 12d8 damage, DC 28), crush, entropic breath, flexible breath, vexing wings
 :::
 
 ::: statblock

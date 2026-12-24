@@ -22,7 +22,7 @@ subtypes = ["devil", "evil", "extraplanar", "lawful"]
 size = "huge"
 alignment = "lawful evil"
 ac = "29/7/29"
-hp = "175~13d10+104"
+hp = "175 (13d10+104); fast healing 5"
 fortitude = "+17"
 reflex = "+3"
 will = "+13"
@@ -55,12 +55,11 @@ Armor class: 29
 Touch: 7
 Flat-footed: 29
 AC modifiers: +4 armor, -1 Dex, +18 natural, -2 size
-Hit points: 175 (13d10+104)
+Hit points: 175 (13d10+104); [fast healing](ref/umr/fast-healing) 5
 Fort: +17
 Ref: +3
 Will: +13
 Dr: 5/good
-Fh: 5
 Immune: fire, poison
 Resist: acid 10, cold 10
 Sr: 22

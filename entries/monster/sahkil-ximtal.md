@@ -23,7 +23,7 @@ fortitude = "+21"
 reflex = "+13"
 will = "+17"
 melee = "bite +31 (2d8+14 plus disease), 2 claws +31 (3d6+14/19-20 plus grab)"
-special_attacks = "disease~isolation~look of fear (60 ft., DC 25)~miasma"
+special_attacks = "constrict (3d6+14)~disease~isolation~look of fear (60 ft., DC 25)~miasma"
 special_qualities = "despoil, easy to call, emotional focus, skip between, spirit touch"
 abilities = ["30", "25", "30", "15", "22", "23"]
 +++
@@ -64,12 +64,11 @@ Sr: 28
 
 ::: statblock
 Speed: 50 ft., climb 20 ft., fly 60 ft. (good)
-Constrict: 3d6+14
 Melee: bite +31 (2d8+14 plus disease), 2 claws +31 (3d6+14/19-20 plus [grab](ref/umr/grab))
 Reach: 10
 Reach P: 15 ft. with claws
 Space: 10
-Spec Att: disease, isolation, look of fear (60 ft., DC 25), miasma
+Spec Att: constrict (3d6+14), disease, isolation, look of fear (60 ft., DC 25), miasma
 :::
 
 ::: statblock

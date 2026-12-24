@@ -18,7 +18,7 @@ creature_type = "fey"
 size = "medium"
 alignment = "chaotic good"
 ac = "19/16/14"
-hp = "73~6d6+3d8+39~9"
+hp = "73 (9 HD; 6d6+3d8+39)"
 fortitude = "+10"
 reflex = "+11"
 will = "+12"
@@ -51,7 +51,7 @@ Armor class: 19
 Touch: 16
 Flat-footed: 14
 AC modifiers: +1 deflection, +5 Dex, +3 natural
-Hit points: 73 (6d6+3d8+39\~9)
+Hit points: 73 (9 HD; 6d6+3d8+39)
 Fort: +10
 Ref: +11
 Will: +12

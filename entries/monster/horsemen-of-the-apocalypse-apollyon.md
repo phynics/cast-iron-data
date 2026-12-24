@@ -18,13 +18,13 @@ subtypes = ["daemon", "evil", "extraplanar"]
 size = "medium"
 alignment = "neutral evil"
 ac = "47/35/38"
-hp = "717~35d10+525"
+hp = "717 (35d10+525); regeneration 30 (deific or mythic)"
 fortitude = "+38"
 reflex = "+23"
 will = "+34"
 melee = "Usher of the Black Rain (scythe) +56/+51/+46/+41 (2d4+29/19-20/×4), bite +46 (6d6+8 plus energy drain and disease), gore +46 (4d6+8)"
 ranged = "Usher of the Black Rain (longbow) +48/+43/+38/+33 (1d8+21/×3)"
-special_attacks = "breath of flies~disease~father of plagues"
+special_attacks = "breath of flies~disease~energy drain (1d4 levels, DC 38)~father of plagues"
 special_qualities = "Horseman traits"
 abilities = ["42", "27", "40", "31", "32", "33"]
 +++
@@ -51,14 +51,13 @@ Armor class: 47
 Touch: 35
 Flat-footed: 38
 AC modifiers: +4 deflection, +8 Dex, +1 dodge, +12 natural, +12 profane
-Hit points: 717 (35d10+525)
+Hit points: 717 (35d10+525); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +38
 Ref: +23
 Will: +34
 Defensive abilities: apocalyptic resurrection, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, acid, charm effects, compulsion effects, death effects, disease, energy drain, petrification, poison
-Regen: 30 (deific or mythic)
 Resist: cold 30, electricity 30, fire 30
 Sr: 40
 :::
@@ -67,10 +66,9 @@ Sr: 40
 
 ::: statblock
 Speed: 50 ft., fly 30 ft. (good)
-E Drain: 1d4 levels, DC 38
 Melee: Usher of the Black Rain (scythe) +56/+51/+46/+41 (2d4+29/19-20/×4), bite +46 (6d6+8 plus energy drain and disease), gore +46 (4d6+8)
 Ranged: Usher of the Black Rain (longbow) +48/+43/+38/+33 (1d8+21/×3)
-Spec Att: breath of flies, disease, father of plagues
+Spec Att: breath of flies, disease, energy drain (1d4 levels, DC 38), father of plagues
 :::
 
 ::: statblock

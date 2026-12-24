@@ -19,13 +19,13 @@ subtypes = ["giant"]
 size = "huge"
 alignment = "chaotic good"
 ac = "37/12/33"
-hp = "380~19d8+13d8+237~32"
+hp = "380 (32 HD; 19d8+13d8+237)"
 fortitude = "+26"
 reflex = "+14"
 will = "+24"
 melee = "+3 shocking burst trident +40/+35/+30/+25 (3d6+18/19-20) or 2 slams +36 (2d6+15)"
 ranged = "+1 seeking composite longbow +26/+21/+16/+11 (3d6+16/×3)"
-special_attacks = "gale aura~surge"
+special_attacks = "channel positive energy (6/day, DC 19, 7d6)~gale aura~surge"
 special_qualities = "militant, water breathing"
 abilities = ["40", "18", "25", "16", "30", "17"]
 +++
@@ -54,24 +54,23 @@ Armor class: 37
 Touch: 12
 Flat-footed: 33
 AC modifiers: +8 armor, +4 Dex, +12 natural, +5 shield, -2 size
-Hit points: 380 (19d8+13d8+237\~32)
+Hit points: 380 (32 HD; 19d8+13d8+237)
 Fort: +26
 Ref: +14
 Will: +24
 Immune: electricity
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 60 ft., swim 40 ft., swim (45 ft., swim 40 ft. in armor)
-Ch P En: 6/day, DC 19, 7d6
 Melee: +3 shocking burst trident +40/+35/+30/+25 (3d6+18/19-20) or 2 slams +36 (2d6+15)
 Ranged: +1 seeking composite longbow +26/+21/+16/+11 (3d6+16/×3)
 Reach: 15
 Space: 15
-Spec Att: gale aura, surge
+Spec Att: channel positive energy (6/day, DC 19, 7d6), gale aura, surge
 :::
 
 ::: statblock

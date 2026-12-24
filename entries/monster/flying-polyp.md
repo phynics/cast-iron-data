@@ -27,7 +27,7 @@ fortitude = "+13"
 reflex = "+12"
 will = "+16"
 melee = "4 tentacles +21 (1d8+9/19-20 plus grab)"
-special_attacks = "sucking wind~wind blast"
+special_attacks = "constrict (1d8+9)~sucking wind~wind blast"
 abilities = ["28", "15", "24", "19", "20", "21"]
 +++
 
@@ -58,23 +58,21 @@ Hit points: 207 (18d8+126)
 Fort: +13
 Ref: +12
 Will: +16
-Amorph: present
-Defensive abilities: deflecting winds, partial invisibility
+Defensive abilities: amorphous, deflecting winds, partial invisibility
 Dr: 10/magic and slashing
 Immune: acid, cold, sonic
 Sr: 25
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (perfect)
-Constrict: 1d8+9
 Melee: 4 tentacles +21 (1d8+9/19-20 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: sucking wind, wind blast
+Spec Att: constrict (1d8+9), sucking wind, wind blast
 :::
 
 ::: statblock

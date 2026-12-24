@@ -23,7 +23,7 @@ fortitude = "+9"
 reflex = "-2"
 will = "-2"
 melee = "slam +9 (1d6+4 plus 1d6 acid and grab)"
-special_attacks = "acid~enliven"
+special_attacks = "acid~constrict (1d6+4 plus 1d6 acid)~enliven"
 abilities = ["16", "1", "22", "-", "1", "1"]
 +++
 
@@ -63,9 +63,8 @@ Immune: acid, fire, mind-affecting effects, [ooze traits](ref/umr/ooze-traits), 
 
 ::: statblock
 Speed: 20 ft.
-Constrict: 1d6+4 plus 1d6 acid
 Melee: slam +9 (1d6+4 plus 1d6 acid and [grab](ref/umr/grab))
-Spec Att: acid, enliven
+Spec Att: acid, constrict (1d6+4 plus 1d6 acid), enliven
 :::
 
 ### Statistics

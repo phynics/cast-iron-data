@@ -23,6 +23,7 @@ fortitude = "+9"
 reflex = "+4"
 will = "+5"
 melee = "bite +10 (1d8+4)"
+special_attacks = "gaze"
 abilities = ["16", "8", "15", "2", "13", "11"]
 +++
 
@@ -57,7 +58,7 @@ Will: +5
 
 ::: statblock
 Speed: 20 ft.
-Gaze: present
+Spec Att: gaze
 Melee: bite +10 (1d8+4)
 :::
 

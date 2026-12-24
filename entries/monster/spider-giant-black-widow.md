@@ -22,6 +22,7 @@ fortitude = "+7"
 reflex = "+3"
 will = "+1"
 melee = "bite +6 (1d8+6 plus poison)"
+special_attacks = "web (+4 ranged, DC 19, 5 hp)"
 special_qualities = "strong webs"
 abilities = ["19", "15", "16", "-", "10", "2"]
 +++
@@ -62,7 +63,7 @@ Speed: 30 ft., climb 30 ft.
 Melee: bite +6 (1d8+6 plus poison)
 Reach: 5
 Space: 10
-Web: +4 ranged, DC 19, 5 hp
+Spec Att: web (+4 ranged, DC 19, 5 hp)
 :::
 
 ### Statistics

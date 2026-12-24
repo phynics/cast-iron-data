@@ -18,13 +18,13 @@ creature_type = "undead"
 size = "medium"
 alignment = "chaotic evil"
 ac = "20/15/15"
-hp = "80~2d8+6d10+38~8"
+hp = "80 (8 HD; 2d8+6d10+38)"
 fortitude = "+9"
 reflex = "+10"
 will = "+8"
 melee = "+1 bite +13 (1d6+3 plus disease and paralysis), 2 +1 claws +14 (1d8+3 plus paralysis)"
 ranged = "mwk composite longbow +13/+8 (1d8+2/×3)"
-special_attacks = "combat style (archery)~disease (DC 15)"
+special_attacks = "combat style (archery)~disease (DC 15)~favored enemy (elves +2, humans +4)~paralysis (1d4+1 rounds, DC 15, elves are immune to this effect)"
 special_qualities = "favored terrain (underground +2), hunter's bond (animal), track +3, wild empathy +10"
 abilities = ["15", "20", "-", "13", "16", "18"]
 +++
@@ -49,11 +49,11 @@ Armor class: 20
 Touch: 15
 Flat-footed: 15
 AC modifiers: +3 armor, +5 Dex, +2 natural
-Hit points: 80 (2d8+6d10+38\~8)
+Hit points: 80 (8 HD; 2d8+6d10+38)
 Fort: +9
 Ref: +10
 Will: +8
-Chan Res: +2
+Defensive abilities: channel resistance +2
 Immune: [undead traits](ref/umr/undead-traits)
 :::
 
@@ -61,11 +61,9 @@ Immune: [undead traits](ref/umr/undead-traits)
 
 ::: statblock
 Speed: 40 ft.
-Fav En: elves +2, humans +4
 Melee: +1 bite +13 (1d6+3 plus disease and paralysis), 2 +1 claws +14 (1d8+3 plus paralysis)
-Paralysis: 1d4+1 rounds, DC 15, elves are immune to this effect
 Ranged: mwk composite longbow +13/+8 (1d8+2/×3)
-Spec Att: combat style (archery), disease (DC 15)
+Spec Att: combat style (archery), disease (DC 15), favored enemy (elves +2, humans +4), paralysis (1d4+1 rounds, DC 15, elves are immune to this effect)
 :::
 
 ::: statblock

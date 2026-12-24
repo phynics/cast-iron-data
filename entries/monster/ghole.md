@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+14"
 will = "+13"
 melee = "bite +23 (2d6+10/17-20 plus disease), 2 claws +23 (1d8+7/19-20 plus disease)"
-special_attacks = "bolster disease~powerful bite~savage the sick"
+special_attacks = "bolster disease~powerful bite~savage the sick~sneak attack +2d6"
 special_qualities = "change shape (Medium humanoid; alter self)"
 abilities = ["25", "18", "21", "10", "17", "16"]
 +++
@@ -63,9 +63,8 @@ Speed: 40 ft., burrow 10 ft.
 Melee: bite +23 (2d6+10/17-20 plus disease), 2 claws +23 (1d8+7/19-20 plus disease)
 Reach: 5
 Reach P: 10 ft. with bite
-Sneak: +2d6
 Space: 5
-Spec Att: bolster disease, powerful bite, savage the sick
+Spec Att: bolster disease, powerful bite, savage the sick, sneak attack +2d6
 :::
 
 ::: statblock

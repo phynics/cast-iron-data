@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+7"
 will = "+7"
 melee = "2 slams +12 (2d6)"
-special_attacks = "canopic consumption"
+special_attacks = "canopic consumption~distraction (DC 18)"
 abilities = ["11", "19", "-", "2", "10", "15"]
 +++
 
@@ -33,7 +33,7 @@ viscera that hovers in the air._
 ::: statblock
 Challenge rating: 6
 Initiative: +8
-Lifesense: present
+Senses: Lifesense
 Alignment: Neutral evil
 Perception: +6
 Size: small
@@ -62,9 +62,8 @@ Weaknesses: vulnerable to channeled energy
 
 ::: statblock
 Speed: 10 ft., fly 30 ft. (poor)
-Distraction: 18
 Melee: 2 slams +12 (2d6)
-Spec Att: canopic consumption
+Spec Att: canopic consumption, distraction (DC 18)
 :::
 
 ### Statistics

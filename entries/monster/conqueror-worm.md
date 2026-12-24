@@ -23,7 +23,7 @@ fortitude = "+21"
 reflex = "+18"
 will = "+24"
 melee = "bite +31 (6d8+18/19-20 plus 8d6 acid), slam +31 (4d10+18/19-20)"
-special_attacks = "mental invader"
+special_attacks = "breath weapon (100-ft. line, 20d8 acid, Reflex DC 34 half, usable every 1d4 rounds)~fast swallow~mental invader~swallow whole (8d6 bludgeoning and 8d6 acid damage, AC 24, 40 hp)"
 special_qualities = "deific"
 abilities = ["47", "24", "30", "31", "22", "29"]
 +++
@@ -63,15 +63,11 @@ Sr: 32
 ### Offense
 
 ::: statblock
-Speed: 60 ft., burrow 30 ft.
-Br Weap: 100-ft. line, 20d8 acid, Reflex DC 34 half, usable every 1d4 rounds
-F Swallow: present
+Speed: 60 ft., burrow 30 ft.; _[air walk](ref/spell/air-walk)_
 Melee: bite +31 (6d8+18/19-20 plus 8d6 acid), slam +31 (4d10+18/19-20)
 Reach: 30
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 30
-Spec Att: mental invader
-Swallow: 8d6 bludgeoning and 8d6 acid damage, AC 24, 40 hp
+Spec Att: breath weapon (100-ft. line, 20d8 acid, Reflex DC 34 half, usable every 1d4 rounds), fast swallow, mental invader, swallow whole (8d6 bludgeoning and 8d6 acid damage, AC 24, 40 hp)
 :::
 
 ::: statblock

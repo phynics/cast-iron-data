@@ -23,7 +23,7 @@ fortitude = "+9"
 reflex = "+4"
 will = "+9"
 melee = "3 claws +9 (1d8+3 plus grab), bite +10 (1d6+3)"
-special_attacks = "implant eggs"
+special_attacks = "breath weapon (30-ft. line, 2d6 acid damage plus recurring damage, Reflex DC 18 half, usable every 1d4 rounds)~constrict (1d8+3)~implant eggs"
 special_qualities = "no breath"
 abilities = ["16", "12", "19", "5", "12", "10"]
 +++
@@ -62,13 +62,11 @@ Resist: electricity 5, fire 5
 
 ::: statblock
 Speed: 0 ft., fly 60 ft. (good)
-Br Weap: 30-ft. line, 2d6 acid damage plus recurring damage, Reflex DC 18 half, usable every 1d4 rounds
-Constrict: 1d8+3
 Melee: 3 claws +9 (1d8+3 plus [grab](ref/umr/grab)), bite +10 (1d6+3)
 Reach: 5
 Reach P: 10 ft. with claws
 Space: 5
-Spec Att: implant eggs
+Spec Att: breath weapon (30-ft. line, 2d6 acid damage plus recurring damage, Reflex DC 18 half, usable every 1d4 rounds), constrict (1d8+3), implant eggs
 :::
 
 ### Statistics

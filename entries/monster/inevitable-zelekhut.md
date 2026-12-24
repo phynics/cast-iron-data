@@ -18,7 +18,7 @@ subtypes = ["extraplanar", "inevitable", "lawful"]
 size = "large"
 alignment = "lawful neutral"
 ac = "24/15/18"
-hp = "115~10d10+60"
+hp = "115 (10d10+60); regeneration 5 (chaotic)"
 fortitude = "+10"
 reflex = "+8"
 will = "+10"
@@ -49,13 +49,12 @@ Armor class: 24
 Touch: 15
 Flat-footed: 18
 AC modifiers: +5 Dex, +1 dodge, +9 natural, -1 size
-Hit points: 115 (10d10+60)
+Hit points: 115 (10d10+60); [regeneration](ref/umr/regeneration) 5 (chaotic)
 Fort: +10
 Ref: +8
 Will: +10
 Defensive abilities: constructed
 Dr: 10/chaotic
-Regen: 5 (chaotic)
 Sr: 20
 :::
 

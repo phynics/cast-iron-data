@@ -25,7 +25,7 @@ reflex = "+5"
 will = "+9"
 melee = "mwk dagger +5/+0 (1d3-3/19-20)"
 ranged = "dagger +10 (1d3-3/19-20)"
-special_attacks = "staff of order (4 rounds, 1/day)"
+special_attacks = "channel negative energy (5/day, DC 16, 4d6)~staff of order (4 rounds, 1/day)"
 special_qualities = "crafty"
 abilities = ["4", "16", "10", "10", "16", "14"]
 +++
@@ -64,10 +64,9 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 
 ::: statblock
 Speed: 30 ft.
-Ch N En: 5/day, DC 16, 4d6
 Melee: mwk dagger +5/+0 (1d3-3/19-20)
 Ranged: dagger +10 (1d3-3/19-20)
-Spec Att: staff of order (4 rounds, 1/day)
+Spec Att: channel negative energy (5/day, DC 16, 4d6), staff of order (4 rounds, 1/day)
 :::
 
 ::: statblock

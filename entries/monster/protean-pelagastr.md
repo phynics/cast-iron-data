@@ -21,12 +21,12 @@ subtypes = ["chaotic", "extraplanar", "incorporeal", "protean", "shapechanger"]
 size = "medium"
 alignment = "chaotic neutral"
 ac = "20/20/14"
-hp = "105~10d10+50"
+hp = "105 (10d10+50); fast healing 5"
 fortitude = "+10"
 reflex = "+13"
 will = "+10"
 melee = "bite +16 touch (1d6), 2 claws +16 touch (1d4), tail slap +12 (1d6+6)"
-special_attacks = "overshadowing ego~spirit coils~warpwave"
+special_attacks = "constrict (1d6+4)~overshadowing ego~spirit coils~warpwave"
 special_qualities = "blending scales, change shape (polymorph)"
 abilities = ["-", "23", "21", "16", "16", "19"]
 +++
@@ -54,15 +54,13 @@ Armor class: 20
 Touch: 20
 Flat-footed: 14
 AC modifiers: +4 deflection, +6 Dex
-Hit points: 105 (10d10+50)
+Hit points: 105 (10d10+50); [fast healing](ref/umr/fast-healing) 5
 Fort: +10
 Ref: +13
 Will: +10
-Defensive abilities: amorphous anatomy, _[freedom of movement](ref/spell/freedom-of-movement)_
+Defensive abilities: amorphous anatomy, _[freedom of movement](ref/spell/freedom-of-movement)_, incorporeal
 Dr: 5/lawful
-Fh: 5
 Immune: acid, polymorph
-Incorporeal: present
 Resist: electricity 10, sonic 10
 Sr: 19
 :::
@@ -71,9 +69,8 @@ Sr: 19
 
 ::: statblock
 Speed: fly 30 ft. (perfect)
-Constrict: 1d6+4
 Melee: bite +16 touch (1d6), 2 claws +16 touch (1d4), tail slap +12 (1d6+6)
-Spec Att: overshadowing ego, spirit coils, warpwave
+Spec Att: constrict (1d6+4), overshadowing ego, spirit coils, warpwave
 :::
 
 ::: statblock

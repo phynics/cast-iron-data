@@ -27,6 +27,7 @@ fortitude = "+8"
 reflex = "+4"
 will = "+8"
 melee = "5 tentacles +7 (1d4+2 plus grab)"
+special_attacks = "constrict (1d4+2)"
 special_qualities = "amphibious, hibernation, limited starflight, no breath"
 abilities = ["15", "14", "19", "20", "16", "17"]
 +++
@@ -65,7 +66,7 @@ Resist: fire 10
 
 ::: statblock
 Speed: 30 ft., swim 40 ft., fly 20 ft. (clumsy)
-Constrict: 1d4+2
+Spec Att: constrict (1d4+2)
 Melee: 5 tentacles +7 (1d4+2 plus [grab](ref/umr/grab))
 :::
 

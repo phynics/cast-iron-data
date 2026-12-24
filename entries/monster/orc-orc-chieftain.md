@@ -55,8 +55,7 @@ Hit points: 99 (10d10+40)
 Fort: +9
 Ref: +6
 Will: +1 (+3 vs. fear)
-Defensive abilities: bravery +3
-Ferocity: present
+Defensive abilities: bravery +3, ferocity
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 :::
 

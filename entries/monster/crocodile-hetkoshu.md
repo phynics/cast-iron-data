@@ -22,7 +22,7 @@ fortitude = "+16"
 reflex = "+9"
 will = "+11"
 melee = "bite +23 (3d6+15/19-20 plus grab), tail slap +17 (4d8+7)"
-special_attacks = "death roll (3d6+15 plus trip)~savage rush"
+special_attacks = "death roll (3d6+15 plus trip)~fast swallow~savage rush~swallow whole (3d6+15 bludgeoning damage, AC 19, 17 hp)"
 special_qualities = "hold breath"
 abilities = ["40", "10", "25", "1", "18", "7"]
 +++
@@ -58,12 +58,10 @@ Will: +11
 
 ::: statblock
 Speed: 20 ft., swim 30 ft.
-F Swallow: present
 Melee: bite +23 (3d6+15/19-20 plus [grab](ref/umr/grab)), tail slap +17 (4d8+7)
 Reach: 15
 Space: 20
-Spec Att: death roll (3d6+15 plus [trip](ref/umr/trip)), savage rush
-Swallow: 3d6+15 bludgeoning damage, AC 19, 17 hp
+Spec Att: death roll (3d6+15 plus [trip](ref/umr/trip)), fast swallow, savage rush, swallow whole (3d6+15 bludgeoning damage, AC 19, 17 hp)
 :::
 
 ### Statistics

@@ -27,6 +27,7 @@ fortitude = "+4"
 reflex = "+7"
 will = "+2"
 melee = "swarm (1d6 plus distraction)"
+special_attacks = "distraction (DC 12)"
 abilities = ["9", "15", "12", "1", "12", "2"]
 +++
 
@@ -62,7 +63,7 @@ Defensive abilities: swarm traits
 
 ::: statblock
 Speed: 20 ft., climb 20 ft., swim 20 ft.
-Distraction: 12
+Spec Att: distraction (DC 12)
 Melee: swarm (1d6 plus distraction)
 Reach: 0
 Space: 10

@@ -24,7 +24,7 @@ fortitude = "-1"
 reflex = "+5"
 will = "+5"
 melee = "+1 pliers +8 (1d4-2/19-20/×2), bite +7 (1d4-3 plus paralysis)"
-special_attacks = "death throes~pliers~tricky thief"
+special_attacks = "death throes~paralysis (1d3 rounds, DC 11)~pliers~tricky thief"
 abilities = ["5", "14", "9", "8", "15", "14"]
 +++
 
@@ -62,11 +62,10 @@ Dr: 2/cold iron
 ::: statblock
 Speed: 15 ft., fly 60 ft. (perfect)
 Melee: +1 pliers +8 (1d4-2/19-20/×2), bite +7 (1d4-3 plus paralysis)
-Paralysis: 1d3 rounds, DC 11
 Reach: 0
 Reach P: 5 ft. with pliers
 Space: 1
-Spec Att: death throes, pliers, tricky thief
+Spec Att: death throes, paralysis (1d3 rounds, DC 11), pliers, tricky thief
 :::
 
 ::: statblock

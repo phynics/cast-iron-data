@@ -19,13 +19,13 @@ subtypes = ["fire", "giant"]
 size = "large"
 alignment = "lawful evil"
 ac = "31/11/30"
-hp = "158~15d8+3d10+75~18"
+hp = "158 (18 HD; 15d8+3d10+75)"
 fortitude = "+16"
 reflex = "+7"
 will = "+11 (+1 vs. fear)"
 melee = "+1 flaming warhammer +27/+22/+17 (2d6+13/×3)"
 ranged = "rock +15/+10/+5 (1d8+18 plus 1d6 fire)"
-special_attacks = "heated rock"
+special_attacks = "heated rock~rock throwing (120 ft.)"
 special_qualities = "armor training 1"
 abilities = ["35", "13", "19", "12", "16", "10"]
 +++
@@ -51,14 +51,13 @@ Armor class: 31
 Touch: 11
 Flat-footed: 30
 AC modifiers: +9 armor, +1 deflection, +1 Dex, +8 natural, +3 shield, -1 size
-Hit points: 158 (15d8+3d10+75\~18)
+Hit points: 158 (18 HD; 15d8+3d10+75)
 Fort: +16
 Ref: +7
 Will: +11 (+1 vs. fear)
-Defensive abilities: bravery +1
+Defensive abilities: bravery +1, rock catching
 Immune: fire
-Rock Ct: present
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
@@ -68,9 +67,8 @@ Speed: 30 ft.
 Melee: +1 flaming warhammer +27/+22/+17 (2d6+13/×3)
 Ranged: rock +15/+10/+5 (1d8+18 plus 1d6 fire)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: heated rock
+Spec Att: heated rock, rock throwing (120 ft.)
 :::
 
 ### Statistics

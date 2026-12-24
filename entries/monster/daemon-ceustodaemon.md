@@ -23,6 +23,7 @@ fortitude = "+9"
 reflex = "+3"
 will = "+8"
 melee = "bite +11 (2d6+4), 2 claws +11 (1d6+4)"
+special_attacks = "breath weapon (30-ft. cone; 6d6 fire damage; Reflex DC 17 for half; usable once every 1d4 rounds)"
 special_qualities = "drawn to service"
 abilities = ["18", "13", "16", "11", "14", "15"]
 +++
@@ -62,7 +63,7 @@ Resist: cold 10, electricity 10, fire 10
 
 ::: statblock
 Speed: 30 ft.
-Br Weap: 30-ft. cone; 6d6 fire damage; Reflex DC 17 for half; usable once every 1d4 rounds
+Spec Att: breath weapon (30-ft. cone; 6d6 fire damage; Reflex DC 17 for half; usable once every 1d4 rounds)
 Melee: bite +11 (2d6+4), 2 claws +11 (1d6+4)
 Reach: 10
 Space: 10

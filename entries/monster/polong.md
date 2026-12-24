@@ -24,7 +24,7 @@ fortitude = "+8"
 reflex = "+7"
 will = "+11"
 melee = "incorporeal touch +12 (6d8 plus 1d4 bleed and terrible wounds)"
-special_attacks = "terrible wounds"
+special_attacks = "bleed (1d4)~terrible wounds"
 abilities = ["-", "18", "-", "13", "14", "20"]
 +++
 
@@ -54,9 +54,8 @@ Hit points: 95 (10d8+50)
 Fort: +8
 Ref: +7
 Will: +11
-Chan Res: +2
+Defensive abilities: incorporeal, channel resistance +2
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 Weaknesses: bottle-bound (DC 22)
 :::
 
@@ -64,9 +63,8 @@ Weaknesses: bottle-bound (DC 22)
 
 ::: statblock
 Speed: fly 40 ft. (perfect)
-Bleed: 1d4
 Melee: incorporeal touch +12 (6d8 plus 1d4 bleed and terrible wounds)
-Spec Att: terrible wounds
+Spec Att: bleed (1d4), terrible wounds
 :::
 
 ### Statistics

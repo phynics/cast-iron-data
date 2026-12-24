@@ -53,7 +53,7 @@ Hit points: 85 (10d10+30)
 Fort: +7
 Ref: +11
 Will: +9
-Improved evasion: present
+Defensive abilities: improved evasion
 :::
 
 ### Offense

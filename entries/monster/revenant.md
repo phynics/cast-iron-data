@@ -26,7 +26,7 @@ fortitude = "+7"
 reflex = "+6"
 will = "+7"
 melee = "2 claws +14 (1d8+7 plus grab)"
-special_attacks = "baleful shriek"
+special_attacks = "baleful shriek~constrict (1d6+7)"
 special_qualities = "reason to hate"
 abilities = ["24", "17", "-", "7", "12", "19"]
 +++
@@ -66,9 +66,8 @@ Weaknesses: self-loathing
 
 ::: statblock
 Speed: 30 ft.
-Constrict: 1d6+7
 Melee: 2 claws +14 (1d8+7 plus [grab](ref/umr/grab))
-Spec Att: baleful shriek
+Spec Att: baleful shriek, constrict (1d6+7)
 :::
 
 ### Statistics

@@ -23,7 +23,7 @@ fortitude = "+14"
 reflex = "+12"
 will = "+6; +4 vs. poison, +4 resistance vs. evil"
 melee = "bite +23 (1d8+8 plus grab), 2 claws +23 (1d6+8)"
-special_attacks = "roar"
+special_attacks = "roar~pounce~rake (2 claws +23, 1d6+8)"
 special_qualities = "lay on hands (7d6, 9/day, as a 14th-level paladin)"
 abilities = ["27", "17", "20", "14", "14", "15"]
 +++
@@ -66,9 +66,7 @@ Sr: 23
 ::: statblock
 Speed: 60 ft.
 Melee: bite +23 (1d8+8 plus [grab](ref/umr/grab)), 2 claws +23 (1d6+8)
-Pounce: present
-Rake: 2 claws +23, 1d6+8
-Spec Att: roar
+Spec Att: roar, pounce, rake (2 claws +23, 1d6+8)
 :::
 
 ::: statblock

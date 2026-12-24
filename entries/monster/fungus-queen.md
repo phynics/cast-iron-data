@@ -27,7 +27,7 @@ fortitude = "+13"
 reflex = "+7"
 will = "+7"
 melee = "2 claws +14 (1d6+5), 4 tentacles +12 (1d4+2 plus grab)"
-special_attacks = "compel plants~create spawn~sporepod"
+special_attacks = "compel plants~constrict (1d4+5)~create spawn~energy drain (1 level, DC 23)~sporepod"
 special_qualities = "plant empathy +23"
 abilities = ["21", "17", "21", "18", "16", "24"]
 +++
@@ -68,10 +68,8 @@ Sr: 20
 
 ::: statblock
 Speed: 20 ft.
-Constrict: 1d4+5
-E Drain: 1 level, DC 23
 Melee: 2 claws +14 (1d6+5), 4 tentacles +12 (1d4+2 plus [grab](ref/umr/grab))
-Spec Att: compel plants, create spawn, sporepod
+Spec Att: compel plants, constrict (1d4+5), create spawn, energy drain (1 level, DC 23), sporepod
 :::
 
 ::: statblock

@@ -24,7 +24,7 @@ fortitude = "+9"
 reflex = "+7"
 will = "+9"
 melee = "bite +14 (1d6+5), 2 claws +14 (1d6+5)"
-special_attacks = "dreadful ravings"
+special_attacks = "dreadful ravings~rend (2 claws, 1d6+3+7)"
 abilities = ["20", "12", "19", "14", "17", "19"]
 +++
 
@@ -54,8 +54,7 @@ Hit points: 85 (9d10+36)
 Fort: +9
 Ref: +7
 Will: +9
-Defensive abilities: lunatic insight
-Ferocity: present
+Defensive abilities: ferocity, lunatic insight
 Immune: confusion, fear, insanity
 Sr: 18
 :::
@@ -65,8 +64,7 @@ Sr: 18
 ::: statblock
 Speed: 30 ft.
 Melee: bite +14 (1d6+5), 2 claws +14 (1d6+5)
-Rend: 2 claws, 1d6+3+7
-Spec Att: dreadful ravings
+Spec Att: dreadful ravings, rend (2 claws, 1d6+3+7)
 :::
 
 ::: statblock

@@ -18,13 +18,13 @@ subtypes = ["mythic", "udaeus"]
 size = "medium"
 alignment = "neutral"
 ac = "22/11/21"
-hp = "38~4d8+20"
+hp = "38 (4d8+20); fast healing 1"
 fortitude = "+7"
 reflex = "+2"
 will = "+2"
 melee = "+1 shortspear +9 (1d6+6)"
 ranged = "mwk javelin +5 (1d6+3)"
-special_attacks = "infuse arms and armor"
+special_attacks = "infuse arms and armor~mythic power (1/day, surge +1d6)"
 special_qualities = "armor and weapon training, fighter training"
 abilities = ["17", "13", "16", "10", "12", "9"]
 +++
@@ -53,11 +53,10 @@ Armor class: 22
 Touch: 11
 Flat-footed: 21
 AC modifiers: +7 armor, +1 Dex, +1 natural, +3 shield
-Hit points: 38 (4d8+20)
+Hit points: 38 (4d8+20); [fast healing](ref/umr/fast-healing) 1
 Fort: +7
 Ref: +2
 Will: +2
-Fh: 1
 Resist: fire 30 (see energy resistance below)
 :::
 
@@ -65,10 +64,9 @@ Resist: fire 30 (see energy resistance below)
 
 ::: statblock
 Speed: 20 ft.
-M Power: 1/day, surge +1d6
 Melee: +1 shortspear +9 (1d6+6)
 Ranged: mwk javelin +5 (1d6+3)
-Spec Att: infuse arms and armor
+Spec Att: infuse arms and armor, mythic power (1/day, surge +1d6)
 :::
 
 ::: statblock

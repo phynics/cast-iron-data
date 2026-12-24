@@ -18,12 +18,12 @@ subtypes = ["mythic", "swarm"]
 size = "diminutive"
 alignment = "neutral evil"
 ac = "32/24/24"
-hp = "279~21d10+164"
+hp = "279 (21d10+164); fast healing 10"
 fortitude = "+18"
 reflex = "+21"
 will = "+13; second save"
 melee = "swarm (5d6 plus 5d6 blight, distraction, and soul bleed)"
-special_attacks = "create spawn~soul bleed"
+special_attacks = "create spawn~distraction (DC 26)~mythic power (8/day, surge +1d10)~soul bleed"
 special_qualities = "multiply (bat swarm with soul bleed [Fort DC 11])"
 abilities = ["6", "25", "18", "11", "18", "9"]
 +++
@@ -58,27 +58,23 @@ Armor class: 32
 Touch: 24
 Flat-footed: 24
 AC modifiers: +7 Dex, +1 dodge, +8 natural, +2 profane, +4 size
-Hit points: 279 (21d10+164)
+Hit points: 279 (21d10+164); [fast healing](ref/umr/fast-healing) 10
 Fort: +18
 Ref: +21
 Will: +13; second save
-Defensive abilities: profane protection, swarm traits
+Defensive abilities: profane protection, swarm traits, unstoppable
 Dr: 10/epic
-Fh: 10
 Immune: weapon damage
-Unstop: present
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 5 ft., fly 40 ft. (good)
-Distraction: 26
-M Power: 8/day, surge +1d10
 Melee: swarm (5d6 plus 5d6 blight, distraction, and soul bleed)
 Reach: 0
 Space: 20
-Spec Att: create spawn, soul bleed
+Spec Att: create spawn, distraction (DC 26), mythic power (8/day, surge +1d10), soul bleed
 :::
 
 ### Statistics

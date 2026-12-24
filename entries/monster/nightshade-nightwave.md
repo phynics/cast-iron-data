@@ -23,6 +23,7 @@ fortitude = "+18"
 reflex = "+16"
 will = "+25"
 melee = "bite +35 (5d10+22/19-20 plus 4d6 cold, energy drain, and grab), tail slap +30 (4d8+12/19-20 plus 4d6 cold)"
+special_attacks = "channel energy (10d6, DC 33, 10/day)~energy drain (2 levels, DC 31)~swallow whole (5d10+28 bludgeoning plus energy drain, AC 25, 39 hp)"
 abilities = ["49", "16", "-", "22", "21", "25"]
 +++
 
@@ -63,12 +64,10 @@ Weaknesses: light aversion
 
 ::: statblock
 Speed: swim 60 ft., fly 60 ft. (good)
-Ch En: 10d6, DC 33, 10/day
-E Drain: 2 levels, DC 31
+Spec Att: channel energy (10d6, DC 33, 10/day), energy drain (2 levels, DC 31), swallow whole (5d10+28 bludgeoning plus energy drain, AC 25, 39 hp)
 Melee: bite +35 (5d10+22/19-20 plus 4d6 cold, energy drain, and [grab](ref/umr/grab)), tail slap +30 (4d8+12/19-20 plus 4d6 cold)
 Reach: 30
 Space: 30
-Swallow: 5d10+28 bludgeoning plus energy drain, AC 25, 39 hp
 :::
 
 ::: statblock

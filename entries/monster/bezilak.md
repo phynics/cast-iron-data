@@ -24,6 +24,7 @@ fortitude = "+20"
 reflex = "+13"
 will = "+13"
 melee = "2 pincers +25 (2d8+5/19-20), claw +25 (2d8+5), bite +25 (1d6+5), rod of withering +28 (1d4 Str and 1d4 Con)"
+special_attacks = "rend (2 pincers, 2d8+16)~sneak attack +4d6"
 special_qualities = "rogue talents (bleeding attack +4, combat trick, honeyed words, surprise attack), trapfinding +4"
 abilities = ["33", "16", "30", "18", "16", "24"]
 +++
@@ -56,14 +57,11 @@ Hit points: 310 (12d10+8d8+208\~20)
 Fort: +20
 Ref: +13
 Will: +13
-Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
+Defensive abilities: evasion, _[freedom of movement](ref/spell/freedom-of-movement)_, improved uncanny dodge, trap sense +2
 Dr: 10/good
-Evasion: present
 Immune: electricity, poison
-Improved uncanny dodge: present
 Resist: acid 10, cold 10, fire 10
 Sr: 24
-Trap S: +2
 :::
 
 ### Offense
@@ -72,8 +70,7 @@ Trap S: +2
 Speed: 40 ft.
 Melee: 2 pincers +25 (2d8+5/19-20), claw +25 (2d8+5), bite +25 (1d6+5), rod of withering +28 (1d4 Str and 1d4 Con)
 Reach: 15
-Rend: 2 pincers, 2d8+16
-Sneak: +4d6
+Spec Att: rend (2 pincers, 2d8+16), sneak attack +4d6
 Space: 15
 :::
 

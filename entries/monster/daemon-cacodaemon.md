@@ -18,7 +18,7 @@ subtypes = ["daemon", "evil", "extraplanar"]
 size = "tiny"
 alignment = "neutral evil"
 ac = "16/12/16"
-hp = "19~3d10+3"
+hp = "19 (3d10+3); fast healing 2"
 fortitude = "+2"
 reflex = "+5"
 will = "+4"
@@ -50,12 +50,11 @@ Armor class: 16
 Touch: 12
 Flat-footed: 16
 AC modifiers: +4 natural, +2 size
-Hit points: 19 (3d10+3)
+Hit points: 19 (3d10+3); [fast healing](ref/umr/fast-healing) 2
 Fort: +2
 Ref: +5
 Will: +4
 Dr: 5/good or silver
-Fh: 2
 Immune: acid, death effects, disease, poison
 Resist: cold 10, electricity 10, fire 10
 :::

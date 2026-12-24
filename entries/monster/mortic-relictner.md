@@ -58,7 +58,7 @@ Will: +10; +10 vs. environmental effects and traps within bonded ruin
 Defensive abilities: death gasp, negative energy affinity
 Dr: 5/-
 Immune: curses
-Vulner: _consecration_
+Weaknesses: vulnerable to _consecration_
 :::
 
 ### Offense

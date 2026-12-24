@@ -23,6 +23,7 @@ fortitude = "+11"
 reflex = "+12"
 will = "+11"
 melee = "bite +20 (1d8+8), 2 claws +20 (1d8+8)"
+special_attacks = "pounce~rend (2 claws, 1d8+12)"
 special_qualities = "swamp stride, trophy hunter"
 abilities = ["27", "18", "20", "7", "17", "8"]
 +++
@@ -63,9 +64,8 @@ Resist: cold 10
 ::: statblock
 Speed: 30 ft.
 Melee: bite +20 (1d8+8), 2 claws +20 (1d8+8)
-Pounce: present
+Spec Att: pounce, rend (2 claws, 1d8+12)
 Reach: 10
-Rend: 2 claws, 1d8+12
 Space: 10
 :::
 

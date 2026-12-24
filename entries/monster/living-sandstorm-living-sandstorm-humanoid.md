@@ -24,7 +24,7 @@ fortitude = "+9"
 reflex = "+15"
 will = "+12"
 melee = "2 slams +24 (1d8+10 plus distraction)"
-special_attacks = "slashing sand"
+special_attacks = "distraction (DC 22)~slashing sand"
 special_qualities = "change shape (humanoid form or sandstorm form; polymorph), compression"
 abilities = ["31", "22", "21", "12", "12", "13"]
 +++
@@ -64,9 +64,8 @@ Immune: elemental traits
 
 ::: statblock
 Speed: 30 ft., burrow 30 ft.
-Distraction: 22
 Melee: 2 slams +24 (1d8+10 plus distraction)
-Spec Att: slashing sand
+Spec Att: distraction (DC 22), slashing sand
 :::
 
 ### Statistics

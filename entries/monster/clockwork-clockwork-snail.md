@@ -56,16 +56,15 @@ Ref: +9
 Will: +4
 Dr: 5/adamantine
 Immune: [construct traits](ref/umr/construct-traits), eidite sickness
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 30 ft., climb 20 ft.
+Speed: 30 ft., climb 20 ft.; improved charge, tracks
 Melee: mwk dire flail +18/+13/+8 (1d8+7), mwk dire flail +18 (1d8+3)
 Reach: 5
-Sp Extra: improved charge, tracks
 Space: 10
 :::
 

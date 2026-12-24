@@ -24,7 +24,7 @@ fortitude = "+18"
 reflex = "+11"
 will = "+15"
 melee = "2 slams +32 (2d12+12/19-20 plus 3d6 negative energy)"
-special_attacks = "entropic strikes~negative energy capacitance"
+special_attacks = "channel negative energy (8d6, DC 19, 4/day)~entropic strikes~negative energy capacitance"
 abilities = ["34", "14", "21", "12", "15", "13"]
 +++
 
@@ -63,13 +63,11 @@ Immune: death effects, elemental traits, energy drain, negative energy
 ### Offense
 
 ::: statblock
-Speed: 30 ft., burrow 20 ft.
-Ch N En: 8d6, DC 19, 4/day
+Speed: 30 ft., burrow 20 ft.; earth glide
 Melee: 2 slams +32 (2d12+12/19-20 plus 3d6 negative energy)
 Reach: 15
-Sp Extra: earth glide
 Space: 15
-Spec Att: entropic strikes, negative energy capacitance
+Spec Att: channel negative energy (8d6, DC 19, 4/day), entropic strikes, negative energy capacitance
 :::
 
 ::: statblock

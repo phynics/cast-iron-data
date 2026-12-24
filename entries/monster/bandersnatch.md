@@ -18,13 +18,13 @@ creature_type = "magical beast"
 size = "gargantuan"
 alignment = "neutral"
 ac = "33/13/26"
-hp = "310~23d10+184"
+hp = "310 (23d10+184); fast healing 10"
 fortitude = "+21"
 reflex = "+20"
 will = "+11"
 melee = "bite +32 (2d8+13 plus grab), 2 claws +32 (2d6+13/19-20), tail slap +27 (2d8+19/×3 plus pain)"
 ranged = "4 quills +26 (1d10+13/19-20)"
-special_attacks = "bounding charge~brutal tail~lash out"
+special_attacks = "bounding charge~brutal tail~gaze~lash out~pounce~rake (4 claws, +32, 2d6+13/19-20)~rend (2 claws, 2d6+19)"
 special_qualities = "planar acclimation, relentless tracker"
 abilities = ["36", "25", "27", "2", "15", "18"]
 +++
@@ -51,12 +51,11 @@ Armor class: 33
 Touch: 13
 Flat-footed: 26
 AC modifiers: +7 Dex, +20 natural, -4 size
-Hit points: 310 (23d10+184)
+Hit points: 310 (23d10+184); [fast healing](ref/umr/fast-healing) 10
 Fort: +21
 Ref: +20
 Will: +11
 Defensive abilities: quick recovery, quill defense
-Fh: 10
 Immune: fear, paralysis, poison, sleep
 :::
 
@@ -64,16 +63,12 @@ Immune: fear, paralysis, poison, sleep
 
 ::: statblock
 Speed: 60 ft., climb 20 ft.
-Gaze: present
 Melee: bite +32 (2d8+13 plus [grab](ref/umr/grab)), 2 claws +32 (2d6+13/19-20), tail slap +27 (2d8+19/×3 plus pain)
-Pounce: present
-Rake: 4 claws, +32, 2d6+13/19-20
 Ranged: 4 quills +26 (1d10+13/19-20)
 Reach: 15
 Reach P: 20 ft. with tail slap
-Rend: 2 claws, 2d6+19
 Space: 20
-Spec Att: bounding charge, brutal tail, lash out
+Spec Att: bounding charge, brutal tail, gaze, lash out, pounce, rake (4 claws, +32, 2d6+13/19-20), rend (2 claws, 2d6+19)
 :::
 
 ### Statistics

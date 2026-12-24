@@ -18,7 +18,7 @@ creature_type = "aberration"
 size = "huge"
 alignment = "chaotic evil"
 ac = "23/15/16"
-hp = "142~15d8+75"
+hp = "142 (15d8+75); fast healing 5"
 fortitude = "+12"
 reflex = "+11"
 will = "+13; +4 vs. psychic spells"
@@ -50,13 +50,12 @@ Armor class: 23
 Touch: 15
 Flat-footed: 16
 AC modifiers: +6 Dex, +1 dodge, +8 natural, -2 size
-Hit points: 142 (15d8+75)
+Hit points: 142 (15d8+75); [fast healing](ref/umr/fast-healing) 5
 Fort: +12
 Ref: +11
 Will: +13; +4 vs. psychic spells
 Defensive abilities: psychic resilience
 Dr: 10/slashing and magic
-Fh: 5
 Immune: mind-affecting effects, poison
 Sr: 21
 :::

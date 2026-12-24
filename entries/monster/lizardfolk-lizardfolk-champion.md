@@ -19,7 +19,7 @@ subtypes = ["reptilian"]
 size = "medium"
 alignment = "neutral"
 ac = "27/10/27"
-hp = "100~2d8+9d10+42~11"
+hp = "100 (11 HD; 2d8+9d10+42)"
 fortitude = "+12"
 reflex = "+3"
 will = "+4"
@@ -50,7 +50,7 @@ Armor class: 27
 Touch: 10
 Flat-footed: 27
 AC modifiers: +9 armor, +5 natural, +3 shield
-Hit points: 100 (2d8+9d10+42\~11)
+Hit points: 100 (11 HD; 2d8+9d10+42)
 Fort: +12
 Ref: +3
 Will: +4

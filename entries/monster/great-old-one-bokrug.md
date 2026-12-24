@@ -18,12 +18,12 @@ subtypes = ["aquatic", "chaotic", "extraplanar", "Great Old One"]
 size = "large"
 alignment = "chaotic neutral"
 ac = "45/27/37"
-hp = "645~30d10+480"
+hp = "645 (30d10+480); fast healing 20"
 fortitude = "+33"
 reflex = "+25"
 will = "+22"
 melee = "bite +44 (4d8+22/19-20), 2 claws +44 (2d8+22/19-20), sting +44 (3d6+22/19-20 plus poison), tentacle beard +39 (4d6+22 plus grab)"
-special_attacks = "critical poisoning~poison~powerful blows (bite, claws, sting, tentacle beard)~vengeful dreams"
+special_attacks = "constrict (4d6+22)~critical poisoning~mythic power (10/day, surge +1d12)~poison~powerful blows (bite, claws, sting, tentacle beard)~vengeful dreams"
 special_qualities = "amphibious, otherworldly insight"
 abilities = ["40", "27", "42", "22", "30", "27"]
 +++
@@ -52,13 +52,12 @@ Armor class: 45
 Touch: 27
 Flat-footed: 37
 AC modifiers: +8 Dex, +10 insight, +18 natural, -1 size
-Hit points: 645 (30d10+480)
+Hit points: 645 (30d10+480); [fast healing](ref/umr/fast-healing) 20
 Fort: +33
 Ref: +25
 Will: +22
 Defensive abilities: immortality, insanity (DC 41), spines
 Dr: 15/epic and lawful
-Fh: 20
 Immune: ability damage, ability drain, aging, cold, death effects, disease, energy drain, mind-affecting effects, paralysis, petrification, poison
 Resist: acid 30, fire 30
 Sr: 38
@@ -67,14 +66,11 @@ Sr: 38
 ### Offense
 
 ::: statblock
-Speed: 50 ft., swim 120 ft.
-Constrict: 4d6+22
-M Power: 10/day, surge +1d12
+Speed: 50 ft., swim 120 ft.; _[air walk](ref/spell/air-walk)_
 Melee: bite +44 (4d8+22/19-20), 2 claws +44 (2d8+22/19-20), sting +44 (3d6+22/19-20 plus poison), tentacle beard +39 (4d6+22 plus [grab](ref/umr/grab))
 Reach: 10
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 10
-Spec Att: critical poisoning, poison, powerful blows (bite, claws, sting, tentacle beard), vengeful dreams
+Spec Att: constrict (4d6+22), critical poisoning, mythic power (10/day, surge +1d12), poison, powerful blows (bite, claws, sting, tentacle beard), vengeful dreams
 :::
 
 ::: statblock

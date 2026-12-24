@@ -24,6 +24,7 @@ fortitude = "+4"
 reflex = "+6"
 will = "+0"
 melee = "bite +3 (1d4+1 plus attach and bleed)"
+special_attacks = "bleed (1d4)"
 special_qualities = "glide"
 abilities = ["12", "16", "12", "1", "11", "3"]
 +++
@@ -35,10 +36,9 @@ its hunger._
 Challenge rating: 1
 Type: animal
 Initiative: +3
-Keen Scent: present
 Alignment: Neutral
 Perception: +7
-Senses: Low-light vision
+Senses: Keen scent, Low-light vision
 Size: small
 Subtype: Aquatic
 Experience points: 400
@@ -55,14 +55,14 @@ Hit points: 11 (2d8+2)
 Fort: +4
 Ref: +6
 Will: +0
-Ferocity: present
+Defensive abilities: ferocity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 5 ft., swim 70 ft.
-Bleed: 1d4
+Spec Att: bleed (1d4)
 Melee: bite +3 (1d4+1 plus attach and bleed)
 :::
 

@@ -24,7 +24,7 @@ fortitude = "+11"
 reflex = "+7"
 will = "+11"
 melee = "sting +16 (1d8+5 plus poison and probe intellect), 3 tentacles +14 (1d6+2 plus grab)"
-special_attacks = "adaptive digestion~poison"
+special_attacks = "adaptive digestion~engulf (DC 22)~poison"
 special_qualities = "compression"
 abilities = ["21", "15", "18", "12", "14", "11"]
 +++
@@ -64,13 +64,11 @@ Resist: cold 10
 ### Offense
 
 ::: statblock
-Speed: 20 ft., burrow 20 ft., swim 30 ft., burrow (wet earth or saturated stone only)
-Engulf: DC 22
+Speed: 20 ft., burrow 20 ft. (wet earth or saturated stone only), swim 30 ft.; aquiferous glide
 Melee: sting +16 (1d8+5 plus poison and probe intellect), 3 tentacles +14 (1d6+2 plus [grab](ref/umr/grab))
 Reach: 10
-Sp Extra: aquiferous glide
 Space: 10
-Spec Att: adaptive digestion, poison
+Spec Att: adaptive digestion, engulf (DC 22), poison
 :::
 
 ### Statistics

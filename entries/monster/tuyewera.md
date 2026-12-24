@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+6"
 melee = "slam +7 (1d6+4), tongue +8 (1d4+4 plus grab)"
-special_attacks = "lure~steal tongue~suffocation"
+special_attacks = "constrict (1d4+4)~lure~steal tongue~suffocation"
 abilities = ["17", "16", "-", "8", "13", "15"]
 +++
 
@@ -65,9 +65,8 @@ Weaknesses: vulnerable to sunlight
 
 ::: statblock
 Speed: 20 ft.
-Constrict: 1d4+4
 Melee: slam +7 (1d6+4), tongue +8 (1d4+4 plus [grab](ref/umr/grab))
-Spec Att: lure, steal tongue, suffocation
+Spec Att: constrict (1d4+4), lure, steal tongue, suffocation
 :::
 
 ### Statistics

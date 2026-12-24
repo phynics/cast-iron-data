@@ -23,7 +23,7 @@ fortitude = "+15"
 reflex = "+5"
 will = "+4"
 melee = "bite +17 (6d8+22 plus poison)"
-special_attacks = "poison~poisoned web (+13 ranged, DC 23, 14 hp)"
+special_attacks = "poison~poisoned web (+13 ranged, DC 23, 14 hp)~trample (4d8+22, DC 32)"
 abilities = ["41", "13", "22", "-", "10", "2"]
 +++
 
@@ -63,8 +63,7 @@ Speed: 40 ft., climb 20 ft.
 Melee: bite +17 (6d8+22 plus poison)
 Reach: 30
 Space: 30
-Spec Att: poison, poisoned web (+13 ranged, DC 23, 14 hp)
-Trample: 4d8+22, DC 32
+Spec Att: poison, poisoned web (+13 ranged, DC 23, 14 hp), trample (4d8+22, DC 32)
 :::
 
 ### Statistics

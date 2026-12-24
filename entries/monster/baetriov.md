@@ -18,11 +18,12 @@ creature_type = "undead"
 size = "medium"
 alignment = "lawful evil"
 ac = "19/18/15"
-hp = "102~12d8+48"
+hp = "102 (12d8+48); fast healing 5"
 fortitude = "+12"
 reflex = "+12"
 will = "+13"
 melee = "dagger +13 (1d4+3 plus bleed) or 2 slams +13 (1d4+3)"
+special_attacks = "sneak attack +3d6"
 special_qualities = "blood well, bloody bath"
 abilities = ["16", "19", "-", "17", "14", "18"]
 +++
@@ -49,13 +50,12 @@ Armor class: 19
 Touch: 18
 Flat-footed: 15
 AC modifiers: +1 armor, +4 Dex, +4 profane
-Hit points: 102 (12d8+48)
+Hit points: 102 (12d8+48); [fast healing](ref/umr/fast-healing) 5
 Fort: +12
 Ref: +12
 Will: +13
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 10/good and piercing
-Fh: 5
 Immune: [undead traits](ref/umr/undead-traits)
 :::
 
@@ -64,7 +64,7 @@ Immune: [undead traits](ref/umr/undead-traits)
 ::: statblock
 Speed: 30 ft.
 Melee: dagger +13 (1d4+3 plus bleed) or 2 slams +13 (1d4+3)
-Sneak: +3d6
+Spec Att: sneak attack +3d6
 :::
 
 ::: statblock

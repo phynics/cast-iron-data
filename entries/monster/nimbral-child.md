@@ -24,7 +24,7 @@ fortitude = "+8"
 reflex = "+15"
 will = "+13"
 melee = "2 claws +18 (2d8+3 plus 4d6 cold)"
-special_attacks = "breath of the void (30-ft. cone, 10d6 cold damage plus slowed, Reflex DC 21 for half, usable every 1d4 rounds)~penumbral"
+special_attacks = "breath of the void (30-ft. cone, 10d6 cold damage plus slowed, Reflex DC 21 for half, usable every 1d4 rounds)~penumbral web (+18 ranged, DC 21, 14 hp)"
 abilities = ["16", "19", "18", "13", "14", "21"]
 +++
 
@@ -65,8 +65,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 ::: statblock
 Speed: 40 ft., climb 40 ft.
 Melee: 2 claws +18 (2d8+3 plus 4d6 cold)
-Spec Att: breath of the void (30-ft. cone, 10d6 cold damage plus slowed, Reflex DC 21 for half, usable every 1d4 rounds), penumbral
-Web: +18 ranged, DC 21, 14 hp
+Spec Att: breath of the void (30-ft. cone, 10d6 cold damage plus slowed, Reflex DC 21 for half, usable every 1d4 rounds), penumbral web (+18 ranged, DC 21, 14 hp)
 :::
 
 ::: statblock

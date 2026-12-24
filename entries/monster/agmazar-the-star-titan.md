@@ -19,12 +19,12 @@ subtypes = ["cold", "kaiju"]
 size = "colossal"
 alignment = "neutral evil"
 ac = "40/22/35"
-hp = "615~30d8+480"
+hp = "615 (30d8+480); fast healing 30"
 fortitude = "+25"
 reflex = "+15"
 will = "+27"
 melee = "4 slams +33 (4d12+27/19-20/×3 plus energy drain)"
-special_attacks = "gravitic control~hurl foe~serpent arms"
+special_attacks = "channel negative energy (10d6, DC 35, 18/day)~energy drain (1 level, DC 40)~gravitic control~hurl foe~serpent arms~trample (4d6+27, DC 43)"
 special_qualities = "kaiju traits, massive, powerful blows, recovery"
 abilities = ["47", "21", "-", "6", "31", "40"]
 +++
@@ -52,30 +52,25 @@ Armor class: 40
 Touch: 22
 Flat-footed: 35
 AC modifiers: +15 deflection, +5 Dex, +18 natural, -8 size
-Hit points: 615 (30d8+480)
+Hit points: 615 (30d8+480); [fast healing](ref/umr/fast-healing) 30
 Fort: +25
 Ref: +15
 Will: +27
-Chan Res: +4
-Defensive abilities: force field, _[freedom of movement](ref/spell/freedom-of-movement)_
+Defensive abilities: channel resistance +4, force field, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 20/epic
-Fh: 30
 Immune: ability damage, ability drain, cold, death effects, disease, energy drain, fear, [undead traits](ref/umr/undead-traits)
 Resist: acid 30, electricity 30, fire 30, negative energy 30, sonic 30
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 100 ft., climb 50 ft.
-Ch N En: 10d6, DC 35, 18/day
-E Drain: 1 level, DC 40
 Melee: 4 slams +33 (4d12+27/19-20/×3 plus energy drain)
 Reach: 60
 Space: 60
-Spec Att: gravitic control, hurl foe, serpent arms
-Trample: 4d6+27, DC 43
+Spec Att: channel negative energy (10d6, DC 35, 18/day), energy drain (1 level, DC 40), gravitic control, hurl foe, serpent arms, trample (4d6+27, DC 43)
 :::
 
 ::: statblock

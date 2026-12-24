@@ -19,7 +19,7 @@ subtypes = ["native"]
 size = "huge"
 alignment = "neutral good"
 ac = "29/18/22"
-hp = "237~19d10+133"
+hp = "237 (19d10+133); fast healing 5"
 fortitude = "+18"
 reflex = "+12"
 will = "+17"
@@ -52,13 +52,12 @@ Armor class: 29
 Touch: 18
 Flat-footed: 22
 AC modifiers: +3 deflection, +6 Dex, +1 dodge, +11 natural, -2 size
-Hit points: 237 (19d10+133)
+Hit points: 237 (19d10+133); [fast healing](ref/umr/fast-healing) 5
 Fort: +18
 Ref: +12
 Will: +17
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, greater invisibility
 Dr: 10/cold iron and evil
-Fh: 5
 Immune: acid, cold
 Resist: electricity 30, fire 30
 Sr: 26

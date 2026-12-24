@@ -23,6 +23,7 @@ fortitude = "+13"
 reflex = "+7"
 will = "+6"
 melee = "gore +16 (2d8+10), slam +16 (2d6+10)"
+special_attacks = "trample (2d8+15; DC 25)"
 abilities = ["30", "10", "19", "2", "13", "7"]
 +++
 
@@ -59,7 +60,7 @@ Speed: 40 ft.
 Melee: gore +16 (2d8+10), slam +16 (2d6+10)
 Reach: 10
 Space: 15
-Trample: 2d8+15; DC 25
+Spec Att: trample (2d8+15; DC 25)
 :::
 
 ### Statistics

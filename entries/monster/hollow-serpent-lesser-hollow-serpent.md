@@ -19,23 +19,22 @@ subtypes = ["reptilian"]
 size = "medium"
 alignment = "neutral evil"
 ac = "19/15/14"
-hp = "71~11d8+22"
+hp = "71 (11d8+22); fast healing 5"
 fortitude = "+6"
 reflex = "+9"
 will = "+9"
 melee = "bite +12 (2d8+4 plus grab)"
-special_attacks = "negatively charged cells"
+special_attacks = "constrict (2d8+4 plus 2d6 negative energy)~negatively charged coils"
 abilities = ["17", "19", "-", "2", "11", "12"]
 +++
 
 ::: statblock
 Challenge rating: 6
 Initiative: +4
-Lifesense: present
 Size: medium
 Alignment: Neutral evil
 Perception: +6
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Subtype: Reptilian
 Type: undead
 Experience points: 2,400
@@ -48,13 +47,12 @@ Armor class: 19
 Touch: 15
 Flat-footed: 14
 AC modifiers: +4 Dex, +1 dodge, +4 natural
-Hit points: 71 (11d8+22)
+Hit points: 71 (11d8+22); [fast healing](ref/umr/fast-healing) 5
 Fort: +6
 Ref: +9
 Will: +9
-Chan Res: +2
+Defensive abilities: channel resistance +2
 Dr: 5/magic and silver
-Fh: 5
 Immune: [undead traits](ref/umr/undead-traits)
 Sr: 17
 :::
@@ -63,9 +61,8 @@ Sr: 17
 
 ::: statblock
 Speed: 30 ft., climb 30 ft.
-Constrict: 2d8+4 plus 2d6 negative energy
 Melee: bite +12 (2d8+4 plus [grab](ref/umr/grab))
-Spec Att: negatively charged cells
+Spec Att: constrict (2d8+4 plus 2d6 negative energy), negatively charged coils
 :::
 
 ### Statistics

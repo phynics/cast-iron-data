@@ -25,7 +25,7 @@ reflex = "+6"
 will = "-1"
 melee = "mwk dagger +6 (1d3/19-20)"
 ranged = "light crossbow +5 (1d6/19-20)"
-special_attacks = "swarming"
+special_attacks = "sneak attack +1d6~swarming"
 special_qualities = "rogue talents (finesse rogue), trapfinding +1"
 abilities = ["10", "17", "13", "16", "8", "10"]
 +++
@@ -58,7 +58,7 @@ Hit points: 16 (2d8+4)
 Fort: +1
 Ref: +6
 Will: -1
-Evasion: present
+Defensive abilities: evasion
 :::
 
 ### Offense
@@ -67,8 +67,7 @@ Evasion: present
 Speed: 20 ft.
 Melee: mwk dagger +6 (1d3/19-20)
 Ranged: light crossbow +5 (1d6/19-20)
-Sneak: +1d6
-Spec Att: swarming
+Spec Att: sneak attack +1d6, swarming
 :::
 
 ### Tactics

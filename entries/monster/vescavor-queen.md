@@ -22,7 +22,7 @@ subtypes = ["chaotic", "evil", "extraplanar"]
 size = "large"
 alignment = "chaotic evil"
 ac = "22/13/18"
-hp = "114~12d10+48"
+hp = "114 (12d10+48); fast healing 2"
 fortitude = "+8"
 reflex = "+11"
 will = "+10"
@@ -56,11 +56,10 @@ Armor class: 22
 Touch: 13
 Flat-footed: 18
 AC modifiers: +3 Dex, +1 dodge, +9 natural, -1 size
-Hit points: 114 (12d10+48)
+Hit points: 114 (12d10+48); [fast healing](ref/umr/fast-healing) 2
 Fort: +8
 Ref: +11
 Will: +10
-Fh: 2
 Immune: acid, poison
 Resist: electricity 10, fire 10
 Sr: 20

@@ -19,7 +19,7 @@ subtypes = ["aquatic"]
 size = "large"
 alignment = "chaotic good"
 ac = "19/11/17"
-hp = "68~8d10+24"
+hp = "68 (8d10+24); fast healing 5"
 fortitude = "+9"
 reflex = "+8"
 will = "+7"
@@ -51,12 +51,11 @@ Armor class: 19
 Touch: 11
 Flat-footed: 17
 AC modifiers: +2 Dex, +8 natural, -1 size
-Hit points: 68 (8d10+24)
+Hit points: 68 (8d10+24); [fast healing](ref/umr/fast-healing) 5
 Fort: +9
 Ref: +8
 Will: +7
 Dr: 5/magic
-Fh: 5
 Sr: 17
 :::
 

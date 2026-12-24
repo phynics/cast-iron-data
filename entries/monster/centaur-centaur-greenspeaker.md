@@ -18,13 +18,13 @@ creature_type = "monstrous humanoid"
 size = "large"
 alignment = "neutral good"
 ac = "13/12/10"
-hp = "39~2d8+4d10+8~6"
+hp = "39 (6 HD; 2d8+4d10+8)"
 fortitude = "+2"
 reflex = "+6"
 will = "+11"
 melee = "mwk sickle +8 (1d6+3), 2 hooves +2 (1d6+3)"
 ranged = "javelin +6 (1d6+3)"
-special_attacks = "hex (ward)"
+special_attacks = "channel positive energy (3/day, DC 13, 1d6)~hex (ward)"
 special_qualities = "spirit animal (owl), spirit magic, undersized weapons"
 abilities = ["16", "14", "12", "14", "18", "14"]
 +++
@@ -52,7 +52,7 @@ Armor class: 13
 Touch: 12
 Flat-footed: 10
 AC modifiers: +2 Dex, +1 dodge, +1 natural, -1 size
-Hit points: 39 (2d8+4d10+8\~6)
+Hit points: 39 (6 HD; 2d8+4d10+8)
 Fort: +2
 Ref: +6
 Will: +11
@@ -62,12 +62,11 @@ Will: +11
 
 ::: statblock
 Speed: 50 ft.
-Ch P En: 3/day, DC 13, 1d6
 Melee: mwk sickle +8 (1d6+3), 2 hooves +2 (1d6+3)
 Ranged: javelin +6 (1d6+3)
 Reach: 5
 Space: 10
-Spec Att: hex (ward)
+Spec Att: channel positive energy (3/day, DC 13, 1d6), hex (ward)
 :::
 
 ::: statblock

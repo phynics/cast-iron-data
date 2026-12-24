@@ -24,7 +24,7 @@ fortitude = "+10"
 reflex = "+14"
 will = "+10"
 melee = "2 slams +19 (2d8+6 plus grab)"
-special_attacks = "wind blast"
+special_attacks = "constrict (2d8+6)~smother~sneak attack +2d6~wind blast"
 special_qualities = "improved tracking"
 abilities = ["23", "22", "23", "4", "10", "11"]
 +++
@@ -64,11 +64,8 @@ Immune: [elemental](ref/subtype/elemental) traits
 
 ::: statblock
 Speed: fly 60 ft. (perfect)
-Constrict: 2d8+6
 Melee: 2 slams +19 (2d8+6 plus [grab](ref/umr/grab))
-Smother: present
-Sneak: +2d6
-Spec Att: wind blast
+Spec Att: constrict (2d8+6), smother, sneak attack +2d6, wind blast
 :::
 
 ### Statistics

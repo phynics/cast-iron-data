@@ -24,7 +24,7 @@ fortitude = "+5"
 reflex = "+2"
 will = "+8; +2 vs. enchantment"
 melee = "mwk flail +4 (1d8)"
-special_attacks = "hand of the acolyte (7/day)"
+special_attacks = "channel negative energy (7/day, DC 14, 3d6)~hand of the acolyte (7/day)"
 special_qualities = "poison use"
 abilities = ["10", "12", "12", "14", "18", "15"]
 +++
@@ -65,9 +65,8 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: 7/day, DC 14, 3d6
 Melee: mwk flail +4 (1d8)
-Spec Att: hand of the acolyte (7/day)
+Spec Att: channel negative energy (7/day, DC 14, 3d6), hand of the acolyte (7/day)
 :::
 
 ::: statblock

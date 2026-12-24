@@ -22,7 +22,7 @@ subtypes = ["extraplanar", "lawful"]
 size = "medium"
 alignment = "lawful neutral"
 ac = "21/15/16"
-hp = "85~10d10+30"
+hp = "85 (10d10+30); regeneration 5 (chaotic or magic)"
 fortitude = "+6"
 reflex = "+11"
 will = "+14"
@@ -53,13 +53,12 @@ Armor class: 21
 Touch: 15
 Flat-footed: 16
 AC modifiers: +4 Dex, +1 dodge, +6 natural
-Hit points: 85 (10d10+30)
+Hit points: 85 (10d10+30); [regeneration](ref/umr/regeneration) 5 (chaotic or magic)
 Fort: +6
 Ref: +11
 Will: +14
 Dr: 10/chaotic
 Immune: disease, electricity, mind-affecting effects
-Regen: 5 (chaotic or magic)
 Resist: cold 10, fire 10
 Sr: 19
 :::

@@ -22,6 +22,7 @@ fortitude = "+2"
 reflex = "+2"
 will = "+0"
 melee = "slam +0 (1d2-2 plus grab)"
+special_attacks = "constrict (1d3-2)~grab (Medium)"
 abilities = ["7", "14", "10", "-", "10", "5"]
 +++
 
@@ -56,8 +57,7 @@ Immune: [plant traits](ref/umr/plant-traits)
 
 ::: statblock
 Speed: 15 ft., climb 15 ft.
-Constrict: 1d3-2
-Grab: Medium
+Spec Att: constrict (1d3-2), grab (Medium)
 Melee: slam +0 (1d2-2 plus grab)
 Reach: 0
 Space: 2-1/2

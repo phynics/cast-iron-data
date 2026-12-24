@@ -22,6 +22,7 @@ fortitude = "+8"
 reflex = "+6"
 will = "+2"
 melee = "2 talons +5 (1d8+2), bite +5 (1d6+2), foreclaws +0 (1d4+1)"
+special_attacks = "pounce"
 abilities = ["15", "15", "19", "2", "12", "14"]
 +++
 
@@ -57,7 +58,7 @@ Will: +2
 ::: statblock
 Speed: 60 ft.
 Melee: 2 talons +5 (1d8+2), bite +5 (1d6+2), foreclaws +0 (1d4+1)
-Pounce: present
+Spec Att: pounce
 :::
 
 ### Statistics

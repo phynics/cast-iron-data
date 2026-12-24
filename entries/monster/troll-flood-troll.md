@@ -24,6 +24,7 @@ fortitude = "+6"
 reflex = "+5"
 will = "+1"
 melee = "2 claws +6 (1d6+2)"
+special_attacks = "pounce"
 special_qualities = "hold breath, oversized limbs"
 abilities = ["15", "18", "16", "8", "11", "7"]
 +++
@@ -62,7 +63,7 @@ Defensive abilities: absorbent hide
 ::: statblock
 Speed: 30 ft., swim 10 ft.
 Melee: 2 claws +6 (1d6+2)
-Pounce: present
+Spec Att: pounce
 :::
 
 ### Statistics

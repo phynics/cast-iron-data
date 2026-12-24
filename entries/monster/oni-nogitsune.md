@@ -18,13 +18,13 @@ subtypes = ["kitsune", "native", "oni", "shapechanger"]
 size = "medium"
 alignment = "neutral evil"
 ac = "21/18/13"
-hp = "80~7d10+42"
+hp = "80 (7d10+42); regeneration 5 (acid or fire)"
 fortitude = "+8"
 reflex = "+12"
 will = "+8"
 melee = "bite +14 (1d6+4), 2 claws +14 (1d4+2 plus poison)"
 ranged = "mwk dart +15/+10 (1d4+4 plus poison)"
-special_attacks = "contagious whisper"
+special_attacks = "contagious whisper~sneak attack +3d6"
 special_qualities = "change shape (Small or Medium humanoid or animal; alter self or beast shape I), fleet distraction, poison use"
 abilities = ["18", "25", "22", "17", "16", "19"]
 +++
@@ -52,12 +52,11 @@ Armor class: 21
 Touch: 18
 Flat-footed: 13
 AC modifiers: +7 Dex, +1 dodge, +3 natural
-Hit points: 80 (7d10+42)
+Hit points: 80 (7d10+42); [regeneration](ref/umr/regeneration) 5 (acid or fire)
 Fort: +8
 Ref: +12
 Will: +8
-Evasion: present
-Regen: 5 (acid or fire)
+Defensive abilities: evasion
 Sr: 18
 :::
 
@@ -67,8 +66,7 @@ Sr: 18
 Speed: 50 ft., climb 50 ft.
 Melee: bite +14 (1d6+4), 2 claws +14 (1d4+2 plus poison)
 Ranged: mwk dart +15/+10 (1d4+4 plus poison)
-Sneak: +3d6
-Spec Att: contagious whisper
+Spec Att: contagious whisper, sneak attack +3d6
 :::
 
 ::: statblock

@@ -18,13 +18,13 @@ subtypes = ["fire", "giant", "native", "oni", "shapechanger"]
 size = "large"
 alignment = "neutral evil"
 ac = "29/10/28"
-hp = "229~17d10+136"
+hp = "229 (17d10+136); regeneration 5 (acid or cold)"
 fortitude = "+18"
 reflex = "+10"
 will = "+15"
 melee = "+1 katana +27/+22/+17/+12 (2d6+16/18-20) or 2 slams +26 (1d10+10)"
 ranged = "fiery missile +19 touch (4d6 fire plus burn)"
-special_attacks = "smoke form"
+special_attacks = "burn (2d6, DC 26)~smoke form"
 special_qualities = "change shape (Medium or Large humanoid; alter self or giant form I)"
 abilities = ["31", "16", "26", "14", "17", "15"]
 +++
@@ -51,27 +51,24 @@ Armor class: 29
 Touch: 10
 Flat-footed: 28
 AC modifiers: +8 armor, +1 Dex, +11 natural, -1 size
-Hit points: 229 (17d10+136)
+Hit points: 229 (17d10+136); [regeneration](ref/umr/regeneration) 5 (acid or cold)
 Fort: +18
 Ref: +10
 Will: +15
 Immune: fire
-Regen: 5 (acid or cold)
 Sr: 26
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 40 ft., fly 60 ft. (good)
-Burn: 2d6, DC 26
+Speed: 40 ft., fly 60 ft. (good); 30 ft., fly 40 ft. (good) in armor
 Melee: +1 katana +27/+22/+17/+12 (2d6+16/18-20) or 2 slams +26 (1d10+10)
 Ranged: fiery missile +19 touch (4d6 fire plus burn)
 Reach: 10
-Sp Extra: 30 ft., fly 40 ft. (good) in armor
 Space: 10
-Spec Att: smoke form
+Spec Att: burn (2d6, DC 26), smoke form
 :::
 
 ::: statblock

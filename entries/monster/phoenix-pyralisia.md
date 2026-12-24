@@ -18,7 +18,7 @@ subtypes = ["fire"]
 size = "gargantuan"
 alignment = "neutral evil"
 ac = "33/13/26"
-hp = "287~23d10+161"
+hp = "287 (23d10+161); regeneration 10 (cold or good)"
 fortitude = "+20"
 reflex = "+19"
 will = "+14"
@@ -52,16 +52,15 @@ Armor class: 33
 Touch: 13
 Flat-footed: 26
 AC modifiers: +6 Dex, +1 dodge, +20 natural, -4 size
-Hit points: 287 (23d10+161)
+Hit points: 287 (23d10+161); [regeneration](ref/umr/regeneration) 10 (cold or good)
 Fort: +20
 Ref: +19
 Will: +14
 Defensive abilities: self-resurrection
 Dr: 15/good
 Immune: fire
-Regen: 10 (cold or good)
 Sr: 29
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense

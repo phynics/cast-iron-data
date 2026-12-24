@@ -24,6 +24,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+5"
 melee = "touch +7 (bleed and blood siphon)"
+special_attacks = "bleed (1d6)"
 special_qualities = "blood overdose, misty form"
 abilities = ["-", "19", "16", "7", "13", "10"]
 +++
@@ -53,16 +54,16 @@ Hit points: 30 (4d8+12)
 Fort: +4
 Ref: +5
 Will: +5
-Amorph: present
+Defensive abilities: amorphous
 Dr: 5/magic
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: fly 50 ft. (perfect)
-Bleed: 1d6
+Spec Att: bleed (1d6)
 Melee: touch +7 (bleed and blood siphon)
 :::
 

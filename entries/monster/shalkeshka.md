@@ -24,7 +24,7 @@ fortitude = "+11"
 reflex = "+10"
 will = "+3"
 melee = "bite +16 (1d8+7/19-20 plus grab), 2 claws +16 (1d8+7)"
-special_attacks = "burrowing charge~pit surge"
+special_attacks = "burrowing charge~pit surge~rake (2 claws +16, 1d8+7)"
 special_qualities = "feeding, no breath"
 abilities = ["24", "17", "18", "2", "11", "5"]
 +++
@@ -63,10 +63,9 @@ Will: +3
 ::: statblock
 Speed: 30 ft., burrow 30 ft.
 Melee: bite +16 (1d8+7/19-20 plus [grab](ref/umr/grab)), 2 claws +16 (1d8+7)
-Rake: 2 claws +16, 1d8+7
 Reach: 5
 Space: 10
-Spec Att: burrowing charge, pit surge
+Spec Att: burrowing charge, pit surge, rake (2 claws +16, 1d8+7)
 :::
 
 ### Statistics

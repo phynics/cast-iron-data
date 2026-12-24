@@ -25,7 +25,7 @@ reflex = "+16"
 will = "+19; +4 vs. movement effects"
 melee = "bloodstone impaler +30/+25/+20/+15 (3d6+19/19-20/×3) or 2 slams +28 (1d8+12)"
 ranged = "rock +20 (2d6+12) or bloodstone impaler +22 (3d6+13/19-20/×3)"
-special_attacks = "wild shape 4/day"
+special_attacks = "rock throwing (140 ft.)~wild shape 4/day"
 special_qualities = "mountaineer, nature bond (Arctic domain), nature sense, spire walker, spirit summoning, sure-footed, wild empathy +13"
 abilities = ["35", "18", "26", "12", "21", "17"]
 +++
@@ -59,7 +59,7 @@ Fort: +26
 Ref: +16
 Will: +19; +4 vs. movement effects
 Immune: enchantment and illusion spells, petrification
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -69,9 +69,8 @@ Speed: 30 ft., (40 ft. without armor)
 Melee: bloodstone impaler +30/+25/+20/+15 (3d6+19/19-20/×3) or 2 slams +28 (1d8+12)
 Ranged: rock +20 (2d6+12) or bloodstone impaler +22 (3d6+13/19-20/×3)
 Reach: 15
-Rock Th: 140 ft.
 Space: 15
-Spec Att: wild shape 4/day
+Spec Att: rock throwing (140 ft.), wild shape 4/day
 :::
 
 ::: statblock

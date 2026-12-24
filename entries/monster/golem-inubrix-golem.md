@@ -23,6 +23,7 @@ fortitude = "+6"
 reflex = "+9"
 will = "+6"
 melee = "4 claws +26 (1d6+7)"
+special_attacks = "breath weapon (15-ft. cone, see below, Reflex DC 20 half, usable every 1d4 rounds)~rend (2 claws, 1d6+10)"
 abilities = ["24", "16", "-", "-", "11", "1"]
 +++
 
@@ -58,12 +59,10 @@ Immune: [construct traits](ref/umr/construct-traits), magic
 ### Offense
 
 ::: statblock
-Speed: 30 ft.
-Br Weap: 15-ft. cone, see below, Reflex DC 20 half, usable every 1d4 rounds
+Speed: 30 ft.; _[air walk](ref/spell/air-walk)_
+Spec Att: breath weapon (15-ft. cone, see below, Reflex DC 20 half, usable every 1d4 rounds), rend (2 claws, 1d6+10)
 Melee: 4 claws +26 (1d6+7)
 Reach: 10
-Rend: 2 claws, 1d6+10
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 10
 :::
 

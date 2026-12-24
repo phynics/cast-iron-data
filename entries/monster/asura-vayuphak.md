@@ -18,7 +18,7 @@ subtypes = ["asura", "evil", "extraplanar", "lawful"]
 size = "medium"
 alignment = "lawful evil"
 ac = "18/14/14"
-hp = "52~8d10+8"
+hp = "52 (8d10+8); fast healing 5"
 fortitude = "+3"
 reflex = "+11"
 will = "+9; +2 vs. enchantments"
@@ -49,13 +49,12 @@ Armor class: 18
 Touch: 14
 Flat-footed: 14
 AC modifiers: +3 Dex, +1 dodge, +4 natural
-Hit points: 52 (8d10+8)
+Hit points: 52 (8d10+8); [fast healing](ref/umr/fast-healing) 5
 Fort: +3
 Ref: +11
 Will: +9; +2 vs. enchantments
 Defensive abilities: enveloping winds
 Dr: 5/cold iron or good
-Fh: 5
 Immune: curse effects, disease, poison
 Resist: acid 10, electricity 10
 Sr: 16

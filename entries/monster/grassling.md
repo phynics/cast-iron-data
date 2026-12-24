@@ -23,6 +23,7 @@ fortitude = "+5"
 reflex = "+11"
 will = "+8"
 melee = "4 claws +11 (1d6+1 plus bleed)"
+special_attacks = "bleed (1d6)"
 special_qualities = "thicket stride"
 abilities = ["12", "18", "15", "10", "13", "17"]
 +++
@@ -60,7 +61,7 @@ Defensive abilities: plant form
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1d6
+Spec Att: bleed (1d6)
 Melee: 4 claws +11 (1d6+1 plus bleed)
 :::
 

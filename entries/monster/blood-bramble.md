@@ -23,7 +23,7 @@ fortitude = "+14"
 reflex = "+13"
 will = "+8"
 melee = "4 vines +17 (1d8+6/19-20 plus bleed)"
-special_attacks = "bramble incursion~swift trip"
+special_attacks = "bleed (1d6)~bramble incursion~swift trip"
 special_qualities = "freeze (as berry bush)"
 abilities = ["22", "28", "22", "3", "15", "9"]
 +++
@@ -56,18 +56,17 @@ Ref: +13
 Will: +8
 Dr: 10/slashing
 Immune: [plant traits](ref/umr/plant-traits)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., climb 40 ft.
-Bleed: 1d6
 Melee: 4 vines +17 (1d8+6/19-20 plus bleed)
 Reach: 10
 Space: 10
-Spec Att: bramble incursion, swift trip
+Spec Att: bleed (1d6), bramble incursion, swift trip
 :::
 
 ### Statistics

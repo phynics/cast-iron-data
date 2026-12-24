@@ -22,7 +22,7 @@ fortitude = "+13"
 reflex = "+9"
 will = "+6"
 melee = "2 slams +13 (1d8+9), bite +12 (2d6+9)"
-special_attacks = "crash through~mangling rend"
+special_attacks = "crash through~mangling rend~rend (2 slams, 1d8+13)"
 abilities = ["29", "15", "22", "2", "12", "15"]
 +++
 
@@ -59,9 +59,8 @@ Will: +6
 Speed: 30 ft., climb 30 ft.
 Melee: 2 slams +13 (1d8+9), bite +12 (2d6+9)
 Reach: 20
-Rend: 2 slams, 1d8+13
 Space: 20
-Spec Att: crash through, mangling rend
+Spec Att: crash through, mangling rend, rend (2 slams, 1d8+13)
 :::
 
 ### Statistics

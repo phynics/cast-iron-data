@@ -18,12 +18,12 @@ subtypes = ["devil", "evil", "extraplanar", "lawful"]
 size = "large"
 alignment = "lawful evil"
 ac = "38/18/29"
-hp = "350~20d10+240"
+hp = "350 (20d10+240); regeneration 5 (good weapons, good spells)"
 fortitude = "+24"
 reflex = "+21"
 will = "+18"
 melee = "2 claws +32 (2d8+13), 2 wings +30 (2d6+6), bite +32 (4d6+13 plus poison and disease), tail slap +30 (2d8+6 plus grab)"
-special_attacks = "2d8+19~devil shaping"
+special_attacks = "constrict (2d8+19)~devil shaping"
 abilities = ["37", "29", "35", "26", "30", "26"]
 +++
 
@@ -50,13 +50,12 @@ Armor class: 38
 Touch: 18
 Flat-footed: 29
 AC modifiers: +9 Dex, +20 natural, -1 size
-Hit points: 350 (20d10+240)
+Hit points: 350 (20d10+240); [regeneration](ref/umr/regeneration) 5 (good weapons, good spells)
 Fort: +24
 Ref: +21
 Will: +18
 Dr: 15/good and silver
 Immune: fire, poison
-Regen: 5 (good weapons, good spells)
 Resist: acid 10, cold 10
 Sr: 31
 :::
@@ -65,11 +64,10 @@ Sr: 31
 
 ::: statblock
 Speed: 40 ft., fly 60 ft. (average)
-Constrict: present
 Melee: 2 claws +32 (2d8+13), 2 wings +30 (2d6+6), bite +32 (4d6+13 plus poison and disease), tail slap +30 (2d8+6 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: 2d8+19, devil shaping
+Spec Att: constrict (2d8+19), devil shaping
 :::
 
 ::: statblock

@@ -26,7 +26,7 @@ fortitude = "+6"
 reflex = "+7"
 will = "+3"
 melee = "bite +6 (1d4+1 plus grab), 2 claws +6 (1d3+1)"
-special_attacks = "chupar"
+special_attacks = "chupar~pounce"
 abilities = ["13", "16", "14", "3", "15", "6"]
 +++
 
@@ -62,8 +62,7 @@ Will: +3
 ::: statblock
 Speed: 30 ft.
 Melee: bite +6 (1d4+1 plus [grab](ref/umr/grab)), 2 claws +6 (1d3+1)
-Pounce: present
-Spec Att: chupar
+Spec Att: chupar, pounce
 :::
 
 ### Statistics

@@ -27,7 +27,7 @@ reflex = "+14"
 will = "+0"
 melee = "slam +20 (6d6+16 plus 2d6 acid and grab)"
 ranged = "splatter +8 (10d6 acid)"
-special_attacks = "putrid acid~splatter"
+special_attacks = "constrict (6d6+16 plus 2d6 acid)~putrid acid~splatter"
 abilities = ["32", "9", "24", "-", "1", "1"]
 +++
 
@@ -64,12 +64,11 @@ Resist: electricity 20, fire 20
 
 ::: statblock
 Speed: 30 ft., climb 20 ft., swim 30 ft.
-Constrict: 6d6+16 plus 2d6 acid
 Melee: slam +20 (6d6+16 plus 2d6 acid and [grab](ref/umr/grab))
 Ranged: splatter +8 (10d6 acid)
 Reach: 10
 Space: 15
-Spec Att: putrid acid, splatter
+Spec Att: constrict (6d6+16 plus 2d6 acid), putrid acid, splatter
 :::
 
 ### Statistics

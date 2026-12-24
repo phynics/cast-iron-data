@@ -18,7 +18,7 @@ creature_type = "construct"
 size = "tiny"
 alignment = "neutral"
 ac = "14/14/12"
-hp = "11~2d10"
+hp = "11 (2d10); fast healing 1"
 fortitude = "+0"
 reflex = "+2"
 will = "+2"
@@ -48,11 +48,10 @@ Armor class: 14
 Touch: 14
 Flat-footed: 12
 AC modifiers: +2 Dex, +2 size
-Hit points: 11 (2d10)
+Hit points: 11 (2d10); [fast healing](ref/umr/fast-healing) 1
 Fort: +0
 Ref: +2
 Will: +2
-Fh: 1
 Immune: [construct traits](ref/umr/construct-traits)
 Sr: 12
 Weaknesses: school vulnerability

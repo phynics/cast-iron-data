@@ -61,10 +61,9 @@ Ref: +9
 Will: +14; +2 vs. traps
 Dr: 10/good, 1/-
 Immune: electricity, poison
-Improved uncanny dodge: present
+Defensive abilities: improved uncanny dodge, trap sense +2
 Resist: acid 10, cold 10, fire 10
 Sr: 29
-Trap S: +2
 :::
 
 ### Offense

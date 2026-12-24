@@ -22,7 +22,7 @@ subtypes = ["extraplanar"]
 size = "large"
 alignment = "chaotic evil"
 ac = "21/15/15"
-hp = "85~10d10+30"
+hp = "85 (10d10+30); fast healing 5"
 fortitude = "+5"
 reflex = "+9"
 will = "+4"
@@ -53,11 +53,10 @@ Armor class: 21
 Touch: 15
 Flat-footed: 15
 AC modifiers: +6 Dex, +6 natural, -1 size
-Hit points: 85 (10d10+30)
+Hit points: 85 (10d10+30); [fast healing](ref/umr/fast-healing) 5
 Fort: +5
 Ref: +9
 Will: +4
-Fh: 5
 Immune: electricity, [construct traits](ref/umr/construct-traits)
 :::
 

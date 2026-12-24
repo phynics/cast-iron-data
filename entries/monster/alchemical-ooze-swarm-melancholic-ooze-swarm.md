@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "-5"
 will = "-5"
 melee = "swarm (1 plus viscous)"
-special_attacks = "paralyzing slime~viscous (DC 15)"
+special_attacks = "distraction (DC 15)~paralyzing slime~viscous (DC 15)"
 abilities = ["14", "1", "18", "-", "1", "1"]
 +++
 
@@ -52,18 +52,17 @@ Ref: -5
 Will: -5
 Immune: [ooze traits](ref/umr/ooze-traits), swarm traits
 Resist: electricity 5
-Vulner: acid
+Weaknesses: vulnerability to acid
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft.
-Distraction: 15
 Melee: swarm (1 plus viscous)
 Reach: 0
 Space: 10
-Spec Att: paralyzing slime, viscous (DC 15)
+Spec Att: distraction (DC 15), paralyzing slime, viscous (DC 15)
 :::
 
 ### Statistics

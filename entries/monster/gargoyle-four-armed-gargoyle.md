@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+8"
 will = "+9"
 melee = "bite +15 (1d8+6), 4 claws +15 (1d6+6/19-20), gore +15 (1d4+6)"
+special_attacks = "rend (1d6+6)"
 special_qualities = "freeze"
 abilities = ["23", "12", "20", "8", "15", "11"]
 +++
@@ -63,7 +64,7 @@ Dr: 10/magic
 Speed: 40 ft., fly 60 ft. (average)
 Melee: bite +15 (1d8+6), 4 claws +15 (1d6+6/19-20), gore +15 (1d4+6)
 Reach: 10
-Rend: 1d6+6
+Spec Att: rend (1d6+6)
 Space: 10
 :::
 

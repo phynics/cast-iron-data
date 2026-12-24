@@ -26,7 +26,7 @@ fortitude = "+19"
 reflex = "+14"
 will = "+19"
 melee = "bite +30 (3d8+8/19-20 plus grab), 2 claws +30 (2d6+8), tail slap +25 (2d6+4)"
-special_attacks = "consume fear"
+special_attacks = "consume fear~constrict (2d6+8)~rend (2 claws, 2d6+12)"
 special_qualities = "compression, tangible horror"
 abilities = ["26", "25", "23", "17", "18", "22"]
 +++
@@ -67,12 +67,10 @@ Sr: 28
 
 ::: statblock
 Speed: 30 ft., fly 40 ft. (good)
-Constrict: 2d6+8
 Melee: bite +30 (3d8+8/19-20 plus [grab](ref/umr/grab)), 2 claws +30 (2d6+8), tail slap +25 (2d6+4)
 Reach: 10
-Rend: 2 claws, 2d6+12
 Space: 10
-Spec Att: consume fear
+Spec Att: consume fear, constrict (2d6+8), rend (2 claws, 2d6+12)
 :::
 
 ::: statblock

@@ -25,7 +25,7 @@ reflex = "+4"
 will = "+6; +2 vs. enchantment"
 melee = "mwk rapier +4 (1d6+1/18-20)"
 ranged = "hand crossbow +5 (1d4/19-20 plus poison)"
-special_attacks = "bleeding touch (6/day)~touch of chaos (6/day)"
+special_attacks = "bleeding touch (6/day)~channel negative energy (4/day, 2d6, DC 12)~touch of chaos (6/day)"
 special_qualities = "poison use"
 abilities = ["12", "17", "12", "10", "17", "12"]
 +++
@@ -66,10 +66,9 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: 4/day, 2d6, DC 12
 Melee: mwk rapier +4 (1d6+1/18-20)
 Ranged: hand crossbow +5 (1d4/19-20 plus poison)
-Spec Att: bleeding touch (6/day), touch of chaos (6/day)
+Spec Att: bleeding touch (6/day), channel negative energy (4/day, 2d6, DC 12), touch of chaos (6/day)
 :::
 
 ::: statblock

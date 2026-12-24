@@ -18,12 +18,12 @@ subtypes = ["asura", "evil", "extraplanar", "lawful"]
 size = "huge"
 alignment = "lawful evil"
 ac = "23/11/20"
-hp = "161~14d10+84"
+hp = "161 (14d10+84); regeneration 5 (good weapons, good spells)"
 fortitude = "+15"
 reflex = "+9"
 will = "+11; +2 vs. enchantment spells"
 melee = "mwk scimitar +26/+21/+16 (2d6+12/15-20 plus poison), mwk scimitar +26 (2d6+12/15-20 plus poison), bite +19 (2d8+6 plus grab and poison)"
-special_attacks = "dual wielder~infused weapons"
+special_attacks = "dual wielder~infused weapons~swallow whole (2d6+12 acid damage, AC 13, 16 hp)"
 abilities = ["34", "17", "23", "11", "14", "18"]
 +++
 
@@ -50,13 +50,12 @@ Armor class: 23
 Touch: 11
 Flat-footed: 20
 AC modifiers: +6 armor, +3 Dex, +6 natural, -2 size
-Hit points: 161 (14d10+84)
+Hit points: 161 (14d10+84); [regeneration](ref/umr/regeneration) 5 (good weapons, good spells)
 Fort: +15
 Ref: +9
 Will: +11; +2 vs. enchantment spells
 Dr: 10/good
 Immune: curse effects, disease, poison
-Regen: 5 (good weapons, good spells)
 Resist: acid 10, electricity 10
 Sr: 22
 :::
@@ -68,8 +67,7 @@ Speed: 50 ft., swim 30 ft., swim (35 ft., swim 20 ft. in armor)
 Melee: mwk scimitar +26/+21/+16 (2d6+12/15-20 plus poison), mwk scimitar +26 (2d6+12/15-20 plus poison), bite +19 (2d8+6 plus [grab](ref/umr/grab) and poison)
 Reach: 15
 Space: 15
-Spec Att: dual wielder, infused weapons
-Swallow: 2d6+12 acid damage, AC 13, 16 hp
+Spec Att: dual wielder, infused weapons, swallow whole (2d6+12 acid damage, AC 13, 16 hp)
 :::
 
 ::: statblock

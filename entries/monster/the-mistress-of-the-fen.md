@@ -24,6 +24,7 @@ fortitude = "+14"
 reflex = "+13"
 will = "+8"
 melee = "bite +21 (4d6+8/19-20 plus grab and poison), tail slap +16 (2d8+4)"
+special_attacks = "swallow whole (3d6+12 bludgeoning damage, AC 17, 15 hp)"
 special_qualities = "amphibious, water travel"
 abilities = ["26", "18", "21", "4", "13", "11"]
 +++
@@ -69,7 +70,7 @@ Melee: bite +21 (4d6+8/19-20 plus [grab](ref/umr/grab) and poison), tail slap +1
 Reach: 15
 Reach P: 20 ft. with bite
 Space: 15
-Swallow: 3d6+12 bludgeoning damage, AC 17, 15 hp
+Spec Att: swallow whole (3d6+12 bludgeoning damage, AC 17, 15 hp)
 :::
 
 ::: statblock

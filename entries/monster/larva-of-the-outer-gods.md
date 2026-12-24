@@ -18,7 +18,7 @@ creature_type = "aberration"
 size = "large"
 alignment = "chaotic neutral"
 ac = "32/17/24"
-hp = "207~18d8+126"
+hp = "207 (18d8+126); regeneration 10 (lawful spells and effects)"
 fortitude = "+14"
 reflex = "+14"
 will = "+18"
@@ -49,14 +49,13 @@ Armor class: 32
 Touch: 17
 Flat-footed: 24
 AC modifiers: +8 Dex, +15 natural, -1 size
-Hit points: 207 (18d8+126)
+Hit points: 207 (18d8+126); [regeneration](ref/umr/regeneration) 10 (lawful spells and effects)
 Fort: +14
 Ref: +14
 Will: +18
-Amorph: present
+Defensive abilities: amorphous
 Dr: 10/lawful
 Immune: cold, fire, sonic
-Regen: 10 (lawful spells and effects)
 Resist: acid 10, electricity 10
 Sr: 26
 :::

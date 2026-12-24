@@ -18,7 +18,7 @@ subtypes = ["human", "mortic"]
 size = "medium"
 alignment = "neutral"
 ac = "19/13/16"
-hp = "76~9d8+36"
+hp = "76 (9d8+36); fast healing 5"
 fortitude = "+10"
 reflex = "+6"
 will = "+5"
@@ -51,12 +51,11 @@ Armor class: 19
 Touch: 13
 Flat-footed: 16
 AC modifiers: +3 armor, +3 Dex, +3 natural
-Hit points: 76 (9d8+36)
+Hit points: 76 (9d8+36); [fast healing](ref/umr/fast-healing) 5
 Fort: +10
 Ref: +6
 Will: +5
 Defensive abilities: death gasp, negative energy affinity
-Fh: 5
 Immune: pain
 Weaknesses: rotting flesh, vulnerable to _consecration_
 :::

@@ -65,10 +65,9 @@ Immune: elemental traits
 ### Offense
 
 ::: statblock
-Speed: 30 ft.
+Speed: 30 ft.; structural mobility
 Melee: 2 slams +8 (1d6+3)
 Ranged: urn +6 (1d4+3)
-Sp Extra: structural mobility
 :::
 
 ::: statblock

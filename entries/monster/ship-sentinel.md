@@ -54,7 +54,7 @@ Ref: +7
 Will: +8
 Dr: 5/slashing or piercing
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense

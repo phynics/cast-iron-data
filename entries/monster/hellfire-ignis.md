@@ -24,7 +24,7 @@ fortitude = "+3"
 reflex = "+9"
 will = "+4"
 melee = "bite +8 (1d4+2), 2 claws +8 (1d3+2 plus burn)"
-special_attacks = "molten flesh"
+special_attacks = "burn (1d3, DC 14)~molten flesh"
 special_qualities = "brimstone essence"
 abilities = ["14", "20", "15", "8", "11", "11"]
 +++
@@ -57,16 +57,15 @@ Ref: +9
 Will: +4
 Dr: 5/cold iron
 Immune: fire
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Burn: 1d3, DC 14
 Melee: bite +8 (1d4+2), 2 claws +8 (1d3+2 plus burn)
-Spec Att: molten flesh
+Spec Att: burn (1d3, DC 14), molten flesh
 :::
 
 ::: statblock

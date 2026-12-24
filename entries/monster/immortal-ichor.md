@@ -19,7 +19,7 @@ subtypes = ["extraplanar"]
 size = "medium"
 alignment = "neutral evil"
 ac = "32/32/28"
-hp = "270~20d8+180"
+hp = "270 (20d8+180); regeneration 10 (good spells, good weapons)"
 fortitude = "+16"
 reflex = "+9"
 will = "+11"
@@ -50,15 +50,14 @@ Armor class: 32
 Touch: 32
 Flat-footed: 28
 AC modifiers: +3 Dex, +1 dodge, +28 profane
-Hit points: 270 (20d8+180)
+Hit points: 270 (20d8+180); [regeneration](ref/umr/regeneration) 10 (good spells, good weapons)
 Fort: +16
 Ref: +9
 Will: +11
-Amorph: present
+Defensive abilities: amorphous
 Defensive abilities:
 Dr: 15/-
 Immune: acid, bludgeoning damage, electricity, mind-affecting effects, [ooze traits](ref/umr/ooze-traits), piercing damage
-Regen: 10 (good spells, good weapons)
 Resist: cold 30
 :::
 

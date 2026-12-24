@@ -26,7 +26,7 @@ fortitude = "+9"
 reflex = "+14"
 will = "+12"
 melee = "bite +19 (1d8+5 plus 1d4 Cha drain), 2 claws +19 (1d6+5)"
-special_attacks = "object of desire~wilting kiss"
+special_attacks = "object of desire~wilting kiss~sneak attack +2d6"
 abilities = ["20", "21", "21", "19", "16", "22"]
 +++
 
@@ -67,8 +67,7 @@ Sr: 22
 ::: statblock
 Speed: 30 ft.
 Melee: bite +19 (1d8+5 plus 1d4 Cha drain), 2 claws +19 (1d6+5)
-Sneak: +2d6
-Spec Att: object of desire, wilting kiss
+Spec Att: object of desire, wilting kiss, sneak attack +2d6
 :::
 
 ::: statblock

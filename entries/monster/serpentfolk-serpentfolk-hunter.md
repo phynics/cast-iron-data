@@ -24,7 +24,7 @@ reflex = "+10"
 will = "+4"
 melee = "mwk scimitar +14/+9 (1d6+6/18-20), bite +8 (1d6+3 plus poison)"
 ranged = "+1 composite shortbow +12/+7 (1d6+7/×3)"
-special_attacks = "combat style (archery)"
+special_attacks = "combat style (archery)~favored enemy (humans +2)"
 special_qualities = "track +1, wild empathy +1"
 abilities = ["22", "17", "19", "8", "11", "8"]
 +++
@@ -61,10 +61,9 @@ Sr: 17
 
 ::: statblock
 Speed: 30 ft.
-Fav En: humans +2
 Melee: mwk scimitar +14/+9 (1d6+6/18-20), bite +8 (1d6+3 plus poison)
 Ranged: +1 composite shortbow +12/+7 (1d6+7/×3)
-Spec Att: combat style (archery)
+Spec Att: combat style (archery), favored enemy (humans +2)
 :::
 
 ### Tactics

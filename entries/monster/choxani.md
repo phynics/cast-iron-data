@@ -24,7 +24,7 @@ reflex = "+6"
 will = "+6"
 melee = "discoloring touch +4 touch (1d6 plus energy drain) or rapier +4 (1d6/18-20)"
 ranged = "longbow +4 (1d8/×3)"
-special_attacks = "hypnotic colors"
+special_attacks = "energy drain (1 level, DC 14)~hypnotic colors"
 special_qualities = "pattern reading"
 abilities = ["11", "15", "14", "10", "14", "15"]
 +++
@@ -62,10 +62,9 @@ Dr: 5/cold iron and slashing
 
 ::: statblock
 Speed: 30 ft., fly 40 ft. (average)
-E Drain: 1 level, DC 14
 Melee: discoloring touch +4 touch (1d6 plus energy drain) or rapier +4 (1d6/18-20)
 Ranged: longbow +4 (1d8/×3)
-Spec Att: hypnotic colors
+Spec Att: energy drain (1 level, DC 14), hypnotic colors
 :::
 
 ### Statistics

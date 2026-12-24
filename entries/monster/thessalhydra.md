@@ -18,12 +18,13 @@ creature_type = "aberration"
 size = "gargantuan"
 alignment = "neutral"
 ac = "33/21/18"
-hp = "310~20d8+220"
+hp = "310 (20d8+220); fast healing 15"
 fortitude = "+17"
 reflex = "+21"
 will = "+19"
 melee = "bite +27 (3d6+10/19-20 plus 2d6 acid), 8 snake bites +25 (1d8+5/19-20 plus 1d6 acid), pincer +24 (2d8+5 plus grab)"
 ranged = "8 acid spits +26 touch (2d6 acid)"
+special_attacks = "breath weapon (160-ft. line, 20d6 acid damage, Reflex DC 31 half, usable every 1d4 rounds)~constrict (2d6+10)~pounce"
 abilities = ["31", "40", "32", "2", "24", "9"]
 +++
 
@@ -48,12 +49,11 @@ Armor class: 33
 Touch: 21
 Flat-footed: 18
 AC modifiers: +15 Dex, +12 natural, -4 size
-Hit points: 310 (20d8+220)
+Hit points: 310 (20d8+220); [fast healing](ref/umr/fast-healing) 15
 Fort: +17
 Ref: +21
 Will: +19
 Defensive abilities: all-around vision
-Fh: 15
 Immune: acid
 :::
 
@@ -61,10 +61,8 @@ Immune: acid
 
 ::: statblock
 Speed: 40 ft., swim 20 ft.
-Br Weap: 160-ft. line, 20d6 acid damage, Reflex DC 31 half, usable every 1d4 rounds
-Constrict: 2d6+10
+Spec Att: breath weapon (160-ft. line, 20d6 acid damage, Reflex DC 31 half, usable every 1d4 rounds), constrict (2d6+10), pounce
 Melee: bite +27 (3d6+10/19-20 plus 2d6 acid), 8 snake bites +25 (1d8+5/19-20 plus 1d6 acid), pincer +24 (2d8+5 plus [grab](ref/umr/grab))
-Pounce: present
 Ranged: 8 acid spits +26 touch (2d6 acid)
 Reach: 20
 Reach P: 30 ft. with snake bites, 40 ft. with pincer

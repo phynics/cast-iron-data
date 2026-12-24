@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+10"
 will = "+12"
 melee = "3 tentacles +18 (2d6+5/19-20 plus 1d6 cold)"
-special_attacks = "soul-thieving chill"
+special_attacks = "sneak attack +1d6~soul-thieving chill"
 abilities = ["20", "22", "18", "13", "19", "19"]
 +++
 
@@ -57,7 +57,7 @@ Ref: +10
 Will: +12
 Immune: cold
 Sr: 20
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -67,9 +67,8 @@ Speed: 15 ft., fly 60 ft. (good)
 Melee: 3 tentacles +18 (2d6+5/19-20 plus 1d6 cold)
 Reach: 5
 Reach P: 15 ft. with tentacles
-Sneak: +1d6
 Space: 5
-Spec Att: soul-thieving chill
+Spec Att: sneak attack +1d6, soul-thieving chill
 :::
 
 ::: statblock

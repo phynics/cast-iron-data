@@ -18,7 +18,7 @@ subtypes = ["native", "oni", "shapechanger", "tengu"]
 size = "medium"
 alignment = "lawful evil"
 ac = "18/14/14"
-hp = "57~6d10+24"
+hp = "57 (6d10+24); regeneration 2 (fire or acid)"
 fortitude = "+9"
 reflex = "+9"
 will = "+4; -2 vs. illusion (pattern) spells"
@@ -51,11 +51,10 @@ Armor class: 18
 Touch: 14
 Flat-footed: 14
 AC modifiers: +2 armor, +4 Dex, +2 natural
-Hit points: 57 (6d10+24)
+Hit points: 57 (6d10+24); [regeneration](ref/umr/regeneration) 2 (fire or acid)
 Fort: +9
 Ref: +9
 Will: +4; -2 vs. illusion (pattern) spells
-Regen: 2 (fire or acid)
 Sr: 16
 Weaknesses: susceptible to patterns
 :::

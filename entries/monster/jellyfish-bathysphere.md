@@ -54,7 +54,7 @@ Hit points: 9 (1d8+5)
 Fort: +4
 Ref: +1
 Will: +0
-Amorph: present
+Defensive abilities: amorphous
 Immune: mind-affecting effects
 :::
 

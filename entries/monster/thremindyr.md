@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+12"
 will = "+9"
 melee = "2 slams +18 (1d6+2 plus 2d6 cold and entrap)"
-special_attacks = "shatter protection"
+special_attacks = "breath weapon (30-ft. cone, 4d6 cold plus entrap, Reflex DC 18 half, usable every 1d4 rounds)~entrap (DC 18, 1d10 rounds, hardness 5, hp 10)~shatter protection"
 special_qualities = "indistinct"
 abilities = ["15", "25", "16", "11", "14", "16"]
 +++
@@ -57,17 +57,15 @@ Ref: +12
 Will: +9
 Dr: 10/magic
 Immune: cold, elemental traits
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (perfect)
-Br Weap: 30-ft. cone, 4d6 cold plus entrap, Reflex DC 18 half, usable every 1d4 rounds
-Entrap: DC 18, 1d10 rounds, [hardness](ref/umr/hardness) 5, hp 10
 Melee: 2 slams +18 (1d6+2 plus 2d6 cold and entrap)
-Spec Att: shatter protection
+Spec Att: breath weapon (30-ft. cone, 4d6 cold plus entrap, Reflex DC 18 half, usable every 1d4 rounds), entrap (DC 18, 1d10 rounds, [hardness](ref/umr/hardness) 5, hp 10), shatter protection
 :::
 
 ### Statistics

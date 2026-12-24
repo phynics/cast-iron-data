@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+7"
 will = "+7"
 melee = "bite +11 (2d6+5 plus ubashki rot), 2 claws +10 (1d8+5)"
-special_attacks = "piercing howl"
+special_attacks = "piercing howl~rake (2 claws +10, 1d8+5)"
 abilities = ["21", "17", "-", "2", "12", "15"]
 +++
 
@@ -50,7 +50,7 @@ Fort: +4
 Ref: +7
 Will: +7
 Immune: [undead traits](ref/umr/undead-traits)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -58,10 +58,9 @@ Vulner: fire
 ::: statblock
 Speed: 30 ft.
 Melee: bite +11 (2d6+5 plus ubashki rot), 2 claws +10 (1d8+5)
-Rake: 2 claws +10, 1d8+5
 Reach: 10
 Space: 10
-Spec Att: piercing howl
+Spec Att: piercing howl, rake (2 claws +10, 1d8+5)
 :::
 
 ### Statistics

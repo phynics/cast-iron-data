@@ -18,12 +18,12 @@ subtypes = ["native"]
 size = "medium"
 alignment = "neutral evil"
 ac = "21/15/18"
-hp = "108~11d6+3d10+53~14"
+hp = "108 (14 HD; 11d6+3d10+53)"
 fortitude = "+13"
 reflex = "+11"
 will = "+14"
 melee = "mwk dagger +12/+7 (1d4+3/19-20), bite +6 (1d4+1)"
-special_attacks = "Strength damage"
+special_attacks = "blood drain (1 Con)~Strength damage"
 special_qualities = "arcane bond (ring of protection +2), daemonic pact, life sight 10 ft. (11 rounds/day), power over undead"
 abilities = ["17", "16", "17", "20", "15", "16"]
 +++
@@ -52,7 +52,7 @@ Armor class: 21
 Touch: 15
 Flat-footed: 18
 AC modifiers: +4 armor, +2 deflection, +3 Dex, +2 natural
-Hit points: 108 (11d6+3d10+53\~14)
+Hit points: 108 (14 HD; 11d6+3d10+53)
 Fort: +13
 Ref: +11
 Will: +14
@@ -66,9 +66,8 @@ Sr: 23
 
 ::: statblock
 Speed: 30 ft.
-B Drain: 1 Con
 Melee: mwk dagger +12/+7 (1d4+3/19-20), bite +6 (1d4+1)
-Spec Att: Strength damage
+Spec Att: blood drain (1 Con), Strength damage
 :::
 
 ::: statblock

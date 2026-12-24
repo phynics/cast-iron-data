@@ -24,7 +24,7 @@ fortitude = "+19"
 reflex = "+19"
 will = "+20"
 melee = "bite +34 (1d8+11 plus 2d6 fire), 2 claws +35 (1d10+11/19-20 plus 2d6 fire)"
-special_attacks = "bitter flames~corpse cremation~incandescent body~incendiary grasp"
+special_attacks = "bitter flames~corpse cremation~incandescent body~incendiary grasp~pounce~rake (2 claws +35, 1d10+11 plus 2d6 fire)"
 special_qualities = "daemonic harbinger traits"
 abilities = ["33", "21", "32", "17", "22", "23"]
 +++
@@ -60,7 +60,7 @@ Defensive abilities: _[blur](ref/spell/blur)_ (20% miss chance)
 Immune: ability damage, acid, charm and compulsion effects, death effects, disease, fire, poison
 Resist: cold 30, electricity 30
 Sr: 32
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
@@ -68,11 +68,9 @@ Vulner: cold
 ::: statblock
 Speed: 30 ft., fly 60 ft. (perfect)
 Melee: bite +34 (1d8+11 plus 2d6 fire), 2 claws +35 (1d10+11/19-20 plus 2d6 fire)
-Pounce: present
-Rake: 2 claws +35, 1d10+11 plus 2d6 fire
 Reach: 10
 Space: 10
-Spec Att: bitter flames, corpse cremation, incandescent body, incendiary grasp
+Spec Att: bitter flames, corpse cremation, incandescent body, incendiary grasp, pounce, rake (2 claws +35, 1d10+11 plus 2d6 fire)
 :::
 
 ::: statblock

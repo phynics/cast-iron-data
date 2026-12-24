@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+7"
 will = "+2"
 melee = "bite +8 (1d6+1 plus trip), 4 claws +7 (1d3+1)"
-special_attacks = "blood-freezing howl"
+special_attacks = "blood-freezing howl~pounce"
 special_qualities = "amphibious"
 abilities = ["13", "16", "14", "5", "12", "13"]
 +++
@@ -62,11 +62,10 @@ Will: +2
 ::: statblock
 Speed: 30 ft., swim 50 ft.
 Melee: bite +8 (1d6+1 plus [trip](ref/umr/trip)), 4 claws +7 (1d3+1)
-Pounce: present
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 5
-Spec Att: blood-freezing howl
+Spec Att: blood-freezing howl, pounce
 :::
 
 ### Statistics

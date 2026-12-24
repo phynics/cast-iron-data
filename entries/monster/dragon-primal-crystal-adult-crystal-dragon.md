@@ -24,6 +24,7 @@ fortitude = "+15"
 reflex = "+11"
 will = "+11"
 melee = "bite +19 (2d6+9/19-20), 2 claws +18 (1d8+6), tail slap +16 (1d8+9), 2 wings +16 (1d6+3)"
+special_attacks = "breath weapon (40-ft. cone, 12d4 sonic, DC 21)"
 special_qualities = "razor sharp"
 abilities = ["23", "12", "21", "16", "17", "22"]
 +++
@@ -62,7 +63,7 @@ Sr: 21
 
 ::: statblock
 Speed: 60 ft., burrow 30 ft., climb 30 ft., fly 200 ft. (poor)
-Br Weap: 40-ft. cone, 12d4 sonic, DC 21
+Spec Att: breath weapon (40-ft. cone, 12d4 sonic, DC 21)
 Melee: bite +19 (2d6+9/19-20), 2 claws +18 (1d8+6), tail slap +16 (1d8+9), 2 wings +16 (1d6+3)
 Reach: 5
 Reach P: 10 ft. with bite

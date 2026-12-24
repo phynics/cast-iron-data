@@ -18,12 +18,12 @@ creature_type = "aberration"
 size = "large"
 alignment = "chaotic evil"
 ac = "20/12/17"
-hp = "104~11d8+55"
+hp = "104 (11d8+55); regeneration 5 (fire)"
 fortitude = "+9"
 reflex = "+6"
 will = "+10"
 melee = "bite +11 (1d8+3 plus poison), 4 claws +10 (1d6+3)"
-special_attacks = "incendiary webs~poison"
+special_attacks = "incendiary webs~poison~web (+10 ranged, DC 19, 11 hp)"
 abilities = ["17", "17", "18", "9", "12", "14"]
 +++
 
@@ -49,14 +49,13 @@ Armor class: 20
 Touch: 12
 Flat-footed: 17
 AC modifiers: +3 Dex, +8 natural, -1 size
-Hit points: 104 (11d8+55)
+Hit points: 104 (11d8+55); [regeneration](ref/umr/regeneration) 5 (fire)
 Fort: +9
 Ref: +6
 Will: +10
-Ferocity: present
+Defensive abilities: ferocity
 Immune: mind-affecting effects
-Regen: 5 (fire)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -66,8 +65,7 @@ Speed: 30 ft., climb 30 ft.
 Melee: bite +11 (1d8+3 plus poison), 4 claws +10 (1d6+3)
 Reach: 5
 Space: 10
-Spec Att: incendiary webs, poison
-Web: +10 ranged, DC 19, 11 hp
+Spec Att: incendiary webs, poison, web (+10 ranged, DC 19, 11 hp)
 :::
 
 ::: statblock

@@ -19,7 +19,7 @@ subtypes = ["giant"]
 size = "large"
 alignment = "neutral evil"
 ac = "17/7/17"
-hp = "155~10d8+4d12+84~14"
+hp = "155 (14 HD; 10d8+4d12+84)"
 fortitude = "+19"
 reflex = "+6"
 will = "+11"
@@ -54,12 +54,11 @@ Armor class: 17
 Touch: 7
 Flat-footed: 17
 AC modifiers: +3 armor, +7 natural, -2 rage, -1 size
-Hit points: 155 (10d8+4d12+84\~14)
+Hit points: 155 (14 HD; 10d8+4d12+84)
 Fort: +19
 Ref: +6
 Will: +11
-Ferocity: present
-Uncanny dodge: present
+Defensive abilities: ferocity, uncanny dodge
 :::
 
 ### Offense

@@ -23,6 +23,7 @@ fortitude = "+13"
 reflex = "+7"
 will = "+4"
 melee = "bite +14 (2d6+7), 2 claws +15 (1d8+7 plus grab)"
+special_attacks = "rend (2 claws, 1d8+10)"
 special_qualities = "double damage against objects"
 abilities = ["25", "13", "24", "3", "14", "8"]
 +++
@@ -60,7 +61,7 @@ Will: +4
 Speed: 30 ft.
 Melee: bite +14 (2d6+7), 2 claws +15 (1d8+7 plus [grab](ref/umr/grab))
 Reach: 10
-Rend: 2 claws, 1d8+10
+Spec Att: rend (2 claws, 1d8+10)
 Space: 10
 :::
 

@@ -23,7 +23,7 @@ fortitude = "+12"
 reflex = "+14"
 will = "+14"
 melee = "bite +27 (4d6+18), 2 claws +27 (1d6+9)"
-special_attacks = "shearing jaws"
+special_attacks = "shearing jaws~trample (2d6+13, DC 29)"
 special_qualities = "scrimshaw magic"
 abilities = ["29", "14", "-", "12", "19", "19"]
 +++
@@ -64,8 +64,7 @@ Speed: 40 ft., swim 60 ft.
 Melee: bite +27 (4d6+18), 2 claws +27 (1d6+9)
 Reach: 15
 Space: 15
-Spec Att: shearing jaws
-Trample: 2d6+13, DC 29
+Spec Att: shearing jaws, trample (2d6+13, DC 29)
 :::
 
 ::: statblock

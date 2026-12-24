@@ -28,6 +28,7 @@ reflex = "+8"
 will = "+7"
 melee = "mwk great terbutje +23/+23/+18/+13 (2d8+12/19-20 plus energy drain) or 2 slams +25 (1d8+12 plus energy drain)"
 ranged = "rock +16 (1d8+12/19-20)"
+special_attacks = "energy drain (1 level, DC 21)~rock throwing (180 ft.)"
 special_qualities = "militant"
 abilities = ["34", "15", "24", "10", "12", "15"]
 +++
@@ -58,19 +59,17 @@ Hit points: 218 (19d8+133)
 Fort: +18
 Ref: +8
 Will: +7
-Defensive abilities: shadow cloak
-Rock Ct: present
+Defensive abilities: rock catching, shadow cloak
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-E Drain: 1 level, DC 21
+Spec Att: energy drain (1 level, DC 21), rock throwing (180 ft.)
 Melee: mwk great terbutje +23/+23/+18/+13 (2d8+12/19-20 plus energy drain) or 2 slams +25 (1d8+12 plus energy drain)
 Ranged: rock +16 (1d8+12/19-20)
 Reach: 10
-Rock Th: 180 ft.
 Space: 10
 :::
 

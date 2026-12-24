@@ -19,12 +19,12 @@ subtypes = ["giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "26/11/25"
-hp = "220~6d8+10d10+138~16"
+hp = "220 (16 HD; 6d8+10d10+138); regeneration 5 (acid or fire)"
 fortitude = "+20"
 reflex = "+8"
 will = "+6 (+3 vs. fear)"
 melee = "bite +25 (1d8+11), 2 claws +25 (1d6+13/19-20)"
-special_attacks = "weapon training (natural +2, thrown +1)"
+special_attacks = "rend (2 claws, 1d6+17)~weapon training (natural +2, thrown +1)"
 special_qualities = "armor training 2"
 abilities = ["29", "12", "27", "8", "9", "10"]
 +++
@@ -50,12 +50,11 @@ Armor class: 26
 Touch: 11
 Flat-footed: 25
 AC modifiers: +10 armor, +1 deflection, +1 Dex, +5 natural, -1 size
-Hit points: 220 (6d8+10d10+138\~16)
+Hit points: 220 (16 HD; 6d8+10d10+138); [regeneration](ref/umr/regeneration) 5 (acid or fire)
 Fort: +20
 Ref: +8
 Will: +6 (+3 vs. fear)
 Defensive abilities: bravery +3
-Regen: 5 (acid or fire)
 :::
 
 ### Offense
@@ -64,9 +63,8 @@ Regen: 5 (acid or fire)
 Speed: 30 ft.
 Melee: bite +25 (1d8+11), 2 claws +25 (1d6+13/19-20)
 Reach: 10
-Rend: 2 claws, 1d6+17
 Space: 10
-Spec Att: weapon training (natural +2, thrown +1)
+Spec Att: rend (2 claws, 1d6+17), weapon training (natural +2, thrown +1)
 :::
 
 ### Tactics

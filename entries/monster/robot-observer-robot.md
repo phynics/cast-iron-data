@@ -58,7 +58,7 @@ Ref: +5
 Will: +4
 Defensive abilities: all-around vision, [hardness](ref/umr/hardness) 5
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: critical hits and electricity
+Weaknesses: vulnerable to critical hits and electricity
 :::
 
 ### Offense

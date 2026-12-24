@@ -25,6 +25,7 @@ reflex = "+3"
 will = "+6"
 melee = "short sword +5 (1d4) or aklys +5 (1d6)"
 ranged = "repeating light crossbow +5 (1d6/19-20 plus poison) or aklys +5 (1d6)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "madness, poison use"
 abilities = ["11", "15", "18", "10", "5", "16"]
 +++
@@ -65,7 +66,7 @@ Weaknesses: vulnerability to sunlight
 Speed: 20 ft.
 Melee: short sword +5 (1d4) or aklys +5 (1d6)
 Ranged: repeating light crossbow +5 (1d6/19-20 plus poison) or aklys +5 (1d6)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ::: statblock

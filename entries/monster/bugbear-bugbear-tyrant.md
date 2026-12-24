@@ -19,13 +19,13 @@ subtypes = ["goblinoid"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "27/12/26"
-hp = "136~3d8+12d10+57~15"
+hp = "136 (15 HD; 3d8+12d10+57)"
 fortitude = "+15"
 reflex = "+11"
 will = "+11"
 melee = "+2 falchion +22/+17/+12 (2d4+9/18-20)"
 ranged = "mwk javelin +16 (1d6+5)"
-special_attacks = "smite good 4/day (+2 attack and AC, +12 damage)"
+special_attacks = "channel negative energy (DC 18, 6d6)~smite good 4/day (+2 attack and AC, +12 damage)"
 special_qualities = "cruelties (dazed, frightened, panicked), feed on fear (6 hp), fiendish boon (weapon +3, 2/day), stalker"
 abilities = ["20", "12", "16", "12", "8", "15"]
 +++
@@ -56,7 +56,7 @@ Armor class: 27
 Touch: 12
 Flat-footed: 26
 AC modifiers: +11 armor, +1 deflection, +1 Dex, +4 natural
-Hit points: 136 (3d8+12d10+57\~15)
+Hit points: 136 (15 HD; 3d8+12d10+57)
 Fort: +15
 Ref: +11
 Will: +11
@@ -67,10 +67,9 @@ Immune: disease
 
 ::: statblock
 Speed: 30 ft.
-Ch N En: DC 18, 6d6
 Melee: +2 falchion +22/+17/+12 (2d4+9/18-20)
 Ranged: mwk javelin +16 (1d6+5)
-Spec Att: smite good 4/day (+2 attack and AC, +12 damage)
+Spec Att: channel negative energy (DC 18, 6d6), smite good 4/day (+2 attack and AC, +12 damage)
 :::
 
 ::: statblock

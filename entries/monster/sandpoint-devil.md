@@ -27,7 +27,7 @@ fortitude = "+12"
 reflex = "+7"
 will = "+11"
 melee = "bite +17 (2d6+6/19-20), 2 hooves +17 (1d8+6)"
-special_attacks = "hellfire breath~kick"
+special_attacks = "bay~hellfire breath~kick~trample (2d6+9, DC 22)"
 abilities = ["22", "17", "19", "8", "17", "16"]
 +++
 
@@ -69,8 +69,7 @@ Speed: 40 ft., fly 60 ft. (poor)
 Melee: bite +17 (2d6+6/19-20), 2 hooves +17 (1d8+6)
 Reach: 5
 Space: 10
-Spec Att: hellfire breath, kick
-Trample: 2d6+9, DC 22
+Spec Att: bay, hellfire breath, kick, trample (2d6+9, DC 22)
 :::
 
 ::: statblock

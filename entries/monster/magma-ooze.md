@@ -24,6 +24,7 @@ fortitude = "+8"
 reflex = "-2"
 will = "-2"
 melee = "slam +14 (2d6+13 plus burn and grab)"
+special_attacks = "burn (2d6, DC 19)~constrict (2d6+13 plus burn)"
 special_qualities = "lava body"
 abilities = ["28", "1", "21", "-", "1", "1"]
 +++
@@ -54,7 +55,7 @@ Fort: +8
 Ref: -2
 Will: -2
 Immune: fire, [ooze traits](ref/umr/ooze-traits)
-Split: cold and slashing, 8 hp
+Defensive abilities: split (cold and slashing, 8 hp)
 Weaknesses: vulnerability to cold, vulnerability to water
 :::
 
@@ -62,8 +63,7 @@ Weaknesses: vulnerability to cold, vulnerability to water
 
 ::: statblock
 Speed: 10 ft., climb 10 ft.
-Burn: 2d6, DC 19
-Constrict: 2d6+13 plus burn
+Spec Att: burn (2d6, DC 19), constrict (2d6+13 plus burn)
 Melee: slam +14 (2d6+13 plus burn and [grab](ref/umr/grab))
 Reach: 5
 Space: 10

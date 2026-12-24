@@ -57,10 +57,9 @@ Hit points: 363 (22d6+286)
 Fort: +20
 Ref: +23
 Will: +21
-Defensive abilities: anticipation, rejuvenate
+Defensive abilities: anticipation, incorporeal, rejuvenate
 Dr: 15/cold iron
 Immune: cold, disease, mind-affecting effects, poison, sonic
-Incorporeal: present
 Sr: 31
 :::
 

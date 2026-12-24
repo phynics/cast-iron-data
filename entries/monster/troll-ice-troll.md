@@ -19,11 +19,12 @@ subtypes = ["cold", "giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "17/13/13"
-hp = "45~6d8+18"
+hp = "45 (6d8+18); regeneration 5 (acid or fire)"
 fortitude = "+8"
 reflex = "+8"
 will = "+2"
 melee = "battleaxe +7 (2d6+4), bite +2 (1d6+2), claw +2 (1d4+2) or bite +7 (1d6+4), 2 claws +7 (1d4+4)"
+special_attacks = "rend (2 claws, 1d6+6)"
 abilities = ["19", "18", "16", "9", "10", "7"]
 +++
 
@@ -49,13 +50,12 @@ Armor class: 17
 Touch: 13
 Flat-footed: 13
 AC modifiers: +4 Dex, +4 natural, -1 size
-Hit points: 45 (6d8+18)
+Hit points: 45 (6d8+18); [regeneration](ref/umr/regeneration) 5 (acid or fire)
 Fort: +8
 Ref: +8
 Will: +2
 Immune: cold
-Regen: 5 (acid or fire)
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -64,7 +64,7 @@ Vulner: fire
 Speed: 30 ft.
 Melee: battleaxe +7 (2d6+4), bite +2 (1d6+2), claw +2 (1d4+2) or bite +7 (1d6+4), 2 claws +7 (1d4+4)
 Reach: 10
-Rend: 2 claws, 1d6+6
+Spec Att: rend (2 claws, 1d6+6)
 Space: 10
 :::
 

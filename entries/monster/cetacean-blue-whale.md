@@ -25,6 +25,7 @@ fortitude = "+17"
 reflex = "+9"
 will = "+8"
 melee = "tail slap +21 (8d6+24 plus stun)"
+special_attacks = "capsize"
 special_qualities = "hold breath"
 abilities = ["42", "8", "25", "2", "13", "6"]
 +++
@@ -60,11 +61,10 @@ Will: +8
 
 ::: statblock
 Speed: swim 40 ft.
-Capsize: present
+Spec Att: capsize
 Melee: tail slap +21 (8d6+24 plus stun)
 Reach: 30
 Space: 30
-Swallow: 4d6+16 damage, AC 22, 18 hp
 :::
 
 ### Statistics

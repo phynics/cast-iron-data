@@ -28,7 +28,7 @@ reflex = "+12"
 will = "+8"
 melee = "bite +25 (4d6+15/19-20)"
 ranged = "3 sonic beams +17 (5d6 sonic)"
-special_attacks = "staggering gaze"
+special_attacks = "staggering gaze~trample (1d10+15, DC 28)"
 special_qualities = "false heads, water dependency"
 abilities = ["30", "15", "22", "11", "16", "19"]
 +++
@@ -72,8 +72,7 @@ Melee: bite +25 (4d6+15/19-20)
 Ranged: 3 sonic beams +17 (5d6 sonic)
 Reach: 5
 Space: 10
-Spec Att: staggering gaze
-Trample: 1d10+15, DC 28
+Spec Att: staggering gaze, trample (1d10+15, DC 28)
 :::
 
 ::: statblock

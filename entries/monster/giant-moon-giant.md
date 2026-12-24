@@ -25,7 +25,7 @@ reflex = "+13"
 will = "+18"
 melee = "2 slams +29 (3d6+16)"
 ranged = "rock +19/+14/+9 (2d6+24 plus impact crater)"
-special_attacks = "impact crater"
+special_attacks = "impact crater~rock throwing (180 ft.)"
 abilities = ["42", "19", "22", "16", "19", "17"]
 +++
 
@@ -67,9 +67,8 @@ Speed: 50 ft.
 Melee: 2 slams +29 (3d6+16)
 Ranged: rock +19/+14/+9 (2d6+24 plus impact crater)
 Reach: 15
-Rock Th: 180 ft.
 Space: 15
-Spec Att: impact crater
+Spec Att: impact crater, rock throwing (180 ft.)
 :::
 
 ::: statblock

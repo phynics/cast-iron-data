@@ -27,6 +27,7 @@ fortitude = "+6"
 reflex = "+7"
 will = "+2"
 melee = "swarm (1d6 plus bleed and distraction)"
+special_attacks = "bleed (1d6)~distraction (DC 14)~feeding frenzy"
 abilities = ["3", "16", "15", "1", "12", "2"]
 +++
 
@@ -38,7 +39,7 @@ Challenge rating: 3
 Type: animal
 blindsense: 30
 Initiative: +7
-Keen Scent: present
+Senses: Blindsense 30 ft., Keen scent, Low-light vision
 Alignment: Neutral
 Perception: +5
 Subtype: Aquatic, Swarm
@@ -64,8 +65,7 @@ Defensive abilities: swarm traits
 
 ::: statblock
 Speed: swim 30 ft.
-Bleed: 1d6
-Distraction: 14
+Spec Att: bleed (1d6), distraction (DC 14), feeding frenzy
 Melee: swarm (1d6 plus bleed and distraction)
 Reach: 0
 Space: 10

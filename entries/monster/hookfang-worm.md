@@ -24,7 +24,7 @@ fortitude = "+11"
 reflex = "+7"
 will = "+6"
 melee = "bite +12 (2d8+12 plus grab and poison)"
-special_attacks = "sudden bite"
+special_attacks = "constrict (2d8+12)~sudden bite"
 abilities = ["27", "19", "21", "-", "16", "2"]
 +++
 
@@ -62,11 +62,10 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 20 ft., swim 50 ft.
-Constrict: 2d8+12
 Melee: bite +12 (2d8+12 plus [grab](ref/umr/grab) and poison)
 Reach: 15
 Space: 15
-Spec Att: sudden bite
+Spec Att: constrict (2d8+12), sudden bite
 :::
 
 ### Statistics

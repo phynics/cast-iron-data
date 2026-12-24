@@ -18,12 +18,12 @@ creature_type = "construct"
 size = "large"
 alignment = "neutral"
 ac = "12/5/12"
-hp = "46~3d10+30"
+hp = "46 (3d10+30); fast healing 1"
 fortitude = "+1"
 reflex = "-3"
 will = "+1"
 melee = "2 slams +6 (1d8+4 plus grab)"
-special_attacks = "crushing push"
+special_attacks = "crushing push~push (slam, 5 ft.)"
 special_qualities = "fleshy link"
 abilities = ["18", "3", "-", "-", "11", "1"]
 +++
@@ -49,12 +49,11 @@ Armor class: 12
 Touch: 5
 Flat-footed: 12
 AC modifiers: -4 Dex, +7 natural, -1 size
-Hit points: 46 (3d10+30)
+Hit points: 46 (3d10+30); [fast healing](ref/umr/fast-healing) 1
 Fort: +1
 Ref: -3
 Will: +1
 Dr: 5/slashing
-Fh: 1
 Immune: [construct traits](ref/umr/construct-traits)
 Resist: acid 5, cold 5, fire 5
 :::
@@ -64,10 +63,9 @@ Resist: acid 5, cold 5, fire 5
 ::: statblock
 Speed: 10 ft.
 Melee: 2 slams +6 (1d8+4 plus [grab](ref/umr/grab))
-Push: slam, 5 ft.
 Reach: 5
 Space: 10
-Spec Att: crushing push
+Spec Att: crushing push, push (slam, 5 ft.)
 :::
 
 ### Statistics

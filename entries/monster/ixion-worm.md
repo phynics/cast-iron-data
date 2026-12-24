@@ -24,7 +24,7 @@ fortitude = "+16"
 reflex = "+9"
 will = "+14"
 melee = "bite +20 (2d6+6 plus energy drain and grab), slam +20 (1d8+6)"
-special_attacks = "euphoric gaze (3/day; wheel form only)~hypnotic wheel (DC 22; wheel form only)"
+special_attacks = "constrict (2d6+9; serpentine form only)~energy drain (2 levels, DC 22)~euphoric gaze (3/day; wheel form only)~hypnotic wheel (DC 22; wheel form only)~powerful charge (slam, 2d8+9; wheel form only)"
 special_qualities = "dual form"
 abilities = ["22", "19", "24", "15", "20", "21"]
 +++
@@ -62,13 +62,10 @@ Sr: 24
 
 ::: statblock
 Speed: 30 ft.
-Constrict: 2d6+9; serpentine form only
-E Drain: 2 levels, DC 22
 Melee: bite +20 (2d6+6 plus energy drain and [grab](ref/umr/grab)), slam +20 (1d8+6)
-Pow Ch: slam, 2d8+9; wheel form only
 Reach: 5
 Space: 10
-Spec Att: euphoric gaze (3/day; wheel form only), hypnotic wheel (DC 22; wheel form only)
+Spec Att: constrict (2d6+9; serpentine form only), energy drain (2 levels, DC 22), euphoric gaze (3/day; wheel form only), hypnotic wheel (DC 22; wheel form only), powerful charge (slam, 2d8+9; wheel form only)
 :::
 
 ::: statblock

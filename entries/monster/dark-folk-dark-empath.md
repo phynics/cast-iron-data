@@ -23,7 +23,7 @@ fortitude = "+3"
 reflex = "+7"
 will = "+3"
 melee = "mwk dagger +8 (1d3-1/19-20 plus poison)"
-special_attacks = "death throes~infectious emotion"
+special_attacks = "death throes~infectious emotion~sneak attack +1d6"
 special_qualities = "poison use"
 abilities = ["9", "19", "14", "10", "14", "15"]
 +++
@@ -61,8 +61,7 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 ::: statblock
 Speed: 30 ft.
 Melee: mwk dagger +8 (1d3-1/19-20 plus poison)
-Sneak: +1d6
-Spec Att: death throes, infectious emotion
+Spec Att: death throes, infectious emotion, sneak attack +1d6
 :::
 
 ::: statblock

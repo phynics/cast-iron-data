@@ -19,7 +19,7 @@ subtypes = ["giant"]
 size = "gargantuan"
 alignment = "lawful evil"
 ac = "38/10/36"
-hp = "380~20d8+4d10+268~24"
+hp = "380 (24 HD; 20d8+4d10+268)"
 fortitude = "+21"
 reflex = "+9"
 will = "+20; +1 vs. fear"
@@ -53,7 +53,7 @@ Armor class: 38
 Touch: 10
 Flat-footed: 36
 AC modifiers: +11 armor, +2 deflection, +2 Dex, +17 natural, -4 size
-Hit points: 380 (20d8+4d10+268\~24)
+Hit points: 380 (24 HD; 20d8+4d10+268)
 Fort: +21
 Ref: +9
 Will: +20; +1 vs. fear

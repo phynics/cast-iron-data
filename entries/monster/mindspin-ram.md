@@ -23,6 +23,7 @@ fortitude = "+5"
 reflex = "+7"
 will = "+3"
 melee = "gore +4 (1d6+1 plus bleed), 2 hooves +2 (1d4)"
+special_attacks = "bleed (1)~powerful charge (gore, 1d8+1)"
 abilities = ["12", "17", "13", "2", "14", "7"]
 +++
 
@@ -57,9 +58,8 @@ Will: +3
 
 ::: statblock
 Speed: 40 ft.
-Bleed: 1
+Spec Att: bleed (1), powerful charge (gore, 1d8+1)
 Melee: gore +4 (1d6+1 plus bleed), 2 hooves +2 (1d4)
-Pow Ch: gore, 1d8+1
 :::
 
 ### Statistics

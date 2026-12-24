@@ -19,13 +19,13 @@ subtypes = ["goblinoid"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "25/14/22"
-hp = "90~3d8+8d10+33~11"
+hp = "90 (11 HD; 3d8+8d10+33)"
 fortitude = "+11"
 reflex = "+12"
 will = "+7"
 melee = "+1 longsword +14/+9 (1d8+6/19-20), +1 short sword +14 (1d6+3/19-20)"
 ranged = "mwk dagger +11 (1d4+5/19-20)"
-special_attacks = "traps (7/day; DC 17; pit trap, snare trap, tar trap)"
+special_attacks = "favored enemy (elves +4, gnomes +2)~traps (7/day; DC 17; pit trap, snare trap, tar trap)"
 special_qualities = "favored terrain (swamp +4, underground +2), hunter's bond (companions), stalker, swift tracker, track +4, wild empathy +6, woodland stride"
 abilities = ["20", "14", "16", "10", "16", "6"]
 +++
@@ -54,7 +54,7 @@ Armor class: 25
 Touch: 14
 Flat-footed: 22
 AC modifiers: +5 armor, +1 deflection, +2 Dex, +1 dodge, +5 natural, +1 shield
-Hit points: 90 (3d8+8d10+33\~11)
+Hit points: 90 (11 HD; 3d8+8d10+33)
 Fort: +11
 Ref: +12
 Will: +7
@@ -64,10 +64,9 @@ Will: +7
 
 ::: statblock
 Speed: 30 ft.
-Fav En: elves +4, gnomes +2
 Melee: +1 longsword +14/+9 (1d8+6/19-20), +1 short sword +14 (1d6+3/19-20)
 Ranged: mwk dagger +11 (1d4+5/19-20)
-Spec Att: traps (7/day; DC 17; [pit trap](ref/rangertrap/pit-trap), [snare trap](ref/rangertrap/snare-trap), [tar trap](ref/rangertrap/tar-trap))
+Spec Att: favored enemy (elves +4, gnomes +2), traps (7/day; DC 17; [pit trap](ref/rangertrap/pit-trap), [snare trap](ref/rangertrap/snare-trap), [tar trap](ref/rangertrap/tar-trap))
 :::
 
 ### Tactics

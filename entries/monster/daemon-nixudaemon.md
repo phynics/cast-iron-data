@@ -18,12 +18,12 @@ subtypes = ["daemon", "evil", "extraplanar"]
 size = "large"
 alignment = "neutral evil"
 ac = "20/10/19"
-hp = "95~10d10+40"
+hp = "95 (10d10+40); fast healing 2"
 fortitude = "+7"
 reflex = "+8"
 will = "+9"
 melee = "2 slams +12 (1d8+3), 2 +1 deadly merciful vicious whip arms +13 (1d8+4 plus grab)"
-special_attacks = "damning scourge~dead tired~enslave (DC 18)"
+special_attacks = "constrict (1d8+4)~damning scourge~dead tired~enslave (DC 18)"
 abilities = ["17", "13", "19", "14", "14", "16"]
 +++
 
@@ -49,12 +49,11 @@ Armor class: 20
 Touch: 10
 Flat-footed: 19
 AC modifiers: +1 Dex, +10 natural, -1 size
-Hit points: 95 (10d10+40)
+Hit points: 95 (10d10+40); [fast healing](ref/umr/fast-healing) 2
 Fort: +7
 Ref: +8
 Will: +9
 Dr: 10/good or silver
-Fh: 2
 Immune: acid, daze, death effects, disease, exhaustion, fatigue, nonlethal damage, paralysis, poison, sleep, stun
 Resist: cold 10, electricity 10, fire 10
 Sr: 18
@@ -64,12 +63,11 @@ Sr: 18
 
 ::: statblock
 Speed: 40 ft.
-Constrict: 1d8+4
 Melee: 2 slams +12 (1d8+3), 2 +1 [deadly](ref/magic-enh/deadly) [merciful](ref/magic-enh/merciful) [vicious](ref/magic-enh/vicious) whip arms +13 (1d8+4 plus [grab](ref/umr/grab))
 Reach: 10
 Reach P: 20 ft. with whip arms
 Space: 10
-Spec Att: damning scourge, dead tired, enslave (DC 18)
+Spec Att: constrict (1d8+4), damning scourge, dead tired, enslave (DC 18)
 :::
 
 ::: statblock

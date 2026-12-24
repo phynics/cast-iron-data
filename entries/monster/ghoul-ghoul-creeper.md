@@ -24,7 +24,7 @@ reflex = "+7"
 will = "+7"
 melee = "bite +7 (1d6+3 plus disease and paralysis), 2 claws +7 (1d6+3 plus paralysis)"
 ranged = "mwk light crossbow +8 (1d8/19-20)"
-special_attacks = "disease (DC 14)~sneak attack +2d6"
+special_attacks = "disease (DC 14)~paralysis (1d4+1 rounds, DC 14, elves are immune to this effect)~sneak attack +2d6"
 special_qualities = "rogue talents (bleeding attack +2), trapfinding +1"
 abilities = ["17", "19", "-", "13", "16", "16"]
 +++
@@ -53,10 +53,8 @@ Hit points: 37 (5d8+15)
 Fort: +4
 Ref: +7
 Will: +7
-Chan Res: +2
-Evasion: present
+Defensive abilities: channel resistance +2, evasion, trap sense +1
 Immune: [undead traits](ref/umr/undead-traits)
-Trap S: +1
 :::
 
 ### Offense
@@ -64,9 +62,8 @@ Trap S: +1
 ::: statblock
 Speed: 30 ft.
 Melee: bite +7 (1d6+3 plus disease and paralysis), 2 claws +7 (1d6+3 plus paralysis)
-Paralysis: 1d4+1 rounds, DC 14, elves are immune to this effect
 Ranged: mwk light crossbow +8 (1d8/19-20)
-Spec Att: disease (DC 14), [sneak attack](ref/ability/sneak-attack) +2d6
+Spec Att: disease (DC 14), paralysis (1d4+1 rounds, DC 14, elves are immune to this effect), [sneak attack](ref/ability/sneak-attack) +2d6
 :::
 
 ### Statistics

@@ -26,7 +26,7 @@ fortitude = "+19"
 reflex = "+11"
 will = "+18"
 melee = "bite +25 (2d6+12 plus 2d4 Strength drain), 2 claws +25 (2d6+12), 2 pincers +23 (1d12+6), tail slap +23 (2d6+6)"
-special_attacks = "paralyzing gaze"
+special_attacks = "paralyzing gaze~rend (2 claws, 2d6+18)"
 abilities = ["35", "19", "29", "10", "26", "16"]
 +++
 
@@ -69,9 +69,8 @@ Speed: 40 ft., climb 20 ft., fly 60 ft. (good)
 Melee: bite +25 (2d6+12 plus 2d4 Strength drain), 2 claws +25 (2d6+12), 2 pincers +23 (1d12+6), tail slap +23 (2d6+6)
 Reach: 20
 Reach P: 30 ft. with tail slap
-Rend: 2 claws, 2d6+18
 Space: 20
-Spec Att: paralyzing gaze
+Spec Att: paralyzing gaze, rend (2 claws, 2d6+18)
 :::
 
 ::: statblock

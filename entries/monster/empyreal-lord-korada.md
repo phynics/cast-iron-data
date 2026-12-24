@@ -18,7 +18,7 @@ subtypes = ["agathion", "extraplanar", "good"]
 size = "large"
 alignment = "neutral good"
 ac = "45/40/36"
-hp = "528~32d10+352"
+hp = "528 (32d10+352); regeneration 10 (evil artifacts, effects, and spells)"
 fortitude = "+21"
 reflex = "+30"
 will = "+30"
@@ -52,14 +52,13 @@ Armor class: 45
 Touch: 40
 Flat-footed: 36
 AC modifiers: +10 Dex, +1 dodge, +2 insight, +13 natural, -1 size, +6 sacred, +12 Wis
-Hit points: 528 (32d10+352)
+Hit points: 528 (32d10+352); [regeneration](ref/umr/regeneration) 10 (evil artifacts, effects, and spells)
 Fort: +21
 Ref: +30
 Will: +30
 Defensive abilities: never surprised
 Dr: 10/epic and evil
 Immune: ability damage, ability drain, charm effects, compulsion effects, death effects, disease, electricity, energy drain, petrification, poison
-Regen: 10 (evil artifacts, effects, and spells)
 Resist: cold 30, sonic 30
 Sr: 37
 :::

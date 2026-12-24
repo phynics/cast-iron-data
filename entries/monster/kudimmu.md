@@ -18,13 +18,13 @@ creature_type = "plant"
 size = "large"
 alignment = "neutral evil"
 ac = "31/15/25"
-hp = "252~24d8+144"
+hp = "252 (24d8+144); fast healing 15"
 fortitude = "+20"
 reflex = "+14"
 will = "+15"
 melee = "2 slam +28 (2d4+11 plus grab), 4 tentacles +27 (1d6+5 plus bleed and pull)"
 ranged = "bombardment +23 touch (8d6 negative energy plus splash)"
-special_attacks = "bombardment~create spawn"
+special_attacks = "bleed (1d6)~blood drain (1d4 Constitution)~bombardment~create spawn~pull (tentacle, 5 ft.)"
 special_qualities = "bloodfruit, fieldbound"
 abilities = ["32", "22", "22", "13", "21", "17"]
 +++
@@ -51,13 +51,12 @@ Armor class: 31
 Touch: 15
 Flat-footed: 25
 AC modifiers: +6 Dex, +16 natural, -1 size
-Hit points: 252 (24d8+144)
+Hit points: 252 (24d8+144); [fast healing](ref/umr/fast-healing) 15
 Fort: +20
 Ref: +14
 Will: +15
-Amorph: present
+Defensive abilities: amorphous
 Dr: 10/magic and slashing
-Fh: 15
 Immune: death effects, energy drain, negative energy, [plant traits](ref/umr/plant-traits)
 Resist: cold 10, fire 10
 Sr: 27
@@ -67,15 +66,12 @@ Sr: 27
 
 ::: statblock
 Speed: 30 ft., burrow 15 ft.
-B Drain: 1d4 Constitution
-Bleed: 1d6
 Melee: 2 slam +28 (2d4+11 plus [grab](ref/umr/grab)), 4 tentacles +27 (1d6+5 plus bleed and pull)
-Pull: tentacle, 5 ft.
 Ranged: bombardment +23 touch (8d6 negative energy plus splash)
 Reach: 10
 Reach P: 30 ft. with tentacles
 Space: 10
-Spec Att: bombardment, create spawn
+Spec Att: bleed (1d6), blood drain (1d4 Constitution), bombardment, create spawn, pull (tentacle, 5 ft.)
 :::
 
 ::: statblock

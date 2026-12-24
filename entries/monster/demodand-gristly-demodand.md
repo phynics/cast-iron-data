@@ -19,7 +19,7 @@ subtypes = ["chaotic", "demodand", "evil", "extraplanar"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "32/16/26"
-hp = "264~23d10+138"
+hp = "264 (23d10+138); fast healing 10"
 fortitude = "+19"
 reflex = "+15"
 will = "+15; +4 vs. divine spells"
@@ -51,13 +51,12 @@ Armor class: 32
 Touch: 16
 Flat-footed: 26
 AC modifiers: +1 armor, +6 Dex, +15 natural
-Hit points: 264 (23d10+138)
+Hit points: 264 (23d10+138); [fast healing](ref/umr/fast-healing) 10
 Fort: +19
 Ref: +15
 Will: +15; +4 vs. divine spells
 Dr: 15/good and slashing
-Fh: 10
-Fortif: 50
+Defensive abilities: fortification (50%)
 Immune: acid, poison
 Resist: cold 10, fire 10
 Sr: 28

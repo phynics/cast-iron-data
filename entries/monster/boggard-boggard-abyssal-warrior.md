@@ -19,13 +19,13 @@ subtypes = ["boggard"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "20/10/20"
-hp = "98~3d8+7d10+47~10"
+hp = "98 (10 HD; 3d8+7d10+47)"
 fortitude = "+14"
 reflex = "+6"
 will = "+8"
 melee = "+1 greataxe +16/+11 (1d12+8/19-20/×3), tongue +9 touch (sticky tongue)"
 ranged = "throwing axe +9 (1d6+5)"
-special_attacks = "smite good 3/day (+2 attack and AC, +7 damage)~terrifying croak (DC 15)"
+special_attacks = "channel negative energy (DC 15, 4d6)~smite good 3/day (+2 attack and AC, +7 damage)~terrifying croak (DC 15)"
 special_qualities = "cruelties (sickened, staggered), fiendish boon (weapon +1, 1/day), hold breath, swamp stride, touch of corruption 5/day (3d6)"
 abilities = ["20", "11", "16", "8", "9", "14"]
 +++
@@ -52,7 +52,7 @@ Armor class: 20
 Touch: 10
 Flat-footed: 20
 AC modifiers: +7 armor, +3 natural
-Hit points: 98 (3d8+7d10+47\~10)
+Hit points: 98 (10 HD; 3d8+7d10+47)
 Fort: +14
 Ref: +6
 Will: +8
@@ -63,10 +63,9 @@ Immune: disease
 
 ::: statblock
 Speed: 15 ft., swim 30 ft.
-Ch N En: DC 15, 4d6
 Melee: +1 greataxe +16/+11 (1d12+8/19-20/×3), tongue +9 touch (sticky tongue)
 Ranged: throwing axe +9 (1d6+5)
-Spec Att: smite good 3/day (+2 attack and AC, +7 damage), terrifying croak (DC 15)
+Spec Att: channel negative energy (DC 15, 4d6), smite good 3/day (+2 attack and AC, +7 damage), terrifying croak (DC 15)
 :::
 
 ::: statblock

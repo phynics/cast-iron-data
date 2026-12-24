@@ -23,7 +23,7 @@ fortitude = "+15"
 reflex = "+8"
 will = "+8"
 melee = "2 slam +21 (3d8+10/19-20 plus grab)"
-special_attacks = "compelling whisper"
+special_attacks = "compelling whisper~constrict (3d8+10)"
 special_qualities = "treacherous ground, writhing tendrils"
 abilities = ["30", "13", "20", "9", "12", "15"]
 +++
@@ -63,11 +63,10 @@ Weaknesses: fire
 
 ::: statblock
 Speed: 10 ft.
-Constrict: 3d8+10
 Melee: 2 slam +21 (3d8+10/19-20 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: compelling whisper
+Spec Att: compelling whisper, constrict (3d8+10)
 :::
 
 ### Statistics

@@ -23,6 +23,7 @@ fortitude = "+3"
 reflex = "+6"
 will = "+3"
 melee = "2 claws +15 (1d8+4 plus grab)"
+special_attacks = "constrict (1d8+4)"
 special_qualities = "alignment variation, soul focus"
 abilities = ["18", "16", "-", "11", "10", "9"]
 +++
@@ -60,7 +61,7 @@ Weaknesses: susceptible to mind-affecting effects
 
 ::: statblock
 Speed: 30 ft.
-Constrict: 1d8+4
+Spec Att: constrict (1d8+4)
 Melee: 2 claws +15 (1d8+4 plus [grab](ref/umr/grab))
 :::
 

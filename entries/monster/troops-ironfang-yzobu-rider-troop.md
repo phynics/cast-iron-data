@@ -24,7 +24,7 @@ fortitude = "+22"
 reflex = "+15"
 will = "+10"
 melee = "troop (5d6+10 plus bleed)"
-special_attacks = "magic weapons~mounted terror~mounted troop~volley"
+special_attacks = "bleed (2d6)~magic weapons~mounted terror~mounted troop~volley"
 abilities = ["30", "21", "26", "13", "10", "15"]
 +++
 
@@ -62,11 +62,10 @@ Immune: fear
 
 ::: statblock
 Speed: 40 ft.
-Bleed: 2d6
 Melee: troop (5d6+10 plus bleed)
 Reach: 10
 Space: 20
-Spec Att: magic weapons, mounted terror, mounted troop, volley
+Spec Att: bleed (2d6), magic weapons, mounted terror, mounted troop, volley
 :::
 
 ### Statistics

@@ -25,6 +25,7 @@ reflex = "+6"
 will = "+1; +2 vs. enchantment"
 melee = "short sword +2 (1d6+1/19-20)"
 ranged = "mwk shortbow +6 (1d6/×3 plus poison)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "poison use, trapfinding +1"
 abilities = ["13", "17", "12", "10", "12", "10"]
 +++
@@ -56,7 +57,7 @@ Hit points: 16 (2d8+4)
 Fort: +1
 Ref: +6
 Will: +1; +2 vs. enchantment
-Evasion: present
+Defensive abilities: evasion
 Immune: sleep
 Sr: 8
 Weaknesses: [light blindness](ref/umr/light-blindness)
@@ -68,7 +69,7 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 Speed: 30 ft.
 Melee: short sword +2 (1d6+1/19-20)
 Ranged: mwk shortbow +6 (1d6/×3 plus poison)
-Sneak: +1d6
+Spec Att: sneak attack +1d6
 :::
 
 ::: statblock

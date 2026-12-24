@@ -24,7 +24,7 @@ fortitude = "+7"
 reflex = "+4"
 will = "+3"
 melee = "swarm (2d6 plus 1d6 acid and distraction and painful bite)"
-special_attacks = "painful bite (DC 15)"
+special_attacks = "distraction (DC 15)~painful bite (DC 15)"
 special_qualities = "compression"
 abilities = ["2", "15", "14", "-", "10", "2"]
 +++
@@ -64,11 +64,10 @@ Weaknesses: vulnerable to water
 
 ::: statblock
 Speed: 5 ft., burrow 20 ft.
-Distraction: 15
 Melee: swarm (2d6 plus 1d6 acid and distraction and painful bite)
 Reach: 0
 Space: 1/2
-Spec Att: painful bite (DC 15)
+Spec Att: distraction (DC 15), painful bite (DC 15)
 :::
 
 ### Statistics

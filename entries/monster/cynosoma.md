@@ -25,7 +25,7 @@ reflex = "+14"
 will = "+16"
 melee = "+1 returning starknife +19/+14/+9 (1d4+2/19-20/×3)"
 ranged = "+1 returning starknife +19/+14/+9 (1d4+2/19-20/×3)"
-special_attacks = "dream powder"
+special_attacks = "dream powder~sneak attack +3d6"
 special_qualities = "no breath"
 abilities = ["12", "23", "26", "15", "22", "21"]
 +++
@@ -69,8 +69,7 @@ Sr: 23
 Speed: 30 ft., fly 50 ft. (average)
 Melee: +1 returning starknife +19/+14/+9 (1d4+2/19-20/×3)
 Ranged: +1 returning starknife +19/+14/+9 (1d4+2/19-20/×3)
-Sneak: +3d6
-Spec Att: dream powder
+Spec Att: dream powder, sneak attack +3d6
 :::
 
 ::: statblock

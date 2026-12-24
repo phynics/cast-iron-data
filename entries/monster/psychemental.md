@@ -56,7 +56,7 @@ Hit points: 82 (11d10+22)
 Fort: +7
 Ref: +11
 Will: +11
-Incorporeal: present
+Defensive abilities: incorporeal
 Sr: 19
 :::
 

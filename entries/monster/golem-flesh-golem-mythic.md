@@ -18,12 +18,12 @@ subtypes = ["mythic"]
 size = "large"
 alignment = "neutral"
 ac = "23/8/23"
-hp = "145~10d10+90"
+hp = "145 (10d10+90); fast healing 5"
 fortitude = "+3"
 reflex = "+2"
 will = "+3"
 melee = "2 slams +16 (2d8+6 plus 1d10 electricity plus sparking slams)"
-special_attacks = "berserk~greater rage (10 rounds/day)~mythic brawler"
+special_attacks = "berserk~greater rage (10 rounds/day)~mythic brawler~mythic power (3/day, surge +1d6)"
 abilities = ["22", "9", "-", "6", "11", "1"]
 +++
 
@@ -52,12 +52,11 @@ Armor class: 23
 Touch: 8
 Flat-footed: 23
 AC modifiers: -1 Dex, +15 natural, -1 size
-Hit points: 145 (10d10+90)
+Hit points: 145 (10d10+90); [fast healing](ref/umr/fast-healing) 5
 Fort: +3
 Ref: +2
 Will: +3
 Dr: 5/adamantine and epic
-Fh: 5
 Immune: [construct traits](ref/umr/construct-traits), magic
 :::
 
@@ -65,11 +64,10 @@ Immune: [construct traits](ref/umr/construct-traits), magic
 
 ::: statblock
 Speed: 30 ft.
-M Power: 3/day, surge +1d6
 Melee: 2 slams +16 (2d8+6 plus 1d10 electricity plus sparking slams)
 Reach: 10
 Space: 10
-Spec Att: berserk, greater rage (10 rounds/day), mythic brawler
+Spec Att: berserk, greater rage (10 rounds/day), mythic brawler, mythic power (3/day, surge +1d6)
 :::
 
 ### Statistics

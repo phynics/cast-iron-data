@@ -24,6 +24,7 @@ fortitude = "+16"
 reflex = "+13"
 will = "+7"
 melee = "bite +23 (4d8+22/19-20 plus grab), tail slap +18 (3d6+6 plus grab)"
+special_attacks = "capsize~constrict (3d6+18)~swallow whole (4d8+18 bludgeoning damage, AC 18, hp 18)"
 abilities = ["34", "14", "25", "2", "11", "11"]
 +++
 
@@ -62,12 +63,10 @@ Resist: fire 30
 
 ::: statblock
 Speed: 20 ft., swim 60 ft.
-Capsize: present
-Constrict: 3d6+18
+Spec Att: capsize, constrict (3d6+18), swallow whole (4d8+18 bludgeoning damage, AC 18, hp 18)
 Melee: bite +23 (4d8+22/19-20 plus [grab](ref/umr/grab)), tail slap +18 (3d6+6 plus grab)
 Reach: 20
 Space: 20
-Swallow: 4d8+18 bludgeoning damage, AC 18, hp 18
 :::
 
 ### Statistics

@@ -22,6 +22,7 @@ fortitude = "+15"
 reflex = "+8"
 will = "+5"
 melee = "gore +17 (2d10+12)"
+special_attacks = "powerful charge (gore, 4d10+16)~trample (1d8+12, DC 25)"
 abilities = ["26", "9", "19", "2", "12", "7"]
 +++
 
@@ -57,10 +58,9 @@ Will: +5
 ::: statblock
 Speed: 30 ft.
 Melee: gore +17 (2d10+12)
-Pow Ch: gore, 4d10+16
+Spec Att: powerful charge (gore, 4d10+16), trample (1d8+12, DC 25)
 Reach: 15
 Space: 15
-Trample: 1d8+12, DC 25
 :::
 
 ### Statistics

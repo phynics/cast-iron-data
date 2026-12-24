@@ -24,7 +24,7 @@ fortitude = "+5"
 reflex = "+11"
 will = "+5"
 melee = "bite +25 (2d6+11 plus grab), 2 slam +25 (1d8+11 plus grab)"
-special_attacks = "grind"
+special_attacks = "breath weapon (60-ft. line, 12d8 fire damage, Reflex DC 18 half, usable every 1d4 rounds, 3/day)~grind~swallow whole (2d8+16 slashing damage plus 2d6 fire damage, AC 17, 12 hp)"
 special_qualities = "swift reactions, winding"
 abilities = ["33", "18", "-", "-", "11", "1"]
 +++
@@ -57,19 +57,17 @@ Ref: +11
 Will: +5
 Dr: 10/adamantine
 Immune: fire, [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft., swim 60 ft.
-Br Weap: 60-ft. line, 12d8 fire damage, DC 18 for half, usable every 1d4 rounds, 3/day
 Melee: bite +25 (2d6+11 plus [grab](ref/umr/grab)), 2 slam +25 (1d8+11 plus grab)
 Reach: 15
 Space: 15
-Spec Att: grind
-Swallow: 2d8+16 slashing damage plus 2d6 fire damage, AC 17, 12 hp
+Spec Att: breath weapon (60-ft. line, 12d8 fire damage, Reflex DC 18 half, usable every 1d4 rounds, 3/day), grind, swallow whole (2d8+16 slashing damage plus 2d6 fire damage, AC 17, 12 hp)
 :::
 
 ### Statistics

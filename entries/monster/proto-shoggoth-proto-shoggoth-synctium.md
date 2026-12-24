@@ -18,12 +18,12 @@ creature_type = "ooze"
 size = "large"
 alignment = "chaotic neutral"
 ac = "28/16/21"
-hp = "200~16d8+128"
+hp = "200 (16d8+128); fast healing 5"
 fortitude = "+15"
 reflex = "+12"
 will = "+10"
 melee = "4 slams +22 (2d6+11/19-20 plus grab)"
-special_attacks = "distracting cacophony"
+special_attacks = "constrict (2d6+11)~distracting cacophony"
 special_qualities = "compression, merge"
 abilities = ["32", "24", "27", "1", "16", "10"]
 +++
@@ -50,12 +50,11 @@ Armor class: 28
 Touch: 16
 Flat-footed: 21
 AC modifiers: +7 Dex, +12 natural, -1 size
-Hit points: 200 (16d8+128)
+Hit points: 200 (16d8+128); [fast healing](ref/umr/fast-healing) 5
 Fort: +15
 Ref: +12
 Will: +10
 Dr: 5/-
-Fh: 5
 Immune: blindness, cold, deafness, disease, infestation, mind-affecting effects, [ooze traits](ref/umr/ooze-traits), sonic
 Resist: acid 10, electricity 10, fire 10
 Sr: 25
@@ -65,11 +64,10 @@ Sr: 25
 
 ::: statblock
 Speed: 40 ft., climb 30 ft., swim 40 ft.
-Constrict: 2d6+11
 Melee: 4 slams +22 (2d6+11/19-20 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: distracting cacophony
+Spec Att: constrict (2d6+11), distracting cacophony
 :::
 
 ### Statistics

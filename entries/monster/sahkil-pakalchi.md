@@ -24,7 +24,7 @@ reflex = "+13"
 will = "+10"
 melee = "2 claws +17 (1d6+6/19-20), 4 vines +15 (1d4+3 plus 1d4 bleed and poison)"
 ranged = "4 thorns +17 (1d4 plus bleed and poison)"
-special_attacks = "entangling train~look of fear (30 ft., DC 22)~spirit touch~sudden strike~thorns"
+special_attacks = "bleed (1d4)~entangling train~look of fear (30 ft., DC 22)~spirit touch~sudden strike~thorns"
 special_qualities = "easy to call, emotional focus, skip between"
 abilities = ["22", "23", "20", "15", "16", "21"]
 +++
@@ -65,10 +65,9 @@ Sr: 20
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1d4
 Melee: 2 claws +17 (1d6+6/19-20), 4 vines +15 (1d4+3 plus 1d4 bleed and poison)
 Ranged: 4 thorns +17 (1d4 plus bleed and poison)
-Spec Att: entangling train, look of fear (30 ft., DC 22), spirit touch, sudden strike, thorns
+Spec Att: bleed (1d4), entangling train, look of fear (30 ft., DC 22), spirit touch, sudden strike, thorns
 :::
 
 ::: statblock

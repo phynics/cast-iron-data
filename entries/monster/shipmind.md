@@ -55,23 +55,20 @@ Hit points: 161 (14d8+98)
 Fort: +11
 Ref: +13
 Will: +12
-Amorph: present
-Defensive abilities: thought disruption
+Defensive abilities: amorphous, thought disruption
 Dr: 10/-
 Immune: bludgeoning, charm effects, electricity, fire, [ooze traits](ref/umr/ooze-traits)
 Sr: 24
-Vulner: cold
-Weaknesses: limited mobility
+Weaknesses: limited mobility, vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 10 ft.
+Speed: 0 ft. or 10 ft. (limited mobility)
 Melee: 3 slams +20 (1d8+12 plus 1d4 Int damage and [grab](ref/umr/grab))
 Ranged: plasma bolt +17 touch (10d6 plasma/19-20)
 Reach: 15
-Sp Extra: limited mobility
 Space: 15
 Spec Att: immerse
 :::

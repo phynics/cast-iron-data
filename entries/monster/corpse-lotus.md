@@ -26,6 +26,7 @@ fortitude = "+16"
 reflex = "+11"
 will = "+6"
 melee = "4 vines +22 (1d8+12 plus grab)"
+special_attacks = "constrict (1d8+12)~swallow whole (4d6 acid damage, AC 17, 17 hp)"
 special_qualities = "camouflage, digest corpse, preserving mists"
 abilities = ["34", "19", "23", "2", "13", "14"]
 +++
@@ -67,11 +68,10 @@ Resist: acid 10, electricity 10
 
 ::: statblock
 Speed: 10 ft.
-Constrict: 1d8+12
+Spec Att: constrict (1d8+12), swallow whole (4d6 acid damage, AC 17, 17 hp)
 Melee: 4 vines +22 (1d8+12 plus [grab](ref/umr/grab))
 Reach: 25
 Space: 15
-Swallow: 4d6 acid damage, AC 17, 17 hp
 :::
 
 ### Statistics

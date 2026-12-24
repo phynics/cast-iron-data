@@ -38,10 +38,9 @@ Challenge rating: 5
 aura: [unnatural aura](ref/umr/unnatural-aura) (30 ft.)
 Initiative: +7
 Alignment: Lawful evil
-Lifesense: present
 Size: medium
 Perception: +10
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Subtype: Incorporeal
 Type: undead
 Experience points: 1,600
@@ -58,9 +57,8 @@ Hit points: 47 (5d8+25)
 Fort: +6
 Ref: +4
 Will: +6
-Chan Res: +2
+Defensive abilities: channel resistance +2, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 Weaknesses: sunlight powerlessness
 :::
 

@@ -58,13 +58,11 @@ Hit points: 195 (17d10+102)
 Fort: +17
 Ref: +21
 Will: +12
-Defensive abilities: armor of valor
+Defensive abilities: armor of valor, improved evasion, uncanny dodge
 Dr: 15/lawful
 Immune: electricity, fear, petrification
-Improved evasion: present
 Resist: cold 10, fire 10
 Sr: 26
-Uncanny dodge: present
 :::
 
 ### Offense

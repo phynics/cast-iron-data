@@ -27,7 +27,7 @@ fortitude = "+8"
 reflex = "+4"
 will = "+1"
 melee = "bite +8 (2d6+4 plus grab), tail slap +3 (1d8+2)"
-special_attacks = "death grip"
+special_attacks = "death grip~constrict (2d6+4)"
 special_qualities = "amphibious"
 abilities = ["19", "15", "16", "-", "9", "2"]
 +++
@@ -65,11 +65,10 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 30 ft., swim 20 ft.
-Constrict: 2d6+4
 Melee: bite +8 (2d6+4 plus [grab](ref/umr/grab)), tail slap +3 (1d8+2)
 Reach: 5
 Space: 10
-Spec Att: death grip
+Spec Att: death grip, constrict (2d6+4)
 :::
 
 ### Statistics

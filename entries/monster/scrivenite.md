@@ -60,7 +60,7 @@ Dr: 5/chaotic
 Immune: poison
 Resist: cold 10, sonic 10
 Sr: 15
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense

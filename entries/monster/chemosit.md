@@ -23,7 +23,7 @@ fortitude = "+8"
 reflex = "+7"
 will = "+3"
 melee = "2 claws +11 (1d6+7), 1 bite +11 (1d8+7)"
-special_attacks = "terrifying roar"
+special_attacks = "pounce~rake (1d6)~terrifying roar"
 abilities = ["24", "17", "19", "2", "15", "8"]
 +++
 
@@ -61,11 +61,9 @@ Will: +3
 ::: statblock
 Speed: 40 ft., climb 40 ft.
 Melee: 2 claws +11 (1d6+7), 1 bite +11 (1d8+7)
-Pounce: present
-Rake: 1d6
 Reach: 10
 Space: 10
-Spec Att: terrifying roar
+Spec Att: pounce, rake (1d6), terrifying roar
 :::
 
 ### Statistics

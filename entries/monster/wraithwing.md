@@ -53,8 +53,7 @@ Hit points: 39 (6d8+12)
 Fort: +4
 Ref: +5
 Will: +7
-Chan Res: +2
-Defensive abilities: cursed land, rejuvenation
+Defensive abilities: channel resistance +2, cursed land, rejuvenation
 Immune: [undead traits](ref/umr/undead-traits)
 Resist: cold 5, fire 5
 Weaknesses: sunlight powerlessness

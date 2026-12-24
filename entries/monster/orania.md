@@ -19,12 +19,13 @@ subtypes = ["giant"]
 size = "huge"
 alignment = "neutral evil"
 ac = "33/13/29"
-hp = "294~16d8+12d8+168~28"
+hp = "294 (28 HD; 16d8+12d8+168)"
 fortitude = "+23"
 reflex = "+17"
 will = "+22"
 melee = "+1 shocking burst longspear +32/+27/+22/+17 (3d6+19/19-20/×3 plus 1d6 electricity)"
 ranged = "rock +22 (2d6+12)"
+special_attacks = "rock throwing (140 ft.)"
 special_qualities = "oracle's curse (tongues), oversized weapon, revelations (air barrier, thunderburst, wind sight, wings of air)"
 abilities = ["34", "17", "23", "14", "18", "22"]
 +++
@@ -53,11 +54,11 @@ Armor class: 33
 Touch: 13
 Flat-footed: 29
 AC modifiers: +7 armor, +1 deflection, +3 Dex, +1 dodge, +13 natural, -2 size
-Hit points: 294 (16d8+12d8+168\~28)
+Hit points: 294 (28 HD; 16d8+12d8+168)
 Fort: +23
 Ref: +17
 Will: +22
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense
@@ -67,7 +68,7 @@ Speed: 50 ft.
 Melee: +1 shocking burst longspear +32/+27/+22/+17 (3d6+19/19-20/×3 plus 1d6 electricity)
 Ranged: rock +22 (2d6+12)
 Reach: 15
-Rock Th: 140 ft.
+Spec Att: rock throwing (140 ft.)
 Space: 15
 :::
 

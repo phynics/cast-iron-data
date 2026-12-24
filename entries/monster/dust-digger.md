@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+1"
 will = "+4"
 melee = "bite +5 (1d8+3 plus grab), 5 tentacles +3 (1d4+1 plus grab)"
-special_attacks = "sinkhole"
+special_attacks = "sinkhole~swallow whole (2d8+4 bludgeoning, AC 13, 4 hp)"
 abilities = ["17", "11", "18", "2", "11", "10"]
 +++
 
@@ -62,8 +62,7 @@ Speed: 10 ft., burrow 20 ft.
 Melee: bite +5 (1d8+3 plus [grab](ref/umr/grab)), 5 tentacles +3 (1d4+1 plus grab)
 Reach: 10
 Space: 10
-Spec Att: sinkhole
-Swallow: 2d8+4 bludgeoning, AC 13, 4 hp
+Spec Att: sinkhole, swallow whole (2d8+4 bludgeoning, AC 13, 4 hp)
 :::
 
 ### Statistics

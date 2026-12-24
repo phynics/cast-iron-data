@@ -24,7 +24,7 @@ reflex = "+5"
 will = "+3"
 melee = "bite +10 (1d8+4), 2 claws +10 (1d6+4 plus bleed 1d4), tail slap +4 (1d8+2 plus bleed 1d4)"
 ranged = "4 shrapnel +5 (1d6+4/19-20)"
-special_attacks = "penetrating slivers"
+special_attacks = "penetrating slivers~trample (1d6+6 plus bleed 1d4, DC 17)"
 abilities = ["18", "11", "16", "11", "12", "15"]
 +++
 
@@ -68,8 +68,7 @@ Melee: bite +10 (1d8+4), 2 claws +10 (1d6+4 plus bleed 1d4), tail slap +4 (1d8+2
 Ranged: 4 shrapnel +5 (1d6+4/19-20)
 Reach: 10
 Space: 10
-Spec Att: penetrating slivers
-Trample: 1d6+6 plus bleed 1d4, DC 17
+Spec Att: penetrating slivers, trample (1d6+6 plus bleed 1d4, DC 17)
 :::
 
 ::: statblock

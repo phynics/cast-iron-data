@@ -23,7 +23,7 @@ reflex = "+8"
 will = "+13"
 melee = "+1 bite +14 (1d6+6 plus disease and paralysis), 2 +1 frost claws +15 (1d6+6 plus 1d6 cold, disease, and paralysis)"
 ranged = "rock +13/+8 (2d4+7)"
-special_attacks = "disease (DC 15)"
+special_attacks = "disease (DC 15)~paralysis (1d4+1 rounds, DC 15, elves are immune to this effect)"
 special_qualities = "oracle's curse (tongues [Aklo]), revelations (crystal sight, earth glide, rock throwing, stone stability)"
 abilities = ["20", "18", "-", "15", "14", "18"]
 +++
@@ -52,7 +52,7 @@ Hit points: 112 (12d8+58)
 Fort: +8
 Ref: +8
 Will: +13
-Chan Res: +2
+Defensive abilities: channel resistance +2
 Immune: [undead traits](ref/umr/undead-traits)
 :::
 
@@ -61,9 +61,8 @@ Immune: [undead traits](ref/umr/undead-traits)
 ::: statblock
 Speed: 30 ft.
 Melee: +1 bite +14 (1d6+6 plus disease and paralysis), 2 +1 frost claws +15 (1d6+6 plus 1d6 cold, disease, and paralysis)
-Paralysis: 1d4+1 rounds, DC 15, elves are immune to this effect
 Ranged: rock +13/+8 (2d4+7)
-Spec Att: disease (DC 15)
+Spec Att: disease (DC 15), paralysis (1d4+1 rounds, DC 15, elves are immune to this effect)
 :::
 
 ::: statblock

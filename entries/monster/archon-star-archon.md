@@ -19,7 +19,7 @@ subtypes = ["archon", "extraplanar", "good", "lawful"]
 size = "large"
 alignment = "lawful good"
 ac = "34/11/32"
-hp = "294~19d10+190"
+hp = "294 (19d10+190); regeneration 10 (evil weapons and effects)"
 fortitude = "+21"
 reflex = "+17"
 will = "+15; +4 vs. poison"
@@ -51,24 +51,22 @@ Armor class: 34
 Touch: 11
 Flat-footed: 32
 AC modifiers: +9 armor, +1 Dex, +1 dodge, +12 natural, +2 shield, -1 size
-Hit points: 294 (19d10+190)
+Hit points: 294 (19d10+190); [regeneration](ref/umr/regeneration) 10 (evil weapons and effects)
 Fort: +21
 Ref: +17
 Will: +15; +4 vs. poison
 Defensive abilities: explosive rebirth
 Dr: 10/evil
 Immune: electricity, fire, charm, compulsion, fear, petrification
-Regen: 10 (evil weapons and effects)
 Sr: 30
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 40 ft., fly 120 ft. (good)
+Speed: 40 ft., fly 120 ft. (good); 30 ft. (fly 90 ft.) in armor
 Melee: +5 holy starknife +29/+24/+19/+14 (1d6+12/×3)
 Reach: 10
-Sp Extra: 30 ft. (fly 90 ft.) in armor
 Space: 10
 Spec Att: smite evil 1/day (+6 attack and AC, +19 damage)
 :::

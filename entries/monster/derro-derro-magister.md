@@ -27,7 +27,7 @@ fortitude = "+7"
 reflex = "+5"
 will = "+8"
 melee = "mwk quarterstaff +10 (1d4+3)"
-special_attacks = "cytillesh stare~puppeteer"
+special_attacks = "cytillesh stare~puppeteer~sneak attack +3d6"
 special_qualities = "psychic incoherence"
 abilities = ["15", "17", "16", "16", "5", "16"]
 +++
@@ -68,8 +68,7 @@ Weaknesses: vulnerability to sunlight
 ::: statblock
 Speed: 20 ft.
 Melee: mwk quarterstaff +10 (1d4+3)
-Sneak: +3d6
-Spec Att: cytillesh stare, puppeteer
+Spec Att: cytillesh stare, puppeteer, sneak attack +3d6
 :::
 
 ::: statblock

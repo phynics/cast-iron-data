@@ -23,7 +23,7 @@ fortitude = "+8"
 reflex = "+13"
 will = "+11"
 melee = "bite +16 (1d6+4 plus disease), 2 claws +16 (1d4+4 plus distraction)"
-special_attacks = "disease~droning"
+special_attacks = "disease~distraction (DC 20)~droning"
 special_qualities = "swarmwalking, untouched by flame"
 abilities = ["18", "23", "20", "12", "19", "23"]
 +++
@@ -64,9 +64,8 @@ Sr: 19
 
 ::: statblock
 Speed: 30 ft., fly 60 ft. (perfect)
-Distraction: 20
 Melee: bite +16 (1d6+4 plus disease), 2 claws +16 (1d4+4 plus distraction)
-Spec Att: disease, droning
+Spec Att: disease, distraction (DC 20), droning
 :::
 
 ::: statblock

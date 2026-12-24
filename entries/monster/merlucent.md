@@ -24,7 +24,7 @@ fortitude = "+3"
 reflex = "+4"
 will = "+6"
 melee = "3 tentacles +6 (1d4+1 plus poison)"
-special_attacks = "arcane echo~poison~vitrify"
+special_attacks = "arcane echo~poison~pull (tentacle, 5 ft.)~vitrify"
 special_qualities = "jellyfish empathy, transparent flesh"
 abilities = ["12", "16", "15", "11", "14", "11"]
 +++
@@ -63,11 +63,10 @@ Resist: cold 5
 ::: statblock
 Speed: 15 ft., swim 40 ft.
 Melee: 3 tentacles +6 (1d4+1 plus poison)
-Pull: tentacle, 5 ft.
 Reach: 5
 Reach P: 15 ft. with tentacle
 Space: 5
-Spec Att: arcane echo, poison, vitrify
+Spec Att: arcane echo, poison, pull (tentacle, 5 ft.), vitrify
 :::
 
 ::: statblock

@@ -23,6 +23,7 @@ fortitude = "+7"
 reflex = "+6"
 will = "+2"
 melee = "bite +7 (1d6+3), 2 claws +7 (1d3+3), snakes +2 (1d4+1)"
+special_attacks = "breath weapon (30-ft. cone, sleep, Fortitude DC 15 negates, usable every 1d4 rounds)~pounce"
 abilities = ["17", "15", "16", "5", "12", "9"]
 +++
 
@@ -57,9 +58,8 @@ Will: +2
 
 ::: statblock
 Speed: 40 ft.
-Br Weap: 30-ft. cone, sleep, Fortitude DC 15 negates, usable every 1d4 rounds
+Spec Att: breath weapon (30-ft. cone, sleep, Fortitude DC 15 negates, usable every 1d4 rounds), pounce
 Melee: bite +7 (1d6+3), 2 claws +7 (1d3+3), snakes +2 (1d4+1)
-Pounce: present
 Reach: 5
 Reach P: 10 ft. with snakes
 Space: 10

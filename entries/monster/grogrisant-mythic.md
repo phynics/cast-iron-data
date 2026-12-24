@@ -23,7 +23,7 @@ fortitude = "+20"
 reflex = "+13"
 will = "+14"
 melee = "bite +26 (3d6+15/19-20), 2 claws +26 (1d8+10)"
-special_attacks = "powerful bite"
+special_attacks = "mythic power (6/day, surge +1d8)~powerful bite"
 special_qualities = "pure body, quick recovery, shrug it off"
 abilities = ["30", "15", "24", "6", "23", "13"]
 +++
@@ -67,11 +67,10 @@ Resist: acid 10, electricity 10
 
 ::: statblock
 Speed: 50 ft., climb 30 ft.
-M Power: 6/day, surge +1d8
 Melee: bite +26 (3d6+15/19-20), 2 claws +26 (1d8+10)
 Reach: 15
 Space: 15
-Spec Att: powerful bite
+Spec Att: mythic power (6/day, surge +1d8), powerful bite
 :::
 
 ::: statblock

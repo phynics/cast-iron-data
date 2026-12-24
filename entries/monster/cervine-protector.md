@@ -24,6 +24,7 @@ fortitude = "+10"
 reflex = "+4"
 will = "+9; +2 vs. poison"
 melee = "gore +14 (1d8+6 plus push), 2 hooves +8 (1d6+3)"
+special_attacks = "push (gore, 10 ft.)~trample (1d6+9, DC 20)"
 special_qualities = "fertile regeneration"
 abilities = ["22", "15", "18", "12", "13", "11"]
 +++
@@ -62,10 +63,9 @@ Sr: 17
 ::: statblock
 Speed: 40 ft.
 Melee: gore +14 (1d8+6 plus push), 2 hooves +8 (1d6+3)
-Push: gore, 10 ft.
+Spec Att: push (gore, 10 ft.), trample (1d6+9, DC 20)
 Reach: 10
 Space: 10
-Trample: 1d6+9, DC 20
 :::
 
 ::: statblock

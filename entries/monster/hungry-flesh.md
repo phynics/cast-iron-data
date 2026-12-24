@@ -18,11 +18,12 @@ creature_type = "ooze"
 size = "large"
 alignment = "neutral"
 ac = "8/6/8"
-hp = "47~5d8+25"
+hp = "47 (5d8+25); regeneration 5 (acid or fire)"
 fortitude = "+6"
 reflex = "-2"
 will = "-4"
 melee = "slam +5 (1d6+4 plus disease and grab)"
+special_attacks = "constrict (1d6+4 plus disease)"
 special_qualities = "compression, monstrous growth, reactive regeneration, slime trail"
 abilities = ["16", "5", "20", "-", "1", "1"]
 +++
@@ -49,21 +50,20 @@ Armor class: 8
 Touch: 6
 Flat-footed: 8
 AC modifiers: -3 Dex, +2 natural, -1 size
-Hit points: 47 (5d8+25)
+Hit points: 47 (5d8+25); [regeneration](ref/umr/regeneration) 5 (acid or fire)
 Fort: +6
 Ref: -2
 Will: -4
-Amorph: present
+Defensive abilities: amorphous
 Defensive abilities:
 Immune: [ooze traits](ref/umr/ooze-traits)
-Regen: 5 (acid or fire)
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft., swim 20 ft.
-Constrict: 1d6+4 plus disease
+Spec Att: constrict (1d6+4 plus disease)
 Melee: slam +5 (1d6+4 plus disease and [grab](ref/umr/grab))
 Reach: 5
 Space: 10

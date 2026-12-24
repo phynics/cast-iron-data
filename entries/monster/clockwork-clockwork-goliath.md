@@ -25,7 +25,7 @@ reflex = "+16"
 will = "+9"
 melee = "4 slams +41 (3d6+17)"
 ranged = "cannon +29/+24/+19/+14 (6d6/×4)"
-special_attacks = "self-destruction"
+special_attacks = "self-destruction~trample (3d6+25, DC 41)"
 special_qualities = "swift reactions, winding"
 abilities = ["45", "20", "-", "-", "11", "1"]
 +++
@@ -58,7 +58,7 @@ Ref: +16
 Will: +9
 Dr: 15/adamantine
 Immune: [construct traits](ref/umr/construct-traits)
-Vulner: electricity
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
@@ -69,8 +69,7 @@ Melee: 4 slams +41 (3d6+17)
 Ranged: cannon +29/+24/+19/+14 (6d6/×4)
 Reach: 20
 Space: 20
-Spec Att: self-destruction
-Trample: 3d6+25, DC 41
+Spec Att: self-destruction, trample (3d6+25, DC 41)
 :::
 
 ### Statistics

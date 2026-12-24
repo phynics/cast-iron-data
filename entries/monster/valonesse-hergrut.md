@@ -19,13 +19,13 @@ subtypes = ["cold", "giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "33/11/31"
-hp = "305~14d8+9d12+184~23"
+hp = "305 (23 HD; 14d8+9d12+184)"
 fortitude = "+23"
 reflex = "+9"
 will = "+11"
 melee = "+2 icy burst greataxe +35/+30/+25/+20 (3d6+23/×3) or 2 slams +32 (1d8+14)"
 ranged = "rock +20 (1d8+21)"
-special_attacks = "rage (26 rounds/day)~rage powers (increased damage reduction +1, rolling dodge +2, ground breaker, smasher)"
+special_attacks = "rage (26 rounds/day)~rage powers (increased damage reduction +1, rolling dodge +2, ground breaker, smasher)~rock throwing (120 ft.)"
 special_qualities = "fast movement"
 abilities = ["39", "15", "26", "10", "14", "13"]
 +++
@@ -54,16 +54,14 @@ Armor class: 33
 Touch: 11
 Flat-footed: 31
 AC modifiers: +11 armor, +2 deflection, +2 Dex, +11 natural, -2 rage, -1 size
-Hit points: 305 (14d8+9d12+184\~23)
+Hit points: 305 (23 HD; 14d8+9d12+184)
 Fort: +23
 Ref: +9
 Will: +11
 Dr: 3/-
 Immune: cold
-Improved uncanny dodge: present
-Rock Ct: present
-Trap S: +3
-Vulner: fire
+Defensive abilities: improved uncanny dodge, trap sense +3, rock catching
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
@@ -73,9 +71,8 @@ Speed: 40 ft.
 Melee: +2 icy burst greataxe +35/+30/+25/+20 (3d6+23/×3) or 2 slams +32 (1d8+14)
 Ranged: rock +20 (1d8+21)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: rage (26 rounds/day), rage powers ([increased damage reduction](ref/ragepower/increased-damage-reduction) +1, [rolling dodge](ref/ragepower/rolling-dodge) +2, [ground breaker](ref/ragepower/ground-breaker), [smasher](ref/ragepower/smasher))
+Spec Att: rage (26 rounds/day), rage powers ([increased damage reduction](ref/ragepower/increased-damage-reduction) +1, [rolling dodge](ref/ragepower/rolling-dodge) +2, [ground breaker](ref/ragepower/ground-breaker), [smasher](ref/ragepower/smasher)), rock throwing (120 ft.)
 :::
 
 ### Tactics

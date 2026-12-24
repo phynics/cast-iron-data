@@ -61,9 +61,8 @@ Immune: [undead traits](ref/umr/undead-traits)
 ### Offense
 
 ::: statblock
-Speed: 30 ft.
+Speed: 30 ft.; four-footed run
 Melee: bite +4 (1d6+3 plus feed), 2 claws +5 (1d4+3)
-Sp Extra: four-footed run
 Spec Att: charging trip, diseased pustules, feed
 :::
 

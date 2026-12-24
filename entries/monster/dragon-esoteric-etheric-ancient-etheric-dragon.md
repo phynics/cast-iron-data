@@ -24,7 +24,7 @@ fortitude = "+21"
 reflex = "+12"
 will = "+18"
 melee = "bite +34 (2d8+21/19-20), 2 claws +35 (2d6+14/19-20), 2 wings +32 (1d8+7), tail slap +32 (2d6+21)"
-special_attacks = "crush~grave breath~spectral attacks~spirit eater"
+special_attacks = "crush~breath weapon (100-ft. line, DC 28, 20d8 force)~grave breath~spectral attacks~spirit eater"
 special_qualities = "compression"
 abilities = ["38", "9", "26", "23", "20", "21"]
 +++
@@ -61,14 +61,12 @@ Sr: 27
 ### Offense
 
 ::: statblock
-Speed: 40 ft., fly 200 ft. (poor)
-Br Weap: 100-ft. line, DC 28, 20d8 force
+Speed: 40 ft., fly 200 ft. (poor); ghost stride
 Melee: bite +34 (2d8+21/19-20), 2 claws +35 (2d6+14/19-20), 2 wings +32 (1d8+7), tail slap +32 (2d6+21)
 Reach: 10
 Reach P: 15 ft. with bite
-Sp Extra: ghost stride
 Space: 15
-Spec Att: crush, grave breath, spectral attacks, spirit eater
+Spec Att: crush, breath weapon (100-ft. line, DC 28, 20d8 force), grave breath, spectral attacks, spirit eater
 :::
 
 ::: statblock

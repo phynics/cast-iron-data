@@ -26,6 +26,7 @@ fortitude = "+7"
 reflex = "+6"
 will = "+5"
 melee = "bite +8 (1d8+3), 2 claws +9 (1d4+3)"
+special_attacks = "rend (2 claws, 1d4+4)"
 special_qualities = "hold breath"
 abilities = ["19", "12", "15", "2", "13", "10"]
 +++
@@ -63,7 +64,7 @@ Will: +5
 Speed: 10 ft., swim 40 ft.
 Melee: bite +8 (1d8+3), 2 claws +9 (1d4+3)
 Reach: 5
-Rend: 2 claws, 1d4+4
+Spec Att: rend (2 claws, 1d4+4)
 Space: 10
 :::
 

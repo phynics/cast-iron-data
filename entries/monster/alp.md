@@ -23,7 +23,7 @@ fortitude = "+10"
 reflex = "+16"
 will = "+9"
 melee = "bite +17 (1d6+5), 2 claws +17 (1d4+5)"
-special_attacks = "crushing leap~nightmare rider"
+special_attacks = "blood drain (1d2 Constitution)~crushing leap~nightmare rider~sneak attack +2d6"
 special_qualities = "change shape (cat, dog, pig, snake, or butterfly; shapechange)"
 abilities = ["14", "27", "23", "10", "8", "17"]
 +++
@@ -63,10 +63,8 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 
 ::: statblock
 Speed: 30 ft.
-B Drain: 1d2 Constitution
 Melee: bite +17 (1d6+5), 2 claws +17 (1d4+5)
-Sneak: +2d6
-Spec Att: crushing leap, nightmare rider
+Spec Att: blood drain (1d2 Constitution), crushing leap, nightmare rider, sneak attack +2d6
 :::
 
 ::: statblock

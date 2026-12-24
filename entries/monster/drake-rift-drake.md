@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+10"
 will = "+8"
 melee = "bite +18 (2d8+10/19-20 plus bleed), tail slap +12 (1d10+3 plus trip)"
-special_attacks = "clinging corrosion~savage bite"
+special_attacks = "bleed (1d6)~clinging corrosion~pounce~savage bite"
 special_qualities = "speed surge"
 abilities = ["25", "17", "20", "8", "12", "11"]
 +++
@@ -63,12 +63,10 @@ Resist: acid 30
 
 ::: statblock
 Speed: 30 ft., climb 20 ft., fly 60 ft. (average)
-Bleed: 1d6
 Melee: bite +18 (2d8+10/19-20 plus bleed), tail slap +12 (1d10+3 plus [trip](ref/umr/trip))
-Pounce: present
 Reach: 10
 Space: 10
-Spec Att: clinging corrosion, savage bite
+Spec Att: bleed (1d6), clinging corrosion, pounce, savage bite
 :::
 
 ### Statistics

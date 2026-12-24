@@ -24,6 +24,7 @@ fortitude = "+4"
 reflex = "+4"
 will = "+2"
 melee = "bite +4 (1d8+2 plus attach), 4 claws +4 (1d6+2)"
+special_attacks = "blood drain (1d2 Constitution)~rend (2 claws, 1d3+3)"
 special_qualities = "amphibious, expressive chameleon"
 abilities = ["14", "13", "13", "3", "12", "6"]
 +++
@@ -60,9 +61,8 @@ Will: +2
 
 ::: statblock
 Speed: 30 ft., swim 40 ft.
-B Drain: 1d2 Constitution
+Spec Att: blood drain (1d2 Constitution), rend (2 claws, 1d3+3)
 Melee: bite +4 (1d8+2 plus attach), 4 claws +4 (1d6+2)
-Rend: 2 claws, 1d3+3
 :::
 
 ### Statistics

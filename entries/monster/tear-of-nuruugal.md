@@ -25,7 +25,7 @@ reflex = "-4"
 will = "-2"
 melee = "slam +7 (1d6+3 plus burn and grab)"
 ranged = "ranged touch -1 (by spell)"
-special_attacks = "symbiosis"
+special_attacks = "burn (1d6, DC 19)~constrict (1d6+3)~symbiosis"
 abilities = ["14", "1", "24", "4", "5", "1"]
 +++
 
@@ -58,18 +58,16 @@ Will: -2
 Dr: 5/-
 Immune: fire, [ooze traits](ref/umr/ooze-traits)
 Sr: 17
-Vulner: cold
+Weaknesses: vulnerability to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft., climb 10 ft.
-Burn: 1d6, DC 19
-Constrict: 1d6+3
 Melee: slam +7 (1d6+3 plus burn and [grab](ref/umr/grab))
 Ranged: ranged touch -1 (by spell)
-Spec Att: symbiosis
+Spec Att: burn (1d6, DC 19), constrict (1d6+3), symbiosis
 :::
 
 ::: statblock

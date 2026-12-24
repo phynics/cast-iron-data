@@ -23,7 +23,7 @@ fortitude = "+19"
 reflex = "+16"
 will = "+13"
 melee = "bite +28 (2d6+12), 2 claws +28 (1d8+12), tail slap +26 (2d6+6), 2 wings +26 (1d8+6)"
-special_attacks = "wailing dive"
+special_attacks = "wailing dive~breath weapon (50-ft. cone, 14d6 sonic damage, Reflex DC 27 half, usable every 1d4 rounds)"
 special_qualities = "compression, piercing beak"
 abilities = ["34", "17", "26", "9", "14", "17"]
 +++
@@ -63,11 +63,10 @@ Sr: 26
 
 ::: statblock
 Speed: 40 ft., fly 160 ft. (average)
-Br Weap: 50-ft. cone, 14d6 sonic damage, Reflex DC 27 for half, usable every 1d4 rounds
 Melee: bite +28 (2d6+12), 2 claws +28 (1d8+12), tail slap +26 (2d6+6), 2 wings +26 (1d8+6)
 Reach: 15
 Space: 15
-Spec Att: wailing dive
+Spec Att: wailing dive, breath weapon (50-ft. cone, 14d6 sonic damage, Reflex DC 27 half, usable every 1d4 rounds)
 :::
 
 ### Statistics

@@ -26,6 +26,7 @@ fortitude = "+4"
 reflex = "+3"
 will = "+5"
 melee = "bite +21 (2d6+8 plus grab), 2 slams +21 (1d6+8)"
+special_attacks = "swallow whole (no damage [see below], AC 18, 40 hp)~trample (2d6+12, DC 25)"
 special_qualities = "conductive"
 abilities = ["26", "8", "-", "-", "12", "1"]
 +++
@@ -66,8 +67,7 @@ Speed: 20 ft.
 Melee: bite +21 (2d6+8 plus [grab](ref/umr/grab)), 2 slams +21 (1d6+8)
 Reach: 5
 Space: 10
-Swallow: no damage \[see below\], AC 18, 40 hp
-Trample: 2d6+12, DC 25
+Spec Att: swallow whole (no damage \[see below\], AC 18, 40 hp), trample (2d6+12, DC 25)
 :::
 
 ### Statistics

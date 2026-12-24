@@ -23,7 +23,7 @@ fortitude = "+3"
 reflex = "-1"
 will = "+0"
 melee = "slam +1 (1d4+1 plus grab)"
-special_attacks = "dissolve flesh"
+special_attacks = "constrict (1d4+1)~dissolve flesh"
 abilities = ["12", "9", "13", "-", "10", "1"]
 +++
 
@@ -60,9 +60,8 @@ Weaknesses: blindness
 
 ::: statblock
 Speed: 20 ft., burrow 10 ft., swim 20 ft.
-Constrict: 1d4+1
 Melee: slam +1 (1d4+1 plus [grab](ref/umr/grab))
-Spec Att: dissolve flesh
+Spec Att: constrict (1d4+1), dissolve flesh
 :::
 
 ### Statistics

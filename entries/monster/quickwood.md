@@ -23,6 +23,7 @@ fortitude = "+12"
 reflex = "+2"
 will = "+5"
 melee = "bite +14 (2d6+9), 3 roots +12 (1d6+4 plus pull)"
+special_attacks = "pull (root, 10 ft.)"
 abilities = ["29", "8", "21", "12", "15", "12"]
 +++
 
@@ -62,7 +63,7 @@ Sr: 19 (see spell absorption)
 ::: statblock
 Speed: 10 ft.
 Melee: bite +14 (2d6+9), 3 roots +12 (1d6+4 plus pull)
-Pull: root, 10 ft.
+Spec Att: pull (root, 10 ft.)
 Reach: 15
 Reach P: 60 ft. with root
 Space: 5

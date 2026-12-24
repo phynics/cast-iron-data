@@ -24,7 +24,7 @@ reflex = "+12"
 will = "+9"
 melee = "2 slams +17 (2d6+5 plus 2d6 fire and 2d6 force)"
 ranged = "firebolt +17 touch (2d6 fire plus 2d6 force)"
-special_attacks = "firebolts~parasitic spellcasting"
+special_attacks = "engulf (DC 24)~firebolts~parasitic spellcasting"
 special_qualities = "prehensile tendrils"
 abilities = ["20", "27", "24", "19", "16", "26"]
 +++
@@ -63,12 +63,11 @@ Immune: fire, force, [ooze traits](ref/umr/ooze-traits)
 
 ::: statblock
 Speed: 10 ft., fly 30 ft. (perfect)
-Engulf: DC 24
 Melee: 2 slams +17 (2d6+5 plus 2d6 fire and 2d6 force)
 Ranged: firebolt +17 touch (2d6 fire plus 2d6 force)
 Reach: 10
 Space: 10
-Spec Att: firebolts, parasitic spellcasting
+Spec Att: engulf (DC 24), firebolts, parasitic spellcasting
 :::
 
 ### Statistics

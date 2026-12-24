@@ -54,8 +54,7 @@ Hit points: 16 (3d8+3)
 Fort: +4
 Ref: +3
 Will: +1
-Amorph: present
-Defensive abilities: anchored
+Defensive abilities: amorphous, anchored
 Immune: gaze attacks, mind-affecting effects, poison, vision-based effects
 :::
 

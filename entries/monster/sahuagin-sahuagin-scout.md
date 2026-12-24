@@ -19,7 +19,7 @@ subtypes = ["aquatic"]
 size = "medium"
 alignment = "lawful evil"
 ac = "18/13/15"
-hp = "34~2d10+2d8+14~4"
+hp = "34 (4 HD; 2d10+2d8+14)"
 fortitude = "+3"
 reflex = "+9"
 will = "+4"
@@ -55,11 +55,11 @@ Armor class: 18
 Touch: 13
 Flat-footed: 15
 AC modifiers: +3 Dex, +5 natural
-Hit points: 34 (2d10+2d8+14\~4)
+Hit points: 34 (4 HD; 2d10+2d8+14)
 Fort: +3
 Ref: +9
 Will: +4
-Evasion: present
+Defensive abilities: evasion
 Weaknesses: [light blindness](ref/umr/light-blindness)
 :::
 

@@ -24,7 +24,7 @@ fortitude = "+8"
 reflex = "+9"
 will = "+7"
 melee = "2 claws +10 (1d4+3), bite +10 (1d6+3), tail slap +5 (1d4+1)"
-special_attacks = "corded breath~discorporating coils"
+special_attacks = "breath weapon (20-ft. cone, 4d6 slashing damage, Reflex DC 16 for half, usable every 1d4 rounds)~corded breath~discorporating coils"
 abilities = ["16", "18", "17", "11", "15", "14"]
 +++
 
@@ -55,19 +55,18 @@ Ref: +9
 Will: +7
 Dr: 5/slashing
 Immune: paralysis, sleep
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 20 ft., fly 30 ft. (average)
-Br Weap: 20-ft. cone, 4d6 slashing damage, Reflex DC 16 for half, usable every 1d4 rounds
 Melee: 2 claws +10 (1d4+3), bite +10 (1d6+3), tail slap +5 (1d4+1)
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 5
-Spec Att: corded breath, discorporating coils
+Spec Att: breath weapon (20-ft. cone, 4d6 slashing damage, Reflex DC 16 for half, usable every 1d4 rounds), corded breath, discorporating coils
 :::
 
 ::: statblock

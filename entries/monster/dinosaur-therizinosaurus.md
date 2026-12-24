@@ -22,7 +22,7 @@ fortitude = "+14"
 reflex = "+12"
 will = "+8"
 melee = "2 claws +17 (4d6+10/15-20 plus 1d6 bleed)"
-special_attacks = "sweeping strike~vicious claws"
+special_attacks = "bleed (1d6)~sweeping strike~vicious claws"
 abilities = ["30", "17", "20", "2", "15", "11"]
 +++
 
@@ -55,13 +55,11 @@ Will: +8
 ### Offense
 
 ::: statblock
-Speed: 40 ft.
-Bleed: 1d6
+Speed: 40 ft.; sprint
 Melee: 2 claws +17 (4d6+10/15-20 plus 1d6 bleed)
 Reach: 20
-Sp Extra: sprint
 Space: 20
-Spec Att: sweeping strike, vicious claws
+Spec Att: bleed (1d6), sweeping strike, vicious claws
 :::
 
 ### Statistics

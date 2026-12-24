@@ -24,7 +24,7 @@ fortitude = "+6"
 reflex = "+6"
 will = "+6"
 melee = "claw +13 (1d10+9/19-20 plus grab), slam +13 (1d6+6)"
-special_attacks = "1d10+6"
+special_attacks = "constrict (1d10+6)"
 special_qualities = "water dependency"
 abilities = ["22", "10", "16", "6", "10", "7"]
 +++
@@ -60,13 +60,11 @@ Will: +6
 ### Offense
 
 ::: statblock
-Speed: 30 ft., swim 40 ft.
-Constrict: present
+Speed: 30 ft., swim 40 ft.; sideways scuttle
 Melee: claw +13 (1d10+9/19-20 plus [grab](ref/umr/grab)), slam +13 (1d6+6)
 Reach: 10
-Sp Extra: sideways scuttle
 Space: 10
-Spec Att: 1d10+6
+Spec Att: constrict (1d10+6)
 :::
 
 ### Statistics

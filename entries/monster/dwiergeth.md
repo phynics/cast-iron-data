@@ -27,7 +27,7 @@ fortitude = "+13"
 reflex = "+11"
 will = "+15"
 melee = "2 bites +19 (4d6+11/19-20 plus grab)"
-special_attacks = "forever gullet"
+special_attacks = "fast swallow~forever gullet~swallow whole (8d6 slashing damage, AC 15, 17 hp)"
 abilities = ["32", "25", "28", "5", "24", "17"]
 +++
 
@@ -68,12 +68,10 @@ Sr: 24
 
 ::: statblock
 Speed: 60 ft., climb 60 ft.
-F Swallow: present
 Melee: 2 bites +19 (4d6+11/19-20 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: forever gullet
-Swallow: 8d6 slashing damage, AC 15, 17 hp
+Spec Att: fast swallow, forever gullet, swallow whole (8d6 slashing damage, AC 15, 17 hp)
 :::
 
 ::: statblock

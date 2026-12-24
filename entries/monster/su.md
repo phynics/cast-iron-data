@@ -23,7 +23,7 @@ fortitude = "+11"
 reflex = "+12"
 will = "+6"
 melee = "bite +16 (1d8+4 plus 1d6 bleed), 2 claws +16 (1d6+4/19-20 plus grab)"
-special_attacks = "prehensile tail~whelp magic"
+special_attacks = "bleed (1d6)~pounce~prehensile tail~rake (2 claws +16, 1d6+4)~whelp magic"
 special_qualities = "whelp family"
 abilities = ["19", "19", "16", "7", "14", "16"]
 +++
@@ -55,18 +55,15 @@ Ref: +12
 Will: +6
 Dr: 10/magic
 Immune: disease
-Improved evasion: present
+Defensive abilities: improved evasion
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft., climb 40 ft.
-Bleed: 1d6
 Melee: bite +16 (1d8+4 plus 1d6 bleed), 2 claws +16 (1d6+4/19-20 plus [grab](ref/umr/grab))
-Pounce: present
-Rake: 2 claws +16, 1d6+4
-Spec Att: prehensile tail, whelp magic
+Spec Att: bleed (1d6), pounce, prehensile tail, rake (2 claws +16, 1d6+4), whelp magic
 :::
 
 ::: statblock

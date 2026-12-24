@@ -19,7 +19,7 @@ subtypes = ["archon", "extraplanar", "good", "lawful"]
 size = "medium"
 alignment = "lawful good"
 ac = "33/14/29"
-hp = "263~17d10+170"
+hp = "263 (17d10+170); regeneration 10 (evil weapons and effects)"
 fortitude = "+20"
 reflex = "+8"
 will = "+16; +4 vs. poison"
@@ -50,13 +50,12 @@ Armor class: 33
 Touch: 14
 Flat-footed: 29
 AC modifiers: +9 armor, +3 Dex, +1 Dodge, +10 natural; +2 deflection vs. evil
-Hit points: 263 (17d10+170)
+Hit points: 263 (17d10+170); [regeneration](ref/umr/regeneration) 10 (evil weapons and effects)
 Fort: +20
 Ref: +8
 Will: +16; +4 vs. poison
 Dr: 10/evil
 Immune: electricity, fear, petrification
-Regen: 10 (evil weapons and effects)
 Sr: 28
 :::
 

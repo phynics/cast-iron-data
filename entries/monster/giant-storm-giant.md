@@ -56,7 +56,7 @@ Fort: +17
 Ref: +8
 Will: +13
 Immune: electricity
-Rock Ct: present
+Defensive abilities: rock catching
 :::
 
 ### Offense

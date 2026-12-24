@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+2"
 will = "+3"
 melee = "2 claws +6 (1d6+4), sting +6 (1d6+4 plus paralysis)"
-special_attacks = "shriek"
+special_attacks = "paralysis (1 round, DC 14)~shriek"
 special_qualities = "compression"
 abilities = ["19", "13", "14", "-", "15", "10"]
 +++
@@ -61,10 +61,9 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 40 ft., climb 40 ft.
 Melee: 2 claws +6 (1d6+4), sting +6 (1d6+4 plus [paralysis](ref/rule/paralysis))
-Paralysis: 1 round, DC 14
 Reach: 10
 Space: 10
-Spec Att: shriek
+Spec Att: paralysis (1 round, DC 14), shriek
 :::
 
 ### Statistics

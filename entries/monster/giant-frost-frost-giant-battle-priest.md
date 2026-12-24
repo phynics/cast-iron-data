@@ -25,7 +25,7 @@ reflex = "+7"
 will = "+16"
 melee = "+1 battleaxe +28/+23/+18/+13 (2d6+13/×3)"
 ranged = "rock +14 (1d8+18)"
-special_attacks = "might of the gods (+8, 8 rounds/day)~weapon master (8 rounds/day)"
+special_attacks = "channel negative energy (5/day, DC 16, 4d6)~might of the gods (+8, 8 rounds/day)~rock throwing (120 ft.)~weapon master (8 rounds/day)"
 special_qualities = "icicle 9/day (1d6+3)"
 abilities = ["34", "8", "18", "13", "23", "14"]
 +++
@@ -56,21 +56,19 @@ Fort: +19
 Ref: +7
 Will: +16
 Immune: cold
-Rock Ct: present
-Vulner: fire
+Defensive abilities: rock catching
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Ch N En: 5/day, DC 16, 4d6
 Melee: +1 battleaxe +28/+23/+18/+13 (2d6+13/×3)
 Ranged: rock +14 (1d8+18)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: might of the gods (+8, 8 rounds/day), weapon master (8 rounds/day)
+Spec Att: channel negative energy (5/day, DC 16, 4d6), might of the gods (+8, 8 rounds/day), rock throwing (120 ft.), weapon master (8 rounds/day)
 :::
 
 ::: statblock

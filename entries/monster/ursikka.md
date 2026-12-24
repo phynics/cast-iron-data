@@ -57,7 +57,7 @@ Hit points: 138 (12d10+72)
 Fort: +14
 Ref: +10
 Will: +5; +4 vs. mind-affecting effects
-Ferocity: present
+Defensive abilities: ferocity
 Resist: cold 20
 :::
 

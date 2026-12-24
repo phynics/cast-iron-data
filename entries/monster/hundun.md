@@ -55,9 +55,8 @@ Hit points: 364 (27d8+243)
 Fort: +18
 Ref: +23
 Will: +21
-Defensive abilities: entropic mind, negative energy affinity, spacetime shifting
+Defensive abilities: entropic mind, evasion, negative energy affinity, spacetime shifting
 Dr: 15/lawful and piercing
-Evasion: present
 Immune: aging effects, cold, disease, mind-affecting effects, petrification, poison
 Resist: fire 30
 Sr: 32
@@ -66,10 +65,9 @@ Sr: 32
 ### Offense
 
 ::: statblock
-Speed: 60 ft.
+Speed: 60 ft.; _[air walk](ref/spell/air-walk)_
 Melee: unarmed strike +32/+32/+27/+27/+22/+22/+17 (4d8+12/19-20 plus 1d6 negative energy)
 Reach: 10
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 10
 Spec Att: befuddling strike (6/day, DC 29), punishing kick (6/day, DC 29), strange attractor
 :::

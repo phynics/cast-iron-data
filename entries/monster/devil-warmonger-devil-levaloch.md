@@ -28,7 +28,7 @@ reflex = "+9"
 will = "+5"
 melee = "mwk trident +13/+8 (2d6+7), 2 legs +7 (1d8+2)"
 ranged = "mwk trident +10 (2d6+7) or net +10 ranged touch (entangle)"
-special_attacks = "merciless blow"
+special_attacks = "merciless blow~trample (1d8+7, DC 19)"
 special_qualities = "hellstrider, phalanx, stability"
 abilities = ["20", "17", "19", "14", "16", "15"]
 +++
@@ -74,8 +74,7 @@ Melee: mwk trident +13/+8 (2d6+7), 2 legs +7 (1d8+2)
 Ranged: mwk trident +10 (2d6+7) or net +10 ranged touch (entangle)
 Reach: 10
 Space: 10
-Spec Att: merciless blow
-Trample: 1d8+7, DC 19
+Spec Att: merciless blow, trample (1d8+7, DC 19)
 :::
 
 ::: statblock

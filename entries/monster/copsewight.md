@@ -18,13 +18,13 @@ creature_type = "undead"
 size = "huge"
 alignment = "neutral evil"
 ac = "26/12/26"
-hp = "136~16d8+64"
+hp = "136 (16d8+64); regeneration 5 (fire or positive energy)"
 fortitude = "+9"
 reflex = "+7"
 will = "+13"
 melee = "4 slams +17 (1d8+6 plus grab)"
 ranged = "fruit bomb +11 touch (1d6 plus poison)"
-special_attacks = "fruit bombs~poison~spiked branches"
+special_attacks = "constrict (1d8+6)~fruit bombs~poison~spiked branches"
 special_qualities = "blight wrath, infectious blight"
 abilities = ["22", "11", "-", "5", "16", "19"]
 +++
@@ -50,28 +50,25 @@ Armor class: 26
 Touch: 12
 Flat-footed: 26
 AC modifiers: +14 natural, +4 profane, -2 size
-Hit points: 136 (16d8+64)
+Hit points: 136 (16d8+64); [regeneration](ref/umr/regeneration) 5 (fire or positive energy)
 Fort: +9
 Ref: +7
 Will: +13
-Chan Res: +4
-Defensive abilities: all-around vision
+Defensive abilities: all-around vision, channel resistance +4
 Immune: polymorph, [undead traits](ref/umr/undead-traits)
-Regen: 5 (fire or positive energy)
 Resist: cold 10
-Vulner: fire
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 5 ft.
-Constrict: 1d8+6
 Melee: 4 slams +17 (1d8+6 plus [grab](ref/umr/grab))
 Ranged: fruit bomb +11 touch (1d6 plus poison)
 Reach: 15
 Space: 15
-Spec Att: fruit bombs, poison, spiked branches
+Spec Att: constrict (1d8+6), fruit bombs, poison, spiked branches
 :::
 
 ### Statistics

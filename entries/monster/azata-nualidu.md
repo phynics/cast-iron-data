@@ -62,8 +62,7 @@ Resist: cold 10, fire 10
 ### Offense
 
 ::: statblock
-Speed: 40 ft., swim 30 ft.
-Jet: 150
+Speed: 40 ft., swim 30 ft.; jet 150 ft.
 Melee: 2 slams +10 (1d6+4)
 Ranged: cascade +9 ranged touch (3d6)
 Spec Att: cascade, drench

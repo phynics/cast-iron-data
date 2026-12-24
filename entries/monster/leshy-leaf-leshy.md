@@ -61,10 +61,9 @@ Immune: electricity, sonic, [plant traits](ref/umr/plant-traits)
 ### Offense
 
 ::: statblock
-Speed: 20 ft., climb 10 ft., fly 10 ft. (clumsy)
+Speed: 20 ft., climb 10 ft., fly 10 ft. (clumsy); glide
 Melee: shortspear +2 (1d4-2/19-20)
 Ranged: seedpods +2 touch (1 plus deafen)
-Sp Extra: glide
 :::
 
 ::: statblock

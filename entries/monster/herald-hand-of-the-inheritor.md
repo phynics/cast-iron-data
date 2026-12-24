@@ -21,7 +21,7 @@ subtypes = ["angel", "extraplanar", "good", "herald", "lawful"]
 size = "large"
 alignment = "lawful good"
 ac = "32/14/27"
-hp = "207~18d10+108"
+hp = "207 (18d10+108); regeneration 10 (evil effects or weapons)"
 fortitude = "+17"
 reflex = "+16"
 will = "+13; +4 vs. poison, +4 resistance vs. evil"
@@ -53,13 +53,12 @@ Armor class: 32
 Touch: 14
 Flat-footed: 27
 AC modifiers: +5 Dex, +14 natural, +4 shield, -1 size; +4 deflection vs. evil
-Hit points: 207 (18d10+108)
+Hit points: 207 (18d10+108); [regeneration](ref/umr/regeneration) 10 (evil effects or weapons)
 Fort: +17
 Ref: +16
 Will: +13; +4 vs. poison, +4 resistance vs. evil
 Dr: 10/evil
 Immune: acid, cold, fear, petrification
-Regen: 10 (evil effects or weapons)
 Resist: electricity 10, fire 10
 Sr: 26
 :::

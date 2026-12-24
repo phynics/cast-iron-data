@@ -26,6 +26,7 @@ fortitude = "+3"
 reflex = "+7"
 will = "+5"
 melee = "2 slams +6 (1d6+2 plus grab)"
+special_attacks = "grab (Large)"
 special_qualities = "adhesive"
 abilities = ["14", "16", "15", "4", "13", "11"]
 +++
@@ -63,7 +64,7 @@ Sr: 14
 
 ::: statblock
 Speed: 30 ft., climb 10 ft.
-Grab: Large
+Spec Att: grab (Large)
 Melee: 2 slams +6 (1d6+2 plus grab)
 :::
 

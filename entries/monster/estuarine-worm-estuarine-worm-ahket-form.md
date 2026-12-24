@@ -24,7 +24,7 @@ fortitude = "+13"
 reflex = "+10"
 will = "+6; +4 vs. enchantment"
 melee = "bite +20 (2d8+11/19-20 plus grab), tail slap +15 (2d8+5)"
-special_attacks = "guiding star (DC 14)"
+special_attacks = "constrict (2d8+11)~guiding star (DC 14)"
 special_qualities = "amphibious, seasonal transformation"
 abilities = ["32", "16", "23", "1", "13", "8"]
 +++
@@ -65,11 +65,10 @@ Resist: acid 10, fire 10
 
 ::: statblock
 Speed: 30 ft., burrow 20 ft., swim 20 ft.
-Constrict: 2d8+11
 Melee: bite +20 (2d8+11/19-20 plus [grab](ref/umr/grab)), tail slap +15 (2d8+5)
 Reach: 10
 Space: 15
-Spec Att: guiding star (DC 14)
+Spec Att: constrict (2d8+11), guiding star (DC 14)
 :::
 
 ### Statistics

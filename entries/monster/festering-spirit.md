@@ -24,7 +24,7 @@ fortitude = "+5"
 reflex = "+8"
 will = "+7"
 melee = "incorporeal touch +11 (1d4 Con damage plus slime)"
-special_attacks = "create spawn~slime"
+special_attacks = "create spawn~slime~trample (1 Con plus slime, DC 16)"
 special_qualities = "ghost touch"
 abilities = ["-", "20", "-", "6", "12", "15"]
 +++
@@ -55,9 +55,8 @@ Hit points: 58 (9d8+18)
 Fort: +5
 Ref: +8
 Will: +7
-Chan Res: +2
+Defensive abilities: channel resistance +2, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 :::
 
 ### Offense
@@ -65,8 +64,7 @@ Incorporeal: present
 ::: statblock
 Speed: fly 40 ft. (good)
 Melee: incorporeal touch +11 (1d4 [Con damage](ref/rule/ability-damage-drain) plus slime)
-Spec Att: create spawn, slime
-Trample: 1 Con plus slime, DC 16
+Spec Att: create spawn, slime, trample (1 Con plus slime, DC 16)
 :::
 
 ### Statistics

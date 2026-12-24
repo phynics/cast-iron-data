@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "+3"
 will = "+4"
 melee = "2 slams +16 (2d8+5 plus bleed)"
-special_attacks = "dazzling brightness"
+special_attacks = "bleed (1d8)~dazzling brightness"
 abilities = ["20", "9", "-", "-", "11", "1"]
 +++
 
@@ -61,11 +61,10 @@ Immune: magic, [construct traits](ref/umr/construct-traits)
 
 ::: statblock
 Speed: 30 ft.
-Bleed: 1d8
 Melee: 2 slams +16 (2d8+5 plus bleed)
 Reach: 10
 Space: 10
-Spec Att: dazzling brightness
+Spec Att: bleed (1d8), dazzling brightness
 :::
 
 ### Statistics

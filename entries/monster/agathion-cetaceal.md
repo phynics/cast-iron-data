@@ -18,12 +18,12 @@ subtypes = ["agathion", "aquatic", "extraplanar", "good"]
 size = "medium"
 alignment = "neutral good"
 ac = "30/15/25"
-hp = "212~17d10+119"
+hp = "212 (17d10+119); regeneration 5 (evil weapons and spells)"
 fortitude = "+17"
 reflex = "+16"
 will = "+9; +4 vs. poison, +4 resistance vs. evil"
 melee = "+1 shocking burst shortspear +28/+23/+18/+13 (1d6+14 plus 1d6 electricity), tail slap +22 (1d6+4 plus push and stun)"
-special_attacks = "shockwave"
+special_attacks = "shockwave~push (tail slap, 10 ft.)"
 special_qualities = "amphibious, lay on hands (8d6, 11/day, as a 17th-level paladin)"
 abilities = ["29", "19", "24", "14", "18", "17"]
 +++
@@ -52,13 +52,12 @@ Armor class: 30
 Touch: 15
 Flat-footed: 25
 AC modifiers: +4 Dex, +1 dodge, +15 natural; +4 deflection vs. evil
-Hit points: 212 (17d10+119)
+Hit points: 212 (17d10+119); [regeneration](ref/umr/regeneration) 5 (evil weapons and spells)
 Fort: +17
 Ref: +16
 Will: +9; +4 vs. poison, +4 resistance vs. evil
 Dr: 10/evil and silver
 Immune: cold, electricity, petrification
-Regen: 5 (evil weapons and spells)
 Resist: sonic 10
 Sr: 26
 :::
@@ -68,8 +67,7 @@ Sr: 26
 ::: statblock
 Speed: 10 ft., swim 80 ft.
 Melee: +1 shocking burst shortspear +28/+23/+18/+13 (1d6+14 plus 1d6 electricity), tail slap +22 (1d6+4 plus push and stun)
-Push: tail slap, 10 ft.
-Spec Att: shockwave
+Spec Att: shockwave, push (tail slap, 10 ft.)
 :::
 
 ::: statblock

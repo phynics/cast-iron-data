@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+18"
 will = "+17"
 melee = "+2 flaming burst scimitar +27/+22/+17/+12 (1d6+11/18-20 plus 1d6 fire), 2 wings +20 (1d6+3 plus burn)"
-special_attacks = "whirlwind dance"
+special_attacks = "burn (2d6, DC 23)~whirlwind dance"
 abilities = ["22", "24", "19", "21", "19", "26"]
 +++
 
@@ -63,9 +63,8 @@ Sr: 25
 
 ::: statblock
 Speed: 30 ft., fly 90 ft. (good)
-Burn: 2d6, DC 23
 Melee: +2 flaming burst scimitar +27/+22/+17/+12 (1d6+11/18-20 plus 1d6 fire), 2 wings +20 (1d6+3 plus burn)
-Spec Att: whirlwind dance
+Spec Att: burn (2d6, DC 23), whirlwind dance
 :::
 
 ::: statblock

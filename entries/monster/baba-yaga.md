@@ -18,12 +18,12 @@ subtypes = ["human", "mythic"]
 size = "medium"
 alignment = "neutral evil"
 ac = "51/31/46"
-hp = "782~20d6+710"
+hp = "782 (20d6+710); regeneration 20"
 fortitude = "+30"
 reflex = "+27"
 will = "+35"
 melee = "Baba Yaga's besom +17/+12 (1d6+7)"
-special_attacks = "archmage arcana (wild arcana)~channel power~coupled arcana~energy conversion~forceful will~hexes (agony [20 rounds], cackle [swift action 2/day], cauldron, child scent, cook people, death curse, evil eye [-4, 21 rounds], scar, life giver, slumber [20 rounds], witch's hut, vision)~mythic hexes~mythic presence (DC 28)~reverse scrying~sanctum~throw spell"
+special_attacks = "archmage arcana (wild arcana)~channel power~coupled arcana~energy conversion~forceful will~hexes (agony [20 rounds], cackle [swift action 2/day], cauldron, child scent, cook people, death curse, evil eye [-4, 21 rounds], scar, life giver, slumber [20 rounds], witch's hut, vision)~mythic hexes~mythic power (23/day, surge +1d12)~mythic presence (DC 28)~reverse scrying~sanctum~throw spell"
 special_qualities = "amazing initiative (+10), component freedom, contingency, crafting mastery, enduring armor, exceptional stats, forceful presence, hut familiar, immortal, legendary hero, long-lived, mythic spell power, permanent spells, Queen of Witches, recuperation, true archmage"
 abilities = ["17", "20", "26", "46", "24", "32"]
 +++
@@ -50,25 +50,22 @@ Armor class: 51
 Touch: 31
 Flat-footed: 46
 AC modifiers: +13 armor, +5 deflection, +5 Dex, +11 insight, +7 natural
-Hit points: 782 (20d6+710)
+Hit points: 782 (20d6+710); [regeneration](ref/umr/regeneration) 20
 Fort: +30
 Ref: +27
 Will: +35
-Defensive abilities: hard to kill, mythic saving throws
+Defensive abilities: hard to kill, mythic saving throws, unstoppable
 Dr: 10/epic and good
 Immune: ability damage and drain, charm and compulsion effects, death effects, disease, energy drain, petrification, poison, and all forms of madness
-Regen: 20
 Sr: 35 (arcane only)
-Unstop: present
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-M Power: 23/day, surge +1d12
 Melee: Baba Yaga's besom +17/+12 (1d6+7)
-Spec Att: archmage arcana (wild arcana), channel power, coupled arcana, energy conversion, forceful will, hexes ([agony](ref/hex/agony) \[20 rounds\], [cackle](ref/hex/cackle) \[swift action 2/day\], [cauldron](ref/hex/cauldron), [child scent](ref/hex/child-scent), [cook people](ref/hex/cook-people), [death curse](ref/hex/death-curse), [evil eye](ref/hex/evil-eye) \[-4, 21 rounds\], [scar](ref/hex/scar), [life giver](ref/hex/life-giver), [slumber](ref/hex/slumber) \[20 rounds\], [witch's hut](ref/hex/witchs-hut), [vision](ref/hex/vision)), mythic hexes, mythic presence (DC 28), reverse scrying, sanctum, throw spell
+Spec Att: archmage arcana (wild arcana), channel power, coupled arcana, energy conversion, forceful will, hexes ([agony](ref/hex/agony) \[20 rounds\], [cackle](ref/hex/cackle) \[swift action 2/day\], [cauldron](ref/hex/cauldron), [child scent](ref/hex/child-scent), [cook people](ref/hex/cook-people), [death curse](ref/hex/death-curse), [evil eye](ref/hex/evil-eye) \[-4, 21 rounds\], [scar](ref/hex/scar), [life giver](ref/hex/life-giver), [slumber](ref/hex/slumber) \[20 rounds\], [witch's hut](ref/hex/witchs-hut), [vision](ref/hex/vision)), mythic hexes, mythic power (23/day, surge +1d12), mythic presence (DC 28), reverse scrying, sanctum, throw spell
 :::
 
 ::: statblock

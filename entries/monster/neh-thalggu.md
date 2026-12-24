@@ -23,6 +23,7 @@ fortitude = "+9"
 reflex = "+6"
 will = "+11"
 melee = "bite +13 (1d8+7 plus poison), 2 claws +13 (1d6+7)"
+special_attacks = "rend (2 claws, 2d6+7)"
 special_qualities = "brain collection, strange knowledge"
 abilities = ["24", "16", "23", "19", "18", "17"]
 +++
@@ -63,7 +64,7 @@ Sr: 19
 Speed: 10 ft., fly 40 ft. (perfect)
 Melee: bite +13 (1d8+7 plus poison), 2 claws +13 (1d6+7)
 Reach: 5
-Rend: 2 claws, 2d6+7
+Spec Att: rend (2 claws, 2d6+7)
 Space: 10
 :::
 

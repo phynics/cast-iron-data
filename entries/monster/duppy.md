@@ -58,9 +58,8 @@ Hit points: 76 (9d8+36)
 Fort: +7
 Ref: +11
 Will: +8
-Chan Res: +2
+Defensive abilities: channel resistance +2, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 Weaknesses: resurrection vulnerability, sunlight powerlessness
 :::
 

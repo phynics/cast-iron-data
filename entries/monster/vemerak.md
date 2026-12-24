@@ -26,7 +26,7 @@ fortitude = "+13"
 reflex = "+8"
 will = "+13"
 melee = "bite +22 (2d6+11), 2 claws +22 (1d8+11 plus grab), 3 tentacles +19 (1d6+5 plus grab)"
-special_attacks = "earthquake"
+special_attacks = "breath weapon (90-foot line, 14d8 acid damage, DC 24 half, once every 1d4 rounds)~constrict (tentacles 1d6+5 or claws 1d8+11)~earthquake"
 abilities = ["32", "17", "23", "5", "16", "22"]
 +++
 
@@ -67,12 +67,10 @@ Sr: 25
 
 ::: statblock
 Speed: 40 ft., burrow 20 ft., climb 40 ft.
-Br Weap: 90-foot line, 14d8 acid damage, DC 24 half, once every 1d4 rounds
-Constrict: tentacles 1d6+5 or claws 1d8+11
 Melee: bite +22 (2d6+11), 2 claws +22 (1d8+11 plus [grab](ref/umr/grab)), 3 tentacles +19 (1d6+5 plus grab)
 Reach: 15
 Space: 15
-Spec Att: earthquake
+Spec Att: breath weapon (90-foot line, 14d8 acid damage, DC 24 half, once every 1d4 rounds), constrict (tentacles 1d6+5 or claws 1d8+11), earthquake
 :::
 
 ### Statistics

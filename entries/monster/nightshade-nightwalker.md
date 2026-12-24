@@ -23,7 +23,7 @@ fortitude = "+14"
 reflex = "+11"
 will = "+19"
 melee = "2 claws +28 (3d6+15/19-20 plus 4d6 cold)"
-special_attacks = "fear gaze~swift sundering"
+special_attacks = "channel energy (8d6, DC 29, 8/day)~fear gaze~swift sundering"
 abilities = ["35", "14", "-", "20", "21", "21"]
 +++
 
@@ -64,11 +64,10 @@ Weaknesses: light aversion
 
 ::: statblock
 Speed: 40 ft.
-Ch En: 8d6, DC 29, 8/day
 Melee: 2 claws +28 (3d6+15/19-20 plus 4d6 cold)
 Reach: 15
 Space: 15
-Spec Att: fear gaze, swift sundering
+Spec Att: channel energy (8d6, DC 29, 8/day), fear gaze, swift sundering
 :::
 
 ::: statblock

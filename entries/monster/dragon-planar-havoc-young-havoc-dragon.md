@@ -24,7 +24,7 @@ fortitude = "+12"
 reflex = "+14"
 will = "+11"
 melee = "bite +18 (2d6+7), 2 claws +18 (1d8+5), tail slap +17 (1d8+7/19-20 plus trip), 2 wings +16 (1d6+2)"
-special_attacks = "lashing tail"
+special_attacks = "breath weapon (40-ft. cone, 6d10 sonic damage, Reflex DC 20 half)~lashing tail"
 special_qualities = "change shape (3/day)"
 abilities = ["21", "16", "17", "16", "15", "18"]
 +++
@@ -62,12 +62,11 @@ Immune: confused, nauseated, paralysis, sickened, sleep, sonic
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (poor)
-Br Weap: 40-ft. cone, 6d10 sonic damage, Reflex DC 20 half
 Melee: bite +18 (2d6+7), 2 claws +18 (1d8+5), tail slap +17 (1d8+7/19-20 plus [trip](ref/umr/trip)), 2 wings +16 (1d6+2)
 Reach: 5
 Reach P: 10 ft. with bite and tail slap
 Space: 10
-Spec Att: lashing tail
+Spec Att: breath weapon (40-ft. cone, 6d10 sonic damage, Reflex DC 20 half), lashing tail
 :::
 
 ::: statblock

@@ -58,7 +58,7 @@ Fort: +8
 Ref: +8
 Will: +10
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
+Defensive abilities: incorporeal
 Sr: 19
 Weaknesses: compelling knock, nature dependent
 :::

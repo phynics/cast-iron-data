@@ -25,6 +25,7 @@ reflex = "+7"
 will = "+5; +4 vs. poison, +2 vs. evil"
 melee = "slam +7 (1d8+2)"
 ranged = "light ray +8 ranged touch (1d6)"
+special_attacks = "favored enemy (any one +4)"
 special_qualities = "codex"
 abilities = ["15", "16", "18", "17", "15", "16"]
 +++
@@ -65,7 +66,7 @@ Sr: 16
 
 ::: statblock
 Speed: fly 30 ft. (good)
-Fav En: any one +4
+Spec Att: favored enemy (any one +4)
 Melee: slam +7 (1d8+2)
 Ranged: light ray +8 ranged touch (1d6)
 :::

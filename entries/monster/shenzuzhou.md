@@ -35,10 +35,9 @@ Challenge rating: 12
 aura: fear (30-ft. radius, DC 22)
 Initiative: +3
 Size: large
-Lifesense: present
 Alignment: Neutral evil
 Perception: +13
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Type: undead
 Experience points: 19,200
 :::
@@ -54,7 +53,7 @@ Hit points: 127 (17d8+51)
 Fort: +8
 Ref: +10
 Will: +12
-Chan Res: +4
+Defensive abilities: channel resistance +4
 Dr: 5/magic
 Immune: [undead traits](ref/umr/undead-traits)
 Sr: 23

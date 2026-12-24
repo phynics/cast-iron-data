@@ -17,13 +17,13 @@ creature_type = "magical beast"
 size = "colossal"
 alignment = "neutral"
 ac = "35/0/35"
-hp = "337~25d10+200"
+hp = "337 (25d10+200); regeneration 15 (electricity)"
 fortitude = "+22"
 reflex = "+12"
 will = "+12"
 melee = "bite +33 (4d6+16 plus Snatch), gore +33 (4d6+16), 2 stomps +28 (2d8+8)"
 ranged = "rock +16 (2d8+24)"
-special_attacks = "demolishing attack~mighty roar~rock hurling (120 ft.)~shock wave"
+special_attacks = "demolishing attack~mighty roar~rock hurling (120 ft.)~shock wave~swallow whole (4d6+24 bludgeoning damage, AC 27, hp 33)~trample (2d8+24, DC 38)"
 special_qualities = "camouflage"
 abilities = ["42", "6", "26", "6", "14", "14"]
 +++
@@ -52,13 +52,12 @@ Armor class: 35
 Touch: 0
 Flat-footed: 35
 AC modifiers: -2 Dex, +35 natural, -8 size
-Hit points: 337 (25d10+200)
+Hit points: 337 (25d10+200); [regeneration](ref/umr/regeneration) 15 (electricity)
 Fort: +22
 Ref: +12
 Will: +12
 Dr: 15/adamantine
 Immune: acid, curse effects, disease, mind-affecting effects, paralysis, poison, sonic
-Regen: 15 (electricity)
 Resist: cold 20, fire 20
 Sr: 29
 :::
@@ -71,9 +70,7 @@ Melee: bite +33 (4d6+16 plus Snatch), gore +33 (4d6+16), 2 stomps +28 (2d8+8)
 Ranged: rock +16 (2d8+24)
 Reach: 20
 Space: 30
-Spec Att: demolishing attack, mighty roar, rock hurling (120 ft.), shock wave
-Swallow: 4d6+24 bludgeoning damage, AC 27, hp 33
-Trample: 2d8+24, DC 38
+Spec Att: demolishing attack, mighty roar, rock hurling (120 ft.), shock wave, swallow whole (4d6+24 bludgeoning damage, AC 27, hp 33), trample (2d8+24, DC 38)
 :::
 
 ### Statistics

@@ -58,7 +58,7 @@ Hit points: 85 (9d10+36)
 Fort: +7
 Ref: +10
 Will: +7
-Ferocity: present
+Defensive abilities: ferocity
 Immune: cold, poison
 :::
 

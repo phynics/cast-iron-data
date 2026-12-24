@@ -18,7 +18,7 @@ subtypes = ["aquatic", "native", "oni", "shapechanger"]
 size = "medium"
 alignment = "lawful evil"
 ac = "19/13/16"
-hp = "66~7d10+28"
+hp = "66 (7d10+28); regeneration 5 (electricity or good spells)"
 fortitude = "+6"
 reflex = "+7"
 will = "+6"
@@ -51,12 +51,11 @@ Armor class: 19
 Touch: 13
 Flat-footed: 16
 AC modifiers: +2 Dex, +1 dodge, +6 natural
-Hit points: 66 (7d10+28)
+Hit points: 66 (7d10+28); [regeneration](ref/umr/regeneration) 5 (electricity or good spells)
 Fort: +6
 Ref: +7
 Will: +6
 Immune: cold
-Regen: 5 (electricity or good spells)
 Sr: 17
 :::
 

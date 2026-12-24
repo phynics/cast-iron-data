@@ -23,6 +23,7 @@ fortitude = "+17"
 reflex = "+10"
 will = "+13"
 melee = "2 claws +26 (4d6+12/19-20 plus grab)"
+special_attacks = "pounce~rake (4d6+12)~trample (4d6+18, DC 31)"
 abilities = ["34", "8", "22", "27", "21", "21"]
 +++
 
@@ -60,11 +61,9 @@ Dr: 10/magic
 ::: statblock
 Speed: 40 ft., fly 60 ft. (poor)
 Melee: 2 claws +26 (4d6+12/19-20 plus [grab](ref/umr/grab))
-Pounce: present
-Rake: 4d6+12
+Spec Att: pounce, rake (4d6+12), trample (4d6+18, DC 31)
 Reach: 20
 Space: 20
-Trample: 4d6+18, DC 31
 :::
 
 ::: statblock

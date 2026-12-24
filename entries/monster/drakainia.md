@@ -18,12 +18,12 @@ subtypes = ["mythic"]
 size = "huge"
 alignment = "neutral evil"
 ac = "48/13/43"
-hp = "642~25d8+530"
+hp = "642 (25d8+530); regeneration 10 (negative energy)"
 fortitude = "+28"
 reflex = "+15"
 will = "+21"
 melee = "2 claws +31 (4d8+14/16-20/×4), gore +28 (4d6+7), 4 tentacles +29 (2d6+7)"
-special_attacks = "impregnate surrogate~razor claws~well of life"
+special_attacks = "impregnate surrogate~mythic power (10/day, surge +1d12)~razor claws~well of life"
 special_qualities = "birth spawn, invert birth, polymorphism, transfer suffering"
 abilities = ["38", "20", "46", "29", "21", "41"]
 +++
@@ -40,10 +40,9 @@ Type: aberration
 aura: gestation (30 ft.)
 Size: huge
 Initiative: +9
-Lifesense: present
 Alignment: Neutral evil
 Perception: +39
-Senses: Darkvision 120 ft., True seeing
+Senses: Darkvision 120 ft., Lifesense, True seeing
 Subtype: Mythic
 Experience points: 1,638,400
 :::
@@ -55,13 +54,12 @@ Armor class: 48
 Touch: 13
 Flat-footed: 43
 AC modifiers: +5 Dex, +35 natural, -2 size
-Hit points: 642 (25d8+530)
+Hit points: 642 (25d8+530); [regeneration](ref/umr/regeneration) 10 (negative energy)
 Fort: +28
 Ref: +15
 Will: +21
 Dr: 10/epic
 Immune: bleed, disease, poison, polymorph effects
-Regen: 10 (negative energy)
 Sr: 36
 :::
 
@@ -69,12 +67,11 @@ Sr: 36
 
 ::: statblock
 Speed: 50 ft., climb 30 ft., swim 30 ft.
-M Power: 10/day, surge +1d12
 Melee: 2 claws +31 (4d8+14/16-20/×4), gore +28 (4d6+7), 4 tentacles +29 (2d6+7)
 Reach: 15
 Reach P: 20 ft. with claws
 Space: 15
-Spec Att: impregnate surrogate, razor claws, well of life
+Spec Att: impregnate surrogate, mythic power (10/day, surge +1d12), razor claws, well of life
 :::
 
 ::: statblock

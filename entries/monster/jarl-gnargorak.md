@@ -18,13 +18,13 @@ subtypes = ["cold", "giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "43/19/38"
-hp = "485~14d8+12d10+356~26"
+hp = "485 (26 HD; 14d8+12d10+356)"
 fortitude = "+34"
 reflex = "+26"
 will = "+19; +2 vs. fire-based effects"
 melee = "Winter's Heart +41/+36/+31/+26 (2d8+25/17-20 plus 1d6 cold)"
 ranged = "+5 seeking composite longbow +33/+28/+23/+18 (2d6+18/19-20/×3) or rock +28 (1d8+19)"
-special_attacks = "fight on~inspiring assault~marshal's order (advance, decisive strike)~menacing presence~mythic bond~mythic presence~press the advantage"
+special_attacks = "favored enemy (animals +4, evil outsiders +2, humans +4)~fight on~inspiring assault~marshal's order (advance, decisive strike)~menacing presence~mythic bond~mythic presence~press the advantage~rock throwing (120 ft.)"
 special_qualities = "additional order, amazing initiative, camouflage, evasion, exceptional wealth, favored terrain (cold +4, mountain +2), hunter's bond (companions), pierce the darkness, quarry, recuperation, swift tracker, track +6, wild empathy +16, woodland stride"
 abilities = ["37", "24", "34", "12", "18", "18"]
 +++
@@ -54,28 +54,23 @@ Armor class: 43
 Touch: 19
 Flat-footed: 38
 AC modifiers: +10 armor, +5 deflection, +5 Dex, +14 natural, -1 size
-Hit points: 485 (14d8+12d10+356\~26)
+Hit points: 485 (26 HD; 14d8+12d10+356)
 Fort: +34
 Ref: +26
 Will: +19; +2 vs. fire-based effects
-Defensive abilities: hard to kill, mythic saving throws
-Evasion: present
+Defensive abilities: evasion, hard to kill, mythic saving throws, rock catching, unstoppable
 Resist: electricity 20, fire 30
-Rock Ct: present
-Unstop: present
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Fav En: animals +4, evil outsiders +2, humans +4
 Melee: Winter's Heart +41/+36/+31/+26 (2d8+25/17-20 plus 1d6 cold)
 Ranged: +5 seeking composite longbow +33/+28/+23/+18 (2d6+18/19-20/×3) or rock +28 (1d8+19)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: fight on, inspiring assault, marshal's order (advance, decisive strike), menacing presence, mythic bond, mythic presence, press the advantage
+Spec Att: favored enemy (animals +4, evil outsiders +2, humans +4), fight on, inspiring assault, marshal's order (advance, decisive strike), menacing presence, mythic bond, mythic presence, press the advantage, rock throwing (120 ft.)
 :::
 
 ::: statblock

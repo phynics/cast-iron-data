@@ -24,7 +24,7 @@ fortitude = "+9"
 reflex = "+6"
 will = "+5"
 melee = "swarm (1 Con damage and sleeping sickness)"
-special_attacks = "cling~Con damage~disease"
+special_attacks = "cling~Con damage~distraction (DC 17)~disease"
 abilities = ["1", "15", "12", "-", "13", "2"]
 +++
 
@@ -63,11 +63,10 @@ Weaknesses: swarm traits
 
 ::: statblock
 Speed: 5 ft., fly 30 ft. (average)
-Distraction: 17
 Melee: swarm (1 Con damage and sleeping sickness)
 Reach: 0
 Space: 10
-Spec Att: cling, Con damage, disease
+Spec Att: cling, Con damage, distraction (DC 17), disease
 :::
 
 ### Statistics

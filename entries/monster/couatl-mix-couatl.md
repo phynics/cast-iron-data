@@ -23,7 +23,7 @@ fortitude = "+7"
 reflex = "+11"
 will = "+12"
 melee = "bite +14 (1d8+6 plus grab and poison)"
-special_attacks = "poison"
+special_attacks = "breath weapon (15-ft. cone, 8d6 fire, Reflex DC 19 half, usable every 1d6 rounds)~constrict (1d8+6)~poison"
 special_qualities = "gift of knowledge, star child"
 abilities = ["18", "19", "18", "15", "17", "15"]
 +++
@@ -60,12 +60,10 @@ Will: +12
 
 ::: statblock
 Speed: 20 ft., fly 60 ft. (good)
-Br Weap: 15-ft. cone, 8d6 fire, Reflex DC 19 half, usable every 1d6 rounds
-Constrict: 1d8+6
 Melee: bite +14 (1d8+6 plus [grab](ref/umr/grab) and poison)
 Reach: 10
 Space: 10
-Spec Att: poison
+Spec Att: breath weapon (15-ft. cone, 8d6 fire, Reflex DC 19 half, usable every 1d6 rounds), constrict (1d8+6), poison
 :::
 
 ::: statblock

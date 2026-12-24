@@ -55,7 +55,7 @@ Hit points: 47 (5d10+20)
 Fort: +5
 Ref: +5
 Will: +4
-Ferocity: present
+Defensive abilities: ferocity
 Resist: cold 5
 :::
 

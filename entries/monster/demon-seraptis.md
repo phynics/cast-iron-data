@@ -26,7 +26,7 @@ fortitude = "+22"
 reflex = "+15"
 will = "+17"
 melee = "+3 wounding scimitar +27/+22/+17 (1d6+11/15-20), 3 claws +21 (1d6+4 plus grab), gore +21 (2d6+4) or 4 claws +23 (1d6+8 plus grab), gore +23 (2d6+8)"
-special_attacks = "compelling domination~multi-arm grab"
+special_attacks = "compelling domination~constrict (4d6+12 plus 2d6 bleed and 1d4 Strength drain)~multi-arm grab"
 abilities = ["26", "23", "28", "16", "19", "21"]
 +++
 
@@ -67,9 +67,8 @@ Sr: 26
 
 ::: statblock
 Speed: 50 ft.
-Constrict: 4d6+12 plus 2d6 bleed and 1d4 Strength drain
 Melee: +3 wounding scimitar +27/+22/+17 (1d6+11/15-20), 3 claws +21 (1d6+4 plus grab), gore +21 (2d6+4) or 4 claws +23 (1d6+8 plus [grab](ref/umr/grab)), gore +23 (2d6+8)
-Spec Att: compelling domination, multi-arm grab
+Spec Att: compelling domination, constrict (4d6+12 plus 2d6 bleed and 1d4 Strength drain), multi-arm grab
 :::
 
 ::: statblock

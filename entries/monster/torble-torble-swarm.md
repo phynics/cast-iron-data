@@ -24,6 +24,7 @@ fortitude = "+3"
 reflex = "+3"
 will = "+3"
 melee = "swarm (1d6 plus 1 acid)"
+special_attacks = "distraction (DC 11)"
 special_qualities = "hive mind, primitive sight, telepathic sensitivity"
 abilities = ["3", "15", "10", "3", "14", "2"]
 +++
@@ -60,7 +61,7 @@ Weaknesses: ooze-vermin hybrid
 
 ::: statblock
 Speed: 15 ft., climb 15 ft.
-Distraction: 11
+Spec Att: distraction (DC 11)
 Melee: swarm (1d6 plus 1 acid)
 Reach: 0
 Space: 10

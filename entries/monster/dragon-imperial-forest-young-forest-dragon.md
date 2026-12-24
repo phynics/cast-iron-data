@@ -24,6 +24,7 @@ fortitude = "+11"
 reflex = "+8"
 will = "+8"
 melee = "bite +17 (2d6+9), 2 claws +16 (1d8+6), gore +16 (1d8+9), tail slap +14 (1d8+9)"
+special_attacks = "breath weapon (40-ft. cone, 6d6 piercing damage, DC 19)"
 special_qualities = "sound imitation, woodland stride"
 abilities = ["23", "12", "18", "12", "13", "12"]
 +++
@@ -62,7 +63,7 @@ Immune: paralysis, poison, sleep
 
 ::: statblock
 Speed: 40 ft., burrow 20 ft., climb 30 ft., fly 200 ft. (poor)
-Br Weap: 40-ft. cone, 6d6 piercing damage, DC 19
+Spec Att: breath weapon (40-ft. cone, 6d6 piercing damage, DC 19)
 Melee: bite +17 (2d6+9), 2 claws +16 (1d8+6), gore +16 (1d8+9), tail slap +14 (1d8+9)
 Reach: 5
 Reach P: 10 ft. with bite and gore

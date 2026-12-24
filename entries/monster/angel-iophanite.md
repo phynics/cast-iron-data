@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+7"
 will = "+1; +4 vs. poison, +4 resistance vs. evil"
 melee = "2 blades +8 (1d8+1 plus burn)"
-special_attacks = "radiance"
+special_attacks = "burn (1d6 fire, DC 14)~radiance"
 special_qualities = "shield form"
 abilities = ["12", "17", "14", "10", "11", "13"]
 +++
@@ -57,16 +57,15 @@ Dr: 5/magic
 Immune: fire, petrification
 Resist: acid 5, cold 5, electricity 5
 Sr: 15
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: fly 40 ft. (perfect)
-Burn: 1d6 fire, DC 14
 Melee: 2 blades +8 (1d8+1 plus burn)
-Spec Att: radiance
+Spec Att: burn (1d6 fire, DC 14), radiance
 :::
 
 ::: statblock

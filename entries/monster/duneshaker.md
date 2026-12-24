@@ -23,7 +23,7 @@ fortitude = "+22"
 reflex = "+14"
 will = "+14"
 melee = "bite +26 (4d6+19), 2 claws +26 (2d8+19)"
-special_attacks = "venom spray"
+special_attacks = "pounce~rend (2 claws, 2d8+19)~venom spray"
 abilities = ["48", "27", "31", "-", "26", "3"]
 +++
 
@@ -61,11 +61,9 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 60 ft., burrow 30 ft.
 Melee: bite +26 (4d6+19), 2 claws +26 (2d8+19)
-Pounce: present
 Reach: 30
-Rend: 2 claws, 2d8+19
 Space: 30
-Spec Att: venom spray
+Spec Att: pounce, rend (2 claws, 2d8+19), venom spray
 :::
 
 ### Statistics

@@ -18,12 +18,12 @@ creature_type = "fey"
 size = "large"
 alignment = "lawful neutral"
 ac = "24/15/23"
-hp = "138~12d6+96"
+hp = "138 (12d6+96); regeneration 5 (cold iron)"
 fortitude = "+14"
 reflex = "+11"
 will = "+14"
 melee = "shears +17/+12 (1d8+12/15-20 plus energy drain), touch +7 (energy drain)"
-special_attacks = "shift fate"
+special_attacks = "energy drain (1 level, DC 21)~shift fate"
 special_qualities = "change shape (humanoid; alter self or giant form II), sister seeking"
 abilities = ["25", "12", "26", "17", "18", "21"]
 +++
@@ -51,14 +51,13 @@ Armor class: 24
 Touch: 15
 Flat-footed: 23
 AC modifiers: +6 armor, +1 Dex, +5 insight, +3 natural, -1 size
-Hit points: 138 (12d6+96)
+Hit points: 138 (12d6+96); [regeneration](ref/umr/regeneration) 5 (cold iron)
 Fort: +14
 Ref: +11
 Will: +14
 Defensive abilities: _[death ward](ref/spell/death-ward)_, fated
 Dr: 10/cold iron
 Immune: cold
-Regen: 5 (cold iron)
 Resist: acid 15, electricity 15, fire 15
 Sr: 21
 :::
@@ -67,11 +66,10 @@ Sr: 21
 
 ::: statblock
 Speed: 40 ft., (30 ft. with armor)
-E Drain: 1 level, DC 21
 Melee: shears +17/+12 (1d8+12/15-20 plus energy drain), touch +7 (energy drain)
 Reach: 10
 Space: 10
-Spec Att: shift fate
+Spec Att: energy drain (1 level, DC 21), shift fate
 :::
 
 ::: statblock

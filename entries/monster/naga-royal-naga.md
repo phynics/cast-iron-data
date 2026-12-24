@@ -27,7 +27,7 @@ fortitude = "+9"
 reflex = "+9"
 will = "+15"
 melee = "5 bites +14 (2d6+6 plus bleed)"
-special_attacks = "dual gaze"
+special_attacks = "bleed (1d6)~dual gaze~rend (3 bites, 2d6+9)"
 special_qualities = "change shape (five humanoid shapes; alter self)"
 abilities = ["23", "17", "21", "18", "22", "19"]
 +++
@@ -63,12 +63,10 @@ Will: +15
 
 ::: statblock
 Speed: 40 ft.
-Bleed: 1d6
 Melee: 5 bites +14 (2d6+6 plus bleed)
 Reach: 15
-Rend: 3 bites, 2d6+9
 Space: 15
-Spec Att: dual gaze
+Spec Att: bleed (1d6), dual gaze, rend (3 bites, 2d6+9)
 :::
 
 ::: statblock

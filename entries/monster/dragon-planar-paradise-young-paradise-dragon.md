@@ -24,7 +24,7 @@ fortitude = "+14"
 reflex = "+10"
 will = "+12"
 melee = "bite +21 (2d6+10/19-20), 2 claws +20 (1d8+7), tail slap +18 (1d8+10), 2 wings +18 (1d6+3)"
-special_attacks = "rebuking breath"
+special_attacks = "breath weapon (80-ft. line, 6d8 force damage, Reflex DC 22 half)~rebuking breath"
 special_qualities = "graceful flight, heavenly aid"
 abilities = ["25", "12", "21", "16", "17", "16"]
 +++
@@ -61,12 +61,11 @@ Immune: force effects, paralysis, petrification, poison, sleep
 
 ::: statblock
 Speed: 60 ft., fly 200 ft. (average)
-Br Weap: 80-ft. line, 6d8 force damage, Reflex DC 22 half
 Melee: bite +21 (2d6+10/19-20), 2 claws +20 (1d8+7), tail slap +18 (1d8+10), 2 wings +18 (1d6+3)
 Reach: 5
 Reach P: 10 ft. with bite
 Space: 10
-Spec Att: rebuking breath
+Spec Att: breath weapon (80-ft. line, 6d8 force damage, Reflex DC 22 half), rebuking breath
 :::
 
 ::: statblock

@@ -24,7 +24,7 @@ fortitude = "+16"
 reflex = "+13"
 will = "+11"
 melee = "troop (4d6+3 plus distraction)"
-special_attacks = "arcane hunter~magic weapons~volley"
+special_attacks = "arcane hunter~distraction (DC 24)~magic weapons~volley"
 abilities = ["17", "20", "20", "11", "16", "11"]
 +++
 
@@ -60,11 +60,10 @@ Defensive abilities: stalwart, troop traits
 
 ::: statblock
 Speed: 30 ft.
-Distraction: 24
 Melee: troop (4d6+3 plus distraction)
 Reach: 5
 Space: 20
-Spec Att: arcane hunter, magic weapons, volley
+Spec Att: arcane hunter, distraction (DC 24), magic weapons, volley
 :::
 
 ### Statistics

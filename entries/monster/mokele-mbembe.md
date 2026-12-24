@@ -29,7 +29,7 @@ fortitude = "+13"
 reflex = "+12"
 will = "+8"
 melee = "bite +19 (2d8+11), tail slap +14 (2d8+5)"
-special_attacks = "whip tail"
+special_attacks = "trample (2d8+16, DC 28)~whip tail"
 abilities = ["32", "13", "18", "2", "15", "11"]
 +++
 
@@ -68,8 +68,7 @@ Melee: bite +19 (2d8+11), tail slap +14 (2d8+5)
 Reach: 15
 Reach P: 20 ft. with tail slap
 Space: 15
-Spec Att: whip tail
-Trample: 2d8+16, DC 28
+Spec Att: trample (2d8+16, DC 28), whip tail
 :::
 
 ### Statistics

@@ -24,7 +24,7 @@ fortitude = "+14"
 reflex = "+20"
 will = "+19"
 melee = "incorporeal bite +27 (4d6 plus energy drain), 2 incorporeal claws +27 (2d8 plus divine dispelling), 2 incorporeal wings +24 (2d6), incorporeal tail slap +24 (2d8)"
-special_attacks = "create spawn~ectoplasmic shift"
+special_attacks = "breath weapon (60-ft. cone, 20d6 negative energy and 1 negative level, Reflex DC 22 half damage, usable every 1d4 rounds)~create spawn~ectoplasmic shift~energy drain (2 levels, DC 28)"
 special_qualities = "phase lurch"
 abilities = ["-", "34", "-", "20", "21", "22"]
 +++
@@ -38,9 +38,8 @@ aura: [unnatural aura](ref/umr/unnatural-aura)
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +16
-Lifesense: present
 Perception: +38
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense
 Subtype: Incorporeal
 Type: undead
 Experience points: 102,400
@@ -57,10 +56,8 @@ Hit points: 252 (24d8+144)
 Fort: +14
 Ref: +20
 Will: +19
-Chan Res: +4
-Defensive abilities: positive energy transference
+Defensive abilities: channel resistance +4, incorporeal, positive energy transference
 Immune: [undead traits](ref/umr/undead-traits)
-Incorporeal: present
 Weaknesses: sunlight powerlessness
 :::
 
@@ -68,13 +65,11 @@ Weaknesses: sunlight powerlessness
 
 ::: statblock
 Speed: fly 80 ft. (perfect)
-Br Weap: 60-ft. cone, 20d6 negative energy and 1 negative level, Reflex DC 22 half damage, usable every 1d4 rounds
-E Drain: 2 levels, DC 28
 Melee: incorporeal bite +27 (4d6 plus energy drain), 2 incorporeal claws +27 (2d8 plus divine dispelling), 2 incorporeal wings +24 (2d6), incorporeal tail slap +24 (2d8)
 Reach: 15
 Reach P: 20 ft. with incorporeal bite
 Space: 20
-Spec Att: create spawn, ectoplasmic shift
+Spec Att: breath weapon (60-ft. cone, 20d6 negative energy and 1 negative level, Reflex DC 22 half damage, usable every 1d4 rounds), create spawn, ectoplasmic shift, energy drain (2 levels, DC 28)
 :::
 
 ::: statblock

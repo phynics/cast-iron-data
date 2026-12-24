@@ -24,7 +24,7 @@ fortitude = "+13"
 reflex = "+9"
 will = "+19"
 melee = "2 slams +22 (4d10+10)"
-special_attacks = "dooming gaze (60 ft., DC 27)"
+special_attacks = "capsize~dooming gaze (60 ft., DC 27)"
 abilities = ["30", "11", "-", "13", "18", "23"]
 +++
 
@@ -63,11 +63,10 @@ Resist: acid 10, fire 10
 
 ::: statblock
 Speed: 40 ft., swim 80 ft.
-Capsize: present
 Melee: 2 slams +22 (4d10+10)
 Reach: 20
 Space: 20
-Spec Att: dooming gaze (60 ft., DC 27)
+Spec Att: capsize, dooming gaze (60 ft., DC 27)
 :::
 
 ### Statistics

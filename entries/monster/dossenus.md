@@ -23,7 +23,7 @@ fortitude = "+2"
 reflex = "+0"
 will = "+3; +4 vs. poison"
 melee = "bite +4 (1d6+3/19-20)"
-special_attacks = "devastating maw,~swarming"
+special_attacks = "devastating maw~sneak attack +1d6~swarming"
 abilities = ["12", "11", "14", "3", "10", "5"]
 +++
 
@@ -60,8 +60,7 @@ Weaknesses: hydrophobia, [light blindness](ref/umr/light-blindness)
 ::: statblock
 Speed: 30 ft., burrow 30 ft., climb 30 ft.
 Melee: bite +4 (1d6+3/19-20)
-Sneak: +1d6
-Spec Att: devastating maw,, swarming
+Spec Att: devastating maw, sneak attack +1d6, swarming
 :::
 
 ### Statistics

@@ -19,13 +19,13 @@ subtypes = ["extraplanar"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "29/17/20"
-hp = "202~15d10+120"
+hp = "202 (15d10+120); fast healing 10"
 fortitude = "+17"
 reflex = "+18"
 will = "+10"
 melee = "mwk flail +22/+17/+12 (3d6+8), bite +16 (2d6+4 plus poison)"
 ranged = "mwk bolas +23 (1d8+8)"
-special_attacks = "web weaponry"
+special_attacks = "web (+24 ranged, DC 25, 15 hp)~web weaponry"
 abilities = ["26", "29", "26", "21", "17", "22"]
 +++
 
@@ -52,11 +52,10 @@ Armor class: 29
 Touch: 17
 Flat-footed: 20
 AC modifiers: +9 Dex, +12 natural, -2 size
-Hit points: 202 (15d10+120)
+Hit points: 202 (15d10+120); [fast healing](ref/umr/fast-healing) 10
 Fort: +17
 Ref: +18
 Will: +10
-Fh: 10
 Immune: cold, confusion and insanity effects, poison, sonic
 Sr: 25
 :::
@@ -69,8 +68,7 @@ Melee: mwk flail +22/+17/+12 (3d6+8), bite +16 (2d6+4 plus poison)
 Ranged: mwk bolas +23 (1d8+8)
 Reach: 15
 Space: 15
-Spec Att: web weaponry
-Web: +24 ranged, DC 25, 15 hp
+Spec Att: web (+24 ranged, DC 25, 15 hp), web weaponry
 :::
 
 ::: statblock

@@ -24,7 +24,7 @@ fortitude = "+14"
 reflex = "+11"
 will = "+12"
 melee = "3 tendrils +20 (2d8/19-20 plus energy drain)"
-special_attacks = "kiss of the void"
+special_attacks = "energy drain (1 level, DC 23)~kiss of the void"
 special_qualities = "no breath"
 abilities = ["-", "25", "22", "9", "15", "24"]
 +++
@@ -57,21 +57,20 @@ Fort: +14
 Ref: +11
 Will: +12
 Immune: cold
-Incorporeal: present
+Defensive abilities: incorporeal
 Resist: electricity 10, fire 10
 Sr: 23
-Vulner: sonic
+Weaknesses: vulnerable to sonic
 :::
 
 ### Offense
 
 ::: statblock
 Speed: fly 50 ft. (perfect)
-E Drain: 1 level, DC 23
 Melee: 3 tendrils +20 (2d8/19-20 plus energy drain)
 Reach: 10
 Space: 10
-Spec Att: kiss of the void
+Spec Att: energy drain (1 level, DC 23), kiss of the void
 :::
 
 ::: statblock

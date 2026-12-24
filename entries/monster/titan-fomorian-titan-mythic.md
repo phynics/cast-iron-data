@@ -18,11 +18,12 @@ subtypes = ["chaotic", "evil", "extraplanar", "mythic"]
 size = "colossal"
 alignment = "chaotic evil"
 ac = "41/3/40"
-hp = "413~18d10+314"
+hp = "413 (18d10+314); regeneration 15 (good artifacts, effects, and spells)"
 fortitude = "+24"
 reflex = "+9"
 will = "+18; +8 vs. mind-affecting, +4 vs. divine"
 melee = "+3 speed wounding heavy mace +29/+29/+24/+19/+14 (6d6+19/19-20/×3 plus bleed and push), slam +26 (2d8+24 plus push)"
+special_attacks = "bleed (4d6)~blood rage~mythic power (8/day, surge +1d10)~push (heavy mace or slam, 10 ft.)~rock throwing (100 ft.)~trample (2d8+24, DC 35)"
 abilities = ["42", "12", "37", "29", "20", "27"]
 +++
 
@@ -52,14 +53,13 @@ Armor class: 41
 Touch: 3
 Flat-footed: 40
 AC modifiers: +14 armor, +1 Dex, +24 natural, -8 size; +4 deflection vs. divine
-Hit points: 413 (18d10+314)
+Hit points: 413 (18d10+314); [regeneration](ref/umr/regeneration) 15 (good artifacts, effects, and spells)
 Fort: +24
 Ref: +9
 Will: +18; +8 vs. mind-affecting, +4 vs. divine
 Dr: 15/epic and lawful
-Fortif: 50
+Defensive abilities: fortification (50%)
 Immune: aging, death effects, disease
-Regen: 15 (good artifacts, effects, and spells)
 Resist: electricity 30, fire 30
 Sr: 33
 :::
@@ -67,17 +67,11 @@ Sr: 33
 ### Offense
 
 ::: statblock
-Speed: 30 ft., (40 ft. base)
-Bleed: 4d6
-Blood Rage: present
-M Power: 8/day, surge +1d10
+Speed: 30 ft., (40 ft. base); _[air walk](ref/spell/air-walk)_
+Spec Att: bleed (4d6), blood rage, mythic power (8/day, surge +1d10), push (heavy mace or slam, 10 ft.), rock throwing (100 ft.), trample (2d8+24, DC 35)
 Melee: +3 speed wounding heavy mace +29/+29/+24/+19/+14 (6d6+19/19-20/×3 plus bleed and push), slam +26 (2d8+24 plus push)
-Push: heavy mace or slam, 10 ft.
 Reach: 30
-Rock Th: 100 ft.
-Sp Extra: _[air walk](ref/spell/air-walk)_
 Space: 30
-Trample: 2d8+24, DC 35
 :::
 
 ::: statblock

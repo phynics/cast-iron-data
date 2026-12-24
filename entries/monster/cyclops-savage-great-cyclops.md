@@ -19,13 +19,13 @@ subtypes = ["giant"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "25/8/23"
-hp = "368~17d8+6d12+253~23"
+hp = "368 (23 HD; 17d8+6d12+253)"
 fortitude = "+21"
 reflex = "+11"
 will = "+19"
 melee = "mwk Huge greatclub +35/+30/+25/+20 (3d8+25), gore +33 (1d8+8) or gore +33 (1d8+17), 2 slams +33 (2d6+17)"
 ranged = "rock +18 (2d6+19)"
-special_attacks = "rage (23 rounds/day)~rage powers (knockback, night vision, quick reflexes)"
+special_attacks = "powerful charge (gore, 4d8+24)~rage (23 rounds/day)~rage powers (knockback, night vision, quick reflexes)~rock throwing (120 ft.)"
 special_qualities = "fast movement, flash of brutality"
 abilities = ["44", "15", "33", "6", "16", "8"]
 +++
@@ -54,12 +54,11 @@ Armor class: 25
 Touch: 8
 Flat-footed: 23
 AC modifiers: +4 armor, +2 Dex, +13 natural, -2 rage, -2 size
-Hit points: 368 (17d8+6d12+253\~23)
+Hit points: 368 (23 HD; 17d8+6d12+253)
 Fort: +21
 Ref: +11
 Will: +19
-Improved uncanny dodge: present
-Trap S: +2
+Defensive abilities: improved uncanny dodge, trap sense +2
 :::
 
 ### Offense
@@ -67,12 +66,10 @@ Trap S: +2
 ::: statblock
 Speed: 60 ft.
 Melee: mwk Huge greatclub +35/+30/+25/+20 (3d8+25), gore +33 (1d8+8) or gore +33 (1d8+17), 2 slams +33 (2d6+17)
-Pow Ch: gore, 4d8+24
 Ranged: rock +18 (2d6+19)
 Reach: 15
-Rock Th: 120 ft.
 Space: 15
-Spec Att: rage (23 rounds/day), rage powers ([knockback](ref/ragepower/knockback), [night vision](ref/ragepower/night-vision), [quick reflexes](ref/ragepower/quick-reflexes))
+Spec Att: powerful charge (gore, 4d8+24), rage (23 rounds/day), rage powers ([knockback](ref/ragepower/knockback), [night vision](ref/ragepower/night-vision), [quick reflexes](ref/ragepower/quick-reflexes)), rock throwing (120 ft.)
 :::
 
 ### Tactics

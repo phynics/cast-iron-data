@@ -19,7 +19,7 @@ subtypes = ["gnoll"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "20/11/19"
-hp = "55~2d8+5d10+19~7"
+hp = "55 (7 HD; 2d8+5d10+19)"
 fortitude = "+10"
 reflex = "+3"
 will = "+2 (+1 vs. fear)"
@@ -51,7 +51,7 @@ Armor class: 20
 Touch: 11
 Flat-footed: 19
 AC modifiers: +7 armor, +1 Dex, +1 natural, +1 shield
-Hit points: 55 (2d8+5d10+19\~7)
+Hit points: 55 (7 HD; 2d8+5d10+19)
 Fort: +10
 Ref: +3
 Will: +2 (+1 vs. fear)

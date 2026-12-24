@@ -21,12 +21,12 @@ subtypes = ["chaotic", "extraplanar", "protean", "shapechanger"]
 size = "large"
 alignment = "chaotic neutral"
 ac = "32/14/27"
-hp = "287~23d10+161"
+hp = "287 (23d10+161); fast healing 10"
 fortitude = "+22"
 reflex = "+14"
 will = "+22"
 melee = "bite +31 (4d8+9 plus warpwave), 2 claws +31 (2d6+9 plus warpwave), tail slap +29 (2d8+4 plus grab)"
-special_attacks = "1d8+9~reshape reality"
+special_attacks = "constrict (1d8+9)~reshape reality"
 special_qualities = "change shape (greater polymorph)"
 abilities = ["29", "21", "24", "20", "25", "24"]
 +++
@@ -55,13 +55,12 @@ Armor class: 32
 Touch: 14
 Flat-footed: 27
 AC modifiers: +5 Dex, +18 natural, -1 size
-Hit points: 287 (23d10+161)
+Hit points: 287 (23d10+161); [fast healing](ref/umr/fast-healing) 10
 Fort: +22
 Ref: +14
 Will: +22
 Defensive abilities: amorphous anatomy, _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 15/lawful
-Fh: 10
 Immune: acid, polymorph
 Resist: electricity 10, sonic 10
 Sr: 28
@@ -71,11 +70,10 @@ Sr: 28
 
 ::: statblock
 Speed: 40 ft., swim 40 ft., fly 40 ft. (perfect)
-Constrict: present
 Melee: bite +31 (4d8+9 plus warpwave), 2 claws +31 (2d6+9 plus warpwave), tail slap +29 (2d8+4 plus [grab](ref/umr/grab))
 Reach: 10
 Space: 10
-Spec Att: 1d8+9, reshape reality
+Spec Att: constrict (1d8+9), reshape reality
 :::
 
 ::: statblock

@@ -26,7 +26,7 @@ fortitude = "+9"
 reflex = "+8"
 will = "+3"
 melee = "longsword +11/+6 (1d6+3/19-20 plus 1d6 fire), hoof +5 (1d3+1 plus 1d6 fire)"
-special_attacks = "burning hooves"
+special_attacks = "burning hooves~breath weapon (20-ft. line of boiling blood, 5d6 fire damage, Ref DC 17 half, once every 1d4 rounds)"
 special_qualities = "flaming weapon"
 abilities = ["17", "16", "19", "12", "12", "15"]
 +++
@@ -63,16 +63,15 @@ Dr: 5/cold iron or good
 Immune: electricity, fire
 Resist: acid 10, cold 10
 Sr: 16
-Vulner: cold
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 30 ft.
-Br Weap: 20-ft. line of boiling blood, 5d6 fire damage, Ref DC 17 half, once every 1d4 rounds
 Melee: longsword +11/+6 (1d6+3/19-20 plus 1d6 fire), hoof +5 (1d3+1 plus 1d6 fire)
-Spec Att: burning hooves
+Spec Att: burning hooves, breath weapon (20-ft. line of boiling blood, 5d6 fire damage, Ref DC 17 half, once every 1d4 rounds)
 :::
 
 ::: statblock

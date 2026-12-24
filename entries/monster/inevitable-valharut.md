@@ -18,7 +18,7 @@ subtypes = ["extraplanar", "inevitable", "lawful"]
 size = "medium"
 alignment = "lawful neutral"
 ac = "25/16/19"
-hp = "138~12d10+72"
+hp = "138 (12d10+72); regeneration 5 (chaotic)"
 fortitude = "+14"
 reflex = "+10"
 will = "+13"
@@ -50,23 +50,21 @@ Armor class: 25
 Touch: 16
 Flat-footed: 19
 AC modifiers: +6 Dex, +9 natural
-Hit points: 138 (12d10+72)
+Hit points: 138 (12d10+72); [regeneration](ref/umr/regeneration) 5 (chaotic)
 Fort: +14
 Ref: +10
 Will: +13
 Defensive abilities: constructed
 Dr: 10/chaotic
 Immune: transmutation effects
-Regen: 5 (chaotic)
 Sr: 22
 :::
 
 ### Offense
 
 ::: statblock
-Speed: 50 ft.
+Speed: 50 ft.; _[air walk](ref/spell/air-walk)_
 Melee: +1 valharut hook +17/+12/+7 (1d8+6/19-20/×3), +1 valharut hook +16 (1d8+3/19-20/×3), +1 dagger +16 (1d4+3/19-20), slam +12 (1d4+2)
-Sp Extra: _[air walk](ref/spell/air-walk)_
 :::
 
 ::: statblock

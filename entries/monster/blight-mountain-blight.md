@@ -19,7 +19,7 @@ subtypes = ["blight"]
 size = "medium"
 alignment = "neutral evil"
 ac = "29/14/25"
-hp = "200~16d8+128"
+hp = "200 (16d8+128); fast healing 10"
 fortitude = "+15"
 reflex = "+9"
 will = "+11"
@@ -51,12 +51,11 @@ Armor class: 29
 Touch: 14
 Flat-footed: 25
 AC modifiers: +4 Dex, +15 natural
-Hit points: 200 (16d8+128)
+Hit points: 200 (16d8+128); [fast healing](ref/umr/fast-healing) 10
 Fort: +15
 Ref: +9
 Will: +11
 Defensive abilities: rejuvenation
-Fh: 10
 Immune: acid, electricity, [ooze traits](ref/umr/ooze-traits)
 Resist: cold 10
 :::

@@ -27,7 +27,7 @@ fortitude = "+14"
 reflex = "+13"
 will = "+8"
 melee = "bite +22 (4d10+15/19-20 plus grab)"
-special_attacks = "digest magic~dispelling bite"
+special_attacks = "capsize (DC 25)~digest magic~dispelling bite"
 abilities = ["30", "19", "20", "2", "15", "11"]
 +++
 
@@ -65,11 +65,10 @@ Weaknesses: eldritch encrustation
 
 ::: statblock
 Speed: swim 40 ft.
-Capsize: 25
 Melee: bite +22 (4d10+15/19-20 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15
-Spec Att: digest magic, dispelling bite
+Spec Att: capsize (DC 25), digest magic, dispelling bite
 :::
 
 ### Statistics

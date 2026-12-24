@@ -54,7 +54,7 @@ Hit points: 37 (5d8+15)
 Fort: +4
 Ref: +2
 Will: +5
-Amorph: present
+Defensive abilities: amorphous
 Immune: [undead traits](ref/umr/undead-traits)
 Weaknesses: tied to the grave, vulnerable to _consecration_
 :::

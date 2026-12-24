@@ -25,7 +25,7 @@ reflex = "+4"
 will = "+10"
 melee = "+1 morningstar +9/+4 (1d8+3)"
 ranged = "mwk heavy crossbow +7 (1d10/19-20)"
-special_attacks = "staff of order (4 rounds, 1/day)~weapon master (9 rounds/day)"
+special_attacks = "channel negative energy (6/day, DC 19, 5d6)~staff of order (4 rounds, 1/day)~weapon master (9 rounds/day)"
 abilities = ["14", "10", "14", "10", "16", "16"]
 +++
 
@@ -63,10 +63,9 @@ Will: +10
 
 ::: statblock
 Speed: 20 ft.
-Ch N En: 6/day, DC 19, 5d6
 Melee: +1 morningstar +9/+4 (1d8+3)
 Ranged: mwk heavy crossbow +7 (1d10/19-20)
-Spec Att: staff of order (4 rounds, 1/day), weapon master (9 rounds/day)
+Spec Att: channel negative energy (6/day, DC 19, 5d6), staff of order (4 rounds, 1/day), weapon master (9 rounds/day)
 :::
 
 ::: statblock

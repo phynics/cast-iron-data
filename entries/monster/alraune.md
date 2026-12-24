@@ -23,7 +23,7 @@ fortitude = "+17"
 reflex = "+9"
 will = "+11"
 melee = "4 vines +20 (1d10+7 plus grab and bleed)"
-special_attacks = "feed"
+special_attacks = "bleed (2d6)~constrict (1d10+10)~feed"
 abilities = ["24", "13", "22", "10", "17", "21"]
 +++
 
@@ -60,12 +60,10 @@ Sr: 24
 
 ::: statblock
 Speed: 40 ft.
-Bleed: 2d6
-Constrict: 1d10+10
 Melee: 4 vines +20 (1d10+7 plus [grab](ref/umr/grab) and bleed)
 Reach: 10
 Space: 10
-Spec Att: feed
+Spec Att: bleed (2d6), constrict (1d10+10), feed
 :::
 
 ::: statblock

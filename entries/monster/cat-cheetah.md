@@ -55,9 +55,8 @@ Will: +2
 ### Offense
 
 ::: statblock
-Speed: 50 ft.
+Speed: 50 ft.; sprint
 Melee: bite +6 (1d6+3 plus [trip](ref/umr/trip)), 2 claws +6 (1d3+3)
-Sp Extra: sprint
 :::
 
 ### Statistics

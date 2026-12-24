@@ -19,7 +19,7 @@ subtypes = ["water"]
 size = "medium"
 alignment = "chaotic neutral"
 ac = "21/15/16"
-hp = "76~9d6+45"
+hp = "76 (9d6+45); fast healing 10 (in salt water only)"
 fortitude = "+8"
 reflex = "+10"
 will = "+10"
@@ -53,16 +53,14 @@ Armor class: 21
 Touch: 15
 Flat-footed: 16
 AC modifiers: +4 Dex, +1 dodge, +6 natural
-Hit points: 76 (9d6+45)
+Hit points: 76 (9d6+45); [fast healing](ref/umr/fast-healing) 10 (in salt water only)
 Fort: +8
 Ref: +10
 Will: +10
 Dr: 10/cold iron
-Fh: 10 (in salt water only)
 Immune: acid
 Resist: cold 30
-Vulner: fire
-Weaknesses: water dependency, water magic
+Weaknesses: vulnerable to fire, water dependency, water magic
 :::
 
 ### Offense

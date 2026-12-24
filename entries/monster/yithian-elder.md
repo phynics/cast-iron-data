@@ -18,7 +18,7 @@ creature_type = "aberration"
 size = "large"
 alignment = "lawful neutral"
 ac = "27/12/24"
-hp = "180~19d8+95"
+hp = "180 (19d8+95); fast healing 5"
 fortitude = "+13"
 reflex = "+9"
 will = "+19"
@@ -52,12 +52,11 @@ Armor class: 27
 Touch: 12
 Flat-footed: 24
 AC modifiers: +3 Dex, +15 natural, -1 size
-Hit points: 180 (19d8+95)
+Hit points: 180 (19d8+95); [fast healing](ref/umr/fast-healing) 5
 Fort: +13
 Ref: +9
 Will: +19
 Dr: 10/magic
-Fh: 5
 Resist: acid 10, cold 10, fire 10
 :::
 

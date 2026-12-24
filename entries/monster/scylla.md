@@ -19,11 +19,12 @@ subtypes = ["aquatic"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "30/20/18"
-hp = "250~20d8+160"
+hp = "250 (20d8+160); fast healing 10"
 fortitude = "+14"
 reflex = "+17"
 will = "+18"
 melee = "4 bites +25 (1d8+8/19-20 plus bleed), 4 tentacles +23 (1d6+4 plus grab)"
+special_attacks = "bleed (1d6)~constrict (1d6+8)"
 special_qualities = "amphibious, change shape (1 humanoid form; alter self), undersized weapons"
 abilities = ["27", "32", "27", "20", "23", "22"]
 +++
@@ -52,15 +53,13 @@ Armor class: 30
 Touch: 20
 Flat-footed: 18
 AC modifiers: +11 Dex, +1 dodge, +10 natural, -2 size
-Hit points: 250 (20d8+160)
+Hit points: 250 (20d8+160); [fast healing](ref/umr/fast-healing) 10
 Fort: +14
 Ref: +17
 Will: +18
-Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
+Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, improved evasion
 Dr: 10/cold iron and lawful
-Fh: 10
 Immune: cold, charm effects, confusion and insanity effects
-Improved evasion: present
 Resist: acid 20, fire 20
 Sr: 27
 :::
@@ -69,8 +68,7 @@ Sr: 27
 
 ::: statblock
 Speed: 30 ft., swim 50 ft.
-Bleed: 1d6
-Constrict: 1d6+8
+Spec Att: bleed (1d6), constrict (1d6+8)
 Melee: 4 bites +25 (1d8+8/19-20 plus bleed), 4 tentacles +23 (1d6+4 plus [grab](ref/umr/grab))
 Reach: 15
 Space: 15

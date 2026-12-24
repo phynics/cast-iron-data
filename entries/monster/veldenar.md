@@ -24,7 +24,7 @@ fortitude = "+14"
 reflex = "+12"
 will = "+6"
 melee = "bite +20 (2d6+10/19-20 plus grab), tail slap +14 (2d6+5)"
-special_attacks = "vacuum attack~viscous air"
+special_attacks = "vacuum attack~viscous air~fast swallow~swallow whole (4d6 cold damage, AC 17, 13 hp)"
 abilities = ["30", "16", "24", "7", "16", "13"]
 +++
 
@@ -62,12 +62,10 @@ Resist: electricity 10
 
 ::: statblock
 Speed: 20 ft., fly 30 ft. (perfect)
-F Swallow: present
 Melee: bite +20 (2d6+10/19-20 plus [grab](ref/umr/grab)), tail slap +14 (2d6+5)
 Reach: 15
 Space: 15
-Spec Att: vacuum attack, viscous air
-Swallow: 4d6 cold damage, AC 17, 13 hp
+Spec Att: vacuum attack, viscous air, fast swallow, swallow whole (4d6 cold damage, AC 17, 13 hp)
 :::
 
 ::: statblock

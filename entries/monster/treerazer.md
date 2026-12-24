@@ -22,7 +22,7 @@ subtypes = ["demon", "native"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "42/22/32"
-hp = "574~28d10+420"
+hp = "574 (28d10+420); regeneration 15 (good)"
 fortitude = "+34"
 reflex = "+23"
 will = "+27"
@@ -55,14 +55,13 @@ Armor class: 42
 Touch: 22
 Flat-footed: 32
 AC modifiers: +4 deflection, +10 Dex, +20 natural, -2 size
-Hit points: 574 (28d10+420)
+Hit points: 574 (28d10+420); [regeneration](ref/umr/regeneration) 15 (good)
 Fort: +34
 Ref: +23
 Will: +27
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 15/cold iron and good
 Immune: death effects, disease, electricity, mind-affecting effects, poison
-Regen: 15 (good)
 Resist: acid 30, cold 30, fire 30
 Sr: 36
 :::

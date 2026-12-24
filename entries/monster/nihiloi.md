@@ -19,7 +19,7 @@ subtypes = ["extraplanar"]
 size = "medium"
 alignment = "chaotic neutral"
 ac = "23/18/15"
-hp = "135~10d10+80"
+hp = "135 (10d10+80); fast healing 5 (only in shadows)"
 fortitude = "+11"
 reflex = "+16"
 will = "+12"
@@ -53,12 +53,11 @@ Armor class: 23
 Touch: 18
 Flat-footed: 15
 AC modifiers: +7 Dex, +1 dodge, +5 natural
-Hit points: 135 (10d10+80)
+Hit points: 135 (10d10+80); [fast healing](ref/umr/fast-healing) 5 (only in shadows)
 Fort: +11
 Ref: +16
 Will: +12
 Defensive abilities: malleable
-Fh: 5 (only in shadows)
 Immune: cold
 :::
 

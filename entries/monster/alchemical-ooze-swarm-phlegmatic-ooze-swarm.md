@@ -23,7 +23,7 @@ fortitude = "+4"
 reflex = "-5"
 will = "-5"
 melee = "swarm (1 plus viscous)"
-special_attacks = "maddening slime~viscous (DC 14)"
+special_attacks = "distraction (DC 14)~maddening slime~viscous (DC 14)"
 abilities = ["10", "1", "18", "-", "1", "1"]
 +++
 
@@ -52,18 +52,17 @@ Ref: -5
 Will: -5
 Immune: [ooze traits](ref/umr/ooze-traits), swarm traits
 Resist: cold 5
-Vulner: fire
+Weaknesses: vulnerability to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 10 ft.
-Distraction: 14
 Melee: swarm (1 plus viscous)
 Reach: 0
 Space: 10
-Spec Att: maddening slime, viscous (DC 14)
+Spec Att: distraction (DC 14), maddening slime, viscous (DC 14)
 :::
 
 ### Statistics

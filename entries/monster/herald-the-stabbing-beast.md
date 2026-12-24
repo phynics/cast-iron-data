@@ -27,7 +27,7 @@ reflex = "+17"
 will = "+14; +4 vs. mind-affecting"
 melee = "+1 keen short swords +28/+28/+23/+18/+13 (1d6+4/17-20 plus bleed), sting +24 (1d6+4 plus bleed and poison)"
 ranged = "poison stream +29 touch (blindness 1d4+1 rounds)"
-special_attacks = "poison~sudden strike"
+special_attacks = "bleed (2d6)~poison~sudden strike"
 special_qualities = "change shape (Huge scorpion or scorpion-tailed human; shapechange), murderer's reward"
 abilities = ["16", "35", "24", "13", "15", "14"]
 +++
@@ -68,10 +68,9 @@ Sr: 26
 
 ::: statblock
 Speed: 50 ft.
-Bleed: 2d6
 Melee: +1 [keen](ref/magic-enh/keen) short swords +28/+28/+23/+18/+13 (1d6+4/17-20 plus bleed), sting +24 (1d6+4 plus bleed and poison)
 Ranged: poison stream +29 touch (blindness 1d4+1 rounds)
-Spec Att: poison, sudden strike
+Spec Att: bleed (2d6), poison, sudden strike
 :::
 
 ::: statblock

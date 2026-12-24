@@ -60,9 +60,8 @@ Immune: paralysis, sleep
 ### Offense
 
 ::: statblock
-Speed: 30 ft., fly 30 ft. (clumsy)
+Speed: 30 ft., fly 30 ft. (clumsy) (20 ft., fly 20 ft. \[clumsy\] in armor)
 Melee: shortspear +1 (1d6) or slapping tail +0 (1d8; attacks of opportunity only)
-Sp Extra: (20 ft., fly 20 ft. \[clumsy&93& in armor)
 :::
 
 ::: statblock

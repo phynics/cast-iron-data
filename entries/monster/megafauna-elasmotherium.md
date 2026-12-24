@@ -22,7 +22,7 @@ fortitude = "+15"
 reflex = "+7"
 will = "+8"
 melee = "gore +18 (6d6+18/19-20)"
-special_attacks = "impaling horn"
+special_attacks = "impaling horn~powerful charge (gore, 6d8+24)~trample (3d6+18, DC 27)"
 abilities = ["34", "10", "23", "2", "17", "3"]
 +++
 
@@ -58,11 +58,9 @@ Will: +8
 ::: statblock
 Speed: 40 ft.
 Melee: gore +18 (6d6+18/19-20)
-Pow Ch: gore, 6d8+24
 Reach: 15
 Space: 15
-Spec Att: impaling horn
-Trample: 3d6+18, DC 27
+Spec Att: impaling horn, powerful charge (gore, 6d8+24), trample (3d6+18, DC 27)
 :::
 
 ### Statistics

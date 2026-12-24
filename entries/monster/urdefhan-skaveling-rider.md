@@ -18,13 +18,13 @@ subtypes = ["native"]
 size = "medium"
 alignment = "neutral evil"
 ac = "22/13/19"
-hp = "92~3d10+7d10+37~10"
+hp = "92 (10 HD; 3d10+7d10+37)"
 fortitude = "+12"
 reflex = "+9"
 will = "+6"
 melee = "+1 rhoka sword +18/+13 (1d8+8/18-20), bite +12 (1d4+4) or mwk glaive +18/+13 (1d10+10/×3)"
 ranged = "+1 composite shortbow +14/+9 (1d6+8/×3)"
-special_attacks = "banner +2~braggart~cavalier's charge~challenge 3/day (+7 damage)~Strength damage~tactician 2/day (Outflank)"
+special_attacks = "banner +2~blood drain (1 Con)~braggart~cavalier's charge~challenge 3/day (+7 damage)~Strength damage~tactician 2/day (Outflank)"
 special_qualities = "daemonic pact, expert trainer +3, mount (skaveling), order of the cockatrice"
 abilities = ["24", "16", "17", "12", "15", "16"]
 +++
@@ -55,7 +55,7 @@ Armor class: 22
 Touch: 13
 Flat-footed: 19
 AC modifiers: +5 armor, +3 Dex, +3 natural, +1 shield
-Hit points: 92 (3d10+7d10+37\~10)
+Hit points: 92 (10 HD; 3d10+7d10+37)
 Fort: +12
 Ref: +9
 Will: +6
@@ -69,10 +69,9 @@ Sr: 21
 
 ::: statblock
 Speed: 30 ft.
-B Drain: 1 Con
 Melee: +1 rhoka sword +18/+13 (1d8+8/18-20), bite +12 (1d4+4) or mwk glaive +18/+13 (1d10+10/×3)
 Ranged: +1 composite shortbow +14/+9 (1d6+8/×3)
-Spec Att: banner +2, braggart, cavalier's charge, challenge 3/day (+7 damage), Strength damage, tactician 2/day (Outflank)
+Spec Att: banner +2, blood drain (1 Con), braggart, cavalier's charge, challenge 3/day (+7 damage), Strength damage, tactician 2/day (Outflank)
 :::
 
 ::: statblock

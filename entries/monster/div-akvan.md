@@ -23,7 +23,7 @@ fortitude = "+18"
 reflex = "+22"
 will = "+21"
 melee = "bite +32 (2d8+12 plus grab/19-20), 2 claws +32 (2d6+12), tail slap +30 (2d10+6)"
-special_attacks = "create ghul~shake faith~torturous gullet"
+special_attacks = "create ghul~rend (2 claws, 2d6+18)~shake faith~swallow whole (6d6+18 plus 4d6 energy damage, AC 25, 37 hp)~torturous gullet~trample (2d8+18, DC 34)"
 special_qualities = "armor training 4"
 abilities = ["35", "26", "30", "19", "24", "27"]
 +++
@@ -68,11 +68,8 @@ Speed: 50 ft., fly 120 ft. (good)
 Melee: bite +32 (2d8+12 plus [grab](ref/umr/grab)/19-20), 2 claws +32 (2d6+12), tail slap +30 (2d10+6)
 Reach: 20
 Reach P: 25 ft. with tail
-Rend: 2 claws, 2d6+18
 Space: 20
-Spec Att: create ghul, shake faith, torturous gullet
-Swallow: 6d6+18 plus 4d6 energy damage, AC 25, 37 hp
-Trample: 2d8+18, DC 34
+Spec Att: create ghul, rend (2 claws, 2d6+18), shake faith, swallow whole (6d6+18 plus 4d6 energy damage, AC 25, 37 hp), torturous gullet, trample (2d8+18, DC 34)
 :::
 
 ::: statblock

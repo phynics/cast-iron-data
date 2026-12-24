@@ -18,12 +18,12 @@ creature_type = "dragon"
 size = "colossal"
 alignment = "chaotic evil"
 ac = "32/8/26"
-hp = "279~18d12+162"
+hp = "279 (18d12+162); regeneration 10 (cold iron)"
 fortitude = "+20"
 reflex = "+19"
 will = "+16"
 melee = "bite +24 (3d8+14/19-20 plus poison), 2 claws +24 (2d6+14), tail +19 (3d6+7 plus grab)"
-special_attacks = "breath weapon~death curse"
+special_attacks = "breath weapon~constrict (tail, 3d6+21)~death curse"
 abilities = ["38", "22", "29", "5", "20", "23"]
 +++
 
@@ -48,14 +48,13 @@ Armor class: 32
 Touch: 8
 Flat-footed: 26
 AC modifiers: +6 Dex, +24 natural, -8 size
-Hit points: 279 (18d12+162)
+Hit points: 279 (18d12+162); [regeneration](ref/umr/regeneration) 10 (cold iron)
 Fort: +20
 Ref: +19
 Will: +16
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_
 Dr: 15/cold iron
 Immune: cold, curse effects, mind-affecting effects, paralysis, poison, sleep
-Regen: 10 (cold iron)
 Sr: 28
 :::
 
@@ -63,11 +62,10 @@ Sr: 28
 
 ::: statblock
 Speed: 40 ft., climb 40 ft., swim 40 ft., fly 100 ft. (average)
-Constrict: tail, 3d6+21
 Melee: bite +24 (3d8+14/19-20 plus poison), 2 claws +24 (2d6+14), tail +19 (3d6+7 plus [grab](ref/umr/grab))
 Reach: 30
 Space: 30
-Spec Att: breath weapon, death curse
+Spec Att: breath weapon, constrict (tail, 3d6+21), death curse
 :::
 
 ### Statistics

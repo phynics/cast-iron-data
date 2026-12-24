@@ -38,11 +38,10 @@ covered in a layer of thick algae._
 Challenge rating: 2
 Type: animal
 Initiative: +6
-Keen Scent: present
 Size: medium
 Alignment: Neutral
 Perception: +9
-Senses: Low-light vision
+Senses: Keen scent, Low-light vision
 Subtype: Aquatic
 Experience points: 600
 :::

@@ -18,12 +18,12 @@ subtypes = ["chaotic", "evil", "Great Old One"]
 size = "colossal"
 alignment = "chaotic evil"
 ac = "43/13/42"
-hp = "592~32d8+448"
+hp = "592 (32d8+448); regeneration 20 (electricity, see below)"
 fortitude = "+24"
 reflex = "+13"
 will = "+28"
 melee = "4 claws +33 (4d12+16/19-20 plus 2d6 fire)"
-special_attacks = "taphophobic dreams~volcanic tempest"
+special_attacks = "mythic power (10/day, surge +1d12)~taphophobic dreams~volcanic tempest"
 special_qualities = "massive, otherworldly insight"
 abilities = ["42", "13", "38", "28", "31", "29"]
 +++
@@ -53,14 +53,13 @@ Armor class: 43
 Touch: 13
 Flat-footed: 42
 AC modifiers: +1 Dex, +10 insight, +30 natural, -8 size
-Hit points: 592 (32d8+448)
+Hit points: 592 (32d8+448); [regeneration](ref/umr/regeneration) 20 (electricity, see below)
 Fort: +24
 Ref: +13
 Will: +28
 Defensive abilities: earthen regeneration, insanity (DC 35)
 Dr: 15/epic and good
 Immune: ability damage, ability drain, aging, cold, death effects, disease, energy drain, fire, mind-affecting effects, paralysis, petrification, [plane shift](ref/spell/plane-shift)
-Regen: 20 (electricity, see below)
 Resist: acid 30, electricity 30, sonic 10
 Sr: 37
 :::
@@ -69,11 +68,10 @@ Sr: 37
 
 ::: statblock
 Speed: 40 ft., burrow 120 ft.
-M Power: 10/day, surge +1d12
 Melee: 4 claws +33 (4d12+16/19-20 plus 2d6 fire)
 Reach: 50
 Space: 50
-Spec Att: taphophobic dreams, volcanic tempest
+Spec Att: mythic power (10/day, surge +1d12), taphophobic dreams, volcanic tempest
 :::
 
 ::: statblock

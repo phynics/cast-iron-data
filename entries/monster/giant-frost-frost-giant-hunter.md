@@ -19,13 +19,13 @@ subtypes = ["cold", "giant"]
 size = "large"
 alignment = "chaotic evil"
 ac = "27/12/25"
-hp = "170~14d8+2d10+96~16"
+hp = "170 (16 HD; 14d8+2d10+96)"
 fortitude = "+18"
 reflex = "+9"
 will = "+9"
 melee = "+1 spear +23/+18/+13 (2d6+17/×3)"
 ranged = "rock +13 (1d8+16.5)"
-special_attacks = "combat style (archery)"
+special_attacks = "combat style (archery)~favored enemy (animals +2)~rock throwing (120 ft.)"
 special_qualities = "track +1, wild empathy +1"
 abilities = ["32", "15", "23", "10", "16", "8"]
 +++
@@ -51,26 +51,24 @@ Armor class: 27
 Touch: 12
 Flat-footed: 25
 AC modifiers: +5 armor, +1 deflection, +2 Dex, +10 natural, -1 size
-Hit points: 170 (14d8+2d10+96\~16)
+Hit points: 170 (16 HD; 14d8+2d10+96)
 Fort: +18
 Ref: +9
 Will: +9
 Immune: cold
-Rock Ct: present
-Vulner: fire
+Defensive abilities: rock catching
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense
 
 ::: statblock
 Speed: 40 ft.
-Fav En: animals +2
 Melee: +1 spear +23/+18/+13 (2d6+17/×3)
 Ranged: rock +13 (1d8+16.5)
 Reach: 10
-Rock Th: 120 ft.
 Space: 10
-Spec Att: combat style (archery)
+Spec Att: combat style (archery), favored enemy (animals +2), rock throwing (120 ft.)
 :::
 
 ### Statistics

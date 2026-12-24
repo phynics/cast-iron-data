@@ -18,12 +18,12 @@ subtypes = ["evil", "extraplanar", "lawful", "shapechanger"]
 size = "medium"
 alignment = "lawful evil"
 ac = "44/36/34"
-hp = "604~31d10+434"
+hp = "604 (31d10+434); regeneration 30 (deific or mythic)"
 fortitude = "+28"
 reflex = "+32"
 will = "+31; +8 vs. mind-affecting effects"
 melee = "Eyjatas +41/+41/+41/+36/+36/+31/+31/+26 (1d6+19/19-20), beard +36 (1d8+5 plus bleed and disease)"
-special_attacks = "barbed beard~counterport~festering filth"
+special_attacks = "barbed beard~bleed (2d6)~counterport~festering filth"
 special_qualities = "change shape (animal, humanoid, and magical beast; shapechange), hear name, sphere of souls"
 abilities = ["30", "29", "38", "29", "30", "31"]
 +++
@@ -51,15 +51,13 @@ Armor class: 44
 Touch: 36
 Flat-footed: 34
 AC modifiers: +4 deflection, +9 Dex, +1 dodge, +8 natural, +12 profane
-Hit points: 604 (31d10+434)
+Hit points: 604 (31d10+434); [regeneration](ref/umr/regeneration) 30 (deific or mythic)
 Fort: +28
 Ref: +32
 Will: +31; +8 vs. mind-affecting effects
-Defensive abilities: infernal resurrection, _[mind blank](ref/spell/mind-blank)_
+Defensive abilities: improved evasion, infernal resurrection, _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm, compulsion, death effects, energy drain, fire, petrification, poison
-Improved evasion: present
-Regen: 30 (deific or mythic)
 Resist: acid 30, cold 30
 Sr: 37
 :::
@@ -67,11 +65,9 @@ Sr: 37
 ### Offense
 
 ::: statblock
-Speed: 40 ft.
-Bleed: 2d6
+Speed: 40 ft.; _[air walk](ref/spell/air-walk)_
 Melee: Eyjatas +41/+41/+41/+36/+36/+31/+31/+26 (1d6+19/19-20), beard +36 (1d8+5 plus bleed and disease)
-Sp Extra: _[air walk](ref/spell/air-walk)_
-Spec Att: barbed beard, counterport, festering filth
+Spec Att: barbed beard, bleed (2d6), counterport, festering filth
 :::
 
 ::: statblock
