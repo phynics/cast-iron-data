@@ -59,7 +59,8 @@ immediately available. Increase the cost by 3 CPA for same-day teleportation.
 **10 TPA, 3 CPA:** Hire a specialist (any NPC whose level is equal to half of the PC's) for 1 week.
 Most Consortium agents use these specialists as bodyguards, as team leaders on typical missions, or
 to intimidate people who do not respond to simple threats made by thugs. In many cases, these
-specialists end up as cohorts or long-term employees of the hiring agent.
+specialists end up as cohorts or long-term employees of the hiring agent (in fact, some are
+lieutenants to Silver agents doing a little mercenary work on the side).
 
 **10 TPA, 3+ CPA:** Arrange the disassembly and safe transportation of a magic item to a
 Consortium-controlled location. Powerful items may cost more CPA to disassemble. Attempts to rebuild
@@ -93,7 +94,7 @@ character purchases this benefit, he gains another location as a base of operati
 benefits there.
 
 **30 CPA:** Gain one dose of [sun orchid elixir](ref/magic-artifact/sun-orchid-elixir), most likely
-stolen.
+stolen directly from one of Thuvia's caravans transporting it to the capital for sale.
 
 **50 TPA, 50 CPA:** Acquire the Gold rank and a gold Consortium badge. The character selects one
 large location (such as a country) or up to four smaller locations (as described in the Silver rank

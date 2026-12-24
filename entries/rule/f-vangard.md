@@ -108,7 +108,7 @@ lance corporals may instead be a 3rd-level cleric, sorcerer, or wizard. Commande
 talon sword at a 10% discount. If the commander is assigned to fortification (such as a castle,
 fort, or other Eagle Knight outpost), he also gains 10-20 guardsmen (1st-level fighters) and a
 support staff (5-10 noncombatant 1st-level commoners and experts) to handle the needs of his
-subordinates. If assigned to a military ship, he instead gains 10-20 marines (1st-level fighters)
-and a support staff for the ship. Most commanders lead brigades of ground troops or captain military
-ships; characters who do not want these specific duties are treated as inactive, unassigned officers
-in the military.
+subordinates. If assigned to a Andoren military ship, he instead gains 10-20 marines (1st-level
+fighters) and a support staff for the ship. Most commanders lead brigades of ground troops or
+captain military ships; characters who do not want these specific duties are treated as inactive,
+unassigned officers in the military.

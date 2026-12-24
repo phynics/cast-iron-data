@@ -28,7 +28,8 @@ money, research and understand their own occulted history\
 [Hellknights](ref/rule/aff-lawknights) (Orders of the Pyre, Rack, and Scourge), merchants,
 [Norgorberites](ref/faith/norgorber)\
 **Rivals:** Hellknights (particularly the Orders of the Pyre, Rack, and Scourge - the Council of
-Thieves remain rivals
+Thieves remain rivals with the other orders as well, but its primary conflict is with those
+mentioned specifically above)
 
 ### Associated Concepts
 

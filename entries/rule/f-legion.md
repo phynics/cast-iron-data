@@ -90,15 +90,15 @@ benefit requires the character to have an available feat slot).
 following list at a 10% discount: adamantine breastplate, dwarven plate, energy resistance (acid,
 fire, or cold), fortification (all), mithral full plate of speed, mithral shirt.
 
-**25 TPA, 1 CPA:** Gain the rank "captain" and a loyal team of 4-6 2nd-level dwarf earthers. These
-earthers are willing to accompany the character on any faction-related mission, defending him and
-even fighting to the death if necessary.
+**25 TPA, 1 CPA:** Gain the rank "war captain" and a loyal team of 4-6 "earthers" (2nd-level dwarf
+fighters). These earthers are willing to accompany the character on any faction-related mission,
+defending him and even fighting to the death if necessary.
 
-**30 TPA, 1 CPA, war captain:** Gain the rank "commander" and a loyal team of 1 captain (5th-level
-dwarven fighter, cleric, or paladin) and 5-8 3rd-level dwarven fighters. These troops are willing to
-accompany the character on any faction-related mission, defending him and even fighting to the death
-if necessary. These followers are not replaced if slain. A character can only purchase this benefit
-once.
+**30 TPA, 1 CPA, war captain:** Gain the rank "commander" and a loyal team of 1 war captain
+(5th-level dwarven fighter, cleric, or paladin) and 5-8 "expeditionaries" (3rd-level dwarven
+fighters). These troops are willing to accompany the character on any faction-related mission,
+defending him and even fighting to the death if necessary. These followers are not replaced if
+slain. A character can only purchase this benefit once.
 
 #### Dwarven Battle Songs
 

@@ -82,7 +82,7 @@ organization with a class level equal to half the character's level) for 1 week.
 person from Osirion (this bonus stacks with the bonus from the Constant title).
 
 **20 TPA, 0+ CPA, "the Loyal" title:** Confiscate any weapon or potentially dangerous item for 24
-hours while in the nation (spending 1 CPA extends this time limit by 24 hours). The item is stored
+hours while in Osirion (spending 1 CPA extends this time limit by 24 hours). The item is stored
 under the watchful eyes of the Risen Guard for the duration.
 
 **20 TPA, 3 CPA:** Gain the temporary service of an elemental outsider of up to 12 HD as if using
