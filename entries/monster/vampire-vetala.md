@@ -1,5 +1,5 @@
 +++
-id = "ref/monster/vetala"
+id = "ref/monster/vampire-vetala"
 kind = "creature"
 title = "Vetala"
 source_ids = ["inner-sea-bestiary"]

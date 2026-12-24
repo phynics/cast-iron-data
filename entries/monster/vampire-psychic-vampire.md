@@ -1,5 +1,5 @@
 +++
-id = "ref/monster/psychic-vampire"
+id = "ref/monster/vampire-psychic-vampire"
 kind = "creature"
 title = "Psychic Vampire"
 source_ids = ["occult-bestiary"]

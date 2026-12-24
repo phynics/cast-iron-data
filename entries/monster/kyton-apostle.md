@@ -1,7 +1,7 @@
 +++
-id = "ref/monster/apostle-kyton"
+id = "ref/monster/kyton-apostle"
 kind = "creature"
-title = "Apostle Kyton"
+title = "Apostle (Kyton)"
 source_ids = ["horror-adventures"]
 [[sources]]
 publication = "horror-adventures"
