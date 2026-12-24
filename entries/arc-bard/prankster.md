@@ -34,6 +34,8 @@ The prankster sees humor as the highest form or art, and pranks as the highest f
 addition to setting friends up for light-hearted pranks, the prankster can use his quick wit and
 cruel sense of humor to enrage foes before incapacitating them with a clever turn of phrase.
 
+The following racial archetype is available to [gnomes](ref/race/gnome).
+
 ## Bardic Performance {#bardic-performance}
 
 A prankster's bardic performance functions like a bard's, but some of its performances are exchanged

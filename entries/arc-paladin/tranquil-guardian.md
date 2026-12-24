@@ -37,6 +37,8 @@ trades = [
 A tranquil guardian is a missionary of peace and tranquility, a soothing voice of succor in a
 violent and dangerous world. A tranquil guardian gains the following class features.
 
+The following racial archetype is available to [aasimars](ref/race/aasimar).
+
 ## Touch of Serenity (Su) {#touch-of-serenity}
 
 At 1st level, a tranquil guardian gains [Touch of Serenity](ref/feat/touch-of-serenity) as a bonus

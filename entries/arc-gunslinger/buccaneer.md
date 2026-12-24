@@ -46,6 +46,8 @@ Freebooters who cling to the convoluted codes that rule independent ships, the b
 gunslinger of the high seas. Their exploits are fueled by the thrill of danger and often by the
 temporary courage provided by grog. A buccaneer has the following class features.
 
+The following racial archetype is available to [humans](ref/race/human).
+
 ## Deeds {#deeds}
 
 A buccaneer swaps four of the normal gunslinger deeds for the following deeds.

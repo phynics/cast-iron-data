@@ -35,6 +35,8 @@ trades = [
 The watersinger's song reaches from the depths of his soul into the elemental waters from which life
 first sprang. His voice commands water, bending and shaping it to his desire.
 
+The following racial archetype is available to [undines](ref/race/undine).
+
 ## Bardic Performance {#bardic-performance}
 
 A watersinger has some unique bardic performances, which replace some of the standard bardic

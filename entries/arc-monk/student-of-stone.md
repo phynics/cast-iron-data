@@ -38,6 +38,8 @@ trades = [
 By following the path of the stone, students of stone give up much of monks' mobility in favor of
 sheer resilience. A student of stone has the following class features.
 
+The following racial archetype is available to [oreads](ref/race/oread).
+
 ## Hard as Stone (Ex) {#hard-as-stone}
 
 At 2nd level, whenever an opponent rolls to confirm a critical hit against a student of stone, treat

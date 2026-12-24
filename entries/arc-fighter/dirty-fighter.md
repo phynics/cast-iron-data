@@ -34,6 +34,8 @@ The dirty fighter laughs at concepts like honor and fair play. He cares only for
 how he achieves it, and spends as much time mastering sneaky combat maneuvers as he does drilling
 with weapons or learning how to wear armor. A dirty fighter has the following class features.
 
+The following racial archetype is available to [orcs](ref/race/orc).
+
 ## Sidestep (Ex) {#sidestep}
 
 At 2nd level, a dirty fighter learns how to evade his enemies when they react to his combat

@@ -30,6 +30,8 @@ trades = [
 A shadow puppeteer invokes amazing and terrifying shadow puppet shows, producing supernatural
 effects by creating and manipulating shadow. A shadow puppeteer has the following class feature.
 
+The following racial archetype is available to [wayangs](ref/race/wayang).
+
 ## Bardic Performance {#bardic-performance}
 
 A shadow puppeteer gains the following types of bardic performance. The character must be able to

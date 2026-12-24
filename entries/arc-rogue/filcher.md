@@ -34,6 +34,8 @@ A filcher steals valuables without their owners even realizing it. Whether cutti
 midst of combat or replacing prized items with fakes under the noses of their owners, the filcher is
 the master of the quick and quiet steal. A filcher has the following class features.
 
+The following racial archetype is available to [halflings](ref/race/halfling).
+
 ## Quicker than the Eye (Ex) {#quicker-than-the-eye}
 
 At 2nd level, a filcher develops an amazingly swift and delicate touch. When she uses Sleight of

@@ -39,6 +39,8 @@ the full scope of the entities they worship. Fiendish vessels, through their fie
 share an innate connection with their patron, and that connection grants them understanding and
 power. A fiendish vessel has the following class features.
 
+The following racial archetype is available to [tieflings](ref/race/tiefling).
+
 ## Alignment {#alignment}
 
 Unlike normal clerics, a fiendish vessel's alignment must match her patron's.

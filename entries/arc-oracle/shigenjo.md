@@ -34,6 +34,8 @@ The shigenjo walks the path of enlightenment and transcendence by seeking onenes
 spirits. In doing so, she unlocks the martial potential of her own spiritual power. A shigenjo has
 the following class features.
 
+The following racial archetype is available to [tengus](ref/race/tengu).
+
 ## Class Skills {#class-skills}
 
 A shigenjo adds Survival to her list of class skills in place of Diplomacy.

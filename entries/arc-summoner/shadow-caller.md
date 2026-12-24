@@ -33,6 +33,8 @@ supplementing the skills of their eidolon with a diverse range of creatures, oth
 broad utility and instead concentrate upon calling forth entities from the
 [Shadow Plane](ref/rule/shadow-plane). A shadow caller has the following class features.
 
+The following racial archetype is available to [fetchlings](ref/race/fetchling).
+
 ## Class Skills {#class-skills}
 
 The shadow caller adds Stealth to his list of class skills and removes Use Magic Device from his

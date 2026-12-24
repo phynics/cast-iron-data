@@ -32,6 +32,8 @@ The community guardian is chosen to protect and succor the weak and innocent wit
 Her calling also allows her to draw upon and focus the collective will in order to achieve those
 goals. A community guardian has the following class features.
 
+The following racial archetype is available to [halflings](ref/race/halfling).
+
 ## Alignment {#alignment}
 
 Any good.

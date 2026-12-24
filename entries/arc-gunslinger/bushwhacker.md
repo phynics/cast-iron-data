@@ -36,6 +36,8 @@ The bushwhacker specializes in the art of the ambush. For her, gunplay works bes
 a concealed position and is directed against a target that falls with the very first volley and is
 dead before the smoke clears. A bushwhacker has the following class features.
 
+The following racial archetype is available to [kobolds](ref/race/kobold).
+
 ## Trembling Grit (Ex) {#trembling-grit}
 
 At 1st level, at the start of each day, a bushwhacker gains grit points equal to her Wisdom

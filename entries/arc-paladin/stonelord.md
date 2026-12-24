@@ -46,6 +46,8 @@ trades = [
 A stonelord is a devoted sentinel of dwarven enclaves, drawing the power of the earth and ancient
 stone to protect her people.
 
+The following racial archetype is available to [dwarves](ref/race/dwarf).
+
 ## Stonestrike (Su) {#stonestrike}
 
 Once per day per paladin level, a stonelord can draw upon the power of the living rock. As a swift

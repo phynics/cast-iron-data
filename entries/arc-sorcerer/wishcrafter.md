@@ -36,6 +36,8 @@ Wishcrafters are born with a talent for manipulating reality inherited from thei
 However, like the genies they are descended from, wishcrafters can only draw upon this power to
 fulfill the desires of others. A wishcrafter has the following class features.
 
+The following racial archetype is available to [ifrits](ref/race/ifrit).
+
 ## Wishbound Arcana (Su) {#wishbound-arcana}
 
 At 1st level, the wishcrafter can use the wishes of non-genie creatures other than herself in place

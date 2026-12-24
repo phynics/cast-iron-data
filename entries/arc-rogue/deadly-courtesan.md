@@ -33,6 +33,8 @@ Skilled at manipulation and diversion, the deadly courtesan builds up those arou
 periodically takes them down. She can be a spy, entertainer, assassin, bodyguard, or just an
 intimate to someone who needs it most. A deadly courtesan has the following class features.
 
+The following racial archetype is available to [vishkanyas](ref/race/vishkanya).
+
 ## Class Skills {#class-skills}
 
 At 1st level, a deadly courtesan adds Knowledge (history) and Knowledge (nobility) to her list of
