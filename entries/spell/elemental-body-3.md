@@ -33,7 +33,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "1 minute/level"
+duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
 +++
@@ -45,7 +45,7 @@ Level: 6: Alchemist, Arcanist, Investigator, Magus, Red Mantis Assassin, Sorcere
 Casting time: 1 standard action
 Components: V, S, M (the element you plan to assume)
 Range: personal
-Duration: 1 minute/level
+Duration: 1 minute/level (D)
 Saving throw: none
 Spell resistance: no
 Target: you

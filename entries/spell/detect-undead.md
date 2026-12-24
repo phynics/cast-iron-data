@@ -40,7 +40,7 @@ range = "60 ft."
 effects = [
   { label = "Area", value = "cone-shaped emanation" },
 ]
-duration = "concentration, up to 1 min./level"
+duration = "concentration, up to 1 min./level (D)"
 saving_throw = "none"
 spell_resistance = "no"
 +++
@@ -52,7 +52,7 @@ Level: 1: Alchemist, Arcanist, Cleric, Inquisitor, Investigator, Medium, Mesmeri
 Casting time: 1 standard action
 Components: V, S, M/DF (earth from a grave)
 Range: 60 ft.
-Duration: concentration, up to 1 min./level
+Duration: concentration, up to 1 min./level (D)
 Saving throw: none
 Spell resistance: no
 Area: cone-shaped emanation

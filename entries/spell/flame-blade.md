@@ -26,7 +26,7 @@ range = "0 ft."
 effects = [
   { label = "Effect", value = "sword-like beam" },
 ]
-duration = "1 minute/level"
+duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
 +++
@@ -38,7 +38,7 @@ Level: 2: Druid, Hunter, Shaman
 Casting time: 1 standard action
 Components: V, S, DF
 Range: 0 ft.
-Duration: 1 minute/level
+Duration: 1 minute/level (D)
 Saving throw: none
 Spell resistance: yes
 Effect: sword-like beam

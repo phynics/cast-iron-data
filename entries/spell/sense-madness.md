@@ -30,7 +30,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Target", value = "creatures in range (see text)" },
 ]
-duration = "concentration, up to 1 round/level"
+duration = "concentration, up to 1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
 +++
@@ -42,7 +42,7 @@ Level: 2: Cleric, Inquisitor, Medium, Occultist, Oracle, Paladin, Psychic, Warpr
 Casting time: 1 standard action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: concentration, up to 1 round/level
+Duration: concentration, up to 1 round/level (D)
 Saving throw: none
 Spell resistance: no
 Target: creatures in range (see text)

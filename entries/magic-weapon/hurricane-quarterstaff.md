@@ -39,5 +39,5 @@ with ki is equal to 12 + the wielder's Wisdom modifier.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [gust of wind](ref/spell/gust-of-wind)
-Cost: 4,200 gp
+Cost: 4,220 gp
 :::

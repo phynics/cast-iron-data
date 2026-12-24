@@ -34,7 +34,7 @@ range = "touch"
 effects = [
   { label = "Area", value = "5-mile radius emanating from the touched point" },
 ]
-duration = "1 day"
+duration = "1 day (D)"
 saving_throw = "none"
 spell_resistance = "no"
 +++
@@ -46,7 +46,7 @@ Level: 8: Arcanist, Cleric, Druid, Oracle, Shaman, Sorcerer, Witch, Wizard
 Casting time: 10 minutes
 Components: V, S, M (the heart of a creature that dwelled in the area and powdered onyx worth 4,000 gp)
 Range: touch
-Duration: 1 day
+Duration: 1 day (D)
 Saving throw: none
 Spell resistance: no
 Area: 5-mile radius emanating from the touched point
