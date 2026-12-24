@@ -45277,7 +45277,7 @@ basis = "shared"
 
 [[entries]]
 old = "ultimate-equipment/rules/rings/rods-and-staves/rings/ring-of-return"
-target = "ref/magic-ring/ring-of-return"
+target = "ref/magic-ring/ring-of-return-dimension-door"
 basis = "direct"
 
 [[entries]]

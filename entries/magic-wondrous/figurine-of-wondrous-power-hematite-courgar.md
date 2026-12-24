@@ -1,7 +1,7 @@
 +++
 id = "ref/magic-wondrous/figurine-of-wondrous-power-hematite-courgar"
 kind = "item"
-title = "Figurine of Wondrous Power (Hematite Courgar)"
+title = "Figurine of Wondrous Power (Hematite Cougar)"
 source_ids = ["ultimate-equipment", "elemental-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "figurine_of_wondrous_power_hematite_courgar", path = "json/magic_wondrous_slotless03.json" },
@@ -17,7 +17,7 @@ page = "10"
 kind = "item"
 category = "Wondrous Items"
 price = "10,000 gp"
-weight = "1 lb."
+weight = "2 lbs."
 slot = "none"
 aura = "moderate conjuration and transmutation"
 caster_level = "11th"
@@ -30,7 +30,7 @@ Aura: moderate conjuration and transmutation
 CL: 11th
 Slot: none
 Price: 10,000 gp
-Weight: 1 lb.
+Weight: 2 lbs.
 :::
 
 Each of the several kinds of figurines of wondrous power appears to be a miniature statuette of a
@@ -71,7 +71,7 @@ and twice for "no."
 
 The raven can maintain its non-figurine status for only 24 hours per week. This duration need not be
 continuous, but it must be used in 1-hour increments. After three transformations into its giant
-raven form (though not its smaller version), the statuette loses all  magical properties. Moderate
+raven form (though not its smaller version), the statuette loses all magical properties. Moderate
 conjuration and transmutation; **CL** 11th; Craft Wondrous Item,
 _[animate objects](ref/spell/animate-objects)._
 
@@ -172,7 +172,7 @@ transmutation; **CL** 11th; Craft Wondrous Item, _[animate objects](ref/spell/an
 human hand. Upon utterance of the command word, a marble elephant grows to the size and
 specifications of a true [elephant](ref/monster/elephant). The animal created from the statuette is
 fully obedient to the figurine's owner, serving as a beast of burden, a mount, or a combatant. The
-statuette can be used four times per month for up to  24 hours at a time. Moderate transmutation;
+statuette can be used four times per month for up to 24 hours at a time. Moderate transmutation;
 **CL** 11th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
 
 **Obsidian Steed:** This figurine appears to be a small, shapeless lump of black stone. Only careful
@@ -250,7 +250,7 @@ messenger, animate objects._
 > _[plane shift](ref/spell/plane-shift)_ (self only) to the plane from which the message was sent.
 > The figurine can be used in this way once per day. If not commanded to carry a message, the raven
 > obeys the commands of its owner, although it has no special abilities, and it can maintain its
-> non-figurine status for 24 hours per week (the duration need  not be continuous). Moderate
+> non-figurine status for 24 hours per week (the duration need not be continuous). Moderate
 > conjuration and transmutation; **CL** 11th; Craft Wondrous Item, _animate objects, plane shift_,
 > [sending](ref/spell/sending).
 
