@@ -25,48 +25,44 @@ material goods and services, but also unique feats, spells, equipment, and magic
 available to faction members, as well as titles, honors, privileges, and opportunities that can be
 accessed by gaining prestige in the faction.
 
-**Note:** The factions presented below are referenced in other Open Game Content, and have been
-converted into generic entities, removing proper names and Pathfinder-specific lore that likely
-isn't considered Open Game Content.
-
 ::: entry-link
 target = "ref/rule/f-profiteers"
-title = "Crimson Syndicate"
+title = "Aspis Consortium"
 :::
 
 ::: entry-link
 target = "ref/rule/f-antislavery"
-title = "Breakers of Chains"
+title = "Bellflower Network"
 :::
 
 ::: entry-link
 target = "ref/rule/f-merceneries"
-title = "Friendly Merceneries"
+title = "Bloodstone Swords"
 :::
 
 ::: entry-link
 target = "ref/rule/f-vangard"
-title = "Vangard of Liberty"
+title = "Eagle Knights"
 :::
 
 ::: entry-link
 target = "ref/rule/f-lawknights"
-title = "Steel Knights"
+title = "Hellknights"
 :::
 
 ::: entry-link
 target = "ref/rule/f-bards"
-title = "Bardic College"
+title = "Kitharodian Academy"
 :::
 
 ::: entry-link
 target = "ref/rule/f-clans"
-title = "Clans of the Perfect Army"
+title = "Kusari-Gama"
 :::
 
 ::: entry-link
 target = "ref/rule/f-legion"
-title = "The Lost Legion"
+title = "Ninth Battalion"
 :::
 
 ::: entry-link
@@ -76,20 +72,20 @@ title = "Old Cults"
 
 ::: entry-link
 target = "ref/rule/f-profits"
-title = "The Profits"
+title = "Prophets of Kalistrade"
 :::
 
 ::: entry-link
 target = "ref/rule/f-second-life"
-title = "The Second Life"
+title = "Risen Guard"
 :::
 
 ::: entry-link
 target = "ref/rule/f-imperial"
-title = "Imperial Guard"
+title = "Ulfen Guard"
 :::
 
 ::: entry-link
 target = "ref/rule/f-gravepath"
-title = "The Gravepath"
+title = "Whispering Way"
 :::

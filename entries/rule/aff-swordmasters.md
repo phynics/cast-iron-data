@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/aff-swordmasters"
 kind = "rule"
-title = "Swordmasters"
+title = "Aldori Swordlords"
 source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aff_swordmasters", path = "json/rules_subsystems01.json" },
@@ -14,17 +14,18 @@ page = "18"
 kind = "none"
 +++
 
-**Pathfinder Name:** Aldori Swordlords\
-**Scope:** national\
+_Masters of the Clash of Blades_\
+**Scope:** national (Brevoy)\
 **Alignment:** N\
-**Values:** constant honing of martial skills, defense of swordmaster traditions, duels and
-honorable combat, preservation of swordmaster traditions and secrets\
-**Goals:** establish the swordmaster dueling style as supreme among all forms of swordplay, maintain
-independence from national rule, protect and defend the interests of their local area and the
-surrounding holdings\
-**Allies:** surrounding country, neighboring nations\
-**Enemies:** bandits and brigands, nationalists, those who would spread the secrets of the
-swordmasters indiscriminately and without care to the traditions of the technique\
+**Headquarters:** Restov (Brevoy)\
+**Values:** constant honing of martial skills, defense of swordlord traditions, duels and honorable
+combat, preservation of Aldori swordlord traditions and secrets\
+**Goals:** establish the Aldori dueling style as supreme among all forms of swordplay, maintain
+independence from Brevic rule, protect and defend the interests of Restov and the surrounding
+holdings\
+**Allies:** southern Brevoy, various petty nations of the northeastern River Kingdoms\
+**Enemies:** bandits and brigands, northern Brevoy, those who would spread the secrets of the Aldori
+indiscriminately and without care to the traditions of the technique\
 **Rivals:** none
 
 ### Associated Concepts
@@ -51,8 +52,8 @@ swordmasters indiscriminately and without care to the traditions of the techniqu
 **Magic Items:** [rostland edge](ref/magic-weapon/rostland-edge),
 [swordlord's cloak](ref/magic-wondrous/swordlords-cloak)
 
-**Spells:** By combining martial talents and arcane understanding, enthusiasts of the swordmaster
-style have designed a small number of potent spells: [Aldori Alacrity](ref/spell/aldori-alacrity),
+**Spells:** By combining martial talents and arcane understanding, enthusiasts of the Aldori style
+have designed a small number of potent spells: [Aldori Alacrity](ref/spell/aldori-alacrity),
 [Contest of Skill](ref/spell/contest-of-skill), [Deivon's Parry](ref/spell/deivons-parry),
 [Tactical Adaptation](ref/spell/tactical-adaptation),
 [Tieldlara's Feint](ref/spell/tieldlaras-feint)

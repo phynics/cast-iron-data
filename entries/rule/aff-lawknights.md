@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/aff-lawknights"
 kind = "rule"
-title = "Steel Knights"
+title = "Hellknights"
 source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aff_lawknights", path = "json/rules_subsystems01.json" },
@@ -14,16 +14,21 @@ page = "88"
 kind = "none"
 +++
 
-**Pathfinder Name:** Hellknights\
-**Scope:** regional\
-**Alignment:** varies by order\
-**Values:** enforcement of Steel Knights law; order-specific values (varies)\
+_Merciless Enforcers of the Law_\
+**Scope:** regional (Avistan)\
+**Alignment:** varies by order (typically LN)\
+**Headquarters:** varies by order\
+**Values:** enforcement of Hellknight law; order-specific values (the Order of the Chain imprisons
+fugitives and criminals; the Order of the Gate seeks to prevent disorder through arcane means; the
+Order of the Godclaw values religious obedience; the Order of the Nail pushes civilization over
+barbarism; the Order of the Pyre hunts heretics and pagans; the Order of the Rack destroys dangerous
+lore; the Order of the Scourge fights corruption and crime)\
 **Goals:** crush chaos and lawlessness, spread their ideals\
 **Allies:** [Abadarans](ref/faith/abadar); [Asmodeans](ref/faith/asmodeus); followers of other
 lawful faiths; lawful governments\
 **Enemies:** lawbreakers and rebels; varies by order\
 **Rivals:** varies by order\
-**Also See:** [Steel Knights (faction)](ref/rule/f-lawknights)
+**Also See:** [Hellknights (faction)](ref/rule/f-lawknights)
 
 ### Associated Concepts
 
@@ -33,17 +38,17 @@ lawful faiths; lawful governments\
 **Archetypes:** [Armiger](ref/arc-fighter/armiger) (Fighter),
 [Devil Binder](ref/arc-unchained-summoner/devil-binder) (Unchained Summoner)
 
-**Equipment:** This equipment might be found in the possession of any Steel Knight, though some
+**Equipment:** This equipment might be found in the possession of any Hellknight, though some
 individual pieces might be used more by some orders than others:
-[branding iron](ref/eq-misc/branding-iron-common)
+[branding iron](ref/eq-misc/branding-iron-common),
 [Hellknight barding](ref/eq-armor/hellknight-barding),
 [Hellknight half-plate](ref/eq-armor/hellknight-half-plate),
 [Hellknight leather](ref/eq-armor/hellknight-leather),
 [Hellknight plate](ref/eq-armor/hellknight-plate), [Signifer mask](ref/eq-misc/signifer-mask)
 
-**Magic Items:** Steel Knights have crafted a wide range of magical items, many being baroque
-versions of well-known items; special and custom items are among the most valued possessions of
-Steel Knights and their orders: [Gelugon Plate](ref/magic-armor/gelugon-plate),
+**Magic Items:** Hellknights have crafted a wide range of magical items, many being baroque versions
+of well-known items; special and custom items are among the most valued possessions of Hellknights
+and their orders: [Gelugon Plate](ref/magic-armor/gelugon-plate),
 [Signifer's Fist](ref/magic-weapon/signifers-fist)
 
 **Spells:** Many of these spells are innovations of the

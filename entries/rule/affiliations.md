@@ -48,62 +48,62 @@ can use as inspiration for setting up the attempt to affiliate with the group.
 
 ::: entry-link
 target = "ref/rule/aff-swordmasters"
-title = "Swordmasters"
+title = "Aldori Swordlords"
 :::
 
 ::: entry-link
 target = "ref/rule/aff-thieves"
-title = "Thieves' Guild"
+title = "Council of Thieves"
 :::
 
 ::: entry-link
 target = "ref/rule/aff-i-tradition"
-title = "Inheritors of the Ancients"
+title = "Cyphermages"
 :::
 
 ::: entry-link
 target = "ref/rule/aff-vangard"
-title = "Vangard of Liberty"
+title = "Eagle Knights"
 :::
 
 ::: entry-link
 target = "ref/rule/aff-scarred-ladies"
-title = "The Scarred Ladies"
+title = "Gray Maidens"
 :::
 
 ::: entry-link
 target = "ref/rule/aff-monasteries"
-title = "Elemental Monasteries"
+title = "Houses of Perfection"
 :::
 
 ::: entry-link
 target = "ref/rule/aff-lights"
-title = "Lights in the Dark"
+title = "Lantern Bearers"
 :::
 
 ::: entry-link
 target = "ref/rule/aff-i-school"
-title = "The Ancient School"
+title = "Magaambya"
 :::
 
 ::: entry-link
 target = "ref/rule/aff-beast-riders"
-title = "Beast-Riding Barbarian Tribes"
+title = "Mammoth Lords"
 :::
 
 ::: entry-link
 target = "ref/rule/aff-assassins"
-title = "Cult of the Assassin"
+title = "Red Mantis"
 :::
 
 ::: entry-link
 target = "ref/rule/aff-animists"
-title = "Dwarven Animists"
+title = "Rivethun"
 :::
 
 ::: entry-link
 target = "ref/rule/aff-storms"
-title = "Storm Seekers"
+title = "Storm Kindlers"
 :::
 
 ### Affiliations for Adventuring Parties
@@ -158,9 +158,5 @@ affiliation slots as a result.
 
 ### Important Notes
 
-**1:** The affiliations listed here were printed in Adventurer's Guide and have been converted into
-generic entities, removing proper names and Pathfinder-specific lore that likely isn't considered
-Open Game Content.
-
-**2:** There was also a separate publication with rules for [Factions](ref/rule/factions) that can
-be used with/instead of these rules.
+There was also a separate publication with rules for [Factions](ref/rule/factions) that can be used
+with/instead of these rules.

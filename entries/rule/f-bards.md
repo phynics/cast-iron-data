@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/f-bards"
 kind = "rule"
-title = "Bardic College"
+title = "Kitharodian Academy"
 source_ids = ["faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "f_bards", path = "json/rules_subsystems01.json" },
@@ -14,8 +14,7 @@ page = "22"
 kind = "none"
 +++
 
-**Pathfinder Name:** Kitharodian Academy\
-**Goal:** Education and recruitment for a secret core of spies\
+**Goal:** Education and Recruitment\
 **Alignment:** LN\
 **Good Class Choices:** Bard, Rogue, Wizard\
 **Challenging Class Choices:** Barbarian, Fighter, Ranger
@@ -36,21 +35,21 @@ graduates may also earn prestige by sending talented potential students to the s
 
 ### Resources
 
-Many of the college's resources require spending time at the school. Some require a specific
+Many of the academy's resources require spending time at the school. Some require a specific
 character class (this is listed after the TPA and CPA costs). All of these resources cost an
-additional 5 PA if purchased outside of the nation the college is located in.
+additional 5 PA if purchased outside of Taldor.
 
 **1 TPA, 1 CPA, bard:** Gain a permanent +1 bonus on all bardic knowledge checks. This benefit
-requires completing a month-long class at the college. The character can only gain this benefit
+requires completing a month-long class at the academy. The character can only gain this benefit
 once.
 
 **5 TPA, 3 CPA, arcane spellcaster:** Gain one additional 0-level spell known (if a bard or
 sorcerer), 0-level spell prepared (if a wizard), or daily use of a minor magic or major magic talent
 (if a rogue). This requires bard, rogue, sorcerer, or wizard spellcasting ability and the completion
-of a month-long class at the college. The character can only gain this benefit once.
+of a month-long class at the academy. The character can only gain this benefit once.
 
 **5 TPA, 5 CPA, bard:** Gain 1 additional round of bardic performance per day. This requires
-completion of a month-long class at the college. The character can only gain this benefit once.
+completion of a month-long class at the academy. The character can only gain this benefit once.
 
 **10 TPA, 10 CPA, bard:** Specialize in one type of performance. A bard can only specialize in one
 type at a time and must spend 10 CPA to change specializations (losing the previous specialization's
@@ -82,7 +81,7 @@ performance.
 **20 TPA, 10 CPA, bard:** Learn the _dirge of misfortune_ bardic performance ability. A bard can
 learn this for 10 CPA in place of the standard _dirge of doom_ 8th-level ability, or for 35 TPA if
 he wants to learn it in addition to the _dirge of doom._ Learning the _dirge of misfortune_ requires
-1 week of study at the college.
+1 week of study at the academy.
 
 > _Dirge of Misfortune (Su):_ A bard of 8th level or higher can use his performance to break the
 > concentration of his enemies, causing them to fail at ordinarily achievable tasks. Once per round

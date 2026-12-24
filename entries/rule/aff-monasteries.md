@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/aff-monasteries"
 kind = "rule"
-title = "Elemental Monasteries"
+title = "Houses of Perfection"
 source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aff_monasteries", path = "json/rules_subsystems01.json" },
@@ -14,17 +14,18 @@ page = "100"
 kind = "none"
 +++
 
-**Pathfinder Name:** Houses of Perfection\
+_Trio of Elite Mystical Monasteries Inspired by the Elements_\
 **Scope:** national\
 **Alignment:** LN\
+**Headquarters:** Niswan (Jalmeray)\
 **Values:** the elements as expressions of nature's perfect forms, improvement through competition,
 pursuit of perfection (even if one does not reach it)\
-**Goals:** defend the nation, develop new methods of purifying and enhancing mind and body alike
-through study of the four elements, overcome the weaknesses of mind and flesh, train the region's
-finest martial artists\
-**Allies:** followers of numerous other national gods; genies; [Irorans](ref/faith/irori);
+**Goals:** defend the island of Jalmeray, develop new methods of purifying and enhancing mind and
+body alike through study of the four elements, overcome the weaknesses of mind and flesh, train the
+Inner Sea's finest martial artists\
+**Allies:** followers of numerous Vudrani gods; genies; [Irorans](ref/faith/irori);
 [Nethysians](ref/faith/nethys); seekers of enlightenment and the perfection of the body and mind\
-**Enemies:** wizards of a neighboring magocracy, asuras, rakshasas\
+**Enemies:** Arclords of Nex, asuras, rakshasas\
 **Rivals:** none
 
 ### Associated Concepts
