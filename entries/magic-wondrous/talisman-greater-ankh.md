@@ -23,7 +23,7 @@ aura = "moderate necromancy"
 caster_level = "7th"
 +++
 
-## Talisman (Lesser)
+## Talisman (Greater, Ankh)
 
 ::: statblock
 Aura: moderate necromancy

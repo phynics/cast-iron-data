@@ -20,8 +20,6 @@ kind = "none"
 
 **Simple:** present
 
-**Summonable:** present
-
 Celestial creatures dwell in the higher planes, but can be summoned using spells such as
 [summon monster](ref/spell/summon-monster) and [planar ally](ref/spell/planar-ally). A celestial
 creature's CR increases by +1 only if the base creature has 5 or more HD. A celestial creature's

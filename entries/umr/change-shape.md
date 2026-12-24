@@ -25,10 +25,6 @@ is listed in the creature's description, but the creature does not adjust its ab
 lycanthropes, can transform into unique forms with special modifiers and abilities. These creatures
 do adjust their ability scores, as noted in their description.
 
-**Format**
+**Format:** change shape (wolf; [beast shape I](ref/spell/beast-shape-1))
 
-**Details:** change shape (wolf; [beast shape I](ref/spell/beast-shape-1))
-
-**Location**
-
-**Details:** SQ, and in Special Abilities for creatures with a unique listing
+**Location:** SQ, and in Special Abilities for creatures with a unique listing

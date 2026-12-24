@@ -15,37 +15,21 @@ kind = "class_option"
 group = "hellknight-order"
 +++
 
-**Symbol**
+**Symbol:** Red eye centered on a black palm with a red dagger at the wrist
 
-**Details:** Red eye centered on a black palm with a red dagger at the wrist
+**Headquarters:** Bastion Saintbor, outside Cassomir
 
-**Headquarters**
+**Leader:** Lictor Cettorsein Vastilir (LN female human slayer 8/Hellknight 4)
 
-**Details:** Bastion Saintbor, outside Cassomir
+**Members:** Bodyguards, failed constables, former assassins
 
-**Leader**
+**Armor Features:** Helmet with a scar-crossed visor, armor etched with stylized, scar-like markings
 
-**Details:** Lictor Cettorsein Vastilir (LN female human slayer 8/Hellknight 4)
+**Favored Weapon:** [Rapier](ref/eq-weapon/rapier)
 
-**Members**
+**Reckoning:** Shallowly cut your palm or wrist
 
-**Details:** Bodyguards, failed constables, former assassins
-
-**Armor Features**
-
-**Details:** Helmet with a scar-crossed visor, armor etched with stylized, scar-like markings
-
-**Favored Weapon**
-
-**Details:** [Rapier](ref/eq-weapon/rapier)
-
-**Reckoning**
-
-**Details:** Shallowly cut your palm or wrist
-
-**Analagous Order**
-
-**Details:** [Order of the Chain](ref/hkorder/order-of-the-chain)
+**Analagous Order:** [Order of the Chain](ref/hkorder/order-of-the-chain)
 
 Created during the Chelish civil war, the Order of the Scar was originally formed to protect King
 Gaspodar from assassins. After more than 40 prevented assassinations, the order nearly dissolved

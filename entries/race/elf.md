@@ -477,7 +477,7 @@ instead choose to increase the companion's Strength and Constitution by 2.
 #### Starting Statistics {#starting-statistics}
 
 ::: paragraph indented
-:** Size** Small; **Speed** 30 ft., climb 10 ft.; **AC** +2 natural armor; **Attack** bite (1d6);
+**Size** Small; **Speed** 30 ft., climb 10 ft.; **AC** +2 natural armor; **Attack** bite (1d6);
 **Ability Scores **Str 10, Dex 17, Con 15, Int 2, Wis 12, Cha 10; **Special Qualities**
 [low-light vision](ref/rule/low-light-vision), scent.
 :::
@@ -494,7 +494,7 @@ instead choose to increase the companion's Strength and Constitution by 2.
 #### Starting Statistics {#starting-statistics-2}
 
 ::: paragraph indented
-:** Size** Medium; **Speed** 20 ft., climb 20 ft.; **AC** +2 natural armor; **Attack** slam (1d4);
+**Size** Medium; **Speed** 20 ft., climb 20 ft.; **AC** +2 natural armor; **Attack** slam (1d4);
 **Ability Scores **Str 13, Dex 17, Con 13, Int 1, Wis 12, Cha 2; **Special Attacks **grab; **Special
 Qualities** [low-light vision](ref/rule/low-light-vision), scent.
 :::
@@ -511,7 +511,7 @@ Con +4; **Special Attacks** constrict 1d6.
 #### Starting Statistics {#starting-statistics-3}
 
 ::: paragraph indented
-:** Size** Small; **Speed** 20 ft., fly 60 ft. (average); **AC** +1 natural armor; **Attack** thorn
+**Size** Small; **Speed** 20 ft., fly 60 ft. (average); **AC** +1 natural armor; **Attack** thorn
 (1d4 plus poison); **Ability Scores **Str 10, Dex 15, Con 12, Int 2, Wis 14, Cha 6; **Special
 Attacks **poison (_Frequency_ 1 round \[6\], _Effect_ 1 Con damage, _Cure_ 1 save, Con-based DC);
 **Special Qualities** [low-light vision](ref/rule/low-light-vision).
@@ -528,9 +528,9 @@ Attacks **poison (_Frequency_ 1 round \[6\], _Effect_ 1 Con damage, _Cure_ 1 sav
 #### Starting Statistics {#starting-statistics-4}
 
 ::: paragraph indented
-:** Size** Medium; **Speed** 30 ft., climb 30 ft.; **AC** +1 natural armor; **Attack** 2 slams
-(1d6); **Ability Scores **Str 15, Dex 10, Con 12, Int 2, Wis 12, Cha 7; **Special Qualities** double
-damage against objects, [low-light vision](ref/rule/low-light-vision).
+**Size** Medium; **Speed** 30 ft., climb 30 ft.; **AC** +1 natural armor; **Attack** 2 slams (1d6);
+**Ability Scores **Str 15, Dex 10, Con 12, Int 2, Wis 12, Cha 7; **Special Qualities** double damage
+against objects, [low-light vision](ref/rule/low-light-vision).
 :::
 
 #### 4th-Level Advancement {#4th-level-advancement-4}

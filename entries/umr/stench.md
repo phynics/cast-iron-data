@@ -26,10 +26,6 @@ that successfully save cannot be affected by the same creature's stench for 24 h
 removes the effect from the sickened creature. Creatures with immunity to poison are unaffected, and
 creatures resistant to poison receive their normal bonus on their saving throws.
 
-**Format**
+**Format:** stench (DC 15, 10 rounds)
 
-**Details:** stench (DC 15, 10 rounds)
-
-**Location**
-
-**Details:** Aura
+**Location:** Aura

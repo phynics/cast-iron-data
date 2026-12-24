@@ -39,5 +39,5 @@ energy deals an extra 2d6 points of damage to the opponent and 1d6 points of dam
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [enervation](ref/spell/enervation)
-Cost: -
+Cost: +1 bonus
 :::

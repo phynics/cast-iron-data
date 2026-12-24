@@ -14,7 +14,7 @@ kind = "none"
 +++
 
 ::: statblock
-Ability Type: Supernatural
+Ability Type: Extraordinary or Supernatural
 :::
 
 Some attacks or special abilities cause ability damage or drain, reducing the designated ability

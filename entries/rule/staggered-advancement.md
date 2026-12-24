@@ -103,7 +103,7 @@ requirements for each XP tier.
 ||187,500|50%|BAB, 50% hp, or saves|-|50%|
 ||203,750|75%|BAB, 50% hp, or saves|-|-|
 |12th|220,000|-|Remaining 50% of hp|All|Remaining 50%|
-||243,7500|25%|BAB, 50% hp, or saves|-|-|
+||243,750|25%|BAB, 50% hp, or saves|-|-|
 ||267,500|50%|BAB, 50% hp, or saves|-|50%|
 ||291,250|75%|BAB, 50% hp, or saves|-|-|
 |13th|315,000|-|Remaining 50% of hp|All|Remaining 50%|

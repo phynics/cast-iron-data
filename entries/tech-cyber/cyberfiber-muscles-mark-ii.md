@@ -18,7 +18,7 @@ weight = "10 lbs."
 slot = "body"
 +++
 
-## Cyberfiber Muscles (Mark I)
+## Cyberfiber Muscles (mark II)
 
 ::: statblock
 Price: 32,000 gp

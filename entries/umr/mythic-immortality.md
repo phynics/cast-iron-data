@@ -25,10 +25,6 @@ weapon capable of bypassing epic [damage reduction](ref/rule/damage-reduction). 
 10th mythic rank, it can be killed only by a coup de grace or critical hit made with an artifact.
 (This ability is called "immortal" in _Mythic Adventures._)
 
-**Format**
+**Format:** mythic immortality
 
-**Details:** mythic immortality
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

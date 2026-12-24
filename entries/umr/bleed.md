@@ -21,10 +21,6 @@ round at the start of the affected creature's turn. This bleeding can be stopped
 DC 15 Heal skill check or through the application of any magical healing. The amount of damage each
 round is specified in the creature's entry.
 
-**Format**
+**Format:** bleed (2d6)
 
-**Details:** bleed (2d6)
-
-**Location**
-
-**Details:** Special Attacks and individual attacks
+**Location:** Special Attacks and individual attacks

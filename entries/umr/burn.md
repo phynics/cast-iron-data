@@ -25,10 +25,6 @@ this save. Creatures that hit a burning creature with natural weapons or unarmed
 damage as though hit by the burning creature and must succeed at a Reflex save to avoid
 [catching on fire](ref/rule/catching-on-fire).
 
-**Format**
+**Format:** burn (2d6, DC 15)
 
-**Details:** burn (2d6, DC 15)
-
-**Location**
-
-**Details:** Special Attacks and individual attacks
+**Location:** Special Attacks and individual attacks

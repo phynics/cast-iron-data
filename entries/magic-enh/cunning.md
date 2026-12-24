@@ -40,5 +40,5 @@ identify the creature's type, or a +6 bonus instead if she has 15 or more ranks.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [true strike](ref/spell/true-strike)
-Cost: -
+Cost: +1 bonus
 :::

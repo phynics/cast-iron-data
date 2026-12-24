@@ -17,7 +17,7 @@ price = "100gp"
 weight = "0.5 lb."
 +++
 
-## Blanch bomb (adamantine)
+## Blanch bomb (silver)
 
 ::: statblock
 Price: 100gp

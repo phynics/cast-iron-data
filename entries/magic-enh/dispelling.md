@@ -39,5 +39,5 @@ combat maneuver check.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dispel magic](ref/spell/dispel-magic), creator must be a caster of at least 10th level
-Cost: -
+Cost: +1 bonus
 :::

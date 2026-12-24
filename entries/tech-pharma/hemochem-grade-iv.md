@@ -16,7 +16,7 @@ category = "Pharmaceuticals"
 price = "1,000 gp"
 +++
 
-## Hemochem (Grade I)
+## Hemochem (grade IV)
 
 ::: statblock
 Price: 1,000 gp

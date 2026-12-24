@@ -19,10 +19,6 @@ kind = "none"
 The creature can notice other creatures by scent in a 180-foot radius underwater and can detect
 blood in the water at ranges of up to 1 mile.
 
-**Format**
+**Format:** keen scent
 
-**Details:** keen scent
-
-**Location**
-
-**Details:** Senses
+**Location:** Senses

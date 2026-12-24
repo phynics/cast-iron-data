@@ -26,7 +26,7 @@ This titanic ape has great patches of coarse gray and brown fur, and its skin is
 
 ::: statblock
 Size: Medium
-Speed: 30 ft.
+Speed: 30 ft., climb 30 ft.
 AC: +1 natural armor
 Attack: bite (1d4), 2 claws (1d4)
 Ability Scores: Str 13, Dex 17, Con 10, Int 2, Wis 12, Cha 7

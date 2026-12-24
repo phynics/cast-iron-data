@@ -58,16 +58,12 @@ stay free to use and access.
 ## Section 15 notice pending
 
 These publications have no Section 15 notice in any source the project reviewed. Their records are
-kept as assumed Open Game Content under the Open Game License, and the project tracks their notice
-coverage as open work (<https://github.com/phynics/cast-iron/issues/34>):
+kept as assumed Open Game Content under the Open Game License, and `notice_pending` in
+`legal.toml` records them:
 
-- Bestiary 6
 - Faiths of Purity
-- Goblins of Golarion
-- Horror Realms
-- Inner Sea Taverns
+- Hodgepodge from the Grand Lodge!
 - Kingmaker Player's Guide
-- Magic of Thassilon
 - Serpent's Skull Player's Guide
 
 ## Where the content came from

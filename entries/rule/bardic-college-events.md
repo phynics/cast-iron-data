@@ -22,9 +22,9 @@ kind = "none"
 |31-50|Supply shortage|
 |51-60|Hazardous stage|
 |61-70|Stolen instrument|
-|70-75|Failing adept|
+|71-75|Failing adept|
 |76-85|Vandalism|
-|85-95|Adept student|
+|86-95|Adept student|
 |96-100|Hazing gone wrong|
 
 **Adept Student:** Harnessing your newest protege's remarkable talent requires extra attention from

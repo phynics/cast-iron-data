@@ -40,5 +40,3 @@ stat block - this method works great for summoned creatures. The **rebuild rules
 changes you make to the base stat block if you have the time to completely rebuild it - this method
 works best when you have time during game preparation to build full stat blocks. The two methods
 result in creatures of similar, if not identical, abilities.
-
-Find a listing of all templates here.

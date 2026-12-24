@@ -42,5 +42,5 @@ resume.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [inflict light wounds](ref/spell/inflict-light-wounds)
-Cost: -
+Cost: +1 bonus
 :::

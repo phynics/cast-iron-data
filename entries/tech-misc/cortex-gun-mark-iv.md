@@ -18,7 +18,7 @@ weight = "1 lb. (all)"
 slot = "none"
 +++
 
-## Cortex gun (mark I)
+## Cortex Gun (mark IV)
 
 ::: statblock
 Price: 121,000 gp

@@ -23,7 +23,7 @@ aura = "faint transmutation"
 caster_level = "4th"
 +++
 
-## Bracers of Archery (Greater)
+## Bracers of Archery (Lesser)
 
 ::: statblock
 Aura: faint transmutation

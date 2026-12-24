@@ -2,12 +2,12 @@
 id = "ref/spell/invert-giant"
 kind = "rule"
 title = "Invert Giant"
-source_ids = ["pathfinder-135-runeplague"]
+source_ids = ["pathfinder-136-temple-of-the-peacock-spirit"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "invert_giant", path = "json/occult_rituals.json" },
 ]
 [[sources]]
-publication = "pathfinder-135-runeplague"
+publication = "pathfinder-136-temple-of-the-peacock-spirit"
 page = "77"
 
 [fields]
@@ -18,7 +18,7 @@ kind = "none"
 **Casting Time** 50 minutes\
 **Components** V, S, SC (up to the Intelligence modifier of the primary caster)\
 **Skill Checks** Heal DC 29, 2 successes; Knowledge (arcana) DC 29, 3 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Target** one helpless, living giant\
 **Duration** instantaneous; see text\
 **Saving Throw** Fortitude negates; **SR** no\

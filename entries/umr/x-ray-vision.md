@@ -20,10 +20,6 @@ The monster can see through solid matter as if wearing a
 [ring of x-ray vision](ref/magic-ring/ring-of-x-ray-vision). This is as exhausting as if the monster
 were actually using the ring.
 
-**Format**
+**Format:** x-ray vision
 
-**Details:** x-ray vision
-
-**Location**
-
-**Details:** Senses
+**Location:** Senses

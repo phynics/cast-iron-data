@@ -18,7 +18,7 @@ weight = "10 lbs."
 slot = "body"
 +++
 
-## Wirejack Tendons (Mark I)
+## Wirejack Tendons (mark III)
 
 ::: statblock
 Price: 72,000 gp

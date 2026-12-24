@@ -90,4 +90,4 @@ difficult to wipe out completely. Some communities deliberately look the other w
 infiltrate their refuse heaps, but a community that grows too complacent soon finds pets and even
 children in goblin cook pots.
 
-Full statistics for goblins can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for goblins can be found in their _Bestiary_ entry.

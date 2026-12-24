@@ -84,5 +84,3 @@ significant exception to this rule).
 **Divine Gift:** These gifts are thematically appropriate boons the deity might grant, but are
 certainly not the only types of gifts the deity might hand out. Unless otherwise noted, any
 abilities granted by a divine gift can be used only once per gift.
-
-Deities and faiths can be found here.

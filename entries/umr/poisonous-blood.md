@@ -22,10 +22,6 @@ users in this way.) The type of poison depends on the monster. Unless otherwise 
 uses the poison's normal DC, though some monsters might have a poison DC that is not
 Constitution-based.
 
-**Format**
+**Format:** poisonous blood (dragon bile)
 
-**Details:** poisonous blood (dragon bile)
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

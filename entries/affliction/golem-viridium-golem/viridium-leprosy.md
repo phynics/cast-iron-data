@@ -19,6 +19,7 @@ kind = "none"
 ::: statblock
 Type: Disease (injury)
 Save: Fortitude DC 24
+Onset: immediate
 Frequency: 1/day
 Effect: Constitution damage 1d6 and Charisma damage 1d6
 Cure: 3 consecutive saves

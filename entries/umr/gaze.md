@@ -47,10 +47,6 @@ considered to be averting their eyes from the creature with the gaze attack, and
 to not need to attempt a saving throw against the gaze attack each round. The creature can also veil
 its eyes, thus negating its gaze ability.
 
-**Format**
+**Format:** gaze
 
-**Details:** gaze
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

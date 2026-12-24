@@ -29,7 +29,7 @@ dose was recently used effectively.
 |61-75|Normal effect, but hallucinogenic (-5 penalty on [Perception](ref/skill/perception) checks and [confused](ref/misc/confused) for 2d4 rounds, Fortitude DC 15 negates).|
 |76-85|Normal effect.|
 |86-95|More potent. Increase any save DCs by 2.^[1](ref/rule/pharmaceutical-glitches#footnote-c)^ Reroll any result of 1. Increase durations by 100%.|
-|99-100|Far more potent. As above, but treat as 2 doses.|
+|96-100|Far more potent. As above, but treat as 2 doses.|
 
 ###### ^1^ {#footnote-c}
 

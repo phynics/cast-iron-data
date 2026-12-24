@@ -47,5 +47,5 @@ single point of enhancement bonus increases either AC or saving throws, but not 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resistance](ref/spell/resistance)
-Cost: -
+Cost: +1 bonus
 :::

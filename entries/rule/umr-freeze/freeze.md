@@ -20,10 +20,6 @@ The creature can hold itself so still it appears to be an inanimate object of th
 (a statue, a patch of fungus, or the like). The creature can take 20 on Stealth checks to hide in
 plain sight as this kind of inanimate object.
 
-**Format**
+**Format:** freeze
 
-**Details:** freeze
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

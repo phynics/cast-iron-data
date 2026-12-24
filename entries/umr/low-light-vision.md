@@ -20,10 +20,6 @@ A creature with low-light vision can see twice as far as a human in starlight, m
 torchlight, and similar conditions of dim light. It retains the ability to distinguish color and
 detail under these conditions.
 
-**Format**
+**Format:** low-light vision
 
-**Details:** low-light vision
-
-**Location**
-
-**Details:** Senses
+**Location:** Senses

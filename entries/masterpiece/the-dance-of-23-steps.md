@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 This complex dance makes you difficult to strike.
 
-**Prerequisites**
+**Prerequisites:** Perform (dance) 4 ranks
 
-**Details:** Perform (dance) 4 ranks
+**Cost:** Feat or 2nd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level bard spell known.
-
-**Effect**
-
-**Details:** The shuffling steps, bends, and leaps of this intricate dance make you a difficult
+**Effect:** The shuffling steps, bends, and leaps of this intricate dance make you a difficult
 target to hit, but also make it more difficult for you to perform other actions. When using this
 masterpiece, you take a -2 penalty on melee attack rolls and combat maneuver checks, and you must
 make a [concentration](ref/rule/concentration) check to cast any spell (DC 15 + the spell's level),
@@ -44,10 +38,5 @@ duration of a bardic performance (such as [Lingering Performance](ref/feat/linge
 affect this masterpiece; this allows you to get multiple rounds of its benefit (and its penalties)
 at the cost of only 1 round of bardic performance.
 
-**Use**
-
-**Details:** 1 bardic performance round.
-
-**Action**
-
-**Details:** 1 free action.
+**Use:** 1 bardic performance round.\
+**Action:** 1 free action.

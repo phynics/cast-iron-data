@@ -19,10 +19,6 @@ kind = "none"
 The creature generates so much heat that its mere touch deals additional fire damage. The creature's
 metallic melee weapons also conduct this heat.
 
-**Format**
+**Format:** heat (1d6 fire)
 
-**Details:** heat (1d6 fire)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

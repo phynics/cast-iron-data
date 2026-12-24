@@ -14,7 +14,7 @@ kind = "none"
 +++
 
 ::: statblock
-Ability Type: Supernatural
+Ability Type: Extraordinary or Supernatural
 :::
 
 A creature with this special quality ignores damage from most weapons and natural attacks. Wounds

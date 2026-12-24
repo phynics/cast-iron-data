@@ -20,8 +20,6 @@ kind = "none"
 
 **Simple:** present
 
-**Summonable:** present
-
 Creatures with the fiendish template live in the Lower Planes, such as
 [the Abyss](ref/rule/the-abyss) and [Hell](ref/rule/hell), but can be summoned using spells such as
 [summon monster](ref/spell/summon-monster) and [planar ally](ref/spell/planar-ally). A fiendish

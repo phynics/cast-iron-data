@@ -88,4 +88,4 @@ devastating horde. Ogres' strength and dim-witted fearlessness make them excelle
 Still, such commanders quickly learn to not send these brutish and impulsive giants against cities
 that they wish to capture with minimal damage to the structures and residents.
 
-Full statistics for ogres can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for ogres can be found in their _Bestiary_ entry.

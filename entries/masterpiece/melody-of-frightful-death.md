@@ -19,17 +19,11 @@ group = "bardic-masterpiece"
 The pain and horror of the Abyss shrieks through your instrument to make a listener experience the
 death she dreads most.
 
-**Prerequisites**
+**Prerequisites:** Perform (string) 7 ranks
 
-**Details:** Perform (string) 7 ranks
+**Cost:** Feat or 3rd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 3rd-level bard spell known.
-
-**Effect**
-
-**Details:** You produce a sound that causes creatures to believe they are suffering a particularly
+**Effect:** You produce a sound that causes creatures to believe they are suffering a particularly
 ghastly and terrifying death, such as immolation, freezing to death, or being eaten alive by
 insects. When you complete this performance, all creatures within 30 feet who can hear your
 performance must make a successful Will saving throw or take 1d6 points of energy damage. The energy
@@ -40,10 +34,5 @@ Affected creatures that fail their saving throws take damage on the round you be
 and each round you continue the performance as long as they remain in range. Abilities that extend
 the duration of a bardic performance affect this masterpiece.
 
-**Use**
-
-**Details:** 1 bardic performance round per round.
-
-**Action**
-
-**Details:** 1 standard action.
+**Use:** 1 bardic performance round per round.\
+**Action:** 1 standard action.

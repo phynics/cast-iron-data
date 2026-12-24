@@ -20,7 +20,8 @@ Type: ingested
 Addiction: minor
 Fortitude DC: 14
 Price: 15 gp
-Effect: 3 hours; +1d6 alchemical bonus on a single Knowledge (any one), Perception, or Sense Motive check once per minute for the duration of the effect Onset 30 minutes
+Onset: 30 minutes
+Effect: 3 hours; +1d6 alchemical bonus on a single Knowledge (any one), Perception, or Sense Motive check once per minute for the duration of the effect
 Damage: Charisma 1d4
 :::
 

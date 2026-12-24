@@ -43,5 +43,5 @@ and bolts are always destroyed when fired.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [minor creation](ref/spell/minor-creation)
-Cost: -
+Cost: +2 bonus
 :::

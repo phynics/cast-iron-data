@@ -44,5 +44,5 @@ successful critical hit.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [chill metal](ref/spell/chill-metal) or [ice storm](ref/spell/ice-storm)
-Cost: -
+Cost: +2 bonus
 :::

@@ -14,7 +14,7 @@ kind = "none"
 +++
 
 ::: statblock
-Ability Type: Supernatural
+Ability Type: Extraordinary or Supernatural
 :::
 
 This special attack renders the victim immobile. Paralyzed creatures cannot move, speak, or take any

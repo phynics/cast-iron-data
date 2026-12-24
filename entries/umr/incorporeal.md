@@ -53,10 +53,6 @@ scent, are either ineffective or only partly effective with regard to incorporea
 Incorporeal creatures have an innate sense of direction and can move at full speed even when they
 cannot see.
 
-**Format**
+**Format:** incorporeal
 
-**Details:** incorporeal
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

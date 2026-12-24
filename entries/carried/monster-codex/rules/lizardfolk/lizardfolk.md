@@ -88,4 +88,4 @@ justice is meted out swiftly and fairly, with most disputes settled in non-fatal
 parties involved. In some cases these disputes may be handled by a proxy duel, with one or both
 sides sponsoring a champion.
 
-Full statistics for lizardfolk can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for lizardfolk can be found in their _Bestiary_ entry.

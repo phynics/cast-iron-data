@@ -20,10 +20,6 @@ In any form, natural lycanthropes can communicate and empathize with animals rel
 form. They can use Diplomacy to alter such an animal's attitude, and when so doing gain a +4 racial
 bonus on the check. Afflicted lycanthropes only gain this ability in animal or hybrid form.
 
-**Format**
+**Format:** lycanthropic empathy (bears and dire bears)
 
-**Details:** lycanthropic empathy (bears and dire bears)
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

@@ -19,10 +19,6 @@ kind = "none"
 The creature can hold its breath for a number of minutes equal to 6 × its Constitution score before
 it risks [drowning](ref/rule/drowning).
 
-**Format**
+**Format:** hold breath
 
-**Details:** hold breath
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

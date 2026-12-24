@@ -21,10 +21,6 @@ A creature with channel resistance adds its listed bonus on saves to resist the 
 energy, including effects that rely on the use of channel energy (such as the
 [Command Undead](ref/feat/command-undead) feat).
 
-**Format**
+**Format:** channel resistance +4
 
-**Details:** channel resistance +4
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

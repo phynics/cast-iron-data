@@ -23,10 +23,6 @@ regrow lost body parts. Unless otherwise stated, it does not allow lost body par
 Fast healing continues to function (even at negative hit points) until a creature dies, at which
 point the effects of fast healing end immediately.
 
-**Format**
+**Format:** fast healing 5
 
-**Details:** fast healing 5
-
-**Location**
-
-**Details:** hp
+**Location:** hp

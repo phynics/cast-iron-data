@@ -164,7 +164,7 @@ the stone's curse.
 |[Pale Ruby Trillian](ref/magic-ioun/pale-ruby-trillian)|Normal|+5 competence bonus on Stealth checks|5000 gp|
 |[Turquoise Sphere](ref/magic-ioun/turquoise-sphere)|Flawed|+5 competence bonus on Ride checks|5000 gp|
 |[Amber Spindle](ref/magic-ioun/amber-spindle)|Flawed|+1 resistance bonus on saves per stone (stacks)|6000 gp|
-|[Amethyst Pyramid](ref/magic-ioun/amethyst-pyramid)|Flawed|Pass undetected from undead, -1 AC/_wbr_saves against undead|6000 gp|
+|[Amethyst Pyramid](ref/magic-ioun/amethyst-pyramid)|Flawed|Pass undetected from undead, -1 AC/saves against undead|6000 gp|
 |[Deep Red Sphere](ref/magic-ioun/deep-red-sphere)|Flawed|+2 enhancement bonus to Dexterity, -2 penalty to Constitution|6000 gp|
 |[Eastern Star](ref/magic-ioun/eastern-star)|Normal|Grants comprehend languages|6000 gp|
 |[Pale Blue Rhomboid](ref/magic-ioun/pale-blue-rhomboid)|Flawed|+2 enhancement bonus to Strength, -2 penalty to Constitution|6000 gp|
@@ -217,9 +217,9 @@ the stone's curse.
 |[Silver Spindle](ref/magic-ioun/silver-spindle)|Cracked|Gain the use of a 0-level [spell-like ability](ref/umr/spell-like-abilities)|12000 gp|
 |[Azure Briolette](ref/magic-ioun/azure-briolette)|Cracked|Gain temp hp when a creature fails a save against your spell, to a maximum of your Cha bonus|14000 gp|
 |[Azure Briolette](ref/magic-ioun/azure-briolette)|Normal|Gain temp hp when a creature fails a save against your spell|15000 gp|
-|[Crimson Sphere](ref/magic-ioun/crimson-sphere)|Flawed|+2 enhancement bonus to Intelligence (stacks/_wbr_doesn't stack)|16000 gp|
+|[Crimson Sphere](ref/magic-ioun/crimson-sphere)|Flawed|+2 enhancement bonus to Intelligence (stacks/doesn't stack)|16000 gp|
 |[Magenta Prism](ref/magic-ioun/magenta-prism)|Normal|+2 enhancement bonus to any one ability score|16000 gp|
-|[Onyx Rhomboid](ref/magic-ioun/onyx-rhomboid)|Flawed|+2 enhancement bonus to Constitution (stacks/_wbr_doesn't stack)|16000 gp|
+|[Onyx Rhomboid](ref/magic-ioun/onyx-rhomboid)|Flawed|+2 enhancement bonus to Constitution (stacks/doesn't stack)|16000 gp|
 |[Silver Spindle](ref/magic-ioun/silver-spindle)|Flawed|Gain the use of a 1st-level [spell-like ability](ref/umr/spell-like-abilities); take 1d3 Charisma damage on each use|16000 gp|
 |[Iridescent Spindle](ref/magic-ioun/iridescent-spindle)|Normal|Sustains creature without air|18000 gp|
 |[Pale Lavender Ellipsoid](ref/magic-ioun/pale-lavender-ellipsoid)|Flawed|Absorbs spells of 3rd level or lower, deals user damage (see text)|18000 gp|

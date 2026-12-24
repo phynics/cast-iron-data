@@ -19,10 +19,6 @@ kind = "none"
 The creature can attempt a [steal combat maneuver check](ref/rule/steal) against its opponent as a
 free action without provoking attacks of opportunity if it hits with the specified attack.
 
-**Format**
+**Format:** steal
 
-**Details:** steal
-
-**Location**
-
-**Details:** individual attacks
+**Location:** individual attacks

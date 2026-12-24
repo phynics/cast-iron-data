@@ -15,28 +15,16 @@ page = "17"
 kind = "spell"
 school = "divination"
 levels = [
-  { class = "Adept", level = 0 },
-  { class = "Arcanist", level = 0 },
-  { class = "Bard", level = 0 },
-  { class = "Cleric", level = 0 },
-  { class = "Druid", level = 0 },
-  { class = "Hunter", level = 0 },
-  { class = "Inquisitor", level = 0 },
-  { class = "Magus", level = 0 },
-  { class = "Medium", level = 0 },
-  { class = "Mesmerist", level = 0 },
-  { class = "Occultist", level = 0 },
-  { class = "Oracle", level = 0 },
-  { class = "Psychic", level = 0 },
-  { class = "Shaman", level = 0 },
-  { class = "Skald", level = 0 },
-  { class = "Sorcerer", level = 0 },
-  { class = "Spiritualist", level = 0 },
-  { class = "Summoner", level = 0 },
-  { class = "Unchained Summoner", level = 0 },
-  { class = "Warpriest", level = 0 },
-  { class = "Witch", level = 0 },
-  { class = "Wizard", level = 0 },
+  { class = "Alchemist", level = 2 },
+  { class = "Arcanist", level = 2 },
+  { class = "Bard", level = 2 },
+  { class = "Investigator", level = 2 },
+  { class = "Skald", level = 2 },
+  { class = "Sorcerer", level = 2 },
+  { class = "Summoner", level = 2 },
+  { class = "Unchained Summoner", level = 2 },
+  { class = "Witch", level = 2 },
+  { class = "Wizard", level = 2 },
 ]
 casting_time = "1 standard action"
 components = "V, S"
@@ -52,7 +40,7 @@ spell_resistance = "no"
 ::: statblock
 title = "Spell statistics"
 School: divination
-Level: 0: Adept, Arcanist, Bard, Cleric, Druid, Hunter, Inquisitor, Magus, Medium, Mesmerist, Occultist, Oracle, Psychic, Shaman, Skald, Sorcerer, Spiritualist, Summoner, Unchained Summoner, Warpriest, Witch, Wizard
+Level: 2: Alchemist, Arcanist, Bard, Investigator, Skald, Sorcerer, Summoner, Unchained Summoner, Witch, Wizard
 Casting time: 1 standard action
 Components: V, S
 Range: 60 ft.

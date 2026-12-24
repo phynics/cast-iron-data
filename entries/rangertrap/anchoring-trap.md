@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Anchoring Trap (Su)
 
-**Modification:**
-
-**Details:** This trap can be added to a supernatural [snare trap](ref/rangertrap/snare-trap).
+**Modification:** This trap can be added to a supernatural [snare trap](ref/rangertrap/snare-trap).
 
 The trap briefly imprisons any called creature (such as those called by the
 [planar binding](ref/spell/planar-binding) spells) for 1d4 rounds (Will negates). During this time

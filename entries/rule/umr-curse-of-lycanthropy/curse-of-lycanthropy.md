@@ -20,10 +20,6 @@ A natural lycanthrope's bite attack in animal or hybrid form infects a humanoid 
 lycanthropy (Fortitude DC 15 negates). If the victim's size is not within one size category of the
 lycanthrope's size, this ability has no effect.
 
-**Format**
+**Format:** curse of lycanthropy
 
-**Details:** curse of lycanthropy
-
-**Location**
-
-**Details:** individual attacks
+**Location:** individual attacks

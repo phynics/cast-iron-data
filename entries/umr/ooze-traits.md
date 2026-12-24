@@ -20,10 +20,6 @@ kind = "none"
 effects (charms, compulsions, morale effects, patterns, and phantasms), paralysis, poison,
 polymorph, sleep, stun, and visual effects.
 
-**Format**
+**Format:** ooze traits
 
-**Details:** ooze traits
-
-**Location**
-
-**Details:** Immune
+**Location:** Immune

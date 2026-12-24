@@ -22,6 +22,7 @@ levels = [
   { class = "Hunter", level = 1 },
   { class = "Oracle", level = 1 },
   { class = "Paladin", level = 1 },
+  { class = "Ranger", level = 1 },
   { class = "Skald", level = 1 },
   { class = "Sorcerer", level = 1 },
   { class = "Warpriest", level = 1 },
@@ -42,7 +43,7 @@ spell_resistance = "no"
 ::: statblock
 title = "Spell statistics"
 School: transmutation
-Level: 1: Arcanist, Bard, Cleric, Druid, Hunter, Oracle, Paladin, Skald, Sorcerer, Warpriest, Witch, Wizard
+Level: 1: Arcanist, Bard, Cleric, Druid, Hunter, Oracle, Paladin, Ranger, Skald, Sorcerer, Warpriest, Witch, Wizard
 Casting time: 1 standard action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)

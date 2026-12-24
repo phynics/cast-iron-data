@@ -20,8 +20,6 @@ kind = "none"
 
 **Simple:** present
 
-**Summonable:** present
-
 Creatures with the resolute template live in planes where law is paramount. They can be summoned
 using spells such as [summon monster](ref/spell/summon-monster) and
 [planar ally](ref/spell/planar-ally). A resolute creature's CR increases by +1 only if the base

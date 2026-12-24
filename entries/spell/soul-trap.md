@@ -20,7 +20,7 @@ kind = "none"
 (up to 12)\
 **Skill Checks** Knowledge (planes) DC 31, 3 successes; Knowledge (religion) DC 31, 3 successes;
 Spellcraft DC 31, 3 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./level of the primary caster)\
 **Target** one living or recently dead creature\
 **Duration** instantaneous\
 **Saving Throw** Will negates; **SR** no\

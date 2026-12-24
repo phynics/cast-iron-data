@@ -2,12 +2,12 @@
 id = "ref/spell/craft-sinspawn"
 kind = "rule"
 title = "Craft Sinspawn"
-source_ids = ["pathfinder-135-runeplague"]
+source_ids = ["pathfinder-136-temple-of-the-peacock-spirit"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "craft_sinspawn", path = "json/occult_rituals.json" },
 ]
 [[sources]]
-publication = "pathfinder-135-runeplague"
+publication = "pathfinder-136-temple-of-the-peacock-spirit"
 page = "75"
 
 [fields]
@@ -21,7 +21,7 @@ humanoids), F (a gem worth at least 20,000 gp containing the soul of an appropri
 creature), SC (at least 6, up to 20)\
 **Skill Checks** Knowledge (arcana) DC 35, 3 successes; Knowledge (planes) DC 35, 2 successes;
 Knowledge (religion) DC 35, 2 successes; Spellcraft DC 35, 2 successes\
-**Range** medium\
+**Range** medium (100 ft. + 10 ft./character level of the primary caster)\
 **Effect** 2 sinspawn per caster\
 **Duration** instantaneous\
 **Saving Throw** none; **SR** no\

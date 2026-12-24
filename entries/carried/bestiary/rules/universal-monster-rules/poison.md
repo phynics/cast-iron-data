@@ -14,7 +14,7 @@ kind = "none"
 +++
 
 ::: statblock
-Ability Type: Supernatural
+Ability Type: Extraordinary or Supernatural
 :::
 
 A creature with this ability can poison those it attacks. The effects of the poison, including its
@@ -29,5 +29,5 @@ _[neutralize poison](ref/spell/neutralize-poison)_ and similar effects.
 Ability Type: Extraordinary
 :::
 
-:** Poison Name **Sting—injury; _save_ Fort DC 22, _frequency_ 1/round for 6 rounds, _effect_ 1d4
-Con, _cure_ 2 consecutive saves; _Location_: Special Attacks and individual attacks.
+**Poison Name** Sting—injury; _save_ Fort DC 22, _frequency_ 1/round for 6 rounds, _effect_ 1d4 Con,
+_cure_ 2 consecutive saves; _Location_: Special Attacks and individual attacks.

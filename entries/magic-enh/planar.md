@@ -36,5 +36,5 @@ their [damage reduction](ref/rule/damage-reduction).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [plane shift](ref/spell/plane-shift)
-Cost: -
+Cost: +1 bonus
 :::

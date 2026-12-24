@@ -43,5 +43,5 @@ additional spell effect per additional multiple beyond ×2 (two effects for ×3,
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [greater arcane sight](ref/spell/arcane-sight-greater), [limited wish](ref/spell/limited-wish)
-Cost: -
+Cost: +3 bonus
 :::

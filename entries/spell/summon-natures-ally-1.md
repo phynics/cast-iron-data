@@ -154,7 +154,7 @@ the summoning spell's type match your alignment.
 |7|Fire giant|Fire|
 |7|Frost giant|Cold|
 |7|Giant squid|-|
-|7|Mastadon (elephant)|-|
+|7|Mastodon (elephant)|-|
 |7|Roc|-|
 |7|Tyrannosaurus (dinosaur)|-|
 |8|Cloud giant|Air|

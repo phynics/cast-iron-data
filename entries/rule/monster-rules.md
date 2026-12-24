@@ -30,8 +30,6 @@ not appear in its description, you'll find it there.
 Each monster description is presented in the same format, split into three specific areas:
 Introduction, Stat Block, and Description.
 
-Monster listings can be found here.
-
 ::: entry-link
 target = "ref/rule/stat-block"
 title = "Stat Block"

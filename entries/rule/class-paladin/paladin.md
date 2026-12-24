@@ -575,7 +575,7 @@ evildoers.
 **Description:** Invigorators devote themselves to keeping their allies bodily whole by bolstering
 their health and spirits.
 
-**Iomedaen Enforcer**
+**Iomedaean Enforcer**
 
 **Class:** paladin
 
@@ -854,7 +854,7 @@ mountain peaks to tangled thickets.
 |[Hospitaler](ref/arc-paladin/hospitaler)||||||X|||X|||||||||||||||||||X|||
 |[Hunting Paladin](ref/arc-paladin/hunting-paladin)||X|||||X|||X|||X|||||||||||||||X|X||
 |[Invigorator](ref/arc-paladin/invigorator)||||||X|||||||||||X|||||||||||X|||
-|[Iomedaen Enforcer](ref/arc-paladin/iomedaen-enforcer)||||X||||X||X|||X||||X|||||||||||X|||
+|[Iomedaean Enforcer](ref/arc-paladin/iomedaen-enforcer)||||X||||X||X|||X||||X|||||||||||X|||
 |[Iroran Paladin](ref/arc-paladin/iroran-paladin)||X|X||X|X|||X|X|||X|X||||||||||||||X||X|
 |[Knight of Coins](ref/arc-paladin/knight-of-coins)||||||||||X|||X||||||||X||X||X||X||||
 |[Kraken Slayer](ref/arc-paladin/kraken-slayer)||||X||||||||||X||X||||||||||||X|||

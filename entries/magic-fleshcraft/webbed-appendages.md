@@ -20,7 +20,6 @@ price = "300 gp"
 Price: 300 gp
 Elixir Price: 300 gp
 Saving Throw DC: 12
-Slot:
 Temporary Duration: 1 hour
 :::
 

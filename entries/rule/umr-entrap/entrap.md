@@ -28,10 +28,6 @@ material is removed. The target can use spells with only verbal components or
 (at the same DC as the entrap saving throw DC) as a full-round action to break free; the DC for a
 helpless creature is 5 greater. Destroying the entrapping material frees the creature.
 
-**Format**
+**Format:** entrap (DC 13, 1d10 minutes, [hardness](ref/umr/hardness) 5, hp 10)
 
-**Details:** entrap (DC 13, 1d10 minutes, [hardness](ref/umr/hardness) 5, hp 10)
-
-**Location**
-
-**Details:** Special Attacks and individual attacks
+**Location:** Special Attacks and individual attacks

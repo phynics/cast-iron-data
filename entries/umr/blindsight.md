@@ -27,10 +27,6 @@ need to do anything to use it. Some forms of blindsight, however, must be trigge
 action. If so, this is noted in the creature's description. If a creature must trigger its
 blindsight ability, it gains the benefits of blindsight only during its turn.
 
-**Format**
+**Format:** blindsight 60 ft.
 
-**Details:** blindsight 60 ft.
-
-**Location**
-
-**Details:** Senses
+**Location:** Senses

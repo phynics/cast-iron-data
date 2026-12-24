@@ -33,10 +33,6 @@ swallow whole damage.
 |Gargantuan|2d6|
 |Colossal|2d8|
 
-**Format**
+**Format:** dragon blood (2d6 fire)
 
-**Details:** dragon blood (2d6 fire)
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

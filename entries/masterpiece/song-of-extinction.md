@@ -21,17 +21,11 @@ group = "bardic-masterpiece"
 
 The clarion of the end times, this masterpiece is a meticulous cacophony that ends all life.
 
-**Prerequisites**
+**Prerequisites:** Perform (sing, string, or wind) 15 ranks
 
-**Details:** Perform (sing, string, or wind) 15 ranks
+**Cost:** Feat or 6th-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 6th-level bard spell known.
-
-**Effect**
-
-**Details:** The area within 100 feet of the performer begins quaking and moaning as if the earth
+**Effect:** The area within 100 feet of the performer begins quaking and moaning as if the earth
 itself were in pain. The affected area is treated as per the spell
 [earthquake](ref/spell/earthquake). In addition, all creatures in the area except for the performer
 must make DC 25 Reflex saves, as individual earthen maws open beneath each. Those who fail fall into
@@ -40,10 +34,5 @@ a 100-foot-deep pit that quickly grinds shut, trapping them as if they were in t
 creature is killed by the Song of Extinction's effects, the performer ceases to [age](ref/rule/age)
 for 1 year.
 
-**Use**
-
-**Details:** All of the performer's uses of bardic performance for that day.
-
-**Action**
-
-**Details:** 5 full rounds.
+**Use:** All of the performer's uses of bardic performance for that day.\
+**Action:** 5 full rounds.

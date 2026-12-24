@@ -20,7 +20,7 @@ kind = "none"
 least 2, up to 6)\
 **Skill Checks** Heal DC 32, 1 success; Knowledge (arcana) DC 32, 1 success; Perception DC 32, 2
 successes\
-**Range** long\
+**Range** long (400 ft. + 40 ft./character level of the primary caster)\
 **Target** one living humanoid of the same size as the primary caster\
 **Duration** 10 minutes/character level of the primary caster; see text\
 **Saving Throw** Will negates (harmless); **SR** no\

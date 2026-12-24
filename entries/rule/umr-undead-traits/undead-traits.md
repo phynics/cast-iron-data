@@ -24,10 +24,6 @@ damage or penalties to their physical ability scores (Strength, Dexterity, and C
 well as to fatigue and exhaustion effects. Undead are not at risk of death from
 [massive damage](ref/rule/loss-of-hit-points).
 
-**Format**
+**Format:** undead traits
 
-**Details:** undead traits
-
-**Location**
-
-**Details:** Immune
+**Location:** Immune

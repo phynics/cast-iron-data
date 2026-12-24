@@ -42,5 +42,5 @@ brilliant energy weapon cannot harm undead, constructs, or objects.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [gaseous form](ref/spell/gaseous-form), [continual flame](ref/spell/continual-flame)
-Cost: -
+Cost: +4 bonus
 :::

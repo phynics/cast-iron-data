@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Smoke Trap (Ex or Su)
 
-**Effect:**
-
-**Details:** This trap bellows out thick, choking smoke that fills the trapped square and all
+**Effect:** This trap bellows out thick, choking smoke that fills the trapped square and all
 adjacent squares.
 
 Any breathing creature in these squares must succeed at a Fortitude saving throws or take a -4

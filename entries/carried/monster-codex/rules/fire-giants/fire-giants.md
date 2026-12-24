@@ -87,4 +87,4 @@ their will by fear and brawn are formidable kings and queens indeed. The monarch
 giant society ensures that the lowest members of the clan know their place among the forges and the
 anvils, and it entrenches members of the nobility in the upper echelons of this brutish hierarchy.
 
-Full statistics for fire giants can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for fire giants can be found in their _Bestiary_ entry.

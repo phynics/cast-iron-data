@@ -41,5 +41,5 @@ this feat).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must be a monk
-Cost: -
+Cost: +1 bonus
 :::

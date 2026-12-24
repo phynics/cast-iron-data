@@ -20,10 +20,6 @@ A creature with this special quality ignores some damage of the indicated type e
 damage of that kind (commonly acid, cold, electricity, or fire). The entry indicates the amount and
 type of damage ignored.
 
-**Format**
+**Format:** Resist acid 10
 
-**Details:** Resist acid 10
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

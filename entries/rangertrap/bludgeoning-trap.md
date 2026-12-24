@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Bludgeoning Trap (Ex or Su)
 
-**Effect:**
-
-**Details:** The trap bludgeons the creature that triggers it. The trap makes an attack with a bonus
+**Effect:** The trap bludgeons the creature that triggers it. The trap makes an attack with a bonus
 equal to the ranger's character level + his Wisdom bonus. The triggering creature is denied its
 Dexterity bonus to AC if it was unaware of the trap. If the trap hits, it deals 1d6 points of
 bludgeoning damage for every 4 levels the ranger possesses (minimum 1d6).

@@ -20,10 +20,6 @@ This ability is constant - the creature remains invisible at all times, even whe
 ability is inherent, it is not subject to the [invisibility purge](ref/spell/invisibility-purge)
 spell.
 
-**Format**
+**Format:** natural invisibility
 
-**Details:** natural invisibility
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

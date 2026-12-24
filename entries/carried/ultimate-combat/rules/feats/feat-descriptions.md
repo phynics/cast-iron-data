@@ -820,7 +820,7 @@ body = [
   [
     { text = "Improved Snap Shot\\*" },
     { text = "Dex 15, Snap Shot, base attack bonus +9" },
-    { text = "You threaten an additional 10 feet with Snap Shot" },
+    { text = "You threaten an additional 5 feet with Snap Shot" },
   ],
   [
     { text = "Greater Snap Shot\\*" },

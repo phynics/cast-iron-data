@@ -29,7 +29,7 @@ above a mass of tentacles.
 Size: Medium
 Speed: 5 ft., swim 20 ft., jet 90 ft.
 AC: +1 natural armor
-Attack: tentalces (1d4 plus grab), bite (1d3)
+Attack: tentacles (1d4 plus grab), bite (1d3)
 Ability Scores: Str 14, Dex 15, Con 11, Int 2, Wis 12, Cha 2
 Special Qualities: [low-light vision](ref/rule/low-light-vision), pressure adaptation
 :::

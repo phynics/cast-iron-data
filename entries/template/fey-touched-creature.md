@@ -18,8 +18,6 @@ kind = "none"
 
 **Inherited:** present
 
-**Maybesummon:** present
-
 **Simple:** present
 
 Fey-touched creatures are descended from inhabitants of the First World and often possess striking

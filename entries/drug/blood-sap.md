@@ -20,7 +20,7 @@ Type: ingested
 Addiction: moderate
 Fortitude DC: 20
 Price: 150 gp
-Effect: 30 minutes; +1d4 Str and +1d3 [Dex damage](ref/rule/ability-damage-drain), then slowed (as per the spell [slow](ref/spell/slow)) for 3 hours
+Effect: 30 minutes; +1d4 Str and +1d3 Dex, then slowed (as per the spell [slow](ref/spell/slow)) for 3 hours
 Damage: Constitution 1d4
 :::
 

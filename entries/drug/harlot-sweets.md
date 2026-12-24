@@ -20,7 +20,7 @@ Type: ingested
 Addiction: moderate
 Fortitude DC: 18
 Price: 60 gp
-Effect: 1 hour; +1d4 Cha and +1 Dex damage
+Effect: 1 hour; +1d4 Cha and +1 Dex
 Damage: Intelligence 1d2
 :::
 

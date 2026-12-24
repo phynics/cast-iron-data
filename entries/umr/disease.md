@@ -23,13 +23,9 @@ HD + that creature's Constitution modifier; the exact DC is given in the creatur
 text). Diseases can be removed through [remove disease](ref/spell/remove-disease) and similar
 effects.
 
-**Format**
-
-**Details:** Disease Name (Ex or Su) Bite-injury; _save_ Fort DC 15, onset 1d3 days; _frequency_
+**Format:** Disease Name (Ex or Su) Bite-injury; _save_ Fort DC 15, onset 1d3 days; _frequency_
 1/day; _effect_ 1 Con damage; _cure_ 2 consecutive saves
 
-**Location**
-
-**Details:** Special Attacks and individual attacks
+**Location:** Special Attacks and individual attacks
 
 - [Affliction: Disease Name (Ex or Su)](ref/affliction/disease/disease-name-ex-or-su)

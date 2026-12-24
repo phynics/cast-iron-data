@@ -29,7 +29,7 @@ murmurs worm their way into the minds of all who hear them and leave lasting wou
 ::: statblock
 CR: 10
 XP: 9,600
-Alignment and area: CE free-roaming persistent variant haunt (30-ft. radiu)
+Alignment and area: CE free-roaming persistent variant haunt (30-ft. radius)
 Caster Level: 9th
 Notice: Perception DC 25 (to hear whispers emerging from inside the skulls of all nearby creatures)
 hp: 45

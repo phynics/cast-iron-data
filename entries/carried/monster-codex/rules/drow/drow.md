@@ -86,4 +86,4 @@ perform roles that drow servants fill in the greater houses. While this existenc
 that of menial laborers, the drow's relentless pursuit of social status ensures that any house that
 uses "common" races as servants will one day rid themselves of these markers of lower-class living.
 
-Full statistics for drow can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for drow can be found in their _Bestiary_ entry.

@@ -21,10 +21,6 @@ anything that is in contact with the ground. Aquatic creatures with tremorsense 
 location of creatures moving through water. The ability's range is specified in the creature's
 descriptive text.
 
-**Format**
+**Format:** tremorsense 60 ft.
 
-**Details:** tremorsense 60 ft.
-
-**Location**
-
-**Details:** Senses
+**Location:** Senses

@@ -350,7 +350,7 @@ into places that were previously impossible to reach.
 
 ### Archetypes by Feature
 
-|Archetype|Class Skills|Ki Pool|Light Steps|2nd-level Ninja Trick|10th, 12th, and 16th-level Ninja Tricks|No Trace|Poison Use|Uncanny Dodge|Improved Uncanny Dodge|Weapon/_wbr_Armor Proficiency|
+|Archetype|Class Skills|Ki Pool|Light Steps|2nd-level Ninja Trick|10th, 12th, and 16th-level Ninja Tricks|No Trace|Poison Use|Uncanny Dodge|Improved Uncanny Dodge|Weapon/Armor Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Frozen Shadow](ref/arc-ninja/frozen-shadow)|X|X||||||X|X||
 |[Gunpowder Bombardier](ref/arc-ninja/gunpowder-bombardier)||X||X||||X|X||

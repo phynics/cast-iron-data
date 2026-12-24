@@ -17,7 +17,7 @@ price = "40 gp"
 weight = "-"
 +++
 
-## Specialty smoke pellet (Pepper)
+## Specialty smoke pellet (smog)
 
 ::: statblock
 Price: 40 gp

@@ -41,7 +41,7 @@ any other ability or effect that allows moving as part of an attack.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [feather step](ref/spell/feather-step)
-Cost: -
+Cost: +2 bonus
 :::
 
 > _See also: [advancing armor enhancement](ref/magic-enh/advancing-armor)_

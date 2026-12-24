@@ -19,10 +19,6 @@ kind = "none"
 The creature can move through an area as small as one-quarter its space without
 [squeezing](ref/misc/squeezing), or one-eighth its space when squeezing.
 
-**Format**
+**Format:** compression
 
-**Details:** compression
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

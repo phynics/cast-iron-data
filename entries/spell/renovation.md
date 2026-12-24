@@ -29,7 +29,7 @@ effects = [
   { label = "Target", value = "one unoccupied structure" },
 ]
 duration = "instantaneous"
-saving_throw = "none (object"
+saving_throw = "none (object; see text)"
 spell_resistance = "no"
 +++
 
@@ -42,7 +42,7 @@ Casting time: 8 hours
 Components: V, S, M (silver dust worth 1,000 gp)
 Range: touch
 Duration: instantaneous
-Saving throw: none (object
+Saving throw: none (object; see text)
 Spell resistance: no
 Target: one unoccupied structure
 :::

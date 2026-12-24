@@ -24,10 +24,6 @@ This additional attack doesn't stack with similar means of gaining additional at
 an extra action, so you can't use it to cast a second spell or otherwise take an extra action in the
 round.
 
-**Format**
+**Format:** feral savagery (full attack)
 
-**Details:** feral savagery (full attack)
-
-**Location**
-
-**Details:** special attacks
+**Location:** special attacks

@@ -19,10 +19,6 @@ kind = "none"
 The creature can see perfectly in darkness of any kind, including that created by
 [deeper darkness](ref/spell/deeper-darkness).
 
-**Format**
+**Format:** see in darkness
 
-**Details:** see in darkness
-
-**Location**
-
-**Details:** Senses
+**Location:** Senses

@@ -22,14 +22,10 @@ Will save (DC = 10 + 1/2 the cursing creature's racial HD + that creature's Char
 exact DC is given in the creature's descriptive text). Curses can be removed through
 [remove curse](ref/spell/remove-curse) and similar effects.
 
-**Format**
-
-**Details:** Curse Name (Su) Slam-contact; _save_ Will DC 14; _frequency_ 1/day; _effect_ 1d4 Str
+**Format:** Curse Name (Su) Slam-contact; _save_ Will DC 14; _frequency_ 1/day; _effect_ 1d4 Str
 drain
 
-**Location**
-
-**Details:** Special Attacks and individual attacks
+**Location:** Special Attacks and individual attacks
 
 **Curse Name (Su)**
 

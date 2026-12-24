@@ -20,10 +20,6 @@ When a creature with this special attack charges, its attack deals extra damage 
 normal benefits and hazards of a charge. The attack and the damage from the attack are given in the
 creature's description.
 
-**Format**
+**Format:** powerful charge (gore, 4d8+24)
 
-**Details:** powerful charge (gore, 4d8+24)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

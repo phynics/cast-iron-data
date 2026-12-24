@@ -26,7 +26,7 @@ levels = [
   { class = "Skald", level = 6 },
 ]
 casting_time = "1 round"
-components = "V, S, F (a medal from a dead Hellknight or a copy a Chelish opera script, either worth at least 100 gp)"
+components = "V, S, F (a medal from a dead Hellknight or a copy of a Chelish opera script, either worth at least 100 gp)"
 range = "120 ft."
 effects = [
   { label = "Area", value = "120-ft. line, 10 ft. wide" },
@@ -41,7 +41,7 @@ title = "Spell statistics"
 School: illusion
 Level: 6: Bard, Skald
 Casting time: 1 round
-Components: V, S, F (a medal from a dead Hellknight or a copy a Chelish opera script, either worth at least 100 gp)
+Components: V, S, F (a medal from a dead Hellknight or a copy of a Chelish opera script, either worth at least 100 gp)
 Range: 120 ft.
 Duration: instantaneous
 Saving throw: Reflex half

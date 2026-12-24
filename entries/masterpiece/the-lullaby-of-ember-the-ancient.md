@@ -18,26 +18,15 @@ group = "bardic-masterpiece"
 
 You can put powerful creatures to sleep with the power of your song.
 
-**Prerequisites**
+**Prerequisites:** Perform (sing) 7 ranks
 
-**Details:** Perform (sing) 7 ranks
+**Cost:** Feat or 3rd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 3rd-level bard spell known.
-
-**Effect**
-
-**Details:** When you activate this soothing performance, one target within close range falls asleep
+**Effect:** When you activate this soothing performance, one target within close range falls asleep
 as if affected by [deep slumber](ref/spell/deep-slumber) as long as you maintain the performance.
 Unlike the spell (which affects weaker creatures first), this masterpiece targets a specific
 creature of your choice. Although this lullaby does have words, it is not a language-dependent
 effect.
 
-**Use**
-
-**Details:** 1 bardic performance round per round.
-
-**Action**
-
-**Details:** 1 round.
+**Use:** 1 bardic performance round per round.\
+**Action:** 1 round.

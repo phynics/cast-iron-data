@@ -26,7 +26,7 @@ CR: 17
 XP: 102,400
 Alignment and area: CE belligerent elusive free-roaming increased area persistent tenacious haunt (entire structure, up to a 170-ft. radius)
 Caster Level: 17th
-Notice: Perception DC 10 (to notice all of the dungeon's furniture and trapings approaching)
+Notice: Perception DC 10 (to notice all of the dungeon's furniture and trappings approaching)
 hp: 229
 Trigger: proximity
 Reset: 1 day

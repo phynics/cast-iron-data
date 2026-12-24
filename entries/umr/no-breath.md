@@ -19,10 +19,6 @@ kind = "none"
 The monster does not breathe and is immune to effects that require breathing (such as inhaled
 poison). This does not give it immunity to cloud or gas attacks that do not require breathing.
 
-**Format**
+**Format:** no breath
 
-**Details:** no breath
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

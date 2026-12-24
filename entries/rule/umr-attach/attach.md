@@ -20,10 +20,6 @@ The creature latches on when it hits with the listed attack. The creature is gra
 target is not. The target can attack or grapple the creature as normal, or it can break the
 attachment with a successful grapple or Escape Artist check.
 
-**Format**
+**Format:** attach
 
-**Details:** attach
-
-**Location**
-
-**Details:** individual attacks
+**Location:** individual attacks

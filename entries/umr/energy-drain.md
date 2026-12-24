@@ -30,10 +30,6 @@ descriptive text). On a success, the negative level goes away with no harm to th
 failure, the negative level becomes permanent. A separate saving throw is required for each negative
 level.
 
-**Format**
+**Format:** energy drain (2 levels, DC 18)
 
-**Details:** energy drain (2 levels, DC 18)
-
-**Location**
-
-**Details:** Special Attacks and individual attacks
+**Location:** Special Attacks and individual attacks

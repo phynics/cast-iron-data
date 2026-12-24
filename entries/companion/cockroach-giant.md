@@ -27,7 +27,7 @@ dark places and seem to have no opposition to crawling through filth.
 
 ::: statblock
 Size: Small
-Speed: 30 ft., climb 30 ft., fly 20 ft. (poor)
+Speed: 30 ft., climb 20 ft., fly 20 ft. (poor)
 AC: +1 natural armor
 Attack: bite (1d4)
 Ability Scores: Str 9, Dex 10, Con 17, Int -, Wis 11, Cha 2
@@ -39,7 +39,7 @@ Bonus Feat(s): [Endurance](ref/feat/endurance)
 ### 4th-Level Advancement
 
 ::: statblock
-Speed: 30 ft. climb 30 ft., fly 30 ft. (poor)
+Speed: 30 ft., climb 30 ft., fly 40 ft. (poor)
 AC: +2 natural armor
 Ability Scores: Str +2, Dex +2, Con +2
 Bonus Feat(s): [Diehard](ref/feat/diehard)

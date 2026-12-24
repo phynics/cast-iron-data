@@ -18,7 +18,7 @@ kind = "none"
 **Casting Time** 10 minutes per 10-ft.-cube affected by the ritual (minimum of 50 minutes)\
 **Components** V, S, M (materials worth 500 gp per 10-ft.-cube of the ritual's area), SC (up to 8)\
 **Skill Checks** Knowledge (planes or religion) DC 35, 2 successes; Spellcraft DC 35, 3 successes\
-**Range** lose\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Area** one 10-ft. cube/2 character levels of the primary caster (S)\
 **Duration** 24 hours\
 **Saving Throw** none; **SR** no\

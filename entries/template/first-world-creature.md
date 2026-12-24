@@ -20,8 +20,6 @@ kind = "none"
 
 **Simple:** present
 
-**Summonable:** present
-
 Creatures with the First World template live on the First World, and can be summoned using spells
 such as [summon monster](ref/spell/summon-monster),
 [summon nature's ally](ref/spell/summon-natures-ally), and [planar ally](ref/spell/planar-ally). A

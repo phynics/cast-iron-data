@@ -22,10 +22,6 @@ the captain's Profession (sailor) check, whichever is higher. For each size cate
 larger than the creature attempting to capsize it, the creature attempting to capsize the ship takes
 a cumulative -10 penalty on its combat maneuver check.
 
-**Format**
+**Format:** capsize
 
-**Details:** capsize
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

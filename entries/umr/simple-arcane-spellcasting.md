@@ -23,10 +23,6 @@ this total. The creature can cast each of these spells once per day. Its caster 
 its Hit Dice. It uses the higher of its Intelligence or Charisma modifiers to determine its spell
 DCs.
 
-**Format**
+**Format:** simple arcane spellcasting
 
-**Details:** simple arcane spellcasting
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

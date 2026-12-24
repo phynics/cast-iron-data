@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 Your winding, twisting dance is helpful in dodging obstacles and climbing.
 
-**Prerequisites**
+**Prerequisites:** Perform (dance) 4 ranks
 
-**Details:** Perform (dance) 4 ranks
+**Cost:** Feat or 2nd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level bard spell known.
-
-**Effect**
-
-**Details:** As ivy climbs walls and spills across even the rockiest and most uneven of terrain, so
+**Effect:** As ivy climbs walls and spills across even the rockiest and most uneven of terrain, so
 too does your dance propel you across broken stone and up walls. As long as you maintain the
 performance, whenever you move, you may move through 5 feet of
 [difficult terrain](ref/rule/terrain-and-obstacles) each round as if it were normal terrain; this
@@ -40,10 +34,5 @@ up to [half](ref/misc/fractions-and-rounding) your bard level; if these students
 Perform (dance) check, they also gain the benefits of this masterpiece as long as you maintain the
 performance.
 
-**Use**
-
-**Details:** 1 bardic performance round per round.
-
-**Action**
-
-**Details:** 1 full round.
+**Use:** 1 bardic performance round per round.\
+**Action:** 1 full round.

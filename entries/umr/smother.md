@@ -30,10 +30,6 @@ If the monster has another ability (such as [constrict](ref/umr/constrict)) that
 when it succeeds at a grapple check, it can automatically use the smother ability when it succeeds
 at the grapple check to use the other ability.
 
-**Format**
+**Format:** smother
 
-**Details:** smother
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

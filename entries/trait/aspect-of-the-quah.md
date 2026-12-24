@@ -26,25 +26,26 @@ replaces one of the _animal aspects_ granted to you by the _animal focus_ featur
 aspect listed for that clan, and you lose access to the animal aspect listed. Once made, this choice
 cannot be changed.
 
-**Frog Aspect:** The creature gains a +4 competence bonus on [Acrobatics](ref/skill/acrobatics)
-checks to avoid falling and on Constitution checks to avoid drowning. This bonus increases to +4 at
+**Cliff (Shadde-Quah, Frog):** The creature gains a +4 competence bonus on
+[Acrobatics](ref/skill/acrobatics) checks to avoid falling and on Constitution checks to avoid
+drowning. This bonus increases to +4 at 8th level and +6 at 15th level.
+
+**Emberstorm (Sklar-Quah, Bear):** The creature gains fire [resistance](ref/umr/resistance) 5. This
+increases to fire resistance 10 at 8th level and fire resistance 15 at 15th level.
+
+**Horse (Shriikirri-Quah, Owl):** The creature gains a +4 competence bonus on [Ride](ref/skill/ride)
+checks. This bonus increases to +6 at 8th level and +8 at 15th level.
+
+**Star (Lyrune-Quah, Falcon):** The creature gains [low-light vision](ref/rule/low-light-vision) and
+a +2 competence bonus on [Perception](ref/skill/perception) checks. This bonus increases to +4 at
 8th level and +6 at 15th level.
 
-**Bear Aspect:** The creature gains fire [resistance](ref/umr/resistance) 5. This increases to fire
-resistance 10 at 8th level and fire resistance 15 at 15th level.
+**Storm (Tamiir-Quah, Snake):** The creature gains a +4 bonus on saving throws against cold dangers,
+disease, heat dangers, starvation, and thirst. This bonus increases to +6 at 8th level and +8 at
+15th level.
 
-**Owl Aspect:** The creature gains a +4 competence bonus on [Ride](ref/skill/ride) checks. This
-bonus increases to +6 at 8th level and +8 at 15th level.
+**Storm Roc (Shundar-Quah, Mouse):** The creature gains a +2 enhancement bonus to Charisma. This
+bonus increases to +4 at 8th level and +6 at 15th level.
 
-**Falcon Aspect:** The creature gains [low-light vision](ref/rule/low-light-vision) and a +2
-competence bonus on [Perception](ref/skill/perception) checks. This bonus increases to +4 at 8th
-level and +6 at 15th level.
-
-**Snake Aspect:** The creature gains a +4 bonus on saving throws against cold dangers, disease, heat
-dangers, starvation, and thirst. This bonus increases to +6 at 8th level and +8 at 15th level.
-
-**Mouse Aspect:** The creature gains a +2 enhancement bonus to Charisma. This bonus increases to +4
-at 8th level and +6 at 15th level.
-
-**Wolf Aspect:** The creature gains +2 bonus on saving throws against fear effects and
-mind-affecting effects. This bonus increases to +4 at 8th level and +6 at 15th level.
+**Will-o'-Wisp (Skoan-Quah, Wolf):** The creature gains +2 bonus on saving throws against fear
+effects and mind-affecting effects. This bonus increases to +4 at 8th level and +6 at 15th level.

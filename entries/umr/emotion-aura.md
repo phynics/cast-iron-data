@@ -26,10 +26,6 @@ the emotion or fear descriptor on targets inside this aura must succeed at this 
 fails to affect targets within the aura (although others outside the area are affected as normal).
 Creatures with this ability are immune to its effects and can cast spells normally.
 
-**Format**
+**Format:** emotion (DC 17)
 
-**Details:** emotion (DC 17)
-
-**Location**
-
-**Details:** Aura
+**Location:** Aura

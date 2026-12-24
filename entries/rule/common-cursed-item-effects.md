@@ -59,8 +59,8 @@ roll on the following table.
 |d%|Situation|
 | --- | --- |
 |01-03|Temperature below freezing|
-|04-06|Temperature above freezing|
-|07-10|During the day|
+|04-05|Temperature above freezing|
+|06-10|During the day|
 |11-15|During the night|
 |16-20|In direct sunlight|
 |21-25|Out of direct sunlight|

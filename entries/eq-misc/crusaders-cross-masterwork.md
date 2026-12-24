@@ -13,14 +13,14 @@ page = "18"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "PFS Legal 50 gp"
+price = "50 gp"
 weight = "-"
 +++
 
-## Crusader's cross (standard)
+## Crusader's cross (masterwork)
 
 ::: statblock
-Price: PFS Legal 50 gp
+Price: 50 gp
 Weight: -
 :::
 

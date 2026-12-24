@@ -56,7 +56,7 @@ give a creature the appropriate skills for any unusual movement methods.
 |d8|4.5|
 |d10|5.5|
 |d12|6.5|
-|d12|10.5|
+|d20|10.5|
 
 \* Always round down after multiplying. For example, treat the average of 1d4 as 2, and the average
 of 2d4 as 5.
@@ -91,7 +91,7 @@ of 2d4 as 5.
 |24|+24|+18|+12|+14|+8|12|
 |25|+25|+18|+12|+14|+8|13|
 |26|+26|+19|+13|+15|+8|13|
-|27|+27|+19|+13|+15|+9|14|
-|28|+28|+20|+14|+16|+9|14|
+|27|+27|+20|+13|+15|+9|14|
+|28|+28|+21|+14|+16|+9|14|
 |29|+29|+21|+14|+16|+9|15|
 |30|+30|+22|+15|+17|+10|15|

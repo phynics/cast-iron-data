@@ -21,10 +21,6 @@ dealing bludgeoning damage in addition to any other effects caused by a successf
 additional damage. The amount of damage is given in the creature's entry and is typically equal to
 the amount of damage caused by the creature's melee attack.
 
-**Format**
+**Format:** constrict (1d8+6)
 
-**Details:** constrict (1d8+6)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

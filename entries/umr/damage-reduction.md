@@ -54,10 +54,6 @@ A few other creatures require combinations of different types of attacks to over
 reduction. A weapon must be of both types to overcome this kind of damage reduction. A weapon that
 is only one type is still subject to damage reduction.
 
-**Format**
+**Format:** DR 5/silver
 
-**Details:** DR 5/silver
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

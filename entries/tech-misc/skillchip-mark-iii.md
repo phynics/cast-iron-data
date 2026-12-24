@@ -18,7 +18,7 @@ weight = "— (all)"
 slot = "skillslot"
 +++
 
-## Skillchip (mark I)
+## Skillchip (mark III)
 
 ::: statblock
 Price: 3,600 gp

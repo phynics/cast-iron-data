@@ -162,7 +162,7 @@ A stat appears in the typed front matter (search and filters read it) and in the
  :::
 ```
 
-`check` prints a drift warning with both line numbers if you change only one.
+`check` fails and prints both line numbers if you change only one.
 
 ### Add an entry
 

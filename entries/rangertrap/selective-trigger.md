@@ -17,13 +17,9 @@ group = "ranger-trap"
 
 ### Selective Trigger (Ex or Su)
 
-**Modification:**
-
-**Details:** The ranger adds a race, type, alignment, or minimum weight restriction to the trap's
-trigger.
+**Modification:** The ranger adds a race, type, alignment, or minimum weight restriction to the
+trap's trigger.
 
 If this is an extraordinary trap, the ranger can choose only the minimum weight restriction.
 
-**Magical Component:**
-
-**Details:** _Potion of [identify](ref/spell/identify)_
+**Magical Component:** _Potion of [identify](ref/spell/identify)_

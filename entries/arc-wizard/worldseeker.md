@@ -79,7 +79,7 @@ spell for _[planar ally](ref/spell/planar-ally)_, and a 8th level spell for
 _[greater planar ally](ref/spell/planar-ally-greater)_).
 
 The first time each day she casts one of these three spells, the worldseeker reduces the gp value of
-the material component cost by an amount equal to her caster level � 100 (to a minimum cost of 0
+the material component cost by an amount equal to her caster level × 100 (to a minimum cost of 0
 gp).
 
 This alters arcane bond and replaces the bonus feat gained at 5th level.

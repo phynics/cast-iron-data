@@ -3,16 +3,13 @@ id = "ref/spell/neutralize-poison"
 kind = "spell"
 title = "Neutralize Poison"
 aon = "SpellDisplay.aspx?ItemName=Neutralize%20Poison"
-source_ids = ["core-rulebook", "dirty-tactics-toolbox"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "neutralize_poison", path = "json/spells7.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "316"
-[[sources]]
-publication = "dirty-tactics-toolbox"
-page = "28"
 
 [fields]
 kind = "spell"

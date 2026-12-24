@@ -25,10 +25,6 @@ effects, a paralysis effect does not allow a new save each round. A winged creat
 air at the time that it is paralyzed cannot flap its wings and falls. A swimmer can't swim and may
 drown. The duration of the paralysis varies and is included in the creature's description.
 
-**Format**
+**Format:** paralysis (1d4 rounds, DC 18)
 
-**Details:** paralysis (1d4 rounds, DC 18)
-
-**Location**
-
-**Details:** Special Attacks and individual attacks
+**Location:** Special Attacks and individual attacks

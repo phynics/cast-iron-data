@@ -21,10 +21,6 @@ turn, it can expend one use of mythic power to take an additional standard actio
 This additional standard action can't be used to cast a spell. It can't gain an extra action in this
 way more than once per round.
 
-**Format**
+**Format:** amazing initiative
 
-**Details:** amazing initiative
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

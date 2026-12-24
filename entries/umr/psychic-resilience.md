@@ -19,10 +19,6 @@ kind = "none"
 Creatures with this ability are resistant to the effects of many psychic spells. They gain a +4
 bonus on saving throws against all psychic spells.
 
-**Format**
+**Format:** +4 vs. psychic spells
 
-**Details:** +4 vs. psychic spells
-
-**Location**
-
-**Details:** After saves and in Defensive Abilities
+**Location:** After saves and in Defensive Abilities

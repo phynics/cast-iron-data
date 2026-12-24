@@ -41,5 +41,5 @@ since throwing it, the weapon drops to the ground in the square from which it wa
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [telekinesis](ref/spell/telekinesis)
-Cost: -
+Cost: +1 bonus
 :::

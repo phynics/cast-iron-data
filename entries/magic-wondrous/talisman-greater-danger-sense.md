@@ -23,7 +23,7 @@ aura = "faint divination"
 caster_level = "5th"
 +++
 
-## Talisman (Lesser)
+## Talisman (Greater, Danger Sense)
 
 ::: statblock
 Aura: faint divination

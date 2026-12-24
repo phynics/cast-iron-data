@@ -88,4 +88,4 @@ every chief wants a potential usurper hanging around, and even those tribes who 
 make use of their "blessed" members may subject them to a battery of dangerous tests in order to
 ascertain what powers these individuals might possess.
 
-Full statistics for kobolds can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for kobolds can be found in their _Bestiary_ entry.

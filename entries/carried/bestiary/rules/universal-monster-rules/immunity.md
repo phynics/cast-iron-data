@@ -14,7 +14,7 @@ kind = "none"
 +++
 
 ::: statblock
-Ability Type: Supernatural
+Ability Type: Extraordinary or Supernatural
 :::
 
 A creature with immunities takes no damage from listed sources. Immunities can also apply to
@@ -24,4 +24,4 @@ triggered due to an immune effect.
 
 ## Format {#format}
 
-:** Immune** acid, fire, paralysis; _Location_: Defensive Abilities.
+**Immune** acid, fire, paralysis; _Location_: Defensive Abilities.

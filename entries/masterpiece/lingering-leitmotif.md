@@ -19,27 +19,16 @@ group = "bardic-masterpiece"
 Your clever turn of words or catchy musical jingle sticks in people's heads long after they have
 heard it.
 
-**Prerequisites**
+**Prerequisites:** Perform (sing) or Perform (oratory) 4 ranks
 
-**Details:** Perform (sing) or Perform (oratory) 4 ranks
+**Cost:** Feat or 2nd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level bard spell known.
-
-**Effect**
-
-**Details:** You sing or chant simple phrases or a distinctive series of notes that you associate
+**Effect:** You sing or chant simple phrases or a distinctive series of notes that you associate
 with a specific trade good or service. While you perform these jingles, allies within 30 feet are
 affected by this performance's effects and are treated as being affected by your
 [inspire competence](ref/performance/inspire-competence) bardic performance. Furthermore, if an
 affected creature purchases the associated good or service, that creature immediately gains a number
 of [temporary hit points](ref/rule/temporary-hit-points) equal to half your bard level.
 
-**Use**
-
-**Details:** 3 bardic performance rounds, plus 1 round per additional person affected.
-
-**Action**
-
-**Details:** 1 standard action.
+**Use:** 3 bardic performance rounds, plus 1 round per additional person affected.\
+**Action:** 1 standard action.

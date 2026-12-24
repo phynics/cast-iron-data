@@ -15,37 +15,21 @@ kind = "class_option"
 group = "hellknight-order"
 +++
 
-**Symbol**
+**Symbol:** Crenellated skull
 
-**Details:** Crenellated skull
+**Headquarters:** The Gnashing Wall, south of Khari
 
-**Headquarters**
+**Leader:** Master of Blades Atlan Essebar (LN male human fighter 8/Hellknight 5)
 
-**Details:** The Gnashing Wall, south of Khari
+**Members:** Chelaxians born in Rahadoum, soldiers
 
-**Leader**
+**Armor Features:** Angular mantle, cylindrical, castle-like helm
 
-**Details:** Master of Blades Atlan Essebar (LN male human fighter 8/Hellknight 5)
+**Favored Weapon:** [Lucerne hammer](ref/eq-weapon/lucerne-hammer)
 
-**Members**
+**Reckoning:** Repeatedly strike bricks or stone
 
-**Details:** Chelaxians born in Rahadoum, soldiers
-
-**Armor Features**
-
-**Details:** Angular mantle, cylindrical, castle-like helm
-
-**Favored Weapon**
-
-**Details:** [Lucerne hammer](ref/eq-weapon/lucerne-hammer)
-
-**Reckoning**
-
-**Details:** Repeatedly strike bricks or stone
-
-**Analagous Order**
-
-**Details:** [Order of the Rack](ref/hkorder/order-of-the-rack)
+**Analagous Order:** [Order of the Rack](ref/hkorder/order-of-the-rack)
 
 During the Chelish civil war, border troops were withdrawn to defend the warring heartlands. Rather
 than let the southern edge of Cheliax fall to Rahadoumi, 300 Hellknights of the Chain took over the

@@ -20,7 +20,7 @@ kind = "none"
 (a set of 43 holy symbols belonging to at least 10 different deities), SC (up to 8)\
 **Skill Checks** Intimidate DC 34, 2 successes; Knowledge (local) DC 34, 3 successes; Sense Motive
 DC 34, 1 success\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Target** one animal companion, eidolon, kami ward, or phantom (see text)\
 **Duration** permanent\
 **Saving Throw** Will negates, see text; **SR** no\

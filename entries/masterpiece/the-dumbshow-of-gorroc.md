@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 Your acting conjures hellfire and salt to destroy plants.
 
-**Prerequisites**
+**Prerequisites:** Perform (act) or Perform (comedy) 6 ranks
 
-**Details:** Perform (act) or Perform (comedy) 6 ranks
+**Cost:** Feat or 2nd-level spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level spell known.
-
-**Effect**
-
-**Details:** This pantomime tells the tale of Gorroc, a foolish farmer who failed to control the
+**Effect:** This pantomime tells the tale of Gorroc, a foolish farmer who failed to control the
 weeds that grew so quickly upon his land. In desperation, Gorroc bargained with a devil, who blasted
 the earth with salt and withering heat, leaving the fertile land desolate for a century.
 
@@ -38,10 +32,5 @@ level (maximum 10d6); half this damage is fire damage, half is piercing damage. 
 reduces the damage by half. Creatures other than plants or oozes take half damage, or no damage on a
 successful save.
 
-**Use**
-
-**Details:** 2 bardic performance rounds.
-
-**Action**
-
-**Details:** 1 full round.
+**Use:** 2 bardic performance rounds.\
+**Action:** 1 full round.

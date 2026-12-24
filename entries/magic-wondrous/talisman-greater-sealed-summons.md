@@ -23,7 +23,7 @@ aura = "faint abjuration"
 caster_level = "1st"
 +++
 
-## Talisman (Lesser)
+## Talisman (Greater, Sealed Summons)
 
 ::: statblock
 Aura: faint abjuration

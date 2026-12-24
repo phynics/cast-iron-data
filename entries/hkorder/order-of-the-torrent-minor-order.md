@@ -18,37 +18,21 @@ kind = "class_option"
 group = "hellknight-order"
 +++
 
-**Symbol**
+**Symbol:** Twisted, armored eel
 
-**Details:** Twisted, armored eel
+**Headquarters:** Citadel Vaull, Kintargo
 
-**Headquarters**
+**Leader:** Lictor Octavio Sabinus (LG male human fighter 5/Hellknight 3)
 
-**Details:** Citadel Vaull, Kintargo
+**Members:** Constables, detectives, negotiators
 
-**Leader**
+**Armor Features:** Aquatic themes with fin-shaped flourishes
 
-**Details:** Lictor Octavio Sabinus (LG male human fighter 5/Hellknight 3)
+**Favored Weapon:** [Halberd](ref/eq-weapon/halberd) or [longbow](ref/eq-weapon/longbow)
 
-**Members**
+**Reckoning:** Suffer simulated drowning or extreme holding of the breath
 
-**Details:** Constables, detectives, negotiators
-
-**Armor Features**
-
-**Details:** Aquatic themes with fin-shaped flourishes
-
-**Favored Weapon**
-
-**Details:** [Halberd](ref/eq-weapon/halberd) or [longbow](ref/eq-weapon/longbow)
-
-**Reckoning**
-
-**Details:** Suffer simulated drowning or extreme holding of the breath
-
-**Analagous Order**
-
-**Details:** [Order of the Scourge](ref/hkorder/order-of-the-scourge)
+**Analagous Order:** [Order of the Scourge](ref/hkorder/order-of-the-scourge)
 
 The Hellknights of the Order of the Torrent were mandated in the wake of the Chelish Civil War after
 the order's founder, Reya Naulvaneti, rescued the abducted son of Kintargo's then lord-mayor. In

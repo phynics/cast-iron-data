@@ -35,10 +35,6 @@ the creature that created it and DR 5/-.
 A creature can move across its own web at its climb speed and can pinpoint the location of any
 creature touching its web.
 
-**Format**
+**Format:** web (+8 ranged, DC 16, 5 hp)
 
-**Details:** web (+8 ranged, DC 16, 5 hp)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

@@ -23,10 +23,6 @@ gain more than this amount. The monster automatically has the [surge](ref/umr/su
 use this mythic power to activate it. It may have other abilities that rely on mythic power. (See
 the [Mythic Rules](ref/rule/mythic-rules) for more information.)
 
-**Format**
+**Format:** mythic power (3/day, surge +1d6)
 
-**Details:** mythic power (3/day, surge +1d6)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

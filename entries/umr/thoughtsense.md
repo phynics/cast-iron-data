@@ -23,10 +23,6 @@ range (usually 60 feet). This ability functions similarly to
 distinguish between sentient (Intelligence 3 or greater) and nonsentient (Intelligence 1-2)
 creatures, but otherwise provides no information about the creatures it detects.
 
-**Format**
+**Format:** thoughtsense 60 ft.
 
-**Details:** thoughtsense 60 ft.
-
-**Location**
-
-**Details:** Senses
+**Location:** Senses

@@ -20,10 +20,6 @@ The monster can see through thick plant matter as though it were transparent, us
 of 60 feet. Greenery, leaves, undergrowth, and vines offer no concealment to the monster's sight,
 though solid wood still blocks its line of sight.
 
-**Format**
+**Format:** greensight 60 ft.
 
-**Details:** greensight 60 ft.
-
-**Location**
-
-**Details:** Senses
+**Location:** Senses

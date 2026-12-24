@@ -22,4 +22,4 @@ _[daylight](ref/spell/daylight)_ spell.
 
 ## Format {#format}
 
-:** Weaknesses** light sensitivity; _Location_: Weaknesses.
+**Weaknesses** light sensitivity; _Location_: Weaknesses.

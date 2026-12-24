@@ -18,10 +18,6 @@ kind = "none"
 
 The creature never takes penalties on its attack rolls when fighting with multiple weapons.
 
-**Format**
+**Format:** multiweapon mastery
 
-**Details:** multiweapon mastery
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

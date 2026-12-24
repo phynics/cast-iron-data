@@ -45,5 +45,5 @@ successful critical hit.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor) and [fireball](ref/spell/fireball), [flame blade](ref/spell/flame-blade), or [flame strike](ref/spell/flame-strike)
-Cost: -
+Cost: +2 bonus
 :::

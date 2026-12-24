@@ -15,37 +15,21 @@ kind = "class_option"
 group = "hellknight-order"
 +++
 
-**Symbol**
+**Symbol:** Runed padlock encircled by a chain
 
-**Details:** Runed padlock encircled by a chain
+**Headquarters:** Archives of Redacted Histories, Warlock Island
 
-**Headquarters**
+**Leader:** Lictor Maritas Clandegar (LE male human fighter 9/Hellknight 6)
 
-**Details:** Archives of Redacted Histories, Warlock Island
+**Members:** Agents of House Thrune, archivists, Geryon cultists
 
-**Leader**
+**Armor Features:** Serpentine designs and tower shields
 
-**Details:** Lictor Maritas Clandegar (LE male human fighter 9/Hellknight 6)
+**Favored Weapon:** [Battleaxe](ref/eq-weapon/battleaxe)
 
-**Members**
+**Reckoning:** Ingest smoldering ashes
 
-**Details:** Agents of House Thrune, archivists, Geryon cultists
-
-**Armor Features**
-
-**Details:** Serpentine designs and tower shields
-
-**Favored Weapon**
-
-**Details:** [Battleaxe](ref/eq-weapon/battleaxe)
-
-**Reckoning**
-
-**Details:** Ingest smoldering ashes
-
-**Analagous Order**
-
-**Details:** [Order of the Pyre](ref/hkorder/order-of-the-pyre)
+**Analagous Order:** [Order of the Pyre](ref/hkorder/order-of-the-pyre)
 
 Unofficial Hellknights unsanctioned by the Council of Lictors, the Order of the Glyph was formed in
 the aftermath of the Chelish civil war by House Thrune. The order was created in order to safeguard

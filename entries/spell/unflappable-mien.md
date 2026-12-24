@@ -31,7 +31,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "10 minutes/level or until discharged; see yext"
+duration = "10 minutes/level or until discharged; see text"
 saving_throw = "see text"
 spell_resistance = "no"
 +++
@@ -43,7 +43,7 @@ Level: 3: Arcanist, Bard, Mesmerist, Occultist, Psychic, Skald, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S, F (a diamond clasp, brooch, or pin worth at least 100 gp)
 Range: personal
-Duration: 10 minutes/level or until discharged; see yext
+Duration: 10 minutes/level or until discharged; see text
 Saving throw: see text
 Spell resistance: no
 Target: you

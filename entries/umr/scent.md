@@ -36,10 +36,6 @@ number of creatures, and the age of the trail. For each hour that the trail is c
 increases by 2. Creatures tracking by scent ignore the effects of surface conditions and poor
 visibility. The ability otherwise follows the rules for the Survival skill.
 
-**Format**
+**Format:** scent
 
-**Details:** scent
-
-**Location**
-
-**Details:** Senses
+**Location:** Senses

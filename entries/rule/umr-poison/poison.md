@@ -22,14 +22,10 @@ poison is usually a Fortitude save (DC = 10 + 1/2 poisoning creature's racial HD
 Constitution modifier; the exact DC is given in the creature's descriptive text). Poisons can be
 removed through [neutralize poison](ref/spell/neutralize-poison) and similar effects.
 
-**Format**
-
-**Details:** Poison Name (Ex) Sting-injury; _save_ Fort DC 22; _frequency_ 1/round for 6 rounds;
+**Format:** Poison Name (Ex) Sting-injury; _save_ Fort DC 22; _frequency_ 1/round for 6 rounds;
 _effect_ 1d4 Con damage; _cure_ 2 consecutive saves
 
-**Location**
-
-**Details:** Special Attacks and individual attacks
+**Location:** Special Attacks and individual attacks
 
 **Poison Name (Ex)**
 

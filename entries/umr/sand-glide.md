@@ -20,10 +20,6 @@ This ability functions like the [earth elemental's](ref/monster/earth-elemental)
 ability, but works only on sand, dirt, and other fine-grained solid matter. The creature's speed
 using sand glide as the same as its base speed.
 
-**Format**
+**Format:** sand glide
 
-**Details:** sand glide
-
-**Location**
-
-**Details:** Speed
+**Location:** Speed

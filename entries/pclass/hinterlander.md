@@ -57,10 +57,10 @@ Perception (Wis), Ride (Dex), Survival (Wis), Stealth (Dex), and Swim (Str).
 |4th|+3|+1|+1|+2|Chosen kin|+1 level of existing spellcasting class|
 |5th|+3|+2|+2|+3|Master archer bonus feat|+1 level of existing spellcasting class|
 |6th|+4|+2|+2|+3|Defended hearth +2|+1 level of existing spellcasting class|
-|7th|+5|+2|+2|+4|imbue arrow|+1 level of existing spellcasting class|
+|7th|+5|+2|+2|+4|Imbue arrow|+1 level of existing spellcasting class|
 |8th|+6|+3|+3|+4|Favored enemy +4|+1 level of existing spellcasting class|
 |9th|+6|+3|+3|+5|Favored terrain (hinterland) +4|+1 level of existing spellcasting class|
-|10th|+7|+3|+3|+5|defended hearth +4, waymarker travel|+1 level of existing spellcasting class|
+|10th|+7|+3|+3|+5|Defended hearth +4, waymarker travel|+1 level of existing spellcasting class|
 
 The following are the class features of the hinterlander prestige class.
 

@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 Your carefully structured song imposes rigid order on your listeners.
 
-**Prerequisites**
+**Prerequisites:** Perform (sing) 4 ranks
 
-**Details:** Perform (sing) 4 ranks
+**Cost:** Feat or 2nd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level bard spell known.
-
-**Effect**
-
-**Details:** This song follows a set repetition of verses and refrains with a pattern of syllables
+**Effect:** This song follows a set repetition of verses and refrains with a pattern of syllables
 that remains constant from line to line. As you sing, listeners find their actions bound by your
 song's relentless order.
 
@@ -41,10 +35,5 @@ until its next turn.
 This effect lasts as long as you maintain the performance. Although this song has words, it is not
 language-dependent.
 
-**Use**
-
-**Details:** 1 bardic performance round per round.
-
-**Action**
-
-**Details:** 1 round.
+**Use:** 1 bardic performance round per round.\
+**Action:** 1 round.

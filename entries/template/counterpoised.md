@@ -18,8 +18,6 @@ kind = "none"
 
 **Challenge rating:** +0 to +1
 
-**Maybesummon:** present
-
 **Simple:** present
 
 Applying this template to a summoned creature requires the feat

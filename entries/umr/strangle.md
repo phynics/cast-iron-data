@@ -18,10 +18,6 @@ kind = "none"
 
 An opponent grappled by the creature cannot speak or cast spells with verbal components.
 
-**Format**
+**Format:** strangle
 
-**Details:** strangle
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

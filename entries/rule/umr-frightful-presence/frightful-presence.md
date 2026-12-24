@@ -27,10 +27,6 @@ opponent is shaken, or [panicked](ref/misc/panicked) if it has 4 Hit Dice or few
 succeeds at the saving throw is immune to that same creature's frightful presence for 24 hours.
 Frightful presence is a mind-affecting fear effect.
 
-**Format**
+**Format:** frightful presence (60 ft., DC 21)
 
-**Details:** frightful presence (60 ft., DC 21)
-
-**Location**
-
-**Details:** Aura
+**Location:** Aura

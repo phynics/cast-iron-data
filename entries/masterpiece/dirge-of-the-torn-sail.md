@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 Your ominous refrain warns away those who would trespass in your domain.
 
-**Prerequisites**
+**Prerequisites:** Perform (sing) or Perform (string) 7 ranks
 
-**Details:** Perform (sing) or Perform (string) 7 ranks
+**Cost:** Feat or 2nd-level spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level spell known.
-
-**Effect**
-
-**Details:** Your song warns of the terrible fate awaiting anyone entering your territory. All
+**Effect:** Your song warns of the terrible fate awaiting anyone entering your territory. All
 creatures within 30 feet who can hear your performance must succeed at a Will saving throw or be
 compelled to flee from you, as per [greater command](ref/spell/command-greater). For creatures on a
 ship, this effect means taking efforts to alter course and sail away. An affected creature continues
@@ -36,10 +30,5 @@ its efforts for as long as the performance continues, and it reacts with violenc
 attempting to prevent it from fleeing. Abilities that extend the duration of a bardic performance
 (such as [Lingering Performance](ref/feat/lingering-performance)) affect this masterpiece.
 
-**Use**
-
-**Details:** 1 bardic performance round per round.
-
-**Action**
-
-**Details:** 1 standard action.
+**Use:** 1 bardic performance round per round.\
+**Action:** 1 standard action.

@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 Your deliberate dancing causes your foes' steps to fall in time to your own.
 
-**Prerequisites**
+**Prerequisites:** Perform (dance) 10 ranks
 
-**Details:** Perform (dance) 10 ranks
+**Cost:** Feat or 4th-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 4th-level bard spell known.
-
-**Effect**
-
-**Details:** You enact a series of graceful, measured steps that your enemies cannot help but mimic.
+**Effect:** You enact a series of graceful, measured steps that your enemies cannot help but mimic.
 When you complete the performance, any foe within 60 feet that can see you is slowed (as per the
 [slow](ref/spell/slow) spell) for as long as you continue the performance. A Will saving throw
 negates this effect. Each round you continue the performance, each slowed creature within 60 feet
@@ -38,10 +32,5 @@ overtake it. This increased penalty lasts as long as you continue the performanc
 succeeds at this Will saving throw merely avoids increasing the penalty for that round; success does
 not remove the effect that slowed it.
 
-**Use**
-
-**Details:** 1 bardic performance round per round.
-
-**Action**
-
-**Details:** 1 full round.
+**Use:** 1 bardic performance round per round.\
+**Action:** 1 full round.

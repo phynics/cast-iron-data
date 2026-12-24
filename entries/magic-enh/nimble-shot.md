@@ -35,5 +35,5 @@ attacks of opportunity when fired.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bow spirit](ref/spell/bow-spirit)
-Cost: -
+Cost: +4 bonus
 :::

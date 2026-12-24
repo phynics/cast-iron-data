@@ -45,5 +45,5 @@ successful critical hit.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [acid arrow](ref/spell/acid-arrow)
-Cost: -
+Cost: +2 bonus
 :::

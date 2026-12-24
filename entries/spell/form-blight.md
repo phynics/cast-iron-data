@@ -21,7 +21,7 @@ with the intended blight whose total CR equals that of the intended blight), F (
 with various natural alchemical liquids worth 20,000 gp), SC (up to 20)\
 **Skill Checks** Knowledge (geography) DC 24 + CR (see text), 3 successes; Knowledge (nature) DC
 24 + CR (see text), 4 successes; Survival DC 24 + CR (see text), 2 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Area** 5-square-mile area of appropriate terrain; see text\
 **Duration** instantaneous\
 **Backlash** All casters take 6d6 points of damage and are exhausted.\

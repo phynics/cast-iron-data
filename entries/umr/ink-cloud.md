@@ -20,10 +20,6 @@ Some cephalopods can emit a spherical cloud of ink once per minute as a free act
 underwater. This cloud provides [total concealment](ref/rule/concealment). The radius of the ink
 cloud is included in the monster's description. The ink persists for 1 minute.
 
-**Format**
+**Format:** ink cloud (5-ft. radius)
 
-**Details:** ink cloud (5-ft. radius)
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

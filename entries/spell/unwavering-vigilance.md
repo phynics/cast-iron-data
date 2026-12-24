@@ -20,7 +20,7 @@ kind = "none"
 from golden thread and gemstones worth at least 25,000 gp), SC (at least 4 and up to 8)\
 **Skill Checks** Knowledge (local) DC 33, 3 successes; Perception DC 33, 3 successes; Sense Motive
 DC 33, 2 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Target** all casters\
 **Duration** 1 day/character level of the primary caster\
 **Saving Throw** none (harmless); **SR** no\

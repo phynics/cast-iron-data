@@ -26,10 +26,6 @@ Engulfed opponents gain the pinned condition, are in danger of suffocating, are 
 creature's body until they are no longer pinned, and may be subject to other special attacks from
 the creature. The save DC is Strength-based.
 
-**Format**
+**Format:** engulf (DC 12, 1d6 acid and paralysis)
 
-**Details:** engulf (DC 12, 1d6 acid and paralysis)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

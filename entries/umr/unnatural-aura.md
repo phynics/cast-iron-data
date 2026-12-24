@@ -19,10 +19,6 @@ kind = "none"
 Animals do not willingly approach the creature unless the animal's master succeeds at a DC 25 Handle
 Animal, Ride, or [wild empathy](ref/ability/wild-empathy) check.
 
-**Format**
+**Format:** unnatural aura (30 ft.)
 
-**Details:** unnatural aura (30 ft.)
-
-**Location**
-
-**Details:** Aura
+**Location:** Aura

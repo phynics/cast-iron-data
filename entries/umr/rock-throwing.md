@@ -23,10 +23,6 @@ the rock up to five range increments. The size of the range increment varies wit
 Damage from a thrown rock is generally twice the creature's base slam damage plus 1-1/2 times its
 Strength bonus.
 
-**Format**
+**Format:** rock throwing (120 ft.)
 
-**Details:** rock throwing (120 ft.)
-
-**Location**
-
-**Details:** Special Attacks (damage is listed in Ranged attack entry)
+**Location:** Special Attacks (damage is listed in Ranged attack entry)

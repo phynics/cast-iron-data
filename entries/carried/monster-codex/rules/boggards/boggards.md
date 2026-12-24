@@ -91,4 +91,4 @@ Metamorphosis fascinates boggards, from the development of their young to the tr
 priest-kings. Those who parley with boggards can sometimes awe the creatures with transformative
 magic.
 
-Full statistics for boggards can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for boggards can be found in their _Bestiary_ entry.

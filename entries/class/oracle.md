@@ -487,7 +487,7 @@ ability to adapt in the midst of a battle with new fighting techniques.
 
 ### Archetypes by Feature
 
-|Archetype|Bonus Spells|2nd-level Bonus Spell|4th-level Bonus Spell|6th-level Bonus Spell|8th-level Bonus Spell|10th-level Bonus Spell|12th-level Bonus Spell|14th-level Bonus Spell|16th-level Bonus Spell|18th-level Bonus Spell|Class Skills|Mystery|Mystery Skills|1st-level Revelation|1st, 3rd, or 7th-level Revelations (must pick two)|3rd-level Revelation|7th-level Revelation|11th-level Revelation|15th-level Revelation|Final Revelation|Oracle's Curse|Spellcasting|Weapon/_wbr_Armor Proficiency|
+|Archetype|Bonus Spells|2nd-level Bonus Spell|4th-level Bonus Spell|6th-level Bonus Spell|8th-level Bonus Spell|10th-level Bonus Spell|12th-level Bonus Spell|14th-level Bonus Spell|16th-level Bonus Spell|18th-level Bonus Spell|Class Skills|Mystery|Mystery Skills|1st-level Revelation|1st, 3rd, or 7th-level Revelations (must pick two)|3rd-level Revelation|7th-level Revelation|11th-level Revelation|15th-level Revelation|Final Revelation|Oracle's Curse|Spellcasting|Weapon/Armor Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Ancient Lorekeeper](ref/arc-oracle/ancient-lorekeeper)|||X|X|X|X|X|X|X|X|||X|||||||||||
 |[Black-Blooded Oracle](ref/arc-oracle/black-blooded-oracle)|||||||||||||||||||||X|||

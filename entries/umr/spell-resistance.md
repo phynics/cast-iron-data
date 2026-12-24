@@ -22,10 +22,6 @@ spell or spell-like ability works against a creature with spell resistance, the 
 a caster level check (1d20 + caster level). If the result equals or exceeds the creature's spell
 resistance, the spell works normally, although the creature is still allowed a saving throw.
 
-**Format**
+**Format:** SR 18
 
-**Details:** SR 18
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

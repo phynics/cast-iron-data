@@ -22,10 +22,6 @@ Alternatively, the creature can use this ability to apply a +20 circumstance bon
 score for a number of hours equal to its mythic rank for the purpose of determining its carrying
 capacity.
 
-**Format**
+**Format:** display of strength
 
-**Details:** display of strength
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

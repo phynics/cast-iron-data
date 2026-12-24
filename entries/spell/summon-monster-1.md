@@ -168,14 +168,14 @@ alignment.
 |6|Shadow demon|Chaotic, Evil|
 |6|Succubus (demon)|Chaotic, Evil|
 |6|Triceratops (dinosaur)\*|-|
-|7|Bebelith|Chaotic, Evil|
+|7|Bebilith|Chaotic, Evil|
 |7|Bone devil|Evil, Lawful|
 |7|Brachiosaurus (dinosaur)\*|-|
 |7|Dire crocodile\*|-|
 |7|Dire shark\*|-|
 |7|Elemental (greater)|Elemental|
 |7|Giant squid\*|-|
-|7|Mastadon (elephant)\*|-|
+|7|Mastodon (elephant)\*|-|
 |7|Roc\*|-|
 |7|Tyrannosaurus (dinosaur)\*|-|
 |7|Vrock (demon)|Chaotic, Evil|

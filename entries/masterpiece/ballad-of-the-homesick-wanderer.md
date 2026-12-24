@@ -18,18 +18,12 @@ This poem of sadness and longing was developed by a Riftwarden bard seeking a wa
 creatures without violence. Its otherworldly lyrics drive outsiders to return to their planes of
 origin.
 
-**Prerequisites**
+**Prerequisites:** Perform (oratory) or Perform (sing) 5 ranks; ability to speak Abyssal, Aquan,
+Auran, Celestial, Ignan, Infernal, or Terran
 
-**Details:** Perform (oratory) or Perform (sing) 5 ranks; ability to speak Abyssal, Aquan, Auran,
-Celestial, Ignan, Infernal, or Terran
+**Cost:** Feat or 2nd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level bard spell known.
-
-**Effect**
-
-**Details:** This mournful poem beckons outsiders back to the plane on which they were spawned,
+**Effect:** This mournful poem beckons outsiders back to the plane on which they were spawned,
 making them pine for their true home. Any summoned non-native outsiders who can hear this
 performance must each succeed at a Will save or feel compelled to return to their home plane. If an
 outsider fails its save, each round of the performance expends 2 rounds of the remaining duration of
@@ -39,10 +33,5 @@ masterpiece take a -2 penalty on attack rolls, skill checks, and saving throws f
 duration. If the performer can't speak the native tongue of the outsider's home plane, the outsider
 gains a +4 bonus on its Will save against this effect.
 
-**Use**
-
-**Details:** 1 bardic performance round per round.
-
-**Action**
-
-**Details:** 1 full round.
+**Use:** 1 bardic performance round per round.\
+**Action:** 1 full round.

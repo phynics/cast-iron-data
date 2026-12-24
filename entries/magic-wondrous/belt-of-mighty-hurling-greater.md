@@ -20,7 +20,7 @@ aura = "moderate transmutation"
 caster_level = "12th"
 +++
 
-## Belt of Mighty Hurling (Lesser)
+## Belt of Mighty Hurling (Greater)
 
 ::: statblock
 Aura: moderate transmutation

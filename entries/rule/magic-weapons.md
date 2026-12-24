@@ -96,7 +96,7 @@ that something (a design, inscription, or the like) provides a clue to the weapo
 |-|-|-|+9^[2](ref/rule/magic-weapons#footnote-2)^|162,000 gp|
 |-|-|-|+10^[2](ref/rule/magic-weapons#footnote-2)^|200,000 gp|
 |86-90|63-68|50-63|Specific weapon (below)|-|
-|92-100|69-100|64-100|Special ability (below) and roll again|-|
+|91-100|69-100|64-100|Special ability (below) and roll again|-|
 
 _Also see: [Random Weapons (Gamemastery)](ref/rule/random-weapons)_
 

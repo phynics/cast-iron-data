@@ -37,5 +37,5 @@ attack it made.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [ricochet shot](ref/spell/ricochet-shot)
-Cost: -
+Cost: +4 bonus
 :::

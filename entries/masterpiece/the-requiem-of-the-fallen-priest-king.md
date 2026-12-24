@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 Your performance reveals ways to cheat time itself.
 
-**Prerequisites**
+**Prerequisites:** Perform (oratory) 10 ranks or Perform (sing) 10 ranks
 
-**Details:** Perform (oratory) 10 ranks or Perform (sing) 10 ranks
+**Cost:** Feat or 3rd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 3rd-level bard spell known.
-
-**Effect**
-
-**Details:** This piece tells the story of a mighty priest-king who seemed to defy time by snatching
+**Effect:** This piece tells the story of a mighty priest-king who seemed to defy time by snatching
 near-victory from an overwhelming number of enemies. When you complete the performance, you gain the
 ability to accelerate time once, which must be used in the next 10 minutes.
 
@@ -47,10 +41,5 @@ performance for each ally other than yourself whom you want to gain the ability 
 (for example, affecting yourself and five others requires expending 10 rounds of bardic
 performance). This is a language-dependent effect.
 
-**Use**
-
-**Details:** 5 bardic performance rounds, +1 round per additional person affected.
-
-**Action**
-
-**Details:** 1 minute.
+**Use:** 5 bardic performance rounds, +1 round per additional person affected.\
+**Action:** 1 minute.

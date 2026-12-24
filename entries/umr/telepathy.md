@@ -22,10 +22,6 @@ multiple creatures at once telepathically, although maintaining a telepathic con
 than one creature at a time is just as difficult as simultaneously speaking and listening to
 multiple people at the same time.
 
-**Format**
+**Format:** telepathy 100 ft.
 
-**Details:** telepathy 100 ft.
-
-**Location**
-
-**Details:** Languages
+**Location:** Languages

@@ -23,8 +23,8 @@ whether the conclusion you drew is true or false.
 |Unfamiliar Message|Society DC|
 | --- | --- |
 |Simple message|20|
-|Standard text|20|
-|Intricate, exotic, or very old writing|20|
+|Standard text|25|
+|Intricate, exotic, or very old writing|30|
 
 **Action:** 1 minute per page.
 

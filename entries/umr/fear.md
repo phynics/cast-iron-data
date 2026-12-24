@@ -28,10 +28,6 @@ allows a saving throw, it is a Will save (DC = 10 + 1/2 the fearsome creature's 
 creature's Charisma modifier; the exact DC is given in the creature's descriptive text). All fear
 attacks are mind-affecting fear effects.
 
-**Format**
+**Format:** fear aura (30 ft., DC 17) or fear cone (50 ft., DC 19)
 
-**Details:** fear aura (30 ft., DC 17) or fear cone (50 ft., DC 19)
-
-**Location**
-
-**Details:** Aura or Special Attacks
+**Location:** Aura or Special Attacks

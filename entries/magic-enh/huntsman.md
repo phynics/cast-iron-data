@@ -40,5 +40,5 @@ tracked with Survival in the past day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [detect animals or plants](ref/spell/detect-animals-or-plants)
-Cost: -
+Cost: +1 bonus
 :::

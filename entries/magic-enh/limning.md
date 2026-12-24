@@ -42,5 +42,5 @@ darkness or fog.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [faerie fire](ref/spell/faerie-fire)
-Cost: -
+Cost: +1 bonus
 :::

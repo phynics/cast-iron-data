@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Blightburn Trap (Ex)
 
-**Effect:**
-
-**Details:** This trap strikes the target with a small shard of
+**Effect:** This trap strikes the target with a small shard of
 [blightburn](ref/eq-material/blightburn), dealing 2d6 points of fire damage, 1d3 points of
 [Constitution damage](ref/rule/ability-damage-drain), and 1d3 points of Charisma damage. A
 successful Fortitude save negates the ability damage and halves the fire damage.

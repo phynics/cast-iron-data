@@ -62,4 +62,4 @@ hunger for long stretches of time until a shipwreck provides them with a gloriou
 Lacedons are also more mobile than other ghouls. If they catch the taste of humanoid blood carried
 by the currents, they can trace it for miles back to the source.
 
-Full statistics for ghouls can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for ghouls can be found in their _Bestiary_ entry.

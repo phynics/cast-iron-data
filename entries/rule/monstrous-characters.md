@@ -32,5 +32,3 @@ start at higher level, so that their total HD match the highest HD held by a non
 the party.
 
 ### Alternative Races
-
-A list of playable races can be found here.

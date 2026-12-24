@@ -23,7 +23,7 @@ aura = "moderate conjuration"
 caster_level = "7th"
 +++
 
-## Talisman (Lesser)
+## Talisman (Greater, Healing Power)
 
 ::: statblock
 Aura: moderate conjuration

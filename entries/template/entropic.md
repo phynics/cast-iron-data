@@ -20,8 +20,6 @@ kind = "none"
 
 **Simple:** present
 
-**Summonable:** present
-
 Creatures with the entropic template live in planes where chaos is paramount. They can be summoned
 using spells such as [summon monster](ref/spell/summon-monster) and
 [planar ally](ref/spell/planar-ally). An entropic creature's CR increases by +1 only if the base

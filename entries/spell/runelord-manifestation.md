@@ -2,12 +2,12 @@
 id = "ref/spell/runelord-manifestation"
 kind = "rule"
 title = "Runelord Manifestation"
-source_ids = ["pathfinder-135-runeplague"]
+source_ids = ["pathfinder-136-temple-of-the-peacock-spirit"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "runelord_manifestation", path = "json/occult_rituals.json" },
 ]
 [[sources]]
-publication = "pathfinder-135-runeplague"
+publication = "pathfinder-136-temple-of-the-peacock-spirit"
 page = "77"
 
 [fields]
