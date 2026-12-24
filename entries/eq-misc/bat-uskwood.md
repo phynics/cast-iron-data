@@ -16,15 +16,15 @@ page = "15"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "5 gp, 50 gp (Uskwood)"
-weight = "1 lb., 2 lbs. (Uskwood)"
+price = "50 gp"
+weight = "2 lbs."
 +++
 
 ## Bat
 
 ::: statblock
-Price: 5 gp, 50 gp (Uskwood)
-Weight: 1 lb., 2 lbs. (Uskwood)
+Price: 50 gp
+Weight: 2 lbs.
 :::
 
 These Diminutive rodents are nocturnal fliers that eat insects and fruit. They rely primarily on

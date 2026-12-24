@@ -13,14 +13,14 @@ page = "209"
 [fields]
 kind = "item"
 category = "Weapons"
-price = "1.25 gp, 25 gp"
+price = "25 gp"
 weight = "-"
 +++
 
 ## Dust knuckles
 
 ::: statblock
-Price: 1.25 gp, 25 gp
+Price: 25 gp
 Weight: -
 :::
 

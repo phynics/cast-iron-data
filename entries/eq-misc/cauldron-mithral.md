@@ -13,15 +13,15 @@ page = "56"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 gp, 2,501 gp (mithral)"
-weight = "5 lbs., 2-1/2 lbs. (mithral)"
+price = "2,501 gp"
+weight = "2-1/2 lbs."
 +++
 
 ## Cauldron
 
 ::: statblock
-Price: 1 gp, 2,501 gp (mithral)
-Weight: 5 lbs., 2-1/2 lbs. (mithral)
+Price: 2,501 gp
+Weight: 2-1/2 lbs.
 :::
 
 This larger version of an iron pot holds approximately 1 gallon - enough to fill the bellies of four

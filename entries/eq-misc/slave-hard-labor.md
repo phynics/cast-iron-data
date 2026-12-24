@@ -13,15 +13,15 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "75 gp, 100 gp"
-weight = "175 lbs., 200 lbs."
+price = "100 gp"
+weight = "200 lbs."
 +++
 
 ## Slave
 
 ::: statblock
-Price: 75 gp, 100 gp
-Weight: 175 lbs., 200 lbs.
+Price: 100 gp
+Weight: 200 lbs.
 :::
 
 Sentient creatures sold to perform a multitude of tasks all fall under the category of slaves. Most

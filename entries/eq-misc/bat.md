@@ -16,13 +16,13 @@ page = "15"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "5 gp, 50 gp (Uskwood)"
-weight = "1 lb., 2 lbs. (Uskwood)"
+price = "5 gp"
+weight = "1 lb."
 +++
 
 ::: statblock
-Price: 5 gp, 50 gp (Uskwood)
-Weight: 1 lb., 2 lbs. (Uskwood)
+Price: 5 gp
+Weight: 1 lb.
 :::
 
 These Diminutive rodents are nocturnal fliers that eat insects and fruit. They rely primarily on
