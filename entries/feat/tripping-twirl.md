@@ -14,16 +14,17 @@ page = "158"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Int 13, Combat Expertise, Improved Trip, Tripping Staff, base attack bonus +12."
-prerequisite_feats = ["ref/feat/combat-expertise", "ref/feat/improved-trip", "ref/feat/tripping-staff"]
+prerequisites = "Int 13, Combat Expertise, Improved Trip, Tripping Staff, Weapon Focus (quarterstaff), Weapon Specialization (quarterstaff), base attack bonus +12."
+prerequisite_feats = ["ref/feat/combat-expertise", "ref/feat/improved-trip", "ref/feat/tripping-staff", "ref/feat/weapon-focus", "ref/feat/weapon-specialization"]
 benefit = "As a full-round action, while wielding a quarterstaff two-handed, you can attempt a trip combat maneuver against each enemy adjacent to you."
 special = "If you are a magus with the staff magus archetype, you can use spellstrike on any one trip combat maneuver you make with the staff."
 +++
 
 You can make a trip attack with a quarterstaff on all adjacent enemies.\
 **Prerequisites:** Int 13, [Combat Expertise](ref/feat/combat-expertise),
-[Improved Trip](ref/feat/improved-trip), [Tripping Staff](ref/feat/tripping-staff), base attack
-bonus +12.\
+[Improved Trip](ref/feat/improved-trip), [Tripping Staff](ref/feat/tripping-staff),
+[Weapon Focus](ref/feat/weapon-focus) (quarterstaff),
+[Weapon Specialization](ref/feat/weapon-specialization) (quarterstaff), base attack bonus +12.\
 **Benefit:** As a full-round action, while wielding a [quarterstaff](ref/eq-weapon/quarterstaff)
 two-handed, you can attempt a [trip](ref/rule/trip) combat maneuver against each enemy adjacent to
 you.\

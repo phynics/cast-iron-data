@@ -13,7 +13,7 @@ page = "87"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Monster"]
 prerequisites = "Blood drain universal monster ability, grab universal monster ability."
 benefit = "Once per round, when you successfully pin an opponent, that opponent takes double the normal damage from your blood drain."
 +++

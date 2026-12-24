@@ -14,14 +14,15 @@ page = "17"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Dex 17, Spear Dancing Spiral, Spear Dancing Style, Weapon Finesse, Weapon Focus with the chosen weapon."
-prerequisite_feats = ["ref/feat/spear-dancing-spiral", "ref/feat/spear-dancing-style", "ref/feat/weapon-finesse", "ref/feat/weapon-focus"]
+prerequisites = "Dex 17, Spear Dancing Spiral, Spear Dancing Style, Two-Weapon Fighting, Weapon Finesse, Weapon Focus with the chosen weapon."
+prerequisite_feats = ["ref/feat/spear-dancing-spiral", "ref/feat/spear-dancing-style", "ref/feat/two-weapon-fighting", "ref/feat/weapon-finesse", "ref/feat/weapon-focus"]
 benefit = "While using Spear Dancing Style and making a full attack using the chosen weapon as a double weapon, you can grant the reach special weapon feature to one or both of the weapon's ends until the end of your turn as a swift action."
 +++
 
 You can strike from afar with double weapons.\
 **Prerequisites:** Dex 17, [Spear Dancing Spiral](ref/feat/spear-dancing-spiral),
-[Spear Dancing Style](ref/feat/spear-dancing-style), [Weapon Finesse](ref/feat/weapon-finesse),
+[Spear Dancing Style](ref/feat/spear-dancing-style),
+[Two-Weapon Fighting](ref/feat/two-weapon-fighting), [Weapon Finesse](ref/feat/weapon-finesse),
 [Weapon Focus](ref/feat/weapon-focus) with the chosen weapon.\
 **Benefit:** While using Spear Dancing Style and making a full attack using the chosen weapon as a
 [double](ref/misc/double) weapon, you can grant the [reach](ref/misc/reach) special weapon feature

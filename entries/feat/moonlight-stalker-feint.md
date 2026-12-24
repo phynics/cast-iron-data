@@ -14,14 +14,14 @@ page = "110"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "13, Blind-Fight, Combat Expertise, Improved Feint, Moonlight Stalker, Bluff 6 ranks, darkvision or low-light vision racial trait."
+prerequisites = "Int 13, Blind-Fight, Combat Expertise, Improved Feint, Moonlight Stalker, Bluff 6 ranks, darkvision or low-light vision racial trait."
 prerequisite_feats = ["ref/feat/blind-fight", "ref/feat/combat-expertise", "ref/feat/improved-feint", "ref/feat/moonlight-stalker"]
 benefit = "Once per round, against an opponent from whom you have concealment, you can spend a swift action to make a Bluff check to feint."
 normal = "Feinting is a standard action."
 +++
 
 You strike through the shadows so quickly that your opponent can barely react to your attacks.\
-**Prerequisites:** 13, [Blind-Fight](ref/feat/blind-fight),
+**Prerequisites:** Int 13, [Blind-Fight](ref/feat/blind-fight),
 [Combat Expertise](ref/feat/combat-expertise), [Improved Feint](ref/feat/improved-feint),
 [Moonlight Stalker](ref/feat/moonlight-stalker), Bluff 6 ranks, [darkvision](ref/rule/darkvision) or
 [low-light vision](ref/rule/low-light-vision) racial trait.\

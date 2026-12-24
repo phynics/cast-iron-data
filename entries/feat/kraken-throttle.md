@@ -13,7 +13,7 @@ page = "13"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Style"]
 prerequisites = "Wis 13, Improved Grapple, Improved Unarmed Strike, Kraken Style, base attack bonus +5 or monk level 5th."
 prerequisite_feats = ["ref/feat/improved-grapple", "ref/feat/improved-unarmed-strike", "ref/feat/kraken-style"]
 benefit = "The damage that you deal with the Kraken Style feat on a successful grapple combat maneuver check increases to an amount equal to your Wisdom bonus + 2."

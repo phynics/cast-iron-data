@@ -14,13 +14,14 @@ page = "88"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Dex 15, Owl Style, Acrobatics 1 rank, Stealth 1 rank."
-prerequisite_feats = ["ref/feat/owl-style"]
+prerequisites = "Dex 15, Owl Style, Skill Focus (Stealth), Acrobatics 1 rank, Stealth 1 rank."
+prerequisite_feats = ["ref/feat/owl-style", "ref/feat/skill-focus"]
 benefit = "While using Owl Style, you can use your base attack bonus in place of your ranks in Acrobatics to determine your Acrobatics skill bonus. You can attempt Acrobatics checks to move on narrow or slick surfaces and to avoid attacks of opportunity while charging, incurring the same penalties and increased DCs that you usually would apply for moving at full speed."
 +++
 
 Your martial training helps you move with acrobatic poise.\
-**Prerequisites:** Dex 15, [Owl Style](ref/feat/owl-style), Acrobatics 1 rank, Stealth 1 rank.\
+**Prerequisites:** Dex 15, [Owl Style](ref/feat/owl-style), [Skill Focus](ref/feat/skill-focus)
+(Stealth), Acrobatics 1 rank, Stealth 1 rank.\
 **Benefit:** While using Owl Style, you can use your base attack bonus in place of your ranks in
 Acrobatics to determine your Acrobatics skill bonus. You can attempt Acrobatics checks to move on
 narrow or slick surfaces and to avoid attacks of opportunity while charging, incurring the same

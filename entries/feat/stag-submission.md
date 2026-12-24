@@ -13,7 +13,7 @@ page = "23"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Style"]
 prerequisites = "Charging Stag Style, Dodge, Improved Unarmed Strike, Mobility, Stag Horns."
 prerequisite_feats = ["ref/feat/charging-stag-style", "ref/feat/dodge", "ref/feat/improved-unarmed-strike", "ref/feat/mobility", "ref/feat/stag-horns"]
 benefit = "When you are in Charging Stag Style and succeed at a combat maneuver check to [pin](ref/rule/grapple) a foe, you can choose to also knock the foe prone or to deal your unarmed attack damage to the foe."

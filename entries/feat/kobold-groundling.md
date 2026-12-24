@@ -13,7 +13,7 @@ page = "25"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Style"]
 prerequisites = "Combat Expertise, Kobold Style, Small size or smaller."
 prerequisite_feats = ["ref/feat/combat-expertise", "ref/feat/kobold-style"]
 benefit = "Prone creatures are denied their Dexterity bonus to AC against your attacks."

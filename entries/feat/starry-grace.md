@@ -14,13 +14,14 @@ page = "92"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Dex 13, Weapon Finesse."
-prerequisite_feats = ["ref/feat/weapon-finesse"]
+prerequisites = "Dex 13, Weapon Finesse, Weapon Focus (starknife)."
+prerequisite_feats = ["ref/feat/weapon-finesse", "ref/feat/weapon-focus"]
 benefit = "When wielding a starknife, you can add your Dexterity modifier instead of your Strength modifier to that weapon's damage. The starknife must be one appropriate for your size. You do not gain this benefit while fighting with two weapons or using flurry of blows, or any time another hand is otherwise occupied."
 +++
 
 Your quick and free starknife motions allow you to make deadly dexterous attacks.\
-**Prerequisites:** Dex 13, [Weapon Finesse](ref/feat/weapon-finesse).\
+**Prerequisites:** Dex 13, [Weapon Finesse](ref/feat/weapon-finesse),
+[Weapon Focus](ref/feat/weapon-focus) (starknife).\
 **Benefit:** When wielding a [starknife](ref/eq-weapon/starknife), you can add your Dexterity
 modifier instead of your Strength modifier to that weapon's damage. The starknife must be one
 appropriate for your size. You do not gain this benefit while fighting with two weapons or using

@@ -13,7 +13,7 @@ page = "89"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Monster"]
 prerequisites = "Attach universal monster ability."
 benefit = "When you use your attach ability, your opponent must succeed at a Will save (DC = 10 + 1/2 your Hit Dice + your Constitution modifier) to avoid becoming shaken while you remain attached. This is a mind-affecting fear effect."
 +++

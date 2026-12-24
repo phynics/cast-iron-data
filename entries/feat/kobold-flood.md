@@ -13,7 +13,7 @@ page = "25"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Style"]
 prerequisites = "Combat Expertise, Kobold Groundling, Kobold Style, Small size or smaller."
 prerequisite_feats = ["ref/feat/combat-expertise", "ref/feat/kobold-groundling", "ref/feat/kobold-style"]
 benefit = "You can make a grapple combat maneuver check to mount a prone Medium or Large foe. If you're successful, you move into the target's square and are considered to be on top of the target. For the target to stand, it must succeed at a combat maneuver check to break your grapple."

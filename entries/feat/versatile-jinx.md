@@ -1,7 +1,7 @@
 +++
 id = "ref/feat/versatile-jinx"
 kind = "feat"
-title = "Versatile Jinx"
+title = "Versatile Jinxer"
 aon = "FeatDisplay.aspx?ItemName=Versatile%20Jinx"
 source_ids = ["halflings-of-golarion"]
 provenance = [

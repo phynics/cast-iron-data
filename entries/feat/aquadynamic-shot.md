@@ -14,14 +14,15 @@ page = "57"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Far Shot, base attack bonus +4."
-prerequisite_feats = ["ref/feat/far-shot"]
+prerequisites = "Far Shot, Point-Blank Shot, base attack bonus +4."
+prerequisite_feats = ["ref/feat/far-shot", "ref/feat/point-blank-shot"]
 benefit = "Your projectile attacks take a -1 penalty per 5 feet of water between you and the target. You still can't use thrown weapons effectively underwater except in special circumstances."
 normal = "Projectile attacks underwater take a -2 penalty per 5 feet of water between the shooter and the target."
 +++
 
 You use projectiles and special trick shots that lose less accuracy when underwater.\
-**Prerequisites:** [Far Shot](ref/feat/far-shot), base attack bonus +4.\
+**Prerequisites:** [Far Shot](ref/feat/far-shot), [Point-Blank Shot](ref/feat/point-blank-shot),
+base attack bonus +4.\
 **Benefit:** Your projectile attacks take a -1 penalty per 5 feet of water between you and the
 target. You still can't use thrown weapons effectively underwater except in special circumstances.\
 **Normal:** Projectile attacks underwater take a -2 penalty per 5 feet of water between the shooter

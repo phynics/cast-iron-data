@@ -13,6 +13,7 @@ page = "31"
 
 [fields]
 kind = "feat"
+feat_types = ["Combat"]
 prerequisites = "Bluff 1 rank, rage class feature, gnome."
 benefit = "You may use the Bluff skill to feint while raging. The effect of the feint lasts only until the first time you hit the target."
 +++

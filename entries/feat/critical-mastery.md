@@ -13,7 +13,7 @@ page = "120"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat", "Critical"]
+feat_types = ["Combat"]
 prerequisites = "Critical Focus, any two critical feats, 14th-level fighter."
 prerequisite_feats = ["ref/feat/critical-focus"]
 benefit = "When you score a critical hit, you can apply the effects of two critical feats in addition to the damage dealt."
