@@ -21,4 +21,4 @@ Some duergar demonstrate magic of a more insidious kind than the rest of their k
 that is often taken to be a sign of Droskar's blessing. They can use
 _[charm person](ref/spell/charm-person)_ once per day as a spell-like ability. The save DC is equal
 to 10 + 1/2 duergar's Hit Dice + duergar's Wisdom modifier. This racial trait replaces the
-invisibility spell-like ability racial trait.
+_[invisibility](ref/spell/invisibility)_ spell-like ability racial trait.
