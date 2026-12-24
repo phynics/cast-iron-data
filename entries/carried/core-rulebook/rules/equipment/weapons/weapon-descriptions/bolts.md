@@ -11,19 +11,31 @@ provenance = [
 [fields]
 kind = "item"
 category = "Weapons"
-price = "1 gp/5"
-weight = "1 lb."
 attributes = [
   { label = "Weapon: Weapon Class", value = "Ranged Weapons" },
-  { label = "Weapon: Proficiency", value = "Exotic Weapons" },
+  { label = "Crossbow (light or heavy): Price", value = "1 gp/10" },
+  { label = "Crossbow (light or heavy): Weight", value = "1 lb." },
+  { label = "Crossbow (light or heavy): Proficiency", value = "Simple Weapons" },
+  { label = "Hand crossbow: Price", value = "1 gp/10" },
+  { label = "Hand crossbow: Weight", value = "1 lb." },
+  { label = "Hand crossbow: Proficiency", value = "Exotic Weapons" },
+  { label = "Repeating crossbow: Price", value = "1 gp/5" },
+  { label = "Repeating crossbow: Weight", value = "1 lb." },
+  { label = "Repeating crossbow: Proficiency", value = "Exotic Weapons" },
 ]
 +++
 
 ::: statblock
-Price: 1 gp/5
-Weight: 1 lb.
 Weapon\: Weapon Class: Ranged Weapons
-Weapon\: Proficiency: Exotic Weapons
+Crossbow (light or heavy)\: Price: 1 gp/10
+Crossbow (light or heavy)\: Weight: 1 lb.
+Crossbow (light or heavy)\: Proficiency: Simple Weapons
+Hand crossbow\: Price: 1 gp/10
+Hand crossbow\: Weight: 1 lb.
+Hand crossbow\: Proficiency: Exotic Weapons
+Repeating crossbow\: Price: 1 gp/5
+Repeating crossbow\: Weight: 1 lb.
+Repeating crossbow\: Proficiency: Exotic Weapons
 :::
 
 A crossbow bolt used as a melee weapon is treated as a light improvised weapon (–4 penalty on attack
