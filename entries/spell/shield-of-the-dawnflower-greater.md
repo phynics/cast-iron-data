@@ -68,6 +68,8 @@ damage if they attack you. The shield provides illumination equivalent to a
 time. It does not stack with similar damaging aura spells such as fire shield or shield of the
 Dawnflower.
 
+> _This spell is associated with [Sarenrae](ref/faith/sarenrae)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

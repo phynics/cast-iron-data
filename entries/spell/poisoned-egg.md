@@ -66,6 +66,8 @@ vulnerable to eggs). The egg may be raw or cooked but must be whole and not empt
 spell. When applying the poisoned egg's contents to a weapon, the wielder has no chance of poisoning
 herself, as though she had the poison use class feature.
 
+> _This spell is associated with [Norgorber](ref/faith/norgorber)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

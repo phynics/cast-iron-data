@@ -57,6 +57,8 @@ moved if creatures designated by this spell find a middle section of the trail. 
 used to create backtracking method for the caster's handpicked allies, useful for navigating in and
 out of mazes or labyrinthine cave complexes without leaving behind an obvious trail.
 
+> _This spell is associated with [Shelyn](ref/faith/shelyn)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

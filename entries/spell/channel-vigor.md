@@ -66,6 +66,8 @@ _Spirit:_ You gain a +6 competence bonus on Will saving throws and Bluff and Int
 _Torso:_ You gain a +6 competence bonus on Fortitude saving throws and
 [concentration](ref/rule/concentration) checks.
 
+> _This spell is associated with [Irori](ref/faith/irori)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

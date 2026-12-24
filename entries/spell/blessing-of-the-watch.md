@@ -63,6 +63,8 @@ home city, and in areas under the jurisdiction of the city watch. For example, i
 a shantytown outside the city walls but not the ruined subterranean tunnels that lie beneath the
 city, the spell works in the former area but not the latter.
 
+> _This spell is associated with [Abadar](ref/faith/abadar)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

@@ -60,6 +60,8 @@ jump over a pit or swim through lava to reach a suitable victim). If the target 
 urge on its next turn, the spell fails. Each round on its turn, the target can attempt a new saving
 throw to end the effect.
 
+> _This spell is associated with [Urgathoa](ref/faith/urgathoa)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

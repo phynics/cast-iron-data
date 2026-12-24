@@ -58,6 +58,8 @@ with advance warning of storms, tornadoes, and so on. This forecast reveals only
 would arise naturally, and does not take into account any magical occurrences that might change the
 weather.
 
+> _This spell is associated with [Gozreh](ref/faith/gozreh)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

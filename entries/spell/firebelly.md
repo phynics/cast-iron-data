@@ -57,6 +57,8 @@ A magical fire warms your belly, granting fire resistance 5 and making your gut 
 cone of flame that deals 1d4 points of fire damage (Reflex half, SR applies). Each time you use this
 breath weapon, reduce the remaining duration of the spell by 1 minute.
 
+> _This spell is associated with [Torag](ref/faith/torag)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

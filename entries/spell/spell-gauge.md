@@ -65,6 +65,8 @@ creature that is not a spellcaster, that has only 0-level spells or spells of 4t
 prepared, that has expended all of its spells, or that has not prepared any spells that day, the
 spell has no effect.
 
+> _This spell is associated with [Nethys](ref/faith/nethys)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

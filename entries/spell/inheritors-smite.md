@@ -55,6 +55,8 @@ the attack roll. If the attack hits, you may immediately attempt a bull rush com
 opportunity; if your combat maneuver check exceeds the defender's CMD by more than 5, you do not
 need to move with the target to push it back more than 5 feet.
 
+> _This spell is associated with [Iomedae](ref/faith/iomedae)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

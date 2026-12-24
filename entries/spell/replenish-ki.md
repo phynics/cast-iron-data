@@ -53,6 +53,8 @@ pool. If you are the target, you regain 2 ki points. If another creature is the 
 ki point. This does not allow the target to exceed its ki pool's maximum. This spell has no effect
 if the target does not have a ki pool.
 
+> _This spell is associated with [Irori](ref/faith/irori)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

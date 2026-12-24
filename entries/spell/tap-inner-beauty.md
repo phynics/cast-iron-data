@@ -53,6 +53,8 @@ This spell allows you to tap into the natural beauty of your soul and let it shi
 and your speech. While the spell is active, you gain a +2 insight bonus on all Charisma ability
 checks and Charisma-based skill checks.
 
+> _This spell is associated with [Shelyn](ref/faith/shelyn)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

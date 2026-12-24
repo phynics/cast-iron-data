@@ -57,6 +57,8 @@ alcohol content is not affected by the presence or absence of contaminants.
 
 This spell does not work on unholy water, potions, or other liquids with magical power.
 
+> _This spell is associated with [Cayden Cailean](ref/faith/cayden-cailean)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

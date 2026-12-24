@@ -54,6 +54,8 @@ before the result of the roll or check is known. You must take the result of the
 it's worse than the original roll. Once the reroll is used, the spell ends. You can have no more
 than one fallback strategy active on you at the same time.
 
+> _This spell is associated with [Torag](ref/faith/torag)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

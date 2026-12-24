@@ -59,6 +59,8 @@ Anyone who enters this space takes 1d4 points of damage per caster level (maximu
 successful Reflex save halves the damage. The spell cannot be cast so that it appears in a space
 already occupied by Small or larger creatures.
 
+> _This spell is associated with [Norgorber](ref/faith/norgorber)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

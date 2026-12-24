@@ -61,6 +61,8 @@ drink and takes a -2 penalty on attacks, saves, and checks for the duration of t
 spell's duration expires, the penalty ends and the poison's normal effects apply. Pick your poison
 does not affect any poison effects that occurred before the spell was cast.
 
+> _This spell is associated with [Cayden Cailean](ref/faith/cayden-cailean)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

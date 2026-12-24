@@ -55,6 +55,8 @@ caster level on damage rolls. Your melee attacks also bypass the target's
 [damage reduction](ref/rule/damage-reduction). These bonuses do not stack with the bonuses from a
 paladin's smite.
 
+> _This spell is associated with [Pharasma](ref/faith/pharasma)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

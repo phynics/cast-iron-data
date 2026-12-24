@@ -60,6 +60,8 @@ it, it takes 1d6 points of damage and is blinded for 1 round. Creatures do not r
 negate these effects. Once a creature passes through the walls of a light prison surrounding it, the
 effect ends for that creature.
 
+> _This spell is associated with [Iomedae](ref/faith/iomedae)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

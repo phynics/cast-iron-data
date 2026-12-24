@@ -65,6 +65,8 @@ critical range of 19-20/×2. On a successful hit, the target takes 1d8 points of
 amount of damage equal your Strength modifier and must succeed at a Fortitude save or it takes 1d4
 points of Dexterity damage. This poison damage is also modified on a confirmed critical hit.
 
+> _This spell is associated with [Calistria](ref/faith/calistria)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

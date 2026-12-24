@@ -66,6 +66,8 @@ creature's Strength bonus on damage rolls. The subject cannot hold a weapon or u
 would ordinarily fit into the slot of the changed extremity. The subject can receive the benefits of
 this spell multiple times.
 
+> _This spell is associated with [Lamashtu](ref/faith/lamashtu)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may
