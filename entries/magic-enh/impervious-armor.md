@@ -40,7 +40,7 @@ equal to its enhancement bonus.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fabricate](ref/spell/fabricate), [make whole](ref/spell/make-whole)
-Price: +1 bonus
+Cost: +1 bonus
 :::
 
 > _See also: [impervious weapon enhancement](ref/magic-enh/impervious)_

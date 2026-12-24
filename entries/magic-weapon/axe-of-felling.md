@@ -40,5 +40,5 @@ opponents up to two size categories larger than its wielder.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength), [summon monster I](ref/spell/summon-monster-1)
-Price: 5,830 gp
+Cost: 5,830 gp
 :::

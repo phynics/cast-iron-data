@@ -39,5 +39,5 @@ against the attack (granting a 50% miss chance).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blink](ref/spell/blink)
-Price: 461 gp
+Cost: 461 gp
 :::

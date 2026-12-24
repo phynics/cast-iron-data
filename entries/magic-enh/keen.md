@@ -41,5 +41,5 @@ feat).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [keen edge](ref/spell/keen-edge)
-Price: -
+Cost: -
 :::

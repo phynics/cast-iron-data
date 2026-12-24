@@ -44,5 +44,5 @@ normally granted by the flaming and frost weapon special abilities.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [haste](ref/spell/haste), [fireball](ref/spell/fireball), [ray of frost](ref/spell/ray-of-frost)
-Price: 10,600 gp
+Cost: 10,600 gp
 :::

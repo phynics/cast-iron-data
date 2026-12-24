@@ -41,5 +41,5 @@ is (effectively increasing the gladius's damage die from 1d6 to 1d8). This lasts
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [lead blades](ref/spell/lead-blades), [lightning bolt](ref/spell/lightning-bolt)
-Price: 8,015 gp
+Cost: 8,015 gp
 :::

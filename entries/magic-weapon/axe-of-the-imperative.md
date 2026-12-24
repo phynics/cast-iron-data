@@ -47,5 +47,5 @@ language-dependent effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mark of justice](ref/spell/mark-of-justice)
-Price: 2,830 gp
+Cost: 2,830 gp
 :::

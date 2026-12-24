@@ -42,5 +42,5 @@ rounds and is compelled to attack the armor's wearer for the duration of this ef
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fear](ref/spell/fear), [rage](ref/spell/rage)
-Price: 4,700 gp
+Cost: 4,700 gp
 :::

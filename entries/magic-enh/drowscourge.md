@@ -38,5 +38,5 @@ once per day (similar to [detect animals or plants](ref/spell/detect-animals-or-
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [darkvision](ref/spell/darkvision), [detect evil](ref/spell/detect-evil), [summon monster I](ref/spell/summon-monster-1)
-Price: -
+Cost: -
 :::

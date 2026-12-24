@@ -38,5 +38,5 @@ It is consumed in the attack.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [lightning bolt](ref/spell/lightning-bolt)
-Price: 750 gp
+Cost: 750 gp
 :::

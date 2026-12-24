@@ -37,5 +37,5 @@ one use of mythic power when making such an attack, the pick bypasses the object
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Mythic Crafter](ref/feat/mythic-crafter), [shatter](ref/spell/shatter)
-Price: 7,308 gp
+Cost: 7,308 gp
 :::

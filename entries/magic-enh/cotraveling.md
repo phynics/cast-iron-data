@@ -44,5 +44,5 @@ must wait 24 hours before attuning new creatures to the spiral.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [plane shift](ref/spell/plane-shift)
-Price: +3 bonus
+Cost: +3 bonus
 :::

@@ -41,5 +41,5 @@ the maiden's aegis's enhancement bonus, and the bonus it grants increases to +2.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [detect thoughts](ref/spell/detect-thoughts), [telepathy](ref/spell/telepathy)
-Price: 16,150 gp
+Cost: 16,150 gp
 :::

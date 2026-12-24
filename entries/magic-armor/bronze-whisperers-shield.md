@@ -38,5 +38,5 @@ _[shocking grasp](ref/spell/shocking-grasp)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [minor creation](ref/spell/minor-creation), [shocking grasp](ref/spell/shocking-grasp)
-Price: 2,219 gp
+Cost: 2,219 gp
 :::

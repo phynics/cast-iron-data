@@ -43,5 +43,5 @@ weapons can have this ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [steal power](ref/spell/steal-power)
-Price: -
+Cost: -
 :::

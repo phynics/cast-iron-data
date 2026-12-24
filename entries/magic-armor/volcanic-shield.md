@@ -39,5 +39,5 @@ a cascade of brimstone as the _[burning hands](ref/spell/burning-hands)_ spell.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength), [burning hands](ref/spell/burning-hands), [pyrotechnics](ref/spell/pyrotechnics)
-Price: 7,170 gp
+Cost: 7,170 gp
 :::

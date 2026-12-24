@@ -52,5 +52,5 @@ extinguished.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor) and [acid arrow](ref/spell/acid-arrow) (acid), [cone of cold](ref/spell/cone-of-cold) (cold), [lightning bolt](ref/spell/lightning-bolt) (electricity), or [scorching ray](ref/spell/scorching-ray) (fire)
-Price: 98 gp
+Cost: 98 gp
 :::

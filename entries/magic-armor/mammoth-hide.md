@@ -44,5 +44,5 @@ first successful [charge](ref/rule/charge) attack she makes in a round, includin
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength)
-Price: 7,415 gp
+Cost: 7,415 gp
 :::

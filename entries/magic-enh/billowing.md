@@ -38,5 +38,5 @@ by half.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cushioning bands](ref/spell/cushioning-bands), [feather fall](ref/spell/feather-fall)
-Price: +1 bonus
+Cost: +1 bonus
 :::

@@ -40,5 +40,5 @@ DC 11 Will save or fall asleep.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [sleep](ref/spell/sleep)
-Price: 70 gp
+Cost: 70 gp
 :::

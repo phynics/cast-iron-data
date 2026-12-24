@@ -38,5 +38,5 @@ with the aquatic or water subtype save with a -4 penalty, and on a failed save t
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cup of dust](ref/spell/cup-of-dust), [summon monster I](ref/spell/summon-monster-1)
-Price: 880 gp
+Cost: 880 gp
 :::

@@ -37,5 +37,5 @@ weapon ignores up to 10 points of damage reduction when used against outsiders n
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dismissal](ref/spell/dismissal)
-Price: -
+Cost: -
 :::

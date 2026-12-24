@@ -40,5 +40,5 @@ target's memory.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [modify memory](ref/spell/modify-memory)
-Price: 4,880 gp
+Cost: 4,880 gp
 :::

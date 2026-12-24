@@ -46,5 +46,5 @@ The harmonizing ability can be applied to any armor, but not shields.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [major image](ref/spell/major-image) or bardic performance
-Price: +7,500 gp
+Cost: +7,500 gp
 :::

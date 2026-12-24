@@ -39,5 +39,5 @@ destroys the thanatotic visage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [breath of life](ref/spell/breath-of-life)
-Price: 2,500 gp
+Cost: 2,500 gp
 :::

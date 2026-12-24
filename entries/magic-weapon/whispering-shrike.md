@@ -42,5 +42,5 @@ a small item such as a flask or rolled piece of paper.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shield other](ref/spell/shield-other)
-Price: 3,140 gp
+Cost: 3,140 gp
 :::

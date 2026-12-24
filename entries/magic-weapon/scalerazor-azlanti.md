@@ -41,5 +41,5 @@ the new result, even if it is worse.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [protection from evil](ref/spell/protection-from-evil), [summon monster I](ref/spell/summon-monster-1), creator must be an Azlanti
-Price: 17,815 gp
+Cost: 17,815 gp
 :::

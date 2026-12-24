@@ -42,5 +42,5 @@ breathe. The wearer gains a +4 bonus on all saving throws against
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [soften earth and stone](ref/spell/soften-earth-and-stone)
-Price: +5,000 gp
+Cost: +5,000 gp
 :::

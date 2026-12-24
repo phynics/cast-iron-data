@@ -38,5 +38,5 @@ the bonuses or their duration.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [instant enemy](ref/spell/instant-enemy)
-Price: -
+Cost: -
 :::

@@ -41,5 +41,5 @@ This armor special ability works only for good creatures with the challenge abil
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [protection from evil](ref/spell/protection-from-evil)
-Price: +1 bonus
+Cost: +1 bonus
 :::

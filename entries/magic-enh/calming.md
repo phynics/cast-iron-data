@@ -39,5 +39,5 @@ swift action.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [calm emotions](ref/spell/calm-emotions)
-Price: +1 bonus
+Cost: +1 bonus
 :::

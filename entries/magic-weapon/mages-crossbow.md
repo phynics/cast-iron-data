@@ -42,5 +42,5 @@ caster level check to overcome the target's spell resistance (if any) and on the
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Spell Penetration](ref/feat/spell-penetration), [summon monster I](ref/spell/summon-monster-1), [true strike](ref/spell/true-strike)
-Price: 9,835 gp
+Cost: 9,835 gp
 :::

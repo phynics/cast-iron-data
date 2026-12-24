@@ -39,5 +39,5 @@ spend 1 grit point to increase the DC of this save by 4.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cure light wounds](ref/spell/cure-light-wounds), [daze monster](ref/spell/daze-monster)
-Price: 6,500 gp
+Cost: 6,500 gp
 :::

@@ -42,5 +42,5 @@ target.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must be a dwarf of at least 10th level
-Price: 30,312 gp
+Cost: 30,312 gp
 :::

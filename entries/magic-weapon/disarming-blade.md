@@ -37,5 +37,5 @@ in any direction as a swift action.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace), [mage hand](ref/spell/mage-hand)
-Price: 9,070 gp
+Cost: 9,070 gp
 :::

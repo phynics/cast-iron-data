@@ -43,5 +43,5 @@ effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [unholy aura](ref/spell/unholy-aura), [unholy blight](ref/spell/unholy-blight), creator must be evil
-Price: 63,035 gp
+Cost: 63,035 gp
 :::

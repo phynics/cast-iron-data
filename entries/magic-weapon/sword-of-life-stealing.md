@@ -42,5 +42,5 @@ become permanent.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [enervation](ref/spell/enervation)
-Price: 13,015 gp
+Cost: 13,015 gp
 :::

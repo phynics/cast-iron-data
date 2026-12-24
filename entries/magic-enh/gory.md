@@ -35,5 +35,5 @@ demoralize the target as an immediate action with a circumstance bonus equal to 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [inflict serious wounds](ref/spell/inflict-serious-wounds)
-Price: -
+Cost: -
 :::

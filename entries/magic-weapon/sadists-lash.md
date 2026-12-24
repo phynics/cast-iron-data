@@ -43,5 +43,5 @@ by the wielder of the lash for 1 minute unless it succeeds at a DC 15 Will save.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dominate person](ref/spell/dominate-person)
-Price: 11,301 gp
+Cost: 11,301 gp
 :::

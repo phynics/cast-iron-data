@@ -41,5 +41,5 @@ become d4s, and d8s become d6s).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [lesser object possession](ref/spell/object-possession-lesser)
-Price: 5,310 gp
+Cost: 5,310 gp
 :::

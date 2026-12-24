@@ -13,7 +13,7 @@ page = "143"
 [fields]
 kind = "item"
 category = "Magic Weapons"
-price = "19,500 gp"
+price = "38,000 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "strong transmutation"
@@ -24,7 +24,7 @@ caster_level = "15th"
 Aura: strong transmutation
 CL: 15th
 Slot: none
-Price: 19,500 gp
+Price: 38,000 gp
 Weight: 5 lbs.
 :::
 
@@ -40,5 +40,5 @@ that enemy.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance), [haste](ref/spell/haste)
-Price: 19,500 gp
+Cost: 19,500 gp
 :::

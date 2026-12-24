@@ -39,5 +39,5 @@ through a threatened area.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shield of faith](ref/spell/shield-of-faith)
-Price: 9,580 gp
+Cost: 9,580 gp
 :::

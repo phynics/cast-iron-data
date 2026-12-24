@@ -19,11 +19,12 @@ category = "Artifacts"
 price = "-"
 weight = "2 lbs."
 slot = "none"
+aura = "strong illusion"
 caster_level = "16th"
 +++
 
 ::: statblock
-Aura:
+Aura: strong illusion
 CL: 16th
 Slot: none
 Price: -

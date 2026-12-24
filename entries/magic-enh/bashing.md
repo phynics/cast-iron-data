@@ -41,5 +41,5 @@ weapon when used to bash. Only light and heavy shields can have this ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength)
-Price: +1 bonus
+Cost: +1 bonus
 :::

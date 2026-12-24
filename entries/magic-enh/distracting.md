@@ -39,5 +39,5 @@ hours, though it can be affected by a greater distracting effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [qualm](ref/spell/qualm)
-Price: -
+Cost: -
 :::

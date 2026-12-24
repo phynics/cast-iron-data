@@ -38,5 +38,5 @@ _[charm person](ref/spell/charm-person)_ (lasting 1 hour).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [charm person](ref/spell/charm-person), [summon monster I](ref/spell/summon-monster-1)
-Price: 2,570 gp
+Cost: 2,570 gp
 :::

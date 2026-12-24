@@ -25,7 +25,7 @@ As a [masterwork weapon](ref/rule/masterwork-weapons), this
 enhancement bonus on attack rolls (but not on damage rolls).
 
 ::: statblock
-Cost: 322 gp
+Price: 322 gp
 Weight: 1 lb.
 Damage: 1d3 (small), 1d4 (medium)
 Critical: 19-20/×2

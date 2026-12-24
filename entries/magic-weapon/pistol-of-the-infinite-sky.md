@@ -38,5 +38,5 @@ misfire.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [reloading hands](ref/spell/reloading-hands)
-Price: 37,300 gp
+Cost: 37,300 gp
 :::

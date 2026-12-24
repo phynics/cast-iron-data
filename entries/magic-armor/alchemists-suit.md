@@ -46,5 +46,5 @@ upon ingestion, the opponent can avoid being affected if she succeeds at a DC 15
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shrink item](ref/spell/shrink-item)
-Price: 15,250 gp
+Cost: 15,250 gp
 :::

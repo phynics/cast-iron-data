@@ -39,5 +39,5 @@ properties.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects), [bleed](ref/spell/bleed)
-Price: 2,251 gp
+Cost: 2,251 gp
 :::

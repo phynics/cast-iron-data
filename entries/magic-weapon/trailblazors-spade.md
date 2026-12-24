@@ -1,7 +1,7 @@
 +++
 id = "ref/magic-weapon/trailblazors-spade"
 kind = "item"
-title = "Trailblazor's Spade"
+title = "Trailblazer's Spade"
 source_ids = ["magical-marketplace"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "trailblazors_spade", path = "json/magic_weapon.json" },
@@ -38,5 +38,5 @@ deep. It has no effect on terrain that has been magically manipulated to impede 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [soften earth and stone](ref/spell/soften-earth-and-stone)
-Price: 5,860 gp
+Cost: 5,860 gp
 :::

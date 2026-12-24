@@ -15,7 +15,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "12,305 gp"
 weight = "3 lbs."
-slot = "none"
+slot = "weapon"
 aura = "moderate divination"
 caster_level = "6th"
 +++
@@ -23,7 +23,7 @@ caster_level = "6th"
 ::: statblock
 Aura: moderate divination
 CL: 6th
-Slot: none
+Slot: weapon
 Price: 12,305 gp
 Weight: 3 lbs.
 :::
@@ -40,5 +40,5 @@ whip, he does not gain the initiative bonus.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [anticipate peril](ref/spell/anticipate-peril)
-Price: 6,305 gp
+Cost: 6,305 gp
 :::

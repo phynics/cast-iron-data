@@ -51,5 +51,5 @@ of any previous sacrifice already held in the dagger.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death knell](ref/spell/death-knell)
-Price: 3,802 gp
+Cost: 3,802 gp
 :::

@@ -45,5 +45,5 @@ available breathing time is reset only if a depth charger is kept dry for 12 con
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Gunsmithing](ref/feat/gunsmithing), [air bubble](ref/spell/air-bubble), [mending](ref/spell/mending), [summon monster I](ref/spell/summon-monster-1), [water breathing](ref/spell/water-breathing)
-Price: 30,550 gp
+Cost: 30,550 gp
 :::

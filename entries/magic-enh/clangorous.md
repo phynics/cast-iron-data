@@ -39,5 +39,5 @@ affects the wearer.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [deafness](ref/spell/blindness-deafness), [sound burst](ref/spell/sound-burst)
-Price: +1 bonus
+Cost: +1 bonus
 :::

@@ -15,7 +15,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "162,315 gp"
 weight = "8 lbs."
-slot = "none"
+slot = "weapon"
 aura = "strong transmutation"
 caster_level = "20th"
 +++
@@ -23,7 +23,7 @@ caster_level = "20th"
 ::: statblock
 Aura: strong transmutation
 CL: 20th
-Slot: none
+Slot: weapon
 Price: 162,315 gp
 Weight: 8 lbs.
 :::
@@ -50,5 +50,5 @@ failures to aid in triggering its unstable mind.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects), [keen edge](ref/spell/keen-edge), [plane shift](ref/spell/plane-shift)
-Price: 100,315 gp
+Cost: 100,315 gp
 :::

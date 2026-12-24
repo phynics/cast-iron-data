@@ -44,3 +44,9 @@ intensified Metamagic Rod\: Greater intensified metamagic rod: 24,500 gp
 The wielder can cast up to three spells per day that are intensified as though using the Intensified
 Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Intensified Spell](ref/feat/intensified-spell)
+:::

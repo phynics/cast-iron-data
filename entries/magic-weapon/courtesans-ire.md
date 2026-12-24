@@ -43,5 +43,5 @@ reduced by 2 due to the low dosage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disguise weapon](ref/spell/disguise-weapon), [silver darts](ref/spell/silver-darts)
-Price: 5,305 gp
+Cost: 5,305 gp
 :::

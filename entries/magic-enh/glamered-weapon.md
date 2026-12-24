@@ -40,7 +40,7 @@ this special ability is suppressed for 1 minute.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disguise self](ref/spell/disguise-self), [magic aura](ref/spell/magic-aura)
-Price: +2,000 gp
+Cost: +2,000 gp
 :::
 
 > _See also: [glamered armor enhancement](ref/magic-enh/glamered)_

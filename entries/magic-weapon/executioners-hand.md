@@ -38,5 +38,5 @@ it is automatically confirmed as a critical hit.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [circle of death](ref/spell/circle-of-death), [keen edge](ref/spell/keen-edge)
-Price: 30,000 gp
+Cost: 39,000 gp
 :::

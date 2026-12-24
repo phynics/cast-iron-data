@@ -40,5 +40,5 @@ bonus on any [combat maneuvers](ref/rule/combat-maneuvers) against animals or ma
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animal trance](ref/spell/animal-trance), [snare](ref/spell/snare), [summon nature's ally I](ref/spell/summon-natures-ally-1)
-Price: 6,101 gp
+Cost: 6,101 gp
 :::

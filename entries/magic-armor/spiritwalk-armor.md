@@ -38,5 +38,5 @@ mythic power to also make himself incorporeal for 1 round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [vanish](ref/spell/vanish), [ethereal jaunt](ref/spell/ethereal-jaunt)
-Price: 12,660 gp
+Cost: 12,660 gp
 :::

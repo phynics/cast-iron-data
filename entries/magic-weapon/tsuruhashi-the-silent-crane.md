@@ -41,5 +41,5 @@ day and affects only the victim of the attack.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [silence](ref/spell/silence), [slay living](ref/spell/slay-living)
-Price: 9,551 gp
+Cost: 9,551 gp
 :::

@@ -46,5 +46,5 @@ equivalent to [Medium spider venom](ref/eq-poison/medium-spider-venom).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spike growth](ref/spell/spike-growth)
-Price: 5,851 gp
+Cost: 5,851 gp
 :::

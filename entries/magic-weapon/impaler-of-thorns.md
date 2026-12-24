@@ -49,5 +49,5 @@ becoming [nauseated](ref/misc/nauseated) with despair for 1 round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace), [crushing despair](ref/spell/crushing-despair), [delay poison](ref/spell/delay-poison)
-Price: 4,500 gp
+Cost: 4,500 gp
 :::

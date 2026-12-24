@@ -40,5 +40,5 @@ its fly speed and maneuverability remain the same.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fly](ref/spell/fly), [tree stride](ref/spell/tree-stride)
-Price: 3,660 gp
+Cost: 3,660 gp
 :::

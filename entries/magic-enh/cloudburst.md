@@ -42,5 +42,5 @@ attack would have dealt the wearer before any applicable resistances or immuniti
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resist energy](ref/spell/resist-energy), [shocking grasp](ref/spell/shocking-grasp)
-Price: +5,000 gp
+Cost: +5,000 gp
 :::

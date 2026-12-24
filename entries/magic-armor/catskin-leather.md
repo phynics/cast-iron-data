@@ -40,5 +40,5 @@ damage from the attack or spell.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace), [feather fall](ref/spell/feather-fall), and [limited wish](ref/spell/limited-wish), [wish](ref/spell/wish), or [miracle](ref/spell/miracle)
-Price: 9,535 gp
+Cost: 9,535 gp
 :::

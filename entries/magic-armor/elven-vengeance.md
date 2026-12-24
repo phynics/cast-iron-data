@@ -41,5 +41,5 @@ been crafted.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [detect evil](ref/spell/detect-evil), [resistance](ref/spell/resistance)
-Price: 10,650 gp
+Cost: 10,650 gp
 :::

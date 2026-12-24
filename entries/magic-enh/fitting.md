@@ -36,5 +36,5 @@ after it leaves that creature's possession.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resize item](ref/spell/resize-item)
-Price: 1,000 gp
+Cost: 1,000 gp
 :::

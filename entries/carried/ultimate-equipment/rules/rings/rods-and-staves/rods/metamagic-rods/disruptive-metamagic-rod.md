@@ -44,3 +44,9 @@ Construction Requirements\: Cost: varies
 The wielder can cast up to three spells per day that are disruptive as though using the Disruptive
 Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Disruptive Spell](ref/feat/disruptive-spell)
+:::

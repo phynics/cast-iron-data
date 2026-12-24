@@ -42,5 +42,5 @@ of the wearer's body without hindering her movement.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [stone to flesh](ref/spell/stone-to-flesh)
-Price: 5,450 gp
+Cost: 5,450 gp
 :::

@@ -41,5 +41,5 @@ for 10 minutes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [earthquake](ref/spell/earthquake), [lead blades](ref/spell/lead-blades)
-Price: 40,000 gp
+Cost: 40,000 gp
 :::

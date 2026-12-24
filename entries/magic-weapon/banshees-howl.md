@@ -51,5 +51,5 @@ transforming into such weapons upon death to continue the fight, though their tr
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [crushing despair](ref/spell/crushing-despair), [wail of the banshee](ref/spell/wail-of-the-banshee)
-Price: 19,400 gp
+Cost: 19,400 gp
 :::

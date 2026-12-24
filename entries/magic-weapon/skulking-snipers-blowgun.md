@@ -43,5 +43,5 @@ as normal.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance), [greater invisibility](ref/spell/invisibility-greater), [silence](ref/spell/silence)
-Price: 31,302 gp
+Cost: 31,302 gp
 :::

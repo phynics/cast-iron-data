@@ -38,5 +38,5 @@ is worn.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spell resistance](ref/spell/spell-resistance)
-Price: varies
+Cost: varies
 :::

@@ -47,5 +47,5 @@ but leaving the creature's equipment unharmed. A victim of the void scythe can b
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disintegrate](ref/spell/disintegrate), [enervation](ref/spell/enervation)
-Price: 47,815 gp
+Cost: 47,815 gp
 :::

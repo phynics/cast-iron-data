@@ -41,5 +41,5 @@ armor rack, if one is adjacent.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects), [limited wish](ref/spell/limited-wish) or [miracle](ref/spell/miracle), creator must be proficient with heavy armor
-Price: 19,500 gp
+Cost: 19,500 gp
 :::

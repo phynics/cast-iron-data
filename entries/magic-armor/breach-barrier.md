@@ -40,5 +40,5 @@ shield from the portal, automatically ending the effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [hold portal](ref/spell/hold-portal)
-Price: 1,270 gp
+Cost: 1,270 gp
 :::

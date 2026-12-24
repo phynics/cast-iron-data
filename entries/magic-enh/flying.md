@@ -42,5 +42,5 @@ free hand, falls at his feet. If the weapon can't return after 4 rounds, it fall
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects)
-Price: -
+Cost: -
 :::

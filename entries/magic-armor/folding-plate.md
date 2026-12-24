@@ -43,5 +43,5 @@ than a pound and occupies the neck slot when in this form.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [instant summons](ref/spell/instant-summons)
-Price: 7,650 gp
+Cost: 7,650 gp
 :::

@@ -47,5 +47,5 @@ additional damage to ships or structures.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [call lightning](ref/spell/call-lightning) or [lightning bolt](ref/spell/lightning-bolt), [sirocco](ref/spell/sirocco)
-Price: 95,400 gp
+Cost: 95,400 gp
 :::

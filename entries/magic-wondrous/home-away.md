@@ -17,12 +17,12 @@ price = "18,000 gp"
 weight = "600 lbs."
 slot = "none"
 aura = "strong conjuration"
-caster_level = "17th"
+caster_level = "12th"
 +++
 
 ::: statblock
 Aura: strong conjuration
-CL: 17th
+CL: 12th
 Slot: none
 Price: 18,000 gp
 Weight: 600 lbs.

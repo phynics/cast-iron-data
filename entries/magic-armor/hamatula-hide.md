@@ -46,5 +46,5 @@ resistance 20 when raging.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [polymorph](ref/spell/polymorph), [resist energy](ref/spell/resist-energy) (fire)
-Price: 22,215 gp
+Cost: 22,215 gp
 :::

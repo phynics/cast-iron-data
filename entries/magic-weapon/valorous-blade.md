@@ -37,5 +37,5 @@ on attack rolls, skill checks, and saving throws for 10 minutes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [good hope](ref/spell/good-hope), [true strike](ref/spell/true-strike)
-Price: 10,315 gp
+Cost: 10,315 gp
 :::

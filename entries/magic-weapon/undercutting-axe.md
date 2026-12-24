@@ -41,5 +41,5 @@ penalty, 7 rounds, Fortitude DC 16 half).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Maximize Spell](ref/feat/maximize-spell), [ray of enfeeblement](ref/spell/ray-of-enfeeblement), [summon monster I](ref/spell/summon-monster-1)
-Price: 11,810 gp
+Cost: 11,810 gp
 :::

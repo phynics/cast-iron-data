@@ -36,5 +36,5 @@ it strikes a creature, the creature must succeed at a DC 13 Fortitude save or be
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [sound burst](ref/spell/sound-burst)
-Price: 251 gp
+Cost: 251 gp
 :::

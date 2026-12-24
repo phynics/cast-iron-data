@@ -38,5 +38,5 @@ start of its next turn.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [modify memory](ref/spell/modify-memory)
-Price: -
+Cost: -
 :::

@@ -45,5 +45,5 @@ level of the fire spell.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dispel magic](ref/spell/dispel-magic), [ice storm](ref/spell/ice-storm), [protection from energy](ref/spell/protection-from-energy)
-Price: 27,375 gp
+Cost: 27,375 gp
 :::

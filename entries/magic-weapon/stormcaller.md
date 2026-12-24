@@ -46,5 +46,5 @@ critical hit on an attack that calls down a lightning bolt, the lightning also d
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Mythic Crafter](ref/feat/mythic-crafter), [call lightning](ref/spell/call-lightning), [control weather](ref/spell/control-weather)
-Price: 49,302 gp
+Cost: 49,302 gp
 :::

@@ -38,5 +38,5 @@ target still benefits from total [concealment](ref/rule/concealment) (50% miss c
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [phase door](ref/spell/phase-door)
-Price: 17,800 gp
+Cost: 17,800 gp
 :::

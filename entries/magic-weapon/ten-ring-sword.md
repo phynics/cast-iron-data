@@ -50,5 +50,5 @@ properties.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mage hand](ref/spell/mage-hand), [versatile weapon](ref/spell/versatile-weapon)
-Price: 7,157 gp
+Cost: 7,157 gp
 :::

@@ -39,5 +39,5 @@ for 8 rounds or until the wielder kills a second creature with the weapon, which
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [summon monster I](ref/spell/summon-monster-1)
-Price: 7,350 gp
+Cost: 7,350 gp
 :::

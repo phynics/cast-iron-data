@@ -80,5 +80,5 @@ effect is 23 and the arrow deals 100 points of damage if the saving throw is fai
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [finger of death](ref/spell/finger-of-death) (slaying arrow) or [heightened](ref/feat/heighten-spell) finger of death (greater slaying arrow)
-Price: 1,144 gp (normal), 2,032 gp (greater)
+Cost: 1,144 gp (normal), 2,032 gp (greater)
 :::

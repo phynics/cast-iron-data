@@ -41,5 +41,5 @@ save DC of the spell increases by +1, but you do not do hook hand damage).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spectral hand](ref/spell/spectral-hand)
-Price: 2,310 gp
+Cost: 2,310 gp
 :::

@@ -41,5 +41,5 @@ blade.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [circle of death](ref/spell/circle-of-death), [enervation](ref/spell/enervation), [keen edge](ref/spell/keen-edge)
-Price: 75,320 gp
+Cost: 75,320 gp
 :::

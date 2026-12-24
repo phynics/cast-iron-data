@@ -36,5 +36,5 @@ reservoir is a full-round action.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [delay poison](ref/spell/delay-poison)
-Price: -
+Cost: -
 :::

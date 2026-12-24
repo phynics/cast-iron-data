@@ -40,5 +40,5 @@ opportunity.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [litany of warding](ref/spell/litany-of-warding)
-Price: -
+Cost: -
 :::

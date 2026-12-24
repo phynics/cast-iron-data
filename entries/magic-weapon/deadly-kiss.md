@@ -40,5 +40,5 @@ with the blade results in a natural 1, the wielder exposes herself to the poison
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [unseen servant](ref/spell/unseen-servant), creator must have the poison use ability
-Price: 5,302 gp
+Cost: 5,302 gp
 :::

@@ -40,5 +40,5 @@ roll rerolled before damage is rolled.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bless](ref/spell/bless)
-Price: 9,650 gp
+Cost: 9,650 gp
 :::

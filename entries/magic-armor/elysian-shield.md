@@ -43,5 +43,5 @@ addition, once per day as a standard action, the wielder can release a wave of p
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Turn Undead](ref/feat/turn-undead), [death ward](ref/spell/death-ward), [etherealness](ref/spell/etherealness)
-Price: 26,390 gp
+Cost: 26,390 gp
 :::

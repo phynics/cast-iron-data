@@ -39,5 +39,5 @@ the attack. This combat maneuver doesn't provoke an attack of opportunity, and t
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Improved Steal](ref/feat/improved-steal), [spider climb](ref/spell/spider-climb)
-Price: -
+Cost: -
 :::

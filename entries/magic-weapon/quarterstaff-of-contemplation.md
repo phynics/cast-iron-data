@@ -41,5 +41,5 @@ body at the cost of 1 ki point instead of 2.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must be a 7th-level monk
-Price: 17,550 gp
+Cost: 17,550 gp
 :::

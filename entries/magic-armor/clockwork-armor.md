@@ -51,5 +51,5 @@ ammunition in his gear.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects)
-Price: 17,350 gp
+Cost: 17,350 gp
 :::

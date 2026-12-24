@@ -41,5 +41,5 @@ expending its daily use. When using mythic power to activate this ability, it ca
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), the crafter must be able to channel energy
-Price: -
+Cost: -
 :::

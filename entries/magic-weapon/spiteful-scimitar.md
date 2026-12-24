@@ -42,5 +42,5 @@ cause the creature to become [entangled](ref/rule/entangled) for 1d4 rounds, and
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cause fear](ref/spell/cause-fear), [death knell](ref/spell/death-knell), [rage](ref/spell/rage), [sickening entanglement](ref/spell/sickening-entanglement)
-Price: 37,815 gp
+Cost: 37,815 gp
 :::

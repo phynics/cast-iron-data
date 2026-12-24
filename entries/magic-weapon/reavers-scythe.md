@@ -40,5 +40,5 @@ wielder cannot gain another hero point from the scythe until the first is used o
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [keen edge](ref/spell/keen-edge), [malediction](ref/spell/malediction), [unholy blight](ref/spell/unholy-blight)
-Price: 40,318 gp
+Cost: 40,318 gp
 :::

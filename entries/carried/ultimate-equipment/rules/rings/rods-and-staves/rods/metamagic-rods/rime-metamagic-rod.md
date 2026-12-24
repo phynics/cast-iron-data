@@ -45,3 +45,9 @@ The wielder can cast up to three spells with the cold descriptor per day that en
 that take cold damage from that spell for a number of rounds equal to the spell's actual level as
 though using the Rime Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Rime Spell](ref/feat/rime-spell)
+:::

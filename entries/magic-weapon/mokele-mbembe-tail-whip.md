@@ -39,5 +39,5 @@ the weapon's sonic damage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shout](ref/spell/shout)
-Price: 16,301 gp
+Cost: 16,301 gp
 :::

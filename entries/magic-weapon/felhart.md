@@ -49,5 +49,5 @@ never allows a strange rider to ride it alone.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [true strike](ref/spell/true-strike)
-Price: 11,187 gp
+Cost: 11,187 gp
 :::

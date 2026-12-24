@@ -43,5 +43,5 @@ chainmail and floats in water.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [frigid touch](ref/spell/frigid-touch), [wall of ice](ref/spell/wall-of-ice)
-Price: 7,700 gp
+Cost: 7,700 gp
 :::

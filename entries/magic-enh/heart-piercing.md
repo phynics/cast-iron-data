@@ -34,5 +34,5 @@ it has one), killing it instantly.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [finger of death](ref/spell/finger-of-death), [keen edge](ref/spell/keen-edge)
-Price: -
+Cost: -
 :::

@@ -43,5 +43,5 @@ reverts to its true shape.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [polymorph any object](ref/spell/polymorph-any-object)
-Price: 7,500 gp
+Cost: 7,500 gp
 :::

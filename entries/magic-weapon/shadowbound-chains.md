@@ -45,5 +45,5 @@ shadowbound chains can summon forth only one shadow at a time.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shadow conjuration](ref/spell/shadow-conjuration)
-Price: 11,125 gp
+Cost: 11,125 gp
 :::

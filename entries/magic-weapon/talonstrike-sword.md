@@ -42,5 +42,5 @@ This is an upgraded version of the cheaper [Talon Sword](ref/magic-weapon/talon-
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dimensional anchor](ref/spell/dimensional-anchor), [shield](ref/spell/shield) or [shield of faith](ref/spell/shield-of-faith)
-Price: 18,435 gp
+Cost: 18,435 gp
 :::

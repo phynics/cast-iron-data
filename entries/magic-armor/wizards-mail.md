@@ -37,5 +37,5 @@ Dexterity bonus to AC of +8 and imposes no chance of arcane spell failure.
 
 ::: statblock
 Requirements: Armor Proficiency (light), [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [grease](ref/spell/grease), [iron body](ref/spell/iron-body)
-Price: 27,600 gp
+Cost: 27,600 gp
 :::

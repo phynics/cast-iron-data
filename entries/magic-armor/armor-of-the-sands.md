@@ -40,5 +40,5 @@ each use of this ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [stoneskin](ref/spell/stoneskin)
-Price: 7,160 gp
+Cost: 7,160 gp
 :::

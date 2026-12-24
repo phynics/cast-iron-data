@@ -38,5 +38,5 @@ rage ends, the wearer reverts to his own form.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [beast shape I](ref/spell/beast-shape-1)
-Price: 6,160 gp
+Cost: 6,160 gp
 :::

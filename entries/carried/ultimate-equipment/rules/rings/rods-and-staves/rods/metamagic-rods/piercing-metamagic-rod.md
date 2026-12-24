@@ -44,3 +44,9 @@ Construction Requirements\: Lesser piercing metamagic rod: 1,500 gp
 The wielder can cast up to three spells per day that overcome the
 [spell resistance](ref/rule/spell-resistance) of a target as though use the Piercing Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Piercing Spell](ref/feat/piercing-spell)
+:::

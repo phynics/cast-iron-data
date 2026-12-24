@@ -47,5 +47,5 @@ converts the stolen energy into positive or negative energy, as appropriate for 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cure moderate wounds](ref/spell/cure-moderate-wounds), [inflict moderate wounds](ref/spell/inflict-moderate-wounds), [vampiric touch](ref/spell/vampiric-touch)
-Price: -
+Cost: -
 :::

@@ -43,5 +43,5 @@ dagger misses, though no creature can be targeted by the dagger more than once i
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [greater magic weapon](ref/spell/magic-weapon-greater), [keen edge](ref/spell/keen-edge), [telekinesis](ref/spell/telekinesis)
-Price: 12,502 gp
+Cost: 12,502 gp
 :::

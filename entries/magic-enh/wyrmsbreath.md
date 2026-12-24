@@ -41,5 +41,5 @@ than one wyrmsbreath ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [burning hands](ref/spell/burning-hands)
-Price: +2,500 gp
+Cost: +2,500 gp
 :::

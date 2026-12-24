@@ -38,5 +38,5 @@ terrain. The terrain-striding special ability can be applied only to medium armo
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resistance](ref/spell/resistance)
-Price: +1 bonus
+Cost: +1 bonus
 :::

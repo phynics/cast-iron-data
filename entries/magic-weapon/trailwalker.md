@@ -46,5 +46,5 @@ lengthy or indirect), this is a move action instead.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dimension door](ref/spell/dimension-door)
-Price: 20,842 gp
+Cost: 20,842 gp
 :::

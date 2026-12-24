@@ -43,5 +43,5 @@ not function if the wearer hides or conceals herself in any way.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mass charm monster](ref/spell/charm-monster-mass)
-Price: 12,875 gp
+Cost: 12,875 gp
 :::

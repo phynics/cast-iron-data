@@ -48,5 +48,5 @@ wielder fire resistance 5.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fireball](ref/spell/fireball), [resist energy](ref/spell/resist-energy)
-Price: 9,582 gp
+Cost: 9,582 gp
 :::

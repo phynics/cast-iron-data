@@ -36,5 +36,5 @@ applied to combat maneuver checks to attempt bull rush, drag, reposition, and tr
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [enlarge person](ref/spell/enlarge-person)
-Price: -
+Cost: -
 :::

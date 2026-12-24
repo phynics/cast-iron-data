@@ -42,5 +42,5 @@ enhancement bonus on the ally's weapon (if any).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [magic weapon](ref/spell/magic-weapon)
-Price: -
+Cost: -
 :::

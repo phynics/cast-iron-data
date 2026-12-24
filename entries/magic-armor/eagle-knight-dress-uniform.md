@@ -42,5 +42,5 @@ enhancement bonus to AC from +2 to +5 for the next 10 minutes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [liberating command](ref/spell/liberating-command), [mage armor](ref/spell/mage-armor)
-Price: 9,175 gp
+Cost: 9,175 gp
 :::

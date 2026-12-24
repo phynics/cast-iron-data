@@ -44,5 +44,5 @@ strongly aligned traits, regardless of her actual alignment.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [undetectable alignment](ref/spell/undetectable-alignment)
-Price: -
+Cost: -
 :::

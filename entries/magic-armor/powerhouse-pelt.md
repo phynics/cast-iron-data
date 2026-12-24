@@ -39,5 +39,5 @@ score as if it were 8 higher than normal for the purpose of determining her
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [ant haul](ref/spell/ant-haul), [bull's strength](ref/spell/bulls-strength)
-Price: 1,915 gp
+Cost: 1,915 gp
 :::

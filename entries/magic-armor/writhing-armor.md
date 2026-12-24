@@ -39,5 +39,5 @@ bonus to AC for 1 round when taking the [withdraw](ref/rule/withdraw) action as 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate rope](ref/spell/animate-rope)
-Price: 4,980 gp
+Cost: 4,980 gp
 :::

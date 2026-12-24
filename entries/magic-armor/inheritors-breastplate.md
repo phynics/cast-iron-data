@@ -40,5 +40,5 @@ per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bless weapon](ref/spell/bless-weapon), [remove fear](ref/spell/remove-fear)
-Price: 1,390 gp
+Cost: 1,390 gp
 :::

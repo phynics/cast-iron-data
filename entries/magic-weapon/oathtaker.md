@@ -42,5 +42,5 @@ removed by the wielder.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mark of justice](ref/spell/mark-of-justice), [slay living](ref/spell/slay-living)
-Price: 9,440 gp
+Cost: 9,440 gp
 :::

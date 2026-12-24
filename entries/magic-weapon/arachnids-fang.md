@@ -38,5 +38,5 @@ released on a given attack.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [touch injection](ref/spell/touch-injection)
-Price: 9,302 gp
+Cost: 9,302 gp
 :::

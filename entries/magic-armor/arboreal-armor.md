@@ -39,5 +39,5 @@ wearer can use this ability for up to 10 rounds per day, though the rounds need 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [baleful polymorph](ref/spell/baleful-polymorph), [barkskin](ref/spell/barkskin)
-Price: 9,420 gp
+Cost: 9,420 gp
 :::

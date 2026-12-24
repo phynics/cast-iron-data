@@ -41,5 +41,5 @@ of damage when attempting this check, regardless of whether it succeeds or fails
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [faerie fire](ref/spell/faerie-fire)
-Price: 18,324 gp
+Cost: 18,324 gp
 :::

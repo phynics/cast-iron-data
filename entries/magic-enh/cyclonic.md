@@ -38,5 +38,5 @@ liquid or gaseous environmental factors.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [air bubble](ref/spell/air-bubble)
-Price: -
+Cost: -
 :::

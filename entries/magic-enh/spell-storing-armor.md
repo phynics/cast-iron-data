@@ -42,7 +42,7 @@ armor emits a strong aura of the evocation school, plus the aura of the stored s
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must be a caster of at least 12th level
-Price: +1 bonus
+Cost: +1 bonus
 :::
 
 > _See also: [spell storing weapon enhancement](ref/magic-enh/spell-storing)_

@@ -42,5 +42,5 @@ waters, but these adornments don't impact the weapon's buoyancy.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [levitate](ref/spell/levitate), [slow](ref/spell/slow)
-Price: 4,305 gp
+Cost: 4,305 gp
 :::

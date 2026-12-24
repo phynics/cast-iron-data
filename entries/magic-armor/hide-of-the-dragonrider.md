@@ -47,5 +47,5 @@ on Fortitude saves against the effects of cold weather.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [heroism](ref/spell/heroism), [resist energy](ref/spell/resist-energy), [shield](ref/spell/shield) or [shield of faith](ref/spell/shield-of-faith), creator must have 5 ranks in the Ride skill
-Price: 9,405 gp
+Cost: 9,405 gp
 :::

@@ -1,7 +1,7 @@
 +++
 id = "ref/magic-wondrous/starfaring-robes"
 kind = "item"
-title = "Starfaring Robes"
+title = "Starfaring Robe"
 source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "starfaring_robes", path = "json/magic_wondrous_belt_body_chest.json" },

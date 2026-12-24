@@ -42,5 +42,5 @@ time the wielder enters a rage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor); [chaos hammer](ref/spell/chaos-hammer); [fireball](ref/spell/fireball), [flame blade](ref/spell/flame-blade), or [flame strike](ref/spell/flame-strike); creator must be chaotic
-Price: 30,840 gp
+Cost: 30,840 gp
 :::

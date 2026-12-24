@@ -39,5 +39,5 @@ she activates this ability - once chosen, it cannot be changed.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [righteous might](ref/spell/righteous-might)
-Price: 6,350 gp
+Cost: 6,350 gp
 :::

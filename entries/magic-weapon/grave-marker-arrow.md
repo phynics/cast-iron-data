@@ -40,5 +40,5 @@ their normal behavior.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [command undead](ref/spell/command-undead)
-Price: 157 gp
+Cost: 157 gp
 :::

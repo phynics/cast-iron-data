@@ -37,5 +37,5 @@ a Reflex save to quench the flames; failure results in another 1d6 points of fir
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor); [burning gaze](ref/spell/burning-gaze); [flame blade](ref/spell/flame-blade), [flame strike](ref/spell/flame-strike), or [fireball](ref/spell/fireball)
-Price: 198 gp
+Cost: 198 gp
 :::

@@ -43,5 +43,5 @@ becomes permanently nonmagical.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [teleport](ref/spell/teleport)
-Price: 15,670 gp
+Cost: 15,670 gp
 :::

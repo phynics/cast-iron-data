@@ -41,5 +41,5 @@ language.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [freedom of movement](ref/spell/freedom-of-movement), [tongues](ref/spell/tongues), [water breathing](ref/spell/water-breathing)
-Price: 13,150 gp
+Cost: 13,150 gp
 :::

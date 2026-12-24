@@ -39,5 +39,5 @@ The listed price is for 50 pieces of phantom ammunition.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disintegrate](ref/spell/disintegrate), [make whole](ref/spell/make-whole)
-Price: 1,000 gp
+Cost: 1,000 gp
 :::

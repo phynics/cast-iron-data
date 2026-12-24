@@ -39,5 +39,5 @@ physical host unless it escapes or bursts the net.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [forcecage](ref/spell/forcecage)
-Price: 5,320 gp
+Cost: 5,320 gp
 :::

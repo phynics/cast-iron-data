@@ -44,5 +44,5 @@ natural paralytic. The target of a successful critical hit made with these armor
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [ethereal jaunt](ref/spell/ethereal-jaunt), [hold monster](ref/spell/hold-monster)
-Price: 41,900 gp
+Cost: 41,900 gp
 :::

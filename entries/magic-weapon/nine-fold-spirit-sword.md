@@ -56,5 +56,5 @@ charge per week.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dispel evil](ref/spell/dispel-evil), [disrupting weapon](ref/spell/disrupting-weapon), [plane shift](ref/spell/plane-shift), [summon monster I](ref/spell/summon-monster-1)
-Price: 14,560 gp
+Cost: 14,560 gp
 :::

@@ -15,7 +15,7 @@ kind = "item"
 category = "Artifacts"
 price = "-"
 weight = "3 lbs."
-slot = "none"
+slot = "head"
 aura = "strong transmutation"
 caster_level = "20th"
 +++
@@ -23,7 +23,7 @@ caster_level = "20th"
 ::: statblock
 Aura: strong transmutation
 CL: 20th
-Slot: none
+Slot: head
 Price: -
 Weight: 3 lbs.
 :::

@@ -1,7 +1,7 @@
 +++
 id = "ref/magic-weapon/stirge-lance"
 kind = "item"
-title = "Stirge Lance"
+title = "Stirge Lancet"
 source_ids = ["spymasters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stirge_lance", path = "json/magic_weapon.json" },
@@ -52,5 +52,5 @@ destroyed, but must be retrieved manually.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects), [returning weapon](ref/spell/returning-weapon)
-Price: 4,400 gp
+Cost: 4,400 gp
 :::

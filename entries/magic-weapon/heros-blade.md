@@ -39,5 +39,5 @@ longsword.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [heroic fortune](ref/spell/heroic-fortune)
-Price: 8,815 gp
+Cost: 8,815 gp
 :::

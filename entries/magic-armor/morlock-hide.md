@@ -41,5 +41,5 @@ rolls.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [alter self](ref/spell/alter-self), [invisibility](ref/spell/invisibility)
-Price: 4,535 gp
+Cost: 4,535 gp
 :::

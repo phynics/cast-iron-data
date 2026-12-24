@@ -44,5 +44,5 @@ a mind-affecting sonic effect, and has no effect on creatures that do not use a 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [confusion](ref/spell/confusion)
-Price: 7,675 gp
+Cost: 7,675 gp
 :::

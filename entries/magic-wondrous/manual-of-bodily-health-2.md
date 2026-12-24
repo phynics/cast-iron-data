@@ -16,7 +16,7 @@ page = "522"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "27,500 gp (+1), 55,000 gp (+2), 82,500 gp (+3), 110,000 gp (+4), 137,500 gp (+5)"
+price = "55,000 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "strong universal"
@@ -29,7 +29,7 @@ caster_level = "17th"
 Aura: strong universal
 CL: 17th
 Slot: none
-Price: 27,500 gp (+1), 55,000 gp (+2), 82,500 gp (+3), 110,000 gp (+4), 137,500 gp (+5)
+Price: 55,000 gp
 Weight: 5 lbs.
 :::
 
@@ -42,5 +42,5 @@ score. Once the book is read, the magic disappears from the pages and it becomes
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [wish](ref/spell/wish) or [miracle](ref/spell/miracle)
-Cost: 26,250 gp (+1), 52,500 gp (+2), 78,750 gp (+3), 105,000 gp (+4), 131,250 gp (+5)
+Cost: 52,500 gp
 :::

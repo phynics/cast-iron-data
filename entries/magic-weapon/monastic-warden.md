@@ -47,5 +47,5 @@ and negates the daze effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [arrow of law](ref/spell/arrow-of-law)
-Price: 11,930 gp
+Cost: 11,930 gp
 :::

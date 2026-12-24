@@ -43,5 +43,5 @@ to its enhancement bonus.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [enlarge person](ref/spell/enlarge-person)
-Price: +3 bonus
+Cost: +3 bonus
 :::

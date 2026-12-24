@@ -42,5 +42,5 @@ points of bleed damage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [enervation](ref/spell/enervation)
-Price: 13,616 gp
+Cost: 13,616 gp
 :::

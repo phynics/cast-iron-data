@@ -13,7 +13,7 @@ page = "16"
 [fields]
 kind = "item"
 category = "Magic Tattoos"
-price = "6,000 gp (Lesser), 21,000 gp (Normal), 48,000 gp (Greater)"
+price = "6,000 gp"
 weight = "-"
 slot = "none"
 aura = "faint evocation"
@@ -26,7 +26,7 @@ caster_level = "5th"
 Aura: faint evocation
 CL: 5th
 Slot: none
-Price: 6,000 gp (Lesser), 21,000 gp (Normal), 48,000 gp (Greater)
+Price: 6,000 gp
 Weight: -
 :::
 
@@ -46,5 +46,5 @@ casting of a spell of up to 3rd level, 6th level, or 9th level respectively.
 
 ::: statblock
 Requirements: [Inscribe Magical Tattoo](ref/feat/inscribe-magical-tattoo), [Silent Spell](ref/feat/silent-spell), [Still Spell](ref/feat/still-spell)
-Cost: 3,000 gp (lesser), 10,500 gp (normal), 24,000 gp (greater)
+Cost: 3,000 gp
 :::

@@ -49,5 +49,5 @@ spell level of the dispelled spell instead of healing 1d4 points of damage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [gaseous form](ref/spell/gaseous-form), [greater dispel magic](ref/spell/dispel-magic-greater), [holy aura](ref/spell/holy-aura), creator must be good
-Price: 102,630 gp
+Cost: 102,630 gp
 :::

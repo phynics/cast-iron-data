@@ -42,5 +42,5 @@ ability to the weapon for 24 hours.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [commune](ref/spell/commune)
-Price: 7,820 gp
+Cost: 7,820 gp
 :::

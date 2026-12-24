@@ -38,5 +38,5 @@ able to make attacks while pinned, the armor does not grant its DR.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [stoneskin](ref/spell/stoneskin)
-Price: +1 bonus
+Cost: +1 bonus
 :::

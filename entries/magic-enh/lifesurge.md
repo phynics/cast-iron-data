@@ -50,5 +50,5 @@ dissipating.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Channel Smite](ref/feat/channel-smite), [cure serious wounds](ref/spell/cure-serious-wounds), [death ward](ref/spell/death-ward), [disrupt undead](ref/spell/disrupt-undead)
-Price: -
+Cost: -
 :::

@@ -42,5 +42,5 @@ round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [etherealness](ref/spell/etherealness), [resilient sphere](ref/spell/resilient-sphere), [shield](ref/spell/shield)
-Price: 23,530 gp
+Cost: 23,530 gp
 :::

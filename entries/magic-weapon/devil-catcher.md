@@ -39,5 +39,5 @@ to free themselves from a devil catcher.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dimensional anchor](ref/spell/dimensional-anchor), [invisibility purge](ref/spell/invisibility-purge)
-Price: 15,320 gp
+Cost: 15,320 gp
 :::

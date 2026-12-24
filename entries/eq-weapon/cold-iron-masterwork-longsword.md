@@ -24,7 +24,7 @@ This nonmagical [longsword](ref/eq-weapon/longsword) is crafted out of
 has a +1 enhancement bonus on attack rolls.
 
 ::: statblock
-Cost: 330 gp
+Price: 330 gp
 Weight: 4 lbs.
 Damage: 1d6 (small), 1d8 (medium)
 Critical: 19-20/×2

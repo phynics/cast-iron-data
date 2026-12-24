@@ -37,5 +37,5 @@ designated foe.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [magic weapon](ref/spell/magic-weapon), creator must have 5 ranks in Craft (weapons)
-Price: 3,820 gp
+Cost: 3,820 gp
 :::

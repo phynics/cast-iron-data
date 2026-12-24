@@ -37,5 +37,5 @@ shields, and tower shields, but not light armor or bucklers.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [heroism](ref/spell/heroism)
-Price: +1 bonus
+Cost: +1 bonus
 :::

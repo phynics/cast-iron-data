@@ -40,5 +40,5 @@ dropped or withdrawn, such as by making additional attacks with the weapon.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [hold person](ref/spell/hold-person), [shrink item](ref/spell/shrink-item)
-Price: 2,115 gp
+Cost: 2,115 gp
 :::

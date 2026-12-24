@@ -45,5 +45,5 @@ remaining distance as normal.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cape of wasps](ref/spell/cape-of-wasps)
-Price: 3,365 gp
+Cost: 3,365 gp
 :::

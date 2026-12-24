@@ -36,5 +36,5 @@ luck bonus on all saving throws.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [divine favor](ref/spell/divine-favor)
-Price: 2,000 gp
+Cost: 2,000 gp
 :::

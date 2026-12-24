@@ -41,5 +41,5 @@ equipment that grants a shield bonus.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shatter](ref/spell/shatter), [true strike](ref/spell/true-strike), creator must be an Ulfen
-Price: 10,310 gp
+Cost: 10,310 gp
 :::

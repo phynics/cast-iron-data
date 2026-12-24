@@ -44,5 +44,5 @@ wild magic trait. The effects of multiple hits from an erratic blade don't stack
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [antimagic field](ref/spell/antimagic-field), [major creation](ref/spell/major-creation)
-Price: 11,315 gp
+Cost: 11,315 gp
 :::

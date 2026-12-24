@@ -704,7 +704,7 @@ title = "Ring of Retribution"
 :::
 
 ::: entry-link
-target = "ref/magic-ring/ring-of-return"
+target = "ref/magic-ring/ring-of-return-dimension-door"
 title = "Ring of Return"
 :::
 

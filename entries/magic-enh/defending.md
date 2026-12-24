@@ -40,5 +40,5 @@ lasts until his next turn. This ability can only be placed on melee weapons.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shield](ref/spell/shield) or [shield of faith](ref/spell/shield-of-faith)
-Price: -
+Cost: -
 :::

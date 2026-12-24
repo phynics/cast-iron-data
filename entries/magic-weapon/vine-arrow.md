@@ -37,5 +37,5 @@ succeeds at a DC 13 Reflex save.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [entangle](ref/spell/entangle)
-Price: 40 gp
+Cost: 40 gp
 :::

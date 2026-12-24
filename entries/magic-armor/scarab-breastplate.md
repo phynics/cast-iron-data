@@ -51,5 +51,5 @@ _[vermin shape II](ref/spell/vermin-shape-2)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [creeping doom](ref/spell/creeping-doom), [spell turning](ref/spell/spell-turning), [vermin shape II](ref/spell/vermin-shape-2)
-Price: 16,350 gp
+Cost: 16,350 gp
 :::

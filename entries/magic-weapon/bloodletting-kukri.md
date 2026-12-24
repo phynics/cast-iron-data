@@ -39,5 +39,5 @@ Temporary hit points bestowed by the bloodletting kukri last for 1 minute.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [vampiric touch](ref/spell/vampiric-touch)
-Price: 3,308 gp
+Cost: 3,308 gp
 :::

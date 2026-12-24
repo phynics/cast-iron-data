@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "tomb-of-the-iron-medusa"
-page = "13"
+page = "23"
 
 [fields]
 kind = "item"

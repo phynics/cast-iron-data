@@ -51,5 +51,5 @@ special power again until 24 hours have passed from the time he made the oath.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must be an elf
-Price: 13,100 gp
+Cost: 13,100 gp
 :::

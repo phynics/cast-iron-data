@@ -37,5 +37,5 @@ As [slick](ref/magic-enh/slick), except it grants a +10 competence bonus on Esca
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [grease](ref/spell/grease)
-Price: +7,500 gp
+Cost: +7,500 gp
 :::

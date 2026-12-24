@@ -38,5 +38,5 @@ gains a range increment of 10 feet and can be thrown by a wielder proficient in 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [magic stone](ref/spell/magic-stone)
-Price: -
+Cost: -
 :::

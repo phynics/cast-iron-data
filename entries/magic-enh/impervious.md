@@ -41,7 +41,7 @@ enhancement bonus.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fabricate](ref/spell/fabricate), [make whole](ref/spell/make-whole)
-Price: +1,500 gp
+Cost: +1,500 gp
 :::
 
 > _See also: [impervious armor enhancement](ref/magic-enh/impervious-armor)_

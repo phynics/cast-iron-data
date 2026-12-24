@@ -38,5 +38,5 @@ armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [feather fall](ref/spell/feather-fall)
-Price: 500 gp
+Cost: 500 gp
 :::

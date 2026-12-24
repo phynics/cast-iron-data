@@ -39,5 +39,5 @@ attack. The ray deals 4d6 points of fire damage on a successful hit.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [scorching ray](ref/spell/scorching-ray) and [fireball](ref/spell/fireball), [flame blade](ref/spell/flame-blade), or [flame strike](ref/spell/flame-strike)
-Price: 10,515 gp
+Cost: 10,515 gp
 :::

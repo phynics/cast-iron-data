@@ -40,5 +40,5 @@ Acrobatics checks to reduce damage from [falls](ref/rule/falling), a +5 bonus to
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [alter self](ref/spell/alter-self), creator must have 5 ranks in Acrobatics and Escape Artist
-Price: 6,160 gp
+Cost: 6,160 gp
 :::

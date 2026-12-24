@@ -42,5 +42,5 @@ ability up to three times per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fear](ref/spell/fear)
-Price: 19,432 gp
+Cost: 19,432 gp
 :::

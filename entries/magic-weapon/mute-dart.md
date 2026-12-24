@@ -37,5 +37,5 @@ feet. If a creature is struck, it can resist the _[silence](ref/spell/silence)_ 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [silence](ref/spell/silence)
-Price: 286 gp
+Cost: 286 gp
 :::

@@ -39,5 +39,5 @@ armor special ability, the miss chance increases to 50%.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shadow walk](ref/spell/shadow-walk)
-Price: +2 bonus
+Cost: +2 bonus
 :::

@@ -37,5 +37,5 @@ spell or effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dispel magic](ref/spell/dispel-magic), [freedom of movement](ref/spell/freedom-of-movement)
-Price: +3,500 gp
+Cost: +3,500 gp
 :::

@@ -42,5 +42,5 @@ human-[bane](ref/magic-enh/bane) armor spikes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [beast shape I](ref/spell/beast-shape-1), [disguise self](ref/spell/disguise-self), [summon monster I](ref/spell/summon-monster-1)
-Price: 9,025 gp
+Cost: 9,025 gp
 :::

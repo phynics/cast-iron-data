@@ -46,5 +46,5 @@ effect. This manifests as a pulsating darkness emerging from the bow and swallow
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [dust of twilight](ref/spell/dust-of-twilight), [thundering drums](ref/spell/thundering-drums)
-Price: 13,750 gp
+Cost: 13,750 gp
 :::

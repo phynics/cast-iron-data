@@ -43,3 +43,9 @@ Construction Requirements\: Greater persistent metamagic rod: 36,500 gp
 ::: paragraph statline
 The wielder can cast up to three spells per day as though using the Persistent Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Persistent Spell](ref/feat/persistent-spell)
+:::

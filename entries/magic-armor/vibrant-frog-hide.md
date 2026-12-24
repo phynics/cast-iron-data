@@ -52,5 +52,5 @@ attack (including any attacks of opportunity).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [beast shape II](ref/spell/beast-shape-2), [poison](ref/spell/poison)
-Price: 14,000 gp
+Cost: 14,000 gp
 :::

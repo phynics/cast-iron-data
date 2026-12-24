@@ -40,5 +40,5 @@ third and following rounds.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [owl's wisdom](ref/spell/owls-wisdom)
-Price: -
+Cost: -
 :::

@@ -40,5 +40,5 @@ effect is a free action.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fire shield](ref/spell/fire-shield)
-Price: 6,300 gp
+Cost: 6,300 gp
 :::

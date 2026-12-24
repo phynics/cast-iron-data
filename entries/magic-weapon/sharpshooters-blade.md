@@ -48,5 +48,5 @@ purpose of overcoming [damage reduction](ref/rule/damage-reduction).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [greater magic weapon](ref/spell/magic-weapon-greater), [versatile weapon](ref/spell/versatile-weapon)
-Price: 3,805 gp
+Cost: 3,805 gp
 :::

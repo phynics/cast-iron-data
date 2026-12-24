@@ -53,7 +53,7 @@ bows have the following powers.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [call lightning](ref/spell/call-lightning), the willing service of one Huge lighting elemental for at least 100 years
-Price: 27,300 gp
+Cost: 27,300 gp
 :::
 
 ### Statistics

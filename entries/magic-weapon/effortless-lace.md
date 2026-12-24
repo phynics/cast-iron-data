@@ -47,5 +47,5 @@ dispel the magic of the weapon or cause the weapon to gain the [broken](ref/misc
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shrink item](ref/spell/shrink-item)
-Price: 1,250 gp
+Cost: 1,250 gp
 :::

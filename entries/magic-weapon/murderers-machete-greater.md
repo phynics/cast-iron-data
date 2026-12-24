@@ -36,5 +36,5 @@ This item functions like a [murderer's machete](ref/magic-weapon/murderers-mache
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [cruel jaunt](ref/spell/cruel-jaunt), [keen edge](ref/spell/keen-edge), creator must sacrifice a sentient living creature
-Price: 39,310 gp
+Cost: 39,310 gp
 :::

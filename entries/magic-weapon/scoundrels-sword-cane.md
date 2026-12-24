@@ -47,5 +47,5 @@ instead of her own size modifier.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [arcane eye](ref/spell/arcane-eye), [obscure object](ref/spell/obscure-object)
-Price: 10,635 gp
+Cost: 10,635 gp
 :::

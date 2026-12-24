@@ -40,5 +40,5 @@ _[gust of wind](ref/spell/gust-of-wind)_ spell.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength), [gust of wind](ref/spell/gust-of-wind)
-Price: 8,170 gp
+Cost: 8,170 gp
 :::

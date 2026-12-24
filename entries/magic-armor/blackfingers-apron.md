@@ -40,5 +40,5 @@ crumbles into dust if it is not used within 1 minute.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [negate aroma](ref/spell/negate-aroma), [stinking cloud](ref/spell/stinking-cloud), [web](ref/spell/web)
-Price: 2,700 gp
+Cost: 2,700 gp
 :::

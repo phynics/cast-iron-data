@@ -14,6 +14,8 @@ page = "15"
 kind = "item"
 category = "Necrografts"
 price = "20,000 gp"
+weight = "4 lbs."
+slot = "none"
 aura = "faint abjuration and necromancy"
 caster_level = "5th"
 +++
@@ -21,9 +23,9 @@ caster_level = "5th"
 ::: statblock
 Aura: faint abjuration and necromancy
 CL: 5th
-Slot:
+Slot: none
 Price: 20,000 gp
-Weight: —
+Weight: 4 lbs.
 :::
 
 This necrograft weaves strips of rotted skin across the bearer's body in a grisly process of

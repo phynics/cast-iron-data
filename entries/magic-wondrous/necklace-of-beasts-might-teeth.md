@@ -13,20 +13,20 @@ page = "29"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "6,000 gp (Eyes), 8,000 gp (Hair), 8,000 gp (Horn), 9,000 gp (Claws), 9,000 gp (Scales), 12,000 gp (Bones), 12,000 gp (Teeth)"
+price = "12,000 gp"
 weight = "-"
 slot = "neck"
-aura = "varies"
-caster_level = "varies"
+aura = "moderate transmutation"
+caster_level = "8th"
 +++
 
 ## Necklace of Beast's Might
 
 ::: statblock
-Aura: varies
-CL: varies
+Aura: moderate transmutation
+CL: 8th
 Slot: neck
-Price: 6,000 gp (Eyes), 8,000 gp (Hair), 8,000 gp (Horn), 9,000 gp (Claws), 9,000 gp (Scales), 12,000 gp (Bones), 12,000 gp (Teeth)
+Price: 12,000 gp
 Weight: -
 :::
 
@@ -67,5 +67,5 @@ transmutation; **CL** 8th; [magic weapon](ref/spell/magic-weapon).
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [locate creature](ref/spell/locate-creature), additional spells (see text)
-Cost: 3,000 gp (Eyes), 4,000 gp (Hair), 4,000 gp (Horn), 4,500 gp (Claws), 4,500 gp (Scales), 6,000 gp (Bones), 6,000 gp (Teeth)
+Cost: 6,000 gp
 :::

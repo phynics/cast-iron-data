@@ -44,3 +44,9 @@ Echoing Metamagic Rod\: Greater echoing metamagic rod: 121,500 gp
 The wielder can cast up to three spells per day that can be cast an additional time that day as if
 using the Echoing Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Echoing Spell](ref/feat/echoing-spell)
+:::

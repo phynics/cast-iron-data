@@ -43,5 +43,5 @@ both items unharmed.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [wood shape](ref/spell/wood-shape)
-Price: 2,370 gp
+Cost: 2,370 gp
 :::

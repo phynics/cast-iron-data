@@ -38,5 +38,5 @@ thereafter. It is staggered for 1 round even on a successful save.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resonating word](ref/spell/resonating-word), [summon monster I](ref/spell/summon-monster-1)
-Price: 16,155 gp
+Cost: 16,155 gp
 :::

@@ -41,5 +41,5 @@ this feature is entirely decorative and has no other effect on the armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [control undead](ref/spell/control-undead)
-Price: +24,500 gp
+Cost: +24,500 gp
 :::

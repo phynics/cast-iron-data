@@ -41,5 +41,5 @@ the wielder's total Hit Dice.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [enervation](ref/spell/enervation)
-Price: 9,918 gp
+Cost: 9,918 gp
 :::

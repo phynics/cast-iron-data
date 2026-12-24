@@ -15,7 +15,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "27,000 gp"
 weight = "4 lbs."
-slot = "none"
+slot = "weapon"
 aura = "moderate transmutation"
 caster_level = "11th"
 +++
@@ -23,7 +23,7 @@ caster_level = "11th"
 ::: statblock
 Aura: moderate transmutation
 CL: 11th
-Slot: none
+Slot: weapon
 Price: 27,000 gp
 Weight: 4 lbs.
 :::
@@ -39,5 +39,5 @@ _[feather fall](ref/spell/feather-fall)_ at will.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [feather fall](ref/spell/feather-fall), [fly](ref/spell/fly)
-Price: 13,500 gp
+Cost: 13,500 gp
 :::

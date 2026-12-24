@@ -40,5 +40,5 @@ effects. The viridium has been strengthened, so the weapon isn't fragile.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [remove disease](ref/spell/remove-disease)
-Price: 2,815 gp
+Cost: 2,815 gp
 :::

@@ -46,5 +46,5 @@ flames until the next day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fear](ref/spell/fear), [scorching ray](ref/spell/scorching-ray), [unholy blight](ref/spell/unholy-blight)
-Price: 19,805 gp
+Cost: 19,805 gp
 :::

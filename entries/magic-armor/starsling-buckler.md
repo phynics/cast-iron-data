@@ -47,5 +47,5 @@ automatically after 1 minute.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [light](ref/spell/light), [magic stone](ref/spell/magic-stone)
-Price: 7,000 gp
+Cost: 7,000 gp
 :::

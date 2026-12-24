@@ -40,5 +40,5 @@ the Flotsam Graveyard.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [warp wood](ref/spell/warp-wood), creator must be a gillman
-Price: 17,655 gp
+Cost: 17,655 gp
 :::

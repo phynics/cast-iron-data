@@ -45,5 +45,5 @@ _[death knell](ref/spell/death-knell)_ on that victim (Will DC 13 negates).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death knell](ref/spell/death-knell), [inflict critical wounds](ref/spell/inflict-critical-wounds)
-Price: 7,318 gp
+Cost: 7,318 gp
 :::

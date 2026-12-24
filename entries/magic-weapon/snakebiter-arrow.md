@@ -44,5 +44,5 @@ carried in a pouch rather than a quiver to prevent them from getting loose.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects), [poison](ref/spell/poison), [true strike](ref/spell/true-strike)
-Price: 156 gp
+Cost: 156 gp
 :::

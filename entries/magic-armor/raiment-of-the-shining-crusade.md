@@ -44,5 +44,5 @@ originating from creatures with an evil alignment. This effect lasts for 1 round
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [holy smite](ref/spell/holy-smite), [protection from evil](ref/spell/protection-from-evil)
-Price: 10,750 gp
+Cost: 10,750 gp
 :::

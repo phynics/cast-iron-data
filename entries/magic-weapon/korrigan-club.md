@@ -40,5 +40,5 @@ activate this special ability until the lost length regrows.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects), [blindness/deafness](ref/spell/blindness-deafness)
-Price: 6,700 gp
+Cost: 6,700 gp
 :::

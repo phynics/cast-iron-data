@@ -14,7 +14,7 @@ page = "63"
 kind = "item"
 category = "Wondrous Items"
 price = "2,750 gp"
-weight = "3 lbs."
+weight = "4 lbs."
 slot = "body"
 aura = "faint divination"
 caster_level = "3rd"
@@ -25,7 +25,7 @@ Aura: faint divination
 CL: 3rd
 Slot: body
 Price: 2,750 gp
-Weight: 3 lbs.
+Weight: 4 lbs.
 :::
 
 This wet suit protects against [environmental cold damage and hypothermia](ref/rule/cold-dangers).

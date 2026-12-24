@@ -36,5 +36,5 @@ _guidance, stone fist,_ and _[touch of fatigue](ref/spell/touch-of-fatigue)_ eac
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [guidance](ref/spell/guidance), [stone fist](ref/spell/stone-fist), [touch of fatigue](ref/spell/touch-of-fatigue)
-Price: 2,010 gp
+Cost: 2,010 gp
 :::

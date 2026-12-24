@@ -39,5 +39,5 @@ _[color spray](ref/spell/color-spray)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [color spray](ref/spell/color-spray), [eagle's splendor](ref/spell/eagles-splendor)
-Price: 2,778 gp
+Cost: 2,778 gp
 :::

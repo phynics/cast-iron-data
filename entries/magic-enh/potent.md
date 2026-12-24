@@ -37,5 +37,5 @@ give it the ability to bypass [damage reduction](ref/rule/damage-reduction). The
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [greater heroism](ref/spell/heroism-greater), [greater magic weapon](ref/spell/magic-weapon-greater)
-Price: -
+Cost: -
 :::

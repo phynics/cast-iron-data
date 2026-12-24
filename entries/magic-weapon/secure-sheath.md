@@ -38,5 +38,5 @@ Strength check to pull it out.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [glue seal](ref/spell/glue-seal)
-Price: 250 gp
+Cost: 250 gp
 :::

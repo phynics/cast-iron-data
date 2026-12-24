@@ -39,5 +39,5 @@ banner ability), the morale bonus increases to +6.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [remove fear](ref/spell/remove-fear)
-Price: +2,500 gp
+Cost: +2,500 gp
 :::

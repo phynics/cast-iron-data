@@ -38,5 +38,5 @@ remaining touches with that spell are harmlessly discharged.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spectral hand](ref/spell/spectral-hand), creator must have the spellstrike class feature
-Price: -
+Cost: -
 :::

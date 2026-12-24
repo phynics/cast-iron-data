@@ -43,5 +43,5 @@ hit points in this form and can be converted back into shield form on command.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [major creation](ref/spell/major-creation)
-Price: 2,450 gp
+Cost: 2,450 gp
 :::

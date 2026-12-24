@@ -42,5 +42,5 @@ the greater distracting weapon's effect instead.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [qualm](ref/spell/qualm)
-Price: -
+Cost: -
 :::

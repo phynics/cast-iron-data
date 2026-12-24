@@ -40,5 +40,5 @@ does leave the water, her surprise round turn immediately ends.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [grease](ref/spell/grease), [invisibility](ref/spell/invisibility), [touch of the sea](ref/spell/touch-of-the-sea)
-Price: 5,660 gp
+Cost: 5,660 gp
 :::

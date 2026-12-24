@@ -49,5 +49,5 @@ determines what information she learns.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mind probe](ref/spell/mind-probe)
-Price: 18,302 gp
+Cost: 18,302 gp
 :::

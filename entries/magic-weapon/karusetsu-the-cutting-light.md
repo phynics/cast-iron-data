@@ -43,5 +43,5 @@ a DC 14 Reflex save or be [blinded](ref/misc/blinded) for 1d4 rounds.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mage's sword](ref/spell/mages-sword), [searing light](ref/spell/searing-light)
-Price: 33,930 gp
+Cost: 33,930 gp
 :::

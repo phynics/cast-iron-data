@@ -47,5 +47,5 @@ their productivity increased in this way.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [litany of entanglement](ref/spell/litany-of-entanglement), [plant growth](ref/spell/plant-growth), [speak with plants](ref/spell/speak-with-plants), creator must be an elf
-Price: 9,650 gp
+Cost: 9,650 gp
 :::

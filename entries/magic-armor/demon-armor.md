@@ -49,5 +49,5 @@ while the armor is worn.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [contagion](ref/spell/contagion)
-Price: 26,955 gp
+Cost: 26,955 gp
 :::

@@ -15,7 +15,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "8,902 gp"
 weight = "1 lb."
-slot = "none"
+slot = "weapon"
 aura = "moderate conjuration"
 caster_level = "8th"
 +++
@@ -23,7 +23,7 @@ caster_level = "8th"
 ::: statblock
 Aura: moderate conjuration
 CL: 8th
-Slot: none
+Slot: weapon
 Price: 8,902 gp
 Weight: 1 lb.
 :::
@@ -40,5 +40,5 @@ animated by necromancy magic such as [animate dead](ref/spell/animate-dead) or
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [sanctify corpse](ref/spell/sanctify-corpse), [summon monster I](ref/spell/summon-monster-1)
-Price: 4,602 gp
+Cost: 4,602 gp
 :::

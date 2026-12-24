@@ -41,5 +41,5 @@ that last for 10 minutes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cause fear](ref/spell/cause-fear), [death knell](ref/spell/death-knell)
-Price: -
+Cost: -
 :::

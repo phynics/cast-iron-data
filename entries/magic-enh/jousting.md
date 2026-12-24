@@ -38,5 +38,5 @@ This suit of armor helps its wearer remain mounted and in control of his mount. 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must have 5 ranks in Ride
-Price: +1,875 gp
+Cost: +1,875 gp
 :::

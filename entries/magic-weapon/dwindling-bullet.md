@@ -38,5 +38,5 @@ _[reduce person](ref/spell/reduce-person)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [reduce person](ref/spell/reduce-person)
-Price: 86 gp
+Cost: 86 gp
 :::

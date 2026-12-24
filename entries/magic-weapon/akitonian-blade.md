@@ -39,5 +39,5 @@ nonlethal damage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [feather fall](ref/spell/feather-fall), [longstrider](ref/spell/longstrider)
-Price: 4,311 gp
+Cost: 4,311 gp
 :::

@@ -37,5 +37,5 @@ target square.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [stone call](ref/spell/stone-call)
-Price: 18,320 gp
+Cost: 18,320 gp
 :::

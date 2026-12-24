@@ -43,5 +43,5 @@ it were holding a [sunrod](ref/eq-misc/sunrod).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [wandering star motes](ref/spell/wandering-star-motes), creator must be proficient with shortbow
-Price: 10,037 gp
+Cost: 10,037 gp
 :::

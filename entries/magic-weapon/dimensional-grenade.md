@@ -41,5 +41,5 @@ grenade is consumed in the attack.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dimension door](ref/spell/dimension-door), [mass daze](ref/spell/daze-mass)
-Price: 750 gp
+Cost: 750 gp
 :::

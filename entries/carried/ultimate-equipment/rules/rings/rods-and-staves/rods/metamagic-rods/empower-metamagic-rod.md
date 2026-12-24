@@ -44,3 +44,9 @@ Empower Metamagic Rod\: Lesser empower metamagic rod: 9,000 gp
 The wielder can cast up to three spells per day that are empowered as though using the Empower Spell
 feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Empower Spell](ref/feat/empower-spell)
+:::

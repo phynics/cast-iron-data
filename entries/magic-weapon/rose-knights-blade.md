@@ -51,5 +51,5 @@ standard action to remove one of these mind-affecting conditions from the ally.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [aid](ref/spell/aid), [break enchantment](ref/spell/break-enchantment)
-Price: 15,015 gp
+Cost: 15,015 gp
 :::

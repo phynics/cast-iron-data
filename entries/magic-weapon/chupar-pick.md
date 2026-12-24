@@ -41,5 +41,5 @@ additional effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [haste](ref/spell/haste), one [chupacabra](ref/monster/chupacabra) fang
-Price: 12,304 gp
+Cost: 12,304 gp
 :::

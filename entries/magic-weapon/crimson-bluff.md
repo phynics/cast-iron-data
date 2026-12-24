@@ -49,5 +49,5 @@ enemy's melee attack, she can swap places with an illusory assassin that is adja
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must be an 11th-level cleric of Achaekek or be able to cast [haste](ref/spell/haste), [mirror image](ref/spell/mirror-image), and [mislead](ref/spell/mislead)
-Price: 32,955 gp
+Cost: 32,955 gp
 :::

@@ -38,5 +38,5 @@ to a fighter's fork in any form.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shrink item](ref/spell/shrink-item)
-Price: 3,815 gp
+Cost: 3,815 gp
 :::

@@ -39,5 +39,5 @@ adds the armor's enhancement bonus to Constitution checks to become [stable](ref
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [stabilize](ref/spell/stabilize), [cure critical wounds](ref/spell/cure-critical-wounds) or [lesser restoration](ref/spell/restoration-lesser)
-Price: +1 bonus
+Cost: +1 bonus
 :::

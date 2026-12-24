@@ -41,7 +41,7 @@ had 5 ranks in the skill (total +13 bonus).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [detect aberration](ref/spell/detect-aberration), [summon monster I](ref/spell/summon-monster-1)
-Price: 24,435 gp
+Cost: 24,435 gp
 :::
 
 ### Statistics

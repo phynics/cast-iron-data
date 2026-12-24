@@ -1,7 +1,7 @@
 +++
 id = "ref/magic-wondrous/senate-aid-badge"
 kind = "item"
-title = "Senate Aid Badge"
+title = "Senate Aide Badge"
 source_ids = ["pathfinder-127-crownfall"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "senate_aid_badge", path = "json/magic_wondrous_slotless05.json" },

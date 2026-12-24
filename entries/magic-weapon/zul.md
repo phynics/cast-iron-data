@@ -47,5 +47,5 @@ can be used up to 7 times per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [calcific touch](ref/spell/calcific-touch), [summon monster I](ref/spell/summon-monster-1)
-Price: 9,355 gp
+Cost: 9,355 gp
 :::

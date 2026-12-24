@@ -44,5 +44,5 @@ Nightskin is a fundamentally evil armor and any wearer of good alignment is trea
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [major image](ref/spell/major-image), [true seeing](ref/spell/true-seeing)
-Price: 26,550 gp
+Cost: 26,550 gp
 :::

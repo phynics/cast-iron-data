@@ -39,5 +39,5 @@ once per week. As long as the shield is equipped, it also grants the wearer immu
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength), [find the path](ref/spell/find-the-path), [know direction](ref/spell/know-direction)
-Price: 9,170 gp
+Cost: 9,170 gp
 :::

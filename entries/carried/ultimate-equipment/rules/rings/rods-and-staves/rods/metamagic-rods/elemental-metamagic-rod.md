@@ -47,3 +47,9 @@ damage of the rod's energy type instead of the spell's normal damage type, as th
 Elemental Spell feat. For example, an _elemental metamagic rod (cold)_ always makes spells deal cold
 damage.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Elemental Spell](ref/feat/elemental-spell)
+:::

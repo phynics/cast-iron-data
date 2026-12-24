@@ -41,5 +41,5 @@ weapon's nature and imparts a -2 penalty on all attack rolls made in this manner
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spiritual weapon](ref/spell/spiritual-weapon)
-Price: -
+Cost: -
 :::

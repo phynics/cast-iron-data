@@ -38,5 +38,5 @@ have the [Shield Wall](ref/feat/shield-wall) teamwork feat.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spiritual ally](ref/spell/spiritual-ally)
-Price: 9,580 gp
+Cost: 9,580 gp
 :::

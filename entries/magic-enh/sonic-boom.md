@@ -38,5 +38,5 @@ the boom must succeed at a DC 16 Fortitude save or be deafened for 1 minute.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shout](ref/spell/shout)
-Price: -
+Cost: -
 :::

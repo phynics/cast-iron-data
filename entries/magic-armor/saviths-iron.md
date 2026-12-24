@@ -48,5 +48,5 @@ inflict ability score damage have no effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects), [limited wish](ref/spell/limited-wish) or [miracle](ref/spell/miracle), [neutralize poison](ref/spell/neutralize-poison)
-Price: 29,670 gp
+Cost: 29,670 gp
 :::

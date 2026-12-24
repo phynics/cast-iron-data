@@ -45,5 +45,5 @@ undead creature it strikes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disrupt undead](ref/spell/disrupt-undead), [hide from undead](ref/spell/hide-from-undead)
-Price: 4,062 gp
+Cost: 4,062 gp
 :::

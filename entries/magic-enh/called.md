@@ -38,5 +38,5 @@ function.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [teleport](ref/spell/teleport)
-Price: -
+Cost: -
 :::

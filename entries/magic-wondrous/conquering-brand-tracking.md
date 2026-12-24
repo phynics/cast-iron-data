@@ -13,20 +13,20 @@ page = "33"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "420 gp (Conformity), 2,820 gp (Hobbling), 10,020 gp (Lesser Geas), 14,420 gp (Subjugation), 14,420 gp (Tracking), 18,020 gp (Justice), 26,420 gp (Geas)"
+price = "14,420 gp"
 weight = "5 lbs."
 slot = "none"
-aura = "varies"
-caster_level = "varies"
+aura = "moderate transmutation"
+caster_level = "9th"
 +++
 
 ## Conquering Brand
 
 ::: statblock
-Aura: varies
-CL: varies
+Aura: moderate transmutation
+CL: 9th
 Slot: none
-Price: 420 gp (Conformity), 2,820 gp (Hobbling), 10,020 gp (Lesser Geas), 14,420 gp (Subjugation), 14,420 gp (Tracking), 18,020 gp (Justice), 26,420 gp (Geas)
+Price: 14,420 gp
 Weight: 5 lbs.
 :::
 
@@ -76,5 +76,5 @@ Wondrous Item, _[brand](ref/spell/brand),_ [brand of tracking](ref/spell/brand-o
 
 ::: statblock
 Requirements: Craft Wondrous Item, [brand](ref/spell/brand), additional spells (see text)
-Cost: 220 gp (Conformity), 13,220 gp (Geas), 1,420 gp (Hobbling), 9,020 gp (Justice), 5,020 gp (Lesser Geas), 7,220 gp (Subjugation), 7,220 gp (Tracking)
+Cost: 7,220 gp
 :::

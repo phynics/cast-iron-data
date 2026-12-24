@@ -43,5 +43,5 @@ commander.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [heroism](ref/spell/heroism), [protection from evil](ref/spell/protection-from-evil)
-Price: 11,475 gp
+Cost: 11,475 gp
 :::

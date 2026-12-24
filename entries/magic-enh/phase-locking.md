@@ -36,5 +36,5 @@ round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dimensional anchor](ref/spell/dimensional-anchor)
-Price: -
+Cost: -
 :::

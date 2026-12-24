@@ -38,5 +38,5 @@ fiend would grant to the target.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [command](ref/spell/command), [detect evil](ref/spell/detect-evil)
-Price: 1,805 gp
+Cost: 1,805 gp
 :::

@@ -39,5 +39,5 @@ against paralysis and petrification spells and effects.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [darkvision](ref/spell/darkvision), [holy smite](ref/spell/holy-smite), [stone to flesh](ref/spell/stone-to-flesh), creator must be good
-Price: 29,465 gp
+Cost: 29,465 gp
 :::

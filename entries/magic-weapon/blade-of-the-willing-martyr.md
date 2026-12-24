@@ -53,5 +53,5 @@ link may only be severed by [break enchantment](ref/spell/break-enchantment) or
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [enervation](ref/spell/enervation), [keen edge](ref/spell/keen-edge), [symbol of death](ref/spell/symbol-of-death)
-Price: 75,000 gp
+Cost: 75,000 gp
 :::

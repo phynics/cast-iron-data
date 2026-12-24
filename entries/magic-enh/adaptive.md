@@ -36,5 +36,5 @@ can fire it with a lesser Strength bonus (and cause less damage) if desired.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [warp wood](ref/spell/warp-wood)
-Price: +500 gp
+Cost: +500 gp
 :::

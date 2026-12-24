@@ -40,5 +40,5 @@ as the _[murderous command](ref/spell/murderous-command)_ spell.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [keen edge](ref/spell/keen-edge), [murderous command](ref/spell/murderous-command), [rage](ref/spell/rage)
-Price: 30,875 gp
+Cost: 30,875 gp
 :::

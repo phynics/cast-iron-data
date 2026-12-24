@@ -37,5 +37,5 @@ full-round action, the wearer can activate both of these abilities at the same t
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [burst bonds](ref/spell/burst-bonds), [disguise self](ref/spell/disguise-self), [wrath](ref/spell/wrath)
-Price: 2,590 gp
+Cost: 2,590 gp
 :::

@@ -49,5 +49,5 @@ back half instead tracks the new creature.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [locate creature](ref/spell/locate-creature)
-Price: 1,000 gp
+Cost: 1,000 gp
 :::

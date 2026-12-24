@@ -47,7 +47,7 @@ action.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [comprehend languages](ref/spell/comprehend-languages), [fox's cunning](ref/spell/foxs-cunning), [legend lore](ref/spell/legend-lore), [read magic](ref/spell/read-magic)
-Price: 35,650 gp
+Cost: 35,650 gp
 :::
 
 ### Statistics

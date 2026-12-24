@@ -41,5 +41,5 @@ creatures, she heals a like amount of damage herself regardless of whether she i
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [righteous might](ref/spell/righteous-might), [spell resistance](ref/spell/spell-resistance)
-Price: 30,800 gp
+Cost: 30,800 gp
 :::

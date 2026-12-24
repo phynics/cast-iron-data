@@ -13,20 +13,20 @@ page = "28"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "450 gp (Basic Pit), 1,000 gp (Jagged Pit), 1,750 gp (Corrosive Pit), 2,700 gp (Living Pit)"
+price = "1,750 gp"
 weight = "1 lb."
 slot = "none"
-aura = "varies"
-caster_level = "varies"
+aura = "faint conjuration"
+caster_level = "7th"
 +++
 
 ## Dimensional Acid
 
 ::: statblock
-Aura: varies
-CL: varies
+Aura: faint conjuration
+CL: 7th
 Slot: none
-Price: 450 gp (Basic Pit), 1,000 gp (Jagged Pit), 1,750 gp (Corrosive Pit), 2,700 gp (Living Pit)
+Price: 1,750 gp
 Weight: 1 lb.
 :::
 
@@ -57,5 +57,5 @@ Wondrous Item, [hungry pit](ref/spell/hungry-pit).
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), additional spells
-Cost: 225 gp (Basic Pit), 500 gp (Jagged Pit), 875 gp (Corrosive Pit), 1,350 gp (Living Pit)
+Cost: 875 gp
 :::

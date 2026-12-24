@@ -41,5 +41,5 @@ centered on the wearer and the wearer is immune to its effects.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [daylight](ref/spell/daylight), [sunburst](ref/spell/sunburst)
-Price: 41,000 gp
+Cost: 41,000 gp
 :::

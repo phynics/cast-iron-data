@@ -40,5 +40,5 @@ the witch's level. This spell can't be modified by metamagic feats or other abil
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [ice storm](ref/spell/ice-storm), [telepathic bond](ref/spell/telepathic-bond), creator must be a winter witch
-Price: 13,302 gp
+Cost: 13,302 gp
 :::

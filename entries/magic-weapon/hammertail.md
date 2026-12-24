@@ -38,5 +38,5 @@ had the [returning](ref/magic-enh/returning) property.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [entangle](ref/spell/entangle), [telekinesis](ref/spell/telekinesis)
-Price: 5,305 gp
+Cost: 5,305 gp
 :::

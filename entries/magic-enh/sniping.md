@@ -37,5 +37,5 @@ sneak attack may be made.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [longshot](ref/spell/longshot)
-Price: -
+Cost: -
 :::

@@ -45,5 +45,5 @@ his control.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [contagion](ref/spell/contagion), [summon monster VII](ref/spell/summon-monster-7)
-Price: 26,218 gp
+Cost: 26,218 gp
 :::

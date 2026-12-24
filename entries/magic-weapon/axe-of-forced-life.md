@@ -48,5 +48,5 @@ at a DC 17 Will save or lose the benefits of all forms of
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [breath of life](ref/spell/breath-of-life), [dispel evil](ref/spell/dispel-evil)
-Price: 22,810 gp
+Cost: 22,810 gp
 :::

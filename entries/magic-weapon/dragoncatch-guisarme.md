@@ -39,5 +39,5 @@ DC 15 [Fly](ref/skill/fly) check as a move action to remove the entangled condit
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [black tentacles](ref/spell/black-tentacles), [summon monster I](ref/spell/summon-monster-1)
-Price: 6,808 gp
+Cost: 6,808 gp
 :::

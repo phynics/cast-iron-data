@@ -44,5 +44,5 @@ an old woman as old.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [deathwatch](ref/spell/deathwatch), [good hope](ref/spell/good-hope), [heal](ref/spell/heal), [threefold aspect](ref/spell/threefold-aspect)
-Price: 31,800 gp
+Cost: 31,800 gp
 :::

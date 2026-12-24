@@ -37,5 +37,5 @@ the [misdirection](ref/rule/throw-splash-weapon) of the splash weapon.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shield](ref/spell/shield)
-Price: +1 bonus
+Cost: +1 bonus
 :::

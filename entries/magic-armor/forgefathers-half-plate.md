@@ -38,5 +38,5 @@ combat with, even if he possesses no ranks in the appropriate Knowledge skill.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [know the enemy](ref/spell/know-the-enemy), [mending](ref/spell/mending), [protection from evil](ref/spell/protection-from-evil), [spark](ref/spell/spark)
-Price: 2,465 gp
+Cost: 2,465 gp
 :::

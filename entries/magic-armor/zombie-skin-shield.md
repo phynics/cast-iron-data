@@ -39,5 +39,5 @@ hour recreates the shield's skin.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate dead](ref/spell/animate-dead)
-Price: 1,159 gp
+Cost: 1,159 gp
 :::

@@ -41,5 +41,5 @@ number of minutes equal to the weapon's enhancement bonus.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [glitterdust](ref/spell/glitterdust)
-Price: -
+Cost: -
 :::

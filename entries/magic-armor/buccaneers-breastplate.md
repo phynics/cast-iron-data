@@ -40,5 +40,5 @@ wearer is borne toward the surface at a rate of 60 feet per round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [water walk](ref/spell/water-walk)
-Price: 12,100 gp
+Cost: 12,100 gp
 :::

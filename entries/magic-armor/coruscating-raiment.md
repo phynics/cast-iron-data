@@ -42,5 +42,5 @@ incorporeal creatures (although she must have line of sight to her target when s
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [sunburst](ref/spell/sunburst)
-Price: 32,400 gp
+Cost: 32,400 gp
 :::

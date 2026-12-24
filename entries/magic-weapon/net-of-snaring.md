@@ -42,5 +42,5 @@ normal size so long as no creature is confined within it.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [levitate](ref/spell/levitate), [permanency](ref/spell/permanency), [shrink item](ref/spell/shrink-item), [web](ref/spell/web)
-Price: 14,470 gp
+Cost: 14,470 gp
 :::

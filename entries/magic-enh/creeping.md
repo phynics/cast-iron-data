@@ -36,5 +36,5 @@ word to grant himself a bonus on Stealth checks equal to the armor's enhancement
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace), [invisibility](ref/spell/invisibility)
-Price: +2,500 gp
+Cost: +2,500 gp
 :::

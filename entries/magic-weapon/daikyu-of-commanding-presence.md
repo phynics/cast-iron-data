@@ -57,5 +57,5 @@ wielded. This negative level cannot be overcome in any way (including by
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength), [daylight](ref/spell/daylight), [heroism](ref/spell/heroism), [true seeing](ref/spell/true-seeing)
-Price: 13,200 gp
+Cost: 13,200 gp
 :::

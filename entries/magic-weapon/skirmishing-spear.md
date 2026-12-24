@@ -40,5 +40,5 @@ throwing the spear, he can continue a full attack with the spear.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [dimension door](ref/spell/dimension-door), [telekinesis](ref/spell/telekinesis)
-Price: 9,902 gp
+Cost: 9,902 gp
 :::

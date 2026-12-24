@@ -45,5 +45,5 @@ divine power and is therefore not subject to energy resistance.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fire shield](ref/spell/fire-shield), [limited wish](ref/spell/limited-wish) or [miracle](ref/spell/miracle)
-Price: 50,850 gp
+Cost: 50,850 gp
 :::

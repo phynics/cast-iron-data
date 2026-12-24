@@ -39,5 +39,5 @@ multiplied on a critical hit but does stack with other forms of precision damage
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace), [invisibility](ref/spell/invisibility)
-Price: -
+Cost: -
 :::

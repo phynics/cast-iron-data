@@ -37,5 +37,5 @@ weapon against an opponent, she can attempt to feint against that opponent as an
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dazzling blade](ref/spell/dazzling-blade)
-Price: -
+Cost: -
 :::

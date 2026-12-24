@@ -43,7 +43,7 @@ creature, exuding a clear impression of patronizing disappointment.
 
 ::: statblock
 Requirements: [Forge Ring](ref/feat/forge-ring), [charm monster](ref/spell/charm-monster), [resist energy](ref/spell/resist-energy)
-Price: 7,400 gp
+Cost: 7,400 gp
 :::
 
 ### Statistics

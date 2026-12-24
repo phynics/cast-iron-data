@@ -47,5 +47,5 @@ destroyed (not just broken).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [lesser planar ally](ref/spell/planar-ally-lesser), [summon swarm](ref/spell/summon-swarm), caster level 9th
-Price: 8,675 gp
+Cost: 8,675 gp
 :::

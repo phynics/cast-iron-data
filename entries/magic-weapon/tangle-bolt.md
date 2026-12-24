@@ -41,5 +41,5 @@ by a [tanglefoot bag](ref/eq-weapon/tanglefoot-bag).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [true seeing](ref/spell/true-seeing), and either [web](ref/spell/web) or creator must have 5 ranks in Craft (alchemy)
-Price: 113 gp
+Cost: 113 gp
 :::

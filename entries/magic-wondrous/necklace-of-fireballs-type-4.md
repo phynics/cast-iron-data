@@ -16,7 +16,7 @@ page = "524"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,650 gp (Type I), 2,700 gp (Type II), 4,350 gp (Type III), 5,400 gp (Type IV), 5,850 gp (Type V), 8,100 gp (Type VI), 8,700 gp (Type VII)"
+price = "5,400 gp"
 weight = "1 lb."
 slot = "neck or none"
 aura = "moderate evocation"
@@ -29,7 +29,7 @@ caster_level = "10th"
 Aura: moderate evocation
 CL: 10th
 Slot: neck or none (see text)
-Price: 1,650 gp (Type I), 2,700 gp (Type II), 4,350 gp (Type III), 5,400 gp (Type IV), 5,850 gp (Type V), 8,100 gp (Type VI), 8,700 gp (Type VII)
+Price: 5,400 gp
 Weight: 1 lb.
 :::
 
@@ -66,5 +66,5 @@ consequences for the wearer.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [fireball](ref/spell/fireball)
-Cost: 825 gp (Type I), 1,350 gp (Type II), 2,175 gp (Type III), 2,700 gp (Type IV), 2,925 gp (Type V), 4,050 gp (Type VI), 4,350 gp (Type VII)
+Cost: 2,700 gp
 :::

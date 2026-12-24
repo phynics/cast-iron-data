@@ -36,5 +36,5 @@ Stealth checks to remain hidden after sniping with it.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [invisibility](ref/spell/invisibility), [silence](ref/spell/silence)
-Price: 937 gp
+Cost: 937 gp
 :::

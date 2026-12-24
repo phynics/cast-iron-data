@@ -42,7 +42,7 @@ type remains until a new one is chosen.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor); [summon monster IV](ref/spell/summon-monster-4)
-Price: 27,262 gp
+Cost: 27,262 gp
 :::
 
 ### Statistics

@@ -38,5 +38,5 @@ during the first round she can act in any combat.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [beast shape III](ref/spell/beast-shape-3)
-Price: 29,115 gp
+Cost: 29,115 gp
 :::

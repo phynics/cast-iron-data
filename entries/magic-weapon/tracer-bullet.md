@@ -40,5 +40,5 @@ rounds.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [faerie fire](ref/spell/faerie-fire)
-Price: 50 gp
+Cost: 50 gp
 :::

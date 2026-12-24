@@ -43,5 +43,5 @@ action. Exceptional ranged weapons, such as boulders hurled by giants or
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shield](ref/spell/shield)
-Price: +2 bonus
+Cost: +2 bonus
 :::

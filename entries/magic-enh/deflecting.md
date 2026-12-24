@@ -40,5 +40,5 @@ tier (minimum 1). This ability can be applied only to steel shields.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [deflection](ref/spell/deflection)
-Price: +3 bonus
+Cost: +3 bonus
 :::

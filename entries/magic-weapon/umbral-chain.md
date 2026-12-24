@@ -43,5 +43,5 @@ vanishing completely in darkness or supernatural darkness.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [deeper darkness](ref/spell/deeper-darkness)
-Price: 4,575 gp
+Cost: 4,575 gp
 :::

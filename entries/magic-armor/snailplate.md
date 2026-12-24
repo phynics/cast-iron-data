@@ -39,5 +39,5 @@ this one use per day to roll on the flail snail's chart, randomly warping the sp
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spell turning](ref/spell/spell-turning), one [flail snail](ref/monster/flail-snail) shell
-Price: 18,000 gp
+Cost: 18,000 gp
 :::

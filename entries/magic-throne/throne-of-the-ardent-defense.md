@@ -1,7 +1,7 @@
 +++
 id = "ref/magic-throne/throne-of-the-ardent-defense"
 kind = "item"
-title = "Throne of the Ardent Defense"
+title = "Throne of Ardent Defense"
 source_ids = ["heroes-of-the-high-court"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "throne_of_the_ardent_defense", path = "json/magic_throne.json" },

@@ -39,5 +39,5 @@ leaving the crossbow.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [freedom of movement](ref/spell/freedom-of-movement), [icicle dagger](ref/spell/icicle-dagger)
-Price: 13,200 gp
+Cost: 13,200 gp
 :::

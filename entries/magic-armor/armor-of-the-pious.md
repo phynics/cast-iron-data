@@ -46,5 +46,5 @@ they never become permanent but can't be overcome in any way as long as the armo
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [prayer](ref/spell/prayer), [sanctify armor](ref/spell/sanctify-armor)
-Price: 16,900 gp
+Cost: 16,900 gp
 :::

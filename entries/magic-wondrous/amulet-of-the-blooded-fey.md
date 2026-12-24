@@ -13,20 +13,20 @@ page = "222"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "10,000 gp (Destined), 10,000 gp (Fey), 12,000 gp (Abyssal), 12,000 gp (Accursed), 12,000 gp (Celestial), 12,000 gp (Draconic), 12,000 gp (Elemental), 12,000 gp (Infernal), 12,000 gp (Undead), 15,000 gp (Aberrant)"
+price = "10,000 gp"
 weight = "1 lb."
 slot = "neck"
-aura = "varies"
-caster_level = "varies"
+aura = "moderate illusion"
+caster_level = "9th"
 +++
 
 ## Amulet of the Blooded
 
 ::: statblock
-Aura: varies
-CL: varies
+Aura: moderate illusion
+CL: 9th
 Slot: neck
-Price: 10,000 gp (Destined), 10,000 gp (Fey), 12,000 gp (Abyssal), 12,000 gp (Accursed), 12,000 gp (Celestial), 12,000 gp (Draconic), 12,000 gp (Elemental), 12,000 gp (Infernal), 12,000 gp (Undead), 15,000 gp (Aberrant)
+Price: 10,000 gp
 Weight: 1 lb.
 :::
 
@@ -138,5 +138,5 @@ resist energy._
 
 ::: statblock
 Requirements: Craft Wondrous Item, additional spells (see text), creator must be a sorcerer of the appropriate bloodline
-Cost: 7,500 gp (Aberrant), 6,000 gp (Abyssal), 6,000 gp (Accursed), 6,000 gp (Celestial), 5,000 gp (Destined), 6,000 gp (Draconic), 6,000 gp (Elemental), 5,000 gp (Fey), 6,000 gp (Infernal), 6,000 gp (Undead)
+Cost: 5,000 gp
 :::

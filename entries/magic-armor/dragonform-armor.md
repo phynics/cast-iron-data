@@ -37,5 +37,5 @@ _[form of the dragon I](ref/spell/form-of-the-dragon-1)_ spell. This effect last
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [form of the dragon I](ref/spell/form-of-the-dragon-1)
-Price: 12,060 gp
+Cost: 12,060 gp
 :::

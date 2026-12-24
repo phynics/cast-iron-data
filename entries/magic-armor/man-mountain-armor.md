@@ -39,5 +39,5 @@ feet, and any creature in the affected area must succeed at a DC 15 Reflex save 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [earthquake](ref/spell/earthquake)
-Price: 17,150 gp
+Cost: 17,150 gp
 :::

@@ -47,5 +47,5 @@ attuned, the wielder deals an additional 3d6 points of damage instead of the nor
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [weapon of awe](ref/spell/weapon-of-awe), creator must use the weapon to slay a member of the attuned religion
-Price: 9,818 gp
+Cost: 9,818 gp
 :::

@@ -41,5 +41,5 @@ of water as the _[hydraulic push](ref/spell/hydraulic-push)_ spell.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength), [control water](ref/spell/control-water), [hydraulic push](ref/spell/hydraulic-push)
-Price: 7,170 gp
+Cost: 7,170 gp
 :::

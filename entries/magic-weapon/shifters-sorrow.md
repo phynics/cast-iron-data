@@ -40,5 +40,5 @@ the weapon, it must make a successful DC 15 Will save or return to its natural f
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [baleful polymorph](ref/spell/baleful-polymorph)
-Price: 6,780 gp
+Cost: 6,780 gp
 :::

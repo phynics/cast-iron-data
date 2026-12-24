@@ -39,7 +39,7 @@ divinatory powers.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disguise self](ref/spell/disguise-self), [obscuring mist](ref/spell/obscuring-mist), [rainbow pattern](ref/spell/rainbow-pattern)
-Price: 10,075 gp
+Cost: 10,075 gp
 :::
 
 ### Statistics

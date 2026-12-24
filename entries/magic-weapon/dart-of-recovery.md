@@ -41,5 +41,5 @@ damaged, so as with other magical ammunition, it can't be reused.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [apport object](ref/spell/apport-object)
-Price: 106 gp
+Cost: 106 gp
 :::

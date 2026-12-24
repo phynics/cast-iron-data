@@ -47,5 +47,5 @@ reduced with a successful Will saving throw, as normal.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spell resistance](ref/spell/spell-resistance), creator must be an atheist
-Price: 8,680 gp
+Cost: 8,680 gp
 :::

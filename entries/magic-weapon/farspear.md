@@ -41,5 +41,5 @@ leagues away.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dimension door](ref/spell/dimension-door)
-Price: 27,551 gp
+Cost: 27,551 gp
 :::

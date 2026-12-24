@@ -40,7 +40,7 @@ opponent's next attack, he also adds the benevolent armor's enhancement bonus to
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [aid](ref/spell/aid)
-Price: +1 bonus
+Cost: +1 bonus
 :::
 
 > _See also: [benevolent weapon enhancement](ref/magic-enh/benevolent)_

@@ -43,5 +43,5 @@ a range of 60 feet, dealing 150 points of damage on a successful hit. If the tar
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [finger of death](ref/spell/finger-of-death), [unholy blight](ref/spell/unholy-blight), creator must be chaotic evil
-Price: 45,335 gp
+Cost: 45,335 gp
 :::

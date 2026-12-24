@@ -43,5 +43,5 @@ change while it is shrunken.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shrink item](ref/spell/shrink-item)
-Price: 6,302 gp
+Cost: 6,302 gp
 :::

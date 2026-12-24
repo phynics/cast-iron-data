@@ -36,5 +36,5 @@ level.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Scribe Scroll](ref/feat/scribe-scroll)
-Price: 5,153 gp
+Cost: 5,153 gp
 :::

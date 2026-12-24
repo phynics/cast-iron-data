@@ -40,5 +40,5 @@ DC 13 Fortitude save or contract [ghoul fever](ref/disease/ghoul-fever).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [ghoul touch](ref/spell/ghoul-touch)
-Price: 1,515 gp
+Cost: 1,515 gp
 :::

@@ -16,12 +16,12 @@ category = "Magic Weapons"
 price = "82,000 gp"
 weight = "8 lbs."
 slot = "none"
-aura = "strong abjuration and conjuration"
+aura = "strong abjuration and enchantment"
 caster_level = "15th"
 +++
 
 ::: statblock
-Aura: strong abjuration and conjuration
+Aura: strong abjuration and enchantment
 CL: 15th
 Slot: none
 Price: 82,000 gp
@@ -51,5 +51,5 @@ save to remove the effect. If the brain-boring shot was a confirmed critical hit
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [break enchantment](ref/spell/break-enchantment), [calm emotions](ref/spell/calm-emotions), [mind fog](ref/spell/mind-fog)
-Price: 41,175 gp
+Cost: 41,175 gp
 :::

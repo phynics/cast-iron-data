@@ -48,5 +48,5 @@ additional 1d6 points of damage and injects the target with a virulent poison.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [poison](ref/spell/poison), [shield of faith](ref/spell/shield-of-faith)
-Price: 21,360 gp
+Cost: 21,360 gp
 :::

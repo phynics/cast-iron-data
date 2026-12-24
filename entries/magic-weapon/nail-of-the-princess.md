@@ -42,5 +42,5 @@ stored charges, each of which heals the target for 1d6 points of damage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must be able to channel negative energy
-Price: 2,818 gp
+Cost: 2,818 gp
 :::

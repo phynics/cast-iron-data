@@ -37,5 +37,5 @@ the flamboyant special ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [greater heroism](ref/spell/heroism-greater), creator must be a panache user
-Price: -
+Cost: -
 :::

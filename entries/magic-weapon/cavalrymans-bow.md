@@ -36,5 +36,5 @@ wielder's next turn.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shield of faith](ref/spell/shield-of-faith), [warp wood](ref/spell/warp-wood)
-Price: 5,330 gp
+Cost: 5,330 gp
 :::

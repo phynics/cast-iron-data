@@ -47,5 +47,5 @@ After the onyx shatters, the weapon is treated as a +1 shortspear.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate dead](ref/spell/animate-dead), [death knell](ref/spell/death-knell), onyx worth at least 1,000 gp, creator must be an evil oracle
-Price: 5,877 gp
+Cost: 5,877 gp
 :::

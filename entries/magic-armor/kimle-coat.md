@@ -39,5 +39,5 @@ on Swim checks. Once per day, the wearer can breathe water for 1 minute.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [water breathing](ref/spell/water-breathing), creator must have 5 ranks in the Swim skill
-Price: 1,230 gp
+Cost: 1,230 gp
 :::

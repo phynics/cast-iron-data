@@ -38,5 +38,5 @@ as per _[slipstream](ref/spell/slipstream)._
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [slipstream](ref/spell/slipstream)
-Price: 4,650 gp
+Cost: 4,650 gp
 :::

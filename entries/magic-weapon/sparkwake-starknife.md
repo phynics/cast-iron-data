@@ -40,5 +40,5 @@ returning to its physical form at the end of the bolt's path.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [lightning bolt](ref/spell/lightning-bolt)
-Price: 10,824 gp
+Cost: 10,824 gp
 :::

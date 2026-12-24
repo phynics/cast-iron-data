@@ -46,5 +46,5 @@ _[wall of ice](ref/spell/wall-of-ice)_ three times per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [slow](ref/spell/slow), [wall of ice](ref/spell/wall-of-ice)
-Price: 31,550 gp
+Cost: 31,550 gp
 :::

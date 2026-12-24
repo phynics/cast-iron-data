@@ -38,5 +38,5 @@ _[hydraulic torrent](ref/spell/hydraulic-torrent)_ once per day. The CMB for eit
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [hydraulic push](ref/spell/hydraulic-push), [hydraulic torrent](ref/spell/hydraulic-torrent), [summon monster I](ref/spell/summon-monster-1)
-Price: 7,690 gp
+Cost: 7,690 gp
 :::

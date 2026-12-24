@@ -38,5 +38,5 @@ remains until another command is given.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [break](ref/spell/break) or [shatter](ref/spell/shatter)
-Price: -
+Cost: -
 :::

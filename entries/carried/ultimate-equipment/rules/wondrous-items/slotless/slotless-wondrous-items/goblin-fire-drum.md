@@ -52,3 +52,9 @@ checked at the start of the performer's turn as long as the playing continues.
 ::: paragraph statline
 A _greater goblin fire drum_ has all the above abilities and can _create pyrotechnics_ once per day.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [pyrotechnics](ref/spell/pyrotechnics), [spark](ref/spell/spark)
+:::

@@ -14,7 +14,7 @@ page = "25"
 kind = "item"
 category = "Magic Weapons"
 price = "346 gp"
-weight = "-"
+weight = "1/10 lb."
 slot = "none"
 aura = "faint evocation"
 caster_level = "5th"
@@ -25,7 +25,7 @@ Aura: faint evocation
 CL: 5th
 Slot: none
 Price: 346 gp
-Weight: -
+Weight: 1/10 lb.
 :::
 
 When this +1 [bolt](ref/eq-weapon/crossbow-bolts) hits a foe, it deals damage as normal and then
@@ -39,5 +39,5 @@ the damage of the smaller bolts can be affected by any special abilities of the 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [chain lightning](ref/spell/chain-lightning)
-Price: 176 gp
+Cost: 176 gp
 :::

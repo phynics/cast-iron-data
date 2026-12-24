@@ -40,5 +40,5 @@ _[disrupt undead](ref/spell/disrupt-undead)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disrupt undead](ref/spell/disrupt-undead)
-Price: 1,697 gp
+Cost: 1,697 gp
 :::

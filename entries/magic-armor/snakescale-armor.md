@@ -37,5 +37,5 @@ Snakescale armor is considered light armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [invisibility](ref/spell/invisibility), [silence](ref/spell/silence), [spider climb](ref/spell/spider-climb)
-Price: 4,450 gp
+Cost: 4,450 gp
 :::

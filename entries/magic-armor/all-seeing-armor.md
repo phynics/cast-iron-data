@@ -38,5 +38,5 @@ wearer can use _[comprehend languages](ref/spell/comprehend-languages)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [comprehend languages](ref/spell/comprehend-languages), [detect magic](ref/spell/detect-magic), [read magic](ref/spell/read-magic)
-Price: 2,910 gp
+Cost: 2,910 gp
 :::

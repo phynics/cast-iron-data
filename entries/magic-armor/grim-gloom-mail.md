@@ -39,5 +39,5 @@ _[protection from good](ref/spell/protection-from-good)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bestow curse](ref/spell/bestow-curse), [protection from good](ref/spell/protection-from-good), [Curse](ref/domain/luck) subdomain or [evil eye](ref/hex/evil-eye) hex
-Price: 1,340 gp
+Cost: 1,340 gp
 :::

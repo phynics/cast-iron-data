@@ -36,5 +36,5 @@ _[moment of greatness](ref/spell/moment-of-greatness)_ once per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [divine favor](ref/spell/divine-favor), [moment of greatness](ref/spell/moment-of-greatness)
-Price: 2,570 gp
+Cost: 2,570 gp
 :::

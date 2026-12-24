@@ -38,5 +38,5 @@ its increased size. The weapon remains at its increased size for 10 minutes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [enlarge person](ref/spell/enlarge-person)
-Price: -
+Cost: -
 :::

@@ -40,5 +40,5 @@ effect must be invoked in the same round that the dagger strikes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [poison](ref/spell/poison)
-Price: 4,302 gp
+Cost: 4,302 gp
 :::

@@ -39,5 +39,5 @@ for 1 minute.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [antimagic field](ref/spell/antimagic-field)
-Price: 60,930 gp
+Cost: 60,930 gp
 :::

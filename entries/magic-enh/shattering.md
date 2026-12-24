@@ -45,5 +45,5 @@ hardness of 10 or lower.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [break](ref/spell/break) or [shatter](ref/spell/shatter)
-Price: -
+Cost: -
 :::

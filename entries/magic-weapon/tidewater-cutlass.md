@@ -43,5 +43,5 @@ push impertinent sailors overboard to drown in the Wormwood's wake.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [hydraulic push](ref/spell/hydraulic-push)
-Price: 1,855 gp
+Cost: 1,855 gp
 :::

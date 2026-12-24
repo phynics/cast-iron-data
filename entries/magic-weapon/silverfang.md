@@ -47,5 +47,5 @@ negates) as a swift action.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death ward](ref/spell/death-ward), [halt undead](ref/spell/halt-undead)
-Price: 8,250 gp
+Cost: 8,250 gp
 :::

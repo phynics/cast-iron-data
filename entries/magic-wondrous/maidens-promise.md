@@ -13,7 +13,7 @@ page = "87"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "500 gp"
+price = "500 gp (pair)"
 weight = "-"
 slot = "neck"
 aura = "faint divination"
@@ -24,7 +24,7 @@ caster_level = "3rd"
 Aura: faint divination
 CL: 3rd
 Slot: neck
-Price: 500 gp
+Price: 500 gp (pair)
 Weight: -
 :::
 

@@ -46,5 +46,5 @@ save.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cause fear](ref/spell/cause-fear), [spiritual ally](ref/spell/spiritual-ally)
-Price: 6,900 gp
+Cost: 6,900 gp
 :::

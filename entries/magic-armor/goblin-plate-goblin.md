@@ -45,5 +45,5 @@ usual AC bonus (rounded down), and any armor check penalty is doubled.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resist energy](ref/spell/resist-energy), [shatter](ref/spell/shatter), creator must be a goblin
-Price: 12,650 gp
+Cost: 12,650 gp
 :::

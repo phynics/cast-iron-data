@@ -49,5 +49,5 @@ even with the blade in hand: the same fate that befell the original sword in Arn
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [summon monster I](ref/spell/summon-monster-1)
-Price: 45,000 gp
+Cost: 45,000 gp
 :::

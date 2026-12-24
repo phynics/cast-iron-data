@@ -17,11 +17,12 @@ price = "12,312 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "moderate conjuration and evocation"
+caster_level = "10th"
 +++
 
 ::: statblock
 Aura: moderate conjuration and evocation
-CL:
+CL: 10th
 Slot: none
 Price: 12,312 gp
 Weight: 5 lbs.
@@ -46,5 +47,5 @@ aura for the purposes of [detect evil](ref/spell/detect-evil) or similar effects
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [ash storm](ref/spell/ash-storm), [fireball](ref/spell/fireball), creator must worship [Moloch](ref/faith/moloch) and have 5 ranks in Craft (armor) or Craft (weapons)
-Price: 6,812 gp
+Cost: 6,812 gp
 :::

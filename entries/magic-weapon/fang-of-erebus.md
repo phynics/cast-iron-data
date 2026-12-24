@@ -45,5 +45,5 @@ most valuable object within 30 feet.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [deeper darkness](ref/spell/deeper-darkness), [identify](ref/spell/identify)
-Price: 4,750 gp
+Cost: 4,750 gp
 :::

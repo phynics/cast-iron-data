@@ -36,5 +36,5 @@ weapon don't take the usual -2 penalty for
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [freedom of movement](ref/spell/freedom-of-movement)
-Price: -
+Cost: -
 :::

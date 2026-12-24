@@ -45,5 +45,5 @@ The animated ropes employed by a grasping bolas have AC 22, [hardness](ref/umr/h
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate rope](ref/spell/animate-rope) or [entangle](ref/spell/entangle)
-Price: 2,055 gp
+Cost: 2,055 gp
 :::

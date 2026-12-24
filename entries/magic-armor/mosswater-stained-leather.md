@@ -43,5 +43,5 @@ a total of up to 10 rounds per day. This duration doesn't need to be continuous,
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [ethereal jaunt](ref/spell/ethereal-jaunt)
-Price: 5,875 gp
+Cost: 5,875 gp
 :::

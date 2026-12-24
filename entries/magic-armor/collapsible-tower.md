@@ -37,5 +37,5 @@ tower's weight does not change when it takes tower shield form.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shrink item](ref/spell/shrink-item)
-Price: 4,170 gp
+Cost: 4,170 gp
 :::

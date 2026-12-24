@@ -37,5 +37,5 @@ worships a deity. This special ability can be applied only to heavy shields and
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [heroism](ref/spell/heroism)
-Price: +1 bonus
+Cost: +1 bonus
 :::

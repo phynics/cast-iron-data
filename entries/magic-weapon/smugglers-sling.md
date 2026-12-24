@@ -41,5 +41,5 @@ bullet must be fired by the end of the round or it vanishes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [reloading hands](ref/spell/reloading-hands)
-Price: 2,650 gp
+Cost: 2,650 gp
 :::

@@ -39,5 +39,5 @@ fire damage. This damage stacks with the bow's flaming burst special ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [flame strike](ref/spell/flame-strike), [scorching ray](ref/spell/scorching-ray)
-Price: 25,375 gp
+Cost: 25,375 gp
 :::

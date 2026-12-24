@@ -41,5 +41,5 @@ around a target within 90 feet (Reflex DC 16 negates) that lasts for 10 minutes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Enlarge Spell](ref/feat/enlarge-spell), [resilient sphere](ref/spell/resilient-sphere)
-Price: 12,805 gp
+Cost: 12,805 gp
 :::

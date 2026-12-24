@@ -49,5 +49,5 @@ by +5.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [augury](ref/spell/augury), creator must be an oracle with the desired revelation
-Price: 5,300 gp
+Cost: 5,300 gp
 :::

@@ -61,5 +61,5 @@ wielded.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [daylight](ref/spell/daylight), creator must be good
-Price: 25,335 gp
+Cost: 25,335 gp
 :::

@@ -54,7 +54,7 @@ again - preferably bloodying a finger or toe in the process.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [fabricate](ref/spell/fabricate), [gust of wind](ref/spell/gust-of-wind), [overland flight](ref/spell/overland-flight), creator must have 5 ranks in the [Craft](ref/skill/craft-any) (ships) skill
-Price: 63,450 gp
+Cost: 63,450 gp
 :::
 
 ### Statistics

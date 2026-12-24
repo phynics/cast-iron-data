@@ -47,5 +47,5 @@ against opponents wearing metal armor, carrying metal shields, or made of metal 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [force punch](ref/spell/force-punch), [shield](ref/spell/shield)
-Price: 6,155 gp
+Cost: 6,155 gp
 :::

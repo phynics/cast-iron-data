@@ -38,5 +38,5 @@ armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fly](ref/spell/fly)
-Price: 7,500 gp
+Cost: 7,500 gp
 :::

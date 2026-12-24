@@ -41,5 +41,5 @@ deals an additional 2d6 points of precision damage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [ricochet shot](ref/spell/ricochet-shot), [sonic thrust](ref/spell/sonic-thrust)
-Price: 90,375 gp
+Cost: 90,375 gp
 :::

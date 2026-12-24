@@ -39,5 +39,5 @@ reload a clever sling staff as if it were a sling.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [haste](ref/spell/haste), [true seeing](ref/spell/true-seeing), creator must be a halfling
-Price: 30,320 gp
+Cost: 30,320 gp
 :::

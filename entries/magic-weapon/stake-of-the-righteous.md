@@ -44,5 +44,5 @@ energy courses through the weapon, and it cannot attempt to remove the stake aga
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [hallow](ref/spell/hallow)
-Price: 1,770 gp
+Cost: 1,770 gp
 :::

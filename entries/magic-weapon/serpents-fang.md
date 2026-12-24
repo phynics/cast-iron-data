@@ -45,5 +45,5 @@ himself if he rolls a natural 1 on an attack roll.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [secret chest](ref/spell/secret-chest)
-Price: 5,302 gp
+Cost: 5,302 gp
 :::

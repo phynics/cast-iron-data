@@ -38,5 +38,5 @@ increment of other weapons of its kind.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)
-Price: -
+Cost: -
 :::

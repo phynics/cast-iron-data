@@ -43,5 +43,5 @@ once per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [feather fall](ref/spell/feather-fall), [overland flight](ref/spell/overland-flight)
-Price: 6,670 gp
+Cost: 6,670 gp
 :::

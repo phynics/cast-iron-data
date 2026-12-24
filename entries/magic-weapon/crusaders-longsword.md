@@ -38,5 +38,5 @@ by 1.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [holy smite](ref/spell/holy-smite), [summon monster I](ref/spell/summon-monster-1), creator must worship [Iomedae](ref/faith/iomedae), creator must be a paladin or a warpriest
-Price: 23,815 gp
+Cost: 23,815 gp
 :::

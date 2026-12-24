@@ -46,5 +46,5 @@ successful DC 24 Strength check.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [icy prison](ref/spell/icy-prison)
-Price: 12,424 gp
+Cost: 12,424 gp
 :::

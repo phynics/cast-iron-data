@@ -14,7 +14,7 @@ page = "36"
 [fields]
 kind = "item"
 category = "Rings"
-price = "500 gp (Minion), 8,000 gp (Master)"
+price = "8,000 gp"
 weight = "-"
 slot = "ring"
 aura = "faint abjuration and enchantment"
@@ -27,7 +27,7 @@ caster_level = "5th"
 Aura: faint abjuration and enchantment
 CL: 5th
 Slot: ring
-Price: 500 gp (Minion), 8,000 gp (Master)
+Price: 8,000 gp
 Weight: -
 :::
 

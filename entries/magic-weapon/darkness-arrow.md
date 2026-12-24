@@ -38,5 +38,5 @@ DC 13 Fortitude saving throw or lose its darkvision for 1 round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [darkness](ref/spell/darkness)
-Price: 40 gp
+Cost: 40 gp
 :::

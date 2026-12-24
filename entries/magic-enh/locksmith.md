@@ -44,5 +44,5 @@ special ability can be applied only to light armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [knock](ref/spell/knock)
-Price: 3,250 gp
+Cost: 3,250 gp
 :::

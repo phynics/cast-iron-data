@@ -46,5 +46,5 @@ current space, or if the wearer falls unconscious or dies.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [wall of iron](ref/spell/wall-of-iron)
-Price: 9,680 gp
+Cost: 9,680 gp
 :::

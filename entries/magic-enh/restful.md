@@ -40,5 +40,5 @@ per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [nap stack](ref/spell/nap-stack)
-Price: 2,250 gp
+Cost: 2,250 gp
 :::

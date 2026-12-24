@@ -44,5 +44,5 @@ at the weapon's creation and cannot be altered.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [align weapon](ref/spell/align-weapon)
-Price: -
+Cost: -
 :::

@@ -44,5 +44,5 @@ ranged attack is negated.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [mage's disjunction](ref/spell/mages-disjunction)
-Price: 9,253 gp
+Cost: 9,253 gp
 :::

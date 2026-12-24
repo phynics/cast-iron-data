@@ -41,5 +41,5 @@ feat.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [crafter's fortune](ref/spell/crafters-fortune), [howling agony](ref/spell/howling-agony)
-Price: 11,052 gp
+Cost: 11,052 gp
 :::

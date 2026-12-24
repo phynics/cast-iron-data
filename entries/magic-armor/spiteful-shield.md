@@ -41,5 +41,5 @@ fear effect, and it can be avoided as though it were a [gaze](ref/umr/gaze) atta
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [phantasmal killer](ref/spell/phantasmal-killer), [spell turning](ref/spell/spell-turning)
-Price: 7,170 gp
+Cost: 7,170 gp
 :::

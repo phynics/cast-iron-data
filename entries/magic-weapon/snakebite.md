@@ -39,5 +39,5 @@ pommel reservoir.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [pernicious poison](ref/spell/pernicious-poison)
-Price: 28,660 gp
+Cost: 28,660 gp
 :::

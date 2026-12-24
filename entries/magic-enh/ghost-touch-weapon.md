@@ -44,7 +44,7 @@ placed on melee weapons and ammunition.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [plane shift](ref/spell/plane-shift)
-Price: -
+Cost: -
 :::
 
 See also: [ghost touch armor enhancement](ref/magic-enh/ghost-touch-armor)

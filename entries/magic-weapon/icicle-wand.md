@@ -42,5 +42,5 @@ level of 7th or higher functions as a +1 [frost](ref/magic-enh/frost) dagger ins
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Craft Wand](ref/feat/craft-wand), [ice spears](ref/spell/ice-spears), [icicle dagger](ref/spell/icicle-dagger)
-Price: 6,125 gp
+Cost: 6,125 gp
 :::

@@ -42,5 +42,5 @@ damage from unholy energy.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [flame blade](ref/spell/flame-blade), [flame strike](ref/spell/flame-strike)
-Price: 5,305 gp
+Cost: 5,305 gp
 :::

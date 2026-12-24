@@ -44,3 +44,9 @@ Ectoplasmic Metamagic Rod\: Ectoplasmic metamagic rod: 11,000 gp
 The wielder can cast up to three spells per day that have full effect against incorporeal creatures,
 as though she were using the Ectoplasmic Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Ectoplasmic Spell](ref/feat/ectoplasmic-spell)
+:::

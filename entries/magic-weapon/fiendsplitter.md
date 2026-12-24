@@ -51,7 +51,7 @@ _[lesser restoration](ref/spell/restoration-lesser)_ three times per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bless weapon](ref/spell/bless-weapon), [lesser restoration](ref/spell/restoration-lesser), [summon monster I](ref/spell/summon-monster-1)
-Price: 14,357 gp
+Cost: 14,357 gp
 :::
 
 ### Statistics

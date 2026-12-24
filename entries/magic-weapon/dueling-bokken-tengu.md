@@ -39,5 +39,5 @@ bludgeoning damage instead of a katana's usual slashing damage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [keen edge](ref/spell/keen-edge), creator must be a tengu
-Price: 10,350 gp
+Cost: 10,350 gp
 :::

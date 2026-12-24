@@ -50,5 +50,5 @@ worth of holy or unholy water at a time.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mass cure light wounds](ref/spell/cure-light-wounds-mass), [mass inflict light wounds](ref/spell/inflict-light-wounds-mass), creator must be able to channel energy
-Price: 18,305 gp
+Cost: 18,305 gp
 :::

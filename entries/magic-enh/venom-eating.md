@@ -43,5 +43,5 @@ primarily from leather, such as leather, studded leather, and armor made of drag
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [delay poison](ref/spell/delay-poison), [poison](ref/spell/poison)
-Price: 7,500 gp
+Cost: 7,500 gp
 :::

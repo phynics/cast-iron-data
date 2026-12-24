@@ -39,5 +39,5 @@ following conditions to the target for 1 round: deafened, shaken, or sickened.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bestow curse](ref/spell/bestow-curse), [unholy blight](ref/spell/unholy-blight)
-Price: 45,320 gp
+Cost: 45,320 gp
 :::

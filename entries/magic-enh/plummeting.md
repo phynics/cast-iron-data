@@ -39,5 +39,5 @@ solid surface, it takes [falling](ref/rule/falling) damage as appropriate and is
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bestow curse](ref/spell/bestow-curse), [fly](ref/spell/fly)
-Price: -
+Cost: -
 :::

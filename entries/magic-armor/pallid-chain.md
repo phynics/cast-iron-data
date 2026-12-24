@@ -38,5 +38,5 @@ target can only answer questions that pertain to events that occurred after it b
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [speak with dead](ref/spell/speak-with-dead)
-Price: 1,800 gp
+Cost: 1,800 gp
 :::

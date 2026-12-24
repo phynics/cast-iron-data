@@ -38,5 +38,5 @@ or until commanded to dim.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [daylight](ref/spell/daylight)
-Price: +3,750 gp
+Cost: +3,750 gp
 :::

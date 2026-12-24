@@ -15,6 +15,7 @@ page = "47"
 kind = "item"
 category = "Wondrous Items"
 price = "135,000 gp"
+weight = "-"
 slot = "headband"
 aura = "moderate necromancy [evil]"
 caster_level = "11th"
@@ -25,6 +26,7 @@ Aura: moderate necromancy \[evil\]
 CL: 11th
 Slot: headband
 Price: 135,000 gp
+Weight: -
 :::
 
 This item is a receptacle for a lich's soul. It was broken into five pieces. Individually, each
@@ -48,7 +50,7 @@ returned to the world intact, albeit in a different body.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), creator must have at least 10 ranks in Knowledge (religion) and a caster level of 11th or higher
-Price: 127,500 gp
+Cost: 127,500 gp
 :::
 
 ### Statistics

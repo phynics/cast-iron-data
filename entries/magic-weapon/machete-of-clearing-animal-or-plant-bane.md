@@ -43,5 +43,5 @@ conjuration; **CL** 8th.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [defoliate](ref/spell/defoliate) (plus [summon monster I](ref/spell/summon-monster-1) for animal or plant bane)
-Price: 2,930 gp (5,930 gp for animal or plant bane)
+Cost: 2,930 gp (5,930 gp for animal or plant bane)
 :::

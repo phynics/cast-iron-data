@@ -43,5 +43,5 @@ wielders instead of _[bull's strength](ref/spell/bulls-strength)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength), [etherealness](ref/spell/etherealness)
-Price: 9,733 gp
+Cost: 9,733 gp
 :::

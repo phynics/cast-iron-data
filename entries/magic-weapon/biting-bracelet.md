@@ -37,5 +37,5 @@ innocuous appearance 1 round after being used as a weapon.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disguise self](ref/spell/disguise-self), [magic aura](ref/spell/magic-aura)
-Price: 2,775 gp
+Cost: 2,775 gp
 :::

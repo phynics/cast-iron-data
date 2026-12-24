@@ -38,5 +38,5 @@ with the kinbonded bow. Only one ally can be attuned to the bow at a time.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [true strike](ref/spell/true-strike)
-Price: 2,125 gp
+Cost: 2,125 gp
 :::

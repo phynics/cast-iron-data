@@ -47,5 +47,5 @@ well.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fabricate](ref/spell/fabricate)
-Price: 6,150 gp
+Cost: 6,150 gp
 :::

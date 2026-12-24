@@ -42,5 +42,5 @@ is successful, the target is decapitated instead of merely slain.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [keen edge](ref/spell/keen-edge), [slay living](ref/spell/slay-living)
-Price: 7,100 gp
+Cost: 7,100 gp
 :::

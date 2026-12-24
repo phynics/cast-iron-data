@@ -44,3 +44,9 @@ Extend Metamagic Rod\: Extend metamagic rod: 11,000 gp
 The wielder can cast up to three spells per day that are extended as though using the Extend Spell
 feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Extend Spell](ref/feat/extend-spell)
+:::

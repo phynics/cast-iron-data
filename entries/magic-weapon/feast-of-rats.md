@@ -45,5 +45,5 @@ the Old Rat Woman.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Create Reliquary Arms and Shields](ref/feat/create-reliquary-arms-and-shields), [deeper darkness](ref/spell/deeper-darkness), [fog cloud](ref/spell/fog-cloud), [major creation](ref/spell/major-creation), [shadow weapon](ref/spell/shadow-weapon)
-Price: 22,712 gp
+Cost: 22,712 gp
 :::

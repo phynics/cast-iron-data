@@ -36,5 +36,5 @@ armor's bonus on Acrobatics checks doubles until the beginning of her next turn.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [cat's grace](ref/spell/cats-grace)
-Price: 2,500 gp
+Cost: 2,500 gp
 :::

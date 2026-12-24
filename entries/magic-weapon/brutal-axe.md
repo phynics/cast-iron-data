@@ -13,7 +13,7 @@ page = "144"
 [fields]
 kind = "item"
 category = "Magic Weapons"
-price = "38,000 gp"
+price = "21,320 gp"
 weight = "12 lbs."
 slot = "none"
 aura = "moderate transmutation"
@@ -24,7 +24,7 @@ caster_level = "11th"
 Aura: moderate transmutation
 CL: 11th
 Slot: none
-Price: 38,000 gp
+Price: 21,320 gp
 Weight: 12 lbs.
 :::
 
@@ -45,5 +45,5 @@ the item's wielder or other items.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [bull's strength](ref/spell/bulls-strength), [ironwood](ref/spell/ironwood)
-Price: 12,320 gp
+Cost: 12,320 gp
 :::

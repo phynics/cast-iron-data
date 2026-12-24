@@ -40,5 +40,5 @@ it becomes [petrified](ref/rule/petrified) for 1d4 rounds.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [calcific touch](ref/spell/calcific-touch)
-Price: 4,305 gp
+Cost: 4,305 gp
 :::

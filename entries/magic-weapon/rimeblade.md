@@ -52,5 +52,5 @@ after a single attack, regardless of whether the attack is successful or not.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Elemental Spell](ref/feat/elemental-spell), [Rime Spell](ref/feat/rime-spell), [chill metal](ref/spell/chill-metal) or [ice storm](ref/spell/ice-storm), [flame blade](ref/spell/flame-blade), [frigid touch](ref/spell/frigid-touch)
-Price: 8,635 gp
+Cost: 8,635 gp
 :::

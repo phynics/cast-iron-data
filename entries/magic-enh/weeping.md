@@ -36,5 +36,5 @@ effects are immune to this effect. The wailing lasts for 10 minutes or until end
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [crushing despair](ref/spell/crushing-despair)
-Price: +2 bonus
+Cost: +2 bonus
 :::

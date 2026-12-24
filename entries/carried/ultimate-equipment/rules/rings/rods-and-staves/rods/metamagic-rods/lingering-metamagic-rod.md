@@ -44,3 +44,9 @@ lingering Metamagic Rod\: Lingering metamagic rod: 11,000 gp
 The wielder can cast up to three spells per day that linger for 1 round as though using the
 Lingering Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Lingering Spell](ref/feat/lingering-spell)
+:::

@@ -57,5 +57,5 @@ with the following bloodlines.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [summon monster I](ref/spell/summon-monster-1)
-Price: -
+Cost: -
 :::

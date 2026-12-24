@@ -37,5 +37,5 @@ grants the wielder and her steed a +2 shield bonus to AC when the wielder is mou
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shield](ref/spell/shield)
-Price: 5,310 gp
+Cost: 5,310 gp
 :::

@@ -44,5 +44,5 @@ performance combat, as the weapon's blasts of acid prevent the enemy from approa
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [acid arrow](ref/spell/acid-arrow), [adoration](ref/spell/adoration)
-Price: 7,051 gp
+Cost: 7,051 gp
 :::

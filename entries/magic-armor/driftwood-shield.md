@@ -39,5 +39,5 @@ her.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [know direction](ref/spell/know-direction), [warp wood](ref/spell/warp-wood)
-Price: 1,342 gp
+Cost: 1,342 gp
 :::

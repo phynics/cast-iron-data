@@ -38,5 +38,5 @@ wearer takes a -4 penalty on all Dexterity-based checks involving her hands.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [magic weapon](ref/spell/magic-weapon)
-Price: 4,000 gp
+Cost: 4,000 gp
 :::

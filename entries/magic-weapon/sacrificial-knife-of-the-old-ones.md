@@ -36,5 +36,5 @@ weapon special ability for the next 24 hours.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [summon monster I](ref/spell/summon-monster-1)
-Price: 4,302 gp
+Cost: 4,302 gp
 :::

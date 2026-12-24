@@ -48,5 +48,5 @@ and so on).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [greater arcane sight](ref/spell/arcane-sight-greater), [limited wish](ref/spell/limited-wish)
-Price: -
+Cost: -
 :::

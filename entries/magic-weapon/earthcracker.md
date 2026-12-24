@@ -43,5 +43,5 @@ also deals 2d8 points of sonic damage to the target.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blindness/deafness](ref/spell/blindness-deafness), [stone shape](ref/spell/stone-shape)
-Price: 28,300 gp
+Cost: 28,300 gp
 :::

@@ -48,7 +48,7 @@ who can play the lute the following abilities.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [distracting cacophony](ref/spell/distracting-cacophony), [echolocation](ref/spell/echolocation), [murderous command](ref/spell/murderous-command)
-Price: 18,950 gp
+Cost: 18,950 gp
 :::
 
 ### Statistics

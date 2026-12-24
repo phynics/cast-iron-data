@@ -42,5 +42,5 @@ can have. A successful DC 19 Will save negates this effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [geas/quest](ref/spell/geas-quest), creator must make a pact with a devil
-Price: 16,660 gp
+Cost: 16,660 gp
 :::

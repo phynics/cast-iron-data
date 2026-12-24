@@ -40,5 +40,5 @@ how the _[wall of thorns](ref/spell/wall-of-thorns)_ is oriented.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [instant enemy](ref/spell/instant-enemy), [wall of thorns](ref/spell/wall-of-thorns)
-Price: 30,200 gp
+Cost: 30,200 gp
 :::

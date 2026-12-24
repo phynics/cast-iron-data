@@ -41,5 +41,5 @@ still removed but the process deals 1d4+1 points of damage to the victim.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [enervation](ref/spell/enervation), [ray of sickening](ref/spell/ray-of-sickening)
-Price: 9,305 gp
+Cost: 9,305 gp
 :::

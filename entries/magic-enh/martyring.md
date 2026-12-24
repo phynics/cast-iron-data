@@ -39,5 +39,5 @@ negates a critical hit (such as the [fortification](ref/magic-enh/fortification)
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mass cure light wounds](ref/spell/cure-light-wounds-mass)
-Price: +9,000 gp
+Cost: +9,000 gp
 :::

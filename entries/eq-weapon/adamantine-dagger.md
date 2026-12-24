@@ -25,7 +25,7 @@ This nonmagical [dagger](ref/eq-weapon/dagger) is made out of
 has a +1 enhancement bonus on attack rolls.
 
 ::: statblock
-Cost: 3,002 gp
+Price: 3,002 gp
 Weight: 1 lb.
 Damage: 1d3 (small), 1d4 (medium)
 Critical: 19-20/×2

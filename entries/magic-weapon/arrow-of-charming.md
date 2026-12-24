@@ -38,5 +38,5 @@ charmed by the named creature on a failed save. Inscribing the arrow takes 10 mi
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [charm monster](ref/spell/charm-monster)
-Price: 1,446 gp
+Cost: 1,446 gp
 :::

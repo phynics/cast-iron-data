@@ -14,6 +14,8 @@ page = "15"
 kind = "item"
 category = "Necrografts"
 price = "6,400 gp"
+weight = "25 lbs."
+slot = "none"
 aura = "strong necromancy and transmutation"
 caster_level = "13th"
 +++
@@ -21,9 +23,9 @@ caster_level = "13th"
 ::: statblock
 Aura: strong necromancy and transmutation
 CL: 13th
-Slot:
+Slot: none
 Price: 6,400 gp
-Weight: —
+Weight: 25 lbs.
 :::
 
 A single necrograft leg allows its host to [travel overland](ref/rule/overland-movement) for 1-1/2

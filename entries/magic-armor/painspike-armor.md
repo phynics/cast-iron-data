@@ -37,5 +37,5 @@ _bleed_ at will and _[interrogation](ref/spell/interrogation)_ once per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [interrogation](ref/spell/interrogation)
-Price: 2,160 gp
+Cost: 2,160 gp
 :::

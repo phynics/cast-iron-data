@@ -38,5 +38,5 @@ penalty, in addition to any modifiers for added range.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [mirror strike](ref/spell/mirror-strike)
-Price: -
+Cost: -
 :::

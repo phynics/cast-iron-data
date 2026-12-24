@@ -38,5 +38,5 @@ character for being a weapon with the [brace](ref/misc/brace) special feature.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [true strike](ref/spell/true-strike)
-Price: 4,912 gp
+Cost: 4,912 gp
 :::

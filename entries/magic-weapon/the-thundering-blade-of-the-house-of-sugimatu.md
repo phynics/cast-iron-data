@@ -44,5 +44,5 @@ weapon is no longer wielded. This negative level cannot be overcome in any way (
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blindness/deafness](ref/spell/blindness-deafness), [shout](ref/spell/shout)
-Price: 14,375 gp
+Cost: 14,375 gp
 :::

@@ -39,5 +39,5 @@ make the target [exhausted](ref/misc/exhausted) even if it is already fatigued.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [frostbite](ref/spell/frostbite)
-Price: 4,840 gp
+Cost: 4,840 gp
 :::

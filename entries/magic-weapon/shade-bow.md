@@ -36,5 +36,5 @@ the wielder can also become invisible, as per the _invisibility_ spell, for up t
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [invisibility](ref/spell/invisibility), creator must have 4 ranks in Stealth
-Price: 20,935 gp
+Cost: 20,935 gp
 :::

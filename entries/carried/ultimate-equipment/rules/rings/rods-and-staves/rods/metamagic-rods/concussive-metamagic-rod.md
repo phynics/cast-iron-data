@@ -46,3 +46,9 @@ who take damage from that spell to take a –2 penalty on attack rolls, saving t
 and ability checks for a number of rounds equal to the actual spell level of the spell cast as
 though using the Concussive Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Concussive Spell](ref/feat/concussive-spell)
+:::

@@ -45,5 +45,5 @@ immediately heals all bleeding wounds possessed by the wielder.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [inflict serious wounds](ref/spell/inflict-serious-wounds)
-Price: 30,552 gp
+Cost: 30,552 gp
 :::

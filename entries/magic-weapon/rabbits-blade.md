@@ -40,5 +40,5 @@ level in order to count toward this weapon's ability.
 
 ::: statblock
 Requirements: [Cleave](ref/feat/cleave), [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Great Cleave](ref/feat/great-cleave), [divine power](ref/spell/divine-power)
-Price: 11,307 gp
+Cost: 11,307 gp
 :::

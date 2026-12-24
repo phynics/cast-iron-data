@@ -16,12 +16,12 @@ category = "Wondrous Items"
 price = "2,500 gp"
 weight = "1 lb."
 aura = "faint necromancy [evil]"
-caster_level = "5"
+caster_level = "5th"
 +++
 
 ::: statblock
 Aura: faint necromancy \[evil\]
-CL: 5
+CL: 5th
 Slot: special
 Price: 2,500 gp
 Weight: 1 lb.

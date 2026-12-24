@@ -40,5 +40,5 @@ made of these materials. Cover provided by other sources is unaffected.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [phase door](ref/spell/phase-door), [shatter](ref/spell/shatter)
-Price: 5,815 gp
+Cost: 5,815 gp
 :::

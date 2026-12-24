@@ -58,7 +58,7 @@ commits to vanquishing an opponent, it proves relentless in fulfilling its purpo
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Heroic Defiance](ref/feat/heroic-defiance), [break enchantment](ref/spell/break-enchantment), [stabilize](ref/spell/stabilize)
-Price: 40,600 gp
+Cost: 40,600 gp
 :::
 
 ### Statistics

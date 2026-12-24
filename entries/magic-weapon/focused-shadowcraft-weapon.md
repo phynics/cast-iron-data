@@ -37,5 +37,5 @@ shadow subschool or spell with the darkness or shadow descriptors by 1.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [imbue with spell ability](ref/spell/imbue-with-spell-ability), [major creation](ref/spell/major-creation), [shadow weapon](ref/spell/shadow-weapon)
-Price: 6,500 gp
+Cost: 6,500 gp
 :::

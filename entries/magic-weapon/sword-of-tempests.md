@@ -41,5 +41,5 @@ different planes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [summon monster IV](ref/spell/summon-monster-4) or [summon nature's ally IV](ref/spell/summon-natures-ally-4)
-Price: 11,815 gp
+Cost: 11,815 gp
 :::

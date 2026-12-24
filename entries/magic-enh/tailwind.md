@@ -40,5 +40,5 @@ feet); each whole range increment beyond 60 feet applies a penalty to the attack
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [gust of wind](ref/spell/gust-of-wind)
-Price: -
+Cost: -
 :::

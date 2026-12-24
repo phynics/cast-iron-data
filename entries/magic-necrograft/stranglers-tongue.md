@@ -14,6 +14,8 @@ page = "15"
 kind = "item"
 category = "Necrografts"
 price = "36,000 gp"
+weight = "1 lb."
+slot = "none"
 aura = "faint enchantment and necromancy"
 caster_level = "5th"
 +++
@@ -21,9 +23,9 @@ caster_level = "5th"
 ::: statblock
 Aura: faint enchantment and necromancy
 CL: 5th
-Slot:
+Slot: none
 Price: 36,000 gp
-Weight: —
+Weight: 1 lb.
 :::
 
 Extracted from a [mohrg](ref/monster/mohrg), this ropy, claw-tipped tongue is implanted into a

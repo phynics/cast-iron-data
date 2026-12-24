@@ -40,5 +40,5 @@ provoke attacks of opportunity.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [dimension door](ref/spell/dimension-door), [shifting sand](ref/spell/shifting-sand)
-Price: 9,302 gp
+Cost: 9,302 gp
 :::

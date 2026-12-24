@@ -39,5 +39,5 @@ of terrain remains for 1 minute. The rampaging special ability can be applied on
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [feather step](ref/spell/feather-step), [stone call](ref/spell/stone-call)
-Price: +2 bonus
+Cost: +2 bonus
 :::

@@ -3,16 +3,13 @@ id = "ref/magic-ring/ring-of-return"
 kind = "item"
 title = "Ring of Return"
 aon = "MagicRingsDisplay.aspx?FinalName=Ring%20of%20Return"
-source_ids = ["qadira-jewel-of-the-east", "ultimate-equipment"]
+source_ids = ["qadira-jewel-of-the-east"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ring_of_return", path = "json/magic_ring.json" },
 ]
 [[sources]]
 publication = "qadira-jewel-of-the-east"
 page = "9"
-[[sources]]
-publication = "ultimate-equipment"
-page = "173"
 
 [fields]
 kind = "item"

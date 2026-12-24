@@ -48,5 +48,5 @@ This chain lasts for 5 rounds before fading from existence.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [chain of perdition](ref/spell/chain-of-perdition), [secret chest](ref/spell/secret-chest)
-Price: 14,550 gp
+Cost: 14,550 gp
 :::

@@ -44,3 +44,9 @@ Threnodic Metamagic Rod\: Lesser threnodic metamagic rod: 9,000 gp
 The wielder can cast up to three spells per day that are affected as though by the Threnodic Spell
 feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Threnodic Spell](ref/feat/threnodic-spell)
+:::

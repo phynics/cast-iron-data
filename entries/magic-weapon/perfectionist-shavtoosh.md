@@ -41,5 +41,5 @@ each once per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cure light wounds](ref/spell/cure-light-wounds), [know the enemy](ref/spell/know-the-enemy)
-Price: 2,381 gp
+Cost: 2,381 gp
 :::

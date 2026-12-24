@@ -43,5 +43,5 @@ nonproficiency penalties.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [haste](ref/spell/haste)
-Price: 18,500 gp
+Cost: 18,500 gp
 :::

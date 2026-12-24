@@ -43,5 +43,5 @@ banded mail.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [contingency](ref/spell/contingency), [gentle repose](ref/spell/gentle-repose), [limited wish](ref/spell/limited-wish) or [miracle](ref/spell/miracle), [word of recall](ref/spell/word-of-recall)
-Price: 11,200 gp
+Cost: 11,200 gp
 :::

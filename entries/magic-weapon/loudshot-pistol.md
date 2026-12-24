@@ -42,5 +42,5 @@ use this ability with the pistol.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blindness/deafness](ref/spell/blindness-deafness), crafter must be a gunslinger with the pistol-whip deed
-Price: 6,290 gp
+Cost: 6,290 gp
 :::

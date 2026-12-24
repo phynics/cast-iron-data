@@ -44,3 +44,9 @@ Reach Metamagic Rod\: Greater reach metamagic rod: 24,500 gp
 The wielder can cast up to three spells per day with a one-step increase in their range category
 (such as from close to medium, or medium to long) as though using the Reach Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Reach Spell](ref/feat/reach-spell)
+:::

@@ -40,5 +40,5 @@ the rage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [guidance](ref/spell/guidance), [faerie fire](ref/spell/faerie-fire), [plane shift](ref/spell/plane-shift)
-Price: 7,802 gp
+Cost: 7,802 gp
 :::

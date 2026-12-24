@@ -13,20 +13,20 @@ page = "251"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,000 gp (normal), 6,000 gp (greater)"
+price = "6,000 gp"
 weight = "1 lb."
 slot = "none"
-aura = "faint (normal) or strong (greater) evocation"
-caster_level = "5th (normal), 13th (greater)"
+aura = "strong evocation"
+caster_level = "13th"
 +++
 
 ## Time Bomb
 
 ::: statblock
-Aura: faint (normal) or strong (greater) evocation
-CL: 5th (normal), 13th (greater)
+Aura: strong evocation
+CL: 13th
 Slot: none
-Price: 1,000 gp (normal), 6,000 gp (greater)
+Price: 6,000 gp
 Weight: 1 lb.
 :::
 
@@ -48,5 +48,5 @@ half).
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [alarm](ref/spell/alarm), [fireball](ref/spell/fireball) (normal only), [delayed blast fireball](ref/spell/delayed-blast-fireball) (greater only)
-Cost: 500 gp (normal), 3,000 gp (greater)
+Cost: 3,000 gp
 :::

@@ -44,5 +44,5 @@ price of the shield is modified by the value of the scroll spell if one is curre
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Scribe Scroll](ref/feat/scribe-scroll), creator must be at least 6th level
-Price: 1,653 gp
+Cost: 1,653 gp
 :::

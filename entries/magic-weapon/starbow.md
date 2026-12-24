@@ -47,5 +47,5 @@ attack is shrouded with a soft radiance (as [faerie fire](ref/spell/faerie-fire)
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [searing light](ref/spell/searing-light), [warp wood](ref/spell/warp-wood)
-Price: 15,400 gp
+Cost: 15,400 gp
 :::

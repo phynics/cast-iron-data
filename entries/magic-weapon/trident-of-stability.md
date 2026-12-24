@@ -45,5 +45,5 @@ falling damage for the current distance fallen.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [levitate](ref/spell/levitate)
-Price: 5,065 gp
+Cost: 5,065 gp
 :::

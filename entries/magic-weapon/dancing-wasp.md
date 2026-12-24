@@ -39,5 +39,5 @@ round), to a maximum of 5 rounds, after which the wasp vanishes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [summon monster IV](ref/spell/summon-monster-4) or [summon nature's ally IV](ref/spell/summon-natures-ally-4)
-Price: 6,352 gp
+Cost: 6,352 gp
 :::

@@ -41,5 +41,5 @@ may add one additional die to the total amount of damage healed.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cure light wounds](ref/spell/cure-light-wounds), [sanctuary](ref/spell/sanctuary)
-Price: 26,450 gp
+Cost: 26,450 gp
 :::

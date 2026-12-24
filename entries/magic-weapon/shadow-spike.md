@@ -48,5 +48,5 @@ creature, ending the effect.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Mythic Crafter](ref/feat/mythic-crafter), [cause fear](ref/spell/cause-fear), [death knell](ref/spell/death-knell), [deeper darkness](ref/spell/deeper-darkness), [plane shift](ref/spell/plane-shift)
-Price: 48,600 gp
+Cost: 48,600 gp
 :::

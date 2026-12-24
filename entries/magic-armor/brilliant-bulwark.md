@@ -42,5 +42,5 @@ ability can be used again.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [daylight](ref/spell/daylight), [light](ref/spell/light)
-Price: 4,975 gp
+Cost: 4,975 gp
 :::

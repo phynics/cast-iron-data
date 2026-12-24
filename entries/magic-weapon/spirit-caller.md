@@ -41,5 +41,5 @@ consumed by a spirit caller still rejuvenate as normal.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [magic jar](ref/spell/magic-jar), [plane shift](ref/spell/plane-shift)
-Price: 12,802 gp
+Cost: 12,802 gp
 :::

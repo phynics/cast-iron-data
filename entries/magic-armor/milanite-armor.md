@@ -38,5 +38,5 @@ expended for the day, it automatically triggers on the wearer.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cure light wounds](ref/spell/cure-light-wounds)
-Price: 1,470 gp
+Cost: 1,470 gp
 :::

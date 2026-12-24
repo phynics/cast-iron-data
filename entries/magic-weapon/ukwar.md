@@ -60,7 +60,7 @@ an identical weapon can do so using the guidelines below.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [rage](ref/spell/rage), [spectral hand](ref/spell/spectral-hand), [summon monster I](ref/spell/summon-monster-1)
-Price: 14,335 gp
+Cost: 14,335 gp
 :::
 
 ### Statistics

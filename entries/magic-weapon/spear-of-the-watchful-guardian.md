@@ -15,7 +15,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "8,462 gp"
 weight = "6 lbs."
-slot = "weapon"
+slot = "none"
 aura = "faint transmutation"
 caster_level = "5th"
 +++
@@ -23,7 +23,7 @@ caster_level = "5th"
 ::: statblock
 Aura: faint transmutation
 CL: 5th
-Slot: weapon
+Slot: none
 Price: 8,462 gp
 Weight: 6 lbs.
 :::
@@ -47,5 +47,5 @@ insight bonus on [Perception](ref/skill/perception) checks.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [timely inspiration](ref/spell/timely-inspiration), [versatile weapon](ref/spell/versatile-weapon)
-Price: 4,382 gp
+Cost: 4,382 gp
 :::

@@ -1,7 +1,7 @@
 +++
 id = "ref/magic-weapon/launcher-of-distrarction"
 kind = "item"
-title = "Launcher of Distrarction"
+title = "Launcher of Distraction"
 source_ids = ["ultimate-intrigue"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "launcher_of_distrarction", path = "json/magic_weapon.json" },
@@ -39,5 +39,5 @@ location as the crossbow sound.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [ghost sound](ref/spell/ghost-sound), [misdirection](ref/spell/misdirection)
-Price: 5,550 gp
+Cost: 5,550 gp
 :::

@@ -40,5 +40,5 @@ a random pocket, if the wielder has no preference).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Craft Wondrous Item](ref/feat/craft-wondrous-item), [secret chest](ref/spell/secret-chest)
-Price: 5,301 gp
+Cost: 5,301 gp
 :::

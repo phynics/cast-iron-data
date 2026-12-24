@@ -38,5 +38,5 @@ attacks (such as from spiders or aranea).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace), [web](ref/spell/web)
-Price: 9,305 gp
+Cost: 9,305 gp
 :::

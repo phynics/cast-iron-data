@@ -41,5 +41,5 @@ possesses.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [iron body](ref/spell/iron-body), either [limited wish](ref/spell/limited-wish) or [miracle](ref/spell/miracle)
-Price: 11,350 gp
+Cost: 11,350 gp
 :::

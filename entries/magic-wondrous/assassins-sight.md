@@ -13,19 +13,19 @@ page = "28"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "5,250 gp (normal) 12,250 gp (greater)"
-weight = "4 lbs. (normal), 2 lbs. (greater)"
+price = "5,250 gp"
+weight = "4 lbs."
 slot = "none"
-aura = "faint (normal) or moderate (greater) divination"
-caster_level = "5th (normal), 9th (greater)"
+aura = "faint divination"
+caster_level = "5th"
 +++
 
 ::: statblock
-Aura: faint (normal) or moderate (greater) divination
-CL: 5th (normal), 9th (greater)
+Aura: faint divination
+CL: 5th
 Slot: none
-Price: 5,250 gp (normal) 12,250 gp (greater)
-Weight: 4 lbs. (normal), 2 lbs. (greater)
+Price: 5,250 gp
+Weight: 4 lbs.
 :::
 
 This black telescopic sight is made of lusterless metal and features a thick glass lens. It can be
@@ -50,5 +50,5 @@ competence bonus on attack rolls to confirm critical hits within the set range
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [locate weakness](ref/spell/locate-weakness), [true strike](ref/spell/true-strike)
-Cost: 2,625 gp (normal), 6,125 gp (greater)
+Cost: 2,625 gp
 :::

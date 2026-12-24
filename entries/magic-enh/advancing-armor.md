@@ -42,7 +42,7 @@ advancing special ability can be applied only to heavy armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [deadly juggernaut](ref/spell/deadly-juggernaut)
-Price: +1 bonus
+Cost: +1 bonus
 :::
 
 > _See also: [advancing weapon enhancement](ref/magic-enh/advancing)_

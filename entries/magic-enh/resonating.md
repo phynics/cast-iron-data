@@ -37,5 +37,5 @@ of rounds equal to the wearer's tier, and doesn't stack with itself.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [lend power](ref/rule/marshal-2) ability
-Price: +1 bonus
+Cost: +1 bonus
 :::

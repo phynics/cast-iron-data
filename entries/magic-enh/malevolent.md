@@ -36,5 +36,5 @@ apply the enhancement bonus of the armor to attack rolls made against
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [desecrate](ref/spell/desecrate), [doom](ref/spell/doom)
-Price: +2,500 gp
+Cost: +2,500 gp
 :::

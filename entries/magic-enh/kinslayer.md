@@ -37,5 +37,5 @@ is not multiplied on a critical hit.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [detect relations](ref/spell/detect-relations)
-Price: -
+Cost: -
 :::

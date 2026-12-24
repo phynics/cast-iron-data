@@ -15,7 +15,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "11,275 gp"
 weight = "2 lbs."
-slot = "none"
+slot = "weapon"
 aura = "moderate conjuration"
 caster_level = "6th"
 +++
@@ -23,7 +23,7 @@ caster_level = "6th"
 ::: statblock
 Aura: moderate conjuration
 CL: 6th
-Slot: none
+Slot: weapon
 Price: 11,275 gp
 Weight: 2 lbs.
 :::
@@ -41,5 +41,5 @@ rounds or until destroyed.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [summon swarm](ref/spell/summon-swarm)
-Price: 6,075 gp
+Cost: 6,075 gp
 :::

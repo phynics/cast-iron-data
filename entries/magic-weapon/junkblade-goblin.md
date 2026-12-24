@@ -39,5 +39,5 @@ weapon. A second command word causes the junk to reform into a weapon.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shrink item](ref/spell/shrink-item), [summon monster I](ref/spell/summon-monster-1), creator must be a goblin
-Price: 5,118 gp
+Cost: 5,118 gp
 :::

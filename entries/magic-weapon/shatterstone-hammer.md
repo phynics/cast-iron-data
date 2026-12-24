@@ -39,5 +39,5 @@ _[slow](ref/spell/slow)_ spell). A DC 14 Will save negates this effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shatter](ref/spell/shatter), [slow](ref/spell/slow)
-Price: 13,512 gp
+Cost: 13,512 gp
 :::

@@ -37,5 +37,5 @@ Multiple successful shots fired at the same target do not increase the bonuses o
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [instant enemy](ref/spell/instant-enemy)
-Price: -
+Cost: -
 :::

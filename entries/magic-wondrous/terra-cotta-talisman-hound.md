@@ -13,20 +13,20 @@ page = "63"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "13,000 gp (Horse), 16,000 gp (Warrior), 22,000 gp (Hound)"
+price = "22,000 gp"
 weight = "1 lb."
 slot = "none"
 aura = "moderate evocation"
-caster_level = "6th"
+caster_level = "9th"
 +++
 
 ## Terra-Cotta Talisman
 
 ::: statblock
 Aura: moderate evocation
-CL: 6th
+CL: 9th
 Slot: none
-Price: 13,000 gp (Horse), 16,000 gp (Warrior), 22,000 gp (Hound)
+Price: 22,000 gp
 Weight: 1 lb.
 :::
 
@@ -45,5 +45,5 @@ itself as a spiritual force. The powers of the talismans are as follows:
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [borrow fortune](ref/spell/borrow-fortune), [mage's faithful hound](ref/spell/mages-faithful-hound) (hound), [phantom steed](ref/spell/phantom-steed) (horse), or [spiritual ally](ref/spell/spiritual-ally) (warrior)
-Cost: 6,500 gp (Horse), 8,000 gp (Warrior), 11,000 gp (Hound)
+Cost: 11,000 gp
 :::

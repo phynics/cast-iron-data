@@ -36,5 +36,5 @@ knocked prone.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [telekinetic charge](ref/spell/telekinetic-charge)
-Price: -
+Cost: -
 :::

@@ -38,5 +38,5 @@ the weapon itself is immune to acid damage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [purify food and drink](ref/spell/purify-food-and-drink)
-Price: -
+Cost: -
 :::

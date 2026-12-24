@@ -40,5 +40,5 @@ the maneuver's effects).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects)
-Price: 10,025 gp
+Cost: 10,025 gp
 :::

@@ -37,5 +37,5 @@ The orbs remain until expended or until the wielder sleeps.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [searing light](ref/spell/searing-light)
-Price: -
+Cost: -
 :::

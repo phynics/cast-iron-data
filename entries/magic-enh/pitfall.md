@@ -39,5 +39,5 @@ weapon quality only grants the bonuses from the better weapon.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Improved Initiative](ref/feat/improved-initiative), [cat's grace](ref/spell/cats-grace)
-Price: -
+Cost: -
 :::

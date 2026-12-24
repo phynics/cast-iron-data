@@ -43,5 +43,5 @@ _[endure elements](ref/spell/endure-elements)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [endure elements](ref/spell/endure-elements), [entangle](ref/spell/entangle), creator must be a druid
-Price: 2,275 gp
+Cost: 2,275 gp
 :::

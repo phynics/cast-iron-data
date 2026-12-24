@@ -39,5 +39,5 @@ panache gained by confirming the critical hit to activate this ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [eagle's splendor](ref/spell/eagles-splendor)
-Price: -
+Cost: -
 :::

@@ -41,5 +41,5 @@ minute.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength), [stone shape](ref/spell/stone-shape), [flesh to stone](ref/spell/flesh-to-stone)
-Price: 9,670 gp
+Cost: 9,670 gp
 :::

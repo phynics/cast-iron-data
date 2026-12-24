@@ -46,5 +46,5 @@ the orb ended its movement.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [aqueous orb](ref/spell/aqueous-orb), [ray of frost](ref/spell/ray-of-frost), [spark](ref/spell/spark)
-Price: 7,015 gp
+Cost: 7,015 gp
 :::

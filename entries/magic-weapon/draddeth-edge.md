@@ -56,7 +56,7 @@ its current owner when it feels its purpose is complete.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [magic aura](ref/spell/magic-aura), [major creation](ref/spell/major-creation), [summon monster I](ref/spell/summon-monster-1), [teleport](ref/spell/teleport), creator must have at least 10 ranks in Profession (soldier) and 5 ranks in Sense Motive
-Price: 25,562 gp
+Cost: 25,562 gp
 :::
 
 ### Statistics

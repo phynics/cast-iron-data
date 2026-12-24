@@ -39,5 +39,5 @@ addition to being a +3 [ghost touch](ref/magic-enh/ghost-touch-weapon)
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dispel magic](ref/spell/dispel-magic), [plane shift](ref/spell/plane-shift), creator must be 9th level
-Price: 24,402 gp
+Cost: 24,402 gp
 :::

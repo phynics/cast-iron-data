@@ -37,5 +37,5 @@ morale bonus.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [remove fear](ref/spell/remove-fear), [shield of faith](ref/spell/shield-of-faith)
-Price: 10,170 gp
+Cost: 10,170 gp
 :::

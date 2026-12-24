@@ -41,5 +41,5 @@ Both of these effects last for 9 rounds.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fire shield](ref/spell/fire-shield), [fly](ref/spell/fly)
-Price: 18,890 gp
+Cost: 18,890 gp
 :::

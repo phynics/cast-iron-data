@@ -58,5 +58,5 @@ it.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [righteous might](ref/spell/righteous-might), creator must be lawful (vigilant armor only) or chaotic (unbound armor only)
-Price: +13,500 gp
+Cost: +13,500 gp
 :::

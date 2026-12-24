@@ -14,7 +14,7 @@ page = "248"
 kind = "item"
 category = "Wondrous Items"
 price = "7,800 gp"
-weight = "-"
+weight = "1/2 lb."
 slot = "none"
 aura = "moderate illusion"
 caster_level = "11th"
@@ -25,7 +25,7 @@ Aura: moderate illusion
 CL: 11th
 Slot: none
 Price: 7,800 gp
-Weight: -
+Weight: 1/2 lb.
 :::
 
 When inactive, this item looks like a simple roll of tanned leather sized to fit in a map case. A

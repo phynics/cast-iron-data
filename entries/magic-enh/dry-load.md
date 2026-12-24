@@ -50,5 +50,5 @@ The listed price is for 50 dry load cartridges.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [air bubble](ref/spell/air-bubble)
-Price: +750 gp
+Cost: +750 gp
 :::

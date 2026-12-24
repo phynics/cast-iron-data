@@ -37,5 +37,5 @@ day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [command](ref/spell/command), [owl's wisdom](ref/spell/owls-wisdom), [peacebond](ref/spell/peacebond)
-Price: 2,730 gp
+Cost: 2,730 gp
 :::

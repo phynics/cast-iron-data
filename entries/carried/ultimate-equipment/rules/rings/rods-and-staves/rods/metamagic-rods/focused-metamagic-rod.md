@@ -44,3 +44,9 @@ Focused Metamagic Rod\: Lesser focused metamagic rod: 3,000 gp
 The wielder can cast up to three spells per day that are focused as though using the Focused Spell
 feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Focused Spell](ref/feat/focused-spell)
+:::

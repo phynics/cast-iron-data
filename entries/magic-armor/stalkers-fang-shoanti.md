@@ -41,5 +41,5 @@ a creature that is denied its Dexterity bonus to AC, the target takes an additio
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [keen edge](ref/spell/keen-edge), creator must be a Shoanti
-Price: 5,962 gp
+Cost: 5,962 gp
 :::

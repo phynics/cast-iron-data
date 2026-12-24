@@ -41,5 +41,5 @@ minor blessings at a cost of one use of that blessing.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [imbue with spell ability](ref/spell/imbue-with-spell-ability)
-Price: -
+Cost: -
 :::
