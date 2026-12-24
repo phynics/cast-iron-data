@@ -38,5 +38,5 @@ well as a +4 bonus to his CMD against disarm and sunder attacks from that foe.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [true strike](ref/spell/true-strike)
-Cost: -
+Cost: +1 bonus
 :::

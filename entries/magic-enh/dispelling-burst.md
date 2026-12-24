@@ -46,5 +46,5 @@ action and then immediately discharge it into the target as a free action.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [greater dispel magic](ref/spell/dispel-magic-greater), creator must be a caster of at least 12th level
-Cost: -
+Cost: +2 bonus
 :::

@@ -39,5 +39,5 @@ damage, but without any bonus damage from this ability).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cure light wounds](ref/spell/cure-light-wounds)
-Cost: -
+Cost: +1 bonus
 :::

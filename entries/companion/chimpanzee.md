@@ -28,7 +28,7 @@ This small primate is more dangerous than its size suggests.
 Size: Small
 Speed: 30 ft., climb 30 ft.
 AC: +1 natural armor
-Attack: bite (1d4), slam (1d4 plus grab)
+Attack: bite (1d4), slam (1d3 plus grab)
 Ability Scores: Str 13, Dex 17, Con 12, Int 2, Wis 12, Cha 7
 Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
 :::

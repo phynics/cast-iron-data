@@ -42,5 +42,5 @@ the same weapon) do not stack. This ability can only be placed on melee weapons.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dispel chaos, evil, good, or law](ref/spell/dispel-evil)
-Cost: -
+Cost: +2 bonus
 :::

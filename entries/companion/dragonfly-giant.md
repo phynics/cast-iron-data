@@ -38,8 +38,9 @@ CMD: +8 vs. trip
 
 ::: statblock
 Size: Medium
+Speed: 20 ft., fly 80 ft. (perfect)
 AC: +3 natural armor
 Attack: bite (2d6)
-Ability Scores: Str +4, Dex -2, Con +4
+Ability Scores: Str +4, Dex -2, Con +2
 Bonus Feat(s): [Flyby Attack](ref/feat/flyby-attack)
 :::

@@ -39,5 +39,5 @@ all modes of movement possessed until the end of the wielder's next turn.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [good hope](ref/spell/good-hope)
-Cost: -
+Cost: +2 bonus
 :::

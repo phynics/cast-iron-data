@@ -40,5 +40,5 @@ _[haste](ref/spell/haste)_ spell.)
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [haste](ref/spell/haste)
-Cost: -
+Cost: +3 bonus
 :::

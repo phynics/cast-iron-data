@@ -66,7 +66,7 @@ license text above.
 - **Pathfinder Roleplaying Game Bestiary 2** © 2010, Paizo Publishing, LLC; Authors Wolfgang Baur, Jason Bulmahn, Adam Daigle, Graeme Davis, Crystal Frasier, Joshua J. Frost, Tim Hitchcock, Brandon Hodge, James Jacobs, Steve Kenson, Hal MacLean, Martin Mason, Rob McCreary, Erik Mona, Jason Nelson, Patrick Renie, Sean K Reynolds, F. Wesley Schneider, Owen K.C. Stephens, James L. Sutter, Russ Taylor, and Greg A. Vaughan, based on material by Jonathan Tweet, Monte Cook, and Skip Williams.
 - **Pathfinder Roleplaying Game Bestiary 3** © 2011, Paizo Publishing, LLC; Authors: Jesse Benner, Jason Bulmahn, Adam Daigle, James Jacobs, Michael Kenway, Rob McCreary, Patrick Renie, Chris Sims, F. Wesley Schneider, James L. Sutter, and Russ Taylor, based on material by Jonathan Tweet, Monte Cook, and Skip Williams.
 - **Pathfinder Roleplaying Game Bestiary 4** © 2013, Paizo Publishing, LLC; Authors: Dennis Baker, Jesse Benner, Savannah Broadway, Ross Byers, Adam Daigle, Tim Hitchcock, Tracy Hurley, James Jacobs, Matt James, Rob McCreary, Jason Nelson, Tom Phillips, Stephen Radney- MacFarland, Sean K Reynolds, F. Wesley Schneider, Tork Shaw, and Russ Taylor.
-- **Pathfinder Roleplaying Game GameMastery Guide** © 2010, Paizo Publishing, LLC; Author: Cam Banks, Wolfgang Buar, Jason Bulmahn, Jim Butler, Eric Cagle, Graeme Davis, Adam Daigle, Joshua J. Frost, James Jacobs, Kenneth Hite, Steven Kenson, Robin Laws, Tito Leati, Rob McCreary, Hal Maclean, Colin McComb, Jason Nelson, David Noonan, Richard Pett, Rich Redman, Sean K reynolds, F. Wesley Schneider, Amber Scorr, Doug Seacat, Mike Selinker, Lisa Stevens, James L. Sutter, Russ Taylor, Penny Williams, Skip Williams, Teeuwynn Woodruff.
+- **Pathfinder Roleplaying Game GameMastery Guide** © 2010, Paizo Publishing, LLC; Author: Cam Banks, Wolfgang Baur, Jason Bulmahn, Jim Butler, Eric Cagle, Graeme Davis, Adam Daigle, Joshua J. Frost, James Jacobs, Kenneth Hite, Steven Kenson, Robin Laws, Tito Leati, Rob McCreary, Hal Maclean, Colin McComb, Jason Nelson, David Noonan, Richard Pett, Rich Redman, Sean K Reynolds, F. Wesley Schneider, Amber Scott, Doug Seacat, Mike Selinker, Lisa Stevens, James L. Sutter, Russ Taylor, Penny Williams, Skip Williams, Teeuwynn Woodruff.
 - **Pathfinder Roleplaying Game Advanced Class Guide** © 2014, Paizo Inc.; Authors: Dennis Baker, Ross Byers, Jesse Benner, Savannah Broadway, Jason Bulmahn, Jim Groves, Tim Hitchcock, Tracy Hurley, Jonathan H. Keith, Will McCardell, Dale C. McCoy, Jr., Tom Phillips, Stephen Radney-MacFarland, Thomas M. Reid, Sean K Reynolds, Tork Shaw, Owen K.C. Stephens, and Russ Taylor.
 - **Pathfinder Roleplaying Game Advanced Player's Guide** © 2010, Paizo Publishing, LLC; Author: Jason Bulmahn
 - **Pathfinder Roleplaying Game Advanced Race Guide** © 2012, Paizo Publishing, LLC; Authors: Dennis Baker, Jesse Benner, Benjamin Bruck, Jason Bulmahn, Adam Daigle, Jim Groves, Tim Hitchcock, Hal MacLean, Jason Nelson, Stephen Radney-MacFarland, Owen K.C. Stephens, Todd Stewart, and Russ Taylor.
@@ -273,7 +273,7 @@ license text above.
 - **Gods and Magic** © 2008, Paizo Publishing, LLC; Author: Sean K Reynolds.
 - **Guide to Korvosa** © 2008, Paizo Publishing, LLC; Author: Mike McArtor.
 - **Into the Darklands** © 2008, Paizo Publishing, LLC; Authors: James Jacobs and Greg A. Vaughan.
-- **Kobold Quarterly Issue 7** © 2008, Open Design LLC, [www.koboldquarterly.com](https://www.koboldquarterly.com); Authors: John Baichtal, Wolfgang Baur, Ross Byers, Matthew Cicci, John Flemming, Jeremy Jones, Derek Kagemann, Phillip Larwood, Richard Pett, and Stan!
+- **Kobold Quarterly Issue 7** © 2008, Open Design LLC, www.koboldquarterly.com; Authors: John Baichtal, Wolfgang Baur, Ross Byers, Matthew Cicci, John Flemming, Jeremy Jones, Derek Kagemann, Phillip Larwood, Richard Pett, and Stan!
 - **Pathfinder 6: Spires of Xin-Shalast** © 2008, Paizo Publishing, LLC; Author: Greg A. Vaughan.
 - **Pathfinder 7: Edge of Anarchy** © 2008, Paizo Publishing, LLC; Author: Nicolas Logue.
 - **Pathfinder 8: Seven Days to the Grave** © 2008, Paizo Publishing, LLC; Author: F. Wesley Schneider.
@@ -332,7 +332,7 @@ license text above.
 - **Pathfinder Roleplaying Game: Bonus Bestiary** © 2009, Paizo Publishing, LLC; Author: Jason Bulmahn.
 - **Pathfinder RPG Bestiary** © 2009, Paizo Publishing, LLC; Author: Jason Bulmahn, based on original material by Jonathan Tweet, Monte Cook, and Skip Williams.
 - **Condition Cards.** © 2010, Paizo Publishing, LLC. Author: Jason Bulmahn.
-- **Kobold Quarterly Issue 14** © 2010, Open Design LLC, [www.koboldquarterly.com](https://www.koboldquarterly.com).
+- **Kobold Quarterly Issue 14** © 2010, Open Design LLC, www.koboldquarterly.com.
 - **Pathfinder Adventure Path volume #30: The Twice-Damned Prince** © 2010, Paizo Publishing, LLC; Author: Brian Cortijo and James Jacobs.
 - **Pathfinder Adventure Path volume #31: Stolen Land** © 2010, Paizo Publishing, LLC; Author: Tim Hitchcock.
 - **Pathfinder Adventure Path volume #32: Rivers Run Red** © 2010, Paizo Publishing, LLC; Author: Rob McCreary.
@@ -479,6 +479,7 @@ license text above.
 - **Pathfinder Roleplaying Game Ultimate Equipment** © 2012, Paizo Publishing, LLC; Authors: Dennis Baker, Jesse Benner, Benjamin Bruck, Ross Byers, Brian J. Cortijo, Ryan Costello, Mike Ferguson, Matt Goetz, Jim Groves, Tracy Hurley, Matt James, Jonathan H. Keith, Michael Kenway, Hal MacLean, Jason Nelson, Tork Shaw, Owen KC Stephens, and Russ Taylor.
 - **Rise of the Runelords Anniversary Edition Player's Guide** © 2012, Paizo Publishing, LLC; Authors: Adam Daigle and James L. Sutter.
 - **Skull & Shackles Player's Guide** © 2012, Paizo Publishing, LLC; Author: Rob McCreary.
+- **Guide to Pathfinder Society Organized Play, Version 4.3** © 2013, Paizo Publishing, LLC; Authors: Mike Brock, Erik Mona, and Mark Moreland.
 - **Guide to Pathfinder Society Organized Play, Version 5.0** © 2013, Paizo Publishing, LLC; Authors: Mike Brock, Erik Mona, and Mark Moreland.
 - **It Came from the Stars Campaign Guide** © 2013, Zombie Sky Press; Authors: John Bennett, Clinton J. Boomer, Chuck DiTusa, Scott Gable, Michael Kortes, Colin McComb, Richard Pett, John Pingo, David Schwartz, and Mike Welham.
 - **Pathfinder Adventure Path #66: The Dead Heart of Xin** © 2013, Paizo Publishing, LLC; Author: Brandon Hodge.
@@ -645,6 +646,7 @@ license text above.
 - **Pathfinder Roleplaying Game Horror Adventures** © 2016, Paizo Inc.; Authors: John Bennett, Clinton J. Boomer, Logan Bonner, Robert Brookes, Jason Bulmahn, Ross Byers, Jim Groves, Steven Helt, Thurston Hillman, Eric Hindley, Brandon Hodge, Mikko Kallio, Jason Nelson, Tom Phillips, Stephen Radney-MacFarland, Alistair Rigg, Alex Riggs, David N. Ross, F. Wesley Schneider, David Schwartz, Mark Seifter, and Linda Zayas-Palmer.
 - **Pathfinder Roleplaying Game Ultimate Intrigue** © 2016, Paizo Inc.; Authors: Jesse Benner, John Bennett, Logan Bonner, Robert Brookes, Jason Bulmahn, Ross Byers, Robert N. Emerson, Amanda Hamon Kunz, Steven Helt, Thurston Hillman, Tim Hitchcock, Mikko Kallio, Rob McCreary, Jason Nelson, Tom Phillips, Stephen Radney-MacFarland, Thomas M. Reid, Alexander Riggs, David N. Ross, David Schwartz, Mark Seifter, Linda Zayas-Palmer.
 - **Pathfinder Roleplaying Game Villain Codex** © 2016, Paizo Inc.; Authors: Alexander Augunas, Logan Bonner, Paris Crenshaw, Dan Dillon, Crystal Frasier, Amanda Hamon Kunz, Eric Hindley, Mikko Kallio, Dale C. McCoy, Jr., Stephen Radney-MacFarland, Thomas M. Reid, Alistair Rigg, Alex Riggs, Mark Seifter, and Linda Zayas-Palmer.
+- **Pathfinder Society Roleplaying Guild Guide, Version 8.0** © 2016, Paizo Inc.; Authors: Mike Brock, John Compton, Erik Mona, Mark Moreland, and Tonya Woldridge.
 - **Strange Aeons Player's Guide** © 2016, Paizo Inc.; Author: Adam Daigle.
 - **Ironfang Invasion Player's Guide** © 2017, Paizo Inc.; Author: Crystal Frasier.
 - **Pathfinder Adventure Path #114: Black Stars Beckon** © 2017, Paizo Inc.; Authors: Jim Groves, with Adam Daigle, Benjamin Bruck, and James Jacobs.
@@ -725,13 +727,13 @@ license text above.
 - **Pathfinder Roleplaying Game Advanced Race Guide** Pathfinder Roleplaying Game Advanced Race Guide © 2012, Paizo Publishing, LLC; Authors: Dennis Baker, Jesse Benner, Benjamin Bruck, Jason Bulmahn, Adam Daigle, Jim Groves, Tim Hitchcock, Hal MacLean, Jason Nelson, Stephen Radney-MacFarland, Owen K.C. Stephens, Todd Stewart, and Russ Taylor.
 - **Pathfinder Roleplaying Game Advanced Race Guide** Pathfinder Roleplaying Game Advanced Race Guide, © 2012, Paizo Publishing, LLC; Authors: Dennis Baker, Jesse Benner, Benjamin Bruck, Jason Bulmahn, Adam Daigle, Jim Groves, Tim Hitchcock, Hal MacLean, Jason Nelson, Stephen Radney-MacFarland, Owen K.C. Stephens, Todd Stewart, and Russ Taylor.
 - **Pathfinder Companion: Adventurer’s Armory** Pathfinder Companion: Adventurer’s Armory. Copyright 2010, Paizo Publishing, LLC; Authors: Jonathan Keith, Hal Maclean, Jeff Quick, Christopher Self, JD Wiker, and Keri Wiker.
-- **Pathfinder Companion: Andoran, Spirit of Liberty** Pathfinder Companion: Andoran, Spirit of Liberty. Copyright 2010, Paizo Publishing, LLC; Authors:Jonathan Keith, Hal Maclean, Colin Moulder-McComb, Jason Nelson, and Hank Woon.
+- **Pathfinder Companion: Andoran, Spirit of Liberty** Pathfinder Companion: Andoran, Spirit of Liberty. Copyright 2010, Paizo Publishing, LLC; Authors: Jonathan Keith, Hal Maclean, Colin Moulder-McComb, Jason Nelson, and Hank Woon.
 - **Pathfinder Player Companion: Antihero’s Handbook** Pathfinder Player Companion: Antihero’s Handbook © 2017, Paizo Inc.; Authors: Emily Brumfield, Violet Hargrave, Susann Hessen, Mikko Kallio, Lyz Liddell, Adrian Ng, Joe Pasini, Lacy Pellazar, Kyle T. Raes, David N. Ross, and Kendra Leigh Speedling.
 - **Pathfinder Player Companion: Arcane Anthology** Pathfinder Player Companion: Arcane Anthology © 2016, Paizo Inc.; Authors: Alexander Augunas, Steven T. Helt, and David N. Ross.
 - **Pathfinder Player Companion: Armor Master’s Handbook** Pathfinder Player Companion: Armor Master’s Handbook © 2016, Paizo Inc.; Authors: Alexander Augunas, Robert Brookes, Anthony Li, Luis Loza, and David Schwartz.
 - **Pathfinder Player Companion: Bastards of Golarion** Pathfinder Player Companion: Bastards of Golarion © 2014, Paizo Publishing, LLC; Authors: Judy Bauer, Neal Litherland, Ryan Macklin, and David N. Ross.
 - **Pathfinder Campaign Setting: Belkzen, Hold of the Orc Hordes** Pathfinder Campaign Setting: Belkzen, Hold of the Orc Hordes © 2015, Paizo Inc.; Authors: Tyler Beck, Jason Garrett, Alex Greenshields, and David Schwartz.
-- **Pathfinder Roleplaying Game Bestiary 2** Pathfinder Roleplaying Game Bestiary 2, © 2010, Paizo Publishing, LLC; Authors: Wolfgang Baur, Jason Bulmahn, Adam Daigle, Graeme Davis, Crystal Frasier, Joshua J. Frost, Tim Hitchcock, Brandon Hodge, James Jacobs, Steve Kenson, Hal MacLean, Martin Mason, Rob McCreary, Erik Mona, Jason Nelson, Patrick Renie, Sean K Reynolds, F. Wesley Schneider, Owen K.C. Stephens, James L. Sutter, Russ Taylor, and Greg A. Vaughan, based on material by Jonathan Tweet, Monte Cook, and Skip Williams.
+- **Pathfinder Roleplaying Game Bestiary 2** Pathfinder Roleplaying Game Bestiary 2 © 2010, Paizo Publishing, LLC; Authors: Wolfgang Baur, Jason Bulmahn, Adam Daigle, Graeme Davis, Crystal Frasier, Joshua J. Frost, Tim Hitchcock, Brandon Hodge, James Jacobs, Steve Kenson, Hal MacLean, Martin Mason, Rob McCreary, Erik Mona, Jason Nelson, Patrick Renie, Sean K Reynolds, F. Wesley Schneider, Owen K.C. Stephens, James L. Sutter, Russ Taylor, and Greg A. Vaughan, based on material by Jonathan Tweet, Monte Cook, and Skip Williams.
 - **Pathfinder Roleplaying Game Bestiary 3** Pathfinder Roleplaying Game Bestiary 3, © 2011, Paizo Publishing, LLC; Authors Jesse Benner, Jason Bulmahn, Adam Daigle, James Jacobs, Michael Kenway, Rob McCreary, Patrick Renie, Chris Sims, F. Wesley Schneider, James L. Sutter, and Russ Taylor, based on material by Jonathan Tweet, Monte Cook, and Skip Williams.
 - **Pathfinder Roleplaying Game Bestiary 4** Pathfinder Roleplaying Game Bestiary 4 © 2013, Paizo Publishing, LLC; Authors: Dennis Baker, Jesse Benner, Savannah Broadway, Ross Byers, Adam Daigle, Tim Hitchcock, Tracy Hurley, James Jacobs, Matt James, Rob McCreary, Jason Nelson, Tom Phillips, Stephen Radney-MacFarland, Sean K Reynolds, F. Wesley Schneider, Tork Shaw, and Russ Taylor.
 - **Pathfinder Roleplaying Game Bestiary 5** Pathfinder Roleplaying Game Bestiary 5 © 2015, Paizo Inc.; Authors: Dennis Baker, Jesse Benner, John Bennett, Logan Bonner, Creighton Broadhurst, Robert Brookes, Benjamin Bruck, Jason Bulmahn, Adam Daigle, Thurston Hillman, Eric Hindley, Joe Homes, James Jacobs, Amanda Hamon Kunz, Ben McFarland, Jason Nelson, Thom Phillips, Stephen Radney-MacFarland, Alistair Rigg, Alex Riggs, David N. Ross, Wes Schneider, David Schwartz, Mark Seifter, Mike Shel, James L. Sutter, and Linda Zayas-Palmer.
@@ -747,7 +749,7 @@ license text above.
 - **Pathfinder Roleplaying Game Book of the Damned** Pathfinder Roleplaying Game Book of the Damned © 2017, Paizo Inc.; Authors: John Compton, Adam Daigle, Amanda Hamon Kunz, James Jacobs, Isabelle Lee, F. Wesley Schneider, Todd Stewart, and Josh Vogt.
 - **Pathfinder Chronicles: Princes of Darkness, Book of the Damned Vol. I** Pathfinder Chronicles: Princes of Darkness, Book of the Damned Vol. I. Copyright 2009, Paizo Publishing, LLC; Author: F. Wesley Schneider.
 - **Pathfinder Chronicles: Princes of Darkness, Book of the Damned, Vol. I** Pathfinder Chronicles: Princes of Darkness, Book of the Damned, Vol. I. Copyright 2009, Paizo Publishing, LLC; Author: F. Wesley Schneider.
-- **Pathfinder Campaign Setting: Lords of Chaos: Book of the Damned, Vol. 2** Pathfinder Campaign Setting: Lords of Chaos: Book of the Damned, Vol. 2. Copyright 2010, Paizo Publishing LLC; Author: James Jacobs
+- **Pathfinder Campaign Setting: Lords of Chaos: Book of the Damned, Vol. 2** Pathfinder Campaign Setting: Lords of Chaos: Book of the Damned, Vol. 2. Copyright 2010, Paizo Publishing, LLC; Author: James Jacobs.
 - **Pathfinder Campaign Setting: Horsemen of the Apocalypse: Book of the Damned, Vol. 3** Pathfinder Campaign Setting: Horsemen of the Apocalypse: Book of the Damned, Vol. 3 © 2011, Paizo Publishing, LLC; Author: Todd Stewart.
 - **GameMastery Module E1: Carnival of Tears** GameMastery Module E1: Carnival of Tears, Copyright 2007 Paizo Publishing, LLC. Authors: Tim Hitchcock and Nicolas Logue.
 - **Carrion Crown Player’s Guide** Carrion Crown Player’s Guide. © 2011, Paizo Publishing, LLC; Author: Mark Moreland.
@@ -758,7 +760,7 @@ license text above.
 - **Pathfinder Player Companion: Champions of Purity** Pathfinder Player Companion: Champions of Purity © 2013, Paizo Publishing, LLC; Authors: Jessica Blomstrom, Adam Daigle, Shaun Hocking, Daniel Marthaler, Tork Shaw, and Christina Stiles.
 - **Pathfinder Companion: Cheliax, Empire of Devils** Pathfinder Companion: Cheliax, Empire of Devils. Copyright 2009, Paizo Publishing, LLC; Authors: Jonathan H. Keith, Colin McComb, Steven E. Schend, Leandra Christine Schneider, and Amber E. Scott.
 - **Pathfinder Campaign Setting: Cheliax, The Infernal Empire** Pathfinder Campaign Setting: Cheliax, The Infernal Empire © 2015, Paizo Inc.; Authors: Amanda Hamon Kunz, Ron Lundeen, and Mark Moreland.
-- **Pathfinder Campaign Setting: Chronicle of the Righteous** Pathfinder Campaign Setting: Chronicle of the Righteous. © 2013 Paizo Publishing, LLC; Author: Amber Scott.
+- **Pathfinder Campaign Setting: Chronicle of the Righteous** Pathfinder Campaign Setting: Chronicle of the Righteous © 2013 Paizo Publishing, LLC; Author: Amber Scott.
 - **Pathfinder Chronicles: Cities of Golarion** Pathfinder Chronicles: Cities of Golarion. Copyright 2009, Paizo Publishing, LLC; Authors: Joshua J. Frost, Tim Hitchcock, Jonathan Keith, Rob McCreary, Jason Nelson, and Jeff Quick.
 - **Pathfinder Module: City of Golden Death** Pathfinder Module: City of Golden Death. Copyright 2010, Paizo Publishing, LLC. Author: Joshua J. Frost.
 - **Pathfinder Chronicles: City of Strangers** Pathfinder Chronicles: City of Strangers. Copyright 2010, Paizo Publishing, LLC; Author: James L. Sutter.
@@ -768,7 +770,7 @@ license text above.
 - **GameMastery Module W1: Conquest Of Bloodsworn Vale** GameMastery Module W1: Conquest Of Bloodsworn Vale. Copyright 2007, Paizo Publishing, LLC; Author: Greg A. Vaughan.
 - **Council of Thieves Player’s Guide** Council of Thieves Player’s Guide. Copyright 2009, Paizo Publishing, LLC; Author: James Jacobs, F. Wesley Schneider, Amber Scott, and Hank Woon.
 - **GameMastery Module D1: Crown of the Kobold King** GameMastery Module D1: Crown of the Kobold King, Copyright 2007 Paizo Publishing, LLC. Author: Nicolas Logue.
-- **GameMastery Module J3: Crucible of Chaos** GameMastery Module J3: Crucible of Chaos. Copyright 2008, Paizo Publishing, LLC. Author: Wolfgang Baur.
+- **GameMastery Module J3: Crucible of Chaos** GameMastery Module J3: Crucible of Chaos, Copyright 2008, Paizo Publishing, LLC. Author: Wolfgang Baur.
 - **Pathfinder Module: Cult of the Ebon Destroyers** Pathfinder Module: Cult of the Ebon Destroyers. © 2011, Paizo Publishing, LLC; Author: Matthew Goodall.
 - **Curse of the Crimson Throne Player’s Guide** Curse of the Crimson Throne Player’s Guide. Copyright 2008 Paizo Publishing, LLC; Author: James Jacobs and Mike McArtor.
 - **Pathfinder Module: Curse of the Riven Sky** Pathfinder Module: Curse of the Riven Sky. © 2010, Paizo Publishing, LLC; Author: Monte Cook.
@@ -788,7 +790,7 @@ license text above.
 - **Pathfinder Campaign Setting: Dungeons of Golarion** Pathfinder Campaign Setting: Dungeons of Golarion. © 2011, Paizo Publishing, LLC. Authors: Jason Bulmahn, Matthew Goodall, Brandon Hodge, Anthony Pryor, and Mike Shel.
 - **Pathfinder Companion: Dwarves of Golarion** Pathfinder Companion: Dwarves of Golarion. Copyright 2009, Paizo Publishing, LLC; Authors: David A. Eitelbach, Russ Taylor, JD Wiker, Keri Wiker, and Hank Woon.
 - **Pathfinder Companion: Elves of Golarion** Pathfinder Companion: Elves of Golarion, Copyright 2008, Paizo Publishing, LLC; Authors Jeff Quick and Hal Maclean.
-- **GameMastery Module J1: Entombed with the Pharaohs** GameMastery Module J1: Entombed with the Pharaohs. Copyright 2007 Paizo Publishing, LLC. Author: Michael Kortes.
+- **GameMastery Module J1: Entombed with the Pharaohs** GameMastery Module J1: Entombed with the Pharaohs, Copyright 2007 Paizo Publishing, LLC. Author: Michael Kortes.
 - **Pathfinder Chronicles: Faction Guide** Pathfinder Chronicles: Faction Guide. Copyright 2010, Paizo Publishing, LLC; Authors: Joshua J. Frost, Jason Nelson, and Sean K Reynolds.
 - **Pathfinder Player Companion: Faiths of Balance** Pathfinder Player Companion: Faiths of Balance. © 2011, Paizo Publishing, LLC; Author: Colin McComb.
 - **Pathfinder Player Companion: Faiths of Corruption** Pathfinder Player Companion: Faiths of Corruption © 2011, Paizo Publishing, LLC; Author: Colin McComb.
@@ -796,14 +798,14 @@ license text above.
 - **Pathfinder Module: From Shore to Sea** Pathfinder Module: From Shore to Sea. © 2010, Paizo Publishing, LLC; Author: Brandon Hodge.
 - **GameMastery Module U1: Gallery of Evil** GameMastery Module U1: Gallery of Evil. Copyright 2007 Paizo Publishing, LLC. Author: Stephen S. Greer.
 - **Condition Cards** Condition Cards.  Copyright 2010, Paizo Publishing, LLC.  Author: Jason Bulmahn.
-- **Pathfinder RPG GameMastery Guide** Pathfinder RPG GameMastery Guide, © 2010, Paizo Publishing, LLC; Author: Cam Banks, Wolfgang Buar, Jason Bulmahn, Jim Butler, Eric Cagle, Graeme Davis, Adam Daigle, Joshua J. Frost, James Jacobs, Kenneth Hite, Steven Kenson, Robin Laws, Tito Leati, Rob McCreary, Hal Maclean, Colin McComb, Jason Nelson, David Noonan, Richard Pett, Rich Redman, Sean K reynolds, F. Wesley Schneider, Amber Scorr, Doug Seacat, Mike Selinker, Lisa Stevens, James L. Sutter, Russ Taylor, Penny Williams, Skip Williams, Teeuwynn Woodruff.
+- **Pathfinder RPG GameMastery Guide** Pathfinder RPG GameMastery Guide, © 2010, Paizo Publishing, LLC; Author: Cam Banks, Wolfgang Baur, Jason Bulmahn, Jim Butler, Eric Cagle, Graeme Davis, Adam Daigle, Joshua J. Frost, James Jacobs, Kenneth Hite, Steven Kenson, Robin Laws, Tito Leati, Rob McCreary, Hal Maclean, Colin McComb, Jason Nelson, David Noonan, Richard Pett, Rich Redman, Sean K Reynolds, F. Wesley Schneider, Amber Scott, Doug Seacat, Mike Selinker, Lisa Stevens, James L. Sutter, Russ Taylor, Penny Williams, Skip Williams, Teeuwynn Woodruff.
 - **Pathfinder RPG GameMastery Guide** Pathfinder RPG GameMastery Guide, © 2010, Paizo Publishing, LLC; Authors: Cam Banks, Wolfgang Baur, Jason Bulmahn, Jim Butler, Eric Cagle, Graeme Davis, Adam Daigle, Joshua J. Frost, James Jacobs, Kenneth Hite, Steven Kenson, Robin Laws, Tito Leati, Rob McCreary, Hal Maclean, Colin McComb, Jason Nelson, David Noonan, Richard Pett, Rich Redman, Sean K Reynolds, F. Wesley Schneider, Amber Scott, Doug Seacat, Mike Selinker, Lisa Stevens, James L. Sutter, Russ Taylor, Penny Williams, Skip Williams, Teeuwynn Woodruff.
 - **Pathfinder Player Companion: Giant Hunter's Handbook** Pathfinder Player Companion: Giant Hunter's Handbook © 2014, Paizo Inc.; Authors: Alexander Augunas, Luis Loza, Ron Lundeen, and David Ross.
 - **Pathfinder Companion: Gnomes of Golarion** Pathfinder Companion: Gnomes of Golarion. Copyright 2010, Paizo Publishing, LLC; Authors: Hal Maclean, Colin McComb, Mark Moreland, Jeff Quick, Sean K Reynolds, Steven Schend, and Owen K. C. Stephens.
 - **Gods and Magic** Gods and Magic. Copyright 2008, Paizo Publishing, LLC; Author: Sean K Reynolds.
-- **GameMastery Module J2: Guardians of Dragonfall** GameMastery Module J2: Guardians of Dragonfall. Copyright 2007 Paizo Publishing, LLC. Author: Anson Caralya.
+- **GameMastery Module J2: Guardians of Dragonfall** GameMastery Module J2: Guardians of Dragonfall, Copyright 2007, Paizo Publishing, LLC. Author: Anson Caralya.
 - **Guide to Darkmoon Vale** Guide to Darkmoon Vale. Copyright 2008, Paizo Publishing, LLC; Author: Mike McArtor.
-- **Pathfinder Chronicles: Guide to the River Kingdoms** Pathfinder Chronicles: Guide to the River Kingdoms. Copyright 2010, Paizo Publishing, LLC; Authors: Eric Bailey, Kevin Carter, Elaine Cunningham, Adam Daigle, Mike Ferguson, Joshua J. Frost, Steve Kenson, Rob Manning, Alison McKenzie, Colin Moulder-McComb, China Miéville, Brock Mitchel-Slentz, Jason Nelson, Richard Pett, Chris Pramas, Je' Quick, Sean K Reynolds, F. Wesley Schneider, Lisa Stevens, Neil Spicer, Matthew Stinson, and John Wick.
+- **Pathfinder Chronicles: Guide to the River Kingdoms** Pathfinder Chronicles: Guide to the River Kingdoms. Copyright 2010, Paizo Publishing, LLC; Authors: Eric Bailey, Kevin Carter, Elaine Cunningham, Adam Daigle, Mike Ferguson, Joshua J. Frost, Steve Kenson, Rob Manning, Alison McKenzie, Colin Moulder-McComb, China Miéville, Brock Mitchel-Slentz, Jason Nelson, Richard Pett, Chris Pramas, Jeff Quick, Sean K Reynolds, F. Wesley Schneider, Lisa Stevens, Neil Spicer, Matthew Stinson, and John Wick.
 - **Pathfinder Player Companion: Halflings of Golarion** Pathfinder Player Companion: Halflings of Golarion. Copyright 2010, Paizo Publishing, LLC; Authors: Hal MacLean and Amber E. Scott.
 - **Pathfinder Player Companion: Haunted Heroes Handbook** Pathfinder Player Companion: Haunted Heroes Handbook © 2016, Paizo Inc.; Authors: Alexander Augunas, Thurston Hillman, Isabelle Lee, Stephen Rowe, and Christopher Wasko.
 - **Pathfinder Player Companion: Healer’s Handbook** Pathfinder Player Companion: Healer’s Handbook © 2016, Paizo Inc.; Authors: Alexander Augunas, David N. Ross, and Stephen Rowe.
@@ -837,11 +839,11 @@ license text above.
 - **Pathfinder Player Companion: Magic Tactics Toolbox** Pathfinder Player Companion: Magic Tactics Toolbox © 2016, Paizo Inc.; Authors: Alexander Augunas, Steven T. Helt, Thurston Hillman, and Ron Lundeen.
 - **Pathfinder Module: Masks of the Living God** Pathfinder Module: Masks of the Living God. Copyright 2009, Paizo Publishing, LLC. Author: Jason Bulmahn.
 - **Pathfinder Player Companion: Melee Tactics Toolbox** Pathfinder Player Companion: Melee Tactics Toolbox © 2015, Paizo Inc.; Authors: Paris Crenshaw, Ron Lundeen, and David Schwartz.
-- **Pathfinder Campaign Setting: Misfit Monsters Redeemed** Pathfinder Campaign Setting: Misfit Monsters Redeemed Copyright 2010, Paizo Publushing, LLC; Authors: Adam Daigle, Crystal Frasier, Colin McComb, Rob McCreary, Jason Nelson, and James L. Sutter.
+- **Pathfinder Campaign Setting: Misfit Monsters Redeemed** Pathfinder Campaign Setting: Misfit Monsters Redeemed. Copyright 2010, Paizo Publishing, LLC; Authors: Adam Daigle, Crystal Frasier, Colin McComb, Rob McCreary, Jason Nelson, and James L. Sutter.
 - **Pathfinder Roleplaying Game Monster Codex** Pathfinder Roleplaying Game Monster Codex © 2014, Paizo Inc.; Authors: Dennis Baker, Jesse Benner, Logan Bonner, Jason Bulmahn, Ross Byers, John Compton, Robert N. Emerson, Jonathan H. Keith, Dale C. McCoy, Jr., Mark Moreland, Tom Phillips, Stephen Radney-MacFarland, Sean K Reynolds, Thomas M. Reid, Patrick Renie, Mark Seifter, Tork Shaw, Neil Spicer, Owen K.C. Stephens, and Russ Taylor.
 - **Pathfinder Module: Murder's Mark** Pathfinder Module: Murder's Mark© 2012, Paizo Publishing, LLC; Author: Jim Groves.
 - **Pathfinder Module: Murder’s Mark** Pathfinder Module: Murder’s Mark © 2012, Paizo Publishing, LLC; Author: Jim Groves.
-- **Pathfinder Roleplaying Game Mythic Adventures** Pathfinder Roleplaying Game Mythic Adventures, © 2013, Paizo Publishing, LLC; Authors: Jason Bulmahn, Stephen Radney-MacFarland, Sean K Reynolds, Dennis Baker, Jesse Benner, Ben Bruck, Jim Groves, Tim Hitchcock, Tracy Hurley, Jonathan Keith, Jason Nelson, Tom Phillips, Ryan Macklin, F. Wesley Schneider, Amber Scott, Tork Shaw, Russ Taylor, and Ray Vallese.
+- **Pathfinder Roleplaying Game Mythic Adventures** Pathfinder Roleplaying Game Mythic Adventures © 2013, Paizo Publishing, LLC; Authors: Jason Bulmahn, Stephen Radney-MacFarland, Sean K Reynolds, Dennis Baker, Jesse Benner, Ben Bruck, Jim Groves, Tim Hitchcock, Tracy Hurley, Jonathan Keith, Jason Nelson, Tom Phillips, Ryan Macklin, F. Wesley Schneider, Amber Scott, Tork Shaw, Russ Taylor, and Ray Vallese.
 - **Pathfinder Player Companion: Mythic Origins** Pathfinder Player Companion: Mythic Origins © 2013, Paizo Publishing, LLC; Authors: Dennis Baker, Philip Minchin, and Russ Taylor.
 - **Pathfinder Campaign Setting: Mythic Realms** Pathfinder Campaign Setting: Mythic Realms © 2013, Paizo Publishing, LLC; Authors: Benjamin Bruck, Jason Bulmahn, Amanda Hamon, Nicolas Logue, Jason Nelson, F. Wesley Schneider, and Russ Taylor.
 - **Pathfinder Campaign Setting: Numeria, Land of Fallen Stars** Pathfinder Campaign Setting: Numeria, Land of Fallen Stars © 2014, Paizo Inc.; Authors: Jim Groves and Russ Taylor.
@@ -969,7 +971,7 @@ license text above.
 - **Rise of the Runelords Player’s Guide** Rise of the Runelords Player’s Guide. Copyright 2007 Paizo Publishing LLC. Author F. Wesley Schneider.
 - **Pathfinder Campaign Setting: Rival Guide** Pathfinder Campaign Setting: Rival Guide. © 2011, Paizo Publishing, LLC; Authors: Brandon Hodge, Colin McComb, and Jason Nelson.
 - **Pathfinder Campaign Setting: Rival Guide** Pathfinder Campaign Setting: Rival Guide. © 2011, Paizo Publishing, LLC. Authors: Brian Cortijo, Adam Daigle, Tim Hitchcock, Brandon Hodge, Colin McComb, Jason Nelson, Amber Scott, Neil Spicer, and Todd Stewart.
-- **GameMastery Module W2: River Into Darkness** GameMastery Module W2: River Into Darkness. Copyright 2008, Paizo Publishing, LLC. Author: Greg A. Vaughan.
+- **GameMastery Module W2: River Into Darkness** GameMastery Module W2: River Into Darkness, Copyright 2008, Paizo Publishing, LLC. Author: Greg A. Vaughan.
 - **Pathfinder Companion: Sargava, the Lost Colony** Pathfinder Companion: Sargava, the Lost Colony. Copyright 2010, Paizo Publishing, LLC; Author: JD Wiker.
 - **Pathfinder Companion: Second Darkness Player’s Guide** Pathfinder Companion: Second Darkness Player’s Guide. Copyright 2008, Paizo Publishing, LLC; Authors: James Jacobs, F. Wesley Schneider, Amber Scott, Greg A. Vaughan.
 - **Pathfinder Chronicles: Seekers of Secrets** Pathfinder Chronicles: Seekers of Secrets. Copyright 2009, Paizo Publishing, LLC; Authors: Tim Hitchcock, Erik Mona, Sean K Reynolds, James L. Sutter, and Russ Taylor.
@@ -979,7 +981,7 @@ license text above.
 - **Pathfinder Player Companion: Spymaster’s Handbook** Pathfinder Player Companion: Spymaster’s Handbook © 2016, Paizo Inc.; Authors: Alexander Augunas, David N. Ross, and Owen K.C. Stephens.
 - **Pathfinder Companion: Taldor, Echoes of Glory** Pathfinder Companion: Taldor, Echoes of Glory. Copyright 2009, Paizo Publishing, LLC; Author: Joshua J. Frost.
 - **Pathfinder Campaign Setting: Taldor, The First Empire** Pathfinder Campaign Setting: Taldor, The First Empire © 2017, Paizo Inc.; Authors: Mark Moreland, with Crystal Frasier, Violet Hargrave, and Isabelle Lee.
-- **GameMastery Module D3: The Demon Within** GameMastery Module D3: The Demon Within. Copyright 2008, Paizo Publishing, LLC. Authors: Stephen S. Greer and Tim Hitchcock.
+- **GameMastery Module D3: The Demon Within** GameMastery Module D3: The Demon Within, Copyright 2008, Paizo Publishing, LLC. Authors: Stephen S. Greer and Tim Hitchcock.
 - **Pathfinder Module: The Dragon's Demand** Pathfinder Module: The Dragon's Demand © 2013, Paizo Publishing, LLC; Author: Mike Shel.
 - **Pathfinder Module: The Dragon’s Demand** Pathfinder Module: The Dragon’s Demand © 2013, Paizo Publishing, LLC; Author: Mike Shel.
 - **Pathfinder Module: The Emerald Spire Superdungeon** Pathfinder Module: The Emerald Spire Superdungeon © 2014, Paizo Inc.; Authors: Keith Baker, Richard Baker, Wolfgang Baur, Jason Bulmahn, Ed Greenwood, Tim Hitchcock, James Jacobs, Nicolas Logue, Frank Mentzer, Erik Mona, Chris Pramas, Sean K Reynolds, F. Wesley Schneider, Michael A. Stackpole, Lisa Stevens, and James L. Sutter.
@@ -992,11 +994,11 @@ license text above.
 - **Pathfinder Module J4: The Pact Stone Pyramid** Pathfinder Module J4: The Pact Stone Pyramid, Copyright 2008, Paizo Publishing, LLC. Author: Michael Kortes.
 - **Pathfinder Module: The Ruby Phoenix Tournament** Pathfinder Module: The Ruby Phoenix Tournament © 2012, Paizo Publishing, LLC; Author: Tim Hitchcock.
 - **Pathfinder Module: The Witchwar Legacy** Pathfinder Module: The Witchwar Legacy. © 2010, Paizo Publishing, LLC; Author: Greg A. Vaughan.
-- **Pathfinder Campaign Setting: The Worldwound** Pathfinder Campaign Setting: The Worldwound © 2013, Paizo Publishing, LLC; Authors: James Jacobs, Jonathan Keith, Jason Nelson, Todd Stewart, and Tanith Tyrr.
+- **Pathfinder Campaign Setting: The Worldwound** Pathfinder Campaign Setting: The Worldwound © 2013. Paizo Publishing, LLC; Authors: James Jacobs, Jonathan Keith, Jason Nelson, Todd Stewart, and Tanith Tyrr.
 - **Pathfinder Module: Tomb of the Iron Medusa** Pathfinder Module: Tomb of the Iron Medusa. © 2011, Paizo Publishing, LLC; Author: Mike Shel.
 - **Tome of Horrors Complete** Tome of Horrors Complete. © 2011, Necromancer Games, Inc., published and distributed by Frog God Games; Author: Scott Greene.
 - **Pathfinder Module LB2: Treasure of Chimera Cove** Pathfinder Module LB2: Treasure of Chimera Cove, Copyright 2008, Paizo Publishing, LLC. Author: Anson Caralya.
-- **Pathfinder Roleplaying Game: Ultimate Campaign** Pathfinder Roleplaying Game: Ultimate Campaign. © 2013, Paizo Publishing, LLC; Authors: Jesse Benner, Benjamin Bruck, Jason Bulmahn, Ryan Costello, Adam Daigle, Matt Goetz, Tim Hitchcock, James Jacobs, Ryan Macklin, Colin McComb, Jason Nelson, Richard Pett, Stephen Radney-MacFarland, Patrick Renie, Sean K Reynolds, F. Wesley Schneider, James L. Sutter, Russ Taylor, and Stephen Townshend.
+- **Pathfinder Roleplaying Game: Ultimate Campaign** Pathfinder Roleplaying Game Ultimate Campaign © 2013, Paizo Publishing, LLC; Authors: Jesse Benner, Benjamin Bruck, Jason Bulmahn, Ryan Costello, Adam Daigle, Matt Goetz, Tim Hitchcock, James Jacobs, Ryan Macklin, Colin McComb, Jason Nelson, Richard Pett, Stephen Radney-MacFarland, Patrick Renie, Sean K Reynolds, F. Wesley Schneider, James L. Sutter, Russ Taylor, and Stephen Townshend.
 - **Pathfinder Roleplaying Game Ultimate Combat** Pathfinder Roleplaying Game Ultimate Combat. © 2011, Paizo Publishing, LLC; Authors: Jason Bulmahn, Tim Hitchcock, Colin McComb, Rob McCreary, Jason Nelson, Stephen Radney-MacFarland, Sean K Reynolds, Owen K.C. Stephens, and Russ Taylor
 - **Pathfinder Roleplaying Game Ultimate Combat** Pathfinder Roleplaying Game Ultimate Combat. © 2011, Paizo Publishing, LLC; Authors: Jason Bulmahn, Tim Hitchcock, Colin McComb, Rob McCreary, Jason Nelson, Stephen Radney-MacFarland, Sean K Reynolds, Owen K.C. Stephens, and Russ Taylor.
 - **Pathfinder Roleplaying Game Ultimate Equipment** Pathfinder Roleplaying Game Ultimate Equipment © 2012, Paizo Publishing, LLC; Authors: Dennis Baker, Jesse Benner, Benjamin Bruck, Ross Byers, Brian J. Cortijo, Ryan Costello, Mike Ferguson, Matt Goetz, Jim Groves, Tracy Hurley, Matt James, Jonathan H. Keith, Michael Kenway, Hal MacLean, Jason Nelson, Tork Shaw, Owen KC Stephens, and Russ Taylor.
@@ -1010,16 +1012,20 @@ license text above.
 - **We Be Goblins!** Pathfinder Module: We Be Goblins! © 2011, Paizo Publishing, LLC; Author: Richard Pett.
 - **Pathfinder Player Companion: Weapon Master’s Handbook** Pathfinder Player Companion: Weapon Master’s Handbook © 2015, Paizo Inc.; Authors: Alexander Augunas and David N. Ross.
 - **Wrath of the Righteous Player’s Guide** Wrath of the Righteous Player’s Guide © 2013, Paizo Publishing, LLC; Authors: Adam Daigle and Jay Loomis.
+- **Advanced Player’s Guide** Advanced Player’s Guide. Copyright 2010, Paizo Publishing, LLC; Author: Jason Bulmahn.
+- **Pathfinder Roleplaying Game Bestiary 6** Pathfinder Roleplaying Game Bestiary 6 © 2017, Paizo Inc.; Authors: Robert Brookes, Benjamin Bruck, John Compton, Paris Crenshaw, Adam Daigle, Crystal Frasier, James Jacobs, Thurston Hillman, Tim Hitchcock, Brandon Hodge, Jason Keeley, Isabelle Lee, Jason Nelson, Tim Nightengale, F. Wesley Schneider, David Schwartz, Mark Seifter, Todd Stewart, Josh Vogt, and Linda Zayas-Palmer.
+- **Pathfinder Roleplaying Game Core Rulebook** Pathfinder Roleplaying Game Core Rulebook © 2011, Paizo Publishing, LLC; Author: Jason Bulmahn, based on material by Jonathan Tweet, Monte Cook, and Skip Williams.
+- **Pathfinder Player Companion: Goblins of Golarion** Pathfinder Player Companion: Goblins of Golarion. © 2011, Paizo Publishing, LLC; Author: James Jacobs, Hal Maclean, and Richard Pett.
+- **Pathfinder Roleplaying Game: Bonus Bestiary** Pathfinder Roleplaying Game: Bonus Bestiary, Copyright 2009, Paizo Publishing, LLC; Author: Jason Bulmahn.
+- **Pathfinder Campaign Setting: Horror Realms** Pathfinder Campaign Setting: Horror Realms © 2016, Paizo Inc.; Authors: Thurston Hillman, Tim Hitchcock, James Jacobs, Patrick Renie, David N. Ross, and Linda Zayas-Palmer.
+- **Pathfinder Campaign Setting: Inner Sea Taverns** Pathfinder Campaign Setting: Inner Sea Taverns © 2018, Paizo Inc.; Authors: Kate Baker, Eleanor Ferron, Michelle Jones, Jason Keeley, Luis Loza, Jacob W. Michaels, Joe Pasini, and David N. Ross.
+- **Pathfinder Roleplaying Game Primitive Human** Pathfinder Roleplaying Game Primitive Human © 2014, Paizo Inc.; Author: Jason Bulmahn.
 
 ## Section 15 notice pending
 
 These publications have no Section 15 notice in any pinned source. Their records ship as assumed Open Game Content under the Open Game License; the project tracks their notice coverage as open work.
 
-- **Bestiary 6**
 - **Faiths of Purity**
-- **Goblins of Golarion**
-- **Horror Realms**
-- **Inner Sea Taverns**
+- **Hodgepodge from the Grand Lodge!**
 - **Kingmaker Player's Guide**
-- **Magic of Thassilon**
 - **Serpent's Skull Player's Guide**

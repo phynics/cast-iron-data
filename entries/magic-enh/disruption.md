@@ -38,5 +38,5 @@ a DC 14 Will save or be destroyed. A disruption weapon must be a bludgeoning mel
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [heal](ref/spell/heal)
-Cost: -
+Cost: +2 bonus
 :::

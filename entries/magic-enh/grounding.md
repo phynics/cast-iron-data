@@ -38,5 +38,5 @@ is immune to electricity damage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shocking grasp](ref/spell/shocking-grasp)
-Cost: -
+Cost: +1 bonus
 :::

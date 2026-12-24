@@ -44,5 +44,5 @@ all bonus damage dice against the previously studied creature.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [hunter's eye](ref/spell/hunters-eye), [true strike](ref/spell/true-strike)
-Cost: -
+Cost: +2 bonus
 :::

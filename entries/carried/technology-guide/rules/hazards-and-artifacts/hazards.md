@@ -59,7 +59,7 @@ ill.
 When a timeworn technological item is first used after a month or more of inactivity, there's a 50%
 chance that it will glitch. Additionally, when using an item in a way that would drain its last
 charge, there's a 50% chance it will glitch. If an item requires a d20 roll (such as a skill check
-or an attack roll) to activate or use, it has a 50% chance to glitch on a natural 1..
+or an attack roll) to activate or use, it has a 50% chance to glitch on a natural 1.
 
 ## Timeworn Technology Glitches {#timeworn-technology-glitches}
 

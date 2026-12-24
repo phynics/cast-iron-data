@@ -38,5 +38,5 @@ with the elemental subtype, or any creature specifically noted to lack a heart.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death knell](ref/spell/death-knell)
-Cost: -
+Cost: +1 bonus
 :::

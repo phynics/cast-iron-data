@@ -42,5 +42,5 @@ critical hits are immune to the bleed damage dealt by this weapon.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed)
-Cost: -
+Cost: +2 bonus
 :::

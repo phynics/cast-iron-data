@@ -48,5 +48,5 @@ Weapons with the [ki focus](ref/magic-enh/ki-focus) ability can be upgraded to b
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must be a monk
-Cost: -
+Cost: +2 bonus
 :::

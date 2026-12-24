@@ -50,7 +50,7 @@ currently stored.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must be a caster of at least 12th level
-Cost: -
+Cost: +1 bonus
 :::
 
 > _See also: [spell storing armor enhancement](ref/magic-enh/spell-storing-armor)_

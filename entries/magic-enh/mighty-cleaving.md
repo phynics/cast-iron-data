@@ -40,5 +40,5 @@ be against the first foe.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [divine power](ref/spell/divine-power)
-Cost: -
+Cost: +1 bonus
 :::

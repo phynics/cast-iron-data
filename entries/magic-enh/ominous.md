@@ -40,5 +40,5 @@ condition again from the same weapon for 24 hours.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [doom](ref/spell/doom) or [scare](ref/spell/scare)
-Cost: -
+Cost: +1 bonus
 :::

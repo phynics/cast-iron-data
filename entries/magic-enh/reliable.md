@@ -40,5 +40,5 @@ the broken condition, or for any other effect that might increase the misfire va
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mending](ref/spell/mending)
-Cost: -
+Cost: +1 bonus
 :::

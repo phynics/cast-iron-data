@@ -39,5 +39,5 @@ from working.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [abundant ammunition](ref/spell/abundant-ammunition), [dimension door](ref/spell/dimension-door)
-Cost: -
+Cost: +1 bonus
 :::

@@ -39,5 +39,5 @@ from a nullification weapon stack.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [antimagic field](ref/spell/antimagic-field)
-Cost: -
+Cost: +3 bonus
 :::

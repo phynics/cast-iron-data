@@ -40,5 +40,5 @@ those in which a weapon is used, such as [Bull Rush Strike](ref/feat/bull-rush-s
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength), [lead blades](ref/spell/lead-blades), [righteous might](ref/spell/righteous-might) or [giant form I](ref/spell/giant-form-1)
-Cost: -
+Cost: +2 bonus
 :::

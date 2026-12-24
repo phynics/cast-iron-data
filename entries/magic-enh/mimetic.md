@@ -39,5 +39,5 @@ creature's own resistances and immunities are unaffected.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resist energy](ref/spell/resist-energy)
-Cost: -
+Cost: +1 bonus
 :::

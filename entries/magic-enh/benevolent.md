@@ -38,7 +38,7 @@ the aid another bonus by the enhancement bonus of the weapon.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [aid](ref/spell/aid)
-Cost: -
+Cost: +1 bonus
 :::
 
 > _See also: [benevolent armor enhancement](ref/magic-enh/benevolent-armor)_

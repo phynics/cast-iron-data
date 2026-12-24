@@ -39,5 +39,5 @@ within the wielder's reach. Countering can only be placed on melee weapons.
 
 ::: statblock
 Requirements: [Combat Reflexes](ref/feat/combat-reflexes), [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace)
-Cost: -
+Cost: +1 bonus
 :::

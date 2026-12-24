@@ -38,5 +38,5 @@ _[freedom of movement](ref/spell/freedom-of-movement)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [freedom of movement](ref/spell/freedom-of-movement), [touch of the sea](ref/spell/touch-of-the-sea)
-Cost: -
+Cost: +1 bonus
 :::

@@ -56,5 +56,5 @@ To randomly determine a weapon's designated foe, roll on the following table.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [summon monster I](ref/spell/summon-monster-1)
-Cost: -
+Cost: +1 bonus
 :::

@@ -37,5 +37,5 @@ turn to put out the fire. The flaming ability must be active for the weapon to s
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [flame blade](ref/spell/flame-blade), [flame strike](ref/spell/flame-strike), or [fireball](ref/spell/fireball)
-Cost: -
+Cost: +2 bonus
 :::

@@ -38,5 +38,5 @@ damage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [heat metal](ref/spell/heat-metal)
-Cost: -
+Cost: +1 bonus
 :::

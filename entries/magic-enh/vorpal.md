@@ -43,5 +43,5 @@ an inappropriate weapon, reroll.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [circle of death](ref/spell/circle-of-death), [keen edge](ref/spell/keen-edge)
-Cost: -
+Cost: +5 bonus
 :::
