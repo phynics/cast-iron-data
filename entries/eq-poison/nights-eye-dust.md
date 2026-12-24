@@ -1,7 +1,7 @@
 +++
 id = "ref/eq-poison/nights-eye-dust"
 kind = "item"
-title = "Nights-eye dust"
+title = "Night's-eye dust"
 source_ids = ["adventurers-armory-2"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "nights_eye_dust", path = "json/equipment_poisons.json" },
