@@ -14,6 +14,7 @@ page = "8"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "thrown"
 +++
 
 Shaped and carved from quartz or stranger subterranean crystals, these circular throwing discs have

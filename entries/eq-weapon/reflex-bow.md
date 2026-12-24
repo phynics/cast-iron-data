@@ -14,6 +14,7 @@ page = "11"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "composite-bow"
 +++
 
 These C-shaped bows are most often used in the Hongal tundra by the outriders of Tianjing, and in

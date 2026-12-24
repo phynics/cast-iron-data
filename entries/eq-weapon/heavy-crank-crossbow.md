@@ -14,6 +14,7 @@ page = "18"
 kind = "item"
 category = "Weapons"
 weight = "12 lbs."
+weapon_kind = "crossbow"
 +++
 
 This [heavy crossbow](ref/eq-weapon/heavy-crossbow) has a winch mounted below the stock. Up to 50

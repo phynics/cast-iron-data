@@ -20,6 +20,7 @@ page = "21"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "crossbow"
 +++
 
 You can draw a hand crossbow back by hand. Loading a hand crossbow is a move action that provokes

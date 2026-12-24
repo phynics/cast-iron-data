@@ -17,6 +17,7 @@ page = "139"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "firearm"
 +++
 
 A revolver is a [pistol](ref/eq-weapon/pistol) with a revolving cylinder containing six chambers.

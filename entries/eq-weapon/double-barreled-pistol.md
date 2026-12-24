@@ -17,6 +17,7 @@ page = "139"
 kind = "item"
 category = "Weapons"
 weight = "5 lbs."
+weapon_kind = "firearm"
 +++
 
 This pistol has two parallel barrels; each barrel can be fired independently as separate attacks, or

@@ -20,6 +20,7 @@ page = "21"
 kind = "item"
 category = "Weapons"
 weight = "-"
+weapon_kind = "thrown"
 +++
 
 This deceptively complex weapon appears to be nothing more than a 12-foot rope attached to a

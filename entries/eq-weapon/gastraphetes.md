@@ -14,6 +14,7 @@ page = "12"
 kind = "item"
 category = "Weapons"
 weight = "12 lbs."
+weapon_kind = "crossbow"
 +++
 
 The gastraphetes, sometimes called a "belly bow," is an oversized crossbow reloaded by pressing one

@@ -14,6 +14,7 @@ page = "19"
 kind = "item"
 category = "Weapons"
 weight = "-"
+weapon_kind = "thrown"
 +++
 
 This simple fiber or leather cord has a knot at either end. One end is wound once around the notch

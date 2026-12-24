@@ -14,6 +14,7 @@ page = "20"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "thrown"
 +++
 
 This short and broad Stone Age club is made of hardened wood or bone. It has a notch on one side

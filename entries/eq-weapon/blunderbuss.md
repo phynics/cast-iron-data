@@ -17,6 +17,7 @@ page = "137"
 kind = "item"
 category = "Weapons"
 weight = "8 lbs."
+weapon_kind = "firearm"
 +++
 
 This weapon fires [pellets](ref/eq-weapon/pellets-handful) or a

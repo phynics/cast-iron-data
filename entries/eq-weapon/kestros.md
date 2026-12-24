@@ -17,6 +17,7 @@ page = "21"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "sling"
 +++
 
 The kestros is an oddly shaped Bronze Age [sling](ref/eq-weapon/sling) used for launching

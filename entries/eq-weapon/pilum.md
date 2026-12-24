@@ -23,6 +23,7 @@ page = "19"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "thrown"
 +++
 
 The tip of this heavy [javelin](ref/eq-weapon/javelin) is designed to break off and embed itself

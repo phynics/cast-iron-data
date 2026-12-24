@@ -17,6 +17,7 @@ page = "139"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "firearm"
 +++
 
 Though less powerful than other, larger firearms, this pistol is small enough to be easily concealed

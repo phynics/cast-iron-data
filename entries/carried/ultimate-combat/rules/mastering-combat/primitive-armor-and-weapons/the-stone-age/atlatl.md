@@ -13,6 +13,7 @@ kind = "item"
 category = "Weapons"
 price = "2 gp"
 weight = "2 lbs."
+weapon_kind = "thrown"
 attributes = [
   { label = "Weapon: Weapon Class", value = "Ranged Weapons" },
   { label = "Weapon: Dmg (S)", value = "1d4" },

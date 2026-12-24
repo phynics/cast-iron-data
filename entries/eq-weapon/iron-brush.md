@@ -17,6 +17,7 @@ page = "131"
 kind = "item"
 category = "Weapons"
 weight = "-"
+weapon_kind = "thrown"
 +++
 
 This is an iron-handled version of a scholar's brush with a sharpened handle. Though it does little

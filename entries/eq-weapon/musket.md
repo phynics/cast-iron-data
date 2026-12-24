@@ -17,6 +17,7 @@ page = "137"
 kind = "item"
 category = "Weapons"
 weight = "9 lbs."
+weapon_kind = "firearm"
 +++
 
 This long-barreled firearm has a much greater range than a [pistol](ref/eq-weapon/pistol). A musket

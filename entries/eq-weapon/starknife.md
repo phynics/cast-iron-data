@@ -29,6 +29,7 @@ page = "14"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "thrown"
 +++
 
 From a central metal ring, four tapering metal blades extend from this weapon like points on a

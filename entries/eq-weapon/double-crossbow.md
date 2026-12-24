@@ -29,6 +29,7 @@ page = "21"
 kind = "item"
 category = "Weapons"
 weight = "18 lbs."
+weapon_kind = "crossbow"
 +++
 
 This heavy weapon fires a pair of iron-tipped bolts with a single squeeze of the trigger. Because of

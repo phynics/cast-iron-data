@@ -14,6 +14,7 @@ page = "12"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "thrown"
 +++
 
 A phaleros is a type of metal [javelin](ref/eq-weapon/javelin) that stores a splash weapon in a

@@ -14,6 +14,7 @@ page = "8"
 kind = "item"
 category = "Weapons"
 weight = "8 lbs."
+weapon_kind = "thrown"
 +++
 
 The dwarven sphinx hammer is a long-handled hammer with a striking head that is artfully designed to

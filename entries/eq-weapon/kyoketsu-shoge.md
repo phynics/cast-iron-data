@@ -17,6 +17,7 @@ page = "132"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "thrown"
 +++
 
 This weapon consists of a foot-long double-edged blade, with another smaller, curved hook-blade

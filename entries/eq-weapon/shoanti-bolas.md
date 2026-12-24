@@ -26,6 +26,7 @@ page = "33"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "thrown"
 +++
 
 This spiked bolas functions as a standard [bolas](ref/eq-weapon/bolas), but deals lethal damage

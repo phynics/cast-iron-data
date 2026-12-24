@@ -14,6 +14,7 @@ page = "15"
 kind = "item"
 category = "Weapons"
 weight = "12 lbs."
+weapon_kind = "firearm"
 +++
 
 This long-barreled early firearm has a slim horizontal disk with eight uncovered slots, each of

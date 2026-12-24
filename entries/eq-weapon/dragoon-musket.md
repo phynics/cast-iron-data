@@ -14,6 +14,7 @@ page = "57"
 kind = "item"
 category = "Weapons"
 weight = "12 lbs."
+weapon_kind = "firearm"
 +++
 
 This long-barreled musket shoots more precisely than other muskets but is slightly less damaging on

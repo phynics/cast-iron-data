@@ -17,6 +17,7 @@ page = "134"
 kind = "item"
 category = "Weapons"
 weight = "-"
+weapon_kind = "thrown"
 +++
 
 This sharpened wooden spike can be used as a punching weapon, but it is also perfectly balanced for

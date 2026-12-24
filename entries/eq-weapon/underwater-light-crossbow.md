@@ -20,6 +20,7 @@ page = "17"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "crossbow"
 +++
 
 An underwater light crossbow functions like its normal counterpart above water, and can be used

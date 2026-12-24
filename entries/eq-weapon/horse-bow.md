@@ -14,6 +14,7 @@ page = "24"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "composite-bow"
 +++
 
 The horse bow functions like a [composite longbow](ref/eq-weapon/composite-longbow), but it is

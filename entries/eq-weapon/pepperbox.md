@@ -17,6 +17,7 @@ page = "138"
 kind = "item"
 category = "Weapons"
 weight = "5 lbs."
+weapon_kind = "firearm"
 +++
 
 This pistol has six barrels instead of one. The entire barrel housing can be quickly rotated by hand

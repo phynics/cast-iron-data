@@ -17,6 +17,7 @@ page = "130"
 kind = "item"
 category = "Weapons"
 weight = "-"
+weapon_kind = "thrown"
 +++
 
 These short, blunt sticks are held in the hands to enhance unarmed martial techniques and secured by

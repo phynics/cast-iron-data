@@ -20,6 +20,7 @@ page = "19"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "thrown"
 +++
 
 Also called a mambele, danisco, goleyo, njiga, or any of many lesser-known names, this three-bladed

@@ -14,6 +14,7 @@ page = "22"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "sling"
 +++
 
 At first glance resembling a baton-like stick with a sling dangling from each end, this weapon

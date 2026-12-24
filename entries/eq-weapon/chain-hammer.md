@@ -14,6 +14,7 @@ page = "8"
 kind = "item"
 category = "Weapons"
 weight = "8 lbs."
+weapon_kind = "thrown"
 +++
 
 This pair of hammers is linked by a loose chain. While the two hammers are balanced to wield in

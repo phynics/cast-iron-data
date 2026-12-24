@@ -17,6 +17,7 @@ page = "137"
 kind = "item"
 category = "Weapons"
 weight = "18 lbs."
+weapon_kind = "firearm"
 +++
 
 This double-length rifle uses a pair of trunnions to mount its barrel into a swiveling mechanism

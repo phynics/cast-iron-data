@@ -17,6 +17,7 @@ page = "139"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "firearm"
 +++
 
 A combination of a coat pistol and a blade, the dagger pistol can be used as both weapons. The

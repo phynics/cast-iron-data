@@ -14,6 +14,7 @@ page = "18"
 kind = "item"
 category = "Weapons"
 weight = "6 lbs."
+weapon_kind = "firearm"
 +++
 
 This long-barreled firearm is powered by a removable compressed

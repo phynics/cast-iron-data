@@ -14,6 +14,7 @@ page = "57"
 kind = "item"
 category = "Weapons"
 weight = "5 lbs."
+weapon_kind = "firearm"
 +++
 
 Like the [dragoon musket](ref/eq-weapon/dragoon-musket), this long-barreled pistol is more precise

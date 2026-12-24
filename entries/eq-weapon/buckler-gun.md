@@ -17,6 +17,7 @@ page = "137"
 kind = "item"
 category = "Weapons"
 weight = "6 lbs."
+weapon_kind = "firearm"
 +++
 
 The front of this [buckler](ref/eq-armor/buckler) is fitted with a small, double-barreled gun that

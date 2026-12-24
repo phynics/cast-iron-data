@@ -14,6 +14,7 @@ page = "8"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "thrown"
 +++
 
 This dagger is used in the off hand to block attacks. When you

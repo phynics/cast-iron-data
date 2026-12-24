@@ -17,6 +17,7 @@ page = "137"
 kind = "item"
 category = "Weapons"
 weight = "40 lbs."
+weapon_kind = "firearm"
 +++
 
 The culverin, also known as a hand bombard, consists of a simple smoothbore tube, sealed at one end

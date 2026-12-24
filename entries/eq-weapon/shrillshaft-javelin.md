@@ -17,6 +17,7 @@ page = "22"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "thrown"
 +++
 
 ## Stormshaft javelin

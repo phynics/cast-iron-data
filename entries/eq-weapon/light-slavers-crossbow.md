@@ -14,6 +14,7 @@ page = "45"
 kind = "item"
 category = "Weapons"
 weight = "6 lbs."
+weapon_kind = "crossbow"
 +++
 
 This crossbow shoots ammunition called bolas bolts instead of crossbow bolts. It comes in both light

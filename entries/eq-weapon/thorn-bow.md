@@ -20,6 +20,7 @@ page = "31"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "bow"
 +++
 
 This polished rosewood bow is studded with thorns and tiny flowers; treat it as a

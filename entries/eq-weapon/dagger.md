@@ -17,6 +17,7 @@ page = "142"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "thrown"
 +++
 
 A dagger is a fighting knife. Its blade is usually less than 1 foot long, and can be curved or

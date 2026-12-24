@@ -17,6 +17,7 @@ page = "140"
 kind = "item"
 category = "Weapons"
 weight = "15 lbs."
+weapon_kind = "firearm"
 +++
 
 The four barrels of this rifle are set into a turnable housing that can be quickly rotated by hand

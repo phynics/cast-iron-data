@@ -17,6 +17,7 @@ page = "142"
 kind = "item"
 category = "Weapons"
 weight = "6 lbs."
+weapon_kind = "thrown"
 +++
 
 A spear is 5 feet in length and can be thrown.

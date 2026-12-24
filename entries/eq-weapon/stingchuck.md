@@ -14,6 +14,7 @@ page = "5"
 kind = "item"
 category = "Weapons"
 weight = "9 lbs."
+weapon_kind = "thrown"
 +++
 
 A stingchuck is a foul bag made of a humanoid's head with the brain removed and the skull heavily

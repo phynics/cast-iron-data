@@ -14,6 +14,7 @@ page = "232"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "thrown"
 +++
 
 This 4-inch blade is attached via a hinge to a wooden handle with a slot in the center, into which

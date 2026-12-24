@@ -20,6 +20,7 @@ page = "19"
 kind = "item"
 category = "Weapons"
 weight = "0.5 lb."
+weapon_kind = "crossbow"
 +++
 
 This weapon consists of a small metal tube hidden within a sleeve; the tube holds a short,

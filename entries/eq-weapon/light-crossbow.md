@@ -20,6 +20,7 @@ page = "17"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "crossbow"
 +++
 
 You draw a light crossbow back by pulling a lever. Loading a light crossbow is a move action that

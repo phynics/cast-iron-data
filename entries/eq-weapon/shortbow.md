@@ -20,6 +20,7 @@ page = "19"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "bow"
 +++
 
 A shortbow is made up of one piece of wood about 3 feet in length. You need two hands to use a bow,

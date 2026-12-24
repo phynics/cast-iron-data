@@ -17,6 +17,7 @@ page = "21"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "crossbow"
 +++
 
 This weapon functions identically to a

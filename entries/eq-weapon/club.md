@@ -17,6 +17,7 @@ page = "142"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "thrown"
 +++
 
 This weapon is usually just a shaped piece of wood, sometimes with a few nails or studs embedded in

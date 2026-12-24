@@ -14,6 +14,7 @@ page = "64"
 kind = "item"
 category = "Weapons"
 weight = "140 lbs."
+weapon_kind = "firearm"
 +++
 
 ## Maxim M1910 Machine Gun

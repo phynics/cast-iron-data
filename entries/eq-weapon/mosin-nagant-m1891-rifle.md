@@ -14,6 +14,7 @@ page = "64"
 kind = "item"
 category = "Weapons"
 weight = "9 lbs."
+weapon_kind = "firearm"
 +++
 
 ## Mosin-Nagant M1891 Rifle

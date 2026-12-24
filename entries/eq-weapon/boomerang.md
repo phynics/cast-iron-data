@@ -23,6 +23,7 @@ page = "21"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "thrown"
 +++
 
 The boomerang is primarily a hunting tool, but it is not uncommon for these versatile thrown weapons

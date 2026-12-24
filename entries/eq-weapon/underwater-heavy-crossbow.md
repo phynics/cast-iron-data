@@ -20,6 +20,7 @@ page = "17"
 kind = "item"
 category = "Weapons"
 weight = "8 lbs."
+weapon_kind = "crossbow"
 +++
 
 Above water, this weapon is identical to a heavy crossbow. You may use it underwater, where it has a

@@ -23,6 +23,7 @@ page = "19"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "thrown"
 +++
 
 The chakram is a simple, elegant, and highly portable thrown weapon. It is a flat, open-centered

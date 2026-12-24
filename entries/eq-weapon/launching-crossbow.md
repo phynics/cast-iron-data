@@ -14,6 +14,7 @@ page = "4"
 kind = "item"
 category = "Weapons"
 weight = "8 lbs."
+weapon_kind = "crossbow"
 +++
 
 This stubby-looking crossbow has a cup-like attachment rather than a groove for a bolt. It is

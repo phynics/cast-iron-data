@@ -17,6 +17,7 @@ page = "22"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "thrown"
 +++
 
 This staff has a cradle at the end, designed to hold alchemical weapons such as

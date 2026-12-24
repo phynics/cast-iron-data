@@ -17,6 +17,7 @@ page = "139"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "firearm"
 +++
 
 Like a miniature [blunderbuss](ref/eq-weapon/blunderbuss), the dragon pistol fires pellets or a

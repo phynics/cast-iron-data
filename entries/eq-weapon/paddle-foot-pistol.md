@@ -14,6 +14,7 @@ page = "15"
 kind = "item"
 category = "Weapons"
 weight = "5 lbs."
+weapon_kind = "firearm"
 +++
 
 This early firearm has four barrels, each of which can be fired one at a time with a single

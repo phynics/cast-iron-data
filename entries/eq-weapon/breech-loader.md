@@ -14,6 +14,7 @@ page = "18"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "firearm"
 +++
 
 This [double-barreled pistol](ref/eq-weapon/double-barreled-pistol) variant has its barrel attached

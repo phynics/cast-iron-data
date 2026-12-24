@@ -17,6 +17,7 @@ page = "471"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "thrown"
 +++
 
 As a [masterwork weapon](ref/rule/masterwork-weapons), this

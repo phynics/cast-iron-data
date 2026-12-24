@@ -17,6 +17,7 @@ page = "209"
 kind = "item"
 category = "Weapons"
 weight = "5 lbs."
+weapon_kind = "thrown"
 +++
 
 This versatile weapon looks like a heavy-headed axe, but a proficient wielder can use the blunt back

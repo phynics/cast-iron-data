@@ -20,6 +20,7 @@ page = "21"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "thrown"
 +++
 
 A bolas is a pair of wooden, stone, or metal weights connected by a thin rope or cord. You can whirl

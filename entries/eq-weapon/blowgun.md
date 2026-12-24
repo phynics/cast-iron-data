@@ -23,6 +23,7 @@ page = "17"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "projectile"
 +++
 
 Blowguns are generally used to deliver debilitating (but rarely fatal) poisons from a distance. They

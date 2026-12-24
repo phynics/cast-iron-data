@@ -20,6 +20,7 @@ page = "21"
 kind = "item"
 category = "Weapons"
 weight = "12 lbs."
+weapon_kind = "crossbow"
 +++
 
 The repeating heavy crossbow holds 5

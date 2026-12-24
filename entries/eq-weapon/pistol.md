@@ -17,6 +17,7 @@ page = "138"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "firearm"
 +++
 
 The basic single-shot pistol is one of the most common firearms, although in most campaigns it is

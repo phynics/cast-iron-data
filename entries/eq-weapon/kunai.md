@@ -14,6 +14,7 @@ page = "18"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "thrown"
 +++
 
 Crafted from a single piece of iron, a kunai has a leaf-shaped blade and a ring for a pommel.

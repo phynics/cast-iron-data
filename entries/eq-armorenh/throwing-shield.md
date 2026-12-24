@@ -14,6 +14,7 @@ page = "19"
 kind = "item"
 category = "Armor Modifications"
 weight = "-"
+weapon_kind = "thrown"
 +++
 
 ::: statblock
