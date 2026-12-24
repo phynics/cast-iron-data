@@ -154,7 +154,7 @@ masters, dragging damaged units back to repair facilities and cooperating to ach
 goals. Collector robots have a similar protectiveness toward other robots of various types, treating
 them almost like siblings.
 
-### Habitat
+### Habitat & Society
 
 Collector robots have little in the way of organized society, but do array themselves in a rigid
 hierarchy as designated by their controlling authority. Individual collectors may carry a higher

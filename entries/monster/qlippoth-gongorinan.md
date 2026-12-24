@@ -99,7 +99,7 @@ Languages: Abyssal; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any underground ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or cast (3-10)
-Treasure: Standard (+1 scimitar); other treasure
+Treasure: Standard (+1 scimitar, other treasure)
 :::
 
 ### Special Abilities

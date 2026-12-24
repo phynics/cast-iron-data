@@ -74,9 +74,9 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +7
 Constant: detect evil
-At will: dancing lights, duration lasts until dismissed
+At will: dancing lights (duration lasts until dismissed)
 Per day: 3/day: cure light wounds, protection from evil
-Per week: commune, CL 12th; 6 questions
+Per week: commune (CL 12th; 6 questions)
 :::
 
 ### Statistics

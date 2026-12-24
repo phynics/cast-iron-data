@@ -169,7 +169,7 @@ visitors to visit the linnorms' dens.
 
 **Family:** [Linnorm](ref/family/linnorm)
 
-### Habitat
+### Habitat & Society
 
 Sea linnorms inhabit the deepest trenches of the world's oceans. Only the abundance of large
 underwater life sustains the voracious appetites of the bioelectrically charged beasts. As a result,

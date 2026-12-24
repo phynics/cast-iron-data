@@ -166,7 +166,7 @@ shalkeshkas leave the area, leaving the young to fend for themselves. Any shalke
 in close proximity to their broodmates when they reach adulthood often cannibalize their siblings in
 great burrowing clashes until only one or two shalkeshkas hunt in the immediate vicinity.
 
-### Habitat
+### Habitat & Society
 
 Many wandering shalkeshkas travel throughout the great deserts of Osirion, stopping only once they
 have claimed a lush territory for themselves. Though they can live in the deepest desert,

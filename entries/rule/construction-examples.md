@@ -16,7 +16,8 @@ kind = "none"
 
 The following are examples of how you can construct your own Inn using rooms or create your own
 Thieves' Guild using teams.
-[Many complete buildings and organizations are presented here](ref/rule/buildings-and-organizations).
+
+### Inn
 
 Suppose you want to spend downtime constructing a friendly traveler's Inn. It needs a Bar so it can
 sell drinks, and a Kitchen so it can serve food. Guests need a place to eat and rooms to sleep in,

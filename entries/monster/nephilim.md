@@ -95,7 +95,7 @@ Bonus feat.
 ::: statblock
 Environment: warm hills
 Organization: solitary, pair, or tribe (3-8)
-Treasure: Double (mwk breastplate, +1 longsword, 4 mwk spears); other treasure
+Treasure: Double (mwk breastplate, +1 longsword, 4 mwk spears, other treasure)
 :::
 
 ### Special Abilities

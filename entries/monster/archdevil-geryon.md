@@ -55,7 +55,7 @@ Hit points: 731 (34d10+544); [regeneration](ref/umr/regeneration) 30 (deific or 
 Fort: +31
 Ref: +28
 Will: +33; +8 vs. mind-affecting effects
-Defensive abilities: all-around vision, envenomed scales, infernal resurrection, _[mind blank](ref/spell/mind-blank)_, threefold body
+Defensive abilities: all-around vision, envenomed scales, [infernal resurrection](ref/umr/archdevil-traits), _[mind blank](ref/spell/mind-blank)_, threefold body
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm, cold, compulsion, death effects, energy drain, fire, memory loss effects, petrification, poison
 Resist: acid 30
@@ -93,7 +93,7 @@ Ability scores: Str 38, Dex 21, Con 42, Int 33, Wis 30, Cha 33
 Base attack bonus: +34
 Combat maneuver bonus: +50 (+54 disarm, trip)
 Combat maneuver defense: 84 (86 vs. disarm, can't be tripped)
-Feats: Blinding Critical, Combat Expertise, Critical Focus, Double Slice, Greater Disarm, Greater Trip, Improved Critical (flail, heavy shield, tail slap), Improved Disarm, Improved Initiative, Improved Shield Bash, Improved Trip, Improved Two-Weapon Fighting, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mindwipe), Spellbreaker, Two-Weapon Fighting
+Feats: Blinding Critical, Combat Expertise, Critical Focus, Double Slice, Greater Disarm, Greater Trip, Improved Critical (flail, heavy shield, tail slap), Improved Disarm, Improved Initiative, Improved Shield Bash, Improved Trip, Improved Two-Weapon Fighting, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (mindwipe), Spellbreaker, Two-Weapon Fighting
 Skills: Bluff +48, Diplomacy +48, Intimidate +48, Knowledge (arcana, dungeoneering, engineering, geography, history, local, nature, nobility, religion) +45, Knowledge (planes) +48, Linguistics +48, Perception +47, Sense Motive +47, Spellcraft +48, Swim +21
 Languages: all (language mastery); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [amphibious](ref/umr/amphibious), [change shape](ref/umr/change-shape) (humanoid and serpentine; [shapechange](ref/spell/shapechange))

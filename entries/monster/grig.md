@@ -72,7 +72,7 @@ Spec Att: fiddle
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +11
-Per day: 3/day: disguise self, entangle (DC 13), invisibility, self only, pyrotechnics (DC 14)
+Per day: 3/day: disguise self, entangle (DC 13), invisibility (self only), pyrotechnics (DC 14)
 :::
 
 ### Statistics

@@ -58,7 +58,7 @@ Ability Scores: Str 25, Dex 21, Con 20, Int 16, Wis 15, Cha 18
 Base Atk: +10
 CMB: +18
 CMD: 33
-Feats: Alertness, Combat ReflexesM, Improved InitiativeM, Iron Will, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (invisibility)
+Feats: Alertness, Combat ReflexesM, Improved InitiativeM, Iron Will, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (invisibility)
 Skills: Bluff +17, Diplomacy +17, Fly +20, Intimidate +17, Knowledge (planes) +16, Perception +19, Sense Motive +19, Spellcraft +16, Stealth +14
 Languages: Celestial, Common, Draconic, Infernal; telepathy 100 ft.
 Environment: any (Hell)

@@ -71,9 +71,9 @@ Spec Att: change size, heat
 title = "Spell-Like Abilities"
 Caster level: 11
 Constant: detect magic
-At will: plane shift, willing targets to elemental planes, Astral Plane, or Material Plane only, produce flame, pyrotechnics (DC 14), scorching ray
+At will: plane shift (willing targets to elemental planes, Astral Plane, or Material Plane only), produce flame, pyrotechnics (DC 14), scorching ray
 Per day: 3/day: invisibility, quickened scorching ray, wall of fire (DC 16)\
-1/day: !grant up to 3 [wishes](ref/spell/wish) (to non-genies only), gaseous form, permanent image (DC 18)
+1/day: grant up to 3 [wishes](ref/spell/wish) (to non-genies only), gaseous form, permanent image (DC 18)
 :::
 
 ### Statistics
@@ -83,7 +83,7 @@ Ability scores: Str 23, Dex 17, Con 18, Int 12, Wis 14, Cha 15
 Base attack bonus: +10
 Combat maneuver bonus: +17
 Combat maneuver defense: 31
-Feats: Combat Casting, Combat Reflexes, Deceitful, Dodge, Improved Initiative^B^, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (scorching ray)
+Feats: Combat Casting, Combat Reflexes, Deceitful, Dodge, Improved Initiative^B^, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (scorching ray)
 Skills: Bluff +19, Craft (any one) +14, Disguise +10, Fly +13, Intimidate +15, Perception +15, Sense Motive +15, Spellcraft +14, Stealth +8
 Languages: Auran, Aquan, Common, Ignan, Terran; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (humanoid or giant; [alter self](ref/spell/alter-self) or [giant form I](ref/spell/giant-form-1))

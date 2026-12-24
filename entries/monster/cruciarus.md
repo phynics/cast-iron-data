@@ -180,7 +180,7 @@ recall the cruel mechanics of their deaths. They seem to be driven not so much o
 of pure malice, and are as eager to inflict pain on the innocent as on those who continue to torture
 others in life.
 
-### Habitat
+### Habitat & Society
 
 Cruciaruses rarely travel far from where they form, although they don't seem to be bound
 specifically to sites of torment and death. They often haunt torture chambers hidden in basements

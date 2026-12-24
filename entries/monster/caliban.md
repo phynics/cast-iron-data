@@ -79,7 +79,7 @@ Languages: Common
 ::: statblock
 Environment: temperate and warm forests and marshes
 Organization: solitary or brotherhood (2-6)
-Treasure: Standard (handaxe); other treasure
+Treasure: Standard (handaxe, other treasure)
 :::
 
 ### Special Abilities

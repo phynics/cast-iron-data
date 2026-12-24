@@ -71,7 +71,7 @@ Spec Att: poison
 title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +7
-At will: detect magic, invisibility, self only
+At will: detect magic, invisibility (self only)
 Per day: 3/day: minor image (DC 13), sleep (DC 12)\
 1/day: suggestion (DC 13)
 :::

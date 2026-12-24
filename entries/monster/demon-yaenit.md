@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +11
 Constant: see invisibility
-At will: darkness, greater teleport, self plus 50 lbs. of objects only
+At will: darkness, greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: hold person (DC 16), vampiric touch\
 1/day: summon (level 3, 1 yaenit 40%)
 :::
@@ -96,7 +96,7 @@ Languages: Abyssal, Celestial, Draconic, Gnoll; [telepathy](ref/umr/telepathy) 1
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pack (2-5), or clan (6-12)
-Treasure: Standard (mwk falchion); other treasure
+Treasure: Standard (mwk falchion, other treasure)
 :::
 
 ### Special Abilities

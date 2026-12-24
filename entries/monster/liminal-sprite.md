@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +8
 At will: daze (DC 12), prestidigitation
-Per day: 3/day: fumbletongue (DC 13), invisibility, self only, memory lapse (DC 13)
+Per day: 3/day: fumbletongue (DC 13), invisibility (self only), memory lapse (DC 13)
 :::
 
 ### Statistics
@@ -94,7 +94,7 @@ Special qualities: versatile performance
 ::: statblock
 Environment: any urban
 Organization: solitary, pair, or court (3-6)
-Treasure: Standard (rapier); other treasure
+Treasure: Standard (rapier, other treasure)
 :::
 
 ### Special Abilities

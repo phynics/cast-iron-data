@@ -71,7 +71,7 @@ Ranged: thrown object +13 (1d3+3)
 title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +11
-Constant: greater magic fang, self only
+Constant: greater magic fang (self only)
 At will: dancing lights, ghost sound (DC 13), lesser confusion (DC 14), scarecrow form
 Per day: 3/day: charm person (DC 14), confusion (DC 17), dimension door, hideous laughter (DC 15), invisibility\
 1/day: baleful polymorph (DC 18), fear (DC 17)

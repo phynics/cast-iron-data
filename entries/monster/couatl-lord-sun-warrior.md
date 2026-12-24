@@ -72,8 +72,8 @@ title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +15
 Constant: detect chaos, detect evil, detect good, detect law
-At will: alter self, detect thoughts (DC 18), ethereal jaunt, CL 18th, invisibility, plane shift (DC 23)
-Per year: wish, CL 20th
+At will: alter self, detect thoughts (DC 18), ethereal jaunt (CL 18th), invisibility, plane shift (DC 23)
+Per year: wish (CL 20th)
 :::
 
 ::: statblock

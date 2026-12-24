@@ -74,9 +74,9 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +7
 Constant: detect good, detect magic
-At will: invisibility, self only
+At will: invisibility (self only)
 Per day: 3/day: lesser confusion (DC 12)
-Per week: commune, CL 12th; six questions
+Per week: commune (CL 12th; six questions)
 :::
 
 ### Statistics

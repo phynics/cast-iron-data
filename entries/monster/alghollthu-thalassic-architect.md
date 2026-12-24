@@ -86,7 +86,7 @@ Ability scores: Str 20, Dex 18, Con 23, Int 17, Wis 18, Cha 19
 Base attack bonus: +9
 Combat maneuver bonus: +15 (+17 sunder)
 Combat maneuver defense: 29 (31 vs. sunder)
-Feats: Improved Initiative, Improved Sunder, Iron Will, Lightning Reflexes, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (hydraulic torrent)
+Feats: Improved Initiative, Improved Sunder, Iron Will, Lightning Reflexes, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (hydraulic torrent)
 Skills: Craft (stonemasonry) +13, Knowledge (arcana) +16, Knowledge (dungeoneering) +11, Knowledge (engineering) +13, Knowledge (history) +13, Knowledge (nature) +13, Stealth +11, Swim +26, Use Magic Device +12
 Languages: Aboleth, Aklo, Aquan, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 :::
@@ -180,7 +180,7 @@ these tentacles at a frequency so high that the tips can carve glyphs in solid s
 
 **Family:** Alghollthu
 
-### Habitat
+### Habitat & Society
 
 Uldraaghus' place in alghollthu society has shifted over the millennia. Once they were considered
 little better than odd mutants by baseline aboleths - useful but crippled. Two factors have altered

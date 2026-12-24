@@ -71,7 +71,7 @@ Caster level: 6
 Concentration: +10
 Constant: speak with animals
 At will: dancing lights, reduce person (DC 15)
-Per day: 3/day: invisibility, self only\
+Per day: 3/day: invisibility (self only)\
 1/day: shrink item
 :::
 
@@ -96,7 +96,7 @@ Bonus feat.
 ::: statblock
 Environment: any temperate
 Organization: solitary, pair, gang (3-6), or band (7-14)
-Treasure: Standard (rapier); other treasure
+Treasure: Standard (rapier, other treasure)
 :::
 
 ### Description

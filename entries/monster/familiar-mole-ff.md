@@ -78,7 +78,7 @@ Special qualities: [hold breath](ref/umr/hold-breath)
 
 ::: statblock
 Environment: any land
-Organization: solitary, pair, or labor (3-16)
+Organization: solitary, pair, or labor (3-5)
 Treasure: None
 :::
 

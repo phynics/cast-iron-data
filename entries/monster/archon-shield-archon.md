@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +11
 Constant: magic circle against evil
-At will: aid, greater teleport, self plus 50 lbs. of objects only, message
+At will: aid, greater teleport (self plus 50 lbs. of objects only), message
 Per day: 1/day: disrupting weapon, divine power, shield other
 :::
 
@@ -98,7 +98,7 @@ Special qualities: spear and shield, stability
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or squad (3-5)
-Treasure: Standard (full plate); other treasure
+Treasure: Standard (full plate, other treasure)
 :::
 
 ### Special Abilities

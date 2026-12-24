@@ -169,7 +169,7 @@ sickly hued beam that reduces all materials to a fine green dust. Luckily, this 
 is heralded by a series of swirling lights and high-pitched whines that mimic a colossal teapot
 about to explode.
 
-### Habitat
+### Habitat & Society
 
 These goliaths serve as sentinels to the larger shards of their shattered starship. Occasionally
 mistaken for enormous statuary or tributes left behind from a forgotten age, these humongous robots

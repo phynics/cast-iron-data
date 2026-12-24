@@ -3,16 +3,13 @@ id = "ref/spell/longstrider"
 kind = "spell"
 title = "Longstrider"
 aon = "SpellDisplay.aspx?ItemName=Longstrider"
-source_ids = ["core-rulebook", "advanced-class-guide"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "longstrider", path = "json/spells6.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "305"
-[[sources]]
-publication = "advanced-class-guide"
-page = "186"
 
 [fields]
 kind = "spell"

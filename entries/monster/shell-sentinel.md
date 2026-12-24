@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 5
 Concentration: +3
 Constant: freedom of movement
-At will: locate creature, see below
+At will: locate creature (see below)
 :::
 
 ### Statistics

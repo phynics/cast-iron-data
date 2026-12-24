@@ -71,7 +71,7 @@ Spec Att: shocking burst
 title = "Spell-Like Abilities"
 Caster level: 5
 Per day: 3/day: call lightning\
-1/day: control weather, thunderstorm only
+1/day: control weather (thunderstorm only)
 :::
 
 ### Statistics
@@ -151,7 +151,7 @@ typically resume their natural forms during such storms, reveling in their memor
 plane. Some scholars believe that raijus can return to their native plane when lightning strikes
 them, thus explaining the creatures' eagerness and agitation during such weather.
 
-### Habitat
+### Habitat & Society
 
 Raijus are extraplanar creatures that have little organization on their home plane, roaming and
 romping as little more than wild animals in their dangerous planar wilderness. On the Material

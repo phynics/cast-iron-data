@@ -155,7 +155,7 @@ actively hunt, attacking sleeping or otherwise motionless prey that would be inv
 that rely wholly on [blindsense](ref/rule/blindsight-and-blindsense) to locate and target potential
 meals.
 
-### Habitat
+### Habitat & Society
 
 Treants show a variety of reactions to an ambergrim infection, though most are as repulsed by them
 as any human might be by a parasite. Many attempt to remove the warty growths before they burst

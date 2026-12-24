@@ -72,7 +72,7 @@ Ranged: light crossbow +4 (1d8/19-20)
 title = "Spell-Like Abilities"
 Caster level: 2
 Concentration: +4
-Per day: 5/day: battle rage, +1, strength surge, +1
+Per day: 5/day: battle rage (+1), strength surge (+1)
 :::
 
 ::: statblock

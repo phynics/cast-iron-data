@@ -65,7 +65,7 @@ title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +7
 Constant: blink
-At will: quickened dimension door, self only
+At will: quickened dimension door (self only)
 :::
 
 ### Statistics

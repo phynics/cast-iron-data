@@ -74,7 +74,7 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 2
 Concentration: +3
-Per day: 4/day: strength surge, +1, vision of madness, +/-1
+Per day: 4/day: strength surge (+1), vision of madness (+/-1)
 :::
 
 ::: statblock

@@ -81,7 +81,7 @@ Ability scores: Str 15, Dex 21, Con 16, Int 10, Wis 12, Cha 21
 Base attack bonus: +5
 Combat maneuver bonus: +10
 Combat maneuver defense: 23
-Feats: Agile Maneuvers, Dodge, Improved Initiative, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (ghost sound)
+Feats: Agile Maneuvers, Dodge, Improved Initiative, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (ghost sound)
 Skills: Acrobatics +18, Escape Artist +18, Perception +14, Perform (dance) +18, Stealth +18
 Languages: Aklo, Undercommon
 :::

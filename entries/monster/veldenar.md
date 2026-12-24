@@ -72,7 +72,7 @@ Spec Att: vacuum attack, viscous air, fast swallow, swallow whole (4d6 cold dama
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +11
-At will: invisibility, self only, see invisibility
+At will: invisibility (self only), see invisibility
 :::
 
 ### Statistics

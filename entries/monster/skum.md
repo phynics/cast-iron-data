@@ -85,7 +85,7 @@ Special qualities: [amphibious](ref/umr/amphibious)
 ::: statblock
 Environment: temperate or cold aquatic or underground
 Organization: solitary, brood (2-5), pack (6-12), or cabal (13-95 plus 50% noncombatants, 1 subchief of 3rd level per 20 adults, 1 sorcerer of 4th-6th level per 40 adults, 1 chieftain of 7th-9th level, and 2-6 oozes)
-Treasure: NPC gear (trident); other treasure
+Treasure: NPC gear (trident, other treasure)
 :::
 
 ### Description

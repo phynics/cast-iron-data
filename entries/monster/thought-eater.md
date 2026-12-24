@@ -71,7 +71,7 @@ title = "Psychic Magic"
 Caster level: 4
 Concentration: +6
 Power points: 5
-Psychoactive powers: identify, 1 PE, daze monster, 2 PE, DC 14, detect thoughts, 2 PE, DC 14, resist energy, 2 PE
+Psychoactive powers: identify (1 PE), daze monster (2 PE, DC 14), detect thoughts (2 PE, DC 14), resist energy (2 PE)
 :::
 
 ### Statistics

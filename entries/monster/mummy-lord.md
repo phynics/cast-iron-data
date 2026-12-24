@@ -78,7 +78,7 @@ Spec Att: channel negative energy (8/day, DC 21, 5d6), channel rot, insidious mu
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +14
-Per day: 8/day: touch of darkness, 4 rounds, touch of evil, 4 rounds
+Per day: 8/day: touch of darkness (4 rounds), touch of evil (4 rounds)
 :::
 
 ::: statblock
@@ -88,7 +88,7 @@ Concentration: +14
 5th-level spells: dispel good^D^ (DC 20), greater contagion (DC 21), slay living (DC 21)
 4th-level spells: divine power, poison (DC 20), shadow conjuration^D^ (DC 19), spit venom (DC 19)
 3rd-level spells: animate dead, bestow curse (DC 19), deeper darkness^D^, magic vestment, sands of time
-2nd-level spells: align weapon^D^, evil only, bull's strength, desecrate, dread bolt (DC 17), hold person (DC 18), silence (DC 17)
+2nd-level spells: align weapon^D^ (evil only), bull's strength, desecrate, dread bolt (DC 17), hold person (DC 18), silence (DC 17)
 1st-level spells: bane (DC 17), cause fear (DC 17), command (DC 17), detect good, divine favor, protection from good^D^, sanctuary (DC 16)
 Cantrips: detect magic, guidance, read magic, resistance
 Domains: Darkness, Evil

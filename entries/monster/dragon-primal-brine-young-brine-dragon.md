@@ -70,7 +70,7 @@ Melee: bite +15 (1d8+10), 2 claws +15 (1d6+7), 2 wings +10 (1d4+3)
 title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +9
-At will: obscuring mist, speak with animals, fish only
+At will: obscuring mist, speak with animals (fish only)
 :::
 
 ::: statblock

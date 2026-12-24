@@ -77,7 +77,7 @@ title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +21
 At will: commune with nature, dancing lights, know direction, telekinesis (DC 18)
-Per day: 3/day: charm person (DC 14), cloudkill (DC 18), control winds, invisibility sphere, major image, DC 16; within its reach only, plane shift (DC 18), seeming, DC 18; other creatures only, teleport, water breathing, widened fog cloud\
+Per day: 3/day: charm person (DC 14), cloudkill (DC 18), control winds, invisibility sphere, major image (DC 16; within its reach only), plane shift (DC 18), seeming (DC 18; other creatures only), teleport, water breathing, widened fog cloud\
 1/day: summon (level 7, 11-20 draugr 100%)
 :::
 
@@ -182,7 +182,7 @@ changing through clusters of soul-predators in the Astral Plane. It also finds p
 bizarre seascape of the Maelstrom and has ventured into watery parts of the Abyss, though it is
 always ready to plane shift if it suspects a trap or a shift in the terrain that would trap it.
 
-### Habitat
+### Habitat & Society
 
 Kelpie's Wrath sometimes follows Besmara's ship, the Seawraith, at a respectful distance on its
 travels through the planes, like a well-heeled dog afraid to attract too much attention to itself.

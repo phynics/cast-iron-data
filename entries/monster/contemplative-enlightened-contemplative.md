@@ -77,7 +77,7 @@ title = "Psychic Magic"
 Caster level: 9
 Concentration: +14
 Power points: 12
-Psychoactive powers: detect magic, 0 PE, hypercognition, 2 PE, instigate psychic duel, 2 PE, DC 17, mind thrust II, 2 PE, DC 17, mindlink, 1 PE, mindscape door, 3 PE, DC 18, psychic asylum, 5 PE, synaptic pulse, 3 PE, DC 18, thought shield III, 4 PE
+Psychoactive powers: detect magic (0 PE), hypercognition (2 PE), instigate psychic duel (2 PE, DC 17), mind thrust II (2 PE, DC 17), mindlink (1 PE), mindscape door (3 PE, DC 18), psychic asylum (5 PE), synaptic pulse (3 PE, DC 18), thought shield III (4 PE)
 :::
 
 ### Statistics

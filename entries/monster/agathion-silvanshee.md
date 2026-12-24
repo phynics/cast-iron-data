@@ -73,8 +73,8 @@ Caster level: 2
 Concentration: +3
 Constant: know direction, speak with animals
 At will: dancing lights, prestidigitation, stabilize
-Per day: 1/day: dimension door, self plus 5 lbs. of objects only
-Per week: commune, 6 questions; CL 12th
+Per day: 1/day: dimension door (self plus 5 lbs. of objects only)
+Per week: commune (6 questions; CL 12th)
 :::
 
 ### Statistics

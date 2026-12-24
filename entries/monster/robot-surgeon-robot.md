@@ -177,7 +177,7 @@ exposure to alien creatures or training given by those expecting to venture into
 non-humanoid creatures, the robots contain detailed information on alien physiologies. These surgeon
 robots can perform surgical procedures on non-humanoid creatures with no increase to the Heal DC.
 
-### Habitat
+### Habitat & Society
 
 The Technic League has spent a great deal of effort recovering and reprogramming these robots for
 its own purposes, which are not limited to simple healing and surgery. Aside from medicine, Technic

@@ -19,7 +19,7 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar"]
 size = "large"
 alignment = "chaotic evil"
 ac = "38/19/32"
-hp = "430~16d10+7d6+318~23"
+hp = "430 (23 HD; 16d10+7d6+318)"
 fortitude = "+28"
 reflex = "+22"
 will = "+19"
@@ -54,7 +54,7 @@ Armor class: 38
 Touch: 19
 Flat-footed: 32
 AC modifiers: +4 armor, +4 deflection, +6 Dex, +15 natural, -1 size
-Hit points: 430 (16d10+7d6+318\~23)
+Hit points: 430 (23 HD; 16d10+7d6+318)
 Fort: +28
 Ref: +22
 Will: +19
@@ -80,7 +80,7 @@ title = "Spell-Like Abilities"
 Caster level: 16
 Concentration: +26
 Constant: true seeing, unholy aura (DC 28)
-At will: greater teleport, self plus 50 lbs. of objects only, project image (DC 27), telekinesis (DC 25)
+At will: greater teleport (self plus 50 lbs. of objects only), project image (DC 27), telekinesis (DC 25)
 Per day: 3/day: blade barrier (DC 26), fly\
 1/day: summon (level 5, 1 marilith 20%, 1 nalfeshnee 35%, or 1d4 hezrous 60%)
 :::
@@ -89,7 +89,7 @@ Per day: 3/day: blade barrier (DC 26), fly\
 title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +17
-Per day: 13/day: grave touch, 3 rounds
+Per day: 13/day: grave touch (3 rounds)
 :::
 
 ::: statblock

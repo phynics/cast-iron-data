@@ -71,7 +71,7 @@ Spec Att: burn (2d6, DC 23), whirlwind dance
 title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +23
-Constant: fire shield, warm shield
+Constant: fire shield (warm shield)
 At will: aid, flame jump, pyrotechnics (DC 20), scorching ray
 Per day: 3/day: fireball (DC 21), flame strike (DC 23), wall of fire
 :::
@@ -93,7 +93,7 @@ Languages: Celestial, Common, Draconic, Elven, Ignan; [telepathy](ref/umr/telepa
 ::: statblock
 Environment: any good-aligned plane
 Organization: solitary or pair
-Treasure: Triple (+2 flaming burst scimitar); other treasure
+Treasure: Triple (+2 flaming burst scimitar, other treasure)
 :::
 
 ### Special Abilities

@@ -80,7 +80,7 @@ Concentration: +7
 Constant: detect poison
 At will: light, purify food and drink, stabilize, virtue
 Per day: 3/day: cure light wounds, daylight, flaming sphere (DC 14)\
-1/day: dimension door, self only, lesser restoration, see invisibility
+1/day: dimension door (self only), lesser restoration, see invisibility
 :::
 
 ### Statistics

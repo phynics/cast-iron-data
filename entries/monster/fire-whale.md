@@ -75,7 +75,7 @@ Spec Att: capsize, magma spray
 title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +21
-Per day: 1/day: plane shift, Elemental Planes or Material Plane only
+Per day: 1/day: plane shift (Elemental Planes or Material Plane only)
 :::
 
 ### Statistics

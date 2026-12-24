@@ -19,7 +19,7 @@ subtypes = ["aquatic", "chaotic", "demon", "evil", "extraplanar"]
 size = "large"
 alignment = "chaotic evil"
 ac = "33/9/31"
-hp = "300~10d10+7d12+194~17"
+hp = "300 (17 HD; 10d10+7d12+194)"
 fortitude = "+23"
 reflex = "+9"
 will = "+14; +2 vs. traps"
@@ -55,7 +55,7 @@ Armor class: 33
 Touch: 9
 Flat-footed: 31
 AC modifiers: +8 armor, +2 Dex, +16 natural, -2 rage, -1 size
-Hit points: 300 (10d10+7d12+194\~17)
+Hit points: 300 (17 HD; 10d10+7d12+194)
 Fort: +23
 Ref: +9
 Will: +14; +2 vs. traps
@@ -80,7 +80,7 @@ Spec Att: nausea, rage (25 rounds/day), rage powers ([moment of clarity](ref/rag
 title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +19
-At will: chaos hammer (DC 20), greater teleport, self plus 50 lbs. of objects only, unholy blight (DC 20)
+At will: chaos hammer (DC 20), greater teleport (self plus 50 lbs. of objects only), unholy blight (DC 20)
 Per day: 3/day: gaseous form\
 1/day: blasphemy (DC 23), summon (level 4, 1 hezrou 35%)
 :::

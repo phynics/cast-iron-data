@@ -95,7 +95,7 @@ Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter se
 ::: statblock
 Environment: any
 Organization: solitary, pair, or cult (3-12)
-Treasure: Double (+1 kukri); other treasure
+Treasure: Double (+1 kukri, other treasure)
 :::
 
 ### Special Abilities

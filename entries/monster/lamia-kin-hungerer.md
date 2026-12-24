@@ -88,7 +88,7 @@ Ability scores: Str 30, Dex 13, Con 20, Int 13, Wis 18, Cha 19
 Base attack bonus: +21
 Combat maneuver bonus: +33
 Combat maneuver defense: 45 (can't be tripped)
-Feats: Critical Focus, Dodge, Improved Critical (bite), Improved Initiative, Iron Will, Lightning Reflexes, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (stinking cloud), Staggering Critical, Vital Strike
+Feats: Critical Focus, Dodge, Improved Critical (bite), Improved Initiative, Iron Will, Lightning Reflexes, Mobility, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (stinking cloud), Staggering Critical, Vital Strike
 Skills: Fly +32, Intimidate +28, Perception +28, Sense Motive +25, Stealth +17
 Languages: Abyssal, Common, Giant, Thassilonian
 :::

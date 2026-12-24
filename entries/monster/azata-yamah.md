@@ -99,7 +99,7 @@ Special qualities: infused weapon
 ::: statblock
 Environment: any ([Elysium](ref/rule/elysium))
 Organization: solitary, pair, or crusade (3-10)
-Treasure: Standard (mwk starknife); other treasure
+Treasure: Standard (mwk starknife, other treasure)
 :::
 
 ### Special Abilities

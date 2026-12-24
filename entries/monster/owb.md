@@ -75,7 +75,7 @@ Concentration: +11
 Constant: blur
 At will: deeper darkness, detect thoughts, dust of twilight (DC 15)
 Per day: 5/day: shadow step\
-1/day: plane shift, self only, to or from the Shadow Plane only
+1/day: plane shift (self only, to or from the Shadow Plane only)
 :::
 
 ### Statistics

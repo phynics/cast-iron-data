@@ -70,9 +70,9 @@ Space: 10
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 9
-At will: detect evil, as free action, light
+At will: detect evil (as free action), light
 Per day: 3/day: cure light wounds\
-1/day: cure moderate wounds, greater teleport, within its forest territory, neutralize poison (DC 21)
+1/day: cure moderate wounds, greater teleport (within its forest territory), neutralize poison (DC 21)
 :::
 
 ### Statistics

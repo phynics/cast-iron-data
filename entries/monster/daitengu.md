@@ -73,7 +73,7 @@ Spec Att: stunning fist (12/day, DC 16)
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +14
-Constant: speak with animals, birds only, true seeing
+Constant: speak with animals (birds only), true seeing
 Per day: 3/day: bestow curse (DC 18), gust of wind, remove curse, stone shape\
 1/day: wind walk
 :::
@@ -97,7 +97,7 @@ Special qualities: ascetic master, [change shape](ref/umr/change-shape) (any hum
 ::: statblock
 Environment: any mountains
 Organization: solitary
-Treasure: NPC gear (12 +2 flaming dart); other treasure
+Treasure: NPC gear (12 +2 flaming darts, other treasure)
 :::
 
 ### Special Abilities

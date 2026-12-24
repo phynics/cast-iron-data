@@ -74,10 +74,10 @@ title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +18
 Constant: detect good, misdirection
-At will: detect thoughts (DC 17), greater teleport, self plus 50 lbs. of objects only, telekinesis (DC 20)
+At will: detect thoughts (DC 17), greater teleport (self plus 50 lbs. of objects only), telekinesis (DC 20)
 Per day: 3/day: chaos hammer (DC 19), desecrate, greater invisibility, major image (DC 18), suggestion (DC 18)\
 1/day: blasphemy (DC 22), scrying (DC 19), summon (level 4, 1 succubus or 1 incubus 65%)
-Per week: unhallow, only one such effect can be active at a time
+Per week: unhallow (only one such effect can be active at a time)
 :::
 
 ### Statistics
@@ -99,7 +99,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Medium or Large humanoi
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or cabal (1 plus 1-2 [succubi](ref/monster/demon-succubus) and 1-3 [incubi](ref/monster/demon-incubus))
-Treasure: Standard (+1 longsword); other treasure
+Treasure: Standard (+1 longsword, other treasure)
 :::
 
 ### Special Abilities
@@ -181,7 +181,7 @@ those who actively work against true believers. Their merged forms can be invert
 at one moment, the demonic face might be carrying on a conversation, and in the next, with a folding
 of flesh and a cracking of bones, the shachath can bring its angelic face to the fore.
 
-### Habitat
+### Habitat & Society
 
 Shachaths that reside in the Abyss typically act as advisors and counselors to more powerful demons
 that seek their unique insight into good gods, outsiders, and the mortal condition itself. Others

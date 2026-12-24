@@ -19,7 +19,7 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "31/15/27"
-hp = "236~7d10+10d8+153~17"
+hp = "236 (17 HD; 7d10+10d8+153)"
 fortitude = "+16"
 reflex = "+14"
 will = "+8; +5 vs. poison"
@@ -53,7 +53,7 @@ Armor class: 31
 Touch: 15
 Flat-footed: 27
 AC modifiers: +8 armor, +3 Dex, +1 dodge, +1 insight, +8 natural
-Hit points: 236 (7d10+10d8+153\~17)
+Hit points: 236 (17 HD; 7d10+10d8+153)
 Fort: +16
 Ref: +14
 Will: +8; +5 vs. poison
@@ -77,7 +77,7 @@ title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +9
 Constant: see invisibility
-At will: darkness, dispel magic, greater teleport, self plus 50 lbs. of objects only
+At will: darkness, dispel magic, greater teleport (self plus 50 lbs. of objects only)
 Per day: 1/day: summon (level 3, 1 babau 40%)
 :::
 

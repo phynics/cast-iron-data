@@ -75,7 +75,7 @@ Spec Att: gaze
 title = "Spell-Like Abilities"
 Caster level: 13
 Constant: detect evil, holy aura (DC 21), see invisibility
-At will: aid, charm monster (DC 17), continual flame, cure light wounds, dancing lights, detect thoughts (DC 15), disguise self, dispel magic, hold monster (DC 18), greater invisibility, self only, major image (DC 16), greater teleport, self plus 50 lbs. of objects only
+At will: aid, charm monster (DC 17), continual flame, cure light wounds, dancing lights, detect thoughts (DC 15), disguise self, dispel magic, hold monster (DC 18), greater invisibility (self only), major image (DC 16), greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: globe of invulnerability\
 1/day: chain lightning (DC 19), prismatic spray (DC 20), wall of force
 :::
@@ -86,9 +86,9 @@ Caster level: 13
 7th-level spells: holy word (DC 21)
 6th-level spells: banishment (DC 20), heal (DC 20)
 5th-level spells: flame strike (DC 19), raise dead, true seeing
-4th-level spells: death ward, dismissal, 2 (DC 18), divine power, restoration
-3rd-level spells: cure serious wounds, 3, searing light, 2
-2nd-level spells: aid, align weapon, bear's endurance, lesser restoration, 2
+4th-level spells: death ward, dismissal (2, DC 18), divine power, restoration
+3rd-level spells: cure serious wounds (3), searing light (2)
+2nd-level spells: aid, align weapon, bear's endurance, lesser restoration (2)
 1st-level spells: bless, command (DC 15), divine favor, obscuring mist, shield of faith
 Cantrips: detect magic, purify food and drink, stabilize, virtue
 :::

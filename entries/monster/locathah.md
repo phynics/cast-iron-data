@@ -83,7 +83,7 @@ Special qualities: [amphibious](ref/umr/amphibious)
 ::: statblock
 Environment: temperate or warm aquatic
 Organization: solitary, band (2-10), or tribe (11-30 plus 2 fighter sergeants of 1st-3rd level and 1 cleric leader of 3rd-6th level)
-Treasure: Standard (longspear, light crossbow with 10 bolts); other treasure
+Treasure: Standard (longspear, light crossbow with 10 bolts, other treasure)
 :::
 
 ### Description

@@ -70,7 +70,7 @@ Spec Att: body thief
 title = "Spell-Like Abilities"
 Caster level: 10
 Constant: analyze aura
-At will: invisibility, !_reduce size_, as [reduce person](ref/spell/reduce-person) but self only and affects aberrations
+At will: invisibility, _reduce size_ (as [reduce person](ref/spell/reduce-person) but self only and affects aberrations)
 :::
 
 ::: statblock
@@ -78,7 +78,7 @@ title = "Psychic Magic"
 Caster level: 10
 Concentration: +14
 Power points: 24
-Psychoactive powers: anticipate thoughts, 2 PE, DC 16, ego whip IV, 6 PE, DC 20, globe of invulnerability, 4 PE, id insinuation III, 4 PE, DC 17
+Psychoactive powers: anticipate thoughts (2 PE, DC 16), ego whip IV (6 PE, DC 20), globe of invulnerability (4 PE), id insinuation III (4 PE, DC 17)
 :::
 
 ### Statistics

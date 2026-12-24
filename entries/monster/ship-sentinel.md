@@ -127,7 +127,7 @@ time and require polishing, cleaning, and recoating with the specially prepared 
 the construct's creation. If maintained in this fashion, however, a single ship sentinel can guard a
 ship-passing from captain to captain-for decades or even centuries.
 
-### Habitat
+### Habitat & Society
 
 Ship sentinels are solitary creations, and a single construct is capable of defending even the
 largest of ships. Their presence is an undisputed boon to all aboard - though most captains prefer

@@ -74,7 +74,7 @@ Spec Att: liberated flesh, maddening song, poison
 title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +21
-At will: dimensional anchor, summon instrument, teleport, self only
+At will: dimensional anchor, summon instrument, teleport (self only)
 Per day: 5/day: chaos hammer (DC 20), dispel magic, magic circle against law\
 3/day: control summoned creature (DC 20), deafening song bolt, song of discord (DC 21)\
 1/day: summon monster VIII, word of chaos (DC 23)
@@ -180,7 +180,7 @@ of these larvae eventually mature into colossal beings as powerful as demigods. 
 to orbit Azathoth and refine their songs. Rumor has it that some eventually reach the next stage of
 their life cycle, absorbing countless other larvae to become planet-sized gods unto themselves.
 
-### Habitat
+### Habitat & Society
 
 Once a larva of the Outer Gods has reached maturity, it is not compelled to stay in the court of
 Azathoth. Indeed, all have the ability and many have the inclination to explore the Dark Tapestry

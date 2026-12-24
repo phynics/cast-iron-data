@@ -106,7 +106,7 @@ Special qualities: bloodline arcana (+2 DC for compulsion spells), change shape,
 ::: statblock
 Environment: temperate forests, hills, or mountains
 Organization: solitary, pair, or gang (3-8)
-Treasure: NPC gear (potion of cure light wounds, mwk quarterstaff); other treasure
+Treasure: NPC gear (potion of cure light wounds, mwk quarterstaff, other treasure)
 :::
 
 ### Special Abilities

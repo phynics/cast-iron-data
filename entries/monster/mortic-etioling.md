@@ -172,7 +172,7 @@ emotion that powers their magic, they cannot use any of their sylvan magic while
 
 **Family:** [Mortic](ref/family/mortic)
 
-### Habitat
+### Habitat & Society
 
 Those etiolings who survive their radical change with their minds largely intact often band together
 in small communities for support. More often, evil and abusive fey flock to the mortic gnomes -

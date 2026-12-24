@@ -88,7 +88,7 @@ Ability scores: Str 46, Dex 21, Con 20, Int 5, Wis 18, Cha 27
 Base attack bonus: +16
 Combat maneuver bonus: +42 (+46 grapple)
 Combat maneuver defense: 66 (can't be tripped)
-Feats: Combat Reflexes, Deflect Arrows, Dodge, Great Fortitude, Greater Vital Strike, Improved Vital Strike, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (control water), Vital Strike
+Feats: Combat Reflexes, Deflect Arrows, Dodge, Great Fortitude, Greater Vital Strike, Improved Vital Strike, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (control water), Vital Strike
 Skills: Acrobatics +15, Intimidate +16, Perception +23, Stealth +3, Survival +12, Swim +30
 Languages: Aquan, Draconic
 Special qualities: [amphibious](ref/umr/amphibious)

@@ -69,7 +69,7 @@ Spec Att: channel negative energy (7/day, DC 17, 6d6), might of the gods (+11, 1
 title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +14
-Per day: 6/day: strength surge, +5, touch of evil, 5 rounds
+Per day: 6/day: strength surge (+5), touch of evil (5 rounds)
 :::
 
 ::: statblock

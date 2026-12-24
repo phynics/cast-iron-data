@@ -3,16 +3,13 @@ id = "ref/spell/hide-from-undead"
 kind = "spell"
 title = "Hide from Undead"
 aon = "SpellDisplay.aspx?ItemName=Hide%20from%20Undead"
-source_ids = ["core-rulebook", "people-of-the-wastes"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hide_from_undead", path = "json/spells5.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "296"
-[[sources]]
-publication = "people-of-the-wastes"
-page = "29"
 
 [fields]
 kind = "spell"

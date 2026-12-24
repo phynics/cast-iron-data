@@ -153,7 +153,7 @@ often chaotic or take on animalistic forms. Thremindyrs spontaneously generate o
 but procreate through asexual reproduction on the Material Plane. They seem to thrive on the
 Material Plane, and by some accounts are slowly evolving to a less elemental state of existence.
 
-### Habitat
+### Habitat & Society
 
 Thremindyrs are thought to have originally sprung into existence in the misty zone where the
 Elemental Plane of Air juts up against the Plane of Water. Whatever their origin, thremindyrs have

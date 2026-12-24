@@ -166,7 +166,7 @@ their path and are disinclined to leave survivors. Finally, the creatures consta
 they find a territory to call their own and so are likely encountered far from whatever their point
 of origin might have been.
 
-### Habitat
+### Habitat & Society
 
 Onyx scourges are most often found on the Plane of Earth. They are generally solitary creatures that
 lay claim to a certain region of the plane - usually several miles wide - and viciously attack

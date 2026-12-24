@@ -183,7 +183,7 @@ and use guile and magic to stack the odds in their favor.
 
 **Family:** [Rakshasa](ref/family/rakshasa)
 
-### Habitat
+### Habitat & Society
 
 Zalyakavats typically reside in urban areas, often maintaining homes or hideouts in several
 different cities. Their lairs are less opulent than those of many rakshasas, though still lavish by

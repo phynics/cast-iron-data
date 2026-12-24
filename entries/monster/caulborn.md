@@ -76,7 +76,7 @@ Caster level: 7
 Concentration: +11
 Constant: detect magic, detect thoughts (DC 16), read magic
 Per day: 3/day: charm monster (DC 18), daze monster (DC 16), hold monster (DC 19), hypnotic pattern (DC 16), vampiric touch (DC 17)
-Per week: plane shift, willing targets only
+Per week: plane shift (willing targets only)
 :::
 
 ### Statistics

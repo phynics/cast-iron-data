@@ -19,7 +19,7 @@ subtypes = ["goblinoid"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "18/13/15"
-hp = "97~3d8+10d6+49~13"
+hp = "97 (13 HD; 3d8+10d6+49)"
 fortitude = "+8"
 reflex = "+11"
 will = "+9"
@@ -53,7 +53,7 @@ Armor class: 18
 Touch: 13
 Flat-footed: 15
 AC modifiers: +2 Dex, +1 dodge, +5 natural
-Hit points: 97 (3d8+10d6+49\~13)
+Hit points: 97 (13 HD; 3d8+10d6+49)
 Fort: +8
 Ref: +11
 Will: +9
@@ -72,7 +72,7 @@ Ranged: mwk shortbow +10 (1d6/×3)
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +12
-Per day: 6/day: elemental ray, 1d6+5 fire\
+Per day: 6/day: elemental ray (1d6+5 fire)\
 1/day: elemental blast (10d6 fire, DC 18)
 :::
 

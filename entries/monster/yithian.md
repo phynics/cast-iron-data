@@ -71,7 +71,7 @@ Spec Att: amnesia, deadly pincers, mind swap
 title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +19
-At will: astral projection, self only, detect thoughts (DC 16), hold monster (DC 19), modify memory (DC 18)
+At will: astral projection (self only), detect thoughts (DC 16), hold monster (DC 19), modify memory (DC 18)
 :::
 
 ### Statistics

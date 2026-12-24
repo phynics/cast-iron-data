@@ -169,7 +169,7 @@ upon formation, and usually part ways so as not to compete for food as they matu
 shrike worms often seek each other out once they've reached adulthood, almost as though they feel
 incomplete in each other's absence.
 
-### Habitat
+### Habitat & Society
 
 Though they are often encountered alone due to their rarity, shrike worms are not overly solitary
 creatures. They seem to enjoy each other's company, although it isn't clear whether, or to what

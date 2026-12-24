@@ -86,7 +86,7 @@ Special qualities: [amphibious](ref/umr/amphibious)
 ::: statblock
 Environment: temperate lakes or rivers
 Organization: solitary, pair, gang (3-4), or family (5-16)
-Treasure: Standard (2 javelins); other treasure
+Treasure: Standard (2 javelins, other treasure)
 :::
 
 ### Description

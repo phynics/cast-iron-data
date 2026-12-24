@@ -113,7 +113,7 @@ Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter se
 ::: statblock
 Environment: any
 Organization: solitary
-Treasure: Double (+3 falchion); other treasure
+Treasure: Double (+3 falchion, other treasure)
 :::
 
 ### Special Abilities

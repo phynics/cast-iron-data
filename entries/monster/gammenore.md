@@ -151,7 +151,7 @@ conjured. Despite this, gammenores seem to possess an unquenchable thirst, spend
 time eating snow and ice. The creatures also prefer to eat their food frozen, letting victims' torn
 bodies freeze before crunching away at their meals.
 
-### Habitat
+### Habitat & Society
 
 During Triaxus's harsh winters, gammenores rarely spend much time in each other's company, as they
 are extremely competitive and fight each other for food or territory. Their behavior changes

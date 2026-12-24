@@ -77,7 +77,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +17
 At will: dancing lights, dream, restful sleep
-Per day: 3/day: greater teleport, self plus 50 lbs. of gear only, glitterdust (DC 17), dispel evil, plane shift (DC 22)\
+Per day: 3/day: greater teleport (self plus 50 lbs. of gear only), glitterdust (DC 17), dispel evil, plane shift (DC 22)\
 1/day: cloak of dreams (DC 21), confusion (DC 19), dream travel
 :::
 
@@ -99,7 +99,7 @@ Special qualities: [no breath](ref/umr/no-breath)
 ::: statblock
 Environment: any ([Cynosure](ref/rule/cynosure), [Elysium](ref/rule/elysium))
 Organization: solitary, pair, or flight (3-6)
-Treasure: Standard (+1 returning starknife); other treasure
+Treasure: Standard (+1 returning starknife, other treasure)
 :::
 
 ### Special Abilities

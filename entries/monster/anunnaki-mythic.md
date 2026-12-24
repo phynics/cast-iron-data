@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +28
 Constant: true seeing
-At will: etherealness, greater teleport, self plus 50 lbs. of objects only, mental block (DC 20), mindlink
+At will: etherealness, greater teleport (self plus 50 lbs. of objects only), mental block (DC 20), mindlink
 Per day: 5/day: greater dispel magic\
 3/day: quickened baleful polymorph (DC 23), primal regression (DC 24)\
 1/day: divide mind, overwhelming presence (DC 27)
@@ -89,7 +89,7 @@ Ability scores: Str 29, Dex 20, Con 24, Int 27, Wis 27, Cha 26
 Base attack bonus: +20
 Combat maneuver bonus: +30 (+32 bull rush)
 Combat maneuver defense: 53 (55 vs. bull rush)
-Feats: Combat Casting, Extra Mythic Power, Great Fortitude, Improved Bull Rush, Improved Critical (primal chisel), Improved Great Fortitude, Improved Initiative, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (baleful polymorph), Weapon Focus (primal chisel)
+Feats: Combat Casting, Extra Mythic Power, Great Fortitude, Improved Bull Rush, Improved Critical (primal chisel), Improved Great Fortitude, Improved Initiative, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (baleful polymorph), Weapon Focus (primal chisel)
 Skills: Bluff +18, Diplomacy +23, Fly +25, Heal +28, Intimidate +26, Knowledge (arcana, local, nature) +28, Knowledge (dungeoneering, engineering, history) +16, Knowledge (geography, planes, religion) +13, Linguistics +23, Perception +31, Sense Motive +19, Spellcraft +28
 Languages: Aklo, Common, Draconic, Giant; _truespeech_
 Special qualities: bestow knowledge, lantern of civilization, mimetic memory, morphic body, [mythic immortality](ref/umr/mythic-immortality), uplift

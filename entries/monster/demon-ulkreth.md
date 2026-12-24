@@ -76,7 +76,7 @@ Spec Att: boulder barrage, ground pounder, punch through, rend (2 slams, 6d6+15)
 title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +17
-At will: greater teleport, self plus 50 lbs. of objects only, shatter (DC 14)
+At will: greater teleport (self plus 50 lbs. of objects only), shatter (DC 14)
 Per day: 3/day: move earth\
 1/day: earthquake, summon (level 5, 1 ulkreth or 1 omox 40%)
 :::
@@ -169,7 +169,7 @@ waste away and die of starvation, though planar scholars know that outsiders don
 live. Ulkreths cannot reproduce biologically and are propagated only by the transformation of new
 souls into ulkreths.
 
-### Habitat
+### Habitat & Society
 
 Most ulkreths inhabit the endless ruins of Ghahazi, the hearth of their master Xoveron. There they
 tend groves of fiendish treants that wait amidst the ruins, crumbling foundation stones with their

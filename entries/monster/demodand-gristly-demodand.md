@@ -76,7 +76,7 @@ Caster level: 17
 Concentration: +21
 Constant: detect good, detect magic, see invisibility
 At will: dimensional anchor, fear (DC 18), protection from good, seek thoughts (DC 17)
-Per day: 3/day: quickened excruciating deformation (DC 17)\
+Per day: 3/day: quickened excruciating deformation (DC 17), greater dispel magic, quickened pain strike (DC 17)\
 1/day: mass pain strike (DC 19), summon (level 6, 1d4 tarry demodands or 1d2 stringy demodands 55%), waves of exhaustion
 :::
 
@@ -87,7 +87,7 @@ Ability scores: Str 31, Dex 22, Con 23, Int 17, Wis 14, Cha 18
 Base attack bonus: +23
 Combat maneuver bonus: +33
 Combat maneuver defense: 49
-Feats: Combat Reflexes, Critical Focus, Improved Critical (maul), Improved Initiative, Intimidating Prowess, Lightning Reflexes, Lunge, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (excruciating deformation), Quicken Spell-Like Ability (pain strike), Staggering Critical, Stunning Critical
+Feats: Combat Reflexes, Critical Focus, Improved Critical (maul), Improved Initiative, Intimidating Prowess, Lightning Reflexes, Lunge, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (excruciating deformation), Quicken Spell-Like Ability (pain strike), Staggering Critical, Stunning Critical
 Skills: Acrobatics +21, Bluff +22, Climb +25, Fly +29, Intimidate +40, Knowledge (arcana, planes, religion) +14, Perception +25, Sense Motive +20, Spellcraft +23, Stealth +29, Survival +25
 Languages: Abyssal, Celestial, Common
 Special qualities: heretical soul
@@ -98,7 +98,7 @@ Special qualities: heretical soul
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary or hunting party (1 gristly demodand plus 2-5 [tarry demodands](ref/monster/demodand-tarry-demodand))
-Treasure: Standard (mwk armored kilt, vicious maul, other treasure); +1
+Treasure: Standard (mwk armored kilt, +1 vicious maul, other treasure)
 :::
 
 ### Special Abilities

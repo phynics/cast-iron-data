@@ -67,7 +67,7 @@ Melee: +2 bastard sword +20/+15/+10 (1d10+8/19-20), slam +13 (2d6+3) or 2 slams 
 title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +15
-At will: discern lies (DC 17), disguise self, enervation, fear (DC 17), hold person (DC 16), invisibility, self only, locate creature, suggestion (DC 16), vampiric touch
+At will: discern lies (DC 17), disguise self, enervation, fear (DC 17), hold person (DC 16), invisibility (self only), locate creature, suggestion (DC 16), vampiric touch
 Per day: 3/day: hold monster (DC 18), mark of justice, quickened suggestion (DC 16)
 Per week: geas/quest
 :::
@@ -79,7 +79,7 @@ Ability scores: Str 22, Dex 19, Con 23, Int 10, Wis 17, Cha 16
 Base attack bonus: +12
 Combat maneuver bonus: +18
 Combat maneuver defense: 32
-Feats: Alertness, Combat Casting, Combat Reflexes, Improved Initiative, Lightning Reflexes, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (suggestion)
+Feats: Alertness, Combat Casting, Combat Reflexes, Improved Initiative, Lightning Reflexes, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (suggestion)
 Skills: Diplomacy +22, Disguise +22, Knowledge (planes) +15, Perception +22, Sense Motive +22, Survival +18
 Racial Modifiers: +4 Diplomacy, +4 Disguise
 Languages: truespeech
@@ -90,7 +90,7 @@ Languages: truespeech
 ::: statblock
 Environment: any
 Organization: solitary, pair, or inquisition (3-6)
-Treasure: Standard (+2 bastard sword); other treasure
+Treasure: Standard (+2 bastard sword, other treasure)
 :::
 
 ### Description

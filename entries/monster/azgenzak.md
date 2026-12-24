@@ -165,7 +165,7 @@ tempered by exposure to open air and water, gradually toughening into a mottled 
 Gorging itself on organic matter, the newly formed azgenzak matures within a month and can begin to
 unleash the swarming pyrocules that are its deadly signature.
 
-### Habitat
+### Habitat & Society
 
 Azgenzaks are solitary creatures, despising the presence of others of their kind as rivals for their
 hunting terrain. They prefer to make their dens in murky lakes, though they are equally happy in

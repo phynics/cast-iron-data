@@ -168,7 +168,7 @@ existed for thousands of years without losing any potency or vitality, while oth
 and restive with age. It is even possible that apparently mundane cave paintings were once living
 cave paintings that either died or now simply lack the will or ability to move.
 
-### Habitat
+### Habitat & Society
 
 Living cave paintings reside deep in the earth, in places of sacred significance to the primitive
 cultures that created cave art during Golarion's primordial times. Living cave paintings in these

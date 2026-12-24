@@ -77,10 +77,14 @@ title = "Spell-Like Abilities"
 Caster level: 27
 Concentration: +35
 Constant: air walk
-At will: cloudkill (DC 23), dimension door, dream, greater dispel magic, hallucinatory terrain, nightmare (DC 23), plane shift, transmute rock to mud, wind walk
+At will: cloudkill^M^ (DC 23), dimension door^M^, dream^M^, greater dispel magic, hallucinatory terrain, nightmare^M^ (DC 23), plane shift^M^, transmute rock to mud, wind walk
 Per day: 3/day: demand, quickened feeblemind (DC 23), horrid wilting (DC 26)\
-1/day: control weather, symbol of insanity (DC 26), tsunami (DC 26)
+1/day: control weather^M^, symbol of insanity (DC 26), tsunami^M^ (DC 26)
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ### Statistics
 
@@ -89,7 +93,7 @@ Ability scores: Str 40, Dex 27, Con 42, Int 22, Wis 30, Cha 27
 Base attack bonus: +30
 Combat maneuver bonus: +46 (+50 bull rush, grapple, or overrun)
 Combat maneuver defense: 74 (76 vs. bull rush or overrun, 78 vs. trip)
-Feats: Bleeding Critical, Combat Reflexes, Critical Focus, Greater Bull Rush, Greater Overrun, Improved Bull Rush, Improved Critical (bite), Improved Critical (claw), Improved Critical (sting), Improved Initiative, Improved Iron Will, Improved Overrun, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind)
+Feats: Bleeding Critical, Combat Reflexes, Critical Focus, Greater Bull Rush, Greater Overrun, Improved Bull Rush, Improved Critical (bite), Improved Critical (claw), Improved Critical (sting), Improved Initiative, Improved Iron Will, Improved Overrun, Iron Will, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (feeblemind)
 Skills: Knowledge (arcana, history, nature, religion) +36, Perception +43, Spellcraft +36, Stealth +37, Swim +56
 Languages: Aklo, Aquan, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious), otherworldly insight

@@ -72,7 +72,7 @@ title = "Psychic Magic"
 Caster level: 8
 Concentration: +11
 Power points: 20
-Psychoactive powers: cognitive block, 3 PE, DC 16, ego whip I, 3 PE, DC 16, mind probe, 4 PE, DC 17, mind thrust III, 3 PE, DC 16, possession, 5 PE, DC 18, synaptic pulse, 3 PE, DC 16, thought shield III, 4 PE, DC 17
+Psychoactive powers: cognitive block (3 PE, DC 16), ego whip I (3 PE, DC 16), mind probe (4 PE, DC 17), mind thrust III (3 PE, DC 16), possession (5 PE, DC 18), synaptic pulse (3 PE, DC 16), thought shield III (4 PE, DC 17)
 :::
 
 ### Statistics

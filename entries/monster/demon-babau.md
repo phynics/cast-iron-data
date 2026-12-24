@@ -75,7 +75,7 @@ Space: 5
 title = "Spell-Like Abilities"
 Caster level: 7
 Constant: see invisibility
-At will: darkness, dispel magic, greater teleport, self plus 50 lbs. of objects only
+At will: darkness, dispel magic, greater teleport (self plus 50 lbs. of objects only)
 Per day: 1/day: summon (level 3, 1 babau at 40%)
 :::
 
@@ -97,7 +97,7 @@ Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or gang (3-8)
-Treasure: Standard (longspear); other treasure
+Treasure: Standard (longspear, other treasure)
 :::
 
 ### Special Abilities

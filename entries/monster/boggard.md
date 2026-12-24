@@ -87,7 +87,7 @@ Special qualities: [hold breath](ref/umr/hold-breath), swamp stride
 ::: statblock
 Environment: temperate marshes
 Organization: solitary, pair, or army (3-12)
-Treasure: NPC gear (leather armor, morningstar); other treasure
+Treasure: NPC gear (leather armor, morningstar, other treasure)
 :::
 
 ### Special Abilities

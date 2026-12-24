@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +8
 Per day: 3/day: charm person (DC 13), darkness, locate creature\
-1/day: dimension door, ethereal jaunt, self plus 50 lbs. of objects only, heightened charm person (DC 16), suggestion (DC 15)
+1/day: dimension door, ethereal jaunt (self plus 50 lbs. of objects only), heightened charm person (DC 16), suggestion (DC 15)
 :::
 
 ### Statistics

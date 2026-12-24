@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +16
 Constant: detect good, detect magic
-At will: inflict moderate wounds (DC 16), scorching ray, spider climb, self only
+At will: inflict moderate wounds (DC 16), scorching ray, spider climb (self only)
 Per day: 3/day: deep slumber (DC 17)
 :::
 

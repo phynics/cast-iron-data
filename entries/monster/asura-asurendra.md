@@ -74,9 +74,9 @@ Spec Att: curse of false wisdom, spirit blades (+29, 3d6+7/19-20), swallow whole
 title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +30
-Constant: dimensional lock, enemies only, freedom of movement, tongues, true seeing
-At will: death knell (DC 22), greater dispel magic, greater scrying, greater teleport, self plus 50 lbs. of objects only
-Per day: 3/day: quickened baleful polymorph (DC 25), blasphemy (DC 27), quickened death knell (DC 22), deeper darkness, demand (DC 28)\
+Constant: dimensional lock (enemies only), freedom of movement, tongues, true seeing
+At will: death knell (DC 22), greater dispel magic, greater scrying, greater teleport (self plus 50 lbs. of objects only)
+Per day: 3/day: quickened baleful polymorph (DC 25), quickened blade barrier (DC 26), blasphemy (DC 27), quickened death knell (DC 22), deeper darkness, demand (DC 28)\
 1/day: power word stun, summon (level 9, any 1 CR 19 or lower [asura](ref/family/asura) 100%), time stop
 :::
 
@@ -87,7 +87,7 @@ Ability scores: Str 36, Dex 26, Con 34, Int 25, Wis 25, Cha 31
 Base attack bonus: +22
 Combat maneuver bonus: +37 (+41 grapple)
 Combat maneuver defense: 64
-Feats: Awesome Blow, Cleave, Combat Reflexes^B^, Critical Focus, Deflect Arrows^B^, Dodge^B^, Great Cleave, Improved Bull Rush, Improved Initiative, Lightning Reflexes, Mobility^B^, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (baleful polymorph, blade barrier, death knell), Snatch Arrows^B^, Spring Attack
+Feats: Awesome Blow, Cleave, Combat Reflexes^B^, Critical Focus, Deflect Arrows^B^, Dodge^B^, Great Cleave, Improved Bull Rush, Improved Initiative, Lightning Reflexes, Mobility^B^, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (baleful polymorph, blade barrier, death knell), Snatch Arrows^B^, Spring Attack
 Skills: Acrobatics +31 (+39 when jumping), Bluff +33, Climb +21, Diplomacy +30, Escape Artist +14, Fly +35, Intimidate +33, Knowledge (arcana) +27, Knowledge (history) +13, Knowledge (planes) +30, Knowledge (religion) +27, Perception +34, Perform (dance) +33, Sense Motive +30, Spellcraft +27, Stealth +23, Swim +21, Use Magic Device +30
 Racial Modifiers: +6 Escape Artist, +4 Perception
 Languages: Common, Infernal; _[tongues](ref/spell/tongues),_ [telepathy](ref/umr/telepathy) 100 ft.

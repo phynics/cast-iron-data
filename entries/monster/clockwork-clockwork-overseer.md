@@ -78,7 +78,7 @@ Spec Att: overclock, push (slam, 10 ft.)
 Ability scores: Str 19, Dex 14, Con -, Int -, Wis 13, Cha 1
 Base attack bonus: +10
 Combat maneuver bonus: +15
-Combat maneuver defense: 29
+Combat maneuver defense: 28
 Feats: Improved Initiative^B^, Lightning Reflexes^B^
 Skills: Climb +12
 Special qualities: swift reactions, tactical calculus, winding
@@ -176,7 +176,7 @@ Knowledge (engineering) check can spend 8 hours deciphering an overseer's mechan
 order to decode the stored combat feat, using this new knowledge as the basis to learn the feat or
 teach it to others.
 
-### Habitat
+### Habitat & Society
 
 Since they are artificial constructs, clockwork overseers almost always exist because either a
 skilled artificer or a machinist created them. The creator typically already owns several other

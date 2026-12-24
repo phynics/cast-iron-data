@@ -74,7 +74,7 @@ Spec Att: constrict (tail slap, 2d6+10 plus crushing coils), infuse weapon, mult
 title = "Spell-Like Abilities"
 Caster level: 16
 Constant: true seeing, unholy aura (DC 25)
-At will: greater teleport, self plus 50 lbs. of objects only, project image (DC 24), telekinesis (DC 22)
+At will: greater teleport (self plus 50 lbs. of objects only), project image (DC 24), telekinesis (DC 22)
 Per day: 3/day: blade barrier (DC 23), fly\
 1/day: summon (level 5, 1 marilith 20%, 1 nalfeshnee at 35%, or 1d4 hezrous at 60%)
 :::
@@ -97,7 +97,7 @@ Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or platoon (1 marilith, 1-3 [glabrezus](ref/monster/demon-glabrezu), and 3-14 [babaus](ref/monster/demon-babau))
-Treasure: Double (6 mwk longswords); other treasure
+Treasure: Double (6 mwk longswords, other treasure)
 :::
 
 ### Special Abilities

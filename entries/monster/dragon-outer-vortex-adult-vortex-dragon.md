@@ -84,7 +84,7 @@ Concentration: +12
 3rd-level spells: 5/day: displacement, protection from energy
 2nd-level spells: 7/day: mirror image, resist energy, scorching ray
 1st-level spells: 8/day: comprehend languages, feather fall, magic missile, obscuring mist, true strike
-Cantrips: At will: detect magic, light, message, read magic, =3 more
+Cantrips: At will: detect magic, light, message, read magic, 3 more
 :::
 
 ### Statistics

@@ -156,7 +156,7 @@ stunted during the Loaming process and it fails to uproot itself. Such a child c
 a regular evergreen tree, but never gains sentience. The frost firs often revisit sites where these
 trees grow to mourn their loss.
 
-### Habitat
+### Habitat & Society
 
 Frost firs form communal groves of no more than 12 members at a time, banding together until their
 numbers grow large enough for a group to separate and establish a new grove. They always make their

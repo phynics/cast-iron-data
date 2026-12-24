@@ -70,7 +70,7 @@ Spec Att: consume life, death-stealing gaze, sneak attack +2d6
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 8
-At will: deeper darkness, greater teleport, self plus 50 lbs. of objects only, telekinesis (DC 19)
+At will: deeper darkness, greater teleport (self plus 50 lbs. of objects only), telekinesis (DC 19)
 Per day: 3/day: enervation, silence (DC 16), vampiric touch\
 1/day: mass hold person (DC 21), regenerate, summon (level 4, 1 nabasu 30% or 1d4 babaus 30%)
 :::

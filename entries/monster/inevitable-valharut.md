@@ -72,7 +72,7 @@ title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +16
 Constant: air walk
-At will: greater teleport, self plus 50 lbs. of objects only, order's wrath (DC 19)
+At will: greater teleport (self plus 50 lbs. of objects only), order's wrath (DC 19)
 Per day: 1/day: dispel chaos
 :::
 

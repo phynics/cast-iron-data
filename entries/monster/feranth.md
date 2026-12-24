@@ -157,7 +157,7 @@ cares for her offspring for 3 years before the juveniles abandon their mother, l
 their own territories in which to hunt. Juvenile feranths that have just left their families are
 often about 12 feet tall and 20 feet long.
 
-### Habitat
+### Habitat & Society
 
 Scholars believe that feranths' behavior on Golarion is much the same now as it was on their home
 planet, with one key difference: their range. Rather than roaming great swaths of territory like

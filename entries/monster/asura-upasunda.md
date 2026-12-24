@@ -73,7 +73,7 @@ Spec Att: infused weapons, multiweapon mastery
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +13
-At will: disguise self, greater teleport, self plus 50 lbs. of objects only, feather fall, see invisibility, spider climb
+At will: disguise self, greater teleport (self plus 50 lbs. of objects only), feather fall, see invisibility, spider climb
 Per day: 3/day: deeper darkness, levitate, rainbow pattern (DC 18)\
 1/day: haste, hold monster (DC 19), summon (level 4, 2 [adhukaits](ref/monster/asura-adhukait) 45% or 1 upasunda 20%)
 :::

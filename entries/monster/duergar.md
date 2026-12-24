@@ -19,7 +19,7 @@ subtypes = ["dwarf"]
 size = "medium"
 alignment = "lawful evil"
 ac = "17/9/17"
-hp = "8~1d10+3"
+hp = "8~1d10+2"
 fortitude = "+4"
 reflex = "-1"
 will = "+1; +2 vs. spells"
@@ -53,7 +53,7 @@ Armor class: 17
 Touch: 9
 Flat-footed: 17
 AC modifiers: +6 armor, -1 Dex, +2 shield
-Hit points: 8 (1d10+3)
+Hit points: 8 (1d10+2)
 Fort: +4
 Ref: -1
 Will: +1; +2 vs. spells
@@ -72,7 +72,7 @@ Ranged: light crossbow +0 (1d8/19-20)
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 3
-Per day: 1/day: enlarge person, self only, invisibility, self only
+Per day: 1/day: enlarge person (self only), invisibility (self only)
 :::
 
 ### Statistics

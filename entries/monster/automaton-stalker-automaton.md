@@ -76,7 +76,7 @@ Caster level: 6
 Concentration: +7
 At will: dimension door
 Per day: 1/day: blur, invisibility
-Per week: plane shift, self plus 50 lbs. of objects only
+Per week: plane shift (self plus 50 lbs. of objects only)
 :::
 
 ### Statistics

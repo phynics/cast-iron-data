@@ -69,7 +69,7 @@ Spec Att: beckoning dance, elemental veil
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +14
-At will: stoneskin, self only, stone call
+At will: stoneskin (self only), stone call
 Per day: 3/day: cure serious wounds, suggestion (DC 18)\
 1/day: dispel magic, transmute rock to mud
 :::

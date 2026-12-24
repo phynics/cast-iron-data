@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +12
 Constant: detect chaos
-At will: greater teleport, self plus 50 lbs. of objects only
+At will: greater teleport (self plus 50 lbs. of objects only)
 :::
 
 ### Statistics
@@ -172,7 +172,7 @@ good graces.
 
 **Family:** [Devil](ref/family/devil)
 
-### Habitat
+### Habitat & Society
 
 Gambling devils tend to be either meticulously devoted to or colossally incompetent in their
 infernal service. Additionally, though they can suppress their ability to encourage risky decisions

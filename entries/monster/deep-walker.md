@@ -74,7 +74,7 @@ title = "Psychic Magic"
 Caster level: 14
 Concentration: +20
 Power points: 14
-Psychoactive powers: mass inflict pain, 6 PE, DC 22, mind thrust V, 4 PE, DC 20, oneiric horror, 2 PE, DC 18
+Psychoactive powers: mass inflict pain (6 PE, DC 22), mind thrust V (4 PE, DC 20), oneiric horror (2 PE, DC 18)
 :::
 
 ### Statistics

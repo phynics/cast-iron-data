@@ -150,7 +150,7 @@ magical items to bolster their strength.
 
 **Family:** [Oni](ref/family/oni)
 
-### Habitat
+### Habitat & Society
 
 Whereas many oni prefer to act alone and in secret, ja noi recognize the concept of strength in
 numbers, and understand that banding together is often a surer way to glorious victories than lone

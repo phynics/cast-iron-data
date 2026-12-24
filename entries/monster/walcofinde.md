@@ -152,7 +152,7 @@ often retreats from combat, rather than risk destruction. The fact that a walcof
 supernaturally expedited healing while within sealed chambers likewise encourages a hit-and-run
 style of punishing intruders.
 
-### Habitat
+### Habitat & Society
 
 For a walcofinde to rise, a living creature must die while trapped in a walled-in chamber. Sometimes
 this can be as mundane as a group of miners trapped in a collapse. In some cultures, immurement is a

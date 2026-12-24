@@ -82,7 +82,7 @@ title = "Psychic Magic"
 Caster level: 23
 Concentration: +32
 Power points: 40
-Psychoactive powers: greater create mindscape, 7 PE, DC 26, dream council, 7 PE, DC 26, dream scan, 6 PE, DC 25, dream voyage, 9 PE, DC 28, greater dispel magic, 6 PE, id insinuation IV, 5 PE, DC 24, microcosm, 9 PE, DC 28, mind probe, 5 PE, DC 26, nightmare, 5 PE, DC 24, psychic image, 9 PE, DC 28
+Psychoactive powers: greater create mindscape (7 PE, DC 26), dream council (7 PE, DC 26), dream scan (6 PE, DC 25), dream voyage (9 PE, DC 28), greater dispel magic (6 PE), id insinuation IV (5 PE, DC 24), microcosm (9 PE, DC 28), mind probe (5 PE, DC 26), nightmare (5 PE, DC 24), psychic image (9 PE, DC 28)
 :::
 
 ### Statistics

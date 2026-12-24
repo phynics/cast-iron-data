@@ -82,7 +82,7 @@ Per day: 1/day: dispel magic, divine favor, suggestion (DC 15)
 title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +22
-Per day: 10/day: touch of evil, 7 rounds\
+Per day: 10/day: touch of evil (7 rounds)\
 2/day: dispelling touch
 :::
 
@@ -96,8 +96,8 @@ Concentration: +22
 5th-level spells: communal spell immunity, dispel good^D^ (DC 22), fickle winds, flame strike (DC 22), slay living (DC 23), wall of stone (DC 22)
 4th-level spells: cure critical wounds, dimensional anchor, divine power, freedom of movement, imbue with spell ability^D^, summoner conduit (DC 22)
 3rd-level spells: bestow curse (DC 21), chain of perdition, dispel magic, invisibility purge, magic circle against good^D^, protection from energy, water breathing
-2nd-level spells: align weapon^D^, evil only, delay poison, dread bolt (DC 19), hold person (DC 19), lesser restoration, protective penumbra, sound burst (DC 19)
-1st-level spells: cure light wounds, 2, entropic shield, murderous command (2, DC 18), protection from good^D^, shield of faith
+2nd-level spells: align weapon^D^ (evil only), delay poison, dread bolt (DC 19), hold person (DC 19), lesser restoration, protective penumbra, sound burst (DC 19)
+1st-level spells: cure light wounds (2), entropic shield, murderous command (2, DC 18), protection from good^D^, shield of faith
 Cantrips: detect magic, detect poison, guidance, read magic
 Domains: Evil, Magic
 :::

@@ -86,7 +86,7 @@ Languages: Giant
 ::: statblock
 Environment: cold or temperate hills
 Organization: solitary, gang (2-4), or tribe (7-12)
-Treasure: Standard (leather armor, heavy wooden shield, heavy mace); other treasure
+Treasure: Standard (leather armor, heavy shield, heavy mace, other treasure)
 :::
 
 ### Special Abilities

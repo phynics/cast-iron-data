@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +12
 Constant: air walk
-Per day: 1/day: plane shift, self only
+Per day: 1/day: plane shift (self only)
 :::
 
 ### Statistics
@@ -154,7 +154,7 @@ of plant matter, dirt, or stones, resembling contented herds of mortal cattle, s
 they spot an intruder, however, the hiracapaths do not hesitate to meet the threat head on, even if
 they don't wish to visit mortal harm upon it.
 
-### Habitat
+### Habitat & Society
 
 After their emergence at the base of Heaven's mountain, hiracapaths swiftly define their territory,
 or join other hiracapath herds without much fanfare. Instinctively knowing their role, hiracapaths

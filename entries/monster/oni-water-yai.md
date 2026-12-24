@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +24
 Constant: fly, freedom of movement, water walk
-At will: invisibility, self only, liquid form, water breathing
+At will: invisibility (self only), liquid form, water breathing
 Per day: 3/day: charm monster (DC 20), cone of cold (DC 21), control water, polar ray
 :::
 
@@ -97,7 +97,7 @@ Special qualities: [amphibious](ref/umr/amphibious), [change shape](ref/umr/chan
 ::: statblock
 Environment: any water
 Organization: solitary
-Treasure: Standard (mwk spear); other treasure
+Treasure: Standard (mwk spear, other treasure)
 :::
 
 ### Special Abilities

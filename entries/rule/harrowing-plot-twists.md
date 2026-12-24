@@ -36,18 +36,6 @@ Plot Twist effect; incorporating the seed into the campaign in this manner allow
 foreshadow future events and create the illusion for the player that the harrow card is truly
 prophetic.
 
-To randomly use this info without physical cards, roll a d6 to determine which suit the card is
-from, then roll a d10 to pick a specific card, rerolling a result of 10.
-
-|d6|Suit|
-| --- | --- |
-|1|Swords|
-|2|Keys|
-|3|Shields|
-|4|Books|
-|5|Stars|
-|6|Crowns|
-
 ::: entry-link
 target = "ref/rule/hpt-swords"
 title = "Suit of Swords"

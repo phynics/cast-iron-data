@@ -55,7 +55,7 @@ Hit points: 752 (35d10+560); [regeneration](ref/umr/regeneration) 30 (deific or 
 Fort: +31
 Ref: +33
 Will: +37; +8 vs. mind-affecting effects
-Defensive abilities: ashen essence, _[freedom of movement](ref/spell/freedom-of-movement)_, infernal resurrection, _[mind blank](ref/spell/mind-blank)_
+Defensive abilities: ashen essence, _[freedom of movement](ref/spell/freedom-of-movement)_, [infernal resurrection](ref/umr/archdevil-traits), _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, bleed, blindness, blood drain, charm, compulsion, critical hits, dazzled, deafness, death effects, energy drain, fire, petrification, poison, precision damage
 Resist: acid 30, cold 30
@@ -93,7 +93,7 @@ Ability scores: Str 42, Dex 30, Con 43, Int 35, Wis 34, Cha 39
 Base attack bonus: +35
 Combat maneuver bonus: +52
 Combat maneuver defense: 93
-Feats: Combat Expertise, Craft Construct, Craft Magic Arms and Armor, Craft Rod, Craft Wondrous Item, Critical Focus, Deceitful, Dodge, Flyby Attack, Forge Ring, Improved Critical (trident, wing), Improved Initiative, Iron Will, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (dominate person), Staggering Critical
+Feats: Combat Expertise, Craft Construct, Craft Magic Arms and Armor, Craft Rod, Craft Wondrous Item, Critical Focus, Deceitful, Dodge, Flyby Attack, Forge Ring, Improved Critical (trident, wing), Improved Initiative, Iron Will, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (dominate person), Staggering Critical
 Skills: Bluff +56, Diplomacy +52, Disguise +56, Fly +54, Intimidate +52, Knowledge (arcana, history, local, nobility, religion) +47, Knowledge (planes) +50, Linguistics +50, Perception +50, Sense Motive +50, Sleight of Hand +45, Spellcraft +47, Stealth +44, Use Magic Device +49
 Languages: all (language mastery); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: flattering inquisitor
@@ -105,7 +105,7 @@ Faith: Mephistopheles
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary (unique)
-Treasure: Triple (+5 axiomatic flaming unholy trident, Visineir); other treasure
+Treasure: Triple (+5 axiomatic flaming unholy trident, Visineir, other treasure)
 :::
 
 ### Special Abilities

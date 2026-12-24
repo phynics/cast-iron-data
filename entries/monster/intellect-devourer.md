@@ -71,7 +71,7 @@ Spec Att: body thief, sneak attack +3d6
 title = "Spell-Like Abilities"
 Caster level: 8
 Constant: detect magic
-At will: confusion (DC 17, single target only), daze monster (DC 15, no HD limit), inflict serious wounds (DC 16), invisibility, !_reduce size_, as [reduce person](ref/spell/reduce-person) but self only
+At will: confusion (DC 17, single target only), daze monster (DC 15, no HD limit), inflict serious wounds (DC 16), invisibility, _reduce size_ (as [reduce person](ref/spell/reduce-person) but self only)
 Per day: 3/day: cure moderate wounds, globe of invulnerability
 :::
 

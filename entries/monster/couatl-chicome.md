@@ -184,7 +184,7 @@ earth or water, and plants the seeds of new life. If the restoration of healthy 
 to draw nearby wildlife back to the region- or if all the local fauna has been exhausted - the
 couatl uses its magic to coax animals from other corners of the world to the fledgling environment.
 
-### Habitat
+### Habitat & Society
 
 Chicomes are strictly solitary creatures who dwell in the lands that need their help. While they are
 purifying a particular region, chicomes periodically take flight to survey the area and determine

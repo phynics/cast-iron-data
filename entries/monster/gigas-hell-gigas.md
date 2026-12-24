@@ -101,7 +101,7 @@ Special qualities: planar empowerment
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary, pair, or gang (3-7)
-Treasure: Standard (mwk breastplate, mwk ranseur); other treasure
+Treasure: Standard (mwk breastplate, mwk ranseur, other treasure)
 :::
 
 ### Special Abilities

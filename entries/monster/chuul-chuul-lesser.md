@@ -140,7 +140,7 @@ any loss of adult chuuls that may be suffered during the service of their deep m
 persist of deep, calm coves on remote islands that host hundreds of chuul young. If such legends are
 true, no one has ever survived making such a discovery to report the exact location of their find.
 
-### Habitat
+### Habitat & Society
 
 Within aboleth society, chuuls are seen as a slave race and, despite their intelligence, are rarely
 regarded as more than cattle. The ulat-kini (also known as [skum](ref/monster/skum)) are the

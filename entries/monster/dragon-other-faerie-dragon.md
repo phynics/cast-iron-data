@@ -72,7 +72,7 @@ Space: 2-1/2
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +6
-Per day: 3/day: greater invisibility, self only
+Per day: 3/day: greater invisibility (self only)
 :::
 
 ::: statblock

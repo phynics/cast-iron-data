@@ -79,7 +79,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +27
 Constant: deathwatch, true seeing, unholy aura (DC 25)
-At will: cloudkill (DC 22), greater teleport, self plus 50 lbs. of objects only
+At will: cloudkill (DC 22), greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: quickened cloudkill (DC 22), destruction (DC 24), fire storm (DC 25), incendiary cloud (DC 25), spell turning\
 1/day: mass hold person (DC 24), meteor swarm (DC 26), summon (level 9, 1 [purrodaemon](ref/monster/daemon-purrodaemon) 50%)
 :::
@@ -91,7 +91,7 @@ Ability scores: Str 26, Dex 19, Con 28, Int 13, Wis 21, Cha 24
 Base attack bonus: +22
 Combat maneuver bonus: +34 (+38 sunder)
 Combat maneuver defense: 52 (54 vs. sunder)
-Feats: Bleeding Critical, Critical Focus, Greater Sunder, Greater Vital Strike, Improved Critical (halberd), Improved Sunder, Improved Vital Strike, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (cloudkill), Vital Strike, Weapon Focus (halberd)
+Feats: Bleeding Critical, Critical Focus, Greater Sunder, Greater Vital Strike, Improved Critical (halberd), Improved Sunder, Improved Vital Strike, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (cloudkill), Vital Strike, Weapon Focus (halberd)
 Skills: Bluff +32, Fly +23, Intimidate +32, Knowledge (history, planes) +15, Perception +30, Sense Motive +30, Spellcraft +26
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: warfare mastery
@@ -102,7 +102,7 @@ Special qualities: warfare mastery
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary, pair, or holocaust (3-6)
-Treasure: Standard (+1 unholy halberd); other treasure
+Treasure: Standard (+1 unholy halberd, other treasure)
 :::
 
 ### Special Abilities

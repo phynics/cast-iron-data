@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +16
 Constant: detect evil
-At will: plane shift, self only
+At will: plane shift (self only)
 Per day: 3/day: calm emotions (DC 16), glitterdust (DC 16)\
 1/day: break enchantment (DC 18), hold monster (DC 18)
 :::
@@ -177,7 +177,7 @@ golden manes or riding dogs with golden coats. Their arachnid nature subtly mani
 in alternate forms, usually represented by eight toes on each paw, or scarlet dots on their heads
 representing extra eyes.
 
-### Habitat
+### Habitat & Society
 
 Around others of their kind, mederachs are especially conversational and friendly; a convening of
 mederachs is often a talkative and somewhat disorderly, if polite, affair. They enjoy relating tales

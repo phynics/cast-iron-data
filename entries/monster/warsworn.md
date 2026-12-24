@@ -78,7 +78,7 @@ Spec Att: absorb dying creature, energy drain (1 level, DC 26), trample (2d6+18,
 title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +25
-Per day: 3/day: extended animate objects, 7 Medium weapons only, telekinesis, violent thrust; heavy armor only
+Per day: 3/day: extended animate objects (7 Medium weapons only), telekinesis (violent thrust; heavy armor only)
 :::
 
 ### Statistics

@@ -77,7 +77,7 @@ Per day: 1/day: ghost sound (DC 11), pass without trace, ventriloquism (DC 12)
 title = "Spell-Like Abilities"
 Caster level: 1
 Concentration: +4
-Per day: 6/day: !_[blinding ray](ref/spell/blinding-ray)_
+Per day: 6/day: _[blinding ray](ref/spell/blinding-ray)_
 :::
 
 ::: statblock

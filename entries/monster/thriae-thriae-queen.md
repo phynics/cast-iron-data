@@ -74,7 +74,7 @@ Caster level: 20
 Concentration: +29
 Constant: detect secret doors, true seeing
 At will: daylight, detect thoughts (DC 21), greater scrying (DC 26), neutralize poison, remove disease, speak with dead (DC 22)
-Per day: 3/day: charm monster (DC 23), find the path, giant vermin, 8 bees or 6 wasps, mass cure critical wounds, poison (DC 23), restoration, quickened slow (DC 22)\
+Per day: 3/day: charm monster (DC 23), find the path, giant vermin (8 bees or 6 wasps), mass cure critical wounds, poison (DC 23), restoration, quickened slow (DC 22)\
 1/day: foresight, mass heal, regenerate
 :::
 
@@ -85,7 +85,7 @@ Ability scores: Str 28, Dex 11, Con 25, Int 20, Wis 21, Cha 28
 Base attack bonus: +25
 Combat maneuver bonus: +36
 Combat maneuver defense: 46
-Feats: Alertness, Combat Casting, Combat Expertise, Critical Focus, Greater Spell Penetration, Improved Critical (sting), Improved Critical (light mace), Improved Initiative, Improved Iron Will, Iron Will, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (slow), Spell Penetration, Weapon Focus (light mace)
+Feats: Alertness, Combat Casting, Combat Expertise, Critical Focus, Greater Spell Penetration, Improved Critical (sting), Improved Critical (light mace), Improved Initiative, Improved Iron Will, Iron Will, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (slow), Spell Penetration, Weapon Focus (light mace)
 Skills: Bluff +34, Diplomacy +34, Fly +28, Knowledge (arcana) +30, Knowledge (religion) +30, Perception +37, Sense Motive +34, Spellcraft +30, Use Magic Device +34
 Languages: Common, Sylvan, Thriae; [telepathy](ref/umr/telepathy) 300 ft.
 :::
@@ -95,7 +95,7 @@ Languages: Common, Sylvan, Thriae; [telepathy](ref/umr/telepathy) 300 ft.
 ::: statblock
 Environment: any
 Organization: solitary or colony (1 queen, 3 [seers](ref/monster/thriae-thriae-seer), 11-20 [soldiers](ref/monster/thriae-thriae-soldier), and 3-30 [giant bees](ref/monster/bee-giant-bee))
-Treasure: Double (+2 axiomatic light mace); other treasure
+Treasure: Double (+2 axiomatic light mace, other treasure)
 :::
 
 ### Special Abilities

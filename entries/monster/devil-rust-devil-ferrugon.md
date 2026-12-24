@@ -77,8 +77,8 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +17
 Constant: detect good
-At will: detect thoughts (DC 17), greater teleport, self plus 50 lbs. of objects only, heat metal (DC 17), make whole, shatter (DC 17), shrink item (DC 18)
-Per day: 3/day: fabricate, major creation, iron objects only, rusting grasp, suggestion (DC 18), wall of iron\
+At will: detect thoughts (DC 17), greater teleport (self plus 50 lbs. of objects only), heat metal (DC 17), make whole, shatter (DC 17), shrink item (DC 18)
+Per day: 3/day: fabricate, major creation (iron objects only), rusting grasp, suggestion (DC 18), wall of iron\
 1/day: flesh to iron (DC 21), summon (level 4, 1 [barbed devil](ref/monster/devil-barbed-devil-hamatula) 50%), sympathetic vibration
 :::
 
@@ -172,7 +172,7 @@ application of their arts or crafts during their mortal lives. Such petitioners 
 repeatedly in vats of molten iron, building up layer after layer of new "flesh" that is then
 chiseled and forged anew by diabolic artisans.
 
-### Habitat
+### Habitat & Society
 
 Rust devils are most commonly found in Dis, where they see themselves as guardians and caretakers of
 the city's iron buildings. Indeed, ferrugons often refer to themselves as the Gardeners of Iron, and

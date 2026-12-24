@@ -80,7 +80,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +24
 Constant: detect scrying, see invisibility, speak with animals
-At will: discern lies, freedom of movement, greater teleport, self plus 50 lbs. of objects only, invisibility purge, light, message
+At will: discern lies, freedom of movement, greater teleport (self plus 50 lbs. of objects only), invisibility purge, light, message
 Per day: 5/day: clairaudience/clairvoyance, cure critical wounds, dismissal (DC 18), dispel magic\
 3/day: breath of life, mass bull's strength, plane shift (DC 19)\
 1/day: discern location, greater scrying (DC 21)

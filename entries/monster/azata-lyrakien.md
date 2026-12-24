@@ -79,7 +79,7 @@ Concentration: +8
 Constant: detect evil, detect magic, freedom of movement
 At will: dancing lights, daze (DC 15), summon instrument, ventriloquism (DC 16)
 Per day: 1/day: cure light wounds, lesser confusion (DC 16), silent image (DC 16)
-Per week: commune, 6 questions; CL 12th
+Per week: commune (6 questions; CL 12th)
 :::
 
 ### Statistics

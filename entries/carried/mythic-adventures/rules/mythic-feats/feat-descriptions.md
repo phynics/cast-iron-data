@@ -129,6 +129,7 @@ Additional unusual facts about the feat.
 |Guided Hand|Guided Hand|Apply Wisdom bonus instead of Strength or Dexterity bonus on favored weapon damage|
 |Heroic Defiance|Heroic Defiance|Once per day, attempt to negate the onset of a harmful condition or affliction|
 |Heroic Recovery|Heroic Recovery|Expend mythic power to save again against a condition or affliction|
+|Improved Bull Rush|Improved Bull Rush|Gain a bonus on bull rush based on mythic tier|
 |Improved Channel|Improved Channel|Non-mythic creatures that take damage from your channel roll twice on their saves and take the lower result|
 |Improved Counterspell|Improved Counterspell|Spells of the same school and equal or higher level can counterspell|
 |Improved Critical|Improved Critical, base attack bonus +8|Increase the critical multiplier by 1|

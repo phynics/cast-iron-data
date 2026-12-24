@@ -90,7 +90,7 @@ Languages: Aklo, Common, Shae
 ::: statblock
 Environment: any ([Shadow Plane](ref/rule/shadow-plane))
 Organization: solitary, pair, or ascendance (3-12)
-Treasure: Standard (mwk falchion); other treasure
+Treasure: Standard (mwk falchion, other treasure)
 :::
 
 ### Special Abilities

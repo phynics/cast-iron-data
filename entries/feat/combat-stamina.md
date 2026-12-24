@@ -28,12 +28,3 @@ competence bonus on the attack roll equal to the number of stamina points you sp
 with the attack, the stamina points you spent are still lost.\
 **Special:** Since you have a stamina pool, you can spend your stamina points to use any combat
 tricks associated with combat feats you possess.
-
-### Stamina
-
-Combat tricks are listed under their associated feats in a format similar to this.
-
-_Combat tricks are listed under their associated feats, but you have toggled Combat Tricks off on
-the settings page. You will need to toggle it back on in order to see them._
-
-There are 547 feats with associated combat tricks. They are listed here.

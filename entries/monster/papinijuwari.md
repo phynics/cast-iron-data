@@ -91,7 +91,7 @@ Languages: Auran, Common, Giant
 ::: statblock
 Environment: warm plains
 Organization: single, pair, or tribe (6-20 warriors, plus 30 noncombatants, 2 druids, 6 elders, and 1 chieftain)
-Treasure: Double (+2 breastplate); other treasure
+Treasure: Double (+2 breastplate, other treasure)
 :::
 
 ### Special Abilities

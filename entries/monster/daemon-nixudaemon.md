@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +13
 Constant: deathwatch
-At will: greater teleport, self plus 50 lbs. only
+At will: greater teleport (self plus 50 lbs. only)
 Per day: 3/day: heroism, waves of fatigue (DC 18)\
 1/day: temporary resurrection
 :::
@@ -168,7 +168,7 @@ prone to sloth, challenging even other daemons they perceive as less than dilige
 
 **Family:** [Daemon](ref/family/daemon)
 
-### Habitat
+### Habitat & Society
 
 Nixudaemons occupy the role of merchants in daemonic society. They buy and sell the hunted, as
 Abaddon [petitioners](ref/template/petitioner) are known, when not outright capturing or stealing

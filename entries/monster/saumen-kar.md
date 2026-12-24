@@ -72,7 +72,7 @@ title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +13
 Per day: 3/day: wall of ice (DC 14)\
-1/day: summon nature's ally VI, polar bear \[dire bear\] only
+1/day: summon nature's ally VI (polar bear \[dire bear\] only)
 :::
 
 ### Statistics
@@ -157,7 +157,7 @@ choose to speculate, the saumen kars believe the brands' protections come from t
 the deadly forces of the world's summit, and they display their scars proudly, wearing no clothing
 or armor but the snow matted into their dense fur.
 
-### Habitat
+### Habitat & Society
 
 The Crown of the World is an unforgiving place, and the saumen kars have learned that survival is
 best achieved alone or in very small groups. It is rare to meet more than one of their kind at a

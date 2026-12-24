@@ -85,7 +85,7 @@ title = "Psychic Magic"
 Caster level: 21
 Concentration: +29
 Power points: 20
-Psychoactive powers: aura alteration, 3 PE, DC 21, emotive block, 3 PE, DC 21, greater possession, 8 PE, DC 26, id insinuation V, 6 PE, DC 24, instigate psychic duel, 2 PE, DC 20, mass synesthesia, 6 PE, DC 24, psychic surgery, 5 PE, DC 25, suggestion, 3 PE, DC 21, synaptic scramble, 4 PE, DC 22
+Psychoactive powers: aura alteration (3 PE, DC 21), emotive block (3 PE, DC 21), greater possession (8 PE, DC 26), id insinuation V (6 PE, DC 24), instigate psychic duel (2 PE, DC 20), mass synesthesia (6 PE, DC 24), psychic surgery (5 PE, DC 25), suggestion (3 PE, DC 21), synaptic scramble (4 PE, DC 22)
 :::
 
 ### Statistics

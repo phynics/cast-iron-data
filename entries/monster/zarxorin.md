@@ -181,7 +181,7 @@ but they grow back after several centuries if removed.
 Zarxorins are effectively immortal, and some have been wandering through the Darklands and across
 Golarion for millennia.
 
-### Habitat
+### Habitat & Society
 
 Zarxorins prefer to be left alone, particularly while they are hibernating. Despite their connection
 to ley lines and natural forces, zarxorins feel no particular connection to druids, shamans, or

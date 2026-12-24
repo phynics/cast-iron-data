@@ -72,7 +72,7 @@ Melee: 2 slams +12 (1d6+6) or entropic drain +11 touch (energy drain)
 title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +11
-Per day: 3/day: darkness, invisibility, self only\
+Per day: 3/day: darkness, invisibility (self only)\
 1/day: bestow curse (DC 17), dream (DC 19), rusting grasp, warp wood
 :::
 
@@ -174,7 +174,7 @@ victim's energy, though in rare cases a keeper might become so enraptured by the
 does not stop before its victim dies, thus putting itself in danger of self-destructing as the
 essence of life drained from its victim overwhelms it.
 
-### Habitat
+### Habitat & Society
 
 A keeper of the Yellow Sign can be found anywhere there are active cults of Hastur or in ruins where
 a cult once existed, especially those locations marked by a Yellow Sign. Keepers rarely travel far

@@ -69,7 +69,7 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +10
 At will: charm animal (DC 15), create water, endure elements
-Per day: 3/day: detect thoughts (DC 16), entangle (DC 15), invisibility, self only\
+Per day: 3/day: detect thoughts (DC 16), entangle (DC 15), invisibility (self only)\
 1/day: call lightning (DC 17), confusion (DC 18), gust of wind (DC 16), hallucinatory terrain (DC 18)
 :::
 
@@ -186,7 +186,7 @@ Nisids have no interest in treasure, as they have no use for it; however, they t
 belongings of those who wash up on their shores and don't escape. They keep their treasure troves
 well hidden to prevent attracting interest from other trespassers.
 
-### Habitat
+### Habitat & Society
 
 Nisids might choose any small, uninhabited island as home, regardless of climate. Jungle isles
 filled with strange fauna are equally as appealing to them as barren rocks in the icy north or

@@ -72,7 +72,7 @@ Spec Att: create will-o'-wisp
 title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +18
-Constant: daylight, centered on self
+Constant: daylight (centered on self)
 At will: wandering star motes (DC 20)
 Per day: 3/day: quickened wandering star motes (DC 20)
 :::
@@ -84,7 +84,7 @@ Ability scores: Str 12, Dex 32, Con 25, Int 21, Wis 22, Cha 23
 Base attack bonus: +8
 Combat maneuver bonus: +9
 Combat maneuver defense: 38 (42 vs. trip)
-Feats: Combat Reflexes, Defensive Combat Training, Great Fortitude, Improved Great Fortitude, Improved Initiative, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (wandering star motes), Vital Strike, Weapon Finesse
+Feats: Combat Reflexes, Defensive Combat Training, Great Fortitude, Improved Great Fortitude, Improved Initiative, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (wandering star motes), Vital Strike, Weapon Finesse
 Skills: Acrobatics +30, Bluff +25, Escape Artist +30, Fly +38, Intimidate +22, Knowledge (nature) +24, Perception +25, Sense Motive +25, Spellcraft +21, Stealth +30, Use Magic Device +25
 Languages: Aklo, Auran, Common, Draconic, Sylvan
 :::

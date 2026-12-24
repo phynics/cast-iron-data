@@ -142,7 +142,7 @@ On average, serpopards have a lifespan of about 50 years, but rumors exist of se
 longer than this. One town along the northern coast of Rahadoum claims a single serpopard has
 visited its outskirts once every decade for the past 100 years.
 
-### Habitat
+### Habitat & Society
 
 Serpopards are mainly solitary creatures. Very rarely do they travel in pairs, and then only during
 mating season or in the case of littermates who chose not to separate at adulthood. When living as

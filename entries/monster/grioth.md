@@ -72,7 +72,7 @@ title = "Psychic Magic"
 Caster level: 1
 Concentration: +2
 Power points: 6
-Psychoactive powers: daze monster, 2 PE, DC 13, detect magic, 0 PE, id insinuation I, 2 PE, DC 13, mage hand, 0 PE, open/close, 0 PE
+Psychoactive powers: daze monster (2 PE, DC 13), detect magic (0 PE), id insinuation I (2 PE, DC 13), mage hand (0 PE), open/close (0 PE)
 :::
 
 ### Statistics
@@ -94,7 +94,7 @@ Special qualities: [no breath](ref/umr/no-breath)
 ::: statblock
 Environment: any
 Organization: solitary, pair, gathering (3-6 plus 1 cleric of 3rd level), or cult (7-20 plus 2-6 clerics of 3rd level, 2-4 barbarians of 3rd level, and 1 cleric of 7th level)
-Treasure: NPC gear (mwk kukri); other treasure
+Treasure: NPC gear (mwk kukri, other treasure)
 :::
 
 ### Special Abilities

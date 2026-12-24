@@ -77,9 +77,9 @@ title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +12
 Constant: entropic shield, hide from undead (DC 14)
-At will: bleed (DC 13), dimension door, self only, dispel magic
+At will: bleed (DC 13), dimension door (self only), dispel magic
 Per day: 3/day: death knell (DC 15), deeper darkness, enervation, inflict serious wounds (DC 16), silence\
-1/day: antilife shell, greater teleport, self plus 50 lbs. of objects only, harm (DC 19), slay living (DC 18)
+1/day: antilife shell, greater teleport (self plus 50 lbs. of objects only), harm (DC 19), slay living (DC 18)
 :::
 
 ### Statistics

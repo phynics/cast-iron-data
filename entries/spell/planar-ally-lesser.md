@@ -3,19 +3,13 @@ id = "ref/spell/planar-ally-lesser"
 kind = "spell"
 title = "Lesser Planar Ally"
 aon = "SpellDisplay.aspx?ItemName=Planar%20Ally%2C%20Lesser"
-source_ids = ["core-rulebook", "adventurers-guide", "arcane-anthology"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "planar_ally_lesser", path = "json/spells7.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "320"
-[[sources]]
-publication = "adventurers-guide"
-page = "125"
-[[sources]]
-publication = "arcane-anthology"
-page = "14"
 
 [fields]
 kind = "spell"

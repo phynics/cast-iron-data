@@ -88,7 +88,7 @@ Bonus feat.
 ::: statblock
 Environment: cold hills and mountains
 Organization: solitary, pair, or gang (3-4)
-Treasure: Incidental
+Treasure: Half
 :::
 
 ### Special Abilities

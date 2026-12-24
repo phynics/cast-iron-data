@@ -174,7 +174,7 @@ thoughts into specialized computers, but the technology to do so is lost on Gola
 stolen thoughts within the spheres simply dissipate when a sphere is destroyed or incorrectly
 removed.
 
-### Habitat
+### Habitat & Society
 
 Thought harvesters are deployed in a variety of military situations in which specific intelligence
 must be recovered or eliminated, but bodily recovery of the target is unnecessary or unwise. A

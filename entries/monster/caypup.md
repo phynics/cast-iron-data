@@ -69,7 +69,7 @@ title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +4
 Per day: 3/day: knock, open/close, stabilize\
-1/day: dimension door, self plus 5 lbs. of objects only
+1/day: dimension door (self plus 5 lbs. of objects only)
 :::
 
 ### Statistics

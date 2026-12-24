@@ -80,10 +80,14 @@ title = "Spell-Like Abilities"
 Caster level: 28
 Concentration: +38
 Constant: air walk, true seeing
-At will: control weather, as druid, control winds, dimension door, dream, gust of wind (DC 22), ice storm, nightmare (DC 25), whispering wind, wind walk (DC 36)
-Per day: 3/day: demand (DC 28), quickened feeblemind (DC 25), quickened gust of wind (DC 22), summon (level 9, 2d4 wendigos 100%)\
-1/day: interplanetary teleport, arctic regions only, storm of vengeance (DC 29), whirlwind (DC 28)
+At will: control weather^M^ (as druid), control winds, dimension door^M^, dream^M^, gust of wind^M^ (DC 22), ice storm^M^, nightmare^M^ (DC 25), whispering wind, wind walk (DC 36)
+Per day: 3/day: demand (DC 28), quickened feeblemind (DC 25), quickened gust of wind^M^ (DC 22), summon (level 9, 2d4 wendigos 100%)\
+1/day: interplanetary teleport (arctic regions only), storm of vengeance^M^ (DC 29), whirlwind^M^ (DC 28)
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ### Statistics
 
@@ -92,7 +96,7 @@ Ability scores: Str 46, Dex 31, Con 42, Int 29, Wis 31, Cha 30
 Base attack bonus: +32
 Combat maneuver bonus: +54 (+58 bull rush)
 Combat maneuver defense: 95 (97 vs. bull rush)
-Feats: Awesome Blow, Blinding Critical, Critical Focus, Dodge, Greater Bull Rush, Improved Bull Rush, Improved Critical (slam), Improved Critical (wind blast), Improved Initiative, Improved Lightning Reflexes, Lightning Reflexes, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind, gust of wind), Spring Attack
+Feats: Awesome Blow, Blinding Critical, Critical Focus, Dodge, Greater Bull Rush, Improved Bull Rush, Improved Critical (slam), Improved Critical (wind blast), Improved Initiative, Improved Lightning Reflexes, Lightning Reflexes, Mobility, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (feeblemind, gust of wind), Spring Attack
 Skills: Acrobatics +42, Knowledge (arcana, geography, history, nature, planes, religion) +41, Perception +45, Sense Motive +42, Spellcraft +41, Stealth +33, Survival +45, Use Magic Device +42
 Languages: Aklo, Aquan, Giant; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: otherworldly insight, wind walk

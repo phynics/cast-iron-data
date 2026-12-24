@@ -149,7 +149,7 @@ purpose; thus, a flotsam fiend often strives to fulfill the original intent of i
 soul. Flotsam fiends can hold dominion over large numbers of flotsam terrors, allowing them to draw
 small armies to their causes.
 
-### Habitat
+### Habitat & Society
 
 Flotsam terrors generally travel near coasts where they can attack ships early in their journey.
 This also allows the creatures to more easily destroy ships by leading them toward dangerous reefs

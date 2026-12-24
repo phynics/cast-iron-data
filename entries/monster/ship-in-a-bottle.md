@@ -125,7 +125,7 @@ a bottle also enchants the elemental spirit into believing it is the captain and
 vessel. Magically bound water spirits follow the orders of either the caster who bound them or the
 maker of the ship in a bottle, treating him or her as their admiral.
 
-### Habitat
+### Habitat & Society
 
 A ship in a bottle's life is on the high seas, and its water spirit captain sets sail toward the
 nearest body of water. Its mission is to seek and destroy land creatures on the seas, and tales of

@@ -72,7 +72,7 @@ Spec Att: constrict (1d6+5), poison (DC 24), rage (11 rounds/day)
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +9
-Per day: 1/day: summon nature's ally V, 1d3 giant scorpions
+Per day: 1/day: summon nature's ally V (1d3 giant scorpions)
 :::
 
 ### Tactics

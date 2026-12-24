@@ -94,7 +94,7 @@ Special qualities: armor and weapon training, fighter training
 ::: statblock
 Environment: any land or urban
 Organization: solitary, pair, or squadron (3-12)
-Treasure: NPC gear (mwk shortspear, mwk breastplate, mwk heavy steel shield, 4 javelins); other treasure
+Treasure: NPC gear (mwk shortspear, mwk breastplate, mwk heavy steel shield, 4 javelins, other treasure)
 :::
 
 ### Special Abilities

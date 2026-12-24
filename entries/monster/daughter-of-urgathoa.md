@@ -72,7 +72,7 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +16
-Constant: desecrate, centered on self
+Constant: desecrate (centered on self)
 :::
 
 ::: statblock

@@ -144,7 +144,7 @@ bleed damage; eventually, their claws weaken and become so flimsy that the grass
 itself. With no other option, these elderly grasslings plant themselves in the ground and await
 death.
 
-### Habitat
+### Habitat & Society
 
 Grasslings live in wild plains and rarely travel into other terrains. They sometimes venture into
 farms, pastures, or other civilized open spaces near settlements, but such visits are usually short.

@@ -82,7 +82,7 @@ Ability scores: Str 12, Dex 21, Con 14, Int 15, Wis 16, Cha 25
 Base attack bonus: +8
 Combat maneuver bonus: +9
 Combat maneuver defense: 32
-Feats: Dodge, Great Fortitude, Improved Critical (claw), Improved Initiative, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (phantasmal killer), Skill Focus (Stealth), Spring Attack, Weapon Finesse
+Feats: Dodge, Great Fortitude, Improved Critical (claw), Improved Initiative, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (phantasmal killer), Skill Focus (Stealth), Spring Attack, Weapon Finesse
 Skills: Bluff +27, Diplomacy +20, Disable Device +15, Escape Artist +18, Intimidate +28, Knowledge (local) +16, Perception +23, Sense Motive +23, Spellcraft +12, Stealth +35
 Racial Modifiers: +4 Intimidate, +4 Stealth
 Languages: Aklo, Common; _[tongues](ref/spell/tongues)_

@@ -63,6 +63,7 @@ kytons listed below are but a few of the other known types - many more exist on 
 ### Members of This Family:
 
 - [Apocrisiarius](ref/monster/kyton-apocrisiarius)
+- [Apostle](ref/monster/kyton-apostle)
 - [Apostle Kyton (template)](ref/template/apostle-kyton)
 - [Augur](ref/monster/kyton-augur)
 - [Cantor](ref/monster/kyton-cantor)

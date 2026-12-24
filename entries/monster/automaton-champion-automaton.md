@@ -80,7 +80,7 @@ Concentration: +17
 Constant: see invisibility
 At will: force hook charge, shatter (DC 16)
 Per day: 3/day: fly, mirror image\
-1/day: haste, plane shift, self plus 50 lbs. of objects only
+1/day: haste, plane shift (self plus 50 lbs. of objects only)
 :::
 
 ### Statistics

@@ -94,7 +94,7 @@ Special qualities: create spawn, unliving nature
 ::: statblock
 Environment: temperate hills, mountains, or underground
 Organization: solitary or gang (2-4)
-Treasure: Standard (breastplate, 4 javelins, mwk falchion); other treasure
+Treasure: Standard (breastplate, 4 javelins, mwk falchion, other treasure)
 :::
 
 ### Special Abilities
@@ -153,7 +153,7 @@ meat fresh and raw.
 
 **Family:** [Mortic](ref/family/mortic)
 
-### Habitat
+### Habitat & Society
 
 Lifeleecher mortics enjoy an almost celebrity status in orc settlements, both feared and revered for
 their strange ability to shrug off death blows. In a society where might makes right, death-defying

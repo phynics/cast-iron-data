@@ -63,7 +63,7 @@ Weaknesses: vulnerable to fire
 ### Offense
 
 ::: statblock
-Speed: 30 ft., burrow 30 ft., climb 30 ft., burrow (snow and ice only)
+Speed: 30 ft., burrow 30 ft. (snow and ice only), climb 30 ft.
 Melee: 4 stings +26 (1d8+13 plus 1d6 cold and curse)
 Reach: 15
 Space: 5

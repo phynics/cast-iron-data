@@ -85,7 +85,7 @@ Ability scores: Str 27, Dex 25, Con 20, Int 23, Wis 22, Cha 22
 Base attack bonus: +20
 Combat maneuver bonus: +32
 Combat maneuver defense: 50
-Feats: Blinding Critical, Combat Reflexes, Critical Focus, Dodge, Flyby Attack, Improved Critical (talon), Improved Initiative, Iron Will, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (wall of fire)
+Feats: Blinding Critical, Combat Reflexes, Critical Focus, Dodge, Flyby Attack, Improved Critical (talon), Improved Initiative, Iron Will, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (wall of fire)
 Skills: Acrobatics +30, Diplomacy +26, Fly +28, Intimidate +26, Knowledge (nature plus any one other) +26, Perception +37, Sense Motive +26
 Racial Modifiers: +8 Perception
 Languages: Auran, Celestial, Common, Ignan

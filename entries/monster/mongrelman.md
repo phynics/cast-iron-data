@@ -80,7 +80,7 @@ Special qualities: sound mimicry (voices)
 ::: statblock
 Environment: any ruins or underground
 Organization: solitary, pair, gang (3-6), band (7-12), or tribe (21-30 plus 30% noncombatants, 2-4 rogues of 1st-3rd level, 1-2 oracles or witches of 2nd-4th level, 1 fighter or ranger chieftain of 3rd-6th level, 4-6 [dire bats](ref/monster/bat-dire-bat), and 3-20 [dire rats](ref/monster/rat-dire-rat))
-Treasure: Standard (club); other treasure
+Treasure: Standard (club, other treasure)
 :::
 
 ### Description

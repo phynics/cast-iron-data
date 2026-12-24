@@ -75,7 +75,7 @@ Spec Att: trample (2d8+13 plus cacophonous blow, DC 30)
 title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +27
-At will: invisibility, self only, shatter (DC 19), sound burst (DC 19)
+At will: invisibility (self only), shatter (DC 19), sound burst (DC 19)
 Per day: 3/day: control weather, deafening song bolt, discordant blast, greater dispel magic, mass cacophonous call (DC 22)\
 1/day: empowered chain lightning (DC 23), greater shout (DC 25), storm of vengeance (DC 26)
 :::
@@ -87,7 +87,7 @@ Ability scores: Str 28, Dex 21, Con 22, Int 16, Wis 17, Cha 25
 Base attack bonus: +23
 Combat maneuver bonus: +34
 Combat maneuver defense: 49
-Feats: Blind-Fight, Cleave, Combat Reflexes, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (chain lightning), Great Cleave, Improved Initiative, Improved Vital Strike, Iron Will, Power Attack, Stand Still, Trample, Vital Strike
+Feats: Blind-Fight, Cleave, Combat Reflexes, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (chain lightning), Great Cleave, Improved Initiative, Improved Vital Strike, Iron Will, Power Attack, Stand Still, Trample, Vital Strike
 Skills: Bluff +33, Diplomacy +33, Fly +35, Intimidate +33, Knowledge (nature) +29, Knowledge (planes) +29, Perception +29, Perform (percussion) +30, Sense Motive +29
 Languages: Auran, Common; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: merge with ward, storm ward
@@ -160,7 +160,7 @@ than most kami, and their punishments more destructive.
 
 **Family:** [Kami](ref/family/kami)
 
-### Habitat
+### Habitat & Society
 
 Floating thousands of feet above most civilizations, kaminaris are usually isolated from other
 creatures, and this suits the reclusive kami just fine. A kaminari does not interfere with the

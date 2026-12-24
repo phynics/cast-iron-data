@@ -71,9 +71,9 @@ Space: 2-1/2
 title = "Spell-Like Abilities"
 Caster level: 6
 Constant: detect good, detect magic
-At will: invisibility, self only
+At will: invisibility (self only)
 Per day: 1/day: augury, suggestion (DC 15)
-Per week: commune, 6 questions; CL 12th
+Per week: commune (6 questions; CL 12th)
 :::
 
 ### Statistics

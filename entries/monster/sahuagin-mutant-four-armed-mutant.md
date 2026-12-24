@@ -82,7 +82,7 @@ Languages: Aquan, Common; speak with sharks
 ::: statblock
 Environment: temperate or warm ocean
 Organization: solitary, pair, unit (1 plus 3-18 sahuagin), royal guard (2-8 plus 1 sahuagin chieftain of 4th level)
-Treasure: NPC gear (trident); other treasure
+Treasure: NPC gear (trident, other treasure)
 :::
 
 ### Special Abilities

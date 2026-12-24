@@ -72,8 +72,8 @@ Spec Att: distracting gaze, sneak attack +2d6
 title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +9
-At will: speak with plants, trees only, tree shape
-Per day: 3/day: charm animal (DC 14), entangle (DC 14), tree stride, self plus 50 lbs. of objects only
+At will: speak with plants (trees only), tree shape
+Per day: 3/day: charm animal (DC 14), entangle (DC 14), tree stride (self plus 50 lbs. of objects only)
 :::
 
 ### Statistics

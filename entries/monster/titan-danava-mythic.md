@@ -79,7 +79,7 @@ Caster level: 20
 Concentration: +32
 Constant: air walk, haste, mind blank, true seeing, water walk
 At will: bestow curse (DC 26), break enchantment, divination, greater dispel magic, sending
-Per day: 3/day: quickened chain lightning (DC 28), mass suggestion (DC 28)\
+Per day: 3/day: quickened chain lightning (DC 28), greater scrying (DC 29), harm (DC 28), quickened heal (DC 28), mass suggestion (DC 28)\
 1/day: greater planar ally, mass heal (DC 31), soul bind (DC 31), tsunami (DC 31)
 :::
 
@@ -90,7 +90,7 @@ Ability scores: Str 47, Dex 34, Con 35, Int 27, Wis 28, Cha 34
 Base attack bonus: +26
 Combat maneuver bonus: +52 (+56 sunder)
 Combat maneuver defense: 74 (76 vs. sunder)
-Feats: Combat Reflexes, Critical Focus, Dazing Assault, Greater Sunder, Greater Vital Strike, Mythic Improved Critical (tetsubo), Mythic Improved Initiative, Improved Sunder, Improved Vital Strike, Mythic Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (chain lightning), Quicken Spell-Like Ability (heal), Mythic Vital Strike
+Feats: Combat Reflexes, Critical Focus, Dazing Assault, Greater Sunder, Greater Vital Strike, Mythic Improved Critical (tetsubo), Mythic Improved Initiative, Improved Sunder, Improved Vital Strike, Mythic Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (chain lightning), Quicken Spell-Like Ability (heal), Mythic Vital Strike
 Skills: Climb +44, Craft (any one) +37, Diplomacy +38, Intimidate +41, Knowledge (any one other) +34, Knowledge (arcana, engineering, nature) +34, Knowledge (planes) +37, Perception +38, Sense Motive +38, Spellcraft +37, Swim +47, Use Magic Device +41
 Languages: Abyssal, Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: powerful blows (slam)

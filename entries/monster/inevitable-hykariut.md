@@ -160,7 +160,7 @@ Maelstrom's influence.
 
 **Family:** [Inevitable](ref/family/inevitable)
 
-### Habitat
+### Habitat & Society
 
 Hykariuts travel to locations requiring their intervention by using
 _[plane shift](ref/spell/plane-shift);_ however, due to that spell's lack of precision, a hykariut

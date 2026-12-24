@@ -131,7 +131,7 @@ sustenance to survive. To avoid reducing their captured prey to unpalatable ash,
 gouts of fire from within, slowly lowering their body in temperature to a level that allows them to
 consume their meals without first incinerating them.
 
-### Habitat
+### Habitat & Society
 
 Sun falcons live deep within the deserts of Osirion, though they aren't unknown in Thuvia or even as
 far west as Rahadoum. They build nests atop rocky outcroppings from gravel, pebbles, and shards of

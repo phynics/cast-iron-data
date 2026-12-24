@@ -98,7 +98,7 @@ Special qualities: [amphibious](ref/umr/amphibious), [undersized weapons](ref/um
 ::: statblock
 Environment: cold swamps or coastlines
 Organization: solitary
-Treasure: Standard (mwk longsword); other treasure
+Treasure: Standard (mwk longsword, other treasure)
 :::
 
 ### Special Abilities

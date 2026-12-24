@@ -102,7 +102,7 @@ Special qualities: guarded
 ::: statblock
 Environment: any underground
 Organization: solitary
-Treasure: Standard (mwk dagger, mwk sling); other treasure
+Treasure: Standard (mwk dagger, mwk sling, other treasure)
 :::
 
 ### Special Abilities

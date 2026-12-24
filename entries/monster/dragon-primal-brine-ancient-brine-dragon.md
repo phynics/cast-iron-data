@@ -73,7 +73,7 @@ Spec Att: breath weapon (100-ft. line, 20d6 acid, DC 27), capsize, crush, desicc
 title = "Spell-Like Abilities"
 Caster level: 22
 Concentration: +27
-At will: control water, obscuring mist, speak with animals, fish only, water breathing
+At will: control water, obscuring mist, speak with animals (fish only), water breathing
 Per day: 3/day: horrid wilting (DC 23)
 :::
 

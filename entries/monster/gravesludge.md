@@ -83,7 +83,7 @@ Ability scores: Str 31, Dex 22, Con 24, Int 15, Wis 21, Cha 20
 Base attack bonus: +10
 Combat maneuver bonus: +20
 Combat maneuver defense: 41
-Feats: Combat Casting, Combat Reflexes, Improved Critical (slam), Improved Initiative, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (death knell)
+Feats: Combat Casting, Combat Reflexes, Improved Critical (slam), Improved Initiative, Iron Will, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (death knell)
 Skills: Climb +24, Knowledge (religion) +16, Perception +19, Stealth +20
 Languages: Common; [telepathy](ref/umr/telepathy) 100 ft.
 :::

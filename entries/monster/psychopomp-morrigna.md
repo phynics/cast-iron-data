@@ -66,7 +66,7 @@ Sr: 24
 ### Offense
 
 ::: statblock
-Speed: 40 ft., climb 15 ft. (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor), climb 15 ft.
 Melee: 2 slams +24 (2d6+6), 2 wrappings +19 (1d6+3 plus [grab](ref/umr/grab))
 Reach: 5
 Reach P: 10 ft. with wrappings
@@ -116,7 +116,7 @@ Bonus feat.
 ::: statblock
 Environment: any ([Purgatory](ref/rule/purgatory))
 Organization: solitary of group (3-15)
-Treasure: Standard (+2 glamered breastplate); other treasure
+Treasure: Standard (+2 glamered breastplate, other treasure)
 :::
 
 ### Special Abilities

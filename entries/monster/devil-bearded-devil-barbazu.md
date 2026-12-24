@@ -74,7 +74,7 @@ Spec Att: beard
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 12
-At will: greater teleport, self plus 50 lbs. of objects only
+At will: greater teleport (self plus 50 lbs. of objects only)
 Per day: 1/day: summon (level 3, 1 bearded devil or 6 [lemures](ref/monster/devil-lemure), 50%)
 :::
 
@@ -95,7 +95,7 @@ Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy)
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary, pair, squad (3-10), or troop (10-40)
-Treasure: Standard (glaive); other treasure
+Treasure: Standard (glaive, other treasure)
 :::
 
 ### Special Abilities

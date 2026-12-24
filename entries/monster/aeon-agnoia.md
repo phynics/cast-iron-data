@@ -87,7 +87,7 @@ Ability scores: Str 26, Dex 19, Con 24, Int 25, Wis 22, Cha 21
 Base attack bonus: +16
 Combat maneuver bonus: +25
 Combat maneuver defense: 43 (45 vs. trip)
-Feats: Combat Casting, Combat Expertise, Combat Reflexes, Great Fortitude, Improved Initiative, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (touch of idiocy)
+Feats: Combat Casting, Combat Expertise, Combat Reflexes, Great Fortitude, Improved Initiative, Iron Will, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (touch of idiocy)
 Skills: Appraise +26, Fly +17, Intimidate +24, Knowledge (arcana) +34, Knowledge (dungeoneering) +26, Knowledge (engineering) +26, Knowledge (geography) +26, Knowledge (history) +34, Knowledge (local) +26, Knowledge (nature) +26, Knowledge (nobility) +26, Knowledge (planes) +34, Knowledge (religion) +26, Perception +25, Sense Motive +25, Spellcraft +15, Stealth +19, Use Magic Device +13
 Languages: _envisaging_
 Special qualities: [compression](ref/umr/compression), extension of all, glance of understanding, lore minder, void form

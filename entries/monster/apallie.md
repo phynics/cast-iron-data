@@ -66,7 +66,7 @@ Melee: 2 slams +6 (1d3+2 plus 1d4 acid)
 title = "Spell-Like Abilities"
 Caster level: 4
 Concentration: +4
-At will: alter self, Small humanoids only
+At will: alter self (Small humanoids only)
 :::
 
 ### Statistics

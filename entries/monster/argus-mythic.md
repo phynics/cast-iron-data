@@ -92,7 +92,7 @@ Ability scores: Str 39, Dex 14, Con 23, Int 13, Wis 12, Cha 10
 Base attack bonus: +9
 Combat maneuver bonus: +27 (+31 grapple)
 Combat maneuver defense: 43
-Feats: Mythic Alertness, Mythic Combat Reflexes, Mythic Improved Initiative, Intimidating Prowess, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (true strike), Skill Focus (Perception), Weapon Focus (claw)
+Feats: Mythic Alertness, Mythic Combat Reflexes, Mythic Improved Initiative, Intimidating Prowess, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (true strike), Skill Focus (Perception), Weapon Focus (claw)
 Skills: Climb +24, Handle Animal +6, Intimidate +30, Knowledge (history) +10, Perception +29 (+37 on vision-based Perception checks), Sense Motive +23, Swim +24
 Racial Modifiers: +8 on vision-based Perception checks
 Languages: Aklo, Celestial, Common

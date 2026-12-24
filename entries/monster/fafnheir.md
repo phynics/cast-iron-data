@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +29
 At will: greater dispel magic
-Per day: 3/day: quickened greater dispel magic, limited wish, plane shift, between First World and Material Plane only, spell turning, wall of force
+Per day: 3/day: quickened greater dispel magic, limited wish, plane shift (between First World and Material Plane only), spell turning, wall of force
 :::
 
 ### Statistics
@@ -83,7 +83,7 @@ Ability scores: Str 45, Dex 30, Con 36, Int 18, Wis 27, Cha 29
 Base attack bonus: +27
 Combat maneuver bonus: +52 (+56 grapple)
 Combat maneuver defense: 72 (can't be tripped)
-Feats: Awesome Blow, Combat Reflexes, Critical Focus, Greater Vital Strike, Improved Bull Rush, Improved Critical (bite), Improved Critical (claws), Improved Critical (gore), Improved Initiative, Improved Vital Strike, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (greater dispel magic), Staggering Critical, Vital Strike
+Feats: Awesome Blow, Combat Reflexes, Critical Focus, Greater Vital Strike, Improved Bull Rush, Improved Critical (bite), Improved Critical (claws), Improved Critical (gore), Improved Initiative, Improved Vital Strike, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (greater dispel magic), Staggering Critical, Vital Strike
 Skills: Fly +32, Intimidate +39, Knowledge (arcana) +34, Knowledge (geography) +34, Knowledge (history) +34, Knowledge (nature) +34, Perception +46, Stealth +24, Swim +55, Use Magic Device +39
 Racial Modifiers: +8 Perception
 Languages: Aklo, Common, Draconic, Skald, Sylvan

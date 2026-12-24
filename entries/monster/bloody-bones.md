@@ -70,7 +70,7 @@ Spec Att: bleed (1d6), mirror jump, rend (2 claws, 1d8+8+12)
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +15
-At will: dimension door, via reflective surfaces only
+At will: dimension door (via reflective surfaces only)
 Per day: 3/day: mass inflict moderate wounds (DC 21)
 :::
 

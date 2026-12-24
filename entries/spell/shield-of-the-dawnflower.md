@@ -3,7 +3,7 @@ id = "ref/spell/shield-of-the-dawnflower"
 kind = "spell"
 title = "Shield of the Dawnflower"
 aon = "SpellDisplay.aspx?ItemName=Shield%20of%20the%20Dawnflower"
-source_ids = ["inner-sea-world-guide", "gods-and-magic", "inner-sea-gods"]
+source_ids = ["inner-sea-world-guide", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shield_of_the_dawnflower", path = "json/spells9.json" },
 ]
@@ -13,9 +13,6 @@ page = "296"
 [[sources]]
 publication = "gods-and-magic"
 page = "35"
-[[sources]]
-publication = "inner-sea-gods"
-page = "240"
 
 [fields]
 kind = "spell"

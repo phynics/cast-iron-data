@@ -78,7 +78,7 @@ Concentration: +24
 Constant: true seeing
 At will: remove paralysis, water breathing, zone of truth (DC 18)
 Per day: 5/day: break enchantment, cure serious wounds, dimension door, dispel magic, freedom of movement, invisibility purge, remove disease\
-3/day: greater dispel magic, protection from spells, enchantment and illusion only\
+3/day: greater dispel magic, protection from spells (enchantment and illusion only)\
 1/day: freedom
 :::
 
@@ -169,7 +169,7 @@ they partake of these pleasures in the spirit of camaraderie.
 
 **Family:** [Azata](ref/family/azata)
 
-### Habitat
+### Habitat & Society
 
 Prydanus enjoy the company of their kin, finding particular companionship in ghaeles and yamahs.
 Prydanus are athletic creatures, and their fondness for swimming and flying is well documented;

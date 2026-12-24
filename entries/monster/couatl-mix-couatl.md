@@ -71,7 +71,7 @@ title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +10
 Constant: detect chaos, detect evil, detect good, detect law
-At will: detect thoughts (DC 15), invisibility, plane shift, self plus 50 lbs. of objects only
+At will: detect thoughts (DC 15), invisibility, plane shift (self plus 50 lbs. of objects only)
 Per day: 1/day: modify memory (DC 17)
 :::
 
@@ -186,7 +186,7 @@ Although they are more than capable hunters on their own, many mix couatls have 
 receiving gifts of fruit, vegetables, and livestock from the first harvests of a settlement. As
 such, many stories state that earning a mix couatl's favor requires a single sweet fruit.
 
-### Habitat
+### Habitat & Society
 
 Mix couatls find their own kind somewhat abrasive. Every mix couatl has its own belief as to what a
 settlement requires, and many mix couatls find themselves disagreeing with their kin on such

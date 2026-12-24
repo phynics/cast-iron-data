@@ -78,7 +78,7 @@ Concentration: +30
 Constant: mind blank, see invisibility
 At will: crushing despair (DC 21), detect magic, dispel magic, eyebite (DC 23), protection from good, stone shape
 Per day: 3/day: create undead, feeblemind (DC 22), insanity (DC 24), quickened mind fog (DC 22), phantasmal killer (DC 21), song of discord (DC 22), symbol of pain (DC 22)\
-1/day: desecrate, greater teleport, self plus 50 lbs. of objects only, summon (level 9, any 1 CR 19 or lower demon 100%), symbol of insanity (DC 25), weird (DC 26)
+1/day: desecrate, greater teleport (self plus 50 lbs. of objects only), summon (level 9, any 1 CR 19 or lower demon 100%), symbol of insanity (DC 25), weird (DC 26)
 :::
 
 ### Statistics
@@ -88,7 +88,7 @@ Ability scores: Str 30, Dex 17, Con 32, Int 15, Wis 24, Cha 25
 Base attack bonus: +23
 Combat maneuver bonus: +37 (+41 grapple)
 Combat maneuver defense: 50
-Feats: Bleeding Critical, Blind-Fight, Cleave, Combat Reflexes, Critical Focus, Dazing Assault, Improved Critical (bite), Improved Critical (slam), Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mind fog), Vital Strike
+Feats: Bleeding Critical, Blind-Fight, Cleave, Combat Reflexes, Critical Focus, Dazing Assault, Improved Critical (bite), Improved Critical (slam), Iron Will, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (mind fog), Vital Strike
 Skills: Bluff +33, Climb +28, Diplomacy +25, Intimidate +33, Knowledge (planes) +28, Knowledge (religion) +21, Perception +33, Sense Motive +33, Spellcraft +25
 Languages: Abyssal, Aklo, Common; [telepathy](ref/umr/telepathy) 300 ft.
 :::

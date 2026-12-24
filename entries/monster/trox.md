@@ -90,7 +90,7 @@ Special qualities: fast movement, grabbing appendages
 ::: statblock
 Environment: tropical deserts
 Organization: solitary, band (2-8), or clan (9-20)
-Treasure: NPC gear (leather armor, warhammer); other treasure
+Treasure: NPC gear (leather armor, warhammer, other treasure)
 :::
 
 ### Special Abilities

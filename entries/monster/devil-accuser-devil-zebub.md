@@ -70,7 +70,7 @@ Melee: bite +5 (1d6 plus 1d6 acid and disease)
 title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +9
-At will: greater teleport, self plus 50 lbs. of objects only, invisibility, self only
+At will: greater teleport (self plus 50 lbs. of objects only), invisibility (self only)
 Per day: 3/day: grease, summon swarm, whispering wind\
 1/day: summon (level 3, 1 zebub or 1d4 [lemures](ref/monster/devil-lemure), 40%)
 :::

@@ -72,7 +72,7 @@ Spec Att: bleed (1d6), poison, rend (2 claws, 1d8+7), surgical strikes, unnervin
 title = "Spell-Like Abilities"
 Caster level: 14
 Concentration: +19
-At will: bleed (DC 15), plane shift, from the Material Plane to the Plane of Shadow Plane, self only, stabilize
+At will: bleed (DC 15), plane shift (from the Material Plane to the Plane of Shadow, self only), stabilize
 Per day: 3/day: cure serious wounds, restoration\
 1/day: breath of life
 :::

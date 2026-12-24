@@ -74,7 +74,7 @@ Spec Att: force bolt
 title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +13
-Constant: detect magic, floating disk, mage armor, resist energy, one at a time, unseen servant
+Constant: detect magic, floating disk, mage armor, resist energy (one at a time), unseen servant
 Per day: 3/day: dispel magic, displacement, suggestion (DC 18)\
 1/day: dimension door, resilient sphere (DC 19)
 :::

@@ -3,16 +3,13 @@ id = "ref/spell/flaming-sphere"
 kind = "spell"
 title = "Flaming Sphere"
 aon = "SpellDisplay.aspx?ItemName=Flaming%20Sphere"
-source_ids = ["core-rulebook", "advanced-class-guide"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "flaming_sphere", path = "json/spells4.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "283"
-[[sources]]
-publication = "advanced-class-guide"
-page = "182"
 
 [fields]
 kind = "spell"

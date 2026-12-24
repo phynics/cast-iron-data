@@ -83,7 +83,7 @@ Languages: Common, Sylvan
 ::: statblock
 Environment: any
 Organization: solitary
-Treasure: Double (+1 full plate, +1 longsword); other treasure
+Treasure: Double (+1 full plate, +1 longsword, other treasure)
 :::
 
 ### Special Abilities

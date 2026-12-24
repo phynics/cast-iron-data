@@ -69,7 +69,7 @@ Ranged: 2 light rays +3 ranged touch (1d6)
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 3
-At will: aid, continual flame, detect evil, greater teleport, self plus 50 lbs. of objects only
+At will: aid, continual flame, detect evil, greater teleport (self plus 50 lbs. of objects only)
 :::
 
 ### Statistics

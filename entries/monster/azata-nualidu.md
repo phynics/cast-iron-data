@@ -72,7 +72,7 @@ Spec Att: cascade, drench
 title = "Spell-Like Abilities"
 Caster level: 5
 Concentration: +7
-At will: create water, hydraulic push, purify food and drink, water only
+At will: create water, hydraulic push, purify food and drink (water only)
 Per day: 3/day: slipstream\
 1/day: control water, hydraulic torrent
 :::
@@ -157,7 +157,7 @@ proteans' ideally chaotic forms.
 
 **Family:** [Azata](ref/family/azata)
 
-### Habitat
+### Habitat & Society
 
 When not on Elysium, nualidus travel natural waterways and oceans, experiencing the extremes of the
 natural world. They tolerate manufactured canals to a much lesser extent, as such courses are often

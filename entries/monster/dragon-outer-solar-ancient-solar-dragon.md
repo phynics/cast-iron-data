@@ -18,7 +18,7 @@ creature_type = "dragon"
 subtypes = ["fire"]
 size = "gargantuan"
 alignment = "lawful neutral"
-ac = "37/6/36"
+ac = "37/6/37"
 hp = "362~25d12+200"
 fortitude = "+21"
 reflex = "+16"
@@ -47,7 +47,7 @@ Experience points: 153,600
 ::: statblock
 Armor class: 37
 Touch: 6
-Flat-footed: 36
+Flat-footed: 37
 AC modifiers: +31 natural, -4 size
 Hit points: 362 (25d12+200)
 Fort: +21
@@ -88,7 +88,7 @@ Concentration: +22
 3rd-level spells: 8/day: dispel magic, lightning bolt (DC 20), protection from energy, tongues
 2nd-level spells: 8/day: continual flame, invisibility, resist energy, scorching ray, see invisibility
 1st-level spells: 8/day: charm person (DC 19), color spray (DC 18), mage armor, magic missile, shield
-Cantrips: At will: detect poison, mage hand, read magic, =6 more
+Cantrips: At will: detect poison, mage hand, read magic, 6 more
 :::
 
 ### Statistics

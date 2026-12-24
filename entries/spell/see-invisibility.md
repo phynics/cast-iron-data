@@ -3,16 +3,13 @@ id = "ref/spell/see-invisibility"
 kind = "spell"
 title = "See Invisibility"
 aon = "SpellDisplay.aspx?ItemName=See%20Invisibility"
-source_ids = ["core-rulebook", "potions-and-poisons"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "see_invisibility", path = "json/spells15.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "339"
-[[sources]]
-publication = "potions-and-poisons"
-page = "17"
 
 [fields]
 kind = "spell"

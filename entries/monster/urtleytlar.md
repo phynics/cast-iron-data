@@ -91,9 +91,9 @@ title = "Prepared Spells"
 Caster level: 8
 Concentration: +17
 4th-level spells: cure critical wounds (DC 23), divine power, inflict critical wounds^D^ (DC 23), tongues, unholy blight (DC 23)
-3rd-level spells: call lightning^D^ (DC 22), cure serious wounds (DC 22), 2, invisibility purge, magic circle against good, water breathing
-2nd-level spells: darkness, death knell (DC 21), gust of wind^D^ (DC 21), shatter, 2, spiritual weapon
-1st-level spells: cause fear (DC 20), command (DC 20), 2, divine favor, entropic shield, obscuring mist, shield of faith, true strike^D^
+3rd-level spells: call lightning^D^ (DC 22), cure serious wounds (DC 22, 2), invisibility purge, magic circle against good, water breathing
+2nd-level spells: darkness, death knell (DC 21), gust of wind^D^ (DC 21), shatter (2), spiritual weapon
+1st-level spells: cause fear (DC 20), command (DC 20, 2), divine favor, entropic shield, obscuring mist, shield of faith, true strike^D^
 Cantrips: bleed (DC 19), detect magic, guidance, virtue
 Domains: [Catastrophe](ref/domain/destruction), [Storms](ref/domain/weather)
 :::

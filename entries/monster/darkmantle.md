@@ -22,7 +22,7 @@ hp = "15~2d10+4"
 fortitude = "+5"
 reflex = "+5"
 will = "+0"
-melee = "slam +3 (1d4 plus grab)"
+melee = "slam +3 (1d4+4 plus grab)"
 special_attacks = "constrict (1d4+4)~grab (any size)"
 abilities = ["11", "15", "14", "2", "11", "10"]
 +++
@@ -59,7 +59,7 @@ Will: +0
 ::: statblock
 Speed: 20 ft., fly 30 ft. (poor)
 Spec Att: constrict (1d4+4), grab (any size)
-Melee: slam +3 (1d4 plus grab)
+Melee: slam +3 (1d4+4 plus grab)
 :::
 
 ::: statblock

@@ -72,7 +72,7 @@ Spec Att: earth mastery, metalmorph, stone curse
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 9
-At will: meld into stone, plane shift, willing targets to elemental planes, Astral Plane, or Material Plane only, soften earth and stone, stone shape, veil, self only
+At will: meld into stone, plane shift (willing targets to elemental planes, Astral Plane, or Material Plane only), soften earth and stone, stone shape, veil (self only)
 Per day: 3/day: quickened glitterdust (DC 14), stoneskin, rusting grasp, stone tell, wall of stone\
 1/day: transmute mud to rock, transmute rock to mud
 :::
@@ -84,7 +84,7 @@ Ability scores: Str 20, Dex 13, Con 19, Int 14, Wis 14, Cha 15
 Base attack bonus: +9
 Combat maneuver bonus: +15
 Combat maneuver defense: 26
-Feats: Combat Casting, Greater Bull Rush, Improved Bull Rush, Improved Initiative^B^, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (glitterdust)
+Feats: Combat Casting, Greater Bull Rush, Improved Bull Rush, Improved Initiative^B^, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (glitterdust)
 Skills: Appraise +14, Bluff +14, Climb +25, Craft (gemcutting) +14, Knowledge (engineering) +14, Perception +14, Sense Motive +14, Spellcraft +14
 Languages: Aquan, Auran, Common, Ignan, Terran; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: stone glide
@@ -99,7 +99,7 @@ Bonus feat.
 ::: statblock
 Environment: any ([Plane of Earth](ref/rule/plane-of-earth))
 Organization: solitary, pair, company (3-6), or band (7-12)
-Treasure: Standard (mwk scimitar); other treasure
+Treasure: Standard (mwk scimitar, other treasure)
 :::
 
 ### Special Abilities

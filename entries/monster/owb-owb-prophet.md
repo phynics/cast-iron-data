@@ -89,7 +89,7 @@ Ability scores: Str 22, Dex 23, Con 22, Int 17, Wis 18, Cha 21
 Base attack bonus: +16
 Combat maneuver bonus: +23
 Combat maneuver defense: 40
-Feats: Combat Reflexes, Dodge, Flyby Attack, Improved Initiative, Iron Will, Point-Blank Shot, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (shadow step), Vital Strike
+Feats: Combat Reflexes, Dodge, Flyby Attack, Improved Initiative, Iron Will, Point-Blank Shot, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (shadow step), Vital Strike
 Skills: Bluff +24, Diplomacy +16, Fly +23, Intimidate +24, Knowledge (planes, religion) +22, Perception +23, Sense Motive +23, Spellcraft +22, Stealth +21
 Languages: Aklo, Common, Dark Folk, Undercommon (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: deific, Forsaken patron (Husk)

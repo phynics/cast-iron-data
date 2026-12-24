@@ -78,7 +78,7 @@ Per day: 1/day: blur, dominate person (DC 18), major image (DC 16), mass suggest
 title = "Prepared Spells"
 Caster level: 9
 Concentration: +14
-3rd-level spells: dispel magic, displacement, vampiric touch, 2
+3rd-level spells: dispel magic, displacement, vampiric touch (2)
 2nd-level spells: acid arrow, defensive shock, frigid touch, invisibility, web (DC 17)
 1st-level spells: burning hands (DC 16), chill touch (DC 16), corrosive touch, magic missile, ray of enfeeblement (DC 16), shocking grasp
 Cantrips: arcane mark, detect magic, mage hand, prestidigitation (DC 15), read magic

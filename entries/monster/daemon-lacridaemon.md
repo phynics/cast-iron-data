@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 4
 Concentration: +5
 Constant: detect good, detect magic, pass without trace
-Per day: 3/day: overwhelming grief (DC 15), teleport, self plus 50 lbs. of objects only\
+Per day: 3/day: overwhelming grief (DC 15), teleport (self plus 50 lbs. of objects only)\
 1/day: hold person (DC 14), invisibility, snare, summon (level 3, 1 lacridaemon 50%)
 :::
 

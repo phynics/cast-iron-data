@@ -76,8 +76,8 @@ Ranged: 2 eldritch blasts +25 touch (4d6 plus special)
 title = "Spell-Like Abilities"
 Caster level: 17
 Concentration: +25
-Constant: arcane sight, 120 ft., protection from chaos/evil/good/law
-At will: clairaudience/clairvoyance, greater teleport, self plus 50 lbs. of objects only
+Constant: arcane sight, protection from chaos/evil/good/law
+At will: clairaudience/clairvoyance, greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: cloudkill (DC 23), cure critical wounds, lightning bolt (DC 21), telekinesis (DC 23)\
 1/day: harm (DC 24), heal, limited wish (DC 25), plane shift (DC 25)
 :::

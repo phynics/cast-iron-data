@@ -71,7 +71,7 @@ Spec Att: astral recoil
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +1
-Per day: 3/day: floating disk, see below, shield, spiritual weapon
+Per day: 3/day: floating disk (see below), shield, spiritual weapon
 :::
 
 ### Statistics
@@ -92,7 +92,7 @@ Special qualities: disk rider, sense rift
 ::: statblock
 Environment: any ([Astral Plane](ref/rule/astral-plane))
 Organization: solitary, pair, hunting party (3-6), warband (7-22)
-Treasure: Standard (mwk longbow, mwk trident); other treasure
+Treasure: Standard (mwk longbow, mwk trident, other treasure)
 :::
 
 ### Special Abilities

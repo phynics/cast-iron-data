@@ -164,7 +164,7 @@ Bonewrought willows live for multiple centuries. Older willows are distinguishab
 specimens by the yellowing bones in the branches, although the bones at the tips of branches remain
 in the best condition regardless of the willow's age.
 
-### Habitat
+### Habitat & Society
 
 Bonewrought willows primarily grow in the Boneyard, where they protect souls awaiting a final planar
 assignment. Many psychopomps cultivate these willows as a hobby or as a way to free up their time to

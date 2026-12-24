@@ -148,7 +148,7 @@ poor choices: faced with choosing between attacking a truly dangerous foe or usi
 magic against a nearby duck, most yamabushi tengus make the choice to kill the duck, even if such an
 act might compromise their position to their actual enemy.
 
-### Habitat
+### Habitat & Society
 
 Yamabushi tengus are driven by greed, particularly for shiny treasures like coins, jewels, gems, and
 polished weapons. Many extend this obsession to clothing (favoring brightly colored silks) and armor

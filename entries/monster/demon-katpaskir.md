@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +26
 Constant: freedom of movement, see invisibility
-At will: blink, dimension door, dimensional anchor, greater teleport, self plus 50 lbs. of objects only, plane shift (DC 23)
+At will: blink, dimension door, dimensional anchor, greater teleport (self plus 50 lbs. of objects only), plane shift (DC 23)
 Per day: 3/day: banishment (DC 23), empowered disintegrate (DC 22), maze\
 1/day: gate, summon (level 7, 1d4 fiendish army ant swarms 50%), summon monster IX
 :::
@@ -88,7 +88,7 @@ Ability scores: Str 31, Dex 20, Con 28, Int 17, Wis 21, Cha 22
 Base attack bonus: +21
 Combat maneuver bonus: +31 (+35 sunder)
 Combat maneuver defense: 46 (48 vs. sunder)
-Feats: Dimensional Agility, Dimensional Assault, Dimensional Dervish, Dimensional Maneuvers, Dimensional Savant, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (disintegrate), Greater Sunder, Improved Critical (claw), Improved Initiative, Improved Sunder, Power Attack
+Feats: Dimensional Agility, Dimensional Assault, Dimensional Dervish, Dimensional Maneuvers, Dimensional Savant, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (disintegrate), Greater Sunder, Improved Critical (claw), Improved Initiative, Improved Sunder, Power Attack
 Skills: Bluff +30, Disable Device +29, Fly +29, Knowledge (arcana) +27, Knowledge (planes) +31, Perception +37, Sense Motive +29, Spellcraft +27, Use Magic Device +30
 Racial Modifiers: +4 Knowledge (planes), +8 Perception
 Languages: Abyssal, Aklo, Celestial, Common; [telepathy](ref/umr/telepathy) 100 ft.
@@ -175,7 +175,7 @@ Some of Deskari's most fervent and influential worshipers are known to have beco
 afterlife, earning the powers of cataclysm and madness they so desperately sought while still
 mortal.
 
-### Habitat
+### Habitat & Society
 
 Except in unique circumstances that align with their goals, katpaskirs rarely interact with humanoid
 cultists of Deskari. In part, this is because their power makes them nigh uncontrollable even for

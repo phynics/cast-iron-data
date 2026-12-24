@@ -82,7 +82,7 @@ Ability scores: Str 24, Dex 13, Con 22, Int 10, Wis 17, Cha 21
 Base attack bonus: +14
 Combat maneuver bonus: +22 (+26 grapple)
 Combat maneuver defense: 33 (can't be tripped)
-Feats: Alertness, Cleave, Deceitful, Great Cleave, Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (glitterdust), Vital Strike
+Feats: Alertness, Cleave, Deceitful, Great Cleave, Improved Initiative, Iron Will, Lightning Reflexes, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (glitterdust), Vital Strike
 Skills: Bluff +16, Disguise +9, Knowledge (nature) +9, Perception +17, Sense Motive +14
 Languages: Aklo, Common, Elven, Sylvan
 :::

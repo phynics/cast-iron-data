@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +29
 Constant: cloak of chaos (DC 27), detect law, true seeing
-At will: confusion (DC 23), greater dispel magic, greater teleport, self plus 50 lbs. of objects only, major creation, plane shift (DC 26), telekinesis (DC 34)
+At will: confusion (DC 23), greater dispel magic, greater teleport (self plus 50 lbs. of objects only), major creation, plane shift (DC 26), telekinesis (DC 34)
 Per day: 3/day: quickened confusion (DC 23), quickened disintegrate (DC 25), prismatic spray (DC 26), reshape reality (DC 26), quickened telekinesis (DC 24), word of chaos (DC 26)\
 1/day: heal, implosion (DC 28), mage's disjunction, prismatic sphere (DC 28)
 Per year: miracle
@@ -87,7 +87,7 @@ Ability scores: Str 29, Dex 31, Con 28, Int 24, Wis 27, Cha 28
 Base attack bonus: +25
 Combat maneuver bonus: +34
 Combat maneuver defense: 58 (can't be tripped)
-Feats: Combat Expertise, Combat Reflexes, Flyby Attack, Greater Vital Strike, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (confusion, disintegrate, telekinesis), Vital Strike
+Feats: Combat Expertise, Combat Reflexes, Flyby Attack, Greater Vital Strike, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (confusion, disintegrate, telekinesis), Vital Strike
 Skills: Acrobatics +38, Bluff +37, Diplomacy +37, Fly +46, Knowledge (arcana, planes) +35, Knowledge (history, religion) +32, Perception +36, Sense Motive +36, Spellcraft +35, Stealth +38, Swim +42
 Languages: Abyssal, Protean; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) ([shapechange](ref/spell/shapechange))

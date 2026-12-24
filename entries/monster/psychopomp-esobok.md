@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 4
 Concentration: +6
 Constant: detect undead
-Per day: 3/day: invisibility, self only
+Per day: 3/day: invisibility (self only)
 :::
 
 ### Statistics

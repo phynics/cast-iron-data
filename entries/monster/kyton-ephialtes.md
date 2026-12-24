@@ -76,7 +76,7 @@ Spec Att: breath weapon (50-ft. cone, 2d8+8 piercing damage plus [grab](ref/umr/
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 16
-At will: blur, self only, dimensional anchor
+At will: blur (self only), dimensional anchor
 Per day: 3/day: deeper darkness, shadow walk (DC 19), silence (DC 15)\
 1/day: discern location
 :::

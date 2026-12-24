@@ -73,8 +73,8 @@ Spec Att: hatred, studied combat (+2, 2 rounds), studied strike +1d6
 title = "Spellcasting"
 Caster level: 4
 Concentration: +6
-2nd-level spells: detect thoughts, DC 14, invisibility
-1st-level spells: disguise self, expeditious retreat, keen senses, DC 13, shield
+2nd-level spells: detect thoughts (DC 14), invisibility
+1st-level spells: disguise self, expeditious retreat, keen senses (DC 13), shield
 :::
 
 ### Statistics

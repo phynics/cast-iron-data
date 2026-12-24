@@ -159,7 +159,7 @@ creation appears most often in stories told to children to keep them from wander
 forest and eating suspicious mushrooms-few truly subscribe to the notion that the denizens of Hell
 have a hand in bringing the evil fungi to life.
 
-### Habitat
+### Habitat & Society
 
 A giant devil's tooth is almost always a solitary predator, and while seeing a group of mundane
 devil's tooth fungi is rarely considered a good omen, it is not necessarily a guarantee that a

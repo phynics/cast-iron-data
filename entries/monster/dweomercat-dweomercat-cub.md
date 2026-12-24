@@ -68,7 +68,7 @@ Spec Att: dweomer leap, pounce, rake (2 claws +6, 1d2-1)
 title = "Spell-Like Abilities"
 Caster level: 4
 Constant: detect magic
-Per week: dimension door, self only
+Per week: dimension door (self only)
 :::
 
 ### Statistics

@@ -80,7 +80,7 @@ title = "Spell-Like Abilities"
 Caster level: 17
 Concentration: +24
 Constant: detect law, tongues
-At will: chaos hammer (DC 21), greater dispel magic, greater teleport, self plus 50 lbs. of objects only, major creation, move earth, shatter (DC 19)
+At will: chaos hammer (DC 21), greater dispel magic, greater teleport (self plus 50 lbs. of objects only), major creation, move earth, shatter (DC 19)
 Per day: 3/day: quickened confusion (DC 21), dispel law (DC 22), empowered chaos hammer (DC 21), polymorph any object (DC 25)\
 1/day: disintegrate (DC 23), prismatic spray (DC 24), prismatic sphere (DC 26), reshape reality
 :::
@@ -92,7 +92,7 @@ Ability scores: Str 29, Dex 21, Con 24, Int 20, Wis 25, Cha 24
 Base attack bonus: +23
 Combat maneuver bonus: +33 (+35 bull rush, +37 grapple)
 Combat maneuver defense: 48 (can't be tripped)
-Feats: Combat Expertise, Combat Reflexes, Empower [Spell-like Ability](ref/umr/spell-like-abilities) (chaos hammer), Great Fortitude, Improved Bull Rush, Improved Vital Strike, Iron Will, Lightning Reflexes, Multiattack, Power Attack, Quicken Spell-like Ability (confusion), Vital Strike
+Feats: Combat Expertise, Combat Reflexes, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (chaos hammer), Great Fortitude, Improved Bull Rush, Improved Vital Strike, Iron Will, Lightning Reflexes, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (confusion), Vital Strike
 Skills: Acrobatics +31, Bluff +33, Diplomacy +33, Fly +11, Intimidate +33, Knowledge (arcana, planes) +31, Knowledge (any two) +28, Perception +33, Stealth +27, Swim +40
 Languages: Abyssal, Protean; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) ([greater polymorph](ref/spell/polymorph-greater))

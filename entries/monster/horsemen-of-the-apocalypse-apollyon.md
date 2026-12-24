@@ -77,7 +77,7 @@ Caster level: 29
 Concentration: +40
 Constant: detect good, freedom of movement, true seeing, unholy aura (DC 29)
 At will: astral projection, blasphemy^M^ (DC 28), creeping doom (DC 28), desecrate^M^, contagion^M^ (DC 24), greater dispel magic, greater teleport, shapechange, telekinesis^M^ (DC 26), unhallow, unholy blight^M^ (DC 25)
-Per day: 3/day: quickened epidemic (DC 27), soul bind (DC 30), summon daemon\
+Per day: 3/day: quickened epidemic (DC 27), quickened plague storm (DC 27), soul bind (DC 30), summon daemon\
 1/day: cursed earth (DC 30), time stop^M^, wish^M^
 :::
 
@@ -92,10 +92,10 @@ Ability scores: Str 42, Dex 27, Con 40, Int 31, Wis 32, Cha 33
 Base attack bonus: +35
 Combat maneuver bonus: +51
 Combat maneuver defense: 86
-Feats: Combat Expertise, Combat Reflexes, Critical Focus, Deadly Aim, Dodge, Flyby Attack, Improved Critical (scythe), Improved Initiative, Mobility, Mounted Archery, Mounted Combat, Point-Blank Shot, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (epidemic, plague storm), Ride-By Attack, Sickening Critical, Spirited Charge
+Feats: Combat Expertise, Combat Reflexes, Critical Focus, Deadly Aim, Dodge, Flyby Attack, Improved Critical (scythe), Improved Initiative, Mobility, Mounted Archery, Mounted Combat, Point-Blank Shot, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (epidemic, plague storm), Ride-By Attack, Sickening Critical, Spirited Charge
 Skills: Acrobatics +43, Bluff +49, Diplomacy +46, Fly +50, Intimidate +49, Knowledge (arcana, engineering, history, religion) +45, Knowledge (planes) +48, Perception +49, Ride +46, Sense Motive +49, Spellcraft +48, Stealth +46, Use Magic Device +49
 Languages: Abyssal, Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 300 ft.
-Special qualities: Horseman traits
+Special qualities: [Horseman traits](ref/umr/horseman-traits)
 Faith: Apollyon
 :::
 
@@ -104,7 +104,7 @@ Faith: Apollyon
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary or mounted (Apollyon and the White Horse)
-Treasure: Triple (Usher of the Black Rain); other treasure
+Treasure: Triple (Usher of the Black Rain, other treasure)
 :::
 
 ### Special Abilities

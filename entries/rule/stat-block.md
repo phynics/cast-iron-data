@@ -95,7 +95,7 @@ cases, the creature's ability score modifiers are listed at the end of its descr
 **Base Atk/CMB/CMD:** These values give the creature's base attack, its Combat Maneuver Bonus, and
 its Combat Maneuver Defense score.
 
-**Feats:** The creature's feats are listed here. A bonus feat is indicated with a footnote.
+**Feats:** The creature's feats are listed here. A bonus feat is indicated with a superscript "B."
 
 **Skills:** The creature's skills are listed here. Racial modifiers to skills are indicated at the
 end of this entry.

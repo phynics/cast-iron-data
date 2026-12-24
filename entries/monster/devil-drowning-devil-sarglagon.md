@@ -79,7 +79,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +16
 Constant: see invisibility, water breathing
-At will: control water, curse water, discern lies, greater teleport, self plus 50 lbs. of objects only, hydraulic push
+At will: control water, curse water, discern lies, greater teleport (self plus 50 lbs. of objects only), hydraulic push
 Per day: 3/day: hydraulic torrent, poison (DC 18), protection from good\
 1/day: freedom of movement, summon (level 4, 1 drowning devil 35%)
 :::

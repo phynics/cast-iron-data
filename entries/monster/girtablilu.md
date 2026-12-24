@@ -70,7 +70,7 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +10
-Per day: 1/day: summon nature's ally V, 1d3 giant scorpions
+Per day: 1/day: summon nature's ally V (1d3 giant scorpions)
 :::
 
 ### Statistics

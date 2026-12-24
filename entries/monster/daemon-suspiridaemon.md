@@ -79,7 +79,7 @@ Spec Att: concussive gasp, constrict (1d6+7), strangle, suffocate, tongue
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +12
-At will: death knell (DC 15), ghoul touch (DC 15), greater teleport, self plus 50 lbs. of objects only, ray of enfeeblement (DC 14)
+At will: death knell (DC 15), ghoul touch (DC 15), greater teleport (self plus 50 lbs. of objects only), ray of enfeeblement (DC 14)
 Per day: 3/day: stinking cloud (DC 16), vampiric touch\
 1/day: cloudkill (DC 18), summon (level 4, 1d3 [lacridaemons](ref/monster/daemon-lacridaemon) 35%)
 :::

@@ -115,7 +115,7 @@ have resulted in a long relationship with the humanoids on Triaxus. Wollipeds li
 years, mating and giving birth every 11 months, and can be ridden until the final month of
 pregnancy.
 
-### Habitat
+### Habitat & Society
 
 Wollipeds are social animals, grouping together into herds for protection. When threatened,
 wollipeds gather in a tight cluster with the young animals kept in the very center of the herd.

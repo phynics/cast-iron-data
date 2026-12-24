@@ -42,8 +42,6 @@ function. Cybertech typically augments a character's abilities and statistics.
 **Technological Gear:** This catch-all category includes a wide range of devices, from relatively
 minor gizmos like zipsticks to technological wonders like clonepods.
 
-Technological items can be found here under the **Technological Equipment** section.
-
 ::: entry-link
 target = "ref/rule/tech-weapons"
 title = "Tech Weapons"

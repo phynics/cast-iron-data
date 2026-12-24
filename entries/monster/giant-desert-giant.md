@@ -89,7 +89,7 @@ Special qualities: sandwalking
 ::: statblock
 Environment: warm desert
 Organization: solitary, gang (2-4), band (5-8), raiding party (9-12 plus 1 fighter of 1st-3rd level), or tribe (10-30 plus 35% noncombatants, 1-3 clerics of 2nd-4th level, 2-4 fighters of 1st-3rd level, and 1 fighter sheik of 4th-6th level, 50% chance of 10-20 human slaves)
-Treasure: Standard (2 mwk scimitars, leather armor); other treasure
+Treasure: Standard (2 mwk scimitars, leather armor, other treasure)
 :::
 
 ### Special Abilities

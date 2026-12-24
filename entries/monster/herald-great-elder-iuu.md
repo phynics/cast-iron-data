@@ -163,7 +163,7 @@ share another song or teach another student about the traditional ways of giantk
 
 **Family:** [Herald](ref/family/herald)
 
-### Habitat
+### Habitat & Society
 
 Great Elder Iuu spends decades at a time in a catatonic slumber deep within Minderhal's realm, and
 nearly as much time crafting weapons for the god's other servitors and building architecture for the

@@ -12,7 +12,7 @@ publication = "bestiary-4"
 page = "213"
 [[sources]]
 publication = "pathfinder-47-ashes-at-dawn"
-page = "84"
+page = "84-85"
 
 [fields]
 kind = "creature"

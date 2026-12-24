@@ -86,7 +86,7 @@ Per day: 3/day: invisibility, produce flame, unholy blight (DC 19)\
 ::: statblock
 Ability scores: Str 22, Dex 19, Con -, Int 14, Wis 9, Cha 21
 Base attack bonus: +9
-Combat maneuver bonus: +15
+Combat maneuver bonus: +17
 Combat maneuver defense: 34
 Feats: Combat Casting, Improved Initiative, Improved Iron Will, Iron Will, Power Attack, Skill Focus (Perception)
 Skills: Bluff +17, Intimidate +20, Knowledge (planes) +14, Knowledge (religion) +17, Perception +20, Sense Motive +14
@@ -99,7 +99,7 @@ Special qualities: cabal, herecite domains (Fire, Trickery), profane insight, un
 ::: statblock
 Environment: any
 Organization: solitary or cabal (2-5)
-Treasure: Double (+2 heavy mace); other treasure
+Treasure: Double (+2 heavy mace, other treasure)
 :::
 
 ### Special Abilities
@@ -186,7 +186,7 @@ Herecites never take levels in cleric, for the ritual of their creation results 
 awareness and an inability to profess such powerful faith in a deity ever again. Those who do train
 after their creation typically become sorcerers or witches.
 
-### Habitat
+### Habitat & Society
 
 Herecites, once created, typically remain as guardians by the temple responsible for their forced
 conversion. In some cases, a lone herecite may wander from the site of its creation, especially if

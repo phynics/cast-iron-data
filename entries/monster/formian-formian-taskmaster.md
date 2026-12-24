@@ -69,7 +69,7 @@ Spec Att: poison
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +14
-Per day: 3/day: detect thoughts (DC 16), sending, to the hive queen only
+Per day: 3/day: detect thoughts (DC 16), sending (to the hive queen only)
 :::
 
 ::: statblock
@@ -92,7 +92,7 @@ Combat maneuver defense: 26 (30 vs. trip)
 Feats: Combat Casting, Point-Blank Shot, Quick Draw, Rapid Shot, Spell Focus (enchantment)
 Skills: Appraise +6, Bluff +9, Climb +11, Craft (armor) +9, Diplomacy +14, Perception +16 (+20 with hive mind), Sense Motive +8, Spellcraft +6
 Languages: Common; [telepathy](ref/umr/telepathy) 120 ft.
-Special qualities: formian traits, mental motivator (20 rounds/day)
+Special qualities: [formian traits](ref/umr/formian-traits), mental motivator (20 rounds/day)
 :::
 
 ### Ecology
@@ -100,7 +100,7 @@ Special qualities: formian traits, mental motivator (20 rounds/day)
 ::: statblock
 Environment: warm or temperate land or underground
 Organization: solitary, work crew (1 plus 6-12 [workers](ref/monster/formian-formian-worker)), band (1 plus 3-15 workers and 5-8 [warriors](ref/monster/formian-formian-warrior)), embassy (2-6)
-Treasure: Standard (10 dart); other treasure
+Treasure: Standard (10 darts, other treasure)
 :::
 
 ### Special Abilities

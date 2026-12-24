@@ -172,7 +172,7 @@ as an additional material component while casting any damage-dealing spell with 
 in this case, the spell gains the benefits of the [Maximize Spell](ref/feat/maximize-spell)
 metamagic feat, and the spell uses up a spell slot 3 levels higher than the spell's actual level.
 
-### Habitat
+### Habitat & Society
 
 A tletli appears only as a last resort, when a particular settlement or area has become filled with
 irredeemably evil individuals. Ghost towns overrun with undead, blighted forests plagued by evil

@@ -168,7 +168,7 @@ Whether it was created through magical experimentation or intentional breeding i
 remains an open question whether the first pixie circles escaped to the outside world of their own
 accord or through deliberate release.
 
-### Habitat
+### Habitat & Society
 
 Pixie circles grow in nearly any environment, from snowy taiga to humid jungles, so long as there
 are suitable creatures in the area to serve as prey. The plant is rare in sandy deserts and other

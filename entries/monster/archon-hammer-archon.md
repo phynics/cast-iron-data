@@ -100,7 +100,7 @@ Special qualities: immovable object
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or squad (3-6)
-Treasure: Double (+2 full plate, +4 impact lucerne hammer); other treasure
+Treasure: Double (+2 full plate, +4 impact lucerne hammer, other treasure)
 :::
 
 ### Special Abilities
@@ -158,7 +158,7 @@ army with too many generals and not enough soldiers is no kind of fighting force
 
 **Family:** [Archon](ref/family/archon)
 
-### Habitat
+### Habitat & Society
 
 Hammer archons spend the majority of their time on the fields of battle, whether assaulting an
 outpost of [Hell](ref/rule/hell) or clashing with legions of daemons over a nexus of power on the

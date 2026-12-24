@@ -138,7 +138,7 @@ arcane crafter. Instead, many of them believe the inspiration for its creation w
 ancient gods themselves. The design for golems has changed little from their initial creation in the
 First Age, and most variations only came along during the end of the Second Age.
 
-### Habitat
+### Habitat & Society
 
 As mindless constructs, panthereons have no society or culture of their own. Scholars closely
 associate panthereons with the societal norms of Osirion during the period when the creatures were

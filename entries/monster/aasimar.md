@@ -106,7 +106,7 @@ Languages: Celestial, Common, Draconic
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or team (3-6)
-Treasure: NPC gear (scale mail, heavy mace, light crossbow with 10 bolts); other treasure
+Treasure: NPC gear (scale mail, heavy mace, light crossbow with 10 bolts, other treasure)
 :::
 
 ### Description

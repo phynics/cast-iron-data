@@ -80,7 +80,7 @@ Languages: Undercommon (can't speak), Vegepygmy (can't speak)
 ::: statblock
 Environment: any underground
 Organization: solitary, gang (2-6), or tribe (7-30 plus 1 chieftain)
-Treasure: Standard (longspear); other treasure
+Treasure: Standard (longspear, other treasure)
 :::
 
 ### Description

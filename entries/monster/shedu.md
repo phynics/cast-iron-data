@@ -84,7 +84,7 @@ Ability scores: Str 24, Dex 13, Con 20, Int 19, Wis 22, Cha 19
 Base attack bonus: +11
 Combat maneuver bonus: +19 (+23 bull rush)
 Combat maneuver defense: 36 (38 vs. bull rush, 40 vs. trip)
-Feats: Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (cure moderate wounds), Greater Bull Rush, Improved Bull Rush, Improved Critical (gore), Iron Will, Power Attack
+Feats: [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (cure moderate wounds), Greater Bull Rush, Improved Bull Rush, Improved Critical (gore), Iron Will, Power Attack
 Skills: Diplomacy +15, Fly +17, Knowledge (planes) +15, Knowledge (religion) +15, Perception +20, Sense Motive +17
 Languages: Auran, Celestial, Common; [telepathy](ref/umr/telepathy) 100 ft.
 :::

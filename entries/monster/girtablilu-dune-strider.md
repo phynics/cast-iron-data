@@ -72,7 +72,7 @@ Spec Att: combat style (archery), constrict (1d6+5), favored enemy (humans +2), 
 title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +12
-Per day: 1/day: summon nature's ally V, 1d3 giant scorpions
+Per day: 1/day: summon nature's ally V (1d3 giant scorpions)
 :::
 
 ### Statistics

@@ -150,7 +150,7 @@ the quarry can marshal the last of its strength to defend itself, the faceless w
 helpless with a resonant song. When the faceless whale is not in combat, it uses this sonic attack
 to break through rock and gain access to new hunting grounds within Orv and beyond.
 
-### Habitat
+### Habitat & Society
 
 Faceless whales typically hunt and swim alone, except when prey is abundant. When hunting is
 favorable, faceless whales organize into pods led by the oldest (and typically largest) female. Pods

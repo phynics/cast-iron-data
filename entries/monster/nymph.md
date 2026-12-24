@@ -99,7 +99,7 @@ Special qualities: inspiration, unearthly grace, [wild empathy](ref/ability/wild
 ::: statblock
 Environment: temperate forest
 Organization: solitary
-Treasure: Standard (dagger); other treasure
+Treasure: Standard (dagger, other treasure)
 :::
 
 ### Special Abilities

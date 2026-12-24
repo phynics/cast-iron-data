@@ -91,7 +91,7 @@ Special qualities: booming voice
 ::: statblock
 Environment: warm forests and mountains
 Organization: solitary, pair, troop (3-5), or tribe (8-48)
-Treasure: Standard (mwk falchion, 4 javelins); other treasure
+Treasure: Standard (mwk falchion, 4 javelins, other treasure)
 :::
 
 ### Special Abilities

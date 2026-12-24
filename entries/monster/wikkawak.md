@@ -91,7 +91,7 @@ Special qualities: thuggery, trackless step
 ::: statblock
 Environment: cold mountains
 Organization: solitary, pair, gang (3-6), or warband (7-12 plus 3 warriors of 1st level and 1 chieftain of 3rd-5th level)
-Treasure: NPC gear (mwk studded leather armor, battleaxe, 3 javelins); other treasure
+Treasure: NPC gear (mwk studded leather armor, battleaxe, 3 javelins, other treasure)
 :::
 
 ### Special Abilities

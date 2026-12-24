@@ -96,7 +96,7 @@ Special qualities: bloody bones mastery, hidden terror
 ::: statblock
 Environment: any land
 Organization: solitary or terror (1 rawhead plus 3-6 bloody bones)
-Treasure: Double (+2 leather armor); other treasure
+Treasure: Double (+2 leather armor, other treasure)
 :::
 
 ### Special Abilities

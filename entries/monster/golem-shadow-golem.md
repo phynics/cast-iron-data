@@ -167,7 +167,7 @@ from the powerful empire.
 
 **Family:** [Golem](ref/family/golem)
 
-### Habitat
+### Habitat & Society
 
 Because of the difficulty of their creation and the aura of mysticism and mystery that their
 creators prefer to preserve around them, shadow golems are generally used to guard secret

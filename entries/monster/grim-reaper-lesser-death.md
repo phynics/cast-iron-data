@@ -92,7 +92,7 @@ Languages: Celestial, Common, Infernal
 ::: statblock
 Environment: any
 Organization: solitary or murder (2-4)
-Treasure: Standard (+2 keen scythe); other treasure
+Treasure: Standard (+2 keen scythe, other treasure)
 :::
 
 ### Special Abilities

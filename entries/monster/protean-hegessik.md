@@ -80,8 +80,8 @@ title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +21
 Constant: detect law
-At will: confusion (DC 20), greater dispel magic, greater teleport, self plus 50 lbs. of objects only, slow (DC 19)
-Per day: 3/day: baleful polymorph (DC 21), chaos hammer (DC 20), quickened displacement\
+At will: confusion (DC 20), greater dispel magic, greater teleport (self plus 50 lbs. of objects only), slow (DC 19)
+Per day: 3/day: baleful polymorph (DC 21), chaos hammer (DC 20), quickened displacement, quickened mirror image\
 1/day: plane shift (DC 23), polymorph any object (DC 24)
 :::
 
@@ -92,7 +92,7 @@ Ability scores: Str 32, Dex 23, Con 25, Int 18, Wis 22, Cha 23
 Base attack bonus: +17
 Combat maneuver bonus: +29
 Combat maneuver defense: 45
-Feats: Combat Reflexes, Critical Focus, Improved Critical (bite), Improved Initiative, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (displacement, mirror image), Staggering Critical
+Feats: Combat Reflexes, Critical Focus, Improved Critical (bite), Improved Initiative, Lightning Reflexes, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (displacement, mirror image), Staggering Critical
 Skills: Acrobatics +26, Bluff +26, Diplomacy +26, Fly +24, Knowledge (arcana, planes) +24, Perception +26, Sense Motive +26, Spellcraft +24, Swim +36
 Languages: Abyssal, Protean; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) ([greater polymorph](ref/spell/polymorph-greater))

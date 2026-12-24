@@ -175,7 +175,7 @@ half-celestials.
 
 **Family:** [Agathion](ref/family/agathion)
 
-### Habitat
+### Habitat & Society
 
 Chelonidals guard the peaceable plane of [Nirvana](ref/rule/nirvana). Whether guarding the celestial
 realm's sites or marching in formation along its roads, chelonidals stand ever vigilant to repel

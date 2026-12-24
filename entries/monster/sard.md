@@ -75,7 +75,7 @@ Space: 30
 title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +27
-At will: control weather, lightning bolt (DC 20), tree shape, Colossal tree, transport via plants
+At will: control weather, lightning bolt (DC 20), tree shape (Colossal tree), transport via plants
 Per day: 3/day: chain lightning (DC 23), quickened lightning bolt (DC 20)\
 1/day: storm of vengeance (DC 26), whirlwind (DC 25)
 :::
@@ -87,7 +87,7 @@ Ability scores: Str 42, Dex 27, Con 30, Int 9, Wis 22, Cha 25
 Base attack bonus: +17
 Combat maneuver bonus: +41
 Combat maneuver defense: 59 (67 vs. trip)
-Feats: Awesome Blow, Improved Bull Rush, Improved Critical (slam), Improved Lightning Reflexes, Improved Precise Shot, Improved Sunder, Lightning Reflexes, Point-Blank Shot, Power Attack, Precise Shot, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (lightning bolt), Vital Strike
+Feats: Awesome Blow, Improved Bull Rush, Improved Critical (slam), Improved Lightning Reflexes, Improved Precise Shot, Improved Sunder, Lightning Reflexes, Point-Blank Shot, Power Attack, Precise Shot, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (lightning bolt), Vital Strike
 Skills: Climb +24, Perception +32
 Languages: Aklo, Sylvan
 Special qualities: planar acclimation

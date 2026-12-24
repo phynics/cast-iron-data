@@ -71,7 +71,7 @@ Caster level: 10
 Concentration: +9
 At will: detect poison, light, mage hand, open/close, prestidigitation
 Per day: 3/day: alarm, feather fall, hold portal\
-1/day: disguise self, see below, levitate, =one additional ability based on alignment (see below)
+1/day: disguise self (see below), levitate, one additional ability based on alignment (see below)
 :::
 
 ### Statistics

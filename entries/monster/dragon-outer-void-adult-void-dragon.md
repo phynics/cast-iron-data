@@ -81,7 +81,7 @@ Concentration: +12
 3rd-level spells: 5/day: dispel magic, lightning bolt (DC 18)
 2nd-level spells: 7/day: invisibility, resist energy, touch of idiocy (DC 17)
 1st-level spells: 8/day: alarm, cause fear (DC 17), hypnotism (DC 17), mage armor, obscuring mist
-Cantrips: At will: detect magic, mage hand, read magic, =4 more
+Cantrips: At will: detect magic, mage hand, read magic, 4 more
 :::
 
 ### Statistics

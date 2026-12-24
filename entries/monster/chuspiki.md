@@ -81,7 +81,7 @@ title = "Psychic Magic"
 Caster level: 3
 Concentration: +4
 Power points: 5
-Psychoactive powers: alter winds, 1 PE, DC 12, gust of wind, 2 PE, DC 13, whispering wind, 2 PE
+Psychoactive powers: alter winds (1 PE, DC 12), gust of wind (2 PE, DC 13), whispering wind (2 PE)
 :::
 
 ### Statistics

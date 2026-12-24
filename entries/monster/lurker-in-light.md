@@ -97,7 +97,7 @@ Special qualities: daylight door, [poison use](ref/ability/poison-use), ritual g
 ::: statblock
 Environment: any land (extraplanar)
 Organization: solitary, pair, or gang (3-8)
-Treasure: Standard (dagger); other treasure
+Treasure: Standard (dagger, other treasure)
 :::
 
 ### Special Abilities

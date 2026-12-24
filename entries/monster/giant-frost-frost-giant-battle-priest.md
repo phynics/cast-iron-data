@@ -75,8 +75,8 @@ Spec Att: channel negative energy (5/day, DC 16, 4d6), might of the gods (+8, 8 
 title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +14
-Per day: 9/day: strength surge, +4\
-9/day: battle rage, +4
+Per day: 9/day: strength surge (+4)\
+9/day: battle rage (+4)
 :::
 
 ::: statblock

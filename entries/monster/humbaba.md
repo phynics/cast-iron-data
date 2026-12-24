@@ -95,7 +95,7 @@ Languages: Abyssal, Common, Giant
 ::: statblock
 Environment: any forests
 Organization: solitary
-Treasure: Standard (mwk half-plate, longsword); other treasure
+Treasure: Standard (mwk half-plate, longsword, other treasure)
 :::
 
 ### Special Abilities

@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-18-descent-into-midnight"
-page = "82-83"
+page = "83"
 
 [fields]
 kind = "creature"

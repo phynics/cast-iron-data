@@ -89,7 +89,7 @@ Languages: Draconic
 ::: statblock
 Environment: any underground
 Organization: solitary, pair, clutch (3-6), squad (7-12 plus 1 cleric or druid of 3rd level and 1-2 [monitor lizards](ref/monster/lizard-monitor-lizard)), or band (20-80 plus 20% noncombatants,1 chieftain of 3rd-6th level, 1-3 clerics or druids of 3rd-6th level, and 3-13 monitor lizards)
-Treasure: NPC gear (club, 3 javelins); other treasure
+Treasure: NPC gear (club, 3 javelins, other treasure)
 :::
 
 ### Description

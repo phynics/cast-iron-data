@@ -78,7 +78,7 @@ Caster level: 9
 Concentration: +11
 Constant: detect magic, water walk
 At will: acid arrow, deeper darkness
-Per day: 3/day: control water, greater teleport, self plus 50 lbs. of objects only, summon monster V, Large water elemental only\
+Per day: 3/day: control water, greater teleport (self plus 50 lbs. of objects only), summon monster V (Large water elemental only)\
 1/day: desecrate, summon (level 3, 1 hydrodaemon 50%)
 :::
 

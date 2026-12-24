@@ -174,7 +174,7 @@ grow to about one and a half times their adult size. Then the ooze splits, formi
 creatures that slither into the darkness to feed on rock and mineral deposits until they are big
 enough to make geode traps of their own.
 
-### Habitat
+### Habitat & Society
 
 Glimmerhollows are solitary creatures and have no discernible culture or society. Their method of
 feeding requires them to stay far apart from one another unless food is abundant. Generally, if two

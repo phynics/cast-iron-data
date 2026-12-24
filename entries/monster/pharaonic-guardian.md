@@ -98,7 +98,7 @@ Special qualities: guardian sword and shield
 ::: statblock
 Environment: warm ruins
 Organization: solitary, pair, or patrol (3-6)
-Treasure: Standard (mwk light steel shield, mwk longsword); other treasure
+Treasure: Standard (mwk light steel shield, mwk longsword, other treasure)
 :::
 
 ### Special Abilities

@@ -82,9 +82,9 @@ Per day: 1/day: dancing lights, darkness, faerie fire
 title = "Spellcasting"
 Caster level: 12
 4th-level spells: cure critical wounds, fluid form, greater false life, greater invisibility
-3rd-level spells: countless eyes, displacement, eruptive pustules, DC 18, haste, protection from energy
-2nd-level spells: alchemical allocation, resist energy, 2, see invisibility, touch injection, vomit swarm
-1st-level spells: anticipate peril, DC 16, bomber's eye, negate aroma, polypurpose panacea, DC 16, shield, true strike, 2
+3rd-level spells: countless eyes, displacement, eruptive pustules (DC 18), haste, protection from energy
+2nd-level spells: alchemical allocation, resist energy (2), see invisibility, touch injection, vomit swarm
+1st-level spells: anticipate peril (DC 16), bomber's eye, negate aroma, polypurpose panacea (DC 16), shield, true strike (2)
 :::
 
 ### Tactics

@@ -145,7 +145,7 @@ made use of fleshwarping, but little evidence for this has been found. Records r
 Earthfall mention hollow ones, so the practice of making these bizarre constructs is more than
 10,000 years old, though it has only recently come to light again in Avistan.
 
-### Habitat
+### Habitat & Society
 
 Many hollow ones take on specific aspects of their creators. Some arcane psychologists and
 philosophers have suggested that the inherited aspect is the creator's most overriding emotion or

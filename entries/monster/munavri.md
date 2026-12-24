@@ -104,7 +104,7 @@ Special qualities: advanced object reading, consummate liar (+1)
 ::: statblock
 Environment: any underground
 Organization: solitary, pair, squad (3-7), or crew (10-40)
-Treasure: NPC gear (breastplate, rapier); other treasure
+Treasure: NPC gear (breastplate, rapier, other treasure)
 :::
 
 ### Special Abilities

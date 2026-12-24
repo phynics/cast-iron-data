@@ -74,7 +74,7 @@ title = "Psychic Magic"
 Caster level: 10
 Concentration: +12
 Power points: 12
-Psychoactive powers: aversion, 2 PE, DC 15, emotive block, 3 PE, DC 16, greater oneiric horror, 4 PE, DC 17, mind thrust V, 5 PE, DC 18, paranoia, 2 PE, DC 15, telempathic projection, 1 PE, DC 14
+Psychoactive powers: aversion (2 PE, DC 15), emotive block (3 PE, DC 16), greater oneiric horror (4 PE, DC 17), mind thrust V (5 PE, DC 18), paranoia (2 PE, DC 15), telempathic projection (1 PE, DC 14)
 :::
 
 ### Statistics

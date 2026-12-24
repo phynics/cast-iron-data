@@ -90,10 +90,10 @@ Ability scores: Str 33, Dex 21, Con 32, Int 17, Wis 22, Cha 23
 Base attack bonus: +24
 Combat maneuver bonus: +36
 Combat maneuver defense: 52
-Feats: Blind-Fight, Charge Through, Combat Reflexes, Dodge, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (fire storm), Greater Overrun, Improved Critical (claw), Improved Overrun, Mobility, Power Attack, Quicken Spell-Like Ability (contagious flame), Weapon Focus (claw)
+Feats: Blind-Fight, Charge Through, Combat Reflexes, Dodge, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (fire storm), Greater Overrun, Improved Critical (claw), Improved Overrun, Mobility, Power Attack, Quicken Spell-Like Ability (contagious flame), Weapon Focus (claw)
 Skills: Acrobatics +29, Bluff +20, Diplomacy +20, Fly +26, Intimidate +33, Knowledge (planes) +30, Perception +33, Sense Motive +29, Spellcraft +24, Stealth +25, Survival +27
 Languages: Abyssal, Common, Ignan, Infernal; [telepathy](ref/umr/telepathy) 300 ft.
-Special qualities: daemonic harbinger traits
+Special qualities: [daemonic harbinger traits](ref/umr/daemonic-harbinger-traits)
 :::
 
 ### Ecology
@@ -101,7 +101,7 @@ Special qualities: daemonic harbinger traits
 ::: statblock
 Environment: any (Osirion)
 Organization: solitary
-Treasure: Triple (+5 breastplate); other treasure
+Treasure: Triple (+5 breastplate, other treasure)
 :::
 
 ### Special Abilities

@@ -89,7 +89,7 @@ Ability scores: Str 36, Dex 22, Con 29, Int 11, Wis 24, Cha 29
 Base attack bonus: +20
 Combat maneuver bonus: +35 (+37 bull rush)
 Combat maneuver defense: 51 (53 vs. bull rush, 55 vs. trip)
-Feats: Blind-Fight, Critical Focus, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Lightning Reflexes, Lunge, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities)^B^ (ear-piercing scream), Staggering Critical
+Feats: Blind-Fight, Critical Focus, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Lightning Reflexes, Lunge, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability)^B^ (ear-piercing scream), Staggering Critical
 Skills: Climb +24, Intimidate +30, Knowledge (planes) +20, Knowledge (religion) +20, Perception +30, Sense Motive +30, Stealth +21
 Languages: Celestial, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::
@@ -164,7 +164,7 @@ sometimes fuse the sand it passes through into glassy depressions in the desert 
 desert guides can recognize these signs (called "blaze bowls") and avoid areas in which an ammut
 might be lurking.
 
-### Habitat
+### Habitat & Society
 
 Ammuts are lone predators, and are so rare their social structures (if any) and method of
 reproduction are unknown. No live specimen has ever been caught for observation, because the inner

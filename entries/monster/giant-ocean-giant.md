@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 14
 Concentration: +18
 Constant: freedom of movement
-Per day: 3/day: aqueous orb (DC 17), control winds (DC 19), shout (DC 18), summon nature's ally VII, swimming creatures only, water breathing\
+Per day: 3/day: aqueous orb (DC 17), control winds (DC 19), shout (DC 18), summon nature's ally VII (swimming creatures only), water breathing\
 1/day: vortex (DC 20)
 :::
 
@@ -100,7 +100,7 @@ Bonus feat.
 ::: statblock
 Environment: any oceans
 Organization: solitary, gang (2-5), family (2-5 plus 35% noncombatants and 1 druid or sorcerer of 4th-7th level)
-Treasure: Standard (mwk trident); other treasure
+Treasure: Standard (mwk trident, other treasure)
 :::
 
 ### Special Abilities

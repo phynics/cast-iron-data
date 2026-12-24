@@ -153,7 +153,7 @@ the dry season. When the worm's resting spot is too shallow or a plow digs too d
 disturbing a worm in its hibernation. Though the worms may not be as agile or as hungry during this
 time, they are still dangerous predators.
 
-### Habitat
+### Habitat & Society
 
 Estuarine worms are typically solitary hunters. They reproduce parthenogenetically, and thus have
 little need for contact with others of their kind. Estuarine worms reproduce rarely, but birth large

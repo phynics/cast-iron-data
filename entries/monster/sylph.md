@@ -95,7 +95,7 @@ Special qualities: air affinity, [trapfinding](ref/ability/trapfinding) +1
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or gang (3-6)
-Treasure: NPC gear (leather armor, 2 daggers); other treasure
+Treasure: NPC gear (leather armor, 2 daggers, other treasure)
 :::
 
 ### Special Abilities

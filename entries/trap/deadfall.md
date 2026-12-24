@@ -19,7 +19,7 @@ kind = "none"
 Type: Mechanical
 CR: 5
 XP: 1,600
-Terrain: any forests, jungles, mountains, or swaps
+Terrain: any forests, jungles, mountains, or underground
 Perception: DC 20
 Disable Device: DC 20
 Trigger: location

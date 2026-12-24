@@ -93,7 +93,7 @@ Special qualities: fey bargain
 ::: statblock
 Environment: any underground (Darklands)
 Organization: solitary, pair, or delegation (3-6)
-Treasure: Standard (+1 keen rapier, +1 buckler); other treasure
+Treasure: Standard (+1 keen rapier, +1 buckler, other treasure)
 :::
 
 ### Special Abilities

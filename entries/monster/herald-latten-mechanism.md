@@ -188,7 +188,7 @@ spider that utilizes a tanglefoot bag to catch bugs with tiny bursts of sticky w
 
 **Family:** [Herald](ref/family/herald)
 
-### Habitat
+### Habitat & Society
 
 The herald spends most of its time on Axis mixing with Brigh's other servitors and pursuing its own
 research projects. It enjoys the company of axiomites and inevitables, respecting their

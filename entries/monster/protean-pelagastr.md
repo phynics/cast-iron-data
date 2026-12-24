@@ -77,7 +77,7 @@ title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +14
 Constant: comprehend languages, detect law
-At will: dispel magic, greater teleport, self plus 50 lbs. of objects only, mage hand
+At will: dispel magic, greater teleport (self plus 50 lbs. of objects only), mage hand
 Per day: 3/day: hypnotic pattern (DC 16), pilfering hand\
 1/day: chaos hammer (DC 18)
 :::

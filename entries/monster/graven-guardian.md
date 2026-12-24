@@ -71,7 +71,7 @@ Spec Att: bleed 2, magic weapon, rest eternal
 title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +0
-Per day: 1/day: haste, self only
+Per day: 1/day: haste (self only)
 :::
 
 ### Statistics
@@ -89,7 +89,7 @@ Special qualities: guardian domains (Death, Repose)
 ::: statblock
 Environment: any land
 Organization: solitary, band (2-4), or assembly (5-12)
-Treasure: Incidental (mwk scimitar); other treasure
+Treasure: Incidental (mwk scimitar, other treasure)
 :::
 
 ### Special Abilities

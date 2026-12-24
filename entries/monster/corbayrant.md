@@ -178,7 +178,7 @@ killed several corbayrants, driving the most powerful and cunning survivors deep
 millennia went by, the reclusive beasts became little more than legend, although many still prey
 upon animals and daring travelers who penetrate their remote forest lairs.
 
-### Habitat
+### Habitat & Society
 
 Corbayrants are incredibly rare, and those few that survived into the modern day are crafty and
 careful. Daring monster-hunters occasionally venture into their forests to learn whether rumors of

@@ -144,7 +144,7 @@ learns otherwise - such as if a well-placed arrow manages to overcome its resili
 eagerly into battle. Many hunters have attacked a grisantian lion, believing the creature to be
 disinterested or even skittish, only to have a lucky shot provoke the lion's assault.
 
-### Habitat
+### Habitat & Society
 
 Although the grisantian lions' mythic progenitor inhabits the World's Edge Mountains, the lions have
 spread over much of Taldor and even into neighboring nations. Grisantian lions prefer warmer

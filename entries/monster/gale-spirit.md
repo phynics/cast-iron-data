@@ -143,7 +143,7 @@ existence more bearable. If a gale spirit can still feel any measure of happines
 it is staring at the broken bodies of multiple victims of its whipping winds, waiting for them to
 rise as its spawn.
 
-### Habitat
+### Habitat & Society
 
 Throughout Golarion, there are deadly drops with particularly ominous reputations: bridges that
 cross deep canyons, thin paths atop sheer cliffs, abandoned manors built on mountains, and

@@ -159,7 +159,7 @@ and wander through in search of sustenance. The Elemental Plane of Fire is their
 extraplanar hunting ground, but occasionally pyropiscises are found hunting in Hell. Lengthy
 sojourns into infernal realms sometimes grant pyropiscises fiendish traits.
 
-### Habitat
+### Habitat & Society
 
 Pyropiscises are found across Golarion, almost exclusively in areas of intense volcanic activity.
 They can reach many of the world's active volcanoes by navigating the interconnected series of magma

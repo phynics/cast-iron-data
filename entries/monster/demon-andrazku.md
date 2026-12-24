@@ -73,7 +73,7 @@ Spec Att: bleed 1d4, breath weapon (10-ft. cone, 3d6 cold, Reflex half DC 17, us
 title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +8
-Per day: 3/day: cause fear (DC 13), locate creature, teleport, self plus 50 lbs. of objects only\
+Per day: 3/day: cause fear (DC 13), locate creature, teleport (self plus 50 lbs. of objects only)\
 1/day: righteous might, summon (level 3, 1 andrazku 25%)
 :::
 
@@ -169,7 +169,7 @@ observe intruders.
 
 **Family:** [Demon](ref/family/demon)
 
-### Habitat
+### Habitat & Society
 
 Andrazkus loathe associating with more powerful female demons in any way, and curse under their
 breath at mariliths and similar demons of great stature. Among female demons of similar power, they

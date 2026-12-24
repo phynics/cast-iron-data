@@ -79,7 +79,7 @@ title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +24
 Constant: true seeing, unholy aura (DC 24)
-At will: enervation, greater teleport, self plus worn armor plus 50 additional lbs. of objects only, telekinesis (DC 21)
+At will: enervation, greater teleport (self plus worn armor plus 50 additional lbs. of objects only), telekinesis (DC 21)
 Per day: 3/day: blasphemy (DC 23), quickened enervation, power word stun (DC 24)\
 1/day: earthquake, summon (level 6, 1 marilith 40% or 1d3 nalfeshnees 60%)
 :::
@@ -91,7 +91,7 @@ Ability scores: Str 32, Dex 14, Con 33, Int 18, Wis 21, Cha 23
 Base attack bonus: +18
 Combat maneuver bonus: +31 (+33 bull rush)
 Combat maneuver defense: 47 (49 vs. bull rush)
-Feats: Awesome Blow, Greater Vital Strike, Improved Bull Rush, Improved Iron Will, Improved Vital Strike, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (enervation), Vital Strike
+Feats: Awesome Blow, Greater Vital Strike, Improved Bull Rush, Improved Iron Will, Improved Vital Strike, Iron Will, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (enervation), Vital Strike
 Skills: Bluff +27, Fly +16, Intimidate +27, Knowledge (arcana, planes) +25, Perception +34, Sense Motive +26, Spellcraft +25, Stealth +20, Swim +26
 Racial Modifiers: +8 Perception, +8 Stealth
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
@@ -102,7 +102,7 @@ Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or warband (1 vavakia plus 2-4 [hezrous](ref/monster/demon-hezrou) and 2-8 [vrocks](ref/monster/demon-vrock))
-Treasure: Standard (+2 breastplate, +1 unholy ranseur); other treasure
+Treasure: Standard (+2 breastplate, +1 unholy ranseur, other treasure)
 :::
 
 ### Special Abilities

@@ -68,7 +68,7 @@ Spec Att: colonize victim, paralytic spores
 title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +6
-Per day: 3/day: ethereal jaunt, self only
+Per day: 3/day: ethereal jaunt (self only)
 :::
 
 ### Statistics

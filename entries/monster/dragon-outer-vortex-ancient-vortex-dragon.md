@@ -88,7 +88,7 @@ Concentration: +22
 3rd-level spells: 8/day: dispel magic, haste, nondetection, tongues
 2nd-level spells: 8/day: cat's grace, mirror image, obscure object, resist energy, scorching ray
 1st-level spells: 8/day: feather fall, identify, mage armor, magic missile, true strike
-Cantrips: At will: detect magic, light, message, read magic, =5 more
+Cantrips: At will: detect magic, light, message, read magic, 5 more
 :::
 
 ### Statistics

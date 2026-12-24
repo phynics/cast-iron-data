@@ -73,7 +73,7 @@ Caster level: 5
 Concentration: +6
 Constant: speak with animals
 At will: cause fear (DC 12), detect magic, ray of enfeeblement (DC 12), read magic
-Per day: 3/day: charm animal (DC 12), invisibility, self only\
+Per day: 3/day: charm animal (DC 12), invisibility (self only)\
 1/day: rage, waters of Lamashtu
 :::
 

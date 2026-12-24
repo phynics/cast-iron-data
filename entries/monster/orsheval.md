@@ -76,7 +76,7 @@ Caster level: 6
 Concentration: +6
 At will: light, mage hand
 Per day: 3/day: ant haul, bless, expeditious retreat\
-1/day: dimension door, self and rider only, lesser restoration, zone of truth
+1/day: dimension door (self and rider only), lesser restoration, zone of truth
 :::
 
 ### Statistics

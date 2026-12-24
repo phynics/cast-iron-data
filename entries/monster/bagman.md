@@ -161,7 +161,7 @@ permeate a bagman's cache of humanoid fat that hasn't already been turned into p
 that bagmen spontaneously manifest as a representation of the society's willingness to consume
 itself, such as when the rich and powerful profit at the expense of the poor and meek.
 
-### Habitat
+### Habitat & Society
 
 Bagmen are adept at disguising themselves as humans, and they use this ability to spend prolonged
 periods of time in human settlements. Here, they sell the potions they've produced using the fat of

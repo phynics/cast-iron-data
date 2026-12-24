@@ -71,7 +71,7 @@ Combat maneuver defense: 11 (15 vs. trip)
 Feats: Skill Focus (Profession \[miner\])
 Skills: Climb +5, Knowledge (engineering) +4, Perception +4 (+8 with hive mind), Profession (miner) +7
 Languages: Common, telepathy 60 ft.
-Special qualities: able assistant, formian traits, peerless bearer
+Special qualities: able assistant, [formian traits](ref/umr/formian-traits), peerless bearer
 :::
 
 ### Ecology

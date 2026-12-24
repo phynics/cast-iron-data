@@ -77,7 +77,7 @@ title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +20
 At will: detect thoughts (DC 19)
-Per day: 3/day: crushing despair (DC 21), quickened murderous command (DC 18), quickened oppressive boredom (DC 19)\
+Per day: 3/day: crushing despair (DC 21), quickened murderous command (DC 18), quickened oppressive boredom (DC 19), quickened paranoia (DC 19)\
 1/day: envious urge (DC 23), malicious spite (DC 21), song of discord (DC 22)
 :::
 
@@ -88,7 +88,7 @@ Ability scores: Str -, Dex 13, Con 24, Int 9, Wis 24, Cha 24
 Base attack bonus: +13
 Combat maneuver bonus: +17
 Combat maneuver defense: 29
-Feats: Alertness, Dodge, Improved Initiative, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (murderous command, oppressive boredom, paranoia)
+Feats: Alertness, Dodge, Improved Initiative, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (murderous command, oppressive boredom, paranoia)
 Skills: Fly +19, Knowledge (planes) +15, Perception +27, Sense Motive +27, Stealth +5
 Languages: Auran (can't speak), Common (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 :::
@@ -174,7 +174,7 @@ of living doldrums to believe that loud or discordant music drives them off. In 
 this tactic is more likely to cause the elemental to physically attack the musicians, making it a
 dangerous but effective way to draw the creature into revealing itself.
 
-### Habitat
+### Habitat & Society
 
 Living doldrums are native to the Plane of Air, where hey haunt trade routes, feeding on unwary or
 ignorant travelers until put to flight by more powerful creatures (such as a combined force of

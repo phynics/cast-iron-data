@@ -158,7 +158,7 @@ such a place, wherever it might be. Such concerns are largely academic, though, 
 trappers, and travelers who most often run afoul of the creatures' appetite for warm and intelligent
 flesh.
 
-### Habitat
+### Habitat & Society
 
 The description above applies only to female, as this species displays stark sexual dimorphism. By
 comparison, a male Thrushmoor angler is roughly the size of an adult carp with skin covered in slime

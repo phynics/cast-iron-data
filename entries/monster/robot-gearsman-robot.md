@@ -89,7 +89,7 @@ Special qualities: adaptive learning, charge weapon, nanite repair
 ::: statblock
 Environment: any
 Organization: solitary, pair, or squad (3-12)
-Treasure: Standard (mwk spear); other treasure
+Treasure: Standard (mwk spear, other treasure)
 :::
 
 ### Special Abilities

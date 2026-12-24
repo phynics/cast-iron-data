@@ -74,7 +74,7 @@ Spec Att: energy drain (1 level, DC 36), eruptive arrival, fury of the forsaken
 title = "Spell-Like Abilities"
 Caster level: 28
 Concentration: +38
-Constant: detect good, fire shield, warm shield, freedom of movement, true seeing, unholy aura (DC 28)
+Constant: detect good, fire shield (warm shield), freedom of movement, true seeing, unholy aura (DC 28)
 At will: astral projection, blasphemy^M^ (DC 27), desecrate^M^, greater dispel magic, greater teleport, shapechange, spiritual weapon^M^, telekinesis^M^ (DC 25), unhallow, unholy blight^M^ (DC 24)
 Per day: 3/day: blade barrier^M^ (DC 26), fire storm^M^ (DC 28), incendiary cloud (DC 28), plane shift (DC 27), summon daemon, quickened telekinesis^M^ (DC 25)\
 1/day: meteor swarm^M^ (DC 29), time stop^M^, wish^M^
@@ -91,10 +91,10 @@ Ability scores: Str 46, Dex 29, Con 40, Int 29, Wis 30, Cha 31
 Base attack bonus: +33
 Combat maneuver bonus: +51
 Combat maneuver defense: 86
-Feats: Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Critical Mastery, Flyby Attack, Greater Weapon Focus (greatsword), Greater Weapon Specialization (greatsword), Improved Critical (greatsword), Improved Initiative, Mounted Combat, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (telekinesis), Ride-By Attack, Spirited Charge, Staggering Critical, Weapon Focus (greatsword), Weapon Specialization (greatsword)
+Feats: Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Critical Mastery, Flyby Attack, Greater Weapon Focus (greatsword), Greater Weapon Specialization (greatsword), Improved Critical (greatsword), Improved Initiative, Mounted Combat, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (telekinesis), Ride-By Attack, Spirited Charge, Staggering Critical, Weapon Focus (greatsword), Weapon Specialization (greatsword)
 Skills: Acrobatics +45, Bluff +46, Fly +49, Intimidate +46, Knowledge (arcana, engineering, history, religion) +42, Knowledge (planes) +45, Perception +46, Ride +45, Sense Motive +46, Spellcraft +42, Stealth +45, Use Magic Device +46
 Languages: Abyssal, Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 300 ft.
-Special qualities: corrupted flames, Horseman traits, warmonger
+Special qualities: corrupted flames, [Horseman traits](ref/umr/horseman-traits), warmonger
 Faith: Szuriel
 :::
 
@@ -103,7 +103,7 @@ Faith: Szuriel
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary or mounted (Szuriel and the Red Horse)
-Treasure: Triple (Lamentation of the Faithless); other treasure
+Treasure: Triple (Lamentation of the Faithless, other treasure)
 :::
 
 ### Special Abilities

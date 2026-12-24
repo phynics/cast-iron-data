@@ -183,7 +183,7 @@ sustenance. A queen's appetite is as much a function of her role within the hive
 physiology, and even the smallest shriezyx queen appears corpulent when compared to her smaller
 minions.
 
-### Habitat
+### Habitat & Society
 
 Despite their influential role within hive society, shriezyx queens live solitary lives, forever
 unique among their kin. Two shriezyx queens rarely meet one another, each tasked by their design

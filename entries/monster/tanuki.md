@@ -71,8 +71,8 @@ Caster level: 7
 Concentration: +11
 Constant: detect poison
 At will: purify food and drink
-Per day: 3/day: magic stone, major creation, up to 1 cubic foot\
-1/day: create food and water, shrink item, veil, self only
+Per day: 3/day: magic stone, major creation (up to 1 cubic foot)\
+1/day: create food and water, shrink item, veil (self only)
 :::
 
 ### Statistics

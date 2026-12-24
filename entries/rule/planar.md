@@ -22,11 +22,6 @@ visit or are summoned to the mortal world, be they gods, angels, demons, devils,
 creatures. Literally anything is possible on the planes, making them a perfect location for exotic,
 terrifying, wondrous, and deadly adventures.
 
-> **Note:** Paizo later published _Planar Adventures,_ which
-> [updated these rules](ref/rule/planar-adventures) somewhat. Some plane names were changed and some
-> planar traits were presented differently, but for the most part they are very compatible with each
-> other.\*
-
 ::: entry-link
 target = "ref/rule/what-is-a-plane"
 title = "What is a Plane?"

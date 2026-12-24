@@ -178,7 +178,7 @@ special status to further free goodly mortals from their bondage to iniquity - e
 imposed on them through the manipulation or temptations of evil outsiders. An ez-azael lives to die
 in this endeavor and has no qualms about doing so.
 
-### Habitat
+### Habitat & Society
 
 An ez-azael wanders desolate areas where it can have the most impact on a needful mortal individual
 or community. It always travels alone, and it is entirely possible that only one ez-azael exists at

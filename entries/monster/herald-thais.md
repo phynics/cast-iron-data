@@ -80,8 +80,8 @@ title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +22
 At will: freedom of movement, greater heroism, true strike
-Per day: 3/day: break enchantment, displacement, greater dispel magic, plane shift, self and willing targets only, shout (DC 21)\
-1/day: greater planar ally, one bralani or ghaele azata only, hallow, word of chaos (DC 24)
+Per day: 3/day: break enchantment, displacement, greater dispel magic, plane shift (self and willing targets only), shout (DC 21)\
+1/day: greater planar ally (one bralani or ghaele azata only), hallow, word of chaos (DC 24)
 :::
 
 ### Statistics

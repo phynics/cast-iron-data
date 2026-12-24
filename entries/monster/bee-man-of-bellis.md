@@ -67,8 +67,8 @@ Melee: slam +9 touch (3d6 plus poison)
 title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +16
-Constant: !_speak with vermin_, operates as [speak with plants](ref/spell/speak-with-plants) but for vermin
-At will: alter self, male human only, augury, divination
+Constant: _speak with vermin_ (operates as [speak with plants](ref/spell/speak-with-plants), but for vermin)
+At will: alter self (male human only), augury, divination
 Per day: 3/day: glibness, lesser geas (DC 17), summon (level 4, 1 wasp swarm or 1d4+1 giant bees 100%)\
 1/day: commune with nature, contact other plane, reincarnate
 :::

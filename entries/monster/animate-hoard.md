@@ -79,7 +79,7 @@ Special qualities: construction points
 ::: statblock
 Environment: any
 Organization: solitary, pair, or treasury (3-50)
-Treasure: Other (double or more depending on composition)
+Treasure: Double standard (or more depending on composition)
 :::
 
 ### Special Abilities

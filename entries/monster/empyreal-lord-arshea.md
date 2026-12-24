@@ -75,7 +75,7 @@ Caster level: 29
 Concentration: +42
 Constant: detect evil, true seeing
 At will: cure critical wounds^M^, detect anxieties (DC 25), detect desires (DC 25), detect thoughts (DC 25), good hope, greater dispel magic, greater teleport, holy word^M^ (DC 30), matchmaker (DC 25), plane shift^M^ (DC 30), project image (DC 30), shapechange
-Per day: 3/day: discern location, quickened greater invisibility, heroes' feast, irresistible dance^M^ (DC 31), limited wish, to duplicate 5th-level or lower bard spells only, mass heal, mind blank, moment of prescience, sympathy (DC 31)\
+Per day: 3/day: discern location, quickened greater invisibility, heroes' feast, irresistible dance^M^ (DC 31), limited wish (to duplicate 5th-level or lower bard spells only), mass heal, mind blank, moment of prescience, sympathy (DC 31)\
 1/day: time stop^M^, wish^M^
 :::
 
@@ -90,7 +90,7 @@ Ability scores: Str 40, Dex 34, Con 41, Int 31, Wis 34, Cha 37
 Base attack bonus: +34
 Combat maneuver bonus: +49 (+53 disarm, +51 trip)
 Combat maneuver defense: 97 (99 vs. disarm and trip)
-Feats: Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Greater Disarm, Greater Spell Penetration, Improved Critical (flail), Improved Disarm, Improved Initiative, Improved Trip, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (greater invisibility), Skill Focus (Diplomacy, Perform \[dance\]), Spell Penetration, Staggering Critical
+Feats: Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Greater Disarm, Greater Spell Penetration, Improved Critical (flail), Improved Disarm, Improved Initiative, Improved Trip, Mobility, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (greater invisibility), Skill Focus (Diplomacy, Perform \[dance\]), Spell Penetration, Staggering Critical
 Skills: Acrobatics +49, Bluff +50, Diplomacy +56, Disguise +47, Fly +53, Heal +46, Knowledge (arcana, local, religion) +44, Knowledge (planes) +47, Perception +49, Perform (dance) +56, Sense Motive +49, Spellcraft +44, Stealth +49, Use Magic Device +50
 Languages: Celestial; [telepathy](ref/umr/telepathy) 300 ft., _truespeech_
 Special qualities: fulfillment, nomadic, seed of life, unlimited abandon, [empyreal lord traits](ref/umr/empyreal-lord-traits)

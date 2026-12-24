@@ -72,7 +72,7 @@ Spec Att: hollow eyes
 title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +9
-At will: death knell (DC 14), dimension door, self plus 50 lbs. of objects only, glitterdust (DC 14), scorching ray
+At will: death knell (DC 14), dimension door (self plus 50 lbs. of objects only), glitterdust (DC 14), scorching ray
 Per day: 3/day: diminish plants, enervation, rusting grasp
 :::
 

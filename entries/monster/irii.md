@@ -75,8 +75,8 @@ title = "Spell-Like Abilities"
 Caster level: 19
 Concentration: +26
 Constant: freedom of movement, haste, tongues
-At will: greater teleport, self plus 50 lbs. of objects only
-Per day: 3/day: disintegrate (DC 23), quickened dispel magic, persistent image (DC 22), quickened slow (DC 20)\
+At will: greater teleport (self plus 50 lbs. of objects only)
+Per day: 3/day: disintegrate (DC 23), quickened dispel magic, geas, mark of justice, mirage arcana (DC 22), quickened mirror image, persistent image (DC 22), quickened slow (DC 20)\
 1/day: divination, heal, temporal stasis (DC 25), time stop
 Per year: wish
 :::
@@ -88,7 +88,7 @@ Ability scores: Str 26, Dex 27, Con 28, Int 25, Wis 21, Cha 24
 Base attack bonus: +23
 Combat maneuver bonus: +31
 Combat maneuver defense: 57
-Feats: Double Slice, Flyby Attack, Greater Two-Weapon Fighting, Improved Critical (longsword), Improved Initiative, Improved Two-Weapon Fighting, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (dispel magic, mirror image, slow), Two-Weapon Fighting, Weapon Focus (longsword)
+Feats: Double Slice, Flyby Attack, Greater Two-Weapon Fighting, Improved Critical (longsword), Improved Initiative, Improved Two-Weapon Fighting, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (dispel magic, mirror image, slow), Two-Weapon Fighting, Weapon Focus (longsword)
 Skills: Acrobatics +34, Bluff +33, Disable Device +34, Disguise +30, Fly +42, Knowledge (arcana) +30, Knowledge (history) +33, Knowledge (planes) +33, Perception +31, Sense Motive +31, Spellcraft +30, Stealth +34, Use Magic Device +33
 Languages: Abyssal, Aklo, Celestial, Common; _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self))

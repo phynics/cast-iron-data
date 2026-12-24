@@ -77,7 +77,7 @@ Concentration: +9
 Constant: aura of truth (DC 14)
 At will: mage hand, open/close, stabilize
 Per day: 3/day: cure moderate wounds, poison (DC 16), sending, tongues\
-1/day: order's wrath (DC 16), plane shift, self only; to or from the Material Plane or the Plane of Shadow
+1/day: order's wrath (DC 16), plane shift (self only; to or from the Material Plane or the Plane of Shadow)
 :::
 
 ### Statistics
@@ -158,7 +158,7 @@ effects from this metaphorical starvation, but might well agree to things they o
 (such as releasing a prisoner or revealing information they have been entrusted with) in return for
 someone admitting before them and allies a truth that shames and hurts those who hear it.
 
-### Habitat
+### Habitat & Society
 
 Because apocrisiariuses see themselves as seekers of truth, they tend to hold themselves apart from
 other kytons out of a haughty sense of superiority. This arrogance is sometimes answered with

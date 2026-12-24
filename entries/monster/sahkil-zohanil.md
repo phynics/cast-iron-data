@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +14
 Constant: detect good, detect magic, see invisibility
-At will: greater teleport, self plus 50 lbs. of objects only
+At will: greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: foe to friend (DC 19), greater invisibility, overwhelming grief (DC 20), protection from good, suggestion (DC 17)\
 1/day: nightmare (DC 19)
 :::

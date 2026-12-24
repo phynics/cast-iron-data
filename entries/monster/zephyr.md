@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 16
 Concentration: +21
 Constant: cloak of winds (DC 18)
-At will: fog cloud, gust of wind (DC 17), invisibility, self only, whispering wind
+At will: fog cloud, gust of wind (DC 17), invisibility (self only), whispering wind
 Per day: 3/day: control weather, plant growth, sleet storm\
 1/day: chain lightning (DC 21)
 :::
@@ -159,7 +159,7 @@ seasonally, always dashing after these roiling weather systems. These fey can li
 years, wasting away only when they are imprisoned for decades or when the climate around them has
 shifted to become unrecognizable or stagnant.
 
-### Habitat
+### Habitat & Society
 
 Zephyrs roam across the world to anywhere they can see the sky, but these free-spirited fey favor
 windswept plains, deserts, lonely mountain peaks, and stormy coastlines. These creatures have been

@@ -82,7 +82,7 @@ title = "Psychic Magic"
 Caster level: 13
 Concentration: +19
 Power points: 24
-Psychoactive powers: heal, 6 PE, mass bear's endurance, 6 PE, mass bull's strength, 6 PE
+Psychoactive powers: heal (6 PE), mass bear's endurance (6 PE), mass bull's strength (6 PE)
 :::
 
 ### Statistics

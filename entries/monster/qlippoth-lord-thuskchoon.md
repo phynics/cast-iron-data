@@ -94,7 +94,7 @@ Ability scores: Str 36, Dex 30, Con 33, Int 3, Wis 28, Cha 21
 Base attack bonus: +24
 Combat maneuver bonus: +41 (+43 bull rush)
 Combat maneuver defense: 66 (68 vs. bull rush, can't be tripped)
-Feats: Awesome Blow, Blinding Critical, Combat Reflexes, Critical Focus, Dodge, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (slow), Vital Strike
+Feats: Awesome Blow, Blinding Critical, Combat Reflexes, Critical Focus, Dodge, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (slow), Vital Strike
 Skills: Fly +45, Perception +36
 Languages: Abyssal (can't speak); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: entangling acid, false intellect, intellectual flash, [no breath](ref/umr/no-breath), trailing tar

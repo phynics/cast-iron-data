@@ -77,7 +77,7 @@ Concentration: +12
 4th-level spells: dimension door^D^, gift of the deep, unholy blight (DC 19)
 3rd-level spells: air breathing, fly^D^, prayer, summon monster III
 2nd-level spells: bear's endurance, cure moderate wounds, dread bolt (DC 17), hold person (DC 17), shatter^D^ (DC 17)
-1st-level spells: command (DC 16), cure light wounds, 2, divine favor, murderous command (DC 16), sanctuary, true strike^D^
+1st-level spells: command (DC 16), cure light wounds (2), divine favor, murderous command (DC 16), sanctuary, true strike^D^
 Cantrips: bleed (DC 15), detect magic, guidance, read magic
 Domains: [Destruction](ref/domain/destruction), [Travel](ref/domain/travel)
 :::

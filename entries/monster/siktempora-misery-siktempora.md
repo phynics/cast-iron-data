@@ -86,7 +86,7 @@ Ability scores: Str 22, Dex 19, Con 20, Int 15, Wis 21, Cha 18
 Base attack bonus: +16
 Combat maneuver bonus: +23
 Combat maneuver defense: 43 (51 vs. trip)
-Feats: Combat Reflexes, Dodge, Improved Critical (claws), Improved Initiative, Lightning Reflexes, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (vanish), Spring Attack, Whirlwind Attack^B^
+Feats: Combat Reflexes, Dodge, Improved Critical (claws), Improved Initiative, Lightning Reflexes, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (vanish), Spring Attack, Whirlwind Attack^B^
 Skills: Acrobatics +23, Intimidate +23, Knowledge (arcana) +21, Knowledge (history) +21, Knowledge (planes) +21, Perception +24, Sense Motive +24, Stealth +19
 Languages: Aklo (can't speak); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: miserable source
@@ -178,7 +178,7 @@ in the formation of dozens of siktemporas elsewhere on the Dimension of Time.
 
 **Family:** [Siktempora](ref/family/siktempora)
 
-### Habitat
+### Habitat & Society
 
 On the Demiplane of Time, when enough of these "emotional stains" accumulate at one point in space
 and time, a siktempora can form. Those born of misery are the most common, for not only do misery

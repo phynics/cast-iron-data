@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +7
 At will: bleed, deathwatch, detect undead, disrupt undead, ghost sound (DC 11), summon (level 1, 1 great horned owl 100%)
-Per day: 3/day: chill touch (DC 12), ghostbane dirge (DC 13), greater teleport, self plus 50 lbs. of objects only, silence (DC 13), spectral hand\
+Per day: 3/day: chill touch (DC 12), ghostbane dirge (DC 13), greater teleport (self plus 50 lbs. of objects only), silence (DC 13), spectral hand\
 1/day: ghostly disguise, locate creature, speak with dead
 :::
 

@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 4
 Concentration: +3
 Constant: detect evil, magic circle against evil
-At will: aid, continual flame, greater teleport, self plus 50 lbs. of objects only, message
+At will: aid, continual flame, greater teleport (self plus 50 lbs. of objects only), message
 Per day: 3/day: darkness, entropic shield, undetectable alignment
 :::
 
@@ -97,7 +97,7 @@ Languages: Celestial, Draconic, Infernal; _truespeech_
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary or pair
-Treasure: Standard (mwk longsword, mwk short sword, shortbow, leather armor); other treasure
+Treasure: Standard (mwk longsword, mwk short sword, shortbow, leather armor, other treasure)
 :::
 
 ### Special Abilities

@@ -99,7 +99,7 @@ Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter se
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or war band (3-6)
-Treasure: Standard (+3 full plate, +3 unholy battleaxe); other treasure
+Treasure: Standard (+3 full plate, +3 unholy battleaxe, other treasure)
 :::
 
 ### Special Abilities

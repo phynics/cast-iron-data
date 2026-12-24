@@ -72,19 +72,19 @@ Spec Att: trumpet
 title = "Spell-Like Abilities"
 Caster level: 14
 Constant: magic circle against evil
-At will: aid, continual flame, detect evil, greater teleport, self plus 50 lbs. of objects only, message
+At will: aid, continual flame, detect evil, greater teleport (self plus 50 lbs. of objects only), message
 :::
 
 ::: statblock
 title = "Prepared Spells"
 Caster level: 14
-7th-level spells: mass cure serious wounds, 2
-6th-level spells: banishment (DC 21), heal, 2
+7th-level spells: mass cure serious wounds (2)
+6th-level spells: banishment (DC 21), heal (2)
 5th-level spells: dispel evil (DC 20), mass cure light wounds, plane shift (DC 20), raise dead
 4th-level spells: dismissal (DC 19), divine power, neutralize poison (DC 19), spell immunity
 3rd-level spells: cure serious wounds, daylight, invisibility purge, magic vestment, protection from energy
-2nd-level spells: bull's strength, consecrate, cure moderate wounds, 2, lesser restoration, 2, owl's wisdom
-1st-level spells: bless, cure light wounds, 3, divine favor, sanctuary (DC 16), shield of faith
+2nd-level spells: bull's strength, consecrate, cure moderate wounds (2), lesser restoration (2), owl's wisdom
+1st-level spells: bless, cure light wounds (3), divine favor, sanctuary (DC 16), shield of faith
 Cantrips: detect magic, purify food and drink, stabilize, virtue
 :::
 

@@ -97,7 +97,7 @@ Special qualities: bloodline arcana (+2 DC for compulsion spells)
 ::: statblock
 Environment: temperate forests or jungles
 Organization: solitary, flight (2-6), or grove (2-12)
-Treasure: NPC gear (spear); other treasure
+Treasure: NPC gear (spear, other treasure)
 :::
 
 ### Description

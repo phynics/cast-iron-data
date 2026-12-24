@@ -83,7 +83,7 @@ Per day: 3/day: augury, bestow curse (DC 16), fog cloud
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +16
-Per day: 9/day: icicle, 1d6+5 cold damage
+Per day: 9/day: icicle (1d6+5 cold damage)
 :::
 
 ::: statblock
@@ -93,7 +93,7 @@ Concentration: +16
 5th-level spells: ice storm^D^, insect plague, snake staff, summon monster V
 4th-level spells: chaos hammer (DC 20), control water^D^, plague carrier (DC 20), spit venom (DC 20), unholy blight (DC 20)
 3rd-level spells: badger's ferocity, deeper darkness, dispel magic, prayer, water breathing^D^
-2nd-level spells: align weapon^D^, evil only, death knell (DC 18), dread bolt (DC 18), grace, hold person (DC 18), silence (DC 18), spiritual weapon
+2nd-level spells: align weapon^D^ (evil only), death knell (DC 18), dread bolt (DC 18), grace, hold person (DC 18), silence (DC 18), spiritual weapon
 1st-level spells: cause fear (DC 17), doom (DC 17), entropic shield, magic stone, murderous command (DC 17), protection from good^D^, ray of sickening (DC 17)
 Cantrips: bleed (DC 16), guidance, read magic, resistance
 Domains: Evil, [Water](ref/domain/water)

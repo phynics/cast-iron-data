@@ -76,7 +76,7 @@ title = "Psychic Magic"
 Caster level: 10
 Concentration: +13
 Power points: 5
-Psychoactive powers: deja vu, 1 PE, telekinetic projectile, 0 PE
+Psychoactive powers: deja vu (1 PE), telekinetic projectile (0 PE)
 :::
 
 ::: statblock

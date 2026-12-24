@@ -20,9 +20,6 @@ greatness. Their deeds will become the stories of our time, and their victories 
 for centuries to come. Even now, they walk among us, unaware of the destiny that awaits them. The
 moment is almost here. Their hour is at hand.
 
-_You have toggled Mythic feats and spells off on the settings page. You will need to toggle it back
-on in order to see them._
-
 ::: entry-link
 target = "ref/rule/what-is-mythic"
 title = "What is Mythic?"

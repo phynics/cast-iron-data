@@ -84,7 +84,7 @@ Special qualities: [hold breath](ref/umr/hold-breath), water sprint
 ::: statblock
 Environment: temperate or warm swamps
 Organization: solitary, pair, band (3-12), or tribe (13-60)
-Treasure: NPC gear (mwk net, spear); other treasure
+Treasure: NPC gear (mwk net, spear, other treasure)
 :::
 
 ### Special Abilities

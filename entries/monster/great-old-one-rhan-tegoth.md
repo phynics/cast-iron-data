@@ -93,7 +93,7 @@ Ability scores: Str 46, Dex 30, Con 43, Int 29, Wis 32, Cha 29
 Base attack bonus: +24
 Combat maneuver bonus: +43 (+47 grapple)
 Combat maneuver defense: 74 (82 vs. trip)
-Feats: Bleeding Critical, Combat Reflexes, Critical Focus, Dodge, Great Fortitude, Greater Vital Strike, Improved Critical (bite, claw), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Reflexes, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind, flesh to stone), Vital Strike
+Feats: Bleeding Critical, Combat Reflexes, Critical Focus, Dodge, Great Fortitude, Greater Vital Strike, Improved Critical (bite, claw), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Reflexes, Mobility, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (feeblemind, flesh to stone), Vital Strike
 Skills: Acrobatics +46, Knowledge (arcana, dungeoneering, geography, history, nature, religion) +42, Perception +47, Sense Motive +44, Spellcraft +45, Stealth +42, Swim +62, Use Magic Device +42
 Languages: Aklo; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: always watching, [amphibious](ref/umr/amphibious), [compression](ref/umr/compression), eternal statue, otherworldly insight

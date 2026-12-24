@@ -95,7 +95,7 @@ Gear: +1 shortbow
 ::: statblock
 Environment: temperate forests and urban
 Organization: solitary, pair, or band (3-5)
-Treasure: Standard (+1 shortbow); other treasure
+Treasure: Standard (+1 shortbow, other treasure)
 :::
 
 ### Special Abilities
@@ -174,7 +174,7 @@ first to be simple accidents. Those near one of these subtle infestations notice
 snuffed and entire streets thrown into darkness at inopportune times, often leading to accidents
 such as cart crashes and falls down steps.
 
-### Habitat
+### Habitat & Society
 
 Lamp blighters prefer to live in wild areas just outside of frontier villages and towns, but they
 spend much of their time within those same villages and towns, working to spread fear. They build

@@ -77,10 +77,14 @@ title = "Spell-Like Abilities"
 Caster level: 29
 Concentration: +41
 Constant: air walk, freedom of movement, tongues, true seeing
-At will: astral projection, dimension door, dream, greater dispel magic, insanity (DC 29), nightmare (DC 27), sending
+At will: astral projection, dimension door^M^, dream^M^, greater dispel magic, insanity (DC 29), nightmare^M^ (DC 27), sending^M^
 Per day: 3/day: demand (DC 30), quickened feeblemind (DC 27), hungry pit (DC 27), power word stun\
-1/day: maze, weird (DC 31), wish
+1/day: maze, weird (DC 31), wish^M^
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ::: statblock
 title = "Spells Known"
@@ -105,7 +109,7 @@ Ability scores: Str 48, Dex 33, Con 46, Int 31, Wis 32, Cha 35
 Base attack bonus: +24
 Combat maneuver bonus: +44 (+48 sunder)
 Combat maneuver defense: 75 (77 vs. sunder)
-Feats: Arcane Strike, Blinding Critical, Combat Reflexes, Critical Focus, Empower Spell, Eschew Materials, Greater Sunder, Greater Vital Strike, Improved Critical (bite), Improved Critical (claw), Improved Sunder, Improved Vital Strike, Lightning Reflexes, Power Attack, Quicken Spell, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind), Vital Strike
+Feats: Arcane Strike, Blinding Critical, Combat Reflexes, Critical Focus, Empower Spell, Eschew Materials, Greater Sunder, Greater Vital Strike, Improved Critical (bite), Improved Critical (claw), Improved Sunder, Improved Vital Strike, Lightning Reflexes, Power Attack, Quicken Spell, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (feeblemind), Vital Strike
 Skills: Bluff +45, Fly +45, Intimidate +48, Knowledge (arcana) +46, Knowledge (dungeoneering, geography, history, nature, religion) +43, Perception +47, Sense Motive +44, Spellcraft +46, Stealth +43, Use Magic Device +45
 Languages: Aklo; [telepathy](ref/umr/telepathy) 300 ft., _[tongues](ref/spell/tongues)_
 Special qualities: adaptive spellcasting, item creation, powerful blows

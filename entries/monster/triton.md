@@ -68,7 +68,7 @@ Ranged: heavy crossbow +3 (1d10/19-20)
 title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +7
-Per day: 1/day: summon nature's ally II, Small water elemental or 1d3 dolphins only
+Per day: 1/day: summon nature's ally II (Small water elemental or 1d3 dolphins only)
 :::
 
 ### Statistics
@@ -88,7 +88,7 @@ Languages: Aquan, Common
 ::: statblock
 Environment: any oceans
 Organization: solitary, company (2-5), squad (6-11), or band (12-21 plus 2-16 [dolphins](ref/monster/dolphin))
-Treasure: Standard (mwk trident, heavy crossbow with 10 bolts); other treasure
+Treasure: Standard (mwk trident, heavy crossbow with 10 bolts, other treasure)
 :::
 
 ### Description

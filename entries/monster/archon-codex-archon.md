@@ -76,8 +76,8 @@ title = "Spell-Like Abilities"
 Caster level: 5
 Concentration: +8
 Constant: detect evil, detect magic, magic circle against evil
-At will: aid, continual flame, forbid action (DC 14), greater teleport, self plus 50 lbs. of objects only, mage hand, message
-Per day: 1/day: calm emotions (DC 15), clairaudience/clairvoyance, commune, CL 9th; 1 question, daylight, silence (DC 15)
+At will: aid, continual flame, forbid action (DC 14), greater teleport (self plus 50 lbs. of objects only), mage hand, message
+Per day: 1/day: calm emotions (DC 15), clairaudience/clairvoyance, commune (CL 9th; 1 question), daylight, silence (DC 15)
 :::
 
 ### Statistics

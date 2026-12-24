@@ -77,7 +77,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +28
 Constant: true seeing
-At will: align weapon, detect magic, greater teleport, self plus 50 lbs. of objects only, magic circle against good, telekinesis (DC 23)
+At will: align weapon, detect magic, greater teleport (self plus 50 lbs. of objects only), magic circle against good, telekinesis (DC 23)
 Per day: 3/day: blasphemy (DC 25), disintegrate (DC 24), dispel magic, forcecage (DC 25), protection from energy\
 1/day: geas/quest, plane shift, summon (level 6, 1d2 [sepids](ref/monster/div-sepid) 100%)
 :::
@@ -101,7 +101,7 @@ Special qualities: armor training 4
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary
-Treasure: Standard (+5 half-plate); other treasure
+Treasure: Standard (+5 half-plate, other treasure)
 :::
 
 ### Special Abilities

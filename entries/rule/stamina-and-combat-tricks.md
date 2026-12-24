@@ -51,9 +51,6 @@ martial training by taking a level in fighter.
 group is ready to handle the stamina and combat tricks system, you can grant Combat Stamina as an
 additional bonus feat for all martial characters, or even for all characters.
 
-_Combat tricks are listed under their associated feats, but you have toggled Combat Tricks off on
-the settings page. You will need to toggle it back on in order to see them._
-
 ::: entry-link
 target = "ref/rule/combat-stamina"
 title = "Combat Stamina"

@@ -76,7 +76,7 @@ title = "Psychic Magic"
 Caster level: 19
 Concentration: +24
 Power points: 20
-Psychoactive powers: anticipate thoughts, 2 PE, DC 17, greater synaptic pulse, 5 PE, DC 20, mental barrier IV, 5 PE, mindlink, 1 PE, mind probe, 4 PE, DC 19, mind thrust V, 5 PE, DC 20, riding possession, 4 PE, DC 19
+Psychoactive powers: anticipate thoughts (2 PE, DC 17), greater synaptic pulse (5 PE, DC 20), mental barrier IV (5 PE), mindlink (1 PE), mind probe (4 PE, DC 19), mind thrust V (5 PE, DC 20), riding possession (4 PE, DC 19)
 :::
 
 ### Statistics
@@ -97,7 +97,7 @@ Special qualities: [amphibious](ref/umr/amphibious)
 ::: statblock
 Environment: any coastal (Sightless Sea)
 Organization: solitary, pair, hunting party (3-9), or war band (10-18 plus 1 mesmerist or psychic of 3rd-6th level)
-Treasure: Standard (G +1 returning spear); other treasure
+Treasure: Standard (Gargantuan +1 returning spear, other treasure)
 :::
 
 ### Special Abilities
@@ -145,7 +145,7 @@ giants do not differ physically from their surface-dwelling ancestors, except th
 once-vibrant aquamarine scales have paled over time. To compensate, vault giants paint themselves
 with glowing designs that show clan affiliation and personal status.
 
-### Habitat
+### Habitat & Society
 
 Vault giant clans build strongholds on the shores of the Sightless Sea. While most reside on the
 outer shores, some powerful clans claim steep, rocky islands. From the outside, vault giant

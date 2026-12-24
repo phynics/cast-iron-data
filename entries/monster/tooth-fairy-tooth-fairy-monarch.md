@@ -71,7 +71,7 @@ title = "Spell-Like Abilities"
 Caster level: 5
 Concentration: +7
 At will: fumbletongue (DC 13), mage hand, open/close
-Per day: 1/day: hold animal (DC 14), hold person (DC 14), invisibility, self only, ventriloquism (DC 13)
+Per day: 1/day: hold animal (DC 14), hold person (DC 14), invisibility (self only), ventriloquism (DC 13)
 :::
 
 ### Statistics
@@ -165,7 +165,7 @@ grows increasingly fat. While its torso expands, its limbs shrivel, leaving only
 over a quivering mass of flesh. Eventually unable to feed itself, much less defend itself, an old
 tooth fairy monarch is easy prey for rivals.
 
-### Habitat
+### Habitat & Society
 
 A tooth fairy monarch is rarely encountered without an entourage of several tooth fairies. These
 attendants serve the monarch diligently, although their attitudes range from genuine respect and

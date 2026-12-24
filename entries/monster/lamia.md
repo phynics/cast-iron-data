@@ -92,7 +92,7 @@ Special qualities: [undersized weapons](ref/umr/undersized-weapons)
 ::: statblock
 Environment: temperate deserts
 Organization: solitary, pair, or cult (3-12)
-Treasure: Double (+1 dagger); other treasure
+Treasure: Double (+1 dagger, other treasure)
 :::
 
 ### Special Abilities

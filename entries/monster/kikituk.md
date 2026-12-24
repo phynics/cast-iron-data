@@ -82,7 +82,7 @@ Ability scores: Str 29, Dex 14, Con -, Int 12, Wis 19, Cha 19
 Base attack bonus: +20
 Combat maneuver bonus: +31 (+35 sunder)
 Combat maneuver defense: 47 (49 vs. sunder)
-Feats: Great Fortitude, Greater Sunder, Improved Initiative, Improved Lightning Reflexes, Improved Sunder, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (invisibility), Toughness, Vital Strike
+Feats: Great Fortitude, Greater Sunder, Improved Initiative, Improved Lightning Reflexes, Improved Sunder, Lightning Reflexes, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (invisibility), Toughness, Vital Strike
 Skills: Intimidate +14, Perception +24, Stealth +14, Swim +27
 Languages: Common
 Special qualities: scrimshaw magic

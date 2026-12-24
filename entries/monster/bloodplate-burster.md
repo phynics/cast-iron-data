@@ -142,7 +142,7 @@ With its hunt complete, the massive plant settles into the ground beneath its ki
 absorbed blood turns the burster's dozens of dry armored plates into ballooning leaves that remain
 above the soil and absorb the sun's rays, aiding the creature's metabolization.
 
-### Habitat
+### Habitat & Society
 
 While most bloodplate bursters dwell on the Whistling Plains of Taldor's eastern border, the
 itinerant plants prowl deserts and grasslands throughout southeastern Avistan and western Casmaron.

@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +13
 Constant: tongues
-At will: charm person (DC 16), detect thoughts (DC 17), greater teleport, self plus 50 lbs. of objects only, suggestion (DC 18)
+At will: charm person (DC 16), detect thoughts (DC 17), greater teleport (self plus 50 lbs. of objects only), suggestion (DC 18)
 Per day: 1/day: crushing despair (DC 19), summon (level 3, 2 schirs 40%)
 :::
 
@@ -96,7 +96,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoi
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or wing (2-8)
-Treasure: Standard (mwk scimitar); other treasure
+Treasure: Standard (mwk scimitar, other treasure)
 :::
 
 ### Special Abilities

@@ -34,8 +34,3 @@ feats. If a creature becomes non-mythic, it no longer gains the benefit of these
 doesn't lose them permanently. If the creature becomes mythic again, it regains the use of all the
 mythic feats it once had. Many mythic feats enhance non-mythic feats with the same name. When a
 creature has a mythic version of a feat, it is noted its stat block.
-
-See here for the list of mythic feats.
-
-_You have toggled Mythic feats and spells off on the settings page. You will need to toggle it back
-on in order to see them._

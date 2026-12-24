@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +15
 Constant: speak with animals
-At will: hold animal (DC 15), greater teleport, self plus 50 lbs. of objects only, unnatural lust (DC 14)
+At will: hold animal (DC 15), greater teleport (self plus 50 lbs. of objects only), unnatural lust (DC 14)
 Per day: 3/day: air walk, quickened unnatural lust (DC 14)\
 1/day: baleful polymorph (DC 18), summon (level 3, 1 kithangian 35%)
 :::
@@ -87,7 +87,7 @@ Ability scores: Str 22, Dex 11, Con 20, Int 7, Wis 19, Cha 16
 Base attack bonus: +11
 Combat maneuver bonus: +18 (+22 grapple)
 Combat maneuver defense: 28
-Feats: Improved Critical (claw), Improved Critical (sting), Improved Initiative, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (unnatural lust)
+Feats: Improved Critical (claw), Improved Critical (sting), Improved Initiative, Lightning Reflexes, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (unnatural lust)
 Skills: Handle Animal +17, Intimidate +17, Perception +18, Stealth +10
 Languages: Abyssal, Celestial, Draconic; _[speak with animals](ref/spell/speak-with-animals),_ [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (Medium or Large animal; [beast shape II](ref/spell/beast-shape-2)), swift transformation

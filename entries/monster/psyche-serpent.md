@@ -67,7 +67,7 @@ title = "Psychic Magic"
 Caster level: 6
 Concentration: +8
 Power points: 5
-Psychoactive powers: charm person, 1 PE, DC 13, detect thoughts, 2 PE, DC 13, invisibility, 2 PE, self only
+Psychoactive powers: charm person (1 PE, DC 13), detect thoughts (2 PE, DC 13), invisibility (2 PE, self only)
 :::
 
 ### Statistics

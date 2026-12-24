@@ -3,7 +3,7 @@ id = "ref/spell/planar-ally-greater"
 kind = "spell"
 title = "Greater Planar Ally"
 aon = "SpellDisplay.aspx?ItemName=Planar%20Ally%2C%20Greater"
-source_ids = ["core-rulebook", "adventurers-guide", "arcane-anthology"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "planar_ally_greater", path = "json/spells7.json" },
 ]
@@ -13,12 +13,6 @@ relations = [
 [[sources]]
 publication = "core-rulebook"
 page = "320"
-[[sources]]
-publication = "adventurers-guide"
-page = "125"
-[[sources]]
-publication = "arcane-anthology"
-page = "14"
 
 [fields]
 kind = "spell"

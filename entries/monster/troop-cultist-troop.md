@@ -74,7 +74,7 @@ Space: 20
 title = "Spell-Like Abilities"
 Caster level: 5
 Concentration: +7
-Per day: 3/day: quickened blindness/deafness (DC 14)\
+Per day: 3/day: quickened blindness/deafness (DC 14), quickened dancing lights, quickened darkness, quickened dispel magic, quickened faerie fire, quickened hold person (DC 14)\
 1/day: resist energy, shield of faith
 :::
 

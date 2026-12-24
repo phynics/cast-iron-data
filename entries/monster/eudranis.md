@@ -62,7 +62,7 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 ### Offense
 
 ::: statblock
-Speed: 40 ft., climb 30 ft. (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor), climb 30 ft.
 Spec Att: channel negative energy (3/day, DC 12, 2d6), sneak attack +1d6
 Melee: mwk falchion +9/+4 (2d4+3/18-20) or bite +3 (1d4+1)
 :::
@@ -71,14 +71,14 @@ Melee: mwk falchion +9/+4 (2d4+3/18-20) or bite +3 (1d4+1)
 title = "Spell-Like Abilities"
 Caster level: 4
 Concentration: +8
-Per day: 7/day: touch of chaos, vision of madness, +/-2
+Per day: 7/day: touch of chaos, vision of madness (+/-2)
 :::
 
 ::: statblock
 title = "Prepared Spells"
 Caster level: 4
 Concentration: +8
-2nd-level spells: align weapon^D^, chaos only, hold person (DC 16), resist energy, spiritual weapon
+2nd-level spells: align weapon^D^ (chaos only), hold person (DC 16), resist energy, spiritual weapon
 1st-level spells: cure light wounds, divine favor, murderous command (DC 15), protection from law^D^, shield of faith
 Cantrips: bleed (DC 14), create water, detect magic, purify food and drink (DC 14)
 Domains: Chaos, [Madness](ref/domain/madness)

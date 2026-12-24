@@ -78,7 +78,7 @@ Caster level: 22
 Concentration: +28
 Constant: cloak of chaos (DC 24), detect good, detect law, fly, freedom of movement, true seeing
 At will: contagious flame, desecrate^M^, fireball^M^ (DC 19), greater dispel magic, greater teleport, wall of fire^M^
-Per day: 3/day: quickened contagious flame, delayed blast fireball (DC 23), harm^M^ (DC 22), resurrection, see tainted resurrection, wall of lava\
+Per day: 3/day: quickened contagious flame, delayed blast fireball (DC 23), harm^M^ (DC 22), resurrection (see tainted resurrection), wall of lava\
 1/day: meteor swarm^M^ (DC 25), summon qlippoth
 :::
 
@@ -93,7 +93,7 @@ Ability scores: Str 36, Dex 25, Con 34, Int 23, Wis 23, Cha 22
 Base attack bonus: +25
 Combat maneuver bonus: +46
 Combat maneuver defense: 68 (74 vs. trip)
-Feats: Combat Reflexes, Critical Focus, Dodge, Greater Spell Penetration, Improved Critical (bite, talon), Improved Initiative, Improved Vital Strike, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (contagious flame), Spell Penetration, Staggering Critical, Vital Strike
+Feats: Combat Reflexes, Critical Focus, Dodge, Greater Spell Penetration, Improved Critical (bite, talon), Improved Initiative, Improved Vital Strike, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (contagious flame), Spell Penetration, Staggering Critical, Vital Strike
 Skills: Acrobatics +35, Fly +42, Intimidate +34, Knowledge (arcana, religion) +31, Knowledge (planes) +34, Perception +34, Sense Motive +34, Spellcraft +31, Stealth +19, Survival +34, Use Magic Device +34
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: tainted resurrection

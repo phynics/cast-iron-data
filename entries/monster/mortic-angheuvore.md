@@ -86,7 +86,7 @@ Special qualities: unliving nature
 ::: statblock
 Environment: any
 Organization: solitary, pair, or gang (3-8)
-Treasure: Standard (leather armor, morningstar, light crossbow with 10 bolts); other treasure
+Treasure: Standard (leather armor, morningstar, light crossbow with 10 bolts, other treasure)
 :::
 
 ### Special Abilities

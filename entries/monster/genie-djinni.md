@@ -69,8 +69,8 @@ Spec Att: air mastery, whirlwind (1/10 minutes, 10-50 ft. tall, 1d8+4 damage, DC
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 9
-At will: invisibility, self only, plane shift, willing targets to elemental planes, Astral Plane, or Material Plane only
-Per day: 1/day: create food and water, !_create wine_, as [create water](ref/spell/create-water) but wine instead, gaseous form, for up to 1 hour, major creation, created vegetable matter is permanent, persistent image (DC 17), wind walk
+At will: invisibility (self only), plane shift (willing targets to elemental planes, Astral Plane, or Material Plane only)
+Per day: 1/day: create food and water, _create wine_ (as [create water](ref/spell/create-water) but wine instead), gaseous form (for up to 1 hour), major creation (created vegetable matter is permanent), persistent image (DC 17), wind walk
 :::
 
 ### Statistics

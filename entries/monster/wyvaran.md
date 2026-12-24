@@ -68,7 +68,7 @@ Melee: shortspear +1 (1d6) or slapping tail +0 (1d8; attacks of opportunity only
 title = "Spell-Like Abilities"
 Caster level: 1
 Concentration: +3
-Per day: 6/day: lightning arc, 1d6 electricity
+Per day: 6/day: lightning arc (1d6 electricity)
 :::
 
 ::: statblock

@@ -19,7 +19,7 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "41/17/38"
-hp = "434~14d10+15d6+305~29"
+hp = "434 (29 HD; 14d10+15d6+305)"
 fortitude = "+30"
 reflex = "+19"
 will = "+30"
@@ -55,7 +55,7 @@ Armor class: 41
 Touch: 17
 Flat-footed: 38
 AC modifiers: +8 armor, +4 deflection, +2 Dex, +1 dodge, +2 luck, +16 natural, -2 size
-Hit points: 434 (14d10+15d6+305\~29)
+Hit points: 434 (29 HD; 14d10+15d6+305)
 Fort: +30
 Ref: +19
 Will: +30
@@ -80,7 +80,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +22
 Constant: true seeing, unholy aura (DC 28)
-At will: call lightning (DC 23), feeblemind (DC 25), greater dispel magic, greater teleport, self plus 50 lbs. of objects only, slow (DC 23)
+At will: call lightning (DC 23), feeblemind (DC 25), greater dispel magic, greater teleport (self plus 50 lbs. of objects only), slow (DC 23)
 Per day: 1/day: summon (level 5, 1 nalfeshnee 20%, 1d4 hezrous 40%, or 1d4 vrocks 50%)
 :::
 
@@ -88,11 +88,14 @@ Per day: 1/day: summon (level 5, 1 nalfeshnee 20%, 1d4 hezrous 40%, or 1d4 vrock
 title = "Prepared Spells"
 Caster level: 15
 Concentration: +28
-8th-level spells: quickened confusion (DC 27), prismatic spray, project image (DC 30)
+8th-level spells: quickened confusion (DC 27), demand (DC 31), scintillating pattern
+7th-level spells: quickened displacement, quickened lightning bolt (DC 26), prismatic spray, project image (DC 30)
 6th-level spells: flesh to stone (DC 29), geas/quest, mass suggestion (DC 29), quickened mirror image, mislead
-5th-level spells: extended charm monster (DC 27), beast shape I, hold person (DC 26), major image (DC 26), nondetection, suggestion (DC 26)
-2nd-level spells: alter self, detect thoughts (DC 25), invisibility, minor image (DC 25), misdirection, scorching ray, 2
-1st-level spells: charm person (2, DC 24), magic missile, 4, reduce person (DC 24), silent image (DC 24)
+5th-level spells: extended charm monster (DC 27), dominate person (2, DC 28), mind fog (DC 28), nightmare (DC 28), persistent image (DC 28), polymorph
+4th-level spells: bestow curse (DC 27), charm monster (2, DC 27), dimensional anchor, greater invisibility, extended haste, phantasmal killer (2, DC 27), rainbow pattern (DC 27), resilient sphere (DC 27), scrying (DC 27)
+3rd-level spells: extended alter self (2), beast shape I, hold person (DC 26), major image (DC 26), nondetection, suggestion (DC 26)
+2nd-level spells: alter self, detect thoughts (DC 25), invisibility, minor image (DC 25), misdirection, scorching ray (2)
+1st-level spells: charm person (2, DC 24), magic missile (4), reduce person (DC 24), silent image (DC 24)
 Cantrips: bleed (DC 23), dancing lights, ghost sound (DC 23), message
 :::
 

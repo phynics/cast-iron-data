@@ -73,7 +73,7 @@ Spec Att: compel condemned, kiss of death
 title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +10
-At will: dancing lights, deathwatch, greater teleport, self plus 50 lbs. of objects only, invisibility, self only, speak with dead
+At will: dancing lights, deathwatch, greater teleport (self plus 50 lbs. of objects only), invisibility (self only), speak with dead
 Per day: 3/day: major image (DC 20)
 :::
 

@@ -157,7 +157,7 @@ around them.
 
 **Family:** [Oni](ref/family/oni)
 
-### Habitat
+### Habitat & Society
 
 Atamahuta resemble ettins in both temperament and physical form, but their similarities end here.
 Most atamahuta look down upon the monstrous giants as barbaric, imperfect versions of an ideal form,
