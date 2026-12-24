@@ -46,6 +46,57 @@ An archdevil can be contacted via [commune](ref/spell/commune) or
 through the gate. Typically, an archdevil requires an enormous and significant offering or sacrifice
 before it deigns to answer a gate spell.
 
+### The Layers of Hell
+
+Each archdevil rules one of the eight upper layers of Hell, with infernal dukes ruling fiefdoms
+within it. These layers are immense in size and composed of hundreds or even thousands of smaller
+subdomains, each of which may be the size of a continent or as small as a strange and secret city.
+The environments, themes, and traits of each layer are as unique as the archdevils themselves and
+can shift and change in response to the mood and intention of its archdevil master. An archdevil
+does not exert total control over its realm, though, and powerful adventurers can infiltrate a layer
+and accomplish various goals without arousing the anger of its archdevil overlord - if they are
+careful.
+
+An archdevil gains the following additional powers while in its realm (the statistics presented on
+the following pages do not include these abilities):
+
+- **Mythic**: An archdevil functions as a 10th-rank mythic creature (Pathfinder RPG Mythic
+  Adventures 176), including having the [mythic power](ref/umr/mythic-power) ability (10/day, surge
+  +1d12). It can expend uses of mythic power to use the mythic versions of any
+  [spell-like ability](ref/umr/spell-like-abilities) denoted with a superscript "M," as if the
+  ability were a mythic spell.
+- Use of the following [spell-like abilities](ref/umr/spell-like-abilities) at will -
+  [demand](ref/spell/demand), [discern location](ref/spell/discern-location),
+  [fabricate](ref/spell/fabricate), [major creation](ref/spell/major-creation), and
+  [polymorph any object](ref/spell/polymorph-any-object) (when used on objects or creatures that are
+  native to the realm, the polymorph duration factor increases by 6).
+- Use of the following spell-like abilities once per day: [binding](ref/spell/binding) and
+  [miracle](ref/spell/miracle) (limited to physical effects that manipulate the realm or to effects
+  that are relevant to the archdevil's area of concern).
+- **Heightened Awareness (Ex)**: An archdevil gains a +10 insight bonus on
+  [Sense Motive](ref/skill/sense-motive) checks and Initiative checks.
+
+### Archdevils in a Campaign
+
+Each archdevil is a unique creature ranging in power from CR 26 to CR 30. Their CRs have no impact
+on their standing or influence in Hell's hierarchy. Between raw power, ingenious contingencies, and
+legions of servants, Asmodeus's deputies share roughly similar potential for nefariousness and ruin.
+In any case, archdevils are generally beyond the reach of most mortal heroes, and should not be
+placed in an adventure without careful consideration. In most cases, they are best used as the final
+enemies of a long campaign - especially campaigns in which the PCs themselves are mythic
+characters - and even getting an audience with one should be a memorable event.
+
+Yet while archdevils are beyond the abilities of most heroes to combat directly, they are perfect
+puppet masters and masterminds, inspiring and directing monsters, mortals, and entire cults at every
+level of a campaign. Halting a sinister ritual to unleash an archdevil on the world is a classic
+capstone, allowing a brief encounter with the archdevil and its minions before the ritual is halted
+and the archdevil forced back to Hell. Alternatively, the heroes can work to destroy an archdevil's
+resources, imposing increasing penalties on it and gathering potent weapons to use against it,
+allowing PCs to face the archdevil at a diminished CR or with
+[negative levels](ref/rule/energy-drain-and-negative-levels) (even though they are normally immune
+to negative levels) to represent its reduced power... until the archdevil can rebuild and recover
+its strength.
+
 ### Members of This Family:
 
 - [Baalzebul](ref/monster/archdevil-baalzebul)
