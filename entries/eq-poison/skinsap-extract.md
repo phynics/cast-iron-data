@@ -25,6 +25,8 @@ Weight: —
 
 **Save:** Fortitude DC 16
 
+**Onset:** immediate
+
 **Frequency:** 1/round for 6 rounds
 
 **Initial effect:** staggered and confused (see text)

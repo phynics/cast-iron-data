@@ -27,7 +27,7 @@ Weight: —
 
 **Frequency:** 1/round for 6 rounds
 
-**Initial effect:** Dexterity damage 1d2 and Constitution drain 1
+**Initial effect:** Dexterity drain 1d2 and Constitution drain 1
 
 **Secondary effect:** sickened for 1 minute
 

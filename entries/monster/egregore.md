@@ -13,6 +13,7 @@ page = "104"
 
 [fields]
 kind = "creature"
+cr = "10"
 creature_type = "aberration"
 size = "large"
 alignment = "neutral"

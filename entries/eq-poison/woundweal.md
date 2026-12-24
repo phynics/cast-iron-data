@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "adventurers-armory"
-page = "19"
+page = "18"
 
 [fields]
 kind = "item"
@@ -31,7 +31,7 @@ Weight: —
 
 **Effect:** impaired healing (see description)
 
-**Cure:** 2 saves
+**Cure:** 2 consecutive saves
 
 This gritty black paste is a poison that interferes with an afflicted creature's ability to recover
 from injuries. All Heal checks applied to the creature suffer a -10 penalty. In addition, anyone

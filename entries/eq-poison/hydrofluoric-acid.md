@@ -29,7 +29,7 @@ Weight: —
 
 **Frequency:** 1/round for 6 rounds
 
-**Effect:** Strength damage 1d2, Constitution damage 1d2, and 2d6 acid
+**Effect:** 1 Str drain, 1d2 Con damage, and 2d6 acid damage
 
 **Cure:** 2 consecutive saves
 

@@ -32,4 +32,4 @@ Weight: —
 
 **Frequency:** 1/minute for 6 minutes
 
-**Effect:** Constitution damage 1d6 and paralyzed
+**Effect:** Constitution damage 1d6 and paralyzed for 1 minute

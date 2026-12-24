@@ -1,7 +1,7 @@
 +++
 id = "ref/eq-poison/nights-eye-dust"
 kind = "item"
-title = "Nights-eye dust"
+title = "Night's-eye dust"
 source_ids = ["adventurers-armory-2"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "nights_eye_dust", path = "json/equipment_poisons.json" },
@@ -23,7 +23,9 @@ Weight: —
 
 **Type:** Poison (Inhaled)
 
-**Save:** Fortitude DC 13
+**Save:** Fortitude DC 14
+
+**Onset:** immediate
 
 **Frequency:** 1/round for 6 rounds
 

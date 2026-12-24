@@ -29,6 +29,6 @@ Weight: —
 
 **Frequency:** 1/day
 
-**Effect:** Strength damage 1d2, Constitution drain 1, and fatigued
+**Effect:** Strength drain 1d2, Constitution drain 1, and fatigued
 
 **Cure:** 3 consecutive saves

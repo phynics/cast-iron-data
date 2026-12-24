@@ -28,9 +28,9 @@ Weight: —
 
 **Save:** Fortitude DC 18
 
-**Frequency:** 1/round for 6 rounds
+**Frequency:** 1/round for 1d6 rounds
 
-**Effect:** uncontrollble laughter (as per hideous laughter)
+**Effect:** uncontrollable laughter (as per hideous laughter)
 
 **Cure:** 2 consecutive saves
 

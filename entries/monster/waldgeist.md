@@ -13,6 +13,7 @@ page = "90"
 
 [fields]
 kind = "creature"
+cr = "8"
 creature_type = "undead"
 subtypes = ["incorporeal"]
 size = "small"
