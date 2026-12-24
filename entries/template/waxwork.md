@@ -14,9 +14,9 @@ page = "246"
 kind = "none"
 +++
 
-**Inherited:** present
-
 **Challenge rating:** Varies
+
+**Inherited:** present
 
 The practice of making sculptures from wax dates back to the earliest humanoid civilizations. Only
 the medium of wax can so closely duplicate the transparency of skin. Often, creators use powerful

@@ -16,9 +16,9 @@ kind = "none"
 
 **Acquired:** present
 
-**Inherited:** present
-
 **Challenge rating:** +1
+
+**Inherited:** present
 
 "Fey animal" is an inherited or acquired template that can be added to a living, corporeal animal
 (referred to hereafter as the base creature). A fey animal uses all the base creature's statistics

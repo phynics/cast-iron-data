@@ -16,9 +16,9 @@ kind = "none"
 
 **Acquired:** present
 
-**Inherited:** present
-
 **Challenge rating:** +2
+
+**Inherited:** present
 
 Half-dragons are only rarely the result of dragons mating with other creatures - most are the result
 of strange magical experiments. In most cases, a successful creation breeds true with others of its

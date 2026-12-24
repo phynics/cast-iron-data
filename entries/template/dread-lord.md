@@ -16,9 +16,9 @@ kind = "none"
 
 **Acquired:** present
 
-**Inherited:** present
-
 **Challenge rating:** +1
+
+**Inherited:** present
 
 Dread lords are intrinsically tied to the territories they inhabit, either through ancestry or by
 claiming them in costly battle. Ambitious and cunning in their pursuit of land and glory, once dread

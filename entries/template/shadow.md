@@ -17,9 +17,9 @@ page = "110"
 kind = "none"
 +++
 
-**Inherited:** present
-
 **Challenge rating:** +1
+
+**Inherited:** present
 
 "Shadow creature" is an inherited template that can be added to any living creature, referred to
 hereafter as the base creature. A shadow creature retains all the base creature's statistics and

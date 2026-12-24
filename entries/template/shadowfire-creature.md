@@ -14,9 +14,9 @@ page = "157"
 kind = "none"
 +++
 
-**Inherited:** present
-
 **Challenge rating:** +1
+
+**Inherited:** present
 
 Created through rituals that suffused elemental fire with the dark corruption of shadow, shadowfire
 creatures were spawned from an evil cult. Cruelly transformed from their true forms by their ancient

@@ -14,9 +14,9 @@ page = "82"
 kind = "none"
 +++
 
-**Inherited:** present
-
 **Challenge rating:** +1
+
+**Inherited:** present
 
 Creatures born of mortal flesh infused with the essence of the outer god
 [Yog-Sothoth](ref/faith/yog-sothoth), these deviant children are often tasked with preparing the

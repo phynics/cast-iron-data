@@ -14,9 +14,9 @@ page = "120"
 kind = "none"
 +++
 
-**Inherited:** present
-
 **Challenge rating:** +1
+
+**Inherited:** present
 
 Foo creatures are benevolent guardian spirits that hail originally from the Outer Plane of
 [Nirvana](ref/rule/nirvana), where they spend their days cavorting in the idyllic wilds or aiding

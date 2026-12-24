@@ -14,9 +14,9 @@ page = "192"
 kind = "none"
 +++
 
-**Inherited:** present
-
 **Challenge rating:** +1
+
+**Inherited:** present
 
 While most [giants](ref/subtype/giant) have the physical features of the type of giant of their
 immediate ancestors, occasionally a giant gives birth to a child who has physical traits associated

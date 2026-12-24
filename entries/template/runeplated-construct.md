@@ -16,9 +16,9 @@ kind = "none"
 
 **Acquired:** present
 
-**Inherited:** present
-
 **Challenge rating:** +1
+
+**Inherited:** present
 
 Wizards in ancient Thassilon each specialized in one of seven schools of magic, a practice that
 carried over to their production of magical constructs.

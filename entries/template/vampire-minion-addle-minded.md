@@ -14,9 +14,9 @@ page = "236"
 kind = "none"
 +++
 
-**Acquired:** present
-
 **Addle Minded**
+
+**Acquired:** present
 
 **Challenge rating:** +0
 

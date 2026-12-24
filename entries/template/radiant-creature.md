@@ -16,9 +16,9 @@ kind = "none"
 
 **Acquired:** present
 
-**Inherited:** present
-
 **Challenge rating:** +1
+
+**Inherited:** present
 
 **Simple:** present
 

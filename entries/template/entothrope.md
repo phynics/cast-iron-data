@@ -16,9 +16,9 @@ kind = "none"
 
 **Acquired:** present
 
-**Inherited:** present
-
 **Challenge rating:** +1 (see text)
+
+**Inherited:** present
 
 Entothropes are [humanoids](ref/type/humanoid) with the ability to turn into large insects and
 insect-humanoid hybrids.

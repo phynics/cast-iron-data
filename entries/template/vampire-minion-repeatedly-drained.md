@@ -14,9 +14,9 @@ page = "236"
 kind = "none"
 +++
 
-**Acquired:** present
-
 **Repeatedly Drained**
+
+**Acquired:** present
 
 **Challenge rating:** -1
 

@@ -19,9 +19,9 @@ kind = "none"
 
 **Acquired:** present
 
-**Inherited:** present
-
 **Challenge rating:** +1
+
+**Inherited:** present
 
 Lycanthropes are humanoids with the ability to turn into animals and animal-humanoid hybrid shapes.
 Natural lycanthropes are born with this ability and have perfect control over their shapechanging.

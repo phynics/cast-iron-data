@@ -16,9 +16,9 @@ kind = "none"
 
 **Acquired:** present
 
-**Inherited:** present
-
 **Challenge rating:** +2
+
+**Inherited:** present
 
 Cursed lords gain dominion over their lands through evil deeds that result in powerful curses that
 trap them within their realms. They have all the abilities of
