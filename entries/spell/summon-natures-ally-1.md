@@ -106,7 +106,6 @@ the summoning spell's type match your alignment.
 |3|Monitor lizard|-|
 |3|Shark|-|
 |3|Wolverine|-|
-|4|Anhana|-|
 |4|Ant, giant (drone)|-|
 |4|Bison (herd animal)|-|
 |4|Deinonychus (dinosaur)|-|
@@ -162,3 +161,6 @@ the summoning spell's type match your alignment.
 |8|Purple worm|-|
 |9|Pixie (w/irresistible dance and sleep arrows)|-|
 |9|Storm giant|-|
+
+> _Pathfinder Adventure Path \#116: Fangs of War (p. 82): an [anhana](ref/monster/anhana) can be
+> summoned with a summon nature's ally IV spell._
