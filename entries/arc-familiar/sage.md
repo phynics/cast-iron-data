@@ -24,7 +24,7 @@ features = [
 ]
 trades = [
   { replaces = "Alertness", feature = "alertness", by = ["sage-s-knowledge"] },
-  { replaces = "the familiar's ability to share its master's skill ranks", feature = "skills", by = ["sage-s-knowledge"] },
+  { replaces = "the familiar's ability to share its master's skill ranks", feature = "skills", power = "master's skill ranks", by = ["sage-s-knowledge"] },
   { alters = "The familiar's Intelligence score and natural armor adjustment", feature = "int", by = ["dazzling-intellect"] },
   { alters = "The familiar's Intelligence score and natural armor adjustment", feature = "natural-armor-adj", by = ["dazzling-intellect"] },
 ]
