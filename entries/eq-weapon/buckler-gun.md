@@ -41,4 +41,5 @@ Misfire: 1 (5 ft.)
 Capacity: 2
 Category: One-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::
