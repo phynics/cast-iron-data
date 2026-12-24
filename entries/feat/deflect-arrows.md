@@ -7,9 +7,6 @@ source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "deflect_arrows", path = "json/feat04.json" },
 ]
-relations = [
-  { kind = "prerequisite", target = "ref/feat/shield-focus", label = "or" },
-]
 [[sources]]
 publication = "core-rulebook"
 page = "121"
