@@ -64,6 +64,11 @@ longer resolves, a book has no slot in the app's `sources/published-books.txt`, 
 unreachable. To run it locally, see "Check locally" in the
 [README](README.md).
 
+The workflow then reads the compiled library with the code of the released app (`release` branch of
+Cast Iron, `scripts/released-app-check.py`), because an app that has not updated itself yet can still
+download the newest library. When that step fails, the change needs a higher `SCHEMA_VERSION` in the
+app before it can go into a tag.
+
 `check` fails with a message like `entries/rule/ambush.md:14: unknown link target
 `ref/skill/stealh``. The message names the file and line. It also fails when a typed field
 disagrees with the body, and names both places.
