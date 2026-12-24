@@ -20,7 +20,7 @@ price = "200 gp"
 
 ::: statblock
 Price: 200 gp
-Price of Passage: 2 cp (heavy), 2 cp (light), 2 cp (medium)
+Price of Passage: (per mile) 2 cp
 Category: Transport, Land
 :::
 

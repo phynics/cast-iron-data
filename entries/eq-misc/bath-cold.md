@@ -14,14 +14,14 @@ page = "99"
 kind = "item"
 category = "Miscellaneous Equipment"
 price = "2 cp"
-weight = "- (cold, hot, public)"
+weight = "-"
 +++
 
 ## Bath
 
 ::: statblock
 Price: 2 cp
-Weight: - (cold, hot, public)
+Weight: -
 Category: Lodging/Services
 :::
 

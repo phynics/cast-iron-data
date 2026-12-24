@@ -13,7 +13,7 @@ page = "62"
 [fields]
 kind = "item"
 category = "Magic Special Abilities"
-price = "(+3,750 gp), Improved (+15,000 gp), Greater (+33,750 gp)"
+price = "+3,750 gp"
 weight = "-"
 slot = "none"
 aura = "varies"
@@ -24,7 +24,7 @@ caster_level = "5th"
 Aura: varies
 CL: 5th
 Slot: none
-Price: (+3,750 gp), Improved (+15,000 gp), Greater (+33,750 gp)
+Price: +3,750 gp
 Weight: -
 :::
 

@@ -27,7 +27,7 @@ weight = "400 lbs."
 
 ::: statblock
 Price: 50 gp
-Price of Passage: 3 cp (heavy), 2 cp (light), 2 cp (medium)
+Price of Passage: (per mile) 2 cp
 Category: Transport, Land
 :::
 
