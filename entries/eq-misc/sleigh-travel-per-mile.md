@@ -13,14 +13,13 @@ page = "87"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "100 gp"
+price = "2 cp per mile"
 +++
 
 ## Sleigh
 
 ::: statblock
-Price: 100 gp
-Price of Passage: (per mile) 2 cp
+Price: 2 cp per mile
 Category: Transport, Land
 :::
 

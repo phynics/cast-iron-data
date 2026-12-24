@@ -16,14 +16,13 @@ page = "159"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "50 gp"
+price = "2 cp per mile"
 +++
 
 ## Rowboat
 
 ::: statblock
-Price: 50 gp
-Price of Passage: (per mile) 2 cp
+Price: 2 cp per mile
 Category: Transport, Sea
 :::
 

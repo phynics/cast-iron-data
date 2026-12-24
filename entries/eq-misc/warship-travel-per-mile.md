@@ -16,14 +16,13 @@ page = "159"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "25,000 gp"
+price = "2 sp per mile"
 +++
 
 ## Warship
 
 ::: statblock
-Price: 25,000 gp
-Price of Passage: (per mile) 2 sp
+Price: 2 sp per mile
 Category: Transport, Sea
 :::
 

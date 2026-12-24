@@ -13,14 +13,13 @@ page = "87"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "200 gp (heavy), 50 gp (light), 100 gp (medium)"
+price = "2 cp per mile"
 +++
 
 ## Chariot
 
 ::: statblock
-Price: 200 gp (heavy), 50 gp (light), 100 gp (medium)
-Price of Passage: 2 cp (heavy), 2 cp (light), 2 cp (medium)
+Price: 2 cp per mile
 Category: Transport, Land
 :::
 

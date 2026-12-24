@@ -19,15 +19,13 @@ page = "163"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "100 gp (heavy), 50 gp (light), 75 gp (medium)"
-weight = "400 lbs."
+price = "2 cp per mile"
 +++
 
 ## Wagon
 
 ::: statblock
-Price: 100 gp (heavy), 50 gp (light), 75 gp (medium)
-Price of Passage: 3 cp (heavy), 2 cp (light), 2 cp (medium)
+Price: 2 cp per mile
 Category: Transport, Land
 :::
 

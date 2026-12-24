@@ -13,14 +13,13 @@ page = "159"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "-"
+price = "3 cp per mile"
 +++
 
 ## Coach cab
 
 ::: statblock
-Price: -
-Price of Passage: (per mile) 3 cp
+Price: 3 cp per mile
 Category: Transport, Land
 :::
 

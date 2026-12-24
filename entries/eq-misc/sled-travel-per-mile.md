@@ -13,14 +13,13 @@ page = "159"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "20 gp"
+price = "-"
 +++
 
 ## Sled
 
 ::: statblock
-Price: 20 gp
-Price of Passage: (per mile) -
+Price: -
 Category: Transport, Land
 :::
 

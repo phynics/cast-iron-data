@@ -16,14 +16,13 @@ page = "159"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "3,000 gp"
+price = "1 sp per mile"
 +++
 
 ## Keelboat
 
 ::: statblock
-Price: 3,000 gp
-Price of Passage: (per mile) 1 sp
+Price: 1 sp per mile
 Category: Transport, Sea
 :::
 

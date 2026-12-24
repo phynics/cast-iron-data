@@ -13,14 +13,13 @@ page = "87"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "500 gp"
+price = "2 cp per mile"
 +++
 
 ## Ship's boat
 
 ::: statblock
-Price: 500 gp
-Price of Passage: (per mile) 2 cp
+Price: 2 cp per mile
 Category: Transport, Sea
 :::
 
