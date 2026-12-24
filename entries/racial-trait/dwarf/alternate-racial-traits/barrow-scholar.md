@@ -1,0 +1,21 @@
++++
+id = "ref/racial-trait/dwarf/alternate-racial-traits/barrow-scholar"
+kind = "racial_trait"
+title = "Barrow Scholar"
+source_ids = ["horror-adventures"]
+section = ["Races", "Dwarves", "Alternate Racial Traits"]
+tags = ["alternate", "dwarf"]
+relations = [
+  { kind = "part", target = "ref/race/dwarf", label = "alternate" },
+]
+[[sources]]
+publication = "horror-adventures"
+page = "38"
+
+[fields]
+kind = "racial_trait"
+alternate = true
++++
+
+Dwarves with this racial trait gain a +2 racial bonus on Knowledge (religion) checks to identify
+undead and can attempt them untrained. This racial trait replaces stonecunning.
