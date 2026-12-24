@@ -13,7 +13,7 @@ page = "88"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Monster"]
 prerequisites = "Bite attack, Large or larger, swallow whole universal monster ability."
 benefit = "As a full-round action, you can completely consume a dead, unconscious, paralyzed, or otherwise helpless humanoid creature that you could normally swallow with your swallow whole ability. When you do, you deal bite damage as a critical hit and swallow the humanoid as your swallow whole special ability."
 +++

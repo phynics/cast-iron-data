@@ -14,12 +14,13 @@ page = "87"
 [fields]
 kind = "feat"
 feat_types = ["Story"]
-prerequisites = "You have encountered a ghost or haunt."
+prerequisites = "You have encountered a ghost or haunt, or have the Bones, the Died, the Raised Among the Dead, or The Dead One background (all of which are found in Ultimate Campaign)."
 benefit = "Whenever you communicate with a ghost or haunt, whether while adventuring or through use of spells such as call spirit, speak with haunt, and speak with dead, or seances and talking boards, you gain a +2 bonus on Diplomacy and Sense Motive checks. The GM can also extend this benefit to any intelligent undead creature that has an interest in being laid to rest. If you have more than 10 ranks in either these skills, you instead gain a +4 bonus on the appropriate skill."
 +++
 
 You have made it your life's work to put the dead to rest.\
-**Prerequisites:** You have encountered a ghost or haunt.\
+**Prerequisites:** You have encountered a ghost or haunt, or have the Bones, the Died, the Raised
+Among the Dead, or The Dead One background (all of which are found in Ultimate Campaign).\
 **Benefit:** Whenever you communicate with a ghost or haunt, whether while adventuring or through
 use of spells such as [call spirit](ref/spell/call-spirit),
 [speak with haunt](ref/spell/speak-with-haunt), and [speak with dead](ref/spell/speak-with-dead), or

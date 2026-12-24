@@ -14,14 +14,15 @@ page = "128"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Dex 19, Precise Shot, base attack bonus +11."
-prerequisite_feats = ["ref/feat/precise-shot"]
+prerequisites = "Dex 19, Point-Blank Shot, Precise Shot, base attack bonus +11."
+prerequisite_feats = ["ref/feat/point-blank-shot", "ref/feat/precise-shot"]
 benefit = "Your ranged attacks ignore the AC bonus granted to targets by anything less than total cover, and the miss chance granted to targets by anything less than total concealment. Total cover and total concealment provide their normal benefits against your ranged attacks."
 normal = "See the normal rules on the effects of cover and concealment in Combat."
 +++
 
 Your ranged attacks ignore anything but total concealment and cover.\
-**Prerequisites:** Dex 19, [Precise Shot](ref/feat/precise-shot), base attack bonus +11.\
+**Prerequisites:** Dex 19, [Point-Blank Shot](ref/feat/point-blank-shot),
+[Precise Shot](ref/feat/precise-shot), base attack bonus +11.\
 **Benefit:** Your ranged attacks ignore the AC bonus granted to targets by anything less than total
 cover, and the miss chance granted to targets by anything less than total concealment. Total cover
 and total concealment provide their normal benefits against your ranged attacks.\

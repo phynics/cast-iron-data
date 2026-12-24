@@ -14,13 +14,15 @@ page = "86"
 [fields]
 kind = "feat"
 feat_types = ["Story"]
-prerequisites = "You must have encountered a cult whose general alignment is opposite to yours on at least one axis or who threatened your beliefs or way of life."
+prerequisites = "You must have encountered a cult whose general alignment is opposite to yours on at least one axis or who threatened your beliefs or way of life, or you must have the Angelic Encounter, the False Witness, The Omen, or the Terrible Secret background (all of which are found in Ultimate Campaign)."
 benefit = "Choose an appropriate detect chaos/evil/good/law spell that would aid you in opposing your chosen enemy cult. You can cast this spell twice per day as a spell-like ability with a caster level equal to your character level."
 +++
 
 You have crossed paths with a cult opposed to everything in which you believe.\
 **Prerequisites:** You must have encountered a cult whose general alignment is opposite to yours on
-at least one axis or who threatened your beliefs or way of life.\
+at least one axis or who threatened your beliefs or way of life, or you must have the Angelic
+Encounter, the False Witness, The Omen, or the Terrible Secret background (all of which are found in
+Ultimate Campaign).\
 **Benefit:** Choose an appropriate [detect chaos/evil/good/law](ref/spell/detect-evil) spell that
 would aid you in opposing your chosen enemy cult. You can cast this spell twice per day as a
 [spell-like ability](ref/umr/spell-like-abilities) with a caster level equal to your character

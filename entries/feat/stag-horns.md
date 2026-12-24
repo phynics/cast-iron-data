@@ -13,7 +13,7 @@ page = "23"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Style"]
 prerequisites = "Dex 13, Charging Stag Style, Dodge, Improved Unarmed Strike, Mobility."
 prerequisite_feats = ["ref/feat/charging-stag-style", "ref/feat/dodge", "ref/feat/improved-unarmed-strike", "ref/feat/mobility"]
 benefit = "While using Charging Stag Style, if you make a successful unarmed attack at the end of a charge, you can attempt a free grapple check against the target of your charge without provoking an attack of opportunity."

@@ -13,7 +13,7 @@ page = "120"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat", "Critical"]
+feat_types = ["Combat"]
 prerequisites = "Base attack bonus +9."
 benefit = "You receive a +4 circumstance bonus on attack rolls made to confirm critical hits."
 +++

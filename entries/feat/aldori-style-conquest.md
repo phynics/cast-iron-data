@@ -13,7 +13,7 @@ page = "25"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Style"]
 prerequisites = "Aldori Style, Aldori Style Aegis, Alertness, Combat Reflexes, Exotic Weapon Proficiency (Aldori dueling sword), Weapon Finesse, Weapon Focus (Aldori dueling sword)."
 prerequisite_feats = ["ref/feat/aldori-style", "ref/feat/aldori-style-aegis", "ref/feat/alertness", "ref/feat/combat-reflexes", "ref/feat/exotic-weapon-proficiency", "ref/feat/weapon-finesse", "ref/feat/weapon-focus"]
 benefit = "When you attempt to parry an attack using Aldori Style Aegis, you do not take any penalties on the attack roll incurred from using Combat Expertise or fighting defensively."

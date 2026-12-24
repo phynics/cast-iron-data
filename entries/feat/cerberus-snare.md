@@ -16,13 +16,15 @@ kind = "feat"
 feat_types = ["Combat"]
 prerequisites = "Cerberus Style, base attack bonus +9 or monk level 9th."
 prerequisite_feats = ["ref/feat/cerberus-style"]
-benefit = "Whenever you damage an opponent with Cerberus Style, except that its duration is 1 round. Spell resistance applies; for the purpose of checks to overcome spell resistance, your caster level is equal to your character level."
+benefit = "Whenever you damage an opponent with Cerberus Style, that opponent cannot take 5-foot steps until the beginning of your next turn. Additionally, it is barred from dimensional travel. This effect functions as dimensional anchor, except that its duration is 1 round. Spell resistance applies; for the purpose of checks to overcome spell resistance, your caster level is equal to your character level."
 +++
 
 Your strikes latch onto your opponent like the jaws of a cerberus, preventing them from fleeing
 across planes.\
 **Prerequisites:** [Cerberus Style](ref/feat/cerberus-style), base attack bonus +9 or monk level
 9th.\
-**Benefit:** Whenever you damage an opponent with Cerberus Style, except that its duration is 1
-round. [Spell resistance](ref/rule/spell-resistance) applies; for the purpose of checks to overcome
-spell resistance, your caster level is equal to your character level.
+**Benefit:** Whenever you damage an opponent with Cerberus Style, that opponent cannot take 5-foot
+steps until the beginning of your next turn. Additionally, it is barred from dimensional travel.
+This effect functions as _[dimensional anchor](ref/spell/dimensional-anchor)_, except that its
+duration is 1 round. [Spell resistance](ref/rule/spell-resistance) applies; for the purpose of
+checks to overcome spell resistance, your caster level is equal to your character level.

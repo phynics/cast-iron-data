@@ -13,7 +13,7 @@ page = "13"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Style"]
 prerequisites = "Bludgeoner, Cudgeler Style, Cudgeler Sweep, base attack bonus +9 or monk level 9th."
 prerequisite_feats = ["ref/feat/bludgeoner", "ref/feat/cudgeler-style", "ref/feat/cudgeler-sweep"]
 benefit = "When you hit with a charge attack using the Cudgeler Style feat, your weapon deals damage as though it were one size category larger for 1 round or until it leaves your hand. When you successfully trip an opponent with the Cudgeler Sweep feat, your opponent must succeed at a Fortitude save (DC = 10 + your character level + your Strength modifier) or be stunned for 1 round."

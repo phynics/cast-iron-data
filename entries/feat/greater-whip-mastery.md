@@ -14,14 +14,15 @@ page = "103"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Improved Whip Mastery, Whip Mastery, base attack bonus +8."
-prerequisite_feats = ["ref/feat/improved-whip-mastery", "ref/feat/whip-mastery"]
+prerequisites = "Improved Whip Mastery, Weapon Focus (whip), Whip Mastery, base attack bonus +8."
+prerequisite_feats = ["ref/feat/improved-whip-mastery", "ref/feat/weapon-focus", "ref/feat/whip-mastery"]
 benefit = "You are so quick with your whip that you never drop it due to a failed disarm or trip combat maneuver attempt. Further, you gain the ability to grapple using your whip. To do so, use the normal grapple rules with the following changes."
 +++
 
 You can use a whip to make combat maneuvers with ease.\
 **Prerequisites:** [Improved Whip Mastery](ref/feat/improved-whip-mastery),
-[Whip Mastery](ref/feat/whip-mastery), base attack bonus +8.\
+[Weapon Focus](ref/feat/weapon-focus) (whip), [Whip Mastery](ref/feat/whip-mastery), base attack
+bonus +8.\
 **Benefit:** You are so quick with your [whip](ref/eq-weapon/whip) that you never drop it due to a
 failed [disarm](ref/rule/disarm) or [trip](ref/rule/trip) combat maneuver attempt. Further, you gain
 the ability to [grapple](ref/rule/grapple) using your whip. To do so, use the normal grapple rules

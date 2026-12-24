@@ -14,15 +14,15 @@ page = "91"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Dex 15, Int 13, Combat Expertise, Improved Disarm."
-prerequisite_feats = ["ref/feat/combat-expertise", "ref/feat/improved-disarm"]
+prerequisites = "Dex 15, Int 13, Combat Expertise, Improved Disarm, Two-Weapon Fighting."
+prerequisite_feats = ["ref/feat/combat-expertise", "ref/feat/improved-disarm", "ref/feat/two-weapon-fighting"]
 benefit = "While wielding two weapons, whenever you successfully use one weapon to disarm an opponent, you can spend a swift action to attack the opponent you attempted to disarm using your other weapon."
 +++
 
 You can use one of your two weapons to occupy your opponent's defenses while attacking with the
 other.\
 **Prerequisites:** Dex 15, Int 13, [Combat Expertise](ref/feat/combat-expertise),
-[Improved Disarm](ref/feat/improved-disarm).\
+[Improved Disarm](ref/feat/improved-disarm), [Two-Weapon Fighting](ref/feat/two-weapon-fighting).\
 **Benefit:** While wielding two weapons, whenever you successfully use one weapon to
 [disarm](ref/rule/disarm) an opponent, you can spend a swift action to attack the opponent you
 attempted to disarm using your other weapon.

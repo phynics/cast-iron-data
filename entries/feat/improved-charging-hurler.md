@@ -14,14 +14,15 @@ page = "105"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Charging Hurler."
-prerequisite_feats = ["ref/feat/charging-hurler"]
+prerequisites = "Charging Hurler, Point-Blank Shot."
+prerequisite_feats = ["ref/feat/charging-hurler", "ref/feat/point-blank-shot"]
 benefit = "When you use Charging Hurler, your target can be at any range up to your weapon's maximum range. If your target is within 30 feet, you gain a +2 bonus on damage rolls."
 normal = "Using Charging Hurler requires you to end your movement within 30 feet of your opponent."
 +++
 
 Every muscle in your body adds its force to your thrown weapons.\
-**Prerequisites:** [Charging Hurler](ref/feat/charging-hurler).\
+**Prerequisites:** [Charging Hurler](ref/feat/charging-hurler),
+[Point-Blank Shot](ref/feat/point-blank-shot).\
 **Benefit:** When you use Charging Hurler, your target can be at any range up to your weapon's
 maximum range. If your target is within 30 feet, you gain a +2 bonus on damage rolls.\
 **Normal:** Using Charging Hurler requires you to end your movement within 30 feet of your opponent.

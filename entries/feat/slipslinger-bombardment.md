@@ -7,6 +7,9 @@ source_ids = ["weapon-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "slipslinger_bombardment", path = "json/feat14.json" },
 ]
+relations = [
+  { kind = "prerequisite", target = "ref/feat/weapon-focus", label = "or" },
+]
 [[sources]]
 publication = "weapon-masters-handbook"
 page = "13"
@@ -14,8 +17,8 @@ page = "13"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Quick Draw, Slipslinger Grenadier, Slipslinger Style, Throw Anything, warslinger racial trait."
-prerequisite_feats = ["ref/feat/quick-draw", "ref/feat/slipslinger-grenadier", "ref/feat/slipslinger-style", "ref/feat/throw-anything"]
+prerequisites = "Quick Draw, Slipslinger Grenadier, Slipslinger Style, Throw Anything, Weapon Focus (sling) or weapon training (thrown) class feature, warslinger racial trait."
+prerequisite_feats = ["ref/feat/quick-draw", "ref/feat/slipslinger-grenadier", "ref/feat/slipslinger-style", "ref/feat/throw-anything", "ref/feat/weapon-focus"]
 benefit = "You can use a sling to hurl alchemical splash weapons as ammunition with Slipslinger Grenadier during an attack action or a full-attack action, loading your sling with such weapons as a free action."
 special = "This feat can't be used with alchemists' bombs."
 +++
@@ -24,7 +27,8 @@ You can sling a rain of splash weapons at your enemies.\
 **Prerequisites:** [Quick Draw](ref/feat/quick-draw),
 [Slipslinger Grenadier](ref/feat/slipslinger-grenadier),
 [Slipslinger Style](ref/feat/slipslinger-style), [Throw Anything](ref/feat/throw-anything),
-warslinger racial trait.\
+[Weapon Focus](ref/feat/weapon-focus) (sling) or weapon training (thrown) class feature, warslinger
+racial trait.\
 **Benefit:** You can use a [sling](ref/eq-weapon/sling) to hurl alchemical splash weapons as
 ammunition with Slipslinger Grenadier during an attack action or a full-attack action, loading your
 sling with such weapons as a free action.\

@@ -13,7 +13,7 @@ page = "86"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Monster"]
 prerequisites = "Engulf Revulsion; engulf or smother universal monster ability."
 prerequisite_feats = ["ref/feat/engulf-revulsion"]
 benefit = "When you successfully engulf or smother an opponent, successfully maintain a grapple combat maneuver on a smothered opponent, the opponent must succeed at a Will save (DC = 10 + 1/2 your Hit Dice + your Strength modifier) or become staggered for 1 round. This is a mind-affecting fear effect."
