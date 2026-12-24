@@ -13,15 +13,15 @@ page = "128"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "55 gp (masterwork), 5 gp (normal)"
-weight = "1 lb. (masterwork), 1 lb. (normal)"
+price = "5 gp"
+weight = "1 lb."
 +++
 
 ## Zip-line hook
 
 ::: statblock
-Price: 55 gp (masterwork), 5 gp (normal)
-Weight: 1 lb. (masterwork), 1 lb. (normal)
+Price: 5 gp
+Weight: 1 lb.
 :::
 
 This blunt iron hook secures to the user's forearm with a sturdy strap. When this item is hooked

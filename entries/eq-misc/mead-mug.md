@@ -13,15 +13,15 @@ page = "95"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "2 gp (gallon), 5 cp (mug)"
-weight = "8 lbs. (gallon), 1/2 lb. (mug)"
+price = "5 cp"
+weight = "1/2 lb."
 +++
 
 ## Mead
 
 ::: statblock
-Price: 2 gp (gallon), 5 cp (mug)
-Weight: 8 lbs. (gallon), 1/2 lb. (mug)
+Price: 5 cp
+Weight: 1/2 lb.
 :::
 
 This alcoholic beverage is made by fermenting honey and water. It may be flavored with spices,

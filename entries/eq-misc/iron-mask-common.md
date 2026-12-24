@@ -13,15 +13,15 @@ page = "15"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "75 gp (common), 150 gp (masterwork)"
-weight = "10 lbs. (common), 15 lbs. (masterwork)"
+price = "75 gp"
+weight = "10 lbs."
 +++
 
 ## Iron mask
 
 ::: statblock
-Price: 75 gp (common), 150 gp (masterwork)
-Weight: 10 lbs. (common), 15 lbs. (masterwork)
+Price: 75 gp
+Weight: 10 lbs.
 :::
 
 This plain but heavy iron helmet covers the entire head and fastens around the neck and shoulders.

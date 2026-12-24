@@ -13,15 +13,15 @@ page = "92"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "6 gp (10 in.), 8 cp (2 in.), 2 sp (5 in.)"
-weight = "1 lb. (10 in.), - (2 in.), - (5 in.)"
+price = "2 sp"
+weight = "-"
 +++
 
 ## Ball
 
 ::: statblock
-Price: 6 gp (10 in.), 8 cp (2 in.), 2 sp (5 in.)
-Weight: 1 lb. (10 in.), - (2 in.), - (5 in.)
+Price: 2 sp
+Weight: -
 :::
 
 This ball may be an inflated animal bladder, carved from light wood, fabric stuffed with cloth or

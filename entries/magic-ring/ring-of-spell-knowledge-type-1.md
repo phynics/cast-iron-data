@@ -14,7 +14,7 @@ page = "174"
 [fields]
 kind = "item"
 category = "Rings"
-price = "1,500 gp (type I), 6,000 gp (type II), 13,500 gp (type III), 24,000 gp (type IV)"
+price = "1,500 gp"
 weight = "-"
 slot = "ring"
 aura = "moderate or strong (no school)"
@@ -27,7 +27,7 @@ caster_level = "7th"
 Aura: moderate or strong (no school)
 CL: 7th
 Slot: ring
-Price: 1,500 gp (type I), 6,000 gp (type II), 13,500 gp (type III), 24,000 gp (type IV)
+Price: 1,500 gp
 Weight: -
 :::
 
@@ -48,5 +48,5 @@ purposes (storage and casting).
 
 ::: statblock
 Requirements: [Forge Ring](ref/feat/forge-ring), creator must be able to cast spells of the spell level to be granted
-Cost: 750 gp (type I), 3,000 gp (type II), 6,750 gp (type III), 12,000 gp (type IV)
+Cost: 750 gp
 :::

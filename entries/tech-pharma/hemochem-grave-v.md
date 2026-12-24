@@ -1,7 +1,7 @@
 +++
 id = "ref/tech-pharma/hemochem-grave-v"
 kind = "item"
-title = "Hemochem (grave V)"
+title = "Hemochem (grade V)"
 source_ids = ["technology-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hemochem_grave_v", path = "json/equipment_tech_pharmaceuticals.json" },
@@ -13,20 +13,20 @@ page = "34"
 [fields]
 kind = "item"
 category = "Pharmaceuticals"
-price = "250 gp (Grade I), 500 gp (Grade II), 750 gp (Grade III), 1,000 gp (Grade IV), 1,250 gp (Grade V)"
+price = "1,250 gp"
 +++
 
 ## Hemochem (Grade I)
 
 ::: statblock
-Price: 250 gp (Grade I), 500 gp (Grade II), 750 gp (Grade III), 1,000 gp (Grade IV), 1,250 gp (Grade V)
+Price: 1,250 gp
 :::
 
 ### Construction
 
 ::: statblock
 Craft DC: 23 (Grade I), DC 24 (Grade II), DC 25 (Grade III), DC 26 (Grade IV), DC 27 (Grade V)
-Cost: 125 gp (Grade I), 250 gp (Grade II), 375 gp (Grade III), 500 gp (Grade IV), 625 gp (Grade V)
+Cost: 625 gp
 :::
 
 [Craft Pharmaceutical](ref/feat/craft-pharmaceutical), [medical lab](ref/rule/crafting-laboratories)

@@ -13,7 +13,7 @@ page = "26"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "4,000 gp (+1 bonus), 16,000 gp (+2 bonus), 37,000 gp (+3 bonus), 64,000 gp (+4 bonus), 100,000 gp (+5 bonus)"
+price = "64,000 gp"
 weight = "1 lb."
 slot = "shoulders"
 aura = "faint abjuration and divination"
@@ -26,7 +26,7 @@ caster_level = "5th"
 Aura: faint abjuration and divination
 CL: 5th
 Slot: shoulders
-Price: 4,000 gp (+1 bonus), 16,000 gp (+2 bonus), 37,000 gp (+3 bonus), 64,000 gp (+4 bonus), 100,000 gp (+5 bonus)
+Price: 64,000 gp
 Weight: 1 lb.
 :::
 
@@ -43,5 +43,5 @@ insight bonus to his AC equal to the cloak's resistance bonus.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [anticipate peril](ref/spell/anticipate-peril), [resistance](ref/spell/resistance)
-Cost: 2,000 gp (+1 bonus), 8,000 gp (+2 bonus), 18,500 gp (+3 bonus), 32,000 gp (+4 bonus), 50,000 gp (+5 bonus)
+Cost: 32,000 gp
 :::

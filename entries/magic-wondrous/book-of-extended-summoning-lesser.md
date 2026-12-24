@@ -13,7 +13,7 @@ page = "283"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "750 gp (Lesser), 2,750 gp (Normal), 6,126 gp (Greater)"
+price = "750 gp"
 weight = "1 lb."
 slot = "none"
 aura = "strong conjuration"
@@ -26,7 +26,7 @@ caster_level = "17th"
 Aura: strong conjuration
 CL: 17th
 Slot: none
-Price: 750 gp (Lesser), 2,750 gp (Normal), 6,126 gp (Greater)
+Price: 750 gp
 Weight: 1 lb.
 :::
 
@@ -44,5 +44,5 @@ alignment. Once the book is used, it crumbles into cold ash and is destroyed.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), Extend Spell, [summon monster I](ref/spell/summon-monster-1)
-Cost: 375 gp (Lesser), 1,375 gp (Normal), 3,063 gp (Greater)
+Cost: 375 gp
 :::

@@ -13,15 +13,15 @@ page = "58"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "5 gp (common), 50 gp (masterwork)"
-weight = "4 lbs. (common), 5 lbs. (masterwork)"
+price = "50 gp"
+weight = "5 lbs."
 +++
 
 ## Survival kit
 
 ::: statblock
-Price: 5 gp (common), 50 gp (masterwork)
-Weight: 4 lbs. (common), 5 lbs. (masterwork)
+Price: 50 gp
+Weight: 5 lbs.
 :::
 
 A survival kit provides the necessary tools for day-to-day existence in a temperate wilderness. It

@@ -13,15 +13,15 @@ page = "28"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "20 gp (fake area map), 5 gp (fake coins)"
-weight = "- (fake area map), - (fake coins)"
+price = "20 gp"
+weight = "-"
 +++
 
 ## Lure
 
 ::: statblock
-Price: 20 gp (fake area map), 5 gp (fake coins)
-Weight: - (fake area map), - (fake coins)
+Price: 20 gp
+Weight: -
 :::
 
 Among Darklanders, the process of luring surface dwellers into danger is known as "deepbaiting."

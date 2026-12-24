@@ -13,7 +13,7 @@ page = "214"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "3,000 gp (+1), 12,000 gp (+2), 27,000 gp (+3), 48,000 gp (+4), 75,000 gp (+5), 108,000 gp (+6), 147,000 gp (+7)"
+price = "147,000 gp"
 weight = "1 lb."
 slot = "body"
 aura = "faint evocation"
@@ -26,7 +26,7 @@ caster_level = "5th"
 Aura: faint evocation
 CL: 5th
 Slot: body
-Price: 3,000 gp (+1), 12,000 gp (+2), 27,000 gp (+3), 48,000 gp (+4), 75,000 gp (+5), 108,000 gp (+6), 147,000 gp (+7)
+Price: 147,000 gp
 Weight: 1 lb.
 :::
 
@@ -53,5 +53,5 @@ have a +1 enhancement bonus to grant a melee weapon special ability.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [greater magic fang](ref/spell/magic-fang-greater), creator's caster level must be at least three times the bodywrap's bonus, plus any requirements of the melee weapon special abilities
-Cost: 1,500 gp (+1), 6,000 gp (+2), 13,500 gp (+3), 24,000 gp (+4), 37,500 gp (+5), 54,000 gp (+6), 73,500 gp (+7)
+Cost: 73,500 gp
 :::

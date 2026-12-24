@@ -25,14 +25,14 @@ page = "57"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 gp/dose Perfume (common), 100 gp/dose Perfume (exotic), 10 gp/dose Perfume (rare)"
+price = "1 gp/dose"
 weight = "- Perfume (common), - Perfume (exotic), - Perfume (rare)"
 +++
 
 ## Perfume/Cologne
 
 ::: statblock
-Price: 1 gp/dose Perfume (common), 100 gp/dose Perfume (exotic), 10 gp/dose Perfume (rare)
+Price: 1 gp/dose
 Weight: - Perfume (common), - Perfume (exotic), - Perfume (rare)
 :::
 

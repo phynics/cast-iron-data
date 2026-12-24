@@ -13,7 +13,7 @@ page = "16"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "2,700 gp (+1 bonus), 10,800 gp (+2 bonus), 24,300 gp (+3 bonus), 43,200 gp (+4 bonus), 67,500 gp (+5 bonus)"
+price = "24,300 gp"
 weight = "4 lbs."
 slot = "shoulders"
 aura = "faint abjuration"
@@ -26,7 +26,7 @@ caster_level = "5th"
 Aura: faint abjuration
 CL: 5th
 Slot: shoulders
-Price: 2,700 gp (+1 bonus), 10,800 gp (+2 bonus), 24,300 gp (+3 bonus), 43,200 gp (+4 bonus), 67,500 gp (+5 bonus)
+Price: 24,300 gp
 Weight: 4 lbs.
 :::
 
@@ -41,5 +41,5 @@ and applies only to the mount).
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [resistance](ref/spell/resistance), creator's caster level must be at least three times the cloak's bonus
-Cost: 1,350 gp (+1 bonus), 5,400 gp (+2 bonus), 12,150 gp (+3 bonus), 21,600 gp (+4 bonus), 33,750 gp (+5 bonus)
+Cost: 12,150 gp
 :::

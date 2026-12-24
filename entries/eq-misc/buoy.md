@@ -16,13 +16,13 @@ page = "181"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "5 sp (common), 10 gp (superior)"
-weight = "16 lbs. (common), 30 lbs. (superior)"
+price = "5 sp"
+weight = "16 lbs."
 +++
 
 ::: statblock
-Price: 5 sp (common), 10 gp (superior)
-Weight: 16 lbs. (common), 30 lbs. (superior)
+Price: 5 sp
+Weight: 16 lbs.
 :::
 
 A buoy is used to mark a specific spot in a lake, river, or similar body of water, making it

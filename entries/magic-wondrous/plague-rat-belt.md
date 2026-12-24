@@ -13,7 +13,7 @@ page = "213"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "5,200 gp (normal), 11,200 gp (greater)"
+price = "5,200 gp"
 weight = "1 lb."
 slot = "belt"
 aura = "moderate transmutation"
@@ -24,7 +24,7 @@ caster_level = "8th"
 Aura: moderate transmutation
 CL: 8th
 Slot: belt
-Price: 5,200 gp (normal), 11,200 gp (greater)
+Price: 5,200 gp
 Weight: 1 lb.
 :::
 
@@ -42,5 +42,5 @@ a +2 enhancement bonus to Dexterity and Constitution. Treat this as a
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bear's endurance](ref/spell/bears-endurance), [neutralize poison](ref/spell/neutralize-poison), [remove disease](ref/spell/remove-disease), [cat's grace](ref/spell/cats-grace) (greater plague rat belt only)
-Cost: 2,600 gp (normal), 5,600 gp (greater)
+Cost: 2,600 gp
 :::

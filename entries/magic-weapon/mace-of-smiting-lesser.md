@@ -16,20 +16,20 @@ page = "471"
 [fields]
 kind = "item"
 category = "Magic Weapons"
-price = "lesser (16,012 gp), normal (75,312 gp)"
+price = "16,012 gp"
 weight = "8 lbs."
 slot = "none"
 aura = "moderate transmutation"
-caster_level = "7th (lesser), 11th (normal)"
+caster_level = "7th"
 +++
 
 ## Mace of Smiting
 
 ::: statblock
 Aura: moderate transmutation
-CL: 7th (lesser), 11th (normal)
+CL: 7th
 Slot: none
-Price: lesser (16,012 gp), normal (75,312 gp)
+Price: 16,012 gp
 Weight: 8 lbs.
 :::
 
@@ -46,5 +46,5 @@ throw). A critical hit dealt to an outsider deals ×4 damage rather than ×2.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disintegrate](ref/spell/disintegrate)
-Cost: 9,512 gp (lesser), 39,312 gp (normal)
+Cost: 9,512 gp
 :::

@@ -13,7 +13,7 @@ page = "8"
 [fields]
 kind = "item"
 category = "Rods"
-price = "5,000 gp (lesser [up to 3rd-level spells]), 18,000 gp (normal [up to 6th-level spells]), 40,500 gp (greater [all spells])"
+price = "5,000 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "strong (no school)"
@@ -26,7 +26,7 @@ caster_level = "17th"
 Aura: strong (no school)
 CL: 17th
 Slot: none
-Price: 5,000 gp (lesser \[up to 3rd-level spells\]), 18,000 gp (normal \[up to 6th-level spells\]), 40,500 gp (greater \[all spells\])
+Price: 5,000 gp
 Weight: 5 lbs.
 :::
 
@@ -47,5 +47,5 @@ of 6th level or lower. A greater recondite rod can be used with spells of 8th le
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), [Empower Spell](ref/feat/empower-spell), the creator must know at least one spell that can be undercast
-Cost: 2,500 gp (lesser), 9,000 gp (normal), 20,250 gp (greater)
+Cost: 2,500 gp
 :::

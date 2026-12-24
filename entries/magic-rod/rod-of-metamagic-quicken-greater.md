@@ -16,7 +16,7 @@ page = "485"
 [fields]
 kind = "item"
 category = "Rods"
-price = "35,000 gp (lesser [up to 3rd-level spells]), 75,500 gp (normal [up to 6th-level spells]), 170,000 gp (greater [all spells])"
+price = "170,000 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "strong (no school)"
@@ -29,7 +29,7 @@ caster_level = "17th"
 Aura: strong (no school)
 CL: 17th
 Slot: none
-Price: 35,000 gp (lesser \[up to 3rd-level spells\]), 75,500 gp (normal \[up to 6th-level spells\]), 170,000 gp (greater \[all spells\])
+Price: 170,000 gp
 Weight: 5 lbs.
 :::
 
@@ -40,5 +40,5 @@ feat.
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), [Quicken Spell](ref/feat/quicken-spell)
-Cost: 17,500 gp (lesser), 37,750 gp (normal), 85,000 gp (greater)
+Cost: 85,000 gp
 :::

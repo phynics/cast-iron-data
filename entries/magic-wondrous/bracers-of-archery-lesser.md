@@ -16,20 +16,20 @@ page = "504"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "5,000 gp (lesser), 25,000 gp (greater)"
+price = "5,000 gp"
 weight = "1 lb."
 slot = "wrists"
 aura = "faint (lesser) or moderate (greater) transmutation"
-caster_level = "4th (lesser), 8th (greater)"
+caster_level = "4th"
 +++
 
 ## Bracers of Archery (Greater)
 
 ::: statblock
 Aura: faint (lesser) or moderate (greater) transmutation
-CL: 4th (lesser), 8th (greater)
+CL: 4th
 Slot: wrists
-Price: 5,000 gp (lesser), 25,000 gp (greater)
+Price: 5,000 gp
 Weight: 1 lb.
 :::
 
@@ -46,5 +46,5 @@ damage rolls.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Craft Wondrous Item](ref/feat/craft-wondrous-item), crafter must be proficient with a longbow or shortbow
-Cost: 2,500 gp (lesser), 12,500 gp (greater)
+Cost: 2,500 gp
 :::

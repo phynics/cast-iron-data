@@ -19,15 +19,15 @@ page = "185"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "10 gp (average), 50 gp (superior)"
-weight = "- (average), - (superior)"
+price = "10 gp"
+weight = "-"
 +++
 
 ## Loaded dice
 
 ::: statblock
-Price: 10 gp (average), 50 gp (superior)
-Weight: - (average), - (superior)
+Price: 10 gp
+Weight: -
 :::
 
 Most loaded dice are weighted, with a heavier substance included opposite the desired number. You

@@ -22,15 +22,15 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "15 gp (common), 50 gp (masterwork), 2,015 gp (mithral)"
-weight = "2 lbs. (common), 2 lbs. (masterwork), 2 lbs. (mithral)"
+price = "2,015 gp"
+weight = "2 lbs."
 +++
 
 ## Manacles
 
 ::: statblock
-Price: 15 gp (common), 50 gp (masterwork), 2,015 gp (mithral)
-Weight: 2 lbs. (common), 2 lbs. (masterwork), 2 lbs. (mithral)
+Price: 2,015 gp
+Weight: 2 lbs.
 Category: Adventuring Gear
 :::
 

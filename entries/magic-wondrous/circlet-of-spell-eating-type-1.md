@@ -13,7 +13,7 @@ page = "16"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,500 gp (Type I), 6,000 gp (Type II), 13,500 gp (Type III), 24,000 gp (Type IV)"
+price = "1,500 gp"
 weight = "-"
 slot = "head"
 aura = "moderate (no school)"
@@ -26,7 +26,7 @@ caster_level = "7th"
 Aura: moderate (no school)
 CL: 7th
 Slot: head
-Price: 1,500 gp (Type I), 6,000 gp (Type II), 13,500 gp (Type III), 24,000 gp (Type IV)
+Price: 1,500 gp
 Weight: -
 :::
 
@@ -47,5 +47,5 @@ creator can cast the first spell lost to the item once per day as a
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bestow curse](ref/spell/bestow-curse), [imbue with spell ability](ref/spell/imbue-with-spell-ability)
-Cost: 750 gp (Type I), 3,000 gp (Type II), 6,750 gp (Type III), 12,000 gp (Type IV)
+Cost: 750 gp
 :::

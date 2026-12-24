@@ -13,7 +13,7 @@ page = "63"
 [fields]
 kind = "item"
 category = "Rods"
-price = "1,500 gp (lesser [up to 3rd-level spells]), 5,500 gp (normal [up to 6th-level spells]), 12,250 gp (greater [all spells])"
+price = "1,500 gp"
 weight = "-"
 slot = "none"
 aura = "(no school)"
@@ -26,7 +26,7 @@ caster_level = "5th"
 Aura: (no school)
 CL: 5th
 Slot: none
-Price: 1,500 gp (lesser \[up to 3rd-level spells\]), 5,500 gp (normal \[up to 6th-level spells\]), 12,250 gp (greater \[all spells\])
+Price: 1,500 gp
 Weight: -
 :::
 
@@ -37,5 +37,5 @@ times per day as though using the Murky Spell feat.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [freedom of movement](ref/spell/freedom-of-movement)
-Cost: 750 gp (lesser), 2,750 gp (normal), 6,125 gp (greater)
+Cost: 750 gp
 :::

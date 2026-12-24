@@ -14,7 +14,7 @@ page = "171"
 [fields]
 kind = "item"
 category = "Rings"
-price = "18,000 gp (minor), 42,000 gp (major), 66,000 gp (greater)"
+price = "18,000 gp"
 weight = "-"
 slot = "ring"
 aura = "moderate conjuration"
@@ -27,7 +27,7 @@ caster_level = "7th"
 Aura: moderate conjuration
 CL: 7th
 Slot: ring
-Price: 18,000 gp (minor), 42,000 gp (major), 66,000 gp (greater)
+Price: 18,000 gp
 Weight: -
 :::
 
@@ -53,5 +53,5 @@ effect, it also negates the beneficial effect.
 
 ::: statblock
 Requirements: [Forge Ring](ref/feat/forge-ring), [restoration](ref/spell/restoration)
-Cost: 9,000 gp (minor), 21,000 gp (major), 33,000 gp (greater)
+Cost: 9,000 gp
 :::

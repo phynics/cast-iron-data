@@ -13,7 +13,7 @@ page = "28"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "40 gp (Iron), 80 gp (Cold Iron)"
+price = "80 gp"
 weight = "2 lbs."
 slot = "none"
 aura = "faint conjuration"
@@ -26,7 +26,7 @@ caster_level = "7th"
 Aura: faint conjuration
 CL: 7th
 Slot: none
-Price: 40 gp (Iron), 80 gp (Cold Iron)
+Price: 80 gp
 Weight: 2 lbs.
 :::
 
@@ -41,5 +41,5 @@ disappearing.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [minor creation](ref/spell/minor-creation)
-Cost: 20 gp (iron), 40 gp (cold iron)
+Cost: 40 gp
 :::

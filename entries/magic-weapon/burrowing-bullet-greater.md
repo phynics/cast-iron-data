@@ -16,7 +16,7 @@ page = "142"
 [fields]
 kind = "item"
 category = "Magic Weapons"
-price = "lesser (1,722 gp), greater (3,447 gp)"
+price = "3,447 gp"
 weight = "-"
 slot = "none"
 aura = "moderate necromancy"
@@ -29,7 +29,7 @@ caster_level = "3rd"
 Aura: moderate necromancy
 CL: 3rd
 Slot: none
-Price: lesser (1,722 gp), greater (3,447 gp)
+Price: 3,447 gp
 Weight: -
 :::
 
@@ -45,5 +45,5 @@ are harder to remove (DC 20 Heal check as a standard action).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [symbol of pain](ref/spell/symbol-of-pain) (burrowing bullet) or [symbol of stunning](ref/spell/symbol-of-stunning) (greater burrowing bullet)
-Cost: 861 gp (normal), 1,723 gp (greater)
+Cost: 1,723 gp
 :::

@@ -13,15 +13,15 @@ page = "27"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "257 gp (abberation), 224 gp (fey), 232 gp (ooze), 202 gp (regular)"
-weight = "15 1/2 lbs. (abberation), 15 1/2 lbs. (fey), 17 lbs. (ooze), 15 lbs. (regular)"
+price = "232 gp"
+weight = "17 lbs."
 +++
 
 ## Monster hunter's kit
 
 ::: statblock
-Price: 257 gp (abberation), 224 gp (fey), 232 gp (ooze), 202 gp (regular)
-Weight: 15 1/2 lbs. (abberation), 15 1/2 lbs. (fey), 17 lbs. (ooze), 15 lbs. (regular)
+Price: 232 gp
+Weight: 17 lbs.
 :::
 
 This kit includes a [bear trap](ref/eq-misc/bear-trap), a

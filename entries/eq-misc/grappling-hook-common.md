@@ -16,15 +16,15 @@ page = "158"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 gp (common), 2,001 gp (mithral)"
-weight = "4 lbs. (common), 2 lbs. (mithral)"
+price = "1 gp"
+weight = "4 lbs."
 +++
 
 ## Grappling hook
 
 ::: statblock
-Price: 1 gp (common), 2,001 gp (mithral)
-Weight: 4 lbs. (common), 2 lbs. (mithral)
+Price: 1 gp
+Weight: 4 lbs.
 :::
 
 Throwing a grappling hook requires a ranged attack roll, treating the hook as a thrown weapon with a

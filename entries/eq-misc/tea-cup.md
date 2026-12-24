@@ -16,15 +16,15 @@ page = "14"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "4 cp (ceremonial, cup), 2 cp (cup)"
-weight = "1/2 lb. (ceremonial, cup), 1/2 lb. (cup)"
+price = "2 cp"
+weight = "1/2 lb."
 +++
 
 ## Tea
 
 ::: statblock
-Price: 4 cp (ceremonial, cup), 2 cp (cup)
-Weight: 1/2 lb. (ceremonial, cup), 1/2 lb. (cup)
+Price: 2 cp
+Weight: 1/2 lb.
 :::
 
 A popular beverage in many regions, tea may be green or black, depending on when the leaves are

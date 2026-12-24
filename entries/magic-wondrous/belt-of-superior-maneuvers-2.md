@@ -13,7 +13,7 @@ page = "226"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "2,000 gp (+1), 8,000 gp (+2), 18,000 gp (+3), 32,000 gp (+4), 50,000 gp (+5)"
+price = "8,000 gp"
 weight = "-"
 slot = "belt"
 aura = "faint evocation"
@@ -26,7 +26,7 @@ caster_level = "5th"
 Aura: faint evocation
 CL: 5th
 Slot: belt
-Price: 2,000 gp (+1), 8,000 gp (+2), 18,000 gp (+3), 32,000 gp (+4), 50,000 gp (+5)
+Price: 8,000 gp
 Weight: -
 :::
 
@@ -41,5 +41,5 @@ additional use of her martial flexibility class feature each day.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [divine favor](ref/spell/divine-favor), creator's caster level must be at least triple the belt's bonus
-Cost: 1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5)
+Cost: 4,000 gp
 :::

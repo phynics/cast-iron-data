@@ -13,7 +13,7 @@ page = "31"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "20,000 gp (Lesser), 100,000 gp (Normal)"
+price = "100,000 gp"
 weight = "3 lbs."
 slot = "none"
 aura = "moderate divination"
@@ -26,7 +26,7 @@ caster_level = "10th"
 Aura: moderate divination
 CL: 10th
 Slot: none
-Price: 20,000 gp (Lesser), 100,000 gp (Normal)
+Price: 100,000 gp
 Weight: 3 lbs.
 :::
 
@@ -48,5 +48,5 @@ affect armies of size Large or smaller.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [tactical insight](ref/spell/tactical-insight)
-Cost: 10,000 gp (Lesser), 50,000 gp (Normal)
+Cost: 50,000 gp
 :::

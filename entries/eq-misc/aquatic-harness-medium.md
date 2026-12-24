@@ -13,15 +13,15 @@ page = "18"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "20 gp (Large), 10 gp (Medium)"
-weight = "3 lbs. (Large), 2 lbs. (Medium)"
+price = "10 gp"
+weight = "2 lbs."
 +++
 
 ## Aquatic harness
 
 ::: statblock
-Price: 20 gp (Large), 10 gp (Medium)
-Weight: 3 lbs. (Large), 2 lbs. (Medium)
+Price: 10 gp
+Weight: 2 lbs.
 :::
 
 This waxed leather harness is designed to withstand submersion and is adjustable to fit dolphins,

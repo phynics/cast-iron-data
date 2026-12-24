@@ -13,7 +13,7 @@ page = "29"
 [fields]
 kind = "item"
 category = "Piercings"
-price = "6,000 gp (Minor), 18,000 gp (Major), 32,000 gp (Greater)"
+price = "18,000 gp"
 slot = "eyes"
 aura = "faint transmutation"
 caster_level = "5th"
@@ -25,7 +25,7 @@ caster_level = "5th"
 Aura: faint transmutation
 CL: 5th
 Slot: eye
-Price: 6,000 gp (Minor), 18,000 gp (Major), 32,000 gp (Greater)
+Price: 18,000 gp
 Weight: —
 :::
 
@@ -43,5 +43,5 @@ low-light vision, the ability's range is doubled.
 
 ::: statblock
 Requirements: [Craft Shadow Piercing](ref/feat/craft-shadow-piercing), [keen senses](ref/spell/keen-senses) (minor), [darkvision](ref/spell/darkvision) (major and greater)
-Cost: 3,000 gp (Minor), 9,000 gp (Major), 16,000 gp (Greater)
+Cost: 9,000 gp
 :::

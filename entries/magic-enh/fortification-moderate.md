@@ -16,7 +16,7 @@ page = "463"
 [fields]
 kind = "item"
 category = "Magic Special Abilities"
-price = "light (+1 bonus), moderate (+3 bonus), heavy (+5 bonus)"
+price = "+3 bonus"
 weight = "-"
 slot = "armor/shield quality"
 aura = "strong abjuration"
@@ -29,7 +29,7 @@ caster_level = "13th"
 Aura: strong abjuration
 CL: 13th
 Slot: armor/shield quality
-Price: light (+1 bonus), moderate (+3 bonus), heavy (+5 bonus)
+Price: +3 bonus
 Weight: -
 :::
 

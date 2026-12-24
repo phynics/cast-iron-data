@@ -13,15 +13,15 @@ page = "80"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 gp (common), 20 gp (flying)"
-weight = "2 lbs. (common), 1 lb. (flying)"
+price = "1 gp"
+weight = "2 lbs."
 +++
 
 ## Squirrel
 
 ::: statblock
-Price: 1 gp (common), 20 gp (flying)
-Weight: 2 lbs. (common), 1 lb. (flying)
+Price: 1 gp
+Weight: 2 lbs.
 :::
 
 These tiny rodents are as common in the wild as rats are in cities. They typically eat nuts, seeds,

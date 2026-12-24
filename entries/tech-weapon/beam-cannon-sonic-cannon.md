@@ -20,7 +20,7 @@ weapon_kind = "projectile"
 ## Beam cannon (sonic cannon)
 
 ::: statblock
-Cost: 40,000 gp (arc cannon, laser cannon, zero cannon), 58,000 gp (EMP cannon, sonic cannon)
+Cost: 58,000 gp
 Type: two-handed ranged
 Proficiency: exotic (heavy weaponry)
 Weight: 18 lbs.
@@ -72,7 +72,7 @@ staggered for 1 round. A zero cannon costs 40,000 gp and has a Craft DC of 31.
 
 ::: statblock
 Craft DC: 31 (arc cannon, laser cannon, zero cannon), 33 (EMP cannon, sonic cannon)
-Cost: 20,000 gp (arc cannon, laser cannon, zero cannon), 29,000 gp (EMP cannon, sonic cannon)
+Cost: 29,000 gp
 :::
 
 [Craft Technological Arms and Armor](ref/feat/craft-technological-arms-and-armor),

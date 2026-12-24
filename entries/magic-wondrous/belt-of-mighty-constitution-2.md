@@ -16,7 +16,7 @@ page = "502"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6)"
+price = "4,000 gp"
 weight = "1 lb."
 slot = "belt"
 aura = "moderate transmutation"
@@ -29,7 +29,7 @@ caster_level = "8th"
 Aura: moderate transmutation
 CL: 8th
 Slot: belt
-Price: 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6)
+Price: 4,000 gp
 Weight: 1 lb.
 :::
 
@@ -41,5 +41,5 @@ Constitution of +2, +4, or +6. Treat this as a
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bear's endurance](ref/spell/bears-endurance)
-Cost: 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6)
+Cost: 2,000 gp
 :::

@@ -13,15 +13,15 @@ page = "20"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "105 gp (common), 380 gp (superior)"
-weight = "15 lbs. (common), 24 lbs. (superior)"
+price = "105 gp"
+weight = "15 lbs."
 +++
 
 ## Bounty hunter's kit
 
 ::: statblock
-Price: 105 gp (common), 380 gp (superior)
-Weight: 15 lbs. (common), 24 lbs. (superior)
+Price: 105 gp
+Weight: 15 lbs.
 :::
 
 This kit provides useful tools for bounty hunters. It includes basic maps showing major landmarks,

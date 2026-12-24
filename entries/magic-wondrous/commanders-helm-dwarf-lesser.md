@@ -13,7 +13,7 @@ page = "230"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "10,000 gp (Lesser), 16,000 gp (Greater), 24,000 gp (Superior)"
+price = "10,000 gp"
 weight = "1 lb."
 slot = "head"
 aura = "faint enchantment"
@@ -26,7 +26,7 @@ caster_level = "4th"
 Aura: faint enchantment
 CL: 4th
 Slot: head
-Price: 10,000 gp (Lesser), 16,000 gp (Greater), 24,000 gp (Superior)
+Price: 10,000 gp
 Weight: 1 lb.
 :::
 
@@ -52,5 +52,5 @@ apply to the feats that a dwarf wearer can grant when choosing from feats she po
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), the teamwork feat to be imbued, [tactical acumen](ref/spell/tactical-acumen), creator must be a dwarf
-Cost: 5,000 gp (Lesser), 8,000 gp (Greater), 12,000 gp (Superior)
+Cost: 5,000 gp
 :::

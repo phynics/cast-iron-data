@@ -22,15 +22,15 @@ page = "23"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "25 gp (guard), 15 gp (lap), 150 gp (riding)"
-weight = "25 lbs. (guard), 5 lbs. (lap), 50 lbs. (riding)"
+price = "25 gp"
+weight = "25 lbs."
 +++
 
 ## Dog
 
 ::: statblock
-Price: 25 gp (guard), 15 gp (lap), 150 gp (riding)
-Weight: 25 lbs. (guard), 5 lbs. (lap), 50 lbs. (riding)
+Price: 25 gp
+Weight: 25 lbs.
 :::
 
 Most dogs fall into one of the following categories.

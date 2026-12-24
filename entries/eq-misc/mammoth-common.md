@@ -13,14 +13,14 @@ page = "28"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "2,250 gp (combat-trained), 2,000 gp (common)"
+price = "2,000 gp"
 weight = "8 tons (combat-trained), 8 tons (common)"
 +++
 
 ## Mammoth
 
 ::: statblock
-Price: 2,250 gp (combat-trained), 2,000 gp (common)
+Price: 2,000 gp
 Weight: 8 tons (combat-trained), 8 tons (common)
 :::
 

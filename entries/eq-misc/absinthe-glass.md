@@ -13,15 +13,15 @@ page = "95"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "30 gp (bottle), 3 gp (glass)"
-weight = "1-1/2 lbs. (bottle), - (glass)"
+price = "3 gp"
+weight = "-"
 +++
 
 ## Absinthe
 
 ::: statblock
-Price: 30 gp (bottle), 3 gp (glass)
-Weight: 1-1/2 lbs. (bottle), - (glass)
+Price: 3 gp
+Weight: -
 :::
 
 This green alcoholic drink, made from wormwood, is rumored to enhance creativity, which makes it a

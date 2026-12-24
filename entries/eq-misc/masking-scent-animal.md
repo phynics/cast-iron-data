@@ -13,15 +13,15 @@ page = "207"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "25 gp (animal), 50 gp (humanoid), 100 gp (magical beast)"
-weight = "- (animal), - (humanoid), - (magical beast)"
+price = "25 gp"
+weight = "-"
 +++
 
 ## Masking scent
 
 ::: statblock
-Price: 25 gp (animal), 50 gp (humanoid), 100 gp (magical beast)
-Weight: - (animal), - (humanoid), - (magical beast)
+Price: 25 gp
+Weight: -
 :::
 
 This item comes in a variety of scents (matching any one animal, humanoid, or magical beast). One

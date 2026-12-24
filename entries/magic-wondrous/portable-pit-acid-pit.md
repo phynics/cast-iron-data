@@ -13,7 +13,7 @@ page = "21"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "2,890 gp (Blunt pit), 5,410 gp (Spiked pit), 10,090 gp (Acid pit), 14,410 gp (Persistent pit), 16,210 gp (Hungry pit)"
+price = "10,090 gp"
 weight = "1 lb."
 slot = "none"
 aura = "varies"
@@ -26,7 +26,7 @@ caster_level = "varies"
 Aura: varies
 CL: varies
 Slot: none
-Price: 2,890 gp (Blunt pit), 5,410 gp (Spiked pit), 10,090 gp (Acid pit), 14,410 gp (Persistent pit), 16,210 gp (Hungry pit)
+Price: 10,090 gp
 Weight: 1 lb.
 :::
 
@@ -76,5 +76,5 @@ Item, [spiked pit](ref/spell/spiked-pit).
 
 ::: statblock
 Requirements: Varies
-Cost: 5,050 gp (Acid pit), 1,450 gp (Blunt pit), 8,110 gp (Hungry pit), 7,210 gp (Persistent pit), 2,710 gp (Spiked pit)
+Cost: 5,050 gp
 :::

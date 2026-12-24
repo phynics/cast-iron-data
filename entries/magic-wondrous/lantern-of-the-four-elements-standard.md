@@ -13,7 +13,7 @@ page = "29"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,500 gp (standard), 6,500 gp (greater)"
+price = "1,500 gp"
 weight = "2 lbs."
 slot = "none"
 aura = "faint transmutation"
@@ -26,7 +26,7 @@ caster_level = "5th"
 Aura: faint transmutation
 CL: 5th
 Slot: none
-Price: 1,500 gp (standard), 6,500 gp (greater)
+Price: 1,500 gp
 Weight: 2 lbs.
 :::
 
@@ -54,5 +54,5 @@ once per day.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [endure elements](ref/spell/endure-elements), [light](ref/spell/light) (standard lantern of the four elements); Craft Wondrous Item, _endure elements, light,_ [air bubble](ref/spell/air-bubble), [levitate](ref/spell/levitate), [resist energy](ref/spell/resist-energy), [spider climb](ref/spell/spider-climb) (greater lantern of the four elements)
-Cost: 750 gp (standard), 3,250 gp (greater)
+Cost: 750 gp
 :::

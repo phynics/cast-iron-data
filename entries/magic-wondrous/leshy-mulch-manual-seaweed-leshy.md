@@ -13,7 +13,7 @@ page = "30"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "800 gp (Leaf Leshy), 1,125 gp (Gourd Leshy), 1,875 gp (Fungus Leshy), 3,600 gp (Seaweed Leshy)"
+price = "3,600 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "varies"
@@ -26,7 +26,7 @@ caster_level = "varies"
 Aura: varies
 CL: varies
 Slot: none
-Price: 800 gp (Leaf Leshy), 1,125 gp (Gourd Leshy), 1,875 gp (Fungus Leshy), 3,600 gp (Seaweed Leshy)
+Price: 3,600 gp
 Weight: 5 lbs.
 :::
 
@@ -43,5 +43,5 @@ lured into the body, with no percentile roll required.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [plant growth](ref/spell/plant-growth), [summon nature's ally III](ref/spell/summon-natures-ally-3)
-Cost: 1,250 gp (fungus lechy), 750 gp (gourd leshy), 500 gp (leaf leshy), 2,250 gp (seaweed leshy)
+Cost: 2,250 gp
 :::

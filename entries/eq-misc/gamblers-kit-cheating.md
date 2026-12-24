@@ -13,15 +13,15 @@ page = "56"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "300 gp (cheating), 75 gp (common)"
-weight = "5 lbs. (cheating), 5 lbs. (common)"
+price = "300 gp"
+weight = "5 lbs."
 +++
 
 ## Gambler's kit
 
 ::: statblock
-Price: 300 gp (cheating), 75 gp (common)
-Weight: 5 lbs. (cheating), 5 lbs. (common)
+Price: 300 gp
+Weight: 5 lbs.
 :::
 
 Particularly useful for travelers moving through areas too small or remote to support a full-time

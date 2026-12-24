@@ -13,7 +13,7 @@ page = "156"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "300 gp (Lesser), 1,000 gp (Normal), 2,500 gp (Greater)"
+price = "1,000 gp"
 weight = "-"
 slot = "none"
 aura = "strong conjuration"
@@ -26,7 +26,7 @@ caster_level = "17th"
 Aura: strong conjuration
 CL: 17th
 Slot: none
-Price: 300 gp (Lesser), 1,000 gp (Normal), 2,500 gp (Greater)
+Price: 1,000 gp
 Weight: -
 :::
 
@@ -41,5 +41,5 @@ one use of mythic power, the summoned creatures gain DR 5/epic, or DR 10/epic if
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Mythic Crafter](ref/feat/mythic-crafter), [Augment Summoning](ref/feat/augment-summoning), [heroism](ref/spell/heroism)
-Cost: 150 gp (Lesser), 500 gp (Normal), 1,250 gp (Greater)
+Cost: 500 gp
 :::

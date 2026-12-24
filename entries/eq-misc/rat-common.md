@@ -13,15 +13,15 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 gp (blue), 1 cp (common)"
-weight = "1 lb. (blue), 1 lb. (common)"
+price = "1 cp"
+weight = "1 lb."
 +++
 
 ## Rat
 
 ::: statblock
-Price: 1 gp (blue), 1 cp (common)
-Weight: 1 lb. (blue), 1 lb. (common)
+Price: 1 cp
+Weight: 1 lb.
 :::
 
 These Tiny rodents live everywhere and eat nearly anything. Despite having a reputation as

@@ -16,15 +16,15 @@ page = "159"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "3 sp (common, per day), 5 sp (good, per day), 1 sp (poor, per day)"
-weight = "- (common, per day), - (good, per day), - (poor, per day)"
+price = "3 sp"
+weight = "-"
 +++
 
 ## Meal
 
 ::: statblock
-Price: 3 sp (common, per day), 5 sp (good, per day), 1 sp (poor, per day)
-Weight: - (common, per day), - (good, per day), - (poor, per day)
+Price: 3 sp
+Weight: -
 :::
 
 The listed price is for a day's worth of meals. Poor meals might consist of bread, baked turnips,

@@ -16,15 +16,15 @@ page = "47"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "15 gp (common), 130 gp (deluxe)"
-weight = "25 lbs. (common), 15 lbs. (deluxe)"
+price = "130 gp"
+weight = "15 lbs."
 +++
 
 ## Dungeoneering kit
 
 ::: statblock
-Price: 15 gp (common), 130 gp (deluxe)
-Weight: 25 lbs. (common), 15 lbs. (deluxe)
+Price: 130 gp
+Weight: 15 lbs.
 :::
 
 This bundle of essential supplies for exploring ruins and abandoned cities includes two

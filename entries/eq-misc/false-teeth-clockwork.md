@@ -13,15 +13,15 @@ page = "13"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "100 gp (clockwork), 5 gp (common), 50 gp (masterwork)"
-weight = "1/2 lb. (clockwork), - (common), - (masterwork)"
+price = "100 gp"
+weight = "1/2 lb."
 +++
 
 ## False teeth
 
 ::: statblock
-Price: 100 gp (clockwork), 5 gp (common), 50 gp (masterwork)
-Weight: 1/2 lb. (clockwork), - (common), - (masterwork)
+Price: 100 gp
+Weight: 1/2 lb.
 :::
 
 These prosthetics are used as a replacement for lost or missing teeth. False teeth fashioned from

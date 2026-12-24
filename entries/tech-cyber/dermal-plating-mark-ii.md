@@ -13,17 +13,17 @@ page = "37"
 [fields]
 kind = "item"
 category = "Cybertech"
-price = "4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III), 64,000 gp (Mark IV), 100,000 gp (Mark V)"
-weight = "5 lbs. (Mark I), 5 lbs. (Mark II), 5 lbs. (Mark III), 5 lbs. (Mark IV), 5 lbs. (Mark V)"
+price = "16,000 gp"
+weight = "5 lbs."
 slot = "body"
 +++
 
 ## Dermal Plating (Mark I)
 
 ::: statblock
-Price: 4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III), 64,000 gp (Mark IV), 100,000 gp (Mark V)
+Price: 16,000 gp
 Slot: body
-Weight: 5 lbs. (Mark I), 5 lbs. (Mark II), 5 lbs. (Mark III), 5 lbs. (Mark IV), 5 lbs. (Mark V)
+Weight: 5 lbs.
 Install: DC 24 (Mark I), DC 26 (Mark II), DC 28 (Mark III), DC 30 (Mark IV), DC 32 (Mark V)
 Implantation: 2 (Mark I), 4 (Mark II), 4 (Mark III), 8 (Mark IV), 10 (Mark V)
 :::
@@ -32,7 +32,7 @@ Implantation: 2 (Mark I), 4 (Mark II), 4 (Mark III), 8 (Mark IV), 10 (Mark V)
 
 ::: statblock
 Craft DC: 24 (Mark I), DC 25 (Mark II), DC 26 (Mark III), DC 27 (Mark IV), DC 28 (Mark V)
-Cost: 2,000 gp (Mark I), 8,000 gp (Mark II), 18,000 gp (Mark III), 32,000 gp (Mark IV), 50,000 gp (Mark V)
+Cost: 8,000 gp
 :::
 
 [Craft Cybernetics](ref/feat/craft-cybernetics), [cybernetics lab](ref/rule/crafting-laboratories)

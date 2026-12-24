@@ -13,7 +13,7 @@ page = "27"
 [fields]
 kind = "item"
 category = "Rods"
-price = "14,000 gp (lesser [up to 3rd-level spells]), 54,000 gp (normal [up to 6th-level spells]), 121,500 gp (greater [all spells])"
+price = "121,500 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "strong (no school)"
@@ -26,7 +26,7 @@ caster_level = "17th"
 Aura: strong (no school)
 CL: 17th
 Slot: none
-Price: 14,000 gp (lesser \[up to 3rd-level spells\]), 54,000 gp (normal \[up to 6th-level spells\]), 121,500 gp (greater \[all spells\])
+Price: 121,500 gp
 Weight: 5 lbs.
 :::
 
@@ -37,5 +37,5 @@ though using the Familiar Spell feat.
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), [Familiar Spell](ref/feat/familiar-spell)
-Cost: 7,000 gp (lesser), 27,000 gp (normal), 60,750 gp (greater)
+Cost: 60,750 gp
 :::

@@ -13,20 +13,20 @@ page = "268-9"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "10,000 gp (minor), 20,000 gp (major)"
+price = "20,000 gp"
 weight = "1 lb."
 slot = "shoulders"
 aura = "faint (minor) or moderate (major) abjuration"
-caster_level = "5th (minor), 8th (major)"
+caster_level = "8th"
 +++
 
 ## Stone Cloak
 
 ::: statblock
 Aura: faint (minor) or moderate (major) abjuration
-CL: 5th (minor), 8th (major)
+CL: 8th
 Slot: shoulders
-Price: 10,000 gp (minor), 20,000 gp (major)
+Price: 20,000 gp
 Weight: 1 lb.
 :::
 
@@ -44,5 +44,5 @@ This effect can be dismissed as a free action.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [stone shape](ref/spell/stone-shape) (minor) or [stoneskin](ref/spell/stoneskin) (major)
-Cost: 5,000 gp (minor), 10,000 gp (major)
+Cost: 10,000 gp
 :::

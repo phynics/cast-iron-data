@@ -13,7 +13,7 @@ page = "46"
 [fields]
 kind = "item"
 category = "Technological Weapons"
-price = "750 gp (arc grenade), 6,000 gp (atom grenade), 250 gp (bang grenade), 3,300 gp (bio grenade), 750 gp (concussion grenade), 750 gp (EMP grenade), 750 gp (flash grenade), 750 gp (flechette grenade), 750 gp (fragmentation grenade), 70 gp (gas grenade), 2,250 gp (gravity grenade), 750 gp (inferno grenade), 1,600 gp (plasma grenade), 750 gp (soft grenade), 1,000 gp (sonic grenade), 750 gp (zero grenade)"
+price = "2,250 gp"
 weight = "1 lb. (all)"
 slot = "none"
 +++
@@ -21,7 +21,7 @@ slot = "none"
 ## Grenade
 
 ::: statblock
-Price: 750 gp (arc grenade), 6,000 gp (atom grenade), 250 gp (bang grenade), 3,300 gp (bio grenade), 750 gp (concussion grenade), 750 gp (EMP grenade), 750 gp (flash grenade), 750 gp (flechette grenade), 750 gp (fragmentation grenade), 70 gp (gas grenade), 2,250 gp (gravity grenade), 750 gp (inferno grenade), 1,600 gp (plasma grenade), 750 gp (soft grenade), 1,000 gp (sonic grenade), 750 gp (zero grenade)
+Price: 2,250 gp
 Slot: none
 Weight: 1 lb. (all)
 Capacity: -
@@ -32,7 +32,7 @@ Usage: disposable
 
 ::: statblock
 Craft DC: 20 (all)
-Cost: 375 gp (arc grenade), 3,000 gp (atom grenade), 125 gp (bang grenade), 1,650 gp (bio grenade), 375 gp (concussion grenade), 375 gp (EMP grenade), 375 gp (flash grenade), 375 gp (flechette grenade), 375 gp (fragmentation grenade), 375 gp (gas grenade), 1,125 gp (gravity grenade), 375 gp (inferno grenade), 800 gp (plasma grenade), 375 gp (soft grenade), 500 gp (sonic grenade), 375 gp (zero grenade)
+Cost: 1,125 gp
 :::
 
 [Craft Technological Arms and Armor](ref/feat/craft-technological-arms-and-armor),

@@ -22,15 +22,15 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "8 sp (signal), 9 sp (silent)"
-weight = "- (signal), - (silent)"
+price = "8 sp"
+weight = "-"
 +++
 
 ## Whistle
 
 ::: statblock
-Price: 8 sp (signal), 9 sp (silent)
-Weight: - (signal), - (silent)
+Price: 8 sp
+Weight: -
 :::
 
 With a DC 5 Perform (wind) check, you can use a whistle to signal the same sorts of situations as

@@ -13,7 +13,7 @@ page = "39"
 [fields]
 kind = "item"
 category = "Technological Gear"
-price = "10 gp (black), 360 gp (blue), 3 gp (brown), 90 gp (gray), 160 gp (green), 490 gp (orange), 1,000 gp (prismatic), 250 gp (red), 40 gp (white)"
+price = "490 gp"
 weight = "— (all)"
 slot = "none"
 +++
@@ -21,7 +21,7 @@ slot = "none"
 ## Access card
 
 ::: statblock
-Price: 10 gp (black), 360 gp (blue), 3 gp (brown), 90 gp (gray), 160 gp (green), 490 gp (orange), 1,000 gp (prismatic), 250 gp (red), 40 gp (white)
+Price: 490 gp
 Slot: none
 Weight: — (all)
 Capacity: -
@@ -32,7 +32,7 @@ Usage: -
 
 ::: statblock
 Craft DC: 16 (black), DC 21 (blue), DC 15 (brown), DC 18 (gray), DC 19 (green), DC 22 (orange), DC 23 (prismatic), DC 20 (red), DC 17 (white)
-Cost: 5 gp (black), 180 gp (blue), 1 gp, 5 sp (brown), 45 gp (gray), 80 gp (green), 245 gp (orange), 500 gp (prismatic), 125 gp (red), 20 gp (white)
+Cost: 245 gp
 :::
 
 [Craft Technological Item](ref/feat/craft-technological-item),

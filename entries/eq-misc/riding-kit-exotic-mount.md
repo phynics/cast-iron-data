@@ -16,15 +16,15 @@ page = "47"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "16 gp (common), 36 gp (exotic mount)"
-weight = "54 lbs. (common), 59 lbs. (exotic mount)"
+price = "36 gp"
+weight = "59 lbs."
 +++
 
 ## Riding kit
 
 ::: statblock
-Price: 16 gp (common), 36 gp (exotic mount)
-Weight: 54 lbs. (common), 59 lbs. (exotic mount)
+Price: 36 gp
+Weight: 59 lbs.
 :::
 
 This kit includes a [bit and bridle](ref/eq-misc/bit-and-bridle), a

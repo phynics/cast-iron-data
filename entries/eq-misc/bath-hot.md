@@ -13,14 +13,14 @@ page = "99"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "2 cp (cold), 6 cp (hot), 2 sp-1 gp (public)"
+price = "6 cp"
 weight = "- (cold, hot, public)"
 +++
 
 ## Bath
 
 ::: statblock
-Price: 2 cp (cold), 6 cp (hot), 2 sp-1 gp (public)
+Price: 6 cp
 Weight: - (cold, hot, public)
 Category: Lodging/Services
 :::

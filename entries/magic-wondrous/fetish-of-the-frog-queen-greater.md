@@ -13,7 +13,7 @@ page = "59"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "9,000 gp (Lesser), 32,500 gp (Standard), 73,000 gp (Greater)"
+price = "73,000 gp"
 weight = "4 lbs."
 slot = "none"
 aura = "strong transmutation"
@@ -26,7 +26,7 @@ caster_level = "17th"
 Aura: strong transmutation
 CL: 17th
 Slot: none
-Price: 9,000 gp (Lesser), 32,500 gp (Standard), 73,000 gp (Greater)
+Price: 73,000 gp
 Weight: 4 lbs.
 :::
 
@@ -63,5 +63,5 @@ greater fetish affects any spell.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [poison](ref/spell/poison)
-Cost: 4,500 gp (Lesser), 16,250 gp (Standard), 36,500 gp (Greater)
+Cost: 36,500 gp
 :::

@@ -19,15 +19,15 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "10 gp (arm), 1 gp (foot), 1 gp (hand), 20 gp (leg)"
-weight = "3 lbs. (arm), 2 lbs. (foot), 1 lb. (hand), 6 lbs. (leg)"
+price = "10 gp"
+weight = "3 lbs."
 +++
 
 ## Prosthetic
 
 ::: statblock
-Price: 10 gp (arm), 1 gp (foot), 1 gp (hand), 20 gp (leg)
-Weight: 3 lbs. (arm), 2 lbs. (foot), 1 lb. (hand), 6 lbs. (leg)
+Price: 10 gp
+Weight: 3 lbs.
 :::
 
 People who lose hands, arms, legs, or feet in combat sometimes replace them with prosthetics:

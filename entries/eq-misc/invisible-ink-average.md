@@ -16,15 +16,15 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "10 gp (average), 25 gp (good), 2 gp (simple), 75 gp (superior)"
-weight = "- (average), - (good), - (simple), - (superior)"
+price = "10 gp"
+weight = "-"
 +++
 
 ## Invisible ink
 
 ::: statblock
-Price: 10 gp (average), 25 gp (good), 2 gp (simple), 75 gp (superior)
-Weight: - (average), - (good), - (simple), - (superior)
+Price: 10 gp
+Weight: -
 :::
 
 Invisible ink is a staple of spies, rebels, and secret societies everywhere. Messages written with

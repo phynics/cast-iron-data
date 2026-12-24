@@ -19,15 +19,15 @@ page = "181"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "25 gp (1 hour), 20 gp (1 minute), 10 gp (6 seconds)"
-weight = "1 lb. (1 hour), 1/2 lb. (1 minute), - (6 seconds)"
+price = "25 gp"
+weight = "1 lb."
 +++
 
 ## Hourglass
 
 ::: statblock
-Price: 25 gp (1 hour), 20 gp (1 minute), 10 gp (6 seconds)
-Weight: 1 lb. (1 hour), 1/2 lb. (1 minute), - (6 seconds)
+Price: 25 gp
+Weight: 1 lb.
 :::
 
 The standard hourglass takes 1 hour to empty the sand from the upper chamber; smaller ones that mark

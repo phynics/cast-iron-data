@@ -13,15 +13,15 @@ page = "77"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 gp (common), 2 gp (umbrella)"
-weight = "2 lbs. (common), 3 lbs. (umbrella)"
+price = "1 gp"
+weight = "2 lbs."
 +++
 
 ## Parasol
 
 ::: statblock
-Price: 1 gp (common), 2 gp (umbrella)
-Weight: 2 lbs. (common), 3 lbs. (umbrella)
+Price: 1 gp
+Weight: 2 lbs.
 :::
 
 This folding umbrella is translucent and not waterproof. It cuts down on the heat from direct

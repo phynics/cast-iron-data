@@ -16,15 +16,15 @@ page = "63"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "2 gp (common), 10 gp (custom shape)"
-weight = "5 lbs. (common), 5 lbs. (custom shape)"
+price = "2 gp"
+weight = "5 lbs."
 +++
 
 ## Branding iron
 
 ::: statblock
-Price: 2 gp (common), 10 gp (custom shape)
-Weight: 5 lbs. (common), 5 lbs. (custom shape)
+Price: 2 gp
+Weight: 5 lbs.
 :::
 
 This length of bare metal is 2 to 4 feet long. One end serves as a handle, while the other forms a

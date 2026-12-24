@@ -13,15 +13,15 @@ page = "39"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "400 gp (empty), 300 gp (fuel)"
-weight = "4 lbs. (empty), 1 lb. (fuel)"
+price = "400 gp"
+weight = "4 lbs."
 +++
 
 ## Powder ball
 
 ::: statblock
-Price: 400 gp (empty), 300 gp (fuel)
-Weight: 4 lbs. (empty), 1 lb. (fuel)
+Price: 400 gp
+Weight: 4 lbs.
 :::
 
 This steel sphere is about the size of a standard cannon ball, though it's significantly lighter.

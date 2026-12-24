@@ -13,15 +13,15 @@ page = "208"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "300 gp (kit), 60 gp (paint, 1 block)"
-weight = "1 lb. (kit), - (paint, 1 block)"
+price = "60 gp"
+weight = "-"
 +++
 
 ## Woad painting
 
 ::: statblock
-Price: 300 gp (kit), 60 gp (paint, 1 block)
-Weight: 1 lb. (kit), - (paint, 1 block)
+Price: 60 gp
+Weight: -
 :::
 
 Though associated with the woad plant, the alchemical ingredients of this blue paste can vary

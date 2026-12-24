@@ -19,14 +19,14 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "7 gp (normal), 12 gp (waterproof)"
+price = "12 gp"
 weight = "2 lbs."
 +++
 
 ## Hooded lantern
 
 ::: statblock
-Price: 7 gp (normal), 12 gp (waterproof)
+Price: 12 gp
 Weight: 2 lbs.
 Category: Adventuring Gear
 :::

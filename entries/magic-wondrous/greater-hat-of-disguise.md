@@ -19,20 +19,20 @@ page = "30"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,800 gp (normal), 12,000 gp (greater)"
+price = "12,000 gp"
 weight = "-"
 slot = "head"
 aura = "faint illusion"
-caster_level = "1st (normal), 3rd (greater)"
+caster_level = "3rd"
 +++
 
 ## Hat of Disguise
 
 ::: statblock
 Aura: faint illusion
-CL: 1st (normal), 3rd (greater)
+CL: 3rd
 Slot: head
-Price: 1,800 gp (normal), 12,000 gp (greater)
+Price: 12,000 gp
 Weight: -
 :::
 
@@ -49,5 +49,5 @@ hat, a helmet, a headscarf, and so forth.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [disguise self](ref/spell/disguise-self) (normal) or [alter self](ref/spell/alter-self) (greater)
-Cost: 900 gp (normal), 6,000 gp (greater)
+Cost: 6,000 gp
 :::

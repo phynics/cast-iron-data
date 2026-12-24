@@ -19,15 +19,15 @@ page = "213"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "10 gp (common), 100 gp (ornate)"
-weight = "30 lbs. (common), 50 lbs. (ornate)"
+price = "10 gp"
+weight = "30 lbs."
 +++
 
 ## Coffin
 
 ::: statblock
-Price: 10 gp (common), 100 gp (ornate)
-Weight: 30 lbs. (common), 50 lbs. (ornate)
+Price: 10 gp
+Weight: 30 lbs.
 :::
 
 A plain coffin is made of simple wood and has a loose, flat lid that can be nailed onto it. Ornate

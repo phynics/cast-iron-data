@@ -13,15 +13,15 @@ page = "107"
 [fields]
 kind = "item"
 category = "Weapons"
-price = "150 gp (adamantine), 100 gp (cold iron), 50 gp (iron), 70 gp (silver)"
-weight = "1 lb. (adamantine), 1 lb. (cold iron), 1 lb. (iron), 1 lb. (silver)"
+price = "70 gp"
+weight = "1 lb."
 +++
 
 ## Pellet grenade
 
 ::: statblock
-Price: 150 gp (adamantine), 100 gp (cold iron), 50 gp (iron), 70 gp (silver)
-Weight: 1 lb. (adamantine), 1 lb. (cold iron), 1 lb. (iron), 1 lb. (silver)
+Price: 70 gp
+Weight: 1 lb.
 :::
 
 This variant of a [fuse grenade](ref/eq-weapon/fuse-grenade) has most of the black powder replaced

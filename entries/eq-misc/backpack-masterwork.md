@@ -16,15 +16,15 @@ page = "158"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "25 gp (carrier), 2 gp (common), 40 gp (hydration), 50 gp (masterwork), 25 gp (weaponrack)"
-weight = "5 lbs. (carrier), 2 lbs. (common), 4 lbs. (hydration), 4 lbs. (masterwork), 5 lbs. (weaponrack)"
+price = "50 gp"
+weight = "4 lbs."
 +++
 
 ## Backpack
 
 ::: statblock
-Price: 25 gp (carrier), 2 gp (common), 40 gp (hydration), 50 gp (masterwork), 25 gp (weaponrack)
-Weight: 5 lbs. (carrier), 2 lbs. (common), 4 lbs. (hydration), 4 lbs. (masterwork), 5 lbs. (weaponrack)
+Price: 50 gp
+Weight: 4 lbs.
 :::
 
 This leather knapsack has one large pocket that closes with a buckled strap and holds about 2 cubic

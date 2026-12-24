@@ -13,15 +13,15 @@ page = "25"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "70 gp (common), 820 gp (mithral)"
-weight = "3 lbs. (common), 1 1/2 lbs. (mithral)"
+price = "70 gp"
+weight = "3 lbs."
 +++
 
 ## Thieves' tool extenders
 
 ::: statblock
-Price: 70 gp (common), 820 gp (mithral)
-Weight: 3 lbs. (common), 1 1/2 lbs. (mithral)
+Price: 70 gp
+Weight: 3 lbs.
 :::
 
 These long-reaching extenders can be attached to or detached from

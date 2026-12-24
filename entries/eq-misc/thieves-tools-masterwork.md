@@ -16,15 +16,15 @@ page = "158"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "30 gp (common), 100 gp (masterwork)"
-weight = "1 lb. (common), 2 lbs. (masterwork)"
+price = "100 gp"
+weight = "2 lbs."
 +++
 
 ## Thieves' tools
 
 ::: statblock
-Price: 30 gp (common), 100 gp (masterwork)
-Weight: 1 lb. (common), 2 lbs. (masterwork)
+Price: 100 gp
+Weight: 2 lbs.
 :::
 
 This kit contains lockpicks and other tools you need to use the Disable Device skill. Without these

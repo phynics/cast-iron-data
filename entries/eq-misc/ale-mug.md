@@ -16,15 +16,15 @@ page = "159"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "2 sp (gallon), 4 cp (mug)"
-weight = "8 lbs. (gallon), 1 lb. (mug)"
+price = "4 cp"
+weight = "1 lb."
 +++
 
 ## Ale
 
 ::: statblock
-Price: 2 sp (gallon), 4 cp (mug)
-Weight: 8 lbs. (gallon), 1 lb. (mug)
+Price: 4 cp
+Weight: 1 lb.
 :::
 
 Ale is a type of beer brewed from malted barley. It has a sweet, full-bodied, and sometimes fruity

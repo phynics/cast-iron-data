@@ -16,7 +16,7 @@ page = "507"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5)"
+price = "1,000 gp"
 weight = "1 lb."
 slot = "shoulders"
 aura = "faint abjuration"
@@ -29,7 +29,7 @@ caster_level = "5th"
 Aura: faint abjuration
 CL: 5th
 Slot: shoulders
-Price: 1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5)
+Price: 1,000 gp
 Weight: 1 lb.
 :::
 
@@ -41,5 +41,5 @@ offers magical protection in the form of a +1 to +5 resistance bonus on all savi
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [resistance](ref/spell/resistance), creator's caster level must be at least three times the cloak's bonus
-Cost: 500 gp (+1), 2,000 gp (+2), 4,500 gp (+3), 8,000 gp (+4), 12,500 gp (+5)
+Cost: 500 gp
 :::

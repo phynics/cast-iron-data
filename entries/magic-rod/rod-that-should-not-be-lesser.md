@@ -50,7 +50,7 @@ mind-affecting fear effect. The greater rods have a
 
 ::: statblock
 Requirements: [summon monster III](ref/spell/summon-monster-3) (Lesser), [summon monster V](ref/spell/summon-monster-5) (Greater)
-Cost: 6,000 gp (Lesser), 20,000 gp (Greater)
+Cost: 6,000 gp
 :::
 
 ### Statistics

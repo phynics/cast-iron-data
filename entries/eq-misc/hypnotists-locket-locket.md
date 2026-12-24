@@ -13,15 +13,15 @@ page = "249"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "15 gp (locket), 250 gp (pocket watch)"
-weight = "1 lb. (locket), 1 lb. (pocket watch)"
+price = "15 gp"
+weight = "1 lb."
 +++
 
 ## Hypnotist's locket
 
 ::: statblock
-Price: 15 gp (locket), 250 gp (pocket watch)
-Weight: 1 lb. (locket), 1 lb. (pocket watch)
+Price: 15 gp
+Weight: 1 lb.
 :::
 
 A small, elliptical metal case containing a small portrait or keepsake, a hypnotist's locket can be

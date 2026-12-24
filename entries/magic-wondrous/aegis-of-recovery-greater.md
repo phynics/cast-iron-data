@@ -16,20 +16,20 @@ page = "5"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,500 gp (normal), 3,750 gp (greater)"
+price = "3,750 gp"
 weight = "-"
 slot = "neck"
 aura = "faint (normal) or moderate (greater) abjuration and conjuration"
-caster_level = "3rd (normal), 9th (greater)"
+caster_level = "9th"
 +++
 
 ## Aegis of Recovery
 
 ::: statblock
 Aura: faint (normal) or moderate (greater) abjuration and conjuration
-CL: 3rd (normal), 9th (greater)
+CL: 9th
 Slot: neck
-Price: 1,500 gp (normal), 3,750 gp (greater)
+Price: 3,750 gp
 Weight: -
 :::
 
@@ -52,5 +52,5 @@ and then crumbles to dust.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [barkskin](ref/spell/barkskin), [cure moderate wounds](ref/spell/cure-moderate-wounds) (normal) or [breath of life](ref/spell/breath-of-life) (greater)
-Cost: 750 gp (normal), 1,875 gp (greater)
+Cost: 1,875 gp
 :::

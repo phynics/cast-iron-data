@@ -16,15 +16,15 @@ page = "20"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "150 gp (aggression), 300 gp (arousal), 1 gp (simple), 300 gp (susceptibility)"
-weight = "- (aggression), - (arousal), - (simple), - (susceptibility)"
+price = "150 gp"
+weight = "-"
 +++
 
 ## Alchemical pheromones
 
 ::: statblock
-Price: 150 gp (aggression), 300 gp (arousal), 1 gp (simple), 300 gp (susceptibility)
-Weight: - (aggression), - (arousal), - (simple), - (susceptibility)
+Price: 150 gp
+Weight: -
 :::
 
 Alchemical pheromones are variously colored liquids typically stored in glass vials. These

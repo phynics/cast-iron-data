@@ -13,15 +13,15 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "500 gp (combat trained), 350 gp (normal)"
-weight = "1,200 lbs. (combat trained), 1,100 lbs. (normal)"
+price = "350 gp"
+weight = "1,100 lbs."
 +++
 
 ## Giant seahorse
 
 ::: statblock
-Price: 500 gp (combat trained), 350 gp (normal)
-Weight: 1,200 lbs. (combat trained), 1,100 lbs. (normal)
+Price: 350 gp
+Weight: 1,100 lbs.
 :::
 
 Giant seahorses are commonly used as mounts and beasts of burden by undersea races such as aquatic

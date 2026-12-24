@@ -13,7 +13,7 @@ page = "247"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "10,000 gp (Standard), 30,000 gp (Expert)"
+price = "30,000 gp"
 weight = "-"
 slot = "hands"
 aura = "moderate transmutation"
@@ -26,7 +26,7 @@ caster_level = "8th"
 Aura: moderate transmutation
 CL: 8th
 Slot: hands
-Price: 10,000 gp (Standard), 30,000 gp (Expert)
+Price: 30,000 gp
 Weight: -
 :::
 
@@ -41,5 +41,5 @@ Expert gloves of unexpected violence also grant the Improvised Weapon Mastery fe
 
 ::: statblock
 Requirements: [Catch Off-Guard](ref/feat/catch-off-guard), [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Improvised Weapon Mastery](ref/feat/improvised-weapon-mastery)
-Cost: 5,000 gp (Standard), 15,000 gp (Expert)
+Cost: 15,000 gp
 :::

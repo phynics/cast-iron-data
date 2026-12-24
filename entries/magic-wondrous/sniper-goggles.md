@@ -16,19 +16,19 @@ page = "309"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "20,000 gp (normal), 50,000 gp (greater)"
-weight = "1 lb. (normal), — (greater)"
+price = "20,000 gp"
+weight = "1 lb."
 slot = "eyes"
-aura = "faint divination (normal), moderate divination (greater)"
-caster_level = "5th (normal), 8th (greater)"
+aura = "faint divination"
+caster_level = "5th"
 +++
 
 ::: statblock
-Aura: faint divination (normal), moderate divination (greater)
-CL: 5th (normal), 8th (greater)
+Aura: faint divination
+CL: 5th
 Slot: eyes
-Price: 20,000 gp (normal), 50,000 gp (greater)
-Weight: 1 lb. (normal), — (greater)
+Price: 20,000 gp
+Weight: 1 lb.
 :::
 
 The leather strap attached to these bulbous lenses allows their wearer to fit them to his head. The
@@ -44,5 +44,5 @@ wearer gains the +2 circumstance bonus on each sneak attack when making a sneak 
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [true strike](ref/spell/true-strike)
-Cost: 10,000 gp (normal), 25,000 gp (greater)
+Cost: 10,000 gp
 :::

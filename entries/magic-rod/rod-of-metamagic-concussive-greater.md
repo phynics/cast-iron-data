@@ -13,7 +13,7 @@ page = "188"
 [fields]
 kind = "item"
 category = "Rods"
-price = "9,000 gp (lesser [up to 3rd-level spells]), 32,500 gp (normal [up to 6th-level spells]), 73,000 gp (greater [all spells])"
+price = "73,000 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "strong (no school)"
@@ -26,7 +26,7 @@ caster_level = "17th"
 Aura: strong (no school)
 CL: 17th
 Slot: none
-Price: 9,000 gp (lesser \[up to 3rd-level spells\]), 32,500 gp (normal \[up to 6th-level spells\]), 73,000 gp (greater \[all spells\])
+Price: 73,000 gp
 Weight: 5 lbs.
 :::
 
@@ -39,5 +39,5 @@ though using the Concussive Spell feat.
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), [Concussive Spell](ref/feat/concussive-spell)
-Cost: 4,500 gp (lesser), 16,250 gp (normal), 36,500 gp (greater)
+Cost: 36,500 gp
 :::

@@ -16,7 +16,7 @@ page = "507"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "42,000 gp (Normal), 50,000 gp (See Invisibility), 51,000 gp (Detect Thoughts), 70,000 gp (Telepathy), 80,000 gp (True Seeing)"
+price = "42,000 gp"
 weight = "7 lbs."
 slot = "none"
 aura = "moderate divination"
@@ -29,7 +29,7 @@ caster_level = "10th"
 Aura: moderate divination
 CL: 10th
 Slot: none
-Price: 42,000 gp (Normal), 50,000 gp (See Invisibility), 51,000 gp (Detect Thoughts), 70,000 gp (Telepathy), 80,000 gp (True Seeing)
+Price: 42,000 gp
 Weight: 7 lbs.
 :::
 
@@ -53,7 +53,7 @@ have additional powers that can be used through the crystal ball on the target v
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [scrying](ref/spell/scrying) (plus any additional spells put into the crystal ball)
-Cost: 21,000 gp (normal), 25,000 gp (see invisibility), 25,500 gp (detect thoughts), 35,000 gp (telepathy), 40,000 gp (true seeing)
+Cost: 21,000 gp
 :::
 
 ###### ^1^ {#footnote-t}

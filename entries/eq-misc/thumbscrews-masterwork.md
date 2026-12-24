@@ -13,15 +13,15 @@ page = "212"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "15 gp (common), 50 gp (masterwork)"
-weight = "1 lb. (common), 1 lb. (masterwork)"
+price = "50 gp"
+weight = "1 lb."
 +++
 
 ## Thumbscrews
 
 ::: statblock
-Price: 15 gp (common), 50 gp (masterwork)
-Weight: 1 lb. (common), 1 lb. (masterwork)
+Price: 50 gp
+Weight: 1 lb.
 :::
 
 Both a torture and restraining device, this small, metal armature consists of two parallel,

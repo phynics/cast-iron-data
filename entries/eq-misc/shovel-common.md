@@ -22,15 +22,15 @@ page = "8"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "2 gp (common), 10 gp (folding)"
-weight = "8 lbs. (common), 12 lbs. (folding)"
+price = "2 gp"
+weight = "8 lbs."
 +++
 
 ## Shovel or Spade
 
 ::: statblock
-Price: 2 gp (common), 10 gp (folding)
-Weight: 8 lbs. (common), 12 lbs. (folding)
+Price: 2 gp
+Weight: 8 lbs.
 :::
 
 This tool lets you dig a pit at a rate of 2 cubic feet per minute. If a shovel is used in combat,

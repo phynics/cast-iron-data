@@ -13,7 +13,7 @@ page = "52"
 [fields]
 kind = "item"
 category = "Rods"
-price = "3,000 gp (lesser [up to 3rd-level spells]), 11,000 gp (normal [up to 6th-level spells]), 24,500 gp (greater [all spells])"
+price = "11,000 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "strong (no school)"
@@ -26,7 +26,7 @@ caster_level = "17th"
 Aura: strong (no school)
 CL: 17th
 Slot: none
-Price: 3,000 gp (lesser \[up to 3rd-level spells\]), 11,000 gp (normal \[up to 6th-level spells\]), 24,500 gp (greater \[all spells\])
+Price: 11,000 gp
 Weight: 5 lbs.
 :::
 
@@ -37,5 +37,5 @@ though using the Tumultuous Spell feat.
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), [Tumultuous Spell](ref/feat/tumultuous-spell)
-Cost: 1,500 gp (lesser), 5,500 gp (normal), 12,250 gp (greater)
+Cost: 5,500 gp
 :::

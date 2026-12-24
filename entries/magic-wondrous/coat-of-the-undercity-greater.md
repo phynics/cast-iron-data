@@ -13,20 +13,20 @@ page = "244-245"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "7,500 gp (normal), 37,500 gp (greater)"
+price = "37,500 gp"
 weight = "5 lbs."
 slot = "chest"
-aura = "faint transmutation (normal), moderate transmtuation (greater)"
-caster_level = "5th (normal), 9th (greater)"
+aura = "moderate transmtuation"
+caster_level = "9th"
 +++
 
 ## Coat of the Undercity
 
 ::: statblock
-Aura: faint transmutation (normal), moderate transmtuation (greater)
-CL: 5th (normal), 9th (greater)
+Aura: moderate transmtuation
+CL: 9th
 Slot: chest
-Price: 7,500 gp (normal), 37,500 gp (greater)
+Price: 37,500 gp
 Weight: 5 lbs.
 :::
 
@@ -60,5 +60,5 @@ used in 1-minute increments.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [vermin shape I](ref/spell/vermin-shape-1) (normal) or [vermin shape II](ref/spell/vermin-shape-2) (greater)
-Cost: 3,750 gp (normal), 18,750 gp (greater)
+Cost: 18,750 gp
 :::

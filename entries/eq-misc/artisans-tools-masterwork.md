@@ -16,15 +16,15 @@ page = "158"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "5 gp (common), 55 gp (masterwork)"
-weight = "5 lbs. (common), 5 lbs. (masterwork)"
+price = "55 gp"
+weight = "5 lbs."
 +++
 
 ## Artisan's tools
 
 ::: statblock
-Price: 5 gp (common), 55 gp (masterwork)
-Weight: 5 lbs. (common), 5 lbs. (masterwork)
+Price: 55 gp
+Weight: 5 lbs.
 :::
 
 These special tools include the items needed to pursue any single craft. Without them, you have to

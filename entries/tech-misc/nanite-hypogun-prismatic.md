@@ -13,7 +13,7 @@ page = "50"
 [fields]
 kind = "item"
 category = "Technological Gear"
-price = "6,000 gp (black), 91,000 gp (blue), 1,000 gp (brown), 28,000 gp (gray), 45,000 gp (green), 125,000 gp (orange), 178,000 gp (prismatic), 66,000 gp (red), 15,000 gp (white)"
+price = "178,000 gp"
 weight = "1 lb. (all)"
 slot = "none"
 +++
@@ -21,7 +21,7 @@ slot = "none"
 ## Nanite hypogun
 
 ::: statblock
-Price: 6,000 gp (black), 91,000 gp (blue), 1,000 gp (brown), 28,000 gp (gray), 45,000 gp (green), 125,000 gp (orange), 178,000 gp (prismatic), 66,000 gp (red), 15,000 gp (white)
+Price: 178,000 gp
 Slot: none
 Weight: 1 lb. (all)
 Capacity: 1 nanite canister
@@ -32,7 +32,7 @@ Usage: 1 charge or 5 charges
 
 ::: statblock
 Craft DC: 28 (black), DC 33 (blue), DC 27 (brown), DC 30 (gray), DC 31 (green), DC 34 (orange), DC 35 (prismatic), DC 32 (red), DC 29 (white)
-Cost: 3,000 gp (black), 45,500 gp (blue), 500 gp (brown), 14,000 gp (gray), 22,500 gp (green), 62,500 gp (orange), 89,000 gp (prismatic), 33,000 gp (red), 7,500 gp (white)
+Cost: 89,000 gp
 :::
 
 [Craft Technological Item](ref/feat/craft-technological-item),

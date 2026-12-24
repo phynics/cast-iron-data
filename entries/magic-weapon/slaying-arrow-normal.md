@@ -16,7 +16,7 @@ page = "471"
 [fields]
 kind = "item"
 category = "Magic Weapons"
-price = "normal (2,282 gp), greater (4,057 gp)"
+price = "2,282 gp"
 weight = "1/10 lb."
 slot = "none"
 aura = "strong necromancy"
@@ -29,7 +29,7 @@ caster_level = "13th"
 Aura: strong necromancy
 CL: 13th
 Slot: none
-Price: normal (2,282 gp), greater (4,057 gp)
+Price: 2,282 gp
 Weight: 1/10 lb.
 :::
 
@@ -80,5 +80,5 @@ effect is 23 and the arrow deals 100 points of damage if the saving throw is fai
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [finger of death](ref/spell/finger-of-death) (slaying arrow) or [heightened](ref/feat/heighten-spell) finger of death (greater slaying arrow)
-Cost: 1,144 gp (normal), 2,032 gp (greater)
+Cost: 1,144 gp
 :::

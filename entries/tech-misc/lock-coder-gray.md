@@ -13,7 +13,7 @@ page = "49"
 [fields]
 kind = "item"
 category = "Technological Gear"
-price = "2,000 gp (black), 72,000 gp (blue), 600 gp (brown), 18,000 gp (gray), 32,000 gp (green), 98,000 gp (orange), 200,000 gp (prismatic), 50,000 gp (red), 8,000 gp (white)"
+price = "18,000 gp"
 weight = "5 lbs. (all)"
 slot = "none"
 +++
@@ -21,7 +21,7 @@ slot = "none"
 ## Lock coder
 
 ::: statblock
-Price: 2,000 gp (black), 72,000 gp (blue), 600 gp (brown), 18,000 gp (gray), 32,000 gp (green), 98,000 gp (orange), 200,000 gp (prismatic), 50,000 gp (red), 8,000 gp (white)
+Price: 18,000 gp
 Slot: none
 Weight: 5 lbs. (all)
 Capacity: 10
@@ -32,7 +32,7 @@ Usage: 10 charges
 
 ::: statblock
 Craft DC: 24 (black), DC 29 (blue), DC 23 (brown), DC 26 (gray), DC 27 (green), DC 30 (orange), DC 31 (prismatic), DC 28 (red), DC 25 (white)
-Cost: 1,000 gp (black), 36,000 gp (blue), 300 gp (brown), 9,000 gp (gray), 16,000 gp (green), 49,000 gp (orange), 100,000 gp (prismatic), 25,000 gp (red), 4,000 gp (white)
+Cost: 9,000 gp
 :::
 
 [Craft Technological Item](ref/feat/craft-technological-item),

@@ -13,7 +13,7 @@ page = "63"
 [fields]
 kind = "item"
 category = "Rods"
-price = "1,500 gp (lesser [up to 3rd-level spells]), 5,500 gp (normal [up to 6th-level spells]), 12,250 gp (greater [all spells])"
+price = "5,500 gp"
 weight = "1 lb."
 slot = "none"
 aura = "strong (no school)"
@@ -26,7 +26,7 @@ caster_level = "17th"
 Aura: strong (no school)
 CL: 17th
 Slot: none
-Price: 1,500 gp (lesser \[up to 3rd-level spells\]), 5,500 gp (normal \[up to 6th-level spells\]), 12,250 gp (greater \[all spells\])
+Price: 5,500 gp
 Weight: 1 lb.
 :::
 
@@ -37,5 +37,5 @@ though using the Steam Spell feat.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [freedom of movement](ref/spell/freedom-of-movement)
-Cost: 750 gp (lesser), 2,750 gp (normal), 6,125 gp (greater)
+Cost: 2,750 gp
 :::

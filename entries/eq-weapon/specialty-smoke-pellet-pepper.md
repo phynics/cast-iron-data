@@ -13,15 +13,15 @@ page = "27"
 [fields]
 kind = "item"
 category = "Weapons"
-price = "60 gp (Pepper), 40 gp (Smog)"
-weight = "- (Pepper), - (Smog)"
+price = "60 gp"
+weight = "-"
 +++
 
 ## Specialty smoke pellet (Pepper)
 
 ::: statblock
-Price: 60 gp (Pepper), 40 gp (Smog)
-Weight: - (Pepper), - (Smog)
+Price: 60 gp
+Weight: -
 :::
 
 Like standard [smoke pellets](ref/eq-misc/smoke-pellet), these specialty pellets fill a single

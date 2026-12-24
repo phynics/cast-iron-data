@@ -13,7 +13,7 @@ page = "248"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "4,500 gp (+2), 42,000 gp (+4), 81,000 gp (+6)"
+price = "81,000 gp"
 weight = "-"
 slot = "headband"
 aura = "moderate transmutation"
@@ -26,7 +26,7 @@ caster_level = "8th"
 Aura: moderate transmutation
 CL: 8th
 Slot: headband
-Price: 4,500 gp (+2), 42,000 gp (+4), 81,000 gp (+6)
+Price: 81,000 gp
 Weight: -
 :::
 
@@ -51,5 +51,5 @@ ranks in [Fly](ref/skill/fly), [Acrobatics](ref/skill/acrobatics), or
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Extend Spell](ref/feat/extend-spell), [fly](ref/spell/fly)
-Cost: 2,250 gp (+2), 21,000 gp (+4), 40,500 gp (+6)
+Cost: 40,500 gp
 :::

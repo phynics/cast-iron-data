@@ -13,7 +13,7 @@ page = "53"
 [fields]
 kind = "item"
 category = "Technological Gear"
-price = "400 gp (black), 20,000 gp (blue), 200 gp (brown), 6,000 gp (gray), 10,000 gp (green), 30,000 gp (orange), 50,000 gp (prismatic), 12,000 gp (red), 2,500 gp (white)"
+price = "6,000 gp"
 weight = "— (all)"
 slot = "veemod goggles"
 +++
@@ -21,7 +21,7 @@ slot = "veemod goggles"
 ## Veemod
 
 ::: statblock
-Price: 400 gp (black), 20,000 gp (blue), 200 gp (brown), 6,000 gp (gray), 10,000 gp (green), 30,000 gp (orange), 50,000 gp (prismatic), 12,000 gp (red), 2,500 gp (white)
+Price: 6,000 gp
 Slot: veemod goggles
 Weight: — (all)
 Capacity: -
@@ -32,7 +32,7 @@ Usage: varies
 
 ::: statblock
 Craft DC: 28 (black), DC 33 (blue), DC 27 (brown), DC 30 (gray), DC 31 (green), DC 34 (orange), DC 35 (prismatic), DC 32 (red), DC 29 (white)
-Cost: 200 gp (black), 10,000 gp (blue), 100 gp (brown), 3,000 gp (gray), 5,000 gp (green), 15,000 gp (orange), 25,000 gp (prismatic), 6,000 gp (red), 1,250 gp (white)
+Cost: 3,000 gp
 :::
 
 [Craft Technological Item](ref/feat/craft-technological-item),

@@ -13,7 +13,7 @@ page = "29"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "8,000 gp (Ant), 8,000 gp (Centipede), 8,000 gp (Spider), 10,000 gp (Leech), 10,000 gp (Mosquito)"
+price = "10,000 gp"
 weight = "-"
 slot = "neck"
 aura = "faint transmutation"
@@ -26,7 +26,7 @@ caster_level = "3rd"
 Aura: faint transmutation
 CL: 3rd
 Slot: neck
-Price: 8,000 gp (Ant), 8,000 gp (Centipede), 8,000 gp (Spider), 10,000 gp (Leech), 10,000 gp (Mosquito)
+Price: 10,000 gp
 Weight: -
 :::
 
@@ -67,5 +67,5 @@ stop [bleed](ref/rule/bleed) damage at range.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [cure light wounds](ref/spell/cure-light-wounds), [delay poison](ref/spell/delay-poison) (leech only), [remove sickness](ref/spell/remove-sickness) (mosquito only), [summon swarm](ref/spell/summon-swarm)
-Cost: 4,000 gp (Ant), 4,000 gp (Centipede), 4,000 gp (Spider), 5,000 gp (Leech), 5,000 gp (Mosquito)
+Cost: 5,000 gp
 :::

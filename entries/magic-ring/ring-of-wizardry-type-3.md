@@ -17,7 +17,7 @@ page = "479"
 [fields]
 kind = "item"
 category = "Rings"
-price = "20,000 gp (type I), 40,000 gp (type II), 70,000 gp (type III), 100,000 gp (type IV)"
+price = "70,000 gp"
 weight = "-"
 slot = "ring"
 aura = "moderate (no school)"
@@ -30,7 +30,7 @@ caster_level = "11th"
 Aura: moderate (no school)
 CL: 11th
 Slot: ring
-Price: 20,000 gp (type I), 40,000 gp (type II), 70,000 gp (type III), 100,000 gp (type IV)
+Price: 70,000 gp
 Weight: -
 :::
 
@@ -43,5 +43,5 @@ spells, type II doubles 2nd-level spells, type III doubles 3rd-level spells, and
 
 ::: statblock
 Requirements: [Forge Ring](ref/feat/forge-ring), [limited wish](ref/spell/limited-wish)
-Cost: 10,000 gp (type I), 20,000 gp (type II), 35,000 gp (type III), 50,000 gp (type IV)
+Cost: 35,000 gp
 :::

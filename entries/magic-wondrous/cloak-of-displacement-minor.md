@@ -16,20 +16,20 @@ page = "506-7"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "24,000 gp (minor), 50,000 gp (major)"
+price = "24,000 gp"
 weight = "1 lb."
 slot = "shoulders"
 aura = "faint (minor) or moderate (major) illusion"
-caster_level = "3rd (minor), 7th (major)"
+caster_level = "3rd"
 +++
 
 ## Cloak of Displacement
 
 ::: statblock
 Aura: faint (minor) or moderate (major) illusion
-CL: 3rd (minor), 7th (major)
+CL: 3rd
 Slot: shoulders
-Price: 24,000 gp (minor), 50,000 gp (major)
+Price: 24,000 gp
 Weight: 1 lb.
 :::
 
@@ -48,5 +48,5 @@ day, which the wearer can divide up as she sees fit.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Extend Spell](ref/feat/extend-spell) (major only), [blur](ref/spell/blur) (minor only), [displacement](ref/spell/displacement) (major only)
-Cost: 12,000 gp (minor), 25,000 gp (major)
+Cost: 12,000 gp
 :::

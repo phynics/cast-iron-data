@@ -16,15 +16,15 @@ page = "158"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "5 gp (common), 100 gp (masterwork)"
-weight = "3 lbs. (common), 3 lbs. (masterwork)"
+price = "5 gp"
+weight = "3 lbs."
 +++
 
 ## Musical instrument
 
 ::: statblock
-Price: 5 gp (common), 100 gp (masterwork)
-Weight: 3 lbs. (common), 3 lbs. (masterwork)
+Price: 5 gp
+Weight: 3 lbs.
 :::
 
 If you want to perform using a Perform skill associated with a musical instrument (keyboard,

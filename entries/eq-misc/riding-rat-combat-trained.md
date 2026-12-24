@@ -13,15 +13,15 @@ page = "177"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "75 gp (combat trained), 50 gp (common)"
-weight = "50 lbs. (combat trained), 50 lbs. (common)"
+price = "75 gp"
+weight = "50 lbs."
 +++
 
 ## Riding rat
 
 ::: statblock
-Price: 75 gp (combat trained), 50 gp (common)
-Weight: 50 lbs. (combat trained), 50 lbs. (common)
+Price: 75 gp
+Weight: 50 lbs.
 :::
 
 Horses, ponies, and other draft animals are ill-suited to living underground for long stretches, so

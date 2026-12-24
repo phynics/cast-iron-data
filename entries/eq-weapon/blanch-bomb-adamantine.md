@@ -13,12 +13,12 @@ page = "27"
 [fields]
 kind = "item"
 category = "Weapons"
-price = "250 gp (adamantine), 150 gp (cold iron), 100gp (silver)"
+price = "250 gp"
 weight = "0.5 lb."
 +++
 
 ::: statblock
-Price: 250 gp (adamantine), 150 gp (cold iron), 100gp (silver)
+Price: 250 gp
 Weight: 0.5 lb.
 Category: Alchemical Weapons
 :::

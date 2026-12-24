@@ -13,7 +13,7 @@ page = "19"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "4,000 gp (Brass), 10,000 gp (Cold Iron), 18,000 gp (Silver)"
+price = "4,000 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "moderate divination"
@@ -26,7 +26,7 @@ caster_level = "9th"
 Aura: moderate divination
 CL: 9th
 Slot: none
-Price: 4,000 gp (Brass), 10,000 gp (Cold Iron), 18,000 gp (Silver)
+Price: 4,000 gp
 Weight: 5 lbs.
 :::
 
@@ -77,5 +77,5 @@ they lie.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [contact other plane](ref/spell/contact-other-plane), [speak with dead](ref/spell/speak-with-dead)
-Cost: 2,000 gp (brass spirit planchette), 5,000 gp (cold iron spirit planchette), 9,000 gp (silver spirit planchette)
+Cost: 2,000 gp
 :::

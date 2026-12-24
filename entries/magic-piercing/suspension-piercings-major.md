@@ -13,19 +13,19 @@ page = "29"
 [fields]
 kind = "item"
 category = "Piercings"
-price = "6,000 gp (Minor), 7,200 gp (Major), 11,200 gp (Greater)"
+price = "7,200 gp"
 slot = "belt or shoulders"
-aura = "faint transmutation (minor and major), moderate transmutation (greater)"
+aura = "faint transmutation"
 caster_level = "7th"
 +++
 
 ## Suspension Piercings
 
 ::: statblock
-Aura: faint transmutation (minor and major), moderate transmutation (greater)
+Aura: faint transmutation
 CL: 7th
 Slot: belt or shoulders
-Price: 6,000 gp (Minor), 7,200 gp (Major), 11,200 gp (Greater)
+Price: 7,200 gp
 Weight: —
 :::
 
@@ -41,5 +41,5 @@ These piercings are popular among suspensionists, who hang from hooks attached t
 
 ::: statblock
 Requirements: [Craft Shadow Piercing](ref/feat/craft-shadow-piercing), [feather fall](ref/spell/feather-fall) (minor), [levitate](ref/spell/levitate) (major), [air walk](ref/spell/air-walk) (greater)
-Cost: 3,000 gp (Minor), 3,600 gp (Major), 5,600 gp (Greater)
+Cost: 3,600 gp
 :::

@@ -28,15 +28,15 @@ page = "11"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "8 gp (pocketed), 10 gp (reinforced)"
-weight = "1/2 lb. (pocketed), 1 lb. (reinforced)"
+price = "10 gp"
+weight = "1 lb."
 +++
 
 ## Scarf
 
 ::: statblock
-Price: 8 gp (pocketed), 10 gp (reinforced)
-Weight: 1/2 lb. (pocketed), 1 lb. (reinforced)
+Price: 10 gp
+Weight: 1 lb.
 :::
 
 **Pocketed:** An elaborate design disguises several small pockets on one side of this scarf. This

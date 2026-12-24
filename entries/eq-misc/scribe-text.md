@@ -13,15 +13,15 @@ page = "99"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "10 gp (map), 1 gp (text)"
-weight = "- (map), - (text)"
+price = "1 gp"
+weight = "-"
 +++
 
 ## Scribe
 
 ::: statblock
-Price: 10 gp (map), 1 gp (text)
-Weight: - (map), - (text)
+Price: 1 gp
+Weight: -
 :::
 
 A scribe is a literate person with clear handwriting who can take dictation or transcribe text

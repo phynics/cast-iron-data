@@ -13,7 +13,7 @@ page = "28"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,500 gp (Normal), 3,000 gp (Specialized)"
+price = "1,500 gp"
 weight = "1 lb."
 slot = "none"
 aura = "faint conjuration"
@@ -26,7 +26,7 @@ caster_level = "3rd"
 Aura: faint conjuration
 CL: 3rd
 Slot: none
-Price: 1,500 gp (Normal), 3,000 gp (Specialized)
+Price: 1,500 gp
 Weight: 1 lb.
 :::
 
@@ -71,5 +71,5 @@ adds a +4 competence bonus to the creature's next saving throw against the disea
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [cure light wounds](ref/spell/cure-light-wounds), [lesser restoration](ref/spell/restoration-lesser), creator must have 5 ranks in Heal
-Cost: 750 gp (Normal), 1,500 gp (Specialized)
+Cost: 750 gp
 :::

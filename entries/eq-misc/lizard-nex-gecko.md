@@ -13,14 +13,14 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "5 cp (common), 12 gp (Nex gecko)"
+price = "12 gp"
 weight = "2 oz. (common), 4 oz. (Nex gecko)"
 +++
 
 ## Lizard
 
 ::: statblock
-Price: 5 cp (common), 12 gp (Nex gecko)
+Price: 12 gp
 Weight: 2 oz. (common), 4 oz. (Nex gecko)
 :::
 

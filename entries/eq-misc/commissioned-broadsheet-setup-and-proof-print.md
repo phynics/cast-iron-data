@@ -13,15 +13,15 @@ page = "5"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "150 gp (print run (500 broadsheets)), 50 gp (setup and proof print)"
-weight = "- (print run (500 broadsheets)), - (setup and proof print)"
+price = "50 gp"
+weight = "-"
 +++
 
 ## Commissioned broadsheet
 
 ::: statblock
-Price: 150 gp (print run (500 broadsheets)), 50 gp (setup and proof print)
-Weight: - (print run (500 broadsheets)), - (setup and proof print)
+Price: 50 gp
+Weight: -
 :::
 
 It takes 2 to 4 weeks for printers reproducing large images or those who have only engraved-plate

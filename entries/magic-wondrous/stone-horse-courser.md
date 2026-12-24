@@ -13,7 +13,7 @@ page = "320"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "10,000 gp (Courser), 14,800 gp (Destrier)"
+price = "10,000 gp"
 weight = "6,000 lbs."
 slot = "none"
 aura = "strong transmutation"
@@ -26,7 +26,7 @@ caster_level = "14th"
 Aura: strong transmutation
 CL: 14th
 Slot: none
-Price: 10,000 gp (Courser), 14,800 gp (Destrier)
+Price: 10,000 gp
 Weight: 6,000 lbs.
 :::
 
@@ -50,5 +50,5 @@ There are two sorts of stone horses.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [animate objects](ref/spell/animate-objects), [flesh to stone](ref/spell/flesh-to-stone)
-Cost: 5,000 gp (Courser), 7,400 gp (Destrier)
+Cost: 5,000 gp
 :::
