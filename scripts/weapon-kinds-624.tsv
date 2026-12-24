@@ -103,7 +103,7 @@ ref/eq-weapon/shrillshaft-javelin	thrown	group
 ref/eq-weapon/shuriken	thrown	group	
 ref/eq-weapon/sibat	thrown	group	
 ref/eq-weapon/sling	sling	name	
-ref/eq-weapon/sling-glove	sling	text	It throws stones from a basket at the wrist; the text does not say how Strength applies.
+ref/eq-weapon/sling-glove	thrown	group	A basket at the wrist that throws stones; the text does not call it a sling.
 ref/eq-weapon/snag-net	thrown	group	
 ref/eq-weapon/spear	thrown	group	
 ref/eq-weapon/spear-sling	projectile	text	It shoots a spear as a projectile weapon; it has a strength rating like a composite longbow.
