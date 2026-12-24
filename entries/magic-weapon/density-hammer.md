@@ -39,5 +39,5 @@ density hammer gains the [fragile](ref/misc/fragile) weapon special feature.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [stone to flesh](ref/spell/stone-to-flesh)
-Cost: 12,340 gp
+Cost: 13,340 gp
 :::

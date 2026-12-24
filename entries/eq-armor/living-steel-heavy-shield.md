@@ -17,7 +17,7 @@ weight = "15 lbs."
 +++
 
 ::: statblock
-Price: 30 gp
+Price: 120 gp
 Weight: 15 lbs.
 Shield Bonus: +2
 Max Dex Bonus: —

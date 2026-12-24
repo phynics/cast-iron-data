@@ -50,5 +50,5 @@ round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [telekinesis](ref/spell/telekinesis)
-Cost: 20,301 gp
+Cost: 10,301 gp
 :::

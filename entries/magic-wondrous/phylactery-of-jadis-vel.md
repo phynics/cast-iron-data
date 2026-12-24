@@ -15,6 +15,7 @@ page = "47"
 kind = "item"
 category = "Wondrous Items"
 price = "135,000 gp"
+weight = "-"
 slot = "headband"
 aura = "moderate necromancy [evil]"
 caster_level = "11th"
@@ -25,6 +26,7 @@ Aura: moderate necromancy \[evil\]
 CL: 11th
 Slot: headband
 Price: 135,000 gp
+Weight: -
 :::
 
 This item is a receptacle for a lich's soul. It was broken into five pieces. Individually, each

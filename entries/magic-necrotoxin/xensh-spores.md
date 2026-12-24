@@ -14,6 +14,8 @@ page = "13"
 kind = "item"
 category = "Necrotoxins"
 price = "1,200 gp"
+weight = "-"
+slot = "none"
 aura = "faint necromancy"
 caster_level = "5th"
 +++
@@ -21,9 +23,9 @@ caster_level = "5th"
 ::: statblock
 Aura: faint necromancy
 CL: 5th
-Slot:
+Slot: none
 Price: 1,200 gp
-Weight: —
+Weight: -
 :::
 
 These Shadow Plane spores inhibit a victim's ability to absorb positive energy.

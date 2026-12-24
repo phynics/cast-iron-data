@@ -13,7 +13,7 @@ page = "53"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "34,400 gp"
+price = "32,400 gp"
 weight = "-"
 slot = "none"
 aura = "moderate divination"
@@ -24,7 +24,7 @@ caster_level = "9th"
 Aura: moderate divination
 CL: 9th
 Slot: none
-Price: 34,400 gp
+Price: 32,400 gp
 Weight: -
 :::
 
