@@ -94,7 +94,7 @@ kind = "none"
 |01-09|[Ring of energy resistance, major](ref/magic-ring/ring-of-energy-resistance-major)|28,000 gp|
 |10-16|[Ring of the ecclesiarch](ref/magic-ring/ring-of-the-ecclesiarch)|28,500 gp|
 |17-33|[Ring of protection +4](ref/magic-ring/ring-of-protection-4)|32,000 gp|
-|34-39|[Ring of return](ref/magic-ring/ring-of-return)|33,600 gp|
+|34-39|[Ring of return](ref/magic-ring/ring-of-return-dimension-door)|33,600 gp|
 |40-55|[Ring of freedom of movement](ref/magic-ring/ring-of-freedom-of-movement)|40,000 gp|
 |56-70|[Ring of wizardry (type II)](ref/magic-ring/ring-of-wizardry-type-2)|40,000 gp|
 |71-75|[Ring of inner fortitude, major](ref/magic-ring/ring-of-inner-fortitude-major)|42,000 gp|
