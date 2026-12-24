@@ -57,5 +57,5 @@ plane, and a 50% chance to be utterly destroyed.
 ### Destruction
 
 This item can be destroyed in the same manner as a normal _staff of the magi._ It is also destroyed
-if consumed by an [elder fire elemental](ref/monster/fire-elemental) or an
+if consumed by an [elder fire elemental](ref/carried/bestiary/monsters/elemental/fire/elder) or an
 [efreeti](ref/monster/genie-efreeti), or if cast into an active volcano.

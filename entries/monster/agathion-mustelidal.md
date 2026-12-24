@@ -151,8 +151,9 @@ When in a conflict, mustelidals rely on their natural defenses a bit too much, o
 their heads and attacking large throngs of enemies or foes who eclipse them in size. In such
 situations, mustelidals tap into a well of courage that usually allows them to survive against all
 odds. These agathions use their ability to summon
-[Large earth elementals](ref/monster/earth-elemental) only to distract their foes at the start of
-combat or in dire circumstances when the mustelidals need a way to cover their escape.
+[Large earth elementals](ref/carried/bestiary/monsters/elemental/earth/large) only to distract their
+foes at the start of combat or in dire circumstances when the mustelidals need a way to cover their
+escape.
 
 At the end of a protracted conflict, mustelidals burrow into the nearby dirt or use their
 _[meld into stone](ref/spell/meld-into-stone)_ [spell-like ability](ref/umr/spell-like-abilities) to

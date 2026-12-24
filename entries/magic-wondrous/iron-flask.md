@@ -49,13 +49,13 @@ of the following:
 |d%|Contents|
 | --- | --- |
 |01-50|Empty|
-|51-54|[Large air elemental](ref/monster/air-elemental)|
+|51-54|[Large air elemental](ref/carried/bestiary/monsters/elemental/air/large)|
 |55-58|[Invisible stalker](ref/monster/invisible-stalker)|
-|59-62|[Large earth elemental](ref/monster/earth-elemental)|
+|59-62|[Large earth elemental](ref/carried/bestiary/monsters/elemental/earth/large)|
 |63-66|[Xorn](ref/monster/xorn)|
-|67-70|[Large fire elemental](ref/monster/fire-elemental)|
+|67-70|[Large fire elemental](ref/carried/bestiary/monsters/elemental/fire/large)|
 |71-74|[Salamander](ref/monster/salamander)|
-|75-78|[Large water elemental](ref/monster/water-elemental)|
+|75-78|[Large water elemental](ref/carried/bestiary/monsters/elemental/water/large)|
 |79-82|[Xill](ref/monster/xill)|
 |83-85|[Yeth hound](ref/monster/yeth-hound)|
 |86|[Demon (shadow)](ref/monster/demon-shadow-demon)|

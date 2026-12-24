@@ -44,11 +44,11 @@ immunity to cold and electricity. The rod's other powers are as follows.
   stroke of lightning from the skies. This functions as [flame strike](ref/spell/flame-strike), save
   that the damage dealt is half electricity and half from divine power.
 - **Summon Lightning Elemental:** Once per day as a standard action, the wielder can summon an
-  [elder lightning elemental](ref/monster/lightning-elemental), 1d3
-  [greater lightning elementals](ref/monster/lightning-elemental), or 1d4+1
-  [huge lightning elementals](ref/monster/lightning-elemental). This functions as per
-  [summon monster VIII](ref/spell/summon-monster-8), except that it requires a standard action
-  instead of a full round.
+  [elder lightning elemental](ref/carried/bestiary-2/monsters/elemental/lightning/elder), 1d3
+  [greater lightning elementals](ref/carried/bestiary-2/monsters/elemental/lightning/greater), or
+  1d4+1 [huge lightning elementals](ref/carried/bestiary-2/monsters/elemental/lightning/huge). This
+  functions as per [summon monster VIII](ref/spell/summon-monster-8), except that it requires a
+  standard action instead of a full round.
 - **Unleash Storm:** Once per day, the wielder can call upon a devastating storm. This functions as
   [storm of vengeance](ref/spell/storm-of-vengeance), save that on the second round, the storm
   creates freezing rain that deals cold damage rather than acid damage.

@@ -111,12 +111,14 @@ You gain [resist](ref/umr/resistance) cold 5. This resistance increases to 10 at
 
 As a full-round action, you can summon a single [ice elemental](ref/monster/ice-elemental)
 (Pathfinder RPG Bestiary 2 114) to serve you. At 7th level, you can summon a Medium
-[ice elemental](ref/monster/ice-elemental), as _[summon monster IV](ref/spell/summon-monster-4)_. At
-11th level, you can summon a Huge [ice elemental](ref/monster/ice-elemental), as
+[ice elemental](ref/carried/bestiary-2/monsters/elemental/ice/medium), as
+_[summon monster IV](ref/spell/summon-monster-4)_. At 11th level, you can summon a Huge
+[ice elemental](ref/carried/bestiary-2/monsters/elemental/ice/huge), as
 _[summon monster VI](ref/spell/summon-monster-6)_. At 15th level, you can summon an elder
-[ice elemental](ref/monster/ice-elemental), as _[summon monster VIII](ref/spell/summon-monster-8)_.
-You can use this ability once per day, plus one additional time per day at 15th level. You must be
-at least 7th level before selecting this revelation.
+[ice elemental](ref/carried/bestiary-2/monsters/elemental/ice/elder), as
+_[summon monster VIII](ref/spell/summon-monster-8)_. You can use this ability once per day, plus one
+additional time per day at 15th level. You must be at least 7th level before selecting this
+revelation.
 
 ## Snow Sight (Su) {#snow-sight}
 

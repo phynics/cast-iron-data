@@ -37,8 +37,8 @@ breathe. Despite this constant, disturbing noise, the Gasping Pearl is not evil.
 day, the bearer can call upon its power to move and control water as if by the spell
 [control water](ref/spell/control-water), affecting a 500-foot-by-500-foot area up to 100 feet deep.
 Once per day, the Gasping Pearl can also summon an
-[elder water elemental](ref/monster/water-elemental) with maximum hit points that serves the caster
-until it is slain; only one such elemental can be summoned at a time.
+[elder water elemental](ref/carried/bestiary/monsters/elemental/water/elder) with maximum hit points
+that serves the caster until it is slain; only one such elemental can be summoned at a time.
 
 ### Destruction
 

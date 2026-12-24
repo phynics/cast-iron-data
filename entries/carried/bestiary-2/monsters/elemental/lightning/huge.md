@@ -9,6 +9,9 @@ tags = ["outsider", "air", "elemental", "extraplanar", "huge"]
 provenance = [
   { dataset = "psrd-data", record = "pfsrd://Bestiary 2/Monsters/Elemental/Lightning/Huge", path = "bestiary_2/creature/elemental_lightning_huge.json" },
 ]
+[[sources]]
+publication = "bestiary-2"
+page = "116-117"
 
 [fields]
 kind = "creature"
@@ -26,6 +29,9 @@ melee = "2 slams +16 (2d6+5 plus 1d8 electricity)"
 special_attacks = "metal mastery, spark leap"
 abilities = ["20", "27", "16", "6", "11", "11"]
 +++
+
+_This creature looks like a dark storm cloud, with sparks suggesting eyes and long sweeping arms
+charged with bolts of lightning._
 
 ::: statblock
 CR: 7
@@ -54,3 +60,39 @@ CMD: 36
 Feats: Dodge, Flyby Attack, Improved Initiative, Iron Will, Mobility, Weapon Finesse
 Skills: Acrobatics +21, Escape Artist +21, Fly +12, Knowledge (planes) +11, Perception +13
 :::
+
+### Ecology
+
+::: statblock
+Environment: any ([Plane of Air](ref/rule/plane-of-air))
+Organization: solitary, pair, or gang (3-8)
+Treasure: None
+:::
+
+### Special Abilities
+
+**Metal Mastery (Ex)** A lightning elemental gains a +3 bonus on attack rolls if its opponent is
+wearing metal armor, is wielding a metal weapon, or is made of metal (such as an
+[iron golem](ref/monster/golem-iron-golem)).
+
+**Spark Leap (Ex)** A lightning elemental gains a +10 bonus on [bull rush](ref/rule/bull-rush),
+[disarm](ref/rule/disarm), [overrun](ref/rule/overrun), and [trip](ref/rule/trip) attacks when it
+charges a creature against whom its metal mastery ability applies.
+
+### Description
+
+Though most think of the [Plane of Air](ref/rule/plane-of-air) as a vast expanse of clear sky, that
+plane also holds the power of the storm, including monstrous hurricanes larger than entire worlds
+and thunderstorms whose peals and claps can shatter stone. Whether lightning elementals are the
+byproduct of common air elementals spending too much time near these electrically charged storms or
+are merely calved off like forgotten flurries, they are aggressive and almost suicidal in their
+willingness to leap into battle. They particularly enjoy attacking creatures that are made of metal
+and creatures that wear metal armor or wield metal weapons.
+
+Many lightning elementals have a roughly humanoid shape, but some prefer animalistic shapes
+(particularly birds and dragons), and a few appear to be nothing more than large disembodied heads
+made of dark clouds with flickering lightning tongues. Regardless of the shape a lightning elemental
+takes, the air around the creature hums and throbs with the promise of electrocution and the tangy
+stink of ozone.
+
+**Family:** [Elemental](ref/family/elemental)

@@ -50,10 +50,11 @@ kind = "none"
 >   gain cold resistance 30. You may change to cold resistance if you gain immunity to fire at a
 >   point after you gain this boon.
 > 1. **Awaken Flames (Su)** As a standard action once per day, you may call forth an
->   [elder fire elemental](ref/monster/fire-elemental) from any flame source. Alternatively, you may
->   activate this ability as a swift action during the casting of any fire spell. The elemental
->   appears immediately, and you can direct its actions as a free action via telepathy. The
->   elemental is considered called, not summoned, and remains your minion for 1 hour.
+>   [elder fire elemental](ref/carried/bestiary/monsters/elemental/fire/elder) from any flame
+>   source. Alternatively, you may activate this ability as a swift action during the casting of any
+>   fire spell. The elemental appears immediately, and you can direct its actions as a free action
+>   via telepathy. The elemental is considered called, not summoned, and remains your minion for 1
+>   hour.
 
 ### Boons: [Fiendish Obedience](ref/feat/fiendish-obedience)
 

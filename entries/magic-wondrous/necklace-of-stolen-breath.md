@@ -43,12 +43,15 @@ subtype and negates magical means of breathing underwater. Each round a creature
 Once per day, if the wearer falls below 0 hit points, she can destroy a bone to heal herself (this
 is not an action).
 
-A minor soul bone summons a [Small water elemental](ref/monster/water-elemental) drowned shade or
-heals 1d8+11 hit points; a lesser soul bone summons a
-[Medium water elemental](ref/monster/water-elemental) drowned shade or heals 3d8+11 hit points; a
-standard soul bone summons a [Large water elemental](ref/monster/water-elemental) drowned shade or
-heals 5d8+11 hit points; and a greater soul bone summons a
-[Huge water elemental](ref/monster/water-elemental) drowned shade or heals 7d8+11 hit points.
+A minor soul bone summons a
+[Small water elemental](ref/carried/bestiary/monsters/elemental/water/small) drowned shade or heals
+1d8+11 hit points; a lesser soul bone summons a
+[Medium water elemental](ref/carried/bestiary/monsters/elemental/water/medium) drowned shade or
+heals 3d8+11 hit points; a standard soul bone summons a
+[Large water elemental](ref/carried/bestiary/monsters/elemental/water/large) drowned shade or heals
+5d8+11 hit points; and a greater soul bone summons a
+[Huge water elemental](ref/carried/bestiary/monsters/elemental/water/huge) drowned shade or heals
+7d8+11 hit points.
 
 The necklace's listed price does not include the price of bones. The wearer can add a new soul bone
 to the necklace by ritually drowning a sentient creature and paying the additional cost. The

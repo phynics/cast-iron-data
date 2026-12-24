@@ -200,6 +200,6 @@ originally binds the salamander also directly connects the forge to the
 [Plane of Fire](ref/rule/plane-of-fire), so extraordinary measures are necessary to extinguish it.
 Powerful water- or cold-based abilities, such as the breath weapon of an ancient or older
 [silver dragon](ref/family/dragon-silver) or the drench ability of an
-[elder water elemental](ref/monster/water-elemental), can suppress or sever this connection long
-enough to douse the forge's flames. The forge then becomes mundane and can be dismantled to prevent
-the forgemaster from rejuvenating.
+[elder water elemental](ref/carried/bestiary/monsters/elemental/water/elder), can suppress or sever
+this connection long enough to douse the forge's flames. The forge then becomes mundane and can be
+dismantled to prevent the forgemaster from rejuvenating.

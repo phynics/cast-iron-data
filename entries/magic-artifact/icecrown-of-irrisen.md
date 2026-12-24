@@ -45,8 +45,8 @@ Charisma (with ranks in Knowledge \[local\] and Sense Motive, as a
 doesn't take penalties to Strength, Dexterity, and Constitution from being of
 [middle age](ref/rule/age) or older, and retains a youthful appearance, always appearing to be the
 same age as when she first put on the crown. Once per day, the wearer can summon three
-[elder ice elementals](ref/monster/ice-elemental) that remain for 1 hour and follow her commands. In
-addition, the Icecrown gives its wearer the following abilities:
+[elder ice elementals](ref/carried/bestiary-2/monsters/elemental/ice/elder) that remain for 1 hour
+and follow her commands. In addition, the Icecrown gives its wearer the following abilities:
 
 > _Constant_—[tongues](ref/spell/tongues)\
 > _At will_—[frigid touch](ref/spell/frigid-touch),

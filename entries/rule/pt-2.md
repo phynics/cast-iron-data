@@ -54,7 +54,7 @@ kind = "none"
 |16-20|1 [phase spider](ref/monster/phase-spider)|5|
 |21-25|1d4 [barghests](ref/monster/barghest)|6|
 |26-27|1 [kyton](ref/monster/kyton)|6|
-|28-30|1d6 [Medium air elementals](ref/monster/air-elemental)|6|
+|28-30|1d6 [Medium air elementals](ref/carried/bestiary/monsters/elemental/air/medium)|6|
 |31-36|1d6 [yeth hounds](ref/monster/yeth-hound)|6|
 |37-40|1 [spectre](ref/monster/spectre)|7|
 |41-45|1 [invisible stalker](ref/monster/invisible-stalker)|7|

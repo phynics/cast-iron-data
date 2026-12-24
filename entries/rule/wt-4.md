@@ -25,7 +25,7 @@ kind = "none"
 |19-22|1 [mimic](ref/monster/mimic)|4|
 |23-30|1d6 [wanderers](ref/npc/road-wanderer)|5|
 |31-35|1 [traveling merchant](ref/npc/merchant-traveling-merchant)|5|
-|36-39|1d4 [Medium water elementals](ref/monster/water-elemental)|5|
+|36-39|1d4 [Medium water elementals](ref/carried/bestiary/monsters/elemental/water/medium)|5|
 |40-42|2d4 [hyenas](ref/monster/hyena)|5|
 |43-44|1d4 [giant scorpions](ref/monster/scorpion-giant-scorpion)|5|
 |45-46|1d6 [aurochs](ref/monster/herd-animal-aurochs)|5|

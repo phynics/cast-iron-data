@@ -32,7 +32,7 @@ kind = "none"
 |50-52|1d4 [gargoyles](ref/monster/gargoyle)|6|
 |53-58|1d4 [griffons](ref/monster/griffon)|6|
 |59-65|1d8 [giant eagles](ref/monster/eagle-giant-eagle)|7|
-|66-70|1 [huge air elemental](ref/monster/air-elemental)|7|
+|66-70|1 [huge air elemental](ref/carried/bestiary/monsters/elemental/air/huge)|7|
 |71-74|1 dracolisk ([basilisk](ref/monster/basilisk) with the [half-dragon template](ref/template/half-dragon) \[black dragon\])|7|
 |75-80|1d6 [harpies](ref/monster/harpy)|7|
 |81-85|2d4 [pegasi](ref/monster/pegasus)|7|
