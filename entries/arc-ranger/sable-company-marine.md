@@ -20,7 +20,7 @@ features = [
   { anchor = "hippogriff-companion", level = 2 },
 ]
 trades = [
-  { replaces = "Hunter's bond (but see text)", by = ["hippogriff-companion"] },
+  { replaces = "Hunter's bond (but see text)", feature = "hunter-s-bond", by = ["hippogriff-companion"] },
 ]
 +++
 

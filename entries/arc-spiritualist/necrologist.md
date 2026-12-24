@@ -30,14 +30,14 @@ features = [
 ]
 trades = [
   { replaces = "Slam damage increase gained at 5th level", feature = "phantom", levels = [5], power = "slam damage", by = ["unnatural-aura"] },
-  { replaces = "Devotion", by = ["channel-resistance"] },
+  { replaces = "Devotion", feature = "phantom", power = "devotion", by = ["channel-resistance"] },
   { replaces = "Slam damage increase gained at 13th level", feature = "phantom", levels = [13], power = "slam damage", by = ["lifedrinker"] },
   { replaces = "Spiritual interference", feature = "spiritual-interference", by = ["channel-energy"] },
   { replaces = "Greater spiritual interference", feature = "greater-spiritual-interference", by = ["necropsychic-conduit"] },
   { alters = "Alignment", feature = "alignment" },
   { alters = "Bonded manifestation", feature = "bonded-manifestation", by = ["bonded-manifestation"] },
   { alters = "Shared consciousness", feature = "shared-consciousness", by = ["shared-consciousness"] },
-  { alters = "Share spells", by = ["cling-of-the-grave"] },
+  { alters = "Share spells", feature = "phantom", power = "share spells", by = ["cling-of-the-grave"] },
 ]
 +++
 

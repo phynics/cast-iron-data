@@ -247,13 +247,8 @@ ref/arc-monk/disciple-of-wholeness	extra	The ki power gained at 12th level for a
 ref/arc-monk/disciple-of-wholeness	extra	The ki power gained at 14th level for an unchained monk	Hone Soul replaces it; the row lists only chained features
 ref/arc-monk/disciple-of-wholeness	extra	The ki power gained at 4th level for an unchained monk	Healing Ki replaces it; the row lists only chained features
 ref/arc-monk/far-strike-monk	missing	Bonus Feats	the text adds feats to the list and grants two feats; adding options is no trade (#173)
-ref/arc-monk/invested-regent	extra	Bonus feat the invested regent gives up for the vested power	an optional swap that print states with "replaces"; no single feature fits
 ref/arc-monk/ironskin-monk	extra	AC bonus	Iron Skin replaces it; the row says Monk's AC
-ref/arc-monk/ironskin-monk	extra	Dodge	Bonus Feat replaces it on the list; row says Bonus Feats
-ref/arc-monk/ironskin-monk	extra	Mobility	Bonus Feat replaces it on the list; row says Bonus Feats
-ref/arc-monk/ironskin-monk	extra	The ability to increase speed with ki	Ki Pool replaces it; the row says Ki Pool
 ref/arc-monk/ironskin-monk	extra	the ability to add his Wisdom bonus to his AC	Iron Skin replaces it; the row says Monk's AC
-ref/arc-monk/ironskin-monk	missing	Ki Pool	same thing in other words: the trade The ability to increase speed with ki
 ref/arc-monk/ironskin-monk	missing	Monk's AC	same thing in other words: the trade AC bonus
 ref/arc-monk/martial-artist	extra	Quivering palm	Its Quivering Palm adds daily uses; the row omits it
 ref/arc-monk/monk-of-the-empty-hand	extra	Flurry of blows	Its Flurry of Blows alters it; the row omits it
@@ -270,13 +265,9 @@ ref/arc-monk/qinggong-monk	missing	Timeless Body	optional swaps for ki powers, s
 ref/arc-monk/qinggong-monk	missing	Tongue of the Sun and Moon	optional swaps for ki powers, stored as one unresolved trade
 ref/arc-monk/qinggong-monk	missing	Wholeness of Body	optional swaps for ki powers, stored as one unresolved trade
 ref/arc-monk/sage-counselor	extra	Flurry of blows	Feinting Flurry alters it; the row leaves it out
-ref/arc-monk/sage-counselor	extra	The ability to spend ki to increase his speed by 20 feet for 1 round	Deceptive Ki says he does not gain it; row says Ki Pool
 ref/arc-monk/sensei	levels	Bonus Feats 12,18	the row disagrees with the archetype text: it replaces the bonus feats of 2nd, 6th, 10th and 14th level
-ref/arc-monk/windstep-master	extra	The ability to spend ki to increase his base speed	Swift Ki removes this ki use; the row says Ki Pool
 ref/arc-monk/zen-archer	extra	Flurry of blows	Its Flurry of Blows is bow-only, otherwise normal; row omits it
 ref/arc-monk/zen-archer	extra	The monk's normal bonus feats	Bonus Feats text replaces the normal bonus feats; row omits it
-ref/arc-ninja/frozen-shadow	extra	Ability to treat Acrobatics jump checks as if he had a running start	Hardy Killer removes this ki pool benefit; row says Ki Pool
-ref/arc-ninja/frozen-shadow	extra	ability to reduce Acrobatics jump checks by half	Hardy Killer removes this 10th-level benefit; row says Ki Pool
 ref/arc-occultist/curator	extra	Mental focus	Split Focus says it alters mental focus; row omits it
 ref/arc-occultist/panoply-savant	extra	Implements	Panoply Specialization restricts how implement schools are learned
 ref/arc-occultist/silksworn	extra	Mental focus	The archetype's Mental Focus alters it; the row omits it
@@ -328,9 +319,7 @@ ref/arc-samurai/sword-saint	extra	Mount	Iaijutsu Strike replaces it; the row say
 ref/arc-samurai/sword-saint	missing	Samurai's Mount	same thing in other words: the trade Mount
 ref/arc-samurai/warrior-poet	extra	demanding challenge	Graceful Strike replaces it; the row misspells the name
 ref/arc-samurai/warrior-poet	missing	Demanding Challange	misspelling in the row: the trade demanding challenge
-ref/arc-shaman/deep-shaman	extra	Elemental form of the true spirit ability	Brine Dragon Form replaces it; the row says Spirit Abilities
 ref/arc-shaman/deep-shaman	extra	Hexes	Aquatic Hexes says it alters hexes; the row omits them
-ref/arc-shaman/deep-shaman	extra	greater spirit ability	Aquatic Spirit Abilities alters it; the row says Spirit Abilities
 ref/arc-shaman/serendipity-shaman	extra	Spirit	Luck Magic alters it; the row says Spirit Magic spells
 ref/arc-shaman/serendipity-shaman	missing	Spirit Magic spells	covered by another trade: alters Spirit, as the text words it
 ref/arc-shaman/visionary	missing	Greater Wandering Spirit	same thing in other words: the trades on the greater and true versions of wandering spirit
@@ -359,13 +348,10 @@ ref/arc-sorcerer/wishcrafter	extra	Bloodline bonus feat gained at 7th level	Hear
 ref/arc-sorcerer/wishcrafter	extra	Bloodline spells gained by the sorcerer's bloodline	Expanded Wishcraft replaces them; the row says Bloodline Bonus Spells
 ref/arc-sorcerer/wishcrafter	missing	Bloodline Bonus Spells	same thing in other words: the trade on the bloodline spells
 ref/arc-sorcerer/wishcrafter	missing	Bloodline Feats	same thing in other words: the trades on the bloodline bonus feats
-ref/arc-spiritualist/exciter	extra	Ability to manifest his phantom	Rapture replaces it; the row says Phantom
 ref/arc-spiritualist/exciter	extra	Greater spiritual interference	Greater Rapture replaces it; the row only repeats Spiritual Interference
-ref/arc-spiritualist/exciter	extra	Use emotional focus abilities that require a manifested phantom	Rapture replaces them; the row says Emotional Focus
 ref/arc-spiritualist/involutionist	levels	uses of Calm Spirit 17	print (Adventurer's Guide p. 167) and the row say 17th, a level at which the class gains no use of calm spirit; the entry stores 19th, the level at which it does
 ref/arc-spiritualist/shadow-caller	missing	Emotional Focus	covered by another trade: alters Phantom
 ref/arc-summoner/master-summoner	extra	Eidolon	Lesser Eidolon says it replaces the normal eidolon ability
-ref/arc-summoner/shadow-caller	extra	Magical symbol that identifies the summoner and his eidolon	Shadow Eidolon replaces the rune; the row only says Eidolon
 ref/arc-summoner/synthesist	extra	bond senses	Fused Eidolon replaces it; the row leaves it out
 ref/arc-summoner/synthesist	extra	life bond	Fused Eidolon replaces it; the row leaves it out
 ref/arc-swashbuckler/arrow-champion	extra	Superior feint	Archer's Feint replaces it; the row leaves it out

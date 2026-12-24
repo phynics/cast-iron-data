@@ -33,9 +33,9 @@ trades = [
   { alters = "Armor proficiency", feature = "weapon-and-armor-proficiencies", power = "armor" },
   { alters = "Spirit", feature = "spirit", by = ["dedicated-spirit"] },
   { alters = "Spirit surge", feature = "spirit-surge", by = ["dedicated-surge"] },
-  { alters = "Spirit power (lesser)", by = ["master-s-power"] },
-  { alters = "Spirit power (intermediate)", by = ["master-s-strike"] },
-  { alters = "Spirit power (supreme)", by = ["master-s-style"] },
+  { alters = "Spirit power (lesser)", feature = "spirit", levels = [1], by = ["master-s-power"] },
+  { alters = "Spirit power (intermediate)", feature = "spirit", levels = [6], by = ["master-s-strike"] },
+  { alters = "Spirit power (supreme)", feature = "spirit", levels = [17], by = ["master-s-style"] },
   { alters = "Class skills", feature = "class-skills" },
 ]
 +++

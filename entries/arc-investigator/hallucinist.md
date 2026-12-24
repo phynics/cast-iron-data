@@ -29,7 +29,7 @@ trades = [
   { replaces = "investigator talents gained at 3rd, 7th, 11th, and 15th levels", feature = "investigator-talent", levels = [3, 7, 11, 15], by = ["psychedelic-perception"] },
   { replaces = "Poison lore", feature = "poison-lore", by = ["drug-lore"] },
   { replaces = "All instances of poison resistance", feature = "poison-resistance", by = ["drug-resistance"] },
-  { replaces = "poison immunity", by = ["drug-resistance"] },
+  { replaces = "poison immunity", feature = "poison-resistance", levels = [11], by = ["drug-resistance"] },
   { replaces = "Keen recollection", feature = "keen-recollection", by = ["shared-hallucinations"] },
   { replaces = "investigator talents gained at 5th and 9th levels", feature = "investigator-talent", levels = [5, 9], by = ["shared-hallucinations"] },
   { replaces = "All remaining trap sense", feature = "trap-sense", levels = [6, 9, 12, 15, 18], by = ["simultaneous-study"] },

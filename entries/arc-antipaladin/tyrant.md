@@ -21,7 +21,7 @@ features = [
   { anchor = "diabolic-boon", level = 5 },
 ]
 trades = [
-  { alters = "Code of conduct and associated abilities", by = ["tyrant-s-code"] },
+  { alters = "Code of conduct and associated abilities", feature = "code-of-conduct", by = ["tyrant-s-code"] },
   { alters = "Section on ex-antipaladins", feature = "sec-ex-antipaladins", by = ["tyrant-s-code"] },
   { alters = "Fiendish boon", feature = "fiendish-boon", by = ["diabolic-boon"] },
   { alters = "Class skills", feature = "class-skills" },

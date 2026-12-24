@@ -29,12 +29,12 @@ features = [
 ]
 trades = [
   { replaces = "AC bonus", feature = "ac-bonus", by = ["iron-skin"] },
-  { replaces = "the ability to add his Wisdom bonus to his AC", by = ["iron-skin"] },
-  { replaces = "Dodge", by = ["bonus-feat"] },
-  { replaces = "Mobility", by = ["bonus-feat"] },
-  { replaces = "Spring Attack on his bonus feat list", by = ["bonus-feat"] },
+  { replaces = "the ability to add his Wisdom bonus to his AC", feature = "ac-bonus", power = "Wisdom bonus", by = ["iron-skin"] },
+  { replaces = "Dodge", feature = "bonus-feat", power = "bonus feat list", by = ["bonus-feat"] },
+  { replaces = "Mobility", feature = "bonus-feat", power = "bonus feat list", by = ["bonus-feat"] },
+  { replaces = "Spring Attack on his bonus feat list", feature = "bonus-feat", power = "bonus feat list", by = ["bonus-feat"] },
   { replaces = "Evasion", feature = "evasion", by = ["resilience"] },
-  { replaces = "The ability to increase speed with ki", by = ["ki-pool"] },
+  { replaces = "The ability to increase speed with ki", feature = "ki-pool", power = "speed increase", by = ["ki-pool"] },
   { replaces = "High jump", feature = "high-jump", by = ["staggering-blow"] },
   { replaces = "Fast movement", feature = "fast-movement", by = ["tough-as-nails"] },
   { replaces = "slow fall", feature = "slow-fall", by = ["tough-as-nails"] },

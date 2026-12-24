@@ -18,8 +18,8 @@ kind = "creature"
 cr = "1/2"
 creature_type = "undead"
 size = "tiny"
-alignment = "neutral"
-ac = "14/14/13"
+alignment = "neutral evil"
+ac = "14/14/12"
 hp = "5~1d8+1"
 fortitude = "+1"
 reflex = "+2"
@@ -34,7 +34,7 @@ Its semi-translucent skin shows discolored bones and muscles._
 ::: statblock
 Challenge rating: 1/2
 Initiative: +2
-Alignment: Neutral
+Alignment: Neutral evil
 Perception: +8
 Senses: Darkvision 60 ft., Scent
 Size: tiny
@@ -47,8 +47,8 @@ Experience points: 200
 ::: statblock
 Armor class: 14
 Touch: 14
-Flat-footed: 13
-AC modifiers: +2 Dex, +1 natural, +2 size
+Flat-footed: 12
+AC modifiers: +2 Dex, +2 size
 Hit points: 5 (1d8+1)
 Fort: +1
 Ref: +2
@@ -92,8 +92,9 @@ Treasure: None
 
 ### Special Abilities
 
-**Disease (Ex)** [Filth fever](ref/disease/filth-fever), but the save DC is 11. The save DC is
-Charisma-based.
+**Disease (Ex)** [Filth fever](ref/disease/filth-fever): Bite-injury; save Fort DC 11, onset 1d3
+days, frequency 1/day, effect 1d3 Dex damage and 1d3 Con damage, cure 2 consecutive saves. The save
+DC is Charisma-based.
 
 **Incorporeal Form (Su)** As a standard action a shadow rat can assume an incorporeal form. It can
 maintain this form for up to 1 hour per day. In this form, the shadow rat gains the
@@ -102,7 +103,7 @@ deflection, +2 Dex, +2 size). The shadow rat can still bite corporeal opponents 
 incorporeal form, but its attack deals only Strength damage and doesn't cause hit point damage or
 disease.
 
-**Shadow Blend (Ex)** In any condition of illumination other than bright light, a shadow rat can
+**Shadow Blend (Su)** In any condition of illumination other than bright light, a shadow rat can
 disappear into the shadows as a move action, giving it total [concealment](ref/rule/concealment)
 (50% miss chance). Artificial illumination, even a [light](ref/spell/light) or
 [continual flame](ref/spell/continual-flame) spell, does not negate this ability; a

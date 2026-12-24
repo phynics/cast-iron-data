@@ -91,12 +91,13 @@ Treasure: None
 
 ### Special Abilities
 
-**Disease (Ex)** [Filth fever](ref/disease/filth-fever), but the save DC is 15.
+**Disease (Su)** [Filth fever](ref/disease/filth-fever): Swarm-injury; save Fort DC 15; onset 1d3
+days; frequency 1/day; effect 1d3 Dex damage and 1d3 Con damage; cure 2 consecutive saves.
 
 **Incorporeal Form (Su)** As the [shadow rat](ref/monster/shadow-rat), except AC 16, touch 16,
 flat-footed 14 (+2 deflection, +2 Dex, +2 size)
 
-**Shadow Blend (Ex)** See shadow rat.
+**Shadow Blend (Su)** See shadow rat.
 
 **Strength Damage (Su)** See shadow rat.
 

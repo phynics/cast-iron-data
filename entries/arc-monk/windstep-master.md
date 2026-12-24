@@ -24,7 +24,7 @@ features = [
 trades = [
   { replaces = "Stunning fist", feature = "stunning-fist", by = ["hurricane-punch"] },
   { replaces = "Slow fall or the ki power gained at 4th level for an unchained monk", feature = "slow-fall", by = ["wind-step"] },
-  { replaces = "The ability to spend ki to increase his base speed", by = ["swift-ki"] },
+  { replaces = "The ability to spend ki to increase his base speed", feature = "ki-pool", power = "speed increase", by = ["swift-ki"] },
   { alters = "Ki pool", feature = "ki-pool", by = ["swift-ki"] },
 ]
 +++

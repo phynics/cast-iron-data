@@ -22,7 +22,7 @@ features = [
 ]
 trades = [
   { replaces = "Spirit magic spells gained from the shaman's spirit", feature = "spirit-magic", by = ["controlling-magic"] },
-  { alters = "Deliver touch spells spirit animal ability", by = ["spirit-surge"] },
+  { alters = "Deliver touch spells spirit animal ability", feature = "spirit-animal", power = "deliver touch spells", by = ["spirit-surge"] },
 ]
 +++
 

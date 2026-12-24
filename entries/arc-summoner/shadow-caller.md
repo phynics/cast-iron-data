@@ -22,7 +22,7 @@ features = [
 ]
 trades = [
   { alters = "Class skills", feature = "class-skills" },
-  { replaces = "Magical symbol that identifies the summoner and his eidolon", by = ["shadow-eidolon"] },
+  { replaces = "Magical symbol that identifies the summoner and his eidolon", feature = "eidolon", power = "identifying rune", by = ["shadow-eidolon"] },
   { alters = "Eidolon", feature = "eidolon", by = ["shadow-eidolon"] },
   { replaces = "Summon monster spell-like abilities", feature = "summon-monster-i", by = ["shadow-summoning"] },
 ]

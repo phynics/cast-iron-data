@@ -22,7 +22,7 @@ features = [
 ]
 trades = [
   { replaces = "Bonus feat gained at 1st level", feature = "bonus-feat", levels = [1], by = ["investiture"] },
-  { replaces = "Bonus feat the invested regent gives up for the vested power", by = ["vested-power"] },
+  { replaces = "Bonus feat the invested regent gives up for the vested power", feature = "bonus-feat", levels = [2, 6, 10, 14, 18], by = ["vested-power"] },
 ]
 +++
 

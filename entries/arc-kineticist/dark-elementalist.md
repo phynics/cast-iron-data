@@ -24,7 +24,7 @@ trades = [
   { alters = "Alignment", feature = "alignment" },
   { replaces = "Internal buffer", feature = "internal-buffer", by = ["soul-power"] },
   { alters = "Base saving throws", feature = "saving-throws", by = ["dark-studies"] },
-  { alters = "the key ability score of wild talents", by = ["dark-studies"] },
+  { alters = "the key ability score of wild talents", feature = "wild-talents", power = "key ability score", by = ["dark-studies"] },
   { alters = "Burn", feature = "burn", by = ["soul-power"] },
   { alters = "elemental overflow", feature = "elemental-overflow", by = ["soul-power"] },
   { alters = "Class skills", feature = "class-skills", by = ["dark-studies"] },
