@@ -12,7 +12,7 @@ page = "54"
 
 [fields]
 kind = "creature"
-cr = "1/2"
+cr = "1/3"
 +++
 
 _Clad in blue-tinted scale mail and carrying a halberd, this guard patrols the city with a keen
@@ -22,8 +22,8 @@ Male human [warrior](ref/npcclass/warrior) 2\
 N Medium humanoid (human)
 
 ::: statblock
-Challenge rating: 1/2
-XP: 200
+Challenge rating: 1/3
+XP: 135
 Init: +4
 Senses: Perception +3
 :::

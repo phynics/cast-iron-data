@@ -63,7 +63,7 @@ Defensive abilities: rock catching
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor)
 Melee: Huge club +20/+15 (2d6+11 plus disease), slam +15 (1d8+5 plus disease) or 2 slams +20 (1d8+11 plus disease)
 Ranged: rock +12 (1d8+16 plus disease)
 Reach: 10

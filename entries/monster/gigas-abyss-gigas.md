@@ -68,7 +68,7 @@ Defensive abilities: rock catching
 ### Offense
 
 ::: statblock
-Speed: 60 ft., (50 ft. in armor)
+Speed: 60 ft. (50 ft. in armor)
 Melee: mwk adamantine warhammer +25/+20/+15 (4d6+19/19-20/×3), bite +19 (2d8+6 plus wrenching spasms)
 Ranged: rock +13 (4d6+19)
 Reach: 20

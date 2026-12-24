@@ -62,7 +62,7 @@ Immune: [undead traits](ref/umr/undead-traits)
 ### Offense
 
 ::: statblock
-Speed: 30 ft., fly 30 ft. (perfect), (while corporeal)
+Speed: 30 ft., fly 30 ft. (perfect) (while corporeal)
 Melee: incorporeal touch +10 (4d6 plus despair) or 2 bites +10 (1d10+5 plus despair) (while corporeal)
 Spec Att: despair
 :::

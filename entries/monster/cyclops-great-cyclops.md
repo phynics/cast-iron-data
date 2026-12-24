@@ -65,7 +65,7 @@ Defensive abilities: ferocity, rock catching
 ### Offense
 
 ::: statblock
-Speed: 50 ft., (35 ft. in armor)
+Speed: 50 ft. (35 ft. in armor)
 Melee: mwk greatclub +24/+19/+14 (3d8+19), gore +18 (1d8+6) or gore +23 (1d8+13), 2 slams +23 (2d6+13)
 Spec Att: powerful charge (gore, 4d8+24), rock throwing (120 ft.)
 Ranged: rock +12 (2d6+19)

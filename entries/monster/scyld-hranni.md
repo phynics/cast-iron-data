@@ -65,7 +65,7 @@ Defensive abilities: rock catching
 ### Offense
 
 ::: statblock
-Speed: 60 ft., swim 40 ft., swim (45 ft., swim 40 ft. in armor)
+Speed: 60 ft., swim 40 ft. (45 ft., swim 40 ft. in armor)
 Melee: +3 shocking burst trident +40/+35/+30/+25 (3d6+18/19-20) or 2 slams +36 (2d6+15)
 Ranged: +1 seeking composite longbow +26/+21/+16/+11 (3d6+16/×3)
 Reach: 15

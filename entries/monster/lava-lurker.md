@@ -62,7 +62,7 @@ Weaknesses: vulnerable to cold, vulnerable to water
 ### Offense
 
 ::: statblock
-Speed: 30 ft., swim 30 ft., swim (in molten rock only)
+Speed: 30 ft., swim 30 ft. (in molten rock only)
 Melee: 2 slams +20 (1d6+8 plus burn)
 Ranged: magma ball +14 (1d6+8 plus burn)
 Spec Att: burn (1d6 fire, DC 20), death throes

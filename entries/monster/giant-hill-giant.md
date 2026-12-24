@@ -61,7 +61,7 @@ Defensive abilities: rock catching
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor)
 Melee: greatclub +14/+9 (2d8+10) or 2 slams +13 (1d8+7)
 Ranged: rock +6 (1d8+10)
 Reach: 10

@@ -64,7 +64,7 @@ Sr: 12
 ### Offense
 
 ::: statblock
-Speed: 20 ft., (15 ft. in armor)
+Speed: 20 ft. (15 ft. in armor)
 Melee: heavy pick +3 (1d4+1/×4)
 Ranged: light crossbow +4 (1d6/19-20)
 Spec Att: favored enemy (dwarf +2), +1 to attack vs. dwarven and reptilian humanoids

@@ -63,7 +63,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor)
 Melee: battleaxe +12/+7 (2d6+9/×3) or 2 slams +11 (1d8+6)
 Ranged: rock +6 (1d8+9)
 Reach: 10

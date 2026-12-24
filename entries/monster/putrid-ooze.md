@@ -23,7 +23,7 @@ alignment = "neutral"
 ac = "7/7/7"
 hp = "172~15d8+105"
 fortitude = "+12"
-reflex = "+14"
+reflex = "+4"
 will = "+0"
 melee = "slam +20 (6d6+16 plus 2d6 acid and grab)"
 ranged = "splatter +8 (10d6 acid)"
@@ -53,7 +53,7 @@ Flat-footed: 7
 AC modifiers: -1 Dex, -2 size
 Hit points: 172 (15d8+105)
 Fort: +12
-Ref: +14
+Ref: +4
 Will: +0
 Dr: 10/-
 Immune: [ooze traits](ref/umr/ooze-traits)

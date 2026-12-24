@@ -74,7 +74,7 @@ Spec Att: net
 ::: statblock
 Ability scores: Str 19, Dex 14, Con -, Int 10, Wis 11, Cha 1
 Base attack bonus: +2
-Combat maneuver bonus: +5
+Combat maneuver bonus: +6
 Combat maneuver defense: 18 (22 vs. trip)
 Feats: Skill Focus (Knowledge \[engineering\])
 Skills: Disable Device +6, Knowledge (engineering) +8, Perception +4

@@ -62,7 +62,7 @@ Will: +3
 ### Offense
 
 ::: statblock
-Speed: 30 ft., (40 ft. base)
+Speed: 30 ft. (40 ft. base)
 Melee: greatclub +7 (2d8+7)
 Ranged: javelin +1 (1d8+5)
 Reach: 10

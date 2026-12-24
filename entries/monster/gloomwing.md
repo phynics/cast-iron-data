@@ -37,7 +37,7 @@ Initiative: +3
 Size: large
 Alignment: Neutral
 Type: outsider
-Perception: +9
+Perception: +8
 Senses: Darkvision 60 ft.
 Subtype: Extraplanar
 Experience points: 1,200

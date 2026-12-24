@@ -63,7 +63,7 @@ Sr: 19
 ### Offense
 
 ::: statblock
-Speed: 30 ft., climb 30 ft., climb (40-ft. base)
+Speed: 30 ft., climb 30 ft. (40-ft. base)
 Melee: mwk throwing axe +16/+11/+6 (1d8+5), 3 mwk throwing axes +16 (1d8+2), bite +11 (1d8+2) or bite +16 (1d8+5), 4 claws +16 (1d6+5 plus rend)
 Ranged: 4 mwk throwing axes +16 (1d8+5)
 Reach: 5

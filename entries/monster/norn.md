@@ -63,7 +63,7 @@ Sr: 29
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. with armor)
+Speed: 40 ft. (30 ft. with armor)
 Melee: shears +21/+21/+16 (1d8+12/15-20 plus energy drain), touch +11 (energy drain)
 Reach: 10
 Space: 10

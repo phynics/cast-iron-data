@@ -65,7 +65,7 @@ Defensive abilities: rock catching
 ### Offense
 
 ::: statblock
-Speed: 45 ft., (60 ft. without armor)
+Speed: 45 ft. (60 ft. without armor)
 Melee: +3 [wounding](ref/magic-enh/wounding) [adamantine](ref/eq-material/adamantine) greatsword +30/+25/+20 (6d6+27 plus energy drain/19-20) or +5 [nullifying](ref/magic-enh/nullifying) adamantine spiked gauntlet +32/+27/+22 (2d6+21 plus energy drain) or +5 [unholy](ref/magic-enh/unholy) adamantine quarterstaff +32/+27/+22 (3d6+29 plus energy drain) or +3 [cruel](ref/magic-enh/cruel) [keen](ref/magic-enh/keen) scythe +30/+25/+20 (4d6+27 plus energy drain/19-20/×4)
 Ranged: rock +15 (4d6+24)
 Reach: 20

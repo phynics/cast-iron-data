@@ -82,7 +82,7 @@ Per day: 3/day: nightmare (DC 18), putrefy food and drink\
 ::: statblock
 Ability scores: Str 14, Dex 27, Con 23, Int 10, Wis 8, Cha 17
 Base attack bonus: +6
-Combat maneuver bonus: +12
+Combat maneuver bonus: +14
 Combat maneuver defense: 27
 Feats: Agile Maneuvers, Dodge, Improved Initiative, Iron Will, Mobility, Spring Attack, Weapon Finesse
 Skills: Acrobatics +24, Climb +18, Escape Artist +24, Intimidate +16, Perception +15, Stealth +24

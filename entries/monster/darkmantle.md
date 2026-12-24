@@ -20,7 +20,7 @@ alignment = "neutral"
 ac = "15/13/13"
 hp = "15~2d10+4"
 fortitude = "+5"
-reflex = "+3"
+reflex = "+5"
 will = "+0"
 melee = "slam +3 (1d4 plus grab)"
 special_attacks = "constrict (1d4+4)~grab (any size)"
@@ -50,7 +50,7 @@ Flat-footed: 13
 AC modifiers: +2 Dex, +2 natural, +1 size
 Hit points: 15 (2d10+4)
 Fort: +5
-Ref: +3
+Ref: +5
 Will: +0
 :::
 

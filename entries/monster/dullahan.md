@@ -61,7 +61,7 @@ Sr: 18
 ### Offense
 
 ::: statblock
-Speed: 30 ft., (20 ft. in armor)
+Speed: 30 ft. (20 ft. in armor)
 Melee: +1 [keen](ref/magic-enh/keen) longsword +14/+9 (1d8+6/17-20 plus 1d6 cold)
 Spec Att: chilling blade, death's calling, summon mount
 :::

@@ -25,7 +25,7 @@ will = "+12"
 melee = "bite +14 (1d8+6 plus grab and poison)"
 special_attacks = "breath weapon (15-ft. cone, 8d6 fire, Reflex DC 19 half, usable every 1d6 rounds)~constrict (1d8+6)~poison"
 special_qualities = "gift of knowledge, star child"
-abilities = ["18", "19", "18", "15", "17", "15"]
+abilities = ["18", "19", "18", "15", "17", "16"]
 +++
 
 _Dark scales marked with shining spots resembling stars cover this winged serpent. Faint red stripes
@@ -89,7 +89,7 @@ Cantrips: flare (DC 13), guidance, stabilize, virtue
 ### Statistics
 
 ::: statblock
-Ability scores: Str 18, Dex 19, Con 18, Int 15, Wis 17, Cha 15
+Ability scores: Str 18, Dex 19, Con 18, Int 15, Wis 17, Cha 16
 Base attack bonus: +10
 Combat maneuver bonus: +15 (+19 grapple)
 Combat maneuver defense: 29 (can't be tripped)

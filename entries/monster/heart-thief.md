@@ -19,7 +19,7 @@ subtypes = ["chaotic", "evil", "native"]
 size = "large"
 alignment = "chaotic evil"
 ac = "24/12/21"
-hp = "115~12d10+48"
+hp = "114~12d10+48"
 fortitude = "+12"
 reflex = "+7"
 will = "+12"
@@ -50,7 +50,7 @@ Armor class: 24
 Touch: 12
 Flat-footed: 21
 AC modifiers: +3 Dex, +12 natural, -1 size
-Hit points: 115 (12d10+48)
+Hit points: 114 (12d10+48)
 Fort: +12
 Ref: +7
 Will: +12

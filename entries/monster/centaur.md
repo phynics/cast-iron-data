@@ -58,7 +58,7 @@ Will: +6
 ### Offense
 
 ::: statblock
-Speed: 50 ft., (35 ft. in armor)
+Speed: 50 ft. (35 ft. in armor)
 Melee: longsword +5 (1d8+2/19-20), 2 hooves +0 (1d6+1)
 Ranged: spear +5 (1d8+2/×3)
 Reach: 5

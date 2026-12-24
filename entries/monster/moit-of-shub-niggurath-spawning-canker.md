@@ -16,7 +16,7 @@ cr = "9"
 creature_type = "aberration"
 size = "medium"
 alignment = "chaotic evil"
-ac = "21/17/16"
+ac = "23/17/16"
 hp = "115~10d8+70"
 fortitude = "+12"
 reflex = "+11"
@@ -44,7 +44,7 @@ Experience points: 6,400
 ### Defense
 
 ::: statblock
-Armor class: 21
+Armor class: 23
 Touch: 17
 Flat-footed: 16
 AC modifiers: +6 Dex, +1 dodge, +6 natural

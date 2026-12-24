@@ -25,7 +25,7 @@ reflex = "+3"
 will = "+1"
 melee = "bite +5 (1d3-1 plus disease), 2 claws +5 (1d2-1)"
 special_qualities = "automaton core, intelligent construct"
-abilities = ["8", "15", "-", "14", "10", "14"]
+abilities = ["8", "15", "-", "14", "10", "12"]
 +++
 
 _This small construct resembles a house cat. It bears elaborate markings, and the core in its head
@@ -81,7 +81,7 @@ Per week: plane shift, self plus 5 lbs. of objects only
 ### Statistics
 
 ::: statblock
-Ability scores: Str 8, Dex 15, Con -, Int 14, Wis 10, Cha 14
+Ability scores: Str 8, Dex 15, Con -, Int 14, Wis 10, Cha 12
 Base attack bonus: +3
 Combat maneuver bonus: +0
 Combat maneuver defense: 12

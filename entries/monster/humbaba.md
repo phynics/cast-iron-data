@@ -61,7 +61,7 @@ Sr: 30
 ### Offense
 
 ::: statblock
-Speed: 60 ft., (40 ft. in armor)
+Speed: 60 ft. (40 ft. in armor)
 Spec Att: breath weapon (60-ft. cone, 20d6 fire, DC 31, usable every 1d4 rounds), rock throwing (180 ft.)
 Melee: longsword +29/+24/+19/+14 (6d6+22/17-20) or 2 slams +29 (2d8+15)
 Ranged: rock +18 (2d8+22)

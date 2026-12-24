@@ -64,7 +64,7 @@ Defensive abilities: rock catching
 ### Offense
 
 ::: statblock
-Speed: 35 ft., (50 ft. without armor)
+Speed: 35 ft. (50 ft. without armor)
 Melee: mwk heavy mace +31/+26/+21/+16 (3d6+22) or 2 slams +30 (2d6+15)
 Ranged: mwk atlatl +19/+14/+9/+4 (2d6+15 plus sun dart)
 Reach: 15

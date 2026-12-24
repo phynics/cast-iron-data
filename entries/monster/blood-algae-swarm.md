@@ -35,7 +35,7 @@ Challenge rating: 8
 Size: diminutive
 Initiative: +3
 Alignment: Neutral
-Perception: +10
+Perception: +0
 Senses: Low-light vision
 Type: plant
 Subtype: Swarm

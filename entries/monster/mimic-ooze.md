@@ -25,7 +25,7 @@ will = "-1"
 melee = "2 touches +12 (5d6 acid plus grab)"
 special_attacks = "enshroud~grab (Large)~hypnotic flow"
 special_qualities = "floating, pool"
-abilities = ["10", "24", "16", "1", "1", "14"]
+abilities = ["10", "24", "16", "1", "1", "13"]
 +++
 
 _The body of this humanoid-shaped ooze is composed of an oily, black liquid. Its body ripples as it
@@ -67,7 +67,7 @@ Spec Att: enshroud, grab (Large), hypnotic flow
 ### Statistics
 
 ::: statblock
-Ability scores: Str 10, Dex 24, Con 16, Int 1, Wis 1, Cha 14
+Ability scores: Str 10, Dex 24, Con 16, Int 1, Wis 1, Cha 13
 Base attack bonus: +10
 Combat maneuver bonus: +17 (+21 grapple)
 Combat maneuver defense: 28 (can't be tripped)

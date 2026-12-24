@@ -30,7 +30,7 @@ melee = "bite +17 (1d8+5 plus 3d6 acid), 2 claws +16 (1d6+5)"
 ranged = "spit acid +14 ranged touch (5d6 acid)"
 special_attacks = "spit acid"
 special_qualities = "compression, swarm mother"
-abilities = ["20", "16", "18", "11", "14", "13"]
+abilities = ["21", "16", "18", "11", "14", "13"]
 +++
 
 _This vermin-like creature has iridescent, membranous wings and its many sharp teeth drip with
@@ -79,7 +79,7 @@ Spec Att: spit acid
 ### Statistics
 
 ::: statblock
-Ability scores: Str 20, Dex 16, Con 18, Int 11, Wis 14, Cha 13
+Ability scores: Str 21, Dex 16, Con 18, Int 11, Wis 14, Cha 13
 Base attack bonus: +12
 Combat maneuver bonus: +18
 Combat maneuver defense: 32

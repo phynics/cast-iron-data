@@ -63,7 +63,7 @@ Weaknesses: vulnerability to cold
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor)
 Melee: greatsword +21/+16/+11 (3d6+15) or 2 slams +20 (1d8+10)
 Ranged: rock +10 (1d8+15 plus 1d6 fire)
 Reach: 10

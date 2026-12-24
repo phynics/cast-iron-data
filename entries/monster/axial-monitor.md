@@ -64,7 +64,7 @@ Sr: 26
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor)
 Melee: +1 merciful greatclub +26/+21/+16/+11 (2d8+10), tentacle +20 (1d6+3 plus [grab](ref/umr/grab)), slam +20 (2d6+3 plus energized maul) or +1 axiomatic glaive +26 (2d8+10/×3), +1 merciful greatclub +26 (2d8+10), tentacle +25 (1d6+3 plus grab), slam +25 (2d6+3 plus energized maul)
 Reach: 10
 Reach P: 15 ft. with glaive and tentacle

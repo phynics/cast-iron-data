@@ -19,7 +19,7 @@ subtypes = ["evil", "extraplanar"]
 size = "large"
 alignment = "neutral evil"
 ac = "24/10/23"
-hp = "147~13d12+56"
+hp = "147~14d12+56"
 fortitude = "+13"
 reflex = "+12"
 will = "+12"
@@ -49,7 +49,7 @@ Armor class: 24
 Touch: 10
 Flat-footed: 23
 AC modifiers: +1 Dex, +14 natural, -1 size
-Hit points: 147 (13d12+56)
+Hit points: 147 (14d12+56)
 Fort: +13
 Ref: +12
 Will: +12

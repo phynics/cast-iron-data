@@ -63,7 +63,7 @@ Sr: 25
 ### Offense
 
 ::: statblock
-Speed: 30 ft., (40 ft. without armor)
+Speed: 30 ft. (40 ft. without armor)
 Melee: battleaxe +23/+18/+13 (3d6+15/19-20/×3) or 2 slams +23 (1d8+10 plus curse of frozen flesh)
 Ranged: rock +16 (2d6+10)
 Reach: 15

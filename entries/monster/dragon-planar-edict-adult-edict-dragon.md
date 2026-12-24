@@ -19,7 +19,7 @@ subtypes = ["extraplanar", "lawful"]
 size = "huge"
 alignment = "lawful neutral"
 ac = "32/7/32"
-hp = "270~20d10+140"
+hp = "270~20d12+140"
 fortitude = "+19"
 reflex = "+13"
 will = "+19"
@@ -49,7 +49,7 @@ Armor class: 32
 Touch: 7
 Flat-footed: 32
 AC modifiers: -1 Dex, +23 natural, +2 shield, -2 size
-Hit points: 270 (20d10+140)
+Hit points: 270 (20d12+140)
 Fort: +19
 Ref: +13
 Will: +19

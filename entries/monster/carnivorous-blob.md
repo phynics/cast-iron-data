@@ -75,7 +75,7 @@ Spec Att: absorb flesh, constrict (8d6+19 plus 1d4 Con drain)
 Ability scores: Str 36, Dex 11, Con 24, Int -, Wis 1, Cha 1
 Base attack bonus: +12
 Combat maneuver bonus: +33 (+37 grapple)
-Combat maneuver defense: 37 (can't be tripped)
+Combat maneuver defense: 43 (can't be tripped)
 Skills: Climb +21, Swim +21
 :::
 

@@ -62,7 +62,7 @@ Defensive abilities: rock catching
 ### Offense
 
 ::: statblock
-Speed: 50 ft., swim 40 ft., swim (35 ft., swim 30 ft. in armor)
+Speed: 50 ft., swim 40 ft. (35 ft., swim 30 ft. in armor)
 Melee: mwk greatsword +27/+22/+17 (4d6+21/17-20) or 2 slams +26 (2d6+14)
 Ranged: mwk composite longbow +15/+10/+5 (3d6+14/×3)
 Reach: 15

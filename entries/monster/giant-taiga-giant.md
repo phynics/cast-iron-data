@@ -66,7 +66,7 @@ Defensive abilities: rock catching
 ### Offense
 
 ::: statblock
-Speed: 30 ft., (40 ft. without armor)
+Speed: 30 ft. (40 ft. without armor)
 Melee: spear +19/+14/+9 (3d6+15/×3) or 2 slams +19 (1d8+10)
 Ranged: rock +12 (2d6+15) or spear +11 (3d6+10/×3)
 Reach: 15

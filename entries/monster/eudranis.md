@@ -62,7 +62,7 @@ Weaknesses: [light blindness](ref/umr/light-blindness)
 ### Offense
 
 ::: statblock
-Speed: 40 ft., climb 30 ft., (30 ft. in armor)
+Speed: 40 ft., climb 30 ft. (30 ft. in armor)
 Spec Att: channel negative energy (3/day, DC 12, 2d6), sneak attack +1d6
 Melee: mwk falchion +9/+4 (2d4+3/18-20) or bite +3 (1d4+1)
 :::

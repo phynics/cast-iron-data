@@ -63,7 +63,7 @@ Resist: acid 5, cold 5, electricity 5
 ### Offense
 
 ::: statblock
-Speed: 30 ft., (20 ft. in armor)
+Speed: 30 ft. (20 ft. in armor)
 Melee: heavy mace -1 (1d8-1)
 Ranged: light crossbow +0 (1d8/19-20)
 Spec Att: channel positive energy (5/day, 1d6, DC 12), rebuke death (1d4+1, 6/day), touch of good (6/day)

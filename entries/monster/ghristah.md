@@ -64,7 +64,7 @@ Will: +3
 ### Offense
 
 ::: statblock
-Speed: 20 ft., (in armor)
+Speed: 20 ft. in armor
 Melee: mwk net +9/+4 or bite +3 (1d4+1), 2 claws +3 (1d4+1)
 Ranged: mwk javelin +9 (1d6+2)
 Spec Att: wild shape 2/day

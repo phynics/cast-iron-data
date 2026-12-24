@@ -60,7 +60,7 @@ Sr: 15
 ### Offense
 
 ::: statblock
-Speed: 30 ft., (40 ft. without armor)
+Speed: 30 ft. (40 ft. without armor)
 Melee: mwk greatclub +10 (1d10+6) or 2 claws +9 (1d6+4)
 Ranged: mwk composite longbow +9 (1d8+4/×3)
 :::

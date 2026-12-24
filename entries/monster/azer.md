@@ -63,7 +63,7 @@ Weaknesses: vulnerability to cold
 ### Offense
 
 ::: statblock
-Speed: 30 ft., (20 ft. in armor)
+Speed: 30 ft. (20 ft. in armor)
 Spec Att: heat (1d6 fire)
 Melee: mwk warhammer +4 (1d8+1/×3 plus 1d6 fire)
 Ranged: light hammer +3 (1d4+1 plus 1d6 fire)

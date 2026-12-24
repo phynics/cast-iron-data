@@ -63,7 +63,7 @@ Sr: 22
 ### Offense
 
 ::: statblock
-Speed: 50 ft., swim 30 ft., swim (35 ft., swim 20 ft. in armor)
+Speed: 50 ft., swim 30 ft. (35 ft., swim 20 ft. in armor)
 Melee: mwk scimitar +26/+21/+16 (2d6+12/15-20 plus poison), mwk scimitar +26 (2d6+12/15-20 plus poison), bite +19 (2d8+6 plus [grab](ref/umr/grab) and poison)
 Reach: 15
 Space: 15

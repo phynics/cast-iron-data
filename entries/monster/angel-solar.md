@@ -64,7 +64,7 @@ Sr: 34
 ### Offense
 
 ::: statblock
-Speed: 50 ft., fly 150 ft. (good); 35 ft., fly 100 ft. (good) in armor
+Speed: 50 ft., fly 150 ft. (good); 35 ft., fly 100 ft. (perfect) in armor
 Melee: +5 dancing greatsword +35/+30/+25/+20 (3d6+18) or slam +30 (2d8+13)
 Ranged: +5 composite longbow (+9 Str bonus) +31/+26/+21/+16 (2d6+14 plus slaying arrow)
 Reach: 10

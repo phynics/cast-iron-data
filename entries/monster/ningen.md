@@ -81,7 +81,7 @@ Per day: 3/day: freezing sphere (DC 19)\
 Ability scores: Str 40, Dex 18, Con 24, Int 9, Wis 19, Cha 17
 Base attack bonus: +21
 Combat maneuver bonus: +44 (+46 bull rush)
-Combat maneuver defense: 8 (60 vs. bull rush, can't be tripped)
+Combat maneuver defense: 58 (60 vs. bull rush, can't be tripped)
 Feats: Awesome Blow, Combat Reflexes, Critical Focus, Dazing Assault, Improved Bull Rush, Improved Critical (claw), Improved Initiative, Iron Will, Power Attack, Staggering Critical, Weapon Focus (claw)
 Skills: Intimidate +17, Perception +28, Sense Motive +14, Swim +47
 Languages: Aquan

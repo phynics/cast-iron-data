@@ -66,7 +66,7 @@ Immune: death effects, paralysis
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor)
 Spec Att: energy drain (1 level, DC 18), rock throwing (120 ft.)
 Melee: mwk scythe +20/+15 (2d6+16/19-20/×4 plus energy drain) or 2 slams +19 (1d6+11 plus energy drain)
 Ranged: rock +12 (1d8+11)

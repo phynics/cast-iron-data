@@ -34,7 +34,7 @@ wears black robes that cover most of its rotting, frostbitten flesh._
 ::: statblock
 Challenge rating: 22
 aura: fine print (120 ft.)
-Initiative: +15
+Initiative: +14
 Size: medium
 Alignment: Neutral evil
 Type: outsider

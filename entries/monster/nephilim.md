@@ -66,7 +66,7 @@ Sr: 19
 ### Offense
 
 ::: statblock
-Speed: 40 ft., (30 ft. in armor)
+Speed: 40 ft. (30 ft. in armor)
 Melee: +1 longsword +18/+13/+8 (2d6+11/17-20) or 2 slams +17 (1d6+7)
 Ranged: mwk spear +13/+8/+3 (2d6+7/×3)
 Reach: 10

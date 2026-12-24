@@ -55,7 +55,7 @@ Immune: cold, [undead traits](ref/umr/undead-traits)
 ### Offense
 
 ::: statblock
-Speed: 30 ft., (40 ft. base)
+Speed: 30 ft. (40 ft. base)
 Melee: greatclub +7 (2d8+7) or 2 claws +7 (1d6+5)
 Reach: 10
 Space: 10

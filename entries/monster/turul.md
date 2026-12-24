@@ -26,7 +26,7 @@ will = "+22"
 melee = "2 talons +39 (2d8+14/19-20), bite +38 (2d10+14/19-20)"
 ranged = "2 energy feathers +27/+27 (8d8 electricity or fire)"
 special_attacks = "adamantine attacks~deadly swoop~energy feathers~piercing scream~rend (2 talons, 2d8+21)"
-abilities = ["34", "17", "24", "17", "22", "21"]
+abilities = ["38", "17", "24", "17", "22", "21"]
 +++
 
 _Flickers of light and energy radiate from this awe-inspiring, bird-like creature._
@@ -82,7 +82,7 @@ Per day: 3/day: breath of life, heal, searing light, summon (level 8, 1 phoenix 
 ### Statistics
 
 ::: statblock
-Ability scores: Str 34, Dex 17, Con 24, Int 17, Wis 22, Cha 21
+Ability scores: Str 38, Dex 17, Con 24, Int 17, Wis 22, Cha 21
 Base attack bonus: +28
 Combat maneuver bonus: +46
 Combat maneuver defense: 60

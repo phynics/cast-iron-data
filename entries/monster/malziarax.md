@@ -64,7 +64,7 @@ Immune: cold, electricity, fire
 ### Offense
 
 ::: statblock
-Speed: 35 ft., (50 ft. without armor)
+Speed: 35 ft. (50 ft. without armor)
 Melee: +3 [speed](ref/magic-enh/speed) longsword +35/+30/+25/+20 (4d6+21/17-20) or 2 slams +31 (2d6+16)
 Ranged: +1 spear +18/+13/+8/+3 (4d6+17/×3)
 Reach: 20

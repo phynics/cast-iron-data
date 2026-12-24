@@ -26,7 +26,7 @@ will = "+12"
 melee = "mwk trident +19/+14 (1d8+8), 4 tentacles +16 (1d4+4 plus paralysis)"
 special_attacks = "paralysis (1d4+1 rounds, DC 19)~seclusion empowerment~sequestering paralysis"
 special_qualities = "amphibious"
-abilities = ["27", "17", "-", "15", "16", "21"]
+abilities = ["27", "18", "-", "15", "16", "21"]
 +++
 
 _This hulking merfolk has rotting skin, dull black eyes, and four thick tentacles ending in toothy
@@ -71,7 +71,7 @@ Spec Att: paralysis (1d4+1 rounds, DC 19), seclusion empowerment, sequestering p
 ### Statistics
 
 ::: statblock
-Ability scores: Str 27, Dex 17, Con -, Int 15, Wis 16, Cha 21
+Ability scores: Str 27, Dex 18, Con -, Int 15, Wis 16, Cha 21
 Base attack bonus: +10
 Combat maneuver bonus: +18
 Combat maneuver defense: 33

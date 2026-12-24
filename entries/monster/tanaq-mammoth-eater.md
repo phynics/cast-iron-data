@@ -65,7 +65,7 @@ Defensive abilities: rock catching
 ### Offense
 
 ::: statblock
-Speed: 30 ft., (40 ft. without armor)
+Speed: 30 ft. (40 ft. without armor)
 Melee: bloodstone impaler +30/+25/+20/+15 (3d6+19/19-20/×3) or 2 slams +28 (1d8+12)
 Ranged: rock +20 (2d6+12) or bloodstone impaler +22 (3d6+13/19-20/×3)
 Reach: 15

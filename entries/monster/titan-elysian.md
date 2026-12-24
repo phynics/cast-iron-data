@@ -62,7 +62,7 @@ Sr: 32
 ### Offense
 
 ::: statblock
-Speed: 60 ft., (40 ft. in armor)
+Speed: 60 ft. (40 ft. in armor)
 Melee: maul of the titans +33/+28/+23/+18 (6d8+28/17-20) or 2 slams +30 (2d8+17)
 Reach: 30
 Space: 30

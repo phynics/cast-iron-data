@@ -63,7 +63,7 @@ Sr: 33
 ### Offense
 
 ::: statblock
-Speed: 60 ft., (40 ft. in armor)
+Speed: 60 ft. (40 ft. in armor)
 Melee: +3 unholy battleaxe +37/+32/+27/+22 (6d6+22/19-20/×3), claw +29 (2d8+9) or 2 claws +34 (2d8+19)
 Ranged: rock +16/+11/+6/+1 (4d6+28)
 Reach: 30

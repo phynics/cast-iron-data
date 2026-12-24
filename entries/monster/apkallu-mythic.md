@@ -20,7 +20,7 @@ alignment = "lawful neutral"
 ac = "44/17/36"
 hp = "469 (23d10+343); regeneration 15 (chaotic spells and effects)"
 fortitude = "+24"
-reflex = "+27"
+reflex = "+17"
 will = "+21; second save"
 melee = "+2 axiomatic keen potent bronze spear +34/+29/+24/+19 (2d6+17/19-20/×3), bite +24 (1d8+5 plus mark of restraint)"
 special_attacks = "mythic power (9/day, surge +1d10)~paralyzing gaze"
@@ -56,7 +56,7 @@ Flat-footed: 36
 AC modifiers: +7 armor, +8 Dex, +20 natural, -1 size
 Hit points: 469 (23d10+343); [regeneration](ref/umr/regeneration) 15 (chaotic spells and effects)
 Fort: +24
-Ref: +27
+Ref: +17
 Will: +21; second save
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, scale surplice
 Dr: 20/chaotic and epic

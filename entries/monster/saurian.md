@@ -60,7 +60,7 @@ Resist: fire 20
 ### Offense
 
 ::: statblock
-Speed: 30 ft., (40 ft. without armor); _[air walk](ref/spell/air-walk)_
+Speed: 30 ft. (40 ft. without armor); _[air walk](ref/spell/air-walk)_
 Melee: +1 returning shortspear +25/+20/+15/+10 (2d6+10/19-20), heavy spiked shield +24 (2d6+4), bite +23 (2d6+4/19-20) or bite +28 (2d6+9), 2 claws +28 (1d8+9)
 Ranged: +1 returning shortspear +24 (2d6+10/19-20)
 Reach: 15
