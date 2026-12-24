@@ -98,7 +98,7 @@ Special qualities: spear and shield, stability
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or squad (3-5)
-Treasure: Standard (full plate); other treasure
+Treasure: Standard (full plate, other treasure)
 :::
 
 ### Special Abilities

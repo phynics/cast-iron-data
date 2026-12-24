@@ -85,7 +85,7 @@ Special qualities: [change shape](ref/umr/change-shape) (human, hybrid, and jack
 ::: statblock
 Environment: warm deserts
 Organization: solitary, pair, hunt (1-2 jackalweres and 3-8 [jackals](ref/monster/jackal)), or pack (2-5 plus 3-12 jackals)
-Treasure: Standard (leather armor, mwk battleaxe); other treasure
+Treasure: Standard (leather armor, mwk battleaxe, other treasure)
 :::
 
 ### Special Abilities

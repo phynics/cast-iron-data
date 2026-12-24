@@ -102,7 +102,7 @@ Special qualities: warfare mastery
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary, pair, or holocaust (3-6)
-Treasure: Standard (+1 unholy halberd); other treasure
+Treasure: Standard (+1 unholy halberd, other treasure)
 :::
 
 ### Special Abilities

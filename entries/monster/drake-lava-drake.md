@@ -61,7 +61,7 @@ Weaknesses: vulnerable to cold
 ### Offense
 
 ::: statblock
-Speed: 20 ft., burrow 30 ft., fly 60 ft. (average), burrow (lava only)
+Speed: 20 ft., burrow (lava only) 30 ft., fly 60 ft. (average)
 Melee: bite +17 (1d8+7), 2 claws +17 (1d6+7), tail slap +15 (1d8+3)
 Reach: 10
 Space: 10

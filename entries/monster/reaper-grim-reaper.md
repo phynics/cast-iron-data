@@ -96,7 +96,7 @@ Languages: Common, Celestial, Infernal; _truespeech_
 ::: statblock
 Environment: any
 Organization: solitary
-Treasure: Double (+3 scythe); other treasure
+Treasure: Double (+3 scythe, other treasure)
 :::
 
 ### Special Abilities

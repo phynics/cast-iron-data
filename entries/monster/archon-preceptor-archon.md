@@ -95,7 +95,7 @@ Languages: Celestial, Draconic, Infernal; _truespeech_
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or intervention (3-6)
-Treasure: Standard (+1 holy quarterstaff); other treasure
+Treasure: Standard (+1 holy quarterstaff, other treasure)
 :::
 
 ### Special Abilities

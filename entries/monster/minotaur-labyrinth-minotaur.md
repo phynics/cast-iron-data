@@ -87,7 +87,7 @@ Special qualities: [compression](ref/umr/compression)
 ::: statblock
 Environment: any (Ivory Labyrinth)
 Organization: solitary, pair, or gang (3-6)
-Treasure: Standard (+1 greataxe); other treasure
+Treasure: Standard (+1 greataxe, other treasure)
 :::
 
 ### Special Abilities

@@ -82,7 +82,7 @@ Special qualities: weapon expertise
 ::: statblock
 Environment: any land (Field of Maidens)
 Organization: solitary, gang (2-4), or crew (5-20)
-Treasure: Standard (+1 scimitar); other treasure
+Treasure: Standard (+1 scimitar, other treasure)
 :::
 
 ### Special Abilities

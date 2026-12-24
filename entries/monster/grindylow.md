@@ -86,7 +86,7 @@ Special qualities: [amphibious](ref/umr/amphibious)
 ::: statblock
 Environment: any water
 Organization: solitary, pair, gang (3-9), warband (10-16 with 1-2 [octopus](ref/monster/octopus) minions), or tribe (17-40 plus 1 ranger sergeant of 1st-3rd level per 20 members, 1 cleric or barbarian leader of 4th-8th level, 2-8 octopus pets, and 1-2 [devilfish](ref/monster/devilfish) guardians)
-Treasure: NPC gear (spear); other treasure
+Treasure: NPC gear (spear, other treasure)
 :::
 
 ### Special Abilities

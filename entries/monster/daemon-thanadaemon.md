@@ -94,7 +94,7 @@ Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary, pair, or council (3-11)
-Treasure: Standard (+2 quarterstaff); other treasure
+Treasure: Standard (+2 quarterstaff, other treasure)
 :::
 
 ### Special Abilities

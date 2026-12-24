@@ -94,7 +94,7 @@ Languages: Abyssal; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or pack (2-8)
-Treasure: Standard (mwk halberd); other treasure
+Treasure: Standard (mwk halberd, other treasure)
 :::
 
 ### Special Abilities

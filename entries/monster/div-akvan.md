@@ -101,7 +101,7 @@ Special qualities: armor training 4
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary
-Treasure: Standard (+5 half-plate); other treasure
+Treasure: Standard (+5 half-plate, other treasure)
 :::
 
 ### Special Abilities

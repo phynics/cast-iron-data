@@ -97,7 +97,7 @@ Special qualities: [amphibious](ref/umr/amphibious), [change shape](ref/umr/chan
 ::: statblock
 Environment: any water
 Organization: solitary
-Treasure: Standard (mwk spear); other treasure
+Treasure: Standard (mwk spear, other treasure)
 :::
 
 ### Special Abilities

@@ -95,7 +95,7 @@ Gear: +1 shortbow
 ::: statblock
 Environment: temperate forests and urban
 Organization: solitary, pair, or band (3-5)
-Treasure: Standard (+1 shortbow); other treasure
+Treasure: Standard (+1 shortbow, other treasure)
 :::
 
 ### Special Abilities

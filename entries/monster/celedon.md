@@ -81,7 +81,7 @@ Special qualities: granted power, song of the gods
 ::: statblock
 Environment: any
 Organization: solitary, commune (5-10), or abbey (11-25)
-Treasure: Standard (short sword); other treasure
+Treasure: Standard (short sword, other treasure)
 :::
 
 ### Special Abilities

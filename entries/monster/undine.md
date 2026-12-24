@@ -115,7 +115,7 @@ Special qualities: water affinity
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or gang (3-5)
-Treasure: NPC gear (scale mail, trident); other treasure
+Treasure: NPC gear (scale mail, trident, other treasure)
 :::
 
 ### Special Abilities

@@ -89,7 +89,7 @@ Combat maneuver defense: 59
 Feats: Ability Focus, Combat Casting, Combat Expertise, Deadly Aim, Greater Vital Strike, Improved Critical (dagger), Improved Initiative, Improved Vital Strike, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (mass hold person), Quicken Spell-Like Ability (mirror image), Quicken Spell-Like Ability (power word kill), Vital Strike, Weapon Finesse
 Skills: Appraise +20, Bluff +38, Diplomacy +38, Disguise +35, Fly +34, Intimidate +38, Knowledge (history) +20, Knowledge (nobility) +33, Knowledge (planes) +23, Linguistics +36, Perception +38, Profession (barrister) +38, Sense Motive +38, Spellcraft +33, Stealth +39
 Languages: Abyssal, Common, Dwarven, Elven, Gnome, Halfling, Infernal; [telepathy](ref/umr/telepathy) 300 ft.
-Special qualities: daemonic harbinger traits, deft of hand
+Special qualities: [daemonic harbinger traits](ref/umr/daemonic-harbinger-traits), deft of hand
 Faith: Braismois
 :::
 

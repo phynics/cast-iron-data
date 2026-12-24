@@ -55,7 +55,7 @@ Hit points: 604 (31d10+434); [regeneration](ref/umr/regeneration) 30 (deific or 
 Fort: +28
 Ref: +32
 Will: +31; +8 vs. mind-affecting effects
-Defensive abilities: improved evasion, infernal resurrection, _[mind blank](ref/spell/mind-blank)_
+Defensive abilities: improved evasion, [infernal resurrection](ref/umr/archdevil-traits), _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm, compulsion, death effects, energy drain, fire, petrification, poison
 Resist: acid 30, cold 30
@@ -103,7 +103,7 @@ Faith: Barbatos
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary (unique)
-Treasure: Triple (Eyjatas); other treasure
+Treasure: Triple (Eyjatas, other treasure)
 :::
 
 ### Special Abilities

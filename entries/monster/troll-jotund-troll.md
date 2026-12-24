@@ -88,7 +88,7 @@ Languages: Giant
 ::: statblock
 Environment: cold hills or mountains
 Organization: solitary or war party (1 jotund troll plus 2-5 [hill giants](ref/monster/giant-hill-giant) or 3-12 [ogres](ref/monster/ogre))
-Treasure: Standard (club); other treasure
+Treasure: Standard (club, other treasure)
 :::
 
 ### Special Abilities

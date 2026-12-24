@@ -94,7 +94,7 @@ Special qualities: merge with ward, ward (cherry tree)
 ::: statblock
 Environment: any land
 Organization: solitary
-Treasure: Standard (+2 quarterstaff); other treasure
+Treasure: Standard (+2 quarterstaff, other treasure)
 :::
 
 ### Special Abilities

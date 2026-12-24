@@ -55,7 +55,7 @@ Hit points: 676 (33d10+495); [regeneration](ref/umr/regeneration) 30 (deific or 
 Fort: +37
 Ref: +23
 Will: +31; +8 vs. mind-affecting effects
-Defensive abilities: amorphous anatomy, infernal resurrection, _[mind blank](ref/spell/mind-blank)_, reflexive shapeshifter
+Defensive abilities: amorphous anatomy, [infernal resurrection](ref/umr/archdevil-traits), _[mind blank](ref/spell/mind-blank)_, reflexive shapeshifter
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm, compulsion, death effects, energy drain, fire, petrification, poison, polymorph effects
 Resist: acid 30, cold 30
@@ -103,7 +103,7 @@ Faith: Belial
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary (unique)
-Treasure: Triple (+4 speed unholy ranseur); other treasure
+Treasure: Triple (+4 speed unholy ranseur, other treasure)
 :::
 
 ### Special Abilities

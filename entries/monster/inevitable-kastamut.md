@@ -96,7 +96,7 @@ Special qualities: discern heritage, slow and steady
 ::: statblock
 Environment: any
 Organization: solitary, pair, or council (3-5)
-Treasure: Standard (+1 warhammer); other treasure
+Treasure: Standard (+1 warhammer, other treasure)
 :::
 
 ### Special Abilities

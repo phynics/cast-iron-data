@@ -94,7 +94,7 @@ Languages: Celestial, Draconic, Infernal; _truespeech_
 ::: statblock
 Environment: any good-aligned plane
 Organization: solitary, pair, or squad (3-6)
-Treasure: Double (+1 flaming greatsword); other treasure
+Treasure: Double (+1 flaming greatsword, other treasure)
 :::
 
 ### Special Abilities

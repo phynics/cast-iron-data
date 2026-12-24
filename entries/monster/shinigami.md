@@ -96,7 +96,7 @@ Languages: Celestial, Common, Draconic, Infernal; _[tongues](ref/spell/tongues)_
 ::: statblock
 Environment: any
 Organization: solitary
-Treasure: Double (+3 axiomatic scythe); other treasure
+Treasure: Double (+3 axiomatic scythe, other treasure)
 :::
 
 ### Special Abilities

@@ -92,7 +92,7 @@ Special qualities: fabricated forgery, imitator
 ::: statblock
 Environment: any urban ([Nirvana](ref/rule/nirvana))
 Organization: solitary or party (3-4)
-Treasure: Standard (+1 short sword); other treasure
+Treasure: Standard (+1 short sword, other treasure)
 :::
 
 ### Special Abilities

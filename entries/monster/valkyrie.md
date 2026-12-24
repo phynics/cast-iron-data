@@ -97,7 +97,7 @@ Special qualities: battle trained, choose the slain, holy zeal
 ::: statblock
 Environment: any
 Organization: solitary or ride (2-8 [valkyries](ref/monster/valkyrie))
-Treasure: Triple (+2 breastplate, +2 returning spear); other treasure
+Treasure: Triple (+2 breastplate, +2 returning spear, other treasure)
 :::
 
 ### Special Abilities

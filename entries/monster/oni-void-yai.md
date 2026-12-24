@@ -98,7 +98,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Large, Huge, or Gargant
 ::: statblock
 Environment: cold or temperate mountains
 Organization: solitary
-Treasure: Double (mwk full plate, mwk greatclub); other treasure
+Treasure: Double (mwk full plate, mwk greatclub, other treasure)
 :::
 
 ### Special Abilities

@@ -62,7 +62,7 @@ Immune: [undead traits](ref/umr/undead-traits)
 ### Offense
 
 ::: statblock
-Speed: 30 ft., fly 30 ft. (perfect) (while corporeal)
+Speed: 30 ft. (while corporeal), fly 30 ft. (perfect)
 Melee: incorporeal touch +9 (1d6 cold plus 1d4 Charisma damage) or 2 slams +13 (1d6+6) (while corporeal)
 Spec Att: bewitching gaze
 :::

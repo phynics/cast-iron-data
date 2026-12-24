@@ -101,7 +101,7 @@ Languages: Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary, pair, or band (3-12)
-Treasure: Standard (mwk spear); other treasure
+Treasure: Standard (mwk spear, other treasure)
 :::
 
 ### Special Abilities

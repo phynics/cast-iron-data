@@ -88,7 +88,7 @@ Special qualities: [hold breath](ref/umr/hold-breath)
 ::: statblock
 Environment: any rivers
 Organization: solitary, pair, or family (3-5 plus 1d2 [crocodiles](ref/monster/crocodile), [grizzly bears](ref/monster/bear-grizzly-bear), or [tigers](ref/monster/tiger))
-Treasure: Standard (spear, leather armor); other treasure
+Treasure: Standard (spear, leather armor, other treasure)
 :::
 
 ### Description

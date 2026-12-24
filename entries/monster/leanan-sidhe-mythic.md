@@ -94,7 +94,7 @@ Special qualities: [change shape](ref/umr/change-shape) (any female humanoid), s
 ::: statblock
 Environment: any land
 Organization: solitary or retinue (1 plus 3-7 guards and sycophants of 1st-3rd level)
-Treasure: Double (dagger); other treasure
+Treasure: Double (dagger, other treasure)
 :::
 
 ### Special Abilities

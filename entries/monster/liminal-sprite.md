@@ -94,7 +94,7 @@ Special qualities: versatile performance
 ::: statblock
 Environment: any urban
 Organization: solitary, pair, or court (3-6)
-Treasure: Standard (rapier); other treasure
+Treasure: Standard (rapier, other treasure)
 :::
 
 ### Special Abilities

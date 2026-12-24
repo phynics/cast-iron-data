@@ -88,7 +88,7 @@ Languages: Aquan, Common
 ::: statblock
 Environment: any oceans
 Organization: solitary, company (2-5), squad (6-11), or band (12-21 plus 2-16 [dolphins](ref/monster/dolphin))
-Treasure: Standard (mwk trident, heavy crossbow with 10 bolts); other treasure
+Treasure: Standard (mwk trident, heavy crossbow with 10 bolts, other treasure)
 :::
 
 ### Description

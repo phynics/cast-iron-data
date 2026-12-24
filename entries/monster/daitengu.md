@@ -97,7 +97,7 @@ Special qualities: ascetic master, [change shape](ref/umr/change-shape) (any hum
 ::: statblock
 Environment: any mountains
 Organization: solitary
-Treasure: NPC gear (12 +2 flaming dart); other treasure
+Treasure: NPC gear (12 +2 flaming darts, other treasure)
 :::
 
 ### Special Abilities

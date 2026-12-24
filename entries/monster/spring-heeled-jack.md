@@ -91,7 +91,7 @@ Languages: Common, Sylvan
 ::: statblock
 Environment: any land
 Organization: solitary
-Treasure: Double (mwk dagger); other treasure
+Treasure: Double (mwk dagger, other treasure)
 :::
 
 ### Special Abilities

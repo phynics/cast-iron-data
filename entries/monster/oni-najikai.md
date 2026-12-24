@@ -96,7 +96,7 @@ Special qualities: [change shape](ref/umr/change-shape) (nagaji, [alter self](re
 ::: statblock
 Environment: warm forests or mountains
 Organization: solitary, pair, or band (3-8)
-Treasure: Standard (+1 spiked chain); other treasure
+Treasure: Standard (+1 spiked chain, other treasure)
 :::
 
 ### Special Abilities

@@ -3,7 +3,7 @@ id = "ref/spell/secret-chest"
 kind = "spell"
 title = "Secret Chest"
 aon = "SpellDisplay.aspx?ItemName=Secret%20Chest"
-source_ids = ["core-rulebook", "black-markets", "heroes-of-the-streets"]
+source_ids = ["core-rulebook", "black-markets"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "secret_chest", path = "json/spells15.json" },
 ]
@@ -12,9 +12,6 @@ publication = "core-rulebook"
 page = "338"
 [[sources]]
 publication = "black-markets"
-page = "31"
-[[sources]]
-publication = "heroes-of-the-streets"
 page = "31"
 
 [fields]

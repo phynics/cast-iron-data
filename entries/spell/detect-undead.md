@@ -3,16 +3,13 @@ id = "ref/spell/detect-undead"
 kind = "spell"
 title = "Detect Undead"
 aon = "SpellDisplay.aspx?ItemName=Detect%20Undead"
-source_ids = ["core-rulebook", "potions-and-poisons"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "detect_undead", path = "json/spells3.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "269"
-[[sources]]
-publication = "potions-and-poisons"
-page = "18"
 
 [fields]
 kind = "spell"

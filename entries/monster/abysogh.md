@@ -89,7 +89,7 @@ Special qualities: trembling earth
 ::: statblock
 Environment: any mountains
 Organization: solitary
-Treasure: Incidental
+Treasure: Half standard
 :::
 
 ### Special Abilities

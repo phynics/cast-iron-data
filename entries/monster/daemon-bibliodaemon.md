@@ -94,7 +94,7 @@ Languages: Abyssal, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary, partners, or firm (3-8)
-Treasure: Standard (+1 light mace); other treasure
+Treasure: Standard (+1 light mace, other treasure)
 :::
 
 ### Special Abilities

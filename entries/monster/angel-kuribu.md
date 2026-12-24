@@ -93,7 +93,7 @@ Special qualities: blessed aspect
 ::: statblock
 Environment: any good-aligned plane
 Organization: solitary, pair, or flight (3-6)
-Treasure: Standard (mwk longbow); other treasure
+Treasure: Standard (mwk longbow, other treasure)
 :::
 
 ### Special Abilities

@@ -93,7 +93,7 @@ Languages: truespeech
 ::: statblock
 Environment: any ([Axis](ref/rule/utopia))
 Organization: solitary, pair, or skirmish (3-10)
-Treasure: Standard (mwk katana); other treasure
+Treasure: Standard (mwk katana, other treasure)
 :::
 
 ### Special Abilities

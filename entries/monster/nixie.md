@@ -96,7 +96,7 @@ Special qualities: [amphibious](ref/umr/amphibious), [wild empathy](ref/ability/
 ::: statblock
 Environment: temperate water
 Organization: gang (2-4), band (6-11), or tribe (20-80)
-Treasure: Standard (light crossbow with 20 bolts, short sword); other treasure
+Treasure: Standard (light crossbow with 20 bolts, short sword, other treasure)
 :::
 
 ### Special Abilities

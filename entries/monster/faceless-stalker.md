@@ -96,7 +96,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Medium humanoid; [alter
 ::: statblock
 Environment: any swamps or underground
 Organization: solitary, pair, or gang (3-9)
-Treasure: Standard (mwk longsword); other treasure
+Treasure: Standard (mwk longsword, other treasure)
 :::
 
 ### Special Abilities

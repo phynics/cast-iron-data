@@ -98,7 +98,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoi
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary
-Treasure: Standard (+1 heavy flail); other treasure
+Treasure: Standard (+1 heavy flail, other treasure)
 :::
 
 ### Special Abilities

@@ -87,7 +87,7 @@ Special qualities: obsession skill, unliving nature
 ::: statblock
 Environment: any
 Organization: solitary, pair, hunting party (3-5) or patrol (7-9 gurgists with 1-2 trained animals or magical beasts such as [ankhegs](ref/monster/ankheg) or [griffons](ref/monster/griffon))
-Treasure: Standard (studded leather armor, 2 mwk daggers, mwk longbow); other treasure
+Treasure: Standard (studded leather armor, 2 mwk daggers, mwk longbow, other treasure)
 :::
 
 ### Special Abilities

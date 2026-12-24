@@ -88,7 +88,7 @@ Special qualities: [amphibious](ref/umr/amphibious)
 ::: statblock
 Environment: temperate ocean
 Organization: solitary, company (2-4), patrol (3-10 plus 2 lieutenants of 3rd level and 1 leader of 3rd-6th level), or shoal (11-60 plus 1 sergeant of 3rd level per 20 adults, 5 lieutenants of 5th level, 3 captains of 7th level, and 8-12 [dolphins](ref/monster/dolphin))
-Treasure: NPC gear (trident, heavy crossbow with 10 bolts); other treasure
+Treasure: NPC gear (trident, heavy crossbow with 10 bolts, other treasure)
 :::
 
 ### Description

@@ -90,7 +90,7 @@ Languages: Common
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or court (3-8 and 1 [vampire](ref/template/vampire))
-Treasure: NPC gear (chain shirt, rapier); other treasure
+Treasure: NPC gear (chain shirt, rapier, other treasure)
 :::
 
 ### Special Abilities

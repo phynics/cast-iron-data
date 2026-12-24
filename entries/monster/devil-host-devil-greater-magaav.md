@@ -101,7 +101,7 @@ Special qualities: master grappler, shared senses
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary, pair, or flock (2-6)
-Treasure: Standard (mwk ranseur); other treasure
+Treasure: Standard (mwk ranseur, other treasure)
 :::
 
 ### Special Abilities

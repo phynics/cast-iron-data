@@ -96,7 +96,7 @@ Special qualities: arctic stride
 ::: statblock
 Environment: cold plains, hills, or mountains
 Organization: solitary, pair, or pack (3-18 plus 1 shaman)
-Treasure: Standard (+1 spear); other treasure
+Treasure: Standard (+1 spear, other treasure)
 :::
 
 ### Special Abilities

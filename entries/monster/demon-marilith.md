@@ -97,7 +97,7 @@ Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or platoon (1 marilith, 1-3 [glabrezus](ref/monster/demon-glabrezu), and 3-14 [babaus](ref/monster/demon-babau))
-Treasure: Double (6 mwk longswords); other treasure
+Treasure: Double (6 mwk longswords, other treasure)
 :::
 
 ### Special Abilities

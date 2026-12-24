@@ -102,7 +102,7 @@ Special qualities: perfect prediction
 ::: statblock
 Environment: any
 Organization: solitary
-Treasure: Double (+2 longsword, +2 spear, +2 morningstar); other treasure
+Treasure: Double (+2 longsword, +2 spear, +2 morningstar, other treasure)
 :::
 
 ### Special Abilities

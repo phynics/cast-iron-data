@@ -97,7 +97,7 @@ Languages: Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary or troop (2-9)
-Treasure: Standard (mwk breastplate, 2 mwk scimitars); other treasure
+Treasure: Standard (mwk breastplate, 2 mwk scimitars, other treasure)
 :::
 
 ### Special Abilities

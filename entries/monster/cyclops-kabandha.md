@@ -93,7 +93,7 @@ Languages: Common, Cyclops, Giant
 ::: statblock
 Environment: any land or underground
 Organization: solitary, patrol (2-5), company (6-20)
-Treasure: Standard (greatclub, mwk breastplate); other treasure
+Treasure: Standard (greatclub, mwk breastplate, other treasure)
 :::
 
 ### Special Abilities

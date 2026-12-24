@@ -87,7 +87,7 @@ Special qualities: [amphibious](ref/umr/amphibious), arcane scavenger, [undersiz
 ::: statblock
 Environment: any water ([Plane of Water](ref/rule/plane-of-water))
 Organization: solitary, band (6-8), or caravan (26-40)
-Treasure: Standard (mwk spear); other treasure
+Treasure: Standard (mwk spear, other treasure)
 :::
 
 ### Special Abilities

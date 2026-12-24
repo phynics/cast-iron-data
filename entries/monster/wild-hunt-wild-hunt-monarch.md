@@ -115,7 +115,7 @@ Special qualities: planar acclimation, wild hunt link
 ::: statblock
 Environment: any land
 Organization: solitary or wild hunt
-Treasure: Double (+3 glaive); other treasure
+Treasure: Double (+3 glaive, other treasure)
 :::
 
 ### Special Abilities

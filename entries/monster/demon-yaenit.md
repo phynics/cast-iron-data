@@ -96,7 +96,7 @@ Languages: Abyssal, Celestial, Draconic, Gnoll; [telepathy](ref/umr/telepathy) 1
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pack (2-5), or clan (6-12)
-Treasure: Standard (mwk falchion); other treasure
+Treasure: Standard (mwk falchion, other treasure)
 :::
 
 ### Special Abilities

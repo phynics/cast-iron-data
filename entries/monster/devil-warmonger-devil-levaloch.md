@@ -104,7 +104,7 @@ Special qualities: hellstrider, phalanx, stability
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary, pair, or troop (3-18)
-Treasure: Standard (mwk trident); other treasure
+Treasure: Standard (mwk trident, other treasure)
 :::
 
 ### Special Abilities

@@ -88,7 +88,7 @@ Languages: Aquan, Common; speak with sharks
 ::: statblock
 Environment: temperate or warm oceans
 Organization: solitary, pair, or ambush (1 plus 2-12 sahuagin and 1-4 [sharks](ref/monster/shark))
-Treasure: NPC gear (light crossbow, spear); other treasure
+Treasure: NPC gear (light crossbow, spear, other treasure)
 :::
 
 ### Special Abilities

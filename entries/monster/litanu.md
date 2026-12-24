@@ -86,7 +86,7 @@ Special qualities: [amphibious](ref/umr/amphibious)
 ::: statblock
 Environment: any oceans
 Organization: solitary, pair, or school (3-8)
-Treasure: Standard (mwk trident); other treasure
+Treasure: Standard (mwk trident, other treasure)
 :::
 
 ### Special Abilities

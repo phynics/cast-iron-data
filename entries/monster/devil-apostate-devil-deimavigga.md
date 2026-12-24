@@ -101,7 +101,7 @@ Special qualities: armor bond, evangelization, indomitable oration, malleable fo
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary
-Treasure: Double (+5 shadow full plate); other treasure
+Treasure: Double (+5 shadow full plate, other treasure)
 :::
 
 ### Special Abilities

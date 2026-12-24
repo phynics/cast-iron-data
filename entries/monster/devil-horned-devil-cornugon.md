@@ -94,7 +94,7 @@ Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy)
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary, pair, or wing (3-10)
-Treasure: Standard (+1 unholy spiked chain); other treasure
+Treasure: Standard (+1 unholy spiked chain, other treasure)
 :::
 
 ### Special Abilities

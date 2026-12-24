@@ -86,7 +86,7 @@ Languages: pidgin of Giant, Goblin, and Orc
 ::: statblock
 Environment: cold hills
 Organization: solitary, pair, gang (3-6), troupe (1-2 plus 1-2 [brown bears](ref/monster/bear-grizzly-bear)), band (3-6 plus 1-2 brown bears), or colony (3-6 plus 1-2 brown bears and 7-12 [orcs](ref/monster/orc) or 9-16 [goblins](ref/monster/goblin))
-Treasure: Standard (leather armor, 2 light flails, 4 javelins); other treasure
+Treasure: Standard (leather armor, 2 light flails, 4 javelins, other treasure)
 :::
 
 ### Special Abilities

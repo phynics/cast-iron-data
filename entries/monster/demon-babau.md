@@ -97,7 +97,7 @@ Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or gang (3-8)
-Treasure: Standard (longspear); other treasure
+Treasure: Standard (longspear, other treasure)
 :::
 
 ### Special Abilities

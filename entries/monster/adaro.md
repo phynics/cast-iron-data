@@ -88,7 +88,7 @@ Special qualities: [amphibious](ref/umr/amphibious), poison use
 ::: statblock
 Environment: warm oceans
 Organization: solitary, hunting party (2-6), or tribe (7-12)
-Treasure: Standard (3 spears); other treasure
+Treasure: Standard (3 spears, other treasure)
 :::
 
 ### Special Abilities

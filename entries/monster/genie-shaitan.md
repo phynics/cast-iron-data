@@ -99,7 +99,7 @@ Bonus feat.
 ::: statblock
 Environment: any ([Plane of Earth](ref/rule/plane-of-earth))
 Organization: solitary, pair, company (3-6), or band (7-12)
-Treasure: Standard (mwk scimitar); other treasure
+Treasure: Standard (mwk scimitar, other treasure)
 :::
 
 ### Special Abilities

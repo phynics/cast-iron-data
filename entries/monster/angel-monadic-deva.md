@@ -95,7 +95,7 @@ Special qualities: [amphibious](ref/umr/amphibious)
 ::: statblock
 Environment: any good-aligned plane
 Organization: solitary, pair, or squad (3-6)
-Treasure: Double (+3 morningstar); other treasure
+Treasure: Double (+3 morningstar, other treasure)
 :::
 
 ### Special Abilities

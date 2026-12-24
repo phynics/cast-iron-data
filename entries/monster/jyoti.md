@@ -97,7 +97,7 @@ Languages: Aquan, Auran, Common, Ignan, Terran
 ::: statblock
 Environment: any ([Positive Energy Plane](ref/rule/positive-energy-plane))
 Organization: solitary, pair, or flight (3-8)
-Treasure: Double (+1 ghost touch spear); other treasure
+Treasure: Double (+1 ghost touch spear, other treasure)
 :::
 
 ### Special Abilities

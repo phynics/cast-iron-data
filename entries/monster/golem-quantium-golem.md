@@ -83,7 +83,7 @@ Special qualities: urban defender
 ::: statblock
 Environment: any (Quantium)
 Organization: solitary or pair
-Treasure: Standard (+5 bastard sword); other treasure
+Treasure: Standard (+5 bastard sword, other treasure)
 :::
 
 ### Special Abilities

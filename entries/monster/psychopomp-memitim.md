@@ -99,7 +99,7 @@ Special qualities: [change shape](ref/umr/change-shape) (owl, raven, or vulture;
 ::: statblock
 Environment: any ([Boneyard](ref/rule/purgatory))
 Organization: solitary, pair, or dirge (3-7)
-Treasure: Standard (+3 scythe); other treasure
+Treasure: Standard (+3 scythe, other treasure)
 :::
 
 ### Special Abilities

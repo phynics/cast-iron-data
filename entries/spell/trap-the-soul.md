@@ -3,16 +3,13 @@ id = "ref/spell/trap-the-soul"
 kind = "spell"
 title = "Trap the Soul"
 aon = "SpellDisplay.aspx?ItemName=Trap%20the%20Soul"
-source_ids = ["core-rulebook", "book-of-the-damned", "book-of-the-damned-volume-3-horsemen-of-the-apocalypse"]
+source_ids = ["core-rulebook", "book-of-the-damned-volume-3-horsemen-of-the-apocalypse"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "trap_the_soul", path = "json/spells10.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "362"
-[[sources]]
-publication = "book-of-the-damned"
-page = "186"
 [[sources]]
 publication = "book-of-the-damned-volume-3-horsemen-of-the-apocalypse"
 page = "39"

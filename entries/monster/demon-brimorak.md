@@ -101,7 +101,7 @@ Special qualities: flaming weapon
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, band (2-6), or platoon (7-16)
-Treasure: Standard (longsword); other treasure
+Treasure: Standard (longsword, other treasure)
 :::
 
 ### Special Abilities

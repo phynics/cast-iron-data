@@ -100,7 +100,7 @@ Special qualities: hunger for life and death
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary or warband (1 plus 1 9th-level cleric of Urgathoa and 3-12 6th-level fighters)
-Treasure: Double (+1 unholy scythe); other treasure
+Treasure: Double (+1 unholy scythe, other treasure)
 :::
 
 ### Special Abilities

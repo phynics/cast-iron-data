@@ -97,7 +97,7 @@ Special qualities: heretical soul
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary or warband (1 shaggy demodand plus 2-5 [tarry demodands](ref/monster/demodand-tarry-demodand))
-Treasure: Double (+2 unholy morningstar); other treasure
+Treasure: Double (+2 unholy morningstar, other treasure)
 :::
 
 ### Description

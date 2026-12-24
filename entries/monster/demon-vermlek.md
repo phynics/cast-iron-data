@@ -96,7 +96,7 @@ Languages: Abyssal, Common; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss); battlefields or graveyards)
 Organization: solitary or nest (2-10)
-Treasure: Standard (longsword); other treasure
+Treasure: Standard (longsword, other treasure)
 :::
 
 ### Special Abilities

@@ -86,7 +86,7 @@ Languages: Common
 ::: statblock
 Environment: warm deserts or urban
 Organization: solitary, pair, pack (3-12), or colony (13-100)
-Treasure: NPC gear (leather armor, light crossbow with 20 bolts, dagger); other treasure
+Treasure: NPC gear (leather armor, light crossbow with 20 bolts, dagger, other treasure)
 :::
 
 ### Special Abilities

@@ -95,7 +95,7 @@ Languages: Common, Sylvan, Thriae; [telepathy](ref/umr/telepathy) 300 ft.
 ::: statblock
 Environment: any
 Organization: solitary or colony (1 queen, 3 [seers](ref/monster/thriae-thriae-seer), 11-20 [soldiers](ref/monster/thriae-thriae-soldier), and 3-30 [giant bees](ref/monster/bee-giant-bee))
-Treasure: Double (+2 axiomatic light mace); other treasure
+Treasure: Double (+2 axiomatic light mace, other treasure)
 :::
 
 ### Special Abilities

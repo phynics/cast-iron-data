@@ -97,7 +97,7 @@ Special qualities: change size, [no breath](ref/umr/no-breath)
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or inquisition (3-6)
-Treasure: Standard (+3 flaming longsword); other treasure
+Treasure: Standard (+3 flaming longsword, other treasure)
 :::
 
 ### Special Abilities

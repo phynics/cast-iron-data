@@ -87,7 +87,7 @@ Languages: Common, Giant
 ::: statblock
 Environment: temperate mountains
 Organization: solitary, gang (2-5), band (4-8), hunting party (9-12 plus 1 elder), or tribe (13-30 plus 35% noncombatants, 1-3 elders, and 4-6 [dire bears](ref/monster/bear-dire-bear-cave-bear))
-Treasure: Standard (greatclub); other treasure
+Treasure: Standard (greatclub, other treasure)
 :::
 
 ### Special Abilities

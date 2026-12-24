@@ -95,7 +95,7 @@ Special qualities: bardic knowledge +1
 ::: statblock
 Environment: any ([Maelstrom](ref/rule/limbo))
 Organization: solitary, pair, or band (3-12)
-Treasure: NPC gear (leather armor, light steel shield, dagger); other treasure
+Treasure: NPC gear (leather armor, light steel shield, dagger, other treasure)
 :::
 
 ### Special Abilities

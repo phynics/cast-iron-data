@@ -102,7 +102,7 @@ Faith: Deskari
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary (unique)
-Treasure: Triple (Riftcarver); other treasure
+Treasure: Triple (Riftcarver, other treasure)
 :::
 
 ### Special Abilities

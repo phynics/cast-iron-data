@@ -38,9 +38,6 @@ kind = "none"
 > More than anything, we hope that this document continues to spur interesting and lively discussion
 > of the _Pathfinder Roleplaying Game,_ just as the original blog post did.
 
-You have toggled _Elephant_-related information off on the settings page. You may want to toggle it
-back on to see _Elephant_-related notes and reminders on other pages.
-
 ::: entry-link
 target = "ref/rule/elephant-overview"
 title = "Overview"

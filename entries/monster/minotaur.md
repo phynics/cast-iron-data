@@ -83,7 +83,7 @@ Languages: Giant
 ::: statblock
 Environment: temperate ruins or underground
 Organization: solitary, pair, or gang (3-4)
-Treasure: Standard (greataxe); other treasure
+Treasure: Standard (greataxe, other treasure)
 :::
 
 ### Special Abilities

@@ -85,7 +85,7 @@ Languages: Aklo, Common, Sylvan
 ::: statblock
 Environment: temperate forests
 Organization: solitary or hunting party (2-6)
-Treasure: Standard (mwk greataxe); other treasure
+Treasure: Standard (mwk greataxe, other treasure)
 :::
 
 ### Special Abilities

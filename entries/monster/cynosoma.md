@@ -99,7 +99,7 @@ Special qualities: [no breath](ref/umr/no-breath)
 ::: statblock
 Environment: any ([Cynosure](ref/rule/cynosure), [Elysium](ref/rule/elysium))
 Organization: solitary, pair, or flight (3-6)
-Treasure: Standard (+1 returning starknife); other treasure
+Treasure: Standard (+1 returning starknife, other treasure)
 :::
 
 ### Special Abilities

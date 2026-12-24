@@ -95,7 +95,7 @@ Special qualities: mouthless
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or convent (6-20)
-Treasure: NPC gear (dagger); other treasure
+Treasure: NPC gear (dagger, other treasure)
 :::
 
 ### Special Abilities

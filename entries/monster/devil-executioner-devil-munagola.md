@@ -93,7 +93,7 @@ Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy)
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary, pair, or squadron (3-8)
-Treasure: Double (+1 breastplate, +1 keen battleaxe); other treasure
+Treasure: Double (+1 breastplate, +1 keen battleaxe, other treasure)
 :::
 
 ### Special Abilities

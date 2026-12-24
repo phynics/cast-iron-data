@@ -100,7 +100,7 @@ Special qualities: immovable object
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or squad (3-6)
-Treasure: Double (+2 full plate, +4 impact lucerne hammer); other treasure
+Treasure: Double (+2 full plate, +4 impact lucerne hammer, other treasure)
 :::
 
 ### Special Abilities

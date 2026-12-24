@@ -109,7 +109,7 @@ Special qualities: [change shape](ref/umr/change-shape) (fixed Medium humanoid f
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or cult (3-6)
-Treasure: Double (2 +1 scimitars); other treasure
+Treasure: Double (2 +1 scimitars, other treasure)
 :::
 
 ### Special Abilities

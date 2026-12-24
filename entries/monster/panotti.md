@@ -84,7 +84,7 @@ Bonus feat.
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or tribe (5-11)
-Treasure: NPC gear (leather armor, short sword); other treasure
+Treasure: NPC gear (leather armor, short sword, other treasure)
 :::
 
 ### Special Abilities

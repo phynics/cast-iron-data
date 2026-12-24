@@ -96,7 +96,7 @@ Special qualities: crystalline dust form
 ::: statblock
 Environment: any (lawful plane)
 Organization: solitary, pair, or team (3-12)
-Treasure: Standard (+1 longsword); other treasure
+Treasure: Standard (+1 longsword, other treasure)
 :::
 
 ### Special Abilities

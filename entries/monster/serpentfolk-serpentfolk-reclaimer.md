@@ -92,7 +92,7 @@ Special qualities: spiritspeaker
 ::: statblock
 Environment: any land (usually jungles or underground)
 Organization: solitary, pair, vision cult (1-3 plus 3-5 [allips](ref/monster/allip)), or conclave (3-6 plus 4-10 [degenerate](ref/template/degenerate) [serpentfolk](ref/monster/serpentfolk))
-Treasure: NPC gear (mwk dagger); other treasure
+Treasure: NPC gear (mwk dagger, other treasure)
 :::
 
 ### Special Abilities

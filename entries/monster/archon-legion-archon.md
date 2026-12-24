@@ -102,7 +102,7 @@ Bonus feat.
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or squad (3-12)
-Treasure: Standard (mwk full plate); other treasure
+Treasure: Standard (mwk full plate, other treasure)
 :::
 
 ### Special Abilities

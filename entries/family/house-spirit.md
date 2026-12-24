@@ -10,6 +10,7 @@ provenance = [
 publication = "pathfinder-67-the-snows-of-summer"
 [[sources]]
 publication = "bestiary-5"
+page = "142"
 
 [fields]
 kind = "none"

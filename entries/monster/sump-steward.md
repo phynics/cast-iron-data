@@ -94,7 +94,7 @@ Special qualities: improved [woodland stride](ref/ability/woodland-stride)
 ::: statblock
 Environment: any swamp or underground
 Organization: solitary, pair, or choir (3-8)
-Treasure: Standard (greatclub); other treasure
+Treasure: Standard (greatclub, other treasure)
 :::
 
 ### Special Abilities

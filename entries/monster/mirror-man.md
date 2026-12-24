@@ -94,7 +94,7 @@ Special qualities: alert master, mirror sight, scrying focus, soul mirror
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or cell (3-7)
-Treasure: Standard (+1 longsword, 4 daggers); other treasure
+Treasure: Standard (+1 longsword, 4 daggers, other treasure)
 :::
 
 ### Special Abilities

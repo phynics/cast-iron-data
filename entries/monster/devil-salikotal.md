@@ -98,7 +98,7 @@ Gear: +1 dagger
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary or team (2-8)
-Treasure: Standard (+1 dagger); other treasure
+Treasure: Standard (+1 dagger, other treasure)
 :::
 
 ### Special Abilities

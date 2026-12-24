@@ -98,7 +98,7 @@ Special qualities: eclipse empowered
 ::: statblock
 Environment: temperate plains
 Organization: solitary, pair, or family (3-5 plus 2-3 noncombatants)
-Treasure: Standard (mwk longsword); other treasure
+Treasure: Standard (mwk longsword, other treasure)
 :::
 
 ### Special Abilities

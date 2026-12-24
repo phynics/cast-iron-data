@@ -98,7 +98,7 @@ Languages: Celestial, Draconic, Infernal; _truespeech_
 ::: statblock
 Environment: any good-aligned planes
 Organization: solitary
-Treasure: Double (+1 flaming heavy mace); other treasure
+Treasure: Double (+1 flaming heavy mace, other treasure)
 :::
 
 ### Special Abilities

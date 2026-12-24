@@ -110,7 +110,7 @@ Special qualities: dreamwalker
 ::: statblock
 Environment: any ([Elysium](ref/rule/elysium))
 Organization: solitary, pair, or collective (3-12)
-Treasure: Standard (+3 starknife); other treasure
+Treasure: Standard (+3 starknife, other treasure)
 :::
 
 ### Special Abilities

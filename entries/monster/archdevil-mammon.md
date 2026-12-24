@@ -54,7 +54,7 @@ Hit points: 676 (33d10+495); [regeneration](ref/umr/regeneration) 30 (deific or 
 Fort: +30
 Ref: +34
 Will: +34; +8 vs. mind-affecting effects
-Defensive abilities: gleaming glory, infernal resurrection, _[mind blank](ref/spell/mind-blank)_
+Defensive abilities: gleaming glory, [infernal resurrection](ref/umr/archdevil-traits), _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, bleed, charm, compulsion, death effects, disease, energy drain, fire, necromancy effects, paralysis, petrification, poison, sleep effects, stunning
 Resist: acid 30, cold 30

@@ -99,7 +99,7 @@ Special qualities: cabal, herecite domains (Fire, Trickery), profane insight, un
 ::: statblock
 Environment: any
 Organization: solitary or cabal (2-5)
-Treasure: Double (+2 heavy mace); other treasure
+Treasure: Double (+2 heavy mace, other treasure)
 :::
 
 ### Special Abilities

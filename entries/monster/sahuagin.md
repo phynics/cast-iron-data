@@ -87,7 +87,7 @@ Languages: Aquan, Common; speak with sharks
 ::: statblock
 Environment: temperate or warm ocean
 Organization: Solitary, pair, team (5-8), patrol (11-20 plus 1 lieutenant of 3rd level and 1-2 sharks), band (20-80 plus 100% noncombatants, 1 lieutenant of 3rd level and 1 chieftain of 4th level per 20 adults, and 1-2 sharks), or tribe (70-160 plus 100% noncombatants, 1 lieutenant of 3rd level per 20 adults, 1 chieftain of 4th level per 40 adults, 9 guards of 4th level, 1-4 underpriestesses of 3rd-6th level, 1 priestess of 7th level, 1 baron of 6th-8th level, and 5-8 sharks)
-Treasure: NPC gear (trident, heavy crossbow with 10 bolts); other treasure
+Treasure: NPC gear (trident, heavy crossbow with 10 bolts, other treasure)
 :::
 
 ### Special Abilities

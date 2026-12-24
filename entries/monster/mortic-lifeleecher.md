@@ -94,7 +94,7 @@ Special qualities: create spawn, unliving nature
 ::: statblock
 Environment: temperate hills, mountains, or underground
 Organization: solitary or gang (2-4)
-Treasure: Standard (breastplate, 4 javelins, mwk falchion); other treasure
+Treasure: Standard (breastplate, 4 javelins, mwk falchion, other treasure)
 :::
 
 ### Special Abilities

@@ -96,7 +96,7 @@ Languages: Common, Undercommon
 ::: statblock
 Environment: any
 Organization: solitary
-Treasure: Standard (mwk bastard sword); other treasure
+Treasure: Standard (mwk bastard sword, other treasure)
 :::
 
 ### Special Abilities

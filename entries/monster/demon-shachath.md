@@ -99,7 +99,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Medium or Large humanoi
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or cabal (1 plus 1-2 [succubi](ref/monster/demon-succubus) and 1-3 [incubi](ref/monster/demon-incubus))
-Treasure: Standard (+1 longsword); other treasure
+Treasure: Standard (+1 longsword, other treasure)
 :::
 
 ### Special Abilities

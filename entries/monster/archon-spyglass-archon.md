@@ -97,7 +97,7 @@ Languages: Celestial, Draconic, Infernal; _truespeech_
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary or pair
-Treasure: Standard (mwk longsword, mwk short sword, shortbow, leather armor); other treasure
+Treasure: Standard (mwk longsword, mwk short sword, shortbow, leather armor, other treasure)
 :::
 
 ### Special Abilities

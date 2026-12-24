@@ -95,7 +95,7 @@ Special qualities: oversized weapon
 ::: statblock
 Environment: temperate mountains
 Organization: solitary, gang (2-5), family (2-5 plus 35% noncombatants plus 1 sorcerer or cleric of 4th-7th level and 2-5 [griffons](ref/monster/griffon)), or tribe (6-20 plus 1 sorcerer or cleric oracle of 7th-12th level and 2-5 griffons)
-Treasure: Standard (chain shirt, morningstar); other treasure
+Treasure: Standard (chain shirt, morningstar, other treasure)
 :::
 
 ### Special Abilities

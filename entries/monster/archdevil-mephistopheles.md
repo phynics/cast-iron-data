@@ -55,7 +55,7 @@ Hit points: 752 (35d10+560); [regeneration](ref/umr/regeneration) 30 (deific or 
 Fort: +31
 Ref: +33
 Will: +37; +8 vs. mind-affecting effects
-Defensive abilities: ashen essence, _[freedom of movement](ref/spell/freedom-of-movement)_, infernal resurrection, _[mind blank](ref/spell/mind-blank)_
+Defensive abilities: ashen essence, _[freedom of movement](ref/spell/freedom-of-movement)_, [infernal resurrection](ref/umr/archdevil-traits), _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, bleed, blindness, blood drain, charm, compulsion, critical hits, dazzled, deafness, death effects, energy drain, fire, petrification, poison, precision damage
 Resist: acid 30, cold 30
@@ -105,7 +105,7 @@ Faith: Mephistopheles
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary (unique)
-Treasure: Triple (+5 axiomatic flaming unholy trident, Visineir); other treasure
+Treasure: Triple (+5 axiomatic flaming unholy trident, Visineir, other treasure)
 :::
 
 ### Special Abilities

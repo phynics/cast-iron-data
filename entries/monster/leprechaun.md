@@ -92,7 +92,7 @@ Special qualities: leprechaun magic
 ::: statblock
 Environment: temperate forests
 Organization: solitary, pair, band (3-6), or family (7-10)
-Treasure: Standard (club); other treasure
+Treasure: Standard (club, other treasure)
 :::
 
 ### Special Abilities

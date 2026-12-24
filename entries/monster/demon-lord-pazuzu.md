@@ -106,7 +106,7 @@ Faith: Pazuzu
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary (unique)
-Treasure: Triple (Scepter of Shibaxet); other treasure
+Treasure: Triple (Scepter of Shibaxet, other treasure)
 :::
 
 ### Special Abilities

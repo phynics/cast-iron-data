@@ -106,7 +106,7 @@ Special qualities: bloodline arcana, fire affinity
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or gang (3-5)
-Treasure: NPC gear (scimitar); other treasure
+Treasure: NPC gear (scimitar, other treasure)
 :::
 
 ### Special Abilities

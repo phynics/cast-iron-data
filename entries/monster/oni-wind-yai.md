@@ -98,7 +98,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Medium, Large, or Huge 
 ::: statblock
 Environment: temperate mountains
 Organization: solitary, gang (2-4), or storm (5-8)
-Treasure: Standard (mwk chain shirt, mwk morningstar); other treasure
+Treasure: Standard (mwk chain shirt, mwk morningstar, other treasure)
 :::
 
 ### Special Abilities

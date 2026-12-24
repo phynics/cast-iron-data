@@ -98,7 +98,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Large humanoid; [alter 
 ::: statblock
 Environment: any hills or mountains
 Organization: solitary, pair, or tribe (3-12)
-Treasure: Standard (mwk greataxe); other treasure
+Treasure: Standard (mwk greataxe, other treasure)
 :::
 
 ### Special Abilities

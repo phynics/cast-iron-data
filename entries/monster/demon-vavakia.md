@@ -102,7 +102,7 @@ Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or warband (1 vavakia plus 2-4 [hezrous](ref/monster/demon-hezrou) and 2-8 [vrocks](ref/monster/demon-vrock))
-Treasure: Standard (+2 breastplate, +1 unholy ranseur); other treasure
+Treasure: Standard (+2 breastplate, +1 unholy ranseur, other treasure)
 :::
 
 ### Special Abilities

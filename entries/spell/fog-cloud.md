@@ -3,16 +3,13 @@ id = "ref/spell/fog-cloud"
 kind = "spell"
 title = "Fog Cloud"
 aon = "SpellDisplay.aspx?ItemName=Fog%20Cloud"
-source_ids = ["core-rulebook", "potions-and-poisons"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fog_cloud", path = "json/spells4.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "284"
-[[sources]]
-publication = "potions-and-poisons"
-page = "11"
 
 [fields]
 kind = "spell"

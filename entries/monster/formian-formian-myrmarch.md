@@ -87,7 +87,7 @@ Combat maneuver defense: 35 (39 vs. trip)
 Feats: Dodge, Improved Initiative, Mobility, Quick Draw, Spring Attack, Vital Strike
 Skills: Climb +20, Diplomacy +15, Knowledge (arcana) +15, Perception +18 (+22 with hive mind), Sense Motive +15, Spellcraft +15, Stealth +15
 Languages: Common, telepathy 150 ft.
-Special qualities: formian traits, inspire hive, [undersized weapons](ref/umr/undersized-weapons)
+Special qualities: [formian traits](ref/umr/formian-traits), inspire hive, [undersized weapons](ref/umr/undersized-weapons)
 :::
 
 ### Ecology
@@ -95,7 +95,7 @@ Special qualities: formian traits, inspire hive, [undersized weapons](ref/umr/un
 ::: statblock
 Environment: warm or temperate land or underground
 Organization: Solitary, team (2-4), platoon (1 plus 7-18 warriors and 6-12 workers), or royal guard (4 plus 12-20 warriors)
-Treasure: Standard (9 javelins); other treasure
+Treasure: Standard (9 javelins, other treasure)
 :::
 
 ### Special Abilities

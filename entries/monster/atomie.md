@@ -96,7 +96,7 @@ Bonus feat.
 ::: statblock
 Environment: any temperate
 Organization: solitary, pair, gang (3-6), or band (7-14)
-Treasure: Standard (rapier); other treasure
+Treasure: Standard (rapier, other treasure)
 :::
 
 ### Description

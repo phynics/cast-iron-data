@@ -16,9 +16,6 @@ kind = "none"
 Rules for how feat prerequisites and feat types function remain unchanged from the _Pathfinder RPG
 Core Rulebook._
 
-_You have toggled *Elephant*-related information off on the settings page. You will need to toggle
-it back on to see the changes in the feats linked below._
-
 ### Altered Feats
 
 These feats have been adjusted so that they work very differently from the original feats.
@@ -63,8 +60,6 @@ These feats have been adjusted so that they work very differently from the origi
 
 These feats have had wording tweaked or their prerequisites modified, but generally work the same.
 
-;;;div\{className=columnar\}
-
 - [Awesome Blow](ref/feat/awesome-blow)
 - [Cleave](ref/feat/cleave)
 - [Dazzling Display](ref/feat/dazzling-display)
@@ -106,8 +101,6 @@ These feats have had wording tweaked or their prerequisites modified, but genera
 - [Weapon Focus](ref/feat/weapon-focus)
 - [Weapon Specialization](ref/feat/weapon-specialization)
 - [Whirlwind Attack](ref/feat/whirlwind-attack)
-
-;;;
 
 ### Other Feats
 

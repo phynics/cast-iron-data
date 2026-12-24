@@ -98,7 +98,7 @@ Special qualities: heretical soul
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary or hunting party (1 gristly demodand plus 2-5 [tarry demodands](ref/monster/demodand-tarry-demodand))
-Treasure: Standard (mwk armored kilt, vicious maul, other treasure); +1
+Treasure: Standard (mwk armored kilt, +1 vicious maul, other treasure)
 :::
 
 ### Special Abilities

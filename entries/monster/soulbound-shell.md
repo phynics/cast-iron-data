@@ -95,7 +95,7 @@ Special qualities: soul focus
 ::: statblock
 Environment: any land
 Organization: solitary or workshop (1 plus 2-8 other constructs)
-Treasure: Standard (mwk dagger); other treasure
+Treasure: Standard (mwk dagger, other treasure)
 :::
 
 ### Special Abilities

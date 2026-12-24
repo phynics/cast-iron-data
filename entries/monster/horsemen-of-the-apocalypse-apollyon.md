@@ -95,7 +95,7 @@ Combat maneuver defense: 86
 Feats: Combat Expertise, Combat Reflexes, Critical Focus, Deadly Aim, Dodge, Flyby Attack, Improved Critical (scythe), Improved Initiative, Mobility, Mounted Archery, Mounted Combat, Point-Blank Shot, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (epidemic, plague storm), Ride-By Attack, Sickening Critical, Spirited Charge
 Skills: Acrobatics +43, Bluff +49, Diplomacy +46, Fly +50, Intimidate +49, Knowledge (arcana, engineering, history, religion) +45, Knowledge (planes) +48, Perception +49, Ride +46, Sense Motive +49, Spellcraft +48, Stealth +46, Use Magic Device +49
 Languages: Abyssal, Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 300 ft.
-Special qualities: Horseman traits
+Special qualities: [Horseman traits](ref/umr/horseman-traits)
 Faith: Apollyon
 :::
 
@@ -104,7 +104,7 @@ Faith: Apollyon
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary or mounted (Apollyon and the White Horse)
-Treasure: Triple (Usher of the Black Rain); other treasure
+Treasure: Triple (Usher of the Black Rain, other treasure)
 :::
 
 ### Special Abilities

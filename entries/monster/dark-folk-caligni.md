@@ -86,7 +86,7 @@ Special qualities: [trapfinding](ref/ability/trapfinding) +1
 ::: statblock
 Environment: any underground
 Organization: solitary, family (2-4), or dark folk community (2-4 plus 20-40 other dark folk)
-Treasure: NPC gear (short sword, 10 dart, leather armor); [thieves' tools](ref/eq-misc/thieves-tools), other treasure
+Treasure: NPC gear (short sword, darts [10], leather armor, thieves' tools, other treasure)
 :::
 
 ### Special Abilities

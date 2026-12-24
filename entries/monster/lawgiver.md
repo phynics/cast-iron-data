@@ -93,7 +93,7 @@ Special qualities: [change shape](ref/umr/change-shape) (giant eagle or two-head
 ::: statblock
 Environment: any land ([Axis](ref/rule/utopia))
 Organization: solitary
-Treasure: Standard (G +1 axiomatic warhammer)
+Treasure: Standard (Gargantuan +1 axiomatic warhammer)
 :::
 
 ### Description

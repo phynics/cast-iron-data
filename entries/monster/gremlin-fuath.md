@@ -100,7 +100,7 @@ Bonus feat.
 ::: statblock
 Environment: any water
 Organization: solitary, pair, mob (3-12), or school (13-20 with 1-3 druids of 1st-3rd level, 1 druid leader of 4th-6th level, and 2-5 [reefclaws](ref/monster/reefclaw))
-Treasure: Standard (6 dart); other treasure
+Treasure: Standard (6 darts, other treasure)
 :::
 
 ### Special Abilities

@@ -3,16 +3,13 @@ id = "ref/spell/grease"
 kind = "spell"
 title = "Grease"
 aon = "SpellDisplay.aspx?ItemName=Grease"
-source_ids = ["core-rulebook", "dirty-tactics-toolbox"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "grease", path = "json/spells5.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "291"
-[[sources]]
-publication = "dirty-tactics-toolbox"
-page = "30"
 
 [fields]
 kind = "spell"

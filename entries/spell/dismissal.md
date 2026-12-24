@@ -3,16 +3,13 @@ id = "ref/spell/dismissal"
 kind = "spell"
 title = "Dismissal"
 aon = "SpellDisplay.aspx?ItemName=Dismissal"
-source_ids = ["core-rulebook", "planar-adventures"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dismissal", path = "json/spells13.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "271"
-[[sources]]
-publication = "planar-adventures"
-page = "41"
 
 [fields]
 kind = "spell"

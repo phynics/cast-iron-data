@@ -99,7 +99,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoi
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary or platoon (1 gallu, 1-3 [mariliths](ref/monster/demon-marilith), and 3-12 [vrocks](ref/monster/demon-vrock))
-Treasure: Standard (+1 falchion); other treasure
+Treasure: Standard (+1 falchion, other treasure)
 :::
 
 ### Special Abilities

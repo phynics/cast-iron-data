@@ -103,7 +103,7 @@ Bonus feat.
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary
-Treasure: Standard (+1 falchion); other treasure
+Treasure: Standard (+1 falchion, other treasure)
 :::
 
 ### Special Abilities

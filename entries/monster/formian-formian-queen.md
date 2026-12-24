@@ -86,7 +86,7 @@ Combat maneuver defense: 42 (50 vs. trip)
 Feats: Alertness, Blind-Fight, Combat Casting, Craft Wondrous Item, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (cone of cold), Great Fortitude, Improved Initiative, Iron Will, Lightning Reflexes, Quicken Spell-Like Ability (magic missile), Spell Penetration, Toughness
 Skills: Diplomacy +31, Intimidate +34, Knowledge (arcana, nature) +28, Knowledge (dungeoneering, engineering, geography, local, planes) +12, Perception +35 (+39 with hive mind), Sense Motive +12, Spellcraft +28
 Languages: Common, Dwarven, Terran, Undercommon; [telepathy](ref/umr/telepathy) 200 ft.
-Special qualities: formian traits, hive frenzy
+Special qualities: [formian traits](ref/umr/formian-traits), hive frenzy
 :::
 
 ### Ecology

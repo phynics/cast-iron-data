@@ -96,7 +96,7 @@ Special qualities: heart-feaster, [undersized weapons](ref/umr/undersized-weapon
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, trio, or murder (6-8 dahzagans)
-Treasure: Standard (mwk greatsword); other treasure
+Treasure: Standard (mwk greatsword, other treasure)
 :::
 
 ### Special Abilities

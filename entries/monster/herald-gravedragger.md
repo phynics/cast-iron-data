@@ -101,7 +101,7 @@ Special qualities: [change shape](ref/umr/change-shape) (human; [alter self](ref
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon) or [Astral Plane](ref/rule/astral-plane))
 Organization: solitary
-Treasure: Standard (+2 heavy pick); other treasure
+Treasure: Standard (+2 heavy pick, other treasure)
 :::
 
 ### Special Abilities

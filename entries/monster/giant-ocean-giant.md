@@ -100,7 +100,7 @@ Bonus feat.
 ::: statblock
 Environment: any oceans
 Organization: solitary, gang (2-5), family (2-5 plus 35% noncombatants and 1 druid or sorcerer of 4th-7th level)
-Treasure: Standard (mwk trident); other treasure
+Treasure: Standard (mwk trident, other treasure)
 :::
 
 ### Special Abilities

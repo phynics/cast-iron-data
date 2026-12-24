@@ -55,7 +55,7 @@ Hit points: 731 (34d10+544); [regeneration](ref/umr/regeneration) 30 (deific or 
 Fort: +39
 Ref: +24
 Will: +35; +8 vs. mind-affecting effects
-Defensive abilities: fortification (50%), infernal resurrection, _[mind blank](ref/spell/mind-blank)_
+Defensive abilities: fortification (50%), [infernal resurrection](ref/umr/archdevil-traits), _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm, compulsion, death effects, energy drain, fire, petrification, poison
 Resist: acid 30, cold 30

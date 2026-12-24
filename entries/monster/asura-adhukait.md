@@ -98,7 +98,7 @@ Languages: Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary, pair, or band (3-12)
-Treasure: Standard (2 mwk kukris); other treasure
+Treasure: Standard (2 mwk kukris, other treasure)
 :::
 
 ### Special Abilities

@@ -96,7 +96,7 @@ Bonus feat.
 ::: statblock
 Environment: any underground or urban
 Organization: solitary, pair, or mob (3-8)
-Treasure: Standard (spiked chain); other treasure
+Treasure: Standard (spiked chain, other treasure)
 :::
 
 ### Special Abilities

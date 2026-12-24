@@ -89,7 +89,7 @@ Special qualities: guardian domains (Death, Repose)
 ::: statblock
 Environment: any land
 Organization: solitary, band (2-4), or assembly (5-12)
-Treasure: Incidental (mwk scimitar); other treasure
+Treasure: Incidental (mwk scimitar, other treasure)
 :::
 
 ### Special Abilities

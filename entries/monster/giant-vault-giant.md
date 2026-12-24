@@ -97,7 +97,7 @@ Special qualities: [amphibious](ref/umr/amphibious)
 ::: statblock
 Environment: any coastal (Sightless Sea)
 Organization: solitary, pair, hunting party (3-9), or war band (10-18 plus 1 mesmerist or psychic of 3rd-6th level)
-Treasure: Standard (G +1 returning spear); other treasure
+Treasure: Standard (Gargantuan +1 returning spear, other treasure)
 :::
 
 ### Special Abilities

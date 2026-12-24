@@ -114,7 +114,7 @@ Faith: Vildeis
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: unique
-Treasure: Standard (Cicatrix); other treasure
+Treasure: Standard (Cicatrix, other treasure)
 :::
 
 ### Special Abilities

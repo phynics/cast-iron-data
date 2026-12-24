@@ -83,7 +83,7 @@ Special qualities: incredible balance
 ::: statblock
 Environment: temperate hills or plains
 Organization: solitary
-Treasure: Standard (battleaxe); other treasure
+Treasure: Standard (battleaxe, other treasure)
 :::
 
 ### Special Abilities

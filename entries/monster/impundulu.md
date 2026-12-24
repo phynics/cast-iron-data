@@ -67,7 +67,7 @@ Sr: 22
 ### Offense
 
 ::: statblock
-Speed: 20 ft., fly 60 ft. (good) (30 ft. in humanoid form)
+Speed: 20 ft. (30 ft. in humanoid form), fly 60 ft. (good)
 Melee: bite +19 (1d6+4 plus 1d6 bleed and 1d6 electricity), 2 talons +19 (1d4+4 plus 1d6 electricity and [grab](ref/umr/grab)), 2 hook +13 (1d4+2 plus 1d6 electricity)
 Spec Att: bleed (1d6), breath weapon (60-ft. line, 8d6 electricity, Reflex DC 21 half, usable every 1d4 rounds), electrical discharge
 :::

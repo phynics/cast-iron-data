@@ -95,7 +95,7 @@ Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy)
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary, pair, squad (3-10), or troop (10-40)
-Treasure: Standard (glaive); other treasure
+Treasure: Standard (glaive, other treasure)
 :::
 
 ### Special Abilities

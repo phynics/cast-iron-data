@@ -93,7 +93,7 @@ Languages: Celestial, Common, Draconic, Elven, Ignan; [telepathy](ref/umr/telepa
 ::: statblock
 Environment: any good-aligned plane
 Organization: solitary or pair
-Treasure: Triple (+2 flaming burst scimitar); other treasure
+Treasure: Triple (+2 flaming burst scimitar, other treasure)
 :::
 
 ### Special Abilities

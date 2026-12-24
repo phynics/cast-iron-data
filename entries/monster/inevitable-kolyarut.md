@@ -90,7 +90,7 @@ Languages: truespeech
 ::: statblock
 Environment: any
 Organization: solitary, pair, or inquisition (3-6)
-Treasure: Standard (+2 bastard sword); other treasure
+Treasure: Standard (+2 bastard sword, other treasure)
 :::
 
 ### Description

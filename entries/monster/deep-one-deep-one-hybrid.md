@@ -106,7 +106,7 @@ Special qualities: final change, sea longing, take to the water
 ::: statblock
 Environment: any urban
 Organization: solitary, cult (2-12), or township (13+)
-Treasure: NPC gear (mwk dagger, leather armor); other treasure
+Treasure: NPC gear (mwk dagger, leather armor, other treasure)
 :::
 
 ### Special Abilities

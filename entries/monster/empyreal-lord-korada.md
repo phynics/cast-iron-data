@@ -110,7 +110,7 @@ Bonus feat.
 ::: statblock
 Environment: any forests or mountains ([Nirvana](ref/rule/nirvana))
 Organization: unique
-Treasure: Standard (+5 quarterstaff); other treasure
+Treasure: Standard (+5 quarterstaff, other treasure)
 :::
 
 ### Special Abilities

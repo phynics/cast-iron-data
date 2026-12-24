@@ -106,7 +106,7 @@ Bonus feat.
 ::: statblock
 Environment: any (Kurnugia)
 Organization: solitary
-Treasure: Triple (+5 keen vorpal bastard sword); other treasure
+Treasure: Triple (+5 keen vorpal bastard sword, other treasure)
 :::
 
 ### Special Abilities

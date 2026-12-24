@@ -55,7 +55,7 @@ Hit points: 731 (34d10+544); [regeneration](ref/umr/regeneration) 30 (deific or 
 Fort: +31
 Ref: +28
 Will: +33; +8 vs. mind-affecting effects
-Defensive abilities: all-around vision, envenomed scales, infernal resurrection, _[mind blank](ref/spell/mind-blank)_, threefold body
+Defensive abilities: all-around vision, envenomed scales, [infernal resurrection](ref/umr/archdevil-traits), _[mind blank](ref/spell/mind-blank)_, threefold body
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm, cold, compulsion, death effects, energy drain, fire, memory loss effects, petrification, poison
 Resist: acid 30

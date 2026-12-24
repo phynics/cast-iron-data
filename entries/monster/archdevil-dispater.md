@@ -55,7 +55,7 @@ Hit points: 643 (33d10+462); [regeneration](ref/umr/regeneration) 30 (deific or 
 Fort: +29
 Ref: +31
 Will: +34; +8 vs. mind-affecting effects
-Defensive abilities: infernal resurrection, _[mind blank](ref/spell/mind-blank)_
+Defensive abilities: [infernal resurrection](ref/umr/archdevil-traits), _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm, compulsion, death effects, energy drain, fire, petrification, poison
 Resist: acid 30, cold 30
@@ -105,7 +105,7 @@ Faith: Dispater
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary (unique)
-Treasure: Triple (The Eclipsing Eye); other treasure
+Treasure: Triple (The Eclipsing Eye, other treasure)
 :::
 
 ### Special Abilities

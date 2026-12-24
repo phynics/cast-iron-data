@@ -79,7 +79,7 @@ Languages: Common
 ::: statblock
 Environment: temperate marshes
 Organization: solitary, pair, or flight (3-12)
-Treasure: Standard (leather armor, morningstar); other treasure
+Treasure: Standard (leather armor, morningstar, other treasure)
 :::
 
 ### Special Abilities

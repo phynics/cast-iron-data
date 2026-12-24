@@ -98,7 +98,7 @@ Special qualities: [favored terrain](ref/ability/favored-terrain) (forest +2), [
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or band (3-5)
-Treasure: Standard (mwk longbow); other treasure
+Treasure: Standard (mwk longbow, other treasure)
 :::
 
 ### Description

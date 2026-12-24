@@ -3,19 +3,13 @@ id = "ref/spell/entangle"
 kind = "spell"
 title = "Entangle"
 aon = "SpellDisplay.aspx?ItemName=Entangle"
-source_ids = ["core-rulebook", "advanced-class-guide", "legacy-of-the-first-world"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "entangle", path = "json/spells4.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "278"
-[[sources]]
-publication = "advanced-class-guide"
-page = "192"
-[[sources]]
-publication = "legacy-of-the-first-world"
-page = "17"
 
 [fields]
 kind = "spell"

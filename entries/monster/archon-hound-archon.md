@@ -93,7 +93,7 @@ Special qualities: [change shape](ref/umr/change-shape) ([beast shape II](ref/sp
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or squad (3-5)
-Treasure: Standard (mwk greatsword); other treasure
+Treasure: Standard (mwk greatsword, other treasure)
 :::
 
 ### Special Abilities

@@ -3,19 +3,13 @@ id = "ref/spell/magic-aura"
 kind = "spell"
 title = "Magic Aura"
 aon = "SpellDisplay.aspx?ItemName=Magic%20Aura"
-source_ids = ["core-rulebook", "ultimate-intrigue", "adventurers-guide"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "magic_aura", path = "json/spells6.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "307"
-[[sources]]
-publication = "adventurers-guide"
-page = "37"
-[[sources]]
-publication = "ultimate-intrigue"
-page = "219"
 
 [fields]
 kind = "spell"

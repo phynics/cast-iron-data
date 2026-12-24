@@ -96,7 +96,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Small or Medium humanoi
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or wing (2-8)
-Treasure: Standard (mwk scimitar); other treasure
+Treasure: Standard (mwk scimitar, other treasure)
 :::
 
 ### Special Abilities

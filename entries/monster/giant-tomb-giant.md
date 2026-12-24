@@ -102,7 +102,7 @@ Special qualities: corpse stitcher, sinister synergy
 ::: statblock
 Environment: any land or underground
 Organization: solitary, pair, or cabal (3-13)
-Treasure: Standard (mwk breastplate, mwk scythe)
+Treasure: Standard (mwk breastplate, mwk scythe, other treasure)
 :::
 
 ### Special Abilities

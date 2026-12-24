@@ -101,7 +101,7 @@ Special qualities: [undersized weapons](ref/umr/undersized-weapons)
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary, pair, or trapper gang (3 temerdaemons and 10-16 [cacodaemons](ref/monster/daemon-cacodaemon))
-Treasure: Standard (+1 scythe); other treasure
+Treasure: Standard (+1 scythe, other treasure)
 :::
 
 ### Special Abilities

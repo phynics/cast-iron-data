@@ -3,16 +3,13 @@ id = "ref/spell/black-tentacles"
 kind = "spell"
 title = "Black Tentacles"
 aon = "SpellDisplay.aspx?ItemName=Black%20Tentacles"
-source_ids = ["core-rulebook", "dirty-tactics-toolbox"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "black_tentacles", path = "json/spells12.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "248"
-[[sources]]
-publication = "dirty-tactics-toolbox"
-page = "30"
 
 [fields]
 kind = "spell"

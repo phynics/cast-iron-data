@@ -98,7 +98,7 @@ Special qualities: inspiring presence, shining mount
 ::: statblock
 Environment: any good-aligned plane
 Organization: solitary, formation (3-10), or host (5-12 formations)
-Treasure: Double (+1 lance, mwk greatsword, mwk longbow); other treasure
+Treasure: Double (+1 lance, mwk greatsword, mwk longbow, other treasure)
 :::
 
 ### Special Abilities

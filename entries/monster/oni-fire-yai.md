@@ -99,7 +99,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Medium or Large humanoi
 ::: statblock
 Environment: temperate or warm hills or mountains
 Organization: solitary, band (1 plus 4-8 [fire giants](ref/monster/giant-fire-fire-giant)), tribe (1 plus 20-30 fire giants), or dynasty (1 plus 2-20 other [oni](ref/family/oni))
-Treasure: Standard (+1 banded mail, +1 katana); other treasure
+Treasure: Standard (+1 banded mail, +1 katana, other treasure)
 :::
 
 ### Special Abilities
