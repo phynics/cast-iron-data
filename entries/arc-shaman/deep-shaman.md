@@ -23,12 +23,12 @@ features = [
   { anchor = "brine-dragon-form" },
 ]
 trades = [
-  { replaces = "Elemental form of the true spirit ability", by = ["brine-dragon-form"] },
+  { replaces = "Elemental form of the true spirit ability", feature = "spirit", levels = [16], by = ["brine-dragon-form"] },
   { alters = "Spirit", feature = "spirit", by = ["deep-spirit", "aquatic-spirit-abilities"] },
   { alters = "spirit animal", feature = "spirit-animal", by = ["deep-spirit"] },
   { alters = "Hexes", feature = "hex", by = ["aquatic-hexes"] },
-  { alters = "Spirit ability", by = ["deep-spirit", "aquatic-spirit-abilities"] },
-  { alters = "greater spirit ability", by = ["aquatic-spirit-abilities"] },
+  { alters = "Spirit ability", feature = "spirit", levels = [1], by = ["deep-spirit", "aquatic-spirit-abilities"] },
+  { alters = "greater spirit ability", feature = "spirit", levels = [8], by = ["aquatic-spirit-abilities"] },
   { alters = "Class skills", feature = "class-skills", by = ["deep-spirit"] },
 ]
 +++

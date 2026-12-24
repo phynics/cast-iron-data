@@ -29,7 +29,7 @@ trades = [
   { replaces = "Defense wild talent from elemental defense", feature = "elemental-defense", by = ["ocean-s-caress"] },
   { alters = "Expanded element", feature = "expanded-element", by = ["aquatic-focus"] },
   { alters = "Elemental focus", feature = "elemental-focus", by = ["basis-aquakinesis"] },
-  { alters = "Cold simple blast", by = ["ice-propagation"] },
+  { alters = "Cold simple blast", feature = "kinetic-blast", power = "cold blast", by = ["ice-propagation"] },
 ]
 +++
 

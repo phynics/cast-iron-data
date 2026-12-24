@@ -27,7 +27,7 @@ trades = [
   { replaces = "Elemental defense", feature = "elemental-defense", by = ["ac-bonus"] },
   { replaces = "5th-, 9th-, and 13th-level infusions", feature = "infusion", levels = [5, 9, 13], by = ["powerful-fist"] },
   { alters = "Kinetic blast", feature = "kinetic-blast", by = ["elemental-flurry"] },
-  { alters = "Key ability scores of wild talents", by = ["elemental-wisdom"] },
+  { alters = "Key ability scores of wild talents", feature = "wild-talents", power = "key ability score", by = ["elemental-wisdom"] },
 ]
 +++
 

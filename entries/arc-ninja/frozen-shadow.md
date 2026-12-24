@@ -22,8 +22,8 @@ features = [
   { anchor = "swift-tracker", level = 8 },
 ]
 trades = [
-  { replaces = "Ability to treat Acrobatics jump checks as if he had a running start", by = ["hardy-killer"] },
-  { replaces = "ability to reduce Acrobatics jump checks by half", by = ["hardy-killer"] },
+  { replaces = "Ability to treat Acrobatics jump checks as if he had a running start", feature = "ki-pool", power = "running start", by = ["hardy-killer"] },
+  { replaces = "ability to reduce Acrobatics jump checks by half", feature = "ki-pool", power = "halved jump DC", by = ["hardy-killer"] },
   { replaces = "Uncanny dodge", feature = "uncanny-dodge", by = ["track-victim"] },
   { replaces = "Improved uncanny dodge", feature = "improved-uncanny-dodge", by = ["swift-tracker"] },
   { alters = "Ki pool", feature = "ki-pool", by = ["hardy-killer"] },

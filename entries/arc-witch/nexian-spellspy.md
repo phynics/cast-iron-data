@@ -22,7 +22,7 @@ features = [
   { anchor = "prepare-results", level = 4 },
 ]
 trades = [
-  { replaces = "Familiar's ability to deliver touch spells", by = ["infiltrating-vessel"] },
+  { replaces = "Familiar's ability to deliver touch spells", feature = "witch-s-familiar", power = "deliver touch spells", by = ["infiltrating-vessel"] },
   { replaces = "4th-level hex", feature = "hex", levels = [4], by = ["prepare-results"] },
   { alters = "Familiar", feature = "witch-s-familiar", by = ["infiltrating-vessel"] },
 ]

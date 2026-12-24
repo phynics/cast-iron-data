@@ -24,7 +24,7 @@ features = [
 ]
 trades = [
   { alters = "Class skills", feature = "class-skills" },
-  { replaces = "The magus's ability to expend points from his arcane pool as a swift action to grant any weapon he is holding magic bonuses for 1 minute", by = ["spell-dance"] },
+  { replaces = "The magus's ability to expend points from his arcane pool as a swift action to grant any weapon he is holding magic bonuses for 1 minute", feature = "arcane-pool", power = "weapon enhancement", by = ["spell-dance"] },
   { replaces = "Bonus feat a magus receives at 5th level", feature = "bonus-feats", levels = [5], by = ["arcane-movement"] },
   { replaces = "Medium armor", feature = "medium-armor", by = ["dance-of-avoidance"] },
   { replaces = "Heavy armor", feature = "heavy-armor", by = ["greater-dance-of-avoidance"] },

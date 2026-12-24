@@ -15,7 +15,7 @@ kind = "item"
 category = "Wondrous Items"
 price = "4,000 gp"
 weight = "30 lbs."
-slot = "body and helm (see text)"
+slot = "body and helm"
 aura = "faint abjuration"
 caster_level = "5th"
 +++

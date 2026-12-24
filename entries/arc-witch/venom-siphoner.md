@@ -23,7 +23,7 @@ features = [
 ]
 trades = [
   { replaces = "Hex gained at 1st level", feature = "hex", levels = [1], by = ["poisonous-familiar"] },
-  { replaces = "the familiar's alertness special ability", by = ["poisonous-familiar"] },
+  { replaces = "the familiar's alertness special ability", feature = "witch-s-familiar", power = "alertness", by = ["poisonous-familiar"] },
   { replaces = "Hex gained at 2nd level", feature = "hex", levels = [2], by = ["venom-expert"] },
   { replaces = "Hex gained at 6th level", feature = "hex", levels = [6], by = ["toxic-blood"] },
 ]

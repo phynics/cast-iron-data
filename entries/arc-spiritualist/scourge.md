@@ -24,7 +24,7 @@ features = [
 ]
 trades = [
   { replaces = "Spiritual interference", feature = "spiritual-interference", by = ["spell-scourge"] },
-  { replaces = "Devotion", by = ["endure-torment"] },
+  { replaces = "Devotion", feature = "phantom", power = "devotion", by = ["endure-torment"] },
   { replaces = "Calm spirit", feature = "calm-spirit", by = ["inflict-pain"] },
   { replaces = "Greater spiritual interference", feature = "greater-spiritual-interference", by = ["ectoplasmic-swarm"] },
 ]

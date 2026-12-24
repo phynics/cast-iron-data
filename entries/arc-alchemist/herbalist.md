@@ -28,7 +28,7 @@ trades = [
   { replaces = "poison resistance", feature = "poison-resistance", levels = [2, 5, 8], by = ["seedpods"] },
   { replaces = "poison immunity", feature = "poison-resistance", levels = [10], by = ["seedpods"] },
   { alters = "Alchemy", feature = "alchemy", by = ["herbalism"] },
-  { alters = "the alchemist's key ability score", by = ["herbalism"] },
+  { alters = "the alchemist's key ability score", feature = "alchemy", power = "key ability score", by = ["herbalism"] },
 ]
 +++
 

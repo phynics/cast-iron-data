@@ -18,7 +18,7 @@ kind = "creature"
 cr = "1"
 creature_type = "undead"
 size = "small"
-alignment = "neutral"
+alignment = "neutral evil"
 ac = "14/14/11"
 hp = "11~2d8+2"
 fortitude = "+1"
@@ -34,7 +34,7 @@ Its semi-translucent skin shows discolored bones and muscles._
 ::: statblock
 Challenge rating: 1
 Initiative: +3
-Alignment: Neutral
+Alignment: Neutral evil
 Perception: +8
 Senses: Darkvision 60 ft., Scent
 Size: small
@@ -90,12 +90,13 @@ Treasure: None
 
 ### Special Abilities
 
-**Disease (Ex)** [Filth fever](ref/disease/filth-fever).
+**Disease (Ex)** [Filth fever](ref/disease/filth-fever): Bite-injury; save Fort DC 12, onset 1d3
+days, frequency 1/day, effect 1d3 Dex damage and 1d3 Con damage, cure 2 consecutive saves.
 
 **Incorporeal Form (Su)** See [shadow rat](ref/monster/shadow-rat), except AC 15, touch 15,
 flat-footed 12 (+1 deflection, +3 Dex, +1 size)
 
-**Shadow Blend (Ex)** See shadow rat.
+**Shadow Blend (Su)** See shadow rat.
 
 **Strength Damage (Su)** See shadow rat.
 

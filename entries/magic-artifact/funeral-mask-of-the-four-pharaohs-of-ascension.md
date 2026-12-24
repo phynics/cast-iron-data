@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "entombed-with-the-pharaohs"
-page = "10"
+page = "9"
 
 [fields]
 kind = "item"

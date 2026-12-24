@@ -33,7 +33,7 @@ trades = [
   { replaces = "and inspire greatness", feature = "bardic-performance", power = "inspire greatness", by = ["bad-deal"] },
   { replaces = "Countersong", feature = "bardic-performance", power = "countersong", by = ["buyer-beware"] },
   { replaces = "Distraction", feature = "bardic-performance", power = "distraction", by = ["personal-guarantee"] },
-  { replaces = "Inspire greatness", by = ["curse-breaker"] },
+  { replaces = "Inspire greatness", feature = "bardic-performance", power = "inspire greatness", by = ["curse-breaker"] },
   { replaces = "Versatile performance", feature = "versatile-performance", by = ["misery"] },
   { replaces = "Well-versed", feature = "well-versed", by = ["versed-in-curses"] },
   { replaces = "Lore master", feature = "lore-master", by = ["curse-crafter"] },
