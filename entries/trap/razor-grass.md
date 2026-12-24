@@ -18,6 +18,7 @@ kind = "none"
 ::: statblock
 Type: Mechanical
 CR: 3
+XP: 800
 Terrain: any with undergrowth
 Perception: DC 25
 Disable Device: DC 20
