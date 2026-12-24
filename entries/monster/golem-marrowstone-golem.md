@@ -54,7 +54,6 @@ Ref: +3
 Will: +3
 Dr: 10/adamantine
 Immune: [construct traits](ref/umr/construct-traits), magic
-Defensive abilities: spell absorption
 :::
 
 ### Offense

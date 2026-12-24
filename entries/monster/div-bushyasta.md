@@ -94,7 +94,7 @@ Languages: Abyssal, Celestial, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 ### Ecology
 
 ::: statblock
-Environment: any (Abbadon)
+Environment: any (Abaddon)
 Organization: solitary, pair, or gathering (3-8)
 Treasure: Standard
 :::

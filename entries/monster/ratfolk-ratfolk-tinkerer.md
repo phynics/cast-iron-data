@@ -87,7 +87,7 @@ Combat maneuver bonus: +0
 Combat maneuver defense: 13
 Feats: Improved Initiative, Weapon Finesse
 Skills: Acrobatics +8 (+4 when jumping), Appraise +8, Climb +5, Craft (alchemy) +5, Disable Device +11, Escape Artist +8, Knowledge (dungeoneering) +7, Knowledge (local) +7, Perception +6, Sleight of Hand +8, Stealth +12, Swim +5, Use Magic Device +7
-Languages: Common, Gm, Goblin, Undercommon
+Languages: Common, Gnome, Goblin, Undercommon
 Special qualities: rogue talents ([finesse rogue](ref/talent/finesse-rogue)), [trapfinding](ref/ability/trapfinding) +1
 Combat gear: potion of cure light wounds, potion of pass without trace, acid, alchemist's fire, tanglefoot bag, 5 mwk bolts
 Other gear: leather armor, light crossbow with 10 bolts, mwk dagger, mwk thieves' tools, 121 gp

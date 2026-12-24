@@ -18,7 +18,7 @@ kind = "none"
 **Casting Time** 80 minutes\
 **Components** V, S, M (a peacock feather and powdered malachite worth 500 gp), F (a copper and
 mithral gong worth 5,000 gp), SC (up to 8)\
-**Skill Checks** Knowledge (arcane) DC 32, 2 successes; Knowledge (religion) DC 32, 2 successes;
+**Skill Checks** Knowledge (arcana) DC 32, 2 successes; Knowledge (religion) DC 32, 2 successes;
 Perform (sing or percussion) DC 32, 4 successes\
 **Range** touch\
 **Target** a single structure, or an area with a 30-foot radius\

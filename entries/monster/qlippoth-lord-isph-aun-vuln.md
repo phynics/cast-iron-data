@@ -92,7 +92,7 @@ Combat maneuver bonus: +40
 Combat maneuver defense: 60 (can't be tripped)
 Feats: Combat Casting, Combat Expertise, Combat Reflexes, Dodge, Flyby Attack, Improved Initiative, Improved Iron Will, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mass suggestion, mind fog), Skill Focus (Bluff)
 Skills: Acrobatics +40, Bluff +46, Diplomacy +37, Fly +51, Intimidate +37, Knowledge (arcana, history, local, nobility, religion) +38, Knowledge (planes) +41, Perception +40, Sense Motive +40, Spellcraft +38, Stealth +43, Use Magic Device +37
-Languages: xA; [telepathy](ref/umr/telepathy) 300 ft., _[tongues](ref/spell/tongues)_
+Languages: Abyssal; [telepathy](ref/umr/telepathy) 300 ft., _[tongues](ref/spell/tongues)_
 Faith: Isph-Aun-Vuln
 :::
 

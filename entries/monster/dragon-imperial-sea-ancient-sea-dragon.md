@@ -99,7 +99,7 @@ Combat maneuver bonus: +39
 Combat maneuver defense: 48 (52 vs. trip)
 Feats: Alertness, Flyby Attack, Great Fortitude, Improved Initiative, Lightning Reflexes, Lunge, Multiattack, Power Attack, Snatch, Weapon Focus (bite, claws, gore)
 Skills: Bluff +33, Diplomacy +33, Fly +11, Intimidate +33, Knowledge (arcana, geography, history, nature) +33, Perception +37, Sense Motive +37, Stealth +13, Survival +33, Swim +46
-Languages: Aquan, Auran, Celestial, Common, Draconic, Elven, Gm, Sylvan
+Languages: Aquan, Auran, Celestial, Common, Draconic, Elven, Gnome, Sylvan
 Special qualities: change shape, sea strider, unfettered swimmer, water breathing
 :::
 

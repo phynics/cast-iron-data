@@ -54,7 +54,6 @@ Hit points: 42 (5d8+20)
 Fort: +5
 Ref: +4
 Will: +7
-Defensive abilities:
 Immune: cold, [undead traits](ref/umr/undead-traits)
 Defensive abilities: incorporeal
 :::

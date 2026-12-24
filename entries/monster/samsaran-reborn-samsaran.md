@@ -23,7 +23,7 @@ hp = "10~1d8+2"
 fortitude = "+3"
 reflex = "+1"
 will = "+4"
-melee = "nine-ring broadsword +0 (1d8/×3) Occultist"
+melee = "nine-ring broadsword +0 (1d8/×3)"
 special_qualities = "implements, psychic learning"
 abilities = ["10", "8", "12", "17", "15", "12"]
 +++
@@ -62,7 +62,7 @@ Weaknesses: aura transparency
 
 ::: statblock
 Speed: 30 ft.
-Melee: nine-ring broadsword +0 (1d8/×3) Occultist
+Melee: nine-ring broadsword +0 (1d8/×3)
 :::
 
 ::: statblock

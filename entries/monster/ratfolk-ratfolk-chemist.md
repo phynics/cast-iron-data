@@ -99,7 +99,7 @@ Combat maneuver defense: 20
 Feats: Brew Potion, Improved Initiative, Lightning Reflexes, Point-Blank Shot, Precise Shot, Throw Anything
 Skills: Appraise +11, Craft (alchemy) +17, Disable Device +16, Heal +7, Knowledge (arcana) +15, Knowledge (nature) +15, Perception +13, Profession (herbalist) +11, Spellcraft +11, Survival +7, Use Magic Device +1
 Racial Modifiers: +2 Craft (alchemy), +2 Perception, +2 Use Magic Device
-Languages: Common, Draconic, Dwarven, Gm, Undercommon
+Languages: Common, Draconic, Dwarven, Gnome, Undercommon
 Special qualities: alchemy (alchemy crafting +8, identify potions), discoveries ([fast bombs](ref/discovery/fast-bombs), [frost bomb](ref/discovery/frost-bomb), [infusion](ref/discovery/infusion), [precise bombs](ref/discovery/precise-bombs) \[4 squares\]), mutagen (+4/-2, +2 natural, 80 minutes), [poison use](ref/ability/poison-use), swift alchemy, swift poisoning
 Combat gear: potions of cure serious wounds (3), potion of displacement, potion of invisibility, acid (2), antitoxin (2), smokesticks (2), tanglefoot bags (2)
 Other gear: +1 studded leather, dagger, light crossbow with 10 bolts, cloak of resistance +1, dust of dryness, elixir of truth, ring of protection +1, formula book (contains prepared extracts plus displacement, [disguise self](ref/spell/disguise-self), [endure elements](ref/spell/endure-elements), [enlarge person](ref/spell/enlarge-person), [expeditious retreat](ref/spell/expeditious-retreat), [identify](ref/spell/identify), and [jump](ref/spell/jump)), tindertwigs (10), 317 gp

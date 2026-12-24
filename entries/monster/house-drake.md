@@ -63,7 +63,7 @@ Speed: 20 ft., fly 50 ft. (good)
 Melee: bite +6 (1d4), sting +6 (1d4)
 Reach: 0
 Reach P: 5 ft. with tail
-Space: 0
+Space: 2-1/2
 Spec Att: breath weapon, silver strike
 :::
 

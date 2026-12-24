@@ -52,7 +52,6 @@ Hit points: 152 (16d8+80); [fast healing](ref/umr/fast-healing) 4
 Fort: +15
 Ref: +7
 Will: +7
-Defensive abilities:
 Resist: cold 10, electricity 10, fire 10
 Defensive abilities: rock catching
 :::
@@ -74,7 +73,7 @@ Ability scores: Str 29, Dex 14, Con 20, Int 9, Wis 11, Cha 16
 Base attack bonus: +12
 Combat maneuver bonus: +23 (+27 grapple)
 Combat maneuver defense: 35
-Feats: Awesome Blow, Cleave, Critical Focus
+Feats: Awesome Blow, Cleave, Critical Focus, Improved Bull Rush, Improved Initiative, Iron Will, Power Attack, Vital Strike
 Skills: Climb +17, Intimidate +11, Perception +9
 Languages: Giant, Thassilonian (can't speak)
 :::

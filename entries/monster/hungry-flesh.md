@@ -54,7 +54,6 @@ Fort: +6
 Ref: -2
 Will: -4
 Defensive abilities: amorphous
-Defensive abilities:
 Immune: [ooze traits](ref/umr/ooze-traits)
 :::
 

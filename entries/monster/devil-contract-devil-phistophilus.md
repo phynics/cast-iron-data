@@ -94,7 +94,7 @@ Combat maneuver bonus: +16
 Combat maneuver defense: 34
 Feats: Alertness, Deceitful, Dodge, Improved Initiative, Iron Will, Mobility, Persuasive
 Skills: Bluff +26, Diplomacy +26, Disguise +8, Intimidate +26, Knowledge (arcana) +23, Knowledge (nobility) +20, Knowledge (planes) +23, Knowledge (religion) +23, Linguistics +20, Perception +26, Profession (scribe) +19, Sense Motive +26, Sleight of Hand +20, Spellcraft +20
-Languages: Abyssal, Aklo, Aquan, Auran, Celestial, Common, Draconic, Dwarven, Elven, Giant, Gm, Goblin, Gnoll, Halfling, Ignan, Infernal, Orc, Sylvan, Terran, Undercommon; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
+Languages: Abyssal, Aklo, Aquan, Auran, Celestial, Common, Draconic, Dwarven, Elven, Giant, Gnome, Goblin, Gnoll, Halfling, Ignan, Infernal, Orc, Sylvan, Terran, Undercommon; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
 Special qualities: infernal contract, infernal investment
 :::
 

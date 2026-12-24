@@ -91,6 +91,7 @@ Combat maneuver defense: 25
 Feats: Combat Expertise, Deadly Aim, Improved Shield Bash, Shield Slam, Two-Weapon Fighting, Weapon Focus (longsword)
 Skills: Fly +15, Intimidate +18, Knowledge (religion) +10, Perception +17, Sense Motive +17, Survival +14
 Special qualities: Common
+Languages: Common
 :::
 
 ### Ecology

@@ -74,7 +74,7 @@ Combat maneuver bonus: +9
 Combat maneuver defense: 22 (26 vs. trip)
 Feats: Combat Reflexes, Dodge, Mobility
 Skills: Acrobatics +6 (+10 when jumping), Perception +8, Stealth +6
-Racial Modifiers: +4 Stealth
+Racial Modifiers: +4 Acrobatics, +4 Stealth
 Languages: Aklo
 :::
 

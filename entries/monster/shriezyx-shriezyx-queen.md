@@ -39,6 +39,7 @@ Size: large
 Perception: +19
 Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Experience points: 4,800
+aura: hive influence (30 ft.)
 :::
 
 ### Defense

@@ -58,6 +58,7 @@ Defensive abilities: all-around vision
 Immune: acid, disease, poison, death effects, waters of the River Styx
 Resist: cold 10, electricity 10, fire 10
 Weaknesses: vulnerable to electricity
+Dr: 5/silver or good
 :::
 
 ### Offense

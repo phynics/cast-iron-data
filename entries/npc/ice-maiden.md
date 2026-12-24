@@ -34,6 +34,7 @@ Fort: +18
 Ref: +12
 Will: +17; +2 vs. enchantments
 Immune: cold, paralysis, sleep
+DR: 10/adamantine (150 points)
 :::
 
 ### Offense

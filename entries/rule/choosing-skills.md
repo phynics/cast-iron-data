@@ -34,7 +34,7 @@ right-hand column. Combatants typically choose only combat skills.
 |Heal|Disable Device|
 |Intimidate|Disguise|
 |Perception\*|Handle Animal|
-|Ride|Knowledge (arcane)|
+|Ride|Knowledge (arcana)|
 |Sleight of Hand|Knowledge (dungeoneering)|
 |Spellcraft|Knowledge (engineering)|
 |Stealth|Knowledge (geography)|

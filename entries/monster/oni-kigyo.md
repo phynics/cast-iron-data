@@ -23,7 +23,7 @@ fortitude = "+6"
 reflex = "+7"
 will = "+6"
 melee = "mwk trident +13/+8 (1d8+4)"
-ranged = "mwk triden +11 (1d8+4)"
+ranged = "mwk trident +11 (1d8+4)"
 special_attacks = "grasping eddy"
 special_qualities = "amphibious, change shape (Small or Medium humanoid; alter self), trident mastery, underwater grappler"
 abilities = ["19", "15", "18", "12", "13", "14"]
@@ -64,7 +64,7 @@ Sr: 17
 ::: statblock
 Speed: 5 ft., swim 50 ft.
 Melee: mwk trident +13/+8 (1d8+4)
-Ranged: mwk triden +11 (1d8+4)
+Ranged: mwk trident +11 (1d8+4)
 Spec Att: grasping eddy
 :::
 

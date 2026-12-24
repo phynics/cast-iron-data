@@ -81,7 +81,7 @@ Special qualities: [compression](ref/umr/compression)
 
 ::: statblock
 Environment: temperate or warm forests or underground
-Organization: none
+Organization: solitary or pair
 Treasure: None
 :::
 

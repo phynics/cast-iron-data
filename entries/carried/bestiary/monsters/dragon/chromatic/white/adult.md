@@ -60,7 +60,7 @@ Base Atk: +13
 CMB: +21
 CMD: 32 (36 vs. trip)
 Feats: Alertness, Flyby Attack, Improved Critical (bite), Improved Initiative, Power Attack, Vital Strike, Weapon Focus (bite)
-Skills: Fly +11, Intimidate +17, Knowledge (arcane) +17, Perception +22, Spellcraft +17, Stealth +13, Swim +31
+Skills: Fly +11, Intimidate +17, Knowledge (arcana) +17, Perception +22, Spellcraft +17, Stealth +13, Swim +31
 Languages: Common, Draconic
 SQ: icewalking, ice shape
 :::

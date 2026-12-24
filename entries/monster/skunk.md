@@ -61,7 +61,7 @@ Will: +1
 Speed: 30 ft.
 Melee: bite +4 (1d3-4), 2 claws +4 (1d2-4)
 Ranged: spray +4 touch (musk)
-Reach: 2-1/2
+Reach: 0
 Space: 2-1/2
 Spec Att: musk
 :::

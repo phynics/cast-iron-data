@@ -56,7 +56,7 @@ Fort: +7
 Ref: +14
 Will: +7
 Defensive abilities: deep dweller, reflective shell
-Dr: 10/adamantine and blugeoning
+Dr: 10/adamantine and bludgeoning
 Immune: cold, [construct traits](ref/umr/construct-traits)
 Weaknesses: vulnerable to electricity
 :::

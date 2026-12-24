@@ -40,6 +40,7 @@ Senses: Darkvision 60 ft.
 Subtype: Incorporeal
 Type: undead
 Experience points: 1,600
+aura: desperation (30 ft., DC 18)
 :::
 
 ### Defense

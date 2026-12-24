@@ -23,7 +23,7 @@ fortitude = "+7"
 reflex = "+10"
 will = "+11"
 melee = "2 slams +11 (1d8)"
-ranged = "+14 (1d8/×4)"
+ranged = "pistol +14 (1d8/×4)"
 special_attacks = "bardic performance~show stopper"
 special_qualities = "antique weapon, spirit touch"
 abilities = ["10", "17", "18", "16", "15", "19"]
@@ -65,7 +65,7 @@ Resist: cold 10, electricity 10
 ::: statblock
 Speed: 30 ft.
 Melee: 2 slams +11 (1d8)
-Ranged: +14 (1d8/×4)
+Ranged: pistol +14 (1d8/×4)
 Spec Att: bardic performance, show stopper
 :::
 

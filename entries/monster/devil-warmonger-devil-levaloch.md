@@ -26,7 +26,7 @@ hp = "84~8d10+40"
 fortitude = "+10"
 reflex = "+9"
 will = "+5"
-melee = "mwk trident +13/+8 (2d6+7), 2 legs +7 (1d8+2)"
+melee = "mwk trident +13/+8 (2d6+7), 2 legs +7 (1d8+2) or 2 claws +12 (1d6+5), 2 legs +7 (1d8+2)"
 ranged = "mwk trident +10 (2d6+7) or net +10 ranged touch (entangle)"
 special_attacks = "merciless blow~trample (1d8+7, DC 19)"
 special_qualities = "hellstrider, phalanx, stability"
@@ -70,7 +70,7 @@ Sr: 12
 
 ::: statblock
 Speed: 40 ft., climb 40 ft.
-Melee: mwk trident +13/+8 (2d6+7), 2 legs +7 (1d8+2)
+Melee: mwk trident +13/+8 (2d6+7), 2 legs +7 (1d8+2) or 2 claws +12 (1d6+5), 2 legs +7 (1d8+2)
 Ranged: mwk trident +10 (2d6+7) or net +10 ranged touch (entangle)
 Reach: 10
 Space: 10

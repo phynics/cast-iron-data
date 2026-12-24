@@ -23,7 +23,7 @@ hp = "42~5d10+15"
 fortitude = "+7"
 reflex = "+4"
 will = "+4"
-melee = "slams +8 (1d8+3)"
+melee = "2 slams +8 (1d8+3)"
 special_attacks = "phantasmagoric slam (anger)"
 special_qualities = "incorporeal step"
 abilities = ["16", "16", "17", "10", "11", "13"]
@@ -62,7 +62,7 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 35 ft.
-Melee: slams +8 (1d8+3)
+Melee: 2 slams +8 (1d8+3)
 Spec Att: phantasmagoric slam (anger)
 :::
 

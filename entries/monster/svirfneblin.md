@@ -87,7 +87,7 @@ Combat maneuver defense: 15
 Feats: Toughness
 Skills: Craft (alchemy) +6, Heal +4, Knowledge (dungeoneering) +4, Perception +6, Stealth +12 (+14 underground), Survival +4 (+5 tracking)
 Racial Modifiers: +2 Craft (alchemy), +2 Perception, +2 Stealth (+4 Stealth underground)
-Languages: Gm, Undercommon
+Languages: Gnome, Undercommon
 Special qualities: stonecunning, track, [wild empathy](ref/ability/wild-empathy) +0
 :::
 

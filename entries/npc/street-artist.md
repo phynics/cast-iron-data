@@ -77,7 +77,7 @@ Base Atk: +6
 CMB: +7
 CMD: 22
 Feats: [Dodge](ref/feat/dodge), [Mobility](ref/feat/mobility), [Point-Blank Shot](ref/feat/point-blank-shot), [Shot on the Run](ref/feat/shot-on-the-run)
-Skills: Acrobatics +7, Bluff +12, Climb +10, Escape Artist +14, Knowledge (arcane, local, nature, planes) +8, Perception +13, Perform (dance) +16, Sleight of Hand +11, Stealth +14
+Skills: Acrobatics +7, Bluff +12, Climb +10, Escape Artist +14, Knowledge (arcana, local, nature, planes) +8, Perception +13, Perform (dance) +16, Sleight of Hand +11, Stealth +14
 Languages: Common, Elven
 SQ: bardic knowledge +4, elven magic, lore master 1/day, versatile performance (dance, comedy), weapon familiarity
 Combat Gear: potions of [cure moderate wounds](ref/spell/cure-moderate-wounds) (2), potion of [eagle's splendor](ref/spell/eagles-splendor), potion of [invisibility](ref/spell/invisibility)

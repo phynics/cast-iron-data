@@ -93,7 +93,7 @@ Ability scores: Str 37, Dex 8, Con 27, Int 24, Wis 29, Cha 24
 Base attack bonus: +28
 Combat maneuver bonus: +45
 Combat maneuver defense: 54 (58 vs. trip)
-Feats: Alertness, Critical Focus, Greater Vital Strike, Improved Critical (×2: bite, claw), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Multiattack, Snatch, Staggering Critical, Step Up, Vital Strike, Weapon Focus (bite)
+Feats: Alertness, Critical Focus, Greater Vital Strike, Improved Critical (bite, claw), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Multiattack, Snatch, Staggering Critical, Step Up, Vital Strike, Weapon Focus (bite)
 Skills: Bluff +38, Diplomacy +38, Fly +16, Intimidate +38, Knowledge (arcana, engineering, history, planes, religion) +38, Perception +44, Sense Motive +44, Spellcraft +38, Stealth +18
 Languages: Abyssal, Celestial, Common, Draconic, Infernal
 Special qualities: [compression](ref/umr/compression), planar infusion (300 ft.)

@@ -23,6 +23,7 @@ fortitude = "+14"
 reflex = "+16"
 will = "+18"
 melee = "quarterstaff +25/+20/+15/+10 (2d6+10) or 2 slams +25 (2d6+7)"
+ranged = "rock +23 (2d6+7)"
 special_attacks = "rock throwing (120 ft.)"
 special_qualities = "wilderness walker"
 abilities = ["25", "18", "22", "16", "19", "17"]
@@ -65,6 +66,7 @@ Melee: quarterstaff +25/+20/+15/+10 (2d6+10) or 2 slams +25 (2d6+7)
 Reach: 15
 Spec Att: rock throwing (120 ft.)
 Space: 15
+Ranged: rock +23 (2d6+7)
 :::
 
 ::: statblock

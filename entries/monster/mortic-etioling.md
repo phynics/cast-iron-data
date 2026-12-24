@@ -86,7 +86,7 @@ Combat maneuver defense: 32
 Feats: Agile Maneuvers, Combat Casting, Combat Expertise, Dodge, Ectoplasmic Spell, Improved Initiative, Iron Will, Mobility
 Skills: Bluff +17, Intimidate +17, Perception +17, Sense Motive +12, Stealth +21
 Racial Modifiers: +2 Intimidate, +2 Perception
-Languages: Common, Gm, Sylvan
+Languages: Common, Gnome, Sylvan
 Special qualities: ghostly gasp, mortic traits, spells
 :::
 

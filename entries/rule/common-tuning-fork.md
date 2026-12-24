@@ -14,7 +14,7 @@ page = "85"
 kind = "none"
 +++
 
-A common tuning fork is one attuned to the major Inner or Outer Planes (Abbadon, Abyss, the Astral
+A common tuning fork is one attuned to the major Inner or Outer Planes (Abaddon, Abyss, the Astral
 Plane, Axis, the Boneyard, Elysium, the Ethereal Plane, the First World, Heaven, Hell, Maelstrom,
 the Negative Energy Plane, Nirvana, the Plane of Air, the Plane of Earth, the Plane of Fire, the
 Plane of Water, the Positive Energy Plane, and the Shadow Plane). For layered planes, a common

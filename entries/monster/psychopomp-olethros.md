@@ -56,7 +56,7 @@ Fort: +20
 Ref: +16
 Will: +19; +8 vs. mind-affecting effects
 Defensive abilities: all-around vision, cyclic energy, fated, _[mind blank](ref/spell/mind-blank)_, mirror garb
-Dr: 5/adamantine
+Dr: 15/adamantine
 Immune: ability damage, ability drain, death effects, disease, energy drain, poison
 Resist: cold 10, electricity 10
 Sr: 28

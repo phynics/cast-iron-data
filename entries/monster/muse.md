@@ -89,7 +89,7 @@ Combat maneuver bonus: +10
 Combat maneuver defense: 46
 Feats: Defensive Combat Training, Discordant Voice, Extra Performance, Improved Initiative, Lingering Performance, Skill Focus (Perform \[all\] and Craft \[all\]), Toughness, Weapon Finesse
 Skills: Craft (all) +34, Escape Artist +28, Knowledge (all) +17, Linguistics +13, Perception +22, Perform (all) +37, Spellcraft +23, Stealth +28, Use Magic Device +27
-Languages: Celestial, Common, Dwarven, Elven, Gm, Halfling, Sylvan; [telepathy](ref/umr/telepathy) 100 ft., _truespeech_
+Languages: Celestial, Common, Dwarven, Elven, Gnome, Halfling, Sylvan; [telepathy](ref/umr/telepathy) 100 ft., _truespeech_
 Special qualities: art is life, [change shape](ref/umr/change-shape) (Small or Medium humanoid; [alter self](ref/spell/alter-self)), inspiration
 :::
 

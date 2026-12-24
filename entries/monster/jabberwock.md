@@ -82,9 +82,9 @@ Ability scores: Str 37, Dex 20, Con 33, Int 12, Wis 29, Cha 26
 Base attack bonus: +26
 Combat maneuver bonus: +41 (+45 grapple)
 Combat maneuver defense: 57
-Feats: Awesome Blow, Bleeding Critical, Critical Focus, Dodge, Flyby Attack, Improved Bull Rush, Improved Critical (×3: bite, claws, eye rays), Mobility, Power Attack, Spring Attack, Vital Strike
+Feats: Awesome Blow, Bleeding Critical, Critical Focus, Dodge, Flyby Attack, Improved Bull Rush, Improved Critical (bite, claws, eye rays), Mobility, Power Attack, Spring Attack, Vital Strike
 Skills: Acrobatics +31 (+35 jump), Escape Artist +31, Fly +26, Intimidate +37, Knowledge (nature) +30, Perception +38, Sense Motive +38
-Languages: Aklo, Common, Draconic, Gm, Sylvan
+Languages: Aklo, Common, Draconic, Gnome, Sylvan
 Special qualities: planar acclimation
 :::
 

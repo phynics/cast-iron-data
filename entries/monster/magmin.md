@@ -23,7 +23,7 @@ hp = "30~4d10+8"
 fortitude = "+6"
 reflex = "+4"
 will = "+3"
-melee = "melee touch +7 (1 fire plus burn) or slam +7 (1d6+3 plus 1 fire and burn)"
+melee = "touch +7 (1 fire plus burn) or slam +7 (1d6+3 plus 1 fire and burn)"
 special_attacks = "burn (1d6, DC 14)"
 special_qualities = "heated flesh"
 abilities = ["15", "11", "15", "8", "10", "10"]
@@ -66,7 +66,7 @@ Weaknesses: vulnerable to cold
 ::: statblock
 Speed: 30 ft.
 Spec Att: burn (1d6, DC 14)
-Melee: melee touch +7 (1 fire plus burn) or slam +7 (1d6+3 plus 1 fire and burn)
+Melee: touch +7 (1 fire plus burn) or slam +7 (1d6+3 plus 1 fire and burn)
 :::
 
 ### Statistics

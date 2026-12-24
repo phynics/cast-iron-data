@@ -54,7 +54,6 @@ Fort: +10
 Ref: +10
 Will: +16
 Defensive abilities: channel resistance +4
-Defensive abilities:
 Dr: 5/-
 Immune: cold, [undead traits](ref/umr/undead-traits)
 Sr: 25

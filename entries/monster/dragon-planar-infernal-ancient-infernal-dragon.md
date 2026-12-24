@@ -100,7 +100,7 @@ Ability scores: Str 39, Dex 6, Con 27, Int 28, Wis 25, Cha 24
 Base attack bonus: +28
 Combat maneuver bonus: +46
 Combat maneuver defense: 54 (58 vs. trip)
-Feats: Bleeding Critical, Combat Expertise, Critical Focus, Improved Critical (×4: bite, claw, tail slap), Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Power Attack, Quicken Spell, Weapon Focus (×2: bite, claw))
+Feats: Bleeding Critical, Combat Expertise, Critical Focus, Improved Critical (bite, claw, tail slap), Improved Initiative, Improved Iron Will, Iron Will, Lightning Reflexes, Power Attack, Quicken Spell, Weapon Focus (bite, claw)
 Skills: Appraise +40, Bluff +38, Diplomacy +38, Fly +15, Intimidate +38, Knowledge (history, local, nobility, planes, religion) +40, Linguistics +40, Perception +38, Sense Motive +38, Spellcraft +40, Use Magic Device +38
 Languages: Common, Draconic, Infernal, plus any 28 others
 Special qualities: planar infusion (300 ft.)

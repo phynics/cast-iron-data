@@ -84,7 +84,7 @@ Combat maneuver defense: 15
 Feats: Combat Reflexes, Weapon Focus (morningstar)
 Skills: Climb +1, Disable Device +11, Perception +7, Sleight of Hand +11, Stealth +15
 Racial Modifiers: +2 Climb, +2 Disable Device, +2 Perception, +2 Sleight of Hand, +2 Stealth
-Languages: Aklo, Gm
+Languages: Aklo, Gnome
 Special qualities: size alteration, spriggan magic, spriggan skills
 :::
 

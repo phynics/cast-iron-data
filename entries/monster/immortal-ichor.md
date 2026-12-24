@@ -55,7 +55,6 @@ Fort: +16
 Ref: +9
 Will: +11
 Defensive abilities: amorphous
-Defensive abilities:
 Dr: 15/-
 Immune: acid, bludgeoning damage, electricity, mind-affecting effects, [ooze traits](ref/umr/ooze-traits), piercing damage
 Resist: cold 30

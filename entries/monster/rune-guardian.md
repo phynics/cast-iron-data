@@ -87,7 +87,7 @@ Languages: Thassilonian (can't speak)
 ### Ecology
 
 ::: statblock
-Environment: any (Thassilonian runes)
+Environment: any (Thassilonian ruins)
 Organization: solitary, pair, or syllabary (7 rune guardians, 1 of each sin)
 Treasure: None
 :::

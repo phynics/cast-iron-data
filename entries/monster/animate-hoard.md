@@ -21,7 +21,7 @@ hp = "111~13d10+40"
 fortitude = "+4"
 reflex = "+2"
 will = "+4"
-melee = "2 slam +21 (1d8+10)"
+melee = "2 slams +21 (1d8+10)"
 special_qualities = "construction points"
 abilities = ["30", "6", "-", "-", "10", "1"]
 +++
@@ -60,7 +60,7 @@ Immune: [construct traits](ref/umr/construct-traits)
 
 ::: statblock
 Speed: 30 ft.
-Melee: 2 slam +21 (1d8+10)
+Melee: 2 slams +21 (1d8+10)
 :::
 
 ### Statistics

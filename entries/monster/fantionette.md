@@ -35,7 +35,7 @@ arms._
 
 ::: statblock
 Challenge rating: 4
-aura: revelation (10 ft.)
+aura: revelation (10 ft., DC 15)
 Alignment: Chaotic evil
 Initiative: +8
 Type: outsider

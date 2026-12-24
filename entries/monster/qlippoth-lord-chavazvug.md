@@ -22,7 +22,7 @@ hp = "437 (25d10+300); regeneration 15 (lawful)"
 fortitude = "+24"
 reflex = "+25"
 will = "+24"
-melee = "bites +30 (2d6+13/19-20 plus 2d6 fire and grab), 2 talons +30 (2d8+13/19-20 plus 2d6 fire)"
+melee = "4 bites +30 (2d6+13/19-20 plus 2d6 fire and grab), 2 talons +30 (2d8+13/19-20 plus 2d6 fire)"
 special_attacks = "boiling spray~fast swallow~horrific appearance (DC 28)~slaughter demon~swallow whole (10d6 bludgeoning plus 10d6 fire damage, AC 22, 43 hp)"
 special_qualities = "tainted resurrection"
 abilities = ["36", "25", "34", "23", "23", "22"]
@@ -66,7 +66,7 @@ Sr: 33
 
 ::: statblock
 Speed: 60 ft., fly 60 ft. (good)
-Melee: bites +30 (2d6+13/19-20 plus 2d6 fire and [grab](ref/umr/grab)), 2 talons +30 (2d8+13/19-20 plus 2d6 fire)
+Melee: 4 bites +30 (2d6+13/19-20 plus 2d6 fire and [grab](ref/umr/grab)), 2 talons +30 (2d8+13/19-20 plus 2d6 fire)
 Reach: 30
 Space: 30
 Spec Att: boiling spray, fast swallow, horrific appearance (DC 28), slaughter demon, swallow whole (10d6 bludgeoning plus 10d6 fire damage, AC 22, 43 hp)

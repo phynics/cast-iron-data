@@ -86,7 +86,7 @@ Combat maneuver defense: 41
 
 ::: statblock
 Environment: any
-Organization: solitary or gang (2-4)
+Organization: solitary or gang (2-6)
 Treasure: None
 :::
 

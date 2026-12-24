@@ -74,7 +74,7 @@ Combat maneuver bonus: +10
 Combat maneuver defense: 23
 Feats: Point-Blank Shot, Precise Shot, Rapid Shot
 Skills: Fly +13, Intimidate +10, Perception +9, Stealth +9, Survival +9
-Languages: Common, Sylvan
+Languages: Common, Sylvan, Thriae
 :::
 
 ### Ecology

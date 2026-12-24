@@ -81,7 +81,7 @@ Combat maneuver bonus: +14
 Combat maneuver defense: 26 (can't be tripped)
 Feats: Dodge, Improved Initiative, Mobility, Spring Attack, Weapon Focus (Bite)
 Skills: Acrobatics +14 (+18 when jumping), Climb +21, Diplomacy +9, Intimidate +6, Knowledge (any one) +5, Linguistics +2, Perception +14, Perform (sing) +7, Stealth +10
-Languages: Common, First Speech, Gm
+Languages: Common, First Speech, Gnome
 :::
 
 ### Ecology

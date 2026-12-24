@@ -81,7 +81,7 @@ Skills: Perception +13, Stealth +13
 ### Ecology
 
 ::: statblock
-Environment: temperate or warm forests
+Environment: temperate or warm forests or swamps
 Organization: solitary
 Treasure: Incidental
 :::

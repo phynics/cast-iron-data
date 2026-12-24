@@ -22,7 +22,7 @@ hp = "212~17d10+119"
 fortitude = "+17"
 reflex = "+12"
 will = "+13"
-melee = "daggers +29/+29/+24/+19/+14 (1d4+11/17-20)"
+melee = "daggers +29/+29/+24/+19/+14 (1d4+11/17-20 plus bleed)"
 special_attacks = "bleed (2d6)~chained daggers~trap making"
 abilities = ["28", "21", "24", "16", "17", "29"]
 +++
@@ -63,7 +63,7 @@ Sr: 26
 
 ::: statblock
 Speed: 50 ft.
-Melee: daggers +29/+29/+24/+19/+14 (1d4+11/17-20)
+Melee: daggers +29/+29/+24/+19/+14 (1d4+11/17-20 plus bleed)
 Reach: 10
 Space: 5
 Spec Att: bleed (2d6), chained daggers, trap making

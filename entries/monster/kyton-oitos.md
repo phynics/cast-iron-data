@@ -65,6 +65,8 @@ Sr: 22
 Speed: 40 ft., fly 60 ft. (good)
 Melee: 2 claws +17 (1d6+11/19-20 plus 2d6 cold), lash +17 (2d4+11 plus 2d6 cold)
 Spec Att: golden bones, unnerving gaze (DC 21)
+Space: 5
+Reach: 5 ft. (10 ft. with lash)
 :::
 
 ::: statblock

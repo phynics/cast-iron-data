@@ -41,6 +41,7 @@ Defensive Abilities: bravery +1
 ::: statblock
 Speed: 20 ft.
 Melee: +1 heavy flail +10 (1d10+7/19-20) or unarmed strike +9 (1d3+4 plus Scorpion Style) or mwk whip +10 (1d3+4 nonlethal)
+Reach: 5 ft. (15 ft. with whip)
 :::
 
 ### Statistics

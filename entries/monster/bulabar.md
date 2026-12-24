@@ -84,7 +84,7 @@ Combat maneuver defense: 7
 Feats: Ability Focus (disassemble), Toughness^B^, Weapon Finesse^B^
 Skills: Appraise +3, Climb +2, Craft (alchemy) +6, Disable Device +10, Knowledge (engineering) +7, Perception +4, Stealth +13, Use Magic Device +4
 Racial Modifiers: +8 Disable Device, +4 Knowledge (engineering)
-Languages: Common, First Speech, Gm
+Languages: Common, First Speech, Gnome
 :::
 
 ###### B {#footnote-b}

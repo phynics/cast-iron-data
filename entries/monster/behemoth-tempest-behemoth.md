@@ -87,7 +87,7 @@ Ability scores: Str 43, Dex 21, Con 26, Int 3, Wis 16, Cha 14
 Base attack bonus: +33
 Combat maneuver bonus: +57
 Combat maneuver defense: 73
-Feats: Combat Reflexes, Dodge, Flyby Attack, Greater Vital Strike, Hover, Improved Critical (feathers), Improved Critical (bite), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Stance, Mobility, Power Attack, Snatch, Vital Strike, Weapon Focus (feathers), Wind Stance
+Feats: Combat Reflexes, Dodge, Flyby Attack, Greater Vital Strike, Hover, Improved Critical (bite), Improved Critical (scales), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Stance, Mobility, Power Attack, Snatch, Vital Strike, Weapon Focus (scales), Wind Stance
 Skills: Fly +29, Perception +31, Stealth -7, Survival +15
 Racial Modifiers: +20 Fly, +10 Perception
 :::

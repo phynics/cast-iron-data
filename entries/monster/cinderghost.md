@@ -23,7 +23,7 @@ hp = "85 (9d8+45); fast healing 5"
 fortitude = "+10"
 reflex = "+7"
 will = "+8"
-melee = "incorpreal touch +11 (1d8 plus desiccation)"
+melee = "incorporeal touch +11 (1d8 plus desiccation)"
 special_attacks = "heat (3d6 fire)"
 abilities = ["-", "18", "-", "14", "14", "21"]
 +++
@@ -64,7 +64,7 @@ Weaknesses: vulnerable to cold
 ::: statblock
 Speed: fly 80 ft. (perfect)
 Spec Att: heat (3d6 fire)
-Melee: incorpreal touch +11 (1d8 plus desiccation)
+Melee: incorporeal touch +11 (1d8 plus desiccation)
 :::
 
 ### Statistics

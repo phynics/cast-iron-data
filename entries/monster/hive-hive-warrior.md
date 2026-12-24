@@ -24,6 +24,7 @@ fortitude = "+4"
 reflex = "+4"
 will = "+9"
 melee = "bite +9 (1d6+4), 2 claws +10 (1d4+4), tail slap +7 (1d6+2)"
+ranged = "acid spit +8 touch (7d6 acid)"
 special_attacks = "acid spit (DC 16)~death throes (8d6, DC 16)"
 special_qualities = "blind"
 abilities = ["18", "15", "15", "11", "16", "5"]
@@ -65,6 +66,7 @@ Immune: acid
 Speed: 30 ft., climb 20 ft.
 Melee: bite +9 (1d6+4), 2 claws +10 (1d4+4), tail slap +7 (1d6+2)
 Spec Att: acid spit (DC 16), death throes (8d6, DC 16)
+Ranged: acid spit +8 touch (7d6 acid)
 :::
 
 ### Statistics

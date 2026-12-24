@@ -21,7 +21,7 @@ hp = "22~3d8+9"
 fortitude = "+6"
 reflex = "+3"
 will = "+1"
-melee = "gore +2 (1d8+6)"
+melee = "gore +7 (1d8+9)"
 special_attacks = "stampede~trample (2d6+9, DC 17)"
 special_qualities = "docile"
 abilities = ["23", "10", "17", "2", "11", "4"]
@@ -61,7 +61,7 @@ Will: +1
 
 ::: statblock
 Speed: 40 ft.
-Melee: gore +2 (1d8+6)
+Melee: gore +7 (1d8+9)
 Reach: 5
 Space: 10
 Spec Att: stampede, trample (2d6+9, DC 17)

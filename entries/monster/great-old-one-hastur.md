@@ -92,7 +92,7 @@ Combat maneuver defense: 69 (can't be tripped)
 Feats: Agile Maneuvers, Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Greater Feint, Greater Vital Strike, Improved Critical (tattered lash), Improved Feint, Improved Vital Strike, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind), Spring Attack, Staggering Critical, Vital Strike, Weapon Finesse, Whirlwind Attack
 Skills: Acrobatics +53 (+73 when jumping), Bluff +47, Disguise +47, Intimidate +50, Knowledge (arcana, geography, history, local) +46, Knowledge (nobility) +49, Perception +47, Perform (act) +47, Sense Motive +44, Sleight of Hand +50, Spellcraft +49, Stealth +53, Use Magic Device +47
 Racial Modifiers: +20 Acrobatics when jumping
-Languages: xAk; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
+Languages: Aklo; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
 Special qualities: otherworldly insight
 Faith: Hastur
 :::

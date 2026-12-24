@@ -148,6 +148,6 @@ CMB: +13
 CMD: 26
 Feats: [Dodge](ref/feat/dodge), [Improved Natural Attack](ref/feat/improved-natural-attack) (bite), [Iron Will](ref/feat/iron-will), [Lightning Reflexes](ref/feat/lightning-reflexes), Toughness
 Skills: Perception +12, Swim +18
-Languages: AquanX
+Languages: Aquan
 SQ: link
 :::

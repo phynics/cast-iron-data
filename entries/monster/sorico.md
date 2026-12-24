@@ -77,7 +77,7 @@ Skills: Perception +6, Stealth +9
 
 ::: statblock
 Environment: any deserts
-Organization: solitary, pair
+Organization: solitary, pair, or warren (3-36)
 Treasure: None
 :::
 

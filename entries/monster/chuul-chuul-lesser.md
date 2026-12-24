@@ -100,6 +100,12 @@ today, and their keen intelligence likewise came from their aboleth masters' upl
 
 ### Ecology
 
+::: statblock
+Environment: temperate swamps
+Organization: solitary, pair, or pack (3-6)
+Treasure: Standard
+:::
+
 The larval form of a chuul most closely resembles an oversized lobster. A typical chuul nest usually
 contains 6-8 rock-like eggs, though only half of the larvae survive hatching, as these vicious
 creatures' first meals are the weakest of their clutch mates. Upon hatching, a
