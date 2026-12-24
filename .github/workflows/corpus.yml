@@ -38,9 +38,9 @@ name: corpus
 #   11. `scripts/archetype-matrix-599.py --self-test` and `--check` (phynics/cast-iron-data#599): every
 #      difference between an archetype's trades and its "Modifies or Replaces" row is in
 #      `scripts/archetype-matrix-settled-599.tsv` with a reason, and no row of it is stale.
-#   12. `scripts/released-app-check.py --self-test` and the check: the entries of the compiled library can
-#      be read by the code of the released app (Cast Iron branch `release`). A reader whose app has not
-#      updated itself yet can still download the newest library. The script says what it does not read.
+#   12. `scripts/released-reader`: the code of the released app (Cast Iron branch `release`) reads every
+#      file of the compiled library. A reader whose app has not updated itself yet can still download the
+#      newest library. Releases before the current one are not checked.
 # When Cast Iron `main` changes the corpus format, this workflow fails until a corpus pull
 # request migrates the corpus; that is the point of building from `main`.
 on:
@@ -161,12 +161,12 @@ jobs:
             --reports "$RUNNER_TEMP/reports"
       - name: Pick the reader of the released app
         id: released
-        working-directory: released-app
         run: |
-          toolchain=$(sed -n 's/^channel *= *"\(.*\)"/\1/p' rust-toolchain.toml)
-          inputs=$(git rev-parse HEAD:crates HEAD:Cargo.toml HEAD:Cargo.lock \
-            HEAD:rust-toolchain.toml HEAD:.cargo | sha256sum | cut -c1-16)
-          echo "Released app: Cast Iron $(git rev-parse HEAD)"
+          toolchain=$(sed -n 's/^channel *= *"\(.*\)"/\1/p' released-app/rust-toolchain.toml)
+          inputs=$( (git -C released-app rev-parse HEAD:crates/schema HEAD:crates/search HEAD:crates/sort \
+            HEAD:Cargo.toml HEAD:Cargo.lock HEAD:rust-toolchain.toml
+            git -C corpus rev-parse HEAD:scripts/released-reader) | sha256sum | cut -c1-16)
+          echo "Released app: Cast Iron $(git -C released-app rev-parse HEAD)"
           echo "toolchain=$toolchain" >> "$GITHUB_OUTPUT"
           echo "key=released-reader-$toolchain-$inputs" >> "$GITHUB_OUTPUT"
       - name: Cache the reader of the released app
@@ -177,17 +177,15 @@ jobs:
           key: ${{ steps.released.outputs.key }}
       - name: Build the reader of the released app
         if: steps.reader.outputs.cache-hit != 'true'
-        working-directory: released-app
         env:
           RUSTUP_TOOLCHAIN: ${{ steps.released.outputs.toolchain }}
           CARGO_TARGET_DIR: ${{ runner.temp }}/released-target
         run: |
           rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal --no-self-update
-          cargo build --release --locked -p xtask
+          # The versions that the release was built with. Cargo drops the lines it does not need.
+          cp released-app/Cargo.lock corpus/scripts/released-reader/
+          cargo build --release --manifest-path corpus/scripts/released-reader/Cargo.toml
           mkdir -p "$RUNNER_TEMP/released"
-          cp "$CARGO_TARGET_DIR/release/xtask" "$RUNNER_TEMP/released/"
+          cp "$CARGO_TARGET_DIR/release/released-reader" "$RUNNER_TEMP/released/"
       - name: The released app can read the library
-        run: |
-          python3 corpus/scripts/released-app-check.py --self-test
-          python3 corpus/scripts/released-app-check.py \
-            "$RUNNER_TEMP/content" "$RUNNER_TEMP/released/xtask" released-app
+        run: '"$RUNNER_TEMP/released/released-reader" "$RUNNER_TEMP/content"'

@@ -1,0 +1,16 @@
+# Not part of the corpus. The `corpus` workflow builds it: the library reader of the released app.
+# It expects Cast Iron's `release` branch in a directory `released-app` beside this repository.
+[package]
+name = "released-reader"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+# Without `printed-fields`, as in the web client.
+cast-iron-schema = { path = "../../../released-app/crates/schema" }
+cast-iron-search = { path = "../../../released-app/crates/search" }
+serde = "1"
+serde_json = "1"
+
+[workspace]
