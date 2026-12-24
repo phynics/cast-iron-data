@@ -60,6 +60,8 @@ nonmagical surface within its area of effect by 2 per caster level. The spell is
 surface chosen by the caster, and the hardness reduction effect persists for the duration of the
 spell.
 
+> _This spell is associated with [Rovagug](ref/faith/rovagug)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

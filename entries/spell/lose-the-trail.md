@@ -57,6 +57,8 @@ The target or targets of this spell can obscure their tracks when fleeing from a
 increases the DC of any Survival checks made to track the spell's targets by 2 per level of the
 caster.
 
+> _This spell is associated with [Norgorber](ref/faith/norgorber)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

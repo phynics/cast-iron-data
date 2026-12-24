@@ -67,6 +67,8 @@ or lower without expending its spell slot on your next turn (this aspect of the 
 if you are a spontaneous caster). The spell that's cast after channel the gift cannot have a casting
 time longer than 1 full round.
 
+> _This spell is associated with [Nethys](ref/faith/nethys)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

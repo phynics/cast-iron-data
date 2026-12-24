@@ -64,6 +64,8 @@ is treated as if you had been affected by a cure or inflict spell (whichever wou
 treated as the same spell level as the area-affecting spell for the purpose of effects that relate
 to the spell level of cure or inflict spells.
 
+> _This spell is associated with [Nethys](ref/faith/nethys)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

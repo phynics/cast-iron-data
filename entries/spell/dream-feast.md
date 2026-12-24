@@ -63,6 +63,8 @@ spell's benefit. This expenditure does not count as spellcasting for the purpose
 available spell slots (you could go to sleep at midnight, expend this spell during an 8-hour period
 of sleep, and still prepare your full allotment of spells in the morning).
 
+> _This spell is associated with [Desna](ref/faith/desna)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

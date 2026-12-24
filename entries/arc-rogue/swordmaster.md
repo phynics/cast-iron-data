@@ -28,6 +28,8 @@ trades = [
 A swordmaster meditates to strengthen her spiritual connection to her blade. She strives to perfect
 her skills by mastering six deadly trances. A swordmaster has the following class features.
 
+The following racial archetype is available to [tengus](ref/race/tengu).
+
 ## Class Skills {#class-skills}
 
 The swordmaster adds Knowledge (nature) and Survival to her list of class skills and removes

@@ -59,6 +59,8 @@ Spell resistance: yes (object)
 This spell functions like [lighten object](ref/spell/lighten-object), except that it affects a
 number of objects equal to half your caster level.
 
+> _This spell is associated with [Gorum](ref/faith/gorum)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

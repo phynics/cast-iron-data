@@ -60,6 +60,8 @@ equal to the number of rounds of imprisonment (minimum 1), unless it was confine
 for 10 or more rounds, in which case the target is affected as if it were subject to an insanity
 spell instead.
 
+> _This spell is associated with [Zon-Kuthon](ref/faith/zon-kuthon)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

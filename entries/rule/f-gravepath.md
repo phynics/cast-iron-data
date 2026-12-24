@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/f-gravepath"
 kind = "rule"
-title = "The Gravepath"
+title = "Whispering Way"
 source_ids = ["faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "f_gravepath", path = "json/rules_subsystems01.json" },
@@ -14,15 +14,14 @@ page = "52"
 kind = "none"
 +++
 
-**Pathfinder Name:** Whispering Way\
-**Goal:** Kill all life, let the undead rule the world\
+**Goal:** Golarion Must Die\
 **Alignment:** NE\
 **Good Class Choices:** Cleric, Fighter, Wizard (necromancer)\
 **Challenging Class Choices:** Bard, Druid
 
 ### Resources
 
-The Gravepath provides resources focused on the damnable path of transforming the living into
+The Whispering Way provides resources focused on the damnable path of transforming the living into
 undead. Over the centuries, the faction has amassed thousands of horrifying and aberrant secrets.
 Since much of its philosophy derides the written word, disciples rely on their fellow faction
 members to pass along their grim philosophies. The source of their knowledge lies in the warped
@@ -86,9 +85,9 @@ normal costs associated with creating a homunculus.
 [devourer](ref/monster/devourer)) or an incorporeal undead in a ritual similar to
 [planar ally](ref/spell/planar-ally) or [planar binding](ref/spell/planar-binding). The character
 must negotiate and pay for the undead's service, though he can spend CPA to have disciples of the
-Path pay the price for the service. If the character is a poor negotiator, he can pay 1 CPA to hire
-a charismatic advocate to bargain on his behalf. If the creature has the ability to create spawn,
-the spawn are not under the control of the character.
+Way pay the price for the service. If the character is a poor negotiator, he can pay 1 CPA to hire a
+charismatic advocate to bargain on his behalf. If the creature has the ability to create spawn, the
+spawn are not under the control of the character.
 
 **20 TPA, 3 CPA:** Create an undead creature as if using create undead. The character must provide
 the material components for the ritual.

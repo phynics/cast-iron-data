@@ -172,28 +172,6 @@ head = [
     { text = "Type^2^", header = true },
     { text = "Special", header = true },
   ],
-  [
-    { text = "Martial Weapons", header = true },
-    { text = "Cost", header = true },
-    { text = "Dmg (S)", header = true },
-    { text = "Dmg (M)", header = true },
-    { text = "Critical", header = true },
-    { text = "Range", header = true },
-    { text = "Weight^1^", header = true },
-    { text = "Type^2^", header = true },
-    { text = "Special", header = true },
-  ],
-  [
-    { text = "Exotic Weapons", header = true },
-    { text = "Cost", header = true },
-    { text = "Dmg (S)", header = true },
-    { text = "Dmg (M)", header = true },
-    { text = "Critical", header = true },
-    { text = "Range", header = true },
-    { text = "Weight^1^", header = true },
-    { text = "Type^2^", header = true },
-    { text = "Special", header = true },
-  ],
 ]
 body = [
   [
@@ -209,6 +187,17 @@ body = [
     { text = "2 lbs." },
     { text = "B or P" },
     { text = "fragile" },
+  ],
+  [
+    { text = "Martial Weapons", header = true },
+    { text = "Cost", header = true },
+    { text = "Dmg (S)", header = true },
+    { text = "Dmg (M)", header = true },
+    { text = "Critical", header = true },
+    { text = "Range", header = true },
+    { text = "Weight^1^", header = true },
+    { text = "Type^2^", header = true },
+    { text = "Special", header = true },
   ],
   [
     { text = "_One-Handed Melee Weapons_", colspan = 9 },
@@ -262,6 +251,17 @@ body = [
     { text = "2 lbs." },
     { text = "—" },
     { text = "—" },
+  ],
+  [
+    { text = "Exotic Weapons", header = true },
+    { text = "Cost", header = true },
+    { text = "Dmg (S)", header = true },
+    { text = "Dmg (M)", header = true },
+    { text = "Critical", header = true },
+    { text = "Range", header = true },
+    { text = "Weight^1^", header = true },
+    { text = "Type^2^", header = true },
+    { text = "Special", header = true },
   ],
   [
     { text = "_One-Handed Melee Weapons_", colspan = 9 },
@@ -373,17 +373,6 @@ head = [
     { text = "Type^2^", header = true },
     { text = "Special", header = true },
   ],
-  [
-    { text = "Exotic Weapons", header = true },
-    { text = "Cost", header = true },
-    { text = "Dmg (S)", header = true },
-    { text = "Dmg (M)", header = true },
-    { text = "Critical", header = true },
-    { text = "Range", header = true },
-    { text = "Weight^1^", header = true },
-    { text = "Type^2^", header = true },
-    { text = "Special", header = true },
-  ],
 ]
 body = [
   [
@@ -410,6 +399,17 @@ body = [
     { text = "10 lbs." },
     { text = "P or S" },
     { text = "brace, fragile,reach" },
+  ],
+  [
+    { text = "Exotic Weapons", header = true },
+    { text = "Cost", header = true },
+    { text = "Dmg (S)", header = true },
+    { text = "Dmg (M)", header = true },
+    { text = "Critical", header = true },
+    { text = "Range", header = true },
+    { text = "Weight^1^", header = true },
+    { text = "Type^2^", header = true },
+    { text = "Special", header = true },
   ],
   [
     { text = "_Two-Handed Melee Weapons_", colspan = 9 },

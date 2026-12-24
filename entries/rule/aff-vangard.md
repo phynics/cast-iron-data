@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/aff-vangard"
 kind = "rule"
-title = "Vangard of Liberty"
+title = "Eagle Knights"
 source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aff_vangard", path = "json/rules_subsystems01.json" },
@@ -14,22 +14,23 @@ page = "64"
 kind = "none"
 +++
 
-**Pathfinder Name:** Eagle Knights\
-**Scope:** regional\
+_Vanguard of Liberty_\
+**Scope:** regional (Inner Sea)\
 **Alignment:** NG\
+**Headquarters:** Almas (Andoran)\
 **Values:** community, equality for all, freedom, justice, personal responsibility\
-**Goals:** abolish slavery in all its forms, lead the people of the region into a new era of common
-rule and individual liberty, maintain vigilance against all threats to the nation's freedom via any
-means that don't threaten the core values of the Vangard\
-**Allies:** [Breakers of Chains](ref/rule/aff-antislavery), [Thieves' Guild](ref/rule/aff-thieves),
-[Erastilians](ref/faith/erastil), [Iomedaeans](ref/faith/iomedae),
-[Dwarven Animists](ref/rule/aff-animists), [Shelynites](ref/faith/shelyn),
-[The Rebellion](ref/rule/aff-rebels), various empyreal lord cults\
-**Enemies:** [Asmodeans](ref/faith/asmodeus), [Crimson Syndicate](ref/rule/aff-profiteers), enemies
-of the nation, [Norgorberites](ref/faith/norgorber), [Cult of the Assassin](ref/rule/aff-assassins),
-slavers\
+**Goals:** abolish slavery in all its forms, lead the people of the Inner Sea region into a new era
+of common rule and individual liberty, maintain vigilance against all threats to Andoran's freedom
+via any means that don't threaten the core values of the Eagle Knights\
+**Allies:** [Bellflower Network](ref/rule/aff-antislavery),
+[Council of Thieves](ref/rule/aff-thieves), [Erastilians](ref/faith/erastil),
+[Iomedaeans](ref/faith/iomedae), [Rivethun](ref/rule/aff-animists), [Shelynites](ref/faith/shelyn),
+[Silver Ravens](ref/rule/aff-rebels), various empyreal lord cults\
+**Enemies:** [Asmodeans](ref/faith/asmodeus), [Aspis Consortium](ref/rule/aff-profiteers), Cheliax,
+enemies of Andoran, House Thrune, [Norgorberites](ref/faith/norgorber),
+[Red Mantis](ref/rule/aff-assassins), slavers (particularly Okeno Slavers)\
 **Rivals:** none\
-**Also See:** [Vangard of Liberty (faction)](ref/rule/f-vangard)
+**Also See:** [Eagle Knights (faction)](ref/rule/f-vangard)
 
 ### Associated Concepts
 
@@ -41,7 +42,7 @@ slavers\
 [Toxic Talon](ref/arc-rogue/toxic-talon) (Rogue)
 
 **Feats:** most of the feats listed here require affiliation with one of the specific factions
-within the Vangard: [Eagle's Resolve](ref/feat/eagles-resolve),
+within the Eagle Knights: [Eagle's Resolve](ref/feat/eagles-resolve),
 [Expert Boarder](ref/feat/expert-boarder), [Falcon's Cry](ref/feat/falcons-cry),
 [Legionnaire's Inspiration](ref/feat/legionnaires-inspiration),
 [Twilight Tattoo](ref/feat/twilight-tattoo)

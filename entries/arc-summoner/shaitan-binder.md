@@ -36,6 +36,8 @@ trades = [
 Shaitan binders call upon a reflection of their genie ancestors to serve as their eidolons. A
 shaitan binder has the following class features.
 
+The following racial archetype is available to [oreads](ref/race/oread).
+
 ## Base Form {#base-form}
 
 At 1st level, if a shaitan binder's eidolon has the biped base form, it gains a +2 bonus to one

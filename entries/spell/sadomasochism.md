@@ -59,6 +59,8 @@ attack twice and take the higher roll, but the attacker must also succeed at a W
 become demoralized for 1 round. Each time you deal damage to a creature demoralized by this spell,
 you roll damage twice and take the higher result.
 
+> _This spell is associated with [Zon-Kuthon](ref/faith/zon-kuthon)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

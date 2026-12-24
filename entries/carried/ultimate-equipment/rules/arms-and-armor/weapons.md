@@ -322,73 +322,6 @@ head = [
     { text = "Type", header = true },
     { text = "Special", header = true },
   ],
-  [
-    { text = "Light Melee Weapons", header = true, colspan = 9 },
-  ],
-  [
-    { text = "One-Handed Melee Weapons", header = true, colspan = 9 },
-  ],
-  [
-    { text = "Club" },
-    { text = "—" },
-    { text = "1d4" },
-    { text = "1d6" },
-    { text = "×2" },
-    { text = "10 ft." },
-    { text = "3 lbs." },
-    { text = "B" },
-    { text = "—" },
-  ],
-  [
-    { text = "Heavy mace" },
-    { text = "12 gp" },
-    { text = "1d6" },
-    { text = "1d8" },
-    { text = "×2" },
-    { text = "—" },
-    { text = "8 lbs." },
-    { text = "B" },
-    { text = "—" },
-  ],
-  [
-    { text = "Mere club" },
-    { text = "2 gp" },
-    { text = "1d3" },
-    { text = "1d4" },
-    { text = "×2" },
-    { text = "—" },
-    { text = "2 lbs." },
-    { text = "B or P" },
-    { text = "Fragile" },
-  ],
-  [
-    { text = "Morningstar" },
-    { text = "8 gp" },
-    { text = "1d6" },
-    { text = "1d8" },
-    { text = "×2" },
-    { text = "—" },
-    { text = "6 lbs." },
-    { text = "B and P" },
-    { text = "—" },
-  ],
-  [
-    { text = "Shortspear" },
-    { text = "1 gp" },
-    { text = "1d4" },
-    { text = "1d6" },
-    { text = "×2" },
-    { text = "20 ft." },
-    { text = "3 lbs." },
-    { text = "P" },
-    { text = "—" },
-  ],
-  [
-    { text = "Two-Handed Melee Weapons", header = true, colspan = 9 },
-  ],
-  [
-    { text = "Ranged Weapons", header = true, colspan = 9 },
-  ],
 ]
 body = [
   [
@@ -401,6 +334,9 @@ body = [
     { text = "—" },
     { text = "B" },
     { text = "Nonlethal" },
+  ],
+  [
+    { text = "Light Melee Weapons", header = true, colspan = 9 },
   ],
   [
     { text = "Battle aspergillum" },
@@ -513,6 +449,67 @@ body = [
     { text = "—" },
   ],
   [
+    { text = "One-Handed Melee Weapons", header = true, colspan = 9 },
+  ],
+  [
+    { text = "Club" },
+    { text = "—" },
+    { text = "1d4" },
+    { text = "1d6" },
+    { text = "×2" },
+    { text = "10 ft." },
+    { text = "3 lbs." },
+    { text = "B" },
+    { text = "—" },
+  ],
+  [
+    { text = "Heavy mace" },
+    { text = "12 gp" },
+    { text = "1d6" },
+    { text = "1d8" },
+    { text = "×2" },
+    { text = "—" },
+    { text = "8 lbs." },
+    { text = "B" },
+    { text = "—" },
+  ],
+  [
+    { text = "Mere club" },
+    { text = "2 gp" },
+    { text = "1d3" },
+    { text = "1d4" },
+    { text = "×2" },
+    { text = "—" },
+    { text = "2 lbs." },
+    { text = "B or P" },
+    { text = "Fragile" },
+  ],
+  [
+    { text = "Morningstar" },
+    { text = "8 gp" },
+    { text = "1d6" },
+    { text = "1d8" },
+    { text = "×2" },
+    { text = "—" },
+    { text = "6 lbs." },
+    { text = "B and P" },
+    { text = "—" },
+  ],
+  [
+    { text = "Shortspear" },
+    { text = "1 gp" },
+    { text = "1d4" },
+    { text = "1d6" },
+    { text = "×2" },
+    { text = "20 ft." },
+    { text = "3 lbs." },
+    { text = "P" },
+    { text = "—" },
+  ],
+  [
+    { text = "Two-Handed Melee Weapons", header = true, colspan = 9 },
+  ],
+  [
     { text = "Bayonet" },
     { text = "5 gp" },
     { text = "1d4" },
@@ -566,6 +563,9 @@ body = [
     { text = "6 lbs." },
     { text = "P" },
     { text = "Brace" },
+  ],
+  [
+    { text = "Ranged Weapons", header = true, colspan = 9 },
   ],
   [
     { text = "Blowgun" },
@@ -673,15 +673,6 @@ head = [
     { text = "Weight", header = true },
     { text = "Type", header = true },
     { text = "Special", header = true },
-  ],
-  [
-    { text = "One-Handed Melee Weapons", header = true, colspan = 9 },
-  ],
-  [
-    { text = "Two-Handed Melee Weapons", header = true, colspan = 9 },
-  ],
-  [
-    { text = "Ranged Weapons", header = true, colspan = 9 },
   ],
 ]
 body = [
@@ -917,6 +908,9 @@ body = [
     { text = "Monk" },
   ],
   [
+    { text = "One-Handed Melee Weapons", header = true, colspan = 9 },
+  ],
+  [
     { text = "Battleaxe" },
     { text = "10 gp" },
     { text = "1d6" },
@@ -1102,6 +1096,9 @@ body = [
     { text = "5 lbs." },
     { text = "B" },
     { text = "—" },
+  ],
+  [
+    { text = "Two-Handed Melee Weapons", header = true, colspan = 9 },
   ],
   [
     { text = "Bardiche" },
@@ -1423,6 +1420,9 @@ body = [
     { text = "Reach" },
   ],
   [
+    { text = "Ranged Weapons", header = true, colspan = 9 },
+  ],
+  [
     { text = "Amentum" },
     { text = "—" },
     { text = "1d4" },
@@ -1561,15 +1561,6 @@ head = [
     { text = "Weight", header = true },
     { text = "Type", header = true },
     { text = "Special", header = true },
-  ],
-  [
-    { text = "One-Handed Melee Weapons", header = true, colspan = 9 },
-  ],
-  [
-    { text = "Two-Handed Melee Weapons", header = true, colspan = 9 },
-  ],
-  [
-    { text = "Ranged Weapons", header = true, colspan = 9 },
   ],
 ]
 body = [
@@ -1761,6 +1752,9 @@ body = [
     { text = "Deadly" },
   ],
   [
+    { text = "One-Handed Melee Weapons", header = true, colspan = 9 },
+  ],
+  [
     { text = "Bastard sword" },
     { text = "35 gp" },
     { text = "1d8" },
@@ -1935,6 +1929,9 @@ body = [
     { text = "2 lbs." },
     { text = "S" },
     { text = "Disarm, nonlethal, reach, trip" },
+  ],
+  [
+    { text = "Two-Handed Melee Weapons", header = true, colspan = 9 },
   ],
   [
     { text = "Bo staff" },
@@ -2144,6 +2141,9 @@ body = [
     { text = "10 lbs." },
     { text = "S" },
     { text = "Double" },
+  ],
+  [
+    { text = "Ranged Weapons", header = true, colspan = 9 },
   ],
   [
     { text = "Bolas" },
@@ -3784,15 +3784,6 @@ head = [
     { text = "Type", header = true },
     { text = "Special", header = true },
   ],
-  [
-    { text = "Two-Handed Ranged Weapons (Early Firearms)", header = true, colspan = 11 },
-  ],
-  [
-    { text = "One-Handed Ranged Weapons (Advanced Firearms)", header = true, colspan = 11 },
-  ],
-  [
-    { text = "Two-Handed Ranged Weapons (Advanced Firearms)", header = true, colspan = 11 },
-  ],
 ]
 body = [
   [
@@ -3900,6 +3891,9 @@ body = [
     { text = "—" },
   ],
   [
+    { text = "Two-Handed Ranged Weapons (Early Firearms)", header = true, colspan = 11 },
+  ],
+  [
     { text = "Axe musket" },
     { text = "1,600 gp" },
     { text = "1d6" },
@@ -4004,6 +3998,9 @@ body = [
     { text = "—" },
   ],
   [
+    { text = "One-Handed Ranged Weapons (Advanced Firearms)", header = true, colspan = 11 },
+  ],
+  [
     { text = "Revolver" },
     { text = "4,000 gp" },
     { text = "1d6" },
@@ -4015,6 +4012,9 @@ body = [
     { text = "4 lbs." },
     { text = "B and P" },
     { text = "—" },
+  ],
+  [
+    { text = "Two-Handed Ranged Weapons (Advanced Firearms)", header = true, colspan = 11 },
   ],
   [
     { text = "Double-barreled shotgun" },

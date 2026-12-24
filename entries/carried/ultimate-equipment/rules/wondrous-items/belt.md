@@ -31,31 +31,6 @@ head = [
     { text = "Lesser Minor Belt Item", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Belt Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Belt Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Belt Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Belt Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Belt Item", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -94,6 +69,11 @@ body = [
     { text = "3,200 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Minor Belt Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–18" },
     { text = "_Belt of giant strength +2_" },
     { text = "4,000 gp" },
@@ -127,6 +107,11 @@ body = [
     { text = "85–100" },
     { text = "_Belt of foraging_" },
     { text = "6,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Belt Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–04" },
@@ -209,7 +194,12 @@ body = [
     { text = "16,000 gp" },
   ],
   [
-    { text = "\\>01–12" },
+    { text = "d%", header = true },
+    { text = "Greater Medium Belt Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
+    { text = "01–12" },
     { text = "_Monkey belt, greater_" },
     { text = "18,000 gp" },
   ],
@@ -244,6 +234,11 @@ body = [
     { text = "25,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Belt Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–12" },
     { text = "_Merform belt_" },
     { text = "32,000 gp" },
@@ -272,6 +267,11 @@ body = [
     { text = "89–100" },
     { text = "_Belt of mighty hurling, greater_" },
     { text = "42,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Belt Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–25" },

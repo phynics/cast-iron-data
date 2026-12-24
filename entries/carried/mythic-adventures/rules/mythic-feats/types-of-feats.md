@@ -40,16 +40,6 @@ head = [
     { text = "Prerequisites", header = true },
     { text = "Benefits", header = true },
   ],
-  [
-    { text = "Mythic Feats", header = true },
-    { text = "Prerequisites", header = true },
-    { text = "Benefits", header = true },
-  ],
-  [
-    { text = "Mythic Enhancement Feats", header = true },
-    { text = "Prerequisites", header = true },
-    { text = "Benefits", header = true },
-  ],
 ]
 body = [
   [
@@ -61,6 +51,11 @@ body = [
     { text = "Mythic Companion (Mythic)" },
     { text = "You must not be mythic" },
     { text = "You are considered a mythic creature" },
+  ],
+  [
+    { text = "Mythic Feats", header = true },
+    { text = "Prerequisites", header = true },
+    { text = "Benefits", header = true },
   ],
   [
     { text = "Ascendant Spell (Metamagic)" },
@@ -136,6 +131,11 @@ body = [
     { text = "Valiant Vault (Mythic)" },
     { text = "Mounted Combat, Ride-By Attack, Ride 5 ranks" },
     { text = "When mount leaps over foes attack as you pass" },
+  ],
+  [
+    { text = "Mythic Enhancement Feats", header = true },
+    { text = "Prerequisites", header = true },
+    { text = "Benefits", header = true },
   ],
   [
     { text = "Accursed Hex (Mythic)" },

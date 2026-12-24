@@ -32,31 +32,6 @@ head = [
     { text = "Lesser Minor Feet Item", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Feet Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Feet Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Feet Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Feet Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Feet Item", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -108,6 +83,11 @@ body = [
     { text = "93–100" },
     { text = "_Boots of the mire_" },
     { text = "3,500 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Minor Feet Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–07" },
@@ -162,6 +142,11 @@ body = [
     { text = "83–100" },
     { text = "_Boots of levitation_" },
     { text = "7,500 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Feet Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–08" },
@@ -224,6 +209,11 @@ body = [
     { text = "16,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Medium Feet Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–38" },
     { text = "_Shoes of the firewalker_" },
     { text = "21,000 gp" },
@@ -237,6 +227,11 @@ body = [
     { text = "73–100" },
     { text = "_Horseshoes of the mist_" },
     { text = "27,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Major Feet Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–20" },
@@ -262,6 +257,11 @@ body = [
     { text = "76–100" },
     { text = "_Boots of teleportation_" },
     { text = "49,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Feet Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–40" },

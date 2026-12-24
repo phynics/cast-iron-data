@@ -52,6 +52,8 @@ Each weapon this spell affects each shines with pale light that dimly illuminate
 These weapons also ignore the DR of evil creatures that have DR 5 or lower, as long as the
 [damage reduction](ref/rule/damage-reduction) is not DR/epic.
 
+> _This spell is associated with [Iomedae](ref/faith/iomedae)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

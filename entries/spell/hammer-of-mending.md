@@ -59,6 +59,8 @@ magic properties of the item if your caster level is at least twice that of the 
 charges (such as wands) and single-use items (such as potions and scrolls) cannot be repaired in
 this way.
 
+> _This spell is associated with [Torag](ref/faith/torag)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

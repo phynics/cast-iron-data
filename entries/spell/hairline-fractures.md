@@ -58,6 +58,8 @@ the earth subtype. If you cast this spell on a section of stone, you reduce its
 on a creature with the earth subtype, that creature takes a -2 penalty to AC for the spell's
 duration. Make whole reverses this spell's effect.
 
+> _This spell is associated with [Torag](ref/faith/torag)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

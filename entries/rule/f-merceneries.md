@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/f-merceneries"
 kind = "rule"
-title = "Friendly Merceneries"
+title = "Bloodstone Swords"
 source_ids = ["faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "f_merceneries", path = "json/rules_subsystems01.json" },
@@ -14,61 +14,63 @@ page = "12"
 kind = "none"
 +++
 
-**Pathfinder Name:** Bloodstone Swords\
-**Goal:** make a living as merceneries, but preferring to do so without harming common folk\
+**Goal:** Protection at a Price\
 **Alignment:** N\
 **Good Class Choices:** Fighter, Ranger, Rogue\
 **Challenging Class Choices:** Paladin
 
 ### Joining
 
-Officially, they accept anyone who agrees to abide by the chain of command of the mercenary company;
-unofficially, the leader is free to reject anyone he wants, and he makes a point to not allow anyone
-who seems disreputable or has a history of banditry. Most members get a tattoo or brand of the
-company's symbol to show their allegiance.
+Officially, the Swords accept anyone who believes in the River Freedoms and agrees to abide by the
+chain of command of the mercenary company; unofficially, the captain is free to reject anyone he
+wants, and Ricasso makes a point to not allow anyone who seems disreputable or has a history of
+banditry. Most members get a tattoo or brand of the company's symbol to show their allegiance.
 
 ### Gaining Prestige
 
-They look favorably on individuals who keep their word, make an effort to not endanger the common
-folk, and do their jobs with a minimum of fuss. Those who provide tactical knowledge to the company
-or tools or services that augment the group itself can gain prestige with the mercenary company.
+The Swords look favorably on individuals who keep their word, make an effort to not endanger the
+common folk, and do their jobs with a minimum of fuss. Those who provide tactical knowledge to the
+company or tools or services that augment Bloodstone itself can gain prestige with the mercenary
+company.
 
 ### Resources
 
-The signature resource of the group is armed might. They number around 200 individuals, though at
-any time 50 to 100 are away on missions. The group has small offices across the region, though on
-short notice these offices normally have access to at most a dozen Swords.
+The signature resource of the Bloodstone Swords is armed might. The Swords number around 200
+individuals, though at any time 50 to 100 are away on missions. The company has small offices in
+Andoran, Druma, Nirmathas, Lastwall, and Taldor, though on short notice these offices normally have
+access to at most a dozen Swords.
 
-The merceneries are experts in mixing fighter, ranger, and rogue fighting styles, and can train
-members in these techniques (see below). This training requires 1 week per technique learned, and a
+The Swords are experts in mixing fighter, ranger, and rogue fighting styles, and can train members
+in these techniques (see below). This training requires 1 week per technique learned, and a
 character can train in multiple techniques.
 
-**1 TPA:** Gain a tattoo or brand of the merceneries' symbol, usually on the forearm, signifying
-allegiance to the group. Anyone kicked out of the group is forbidden to display the mark and usually
-has it magically erased or covered with a different image.
+**1 TPA:** Gain a tattoo or brand of the company's symbol, usually on the forearm, signifying
+allegiance to the group. Anyone kicked out of the Bloodstone Swords is forbidden to display the mark
+and usually has it magically erased or covered with a different image.
 
 **5 TPA, 1 CPA:** Hire a squad of 10 1st-level warriors for a routine mission such as guarding a
-caravan or escorting a person from one city to another. The leader considers these missions low-risk
-training operations for the newest and youngest recruits, and dragging these merceneries into deadly
-conflicts is a sure way to lose prestige with the company; most characters using this resource do so
-just for a show of force, though the warriors do fight if combat occurs.
+caravan or escorting a person from one city to another. The captain considers these missions
+low-risk training operations for the newest and youngest recruits, and dragging these mercenaries
+into deadly conflicts is a sure way to lose prestige with the company; most characters using this
+resource do so just for a show of force, though the warriors do fight if combat occurs.
 
 **5 TPA, 1 CPA:** Acquire combat trained mounts for a week (as per the
 [Weekly Service](ref/rule/faction-costs)).
 
-**5 TPA:** Consult with a local officer, gaining a +2 bonus on a Knowledge (history), Knowledge
-(local), Knowledge (nobility), or Knowledge (religion) check made regarding that region. The
-character must wait 24 hours for the officer to report back with the desired information.
+**5 TPA:** Consult with a local officer of the Swords, gaining a +2 bonus on a Knowledge (history),
+Knowledge (local), Knowledge (nobility), or Knowledge (religion) check made regarding that region.
+The character must wait 24 hours for the officer to report back with the desired information.
 
-**10 TPA:** Gain a +1 bonus on Diplomacy checks made to influence common folk and near cities where
-the merceneries operate. At 20 TPA, this bonus increases to +2, and at 30 TPA, it increases to +3.
+**10 TPA:** Gain a +1 bonus on Diplomacy checks made to influence common folk in the River Kingdoms
+and near cities where the Bloodstone Swords operate. At 20 TPA, this bonus increases to +2, and at
+30 TPA, it increases to +3.
 
 **10 TPA, 3 CPA:** Hire a specialist (any NPC fighter, ranger, or rogue whose level is equal to half
 of the PC's) for 1 week.
 
-**10 TPA, 5+ CPA:** Gain a contact in a particular city where the merceneries operate. The character
-can consult with this contact for local gossip, news, and advice; this action grants the character a
-+2 bonus on Diplomacy checks to gather information and on Knowledge (history), Knowledge (local),
+**10 TPA, 5+ CPA:** Gain a contact in a particular city where the Swords operate. The character can
+consult with this contact for local gossip, news, and advice; this action grants the character a +2
+bonus on Diplomacy checks to gather information and on Knowledge (history), Knowledge (local),
 Knowledge (nobility), and Knowledge (religion checks made within that city regarding the contact's
 city, but the character must wait 24 hours for the contact to provide the desired information. For
 an additional 10 CPA, the bonus from the contact increases to +4. A character may have contacts in

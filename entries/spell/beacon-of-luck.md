@@ -54,6 +54,8 @@ throw is made, allies within the area can choose to benefit from this luck, roll
 saving throw and taking the better result. Once a creature benefits from the beacon of luck in this
 way, it cannot gain the benefit of this spell for 24 hours.
 
+> _This spell is associated with [Desna](ref/faith/desna)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

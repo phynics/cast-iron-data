@@ -31,31 +31,6 @@ head = [
     { text = "Lesser Minor Hand Item", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Hand Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Hand Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Hand Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Hand Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Hand Item", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -104,6 +79,11 @@ body = [
     { text = "3,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Minor Hand Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–12" },
     { text = "_Gauntlets of the skilled maneuver_" },
     { text = "4,000 gp" },
@@ -142,6 +122,11 @@ body = [
     { text = "76–100" },
     { text = "" },
     { text = "6,250 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Hand Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–02" },
@@ -198,6 +183,11 @@ body = [
     { text = "_Gloves of dueling_15,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Medium Hand Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–30" },
     { text = "_Vampiric gloves_" },
     { text = "18,000 gp" },
@@ -213,6 +203,11 @@ body = [
     { text = "27,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Hand Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–40" },
     { text = "_Gloves of the commanding conjurer_" },
     { text = "30,000 gp" },
@@ -221,6 +216,11 @@ body = [
     { text = "41–100" },
     { text = "_Gauntlet of rust, greater_" },
     { text = "34,500 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Hand Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–60" },

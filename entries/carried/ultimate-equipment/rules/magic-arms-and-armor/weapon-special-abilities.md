@@ -101,26 +101,6 @@ head = [
     { text = "d%", header = true },
     { text = "Lesser Minor Weapon", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Weapon", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Weapon", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Weapon", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Weapon", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Weapon", header = true },
-  ],
 ]
 body = [
   [
@@ -130,6 +110,10 @@ body = [
   [
     { text = "81–100" },
     { text = "Lesser minor specific weapon" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Minor Weapon", header = true },
   ],
   [
     { text = "01–26" },
@@ -146,6 +130,10 @@ body = [
   [
     { text = "81–100" },
     { text = "Greater minor specific weapon" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Weapon", header = true },
   ],
   [
     { text = "01–10" },
@@ -180,6 +168,10 @@ body = [
     { text = "Lesser medium specific weapon" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Medium Weapon", header = true },
+  ],
+  [
     { text = "01–10" },
     { text = "+2 weapon" },
   ],
@@ -212,6 +204,10 @@ body = [
     { text = "Greater medium specific weapon" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Weapon", header = true },
+  ],
+  [
     { text = "01–10" },
     { text = "+3 weapon" },
   ],
@@ -242,6 +238,10 @@ body = [
   [
     { text = "81–100" },
     { text = "Lesser major specific weapon" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Weapon", header = true },
   ],
   [
     { text = "01–10" },
@@ -311,21 +311,6 @@ head = [
   [
     { text = "d%", header = true },
     { text = "+1 Weapon Special Ability", header = true },
-    { text = "Base Price Modifier^1^", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+2 Weapon Special Ability", header = true },
-    { text = "Base Price Modifier^1^", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+3 Weapon Special Ability", header = true },
-    { text = "Base Price Modifier^1^", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+4 or +5 Weapon Special Ability", header = true },
     { text = "Base Price Modifier^1^", header = true },
   ],
 ]
@@ -551,6 +536,11 @@ body = [
     { text = "+1 bonus" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "+2 Weapon Special Ability", header = true },
+    { text = "Base Price Modifier^1^", header = true },
+  ],
+  [
     { text = "01" },
     { text = "_Advancing_" },
     { text = "+2 bonus" },
@@ -671,6 +661,11 @@ body = [
     { text = "+2 bonus" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "+3 Weapon Special Ability", header = true },
+    { text = "Base Price Modifier^1^", header = true },
+  ],
+  [
     { text = "01–20" },
     { text = "_Nullifying_" },
     { text = "+3 bonus" },
@@ -689,6 +684,11 @@ body = [
     { text = "81–100" },
     { text = "_Spellstealing_" },
     { text = "+3 bonus" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "+4 or +5 Weapon Special Ability", header = true },
+    { text = "Base Price Modifier^1^", header = true },
   ],
   [
     { text = "01–40" },
@@ -790,16 +790,6 @@ head = [
   [
     { text = "d%", header = true },
     { text = "+1 Weapon Special Ability", header = true },
-    { text = "Base Price Modifier^1^", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+2 Weapon Special Ability", header = true },
-    { text = "Base Price Modifier^1^", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+3 Weapon Special Ability", header = true },
     { text = "Base Price Modifier^1^", header = true },
   ],
 ]
@@ -930,6 +920,11 @@ body = [
     { text = "+1 bonus" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "+2 Weapon Special Ability", header = true },
+    { text = "Base Price Modifier^1^", header = true },
+  ],
+  [
     { text = "01–10" },
     { text = "_Anarchic_^3^" },
     { text = "+2 bonus" },
@@ -1000,6 +995,11 @@ body = [
     { text = "+2 bonus" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "+3 Weapon Special Ability", header = true },
+    { text = "Base Price Modifier^1^", header = true },
+  ],
+  [
     { text = "01–25" },
     { text = "_Lucky, greater_^5^" },
     { text = "+3 bonus" },
@@ -1050,16 +1050,6 @@ head = [
   [
     { text = "d%", header = true },
     { text = "+1 Ammunition Special Ability", header = true },
-    { text = "Base Price Modifier^1^", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+2 Ammunition Special Ability", header = true },
-    { text = "Base Price Modifier^1^", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+4 Ammunition Special Ability", header = true },
     { text = "Base Price Modifier^1^", header = true },
   ],
 ]
@@ -1140,6 +1130,11 @@ body = [
     { text = "+1 bonus" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "+2 Ammunition Special Ability", header = true },
+    { text = "Base Price Modifier^1^", header = true },
+  ],
+  [
     { text = "01–10" },
     { text = "_Anarchic_" },
     { text = "+2 bonus" },
@@ -1193,6 +1188,11 @@ body = [
     { text = "91–100" },
     { text = "_Unholy_" },
     { text = "+2 bonus" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "+4 Ammunition Special Ability", header = true },
+    { text = "Base Price Modifier^1^", header = true },
   ],
   [
     { text = "01–66" },

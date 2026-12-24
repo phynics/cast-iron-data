@@ -30,6 +30,8 @@ The experimental gunsmith is obsessed with creating the ultimate firearm, and is
 risks to work the kinks out of her design. An experimental gunsmith has the following class
 features.
 
+The following racial archetype is available to [gnomes](ref/race/gnome).
+
 ## Experimental Firearm (Ex) {#experimental-firearm}
 
 At 1st level, an experimental gunsmith begins play with an experimental firearm. This acts as the

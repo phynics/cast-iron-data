@@ -32,31 +32,6 @@ head = [
     { text = "Lesser Minor Shoulders Item", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Shoulders Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Shoulders Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Shoulders Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Shoulders Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Shoulders Item", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -130,6 +105,11 @@ body = [
     { text = "3,500 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Minor Shoulders Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–26" },
     { text = "_Cloak of resistance +2_" },
     { text = "4,000 gp" },
@@ -163,6 +143,11 @@ body = [
     { text = "95–100" },
     { text = "_Hunter's cloak_" },
     { text = "7,500 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Shoulders Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–20" },
@@ -255,6 +240,11 @@ body = [
     { text = "17,200 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Medium Shoulders Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–12" },
     { text = "_Stole of justice_" },
     { text = "18,000 gp" },
@@ -295,6 +285,11 @@ body = [
     { text = "26,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Shoulders Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–40" },
     { text = "_Highwayman's cape_" },
     { text = "32,500 gp" },
@@ -308,6 +303,11 @@ body = [
     { text = "61–100" },
     { text = "_Charlatan's cape_" },
     { text = "45,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Shoulders Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–15" },

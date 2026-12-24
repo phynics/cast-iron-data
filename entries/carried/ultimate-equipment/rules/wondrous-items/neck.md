@@ -32,31 +32,6 @@ head = [
     { text = "Lesser Minor Neck Item", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Neck Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Neck Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Neck Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Neck Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Neck Item", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -115,6 +90,11 @@ body = [
     { text = "3,500 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Minor Neck Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–08" },
     { text = "_Amulet of elemental strife_" },
     { text = "4,000 gp" },
@@ -168,6 +148,11 @@ body = [
     { text = "90–100" },
     { text = "_Periapt of health_" },
     { text = "7,500 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Neck Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–08" },
@@ -285,6 +270,11 @@ body = [
     { text = "17,500 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Medium Neck Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–15" },
     { text = "_Amulet of natural armor +3_" },
     { text = "18,000 gp" },
@@ -330,6 +320,11 @@ body = [
     { text = "27,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Neck Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–18" },
     { text = "_Amulet of natural armor +4_" },
     { text = "32,000 gp" },
@@ -358,6 +353,11 @@ body = [
     { text = "83–100" },
     { text = "_Amulet of mighty fists +3_" },
     { text = "36,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Neck Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–35" },

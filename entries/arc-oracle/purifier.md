@@ -38,6 +38,8 @@ unwitting) servants for fiendish corruptors and their mortal minions. A purifier
 mind, body, and spirit from the bondage of sin and the taint of the unholy. A purifier gains the
 following class features.
 
+The following racial archetype is available to [aasimars](ref/race/aasimar).
+
 ## Recommended Mysteries {#recommended-mysteries}
 
 ancestor, battle, heavens, lore.

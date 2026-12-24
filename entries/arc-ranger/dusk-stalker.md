@@ -32,6 +32,8 @@ trades = [
 Hunters and guides through the Shadow Plane, dusk stalkers are rangers that thrive in shadow. Adept
 at hunting in dusk, darkness, and twilight, these rangers excel at manipulating shadows.
 
+The following racial archetype is available to [fetchlings](ref/race/fetchling).
+
 ## Class Skills {#class-skills}
 
 The dusk stalker adds Knowledge (planes) to his list of class skills and removes Knowledge (nature)

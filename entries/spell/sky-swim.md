@@ -59,6 +59,8 @@ Still air is treated as calm water, light or moderate wind is treated as rough w
 severe wind is treated as stormy water, and the target cannot swim through stronger winds. This
 spell does not grant the ability to breathe air to creatures that normally can't.
 
+> _This spell is associated with [Gozreh](ref/faith/gozreh)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

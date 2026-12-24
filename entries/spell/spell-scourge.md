@@ -53,6 +53,8 @@ harmless spells or effects, it must succeed at a Will save or all of those spell
 stripping the target of the benefit of those spells. If the target is not currently under the effect
 of least one harmless spell, the target is instead confused for 1d4 rounds.
 
+> _This spell is associated with [Nethys](ref/faith/nethys)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

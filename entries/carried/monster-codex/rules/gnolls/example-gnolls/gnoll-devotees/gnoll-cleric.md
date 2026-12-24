@@ -1,7 +1,7 @@
 +++
 id = "ref/carried/monster-codex/rules/gnolls/example-gnolls/gnoll-devotees/gnoll-cleric"
 kind = "creature"
-title = "Gnoll Cleric"
+title = "Chosen of Lamashtu"
 source_ids = ["monster-codex"]
 section = ["Rules", "Gnolls", "Example Gnolls", "Gnoll Devotees"]
 tags = ["humanoid", "gnoll", "medium"]
@@ -52,7 +52,7 @@ Cleric spells prepared: (CL 11th; concentration +14)\
 5th-_[breath of life](ref/spell/breath-of-life)_, _[righteous might](ref/spell/righteous-might)_ ^D^, _[slay living](ref/spell/slay-living)_ (DC 18)\
 4th-_[confusion](ref/spell/confusion)_ (DC 17), _[divine power](ref/spell/divine-power)_, _[freedom of movement](ref/spell/freedom-of-movement)_, _[unholy blight](ref/spell/unholy-blight)_ ^D^ (DC 17)\
 3rd-_[bestow curse](ref/spell/bestow-curse)_ (DC 16), _blindness_ (DC 16), _cure serious wounds, magic vestment_ ^D^, _[vision of hell](ref/spell/vision-of-hell)_ (DC 16), _[wind wall](ref/spell/wind-wall)_\
-2nd-_[aid](ref/spell/aid)_, _blinding ra y_ (DC 15), _[bull's strength](ref/spell/bulls-strength)_ ^D^, _[death knell](ref/spell/death-knell)_ (DC 15), _[hold person](ref/spell/hold-person)_ (DC 15), _[sound burst](ref/spell/sound-burst)_ (DC 15)\
+2nd-_[aid](ref/spell/aid)_, _[blinding ray](ref/spell/blinding-ray)_ (DC 15), _[bull's strength](ref/spell/bulls-strength)_ ^D^, _[death knell](ref/spell/death-knell)_ (DC 15), _[hold person](ref/spell/hold-person)_ (DC 15), _[sound burst](ref/spell/sound-burst)_ (DC 15)\
 1st-_[cause fear](ref/spell/cause-fear)_ (DC 14), _[enlarge person](ref/spell/enlarge-person)_ (DC 14), _[entropic shield](ref/spell/entropic-shield)_, _[forbid action](ref/spell/forbid-action)_ (DC 14), _[murderous command](ref/spell/murderous-command)_ (DC 14), _[protection from good](ref/spell/protection-from-good)_ ^D^\
 0 (at will)—_bleed_ (DC 13), _[detect magic](ref/spell/detect-magic)_, _[read magic](ref/spell/read-magic)_, _[stabilize](ref/spell/stabilize)_\
 **D** domain spell; **Domains** Evil, Strength

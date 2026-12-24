@@ -58,6 +58,8 @@ saves against fear effects, plus 1 temporary hit point per caster level (maximum
 a white or golden radiance equal to a torch for the spell's duration, though you can dismiss the
 glow effect as a free action.
 
+> _This spell is associated with [Iomedae](ref/faith/iomedae)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

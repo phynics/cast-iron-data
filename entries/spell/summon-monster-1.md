@@ -75,18 +75,16 @@ cannot support them. Creatures summoned using this spell cannot use spells or
 components (such as wish).
 
 When you use a summoning spell to summon a creature with an alignment or elemental subtype, it is a
-spell of that type. Creatures on Table 10-1 marked with an asterisk (\*) are summoned with a
-template that matches your alignment. If you are neutral, you may choose which template (if any) to
-apply to the creature. Those creatures always have an alignment that matches yours, regardless of
-their usual alignment. Summoning these creatures makes the summoning spell's type match your
-alignment.
+spell of that type. Creatures on Table 10-1 marked with an asterisk (\*) are summoned with the
+[celestial template](ref/template/celestial), if you are good, and the
+[fiendish template](ref/template/fiendish), if you are evil. If you are neutral, you may choose
+which template to apply to the creature. Creatures marked with an asterisk (\*) always have an
+alignment that matches yours, regardless of their usual alignment. Summoning these creatures makes
+the summoning spell's type match your alignment.
 
-|Alignment|Template|
-| --- | --- |
-|Good|[Celestial](ref/template/celestial)|
-|Evil|[Fiendish](ref/template/fiendish)|
-|Lawful|[Resolute](ref/template/resolute)|
-|Chaotic|[Entropic](ref/template/entropic)|
+> _Bestiary 2 (pp. 292-293): creatures with the [entropic](ref/template/entropic) or
+> [resolute](ref/template/resolute) template can also be summoned using spells such as summon
+> monster._
 
 #### Table 10-1
 
@@ -143,7 +141,6 @@ alignment.
 |4|Mephit (any)|Elemental|
 |4|Pteranodon (dinosaur)\*|-|
 |4|Rhinoceros\*|-|
-|5|Agrawgh|-|
 |5|Ankylosaurus (dinosaur)\*|-|
 |5|Babau (demon)|Chaotic, Evil|
 |5|Bearded devil|Evil, Lawful|
@@ -188,3 +185,6 @@ alignment.
 |9|Ice devil|Evil, Lawful|
 |9|Nalfeshnee (demon)|Chaotic, Evil|
 |9|Trumpet archon|Good, Lawful|
+
+> _Planes of Power (p. 52): an [agrawgh](ref/monster/agrawgh) can be summoned as an alternative
+> option for summon monster V._

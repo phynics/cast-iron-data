@@ -62,6 +62,8 @@ bonus to AC reaches 0, the armor is destroyed and the spell ends. Because the ic
 buoyant, the wearer gains a +2 circumstance bonus on Swim checks, except when swimming downward.
 Druids can wear ice armor without penalty.
 
+> _This spell is associated with [Gozreh](ref/faith/gozreh)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/aff-antislavery"
 kind = "rule"
-title = "Breakers of Chains"
+title = "Bellflower Network"
 source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aff_antislavery", path = "json/rules_subsystems01.json" },
@@ -14,21 +14,21 @@ page = "38"
 kind = "none"
 +++
 
-**Pathfinder Name:** Bellflower Network\
-**Scope:** regional\
+_Eradicators of Halfling Slavery_\
+**Scope:** regional (Avistan, Cheliax)\
 **Alignment:** CG\
+**Headquarters:** decentralized\
 **Values:** abolition of slavery, equality between the races, freedom to pursue lives of comfort,
 reintegration of escaped slaves into a safe and welcoming society\
-**Goals:** abolish slavery, disband organized slavery rings, emancipate slaves (particularly
-halfling slaves) from servitude, establish networks of underground routes to help slaves escape,
-remove slavers from positions of power\
-**Allies:** [Caydenites](ref/faith/cayden-cailean), [Vangard of Liberty](ref/rule/aff-vangard),
-[Dwarven Animists](ref/rule/aff-animists), [The Rebellion](ref/rule/aff-rebels), those who oppose
-slavery\
-**Enemies:** [Asmodeans](ref/faith/asmodeus), [Steel Knights](ref/rule/aff-lawknights) (most
-orders), slavers\
-**Rivals:** Steel Knights (most orders)\
-**Also See:** [Breakers of Chains (faction)](ref/rule/f-antislavery)
+**Goals:** abolish slavery in Cheliax, disband organized slavery rings, emancipate slaves
+(particularly halfling slaves) from servitude, establish networks of underground routes to help
+slaves escape, remove slavers from positions of power\
+**Allies:** [Caydenites](ref/faith/cayden-cailean), [Eagle Knights](ref/rule/aff-vangard),
+[Rivethun](ref/rule/aff-animists), [Silver Ravens](ref/rule/aff-rebels), those who oppose slavery\
+**Enemies:** [Asmodeans](ref/faith/asmodeus) (and to a lesser extent followers of other evil
+religions), [Hellknights](ref/rule/aff-lawknights) (most orders), House Thrune, slavers\
+**Rivals:** Hellknights (most orders)\
+**Also See:** [Bellflower Network (faction)](ref/rule/f-antislavery)
 
 ### Associated Concepts
 

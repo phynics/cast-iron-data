@@ -69,6 +69,8 @@ the duration of the spell. This bite attack deals 1d6 points of damage if the ta
 points of damage if the target is Small, or 1d8 points of damage if the creature is Large. The
 target may use this bite as a primary attack or a secondary attack.
 
+> _This spell is associated with [Rovagug](ref/faith/rovagug)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

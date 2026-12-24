@@ -61,6 +61,8 @@ competence bonus on Perform (sing) checks and a +2 competence bonus on Diplomacy
 minute, if you are subject to a charm effect that allows a saving throw, you may roll twice and take
 the more favorable result.
 
+> _This spell is associated with [Shelyn](ref/faith/shelyn)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

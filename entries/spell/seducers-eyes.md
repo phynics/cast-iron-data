@@ -58,6 +58,8 @@ You gain a bonus on Charisma-based skill checks equal to 1 + 1 for every 4 caste
 attractive. You do not gain this bonus against those you or your allies are attacking or
 threatening.
 
+> _This spell is associated with [Calistria](ref/faith/calistria)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

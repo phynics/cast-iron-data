@@ -14,8 +14,7 @@ page = "34"
 kind = "none"
 +++
 
-**Pathfinder Name:** Old Cults\
-**Goal:** Prepare the world for the coming of the Great Old Ones, and hasten their arrival\
+**Goal:** Welcome the Great Old Ones\
 **Alignment:** CE\
 **Good Class Choices:** Bard, Cleric, Sorcerer, Wizard\
 **Challenging Class Choices:** Druid, Monk, Paladin
@@ -88,7 +87,7 @@ bargain for their services.
 
 **20 TPA, 8 CPA:** Open a portal. At the character's request, this portal may act as a
 [teleportation circle](ref/spell/teleportation-circle) that sends him to an isolated, near-mythical,
-or lost magical location in the world (or even another planet), or as a _[gate](ref/spell/gate)_ to
-a nightmarish, otherworldly realm. The cultists' control over such things depends on stellar
+or lost magical location on Golarion (or even another planet), or as a _[gate](ref/spell/gate)_ to a
+nightmarish, otherworldly realm like Leng. The cultists' control over such things depends on stellar
 conjunctions and the accuracy of their source spells; safety or even a return trip are never
 guaranteed.

@@ -32,6 +32,8 @@ A reincarnated oracle draws her knowledge and power from the experiences of her 
 memories guide her through a spiritual ascension leading the way to her ultimate incarnation. A
 reincarnated oracle has the following class features.
 
+The following racial archetype is available to [samsarans](ref/race/samsaran).
+
 ## Recommended Mysteries {#recommended-mysteries}
 
 ancestor, lore, time.

@@ -63,6 +63,8 @@ normal for decreased speed.
 
 Multiple haze of dreams effects do not stack, nor does this spell's effect stack with slow.
 
+> _This spell is associated with [Desna](ref/faith/desna)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

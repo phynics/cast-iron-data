@@ -64,6 +64,8 @@ dreams. Force effects and abjuration spells that ward out creatures (such as
 dreamscryer (regardless of your creature type, alignment, or other specifics). If you dismiss the
 spell or the dreamscryer is dispelled or destroyed, you awaken.
 
+> _This spell is associated with [Desna](ref/faith/desna)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

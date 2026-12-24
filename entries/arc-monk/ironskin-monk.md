@@ -48,6 +48,8 @@ Through discipline and training, an ironskin monk hardens his body to withstand 
 
 Though slow on his feet, his calloused hands and feet can shatter stone and stagger foes.
 
+The following racial archetype is available to [hobgoblins](ref/race/hobgoblin).
+
 ## Iron Skin (Ex) {#iron-skin}
 
 At 1st level, an ironskin monk gains a +1 bonus to his natural armor. This bonus stacks with any

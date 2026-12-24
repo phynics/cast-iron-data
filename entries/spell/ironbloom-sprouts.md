@@ -53,6 +53,8 @@ transforms 2d4 mushrooms into magical ironbloom mushrooms rather than transformi
 into magical berries. Alternatively, you may create twice as many mushrooms, but each only has the
 nourishment ability of a goodberry and not the healing properties.
 
+> _This spell is associated with [Torag](ref/faith/torag)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

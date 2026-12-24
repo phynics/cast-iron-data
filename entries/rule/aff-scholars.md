@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/aff-scholars"
 kind = "rule"
-title = "Exploration Association"
+title = "Pathfinder Society"
 source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aff_scholars", path = "json/rules_subsystems01.json" },
@@ -14,19 +14,20 @@ page = "136"
 kind = "none"
 +++
 
-**Pathfinder Name:** Pathfinder Society\
+_Adventuring Scholars of Historical Lore_\
 **Scope:** global\
 **Alignment:** N\
+**Headquarters:** Absalom\
 **Values:** camaraderie, cooperation, proper documentation of important findings, self-promotion
 though publication, world travel\
-**Goals:** understand the world's past and present wonders by exploring important sites, recovering
+**Goals:** understand Golarion's past and present wonders by exploring important sites, recovering
 relics, chronicling what's found, and publishing findings\
 **Allies:** few steadfast allies; countless minor alliances maintained by a region's
-venture-captains and agents; [Inheritors of the Ancients](ref/rule/aff-i-tradition);
-[The Ancient School](ref/rule/aff-i-school)\
-**Enemies:** [Crimson Syndicate](ref/rule/aff-profiteers),
-[Cult of the Assassin](ref/rule/aff-assassins)\
-**Rivals:** Crimson Syndicate
+venture-captains and agents, such as those with the governments of Magnimar, Mendev, Nirmathas,
+Osirion, and Sargava; [Cyphermages](ref/rule/aff-i-tradition); [Magaambya](ref/rule/aff-i-school)\
+**Enemies:** [Aspis Consortium](ref/rule/aff-profiteers), Molthune, Razmiran,
+[Red Mantis](ref/rule/aff-assassins), Technic League\
+**Rivals:** Aspis Consortium
 
 ### Associated Concepts
 

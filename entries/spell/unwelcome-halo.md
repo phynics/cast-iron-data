@@ -59,6 +59,8 @@ If unwelcome halo is brought into an area of magical darkness (or vice versa), t
 spells are temporarily negated, so that the otherwise prevailing light conditions exist within the
 overlapping fields of effect.
 
+> _This spell is associated with [Sarenrae](ref/faith/sarenrae)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

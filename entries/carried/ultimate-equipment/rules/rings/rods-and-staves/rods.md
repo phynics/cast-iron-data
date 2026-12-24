@@ -51,21 +51,6 @@ head = [
     { text = "Lesser Medium Rod", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Rod", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Rod", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Rod", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -117,6 +102,11 @@ body = [
     { text = "87–100" },
     { text = "_Rod of cancellation_" },
     { text = "11,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Medium Rod", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–03" },
@@ -199,6 +189,11 @@ body = [
     { text = "19,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Rod", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–04" },
     { text = "_Suzerain scepter_" },
     { text = "20,000 gp" },
@@ -267,6 +262,11 @@ body = [
     { text = "95–100" },
     { text = "_Rod of steadfast resolve_" },
     { text = "38,305 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Rod", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–08" },

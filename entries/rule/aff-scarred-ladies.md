@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/aff-scarred-ladies"
 kind = "rule"
-title = "The Scarred Ladies"
+title = "Gray Maidens"
 source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aff_scarred_ladies", path = "json/rules_subsystems01.json" },
@@ -14,18 +14,18 @@ page = "78"
 kind = "none"
 +++
 
-**Pathfinder Name:** Gray Maidens (Erinyes Company and Scarlet Rose)\
-**Subgroups:** The Sisterhood and The Rebloomers\
-**Scope:** regional\
-**Alignment:** LE (Sisterhood) or NG (Rebloomers)\
-**Values:** preservation of a dead evil queen's ideals, service to her new nation (Sisterhood); the
-aid, rehabilitation, and protection of each other and allies (Rebloomers)\
-**Goals:** expand their own power, reclaim rule of old nation (Sisterhood); oppose tyranny, recover
-from the queen's evil (Rebloomers)\
-**Allies:** nobles in their new nation, followers of the Queens of the Night pantheon (Sisterhood);
-[Shelynites](ref/faith/shelyn), [The Rebellion](ref/rule/aff-rebels) (Rebloomers)\
-**Enemies:** rival Scarred Ladies, The Rebellion (Sisterhood); rival Scarred Ladies (Rebloomers)\
-**Rivals:** rival Scarred Ladies factions
+_Remnants of a Tyrant's Reign_\
+**Scope:** regional (western Avistan)\
+**Alignment:** LE (Erinyes Company) or NG (Scarlet Rose)\
+**Headquarters:** Egorian (Cheliax, Erinyes Company); Korvosa (Varisia, Scarlet Rose)\
+**Values:** preservation of Queen Ileosa's ideals, service to the nation of Cheliax (Erinyes
+Company); the aid, rehabilitation, and protection of each other and allies (Scarlet Rose)\
+**Goals:** expand their own power, reclaim rule of Korvosa (Erinyes Company); oppose tyranny,
+recover from Ileosa's evil (Scarlet Rose)\
+**Allies:** House Thrune, followers of the Queens of the Night (Erinyes Company);
+[Shelynites](ref/faith/shelyn), [Silver Ravens](ref/rule/aff-rebels) (Scarlet Rose)\
+**Enemies:** rival Gray Maidens, Silver Ravens (Erinyes Company); rival Gray Maidens (Scarlet Rose)\
+**Rivals:** rival Gray Maiden factions
 
 ### Associated Concepts
 

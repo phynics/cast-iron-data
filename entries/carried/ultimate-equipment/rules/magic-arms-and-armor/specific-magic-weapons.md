@@ -29,31 +29,6 @@ head = [
     { text = "Lesser Minor Specific Weapons", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Specific Weapons", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Specific Weapons", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Specific Weapons", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Specific Weapons", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Specific Weapons", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -137,6 +112,11 @@ body = [
     { text = "2,282 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Minor Specific Weapons", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–20" },
     { text = "Adamantine dagger" },
     { text = "3,002 gp" },
@@ -165,6 +145,11 @@ body = [
     { text = "81–100" },
     { text = "_Shatterspike_" },
     { text = "4,315 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Specific Weapons", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–03" },
@@ -257,6 +242,11 @@ body = [
     { text = "12,780 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Medium Specific Weapons", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–07" },
     { text = "_Dragoncatch guisarme_" },
     { text = "13,308 gp" },
@@ -337,6 +327,11 @@ body = [
     { text = "22,315 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Specific Weapons", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–12" },
     { text = "_Nine lives stealer_" },
     { text = "23,057 gp" },
@@ -370,6 +365,11 @@ body = [
     { text = "86–100" },
     { text = "_Cutthroat's apprentice_" },
     { text = "33,910 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Specific Weapons", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–02" },

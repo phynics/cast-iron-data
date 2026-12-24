@@ -32,31 +32,6 @@ head = [
     { text = "Lesser Minor Wrists Item", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Wrists Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Wrists Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Wrists Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Wrists Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Wrists Item", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -93,6 +68,11 @@ body = [
     { text = "97–100" },
     { text = "_Shackles of compliance_" },
     { text = "3,280 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Minor Wrists Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–27" },
@@ -143,6 +123,11 @@ body = [
     { text = "100" },
     { text = "_Bracers of the glib entertainer_" },
     { text = "7,900 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Wrists Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–04" },
@@ -220,6 +205,11 @@ body = [
     { text = "16,200 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Medium Wrists Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–10" },
     { text = "_Vambraces of the genie (djinni)_" },
     { text = "18,900 gp" },
@@ -255,6 +245,11 @@ body = [
     { text = "25,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Wrists Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–30" },
     { text = "_Dimensional shackles_" },
     { text = "28,000 gp" },
@@ -268,6 +263,11 @@ body = [
     { text = "46–100" },
     { text = "_Bracers of armor +6_" },
     { text = "36,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Wrists Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–60" },

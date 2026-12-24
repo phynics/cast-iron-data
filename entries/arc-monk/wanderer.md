@@ -41,6 +41,8 @@ Some monks wander the world in humility to learn and to share wisdom and philoso
 teachers with those they meet, often aiding those who are in need. A wanderer has the following
 class features.
 
+The following racial archetype is available to [humans](ref/race/human).
+
 ## Class Skills {#class-skills}
 
 The wanderer adds Diplomacy, Knowledge (geography), Knowledge (local), Linguistics, and Survival to

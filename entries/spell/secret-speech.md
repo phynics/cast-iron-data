@@ -66,6 +66,8 @@ For example, at a fancy noble's wedding, a jealous former suitor casts this spel
 making a speech. Everyone hears his glowing words of praise, but only his allies hear his secret
 message instructing them to attack the groom.
 
+> _This spell is associated with [Calistria](ref/faith/calistria)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

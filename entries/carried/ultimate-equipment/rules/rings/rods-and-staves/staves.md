@@ -72,21 +72,6 @@ head = [
     { text = "Lesser Medium Staff", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Staff", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Staff", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Staff", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -128,6 +113,11 @@ body = [
     { text = "85–100" },
     { text = "_Staff of charming_" },
     { text = "17,600 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Medium Staff", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–11" },
@@ -178,6 +168,11 @@ body = [
     { text = "93–100" },
     { text = "_Staff of Journeys_" },
     { text = "27,200 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Major Staff", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–04" },
@@ -308,6 +303,11 @@ body = [
     { text = "98–100" },
     { text = "_Staff of revelations_" },
     { text = "51,008 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Staff", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–04" },

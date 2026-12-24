@@ -31,31 +31,6 @@ head = [
     { text = "Lesser Minor Body Item", header = true },
     { text = "Price", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Body Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Body Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Body Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Body Item", header = true },
-    { text = "Price", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Body Item", header = true },
-    { text = "Price", header = true },
-  ],
 ]
 body = [
   [
@@ -89,6 +64,11 @@ body = [
     { text = "3,750 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Minor Body Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–15" },
     { text = "_Cassock of the clergy_" },
     { text = "4,600 gp" },
@@ -117,6 +97,11 @@ body = [
     { text = "76–100" },
     { text = "_Robe of useful items_" },
     { text = "7,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Body Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–15" },
@@ -154,6 +139,11 @@ body = [
     { text = "16,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Medium Body Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–25" },
     { text = "_Xorn robe_" },
     { text = "20,000 gp" },
@@ -174,6 +164,11 @@ body = [
     { text = "27,000 gp" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Body Item", header = true },
+    { text = "Price", header = true },
+  ],
+  [
     { text = "01–40" },
     { text = "_Gunman's duster_" },
     { text = "36,000 gp" },
@@ -187,6 +182,11 @@ body = [
     { text = "81–100" },
     { text = "_Smuggler's collapsible robe_" },
     { text = "48,000 gp" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Body Item", header = true },
+    { text = "Price", header = true },
   ],
   [
     { text = "01–10" },

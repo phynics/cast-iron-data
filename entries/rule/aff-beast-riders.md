@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/aff-beast-riders"
 kind = "rule"
-title = "Beast-Riding Barbarian Tribes"
+title = "Mammoth Lords"
 source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aff_beast_riders", path = "json/rules_subsystems01.json" },
@@ -14,16 +14,17 @@ page = "126"
 kind = "none"
 +++
 
-**Pathfinder Name:** Mammoth Lords\
-**Scope:** regional\
+_Beast-Riding Barbarian Tribes_\
+**Scope:** regional (Realm of the Mammoth Lords)\
 **Alignment:** N\
+**Headquarters:** Realm of the Mammoth Lords (no formal headquarters)\
 **Values:** family; tribal pride, tradition, and unity; worship of ancestors and natural spirits\
 **Goals:** develop, grow, and protect individual tribes and followings; preserve tribal traditions
 and culture in the face of the constant encroachment of modern civilization\
 **Allies:** enthralled giants, megafauna, primeval spirits, tribes and followings native to their
 lands\
-**Enemies:** aggressive colonists, orcs, demons, giants, overcivilized foreigners who scoff at them
-for being primitive or behind the times\
+**Enemies:** aggressive colonists, Belkzen orcs, demons from the Worldwound, giants, overcivilized
+foreigners who scoff at Mammoth Lords for being primitive or behind the times\
 **Rivals:** none
 
 ### Associated Concepts

@@ -26,61 +26,6 @@ head = [
     { text = "Cost", header = true },
     { text = "Weight", header = true },
   ],
-  [
-    { text = "_**Special Substances and Items**_", header = true, colspan = 3 },
-  ],
-  [
-    { text = "Item", header = true },
-    { text = "Cost", header = true },
-    { text = "Weight", header = true },
-  ],
-  [
-    { text = "**_Tools and Skill Kits_**", header = true, colspan = 3 },
-  ],
-  [
-    { text = "Item", header = true },
-    { text = "Cost", header = true },
-    { text = "Weight", header = true },
-  ],
-  [
-    { text = "**_Clothing_**", header = true, colspan = 3 },
-  ],
-  [
-    { text = "Item", header = true },
-    { text = "Cost", header = true },
-    { text = "Weight", header = true },
-  ],
-  [
-    { text = "_**Food, Drink, and Lodging**_", header = true, colspan = 3 },
-  ],
-  [
-    { text = "Item", header = true },
-    { text = "Cost", header = true },
-    { text = "Weight", header = true },
-  ],
-  [
-    { text = "_**Mounts and Related Gear**_", header = true, colspan = 3 },
-  ],
-  [
-    { text = "Item", header = true },
-    { text = "Cost", header = true },
-    { text = "Weight", header = true },
-  ],
-  [
-    { text = "_**Transport**_", header = true, colspan = 3 },
-  ],
-  [
-    { text = "Item", header = true },
-    { text = "Cost", header = true },
-    { text = "Weight", header = true },
-  ],
-  [
-    { text = "_**Spellcasting and Services**_", header = true, colspan = 3 },
-  ],
-  [
-    { text = "Service", header = true },
-    { text = "Cost", header = true, colspan = 2 },
-  ],
 ]
 body = [
   [
@@ -427,6 +372,14 @@ body = [
     { text = "1 lb." },
   ],
   [
+    { text = "_**Special Substances and Items**_", header = true, colspan = 3 },
+  ],
+  [
+    { text = "Item", header = true },
+    { text = "Cost", header = true },
+    { text = "Weight", header = true },
+  ],
+  [
     { text = "Acid (flask)" },
     { text = "10 gp" },
     { text = "1 lb." },
@@ -475,6 +428,14 @@ body = [
     { text = "Tindertwig" },
     { text = "1 gp" },
     { text = "—" },
+  ],
+  [
+    { text = "**_Tools and Skill Kits_**", header = true, colspan = 3 },
+  ],
+  [
+    { text = "Item", header = true },
+    { text = "Cost", header = true },
+    { text = "Weight", header = true },
   ],
   [
     { text = "Alchemist's lab" },
@@ -567,6 +528,14 @@ body = [
     { text = "1 lb." },
   ],
   [
+    { text = "**_Clothing_**", header = true, colspan = 3 },
+  ],
+  [
+    { text = "Item", header = true },
+    { text = "Cost", header = true },
+    { text = "Weight", header = true },
+  ],
+  [
     { text = "Artisan's outfit" },
     { text = "1 gp" },
     { text = "4 lbs.^1^" },
@@ -625,6 +594,14 @@ body = [
     { text = "Traveler's outfit" },
     { text = "1 gp" },
     { text = "5 lbs.^1^" },
+  ],
+  [
+    { text = "_**Food, Drink, and Lodging**_", header = true, colspan = 3 },
+  ],
+  [
+    { text = "Item", header = true },
+    { text = "Cost", header = true },
+    { text = "Weight", header = true },
   ],
   [
     { text = "Ale", colspan = 3 },
@@ -707,6 +684,14 @@ body = [
     { text = "Fine (bottle)" },
     { text = "10 gp" },
     { text = "1-1/2 lbs." },
+  ],
+  [
+    { text = "_**Mounts and Related Gear**_", header = true, colspan = 3 },
+  ],
+  [
+    { text = "Item", header = true },
+    { text = "Cost", header = true },
+    { text = "Weight", header = true },
   ],
   [
     { text = "Barding", colspan = 3 },
@@ -826,6 +811,14 @@ body = [
     { text = "—" },
   ],
   [
+    { text = "_**Transport**_", header = true, colspan = 3 },
+  ],
+  [
+    { text = "Item", header = true },
+    { text = "Cost", header = true },
+    { text = "Weight", header = true },
+  ],
+  [
     { text = "Carriage" },
     { text = "100 gp" },
     { text = "600 lbs." },
@@ -879,6 +872,13 @@ body = [
     { text = "Warship" },
     { text = "25,000 gp" },
     { text = "—" },
+  ],
+  [
+    { text = "_**Spellcasting and Services**_", header = true, colspan = 3 },
+  ],
+  [
+    { text = "Service", header = true },
+    { text = "Cost", header = true, colspan = 2 },
   ],
   [
     { text = "Coach cab" },

@@ -67,6 +67,8 @@ affects a creature only until the specified condition has been triggered; once a
 triggered and the target's memory altered, that condition no longer triggers this spell unless the
 victim is subject to another casting of false alibi that specifies the same trigger.
 
+> _This spell is associated with [Norgorber](ref/faith/norgorber)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

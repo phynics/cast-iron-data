@@ -135,26 +135,6 @@ head = [
     { text = "d%", header = true },
     { text = "Lesser Minor Armor or Shield", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Minor Armor of Shield", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Medium Armor or Shield", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Medium Armor or Shield", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Lesser Major Armor or Shield", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "Greater Major Armor or Shield", header = true },
-  ],
 ]
 body = [
   [
@@ -164,6 +144,10 @@ body = [
   [
     { text = "81–100" },
     { text = "Lesser minor specific armor or shield" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Minor Armor of Shield", header = true },
   ],
   [
     { text = "01–26" },
@@ -180,6 +164,10 @@ body = [
   [
     { text = "81–100" },
     { text = "Greater minor specific armor or shield" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Lesser Medium Armor or Shield", header = true },
   ],
   [
     { text = "01–10" },
@@ -214,6 +202,10 @@ body = [
     { text = "Lesser medium specific armor or shield" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Greater Medium Armor or Shield", header = true },
+  ],
+  [
     { text = "01–10" },
     { text = "+2 armor or shield" },
   ],
@@ -246,6 +238,10 @@ body = [
     { text = "Greater medium specific armor or shield" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "Lesser Major Armor or Shield", header = true },
+  ],
+  [
     { text = "01–10" },
     { text = "+3 armor or shield" },
   ],
@@ -276,6 +272,10 @@ body = [
   [
     { text = "81–100" },
     { text = "Lesser major specific armor or shield" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "Greater Major Armor or Shield", header = true },
   ],
   [
     { text = "01–10" },
@@ -345,26 +345,6 @@ head = [
   [
     { text = "d%", header = true },
     { text = "+1 Armor Special Ability", header = true },
-    { text = "Base Price\\*", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+2 Armor Special Ability", header = true },
-    { text = "Base Price\\*", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+3 Armor Special Ability", header = true },
-    { text = "Base Price\\*", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+4 Armor Special Ability", header = true },
-    { text = "Base Price\\*", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+5 Armor Special Ability", header = true },
     { text = "Base Price\\*", header = true },
   ],
 ]
@@ -455,6 +435,11 @@ body = [
     { text = "+1 bonus" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "+2 Armor Special Ability", header = true },
+    { text = "Base Price\\*", header = true },
+  ],
+  [
     { text = "01–12" },
     { text = "_Glamered_" },
     { text = "+2,700 gp" },
@@ -493,6 +478,11 @@ body = [
     { text = "89–100" },
     { text = "_Spell resistance (13)_" },
     { text = "+2 bonus" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "+3 Armor Special Ability", header = true },
+    { text = "Base Price\\*", header = true },
   ],
   [
     { text = "01–08" },
@@ -550,6 +540,11 @@ body = [
     { text = "+3 bonus" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "+4 Armor Special Ability", header = true },
+    { text = "Base Price\\*", header = true },
+  ],
+  [
     { text = "01–16" },
     { text = "_Harmonizing_" },
     { text = "+15,000 gp" },
@@ -578,6 +573,11 @@ body = [
     { text = "84–100" },
     { text = "_Spell resistance (17)_" },
     { text = "+4 bonus" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "+5 Armor Special Ability", header = true },
+    { text = "Base Price\\*", header = true },
   ],
   [
     { text = "01–08" },
@@ -662,26 +662,6 @@ head = [
     { text = "+1 Shield Special Ability", header = true },
     { text = "Base Price\\*", header = true },
   ],
-  [
-    { text = "d%", header = true },
-    { text = "+2 Shield Special Ability", header = true },
-    { text = "Base Price\\*", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+3 Shield Special Ability", header = true },
-    { text = "Base Price\\*", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+4 Shield Special Ability", header = true },
-    { text = "Base Price\\*", header = true },
-  ],
-  [
-    { text = "d%", header = true },
-    { text = "+5 Shield Special Ability", header = true },
-    { text = "Base Price\\*", header = true },
-  ],
 ]
 body = [
   [
@@ -740,6 +720,11 @@ body = [
     { text = "+1 bonus" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "+2 Shield Special Ability", header = true },
+    { text = "Base Price\\*", header = true },
+  ],
+  [
     { text = "01–15" },
     { text = "_Rallying_" },
     { text = "+5,000 gp" },
@@ -768,6 +753,11 @@ body = [
     { text = "83–100" },
     { text = "_Spell resistance (13)_" },
     { text = "+2 bonus" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "+3 Shield Special Ability", header = true },
+    { text = "Base Price\\*", header = true },
   ],
   [
     { text = "01–15" },
@@ -800,6 +790,11 @@ body = [
     { text = "+3 bonus" },
   ],
   [
+    { text = "d%", header = true },
+    { text = "+4 Shield Special Ability", header = true },
+    { text = "Base Price\\*", header = true },
+  ],
+  [
     { text = "01–50" },
     { text = "_Energy resistance_" },
     { text = "+18,000 gp" },
@@ -808,6 +803,11 @@ body = [
     { text = "51–100" },
     { text = "_Spell resistance (17)_" },
     { text = "+4 bonus" },
+  ],
+  [
+    { text = "d%", header = true },
+    { text = "+5 Shield Special Ability", header = true },
+    { text = "Base Price\\*", header = true },
   ],
   [
     { text = "1–11" },
