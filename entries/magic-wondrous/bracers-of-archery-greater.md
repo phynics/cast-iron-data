@@ -19,12 +19,12 @@ category = "Wondrous Items"
 price = "25,000 gp"
 weight = "1 lb."
 slot = "wrists"
-aura = "faint (lesser) or moderate (greater) transmutation"
+aura = "moderate transmutation"
 caster_level = "8th"
 +++
 
 ::: statblock
-Aura: faint (lesser) or moderate (greater) transmutation
+Aura: moderate transmutation
 CL: 8th
 Slot: wrists
 Price: 25,000 gp

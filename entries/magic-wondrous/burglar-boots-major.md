@@ -16,14 +16,14 @@ category = "Wondrous Items"
 price = "46,000 gp"
 weight = "1/2 lb."
 slot = "feet"
-aura = "faint (minor) or moderate (major) divination"
+aura = "moderate divination"
 caster_level = "10th"
 +++
 
 ## Burglar Boots
 
 ::: statblock
-Aura: faint (minor) or moderate (major) divination
+Aura: moderate divination
 CL: 10th
 Slot: feet
 Price: 46,000 gp

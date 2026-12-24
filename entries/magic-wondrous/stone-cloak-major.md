@@ -16,14 +16,14 @@ category = "Wondrous Items"
 price = "20,000 gp"
 weight = "1 lb."
 slot = "shoulders"
-aura = "faint (minor) or moderate (major) abjuration"
+aura = "moderate abjuration"
 caster_level = "8th"
 +++
 
 ## Stone Cloak
 
 ::: statblock
-Aura: faint (minor) or moderate (major) abjuration
+Aura: moderate abjuration
 CL: 8th
 Slot: shoulders
 Price: 20,000 gp

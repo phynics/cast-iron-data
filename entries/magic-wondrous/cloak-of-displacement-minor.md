@@ -19,14 +19,14 @@ category = "Wondrous Items"
 price = "24,000 gp"
 weight = "1 lb."
 slot = "shoulders"
-aura = "faint (minor) or moderate (major) illusion"
+aura = "faint illusion"
 caster_level = "3rd"
 +++
 
 ## Cloak of Displacement
 
 ::: statblock
-Aura: faint (minor) or moderate (major) illusion
+Aura: faint illusion
 CL: 3rd
 Slot: shoulders
 Price: 24,000 gp

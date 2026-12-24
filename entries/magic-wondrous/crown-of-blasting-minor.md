@@ -19,14 +19,14 @@ category = "Wondrous Items"
 price = "6,480 gp"
 weight = "1 lb."
 slot = "head"
-aura = "moderate (minor) or strong (major) evocation"
+aura = "moderate evocation"
 caster_level = "6th"
 +++
 
 ## Crown of Blasting
 
 ::: statblock
-Aura: moderate (minor) or strong (major) evocation
+Aura: moderate evocation
 CL: 6th
 Slot: head
 Price: 6,480 gp

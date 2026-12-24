@@ -14,14 +14,14 @@ page = "19"
 kind = "item"
 category = "Miscellaneous Equipment"
 price = "12 gp"
-weight = "2 oz. (common), 4 oz. (Nex gecko)"
+weight = "4 oz."
 +++
 
 ## Lizard
 
 ::: statblock
 Price: 12 gp
-Weight: 2 oz. (common), 4 oz. (Nex gecko)
+Weight: 4 oz.
 :::
 
 These Tiny cold-blooded animals can be found in all warm regions and are often quite colorful. They

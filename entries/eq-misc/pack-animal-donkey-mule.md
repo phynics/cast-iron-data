@@ -13,15 +13,15 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "8 gp Pack animal"
-weight = "600 lbs. Pack animal (donkey/mule), 1 ton Pack animal (ox), 2 tons Pack animal (yak)"
+price = "8 gp"
+weight = "600 lbs."
 +++
 
 ## Pack Animal
 
 ::: statblock
-Price: 8 gp Pack animal
-Weight: 600 lbs. Pack animal (donkey/mule), 1 ton Pack animal (ox), 2 tons Pack animal (yak)
+Price: 8 gp
+Weight: 600 lbs.
 :::
 
 Working animals are universal, but the animal type varies according to local availability. Elephants

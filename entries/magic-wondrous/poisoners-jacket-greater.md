@@ -14,7 +14,7 @@ page = "221, 222"
 kind = "item"
 category = "Wondrous Items"
 price = "58,000 gp"
-weight = "3 lbs. (lesser) 4 lbs. (greater)"
+weight = "4 lbs."
 slot = "chest"
 aura = "strong conjuration and necromancy"
 caster_level = "15th"
@@ -27,7 +27,7 @@ Aura: strong conjuration and necromancy
 CL: 15th
 Slot: chest
 Price: 58,000 gp
-Weight: 3 lbs. (lesser) 4 lbs. (greater)
+Weight: 4 lbs.
 :::
 
 **Lesser:** Three times per day, the wearer of this dark jacket can create a vial containing one

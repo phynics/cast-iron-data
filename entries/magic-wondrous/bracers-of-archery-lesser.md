@@ -19,14 +19,14 @@ category = "Wondrous Items"
 price = "5,000 gp"
 weight = "1 lb."
 slot = "wrists"
-aura = "faint (lesser) or moderate (greater) transmutation"
+aura = "faint transmutation"
 caster_level = "4th"
 +++
 
 ## Bracers of Archery (Greater)
 
 ::: statblock
-Aura: faint (lesser) or moderate (greater) transmutation
+Aura: faint transmutation
 CL: 4th
 Slot: wrists
 Price: 5,000 gp
