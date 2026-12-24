@@ -16,7 +16,7 @@ kind = "feat"
 feat_types = ["Combat"]
 prerequisites = "Dodge, Mobility, Spring Attack, base attack bonus +13."
 prerequisite_feats = ["ref/feat/dodge", "ref/feat/mobility", "ref/feat/spring-attack"]
-benefit = "You can move up to half your speed instead of taking a 5-foot step when taking a full-round action to perform a coup de grace. Performing a *coup de grace* does not provoke attacks of opportunity."
+benefit = "You can move up to half your speed instead of taking a 5-foot step when taking a full-round action to perform a coup de grace. Performing a *coup de grace* does not provoke attacks of opportunity. You can use this feat only when wielding a light or one-handed weapon."
 +++
 
 With swift feet and deadly intent, you finish off your target before anyone sees your blade.\
