@@ -20,6 +20,7 @@ page = "17"
 kind = "item"
 category = "Weapons"
 weight = "-"
+weapon_kind = "sling"
 +++
 
 A sling is little more than a leather cup attached to a pair of strings. Your Strength modifier

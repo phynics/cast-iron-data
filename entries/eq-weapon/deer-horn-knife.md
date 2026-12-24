@@ -14,6 +14,7 @@ page = "19"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "thrown"
 +++
 
 This flat, metal weapon consists of two joined crescent-shaped blades overlapping to form a hollow

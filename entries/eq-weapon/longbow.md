@@ -20,6 +20,7 @@ page = "19"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "bow"
 +++
 
 At almost 5 feet in height, a longbow is made up of one solid piece of carefully curved wood. You

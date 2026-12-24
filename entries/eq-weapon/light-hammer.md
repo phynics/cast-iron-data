@@ -17,6 +17,7 @@ page = "142"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "thrown"
 +++
 
 A lighter version of a [warhammer](ref/eq-weapon/warhammer), this weapon usually has a sleek metal

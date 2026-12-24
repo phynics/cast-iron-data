@@ -14,6 +14,7 @@ page = "9"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "thrown"
 +++
 
 Also known as a shrillshaft javelin, this single-use javelin bears a

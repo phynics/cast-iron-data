@@ -20,6 +20,7 @@ page = "6"
 kind = "item"
 category = "Weapons"
 weight = "16 lbs."
+weapon_kind = "thrown"
 +++
 
 A harpoon is a barbed spear with an attached rope 50 feet or less in length. Most harpoons have

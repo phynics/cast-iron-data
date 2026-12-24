@@ -14,6 +14,7 @@ page = "19"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "thrown"
 +++
 
 Pirates often carry long brass knives for working aboard a ship. Though brass doesn't hold as sharp

@@ -14,6 +14,7 @@ page = "5"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "thrown"
 +++
 
 This knife has a springloaded blade hidden inside the handle. It can be designed to look like

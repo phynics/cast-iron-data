@@ -14,6 +14,7 @@ page = "18"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "projectile"
 +++
 
 A spear-sling consists of a hollow tube with a loop of elastic material, such as rubber or sinew,

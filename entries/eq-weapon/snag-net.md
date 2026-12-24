@@ -20,6 +20,7 @@ page = "21"
 kind = "item"
 category = "Weapons"
 weight = "10 lbs."
+weapon_kind = "thrown"
 +++
 
 This short, wide net is covered in barbed loops and slipknots. It works like a typical

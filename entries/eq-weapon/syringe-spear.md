@@ -14,6 +14,7 @@ page = "5"
 kind = "item"
 category = "Weapons"
 weight = "6 lbs."
+weapon_kind = "thrown"
 +++
 
 The blade of this weapon, which is also called an injection spear, contains a thin tube or bore that

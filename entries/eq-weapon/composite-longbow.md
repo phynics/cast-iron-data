@@ -20,6 +20,7 @@ page = "19"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "composite-bow"
 +++
 
 You need at least two hands to use a bow, regardless of its size. You can use a composite longbow

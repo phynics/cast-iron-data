@@ -14,6 +14,7 @@ page = "46"
 kind = "item"
 category = "Weapons"
 weight = "24 lbs."
+weapon_kind = "crossbow"
 +++
 
 This Large [masterwork](ref/rule/masterwork-weapons)

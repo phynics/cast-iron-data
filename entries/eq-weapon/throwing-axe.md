@@ -17,6 +17,7 @@ page = "142"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "thrown"
 +++
 
 This one-handed axe is small and perfectly balanced for throwing, and can be used as a melee weapon.

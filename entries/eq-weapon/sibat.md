@@ -20,6 +20,7 @@ page = "18"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "thrown"
 +++
 
 This weapon is similar to a [shortspear](ref/eq-weapon/shortspear) with a flexible rattan or bamboo

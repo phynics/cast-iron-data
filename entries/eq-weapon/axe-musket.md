@@ -17,6 +17,7 @@ page = "137"
 kind = "item"
 category = "Weapons"
 weight = "6 lbs."
+weapon_kind = "firearm"
 +++
 
 This short musket features an axe blade at the end of its barrel. It can be used as both a
@@ -39,4 +40,5 @@ Misfire: 1-2 (5 ft.)
 Capacity: 1
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

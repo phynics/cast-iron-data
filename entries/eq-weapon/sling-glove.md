@@ -17,6 +17,7 @@ page = "23"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "thrown"
 +++
 
 This curved, scooped-shaped, 2-foot-long wicker basket attaches to your wrist, allowing you to throw

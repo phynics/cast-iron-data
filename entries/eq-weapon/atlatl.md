@@ -17,6 +17,7 @@ page = "19"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "thrown"
 +++
 
 This Stone Age weapon is a thin piece of wood or antler used as a lever to hurl a specially fitted

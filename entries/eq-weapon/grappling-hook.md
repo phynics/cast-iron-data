@@ -17,6 +17,7 @@ page = "6"
 kind = "item"
 category = "Weapons"
 weight = "14 lbs."
+weapon_kind = "thrown"
 +++
 
 A grappling hook is usually thought of as a climbing instrument, but is also used to grapple enemy

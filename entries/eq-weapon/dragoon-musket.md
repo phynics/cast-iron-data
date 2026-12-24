@@ -14,6 +14,7 @@ page = "57"
 kind = "item"
 category = "Weapons"
 weight = "12 lbs."
+weapon_kind = "firearm"
 +++
 
 This long-barreled musket shoots more precisely than other muskets but is slightly less damaging on
@@ -32,4 +33,5 @@ Misfire: 1-2 (5 ft.)
 Capacity: 3
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

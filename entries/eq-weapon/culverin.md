@@ -17,6 +17,7 @@ page = "137"
 kind = "item"
 category = "Weapons"
 weight = "40 lbs."
+weapon_kind = "firearm"
 +++
 
 The culverin, also known as a hand bombard, consists of a simple smoothbore tube, sealed at one end
@@ -41,4 +42,5 @@ Misfire: 1 (10 ft.)
 Capacity: 1
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

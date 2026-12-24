@@ -17,6 +17,7 @@ page = "137"
 kind = "item"
 category = "Weapons"
 weight = "9 lbs."
+weapon_kind = "firearm"
 +++
 
 This long-barreled firearm has a much greater range than a [pistol](ref/eq-weapon/pistol). A musket
@@ -37,4 +38,5 @@ Misfire: 1-2 (5 ft.)
 Capacity: 1
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

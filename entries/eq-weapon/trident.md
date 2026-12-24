@@ -17,6 +17,7 @@ page = "142"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "thrown"
 +++
 
 A trident has three metal prongs at end of a 4-foot-long shaft. This weapon can be thrown.

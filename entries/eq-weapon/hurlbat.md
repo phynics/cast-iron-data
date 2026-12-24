@@ -14,6 +14,7 @@ page = "18"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "thrown"
 +++
 
 A hurlbat is a [throwing axe](ref/eq-weapon/throwing-axe) made from a single piece of flat metal.

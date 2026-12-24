@@ -14,6 +14,7 @@ page = "57"
 kind = "item"
 category = "Weapons"
 weight = "5 lbs."
+weapon_kind = "firearm"
 +++
 
 Like the [dragoon musket](ref/eq-weapon/dragoon-musket), this long-barreled pistol is more precise
@@ -33,4 +34,5 @@ Misfire: 1 (5 ft.)
 Capacity: 3
 Category: One-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

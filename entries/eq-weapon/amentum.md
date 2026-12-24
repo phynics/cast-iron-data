@@ -20,6 +20,7 @@ page = "19"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "thrown"
 +++
 
 An amentum is a long leather thong that attaches to a standard [javelin](ref/eq-weapon/javelin).

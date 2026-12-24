@@ -17,6 +17,7 @@ page = "139"
 kind = "item"
 category = "Weapons"
 weight = "12 lbs."
+weapon_kind = "firearm"
 +++
 
 This improvement on the [musket](ref/eq-weapon/musket) features a grooved barrel that imparts a
@@ -39,4 +40,5 @@ Misfire: 1
 Capacity: 1
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

@@ -14,6 +14,7 @@ page = "19"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "crossbow"
 +++
 
 A stonebow, or bullet crossbow, resembles a light crossbow except for the distinct U-shaped bend in

@@ -17,6 +17,7 @@ page = "140"
 kind = "item"
 category = "Weapons"
 weight = "15 lbs."
+weapon_kind = "firearm"
 +++
 
 This twin-barreled shotgun's barrels can be fired independently as separate attacks, or both can be
@@ -40,4 +41,5 @@ Misfire: 1-2
 Capacity: 2
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

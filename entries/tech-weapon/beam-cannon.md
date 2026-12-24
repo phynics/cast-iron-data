@@ -14,6 +14,7 @@ page = "62"
 kind = "item"
 category = "Technological Weapons"
 weight = "18 lbs."
+weapon_kind = "projectile"
 +++
 
 ## Beam cannon (arc cannon)

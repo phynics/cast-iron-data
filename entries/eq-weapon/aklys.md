@@ -23,6 +23,7 @@ page = "144"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "thrown"
 +++
 
 The aklys is a hooked throwing club with a 20-foot-long cord, usually of woven leather; you can

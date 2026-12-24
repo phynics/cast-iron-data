@@ -20,6 +20,7 @@ page = "17"
 kind = "item"
 category = "Weapons"
 weight = "0.5 lb."
+weapon_kind = "thrown"
 +++
 
 This thrown weapon is larger than an arrow and shorter than a javelin, with a weighted tip and a

@@ -17,6 +17,7 @@ page = "137"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "firearm"
 +++
 
 This primitive firearm is merely a long tube that, when ignited, propels forth a short gout of flame
@@ -37,4 +38,5 @@ Misfire: 1-4 (5 ft.)
 Capacity: 1
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

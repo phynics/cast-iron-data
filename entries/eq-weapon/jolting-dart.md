@@ -14,6 +14,7 @@ page = "205"
 kind = "item"
 category = "Weapons"
 weight = "0.5 lb."
+weapon_kind = "thrown"
 +++
 
 This alchemically grown crystal dart builds up an electrical charge when thrown. A creature struck

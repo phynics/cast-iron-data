@@ -17,6 +17,7 @@ page = "35"
 kind = "item"
 category = "Weapons"
 weight = "6 lbs."
+weapon_kind = "thrown"
 +++
 
 Favored by the Shoanti of the Sklar-Quah, totem spears combine deadly weapons with the mournful

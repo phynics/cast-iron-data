@@ -17,6 +17,7 @@ page = "138"
 kind = "item"
 category = "Weapons"
 weight = "11 lbs."
+weapon_kind = "firearm"
 +++
 
 This musket has two parallel barrels; each barrel can be shot independently as separate attacks, or
@@ -39,4 +40,5 @@ Misfire: 1-3 (5 ft.)
 Capacity: 2
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

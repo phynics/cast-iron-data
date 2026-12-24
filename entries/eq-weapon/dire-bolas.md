@@ -14,6 +14,7 @@ page = "24"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "thrown"
 +++
 
 This specialized [bolas](ref/eq-weapon/bolas) can be used to perform ranged [trip](ref/rule/trip)

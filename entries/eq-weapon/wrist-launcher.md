@@ -14,6 +14,7 @@ page = "232"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "projectile"
 +++
 
 This slender tube is strapped to one forearm and designed to be concealed beneath the sleeve, where

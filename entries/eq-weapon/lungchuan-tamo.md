@@ -17,6 +17,7 @@ page = "133"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "thrown"
 +++
 
 What seems to be an ordinary baton sheaths a pair of matching slender-bladed daggers - perfectly

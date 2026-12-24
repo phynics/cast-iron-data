@@ -14,6 +14,7 @@ page = "8"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "crossbow"
 +++
 
 The dwarven pelletbow is a crossbow-like weapon that is loaded with and fires

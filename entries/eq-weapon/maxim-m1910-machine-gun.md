@@ -14,6 +14,7 @@ page = "64"
 kind = "item"
 category = "Weapons"
 weight = "140 lbs."
+weapon_kind = "firearm"
 +++
 
 ## Maxim M1910 Machine Gun
@@ -40,4 +41,5 @@ Misfire: 1-2
 Capacity: 250
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

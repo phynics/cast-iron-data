@@ -13,6 +13,7 @@ kind = "item"
 category = "Weapons"
 price = "5 gp"
 weight = "16 lbs."
+weapon_kind = "thrown"
 attributes = [
   { label = "Weapon: Weapon Class", value = "Two-Handed Melee Weapons" },
   { label = "Weapon: Special", value = "fragile, grappling (see description)" },

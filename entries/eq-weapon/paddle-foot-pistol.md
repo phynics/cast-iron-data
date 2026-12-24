@@ -14,6 +14,7 @@ page = "15"
 kind = "item"
 category = "Weapons"
 weight = "5 lbs."
+weapon_kind = "firearm"
 +++
 
 This early firearm has four barrels, each of which can be fired one at a time with a single
@@ -36,4 +37,5 @@ Misfire: 1-2 (5 ft.)
 Capacity: 4
 Category: One-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

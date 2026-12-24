@@ -14,6 +14,7 @@ page = "18"
 kind = "item"
 category = "Weapons"
 weight = "6 lbs."
+weapon_kind = "firearm"
 +++
 
 This long-barreled firearm is powered by a removable compressed
@@ -35,4 +36,5 @@ Misfire: 1 (see text)
 Capacity: 6
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

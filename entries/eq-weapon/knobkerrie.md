@@ -14,6 +14,7 @@ page = "18"
 kind = "item"
 category = "Weapons"
 weight = "4 lbs."
+weapon_kind = "thrown"
 +++
 
 A knobkerrie, or iwisa, is carved from a single piece of hardwood with a shaft 2 to 4 feet long

@@ -23,6 +23,7 @@ page = "17"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "thrown"
 +++
 
 A javelin is a thin throwing spear. Since it is not designed for melee, you are treated as

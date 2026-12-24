@@ -14,6 +14,7 @@ page = "21"
 kind = "item"
 category = "Technological Weapons"
 weight = "8 lbs."
+weapon_kind = "projectile"
 +++
 
 ::: statblock

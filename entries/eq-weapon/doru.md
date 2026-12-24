@@ -14,6 +14,7 @@ page = "12"
 kind = "item"
 category = "Weapons"
 weight = "6 lbs."
+weapon_kind = "thrown"
 +++
 
 Balanced by a metal butt, this large spear is weighted so that it can be used in one hand by a

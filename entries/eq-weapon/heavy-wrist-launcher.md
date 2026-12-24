@@ -14,6 +14,7 @@ page = "232"
 kind = "item"
 category = "Weapons"
 weight = "2 lbs."
+weapon_kind = "projectile"
 +++
 
 A larger version of the [wrist launcher](ref/eq-weapon/wrist-launcher), this device fires a single

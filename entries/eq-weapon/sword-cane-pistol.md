@@ -17,6 +17,7 @@ page = "139"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "firearm"
 +++
 
 A combination weapon, this gun mixes a [coat pistol](ref/eq-weapon/coat-pistol) with a
@@ -42,4 +43,5 @@ Misfire: 1 (5 ft.)
 Capacity: 1
 Category: One-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

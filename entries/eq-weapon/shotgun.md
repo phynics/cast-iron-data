@@ -17,6 +17,7 @@ page = "140"
 kind = "item"
 category = "Weapons"
 weight = "12 lbs."
+weapon_kind = "firearm"
 +++
 
 This advanced version of the [blunderbuss](ref/eq-weapon/blunderbuss) shoots in a 30-foot cone when
@@ -41,4 +42,5 @@ Misfire: 1-2
 Capacity: 1
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

@@ -20,6 +20,7 @@ page = "17"
 kind = "item"
 category = "Weapons"
 weight = "8 lbs."
+weapon_kind = "crossbow"
 +++
 
 You draw a heavy crossbow back by turning a small winch. Loading a heavy crossbow is a full-round

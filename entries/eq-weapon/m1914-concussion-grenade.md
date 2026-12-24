@@ -14,6 +14,7 @@ page = "64"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "thrown"
 +++
 
 This time-delayed concussion grenade is a mainstay of trench warfare. The device appears to be

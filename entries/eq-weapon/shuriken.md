@@ -20,6 +20,7 @@ page = "21"
 kind = "item"
 category = "Weapons"
 weight = "0.5 lb."
+weapon_kind = "thrown"
 +++
 
 A shuriken is a small piece of metal with sharpened edges, designed for throwing. A shuriken can't

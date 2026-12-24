@@ -17,6 +17,7 @@ page = "137"
 kind = "item"
 category = "Weapons"
 weight = "8 lbs."
+weapon_kind = "firearm"
 +++
 
 This weapon fires [pellets](ref/eq-weapon/pellets-handful) or a
@@ -38,4 +39,5 @@ Misfire: 1-2 (10 ft.)
 Capacity: 1
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

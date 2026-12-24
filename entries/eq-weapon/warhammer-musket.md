@@ -17,6 +17,7 @@ page = "138"
 kind = "item"
 category = "Weapons"
 weight = "6 lbs."
+weapon_kind = "firearm"
 +++
 
 This musket has a warhammer head at the end of its barrel, which allows it to be used as both a
@@ -39,4 +40,5 @@ Misfire: 1-2 (5 ft.)
 Capacity: 1
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

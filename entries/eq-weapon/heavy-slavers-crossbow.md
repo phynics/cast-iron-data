@@ -14,6 +14,7 @@ page = "45"
 kind = "item"
 category = "Weapons"
 weight = "12 lbs."
+weapon_kind = "crossbow"
 +++
 
 This crossbow shoots ammunition called [bolas bolts](ref/eq-weapon/bolas-bolts) instead of crossbow

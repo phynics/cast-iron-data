@@ -14,6 +14,7 @@ page = "18"
 kind = "item"
 category = "Weapons"
 weight = "6 lbs."
+weapon_kind = "crossbow"
 +++
 
 This weapon functions as a [heavy crank crossbow](ref/eq-weapon/heavy-crank-crossbow), except that

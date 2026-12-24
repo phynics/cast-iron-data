@@ -14,6 +14,7 @@ page = "8"
 kind = "item"
 category = "Weapons"
 weight = "5 lbs."
+weapon_kind = "thrown"
 +++
 
 The dwarven ram hammer is designed to be thrown or used in melee, with a long leather strap that is

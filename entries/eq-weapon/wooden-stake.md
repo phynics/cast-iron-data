@@ -23,6 +23,7 @@ page = "179"
 kind = "item"
 category = "Weapons"
 weight = "1 lb."
+weapon_kind = "thrown"
 +++
 
 This close combat weapon is just a sharpened piece of wood. [Iron spikes](ref/eq-misc/iron-spike)

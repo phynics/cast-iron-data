@@ -23,6 +23,7 @@ page = "21"
 kind = "item"
 category = "Weapons"
 weight = "5 lbs."
+weapon_kind = "thrown"
 +++
 
 This thrown weapon is a length of rope with a simple open knot on one end that allows you entangle a

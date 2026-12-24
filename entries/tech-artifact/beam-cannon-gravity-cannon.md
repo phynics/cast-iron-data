@@ -15,6 +15,7 @@ kind = "item"
 category = "Technological Artifacts"
 weight = "18 lbs."
 slot = "none"
+weapon_kind = "projectile"
 +++
 
 ## Beam Cannon (Gravity Cannon)

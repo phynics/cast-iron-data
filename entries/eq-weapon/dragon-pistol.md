@@ -17,6 +17,7 @@ page = "139"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "firearm"
 +++
 
 Like a miniature [blunderbuss](ref/eq-weapon/blunderbuss), the dragon pistol fires pellets or a
@@ -39,4 +40,5 @@ Misfire: 1-2 (5 ft.)
 Capacity: 1
 Category: One-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

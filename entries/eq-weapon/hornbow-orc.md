@@ -14,6 +14,7 @@ page = "8"
 kind = "item"
 category = "Weapons"
 weight = "7 lbs."
+weapon_kind = "composite-bow"
 +++
 
 Larger even than a [longbow](ref/eq-weapon/longbow), these bows are often made from the horns of

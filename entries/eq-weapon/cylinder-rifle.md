@@ -14,6 +14,7 @@ page = "15"
 kind = "item"
 category = "Weapons"
 weight = "12 lbs."
+weapon_kind = "firearm"
 +++
 
 This long-barreled early firearm has a slim horizontal disk with eight uncovered slots, each of
@@ -37,4 +38,5 @@ Misfire: 1-3 (10 ft.)
 Capacity: 8
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

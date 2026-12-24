@@ -20,6 +20,7 @@ page = "21"
 kind = "item"
 category = "Weapons"
 weight = "3 lbs."
+weapon_kind = "sling"
 +++
 
 Made from a specially designed sling attached to a short club, a halfling sling staff can be used by

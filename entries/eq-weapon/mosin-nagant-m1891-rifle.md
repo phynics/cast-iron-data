@@ -14,6 +14,7 @@ page = "64"
 kind = "item"
 category = "Weapons"
 weight = "9 lbs."
+weapon_kind = "firearm"
 +++
 
 ## Mosin-Nagant M1891 Rifle
@@ -38,4 +39,5 @@ Misfire: 1
 Capacity: 5
 Category: Two-Handed
 Proficiency: Exotic
+Weapon Group: [Firearms](ref/ability/weapon-groups#sec-firearms)
 :::

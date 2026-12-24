@@ -20,6 +20,7 @@ page = "21"
 kind = "item"
 category = "Weapons"
 weight = "6 lbs."
+weapon_kind = "thrown"
 +++
 
 A net is used to entangle enemies. When you throw a net, you make a ranged touch attack against your
