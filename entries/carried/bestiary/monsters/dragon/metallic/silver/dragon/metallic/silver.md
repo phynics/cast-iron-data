@@ -15,6 +15,9 @@ size = "small"
 abilities = ["13", "14", "13", "14", "15", "14"]
 +++
 
+_The scales of this tall, elegant dragon shine like polished silver, and its tail has a feathered
+appearance._
+
 ::: statblock
 Base CR: 6
 Size: small

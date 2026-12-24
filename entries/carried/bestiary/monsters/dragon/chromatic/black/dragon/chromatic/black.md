@@ -15,6 +15,8 @@ size = "tiny"
 abilities = ["11", "16", "13", "8", "11", "8"]
 +++
 
+_Hissing green acid drips from the fanged maw of this black-scaled, horned dragon._
+
 ::: statblock
 Base CR: 3
 Size: tiny

@@ -15,6 +15,9 @@ size = "tiny"
 abilities = ["9", "16", "13", "10", "11", "16"]
 +++
 
+_This brilliantly colored dragon has scales, teeth, and claws made of multicolored crystal, and its
+wings are sheets of flexible glass._
+
 ::: statblock
 Base CR: 2
 Size: tiny

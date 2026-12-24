@@ -15,6 +15,9 @@ size = "tiny"
 abilities = ["11", "16", "13", "12", "13", "12"]
 +++
 
+_Bright, shining copper scales run from the horn-crowned head to the ridged tail of this long-winged
+dragon._
+
 ::: statblock
 Base CR: 4
 Size: tiny

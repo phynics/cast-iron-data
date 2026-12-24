@@ -15,6 +15,9 @@ size = "tiny"
 abilities = ["11", "16", "13", "6", "9", "6"]
 +++
 
+_This dragon's scales are a frosty white. Its head is crowned with slender horns, with a thin
+membrane stretched between them._
+
 ::: statblock
 Base CR: 2
 Size: tiny

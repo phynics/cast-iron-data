@@ -15,6 +15,9 @@ size = "small"
 abilities = ["13", "16", "13", "14", "13", "14"]
 +++
 
+_This dragon twists and whips with near untraceable speed. Its horns, crests along its neck, and
+wings emit a glow like starlight._
+
 ::: statblock
 Base CR: 6
 Size: small

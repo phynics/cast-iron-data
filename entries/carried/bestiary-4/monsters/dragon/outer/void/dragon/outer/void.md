@@ -15,6 +15,9 @@ size = "small"
 abilities = ["13", "16", "13", "14", "11", "14"]
 +++
 
+_This dragon's ebony scales and horns are flecked with a substance that glows an eerie green. The
+folds of its wings reflect a starry sky._
+
 ::: statblock
 Base CR: 5
 Size: small

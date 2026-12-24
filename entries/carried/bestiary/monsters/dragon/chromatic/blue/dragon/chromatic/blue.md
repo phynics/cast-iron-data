@@ -15,6 +15,9 @@ size = "small"
 abilities = ["13", "14", "13", "10", "11", "10"]
 +++
 
+_With scales the color of the desert sky, this large, serpentine dragon moves with an unsettling
+grace._
+
 ::: statblock
 Base CR: 5
 Size: small

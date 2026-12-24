@@ -15,6 +15,9 @@ size = "small"
 abilities = ["13", "14", "13", "14", "15", "14"]
 +++
 
+_Although wingless, this dragon twists gracefully though the sky, its scales reflecting the shifting
+hues of the heavens._
+
 ::: statblock
 Base CR: 5
 Size: small
