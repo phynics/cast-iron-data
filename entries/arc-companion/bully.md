@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bully", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "187"
@@ -16,8 +19,8 @@ features = [
   { anchor = "bullying-thrill", level = 9 },
 ]
 trades = [
-  { replaces = "Share Spells" },
-  { replaces = "Multiattack", by = ["bullying-thrill"] },
+  { replaces = "Share Spells", feature = "share-spells" },
+  { replaces = "Multiattack", feature = "multiattack", by = ["bullying-thrill"] },
 ]
 +++
 

@@ -6,6 +6,9 @@ source_ids = ["horror-realms"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "accursed_companion", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "horror-realms"
 page = "10"

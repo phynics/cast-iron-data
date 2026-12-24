@@ -6,6 +6,9 @@ source_ids = ["familiar-folio"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "decoy", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "familiar-folio"
 page = "10"
@@ -18,10 +21,10 @@ features = [
   { anchor = "master-s-guise", level = 11 },
 ]
 trades = [
-  { replaces = "Alertness", by = ["deceitful"] },
-  { replaces = "Speak with master", by = ["mockingbird"] },
-  { replaces = "speak with animals of its kind", by = ["mockingbird"] },
-  { replaces = "Spell resistance", by = ["master-s-guise"] },
+  { replaces = "Alertness", feature = "alertness", by = ["deceitful"] },
+  { replaces = "Speak with master", feature = "speak-with-master", by = ["mockingbird"] },
+  { replaces = "speak with animals of its kind", feature = "speak-with-animals-of-its-kind", by = ["mockingbird"] },
+  { replaces = "Spell resistance", feature = "spell-resistance", by = ["master-s-guise"] },
 ]
 +++
 

@@ -33,27 +33,37 @@ ritual that costs 200 gp per wizard level. The ritual takes 8 hours to complete.
 
 Use the basic statistics for a creature of the familiar's kind, but with the following changes.
 
-_Hit Dice:_ For the purpose of effects related to number of Hit Dice, use the master's character
-level or the familiar's normal HD total, whichever is higher.
+#### Hit Dice {#hit-dice}
 
-_Hit Points:_ The familiar has half the master's total hit points (not including temporary hit
-points), rounded down, regardless of its actual Hit Dice.
+For the purpose of effects related to number of Hit Dice, use the master's character level or the
+familiar's normal HD total, whichever is higher.
 
-_Attacks:_ Use the master's base attack bonus, as calculated from all his classes. Use the
-familiar's Dexterity or Strength modifier, whichever is greater, to calculate the familiar's melee
-attack bonus with natural weapons.
+#### Hit Points {#hit-points}
+
+The familiar has half the master's total hit points (not including temporary hit points), rounded
+down, regardless of its actual Hit Dice.
+
+#### Attacks {#attacks}
+
+Use the master's base attack bonus, as calculated from all his classes. Use the familiar's Dexterity
+or Strength modifier, whichever is greater, to calculate the familiar's melee attack bonus with
+natural weapons.
 
 Damage equals that of a normal creature of the familiar's kind.
 
-_Saving Throws:_ For each saving throw, use either the familiar's base save bonus (Fortitude +2,
-Reflex +2, Will +0) or the master's (as calculated from all his classes), whichever is better. The
-familiar uses its own ability modifiers to saves, and it doesn't share any of the other bonuses that
-the master might have on saves.
+#### Saving Throws {#saving-throws}
 
-_Skills:_ For each skill in which either the master or the familiar has ranks, use either the normal
-skill ranks for an animal of that type or the master's skill ranks, whichever is better. In either
-case, the familiar uses its own ability modifiers. Regardless of a familiar's total skill modifiers,
-some skills may remain beyond the familiar's ability to use. Familiars treat Acrobatics, Climb, Fly,
+For each saving throw, use either the familiar's base save bonus (Fortitude +2, Reflex +2, Will +0)
+or the master's (as calculated from all his classes), whichever is better. The familiar uses its own
+ability modifiers to saves, and it doesn't share any of the other bonuses that the master might have
+on saves.
+
+#### Skills {#skills}
+
+For each skill in which either the master or the familiar has ranks, use either the normal skill
+ranks for an animal of that type or the master's skill ranks, whichever is better. In either case,
+the familiar uses its own ability modifiers. Regardless of a familiar's total skill modifiers, some
+skills may remain beyond the familiar's ability to use. Familiars treat Acrobatics, Climb, Fly,
 Perception, Stealth, and Swim as class skills.
 
 ### Familiar Ability Descriptions
@@ -75,50 +85,70 @@ are cumulative.
 |17th-18th|+9|14|-|
 |19th-20th|+10|15|-|
 
-**Natural Armor Adj.:** The number noted here is in addition to the familiar's existing natural
-armor bonus.
+#### Natural Armor Adj. {#natural-armor-adj}
 
-**Int:** The familiar's Intelligence score.
+The number noted here is in addition to the familiar's existing natural armor bonus.
 
-**Alertness (Ex):** While a familiar is within arm's reach, the master gains the
-[Alertness](ref/feat/alertness) feat.
+#### Int {#int}
 
-**Improved Evasion (Ex):** When subjected to an attack that normally allows a Reflex saving throw
-for half damage, a familiar takes no damage if it makes a successful saving throw and half damage
-even if the saving throw fails.
+The familiar's Intelligence score.
 
-**Share Spells:** The wizard may cast a spell with a target of "You" on his familiar (as a touch
-spell) instead of on himself. A wizard may cast spells on his familiar even if the spells do not
-normally affect creatures of the familiar's type (magical beast).
+#### Alertness (Ex) {#alertness}
 
-**Empathic Link (Su):** The master has an empathic link with his familiar to a 1 mile distance. The
-master can communicate empathically with the familiar, but cannot see through its eyes. Because of
-the link's limited nature, only general emotions can be shared. The master has the same connection
-to an item or place that his familiar does.
+While a familiar is within arm's reach, the master gains the [Alertness](ref/feat/alertness) feat.
 
-**Deliver Touch Spells (Su):** If the master is 3rd level or higher, a familiar can deliver touch
-spells for him. If the master and the familiar are in contact at the time the master casts a touch
-spell, he can designate his familiar as the "toucher." The familiar can then deliver the touch spell
-just as the master would. As usual, if the master casts another spell before the touch is delivered,
-the touch spell dissipates.
+#### Improved Evasion (Ex) {#improved-evasion}
 
-**Speak with Master (Ex):** If the master is 5th level or higher, a familiar and the master can
-communicate verbally as if they were using a common language. Other creatures do not understand the
-communication without magical help.
+When subjected to an attack that normally allows a Reflex saving throw for half damage, a familiar
+takes no damage if it makes a successful saving throw and half damage even if the saving throw
+fails.
 
-**Speak with Animals of Its Kind (Ex):** If the master is 7th level or higher, a familiar can
-communicate with animals of approximately the same kind as itself (including dire varieties): bats
-with bats, cats with felines, hawks and owls and ravens with birds, lizards and snakes with
-reptiles, monkeys with other simians, rats with rodents, toads with amphibians, and weasels with
-ermines and minks. Such communication is limited by the Intelligence of the conversing creatures.
+#### Share Spells {#share-spells}
 
-**Spell Resistance (Ex):** If the master is 11th level or higher, a familiar gains
+The wizard may cast a spell with a target of "You" on his familiar (as a touch spell) instead of on
+himself. A wizard may cast spells on his familiar even if the spells do not normally affect
+creatures of the familiar's type (magical beast).
+
+#### Empathic Link (Su) {#empathic-link}
+
+The master has an empathic link with his familiar to a 1 mile distance. The master can communicate
+empathically with the familiar, but cannot see through its eyes. Because of the link's limited
+nature, only general emotions can be shared. The master has the same connection to an item or place
+that his familiar does.
+
+#### Deliver Touch Spells (Su) {#deliver-touch-spells}
+
+If the master is 3rd level or higher, a familiar can deliver touch spells for him. If the master and
+the familiar are in contact at the time the master casts a touch spell, he can designate his
+familiar as the "toucher." The familiar can then deliver the touch spell just as the master would.
+As usual, if the master casts another spell before the touch is delivered, the touch spell
+dissipates.
+
+#### Speak with Master (Ex) {#speak-with-master}
+
+If the master is 5th level or higher, a familiar and the master can communicate verbally as if they
+were using a common language. Other creatures do not understand the communication without magical
+help.
+
+#### Speak with Animals of Its Kind (Ex) {#speak-with-animals-of-its-kind}
+
+If the master is 7th level or higher, a familiar can communicate with animals of approximately the
+same kind as itself (including dire varieties): bats with bats, cats with felines, hawks and owls
+and ravens with birds, lizards and snakes with reptiles, monkeys with other simians, rats with
+rodents, toads with amphibians, and weasels with ermines and minks. Such communication is limited by
+the Intelligence of the conversing creatures.
+
+#### Spell Resistance (Ex) {#spell-resistance}
+
+If the master is 11th level or higher, a familiar gains
 [spell resistance](ref/rule/spell-resistance) equal to the master's level + 5. To affect the
 familiar with a spell, another spellcaster must get a result on a caster level check (1d20 + caster
 level) that equals or exceeds the familiar's spell resistance.
 
-**Scry on Familiar (Sp):** If the master is 13th level or higher, he may scry on his familiar (as if
-casting the _[scrying](ref/spell/scrying)_ spell) once per day.
+#### Scry on Familiar (Sp) {#scry-on-familiar}
+
+If the master is 13th level or higher, he may scry on his familiar (as if casting the
+_[scrying](ref/spell/scrying)_ spell) once per day.
 
 ### Archetypes
 

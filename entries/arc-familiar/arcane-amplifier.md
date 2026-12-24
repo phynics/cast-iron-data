@@ -6,6 +6,9 @@ source_ids = ["wilderness-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "arcane_amplifier", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "wilderness-origins"
 page = "20"
@@ -18,11 +21,11 @@ features = [
   { anchor = "resonate", level = 13 },
 ]
 trades = [
-  { replaces = "Alertness", by = ["echo"] },
-  { replaces = "improved evasion", by = ["echo"] },
-  { replaces = "Speak with animals of its kind", by = ["reverberate"] },
-  { replaces = "spell resistance", by = ["reverberate"] },
-  { replaces = "Scry on familiar", by = ["resonate"] },
+  { replaces = "Alertness", feature = "alertness", by = ["echo"] },
+  { replaces = "improved evasion", feature = "improved-evasion", by = ["echo"] },
+  { replaces = "Speak with animals of its kind", feature = "speak-with-animals-of-its-kind", by = ["reverberate"] },
+  { replaces = "spell resistance", feature = "spell-resistance", by = ["reverberate"] },
+  { replaces = "Scry on familiar", feature = "scry-on-familiar", by = ["resonate"] },
 ]
 +++
 

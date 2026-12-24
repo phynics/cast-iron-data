@@ -8,9 +8,10 @@ corpus on those lists:
 
   * `scripts/affliction-slot-vocabulary-171.tsv` holds each value with its basis and a print
     citation (book title and page). The lists in `check.rs` must equal it: `ITEM_BODY_SLOTS` (the
-    rows with the basis `printed slot`), `ITEM_TECH_SLOTS` (the basis `tech slot`) and `ITEM_QUALITY_SLOTS` (the basis `enhancement`). A `slot` value is one row of
+    rows with the basis `printed slot`), `ITEM_TECH_SLOTS` (the basis `tech slot`) `ITEM_QUALITY_SLOTS` (the basis `enhancement`)
+    and `PRINTED_SLOT_VALUES` (the basis `printed value`). A `slot` value is one row of
     the list, or two distinct body slots joined by ` or ` (the `{slot} or {slot}` row); a tech
-    slot or an enhancement value never joins a pair;
+    slot, an enhancement value or a printed value never joins a pair;
   * `scripts/affliction-slot-review-171.tsv` holds one row per item whose slot was outside the
     list: the entry, the field, the action, the old value, the new value and the reason with the
     print citation. The actions are `set` (replace the value), `remove` (take the field out: the
@@ -85,9 +86,11 @@ class Vocabulary:
     def __init__(self, rows: list[dict[str, str]]):
         self.afflictions = {r["value"] for r in rows if r["field"] == "affliction_type"}
         self.slots = {r["value"] for r in rows if r["field"] == "slot"}
-        # Enhancement values and tech slots stand alone: they never form an ` or ` pair.
+        # Enhancement values, tech slots and printed values stand alone: they never form an ` or ` pair.
         self.standalone = {
-            r["value"] for r in rows if r["field"] == "slot" and r["basis"] in ("enhancement", "tech slot")
+            r["value"]
+            for r in rows
+            if r["field"] == "slot" and r["basis"] in ("enhancement", "tech slot", "printed value")
         }
         self.pair_row = any(r["value"] == "{slot} or {slot}" for r in rows if r["field"] == "slot")
         self.slots.discard("{slot} or {slot}")

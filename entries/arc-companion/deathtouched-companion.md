@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "deathtouched_companion", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "187"
@@ -19,8 +22,8 @@ features = [
   { anchor = "one-foot-in-the-grave", level = 6 },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["dead-sight"] },
-  { replaces = "Devotion", by = ["one-foot-in-the-grave"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["dead-sight"] },
+  { replaces = "Devotion", feature = "devotion", by = ["one-foot-in-the-grave"] },
 ]
 +++
 

@@ -41,39 +41,55 @@ They remain creatures of the animal type for purposes of determining which spell
 |19th|15|+11|+9|+9|+5|15|8|+12|+6|7|-|
 |20th|16|+12|+10|+10|+5|16|8|+12|+6|7|Ability score increase|
 
-**Class Level:** This is the character's druid level. The druid's class levels stack with levels of
-any other classes that are entitled to an animal companion for the purpose of determining the
-companion's statistics.
+#### Class Level {#class-level}
 
-**HD:** This is the total number of eight-sided (d8) Hit Dice the animal companion possesses, each
-of which gains a Constitution modifier, as normal.
+This is the character's druid level. The druid's class levels stack with levels of any other classes
+that are entitled to an animal companion for the purpose of determining the companion's statistics.
 
-**BAB:** This is the animal companion's base attack bonus. An animal companion's base attack bonus
-is the same as that of a druid of a level equal to the animal's HD. Animal companions do not gain
+#### HD {#hd}
+
+This is the total number of eight-sided (d8) Hit Dice the animal companion possesses, each of which
+gains a Constitution modifier, as normal.
+
+#### BAB {#bab}
+
+This is the animal companion's base attack bonus. An animal companion's base attack bonus is the
+same as that of a druid of a level equal to the animal's HD. Animal companions do not gain
 additional attacks using their natural weapons for a high base attack bonus.
 
-**Fort/Ref/Will:** These are the animal companion's base saving throw bonuses. An animal companion
-has good Fortitude and Reflex saves.
+#### Fort/Ref/Will {#fort-ref-will}
 
-**Skills:** This lists the animal's total skill ranks. Animal companions can assign skill ranks to
-any skill listed under Animal Skills below. If an animal companion increases its Intelligence to 10
-or higher, it gains bonus skill ranks as normal. Animal companions with an Intelligence of 3 or
-higher can purchase ranks in any skill. An animal companion cannot have more ranks in a skill than
-it has Hit Dice.
+These are the animal companion's base saving throw bonuses. An animal companion has good Fortitude
+and Reflex saves.
 
-**Feats:** This is the total number of feats possessed by an animal companion. Animal companions
-should select their feats from those listed under Animal Feats. Animal companions can select other
-feats, although they are unable to utilize some feats (such as Martial Weapon Proficiency). Note
-that animal companions cannot select a feat with a requirement of base attack bonus +1 until they
-gain their second feat at 3 Hit Dice.
+#### Skills {#skills}
 
-**Natural Armor Bonus:** The number noted here is an improvement to the animal companion's existing
-natural armor bonus.
+This lists the animal's total skill ranks. Animal companions can assign skill ranks to any skill
+listed under Animal Skills below. If an animal companion increases its Intelligence to 10 or higher,
+it gains bonus skill ranks as normal. Animal companions with an Intelligence of 3 or higher can
+purchase ranks in any skill. An animal companion cannot have more ranks in a skill than it has Hit
+Dice.
 
-**Str/Dex Bonus:** Add this modifier to the animal companion's Strength and Dexterity scores.
+#### Feats {#feats}
 
-**Bonus Tricks:** The value given in this column is the total number of "bonus" tricks that the
-animal knows in addition to any that the druid might choose to teach it (see
+This is the total number of feats possessed by an animal companion. Animal companions should select
+their feats from those listed under Animal Feats. Animal companions can select other feats, although
+they are unable to utilize some feats (such as Martial Weapon Proficiency). Note that animal
+companions cannot select a feat with a requirement of base attack bonus +1 until they gain their
+second feat at 3 Hit Dice.
+
+#### Natural Armor Bonus {#natural-armor-bonus}
+
+The number noted here is an improvement to the animal companion's existing natural armor bonus.
+
+#### Str/Dex Bonus {#str-dex-bonus}
+
+Add this modifier to the animal companion's Strength and Dexterity scores.
+
+#### Bonus Tricks {#bonus-tricks}
+
+The value given in this column is the total number of "bonus" tricks that the animal knows in
+addition to any that the druid might choose to teach it (see
 [Handle Animal](ref/skill/handle-animal)). These bonus tricks don't require any training time or
 Handle Animal checks, and they don't count against the normal limit of tricks known by the animal.
 The druid selects these bonus [tricks](ref/ability/animal-tricks), and once selected, they can't be
@@ -83,30 +99,51 @@ An animal companion can also be taught special
 [animal companion tricks](ref/ability/companion-tricks), though they may need specific
 characteristics to learn them.
 
-**Special:** This includes a number of abilities gained by animal companions as they increase in
-power. Each of these bonuses is described below.
+#### Special {#special}
 
-- _Link (Ex):_ A druid can handle her animal companion as a free action, or push it as a move
-  action, even if she doesn't have any ranks in the Handle Animal skill. The druid gains a +4
-  circumstance bonus on all [wild empathy](ref/ability/wild-empathy) checks and Handle Animal checks
-  made regarding an animal companion.
-- _Share Spells (Ex):_ The druid may cast a spell with a target of "You" on her animal companion (as
-  a spell with a range of touch) instead of on herself. A druid may cast spells on her animal
-  companion even if the spells normally do not affect creatures of the companion's type (animal).
-  Spells cast in this way must come from a class that grants an animal companion. This ability does
-  not allow the animal to share abilities that are not spells, even if they function like spells.
-- _Evasion (Ex):_ If an animal companion is subjected to an attack that normally allows a Reflex
-  save for half damage, it takes no damage if it makes a successful saving throw.
-- _Ability Score Increase (Ex):_ The animal companion adds +1 to one of its ability scores.
-- _Devotion (Ex):_ An animal companion gains a +4 morale bonus on Will saves against enchantment
-  spells and effects.
-- _Multiattack:_ An animal companion gains [Multiattack](ref/feat/multiattack) as a bonus feat if it
-  has three or more natural attacks and does not already have that feat. If it does not have the
-  requisite three or more natural attacks, the animal companion instead gains a second attack with
-  one of its natural weapons, albeit at a -5 penalty.
-- _Improved Evasion (Ex):_ When subjected to an attack that allows a Reflex saving throw for half
-  damage, an animal companion takes no damage if it makes a successful saving throw and only half
-  damage if the saving throw fails.
+This includes a number of abilities gained by animal companions as they increase in power. Each of
+these bonuses is described below.
+
+##### Link (Ex) {#link}
+
+A druid can handle her animal companion as a free action, or push it as a move action, even if she
+doesn't have any ranks in the Handle Animal skill. The druid gains a +4 circumstance bonus on all
+[wild empathy](ref/ability/wild-empathy) checks and Handle Animal checks made regarding an animal
+companion.
+
+##### Share Spells (Ex) {#share-spells}
+
+The druid may cast a spell with a target of "You" on her animal companion (as a spell with a range
+of touch) instead of on herself. A druid may cast spells on her animal companion even if the spells
+normally do not affect creatures of the companion's type (animal). Spells cast in this way must come
+from a class that grants an animal companion. This ability does not allow the animal to share
+abilities that are not spells, even if they function like spells.
+
+##### Evasion (Ex) {#evasion}
+
+If an animal companion is subjected to an attack that normally allows a Reflex save for half damage,
+it takes no damage if it makes a successful saving throw.
+
+##### Ability Score Increase (Ex) {#ability-score-increase}
+
+The animal companion adds +1 to one of its ability scores.
+
+##### Devotion (Ex) {#devotion}
+
+An animal companion gains a +4 morale bonus on Will saves against enchantment spells and effects.
+
+##### Multiattack {#multiattack}
+
+An animal companion gains [Multiattack](ref/feat/multiattack) as a bonus feat if it has three or
+more natural attacks and does not already have that feat. If it does not have the requisite three or
+more natural attacks, the animal companion instead gains a second attack with one of its natural
+weapons, albeit at a -5 penalty.
+
+##### Improved Evasion (Ex) {#improved-evasion}
+
+When subjected to an attack that allows a Reflex saving throw for half damage, an animal companion
+takes no damage if it makes a successful saving throw and only half damage if the saving throw
+fails.
 
 ### Animal Skills
 

@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "verdant_companion", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "189"
@@ -18,10 +21,10 @@ features = [
   { anchor = "verdant-resistance" },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["verdant-resistance"] },
-  { replaces = "Evasion", by = ["verdant-resistance"] },
-  { replaces = "Devotion", by = ["verdant-resistance"] },
-  { replaces = "Improved Evasion", by = ["verdant-resistance"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["verdant-resistance"] },
+  { replaces = "Evasion", feature = "evasion", by = ["verdant-resistance"] },
+  { replaces = "Devotion", feature = "devotion", by = ["verdant-resistance"] },
+  { replaces = "Improved Evasion", feature = "improved-evasion", by = ["verdant-resistance"] },
 ]
 +++
 

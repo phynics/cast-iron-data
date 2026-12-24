@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness", "animal-archive"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "valet", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "213"
@@ -24,12 +27,12 @@ features = [
   { anchor = "aide-to-all", level = 13 },
 ]
 trades = [
-  { replaces = "Alertness", by = ["able-assistant"] },
-  { replaces = "Share spells", by = ["magical-manipulation"] },
-  { replaces = "Improved evasion", by = ["teammate"] },
-  { replaces = "Speak with animals of its kind", by = ["deliver-aid"] },
-  { replaces = "Scry on familiar", by = ["aide-to-all"] },
-  { alters = "Deliver touch spells", by = ["deliver-touch-spells"] },
+  { replaces = "Alertness", feature = "alertness", by = ["able-assistant"] },
+  { replaces = "Share spells", feature = "share-spells", by = ["magical-manipulation"] },
+  { replaces = "Improved evasion", feature = "improved-evasion", by = ["teammate"] },
+  { replaces = "Speak with animals of its kind", feature = "speak-with-animals-of-its-kind", by = ["deliver-aid"] },
+  { replaces = "Scry on familiar", feature = "scry-on-familiar", by = ["aide-to-all"] },
+  { alters = "Deliver touch spells", feature = "deliver-touch-spells", by = ["deliver-touch-spells"] },
 ]
 +++
 

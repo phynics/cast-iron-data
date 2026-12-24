@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness", "animal-archive"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "infiltrator", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "211"
@@ -23,11 +26,11 @@ features = [
   { anchor = "telepathic-bond", level = 11 },
 ]
 trades = [
-  { replaces = "Improved evasion", by = ["uncanny-stealth"] },
-  { replaces = "Speak with animals of its kind", by = ["scry-on-familiar"] },
-  { replaces = "Spell resistance", by = ["telepathic-bond"] },
-  { alters = "Alertness", by = ["alertness"] },
-  { alters = "Share spells", by = ["share-spells"] },
+  { replaces = "Improved evasion", feature = "improved-evasion", by = ["uncanny-stealth"] },
+  { replaces = "Speak with animals of its kind", feature = "speak-with-animals-of-its-kind", by = ["scry-on-familiar"] },
+  { replaces = "Spell resistance", feature = "spell-resistance", by = ["telepathic-bond"] },
+  { alters = "Alertness", feature = "alertness", by = ["alertness"] },
+  { alters = "Share spells", feature = "share-spells", by = ["share-spells"] },
 ]
 +++
 

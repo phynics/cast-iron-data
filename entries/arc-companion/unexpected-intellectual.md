@@ -6,6 +6,9 @@ source_ids = ["wilderness-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "unexpected_intellectual", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "wilderness-origins"
 page = "20"
@@ -16,7 +19,7 @@ features = [
   { anchor = "genius-that-creeps-and-crawls" },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["genius-that-creeps-and-crawls"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["genius-that-creeps-and-crawls"] },
 ]
 +++
 

@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness", "familiar-folio"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "protector", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "212"
@@ -21,11 +24,11 @@ features = [
   { anchor = "able-defender", level = 11 },
 ]
 trades = [
-  { replaces = "Alertness", by = ["loyal-bodyguard"] },
-  { replaces = "improved evasion", by = ["loyal-bodyguard"] },
-  { replaces = "Deliver touch spells", by = ["shield-master"] },
-  { replaces = "speak with animals of its kind", by = ["shield-master"] },
-  { replaces = "Spell resistance", by = ["able-defender"] },
+  { replaces = "Alertness", feature = "alertness", by = ["loyal-bodyguard"] },
+  { replaces = "improved evasion", feature = "improved-evasion", by = ["loyal-bodyguard"] },
+  { replaces = "Deliver touch spells", feature = "deliver-touch-spells", by = ["shield-master"] },
+  { replaces = "speak with animals of its kind", feature = "speak-with-animals-of-its-kind", by = ["shield-master"] },
+  { replaces = "Spell resistance", feature = "spell-resistance", by = ["able-defender"] },
 ]
 +++
 

@@ -6,6 +6,9 @@ source_ids = ["wilderness-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "parasite", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "wilderness-origins"
 page = "21"
@@ -17,12 +20,12 @@ features = [
   { anchor = "puppeteer", level = 3 },
 ]
 trades = [
-  { replaces = "Improved evasion", by = ["infest"] },
-  { replaces = "share spells", by = ["infest"] },
-  { replaces = "Deliver touch spells", by = ["puppeteer"] },
-  { replaces = "speak with animals of its kind", by = ["puppeteer"] },
-  { replaces = "spell resistance", by = ["puppeteer"] },
-  { replaces = "scry on familiar", by = ["puppeteer"] },
+  { replaces = "Improved evasion", feature = "improved-evasion", by = ["infest"] },
+  { replaces = "share spells", feature = "share-spells", by = ["infest"] },
+  { replaces = "Deliver touch spells", feature = "deliver-touch-spells", by = ["puppeteer"] },
+  { replaces = "speak with animals of its kind", feature = "speak-with-animals-of-its-kind", by = ["puppeteer"] },
+  { replaces = "spell resistance", feature = "spell-resistance", by = ["puppeteer"] },
+  { replaces = "scry on familiar", feature = "scry-on-familiar", by = ["puppeteer"] },
 ]
 +++
 

@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "prankster", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "212"
@@ -21,13 +24,13 @@ features = [
   { anchor = "unreliable-narrator", level = 13 },
 ]
 trades = [
-  { replaces = "Alertness", by = ["improved-dirty-trick"] },
-  { replaces = "Improved evasion", by = ["magical-pranks"] },
-  { replaces = "share spells", by = ["magical-pranks"] },
-  { replaces = "Deliver touch spells", by = ["glib-comedy"] },
-  { replaces = "Spell resistance", by = ["greater-dirty-trick"] },
-  { alters = "Empathic link", by = ["autonomous-link"] },
-  { alters = "Scry on familiar", by = ["unreliable-narrator"] },
+  { replaces = "Alertness", feature = "alertness", by = ["improved-dirty-trick"] },
+  { replaces = "Improved evasion", feature = "improved-evasion", by = ["magical-pranks"] },
+  { replaces = "share spells", feature = "share-spells", by = ["magical-pranks"] },
+  { replaces = "Deliver touch spells", feature = "deliver-touch-spells", by = ["glib-comedy"] },
+  { replaces = "Spell resistance", feature = "spell-resistance", by = ["greater-dirty-trick"] },
+  { alters = "Empathic link", feature = "empathic-link", by = ["autonomous-link"] },
+  { alters = "Scry on familiar", feature = "scry-on-familiar", by = ["unreliable-narrator"] },
 ]
 +++
 

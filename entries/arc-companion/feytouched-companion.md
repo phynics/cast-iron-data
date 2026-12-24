@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "feytouched_companion", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "188"
@@ -20,11 +23,11 @@ features = [
 ]
 trades = [
   { replaces = "The 4th- or 7th-level ability score and size advancement", by = ["small-but-fierce"] },
-  { replaces = "Share Spells", by = ["fey-magic"] },
-  { replaces = "Multiattack", by = ["fey-magic"] },
-  { replaces = "Evasion", by = ["iron-bane"] },
-  { replaces = "Devotion", by = ["iron-bane"] },
-  { replaces = "Improved Evasion", by = ["iron-bane"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["fey-magic"] },
+  { replaces = "Multiattack", feature = "multiattack", by = ["fey-magic"] },
+  { replaces = "Evasion", feature = "evasion", by = ["iron-bane"] },
+  { replaces = "Devotion", feature = "devotion", by = ["iron-bane"] },
+  { replaces = "Improved Evasion", feature = "improved-evasion", by = ["iron-bane"] },
 ]
 +++
 

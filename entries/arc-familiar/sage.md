@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness", "familiar-folio"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sage", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "213"
@@ -20,9 +23,10 @@ features = [
   { anchor = "sage-s-knowledge" },
 ]
 trades = [
-  { replaces = "Alertness", by = ["sage-s-knowledge"] },
-  { replaces = "the familiar's ability to share its master's skill ranks", by = ["sage-s-knowledge"] },
-  { alters = "The familiar's Intelligence score and natural armor adjustment", by = ["dazzling-intellect"] },
+  { replaces = "Alertness", feature = "alertness", by = ["sage-s-knowledge"] },
+  { replaces = "the familiar's ability to share its master's skill ranks", feature = "skills", power = "master's skill ranks", by = ["sage-s-knowledge"] },
+  { alters = "The familiar's Intelligence score and natural armor adjustment", feature = "int", by = ["dazzling-intellect"] },
+  { alters = "The familiar's Intelligence score and natural armor adjustment", feature = "natural-armor-adj", by = ["dazzling-intellect"] },
 ]
 +++
 

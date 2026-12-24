@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ambusher", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "186"
@@ -17,11 +20,11 @@ features = [
   { anchor = "cunning-ambusher", level = 3 },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["camouflage"] },
-  { replaces = "Improved Evasion", by = ["camouflage"] },
-  { replaces = "Evasion", by = ["cunning-ambusher"] },
-  { replaces = "Devotion", by = ["cunning-ambusher"] },
-  { replaces = "Multiattack", by = ["cunning-ambusher"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["camouflage"] },
+  { replaces = "Improved Evasion", feature = "improved-evasion", by = ["camouflage"] },
+  { replaces = "Evasion", feature = "evasion", by = ["cunning-ambusher"] },
+  { replaces = "Devotion", feature = "devotion", by = ["cunning-ambusher"] },
+  { replaces = "Multiattack", feature = "multiattack", by = ["cunning-ambusher"] },
 ]
 +++
 

@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "auspice", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "187"
@@ -18,9 +21,9 @@ features = [
   { anchor = "aligned-strike", level = 15 },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["auspicious-boon"] },
-  { replaces = "Evasion", by = ["auspicious-boon"] },
-  { replaces = "Improved Evasion", by = ["aligned-strike"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["auspicious-boon"] },
+  { replaces = "Evasion", feature = "evasion", by = ["auspicious-boon"] },
+  { replaces = "Improved Evasion", feature = "improved-evasion", by = ["aligned-strike"] },
 ]
 +++
 

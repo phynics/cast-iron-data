@@ -6,6 +6,9 @@ source_ids = ["wilderness-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "apex_species", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "wilderness-origins"
 page = "20"
@@ -19,11 +22,11 @@ features = [
   { anchor = "master-of-the-wild", level = 9 },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["native-environment"] },
-  { replaces = "Evasion", by = ["favored-terrain"] },
-  { replaces = "Devotion", by = ["natural-selection"] },
-  { replaces = "Improved Evasion", by = ["natural-selection"] },
-  { replaces = "Multiattack", by = ["master-of-the-wild"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["native-environment"] },
+  { replaces = "Evasion", feature = "evasion", by = ["favored-terrain"] },
+  { replaces = "Devotion", feature = "devotion", by = ["natural-selection"] },
+  { replaces = "Improved Evasion", feature = "improved-evasion", by = ["natural-selection"] },
+  { replaces = "Multiattack", feature = "multiattack", by = ["master-of-the-wild"] },
 ]
 +++
 
