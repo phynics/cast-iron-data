@@ -32,7 +32,7 @@ Usage: 1 charge/hour
 
 ::: statblock
 Craft DC: 24 (black), DC 29 (blue), DC 23 (brown), DC 26 (gray), DC 27 (green), DC 30 (orange), DC 31 (prismatic), DC 28 (red), DC 25 (white)
-Cost: 500 gp
+Cost: 250 gp
 :::
 
 [Craft Technological Item](ref/feat/craft-technological-item),

@@ -46,11 +46,12 @@ activated; rounds spent delaying the effect do not count toward the effect's dur
 a curse that lasts 5 rounds takes effect for a full 5 rounds, even if the wearer delayed its effect
 several minutes). Effects that protect against or negate the harmful effect work normally while it
 is delayed, for example, [neutralize poison](ref/spell/neutralize-poison) cast on the wearer while
-he delays the effect of a poisonous bite removes the poison effect.
+he delays the effect of a poisonous bite removes the poison effect. The ring's price is reduced by
+5,000 gp for each garnet that has been destroyed.
 
 ### Construction
 
 ::: statblock
 Requirements: [Forge Ring](ref/feat/forge-ring), [heal](ref/spell/heal), [time stop](ref/spell/time-stop)
-Cost: 22,500 gp
+Cost: 22,500 gp (9 stones)
 :::

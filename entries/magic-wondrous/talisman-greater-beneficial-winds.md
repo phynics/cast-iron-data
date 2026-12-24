@@ -19,15 +19,15 @@ category = "Wondrous Items"
 price = "500 gp"
 weight = "1 lb."
 slot = "neck"
-aura = "varies"
-caster_level = "varies"
+aura = "faint transmutation"
+caster_level = "1st"
 +++
 
 ## Talisman (Lesser)
 
 ::: statblock
-Aura: varies
-CL: varies
+Aura: faint transmutation
+CL: 1st
 Slot: neck
 Price: 500 gp
 Weight: 1 lb.

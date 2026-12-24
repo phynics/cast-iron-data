@@ -19,15 +19,15 @@ category = "Wondrous Items"
 price = "900 gp"
 weight = "1 lb."
 slot = "neck"
-aura = "varies"
-caster_level = "varies"
+aura = "moderate abjuration"
+caster_level = "7th"
 +++
 
 ## Talisman (Lesser)
 
 ::: statblock
-Aura: varies
-CL: varies
+Aura: moderate abjuration
+CL: 7th
 Slot: neck
 Price: 900 gp
 Weight: 1 lb.

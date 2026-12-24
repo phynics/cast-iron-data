@@ -16,7 +16,7 @@ page = "62"
 [fields]
 kind = "item"
 category = "Technological Weapons"
-price = "70 gp"
+price = "750 gp"
 weight = "1 lb. (all)"
 slot = "none"
 +++
@@ -24,7 +24,7 @@ slot = "none"
 ## Grenade
 
 ::: statblock
-Price: 70 gp
+Price: 750 gp
 Slot: none
 Weight: 1 lb. (all)
 Capacity: -

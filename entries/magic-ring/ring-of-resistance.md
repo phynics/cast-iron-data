@@ -35,5 +35,5 @@ Protective symbols adorn this magic ring. It functions as a
 
 ::: statblock
 Requirements: [Forge Ring](ref/feat/forge-ring), [resistance](ref/spell/resistance), creator's caster level must be at least three times the ring's bonus
-Cost: 750 gp (+1), 3,000 gp (+2), 6,750 gp (+3), 12,000 gp (+4), 17,750 gp (+5)
+Cost: 750 gp (+1), 3,000 gp (+2), 6,750 gp (+3), 12,000 gp (+4), 18,750 gp (+5)
 :::

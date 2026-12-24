@@ -16,15 +16,15 @@ category = "Wondrous Items"
 price = "10,090 gp"
 weight = "1 lb."
 slot = "none"
-aura = "varies"
-caster_level = "varies"
+aura = "moderate conjuration"
+caster_level = "7th"
 +++
 
 ## Portable Pit
 
 ::: statblock
-Aura: varies
-CL: varies
+Aura: moderate conjuration
+CL: 7th
 Slot: none
 Price: 10,090 gp
 Weight: 1 lb.
