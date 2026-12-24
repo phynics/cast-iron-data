@@ -13,15 +13,15 @@ page = "16"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "3 gp Bear trap (offset), 1,800 gp Bear trap (sawtooth)"
-weight = "10 lbs. Bear trap (offset), 20 lbs. Bear trap (sawtooth)"
+price = "3 gp"
+weight = "10 lbs."
 +++
 
 ## Bear Trap
 
 ::: statblock
-Price: 3 gp Bear trap (offset), 1,800 gp Bear trap (sawtooth)
-Weight: 10 lbs. Bear trap (offset), 20 lbs. Bear trap (sawtooth)
+Price: 3 gp
+Weight: 10 lbs.
 :::
 
 An **offset** bear trap is a specialized variety of a bear trap constructed with offset jaws coated

@@ -13,15 +13,15 @@ page = "12"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 sp (common), 25 gp (elegant), 2 gp (simple)"
-weight = "3 lbs. (common), 4 lbs. (elegant), 3 lbs. (simple)"
+price = "25 gp"
+weight = "4 lbs."
 +++
 
 ## Cane
 
 ::: statblock
-Price: 1 sp (common), 25 gp (elegant), 2 gp (simple)
-Weight: 3 lbs. (common), 4 lbs. (elegant), 3 lbs. (simple)
+Price: 25 gp
+Weight: 4 lbs.
 :::
 
 A cane is a walking stick fashioned from wood. A cane sports either a metal cap or a curved top

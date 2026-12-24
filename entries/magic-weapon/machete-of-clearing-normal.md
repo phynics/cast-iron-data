@@ -13,7 +13,7 @@ page = "29"
 [fields]
 kind = "item"
 category = "Magic Weapons"
-price = "normal (5,550 gp), animal or plant bane (11,550 gp)"
+price = "5,550 gp"
 weight = "2 lbs."
 slot = "none"
 aura = "faint necromancy"
@@ -26,7 +26,7 @@ caster_level = "3rd"
 Aura: faint necromancy
 CL: 3rd
 Slot: none
-Price: normal (5,550 gp), animal or plant [bane](ref/magic-enh/bane) (11,550 gp)
+Price: 5,550 gp
 Weight: 2 lbs.
 :::
 

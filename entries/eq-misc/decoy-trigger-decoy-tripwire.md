@@ -13,15 +13,15 @@ page = "28"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "60 gp (decoy pressure switch), 120 gp (decoy trap door), 25 gp (decoy tripwire)"
-weight = "- (decoy pressure switch), - (decoy trap door), - (decoy tripwire)"
+price = "25 gp"
+weight = "-"
 +++
 
 ## Decoy trigger
 
 ::: statblock
-Price: 60 gp (decoy pressure switch), 120 gp (decoy trap door), 25 gp (decoy tripwire)
-Weight: - (decoy pressure switch), - (decoy trap door), - (decoy tripwire)
+Price: 25 gp
+Weight: -
 :::
 
 Decoy triggers are misleading mechanisms intended to divert a victim's attention from a real trap by

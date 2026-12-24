@@ -13,15 +13,15 @@ page = "21"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 sp (basic), 30 gp (fancy)"
-weight = "2 lbs. (basic), 6 lbs. (fancy)"
+price = "30 gp"
+weight = "6 lbs."
 +++
 
 ## Pirate clothes
 
 ::: statblock
-Price: 1 sp (basic), 30 gp (fancy)
-Weight: 2 lbs. (basic), 6 lbs. (fancy)
+Price: 30 gp
+Weight: 6 lbs.
 :::
 
 Pirates can appear in a variety of clothing styles, but most wear a basic outfit consisting of a

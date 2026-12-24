@@ -13,15 +13,15 @@ page = "23"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "500 gp (gargantuan), 200 gp (huge), 50 gp (large), 10 gp (medium), 1 gp (small)"
-weight = "10,000 lbs. (gargantuan), 2,000 lbs. (huge), 200 lbs. (large), 20 lbs. (medium), 2 lbs. (small)"
+price = "50 gp"
+weight = "200 lbs."
 +++
 
 ## Oozing vat
 
 ::: statblock
-Price: 500 gp (gargantuan), 200 gp (huge), 50 gp (large), 10 gp (medium), 1 gp (small)
-Weight: 10,000 lbs. (gargantuan), 2,000 lbs. (huge), 200 lbs. (large), 20 lbs. (medium), 2 lbs. (small)
+Price: 50 gp
+Weight: 200 lbs.
 :::
 
 These earthenware vats are made from a special clay sludge dredged from Oenopion's central lake and

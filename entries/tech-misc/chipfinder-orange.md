@@ -13,7 +13,7 @@ page = "40"
 [fields]
 kind = "item"
 category = "Technological Gear"
-price = "3,000 gp (black), 45,500 gp (blue), 500 gp (brown), 14,000 gp (gray), 22,500 gp (green), 60,000 gp (orange), 76,500 gp (prismatic), 33,000 gp (red), 7,500 gp (white)"
+price = "60,000 gp"
 weight = "4 lbs. (all)"
 slot = "none"
 +++
@@ -21,7 +21,7 @@ slot = "none"
 ## Chipfinder
 
 ::: statblock
-Price: 3,000 gp (black), 45,500 gp (blue), 500 gp (brown), 14,000 gp (gray), 22,500 gp (green), 60,000 gp (orange), 76,500 gp (prismatic), 33,000 gp (red), 7,500 gp (white)
+Price: 60,000 gp
 Slot: none
 Weight: 4 lbs. (all)
 Capacity: 10
@@ -32,7 +32,7 @@ Usage: 1 charge/hour
 
 ::: statblock
 Craft DC: 24 (black), DC 29 (blue), DC 23 (brown), DC 26 (gray), DC 27 (green), DC 30 (orange), DC 31 (prismatic), DC 28 (red), DC 25 (white)
-Cost: 1,500 gp (black), 22,750 gp (blue), 500 gp (brown), 7,000 gp (gray), 11,250 gp (green), 30,000 gp (orange), 38,250 gp (prismatic), 16,500 gp (red), 3,750 gp (white)
+Cost: 30,000 gp
 :::
 
 [Craft Technological Item](ref/feat/craft-technological-item),

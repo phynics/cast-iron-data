@@ -19,15 +19,15 @@ page = "181"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "25 gp (huge), 10 gp (large), 5 gp (medium), 2 gp (small)"
-weight = "250 lbs. (huge), 100 lbs. (large), 50 lbs. (medium), 25 lbs. (small)"
+price = "10 gp"
+weight = "100 lbs."
 +++
 
 ## Chest
 
 ::: statblock
-Price: 25 gp (huge), 10 gp (large), 5 gp (medium), 2 gp (small)
-Weight: 250 lbs. (huge), 100 lbs. (large), 50 lbs. (medium), 25 lbs. (small)
+Price: 10 gp
+Weight: 100 lbs.
 :::
 
 The common wooden chest comes in several sizes, including small (2 cubic feet, 1 hit point, break DC

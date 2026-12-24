@@ -13,15 +13,15 @@ page = "28"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "50 gp (trapped disguise kit), 40 gp (trapped scroll case)"
-weight = "8 lbs. (trapped disguise kit), 1 lb. (trapped scroll case)"
+price = "50 gp"
+weight = "8 lbs."
 +++
 
 ## Trapped item
 
 ::: statblock
-Price: 50 gp (trapped disguise kit), 40 gp (trapped scroll case)
-Weight: 8 lbs. (trapped disguise kit), 1 lb. (trapped scroll case)
+Price: 50 gp
+Weight: 8 lbs.
 :::
 
 Kobold artisans are constantly looking for new ways to increase the effectiveness of their traps,

@@ -13,15 +13,15 @@ page = "28"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "2,250 gp (combat-trained), 2,000 gp (common)"
-weight = "8 tons (combat-trained), 8 tons (common)"
+price = "2,250 gp"
+weight = "8 tons"
 +++
 
 ## Mammoth
 
 ::: statblock
-Price: 2,250 gp (combat-trained), 2,000 gp (common)
-Weight: 8 tons (combat-trained), 8 tons (common)
+Price: 2,250 gp
+Weight: 8 tons
 :::
 
 This woollier variety of the mastodon is adapted to cold, and is a larger and more powerfully built

@@ -13,7 +13,7 @@ page = "29"
 [fields]
 kind = "item"
 category = "Piercings"
-price = "3,750 gp (Minor), 6,000 gp (Major), 33,600 gp (Greater)"
+price = "3,750 gp"
 slot = "head"
 aura = "faint transmutation"
 caster_level = "5th"
@@ -25,7 +25,7 @@ caster_level = "5th"
 Aura: faint transmutation
 CL: 5th
 Slot: head
-Price: 3,750 gp (Minor), 6,000 gp (Major), 33,600 gp (Greater)
+Price: 3,750 gp
 Weight: —
 :::
 
@@ -42,5 +42,5 @@ the owner's terrifying presence and inner resolve.
 
 ::: statblock
 Requirements: [Craft Shadow Piercing](ref/feat/craft-shadow-piercing), [fear](ref/spell/fear) (minor and greater), [owl's wisdom](ref/spell/owls-wisdom) (major)
-Cost: 1,875 gp (Minor), 3,000 gp (Major), 16,800 gp (Greater)
+Cost: 1,875 gp
 :::

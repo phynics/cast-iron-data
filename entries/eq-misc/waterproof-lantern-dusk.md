@@ -16,14 +16,14 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "35 gp (normal), 40 gp (waterproof)"
+price = "40 gp"
 weight = "4 lbs."
 +++
 
 ## Dusk lantern
 
 ::: statblock
-Price: 35 gp (normal), 40 gp (waterproof)
+Price: 40 gp
 Weight: 4 lbs.
 Category: Adventuring Gear
 :::

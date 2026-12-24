@@ -16,15 +16,15 @@ page = "184"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "100 gp (adamantine), 20 gp (cold iron), 5 gp (silver)"
-weight = "1/2 lb. (adamantine), 1/2 lb. (cold iron), 1/2 lb. (silver)"
+price = "5 gp"
+weight = "1/2 lb."
 +++
 
 ## Weapon blanch
 
 ::: statblock
-Price: 100 gp (adamantine), 20 gp (cold iron), 5 gp (silver)
-Weight: 1/2 lb. (adamantine), 1/2 lb. (cold iron), 1/2 lb. (silver)
+Price: 5 gp
+Weight: 1/2 lb.
 :::
 
 These silver, alchemical powders have a gritty consistency, appearing at first glance to be simple

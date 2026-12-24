@@ -13,18 +13,18 @@ page = "243"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "5,000 gp (normal), 9,000 gp (greater)"
+price = "5,000 gp"
 weight = "-"
 slot = "neck"
-aura = "faint conjuration and transmutation (normal), moderate conjuration and transmutation (greater)"
-caster_level = "5th (normal), 7th (greater)"
+aura = "faint conjuration and transmutation"
+caster_level = "5th"
 +++
 
 ::: statblock
-Aura: faint conjuration and transmutation (normal), moderate conjuration and transmutation (greater)
-CL: 5th (normal), 7th (greater)
+Aura: faint conjuration and transmutation
+CL: 5th
 Slot: neck
-Price: 5,000 gp (normal), 9,000 gp (greater)
+Price: 5,000 gp
 Weight: -
 :::
 
@@ -56,5 +56,5 @@ but might require other forms of coercion at the GM's discretion.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [reduce animal](ref/spell/reduce-animal), [apport animal](ref/spell/apport-animal) (normal pendant only), [dimension door](ref/spell/dimension-door) (greater pendant only)
-Cost: 2,500 gp (normal), 4,500 gp (greater)
+Cost: 2,500 gp
 :::

@@ -16,7 +16,7 @@ page = "295"
 [fields]
 kind = "item"
 category = "Rods"
-price = "9,000 gp (lesser [up to 3rd-level spells]), 32,500 gp (normal [up to 6th-level spells]), 73,000 gp (greater [all spells])"
+price = "73,000 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "strong (no school)"
@@ -29,7 +29,7 @@ caster_level = "17th"
 Aura: strong (no school)
 CL: 17th
 Slot: none
-Price: 9,000 gp (lesser \[up to 3rd-level spells\]), 32,500 gp (normal \[up to 6th-level spells\]), 73,000 gp (greater \[all spells\])
+Price: 73,000 gp
 Weight: 5 lbs.
 :::
 
@@ -39,5 +39,5 @@ The wielder can cast up to three spells per day as though using the Persistent S
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), [Persistent Spell](ref/feat/persistent-spell)
-Cost: 4,500 gp (lesser), 16,250 gp (normal), 36,500 gp (greater)
+Cost: 36,500 gp
 :::

@@ -16,15 +16,15 @@ page = "158"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "40 gp (average), 80 gp (good), 20 gp (simple), 150 gp (superior)"
-weight = "1 lb. (average), 1 lb. (good), 1 lb. (simple), 1 lb. (superior)"
+price = "80 gp"
+weight = "1 lb."
 +++
 
 ## Lock
 
 ::: statblock
-Price: 40 gp (average), 80 gp (good), 20 gp (simple), 150 gp (superior)
-Weight: 1 lb. (average), 1 lb. (good), 1 lb. (simple), 1 lb. (superior)
+Price: 80 gp
+Weight: 1 lb.
 :::
 
 This can be a padlock, an inset lock in a door or chest, or any other type of keyed lock. The DC to

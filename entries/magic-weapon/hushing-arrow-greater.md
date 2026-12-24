@@ -13,7 +13,7 @@ page = "156"
 [fields]
 kind = "item"
 category = "Magic Weapons"
-price = "normal (547 gp), greater (1,047 gp)"
+price = "1,047 gp"
 weight = "1/20 lb."
 slot = "none"
 aura = "faint illusion"
@@ -26,7 +26,7 @@ caster_level = "5th"
 Aura: faint illusion
 CL: 5th
 Slot: none
-Price: normal (547 gp), greater (1,047 gp)
+Price: 1,047 gp
 Weight: 1/20 lb.
 :::
 
@@ -44,5 +44,5 @@ hushing arrows, except they weigh 1/10 of a pound per bolt.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Heighten Spell](ref/feat/heighten-spell) (greater hushing arrow only), [silence](ref/spell/silence)
-Cost: 277 gp (normal), 577 gp (greater)
+Cost: 527 gp
 :::

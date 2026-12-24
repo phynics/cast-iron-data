@@ -16,18 +16,18 @@ page = "307"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "30,000 gp (lesser), 90,000 gp (greater)"
+price = "30,000 gp"
 weight = "1 lb."
 slot = "head"
-aura = "moderate transmutation (lesser), strong transmutation (greater)"
-caster_level = "6th (lesser), 13th (greater)"
+aura = "moderate transmutation"
+caster_level = "6th"
 +++
 
 ::: statblock
-Aura: moderate transmutation (lesser), strong transmutation (greater)
-CL: 6th (lesser), 13th (greater)
+Aura: moderate transmutation
+CL: 6th
 Slot: head
-Price: 30,000 gp (lesser), 90,000 gp (greater)
+Price: 30,000 gp
 Weight: 1 lb.
 :::
 
@@ -57,5 +57,5 @@ natural armor bonus.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [giant form I](ref/spell/giant-form-1)
-Cost: 15,000 gp (lesser), 45,000 gp (greater)
+Cost: 15,000 gp
 :::

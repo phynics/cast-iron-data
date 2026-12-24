@@ -13,7 +13,7 @@ page = "9"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "18,000 gp (Lesser), 50,000 gp (Normal), 98,000 gp (Greater)"
+price = "18,000 gp"
 weight = "-"
 slot = "headband"
 aura = "moderate evocation"
@@ -26,7 +26,7 @@ caster_level = "10th"
 Aura: moderate evocation
 CL: 10th
 Slot: headband
-Price: 18,000 gp (Lesser), 50,000 gp (Normal), 98,000 gp (Greater)
+Price: 18,000 gp
 Weight: -
 :::
 
@@ -47,5 +47,5 @@ Other esoteric diadem variants exist for other little-known kineticist elements.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), creator must be a 10th-level kineticist with access to the appropriate element
-Cost: 9,000 gp (Lesser), 25,000 gp (Normal), 49,000 gp (Greater)
+Cost: 9,000 gp
 :::

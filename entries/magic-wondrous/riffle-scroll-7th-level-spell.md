@@ -13,7 +13,7 @@ page = "14"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "25 gp (Cantrip), 150 gp (1st-level Spell), 375 gp (2nd-Level Spell), 700 gp (3rd-Level Spell), 1,125 gp (4th-Level Spell), 1,650 gp (5th-Level Spell), 2,275 gp (6th-Level Spell), 3,000 gp (7th-Level Spell), 3,825 gp (8th-Level Spell)"
+price = "3,000 gp"
 weight = "1 lb."
 slot = "none"
 aura = "varies"
@@ -26,7 +26,7 @@ caster_level = "varies"
 Aura: varies
 CL: varies
 Slot: none
-Price: 25 gp (Cantrip), 150 gp (1st-level Spell), 375 gp (2nd-Level Spell), 700 gp (3rd-Level Spell), 1,125 gp (4th-Level Spell), 1,650 gp (5th-Level Spell), 2,275 gp (6th-Level Spell), 3,000 gp (7th-Level Spell), 3,825 gp (8th-Level Spell)
+Price: 3,000 gp
 Weight: 1 lb.
 :::
 
@@ -81,5 +81,5 @@ as a separate effort, meaning that no more than 1 spell can be scribed in a day.
 
 ::: statblock
 Requirements: Scibe Scroll, Silent Spell, the spell to be scribed
-Cost: 12.5 gp (Cantrip), 75 gp (1st-level spell), 187.5 gp (2nd-level spell), 350 gp (3rd-level spell), 562.5 gp (4th-level spell), 825 gp (5th-level spell), 1137.5 gp (6th-level spell), 1500 gp (7th-level spell), 1912.5 gp (8th-level spell)
+Cost: 1500 gp
 :::

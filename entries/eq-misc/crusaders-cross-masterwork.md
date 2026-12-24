@@ -13,15 +13,15 @@ page = "18"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "PFS Legal 50 gp (masterwork), PFS Legal 1 gp (standard)"
-weight = "- (masterwork), - (standard)"
+price = "PFS Legal 50 gp"
+weight = "-"
 +++
 
 ## Crusader's cross (standard)
 
 ::: statblock
-Price: PFS Legal 50 gp (masterwork), PFS Legal 1 gp (standard)
-Weight: - (masterwork), - (standard)
+Price: PFS Legal 50 gp
+Weight: -
 :::
 
 This palm-sized cross has arms of equal length and an emblem etched at the center. When purchased,

@@ -13,15 +13,15 @@ page = "39"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "4,500 gp (combat-trained), 3,000 gp (normal)"
-weight = "6 tons (combat-trained), 6 tons (normal)"
+price = "4,500 gp"
+weight = "6 tons"
 +++
 
 ## Woolly mammoth
 
 ::: statblock
-Price: 4,500 gp (combat-trained), 3,000 gp (normal)
-Weight: 6 tons (combat-trained), 6 tons (normal)
+Price: 4,500 gp
+Weight: 6 tons
 :::
 
 Poached from the Realm of the Mammoth Lords, these hairy pachyderms are used by the orcs of Belkzen

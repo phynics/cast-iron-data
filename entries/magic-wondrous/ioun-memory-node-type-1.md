@@ -13,7 +13,7 @@ page = "78"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "6,000 gp (Type I), 14,000 gp (Type II), 24,000 gp (Type III), 36,000 gp (Type IV)"
+price = "6,000 gp"
 weight = "-"
 slot = "none"
 aura = "strong transmutation"
@@ -26,7 +26,7 @@ caster_level = "13th"
 Aura: strong transmutation
 CL: 13th
 Slot: none
-Price: 6,000 gp (Type I), 14,000 gp (Type II), 24,000 gp (Type III), 36,000 gp (Type IV)
+Price: 6,000 gp
 Weight: -
 :::
 
@@ -55,5 +55,5 @@ of ioun memory node is unaffected.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [awaken construct](ref/spell/awaken-construct)
-Cost: 3,000 gp (Type I), 7,000 gp (Type II), 12,000 gp (Type III), 18,000 gp (Type IV)
+Cost: 3,000 gp
 :::

@@ -13,13 +13,13 @@ page = "99"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 sp, 1 gp (magic)"
-weight = "-, - (magic)"
+price = "1 sp"
+weight = "-"
 +++
 
 ::: statblock
-Price: 1 sp, 1 gp (magic)
-Weight: -, - (magic)
+Price: 1 sp
+Weight: -
 :::
 
 The listed price is for up to four items (such as trousers, an undergarment, shirt, and jacket or

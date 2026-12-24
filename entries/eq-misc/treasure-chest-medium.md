@@ -13,15 +13,15 @@ page = "12"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "7 gp (medium), 37 gp (huge), 15 gp (large), 3 gp (small)"
-weight = "50 lbs. (medium), 250 lbs. (huge), 100 lbs. (large), 25 lbs. (small)"
+price = "7 gp"
+weight = "50 lbs."
 +++
 
 ## Treasure chest
 
 ::: statblock
-Price: 7 gp (medium), 37 gp (huge), 15 gp (large), 3 gp (small)
-Weight: 50 lbs. (medium), 250 lbs. (huge), 100 lbs. (large), 25 lbs. (small)
+Price: 7 gp
+Weight: 50 lbs.
 :::
 
 A treasure chest is a common wooden [chest](ref/eq-misc/chest) treated with resin to make the wood

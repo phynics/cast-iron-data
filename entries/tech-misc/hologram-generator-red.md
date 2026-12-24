@@ -13,7 +13,7 @@ page = "47"
 [fields]
 kind = "item"
 category = "Technological Gear"
-price = "1,000 gp (black), 50,000 gp (blue), 500 gp (brown), 4,000 gp (gray), 30,000 gp (green), 60,000 gp (orange), 90,000 gp (prismatic), 40,000 gp (red), 2,000 gp (white)"
+price = "40,000 gp"
 weight = "1 lb. (all)"
 slot = "none"
 +++
@@ -21,7 +21,7 @@ slot = "none"
 ## Hologram generator
 
 ::: statblock
-Price: 1,000 gp (black), 50,000 gp (blue), 500 gp (brown), 4,000 gp (gray), 30,000 gp (green), 60,000 gp (orange), 90,000 gp (prismatic), 40,000 gp (red), 2,000 gp (white)
+Price: 40,000 gp
 Slot: none
 Weight: 1 lb. (all)
 Capacity: varies
@@ -32,7 +32,7 @@ Usage: 1 charge/round
 
 ::: statblock
 Craft DC: 27 (black), DC 32 (blue), DC 26 (brown), DC 29 (gray), DC 30 (green), DC 33 (orange), DC 34 (prismatic), DC 31 (red), DC 28 (white)
-Cost: 500 gp (black), 25,000 gp (blue), 250 gp (brown), 2,000 gp (gray), 15,000 gp (green), 30,000 gp (orange), 45,000 gp (prismatic), 20,000 gp (red), 1,000 gp (white)
+Cost: 20,000 gp
 :::
 
 [Craft Technological Item](ref/feat/craft-technological-item),

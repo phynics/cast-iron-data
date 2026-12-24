@@ -16,7 +16,7 @@ page = "500"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "2,000 gp (+1), 8,000 gp (+2), 18,000 gp (+3), 32,000 gp (+4), 50,000 gp (+5)"
+price = "2,000 gp"
 weight = "-"
 slot = "neck"
 aura = "faint transmutation"
@@ -29,7 +29,7 @@ caster_level = "5th"
 Aura: faint transmutation
 CL: 5th
 Slot: neck
-Price: 2,000 gp (+1), 8,000 gp (+2), 18,000 gp (+3), 32,000 gp (+4), 50,000 gp (+5)
+Price: 2,000 gp
 Weight: -
 :::
 
@@ -41,5 +41,5 @@ him an enhancement bonus to his natural armor from +1 to +5, depending on the ki
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [barkskin](ref/spell/barkskin), creator's caster level must be at least three times the amulet's bonus
-Cost: 1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5)
+Cost: 1,000 gp
 :::

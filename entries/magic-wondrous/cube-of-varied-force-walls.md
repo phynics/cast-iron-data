@@ -22,7 +22,7 @@ page = "14"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "40,000 gp (discriminating cube), 56,000 gp (cube of varied force walls), 62,000 gp (cube of force), 70,000 gp (independent cube of force, rechargeable cube of force, remote activation cube)"
+price = "56,000 gp"
 weight = "1/2 lb."
 slot = "none"
 aura = "moderate evocation"
@@ -35,7 +35,7 @@ caster_level = "10th"
 Aura: moderate evocation
 CL: 10th
 Slot: none
-Price: 40,000 gp (discriminating cube), 56,000 gp (cube of varied force walls), 62,000 gp (cube of force), 70,000 gp (independent cube of force, rechargeable cube of force, remote activation cube)
+Price: 56,000 gp
 Weight: 1/2 lb.
 :::
 
@@ -113,5 +113,5 @@ this manner.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [mage hand](ref/spell/mage-hand) (remote activation cube only), [summon monster I](ref/spell/summon-monster-1) (discriminating cube only), [wall of force](ref/spell/wall-of-force)
-Cost: 20,000 gp (discriminating cube), 28,000 gp (cube of varied force walls), 31,000 gp (cube of force), 35,000 gp (independent cube of force, rechargeable cube of force, remote activation cube)
+Cost: 28,000 gp
 :::

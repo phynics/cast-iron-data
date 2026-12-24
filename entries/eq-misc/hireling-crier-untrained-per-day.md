@@ -13,15 +13,15 @@ page = "5"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "10 gp per day (masterful), 3 gp per day (skilled), 1 gp per day (trained), 3 sp per day (untrained)"
-weight = "- (masterful), - (skilled), - (trained), - (untrained)"
+price = "3 sp per day"
+weight = "-"
 +++
 
 ## Hireling, crier
 
 ::: statblock
-Price: 10 gp per day (masterful), 3 gp per day (skilled), 1 gp per day (trained), 3 sp per day (untrained)
-Weight: - (masterful), - (skilled), - (trained), - (untrained)
+Price: 3 sp per day
+Weight: -
 :::
 
 A crier can be hired to spread a rumor. An untrained crier usually has a +0 bonus on propaganda

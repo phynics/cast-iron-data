@@ -13,15 +13,15 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "10 gp (treated hemp), 20 gp (woven kelp)"
-weight = "12 lbs. (treated hemp), 5 lbs. (woven kelp)"
+price = "20 gp"
+weight = "5 lbs."
 +++
 
 ## Marine rope
 
 ::: statblock
-Price: 10 gp (treated hemp), 20 gp (woven kelp)
-Weight: 12 lbs. (treated hemp), 5 lbs. (woven kelp)
+Price: 20 gp
+Weight: 5 lbs.
 :::
 
 Rope used by surface dwellers breaks down when submerged for long periods, so undersea dwellers make

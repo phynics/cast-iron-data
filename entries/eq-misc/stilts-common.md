@@ -13,15 +13,15 @@ page = "58"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "2 sp (common), 5 gp (masterwork)"
-weight = "10 lbs. (common), 10 lbs. (masterwork)"
+price = "2 sp"
+weight = "10 lbs."
 +++
 
 ## Stilts
 
 ::: statblock
-Price: 2 sp (common), 5 gp (masterwork)
-Weight: 10 lbs. (common), 10 lbs. (masterwork)
+Price: 2 sp
+Weight: 10 lbs.
 :::
 
 This item consists of a pair of wooden poles with a footrest halfway up. By standing on the

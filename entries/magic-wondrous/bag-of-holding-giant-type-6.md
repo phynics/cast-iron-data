@@ -13,7 +13,7 @@ page = "31"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "12,500 gp (Type V), 15,000 gp (Type VI)"
+price = "15,000 gp"
 weight = "100-150 lbs."
 slot = "none"
 aura = "moderate conjuration"
@@ -26,7 +26,7 @@ caster_level = "9th"
 Aura: moderate conjuration
 CL: 9th
 Slot: none
-Price: 12,500 gp (Type V), 15,000 gp (Type VI)
+Price: 15,000 gp
 Weight: 100-150 lbs.
 :::
 
@@ -49,5 +49,5 @@ creatures, but giants of Huge size or larger sometimes use even greater bags of 
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [secret chest](ref/spell/secret-chest)
-Cost: 6,250 gp (Type V), 7,500 gp (Type VI)
+Cost: 7,500 gp
 :::

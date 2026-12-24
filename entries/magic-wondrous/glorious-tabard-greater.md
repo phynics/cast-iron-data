@@ -13,7 +13,7 @@ page = "7"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "400 gp (Lesser), 3,250 gp (Greater)"
+price = "3,250 gp"
 weight = "2 lbs."
 slot = "body"
 aura = "faint abjuration"
@@ -26,7 +26,7 @@ caster_level = "3rd"
 Aura: faint abjuration
 CL: 3rd
 Slot: body
-Price: 400 gp (Lesser), 3,250 gp (Greater)
+Price: 3,250 gp
 Weight: 2 lbs.
 :::
 
@@ -51,5 +51,5 @@ followers of Iomedae.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [veil of heaven](ref/spell/veil-of-heaven), [weapons against evil](ref/spell/weapons-against-evil) (greater glorious tabard only), creator must be a member of Glorious Reclamation and follower of Iomedae
-Cost: 200 gp (Lesser), 1,625 gp (Greater)
+Cost: 1,625 gp
 :::

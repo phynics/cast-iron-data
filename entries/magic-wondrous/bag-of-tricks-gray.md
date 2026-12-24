@@ -13,7 +13,7 @@ page = "62"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "3,400 gp (Gray), 4,500 gp (Aquamarine), 8,500 gp (Rust), 16,000 gp (Tan)"
+price = "3,400 gp"
 weight = "1 lb."
 slot = "none"
 aura = "faint conjuration"
@@ -26,7 +26,7 @@ caster_level = "3rd"
 Aura: faint conjuration
 CL: 3rd
 Slot: none
-Price: 3,400 gp (Gray), 4,500 gp (Aquamarine), 8,500 gp (Rust), 16,000 gp (Tan)
+Price: 3,400 gp
 Weight: 1 lb.
 :::
 
@@ -87,5 +87,5 @@ a rider.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [summon nature's ally II](ref/spell/summon-natures-ally-2) (aquamarine, gray), [summon nature's ally III](ref/spell/summon-natures-ally-3) (rust), or [summon nature's ally V](ref/spell/summon-natures-ally-5) (tan)
-Cost: 1,700 gp (Gray), 2,250 gp (Aquamarine), 4,250 gp (Rust), 8,000 gp (Tan)
+Cost: 1,700 gp
 :::

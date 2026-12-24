@@ -13,7 +13,7 @@ page = "55"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "500 gp (+1 bonus), 2,000 gp (+2 bonus), 4,500 gp (+3 bonus), 8,000 gp (+4 bonus), 12,500 gp (+5 bonus)"
+price = "8,000 gp"
 weight = "1 lb."
 slot = "shoulders"
 aura = "faint abjuration"
@@ -26,7 +26,7 @@ caster_level = "5th"
 Aura: faint abjuration
 CL: 5th
 Slot: shoulders
-Price: 500 gp (+1 bonus), 2,000 gp (+2 bonus), 4,500 gp (+3 bonus), 8,000 gp (+4 bonus), 12,500 gp (+5 bonus)
+Price: 8,000 gp
 Weight: 1 lb.
 :::
 
@@ -46,5 +46,5 @@ resistance bonus it applies automatically reverts back to Will saves.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [entropic shield](ref/spell/entropic-shield), [resistance](ref/spell/resistance), creator must be chaotic, creator's caster level must be at least three times the cloak's bonus
-Cost: 250 gp (+1 bonus), 1,000 gp (+2 bonus), 2,250 gp (+3 bonus), 4,000 gp (+4 bonus), 6,250 gp (+5 bonus)
+Cost: 4,000 gp
 :::

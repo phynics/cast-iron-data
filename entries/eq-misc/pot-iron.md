@@ -16,15 +16,15 @@ page = "158"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "8 sp (common, iron), 2,001 gp (mithral)"
-weight = "4 lbs. (common, iron), 2 lbs. (mithral)"
+price = "8 sp"
+weight = "4 lbs."
 +++
 
 ## Pot
 
 ::: statblock
-Price: 8 sp (common, iron), 2,001 gp (mithral)
-Weight: 4 lbs. (common, iron), 2 lbs. (mithral)
+Price: 8 sp
+Weight: 4 lbs.
 :::
 
 This 8-inch-diameter iron pot is sturdy and has feet, a lid, and a rounded handle. It can hold

@@ -13,15 +13,15 @@ page = "56"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 sp (mundane), 8 gp (potion)"
-weight = "1 lb. (mundane), - (potion)"
+price = "1 sp"
+weight = "1 lb."
 +++
 
 ## Sureseal bladder
 
 ::: statblock
-Price: 1 sp (mundane), 8 gp (potion)
-Weight: 1 lb. (mundane), - (potion)
+Price: 1 sp
+Weight: 1 lb.
 :::
 
 While [potion sponges](ref/eq-misc/potion-sponge) are a reasonable enough method for air-breathers

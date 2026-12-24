@@ -16,7 +16,7 @@ page = "14"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "900 gp (Blue, Green, Orange, Red, Silver, and Yellow), 1,800 gp (Black and White)"
+price = "1,800 gp"
 weight = "-"
 slot = "none"
 aura = "moderate (school varies)"
@@ -29,7 +29,7 @@ caster_level = "7th"
 Aura: moderate (school varies)
 CL: 7th
 Slot: none
-Price: 900 gp (Blue, Green, Orange, Red, Silver, and Yellow), 1,800 gp (Black and White)
+Price: 1,800 gp
 Weight: -
 :::
 
@@ -64,5 +64,5 @@ their effects.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item); [blur](ref/spell/blur) (black), [clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance) (yellow), [death ward](ref/spell/death-ward) (white), [expeditious retreat](ref/spell/expeditious-retreat) (blue), [heroism](ref/spell/heroism) (green), [resist energy](ref/spell/resist-energy) (red), [shield of faith](ref/spell/shield-of-faith) (silver), [stoneskin](ref/spell/stoneskin) (orange)
-Cost: 900 gp (black and white paint), 450 gp (all other paints)
+Cost: 900 gp
 :::

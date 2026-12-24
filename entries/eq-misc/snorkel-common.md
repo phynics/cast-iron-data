@@ -13,15 +13,15 @@ page = "57"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "5 sp (common), 5 gp (masterwork)"
-weight = "- (common), - (masterwork)"
+price = "5 sp"
+weight = "-"
 +++
 
 ## Snorkel
 
 ::: statblock
-Price: 5 sp (common), 5 gp (masterwork)
-Weight: - (common), - (masterwork)
+Price: 5 sp
+Weight: -
 :::
 
 This waterproof wooden tube has a curved end with a mouthpiece. When you hold the mouthpiece in your

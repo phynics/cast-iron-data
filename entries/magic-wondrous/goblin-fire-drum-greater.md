@@ -13,7 +13,7 @@ page = "300"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "2,000 gp (Normal), 4,500 gp (Greater)"
+price = "4,500 gp"
 weight = "1 lb."
 slot = "none"
 aura = "faint transmutation"
@@ -26,7 +26,7 @@ caster_level = "3rd"
 Aura: faint transmutation
 CL: 3rd
 Slot: none
-Price: 2,000 gp (Normal), 4,500 gp (Greater)
+Price: 4,500 gp
 Weight: 1 lb.
 :::
 
@@ -49,5 +49,5 @@ _[pyrotechnics](ref/spell/pyrotechnics)_ once per day.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [pyrotechnics](ref/spell/pyrotechnics), [spark](ref/spell/spark)
-Cost: 1,000 gp (Normal), 2,250 gp (Greater)
+Cost: 2,250 gp
 :::

@@ -16,15 +16,15 @@ page = "15"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "3 cp (common), 6 gp (Osirian wise-eye)"
-weight = "8 lbs. (common), 8 lbs. (Osirian wise-eye)"
+price = "3 cp"
+weight = "8 lbs."
 +++
 
 ## Cat
 
 ::: statblock
-Price: 3 cp (common), 6 gp (Osirian wise-eye)
-Weight: 8 lbs. (common), 8 lbs. (Osirian wise-eye)
+Price: 3 cp
+Weight: 8 lbs.
 :::
 
 These Tiny animals are often kept as pets or familiars. Though small, they are excellent hunters.

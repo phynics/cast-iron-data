@@ -13,17 +13,17 @@ page = "38"
 [fields]
 kind = "item"
 category = "Cybertech"
-price = "8,000 gp (Mark I), 32,000 gp (Mark II), 72,000 gp (Mark III)"
-weight = "5 lbs. (Mark I), 5 lbs. (Mark II), 5 lbs. (Mark III)"
+price = "32,000 gp"
+weight = "5 lbs."
 slot = "body"
 +++
 
 ## Thoracic Nanite Chamber (Mark I)
 
 ::: statblock
-Price: 8,000 gp (Mark I), 32,000 gp (Mark II), 72,000 gp (Mark III)
+Price: 32,000 gp
 Slot: body
-Weight: 5 lbs. (Mark I), 5 lbs. (Mark II), 5 lbs. (Mark III)
+Weight: 5 lbs.
 Install: DC 24 (Mark I), DC 28 (Mark II), DC 36 (Mark III)
 Implantation: 2 (Mark I), 4 (Mark II), 8 (Mark III)
 :::
@@ -32,7 +32,7 @@ Implantation: 2 (Mark I), 4 (Mark II), 8 (Mark III)
 
 ::: statblock
 Craft DC: 24 (Mark I), DC 28 (Mark II), DC 32 (Mark III)
-Cost: 4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)
+Cost: 16,000 gp
 :::
 
 [Craft Cybernetics](ref/feat/craft-cybernetics), [cybernetics lab](ref/rule/crafting-laboratories)

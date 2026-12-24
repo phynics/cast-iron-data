@@ -13,14 +13,13 @@ page = "87"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "-"
+price = "1 cp per mile"
 +++
 
 ## Raft
 
 ::: statblock
-Price: -
-Price of Passage: (per mile) 1 cp
+Price: 1 cp per mile
 Category: Transport, Sea
 :::
 

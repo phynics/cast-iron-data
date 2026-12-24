@@ -16,15 +16,15 @@ page = "159"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "2 sp (common, pitcher), 10 gp (fine, bottle)"
-weight = "6 lbs. (common, pitcher), 1-1/2 lbs. (fine, bottle)"
+price = "10 gp"
+weight = "1-1/2 lbs."
 +++
 
 ## Wine
 
 ::: statblock
-Price: 2 sp (common, pitcher), 10 gp (fine, bottle)
-Weight: 6 lbs. (common, pitcher), 1-1/2 lbs. (fine, bottle)
+Price: 10 gp
+Weight: 1-1/2 lbs.
 :::
 
 Wine is made from fermented fruit juice, usually grapes, but also sometimes berries, apples, or even

@@ -13,7 +13,7 @@ page = "213"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "9,000 gp (normal), 20,000 gp (greater)"
+price = "9,000 gp"
 weight = "1 lb."
 slot = "belt"
 aura = "faint transmutation"
@@ -24,7 +24,7 @@ caster_level = "5th"
 Aura: faint transmutation
 CL: 5th
 Slot: belt
-Price: 9,000 gp (normal), 20,000 gp (greater)
+Price: 9,000 gp
 Weight: 1 lb.
 :::
 
@@ -48,5 +48,5 @@ alignment to that of the corresponding planes.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [beast shape I](ref/spell/beast-shape-1), [neutralize poison](ref/spell/neutralize-poison), [summon nature's ally II](ref/spell/summon-natures-ally-2) (normal); Craft Wondrous Item, _beast shape I, neutralize poison,_ [summon monster II](ref/spell/summon-monster-2) or _[summon nature's ally II](ref/spell/summon-natures-ally-2),_ [bull's strength](ref/spell/bulls-strength), [cat's grace](ref/spell/cats-grace) (greater)
-Cost: 4,500 gp (normal), 10,000 gp (greater)
+Cost: 4,500 gp
 :::

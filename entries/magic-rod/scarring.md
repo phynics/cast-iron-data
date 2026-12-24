@@ -35,5 +35,5 @@ using the Scarring Spell feat.
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), [Scarring Spell](ref/feat/scarring-spell)
-Cost: 1,500 gp (lesser), 5,500 gp (normal), 22,250 gp (greater)
+Cost: 1,500 gp (lesser), 5,500 gp (normal), 12,250 gp (greater)
 :::

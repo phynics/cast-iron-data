@@ -16,15 +16,15 @@ page = "56, 58"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "100 gp (gold), 5 gp (iron), 500 gp (cold iron or platinum), 25 gp (silver), 1 gp (wooden)"
-weight = "1 lb. (gold, iron, cold iron, platinum, silver), - (wooden)"
+price = "500 gp"
+weight = "1 lb."
 +++
 
 ## Holy symbol
 
 ::: statblock
-Price: 100 gp (gold), 5 gp (iron), 500 gp (cold iron or platinum), 25 gp (silver), 1 gp (wooden)
-Weight: 1 lb. (gold, iron, cold iron, platinum, silver), - (wooden)
+Price: 500 gp
+Weight: 1 lb.
 :::
 
 A holy symbol focuses positive energy and is used by good clerics and paladins (or by neutral

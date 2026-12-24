@@ -13,7 +13,7 @@ page = "46"
 [fields]
 kind = "item"
 category = "Magic Weapons"
-price = "0 wishes (32,065 gp), 1 wish (72,365 gp), 2 wishes (112,665 gp), 3 wishes (152,965 gp)"
+price = "32,065 gp"
 weight = "4 lbs."
 slot = "none"
 aura = "strong evocation"
@@ -26,7 +26,7 @@ caster_level = "17th"
 Aura: strong evocation
 CL: 17th
 Slot: none
-Price: 0 wishes (32,065 gp), 1 wish (72,365 gp), 2 wishes (112,665 gp), 3 wishes (152,965 gp)
+Price: 32,065 gp
 Weight: 4 lbs.
 :::
 
@@ -42,5 +42,5 @@ grants the daily use of its reroll power.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [miracle](ref/spell/miracle) or [wish](ref/spell/wish)
-Cost: 16,190 gp (0 wishes), 48,840 gp (1 wish), 81,490 gp (2 wishes), 114,140 gp (3 wishes)
+Cost: 16,190 gp
 :::

@@ -13,15 +13,15 @@ page = "58"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "150 gp (adamantine), 30 gp (common)"
-weight = "- (adamantine), - (common)"
+price = "30 gp"
+weight = "-"
 +++
 
 ## Wire saw
 
 ::: statblock
-Price: 150 gp (adamantine), 30 gp (common)
-Weight: - (adamantine), - (common)
+Price: 30 gp
+Weight: -
 :::
 
 This flexible saw consists of an abrasive wire hooked to two metal rings. By feeding the wire around

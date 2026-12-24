@@ -13,7 +13,7 @@ page = "149"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,500 gp (+1, +2R), 6,000 gp (+2, +3R), 13,500 gp (+3, +4R), 24,000 gp (+4, +5R), 37,500 gp (+5/+6 Reflex)"
+price = "1,500 gp"
 weight = "1 lb."
 slot = "shoulders"
 aura = "moderate abjuration"
@@ -26,7 +26,7 @@ caster_level = "7th"
 Aura: moderate abjuration
 CL: 7th
 Slot: shoulders
-Price: 1,500 gp (+1, +2R), 6,000 gp (+2, +3R), 13,500 gp (+3, +4R), 24,000 gp (+4, +5R), 37,500 gp (+5/+6 Reflex)
+Price: 1,500 gp
 Weight: 1 lb.
 :::
 
@@ -40,5 +40,5 @@ throw on the reroll, she can't use this ability again for 24 hours.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Mythic Crafter](ref/feat/mythic-crafter), [resistance](ref/spell/resistance), the creator must have the mythic saves ability
-Cost: 750 gp (+1, +2R), 3,000 gp (+2, +3R), 6,750 gp (+3, +4R), 12,000 gp (+4, +5R), 18,750 gp (+5/+6 Reflex)
+Cost: 750 gp
 :::

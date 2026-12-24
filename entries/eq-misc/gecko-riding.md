@@ -16,15 +16,15 @@ page = "105"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "300 gp (riding), 400 gp (riding, combat trained)"
-weight = "1,200 lbs. (riding), 1,500 lbs. (riding, combat trained)"
+price = "300 gp"
+weight = "1,200 lbs."
 +++
 
 ## Gecko
 
 ::: statblock
-Price: 300 gp (riding), 400 gp (riding, combat trained)
-Weight: 1,200 lbs. (riding), 1,500 lbs. (riding, combat trained)
+Price: 300 gp
+Weight: 1,200 lbs.
 :::
 
 Larger than even giant geckos, these mammoth lizards have been specifically bred to be used as

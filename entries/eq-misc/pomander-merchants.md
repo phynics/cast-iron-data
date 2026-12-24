@@ -13,15 +13,15 @@ page = "24"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "12 gp (merchant's), 225 gp (noble's)"
-weight = "1/2 lb. (merchant's), 1/2 lb. (noble's)"
+price = "12 gp"
+weight = "1/2 lb."
 +++
 
 ## Pomander
 
 ::: statblock
-Price: 12 gp (merchant's), 225 gp (noble's)
-Weight: 1/2 lb. (merchant's), 1/2 lb. (noble's)
+Price: 12 gp
+Weight: 1/2 lb.
 :::
 
 A pomander is a waxy concoction of resin, flower essence, powdered spices, musk, and ambergris in a

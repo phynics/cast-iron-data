@@ -13,15 +13,15 @@ page = "95"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "4 sp (gallon), 8 cp (mug)"
-weight = "8 lbs. (gallon), 1 lb. (mug)"
+price = "4 sp"
+weight = "8 lbs."
 +++
 
 ## Applejack
 
 ::: statblock
-Price: 4 sp (gallon), 8 cp (mug)
-Weight: 8 lbs. (gallon), 1 lb. (mug)
+Price: 4 sp
+Weight: 8 lbs.
 :::
 
 This even stronger version of hard cider is typically made by allowing hard cider to freeze during

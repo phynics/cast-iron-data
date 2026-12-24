@@ -13,15 +13,15 @@ page = "16"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "200 gp (expanded), 50 gp (standard)"
-weight = "5 lbs. (expanded), 3 lbs. (standard)"
+price = "50 gp"
+weight = "3 lbs."
 +++
 
 ## Linguist's codex
 
 ::: statblock
-Price: 200 gp (expanded), 50 gp (standard)
-Weight: 5 lbs. (expanded), 3 lbs. (standard)
+Price: 50 gp
+Weight: 3 lbs.
 :::
 
 This leather-bound reference tome contains several alphabets used in the various languages of

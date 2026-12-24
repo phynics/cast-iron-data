@@ -35,5 +35,5 @@ though using the Furious Spell feat.
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), [Furious Spell](ref/feat/furious-spell)
-Cost: 1,500 gp (lesser), 5,500 gp (normal), 22,250 gp (greater)
+Cost: 1,500 gp (lesser), 5,500 gp (normal), 12,250 gp (greater)
 :::

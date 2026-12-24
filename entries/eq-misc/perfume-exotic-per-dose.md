@@ -25,15 +25,15 @@ page = "57"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 gp/dose Perfume (common), 100 gp/dose Perfume (exotic), 10 gp/dose Perfume (rare)"
-weight = "- Perfume (common), - Perfume (exotic), - Perfume (rare)"
+price = "100 gp/dose"
+weight = "-"
 +++
 
 ## Perfume/Cologne
 
 ::: statblock
-Price: 1 gp/dose Perfume (common), 100 gp/dose Perfume (exotic), 10 gp/dose Perfume (rare)
-Weight: - Perfume (common), - Perfume (exotic), - Perfume (rare)
+Price: 100 gp/dose
+Weight: -
 :::
 
 Perfume and cologne are common accessories for those who hope to avoid offending through scent.

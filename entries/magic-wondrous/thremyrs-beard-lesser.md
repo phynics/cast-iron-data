@@ -13,7 +13,7 @@ page = "33"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "35,250 gp (Lesser), 42,250 gp (Greater)"
+price = "35,250 gp"
 weight = "2 lbs."
 slot = "head"
 aura = "strong evocation"
@@ -26,7 +26,7 @@ caster_level = "13th"
 Aura: strong evocation
 CL: 13th
 Slot: head
-Price: 35,250 gp (Lesser), 42,250 gp (Greater)
+Price: 35,250 gp
 Weight: 2 lbs.
 :::
 
@@ -54,5 +54,5 @@ confirmation roll and take the worse result.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [grasping hand](ref/spell/grasping-hand) (lesser and greater), [ill omen](ref/spell/ill-omen) (greater)
-Cost: 17,625 gp (Lesser), 21,125 gp (Greater)
+Cost: 17,625 gp
 :::

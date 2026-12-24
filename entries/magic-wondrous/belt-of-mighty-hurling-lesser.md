@@ -13,18 +13,18 @@ page = "209-210"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "14,000 gp (lesser), 42,000 (greater)"
+price = "14,000 gp"
 weight = "1 lb."
 slot = "belt"
 aura = "moderate transmutation"
-caster_level = "8th (lesser), 12th (greater)"
+caster_level = "8th"
 +++
 
 ::: statblock
 Aura: moderate transmutation
-CL: 8th (lesser), 12th (greater)
+CL: 8th
 Slot: belt
-Price: 14,000 gp (lesser), 42,000 (greater)
+Price: 14,000 gp
 Weight: 1 lb.
 :::
 
@@ -45,5 +45,5 @@ bonus to Strength as a temporary ability bonus for the first 24 hours the belt i
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bull's strength](ref/spell/bulls-strength), [longshot](ref/spell/longshot), [returning weapon](ref/spell/returning-weapon) (greater belt of mighty hurling only)
-Cost: 7,000 gp (lesser), 21,000 gp (greater)
+Cost: 7,000 gp
 :::

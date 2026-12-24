@@ -13,7 +13,7 @@ page = "260"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "6,800 gp (normal), 15,000 gp (communal)"
+price = "15,000 gp"
 weight = "2 lbs."
 slot = "none"
 aura = "moderate evocation"
@@ -26,7 +26,7 @@ caster_level = "9th"
 Aura: moderate evocation
 CL: 9th
 Slot: none
-Price: 6,800 gp (normal), 15,000 gp (communal)
+Price: 15,000 gp
 Weight: 2 lbs.
 :::
 
@@ -51,5 +51,5 @@ day.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [divine favor](ref/spell/divine-favor), [hallow](ref/spell/hallow) (communal only)
-Cost: 3,400 gp (normal), 7,500 gp (communal)
+Cost: 7,500 gp
 :::

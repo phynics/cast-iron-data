@@ -13,20 +13,20 @@ page = "219"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "2,000 gp (normal), 9,200 gp (greater)"
+price = "9,200 gp"
 weight = "2 lbs."
 slot = "belt"
-aura = "faint conjuration and necromancy (normal), moderate conjuration and necromancy (greater)"
-caster_level = "3rd (normal), 7th (greater)"
+aura = "moderate conjuration and necromancy"
+caster_level = "7th"
 +++
 
 ## Channel-Thieving Belt
 
 ::: statblock
-Aura: faint conjuration and necromancy (normal), moderate conjuration and necromancy (greater)
-CL: 3rd (normal), 7th (greater)
+Aura: moderate conjuration and necromancy
+CL: 7th
 Slot: belt
-Price: 2,000 gp (normal), 9,200 gp (greater)
+Price: 9,200 gp
 Weight: 2 lbs.
 :::
 
@@ -45,5 +45,5 @@ energy.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [cure light wounds](ref/spell/cure-light-wounds) and [inflict light wounds](ref/spell/inflict-light-wounds) (normal belt), [cure serious wounds](ref/spell/cure-serious-wounds) and [inflict serious wounds](ref/spell/inflict-serious-wounds) (greater belt)
-Cost: 1,000 gp (normal), 4,600 gp (greater belt)
+Cost: 4,600 gp
 :::

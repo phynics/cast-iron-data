@@ -13,7 +13,7 @@ page = "9"
 [fields]
 kind = "item"
 category = "Magic Special Abilities"
-price = "light armor (+1,000 gp), shield (+1,000 gp), medium/heavy armor (+2,000 gp)"
+price = "+2,000 gp"
 weight = "-"
 slot = "armor"
 aura = "faint transmutation"
@@ -26,7 +26,7 @@ caster_level = "5th"
 Aura: faint transmutation
 CL: 5th
 Slot: armor
-Price: light armor (+1,000 gp), shield (+1,000 gp), medium/heavy armor (+2,000 gp)
+Price: +2,000 gp
 Weight: -
 :::
 
@@ -37,5 +37,5 @@ other armor check penalties apply as normal.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [water walk](ref/spell/water-walk)
-Cost: 500 gp (light armor or shield), 1,000 gp (medium or heavy armor)
+Cost: 1,000 gp
 :::

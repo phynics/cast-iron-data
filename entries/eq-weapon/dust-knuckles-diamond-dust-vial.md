@@ -13,15 +13,15 @@ page = "209"
 [fields]
 kind = "item"
 category = "Weapons"
-price = "1.25 gp, 25 gp (diamond dust vial), 25 gp (gloves)"
-weight = "- (1 vial), - (diamond dust vial), 0.5 lb. (gloves)"
+price = "25 gp"
+weight = "-"
 +++
 
 ## Dust knuckles
 
 ::: statblock
-Price: 1.25 gp, 25 gp (diamond dust vial), 25 gp (gloves)
-Weight: - (1 vial), - (diamond dust vial), 0.5 lb. (gloves)
+Price: 25 gp
+Weight: -
 :::
 
 This fingerless leather glove includes four small pouches along the knuckle line into which you can

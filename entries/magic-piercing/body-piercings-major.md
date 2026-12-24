@@ -13,7 +13,7 @@ page = "28"
 [fields]
 kind = "item"
 category = "Piercings"
-price = "1,800 gp (Minor), 2,400 gp (Major), 3,200 gp (Greater)"
+price = "2,400 gp"
 slot = "body"
 aura = "faint transmutation"
 caster_level = "3rd"
@@ -25,7 +25,7 @@ caster_level = "3rd"
 Aura: faint transmutation
 CL: 3rd
 Slot: body
-Price: 1,800 gp (Minor), 2,400 gp (Major), 3,200 gp (Greater)
+Price: 2,400 gp
 Weight: —
 :::
 
@@ -45,5 +45,5 @@ not wearing armor or bulky clothing, and is considered proficient with armor spi
 
 ::: statblock
 Requirements: [Craft Shadow Piercing](ref/feat/craft-shadow-piercing), [Improved Grapple](ref/feat/improved-grapple), [magic weapon](ref/spell/magic-weapon)
-Cost: 900 gp (Minor), 1,200 gp (Major), 1,600 gp (Greater)
+Cost: 1,200 gp
 :::

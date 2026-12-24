@@ -13,7 +13,7 @@ page = "30"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "900 gp (3 tricks), 1,600 gp (4 tricks), 2,500 gp (5 tricks)"
+price = "900 gp"
 weight = "2 lbs."
 slot = "head"
 aura = "faint divination"
@@ -26,7 +26,7 @@ caster_level = "5th"
 Aura: faint divination
 CL: 5th
 Slot: head
-Price: 900 gp (3 tricks), 1,600 gp (4 tricks), 2,500 gp (5 tricks)
+Price: 900 gp
 Weight: 2 lbs.
 :::
 
@@ -42,5 +42,5 @@ found in a bridle of tricks are attack, defend, fetch, guard, and heel.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [speak with animals](ref/spell/speak-with-animals), creator must have 5 ranks in the Handle Animal skill
-Cost: 450 gp (3 tricks), 800 gp (4 tricks), 1,250 gp (5 tricks)
+Cost: 450 gp
 :::

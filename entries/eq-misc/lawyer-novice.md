@@ -13,15 +13,15 @@ page = "99"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "3 gp (competent), 10 gp (experienced), 5 sp (novice)"
-weight = "- (competent), - (experienced), - (novice)"
+price = "5 sp"
+weight = "-"
 +++
 
 ## Lawyer
 
 ::: statblock
-Price: 3 gp (competent), 10 gp (experienced), 5 sp (novice)
-Weight: - (competent), - (experienced), - (novice)
+Price: 5 sp
+Weight: -
 :::
 
 A lawyer is a person who knows and practices law. A lawyer writes and interprets contracts,

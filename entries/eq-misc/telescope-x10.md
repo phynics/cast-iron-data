@@ -13,15 +13,15 @@ page = "27"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "2,000 gp (×10), 8,000 gp (×250), 4,000 gp (×50)"
-weight = "12 lbs. (×10), 44 lbs. (×250), 23 lbs. (×50)"
+price = "2,000 gp"
+weight = "12 lbs."
 +++
 
 ## Telescope
 
 ::: statblock
-Price: 2,000 gp (×10), 8,000 gp (×250), 4,000 gp (×50)
-Weight: 12 lbs. (×10), 44 lbs. (×250), 23 lbs. (×50)
+Price: 2,000 gp
+Weight: 12 lbs.
 :::
 
 This basic, semi-portable telescope allows the user to see greater detail on very distant objects.

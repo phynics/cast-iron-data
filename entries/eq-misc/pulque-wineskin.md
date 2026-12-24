@@ -13,15 +13,15 @@ page = "95"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 sp (cup), 4 sp (wineskin)"
-weight = "1/2 lb. (cup), 2 lbs. (wineskin)"
+price = "4 sp"
+weight = "2 lbs."
 +++
 
 ## Pulque
 
 ::: statblock
-Price: 1 sp (cup), 4 sp (wineskin)
-Weight: 1/2 lb. (cup), 2 lbs. (wineskin)
+Price: 4 sp
+Weight: 2 lbs.
 :::
 
 This nutritious milk-colored alcoholic beverage is fermented from the heart of the agave or century

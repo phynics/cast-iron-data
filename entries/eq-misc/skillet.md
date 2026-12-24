@@ -13,13 +13,13 @@ page = "57"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "8 sp (common), 2,001 gp (mithral)"
-weight = "4 lbs. (common), 2 lbs. (mithral)"
+price = "8 sp"
+weight = "4 lbs."
 +++
 
 ::: statblock
-Price: 8 sp (common), 2,001 gp (mithral)
-Weight: 4 lbs. (common), 2 lbs. (mithral)
+Price: 8 sp
+Weight: 4 lbs.
 :::
 
 This 8-inch-diameter skillet has a long handle and feet so you can rest it on a fire or hot coals.

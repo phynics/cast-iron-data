@@ -17,7 +17,7 @@ page = "292"
 [fields]
 kind = "item"
 category = "Rings"
-price = "250 gp (prisoner's), 16,000 gp (jailer's)"
+price = "16,000 gp"
 weight = "-"
 slot = "ring"
 aura = "moderate divination"
@@ -30,7 +30,7 @@ caster_level = "8th"
 Aura: moderate divination
 CL: 8th
 Slot: ring
-Price: 250 gp (prisoner's), 16,000 gp (jailer's)
+Price: 16,000 gp
 Weight: -
 :::
 
@@ -50,5 +50,5 @@ familiar to the jailer for the purposes of spells such as _[scrying](ref/spell/s
 
 ::: statblock
 Requirements: [Forge Ring](ref/feat/forge-ring), [scrying](ref/spell/scrying), [status](ref/spell/status)
-Cost: 125 gp (prisoner's), 8,000 gp (jailer's)
+Cost: 8,000 gp
 :::

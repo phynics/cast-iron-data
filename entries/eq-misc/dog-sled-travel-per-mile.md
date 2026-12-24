@@ -16,14 +16,13 @@ page = "67"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "20 gp"
+price = "3 cp per mile"
 +++
 
 ## Dog sled
 
 ::: statblock
-Price: 20 gp
-Price of Passage: (per mile) 3 cp
+Price: 3 cp per mile
 Category: Transport, Land
 :::
 

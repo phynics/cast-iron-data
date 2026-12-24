@@ -13,15 +13,15 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "75 gp, 100 gp (hard labor), 50 gp (household), 100 gp (slip, halfling), 500 gp (specialized)"
-weight = "175 lbs., 200 lbs. (hard labor), 130 lbs. (household), 39 lbs. (slip, halfling), 160 lbs. (specialized)"
+price = "100 gp"
+weight = "200 lbs."
 +++
 
 ## Slave
 
 ::: statblock
-Price: 75 gp, 100 gp (hard labor), 50 gp (household), 100 gp (slip, halfling), 500 gp (specialized)
-Weight: 175 lbs., 200 lbs. (hard labor), 130 lbs. (household), 39 lbs. (slip, halfling), 160 lbs. (specialized)
+Price: 100 gp
+Weight: 200 lbs.
 :::
 
 Sentient creatures sold to perform a multitude of tasks all fall under the category of slaves. Most

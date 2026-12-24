@@ -13,7 +13,7 @@ page = "23"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,000 gp (Silver), 2,000 gp (Cold Iron), 5,000 gp (Adamantine)"
+price = "5,000 gp"
 weight = "1 lb."
 slot = "wrists"
 aura = "moderate transmutation"
@@ -26,7 +26,7 @@ caster_level = "9th"
 Aura: moderate transmutation
 CL: 9th
 Slot: wrists
-Price: 1,000 gp (Silver), 2,000 gp (Cold Iron), 5,000 gp (Adamantine)
+Price: 5,000 gp
 Weight: 1 lb.
 :::
 
@@ -47,5 +47,5 @@ therefore affect thrown weapons or ranged weapon ammunition.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [major creation](ref/spell/major-creation)
-Cost: 500 gp (Silver), 1,000 gp (Cold Iron), 2,500 gp (Adamantine)
+Cost: 2,500 gp
 :::

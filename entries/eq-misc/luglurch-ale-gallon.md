@@ -13,14 +13,14 @@ page = "10"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 gp/gallon, 4 sp/mug"
+price = "1 gp/gallon"
 weight = "-"
 +++
 
 ## Luglurch Ale
 
 ::: statblock
-Price: 1 gp/gallon, 4 sp/mug
+Price: 1 gp/gallon
 Weight: -
 Category: Food/Drink
 :::

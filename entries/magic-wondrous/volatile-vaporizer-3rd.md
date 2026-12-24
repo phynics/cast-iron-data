@@ -13,7 +13,7 @@ page = "324"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "2,200 gp (1st), 3,000 gp (2nd), 3,800 gp (3rd)"
+price = "3,800 gp"
 weight = "-"
 slot = "none"
 aura = "faint transmutation"
@@ -26,7 +26,7 @@ caster_level = "4th"
 Aura: faint transmutation
 CL: 4th
 Slot: none
-Price: 2,200 gp (1st), 3,000 gp (2nd), 3,800 gp (3rd)
+Price: 3,800 gp
 Weight: -
 :::
 
@@ -44,5 +44,5 @@ not mutagens, extracts, or magical oils.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [alchemical allocation](ref/spell/alchemical-allocation)
-Cost: 1,100 gp (1st), 1,500 gp (2nd), 1,900 gp (3rd)
+Cost: 1,900 gp
 :::

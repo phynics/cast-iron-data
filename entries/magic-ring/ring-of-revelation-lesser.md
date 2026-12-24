@@ -17,7 +17,7 @@ page = "293"
 [fields]
 kind = "item"
 category = "Rings"
-price = "10,000 gp (lesser), 16,000 gp (greater), 24,000 gp (superior)"
+price = "10,000 gp"
 weight = "-"
 slot = "ring"
 aura = "moderate varies"
@@ -30,7 +30,7 @@ caster_level = "11th"
 Aura: moderate varies
 CL: 11th
 Slot: ring
-Price: 10,000 gp (lesser), 16,000 gp (greater), 24,000 gp (superior)
+Price: 10,000 gp
 Weight: -
 :::
 
@@ -54,5 +54,5 @@ the oracle to be 11th level or higher.
 
 ::: statblock
 Requirements: [Forge Ring](ref/feat/forge-ring), creator must be an oracle with the desired revelation
-Cost: 5,000 gp (lesser), 8,000 gp (greater), 12,000 gp (superior)
+Cost: 5,000 gp
 :::

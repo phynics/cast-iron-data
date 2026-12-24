@@ -13,7 +13,7 @@ page = "316"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,000 gp (1st), 4,000 gp (2nd), 9,000 gp (3rd), 16,000 gp (4th), 25,000 gp (5th), 36,000 gp (6th)"
+price = "9,000 gp"
 weight = "-"
 slot = "none"
 aura = "strong abjuration"
@@ -26,7 +26,7 @@ caster_level = "17th"
 Aura: strong abjuration
 CL: 17th
 Slot: none
-Price: 1,000 gp (1st), 4,000 gp (2nd), 9,000 gp (3rd), 16,000 gp (4th), 25,000 gp (5th), 36,000 gp (6th)
+Price: 9,000 gp
 Weight: -
 :::
 
@@ -41,5 +41,5 @@ when it was created. The flask works on extracts and infusions, but not mutagens
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), creator must be able to create alchemical extracts of the extract level to be stored
-Cost: 500 gp (1st), 2,000 gp (2nd), 4,500 gp (3rd), 8,000 gp (4th), 12,500 gp (5th), 18,000 gp (6th)
+Cost: 4,500 gp
 :::

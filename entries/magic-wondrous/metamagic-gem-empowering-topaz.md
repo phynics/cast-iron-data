@@ -13,7 +13,7 @@ page = "11"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,000 gp (Enlarging Amethyst), 1,000 gp (Extending Garnet), 1,000 gp (Silent Spinel), 1,000 gp (Still Amber), 2,000 gp (Empowering Topaz), 4,000 gp (Maximizing Sapphire), 4,000 gp (Widening Emerald), 8,000 gp (Quickening Diamond)"
+price = "2,000 gp"
 weight = "-"
 slot = "none"
 aura = "strong (no school)"
@@ -26,7 +26,7 @@ caster_level = "11th"
 Aura: strong (no school)
 CL: 11th
 Slot: none
-Price: 1,000 gp (Enlarging Amethyst), 1,000 gp (Extending Garnet), 1,000 gp (Silent Spinel), 1,000 gp (Still Amber), 2,000 gp (Empowering Topaz), 4,000 gp (Maximizing Sapphire), 4,000 gp (Widening Emerald), 8,000 gp (Quickening Diamond)
+Price: 2,000 gp
 Weight: -
 :::
 
@@ -56,5 +56,5 @@ gemstone type associated with it.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), appropriate metamagic feat
-Cost: 1,000 gp (empowering topaz), 500 gp (enlarging amethyst), 500 gp (extending garnet), 2,000 gp (maximizing sapphire), 4,000 gp (quickening diamond), 500 gp (silent spinel), 500 gp (still amber), 2,000 gp (widening emerald)
+Cost: 1,000 gp
 :::

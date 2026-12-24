@@ -17,7 +17,7 @@ page = "479"
 [fields]
 kind = "item"
 category = "Rings"
-price = "12,000 gp (minor), 28,000 gp (major), 44,000 gp (greater)"
+price = "12,000 gp"
 weight = "-"
 slot = "ring"
 aura = "moderate abjuration"
@@ -30,7 +30,7 @@ caster_level = "11th"
 Aura: moderate abjuration
 CL: 11th
 Slot: ring
-Price: 12,000 gp (minor), 28,000 gp (major), 44,000 gp (greater)
+Price: 12,000 gp
 Weight: -
 :::
 
@@ -47,5 +47,5 @@ grants 20 points of resistance. A greater ring of energy resistance grants 30 po
 
 ::: statblock
 Requirements: [Forge Ring](ref/feat/forge-ring), [resist energy](ref/spell/resist-energy)
-Cost: 6,000 gp (minor), 14,000 gp (major), 22,000 gp (greater)
+Cost: 6,000 gp
 :::

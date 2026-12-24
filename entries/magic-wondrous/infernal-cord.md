@@ -13,7 +13,7 @@ page = "60"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "5,000 gp (Normal), 31,000 gp (Greater)"
+price = "5,000 gp"
 weight = "1 lb."
 slot = "belt"
 aura = "moderate transmutation"
@@ -24,7 +24,7 @@ caster_level = "8th"
 Aura: moderate transmutation
 CL: 8th
 Slot: belt
-Price: 5,000 gp (Normal), 31,000 gp (Greater)
+Price: 5,000 gp
 Weight: 1 lb.
 :::
 
@@ -57,5 +57,5 @@ creature.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bear's endurance](ref/spell/bears-endurance), [infernal healing](ref/spell/infernal-healing)
-Cost: 2,500 gp (Normal), 15,500 gp (Greater)
+Cost: 2,500 gp
 :::

@@ -13,15 +13,15 @@ page = "205"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "25 gp (bone or tortoise shell), 300 gp (ivory or precious metal), 5 gp (tin or wood)"
-weight = "- (bone or tortoise shell), - (ivory or precious metal), - (tin or wood)"
+price = "300 gp"
+weight = "-"
 +++
 
 ## Snuffbox
 
 ::: statblock
-Price: 25 gp (bone or tortoise shell), 300 gp (ivory or precious metal), 5 gp (tin or wood)
-Weight: - (bone or tortoise shell), - (ivory or precious metal), - (tin or wood)
+Price: 300 gp
+Weight: -
 :::
 
 This tiny, ornamented box's hinged lid latches in place to form a tight seal. The box is used to

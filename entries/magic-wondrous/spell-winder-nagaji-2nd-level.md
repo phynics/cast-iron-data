@@ -13,20 +13,20 @@ page = "234"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "18,000 gp (2nd level), 39,000 gp (4th level), 58,000 gp (6th level)"
+price = "18,000 gp"
 weight = "1/2 lb."
 slot = "none"
 aura = "moderate or strong evocation"
-caster_level = "11th (2nd level), 12th (4th level), 18th (6th level)"
+caster_level = "11th"
 +++
 
 ## Spell Winder (Nagaji)
 
 ::: statblock
 Aura: moderate or strong evocation
-CL: 11th (2nd level), 12th (4th level), 18th (6th level)
+CL: 11th
 Slot: none
-Price: 18,000 gp (2nd level), 39,000 gp (4th level), 58,000 gp (6th level)
+Price: 18,000 gp
 Weight: 1/2 lb.
 :::
 
@@ -55,5 +55,5 @@ casting is wasted.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [contingency](ref/spell/contingency), creator must be a [nagaji](ref/race/nagaji)
-Cost: 9,000 gp (2nd level), 19,500 gp (4th level), 29,000 gp (6th level)
+Cost: 9,000 gp
 :::

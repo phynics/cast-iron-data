@@ -13,7 +13,7 @@ page = "253"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "4,500 gp (+2), 17,500 gp (+4), 39,000 gp (+6)"
+price = "17,500 gp"
 weight = "-"
 slot = "headband"
 aura = "moderate transmutation"
@@ -26,7 +26,7 @@ caster_level = "8th"
 Aura: moderate transmutation
 CL: 8th
 Slot: headband
-Price: 4,500 gp (+2), 17,500 gp (+4), 39,000 gp (+6)
+Price: 17,500 gp
 Weight: -
 :::
 
@@ -58,5 +58,5 @@ normal for polymorph spells and extracts.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [polymorph](ref/spell/polymorph)
-Cost: 2,250 gp (+2), 8,750 gp (+4), 19,500 gp (+6)
+Cost: 8,750 gp
 :::

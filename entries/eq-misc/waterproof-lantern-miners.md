@@ -16,14 +16,14 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "15 gp (normal), 20 gp (waterproof)"
+price = "20 gp"
 weight = "2 lbs."
 +++
 
 ## Miner's lantern
 
 ::: statblock
-Price: 15 gp (normal), 20 gp (waterproof)
+Price: 20 gp
 Weight: 2 lbs.
 Category: Adventuring Gear
 :::

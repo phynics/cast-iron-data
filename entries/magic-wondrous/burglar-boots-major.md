@@ -13,20 +13,20 @@ page = "230"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "4,000 gp (minor), 46,000 gp (major)"
+price = "46,000 gp"
 weight = "1/2 lb."
 slot = "feet"
-aura = "faint (minor) or moderate (major) divination"
-caster_level = "1st (minor), 10th (major)"
+aura = "moderate divination"
+caster_level = "10th"
 +++
 
 ## Burglar Boots
 
 ::: statblock
-Aura: faint (minor) or moderate (major) divination
-CL: 1st (minor), 10th (major)
+Aura: moderate divination
+CL: 10th
 Slot: feet
-Price: 4,000 gp (minor), 46,000 gp (major)
+Price: 46,000 gp
 Weight: 1/2 lb.
 :::
 
@@ -44,5 +44,5 @@ the wearer the ability to use _[find traps](ref/spell/find-traps)_ as the spell.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [find traps](ref/spell/find-traps) (major only), creator must have 4 (minor) or 12 (major) ranks in Perception
-Cost: 2,000 gp (minor), 23,000 gp (major)
+Cost: 23,000 gp
 :::

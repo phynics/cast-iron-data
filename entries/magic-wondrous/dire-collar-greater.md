@@ -13,20 +13,20 @@ page = "229"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,000 gp (normal), 14,000 gp (greater)"
+price = "14,000 gp"
 weight = "2 lbs."
 slot = "neck"
-aura = "faint transmutation (normal), moderate transmutation (greater)"
-caster_level = "3rd (normal), 9th (greater)"
+aura = "moderate transmutation"
+caster_level = "9th"
 +++
 
 ## Dire Collar
 
 ::: statblock
-Aura: faint transmutation (normal), moderate transmutation (greater)
-CL: 3rd (normal), 9th (greater)
+Aura: moderate transmutation
+CL: 9th
 Slot: neck
-Price: 1,000 gp (normal), 14,000 gp (greater)
+Price: 14,000 gp
 Weight: 2 lbs.
 :::
 
@@ -43,5 +43,5 @@ benefit of an _[animal growth](ref/spell/animal-growth)_ spell for 1 minute.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [animal growth](ref/spell/animal-growth)
-Cost: 500 gp (normal), 7,000 gp (greater)
+Cost: 7,000 gp
 :::

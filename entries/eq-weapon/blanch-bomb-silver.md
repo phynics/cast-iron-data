@@ -13,14 +13,14 @@ page = "27"
 [fields]
 kind = "item"
 category = "Weapons"
-price = "250 gp (adamantine), 150 gp (cold iron), 100gp (silver)"
+price = "100gp"
 weight = "0.5 lb."
 +++
 
 ## Blanch bomb (adamantine)
 
 ::: statblock
-Price: 250 gp (adamantine), 150 gp (cold iron), 100gp (silver)
+Price: 100gp
 Weight: 0.5 lb.
 Category: Alchemical Weapons
 :::

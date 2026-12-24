@@ -16,14 +16,13 @@ page = "159"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "15 gp"
+price = "1 cp per mile"
 +++
 
 ## Cart
 
 ::: statblock
-Price: 15 gp
-Price of Passage: (per mile) 1 cp
+Price: 1 cp per mile
 Category: Transport, Land
 :::
 

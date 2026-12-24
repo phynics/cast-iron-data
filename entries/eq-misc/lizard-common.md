@@ -13,15 +13,15 @@ page = "19"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "5 cp (common), 12 gp (Nex gecko)"
-weight = "2 oz. (common), 4 oz. (Nex gecko)"
+price = "5 cp"
+weight = "2 oz."
 +++
 
 ## Lizard
 
 ::: statblock
-Price: 5 cp (common), 12 gp (Nex gecko)
-Weight: 2 oz. (common), 4 oz. (Nex gecko)
+Price: 5 cp
+Weight: 2 oz.
 :::
 
 These Tiny cold-blooded animals can be found in all warm regions and are often quite colorful. They

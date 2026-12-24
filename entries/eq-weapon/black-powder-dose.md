@@ -19,7 +19,7 @@ page = "292"
 [fields]
 kind = "item"
 category = "Weapons"
-weight = "- (dose)/5 lbs. (keg)"
+weight = "-"
 +++
 
 ## Black Powder
@@ -35,8 +35,8 @@ this manner deals 5d6 points of fire damage to anyone within a 20-foot [burst](r
 powder from explosion.
 
 ::: statblock
-Cost: 10 gp (dose)/1,000gp (keg)
-Weight: - (dose)/5 lbs. (keg)
+Cost: 10 gp
+Weight: -
 Category: Ammunition
 Proficiency: Exotic
 :::

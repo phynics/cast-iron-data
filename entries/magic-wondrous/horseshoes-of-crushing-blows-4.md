@@ -16,7 +16,7 @@ page = "125"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "4,000 gp (+1), 16,000 gp (+2), 36,000 gp (+3), 64,000 gp (+4), 100,000 gp (+5)"
+price = "64,000 gp"
 weight = "4 lbs."
 slot = "feet"
 aura = "faint evocation"
@@ -29,7 +29,7 @@ caster_level = "5th"
 Aura: faint evocation
 CL: 5th
 Slot: feet
-Price: 4,000 gp (+1), 16,000 gp (+2), 36,000 gp (+3), 64,000 gp (+4), 100,000 gp (+5)
+Price: 64,000 gp
 Weight: 4 lbs.
 :::
 
@@ -52,5 +52,5 @@ increases the price by the usual 2,000 gp.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Craft Wondrous Item](ref/feat/craft-wondrous-item), creator's caster level must be at least three times the horseshoes' bonus, plus any requirements of the melee weapon special abilities
-Cost: 2,000 gp (+1), 8,000 gp (+2), 18,000 gp (+3), 32,000 gp (+4), 50,000 gp (+5)
+Cost: 32,000 gp
 :::

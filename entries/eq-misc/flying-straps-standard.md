@@ -13,15 +13,15 @@ page = "105"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "80 gp (masterwork), 10 gp (standard)"
-weight = "10 lbs. (masterwork), 10 lbs. (standard)"
+price = "10 gp"
+weight = "10 lbs."
 +++
 
 ## Flying straps
 
 ::: statblock
-Price: 80 gp (masterwork), 10 gp (standard)
-Weight: 10 lbs. (masterwork), 10 lbs. (standard)
+Price: 10 gp
+Weight: 10 lbs.
 :::
 
 These crude straps are used to secure a goblin or other small creature to the underside of a dire

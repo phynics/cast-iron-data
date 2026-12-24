@@ -16,15 +16,15 @@ page = "186"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 gp (common), 50 gp (masterwork), 25 gp (quality)"
-weight = "1/2 lb. (common), 1 lb. (masterwork), 1 lb. (quality)"
+price = "1 gp"
+weight = "1/2 lb."
 +++
 
 ## Fortune-teller's deck
 
 ::: statblock
-Price: 1 gp (common), 50 gp (masterwork), 25 gp (quality)
-Weight: 1/2 lb. (common), 1 lb. (masterwork), 1 lb. (quality)
+Price: 1 gp
+Weight: 1/2 lb.
 :::
 
 This deck of illustrated cards is used by those in tune with the spirit world to predict the

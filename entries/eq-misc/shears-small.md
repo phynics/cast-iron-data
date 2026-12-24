@@ -13,15 +13,15 @@ page = "17"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "3,003 gp (adamantine), 3 gp (lopping), 5 sp (small)"
-weight = "8 lbs. (adamantine), 8 lbs. (lopping), 1/2 lb. (small)"
+price = "5 sp"
+weight = "1/2 lb."
 +++
 
 ## Shears
 
 ::: statblock
-Price: 3,003 gp (adamantine), 3 gp (lopping), 5 sp (small)
-Weight: 8 lbs. (adamantine), 8 lbs. (lopping), 1/2 lb. (small)
+Price: 5 sp
+Weight: 1/2 lb.
 :::
 
 Shears are used to quickly cut through items by snipping them between two sharp blades fitted with a

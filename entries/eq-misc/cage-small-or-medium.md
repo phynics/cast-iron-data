@@ -19,15 +19,15 @@ page = "185"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "10 gp (Diminutive or Fine), 2 gp (Tiny), 15 gp (Small or Medium), 30 gp (Large), 60 gp (Huge)"
-weight = "2 lbs. (Diminutive or Fine), 5 lbs. (Tiny), 60 lbs. (Small or Medium), 240 lbs. (Large), 960 lbs. (Huge)"
+price = "15 gp"
+weight = "60 lbs."
 +++
 
 ## Cage
 
 ::: statblock
-Price: 10 gp (Diminutive or Fine), 2 gp (Tiny), 15 gp (Small or Medium), 30 gp (Large), 60 gp (Huge)
-Weight: 2 lbs. (Diminutive or Fine), 5 lbs. (Tiny), 60 lbs. (Small or Medium), 240 lbs. (Large), 960 lbs. (Huge)
+Price: 15 gp
+Weight: 60 lbs.
 :::
 
 This secure, portable enclosure is used to hold creatures - generally animals, but a large enough

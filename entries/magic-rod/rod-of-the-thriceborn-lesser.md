@@ -13,7 +13,7 @@ page = "25"
 [fields]
 kind = "item"
 category = "Rods"
-price = "2,500 gp (lesser [up to 3rd-level spells]), 6,500 gp (normal [up to 6th-level spells]), 19,500 gp (greater [all spells])"
+price = "2,500 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "moderate divination"
@@ -26,7 +26,7 @@ caster_level = "5th"
 Aura: moderate divination
 CL: 5th
 Slot: none
-Price: 2,500 gp (lesser \[up to 3rd-level spells\]), 6,500 gp (normal \[up to 6th-level spells\]), 19,500 gp (greater \[all spells\])
+Price: 2,500 gp
 Weight: 5 lbs.
 :::
 
@@ -41,5 +41,5 @@ used in conjunction with metamagic rods or the [Persistent Spell](ref/feat/persi
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), [threefold sight](ref/spell/threefold-sight)
-Cost: 1,250 gp (lesser), 3,250 gp (normal), 9,750 (greater)
+Cost: 1,250 gp
 :::

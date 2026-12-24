@@ -13,15 +13,15 @@ page = "234"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "45 gp (vest), 90 gp (vestment)"
-weight = "1 lb. (vest), 2 lbs. (vestment)"
+price = "45 gp"
+weight = "1 lb."
 +++
 
 ## Subversive vest
 
 ::: statblock
-Price: 45 gp (vest), 90 gp (vestment)
-Weight: 1 lb. (vest), 2 lbs. (vestment)
+Price: 45 gp
+Weight: 1 lb.
 :::
 
 Subversive vests are tailored to the pinnacle of courtly fashion, yet have strategically placed

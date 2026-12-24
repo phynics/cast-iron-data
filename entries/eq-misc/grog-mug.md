@@ -13,15 +13,15 @@ page = "21"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 cp (cup), 1 sp (gallon), 2 cp (mug)"
-weight = "1 lb. (cup), 8 lbs. (gallon), 1/2 lb. (mug)"
+price = "2 cp"
+weight = "1/2 lb."
 +++
 
 ## Grog
 
 ::: statblock
-Price: 1 cp (cup), 1 sp (gallon), 2 cp (mug)
-Weight: 1 lb. (cup), 8 lbs. (gallon), 1/2 lb. (mug)
+Price: 2 cp
+Weight: 1/2 lb.
 :::
 
 Sailors, especially on pirate crews, often demand daily rations of alcohol. To prevent hoarding of

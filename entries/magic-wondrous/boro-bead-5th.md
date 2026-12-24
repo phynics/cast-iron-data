@@ -13,7 +13,7 @@ page = "284"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,000 gp (1st), 4,000 gp (2nd), 9,000 gp (3rd), 16,000 gp (4th), 25,000 gp (5th), 36,000 gp (6th)"
+price = "25,000 gp"
 weight = "-"
 slot = "none"
 aura = "strong transmutation"
@@ -26,7 +26,7 @@ caster_level = "16th"
 Aura: strong transmutation
 CL: 16th
 Slot: none
-Price: 1,000 gp (1st), 4,000 gp (2nd), 9,000 gp (3rd), 16,000 gp (4th), 25,000 gp (5th), 36,000 gp (6th)
+Price: 25,000 gp
 Weight: -
 :::
 
@@ -42,5 +42,5 @@ infusion, but not a potion, elixir, bomb, mutagen, or nonmagical alchemical mate
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), creator must be able to prepare extracts of the extract level to be recalled
-Cost: 500 gp (1st), 2,000 gp (2nd), 4,500 gp (3rd), 8,000 gp (4th), 12,500 gp (5th), 18,000 gp (6th)
+Cost: 12,500 gp
 :::

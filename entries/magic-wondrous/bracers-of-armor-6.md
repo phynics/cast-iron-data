@@ -16,7 +16,7 @@ page = "504"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5), 36,000 gp (+6), 49,000 gp (+7), 64,000 gp (+8)"
+price = "36,000 gp"
 weight = "1 lb."
 slot = "wrists"
 aura = "moderate conjuration"
@@ -29,7 +29,7 @@ caster_level = "7th"
 Aura: moderate conjuration
 CL: 7th
 Slot: wrists
-Price: 1,000 gp (+1), 4,000 gp (+2), 9,000 gp (+3), 16,000 gp (+4), 25,000 gp (+5), 36,000 gp (+6), 49,000 gp (+7), 64,000 gp (+8)
+Price: 36,000 gp
 Weight: 1 lb.
 :::
 
@@ -53,5 +53,5 @@ armor bonus, the other source of armor ceases functioning.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [mage armor](ref/spell/mage-armor), creator's caster level must be at least two times that of the bonus placed on the bracers, plus any requirements of the armor special abilities
-Cost: 500 gp (+1), 2,000 gp (+2), 4,500 gp (+3), 8,000 gp (+4), 12,500 gp (+5), 18,000 gp (+6), 24,500 gp (+7), 32,000 gp (+8)
+Cost: 18,000 gp
 :::

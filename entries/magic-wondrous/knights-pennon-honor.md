@@ -16,7 +16,7 @@ page = "307"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "2,200 gp (Honor), 4,500 gp (Battle), 4,500 gp (Parley)"
+price = "2,200 gp"
 weight = "1 lb."
 slot = "none"
 aura = "moderate abjuration or transmutation"
@@ -29,7 +29,7 @@ caster_level = "6th"
 Aura: moderate abjuration or transmutation
 CL: 6th
 Slot: none
-Price: 2,200 gp (Honor), 4,500 gp (Battle), 4,500 gp (Parley)
+Price: 2,200 gp
 Weight: 1 lb.
 :::
 
@@ -52,5 +52,5 @@ long as the bearer does not initiate any hostile action.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [heroism](ref/spell/heroism) (battle), [protection from evil](ref/spell/protection-from-evil) (honor), [eagle's splendor](ref/spell/eagles-splendor) (parley)
-Cost: 1,100 gp (Honor), 2,250 gp (Battle), 2,250 gp (Parley)
+Cost: 1,100 gp
 :::

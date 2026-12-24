@@ -13,7 +13,7 @@ page = "21"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "500 gp (Lesser), 2,000 gp (Standard), 4,000 gp (Greater)"
+price = "2,000 gp"
 weight = "20 lbs."
 slot = "none"
 aura = "moderate conjuration"
@@ -26,7 +26,7 @@ caster_level = "7th"
 Aura: moderate conjuration
 CL: 7th
 Slot: none
-Price: 500 gp (Lesser), 2,000 gp (Standard), 4,000 gp (Greater)
+Price: 2,000 gp
 Weight: 20 lbs.
 :::
 
@@ -47,5 +47,5 @@ greater replenishing aquarium ball is magically enhanced so that the glass is as
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [create water](ref/spell/create-water) (lesser only), [create food and water](ref/spell/create-food-and-water) (standard and greater only), [stoneskin](ref/spell/stoneskin) (greater only)
-Cost: 250 gp (lesser), 1,000 gp (standard), 2,000 gp (greater)
+Cost: 1,000 gp
 :::

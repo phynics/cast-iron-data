@@ -13,15 +13,15 @@ page = "250"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "5 gp (common), 50 gp (masterwork)"
-weight = "1 lb. (common), 1 lb. (masterwork)"
+price = "5 gp"
+weight = "1 lb."
 +++
 
 ## Straitjacket
 
 ::: statblock
-Price: 5 gp (common), 50 gp (masterwork)
-Weight: 1 lb. (common), 1 lb. (masterwork)
+Price: 5 gp
+Weight: 1 lb.
 :::
 
 Fashioned of durable canvas and leather straps, this instrument of restraint prevents its wearer

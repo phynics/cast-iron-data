@@ -13,7 +13,7 @@ page = "26"
 [fields]
 kind = "item"
 category = "Rods"
-price = "1,500 gp (lesser [up to 3rd-level spells]), 5,500 gp (normal [up to 6th-level spells]), 12,250 gp (greater [all spells])"
+price = "5,500 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "strong (no school)"
@@ -26,7 +26,7 @@ caster_level = "17th"
 Aura: strong (no school)
 CL: 17th
 Slot: none
-Price: 1,500 gp (lesser \[up to 3rd-level spells\]), 5,500 gp (normal \[up to 6th-level spells\]), 12,250 gp (greater \[all spells\])
+Price: 5,500 gp
 Weight: 5 lbs.
 :::
 
@@ -38,5 +38,5 @@ Spell feat.
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), [Eclipsed Spell](ref/feat/eclipsed-spell)
-Cost: 750 gp (lesser), 2,750 gp (normal), 6,125 gp (greater)
+Cost: 2,750 gp
 :::

@@ -16,7 +16,7 @@ page = "307"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "10,000 gp (Swiftness), 56,000 gp (Terror), 75,000 gp (Victory), 100,000 gp (Crusades)"
+price = "10,000 gp"
 weight = "3 lbs."
 slot = "none"
 aura = "moderate varies"
@@ -29,7 +29,7 @@ caster_level = "10th"
 Aura: moderate varies
 CL: 10th
 Slot: none
-Price: 10,000 gp (Swiftness), 56,000 gp (Terror), 75,000 gp (Victory), 100,000 gp (Crusades)
+Price: 10,000 gp
 Weight: 3 lbs.
 :::
 
@@ -66,5 +66,5 @@ bonus on attack rolls, saves, and skill checks for as long as they can see the b
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [eagle's splendor](ref/spell/eagles-splendor) (leadership), [hallow](ref/spell/hallow) (crusades), [freedom of movement](ref/spell/freedom-of-movement) (swiftness), [fear](ref/spell/fear) (terror), [heroism](ref/spell/heroism) (victory)
-Cost: 5,000 gp (Swiftness), 28,000 gp (Terror), 37,500 gp (Victory), 50,000 gp (Crusades)
+Cost: 5,000 gp
 :::

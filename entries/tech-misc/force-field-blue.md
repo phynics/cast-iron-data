@@ -13,7 +13,7 @@ page = "45"
 [fields]
 kind = "item"
 category = "Technological Gear"
-price = "20,000 gp (black), 120,000 gp (blue), 4,000 gp (brown), 60,000 gp (gray), 80,000 gp (green), 140,000 gp (orange), 220,000 gp (prismatic), 100,000 gp (red), 40,000 gp (white)"
+price = "120,000 gp"
 weight = "1 lb. (all)"
 slot = "wrists"
 +++
@@ -21,7 +21,7 @@ slot = "wrists"
 ## Force field
 
 ::: statblock
-Price: 20,000 gp (black), 120,000 gp (blue), 4,000 gp (brown), 60,000 gp (gray), 80,000 gp (green), 140,000 gp (orange), 220,000 gp (prismatic), 100,000 gp (red), 40,000 gp (white)
+Price: 120,000 gp
 Slot: wrists
 Weight: 1 lb. (all)
 Capacity: varies
@@ -32,7 +32,7 @@ Usage: 1 charge/minute
 
 ::: statblock
 Craft DC: 28 (black), DC 33 (blue), DC 27 (brown), DC 30 (gray), DC 31 (green), DC 34 (orange), DC 35 (prismatic), DC 32 (red), DC 29 (white)
-Cost: 10,000 gp (black), 60,000 gp (blue), 2,000 gp (brown), 30,000 gp (gray), 40,000 gp (green), 70,000 gp (orange), 110,000 gp (prismatic), 50,000 gp (red), 20,000 gp (white)
+Cost: 60,000 gp
 :::
 
 [Craft Technological Item](ref/feat/craft-technological-item),

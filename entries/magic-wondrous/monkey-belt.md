@@ -13,7 +13,7 @@ page = "212"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "9,400 gp (normal), 18,000 gp (greater)"
+price = "9,400 gp"
 weight = "1 lb."
 slot = "belt"
 aura = "moderate transmutation"
@@ -24,7 +24,7 @@ caster_level = "8th"
 Aura: moderate transmutation
 CL: 8th
 Slot: belt
-Price: 9,400 gp (normal), 18,000 gp (greater)
+Price: 9,400 gp
 Weight: 1 lb.
 :::
 
@@ -50,5 +50,5 @@ monkey belt also gives the wearer a +5 circumstance bonus on Climb checks.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [beast shape I](ref/spell/beast-shape-1), [cat's grace](ref/spell/cats-grace), [bull's strength](ref/spell/bulls-strength) (greater monkey belt only)
-Cost: 4,700 gp (normal), 9,000 gp (greater)
+Cost: 4,700 gp
 :::

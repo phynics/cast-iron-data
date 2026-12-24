@@ -13,21 +13,21 @@ page = "221, 222"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "12,000 gp (lesser), 58,000 gp (greater)"
-weight = "3 lbs. (lesser) 4 lbs. (greater)"
+price = "58,000 gp"
+weight = "4 lbs."
 slot = "chest"
-aura = "faint conjuration and necromancy (lesser), strong conjuration and necromancy (greater)"
-caster_level = "5th (lesser), 15th (greater)"
+aura = "strong conjuration and necromancy"
+caster_level = "15th"
 +++
 
 ## Poisoner's Jacket (Lesser)
 
 ::: statblock
-Aura: faint conjuration and necromancy (lesser), strong conjuration and necromancy (greater)
-CL: 5th (lesser), 15th (greater)
+Aura: strong conjuration and necromancy
+CL: 15th
 Slot: chest
-Price: 12,000 gp (lesser), 58,000 gp (greater)
-Weight: 3 lbs. (lesser) 4 lbs. (greater)
+Price: 58,000 gp
+Weight: 4 lbs.
 :::
 
 **Lesser:** Three times per day, the wearer of this dark jacket can create a vial containing one
@@ -43,5 +43,5 @@ inert after 1 hour.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [poison](ref/spell/poison), [minor creation](ref/spell/minor-creation) (lesser) or [major creation](ref/spell/major-creation) (greater)
-Cost: 6,000 gp (lesser), 29,000 gp (greater)
+Cost: 29,000 gp
 :::

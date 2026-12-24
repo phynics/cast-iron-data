@@ -16,7 +16,7 @@ page = "502"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "16,000 gp (+2), 64,000 gp (+4), 144,000 gp (+6)"
+price = "16,000 gp"
 weight = "1 lb."
 slot = "belt"
 aura = "strong transmutation"
@@ -29,7 +29,7 @@ caster_level = "16th"
 Aura: strong transmutation
 CL: 16th
 Slot: belt
-Price: 16,000 gp (+2), 64,000 gp (+4), 144,000 gp (+6)
+Price: 16,000 gp
 Weight: 1 lb.
 :::
 
@@ -41,5 +41,5 @@ ability scores (Strength, Dexterity, and Constitution) of +2, +4, or +6. Treat t
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bear's endurance](ref/spell/bears-endurance), [bull's strength](ref/spell/bulls-strength), [cat's grace](ref/spell/cats-grace)
-Cost: 8,000 gp (+2), 32,000 gp (+4), 77,000 gp (+6)
+Cost: 8,000 gp
 :::

@@ -13,7 +13,7 @@ page = "42"
 [fields]
 kind = "item"
 category = "Technological Gear"
-price = "30,250 gp (mark I), 60,500 gp (mark II), 90,750 gp (mark III), 121,000 gp (mark IV), 151,250 gp (mark V)"
+price = "121,000 gp"
 weight = "1 lb. (all)"
 slot = "none"
 +++
@@ -21,7 +21,7 @@ slot = "none"
 ## Cortex gun (mark I)
 
 ::: statblock
-Price: 30,250 gp (mark I), 60,500 gp (mark II), 90,750 gp (mark III), 121,000 gp (mark IV), 151,250 gp (mark V)
+Price: 121,000 gp
 Slot: none
 Weight: 1 lb. (all)
 Capacity: 1 nanite canister
@@ -32,7 +32,7 @@ Usage: disposable
 
 ::: statblock
 Craft DC: 27 (mark I), DC 29 (mark II), DC 31 (mark III), DC 33 (mark IV), DC 35 (mark V)
-Cost: 15,125 gp (mark I), 30,250 gp (mark II), 45,375 gp (mark III), 60,500 gp (mark IV), 75,625 gp (mark V)
+Cost: 60,500 gp
 :::
 
 [Craft Technological Item](ref/feat/craft-technological-item),

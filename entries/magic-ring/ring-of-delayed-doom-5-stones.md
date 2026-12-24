@@ -17,7 +17,7 @@ page = "169"
 [fields]
 kind = "item"
 category = "Rings"
-price = "5,000 gp (1 stone), 10,000 gp (2 stones), 15,000 gp (3 stones), 20,000 gp (4 stones), 25,000 gp (5 stones), 30,000 gp (6 stones), 35,000 gp (7 stones), 40,000 gp (8 stones), 45,000 gp (9 stones)"
+price = "25,000 gp"
 weight = "-"
 slot = "ring"
 aura = "moderate conjuration"
@@ -30,7 +30,7 @@ caster_level = "9th"
 Aura: moderate conjuration
 CL: 9th
 Slot: ring
-Price: 5,000 gp (1 stone), 10,000 gp (2 stones), 15,000 gp (3 stones), 20,000 gp (4 stones), 25,000 gp (5 stones), 30,000 gp (6 stones), 35,000 gp (7 stones), 40,000 gp (8 stones), 45,000 gp (9 stones)
+Price: 25,000 gp
 Weight: -
 :::
 
@@ -46,11 +46,12 @@ activated; rounds spent delaying the effect do not count toward the effect's dur
 a curse that lasts 5 rounds takes effect for a full 5 rounds, even if the wearer delayed its effect
 several minutes). Effects that protect against or negate the harmful effect work normally while it
 is delayed, for example, [neutralize poison](ref/spell/neutralize-poison) cast on the wearer while
-he delays the effect of a poisonous bite removes the poison effect.
+he delays the effect of a poisonous bite removes the poison effect. The ring's price is reduced by
+5,000 gp for each garnet that has been destroyed.
 
 ### Construction
 
 ::: statblock
 Requirements: [Forge Ring](ref/feat/forge-ring), [heal](ref/spell/heal), [time stop](ref/spell/time-stop)
-Cost: 22,500 gp
+Cost: 22,500 gp (9 stones)
 :::

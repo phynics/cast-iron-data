@@ -22,15 +22,15 @@ page = "158"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "30 gp (large), 15 gp (medium), 100 gp (pavilion), 10 gp (small)"
-weight = "40 lbs. (large), 30 lbs. (medium), 50 lbs. (pavilion), 20 lbs. (small)"
+price = "15 gp"
+weight = "30 lbs."
 +++
 
 ## Tent
 
 ::: statblock
-Price: 30 gp (large), 15 gp (medium), 100 gp (pavilion), 10 gp (small)
-Weight: 40 lbs. (large), 30 lbs. (medium), 50 lbs. (pavilion), 20 lbs. (small)
+Price: 15 gp
+Weight: 30 lbs.
 :::
 
 Tents come in a variety of sizes and accommodate between one and 10 people. A small tent holds one

@@ -16,7 +16,7 @@ page = "517"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6)"
+price = "4,000 gp"
 weight = "1 lb."
 slot = "headband"
 aura = "moderate transmutation"
@@ -29,7 +29,7 @@ caster_level = "8th"
 Aura: moderate transmutation
 CL: 8th
 Slot: headband
-Price: 4,000 gp (+2), 16,000 gp (+4), 36,000 gp (+6)
+Price: 4,000 gp
 Weight: 1 lb.
 :::
 
@@ -46,5 +46,5 @@ grant skill ranks in randomly determined [Knowledge](ref/skill/knowledge-all) sk
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [fox's cunning](ref/spell/foxs-cunning)
-Cost: 2,000 gp (+2), 8,000 gp (+4), 18,000 gp (+6)
+Cost: 2,000 gp
 :::

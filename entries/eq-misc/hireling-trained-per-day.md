@@ -16,15 +16,15 @@ page = "159"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "3 sp per day (trained), 1 sp per day (untrained)"
-weight = "- (trained), - (untrained)"
+price = "3 sp per day"
+weight = "-"
 +++
 
 ## Hireling
 
 ::: statblock
-Price: 3 sp per day (trained), 1 sp per day (untrained)
-Weight: - (trained), - (untrained)
+Price: 3 sp per day
+Weight: -
 :::
 
 This listing is for any other sort of typical employment not covered by another service or job in

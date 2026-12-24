@@ -13,17 +13,17 @@ page = "38"
 [fields]
 kind = "item"
 category = "Cybertech"
-price = "8,000 gp (Mark I), 32,000 gp (Mark II), 72,000 gp (Mark III)"
-weight = "10 lbs. (Mark I), 10 lbs. (Mark II), 10 lbs. (Mark III)"
+price = "8,000 gp"
+weight = "10 lbs."
 slot = "body"
 +++
 
 ## Wirejack Tendons (Mark I)
 
 ::: statblock
-Price: 8,000 gp (Mark I), 32,000 gp (Mark II), 72,000 gp (Mark III)
+Price: 8,000 gp
 Slot: body
-Weight: 10 lbs. (Mark I), 10 lbs. (Mark II), 10 lbs. (Mark III)
+Weight: 10 lbs.
 Install: DC 24 (Mark I), DC 28 (Mark II), DC 36 (Mark III)
 Implantation: 2 (Mark I), 4 (Mark II), 8 (Mark III)
 :::
@@ -32,7 +32,7 @@ Implantation: 2 (Mark I), 4 (Mark II), 8 (Mark III)
 
 ::: statblock
 Craft DC: 24 (Mark I), DC 28 (Mark II), DC 32 (Mark III)
-Cost: 4,000 gp (Mark I), 16,000 gp (Mark II), 36,000 gp (Mark III)
+Cost: 4,000 gp
 :::
 
 [Craft Cybernetics](ref/feat/craft-cybernetics), [cybernetics lab](ref/rule/crafting-laboratories)

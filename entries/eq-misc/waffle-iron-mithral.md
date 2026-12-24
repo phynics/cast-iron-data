@@ -13,15 +13,15 @@ page = "58"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 gp (common), 2,501 gp (mithral)"
-weight = "5 lbs. (common), 2-1/2 lbs. (mithral)"
+price = "2,501 gp"
+weight = "2-1/2 lbs."
 +++
 
 ## Waffle iron
 
 ::: statblock
-Price: 1 gp (common), 2,501 gp (mithral)
-Weight: 5 lbs. (common), 2-1/2 lbs. (mithral)
+Price: 2,501 gp
+Weight: 2-1/2 lbs.
 :::
 
 This pair of hinged metal plates is decorated with studs to add texture to the pastry cakes you cook

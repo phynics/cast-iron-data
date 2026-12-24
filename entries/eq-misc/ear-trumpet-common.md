@@ -16,15 +16,15 @@ page = "56"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "25 gp (common), 100 gp (masterwork)"
-weight = "2 lbs. (common), 2 lbs. (masterwork)"
+price = "25 gp"
+weight = "2 lbs."
 +++
 
 ## Ear trumpet
 
 ::: statblock
-Price: 25 gp (common), 100 gp (masterwork)
-Weight: 2 lbs. (common), 2 lbs. (masterwork)
+Price: 25 gp
+Weight: 2 lbs.
 :::
 
 This foot-long brass funnel amplifies sounds entering through the broad end for anyone listening at

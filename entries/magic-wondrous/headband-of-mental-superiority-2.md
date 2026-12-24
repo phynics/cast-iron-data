@@ -16,7 +16,7 @@ page = "517"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "16,000 gp (+2), 64,000 gp (+4), 144,000 gp (+6)"
+price = "16,000 gp"
 weight = "1 lb."
 slot = "headband"
 aura = "strong transmutation"
@@ -29,7 +29,7 @@ caster_level = "16th"
 Aura: strong transmutation
 CL: 16th
 Slot: headband
-Price: 16,000 gp (+2), 64,000 gp (+4), 144,000 gp (+6)
+Price: 16,000 gp
 Weight: 1 lb.
 :::
 
@@ -43,5 +43,5 @@ wearer an enhancement bonus to all mental ability scores (Intelligence, Wisdom, 
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [eagle's splendor](ref/spell/eagles-splendor), [fox's cunning](ref/spell/foxs-cunning), [owl's wisdom](ref/spell/owls-wisdom)
-Cost: 8,000 gp (+2), 32,000 gp (+4), 77,000 gp (+6)
+Cost: 8,000 gp
 :::
