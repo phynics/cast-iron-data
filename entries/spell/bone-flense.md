@@ -36,7 +36,7 @@ effects = [
 ]
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
-spell_resistance = "no"
+spell_resistance = "yes"
 +++
 
 ::: statblock
@@ -49,7 +49,7 @@ Components: M/F (a jagged shard of bone from a humanoid creature)
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 round/level
 Saving throw: Fortitude negates
-Spell resistance: no
+Spell resistance: yes
 Target: one living creature
 :::
 

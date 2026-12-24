@@ -34,7 +34,7 @@ effects = [
   { label = "Target", value = "you" },
 ]
 duration = "10 minutes/level"
-saving_throw = "none"
+saving_throw = "none (harmless)"
 spell_resistance = "no"
 +++
 
@@ -47,7 +47,7 @@ Casting time: 1 standard action
 Components: V, S, DF
 Range: personal
 Duration: 10 minutes/level
-Saving throw: none
+Saving throw: none (harmless)
 Spell resistance: no
 Target: you
 Subschool: glamer

@@ -35,7 +35,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Effect", value = "opaque sheet of flame up to 20 ft. long/level or a ring of fire with a radius of up to 5 ft./two levels; either form 20 ft. high" },
 ]
-duration = "concentration+ 1 round/level"
+duration = "concentration + 1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
 +++
@@ -49,7 +49,7 @@ Level: 3: Summoner\
 Casting time: 1 standard action
 Components: V, S, M/DF (a piece of phosphor)
 Range: medium (100 ft. + 10 ft./level)
-Duration: concentration+ 1 round/level
+Duration: concentration + 1 round/level
 Saving throw: none
 Spell resistance: yes
 Effect: opaque sheet of flame up to 20 ft. long/level or a ring of fire with a radius of up to 5 ft./two levels; either form 20 ft. high

@@ -28,7 +28,7 @@ effects = [
 ]
 duration = "1 round/level"
 saving_throw = "Will negates (harmless), but see below"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -40,7 +40,7 @@ Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 round/level
 Saving throw: Will negates (harmless), but see below
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: one creature/4 levels, no two of which can be more than 30 ft. apart
 Descriptors: fire
 :::

@@ -35,7 +35,7 @@ effects = [
   { label = "Target", value = "1 potion touched/level" },
 ]
 duration = "1 hour/level"
-saving_throw = "none"
+saving_throw = "none (object)"
 spell_resistance = "no (object)"
 +++
 
@@ -48,7 +48,7 @@ Casting time: 1 minute
 Components: V, S
 Range: touch
 Duration: 1 hour/level
-Saving throw: none
+Saving throw: none (object)
 Spell resistance: no (object)
 Target: 1 potion touched/level
 :::

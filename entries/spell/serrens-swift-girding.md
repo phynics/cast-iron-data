@@ -30,7 +30,7 @@ effects = [
 ]
 duration = "instantaneous"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -42,7 +42,7 @@ Components: V, S, M (the armor to be worn)
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: instantaneous
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: one willing creature/level
 :::
 

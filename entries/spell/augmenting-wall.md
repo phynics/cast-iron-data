@@ -27,7 +27,7 @@ effects = [
   { label = "Effect", value = "20-ft.-high wall of energy whose area is up to one 10-ft. square/level" },
 ]
 duration = "1 round/2 levels (see text)"
-saving_throw = "none"
+saving_throw = "none (object)"
 spell_resistance = "no (object)"
 +++
 
@@ -39,7 +39,7 @@ Casting time: 1 standard action
 Components: V, S
 Range: medium (100 ft. + 10 ft./level)
 Duration: 1 round/2 levels (see text)
-Saving throw: none
+Saving throw: none (object)
 Spell resistance: no (object)
 Effect: 20-ft.-high wall of energy whose area is up to one 10-ft. square/level
 :::

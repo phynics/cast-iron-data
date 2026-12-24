@@ -29,7 +29,7 @@ levels = [
   { class = "Wizard", level = 5 },
 ]
 casting_time = "1 hour"
-components = "V, S, M/DF (oils and poisons worth 3,000 gp)"
+components = "V, S, M (oils and poisons worth 3,000 gp), DF"
 range = "touch"
 effects = [
   { label = "Target", value = "willing half-orc touched" },
@@ -44,7 +44,7 @@ title = "Spell statistics"
 School: transmutation
 Level: 5: Alchemist, Arcanist, Cleric, Druid, Hunter, Investigator, Oracle, Psychic, Sorcerer, Warpriest, Witch, Wizard
 Casting time: 1 hour
-Components: V, S, M/DF (oils and poisons worth 3,000 gp)
+Components: V, S, M (oils and poisons worth 3,000 gp), DF
 Range: touch
 Duration: instantaneous
 Saving throw: none

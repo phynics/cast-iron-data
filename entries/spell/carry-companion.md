@@ -33,7 +33,7 @@ effects = [
 ]
 duration = "permanent; see text"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -45,7 +45,7 @@ Components: V, S, M (a pinch of sand or limestone dust)
 Range: touch
 Duration: permanent; see text
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: one willing creature touched
 :::
 

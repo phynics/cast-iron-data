@@ -36,7 +36,7 @@ effects = [
   { label = "Area", value = "5-ft.-diameter emanation centered on an object or a point in space" },
 ]
 duration = "1 minute/level (D)"
-saving_throw = "none"
+saving_throw = "none (object)"
 spell_resistance = "no (object)"
 +++
 
@@ -48,7 +48,7 @@ Casting time: 1 round
 Components: V
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 minute/level (D)
-Saving throw: none
+Saving throw: none (object)
 Spell resistance: no (object)
 Area: 5-ft.-diameter emanation centered on an object or a point in space
 Subschool: glamer

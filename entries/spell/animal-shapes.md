@@ -30,7 +30,7 @@ effects = [
 ]
 duration = "1 hour/level (D)"
 saving_throw = "none, see text"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -42,7 +42,7 @@ Components: V, S, DF
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 hour/level (D)
 Saving throw: none, see text
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Targets: up to one willing creature per level, all within 30 ft. of each other
 Subschool: polymorph
 :::

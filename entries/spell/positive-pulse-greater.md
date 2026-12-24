@@ -22,12 +22,12 @@ levels = [
   { class = "Cleric", level = 4 },
   { class = "Inquisitor", level = 4 },
   { class = "Oracle", level = 4 },
-  { class = "Paladin", level = 4 },
+  { class = "Paladin", level = 3 },
   { class = "Shaman", level = 4 },
   { class = "Sorcerer", level = 4 },
   { class = "Spiritualist", level = 4 },
-  { class = "Summoner", level = 4 },
-  { class = "Unchained Summoner", level = 4 },
+  { class = "Summoner", level = 3 },
+  { class = "Unchained Summoner", level = 3 },
   { class = "Warpriest", level = 4 },
   { class = "Witch", level = 4 },
   { class = "Wizard", level = 4 },
@@ -36,7 +36,7 @@ casting_time = "1 standard action"
 components = "V, S"
 range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
-  { label = "Area", value = "5-ft.-radius burst" },
+  { label = "Area", value = "15-ft.-radius burst" },
 ]
 duration = "instantaneous plus 1 round (see text)"
 saving_throw = "Will negates or Will negates (harmless); see text"
@@ -46,11 +46,12 @@ spell_resistance = "yes"
 ::: statblock
 title = "Spell statistics"
 School: necromancy
-Level: 4: Arcanist, Cleric, Inquisitor, Oracle, Paladin, Shaman, Sorcerer, Spiritualist, Summoner, Unchained Summoner, Warpriest, Witch, Wizard
+Level: 3: Paladin, Summoner, Unchained Summoner\
+4: Arcanist, Cleric, Inquisitor, Oracle, Shaman, Sorcerer, Spiritualist, Warpriest, Witch, Wizard
 Casting time: 1 standard action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
-Area: 5-ft.-radius burst
+Area: 15-ft.-radius burst
 Duration: instantaneous plus 1 round (see text)
 Saving throw: Will negates or Will negates (harmless); see text
 Spell resistance: yes

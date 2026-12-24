@@ -31,6 +31,9 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Targets", value = "one creature/level, no two of which can be more than 30 ft. apart" },
 ]
+duration = "1 minute/level (D), special see below"
+saving_throw = "Will negates (harmless)"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock

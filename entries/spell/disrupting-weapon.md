@@ -29,7 +29,7 @@ effects = [
 ]
 duration = "1 round/level"
 saving_throw = "Will negates (harmless, object); see text"
-spell_resistance = "yes (object)"
+spell_resistance = "yes (harmless, object)"
 +++
 
 ::: statblock
@@ -41,7 +41,7 @@ Components: V, S
 Range: touch
 Duration: 1 round/level
 Saving throw: Will negates (harmless, object); see text
-Spell resistance: yes (object)
+Spell resistance: yes (harmless, object)
 Targets: one melee weapon
 :::
 

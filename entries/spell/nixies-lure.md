@@ -36,7 +36,7 @@ range = "300 ft."
 effects = [
   { label = "Target", value = "all creatures within a 300-ft.-radius burst centered on you" },
 ]
-duration = "concentration+ 1 round/level (D)"
+duration = "concentration + 1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 +++
@@ -49,7 +49,7 @@ Level: 3: Bard, Mesmerist, Psychic, Skald\
 Casting time: 1 standard action
 Components: V, S
 Range: 300 ft.
-Duration: concentration+ 1 round/level (D)
+Duration: concentration + 1 round/level (D)
 Saving throw: Will negates
 Spell resistance: yes
 Target: all creatures within a 300-ft.-radius burst centered on you

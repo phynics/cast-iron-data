@@ -35,7 +35,7 @@ effects = [
 ]
 duration = "1 minute"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -48,7 +48,7 @@ Components: V, S, DF
 Range: touch
 Duration: 1 minute
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: creature touched
 :::
 

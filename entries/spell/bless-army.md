@@ -29,7 +29,7 @@ effects = [
 ]
 duration = "1 battle"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -41,7 +41,7 @@ Components: V, S, DF
 Range: 1 hex
 Duration: 1 battle
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: one army
 Subschool: compulsion
 Descriptors: mind-affecting

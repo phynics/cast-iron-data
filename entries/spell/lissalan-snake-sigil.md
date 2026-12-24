@@ -31,7 +31,7 @@ range = "touch"
 effects = [
   { label = "Target", value = "one touched book or written work" },
 ]
-duration = "permanent or until discharged; 1 day/level; see text"
+duration = "permanent until discharged; 1 day/level; see text"
 saving_throw = "Reflex negates"
 spell_resistance = "no"
 +++
@@ -43,7 +43,7 @@ Level: 3: Arcanist, Cleric, Oracle, Sorcerer, Warpriest, Wizard
 Casting time: 10 minutes
 Components: V, S, M (powdered amber worth 500 gp and a snake scale)
 Range: touch
-Duration: permanent or until discharged; 1 day/level; see text
+Duration: permanent until discharged; 1 day/level; see text
 Saving throw: Reflex negates
 Spell resistance: no
 Target: one touched book or written work

@@ -22,10 +22,13 @@ descriptors = ["mind-affecting"]
 levels = [
   { class = "Inquisitor", level = 4 },
 ]
+casting_time = "1 standard action"
+components = "V, S, M (a thorny vine)"
 range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Targets", value = "up to one creature/level, no two of which can be more than 30 ft. apart" },
 ]
+duration = "1 minute"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
 +++
@@ -39,6 +42,9 @@ Saving throw: Will negates (harmless)
 Spell resistance: yes (harmless)
 Targets: up to one creature/level, no two of which can be more than 30 ft. apart
 Subschool: compulsion
+Casting time: 1 standard action
+Components: V, S, M (a thorny vine)
+Duration: 1 minute
 Descriptors: mind-affecting
 :::
 

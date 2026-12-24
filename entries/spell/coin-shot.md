@@ -34,7 +34,7 @@ effects = [
 ]
 duration = "10 minutes or until discharged"
 saving_throw = "none"
-spell_resistance = "yes (object)"
+spell_resistance = "yes (harmless, object)"
 +++
 
 ::: statblock
@@ -46,7 +46,7 @@ Components: S
 Range: touch
 Duration: 10 minutes or until discharged
 Saving throw: none
-Spell resistance: yes (object)
+Spell resistance: yes (harmless, object)
 Target: up to three coins touched
 :::
 

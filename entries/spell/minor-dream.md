@@ -41,7 +41,7 @@ effects = [
 ]
 duration = "see text"
 saving_throw = "none"
-spell_resistance = "no"
+spell_resistance = "yes"
 +++
 
 ::: statblock
@@ -54,7 +54,7 @@ Components: V, S
 Range: unlimited
 Duration: see text
 Saving throw: none
-Spell resistance: no
+Spell resistance: yes
 Target: you or one gnome touched
 Subschool: figment
 Descriptors: mind-affecting

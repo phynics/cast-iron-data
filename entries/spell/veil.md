@@ -30,7 +30,7 @@ range = "long (400 ft. + 40 ft./level)"
 effects = [
   { label = "Targets", value = "one or more creatures, no two of which can be more than 30 ft. apart" },
 ]
-duration = "concentration+ 1 hour/level (D)"
+duration = "concentration + 1 hour/level (D)"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes; see text"
 +++
@@ -42,7 +42,7 @@ Level: 6: Arcanist, Bard, Mesmerist, Psychic, Skald, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S
 Range: long (400 ft. + 40 ft./level)
-Duration: concentration+ 1 hour/level (D)
+Duration: concentration + 1 hour/level (D)
 Saving throw: Will negates; see text
 Spell resistance: yes; see text
 Targets: one or more creatures, no two of which can be more than 30 ft. apart

@@ -32,7 +32,7 @@ effects = [
 ]
 duration = "24 hours (D)"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -45,7 +45,7 @@ Components: V, S, M (a black glass vial containing unholy water)
 Range: touch
 Duration: 24 hours (D)
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: undead creature touched
 :::
 

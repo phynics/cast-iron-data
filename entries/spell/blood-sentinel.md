@@ -30,7 +30,7 @@ effects = [
 ]
 duration = "10 minutes/level"
 saving_throw = "none"
-spell_resistance = "no"
+spell_resistance = "no (harmless)"
 +++
 
 ::: statblock
@@ -42,7 +42,7 @@ Components: V, S, M (a life-sized animal sculpture of a familiar made of clay, c
 Range: touch
 Duration: 10 minutes/level
 Saving throw: none
-Spell resistance: no
+Spell resistance: no (harmless)
 Target: one animal sculpture
 :::
 

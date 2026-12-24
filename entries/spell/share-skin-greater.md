@@ -27,8 +27,8 @@ effects = [
   { label = "Target", value = "one creature touched" },
 ]
 duration = "1 minute/level or until you return to your body"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Will negates; see text"
+spell_resistance = "yes"
 +++
 
 ::: statblock
@@ -40,8 +40,8 @@ Components: V, S
 Range: touch
 Target: one creature touched
 Duration: 1 minute/level or until you return to your body
-Saving throw: none
-Spell resistance: no
+Saving throw: Will negates; see text
+Spell resistance: yes
 :::
 
 ### Greater Share Skin

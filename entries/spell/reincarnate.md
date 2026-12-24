@@ -35,7 +35,7 @@ effects = [
 ]
 duration = "instantaneous"
 saving_throw = "none, see text"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -48,7 +48,7 @@ Components: V, S, DF, M (oils worth 1,000 gp)
 Range: touch
 Duration: instantaneous
 Saving throw: none, see text
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: dead creature touched
 :::
 
@@ -99,8 +99,8 @@ reincarnated. The spell can bring back a creature that has died of old age.
 |53-62|[Half-orc](ref/race/half-orc)|+2|+0|+0|
 |63-74|[Halfling](ref/race/halfling)|-2|+2|+0|
 |75-89|[Human](ref/race/human)|+0|+0|+2|
-|90-93|[Kobold](ref/race/kobold)|-4|+0|-2|
-|94|[Lizardfolk](ref/monster/lizardfolk)|+2|+2|+2|
+|90-93|[Kobold](ref/race/kobold)|-4|+2|-2|
+|94|[Lizardfolk](ref/monster/lizardfolk)|+2|+0|+2|
 |95-98|[Orc](ref/race/orc)|+4|+0|+0|
 |99|[Troglodyte](ref/monster/troglodyte)|+0|-2|+4|
 |100|Other (GM's choice)|?|?|?|

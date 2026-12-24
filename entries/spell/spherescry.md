@@ -21,7 +21,7 @@ levels = [
   { class = "Wizard", level = 3 },
 ]
 casting_time = "1 hour"
-components = "V, S, F (onyx sphere worth at least 50 gp)"
+components = "V, S, AF (onyx sphere worth at least 50 gp)"
 range = "see text"
 effects = [
   { label = "Target", value = "sphere of annihilation" },
@@ -36,7 +36,7 @@ title = "Spell statistics"
 School: divination
 Level: 3: Arcanist, Sorcerer, Wizard
 Casting time: 1 hour
-Components: V, S, F (onyx sphere worth at least 50 gp)
+Components: V, S, AF (onyx sphere worth at least 50 gp)
 Range: see text
 Duration: 1 minute/level
 Saving throw: none

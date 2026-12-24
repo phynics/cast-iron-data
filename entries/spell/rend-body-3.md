@@ -27,8 +27,8 @@ effects = [
   { label = "Target", value = "one creature" },
 ]
 duration = "instantaneous"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Fortitude partial (see text)"
+spell_resistance = "yes"
 +++
 
 ::: statblock
@@ -39,8 +39,8 @@ Casting time: 1 full-round action
 Components: S
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: instantaneous
-Saving throw: none
-Spell resistance: no
+Saving throw: Fortitude partial (see text)
+Spell resistance: yes
 Target: one creature
 :::
 

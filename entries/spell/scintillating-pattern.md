@@ -28,7 +28,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Effect", value = "colorful lights in a 20-ft.-radius spread" },
 ]
-duration = "concentration+ 2 rounds"
+duration = "concentration + 2 rounds"
 saving_throw = "none"
 spell_resistance = "yes"
 +++
@@ -40,7 +40,7 @@ Level: 8: Arcanist, Psychic, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S, M (a crystal prism)
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: concentration+ 2 rounds
+Duration: concentration + 2 rounds
 Saving throw: none
 Spell resistance: yes
 Effect: colorful lights in a 20-ft.-radius spread

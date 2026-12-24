@@ -34,8 +34,8 @@ effects = [
   { label = "Effect", value = "illusory, unattended, nonmagical object of nonliving plant matter, up to 1 cu. ft./level" },
 ]
 duration = "10 minutes/level (D)"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Will negates"
+spell_resistance = "yes"
 +++
 
 ::: statblock
@@ -46,8 +46,8 @@ Casting time: 1 minute
 Components: V, S
 Range: 0 ft.
 Duration: 10 minutes/level (D)
-Saving throw: none
-Spell resistance: no
+Saving throw: Will negates
+Spell resistance: yes
 Effect: illusory, unattended, nonmagical object of nonliving plant matter, up to 1 cu. ft./level
 Subschool: shadow
 Descriptors: shadow

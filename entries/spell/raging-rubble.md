@@ -36,7 +36,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Effect", value = "one swarm of stones" },
 ]
-duration = "concentration+ 2 rounds"
+duration = "concentration + 2 rounds"
 saving_throw = "none"
 spell_resistance = "yes"
 +++
@@ -48,7 +48,7 @@ Level: 3: Arcanist, Bloodrager, Bard, Cleric, Druid, Hunter, Oracle, Red Mantis 
 Casting time: 1 round
 Components: V, S, DF
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: concentration+ 2 rounds
+Duration: concentration + 2 rounds
 Saving throw: none
 Spell resistance: yes
 Effect: one swarm of stones

@@ -29,7 +29,7 @@ effects = [
   { label = "Target", value = "one or more vials of holy water" },
 ]
 duration = "1 minute/level"
-saving_throw = "none"
+saving_throw = "none (object)"
 spell_resistance = "no"
 +++
 
@@ -42,7 +42,7 @@ Casting time: 1 standard action
 Components: V, S
 Range: touch
 Duration: 1 minute/level
-Saving throw: none
+Saving throw: none (object)
 Spell resistance: no
 Target: one or more vials of holy water
 Descriptors: good

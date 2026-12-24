@@ -28,7 +28,7 @@ effects = [
   { label = "Effect", value = "one nonmagical parchment with a written message" },
 ]
 duration = "1 hour/level or until discharged"
-saving_throw = "none"
+saving_throw = "none (harmless)"
 spell_resistance = "no (harmless)"
 +++
 
@@ -40,7 +40,7 @@ Casting time: 1 standard action
 Components: V, S
 Range: unlimited
 Duration: 1 hour/level or until discharged
-Saving throw: none
+Saving throw: none (harmless)
 Spell resistance: no (harmless)
 Effect: one nonmagical parchment with a written message
 Subschool: creation

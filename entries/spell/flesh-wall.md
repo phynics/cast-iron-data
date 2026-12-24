@@ -34,7 +34,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Effect", value = "a wall of corpses with an area of up to one 5-ft square/level (S)" },
 ]
-duration = "concentration+ 1 round/level (D)"
+duration = "concentration + 1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
 +++
@@ -47,7 +47,7 @@ Level: 5: Spiritualist, Summoner, Unchained Summoner\
 Casting time: 1 standard action
 Components: V, S, DF, M (one corpse for every 5-ft. square of the wall)
 Range: medium (100 ft. + 10 ft./level)
-Duration: concentration+ 1 round/level (D)
+Duration: concentration + 1 round/level (D)
 Saving throw: none
 Spell resistance: no
 Effect: a wall of corpses with an area of up to one 5-ft square/level (S)

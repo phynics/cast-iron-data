@@ -35,7 +35,7 @@ effects = [
   { label = "Target", value = "your familiar or spirit animal" },
 ]
 duration = "1 hour/level or until expended"
-saving_throw = "Fortitude negates"
+saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
 +++
 
@@ -48,7 +48,7 @@ Components: V, S, M (a crushed grasshopper)
 Range: 1 mile/level
 Target: your familiar or spirit animal
 Duration: 1 hour/level or until expended
-Saving throw: Fortitude negates
+Saving throw: Fortitude negates (harmless)
 Spell resistance: yes (harmless)
 Subschool: teleportation
 :::

@@ -30,7 +30,7 @@ effects = [
   { label = "Area", value = "1 creature/level" },
 ]
 duration = "1 minute/level"
-saving_throw = "none"
+saving_throw = "none (harmless)"
 spell_resistance = "yes (harmless)"
 +++
 
@@ -42,7 +42,7 @@ Casting time: 1 round
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 minute/level
-Saving throw: none
+Saving throw: none (harmless)
 Spell resistance: yes (harmless)
 Area: 1 creature/level
 :::

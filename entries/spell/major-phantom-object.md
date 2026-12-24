@@ -33,8 +33,8 @@ effects = [
   { label = "Effect", value = "illusory, unattended, nonmagical object, up to 1 cu. ft./level" },
 ]
 duration = "10 minutes/level (D)"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Will negates"
+spell_resistance = "yes"
 +++
 
 ::: statblock
@@ -45,8 +45,8 @@ Casting time: 10 minutes
 Components: V, S, M (a tiny piece of matter of the same sort of item you plan to create with major phantom object)
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 10 minutes/level (D)
-Saving throw: none
-Spell resistance: no
+Saving throw: Will negates
+Spell resistance: yes
 Effect: illusory, unattended, nonmagical object, up to 1 cu. ft./level
 Subschool: shadow
 Descriptors: shadow

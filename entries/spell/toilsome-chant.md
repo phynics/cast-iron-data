@@ -47,7 +47,7 @@ Descriptors: mind-affecting
 :::
 
 > _[Dwarven](ref/race/dwarf) spellcasters are renowned for shaping the ground beneath them, molding
-> metal, and using magic to aid their craft. This spell one of several samples of such magics._
+> metal, and using magic to aid their craft. This spell is one of several samples of such magics._
 
 You can cast this spell as part of the action to begin an inspire competence bardic performance. The
 benefit of inspire competence persists for as long as is necessary to complete the target's next

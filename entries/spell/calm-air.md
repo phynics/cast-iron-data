@@ -31,7 +31,7 @@ effects = [
   { label = "Area", value = "cylinder (5-ft./level radius, 40 ft. high)" },
 ]
 duration = "10 minutes/level (D)"
-saving_throw = "none"
+saving_throw = "none (object)"
 spell_resistance = "no (object)"
 +++
 
@@ -44,7 +44,7 @@ Casting time: 1 standard action
 Components: V, S
 Range: long (400 ft. + 40 ft./level)
 Duration: 10 minutes/level (D)
-Saving throw: none
+Saving throw: none (object)
 Spell resistance: no (object)
 Area: cylinder (5-ft./level radius, 40 ft. high)
 Descriptors: air

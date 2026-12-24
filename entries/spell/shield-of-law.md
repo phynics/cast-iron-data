@@ -27,7 +27,7 @@ effects = [
 ]
 duration = "1 round/level (D)"
 saving_throw = "see text"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -39,7 +39,7 @@ Components: V, S, F (a reliquary worth 500 gp)
 Range: 20 ft.
 Duration: 1 round/level (D)
 Saving throw: see text
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Targets: one creature/level in a 20-ft.-radius burst centered on you
 Descriptors: lawful
 :::

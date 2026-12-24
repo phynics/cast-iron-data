@@ -40,7 +40,7 @@ effects = [
   { label = "Target", value = "one egg" },
 ]
 duration = "1 minute/level"
-saving_throw = "none"
+saving_throw = "none (object)"
 spell_resistance = "no (object)"
 +++
 
@@ -52,18 +52,19 @@ Casting time: 1 standard action
 Components: V, S, DF
 Range: touch
 Duration: 1 minute/level
-Saving throw: none
+Saving throw: none (object)
 Spell resistance: no (object)
 Target: one egg
 Descriptors: poison
 :::
 
 You transform the contents of a normal egg into a single dose of
-[small centipede poison](ref/eq-poison/small-centipede-poison). The poison reverts to a normal egg
-at the end of the spell's duration (the reverted egg substance is harmless unless the poisoned
-creature is vulnerable to eggs). The egg may be raw or cooked but must be whole and not empty when
-you cast the spell. When applying the poisoned egg's contents to a weapon, the wielder has no chance
-of poisoning herself, as though she had the poison use class feature.
+[small centipede poison](ref/eq-poison/small-centipede-poison) (injury; save DC 11; frequency
+1/round for 4 rounds; effect 1 Dex; cure 1 save). The poison reverts to a normal egg at the end of
+the spell's duration (the reverted egg substance is harmless unless the poisoned creature is
+vulnerable to eggs). The egg may be raw or cooked but must be whole and not empty when you cast the
+spell. When applying the poisoned egg's contents to a weapon, the wielder has no chance of poisoning
+herself, as though she had the poison use class feature.
 
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This

@@ -29,7 +29,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Target", value = "one humanoid" },
 ]
-duration = "concentration+ 2 rounds or until triggered"
+duration = "concentration + 2 rounds or until triggered"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 +++
@@ -41,7 +41,7 @@ Level: 1: Arcanist, Mesmerist, Psychic, Sorcerer, Witch, Wizard
 Casting time: 1 standard action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: concentration+ 2 rounds or until triggered
+Duration: concentration + 2 rounds or until triggered
 Saving throw: Will negates
 Spell resistance: yes
 Target: one humanoid

@@ -26,12 +26,12 @@ levels = [
   { class = "Wizard", level = 4 },
 ]
 casting_time = "1 standard action"
-components = "S, M (a piece of phosphor), F (a crystal prism); see text"
+components = "V (bard only), S, M (a piece of phosphor), F (a crystal prism); see text"
 range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Effect", value = "colorful lights with a 20-ft.-radius spread" },
 ]
-duration = "concentration+ 1 round/level (D)"
+duration = "concentration + 1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 +++
@@ -41,9 +41,9 @@ title = "Spell statistics"
 School: illusion
 Level: 4: Arcanist, Bard, Psychic, Red Mantis Assassin, Skald, Sorcerer, Wizard
 Casting time: 1 standard action
-Components: S, M (a piece of phosphor), F (a crystal prism); see text
+Components: V (bard only), S, M (a piece of phosphor), F (a crystal prism); see text
 Range: medium (100 ft. + 10 ft./level)
-Duration: concentration+ 1 round/level (D)
+Duration: concentration + 1 round/level (D)
 Saving throw: Will negates
 Spell resistance: yes
 Effect: colorful lights with a 20-ft.-radius spread
@@ -63,5 +63,4 @@ pattern still try to follow it. If the pattern leads its subjects into a dangero
 fascinated creature gets a second save. If the view of the lights is completely blocked, creatures
 who can't see them are no longer affected.
 
-The spell does not affect sightless creatures. Most spellcasters need not utter a sound to cast this
-spell, but a bard must perform as a verbal component.
+The spell does not affect sightless creatures.

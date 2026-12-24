@@ -24,7 +24,7 @@ range = "30 ft."
 effects = [
   { label = "Area", value = "30-ft.-radius emanation centered on you" },
 ]
-duration = "concentration+ 1 round/level"
+duration = "concentration + 1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
 +++
@@ -36,7 +36,7 @@ Level: 3: Shaman
 Casting time: 1 standard action
 Components: V, S, M (gold dust worth 50 gp)
 Range: 30 ft.
-Duration: concentration+ 1 round/level
+Duration: concentration + 1 round/level
 Saving throw: Will negates (harmless)
 Spell resistance: no
 Area: 30-ft.-radius emanation centered on you

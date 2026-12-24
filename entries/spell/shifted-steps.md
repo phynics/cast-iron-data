@@ -38,7 +38,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Target", value = "one creature or object up to 10 feet across" },
 ]
-duration = "concentration+ 1 round/level (D)"
+duration = "concentration + 1 round/level (D)"
 saving_throw = "Will negates (harmless) and Will disbelief (if interacted with); see text"
 spell_resistance = "no"
 +++
@@ -50,7 +50,7 @@ Level: 2: Alchemist, Antipaladin, Arcanist, Bard, Inquisitor, Investigator, Magu
 Casting time: 1 standard action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: concentration+ 1 round/level (D)
+Duration: concentration + 1 round/level (D)
 Saving throw: Will negates (harmless) and Will disbelief (if interacted with); see text
 Spell resistance: no
 Target: one creature or object up to 10 feet across

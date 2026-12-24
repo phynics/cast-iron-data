@@ -40,7 +40,7 @@ effects = [
 ]
 duration = "1 hour/level"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -52,7 +52,7 @@ Components: V, S, DF
 Range: 50 ft.
 Duration: 1 hour/level
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Area: The caster and all allies within a 50-ft. burst, centered on the caster
 Subschool: compulsion
 Descriptors: mind-affecting

@@ -44,8 +44,8 @@ effects = [
   { label = "Target", value = "you" },
 ]
 duration = "1 round"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Will negates (harmless)"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -58,8 +58,8 @@ Casting time: 1 standard action
 Components: V, S, M (a tourmaline costing 50 gp)
 Range: personal
 Duration: 1 round
-Saving throw: none
-Spell resistance: no
+Saving throw: Will negates (harmless)
+Spell resistance: yes (harmless)
 Target: you
 :::
 

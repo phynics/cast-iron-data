@@ -22,12 +22,12 @@ levels = [
   { class = "Oracle", level = 7 },
 ]
 casting_time = "10 minutes"
-components = "V, S, DF"
+components = "V, S, F (a written contract)"
 range = "touch"
 effects = [
-  { label = "Target", value = "creature touched; see text" },
+  { label = "Target", value = "willing creature touched; see text" },
 ]
-duration = "permanent until discharged (D)"
+duration = "permanent until contractually terminated"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
 +++
@@ -37,12 +37,12 @@ title = "Spell statistics"
 School: evocation
 Level: 7: Cleric, Oracle
 Casting time: 10 minutes
-Components: V, S, DF
+Components: V, S, F (a written contract)
 Range: touch
-Duration: permanent until discharged (D)
+Duration: permanent until contractually terminated
 Saving throw: Will negates (harmless)
 Spell resistance: yes (harmless)
-Target: creature touched; see text
+Target: willing creature touched; see text
 :::
 
 ### Spellcasting Contract

@@ -36,7 +36,7 @@ effects = [
 ]
 duration = "24 hours"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -50,7 +50,7 @@ Components: V, S, F (a red wax pencil)
 Range: touch
 Duration: 24 hours
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: one willing humanoid or monstrous humanoid creature
 :::
 

@@ -32,7 +32,7 @@ effects = [
   { label = "Area", value = "cone-shaped burst" },
 ]
 duration = "instantaneous"
-saving_throw = "none"
+saving_throw = "Reflex half"
 spell_resistance = "no"
 +++
 
@@ -45,7 +45,7 @@ Casting time: 1 standard action
 Components: V, S, M (a handful of metal pellets or handful of cold iron, silver, or adamantine pellets; see descriptions for cost)
 Range: 30 ft.
 Duration: instantaneous
-Saving throw: none
+Saving throw: Reflex half
 Spell resistance: no
 Area: cone-shaped burst
 Subschool: creation

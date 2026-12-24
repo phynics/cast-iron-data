@@ -32,8 +32,8 @@ effects = [
   { label = "Area", value = "5-ft.-radius burst" },
 ]
 duration = "instantaneous (see text)"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Reflex partial (see text)"
+spell_resistance = "see text"
 +++
 
 ::: statblock
@@ -44,8 +44,8 @@ Casting time: 1 standard action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: instantaneous (see text)
-Saving throw: none
-Spell resistance: no
+Saving throw: Reflex partial (see text)
+Spell resistance: see text
 Area: 5-ft.-radius burst
 Descriptors: cold
 :::

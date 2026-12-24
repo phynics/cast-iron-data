@@ -37,8 +37,8 @@ range = "long (400 ft. + 40 ft./level)"
 effects = [
   { label = "Effect", value = "visual figment that cannot extend beyond four 10-ft. cubes + one 10-ft. cube/level (S)" },
 ]
-duration = "concentration+ 1d4 rounds"
-saving_throw = "none"
+duration = "concentration + 1d4 rounds"
+saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
 +++
 
@@ -50,8 +50,8 @@ Level: 2: Bard, Cleric, Inquisitor, Oracle, Skald, Warpriest, Witch\
 Casting time: 1 standard action
 Components: V, S, M (a drop of holy water)
 Range: long (400 ft. + 40 ft./level)
-Duration: concentration+ 1d4 rounds
-Saving throw: none
+Duration: concentration + 1d4 rounds
+Saving throw: Will disbelief (if interacted with)
 Spell resistance: no
 Effect: visual figment that cannot extend beyond four 10-ft. cubes + one 10-ft. cube/level (S)
 Subschool: shadow

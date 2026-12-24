@@ -35,7 +35,7 @@ effects = [
   { label = "Targets", value = "1 creature/level, no two of which can be more than 30 feet apart" },
 ]
 duration = "1 minute/level"
-saving_throw = "none"
+saving_throw = "none (harmless)"
 spell_resistance = "no"
 +++
 
@@ -47,7 +47,7 @@ Casting time: 1 standard action
 Components: V, S, M (the knucklebone of a dire animal)
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 minute/level
-Saving throw: none
+Saving throw: none (harmless)
 Spell resistance: no
 Targets: 1 creature/level, no two of which can be more than 30 feet apart
 :::

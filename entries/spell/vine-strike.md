@@ -38,8 +38,8 @@ effects = [
   { label = "Target", value = "you" },
 ]
 duration = "1 minute/level (D)"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Reflex negates (see text)"
+spell_resistance = "yes"
 +++
 
 ::: statblock
@@ -50,8 +50,8 @@ Casting time: 1 standard action
 Components: V, S
 Range: personal
 Duration: 1 minute/level (D)
-Saving throw: none
-Spell resistance: no
+Saving throw: Reflex negates (see text)
+Spell resistance: yes
 Target: you
 Subschool: creation
 :::

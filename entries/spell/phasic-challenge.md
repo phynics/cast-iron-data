@@ -25,7 +25,7 @@ levels = [
   { class = "Wizard", level = 8 },
 ]
 casting_time = "1 standard action"
-components = "V, S, M (a scrape of a knight's banner)"
+components = "V, S, M (a scrap of a knight's banner)"
 range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Targets", value = "two creatures within 60 feet of one another; see text" },
@@ -42,7 +42,7 @@ Level: 6: Spiritualist\
 7: Witch\
 8: Cleric, Oracle, Psychic, Shaman, Sorcerer, Wizard
 Casting time: 1 standard action
-Components: V, S, M (a scrape of a knight's banner)
+Components: V, S, M (a scrap of a knight's banner)
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 round/level (D)
 Saving throw: Will negates; see text

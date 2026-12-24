@@ -28,7 +28,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Area", value = "living creatures within a 10-ft.-radius burst" },
 ]
-duration = "concentration+ 1 round/level (D)"
+duration = "concentration + 1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 +++
@@ -40,7 +40,7 @@ Level: 0: Bard, Mesmerist, Psychic, Skald
 Casting time: 1 standard action
 Components: V, S
 Range: medium (100 ft. + 10 ft./level)
-Duration: concentration+ 1 round/level (D)
+Duration: concentration + 1 round/level (D)
 Saving throw: Will negates
 Spell resistance: yes
 Area: living creatures within a 10-ft.-radius burst

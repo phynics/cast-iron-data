@@ -36,7 +36,7 @@ effects = [
 ]
 duration = "1 minute/level"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -48,7 +48,7 @@ Components: V, S, DF
 Range: touch
 Duration: 1 minute/level
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: living creature touched
 Subschool: compulsion
 Descriptors: mind-affecting

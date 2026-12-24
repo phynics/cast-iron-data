@@ -31,7 +31,7 @@ effects = [
 ]
 duration = "1 minute/level"
 saving_throw = "Will negates (see text)"
-spell_resistance = "yes (object)"
+spell_resistance = "yes (harmless, object)"
 +++
 
 ::: statblock
@@ -43,7 +43,7 @@ Components: V, S
 Range: touch
 Duration: 1 minute/level
 Saving throw: Will negates (see text)
-Spell resistance: yes (object)
+Spell resistance: yes (harmless, object)
 Target: one metal weapon
 Subschool: pattern
 :::

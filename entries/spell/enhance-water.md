@@ -32,8 +32,8 @@ effects = [
   { label = "Target", value = "1 pint of water/level" },
 ]
 duration = "instantaneous"
-saving_throw = "Fortitude negates (object)"
-spell_resistance = "yes (object)"
+saving_throw = "Fortitude negates (harmless, object)"
+spell_resistance = "yes (harmless, object)"
 +++
 
 ::: statblock
@@ -44,8 +44,8 @@ Casting time: 1 round
 Components: V, S
 Range: touch
 Duration: instantaneous
-Saving throw: Fortitude negates (object)
-Spell resistance: yes (object)
+Saving throw: Fortitude negates (harmless, object)
+Spell resistance: yes (harmless, object)
 Target: 1 pint of water/level
 :::
 

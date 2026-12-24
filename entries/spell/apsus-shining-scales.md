@@ -30,7 +30,7 @@ effects = [
   { label = "Target", value = "you" },
 ]
 duration = "1 minute/level"
-saving_throw = "none"
+saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
 +++
 
@@ -42,7 +42,7 @@ Casting time: 1 standard action
 Components: V, S, M (a drop of mercury)
 Range: personal
 Duration: 1 minute/level
-Saving throw: none
+Saving throw: Will negates (harmless)
 Spell resistance: no
 Target: you
 Descriptors: draconic, good

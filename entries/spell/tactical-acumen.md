@@ -36,8 +36,8 @@ effects = [
   { label = "Area", value = "The caster and all allies within a 30-ft.-radius burst, centered on the caster" },
 ]
 duration = "1 round/level (D)"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Will negates (harmless)"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -49,8 +49,8 @@ Casting time: 1 standard action
 Components: V, S, M/DF (a small piece of a map)
 Range: 30 ft.
 Duration: 1 round/level (D)
-Saving throw: none
-Spell resistance: no
+Saving throw: Will negates (harmless)
+Spell resistance: yes (harmless)
 Area: The caster and all allies within a 30-ft.-radius burst, centered on the caster
 Subschool: compulsion
 Descriptors: mind-affecting

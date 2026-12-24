@@ -38,7 +38,7 @@ range = "long (400 ft. + 40 ft./level)"
 effects = [
   { label = "Target", value = "one creature/level, no two of which can be more than 30 ft. apart" },
 ]
-duration = "concentration+ 3 rounds"
+duration = "concentration + 3 rounds"
 saving_throw = "Will disbelief"
 spell_resistance = "yes"
 +++
@@ -51,7 +51,7 @@ Level: 3: Medium\
 Casting time: 1 standard action
 Components: S
 Range: long (400 ft. + 40 ft./level)
-Duration: concentration+ 3 rounds
+Duration: concentration + 3 rounds
 Saving throw: Will disbelief
 Spell resistance: yes
 Target: one creature/level, no two of which can be more than 30 ft. apart

@@ -38,8 +38,8 @@ effects = [
   { label = "Target", value = "one touched animal of Tiny or smaller size" },
 ]
 duration = "instantaneous or 1 hour/level"
-saving_throw = "Will negates (object)"
-spell_resistance = "yes (object)"
+saving_throw = "Will negates"
+spell_resistance = "yes"
 +++
 
 ::: statblock
@@ -50,8 +50,8 @@ Casting time: 1 standard action
 Components: V
 Range: touch
 Duration: instantaneous or 1 hour/level
-Saving throw: Will negates (object)
-Spell resistance: yes (object)
+Saving throw: Will negates
+Spell resistance: yes
 Target: one touched animal of Tiny or smaller size
 Subschool: teleportation
 :::

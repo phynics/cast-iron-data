@@ -28,7 +28,7 @@ effects = [
 ]
 duration = "1 round"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -40,7 +40,7 @@ Components: V
 Range: 20 ft.
 Duration: 1 round
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Area: 20-ft.-radius emanation centered on you
 :::
 

@@ -35,7 +35,7 @@ effects = [
   { label = "Effect", value = "one willing creature" },
 ]
 duration = "10 minutes/level or until discharged"
-saving_throw = "none"
+saving_throw = "none (harmless)"
 spell_resistance = "yes (harmless)"
 +++
 
@@ -48,7 +48,7 @@ Casting time: 1 standard action
 Components: V, S
 Range: medium (100 ft. + 10 ft./level)
 Duration: 10 minutes/level or until discharged
-Saving throw: none
+Saving throw: none (harmless)
 Spell resistance: yes (harmless)
 Effect: one willing creature
 Subschool: compulsion

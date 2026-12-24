@@ -30,8 +30,8 @@ effects = [
   { label = "Target", value = "projectile weapon touched" },
 ]
 duration = "1 round/caster level (D)"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Will negates (harmless, object)"
+spell_resistance = "yes (harmless, object)"
 +++
 
 ::: statblock
@@ -42,8 +42,8 @@ Casting time: 1 standard action
 Components: V, S
 Range: touch
 Duration: 1 round/caster level (D)
-Saving throw: none
-Spell resistance: no
+Saving throw: Will negates (harmless, object)
+Spell resistance: yes (harmless, object)
 Target: projectile weapon touched
 Subschool: creation
 :::

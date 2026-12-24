@@ -33,7 +33,7 @@ effects = [
 ]
 duration = "1 day/level"
 saving_throw = "Will negates (object)"
-spell_resistance = "yes (object)"
+spell_resistance = "yes (harmless, object)"
 +++
 
 ::: statblock
@@ -46,7 +46,7 @@ Components: V, S, M (a lemon peel)
 Range: touch
 Duration: 1 day/level
 Saving throw: Will negates (object)
-Spell resistance: yes (object)
+Spell resistance: yes (harmless, object)
 Target: one creature or object
 Subschool: glamer
 :::

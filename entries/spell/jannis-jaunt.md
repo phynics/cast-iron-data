@@ -39,8 +39,8 @@ effects = [
   { label = "Target", value = "Up to eight willing creatures joining hands" },
 ]
 duration = "instantaneous"
-saving_throw = "Will negates (harmless)"
-spell_resistance = "yes (harmless)"
+saving_throw = "Will negates"
+spell_resistance = "yes"
 +++
 
 ::: statblock
@@ -54,8 +54,8 @@ Casting time: 1 standard action
 Components: V, S, F (a forked metal rod attuned to the plane of travel)
 Range: touch
 Duration: instantaneous
-Saving throw: Will negates (harmless)
-Spell resistance: yes (harmless)
+Saving throw: Will negates
+Spell resistance: yes
 Target: Up to eight willing creatures joining hands
 Subschool: teleportation
 :::
