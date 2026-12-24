@@ -14,9 +14,11 @@ page = "131"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +1
+
+**Simple:** present
 
 Creatures with the fungoid simple template appear as they did in life, save that their flesh is
 pallid and moist and mushrooms and mold cake their bodies. This template can be applied to any

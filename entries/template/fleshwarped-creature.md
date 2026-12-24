@@ -14,9 +14,11 @@ page = "250"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +1
+
+**Simple:** present
 
 These creatures are twisted by [fleshwarping](ref/rule/fleshwarping), grants horrific abilities by
 perverting creatures' original forms. This template can be applied only to corporeal living

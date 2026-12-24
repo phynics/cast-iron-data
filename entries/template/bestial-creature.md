@@ -14,9 +14,11 @@ page = "17"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +0
+
+**Simple:** present
 
 Bestial is an acquired simple template that can be applied to any [humanoid](ref/type/humanoid) that
 doesn't possess the [wild empathy](ref/ability/wild-empathy) class feature. Humanoids afflicted with

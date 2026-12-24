@@ -14,9 +14,11 @@ page = "152"
 kind = "none"
 +++
 
-**Template type:** inherited simple template
+**Inherited:** present
 
 **Challenge rating:** +0
+
+**Simple:** present
 
 [Ogres](ref/monster/ogre) with the thicken template have huge, oversized heads and razor-sharp
 teeth.

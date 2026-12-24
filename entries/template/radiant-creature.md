@@ -14,9 +14,13 @@ page = "123"
 kind = "none"
 +++
 
-**Template type:** acquired or inherited simple template
+**Acquired:** present
+
+**Inherited:** present
 
 **Challenge rating:** +1
+
+**Simple:** present
 
 Radiant creatures are mortal creatures who have been destroyed by the overwhelming fury of the
 [Positive Energy Plane's](ref/rule/positive-energy-plane) energies. Normally, the souls of such

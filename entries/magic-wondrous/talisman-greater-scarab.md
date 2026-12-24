@@ -23,7 +23,7 @@ aura = "faint conjuration"
 caster_level = "3rd"
 +++
 
-## Talisman (Lesser)
+## Talisman (Greater, Scarab)
 
 ::: statblock
 Aura: faint conjuration

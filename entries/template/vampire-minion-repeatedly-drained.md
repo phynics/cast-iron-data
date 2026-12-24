@@ -14,11 +14,13 @@ page = "236"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Repeatedly Drained**
 
 **Challenge rating:** -1
+
+**Simple:** present
 
 [Vampires](ref/template/vampire) can change mortals that they frequently come into contact with.
 This and [Addle-Minded](ref/template/vampire-minion-addle-minded) are indicative of such phenomena,

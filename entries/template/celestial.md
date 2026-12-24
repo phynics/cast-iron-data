@@ -14,9 +14,11 @@ page = "294"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +0 or +1
+
+**Simple:** present
 
 Celestial creatures dwell in the higher planes, but can be summoned using spells such as
 [summon monster](ref/spell/summon-monster) and [planar ally](ref/spell/planar-ally). A celestial

@@ -14,9 +14,11 @@ page = "294"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +0 or +1
+
+**Simple:** present
 
 Creatures with the fiendish template live in the Lower Planes, such as
 [the Abyss](ref/rule/the-abyss) and [Hell](ref/rule/hell), but can be summoned using spells such as

@@ -14,9 +14,11 @@ page = "17"
 kind = "none"
 +++
 
-**Template type:** inherited simple template
+**Inherited:** present
 
 **Challenge rating:** +0 or +1
+
+**Simple:** present
 
 Fey-touched creatures are descended from inhabitants of the First World and often possess striking
 features compared to their normal counterparts, such as bright coloration or a cunning visage. The

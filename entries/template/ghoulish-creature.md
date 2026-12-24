@@ -14,9 +14,11 @@ page = "248"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +1
+
+**Simple:** present
 
 Ghoulish creatures have succumbed to [ghoul fever](ref/disease/ghoul-fever) and transformed into
 cannibalistic undead versions of their previous selves.

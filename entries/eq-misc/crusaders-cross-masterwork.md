@@ -17,7 +17,7 @@ price = "50 gp"
 weight = "-"
 +++
 
-## Crusader's cross (standard)
+## Crusader's cross (masterwork)
 
 ::: statblock
 Price: 50 gp

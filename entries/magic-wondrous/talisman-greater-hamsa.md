@@ -23,7 +23,7 @@ aura = "strong abjuration"
 caster_level = "13th"
 +++
 
-## Talisman (Lesser)
+## Talisman (Greater, Hamsa)
 
 ::: statblock
 Aura: strong abjuration

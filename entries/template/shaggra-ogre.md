@@ -14,9 +14,11 @@ page = "152"
 kind = "none"
 +++
 
-**Template type:** inherited simple template
+**Inherited:** present
 
 **Challenge rating:** +1
+
+**Simple:** present
 
 [Ogres](ref/monster/ogre) with the shaggra template are covered in long, matted fur, and have
 stunted legs and massive oversized arms, similar to apes. They move on all fours and smash enemies

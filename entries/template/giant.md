@@ -14,9 +14,11 @@ page = "295"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +1
+
+**Simple:** present
 
 Creatures with the giant template are larger and stronger than their normal-sized kin. This template
 cannot be applied to creatures that are Colossal.

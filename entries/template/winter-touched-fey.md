@@ -14,9 +14,11 @@ page = "72"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +0
+
+**Simple:** present
 
 Chief among the allies of [Baba Yaga](ref/monster/baba-yaga) and the White Witches of Irrisen are
 the winter-touched, a special breed of fey immune to the harsh weather and low temperatures of the

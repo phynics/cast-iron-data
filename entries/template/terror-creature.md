@@ -14,9 +14,11 @@ page = "29"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +0
+
+**Simple:** present
 
 Creatures with the terror template are warped by prolonged contact with the
 [Negative Energy Plane](ref/rule/negative-energy-plane). They are terrifying to behold and have

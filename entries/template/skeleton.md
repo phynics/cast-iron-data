@@ -17,7 +17,7 @@ page = "54"
 kind = "none"
 +++
 
-**Template type:** acquired template
+**Acquired:** present
 
 **Challenge rating:** Varies
 

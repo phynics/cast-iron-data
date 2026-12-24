@@ -14,9 +14,11 @@ page = "248"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +2 or +3
+
+**Simple:** present
 
 [Paladin](ref/class/paladin) creatures can battle evil using smite evil and heal using
 [lay on hands](ref/ability/lay-on-hands), and they possesses some defensive abilities as well. A

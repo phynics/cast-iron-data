@@ -23,7 +23,7 @@ aura = "moderate abjuration"
 caster_level = "7th"
 +++
 
-## Talisman (Lesser)
+## Talisman (Greater, Freedom)
 
 ::: statblock
 Aura: moderate abjuration

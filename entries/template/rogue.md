@@ -14,9 +14,11 @@ page = "248"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +1 or +2
+
+**Simple:** present
 
 A [rogue](ref/class/rogue) creature gains [sneak attack](ref/ability/sneak-attack). It also gains
 defensive abilities and rogue talents if it has 10 or more Hit Dice. A rogue creature's CR increases

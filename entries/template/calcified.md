@@ -14,9 +14,11 @@ page = "61"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +1
+
+**Simple:** present
 
 A creature with the calcified template is preserved by the toxic fluids pumped into its body by an
 [incutilis lord](ref/monster/incutilis-incutilis-lord). Though the creature's identity is lost and

@@ -20,7 +20,7 @@ aura = "strong conjuration and necromancy"
 caster_level = "15th"
 +++
 
-## Poisoner's Jacket (Lesser)
+## Poisoner's Jacket (Greater)
 
 ::: statblock
 Aura: strong conjuration and necromancy

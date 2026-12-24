@@ -23,7 +23,7 @@ aura = "moderate enchantment"
 caster_level = "7th"
 +++
 
-## Talisman (Lesser)
+## Talisman (Greater, Good Fortune)
 
 ::: statblock
 Aura: moderate enchantment

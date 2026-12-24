@@ -23,7 +23,7 @@ aura = "faint transmutation"
 caster_level = "1st"
 +++
 
-## Talisman (Lesser)
+## Talisman (Greater, Beneficial Winds)
 
 ::: statblock
 Aura: faint transmutation

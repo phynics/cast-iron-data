@@ -18,7 +18,7 @@ weight = "5 lbs."
 slot = "body"
 +++
 
-## Dermal Plating (Mark I)
+## Dermal Plating (mark II)
 
 ::: statblock
 Price: 16,000 gp

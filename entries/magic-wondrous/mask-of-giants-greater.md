@@ -23,7 +23,7 @@ aura = "strong transmutation"
 caster_level = "13th"
 +++
 
-## Mask of Giants (Lesser)
+## Mask of Giants (Greater)
 
 ::: statblock
 Aura: strong transmutation

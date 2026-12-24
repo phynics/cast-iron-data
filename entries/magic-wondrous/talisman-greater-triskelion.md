@@ -23,7 +23,7 @@ aura = "faint transmutation"
 caster_level = "3rd"
 +++
 
-## Talisman (Lesser)
+## Talisman (Greater, Triskelion)
 
 ::: statblock
 Aura: faint transmutation

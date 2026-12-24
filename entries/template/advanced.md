@@ -14,9 +14,11 @@ page = "294"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +1
+
+**Simple:** present
 
 Creatures with the advanced template are fiercer and more powerful than their ordinary cousins.
 

@@ -17,9 +17,11 @@ page = "56"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +1
+
+**Simple:** present
 
 > _This template is a simple version of the [devilbound](ref/template/devilbound) template._
 

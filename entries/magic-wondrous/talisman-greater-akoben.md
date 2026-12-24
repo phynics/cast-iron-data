@@ -23,7 +23,7 @@ aura = "faint abjuration"
 caster_level = "3rd"
 +++
 
-## Talisman (Lesser)
+## Talisman (Greater, Akoben)
 
 ::: statblock
 Aura: faint abjuration

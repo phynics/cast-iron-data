@@ -14,9 +14,11 @@ page = "152"
 kind = "none"
 +++
 
-**Template type:** inherited simple template
+**Inherited:** present
 
 **Challenge rating:** +0
+
+**Simple:** present
 
 These tall, bone-thin ogres have thick, bark-like skin and spiked growths all over their bodies, and
 their hands end in sharp, thorn-like claws.

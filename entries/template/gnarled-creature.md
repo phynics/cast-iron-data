@@ -14,9 +14,11 @@ page = "28"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +1
+
+**Simple:** present
 
 Creatures who have been "blessed" with the demon lord
 [Kostchtchie's](ref/monster/demon-lord-kostchtchie) attention may acquire this template, which

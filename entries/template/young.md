@@ -14,9 +14,11 @@ page = "295"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** -1
+
+**Simple:** present
 
 Creatures with the young template are immature specimens of the base creature. You can also use this
 simple template to easily create a smaller variant of a monster. This template cannot be applied to

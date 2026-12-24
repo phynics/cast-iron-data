@@ -14,9 +14,11 @@ page = "249"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +1 +2 or +3
+
+**Simple:** present
 
 A wizard creature is skilled in the ways of arcane magic, and its spellcasting ability is unmatched.
 Beyond casting damaging spells, a wizard creature can call upon mighty forces to serve the will of

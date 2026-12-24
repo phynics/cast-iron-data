@@ -17,7 +17,7 @@ page = "47"
 kind = "none"
 +++
 
-**Template type:** inherited template
+**Inherited:** present
 
 **Challenge rating:** +1 (minimum 2)
 

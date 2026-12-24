@@ -14,9 +14,11 @@ page = "248"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +1 or +2
+
+**Simple:** present
 
 A [ranger](ref/class/ranger) creature gains a [favored enemy](ref/ability/favored-enemy). It also
 gains a basic combat style, tracking, and some defensive abilities. A ranger creature's CR increases

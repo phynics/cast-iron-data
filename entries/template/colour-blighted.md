@@ -17,9 +17,11 @@ page = "77"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +0
+
+**Simple:** present
 
 A creature with the colour-blighted simple template appears hideously deformed and glows with the
 same unnamable color as the creature that blighted it. A colour-blighted creature's quick and

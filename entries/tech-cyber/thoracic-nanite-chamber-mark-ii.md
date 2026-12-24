@@ -18,7 +18,7 @@ weight = "5 lbs."
 slot = "body"
 +++
 
-## Thoracic Nanite Chamber (Mark I)
+## Thoracic Nanite Chamber (mark II)
 
 ::: statblock
 Price: 32,000 gp

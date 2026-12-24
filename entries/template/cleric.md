@@ -14,9 +14,11 @@ page = "246"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +1, +2, or +3
+
+**Simple:** present
 
 As a conduit of divine power, a [cleric](ref/class/cleric) creature is often viewed with great
 respect by its community. A cleric creature's CR increases by 2 if the creature has 7 or more HD,

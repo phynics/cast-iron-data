@@ -16,7 +16,7 @@ category = "Technological Armor"
 weight = "20 lbs."
 +++
 
-## Smart armor (compact form)
+## Smart Armor (expanded form)
 
 ::: statblock
 Cost: 16,500 gp

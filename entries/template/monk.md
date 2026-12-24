@@ -14,9 +14,11 @@ page = "247"
 kind = "none"
 +++
 
-**Template type:** acquired simple template
+**Acquired:** present
 
 **Challenge rating:** +2 or +3
+
+**Simple:** present
 
 A [monk](ref/class/monk) creature gains extra attacks with unarmed strikes or natural attacks, an
 increase in damage with those attacks, and defensive abilities. A monk creature's CR increases by 3
