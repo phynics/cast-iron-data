@@ -1,7 +1,7 @@
 +++
 id = "ref/eq-poison/blackfinders-silence"
 kind = "item"
-title = "Blackfinder's silence"
+title = "Blackfingers' silence"
 source_ids = ["inner-sea-intrigue"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blackfinders_silence", path = "json/equipment_poisons.json" },

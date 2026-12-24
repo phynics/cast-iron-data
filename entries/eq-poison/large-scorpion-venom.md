@@ -30,7 +30,6 @@ Weight: —
 
 **Frequency:** 1/round for 6 rounds
 
-**Effect:** Strength damage 1d2 and target can attempt one save to cure a lycanthropy affliction
-contracted in the past hour
+**Effect:** Strength damage 1d2
 
 **Cure:** 1 save

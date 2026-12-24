@@ -31,6 +31,6 @@ Weight: —
 
 **Initial effect:** Wisdom damage 1d4
 
-**Secondary effect:** Wisdom damage 1d2 and confusion 1 minute
+**Secondary effect:** Wisdom damage 1d2 and confusion
 
-**Cure:** 2 saves
+**Cure:** 2 consecutive saves

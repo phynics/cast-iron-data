@@ -29,7 +29,7 @@ Weight: —
 
 **Frequency:** 1/minute for 6 minutes
 
-**Initial effect:** Dexterity damage 1 and nauseated for 1 minute
+**Initial effect:** Dexterity drain 1 and nauseated for 1 minute
 
 **Secondary effect:** Dexterity drain 1d2 and sickened for 1 minute
 

@@ -13,6 +13,7 @@ page = "110"
 
 [fields]
 kind = "creature"
+cr = "2"
 creature_type = "undead"
 subtypes = ["water"]
 size = "medium"

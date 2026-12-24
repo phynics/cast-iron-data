@@ -21,13 +21,13 @@ Price: 2,500 gp
 Weight: —
 :::
 
-**Type:** Poison (Curse and poison; ingested or injury)
+**Type:** Poison (Cursed poison; ingested or injury)
 
 **Save:** Will DC 20
 
 **Frequency:** 1/hour for 6 hours
 
-**Effect:** 1d2 Int damage (cannot reduce a creature's Int or Cha below 1)
+**Effect:** Intelligence drain 1d2
 
 **Cure:** 3 consecutive saves
 

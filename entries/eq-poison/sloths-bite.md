@@ -25,6 +25,8 @@ Weight: —
 
 **Save:** Fortitude DC 18
 
+**Onset:** immediate
+
 **Frequency:** 1/round for 6 rounds
 
 **Effect:** Dexterity damage 1d2 and is flat-footed until the beginning of her next turn

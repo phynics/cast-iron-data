@@ -25,6 +25,8 @@ Weight: —
 
 **Save:** Fortitude DC 16
 
+**Onset:** immediate
+
 **Frequency:** 1/round for 4 rounds
 
 **Effect:** This fine powder absorbs the oxygen from the lungs of any creature that breathes it in,

@@ -16,7 +16,7 @@ kind = "none"
 +++
 
 ::: statblock
-Type: Disease (Contact or inhaled)
+Type: Curse, disease (Contact or inhaled)
 Save: Fortitude DC 22
 Onset: 1 minute
 Frequency: 1/day

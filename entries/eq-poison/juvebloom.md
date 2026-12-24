@@ -29,7 +29,7 @@ Weight: —
 
 **Frequency:** 1/day for 7 days
 
-**Effect:** 1 Wis damage. The creature looks younger by as much as half his age for a duration of 1
+**Effect:** 1 Wis drain. The creature looks younger by as much as half his age for a duration of 1
 day. The younger appearance is purely cosmetic and has no mechanical effect
 
 **Cure:** 1 save

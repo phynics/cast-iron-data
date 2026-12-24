@@ -25,6 +25,8 @@ Weight: —
 
 **Save:** Fortitude DC 14
 
+**Onset:** immediate
+
 **Frequency:** 1/round for 4 rounds
 
 **Effect:** This plant's pollen contains a powerful hallucinogen that causes affected creatures to
