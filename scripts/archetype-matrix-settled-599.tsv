@@ -247,7 +247,6 @@ ref/arc-monk/disciple-of-wholeness	extra	The ki power gained at 12th level for a
 ref/arc-monk/disciple-of-wholeness	extra	The ki power gained at 14th level for an unchained monk	Hone Soul replaces it; the row lists only chained features
 ref/arc-monk/disciple-of-wholeness	extra	The ki power gained at 4th level for an unchained monk	Healing Ki replaces it; the row lists only chained features
 ref/arc-monk/far-strike-monk	missing	Bonus Feats	the text adds feats to the list and grants two feats; adding options is no trade (#173)
-ref/arc-monk/invested-regent	extra	Bonus feat the invested regent gives up for the vested power	an optional swap that print states with "replaces"; no single feature fits
 ref/arc-monk/ironskin-monk	extra	AC bonus	Iron Skin replaces it; the row says Monk's AC
 ref/arc-monk/ironskin-monk	extra	the ability to add his Wisdom bonus to his AC	Iron Skin replaces it; the row says Monk's AC
 ref/arc-monk/ironskin-monk	missing	Monk's AC	same thing in other words: the trade AC bonus
@@ -266,7 +265,6 @@ ref/arc-monk/qinggong-monk	missing	Timeless Body	optional swaps for ki powers, s
 ref/arc-monk/qinggong-monk	missing	Tongue of the Sun and Moon	optional swaps for ki powers, stored as one unresolved trade
 ref/arc-monk/qinggong-monk	missing	Wholeness of Body	optional swaps for ki powers, stored as one unresolved trade
 ref/arc-monk/sage-counselor	extra	Flurry of blows	Feinting Flurry alters it; the row leaves it out
-ref/arc-monk/sage-counselor	extra	ki power gained at 4th level for an unchained monk	Deceptive Ki replaces it; the row lists only chained features
 ref/arc-monk/sensei	levels	Bonus Feats 12,18	the row disagrees with the archetype text: it replaces the bonus feats of 2nd, 6th, 10th and 14th level
 ref/arc-monk/zen-archer	extra	Flurry of blows	Its Flurry of Blows is bow-only, otherwise normal; row omits it
 ref/arc-monk/zen-archer	extra	The monk's normal bonus feats	Bonus Feats text replaces the normal bonus feats; row omits it

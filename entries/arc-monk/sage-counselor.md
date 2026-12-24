@@ -25,7 +25,6 @@ trades = [
   { replaces = "Bonus feats gained at 1st, 2nd, and 6th levels", feature = "bonus-feat", levels = [1, 2, 6], by = ["cunning-fist"] },
   { replaces = "bonus feat gained at 10th level", feature = "bonus-feat", levels = [10], by = ["feinting-flurry"] },
   { replaces = "The ability to spend ki to increase his speed by 20 feet for 1 round", feature = "ki-pool", power = "speed increase", by = ["deceptive-ki"] },
-  { replaces = "ki power gained at 4th level for an unchained monk", by = ["deceptive-ki"] },
   { alters = "Flurry of blows", feature = "flurry-of-blows", by = ["feinting-flurry"] },
   { alters = "ki pool", feature = "ki-pool", by = ["feinting-flurry", "deceptive-ki"] },
   { alters = "Class skills", feature = "class-skills" },
