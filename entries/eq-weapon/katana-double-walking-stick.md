@@ -34,5 +34,5 @@ Type: S
 Special: -
 Category: Two-Handed
 Proficiency: Exotic
-Weapon Group: [Double](ref/ability/weapon-groups#sec-double)
+Weapon Group: [Blades, Heavy](ref/ability/weapon-groups#sec-heavy-blades); [Double](ref/ability/weapon-groups#sec-double)
 :::

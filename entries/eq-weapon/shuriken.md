@@ -37,4 +37,5 @@ Type: P
 Special: [monk](ref/misc/monk)
 Category: Ranged
 Proficiency: Exotic
+Weapon Group: [Monk](ref/ability/weapon-groups#sec-monk); [Thrown](ref/ability/weapon-groups#sec-thrown)
 :::

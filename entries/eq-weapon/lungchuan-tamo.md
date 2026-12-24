@@ -32,4 +32,5 @@ Type: P or S
 Special: [monk](ref/misc/monk)
 Category: Light
 Proficiency: Martial
+Weapon Group: [Monk](ref/ability/weapon-groups#sec-monk)
 :::
