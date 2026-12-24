@@ -36,7 +36,7 @@ Usage: 1 charge/10 minutes
 
 ::: statblock
 Craft DC: 28
-Cost: 1,400 gp
+Cost: 8,250 gp
 :::
 
 [Craft Technological Arms and Armor](ref/feat/craft-technological-arms-and-armor),
