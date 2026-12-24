@@ -57,9 +57,11 @@ title = "Gnoll Lieutenant"
 
 ## Gnoll Devotees {#gnoll-devotees}
 
+Gnolls revere Lamashtu above all other gods.
+
 ::: entry-link
 target = "ref/carried/monster-codex/rules/gnolls/example-gnolls/gnoll-devotees/gnoll-devotee"
-title = "Gnoll Devotee"
+title = "Eye of Lamashtu"
 :::
 
 ::: entry-link
@@ -69,7 +71,7 @@ title = "Gnoll Ravager"
 
 ::: entry-link
 target = "ref/carried/monster-codex/rules/gnolls/example-gnolls/gnoll-devotees/gnoll-cleric"
-title = "Gnoll Cleric"
+title = "Chosen of Lamashtu"
 :::
 
 ## Gnoll Bouda {#gnoll-bouda}

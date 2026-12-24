@@ -1,7 +1,7 @@
 +++
 id = "ref/carried/monster-codex/rules/gnolls/example-gnolls/gnoll-devotees/gnoll-devotee"
 kind = "creature"
-title = "Gnoll Devotee"
+title = "Eye of Lamashtu"
 source_ids = ["monster-codex"]
 section = ["Rules", "Gnolls", "Example Gnolls", "Gnoll Devotees"]
 tags = ["humanoid", "gnoll", "medium"]
