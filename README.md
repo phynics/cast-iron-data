@@ -84,11 +84,13 @@ workflow runs both.
 A frozen version of the corpus is a Git tag named `vX.Y.Z`. Cast Iron pins a tag by its commit and
 by a SHA-256 tree hash over the extracted files (`sources/corpus.toml` in Cast Iron), so a build
 always reads the same content. The archive bytes are not pinned, because GitHub does not promise
-that a generated archive stays byte-identical. Tags are never moved. A fix ships as a new tag. Every
-tag is the next `v0.1.N`, whatever it changes: entry corrections, added or retired entries (a
-retired id stays an alias), and corpus format changes (`corpus.toml` `format`; format 3 shipped in
-`v0.1.36`, format 4 in `v0.1.45`). The number is not linked to the version of the app. The tag
-message says what changed, and Cast Iron's pin reads the format from `corpus.toml`.
+that a generated archive stays byte-identical. Tags are never moved. A fix ships as a new tag. Until
+the data set is declared v1, every tag is the next `v0.1.N`, whatever it changes: entry corrections,
+added or retired entries (a retired id stays an alias), and corpus format changes (`corpus.toml`
+`format`; format 3 shipped in `v0.1.36`, format 4 in `v0.1.45`). The data set becomes v1 when its
+open issues are closed and the planned checks are done; the maintainer declares it. Its number is
+not linked to the version of the app. The tag message says what changed, and Cast Iron's pin reads
+the format from `corpus.toml`.
 
 The first tag, `v0.1.0`, is the corpus exactly as it was exported from Cast Iron.
 
