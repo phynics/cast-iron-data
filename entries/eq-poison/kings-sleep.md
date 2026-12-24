@@ -26,12 +26,12 @@ Weight: —
 
 **Type:** Poison (Ingested)
 
-**Save:** Fortitude DC 18
+**Save:** Fortitude DC 19
 
 **Onset:** 1 day
 
 **Frequency:** 1/day
 
-**Effect:** Constitution damage 1
+**Effect:** Constitution drain 1
 
 **Cure:** 2 consecutive saves

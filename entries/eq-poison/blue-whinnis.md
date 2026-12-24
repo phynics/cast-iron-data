@@ -30,7 +30,7 @@ Weight: —
 
 **Frequency:** 1/round for 2 rounds
 
-**Initial effect:** Constitution damage 1 and Wisdom damage 1
+**Initial effect:** Constitution damage 1
 
 **Secondary effect:** unconsciousness for 1d3 hours
 

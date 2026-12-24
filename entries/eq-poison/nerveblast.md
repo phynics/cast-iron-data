@@ -27,7 +27,7 @@ Weight: —
 
 **Frequency:** 1/round for 6 rounds
 
-**Effect:** 1 Dex damage and shaken for 1 hour. The shaken condition progresses to more severe fear
+**Effect:** 1 Dex drain and shaken for 1 hour. The shaken condition progresses to more severe fear
 effects if the affected creature fails additional Fortitude saving throws against the poison. These
 more severe effects have the same duration as the initial shaken effect
 

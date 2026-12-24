@@ -13,6 +13,7 @@ page = "86"
 
 [fields]
 kind = "creature"
+cr = "2"
 creature_type = "construct"
 size = "tiny"
 alignment = "neutral"

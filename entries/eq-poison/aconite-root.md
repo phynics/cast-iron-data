@@ -29,6 +29,6 @@ Weight: —
 
 **Frequency:** 1/round for 5 rounds
 
-**Effect:** nauseated for 1 round
+**Effect:** Dexterity damage 1d3, Constitution damage 1, and nauseated for 1 round
 
 **Cure:** 2 saves

@@ -25,7 +25,7 @@ Weight: —
 
 **Save:** Fortitude DC 16
 
-**Onset:** consuming one or more alchoholic drink
+**Onset:** consuming one or more alcoholic drink
 
 **Frequency:** 1/minute for 6 minutes
 

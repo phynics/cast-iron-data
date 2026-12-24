@@ -30,8 +30,8 @@ Weight: —
 
 **Frequency:** 1/round for 6 rounds
 
-**Initial effect:** Constitution damage 1
+**Initial effect:** Constitution drain 1
 
 **Secondary effect:** Constitution damage 1d3
 
-**Cure:** 2 saves
+**Cure:** 2 consecutive saves

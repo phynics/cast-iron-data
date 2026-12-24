@@ -27,4 +27,4 @@ Weight: —
 
 **Frequency:** 1/round for 6 rounds
 
-**Effect:** Wisdom damage 1d2
+**Effect:** Wisdom drain 1d2

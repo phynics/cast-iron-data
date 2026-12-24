@@ -34,6 +34,6 @@ Weight: —
 
 **Effect:** Dexterity damage 1d6
 
-**Cure:** 2 saves
+**Cure:** 2 consecutive saves
 
 Creatures reduced to 0 Dexterity suffocate

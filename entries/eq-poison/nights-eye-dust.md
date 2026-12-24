@@ -23,7 +23,9 @@ Weight: —
 
 **Type:** Poison (Inhaled)
 
-**Save:** Fortitude DC 13
+**Save:** Fortitude DC 14
+
+**Onset:** immediate
 
 **Frequency:** 1/round for 6 rounds
 

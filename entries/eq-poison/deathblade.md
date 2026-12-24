@@ -32,4 +32,4 @@ Weight: —
 
 **Effect:** Constitution damage 1d3
 
-**Cure:** 2 saves
+**Cure:** 2 consecutive saves

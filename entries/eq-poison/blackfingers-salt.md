@@ -1,7 +1,7 @@
 +++
 id = "ref/eq-poison/blackfingers-salt"
 kind = "item"
-title = "Blackfinger's salt"
+title = "Blackfingers's salt"
 source_ids = ["potions-and-poisons"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blackfingers_salt", path = "json/equipment_poisons.json" },
