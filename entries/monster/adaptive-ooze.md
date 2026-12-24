@@ -23,6 +23,7 @@ fortitude = "+7"
 reflex = "-2"
 will = "-2"
 melee = "slam +15 (3d6+13 plus adaptive form)"
+special_attacks = "adaptive form"
 abilities = ["28", "1", "18", "-", "1", "1"]
 +++
 
@@ -61,6 +62,7 @@ Speed: 10 ft., climb 10 ft.
 Melee: slam +15 (3d6+13 plus adaptive form)
 Reach: 5
 Space: 10
+Spec Att: adaptive form
 :::
 
 ### Statistics

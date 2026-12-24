@@ -38,7 +38,7 @@ Initiative: +5
 Size: large
 Alignment: Neutral good
 Perception: +24
-Senses: Dragon sense
+Senses: Dragon senses
 Subtype: Extraplanar, Good
 Experience points: 19,200
 :::

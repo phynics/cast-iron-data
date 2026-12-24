@@ -40,7 +40,7 @@ Initiative: +16
 Size: large
 Type: outsider
 Perception: +43
-Senses: Blindsense 60 ft., Darkvision 60 ft., Detect evil, Detect poison, Discern lies, Low-light vision, True seeing
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect evil, Detect poison, Detect lies, Low-light vision, True seeing
 Subtype: Azata, Chaotic, Extraplanar, Good
 Experience points: 9,830,400
 :::

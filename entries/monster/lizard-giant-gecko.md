@@ -22,6 +22,7 @@ fortitude = "+4"
 reflex = "+5"
 will = "+2"
 melee = "bite +2 (2d4+1)"
+special_qualities = "expert climber"
 abilities = ["13", "15", "12", "2", "14", "7"]
 +++
 
@@ -69,6 +70,7 @@ Combat maneuver defense: 14 (18 vs. trip)
 Feats: Improved Initiative
 Skills: Climb +21, Perception +6
 Racial Modifiers: +8 Climb
+Special qualities: expert climber
 :::
 
 ### Ecology

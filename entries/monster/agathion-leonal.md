@@ -39,7 +39,7 @@ Size: medium
 Alignment: Neutral good
 Type: outsider
 Perception: +19
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Scent
 Subtype: Agathion, Extraplanar, Good
 Experience points: 19,200
 :::

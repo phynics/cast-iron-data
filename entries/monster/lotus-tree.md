@@ -38,7 +38,7 @@ Initiative: +10
 Alignment: Neutral
 Perception: +40
 Type: plant
-Senses: Detect thoughts, Low-light vision, Thoughtsense 60 ft., Tremorsense 120 ft.
+Senses: Detect thoughts (DC 21), Low-light vision, Thoughtsense 60 ft., Tremorsense 120 ft.
 Experience points: 307,200
 :::
 

@@ -58,6 +58,7 @@ Defensive abilities: icy fiend
 Dr: 10/good or silver
 Immune: cold
 Sr: 24
+Weaknesses: vulnerable to fire
 :::
 
 ### Offense

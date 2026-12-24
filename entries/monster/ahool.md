@@ -37,7 +37,7 @@ Size: large
 Type: Magical beast
 Alignment: Neutral evil
 Perception: +11
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Scent
 Experience points: 6,400
 :::
 

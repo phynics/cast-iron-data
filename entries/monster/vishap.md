@@ -58,7 +58,7 @@ Will: +16
 Defensive abilities: poisoned blood
 Dr: 15/magic
 Immune: poison, paralysis, sleep
-Resist: cold 15, cold 15, electricity 15, fire 15
+Resist: acid 15, cold 15, electricity 15, fire 15
 Sr: 30
 :::
 

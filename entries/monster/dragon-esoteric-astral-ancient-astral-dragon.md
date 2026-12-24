@@ -37,7 +37,7 @@ Size: gargantuan
 Initiative: +4
 Alignment: Neutral
 Perception: +34
-Senses: Dragon senses
+Senses: Dragon senses, See invisibility
 Senses: See invisibility
 Subtype: Extraplanar
 Experience points: 153,600

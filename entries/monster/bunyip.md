@@ -40,7 +40,7 @@ Type: Magical beast
 Size: medium
 Alignment: Neutral
 Perception: +8
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Keen scent 180 ft., Low-light vision
 Subtype: Aquatic
 Experience points: 800
 :::

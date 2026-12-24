@@ -25,6 +25,7 @@ reflex = "+2"
 will = "+3"
 melee = "slam +4 (1d6)"
 ranged = "water jet +5 touch (1 plus blind)"
+special_attacks = "sneak attack +1d6"
 special_qualities = "air cyst, amphibious, change shape (Small seaweed; tree shape), verdant burst"
 abilities = ["10", "13", "14", "9", "15", "12"]
 +++
@@ -64,6 +65,7 @@ Immune: electricity, sonic, [plant traits](ref/umr/plant-traits)
 Speed: 20 ft., swim 20 ft.
 Melee: slam +4 (1d6)
 Ranged: water jet +5 touch (1 plus blind)
+Spec Att: sneak attack +1d6
 :::
 
 ::: statblock

@@ -57,6 +57,7 @@ Will: +13
 Defensive abilities: channel resistance +4
 Dr: 10/good and piercing
 Immune: [undead traits](ref/umr/undead-traits)
+Weaknesses: light sensitivity
 :::
 
 ### Offense

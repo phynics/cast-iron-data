@@ -23,7 +23,7 @@ fortitude = "+5"
 reflex = "+3"
 will = "+3; +4 vs. ingested poisons"
 melee = "2 claws +2 (1d3), gore +2 (1d4)"
-special_attacks = "pit"
+special_attacks = "spit"
 abilities = ["11", "10", "15", "2", "13", "8"]
 +++
 
@@ -59,7 +59,7 @@ Will: +3; +4 vs. ingested poisons
 ::: statblock
 Speed: 20 ft., burrow 10 ft.
 Melee: 2 claws +2 (1d3), gore +2 (1d4)
-Spec Att: pit
+Spec Att: spit
 :::
 
 ### Statistics

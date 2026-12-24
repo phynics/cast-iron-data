@@ -27,7 +27,7 @@ fortitude = "+15"
 reflex = "+5"
 will = "+16; +4 vs. fey and plant-targeted effects"
 melee = "+2 defending quarterstaff +13/+8 (1d6+3), gore +11 (1d8+1 plus petrification [DC 23])"
-special_attacks = "blight mastery~wild shape 6/day Druid"
+special_attacks = "blight mastery~wild shape 6/day"
 special_qualities = "blightbond (Earth domain), nature sense, a thousand faces, trackless step, wild empathy +20, woodland stride"
 abilities = ["12", "9", "-", "12", "24", "22"]
 +++
@@ -71,7 +71,7 @@ Resist: acid 20
 ::: statblock
 Speed: 30 ft. (20 ft. in armor), burrow 30 ft.; earth glide
 Melee: +2 defending quarterstaff +13/+8 (1d6+3), gore +11 (1d8+1 plus petrification \[DC 23\])
-Spec Att: blight mastery, wild shape 6/day Druid
+Spec Att: blight mastery, wild shape 6/day
 :::
 
 ::: statblock

@@ -23,6 +23,7 @@ fortitude = "+14"
 reflex = "+11"
 will = "+15"
 melee = "2 claws +17 (1d6+11/19-20 plus 2d6 cold), lash +17 (2d4+11 plus 2d6 cold)"
+special_attacks = "golden bones~unnerving gaze (DC 21)"
 special_qualities = "dark traveler"
 abilities = ["19", "20", "23", "19", "20", "20"]
 +++
@@ -63,6 +64,7 @@ Sr: 22
 ::: statblock
 Speed: 40 ft., fly 60 ft. (good)
 Melee: 2 claws +17 (1d6+11/19-20 plus 2d6 cold), lash +17 (2d4+11 plus 2d6 cold)
+Spec Att: golden bones, unnerving gaze (DC 21)
 :::
 
 ::: statblock

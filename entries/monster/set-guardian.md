@@ -55,6 +55,7 @@ Ref: +8
 Will: +10
 Dr: 15/adamantine
 Immune: [construct traits](ref/umr/construct-traits), fire
+Weaknesses: unholy weaknesses
 :::
 
 ### Offense

@@ -37,7 +37,7 @@ Initiative: -1
 Alignment: Neutral good
 Type: outsider
 Perception: +12
-Senses: Darkvision 120 ft., Detect snares and pits, Low-light vision
+Senses: Darkvision 120 ft., Detect snares and pits, Low-light vision, Tremorsense 30 ft.
 Size: small
 Subtype: Agathion, Extraplanar, Good
 Experience points: 800

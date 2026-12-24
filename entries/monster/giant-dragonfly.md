@@ -23,6 +23,7 @@ fortitude = "+7"
 reflex = "+4"
 will = "+3"
 melee = "bite +9 (2d8+6 plus grab)"
+special_attacks = "darting charge"
 abilities = ["19", "15", "14", "-", "12", "9"]
 +++
 
@@ -59,6 +60,7 @@ Immune: mind-affecting effects
 ::: statblock
 Speed: 20 ft., fly 80 ft. (perfect)
 Melee: bite +9 (2d8+6 plus [grab](ref/umr/grab))
+Spec Att: darting charge
 :::
 
 ### Statistics

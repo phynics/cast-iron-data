@@ -23,7 +23,7 @@ fortitude = "+31"
 reflex = "+32"
 will = "+35"
 melee = "+5 anarchic keen unholy longsword +54/+49/+44/+39 (2d6+20/17-20), bite +49 (2d6+15), claw +49 (1d6+15), sting +49 (2d8+15 plus poison), 2 talons +49 (1d6+15)"
-special_attacks = "hear name~poison~possession~profane"
+special_attacks = "hear name~poison~possession~profane wishcraft~swarm master"
 special_qualities = "demon lord traits"
 abilities = ["40", "28", "42", "33", "34", "36"]
 +++
@@ -69,7 +69,7 @@ Speed: 60 ft., fly 150 ft. (perfect)
 Melee: +5 [anarchic](ref/magic-enh/anarchic) [keen](ref/magic-enh/keen) [unholy](ref/magic-enh/unholy) longsword +54/+49/+44/+39 (2d6+20/17-20), bite +49 (2d6+15), claw +49 (1d6+15), sting +49 (2d8+15 plus poison), 2 talons +49 (1d6+15)
 Reach: 10
 Space: 10
-Spec Att: hear name, poison, possession, profane
+Spec Att: hear name, poison, possession, profane wishcraft, swarm master
 :::
 
 ::: statblock

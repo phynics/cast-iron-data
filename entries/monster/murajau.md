@@ -26,7 +26,7 @@ will = "+5"
 melee = "mwk spear +7 (1d8+3/×3), 2 claws +6 (1d6+2)"
 ranged = "mwk spear +7 (1d8+2/×3)"
 special_attacks = "rend (2 claws, 1d6+3)"
-special_qualities = "amphibious, arcane scavanger, undersized weapons"
+special_qualities = "amphibious, arcane scavenger, undersized weapons"
 abilities = ["14", "15", "18", "14", "13", "15"]
 +++
 
@@ -79,7 +79,7 @@ Combat maneuver defense: 20 (22 vs. steal)
 Feats: Combat Expertise, Improved Initiative, Improved Steal
 Skills: Climb +8, Diplomacy +4, Knowledge (arcana) +7, Perception +9, Survival +9, Swim +18, Use Magic Device +7
 Languages: Aquan, Common
-Special qualities: [amphibious](ref/umr/amphibious), arcane scavanger, [undersized weapons](ref/umr/undersized-weapons)
+Special qualities: [amphibious](ref/umr/amphibious), arcane scavenger, [undersized weapons](ref/umr/undersized-weapons)
 :::
 
 ### Ecology

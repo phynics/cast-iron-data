@@ -55,6 +55,7 @@ Ref: +12
 Will: +13
 Immune: [undead traits](ref/umr/undead-traits)
 Resist: cold 30
+Defensive abilities: channel resistance +4
 :::
 
 ### Offense

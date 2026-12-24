@@ -25,6 +25,7 @@ reflex = "+19"
 will = "+23"
 melee = "2 arcane hooks +33 (4d10+18/19-20)"
 special_attacks = "energy beam (90-ft. line or 60-ft. cone, DC 30, 20d6, usable every 1d3 rounds)~rend (2 arcane hooks, 4d10+18)"
+special_qualities = "automaton core, consume core, intelligent construct"
 abilities = ["28", "16", "-", "20", "21", "27"]
 +++
 
@@ -91,6 +92,7 @@ Combat maneuver defense: 58
 Feats: Alertness, Combat Expertise, Combat Reflexes, Dodge, Flyby Attack, Hover, Improved Critical (arcane hook), Iron Will, Mobility, Power Attack, Spring Attack, Vital Strike, Weapon Focus (arcane hook)
 Skills: Climb +32, Diplomacy +23, Fly +27, Intimidate +23, Knowledge (arcana) +30, Knowledge (planes) +30, Perception +34, Sense Motive +7, Spellcraft +20, Use Magic Device +23
 Languages: Abyssal, Celestial, Common, Ignan, Jistka; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_
+Special qualities: automaton core, consume core, intelligent construct
 :::
 
 ### Ecology

@@ -42,7 +42,7 @@ Size: large
 Alignment: Neutral good
 Type: outsider
 Perception: +31
-Senses: Darkvision 60 ft., Detect scrying, Low-light vision
+Senses: Darkvision 60 ft., Detect scrying, Low-light vision, See invisibility
 Subtype: Agathion, Extraplanar, Good
 Experience points: 102,400
 :::

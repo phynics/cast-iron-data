@@ -51,6 +51,7 @@ Hit points: 11 (2d10)
 Fort: +3
 Ref: +5
 Will: +2
+Weaknesses: blind
 :::
 
 ### Offense

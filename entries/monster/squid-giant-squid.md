@@ -55,6 +55,7 @@ Fort: +14
 Ref: +13
 Will: +5
 Spec Att: constrict (4d6+10)
+Defensive abilities: ink cloud (20-ft. radius)
 :::
 
 ### Offense

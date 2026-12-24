@@ -22,6 +22,7 @@ fortitude = "+5"
 reflex = "+6"
 will = "+0"
 melee = "bite +4 (1d4+6)"
+special_attacks = "spit (+3 ranged touch)"
 abilities = ["18", "16", "14", "2", "11", "4"]
 +++
 
@@ -56,6 +57,7 @@ Will: +0
 ::: statblock
 Speed: 50 ft.
 Melee: bite +4 (1d4+6)
+Spec Att: spit (+3 ranged touch)
 :::
 
 ### Statistics

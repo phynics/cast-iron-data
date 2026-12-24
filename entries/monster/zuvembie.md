@@ -23,6 +23,7 @@ fortitude = "+3"
 reflex = "+3"
 will = "+6"
 melee = "battleaxe +4 (1d8+1/×3), claw -1 (1d4) or 2 claws +4 (1d4+1)"
+special_attacks = "corpse call (DC 16)"
 abilities = ["13", "14", "-", "11", "14", "15"]
 +++
 
@@ -61,6 +62,7 @@ Immune: cold, [undead traits](ref/umr/undead-traits)
 ::: statblock
 Speed: 30 ft.
 Melee: battleaxe +4 (1d8+1/×3), claw -1 (1d4) or 2 claws +4 (1d4+1)
+Spec Att: corpse call (DC 16)
 :::
 
 ::: statblock

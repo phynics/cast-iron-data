@@ -55,6 +55,7 @@ Ref: +8
 Will: +7
 Defensive abilities: channel resistance +2, incorporeal
 Immune: [undead traits](ref/umr/undead-traits)
+Weaknesses: susceptible to wind
 :::
 
 ### Offense

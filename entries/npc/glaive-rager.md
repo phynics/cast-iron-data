@@ -33,7 +33,7 @@ hp: 105 (8d12+48)
 Fort: +12
 Ref: +4
 Will: +5; +4 vs. spells and spell-like or supernatural abilities, +2 vs. illusions
-Defensive Abilities: defensive training (+4 dodge bonus to AC vs. giants)
+Defensive Abilities: defensive training (+4 dodge bonus to AC vs. giants), improved uncanny dodge, trap sense +2
 DR: 2/-
 :::
 

@@ -38,7 +38,7 @@ Initiative: +6
 Type: Magical beast
 Alignment: Neutral
 Perception: +14
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Scent, Snow vision
 Subtype: Cold, Shapechanger
 Experience points: 25,600
 :::

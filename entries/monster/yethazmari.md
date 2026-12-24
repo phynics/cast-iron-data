@@ -64,7 +64,7 @@ Sr: 26
 ### Offense
 
 ::: statblock
-Speed: 50 ft., fly 100 ft. (average)
+Speed: 50 ft., fly 100 ft. (good)
 Melee: bite +25 (6d6+8/19-20), bite +25 (3d6+8/1 9-20 plus poison)
 Ranged: poison gout +22 touch (6d10 acid plus poison)
 Reach: 10

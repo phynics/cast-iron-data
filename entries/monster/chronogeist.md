@@ -25,6 +25,7 @@ reflex = "+17"
 will = "+17"
 melee = "2 incorporeal touches +24 touch (8d6 negative energy/19-20)"
 special_attacks = "disrupt time~temporal screech"
+special_qualities = "temporal rejuvenation"
 abilities = ["-", "33", "-", "10", "19", "25"]
 +++
 
@@ -76,6 +77,7 @@ Combat maneuver defense: 42
 Feats: Combat Reflexes, Dodge, Flyby Attack, Improved Critical (incorporeal touch), Improved Initiative, Improved Iron Will, Iron Will, Mobility, Skill Focus (Perception)
 Skills: Fly +40, Intimidate +28, Perception +31, Sense Motive +25
 Languages: Thassilonian
+Special qualities: temporal rejuvenation
 :::
 
 ### Ecology {#stat-ecology}

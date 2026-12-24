@@ -24,7 +24,7 @@ reflex = "+5"
 will = "+2"
 melee = "bite +6 (1d8+6 plus grab)"
 special_attacks = "swallow whole (1d6 acid damage, AC 12, 3 hp)"
-special_qualities = "throat sack"
+special_qualities = "throat sac"
 abilities = ["18", "13", "14", "2", "13", "7"]
 +++
 
@@ -74,7 +74,7 @@ Combat maneuver bonus: +8
 Combat maneuver defense: 20
 Feats: Dodge, Flyby Attack, Hover
 Skills: Acrobatics +5, Fly +3, Perception +6, Swim +8
-Special qualities: throat sack
+Special qualities: throat sac
 :::
 
 ### Ecology

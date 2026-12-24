@@ -13,6 +13,7 @@ page = "257"
 [fields]
 kind = "creature"
 cr = "3"
+special_qualities = "elven magic, weapon familiarity"
 +++
 
 Human [commoner](ref/npcclass/commoner) 5\
@@ -33,6 +34,7 @@ hp: 17 (5d6)
 Fort: +1
 Ref: +2
 Will: +1
+Immune: sleep
 :::
 
 ### Offense
@@ -64,6 +66,7 @@ Feats: [Alertness](ref/feat/alertness), [Dodge](ref/feat/dodge), [Fleet](ref/fea
 Skills: Diplomacy +6, Knowledge (local) +4, Perception +6, Sense Motive +6
 Languages: Common
 Gear: [dagger](ref/eq-weapon/dagger), [antitoxin](ref/eq-misc/antitoxin), 2,298 gp
+SQ: elven magic, weapon familiarity
 :::
 
 ### Description

@@ -33,6 +33,7 @@ hp: 222 (10d6+10d12+120)
 Fort: +18
 Ref: +12
 Will: +17; +2 vs. enchantments
+Immune: cold, paralysis, sleep
 :::
 
 ### Offense

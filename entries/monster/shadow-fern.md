@@ -23,6 +23,7 @@ fortitude = "+7"
 reflex = "+3"
 will = "+4"
 melee = "2 slams +8 (1d6+4)"
+special_attacks = "poison~spore cloud"
 abilities = ["18", "13", "14", "-", "15", "2"]
 +++
 
@@ -60,6 +61,7 @@ Weaknesses: vulnerable to light
 ::: statblock
 Speed: 10 ft.
 Melee: 2 slams +8 (1d6+4)
+Spec Att: poison, spore cloud
 :::
 
 ### Statistics

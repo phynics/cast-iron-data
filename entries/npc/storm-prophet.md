@@ -34,6 +34,7 @@ Fort: +9
 Ref: +5
 Will: +7; +2 vs. poison, spells, and [spell-like abilities](ref/umr/spell-like-abilities)
 Defensive Abilities: defensive training (+4 dodge bonus to AC vs. giants)
+Resist: electricity 5
 :::
 
 ### Offense

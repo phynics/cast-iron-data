@@ -23,6 +23,7 @@ fortitude = "+2"
 reflex = "+0"
 will = "+2"
 melee = "claw +5 (1d1+1 plus grab)"
+special_attacks = "mark quarry~strangle"
 abilities = ["13", "11", "-", "2", "11", "14"]
 +++
 
@@ -61,6 +62,7 @@ Speed: 40 ft., climb 40 ft.
 Melee: claw +5 (1d1+1 plus [grab](ref/umr/grab))
 Reach: 0
 Space: 1
+Spec Att: mark quarry, strangle
 :::
 
 ### Statistics

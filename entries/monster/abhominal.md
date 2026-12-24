@@ -59,7 +59,7 @@ Immune: acid, cold, [undead traits](ref/umr/undead-traits)
 ### Offense
 
 ::: statblock
-Speed: 40 ft., climb 40 ft., swim 30 ft.
+Speed: 40 ft., climb 40 ft., swim 20 ft.
 Melee: barbed tentacles +11 (3d6+6 plus bleed and [grab](ref/umr/grab) and pull)
 Reach: 15
 Space: 5

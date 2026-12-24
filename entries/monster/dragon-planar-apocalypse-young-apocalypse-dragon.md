@@ -37,7 +37,7 @@ Initiative: +5
 Size: large
 Alignment: Neutral evil
 Perception: +20
-Senses: Dragon sense
+Senses: Dragon senses
 Subtype: Evil, Extraplanar
 Experience points: 19,200
 :::

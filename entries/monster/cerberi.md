@@ -41,7 +41,7 @@ Alignment: Lawful evil
 Size: medium
 Type: outsider
 Perception: +15
-Senses: Soul scent
+Senses: Darkvision 60 ft., Soul scent
 Subtype: Evil, Extraplanar, Lawful
 Experience points: 2,400
 :::

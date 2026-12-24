@@ -25,6 +25,7 @@ reflex = "+5"
 will = "+8"
 melee = "bite +14 (2d6+9 plus grab and pull), tail slap +9 (1d8+3)"
 special_attacks = "extending jaw~gnaw~powerful bite~pull (bite, 10 ft.)~stygian bite (Will DC 15)"
+special_qualities = "lancet mastery, truthspeaker"
 abilities = ["23", "11", "19", "12", "14", "8"]
 +++
 
@@ -56,6 +57,7 @@ Will: +8
 Defensive abilities: all-around vision
 Immune: acid, disease, poison, death effects, waters of the River Styx
 Resist: cold 10, electricity 10, fire 10
+Weaknesses: vulnerable to electricity
 :::
 
 ### Offense
@@ -89,6 +91,7 @@ Feats: Ability Focus (stygian bite), Alertness, Improved Initiative, Improved Na
 Skills: Climb +15, Intimidate +8, Knowledge (planes) +6, Perception +16, Sense Motive +11, Stealth +8 (+13 in swampy terrain or underwater), Survival +14, Swim +26, Use Magic Device +11
 Racial Modifiers: +5 Stealth in swampy terrain or underwater
 Languages: Abyssal (can't speak), Draconic (can't speak), Infernal (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
+Special qualities: lancet mastery, truthspeaker
 :::
 
 ### Ecology

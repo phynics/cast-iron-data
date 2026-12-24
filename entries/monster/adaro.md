@@ -43,7 +43,7 @@ Size: medium
 Type: Monstrous humanoid
 Alignment: Neutral evil
 Perception: +8
-Senses: Blindsense 30 ft., Darkvision 60 ft., Low-light vision
+Senses: Blindsense 30 ft., Darkvision 60 ft., Keen scent, Low-light vision
 Subtype: Aquatic
 Experience points: 800
 :::

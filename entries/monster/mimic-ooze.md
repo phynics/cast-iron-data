@@ -24,6 +24,7 @@ reflex = "+11"
 will = "-1"
 melee = "2 touches +12 (5d6 acid plus grab)"
 special_attacks = "enshroud~grab (Large)~hypnotic flow"
+special_qualities = "floating, pool"
 abilities = ["10", "24", "16", "1", "1", "14"]
 +++
 
@@ -72,6 +73,7 @@ Combat maneuver bonus: +17 (+21 grapple)
 Combat maneuver defense: 28 (can't be tripped)
 Feats: Agile Maneuvers, Combat Reflexes, Dodge, Improved Initiative, Step Up, Strike Back, Weapon Finesse
 Skills: Climb +15, Stealth +14
+Special qualities: floating, pool
 :::
 
 ### Ecology

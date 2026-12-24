@@ -25,7 +25,7 @@ reflex = "+7"
 will = "+3"
 melee = "mwk net +9/+4 or bite +3 (1d4+1), 2 claws +3 (1d4+1)"
 ranged = "mwk javelin +9 (1d6+2)"
-special_attacks = "wild shape 2/day Hunter"
+special_attacks = "wild shape 2/day"
 special_qualities = "animal focus (7 minutes/day), feral focus, nature training, summon pack, track +3, wild empathy +7, woodland stride"
 abilities = ["14", "14", "18", "6", "13", "11"]
 +++
@@ -67,7 +67,7 @@ Will: +3
 Speed: 20 ft., (in armor)
 Melee: mwk net +9/+4 or bite +3 (1d4+1), 2 claws +3 (1d4+1)
 Ranged: mwk javelin +9 (1d6+2)
-Spec Att: wild shape 2/day Hunter
+Spec Att: wild shape 2/day
 :::
 
 ::: statblock

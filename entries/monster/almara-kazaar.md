@@ -60,6 +60,7 @@ Will: +13; +2 bonus vs. spells and [spell-like abilities](ref/umr/spell-like-abi
 Defensive abilities: sacred armor (+2; 11 minutes/day)
 Immune: duergar immunities, paralysis, phantasms, poison
 Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
+Resist: duergar immunities
 :::
 
 ### Offense

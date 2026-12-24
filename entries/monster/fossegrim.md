@@ -24,7 +24,7 @@ fortitude = "+5"
 reflex = "+9"
 will = "+8"
 melee = "2 slams +8 (2d6)"
-special_attacks = "drowning touch (DC 14)"
+special_attacks = "drowning touch (DC 14)~enchanting music (DC 19)"
 special_qualities = "amphibious, transparency, treasure form"
 abilities = ["10", "17", "15", "12", "14", "21"]
 +++
@@ -62,7 +62,7 @@ Dr: 5/cold iron
 ::: statblock
 Speed: 30 ft., swim 40 ft.; _[water walk](ref/spell/water-walk)_
 Melee: 2 slams +8 (2d6)
-Spec Att: drowning touch (DC 14)
+Spec Att: drowning touch (DC 14), enchanting music (DC 19)
 :::
 
 ::: statblock

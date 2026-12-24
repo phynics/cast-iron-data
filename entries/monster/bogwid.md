@@ -24,6 +24,7 @@ reflex = "+5"
 will = "+1"
 melee = "2 slams +7 (1d6+4 plus nauseating touch)"
 ranged = "offspring +7 ranged touch (1d2 bleed plus disease)"
+special_attacks = "ravenous young"
 special_qualities = "amphibious"
 abilities = ["19", "18", "18", "3", "4", "13"]
 +++
@@ -65,6 +66,7 @@ Resist: acid 5, cold 5
 Speed: 30 ft., climb 20 ft., swim 20 ft.
 Melee: 2 slams +7 (1d6+4 plus nauseating touch)
 Ranged: offspring +7 ranged touch (1d2 bleed plus disease)
+Spec Att: ravenous young
 :::
 
 ### Statistics

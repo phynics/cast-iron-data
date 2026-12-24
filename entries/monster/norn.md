@@ -55,7 +55,7 @@ Ref: +18
 Will: +21
 Defensive abilities: _[death ward](ref/spell/death-ward)_, fated, _[foresight](ref/spell/foresight)_, _[mind blank](ref/spell/mind-blank)_, never surprised or flat-footed
 Dr: 15/cold iron
-Immune: cold
+Immune: cold, energy drain, negative energy
 Resist: acid 30, electricity 30, fire 30
 Sr: 29
 :::

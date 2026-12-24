@@ -56,6 +56,7 @@ Will: +21
 Dr: 15/magic
 Immune: fire, paralysis, sleep
 Sr: 29
+Weaknesses: vulnerable to cold
 :::
 
 ### Offense

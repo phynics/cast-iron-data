@@ -41,7 +41,7 @@ Size: medium
 Alignment: Neutral good
 Type: outsider
 Perception: +23
-Senses: Darkvision 60 ft., Detect magic, Low-light vision, True seeing
+Senses: Darkvision 60 ft., Detect magic, Low-light vision, See invisibility, True seeing
 Subtype: Agathion, Extraplanar, Good
 Experience points: 6,400
 :::

@@ -55,7 +55,7 @@ Hit points: 22 (3d10+6)
 Fort: +5
 Ref: +4
 Will: +2
-Immune: fire, elemental
+Immune: fire, elemental traits
 Weaknesses: vulnerable to cold
 :::
 

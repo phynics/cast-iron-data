@@ -26,6 +26,7 @@ fortitude = "+6"
 reflex = "+11"
 will = "+10"
 melee = "2 claws +14 (1d6+3 plus disease)"
+special_attacks = "lustful dreams"
 special_qualities = "change shape (any Small or Medium animal or humanoid; polymorph)"
 abilities = ["17", "20", "16", "14", "18", "24"]
 +++
@@ -67,6 +68,7 @@ Sr: 22
 ::: statblock
 Speed: 30 ft., fly 50 ft. (good)
 Melee: 2 claws +14 (1d6+3 plus disease)
+Spec Att: lustful dreams
 :::
 
 ::: statblock

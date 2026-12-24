@@ -54,7 +54,7 @@ Hit points: 43 (6d10+6)
 Fort: +4
 Ref: +6
 Will: +3 (+2 vs. fear)
-Defensive abilities: bravery +2
+Defensive abilities: bravery +2, channel resistance +4
 Dr: 5/magic and slashing
 Immune: acid, cold, electricity, [undead traits](ref/umr/undead-traits)
 Resist: fire 10

@@ -65,7 +65,7 @@ Sr: 27
 ### Offense
 
 ::: statblock
-Speed: 20 ft., fly 40 ft. (average)
+Speed: 30 ft., fly 60 ft. (average) (20 ft., fly 40 ft. \[average\] in armor)
 Melee: bite +30 (1d10+9 plus 2d6 acid), 2 claws +30 (2d6+13/19-20 plus 2d6 acid and [grab](ref/umr/grab))
 Spec Att: acid, dread claws, faith-stealing strike (DC 23)
 :::

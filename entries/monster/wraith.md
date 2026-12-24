@@ -27,6 +27,7 @@ fortitude = "+6"
 reflex = "+4"
 will = "+6"
 melee = "incorporeal touch +6 (1d6 negative energy plus 1d6 Con drain)"
+special_attacks = "create spawn"
 abilities = ["-", "16", "-", "14", "14", "21"]
 +++
 
@@ -67,6 +68,7 @@ Weaknesses: sunlight powerlessness
 ::: statblock
 Speed: fly 60 ft. (good)
 Melee: incorporeal touch +6 (1d6 negative energy plus 1d6 Con drain)
+Spec Att: create spawn
 :::
 
 ### Statistics

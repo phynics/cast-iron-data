@@ -63,6 +63,7 @@ Dr: 15/cold iron and epic
 Immune: daze, mind-affecting effects, stagger, stun
 Resist: acid 30, cold 30, electricity 30, fire 30, sonic 30
 Sr: 32
+Weaknesses: airbane
 :::
 
 ### Offense

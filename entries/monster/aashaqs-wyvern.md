@@ -38,7 +38,7 @@ Type: dragon
 Initiative: +5
 Size: large
 Perception: +20
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Scent
 Experience points: 4,800
 :::
 

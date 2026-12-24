@@ -54,7 +54,7 @@ Hit points: 270 (20d6+200); [fast healing](ref/umr/fast-healing) 10
 Fort: +15
 Ref: +20
 Will: +17
-Defensive abilities: _[blur](ref/spell/blur)_, _[protection from evil](ref/spell/protection-from-evil)_ and _law_
+Defensive abilities: _[blur](ref/spell/blur)_, protection from good and law
 Dr: 10/cold iron
 Immune: poison
 Resist: acid 30, cold 30, electricity 30

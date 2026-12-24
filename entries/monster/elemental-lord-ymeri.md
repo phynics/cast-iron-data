@@ -58,6 +58,7 @@ Dr: 15/-
 Immune: ability damage and drain, charm and compulsion effects, death effects, energy drain, fire, petrification
 Sr: 39
 Weaknesses: vulnerable to cold
+Defensive abilities: elemental revival, freedom of movement
 :::
 
 ### Offense

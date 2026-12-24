@@ -39,7 +39,7 @@ Initiative: +9
 Size: medium
 Alignment: Neutral evil
 Perception: +28
-Senses: All-around vision, Darkvision 120 ft., Low-light vision
+Senses: All-around vision, Darkvision 120 ft., Low-light vision, See invisibility
 Experience points: 3,200
 :::
 

@@ -55,6 +55,7 @@ Fort: +3
 Ref: +7
 Will: +2
 Spec Att: ink cloud (5)
+Defensive abilities: ink cloud (5-ft. radius)
 :::
 
 ### Offense

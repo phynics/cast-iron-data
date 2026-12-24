@@ -56,7 +56,7 @@ Ref: +7
 Will: +2
 Dr: 5/good
 Immune: death effects, disease, fear, poison
-Resist: cold 10, electricity 10, fire 10
+Resist: cold 10, electricity 10, sonic 10
 Sr: 15
 :::
 

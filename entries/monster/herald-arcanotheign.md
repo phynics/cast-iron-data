@@ -42,7 +42,7 @@ Size: medium
 Alignment: Neutral
 Type: outsider
 Perception: +25
-Senses: Arcane sight, Blindsense 60 ft., Darkvision 60 ft.
+Senses: Arcane sight 120 ft., Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Herald, Incorporeal
 Experience points: 51,200
 :::

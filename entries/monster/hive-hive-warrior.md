@@ -55,7 +55,7 @@ Hit points: 52 (8d8+16)
 Fort: +4
 Ref: +4
 Will: +9
-Defensive abilities: corrosive blood (1d4), heat adaptability
+Defensive abilities: corrosive blood (1d4 acid), heat adaptability
 Immune: acid
 :::
 

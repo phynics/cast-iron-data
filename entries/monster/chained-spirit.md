@@ -27,7 +27,7 @@ fortitude = "+13"
 reflex = "+11"
 will = "+17"
 melee = "incorporeal touch +17 (1d6 Charisma drain), 4 chains +23 (2d4+7/19-20 plus 1 Charisma drain)"
-special_attacks = "5 ft. (30 ft. with chains)"
+special_attacks = "chain spirit~chains~Charisma drain~create spawn"
 special_qualities = "spectral bindings"
 abilities = ["-", "19", "-", "15", "20", "27"]
 +++
@@ -70,7 +70,7 @@ Melee: incorporeal touch +17 (1d6 Charisma drain), 4 chains +23 (2d4+7/19-20 plu
 Reach: 5
 Reach P: 30 ft. with chains
 Space: 5
-Spec Att: 5 ft. (30 ft. with chains)
+Spec Att: chain spirit, chains, Charisma drain, create spawn
 :::
 
 ### Statistics

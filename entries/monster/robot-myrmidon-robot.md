@@ -58,7 +58,7 @@ Fort: +10
 Ref: +12
 Will: +10
 Defensive abilities: [hardness](ref/umr/hardness) 10, resilient
-Immune: [construct traits](ref/umr/construct-traits)
+Immune: cold, [construct traits](ref/umr/construct-traits)
 Weaknesses: vulnerable to critical hits, vulnerable to electricity
 :::
 

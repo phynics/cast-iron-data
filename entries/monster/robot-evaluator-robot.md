@@ -56,6 +56,7 @@ Ref: +10
 Will: +10
 Defensive abilities: [hardness](ref/umr/hardness) 10
 Immune: [construct traits](ref/umr/construct-traits)
+Weaknesses: vulnerable to critical hits and electricity
 :::
 
 ### Offense

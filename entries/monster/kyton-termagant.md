@@ -56,6 +56,8 @@ Will: +19
 Dr: 10/good and silver
 Immune: cold
 Sr: 28
+Resist: acid 30, cold 30
+Defensive abilities: evasion
 :::
 
 ### Offense

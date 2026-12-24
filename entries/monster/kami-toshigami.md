@@ -62,7 +62,7 @@ Sr: 26
 ### Offense
 
 ::: statblock
-Speed: 60 ft., fly 90 ft. (good, 60 ft. without _[haste](ref/spell/haste)_), (30 ft. without _[haste](ref/spell/haste)_)
+Speed: 60 ft., fly 90 ft. (good) (30 ft., fly 60 ft. \[good\] without _[haste](ref/spell/haste)_)
 Melee: +2 quarterstaff +24/+24/+19/+14/+9 (1d6+4 plus touch of ages), +2 quarterstaff +24/+19/+14 (1d6+3 plus touch of ages) or touch +23 (touch of ages)
 :::
 

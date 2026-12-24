@@ -39,7 +39,7 @@ Size: medium
 Alignment: Neutral good
 Type: outsider
 Perception: +11
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Detect evil, Low-light vision
 Subtype: Aquatic, Extraplanar, Good
 Experience points: 1,200
 :::

@@ -58,7 +58,7 @@ Will: +18
 Defensive abilities: _[freedom of movement](ref/spell/freedom-of-movement)_, reactive swarms
 Dr: 15/cold iron and lawful
 Immune: cold, death effects, mind-affecting effects, poison
-Resist: cid 30, electricity 30, fire 30
+Resist: acid 30, electricity 30, fire 30
 Sr: 34
 :::
 
