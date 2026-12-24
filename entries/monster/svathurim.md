@@ -26,8 +26,8 @@ hp = "147~14d10+70"
 fortitude = "+11"
 reflex = "+12"
 will = "+11"
-melee = "mwk lance +22/+17/+12 (2d6+9/×3), gore +16 (2d6+4), 2 hooves +16 (1d8+4) or 2 slams +21 (1d8+9), gore +21 (2d6+9), 2 hooves +16 (1d8+4)"
-ranged = "mwk composite longbow +16/+11/+6 (2d6+9/×3)"
+melee = "mwk lance +22/+17/+12 (3d6+13/×3), gore +21 (2d6+9), 2 hooves +16 (1d8+4)"
+ranged = "mwk composite longbow +16/+11/+6 (3d6+9/×3)"
 special_attacks = "natural jouster~thunderous trample~trample (1d8+13, DC 26)"
 special_qualities = "skyrunner, undersized weapons"
 abilities = ["29", "17", "20", "10", "14", "11"]
@@ -67,8 +67,8 @@ Weaknesses: vulnerable to fire
 
 ::: statblock
 Speed: 50 ft.
-Melee: mwk lance +22/+17/+12 (2d6+9/×3), gore +16 (2d6+4), 2 hooves +16 (1d8+4) or 2 slams +21 (1d8+9), gore +21 (2d6+9), 2 hooves +16 (1d8+4)
-Ranged: mwk composite longbow +16/+11/+6 (2d6+9/×3)
+Melee: mwk lance +22/+17/+12 (3d6+13/×3), gore +21 (2d6+9), 2 hooves +16 (1d8+4)
+Ranged: mwk composite longbow +16/+11/+6 (3d6+9/×3)
 Reach: 10
 Reach P: 20 ft. with lance
 Space: 15
@@ -82,10 +82,10 @@ Ability scores: Str 29, Dex 17, Con 20, Int 10, Wis 14, Cha 11
 Base attack bonus: +14
 Combat maneuver bonus: +25 (+27 bull rush, +29 overrun)
 Combat maneuver defense: 38 (40 vs. bull rush, 40 vs. overrun, 50 vs. trip)
-Feats: Charge Through, Great Fortitude, Improved Bull Rush, Improved Overrun, Intimidating Prowess, Natural Jouster, Power Attack
+Feats: Charge Through, Great Fortitude, Greater Overrun, Improved Bull Rush, Improved Overrun, Intimidating Prowess, Power Attack
 Skills: Acrobatics +12 (+20 when jumping), Climb +12, Intimidate +25, Perception +19, Survival +14, Swim +20
 Racial Modifiers: +8 Acrobatics when jumping
-Languages: Giant, Skald
+Languages: Common, Giant
 Special qualities: skyrunner, [undersized weapons](ref/umr/undersized-weapons)
 :::
 

@@ -23,7 +23,6 @@ fortitude = "+1"
 reflex = "+6"
 will = "+2"
 melee = "2 slams +8 (1d8+4)"
-ranged = "shortbow +5 (1d6/×3)"
 special_attacks = "masks of control~swarm form"
 abilities = ["18", "17", "-", "7", "12", "13"]
 +++
@@ -66,7 +65,6 @@ Weaknesses: vulnerability to sonic
 Speed: 40 ft.
 Melee: 2 slams +8 (1d8+4)
 Spec Att: masks of control, swarm form
-Ranged: shortbow +5 (1d6/×3)
 :::
 
 ::: statblock

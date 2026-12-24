@@ -24,7 +24,6 @@ fortitude = "+3"
 reflex = "+7"
 will = "+2"
 melee = "bite +4 (1d3+2), tentacles +2 (1d4+1 plus grab)"
-special_attacks = "ink cloud (5)"
 abilities = ["15", "15", "11", "2", "12", "2"]
 +++
 
@@ -54,7 +53,6 @@ Hit points: 13 (3d8)
 Fort: +3
 Ref: +7
 Will: +2
-Spec Att: ink cloud (5)
 Defensive abilities: ink cloud (5-ft. radius)
 :::
 

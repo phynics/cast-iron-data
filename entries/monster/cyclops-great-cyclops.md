@@ -59,7 +59,6 @@ Hit points: 195 (17d8+119)
 Fort: +12
 Ref: +6
 Will: +14
-Defensive abilities: ferocity, rock catching
 :::
 
 ### Offense

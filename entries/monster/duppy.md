@@ -80,7 +80,7 @@ Combat maneuver bonus: +12
 Combat maneuver defense: 26
 Feats: Flyby Attack, Improved Initiative, Lightning Reflexes, Lunge, Step Up
 Skills: Fly +26, Intimidate +16, Perception +14, Sense Motive +14, Stealth +18
-Languages: Common, Polyglot
+Languages: Common
 :::
 
 ### Ecology

@@ -86,7 +86,7 @@ Languages: Common, Goblin, Sylvan
 
 ::: statblock
 Environment: any forest
-Organization: solitary, pair, or family (3-4)
+Organization: solitary
 Treasure: Standard
 :::
 

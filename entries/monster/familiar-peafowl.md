@@ -59,7 +59,7 @@ Will: -2
 ### Offense
 
 ::: statblock
-Speed: 20 ft., fly 40 ft. (clumsy); drift
+Speed: 20 ft., fly 40 ft. (clumsy)
 Melee: 2 talons +2 (1d3-2)
 :::
 

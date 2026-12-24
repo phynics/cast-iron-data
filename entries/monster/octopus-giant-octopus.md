@@ -54,7 +54,6 @@ Hit points: 90 (12d8+36)
 Fort: +11
 Ref: +12
 Will: +7
-Spec Att: constrict (tentacle, 1d4+2)
 Defensive abilities: ink cloud (30-foot-radius sphere)
 :::
 
@@ -66,6 +65,7 @@ Melee: bite +13 (1d8+5 plus poison), 8 tentacles +11 (1d4+2 plus [grab](ref/umr/
 Reach: 10
 Reach P: 20 ft. with tentacle
 Space: 10
+Spec Att: constrict (tentacle, 1d4+2)
 :::
 
 ### Statistics
