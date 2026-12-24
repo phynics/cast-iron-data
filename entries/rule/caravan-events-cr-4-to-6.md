@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-50-night-of-frozen-shadows"
+page = "83"
 [[sources]]
 publication = "pathfinder-51-the-hungry-storm"
 page = "12, 17"
@@ -35,6 +36,13 @@ the caravan only a single round of combat to defeat them (AC 15; hp 30; Attack +
 the Security check is successful, the thieves are discovered before they acquire any cargo, and the
 caravan loses nothing unless it is defeated in the ensuing fight. The thieves attempt to flee as
 soon as they lose half their hit points.
+
+**Forest Drakes (CR 4):** A small rampage of forest drakes swoops in to attack the caravan (AC 17;
+hp 40; Attack +8; Damage 4d6+2). Because the drakes can attack from the sky, the caravan must
+succeed at a DC 15 Security check to notice this ambush in time to react. If this check fails, the
+caravan takes a -2 penalty to its Armor Class and on attack rolls for the first round of combat.
+Since the drakes can create an acid mist and boost their speed, escaping combat with the forest
+drakes requires two DC 17 Stability checks if the caravan opts to flee.
 
 **Stranded Travelers:** A group of five travelers huddles in a camp. Their pack train (a less hardy
 version of a caravan with only beasts of burden, and no wagons) has lost too many animals to

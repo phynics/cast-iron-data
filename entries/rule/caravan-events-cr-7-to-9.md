@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-51-the-hungry-storm"
+page = "13"
 
 [fields]
 kind = "none"
@@ -66,6 +67,42 @@ a frost worm.
 Fortunately, the dragon is far enough away that it poses no physical threat to the caravan at this
 point, but the sighting unnerves the caravan, which must succeed at a DC 17 Resolve check or it
 makes no progress for the rest of the day and gains 1 point of Unrest.
+
+**Erutaki Encampment:** The caravan comes across a small, semi-permanent encampment or village of
+nomadic Erutaki. Alternatively, this encounter could be with an isolated village of Snowcaster
+elves. If desired, the caravan can make a DC 22 Security check to avoid the encampment without being
+noticed by the inhabitants. Use of magic such as [fog cloud](ref/spell/fog-cloud),
+[invisibility sphere](ref/spell/invisibility-sphere), or [sleet storm](ref/spell/sleet-storm) grants
+a +1 bonus on this check per spell or effect.
+
+If the caravan decides to visit the encampment, a successful DC 20 Diplomacy check (modified by the
+encampment's Law modifier) secures permission from the encampment's chief for the caravan to shelter
+inside the camp for up to 1 week. A caravan has no encounters while sheltered inside an encampment
+and gains a +2 bonus on any Security checks to repair wagons. The caravan can also consult with the
+encampment's shaman, allowing the caravan's fortune-teller to use her reroll ability one additional
+time, and the shaman can brew 1st- or 2nd-level potions for purchase.
+
+If the PCs fail the Diplomacy check by 4 or fewer, it gains no special benefits or disadvantages. If
+the PCs fail the check by 5 or more, there is a 50% chance that the Erutaki sell the caravan shoddy
+trade goods (-5 penalty on future checks to sell them in other settlements) or tainted stores (each
+cargo unit of stores counts as only 5 units of provisions, and there is a 10% chance of a Creeping
+Rot encounter - see page 12). The shoddy goods or tainted stores can be detected before purchase
+with a successful DC 22 Security check.
+
+**Development:** Each time the caravan stops at an encampment, there is a 25% chance that an agent
+of the Five Winds stirs up trouble for the caravan - the next time they have a caravan encounter,
+roll twice and use the more dangerous result.
+
+**Typical Erutaki Encampment**\
+N hamlet\
+**Corruption** -2; **Crime** -3; **Economy** -2; **Law** -1; **Lore** +0; **Society** -2\
+**Qualities** insular\
+**Danger** -5\
+**Government** autocracy\
+**Population** 60 (60 human)\
+**Notable NPCs** Chief (N old human ranger 3), Shaman (N old human druid 3)\
+**Base Value** 200 gp; **Purchase Limit** 1,000 gp; **Spellcasting** 2nd\
+**Minor Items** 1d6 (usually potions)
 
 **Dead (CR varies):** **Creatures:** The caravan encounters several bodies - either dead corpses or
 undead creatures. Determine the exact type of dead encountered on the following table.
