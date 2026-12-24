@@ -30,7 +30,7 @@ effects = [
 ]
 duration = "instantaneous"
 saving_throw = "none, see text"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -42,7 +42,7 @@ Components: V, S, DF, M (diamond worth 25,000 gp)
 Range: touch
 Duration: instantaneous
 Saving throw: none, see text
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: dead creature touched
 Subschool: healing
 :::

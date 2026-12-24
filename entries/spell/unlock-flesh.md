@@ -26,7 +26,7 @@ range = "touch"
 effects = [
   { label = "Area", value = "creature touched" },
 ]
-duration = "1 round/level (living creature) or instantaneous (undead target); see below"
+duration = "1 round/level (living target) or instantaneous (undead target); see below"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
 +++
@@ -38,7 +38,7 @@ Level: 1: Arcanist, Sorcerer, Witch, Wizard
 Casting time: 1 standard action
 Components: V, S, F (any slashing weapon or cutting tool)
 Range: touch
-Duration: 1 round/level (living creature) or instantaneous (undead target); see below
+Duration: 1 round/level (living target) or instantaneous (undead target); see below
 Saving throw: Fortitude negates
 Spell resistance: yes
 Area: creature touched

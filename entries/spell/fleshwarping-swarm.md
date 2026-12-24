@@ -30,7 +30,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Effect", value = "one swarm of bats, rats, or spiders" },
 ]
-duration = "concentration+ 2 rounds and 1 hour/level (see text)"
+duration = "concentration + 2 rounds and 1 hour/level (see text)"
 saving_throw = "none"
 spell_resistance = "no"
 +++
@@ -42,7 +42,7 @@ Level: 3: Arcanist, Sorcerer, Summoner, Witch, Wizard
 Casting time: 1 round
 Components: V, S, M/DF (a square of red cloth)
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: concentration+ 2 rounds and 1 hour/level (see text)
+Duration: concentration + 2 rounds and 1 hour/level (see text)
 Saving throw: none
 Spell resistance: no
 Effect: one swarm of bats, rats, or spiders

@@ -29,8 +29,8 @@ effects = [
   { label = "Target", value = "creature touched" },
 ]
 duration = "1 round/level"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Fortitude negates (harmless)"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -42,8 +42,8 @@ Casting time: 1 standard action
 Components: V, S
 Range: touch
 Duration: 1 round/level
-Saving throw: none
-Spell resistance: no
+Saving throw: Fortitude negates (harmless)
+Spell resistance: yes (harmless)
 Target: creature touched
 :::
 

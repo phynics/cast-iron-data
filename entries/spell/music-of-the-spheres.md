@@ -31,7 +31,7 @@ effects = [
 ]
 duration = "concentration, up to 1 round per level"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -44,7 +44,7 @@ Components: V, S, M (a stick of incense treated with special balms)
 Range: 20 ft.
 Duration: concentration, up to 1 round per level
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Area: 20-ft.-radius spherical emanation, centered on you
 Subschool: healing
 Descriptors: sonic

@@ -36,7 +36,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Effect", value = "15-ft.-radius spherical projection of night sky" },
 ]
-duration = "concentration+ 3 rounds"
+duration = "concentration + 3 rounds"
 saving_throw = "Will disbelief (harmless)"
 spell_resistance = "no"
 +++
@@ -48,7 +48,7 @@ Level: 2: Arcanist, Bard, Cleric, Druid, Hunter, Oracle, Skald, Sorcerer, Summon
 Casting time: 1 standard action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: concentration+ 3 rounds
+Duration: concentration + 3 rounds
 Saving throw: Will disbelief (harmless)
 Spell resistance: no
 Effect: 15-ft.-radius spherical projection of night sky

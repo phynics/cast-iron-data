@@ -35,7 +35,7 @@ effects = [
 ]
 duration = "1 round/level (d; see below)"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -47,7 +47,7 @@ Components: V, S, DF
 Range: personal
 Duration: 1 round/level (d; see below)
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: you
 Subschool: polymorph
 :::

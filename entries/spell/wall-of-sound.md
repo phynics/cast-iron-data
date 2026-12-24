@@ -32,7 +32,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Effect", value = "translucent wall of sound up to 20 ft. long/level or a ring of sound with a radius of up to 5 ft./two levels; either form 20 ft. high" },
 ]
-duration = "concentration+ 1 round/level"
+duration = "concentration + 1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
 +++
@@ -45,7 +45,7 @@ Level: 4: Bloodrager, Bard, Magus, Skald\
 Casting time: 1 standard action
 Components: V, S, M (a tuning fork and a quartz crystal)
 Range: medium (100 ft. + 10 ft./level)
-Duration: concentration+ 1 round/level
+Duration: concentration + 1 round/level
 Saving throw: none
 Spell resistance: yes
 Effect: translucent wall of sound up to 20 ft. long/level or a ring of sound with a radius of up to 5 ft./two levels; either form 20 ft. high

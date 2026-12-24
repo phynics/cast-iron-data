@@ -26,7 +26,7 @@ effects = [
   { label = "Target", value = "one creature" },
 ]
 duration = "1 round (see text)"
-saving_throw = "none"
+saving_throw = "none (harmless)"
 spell_resistance = "no (harmless)"
 +++
 
@@ -38,7 +38,7 @@ Casting time: 1 immediate action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 round (see text)
-Saving throw: none
+Saving throw: none (harmless)
 Spell resistance: no (harmless)
 Target: one creature
 Descriptors: force

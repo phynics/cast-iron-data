@@ -36,7 +36,7 @@ effects = [
 ]
 duration = "10 minutes/level (D)"
 saving_throw = "none and Will disbelief (see text)"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -48,7 +48,7 @@ Components: V, S, M (drop of blood)
 Range: touch
 Duration: 10 minutes/level (D)
 Saving throw: none and Will disbelief (see text)
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: one creature touched
 Subschool: glamer
 :::

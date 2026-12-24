@@ -33,7 +33,7 @@ effects = [
 ]
 duration = "1 hour/level (D)"
 saving_throw = "none"
-spell_resistance = "no"
+spell_resistance = "yes"
 +++
 
 ::: statblock
@@ -45,7 +45,7 @@ Components: V, S
 Range: touch
 Duration: 1 hour/level (D)
 Saving throw: none
-Spell resistance: no
+Spell resistance: yes
 Target: willing creature touched
 Subschool: polymorph
 :::

@@ -30,7 +30,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Effect", value = "one cylinder (10-ft. radius, 40-ft. high)/3 levels" },
 ]
-duration = "concentration+ 1 round/level (D)"
+duration = "concentration + 1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 +++
@@ -43,7 +43,7 @@ Level: 3: Bard, Skald\
 Casting time: 1 standard action
 Components: V, S, M (a sprinkle of ground glass)
 Range: medium (100 ft. + 10 ft./level)
-Duration: concentration+ 1 round/level (D)
+Duration: concentration + 1 round/level (D)
 Saving throw: Will negates
 Spell resistance: yes
 Effect: one cylinder (10-ft. radius, 40-ft. high)/3 levels

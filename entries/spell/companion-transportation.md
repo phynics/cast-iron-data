@@ -28,13 +28,13 @@ levels = [
   { class = "Wizard", level = 5 },
 ]
 casting_time = "1 standard action"
-components = "V, S, F (a feather, tuft of fur, or similar momento from your target)"
+components = "V, S, F (a feather, tuft of fur, or similar memento from your target)"
 range = "long (400 ft. + 40 ft./level)"
 effects = [
   { label = "Target", value = "yourself and one animal companion, familiar, or spirit animal within range" },
 ]
 duration = "instantaneous"
-saving_throw = "none"
+saving_throw = "none (harmless)"
 spell_resistance = "no"
 +++
 
@@ -44,10 +44,10 @@ School: conjuration
 Level: 4: Antipaladin, Hunter, Paladin, Ranger\
 5: Arcanist, Druid, Shaman, Sorcerer, Witch, Wizard
 Casting time: 1 standard action
-Components: V, S, F (a feather, tuft of fur, or similar momento from your target)
+Components: V, S, F (a feather, tuft of fur, or similar memento from your target)
 Range: long (400 ft. + 40 ft./level)
 Duration: instantaneous
-Saving throw: none
+Saving throw: none (harmless)
 Spell resistance: no
 Target: yourself and one animal companion, familiar, or spirit animal within range
 Subschool: teleportation

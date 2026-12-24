@@ -33,7 +33,7 @@ effects = [
 ]
 duration = "10 minutes/level"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -45,7 +45,7 @@ Components: V, S, DF
 Range: touch
 Duration: 10 minutes/level
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: creature (Gargantuan or smaller) touched
 Descriptors: air
 :::

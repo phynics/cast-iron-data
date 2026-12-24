@@ -30,8 +30,8 @@ effects = [
   { label = "Target", value = "up to 50 pieces of ammunition, all of which must be together at the time of casting" },
 ]
 duration = "10 minutes/level"
-saving_throw = "Fortitude negates (object)"
-spell_resistance = "yes (object)"
+saving_throw = "Fortitude negates (harmless, object)"
+spell_resistance = "yes (harmless, object)"
 +++
 
 ::: statblock
@@ -42,8 +42,8 @@ Casting time: 1 standard action
 Components: V, S
 Range: touch
 Duration: 10 minutes/level
-Saving throw: Fortitude negates (object)
-Spell resistance: yes (object)
+Saving throw: Fortitude negates (harmless, object)
+Spell resistance: yes (harmless, object)
 Target: up to 50 pieces of ammunition, all of which must be together at the time of casting
 Descriptors: light
 :::

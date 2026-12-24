@@ -35,8 +35,8 @@ effects = [
   { label = "Target", value = "you" },
 ]
 duration = "1 minute/level"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Will negates"
+spell_resistance = "yes"
 +++
 
 ::: statblock
@@ -48,8 +48,8 @@ Casting time: 1 standard action
 Components: V, S
 Range: personal
 Duration: 1 minute/level
-Saving throw: none
-Spell resistance: no
+Saving throw: Will negates
+Spell resistance: yes
 Target: you
 Subschool: compulsion
 Descriptors: emotion, mind-affecting

@@ -28,7 +28,7 @@ range = "100 ft."
 effects = [
   { label = "Effect", value = "40-ft.-high downdraft of wind in a 100-foot line" },
 ]
-duration = "concentration+ 1 round"
+duration = "concentration + 1 round"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
 +++
@@ -40,7 +40,7 @@ Level: 6: Arcanist, Druid, Hunter, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S
 Range: 100 ft.
-Duration: concentration+ 1 round
+Duration: concentration + 1 round
 Saving throw: Fortitude negates
 Spell resistance: yes
 Effect: 40-ft.-high downdraft of wind in a 100-foot line

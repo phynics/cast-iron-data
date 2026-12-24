@@ -27,12 +27,12 @@ levels = [
   { class = "Wizard", level = 2 },
 ]
 casting_time = "1 standard action"
-components = "S, M (a stick of incense or a crystal rod); see text"
+components = "V (bard only), S, M (a stick of incense or a crystal rod); see text"
 range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Effect", value = "colorful lights in a 10-ft.-radius spread" },
 ]
-duration = "concentration+ 2 rounds"
+duration = "concentration + 2 rounds"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 +++
@@ -42,9 +42,9 @@ title = "Spell statistics"
 School: illusion
 Level: 2: Arcanist, Bard, Mesmerist, Psychic, Red Mantis Assassin, Skald, Sorcerer, Wizard
 Casting time: 1 standard action
-Components: S, M (a stick of incense or a crystal rod); see text
+Components: V (bard only), S, M (a stick of incense or a crystal rod); see text
 Range: medium (100 ft. + 10 ft./level)
-Duration: concentration+ 2 rounds
+Duration: concentration + 2 rounds
 Saving throw: Will negates
 Spell resistance: yes
 Effect: colorful lights in a 10-ft.-radius spread

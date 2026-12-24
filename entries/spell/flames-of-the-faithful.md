@@ -25,8 +25,8 @@ effects = [
   { label = "Target", value = "weapon touched" },
 ]
 duration = "1 round/level"
-saving_throw = "Fortitude negates (object)"
-spell_resistance = "yes (object)"
+saving_throw = "Fortitude negates (object, harmless)"
+spell_resistance = "yes (object, harmless)"
 +++
 
 ::: statblock
@@ -37,8 +37,8 @@ Casting time: 1 standard action
 Components: V
 Range: touch
 Duration: 1 round/level
-Saving throw: Fortitude negates (object)
-Spell resistance: yes (object)
+Saving throw: Fortitude negates (object, harmless)
+Spell resistance: yes (object, harmless)
 Target: weapon touched
 Descriptors: fire
 :::

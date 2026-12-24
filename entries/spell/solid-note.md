@@ -25,7 +25,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Effect", value = "one solidified musical note" },
 ]
-duration = "concentration+ 1 round/level"
+duration = "concentration + 1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
 +++
@@ -37,7 +37,7 @@ Level: 1: Bard, Skald
 Casting time: 1 standard action
 Components: V
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: concentration+ 1 round/level
+Duration: concentration + 1 round/level
 Saving throw: none
 Spell resistance: no
 Effect: one solidified musical note

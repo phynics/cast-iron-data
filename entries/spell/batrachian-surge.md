@@ -31,7 +31,7 @@ effects = [
 ]
 duration = "1 round + 1 round/3 levels (D)"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -43,7 +43,7 @@ Components: V, S
 Range: personal
 Duration: 1 round + 1 round/3 levels (D)
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: you
 :::
 

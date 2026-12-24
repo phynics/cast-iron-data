@@ -33,7 +33,7 @@ effects = [
 ]
 duration = "1 day/level"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -46,7 +46,7 @@ Components: V, S, DF, M (diamond worth 10,000 gp)
 Range: touch
 Duration: 1 day/level
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: dead creature touched
 Subschool: calling
 Descriptors: chaotic, evil, ruse

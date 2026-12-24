@@ -35,7 +35,7 @@ effects = [
   { label = "Target", value = "Large or smaller creature touched" },
 ]
 duration = "1 minute/level"
-saving_throw = "none"
+saving_throw = "none (harmless)"
 spell_resistance = "yes (harmless)"
 +++
 
@@ -47,7 +47,7 @@ Casting time: 1 standard action
 Components: V, S, DF
 Range: touch
 Duration: 1 minute/level
-Saving throw: none
+Saving throw: none (harmless)
 Spell resistance: yes (harmless)
 Target: Large or smaller creature touched
 Descriptors: air

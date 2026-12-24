@@ -26,7 +26,7 @@ range = "90 ft."
 effects = [
   { label = "Area", value = "90-ft.-radius emanation, centered on you" },
 ]
-duration = "concentration+ 1 round/level"
+duration = "concentration + 1 round/level"
 saving_throw = "Will partial, see text"
 spell_resistance = "yes"
 +++
@@ -38,7 +38,7 @@ Level: 6: Bard, Skald
 Casting time: 1 standard action
 Components: V or F (musical instrument)
 Range: 90 ft.
-Duration: concentration+ 1 round/level
+Duration: concentration + 1 round/level
 Saving throw: Will partial, see text
 Spell resistance: yes
 Area: 90-ft.-radius emanation, centered on you

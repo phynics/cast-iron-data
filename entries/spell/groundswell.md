@@ -31,8 +31,8 @@ effects = [
   { label = "Target", value = "creature touched" },
 ]
 duration = "1 minute/level"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Fortitude negates (harmless)"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -43,14 +43,14 @@ Casting time: 1 standard action
 Components: V, S
 Range: touch
 Duration: 1 minute/level
-Saving throw: none
-Spell resistance: no
+Saving throw: Fortitude negates (harmless)
+Spell resistance: yes (harmless)
 Target: creature touched
 Descriptors: earth
 :::
 
 > _[Dwarven](ref/race/dwarf) spellcasters are renowned for shaping the ground beneath them, molding
-> metal, and using magic to aid their craft. This spell one of several samples of such magics._
+> metal, and using magic to aid their craft. This spell is one of several samples of such magics._
 
 This spell allows the target to cause the ground to rise up beneath him. As a swift action, the
 target can cause the ground to rise 5 feet, while all adjacent squares are treated as steep slopes.

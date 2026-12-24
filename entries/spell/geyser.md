@@ -30,7 +30,7 @@ range = "long (400 ft. + 40 ft./level)"
 effects = [
   { label = "Effect", value = "spout of boiling water filling a 5 ft. square and spraying upward 10 ft./2 levels" },
 ]
-duration = "concentration+ 1 round/level"
+duration = "concentration + 1 round/level"
 saving_throw = "Reflex partial (see below)"
 spell_resistance = "no"
 +++
@@ -43,7 +43,7 @@ Level: 4: Druid, Hunter\
 Casting time: 1 standard action
 Components: V, S, M/DF (a piece of lava rock)
 Range: long (400 ft. + 40 ft./level)
-Duration: concentration+ 1 round/level
+Duration: concentration + 1 round/level
 Saving throw: Reflex partial (see below)
 Spell resistance: no
 Effect: spout of boiling water filling a 5 ft. square and spraying upward 10 ft./2 levels

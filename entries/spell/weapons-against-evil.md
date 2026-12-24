@@ -31,8 +31,8 @@ effects = [
   { label = "Targets", value = "one weapon/level, no two of which can be more than 20 ft. apart" },
 ]
 duration = "1 round/level"
-saving_throw = "Fortitude negates (object)"
-spell_resistance = "yes (object)"
+saving_throw = "Fortitude negates (harmless, object)"
+spell_resistance = "yes (harmless, object)"
 +++
 
 ::: statblock
@@ -43,8 +43,8 @@ Casting time: 1 standard action
 Components: V, DF
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 round/level
-Saving throw: Fortitude negates (object)
-Spell resistance: yes (object)
+Saving throw: Fortitude negates (harmless, object)
+Spell resistance: yes (harmless, object)
 Targets: one weapon/level, no two of which can be more than 20 ft. apart
 :::
 

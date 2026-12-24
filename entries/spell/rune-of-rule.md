@@ -31,7 +31,7 @@ effects = [
 ]
 duration = "1 day or until activated (see description)"
 saving_throw = "Will (harmless)"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -43,7 +43,7 @@ Components: V, S, M (vial of paint worth 25 gp)
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 day or until activated (see description)
 Saving throw: Will (harmless)
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: one living creature
 :::
 

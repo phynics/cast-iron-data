@@ -28,6 +28,9 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Target", value = "one creature or object/level, no two of which can be more than 30 ft. apart" },
 ]
+duration = "1 round/level"
+saving_throw = "Fortitude negates"
+spell_resistance = "yes"
 +++
 
 ::: statblock

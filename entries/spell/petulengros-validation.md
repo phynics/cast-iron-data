@@ -29,7 +29,7 @@ effects = [
 ]
 duration = "instantaneous"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -41,7 +41,7 @@ Components: V, S, M (a bit of hair, a fingernail, or a similar portion of a crea
 Range: touch
 Duration: instantaneous
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: creature touched
 :::
 

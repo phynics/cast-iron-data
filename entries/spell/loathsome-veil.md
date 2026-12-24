@@ -31,7 +31,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Effect", value = "transparent pattern 40 ft. long, 20 ft. high" },
 ]
-duration = "concentration+ 1 round/level (D)"
+duration = "concentration + 1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 +++
@@ -43,7 +43,7 @@ Level: 3: Arcanist, Mesmerist, Psychic, Red Mantis Assassin, Sorcerer, Witch, Wi
 Casting time: 1 standard action
 Components: V, S, M (a tangle of multicolored threads)
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: concentration+ 1 round/level (D)
+Duration: concentration + 1 round/level (D)
 Saving throw: Will negates
 Spell resistance: yes
 Effect: transparent pattern 40 ft. long, 20 ft. high

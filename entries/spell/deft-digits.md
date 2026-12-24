@@ -33,7 +33,7 @@ effects = [
   { label = "Target", value = "1 unattended gauntlet or glove" },
 ]
 duration = "10 minutes/level"
-saving_throw = "none"
+saving_throw = "none (harmless, object)"
 spell_resistance = "no"
 +++
 
@@ -45,7 +45,7 @@ Casting time: 1 standard action
 Components: V, S
 Range: medium (100 ft. + 10 ft./level)
 Duration: 10 minutes/level
-Saving throw: none
+Saving throw: none (harmless, object)
 Spell resistance: no
 Target: 1 unattended gauntlet or glove
 :::

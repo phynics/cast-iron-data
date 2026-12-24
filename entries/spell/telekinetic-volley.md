@@ -27,7 +27,7 @@ effects = [
   { label = "Targets", value = "up to one touched object per level weighing up to 5 lbs. each" },
 ]
 duration = "1 round/level or until discharged (D)"
-saving_throw = "none"
+saving_throw = "none (object)"
 spell_resistance = "no (object)"
 +++
 
@@ -39,7 +39,7 @@ Casting time: 1 standard action
 Components: V, S
 Range: touch
 Duration: 1 round/level or until discharged (D)
-Saving throw: none
+Saving throw: none (object)
 Spell resistance: no (object)
 Targets: up to one touched object per level weighing up to 5 lbs. each
 :::

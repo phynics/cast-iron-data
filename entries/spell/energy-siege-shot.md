@@ -28,8 +28,8 @@ effects = [
   { label = "Target", value = "one Large siege engine" },
 ]
 duration = "10 minutes/level"
-saving_throw = "Fortitude negates (object)"
-spell_resistance = "yes (object)"
+saving_throw = "Fortitude negates (harmless, object)"
+spell_resistance = "yes (harmless, object)"
 +++
 
 ::: statblock
@@ -40,8 +40,8 @@ Casting time: 10 minutes
 Components: V, S, M (a ball of pitch)
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 10 minutes/level
-Saving throw: Fortitude negates (object)
-Spell resistance: yes (object)
+Saving throw: Fortitude negates (harmless, object)
+Spell resistance: yes (harmless, object)
 Target: one Large siege engine
 :::
 

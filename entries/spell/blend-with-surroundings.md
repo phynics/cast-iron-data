@@ -38,7 +38,7 @@ effects = [
 ]
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless) or Will disbelieves (if interacted with)"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -50,7 +50,7 @@ Components: V, S, M/DF (a chess piece)
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 10 minutes/level
 Saving throw: Fortitude negates (harmless) or Will disbelieves (if interacted with)
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Targets: one creature
 Subschool: glamer
 :::

@@ -35,7 +35,7 @@ effects = [
 ]
 duration = "1 minute/level or until discharged"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -47,7 +47,7 @@ Components: V, S, M/DF (rabbit fur)
 Range: 50 ft.
 Duration: 1 minute/level or until discharged
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: The caster and allies within a 50-ft. burst centered on the caster
 Subschool: compulsion
 Descriptors: mind-affecting

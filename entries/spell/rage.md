@@ -37,7 +37,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Targets", value = "one willing living creature per three levels, no two of which may be more than 30 ft. apart" },
 ]
-duration = "concentration+ 1 round/level (D)"
+duration = "concentration + 1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
 +++
@@ -50,7 +50,7 @@ Level: 2: Bard, Mesmerist, Skald\
 Casting time: 1 standard action
 Components: V, S
 Range: medium (100 ft. + 10 ft./level)
-Duration: concentration+ 1 round/level (D)
+Duration: concentration + 1 round/level (D)
 Saving throw: none
 Spell resistance: yes
 Targets: one willing living creature per three levels, no two of which may be more than 30 ft. apart

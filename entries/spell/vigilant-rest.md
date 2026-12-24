@@ -33,11 +33,11 @@ casting_time = "1 standard action"
 components = "V, S, M (a handful of crushed glass)"
 range = "touch"
 effects = [
-  { label = "Target", value = "1 living creature touche" },
+  { label = "Target", value = "1 living creature touched" },
 ]
 duration = "8 hours (D)"
 saving_throw = "Will (harmless)"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -50,8 +50,8 @@ Components: V, S, M (a handful of crushed glass)
 Range: touch
 Duration: 8 hours (D)
 Saving throw: Will (harmless)
-Spell resistance: yes
-Target: 1 living creature touche
+Spell resistance: yes (harmless)
+Target: 1 living creature touched
 :::
 
 While the target of this spell is asleep, she retains some of her normal powers of perception. While

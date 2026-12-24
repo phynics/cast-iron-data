@@ -35,8 +35,8 @@ effects = [
   { label = "Target", value = "one broken object of up to 2 lbs./level" },
 ]
 duration = "1 round/level"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Will negates (harmless, object)"
+spell_resistance = "yes (harmless, object)"
 +++
 
 ::: statblock
@@ -47,8 +47,8 @@ Casting time: 1 standard action
 Components: V, S, M (a pinch of tree resin)
 Range: touch
 Duration: 1 round/level
-Saving throw: none
-Spell resistance: no
+Saving throw: Will negates (harmless, object)
+Spell resistance: yes (harmless, object)
 Target: one broken object of up to 2 lbs./level
 :::
 

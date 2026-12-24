@@ -33,7 +33,7 @@ effects = [
   { label = "Target", value = "one willing creature" },
 ]
 duration = "1 round/level"
-saving_throw = "none"
+saving_throw = "none (harmless)"
 spell_resistance = "no (harmless)"
 +++
 
@@ -46,7 +46,7 @@ Casting time: 1 standard action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 round/level
-Saving throw: none
+Saving throw: none (harmless)
 Spell resistance: no (harmless)
 Target: one willing creature
 :::

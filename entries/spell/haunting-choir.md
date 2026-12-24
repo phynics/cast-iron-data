@@ -26,7 +26,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Area", value = "30-ft.-radius emanation" },
 ]
-duration = "concentration+ 2 rounds"
+duration = "concentration + 2 rounds"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 +++
@@ -38,7 +38,7 @@ Level: 3: Bard, Mesmerist, Skald
 Casting time: 1 standard action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: concentration+ 2 rounds
+Duration: concentration + 2 rounds
 Saving throw: Will negates
 Spell resistance: yes
 Area: 30-ft.-radius emanation

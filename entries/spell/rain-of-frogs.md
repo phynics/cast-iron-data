@@ -38,7 +38,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Effect", value = "one swarm of poisonous frogs" },
 ]
-duration = "concentration+ 2 rounds"
+duration = "concentration + 2 rounds"
 saving_throw = "none"
 spell_resistance = "no"
 +++
@@ -51,7 +51,7 @@ Level: 3: Arcanist, Bard, Druid, Hunter, Psychic, Skald, Sorcerer, Summoner, Unc
 Casting time: 1 round
 Components: V, S, M/DF (a square of red cloth)
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: concentration+ 2 rounds
+Duration: concentration + 2 rounds
 Saving throw: none
 Spell resistance: no
 Effect: one swarm of poisonous frogs

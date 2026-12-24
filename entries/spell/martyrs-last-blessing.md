@@ -30,7 +30,7 @@ effects = [
 ]
 duration = "1 hour/level or instantaneous (see text)"
 saving_throw = "Will half (harmless, see text)"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -42,7 +42,7 @@ Components: V, S, DF
 Range: personal (see text)
 Duration: 1 hour/level or instantaneous (see text)
 Saving throw: Will half (harmless, see text)
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: you and one ally/level, no two of which can be more than 30 ft. apart (see text)
 Subschool: healing
 :::

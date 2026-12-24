@@ -29,7 +29,7 @@ effects = [
 ]
 duration = "1 minute/level"
 saving_throw = "Will disbelief (harmless)"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -41,7 +41,7 @@ Components: V, M (a sugar cube)
 Range: touch
 Duration: 1 minute/level
 Saving throw: Will disbelief (harmless)
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: creature touched
 Subschool: phantasm
 Descriptors: mind-affecting

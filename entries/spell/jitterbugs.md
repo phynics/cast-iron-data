@@ -33,8 +33,8 @@ effects = [
   { label = "Target", value = "one creature" },
 ]
 duration = "1 round/level"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Will negates"
+spell_resistance = "yes"
 +++
 
 ::: statblock
@@ -46,8 +46,8 @@ Casting time: 1 standard action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 round/level
-Saving throw: none
-Spell resistance: no
+Saving throw: Will negates
+Spell resistance: yes
 Target: one creature
 Subschool: figment
 Descriptors: mind-affecting

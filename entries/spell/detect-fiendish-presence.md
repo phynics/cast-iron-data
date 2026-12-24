@@ -30,7 +30,7 @@ levels = [
   { class = "Wizard", level = 0 },
 ]
 casting_time = "1 standard action"
-components = "V, S, DF"
+components = "V, S"
 range = "60 ft."
 effects = [
   { label = "Area", value = "cone-shaped emanation" },
@@ -45,7 +45,7 @@ title = "Spell statistics"
 School: divination
 Level: 0: Arcanist, Bard, Cleric, Magus, Oracle, Skald, Sorcerer, Warpriest, Witch, Wizard
 Casting time: 1 standard action
-Components: V, S, DF
+Components: V, S
 Range: 60 ft.
 Duration: concentration, up to 10 min./level (D)
 Saving throw: none

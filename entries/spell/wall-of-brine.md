@@ -32,7 +32,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Effect", value = "wall up to 10 ft./level long and 5 ft./level high (S)" },
 ]
-duration = "concentration+ 1 round/level"
+duration = "concentration + 1 round/level"
 saving_throw = "none, see text"
 spell_resistance = "yes"
 +++
@@ -45,7 +45,7 @@ Level: 3: Hunter, Ranger\
 Casting time: 1 standard action
 Components: V, S, M/DF (a bit of coral)
 Range: medium (100 ft. + 10 ft./level)
-Duration: concentration+ 1 round/level
+Duration: concentration + 1 round/level
 Saving throw: none, see text
 Spell resistance: yes
 Effect: wall up to 10 ft./level long and 5 ft./level high (S)

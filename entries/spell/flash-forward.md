@@ -39,7 +39,7 @@ effects = [
   { label = "Target", value = "you" },
 ]
 duration = "instantaneous"
-saving_throw = "none"
+saving_throw = "none (harmless)"
 spell_resistance = "no"
 +++
 
@@ -52,7 +52,7 @@ Casting time: 1 standard action
 Components: V, S, F (a single gear or bit of clockwork)
 Range: personal
 Duration: instantaneous
-Saving throw: none
+Saving throw: none (harmless)
 Spell resistance: no
 Target: you
 Subschool: teleportation
