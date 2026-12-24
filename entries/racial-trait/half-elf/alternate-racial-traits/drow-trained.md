@@ -10,7 +10,7 @@ relations = [
 ]
 [[sources]]
 publication = "darklands-revisited"
-page = "8"
+page = "7"
 
 [fields]
 kind = "racial_trait"

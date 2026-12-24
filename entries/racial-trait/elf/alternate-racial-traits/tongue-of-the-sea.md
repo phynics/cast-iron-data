@@ -10,7 +10,7 @@ relations = [
 ]
 [[sources]]
 publication = "pathfinder-124-city-in-the-deep"
-page = "79"
+page = "80"
 
 [fields]
 kind = "racial_trait"
