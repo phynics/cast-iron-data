@@ -25,7 +25,7 @@ casting_time = "10 minutes"
 components = "V, S, F (a written contract)"
 range = "touch"
 effects = [
-  { label = "Target", value = "willing creature touched; see text" },
+  { label = "Target", value = "willing creature touched" },
 ]
 duration = "permanent until contractually terminated"
 saving_throw = "Will negates (harmless)"
@@ -42,7 +42,7 @@ Range: touch
 Duration: permanent until contractually terminated
 Saving throw: Will negates (harmless)
 Spell resistance: yes (harmless)
-Target: willing creature touched; see text
+Target: willing creature touched
 :::
 
 ### Spellcasting Contract

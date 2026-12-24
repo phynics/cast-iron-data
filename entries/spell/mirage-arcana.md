@@ -33,7 +33,7 @@ range = "long (400 ft. + 40 ft./level)"
 effects = [
   { label = "Area", value = "one 20-ft. cube/level (S)" },
 ]
-duration = "concentration+1 hour/level (D)"
+duration = "concentration + 1 hour/level (D)"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
 +++
@@ -45,7 +45,7 @@ Level: 5: Arcanist, Bard, Mesmerist, Psychic, Skald, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S
 Range: long (400 ft. + 40 ft./level)
-Duration: concentration+1 hour/level (D)
+Duration: concentration + 1 hour/level (D)
 Saving throw: Will disbelief (if interacted with)
 Spell resistance: no
 Area: one 20-ft. cube/level (S)

@@ -23,9 +23,6 @@ levels = [
 casting_time = "1 hour"
 components = "V, S, AF (onyx sphere worth at least 50 gp)"
 range = "see text"
-effects = [
-  { label = "Target", value = "sphere of annihilation" },
-]
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
@@ -41,7 +38,6 @@ Range: see text
 Duration: 1 minute/level
 Saving throw: none
 Spell resistance: no
-Target: sphere of annihilation
 Subschool: scrying
 :::
 
