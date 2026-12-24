@@ -1,7 +1,9 @@
 entry	kind	basis	note
 ref/carried/ultimate-combat/rules/mastering-combat/gladiator-weapons/gladiator-weapon-descriptions/throwing-shield	thrown	text	As ref/eq-armorenh/throwing-shield.
+ref/carried/ultimate-combat/rules/mastering-combat/primitive-armor-and-weapons/the-bronze-age/harpoon	thrown	text	As ref/eq-weapon/harpoon.
 ref/carried/ultimate-combat/rules/mastering-combat/primitive-armor-and-weapons/the-bronze-age/kestros	sling	text	As ref/eq-weapon/kestros.
 ref/carried/ultimate-combat/rules/mastering-combat/primitive-armor-and-weapons/the-stone-age/atlatl	thrown	text	As ref/eq-weapon/atlatl.
+ref/carried/ultimate-combat/rules/mastering-combat/primitive-armor-and-weapons/the-stone-age/wahaika	thrown	text	As ref/eq-weapon/wahaika.
 ref/carried/ultimate-equipment/rules/arms-and-armor/weapons/weapon-descriptions/throwing-shield	thrown	text	As ref/eq-armorenh/throwing-shield.
 ref/eq-armorenh/throwing-shield	thrown	group	
 ref/eq-weapon/adamantine-dagger	thrown	group	
