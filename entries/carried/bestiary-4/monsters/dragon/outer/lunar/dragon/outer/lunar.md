@@ -15,6 +15,9 @@ size = "small"
 abilities = ["13", "13", "12", "14", "16", "15"]
 +++
 
+_A shimmering halo surrounds this regal dragon's spine-crowned head, and its vast wings ripple like
+milky gossamer lit by the moon._
+
 ::: statblock
 Base CR: 5
 Size: small

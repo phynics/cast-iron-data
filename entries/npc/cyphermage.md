@@ -73,8 +73,8 @@ Feats: [Craft Wand](ref/feat/craft-wand), [Craft Wondrous Item](ref/feat/craft-w
 Skills: Climb +10, Disable Device +12, Fly +6, Knowledge (arcana, dungeoneering, geography, history, planes) +13, Linguistics +13, Perception +16, Spellcraft +19, Use Magic Device +17
 Languages: Abyssal, Aklo, Celestial, Common, Draconic, Elven, Giant, Goblin, Infernal, Thassilonian, Undercommon, Varisian
 SQ: arcane bond (wand of magic missile), elf blood
-Combat Gear: scrolls of [break enchantment](ref/spell/break-enchantment), [charm monster](ref/spell/charm-monster), [charm person](ref/spell/charm-person), [detect secret doors](ref/spell/detect-secret-doors), [expeditious retreat](ref/spell/expeditious-retreat), [fly](ref/spell/fly), [identify](ref/spell/identify), [invisibility](ref/spell/invisibility), [knock](ref/spell/knock), [lightning bolt](ref/spell/lightning-bolt), [see invisibility](ref/spell/see-invisibility), [stoneskin](ref/spell/stoneskin), [suggestion](ref/spell/suggestion), and [teleport](ref/spell/teleport)
-Other Gear: wand of [magic missile](ref/spell/magic-missile) (CL 9th, 40 charges)
+Combat Gear: scrolls of [break enchantment](ref/spell/break-enchantment), [charm monster](ref/spell/charm-monster), [charm person](ref/spell/charm-person), [detect secret doors](ref/spell/detect-secret-doors), [expeditious retreat](ref/spell/expeditious-retreat), [fly](ref/spell/fly), [identify](ref/spell/identify), [invisibility](ref/spell/invisibility), [knock](ref/spell/knock), [lightning bolt](ref/spell/lightning-bolt), [see invisibility](ref/spell/see-invisibility), [stoneskin](ref/spell/stoneskin), [suggestion](ref/spell/suggestion), and [teleport](ref/spell/teleport); wand of [magic missile](ref/spell/magic-missile) (CL 9th, 40 charges)
+Other Gear: mwk [dagger](ref/eq-weapon/dagger), [cloak of resistance +2](ref/magic-wondrous/cloak-of-resistance-2), [headband of vast intelligence +2](ref/magic-wondrous/headband-of-vast-intelligence-2), explorer's outfit, ink, inkpen, journal, mwk thieves' tools, spellbook (contains all 0-level spells, all prepared spells, and all scroll spells), spell component pouch, 12 gp
 :::
 
 ### Special Abilities

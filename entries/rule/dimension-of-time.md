@@ -43,6 +43,22 @@ end: a place impossible to reach but traveled by all.
 **Petitioners** unbound (as mortal form, but apparent age varies based on the petitioner's mental
 state) _Qualities_ +4 bonus on initiative checks, base speed increases by +10
 
+### Infusions
+
+**Basic** Once per day, you can roll twice for initiative and take the higher roll as your actual
+result. When you gain the improved infusion, you can use this basic infusion twice per day. When you
+gain the greater infusion, you can use this ability three times per day.\
+**Improved** Once per day, you can touch an object that was once alive, such as wood, paper, or a
+dead body. That object is protected from time, as if you had used a dose of
+[unguent of timelessness](ref/magic-wondrous/unguent-of-timelessness) on the object. You can
+maintain this effect on a number of objects equal to your Intelligence modifier (minimum of 1) at
+any one time. If you exceed this limit, the oldest existing effect immediately ceases.\
+**Greater** You are immune to [temporal stasis](ref/spell/temporal-stasis). In addition, once per
+day, when a creature within 30 feet of you casts [time stop](ref/spell/time-stop), you are treated
+as if you were under the effects of _[time stop](ref/spell/time-stop)_ as well and are free to act
+for as long as the spell effect allows. This ability activates automatically, whether you notice the
+casting of the spell or not.
+
 ### Description
 
 The Dimension of Time is difficult to access, even by those who know that it exists. This dimension

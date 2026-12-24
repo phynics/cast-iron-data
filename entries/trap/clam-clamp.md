@@ -18,6 +18,7 @@ kind = "none"
 ::: statblock
 Type: Mechanical
 CR: 2
+XP: 600
 Terrain: any oceans
 Perception: DC 20
 Disable Device: DC 17

@@ -15,6 +15,9 @@ size = "small"
 abilities = ["17", "14", "15", "14", "15", "14"]
 +++
 
+_Golden scales cover the body of this majestic dragon, and a regal crest of horns arches backward
+above wise and piercing eyes._
+
 ::: statblock
 Base CR: 7
 Size: small

@@ -15,6 +15,9 @@ size = "tiny"
 abilities = ["13", "16", "13", "12", "12", "11"]
 +++
 
+_Between this dragon's jet-black scales run glowing rivulets of lava, and veins aglow with heat
+shine in the membranes of its wings._
+
 ::: statblock
 Base CR: 4
 Size: tiny

@@ -76,6 +76,39 @@ traits.
   Evil; in addition, they grant access to two other domains and a favored weapon that vary according
   to each qlippoth lord's themes and interests.
 
+### Qlippoth Lord Sanctums
+
+Although the qlippoth lords are powerful, their strength does not equal that of their most hated
+enemies, the demon lords. But in their deepest, hidden lairs in the most remote corners of the
+Abyss, qlippoth lords are much more potent threats. As long as they remain in these domains (or can
+at least retreat there in times of need), they are well protected from retribution. These lairs are
+known as sanctums, and while methods of reaching and entering them are occult and obscure, a sanctum
+can be vast in size.
+
+Within its sanctum, a qlippoth lord gains the following additional powers (with the exception of the
+mythic ability, the statistics presented on the following pages do not include these abilities).
+
+- **Mythic**: A qlippoth lord functions as a 10th-rank mythic creature (Pathfinder RPG Mythic
+  Adventures 176), including having the [mythic power](ref/umr/mythic-power) ability (10/day, surge
+  +1d12). It can expend uses of mythic power to use the mythic version of any
+  [spell-like ability](ref/umr/spell-like-abilities) denoted with a superscript "M," just as if the
+  ability were a mythic spell.
+- **Rejuvenation**: The mind of a qlippoth lord that is slain in its sanctum merges with a qlippoth
+  of the lord's choosing, selected from any living qlippoth within the lord's sanctum. This
+  functions as per [major mind swap](ref/spell/mind-swap-major) (Pathfinder RPG Occult Adventures
+  176), except there is no save to avoid its effect and the typical qlippoth immunity to
+  mind-affecting effects offers no protection. After 1d100 years, the qlippoth transforms into a new
+  incarnation of its previous body as a qlippoth lord, but if slain before this transformation, the
+  qlippoth lord is forever dead.
+- A qlippoth lord can use the following [spell-like abilities](ref/umr/spell-like-abilities) once
+  per day: [astral projection](ref/spell/astral-projection), [binding](ref/spell/binding),
+  [demand](ref/spell/demand), [discern location](ref/spell/discern-location),
+  [fabricate](ref/spell/fabricate), [major creation](ref/spell/major-creation),
+  [miracle](ref/spell/miracle) (limited to physical effects that manipulate the sanctum or to
+  effects that are relevant to the qlippoth lord's interests), and
+  [polymorph any object](ref/spell/polymorph-any-object) (when used on objects or creatures that are
+  native to the sanctum, the polymorph duration factor increases by 6).
+
 ### Members of This Family:
 
 - [Chavazvug](ref/monster/qlippoth-lord-chavazvug)

@@ -50,6 +50,15 @@ and [mihstus](ref/monster/mihstu)), [air veelas](ref/monster/veela-air-veela),
 **Petitioners** air pneuma (semitransparent, misty-looking forms) _Qualities_ immunity to air and
 electricity effects, fly speed 60 ft. (perfect)
 
+### Infusions
+
+**Basic** You gain a +2 bonus on Fly checks and a +2 bonus on saving throws against air or
+electricity effects.\
+**Improved** You can use [air walk](ref/spell/air-walk) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** You can use [wind walk](ref/spell/wind-walk) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).
+
 ### Description
 
 Just beyond the Material Plane floats the immense, seemingly peaceful blue firmament of the Plane of

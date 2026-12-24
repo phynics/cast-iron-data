@@ -15,6 +15,9 @@ size = "small"
 abilities = ["16", "17", "16", "13", "12", "13"]
 +++
 
+_This dragon's cracked scales creak with frightening, patient power. Some of its horns are ancient
+and brittle, others new and pristine._
+
 ::: statblock
 Base CR: 7
 Size: small

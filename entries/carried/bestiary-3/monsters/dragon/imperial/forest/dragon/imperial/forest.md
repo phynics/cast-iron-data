@@ -15,6 +15,9 @@ size = "small"
 abilities = ["15", "14", "14", "10", "11", "10"]
 +++
 
+_This massive serpentine and wingless creature has jade scales and antlers, and sounds like grinding
+stones as it stalks forth._
+
 ::: statblock
 Base CR: 6
 Size: small

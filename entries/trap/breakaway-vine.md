@@ -18,6 +18,7 @@ kind = "none"
 ::: statblock
 Type: Mechanical
 CR: 1
+XP: 400
 Terrain: any forests, jungles, or swamps
 Perception: DC 20
 Disable Device: DC 20

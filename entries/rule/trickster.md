@@ -84,3 +84,49 @@ select them.
 that foe is treated as flat-footed, even if it has abilities that prevent it from being flat-footed.
 Once per round when you roll a natural 20 on an opposed skill check against a mythic foe, you regain
 one use of mythic power.
+
+### Trickster Builds
+
+When selecting your trickster's path abilities, you may wish to consider the following themes. Each
+one suggests a variety of complementary path abilities, with different interpretations of what it
+means to be mythic master of surprise. Of course, having an unexpected option or two is one of the
+signatures of being a trickster.
+
+#### Alchemical Trickster
+
+You are skilled at using potions and elixirs to aid you in any situation. _1st-Tier Path
+Abilities_—assured drinker, enhance magic items, transfer magic; _3rd-Tier Abilities_—fickle attack;
+_6th-Tier Abilities_—enduring elixir.
+
+#### Combat Trickster
+
+While other tricksters work with subterfuge, you take a more direct approach. _1st-Tier Path
+Abilities_—deadly dodge, defensive move, master of escape, treacherous critical; _3rd-Tier
+Abilities_—fickle attack, mirror dodge; _6th-Tier Abilities_—precision critical, slayer's cyclone.
+
+#### Fool
+
+While your appearance and abilities might seem comical to others, they can be deadly to your foes.
+_1st-Tier Path Abilities_—clown, combat trickery, improbable prestidigitation, no one of
+consequence; _3rd-Tier Abilities_—combat saboteur, menacing whisper, perfect mimic, sardonic wit;
+_6th-Tier Abilities_—class mimic.
+
+#### Lead Performer
+
+Your skills allow you to perform with flawless artistry and impress large crowds. _1st-Tier Path
+Abilities_—assured skill, ghostly performance, inspire minions, persuasive countenance, subtle
+magic; _3rd-Tier Abilities_—critically skilled; _6th-Tier Abilities_—unending performance.
+
+#### Supreme Thief
+
+Bypassing traps, breaking locks, and stealing treasure are your areas of expertise, and few can
+match your skill. _1st-Tier Path Abilities_—astounding disable, crime spree, impeccable balance,
+nimble glide, ranged disable, thwart detection, trap taker, wall run; _3rd-Tier Abilities_—vanishing
+move; _6th-Tier Abilities_—steal power.
+
+#### Unseen Blade
+
+Your skills allow you to strike from the shadows, laying low even the mightiest foes before they are
+aware of your threatening nature. _1st-Tier Path Abilities_—deadly dodge, shadow stealth, supreme
+stealth, treacherous critical; _3rd-Tier Abilities_—fickle attack, vanishing move; _6th-Tier
+Abilities_—precision critical, slayer's cyclone.

@@ -13,7 +13,7 @@ page = "75"
 [fields]
 kind = "item"
 category = "Artifacts"
-price = "-"
+price = "major artifact"
 weight = "30 lbs."
 slot = "none"
 aura = "overwhelming abjuration and transmutation"
@@ -24,9 +24,12 @@ caster_level = "20th"
 Aura: overwhelming abjuration and transmutation
 CL: 20th
 Slot: none
-Price: -
+Price: major artifact
 Weight: 30 lbs.
 :::
+
+_This scepter has an ivory handle crowned with a golden head stylized in the shape of the Set beast
+or sha, while its foot is capped with a golden, two-tined fork._
 
 The Was Scepter can be wielded in combat as a +4 [light mace](ref/eq-weapon/light-mace). Upon
 command, it expands to a length of 6 feet and can be wielded as a [double](ref/misc/double) weapon

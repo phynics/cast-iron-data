@@ -100,3 +100,44 @@ and take the lower result. You gain [spell resistance](ref/rule/spell-resistance
 highest arcane caster level, but only against arcane spells. Once per round when your spell
 resistance protects you from a spell cast by an enemy mythic creature, you regain one use of mythic
 power.
+
+### Archmage Builds
+
+When selecting your archmage's path abilities, you may wish to consider the following themes. Each
+suggests complementary path abilities, with different interpretations of what it means to be mythic
+master of the arcane.
+
+Archmages may wish to take the mythic spellcasting universal path ability (see page 50).
+
+#### Arcane Power
+
+This theme focuses entirely on being an arcane powerhouse, thereby getting the most out of your
+spells. _1st-Tier Path Abilities_—abundant casting, arcane endurance, eldritch breach, energy
+conversion, resilient arcana; _3rd-Tier Abilities_—arcane metamastery, arcane potency, mythic
+spellpower; _6th-Tier Abilities_—channel power, eldritch reciprocation.
+
+#### Defensive Caster
+
+Spellcasters who take this route focus on abilities that protect them and those that counter the
+spells of others. _1st-Tier Path Abilities_—competent caster, enduring armor, flexible counterspell,
+spellbane counterstrike; _3rd-Tier Abilities_—eldritch flight, mirror dodge, spell sieve; _6th-Tier
+Abilities_—eldritch reciprocation.
+
+#### Knowledge Master
+
+Characters seeking to master nearly any subject (and some unknown) should consider the abilities of
+this theme. _1st-Tier Path Abilities_—deep understanding, flash of omniscience, sensory link;
+_3rd-Tier Abilities_—reverse scrying; _6th-Tier Abilities_—divine knowledge, sanctum.
+
+#### Prepared Archmage
+
+Arcane spellcasters who prepare their spells should consider the abilities of this theme. _1st-Tier
+Path Abilities_—flexible school, greater familiar link, harmonious mage, mythic school, perfect
+preparation, rapid preparation; _3rd-Tier Abilities_—arcane metamastery, arcane potency; _6th-Tier
+Abilities_—divine knowledge.
+
+#### Spontaneous Archmage
+
+This theme empowers spontaneous spellcasters. _1st-Tier Path Abilities_—bloodline intensity,
+elemental bond, energy conversion, mythic bloodline; _3rd-Tier Abilities_—bloodline immunity,
+component freedom; _6th-Tier Abilities_—channel power.

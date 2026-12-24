@@ -42,6 +42,23 @@ force of undeath.
 [sceaduinars](ref/monster/sceaduinar)\
 **Petitioners** none
 
+### Infusions
+
+**Basic** You have been infused with unlife and are affected by positive and
+[negative energy](ref/rule/negative-energy-plane) as if you were undead. Undead creatures who gain
+this ability instead gain a +2 bonus to their [channel resistance](ref/umr/channel-resistance).\
+**Improved** You can use [enervation](ref/spell/enervation) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** Negative energy suffuses your being and can be unleashed in a devastating burst once per
+day as an immediate action when are reduced to 0 or fewer hit points. This creates an explosion of
+negative energy in a 20-foot burst, centered on you, that deals 1d6 points of negative energy damage
+per Hit Die you have (maximum 20d6) to all creatures in the area of effect. Each affected creature
+can attempt a Reflex save (DC = 10 + half your Hit Dice + your Charisma modifier) to take half
+damage. This negative energy damage does not heal undead. When this effect is triggered, you regain
+a number of hit points equal to your total Hit Dice; this healing applies immediately, and if it
+brings your hit point total above a negative number equal to your Constitution (or above 0 if you
+are undead), then the healing prevents your death.
+
 ### Description
 
 The Negative Energy Plane is cold and inimical to life. Also known as the Void, it embodies entropy

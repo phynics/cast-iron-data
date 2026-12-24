@@ -15,6 +15,9 @@ size = "tiny"
 abilities = ["11", "16", "13", "10", "11", "10"]
 +++
 
+_A crest of horns sweeps back from the head of this dragon, leading to a long neck and serpentine
+brass body._
+
 ::: statblock
 Base CR: 3
 Size: tiny

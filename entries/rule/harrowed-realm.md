@@ -43,6 +43,19 @@ only if the caster succeeds at a DC 20 caster level check)
 **Outsiders** varies\
 **Petitioners** none
 
+### Infusions
+
+**Basic** Once per day, you can draw a card from a [Harrow deck](ref/eq-misc/harrow-deck) to
+randomly choose one of the six ability scores. (Players who don't have an actual Harrow deck can
+instead roll 1d6 to randomly determine an ability score.) At any point during the next 24 hours, you
+can gain a +2 bonus on a single d20 roll modified by that ability score. You can add this bonus
+after the die is rolled, but must do so before you learn the outcome of the roll.\
+**Improved** The bonus granted by your basic infusion is now +4, and you can apply the bonus on two
+different d20 rolls during the day.\
+**Greater** The bonus granted by your basic infusion is now +6, and you can apply the bonus on three
+different d20 rolls during the day. Alternatively, you can expend all three uses for the day to
+apply the bonus on a d20 roll after you've learned the outcome of the roll.
+
 ### Description
 
 Sonnorae Imlios was the last in a line of Varisian scribes and storytellers reaching back to the Age

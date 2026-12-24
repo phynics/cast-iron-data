@@ -15,6 +15,9 @@ size = "small"
 abilities = ["17", "14", "15", "14", "15", "14"]
 +++
 
+_This magnificent dragon is covered in splendid gold scales, and horns jut from its head like a
+crown._
+
 ::: statblock
 Base CR: 7
 Size: small

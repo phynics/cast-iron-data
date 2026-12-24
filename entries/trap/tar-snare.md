@@ -18,6 +18,7 @@ kind = "none"
 ::: statblock
 Type: Mechanical
 CR: 1
+XP: 400
 Terrain: any with tar pits or mud
 Perception: DC 20
 Disable Device: DC 20

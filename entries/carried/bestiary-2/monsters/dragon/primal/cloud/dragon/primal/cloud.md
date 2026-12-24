@@ -15,6 +15,9 @@ size = "small"
 abilities = ["10", "13", "13", "10", "14", "13"]
 +++
 
+_The blue-white scales of this four-horned dragon exude wisps of fog. The dragon's snout is short
+but filled with sharp teeth._
+
 ::: statblock
 Base CR: 5
 Size: small

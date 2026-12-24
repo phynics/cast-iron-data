@@ -15,6 +15,9 @@ size = "small"
 abilities = ["13", "14", "13", "10", "11", "10"]
 +++
 
+_Scales the color of emeralds armor this ferocious dragon. A single sharp horn protrudes from the
+end of its toothy snout._
+
 ::: statblock
 Base CR: 4
 Size: small

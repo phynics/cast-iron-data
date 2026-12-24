@@ -89,7 +89,7 @@ Skills: Fly +10, Knowledge (arcana) +9, Linguistics +2, Perception +4, Spellcraf
 Languages: Auran, Common, Draconic, Elven
 SQ: bloodline arcana (change energy damage spells to electricity), elven magic, weapon familiarity
 Combat Gear: scroll of [fly](ref/spell/fly), scroll of [gaseous form](ref/spell/gaseous-form), scroll of [levitate](ref/spell/levitate)
-Other Gear: masterwork [longbow](ref/eq-weapon/longbow) with 20 arrows, [spear](ref/eq-weapon/spear), [cloak of resistance +1](ref/magic-wondrous/cloak-of-resistance-1), [ring of protection +1](ref/magic-ring/ring-of-protection-1)
+Other Gear: masterwork [longbow](ref/eq-weapon/longbow) with 20 arrows, [spear](ref/eq-weapon/spear), [cloak of resistance +1](ref/magic-wondrous/cloak-of-resistance-1), [ring of protection +1](ref/magic-ring/ring-of-protection-1); 375 gp
 :::
 
 ### Description

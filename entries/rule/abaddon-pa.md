@@ -45,6 +45,23 @@ the Horsemen of the Apocalypse\
 **Petitioners** hunted (emaciated versions of mortal selves) _Qualities_
 [fast healing](ref/umr/fast-healing) 1, DR 5/ -
 
+### Infusions
+
+**Basic** Your link to [Abaddon](ref/rule/abaddon) enhances your skill in hunting prey while
+avoiding being hunted yourself. You gain a +1 bonus on Reflex saves, you can move at full speed
+while hiding your tracks, and you a gain a +2 bonus on Survival checks to follow tracks.\
+**Improved** Mirroring Abaddon's hunger for and mastery over souls, you gain a +4 bonus on all
+saving throws against possession effects and effects that tamper with your soul, such as
+[soul trap](ref/spell/soul-trap) or an [astradaemon's](ref/monster/daemon-astradaemon) devour soul
+ability. Furthermore, you can consume a soul gem created by a
+[cacodaemon](ref/monster/daemon-cacodaemon) as a standard action. Immediately thereafter, for a
+number of rounds equal to your Hit Dice, you are treated as an evil outsider and gain
+[fast healing](ref/umr/fast-healing) 2.\
+**Greater** The waters of the River Styx infuse you. You are immune to effects that cause amnesia or
+otherwise alter your memory, including the effect of the Styx itself. Your touch can affect the
+memories of others as well. Three times per day, you can use [mindwipe](ref/spell/mindwipe) as a
+[spell-like ability](ref/umr/spell-like-abilities).
+
 ### Description
 
 Abaddon embodies the concept of oblivion of the mortal soul. Here the Four Horseman and their courts

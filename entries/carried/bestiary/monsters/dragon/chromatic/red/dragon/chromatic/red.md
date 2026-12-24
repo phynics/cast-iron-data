@@ -18,6 +18,9 @@ alignment = "chaotic evil"
 abilities = ["17", "14", "15", "10", "11", "10"]
 +++
 
+_A crown of cruel horns surrounds the head of this mighty dragon. Thick scales the color of molten
+rock cover its long body._
+
 ::: statblock
 Base CR: 6
 Alignment: chaotic evil

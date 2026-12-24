@@ -42,6 +42,25 @@ the Eldest.
 **Outsiders** none\
 **Petitioners** special (see text)
 
+### Infusions
+
+**Basic** Traveling in the constantly changing [First World](ref/rule/the-first-world) has taught
+you to be ever ready for situations to shift in unpredictable ways. You gain a +2 bonus on
+Perception checks, initiative checks, and Charisma checks to shape
+[the First World](ref/rule/the-first-world).\
+**Improved** Once per day, you can summon a fey creature from the First World to serve you, as if
+using [summon nature's ally IV](ref/spell/summon-natures-ally-4) as a
+[spell-like ability](ref/umr/spell-like-abilities). When you use this ability, you can choose to
+summon 1 [boggart](ref/monster/boggart), 1 [calpina](ref/monster/calpina), 1
+[huldra](ref/monster/huldra) (a summoned huldra's manipulate luck ability's duration lasts only as
+long as the summoned huldra persists), 1 [satyr](ref/monster/satyr), 1d3
+[liminal sprites](ref/monster/liminal-sprite), 1d3 [pookas](ref/monster/pooka), 1d4+1
+[atomies](ref/monster/atomie), 1d4+1 [brownies](ref/monster/brownie), 1d4+1
+[fauns](ref/monster/faun), 1d4+1 [grigs](ref/monster/grig), or 1d4+1
+[mockingfeys](ref/monster/mockingfey).\
+**Greater** You can use [fey form III](ref/spell/fey-form-3) as a
+[spell-like ability](ref/umr/spell-like-abilities) once per day.
+
 ### Description
 
 The Material Plane was not the first of its kind. In the earliest days of existence, before the

@@ -15,6 +15,9 @@ size = "small"
 abilities = ["14", "17", "12", "13", "10", "15"]
 +++
 
+_This regal dragon glows like the sun. Its burnished wings shimmer the color of flames, and a crown
+of horns decorates its head._
+
 ::: statblock
 Base CR: 5
 Size: small

@@ -84,3 +84,44 @@ initiative check, roll twice and take either result. If the first round of comba
 round, you and all allies within 30 feet at the start of the combat can take a full round's worth of
 actions instead of just a move or standard action. Once per round, when you or an ally within 30
 feet scores a critical hit against a mythic creature, you regain one use of mythic power.
+
+### Marshal Builds
+
+When selecting your marshal's path abilities, you may wish to consider the following themes. Each
+one suggests a variety of complementary path abilities, with different interpretations of what it
+means to be mythic leader controlling the field of battle. Alternatively, you can pick a few
+abilities from a couple of themes to create a more well-rounded marshal.
+
+#### Leader
+
+Your marshal abilities inspire lesser warriors to greatness, focusing specifically on non-mythic
+characters. _1st-Tier Path Abilities_—clarion call, inspire minions, inspired defense, inspiring
+surge, loyalty, resurging words; _3rd-Tier Abilities_—aura of perseverance, dispel fear, words of
+hope; _6th-Tier Abilities_—beacon of hope, fight on.
+
+#### Supporter
+
+You quietly take all necessary steps toward victory by assisting your allies and hindering foes.
+_1st-Tier Path Abilities_—directed assault, heroic block, lend power, perfect aid, press the
+advantage; _3rd-Tier Abilities_—caster's friend, mythic bond, shared alertness; _6th-Tier
+Abilities_—surge of inspiration, unswerving loyalty.
+
+#### Tactician
+
+With your abilities, you can help your allies freely move about the battlefield and coordinate their
+attacks. _1st-Tier Path Abilities_—directed assault, granted stride, press the advantage, tactical
+genius; _3rd-Tier Abilities_—glorious charge, master of shadows, words of hope; _6th-Tier
+Abilities_—inspiring assault.
+
+#### Tyrant
+
+Your verbal assaults and tirades demand greatness from your allies and inspire fear in your enemies.
+_1st-Tier Path Abilities_—deadly guidance, helpful rebuke, menacing presence, mythic fascination,
+shout of defiance; _3rd-Tier Abilities_—demagogue; _6th-Tier Abilities_—castigate.
+
+#### Warmaster
+
+Using the abilities granted to you by the marshal path, you are a master of combat. _1st-Tier Path
+Abilities_—directed assault, press the advantage, smiting aura; _3rd-Tier Abilities_—aura of
+perseverance, confidence, glorious charge, shatter resilience, words of hope; _6th-Tier
+Abilities_—beacon of hope, words of valor.

@@ -44,6 +44,20 @@ place.
 **Petitioners** terrorized (sickly or haunted-looking figures) _Qualities_ immunity to death
 effects, disease, and poison
 
+### Infusions
+
+**Basic** Your senses are sharp and attuned to the Ghost World. You gain a +3 bonus on Perception
+checks on the [Ethereal Plane](ref/rule/ethereal-plane), against creatures native to the Ethereal
+Plane, or against creatures on the Material Plane that are ethereal. When on the Ethereal Plane, you
+can see twice as far (clearly to 600 feet, and indistinctly to 1,800 feet).\
+**Improved** Your sense of sight on the Ethereal Plane improves greatly, and you can see clearly in
+the Ghost World. You can gain nourishment and water from ectoplasm as if it were a tasteless food,
+and once per day you can use [ectoplasmic snare](ref/spell/ectoplasmic-snare) as a
+[spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** You can step from reality into the In-Between to travel and explore. Once per day you
+can use [ethereal jaunt](ref/spell/ethereal-jaunt) as a
+[spell-like ability](ref/umr/spell-like-abilities).
+
 ### Description
 
 The Ethereal Plane is a misty veil laid over existence - a ghostly world that connects all of the

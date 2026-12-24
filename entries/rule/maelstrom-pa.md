@@ -45,6 +45,17 @@ them.
 **Petitioners** shapeless (shifting incarnations of mortal forms) _Qualities_ incorporeal, gains
 incorporeal touch attack
 
+### Infusions
+
+**Basic** [The Maelstrom](ref/rule/limbo) grants you the ability to react to unpredictable
+situations, while also helping you to be more unpredictable. You gain a +1 bonus on initiative
+checks, a +1 bonus on Reflex saves, and a +2 bonus on Bluff checks to [feint](ref/rule/feint) in
+combat.\
+**Improved** The whimsical entropy of the Maelstrom runs through your veins. Once per day, you can
+use _[confusion](ref/spell/confusion)_ as a [spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** You can invoke the pure chaos of the Maelstrom with a word. Once per day, you can use
+[word of chaos](ref/spell/word-of-chaos) as a [spell-like ability](ref/umr/spell-like-abilities).
+
 ### Description
 
 The Outer Planes are surrounded by the Maelstrom, a vast, volatile, roiling thing that churns at the

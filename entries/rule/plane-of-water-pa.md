@@ -46,6 +46,15 @@ that use or create fire \[such as those of the Fire domain and the elemental fir
 **Petitioners** water pneuma (watery-bodied forms) _Qualities_ aquatic subtype, immunity to water
 and cold effects, swim speed 40 ft.
 
+### Infusions
+
+**Basic** You gain a +2 bonus on Swim checks and a +2 bonus on saving throws against water and cold
+effects.\
+**Improved** You can use [control water](ref/spell/control-water) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** You can use [vortex](ref/spell/vortex) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).
+
 ### Description
 
 With the Plane of Air serving as a vast sky and the Plane of Earth forming its floor, the Plane of

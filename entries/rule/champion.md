@@ -83,3 +83,46 @@ select them.
 **Legendary Champion (Ex):** At 10th tier, whenever you make an attack roll against a non-mythic foe
 and miss, you may immediately roll again. You must take the second roll, even if it's lower. Once
 per round when you roll a natural 20 on an attack roll, you regain one use of mythic power.
+
+### Champion Builds
+
+When selecting your champion's path abilities, you may wish to consider the following themes. Each
+one suggests a variety of complementary path abilities, with different interpretations of what it
+means to be mythic force to behold on the field of battle.
+
+#### Armored Warrior
+
+You are skilled at getting the most out of your armor and punishing those that manage to harm you.
+_1st-Tier Path Abilities_—armor master, backlash, lesson learned, meat shield; _3rd-Tier
+Abilities_—incredible parry, to the death.
+
+#### Death Dealer
+
+You specialize in dealing a great deal of damage to a single target. _1st-Tier Path Abilities_—flash
+of rage, imprinting hand, mythic weapon training, punishing blow; _3rd-Tier Abilities_—elemental
+fury, maximized critical, penetrating damage, precision; _6th-Tier Abilities_—critical master,
+perfect strike.
+
+#### Furious Fighter
+
+Your mythic power is tied to the rage that consumes you, leading you to rush headlong into battle.
+_1st-Tier Path Abilities_—burst through, flash of rage, mythic rage; _3rd-Tier Abilities_—titan's
+rage, to the death; _6th-Tier Abilities_—sweeping strike.
+
+#### Maneuver Champion
+
+When it comes to combat maneuvers, you skill is unparalleled. _1st-Tier Path Abilities_—aerial
+assault, blowback, meat shield, sunder storm, tear apart, uncanny grapple; _3rd-Tier Path
+Abilities_—incredible parry, maneuver expert.
+
+#### Nimble Warrior
+
+You move gracefully around the battlefield, striking at any foe that threatens you. _1st-Tier Path
+Abilities_—burst through, climbing master, impossible speed, swimming master; _3rd-Tier
+Abilities_—fleet warrior; _6th-Tier Abilities_—perfect strike.
+
+#### Smasher
+
+Your skills allow you to destroy the environment to hinder your foes. _1st-Tier Path
+Abilities_—devastating smash, tear apart, wall smasher; _3rd-Tier Abilities_—destroyer, titan's
+rage; _6th-Tier Abilities_—shatter spells.

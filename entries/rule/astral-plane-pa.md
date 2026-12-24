@@ -44,6 +44,22 @@ provides the souls of the dead a route to the afterlife.
 **Petitioners** untethered (astrally projected versions of past lives sans silver cord) _Qualities_
 incorporeal subtype, fly speed 20 ft. (perfect)
 
+### Infusions
+
+**Basic** You gain a +2 bonus on saves against curses, diseases, and poisons. You also gain a +4
+bonus on Wisdom checks to maneuver in [subjective directional gravity](ref/rule/gravity-traits).\
+**Improved** You always succeed at Wisdom checks to maneuver in subjective directional gravity.
+Increase your maximum lifespan and the number of years you must age to reach each age category by
+10%. You can act under the effects of [haste](ref/spell/haste) as a free action for 1 round; you can
+activate this ability a number of times per day equal to your Hit Dice divided by 4 (minimum of 1
+round per day). These rounds need not be consecutive.\
+**Greater** Select one of the following [afflictions](ref/rule/afflictions): curses, diseases, or
+poisons. You become immune to the effects of that affliction. Increase your maximum lifespan and the
+number of years you must [age](ref/rule/age) to reach each age category by an additional 10% (20%
+total when combined with the improved infusion above), and you do not retroactively age or hunger
+when departing a plane with the timeless [planar trait](ref/rule/planar-traits). You gain a fly
+speed of 60 feet (perfect) on the [Astral Plane](ref/rule/astral-plane).
+
 ### Description
 
 The Outer Sphere revolves around the Inner Sphere, gliding upon a matrix of metaphysical material

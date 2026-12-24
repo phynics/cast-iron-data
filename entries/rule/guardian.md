@@ -90,3 +90,41 @@ select them.
 by a non-mythic creature, the damage is halved. This reduction is applied after all other reductions
 in damage, such as energy resistance or [damage reduction](ref/rule/damage-reduction). Once per
 round, when an enemy scores a critical hit against you, you regain one use of mythic power.
+
+### Guardian Builds
+
+When selecting your guardian's path abilities, you may wish to consider the following themes. Each
+one suggests a variety of complementary path abilities, with different interpretations of what it
+means to be mythic defender.
+
+#### Dangerous Duo
+
+Many of your powers give your companion, such as an animal or bonded mount, additional abilities.
+_1st-Tier Path Abilities_—empathic healing, pack wildshape, raise animal; _3rd-Tier
+Abilities_—impervious body, impervious companion, possess companion, shrug it off; _6th-Tier
+Abilities_—companion power, take the hit.
+
+#### Defender
+
+Your abilities empower you to protect those around you from harm. _1st-Tier Path Abilities_—draw
+fire, empathic healing, guardian's shout, relentless healing; _3rd-Tier Abilities_—cage enemy, earth
+protection, parry spell; _6th-Tier Abilities_—take the hit.
+
+#### Immovable Warrior
+
+Your guardian path abilities make you impossible to move, and prevent enemies from escaping your
+reach. _1st-Tier Path Abilities_—avenging maneuver, immovable, retributive reach; _3rd-Tier
+Abilities_—cage enemy, dimensional grappler, turn the tables; _6th-Tier Abilities_—invincible stand.
+
+#### Invincible Guardian
+
+Your path abilities make you nearly impossible to kill. _1st-Tier Path Abilities_—armor master, fast
+healing, quick recovery; _3rd-Tier Abilities_—impervious body, shrug it off, to the death; _6th-Tier
+Abilities_—cling to life, invincible stand, mythic resolve.
+
+#### Nature Guardian
+
+You rely on nature's resiliency to strengthen you. _1st-Tier Path Abilities_—adamantine mind,
+empathic healing, knowledgeable guardian, partial transformation, raise animal, supreme tracker;
+_3rd-Tier Abilities_—earth protection, possess companion; _6th-Tier Abilities_—companion power,
+indomitable.

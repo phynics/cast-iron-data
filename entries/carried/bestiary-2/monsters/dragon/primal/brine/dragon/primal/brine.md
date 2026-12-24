@@ -15,6 +15,9 @@ size = "tiny"
 abilities = ["16", "15", "11", "13", "10", "11"]
 +++
 
+_A blue-green neck frill sweeps back from the head of this dragon, leading to a body of shiny scales
+and fin-like crests._
+
 ::: statblock
 Base CR: 3
 Size: tiny

@@ -41,6 +41,17 @@ the Material Plane.
 **Outsiders** varies\
 **Petitioners** none
 
+### Infusions
+
+**Basic** You become sensitive to the reality-warping presence of extradimensional spaces and
+magical portals. You can use Perception or Knowledge (planes) in place of Spellcraft to identify
+magic items, spells, and magical effects associated with such effects as if using
+[detect magic](ref/spell/detect-magic).\
+**Improved** You can use [dimension door](ref/spell/dimension-door) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** You can use [mage's magnificent mansion](ref/spell/mages-magnificent-mansion) once per
+day as a [spell-like ability](ref/umr/spell-like-abilities).
+
 ### Description
 
 Hao Jin was a legendary sorceress from the city of Goka in the Dragon Empires, but she has been

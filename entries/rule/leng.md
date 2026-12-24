@@ -44,6 +44,17 @@ Elder Mythos\
 to cold and adverse effects of high altitude, but not to mind-affecting effects;
 [no breath](ref/umr/no-breath)
 
+### Infusions
+
+**Basic** You can infuse the menace of Leng into everything you do. You gain a +2 bonus on
+Intimidate checks to demoralize foes, and you increase the save DC of supernatural fear effects you
+create by 1.\
+**Improved** You can use [confusion](ref/spell/confusion) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** You can use [contact entity IV](ref/spell/contact-entity-4) (Pathfinder RPG Horror
+Adventures 114) once per day as a [spell-like ability](ref/umr/spell-like-abilities) but must still
+supply the required material component.
+
 ### Description
 
 Those who travel too far in their exploration of the Dreamlands may find themselves caught up in a

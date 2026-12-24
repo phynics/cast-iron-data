@@ -337,6 +337,11 @@ requirements or restrictions (but not any other requirements or restrictions).
 A kineticist can choose from among the following elements. Infusion wild talents are marked with a
 dagger (†); all other wild talents listed below are utility wild talents.
 
+::: entry-link
+target = "ref/ability/elements"
+title = "Kineticist Elements"
+:::
+
 ### Alternate Capstones
 
 When a character reaches the 20th level of a class, she gains a powerful class feature or ability,

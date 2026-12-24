@@ -48,7 +48,7 @@ challenge the player characters. Traps marked with an asterisk (\*) are
 |[Wyvern Arrow Trap](ref/trap/wyvern-arrow-trap)|6|mechanical|20|20|
 |[Faceless Statue Trap](ref/trap/faceless-statue-trap)|7|magic|31|31|
 |[Frost Fangs Trap](ref/trap/frost-fangs-trap)|7|mechanical|25|20|
-|[Sinking Coffin Trap](ref/trap/sinking-coffin-trap)|7|mechanical|25|25|
+|[Sinking Coffin Trap](ref/trap/sinking-coffin-trap)|7|mechanical|20|25|
 |[Summon Monster VI Trap](ref/trap/summon-monster-vi-trap)|7|magic|31|31|
 |[Camouflaged Spiked Pit Trap](ref/trap/camouflaged-spiked-pit-trap)|8|mechanical|25|20|
 |[Insanity Mist Trap](ref/trap/insanity-mist-trap)|8|mechanical|25|20|

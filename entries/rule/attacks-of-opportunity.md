@@ -76,6 +76,10 @@ opportunity for that opponent. All these attacks are at your full normal attack 
 - Use a skill that takes 1 action or longer (usually; some exceptions apply)
 - Move out of a threatened square (including running)
 - Light a torch with a tindertwig
+- Stabilize a dying friend
+- Light a torch
+- Use a touch spell on up to six friends
+- Perform a combat maneuver
 - Control a frightened mount
 - Stand up from a prone position
 - Sheathe a weapon

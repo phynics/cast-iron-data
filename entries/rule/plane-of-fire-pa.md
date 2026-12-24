@@ -48,6 +48,15 @@ and [magmins](ref/monster/magmin)), [fire veelas](ref/monster/veela-fire-veela),
 **Petitioners** fire pneuma (smoky and burning forms) _Qualities_ immunity to fire effects, slam
 attack deals an additional 1d4 points of fire damage
 
+### Infusions
+
+**Basic** You gain a +2 bonus on Acrobatics checks and a +2 bonus on saving throws against fire
+effects.\
+**Improved** You can use [wall of fire](ref/spell/wall-of-fire) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** You can use [delayed blast fireball](ref/spell/delayed-blast-fireball) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).
+
 ### Description
 
 Like the brilliant, fiery colors that dance within an all-consuming blaze, the Plane of Fire is both

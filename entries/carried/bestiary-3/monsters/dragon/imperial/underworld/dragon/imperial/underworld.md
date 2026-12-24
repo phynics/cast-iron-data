@@ -15,6 +15,9 @@ size = "tiny"
 abilities = ["13", "14", "13", "10", "11", "10"]
 +++
 
+_This serpentine dragon has skin the color of deep volcanic rock, enormous claws, and jagged,
+stonelike horns and scales._
+
 ::: statblock
 Base CR: 3
 Size: tiny

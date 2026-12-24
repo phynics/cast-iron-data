@@ -42,6 +42,19 @@ descriptor or from the Death or Repose domains are enhanced)
 **Petitioners** dead (animated skeletons that are not undead) _Qualities_ DR 10/bludgeoning,
 immunity to cold
 
+### Infusions
+
+**Basic** The knowledge that [the Boneyard](ref/rule/the-boneyard-pa) awaits us all bolsters your
+ability to resist the pull of death and to aid others in doing the same. You gain a +1 bonus on Will
+saves, a +2 bonus on Heal checks to stabilize a dying creature, and a +4 bonus on Constitution
+checks to stabilize yourself when your hit points are reduced below 0.\
+**Improved** You can use [death ward](ref/spell/death-ward) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** Once per day, you can attempt to revoke the unnatural energies that empower an undead
+creature's animation. This [spell-like ability](ref/umr/spell-like-abilities) functions as
+[destruction](ref/spell/destruction), save that it is not a death effect and can target only undead
+creatures. As a spell-like ability, it does not require an expensive focus to function.
+
 ### Description
 
 The Boneyard sits atop an impossibly tall and constantly growing spire of quintessence that extends

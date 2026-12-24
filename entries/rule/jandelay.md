@@ -42,6 +42,17 @@ watcher arrives shortly thereafter to investigate)
 **Petitioners** collected (animated statue-like exemplars of their previous races) _Qualities_ DR
 5/bludgeoning, immunity to bleed effects
 
+### Infusions
+
+**Basic** The power of Jandelay infuses your being, granting you resistance against entropy. You
+gain a +4 bonus on saving throws against effects that reduce your body to dust (such as
+[destruction](ref/spell/destruction) or [disintegrate](ref/spell/disintegrate)) and on saving throws
+against confusion effects and spells with the chaos descriptor.\
+**Improved** You can use [order's wrath](ref/spell/orders-wrath) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** You can use [dictum](ref/spell/dictum) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).
+
 ### Description
 
 Jandelay is one of the Great Beyond's most enduring mysteries, perplexing even the great scholars

@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-52-forest-of-spirits"
+page = "81"
 [[sources]]
 publication = "pathfinder-53-tide-of-honor"
 page = "81"
@@ -57,7 +58,18 @@ tarantulas have large movement rates and ranged attacks, it takes two DC 15 Secu
 caravan to successfully escape if it decides to flee, and the tarantulas are allowed to make an
 attack for each such check the caravan makes.
 
+**Oni Assault (CR 11):** A patrol of oni warriors (AC 25; hp 145; Attack +19; Damage 4d10+35), under
+orders to investigate every group approaching from the north, demands to search the caravan. Though
+the oni do not expect to find much of interest, they need little excuse to engage in violence and
+banditry. If the caravan surrenders to the search, the oni steal 2d4 units of cargo and deal 4d10
+points of damage as they rough up travelers, smash open boxes, and rip apart satchels. If the
+caravan makes a DC 20 Resolve check, the oni then leave. If the caravan fails this Resolve check,
+one of the travelers fights back, and the oni begin a full attack.
+
 **Sources:** Pathfinder \#53: Tide of Honor
+
+Encounters marked with an asterisk have a 50% chance of occurring at night while the caravan is
+camped - all other encounters occur while the caravan is on the move.
 
 **Landslide (CR 12):** After several days of rain, the winding trail the caravan is following along
 a mountainside gives way as part of a massive landslide. In the first round of the mudslide, the
@@ -96,7 +108,7 @@ GM. Casting a spell that seems likely to help grants a bonus on a single check e
 level of the spell. Skills or special abilities that seem likely to help, such as appropriate
 Knowledge checks, each grant a +1 bonus on a specific check.
 
-**Nogitsune Bard (CR 10):** A [nogitsune](ref/monster/oni-nogitsune) bard (AC 24; hp 100; Attack
+**Nogitsune Bard\* (CR 10):** A [nogitsune](ref/monster/oni-nogitsune) bard (AC 24; hp 100; Attack
 +16; Damage 4d6+12) disguised as a wandering minstrel is found wondering along the road, and asks to
 become a passenger. Uncovering her true nature requires a DC 30 Resolve check, which can be made
 once per day. (Spells expended in an effort to uncover information about her grant a bonus on
@@ -107,6 +119,14 @@ convince members of the caravan (not the PCs) to ignore basic maintenance, mistr
 and get into fights with each other over minor offenses. Each time she successfully causes such
 damage, the caravan may make an additional Resolve check to uncover her true nature. If uncovered,
 the nogitsune fights until reduced to half her normal hit points, then attempts to flee.
+
+**Ronin Marauders (CR 11):** Disgruntled former samurai cavalry, these ronin marauders (AC 25; hp
+145; Attack +19; Damage 7d12) have given up their honor, left their lords, and turned to banditry to
+make a living. They demand 4d6 cargo units as a toll for using a stretch of road, and attack if they
+do not receive their tribute. Once attacked, the ronin fight to the death, unless they are offered
+even greater tribute. If the caravan wishes to buy off the ronin after fighting has begun, the
+former samurai demand an additional 2d6 cargo units for every 10 hit points of damage they have
+taken.
 
 **Sources:** Pathfinder \#54: The Empty Throne
 
@@ -131,3 +151,11 @@ find 1d4+1 units of cargo among the hobgoblins' equipment and past plunder.
 If the company does escape, there is a 10% chance each day for the next 2 weeks that a random
 caravan encounter is another company of hobgoblins, called by the survivors of the first attack to
 attempt a second assault.
+
+**Imperial Dragon (DR 15):** An imperial dragon (AC 30; hp 220; Attack +24; Damage 5d8+50) lands in
+the center of the caravan, and demands to be told why the presence of foreigners is good for the
+lands it protects. If any character in the caravan makes a DC 30 Knowledge (arcane, history, local,
+or religion) check, she can explain the benefit of the caravan to the dragon's satisfaction.
+Otherwise, the dragon demands reparations for potential damage the caravan may cause (2,000 gp, or 1
+wagon, or 2 horses, or 10 cargo units), or insists the caravan takes a new route (costing 3d6 days
+of travel). Failure results in the dragon attacking for 2d4 rounds, after which time it flies away.
