@@ -16,7 +16,7 @@ category = "Technological Weapons"
 weight = "18 lbs."
 +++
 
-## Beam cannon (arc cannon)
+## Beam cannon (laser cannon)
 
 ::: statblock
 Cost: 40,000 gp (arc cannon, laser cannon, zero cannon), 58,000 gp (EMP cannon, sonic cannon)

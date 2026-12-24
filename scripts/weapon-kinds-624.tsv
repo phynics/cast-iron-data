@@ -1,0 +1,167 @@
+entry	kind	basis	note
+ref/eq-armorenh/throwing-shield	thrown	group	
+ref/eq-weapon/adamantine-dagger	thrown	group	
+ref/eq-weapon/air-repeater	firearm	misfire	
+ref/eq-weapon/aklys	thrown	group	
+ref/eq-weapon/amentum	thrown	group	
+ref/eq-weapon/atlatl	thrown	group	Loaded, but Strength applies to damage as for a thrown weapon.
+ref/eq-weapon/axe-musket	firearm	misfire	
+ref/eq-weapon/blowgun	projectile	text	The group is Thrown, but it is fired.
+ref/eq-weapon/blunderbuss	firearm	misfire	
+ref/eq-weapon/bolas	thrown	group	
+ref/eq-weapon/boomerang	thrown	group	
+ref/eq-weapon/brass-knife	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/breech-loader	firearm	misfire	
+ref/eq-weapon/buckler-gun	firearm	misfire	
+ref/eq-weapon/chain-hammer	thrown	group	
+ref/eq-weapon/chakram	thrown	group	
+ref/eq-weapon/club	thrown	group	
+ref/eq-weapon/coat-pistol	firearm	misfire	
+ref/eq-weapon/composite-longbow	composite-bow	name	
+ref/eq-weapon/composite-shortbow	composite-bow	name	
+ref/eq-weapon/crossbow-of-the-crab	crossbow	group	
+ref/eq-weapon/crystal-chakram	thrown	text	A throwing disc; the table prints no range.
+ref/eq-weapon/culverin	firearm	misfire	
+ref/eq-weapon/cylinder-rifle	firearm	misfire	
+ref/eq-weapon/dagger	thrown	group	
+ref/eq-weapon/dagger-pistol	firearm	misfire	
+ref/eq-weapon/dan-bong	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/dart	thrown	group	
+ref/eq-weapon/deer-horn-knife	thrown	group	
+ref/eq-weapon/dire-bolas	thrown	text	Ranged in the table, and thrown by its text.
+ref/eq-weapon/doru	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/double-barreled-musket	firearm	misfire	
+ref/eq-weapon/double-barreled-pistol	firearm	misfire	
+ref/eq-weapon/double-barreled-shotgun	firearm	misfire	
+ref/eq-weapon/double-crossbow	crossbow	group	
+ref/eq-weapon/double-hackbut	firearm	misfire	
+ref/eq-weapon/dragon-pistol	firearm	misfire	
+ref/eq-weapon/dragoon-musket	firearm	misfire	
+ref/eq-weapon/dragoon-pistol	firearm	misfire	
+ref/eq-weapon/dueling-dagger	thrown	group	
+ref/eq-weapon/dwarven-maulaxe	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/fire-lance	firearm	misfire	
+ref/eq-weapon/flask-thrower	thrown	group	
+ref/eq-weapon/gastraphetes	crossbow	text	An oversized crossbow.
+ref/eq-weapon/grappling-hook	thrown	text	Ranged in the table, and thrown by its text.
+ref/eq-weapon/halfling-double-sling	sling	text	
+ref/eq-weapon/halfling-sling-staff	sling	text	
+ref/eq-weapon/halfling-stitched-sling	none	none	A closed sling used as a flail: a melee attack, although the table lists it as ranged.
+ref/eq-weapon/hand-crossbow	crossbow	group	
+ref/eq-weapon/harpoon	thrown	group	
+ref/eq-weapon/heavy-crank-crossbow	crossbow	name	
+ref/eq-weapon/heavy-crossbow	crossbow	group	
+ref/eq-weapon/heavy-slavers-crossbow	crossbow	name	
+ref/eq-weapon/heavy-wrist-launcher	projectile	text	A spring launcher; only the proficiency is that of the hand crossbow.
+ref/eq-weapon/hornbow-orc	composite-bow	text	All hornbows are composite bows.
+ref/eq-weapon/horse-bow	composite-bow	text	It functions like a composite longbow.
+ref/eq-weapon/hunga-munga	thrown	group	
+ref/eq-weapon/hurlbat	thrown	text	Ranged in the table, and thrown by its text.
+ref/eq-weapon/iron-brush	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/javelin	thrown	group	
+ref/eq-weapon/jolting-dart	thrown	text	Ranged in the table, and thrown by its text.
+ref/eq-weapon/kestros	sling	text	A sling that launches darts; Strength applies to damage.
+ref/eq-weapon/knobkerrie	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/kunai	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/kyoketsu-shoge	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/lasso	thrown	group	
+ref/eq-weapon/launching-crossbow	crossbow	group	
+ref/eq-weapon/light-crank-crossbow	crossbow	name	
+ref/eq-weapon/light-crossbow	crossbow	group	
+ref/eq-weapon/light-hammer	thrown	group	
+ref/eq-weapon/light-slavers-crossbow	crossbow	name	
+ref/eq-weapon/longbow	bow	group	
+ref/eq-weapon/lungchuan-tamo	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/m1914-concussion-grenade	thrown	text	A grenade: thrown at a square.
+ref/eq-weapon/masterwork-silver-dagger	thrown	group	
+ref/eq-weapon/maxim-m1910-machine-gun	firearm	misfire	
+ref/eq-weapon/mosin-nagant-m1891-rifle	firearm	misfire	
+ref/eq-weapon/musket	firearm	misfire	
+ref/eq-weapon/net	thrown	group	
+ref/eq-weapon/paddle-foot-pistol	firearm	misfire	
+ref/eq-weapon/pelletbow-dwarven-heavy	crossbow	group	
+ref/eq-weapon/pelletbow-dwarven-light	crossbow	group	
+ref/eq-weapon/pepperbox	firearm	misfire	
+ref/eq-weapon/pepperbox-rifle	firearm	misfire	
+ref/eq-weapon/phaleros	thrown	text	Ranged in the table, and thrown by its text.
+ref/eq-weapon/pilum	thrown	group	
+ref/eq-weapon/pistol	firearm	misfire	
+ref/eq-weapon/poisoned-sand-tube	none	none	A 15-foot cone without an attack roll.
+ref/eq-weapon/ram-hammer-dwarven	thrown	group	
+ref/eq-weapon/reflex-bow	composite-bow	text	All reflex bows are composite bows.
+ref/eq-weapon/repeating-hand-crossbow	crossbow	group	
+ref/eq-weapon/repeating-heavy-crossbow	crossbow	group	
+ref/eq-weapon/repeating-light-crossbow	crossbow	group	
+ref/eq-weapon/revolver	firearm	misfire	
+ref/eq-weapon/rifle	firearm	misfire	
+ref/eq-weapon/rope-dart	thrown	group	
+ref/eq-weapon/shoanti-bolas	thrown	group	
+ref/eq-weapon/shortbow	bow	group	
+ref/eq-weapon/shortspear	thrown	group	
+ref/eq-weapon/shotgun	firearm	misfire	
+ref/eq-weapon/shrillshaft-javelin	thrown	group	
+ref/eq-weapon/shuriken	thrown	group	
+ref/eq-weapon/sibat	thrown	group	
+ref/eq-weapon/sling	sling	name	
+ref/eq-weapon/sling-glove	thrown	group	A basket at the wrist that throws stones; the text does not call it a sling.
+ref/eq-weapon/snag-net	thrown	group	
+ref/eq-weapon/spear	thrown	group	
+ref/eq-weapon/spear-sling	projectile	text	It shoots a spear as a projectile weapon; it has a strength rating like a composite longbow.
+ref/eq-weapon/sphinx-hammer-dwarven	thrown	group	
+ref/eq-weapon/spring-blade	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/starknife	thrown	group	
+ref/eq-weapon/stingchuck	thrown	text	Ranged in the table, and thrown by its text.
+ref/eq-weapon/stonebow	crossbow	text	Also named bullet crossbow.
+ref/eq-weapon/stormshaft-javelin	thrown	group	
+ref/eq-weapon/switchblade-knife	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/sword-cane-pistol	firearm	misfire	
+ref/eq-weapon/syringe-spear	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/thorn-bow	bow	text	It is treated as a shortbow.
+ref/eq-weapon/throwing-arrow-cord	thrown	text	Ranged in the table, and thrown by its text.
+ref/eq-weapon/throwing-axe	thrown	group	
+ref/eq-weapon/totem-spear	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/trident	thrown	group	
+ref/eq-weapon/tube-arrow-shooter	crossbow	group	
+ref/eq-weapon/underwater-heavy-crossbow	crossbow	group	
+ref/eq-weapon/underwater-light-crossbow	crossbow	group	
+ref/eq-weapon/wahaika	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/warhammer-musket	firearm	misfire	
+ref/eq-weapon/wooden-stake	thrown	range	A melee weapon with a range increment.
+ref/eq-weapon/wrist-launcher	projectile	text	A spring launcher; only the proficiency is that of the hand crossbow.
+ref/eq-weapon/wushu-dart	thrown	group	
+ref/tech-artifact/beam-cannon-gravity-cannon	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/arc-pistol	firearm	proficiency	
+ref/tech-weapon/arc-rifle	firearm	proficiency	
+ref/tech-weapon/atom-gun	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/autograpnel	firearm	proficiency	
+ref/tech-weapon/beam-cannon	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/beam-cannon-emp-cannon	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/beam-cannon-laser-cannon	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/beam-cannon-sonic-cannon	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/beam-cannon-zero-cannon	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/dart-gun	firearm	proficiency	
+ref/tech-weapon/death-ray	firearm	proficiency	
+ref/tech-weapon/emp-pistol	firearm	proficiency	
+ref/tech-weapon/emp-rifle	firearm	proficiency	
+ref/tech-weapon/flare-gun	firearm	proficiency	
+ref/tech-weapon/fleshnet-cannon	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/gravity-pistol	firearm	proficiency	
+ref/tech-weapon/gravity-rifle	firearm	proficiency	
+ref/tech-weapon/grenade-launcher	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/id-rifle	firearm	proficiency	
+ref/tech-weapon/inferno-pistol	firearm	proficiency	
+ref/tech-weapon/laser-pistol	firearm	proficiency	
+ref/tech-weapon/laser-rifle	firearm	proficiency	
+ref/tech-weapon/mind-burner	firearm	proficiency	
+ref/tech-weapon/mindrender	firearm	proficiency	
+ref/tech-weapon/nuclear-resonator	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/plasmathrower	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/rail-gun	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/rocket-launcher	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/sonic-pistol	firearm	proficiency	
+ref/tech-weapon/sonic-rifle	firearm	proficiency	
+ref/tech-weapon/stun-gun	firearm	proficiency	
+ref/tech-weapon/vortex-gun	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/x-laser	projectile	proficiency	Heavy weaponry: a proficiency of its own, not firearms.
+ref/tech-weapon/zero-pistol	firearm	proficiency	
+ref/tech-weapon/zero-rifle	firearm	proficiency	

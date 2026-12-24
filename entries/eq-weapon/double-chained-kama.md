@@ -35,5 +35,5 @@ Type: S
 Special: [double](ref/misc/double), [monk](ref/misc/monk), [reach](ref/misc/reach), [trip](ref/misc/trip)
 Category: Two-Handed
 Proficiency: Exotic
-Weapon Group: [Double](ref/ability/weapon-groups#sec-double)
+Weapon Group: [Double](ref/ability/weapon-groups#sec-double); [Flails](ref/ability/weapon-groups#sec-flails); [Monk](ref/ability/weapon-groups#sec-monk)
 :::
