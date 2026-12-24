@@ -44,5 +44,5 @@ hushing arrows, except they weigh 1/10 of a pound per bolt.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Heighten Spell](ref/feat/heighten-spell) (greater hushing arrow only), [silence](ref/spell/silence)
-Cost: 577 gp
+Cost: 527 gp
 :::

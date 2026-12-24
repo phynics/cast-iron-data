@@ -16,14 +16,14 @@ category = "Wondrous Items"
 price = "37,500 gp"
 weight = "5 lbs."
 slot = "chest"
-aura = "moderate transmtuation"
+aura = "moderate transmutation"
 caster_level = "9th"
 +++
 
 ## Coat of the Undercity
 
 ::: statblock
-Aura: moderate transmtuation
+Aura: moderate transmutation
 CL: 9th
 Slot: chest
 Price: 37,500 gp
