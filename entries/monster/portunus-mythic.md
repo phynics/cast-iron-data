@@ -80,7 +80,7 @@ Concentration: +20
 Constant: arcane sight
 At will: crushing despair, fog cloud^M^, good hope, hydraulic torrent^M^, water walk
 Per day: 3/day: control water (DC 21), dispel magic^M^, quickened rusting grasp, warp wood (DC 19)\
-1/day: control weather (as druid), vortex (DC 24)
+1/day: control weather^M^ (as druid), vortex (DC 24)
 :::
 
 ###### M {#footnote-m}

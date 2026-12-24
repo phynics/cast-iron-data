@@ -77,7 +77,7 @@ Caster level: 29
 Concentration: +40
 Constant: detect good, freedom of movement, true seeing, unholy aura (DC 29)
 At will: astral projection, blasphemy^M^ (DC 28), creeping doom (DC 28), desecrate^M^, contagion^M^ (DC 24), greater dispel magic, greater teleport, shapechange, telekinesis^M^ (DC 26), unhallow, unholy blight^M^ (DC 25)
-Per day: 3/day: quickened epidemic (DC 27), soul bind (DC 30), summon daemon\
+Per day: 3/day: quickened epidemic (DC 27), quickened plague storm (DC 27), soul bind (DC 30), summon daemon\
 1/day: cursed earth (DC 30), time stop^M^, wish^M^
 :::
 

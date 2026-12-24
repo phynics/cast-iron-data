@@ -77,10 +77,14 @@ title = "Spell-Like Abilities"
 Caster level: 26
 Concentration: +33
 Constant: air walk, greater magic fang
-At will: animate dead, control undead (DC 24), dimension door, dream, greater dispel magic, nightmare (DC 22), wall of thorns
-Per day: 3/day: control plants (DC 25), create greater undead, create undead, demand (DC 25), quickened feeblemind (DC 22)\
+At will: animate dead^M^, control undead (DC 24), dimension door^M^, dream^M^, greater dispel magic, nightmare^M^ (DC 22), wall of thorns^M^
+Per day: 3/day: control plants (DC 25), create greater undead, create undead, demand (DC 25), quickened feeblemind (DC 22), quickened wither limb (DC 23)\
 1/day: cursed earth, microcosm (DC 26), symbol of insanity (DC 25)
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ### Statistics
 

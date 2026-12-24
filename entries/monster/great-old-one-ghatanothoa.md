@@ -78,10 +78,14 @@ title = "Spell-Like Abilities"
 Caster level: 29
 Concentration: +39
 Constant: air walk, freedom of movement, true seeing
-At will: black tentacles, control weather, create undead (mummies only), dream, greater dispel magic, insanity (DC 27), nightmare (DC 25), project image (DC 27), sending
+At will: black tentacles^M^, control weather^M^, create undead (mummies only), dream^M^, greater dispel magic, insanity (DC 27), nightmare^M^ (DC 25), project image (DC 27), sending^M^
 Per day: 3/day: demand (DC 28), earthquake, quickened feeblemind (DC 25), vortex (DC 27), weird (DC 29)\
-1/day: imprisonment (DC 29), storm of vengeance (DC 29), symbol of insanity (DC 28), tsunami (DC 29)
+1/day: imprisonment (DC 29), storm of vengeance (DC 29), symbol of insanity (DC 28), tsunami^M^ (DC 29)
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ### Statistics
 

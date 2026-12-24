@@ -75,7 +75,7 @@ Caster level: 20
 Concentration: +25
 Constant: detect good, detect magic, see invisibility
 At will: detect thoughts (DC 17), fear (DC 19), gaseous form, greater dispel magic, invisibility (self only), magic circle against good
-Per day: 3/day: empowered cloudkill (DC 20), stinking cloud (DC 18)\
+Per day: 3/day: empowered cloudkill (DC 20), fog cloud, quickened ray of enfeeblement (DC 16), stinking cloud (DC 18)\
 1/day: blasphemy (DC 22), chaos hammer (DC 19), mass charm monster (DC 23), summon (level 6, 1d6 tarry demodands or 1d4 slimy demodands 60%)
 :::
 

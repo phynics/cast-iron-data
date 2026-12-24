@@ -80,7 +80,7 @@ Concentration: +35
 Constant: true seeing
 At will: align weapon (chaos only), animate dead, cause fear (DC 23), chaos hammer (DC 26), death knell, death ward, dispel law, magic circle against law, protection from law, slay living (DC 27)
 Per day: 3/day: animate objects, cloak of chaos (DC 30), create greater undead, create undead, destruction (DC 29), word of chaos (DC 29)\
-1/day: summon monster
+1/day: summon monster IX (chaotic creatures only), wail of the banshee (DC 31)
 :::
 
 ### Statistics

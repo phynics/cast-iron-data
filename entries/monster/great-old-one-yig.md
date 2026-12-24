@@ -79,7 +79,7 @@ Caster level: 27
 Concentration: +37
 Constant: air walk, freedom of movement, speak with animals (reptiles only)
 At will: awaken (snakes only), baleful polymorph^M^ (DC 25, into harmless snakes only), commune with nature, dimension door^M^, dream^M^, greater dispel magic, nightmare^M^ (DC 25), transport via plants
-Per day: 3/day: demand, quickened feeblemind (DC 25)\
+Per day: 3/day: demand, quickened feeblemind (DC 25), heal^M^, quickened poison (DC 24)\
 1/day: control weather^M^, symbol of persuasion (DC 26), true resurrection
 :::
 

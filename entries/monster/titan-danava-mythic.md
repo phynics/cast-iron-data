@@ -79,7 +79,7 @@ Caster level: 20
 Concentration: +32
 Constant: air walk, haste, mind blank, true seeing, water walk
 At will: bestow curse (DC 26), break enchantment, divination, greater dispel magic, sending
-Per day: 3/day: quickened chain lightning (DC 28), mass suggestion (DC 28)\
+Per day: 3/day: quickened chain lightning (DC 28), greater scrying (DC 29), harm (DC 28), quickened heal (DC 28), mass suggestion (DC 28)\
 1/day: greater planar ally, mass heal (DC 31), soul bind (DC 31), tsunami (DC 31)
 :::
 

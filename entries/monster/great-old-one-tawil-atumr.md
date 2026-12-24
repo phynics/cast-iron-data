@@ -78,7 +78,7 @@ Caster level: 30
 Concentration: +42
 Constant: cloak of chaos (DC 30), freedom of movement, tongues, true seeing
 At will: astral projection, dimensional lock^M^, dream^M^, greater dispel magic, interplanetary teleport, nightmare^M^, plane shift^M^ (DC 29), sending^M^, teleport object (DC 29)
-Per day: 3/day: demand (DC 30), quickened disintegrate^M^ (DC 28)\
+Per day: 3/day: demand (DC 30), quickened disintegrate^M^ (DC 28), quickened feeblemind (DC 27), quickened mislead^M^ (DC 28)\
 1/day: gate, microcosm (DC 31), summon (level 9, 2 ancient ones 100%), time stop^M^, wish^M^
 :::
 

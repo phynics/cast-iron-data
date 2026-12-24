@@ -77,10 +77,14 @@ title = "Spell-Like Abilities"
 Caster level: 29
 Concentration: +41
 Constant: air walk, freedom of movement, tongues, true seeing
-At will: astral projection, dimension door, dream, greater dispel magic, insanity (DC 29), nightmare (DC 27), sending
+At will: astral projection, dimension door^M^, dream^M^, greater dispel magic, insanity (DC 29), nightmare^M^ (DC 27), sending^M^
 Per day: 3/day: demand (DC 30), quickened feeblemind (DC 27), hungry pit (DC 27), power word stun\
-1/day: maze, weird (DC 31), wish
+1/day: maze, weird (DC 31), wish^M^
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ::: statblock
 title = "Spells Known"

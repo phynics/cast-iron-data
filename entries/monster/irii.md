@@ -76,7 +76,7 @@ Caster level: 19
 Concentration: +26
 Constant: freedom of movement, haste, tongues
 At will: greater teleport (self plus 50 lbs. of objects only)
-Per day: 3/day: disintegrate (DC 23), quickened dispel magic, persistent image (DC 22), quickened slow (DC 20)\
+Per day: 3/day: disintegrate (DC 23), quickened dispel magic, geas, mark of justice, mirage arcana (DC 22), quickened mirror image, persistent image (DC 22), quickened slow (DC 20)\
 1/day: divination, heal, temporal stasis (DC 25), time stop
 Per year: wish
 :::

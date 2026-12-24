@@ -81,8 +81,12 @@ Concentration: +35
 Constant: freedom of movement, true seeing
 At will: dimension door
 Per day: 3/day: antilife shell, break enchantment, contagion (DC 28), quickened cure serious wounds, dimension door\
-1/day: antimagic field, destruction (DC 32), regenerate
+1/day: antimagic field, destruction (DC 32), regenerate^M^
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ### Statistics
 

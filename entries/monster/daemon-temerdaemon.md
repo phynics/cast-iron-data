@@ -78,6 +78,7 @@ Spec Att: confusion
 title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +20
+Constant: air walk
 At will: bestow curse (DC 19), death knell (DC 17), gaseous form, passwall, stone shape, telekinesis (DC 20)
 Per day: 3/day: disintegrate (DC 21), greater dispel magic, illusory wall (DC 19), suggestion (DC 18)\
 1/day: summon (level 5, 1 temerdaemon 30%)

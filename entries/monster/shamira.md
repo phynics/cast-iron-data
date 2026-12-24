@@ -78,7 +78,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Constant: detect good, detect law, fire shield (warm shield only), freedom of movement, true seeing, unholy aura (DC 31)
 At will: charm monster (DC 27), desecrate, greater dispel magic, greater teleport, mass suggestion (DC 29), telekinesis (DC 28), unholy blight (DC 27)
-Per day: 3/day: empowered delayed blast fireball (DC 30), symbol of persuasion (DC 29)\
+Per day: 3/day: empowered delayed blast fireball (DC 30), quickened dominate person (DC 28), symbol of persuasion (DC 29)\
 1/day: meteor swarm (DC 32), nightmare (DC 28), summon demons, time stop
 :::
 

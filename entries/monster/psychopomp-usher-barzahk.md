@@ -74,10 +74,14 @@ title = "Spell-Like Abilities"
 Caster level: 33
 Concentration: +44
 Constant: detect chaos, detect evil, detect good, detect law, detect thoughts (DC 23), detect undead, freedom of movement, mage armor, true seeing
-At will: beguiling gift (DC 23), calm spirit (DC 23), dimension door, dimensional anchor, greater dispel magic, greater teleport, mage's magnificent mansion, major image (DC 24), mirage arcana (DC 26), mirror image
-Per day: 3/day: banishment (DC 28), empowered circle of death (DC 28)\
+At will: beguiling gift (DC 23), calm spirit (DC 23), dimension door^M^, dimensional anchor, greater dispel magic, greater teleport, mage's magnificent mansion, major image (DC 24), mirage arcana (DC 26), mirror image^M^
+Per day: 3/day: banishment (DC 28), empowered circle of death (DC 28), dimensional lock, interplanetary teleport (DC 30), quickened maze, empowered undeath to death (DC 28)\
 1/day: freedom, phase door
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ### Statistics
 

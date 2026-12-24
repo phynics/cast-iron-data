@@ -81,7 +81,7 @@ Caster level: 15
 Concentration: +21
 Constant: detect law
 At will: confusion (DC 20), greater dispel magic, greater teleport (self plus 50 lbs. of objects only), slow (DC 19)
-Per day: 3/day: baleful polymorph (DC 21), chaos hammer (DC 20), quickened displacement\
+Per day: 3/day: baleful polymorph (DC 21), chaos hammer (DC 20), quickened displacement, quickened mirror image\
 1/day: plane shift (DC 23), polymorph any object (DC 24)
 :::
 

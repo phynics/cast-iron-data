@@ -77,10 +77,14 @@ title = "Spell-Like Abilities"
 Caster level: 27
 Concentration: +35
 Constant: air walk
-At will: cloudkill (DC 23), dimension door, dream, greater dispel magic, hallucinatory terrain, nightmare (DC 23), plane shift, transmute rock to mud, wind walk
+At will: cloudkill^M^ (DC 23), dimension door^M^, dream^M^, greater dispel magic, hallucinatory terrain, nightmare^M^ (DC 23), plane shift^M^, transmute rock to mud, wind walk
 Per day: 3/day: demand, quickened feeblemind (DC 23), horrid wilting (DC 26)\
-1/day: control weather, symbol of insanity (DC 26), tsunami (DC 26)
+1/day: control weather^M^, symbol of insanity (DC 26), tsunami^M^ (DC 26)
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ### Statistics
 

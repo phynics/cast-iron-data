@@ -76,10 +76,14 @@ Spec Att: mythic power (10/day, surge +1d12), taphophobic dreams, volcanic tempe
 title = "Spell-Like Abilities"
 Caster level: 32
 Concentration: +41
-At will: dimension door, dream, greater dispel magic, insanity (DC 26), mindwipe (DC 23), nightmare (DC 24), synesthesia (DC 22), wall of fire, wall of stone
+At will: dimension door^M^, dream^M^, greater dispel magic, insanity (DC 26), mindwipe (DC 23), nightmare^M^ (DC 24), synesthesia (DC 22), wall of fire, wall of stone
 Per day: 3/day: demand (DC 27), earthquake (DC 27), quickened feeblemind (DC 24)\
 1/day: meteor swarm (DC 28), microcosm (DC 28), symbol of insanity (DC 27)
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ### Statistics
 

@@ -77,7 +77,7 @@ title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +20
 At will: detect thoughts (DC 19)
-Per day: 3/day: crushing despair (DC 21), quickened murderous command (DC 18), quickened oppressive boredom (DC 19)\
+Per day: 3/day: crushing despair (DC 21), quickened murderous command (DC 18), quickened oppressive boredom (DC 19), quickened paranoia (DC 19)\
 1/day: envious urge (DC 23), malicious spite (DC 21), song of discord (DC 22)
 :::
 

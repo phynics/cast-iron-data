@@ -75,7 +75,7 @@ Caster level: 25
 Concentration: +34
 Constant: cloak of chaos (DC 27), detect good, detect law, freedom of movement, tongues, true seeing
 At will: charm monster (DC 23), desecrate^M^, greater command (DC 25), greater dispel magic, greater object possession (DC 26), greater teleport
-Per day: 3/day: dominate monster (DC 28), greater possession (DC 27), quickened mass suggestion (DC 25), whirlwind^M^ (DC 27)\
+Per day: 3/day: dominate monster (DC 28), greater possession (DC 27), quickened mass suggestion (DC 25), quickened mind fog (DC 24), whirlwind^M^ (DC 27)\
 1/day: summon qlippoth, wish^M^
 :::
 

@@ -76,7 +76,7 @@ Caster level: 17
 Concentration: +21
 Constant: detect good, detect magic, see invisibility
 At will: dimensional anchor, fear (DC 18), protection from good, seek thoughts (DC 17)
-Per day: 3/day: quickened excruciating deformation (DC 17)\
+Per day: 3/day: quickened excruciating deformation (DC 17), greater dispel magic, quickened pain strike (DC 17)\
 1/day: mass pain strike (DC 19), summon (level 6, 1d4 tarry demodands or 1d2 stringy demodands 55%), waves of exhaustion
 :::
 

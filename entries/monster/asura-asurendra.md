@@ -76,7 +76,7 @@ Caster level: 20
 Concentration: +30
 Constant: dimensional lock (enemies only), freedom of movement, tongues, true seeing
 At will: death knell (DC 22), greater dispel magic, greater scrying, greater teleport (self plus 50 lbs. of objects only)
-Per day: 3/day: quickened baleful polymorph (DC 25), blasphemy (DC 27), quickened death knell (DC 22), deeper darkness, demand (DC 28)\
+Per day: 3/day: quickened baleful polymorph (DC 25), quickened blade barrier (DC 26), blasphemy (DC 27), quickened death knell (DC 22), deeper darkness, demand (DC 28)\
 1/day: power word stun, summon (level 9, any 1 CR 19 or lower [asura](ref/family/asura) 100%), time stop
 :::
 

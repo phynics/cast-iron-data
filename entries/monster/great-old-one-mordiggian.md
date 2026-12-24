@@ -78,10 +78,14 @@ title = "Spell-Like Abilities"
 Caster level: 30
 Concentration: +43
 Constant: speak with dead (DC 26), true seeing
-At will: astral projection, create undead, death knell (DC 25), deeper darkness, dream, greater dispel magic, greater teleport, nightmare (DC 28), sending
-Per day: 3/day: demand (DC 31), quickened deeper darkness, energy drain (DC 32), quickened feeblemind (DC 28)\
-1/day: destruction (DC 30), power word kill, symbol of death (DC 31), symbol of insanity (DC 31), true resurrection
+At will: astral projection, create undead, death knell^M^ (DC 25), deeper darkness, dream^M^, greater dispel magic, greater teleport, nightmare^M^ (DC 28), sending^M^
+Per day: 3/day: demand (DC 31), quickened deeper darkness, energy drain (DC 32), quickened feeblemind (DC 28), quickened slay living (DC 30)\
+1/day: destruction (DC 30), power word kill^M^, symbol of death (DC 31), symbol of insanity (DC 31), true resurrection
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ### Statistics
 
