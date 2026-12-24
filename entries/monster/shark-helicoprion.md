@@ -81,7 +81,7 @@ Skills: Perception +12, Swim +15
 
 ::: statblock
 Environment: temperate oceans
-Organization: solitary, pair, school (3-6), or pack (7-13)
+Organization: solitary, pair, school (3-5)
 Treasure: None
 :::
 
