@@ -44,3 +44,9 @@ Construction Requirements\: Lesser enlarge metamagic rod: 1,500 gp
 The wielder can cast up to three spells per day that are enlarged as though using the Enlarge Spell
 feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Enlarge Spell](ref/feat/enlarge-spell)
+:::

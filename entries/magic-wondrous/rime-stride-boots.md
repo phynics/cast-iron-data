@@ -14,7 +14,7 @@ page = "27"
 kind = "item"
 category = "Wondrous Items"
 price = "27,000 gp"
-weight = "-"
+weight = "1 lb."
 slot = "feet"
 aura = "moderate conjuration"
 caster_level = "10th"
@@ -25,7 +25,7 @@ Aura: moderate conjuration
 CL: 10th
 Slot: feet
 Price: 27,000 gp
-Weight: -
+Weight: 1 lb.
 :::
 
 These fur-lined boots grant the wearer the ability to glide easily across icy surfaces. While doing

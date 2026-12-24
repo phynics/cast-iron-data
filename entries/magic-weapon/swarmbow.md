@@ -15,7 +15,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "11,275 gp"
 weight = "2 lbs."
-slot = "none"
+slot = "weapon"
 aura = "moderate conjuration"
 caster_level = "6th"
 +++
@@ -23,7 +23,7 @@ caster_level = "6th"
 ::: statblock
 Aura: moderate conjuration
 CL: 6th
-Slot: none
+Slot: weapon
 Price: 11,275 gp
 Weight: 2 lbs.
 :::

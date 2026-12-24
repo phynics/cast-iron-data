@@ -15,7 +15,7 @@ kind = "item"
 category = "Artifacts"
 price = "-"
 weight = "80 lbs."
-slot = "none"
+slot = "armor"
 aura = "overwhelming necromancy"
 caster_level = "22nd"
 +++
@@ -23,7 +23,7 @@ caster_level = "22nd"
 ::: statblock
 Aura: overwhelming necromancy
 CL: 22nd
-Slot: none
+Slot: armor
 Price: -
 Weight: 80 lbs.
 :::

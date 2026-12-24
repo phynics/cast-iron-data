@@ -38,5 +38,5 @@ fear by 1.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [remove fear](ref/spell/remove-fear)
-Cost: 3,000 gp
+Cost: 2,500 gp
 :::

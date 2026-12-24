@@ -12,6 +12,10 @@ provenance = [
 kind = "item"
 category = "Other Magic Items"
 price = "Varies"
+weight = "-"
+slot = "none"
+aura = "strong conjuration"
+caster_level = "17th"
 attributes = [
   { label = "Construction Requirements: Lesser", value = "150 gp" },
   { label = "Construction Requirements", value = "Cost Varies" },
@@ -21,19 +25,19 @@ attributes = [
 +++
 
 ::: statblock
+Aura: strong conjuration
+CL: 17th
+Slot: none
 Price: Varies
+Weight: -
 Construction Requirements\: Lesser: 150 gp
 Construction Requirements: Cost Varies
-Construction Requirements\: Greater: 1,250 gp Craft Wondrous Item, Mythic Crafter, Augment Summoning, heroism
+Construction Requirements\: Greater: 1,250 gp
 Construction Requirements\: Normal: 500 gp
 :::
 
-; **CL 17th; ****Weight** —; **Aura** strong conjuration
-
-## Lesser {#lesser}
-
 ::: paragraph statline
-300 gp; **Normal** 1,000 gp ; Greater 2,500 gp; **Slot** none
+**Price** 300 gp (lesser), 1,000 gp (normal), 2,500 gp (greater)
 :::
 
 ::: paragraph statline
@@ -43,4 +47,10 @@ creatures summoned the advanced simple template. If the caster also expends one 
 the summoned creatures gain DR 5/epic, or DR 10/epic if they have at least 11 HD. Lesser root
 affects conjuration (summoning) spells up to 3rd level, normal root conjuration (summoning) spells
 up to 6th level, and greater root any conjuration (summoning) spell.
+:::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Mythic Crafter](ref/feat/mythic-crafter), [Augment Summoning](ref/feat/augment-summoning), [heroism](ref/spell/heroism)
 :::

@@ -38,5 +38,5 @@ hour in place of summoning the barbarians. The sleipnir willingly serves as a mo
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [deathwatch](ref/spell/deathwatch), [summon monster VIII](ref/spell/summon-monster-8)
-Cost: 22,500 gp
+Cost: 27,500 gp
 :::

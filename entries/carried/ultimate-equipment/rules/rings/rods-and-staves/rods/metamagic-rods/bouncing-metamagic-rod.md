@@ -44,3 +44,9 @@ Bouncing Metamagic Rod\: Greater bouncing metamagic rod: 24,500 gp
 The wielder can cast up to three spells per day that bounce as though using the Bouncing Spell feat
 .
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Bouncing Spell](ref/feat/bouncing-spell)
+:::

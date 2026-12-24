@@ -17,12 +17,12 @@ category = "Staves"
 price = "12,150 gp"
 weight = "4 lbs."
 slot = "none"
-aura = "moderate conjuration and evocation"
+aura = "moderate conjuration and transmutation"
 caster_level = "8th"
 +++
 
 ::: statblock
-Aura: moderate conjuration and evocation
+Aura: moderate conjuration and transmutation
 CL: 8th
 Slot: none
 Price: 12,150 gp

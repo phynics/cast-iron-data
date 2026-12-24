@@ -15,7 +15,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "12,305 gp"
 weight = "3 lbs."
-slot = "none"
+slot = "weapon"
 aura = "moderate divination"
 caster_level = "6th"
 +++
@@ -23,7 +23,7 @@ caster_level = "6th"
 ::: statblock
 Aura: moderate divination
 CL: 6th
-Slot: none
+Slot: weapon
 Price: 12,305 gp
 Weight: 3 lbs.
 :::

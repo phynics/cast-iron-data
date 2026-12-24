@@ -15,6 +15,7 @@ page = "17"
 kind = "item"
 category = "Rings"
 price = "14,600 gp"
+weight = "-"
 slot = "ring"
 aura = "n/a"
 caster_level = "9th"
@@ -25,6 +26,7 @@ Aura: n/a
 CL: 9th
 Slot: ring
 Price: 14,600 gp
+Weight: -
 :::
 
 This relatively plain brass [ring of mind shielding](ref/magic-ring/ring-of-mind-shielding) can read

@@ -13,8 +13,8 @@ page = "165"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "2,000 gp (Type I), 4,000 gp (Type II), 7,500 gp (Type III), 15,000 gp (Type IV)"
-weight = "varies"
+price = "7,500 gp"
+weight = "25 lbs."
 slot = "none"
 aura = "faint conjuration"
 caster_level = "5th"
@@ -26,8 +26,8 @@ caster_level = "5th"
 Aura: faint conjuration
 CL: 5th
 Slot: none
-Price: 2,000 gp (Type I), 4,000 gp (Type II), 7,500 gp (Type III), 15,000 gp (Type IV)
-Weight: varies
+Price: 7,500 gp
+Weight: 25 lbs.
 :::
 
 This item appears to be an unremarkable mesh bag with many small openings, but it is stuffed to
@@ -46,5 +46,5 @@ shown in the table below.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [create food and water](ref/spell/create-food-and-water)
-Cost: 1,000 gp (Type I), 2,000 gp (Type II), 3,750 gp (Type III), 7,500 gp (Type IV)
+Cost: 3,750 gp
 :::

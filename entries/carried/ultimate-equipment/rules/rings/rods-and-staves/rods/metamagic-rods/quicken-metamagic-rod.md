@@ -44,3 +44,9 @@ Quicken Metamagic Rod\: Quicken metamagic rod: 75,500 gp
 The wielder can cast up to three spells per day that are quickened as though using the Quicken Spell
 feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Quicken Spell](ref/feat/quicken-spell)
+:::

@@ -15,7 +15,8 @@ page = "359"
 kind = "item"
 category = "Rings"
 price = "116,500 gp"
-slot = "none"
+weight = "-"
+slot = "ring"
 aura = "moderate abjuration"
 caster_level = "9th"
 +++
@@ -23,8 +24,9 @@ caster_level = "9th"
 ::: statblock
 Aura: moderate abjuration
 CL: 9th
-Slot: none
+Slot: ring
 Price: 116,500 gp
+Weight: -
 :::
 
 These [rings of protection +3](ref/magic-ring/ring-of-protection-3) are extremely varied in form.

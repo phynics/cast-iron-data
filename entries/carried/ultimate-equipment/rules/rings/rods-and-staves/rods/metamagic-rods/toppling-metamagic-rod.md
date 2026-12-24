@@ -44,3 +44,9 @@ Toppling Metamagic Rod\: Lesser toppling metamagic rod: 3,000 gp
 The wielder can cast up to three spells with the force descriptor per day that are affected as
 though the spells were augmented with the Toppling Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Toppling Spell](ref/feat/toppling-spell)
+:::

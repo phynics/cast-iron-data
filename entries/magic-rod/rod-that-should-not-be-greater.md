@@ -14,20 +14,20 @@ page = "359"
 [fields]
 kind = "item"
 category = "Rods"
-price = "12,000 gp"
+price = "40,000 gp"
 weight = "8 lbs."
 slot = "none"
-aura = "moderate abjuration"
-caster_level = "9th"
+aura = "strong abjuration"
+caster_level = "16th"
 +++
 
-## Rod That Should Not Be (Lesser)
+## Rod That Should Not Be (Greater)
 
 ::: statblock
-Aura: moderate abjuration
-CL: 9th
+Aura: strong abjuration
+CL: 16th
 Slot: none
-Price: 12,000 gp
+Price: 40,000 gp
 Weight: 8 lbs.
 :::
 
@@ -52,17 +52,17 @@ mind-affecting fear effect. The greater rods have a
 
 ::: statblock
 Requirements: [summon monster III](ref/spell/summon-monster-3) (Lesser), [summon monster V](ref/spell/summon-monster-5) (Greater)
-Cost: 6,000 gp (Lesser), 20,000 gp (Greater)
+Cost: 20,000 gp
 :::
 
 ### Statistics
 
 ::: statblock
-Alignment: chaotic evil
-Ego: 3
-Senses: 30 ft.
-Int: 5
+Alignment: chaotic neutral
+Ego: 6
+Senses: 120 ft., darkvision
+Int: 10
 Wis: 10
 Cha: 8
-Communication: none (none)
+Communication: telepathy (Aklo)
 :::

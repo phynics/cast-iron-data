@@ -14,7 +14,7 @@ page = "60"
 kind = "item"
 category = "Wondrous Items"
 price = "20,000 gp"
-weight = "-"
+weight = "2 lbs."
 slot = "feet"
 aura = "moderate transmutation"
 caster_level = "10th"
@@ -25,7 +25,7 @@ Aura: moderate transmutation
 CL: 10th
 Slot: feet
 Price: 20,000 gp
-Weight: -
+Weight: 2 lbs.
 :::
 
 Crafted of stout, wax-treated leather and wrapped with warm fur reminiscent of a

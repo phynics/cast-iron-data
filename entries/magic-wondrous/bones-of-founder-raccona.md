@@ -14,7 +14,7 @@ page = "54"
 kind = "item"
 category = "Wondrous Items"
 price = "2,250 gp"
-weight = "0 to 1 lb. (entire set weighs 8 lbs.)"
+weight = "0 to 1 lb. each (entire set weighs 8 lbs.)"
 slot = "none"
 aura = "faint enchantment"
 caster_level = "4th"
@@ -25,7 +25,7 @@ Aura: faint enchantment
 CL: 4th
 Slot: none
 Price: 2,250 gp
-Weight: 0 to 1 lb. (entire set weighs 8 lbs.)
+Weight: 0 to 1 lb. each (entire set weighs 8 lbs.)
 :::
 
 The bones of Founder Raccona are small, blackened bone fragments, most no more than an inch long,

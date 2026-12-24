@@ -13,7 +13,7 @@ page = "143"
 [fields]
 kind = "item"
 category = "Magic Weapons"
-price = "19,500 gp"
+price = "38,000 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "strong transmutation"
@@ -24,7 +24,7 @@ caster_level = "15th"
 Aura: strong transmutation
 CL: 15th
 Slot: none
-Price: 19,500 gp
+Price: 38,000 gp
 Weight: 5 lbs.
 :::
 

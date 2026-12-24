@@ -13,19 +13,19 @@ page = "221"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "4,000 gp (normal), 20,000 gp (greater)"
-weight = "1/2 lb. (normal), 4 lbs. (greater)"
+price = "4,000 gp"
+weight = "1/2 lb."
 slot = "none"
-aura = "faint (normal) or moderate (greater) divination"
-caster_level = "3rd (normal), 11th (greater)"
+aura = "faint divination"
+caster_level = "3rd"
 +++
 
 ::: statblock
-Aura: faint (normal) or moderate (greater) divination
-CL: 3rd (normal), 11th (greater)
+Aura: faint divination
+CL: 3rd
 Slot: none
-Price: 4,000 gp (normal), 20,000 gp (greater)
-Weight: 1/2 lb. (normal), 4 lbs. (greater)
+Price: 4,000 gp
+Weight: 1/2 lb.
 :::
 
 This sketchbook has up to 100 pages full of scribbled notes and hasty sketches about monsters. When
@@ -36,7 +36,7 @@ The user must spend 10 minutes researching a particular type of monster to get a
 almanac. If the user is trained in the appropriate [Knowledge](ref/skill/knowledge-all) skill to
 identify a monster, he gets a +2 circumstance bonus on his check. He can attempt a Knowledge check
 to identify a creature despite being untrained in the appropriate skill (but without the +2 bonus)
-as long as thecheck's DC is no higher than 15.
+as long as the check's DC is no higher than 15.
 
 ## Greater Monster Almanac
 
@@ -59,5 +59,5 @@ trained in the relevant Knowledge skill.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [augury](ref/spell/augury) (normal only), [silent image](ref/spell/silent-image) (normal only), [legend lore](ref/spell/legend-lore) (greater only), [major image](ref/spell/major-image) (greater only)
-Cost: 2,000 gp (normal), 10,000 gp (greater)
+Cost: 2,000 gp
 :::

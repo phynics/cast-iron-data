@@ -77,15 +77,3 @@ resisting amputation for 1 hour.
 Requirements: [hand of glory](ref/magic-wondrous/hand-of-glory), [hand of the mage](ref/magic-wondrous/hand-of-the-mage), [hand of stone](ref/magic-wondrous/hand-of-stone)
 Cost: -
 :::
-
-### Statistics
-
-::: statblock
-Alignment: chaotic evil (assumed; consult your GM)
-Ego: 5 (see above)
-Senses: 30 ft. (assumed; consult your GM)
-Int: 8
-Wis: 12
-Cha: 10
-Communication: empathy (see above)
-:::

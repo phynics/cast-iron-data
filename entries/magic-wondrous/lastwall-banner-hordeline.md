@@ -13,20 +13,20 @@ page = "61"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "7,500 gp (Hordeline), 15,000 gp (Harchist), 125,000 gp (Sunwall)"
+price = "7,500 gp"
 weight = "3 lbs."
 slot = "none"
-aura = "moderate varies"
+aura = "moderate abjuration"
 caster_level = "10th"
 +++
 
 ## Lastwall Banner
 
 ::: statblock
-Aura: moderate varies
+Aura: moderate abjuration
 CL: 10th
 Slot: none
-Price: 7,500 gp (Hordeline), 15,000 gp (Harchist), 125,000 gp (Sunwall)
+Price: 7,500 gp
 Weight: 3 lbs.
 :::
 
@@ -59,5 +59,5 @@ reclaimed and replanted by allies of the owner.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [blessing of fervor](ref/spell/blessing-of-fervor) (Sunwall) or [remove fear](ref/spell/remove-fear) (Harchist and Hordeline)
-Cost: 3,750 gp (Hordeline), 7,500 gp (Harchist), 62,500 gp (Sunwall)
+Cost: 3,750 gp
 :::

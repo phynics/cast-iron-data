@@ -14,6 +14,8 @@ page = "15"
 kind = "item"
 category = "Necrografts"
 price = "12,000 gp"
+weight = "10 lbs."
+slot = "none"
 aura = "strong necromancy and transmutation"
 caster_level = "13th"
 +++
@@ -21,9 +23,9 @@ caster_level = "13th"
 ::: statblock
 Aura: strong necromancy and transmutation
 CL: 13th
-Slot:
+Slot: none
 Price: 12,000 gp
-Weight: —
+Weight: 10 lbs.
 :::
 
 An arm of undead flesh allows its host to lift up to 1-1/2 times his
@@ -34,7 +36,7 @@ once had) that deals 1d4 points of bludgeoning damage (1d3 for Small creatures) 
 attack. If a host attacks with only slam attacks in a round, the slams are instead considered
 primary attacks. A necrograft arm is clumsy, imposing a cumulative -2 circumstance penalty on all
 Craft, Disable Device, and Sleight of Hand checks per limb replaced, as well as on relevant
-[Perform](ref/skill/perform-any) checks (such as for string and wind).
+[Perform](ref/skill/perform-any) checks (such as for stringed instruments and wind instruments).
 
 ### Construction
 

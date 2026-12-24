@@ -44,3 +44,9 @@ Maximize Metamagic Rod\: Maximize metamagic rod: 54,000 gp
 The wielder can cast up to three spells per day that are maximized as though using the Maximize
 Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Maximize Spell](ref/feat/maximize-spell)
+:::

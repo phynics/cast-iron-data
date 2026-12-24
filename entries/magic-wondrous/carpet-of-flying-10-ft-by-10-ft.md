@@ -16,8 +16,8 @@ page = "505"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "20,000 gp (5-ft.-by-5-ft.), 35,000 gp (5-ft.-by-10-ft.), 60,000 gp (10-ft.-by-10-ft.)"
-weight = "varies"
+price = "60,000 gp"
+weight = "15 lbs."
 slot = "none"
 aura = "moderate transmutation"
 caster_level = "10th"
@@ -29,8 +29,8 @@ caster_level = "10th"
 Aura: moderate transmutation
 CL: 10th
 Slot: none
-Price: 20,000 gp (5-ft.-by-5-ft.), 35,000 gp (5-ft.-by-10-ft.), 60,000 gp (10-ft.-by-10-ft.)
-Weight: varies
+Price: 60,000 gp
+Weight: 15 lbs.
 :::
 
 This rug is able to fly through the air as if affected by an
@@ -54,5 +54,5 @@ other Fly checks.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [overland flight](ref/spell/overland-flight)
-Cost: 10,000 gp (5-ft.-by-5-ft.), 17,500 gp (5-ft.-by-10-ft.), 30,000 gp (10-ft.-by-10-ft.)
+Cost: 30,000 gp
 :::

@@ -44,3 +44,9 @@ Selective Metamagic Rod\: Greater selective metamagic rod: 24,500 gp
 The wielder can cast up to three spells per day as though using the Selective Spell feat. For each
 spell, he can select up to four creatures of his choice within the area that are unaffected.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Selective Spell](ref/feat/selective-spell)
+:::

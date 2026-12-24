@@ -19,20 +19,20 @@ page = "31"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "125,000 gp"
+price = "36,000 gp"
 weight = "3 lbs."
 slot = "head"
-aura = "strong varied"
-caster_level = "13th"
+aura = "moderate varied"
+caster_level = "5th"
 +++
 
 ## Helm of Brilliance
 
 ::: statblock
-Aura: strong varied
-CL: 13th
+Aura: moderate varied
+CL: 5th
 Slot: head
-Price: 125,000 gp
+Price: 36,000 gp
 Weight: 3 lbs.
 :::
 

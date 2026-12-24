@@ -16,18 +16,18 @@ page = "519"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "20,000 gp (normal), 70,000 gp (greater)"
+price = "20,000 gp"
 weight = "1 lb."
 slot = "none"
-aura = "moderate (normal) or strong (greater) evocation"
-caster_level = "7th (normal), 16th (greater)"
+aura = "moderate evocation"
+caster_level = "7th"
 +++
 
 ::: statblock
-Aura: moderate (normal) or strong (greater) evocation
-CL: 7th (normal), 16th (greater)
+Aura: moderate evocation
+CL: 7th
 Slot: none
-Price: 20,000 gp (normal), 70,000 gp (greater)
+Price: 20,000 gp
 Weight: 1 lb.
 :::
 
@@ -52,5 +52,5 @@ blasting also has a 20% cumulative chance of exploding for each usage beyond the
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [shout](ref/spell/shout) (normal only), [greater shout](ref/spell/shout-greater) (greater only)
-Cost: 10,000 gp (normal), 35,000 gp (greater)
+Cost: 10,000 gp
 :::

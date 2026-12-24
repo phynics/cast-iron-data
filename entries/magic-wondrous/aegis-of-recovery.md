@@ -16,18 +16,18 @@ page = "5"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "1,500 gp (normal), 3,750 gp (greater)"
+price = "1,500 gp"
 weight = "-"
 slot = "neck"
-aura = "faint (normal) or moderate (greater) abjuration and conjuration"
-caster_level = "3rd (normal), 9th (greater)"
+aura = "faint abjuration and conjuration"
+caster_level = "3rd"
 +++
 
 ::: statblock
-Aura: faint (normal) or moderate (greater) abjuration and conjuration
-CL: 3rd (normal), 9th (greater)
+Aura: faint abjuration and conjuration
+CL: 3rd
 Slot: neck
-Price: 1,500 gp (normal), 3,750 gp (greater)
+Price: 1,500 gp
 Weight: -
 :::
 
@@ -49,6 +49,6 @@ and then crumbles to dust.
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [barkskin](ref/spell/barkskin), [cure moderate wounds](ref/spell/cure-moderate-wounds) (normal) or [breath of life](ref/spell/breath-of-life) (greater)
-Cost: 750 gp (normal), 1,875 gp (greater)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [barkskin](ref/spell/barkskin), [cure moderate wounds](ref/spell/cure-moderate-wounds)
+Cost: 750 gp
 :::

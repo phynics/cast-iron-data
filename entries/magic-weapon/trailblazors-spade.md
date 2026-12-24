@@ -1,7 +1,7 @@
 +++
 id = "ref/magic-weapon/trailblazors-spade"
 kind = "item"
-title = "Trailblazor's Spade"
+title = "Trailblazer's Spade"
 source_ids = ["magical-marketplace"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "trailblazors_spade", path = "json/magic_weapon.json" },

@@ -14,7 +14,7 @@ page = "27"
 kind = "item"
 category = "Wondrous Items"
 price = "16,200 gp"
-weight = "-"
+weight = "1 lb."
 slot = "chest"
 aura = "faint conjuration"
 caster_level = "3rd"
@@ -25,7 +25,7 @@ Aura: faint conjuration
 CL: 3rd
 Slot: chest
 Price: 16,200 gp
-Weight: -
+Weight: 1 lb.
 :::
 
 This dark-gray tunic allows a character to make a single jump of up to 40 feet per day, or four

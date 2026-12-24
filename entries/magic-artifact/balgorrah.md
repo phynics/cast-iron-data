@@ -42,6 +42,18 @@ and can cast [fear](ref/spell/fear) once per day. The kukri's special purpose is
 of [Norgorber](ref/faith/norgorber), and when wielded by a devout worshiper of Norgorber, it grants
 a +2 luck bonus on attacks, saves, and checks.
 
+### Statistics
+
+::: statblock
+Alignment: neutral evil
+Ego: 26
+Senses: 30 ft. (normal)
+Int: 14
+Wis: 18
+Cha: 16
+Communication: speech and telepathy (Abyssal, Common, Infernal)
+:::
+
 ### Destruction
 
 Balgorrah must be used to slay a 15th- or higher-level cleric of Norgorber, at which point it

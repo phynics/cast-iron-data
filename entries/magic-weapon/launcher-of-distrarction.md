@@ -1,7 +1,7 @@
 +++
 id = "ref/magic-weapon/launcher-of-distrarction"
 kind = "item"
-title = "Launcher of Distrarction"
+title = "Launcher of Distraction"
 source_ids = ["ultimate-intrigue"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "launcher_of_distrarction", path = "json/magic_weapon.json" },

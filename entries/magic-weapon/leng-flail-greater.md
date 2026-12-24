@@ -13,20 +13,20 @@ page = "25"
 [fields]
 kind = "item"
 category = "Magic Weapons"
-price = "lesser (8,315 gp), greater (50,315 gp)"
+price = "50,315 gp"
 weight = "10 lbs."
 slot = "none"
-aura = "moderate transmutation (lesser) or moderate transmutation and enchantment (greater)"
+aura = "moderate transmutation and enchantment"
 caster_level = "6th"
 +++
 
 ## Leng Flail
 
 ::: statblock
-Aura: moderate transmutation (lesser) or moderate transmutation and enchantment (greater)
+Aura: moderate transmutation and enchantment
 CL: 6th
 Slot: none
-Price: lesser (8,315 gp), greater (50,315 gp)
+Price: 50,315 gp
 Weight: 10 lbs.
 :::
 
@@ -47,5 +47,5 @@ a mind-affecting effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor); [spider climb](ref/spell/spider-climb) (lesser) or [confusion](ref/spell/confusion), [magic stone](ref/spell/magic-stone), _[spider climb](ref/spell/spider-climb)_ (greater)
-Cost: 4,315 gp (lesser), 25,315 gp (greater)
+Cost: 25,315 gp
 :::

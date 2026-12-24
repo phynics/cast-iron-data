@@ -16,12 +16,12 @@ category = "Altars"
 price = "8,000 gp"
 weight = "150 lbs."
 slot = "none"
-aura = "moderate abjuration and transmutation"
+aura = "moderate abjuration and transmutation [good]"
 caster_level = "10th"
 +++
 
 ::: statblock
-Aura: moderate abjuration and transmutation
+Aura: moderate abjuration and transmutation \[good\]
 CL: 10th
 Slot: none
 Price: 8,000 gp

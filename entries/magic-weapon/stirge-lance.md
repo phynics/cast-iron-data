@@ -1,7 +1,7 @@
 +++
 id = "ref/magic-weapon/stirge-lance"
 kind = "item"
-title = "Stirge Lance"
+title = "Stirge Lancet"
 source_ids = ["spymasters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stirge_lance", path = "json/magic_weapon.json" },

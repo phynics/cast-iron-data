@@ -17,11 +17,12 @@ price = "12,312 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "moderate conjuration and evocation"
+caster_level = "10th"
 +++
 
 ::: statblock
 Aura: moderate conjuration and evocation
-CL:
+CL: 10th
 Slot: none
 Price: 12,312 gp
 Weight: 5 lbs.

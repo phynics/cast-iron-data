@@ -44,3 +44,9 @@ Construction Requirements\: Greater merciful metamagic rod: 6,125 gp
 The wielder can cast up to three spells per day that deal nonlethal damage as though using the
 Merciful Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Merciful Spell](ref/feat/merciful-spell)
+:::

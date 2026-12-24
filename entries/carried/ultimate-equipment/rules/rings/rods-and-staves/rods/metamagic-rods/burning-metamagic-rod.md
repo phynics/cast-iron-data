@@ -44,3 +44,9 @@ Burning Metamagic Rod\: Burning metamagic rod: 32,500 gp
 The wielder can cast up to three spells per day that deal extra acid or fire damage as though using
 the Burning Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Burning Spell](ref/feat/burning-spell)
+:::

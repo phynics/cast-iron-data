@@ -44,3 +44,9 @@ Thanatopic Metamagic Rod\: Greater thanatopic metamagic rod: 73,000 gp
 The wielder can cast up to three spells per day that are affected as though using the Thanatopic
 Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Thanatopic Spell](ref/feat/thanatopic-spell)
+:::

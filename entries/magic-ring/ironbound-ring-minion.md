@@ -14,7 +14,7 @@ page = "36"
 [fields]
 kind = "item"
 category = "Rings"
-price = "500 gp (Minion), 8,000 gp (Master)"
+price = "500 gp"
 weight = "-"
 slot = "ring"
 aura = "faint abjuration and enchantment"
@@ -27,7 +27,7 @@ caster_level = "5th"
 Aura: faint abjuration and enchantment
 CL: 5th
 Slot: ring
-Price: 500 gp (Minion), 8,000 gp (Master)
+Price: 500 gp
 Weight: -
 :::
 
@@ -44,5 +44,5 @@ such as [dominate person](ref/spell/dominate-person) and _[suggestion](ref/spell
 
 ::: statblock
 Requirements: [Forge Ring](ref/feat/forge-ring), [resistance](ref/spell/resistance), [suggestion](ref/spell/suggestion)
-Cost: 4,000 gp
+Cost: 250 gp
 :::

@@ -40,6 +40,6 @@ hit; these modified blades are called [talonstrike swords](ref/magic-weapon/talo
 ### Construction
 
 ::: statblock
-Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shield](ref/spell/shield) or [shield of faith](ref/spell/shield-of-faith), [shield other](ref/spell/shield-other)
+Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dimensional anchor](ref/spell/dimensional-anchor) (talonstrike), [shield](ref/spell/shield) or [shield of faith](ref/spell/shield-of-faith), [shield other](ref/spell/shield-other)
 Cost: 10,015 gp (19,615 gp for talonstrike)
 :::

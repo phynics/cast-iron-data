@@ -15,7 +15,7 @@ kind = "item"
 category = "Wondrous Items"
 price = "60,000 gp"
 weight = "-"
-slot = "none"
+slot = "head"
 aura = "moderate transmutation"
 caster_level = "9th"
 +++
@@ -23,7 +23,7 @@ caster_level = "9th"
 ::: statblock
 Aura: moderate transmutation
 CL: 9th
-Slot: none
+Slot: head
 Price: 60,000 gp
 Weight: -
 :::

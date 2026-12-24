@@ -13,8 +13,8 @@ page = "58"
 [fields]
 kind = "item"
 category = "Artifacts"
-price = "-"
-weight = "-"
+price = "90,000 gp"
+weight = "1 lb."
 slot = "none"
 aura = "strong enchantment"
 caster_level = "15th"
@@ -24,8 +24,8 @@ caster_level = "15th"
 Aura: strong enchantment
 CL: 15th
 Slot: none
-Price: -
-Weight: -
+Price: 90,000 gp
+Weight: 1 lb.
 :::
 
 This simple-looking key seems to be carved crudely from stone, but is in fact a sort of skeleton key

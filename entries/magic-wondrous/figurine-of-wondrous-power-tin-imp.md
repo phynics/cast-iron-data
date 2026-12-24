@@ -16,20 +16,20 @@ page = "236"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "3,800 gp (Silver Raven), 6,000 gp (Coral Hippocampus), 7,000 gp (Emerald Frog), 7,500 gp (Lapis Camel), 7,600 gp (Pearl Dolphin), 9,000 gp (Ruby Butterfly), 9,100 gp (Black Jade Raven, Serpentine Eagle, Serpentine Owl), 10,000 gp (Bronze Griffon, Ebony Fly, Hematite Courgar, Slate Spider), 13,000 gp (Tin Imp), 14,000 gp (Glass Walrus), 15,000 gp (Obsidian Raven), 15,500 gp (Onyx Dog), 16,500 gp (Golden Lions), 17,000 gp (Marble Elephant), 21,000 gp (Ivory Goats), 28,500 gp (Obsidian Steed), 60,000 gp (Basalt Dragon)"
+price = "13,000 gp"
 weight = "1 lb."
 slot = "none"
-aura = "varies"
-caster_level = "varies"
+aura = "moderate enchantment and transmutation"
+caster_level = "11th"
 +++
 
 ## Figurines of Wondrous Power
 
 ::: statblock
-Aura: varies
-CL: varies
+Aura: moderate enchantment and transmutation
+CL: 11th
 Slot: none
-Price: 3,800 gp (Silver Raven), 6,000 gp (Coral Hippocampus), 7,000 gp (Emerald Frog), 7,500 gp (Lapis Camel), 7,600 gp (Pearl Dolphin), 9,000 gp (Ruby Butterfly), 9,100 gp (Black Jade Raven, Serpentine Eagle, Serpentine Owl), 10,000 gp (Bronze Griffon, Ebony Fly, Hematite Courgar, Slate Spider), 13,000 gp (Tin Imp), 14,000 gp (Glass Walrus), 15,000 gp (Obsidian Raven), 15,500 gp (Onyx Dog), 16,500 gp (Golden Lions), 17,000 gp (Marble Elephant), 21,000 gp (Ivory Goats), 28,500 gp (Obsidian Steed), 60,000 gp (Basalt Dragon)
+Price: 13,000 gp
 Weight: 1 lb.
 :::
 
@@ -55,8 +55,8 @@ at least 5th tier, she can instead expend two uses of mythic power to transform 
 [adult red dragon](ref/carried/bestiary/monsters/dragon/chromatic/red/adult). If the user is at
 least 9th tier, she can instead expend four uses of mythic power to transform the figurine into an
 [ancient red dragon](ref/carried/bestiary/monsters/dragon/chromatic/red/ancient). Transforming the
-figurine into a true dragon renders the figurine powerless for 1 week after the transformation
-ends.; **CL** 20th; [Craft Wondrous Item](ref/feat/craft-wondrous-item),
+figurine into a true dragon renders the figurine powerless for 1 week after the transformation ends.
+Strong transmutation; **CL** 20th; [Craft Wondrous Item](ref/feat/craft-wondrous-item),
 [Mythic Crafter](ref/feat/mythic-crafter), [animate objects](ref/spell/animate-objects),
 [form of the dragon III](ref/spell/form-of-the-dragon-3),
 [telepathic bond](ref/spell/telepathic-bond).
@@ -71,25 +71,26 @@ and twice for "no."
 
 The raven can maintain its non-figurine status for only 24 hours per week. This duration need not be
 continuous, but it must be used in 1-hour increments. After three transformations into its giant
-raven form (though not its smaller version), the statuette loses all magical properties.; **CL**
-11th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
+raven form (though not its smaller version), the statuette loses all  magical properties. Moderate
+conjuration and transmutation; **CL** 11th; Craft Wondrous Item,
+_[animate objects](ref/spell/animate-objects)._
 
 **Bronze Griffon:** When animated, a bronze griffon acts in all ways like a normal
 [griffon](ref/monster/griffon) under the command of its possessor. The item can be used twice per
 week for up to 6 hours per use. When 6 hours have passed or when the command word is spoken, the
-bronze griffon once again becomes a tiny statuette.; **CL** 11th; Craft Wondrous Item,
-_[animate objects](ref/spell/animate-objects)._
+bronze griffon once again becomes a tiny statuette. Moderate transmutation; **CL** 11th; Craft
+Wondrous Item, _[animate objects](ref/spell/animate-objects)._
 
 **Coral Hippocampus:** When animated, this figurine of wondrous power acts in all ways like a normal
 [combat-trained](ref/skill/handle-animal) [hippocampus](ref/eq-misc/hippocampus-common). The item
 can be used three times per week for up to 12 hours per use. When 12 hours have passed or when the
-command word is spoken, the coral hippocampus again becomes a tiny statuette.; **CL** 19th; Craft
-Wondrous Item, _[animate objects](ref/spell/animate-objects)._
+command word is spoken, the coral hippocampus again becomes a tiny statuette. Strong evocation and
+transmutation; **CL** 19th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
 
 **Ebony Fly:** When animated, an ebony fly is the size of a pony and has all the statistics of a
 [pegasus](ref/monster/pegasus) but can make no attacks. The item can be used three times per week
 for up to 12 hours per use. When 12 hours have passed or when the command word is spoken, the ebony
-fly again becomes a tiny statuette.; **CL** 11th; Craft Wondrous Item,
+fly again becomes a tiny statuette. Moderate transmutation; **CL** 11th; Craft Wondrous Item,
 _[animate objects](ref/spell/animate-objects)._
 
 **Emerald Frog:** This figurine of wondrous power appears as a small, innocuous frog carved of
@@ -105,7 +106,8 @@ Either the giant frog or the poisonous frogs can be used as combatants or as sma
 servant-creatures, performing minor tasks or fetching small objects. The giant frog can be used by
 Small or smaller creatures as a makeshift mount, although it is not equipped with a saddle or
 similar equipment, and its slick hide imposes an additional -4 penalty on [Ride](ref/skill/ride)
-attempts.; **CL** 8th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
+attempts. Moderate transmutation; **CL** 8th; Craft Wondrous Item,
+_[animate objects](ref/spell/animate-objects)._
 
 **Glass Walrus:** This figurine of wondrous power is shaped like a walrus and is carved out of a
 prismatic crystal. It follows all the normal rules for figurines of wondrous power. When animated, a
@@ -115,13 +117,13 @@ creatures or four Small creatures can fit on a glass walrus's back as the creatu
 water (the walrus moves at half speed while carrying creatures), and the walrus can carry up to 600
 pounds in this way before it becomes too encumbered to move. A glass walrus can be used twice per
 week for up to 6 hours per use. When 6 hours have passed or when the command word is spoken, the
-glass walrus again becomes a tiny statuette.; **CL** 11th; Craft Wondrous Item,
-_[animate objects](ref/spell/animate-objects),_ [water walk](ref/spell/water-walk).
+glass walrus again becomes a tiny statuette. Moderate transmutation; **CL** 11th; Craft Wondrous
+Item, _[animate objects](ref/spell/animate-objects),_ [water walk](ref/spell/water-walk).
 
 **Golden Lions:** These figurines come in pairs. They become normal adult male
 [lions](ref/monster/lion). If slain in combat, the lions cannot be brought back from statuette form
 for 1 full week. Otherwise, they can be used once per day for up to 1 hour. They enlarge and shrink
-upon speaking the command word.; **CL** 11th; Craft Wondrous Item,
+upon speaking the command word. Moderate transmutation; **CL** 11th; Craft Wondrous Item,
 _[animate objects](ref/spell/animate-objects)._
 
 **Hematite Cougar:** This palm-sized figurine of a cat with a spiked tail is made of gleaming
@@ -131,8 +133,9 @@ granting it a +2 armor bonus to AC and a +2 bonus to its CMD. An animated hemati
 low levels of electricity; creatures adjacent to the hematite cougar gain electricity resistance 2,
 but any damage prevented by this ability is dealt to the hematite cougar instead. A hematite cougar
 can be animated twice per week for up to 8 hours per use; speaking the command word before the 8
-hours expires returns the hematite cougar to a figurine.; **CL** 11th; Craft Wondrous Item,
-_[animate objects](ref/spell/animate-objects),_ [resist energy](ref/spell/resist-energy).
+hours expires returns the hematite cougar to a figurine. Moderate conjuration and transmutation;
+**CL** 11th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects),_
+[resist energy](ref/spell/resist-energy).
 
 **Ivory Goats:** These figurines come in threes. Each goat of this trio looks slightly different
 from the others, and each has a different function:
@@ -155,22 +158,22 @@ from the others, and each has a different function:
   partial). It can be used once every 2 weeks for up to 3 hours per use.
 
 ::: statblock
-CL: 11th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
+Aura: moderate transmutation; CL: 11th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
 :::
 
 **Lapis Camel:** This palm-sized camel figurine is sculpted of lapis lazuli. When you throw the
 lapis camel to the ground and speak the command word, it turns into a dromedary camel. The camel
 acts as a normal [camel](ref/eq-misc/camel) in all respects, except that it obeys your verbal
 commands to the best of its animal-level intelligence. At your command, the camel returns to its
-figurine form. The lapis camel can be used up to 3 times per week for up 8 hours each use.; **CL**
-11th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
+figurine form. The lapis camel can be used up to 3 times per week for up 8 hours each use. Moderate
+transmutation; **CL** 11th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
 
 **Marble Elephant:** This is the largest of the figurines, the statuette being about the size of a
 human hand. Upon utterance of the command word, a marble elephant grows to the size and
 specifications of a true [elephant](ref/monster/elephant). The animal created from the statuette is
 fully obedient to the figurine's owner, serving as a beast of burden, a mount, or a combatant. The
-statuette can be used four times per month for up to 24 hours at a time.; **CL** 11th; Craft
-Wondrous Item, _[animate objects](ref/spell/animate-objects)._
+statuette can be used four times per month for up to  24 hours at a time. Moderate transmutation;
+**CL** 11th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
 
 **Obsidian Steed:** This figurine appears to be a small, shapeless lump of black stone. Only careful
 inspection reveals that it vaguely resembles some form of quadruped. On command, the near-formless
@@ -181,8 +184,8 @@ following additional powers usable once per round at will:
 is of good alignment, the steed is 10% likely per use to carry him to the lower planes and then
 return to its statuette form. The statuette can be used once per week for one continuous period of
 up to 24 hours. Note that when an obsidian steed becomes ethereal or _plane shifts,_ its rider and
-his gear follow suit. Thus, the user can travel to other planes via this means.; **CL** 15th; Craft
-Wondrous Item, _[animate objects](ref/spell/animate-objects),_
+his gear follow suit. Thus, the user can travel to other planes via this means. Strong conjuration
+and transmutation; **CL** 15th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects),_
 [etherealness](ref/spell/etherealness), [fly](ref/spell/fly), [plane shift](ref/spell/plane-shift).
 
 **Onyx Dog:** When commanded, this statuette changes into a creature with the same properties as a
@@ -191,7 +194,7 @@ communicate in Common, and has exceptional olfactory and visual abilities. It ha
 [scent](ref/umr/scent) ability and adds +4 on its [Perception](ref/skill/perception) checks. It has
 60-foot [darkvision](ref/rule/darkvision), and it can
 [see invisibility](ref/spell/see-invisibility). An onyx dog can be used once per week for up to 6
-hours. It obeys only its owner.; **CL** 11th; Craft Wondrous Item,
+hours. It obeys only its owner. Moderate transmutation; **CL** 11th; Craft Wondrous Item,
 _[animate objects](ref/spell/animate-objects)._
 
 **Pearl Dolphin:** This 2-inch-long pearl figurine turns into a [dolphin](ref/eq-misc/dolphin) on
@@ -202,8 +205,9 @@ location at double its swim speed, bearing a message just like a creature affect
 _[animal messenger](ref/spell/animal-messenger)_ spell.
 
 The pearl dolphin can maintain its non-figurine status for only 24 hours per week. The duration need
-not be continuous, but it must be used in 1-hour increments.; **CL** 11th;
-[Craft Wondrous Item](ref/feat/craft-wondrous-item), _animal messenger, animate objects_.
+not be continuous, but it must be used in 1-hour increments. Moderate enchantment and transmutation;
+**CL** 11th; [Craft Wondrous Item](ref/feat/craft-wondrous-item), _animal messenger, animate
+objects_.
 
 **Ruby Butterfly:** Upon command, this figurine of wondrous power transforms into a hand-sized red
 butterfly (same statistics as a [bat](ref/monster/familiar-bat)). A spellcaster can use a ruby
@@ -211,23 +215,23 @@ butterfly to deliver touch spells, as if the ruby butterfly were a [familiar](re
 capable of this ability. A ruby butterfly can also be commanded to guard its owner while he sleeps.
 Creatures protected this way gain a +5 luck bonus on saving throws against any spell or effect that
 affects sleeping creatures' dreams (such as [nightmare](ref/spell/nightmare) or a night hag's dream
-haunting ability). A ruby butterfly can be used three times per week for up to 8 hours at a time.;
-**CL** 9th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects),_
-[dream](ref/spell/dream).
+haunting ability). A ruby butterfly can be used three times per week for up to 8 hours at a time.
+Moderate enchantment and transmutation; **CL** 9th; Craft Wondrous Item,
+_[animate objects](ref/spell/animate-objects),_ [dream](ref/spell/dream).
 
 **Serpentine Owl:** This figurine becomes either a normal-sized horned
 [owl](ref/monster/familiar-owl) or a [giant owl](ref/monster/owl-giant-owl) (use the stats for the
 giant eagle) according to the command word used. The transformation can take place once per day,
 with a maximum duration of 8 continuous hours. However, after three transformations into giant owl
 form, the statuette loses all its magical properties. The owl communicates with its owner by
-telepathic means, informing her of all it sees and hears.; **CL** 11th;
+telepathic means, informing her of all it sees and hears. Moderate transmutation; **CL** 11th;
 [Craft Wondrous Item](ref/feat/craft-wondrous-item), _[animate objects](ref/spell/animate-objects)_.
 
 > **Serpentine Eagle:** This Andoren variant of the serpentine owl can be transformed into an
 > [eagle](ref/monster/eagle) or [giant eagle](ref/monster/eagle-giant-eagle) but is otherwise
 > identical to the owl figurine. Serpentine eagles are popular among
-> [Eagle Knights](ref/rule/aff-vangard) for scouting and emergency transportation.; **CL** 11th;
-> Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
+> [Eagle Knights](ref/rule/aff-vangard) for scouting and emergency transportation. Moderate
+> transmutation; **CL** 11th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
 
 **Silver Raven:** This silver figurine turns into a [raven](ref/monster/familiar-raven) on command
 (but it retains its metallic consistency, which gives it [hardness](ref/umr/hardness) 10). Another
@@ -235,7 +239,8 @@ command sends it off into the air, bearing a message just like a creature affect
 _[animal messenger](ref/spell/animal-messenger)_ spell. If not commanded to carry a message, the
 raven obeys the commands of its owner, although it has no special powers or telepathic abilities. It
 can maintain its non-figurine status for only 24 hours per week, but the duration need not be
-continuous.; **CL** 6th; Craft Wondrous Item, _animal messenger, animate objects._
+continuous. Moderate enchantment and transmutation; **CL** 6th; Craft Wondrous Item, _animal
+messenger, animate objects._
 
 > **Obsidian Raven:** This figurine of wondrous power is similar to a silver raven, but it can be
 > used to send messages across the planes. On command, the figurine turns into a raven (retaining
@@ -245,16 +250,17 @@ continuous.; **CL** 6th; Craft Wondrous Item, _animal messenger, animate objects
 > _[plane shift](ref/spell/plane-shift)_ (self only) to the plane from which the message was sent.
 > The figurine can be used in this way once per day. If not commanded to carry a message, the raven
 > obeys the commands of its owner, although it has no special abilities, and it can maintain its
-> non-figurine status for 24 hours per week (the duration need not be continuous).; **CL** 11th;
-> Craft Wondrous Item, _animate objects, plane shift_, [sending](ref/spell/sending).
+> non-figurine status for 24 hours per week (the duration need  not be continuous). Moderate
+> conjuration and transmutation; **CL** 11th; Craft Wondrous Item, _animate objects, plane shift_,
+> [sending](ref/spell/sending).
 
 **Slate Spider:** This statuette of a spider with stubby legs can be used once per day for 1 minute.
 When activated, the figurine sprouts longer, segmented legs, and scampers about the bearer, picking
 lint off robes, chiseling grime from armor, or otherwise grooming the bearer. If commanded to do so
 (a free action), it perches on the muzzle of a one-handed or two-handed firearm barrel and, after
 the firearm is fired, travels down the barrel and cleans out the firearm. Each time the slate spider
-cleans a firearm, the next shot the firearm fires has no chance of misfiring.; **CL** 11th; Craft
-Wondrous Item, _[animate objects](ref/spell/animate-objects)._
+cleans a firearm, the next shot the firearm fires has no chance of misfiring. Moderate
+transmutation; **CL** 11th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
 
 **Tin Imp:** These fat, smirking imp figurines are made of solid tin. A tin imp turns into an
 [imp](ref/monster/devil-imp) on command, though it retains its metallic consistency, which gives it
@@ -273,13 +279,14 @@ used in 1-hour increments. If slain in combat, a tin imp is destroyed.
 Additionally, a creature with the track class feature can command a tin imp he owns to study a set
 of footprints (a standard action) and designate the creature that made the footprints as its quarry.
 The tin imp can then attempt to track the creature as if its owner was tracking it, using the
-owner's Perception and [Survival](ref/skill/survival) skill (and any tracking bonuses).; **CL**
-11th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)_,
-[invisibility](ref/spell/invisibility), [whispering wind](ref/spell/whispering-wind).
+owner's Perception and [Survival](ref/skill/survival) skill (and any tracking bonuses). Moderate
+enchantment and transmutation; **CL** 11th; Craft Wondrous Item,
+_[animate objects](ref/spell/animate-objects)_, [invisibility](ref/spell/invisibility),
+[whispering wind](ref/spell/whispering-wind).
 
 ### Construction
 
 ::: statblock
 Requirements: Craft Wondrous Item, additional spells, see text
-Cost: 1,900 gp (Silver Raven), 3,000 gp (Coral Hippocampus), 3,500 gp (Emerald Frog), 3,750 gp (Lapis Camel), 3,800 gp (Pearl Dolphin), 4,500 gp (Ruby Butterfly), 4,550 gp (Black Jade Raven, Serpentine Eagle, Serpentine Owl), 5,000 gp (Bronze Griffon, Ebony Fly, Hematite Courgar, Slate Spider), 6,500 gp (Tin Imp), 7,000 gp (Glass Walrus), 7,500 gp (Obsidian Raven), 7,750 gp (Onyx Dog), 8,250 gp (Golden Lions), 8,500 gp (Marble Elephant), 10,500 gp (Ivory Goats), 14,250 gp (Obsidian Steed), 30,000 gp (Basalt Dragon)
+Cost: 6,500 gp
 :::

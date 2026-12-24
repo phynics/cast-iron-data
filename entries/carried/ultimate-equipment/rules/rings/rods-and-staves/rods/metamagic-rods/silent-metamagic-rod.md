@@ -44,3 +44,9 @@ Construction Requirements\: Greater silent metamagic rod: 12,250 gp
 The wielder can cast up to three spells per day without verbal components as though using the Silent
 Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Silent Spell](ref/feat/silent-spell)
+:::

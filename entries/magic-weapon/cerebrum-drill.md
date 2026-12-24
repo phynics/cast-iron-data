@@ -16,12 +16,12 @@ category = "Magic Weapons"
 price = "82,000 gp"
 weight = "8 lbs."
 slot = "none"
-aura = "strong abjuration and conjuration"
+aura = "strong abjuration and enchantment"
 caster_level = "15th"
 +++
 
 ::: statblock
-Aura: strong abjuration and conjuration
+Aura: strong abjuration and enchantment
 CL: 15th
 Slot: none
 Price: 82,000 gp

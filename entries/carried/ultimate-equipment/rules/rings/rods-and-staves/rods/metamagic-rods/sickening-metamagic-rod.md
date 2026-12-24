@@ -44,3 +44,9 @@ Sickening Metamagic Rod\: Lesser sickening metamagic rod: 9,000 gp
 The wielder can cast up to three spells per day that sicken affected creatures as though using the
 Sickening Spell feat.
 :::
+
+### Construction
+
+::: statblock
+Requirements: [Craft Rod](ref/feat/craft-rod), [Sickening Spell](ref/feat/sickening-spell)
+:::

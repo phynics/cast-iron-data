@@ -15,7 +15,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "27,000 gp"
 weight = "4 lbs."
-slot = "none"
+slot = "weapon"
 aura = "moderate transmutation"
 caster_level = "11th"
 +++
@@ -23,7 +23,7 @@ caster_level = "11th"
 ::: statblock
 Aura: moderate transmutation
 CL: 11th
-Slot: none
+Slot: weapon
 Price: 27,000 gp
 Weight: 4 lbs.
 :::

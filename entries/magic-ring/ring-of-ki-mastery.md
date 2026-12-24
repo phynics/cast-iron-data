@@ -45,5 +45,5 @@ points needed to use a ninja trick or ki ability by 1 (minimum 1 ki point).
 
 ::: statblock
 Requirements: [Forge Ring](ref/feat/forge-ring), [ki leech](ref/spell/ki-leech), the creator must be able to use ki
-Cost: 5,000 gp
+Cost: 3,420 gp
 :::

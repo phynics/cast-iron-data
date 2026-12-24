@@ -14,6 +14,8 @@ page = "15"
 kind = "item"
 category = "Necrografts"
 price = "16,000 gp"
+weight = "5 lbs."
+slot = "none"
 aura = "moderate necromancy and transmutation"
 caster_level = "9th"
 +++
@@ -21,9 +23,9 @@ caster_level = "9th"
 ::: statblock
 Aura: moderate necromancy and transmutation
 CL: 9th
-Slot:
+Slot: none
 Price: 16,000 gp
-Weight: —
+Weight: 5 lbs.
 :::
 
 A ghoulgut consists of a [ghoul's](ref/monster/ghoul) stomach, gallbladder, and liver implanted in
