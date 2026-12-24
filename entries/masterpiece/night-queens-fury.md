@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 You lay a curse on those who have wronged you.
 
-**Prerequisites**
+**Prerequisites:** Perform (act) or Perform (oratory) 7 ranks
 
-**Details:** Perform (act) or Perform (oratory) 7 ranks
+**Cost:** Feat or 3rd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 3rd-level bard spell known.
-
-**Effect**
-
-**Details:** You scream out a litany of every way you have been harmed by others, from physical
+**Effect:** You scream out a litany of every way you have been harmed by others, from physical
 abuse, to verbal insults, to subtle harassment, to any other number of contemptuous actions that
 denied you something you were rightfully due. When you complete the performance, you fall
 [prone](ref/rule/prone), the emotion or power behind your speech driving you to your knees. Any
@@ -38,10 +32,5 @@ points, you can activate this bardic masterpiece as an **immediate action** befo
 [dying](ref/misc/dying) or [dead](ref/misc/dead) as long as you have at least 3 rounds of bardic
 performance remaining.
 
-**Use**
-
-**Details:** 3 rounds of bardic performance.
-
-**Action**
-
-**Details:** 1 full-round action (see text).
+**Use:** 3 rounds of bardic performance.\
+**Action:** 1 full-round action (see text).

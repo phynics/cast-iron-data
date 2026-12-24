@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Limning Trap (Ex or Su)
 
-**Effect:**
-
-**Details:** This trap sprays glowing dust into the trapped square and all adjacent squares. A
+**Effect:** This trap sprays glowing dust into the trapped square and all adjacent squares. A
 creature covered in this dust glows like a [candle](ref/eq-misc/candle) (becoming visibly outlined
 if invisible) and takes a -20 penalty on Stealth checks. The dust's effects last for 1 round per
 ranger level or until the creature washes it off (a move action requiring water or some other

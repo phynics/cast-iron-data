@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 Your skilled playing can conjure up supernatural servants.
 
-**Prerequisites**
+**Prerequisites:** Perform (string) 11 ranks
 
-**Details:** Perform (string) 11 ranks
+**Cost:** Feat or 4th-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 4th-level bard spell known.
-
-**Effect**
-
-**Details:** This fast-paced tune harmonizes with the magical frequencies of another plane, allowing
+**Effect:** This fast-paced tune harmonizes with the magical frequencies of another plane, allowing
 you to draw an extraplanar creature to you and bargain for its service.
 
 When you complete this performance, you call one or more outsiders as if using
@@ -45,10 +39,5 @@ conjure any sort of extraplanar creature (such as an [archon](ref/family/archon)
 [elemental](ref/family/elemental), or [protean](ref/family/protean)). Other versions and
 arrangements of this masterpiece may have different names but otherwise identical effects.
 
-**Use**
-
-**Details:** 10 bardic performance rounds.
-
-**Action**
-
-**Details:** 10 minutes.
+**Use:** 10 bardic performance rounds.\
+**Action:** 10 minutes.

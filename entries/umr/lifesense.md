@@ -19,10 +19,6 @@ kind = "none"
 The creature notices and locates living creatures within 60 feet, as if it had
 [blindsight](ref/umr/blindsight).
 
-**Format**
+**Format:** lifesense
 
-**Details:** lifesense
-
-**Location**
-
-**Details:** Senses
+**Location:** Senses

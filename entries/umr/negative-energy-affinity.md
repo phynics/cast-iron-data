@@ -19,10 +19,6 @@ kind = "none"
 The creature is alive but reacts to positive and negative energy as if it were undead; positive
 energy harms it, negative energy heals it.
 
-**Format**
+**Format:** negative energy affinity
 
-**Details:** negative energy affinity
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

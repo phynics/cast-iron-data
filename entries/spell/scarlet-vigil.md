@@ -19,7 +19,7 @@ kind = "none"
 **Components** V, S, M (a giant mantis claw), SC (at least 2, up to 4)\
 **Skill Checks** Heal DC 30, 2 successes; Knowledge (religion) DC 30, 3 successes; Perception DC 30,
 2 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Target** one corpse and secondary casters; see text\
 **Duration** instantaneous; see text\
 **Saving Throw** none; **SR** no\

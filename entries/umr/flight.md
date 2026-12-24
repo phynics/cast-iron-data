@@ -20,10 +20,6 @@ The creature can cease or resume flight as a free action. If the ability is supe
 ineffective in an antimagic field, and the creature loses its ability to fly for as long as the
 antimagic effect persists.
 
-**Format**
+**Format:** fly 30 ft. (average)
 
-**Details:** fly 30 ft. (average)
-
-**Location**
-
-**Details:** Speed
+**Location:** Speed

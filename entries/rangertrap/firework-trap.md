@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Firework Trap (Ex or Su)
 
-**Modification:**
-
-**Details:** A ranger can add this augmentation to a [fire](ref/rangertrap/fire-trap) or
+**Modification:** A ranger can add this augmentation to a [fire](ref/rangertrap/fire-trap) or
 [smoke trap](ref/rangertrap/smoke-trap).
 
 The trap explodes in a flash of colored lights. All creatures within 10 feet must succeed at a

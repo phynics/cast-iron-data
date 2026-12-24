@@ -17,11 +17,7 @@ group = "ranger-trap"
 
 ### Transdimensional Trap (Su)
 
-**Modification:**
+**Modification:** This augmentation allows a trap to affect an incorporeal or ethereal creature as
+if it were corporeal or existed on the Material Plane.
 
-**Details:** This augmentation allows a trap to affect an incorporeal or ethereal creature as if it
-were corporeal or existed on the Material Plane.
-
-**Magical Component:**
-
-**Details:** _Scroll of [ghostbane dirge](ref/spell/ghostbane-dirge)_
+**Magical Component:** _Scroll of [ghostbane dirge](ref/spell/ghostbane-dirge)_

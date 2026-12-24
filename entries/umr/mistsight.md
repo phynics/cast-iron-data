@@ -19,10 +19,6 @@ kind = "none"
 The monster can see through fog, mist, murky water, and smoke as if they were perfectly clear,
 ignoring the miss chance for these obstructions, up to its normal range of vision.
 
-**Format**
+**Format:** mistsight
 
-**Details:** mistsight
-
-**Location**
-
-**Details:** Senses
+**Location:** Senses

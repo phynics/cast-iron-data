@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "planar-adventures"
-page = "210"
+page = "216"
 
 [fields]
 kind = "none"

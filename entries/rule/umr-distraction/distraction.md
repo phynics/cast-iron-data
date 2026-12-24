@@ -20,10 +20,6 @@ A creature with this ability can nauseate creatures it damages. Any living creat
 damage from a creature with the distraction ability is nauseated for 1 round; a Fortitude save (DC =
 10 + 1/2 creature's HD + creature's Constitution modifier) negates the effect.
 
-**Format**
+**Format:** distraction (DC 14)
 
-**Details:** distraction (DC 14)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

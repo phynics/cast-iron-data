@@ -19,10 +19,6 @@ kind = "none"
 When a creature with this special attack charges, it can make a full attack (including rake attacks
 if the creature also has the rake ability).
 
-**Format**
+**Format:** pounce
 
-**Details:** pounce
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

@@ -24,10 +24,6 @@ creature still has the normal miss chance when attacking foes that have concealm
 still affects the movement of a creature with blindsense. A creature with blindsense is still denied
 its Dexterity bonus to Armor Class against attacks from creatures it cannot see.
 
-**Format**
+**Format:** blindsense 60 ft.
 
-**Details:** blindsense 60 ft.
-
-**Location**
-
-**Details:** Senses
+**Location:** Senses

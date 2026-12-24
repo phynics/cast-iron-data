@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 You spark notes of joy and freedom in your listeners.
 
-**Prerequisites**
+**Prerequisites:** Perform (keyboard) or Perform (wind) 7 ranks
 
-**Details:** Perform (keyboard) or Perform (wind) 7 ranks
+**Cost:** Feat or 3rd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 3rd-level bard spell known.
-
-**Effect**
-
-**Details:** The complex arpeggios in this piece follow each other so quickly that the music can
+**Effect:** The complex arpeggios in this piece follow each other so quickly that the music can
 sound jumbled and disjointed at first. As the piece progresses, however, distinct phrases emerge,
 creating a wild but harmonious piece that inspires feelings of unfettered freedom.
 
@@ -39,10 +33,5 @@ except that this masterpiece does not allow subjects to move and attack normally
 unless these creatures would already be able to do so, and only lasts as long as you continue the
 performance.
 
-**Use**
-
-**Details:** 1 bardic performance round per round.
-
-**Action**
-
-**Details:** 1 round.
+**Use:** 1 bardic performance round per round.\
+**Action:** 1 round.

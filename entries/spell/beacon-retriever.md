@@ -1,13 +1,13 @@
 +++
 id = "ref/spell/beacon-retriever"
 kind = "rule"
-title = "Beacon Retriever"
-source_ids = ["pathfinder-135-runeplague"]
+title = "Beckon Retriever"
+source_ids = ["pathfinder-136-temple-of-the-peacock-spirit"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "beacon_retriever", path = "json/occult_rituals.json" },
 ]
 [[sources]]
-publication = "pathfinder-135-runeplague"
+publication = "pathfinder-136-temple-of-the-peacock-spirit"
 page = "75"
 
 [fields]

@@ -20,10 +20,6 @@ The creature splits into two identical copies of itself if subject to certain at
 Each copy has half the original's current hit points (rounded down). A creature reduced below the
 listed hit points cannot be further split and can be killed normally.
 
-**Format**
+**Format:** split (piercing and slashing, 10 hp)
 
-**Details:** split (piercing and slashing, 10 hp)
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

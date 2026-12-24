@@ -188,7 +188,7 @@ Sargava\
 >
 > - [Battle Scout (Ranger)](ref/arc-ranger/battle-scout)
 > - [Crusader (Cleric)](ref/arc-cleric/crusader)
-> - [Iomedaen Enforcer (Paladin)](ref/arc-paladin/iomedaen-enforcer)
+> - [Iomedaean Enforcer (Paladin)](ref/arc-paladin/iomedaen-enforcer)
 > - [Shining Knight (Paladin)](ref/arc-paladin/shining-knight)
 > - [Standard Bearer (Cavalier)](ref/arc-cavalier/standard-bearer)
 >

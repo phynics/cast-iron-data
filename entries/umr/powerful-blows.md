@@ -19,10 +19,6 @@ kind = "none"
 The specified attack adds 1-1/2 times the creature's Strength bonus to its damage rolls instead of
 its normal Strength bonus or half its Strength bonus.
 
-**Format**
+**Format:** powerful blows (slam)
 
-**Details:** powerful blows (slam)
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Quicksand Trap (Su)
 
-**Effect:**
-
-**Details:** The trap and all adjacent squares become [quicksand](ref/rule/marsh-terrain) as long as
+**Effect:** The trap and all adjacent squares become [quicksand](ref/rule/marsh-terrain) as long as
 they contain loose sand or soil. The Swim DC to move in this quicksand is equal to the trap's save
 DC, and the Swim DC to tread in the quicksand is equal to the trap's DC - 5.
 

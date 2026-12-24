@@ -20,7 +20,7 @@ kind = "none"
 alchemist's lab whose components have handles made from bone), SC (up to the Intelligence, Wisdom,
 or Charisma modifier of the primary caster \[whichever is highest\])\
 **Skill Checks** Knowledge (arcana or religion) DC 29, 5 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Area** 100 square ft. + 10 square ft./character level of the primary caster\
 **Duration** 1 hour/character level of the primary caster\
 **Saving Throw** none; **SR** no\

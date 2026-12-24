@@ -19,7 +19,7 @@ kind = "none"
 **Components** V, S, M (flint and steel, tent), F (a set of magically attuned stones to encircle the
 campfire, worth at least 500 gp), SC (up to 5)\
 **Skill Checks** Knowledge (nature) DC 24, 2 successes; Survival DC 24, 2 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Effect** a 30-foot-radius area\
 **Duration** 1 hour/character level of the primary caster\
 **Backlash** The primary caster is exhausted.\

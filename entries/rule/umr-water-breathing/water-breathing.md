@@ -19,10 +19,6 @@ kind = "none"
 A creature with this special ability can breathe underwater indefinitely. It can freely use any
 breath weapon, spells, or other abilities while submerged.
 
-**Format**
+**Format:** water breathing
 
-**Details:** water breathing
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

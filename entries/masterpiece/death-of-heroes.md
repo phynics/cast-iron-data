@@ -19,27 +19,16 @@ group = "bardic-masterpiece"
 You speak of the Worldwound's horrors, retelling tales of helpless warriors watching their loved
 ones die.
 
-**Prerequisites**
+**Prerequisites:** Perform (oratory) or Perform (sing) 7 ranks
 
-**Details:** Perform (oratory) or Perform (sing) 7 ranks
+**Cost:** Feat or 3rd-level bard spell known.
 
-**Cost**
+**Effect:** You force one target within 30 feet to perceive his allies as being dragged into Abyssal
+pits. When you complete the performance, the target must attempt a Will save. On a failed save, the
+target gains the [shaken](ref/misc/shaken) condition and can't see or hear any allied creature for
+the duration of the performance. All of the target's allies function as if invisible to it, making
+conversation impossible and preventing the target from gaining benefits from any effects that
+require hearing or seeing an ally. This is a fear and illusion (glamer) effect.
 
-**Details:** Feat or 3rd-level bard spell known.
-
-**Effect**
-
-**Details:** You force one target within 30 feet to perceive his allies as being dragged into
-Abyssal pits. When you complete the performance, the target must attempt a Will save. On a failed
-save, the target gains the [shaken](ref/misc/shaken) condition and can't see or hear any allied
-creature for the duration of the performance. All of the target's allies function as if invisible to
-it, making conversation impossible and preventing the target from gaining benefits from any effects
-that require hearing or seeing an ally. This is a fear and illusion (glamer) effect.
-
-**Use**
-
-**Details:** 1 bardic performance round per round.
-
-**Action**
-
-**Details:** 1 full round.
+**Use:** 1 bardic performance round per round.\
+**Action:** 1 full round.

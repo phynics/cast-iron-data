@@ -55,10 +55,6 @@ all vision, including [darkvision](ref/rule/darkvision), beyond 5 feet. Creature
 [concealment](ref/rule/concealment), while those farther away have total concealment. Those caught
 in the cloud of debris must succeed on a concentration check (DC 15 + spell level) to cast a spell.
 
-**Format**
+**Format:** whirlwind (3/day, 10-30 ft. high, 1d6+6 damage, DC 15)
 
-**Details:** whirlwind (3/day, 10-30 ft. high, 1d6+6 damage, DC 15)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

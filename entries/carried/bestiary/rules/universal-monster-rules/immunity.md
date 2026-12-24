@@ -14,7 +14,7 @@ kind = "none"
 +++
 
 ::: statblock
-Ability Type: Supernatural
+Ability Type: Extraordinary or Supernatural
 :::
 
 A creature with immunities takes no damage from listed sources. Immunities can also apply to

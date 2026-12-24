@@ -19,10 +19,6 @@ kind = "none"
 The creature can [swallow whole](ref/umr/swallow-whole) as a free action at any time during its
 turn, not just at the start of its turn.
 
-**Format**
+**Format:** fast swallow
 
-**Details:** fast swallow
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

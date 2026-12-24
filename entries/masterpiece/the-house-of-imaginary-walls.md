@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 You can trap opponents with the power of your acting.
 
-**Prerequisites**
+**Prerequisites:** Perform (act) 10 ranks
 
-**Details:** Perform (act) 10 ranks
+**Cost:** Feat or 4th-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 4th-level bard spell known.
-
-**Effect**
-
-**Details:** You silently mime building an invisible wall, flattening your hands along linear planes
+**Effect:** You silently mime building an invisible wall, flattening your hands along linear planes
 to indicate its location and orientation. This "wall" is only real for creatures that see you
 perform this masterpiece (Will negates); you and your allies may automatically fail your saves if
 you want to treat the wall as real (for example, if you want to use the wall as a bridge to cross a
@@ -55,10 +49,5 @@ this ability again). Once created, the wall exists until you end your performanc
 creatures "break" it. Abilities that extend the duration of a bardic performance (such as
 [Lingering Performance](ref/feat/lingering-performance)) affect this masterpiece.
 
-**Use**
-
-**Details:** 1 bardic performance round per round.
-
-**Action**
-
-**Details:** 1 standard action per 10-foot square.
+**Use:** 1 bardic performance round per round.\
+**Action:** 1 standard action per 10-foot square.

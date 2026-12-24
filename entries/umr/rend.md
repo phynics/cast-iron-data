@@ -23,10 +23,6 @@ and the additional damage are included in the creature's description. The additi
 usually equal to the damage caused by one of the attacks plus 1-1/2 times the creature's Strength
 bonus.
 
-**Format**
+**Format:** rend (2 claws, 1d8+9)
 
-**Details:** rend (2 claws, 1d8+9)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

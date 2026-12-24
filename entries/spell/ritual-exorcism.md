@@ -18,7 +18,7 @@ kind = "none"
 **Casting Time** 40 minutes\
 **Components** V, S, M (vial of holy water), F (silver holy symbol), SC (up to 12)\
 **Skill Checks** Knowledge (religion) DC 28, 2 successes; Spellcraft DC 28, 2 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Target** one helpless possessed creature or a restrained possessed object\
 **Duration** instantaneous\
 **Saving Throw** Will negates; **SR** yes\

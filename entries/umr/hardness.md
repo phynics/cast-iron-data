@@ -21,10 +21,6 @@ excess of its hardness is subtracted from its hit points. A creature with hardne
 reduce damage from energy attacks, ranged attacks, or other types of attacks as objects typically
 do. Adamantine weapons bypass hardness of 20 or less.
 
-**Format**
+**Format:** hardness 10
 
-**Details:** hardness 10
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

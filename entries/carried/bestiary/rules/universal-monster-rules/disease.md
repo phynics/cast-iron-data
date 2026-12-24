@@ -14,7 +14,7 @@ kind = "none"
 +++
 
 ::: statblock
-Ability Type: Supernatural
+Ability Type: Extraordinary or Supernatural
 :::
 
 A creature with this ability causes disease in those it contacts. The effects of the disease,

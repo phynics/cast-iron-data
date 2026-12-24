@@ -24,10 +24,6 @@ on creatures of a size equal to or smaller than the pushing creature. Creatures 
 do not provoke attacks of opportunity and stop if the push would move them into a solid object or
 creature.
 
-**Format**
+**Format:** push (slam, 10 feet)
 
-**Details:** push (slam, 10 feet)
-
-**Location**
-
-**Details:** Special Attacks and individual attacks
+**Location:** Special Attacks and individual attacks

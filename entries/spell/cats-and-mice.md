@@ -20,7 +20,7 @@ kind = "none"
 cage worth at least 5,000 gp), SC (at least one per target)\
 **Skill Checks** Intimidate DC 27, 1 success; Knowledge (arcana) DC 27, 1 success; Knowledge
 (nature) DC 27, 2 successes; Stealth DC 27, 1 success\
-**Range** close\
+**Range** close (25 ft. + 5 ft./2 levels)\
 **Target** one helpless creature/character level of the primary caster, no two of which can be more
 than 30 ft. apart\
 **Duration** 1 hour/character level of the primary caster\

@@ -21,10 +21,6 @@ afflictions, conditions, spells (based on level, save type, or school), and othe
 creature does not suffer any secondary effects that would normally be triggered by an effect it is
 immune to.
 
-**Format**
+**Format:** Immune acid, fire, paralysis
 
-**Details:** Immune acid, fire, paralysis
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

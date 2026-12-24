@@ -19,10 +19,6 @@ kind = "none"
 A creature with this special ability can survive out of water for 1 minute per point of
 Constitution. Beyond this limit, this creature runs the risk of suffocation, as if it were drowning.
 
-**Format**
+**Format:** water dependency
 
-**Details:** water dependency
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

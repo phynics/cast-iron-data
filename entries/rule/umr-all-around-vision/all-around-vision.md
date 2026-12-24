@@ -18,10 +18,6 @@ kind = "none"
 
 The creature sees in all directions at once. It cannot be flanked.
 
-**Format**
+**Format:** all-around vision
 
-**Details:** all-around vision
-
-**Location**
-
-**Details:** Senses or Defensive Abilities
+**Location:** Senses or Defensive Abilities

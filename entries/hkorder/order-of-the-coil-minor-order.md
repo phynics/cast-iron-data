@@ -15,37 +15,21 @@ kind = "class_option"
 group = "hellknight-order"
 +++
 
-**Symbol**
+**Symbol:** Headless snake circling three drops of poison
 
-**Details:** Headless snake circling three drops of poison
+**Headquarters:** New Krane, west of Eleder
 
-**Headquarters**
+**Leader:** Lictor Vitova Racnhe (NE female human ranger 7, Hellknight 3)
 
-**Details:** New Krane, west of Eleder
+**Members:** Colonialists, imperialists, racists
 
-**Leader**
+**Armor Features:** Fanged helmet, snake-like visage on breastplate
 
-**Details:** Lictor Vitova Racnhe (NE female human ranger 7, Hellknight 3)
+**Favored Weapon:** [Greataxe](ref/eq-weapon/greataxe)
 
-**Members**
+**Reckoning:** Bite your own flesh
 
-**Details:** Colonialists, imperialists, racists
-
-**Armor Features**
-
-**Details:** Fanged helmet, snake-like visage on breastplate
-
-**Favored Weapon**
-
-**Details:** [Greataxe](ref/eq-weapon/greataxe)
-
-**Reckoning**
-
-**Details:** Bite your own flesh
-
-**Analagous Order**
-
-**Details:** [Order of the Nail](ref/hkorder/order-of-the-nail)
+**Analagous Order:** [Order of the Nail](ref/hkorder/order-of-the-nail)
 
 Among the smallest Hellknight factions, the Order of the Coil maintains holdings near the Sargavan
 city of Eleder, from where they viciously seek to tame the tribal natives of the country and put an

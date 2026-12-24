@@ -15,37 +15,21 @@ kind = "class_option"
 group = "hellknight-order"
 +++
 
-**Symbol**
+**Symbol:** Dragon-like creature pierced by three black spears
 
-**Details:** Dragon-like creature pierced by three black spears
+**Headquarters:** Tower of Ordeial, in Senara
 
-**Headquarters**
+**Leader:** Lictor Lesheir "The Spear" Remsaine (LG female human cavalier 5/Hellknight 8)
 
-**Details:** Tower of Ordeial, in Senara
+**Members:** Frontier dwellers, monster hunters, victims of monsters
 
-**Leader**
+**Armor Features:** Bestial bone-and-skull designs
 
-**Details:** Lictor Lesheir "The Spear" Remsaine (LG female human cavalier 5/Hellknight 8)
+**Favored Weapon:** [Longspear](ref/eq-weapon/longspear)
 
-**Members**
+**Reckoning:** Run a bone knife over your skin
 
-**Details:** Frontier dwellers, monster hunters, victims of monsters
-
-**Armor Features**
-
-**Details:** Bestial bone-and-skull designs
-
-**Favored Weapon**
-
-**Details:** [Longspear](ref/eq-weapon/longspear)
-
-**Reckoning**
-
-**Details:** Run a bone knife over your skin
-
-**Analagous Order**
-
-**Details:** [Order of the Scourge](ref/hkorder/order-of-the-scourge)
+**Analagous Order:** [Order of the Scourge](ref/hkorder/order-of-the-scourge)
 
 This small order of Hellknights operates out of the tower of Citadel Ordeial in northeastern
 Cheliax, where it organizes expeditions to seek out and slay a variety of monsters. The order was

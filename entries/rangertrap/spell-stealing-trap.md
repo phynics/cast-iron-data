@@ -17,13 +17,9 @@ group = "ranger-trap"
 
 ### Spell-Stealing Trap (Su)
 
-**Effect:**
-
-**Details:** The target is struck by a burst of abjuration that steals its magical ability. The
+**Effect:** The target is struck by a burst of abjuration that steals its magical ability. The
 target loses 1d4+1 levels of spells (of its choice). A ranger may increase the number of spell
 levels lost by 1d4 for each additional daily use of his trap ability he spends when creating this
 trap.
 
-**Magical Component:**
-
-**Details:** _Scroll of [dispel magic](ref/spell/dispel-magic)_
+**Magical Component:** _Scroll of [dispel magic](ref/spell/dispel-magic)_

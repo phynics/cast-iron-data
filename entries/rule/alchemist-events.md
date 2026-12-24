@@ -19,12 +19,12 @@ kind = "none"
 |01-10|Discovery|
 |11-30|Cold remedy|
 |31-40|Healing potion demand|
-|14-45|Embarrassing affliction|
+|41-45|Embarrassing affliction|
 |46-55|Cosmetic problem|
 |56-70|Accidental poisoning|
 |71-80|Contamination|
 |81-85|Unstable mutation|
-|86-95|Explision|
+|86-95|Explosion|
 |96-100|Outbreak|
 
 **Accidental Poisoning:** An inept employee accidentally poisons one of your customers - enough to

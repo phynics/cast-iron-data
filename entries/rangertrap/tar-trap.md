@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Tar Trap (Ex or Su)
 
-**Effect:**
-
-**Details:** The target is coated in a thin layer of sticky tar unless it succeeds at a Reflex save.
+**Effect:** The target is coated in a thin layer of sticky tar unless it succeeds at a Reflex save.
 It is [entangled](ref/rule/entangled), and becomes susceptible to catching fire from any source of
 flame.
 

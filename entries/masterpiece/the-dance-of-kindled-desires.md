@@ -20,17 +20,11 @@ Each sway and shake of your hips calls up another temptation from the depths of 
 spectator, hapless and drooling, finally succumbs and freely offers up his life, honor, or very soul
 for just a taste of what you have proffered.
 
-**Prerequisites**
+**Prerequisites:** Perform (dance) 5 ranks
 
-**Details:** Perform (dance) 5 ranks
+**Cost:** Feat or 2nd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level bard spell known.
-
-**Effect**
-
-**Details:** Your dance entices one creature within 30 feet that is able to see you, invoking every
+**Effect:** Your dance entices one creature within 30 feet that is able to see you, invoking every
 imaginable vice and craving until finally the desire the creature personally finds most appealing
 overwhelms its thoughts. You always know what your target wants, and, if you have the means to
 provide it, can offer it to the creature in exchange for a specific service. The creature can resist
@@ -40,10 +34,5 @@ fulfill the desire in question. The service can never take more than a day to co
 affected creature gains a +2 bonus on its saving throw if the service requires more than an hour to
 complete.
 
-**Use**
-
-**Details:** 3 bardic performance rounds.
-
-**Action**
-
-**Details:** 3 full rounds.
+**Use:** 3 bardic performance rounds.\
+**Action:** 3 full rounds.

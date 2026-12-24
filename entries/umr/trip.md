@@ -20,10 +20,6 @@ A creature with the trip special attack can attempt to trip its opponent as a fr
 provoking an attack of opportunity if it hits with the specified attack. If the attempt fails, the
 creature is not tripped in return.
 
-**Format**
+**Format:** trip (bite)
 
-**Details:** trip (bite)
-
-**Location**
-
-**Details:** individual attacks
+**Location:** individual attacks

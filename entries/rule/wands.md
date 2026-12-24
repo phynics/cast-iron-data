@@ -43,7 +43,7 @@ the like) provides some clue to the wand's function, and 31-100 indicates no spe
 | --- | --- | --- | --- | --- |
 |01-05|-|-|0|1st|
 |06-60|-|-|1st|1st|
-|61-100|01-606|-|2nd|3rd|
+|61-100|01-60|-|2nd|3rd|
 |-|61-100|01-60|3rd|5th|
 |-|-|61-100|4th|7th|
 

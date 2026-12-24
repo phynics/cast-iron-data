@@ -20,7 +20,7 @@ kind = "none"
 specially treated wildlife blood worth 2,000 gp), F (a compass using a highly sensitive magnetic
 needle worth 10,000 gp), SC (at least 4 and up to 10)\
 **Skill Checks** Knowledge (geography) DC 30, 2 successes; Survival DC 30, 3 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Area** a 2-square-mile region/character level of the primary caster\
 **Duration** permanent (D)\
 **Saving Throw** Will disbelief (if interacted with); **SR** no\

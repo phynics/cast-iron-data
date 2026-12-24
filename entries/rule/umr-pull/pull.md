@@ -23,10 +23,6 @@ creature's description. This ability works only on creatures of a size equal to 
 pulling creature. Creatures pulled in this way do not provoke attacks of opportunity and stop if the
 pull would move them into a solid object or creature.
 
-**Format**
+**Format:** pull (tentacle, 5 feet)
 
-**Details:** pull (tentacle, 5 feet)
-
-**Location**
-
-**Details:** Special Attacks and individual attacks
+**Location:** Special Attacks and individual attacks

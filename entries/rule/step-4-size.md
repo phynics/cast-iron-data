@@ -35,7 +35,7 @@ if they do, you should pay close attention to how these variances affect its oth
 |Size|Minimum CR|Maximum CR|Base Str|Base Dex|Base Con|
 | --- | --- | --- | --- | --- | --- |
 |Fine|-|2|1|18|8|
-|Diminutive|-|3|1|16|8|
+|Diminutive|-|4|1|16|8|
 |Tiny|-|6|2|14|8|
 |Small|-|-|6|12|8|
 |Medium|-|-|10|10|10|

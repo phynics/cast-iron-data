@@ -75,7 +75,7 @@ their own or alongside others with extraordinary talents.
 |3rd|+2|+3|+3|+1|Elemental overflow +1, infusion|
 |4th|+3|+4|+4|+1|Utility wild talent|
 |5th|+3|+4|+4|+1|Infusion, infusion specialization 1, metakinesis (empower)|
-|6th|+4|+5|+5|+2|Elemental overflow +2, internal buffer +1, utility wild talent|
+|6th|+4|+5|+5|+2|Elemental overflow +2, internal buffer 1, utility wild talent|
 |7th|+5|+5|+5|+2|Expanded element|
 |8th|+6/+1|+6|+6|+2|Infusion specialization 2, utility wild talent|
 |9th|+6/+1|+6|+6|+3|Elemental overflow +3, infusion, metakinesis (maximize)|
@@ -369,7 +369,7 @@ differ, each subsystem is customized to best serve that class, emulate the abili
 classic fantasy archetypes, and expand players' freedom to design exactly the characters they
 desire.
 
-**Aquakinetcist**
+**Aquakineticist**
 
 **Class:** kineticist
 
@@ -558,7 +558,7 @@ into the ambient elemental nature of the land surrounding them.
 
 |Archetype|Alignment|Burn|Class Skills|Elemental Defense|Elemental Focus|Elemental Overflow|Expanded Element|Gather Power|Infusions|1st-level Infusion|3rd-level Infusion|5th-level Infusion|9th-level Infusion|11th-level Infusion|13th-level Infusion|19th-level Infusion|Infusion Specialization|Internal Buffer|Key Ability Score|Kinetic Blast|Metakinesis|Metakinetic Master|Omnikinesis|Supercharge|Wild Talents|Utility Wild Talents|2nd-level Utility Wild Talent|4th-level Utility Wild Talent|6th-level Utility Wild Talent|8th-level Utility Wild Talent|10th-level Utility Wild Talent|12th-level Utility Wild Talent|13th-level Utility Wild Talent|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Aquakinetcist](ref/arc-kineticist/aquakinetcist)||||X|X||X||||||||||||||||||||X||X|||||
+|[Aquakineticist](ref/arc-kineticist/aquakinetcist)||||X|X||X||||||||||||||||||||X||X|||||
 |[Arakineticist](ref/arc-kineticist/arakineticist)||||||||||||||||||||||||||||X|X|X|||X|
 |[Blightburner](ref/arc-kineticist/blightburner)||||X|X|X||X||||||||||X|||||||||X|||||||
 |[Blighted Defiler](ref/arc-kineticist/blighted-defiler)|X|||X||||X||||||||||X|X||||X|||||||||||

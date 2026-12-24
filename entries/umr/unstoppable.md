@@ -23,10 +23,6 @@ shaken, sickened, staggered, or stunned. All other conditions and effects remain
 resulting from the same spell or effect that caused the selected condition. It can use this ability
 at the start of its turn even if a condition would prevent it from acting.
 
-**Format**
+**Format:** unstoppable
 
-**Details:** unstoppable
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

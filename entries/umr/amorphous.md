@@ -18,10 +18,6 @@ kind = "none"
 
 The creature is malleable. It is immune to precision damage (like sneak attacks) and critical hits.
 
-**Format**
+**Format:** amorphous
 
-**Details:** amorphous
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

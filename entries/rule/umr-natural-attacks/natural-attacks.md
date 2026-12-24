@@ -63,10 +63,6 @@ _(Individual creatures vary from values below as appropriate.)_
 |Talons|-|1|1d2|1d3|1d4|1d6|1d8|2d6|2d8|S|Primary|
 |Other|-|1|1d2|1d3|1d4|1d6|1d8|2d6|2d8|B, S, and/or P|Secondary|
 
-**Format**
+**Format:** bite +5 (1d6+1), 2 claws +5 (1d4+2), 4 tentacles +0 (1d4+1)
 
-**Details:** bite +5 (1d6+1), 2 claws +5 (1d4+2), 4 tentacles +0 (1d4+1)
-
-**Location**
-
-**Details:** Melee and Ranged
+**Location:** Melee and Ranged

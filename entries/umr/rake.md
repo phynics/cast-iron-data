@@ -23,10 +23,6 @@ damage caused by these attacks are included in the creature's description. A mon
 ability must begin its turn already grappling to use its rake - it can't begin a grapple and rake in
 the same turn.
 
-**Format**
+**Format:** rake (2 claws +8, 1d4+2)
 
-**Details:** rake (2 claws +8, 1d4+2)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

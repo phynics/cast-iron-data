@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Decoy Trap (Su)
 
-**Effect:**
-
-**Details:** The trap creates a shadowy humanoid figment that appears to move away from the
+**Effect:** The trap creates a shadowy humanoid figment that appears to move away from the
 triggering creature or that follows a simple program of no more than 25 words defined by the ranger
 at the time when the trap is set. Unless programmed otherwise, the figment appears 60 feet away from
 the triggering creature or as close to that distance as possible, and then moves away toward the

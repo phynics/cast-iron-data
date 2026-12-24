@@ -17,10 +17,8 @@ group = "ranger-trap"
 
 ### Blighted Mark Trap (Ex or Su)
 
-**Effect:**
-
-**Details:** This trap stains the victim with blighted plant matter, increasing its susceptibility
-to the attacks of creatures created or enthralled by the affliction.
+**Effect:** This trap stains the victim with blighted plant matter, increasing its susceptibility to
+the attacks of creatures created or enthralled by the affliction.
 
 The target takes a -2 penalty to Armor Class against the attacks of creatures closely affiliated
 with the specific blight (typically demons, fey, plants, or undead) and on saving throws against

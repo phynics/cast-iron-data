@@ -21,7 +21,7 @@ kind = "none"
 aspergillums, worth 25,000 gp total), SC (at least 4 and up to 12)\
 **Skill Checks** Knowledge (nature or local; see below) DC 32, 4 successes; Spellcraft DC 32, 2
 successes; Sleight of Hand DC 32, 2 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Area** one 20-ft. cube/character level of the primary caster\
 **Duration** permanent (D)\
 **Saving Throw** Will disbelief (if interacted with); **SR** no\

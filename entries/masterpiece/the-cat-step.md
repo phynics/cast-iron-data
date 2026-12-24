@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 Your agile dancing allows you and others to fall safely and land gracefully.
 
-**Prerequisites**
+**Prerequisites:** Perform (dance) 5 ranks
 
-**Details:** Perform (dance) 5 ranks
+**Cost:** Feat or 2nd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level bard spell known.
-
-**Effect**
-
-**Details:** This quick dance is a series of small steps culminating in a series of leaps. When you
+**Effect:** This quick dance is a series of small steps culminating in a series of leaps. When you
 complete the performance, for the next 10 minutes you treat any distance fallen as if it were a
 number of feet shorter equal to half your bard level × 5. You may spend the first minute of this
 effect demonstrating the dance to a number of creatures up to
@@ -36,10 +30,5 @@ effect demonstrating the dance to a number of creatures up to
 Perform (dance) check, they also gain the benefits of this masterpiece for the remainder of its
 duration.
 
-**Use**
-
-**Details:** 4 bardic performance rounds.
-
-**Action**
-
-**Details:** 4 full rounds.
+**Use:** 4 bardic performance rounds.\
+**Action:** 4 full rounds.

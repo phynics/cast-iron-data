@@ -15,37 +15,21 @@ kind = "class_option"
 group = "hellknight-order"
 +++
 
-**Symbol**
+**Symbol:** Three shattered femurs with a starburst of bone shards
 
-**Details:** Three shattered femurs with a starburst of bone shards
+**Headquarters:** Citadel Gheisteno, in the Menador Mountains along the Chelish-Nidalese border
 
-**Headquarters**
+**Leader:** Lictor Enwar Shokneir (LE male human graveknight fighter 5/Hellknight 10)
 
-**Details:** Citadel Gheisteno, in the Menador Mountains along the Chelish-Nidalese border
+**Members:** Undead Hellknights
 
-**Leader**
+**Armor Features:** Spiked helm, horned fiend-skull breastplate
 
-**Details:** Lictor Enwar Shokneir (LE male human graveknight fighter 5/Hellknight 10)
+**Favored Weapon:** [Heavy flail](ref/eq-weapon/heavy-flail)
 
-**Members**
+**Reckoning:** Strike your femur repeatedly
 
-**Details:** Undead Hellknights
-
-**Armor Features**
-
-**Details:** Spiked helm, horned fiend-skull breastplate
-
-**Favored Weapon**
-
-**Details:** [Heavy flail](ref/eq-weapon/heavy-flail)
-
-**Reckoning**
-
-**Details:** Strike your femur repeatedly
-
-**Analagous Order**
-
-**Details:** None
+**Analagous Order:** None
 
 One of several bands of mercenaries dubbed Hellknights during the Chelish civil war, the skull-clad
 Order of the Crux refused to disband after the revolution. Hunted down and destroyed by the

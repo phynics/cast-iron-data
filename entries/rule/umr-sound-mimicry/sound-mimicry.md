@@ -26,10 +26,6 @@ creature cannot duplicate the effects of magical abilities (such as bardic perfo
 abilities. This ability does not allow the creature to speak or understand languages it doesn't
 know.
 
-**Format**
+**Format:** sound mimicry (voices)
 
-**Details:** sound mimicry (voices)
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

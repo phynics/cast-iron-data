@@ -22,10 +22,6 @@ have a level higher than 1 + 1/2 the creature's CR. A 0-level spell counts as 1/
 this total. The creature can cast each of these spells once per day. Its caster level is equal to
 its Hit Dice. It uses its Wisdom or Charisma (whichever is higher) to determine its spell DCs.
 
-**Format**
+**Format:** simple divine spellcasting
 
-**Details:** simple divine spellcasting
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

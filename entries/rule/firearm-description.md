@@ -40,5 +40,3 @@ than shoved down the muzzle.
 
 Those who wield guns have a number of options when it comes to loading their weapons, and often need
 gunsmith's kits to provide proper care and upkeep for their firearms.
-
-Firearms and gear can be found here.

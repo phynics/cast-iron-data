@@ -23,10 +23,6 @@ objects or is harmless). Constructs are not subject to ability damage, ability d
 exhaustion, fatigue, or nonlethal damage. Constructs are not at risk of death from taking
 [massive damage](ref/rule/loss-of-hit-points).
 
-**Format**
+**Format:** construct traits
 
-**Details:** construct traits
-
-**Location**
-
-**Details:** Immune
+**Location:** Immune

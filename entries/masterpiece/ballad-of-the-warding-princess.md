@@ -18,18 +18,12 @@ group = "bardic-masterpiece"
 
 The words of your poem weave around your allies and deflect attacks.
 
-**Prerequisites**
+**Prerequisites:** Perform (oratory) or Perform (sing) 10 ranks. This masterpiece can be learned
+from the ancient folio [Songs of Shazathared](ref/eq-misc/songs-of-shazathared)
 
-**Details:** Perform (oratory) or Perform (sing) 10 ranks. This masterpiece can be learned from the
-ancient folio [Songs of Shazathared](ref/eq-misc/songs-of-shazathared)
+**Cost:** Feat or 4th-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 4th-level bard spell known.
-
-**Effect**
-
-**Details:** The soothing words of this ballad tell of a benevolent genie princess and the shelter
+**Effect:** The soothing words of this ballad tell of a benevolent genie princess and the shelter
 she extended to her allies from mundane and magical depredations. The refrain seems to hang in the
 air each time it is repeated. When you complete the performance, the words whirl around you like an
 invisible cloying buffer for the next 10 minutes, reducing your base movement to half your normal
@@ -40,10 +34,5 @@ this masterpiece, but you must expend 1 round of bardic performance for each cre
 yourself to receive the cloying buffer. Creatures that leave the area lose this bonus, and do not
 regain it by moving back within the area.
 
-**Use**
-
-**Details:** 5 bardic performance rounds, +1 round per additional creature affected.
-
-**Action**
-
-**Details:** 1 minute.
+**Use:** 5 bardic performance rounds, +1 round per additional creature affected.\
+**Action:** 1 minute.

@@ -31,10 +31,6 @@ creature's descriptive text). A trampling creature can only deal its trampling d
 once per round, no matter how many times its movement takes it over a target creature. A trampling
 creature can move up to twice its land speed as part of the trample.
 
-**Format**
+**Format:** trample (2d6+9, DC 20)
 
-**Details:** trample (2d6+9, DC 20)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

@@ -32,10 +32,6 @@ not deal energy damage.
 |Gargantuan|4d6|
 |Colossal|4d8|
 
-**Format**
+**Format:** lingering breath (2d6 fire, 5 rounds)
 
-**Details:** lingering breath (2d6 fire, 5 rounds)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

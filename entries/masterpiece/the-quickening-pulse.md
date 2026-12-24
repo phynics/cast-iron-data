@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 Your driving notes cause unnatural heart rates in your opponents.
 
-**Prerequisites**
+**Prerequisites:** Perform (percussion) 7 ranks or Perform (wind) 7 ranks
 
-**Details:** Perform (percussion) 7 ranks or Perform (wind) 7 ranks
+**Cost:** Feat or 3rd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 3rd-level bard spell known.
-
-**Effect**
-
-**Details:** You create a musical tempo that first mirrors your enemies' heartbeats, and then
+**Effect:** You create a musical tempo that first mirrors your enemies' heartbeats, and then
 quickens them to dangerous levels. When you complete the performance, all enemies within 30 feet who
 can hear your performance must save or take 1d6 points of damage as their pounding heart causes them
 to sweat blood. Creatures that are immune to critical hits are unaffected by this ability.
@@ -37,10 +31,5 @@ Each round that you continue the performance adds another round to the [bleed](r
 effect. Abilities that extend the duration of a bardic performance (such as
 [Lingering Performance](ref/feat/lingering-performance)) affect this masterpiece.
 
-**Use**
-
-**Details:** 1 bardic performance round per round of bleed.
-
-**Action**
-
-**Details:** 1 standard action.
+**Use:** 1 bardic performance round per round of bleed.\
+**Action:** 1 standard action.

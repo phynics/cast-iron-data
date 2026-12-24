@@ -64,6 +64,6 @@ members or man additional weapons.
 |[Rowboat](ref/eq-misc/rowboat)|9|20|+2|30 feet|0|2d6+6|1|1/3|
 |[Keelboat](ref/eq-misc/keelboat)|8|60|+4|30 feet\*|1|2d6+6|2|4/15+100|
 |[Longship](ref/eq-misc/longship)|6|75|+5|60 feet\*|1|4d6+18|3|50/75+100|
-|[Sailing ship](ref/eq-misc/sailing-ship)|6|125|+6|60 feet\* (sails only)|2|3d6+12|3|20/50+100|
-|[Warship](ref/eq-misc/warship)|2|175|+7|60 feet\*|3|3d6+12|4|60/80+100|
-|[Galley](ref/eq-misc/galley)|2|200|+8|90 feet\*|4|6d6+24|4|200/250+100|
+|[Sailing ship](ref/eq-misc/sailing-ship)|6|125|+6|60 feet\* (sails only)|2|3d6+12|3|20/50+120|
+|[Warship](ref/eq-misc/warship)|2|175|+7|60 feet\*|3|3d6+12|4|60/80+160|
+|[Galley](ref/eq-misc/galley)|2|200|+8|90 feet\*|4|6d6+24|4|200/250+200|

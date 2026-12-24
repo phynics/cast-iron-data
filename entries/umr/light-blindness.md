@@ -20,10 +20,6 @@ Creatures with light blindness are [blinded](ref/misc/blinded) for 1 round if ex
 light, such as sunlight or the [daylight](ref/spell/daylight) spell. Such creatures are
 [dazzled](ref/misc/dazzled) as long as they remain in areas of bright light.
 
-**Format**
+**Format:** light blindness
 
-**Details:** light blindness
-
-**Location**
-
-**Details:** Weaknesses
+**Location:** Weaknesses

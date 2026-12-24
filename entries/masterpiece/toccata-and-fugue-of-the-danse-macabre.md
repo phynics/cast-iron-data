@@ -19,17 +19,11 @@ group = "bardic-masterpiece"
 Your spooky music blurs the boundaries between life and death, confusing the senses of undead
 creatures.
 
-**Prerequisites**
+**Prerequisites:** Perform (keyboard) or Perform (wind) 4 ranks
 
-**Details:** Perform (keyboard) or Perform (wind) 4 ranks
+**Cost:** Feat or 2nd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level bard spell known.
-
-**Effect**
-
-**Details:** The complex notes and layered repetitions of this masterpiece bring to mind the
+**Effect:** The complex notes and layered repetitions of this masterpiece bring to mind the
 countless dead of ages past and suffuse those who listen to it with a subtle melancholia and grim
 acceptance of the temporary nature of life. Starting with a trio of notes, repeated frequently and
 with evergreater insistence, it becomes a whirling, head-spinning vortex of sound.
@@ -46,11 +40,6 @@ receiving the dedication remains hidden so long as he does not break the effect 
 dedicate a refrain multiple times in the performance (up to once per round) as long as you spend 1
 round of bardic performance each time for the ally receiving a dedication.
 
-**Use**
-
-**Details:** 1 bardic performance round per round of the performance, +1 round per ally affected, +1
-round per dedicated refrain.
-
-**Action**
-
-**Details:** 1 minute.
+**Use:** 1 bardic performance round per round of the performance, +1 round per ally affected, +1
+round per dedicated refrain.\
+**Action:** 1 minute.

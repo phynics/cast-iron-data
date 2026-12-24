@@ -20,7 +20,7 @@ kind = "none"
 aberration worth at least 7,500 gp and a book, painting, or section of sheet music), SC (up to 12)\
 **Skill Checks** Knowledge (arcana or history) DC 37, 2 successes; Knowledge (planes or religion) DC
 37, 2 successes; Spellcraft DC 37, 4 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./2 character levels of the primary caster)\
 **Target** one object\
 **Duration** instantaneous; see text\
 **Saving Throw** see text; **SR** see text\

@@ -27,8 +27,6 @@ infuses a specific area, and often multiple haunted areas exist within a single 
 classic haunted house isn't a single haunt, but usually a dozen or more haunted areas spread
 throughout the structure.
 
-Find a list of haunts here.
-
 ::: entry-link
 target = "ref/rule/haunt-rules"
 title = "Haunt Rules"

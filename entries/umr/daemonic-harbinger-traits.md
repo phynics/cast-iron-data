@@ -27,10 +27,6 @@ transition from unique daemon to a horseman. It possesses several traits, as sum
 - The harbinger can grant spells to its worshipers. Granting spells does not require any specific
   action on its behalf. The specific domains and favored weapon and listed in the monster's entry.
 
-**Format**
+**Format:** daemonic harbinger traits
 
-**Details:** daemonic harbinger traits
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

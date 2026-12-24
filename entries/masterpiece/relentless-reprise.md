@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 Your song replays endlessly in your target's mind, sapping resolve and sanity.
 
-**Prerequisites**
+**Prerequisites:** Perform (keyboard, sing, string, or wind) 4 ranks
 
-**Details:** Perform (keyboard, sing, string, or wind) 4 ranks
+**Cost:** Feat or 2nd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level bard spell known.
-
-**Effect**
-
-**Details:** Whenever you end a bardic performance, you can add a quick reprise that makes it
+**Effect:** Whenever you end a bardic performance, you can add a quick reprise that makes it
 unnaturally catchy. Any creature within 30 feet of you when you finish your performance will run the
 risk of having your tune replaying endlessly in its mind. Unless the creature succeeds on a Will
 saving throw (DC = 10 + 1/2 your bard level + your Charisma modifier), the tune distracts it for 1
@@ -40,10 +34,5 @@ after rest, the creature can attempt a new Will saving throw to shake off the re
 it fails, the creature takes 1d2 points of [Wisdom damage](ref/rule/ability-damage-drain) (or 1d4
 points of [sanity damage](ref/rule/sanity)). This is a curse effect with audible components.
 
-**Use**
-
-**Details:** 1 round of bardic performance.
-
-**Action**
-
-**Details:** 1 immediate action.
+**Use:** 1 round of bardic performance.\
+**Action:** 1 immediate action.

@@ -20,17 +20,11 @@ You use your own life force to create a phantasmagorical impression of eldritch 
 wild, flailing dance and erratic tones. The performance unravels and remakes the fabric of reality
 around you according to your designs.
 
-**Prerequisites**
+**Prerequisites:** Perform (dance, sing, or string) 13 ranks
 
-**Details:** Perform (dance, sing, or string) 13 ranks
+**Cost:** Feat or 5th-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 5th-level bard spell known.
-
-**Effect**
-
-**Details:** When you enact this unnerving bardic performance, you take 2 points of
+**Effect:** When you enact this unnerving bardic performance, you take 2 points of
 [Constitution drain or Wisdom drain](ref/rule/ability-damage-drain) (your choice) to create an
 effect similar to [limited wish](ref/spell/limited-wish), except that the effect is interpreted by
 an alien entity of the Dark Tapestry. If you have at least 17 ranks in Perform (dance, sing, or
@@ -40,10 +34,5 @@ effects of a [wish](ref/spell/wish) with this performance. The GM interprets how
 effects of this bardic performance are granted by the entity that you contact. This performance has
 audible and visual components.
 
-**Use**
-
-**Details:** 1 round of bardic performance.
-
-**Action**
-
-**Details:** 1 full round action.
+**Use:** 1 round of bardic performance.\
+**Action:** 1 full round action.

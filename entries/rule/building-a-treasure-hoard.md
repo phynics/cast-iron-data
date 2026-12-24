@@ -105,5 +105,5 @@ tempered with good common sense by the GM.
 |Magic Item Category|Average Value|
 | --- | --- |
 |Minor Item|1,000 gp|
-|Medium Item|4,000 gp|
+|Medium Item|10,000 gp|
 |Major Item|40,000 gp|

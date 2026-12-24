@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Infected Snare Trap (Ex or Su)
 
-**Effect:**
-
-**Details:** A ranger can add this only to a [snare trap](ref/rangertrap/snare-trap).
+**Effect:** A ranger can add this only to a [snare trap](ref/rangertrap/snare-trap).
 
 The snare is made of diseased materials, which contain an aggressive blight that saps the energy and
 bodily health from the target creature.

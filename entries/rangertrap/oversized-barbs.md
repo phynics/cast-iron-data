@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Oversized Barbs (Ex or Su)
 
-**Effect:**
-
-**Details:** The target is speared with barbs that penetrate and protrude from its body, making
+**Effect:** The target is speared with barbs that penetrate and protrude from its body, making
 squeezing, climbing, and swimming challenging.
 
 The trap implants 1d4+1 barbs, each dealing 1 point of damage. A successful Reflex save halves the

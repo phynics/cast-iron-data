@@ -19,10 +19,6 @@ kind = "none"
 The creature drains blood at the end of its turn if it grapples a foe, dealing
 [Constitution damage](ref/rule/ability-damage-drain).
 
-**Format**
+**Format:** blood drain (1d2 Con)
 
-**Details:** blood drain (1d2 Con)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

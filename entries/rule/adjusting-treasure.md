@@ -31,8 +31,8 @@ are the same for all items in a category.
 |3rd|150 gp|450 gp|900 gp|
 |4th|300 gp|900 gp|1,800 gp|
 |5th|525 gp|1,575 gp|3,150 gp|
-|6th|80 gp|2,400 gp|4,800 gp|
-|7th|1,750 gp|3,525 gp|7,050 gp|
+|6th|800 gp|2,400 gp|4,800 gp|
+|7th|1,175 gp|3,525 gp|7,050 gp|
 |8th|1,650 gp|4,950 gp|9,900 gp|
 |9th|2,300 gp|6,900 gp|13,800 gp|
 |10th|3,100 gp|9,300 gp|18,600 gp|

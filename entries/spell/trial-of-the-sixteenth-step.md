@@ -18,7 +18,7 @@ kind = "none"
 **Casting Time** 60 minutes\
 **Components** V, S, F (a ring or amulet worth at least 5,000 gp), SC (up to 4)\
 **Skill Checks** Bluff DC 29, 3 successes; Knowledge (religion) DC 29, 3 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Target** one creature; see text\
 **Duration** 1 week; see text\
 **Saving Throw** none; **SR** no\

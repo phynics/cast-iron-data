@@ -31,10 +31,6 @@ text).
 Creatures with the grab special attack receive a +4 bonus on combat maneuver checks to start and
 maintain a grapple.
 
-**Format**
+**Format:** grab
 
-**Details:** grab
-
-**Location**
-
-**Details:** individual attacks
+**Location:** individual attacks

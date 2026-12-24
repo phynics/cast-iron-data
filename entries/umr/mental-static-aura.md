@@ -26,10 +26,6 @@ are concentrating on an active spell or effect. Failing it means that they cease
 the spell or effect. Creatures with this ability are immune to its effects and can cast spells
 normally.
 
-**Format**
+**Format:** mental static (DC 18)
 
-**Details:** mental static (DC 18)
-
-**Location**
-
-**Details:** Aura
+**Location:** Aura

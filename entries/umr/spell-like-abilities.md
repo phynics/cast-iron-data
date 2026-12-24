@@ -44,10 +44,6 @@ different classes. A monster's spell-like abilities are presumed to be the sorce
 If the spell in question is not a sorcerer/wizard spell, then default to cleric, druid, bard,
 paladin, or ranger, in that order.
 
-**Format**
+**Format:** _At will_—[burning hands](ref/spell/burning-hands) (DC 13)
 
-**Details:** _At will_—[burning hands](ref/spell/burning-hands) (DC 13)
-
-**Location**
-
-**Details:** Spell-Like Abilities
+**Location:** Spell-Like Abilities

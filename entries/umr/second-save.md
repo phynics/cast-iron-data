@@ -23,10 +23,6 @@ creature as if it had succeeded at its initial saving throw. If the effect alrea
 saving throw on a later turn to break the effect (such as for hold monster), this ability is in
 addition to the extra saving throw from the effect.
 
-**Format**
+**Format:** second save
 
-**Details:** second save
-
-**Location**
-
-**Details:** After saving throws
+**Location:** After saving throws

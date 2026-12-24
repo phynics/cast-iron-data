@@ -20,10 +20,6 @@ Some attacks or special abilities cause [ability damage or drain](ref/rule/abili
 While ability damage can be healed naturally, ability drain is permanent and can be restored only
 through magic.
 
-**Format**
+**Format:** 1d4 Str drain
 
-**Details:** 1d4 Str drain
-
-**Location**
-
-**Details:** Special Attacks and individual attacks
+**Location:** Special Attacks and individual attacks

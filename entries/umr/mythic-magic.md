@@ -20,10 +20,6 @@ Up to three times per day, when the creature casts a spell, it can cast the myth
 (as with all mythic spells, the creature must expend mythic power to cast a mythic spell in this
 way).
 
-**Format**
+**Format:** mythic magic 3/day
 
-**Details:** mythic magic 3/day
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

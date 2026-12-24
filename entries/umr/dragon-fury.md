@@ -19,10 +19,6 @@ kind = "none"
 If a mythic dragon confirms a critical hit with a natural weapon, it adds its dragon blood damage to
 the damage dealt by the natural attack.
 
-**Format**
+**Format:** dragon fury (1d6 fire)
 
-**Details:** dragon fury (1d6 fire)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

@@ -19,7 +19,7 @@ kind = "none"
 **Components** V, S, M (black diamond dust worth 10,000 gp), SC (at least 8, up to 16)\
 **Skill Checks** Knowledge (geography) DC 36, 2 successes; Knowledge (planes) DC 36, 3 successes;
 Knowledge (religion) DC 36, 2 successes; Spellcraft DC 36, 2 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Effect** up to 20 10-ft. cubes/character level of the primary caster\
 **Duration** 10 minutes/character level of the primary caster; see text\
 **Saving Throw** none; **SR** no\

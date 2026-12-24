@@ -19,10 +19,6 @@ kind = "none"
 If the creature is in sunlight (but not in an area of [daylight](ref/spell/daylight) or similar
 spells), it cannot attack and is staggered.
 
-**Format**
+**Format:** sunlight powerlessness
 
-**Details:** sunlight powerlessness
-
-**Location**
-
-**Details:** Weaknesses
+**Location:** Weaknesses

@@ -18,27 +18,16 @@ group = "bardic-masterpiece"
 
 Your music makes animals act like people.
 
-**Prerequisites**
+**Prerequisites:** Perform (string) or Perform (wind) 11 ranks
 
-**Details:** Perform (string) or Perform (wind) 11 ranks
+**Cost:** Feat or 4th-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 4th-level bard spell known.
-
-**Effect**
-
-**Details:** In the Varisian musical The Bear, a lively tune plays whenever the eponymous animal
+**Effect:** In the Varisian musical The Bear, a lively tune plays whenever the eponymous animal
 tumbles onto stage. When played with skill, the song actually has the power to grant an animal
 temporary intelligence. Choose a non-hostile animal within line of sight that can see and hear you
 perform. This masterpiece affects the target as the [awaken](ref/spell/awaken) spell for as long as
 you maintain the performance. Abilities that extend the duration of a bardic performance (such as
 [Lingering Performance](ref/feat/lingering-performance)) affect this masterpiece.
 
-**Use**
-
-**Details:** 1 round of bardic performance per round.
-
-**Action**
-
-**Details:** 1 full round.
+**Use:** 1 round of bardic performance per round.\
+**Action:** 1 full round.

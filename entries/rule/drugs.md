@@ -31,5 +31,3 @@ effects but increase the ability damage and potential for addiction.
 
 Drugs can be manufactured using Craft (alchemy). The DC to make a drug is equal to its addiction DC.
 Rolling a natural 1 on a Craft skill check while making a drug exposes the crafter to the drug.
-
-The full list of drugs can be found here.

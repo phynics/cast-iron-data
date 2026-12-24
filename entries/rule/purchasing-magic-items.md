@@ -77,5 +77,5 @@ subject to GM discretion.
 |-|41-50|36-45|Rods|
 |47-81|51-65|46-55|Scrolls|
 |-|66-68|56-75|Staves|
-|82-91|69-83|56-80|Wands|
+|82-91|69-83|76-80|Wands|
 |92-100|84-100|81-100|Wondrous items|

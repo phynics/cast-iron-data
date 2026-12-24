@@ -19,17 +19,11 @@ group = "bardic-masterpiece"
 You affect the mood of listeners by celebrating the defeat of the First Linnorm King at the claws of
 Fafnheir, the Father of All Linnorms.
 
-**Prerequisites**
+**Prerequisites:** Perform (string) or Perform (wind) 6 ranks
 
-**Details:** Perform (string) or Perform (wind) 6 ranks
+**Cost:** Feat or 2nd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level bard spell known.
-
-**Effect**
-
-**Details:** This stirring pibroch reminds dragons of a significant victory by one of the legendary
+**Effect:** This stirring pibroch reminds dragons of a significant victory by one of the legendary
 heroes of their kind and fills lesser races with a feeling of frustration and rage. Any creature of
 the [dragon](ref/type/dragon) type that hears the entire performance must succeed at a Will save to
 avoid having her [attitude](ref/skill/diplomacy) toward the performer and his allies improved by two
@@ -43,10 +37,5 @@ These effects last for 1 minute per bard level, or until he or his comrades do a
 the mood of the dragon, or improve the mood of those affected otherwise. Multiple uses of this
 masterpiece cannot improve or worsen attitudes more than two steps.
 
-**Use**
-
-**Details:** 2 bardic performance rounds.
-
-**Action**
-
-**Details:** 2 full rounds.
+**Use:** 2 bardic performance rounds.\
+**Action:** 2 full rounds.

@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Transpositional Trap (Su)
 
-**Effect:**
-
-**Details:** This pair of traps causes any creature that steps in one of the traps to be teleported
+**Effect:** This pair of traps causes any creature that steps in one of the traps to be teleported
 to the location of the other trap (Will negates), as the spell
 [dimension door](ref/spell/dimension-door). After having been transported, the creature may not take
 any other actions until its next turn.

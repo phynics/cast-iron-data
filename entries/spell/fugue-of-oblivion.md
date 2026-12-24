@@ -19,7 +19,7 @@ kind = "none"
 **Components** V, S, F (a receptacle urn worth at least 1,000 gp per level to be stolen; see below),
 SC (up to 4)\
 **Skill Checks** Bluff DC 35, 3 successes; Heal DC 35, 3 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Target** one living creature\
 **Duration** instantaneous; see text\
 **Saving Throw** Will negates; **SR** yes\

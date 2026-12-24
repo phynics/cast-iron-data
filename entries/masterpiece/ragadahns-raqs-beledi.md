@@ -18,25 +18,14 @@ group = "bardic-masterpiece"
 
 Your expressive dance makes your allies much more limber.
 
-**Prerequisites**
+**Prerequisites:** Perform (dance) 5 ranks
 
-**Details:** Perform (dance) 5 ranks
+**Cost:** Feat or 2nd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level bard spell known.
-
-**Effect**
-
-**Details:** When you complete this performance, choose one target per bard level to gain the
+**Effect:** When you complete this performance, choose one target per bard level to gain the
 benefits of this masterpiece. An affected creature can move through areas at least half its width
 with no penalty for [squeezing](ref/misc/squeezing), and can move through a space at least
 one-quarter its width using the normal penalties for squeezing. This is a polymorph effect.
 
-**Use**
-
-**Details:** 1 round of bardic performance per minute of the effect's duration.
-
-**Action**
-
-**Details:** 1 minute.
+**Use:** 1 round of bardic performance per minute of the effect's duration.\
+**Action:** 1 minute.

@@ -17,11 +17,8 @@ group = "ranger-trap"
 
 ### Summoned Ally Trap (Su)
 
-**Effect:**
-
-**Details:** The trap summons a creature as
-[summon nature's ally I](ref/spell/summon-natures-ally-1) with a caster level equal to the ranger's
-level - 3.
+**Effect:** The trap summons a creature as [summon nature's ally I](ref/spell/summon-natures-ally-1)
+with a caster level equal to the ranger's level - 3.
 
 This trap functions as [summon nature's ally II](ref/spell/summon-natures-ally-2) at 8th level,
 [summon nature's ally III](ref/spell/summon-natures-ally-3) at 11th level, and

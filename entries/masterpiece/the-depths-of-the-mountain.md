@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 Your drumming skills can break solid rock.
 
-**Prerequisites**
+**Prerequisites:** Perform (percussion) 15 ranks or Perform (wind) 15 ranks
 
-**Details:** Perform (percussion) 15 ranks or Perform (wind) 15 ranks
+**Cost:** Feat or 5th-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 5th-level bard spell known.
-
-**Effect**
-
-**Details:** Like a singer shattering a wine glass with a perfect note, your music cracks stone,
+**Effect:** Like a singer shattering a wine glass with a perfect note, your music cracks stone,
 shivering solid rock until it snaps. When you complete the performance, you create a tremor
 identical to an [earthquake](ref/spell/earthquake) spell.
 
@@ -61,10 +55,5 @@ duration of the aftershock.
 structure deals 4d6 points of bludgeoning damage to creatures inside it (Reflex DC 5 half), and the
 creatures inside are pinned beneath the rubble.
 
-**Use**
-
-**Details:** 10 rounds of bardic performance, +1 round for each round of aftershocks.
-
-**Action**
-
-**Details:** 10 full rounds.
+**Use:** 10 rounds of bardic performance, +1 round for each round of aftershocks.\
+**Action:** 10 full rounds.

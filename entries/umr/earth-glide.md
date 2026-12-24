@@ -23,10 +23,6 @@ its presence. A [move earth](ref/spell/move-earth) spell cast on an area contain
 creature flings it back 30 feet, stunning it for 1 round unless it succeeds at a DC 15 Fortitude
 save.
 
-**Format**
+**Format:** earth glide
 
-**Details:** earth glide
-
-**Location**
-
-**Details:** Speed
+**Location:** Speed

@@ -20,17 +20,11 @@ This collection of brooding poetry, all in pentatonic verse, expresses Arrowsong
 her overbearing parents' desire for her to become a spellcaster. Her in-depth analysis of their
 struggles and failings provides great insight into reading and memorizing spells from a spellbook.
 
-**Prerequisites**
+**Prerequisites:** Perform (oratory) 3 ranks
 
-**Details:** Perform (oratory) 3 ranks
+**Cost:** Feat or 1st-level spell known or higher (see text).
 
-**Cost**
-
-**Details:** Feat or 1st-level spell known or higher (see text).
-
-**Effect**
-
-**Details:** Rather than a single work, this masterpiece is a collection of poems from Arrowsong's
+**Effect:** Rather than a single work, this masterpiece is a collection of poems from Arrowsong's
 days living under her scholarly parents, who both desperately wanted their daughter to pursue the
 art of wizardry. Despite the poems' wry tone and the overall distaste for book-learning they
 proclaim, Arrowsong's verse perfectly documents the process of memorizing arcane spells. When you
@@ -53,15 +47,8 @@ associated with that spellbook, as if you had prepared a spell from it. You can 
 per spell level that you have selected with this masterpiece to your list of bard spells known each
 day.
 
-**Use**
+**Use:** 3 rounds of bardic performance per level of the spell.\
+**Action:** 1 hour of meditation.
 
-**Details:** 3 rounds of bardic performance per level of the spell.
-
-**Action**
-
-**Details:** 1 hour of meditation.
-
-**Special**
-
-**Details:** You can gain this masterpiece multiple times. Each time, you must apply it to a
+**Special:** You can gain this masterpiece multiple times. Each time, you must apply it to a
 different bard spell level.

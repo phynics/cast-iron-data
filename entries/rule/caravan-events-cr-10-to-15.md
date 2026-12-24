@@ -66,7 +66,7 @@ below.
 
 |Result|Damage|
 | --- | --- |
-|10|or less 10d6|
+|10 or less|10d6|
 |11-15|8d6|
 |16-20|6d6|
 |21-25|4d6|
@@ -78,7 +78,7 @@ table below.
 
 |Result|Stuck Wagons|
 | --- | --- |
-|10|or less All wagons stuck|
+|10 or less|All wagons stuck|
 |11-15|4 wagons stuck|
 |16-20|3 wagons stuck|
 |21-25|2 wagons stuck|

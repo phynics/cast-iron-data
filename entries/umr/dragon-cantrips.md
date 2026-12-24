@@ -19,10 +19,6 @@ kind = "none"
 If the mythic dragon is able to cast arcane spells, it automatically knows all cantrips for its
 equivalent spellcasting class and can cast them at will.
 
-**Format**
+**Format:** dragon cantrips
 
-**Details:** dragon cantrips
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

@@ -32,13 +32,9 @@ by increasing the casting time as normal for spontaneously casting a metamagic s
 ability grants psychic spellcasting, it also allows the creature to use
 [occult skill unlocks](ref/rule/occult-skill-unlocks).
 
-**Format**
-
-**Details:** Psychic Magic (Sp) (CL 10th; concentration +14) 12
+**Format:** Psychic Magic (Sp) (CL 10th; concentration +14) 12
 PE-[charm person](ref/spell/charm-person) (1 PE, DC 14), [disguise self](ref/spell/disguise-self) (2
 PE), [mind thrust III](ref/spell/mind-thrust-3) (3 PE, DC 16),
 [tower of iron will I](ref/spell/tower-of-iron-will-1) (5 PE)
 
-**Location**
-
-**Details:** before [Spell-Like Abilities](ref/umr/spell-like-abilities)
+**Location:** before [Spell-Like Abilities](ref/umr/spell-like-abilities)

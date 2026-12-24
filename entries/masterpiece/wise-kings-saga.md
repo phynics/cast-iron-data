@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 Your saga magically weaves the counsel of sagacious ancestors into the telling.
 
-**Prerequisites**
+**Prerequisites:** Perform (oratory) or Perform (sing) 15 ranks
 
-**Details:** Perform (oratory) or Perform (sing) 15 ranks
+**Cost:** Feat or 5th-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 5th-level bard spell known.
-
-**Effect**
-
-**Details:** You begin an epic tale of kings and queens in ages past, recounting their lineages and
+**Effect:** You begin an epic tale of kings and queens in ages past, recounting their lineages and
 sage deeds. The epic has no fixed form and has substantial room for improvisation; many bards
 include tales of their own wise ancestors, or the ancestors of noteworthy members of their audience.
 When you activate the performance, one target creature other than you within close range (25 feet +
@@ -37,10 +31,5 @@ performance for the target to receive answers, as your retelling is magically gu
 relevant responses. If you cease the performance before the target has asked all of its questions,
 or if you run out of bardic performance rounds, any remaining questions are lost.
 
-**Use**
-
-**Details:** 10 bardic performance rounds, plus 1 bardic performance round per question.
-
-**Action**
-
-**Details:** 10 minutes.
+**Use:** 10 bardic performance rounds, plus 1 bardic performance round per question.\
+**Action:** 10 minutes.

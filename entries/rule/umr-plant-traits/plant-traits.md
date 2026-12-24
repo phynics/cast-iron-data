@@ -19,10 +19,6 @@ kind = "none"
 [Plants](ref/type/plant) are immune to all mind-affecting effects (charms, compulsions, morale
 effects, patterns, and phantasms), paralysis, poison, polymorph, sleep, and stun.
 
-**Format**
+**Format:** plant traits
 
-**Details:** plant traits
-
-**Location**
-
-**Details:** Immune
+**Location:** Immune

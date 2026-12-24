@@ -22,10 +22,6 @@ save to catch it as a free action. The DC is 15 for a Small rock, 20 for a Mediu
 Large rock. (If the projectile provides a magical bonus on attack rolls, the DC increases by that
 amount.) The creature must be aware of the attack in order to use rock catching.
 
-**Format**
+**Format:** rock catching
 
-**Details:** rock catching
-
-**Location**
-
-**Details:** Defensive Abilities
+**Location:** Defensive Abilities

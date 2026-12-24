@@ -22,10 +22,6 @@ from any diseases or maladies. Allied plant creatures within 30 feet of the crea
 [plant shape](ref/spell/plant-shape-1) or wild shape to take the form of a plant, it gains this fast
 healing in plant form.
 
-**Format**
+**Format:** plantbringer
 
-**Details:** plantbringer
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

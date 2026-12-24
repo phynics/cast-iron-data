@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Toxic Fumes Trap (Ex or Su)
 
-**Modification:**
-
-**Details:** A ranger can add this to a [smoke trap](ref/rangertrap/smoke-trap).
+**Modification:** A ranger can add this to a [smoke trap](ref/rangertrap/smoke-trap).
 
 The smoke this trap creates is extremely noxious. Any breathing creature must succeed at a Fortitude
 saving throw (in addition to the Fortitude save for the smoke trap) or be

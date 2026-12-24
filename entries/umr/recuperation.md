@@ -24,10 +24,6 @@ bardic performance, spells per day, and so on). This rest is treated as 8 hours 
 abilities. This rest doesn't refresh uses of mythic power or any mythic abilities that are limited
 to a number of times per day.
 
-**Format**
+**Format:** recuperation
 
-**Details:** recuperation
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

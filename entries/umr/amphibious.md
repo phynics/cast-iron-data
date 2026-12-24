@@ -19,10 +19,6 @@ kind = "none"
 Creatures with this special quality have the [aquatic](ref/subtype/aquatic) subtype, but they can
 survive indefinitely on land.
 
-**Format**
+**Format:** amphibious
 
-**Details:** amphibious
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

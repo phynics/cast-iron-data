@@ -21,7 +21,7 @@ pleasing to the fiend, such as a sacrifice or trapped soul of CR equal to the fi
 **Skill Checks** Bluff, Diplomacy, or Intimidate DC 34, 4 successes; Knowledge (arcana) DC 34, 1
 success; Knowledge (planes) DC 34, 1 success; Linguistics DC 34, 2 successes; Spellcraft DC 34, 1
 success\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the caster)\
 **Target** one evil outsider\
 **Duration** 1 hour/character level of the caster\
 **Saving Throw** none (see text); **SR** no\

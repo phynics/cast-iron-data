@@ -31,10 +31,6 @@ together within 1 hour of severing. Severed parts that are not reattached wither
 
 A creature must have a Constitution score to have the regeneration ability.
 
-**Format**
+**Format:** regeneration 5 (acid, fire)
 
-**Details:** regeneration 5 (acid, fire)
-
-**Location**
-
-**Details:** hp
+**Location:** hp

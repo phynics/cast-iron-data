@@ -115,4 +115,4 @@ kind = "none"
 |97|[Efreeti bottle](ref/magic-wondrous/efreeti-bottle)|145,000 gp|
 |98|[Cubic gate](ref/magic-wondrous/cubic-gate)|164,000 gp|
 |99|[Iron flask](ref/magic-wondrous/iron-flask)|170,000 gp|
-|10|[Mirror of life trapping](ref/magic-wondrous/mirror-of-life-trapping)|200,000 gp|
+|100|[Mirror of life trapping](ref/magic-wondrous/mirror-of-life-trapping)|200,000 gp|

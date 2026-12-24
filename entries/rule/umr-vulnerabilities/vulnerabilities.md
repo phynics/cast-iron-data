@@ -22,10 +22,6 @@ a vulnerability that is not an energy type instead take a -4 penalty on saves ag
 effects that cause or use the listed vulnerability (such as spells with the light descriptor). Some
 creatures might suffer additional effects, as noted in their descriptions.
 
-**Format**
+**Format:** vulnerable to fire
 
-**Details:** vulnerable to fire
-
-**Location**
-
-**Details:** Weaknesses
+**Location:** Weaknesses

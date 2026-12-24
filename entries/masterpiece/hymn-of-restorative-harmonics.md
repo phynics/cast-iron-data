@@ -19,17 +19,11 @@ group = "bardic-masterpiece"
 You perform a song of such beauty that it touches the soul of any who hear it, allowing them to
 recover from any adverse conditions.
 
-**Prerequisites**
+**Prerequisites:** Perform (sing) or Perform (wind) 6 ranks
 
-**Details:** Perform (sing) or Perform (wind) 6 ranks
+**Cost:** Feat or 3rd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 3rd-level bard spell known.
-
-**Effect**
-
-**Details:** At the end of the round on which you complete this song, all allies within 30 feet who
+**Effect:** At the end of the round on which you complete this song, all allies within 30 feet who
 observed your performance gain a new saving throw to end the ongoing effects of certain debilitating
 conditions. An ally who is exhausted, fatigued, nauseated, sickened, staggered, or stunned as the
 result of a previously failed saving throw can attempt a new saving throw to immediately end one of
@@ -40,10 +34,5 @@ to end prematurely. Effects that did not grant a save to resist (such as the stu
 In addition, anyone who observed this performance gains the effects of
 [delay poison](ref/spell/delay-poison) at a caster level equal to your bard level.
 
-**Use**
-
-**Details:** 3 bardic performance rounds.
-
-**Action**
-
-**Details:** 1 full round.
+**Use:** 3 bardic performance rounds.\
+**Action:** 1 full round.

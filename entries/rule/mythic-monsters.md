@@ -35,8 +35,6 @@ section continues with information on the mythic simple templates and mythic sub
 to create and balance new mythic monsters, and several new universal monster rules used by the
 monsters in this section.
 
-You can find all of the mythic monsters here.
-
 ::: entry-link
 target = "ref/rule/mythic-monster-origins"
 title = "Mythic Monster Origins"

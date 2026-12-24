@@ -20,7 +20,7 @@ kind = "none"
 and up to 7)\
 **Skill Checks** Intimidate DC 31, 2 successes; Knowledge (planes) DC 31, 2 successes; Knowledge
 (religion) DC 31, 4 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Target** one creature\
 **Duration** permanent\
 **Saving Throw** Will negates; **SR** yes\

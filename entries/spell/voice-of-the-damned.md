@@ -19,7 +19,7 @@ kind = "none"
 **Components** V, S, M (a blade worth 150 gp and a parchment), SC (up to the Intelligence modifier
 of the primary caster)\
 **Skill Checks** Diplomacy DC 31, 2 successes; Intimidate DC 31, 2 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./2 levels)\
 **Target** one neutralized haunt\
 **Duration** 1 minute/level\
 **Saving Throw** Will negates; **SR** no\

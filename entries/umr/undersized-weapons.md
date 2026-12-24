@@ -18,10 +18,6 @@ kind = "none"
 
 The creature uses manufactured weapons as if it were one size category smaller it is.
 
-**Format**
+**Format:** undersized weapons
 
-**Details:** undersized weapons
-
-**Location**
-
-**Details:** SQ
+**Location:** SQ

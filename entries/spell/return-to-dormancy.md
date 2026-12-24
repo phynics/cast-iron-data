@@ -20,7 +20,7 @@ kind = "none"
 up to 20)\
 **Skill Checks** Diplomacy or Intimidate DC 36, 2 successes; Knowledge (nature) DC 36, 2 successes;
 Perform (any) DC 36 (see text), 4 successes\
-**Range** medium\
+**Range** medium (100 ft. + 10 ft./character level of the primary caster)\
 **Target** one Colossal creature (minimum 20 HD)\
 **Duration** instantaneous, see text\
 **Saving Throw** Will negates; **SR** no\

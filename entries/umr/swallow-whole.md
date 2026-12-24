@@ -31,10 +31,6 @@ out, the swallowing creature cannot use swallow whole again until the damage is 
 swallowed creature escapes the grapple, it ends up back in the attacker's mouth, where it may be
 bitten or swallowed again.
 
-**Format**
+**Format:** swallow whole (5d6 acid damage, AC 15, 18 hp)
 
-**Details:** swallow whole (5d6 acid damage, AC 15, 18 hp)
-
-**Location**
-
-**Details:** Special Attacks
+**Location:** Special Attacks

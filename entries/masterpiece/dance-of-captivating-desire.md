@@ -18,17 +18,11 @@ group = "bardic-masterpiece"
 
 A creation of Calistria's priesthood, this swaying, sensuous dance fans the fires of lust.
 
-**Prerequisites**
+**Prerequisites:** Perform (dance) 5 ranks
 
-**Details:** Perform (dance) 5 ranks
+**Cost:** Feat or 2nd-level bard spell known.
 
-**Cost**
-
-**Details:** Feat or 2nd-level bard spell known.
-
-**Effect**
-
-**Details:** When you begin this performance, select one creature within 30 feet to become
+**Effect:** When you begin this performance, select one creature within 30 feet to become
 overwhelmed by lustful feelings toward you. Each round, the target must attempt a Will save. If the
 target would not normally be attracted to you, it receives a +4 bonus on its saving throws. For each
 failure, the DCs of your Bluff and Diplomacy checks against that creature are reduced by 2 (to a
@@ -36,10 +30,5 @@ maximum reduction of 10) and the target takes a -1 penalty on Will saving throws
 effects that you create (to a maximum of -5). These penalties last for 1 minute after the
 performance ends.
 
-**Use**
-
-**Details:** 1 round of bardic performance per round.
-
-**Action**
-
-**Details:** 1 standard action.
+**Use:** 1 round of bardic performance per round.\
+**Action:** 1 standard action.

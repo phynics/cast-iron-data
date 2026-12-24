@@ -14,7 +14,7 @@ kind = "none"
 +++
 
 ::: statblock
-Ability Type: Spell-Like
+Ability Type: Supernatural or Spell-Like
 :::
 
 Fear attacks can have various effects.

@@ -17,9 +17,7 @@ group = "ranger-trap"
 
 ### Penetrating Trap (Ex or Su)
 
-**Modification:**
-
-**Details:** A ranger can only add this to a [wounding trap](ref/rangertrap/wounding-trap).
+**Modification:** A ranger can only add this to a [wounding trap](ref/rangertrap/wounding-trap).
 
 The damage die of a penetrating trap increases to 1d8. Choose either
 [adamantine](ref/eq-material/adamantine), [cold iron](ref/eq-material/cold-iron), or

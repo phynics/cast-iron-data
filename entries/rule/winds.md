@@ -59,8 +59,8 @@ buildings, and causes similar forms of major destruction.
 |Moderate|11-20 mph|-/-|-|-|-|
 |Strong|21-30 mph|-2/-|Tiny|-|-2|
 |Severe|31-50 mph|-4/-|Small|Tiny|-4|
-|Windstorm|51-74 mph|Impossible/-2|Medium|Small|-8|
-|Hurricane|75-174 mph|Impossible/-4|Large|Medium|-12|
+|Windstorm|51-74 mph|Impossible/-4|Medium|Small|-8|
+|Hurricane|75-174 mph|Impossible/-8|Large|Medium|-12|
 |Tornado|175-300 mph|Impossible/Impossible|Huge|Large|-16|
 
 ###### ^1^ {#footnote-1}

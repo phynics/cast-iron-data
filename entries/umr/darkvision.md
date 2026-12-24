@@ -20,10 +20,6 @@ A creature with darkvision can see in total darkness, usually to a range of 60 f
 range, the creature can see as clearly as a sighted creature could see in an area of bright light.
 Darkvision is black and white only but otherwise like normal sight.
 
-**Format**
+**Format:** darkvision 60 ft.
 
-**Details:** darkvision 60 ft.
-
-**Location**
-
-**Details:** Senses
+**Location:** Senses

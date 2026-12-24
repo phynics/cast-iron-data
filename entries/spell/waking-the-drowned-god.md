@@ -19,7 +19,7 @@ kind = "none"
 **Components** V, S, F (a piece of Tychilarius's body), SC (at least 4, up to 12)\
 **Skill Checks** Knowledge (arcana) DC 35, 2 successes; Knowledge (dungeoneering) DC 35, 2
 successes; Knowledge (planes) DC 35, 5 successes\
-**Range** close\
+**Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Target** one helpless or willing creature with at least 11 HD\
 **Duration** instantaneous; see text\
 **Saving Throw** none; **SR** no\

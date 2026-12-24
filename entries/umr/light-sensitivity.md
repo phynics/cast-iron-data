@@ -19,10 +19,6 @@ kind = "none"
 The creature is [dazzled](ref/misc/dazzled) in areas of bright sunlight or within the radius of a
 [daylight](ref/spell/daylight) spell.
 
-**Format**
+**Format:** light sensitivity
 
-**Details:** light sensitivity
-
-**Location**
-
-**Details:** Weaknesses
+**Location:** Weaknesses

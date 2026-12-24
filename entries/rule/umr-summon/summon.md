@@ -26,10 +26,6 @@ can it use its own summon ability for 1 hour. An appropriate spell level is give
 ability for the purposes of caster level checks, [concentration](ref/rule/concentration) checks, and
 Will saves. No experience points are awarded for defeating summoned monsters.
 
-**Format**
+**Format:** 1/day—summon (level 4, 1 [hezrou](ref/monster/demon-hezrou) 35%)
 
-**Details:** 1/day—summon (level 4, 1 [hezrou](ref/monster/demon-hezrou) 35%)
-
-**Location**
-
-**Details:** [Spell-Like Abilities](ref/umr/spell-like-abilities)
+**Location:** [Spell-Like Abilities](ref/umr/spell-like-abilities)
