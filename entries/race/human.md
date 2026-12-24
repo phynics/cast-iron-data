@@ -263,7 +263,9 @@ highest spell level the oracle can cast.
 
 ### Paladin {#paladin}
 
-Add +1 to the paladin's energy resistance to one kind of energy (maximum +10).
+The paladin gains energy resistance 1 against acid, cold, electricity, or fire. Each time the
+paladin selects this reward, increase her resistance to one of these energy types by 1 (maximum 10
+for any one type).
 
 ### Psychic {#psychic}
 
