@@ -76,15 +76,22 @@ spending their time among races who do not recognize the stigma that caused thei
 
 **+2 Dexterity, +2 Constitution, +2 Charisma:** Merfolk are graceful, hale, and beautiful.
 
-**Aquatic:** Merfolk are aquatic and can breathe water. Their land speed is 5 feet, but their swim
-speed is 50 feet. They are amphibious, but prefer not to spend long periods out of the water.
+**Medium:** Merfolk are Medium creatures and have no bonuses or penalties due to their size.
 
-**Low-Light Vision:** Merfolk can see twice as far as humans in conditions of dim light.
+**Slow Speed:** Merfolk have a base speed of 5 feet. They have a swim speed of 50 feet.
+
+**Aquatic:** Merfolk are humanoids with the aquatic subtype.
+
+**Amphibious:** Merfolk are amphibious, but prefer not to spend long periods out of the water.
+
+**Low-Light Vision:** Merfolk have low-light vision.
 
 **Armor:** Merfolk have a +2 natural armor bonus.
 
-**Languages:** Merfolk begin play speaking Common and Aquan. Merfolk with high Intelligence scores
-can choose from the following bonus languages: Aboleth, Aklo, Draconic, Elven, Sahuagin, and Sylvan.
+**Legless:** Merfolk have no legs, and cannot be tripped.
+
+**Languages:** Merfolk speak Common and Aquan. Merfolk with high Intelligence scores can choose from
+the following languages: Aboleth, Aklo, Draconic, Elven, and Sylvan.
 
 ## Favored Class Options {#favored-class-options}
 
