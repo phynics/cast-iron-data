@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "egotist", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "210"
@@ -19,11 +22,11 @@ features = [
   { anchor = "scry-on-master", level = 11 },
 ]
 trades = [
-  { replaces = "Deliver touch spells", by = ["receive-touch-spells"] },
-  { replaces = "Scry on familiar", by = ["scry-on-master"] },
-  { alters = "Alertness", by = ["song-of-myself"] },
+  { replaces = "Deliver touch spells", feature = "deliver-touch-spells", by = ["receive-touch-spells"] },
+  { replaces = "Scry on familiar", feature = "scry-on-familiar", by = ["scry-on-master"] },
+  { alters = "Alertness", feature = "alertness", by = ["song-of-myself"] },
   { alters = "the variable familiar bonus", by = ["song-of-myself"] },
-  { alters = "Speak with master", by = ["order-master"] },
+  { alters = "Speak with master", feature = "speak-with-master", by = ["order-master"] },
 ]
 +++
 

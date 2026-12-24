@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "animal_exemplar", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "210"
@@ -16,10 +19,10 @@ features = [
   { anchor = "influence-animals", level = 3 },
 ]
 trades = [
-  { replaces = "Deliver touch spells", by = ["influence-animals"] },
-  { replaces = "spell resistance", by = ["influence-animals"] },
-  { replaces = "scry on familiar", by = ["influence-animals"] },
-  { alters = "Speak with animals of its kind", by = ["influence-animals"] },
+  { replaces = "Deliver touch spells", feature = "deliver-touch-spells", by = ["influence-animals"] },
+  { replaces = "spell resistance", feature = "spell-resistance", by = ["influence-animals"] },
+  { replaces = "scry on familiar", feature = "scry-on-familiar", by = ["influence-animals"] },
+  { alters = "Speak with animals of its kind", feature = "speak-with-animals-of-its-kind", by = ["influence-animals"] },
 ]
 +++
 

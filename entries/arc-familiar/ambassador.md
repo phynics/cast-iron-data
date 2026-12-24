@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ambassador", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "210"
@@ -17,8 +20,8 @@ features = [
   { anchor = "enhanced-personality" },
 ]
 trades = [
-  { replaces = "Alertness", by = ["persuasive"] },
-  { replaces = "The familiar's Intelligence score advancement", by = ["enhanced-personality"] },
+  { replaces = "Alertness", feature = "alertness", by = ["persuasive"] },
+  { replaces = "The familiar's Intelligence score advancement", feature = "int", by = ["enhanced-personality"] },
 ]
 +++
 

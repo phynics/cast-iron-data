@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness", "animal-archive"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bodyguard", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "187"
@@ -22,10 +25,10 @@ features = [
   { anchor = "greater-tenacity", level = 15 },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["shared-vigilance"] },
-  { replaces = "Evasion", by = ["tenacious-guardian"] },
-  { replaces = "Multiattack", by = ["uncanny-dodge"] },
-  { replaces = "Improved Evasion", by = ["greater-tenacity"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["shared-vigilance"] },
+  { replaces = "Evasion", feature = "evasion", by = ["tenacious-guardian"] },
+  { replaces = "Multiattack", feature = "multiattack", by = ["uncanny-dodge"] },
+  { replaces = "Improved Evasion", feature = "improved-evasion", by = ["greater-tenacity"] },
 ]
 +++
 

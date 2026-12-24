@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "soulbound_familiar", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "213"
@@ -17,9 +20,9 @@ features = [
   { anchor = "alignment-variation" },
 ]
 trades = [
-  { replaces = "Alertness", by = ["soul-focus"] },
-  { replaces = "Speak with animals of its kind", by = ["alignment-variation"] },
-  { replaces = "scry on familiar", by = ["alignment-variation"] },
+  { replaces = "Alertness", feature = "alertness", by = ["soul-focus"] },
+  { replaces = "Speak with animals of its kind", feature = "speak-with-animals-of-its-kind", by = ["alignment-variation"] },
+  { replaces = "scry on familiar", feature = "scry-on-familiar", by = ["alignment-variation"] },
 ]
 +++
 

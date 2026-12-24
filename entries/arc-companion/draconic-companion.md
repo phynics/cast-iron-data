@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "draconic_companion", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "188"
@@ -20,11 +23,11 @@ features = [
   { anchor = "breath-weapon", level = 9 },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["draconic-sight"] },
-  { replaces = "Evasion", by = ["draconic-resistance"] },
-  { replaces = "Devotion", by = ["improved-draconic-resistance"] },
-  { replaces = "Multiattack", by = ["breath-weapon"] },
-  { replaces = "Improved Evasion", by = ["breath-weapon"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["draconic-sight"] },
+  { replaces = "Evasion", feature = "evasion", by = ["draconic-resistance"] },
+  { replaces = "Devotion", feature = "devotion", by = ["improved-draconic-resistance"] },
+  { replaces = "Multiattack", feature = "multiattack", by = ["breath-weapon"] },
+  { replaces = "Improved Evasion", feature = "improved-evasion", by = ["breath-weapon"] },
 ]
 +++
 

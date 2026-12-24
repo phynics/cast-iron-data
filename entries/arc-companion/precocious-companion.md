@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "precocious_companion", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "188"
@@ -17,8 +20,8 @@ features = [
   { anchor = "perspicacious-mind" },
 ]
 trades = [
-  { replaces = "Evasion", by = ["expanded-tricks"] },
-  { replaces = "Improved Evasion", by = ["expanded-tricks"] },
+  { replaces = "Evasion", feature = "evasion", by = ["expanded-tricks"] },
+  { replaces = "Improved Evasion", feature = "improved-evasion", by = ["expanded-tricks"] },
   { replaces = "The 4th- or 7th-level ability score advancement", by = ["perspicacious-mind"] },
 ]
 +++

@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tracker", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "189"
@@ -16,8 +19,8 @@ features = [
   { anchor = "expert-tracker" },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["expert-tracker"] },
-  { replaces = "Devotion", by = ["expert-tracker"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["expert-tracker"] },
+  { replaces = "Devotion", feature = "devotion", by = ["expert-tracker"] },
 ]
 +++
 

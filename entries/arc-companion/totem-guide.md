@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness", "animal-archive"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "totem_guide", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "189"
@@ -22,10 +25,10 @@ features = [
   { anchor = "ghost-guardian", level = 15 },
 ]
 trades = [
-  { replaces = "Evasion", by = ["spiritual-guidance"] },
-  { replaces = "Devotion", by = ["beast-speech"] },
-  { replaces = "Multiattack", by = ["eldritch-claws"] },
-  { replaces = "Improved Evasion", by = ["ghost-guardian"] },
+  { replaces = "Evasion", feature = "evasion", by = ["spiritual-guidance"] },
+  { replaces = "Devotion", feature = "devotion", by = ["beast-speech"] },
+  { replaces = "Multiattack", feature = "multiattack", by = ["eldritch-claws"] },
+  { replaces = "Improved Evasion", feature = "improved-evasion", by = ["ghost-guardian"] },
 ]
 +++
 

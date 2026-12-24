@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "daredevil", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "187"
@@ -18,9 +21,9 @@ features = [
   { anchor = "devil-may-care", level = 9 },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["artful-acrobat"] },
-  { replaces = "Devotion", by = ["uncanny-dodge"] },
-  { replaces = "Multiattack", by = ["devil-may-care"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["artful-acrobat"] },
+  { replaces = "Devotion", feature = "devotion", by = ["uncanny-dodge"] },
+  { replaces = "Multiattack", feature = "multiattack", by = ["devil-may-care"] },
 ]
 +++
 

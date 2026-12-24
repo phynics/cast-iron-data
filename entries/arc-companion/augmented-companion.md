@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "augmented_companion", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "186"
@@ -19,8 +22,8 @@ features = [
   { anchor = "constructed-form", level = 6 },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["augmented-sight"] },
-  { replaces = "Devotion", by = ["constructed-form"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["augmented-sight"] },
+  { replaces = "Devotion", feature = "devotion", by = ["constructed-form"] },
 ]
 +++
 

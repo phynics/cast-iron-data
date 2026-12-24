@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness", "familiar-folio"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "figment", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "211"
@@ -20,10 +23,10 @@ features = [
   { anchor = "manifest-dreams", level = 3 },
 ]
 trades = [
-  { replaces = "Improved evasion", by = ["recurring-dream"] },
-  { replaces = "Deliver touch spells", by = ["manifest-dreams"] },
-  { replaces = "speak with animals of its kind", by = ["manifest-dreams"] },
-  { replaces = "scry on familiar", by = ["manifest-dreams"] },
+  { replaces = "Improved evasion", feature = "improved-evasion", by = ["recurring-dream"] },
+  { replaces = "Deliver touch spells", feature = "deliver-touch-spells", by = ["manifest-dreams"] },
+  { replaces = "speak with animals of its kind", feature = "speak-with-animals-of-its-kind", by = ["manifest-dreams"] },
+  { replaces = "scry on familiar", feature = "scry-on-familiar", by = ["manifest-dreams"] },
 ]
 +++
 

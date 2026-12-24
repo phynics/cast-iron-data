@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wrecker", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "189"
@@ -16,8 +19,8 @@ features = [
   { anchor = "destructive-wrecker" },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["destructive-wrecker"] },
-  { replaces = "Multiattack", by = ["destructive-wrecker"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["destructive-wrecker"] },
+  { replaces = "Multiattack", feature = "multiattack", by = ["destructive-wrecker"] },
 ]
 +++
 

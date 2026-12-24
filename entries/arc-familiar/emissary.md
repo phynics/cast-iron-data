@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness", "familiar-folio"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "emissary", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "210"
@@ -21,9 +24,9 @@ features = [
   { anchor = "domain-influence", level = 3 },
 ]
 trades = [
-  { replaces = "Alertness", by = ["divine-guidance"] },
-  { replaces = "Share spells", by = ["share-will"] },
-  { replaces = "Deliver touch spells", by = ["domain-influence"] },
+  { replaces = "Alertness", feature = "alertness", by = ["divine-guidance"] },
+  { replaces = "Share spells", feature = "share-spells", by = ["share-will"] },
+  { replaces = "Deliver touch spells", feature = "deliver-touch-spells", by = ["domain-influence"] },
 ]
 +++
 

@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aberrant_companion", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "186"
@@ -19,10 +22,10 @@ features = [
   { anchor = "fluid-bones", level = 9 },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["aberrant-sight"] },
-  { replaces = "Devotion", by = ["alien-mind"] },
-  { replaces = "Multiattack", by = ["fluid-bones"] },
-  { replaces = "The +2 natural armor increase at 9th level", by = ["fluid-bones"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["aberrant-sight"] },
+  { replaces = "Devotion", feature = "devotion", by = ["alien-mind"] },
+  { replaces = "Multiattack", feature = "multiattack", by = ["fluid-bones"] },
+  { replaces = "The +2 natural armor increase at 9th level", feature = "natural-armor-bonus", levels = [9], by = ["fluid-bones"] },
 ]
 +++
 

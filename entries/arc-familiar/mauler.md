@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness", "familiar-folio"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mauler", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "212"
@@ -22,11 +25,11 @@ features = [
   { anchor = "damage-reduction", level = 11 },
 ]
 trades = [
-  { replaces = "Speak with master", by = ["bond-forged-in-blood"] },
-  { replaces = "speak with animals of its kind", by = ["bond-forged-in-blood"] },
-  { replaces = "Deliver touch spells", by = ["battle-form"] },
-  { replaces = "Spell resistance", by = ["damage-reduction"] },
-  { alters = "The familiar's Intelligence score advancement", by = ["increased-strength"] },
+  { replaces = "Speak with master", feature = "speak-with-master", by = ["bond-forged-in-blood"] },
+  { replaces = "speak with animals of its kind", feature = "speak-with-animals-of-its-kind", by = ["bond-forged-in-blood"] },
+  { replaces = "Deliver touch spells", feature = "deliver-touch-spells", by = ["battle-form"] },
+  { replaces = "Spell resistance", feature = "spell-resistance", by = ["damage-reduction"] },
+  { alters = "The familiar's Intelligence score advancement", feature = "int", by = ["increased-strength"] },
 ]
 +++
 

@@ -6,6 +6,9 @@ source_ids = ["animal-archive"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "charger", path = "json/archetypes_COMPANION.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/animal-companion" },
+]
 [[sources]]
 publication = "animal-archive"
 page = "20"
@@ -19,11 +22,11 @@ features = [
   { anchor = "stalwart-steed", level = 15 },
 ]
 trades = [
-  { replaces = "Share Spells", by = ["mounted-challenge"] },
-  { replaces = "Evasion", by = ["barding-training"] },
-  { replaces = "Multiattack", by = ["barding-training"] },
-  { replaces = "Devotion", by = ["indefatigable"] },
-  { replaces = "Improved Evasion", by = ["stalwart-steed"] },
+  { replaces = "Share Spells", feature = "share-spells", by = ["mounted-challenge"] },
+  { replaces = "Evasion", feature = "evasion", by = ["barding-training"] },
+  { replaces = "Multiattack", feature = "multiattack", by = ["barding-training"] },
+  { replaces = "Devotion", feature = "devotion", by = ["indefatigable"] },
+  { replaces = "Improved Evasion", feature = "improved-evasion", by = ["stalwart-steed"] },
 ]
 +++
 

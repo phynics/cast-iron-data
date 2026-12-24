@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness", "animal-archive"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pilferer", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "212"
@@ -22,10 +25,10 @@ features = [
   { anchor = "greater-steal", level = 9 },
 ]
 trades = [
-  { replaces = "Alertness", by = ["improved-steal"] },
-  { replaces = "Improved evasion", by = ["nondetection"] },
-  { replaces = "Deliver touch spells", by = ["sneak"] },
-  { replaces = "Speak with animals of its kind", by = ["greater-steal"] },
+  { replaces = "Alertness", feature = "alertness", by = ["improved-steal"] },
+  { replaces = "Improved evasion", feature = "improved-evasion", by = ["nondetection"] },
+  { replaces = "Deliver touch spells", feature = "deliver-touch-spells", by = ["sneak"] },
+  { replaces = "Speak with animals of its kind", feature = "speak-with-animals-of-its-kind", by = ["greater-steal"] },
 ]
 +++
 

@@ -6,6 +6,9 @@ source_ids = ["wilderness-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "occult_messenger", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "wilderness-origins"
 page = "21"
@@ -17,8 +20,8 @@ features = [
   { anchor = "teacher-from-afar" },
 ]
 trades = [
-  { replaces = "Alertness", by = ["see-the-unseen"] },
-  { replaces = "Deliver touch spells", by = ["teacher-from-afar"] },
+  { replaces = "Alertness", feature = "alertness", by = ["see-the-unseen"] },
+  { replaces = "Deliver touch spells", feature = "deliver-touch-spells", by = ["teacher-from-afar"] },
 ]
 +++
 

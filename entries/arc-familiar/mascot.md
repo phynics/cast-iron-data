@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness", "familiar-folio"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mascot", path = "json/archetypes_FAMILIAR.json" },
 ]
+relations = [
+  { kind = "archetype", target = "ref/sidekick/familiar" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "211"
@@ -24,15 +27,15 @@ features = [
   { anchor = "heart-of-the-team", level = 13 },
 ]
 trades = [
-  { replaces = "Alertness", by = ["affinity-for-my-team"] },
-  { replaces = "Improved evasion", by = ["lucky-mascot"] },
-  { replaces = "Speak with master", by = ["speak-with-team"] },
-  { replaces = "speak with animals of its kind", by = ["speak-with-team"] },
-  { replaces = "Spell resistance", by = ["heart-of-the-team"] },
-  { replaces = "scry on familiar", by = ["heart-of-the-team"] },
-  { alters = "Empathic link", by = ["affinity-for-my-team"] },
-  { alters = "Share spells", by = ["share-spells"] },
-  { alters = "Deliver touch spells", by = ["deliver-touch-spells"] },
+  { replaces = "Alertness", feature = "alertness", by = ["affinity-for-my-team"] },
+  { replaces = "Improved evasion", feature = "improved-evasion", by = ["lucky-mascot"] },
+  { replaces = "Speak with master", feature = "speak-with-master", by = ["speak-with-team"] },
+  { replaces = "speak with animals of its kind", feature = "speak-with-animals-of-its-kind", by = ["speak-with-team"] },
+  { replaces = "Spell resistance", feature = "spell-resistance", by = ["heart-of-the-team"] },
+  { replaces = "scry on familiar", feature = "scry-on-familiar", by = ["heart-of-the-team"] },
+  { alters = "Empathic link", feature = "empathic-link", by = ["affinity-for-my-team"] },
+  { alters = "Share spells", feature = "share-spells", by = ["share-spells"] },
+  { alters = "Deliver touch spells", feature = "deliver-touch-spells", by = ["deliver-touch-spells"] },
 ]
 +++
 
