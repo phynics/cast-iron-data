@@ -27,4 +27,4 @@ checks, and on saves against traps and hazards when underground (from a lifetime
 pools, cave-ins, and green slime).
 
 Drow and half-elves can take this trait in place of keen senses. Tieflings can take this trait in
-place of the _darkness_ spell-like ability.
+place of the _[darkness](ref/spell/darkness)_ spell-like ability.
