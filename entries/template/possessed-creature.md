@@ -14,11 +14,9 @@ page = "250"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +1
-
-**Simple:** present
 
 While there are rules for when a creature is [possessed](ref/rule/possession) and totally controlled
 by a specific spell, sometimes a creature is possessed by a vague entity (hereafter called a spirit)

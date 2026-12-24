@@ -14,11 +14,9 @@ page = "116"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired or inherited template
 
 **Challenge rating:** +1 or +2
-
-**Inherited:** present
 
 Fey creatures resemble the mundane creatures they derive from, but with brighter colors, delicate
 features, and elegant wings such as those of a [pixie](ref/monster/pixie) or

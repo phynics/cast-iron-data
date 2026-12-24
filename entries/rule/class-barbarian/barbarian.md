@@ -655,7 +655,7 @@ when no other option is available.
 
 ### Archetypes by Feature
 
-|Archetype|Alignment|Class Skills|Damage Reduction|Fast Movement|Indomitable Will|Rage|Greater Rage|Tireless Rage|Mighty Rage|Rage Powers|2nd-level Rage Power|4th-level Rage Power|6th-level Rage Power|8th-level Rage Power|10th-level Rage Power|12th-level Rage Power|14th-level Rage Power|16th-level Rage Power|18th-level Rage Power|20th-level Rage Power|Trap Sense|Trap Sense +1|Trap Sense +2|Trap Sense +3|Trap Sense +4|Trap Sense +5|Uncanny Dodge|Improved Uncanny Dodge|Weapon/_wbr_Armor Proficiency|
+|Archetype|Alignment|Class Skills|Damage Reduction|Fast Movement|Indomitable Will|Rage|Greater Rage|Tireless Rage|Mighty Rage|Rage Powers|2nd-level Rage Power|4th-level Rage Power|6th-level Rage Power|8th-level Rage Power|10th-level Rage Power|12th-level Rage Power|14th-level Rage Power|16th-level Rage Power|18th-level Rage Power|20th-level Rage Power|Trap Sense|Trap Sense +1|Trap Sense +2|Trap Sense +3|Trap Sense +4|Trap Sense +5|Uncanny Dodge|Improved Uncanny Dodge|Weapon/Armor Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Armored Hulk](ref/arc-barbarian/armored-hulk)||||X|||||||||||||||||X||||||X|X||
 |[Beastkin Berserker](ref/arc-barbarian/beastkin-berserker)||||X||||||||X||X||X||||||||||||||

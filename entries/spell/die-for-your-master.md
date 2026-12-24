@@ -23,7 +23,6 @@ levels = [
   { class = "Arcanist", level = 5 },
   { class = "Druid", level = 5 },
   { class = "Hunter", level = 5 },
-  { class = "Ranger", level = 5 },
   { class = "Sorcerer", level = 5 },
   { class = "Witch", level = 5 },
   { class = "Wizard", level = 5 },
@@ -43,7 +42,7 @@ spell_resistance = "no"
 title = "Spell statistics"
 School: enchantment
 Level: 4: Antipaladin\
-5: Arcanist, Druid, Hunter, Ranger, Sorcerer, Witch, Wizard
+5: Arcanist, Druid, Hunter, Sorcerer, Witch, Wizard
 Casting time: 1 immediate action
 Components: V, S
 Range: touch

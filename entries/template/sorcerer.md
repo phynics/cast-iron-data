@@ -14,11 +14,9 @@ page = "248"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +1, +2 or +3
-
-**Simple:** present
 
 [Sorcerer](ref/class/sorcerer) creatures can use a variety of powerful spells and abilities to
 devastate their foes. Select a sorcerer creature's [bloodline](ref/ability/sorcerer-bloodlines) when

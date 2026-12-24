@@ -65,7 +65,7 @@ The eidolon looks like an aberrant aquatic creature such as an aboleth.
 
 #### 25 points {#25-points}
 
-:** Base Form** aquatic; **Primary Evolutions** reach (tentacles), tentacles (2); **Secondary
+**Base Form** aquatic; **Primary Evolutions** reach (tentacles), tentacles (2); **Secondary
 Evolutions** basic magic (_[ghost sound](ref/spell/ghost-sound)_), huge, large, major magic
 (_[minor image](ref/spell/minor-image)_), minor magic (_[silent image](ref/spell/silent-image)_),
 tentacles (2), ultimate magic (_[major image](ref/spell/major-image)_).
@@ -77,7 +77,7 @@ appear as beautiful humanoids with large, feathered wings.
 
 #### 24 points {#24-points}
 
-:** Base Form** biped; **Primary Evolutions** resistance (fire or electricity), weapon training;
+**Base Form** biped; **Primary Evolutions** resistance (fire or electricity), weapon training;
 **Secondary Evolutions** basic magic (_[stabilize](ref/spell/stabilize)_),
 [damage reduction](ref/rule/damage-reduction) (evil), flight, immunity (acid or cold), major magic
 (_[cure moderate wounds](ref/spell/cure-moderate-wounds)_ or _invisibility_), minor magic
@@ -203,7 +203,7 @@ nixie can be created by adding the gills and swim evolutions, resulting in a 24-
 
 #### 22 points {#22-points}
 
-:** Base Form** biped; **Primary Evolutions** basic magic (_[daze](ref/spell/daze)_,
+**Base Form** biped; **Primary Evolutions** basic magic (_[daze](ref/spell/daze)_,
 _[dancing lights](ref/spell/dancing-lights)_, _[detect magic](ref/spell/detect-magic)_, or
 _[ghost sound](ref/spell/ghost-sound)_), weapon training; **Secondary Evolutions**
 [damage reduction](ref/rule/damage-reduction) (lawful),

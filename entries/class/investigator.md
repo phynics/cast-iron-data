@@ -701,7 +701,7 @@ those that are harmful and those that are potentially beneficial.
 
 ### Archetypes by Feature
 
-|Archetype|Alchemy|Alignment|Class Skills|Inspiration|Investigator Talents|3rd-level Talent|5th-level Talent|7th-level Talent|9th-level Talent|11th-level Talent|13th-level Talent|15th-level Talent|17th-level Talent|19th-level Talent|Keen Recollection|Poison Lore|Poison Resistance|Poison Immunity|Studied Combat|Studied Strike|4th-level Studied Strike|Swift Alchemy|Trapfinding|Trap Sense|True Inspiration|Weapon/_wbr_Armor Proficiency|
+|Archetype|Alchemy|Alignment|Class Skills|Inspiration|Investigator Talents|3rd-level Talent|5th-level Talent|7th-level Talent|9th-level Talent|11th-level Talent|13th-level Talent|15th-level Talent|17th-level Talent|19th-level Talent|Keen Recollection|Poison Lore|Poison Resistance|Poison Immunity|Studied Combat|Studied Strike|4th-level Studied Strike|Swift Alchemy|Trapfinding|Trap Sense|True Inspiration|Weapon/Armor Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Antiquarian](ref/arc-investigator/antiquarian)|X|||||||||||||||X|X|X||||X|||||
 |[Bonded Investigator](ref/arc-investigator/bonded-investigator)||||||||X||||||||X|X|X|||X||||||

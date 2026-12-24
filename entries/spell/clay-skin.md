@@ -15,22 +15,16 @@ page = "17"
 kind = "spell"
 school = "abjuration"
 levels = [
-  { class = "Adept", level = 4 },
-  { class = "Alchemist", level = 4 },
-  { class = "Arcanist", level = 4 },
-  { class = "Bloodrager", level = 4 },
-  { class = "Druid", level = 5 },
-  { class = "Hunter", level = 5 },
-  { class = "Inquisitor", level = 4 },
-  { class = "Investigator", level = 4 },
-  { class = "Magus", level = 4 },
-  { class = "Occultist", level = 4 },
-  { class = "Psychic", level = 4 },
-  { class = "Shaman", level = 5 },
-  { class = "Sorcerer", level = 4 },
+  { class = "Alchemist", level = 3 },
+  { class = "Arcanist", level = 3 },
+  { class = "Bloodrager", level = 3 },
+  { class = "Inquisitor", level = 3 },
+  { class = "Investigator", level = 3 },
+  { class = "Magus", level = 3 },
+  { class = "Sorcerer", level = 3 },
   { class = "Summoner", level = 3 },
-  { class = "Unchained Summoner", level = 4 },
-  { class = "Wizard", level = 4 },
+  { class = "Unchained Summoner", level = 3 },
+  { class = "Wizard", level = 3 },
 ]
 casting_time = "1 standard action"
 components = "V, S, M (granite and diamond dust worth 250 gp)"
@@ -46,9 +40,7 @@ spell_resistance = "yes (harmless)"
 ::: statblock
 title = "Spell statistics"
 School: abjuration
-Level: 3: Summoner\
-4: Adept, Alchemist, Arcanist, Bloodrager, Inquisitor, Investigator, Magus, Occultist, Psychic, Sorcerer, Unchained Summoner, Wizard\
-5: Druid, Hunter, Shaman
+Level: 3: Alchemist, Arcanist, Bloodrager, Inquisitor, Investigator, Magus, Sorcerer, Summoner, Unchained Summoner, Wizard
 Casting time: 1 standard action
 Components: V, S, M (granite and diamond dust worth 250 gp)
 Range: touch

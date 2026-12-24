@@ -14,11 +14,9 @@ page = "60"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired or inherited template
 
 **Challenge rating:** +1 or +2
-
-**Inherited:** present
 
 Dread energies from the [Plane of Shadow](ref/rule/shadow-plane) have leaked into the countryside of
 Nidal for thousands of years, pooling in shadowed groves and along darkened hillsides. Although

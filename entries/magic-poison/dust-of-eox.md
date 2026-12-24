@@ -14,6 +14,7 @@ page = "13"
 kind = "item"
 category = "Magic Poisons"
 price = "1,150 gp"
+slot = "none"
 aura = "faint abjuration"
 caster_level = "5th"
 +++
@@ -21,7 +22,7 @@ caster_level = "5th"
 ::: statblock
 Aura: faint abjuration
 CL: 5th
-Slot:
+Slot: none
 Price: 1,150 gp
 Weight: —
 :::

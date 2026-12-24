@@ -86,4 +86,4 @@ is scarce. More often than not, such gnoll packs keep slaves while whelps are yo
 captives have been sufficiently weakened from abuse, they're released as quarry so the whelps can
 engage in their first hunt with prey that have lost the ability to fight.
 
-Full statistics for gnolls can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for gnolls can be found in their _Bestiary_ entry.

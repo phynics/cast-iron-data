@@ -19,9 +19,6 @@ denizens of [the First World](ref/rule/the-first-world) give it a wide berth. Ev
 into the Quickening is enough to transform body and mind in unforeseeable ways. Connections between
 the Quickening and the Material Plane are rare and fleeting, but their effects persist.
 
-See [Echoes of the First World](ref/rule/echoes-of-the-first-world) for more info on this variant
-haunt.
-
 **Breach to the Quickening**
 
 ::: statblock

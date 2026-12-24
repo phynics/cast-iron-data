@@ -26,4 +26,4 @@ spell would normally permit one.
 
 ## Format {#format}
 
-:** SR** 18; _Location_: Defensive Abilities.
+**SR** 18; _Location_: Defensive Abilities.

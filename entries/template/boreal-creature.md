@@ -14,9 +14,9 @@ page = "72"
 kind = "none"
 +++
 
-**Challenge rating:** +1
+**Template type:** inherited template
 
-**Inherited:** present
+**Challenge rating:** +1
 
 In realms where the icy hand of winter seldom (or never) releases its frigid grasp, some
 particularly hardy creatures have evolved to better survive in these harsh environments, becoming

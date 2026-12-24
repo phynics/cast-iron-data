@@ -65,13 +65,6 @@ effects their damage deals) are listed below.
   negates).
 - **Flechette Grenade:** Deals 5d6 points of piercing damage.
 - **Fragmentation Grenade:** Deals 5d6 points of slashing damage.
-- **Gas Grenade:** Creates a 20-foot spread of foul-smelling toxic gas. All creatures in this area
-  of effect must succeed at a DC 14 Fortitude save or become [nauseated](ref/misc/nauseated). This
-  condition lasts as long as the creature is in the cloud and for 1d4+1 rounds after it leaves. The
-  gas created lingers in the area for 5 rounds, and any creature that succeeds at its initial save
-  but remains in the cloud must continue to save each round on its turn. The gas is not thick enough
-  to obscure vision, and is a poison effect. The vapors can be dispersed in 1 round by moderate or
-  stronger wind. -- Pathfinder \#86: Lords of Rust pg. 62
 - **Gravity Grenade:** Deals 5d6 points of force damage. Creatures damaged by a gravity grenade are
   automatically subjected to a [trip](ref/rule/trip) attack (grenade's CMB = +15).
 - **Inferno Grenade:** Deals 5d6 points of fire damage.

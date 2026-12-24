@@ -85,4 +85,4 @@ their places in orc society through brutality and intimidation, and warlords and
 usually wise enough to value those who exhibit the rare skill and prowess to commune with
 supernatural forces—as long as it helps these leaders stay on top of the pack.
 
-Full statistics for orcs can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for orcs can be found in their _Bestiary_ entry.

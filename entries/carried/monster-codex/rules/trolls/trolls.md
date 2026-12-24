@@ -88,4 +88,4 @@ predators and intelligent creatures. Troll druids, known as troll furies, mind t
 entire region and are always the first to realize emerging dangers from encroaching ogres, humans,
 or other outside forces.
 
-Full statistics for trolls can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for trolls can be found in their _Bestiary_ entry.

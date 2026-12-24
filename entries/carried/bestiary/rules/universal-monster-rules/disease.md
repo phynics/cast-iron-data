@@ -29,5 +29,5 @@ be removed through _[remove disease](ref/spell/remove-disease)_ and similar effe
 Ability Type: Extraordinary
 :::
 
-:** Disease Name **Bite—injury; _save_ Fort DC 15, _onset_ 1d3 days, _frequency_ 1 day, _effect_ 1
-Con damage, _cure_ 2 consecutive saves; _Location_: Special Attacks and individual attacks.
+**Disease Name** Bite—injury; _save_ Fort DC 15, _onset_ 1d3 days, _frequency_ 1 day, _effect_ 1 Con
+damage, _cure_ 2 consecutive saves; _Location_: Special Attacks and individual attacks.

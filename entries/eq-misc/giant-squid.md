@@ -13,14 +13,14 @@ page = "14"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "Varies"
+price = "2,500 gp"
 weight = "-"
 +++
 
 ## Aquatic Animals
 
 ::: statblock
-Price: Varies
+Price: 2,500 gp
 Weight: -
 Category: Mounts/Pets
 :::

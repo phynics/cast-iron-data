@@ -14,9 +14,9 @@ page = "91"
 kind = "none"
 +++
 
-**Challenge rating:** +1
+**Template type:** inherited template
 
-**Inherited:** present
+**Challenge rating:** +1
 
 "Winter fey" is an inherited template that can be added to any [fey](ref/type/fey) creature without
 the fire subtype, referred to hereafter as the base creature. A winter fey uses all the base

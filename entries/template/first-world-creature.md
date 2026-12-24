@@ -14,13 +14,9 @@ page = "57"
 kind = "none"
 +++
 
+**Template type:** inherited simple template
+
 **Challenge rating:** +0 or +1
-
-**Inherited:** present
-
-**Simple:** present
-
-**Summonable:** present
 
 Creatures with the First World template live on the First World, and can be summoned using spells
 such as [summon monster](ref/spell/summon-monster),

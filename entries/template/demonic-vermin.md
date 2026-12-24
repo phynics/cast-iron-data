@@ -14,11 +14,9 @@ page = "53"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired or inherited template
 
 **Challenge rating:** +1
-
-**Inherited:** present
 
 [Deskari's](ref/faith/deskari) influence upon the Worldwound's verminous life cannot be ignored for
 long by visitors to this tainted land. While some giant vermin have resisted Deskari's influence,

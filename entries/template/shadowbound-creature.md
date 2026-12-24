@@ -14,11 +14,9 @@ page = "250"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +1
-
-**Simple:** present
 
 A shadowbound creature has lost its color and capacity for joy and pleasure.
 

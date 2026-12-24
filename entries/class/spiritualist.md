@@ -718,7 +718,7 @@ unique phantom that personifies a community.
 
 ### Archetypes by Feature
 
-|Archetype|Alignment|Antagonistic|Bonded Manifestation|Bonded Senses|Call Spirit|Calm Spirit|11th-Level Calm Spirit|15th-Level Calm Spirit|19th-Level Calm Spirit|Class Skills|Detect Undead|Devotion|Dual Bond|Emotional Focus|Empowered Consciousness|Etheric Tether|Fused Consciousness|Greater Spiritual Interference|Phantom|Phantom Recall|See Invisibility|Share Spells|Shared Consciousness|Spellcasting|Spiritual Bond|Spiritual Interference|Weapon/_wbr_Armor Proficiency|
+|Archetype|Alignment|Antagonistic|Bonded Manifestation|Bonded Senses|Call Spirit|Calm Spirit|11th-Level Calm Spirit|15th-Level Calm Spirit|19th-Level Calm Spirit|Class Skills|Detect Undead|Devotion|Dual Bond|Emotional Focus|Empowered Consciousness|Etheric Tether|Fused Consciousness|Greater Spiritual Interference|Phantom|Phantom Recall|See Invisibility|Share Spells|Shared Consciousness|Spellcasting|Spiritual Bond|Spiritual Interference|Weapon/Armor Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Drowned Channeler](ref/arc-spiritualist/drowned-channeler)|||X|X|X|X||||X|X|||||X|||X||X||X|||||
 |[Ectoplasmatist](ref/arc-spiritualist/ectoplasmatist)|||X||||||||||X||X|X|X|X|X|X|||X||X|X||

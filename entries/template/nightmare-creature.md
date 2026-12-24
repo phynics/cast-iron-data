@@ -14,11 +14,9 @@ page = "204"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired or inherited template
 
 **Challenge rating:** +1
-
-**Inherited:** present
 
 Nightmare creatures have an unnatural link to the most terrifying parts of the
 [Dimension of Dreams](ref/rule/dimension-of-dreams), allowing them to turn others' dreams into

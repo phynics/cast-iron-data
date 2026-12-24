@@ -13,12 +13,12 @@ page = "18"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "PFS Legal 1 gp"
+price = "1 gp"
 weight = "-"
 +++
 
 ::: statblock
-Price: PFS Legal 1 gp
+Price: 1 gp
 Weight: -
 :::
 

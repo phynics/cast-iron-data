@@ -14,6 +14,7 @@ page = "13"
 kind = "item"
 category = "Necrotoxins"
 price = "1,500 gp"
+slot = "none"
 aura = "faint necromancy"
 caster_level = "3rd"
 +++
@@ -21,7 +22,7 @@ caster_level = "3rd"
 ::: statblock
 Aura: faint necromancy
 CL: 3rd
-Slot:
+Slot: none
 Price: 1,500 gp
 Weight: —
 :::

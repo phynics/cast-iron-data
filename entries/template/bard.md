@@ -14,11 +14,9 @@ page = "246"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +1 or +2
-
-**Simple:** present
 
 Capable of inspiring its companions to accomplish great things, a [bard](ref/class/bard) creature is
 most effective when surrounded by allies. It also gains some limited spellcasting. A bard creature's

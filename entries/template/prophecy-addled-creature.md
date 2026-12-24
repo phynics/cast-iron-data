@@ -14,11 +14,9 @@ page = "50"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +1
-
-**Simple:** present
 
 Prophecy-addled creatures receive powerful oracular insights, but they cannot easily distinguish
 between these flashes of mystical insight and reality. A prophecy-addled creature's quick and

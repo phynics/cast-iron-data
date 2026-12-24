@@ -189,174 +189,174 @@ Feats marked with a dagger (†) are _ki_ powers that can be activated as an imm
 
 ##### 4th-Level Ki Powers {#4th-level-ki-powers}
 
-Acrobatic Steps (1_ ki _point)
+Acrobatic Steps (1 _ki_ point)
 
-augury (1_ ki _point)
+augury (1 _ki_ point)
 
-barkskin (self only, 1_ ki _point)
+barkskin (self only, 1 _ki_ point)
 
 Deny Death † (0 _ki_ points)
 
-feather step (self only, 1_ ki _point)
+feather step (self only, 1 _ki_ point)
 
-hydraulic push (1_ ki _point)
+hydraulic push (1 _ki_ point)
 
-ki arrow (1_ ki _point)
+ki arrow (1 _ki_ point)
 
 Ki Stand † (0 _ki_ points)
 
-message (1_ ki _point)
+message (1 _ki_ point)
 
-Power Attack (1_ ki _point)
+Power Attack (1 _ki_ point)
 
-Quick Draw (1_ ki _point)
+Quick Draw (1 _ki_ point)
 
 slow fall (monk ability, 0 _ki_ points)
 
-scorching ray (2_ ki _points)
+scorching ray (2 _ki_ points)
 
-Throw Anything (1_ ki _point)
+Throw Anything (1 _ki_ point)
 
-true strike (self only, 1_ ki _point)
+true strike (self only, 1 _ki_ point)
 
 ##### 6th-Level Ki Powers {#6th-level-ki-powers}
 
-cloak of winds (self only, 2_ ki _points)
+cloak of winds (self only, 2 _ki_ points)
 
-gaseous form (self only, 1_ ki _point)
+gaseous form (self only, 1 _ki_ point)
 
-Heroic Recovery † (1_ ki _point)
+Heroic Recovery † (1 _ki_ point)
 
-high jump (1_ ki _point)
+high jump (1 _ki_ point)
 
-hydraulic torrent (2_ ki _points)
+hydraulic torrent (2 _ki_ points)
 
-remove disease (2_ ki _points)
+remove disease (2 _ki_ points)
 
-Sidestep † (1_ ki _point)
+Sidestep † (1 _ki_ point)
 
-Snatch Arrows† (1_ ki _point)
+Snatch Arrows† (1 _ki_ point)
 
-Spring Attack (1_ ki _point)
+Spring Attack (1 _ki_ point)
 
 ##### 8th-Level Ki Powers {#8th-level-ki-powers}
 
-dragon's breath (2_ ki _points)
+dragon's breath (2 _ki_ points)
 
 Gliding Steps † (1 _ki_ point)
 
-neutralize poison (3_ ki _points)
+neutralize poison (3 _ki_ points)
 
-poison (2_ ki _points)
+poison (2 _ki_ points)
 
-restoration (self only, 2_ ki _points)
+restoration (self only, 2 _ki_ points)
 
 share memory (0 _ki_ points)
 
-silk to steel (1_ ki _point)
+silk to steel (1 _ki_ point)
 
-Spider Step (1_ ki _point)
+Spider Step (1 _ki_ point)
 
-Whirlwind Attack (2_ ki _points)
+Whirlwind Attack (2 _ki_ points)
 
-wholeness of body (monk ability, 2_ ki _points)
+wholeness of body (monk ability, 2 _ki_ points)
 
 ##### 10th-Level Ki Powers {#10th-level-ki-powers}
 
-discordant blast (2_ ki _points)
+discordant blast (2 _ki_ points)
 
-Greater Bull Rush (2_ ki _points)
+Greater Bull Rush (2 _ki_ points)
 
-Greater Disarm (2_ ki _points)
+Greater Disarm (2 _ki_ points)
 
-Greater Feint (2_ ki _points)
+Greater Feint (2 _ki_ points)
 
-Greater Sunder (2_ ki _points)
+Greater Sunder (2 _ki_ points)
 
-Improved Blind-Fight † (1_ ki _point)
+Improved Blind-Fight † (1 _ki_ point)
 
 ki leech (0 _ki_ points)
 
-Lunge (1_ ki _point)
+Lunge (1 _ki_ point)
 
-shadow step (1_ ki _point)
+shadow step (1 _ki_ point)
 
-spit venom (2_ ki _points)
+spit venom (2 _ki_ points)
 
-Step Up and Strike † (2_ ki _points)
+Step Up and Strike † (2 _ki_ points)
 
-Wind Stance (2_ ki _points)
+Wind Stance (2 _ki_ points)
 
 ##### 12th-Level Ki Powers {#12th-level-ki-powers}
 
-abundant step (monk ability, 2_ ki _points)
+abundant step (monk ability, 2 _ki_ points)
 
-battlemind link (4_ ki _points)
+battlemind link (4 _ki_ points)
 
 diamond body (monk ability)
 
-Elemental Fists (2_ ki _points)
+Elemental Fists (2 _ki_ points)
 
-Improvised Weapon Mastery (2_ ki _points)
+Improvised Weapon Mastery (2 _ki_ points)
 
-\<i\>Ki\</i\> Throw (2_ ki _points)
+_Ki_ Throw (2 _ki_ points)
 
-Punishing Kick (2_ ki _points)
+Punishing Kick (2 _ki_ points)
 
-shadow walk (3_ ki _points)
+shadow walk (3 _ki_ points)
 
 ##### 14th-Level Ki Powers {#14th-level-ki-powers}
 
-blood crow strike (2_ ki _points)
+blood crow strike (2 _ki_ points)
 
-Cloud Step (3_ ki _points)
+Cloud Step (3 _ki_ points)
 
-cold ice strike (3_ ki _points)
+cold ice strike (3 _ki_ points)
 
 diamond soul (monk ability)
 
-Disarming Strike (2_ ki _points)
+Disarming Strike (2 _ki_ points)
 
-Improved \<i\>Ki\</i\> Throw (2_ ki _points)
+Improved _Ki_ Throw (2 _ki_ points)
 
-ki shout (3_ ki _points)
+ki shout (3 _ki_ points)
 
-sonic thrust (2_ ki _points)
+sonic thrust (2 _ki_ points)
 
 ##### 16th-Level Ki Powers {#16th-level-ki-powers}
 
-Bleeding Critical (3_ ki _points)
+Bleeding Critical (3 _ki_ points)
 
-Greater Blind-Fight † (2_ ki _points)
+Greater Blind-Fight † (2 _ki_ points)
 
-Improved Vital Strike (2_ ki _points)
+Improved Vital Strike (2 _ki_ points)
 
-Lightning Stance (3_ ki _points)
+Lightning Stance (3 _ki_ points)
 
-Penetrating Strike (2_ ki _points)
+Penetrating Strike (2 _ki_ points)
 
-quivering palm (monk ability, 2_ ki _points)
+quivering palm (monk ability, 2 _ki_ points)
 
-strangling hair (3_ ki _points)
+strangling hair (3 _ki_ points)
 
 ##### 18th-Level Ki Powers {#18th-level-ki-powers}
 
-timeless body (monk ability, 0_ ki _points)
+timeless body (monk ability, 0 _ki_ points)
 
-tongue of the sun and moon (monk ability, 0_ ki _points)
+tongue of the sun and moon (monk ability, 0 _ki_ points)
 
 ##### 20th-Level Ki Powers {#20th-level-ki-powers}
 
-Blinding Critical (3_ ki _points)
+Blinding Critical (3 _ki_ points)
 
-Crippling Critical (3_ ki _points)
+Crippling Critical (3 _ki_ points)
 
-Deafening Critical (3_ ki _points)
+Deafening Critical (3 _ki_ points)
 
-empty body (monk ability, 3_ ki _points)
+empty body (monk ability, 3 _ki_ points)
 
-Greater Penetrating Strike (3_ ki _points)
+Greater Penetrating Strike (3 _ki_ points)
 
 perfect self (monk ability, level 20)
 
-Tiring Critical (3_ ki _points)
+Tiring Critical (3 _ki_ points)

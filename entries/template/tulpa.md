@@ -14,9 +14,9 @@ page = "254"
 kind = "none"
 +++
 
-**Challenge rating:** +2
+**Template type:** inherited template
 
-**Inherited:** present
+**Challenge rating:** +2
 
 Tulpas are constructed of ideas and imagination. Beings of pure thought (some theorize that they are
 made of the same mysterious substance as the Astral Plane), tulpas are made physical by a powerful

@@ -14,11 +14,9 @@ page = "246"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +2 or +3
-
-**Simple:** present
 
 A [barbarian](ref/class/barbarian) creature can fly into a rage, granting it numerous bonuses in
 combat. It also gains additional hit points and a few valuable defensive abilities. A barbarian

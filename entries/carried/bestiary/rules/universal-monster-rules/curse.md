@@ -29,5 +29,5 @@ removed through _[remove curse](ref/spell/remove-curse)_ and similar effects.
 Ability Type: Supernatural
 :::
 
-:** Curse Name **Slam—contact; _save_ Will DC 14, _frequency_ 1 day, _effect_ 1d4 Str drain;
+**Curse Name** Slam—contact; _save_ Will DC 14, _frequency_ 1 day, _effect_ 1d4 Str drain;
 _Location_: Special Attacks and individual attacks.

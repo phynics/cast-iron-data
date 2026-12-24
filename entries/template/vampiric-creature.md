@@ -14,11 +14,9 @@ page = "250"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +1
-
-**Simple:** present
 
 Vampiric creatures have been transformed into vampires, and they don't have to be humanoids. At your
 discretion, a vampiric creature might have the create spawn ability and could create spawn of its

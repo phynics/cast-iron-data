@@ -14,6 +14,7 @@ page = "15"
 kind = "item"
 category = "Necrografts"
 price = "6,200 gp"
+slot = "none"
 aura = "moderate necromancy"
 caster_level = "11th"
 +++
@@ -21,7 +22,7 @@ caster_level = "11th"
 ::: statblock
 Aura: moderate necromancy
 CL: 11th
-Slot:
+Slot: none
 Price: 6,200 gp
 Weight: —
 :::

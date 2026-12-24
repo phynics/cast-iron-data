@@ -28,7 +28,7 @@ casting_time = "10 minutes"
 components = "V, S, F (jet gemstones worth a total of 10,000 gp)"
 range = "touch"
 effects = [
-  { label = "Area", value = "1-mile radius emanating from touched point)" },
+  { label = "Area", value = "1-mile radius emanating from the touched point" },
 ]
 duration = "permanent (D)"
 saving_throw = "none (see curse text)"
@@ -45,7 +45,7 @@ Range: touch
 Duration: permanent (D)
 Saving throw: none (see curse text)
 Spell resistance: no
-Area: 1-mile radius emanating from touched point)
+Area: 1-mile radius emanating from the touched point
 Descriptors: curse, darkness
 :::
 

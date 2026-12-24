@@ -91,4 +91,4 @@ they grow to become vampire hunters, using their natural gifts to resist the und
 They seek vengeance upon their undead parent, and many vampires try to kill these offspring before
 they are hunted down.
 
-Full statistics for vampires can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for vampires can be found in their _Bestiary_ entry.

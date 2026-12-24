@@ -14,9 +14,9 @@ page = "61"
 kind = "none"
 +++
 
-**Challenge rating:** +2
+**Template type:** inherited template
 
-**Inherited:** present
+**Challenge rating:** +2
 
 Although most golems are animated by the spirits of elementals, certain reckless or daring golem
 crafters instead bind evil outsiders such as [daemons](ref/family/daemon),

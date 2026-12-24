@@ -13,14 +13,14 @@ page = "14"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "Varies"
+price = "375 gp"
 weight = "-"
 +++
 
 ## Riding Animals
 
 ::: statblock
-Price: Varies
+Price: 375 gp
 Weight: -
 :::
 
@@ -34,7 +34,7 @@ on the animal's size. In addition, most of these animals can be purchased alread
 |Bison|50 gp|75 gp|
 |Boar|100 gp|150 gp|
 |Elk|100 gp|150 gp|
-|Giant Chameleon|300 gp|450 gp|
+|Giant Chameleon|225 gp|350 gp|
 |Giant Frilled Lizard|375 gp|550 gp|
 |Giant Gecko|100 gp|150 gp|
 |Giant Owl|6,000 gp|9,000 gp|

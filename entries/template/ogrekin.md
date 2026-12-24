@@ -17,9 +17,9 @@ page = "47"
 kind = "none"
 +++
 
-**Challenge rating:** +1 (minimum 2)
+**Template type:** inherited template
 
-**Inherited:** present
+**Challenge rating:** +1 (minimum 2)
 
 The result of an unfortunate union between an ogre and a humanoid, the ogrekin (or half-ogre) is
 cursed with horrific malformations due to its tragic ancestry. Shunned by both parents, ogrekin tend

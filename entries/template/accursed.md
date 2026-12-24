@@ -14,11 +14,9 @@ page = "248"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +1
-
-**Simple:** present
 
 An accursed creature suffers under a powerful curse and can spread a spiteful curse of its own to
 others. Choose a thematic curse that you can convey to the players, but don't change the creature's

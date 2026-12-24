@@ -17,11 +17,9 @@ page = "3"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired or inherited template
 
 **Challenge rating:** +1 to +3
-
-**Inherited:** present
 
 Half-fiends are creatures heavily tainted with demonic, infernal, or other evil power.
 

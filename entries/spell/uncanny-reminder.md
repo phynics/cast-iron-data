@@ -19,6 +19,7 @@ levels = [
   { class = "Mesmerist", level = 6 },
   { class = "Psychic", level = 8 },
   { class = "Sorcerer", level = 8 },
+  { class = "Spiritualist", level = 6 },
   { class = "Summoner", level = 6 },
   { class = "Unchained Summoner", level = 6 },
   { class = "Wizard", level = 8 },
@@ -37,7 +38,7 @@ spell_resistance = "yes"
 ::: statblock
 title = "Spell statistics"
 School: conjuration
-Level: 6: Mesmerist, Summoner, Unchained Summoner\
+Level: 6: Mesmerist, Spiritualist, Summoner, Unchained Summoner\
 8: Arcanist, Psychic, Sorcerer, Wizard
 Casting time: 1 round
 Components: V, S

@@ -3,16 +3,13 @@ id = "ref/spell/reincarnate"
 kind = "spell"
 title = "Reincarnate"
 aon = "SpellDisplay.aspx?ItemName=Reincarnate"
-source_ids = ["core-rulebook", "inner-sea-races", "arcane-anthology"]
+source_ids = ["core-rulebook", "inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "reincarnate", path = "json/spells8.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "331"
-[[sources]]
-publication = "arcane-anthology"
-page = "13"
 [[sources]]
 publication = "inner-sea-races"
 page = "193"

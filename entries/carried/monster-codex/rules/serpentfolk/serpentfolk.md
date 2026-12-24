@@ -86,7 +86,7 @@ Purecaste serpentfolk value sensual experiences and intellectual challenges. The
 that which they desire, and often challenge one another to duels or gamble their prized slaves
 through deadly games as a form of entertainment.
 
-Full statistics for serpentfolk can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for serpentfolk can be found in their _Bestiary_ entry.
 
 ## A Snake Reskinned {#a-snake-reskinned}
 

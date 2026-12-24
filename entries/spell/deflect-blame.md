@@ -23,7 +23,6 @@ levels = [
   { class = "Psychic", level = 2 },
   { class = "Skald", level = 2 },
   { class = "Sorcerer", level = 3 },
-  { class = "Witch", level = 3 },
   { class = "Wizard", level = 3 },
 ]
 casting_time = "1 immediate action"
@@ -41,7 +40,7 @@ spell_resistance = "yes"
 title = "Spell statistics"
 School: enchantment
 Level: 2: Bard, Mesmerist, Psychic, Skald\
-3: Arcanist, Sorcerer, Witch, Wizard
+3: Arcanist, Sorcerer, Wizard
 Casting time: 1 immediate action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)

@@ -934,7 +934,7 @@ existence.
 
 ### Archetypes by Feature
 
-|Archetype|Alignment|Camouflage|Class Skills|Combat Style Feats|2nd-level Combat Style Feat|6th-level Combat Style Feat|Endurance|Evasion|Favored Enemy|1st-Level Favored Enemy|5th-Level Favored Enemy|10th-Level Favored Enemy|15th-Level Favored Enemy|20th-Level Favored Enemy|Favored Terrain|3rd-Level Favored Terrain|Hide in Plain Sight|Hunter's Bond|Improved Evasion|Master Hunter|Quarry|Improved Quarry|Spellcasting|Swift Tracker|Track|Weapon/_wbr_Armor Proficiency|Wild Empathy|Woodland Stride|
+|Archetype|Alignment|Camouflage|Class Skills|Combat Style Feats|2nd-level Combat Style Feat|6th-level Combat Style Feat|Endurance|Evasion|Favored Enemy|1st-Level Favored Enemy|5th-Level Favored Enemy|10th-Level Favored Enemy|15th-Level Favored Enemy|20th-Level Favored Enemy|Favored Terrain|3rd-Level Favored Terrain|Hide in Plain Sight|Hunter's Bond|Improved Evasion|Master Hunter|Quarry|Improved Quarry|Spellcasting|Swift Tracker|Track|Weapon/Armor Proficiency|Wild Empathy|Woodland Stride|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Abendego Diver](ref/arc-ranger/abendego-diver)||||||||||||||||X||||X||||X|X|X|X|X|
 |[Battle Scout](ref/arc-ranger/battle-scout)||||||||||||X|X|X|||||X|X|||||||||

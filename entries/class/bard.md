@@ -993,7 +993,7 @@ courts like a fish through water.
 
 ### Archetypes by Feature
 
-|Archetype|Alignment|Bardic Knowledge|Bardic Performance|Class Skills|Countersong|Deadly Performance|Dirge of Doom|Distraction|Fascinate|Frightening Tune|Inspire Competence|Inspire Courage|Inspire Courage +1|Inspire Greatness|Inspire Heroics|Jack-of-All-Trades|Key Ability Score|Lore Master|5th-level Lore Master|Soothing Performance|Spellcasting|Suggestion|Mass Suggestion|Versatile Performance|2nd-level Versatile Performance|Weapon/_wbr_Armor Proficiency|Well-Versed|
+|Archetype|Alignment|Bardic Knowledge|Bardic Performance|Class Skills|Countersong|Deadly Performance|Dirge of Doom|Distraction|Fascinate|Frightening Tune|Inspire Competence|Inspire Courage|Inspire Courage +1|Inspire Greatness|Inspire Heroics|Jack-of-All-Trades|Key Ability Score|Lore Master|5th-level Lore Master|Soothing Performance|Spellcasting|Suggestion|Mass Suggestion|Versatile Performance|2nd-level Versatile Performance|Weapon/Armor Proficiency|Well-Versed|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Animal Speaker](ref/arc-bard/animal-speaker)|||||||||X||X|||||||||||X|X||||X|
 |[Arcane Duelist](ref/arc-bard/arcane-duelist)|||||X|||||||||||X||X||||X|X|X|||X|

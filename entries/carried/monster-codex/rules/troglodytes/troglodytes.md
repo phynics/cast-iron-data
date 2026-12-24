@@ -83,4 +83,4 @@ among an elite few. Troglodyte clerics typically choose their favorite offspring
 successors, prompting the children of holy people to engage in fierce (and sometimes bloody)
 competition to win the favor of their parents.
 
-Full statistics for troglodytes can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for troglodytes can be found in their _Bestiary_ entry.

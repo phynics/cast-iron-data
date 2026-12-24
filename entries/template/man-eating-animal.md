@@ -14,11 +14,9 @@ page = "89"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired or inherited template
 
 **Challenge rating:** +1, +2, or +3
-
-**Inherited:** present
 
 Scholars will explain that though many animals fight to defend their territory and their young, only
 a few apex predators hunt humanoids for food. Yet any villager across the Inner Sea region can

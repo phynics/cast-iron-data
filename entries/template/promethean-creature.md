@@ -14,11 +14,9 @@ page = "250"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +1
-
-**Simple:** present
 
 A promethean creature has had some of its body replaced by [golem](ref/family/golem) parts.
 

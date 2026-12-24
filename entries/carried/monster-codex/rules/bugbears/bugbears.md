@@ -88,4 +88,4 @@ and its subjects quickly learn that the best way to survive is to draw no attent
 since someone must see to the needs of the government, the bugbears force senior members of the
 populace to do that work, and torture them if they fail in their duties.
 
-Full statistics for bugbears can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for bugbears can be found in their _Bestiary_ entry.

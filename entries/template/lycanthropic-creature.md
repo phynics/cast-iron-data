@@ -14,11 +14,9 @@ page = "249"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +1
-
-**Simple:** present
 
 Lycanthropic creatures can act as simpler variants of any sort of lycanthrope in hybrid form, but
 the default is for a werewolf-like creature, so if the base lycanthrope has different features,

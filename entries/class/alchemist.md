@@ -969,7 +969,7 @@ to manipulate and entice giant vultures or dire bats to do their bidding.
 
 ### Archetypes by Feature
 
-|Archetype|Alchemy|Swift Alchemy|Instant Alchemy|Alignment|Bombs|7th-level Bomb Damage Increase|13th-level Bomb Damage Increase|15th-level Bomb Damage Increase|17th-level Bomb Damage Increase|Brew Potion|Class Skills|2nd-level Discovery|4th-level Discovery|6th-level Discovery|8th-level Discovery|10th-level Discovery|12th-level Discovery|16th-level Discovery|18th-level Discovery|Extracts|Key Ability Score|Mutagen|Persistent Mutagen|Poison Use|Swift Poisoning|Poison Resistance|Poison Resistance +2|Poison Resistance +4|Poison Resistance +6|Poison Immunity|Throw Anything|Weapon/_wbr_Armor Proficiency|
+|Archetype|Alchemy|Swift Alchemy|Instant Alchemy|Alignment|Bombs|7th-level Bomb Damage Increase|13th-level Bomb Damage Increase|15th-level Bomb Damage Increase|17th-level Bomb Damage Increase|Brew Potion|Class Skills|2nd-level Discovery|4th-level Discovery|6th-level Discovery|8th-level Discovery|10th-level Discovery|12th-level Discovery|16th-level Discovery|18th-level Discovery|Extracts|Key Ability Score|Mutagen|Persistent Mutagen|Poison Use|Swift Poisoning|Poison Resistance|Poison Resistance +2|Poison Resistance +4|Poison Resistance +6|Poison Immunity|Throw Anything|Weapon/Armor Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Aerochemist](ref/arc-alchemist/aerochemist)||X||||||||||||||||||||X|X|X|X|X|||||||
 |[Alchemical Sapper](ref/arc-alchemist/alchemical-sapper)||X|||X||||||X|||X||||||||X||||X||||X|||

@@ -14,9 +14,9 @@ page = "116"
 kind = "none"
 +++
 
-**Challenge rating:** +1
+**Template type:** inherited template
 
-**Inherited:** present
+**Challenge rating:** +1
 
 A fungal creature is an animate plant with the appearance of a living creature. It grows from spores
 implanted in the dead body of a host creature, and takes on the host creature's basic form and many

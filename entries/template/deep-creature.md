@@ -14,11 +14,9 @@ page = "248"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +1
-
-**Simple:** present
 
 Deep creatures have been twisted by the [deep ones](ref/monster/deep-one), whether through
 interbreeding or foul rituals.

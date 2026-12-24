@@ -14,9 +14,9 @@ page = "14"
 kind = "none"
 +++
 
-**Challenge rating:** +2
+**Template type:** inherited template
 
-**Inherited:** present
+**Challenge rating:** +2
 
 When the gods of nature or powerful spirits desire a champion to defend the animal world, they
 invest a token of their power in a chosen vessel - be it animal or humanoid. Traditionally, only one

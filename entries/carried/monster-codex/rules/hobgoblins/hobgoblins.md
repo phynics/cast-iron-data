@@ -87,4 +87,4 @@ in a hobgoblin army, as hobgoblins prefer the loyalty of their own kind. Hobgobl
 easier to take cultural innovations that they find useful from subjugated races than to create their
 own, for why make something new when it's already there?
 
-Full statistics for hobgoblins can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for hobgoblins can be found in their _Bestiary_ entry.

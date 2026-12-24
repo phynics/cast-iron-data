@@ -14,9 +14,9 @@ page = "242"
 kind = "none"
 +++
 
-**Challenge rating:** +1
+**Template type:** inherited template
 
-**Inherited:** present
+**Challenge rating:** +1
 
 Trompe l'oeil creatures are life-sized portraits animated by powerful magic or occult phenomena.
 Able to move and talk, these constructs can also step out of their frames to become

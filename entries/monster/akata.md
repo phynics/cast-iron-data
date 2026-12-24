@@ -126,7 +126,7 @@ pounds.
 
 ::: statblock
 title = "Void Zombie"
-Acquired: present
+Template type: acquired template
 Challenge rating: +1
 :::
 

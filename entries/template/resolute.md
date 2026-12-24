@@ -14,13 +14,9 @@ page = "293"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +0 or +1
-
-**Simple:** present
-
-**Summonable:** present
 
 Creatures with the resolute template live in planes where law is paramount. They can be summoned
 using spells such as [summon monster](ref/spell/summon-monster) and

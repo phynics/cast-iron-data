@@ -14,11 +14,9 @@ page = "247"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +1, +2, or +3
-
-**Simple:** present
 
 Drawn to the raw might and power of nature, a [druid](ref/class/druid) creature gains the ability to
 change shape and cast druid spells. A druid creature's CR increases by 2 if the creature has 7 or

@@ -91,4 +91,4 @@ traditionalists accuse the demon-worshipers of turning their backs on their prog
 thralls to undeserving masters. Yet in truth, most frost giants will worship any god who caters to
 their desires.
 
-Full statistics for frost giants can be found in their \<i\>Bestiary\</i\> entry.
+Full statistics for frost giants can be found in their _Bestiary_ entry.

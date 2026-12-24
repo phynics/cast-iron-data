@@ -14,11 +14,9 @@ page = "47"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +2
-
-**Simple:** present
 
 A creature that is alchemically invisible also suffers from bouts of madness as a result of its
 condition.

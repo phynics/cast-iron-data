@@ -23,4 +23,4 @@ type of damage ignored.
 
 ## Format {#format}
 
-:** Resist** acid 10; _Location_: Defensive Abilities.
+**Resist** acid 10; _Location_: Defensive Abilities.

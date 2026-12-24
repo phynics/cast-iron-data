@@ -14,11 +14,9 @@ page = "249"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired simple template
 
 **Challenge rating:** +1
-
-**Simple:** present
 
 While a creature infested by a [hive corruption](ref/rule/hive) usually becomes a warrior, mutations
 can create hive creatures that retain the capabilities of the original creatures.

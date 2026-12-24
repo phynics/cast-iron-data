@@ -14,11 +14,9 @@ page = "56"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template type:** acquired or inherited template
 
 **Challenge rating:** +1 or +2
-
-**Inherited:** present
 
 Sometimes unpredictable elemental events cause planar energies to infuse mundane creatures with
 otherworldly power, transforming them into element-infused creatures.

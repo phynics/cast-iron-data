@@ -24,4 +24,4 @@ triggered due to an immune effect.
 
 ## Format {#format}
 
-:** Immune** acid, fire, paralysis; _Location_: Defensive Abilities.
+**Immune** acid, fire, paralysis; _Location_: Defensive Abilities.

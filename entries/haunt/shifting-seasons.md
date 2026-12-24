@@ -20,9 +20,6 @@ their interests. Mortal scholars know little about the Eldest, with [Ng the Hood
 who is connected to the shifting seasons, proving particularly inscrutable. Seasonal haunts manifest
 at crossroads in the Material Plane connected to the paths Ng treads in the First World.
 
-See [Echoes of the First World](ref/rule/echoes-of-the-first-world) for more info on this variant
-haunt.
-
 **Shifting Seasons**
 
 ::: statblock

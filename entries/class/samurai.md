@@ -444,7 +444,7 @@ Minkai.
 
 ### Archetypes by Feature
 
-|Archetype|Alignment|Banner|Greater Banner|Bonus Combat Feats|Challenge|Demanding Challange|Honorable Stand|Mount|Mounted Archer|Mounted Charge|Resolve|Greater Resolve|True Resolve|Weapon Expertise|Weapon/_wbr_Armor Proficiency|
+|Archetype|Alignment|Banner|Greater Banner|Bonus Combat Feats|Challenge|Demanding Challange|Honorable Stand|Mount|Mounted Archer|Mounted Charge|Resolve|Greater Resolve|True Resolve|Weapon Expertise|Weapon/Armor Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Brawling Blademaster](ref/arc-samurai/brawling-blademaster)||X|X|||||X|X|||||X|X|
 |[Ironbound Sword](ref/arc-samurai/ironbound-sword)||X|X|||||||||||X||
