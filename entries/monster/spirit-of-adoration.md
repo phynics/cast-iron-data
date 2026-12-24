@@ -173,7 +173,7 @@ She uses her stunning bolts against creatures she believes can be talked into su
 reserving her glaive and attack spells for recalcitrant foes and alien or mindless things that
 absolutely cannot understand love or beauty.
 
-### Habitat
+### Habitat & Society
 
 The spirit is a creature of love and is open with her emotions to all mortals. She treasures the
 presence of every infant, child, adult, and animal, and can appreciate the beauty of any landscape,

@@ -72,7 +72,7 @@ Ranged: javelin +1 (1d6+3)
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +4
-Per day: 4/day: copycat, 3 rounds, touch of evil, 1 rounds
+Per day: 4/day: copycat (3 rounds), touch of evil (1 rounds)
 :::
 
 ::: statblock

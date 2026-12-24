@@ -76,7 +76,7 @@ Spec Att: hear name, poison, possession, profane wishcraft, swarm master
 title = "Spell-Like Abilities"
 Caster level: 30
 Concentration: +43
-Constant: detect good, detect law, freedom of movement, speak with animals, winged animals only, true seeing, unholy aura (DC 31)
+Constant: detect good, detect law, freedom of movement, speak with animals (winged animals only), true seeing, unholy aura (DC 31)
 At will: astral projection, blasphemy^M^ (DC 30), control winds, desecrate^M^, dominate person^M^ (DC 28), greater dispel magic, greater teleport, shapechange, telekinesis^M^ (DC 28), unhallow, unholy blight^M^ (DC 27)
 Per day: 3/day: quickened dominate person^M^ (DC 28), summon demons, symbol of persuasion (DC 29), sympathy (DC 31), whirlwind^M^\
 1/day: dominate monster (DC 32), time stop^M^, wish^M^
@@ -93,7 +93,7 @@ Ability scores: Str 40, Dex 28, Con 42, Int 33, Wis 34, Cha 36
 Base attack bonus: +35
 Combat maneuver bonus: +51 (+55 sunder)
 Combat maneuver defense: 92 (94 vs. sunder)
-Feats: Bleeding Critical, Combat Expertise, Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Rod, Craft Wondrous Item, Critical Focus, Flyby Attack, Greater Sunder, Greater Vital Strike, Improved Initiative, Improved Sunder, Improved Vital Strike, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (dominate person), Vital Strike
+Feats: Bleeding Critical, Combat Expertise, Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Rod, Craft Wondrous Item, Critical Focus, Flyby Attack, Greater Sunder, Greater Vital Strike, Improved Initiative, Improved Sunder, Improved Vital Strike, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (dominate person), Vital Strike
 Skills: Acrobatics +47 (+59 when jumping), Bluff +51, Diplomacy +51, Fly +53, Intimidate +48, Knowledge (arcana) +49, Knowledge (local) +46, Knowledge (nature) +46, Knowledge (nobility) +46, Knowledge (planes) +49, Knowledge (religion) +46, Perception +58, Sense Motive +50, Spellcraft +49, Stealth +43, Survival +47, Use Magic Device +48
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Auran, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 300 ft.
@@ -106,7 +106,7 @@ Faith: Pazuzu
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary (unique)
-Treasure: Triple (Scepter of Shibaxet); other treasure
+Treasure: Triple (Scepter of Shibaxet, other treasure)
 :::
 
 ### Special Abilities

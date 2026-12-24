@@ -84,7 +84,7 @@ Ability scores: Str 42, Dex 30, Con 26, Int 13, Wis 25, Cha 17
 Base attack bonus: +19
 Combat maneuver bonus: +43 (+45 bull rush, +47 grapple)
 Combat maneuver defense: 63 (65 vs. bull rush, 71 vs. trip)
-Feats: Awesome Blow, Combat Expertise, Critical Focus, Improved Bull Rush, Improved Critical (vine), Improved Initiative, Improved Vital Strike, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (entangle), Staggering Critical, Vital Strike, Weapon Focus (vine)
+Feats: Awesome Blow, Combat Expertise, Critical Focus, Improved Bull Rush, Improved Critical (vine), Improved Initiative, Improved Vital Strike, Iron Will, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (entangle), Staggering Critical, Vital Strike, Weapon Focus (vine)
 Skills: Knowledge (nature) +27, Perception +36, Stealth +23 (+39 in forests)
 Racial Modifiers: +16 Stealth in forests
 Languages: Sylvan (can't speak)

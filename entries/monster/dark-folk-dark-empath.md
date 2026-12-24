@@ -76,7 +76,7 @@ title = "Psychic Magic"
 Caster level: 3
 Concentration: +5
 Power points: 3
-Psychoactive powers: mind thrust I, 1 PE, DC 13, paranoia, 1 PE, DC 13, thought echo, 1 PE, DC 13
+Psychoactive powers: mind thrust I (1 PE, DC 13), paranoia (1 PE, DC 13), thought echo (1 PE, DC 13)
 :::
 
 ### Statistics

@@ -71,10 +71,10 @@ Melee: bite +17 (1d6+8 plus blood drain), 4 claws +18 (1d4+8 plus [grab](ref/umr
 title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +18
-Constant: greater magic fang, self only
+Constant: greater magic fang (self only)
 At will: command undead (DC 18), invisibility, ray of enfeeblement (DC 19)
 Per day: 3/day: charm monster (DC 20), quickened invisibility, quickened ray of enfeeblement (DC 19), ray of exhaustion, vampiric touch\
-1/day: mirage arcana (DC 21), veil, self only, waves of fatigue, wind walk
+1/day: mirage arcana (DC 21), veil (self only), waves of fatigue, wind walk
 :::
 
 ### Statistics
@@ -84,7 +84,7 @@ Ability scores: Str 21, Dex 24, Con 24, Int 19, Wis 21, Cha 22
 Base attack bonus: +7
 Combat maneuver bonus: +12 (+16 grapple)
 Combat maneuver defense: 30 (34 vs. grapple)
-Feats: Ability Focus (ray of enfeeblement), Combat Casting, Dodge, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (invisibility, ray of enfeeblement), Skill Focus (Stealth), Weapon Finesse, Weapon Focus (claw)
+Feats: Ability Focus (ray of enfeeblement), Combat Casting, Dodge, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (invisibility, ray of enfeeblement), Skill Focus (Stealth), Weapon Finesse, Weapon Focus (claw)
 Skills: Acrobatics +24, Disguise +23, Escape Artist +24, Fly +28, Intimidate +20, Knowledge (nature) +21, Perception +22, Sense Motive +22, Stealth +38, Survival +19
 Racial Modifiers: +8 Stealth
 Languages: Aklo, Auran, Common

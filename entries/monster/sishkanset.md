@@ -180,7 +180,7 @@ of their banishers. Sishkansets lack any inherent means of traversing planar bou
 wait, howling their wrath into the void, until an unwitting extradimensional traveler creates a
 means by which the sishkansets can return to the Material Plane and pursue their targets.
 
-### Habitat
+### Habitat & Society
 
 Sishkansets are an infrequent menace and are often mistaken for incorporeal undead. They enter a
 keening frenzy in response to attempts to banish them with positive energy or similar means - such

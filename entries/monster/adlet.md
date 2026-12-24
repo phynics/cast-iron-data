@@ -74,7 +74,7 @@ Concentration: +11
 Constant: pass without trace
 At will: ray of frost
 Per day: 3/day: fog cloud, sleet storm\
-1/day: ice storm, wind walk, self only
+1/day: ice storm, wind walk (self only)
 :::
 
 ### Statistics
@@ -96,7 +96,7 @@ Special qualities: arctic stride
 ::: statblock
 Environment: cold plains, hills, or mountains
 Organization: solitary, pair, or pack (3-18 plus 1 shaman)
-Treasure: Standard (+1 spear); other treasure
+Treasure: Standard (+1 spear, other treasure)
 :::
 
 ### Special Abilities

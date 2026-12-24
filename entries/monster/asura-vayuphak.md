@@ -71,7 +71,7 @@ Melee: mwk spear +12/+7 (1d8+4/×3), 2 wings +6 (1d4+1)
 title = "Spell-Like Abilities"
 Caster level: 5
 Concentration: +9
-At will: greater teleport, self plus 50 lbs. of objects only
+At will: greater teleport (self plus 50 lbs. of objects only)
 Per day: 1/day: summon (level 4, 1 vayuphak 35%)
 :::
 
@@ -80,7 +80,7 @@ title = "Psychic Magic"
 Caster level: 5
 Concentration: +9
 Power points: 7
-Psychoactive powers: dispel magic, 3 PE, id insinuation I, 2 PE, DC 16, object reading, 1 PE, scorching ray, 2 PE
+Psychoactive powers: dispel magic (3 PE), id insinuation I (2 PE, DC 16), object reading (1 PE), scorching ray (2 PE)
 :::
 
 ### Statistics
@@ -101,7 +101,7 @@ Languages: Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary, pair, or band (3-12)
-Treasure: Standard (mwk spear); other treasure
+Treasure: Standard (mwk spear, other treasure)
 :::
 
 ### Special Abilities

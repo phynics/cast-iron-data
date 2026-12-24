@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +6
 Constant: detect evil
-At will: aid, animal messenger, dancing lights, greater teleport, self plus 50 lbs. of objects only
+At will: aid, animal messenger, dancing lights, greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: charm animal, true strike
 :::
 
@@ -98,7 +98,7 @@ Special qualities: [favored terrain](ref/ability/favored-terrain) (forest +2), [
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or band (3-5)
-Treasure: Standard (mwk longbow); other treasure
+Treasure: Standard (mwk longbow, other treasure)
 :::
 
 ### Description

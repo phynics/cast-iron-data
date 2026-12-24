@@ -89,7 +89,7 @@ Ability scores: Str 36, Dex 25, Con 38, Int 25, Wis 21, Cha 22
 Base attack bonus: +27
 Combat maneuver bonus: +44 (+48 grapple)
 Combat maneuver defense: 66 (can't be tripped)
-Feats: Combat Reflexes, Critical Focus, Dodge, Greater Vital Strike, Improved Critical (bite), Improved Critical (tentacle), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (baleful polymorph), Staggering Critical, Vital Strike
+Feats: Combat Reflexes, Critical Focus, Dodge, Greater Vital Strike, Improved Critical (bite), Improved Critical (tentacle), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (baleful polymorph), Staggering Critical, Vital Strike
 Skills: Fly +45, Intimidate +36, Knowledge (arcana, planes) +37, Knowledge (dungeoneering, history, nature, religion) +34, Perception +35, Sense Motive +35, Spellcraft +37, Stealth +25, Use Magic Device +36
 Racial Modifiers: +10 Fly
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 300 ft.

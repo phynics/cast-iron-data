@@ -144,7 +144,7 @@ wagon full of farmers returning from a day at the market or a trio of teenage bo
 the woods at night. Either way, as of late, most citizens of Melfesh and the surrounding countryside
 don't go out alone after dark for long.
 
-### Habitat
+### Habitat & Society
 
 Officially, the Melfesh Monster exists only in the minds of drunkards and those prone to fanciful
 daydreams. The sparse evidence of the creature has yet to compel the local militia (or any of the

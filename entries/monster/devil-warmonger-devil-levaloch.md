@@ -81,7 +81,7 @@ Spec Att: merciless blow, trample (1d8+7, DC 19)
 title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +14
-At will: greater teleport, self plus 50 lbs. of objects only
+At will: greater teleport (self plus 50 lbs. of objects only)
 Per day: 1/day: summon (level 4, 1d4 [lemure](ref/monster/devil-lemure) or 1 [bearded devil](ref/monster/devil-bearded-devil-barbazu) 40%)
 :::
 
@@ -104,7 +104,7 @@ Special qualities: hellstrider, phalanx, stability
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary, pair, or troop (3-18)
-Treasure: Standard (mwk trident); other treasure
+Treasure: Standard (mwk trident, other treasure)
 :::
 
 ### Special Abilities

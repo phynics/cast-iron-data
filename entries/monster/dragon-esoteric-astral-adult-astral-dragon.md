@@ -76,7 +76,7 @@ title = "Psychic Magic"
 Caster level: 16
 Concentration: +21
 Power points: 11
-Psychoactive powers: analyze aura, 3 PE, aversion, 2 PE, DC 17, deja vu, 1 PE, id insinuation I, 3 PE, DC 18, telekinetic projectile, 0 PE
+Psychoactive powers: analyze aura (3 PE), aversion (2 PE, DC 17), deja vu (1 PE), id insinuation I (3 PE, DC 18), telekinetic projectile (0 PE)
 :::
 
 ::: statblock

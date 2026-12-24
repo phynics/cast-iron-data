@@ -76,7 +76,7 @@ title = "Psychic Magic"
 Caster level: 14
 Concentration: +17
 Power points: 12
-Psychoactive powers: explode head, 5 PE, DC 18, mind thrust II, 2 PE, DC 15
+Psychoactive powers: explode head (5 PE, DC 18), mind thrust II (2 PE, DC 15)
 :::
 
 ### Statistics

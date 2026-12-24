@@ -76,7 +76,7 @@ Spec Att: jade breath, venom affinity
 title = "Spell-Like Abilities"
 Caster level: 7
 At will: delay poison, detect poison^S^
-Per day: 3/day: pass without trace, summon monster I, viper only\
+Per day: 3/day: pass without trace, summon monster I (viper only)\
 1/day: neutralize poison, poison (DC 16), true strike
 :::
 

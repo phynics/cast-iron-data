@@ -172,7 +172,7 @@ civilized places to make their homes. Some kudimmus consume communities without 
 nomadic lives, always searching for fresh hunting grounds. Other kudimmus are more cautious and
 cunning, cultivating humanoid populations much as farmers tend to their crops.
 
-### Habitat
+### Habitat & Society
 
 Once a kudimmu establishes itself in a field, it uses its addictive bloodfruit to conquer nearby
 settlements. If the local populace seems unwilling to eat the misshapen fruit, the kudimmu may leave

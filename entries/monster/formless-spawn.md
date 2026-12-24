@@ -156,7 +156,7 @@ its freeze ability, its metabolism slows significantly - a spawn masquerading as
 decades or even centuries without eating, but upon awakening, it is always ravenous and must seek
 sustenance promptly or begin to starve.
 
-### Habitat
+### Habitat & Society
 
 The majority of formless spawn that are encountered are acting as temple guardians or agents of the
 cult of Tsathoggua, to the extent that many texts refer to these monsters by a longer name: the

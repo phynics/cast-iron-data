@@ -85,7 +85,7 @@ Special qualities: [amphibious](ref/umr/amphibious), beacon
 ::: statblock
 Environment: any water
 Organization: solitary, pair, or shoal (3-10)
-Treasure: Standard (mwk short sword, mwk trident); other treasure
+Treasure: Standard (mwk short sword, mwk trident, other treasure)
 :::
 
 ### Special Abilities

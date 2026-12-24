@@ -168,7 +168,7 @@ mating, each genghryl lays a clutch of slime-covered eggs beneath a small, activ
 of its territory. The first genghryl to hatch eats the other eggs, feeding on its siblings to gain
 strength, then attacks the nearby burrow and begins its own predation.
 
-### Habitat
+### Habitat & Society
 
 The earliest records of creatures like genghryls come from stories of the Warabutu tribe of
 Rechiend's Plains, between the Mwangi Jungle and the Kaava Lands. The tales speak of a "tunneling

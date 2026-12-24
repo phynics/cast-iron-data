@@ -67,7 +67,7 @@ Melee: 2 claws +7 (1d4+1)
 title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +12
-At will: forced quiet, invisibility, self only, mending, prestidigitation, stone call
+At will: forced quiet, invisibility (self only), mending, prestidigitation, stone call
 Per day: 3/day: break (DC 16), charm animal (DC 16), deep slumber (DC 18), pain strike (DC 16)\
 1/day: major image (DC 18), make whole, summon swarm
 :::

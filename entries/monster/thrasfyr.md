@@ -77,7 +77,7 @@ title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +23
 Constant: air walk, see invisibility
-Per day: 1/day: greater teleport, self plus 50 lbs. of objects only, and only to a master's side
+Per day: 1/day: greater teleport (self plus 50 lbs. of objects only, and only to a master's side)
 :::
 
 ### Statistics

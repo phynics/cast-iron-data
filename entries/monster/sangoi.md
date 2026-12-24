@@ -73,9 +73,9 @@ Spec Att: bleed (1d4), blood rage, curse of misery, horrific critical, sneak att
 title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +15
-Constant: hide from animals, self only, hide from undead, self only, tongues
+Constant: hide from animals (self only), hide from undead (self only), tongues
 At will: detect thoughts (DC 16)
-Per day: 3/day: animal trance (DC 16), invisibility, self only, snare (DC 17)\
+Per day: 3/day: animal trance (DC 16), invisibility (self only), snare (DC 17)\
 1/day: control weather, dominate animal (DC 17), speak with dead (DC 17)
 :::
 

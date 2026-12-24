@@ -103,7 +103,7 @@ Ability scores: Str 22, Dex 22, Con 27, Int 21, Wis 19, Cha 22
 Base attack bonus: +12
 Combat maneuver bonus: +19
 Combat maneuver defense: 35
-Feats: Arcane Strike, Combat Casting, Combat Expertise, Eschew Materials, Extend Spell, Improved Initiative, Lightning Reflexes, Quicken Spell, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (dominate person)
+Feats: Arcane Strike, Combat Casting, Combat Expertise, Eschew Materials, Extend Spell, Improved Initiative, Lightning Reflexes, Quicken Spell, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (dominate person)
 Skills: Knowledge (arcana, history, nature) +21, Perception +23, Sense Motive +20, Spellcraft +24, Stealth +21, Swim +33, Use Magic Device +22
 Languages: Aboleth, Aklo, Aquan, Common, Undercommon
 Special qualities: [change shape](ref/umr/change-shape) (any Small or Medium; [greater polymorph](ref/spell/polymorph-greater)), runemastery, swift transformation

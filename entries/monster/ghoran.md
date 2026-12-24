@@ -103,7 +103,7 @@ Special qualities: bardic knowledge +1, ghorus seed, past-life knowledge
 ::: statblock
 Environment: any
 Organization: solitary, pair, or plot (3-12)
-Treasure: NPC gear (rapier); other treasure
+Treasure: NPC gear (rapier, other treasure)
 :::
 
 ### Special Abilities

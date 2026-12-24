@@ -71,7 +71,7 @@ Ranged: +1 flaming composite longbow +14/+14/+9 (1d8+6/×3 plus 1d6 fire) or rop
 title = "Spell-Like Abilities"
 Caster level: 12
 Constant: true seeing
-At will: fear (single target, DC 19), greater teleport, self plus 50 lbs. of objects only, minor image (DC 17), unholy blight (DC 19)
+At will: fear (single target, DC 19), greater teleport (self plus 50 lbs. of objects only), minor image (DC 17), unholy blight (DC 19)
 Per day: 1/day: summon (level 3, 2 [bearded devils](ref/monster/devil-bearded-devil-barbazu), 50%)
 :::
 

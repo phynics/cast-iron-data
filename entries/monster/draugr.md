@@ -82,7 +82,7 @@ Languages: Common (can't speak)
 ::: statblock
 Environment: any coastal
 Organization: solitary or crew (2-8)
-Treasure: Standard (greataxe, leather armor); other treasure
+Treasure: Standard (greataxe, leather armor, other treasure)
 :::
 
 ### Special Abilities

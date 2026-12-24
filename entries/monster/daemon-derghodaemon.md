@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +15
 Constant: detect magic, see invisibility
-At will: greater teleport, self plus 50 lbs. of objects only
+At will: greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: fear (DC 17), quickened summon swarm\
 1/day: creeping doom, insect plague, summon (level 4, 1 derghodaemon 30%)
 :::
@@ -88,7 +88,7 @@ Ability scores: Str 27, Dex 20, Con 22, Int 7, Wis 17, Cha 16
 Base attack bonus: +14
 Combat maneuver bonus: +23
 Combat maneuver defense: 38 (40 vs. trip)
-Feats: Cleave, Critical Focus, Improved Critical (claws), Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (summon swarm), Sickening Critical, Vital Strike
+Feats: Cleave, Critical Focus, Improved Critical (claws), Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (summon swarm), Sickening Critical, Vital Strike
 Skills: Intimidate +20, Perception +28, Sense Motive +20, Stealth +18
 Racial Modifiers: +4 Perception
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.

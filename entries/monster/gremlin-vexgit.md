@@ -98,7 +98,7 @@ Bonus feat.
 ::: statblock
 Environment: any underground or urban
 Organization: solitary, pair, mob (3-12), or infestation (13-20 with 1-3 sorcerers of 1st-3rd level, 1 rogue leader of 2nd-4th level, 2-14 trained [dire rats](ref/monster/rat-dire-rat), 2-5 trained [venomous snakes](ref/monster/snake-venomous-snake), and 1-3 [rat swarms](ref/monster/rat-rat-swarm))
-Treasure: Standard (warhammer); other treasure
+Treasure: Standard (warhammer, other treasure)
 :::
 
 ### Special Abilities

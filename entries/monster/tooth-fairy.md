@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 5
 Concentration: +7
 At will: mage hand, open/close
-Per day: 1/day: invisibility, self only, sleep (DC 13)
+Per day: 1/day: invisibility (self only), sleep (DC 13)
 :::
 
 ### Statistics

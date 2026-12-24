@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +20
 Constant: arcane sight, detect good, tongues
-At will: detect thoughts (DC 17), greater teleport, self plus 50 lbs. of objects only, invisibility
+At will: detect thoughts (DC 17), greater teleport (self plus 50 lbs. of objects only), invisibility
 Per day: 3/day: crushing despair (DC 19), deeper darkness, nightmare (DC 20), suggestion (DC 18)\
 1/day: eyebite (DC 22), summon (level 4, 2d4 [ceustodaemons](ref/monster/daemon-ceustodaemon) 80% or 1 anisydaemon 35%)
 :::
@@ -86,7 +86,7 @@ title = "Psychic Magic"
 Caster level: 15
 Concentration: +20
 Power points: 10
-Psychoactive powers: babble, 3 PE, DC 18, ego whip V, 7 PE, DC 22, mental block, 2 PE, DC 17, murderous command, 1 PE, DC 16, psychic crush III, 7 PE, DC 22
+Psychoactive powers: babble (3 PE, DC 18), ego whip V (7 PE, DC 22), mental block (2 PE, DC 17), murderous command (1 PE, DC 16), psychic crush III (7 PE, DC 22)
 :::
 
 ### Statistics
@@ -178,7 +178,7 @@ eyeless faces adorned with two wide maws. From the top maw comes a constant susu
 that seems to access any listeners' deepest worries and insecurities, while the bottom mouth waits
 to snatch the souls of the creature's victims.
 
-### Habitat
+### Habitat & Society
 
 While they originate in Abaddon and are most often found there, anisydaemons can be found in any
 location with large amounts of people. They typically do their work alone, and they see others of

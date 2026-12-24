@@ -75,7 +75,7 @@ Caster level: 6
 Concentration: +8
 Constant: comprehend languages
 Per day: 1/day: charm person (DC 13), suggestion (DC 15)
-Per week: commune, CL 12th; 6 questions
+Per week: commune (CL 12th; 6 questions)
 :::
 
 ### Statistics

@@ -75,7 +75,7 @@ Spec Att: oviposition, sneak attack +3d6
 title = "Spell-Like Abilities"
 Caster level: 14
 Concentration: +20
-At will: calm emotions (DC 18), charm person (DC 17), detect thoughts (DC 22), greater teleport, self plus 50 lbs. of objects only, invisibility, modify memory (DC 19), sending
+At will: calm emotions (DC 18), charm person (DC 17), detect thoughts (DC 22), greater teleport (self plus 50 lbs. of objects only), invisibility, modify memory (DC 19), sending
 Per day: 3/day: hold person (DC 19), quickened invisibility, suggestion (DC 19)\
 1/day: dream, feeblemind (DC 21), nightmare (DC 21), summon (level 4, 1 oolioddroo 35% or 1d4 shadow demons 35%)
 :::
@@ -87,7 +87,7 @@ Ability scores: Str 14, Dex 25, Con 24, Int 21, Wis 24, Cha 23
 Base attack bonus: +14
 Combat maneuver bonus: +16
 Combat maneuver defense: 38
-Feats: Dodge, Lightning Stance, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (invisibility), Spring Attack, Weapon Finesse, Wind Stance
+Feats: Dodge, Lightning Stance, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (invisibility), Spring Attack, Weapon Finesse, Wind Stance
 Skills: Acrobatics +21, Bluff +23, Diplomacy +23, Fly +32, Knowledge (arcana, planes) +22, Perception +32, Sense Motive +32, Spellcraft +22, Stealth +28, Use Magic Device +23
 Racial Modifiers: +8 Perception, +4 Stealth
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 300 ft.

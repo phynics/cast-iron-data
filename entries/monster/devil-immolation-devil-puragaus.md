@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 17
 Concentration: +24
 Constant: fire shield, true seeing
-At will: fireball (DC 20), greater teleport, self plus 50 lbs. of objects only, persistent image (DC 22), wall of fire
+At will: fireball (DC 20), greater teleport (self plus 50 lbs. of objects only), persistent image (DC 22), wall of fire
 Per day: 3/day: dictum (DC 24), fire storm (DC 25), mass charm monster (DC 25)\
 1/day: summon (level 9, any 2d4 devils of CR 10 or lower, 90%)
 :::

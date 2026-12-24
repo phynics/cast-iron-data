@@ -70,10 +70,10 @@ Caster level: 12
 Concentration: +17
 6th-level spells: beast shape IV, disintegrate (DC 21)
 5th-level spells: cloudkill (2, DC 22), dominate person (DC 21), passwall
-4th-level spells: black tentacles, 2, fire shield, shout (DC 19)
+4th-level spells: black tentacles (2), fire shield, shout (DC 19)
 3rd-level spells: fly, lightning bolt (2, DC 18), stinking cloud (2, DC 20)
-2nd-level spells: false life, already cast, glitterdust (DC 19), hideous laughter (DC 18), make whole, mirror image
-1st-level spells: charm person (2, DC 17), expeditious retreat, grease (DC 18), mage armor, already cast, unseen servant
+2nd-level spells: false life (already cast), glitterdust (DC 19), hideous laughter (DC 18), make whole, mirror image
+1st-level spells: charm person (2, DC 17), expeditious retreat, grease (DC 18), mage armor (already cast), unseen servant
 Cantrips: acid splash, detect magic, mage hand, read magic
 :::
 
@@ -95,7 +95,7 @@ Special qualities: soul focus
 ::: statblock
 Environment: any land
 Organization: solitary or workshop (1 plus 2-8 other constructs)
-Treasure: Standard (mwk dagger); other treasure
+Treasure: Standard (mwk dagger, other treasure)
 :::
 
 ### Special Abilities

@@ -162,7 +162,7 @@ conceal their lairs, and deter trespassers in their territory. Though these shad
 chance of damaging opponents in combat, they more often serve as distractions that allow vorvoraks
 to position themselves for full attacks.
 
-### Habitat
+### Habitat & Society
 
 Vorvoraks are solitary hunters, most active at dawn and dusk. Though generally associated with
 Taldor's disused canal system, a few make their lairs in natural gullies. A natural or burrowed

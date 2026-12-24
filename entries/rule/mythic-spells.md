@@ -18,10 +18,7 @@ Mythic spells draw upon the caster's mythic power to create more powerful magica
 [mythic fireball](ref/spell/fireball) sets affected creatures on fire,
 [mythic mage armor](ref/spell/mage-armor) can negate critical hits, and so on. These spells aren't
 separate spells you gain as a spell known from your spellcasting class, but rather mythically
-charged versions of spells you already know. All mythic spells can be found here, sorted by class.
-
-_You have toggled Mythic feats and spells off on the settings page. You will need to toggle it back
-on in order to see them._
+charged versions of spells you already know.
 
 **Learning Mythic Spells:** To learn a mythic spell, you must either select the mythic spellcasting
 [universal path abilities lists](ref/rule/universal-path-abilities) or the
@@ -81,8 +78,8 @@ you cast your prepared animate dead spell.
 an artifact (for example, you can't brew a
 [potion of mythic cure light wounds](ref/spell/cure-light-wounds)).
 
-**Mythic Spells in Stat Blocks:** In a creature stat block, a footnote will indicate that the
-creature knows the mythic version of the spell.
+**Mythic Spells in Stat Blocks:** In a creature stat block, a superscript "M" indicates the creature
+knows the mythic version of the spell.
 
 **Potent:** Any spell you cast as a mythic spell can also be cast in a potent form that is harder to
 resist. By expending one additional use of mythic power, you increase the spell's save DC by 2 and

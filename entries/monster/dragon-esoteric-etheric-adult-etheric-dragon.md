@@ -74,7 +74,7 @@ title = "Psychic Magic"
 Caster level: 14
 Concentration: +17
 Power points: 9
-Psychoactive powers: mage hand, 0 PE, mind thrust I, 1 PE
+Psychoactive powers: mage hand (0 PE), mind thrust I (1 PE)
 :::
 
 ::: statblock

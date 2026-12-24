@@ -3,16 +3,13 @@ id = "ref/spell/chameleon-stride"
 kind = "spell"
 title = "Chameleon Stride"
 aon = "SpellDisplay.aspx?ItemName=Chameleon%20Stride"
-source_ids = ["advanced-players-guide", "advanced-class-guide"]
+source_ids = ["advanced-players-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "chameleon_stride", path = "json/spells2.json" },
 ]
 [[sources]]
 publication = "advanced-players-guide"
 page = "210"
-[[sources]]
-publication = "advanced-class-guide"
-page = "177"
 
 [fields]
 kind = "spell"

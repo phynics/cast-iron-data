@@ -72,7 +72,7 @@ Spec Att: pounce, sprint, shadow blend
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 10
-At will: deeper darkness, fear (DC 18), greater teleport, self only, telekinesis (DC 19)
+At will: deeper darkness, fear (DC 18), greater teleport (self only), telekinesis (DC 19)
 Per day: 3/day: shadow conjuration (DC 18), shadow evocation (DC 19)\
 1/day: magic jar (DC 19), summon (level 3, 1 shadow demon 50%)
 :::

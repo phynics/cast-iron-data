@@ -77,7 +77,7 @@ title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +12
 Constant: detect law
-At will: dimension door, self plus 50 lbs. of objects only
+At will: dimension door (self plus 50 lbs. of objects only)
 Per day: 1/day: plane shift (DC 20), resilient sphere (DC 19)
 :::
 

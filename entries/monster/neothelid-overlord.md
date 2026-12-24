@@ -83,7 +83,7 @@ title = "Psychic Magic"
 Caster level: 20
 Concentration: +27
 Power points: 27
-Psychoactive powers: demand offering, 2 PE, DC 19, ego whip V, 6 PE, DC 23, id insinuation IV, 5 PE, DC 22, mass inflict pain, 6 PE, DC 23, mind thrust VI, 6 PE, DC 23, psychic crush V, 9 PE, DC 26, telekinetic storm, 9 PE, DC 26
+Psychoactive powers: demand offering (2 PE, DC 19), ego whip V (6 PE, DC 23), id insinuation IV (5 PE, DC 22), mass inflict pain (6 PE, DC 23), mind thrust VI (6 PE, DC 23), psychic crush V (9 PE, DC 26), telekinetic storm (9 PE, DC 26)
 :::
 
 ### Statistics
@@ -93,7 +93,7 @@ Ability scores: Str 34, Dex 11, Con 26, Int 24, Wis 19, Cha 25
 Base attack bonus: +24
 Combat maneuver bonus: +40 (+44 bull rush, +44 grapple, +44 overrun)
 Combat maneuver defense: 50 (52 vs. bull rush, 52 vs. overrun)
-Feats: Alertness, Cleave, Great Cleave, Great Fortitude, Greater Bull Rush, Greater Overrun, Improved Bull Rush, Improved Critical (tongue), Improved Initiative, Improved Lightning Reflexes, Improved Overrun, Iron Will, Lightning Reflexes, Persuasive, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mass suggestion)
+Feats: Alertness, Cleave, Great Cleave, Great Fortitude, Greater Bull Rush, Greater Overrun, Improved Bull Rush, Improved Critical (tongue), Improved Initiative, Improved Lightning Reflexes, Improved Overrun, Iron Will, Lightning Reflexes, Persuasive, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (mass suggestion)
 Skills: Bluff +39, Climb +47, Diplomacy +43, Fly +33, Intimidate +46, Knowledge (arcana) +42, Knowledge (dungeoneering, planes) +39, Perception +43, Sense Motive +40, Spellcraft +42
 Languages: Aboleth, Abyssal, Aklo, Elder Thing, Infernal, Orvian, Terran, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: divided consciousness

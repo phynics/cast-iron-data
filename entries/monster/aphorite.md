@@ -91,7 +91,7 @@ Languages: Celestial, Common
 ::: statblock
 Environment: any ([Axis](ref/rule/utopia))
 Organization: solitary or guild (2-12)
-Treasure: NPC gear (chain shirt, warhammer); other treasure
+Treasure: NPC gear (chain shirt, warhammer, other treasure)
 :::
 
 ### Special Abilities

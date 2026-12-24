@@ -82,7 +82,7 @@ Ability scores: Str 21, Dex 15, Con 16, Int 11, Wis 14, Cha 12
 Base attack bonus: +10
 Combat maneuver bonus: +16
 Combat maneuver defense: 28
-Feats: Alertness, Blind-Fight, Improved Initiative, Iron Will, Lightning Reflexes, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (entangle), Weapon Focus (greatclub)
+Feats: Alertness, Blind-Fight, Improved Initiative, Iron Will, Lightning Reflexes, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (entangle), Weapon Focus (greatclub)
 Skills: Perception +14, Perform (sing) +8, Sense Motive +11, Stealth +8 (+16 in forests and swamps)
 Racial Modifiers: +8 Stealth in forests and swamps
 Languages: Common, Sylvan; _[speak with plants](ref/spell/speak-with-plants)_
@@ -94,7 +94,7 @@ Special qualities: improved [woodland stride](ref/ability/woodland-stride)
 ::: statblock
 Environment: any swamp or underground
 Organization: solitary, pair, or choir (3-8)
-Treasure: Standard (greatclub); other treasure
+Treasure: Standard (greatclub, other treasure)
 :::
 
 ### Special Abilities
@@ -144,7 +144,7 @@ unknown how long an individual sump steward lives, but an elven explorer reporte
 sump steward 800 years apart. It's even possible that the original sump steward is still alive,
 tending to some remote colony to this day.
 
-### Habitat
+### Habitat & Society
 
 Sump stewards are social creatures; a group of sump stewards is called a choir because they sing
 together. Every sump steward in a choir sings its own unique song, and when the voices come

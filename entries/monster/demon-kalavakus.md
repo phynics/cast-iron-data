@@ -70,7 +70,7 @@ Spec Att: enslave soul, horns, powerful charge (gore, 4d6+12)
 title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +15
-At will: command (DC 14), greater teleport, self plus 50 lbs. of objects only, telekinesis (DC 18)
+At will: command (DC 14), greater teleport (self plus 50 lbs. of objects only), telekinesis (DC 18)
 Per day: 3/day: air walk, dominate person (DC 18), haste\
 1/day: greater command (DC 18), summon (level 4, 1 kalavakus 40%), symbol of persuasion (DC 19)
 :::

@@ -73,7 +73,7 @@ Spec Att: abyssal torment, breath weapon (30-ft. line, 1d6 fire damage plus accu
 title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +8
-Per day: 1/day: summon swarm, locusts only
+Per day: 1/day: summon swarm (locusts only)
 :::
 
 ### Statistics

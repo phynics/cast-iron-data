@@ -77,7 +77,7 @@ Spec Att: breath weapon, command aquatic creature, constrict (2d6+25), fast swal
 title = "Spell-Like Abilities"
 Caster level: 28
 Concentration: +38
-Constant: detect good, detect law, freedom of movement, speak with animals, aquatic animals only, true seeing, unholy aura (DC 28)
+Constant: detect good, detect law, freedom of movement, speak with animals (aquatic animals only), true seeing, unholy aura (DC 28)
 At will: astral projection, blasphemy^M^ (DC 27), control water, control weather^M^, desecrate^M^, greater dispel magic, greater teleport, shapechange, telekinesis^M^ (DC 25), unhallow, unholy blight^M^ (DC 24)
 Per day: 3/day: quickened greater dispel magic, insanity (DC 27), summon demons, symbol of insanity (DC 28), vortex (DC 27)\
 1/day: storm of vengeance^M^ (DC 29), time stop^M^, tsunami^M^ (DC 29)
@@ -94,7 +94,7 @@ Ability scores: Str 44, Dex 25, Con 40, Int 29, Wis 32, Cha 31
 Base attack bonus: +33
 Combat maneuver bonus: +52 (+56 bull rush, +54 disarm, +56 grapple, +54 trip)
 Combat maneuver defense: 87 (89 vs. bull rush, 89 vs. disarm, can't be tripped)
-Feats: Awesome Blow, Bleeding Critical, Combat Expertise, Combat Reflexes, Craft Wondrous Item, Critical Focus, Greater Bull Rush, Improved Bull Rush, Improved Critical (bite), Improved Critical (tentacle), Improved Initiative, Improved Trip, Improved Vital Strike, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (greater dispel magic), Vital Strike
+Feats: Awesome Blow, Bleeding Critical, Combat Expertise, Combat Reflexes, Craft Wondrous Item, Critical Focus, Greater Bull Rush, Improved Bull Rush, Improved Critical (bite), Improved Critical (tentacle), Improved Initiative, Improved Trip, Improved Vital Strike, Lightning Reflexes, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (greater dispel magic), Vital Strike
 Skills: Acrobatics +40 (+44 when jumping), Bluff +46, Intimidate +46, Knowledge (arcana) +45, Knowledge (geography) +42, Knowledge (history) +42, Knowledge (nature) +45, Knowledge (planes) +45, Knowledge (religion) +42, Perception +55, Sense Motive +47, Spellcraft +45, Stealth +35, Swim +61, Use Magic Device +43
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Aquan, Celestial, Common, Draconic; _[speak with animals](ref/spell/speak-with-animals)_ (aquatic animals only)\~[telepathy](ref/umr/telepathy) 300 ft.

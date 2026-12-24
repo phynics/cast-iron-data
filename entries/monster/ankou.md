@@ -73,7 +73,7 @@ Spec Att: bleed (2d6), cold iron killer, shadow doubles, sneak attack +3d6
 title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +22
-At will: deeper darkness, ray of exhaustion (DC 20), silence, self only
+At will: deeper darkness, ray of exhaustion (DC 20), silence (self only)
 Per day: 3/day: dimensional anchor, greater teleport, true seeing\
 1/day: circle of death (DC 23), discern location, prismatic spray (DC 24)
 :::

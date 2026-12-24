@@ -60,7 +60,7 @@ Resist: acid 5, cold 5, electricity 5, and fire 5
 ### Offense
 
 ::: statblock
-Speed: 10 ft., swim 30 ft., fly 30 ft. (perfect), swim (if a water zhyen)
+Speed: 10 ft., fly 30 ft. (perfect), swim 30 ft. (if a water zhyen)
 Melee: +1 melee touch (1d4 acid, cold, electricity, or fire damage)
 Reach: 0
 Space: 2-1/2

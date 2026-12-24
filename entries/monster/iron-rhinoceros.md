@@ -156,7 +156,7 @@ displays barely constrained hostility toward its master's servants. An iron rhin
 to allow riders other than its master, and such riders take a -4 penalty on Ride checks to control
 it in battle.
 
-### Habitat
+### Habitat & Society
 
 Iron rhinoceroses are rarely found outside of fire giant camps. Although any sufficiently
 experienced and equipped spellcaster can create one, something in the mechanical beasts'

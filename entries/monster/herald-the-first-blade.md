@@ -78,7 +78,7 @@ Spec Att: bladed slam, bleed (1d10), powerful blows
 title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +19
-At will: instant summons, any nonmagical weapon
+At will: instant summons (any nonmagical weapon)
 Per day: 3/day: chill metal (DC 13), heat metal (DC 13), repel metal or stone, wall of iron\
 1/day: blade barrier (DC 17)
 :::

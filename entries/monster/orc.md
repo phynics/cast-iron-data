@@ -85,7 +85,7 @@ Special qualities: weapon familiarity
 ::: statblock
 Environment: temperate hills, mountains, or underground
 Organization: solitary, gang (2-4), squad (11-20 plus 2 sergeants of 3rd level and 1 leader of 3rd-6th level), or band (30-100 plus 150% noncombatants plus 1 sergeant of 3rd level per 10 adults, 1 lieutenant of 5th level per 20 adults, and 1 leader of 7th level per 30 adults)
-Treasure: NPC gear (studded leather armor, falchion, 4 javelins); other treasure
+Treasure: NPC gear (studded leather armor, falchion, 4 javelins, other treasure)
 :::
 
 ### Description

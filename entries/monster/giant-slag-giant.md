@@ -90,7 +90,7 @@ Special qualities: shattering blow
 ::: statblock
 Environment: warm mountains or underground
 Organization: solitary, pair, mining expedition (3-7), or tribe (5-20 plus 25% noncombatants and 1 cleric, or 1 fighter of 4th to 6th level plus 1-3 [giant frilled lizards](ref/monster/lizard-giant-frilled-lizard))
-Treasure: Standard (warhammer, studded leather armor); other treasure
+Treasure: Standard (warhammer, studded leather armor, other treasure)
 :::
 
 ### Special Abilities

@@ -3,16 +3,13 @@ id = "ref/spell/song-of-discord"
 kind = "spell"
 title = "Song of Discord"
 aon = "SpellDisplay.aspx?ItemName=Song%20of%20Discord"
-source_ids = ["core-rulebook", "chronicle-of-legends"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "song_of_discord", path = "json/spells9.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "345"
-[[sources]]
-publication = "chronicle-of-legends"
-page = "14"
 
 [fields]
 kind = "spell"

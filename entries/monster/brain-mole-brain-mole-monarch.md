@@ -71,7 +71,7 @@ title = "Psychic Magic"
 Caster level: 6
 Concentration: +8
 Power points: 16
-Psychoactive powers: aversion, 2 PE, DC 14, fly, 3 PE, major image, 3 PE, DC 15, mental barrier I, 2 PE, mind thrust II, 2 PE, DC 14, silent image, 1 PE, DC 13
+Psychoactive powers: aversion (2 PE, DC 14), fly (3 PE), major image (3 PE, DC 15), mental barrier I (2 PE), mind thrust II (2 PE, DC 14), silent image (1 PE, DC 13)
 :::
 
 ### Statistics

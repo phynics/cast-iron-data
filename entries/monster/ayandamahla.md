@@ -19,7 +19,7 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "41/21/35"
-hp = "490~8d10+20d8+356~28"
+hp = "490 (28 HD; 8d10+20d8+356)"
 fortitude = "+24"
 reflex = "+28"
 will = "+26; +4 vs. bardic performance, language-dependent, and sonic"
@@ -53,7 +53,7 @@ Armor class: 41
 Touch: 21
 Flat-footed: 35
 AC modifiers: +9 armor, +5 deflection, +5 Dex, +1 dodge, +10 natural, +1 shield
-Hit points: 490 (8d10+20d8+356\~28)
+Hit points: 490 (28 HD; 8d10+20d8+356)
 Fort: +24
 Ref: +28
 Will: +26; +4 vs. bardic performance, language-dependent, and sonic
@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +26
 Constant: detect good, tongues
-At will: charm monster (DC 28), detect thoughts (DC 26), ethereal jaunt, self plus 50 lbs. of objects only, greater teleport, self plus 50 lbs. of objects only, suggestion (DC 27)
+At will: charm monster (DC 28), detect thoughts (DC 26), ethereal jaunt (self plus 50 lbs. of objects only), greater teleport (self plus 50 lbs. of objects only), suggestion (DC 27)
 Per day: 1/day: dominate person (DC 29), summon (level 3, 1 babau 50%)
 :::
 

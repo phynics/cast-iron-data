@@ -74,7 +74,7 @@ title = "Psychic Magic"
 Caster level: 13
 Concentration: +17
 Power points: 8
-Psychoactive powers: ghost sound, 0 PE, true strike, 1 PE
+Psychoactive powers: ghost sound (0 PE), true strike (1 PE)
 :::
 
 ::: statblock

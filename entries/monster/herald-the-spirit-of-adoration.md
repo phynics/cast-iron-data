@@ -77,7 +77,7 @@ Spec Att: bardic magic, bardic performance 40 rounds/day (swift action; [counter
 title = "Spell-Like Abilities"
 Caster level: 16
 Concentration: +22
-At will: calm emotions (DC 18), good hope, cure moderate wounds, teleport, self plus 50 lbs. only
+At will: calm emotions (DC 18), good hope, cure moderate wounds, teleport (self plus 50 lbs. only)
 :::
 
 ### Statistics

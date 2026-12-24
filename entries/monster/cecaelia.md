@@ -85,7 +85,7 @@ Special qualities: [amphibious](ref/umr/amphibious)
 ::: statblock
 Environment: warm water
 Organization: solitary, pair, or hunting party (2-7)
-Treasure: Standard (mwk spear); other treasure
+Treasure: Standard (mwk spear, other treasure)
 :::
 
 ### Special Abilities

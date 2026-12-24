@@ -162,7 +162,7 @@ been lost with the death of Herne himself. Yet whenever followers of the Old Fai
 bandits disappear, rumor quickly spreads that they have not died, but been brought into the fold of
 Herne's band.
 
-### Habitat
+### Habitat & Society
 
 Hernes are relatively few in number considering the vastness of the Estrovian Forest. Though quite
 capable of living alone for long stretches of time, hernes are not antisocial, and they meet

@@ -89,7 +89,7 @@ Concentration: +23
 5th-level spells: 7/day: dominate person (DC 21), persistent image (DC 25), shadow evocation (DC 25), telekinesis^M^ (DC 21)
 4th-level spells: 7/day: dimension door^M^, greater invisibility, rainbow pattern (DC 24), shadow conjuration (DC 24)
 3rd-level spells: 7/day: deep slumber^M^ (DC 19), dispel magic, haste^M^, major image (DC 23)
-2nd-level spells: 8/day: euphoric cloud (DC 18), hypnotic pattern (DC 22), minor image^M^ (DC 22), mirror image, invisibility^M^
+2nd-level spells: 8/day: euphoric cloud (DC 18), hypnotic pattern (DC 22), minor image (DC 22), mirror image^M^, invisibility^M^
 1st-level spells: 8/day: comprehend languages, obscuring mist, silent image (DC 21), unseen servant, vanish
 :::
 

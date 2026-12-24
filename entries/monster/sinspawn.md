@@ -87,7 +87,7 @@ Special qualities: martial proficiency
 ::: statblock
 Environment: any ruins
 Organization: solitary, pair, or cult (3-8)
-Treasure: Standard (ranseur); other treasure
+Treasure: Standard (ranseur, other treasure)
 :::
 
 ### Special Abilities

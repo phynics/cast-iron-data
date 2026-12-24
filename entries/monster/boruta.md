@@ -69,7 +69,7 @@ Concentration: +10
 Constant: pass without trace
 At will: entangle (DC 14)
 Per day: 3/day: command plants (DC 17)\
-1/day: summon nature's ally V, 1 shambling mound only
+1/day: summon nature's ally V (1 shambling mound only)
 :::
 
 ::: statblock

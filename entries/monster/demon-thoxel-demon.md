@@ -72,7 +72,7 @@ Spec Att: betrayer's blade, disrupt coordination
 title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +8
-At will: alter self, greater teleport, self plus 50 pounds of objects only, lesser confusion (DC 13)
+At will: alter self, greater teleport (self plus 50 pounds of objects only), lesser confusion (DC 13)
 Per day: 3/day: murderous command (DC 13)
 :::
 
@@ -161,7 +161,7 @@ prey is taken or the enemy's resolve is broken, their temporary alliances fractu
 resort to squabbling and fighting among themselves over the spoils, with the strongest taking the
 lion's share and the rest settling for scraps.
 
-### Habitat
+### Habitat & Society
 
 Thoxel demons are instruments of spiritual torture, in that they represent the advent of hope
 followed by its shattering destruction. They appear to be strong and steadfast warriors who march in

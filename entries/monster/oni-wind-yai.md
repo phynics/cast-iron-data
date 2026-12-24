@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 16
 Concentration: +21
 Constant: cloak of winds, fly
-At will: darkness, gaseous form, invisibility, self only, levitate
+At will: darkness, gaseous form, invisibility (self only), levitate
 Per day: 3/day: control weather, quickened shout (DC 19), wind wall\
 1/day: chain lightning (DC 21), whirlwind (DC 23)
 :::
@@ -87,7 +87,7 @@ Ability scores: Str 35, Dex 16, Con 22, Int 15, Wis 20, Cha 21
 Base attack bonus: +20
 Combat maneuver bonus: +34
 Combat maneuver defense: 47
-Feats: Awesome Blow, Cleave, Combat Casting, Combat Reflexes, Great Cleave, Great Fortitude, Improved Bull Rush, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (shout), Weapon Focus (morningstar)
+Feats: Awesome Blow, Cleave, Combat Casting, Combat Reflexes, Great Cleave, Great Fortitude, Improved Bull Rush, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (shout), Weapon Focus (morningstar)
 Skills: Bluff +28, Disguise +28, Fly +25, Intimidate +28, Perception +28, Perform (string) +28, Sense Motive +28, Stealth +17
 Languages: Common, Giant
 Special qualities: [change shape](ref/umr/change-shape) (Medium, Large, or Huge humanoid; [alter self](ref/spell/alter-self) or [giant form II](ref/spell/giant-form-2))
@@ -98,7 +98,7 @@ Special qualities: [change shape](ref/umr/change-shape) (Medium, Large, or Huge 
 ::: statblock
 Environment: temperate mountains
 Organization: solitary, gang (2-4), or storm (5-8)
-Treasure: Standard (mwk chain shirt, mwk morningstar); other treasure
+Treasure: Standard (mwk chain shirt, mwk morningstar, other treasure)
 :::
 
 ### Special Abilities
@@ -160,7 +160,7 @@ earth.
 
 **Family:** [Oni](ref/family/oni)
 
-### Habitat
+### Habitat & Society
 
 Cloud giants possess one other thing wind yai yearn to claim mastery over - their instruments. But
 rather than use such delicate tools to create melodious works of art, wind yai are interested in

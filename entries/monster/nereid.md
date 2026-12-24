@@ -78,7 +78,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +17
 At will: control water, suggestion (DC 18; only against creatures that are currently fascinated by her beguiling aura)
-Per day: 1/day: summon monster VI, water elementals only
+Per day: 1/day: summon monster VI (water elementals only)
 :::
 
 ### Statistics

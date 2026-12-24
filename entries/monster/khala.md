@@ -76,7 +76,7 @@ Spec Att: breath weapon (60-ft. line, 16d6 cold damage, Reflex DC 27 half, usabl
 title = "Spell-Like Abilities"
 Caster level: 16
 Concentration: +23
-Per day: 3/day: fire shield, chill shield only, empowered ice storm, incendiary cloud (DC 25, deals cold damage), suggestion (DC 20)\
+Per day: 3/day: fire shield (chill shield only), empowered ice storm, incendiary cloud (DC 25, deals cold damage), suggestion (DC 20)\
 1/day: control weather, polar ray
 :::
 
@@ -87,7 +87,7 @@ Ability scores: Str 30, Dex 22, Con 27, Int 22, Wis 21, Cha 25
 Base attack bonus: +18
 Combat maneuver bonus: +29 (+33 grapple)
 Combat maneuver defense: 45 (can't be tripped)
-Feats: Alertness, Critical Focus, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (ice storm), Flyby Attack, Improved Critical (bite), Improved Initiative, Multiattack, Power Attack, Staggering Critical, Stunning Critical
+Feats: Alertness, Critical Focus, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (ice storm), Flyby Attack, Improved Critical (bite), Improved Initiative, Multiattack, Power Attack, Staggering Critical, Stunning Critical
 Skills: Appraise +27, Bluff +28, Diplomacy +28, Fly +29, Intimidate +28, Knowledge (geography) +27, Knowledge (local) +27, Knowledge (nature) +27, Perception +30, Sense Motive +30, Stealth +23, Survival +26
 Languages: Abyssal, Aquan, Common, Draconic, Giant, Goblin
 :::

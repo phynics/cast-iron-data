@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 19
 Concentration: +25
 Constant: detect evil, magic circle against evil, true seeing
-At will: aid, continual flame, greater teleport, self plus 50 lbs. of objects only, message, sunbeam (DC 23)
+At will: aid, continual flame, greater teleport (self plus 50 lbs. of objects only), message, sunbeam (DC 23)
 Per day: 1/day: meteor swarm (DC 25), polar ray (DC 24), prismatic spray (DC 23), sunburst (DC 24)
 :::
 
@@ -87,12 +87,12 @@ Concentration: +26
 9th-level spells: implosion (DC 26), mass heal, miracle
 8th-level spells: dimensional lock, fire storm (DC 25), holy aura (DC 25)
 7th-level spells: destruction (2, DC 24), holy word (2, DC 24), resurrection
-6th-level spells: greater dispel magic, heal, mass cure moderate wounds, 3
-5th-level spells: break enchantment, 2, breath of life, 2, flame strike (DC 22)
-4th-level spells: cure critical wounds, 3, death ward, divine power
-3rd-level spells: cure serious wounds, 3, dispel magic, 2, invisibility purge
-2nd-level spells: cure moderate wounds, 4, eagle's splendor, status
-1st-level spells: cure light wounds, 4, divine favor, sanctuary (DC 18)
+6th-level spells: greater dispel magic, heal, mass cure moderate wounds (3)
+5th-level spells: break enchantment (2), breath of life (2), flame strike (DC 22)
+4th-level spells: cure critical wounds (3), death ward, divine power
+3rd-level spells: cure serious wounds (3), dispel magic (2), invisibility purge
+2nd-level spells: cure moderate wounds (4), eagle's splendor, status
+1st-level spells: cure light wounds (4), divine favor, sanctuary (DC 18)
 Cantrips: guidance, resistance, stabilize, virtue
 :::
 

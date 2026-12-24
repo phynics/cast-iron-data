@@ -93,7 +93,7 @@ Languages: Terran, Undercommon
 ::: statblock
 Environment: any underground ([Plane of Earth](ref/rule/plane-of-earth))
 Organization: solitary, pair, gang (3-4), pack (5-10), or tribe (11-40 plus 50% noncombatants, 1-4 fighters of 2nd-4th level, and 1-2 druids of 2nd-4th level)
-Treasure: Standard (mwk heavy pick); other treasure
+Treasure: Standard (mwk heavy pick, other treasure)
 :::
 
 ### Special Abilities

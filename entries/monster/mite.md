@@ -93,7 +93,7 @@ Special qualities: vermin empathy +4
 ::: statblock
 Environment: any underground
 Organization: solitary, band (2-8), or tribe (9-20 plus 1 chieftain of 2nd-4th level and 2-6 giant vermin)
-Treasure: Standard (dagger, 6 dart); other treasure
+Treasure: Standard (dagger, 6 darts, other treasure)
 :::
 
 ### Special Abilities

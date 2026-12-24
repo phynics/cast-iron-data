@@ -70,7 +70,7 @@ Melee: +1 club +6 (1d8+1)
 title = "Spell-Like Abilities"
 Caster level: 5
 Concentration: +10
-Per day: 8/day: shadowstrike, 1d4+2 nonlethal and dazed 1 minute
+Per day: 8/day: shadowstrike (1d4+2 nonlethal and dazed 1 minute)
 :::
 
 ::: statblock

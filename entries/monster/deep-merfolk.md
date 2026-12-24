@@ -84,7 +84,7 @@ Languages: Aquan
 ::: statblock
 Environment: any oceans (trenches)
 Organization: solitary, family (2-4), or tribe (10-15)
-Treasure: Standard (spear); other treasure
+Treasure: Standard (spear, other treasure)
 :::
 
 ### Special Abilities

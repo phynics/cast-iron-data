@@ -76,9 +76,9 @@ Spec Att: burn (8d6 fire, DC 38), constrict (2d6+13 plus 4d6 fire and burn), dre
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 20
-Constant: detect good, detect law, fire shield, warm shield only, freedom of movement, true seeing, unholy aura (DC 31)
+Constant: detect good, detect law, fire shield (warm shield only), freedom of movement, true seeing, unholy aura (DC 31)
 At will: charm monster (DC 27), desecrate, greater dispel magic, greater teleport, mass suggestion (DC 29), telekinesis (DC 28), unholy blight (DC 27)
-Per day: 3/day: empowered delayed blast fireball (DC 30), symbol of persuasion (DC 29)\
+Per day: 3/day: empowered delayed blast fireball (DC 30), quickened dominate person (DC 28), symbol of persuasion (DC 29)\
 1/day: meteor swarm (DC 32), nightmare (DC 28), summon demons, time stop
 :::
 
@@ -89,7 +89,7 @@ Ability scores: Str 29, Dex 32, Con 40, Int 28, Wis 25, Cha 37
 Base attack bonus: +27
 Combat maneuver bonus: +36 (+40 grapple)
 Combat maneuver defense: 71
-Feats: Blinding Critical, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Deadly Aim, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (delayed blast fireball), Improved Critical (composite longbow), Improved Precise Shot, Pinpoint Targeting, Point-Blank Shot, Precise Shot, Quicken Spell-Like Ability (dominate person), Rapid Shot
+Feats: Blinding Critical, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Deadly Aim, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (delayed blast fireball), Improved Critical (composite longbow), Improved Precise Shot, Pinpoint Targeting, Point-Blank Shot, Precise Shot, Quicken Spell-Like Ability (dominate person), Rapid Shot
 Skills: Acrobatics +41, Bluff +51, Diplomacy +40, Disguise +43, Fly +49, Intimidate +40, Knowledge (planes, religion) +39, Perception +45, Perform (dance) +40, Sense Motive +37, Sleight of Hand +38, Spellcraft +36, Stealth +41, Use Magic Device +43
 Racial Modifiers: +8 Bluff, +8 Perception
 Languages: Abyssal, Celestial, Common, Draconic, Ignan; [telepathy](ref/umr/telepathy) 300 ft.

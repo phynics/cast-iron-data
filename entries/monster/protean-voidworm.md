@@ -73,8 +73,8 @@ Caster level: 6
 Concentration: +7
 Constant: detect law
 At will: dancing lights, ghost sound (DC 11), prestidigitation
-Per day: 3/day: blur, self only, obscuring mist
-Per week: commune, CL 12th; 6 questions
+Per day: 3/day: blur (self only), obscuring mist
+Per week: commune (CL 12th; 6 questions)
 :::
 
 ### Statistics

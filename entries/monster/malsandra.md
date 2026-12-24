@@ -84,7 +84,7 @@ Concentration: +28
 Constant: blur, water walk
 At will: entangle (DC 19), fog cloud, invisibility
 Per day: 3/day: quickened charm monster (DC 22), control water\
-1/day: summon nature's ally VI, water elementals only
+1/day: summon nature's ally VI (water elementals only)
 :::
 
 ### Statistics
@@ -94,7 +94,7 @@ Ability scores: Str 24, Dex 28, Con 21, Int 12, Wis 11, Cha 26
 Base attack bonus: +13
 Combat maneuver bonus: +22 (+26 when using tresses)
 Combat maneuver defense: 43
-Feats: Agile Maneuvers, Combat Reflexes, Dodge, Great Fortitude, Improved Initiative, Iron Will, Point-Blank Shot, Precise Shot, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (charm monster), Rapid Reload, Rapid Shot, Skill Focus (Perception), Skill Focus (Stealth), Weapon Finesse
+Feats: Agile Maneuvers, Combat Reflexes, Dodge, Great Fortitude, Improved Initiative, Iron Will, Point-Blank Shot, Precise Shot, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (charm monster), Rapid Reload, Rapid Shot, Skill Focus (Perception), Skill Focus (Stealth), Weapon Finesse
 Skills: Acrobatics +20, Bluff +35, Diplomacy +19, Escape Artist +24, Knowledge (arcana) +10, Knowledge (nature) +17, Perception +33, Perform (dance) +21, Perform (sing) +31, Sense Motive +17, Stealth +42, Swim +28
 Languages: Aquan, Common, Sylvan
 Special qualities: [amphibious](ref/umr/amphibious), rogue talents ([combat trick](ref/talent/combat-trick), [finesse rogue](ref/talent/finesse-rogue)), [trapfinding](ref/ability/trapfinding) +2

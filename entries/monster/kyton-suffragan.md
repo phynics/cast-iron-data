@@ -160,7 +160,7 @@ cut from the suffragan's torso).
 
 **Family:** [Kyton](ref/family/kyton)
 
-### Habitat
+### Habitat & Society
 
 Even among the inscrutable kytons, suffragans have a particularly alien mind-set. Suffragans don't
 feel at all bound by the humanoid shape; they switch between climbing, crawling, and walking without

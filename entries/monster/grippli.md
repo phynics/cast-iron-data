@@ -88,7 +88,7 @@ Special qualities: swamp stride, track, [wild empathy](ref/ability/wild-empathy)
 ::: statblock
 Environment: warm forests or marshes
 Organization: solitary, gang (2-5), pack (6-11), or tribe (21-30 plus 1 cleric leader of 3rd level)
-Treasure: NPC gear (leather armor, 4 dart, net, short sword); other treasure
+Treasure: NPC gear (leather armor, 4 darts, net, short sword, other treasure)
 :::
 
 ### Special Abilities

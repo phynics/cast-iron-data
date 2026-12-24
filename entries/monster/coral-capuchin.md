@@ -101,14 +101,14 @@ this bite persists for 1d6 hours, and cannot affect the same creature more than 
 period. Affected creatures can [hold their breath](ref/misc/hold-your-breath) for double the normal
 amount of time, but begin drying out when exposed to air. Victims take 1d6 points of damage for
 every 10 minutes they are out of water, though spending a full-round action to bathe the victim in
-any sort of water halts this damage. The save DC is Constitution-based. Moisture
+any sort of water halts this damage. The save DC is Constitution-based.
 
-**Dependency (Ex)** A coral capuchin can breathe both air and water and survive indefinitely on
-land, but the creature must regularly be either submerged in water or thoroughly wetted down, or
-else it dries out. A coral capuchin can remain out of water for a number of hours of equal to its
-Constitution score before it suffers any negative effects. After this time, the creature takes 1d6
-points of damage for every hour it remains dry. Bathing the creature in water of any sort resets
-this time frame.
+**Moisture Dependency (Ex)** A coral capuchin can breathe both air and water and survive
+indefinitely on land, but the creature must regularly be either submerged in water or thoroughly
+wetted down, or else it dries out. A coral capuchin can remain out of water for a number of hours of
+equal to its Constitution score before it suffers any negative effects. After this time, the
+creature takes 1d6 points of damage for every hour it remains dry. Bathing the creature in water of
+any sort resets this time frame.
 
 ### Description
 

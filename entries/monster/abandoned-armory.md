@@ -161,7 +161,7 @@ innate magical energies after countless battles. The energy required to activate
 armory's various abilities slowly saps these magical energies until the abandoned armory lacks
 enough energy to maintain its form.
 
-### Habitat
+### Habitat & Society
 
 The abandoned armory is solitary, lacking the intelligence or empathy required to create bonds with
 other entities. No one claims to know what would happen if two or more abandoned armories happened

@@ -149,7 +149,7 @@ contingent of elite Chernasardo Ranger scouts at the edge of Nirmathas's Souther
 as this tale is to be true, it is well-known enough that even the rumor of a black shuck's presence
 is often enough to scare travelers away from a path for months.
 
-### Habitat
+### Habitat & Society
 
 Black shucks are natural loners; thus, barring the outside influence of a cover, they rarely form
 bonds with any other creatures, even of their own kind. However, black shucks develop a particular

@@ -185,7 +185,7 @@ and by filtering micronutrients from the water around it.
 
 **Family:** Alghollthu
 
-### Habitat
+### Habitat & Society
 
 Until very recently, enisysians have had no cultural or even personal identity separate from that of
 the veiled masters they served. Genetically bred for dedication and obedience, they communicated

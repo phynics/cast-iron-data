@@ -73,7 +73,7 @@ Spec Att: savage bite, shore storming, swallow whole (2d8+15 bludgeoning damage 
 title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +16
-Per day: 1/day: control weather, windy or cold weather only
+Per day: 1/day: control weather (windy or cold weather only)
 :::
 
 ### Statistics

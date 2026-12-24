@@ -79,7 +79,7 @@ Concentration: +16
 4th-level spells: cure serious wounds, flame strike (DC 21), ice storm, spike stones (DC 20)
 3rd-level spells: call lightning (DC 20), dominate animal (DC 19), protection from energy, sleet storm
 2nd-level spells: animal trance (DC 18), barkskin, bull's strength, chill metal, delay poison, hold animal (DC 18)
-1st-level spells: charm animal (DC 17), entangle (DC 17), frostbite, obscuring mist, speak with animals, 2
+1st-level spells: charm animal (DC 17), entangle (DC 17), frostbite, obscuring mist, speak with animals (2)
 Cantrips: create water, detect magic, light, purify food and drink
 :::
 

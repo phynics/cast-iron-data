@@ -92,7 +92,7 @@ Special qualities: rogue talents ([bleeding attack](ref/talent/bleeding-attack) 
 ::: statblock
 Environment: any oceans or coastlines
 Organization: solitary
-Treasure: NPC gear (leather armor, mwk scimitar); other treasure
+Treasure: NPC gear (leather armor, mwk scimitar, other treasure)
 :::
 
 ### Description

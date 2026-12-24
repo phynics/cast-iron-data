@@ -75,10 +75,10 @@ Spec Att: limitless fire 3/day, scorching rend
 title = "Spell-Like Abilities"
 Caster level: 28
 Concentration: +38
-Constant: fire shield\#P, warm, freedom of movement, true seeing
-At will: fireball\#P (DC 23), greater teleport, pyrotechnics (DC 22), scorching ray\#P, wall of fire\#P
-Per day: 3/day: delayed blast fireball (DC 27), fire storm\#P (DC 27), incendiary cloud (DC 28), wall of lava\
-1/day: meteor swarm\#P (DC 29), summon (level 9, 2d4 fiendish elder fire elementals 100%)
+Constant: fire shield\* (warm), freedom of movement, true seeing
+At will: fireball\* (DC 23), greater teleport, pyrotechnics (DC 22), scorching ray\*, wall of fire\*
+Per day: 3/day: delayed blast fireball (DC 27), fire storm\* (DC 27), incendiary cloud (DC 28), wall of lava\
+1/day: meteor swarm\* (DC 29), summon (level 9, 2d4 fiendish elder fire elementals 100%)
 :::
 
 ### Statistics

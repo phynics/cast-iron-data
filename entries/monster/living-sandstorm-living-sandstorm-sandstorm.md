@@ -152,7 +152,7 @@ pack caves, voids in the Plane of Earth, and other open areas at least half-full
 sand. Because of their origin, they are usually found near gates, portals, and vortices between
 planes both on the Plane of Earth and on the Material Plane.
 
-### Habitat
+### Habitat & Society
 
 Living sandstorms dwell in the rare open caverns on the Plane of Earth. On that plane, they are
 misfits, feared for their affinities for open spaces and howling winds. When conflicts erupt between

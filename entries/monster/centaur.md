@@ -83,7 +83,7 @@ Special qualities: [undersized weapons](ref/umr/undersized-weapons)
 ::: statblock
 Environment: temperate forests and plains
 Organization: solitary, pair, band (3-10), tribe (11-30 plus 3 hunters of 3rd level and 1 leader of 6th level)
-Treasure: Standard (breastplate, heavy steel shield, longsword, spear); other treasure
+Treasure: Standard (breastplate, heavy steel shield, longsword, spear, other treasure)
 :::
 
 ### Special Abilities

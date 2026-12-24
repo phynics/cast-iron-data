@@ -162,7 +162,7 @@ suggests that they manifest in the Material Plane only to gain sustenance. Neshm
 hunger by draining the life force from living creatures, though it's assumed they also derive some
 nourishment from psychic energies from sentient beings as well, fear in particular.
 
-### Habitat
+### Habitat & Society
 
 Neshmaals, which exist at once on the Material Plane and in a dimension of their own, seem to have
 no interest in congress with other species, though they speak passable Aklo and possess telepathy.

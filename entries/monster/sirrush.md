@@ -77,7 +77,7 @@ Space: 20
 title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +26
-Per day: 3/day: miracle, to duplicate existing spells
+Per day: 3/day: miracle (to duplicate existing spells)
 :::
 
 ### Statistics

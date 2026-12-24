@@ -148,7 +148,7 @@ incubation, the chitikin brings freshly killed prey to its nesting site and care
 eggs in the corpse. After about a month, the eggs hatch and the chitikin larvae feast on the
 liquefied remains.
 
-### Habitat
+### Habitat & Society
 
 Chitikins lead mostly solitary lives at the fringes of civilization, close enough to lure prey but
 not so close that they attract undue attention. Their nests are often in thick forest canopies,

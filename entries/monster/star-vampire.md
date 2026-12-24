@@ -162,7 +162,7 @@ like mocking laughter at times. These creatures can speak if they wish (although
 language other than Aklo), but their voices are wet and slobbery and do not prevent the tittering
 sounds they emit from continuing-only when feeding do these monsters fall relatively silent.
 
-### Habitat
+### Habitat & Society
 
 Ancient beyond most worlds, whatever realm first spawned these interstellar predators is long gone,
 vanished even from the memories of the star vampires themselves, along with any culture or name for

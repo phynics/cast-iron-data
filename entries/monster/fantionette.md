@@ -160,7 +160,7 @@ claw destined to miss a foe suddenly jolting upward into a disemboweling strike.
 fantionette moves in an oddly contorted manner; these jerks and jostles reveal that it's being
 guided by its hidden puppeteer.
 
-### Habitat
+### Habitat & Society
 
 First and foremost, fantionettes are servants of Thamir Gixx. Whether directly delivered by their
 god or summoned to the Material Plane by eager spellcasters using spells such as

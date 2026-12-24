@@ -73,7 +73,7 @@ Space: 2-1/2
 title = "Spell-Like Abilities"
 Caster level: 4
 Concentration: +6
-Per day: 3/day: freedom of movement, self only
+Per day: 3/day: freedom of movement (self only)
 :::
 
 ::: statblock
@@ -156,7 +156,7 @@ underwater. When the dragons are submerged, their scalding gout of water diffuse
 of boiling water, allowing them to affect entire schools of fish or other groups of prey in a single
 boiling burst.
 
-### Habitat
+### Habitat & Society
 
 Tidepool dragons get their name from their tendency to frequent small coastal pools, where they bask
 and sleep because they are usually safe from other predators there and their shell-like hides blend

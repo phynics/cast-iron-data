@@ -173,7 +173,7 @@ needed to form seeds. These seeds grow along a specialized tendril that allows t
 fling its seeds hundreds of feet away in a manner similar to its rain of thorns special attack,
 though with a much greater range. A brambleblight dies shortly after releasing its seeds.
 
-### Habitat
+### Habitat & Society
 
 While brambleblights prosper in the mutable realm of the First World where they originated, they
 fare well in only a few environments on the Material Plane. They seem to shun brightly lit places

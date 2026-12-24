@@ -19,7 +19,7 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar"]
 size = "large"
 alignment = "chaotic evil"
 ac = "42/13/38"
-hp = "489~19d10+9d8+345~28"
+hp = "489 (28 HD; 19d10+9d8+345)"
 fortitude = "+24"
 reflex = "+22"
 will = "+26"
@@ -53,7 +53,7 @@ Armor class: 42
 Touch: 13
 Flat-footed: 38
 AC modifiers: +10 armor, +3 Dex, +1 dodge, +19 natural, -1 size
-Hit points: 489 (19d10+9d8+345\~28)
+Hit points: 489 (28 HD; 19d10+9d8+345)
 Fort: +24
 Ref: +22
 Will: +26
@@ -79,7 +79,7 @@ title = "Spell-Like Abilities"
 Caster level: 19
 Concentration: +28
 Constant: true seeing
-At will: deeper darkness, enervation, greater teleport, self plus 50 lbs. of objects only, telekinesis (DC 24)
+At will: deeper darkness, enervation, greater teleport (self plus 50 lbs. of objects only), telekinesis (DC 24)
 Per day: 3/day: quickened enervation, regenerate, silence (DC 21), vampiric touch\
 1/day: mass hold monster (DC 28), summon (level 6, 1 marilith 50% or 1d4 glabrezus 75%), symbol of death (DC 27)
 :::
@@ -110,7 +110,7 @@ Ability scores: Str 38, Dex 27, Con 34, Int 22, Wis 28, Cha 28
 Base attack bonus: +25
 Combat maneuver bonus: +40
 Combat maneuver defense: 59
-Feats: Combat Expertise, Critical Focus, Dodge, Flyby Attack, Greater Vital Strike, Improved Critical (black flame knife), Improved Initiative, Improved Vital Strike, Mobility, Multiattack, Outflank, Power Attack, Precise Strike, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (enervation), Staggering Critical, Swap Places, Vital Strike
+Feats: Combat Expertise, Critical Focus, Dodge, Flyby Attack, Greater Vital Strike, Improved Critical (black flame knife), Improved Initiative, Improved Vital Strike, Mobility, Multiattack, Outflank, Power Attack, Precise Strike, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (enervation), Staggering Critical, Swap Places, Vital Strike
 Skills: Acrobatics +36, Fly +42, Intimidate +44, Knowledge (dungeoneering) +37, Knowledge (nature) +37, Knowledge (planes) +37, Knowledge (religion) +37, Linguistics +10, Perception +44, Sense Motive +44, Spellcraft +37, Stealth +37 (+45 in shadowy areas), Use Magic Device +37
 Racial Modifiers: +8 Perception, +8 Stealth in shadowy areas
 Languages: Abyssal, Aklo, Celestial, Draconic, Druidic, Sylvan; [telepathy](ref/umr/telepathy) 100 ft.

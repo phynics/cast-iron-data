@@ -78,7 +78,7 @@ Skills: Climb +7, Disable Device +10, Perception +7, Sleight of Hand +10, Stealt
 ::: statblock
 Environment: any hills or forests
 Organization: solitary, pair, or mob (3-12)
-Treasure: NPC gear (leather armor, mwk morningstar, light crossbow with 10 bolts); other treasure
+Treasure: NPC gear (leather armor, mwk morningstar, light crossbow with 10 bolts, other treasure)
 :::
 
 ### Special Abilities

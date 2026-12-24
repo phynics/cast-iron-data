@@ -88,7 +88,7 @@ Concentration: +25
 4th-level spells: blaze of glory (DC 19), break enchantment, death ward, king's castle
 3rd-level spells: dispel magic, fire of judgment (DC 18), prayer, righteous vigor
 2nd-level spells: bull's strength, corruption resistance, litany of warding, remove paralysis, shield other
-1st-level spells: divine favor, 3, hero's defiance, lesser restoration, 2
+1st-level spells: divine favor (3), hero's defiance, lesser restoration (2)
 :::
 
 ###### M {#footnote-m}
@@ -114,7 +114,7 @@ Faith: Vildeis
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: unique
-Treasure: Standard (Cicatrix); other treasure
+Treasure: Standard (Cicatrix, other treasure)
 :::
 
 ### Special Abilities

@@ -78,7 +78,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +29; Wisdom-based
 Constant: true seeing
-At will: greater teleport, self only, plane shift^M^, self only
+At will: greater teleport (self only), plane shift^M^ (self only)
 Per day: 1/day: miracle (DC 28), true resurrection, wish^M^ (DC 28)
 :::
 
@@ -87,7 +87,7 @@ title = "Psychic Magic"
 Caster level: 20
 Concentration: +29; Wisdom-based
 Power points: 36
-Psychoactive powers: awaken construct, 6 PE, DC 25, divide mind, 9 PE, ego whip V, 7 PE, DC 26, greater create mindscape, 6 PE, DC 25, mindscape door, 5 PE, DC 24, retrocognition, 5 PE
+Psychoactive powers: awaken construct (6 PE, DC 25), divide mind (9 PE), ego whip V (7 PE, DC 26), greater create mindscape (6 PE, DC 25), mindscape door (5 PE, DC 24), retrocognition (5 PE)
 :::
 
 ###### M {#footnote-m}

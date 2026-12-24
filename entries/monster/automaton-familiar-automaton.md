@@ -73,9 +73,9 @@ Space: 2-1/2
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +4
-At will: detect magic, invisibility, self only
+At will: detect magic, invisibility (self only)
 Per day: 3/day: magic missile
-Per week: plane shift, self plus 5 lbs. of objects only
+Per week: plane shift (self plus 5 lbs. of objects only)
 :::
 
 ### Statistics

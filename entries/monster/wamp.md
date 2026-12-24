@@ -147,7 +147,7 @@ inspire disgust and retaliation among those they encounter. Fortunately for the 
 these creatures are always ravenous and rarely leave behind enough meat on the bones of those they
 feed upon to spawn offspring.
 
-### Habitat
+### Habitat & Society
 
 Despite its alien form, hideous diet, and grim reproductive cycle, the average wamp should not be
 underestimated, for it is smarter and more curious than the average human. These creatures dwell in

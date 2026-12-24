@@ -59,7 +59,7 @@ Ability Scores: Str 29, Dex 27, Con 20, Int 25, Wis 22, Cha 22
 Base Atk: +20
 CMB: +33 (+37 grapple)
 CMD: 53
-Feats: Blinding Critical, Combat ReflexesM, Critical Focus, DodgeM, Flyby Attack, Improved Critical (talons), Improved Initiative, Iron WillM, MobilityM, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (wall of fire)
+Feats: Blinding Critical, Combat ReflexesM, Critical Focus, DodgeM, Flyby Attack, Improved Critical (talons), Improved Initiative, Iron WillM, MobilityM, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (wall of fire)
 Skills: Acrobatics +31, Diplomacy +26, Fly +29, Intimidate +26, Knowledge (nature) +27, Knowledge (any two others) +27, Perception +37, Sense Motive +26
 Racial Modifiers: +8 Perception
 Languages: Auran, Celestial, Common, Ignan

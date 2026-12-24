@@ -74,7 +74,7 @@ Spec Att: channel negative energy (5/day, DC 15, 4d6), fury of the Abyss (+3, 8/
 title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +12
-Per day: 8/day: strength surge, +3
+Per day: 8/day: strength surge (+3)
 :::
 
 ::: statblock
@@ -84,7 +84,7 @@ Concentration: +12
 4th-level spells: divine power, mark of the reptile god (DC 19), unholy blight^D^ (DC 19)
 3rd-level spells: bestow curse (DC 18), prayer, rage^D^, searing light
 2nd-level spells: amplify stench, bull's strength^D^, cure moderate wounds, hold person (DC 17), spiritual weapon
-1st-level spells: bless, command (DC 16), cure light wounds, 3, entropic shield, protection from good^D^
+1st-level spells: bless, command (DC 16), cure light wounds (3), entropic shield, protection from good^D^
 Cantrips: bleed (DC 15), detect magic, guidance, stabilize
 Domains: Demon, Strength
 :::

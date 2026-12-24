@@ -71,7 +71,7 @@ Spec Att: beckoning dance, elemental veil
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +14
-At will: resist energy, fire only, scorching ray
+At will: resist energy (fire only), scorching ray
 Per day: 3/day: cure serious wounds, suggestion (DC 18)\
 1/day: dispel magic, fire snake (DC 20)
 :::

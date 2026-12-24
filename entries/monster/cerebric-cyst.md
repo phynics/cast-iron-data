@@ -80,7 +80,7 @@ title = "Psychic Magic"
 Caster level: 10
 Concentration: +14
 Power points: 9
-Psychoactive powers: mind thrust III, 3 PE, DC 17, synaptic pulse, 3 PE, DC 17
+Psychoactive powers: mind thrust III (3 PE, DC 17), synaptic pulse (3 PE, DC 17)
 :::
 
 ### Statistics

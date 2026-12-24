@@ -73,7 +73,7 @@ Spec Att: swarming
 title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +12
-Per day: 8/day: diviner's fortune, +3
+Per day: 8/day: diviner's fortune (+3)
 :::
 
 ::: statblock
@@ -83,7 +83,7 @@ Concentration: +12
 4th-level spells: arcane eye, dimension door, wall of fire
 3rd-level spells: dispel magic, haste, lightning bolt (DC 18), tongues
 2nd-level spells: glitterdust (DC 17), invisibility, scorching ray, see invisibility, spider climb
-1st-level spells: alarm, comprehend languages, expeditious retreat, grease (DC 16), mage armor, magic missile, 2
+1st-level spells: alarm, comprehend languages, expeditious retreat, grease (DC 16), mage armor, magic missile (2)
 Cantrips: acid splash, dancing lights, detect magic, message
 Opposition Schools: enchantment, necromancy
 :::

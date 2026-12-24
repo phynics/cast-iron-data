@@ -80,14 +80,14 @@ Per day: 2/day: ghoul touch\
 title = "Prepared Spells"
 Caster level: 15
 Concentration: +26
-8th-level spells: fire storm^M^ (DC 29), mind blank^D^, already cast, unholy aura
-7th-level spells: destruction^D^ (2, DC 29), empowered flame strike, 2, repulsion (DC 28)
+8th-level spells: fire storm^M^ (DC 29), mind blank^D^ (already cast), unholy aura
+7th-level spells: destruction^D^ (2, DC 29), empowered flame strike (2), repulsion (DC 28)
 6th-level spells: create undead^D^, greater dispel magic, harm^M^ (2, DC 29), plague storm, word of recall
-5th-level spells: plane shift^M^ (DC 26), scrying (DC 26), slay living^D^ (3, DC 27), steal power (DC 28), true seeing, already cast
-4th-level spells: aura of doom, blessing of fervor, dismissal (DC 25), divine power, enervation^D^^M^, 2, freedom of movement
-3rd-level spells: bestow curse (3, DC 25), dispel magic, magic vestment, already cast, prayer^M^, 2, seek thoughts^D^
-2nd-level spells: darkness^M^, ghoul touch^D^ (DC 25), remove paralysis, resist energy, 2, silence^M^ (2, DC 23), spiritual weapon
-1st-level spells: comprehend languages^D^, divine favor, entropic shield, protection from good, 3, shield of faith^M^, 2
+5th-level spells: plane shift^M^ (DC 26), scrying (DC 26), slay living^D^ (3, DC 27), steal power (DC 28), true seeing (already cast)
+4th-level spells: aura of doom, blessing of fervor, dismissal (DC 25), divine power, enervation^D^^M^ (2), freedom of movement
+3rd-level spells: bestow curse (3, DC 25), dispel magic, magic vestment (already cast), prayer^M^ (2), seek thoughts^D^
+2nd-level spells: darkness^M^, ghoul touch^D^ (DC 25), remove paralysis, resist energy (2), silence^M^ (2, DC 23), spiritual weapon
+1st-level spells: comprehend languages^D^, divine favor, entropic shield, protection from good (3), shield of faith^M^ (2)
 Cantrips: detect magic, guidance, light, mending
 Domains: Undead, Thought
 :::

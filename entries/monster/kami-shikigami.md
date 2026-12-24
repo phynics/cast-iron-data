@@ -72,9 +72,9 @@ Space: 2-1/2
 title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +8
-At will: invisibility, self only, statue, self only
+At will: invisibility (self only), statue (self only)
 Per day: 3/day: hide from animals, purify food and drink
-Per week: commune with nature, CL 12th
+Per week: commune with nature (CL 12th)
 :::
 
 ### Statistics

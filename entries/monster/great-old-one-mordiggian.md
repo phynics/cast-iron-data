@@ -78,10 +78,14 @@ title = "Spell-Like Abilities"
 Caster level: 30
 Concentration: +43
 Constant: speak with dead (DC 26), true seeing
-At will: astral projection, create undead, death knell (DC 25), deeper darkness, dream, greater dispel magic, greater teleport, nightmare (DC 28), sending
-Per day: 3/day: demand (DC 31), quickened deeper darkness, energy drain (DC 32), quickened feeblemind (DC 28)\
-1/day: destruction (DC 30), power word kill, symbol of death (DC 31), symbol of insanity (DC 31), true resurrection
+At will: astral projection, create undead, death knell^M^ (DC 25), deeper darkness, dream^M^, greater dispel magic, greater teleport, nightmare^M^ (DC 28), sending^M^
+Per day: 3/day: demand (DC 31), quickened deeper darkness, energy drain (DC 32), quickened feeblemind (DC 28), quickened slay living (DC 30)\
+1/day: destruction (DC 30), power word kill^M^, symbol of death (DC 31), symbol of insanity (DC 31), true resurrection
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ### Statistics
 
@@ -90,7 +94,7 @@ Ability scores: Str -, Dex 40, Con 44, Int 33, Wis 34, Cha 37
 Base attack bonus: +26
 Combat maneuver bonus: +45 (+49 disarm)
 Combat maneuver defense: 81 (83 vs. disarm)
-Feats: Ability Focus (slay living), Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Greater Disarm, Greater Vital Strike, Improved Critical (tentacle), Improved Disarm, Improved Initiative, Improved Vital Strike, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (deeper darkness, feeblemind, slay living), Vital Strike, Weapon Focus (tentacle)
+Feats: Ability Focus (slay living), Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Greater Disarm, Greater Vital Strike, Improved Critical (tentacle), Improved Disarm, Improved Initiative, Improved Vital Strike, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (deeper darkness, feeblemind, slay living), Vital Strike, Weapon Focus (tentacle)
 Skills: Acrobatics +53, Bluff +48, Diplomacy +48, Fly +55, Knowledge (arcana) +46, Knowledge (geography) +46, Knowledge (history) +46, Knowledge (local) +46, Knowledge (nobility) +46, Knowledge (religion) +49, Perception +50, Sense Motive +47, Spellcraft +49, Stealth +41, Use Magic Device +48
 Languages: Aklo, Necril, _[speak with dead](ref/spell/speak-with-dead)_; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [no breath](ref/umr/no-breath)

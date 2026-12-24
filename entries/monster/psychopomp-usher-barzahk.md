@@ -74,10 +74,14 @@ title = "Spell-Like Abilities"
 Caster level: 33
 Concentration: +44
 Constant: detect chaos, detect evil, detect good, detect law, detect thoughts (DC 23), detect undead, freedom of movement, mage armor, true seeing
-At will: beguiling gift (DC 23), calm spirit (DC 23), dimension door, dimensional anchor, greater dispel magic, greater teleport, mage's magnificent mansion, major image (DC 24), mirage arcana (DC 26), mirror image
-Per day: 3/day: banishment (DC 28), empowered circle of death (DC 28)\
+At will: beguiling gift (DC 23), calm spirit (DC 23), dimension door^M^, dimensional anchor, greater dispel magic, greater teleport, mage's magnificent mansion, major image (DC 24), mirage arcana (DC 26), mirror image^M^
+Per day: 3/day: banishment (DC 28), empowered circle of death (DC 28), dimensional lock, interplanetary teleport (DC 30), quickened maze, empowered undeath to death (DC 28)\
 1/day: freedom, phase door
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ### Statistics
 
@@ -86,7 +90,7 @@ Ability scores: Str 30, Dex 31, Con 40, Int 31, Wis 32, Cha 33
 Base attack bonus: +33
 Combat maneuver bonus: +43 (+47 disarm)
 Combat maneuver defense: 69 (71 vs. disarm)
-Feats: Combat Expertise, Combat Reflexes, Dodge, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (circle of death), Empower Spell-Like Ability (undeath to death), Greater Disarm, Improved Disarm, Improved Iron Will, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Mobility, Quicken Spell-Like Ability (maze), Spring Attack, Stand Still, Wind Stance, Sidestep
+Feats: Combat Expertise, Combat Reflexes, Dodge, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (circle of death), Empower Spell-Like Ability (undeath to death), Greater Disarm, Improved Disarm, Improved Iron Will, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Mobility, Quicken Spell-Like Ability (maze), Spring Attack, Stand Still, Wind Stance, Sidestep
 Skills: Craft (mapmaking) +46, Diplomacy +47, Fly +54, Knowledge (arcana) +46, Knowledge (dungeoneering) +46, Knowledge (geography) +46, Knowledge (history) +43, Knowledge (local) +43, Knowledge (planes) +46, Linguistics +43, Perception +47, Sense Motive +57, Spellcraft +43, Stealth +46, Survival +44, Use Magic Device +44
 Languages: all; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [change shape](ref/umr/change-shape) (humanoid or bird; [polymorph](ref/spell/polymorph)), entreating entrance, spirit touch

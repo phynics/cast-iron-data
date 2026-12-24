@@ -76,9 +76,9 @@ title = "Spell-Like Abilities"
 Caster level: 17
 Concentration: +27
 Constant: discern next of kin, mind blank, tongues, true seeing
-At will: breath of life, greater dispel magic, greater scrying (DC 27), greater teleport, self plus 50 lbs. of objects only, prognostication
+At will: breath of life, greater dispel magic, greater scrying (DC 27), greater teleport (self plus 50 lbs. of objects only), prognostication
 Per day: 3/day: haste, mass cure critical wounds (DC 28)\
-1/day: moment of prescience, plane shift, self plus 50 lbs. of objects only, temporal stasis (DC 28), wail of the banshee (DC 29)
+1/day: moment of prescience, plane shift (self plus 50 lbs. of objects only), temporal stasis (DC 28), wail of the banshee (DC 29)
 :::
 
 ### Statistics

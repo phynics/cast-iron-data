@@ -87,7 +87,7 @@ Ability scores: Str 30, Dex 18, Con 23, Int 5, Wis 18, Cha 23
 Base attack bonus: +11
 Combat maneuver bonus: +23
 Combat maneuver defense: 38 (can't be tripped)
-Feats: Ability Focus (psychic spike), Dodge, Great Fortitude, Improved Initiative, Lightning Reflexes, Vital Strike, Weapon Focus (tentacle), Scarring [Spell-Like Ability](ref/umr/spell-like-abilities) (crushing despair)
+Feats: Ability Focus (psychic spike), Dodge, Great Fortitude, Improved Initiative, Lightning Reflexes, Vital Strike, Weapon Focus (tentacle), [Scarring Spell-Like Ability](ref/feat/scarring-spell-like-ability) (crushing despair)
 Skills: Acrobatics +7, Bluff +9, Intimidate +18, Perception +10, Swim +18
 Languages: Aboleth, Aklo, Aquan, Common, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [compression](ref/umr/compression)
@@ -177,7 +177,7 @@ task, ever eager to please its superiors.
 
 **Family:** Alghollthu
 
-### Habitat
+### Habitat & Society
 
 In alghollthu society, plizeazoths have little status and keep to themselves until summoned by their
 masters. Other alghollthus look down on the creatures, judging them as primitive and thus

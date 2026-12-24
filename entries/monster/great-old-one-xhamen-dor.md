@@ -77,10 +77,14 @@ title = "Spell-Like Abilities"
 Caster level: 26
 Concentration: +33
 Constant: air walk, greater magic fang
-At will: animate dead, control undead (DC 24), dimension door, dream, greater dispel magic, nightmare (DC 22), wall of thorns
-Per day: 3/day: control plants (DC 25), create greater undead, create undead, demand (DC 25), quickened feeblemind (DC 22)\
+At will: animate dead^M^, control undead (DC 24), dimension door^M^, dream^M^, greater dispel magic, nightmare^M^ (DC 22), wall of thorns^M^
+Per day: 3/day: control plants (DC 25), create greater undead, create undead, demand (DC 25), quickened feeblemind (DC 22), quickened wither limb (DC 23)\
 1/day: cursed earth, microcosm (DC 26), symbol of insanity (DC 25)
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ### Statistics
 
@@ -89,7 +93,7 @@ Ability scores: Str 36, Dex 30, Con 45, Int 19, Wis 28, Cha 25
 Base attack bonus: +21
 Combat maneuver bonus: +38
 Combat maneuver defense: 68
-Feats: Combat Reflexes, Critical Focus, Greater Vital Strike, Improved Critical (tentacle), Improved Critical (bite), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind, wither limb), Staggering Critical, Vital Strike
+Feats: Combat Reflexes, Critical Focus, Greater Vital Strike, Improved Critical (tentacle), Improved Critical (bite), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Reflexes, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (feeblemind, wither limb), Staggering Critical, Vital Strike
 Skills: Climb +21, Knowledge (arcana) +18, Knowledge (geography) +18, Knowledge (nature) +32, Knowledge (religion) +32, Perception +40, Spellcraft +32, Swim +52
 Languages: Aklo; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious), [compression](ref/umr/compression), contagious lore, [no breath](ref/umr/no-breath), powerful tentacles

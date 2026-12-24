@@ -177,7 +177,7 @@ sophisticated systems easily overwhelm and seize control of other computeroperat
 memories and secrets from robotic minds, setting them to whatever work the director prioritizes, and
 removing any corrupting outside influence.
 
-### Habitat
+### Habitat & Society
 
 A director robot's role is to break down the high-level goals of their superiors into simple
 instructions for lesser robots. While not fully self-aware in ways organic beings appreciate, their

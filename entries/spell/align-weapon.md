@@ -3,16 +3,13 @@ id = "ref/spell/align-weapon"
 kind = "spell"
 title = "Align Weapon"
 aon = "SpellDisplay.aspx?ItemName=Align%20Weapon"
-source_ids = ["core-rulebook", "advanced-class-guide"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "align_weapon", path = "json/spells.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "240"
-[[sources]]
-publication = "advanced-class-guide"
-page = "173"
 
 [fields]
 kind = "spell"

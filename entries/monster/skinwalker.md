@@ -94,7 +94,7 @@ Special qualities: change shape, track +1, [wild empathy](ref/ability/wild-empat
 ::: statblock
 Environment: any forests, hills, or mountains
 Organization: solitary, pair, or pack (3-12)
-Treasure: Standard (studded leather armor, longbow); other treasure
+Treasure: Standard (studded leather armor, longbow, other treasure)
 :::
 
 ### Special Abilities

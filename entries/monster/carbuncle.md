@@ -70,7 +70,7 @@ Spec Att: fatal faker, specious suggestion
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +3
-Per day: 3/day: daze (DC 10), jump, levitate, self only; up to 10 feet
+Per day: 3/day: daze (DC 10), jump, levitate (self only; up to 10 feet)
 :::
 
 ### Statistics

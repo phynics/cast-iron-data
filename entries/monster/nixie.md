@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +10
 Per day: 3/day: charm person (DC 15)\
-1/day: water breathing, CL 12th
+1/day: water breathing (CL 12th)
 :::
 
 ### Statistics
@@ -96,7 +96,7 @@ Special qualities: [amphibious](ref/umr/amphibious), [wild empathy](ref/ability/
 ::: statblock
 Environment: temperate water
 Organization: gang (2-4), band (6-11), or tribe (20-80)
-Treasure: Standard (light crossbow with 20 bolts, short sword); other treasure
+Treasure: Standard (light crossbow with 20 bolts, short sword, other treasure)
 :::
 
 ### Special Abilities

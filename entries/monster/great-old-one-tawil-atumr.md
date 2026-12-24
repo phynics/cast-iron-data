@@ -78,7 +78,7 @@ Caster level: 30
 Concentration: +42
 Constant: cloak of chaos (DC 30), freedom of movement, tongues, true seeing
 At will: astral projection, dimensional lock^M^, dream^M^, greater dispel magic, interplanetary teleport, nightmare^M^, plane shift^M^ (DC 29), sending^M^, teleport object (DC 29)
-Per day: 3/day: demand (DC 30), quickened disintegrate^M^ (DC 28)\
+Per day: 3/day: demand (DC 30), quickened disintegrate^M^ (DC 28), quickened feeblemind (DC 27), quickened mislead^M^ (DC 28)\
 1/day: gate, microcosm (DC 31), summon (level 9, 2 ancient ones 100%), time stop^M^, wish^M^
 :::
 
@@ -93,7 +93,7 @@ Ability scores: Str 44, Dex 36, Con 43, Int 35, Wis 32, Cha 35
 Base attack bonus: +35
 Combat maneuver bonus: +53
 Combat maneuver defense: 91 (can't be tripped)
-Feats: Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Flyby Attack, Greater Disarm, Greater Sunder, Improved Critical (tentacle), Improved Disarm, Improved Initiative, Improved Sunder, Mobility, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (disintegrate, feeblemind, mislead), Staggering Critical
+Feats: Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Flyby Attack, Greater Disarm, Greater Sunder, Improved Critical (tentacle), Improved Disarm, Improved Initiative, Improved Sunder, Mobility, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (disintegrate, feeblemind, mislead), Staggering Critical
 Skills: Acrobatics +48, Bluff +50, Diplomacy +47, Disguise +47, Fly +57, Intimidate +47, Knowledge (arcana, engineering, geography, history, nature, religion) +47, Knowledge (planes) +50, Perception +49, Sense Motive +49, Spellcraft +47, Stealth +47, Use Magic Device +47
 Languages: Aklo; [telepathy](ref/umr/telepathy) 1 mile, _[tongues](ref/spell/tongues)_
 Special qualities: otherworldly insight

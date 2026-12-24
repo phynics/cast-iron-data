@@ -163,7 +163,7 @@ sleep, allowing them to be constantly active. Those not under any immediate comp
 state of torpor; such khardajeens harden their blood into a fleshlike compound, making them resemble
 a roughly human-sized ball of mottled, purple skin.
 
-### Habitat
+### Habitat & Society
 
 The history of khardajeens is an enigma, and none make any claim on their creation. There is one
 imperative that seems to drive khardajeens: seeking out ancient artifacts. Khardajeens are innately

@@ -157,7 +157,7 @@ the juvenile snakes' diminutive size, the result for their victims is always the
 gasping for breath on dry land, their skin turning chill and blue while their horrified loved ones
 look on.
 
-### Habitat
+### Habitat & Society
 
 Even though they are solitary ambush hunters, goldpebbles don't exist in an ecological vacuum.
 Several different creatures have adapted to the presence of goldpebbles, and the snakes have also

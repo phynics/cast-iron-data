@@ -88,7 +88,7 @@ Ability scores: Str 24, Dex 15, Con 23, Int 18, Wis 22, Cha 19
 Base attack bonus: +18
 Combat maneuver bonus: +26 (+30 grapple)
 Combat maneuver defense: 39
-Feats: Combat Reflexes, Dodge, Flyby Attack, Improved Critical (bite), Improved Lightning Reflexes, Lightning Reflexes, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (telekinesis), Stand Still
+Feats: Combat Reflexes, Dodge, Flyby Attack, Improved Critical (bite), Improved Lightning Reflexes, Lightning Reflexes, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (telekinesis), Stand Still
 Skills: Bluff +25, Diplomacy +22, Fly +29, Handle Animal +25, Intimidate +22, Knowledge (nature) +25, Perception +27, Sense Motive +27, Survival +27, Swim +36
 Languages: Aquan, Common; _[speak with animals](ref/spell/speak-with-animals),_ [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: merge with ward, ward (small body of water)
@@ -171,7 +171,7 @@ an oni.
 
 **Family:** [Kami](ref/family/kami)
 
-### Habitat
+### Habitat & Society
 
 A suijin can occupy virtually any body of water, whether it be a stream up to several dozen miles
 long or a lake no more than a single mile in diameter. A particularly social suijin might choose to

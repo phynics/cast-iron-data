@@ -72,7 +72,7 @@ Caster level: 3
 Concentration: +4
 At will: sanctuary (DC 12)
 Per day: 3/day: calm emotions (DC 13)
-Per week: commune, 6 questions; CL 12th
+Per week: commune (6 questions; CL 12th)
 :::
 
 ### Statistics

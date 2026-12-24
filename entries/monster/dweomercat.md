@@ -67,7 +67,7 @@ title = "Spell-Like Abilities"
 Caster level: 10
 Constant: detect magic
 At will: lesser globe of invulnerability, dispel magic
-Per day: 3/day: dimension door, self only, antimagic field
+Per day: 3/day: dimension door (self only), antimagic field
 :::
 
 ### Statistics

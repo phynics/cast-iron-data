@@ -89,7 +89,7 @@ Ability scores: Str 26, Dex 34, Con 29, Int 24, Wis 27, Cha 25
 Base attack bonus: +20
 Combat maneuver bonus: +29
 Combat maneuver defense: 55 (71 vs. trip)
-Feats: Combat Expertise, Combat Reflexes, Critical Focus, Greater Vital Strike, Improved Critical (sting), Improved Vital Strike, Lightning Reflexes, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (dimension door), Staggering Critical, Vital Strike
+Feats: Combat Expertise, Combat Reflexes, Critical Focus, Greater Vital Strike, Improved Critical (sting), Improved Vital Strike, Lightning Reflexes, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (dimension door), Staggering Critical, Vital Strike
 Skills: Acrobatics +35 (+39 jump), Bluff +30, Climb +36, Fly +33, Intimidate +27, Knowledge (arcana) +27, Knowledge (history) +30, Knowledge (planes) +30, Perception +31, Sense Motive +31, Spellcraft +27, Stealth +31, Use Magic Device +30
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: demon hunter

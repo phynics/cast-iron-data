@@ -3,16 +3,13 @@ id = "ref/spell/charm-person"
 kind = "spell"
 title = "Charm Person"
 aon = "SpellDisplay.aspx?ItemName=Charm%20Person"
-source_ids = ["core-rulebook", "the-first-world-realm-of-the-fey"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "charm_person", path = "json/spells2.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "254"
-[[sources]]
-publication = "the-first-world-realm-of-the-fey"
-page = "12"
 
 [fields]
 kind = "spell"

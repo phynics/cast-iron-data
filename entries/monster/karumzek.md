@@ -74,7 +74,7 @@ Caster level: 6
 Concentration: +6
 Constant: negate aroma
 At will: bleed, prestidigitation, stabilize
-Per day: 3/day: alchemical allocation, death knell (DC 12), invisibility, self only, obscuring mist, vomit swarm, spiders only
+Per day: 3/day: alchemical allocation, death knell (DC 12), invisibility (self only), obscuring mist, vomit swarm (spiders only)
 :::
 
 ### Statistics

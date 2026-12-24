@@ -54,7 +54,7 @@ Hit points: 676 (33d10+495); [regeneration](ref/umr/regeneration) 30 (deific or 
 Fort: +30
 Ref: +34
 Will: +34; +8 vs. mind-affecting effects
-Defensive abilities: gleaming glory, infernal resurrection, _[mind blank](ref/spell/mind-blank)_
+Defensive abilities: gleaming glory, [infernal resurrection](ref/umr/archdevil-traits), _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, bleed, charm, compulsion, death effects, disease, energy drain, fire, necromancy effects, paralysis, petrification, poison, sleep effects, stunning
 Resist: acid 30, cold 30
@@ -89,7 +89,7 @@ Ability scores: Str 38, Dex 35, Con 40, Int 31, Wis 30, Cha 33
 Base attack bonus: +33
 Combat maneuver bonus: +47 (+51 steal)
 Combat maneuver defense: 86 (88 vs. steal)
-Feats: Ability Focus (greater object possession), Combat Expertise, Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Dodge, Greater Steal, Improved Critical (claw, talon), Improved Initiative, Improved Steal, Iron Will, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (possession), Staggering Critical
+Feats: Ability Focus (greater object possession), Combat Expertise, Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Dodge, Greater Steal, Improved Critical (claw, talon), Improved Initiative, Improved Steal, Iron Will, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (possession), Staggering Critical
 Skills: Appraise +46, Bluff +47, Diplomacy +44, Disable Device +45, Intimidate +47, Knowledge (arcana, history, nobility, religion) +43, Knowledge (planes) +46, Linguistics +46, Perception +46, Sense Motive +46, Spellcraft +46, Stealth +48, Use Magic Device +47
 Languages: all (language mastery); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: Argent Prince, Mammon's mark, plunderer

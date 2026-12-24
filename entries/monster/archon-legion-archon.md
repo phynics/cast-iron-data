@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +11
 Constant: detect evil, magic circle against evil
-At will: aid, continual flame, greater teleport, self plus 50 lbs. of objects only, message
+At will: aid, continual flame, greater teleport (self plus 50 lbs. of objects only), message
 Per day: 3/day: align weapon, mirror image, versatile weapon
 :::
 
@@ -102,7 +102,7 @@ Bonus feat.
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or squad (3-12)
-Treasure: Standard (mwk full plate); other treasure
+Treasure: Standard (mwk full plate, other treasure)
 :::
 
 ### Special Abilities

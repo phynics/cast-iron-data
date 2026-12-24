@@ -74,8 +74,8 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +25
 Constant: detect good, detect magic, see invisibility
-At will: detect thoughts (DC 17), fear (DC 19), gaseous form, greater dispel magic, invisibility, self only, magic circle against good
-Per day: 3/day: empowered cloudkill (DC 20), stinking cloud (DC 18)\
+At will: detect thoughts (DC 17), fear (DC 19), gaseous form, greater dispel magic, invisibility (self only), magic circle against good
+Per day: 3/day: empowered cloudkill (DC 20), fog cloud, quickened ray of enfeeblement (DC 16), stinking cloud (DC 18)\
 1/day: blasphemy (DC 22), chaos hammer (DC 19), mass charm monster (DC 23), summon (level 6, 1d6 tarry demodands or 1d4 slimy demodands 60%)
 :::
 
@@ -86,7 +86,7 @@ Ability scores: Str 29, Dex 24, Con 21, Int 19, Wis 18, Cha 20
 Base attack bonus: +25
 Combat maneuver bonus: +34
 Combat maneuver defense: 51
-Feats: Alertness, Cleave, Combat Casting, Combat Reflexes, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (cloudkill), Flyby Attack, Great Cleave, Improved Initiative, Intimidating Prowess, Lightning Reflexes, Multiattack, Power Attack, Quicken Spell-Like Ability (ray of enfeeblement)
+Feats: Alertness, Cleave, Combat Casting, Combat Reflexes, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (cloudkill), Flyby Attack, Great Cleave, Improved Initiative, Intimidating Prowess, Lightning Reflexes, Multiattack, Power Attack, Quicken Spell-Like Ability (ray of enfeeblement)
 Skills: Acrobatics +35 (+39 when jumping), Bluff +28, Diplomacy +28, Fly +35, Intimidate +42, Knowledge (arcana) +23, Knowledge (planes) +15, Knowledge (religion) +15, Perception +36, Sense Motive +36, Spellcraft +29, Use Magic Device +30
 Languages: Abyssal, Celestial, Common
 Special qualities: heretical soul
@@ -97,7 +97,7 @@ Special qualities: heretical soul
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary or warband (1 shaggy demodand plus 2-5 [tarry demodands](ref/monster/demodand-tarry-demodand))
-Treasure: Double (+2 unholy morningstar); other treasure
+Treasure: Double (+2 unholy morningstar, other treasure)
 :::
 
 ### Description

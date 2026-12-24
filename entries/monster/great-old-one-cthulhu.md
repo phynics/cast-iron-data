@@ -77,10 +77,14 @@ title = "Spell-Like Abilities"
 Caster level: 30
 Concentration: +42
 Constant: freedom of movement, true seeing
-At will: astral projection, control weather, dream, greater dispel magic, greater teleport, insanity (DC 29), nightmare (DC 29), sending
+At will: astral projection, control weather^M^, dream^M^, greater dispel magic, greater teleport, insanity (DC 29), nightmare^M^ (DC 29), sending^M^
 Per day: 3/day: antipathy (DC 30), demand (DC 30), quickened feeblemind, gate, weird (DC 31)\
-1/day: implosion (DC 31), summon (level 9, 2d4 star-spawn of Cthulhu 100%), symbol of insanity (DC 30), wish
+1/day: implosion (DC 31), summon (level 9, 2d4 star-spawn of Cthulhu 100%), symbol of insanity (DC 30), wish^M^
 :::
+
+###### M {#footnote-m}
+
+mythic spell
 
 ### Statistics
 
@@ -89,7 +93,7 @@ Ability scores: Str 56, Dex 21, Con 45, Int 31, Wis 36, Cha 34
 Base attack bonus: +27
 Combat maneuver bonus: +58 (+60 bull rush, +62 grapple or sunder)
 Combat maneuver defense: 97 (99 vs. bull rush or sunder)
-Feats: Ability Focus (nightmare), Awesome Blow, Combat Reflexes, Craft Wondrous Item, Critical Focus, Flyby Attack, Greater Sunder, Greater Vital Strike, Hover, Improved Bull Rush, Improved Critical (claw), Improved Critical (tentacle), Improved Sunder, Improved Vital Strike, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind), Staggering Critical, Vital Strike
+Feats: Ability Focus (nightmare), Awesome Blow, Combat Reflexes, Craft Wondrous Item, Critical Focus, Flyby Attack, Greater Sunder, Greater Vital Strike, Hover, Improved Bull Rush, Improved Critical (claw), Improved Critical (tentacle), Improved Sunder, Improved Vital Strike, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (feeblemind), Staggering Critical, Vital Strike
 Skills: Fly +36, Knowledge (arcana) +49, Knowledge (dungeoneering, engineering, geography, history, nature, planes, religion) +46, Perception +52, Sense Motive +49, Spellcraft +49, Swim +70, Use Magic Device +48
 Languages: Aklo; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [compression](ref/umr/compression), greater starflight, otherworldly insight

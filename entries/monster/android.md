@@ -91,7 +91,7 @@ Special qualities: emotionless, exceptional senses, nanite surge, [trapfinding](
 ::: statblock
 Environment: any
 Organization: solitary, pair, or platoon (3-12)
-Treasure: NPC gear (leather armor, rapier); other treasure
+Treasure: NPC gear (leather armor, rapier, other treasure)
 :::
 
 ### Special Abilities

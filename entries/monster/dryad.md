@@ -69,7 +69,7 @@ Ranged: masterwork longbow +8 (1d8)
 title = "Spell-Like Abilities"
 Caster level: 6
 Constant: speak with plants
-At will: entangle (DC 15), tree shape, wood shape, 1 lb. only
+At will: entangle (DC 15), tree shape, wood shape (1 lb. only)
 Per day: 3/day: charm person (DC 15), deep slumber (DC 17), tree stride\
 1/day: suggestion (DC 17)
 :::

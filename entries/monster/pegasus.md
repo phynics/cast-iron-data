@@ -65,7 +65,7 @@ Space: 10
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 4
-Constant: detect evil, 60-ft. radius, detect good, 60-ft. radius
+Constant: detect evil (60-ft. radius), detect good (60-ft. radius)
 :::
 
 ### Statistics

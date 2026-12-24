@@ -72,7 +72,7 @@ Spec Att: bomb 6/day (1d6+2 acid or fire, DC 13)
 title = "Spell-Like Abilities"
 Caster level: 2
 Concentration: -1
-Per day: 1/day: invisibility, self only, ironskin
+Per day: 1/day: invisibility (self only), ironskin
 :::
 
 ::: statblock

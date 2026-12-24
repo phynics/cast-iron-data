@@ -99,7 +99,7 @@ Special qualities: cabal, herecite domains (Fire, Trickery), profane insight, un
 ::: statblock
 Environment: any
 Organization: solitary or cabal (2-5)
-Treasure: Double (+2 heavy mace); other treasure
+Treasure: Double (+2 heavy mace, other treasure)
 :::
 
 ### Special Abilities
@@ -186,7 +186,7 @@ Herecites never take levels in cleric, for the ritual of their creation results 
 awareness and an inability to profess such powerful faith in a deity ever again. Those who do train
 after their creation typically become sorcerers or witches.
 
-### Habitat
+### Habitat & Society
 
 Herecites, once created, typically remain as guardians by the temple responsible for their forced
 conversion. In some cases, a lone herecite may wander from the site of its creation, especially if

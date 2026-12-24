@@ -78,7 +78,7 @@ Spec Att: disease, whip specialist
 title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +16
-At will: contagion (DC 17), grease (DC 14), greater teleport, self plus 50 lbs. of objects only, unholy blight (DC 17)
+At will: contagion (DC 17), grease (DC 14), greater teleport (self plus 50 lbs. of objects only), unholy blight (DC 17)
 Per day: 3/day: stinking cloud (DC 16)\
 1/day: summon (level 4, 1 gibrileth 35%), waves of fatigue
 :::

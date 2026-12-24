@@ -3,16 +3,13 @@ id = "ref/spell/sending"
 kind = "spell"
 title = "Sending"
 aon = "SpellDisplay.aspx?ItemName=Sending"
-source_ids = ["core-rulebook", "pathfinder-131-the-reapers-right-hand"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sending", path = "json/spells15.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "339"
-[[sources]]
-publication = "pathfinder-131-the-reapers-right-hand"
-page = "72"
 
 [fields]
 kind = "spell"

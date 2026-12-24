@@ -170,7 +170,7 @@ creatures as possible suffer the same agony they did so long ago. Thus, because 
 blood to survive, some nachzehrers capture victims and continually torture them with horrifying
 visions, without ever granting them the release of death.
 
-### Habitat
+### Habitat & Society
 
 Because they suffered so deeply before rising as undead, nachzehrers particularly hate their
 ancestral fey clans, whom they blame for not finding a way to cure their disease or at least

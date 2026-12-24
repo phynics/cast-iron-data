@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +18
 Constant: deathwatch, tongues
-At will: aid, death ward, gentle repose, plane shift, self and mount only
+At will: aid, death ward, gentle repose, plane shift (self and mount only)
 Per day: 3/day: call lightning storm (DC 21), divine power, geas/quest\
 1/day: breath of life, heal, summon (level 8, 1 sleipnir 100%)
 :::
@@ -97,7 +97,7 @@ Special qualities: battle trained, choose the slain, holy zeal
 ::: statblock
 Environment: any
 Organization: solitary or ride (2-8 [valkyries](ref/monster/valkyrie))
-Treasure: Triple (+2 breastplate, +2 returning spear); other treasure
+Treasure: Triple (+2 breastplate, +2 returning spear, other treasure)
 :::
 
 ### Special Abilities

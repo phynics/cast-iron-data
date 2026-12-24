@@ -82,7 +82,7 @@ Ability scores: Str 20, Dex 17, Con 26, Int 21, Wis 20, Cha 21
 Base attack bonus: +15
 Combat maneuver bonus: +20 (+24 grapple)
 Combat maneuver defense: 34 (can't be tripped)
-Feats: Ability Focus (charm person), Combat Casting, Dodge, Great Fortitude, Hover, Improved Great Fortitude, Improved Initiative, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (charm person), Toughness, Weapon Focus (slam)
+Feats: Ability Focus (charm person), Combat Casting, Dodge, Great Fortitude, Hover, Improved Great Fortitude, Improved Initiative, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (charm person), Toughness, Weapon Focus (slam)
 Skills: Fly +3, Intimidate +25, Knowledge (arcana, history, planes) +25, Perception +25, Sense Motive +25, Spellcraft +25
 Languages: Abyssal (can't speak), Aklo (can't speak), Infernal (can't speak), Undercommon (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [compression](ref/umr/compression), corrupt ally, [no breath](ref/umr/no-breath)

@@ -102,7 +102,7 @@ Faith: Shax
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary (unique)
-Treasure: Triple (2 +5 unholy daggers); other treasure
+Treasure: Triple (2 +5 unholy daggers, other treasure)
 :::
 
 ### Special Abilities

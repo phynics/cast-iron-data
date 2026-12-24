@@ -72,7 +72,7 @@ Ranged: mwk light crossbow +10 (1d8/19-20)
 title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +14
-Per day: 1/day: enlarge person, self only, invisibility, self only, ironskin
+Per day: 1/day: enlarge person (self only), invisibility (self only), ironskin
 :::
 
 ::: statblock
@@ -80,7 +80,7 @@ title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +18
 At will: charming smile (13 rounds/day, DC 16), master's illusion (13 rounds/day, DC 21)
-Per day: 8/day: copycat, 13 rounds, dazing touch
+Per day: 8/day: copycat (13 rounds), dazing touch
 :::
 
 ::: statblock
@@ -93,7 +93,7 @@ Concentration: +18
 4th-level spells: cure critical wounds, divine power, freedom of movement, heroism^D^, spell immunity, unholy blight (DC 19)
 3rd-level spells: bestow curse (DC 18), dispel magic, invisibility purge, stone shape, suggestion^D^ (DC 18), wind wall
 2nd-level spells: control vermin (DC 17), hold person (2, DC 17), invisibility^D^, sound burst (DC 17), spiritual weapon
-1st-level spells: bane (DC 16), charm person^D^ (DC 16), cure light wounds, divine favor, doom (DC 16), shield of faith, 2
+1st-level spells: bane (DC 16), charm person^D^ (DC 16), cure light wounds, divine favor, doom (DC 16), shield of faith (2)
 Cantrips: detect magic, guidance, resistance, virtue
 Domains: [Charm](ref/domain/charm), Trickery
 :::

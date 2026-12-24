@@ -71,7 +71,7 @@ Spec Att: sanguine centrifuge (2d8+16 plus 3d6 bleed, AC 22, hp 27; DC 23), warp
 title = "Spell-Like Abilities"
 Caster level: 22
 Concentration: +24
-Per day: 1/day: greater teleport, self plus stomach contents only; see text
+Per day: 1/day: greater teleport (self plus stomach contents only; see text)
 :::
 
 ### Statistics
@@ -163,7 +163,7 @@ abilities to jump between subterranean points in pursuit of herding prey. Cauldr
 little sign of their presence while beneath the ground, and their senses are highly attuned to
 surface vibrations.
 
-### Habitat
+### Habitat & Society
 
 Curiously, despite their warm-blooded nature and massive size, cauldron blooms don't exude heat.
 This allows them to go largely undetected between feedings. Their petals are also dexterous and

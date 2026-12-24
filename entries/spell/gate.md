@@ -3,16 +3,13 @@ id = "ref/spell/gate"
 kind = "spell"
 title = "Gate"
 aon = "SpellDisplay.aspx?ItemName=Gate"
-source_ids = ["core-rulebook", "the-first-world-realm-of-the-fey"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gate", path = "json/spells13.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "287"
-[[sources]]
-publication = "the-first-world-realm-of-the-fey"
-page = "12"
 
 [fields]
 kind = "spell"

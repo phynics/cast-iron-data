@@ -72,7 +72,7 @@ Concentration: +7
 Constant: detect magic
 At will: feather fall
 Per day: 3/day: levitate, locate object, spider climb
-Per week: commune, 6 questions; CL 12th
+Per week: commune (6 questions; CL 12th)
 :::
 
 ### Statistics

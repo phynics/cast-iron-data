@@ -75,7 +75,7 @@ Caster level: 20
 Concentration: +29
 Constant: fly, foresight, true seeing
 At will: circle of death (DC 25), control undead (DC 26), invisibility, plane shift (DC 26), polymorph
-Per day: 3/day: energy drain (DC 28), finger of death (DC 26), soul bind (DC 28), summon minor reapers, level 8; 1d4 minor reapers, unwilling shield (DC 25)\
+Per day: 3/day: energy drain (DC 28), finger of death (DC 26), soul bind (DC 28), summon minor reapers (level 8; 1d4 minor reapers), unwilling shield (DC 25)\
 1/day: quickened destruction (DC 26), wail of the banshee (DC 28)
 :::
 
@@ -86,7 +86,7 @@ Ability scores: Str 24, Dex 15, Con -, Int 16, Wis 19, Cha 29
 Base attack bonus: +21
 Combat maneuver bonus: +24
 Combat maneuver defense: 50 (can't be tripped)
-Feats: Cleave, Combat Casting, Combat Expertise, Combat Reflexes, Critical Focus, Great Cleave, Greater Weapon Focus (scythe), Improved Critical (scythe), Improved Disarm, Improved Initiative, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (destruction), Vital Strike, Weapon Focus (scythe)
+Feats: Cleave, Combat Casting, Combat Expertise, Combat Reflexes, Critical Focus, Great Cleave, Greater Weapon Focus (scythe), Improved Critical (scythe), Improved Disarm, Improved Initiative, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (destruction), Vital Strike, Weapon Focus (scythe)
 Skills: Diplomacy +37, Disguise +40, Fly +39, Knowledge (planes) +31, Perception +35, Sense Motive +35, Stealth +29
 Languages: Common, Celestial, Infernal; _truespeech_
 :::
@@ -96,7 +96,7 @@ Languages: Common, Celestial, Infernal; _truespeech_
 ::: statblock
 Environment: any
 Organization: solitary
-Treasure: Double (+3 scythe); other treasure
+Treasure: Double (+3 scythe, other treasure)
 :::
 
 ### Special Abilities
@@ -143,7 +143,7 @@ While similar in shape to the psychopomps who serve Pharasma and ferry souls to 
 planes, reapers care little for mortal souls, reveling in the moment of death and dissolution of the
 impermanent, regardless of the elaborate bureaucracy that oversees the doomed.
 
-### Habitat
+### Habitat & Society
 
 While grim reapers stalk the planes, spreading death and despair for their own sakes, they are not
 alone in their endeavors. Among their many powers, grim reapers can summon lesser versions of

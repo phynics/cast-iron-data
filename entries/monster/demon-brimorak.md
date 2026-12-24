@@ -79,7 +79,7 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +8
 Per day: 3/day: dispel magic, heat metal (DC 14), produce flame\
-1/day: air walk, fireball (DC 15), greater teleport, self plus 50 lbs. of objects only, summon (level 3, 1 brimorak 50%)
+1/day: air walk, fireball (DC 15), greater teleport (self plus 50 lbs. of objects only), summon (level 3, 1 brimorak 50%)
 :::
 
 ### Statistics
@@ -101,7 +101,7 @@ Special qualities: flaming weapon
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, band (2-6), or platoon (7-16)
-Treasure: Standard (longsword); other treasure
+Treasure: Standard (longsword, other treasure)
 :::
 
 ### Special Abilities

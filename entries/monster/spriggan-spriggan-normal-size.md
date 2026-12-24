@@ -93,7 +93,7 @@ Special qualities: size alteration, spriggan magic, spriggan skills
 ::: statblock
 Environment: any hills or forests
 Organization: solitary, pair, or mob (3-12)
-Treasure: NPC gear (leather armor, mwk morningstar, light crossbow with 10 bolts); other treasure
+Treasure: NPC gear (leather armor, mwk morningstar, light crossbow with 10 bolts, other treasure)
 :::
 
 ### Special Abilities

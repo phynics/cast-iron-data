@@ -74,7 +74,7 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 20
 Constant: true seeing, unholy aura (DC 26)
-At will: dominate monster (DC 27), greater dispel magic, greater teleport, self plus 50 lbs. of objects only, power word stun, telekinesis (DC 23)
+At will: dominate monster (DC 27), greater dispel magic, greater teleport (self plus 50 lbs. of objects only), power word stun, telekinesis (DC 23)
 Per day: 3/day: quickened telekinesis (DC 23)\
 1/day: blasphemy (DC 25), fire storm (DC 26), implosion (DC 27), summon (level 9, any 1 CR 19 or lower demon 100%)
 :::
@@ -86,7 +86,7 @@ Ability scores: Str 35, Dex 25, Con 36, Int 24, Wis 24, Cha 27
 Base attack bonus: +20
 Combat maneuver bonus: +33
 Combat maneuver defense: 54
-Feats: Cleave, Combat Reflexes, Greater Two-Weapon Fighting, Improved Initiative, Improved Two-Weapon Fighting, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (telekinesis), Two-Weapon Fighting, Weapon Focus (longsword)
+Feats: Cleave, Combat Reflexes, Greater Two-Weapon Fighting, Improved Initiative, Improved Two-Weapon Fighting, Iron Will, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (telekinesis), Two-Weapon Fighting, Weapon Focus (longsword)
 Skills: Acrobatics +27, Bluff +31, Diplomacy +31, Fly +32, Intimidate +31, Knowledge (history) +27, Knowledge (nobility) +27, Knowledge (planes) +30, Knowledge (religion) +27, Perception +38, Sense Motive +30, Stealth +26, Use Magic Device +31
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.

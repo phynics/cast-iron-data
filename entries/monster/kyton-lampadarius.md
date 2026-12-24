@@ -73,7 +73,7 @@ Caster level: 5
 Concentration: +6
 Constant: blur
 At will: bleed (DC 11), dancing lights, detect magic
-Per day: 3/day: darkness, invisibility, self only, levitate, self only\
+Per day: 3/day: darkness, invisibility (self only), levitate (self only)\
 1/day: deeper darkness, shadowstep
 :::
 

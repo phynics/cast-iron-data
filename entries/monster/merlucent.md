@@ -181,7 +181,7 @@ to drift with the currents, waiting for small fish to swim into their tentacles.
 between meals, and ride the tides for hundreds of miles in a state of torpor. However, they can also
 become ravenous and deplete entire coves in a matter of days.
 
-### Habitat
+### Habitat & Society
 
 Merlucents have little in the way of religion or philosophy, and focus primarily on eating and
 creating art until the mating frenzy consumes them. Long-established colonies may shape coral reefs

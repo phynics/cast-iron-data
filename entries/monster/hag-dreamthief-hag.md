@@ -84,7 +84,7 @@ title = "Psychic Magic"
 Caster level: 10
 Concentration: +15
 Power points: 15
-Psychoactive powers: dream council, 5 PE, DC 20, dream scan, 5 PE, DC 20, dream travel, 6 PE
+Psychoactive powers: dream council (5 PE, DC 20), dream scan (5 PE, DC 20), dream travel (6 PE)
 :::
 
 ### Statistics

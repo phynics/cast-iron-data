@@ -73,7 +73,7 @@ title = "Psychic Magic"
 Caster level: 8
 Concentration: +12
 Power points: 10
-Psychoactive powers: aversion, 2 PE, DC 16, hallucinatory terrain, 4 PE, DC 18, hold person, 2 PE, DC 16, invisibility, 2 PE, DC 16, telekinetic maneuver, 0 PE
+Psychoactive powers: aversion (2 PE, DC 16), hallucinatory terrain (4 PE, DC 18), hold person (2 PE, DC 16), invisibility (2 PE, DC 16), telekinetic maneuver (0 PE)
 :::
 
 ### Statistics

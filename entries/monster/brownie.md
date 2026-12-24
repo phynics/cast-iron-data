@@ -69,7 +69,7 @@ title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +10
 At will: dancing lights, mending, prestidigitation
-Per day: 1/day: lesser confusion (DC 14), dimension door, self only, mirror image, ventriloquism (DC 14)
+Per day: 1/day: lesser confusion (DC 14), dimension door (self only), mirror image, ventriloquism (DC 14)
 :::
 
 ### Statistics

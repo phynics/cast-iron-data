@@ -69,7 +69,7 @@ Spec Att: channel negative energy (3/day, DC 11, 1d6), destructive smite (+1, 4/
 title = "Spell-Like Abilities"
 Caster level: 2
 Concentration: +3
-Per day: 4/day: storm burst, 1d6+1 nonlethal
+Per day: 4/day: storm burst (1d6+1 nonlethal)
 :::
 
 ::: statblock

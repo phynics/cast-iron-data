@@ -153,7 +153,7 @@ the resulting offspring from such a pairing is a cynosphinx. Gynosphinxes want n
 such offspring, and offer no protest when the cynosphinx takes the progeny away. Before it dies, the
 new father brings the child to its lair, leaving its progeny a carcass to learn from and feed upon.
 
-### Habitat
+### Habitat & Society
 
 Cynosphinxes dwell among the abandoned burial sites of civilized folk. Due to their obsession with
 lost secrets and their steady diet of carrion, a cynosphinx's ideal lair is a graveyard, tomb, or

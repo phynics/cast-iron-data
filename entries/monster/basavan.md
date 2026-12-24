@@ -159,7 +159,7 @@ nearby peaceful communities.
 These hardy creatures age very slowly and generally live to be 600 or 700 years old. Elderly
 basavans become true masters of the crafts they pursue.
 
-### Habitat
+### Habitat & Society
 
 Although basavans are reclusive, a rare few of these hairy giants venture out into communities near
 their protected lands. Such basavans sometimes consider nearby shepherds, farmers, or settlers to be

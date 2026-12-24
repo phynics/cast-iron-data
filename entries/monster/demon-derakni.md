@@ -73,7 +73,7 @@ Spec Att: drone
 title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +15
-At will: contagion (DC 17), greater teleport, self plus 50 lbs. of objects only, gust of wind
+At will: contagion (DC 17), greater teleport (self plus 50 lbs. of objects only), gust of wind
 Per day: 3/day: enervation, quickened summon swarm\
 1/day: insect plague, summon (level 4, 1 derakni or 1d4 vescavor swarms 40%)
 :::
@@ -85,7 +85,7 @@ Ability scores: Str 26, Dex 23, Con 22, Int 9, Wis 17, Cha 16
 Base attack bonus: +11
 Combat maneuver bonus: +20
 Combat maneuver defense: 36 (44 vs. trip)
-Feats: Flyby Attack, Improved Critical (sting), Improved Initiative, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (summon swarm)
+Feats: Flyby Attack, Improved Critical (sting), Improved Initiative, Iron Will, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (summon swarm)
 Skills: Acrobatics +20, Fly +22, Perception +25, Stealth +16, Survival +17
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.

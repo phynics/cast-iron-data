@@ -74,7 +74,7 @@ Spec Att: lightning lash
 title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +11
-Per day: 2/day: control weather, standard action; intensify or dispel storm only
+Per day: 2/day: control weather (standard action; intensify or dispel storm only)
 :::
 
 ### Statistics

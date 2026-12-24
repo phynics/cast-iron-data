@@ -73,7 +73,7 @@ Spec Att: weapon training (axes +2, crossbows +1)
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +6
-Per day: 1/day: enlarge person, self only, invisibility, self only
+Per day: 1/day: enlarge person (self only), invisibility (self only)
 :::
 
 ### Statistics

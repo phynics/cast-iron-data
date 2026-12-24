@@ -74,7 +74,7 @@ Concentration: +4
 Constant: deathwatch
 At will: bleed (DC 8), mage hand, open/close
 Per day: 3/day: inflict light wounds (DC 9)
-Per week: commune, CL 12th; 6 questions
+Per week: commune (CL 12th; 6 questions)
 :::
 
 ### Statistics

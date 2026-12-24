@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +14
 Constant: detect evil
-At will: aid, dispel evil (DC 19), dispel magic, holy smite (DC 18), invisibility, self only, plane shift, self only, remove curse, remove disease, remove fear
+At will: aid, dispel evil (DC 19), dispel magic, holy smite (DC 18), invisibility (self only), plane shift (self only), remove curse, remove disease, remove fear
 Per day: 3/day: cure serious wounds, hold person (DC 16)\
 1/day: atonement, mark of justice
 :::
@@ -98,7 +98,7 @@ Languages: Celestial, Draconic, Infernal; _truespeech_
 ::: statblock
 Environment: any good-aligned planes
 Organization: solitary
-Treasure: Double (+1 flaming heavy mace); other treasure
+Treasure: Double (+1 flaming heavy mace, other treasure)
 :::
 
 ### Special Abilities

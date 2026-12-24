@@ -70,7 +70,7 @@ Ranged: ray +4 ranged touch (by spell)
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +6
-Per day: 6/day: grave touch, 1 round
+Per day: 6/day: grave touch (1 round)
 :::
 
 ::: statblock

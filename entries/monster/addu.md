@@ -146,7 +146,7 @@ whether addus hunt ships or rather attack them by mistake, confusing the vessels
 of surfacing whales. Regardless, addus pose a major threat to any vessel that frequents the vast
 stretches of open water where these beasts tend to stake their claims.
 
-### Habitat
+### Habitat & Society
 
 Owing to their violent natures, addus are nearly always found alone. They are said to be most
 concentrated in Golarion's southern seas, where legends allege ancient, noxious underwater geysers

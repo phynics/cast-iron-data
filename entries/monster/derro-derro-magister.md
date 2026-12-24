@@ -83,7 +83,7 @@ title = "Psychic Magic"
 Caster level: 6
 Concentration: +9
 Power points: 20
-Psychoactive powers: babble, 2 PE, DC 15, battlemind link, 4 PE, greater synaptic pulse, 4 PE, DC 17, mad hallucination, 2 PE, DC 15, mind probe, 4 PE, DC 17, mindwipe, 4 PE, DC 17, paranoia, 1 PE, DC 14, placebo effect, 2 PE, synapse overload, 4 PE, DC 17, synaptic scramble, 3 PE, DC 16, synesthesia, 3 PE, DC 16
+Psychoactive powers: babble (2 PE, DC 15), battlemind link (4 PE), greater synaptic pulse (4 PE, DC 17), mad hallucination (2 PE, DC 15), mind probe (4 PE, DC 17), mindwipe (4 PE, DC 17), paranoia (1 PE, DC 14), placebo effect (2 PE), synapse overload (4 PE, DC 17), synaptic scramble (3 PE, DC 16), synesthesia (3 PE, DC 16)
 :::
 
 ### Statistics

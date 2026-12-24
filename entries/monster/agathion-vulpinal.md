@@ -77,8 +77,8 @@ title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +10
 Constant: detect evil, mage armor, speak with animals
-At will: invisibility, self only
-Per day: 3/day: charm monster (DC 17), dispel evil (DC 18), flame arrow, holy smite (DC 17), dimension door, self plus 50 lbs. of objects only, remove disease\
+At will: invisibility (self only)
+Per day: 3/day: charm monster (DC 17), dispel evil (DC 18), flame arrow, holy smite (DC 17), dimension door (self plus 50 lbs. of objects only), remove disease\
 1/day: major image (DC 16)
 :::
 

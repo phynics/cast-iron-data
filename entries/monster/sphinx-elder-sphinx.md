@@ -75,7 +75,7 @@ Concentration: +27
 Constant: comprehend languages, detect magic, nondetection, read magic, true seeing
 Per day: 3/day: clairaudience/clairvoyance, greater dispel magic, hallucinatory terrain (DC 21), locate object, remove curse, sirocco (DC 23)\
 1/day: commune, contact other plane, legend lore
-Per week: \^any one of the following:, symbol of fear (DC 22), symbol of persuasion (DC 23), symbol of sleep (DC 23), symbol of vulnerability (DC 26), symbol of weakness (DC 24), $; all symbols last for 1 week maximum
+Per week: any one of the following: symbol of fear (DC 22), symbol of persuasion (DC 23), symbol of sleep (DC 23), symbol of vulnerability (DC 26), symbol of weakness (DC 24); all symbols last for 1 week maximum
 :::
 
 ### Statistics
@@ -162,7 +162,7 @@ weathered statues. No longer content with the Material Plane, elder sphinxes cas
 consciousnesses out into the Astral Plane and beyond in search of the secrets of the universe, as
 their mortal hunger for nourishment is replaced by a metaphysical hunger for knowledge.
 
-### Habitat
+### Habitat & Society
 
 Scholars claim that some elder sphinxes predate even the Age of Darkness and thus possess firsthand
 knowledge of the world as it once was, and have learned of the contemporary world only through their

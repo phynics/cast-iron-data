@@ -70,7 +70,7 @@ Melee: 4 slams +18 (1d10+1)
 title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +17; Wis-based
-At will: greater teleport, self only, plane shift, self only
+At will: greater teleport (self only), plane shift (self only)
 :::
 
 ::: statblock
@@ -78,7 +78,7 @@ title = "Psychic Magic"
 Caster level: 12
 Concentration: +17; Wis-based
 Power points: 25
-Psychoactive powers: analyze aura, 3 PE, aversion, 2 PE, DC 17, enshroud thoughts, 2 PE, mind thrust VI, 6 PE, DC 21, psychic asylum, 5 PE, psychic crush I, 5 PE, DC 20, quintessence, 1 PE
+Psychoactive powers: analyze aura (3 PE), aversion (2 PE, DC 17), enshroud thoughts (2 PE), mind thrust VI (6 PE, DC 21), psychic asylum (5 PE), psychic crush I (5 PE, DC 20), quintessence (1 PE)
 :::
 
 ### Statistics

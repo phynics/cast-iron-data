@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +16
 Constant: detect good, detect magic
-At will: invisibility, self only, putrefy food and drink, see invisibility, summon swarm
+At will: invisibility (self only), putrefy food and drink, see invisibility, summon swarm
 Per day: 3/day: bestow curse (DC 20), command undead (DC 18), enervation\
 1/day: animate dead, insect plague, summon (level 6, 1 [pairaka](ref/monster/div-pairaka) or 1d6 [fiendish](ref/template/fiendish) [giant flies](ref/monster/giant-fly) 50%)
 :::
@@ -183,7 +183,7 @@ _invisibility,_ to keep out of reach.
 
 **Family:** [Div](ref/family/div)
 
-### Habitat
+### Habitat & Society
 
 Druj nasus make their home in Abaddon, but, like most divs, they visit the Material Plane whenever
 they have the chance so that they can wreck the accomplishments and creations of humankind. These

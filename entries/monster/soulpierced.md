@@ -177,7 +177,7 @@ isn't familiar with powerful counter-curses and prayers of unbinding, the blade 
 lodged in the soulpierced's heart. Even if successfully removed, the blade rots the life force of
 any creature that removes it, while crumbling the blade itself to powder.
 
-### Habitat
+### Habitat & Society
 
 Each soulpierced haunts a lonely location and is likely to spend many years without seeing another
 sentient creature. Multiple soulpierced might share a location, especially if the spellcaster who

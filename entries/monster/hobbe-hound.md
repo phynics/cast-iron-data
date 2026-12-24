@@ -148,7 +148,7 @@ that didn't survive. Though the hobgoblins of Isger produced a number of variati
 below), only one "true" breed has proven resilient enough to survive and flourish in new packs and
 environs without constant oversight and alchemical supplements.
 
-### Habitat
+### Habitat & Society
 
 Unsurprisingly, given their origins, hobbe hounds are aggressive in the extreme, with wild packs
 claiming large swathes of territory and attacking almost anything that enters, even predators many

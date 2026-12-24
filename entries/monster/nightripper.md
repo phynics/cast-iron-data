@@ -90,7 +90,7 @@ Ability scores: Str 29, Dex 32, Con 39, Int 18, Wis 23, Cha 24
 Base attack bonus: +27
 Combat maneuver bonus: +36
 Combat maneuver defense: 61
-Feats: Combat Expertise, Combat Reflexes, Dazzling Display, Deadly Stroke, Exotic Weapon Proficiency (bastard sword)^B^, Greater Feint, Greater Weapon Focus (bastard sword)^B^, Greater Weapon Specialization (bastard sword)^B^, Improved Critical (bastard sword, claw, talon), Improved Disarm, Improved Feint, Power Attack, Quick Draw, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (blade barrier), Shatter Defenses, Weapon Focus (bastard sword)^B^, Weapon Specialization (bastard sword)^B^
+Feats: Combat Expertise, Combat Reflexes, Dazzling Display, Deadly Stroke, Exotic Weapon Proficiency (bastard sword)^B^, Greater Feint, Greater Weapon Focus (bastard sword)^B^, Greater Weapon Specialization (bastard sword)^B^, Improved Critical (bastard sword, claw, talon), Improved Disarm, Improved Feint, Power Attack, Quick Draw, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (blade barrier), Shatter Defenses, Weapon Focus (bastard sword)^B^, Weapon Specialization (bastard sword)^B^
 Skills: Acrobatics +41, Intimidate +37, Knowledge (history, local, religion) +31, Knowledge (nobility) +34, Perception +36, Sense Motive +36, Stealth +41, Use Magic Device +37
 Languages: Abyssal, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: nascent demon lord traits
@@ -106,7 +106,7 @@ Bonus feat.
 ::: statblock
 Environment: any (Kurnugia)
 Organization: solitary
-Treasure: Triple (+5 keen vorpal bastard sword); other treasure
+Treasure: Triple (+5 keen vorpal bastard sword, other treasure)
 :::
 
 ### Special Abilities

@@ -55,7 +55,7 @@ Hit points: 604 (31d10+434); [regeneration](ref/umr/regeneration) 30 (deific or 
 Fort: +28
 Ref: +32
 Will: +31; +8 vs. mind-affecting effects
-Defensive abilities: improved evasion, infernal resurrection, _[mind blank](ref/spell/mind-blank)_
+Defensive abilities: improved evasion, [infernal resurrection](ref/umr/archdevil-traits), _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm, compulsion, death effects, energy drain, fire, petrification, poison
 Resist: acid 30, cold 30
@@ -91,7 +91,7 @@ Ability scores: Str 30, Dex 29, Con 38, Int 29, Wis 30, Cha 31
 Base attack bonus: +31
 Combat maneuver bonus: +41 (+45 trip)
 Combat maneuver defense: 77 (79 vs. trip)
-Feats: Combat Expertise, Combat Reflexes, Deflect Arrows, Dodge, Double Slice, Greater Trip, Greater Two-Weapon Fighting, Improved Critical (quarterstaff), Improved Initiative, Improved Lightning Reflexes, Improved Trip, Improved Two-Weapon Fighting, Lightning Reflexes, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (contagion), Two-Weapon Fighting
+Feats: Combat Expertise, Combat Reflexes, Deflect Arrows, Dodge, Double Slice, Greater Trip, Greater Two-Weapon Fighting, Improved Critical (quarterstaff), Improved Initiative, Improved Lightning Reflexes, Improved Trip, Improved Two-Weapon Fighting, Lightning Reflexes, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (contagion), Two-Weapon Fighting
 Skills: Acrobatics +40, Bluff +44, Diplomacy +41, Handle Animal +44, Intimidate +41, Knowledge (arcana, religion) +40, Knowledge (nature, planes) +43, Linguistics +43, Perception +44, Sense Motive +44, Spellcraft +43, Stealth +43, Use Magic Device +41
 Languages: all (language mastery); _[speak with animals](ref/spell/speak-with-animals),_ [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [change shape](ref/umr/change-shape) (animal, humanoid, and magical beast; [shapechange](ref/spell/shapechange)), hear name, sphere of souls
@@ -103,7 +103,7 @@ Faith: Barbatos
 ::: statblock
 Environment: any ([Hell](ref/rule/hell))
 Organization: solitary (unique)
-Treasure: Triple (Eyjatas); other treasure
+Treasure: Triple (Eyjatas, other treasure)
 :::
 
 ### Special Abilities

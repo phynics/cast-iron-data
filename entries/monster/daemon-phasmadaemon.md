@@ -78,7 +78,7 @@ title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +24
 Constant: deathwatch, true seeing
-At will: greater teleport, self plus 50 lbs. of objects only, persistent image (DC 21)
+At will: greater teleport (self plus 50 lbs. of objects only), persistent image (DC 21)
 Per day: 3/day: greater shadow conjuration (DC 23), greater shadow evocation (DC 24), mirage arcana (DC 21), nightmare (DC 21), permanent image (DC 22), quickened phantasmal killer (DC 20)\
 1/day: mislead (DC 22), summon (level 8, 1 [temerdaemon](ref/monster/daemon-temerdaemon) or 1d3 [suspiridaemons](ref/monster/daemon-suspiridaemon) 50%), symbol of fear (DC 22), weird (DC 25)
 :::
@@ -90,7 +90,7 @@ Ability scores: Str 26, Dex 25, Con 23, Int 17, Wis 18, Cha 22
 Base attack bonus: +23
 Combat maneuver bonus: +32 (+36 grapple)
 Combat maneuver defense: 50 (can't be tripped)
-Feats: Combat Casting, Combat Reflexes, Dodge, Greater Spell Penetration, Greater Vital Strike, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Iron Will, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (phantasmal killer), Spell Penetration, Vital Strike
+Feats: Combat Casting, Combat Reflexes, Dodge, Greater Spell Penetration, Greater Vital Strike, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Iron Will, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (phantasmal killer), Spell Penetration, Vital Strike
 Skills: Bluff +32, Fly +35, Intimidate +32, Knowledge (arcana, planes) +29, Perception +30, Sense Motive +30, Spellcraft +29, Stealth +29
 Languages: Abyssal, Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [compression](ref/umr/compression), tangible horror

@@ -3,16 +3,13 @@ id = "ref/spell/plane-shift"
 kind = "spell"
 title = "Plane Shift"
 aon = "SpellDisplay.aspx?ItemName=Plane%20Shift"
-source_ids = ["core-rulebook", "planes-of-power"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "plane_shift", path = "json/spells7.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "322"
-[[sources]]
-publication = "planes-of-power"
-page = "9"
 
 [fields]
 kind = "spell"

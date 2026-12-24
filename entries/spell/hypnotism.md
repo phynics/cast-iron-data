@@ -3,16 +3,13 @@ id = "ref/spell/hypnotism"
 kind = "spell"
 title = "Hypnotism"
 aon = "SpellDisplay.aspx?ItemName=Hypnotism"
-source_ids = ["core-rulebook", "blood-of-the-beast"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hypnotism", path = "json/spells5.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "298"
-[[sources]]
-publication = "blood-of-the-beast"
-page = "19"
 
 [fields]
 kind = "spell"

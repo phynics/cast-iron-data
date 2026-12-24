@@ -70,7 +70,7 @@ title = "Spell-Like Abilities"
 Caster level: 5
 Concentration: +8
 Per day: 3/day: darkness, fly\
-1/day: charm person (DC 14), deep slumber (DC 16), invisibility, self only
+1/day: charm person (DC 14), deep slumber (DC 16), invisibility (self only)
 :::
 
 ### Statistics

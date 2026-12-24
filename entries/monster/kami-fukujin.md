@@ -158,7 +158,7 @@ dual-natured spirits.
 
 **Family:** [Kami](ref/family/kami)
 
-### Habitat
+### Habitat & Society
 
 Since their wards are by nature the direct result of humanoid intervention, fukujins are naturally
 social creatures, and most seek to assist their humanoid partners in not only cultivating beautiful

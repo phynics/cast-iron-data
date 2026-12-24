@@ -73,7 +73,7 @@ Spec Att: cosmic fire, rishi scepter
 title = "Spell-Like Abilities"
 Caster level: 14
 Concentration: +19; Wisdom-based
-At will: greater teleport, self only, plane shift, self only
+At will: greater teleport (self only), plane shift (self only)
 :::
 
 ::: statblock
@@ -81,7 +81,7 @@ title = "Psychic Magic"
 Caster level: 14
 Concentration: +19; Wisdom-based
 Power points: 19
-Psychoactive powers: anticipate thoughts, 2 PE, burst of insight, 1 PE, dream council, 6 PE, DC 21, synapse overload, 5 PE, DC 20, remote viewing, 5 PE
+Psychoactive powers: anticipate thoughts (2 PE), burst of insight (1 PE), dream council (6 PE, DC 21), synapse overload (5 PE, DC 20), remote viewing (5 PE)
 :::
 
 ### Statistics

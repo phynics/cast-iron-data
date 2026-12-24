@@ -67,7 +67,7 @@ Spec Att: smoke (DC 22)
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 15
-Per hour: ethereal jaunt, self plus 1 rider only, plane shift, self plus 1 rider only
+Per hour: ethereal jaunt (self plus 1 rider only), plane shift (self plus 1 rider only)
 :::
 
 ### Statistics

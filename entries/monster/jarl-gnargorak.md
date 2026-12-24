@@ -78,8 +78,8 @@ title = "Prepared Spells"
 Caster level: 9
 Concentration: +13
 3rd-level spells: fickle winds, water walk
-2nd-level spells: barkskin, already cast, versatile weapon, wind wall
-1st-level spells: horn of pursuit, pass without trace, resist energy, already cast
+2nd-level spells: barkskin (already cast), versatile weapon, wind wall
+1st-level spells: horn of pursuit, pass without trace, resist energy (already cast)
 :::
 
 ### Statistics

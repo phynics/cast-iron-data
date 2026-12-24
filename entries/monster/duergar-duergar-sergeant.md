@@ -71,7 +71,7 @@ Ranged: heavy crossbow +3 (2d8/19-20)
 title = "Spell-Like Abilities"
 Caster level: 2
 Concentration: -1
-Per day: 1/day: enlarge person, self only, invisibility, self only
+Per day: 1/day: enlarge person (self only), invisibility (self only)
 :::
 
 ### Statistics

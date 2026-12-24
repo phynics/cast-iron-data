@@ -122,7 +122,7 @@ them, consuming and being consumed, and ultimately combining to manifest a large
 whole. Protoshoggoths thus do not advance in power via the standard rules for increasing a
 creature's size.
 
-### Habitat
+### Habitat & Society
 
 Proto-shoggoths have no true society, and are driven by two overwhelming instincts: the urge to
 infect living flesh, and the urge to merge with other proto-shoggoths. Once a creature succumbs to

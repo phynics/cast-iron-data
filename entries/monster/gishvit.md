@@ -173,7 +173,7 @@ subjects' experiences and memories, they have the ability to cut through bias an
 experiences. This makes the information stored within a gishvit valuable to court proceedings and
 other instances where the truth is more important than a potentially flawed statement.
 
-### Habitat
+### Habitat & Society
 
 Most inhabitants of Axis are powerful enough to pay gishvits little more heed than a creature from
 the Material Plane would associate with most common vermin. Despite the creatures' lowly status,

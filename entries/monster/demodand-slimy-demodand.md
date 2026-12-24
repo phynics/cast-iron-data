@@ -98,7 +98,7 @@ Special qualities: heretical soul
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary or slaving party (2 slimy demodands and 2-5 [tarry demodands](ref/monster/demodand-tarry-demodand))
-Treasure: Standard (mwk breastplate); other treasure
+Treasure: Standard (mwk breastplate, other treasure)
 :::
 
 ### Special Abilities

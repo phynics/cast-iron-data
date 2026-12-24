@@ -141,7 +141,7 @@ It is rumored that even larger and more powerful sceazirs inhabit the dark reach
 Energy Plane, though if such creatures do exist, none who have encountered them survived to verify
 these rumors.
 
-### Habitat
+### Habitat & Society
 
 As bestial creatures driven primarily by instinctual hatred, sceazirs do not have anything that
 could properly be called a society of their own. They are often influenced more by sceaduinars than

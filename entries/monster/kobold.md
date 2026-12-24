@@ -86,7 +86,7 @@ Special qualities: crafty
 ::: statblock
 Environment: temperate underground or deep forest
 Organization: solitary, gang (2-4), nest (5-30 plus equal number of noncombatants, 1 sergeant of 3rd level per 20 adults, and 1 leader of 4th-6th level), or tribe (31-300 plus 35% noncombatants, 1 sergeant of 3rd level per 20 adults, 2 lieutenants of 4th level, 1 leader of 6th-8th level, and 5-16 [dire rats](ref/monster/rat-dire-rat))
-Treasure: NPC gear (leather armor, spear, sling); other treasure
+Treasure: NPC gear (leather armor, spear, sling, other treasure)
 :::
 
 ### Special Abilities

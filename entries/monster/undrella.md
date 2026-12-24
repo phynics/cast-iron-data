@@ -72,7 +72,7 @@ title = "Prepared Spells"
 Caster level: 4
 Concentration: +6
 2nd-level spells: wind wall
-1st-level spells: resist energy, 2
+1st-level spells: resist energy (2)
 :::
 
 ### Statistics

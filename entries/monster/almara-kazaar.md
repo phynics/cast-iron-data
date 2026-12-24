@@ -75,7 +75,7 @@ Spec Att: blessings 8/day, channel negative energy (4/day, DC 16, 4d6), fervor 8
 title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +9
-Per day: 1/day: enlarge person (self only) (DC 9), invisibility, self only
+Per day: 1/day: enlarge person (self only) (DC 9), invisibility (self only)
 :::
 
 ::: statblock

@@ -169,7 +169,7 @@ structures, making them difficult to burn. However, this fact, as well as their 
 climates, makes them particularly susceptible to cold attacks, which cause them to become brittle
 and prone to fractures in their vine structures.
 
-### Habitat
+### Habitat & Society
 
 A canopy creeper out of its habitat is a canopy creeper in serious trouble. The creature relies on
 the prolific presence of other vine growths to camouflage its presence and to provide an aerial

@@ -72,7 +72,7 @@ title = "Psychic Magic"
 Caster level: 20
 Concentration: +27
 Power points: 17
-Psychoactive powers: augury, 2 PE, blood biography, 3 PE, cognitive block, 3 PE, debilitating portent, 4 PE, divination, 4 PE, forbid action, 1 PE, DC 19, invisibility, 2 PE, mending, 0 PE, speak with dead, 3 PE
+Psychoactive powers: augury (2 PE), blood biography (3 PE), cognitive block (3 PE), debilitating portent (4 PE), divination (4 PE), forbid action (1 PE, DC 19), invisibility (2 PE), mending (0 PE), speak with dead (3 PE)
 :::
 
 ::: statblock

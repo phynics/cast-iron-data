@@ -81,7 +81,7 @@ Per day: 1/day: hydraulic push
 title = "Spell-Like Abilities"
 Caster level: 1
 Concentration: +4
-Per day: 6/day: dazing touch, icicle, 1d6+1 cold damage
+Per day: 6/day: dazing touch, icicle (1d6+1 cold damage)
 :::
 
 ::: statblock
@@ -115,7 +115,7 @@ Special qualities: water affinity
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or gang (3-5)
-Treasure: NPC gear (scale mail, trident); other treasure
+Treasure: NPC gear (scale mail, trident, other treasure)
 :::
 
 ### Special Abilities

@@ -74,7 +74,7 @@ title = "Psychic Magic"
 Caster level: 12
 Concentration: +14
 Power points: 10
-Psychoactive powers: burst of adrenaline, 1 PE, condensed ether, 4 PE, mindlink, 1 PE
+Psychoactive powers: burst of adrenaline (1 PE), condensed ether (4 PE), mindlink (1 PE)
 :::
 
 ### Statistics

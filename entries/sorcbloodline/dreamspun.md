@@ -19,7 +19,7 @@ group = "sorcerer-bloodline"
 features = [
   { anchor = "bloodline-arcana" },
   { anchor = "lullaby", level = 1 },
-  { anchor = "combat-precognition" },
+  { anchor = "combat-precognition", level = 3 },
   { anchor = "dreamshaper", level = 9 },
   { anchor = "eye-of-somnus", level = 15 },
   { anchor = "solipsism", level = 20 },

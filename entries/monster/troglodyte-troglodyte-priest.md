@@ -73,7 +73,7 @@ Spec Att: channel negative energy (4/day, DC 14, 2d6), fury of the Abyss (+1, 5/
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +5
-Per day: 5/day: strength surge, +1
+Per day: 5/day: strength surge (+1)
 :::
 
 ::: statblock

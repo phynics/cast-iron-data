@@ -70,7 +70,7 @@ title = "Psychic Magic"
 Caster level: 9
 Concentration: +14
 Power points: 12
-Psychoactive powers: anticipate thoughts, 2 PE, DC 17, call spirit, 5 PE, DC 20, command, 1 PE, DC 16, disguise self, 1 PE, DC 16, hypnotism, 1 PE, DC 16, instigate psychic duel, 2 PE, DC 17, suggestion, 2 PE, DC 17, synesthesia, 3 PE, DC 18
+Psychoactive powers: anticipate thoughts (2 PE, DC 17), call spirit (5 PE, DC 20), command (1 PE, DC 16), disguise self (1 PE, DC 16), hypnotism (1 PE, DC 16), instigate psychic duel (2 PE, DC 17), suggestion (2 PE, DC 17), synesthesia (3 PE, DC 18)
 :::
 
 ### Statistics
@@ -92,7 +92,7 @@ Special qualities: spiritspeaker
 ::: statblock
 Environment: any land (usually jungles or underground)
 Organization: solitary, pair, vision cult (1-3 plus 3-5 [allips](ref/monster/allip)), or conclave (3-6 plus 4-10 [degenerate](ref/template/degenerate) [serpentfolk](ref/monster/serpentfolk))
-Treasure: NPC gear (mwk dagger); other treasure
+Treasure: NPC gear (mwk dagger, other treasure)
 :::
 
 ### Special Abilities

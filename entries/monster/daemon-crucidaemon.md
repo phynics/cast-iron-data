@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 16
 Concentration: +25
 Constant: air walk, deathwatch, detect good, true seeing
-At will: fear (DC 23), greater teleport, self plus 50 lbs. of objects only, invisibility
+At will: fear (DC 23), greater teleport (self plus 50 lbs. of objects only), invisibility
 Per day: 3/day: greater glyph of warding (DC 25), hold monster (DC 24)\
 1/day: insanity (DC 26), summon (level 4, 2 [piscodaemons](ref/monster/daemon-piscodaemon) 50%), symbol of pain (DC 24)
 :::

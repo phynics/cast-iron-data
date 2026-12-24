@@ -73,7 +73,7 @@ title = "Psychic Magic"
 Caster level: 5
 Concentration: +5
 Power points: 8
-Psychoactive powers: burst of adrenaline, 1 PE, burst of insight, 1 PE, ego whip I, 3 PE, DC 13, levitate, 2 PE, paranoia, 2 PE, DC 12
+Psychoactive powers: burst of adrenaline (1 PE), burst of insight (1 PE), ego whip I (3 PE, DC 13), levitate (2 PE), paranoia (2 PE, DC 12)
 :::
 
 ### Statistics

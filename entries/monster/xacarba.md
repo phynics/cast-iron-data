@@ -79,7 +79,7 @@ title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +25
 Constant: arcane sight, detect good, true seeing
-At will: detect thoughts (DC 19), greater teleport, self plus 50 lbs. of objects only, invisibility, suggestion (DC 20)
+At will: detect thoughts (DC 19), greater teleport (self plus 50 lbs. of objects only), invisibility, suggestion (DC 20)
 Per day: 3/day: charm monster (DC 21), mass suggestion (DC 23), scrying (DC 21), symbol of pain (DC 22), touch of idiocy, vision\
 1/day: summon (level 5, 1 hezrou or 1d4 succubi, 50%)
 :::

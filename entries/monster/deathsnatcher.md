@@ -83,7 +83,7 @@ Ability scores: Str 23, Dex 21, Con 32, Int 16, Wis 21, Cha 24
 Base attack bonus: +19
 Combat maneuver bonus: +25
 Combat maneuver defense: 46
-Feats: Combat Reflexes, Dodge, Flyby Attack, Great Fortitude, Improved Critical (claw), Improved Initiative, Iron Will, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (death knell)
+Feats: Combat Reflexes, Dodge, Flyby Attack, Great Fortitude, Improved Critical (claw), Improved Initiative, Iron Will, Mobility, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (death knell)
 Skills: Fly +27, Intimidate +29, Knowledge (planes, religion) +22, Perception +27, Stealth +27, Survival +27
 Languages: Abyssal, Common
 :::

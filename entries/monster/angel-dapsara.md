@@ -74,7 +74,7 @@ Caster level: 5
 Concentration: +7
 At will: summon instrument
 Per day: 3/day: calm emotions, lesser confusion (DC 13), remove fear, saving finale\
-1/day: eagle's splendor, gallant inspiration, ghostbane dirge (DC 14), invisibility, self only
+1/day: eagle's splendor, gallant inspiration, ghostbane dirge (DC 14), invisibility (self only)
 :::
 
 ### Statistics

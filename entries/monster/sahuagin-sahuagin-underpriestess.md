@@ -73,7 +73,7 @@ Spec Att: [blood frenzy](ref/monster/sahuagin), channel negative energy (3/day, 
 title = "Spell-Like Abilities"
 Caster level: 4
 Concentration: +8
-Per day: 7/day: icicle, 1d6+2 cold
+Per day: 7/day: icicle (1d6+2 cold)
 :::
 
 ::: statblock

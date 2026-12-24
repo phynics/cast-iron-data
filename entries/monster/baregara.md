@@ -78,7 +78,7 @@ title = "Spell-Like Abilities"
 Caster level: 16
 Concentration: +19
 Constant: see invisibility
-At will: dispel magic, teleport, self plus 50 lbs. of objects only
+At will: dispel magic, teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: quickened hold person (DC 16)\
 1/day: summon (level 4, 1d4 [dire apes](ref/monster/ape-dire-ape-gigantopithecus) 50% or 1d2 [girallons](ref/monster/girallon) 35%), unholy blight (DC 17)
 :::
@@ -90,7 +90,7 @@ Ability scores: Str 26, Dex 19, Con 20, Int 15, Wis 16, Cha 17
 Base attack bonus: +16
 Combat maneuver bonus: +25 (+29 grapple)
 Combat maneuver defense: 39
-Feats: Critical Focus, Improved Initiative, Intimidating Prowess, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (hold person), Step Up, Throw Anything
+Feats: Critical Focus, Improved Initiative, Intimidating Prowess, Iron Will, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (hold person), Step Up, Throw Anything
 Skills: Acrobatics +15, Bluff +14, Climb +27, Diplomacy +11, Intimidate +30, Knowledge (nature) +10, Knowledge (planes) +13, Perception +22, Sense Motive +14, Stealth +19, Survival +19, Swim +16
 Languages: Abyssal, Celestial, Common, Draconic; [telepathy](ref/umr/telepathy) 100 ft.
 :::

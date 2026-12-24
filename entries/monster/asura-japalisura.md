@@ -161,7 +161,7 @@ lies and pandering to biases to confirm their clients' worst fears and prejudice
 
 **Family:** [Asura](ref/family/asura)
 
-### Habitat
+### Habitat & Society
 
 Like most asuras, japalisuras favor temples and churches as their lairs. The more a location is
 associated with prophecy, the better. As a result, japalisuras often settle in and around druids'

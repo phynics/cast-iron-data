@@ -156,7 +156,7 @@ in the ruins of Scarwall) manifests at a much later date in an area where revelr
 commingled, triggered into being long after those who died by a singularly potent pulse of
 necromantic energy or the vengeful thrashings of a bitter and angry god.
 
-### Habitat
+### Habitat & Society
 
 A danse macabre is a solitary creature that seeks nothing other than to call others to join its
 eternal celebration of the inevitable. It manifests only in locations tainted by untimely deaths -

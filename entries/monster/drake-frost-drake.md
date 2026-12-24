@@ -62,7 +62,7 @@ Weaknesses: vulnerability to fire
 ### Offense
 
 ::: statblock
-Speed: 20 ft., burrow 20 ft., fly 60 ft. (average), burrow (snow only)
+Speed: 20 ft., burrow 20 ft. (snow only), fly 60 ft. (average)
 Melee: bite +13 (2d6+6 plus 1d6 cold), tail slap +8 (1d8+3)
 Reach: 10
 Space: 10

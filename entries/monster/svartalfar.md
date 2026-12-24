@@ -95,7 +95,7 @@ Languages: Aklo, Common, Elven, Sylvan
 ::: statblock
 Environment: any ([Shadow Plane](ref/rule/shadow-plane))
 Organization: solitary, pair, cabal (3-12), or clan (10-30)
-Treasure: NPC gear (+1 longsword); other treasure
+Treasure: NPC gear (+1 longsword, other treasure)
 :::
 
 ### Special Abilities

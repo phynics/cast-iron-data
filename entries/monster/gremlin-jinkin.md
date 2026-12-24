@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 1
 Concentration: +3
 At will: prestidigitation
-Per hour: dimension door, self plus 5 lbs. only
+Per hour: dimension door (self plus 5 lbs. only)
 :::
 
 ### Statistics
@@ -94,7 +94,7 @@ Languages: Undercommon
 ::: statblock
 Environment: any underground or urban
 Organization: solitary, pair, mob (3-12), or infestation (13-20 with 1-3 sorcerers of 1st-3rd level, 1 rogue leader of 2nd-4th level, 2-8 trained [stirges](ref/monster/stirge), 2-5 trained [darkmantles](ref/monster/darkmantle), and 1-2 trained [dire bats](ref/monster/bat-dire-bat))
-Treasure: Standard (short sword); other treasure
+Treasure: Standard (short sword, other treasure)
 :::
 
 ### Special Abilities

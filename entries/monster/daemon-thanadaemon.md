@@ -72,7 +72,7 @@ title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +19
 Constant: air walk, true seeing
-At will: greater teleport, self plus skiff and passengers only, plane shift, self plus skiff and passengers only, Astral, Ethereal, and evil-aligned planes only
+At will: greater teleport (self plus skiff and passengers only), plane shift (self plus skiff and passengers only, Astral, Ethereal, and evil-aligned planes only)
 Per day: 3/day: animate dead, desecrate, enervation\
 1/day: summon (level 4, 1d4 [hydrodaemons](ref/monster/daemon-hydrodaemon) 80% or 1 thanadaemon 35%)
 :::
@@ -94,7 +94,7 @@ Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 ::: statblock
 Environment: any ([Abaddon](ref/rule/abaddon))
 Organization: solitary, pair, or council (3-11)
-Treasure: Standard (+2 quarterstaff); other treasure
+Treasure: Standard (+2 quarterstaff, other treasure)
 :::
 
 ### Special Abilities

@@ -92,7 +92,7 @@ Special qualities: [change shape](ref/umr/change-shape) (dolphin or Medium human
 ::: statblock
 Environment: warm rivers
 Organization: solitary
-Treasure: Standard (spear); other treasure
+Treasure: Standard (spear, other treasure)
 :::
 
 ### Special Abilities

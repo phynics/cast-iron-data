@@ -181,7 +181,7 @@ ash and bone fragments, they often go unnoticed among the smoldering wreckage of
 building. A pyrogeist senses when its mortal remains are disturbed and usually moves quickly to
 prevent anyone from disturbing them.
 
-### Habitat
+### Habitat & Society
 
 Pyrogeists most often form in heavily populated cities, where structure fires are more common and
 the anonymity of crowded streets allow arsonists and pyromaniacs to blend in as they do their wicked

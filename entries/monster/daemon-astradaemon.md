@@ -80,7 +80,7 @@ title = "Spell-Like Abilities"
 Caster level: 17
 Concentration: +24
 Constant: deathwatch, displacement, true seeing
-At will: enervation, fear (DC 21), greater teleport, self plus 50 lbs. of objects only, vampiric touch
+At will: enervation, fear (DC 21), greater teleport (self plus 50 lbs. of objects only), vampiric touch
 Per day: 3/day: locate creature, plane shift (DC 24)\
 1/day: energy drain (DC 24), finger of death (DC 24), summon (level 6, 1d3 [derghodaemons](ref/monster/daemon-derghodaemon) 50%)
 :::

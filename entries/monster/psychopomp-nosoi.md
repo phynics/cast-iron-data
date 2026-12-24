@@ -75,8 +75,8 @@ Spec Att: haunting melody
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +6
-At will: invisibility, self only
-Per day: 3/day: speak with dead, 6 questions; CL 12th\
+At will: invisibility (self only)
+Per day: 3/day: speak with dead (6 questions, CL 12th)\
 1/day: hide from undead (DC 14), sound burst (DC 15)
 :::
 

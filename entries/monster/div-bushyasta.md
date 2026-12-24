@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +10
 Constant: detect good, detect magic, spider climb
-At will: dimension door, self plus 50 lbs. of objects only, touch of fatigue (DC 14)
+At will: dimension door (self plus 50 lbs. of objects only), touch of fatigue (DC 14)
 Per day: 3/day: deep slumber (DC 17), gust of wind (DC 16)\
 1/day: slow (DC 17), suggestion (DC 17), summon (level 4, 2 [aghashes](ref/monster/div-aghash) 50%)
 :::

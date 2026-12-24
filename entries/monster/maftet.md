@@ -94,7 +94,7 @@ Special qualities: runic tattoos
 ::: statblock
 Environment: temperate and warm deserts and mountains
 Organization: solitary, pair, or pride (6-10)
-Treasure: Standard (2 mwk scimitars); other treasure
+Treasure: Standard (2 mwk scimitars, other treasure)
 :::
 
 ### Special Abilities

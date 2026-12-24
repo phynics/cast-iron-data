@@ -86,7 +86,7 @@ Special qualities: camouflaged step, chameleon skin
 ::: statblock
 Environment: any land or underground
 Organization: solitary, pair, band (3-8), or tribe (9-16)
-Treasure: Standard (short sword, 2 daggers); other treasure
+Treasure: Standard (short sword, 2 daggers, other treasure)
 :::
 
 ### Special Abilities

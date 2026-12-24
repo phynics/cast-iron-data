@@ -3,16 +3,13 @@ id = "ref/spell/produce-flame"
 kind = "spell"
 title = "Produce Flame"
 aon = "SpellDisplay.aspx?ItemName=Produce%20Flame"
-source_ids = ["core-rulebook", "heroes-of-the-darklands"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "produce_flame", path = "json/spells15.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "326"
-[[sources]]
-publication = "heroes-of-the-darklands"
-page = "15"
 
 [fields]
 kind = "spell"

@@ -152,7 +152,7 @@ can regenerate in a matter of weeks. Heartrot trees attack and destroy any livin
 wander into their demesnes, though they prefer to lurk in the heart of a blight and wait to destroy
 wandering creatures the blight hasn't yet warped.
 
-### Habitat
+### Habitat & Society
 
 Although heartrot trees typically originate in the center of a blight, they are restless, wandering
 brutes. Therefore, they can eventually be found nearly anywhere in a blighted area, from the fringes

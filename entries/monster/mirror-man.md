@@ -94,7 +94,7 @@ Special qualities: alert master, mirror sight, scrying focus, soul mirror
 ::: statblock
 Environment: any land
 Organization: solitary, pair, or cell (3-7)
-Treasure: Standard (+1 longsword, 4 daggers); other treasure
+Treasure: Standard (+1 longsword, 4 daggers, other treasure)
 :::
 
 ### Special Abilities
@@ -162,7 +162,7 @@ tradition prevents an outlander from learning the spell. A mirror man can't atte
 unwanted connection, and its only recourse when used as an ambulatory sensor for someone
 unauthorized is to cover its face and send a warning to the witch who governs it.
 
-### Habitat
+### Habitat & Society
 
 For centuries, the Iron Guard observed and recorded events in Whitethrone; its members nominally
 served the Jadwiga but their true allegiance was to Baba Yaga - a fact that did not go unnoticed by

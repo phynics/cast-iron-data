@@ -74,7 +74,7 @@ Concentration: +16
 Constant: spider climb
 At will: ventriloquism (DC 15), invisibility
 Per day: 3/day: major image (DC 17)\
-1/day: fly, self only, mirage arcana (DC 19)
+1/day: fly (self only), mirage arcana (DC 19)
 Per week: maze
 :::
 

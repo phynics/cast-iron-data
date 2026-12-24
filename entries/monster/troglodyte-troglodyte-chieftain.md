@@ -77,9 +77,9 @@ Spec Att: fire bolt (1d6+3 fire, 6/day), rage (7 rounds/day), rage powers ([mome
 title = "Prepared Spells"
 Caster level: 6
 Concentration: +9
-3rd-level spells: fireball^D^ (DC 16), greater magic fang, 2, swarm of fangs (DC 16)
-2nd-level spells: barkskin, bull's strength, 2, produce flame^D^, stone call
-1st-level spells: burning hands^D^ (DC 14), cure light wounds, 2, longstrider, pass without trace
+3rd-level spells: fireball^D^ (DC 16), greater magic fang (2), swarm of fangs (DC 16)
+2nd-level spells: barkskin, bull's strength (2), produce flame^D^, stone call
+1st-level spells: burning hands^D^ (DC 14), cure light wounds (2), longstrider, pass without trace
 Cantrips: create water, detect magic, know direction, mending
 Domain: [Fire](ref/domain/fire)
 :::

@@ -75,8 +75,8 @@ title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +14
 Constant: pass without trace, speak with animals
-At will: atavism (DC 19), dominate animal (DC 18), transport via plants, self plus 50 lbs. of objects only
-Per day: 3/day: air walk, snare, spike stones (DC 19), summon nature's ally VII, animals only\
+At will: atavism (DC 19), dominate animal (DC 18), transport via plants (self plus 50 lbs. of objects only)
+Per day: 3/day: air walk, snare, spike stones (DC 19), summon nature's ally VII (animals only)\
 1/day: summon (level 3, 1 [baykok](ref/monster/baykok) 35%)
 :::
 

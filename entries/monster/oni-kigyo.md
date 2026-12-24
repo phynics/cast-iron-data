@@ -72,9 +72,9 @@ Spec Att: grasping eddy
 title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +10
-At will: invisibility, self only
+At will: invisibility (self only)
 Per day: 3/day: charm person (DC 13), enthrall (DC 14), hydraulic push\
-1/day: freedom of movement, self only
+1/day: freedom of movement (self only)
 :::
 
 ### Statistics
@@ -165,7 +165,7 @@ status while victims across both distance and time suffer the same sadistic fate
 
 **Family:** [Oni](ref/family/oni)
 
-### Habitat
+### Habitat & Society
 
 Kigyos rarely congregate with others of their kind, preferring instead solitary lives in the forms
 of aquatic elves, gillman, locathahs, merfolk, or other aquatic or shore-dwelling humanoids. In

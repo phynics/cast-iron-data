@@ -74,7 +74,7 @@ Caster level: 3
 Concentration: +3
 Constant: detect evil, know direction
 Per day: 1/day: aid, daylight
-Per week: commune, six questions; CL 12th
+Per week: commune (six questions, CL 12th)
 :::
 
 ### Statistics

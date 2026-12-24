@@ -157,7 +157,7 @@ alchemical reagents that help power its magical abilities as well as its consump
 of these botanical factories, furcifers can digest practically anything they can swallow, from rocks
 and debris to armor worn by their prey.
 
-### Habitat
+### Habitat & Society
 
 Furcifers flourish in warm and temperate forests, as their cold-blooded nature and hothouse flower
 elements make them vulnerable to the cold. The resilient creatures could survive in desert and

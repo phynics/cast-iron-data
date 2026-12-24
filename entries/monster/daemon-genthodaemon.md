@@ -181,7 +181,7 @@ bleak mortal lives and can focus all their hate inward.
 
 **Family:** [Daemon](ref/family/daemon)
 
-### Habitat
+### Habitat & Society
 
 Genthodaemons patrol the fortresses, cities, ruins, and wastelands of Abaddon looking for invaders,
 hostile non-daemons, and gangs of the hunted. Because they usually travel in groups, they are rarely

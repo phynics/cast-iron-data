@@ -78,7 +78,7 @@ Concentration: +30
 Constant: air walk, see invisibility, tongues
 At will: bestow curse (DC 24), control weather, dimension door, discern location, ice storm, sleet storm
 Per day: 3/day: animate objects, baleful polymorph (DC 25), phantasmal killer (DC 24)\
-1/day: polymorph any object (DC 28), sympathy (DC 28), weird (DC 29), wish, to other creatures only
+1/day: polymorph any object (DC 28), sympathy (DC 28), weird (DC 29), wish (to other creatures only)
 :::
 
 ### Statistics

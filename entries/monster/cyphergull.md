@@ -152,7 +152,7 @@ especially when it comes to finding food. For example, they sometimes use earthw
 catch fish or set simple deadfall traps. When cyphergulls steal from humanoids, they often work in
 pairs; one of the birds creates a diversion while the other snatches the prize.
 
-### Habitat
+### Habitat & Society
 
 Versatile feeders, cyphergulls prefer coastal areas and islands, where they can hunt on land, on
 water, and in the air. The largest cyphergull populations exist in and around Riddleport,

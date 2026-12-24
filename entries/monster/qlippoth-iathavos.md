@@ -88,7 +88,7 @@ Ability scores: Str 40, Dex 8, Con 31, Int 29, Wis 30, Cha 27
 Base attack bonus: +24
 Combat maneuver bonus: +47 (+51 grapple)
 Combat maneuver defense: 62 (can't be tripped)
-Feats: Awesome Blow, Critical Focus, Greater Vital Strike, Improved Bull Rush, Improved Critical (claw), Improved Vital Strike, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (heal), Spell Penetration, Staggering Critical, Vital Strike
+Feats: Awesome Blow, Critical Focus, Greater Vital Strike, Improved Bull Rush, Improved Critical (claw), Improved Vital Strike, Lightning Reflexes, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (heal), Spell Penetration, Staggering Critical, Vital Strike
 Skills: Bluff +35, Escape Artist +23, Fly +26, Intimidate +35, Knowledge (arcana) +36, Knowledge (dungeoneering) +33, Knowledge (geography) +33, Knowledge (history) +33, Knowledge (planes) +36, Knowledge (religion) +33, Perception +37, Sense Motive +37, Spellcraft +36, Stealth +10, Use Magic Device +35
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 300 ft.
 :::

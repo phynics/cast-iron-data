@@ -174,7 +174,7 @@ alchemists believe that mixing typhilipede venom with the blood of good-aligned 
 the poison much more debilitating - though the exact process by which this is possible remains
 elusive.
 
-### Habitat
+### Habitat & Society
 
 Beyond Erebus, typhilipedes are occasionally found in the Darklands realms of Orv and Sekamina, but
 they rarely venture closer to the surface than that. Given their ability to gain nourishment from

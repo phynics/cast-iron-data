@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +30
 Constant: true seeing, speak with animals, speak with plants, stone tell
-At will: detect thoughts (DC 22), greater teleport, self only, only within the boundaries of its ward, stone shape, wood shape
+At will: detect thoughts (DC 22), greater teleport (self only, only within the boundaries of its ward), stone shape, wood shape
 Per day: 3/day: control plants (DC 28), earthquake (DC 28), heal, repel metal or stone, summon nature's ally IX\
 1/day: true resurrection
 :::

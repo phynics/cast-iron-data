@@ -97,8 +97,6 @@ one discipline a number of times per day equal to the total number of discipline
 so at 3rd level he can use his discipline once per day. At 6th level, he can use both disciplines
 twice per day each. At 9th level, he can use all three of his disciplines three times per day.
 
-See here for a full list of Hellknight Disciplines.
-
 **Force of Will (Ex):** At 3rd level, a Hellknight gains a +2 bonus on Will saves against spells
 with any one of the following subschools or descriptors: [charm](ref/spelldef/charm),
 [compulsion](ref/spelldef/compulsion), [glamer](ref/spelldef/glamer), [fear](ref/spelldef/fear),

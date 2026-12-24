@@ -156,7 +156,7 @@ somehow transported away from a wooded environment, it completely disintegrates 
 howl. A waldgeist's connection to the forest grants the spirit a measure of power over its
 surroundings, including the ability to possess trees and bring to them a measure of life.
 
-### Habitat
+### Habitat & Society
 
 Because of the highly specific circumstances required for their formation, waldgeists are rare and
 found only in large, old-growth forests, where the trees grow tall enough to block out the sun. Even

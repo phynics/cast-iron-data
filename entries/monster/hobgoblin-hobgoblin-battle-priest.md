@@ -72,7 +72,7 @@ Spec Att: channel negative energy (6/day, DC 19, 5d6), staff of order (4 rounds,
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +12
-Per day: 6/day: battle rage, +4, touch of law
+Per day: 6/day: battle rage (+4), touch of law
 :::
 
 ::: statblock
@@ -83,7 +83,7 @@ Concentration: +12
 4th-level spells: blessing of fervor, cure critical wounds, divine power^D^
 3rd-level spells: blindness/deafness (DC 16), cure serious wounds, dispel magic, magic circle against chaos^D^, prayer
 2nd-level spells: aid, bear's endurance, death knell (DC 15), lesser restoration, sound burst (DC 15), spiritual weapon^D^
-1st-level spells: bless, entropic shield, magic weapon^D^, remove fear, 2, shield of faith
+1st-level spells: bless, entropic shield, magic weapon^D^, remove fear (2), shield of faith
 Cantrips: bleed (DC 13), detect magic, guidance, stabilize
 Domains: Law, [War](ref/domain/war)
 :::

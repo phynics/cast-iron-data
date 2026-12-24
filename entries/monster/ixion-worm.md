@@ -167,7 +167,7 @@ lord of betrayal himself. The duergar venerate the ixion worms in these stories 
 they'll one day return to the Darklands bearing new infernal secrets of binding souls to stone and
 metal.
 
-### Habitat
+### Habitat & Society
 
 Crafted from the souls of those who betray their relatives, ixion worms are all built from a
 singular namesake template - the ancient cyclops mesmerist Ixion, who psychically cowed a tribe of

@@ -70,11 +70,11 @@ Spec Att: vortex (1/10 minutes, 10-50 ft. tall, 1d8+4 damage, DC 22), water mast
 title = "Spell-Like Abilities"
 Caster level: 12
 Constant: detect evil, detect good, detect magic, water walk
-At will: create water, invisibility, plane shift, willing targets to elemental planes, Astral Plane, or Material Plane only, purify food and drink, liquids only, quench
+At will: create water, invisibility, plane shift (willing targets to elemental planes, Astral Plane, or Material Plane only), purify food and drink (liquids only), quench
 Per day: 5/day: control water, gaseous form, obscuring mist, water breathing\
 3/day: see invisibility\
 1/day: persistent image (DC 18)
-Per year: !grant 1 [wish](ref/spell/wish) (to non-genies only)
+Per year: grant 1 [wish](ref/spell/wish) (to non-genies only)
 :::
 
 ### Statistics

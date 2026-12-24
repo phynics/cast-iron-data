@@ -3,16 +3,13 @@ id = "ref/spell/harrowing"
 kind = "spell"
 title = "Harrowing"
 aon = "SpellDisplay.aspx?ItemName=Harrowing"
-source_ids = ["inner-sea-world-guide", "the-harrow-handbook"]
+source_ids = ["inner-sea-world-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "harrowing", path = "json/spells5.json" },
 ]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "295"
-[[sources]]
-publication = "the-harrow-handbook"
-page = "9"
 
 [fields]
 kind = "spell"

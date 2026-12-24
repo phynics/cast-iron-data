@@ -143,7 +143,7 @@ mind for the most part, and they wear their strange outfits with a misguided sen
 Onyvolans are particularly fond of hats, and gangs of the creatures are more often than not found
 wearing an eclectic set of headwear.
 
-### Habitat
+### Habitat & Society
 
 Onyvolans are nearly always found in cities, most often lairing in back alleys and sewers. The
 creatures establish bases that they consider permanent homes, which they use mainly for storing

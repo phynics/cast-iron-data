@@ -98,7 +98,7 @@ Languages: Common, Giant, Terran
 ::: statblock
 Environment: any mountains
 Organization: solitary or pair
-Treasure: Standard (+2 leather armor, +1 dagger, +2 warhammer); other treasure
+Treasure: Standard (+2 leather armor, +1 dagger, +2 warhammer, other treasure)
 :::
 
 ### Special Abilities

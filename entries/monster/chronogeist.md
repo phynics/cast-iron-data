@@ -172,7 +172,7 @@ state of emotion and denial; they don't understand that a snag in time has preve
 journeys, but are enraged that they're stuck on the Material Plane or elsewhere, so they continue to
 unleash the temporal dangers within them in fruitless attempts to understand their own natures.
 
-### Habitat
+### Habitat & Society
 
 Chronogeists have no sense of companionship or interpersonal relations. They barely recognize that
 they're no longer their former mortal selves, and in death have become near-mindless evil creatures.

@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +14
 Constant: arcane sight, detect law, tongues
-At will: dispel magic (DC 17), greater teleport, self plus 50 lbs. of objects only, major creation, telekinesis (DC 19)
+At will: dispel magic (DC 17), greater teleport (self plus 50 lbs. of objects only), major creation, telekinesis (DC 19)
 Per day: 3/day: chaos hammer (DC 18)\
 1/day: break enchantment, plane shift (DC 21)
 :::

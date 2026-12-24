@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +10
 Constant: blur
-At will: dimension door, self plus 50 lbs. of objects only
+At will: dimension door (self plus 50 lbs. of objects only)
 Per day: 1/day: unstable summoning
 :::
 

@@ -74,7 +74,7 @@ Spec Att: momentum, must come down (DC 22)
 title = "Spell-Like Abilities"
 Caster level: 14
 Concentration: +16
-At will: greater teleport, self plus 50 pounds only
+At will: greater teleport (self plus 50 pounds only)
 Per day: 3/day: quickened gust of wind (DC 15), reverse gravity\
 1/day: fickle winds, summon (level 7, 1d3 [suspiridaemons](ref/monster/daemon-suspiridaemon) 80%)
 :::
@@ -86,7 +86,7 @@ Ability scores: Str 18, Dex 31, Con 21, Int 13, Wis 18, Cha 16
 Base attack bonus: +19
 Combat maneuver bonus: +29 (+31 bull rush or trip, +33 grapple)
 Combat maneuver defense: 43 (45 vs. bull rush, can't be tripped)
-Feats: Acrobatic, Agile Maneuvers, Combat Expertise, Dodge, Improved Bull Rush, Improved Critical (slam), Improved Trip, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (gust of wind)
+Feats: Acrobatic, Agile Maneuvers, Combat Expertise, Dodge, Improved Bull Rush, Improved Critical (slam), Improved Trip, Mobility, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (gust of wind)
 Skills: Acrobatics +32, Bluff +21, Escape Artist +28, Fly +35, Knowledge (geography) +14, Knowledge (local) +14, Knowledge (planes) +14, Perception +26, Sense Motive +26, Stealth +23 (see below)
 Languages: Abyssal, Common, Draconic; [telepathy](ref/umr/telepathy) 200 ft.
 Special qualities: constant motion
@@ -175,7 +175,7 @@ fall to his or her death as part of the calling ritual.
 
 **Family:** [Daemon](ref/family/daemon)
 
-### Habitat
+### Habitat & Society
 
 While most daemons have at least a modicum of subtlety and manipulative savvy, the average
 lapsudaemon falls far short of the mark in that regard, and so lapsudaemons are primarily employed

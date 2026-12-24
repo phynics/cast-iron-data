@@ -88,7 +88,7 @@ Special qualities: rider bond
 ::: statblock
 Environment: any mountains
 Organization: solitary, pair, patrol (3-6), or wing (7-14)
-Treasure: Standard (mwk glaive); other treasure
+Treasure: Standard (mwk glaive, other treasure)
 :::
 
 ### Special Abilities

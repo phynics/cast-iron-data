@@ -153,7 +153,7 @@ effective weapon.
 
 **Family:** [Golem](ref/family/golem)
 
-### Habitat
+### Habitat & Society
 
 Magnetite golems have existed on Golarion for many millennia. Explorers delving into Thassilonian
 ruins occasionally come across these hulking guardians. In Edasseril, the Thassilonian nation tied

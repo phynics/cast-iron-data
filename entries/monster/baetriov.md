@@ -98,7 +98,7 @@ Bonus feat.
 ::: statblock
 Environment: any urban
 Organization: solitary or cabal (2-6)
-Treasure: Double (padded, dagger); other treasure
+Treasure: Double (padded armor, dagger, other treasure)
 :::
 
 ### Special Abilities

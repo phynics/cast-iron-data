@@ -74,7 +74,7 @@ Spec Att: amnesia, deadly pincers
 title = "Spell-Like Abilities"
 Caster level: 19
 Concentration: +27
-At will: astral projection, self only, detect thoughts (DC 18), hold monster (DC 21), modify memory (DC 21)
+At will: astral projection (self only), detect thoughts (DC 18), hold monster (DC 21), modify memory (DC 21)
 :::
 
 ::: statblock
@@ -82,7 +82,7 @@ title = "Psychic Magic"
 Caster level: 19
 Concentration: +27
 Power points: 22
-Psychoactive powers: hypercognition, 2 PE, intellect fortress III, 6 PE, major mind swap, 9 PE, DC 29, mental barrier V, 6 PE, mind probe, 4 PE, DC 24, remote viewing, 5 PE, thought shield V, 6 PE
+Psychoactive powers: hypercognition (2 PE), intellect fortress III (6 PE), major mind swap (9 PE, DC 29), mental barrier V (6 PE), mind probe (4 PE, DC 24), remote viewing (5 PE), thought shield V (6 PE)
 :::
 
 ### Statistics

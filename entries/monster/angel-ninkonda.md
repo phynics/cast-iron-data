@@ -80,7 +80,7 @@ Caster level: 20
 Concentration: +25
 Constant: discern lies, true seeing
 Per day: 5/day: break enchantment, dimension door, freedom of movement\
-3/day: atonement, mark of justice, plane shift, self and willing targets only\
+3/day: atonement, mark of justice, plane shift (self and willing targets only)\
 1/day: discern location
 :::
 
@@ -168,7 +168,7 @@ onto the path leading a righteous life.
 
 **Family:** [Angel](ref/family/angel)
 
-### Habitat
+### Habitat & Society
 
 Ninkondas are few in number. Though they originate from the ranks of archons, only the most erudite
 scholars of Heaven can describe how ninkondas come into existence. Many archons begin as virtuous

@@ -73,8 +73,8 @@ Spec Att: channel positive energy (7/day, DC 16, 5d6), swarming
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +13
-At will: dimensional hop, 90 feet/day
-Per day: 7/day: resistant touch, +2
+At will: dimensional hop (90 feet/day)
+Per day: 7/day: resistant touch (+2)
 :::
 
 ::: statblock

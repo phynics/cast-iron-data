@@ -122,7 +122,7 @@ though on a much smaller scale. These scholars believe skvaders might have been 
 to combine two creatures into one, undertaken by the same lunatic wizard who supposedly created the
 owlbear.
 
-### Habitat
+### Habitat & Society
 
 To protect themselves and secure a safe birthing environment, skvaders often dig small burrows. A
 large enough skvader population frightens off other small herbivores, which leave their burrows

@@ -71,7 +71,7 @@ title = "Psychic Magic"
 Caster level: 4
 Concentration: +8
 Power points: 5
-Psychoactive powers: babble, 2 PE, DC 16, blur, 2 PE, deja vu, 1 PE, DC 15, hideous laughter, 1 PE, DC 15, hold person, 2 PE, DC 16, hypnotism, 1 PE, DC 15, id insinuation I, 2 PE, DC 16, paranoia, 1 PE, DC 15
+Psychoactive powers: babble (2 PE, DC 16), blur (2 PE), deja vu (1 PE, DC 15), hideous laughter (1 PE, DC 15), hold person (2 PE, DC 16), hypnotism (1 PE, DC 15), id insinuation I (2 PE, DC 16), paranoia (1 PE, DC 15)
 :::
 
 ### Statistics

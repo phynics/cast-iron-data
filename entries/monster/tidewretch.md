@@ -69,7 +69,7 @@ Melee: 2 claws +10 (1d6+3 plus parasites)
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +13
-At will: entangle (DC 16), tree shape, dead tree only, wood shape (DC 16)
+At will: entangle (DC 16), tree shape (dead tree only), wood shape (DC 16)
 Per day: 3/day: aqueous orb (DC 17), crushing despair (DC 17), enervation\
 1/day: blight (DC 18)
 :::
@@ -162,7 +162,7 @@ collecting treasures that they store in the crevasses of their driftwood trees. 
 of treasure often lead more hunters and adventurers to seek the riches that ancient tidewretches
 carry.
 
-### Habitat
+### Habitat & Society
 
 Tidewretches' constantly traveling, mobile homes make for many potential habitats. Usually, a
 tidewretch is either moving with a current or settled on a still body of water. Tidewretches most

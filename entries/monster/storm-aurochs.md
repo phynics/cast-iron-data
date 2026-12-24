@@ -145,7 +145,7 @@ of an adventuring party often depends on the temperament of the individual auroc
 circumstances of the meeting. Storm aurochs are canny enough to recognize weapons, however, and
 usually respond to the approach of armed individuals of any species with extreme aggression.
 
-### Habitat
+### Habitat & Society
 
 Storm aurochs are most commonly found in the possession of storm giants, where the animals spend
 their days grazing on the giants' expansive coastal estates. Storm giants keep aurochs for their

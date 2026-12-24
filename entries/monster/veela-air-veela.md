@@ -70,7 +70,7 @@ Spec Att: beckoning dance, elemental veil
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +14
-At will: gust of wind, resist energy, electricity only
+At will: gust of wind, resist energy (electricity only)
 Per day: 3/day: cure serious wounds, suggestion (DC 18)\
 1/day: ball lightning (DC 19), dispel magic
 :::

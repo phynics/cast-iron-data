@@ -77,7 +77,7 @@ title = "Spell-Like Abilities"
 Caster level: 14
 Concentration: +18
 Constant: detect good, detect magic, detect thoughts (DC 16)
-At will: contagion (DC 17), cure light wounds, diminish plants, inflict light wounds (DC 15), invisibility, self only, minor creation, poison (DC 17)
+At will: contagion (DC 17), cure light wounds, diminish plants, inflict light wounds (DC 15), invisibility (self only), minor creation, poison (DC 17)
 Per day: 3/day: bestow curse (DC 17), blindness/deafness (DC 16), empowered cone of cold (DC 19), crushing despair (DC 17), silence (DC 16)\
 1/day: control weather
 :::
@@ -89,7 +89,7 @@ Ability scores: Str 23, Dex 21, Con 22, Int 20, Wis 19, Cha 18
 Base attack bonus: +14
 Combat maneuver bonus: +20
 Combat maneuver defense: 35
-Feats: Alertness, Blind-Fight, Combat Casting, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (cone of cold), Great Fortitude, Persuasive, Toughness
+Feats: Alertness, Blind-Fight, Combat Casting, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (cone of cold), Great Fortitude, Persuasive, Toughness
 Skills: Bluff +14, Craft (leather) +16, Diplomacy +18, Heal +12, Intimidate +21, Knowledge (arcana) +11, Knowledge (history) +19, Knowledge (local) +11, Knowledge (nature) +11, Perception +21, Sense Motive +18, Sleight of Hand +12, Spellcraft +16, Stealth +18
 Languages: Aklo, Common, Draconic, Giant, Goblin, Sylvan (can't speak)
 Special qualities: blind and mute, [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self))

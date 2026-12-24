@@ -137,7 +137,7 @@ fierce, they must hunt and feed upon fresh corpses. This magical energy sustains
 mother's milk would a terrestrial mammal, and without it, the spawn weakens and is abandoned,
 trampled, or devoured by the adult males.
 
-### Habitat
+### Habitat & Society
 
 Once native to Avernus alone, the razorbacks have expanded their territories to the other layers of
 Hell, though not as deep as Nessus, due in part to Asmodeus's strategic use of Nessian warhounds to

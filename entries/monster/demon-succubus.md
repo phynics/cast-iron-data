@@ -71,7 +71,7 @@ Spec Att: energy drain, profane gift
 title = "Spell-Like Abilities"
 Caster level: 12
 Constant: detect good, tongues
-At will: charm monster (DC 22), detect thoughts (DC 20), ethereal jaunt, self plus 50 lbs. of objects only, suggestion (DC 21), greater teleport, self plus 50 lbs. of objects only, vampiric touch
+At will: charm monster (DC 22), detect thoughts (DC 20), ethereal jaunt (self plus 50 lbs. of objects only), suggestion (DC 21), greater teleport (self plus 50 lbs. of objects only), vampiric touch
 Per day: 1/day: dominate person (DC 23), summon (level 3, 1 babau 50%)
 :::
 

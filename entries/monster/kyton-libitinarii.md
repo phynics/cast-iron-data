@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +16
 Constant: air walk
-At will: plane shift, from Material Plane to Shadow Plane only, self only
+At will: plane shift (from Material Plane to Shadow Plane only, self only)
 Per day: 3/day: cone of cold (DC 18), dimension door, ice storm\
 1/day: polar ray
 :::
@@ -178,7 +178,7 @@ to torment, freeze, and preserve their enemies as fantastic trophies to their ow
 
 **Family:** [Kyton](ref/family/kyton)
 
-### Habitat
+### Habitat & Society
 
 Libitinariis are relatively solitary, but regardless of where they operate, they are ritual-minded
 creatures. Most enjoy tormenting victims to the brink of death with their razor-sharp icicles

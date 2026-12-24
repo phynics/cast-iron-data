@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +18
 Constant: detect law
-At will: greater dispel magic, greater teleport, self plus 50 lbs. of objects only
+At will: greater dispel magic, greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: chaos hammer (DC 19)\
 1/day: dispel law (DC 20), dismissal (DC 20), summon (level 5, 2 imenteshes 75%)
 :::

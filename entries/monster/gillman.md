@@ -85,7 +85,7 @@ Special qualities: [amphibious](ref/umr/amphibious)
 ::: statblock
 Environment: temperate ocean
 Organization: solitary, patrol (2-6), band (6-10 plus 1 lieutenant of 3rd level), company (11-60 plus 3 lieutenants of 3rd level, 2 commands of 5th level, 1 commodore of 7th level, and 3-12 squids)
-Treasure: NPC gear (trident, light crossbow with 10 bolts); other treasure
+Treasure: NPC gear (trident, light crossbow with 10 bolts, other treasure)
 :::
 
 ### Special Abilities

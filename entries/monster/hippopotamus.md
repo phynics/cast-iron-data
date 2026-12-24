@@ -119,7 +119,7 @@ tigers often garner more public attention from foreigners, residents of areas fr
 hippopotamuses know that the "water horses," as they're sometimes known, are far more likely to kill
 and maim humans that cross their path. Fortunately, forewarned travelers can generally avoid bloats,
 as hippopotamuses mark the banks of their territories with dung, spinning their tails while
-defecating to create aromatic "water horses,"
+defecating to create aromatic "dung showers."
 
 Though hippopotamuses spend most of their lives in water, adults cannot swim and are not buoyant,
 instead propelling themselves by pushing off the bottom in great leaps. When submerged, they surface

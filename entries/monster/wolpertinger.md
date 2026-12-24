@@ -103,7 +103,7 @@ Wolpertingers mate only once per year, in the spring. Kits stay with their packs
 fullgrown, but rarely remain with their birth-packs beyond a year, instead setting out to establish
 their own packs.
 
-### Habitat
+### Habitat & Society
 
 Though related to skvaders, wolpertingers are quite different beasts. Unlike their somewhat nomadic
 cousins, wolpertingers are aggressive and fiercely territorial. Packs stake out territories large

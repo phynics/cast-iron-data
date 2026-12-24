@@ -77,7 +77,7 @@ Caster level: 15
 Concentration: +18
 Constant: see invisibility, tongues
 At will: detect good, detect law
-Per day: 3/day: confusion (DC 17), mass hold person (DC 20), plane shift, silence (DC 15), teleport, self plus 50 lbs. of objects only\
+Per day: 3/day: confusion (DC 17), mass hold person (DC 20), plane shift, silence (DC 15), teleport (self plus 50 lbs. of objects only)\
 1/day: freedom of movement
 :::
 

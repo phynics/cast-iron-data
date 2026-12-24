@@ -55,7 +55,7 @@ Hit points: 731 (34d10+544); [regeneration](ref/umr/regeneration) 30 (deific or 
 Fort: +39
 Ref: +24
 Will: +35; +8 vs. mind-affecting effects
-Defensive abilities: fortification (50%), infernal resurrection, _[mind blank](ref/spell/mind-blank)_
+Defensive abilities: fortification (50%), [infernal resurrection](ref/umr/archdevil-traits), _[mind blank](ref/spell/mind-blank)_
 Dr: 20/epic, good, and silver
 Immune: ability damage, ability drain, charm, compulsion, death effects, energy drain, fire, petrification, poison
 Resist: acid 30, cold 30
@@ -93,7 +93,7 @@ Ability scores: Str 40, Dex 25, Con 42, Int 25, Wis 34, Cha 33
 Base attack bonus: +34
 Combat maneuver bonus: +51 (+53 bull rush)
 Combat maneuver defense: 87 (89 vs. bull rush)
-Feats: Combat Expertise, Craft Magic Arms and Armor, Critical Focus, Double Slice, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (fire storm), Improved Bull Rush, Improved Critical (battleaxe, longsword), Improved Initiative, Improved Lightning Reflexes, Improved Two-Weapon Fighting, Lightning Reflexes, Power Attack, Quicken Spell-Like Ability (blade barrier), Staggering Critical, Two-Weapon Fighting, Two-Weapon Rend
+Feats: Combat Expertise, Craft Magic Arms and Armor, Critical Focus, Double Slice, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (fire storm), Improved Bull Rush, Improved Critical (battleaxe, longsword), Improved Initiative, Improved Lightning Reflexes, Improved Two-Weapon Fighting, Lightning Reflexes, Power Attack, Quicken Spell-Like Ability (blade barrier), Staggering Critical, Two-Weapon Fighting, Two-Weapon Rend
 Skills: Bluff +48, Intimidate +48, Knowledge (arcana, history, religion) +41, Knowledge (nobility, planes) +44, Linguistics +44, Perception +49, Sense Motive +49, Spellcraft +44, Survival +46, Use Magic Device +45
 Languages: all (language mastery); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: call weaponry, infernal fortress

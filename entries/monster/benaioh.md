@@ -161,7 +161,7 @@ living creatures. As soon as a benaioh senses fresh meat, the worms begin jerkin
 sympathetic reaction, activating the clay figure and sending it lumbering off in the direction of
 the nearest living prey.
 
-### Habitat
+### Habitat & Society
 
 Being byproducts of a long-forgotten burial practice, benaiohs have no society. Few of these ancient
 worm-filled statues have managed to survive the transition into contemporary times, though they can

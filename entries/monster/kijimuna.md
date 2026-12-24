@@ -137,7 +137,7 @@ Region and elsewhere in Golarion, physiologically kijimuna are little different.
 any sort of device, concoction, or magical effect that only affects goblins affects these erratic
 tricksters as well.
 
-### Habitat
+### Habitat & Society
 
 Tribes of kijimunas maintain small lairs in seaside caves, amid groves of banyan trees, or in other
 secluded, enclosed areas near the shore. Their homes typically stink of rotten fish from catches

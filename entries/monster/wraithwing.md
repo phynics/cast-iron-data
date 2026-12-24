@@ -176,7 +176,7 @@ kill a human, they savagely strip the flesh from the body with their elongated c
 skeleton remains, they crack the bones open in their mouths and suck out the marrow, leaving their
 victim's remains scattered in a bloody mess.
 
-### Habitat
+### Habitat & Society
 
 Wraithwings exist exclusively within or near the province of Devil's Perch in Cheliax. Wraithwings
 aren't mindless, but their thoughts are consumed with taking revenge on the invaders who have

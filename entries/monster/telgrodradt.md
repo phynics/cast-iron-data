@@ -160,7 +160,7 @@ telgrodradts are steadfast in their determination to kill, animate, and feed. Th
 enemies in combat, explaining in precise detail what they plan to do with their corpses once they
 are killed.
 
-### Habitat
+### Habitat & Society
 
 Telgrodradts are typically solitary creatures, preferring to keep a herd of zombie thralls as an
 ever-present food source, but otherwise living alone in dark, remote corners. However, sometimes

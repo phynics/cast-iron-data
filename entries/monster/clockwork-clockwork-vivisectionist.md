@@ -160,7 +160,7 @@ Fortitude saving throws once per minute to escape the paralysis effect. A victim
 rescued once this process has begun may suffer from severe mental trauma even after her physical
 wounds have been healed.
 
-### Habitat
+### Habitat & Society
 
 Explorers of the deepest dungeons in Golarion report finding clockwork vivisectionists in isolated
 chambers surrounded by mutilated corpses that were the result of the vivisectionist's past

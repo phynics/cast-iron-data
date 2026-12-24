@@ -76,8 +76,8 @@ title = "Spell-Like Abilities"
 Caster level: 19
 Concentration: +25
 Constant: holy aura (DC 24)
-At will: flaming sphere (DC 18), heat metal (DC 18), meld into stone, self only, soften earth and stone, stone shape
-Per day: 5/day: cure serious wounds, flame strike (DC 21), move earth, spike stones (DC 20), stone tell, summon nature's ally V, earth and fire elementals only, wall of stone (DC 22)\
+At will: flaming sphere (DC 18), heat metal (DC 18), meld into stone (self only), soften earth and stone, stone shape
+Per day: 5/day: cure serious wounds, flame strike (DC 21), move earth, spike stones (DC 20), stone tell, summon nature's ally V (earth and fire elementals only), wall of stone (DC 22)\
 3/day: earthquake, fire storm (DC 23), heal, stoneskin, wall of fire
 :::
 

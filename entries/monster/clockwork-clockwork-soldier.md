@@ -88,7 +88,7 @@ Bonus feat.
 ::: statblock
 Environment: any
 Organization: solitary, pair, trio, troop (3-8), or company (9-12 plus 1-4 [clockwork servants](ref/monster/clockwork-clockwork-servant))
-Treasure: Standard (+1 halberd); other treasure
+Treasure: Standard (+1 halberd, other treasure)
 :::
 
 ### Special Abilities

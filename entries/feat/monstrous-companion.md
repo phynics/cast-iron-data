@@ -51,8 +51,31 @@ ability. If the class feature you use as a prerequisite for this feat does not g
 abilities (such as a cavalier's mount, which does not gain share spells), your monstrous mount also
 does not gain the ability. The magical beast does not gain any abilities not listed here.
 
-A standard list of possible cohorts can be found here, along with rules on how they advance in
-levels.
+In addition to the magical beasts listed in the Bestial Cohorts table, this feat can be used to gain
+an [ahuizotl](ref/monster/ahuizotl), [aranea](ref/monster/aranea),
+[blink dog](ref/monster/blink-dog), [dragon horse](ref/monster/dragon-horse),
+[dragonne](ref/monster/dragonne), [giant eagle](ref/monster/eagle-giant-eagle),
+[giant owl](ref/monster/owl-giant-owl), [giant vulture](ref/monster/vulture-giant-vulture),
+[griffon](ref/monster/griffon), [kirin](ref/monster/kirin), [leucrotta](ref/monster/leucrotta),
+[manticore](ref/monster/manticore), [pegasus](ref/monster/pegasus), [sea cat](ref/monster/sea-cat),
+[shedu](ref/monster/shedu), [sleipnir](ref/monster/sleipnir), [worg](ref/monster/worg), or
+[xanthos](ref/monster/xanthos). The rules for using each of these creatures as a monster cohort are
+presented in the appendices of their respective _Pathfinder RPG Bestiary_ volumes.
 
 **Special:** This feat counts as the [Leadership](ref/feat/leadership) feat for the purposes of
 prerequisites. A character cannot have both Leadership and Monstrous Companion.
+
+### Bestial Cohorts
+
+The following monster cohorts are appropriate choices for characters interested in having magical
+beasts as cohorts.
+
+|Monster|Effective Cohort Level|Source|
+| --- | --- | --- |
+|[Hippocampus](ref/monster/hippocampus)|5th|_Bestiary 2_ 155|
+|[Hippogriff](ref/monster/hippogriff)|6th|_Bestiary 2_ 156|
+|[Worg, winter wolf](ref/monster/worg-winter-wolf)|9th|_Bestiary_ 260|
+|[Girallon](ref/monster/girallon)|10th|_Bestiary_ 154|
+|[Sphinx, hieracosphinx](ref/monster/sphinx-hieracosphinx)|11th|_Bestiary 3_ 253|
+|[Sphinx, criosphinx](ref/monster/sphinx-criosphinx)|13th|_Bestiary 3_ 252|
+|[Sphinx, gynosphinx](ref/monster/sphinx-gynosphinx)|14th|_Bestiary_ 257|

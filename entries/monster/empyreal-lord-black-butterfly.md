@@ -95,7 +95,7 @@ Ability scores: Str 28, Dex 40, Con 40, Int 27, Wis 30, Cha 33
 Base attack bonus: +33
 Combat maneuver bonus: +43
 Combat maneuver defense: 78
-Feats: Alertness, Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Deadly Aim, Flyby Attack, Improved Critical (starknife), Improved Initiative, Improved Precise Shot, Point-Blank Shot, Power Attack, Precise Shot, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (heal, wandering star motes), Skill Focus (Stealth), Weapon Finesse
+Feats: Alertness, Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Deadly Aim, Flyby Attack, Improved Critical (starknife), Improved Initiative, Improved Precise Shot, Point-Blank Shot, Power Attack, Precise Shot, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (heal, wandering star motes), Skill Focus (Stealth), Weapon Finesse
 Skills: Acrobatics +51, Bluff +47, Diplomacy +44, Fly +57, Intimidate +44, Knowledge (arcana, nature, religion) +41, Knowledge (geography) +44, Perception +50, Sense Motive +50, Spellcraft +44, Stealth +53, Use Magic Device +47
 Languages: Aklo, Celestial, Common; [telepathy](ref/umr/telepathy) 300 ft., _truespeech_
 Special qualities: celestial grace, interstellar mastery, [no breath](ref/umr/no-breath), seed of life, silence between, starflight, [empyreal lord traits](ref/umr/empyreal-lord-traits)

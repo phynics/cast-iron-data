@@ -3,16 +3,13 @@ id = "ref/spell/dimension-door"
 kind = "spell"
 title = "Dimension Door"
 aon = "SpellDisplay.aspx?ItemName=Dimension%20Door"
-source_ids = ["core-rulebook", "potions-and-poisons"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dimension_door", path = "json/spells3.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "269"
-[[sources]]
-publication = "potions-and-poisons"
-page = "17"
 
 [fields]
 kind = "spell"

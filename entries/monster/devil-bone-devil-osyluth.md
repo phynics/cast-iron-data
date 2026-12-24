@@ -73,8 +73,8 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 12
 Constant: fly
-At will: dimensional anchor, greater teleport, self plus 50 lbs. of objects only, invisibility, self only, major image (DC 17), wall of ice
-Per day: 3/day: quickened invisibility, self only\
+At will: dimensional anchor, greater teleport (self plus 50 lbs. of objects only), invisibility (self only), major image (DC 17), wall of ice
+Per day: 3/day: quickened invisibility (self only)\
 1/day: summon (level 4, 1 bone devil, 35%)
 :::
 
@@ -85,7 +85,7 @@ Ability scores: Str 21, Dex 21, Con 20, Int 16, Wis 15, Cha 18
 Base attack bonus: +10
 Combat maneuver bonus: +16
 Combat maneuver defense: 31
-Feats: Alertness, Combat Reflexes, Improved Initiative, Iron Will, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (invisibility)
+Feats: Alertness, Combat Reflexes, Improved Initiative, Iron Will, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (invisibility)
 Skills: Bluff +17, Diplomacy +17, Fly +21, Intimidate +17, Knowledge (planes) +16, Perception +19, Sense Motive +19, Spellcraft +16, Stealth +14
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::

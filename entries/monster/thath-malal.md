@@ -84,7 +84,7 @@ Ability scores: Str 26, Dex 11, Con 22, Int 16, Wis 15, Cha 21
 Base attack bonus: +12
 Combat maneuver bonus: +22 (+24 bull rush)
 Combat maneuver defense: 32 (34 vs. bull rush, can't be tripped)
-Feats: Cleave, Great Cleave, Great Fortitude, Improved Bull Rush, Improved Critical (tongue), Improved Initiative, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (suggestion)
+Feats: Cleave, Great Cleave, Great Fortitude, Improved Bull Rush, Improved Critical (tongue), Improved Initiative, Iron Will, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (suggestion)
 Skills: Bluff +22, Climb +28, Diplomacy +22, Intimidate +25, Knowledge (arcana) +23, Perception +22, Spellcraft +23
 Languages: Aklo, Orvian, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 :::

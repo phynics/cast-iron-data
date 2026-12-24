@@ -3,22 +3,13 @@ id = "ref/spell/detect-magic"
 kind = "spell"
 title = "Detect Magic"
 aon = "SpellDisplay.aspx?ItemName=detect%20magic"
-source_ids = ["core-rulebook", "adventurers-guide", "andoran-spirit-of-liberty", "potions-and-poisons"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "detect_magic", path = "json/spells3.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "267"
-[[sources]]
-publication = "adventurers-guide"
-page = "77"
-[[sources]]
-publication = "andoran-spirit-of-liberty"
-page = "27"
-[[sources]]
-publication = "potions-and-poisons"
-page = "17"
 
 [fields]
 kind = "spell"

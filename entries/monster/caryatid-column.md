@@ -82,7 +82,7 @@ Special qualities: statue
 ::: statblock
 Environment: any
 Organization: solitary, pair, or colonnade (6-11)
-Treasure: Standard (mwk longsword); other treasure
+Treasure: Standard (mwk longsword, other treasure)
 :::
 
 ### Special Abilities

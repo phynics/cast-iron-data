@@ -40,9 +40,10 @@ the Dragon Empires their name.
 In Avistan and Garund, the Cosmic Caravan is the astrological tool of choice for most diviners.
 Though some cultures grant the Caravan religious connotations, it is an inherently secular system,
 available for use by characters of all cultures, alignments, and faiths. A list of the Caravan's
-signs can be found here, along with matching traits for characters born under that sign. Players who
-know their characters' birth dates could incorporate the appropriate traits. To randomly determine a
-birthdate, roll d% and use the table below.
+signs appears below, along with matching traits for characters born under that sign. Players who
+know their characters' birth dates could incorporate the appropriate traits. Each sign also features
+a percentage range, which allows a player who doesn't know his character's birth date to determine
+it with a d% roll.
 
 |d%|Sign|
 | --- | --- |

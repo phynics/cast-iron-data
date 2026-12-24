@@ -70,7 +70,7 @@ Space: 2-1/2
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +4; save DCs are Intelligence-based
-Constant: detect magic, speak with animals, birds only
+Constant: detect magic, speak with animals (birds only)
 Per day: 3/day: perceive cues, vanish, ventriloquism (DC 12)\
 1/day: ill omen, mirror image
 :::
@@ -144,7 +144,7 @@ location and fixates on it, the remaining members of its group invoke their appo
 there as its life's reward. Thereafter, the others argue and bicker over any magic items left behind
 by the elder witchcrow.
 
-### Habitat
+### Habitat & Society
 
 Witchcrows have an affinity for colder climes, and often masquerade as normal crows living in the
 fields and forests near the civilized settlements of other creatures. They particularly seek out

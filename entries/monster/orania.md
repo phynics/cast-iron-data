@@ -76,7 +76,7 @@ Space: 15
 title = "Spell-Like Abilities"
 Caster level: 16
 Concentration: +22
-At will: levitate, self plus 2,000 lbs., obscuring mist
+At will: levitate (self plus 2,000 lbs.), obscuring mist
 Per day: 1/day: fog cloud
 :::
 

@@ -74,7 +74,7 @@ Spec Att: breath weapon (50-ft. cone, DC 28, 20d6 fire plus special), crush, mag
 title = "Spell-Like Abilities"
 Caster level: 23
 Concentration: +28
-Constant: fire shield, warm
+Constant: fire shield (warm)
 At will: burning hands (DC 16), scorching ray, wall of fire
 Per day: 3/day: delayed blast fireball (DC 22)
 :::

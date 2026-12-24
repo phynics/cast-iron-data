@@ -70,7 +70,7 @@ title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +11
 Constant: detect chaos, detect evil, detect good, detect law, know direction
-At will: create water, detect thoughts (DC 15), invisibility, plane shift, self plus 50 lbs. of objects only
+At will: create water, detect thoughts (DC 15), invisibility, plane shift (self plus 50 lbs. of objects only)
 Per day: 3/day: hydraulic push (DC 14), obscuring mist, touch of the sea, water breathing\
 1/day: call lightning (DC 16), gust of wind (DC 15), hydraulic torrent (DC 16)
 :::
@@ -174,7 +174,7 @@ laying several eggs each. Its uncertain how auwaz couatls know the exact time to
 believe they read a message in the stars left behind by their cousins, the
 [mix couatls](ref/monster/couatl-mix-couatl).
 
-### Habitat
+### Habitat & Society
 
 Auwaz couatls live roving, independent lives that allow them to travel all across Golarion. Although
 most auwaz couatls live near the seas and oceans of Golarion, some prefer to stay inland and help

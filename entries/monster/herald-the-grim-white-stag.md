@@ -80,7 +80,7 @@ Caster level: 18
 Concentration: +19
 Constant: detect evil
 Per day: 3/day: neutralize poison, remove disease
-Per month: heroes' feast, see below
+Per month: heroes' feast (see below)
 :::
 
 ### Statistics

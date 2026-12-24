@@ -156,7 +156,7 @@ Despite this transmutation, the victim's face remains recognizable, resulting in
 of missing people. Occasionally, individuals searching for down-and-out friends and family members
 instead find themselves the monsters' latest victims.
 
-### Habitat
+### Habitat & Society
 
 Morgodeas are strongly attracted to sprawling urban areas, where they nestle against the dark
 underbelly of civilization. Such settlements must be large enough to provide a level of anonymity to

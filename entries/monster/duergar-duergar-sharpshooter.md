@@ -72,7 +72,7 @@ Ranged: mwk light crossbow +4 (1d8/19-20)
 title = "Spell-Like Abilities"
 Caster level: 1
 Concentration: -2
-Per day: 1/day: invisibility, self only, ironskin
+Per day: 1/day: invisibility (self only), ironskin
 :::
 
 ### Statistics

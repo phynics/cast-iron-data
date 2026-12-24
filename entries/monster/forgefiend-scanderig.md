@@ -87,7 +87,7 @@ Ability scores: Str 24, Dex 14, Con 25, Int 15, Wis 12, Cha 15
 Base attack bonus: +11
 Combat maneuver bonus: +19
 Combat maneuver defense: 31
-Feats: Combat Reflexes, Greater Sunder^B^, Improved Initiative, Improved Iron Will, Improved Sunder^B^, Iron Will, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (produce flame), Vital Strike
+Feats: Combat Reflexes, Greater Sunder^B^, Improved Initiative, Improved Iron Will, Improved Sunder^B^, Iron Will, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (produce flame), Vital Strike
 Skills: Acrobatics +16 (+12 when jumping), Climb +21, Craft (traps) +16, Disable Device +16, Knowledge (dungeoneering) +16, Perception +15, Sense Motive +15, Stealth +12
 Languages: Common, Dwarven, Infernal, Terran
 :::

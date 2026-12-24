@@ -87,7 +87,7 @@ Ability scores: Str 16, Dex 25, Con 23, Int 18, Wis 14, Cha 21
 Base attack bonus: +11
 Combat maneuver bonus: +19
 Combat maneuver defense: 32
-Feats: Agile Maneuvers, Improved Initiative, Iron Will, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (hydraulic push), Toughness, Weapon Finesse
+Feats: Agile Maneuvers, Improved Initiative, Iron Will, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (hydraulic push), Toughness, Weapon Finesse
 Skills: Craft (any 3) +18, Disable Device +16, Knowledge (planes) +12, Perception +16, Sleight of Hand +21, Spellcraft +18, Stealth +17, Swim +25, Use Magic Device +19
 Languages: Aklo, Aquan
 Special qualities: bower
@@ -179,7 +179,7 @@ Ashullians are spawned singly and mature on their own. Ashullians grow slowly an
 years old. The bodies of deceased ashullians are almost always incorporated into the bowers of
 younger ashullians as an artistic statement about aging or the transience of life.
 
-### Habitat
+### Habitat & Society
 
 When not tending to their individual bowers, ashullians search the Drowned Levels for inspiration
 and clues to a means of escape. Ashullians are not the only occupants of these dismal, sodden halls;

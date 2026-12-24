@@ -156,7 +156,7 @@ cave or canyon. The first bolla to hatch eats its siblings before taking a long 
 begins its life alternating between gluttony and torpor. Unless killed by accident or violence,
 bollas can survive for millennia.
 
-### Habitat
+### Habitat & Society
 
 During the time of Thassilon, Runelord Krune's agents deployed bollas as tools of extermination,
 loosing them into enemy camps to devour the inhabitants in a gluttonous frenzy. Once no more victims

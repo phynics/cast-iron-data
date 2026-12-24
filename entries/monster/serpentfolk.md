@@ -90,7 +90,7 @@ Languages: Aklo, Common, Draconic, Undercommon; [telepathy](ref/umr/telepathy) 1
 ::: statblock
 Environment: any land (usually jungles or underground)
 Organization: solitary, pair, or cult (3-12)
-Treasure: NPC gear (mwk dagger); other treasure
+Treasure: NPC gear (mwk dagger, other treasure)
 :::
 
 ### Special Abilities

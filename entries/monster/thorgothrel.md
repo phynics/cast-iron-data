@@ -162,7 +162,7 @@ provides them with sufficient rest to remain active for months at a time.
 Thorgothrels communicate telepathically, and consider verbal communication to be the sort of
 anathema that drives their work toward retrogressive development.
 
-### Habitat
+### Habitat & Society
 
 The thorgothrel race were once humanoids. The greatest of their scientists and philosophers
 concluded that evolutionary advancement was a danger to the universe as a whole, and that life in

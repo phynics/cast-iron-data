@@ -77,7 +77,7 @@ title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +18
 Constant: true seeing
-At will: greater teleport, self plus 50 lbs. of objects only
+At will: greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: magic circle against good, waves of fatigue\
 1/day: summon (level 5, 1d2 [pairakas](ref/monster/div-pairaka) or 1 shira 35%)
 :::

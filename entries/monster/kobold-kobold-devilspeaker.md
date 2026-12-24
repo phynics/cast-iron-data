@@ -73,8 +73,8 @@ Spec Att: channel negative energy (5/day, DC 16, 4d6), staff of order (4 rounds,
 title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +11
-At will: master's illusion, 8 rounds/day
-Per day: 6/day: copycat, 8 rounds, touch of law
+At will: master's illusion (8 rounds/day)
+Per day: 6/day: copycat (8 rounds), touch of law
 :::
 
 ::: statblock

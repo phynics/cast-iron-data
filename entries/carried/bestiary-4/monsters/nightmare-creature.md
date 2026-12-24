@@ -96,7 +96,8 @@ Ability Type: Extraordinary
 
 An ettercap is particularly skilled at crafting cunning traps with its webs. Deadfalls, nooses, and
 spear traps are the most common traps ettercaps build with their webs. An ettercap doesn't require
-gold to build its traps, merely time. Ettercap traps can be found here.
+gold to build its traps, merely time. Ettercap traps can be found on page 129 of the _Pathfinder RPG
+Bestiary._
 
 Nightmare creatures have an unnatural link to the most terrifying parts of the Dimension of Dreams,
 allowing them to turn others' dreams into nightmares and sow fear even in the waking world.

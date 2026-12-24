@@ -177,7 +177,7 @@ retreat to their riverbed dens to sleep, often for days at a time.
 
 **Family:** [Linnorm](ref/family/linnorm)
 
-### Habitat
+### Habitat & Society
 
 Gare linnorms are always solitary. Their immense appetites and brutal tempers make most habitats
 strain to support even one, and a gare linnorm's territory can encompass a labyrinth of rivers and

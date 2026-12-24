@@ -78,7 +78,7 @@ title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +9
 Constant: detect magic
-At will: confusion (single target only) (DC 15), daze monster (no HD limit) (DC 12), inflict serious wounds (DC 14), invisibility, !_reduce size_, as per [reduce person](ref/spell/reduce-person) but self only
+At will: confusion (single target only) (DC 15), daze monster (no HD limit) (DC 12), inflict serious wounds (DC 14), invisibility, _reduce size_ (as per [reduce person](ref/spell/reduce-person) but self only)
 Per day: 3/day: cure moderate wounds, globe of invulnerability
 :::
 

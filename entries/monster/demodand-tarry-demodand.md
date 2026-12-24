@@ -96,7 +96,7 @@ Special qualities: heretical soul
 ::: statblock
 Environment: any ([the Abyss](ref/rule/the-abyss))
 Organization: solitary, pair, or patrol (3-8)
-Treasure: Standard (mwk breastplate, 2 mwk short swords); other treasure
+Treasure: Standard (mwk breastplate, 2 mwk short swords, other treasure)
 :::
 
 ### Special Abilities

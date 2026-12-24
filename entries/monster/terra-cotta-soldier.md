@@ -81,7 +81,7 @@ Skills: Perception +8
 ::: statblock
 Environment: any
 Organization: solitary, troop (3-12), or army (13+)
-Treasure: Incidental (longsword, short sword); other treasure
+Treasure: Incidental (longsword, short sword, other treasure)
 :::
 
 ### Special Abilities

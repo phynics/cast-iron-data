@@ -169,7 +169,7 @@ definition imposed upon their existence that they remain subject to physical law
 First World, dawn pipers do not truly die but are reborn. The same cannot be said when they expire
 on other worlds.
 
-### Habitat
+### Habitat & Society
 
 Dawn pipers have no formal, overarching society of their own, but they sometimes form small
 partnerships called choirs, which always have a prime number of members. They act as entertainers,

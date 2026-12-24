@@ -19,7 +19,7 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar"]
 size = "huge"
 alignment = "chaotic evil"
 ac = "32/12/28"
-hp = "310~12d10+8d8+208~20"
+hp = "310 (20 HD; 12d10+8d8+208)"
 fortitude = "+20"
 reflex = "+13"
 will = "+13"
@@ -53,7 +53,7 @@ Armor class: 32
 Touch: 12
 Flat-footed: 28
 AC modifiers: +3 Dex, +1 dodge, +20 natural, -2 size
-Hit points: 310 (12d10+8d8+208\~20)
+Hit points: 310 (20 HD; 12d10+8d8+208)
 Fort: +20
 Ref: +13
 Will: +13
@@ -79,9 +79,9 @@ title = "Spell-Like Abilities"
 Caster level: 14
 Concentration: +21
 Constant: true seeing
-At will: chaos hammer (DC 21), confusion (DC 21), dispel magic, mirror image, reverse gravity (DC 24), greater teleport, self plus 50 lbs. of objects only, veil, self only, unholy blight (DC 21)
+At will: chaos hammer (DC 21), confusion (DC 21), dispel magic, mirror image, reverse gravity (DC 24), greater teleport (self plus 50 lbs. of objects only), veil (self only), unholy blight (DC 21)
 Per day: 1/day: power word stun, summon (level 4, 1 glabrezu 20% or 1d2 vrocks 50%)
-Per month: wish, granted to a mortal humanoid only
+Per month: wish (granted to a mortal humanoid only)
 :::
 
 ### Statistics

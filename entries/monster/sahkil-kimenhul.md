@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +28
 Constant: detect thoughts (DC 20), mind blank, true seeing
-At will: air walk, enervation, greater teleport, self plus 50 lbs. of objects only, magic circle against good, tongues
+At will: air walk, enervation, greater teleport (self plus 50 lbs. of objects only), magic circle against good, tongues
 Per day: 3/day: blasphemy (DC 25), crushing despair (DC 24), dispel magic, fear (DC 24), malicious spite (DC 24), suggestion (DC 21)\
 1/day: antipathy (DC 28), eyebite (DC 26), summon (level 9, any one CR 19 or lower sahkil 100%), symbol of fear (DC 26), weird (DC 29)
 :::

@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +27
 Constant: air walk, true seeing, unholy aura (DC 25)
-At will: greater teleport, self plus 50 lbs. objects only, telekinesis, wall of fire, wall of ice
+At will: greater teleport (self plus 50 lbs. objects only), telekinesis, wall of fire, wall of ice
 Per day: 3/day: quickened disintegrate (DC 23), wall of force\
 1/day: blasphemy (DC 24), summon (level 9, any 1 CR 19 or lower daemon, 100%), wail of the banshee (DC 26)
 :::
@@ -88,7 +88,7 @@ Ability scores: Str 35, Dex 26, Con 37, Int 12, Wis 26, Cha 25
 Base attack bonus: +20
 Combat maneuver bonus: +36 (+40 grapple)
 Combat maneuver defense: 54 (58 vs. trip)
-Feats: Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Improved Sunder, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (disintegrate)
+Feats: Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Improved Sunder, Iron Will, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (disintegrate)
 Skills: Climb +35, Intimidate +30, Knowledge (planes) +24, Perception +31, Sense Motive +31, Stealth +19, Survival +31
 Languages: Abyssal, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: adamantine claws

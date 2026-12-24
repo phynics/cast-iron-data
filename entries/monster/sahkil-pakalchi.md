@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +17
 Constant: true seeing
-At will: charm person (DC 16), detect magic, detect good, greater teleport, self plus 50 lbs. of objects only, protection from good
+At will: charm person (DC 16), detect magic, detect good, greater teleport (self plus 50 lbs. of objects only), protection from good
 Per day: 3/day: blink, calm emotions (DC 19), fly\
 1/day: dominate person (DC 20), summon (level 6, 1 wihsaak 40%)
 :::

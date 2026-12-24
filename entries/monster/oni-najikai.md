@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +11
 Constant: fly
-At will: command (DC 14), darkness, invisibility, self only
+At will: command (DC 14), darkness, invisibility (self only)
 Per day: 3/day: charm monster (DC 17)\
 1/day: cloudkill (DC 18)
 :::
@@ -96,7 +96,7 @@ Special qualities: [change shape](ref/umr/change-shape) (nagaji, [alter self](re
 ::: statblock
 Environment: warm forests or mountains
 Organization: solitary, pair, or band (3-8)
-Treasure: Standard (+1 spiked chain); other treasure
+Treasure: Standard (+1 spiked chain, other treasure)
 :::
 
 ### Special Abilities

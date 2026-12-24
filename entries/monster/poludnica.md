@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +14
 Constant: pass without trace
-At will: daylight, plant growth, enrichment only, touch of fatigue (DC 14)
+At will: daylight, plant growth (enrichment only), touch of fatigue (DC 14)
 Per day: 3/day: blur, dimension door, rainbow pattern (DC 18), searing light\
 1/day: sunbeam (DC 21), waves of fatigue
 :::
@@ -168,7 +168,7 @@ creature that did not anticipate the maddening effects of their abilities or whe
 different creatures cursed for some failure or insult is not known. Either way, the curse has driven
 these lonely fey slightly mad.
 
-### Habitat
+### Habitat & Society
 
 Poludnicas usually claim a few hundred acres of fertile land as their territory, most often centered
 on a lair that is hidden in plain sight, inaccessible, or avoided by the community, such as a hollow

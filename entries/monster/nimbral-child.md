@@ -72,7 +72,7 @@ Spec Att: breath of the void (30-ft. cone, 10d6 cold damage plus slowed, Reflex 
 title = "Spell-Like Abilities"
 Caster level: 14
 Concentration: +19
-At will: deeper darkness, greater teleport, self plus 50 lbs. of objects only
+At will: deeper darkness, greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: shadow conjuration (DC 19), shadow evocation (DC 20), shadow walk (DC 21), spell turning\
 1/day: greater shadow evocation (DC 23), power word blind
 :::

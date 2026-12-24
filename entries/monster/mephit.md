@@ -67,7 +67,7 @@ Melee: 2 claws +5 (1d3+1)
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 6
-Per day: 1/day: summon (level 2, 1 mephit of the same type 25%), =additional abilities based on mephit type
+Per day: 1/day: summon (level 2, 1 mephit of the same type 25%), additional abilities based on mephit type
 :::
 
 ### Statistics

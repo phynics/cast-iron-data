@@ -79,7 +79,7 @@ title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +9
 Constant: detect law
-At will: acid arrow, fog cloud, dimension door, self plus 50 lbs. of objects only, shatter (DC 14)
+At will: acid arrow, fog cloud, dimension door (self plus 50 lbs. of objects only), shatter (DC 14)
 Per day: 1/day: chaos hammer (DC 16)
 :::
 

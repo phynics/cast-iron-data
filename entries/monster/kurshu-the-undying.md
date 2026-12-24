@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +22
 At will: detect magic, floating disk, mage hand, read magic, tongues
-Per day: 3/day: cure serious wounds, dispel magic, displacement, fireball (DC 20), greater teleport, self plus 50 lbs. of objects only, hold person (DC 20), lightning bolt (DC 20), limited wish, magic missile, plane shift (DC 24), slow (DC 20), stinking cloud (DC 20), vampiric touch
+Per day: 3/day: cure serious wounds, dispel magic, displacement, fireball (DC 20), greater teleport (self plus 50 lbs. of objects only), hold person (DC 20), lightning bolt (DC 20), limited wish, magic missile, plane shift (DC 24), slow (DC 20), stinking cloud (DC 20), vampiric touch
 :::
 
 ### Statistics

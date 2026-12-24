@@ -76,7 +76,7 @@ Combat maneuver defense: 19 (23 vs. trip)
 Feats: Skill Focus (Acrobatics), Step Up
 Skills: Acrobatics +10 (+14 when jumping), Climb +8, Intimidate +8, Perception +7 (+11 with hive mind), Stealth +7
 Languages: Common; [telepathy](ref/umr/telepathy) 60 ft.
-Special qualities: coordinate, formian traits
+Special qualities: coordinate, [formian traits](ref/umr/formian-traits)
 :::
 
 ### Ecology
@@ -84,7 +84,7 @@ Special qualities: coordinate, formian traits
 ::: statblock
 Environment: warm or temperate land or underground
 Organization: solitary, pair, band (5-8 plus 3-15 [workers](ref/monster/formian-formian-worker) and 1 [taskmaster](ref/monster/formian-formian-taskmaster)), or patrol (3-12)
-Treasure: Standard (6 javelins); other treasure
+Treasure: Standard (6 javelins, other treasure)
 :::
 
 ### Special Abilities

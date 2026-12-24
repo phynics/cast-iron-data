@@ -157,7 +157,7 @@ travel.
 
 A byakhee can live for centuries, although most perish from violence before attaining such an age.
 
-### Habitat
+### Habitat & Society
 
 Byakhees serve [Hastur](ref/faith/hastur), his cult, and the city of Carcosa, driven by an ancient
 compulsion that is still as much a part of what they are as their claws and wings. The rare byakhees

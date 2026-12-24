@@ -153,7 +153,7 @@ from battle, then becomes easy prey for the treacherous nightprowler.
 
 **Family:** [Nightshade](ref/family/nightshade)
 
-### Habitat
+### Habitat & Society
 
 Like all nightshades, nightprowlers hail from the Negative Energy Plane. Born in that dread gulf and
 spurred by a seething hatred for all life, nightprowlers find cunning and clandestine ways to leave

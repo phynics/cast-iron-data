@@ -177,7 +177,7 @@ Hyaleths over 40 years old gradually lose their flexibility, their translucent b
 cloudy and opaque. Most aging hyaleths return to their colony to be devoured by their queen, but
 hyaleths prevented from doing so gradually solidify, becoming lifeless lumps of resinous flesh.
 
-### Habitat
+### Habitat & Society
 
 Hyaleths are social creatures, and few hyaleths enjoy being away from the comfort of a colony for
 long. Although hyaleth egg-tenders and guards are considered valuable to a colony, the colony's most

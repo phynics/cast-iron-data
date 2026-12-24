@@ -87,7 +87,7 @@ Special qualities: champion armor, fighter training
 ::: statblock
 Environment: any underground
 Organization: solitary, patrol (2-6), or platoon (8-16)
-Treasure: NPC gear (full plate, mwk greatsword, heavy crossbow with 20 bolts); other treasure
+Treasure: NPC gear (full plate, mwk greatsword, heavy crossbow with 20 bolts, other treasure)
 :::
 
 ### Special Abilities

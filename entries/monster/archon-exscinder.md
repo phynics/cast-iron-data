@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +20
 Constant: detect evil, true seeing
-At will: cure light wounds, detect thoughts (DC 17), discern lies (DC 19), hold monster (DC 20), holy smite (DC 19), invisibility, self only, locate creature, locate object, modify memory (DC 19), protection from evil (DC 16), repress memory (DC 21), stabilize, zone of truth (DC 17)
+At will: cure light wounds, detect thoughts (DC 17), discern lies (DC 19), hold monster (DC 20), holy smite (DC 19), invisibility (self only), locate creature, locate object, modify memory (DC 19), protection from evil (DC 16), repress memory (DC 21), stabilize, zone of truth (DC 17)
 Per day: 3/day: dispel evil (DC 20), fireball (DC 18), flame strike (DC 20), plane shift (DC 20)\
 1/day: discern location (DC 23), find the path (DC 21)
 :::
@@ -97,7 +97,7 @@ Special qualities: change size, [no breath](ref/umr/no-breath)
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or inquisition (3-6)
-Treasure: Standard (+3 flaming longsword); other treasure
+Treasure: Standard (+3 flaming longsword, other treasure)
 :::
 
 ### Special Abilities

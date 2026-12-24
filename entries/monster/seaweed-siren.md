@@ -91,7 +91,7 @@ Ability scores: Str 30, Dex 15, Con 22, Int 11, Wis 16, Cha 19
 Base attack bonus: +16
 Combat maneuver bonus: +27
 Combat maneuver defense: 39 (47 vs. trip)
-Feats: Blind-Fight, Critical Focus, Deafening Critical, Improved Critical (bite), Point-Blank Shot, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (confusion), Skill Focus (Perception)
+Feats: Blind-Fight, Critical Focus, Deafening Critical, Improved Critical (bite), Point-Blank Shot, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (confusion), Skill Focus (Perception)
 Skills: Bluff +12, Perception +17, Stealth +17 (+21 in water), Swim +18
 Racial Modifiers: +4 Stealth in water
 Languages: Aklo; _[tongues](ref/spell/tongues)_

@@ -73,9 +73,9 @@ title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +13
 Constant: detect evil, nondetection
-At will: greater teleport, self plus 50 lbs. of objects only, invisibility, self only, veil (self only) (DC 20)
+At will: greater teleport (self plus 50 lbs. of objects only), invisibility (self only), veil (self only) (DC 20)
 Per day: 3/day: instigate psychic duel (DC 16), magic circle against evil, plane shift, seek thoughts (DC 17), sending, shout (DC 18)\
-1/day: greater create mindscape (DC 21), vision, creatures only
+1/day: greater create mindscape (DC 21), vision (creatures only)
 :::
 
 ### Statistics
@@ -95,7 +95,7 @@ Languages: Celestial, Draconic, Infernal; _truespeech_
 ::: statblock
 Environment: any ([Heaven](ref/rule/heaven))
 Organization: solitary, pair, or intervention (3-6)
-Treasure: Standard (+1 holy quarterstaff); other treasure
+Treasure: Standard (+1 holy quarterstaff, other treasure)
 :::
 
 ### Special Abilities

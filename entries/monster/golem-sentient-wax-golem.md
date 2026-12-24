@@ -135,7 +135,7 @@ finely detailed reconstructions, they all share the commonality of being formed 
 wax. Most wax golem crafters choose to create these lifelike statues not for aesthetic purposes,
 however, but to undertake devious chores such as infiltration, espionage, or assassination.
 
-### Habitat
+### Habitat & Society
 
 Wax golems possess the mysterious ability of possibly gaining self-awareness, an attribute almost
 exclusively reserved for humanoid creatures born of natural means. By resembling a subject so

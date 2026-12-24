@@ -72,7 +72,7 @@ Spec Att: sneak attack +1d6
 title = "Spell-Like Abilities"
 Caster level: 1
 Concentration: +3
-Per day: 1/day: disguise self, humanoid only
+Per day: 1/day: disguise self (humanoid only)
 :::
 
 ### Statistics
@@ -94,7 +94,7 @@ Special qualities: [trapfinding](ref/ability/trapfinding) +1
 ::: statblock
 Environment: any (Plane of Shadow)
 Organization: solitary, pair, guild (3-12), or enclave (13-30 plus 1-4 2nd-4th level rogue spies, 1-4 2nd-4th level sorcerers, and 1 3rd-6th level fighter/rogue leader)
-Treasure: NPC gear (chain shirt, dagger); other treasure
+Treasure: NPC gear (chain shirt, dagger, other treasure)
 :::
 
 ### Special Abilities

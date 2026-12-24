@@ -79,7 +79,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +30
 Constant: detect thoughts (DC 22), mage armor, true seeing
-At will: greater dispel magic, greater teleport, self plus 50 lbs. of objects only, reincarnate, rest eternal, scrying, share language, telekinesis (DC 25), tongues
+At will: greater dispel magic, greater teleport (self plus 50 lbs. of objects only), reincarnate, rest eternal, scrying, share language, telekinesis (DC 25), tongues
 Per day: 3/day: circle of death (DC 26), forcecage (DC 27), miracle (DC 29) (see final judgment), quickened lightning bolt (DC 23), undeath to death (DC 26)\
 1/day: soul bind, summon (level 9, any one CR 19 or lower psychopomp 100%), wail of the banshee (DC 29)
 :::
@@ -91,7 +91,7 @@ Ability scores: Str 28, Dex 35, Con 27, Int 24, Wis 28, Cha 31
 Base attack bonus: +25
 Combat maneuver bonus: +36 (+38 bull rush, +40 grapple)
 Combat maneuver defense: 59 (61 vs. bull rush, 63 vs. trip)
-Feats: Combat Reflexes, Dodge, Hover, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Iron Will, Mobility, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (lightning bolt), Spell Penetration, Wind Stance
+Feats: Combat Reflexes, Dodge, Hover, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Iron Will, Mobility, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (lightning bolt), Spell Penetration, Wind Stance
 Skills: Acrobatics +37 (+41 when jumping), Bluff +38, Diplomacy +35, Fly +40, Intimidate +35, Knowledge (arcana) +32, Knowledge (planes) +35, Knowledge (religion) +32, Perception +37, Sense Motive +37, Spellcraft +32, Stealth +32, Swim +42
 Racial Modifiers: +4 Acrobatics when jumping
 Languages: Abyssal, Aklo, Celestial, Common, Draconic, Infernal

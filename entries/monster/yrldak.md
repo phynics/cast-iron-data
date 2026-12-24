@@ -77,7 +77,7 @@ title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +15
 Constant: death ward, tongues, true seeing
-At will: bestow curse (DC 18), divination, greater dispel magic, wind walk, self only
+At will: bestow curse (DC 18), divination, greater dispel magic, wind walk (self only)
 Per day: 1/day: maze, moment of prescience, phantasmal killer (DC 19)
 :::
 

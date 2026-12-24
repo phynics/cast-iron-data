@@ -72,7 +72,7 @@ Spec Att: fear, impale 3d8+9
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 12
-At will: greater teleport, self plus 50 lbs. of objects only, hold person (DC 17), major image (DC 17), produce flame, pyrotechnics (DC 16), scorching ray, 2 rays only
+At will: greater teleport (self plus 50 lbs. of objects only), hold person (DC 17), major image (DC 17), produce flame, pyrotechnics (DC 16), scorching ray (2 rays only)
 Per day: 1/day: order's wrath (DC 18), summon (level 4, 1 barbed devil 35%), unholy blight (DC 18)
 :::
 

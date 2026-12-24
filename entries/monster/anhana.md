@@ -163,7 +163,7 @@ anhanas are skilled climbers and often live their lives among the canopies of gr
 on the ground (these anhanas have a climb speed of 30 feet, but they lack the _speak with water_
 spell-like ability).
 
-### Habitat
+### Habitat & Society
 
 Anhanas are uncommon, but several groups inhabit the Verduran Forest and the Duroth Wood of Iobaria.
 Those few anhanas that live in the Fangwood are susceptible to the Blight, and most anhanas who

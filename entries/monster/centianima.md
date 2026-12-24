@@ -135,7 +135,7 @@ where they might hinder intruders but not the centianima itself. Centianimas tha
 exhibit similar behaviors, though they adapt their daily cycles to hunt when prey is most
 vulnerable, regardless of the time of the day.
 
-### Habitat
+### Habitat & Society
 
 Centianimas usually inhabit ruined buildings where there are many places to hide. They are excellent
 climbers and, thanks to their flexible exoskeletons, they can crawl through very narrow spaces. They

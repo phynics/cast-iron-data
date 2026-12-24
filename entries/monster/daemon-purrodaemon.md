@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +23
 Constant: true seeing, unholy aura (DC 23)
-At will: greater teleport, self plus 50 lbs. of objects only
+At will: greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: chain lightning (DC 21), cone of cold (DC 20), flame strike (DC 20)\
 1/day: summon (level 5, 2 [derghodaemons](ref/monster/daemon-derghodaemon) 50%)
 :::

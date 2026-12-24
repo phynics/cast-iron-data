@@ -164,7 +164,7 @@ construction process is that this sophisticated programming relies on patterning
 Though this patterning is vital to the moilants' utility and popularity, the patterning ritual is
 exceptionally painful and sometimes fatal to the human source.
 
-### Habitat
+### Habitat & Society
 
 As constructs built by the Ardocs' arcane masters, moilants have no society in the traditional
 sense - at least according to the Ardoc family. Customers have noted, however, that Ardoc moilants

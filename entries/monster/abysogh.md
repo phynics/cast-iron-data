@@ -89,7 +89,7 @@ Special qualities: trembling earth
 ::: statblock
 Environment: any mountains
 Organization: solitary
-Treasure: Incidental
+Treasure: Half standard
 :::
 
 ### Special Abilities
@@ -170,7 +170,7 @@ An abysogh's metabolism slows down considerably during sleep. Although mortal, a
 theoretically live for millennia for this reason. However, because of their violent lives and their
 lack of society or reproduction, their numbers decrease with every passing century.
 
-### Habitat
+### Habitat & Society
 
 The lair of an abysogh is usually a vast cave in a mountainside or at the bottom of a deep,
 lightless chasm. The lair is bare of all decorations except for countless splintered bones and
