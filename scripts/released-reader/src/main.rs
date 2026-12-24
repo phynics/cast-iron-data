@@ -10,7 +10,9 @@
 //! - Every file is read, but the layout of a statistic loses or mislabels a value: a warning, because
 //!   the app can have the fix on `main` already.
 //!
-//! It covers the current release only, not the versions before it, and it does not draw a page.
+//! It covers the current release only, not the versions before it. It reads the plain copy that the
+//! compiler leaves beside each compressed file, so it does not test the download or the decompression,
+//! and it does not draw a page.
 
 use cast_iron_schema::compact::{PackedLists, CATALOG_FILE};
 use cast_iron_schema::manifest_check::validate_manifest;
@@ -23,9 +25,9 @@ fn json<T: DeserializeOwned>(bytes: &[u8]) -> Result<T, String> {
 }
 
 /// `Ok(false)` for a file that the released app does not know and so never reads.
-fn read(name: &str, bytes: &[u8], faults: &mut Vec<String>) -> Result<bool, String> {
+fn read(name: &str, bytes: &[u8], faults: &mut Vec<String>, shards: &mut Vec<String>) -> Result<bool, String> {
     match name {
-        CATALOG_FILE => drop(Catalog::decode_binary(bytes)?),
+        CATALOG_FILE => shards.extend(Catalog::decode_binary(bytes)?.entries.into_iter().map(|e| e.shard)),
         "search.bin" => {
             cast_iron_search::SearchIndex::from_bytes(bytes).map_err(|e| format!("{e:?}"))?;
         }
@@ -53,33 +55,53 @@ fn read(name: &str, bytes: &[u8], faults: &mut Vec<String>) -> Result<bool, Stri
     Ok(true)
 }
 
-fn run(content: &Path) -> Result<String, String> {
+/// Why the run fails: the released app refuses the library, or there is nothing to judge.
+enum Failure {
+    Refused(String),
+    NotChecked(String),
+}
+
+fn run(content: &Path) -> Result<String, Failure> {
+    use Failure::{NotChecked, Refused};
     let path = content.join("manifest.json");
-    let bytes = fs::read(&path).map_err(|e| format!("{}: {e}", path.display()))?;
-    let newer = json::<serde_json::Value>(&bytes)?["schema_version"].as_u64();
+    let bytes = fs::read(&path).map_err(|e| NotChecked(format!("{}: {e}", path.display())))?;
+    let newer = json::<serde_json::Value>(&bytes).map_err(NotChecked)?["schema_version"].as_u64();
     if newer.is_some_and(|version| version > u64::from(SCHEMA_VERSION)) {
         return Ok(format!(
             "::notice::The library has schema {}, the released app reads up to {SCHEMA_VERSION} and refuses it.",
             newer.unwrap_or_default()
         ));
     }
-    let manifest: ContentManifest = json(&bytes).map_err(|e| format!("manifest.json: {e}"))?;
-    validate_manifest(&manifest).map_err(|e| format!("manifest.json: {e:?}"))?;
+    let manifest: ContentManifest = json(&bytes).map_err(|e| Refused(format!("manifest.json: {e}")))?;
+    validate_manifest(&manifest).map_err(|e| Refused(format!("manifest.json: {e:?}")))?;
     let prefix = format!("{}/", manifest.content_version);
     let (mut known, mut unknown, mut faults, mut refused) = (0, Vec::new(), Vec::new(), Vec::new());
+    let (mut shards, mut read_names) = (Vec::new(), Vec::new());
     for file in &manifest.files {
         // The compiler leaves the plain file beside the compressed one.
         let path = file.logical_path();
         let name = path.strip_prefix(&prefix).unwrap_or(path);
-        let bytes = fs::read(content.join(path)).map_err(|e| format!("{path}: {e}"))?;
-        match read(name, &bytes, &mut faults) {
-            Ok(true) => known += 1,
+        let bytes = fs::read(content.join(path)).map_err(|e| NotChecked(format!("{path}: {e}")))?;
+        if file.gzip.as_ref().is_some_and(|plain| plain.bytes != bytes.len() as u64) {
+            return Err(NotChecked(format!("{path}: the plain copy has another length than the manifest says")));
+        }
+        match read(name, &bytes, &mut faults, &mut shards) {
+            Ok(true) => {
+                known += 1;
+                read_names.push(name);
+            }
             Ok(false) => unknown.push(name.to_string()),
             Err(e) => refused.push(format!("{name}: {e}")),
         }
     }
     if !refused.is_empty() {
-        return Err(refused.join("; "));
+        return Err(Refused(refused.join("; ")));
+    }
+    // The app finds an entry by the path in the catalog.
+    if let Some(shard) = shards.iter().find(|shard| {
+        !read_names.contains(&shard.strip_prefix(&prefix).unwrap_or(shard))
+    }) {
+        return Err(Refused(format!("{shard}: the catalog names it, and it was not read as entries")));
     }
     for fault in &faults {
         println!("{fault}");
@@ -104,8 +126,12 @@ fn main() -> ExitCode {
             println!("{line}");
             ExitCode::SUCCESS
         }
-        Err(error) => {
-            println!("::error::The released app cannot read this library. {}", error.replace('%', "%25").replace('\n', " "));
+        Err(failure) => {
+            let (what, error) = match failure {
+                Failure::Refused(error) => ("The released app cannot read this library.", error),
+                Failure::NotChecked(error) => ("The library could not be checked.", error),
+            };
+            println!("::error::{what} {}", error.replace('%', "%25").replace('\n', " "));
             ExitCode::FAILURE
         }
     }
