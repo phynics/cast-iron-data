@@ -43,6 +43,27 @@ souls - the source of all life.
 **Petitioners** enlightened (diaphanous, radiant versions of their mortal forms) _Qualities_
 electricity resistance 10, immunity to negative energy effects
 
+### Infusions
+
+**Basic** You've been infused with raw life force, and whenever you're healed by a positive energy
+effect (including all cure spells), you regain an additional number of hit points equal to your
+total Hit Dice. You gain a +4 bonus on Constitution checks to stabilize while dying.\
+**Improved** Thanks to your deeper understanding of
+[positive energy](ref/rule/positive-energy-plane), you can call upon it to restore yourself or
+others. Once per day you can touch a creature to create one of the following effects as a spell-like
+ability: [cure serious wounds](ref/spell/cure-serious-wounds),
+[lesser restoration](ref/spell/restoration-lesser),
+[remove blindness/deafness](ref/spell/remove-blindness-deafness),
+[remove disease](ref/spell/remove-disease), or [remove paralysis](ref/spell/remove-paralysis). If
+you use the ability on yourself, this ability requires only a move action to activate.\
+**Greater** Once per day as a spell-like ability, you can use [raise dead](ref/spell/raise-dead) as
+a [spell-like ability](ref/umr/spell-like-abilities). If you use this ability on a creature that has
+been dead no longer than 1 minute per Hit Die you have, the creature restored to life does not incur
+any negative levels and does not lose its prepared spells or spell slots, nor does this ability
+require an expensive material component. If you use this ability on a creature that has been dead
+longer than 1 minute per Hit Die you have, you must supply the material component as usual, and the
+target is subject to the normal side effects for raise dead.
+
 ### Description
 
 The Positive Energy Plane is the source of pre-incarnate mortal souls and the wellspring of life's

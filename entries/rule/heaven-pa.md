@@ -43,6 +43,23 @@ lawful descriptor) and impeded (spells and spell-like abilities with the chaotic
 **Petitioners** elect (similar to mortal forms, with glowing halos and feathered wings) _Qualities_
 fly speed equal to base speed (average)
 
+### Infusions
+
+**Basic** Your acceptance of [Heaven](ref/rule/heaven) has fortified your physical endurance and
+bolsters your presence. You gain a +1 bonus on Fortitude saves, a +2 bonus on Diplomacy checks
+against good creatures, and a +2 bonus on Intimidate checks against evil creatures.\
+**Improved** You can call down Heaven's divine fury as a standard action, channeling it through your
+own body and expelling it all around you. Once per day, you can release this divine energy in a
+30-foot-radius [burst](ref/misc/burst) centered on you. Each evil creature within the area takes 1d8
+points of damage per character level you have (maximum 10d8) and is [blinded](ref/misc/blinded) for
+a number of rounds equal to your Charisma modifier (minimum 1 round). On a successful Will save, an
+affected creature takes only half damage and negates the blindness.\
+**Greater** You can keep Heaven's champions from being called home before their work is complete.
+Twice per day, you can use [breath of life](ref/spell/breath-of-life) as a
+[spell-like ability](ref/umr/spell-like-abilities). If the target is lawful good, you can use this
+ability as a move action. If the target is evil, it becomes [staggered](ref/misc/staggered) for 10
+minutes unless it vows to repent for its evil ways.
+
 ### Description
 
 Heaven is a realm of perfect goodness and exquisite order, and its residents see the two as

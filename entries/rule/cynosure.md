@@ -43,6 +43,18 @@ the lawful or evil descriptor, harmful dream-related spells)
 **Petitioners** chosen dreamers (idealized and softly glowing versions of souls' mortal bodies)
 _Qualities_ resistance 10 to cold and fire 10, +2 Charisma
 
+### Infusions
+
+**Basic** You remain alert as you sleep and have more control over effects that force you to
+slumber. Perception check DCs are not modified for you when you are asleep, and you gain a +4 bonus
+on all saving throws against sleep effects.\
+**Improved** You can use [air walk](ref/spell/air-walk) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** You can use [dream travel](ref/spell/dream-travel) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities). When you do so, you roll twice to determine how
+accurate your arrival is at the end of the journey and take the better of the two results as your
+actual result.
+
 ### Description
 
 Cynosure's presence manifests on the Material Plane as an immense, silvery-blue star that, on the

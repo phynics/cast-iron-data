@@ -42,6 +42,21 @@ to the Negative Energy Plane and inhabited by sinister beings and undead.
 **Petitioners** mutilated (covered in bleeding wounds) _Qualities_
 [regeneration](ref/umr/regeneration) 2 (good spells and weapons), immunity to fear
 
+### Infusions
+
+**Basic** You can see clearly in shadowy conditions to a short range. In every square in your space,
+and in all squares adjacent to your space, you treat conditions of
+[dim light](ref/rule/vision-and-light) as normal light.\
+**Improved** You have the ability to use [shadow conjuration](ref/spell/shadow-conjuration) once per
+day as a [spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** The essence of [shadow](ref/rule/shadow-plane) so infuses your being that you sometimes
+exist only partially when subjected to damage. As an immediate action when you would take damage
+from an attack, spell, or other effect, you can reflexively dissolve the portion of your body that
+would be injured into quasi-real shadowstuff to gain a 50% chance to ignore all the damage from the
+effect. You can successfully ignore damage in this way up to three times per day - if you activate
+this ability and it fails to prevent damage, it does not count against your limited daily uses of
+the ability.
+
 ### Description
 
 A disorienting expanse cloaked in never-ending night, the Shadow Plane is a dark, twisted mirror of

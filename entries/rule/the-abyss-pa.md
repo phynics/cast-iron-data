@@ -46,6 +46,19 @@ hero-gods, nascent demon lords, qlippoth lords\
 **Petitioners** larvae (writhing maggots with humanoid faces) _Qualities_ resistance 10 to cold,
 electricity, and fire, bite attack replaces slam attack
 
+### Infusions
+
+**Basic** The horrific fecundity of [the Abyss](ref/rule/the-abyss) and its entropic drive to expand
+and consume have bolstered your body and enhanced your capacities for cruelty. You gain a +1 bonus
+on Fortitude saves, a +2 bonus on Intimidate checks to demoralize a foe, and a +2 bonus on attack
+rolls to confirm critical hits.\
+**Improved** You can call upon the Abyss to infect and transform the surrounding terrain, afflicting
+it with horrors and nightmares. You can use [curse terrain](ref/spell/curse-terrain) (Pathfinder RPG
+Horror Adventures 114) as a [spell-like ability](ref/umr/spell-like-abilities) once per day.\
+**Greater** You can flood a creature's mind with horrific truths and the overwhelming chaos and evil
+from the Abyss. You can use [insanity](ref/spell/insanity) as a
+[spell-like ability](ref/umr/spell-like-abilities) once per day.
+
 ### Description
 
 The Abyss is one of the largest of the Outer Planes, but it consists of numerous distinct ecosystems

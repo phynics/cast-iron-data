@@ -41,6 +41,16 @@ chaotic-aligned^[1](ref/rule/dimension-of-dreams#footnote-d)^\
 **Petitioners** dreamers (idealized versions of mortal bodies) _Qualities_ +2 bonus on all saving
 throws, +2 Charisma
 
+### Infusions
+
+**Basic** You gain a +4 bonus on Charisma checks to arrive in the
+[Dimension of Dreams](ref/rule/dimension-of-dreams) at an advantage, and you can attempt one
+additional impossible action beyond the normal limit during a visit to a Dreamscape.\
+**Improved** You can use [dream](ref/spell/dream) as a
+[spell-like ability](ref/umr/spell-like-abilities) once per day.\
+**Greater** You can use [dream council](ref/spell/dream-council) as a
+[spell-like ability](ref/umr/spell-like-abilities) once per day.
+
 ### Description
 
 The Dimension of Dreams is a dimension adrift in the Ethereal Plane. Sleeping creatures enter the

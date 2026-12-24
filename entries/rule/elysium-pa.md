@@ -44,6 +44,21 @@ empyreal lords, giant pantheon\
 **Petitioners** chosen (idealized versions of souls' mortal bodies) _Qualities_ resistance 10 to
 cold and fire, +2 Charisma
 
+### Infusions
+
+**Basic** [Elysium](ref/rule/elysium) has inspired your artistic sense and quickened your agility.
+You gain a +1 bonus on Reflex saves, a +2 bonus on Acrobatics checks to avoid provoking attacks of
+opportunity, and a +2 bonus on a single type of Perform check of your choice.\
+**Improved** You can use [confusion](ref/spell/confusion) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities). Lawful or evil targets take a -1 penalty on
+saves against this effect, while lawful evil targets take a -2 penalty on saves.\
+**Greater** Elysium's blessing bolsters your bravery and sense of self. Whenever you are under the
+effects of an ongoing fear effect, a possession effect, or an effect that grants mental control over
+you (such as [dominate person](ref/spell/dominate-person)), at the beginning of each of your turns,
+you can attempt a new saving throw against that effect as though you were initially exposed to it.
+On a success, the effect immediately ends. You can attempt a number of additional saves this way
+each day equal to 3 + your Charisma modifier (minimum 4/day).
+
 ### Description
 
 Elysium is beautiful beyond any landscape of the Material Plane, teeming with rich and vibrant life.

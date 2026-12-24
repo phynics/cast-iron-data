@@ -44,6 +44,22 @@ descriptor) or impeded (spells and spell-like abilities with the chaotic descrip
 **Petitioners** remade (unblemished bodies covered in metallic writing) _Qualities_ immunity to
 hostile transmutation effects, +2 Intelligence
 
+### Infusions
+
+**Basic** The rigidity and order of [Axis](ref/rule/utopia) bolsters you physically, enhances your
+ability to notice tiny imperfections, and inspires your ability to create. You gain a +1 bonus on
+Fortitude saves, a +2 bonus on one Craft skill of your choice, and a +2 bonus on Perception checks
+to find secret doors or hidden traps.\
+**Improved** You are never far from the comforts and safety of urban life. You can use
+[secure shelter](ref/spell/secure-shelter) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** You can transform yourself into a whirling cloud of glowing glyphs and symbols as a
+standard action. While in this form, you gain a fly speed of 60 feet with perfect maneuverability
+and can move through small cracks as per [gaseous form](ref/spell/gaseous-form) (but you are not
+prohibited from entering water). You gain DR 10/chaos and [regeneration](ref/umr/regeneration)
+5/chaos and are immune to precision damage and critical hits while in glyph form. You can remain in
+this form for up to 1 minute per level each day, but these minutes need not be used consecutively.
+
 ### Description
 
 Axis is a bastion of immutable law set against the ever-crashing tide of pure chaos that is the

@@ -40,6 +40,18 @@ lore and secrets could be an invaluable resource, were they not so difficult to 
 **Outsiders** none\
 **Petitioners** [aeons](ref/family/aeon), [danava titans](ref/monster/titan-danava-mythic)
 
+### Infusions
+
+**Basic** Your memories have been infused with energies from the
+[Akashic Record](ref/rule/akashic-record), but it's difficult to keep them all at the forefront of
+your thoughts. Once per day (typically when you wake from sleep), select one Knowledge skill. You
+gain a +2 bonus on checks using that skill for the remainder of the day. If you have at least 10
+ranks in that skill, you instead gain a +4 bonus on checks using that skill.\
+**Improved** You can use [divination](ref/spell/divination) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** You can use [retrocognition](ref/spell/retrocognition) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).
+
 ### Description
 
 The Akashic Record is one of the multiverse's greatest mysteries. According to occult lore, the true

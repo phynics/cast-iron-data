@@ -47,6 +47,18 @@ infernal dukes, malebranche, queens of the night\
 **Petitioners** damned (tormented figures with countless scars) _Qualities_ immunity to fire (but
 not to the pain of burning)
 
+### Infusions
+
+**Basic** [Hell's](ref/rule/hell) influence grants you a silvered tongue and bolsters your
+arrogance. You gain a +1 bonus on Will saves, a +2 bonus on Bluff checks to lie to or fool someone,
+and a +2 bonus on Diplomacy checks to adjust a creature's attitude.\
+**Improved** Whenever you deal fire damage, you can instead deal hellfire damage (see below).
+Secondary fires lit by your initial fire attack deal normal fire damage (including burn damage, if
+such damage occurs).\
+**Greater** You can inflict the agonizing pain of eternal damnation on the masses for a brief
+instant. You can use [mass inflict pain](ref/spell/inflict-pain-mass) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).
+
 ### Description
 
 Hell is not the oldest plane of the Great Beyond, yet it may well be the most notorious, for here

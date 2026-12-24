@@ -41,6 +41,16 @@ on caster level checks to penetrate SR)
 **Petitioners** terrorized (sickly humanoids with oddly disproportionate joints) _Qualities_
 immunity to death effects, disease, and poison
 
+### Infusions
+
+**Basic** The dread horrors of Xibalba infuse your being, and there is little that can further
+unnerve you. Increase the save DC of fear effects you create by 1, and you gain a +2 bonus on all
+saving throws against fear effects.\
+**Improved** You can use [phantasmal killer](ref/spell/phantasmal-killer) as a
+[spell-like ability](ref/umr/spell-like-abilities) once per day.\
+**Greater** You can use [insanity](ref/spell/insanity) as a
+[spell-like ability](ref/umr/spell-like-abilities) once per day.
+
 ### Description
 
 Xibalba is a haunted realm designed to torture souls by manifesting and augmenting their deepest

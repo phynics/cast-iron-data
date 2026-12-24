@@ -42,6 +42,23 @@ descriptor) and impeded (spells and spell-like abilities with the evil descripto
 **Petitioners** cleansed (animals that symbolize the originating souls' personalities) _Qualities_
 resistance 10 to cold and sonic, +2 Wisdom
 
+### Infusions
+
+**Basic** [Nirvana's](ref/rule/nirvana) influence has enlightened your mind. You gain a +1 bonus on
+Will saves, a +1 bonus on Perception checks, and a +2 bonus on Sense Motive checks to avoid being
+bluffed.\
+**Improved** You can focus on Nirvana's serenity, allowing you to restore a creature's sense of self
+with a touch. This functions as [restoration](ref/spell/restoration), but it cannot cure ability
+damage or drain to Strength, Dexterity, or Constitution, nor can it eliminate
+[fatigue](ref/misc/fatigued) or [exhaustion](ref/misc/exhausted). You can use this ability once per
+day. As a [spell-like ability](ref/umr/spell-like-abilities), it does not require a diamond dust
+component unless the target is nongood, in which case you must supply the 100 gp or 1,000 gp of
+diamond dust as if you had cast the spell normally.\
+**Greater** You gain _truespeech_ and can speak with any creature that has a language, as though you
+were using the [tongues](ref/spell/tongues) spell. You gain a +4 bonus on all saving throws against
+language-dependent effects, and any language-dependent effect you create that allows a saving throw
+has its save DC increased by 1.
+
 ### Description
 
 Nirvana is a realm of rolling fields, lush forests, deep blue seas, tall mountains, and hidden

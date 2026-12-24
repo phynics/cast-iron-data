@@ -32,6 +32,11 @@ types of outsiders (such as air elementals, angels, or demons) that dwell on a s
 **Petitioners** provides the name of the specific type of petitioner native to the plane in
 question, followed by the unique qualities that petitioner gains.
 
+**Infusions:** This final section provides details on the benefits a character gains when she gets
+one of the three infusion feats: [Planar Infusion](ref/feat/planar-infusion),
+[Improved Planar Infusion](ref/feat/improved-planar-infusion), and
+[Greater Planar Infusion](ref/feat/greater-planar-infusion). (See Chapter 1 for these feats.)
+
 ::: entry-link
 target = "ref/rule/ethereal-plane-pa"
 title = "Ethereal Plane"
@@ -163,6 +168,12 @@ throughout galaxies across the universe.
 [oni](ref/family/oni), [rakshasas](ref/family/rakshasa), [tieflings](ref/race/tiefling)\
 **Petitioners** prey (oni daimyo or rakshasa immortal petitioners) or remnant (all others)
 _Qualities_ SR equal to 11 + HD, [ferocity](ref/umr/ferocity) universal monster rule
+
+### Infusions
+
+**Basic** none\
+**Improved** none\
+**Greater** none
 
 ### What Happened to the Stars?
 

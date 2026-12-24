@@ -49,6 +49,15 @@ that use or create air \[such as those of the Air domain and the elemental air b
 **Petitioners** earth pneuma (stony or crystalline forms) _Qualities_ immunity to earth and acid
 effects, burrow speed 20 ft., [earth glide](ref/umr/earth-glide) ability (as an earth elemental)
 
+### Infusions
+
+**Basic** You gain a +2 bonus on Climb checks and a +2 bonus on saving throws against earth and acid
+effects.\
+**Improved** You can use [acid pit](ref/spell/acid-pit) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).\
+**Greater** You can use [statue](ref/spell/statue) once per day as a
+[spell-like ability](ref/umr/spell-like-abilities).
+
 ### Description
 
 The most fixed and stable of the Elemental Planes, the Plane of Earth is an effectively limitless
