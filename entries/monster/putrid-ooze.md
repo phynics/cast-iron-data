@@ -35,13 +35,13 @@ _Masses of carrion and debris break the inky surface of this enormous, undulatin
 
 ::: statblock
 Challenge rating: 11
-blindsight: 60
 Size: huge
 Initiative: -1
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 12,800
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

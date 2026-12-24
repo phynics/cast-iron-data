@@ -35,13 +35,12 @@ along her skin._
 
 ::: statblock
 Challenge rating: 18
-blindsight: 120
 Initiative: +14
 Size: medium
 Alignment: Neutral
 Type: outsider
 Perception: +33
-Senses: Darkvision 60 ft.
+Senses: Blindsight 120 ft., Darkvision 60 ft.
 Subtype: Air, Elemental, Extraplanar
 Experience points: 153,600
 :::

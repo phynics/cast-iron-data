@@ -38,7 +38,6 @@ effortlessly._
 
 ::: statblock
 Challenge rating: 16
-blindsight: 100
 Alignment: Chaotic evil
 Size: gargantuan
 Type: humanoid
@@ -46,6 +45,7 @@ Initiative: +5
 Perception: +27
 Subtype: Chaotic, Evil, Extraplanar, Giant
 Experience points: 76,800
+Senses: Blindsight 100 ft.
 :::
 
 ### Defense

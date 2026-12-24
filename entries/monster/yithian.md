@@ -34,12 +34,11 @@ a tentacled, spherical head._
 ::: statblock
 Challenge rating: 9
 Type: aberration
-blindsense: 60
 Initiative: +1
 Size: large
 Alignment: Lawful neutral
 Perception: +25
-Senses: All-around vision, Darkvision 60 ft.
+Senses: All-around vision, Blindsense 60 ft., Darkvision 60 ft.
 Experience points: 6,400
 :::
 

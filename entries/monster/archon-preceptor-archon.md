@@ -39,9 +39,8 @@ Alignment: Lawful good
 Size: medium
 Type: outsider
 Perception: +16
-Senses: Darkvision 60 ft., Detect evil
+Senses: Darkvision 60 ft., Detect evil, Thoughtsense 60 ft.
 Subtype: Archon, Extraplanar, Good, Lawful
-thoughtsense: 60
 Experience points: 6,400
 :::
 

@@ -34,7 +34,6 @@ stink of rancid vinegar._
 
 ::: statblock
 Challenge rating: 1
-blindsight: 30
 Size: fine
 Initiative: -5
 Alignment: Neutral
@@ -42,6 +41,7 @@ Type: ooze
 Perception: -5
 Subtype: Swarm
 Experience points: 400
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense

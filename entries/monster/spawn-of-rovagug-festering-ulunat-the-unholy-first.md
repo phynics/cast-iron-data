@@ -35,8 +35,7 @@ Size: colossal
 Initiative: +5
 Type: Magical beast
 Perception: +42
-Senses: Darkvision 600 ft., Low-light vision
-tremorsense: 600
+Senses: Darkvision 600 ft., Low-light vision, Tremorsense 600 ft.
 Experience points: 1,228,800
 :::
 

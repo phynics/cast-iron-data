@@ -34,13 +34,12 @@ a crown of horns._
 ::: statblock
 Challenge rating: 20
 aura: protective aura (20 ft.)
-blindsense: 60
 Initiative: +6
 Size: large
 Alignment: Neutral good
 Type: outsider
 Perception: +48
-Senses: Darkvision 120 ft., Low-light vision
+Senses: Blindsense 60 ft., Darkvision 120 ft., Low-light vision
 Subtype: Agathion, Extraplanar, Good
 Experience points: 307,200
 :::

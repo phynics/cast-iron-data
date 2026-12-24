@@ -33,7 +33,6 @@ enveloping its victim._
 
 ::: statblock
 Challenge rating: 4
-blindsight: 30
 Size: diminutive
 Initiative: +4
 Alignment: Neutral
@@ -41,6 +40,7 @@ Perception: +0
 Subtype: Aquatic, Swarm
 Type: vermin
 Experience points: 1,200
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense

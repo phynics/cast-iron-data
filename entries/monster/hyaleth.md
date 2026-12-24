@@ -39,9 +39,8 @@ Initiative: +6
 Size: large
 Alignment: Neutral
 Perception: +20
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Thoughtsense 60 ft.
 Subtype: Aquatic
-thoughtsense: 60
 Experience points: 9,600
 :::
 

@@ -35,13 +35,12 @@ legs._
 ::: statblock
 Challenge rating: 9
 aura: infrasonic field (30 ft., DC 17)
-blindsight: 30
 Type: construct
 Initiative: +8
 Size: large
 Alignment: Neutral
 Perception: +20
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 30 ft., Darkvision 60 ft., Low-light vision
 Subtype: Robot
 Experience points: 6,400
 :::

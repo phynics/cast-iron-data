@@ -33,7 +33,6 @@ immense, hate-filled eyes._
 
 ::: statblock
 Challenge rating: 15
-blindsight: 120
 Size: gargantuan
 Initiative: +4
 Alignment: Neutral evil
@@ -41,6 +40,7 @@ Perception: +33
 Subtype: Aquatic
 Type: undead
 Experience points: 51,200
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

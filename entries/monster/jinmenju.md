@@ -36,12 +36,11 @@ look vaguely like human heads._
 ::: statblock
 Challenge rating: 11
 aura: unsettling drone (30 ft., DC 18)
-blindsense: 60
 Size: huge
 Initiative: +3
 Alignment: Neutral
 Perception: +17
-Senses: All-around vision, Low-light vision
+Senses: All-around vision, Blindsense 60 ft., Low-light vision
 Type: plant
 Experience points: 12,800
 :::

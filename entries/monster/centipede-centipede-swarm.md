@@ -37,9 +37,8 @@ Size: diminutive
 Initiative: +4
 Alignment: Neutral
 Perception: +4
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Subtype: Swarm
-tremorsense: 30
 Type: vermin
 Experience points: 1,200
 :::

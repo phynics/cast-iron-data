@@ -34,13 +34,13 @@ approximation of three arms and legs. Its outer skin shimmers with a rainbow of 
 
 ::: statblock
 Challenge rating: 8
-blindsight: 100
 Initiative: +4
 Size: large
 Alignment: Lawful evil
 Type: ooze
 Perception: +11
 Experience points: 4,800
+Senses: Blindsight 100 ft.
 :::
 
 ### Defense

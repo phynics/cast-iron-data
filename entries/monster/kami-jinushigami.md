@@ -37,9 +37,8 @@ Initiative: +11
 Alignment: Neutral
 Type: outsider
 Perception: +38
-Senses: Darkvision 60 ft., True seeing
+Senses: Darkvision 60 ft., Tremorsense 60 ft., True seeing
 Subtype: Earth, Kami, Native
-tremorsense: 60
 Experience points: 307,200
 :::
 

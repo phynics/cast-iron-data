@@ -35,13 +35,12 @@ be._
 ::: statblock
 Challenge rating: 20
 aura: whispers (120 ft., DC 30)
-blindsight: 360
 Type: fey
 Initiative: +20
 Size: large
 Alignment: Neutral evil
 Perception: +37
-Senses: Low-light vision, See in darkness
+Senses: Blindsight 360 ft., Low-light vision, See in darkness
 Subtype: Extraplanar, Incorporeal
 Experience points: 307,200
 :::

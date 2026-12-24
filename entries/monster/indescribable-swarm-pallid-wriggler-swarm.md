@@ -34,12 +34,11 @@ constant, droning snorting._
 ::: statblock
 Challenge rating: 2
 Type: aberration
-blindsense: 30
 Size: diminutive
 Initiative: +2
 Alignment: Neutral evil
 Perception: +11
-Senses: Scent
+Senses: Blindsense 30 ft., Scent
 Subtype: Swarm
 Experience points: 600
 :::

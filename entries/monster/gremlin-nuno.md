@@ -37,8 +37,8 @@ Initiative: +2
 Alignment: Neutral evil
 Perception: +6
 Size: tiny
-tremorsense: 30
 Experience points: 200
+Senses: Tremorsense 30 ft.
 :::
 
 ### Defense

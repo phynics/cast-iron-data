@@ -34,13 +34,12 @@ tails._
 ::: statblock
 Challenge rating: 26
 aura: primal (30 ft.)
-blindsense: 60
 Initiative: +22
 Size: large
 Alignment: Neutral good
 Type: outsider
 Perception: +46
-Senses: Darkvision 60 ft., Detect evil, Detect thoughts, Low-light vision
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect evil, Detect thoughts, Low-light vision
 Subtype: Agathion, Extraplanar, Good
 Experience points: 2,457,600
 :::

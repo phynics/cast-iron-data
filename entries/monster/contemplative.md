@@ -34,13 +34,12 @@ it._
 
 ::: statblock
 Challenge rating: 2
-blindsight: 60
 Initiative: +1
 Size: medium
 Type: Monstrous humanoid
 Alignment: Neutral
 Perception: +10
-Senses: Darkvision 60 ft.
+Senses: Blindsight 60 ft., Darkvision 60 ft.
 Experience points: 600
 :::
 

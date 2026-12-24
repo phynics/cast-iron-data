@@ -34,13 +34,12 @@ cobras for hair._
 
 ::: statblock
 Challenge rating: 20
-blindsight: 60
 Alignment: Chaotic evil
 Initiative: +15
 Size: medium
 Type: Monstrous humanoid
 Perception: +38
-Senses: Darkvision 120 ft., True seeing
+Senses: Blindsight 60 ft., Darkvision 120 ft., True seeing
 Experience points: 307,200
 :::
 

@@ -33,13 +33,12 @@ dozen different wings._
 ::: statblock
 Challenge rating: 22
 aura: [frightful presence](ref/umr/frightful-presence) (300 ft., DC 27)
-blindsense: 300
 Alignment: Chaotic evil
 Size: colossal
 Initiative: +10
 Type: Magical beast
 Perception: +20
-Senses: All-around vision, Darkvision 60 ft., Low-light vision, Scent
+Senses: All-around vision, Blindsense 300 ft., Darkvision 60 ft., Low-light vision, Scent
 Experience points: 614,400
 :::
 

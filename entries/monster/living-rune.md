@@ -34,13 +34,12 @@ before finally assembling into an arcane symbol that flares with untold magical 
 ::: statblock
 Challenge rating: 13
 Type: aberration
-blindsight: 60
 Initiative: +15
 Size: medium
 Alignment: Neutral evil
 Perception: +27
-tremorsense: 60
 Experience points: 25,600
+Senses: Blindsight 60 ft., Tremorsense 60 ft.
 :::
 
 ### Defense

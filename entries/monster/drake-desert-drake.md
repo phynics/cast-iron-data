@@ -39,9 +39,8 @@ Initiative: +6
 Size: large
 Alignment: Neutral evil
 Perception: +12
-Senses: Darkvision 60 ft., Low-light vision, Scent
+Senses: Darkvision 60 ft., Low-light vision, Scent, Tremorsense 30 ft.
 Subtype: Earth
-tremorsense: 30
 Experience points: 4,800
 :::
 

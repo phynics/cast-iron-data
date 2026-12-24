@@ -31,12 +31,11 @@ a deformed spider._
 
 ::: statblock
 Challenge rating: 1/2
-blindsense: 30
 Size: diminutive
 Initiative: +0
 Alignment: Neutral evil
 Perception: +4
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Type: undead
 Experience points: 200
 :::

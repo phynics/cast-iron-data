@@ -33,7 +33,6 @@ teeth tell of the frequency and ferocity with which it uses its bite._
 ::: statblock
 Challenge rating: 1
 Type: animal
-blindsense: 30
 Initiative: +6
 Senses: Blindsense 30 ft., Keen scent
 Size: medium

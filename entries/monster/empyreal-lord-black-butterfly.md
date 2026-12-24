@@ -35,13 +35,12 @@ with twinkling stars._
 ::: statblock
 Challenge rating: 28
 aura: primal aura (30 ft.)
-blindsense: 60
 Alignment: Chaotic good
 Initiative: +19
 Size: large
 Type: outsider
 Perception: +50
-Senses: Darkvision 60 ft., Detect aberration, Detect evil, Detect law, Low-light vision, See in darkness, True seeing
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect aberration, Detect evil, Detect law, Low-light vision, See in darkness, True seeing
 Subtype: Azata, Chaotic, Extraplanar, Good
 Experience points: 4,915,200
 :::

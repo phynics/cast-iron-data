@@ -39,9 +39,8 @@ Size: medium
 Type: Monstrous humanoid
 Alignment: Neutral
 Perception: +8
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Subtype: Earth, Fire
-tremorsense: 30
 Experience points: 800
 :::
 

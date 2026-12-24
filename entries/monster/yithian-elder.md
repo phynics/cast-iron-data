@@ -36,12 +36,11 @@ eyes that glow with ancient, forbidden power._
 ::: statblock
 Challenge rating: 13
 Type: aberration
-blindsense: 60
 Initiative: +3
 Size: large
 Alignment: Lawful neutral
 Perception: +32
-Senses: All-around vision, Darkvision 60 ft.
+Senses: All-around vision, Blindsense 60 ft., Darkvision 60 ft.
 Experience points: 25,600
 :::
 

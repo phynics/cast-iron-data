@@ -33,13 +33,12 @@ _Waves of searing heat ripple from the stony, gem-encrusted hide of this enormou
 
 ::: statblock
 Challenge rating: 16
-blindsense: 60
 Size: colossal
 Initiative: +6
 Type: Magical beast
 Alignment: Neutral
 Perception: +16
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 60 ft., Darkvision 60 ft., Low-light vision
 Subtype: Extraplanar
 Experience points: 76,800
 :::

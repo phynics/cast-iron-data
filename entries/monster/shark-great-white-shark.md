@@ -37,7 +37,6 @@ teeth._
 ::: statblock
 Challenge rating: 4
 Type: animal
-blindsense: 30
 Size: huge
 Initiative: +6
 Alignment: Neutral

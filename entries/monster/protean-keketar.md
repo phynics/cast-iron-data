@@ -37,13 +37,12 @@ thing's reptilian head._
 ::: statblock
 Challenge rating: 17
 aura: spatial riptide (30 ft.)
-blindsense: 60
 Alignment: Chaotic neutral
 Initiative: +5
 Size: large
 Type: outsider
 Perception: +33
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Experience points: 102,400
 :::

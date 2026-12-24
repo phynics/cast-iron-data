@@ -35,13 +35,13 @@ lashes out with tendrils of blue light._
 ::: statblock
 Challenge rating: 16
 aura: magnetic pulse (30 ft., DC 27)
-blindsight: 60
 Size: gargantuan
 Initiative: +0
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 76,800
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

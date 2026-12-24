@@ -33,13 +33,12 @@ sickly-sweet scent fills the swirling air around it._
 ::: statblock
 Challenge rating: 13
 aura: deleriant aura (50 ft.)
-blindsense: 30
 Alignment: Chaotic neutral
 Size: huge
 Initiative: +9
 Type: Magical beast
 Perception: +16
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 30 ft., Darkvision 60 ft., Low-light vision
 Experience points: 25,600
 :::
 

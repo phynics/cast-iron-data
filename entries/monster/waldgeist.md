@@ -35,11 +35,10 @@ looks unsettlingly like that of a gnome._
 
 ::: statblock
 Challenge rating: 8
-greensight: 60
 Initiative: +9
 Alignment: Neutral evil
 Perception: +19
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Greensight 60 ft.
 Size: small
 Subtype: Incorporeal
 Type: undead

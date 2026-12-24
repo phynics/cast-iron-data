@@ -34,12 +34,11 @@ abilities = ["20", "20", "-", "10", "15", "18"]
 
 ::: statblock
 Challenge rating: 8
-blindsight: 60 ft. (breathing creatures only)
 Initiative: +9
 Alignment: Lawful evil
 Size: medium
 Perception: +21
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 60 ft. (breathing creatures only), Darkvision 60 ft., Low-light vision
 Subtype: Augmented humanoid, Vishkanya
 Type: undead
 Experience points: 4,800

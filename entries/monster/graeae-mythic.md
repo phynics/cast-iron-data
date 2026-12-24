@@ -36,13 +36,12 @@ eyeball she clutches in her claws._
 ::: statblock
 Challenge rating: 5
 Mythic rank: 2
-blindsense: 30
 Initiative: +3
 Size: medium
 Type: Monstrous humanoid
 Alignment: Neutral evil
 Perception: +10
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Evil, Mythic
 Experience points: 1,600
 :::

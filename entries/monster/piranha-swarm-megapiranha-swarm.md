@@ -33,9 +33,8 @@ _Within this mass of primeval fish glint innumerable savagely gnashing teeth._
 ::: statblock
 Challenge rating: 6
 Type: animal
-blindsense: 30
 Initiative: +6
-Senses: Keen scent
+Senses: Blindsense 30 ft., Keen scent
 Alignment: Neutral
 Perception: +6
 Subtype: Aquatic, Swarm

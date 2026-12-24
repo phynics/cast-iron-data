@@ -39,9 +39,8 @@ Size: colossal
 Initiative: +14
 Type: ooze
 Perception: +32
-Senses: Darkvision 600 ft.
+Senses: Darkvision 600 ft., Tremorsense 600 ft.
 Subtype: Kaiju, Water
-tremorsense: 600
 Experience points: 6,553,600
 :::
 

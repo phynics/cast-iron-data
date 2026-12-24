@@ -34,12 +34,11 @@ hungrily from the center of a whirlpool._
 ::: statblock
 Challenge rating: 13
 Type: aberration
-blindsight: 60
 Alignment: Chaotic neutral
 Size: gargantuan
 Initiative: +3
 Perception: +23
-Senses: Darkvision 120 ft.
+Senses: Blindsight 60 ft., Darkvision 120 ft.
 Subtype: Aquatic
 Experience points: 25,600
 :::

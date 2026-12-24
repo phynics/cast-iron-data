@@ -40,9 +40,8 @@ Initiative: +10
 Alignment: Lawful evil
 Type: outsider
 Perception: +30
-Senses: Darkvision 60 ft., Scent, True seeing
+Senses: Darkvision 60 ft., Scent, Tremorsense 60 ft., True seeing
 Subtype: Evil, Native
-tremorsense: 60
 Experience points: 153,600
 :::
 

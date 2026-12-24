@@ -33,15 +33,12 @@ _Green smoke billows from the bared teeth and flared nostrils of this muscular, 
 
 ::: statblock
 Challenge rating: 10
-blindsense: 60
-blindsight: 30
 Alignment: Chaotic neutral
 Type: fey
-greensight: 60
 Initiative: +4
 Size: medium
 Perception: +22
-Senses: Greater arcane sight, Low-light vision, Scent, See in darkness, See invisibility
+Senses: Blindsense 60 ft., Blindsight 30 ft., Greater arcane sight, Greensight 60 ft., Low-light vision, Scent, See in darkness, See invisibility
 Subtype: Wild hunt
 Experience points: 9,600
 :::

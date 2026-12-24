@@ -34,12 +34,10 @@ _This towering mass of vegetation balances itself upon several long and misshape
 Challenge rating: 19
 Alignment: Chaotic neutral
 Size: colossal
-greensight: 60
 Initiative: +14
 Perception: +36
-Senses: Low-light vision
+Senses: Greensight 60 ft., Low-light vision, Tremorsense 90 ft.
 Type: plant
-tremorsense: 90
 Experience points: 204,800
 :::
 

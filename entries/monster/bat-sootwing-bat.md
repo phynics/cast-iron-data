@@ -31,13 +31,13 @@ _This bat-like creature has jagged points at the tips of its wings and a long, l
 
 ::: statblock
 Challenge rating: 1/2
-blindsense: 20
 Alignment: Chaotic evil
 Initiative: +1
 Perception: +5
 Size: tiny
 Type: undead
 Experience points: 200
+Senses: Blindsense 20 ft.
 :::
 
 ### Defense

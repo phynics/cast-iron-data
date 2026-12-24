@@ -35,13 +35,12 @@ stare._
 ::: statblock
 Challenge rating: 30
 aura: primal (30 ft.)
-blindsense: 60
 Alignment: Chaotic good
 Initiative: +16
 Size: large
 Type: outsider
 Perception: +43
-Senses: Darkvision 60 ft., Detect evil, Detect poison, Discern lies, Low-light vision, True seeing
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect evil, Detect poison, Discern lies, Low-light vision, True seeing
 Subtype: Azata, Chaotic, Extraplanar, Good
 Experience points: 9,830,400
 :::

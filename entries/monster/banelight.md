@@ -34,13 +34,12 @@ between her hands._
 ::: statblock
 Challenge rating: 12
 aura: banelight (60 ft.)
-blindsight: 60
 Type: fey
 Initiative: +15
 Size: medium
 Alignment: Neutral evil
 Perception: +25
-Senses: Low-light vision
+Senses: Blindsight 60 ft., Low-light vision
 Experience points: 19,200
 :::
 

@@ -35,13 +35,11 @@ from its snapping maw._
 ::: statblock
 Challenge rating: 8
 Type: aberration
-blindsense: 60
-blindsight: 10
 Initiative: +6
 Size: large
 Alignment: Neutral evil
 Perception: +14
-Senses: Hive mind
+Senses: Blindsense 60 ft., Blindsight 10 ft., Hive mind
 Subtype: Hive
 Experience points: 4,800
 :::

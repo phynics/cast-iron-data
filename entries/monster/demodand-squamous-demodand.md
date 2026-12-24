@@ -34,13 +34,12 @@ and a toothy, toad-like head._
 
 ::: statblock
 Challenge rating: 20
-blindsense: 30
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +11
 Type: outsider
 Perception: +43
-Senses: Darkvision 60 ft., Detect good, Detect magic, True seeing
+Senses: Blindsense 30 ft., Darkvision 60 ft., Detect good, Detect magic, True seeing
 Subtype: Chaotic, Demodand, Evil, Extraplanar
 Experience points: 307,200
 :::

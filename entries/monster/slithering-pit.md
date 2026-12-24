@@ -36,13 +36,12 @@ their own accord._
 
 ::: statblock
 Challenge rating: 2
-blindsight: 60
 Initiative: +3
 Size: medium
 Alignment: Neutral
 Type: ooze
 Perception: +2
-Senses: Breach sense
+Senses: Blindsight 60 ft., Breach sense
 Experience points: 600
 :::
 

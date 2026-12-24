@@ -33,13 +33,13 @@ of menace._
 ::: statblock
 Challenge rating: 7
 aura: [frightful presence](ref/umr/frightful-presence) (30 ft., DC 19)
-blindsight: 60
 Initiative: +2
 Alignment: Lawful evil
 Size: medium
 Perception: +16
 Type: undead
 Experience points: 3,200
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

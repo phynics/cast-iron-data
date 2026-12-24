@@ -36,9 +36,8 @@ Initiative: +2
 Size: medium
 Alignment: Neutral
 Perception: +0
-Senses: Scent
+Senses: Scent, Tremorsense 10 ft.
 Type: plant
-tremorsense: 10
 Experience points: 400
 :::
 

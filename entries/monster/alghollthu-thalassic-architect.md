@@ -37,9 +37,8 @@ Initiative: +8
 Size: large
 Alignment: Lawful evil
 Perception: +4
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Subtype: Aquatic
-tremorsense: 60
 Experience points: 9,600
 :::
 

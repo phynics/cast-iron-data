@@ -32,13 +32,12 @@ the air astride a vortex of dust._
 
 ::: statblock
 Challenge rating: 13
-blindsight: 60
 Alignment: Chaotic evil
 Type: fey
 Initiative: +12
 Size: medium
 Perception: +24
-Senses: Low-light vision, Scent
+Senses: Blindsight 60 ft., Low-light vision, Scent
 Subtype: Air
 Experience points: 25,600
 :::

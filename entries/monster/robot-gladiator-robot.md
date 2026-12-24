@@ -35,13 +35,12 @@ ends in a spinning circular blade. Its final two arms grasp a massive chainsaw._
 
 ::: statblock
 Challenge rating: 17
-blindsight: 60
 Type: construct
 Initiative: +5
 Size: medium
 Alignment: Neutral
 Perception: +2
-Senses: Darkvision 60 ft., Low-light vision, Superior optics
+Senses: Blindsight 60 ft., Darkvision 60 ft., Low-light vision, Superior optics
 Subtype: Robot
 Experience points: 102,400
 :::

@@ -33,7 +33,6 @@ _The killing blade of this horrific trap drips with an animated sheen of foul br
 
 ::: statblock
 Challenge rating: 8
-blindsight: 60
 Initiative: -4
 Size: large
 Alignment: Neutral
@@ -41,6 +40,7 @@ Type: ooze
 Perception: -5
 Subtype: Shapechanger
 Experience points: 4,800
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

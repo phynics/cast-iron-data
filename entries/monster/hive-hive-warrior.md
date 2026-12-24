@@ -35,13 +35,11 @@ it has a long, bladed tail._
 ::: statblock
 Challenge rating: 5
 Type: aberration
-blindsense: 60
-blindsight: 10
 Initiative: +6
 Size: medium
 Alignment: Neutral evil
 Perception: +14
-Senses: Hive mind
+Senses: Blindsense 60 ft., Blindsight 10 ft., Hive mind
 Subtype: Hive
 Experience points: 1,600
 :::

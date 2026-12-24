@@ -33,7 +33,6 @@ tendrils below its body._
 
 ::: statblock
 Challenge rating: 17
-blindsight: 120
 Size: colossal
 Initiative: +6
 Alignment: Neutral
@@ -41,6 +40,7 @@ Perception: +7
 Subtype: Aquatic
 Type: vermin
 Experience points: 102,400
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

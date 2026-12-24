@@ -33,12 +33,11 @@ huge tentacles thrash and writhe._
 ::: statblock
 Challenge rating: 13
 Type: aberration
-blindsight: 30
 Size: huge
 Initiative: +5
 Alignment: Neutral
 Perception: +16
-Senses: All-around vision, Darkvision 60 ft.
+Senses: All-around vision, Blindsight 30 ft., Darkvision 60 ft.
 Experience points: 25,600
 :::
 

@@ -33,12 +33,11 @@ elegantly toward the sky._
 
 ::: statblock
 Challenge rating: 2
-blindsight: 30
 Initiative: +3
 Size: medium
 Alignment: Neutral
 Perception: +1
-Senses: Low-light vision
+Senses: Blindsight 30 ft., Low-light vision
 Type: plant
 Experience points: 600
 :::

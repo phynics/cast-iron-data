@@ -38,9 +38,8 @@ Alignment: Lawful evil
 Size: medium
 Type: outsider
 Perception: +46
-Senses: Darkvision 60 ft., Detect chaos, Detect good, See in darkness, True seeing
+Senses: Darkvision 60 ft., Detect chaos, Detect good, See in darkness, Tremorsense 60 ft., True seeing
 Subtype: Devil, Evil, Extraplanar, Lawful
-tremorsense: 60
 Experience points: 4,915,200
 :::
 

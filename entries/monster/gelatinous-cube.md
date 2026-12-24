@@ -33,13 +33,13 @@ cube of slime._
 
 ::: statblock
 Challenge rating: 3
-blindsight: 60
 Initiative: -5
 Size: large
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 800
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

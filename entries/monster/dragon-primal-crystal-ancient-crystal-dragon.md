@@ -37,9 +37,8 @@ Type: dragon
 Size: huge
 Initiative: +4
 Perception: +29
-Senses: Dragon senses
+Senses: Dragon senses, Tremorsense 120 ft.
 Subtype: Earth, Extraplanar
-tremorsense: 120
 Experience points: 51,200
 :::
 

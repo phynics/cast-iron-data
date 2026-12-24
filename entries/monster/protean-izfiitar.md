@@ -33,13 +33,12 @@ _This serpentine monster has six arms and is crowned by a halo of ever-changing 
 ::: statblock
 Challenge rating: 20
 aura: cloak of chaos (DC 27)
-blindsense: 60
 Alignment: Chaotic neutral
 Initiative: +14
 Size: medium
 Type: outsider
 Perception: +36
-Senses: Darkvision 60 ft., Detect law, True seeing
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect law, True seeing
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Experience points: 307,200
 :::

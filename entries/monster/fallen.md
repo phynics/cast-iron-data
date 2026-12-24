@@ -38,12 +38,11 @@ armor and weapons seem quite solid._
 
 ::: statblock
 Challenge rating: 8
-blindsense: 60
 Initiative: +3
 Alignment: Lawful evil
 Size: medium
 Perception: +17
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Incorporeal
 Type: undead
 Experience points: 4,800

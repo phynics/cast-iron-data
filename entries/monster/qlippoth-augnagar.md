@@ -32,13 +32,12 @@ webs of flesh._
 
 ::: statblock
 Challenge rating: 14
-blindsight: 30
 Alignment: Chaotic evil
 Size: huge
 Initiative: +3
 Type: outsider
 Perception: +22
-Senses: Darkvision 60 ft., Scent, True seeing
+Senses: Blindsight 30 ft., Darkvision 60 ft., Scent, True seeing
 Subtype: Chaotic, Evil, Extraplanar, Qlippoth
 Experience points: 38,400
 :::

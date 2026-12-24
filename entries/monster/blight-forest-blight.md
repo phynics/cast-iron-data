@@ -34,7 +34,6 @@ are tipped with thorny claws._
 
 ::: statblock
 Challenge rating: 18
-blindsight: 120
 Alignment: Chaotic evil
 Initiative: +15
 Size: medium
@@ -42,6 +41,7 @@ Type: ooze
 Perception: +26
 Subtype: Blight
 Experience points: 153,600
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

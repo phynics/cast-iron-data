@@ -35,12 +35,11 @@ menacing stinger._
 ::: statblock
 Challenge rating: 6
 Type: dragon
-greensight: 60
 Initiative: +7
 Size: large
 Alignment: Neutral evil
 Perception: +11
-Senses: Darkvision 60 ft., Low-light vision, Scent
+Senses: Darkvision 60 ft., Greensight 60 ft., Low-light vision, Scent
 Subtype: Earth
 Experience points: 2,400
 :::

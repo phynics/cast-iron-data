@@ -33,12 +33,12 @@ circular maw filled with jagged teeth._
 ::: statblock
 Challenge rating: 8
 Type: aberration
-blindsight: 100
 Initiative: +5
 Size: large
 Alignment: Neutral evil
 Perception: +27
 Experience points: 4,800
+Senses: Blindsight 100 ft.
 :::
 
 ### Defense

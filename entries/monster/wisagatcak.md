@@ -37,10 +37,9 @@ Initiative: +7
 Alignment: Lawful evil
 Type: outsider
 Perception: +24
-Senses: See in darkness
+Senses: See in darkness, Tremorsense 30 ft.
 Size: small
 Subtype: Evil, Extraplanar, Lawful
-tremorsense: 30
 Experience points: 38,400
 :::
 

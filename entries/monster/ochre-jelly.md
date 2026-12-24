@@ -32,13 +32,13 @@ slow approach._
 
 ::: statblock
 Challenge rating: 5
-blindsight: 60
 Initiative: -5
 Size: large
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 1,600
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

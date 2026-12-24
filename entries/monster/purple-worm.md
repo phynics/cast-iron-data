@@ -37,8 +37,7 @@ Initiative: -2
 Type: Magical beast
 Alignment: Neutral
 Perception: +18
-Senses: Darkvision 60 ft.
-tremorsense: 60
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Experience points: 19,200
 :::
 

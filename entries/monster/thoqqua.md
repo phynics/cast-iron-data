@@ -39,9 +39,8 @@ Size: medium
 Alignment: Neutral
 Type: outsider
 Perception: +10
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Subtype: Earth, Elemental, Extraplanar, Fire
-tremorsense: 60
 Experience points: 600
 :::
 

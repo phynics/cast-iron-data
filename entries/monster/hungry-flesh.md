@@ -33,13 +33,12 @@ for sustenance._
 
 ::: statblock
 Challenge rating: 3
-blindsight: 60
 Initiative: -3
 Size: large
 Alignment: Neutral
 Type: ooze
 Perception: -5
-Senses: Scent
+Senses: Blindsight 60 ft., Scent
 Experience points: 800
 :::
 

@@ -33,13 +33,13 @@ with a single sharp fingernail._
 
 ::: statblock
 Challenge rating: 1/2
-blindsight: 30
 Initiative: -1
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Size: tiny
 Experience points: 200
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense

@@ -34,8 +34,6 @@ darts quickly forward, shouting curses and swinging its fists._
 
 ::: statblock
 Challenge rating: 3
-blindsense: 60
-blindsight: 30
 Alignment: Chaotic evil
 Initiative: +2
 Perception: +12
@@ -43,6 +41,7 @@ Size: small
 Subtype: Aquatic
 Type: undead
 Experience points: 800
+Senses: Blindsense 60 ft., Blindsight 30 ft.
 :::
 
 ### Defense

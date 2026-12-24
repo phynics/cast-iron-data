@@ -34,13 +34,12 @@ almost to be made of glass._
 
 ::: statblock
 Challenge rating: 16
-blindsight: 30
 Alignment: Chaotic neutral
 Type: dragon
 Size: gargantuan
 Initiative: +2
 Perception: +25
-Senses: Darkvision 120 ft., Low-light vision
+Senses: Blindsight 30 ft., Darkvision 120 ft., Low-light vision
 Subtype: Earth
 Experience points: 76,800
 :::

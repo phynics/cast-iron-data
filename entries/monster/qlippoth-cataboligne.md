@@ -32,13 +32,12 @@ and a mouth yawns in its belly._
 
 ::: statblock
 Challenge rating: 16
-blindsight: 120
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +9
 Type: outsider
 Perception: +26
-Senses: Darkvision 60 ft.
+Senses: Blindsight 120 ft., Darkvision 60 ft.
 Subtype: Chaotic, Evil, Extraplanar, Qlippoth
 Experience points: 76,800
 :::

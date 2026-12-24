@@ -38,9 +38,8 @@ Initiative: +6
 Type: Magical beast
 Alignment: Neutral
 Perception: +16
-Senses: Darkvision 60 ft., Low-light vision, Scent
+Senses: Darkvision 60 ft., Low-light vision, Scent, Thoughtsense 60 ft.
 Subtype: Swarm
-thoughtsense: 60
 Size: tiny
 Experience points: 4,800
 :::

@@ -32,12 +32,11 @@ tentacles connected by a fleshy web._
 
 ::: statblock
 Challenge rating: 1
-blindsight: 90
 Initiative: +6
 Type: Magical beast
 Alignment: Neutral
 Perception: +4
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 90 ft., Darkvision 60 ft., Low-light vision
 Size: small
 Experience points: 400
 :::

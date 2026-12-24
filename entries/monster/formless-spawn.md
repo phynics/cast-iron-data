@@ -34,14 +34,12 @@ into a dark gullet._
 ::: statblock
 Challenge rating: 10
 aura: tendrils (20 ft.)
-blindsight: 120
 Alignment: Chaotic evil
 Size: huge
 Initiative: +9
 Type: ooze
 Perception: +13
-Senses: All-around vision
-tremorsense: 240
+Senses: All-around vision, Blindsight 120 ft., Tremorsense 240 ft.
 Experience points: 9,600
 :::
 

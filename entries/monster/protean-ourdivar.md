@@ -36,13 +36,12 @@ ends in a serpentine tail._
 
 ::: statblock
 Challenge rating: 4
-blindsense: 30
 Alignment: Chaotic neutral
 Initiative: +5
 Size: large
 Type: outsider
 Perception: +10
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Experience points: 1,200
 :::

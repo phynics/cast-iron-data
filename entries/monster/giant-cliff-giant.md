@@ -40,9 +40,8 @@ Initiative: +5
 Size: large
 Alignment: Neutral good
 Perception: +15
-Senses: Low-light vision
+Senses: Low-light vision, Tremorsense 30 ft.
 Subtype: Giant
-tremorsense: 30
 Experience points: 6,400
 :::
 

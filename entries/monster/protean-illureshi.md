@@ -33,13 +33,12 @@ _This anemic protean wears a wizard's robe and garish jewelry._
 ::: statblock
 Challenge rating: 9
 aura: spellwarp aura (30 ft.)
-blindsense: 30
 Alignment: Chaotic neutral
 Initiative: +8
 Size: medium
 Type: outsider
 Perception: +18
-Senses: Arcane sight, Darkvision 60 ft., Detect law
+Senses: Arcane sight, Blindsense 30 ft., Darkvision 60 ft., Detect law
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Experience points: 6,400
 :::

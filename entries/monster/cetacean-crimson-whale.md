@@ -33,12 +33,11 @@ menacingly strong jaws, and blood-red skin._
 ::: statblock
 Challenge rating: 8
 Type: animal
-blindsense: 120
 Size: gargantuan
 Initiative: -2
 Alignment: Neutral
 Perception: +21
-Senses: Low-light vision
+Senses: Blindsense 120 ft., Low-light vision
 Experience points: 4,800
 :::
 

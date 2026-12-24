@@ -35,13 +35,13 @@ tail drips foul-smelling venom and its wide mouth has multiple hinged jaws._
 ::: statblock
 Challenge rating: 16
 aura: virulence (30 ft.)
-blindsense: 120
 Alignment: Chaotic evil
 Size: huge
 Initiative: +9
 Type: Magical beast
 Perception: +30
 Experience points: 76,800
+Senses: Blindsense 120 ft.
 :::
 
 ### Defense

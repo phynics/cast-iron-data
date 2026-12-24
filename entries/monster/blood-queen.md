@@ -35,13 +35,12 @@ arch from its hindquarters._
 
 ::: statblock
 Challenge rating: 23
-blindsight: 120
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +4
 Type: outsider
 Perception: +39
-Senses: Surrogate senses
+Senses: Blindsight 120 ft., Surrogate senses
 Subtype: Native
 Experience points: 819,200
 :::

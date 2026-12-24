@@ -33,13 +33,12 @@ thread and a pair of shears._
 
 ::: statblock
 Challenge rating: 18
-blindsight: 120
 Type: fey
 Initiative: +16
 Size: large
 Alignment: Lawful neutral
 Perception: +30
-Senses: All-around vision, Greater arcane sight, Low-light vision, True seeing
+Senses: All-around vision, Blindsight 120 ft., Greater arcane sight, Low-light vision, True seeing
 Experience points: 153,600
 :::
 

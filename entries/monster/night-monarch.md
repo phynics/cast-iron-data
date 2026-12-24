@@ -34,13 +34,12 @@ drifts from its gigantic wings._
 
 ::: statblock
 Challenge rating: 15
-blindsense: 60
 Alignment: Chaotic good
 Size: huge
 Initiative: +10
 Type: outsider
 Perception: +29
-Senses: Darkvision 120 ft.
+Senses: Blindsense 60 ft., Darkvision 120 ft.
 Subtype: Chaotic, Extraplanar, Good, Herald
 Experience points: 51,200
 :::

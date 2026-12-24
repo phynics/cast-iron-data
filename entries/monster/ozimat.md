@@ -32,13 +32,12 @@ _Chunks of rock spin about a humanoid form of vibrant green light._
 
 ::: statblock
 Challenge rating: 11
-blindsight: 30
 Initiative: +5
 Size: medium
 Alignment: Neutral
 Type: outsider
 Perception: +23
-Senses: Darkvision 60 ft.
+Senses: Blindsight 30 ft., Darkvision 60 ft.
 Subtype: Earth, Elemental, Extraplanar, Incorporeal
 Experience points: 12,800
 :::

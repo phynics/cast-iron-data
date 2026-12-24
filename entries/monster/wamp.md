@@ -34,12 +34,11 @@ eyeless face, pig-like snout, and toothy maw make for a disturbing visage._
 ::: statblock
 Challenge rating: 6
 Type: aberration
-blindsight: 60
 Alignment: Chaotic evil
 Initiative: +2
 Size: medium
 Perception: +11
-Senses: Scent
+Senses: Blindsight 60 ft., Scent
 Experience points: 2,400
 :::
 

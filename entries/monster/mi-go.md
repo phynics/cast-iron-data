@@ -36,12 +36,11 @@ and a tangle of spiky, clawed legs._
 
 ::: statblock
 Challenge rating: 6
-blindsight: 30
 Initiative: +5
 Size: medium
 Alignment: Neutral evil
 Perception: +12
-Senses: Low-light vision
+Senses: Blindsight 30 ft., Low-light vision
 Type: plant
 Experience points: 2,400
 :::

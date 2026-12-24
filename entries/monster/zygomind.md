@@ -33,12 +33,11 @@ _This enormous fungus looks like a cage, and a strange glow emanates from within
 ::: statblock
 Challenge rating: 18
 aura: fascinating aura (300 ft., DC 36, 10 rounds), [stench](ref/umr/stench) (100 ft., DC 29, 2d4 rounds)
-blindsight: 100
 Size: colossal
 Initiative: +7
 Alignment: Neutral
 Perception: +7
-Senses: Low-light vision
+Senses: Blindsight 100 ft., Low-light vision
 Type: plant
 Experience points: 153,600
 :::

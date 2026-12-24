@@ -39,9 +39,8 @@ Size: gargantuan
 Initiative: +14
 Type: outsider
 Perception: +36
-Senses: Darkvision 60 ft., Detect good, Detect law, True seeing
+Senses: Darkvision 60 ft., Detect good, Detect law, Tremorsense 120 ft., True seeing
 Subtype: Chaotic, Evil, Extraplanar, Qlippoth
-tremorsense: 120
 Experience points: 409,600
 :::
 

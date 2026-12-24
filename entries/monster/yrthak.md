@@ -33,13 +33,13 @@ narrow-snouted head._
 
 ::: statblock
 Challenge rating: 9
-blindsight: 120
 Size: huge
 Initiative: +6
 Type: Magical beast
 Alignment: Neutral
 Perception: +18
 Experience points: 6,400
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

@@ -33,7 +33,6 @@ protrusions._
 
 ::: statblock
 Challenge rating: 15
-blindsight: 60
 Alignment: Chaotic evil
 Type: dragon
 Size: huge
@@ -41,6 +40,7 @@ Initiative: +5
 Perception: +22
 Subtype: Chaotic, Evil
 Experience points: 51,200
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

@@ -35,7 +35,6 @@ two long, slimy, claw-tipped tentacles._
 ::: statblock
 Challenge rating: 15
 aura: [stench](ref/umr/stench) (30 ft., DC 23)
-blindsight: 120
 Alignment: Chaotic evil
 Initiative: +12
 Size: medium
@@ -43,6 +42,7 @@ Type: ooze
 Perception: +23
 Subtype: Blight
 Experience points: 51,200
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

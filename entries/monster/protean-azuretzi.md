@@ -36,12 +36,11 @@ reptilian maw is filled with tiny, sharp teeth._
 
 ::: statblock
 Challenge rating: 5
-blindsense: 30
 Alignment: Chaotic neutral
 Initiative: +9
 Type: outsider
 Perception: +11
-Senses: Darkvision 60 ft., Detect law
+Senses: Blindsense 30 ft., Darkvision 60 ft., Detect law
 Size: small
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Experience points: 1,600

@@ -31,13 +31,12 @@ rows of needle-like teeth._
 
 ::: statblock
 Challenge rating: 3
-blindsense: 120
 Initiative: +2
 Size: large
 Type: Magical beast
 Alignment: Neutral
 Perception: +6
-Senses: Low-light vision
+Senses: Blindsense 120 ft., Low-light vision
 Experience points: 800
 :::
 

@@ -35,14 +35,12 @@ spews smoke and roiling lava._
 Challenge rating: 26
 Type: aberration
 aura: cloak of ash (30 ft.), unspeakable presence (300 ft., DC 35)
-blindsight: 120
 Alignment: Chaotic evil
 Size: colossal
 Initiative: +15
 Perception: +45
-Senses: Darkvision 60 ft.
+Senses: Blindsight 120 ft., Darkvision 60 ft., Tremorsense 600 ft.
 Subtype: Chaotic, Evil, Great Old One
-tremorsense: 600
 Experience points: 2,457,600
 :::
 

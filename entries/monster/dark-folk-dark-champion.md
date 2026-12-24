@@ -34,7 +34,6 @@ pale skin and shallow, fleshy hollows where its eyes should be._
 
 ::: statblock
 Challenge rating: 5
-blindsight: 90
 Type: humanoid
 Initiative: +1
 Alignment: Lawful evil
@@ -42,6 +41,7 @@ Size: medium
 Perception: +8
 Subtype: Dark folk
 Experience points: 1,600
+Senses: Blindsight 90 ft.
 :::
 
 ### Defense

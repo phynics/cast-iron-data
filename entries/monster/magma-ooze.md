@@ -33,7 +33,6 @@ _This seething mass of bubbling molten rock churns and moves of its own hungry a
 
 ::: statblock
 Challenge rating: 7
-blindsight: 60
 Initiative: -5
 Size: large
 Alignment: Neutral
@@ -41,6 +40,7 @@ Type: ooze
 Perception: -5
 Subtype: Fire
 Experience points: 3,200
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

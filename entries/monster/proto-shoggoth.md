@@ -38,8 +38,7 @@ Size: medium
 Alignment: Neutral
 Type: ooze
 Perception: +3
-Senses: All-around vision, Low-light vision
-tremorsense: 60
+Senses: All-around vision, Low-light vision, Tremorsense 60 ft.
 Experience points: 12,800
 :::
 

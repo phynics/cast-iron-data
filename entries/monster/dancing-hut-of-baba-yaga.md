@@ -37,13 +37,13 @@ fifteen-foot-tall chicken with gigantic talons caked in mud but sharp as razors.
 ::: statblock
 Challenge rating: 17
 aura: [frightful presence](ref/umr/frightful-presence) (60 ft., DC 30)
-blindsight: 120
 Type: construct
 Size: huge
 Initiative: +12
 Alignment: Neutral
 Perception: +8
 Experience points: 102,400
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

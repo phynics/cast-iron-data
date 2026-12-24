@@ -32,12 +32,11 @@ features of a pig. Its porcine face is eyeless and its nose never stops sniffing
 ::: statblock
 Challenge rating: 2
 aura: honesty (10 ft., DC 13)
-blindsight: 50
 Initiative: +2
 Type: Magical beast
 Alignment: Neutral
 Perception: +9
-Senses: Low-light vision, Scent
+Senses: Blindsight 50 ft., Low-light vision, Scent
 Size: tiny
 Experience points: 600
 :::

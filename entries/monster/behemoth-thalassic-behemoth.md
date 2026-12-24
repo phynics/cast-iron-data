@@ -35,13 +35,12 @@ sea._
 
 ::: statblock
 Challenge rating: 20
-blindsense: 60
 Size: colossal
 Initiative: -1
 Type: Magical beast
 Alignment: Neutral
 Perception: +34
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Aquatic, Behemoth, Water
 Experience points: 307,200
 :::

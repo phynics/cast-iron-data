@@ -32,13 +32,12 @@ _This gaunt mermaid has a long, semi-transparent tail with a vivid red crest and
 
 ::: statblock
 Challenge rating: 3
-blindsense: 30
 Type: humanoid
 Initiative: +9
 Size: medium
 Alignment: Neutral
 Perception: +2
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Aquatic
 Experience points: 800
 :::

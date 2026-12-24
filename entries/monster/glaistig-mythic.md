@@ -43,9 +43,8 @@ Type: fey
 Initiative: +26, Mythic Improved Initiative
 Size: medium
 Perception: +37
-Senses: Low-light vision
+Senses: Low-light vision, Tremorsense 120 ft.
 Subtype: Earth, Mythic
-tremorsense: 120
 Experience points: 409,600
 :::
 

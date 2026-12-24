@@ -39,9 +39,8 @@ Size: gargantuan
 Initiative: +0
 Type: outsider
 Perception: +30
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Subtype: Chaotic, Demon, Evil, Extraplanar
-tremorsense: 60
 Experience points: 51,200
 :::
 

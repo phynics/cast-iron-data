@@ -38,8 +38,7 @@ Initiative: +11
 Size: large
 Type: ooze
 Perception: +19
-Senses: All-around vision, Low-light vision
-tremorsense: 60
+Senses: All-around vision, Low-light vision, Tremorsense 60 ft.
 Experience points: 38,400
 :::
 

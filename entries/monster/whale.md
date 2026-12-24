@@ -34,12 +34,11 @@ immense size._
 ::: statblock
 Challenge rating: 10
 Type: animal
-blindsight: 120
 Size: gargantuan
 Initiative: +2
 Alignment: Neutral
 Perception: +23
-Senses: Low-light vision
+Senses: Blindsight 120 ft., Low-light vision
 Experience points: 9,600
 :::
 

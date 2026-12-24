@@ -35,13 +35,12 @@ shoulders._
 ::: statblock
 Challenge rating: 17
 aura: protective aura
-blindsight: 120
 Initiative: +4
 Size: large
 Alignment: Lawful good
 Type: outsider
 Perception: +31
-Senses: Darkvision 60 ft., Low-light vision, True seeing
+Senses: Blindsight 120 ft., Darkvision 60 ft., Low-light vision, True seeing
 Subtype: Angel, Extraplanar, Good, Lawful
 Experience points: 102,400
 :::

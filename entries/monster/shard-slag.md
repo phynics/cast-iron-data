@@ -35,15 +35,14 @@ burning-hot sword blade._
 ::: statblock
 Challenge rating: 8
 aura: molten form (5 ft., 1d6 fire damage)
-blindsight: 60
 Size: huge
 Initiative: -2
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Subtype: Fire
-tremorsense: 60
 Experience points: 4,800
+Senses: Blindsight 60 ft., Tremorsense 60 ft.
 :::
 
 ### Defense

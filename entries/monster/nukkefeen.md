@@ -32,13 +32,13 @@ _This eerie creature resembles a human with oddly segmented limbs, waxen skin, a
 
 ::: statblock
 Challenge rating: 1
-blindsight: 60
 Type: fey
 Initiative: +2
 Size: medium
 Alignment: Neutral
 Perception: +7
 Experience points: 400
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

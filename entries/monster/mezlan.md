@@ -38,7 +38,6 @@ emerge._
 
 ::: statblock
 Challenge rating: 14
-blindsight: 120
 Initiative: +11
 Size: medium
 Alignment: Neutral
@@ -46,6 +45,7 @@ Type: ooze
 Perception: +20
 Subtype: Shapechanger
 Experience points: 38,400
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

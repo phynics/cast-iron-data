@@ -35,13 +35,12 @@ _Cloaked by wings of darkness, this horrific, skeletal creature appears to burn 
 
 ::: statblock
 Challenge rating: 14
-blindsense: 120
 Type: fey
 Initiative: +13
 Size: large
 Alignment: Lawful evil
 Perception: +21
-Senses: Low-light vision
+Senses: Blindsense 120 ft., Low-light vision
 Subtype: Extraplanar
 Experience points: 38,400
 :::

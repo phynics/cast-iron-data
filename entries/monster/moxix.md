@@ -34,13 +34,12 @@ stains its body._
 ::: statblock
 Challenge rating: 20
 aura: hopedrinker (60 ft.)
-blindsense: 60
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +3
 Type: outsider
 Perception: +33
-Senses: Darkvision 60 ft., See invisibility
+Senses: Blindsense 60 ft., Darkvision 60 ft., See invisibility
 Subtype: Chaotic, Demon, Evil, Extraplanar
 Experience points: 307,200
 :::

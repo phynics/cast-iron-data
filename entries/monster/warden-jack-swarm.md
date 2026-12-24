@@ -36,9 +36,8 @@ Size: fine
 Initiative: +2
 Alignment: Neutral
 Perception: +0
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 30 ft.
 Subtype: Swarm
-tremorsense: 30
 Experience points: 1,200
 :::
 

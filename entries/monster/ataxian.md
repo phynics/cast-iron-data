@@ -35,12 +35,11 @@ aura of tiny bubbles._
 
 ::: statblock
 Challenge rating: 4
-blindsense: 30
 Alignment: Chaotic good
 Initiative: +1
 Type: outsider
 Perception: +8
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Chaotic, Extraplanar, Good
 Size: tiny
 Experience points: 1,200

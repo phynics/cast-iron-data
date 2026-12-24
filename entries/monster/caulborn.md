@@ -37,13 +37,12 @@ fingers on each hand._
 
 ::: statblock
 Challenge rating: 7
-blindsense: 60
 Initiative: +4
 Size: medium
 Alignment: Neutral
 Type: outsider
 Perception: +15
-Senses: Darkvision 60 ft., Thoughtsense
+Senses: Blindsense 60 ft., Darkvision 60 ft., Thoughtsense
 Subtype: Extraplanar
 Experience points: 3,200
 :::

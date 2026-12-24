@@ -33,13 +33,12 @@ in filth and gore._
 
 ::: statblock
 Challenge rating: 7
-blindsight: 60
 Alignment: Chaotic neutral
 Initiative: +11
 Size: large
 Type: Magical beast
 Perception: +12
-Senses: Darkvision 60 ft., Low-light vision, Scent
+Senses: Blindsight 60 ft., Darkvision 60 ft., Low-light vision, Scent
 Experience points: 3,200
 :::
 

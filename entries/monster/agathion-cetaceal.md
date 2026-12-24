@@ -34,13 +34,12 @@ sleek killer whale._
 ::: statblock
 Challenge rating: 15
 aura: protective aura (20 ft.)
-blindsense: 60
 Initiative: +8
 Size: medium
 Alignment: Neutral good
 Type: outsider
 Perception: +28
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 60 ft., Darkvision 60 ft., Low-light vision
 Subtype: Agathion, Aquatic, Extraplanar, Good
 Experience points: 51,200
 :::

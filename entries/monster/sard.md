@@ -33,14 +33,12 @@ dance in the cracks of its bark._
 
 ::: statblock
 Challenge rating: 19
-blindsight: 30
 Alignment: Chaotic evil
 Size: colossal
 Initiative: +8
 Perception: +32
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 30 ft., Darkvision 60 ft., Low-light vision, Tremorsense 30 ft.
 Type: plant
-tremorsense: 30
 Experience points: 204,800
 :::
 

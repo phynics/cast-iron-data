@@ -35,13 +35,12 @@ charges._
 
 ::: statblock
 Challenge rating: 18
-blindsense: 60
 Size: colossal
 Initiative: -2
 Type: Magical beast
 Alignment: Neutral
 Perception: +17
-Senses: Darkvision 60 ft., Low-light vision, Scent
+Senses: Blindsense 60 ft., Darkvision 60 ft., Low-light vision, Scent
 Experience points: 153,600
 :::
 

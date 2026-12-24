@@ -34,14 +34,13 @@ forward with an ameboid life._
 ::: statblock
 Challenge rating: 6
 aura: enliven (15 ft., DC 20), sleep aura (30 ft., DC 20)
-blindsight: 60
 Initiative: -5
 Size: medium
 Alignment: Neutral
 Type: ooze
 Perception: -5
-tremorsense: 60
 Experience points: 2,400
+Senses: Blindsight 60 ft., Tremorsense 60 ft.
 :::
 
 ### Defense

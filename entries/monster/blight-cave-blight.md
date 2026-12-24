@@ -33,7 +33,6 @@ _Muscular tentacles ending in stalagmite-like stingers extend from this pale bro
 
 ::: statblock
 Challenge rating: 19
-blindsight: 120
 Alignment: Chaotic evil
 Initiative: +16
 Size: medium
@@ -41,6 +40,7 @@ Type: ooze
 Perception: +30
 Subtype: Blight
 Experience points: 204,800
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

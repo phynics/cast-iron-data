@@ -33,13 +33,13 @@ another reality._
 
 ::: statblock
 Challenge rating: 2
-blindsight: 60
 Initiative: +1
 Size: medium
 Alignment: Neutral
 Type: ooze
 Perception: +4
 Experience points: 600
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

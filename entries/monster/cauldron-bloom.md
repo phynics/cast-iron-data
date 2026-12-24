@@ -33,14 +33,12 @@ its sloping armored sides, and it exudes a palpable aura of magic._
 
 ::: statblock
 Challenge rating: 15
-blindsight: 120
 Size: colossal
 Initiative: +6
 Alignment: Neutral
 Perception: +33
 Type: plant
-Senses: Low-light vision, True seeing
-tremorsense: 1 mi.
+Senses: Blindsight 120 ft., Low-light vision, Tremorsense 1 mi., True seeing
 Experience points: 51,200
 :::
 

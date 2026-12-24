@@ -32,10 +32,9 @@ Challenge rating: 1/4
 Initiative: +2
 Alignment: Neutral
 Perception: +0
-Senses: Low-light vision
+Senses: Low-light vision, Tremorsense 15 ft.
 Type: plant
 Size: tiny
-tremorsense: 15
 Experience points: 100
 :::
 

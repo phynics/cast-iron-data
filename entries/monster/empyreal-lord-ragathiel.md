@@ -34,13 +34,12 @@ golden armor._
 ::: statblock
 Challenge rating: 26
 aura: holy aura (DC 27), primal aura (30 ft.), protective aura
-blindsense: 60
 Size: huge
 Initiative: +13
 Alignment: Lawful good
 Type: outsider
 Perception: +40
-Senses: Darkvision 60 ft., Detect evil, Low-light vision, True seeing
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect evil, Low-light vision, True seeing
 Subtype: Angel, Extraplanar, Good, Lawful
 Experience points: 2,457,600
 :::

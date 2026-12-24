@@ -34,13 +34,12 @@ tail._
 ::: statblock
 Challenge rating: 27
 aura: toxic breath (30 ft., DC 41), unspeakable presence (300 ft., DC 33)
-blindsight: 120
 Alignment: Chaotic neutral
 Initiative: +22
 Size: large
 Type: Magical beast
 Perception: +43
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 120 ft., Darkvision 60 ft., Low-light vision
 Subtype: Aquatic, Chaotic, Extraplanar, Great Old One
 Experience points: 3,276,800
 :::

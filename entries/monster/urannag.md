@@ -42,8 +42,8 @@ Size: huge
 Initiative: +4
 Perception: +18
 Subtype: Extraplanar
-tremorsense: 60
 Experience points: 4,800
+Senses: Tremorsense 60 ft.
 :::
 
 ### Defense

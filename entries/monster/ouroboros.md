@@ -35,13 +35,12 @@ serpents with countless hissing jaws._
 ::: statblock
 Challenge rating: 21
 aura: hypnotic coils (100 ft., DC 27)
-blindsense: 120
 Size: colossal
 Initiative: +12
 Type: Magical beast
 Alignment: Neutral
 Perception: +23
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 120 ft., Darkvision 60 ft., Low-light vision
 Subtype: Extraplanar
 Experience points: 409,600
 :::

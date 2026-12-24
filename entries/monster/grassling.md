@@ -35,10 +35,9 @@ each with fingers like long blades, and leaves circle its head like a crown._
 Challenge rating: 6
 Alignment: Chaotic neutral
 Type: fey
-greensight: 60
 Initiative: +4
 Perception: +14
-Senses: Low-light vision
+Senses: Greensight 60 ft., Low-light vision
 Size: small
 Experience points: 2,400
 :::

@@ -37,13 +37,12 @@ adorned with metal rings._
 
 ::: statblock
 Challenge rating: 15
-blindsight: 30
 Initiative: +10
 Alignment: Lawful neutral
 Size: medium
 Type: outsider
 Perception: +30
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 30 ft., Darkvision 60 ft., Low-light vision
 Subtype: Extraplanar, Herald, Lawful
 Experience points: 51,200
 :::

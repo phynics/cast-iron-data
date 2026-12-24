@@ -35,12 +35,11 @@ its open, lily-shaped maw._
 ::: statblock
 Challenge rating: 13
 Type: aberration
-blindsight: 100
 Alignment: Chaotic evil
 Size: huge
 Initiative: +4
 Perception: +22
-Senses: Trace teleport 60 ft.
+Senses: Blindsight 100 ft., Trace teleport 60 ft.
 Experience points: 25,600
 :::
 

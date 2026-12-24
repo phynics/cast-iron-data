@@ -33,13 +33,13 @@ an non-existent wind._
 
 ::: statblock
 Challenge rating: 1/2
-blindsight: 60
 Initiative: +4
 Alignment: Neutral evil
 Type: ooze
 Perception: +1
 Size: tiny
 Experience points: 200
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

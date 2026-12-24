@@ -32,12 +32,11 @@ abilities = ["30", "12", "19", "14", "17", "13"]
 ::: statblock
 Challenge rating: 8
 Type: aberration
-blindsense: 10
 Size: huge
 Initiative: +5
 Alignment: Neutral
 Perception: +25
-Senses: Darkvision 60 ft., Scent
+Senses: Blindsense 10 ft., Darkvision 60 ft., Scent
 Experience points: 4,800
 :::
 

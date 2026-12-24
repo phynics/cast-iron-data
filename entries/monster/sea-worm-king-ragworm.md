@@ -37,9 +37,8 @@ Size: gargantuan
 Initiative: +9
 Alignment: Neutral
 Perception: +3
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Subtype: Aquatic
-tremorsense: 60
 Type: vermin
 Experience points: 25,600
 :::

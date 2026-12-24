@@ -38,13 +38,12 @@ flesh._
 
 ::: statblock
 Challenge rating: 19
-blindsight: 60
 Alignment: Chaotic evil
 Size: huge
 Initiative: +12
 Type: outsider
 Perception: +29
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 60 ft., Darkvision 60 ft., Low-light vision
 Subtype: Air, Fire, Native
 Experience points: 204,800
 :::

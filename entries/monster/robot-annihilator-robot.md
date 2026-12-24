@@ -41,9 +41,8 @@ Size: gargantuan
 Initiative: +6
 Alignment: Neutral
 Perception: +24
-Senses: Darkvision 120 ft., Low-light vision
+Senses: Darkvision 120 ft., Low-light vision, Tremorsense 60 ft.
 Subtype: Robot
-tremorsense: 60
 Experience points: 76,800
 :::
 

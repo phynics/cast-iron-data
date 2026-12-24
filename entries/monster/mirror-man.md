@@ -34,13 +34,12 @@ revealed - nothing but a featureless mirror, reflecting a hard, cold world._
 
 ::: statblock
 Challenge rating: 5
-blindsight: 60
 Type: construct
 Initiative: +6
 Size: medium
 Alignment: Neutral evil
 Perception: +12
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 60 ft., Darkvision 60 ft., Low-light vision
 Experience points: 1,600
 :::
 

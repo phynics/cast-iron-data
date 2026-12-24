@@ -31,11 +31,10 @@ abilities = ["3", "15", "10", "3", "14", "2"]
 
 ::: statblock
 Challenge rating: 2
-blindsight: 30
 Initiative: +2
 Alignment: Neutral
 Perception: +8
-Senses: Darkvision 30 ft.
+Senses: Blindsight 30 ft., Darkvision 30 ft.
 Subtype: Swarm
 Size: tiny
 Type: vermin

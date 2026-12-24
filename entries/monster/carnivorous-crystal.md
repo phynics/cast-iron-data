@@ -34,7 +34,6 @@ _The facets of this crystalline formation shift and vibrate, as though in antici
 ::: statblock
 Challenge rating: 11
 aura: subsonic hum (60 ft., DC 22)
-blindsight: 120
 Initiative: -5
 Size: medium
 Alignment: Neutral
@@ -42,6 +41,7 @@ Type: ooze
 Perception: -5
 Subtype: Earth, Extraplanar
 Experience points: 12,800
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

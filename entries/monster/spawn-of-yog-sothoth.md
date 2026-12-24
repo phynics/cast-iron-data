@@ -38,12 +38,11 @@ monstrous stench._
 Challenge rating: 10
 Type: aberration
 aura: [stench](ref/umr/stench) (30 ft., DC 22, 10 rounds)
-blindsight: 30
 Alignment: Chaotic evil
 Initiative: +6
 Size: large
 Perception: +20
-Senses: Darkvision 60 ft.
+Senses: Blindsight 30 ft., Darkvision 60 ft.
 Subtype: Extraplanar
 Experience points: 9,600
 :::

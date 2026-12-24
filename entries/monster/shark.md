@@ -33,7 +33,6 @@ countless teeth._
 ::: statblock
 Challenge rating: 2
 Type: animal
-blindsense: 30
 Initiative: +5
 Senses: Blindsense 30 ft., Keen scent
 Size: large

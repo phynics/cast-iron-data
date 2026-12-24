@@ -34,7 +34,6 @@ tentacles._
 
 ::: statblock
 Challenge rating: 13
-blindsight: 120
 Initiative: +11
 Size: medium
 Alignment: Neutral evil
@@ -42,6 +41,7 @@ Type: ooze
 Perception: +19
 Subtype: Blight
 Experience points: 25,600
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

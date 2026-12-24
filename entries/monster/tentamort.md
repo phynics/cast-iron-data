@@ -33,12 +33,11 @@ which are longer than the rest._
 ::: statblock
 Challenge rating: 4
 Type: aberration
-blindsense: 30
 Initiative: +5
 Size: medium
 Alignment: Neutral
 Perception: +11
-Senses: All-around vision, Darkvision 60 ft.
+Senses: All-around vision, Blindsense 30 ft., Darkvision 60 ft.
 Experience points: 1,200
 :::
 

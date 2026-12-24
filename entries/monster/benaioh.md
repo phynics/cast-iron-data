@@ -34,14 +34,12 @@ creature's body, leaking a steady stream of putrescent slime._
 
 ::: statblock
 Challenge rating: 7
-blindsense: 30
 Type: construct
 Initiative: -1
 Size: large
 Alignment: Neutral
 Perception: -4
-Senses: Darkvision 60 ft., Low-light vision
-tremorsense: 90
+Senses: Blindsense 30 ft., Darkvision 60 ft., Low-light vision, Tremorsense 90 ft.
 Experience points: 3,200
 :::
 
@@ -190,14 +188,13 @@ stories go on to describe guardians with powerful abilities.
 
 ::: statblock
 Challenge rating: 7
-blindsense: 30
 Initiative: -2
 Size: large
 Alignment: Neutral
 Type: ooze
 Perception: -4
-tremorsense: 90
 Experience points: 3,200
+Senses: Blindsense 30 ft., Tremorsense 90 ft.
 :::
 
 ### Defense

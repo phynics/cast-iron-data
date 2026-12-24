@@ -37,9 +37,8 @@ Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +4
 Perception: +33
-Senses: Darksense, Darkvision 120 ft., Detect magic, Low-light vision
+Senses: Darksense, Darkvision 120 ft., Detect magic, Low-light vision, Tremorsense 120 ft.
 Subtype: Extraplanar, Nightshade
-tremorsense: 120
 Type: undead
 Experience points: 153,600
 :::

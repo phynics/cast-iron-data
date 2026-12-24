@@ -37,13 +37,12 @@ legs end in blackened, burnt stumps._
 
 ::: statblock
 Challenge rating: 17
-blindsight: 60
 Alignment: Chaotic evil
 Initiative: +13
 Size: large
 Type: outsider
 Perception: +26
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 60 ft., Darkvision 60 ft., Low-light vision
 Subtype: Cold, Native
 Experience points: 102,400
 :::

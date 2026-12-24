@@ -34,7 +34,6 @@ with a stony club._
 
 ::: statblock
 Challenge rating: 14
-blindsight: 120
 Initiative: +8
 Size: medium
 Alignment: Neutral evil
@@ -42,6 +41,7 @@ Type: ooze
 Perception: +20
 Subtype: Blight
 Experience points: 38,400
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

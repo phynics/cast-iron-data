@@ -37,12 +37,11 @@ experimentation with the black blood has perverted the beast into a terrible new
 ::: statblock
 Challenge rating: 18
 Type: aberration
-blindsight: 100
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +2
 Perception: +25
-Senses: Trace teleport 60 ft.
+Senses: Blindsight 100 ft., Trace teleport 60 ft.
 Subtype: Aquatic
 Experience points: 153,600
 :::

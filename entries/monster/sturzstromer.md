@@ -39,10 +39,9 @@ Alignment: Chaotic neutral
 Initiative: +1
 Type: outsider
 Perception: +33
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 120 ft.
 Subtype: Earth, Elemental, Extraplanar, Swarm
 Size: tiny
-tremorsense: 120
 Experience points: 204,800
 :::
 

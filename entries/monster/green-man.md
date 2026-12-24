@@ -36,7 +36,6 @@ vine._
 ::: statblock
 Challenge rating: 26
 aura: green caress (60 ft., DC 36)
-greensight: 60
 Initiative: +14
 Size: medium
 Alignment: Neutral

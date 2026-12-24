@@ -35,12 +35,11 @@ above its grotesque, misshapen head and its mouth is open in a silent scream._
 ::: statblock
 Challenge rating: 12
 Type: aberration
-blindsense: 120
 Initiative: +8
 Alignment: Lawful evil
 Size: medium
 Perception: +22
-Senses: Darkvision 60 ft.
+Senses: Blindsense 120 ft., Darkvision 60 ft.
 Subtype: Shapechanger
 Experience points: 19,200
 :::

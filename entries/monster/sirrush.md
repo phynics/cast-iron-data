@@ -35,13 +35,12 @@ appear to be made of solid sunlight._
 ::: statblock
 Challenge rating: 21
 aura: radiance (120 ft.)
-blindsense: 60
 Type: dragon
 Size: gargantuan
 Initiative: +6
 Alignment: Neutral good
 Perception: +38
-Senses: Darkvision 120 ft., Low-light vision
+Senses: Blindsense 60 ft., Darkvision 120 ft., Low-light vision
 Subtype: Extraplanar, Good
 Experience points: 409,600
 :::

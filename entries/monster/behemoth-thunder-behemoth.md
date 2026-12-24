@@ -34,15 +34,13 @@ head._
 
 ::: statblock
 Challenge rating: 18
-blindsense: 60
 Size: colossal
 Initiative: -2
 Type: Magical beast
 Alignment: Neutral
 Perception: +27
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft., Tremorsense 60 ft.
 Subtype: Behemoth, Earth
-tremorsense: 60
 Experience points: 153,600
 :::
 

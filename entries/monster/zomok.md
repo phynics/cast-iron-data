@@ -40,10 +40,9 @@ Size: gargantuan
 Initiative: +4
 Alignment: Neutral
 Perception: +26
-Senses: Darkvision 120 ft., Low-light vision
+Senses: Darkvision 120 ft., Low-light vision, Tremorsense 60 ft.
 Type: plant
 Subtype: Extraplanar
-tremorsense: 60
 Experience points: 76,800
 :::
 

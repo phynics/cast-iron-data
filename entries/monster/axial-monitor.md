@@ -34,13 +34,12 @@ torsos are topped with a single head bearing three faces, each set in a bland, s
 
 ::: statblock
 Challenge rating: 15
-blindsight: 30
 Initiative: +7
 Size: large
 Alignment: Lawful neutral
 Type: outsider
 Perception: +41
-Senses: Darkvision 90 ft., True seeing
+Senses: Blindsight 30 ft., Darkvision 90 ft., True seeing
 Subtype: Extraplanar, Lawful
 Experience points: 51,200
 :::

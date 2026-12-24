@@ -33,13 +33,12 @@ _This swarm of droning black flies teems in the semblance of a winged angel with
 ::: statblock
 Challenge rating: 30
 aura: [frightful presence](ref/umr/frightful-presence) (120 ft., DC 39), shield of law (DC 30)
-blindsight: 120
 Initiative: +14
 Size: large
 Alignment: Lawful evil
 Type: outsider
 Perception: +49
-Senses: Darkvision 60 ft., Detect chaos, Detect good, See in darkness, True seeing
+Senses: Blindsight 120 ft., Darkvision 60 ft., Detect chaos, Detect good, See in darkness, True seeing
 Subtype: Devil, Evil, Extraplanar, Lawful
 Experience points: 9,830,400
 :::

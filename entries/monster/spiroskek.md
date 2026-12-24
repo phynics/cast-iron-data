@@ -37,8 +37,7 @@ Initiative: +4
 Type: Magical beast
 Size: medium
 Perception: +12
-Senses: Darkvision 60 ft., Low-light vision
-tremorsense: 60
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 60 ft.
 Experience points: 2,400
 :::
 

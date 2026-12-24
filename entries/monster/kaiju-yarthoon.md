@@ -38,9 +38,8 @@ Size: colossal
 Initiative: +13
 Type: Magical beast
 Perception: +28
-Senses: Low-light vision, Mistsight, See in darkness
+Senses: Low-light vision, Mistsight, See in darkness, Tremorsense 300 ft.
 Subtype: Air, Kaiju
-tremorsense: 300
 Experience points: 1,638,400
 :::
 

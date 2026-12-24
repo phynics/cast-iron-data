@@ -35,13 +35,11 @@ mandibles._
 ::: statblock
 Challenge rating: 10
 Type: aberration
-blindsense: 60
-blindsight: 10
 Size: huge
 Initiative: +8
 Alignment: Neutral evil
 Perception: +22
-Senses: Hive mind
+Senses: Blindsense 60 ft., Blindsight 10 ft., Hive mind
 Subtype: Hive
 Experience points: 9,600
 :::

@@ -37,9 +37,9 @@ Initiative: -2
 Size: large
 Alignment: Neutral
 Perception: +0
-tremorsense: 60
 Type: vermin
 Experience points: 3,200
+Senses: Tremorsense 60 ft.
 :::
 
 ### Defense

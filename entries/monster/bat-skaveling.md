@@ -31,13 +31,13 @@ green glow._
 
 ::: statblock
 Challenge rating: 5
-blindsense: 120
 Alignment: Chaotic evil
 Initiative: +7
 Size: large
 Perception: +14
 Type: undead
 Experience points: 1,600
+Senses: Blindsense 120 ft.
 :::
 
 ### Defense

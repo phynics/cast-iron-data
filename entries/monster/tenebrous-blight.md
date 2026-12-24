@@ -34,12 +34,11 @@ around its enormous cap._
 ::: statblock
 Challenge rating: 6
 aura: tenebrous aura (30 ft.)
-blindsight: 60
 Size: huge
 Initiative: +0
 Alignment: Neutral
 Perception: +2
-Senses: Low-light vision, See in darkness
+Senses: Blindsight 60 ft., Low-light vision, See in darkness
 Type: plant
 Experience points: 2,400
 :::

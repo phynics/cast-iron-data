@@ -32,12 +32,11 @@ its is expression lost and forlorn._
 
 ::: statblock
 Challenge rating: 4
-blindsense: 60
 Alignment: Chaotic evil
 Initiative: +6
 Size: medium
 Perception: +9
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Type: undead
 Experience points: 1,200
 :::

@@ -34,12 +34,11 @@ in the wriggling mass, arrayed around a central draconic skull._
 ::: statblock
 Challenge rating: 26
 aura: unspeakable presence (300 ft., DC 31)
-blindsight: 60
 Size: gargantuan
 Initiative: +24
 Alignment: Neutral evil
 Perception: +40
-Senses: Low-light vision
+Senses: Blindsight 60 ft., Low-light vision
 Type: plant
 Subtype: Aquatic, Evil, Great Old One
 Experience points: 2,457,600

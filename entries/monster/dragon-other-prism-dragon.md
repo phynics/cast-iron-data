@@ -33,13 +33,12 @@ _The facets of this crystalline dragon's body reflect fascinating and sparkling 
 
 ::: statblock
 Challenge rating: 17
-blindsight: 30
 Alignment: Chaotic neutral
 Type: dragon
 Size: huge
 Initiative: +5
 Perception: +28
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 30 ft., Darkvision 60 ft., Low-light vision
 Subtype: Extraplanar
 Experience points: 102,400
 :::

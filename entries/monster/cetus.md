@@ -40,9 +40,8 @@ Size: colossal
 Type: dragon
 Initiative: +5
 Perception: +23
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 120 ft.
 Subtype: Aquatic, Water
-tremorsense: 120
 Experience points: 25,600
 :::
 

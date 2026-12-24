@@ -34,13 +34,12 @@ bird-like monstrosity._
 
 ::: statblock
 Challenge rating: 22
-blindsense: 60
 Size: colossal
 Initiative: +9
 Type: Magical beast
 Alignment: Neutral
 Perception: +31
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Air, Behemoth
 Experience points: 614,400
 :::

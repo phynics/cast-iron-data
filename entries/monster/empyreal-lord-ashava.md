@@ -34,13 +34,12 @@ _This graceful humanoid woman wears a flowing gown of sparkling starlight and a 
 ::: statblock
 Challenge rating: 28
 aura: primal aura (30 ft.)
-blindsense: 60
 Alignment: Chaotic good
 Initiative: +34
 Size: medium
 Type: outsider
 Perception: +46
-Senses: Darkvision 60 ft., Detect evil, Detect law, Low-light vision, See in darkness, True seeing
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect evil, Detect law, Low-light vision, See in darkness, True seeing
 Subtype: Azata, Chaotic, Extraplanar, Good
 Experience points: 4,915,200
 :::

@@ -33,13 +33,12 @@ encompassed all the night sky._
 
 ::: statblock
 Challenge rating: 20
-blindsight: 120
 Initiative: +12
 Size: large
 Alignment: Neutral
 Type: outsider
 Perception: +41
-Senses: Darkvision 120 ft., True seeing
+Senses: Blindsight 120 ft., Darkvision 120 ft., True seeing
 Subtype: Aeon, Extraplanar
 Experience points: 307,200
 :::

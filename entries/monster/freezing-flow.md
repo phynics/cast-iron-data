@@ -33,7 +33,6 @@ _This transparent blue formation of ice is as forbidding as the serpent it resem
 
 ::: statblock
 Challenge rating: 4
-blindsense: 60
 Initiative: -5
 Size: large
 Alignment: Neutral
@@ -41,6 +40,7 @@ Type: ooze
 Perception: -5
 Subtype: Cold, Water
 Experience points: 1,200
+Senses: Blindsense 60 ft.
 :::
 
 ### Defense

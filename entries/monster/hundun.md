@@ -34,12 +34,11 @@ _The wrinkled, blotchy skin of this giant hangs from its body like hooded robes,
 ::: statblock
 Challenge rating: 21
 Type: aberration
-blindsense: 300
 Alignment: Chaotic evil
 Initiative: +10
 Size: large
 Perception: +36
-Senses: Detect law
+Senses: Blindsense 300 ft., Detect law
 Subtype: Chaotic, Extraplanar
 Experience points: 409,600
 :::

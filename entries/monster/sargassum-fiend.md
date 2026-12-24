@@ -34,15 +34,14 @@ algae, continually changing._
 ::: statblock
 Challenge rating: 9
 aura: mirage (300 ft., DC 18)
-blindsense: 60
 Initiative: +6
 Size: large
 Alignment: Neutral
 Perception: +11
 Type: plant
 Subtype: Aquatic
-tremorsense: 120
 Experience points: 6,400
+Senses: Blindsense 60 ft., Tremorsense 120 ft.
 :::
 
 ### Defense

@@ -36,13 +36,12 @@ vicious maw in its reptilian face._
 
 ::: statblock
 Challenge rating: 7
-blindsense: 30
 Alignment: Chaotic neutral
 Initiative: +7
 Size: large
 Type: outsider
 Perception: +15
-Senses: Darkvision 60 ft., Detect law
+Senses: Blindsense 30 ft., Darkvision 60 ft., Detect law
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Experience points: 3,200
 :::

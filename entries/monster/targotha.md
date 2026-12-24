@@ -38,12 +38,11 @@ deep-purple body._
 ::: statblock
 Challenge rating: 15
 Type: aberration
-blindsense: 120
 Size: huge
 Initiative: +1
 Alignment: Neutral
 Perception: +16
-Senses: Darkvision 60 ft.
+Senses: Blindsense 120 ft., Darkvision 60 ft.
 Experience points: 51,200
 :::
 

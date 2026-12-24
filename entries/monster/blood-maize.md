@@ -33,14 +33,12 @@ digs into the soft ground._
 
 ::: statblock
 Challenge rating: 2
-blindsight: 30
 Initiative: +2
 Size: medium
 Alignment: Neutral
 Perception: +4
-Senses: Low-light vision
+Senses: Blindsight 30 ft., Low-light vision, Tremorsense 60 ft.
 Type: plant
-tremorsense: 60
 Experience points: 600
 :::
 

@@ -34,12 +34,11 @@ long, powerful tail._
 ::: statblock
 Challenge rating: 10
 Type: aberration
-blindsight: 60
 Initiative: +5
 Size: medium
 Alignment: Neutral
 Perception: +22
-Senses: Darkvision 60 ft., Scent
+Senses: Blindsight 60 ft., Darkvision 60 ft., Scent
 Subtype: Aquatic
 Experience points: 9,600
 :::

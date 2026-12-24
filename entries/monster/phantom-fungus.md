@@ -31,14 +31,12 @@ gapes along its entire front._
 
 ::: statblock
 Challenge rating: 3
-blindsight: 30
 Initiative: +0
 Size: medium
 Alignment: Neutral
 Perception: +10
-Senses: Low-light vision
+Senses: Blindsight 30 ft., Low-light vision, Tremorsense 60 ft.
 Type: plant
-tremorsense: 60
 Experience points: 800
 :::
 

@@ -37,13 +37,12 @@ its back._
 ::: statblock
 Challenge rating: 15
 aura: maddening whispers (20 ft., DC 24)
-blindsense: 60
 Alignment: Chaotic neutral
 Initiative: +10
 Size: large
 Type: outsider
 Perception: +26
-Senses: Darkvision 60 ft., Detect law
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect law
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Experience points: 51,200
 :::

@@ -38,8 +38,7 @@ Alignment: Chaotic evil
 Size: huge
 Initiative: +10
 Perception: +20
-Senses: Darkvision 120 ft.
-tremorsense: 30
+Senses: Darkvision 120 ft., Tremorsense 30 ft.
 Experience points: 9,600
 :::
 

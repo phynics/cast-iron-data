@@ -31,13 +31,12 @@ _The feet and tongue of this minuscule gold-scaled dragon are stained with ink._
 
 ::: statblock
 Challenge rating: 2
-blindsight: 60
 Size: diminutive
 Type: dragon
 Initiative: +7
 Alignment: Neutral
 Perception: +7
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 60 ft., Darkvision 60 ft., Low-light vision
 Experience points: 600
 :::
 

@@ -34,13 +34,12 @@ withered, like a preserved corpse._
 
 ::: statblock
 Challenge rating: 15
-blindsense: 60
 Initiative: +10
 Size: large
 Alignment: Lawful evil
 Type: outsider
 Perception: +25
-Senses: Darkvision 120 ft., Low-light vision, Scent
+Senses: Blindsense 60 ft., Darkvision 120 ft., Low-light vision, Scent
 Subtype: Evil, Extraplanar, Lawful
 Experience points: 51,200
 :::

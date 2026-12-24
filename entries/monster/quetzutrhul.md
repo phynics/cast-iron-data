@@ -37,11 +37,10 @@ proboscis clutching a dagger._
 ::: statblock
 Challenge rating: 11
 Type: aberration
-blindsight: 60
 Alignment: Chaotic evil
 Initiative: +17
 Perception: +19
-Senses: Detect magic
+Senses: Blindsight 60 ft., Detect magic
 Size: small
 Experience points: 12,800
 :::

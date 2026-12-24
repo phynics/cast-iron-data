@@ -36,13 +36,12 @@ ever-changing patterns._
 
 ::: statblock
 Challenge rating: 8
-blindsight: 30
 Alignment: Chaotic neutral
 Initiative: +10
 Size: medium
 Type: outsider
 Perception: +16
-Senses: Darkvision 60 ft., Detect law
+Senses: Blindsight 30 ft., Darkvision 60 ft., Detect law
 Subtype: Chaotic, Extraplanar, Incorporeal, Protean, Shapechanger
 Experience points: 4,800
 :::

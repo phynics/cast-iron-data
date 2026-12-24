@@ -37,13 +37,12 @@ like burnished gold._
 Challenge rating: 24
 Mythic rank: 10
 aura: frightful presence (300 ft., DC 30), security (1,000 ft.)
-blindsight: 120
 Type: dragon
 Size: gargantuan
 Initiative: +15, Mythic Improved Initiative
 Alignment: Neutral
 Perception: +44
-Senses: Darkvision 120 ft., Detect magic, Detect scrying, Low-light vision, Mistsight
+Senses: Blindsight 120 ft., Darkvision 120 ft., Detect magic, Detect scrying, Low-light vision, Mistsight
 Subtype: Aquatic, Mythic
 Experience points: 1,228,800
 :::

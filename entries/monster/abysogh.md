@@ -34,7 +34,6 @@ taut as if in perpetual convulsion._
 
 ::: statblock
 Challenge rating: 15
-blindsight: 120
 Alignment: Chaotic evil
 Size: gargantuan
 Type: humanoid
@@ -42,6 +41,7 @@ Initiative: +8
 Perception: +12
 Subtype: Giant
 Experience points: 51,200
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

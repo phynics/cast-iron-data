@@ -34,7 +34,6 @@ nucleus to be seen within._
 
 ::: statblock
 Challenge rating: 1
-blindsight: 30
 Initiative: -5
 Alignment: Neutral
 Type: ooze
@@ -42,6 +41,7 @@ Perception: -5
 Size: small
 Subtype: Aquatic
 Experience points: 400
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense

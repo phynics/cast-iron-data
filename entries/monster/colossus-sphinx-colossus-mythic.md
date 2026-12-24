@@ -45,9 +45,8 @@ Size: gargantuan
 Initiative: +5
 Alignment: Neutral
 Perception: +16
-Senses: Darkvision 60 ft., Low-light vision, X-ray vision
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 120 ft., X-ray vision
 Subtype: Colossus, Mythic
-tremorsense: 120
 Experience points: 38,400
 :::
 

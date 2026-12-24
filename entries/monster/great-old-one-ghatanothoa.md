@@ -35,12 +35,11 @@ mountain of madness come to life._
 Challenge rating: 29
 Type: aberration
 aura: unspeakable presence (300 ft., DC 39)
-blindsight: 60
 Size: colossal
 Initiative: +25
 Alignment: Neutral evil
 Perception: +49
-Senses: Darkvision 60 ft., True seeing
+Senses: Blindsight 60 ft., Darkvision 60 ft., True seeing
 Subtype: Chaotic, Evil, Great Old One
 Experience points: 6,553,600
 :::

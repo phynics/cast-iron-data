@@ -32,7 +32,6 @@ other and separating in a riot of oozing momentum._
 
 ::: statblock
 Challenge rating: 1/3
-blindsight: 60
 Initiative: -5
 Alignment: Neutral
 Type: ooze
@@ -40,6 +39,7 @@ Perception: -5
 Subtype: Swarm
 Size: tiny
 Experience points: 135
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

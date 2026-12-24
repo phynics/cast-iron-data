@@ -39,8 +39,7 @@ Size: gargantuan
 Initiative: +0
 Alignment: Lawful evil
 Perception: +22
-Senses: Darkvision 60 ft.
-tremorsense: 60
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Experience points: 9,600
 :::
 

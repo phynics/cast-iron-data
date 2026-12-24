@@ -35,14 +35,12 @@ mace-like club._
 
 ::: statblock
 Challenge rating: 4
-blindsense: 30
 Initiative: -1
 Size: large
 Type: Magical beast
 Alignment: Neutral
 Perception: +5
-Senses: Darkvision 60 ft., Low-light vision, Scent
-tremorsense: 60
+Senses: Blindsense 30 ft., Darkvision 60 ft., Low-light vision, Scent, Tremorsense 60 ft.
 Experience points: 1,200
 :::
 

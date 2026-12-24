@@ -37,7 +37,6 @@ seeming restless and bloodthirsty._
 ::: statblock
 Challenge rating: 3
 Type: animal
-blindsense: 30
 Initiative: +7
 Senses: Blindsense 30 ft., Keen scent, Low-light vision
 Alignment: Neutral

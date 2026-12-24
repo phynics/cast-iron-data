@@ -34,13 +34,12 @@ a massive fanged mouth._
 
 ::: statblock
 Challenge rating: 20
-blindsight: 60
 Alignment: Chaotic evil
 Size: colossal
 Initiative: +9
 Type: outsider
 Perception: +33
-Senses: Darkvision 60 ft.
+Senses: Blindsight 60 ft., Darkvision 60 ft.
 Subtype: Chaotic, Evil, Extraplanar
 Experience points: 307,200
 :::

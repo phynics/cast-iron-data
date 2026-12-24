@@ -31,13 +31,12 @@ _Shimmering knots whirl and twist around a shining nucleus in this mound of gold
 
 ::: statblock
 Challenge rating: 13
-blindsight: 60
 Initiative: -1
 Size: large
 Alignment: Neutral good
 Type: ooze
 Perception: -5
-Senses: Sense evil
+Senses: Blindsight 60 ft., Sense evil
 Experience points: 25,600
 :::
 

@@ -33,7 +33,6 @@ light._
 
 ::: statblock
 Challenge rating: 17
-blindsense: 60
 Initiative: +7
 Size: medium
 Alignment: Neutral evil
@@ -41,6 +40,7 @@ Type: ooze
 Perception: +25
 Subtype: Extraplanar
 Experience points: 102,400
+Senses: Blindsense 60 ft.
 :::
 
 ### Defense

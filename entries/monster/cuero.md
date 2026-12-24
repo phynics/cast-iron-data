@@ -34,12 +34,11 @@ _The pink, fleshy underside of this flat, aquatic creature features a large circ
 ::: statblock
 Challenge rating: 5
 Type: aberration
-blindsense: 30
 Initiative: +6
 Size: large
 Alignment: Neutral
 Perception: +12
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Subtype: Aquatic
 Experience points: 1,600
 :::

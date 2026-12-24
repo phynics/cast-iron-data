@@ -37,13 +37,12 @@ glowing eyes._
 ::: statblock
 Challenge rating: 15
 aura: fate (20 ft.)
-blindsense: 30
 Initiative: +7
 Size: medium
 Alignment: Neutral
 Type: outsider
 Perception: +27
-Senses: Darkvision 60 ft., Detect chaos/evil/good/law, Spiritsense
+Senses: Blindsense 30 ft., Darkvision 60 ft., Detect chaos/evil/good/law, Spiritsense
 Subtype: Extraplanar, Herald, Psychopomp, Shapechanger
 Experience points: 51,200
 :::

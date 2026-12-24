@@ -32,12 +32,11 @@ honey and fruit drape over the bone-white trees of a dead grove buried under hea
 
 ::: statblock
 Challenge rating: 7
-blindsight: 60
 Size: huge
 Initiative: -2
 Alignment: Neutral
 Perception: +10
-Senses: Low-light vision
+Senses: Blindsight 60 ft., Low-light vision
 Type: plant
 Experience points: 3,200
 :::

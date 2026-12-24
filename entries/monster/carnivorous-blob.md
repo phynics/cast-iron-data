@@ -32,14 +32,13 @@ amorphous pseudopods in all directions._
 
 ::: statblock
 Challenge rating: 13
-blindsight: 60
 Size: colossal
 Initiative: +0
 Alignment: Neutral
 Type: ooze
 Perception: -5
-tremorsense: 120
 Experience points: 25,600
+Senses: Blindsight 60 ft., Tremorsense 120 ft.
 :::
 
 ### Defense

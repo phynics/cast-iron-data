@@ -36,15 +36,14 @@ destination._
 ::: statblock
 Challenge rating: 17
 Mythic rank: 7
-blindsight: 120
 Alignment: Chaotic neutral
 Size: gargantuan
 Initiative: -2
 Perception: +32
 Type: plant
 Subtype: Extraplanar, Mythic
-tremorsense: 100
 Experience points: 102,400
+Senses: Blindsight 120 ft., Tremorsense 100 ft.
 :::
 
 ### Defense

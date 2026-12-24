@@ -32,7 +32,6 @@ _The half-formed shape a snarling dog rises out of this pile of grayish foam._
 
 ::: statblock
 Challenge rating: 5
-blindsight: 60
 Initiative: +4
 Size: medium
 Alignment: Neutral
@@ -40,6 +39,7 @@ Type: ooze
 Perception: +2
 Subtype: Shapechanger
 Experience points: 1,600
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

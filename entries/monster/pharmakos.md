@@ -39,9 +39,8 @@ Size: gargantuan
 Initiative: +3
 Alignment: Neutral evil
 Perception: +9
-Senses: Darkvision 60 ft., See invisibility
+Senses: Darkvision 60 ft., See invisibility, Tremorsense 120 ft.
 Subtype: Aquatic
-tremorsense: 120
 Experience points: 51,200
 :::
 

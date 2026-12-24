@@ -35,12 +35,11 @@ all of them hungry for blood._
 ::: statblock
 Challenge rating: 2
 Type: animal
-blindsense: 20
 Size: diminutive
 Initiative: +2
 Alignment: Neutral
 Perception: +15
-Senses: Low-light vision
+Senses: Blindsense 20 ft., Low-light vision
 Subtype: Swarm
 Experience points: 600
 :::

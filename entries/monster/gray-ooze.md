@@ -33,13 +33,13 @@ more as a terrible pseudopod lashes out._
 
 ::: statblock
 Challenge rating: 4
-blindsight: 60
 Initiative: -5
 Size: medium
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 1,200
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

@@ -39,8 +39,7 @@ Alignment: Chaotic good
 Size: huge
 Initiative: +2
 Perception: +22
-Senses: Darkvision 60 ft.
-tremorsense: 100
+Senses: Darkvision 60 ft., Tremorsense 100 ft.
 Experience points: 25,600
 :::
 

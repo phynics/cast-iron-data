@@ -32,7 +32,6 @@ _This sleek, gray predator weaves back and forth through the water with savage g
 ::: statblock
 Challenge rating: 2
 Type: animal
-blindsense: 30
 Initiative: +6
 Size: medium
 Alignment: Neutral

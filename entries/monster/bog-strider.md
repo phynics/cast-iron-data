@@ -40,8 +40,7 @@ Size: medium
 Type: Monstrous humanoid
 Alignment: Neutral
 Perception: +6
-Senses: Darkvision 60 ft.
-tremorsense: 120 ft. (in water)
+Senses: Darkvision 60 ft., Tremorsense 120 ft. (in water)
 Experience points: 600
 :::
 

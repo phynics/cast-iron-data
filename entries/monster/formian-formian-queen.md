@@ -33,14 +33,12 @@ brood._
 
 ::: statblock
 Challenge rating: 17
-blindsense: 30
 Initiative: +6 (+10 with hive mind)
 Size: large
 Alignment: Lawful neutral
 Type: Monstrous humanoid
 Perception: +35 (+39 with hive mind)
-Senses: Darkvision 60 ft., Hive mind
-tremorsense: 60
+Senses: Blindsense 30 ft., Darkvision 60 ft., Hive mind, Tremorsense 60 ft.
 Experience points: 102,400
 :::
 

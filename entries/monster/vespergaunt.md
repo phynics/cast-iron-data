@@ -36,13 +36,12 @@ vapor._
 ::: statblock
 Challenge rating: 12
 aura: madness (60 ft., DC 21)
-blindsight: 60
 Initiative: +9
 Size: medium
 Alignment: Neutral evil
 Type: ooze
 Perception: +19
-Senses: True seeing
+Senses: Blindsight 60 ft., True seeing
 Experience points: 19,200
 :::
 

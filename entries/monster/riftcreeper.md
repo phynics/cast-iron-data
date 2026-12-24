@@ -37,15 +37,14 @@ air in search of prey._
 
 ::: statblock
 Challenge rating: 15
-blindsight: 60
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +12
 Type: ooze
 Perception: +3
 Subtype: Extraplanar
-tremorsense: 120
 Experience points: 51,200
+Senses: Blindsight 60 ft., Tremorsense 120 ft.
 :::
 
 ### Defense

@@ -33,7 +33,6 @@ intelligence._
 ::: statblock
 Challenge rating: 8
 aura: blood feast (30 ft.)
-blindsense: 30
 Size: huge
 Initiative: +2
 Alignment: Lawful evil

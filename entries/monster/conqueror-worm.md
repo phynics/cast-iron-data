@@ -38,8 +38,7 @@ Size: colossal
 Initiative: +11
 Alignment: Neutral evil
 Perception: +37
-Senses: Darkvision 60 ft., True seeing
-tremorsense: 120
+Senses: Darkvision 60 ft., Tremorsense 120 ft., True seeing
 Experience points: 409,600
 :::
 

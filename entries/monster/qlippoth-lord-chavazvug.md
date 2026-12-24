@@ -39,9 +39,8 @@ Size: colossal
 Initiative: +11
 Type: outsider
 Perception: +34
-Senses: Darkvision 60 ft., Detect good, Detect law, True seeing
+Senses: Darkvision 60 ft., Detect good, Detect law, Tremorsense 60 ft., True seeing
 Subtype: Chaotic, Evil, Extraplanar, Qlippoth
-tremorsense: 60
 Experience points: 614,400
 :::
 

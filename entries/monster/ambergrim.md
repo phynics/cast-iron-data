@@ -33,13 +33,12 @@ detritus of the forest churning within._
 
 ::: statblock
 Challenge rating: 6
-blindsight: 60
 Initiative: -5
 Size: medium
 Alignment: Neutral
 Type: ooze
 Perception: -5
-Senses: Low-light vision
+Senses: Blindsight 60 ft., Low-light vision
 Experience points: 2,400
 :::
 

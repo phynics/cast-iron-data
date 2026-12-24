@@ -34,12 +34,11 @@ jaws._
 ::: statblock
 Challenge rating: 2
 Type: animal
-blindsight: 60
 Initiative: +6
 Size: large
 Alignment: Neutral
 Perception: +4
-Senses: Low-light vision
+Senses: Blindsight 60 ft., Low-light vision
 Experience points: 600
 :::
 

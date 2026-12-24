@@ -37,11 +37,10 @@ slender hand._
 Challenge rating: 13
 Alignment: Chaotic neutral
 Type: fey
-greensight: 60
 Initiative: +13
 Size: medium
 Perception: +31
-Senses: Low-light vision, Scent, See in darkness
+Senses: Greensight 60 ft., Low-light vision, Scent, See in darkness
 Subtype: Wild hunt
 Experience points: 25,600
 :::

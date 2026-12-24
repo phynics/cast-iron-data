@@ -34,7 +34,6 @@ around an enormous, toothless maw._
 
 ::: statblock
 Challenge rating: 2
-blindsight: 30
 Initiative: +2
 Size: large
 Alignment: Neutral
@@ -42,6 +41,7 @@ Perception: +0
 Subtype: Aquatic
 Type: vermin
 Experience points: 600
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense

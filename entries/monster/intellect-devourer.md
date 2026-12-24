@@ -33,11 +33,10 @@ looks like a large, glistening brain._
 ::: statblock
 Challenge rating: 8
 Type: aberration
-blindsight: 60
 Alignment: Chaotic evil
 Initiative: +10
 Perception: +19
-Senses: Detect magic
+Senses: Blindsight 60 ft., Detect magic
 Size: small
 Experience points: 4,800
 :::

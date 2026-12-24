@@ -37,13 +37,12 @@ gray-skinned crone._
 
 ::: statblock
 Challenge rating: 11
-blindsight: 60
 Alignment: Chaotic evil
 Initiative: +5
 Size: medium
 Type: Monstrous humanoid
 Perception: +21
-Senses: Scent
+Senses: Blindsight 60 ft., Scent
 Subtype: Cold
 Experience points: 12,800
 :::

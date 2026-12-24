@@ -39,10 +39,9 @@ Challenge rating: 14
 aura: dance of death (40 ft., DC 27)
 Initiative: +13
 Size: large
-lifesense: 60
 Alignment: Neutral evil
 Perception: +29
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense 60 ft.
 Subtype: Incorporeal
 Type: undead
 Experience points: 38,400

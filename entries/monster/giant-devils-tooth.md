@@ -32,12 +32,11 @@ blood-red globules that appear on the brink of rupturing._
 
 ::: statblock
 Challenge rating: 6
-blindsense: 30
 Size: huge
 Initiative: +2
 Alignment: Neutral evil
 Perception: +13
-Senses: Low-light vision
+Senses: Blindsense 30 ft., Low-light vision
 Type: plant
 Experience points: 2,400
 :::

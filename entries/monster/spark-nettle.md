@@ -35,7 +35,6 @@ making a different note in an eerie harmony._
 
 ::: statblock
 Challenge rating: 6
-blindsight: 30
 Initiative: +7
 Size: large
 Type: Magical beast
@@ -43,6 +42,7 @@ Alignment: Neutral
 Perception: +12
 Subtype: Extraplanar
 Experience points: 2,400
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense

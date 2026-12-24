@@ -37,13 +37,12 @@ crown its head._
 Challenge rating: 21
 Mythic rank: 8
 aura: fascination (DC 26, 100 feet)
-blindsense: 60
 Size: colossal
 Initiative: +21, Mythic Improved Initiative
 Type: Magical beast
 Alignment: Neutral
 Perception: +30
-Senses: Darkvision 60 ft., Low-light vision, Scent, See in darkness
+Senses: Blindsense 60 ft., Darkvision 60 ft., Low-light vision, Scent, See in darkness
 Subtype: Aquatic, Extraplanar, Mythic, Shapechanger
 Experience points: 409,600
 :::

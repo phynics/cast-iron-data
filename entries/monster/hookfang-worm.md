@@ -37,9 +37,8 @@ Size: huge
 Initiative: +8
 Alignment: Neutral
 Perception: +3
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Subtype: Aquatic
-tremorsense: 30
 Type: vermin
 Experience points: 3,200
 :::

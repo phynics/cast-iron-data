@@ -40,9 +40,8 @@ Size: colossal
 Initiative: +3
 Type: outsider
 Perception: +23
-Senses: Darkvision 60 ft., Keen scent
+Senses: Darkvision 60 ft., Keen scent, Tremorsense 60 ft.
 Subtype: Chaotic, Extraplanar, Water
-tremorsense: 60
 Experience points: 51,200
 :::
 

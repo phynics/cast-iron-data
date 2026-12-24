@@ -35,12 +35,11 @@ tentacles._
 Challenge rating: 20
 Type: aberration
 aura: madness (60 ft., DC 33)
-blindsight: 100
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +4
 Perception: +43
-Senses: Trace teleport 60 ft.
+Senses: Blindsight 100 ft., Trace teleport 60 ft.
 Experience points: 307,200
 :::
 

@@ -39,8 +39,8 @@ Initiative: +5
 Alignment: Neutral
 Perception: +12
 Type: plant
-tremorsense: 60
 Experience points: 19,200
+Senses: Tremorsense 60 ft.
 :::
 
 ### Defense

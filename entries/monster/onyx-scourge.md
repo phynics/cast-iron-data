@@ -39,9 +39,8 @@ Size: huge
 Initiative: +6
 Type: outsider
 Perception: +27
-Senses: Darkvision 60 ft., See in darkness
+Senses: Darkvision 60 ft., See in darkness, Tremorsense 60 ft.
 Subtype: Earth, Elemental, Extraplanar
-tremorsense: 60
 Experience points: 76,800
 :::
 

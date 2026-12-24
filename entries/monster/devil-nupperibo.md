@@ -29,13 +29,12 @@ abilities = ["10", "10", "10", "-", "11", "4"]
 
 ::: statblock
 Challenge rating: 1
-blindsight: 60
 Initiative: +0
 Alignment: Lawful evil
 Size: medium
 Type: outsider
 Perception: +0
-Senses: Darkvision 60 ft.
+Senses: Blindsight 60 ft., Darkvision 60 ft.
 Subtype: Devil, Evil, Extraplanar, Lawful
 Experience points: 400
 :::

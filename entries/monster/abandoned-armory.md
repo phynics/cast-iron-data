@@ -34,13 +34,12 @@ iron and eldritch sparks._
 
 ::: statblock
 Challenge rating: 13
-blindsense: 120
 Type: construct
 Size: huge
 Initiative: +1
 Alignment: Neutral evil
 Perception: +0
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 120 ft., Darkvision 60 ft., Low-light vision
 Experience points: 25,600
 :::
 

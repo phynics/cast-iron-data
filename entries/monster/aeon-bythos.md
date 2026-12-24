@@ -33,13 +33,12 @@ in its torso._
 
 ::: statblock
 Challenge rating: 16
-blindsense: 60
 Initiative: +8
 Size: large
 Alignment: Neutral
 Type: outsider
 Perception: +30
-Senses: Darkvision 90 ft., Low-light vision
+Senses: Blindsense 60 ft., Darkvision 90 ft., Low-light vision
 Subtype: Aeon, Extraplanar
 Experience points: 76,800
 :::

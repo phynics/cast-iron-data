@@ -32,13 +32,13 @@ mass, seemingly scanning back and forth with each surge of movement._
 
 ::: statblock
 Challenge rating: 9
-blindsight: 60
 Initiative: -5
 Size: large
 Alignment: Neutral
 Type: ooze
 Perception: +7
 Experience points: 6,400
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

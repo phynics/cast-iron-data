@@ -36,10 +36,9 @@ Challenge rating: 7
 Initiative: +10
 Alignment: Neutral
 Perception: +18
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 30 ft.
 Type: plant
 Size: small
-tremorsense: 30
 Experience points: 3,200
 :::
 

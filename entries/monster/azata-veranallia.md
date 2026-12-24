@@ -42,9 +42,8 @@ Initiative: +12
 Size: large
 Type: outsider
 Perception: +35
-Senses: Darkvision 60 ft., Detect animals or plants, Detect evil, Low-light vision, True seeing
+Senses: Darkvision 60 ft., Detect animals or plants, Detect evil, Low-light vision, Tremorsense 60 ft., True seeing
 Subtype: Azata, Chaotic, Extraplanar, Good
-tremorsense: 60
 Experience points: 307,200
 :::
 

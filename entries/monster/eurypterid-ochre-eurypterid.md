@@ -36,10 +36,9 @@ Challenge rating: 1/3
 Initiative: +5
 Alignment: Neutral
 Perception: +1
-Senses: Low-light vision
+Senses: Low-light vision, Tremorsense 30 ft.
 Size: small
 Subtype: Aquatic
-tremorsense: 30
 Type: vermin
 Experience points: 135
 :::

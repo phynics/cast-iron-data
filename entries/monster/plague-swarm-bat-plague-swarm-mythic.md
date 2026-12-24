@@ -40,13 +40,12 @@ deities._
 ::: statblock
 Challenge rating: 17
 Mythic rank: 8
-blindsense: 100
 Size: diminutive
 Initiative: +19/-1, [dual initiative](ref/umr/dual-initiative)
 Type: Magical beast
 Alignment: Neutral evil
 Perception: +34
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 100 ft., Darkvision 60 ft., Low-light vision
 Subtype: Mythic, Swarm
 Experience points: 102,400
 :::

@@ -34,13 +34,12 @@ _This bat-like humanoid has a lean, muscular body covered with fur and two large
 
 ::: statblock
 Challenge rating: 5
-blindsense: 60
 Initiative: +8
 Size: medium
 Type: Monstrous humanoid
 Alignment: Neutral evil
 Perception: +14
-Senses: Darkvision 60 ft., Scent
+Senses: Blindsense 60 ft., Darkvision 60 ft., Scent
 Experience points: 1,600
 :::
 

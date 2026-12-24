@@ -35,13 +35,12 @@ within, and embedded with strange objects._
 
 ::: statblock
 Challenge rating: 11
-blindsight: 30
 Alignment: Chaotic evil
 Initiative: +11
 Size: large
 Type: outsider
 Perception: +16
-Senses: Scent
+Senses: Blindsight 30 ft., Scent
 Subtype: Native, Water
 Experience points: 12,800
 :::

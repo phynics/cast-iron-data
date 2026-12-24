@@ -33,12 +33,11 @@ head rises like a snake's._
 ::: statblock
 Challenge rating: 15
 Type: aberration
-blindsight: 100
 Alignment: Chaotic evil
 Size: gargantuan
 Initiative: +2
 Perception: +25
-Senses: Trace teleport 60 ft.
+Senses: Blindsight 100 ft., Trace teleport 60 ft.
 Experience points: 51,200
 :::
 

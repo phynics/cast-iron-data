@@ -35,13 +35,12 @@ scarred with celestial runes._
 ::: statblock
 Challenge rating: 28
 aura: primal (30 ft.), protective
-blindsense: 120
 Initiative: +13
 Size: large
 Alignment: Lawful good
 Type: outsider
 Perception: +42
-Senses: Darkvision 60 ft., Detect evil, True seeing, Zealous vision
+Senses: Blindsense 120 ft., Darkvision 60 ft., Detect evil, True seeing, Zealous vision
 Subtype: Angel, Extraplanar, Good, Lawful
 Experience points: 4,915,200
 :::

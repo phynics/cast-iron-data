@@ -42,9 +42,8 @@ Size: huge
 Initiative: +11
 Type: ooze
 Perception: +33
-Senses: All-around vision, Darkvision 120 ft., Low-light vision, Scent
+Senses: All-around vision, Darkvision 120 ft., Low-light vision, Scent, Tremorsense 60 ft.
 Subtype: Aquatic
-tremorsense: 60
 Experience points: 204,800
 :::
 

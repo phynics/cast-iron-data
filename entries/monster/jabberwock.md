@@ -36,13 +36,12 @@ and wings in a violent manner._
 ::: statblock
 Challenge rating: 23
 aura: [frightful presence](ref/umr/frightful-presence) (120 ft., DC 31)
-blindsight: 120
 Alignment: Chaotic evil
 Type: dragon
 Size: huge
 Initiative: +5
 Perception: +38
-Senses: Darkvision 120 ft., Low-light vision, Scent, True seeing
+Senses: Blindsight 120 ft., Darkvision 120 ft., Low-light vision, Scent, True seeing
 Subtype: Air, Fire
 Experience points: 819,200
 :::

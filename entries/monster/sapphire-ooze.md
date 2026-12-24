@@ -33,7 +33,6 @@ _This glittering ooze suddenly flexes and bulges as portions of it begin to crys
 
 ::: statblock
 Challenge rating: 2
-blindsight: 30
 Alignment: Chaotic good
 Initiative: +3
 Size: medium
@@ -41,6 +40,7 @@ Type: ooze
 Perception: +3
 Subtype: Extraplanar, Shapechanger
 Experience points: 600
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense

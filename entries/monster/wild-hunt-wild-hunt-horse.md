@@ -36,11 +36,10 @@ in the wind._
 Challenge rating: 11
 Alignment: Chaotic neutral
 Type: fey
-greensight: 60
 Initiative: +4
 Size: large
 Perception: +23
-Senses: Low-light vision, Scent, See in darkness
+Senses: Greensight 60 ft., Low-light vision, Scent, See in darkness
 Subtype: Wild hunt
 Experience points: 12,800
 :::

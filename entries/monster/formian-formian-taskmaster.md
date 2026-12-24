@@ -33,13 +33,12 @@ _This centaur-like creature is equipped with an ant's mandibles and antennae._
 
 ::: statblock
 Challenge rating: 7
-blindsight: 30
 Initiative: +2 (+6 with hive mind)
 Alignment: Lawful neutral
 Size: medium
 Type: Monstrous humanoid
 Perception: +16 (+20 with hive mind)
-Senses: Darkvision 60 ft., Hive mind
+Senses: Blindsight 30 ft., Darkvision 60 ft., Hive mind
 Experience points: 3,200
 :::
 

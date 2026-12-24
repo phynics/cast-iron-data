@@ -36,13 +36,12 @@ single winged entity._
 ::: statblock
 Challenge rating: 23
 Mythic rank: 6
-blindsight: 60
 Size: huge
 Initiative: +16/-4, [dual initiative](ref/umr/dual-initiative)
 Alignment: Neutral
 Type: outsider
 Perception: +34
-Senses: Darkvision 60 ft., Deathwatch, Low-light vision, Scent
+Senses: Blindsight 60 ft., Darkvision 60 ft., Deathwatch, Low-light vision, Scent
 Subtype: Extraplanar, Mythic
 Experience points: 819,200
 :::

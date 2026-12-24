@@ -34,13 +34,12 @@ coil and writhe beneath it._
 ::: statblock
 Challenge rating: 20
 aura: dubiety (60 ft.)
-blindsight: 120
 Size: colossal
 Initiative: +17
 Alignment: Neutral evil
 Type: ooze
 Perception: +17
-Senses: See in darkness
+Senses: Blindsight 120 ft., See in darkness
 Experience points: 307,200
 :::
 

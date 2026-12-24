@@ -34,13 +34,12 @@ eyes glow with a blue light._
 
 ::: statblock
 Challenge rating: 17
-blindsense: 120
 Size: gargantuan
 Initiative: +11
 Type: Magical beast
 Alignment: Neutral
 Perception: +26
-Senses: Darkvision 120 ft., Low-light vision, Scent
+Senses: Blindsense 120 ft., Darkvision 120 ft., Low-light vision, Scent
 Experience points: 102,400
 :::
 

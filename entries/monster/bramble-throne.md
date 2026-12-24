@@ -39,7 +39,6 @@ Alignment: Neutral
 Perception: +17
 Senses: Low-light vision, Thoughtsense, Tremorsense 120 ft.
 Type: plant
-tremorsense: 120
 Experience points: 76,800
 :::
 

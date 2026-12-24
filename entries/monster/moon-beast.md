@@ -34,12 +34,12 @@ snout ending in pink tentacles._
 ::: statblock
 Challenge rating: 11
 Type: aberration
-blindsight: 90
 Alignment: Chaotic evil
 Initiative: +7
 Size: large
 Perception: +21
 Experience points: 12,800
+Senses: Blindsight 90 ft.
 :::
 
 ### Defense

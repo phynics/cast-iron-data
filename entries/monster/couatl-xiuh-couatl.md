@@ -38,9 +38,8 @@ Size: large
 Alignment: Neutral good
 Type: outsider
 Perception: +29
-Senses: Darkvision 60 ft., Detect chaos/evil/good/law
+Senses: Darkvision 60 ft., Detect chaos/evil/good/law, Thoughtsense 60 ft.
 Subtype: Native
-thoughtsense: 60
 Experience points: 19,200
 :::
 

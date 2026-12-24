@@ -34,12 +34,11 @@ its throat, below a circular, toothy maw dripping with luminescent spittle._
 Challenge rating: 15
 Type: aberration
 aura: impossible form (100 ft., DC 27)
-blindsight: 60
 Size: huge
 Initiative: +7
 Alignment: Neutral evil
 Perception: +29
-Senses: Darkvision 60 ft.
+Senses: Blindsight 60 ft., Darkvision 60 ft.
 Experience points: 51,200
 :::
 

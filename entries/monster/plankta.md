@@ -38,9 +38,8 @@ Size: colossal
 Initiative: +5
 Alignment: Neutral evil
 Perception: +31
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 120 ft.
 Subtype: Aquatic, Earth
-tremorsense: 120
 Experience points: 102,400
 :::
 

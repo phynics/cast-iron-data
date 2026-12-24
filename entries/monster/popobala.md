@@ -38,13 +38,12 @@ eye in its noseless face._
 ::: statblock
 Challenge rating: 15
 aura: [frightful presence](ref/umr/frightful-presence) (30 ft., DC 25), [stench](ref/umr/stench) (DC 25, 1d6 minutes)
-blindsense: 60
 Alignment: Chaotic evil
 Initiative: +10
 Size: medium
 Type: Monstrous humanoid
 Perception: +24
-Senses: Darkvision 60 ft.
+Senses: Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Shapechanger
 Experience points: 51,200
 :::

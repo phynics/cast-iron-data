@@ -33,11 +33,10 @@ spider. Blood oozes from the glistening organ._
 
 ::: statblock
 Challenge rating: 4
-blindsense: 30
 Alignment: Chaotic evil
 Initiative: +8
 Perception: +8
-Senses: Darkvision 60 ft.
+Senses: Blindsense 30 ft., Darkvision 60 ft.
 Size: tiny
 Type: undead
 Experience points: 1,200

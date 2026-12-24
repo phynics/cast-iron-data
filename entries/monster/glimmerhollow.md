@@ -35,15 +35,14 @@ as large as a human head._
 ::: statblock
 Challenge rating: 9
 aura: hypnotic lure (30 ft., DC 18)
-blindsight: 30
 Size: huge
 Initiative: -5
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Subtype: Earth, Extraplanar
-tremorsense: 60
 Experience points: 6,400
+Senses: Blindsight 30 ft., Tremorsense 60 ft.
 :::
 
 ### Defense

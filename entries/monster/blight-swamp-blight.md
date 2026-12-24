@@ -35,7 +35,6 @@ five tentacles tipped with stingers._
 ::: statblock
 Challenge rating: 17
 aura: mosquitoes (10 ft., DC 26)
-blindsight: 120
 Initiative: +14
 Alignment: Lawful evil
 Size: medium
@@ -43,6 +42,7 @@ Type: ooze
 Perception: +25
 Subtype: Aquatic, Blight
 Experience points: 102,400
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

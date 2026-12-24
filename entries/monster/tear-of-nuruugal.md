@@ -34,7 +34,6 @@ searing mirage._
 
 ::: statblock
 Challenge rating: 6
-blindsight: 60
 Alignment: Chaotic neutral
 Initiative: -5
 Type: ooze
@@ -42,6 +41,7 @@ Perception: -3
 Size: small
 Subtype: Fire
 Experience points: 2,400
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

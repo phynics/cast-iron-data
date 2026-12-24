@@ -39,9 +39,8 @@ Alignment: Chaotic evil
 Initiative: +24
 Size: large
 Perception: +47
-Senses: Darkvision 60 ft., Low-light vision, True seeing
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 120 ft. (640 ft. when in statue form), True seeing
 Subtype: Aquatic, Chaotic, Evil, Great Old One
-tremorsense: 120 ft. (640 ft. when in statue form)
 Experience points: 4,915,200
 :::
 

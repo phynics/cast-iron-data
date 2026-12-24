@@ -39,9 +39,8 @@ Initiative: +5
 Size: medium
 Type: outsider
 Perception: +26
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 60 ft.
 Subtype: Azata, Chaotic, Earth, Extraplanar, Fire, Good
-tremorsense: 60
 Experience points: 102,400
 :::
 

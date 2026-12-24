@@ -33,13 +33,13 @@ pallid body breaks the surface of dark waters without as much as a ripple._
 
 ::: statblock
 Challenge rating: 15
-blindsight: 150
 Size: colossal
 Initiative: -2
 Type: Magical beast
 Alignment: Neutral
 Perception: +19
 Experience points: 51,200
+Senses: Blindsight 150 ft.
 :::
 
 ### Defense

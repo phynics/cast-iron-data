@@ -40,9 +40,8 @@ Type: fey
 Initiative: +8
 Size: medium
 Perception: +16
-Senses: Darkvision 120 ft., Low-light vision
+Senses: Darkvision 120 ft., Low-light vision, Tremorsense 30 ft. (in water only)
 Subtype: Water
-tremorsense: 30 ft. (in water only)
 Experience points: 3,200
 :::
 

@@ -33,12 +33,11 @@ ground in an unnatural slither._
 
 ::: statblock
 Challenge rating: 3
-blindsight: 30
 Initiative: +0
 Size: large
 Alignment: Neutral
 Perception: +1
-Senses: Low-light vision
+Senses: Blindsight 30 ft., Low-light vision
 Type: plant
 Experience points: 800
 :::

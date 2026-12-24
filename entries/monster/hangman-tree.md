@@ -32,13 +32,13 @@ into nooses, hang from its branches._
 
 ::: statblock
 Challenge rating: 7
-blindsight: 60
 Size: huge
 Initiative: +3
 Alignment: Neutral evil
 Perception: +11
 Type: plant
 Experience points: 3,200
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

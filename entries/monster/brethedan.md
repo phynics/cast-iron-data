@@ -37,12 +37,11 @@ dangling down beneath it._
 ::: statblock
 Challenge rating: 5
 Type: aberration
-blindsense: 120
 Initiative: +0
 Size: large
 Alignment: Neutral
 Perception: +12
-Senses: Darkvision 60 ft.
+Senses: Blindsense 120 ft., Darkvision 60 ft.
 Experience points: 1,600
 :::
 

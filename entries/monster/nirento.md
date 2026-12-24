@@ -32,12 +32,11 @@ its base._
 
 ::: statblock
 Challenge rating: 4
-blindsight: 60
 Initiative: +6
 Size: large
 Alignment: Neutral
 Perception: +7
-Senses: Low-light vision
+Senses: Blindsight 60 ft., Low-light vision
 Type: plant
 Experience points: 1,200
 :::

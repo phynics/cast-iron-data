@@ -39,9 +39,9 @@ Initiative: +2
 Alignment: Neutral
 Perception: +0
 Subtype: Swarm
-tremorsense: 60
 Type: vermin
 Experience points: 1,600
+Senses: Tremorsense 60 ft.
 :::
 
 ### Defense

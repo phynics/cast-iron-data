@@ -30,13 +30,13 @@ _The color and texture of this massive, metallic ooze shift whenever it touches 
 
 ::: statblock
 Challenge rating: 7
-blindsight: 60
 Initiative: -5
 Size: large
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 3,200
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

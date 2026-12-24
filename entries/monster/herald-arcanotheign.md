@@ -37,13 +37,12 @@ form._
 ::: statblock
 Challenge rating: 15
 aura: energy channel (30 ft., DC 26)
-blindsense: 60
 Initiative: +12
 Size: medium
 Alignment: Neutral
 Type: outsider
 Perception: +25
-Senses: Arcane sight, Darkvision 60 ft.
+Senses: Arcane sight, Blindsense 60 ft., Darkvision 60 ft.
 Subtype: Herald, Incorporeal
 Experience points: 51,200
 :::

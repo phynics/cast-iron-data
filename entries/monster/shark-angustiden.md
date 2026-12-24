@@ -33,7 +33,6 @@ enough for a human to stand in, and its body stretches back more than 20 feet._
 ::: statblock
 Challenge rating: 7
 Type: animal
-blindsense: 30
 Size: gargantuan
 Initiative: +1
 Senses: Blindsense 30 ft., Keen scent

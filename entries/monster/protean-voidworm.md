@@ -32,12 +32,11 @@ heat._
 
 ::: statblock
 Challenge rating: 2
-blindsense: 30
 Alignment: Chaotic neutral
 Initiative: +3
 Type: outsider
 Perception: +8
-Senses: Darkvision 30 ft., Detect law
+Senses: Blindsense 30 ft., Darkvision 30 ft., Detect law
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Size: tiny
 Experience points: 600

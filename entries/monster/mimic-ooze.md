@@ -32,13 +32,13 @@ moves, and tendrils of hair flow around its expressionless face._
 
 ::: statblock
 Challenge rating: 9
-blindsight: 60
 Alignment: Chaotic neutral
 Initiative: +11
 Size: medium
 Type: ooze
 Perception: -5
 Experience points: 6,400
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

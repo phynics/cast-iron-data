@@ -34,13 +34,12 @@ white gas occasionally escape the roiling fluid._
 
 ::: statblock
 Challenge rating: 13
-blindsight: 60
 Alignment: Chaotic evil
 Size: huge
 Initiative: +13
 Type: ooze
 Perception: +20
-Senses: Detect good, Detect law, Detect magic
+Senses: Blindsight 60 ft., Detect good, Detect law, Detect magic
 Experience points: 25,600
 :::
 

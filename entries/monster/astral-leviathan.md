@@ -33,13 +33,12 @@ peer out in different directions._
 
 ::: statblock
 Challenge rating: 18
-blindsight: 180
 Size: colossal
 Initiative: +6
 Alignment: Neutral
 Type: outsider
 Perception: +31
-Senses: Astral locating, Darkvision 60 ft., Low-light vision
+Senses: Astral locating, Blindsight 180 ft., Darkvision 60 ft., Low-light vision
 Subtype: Extraplanar
 Experience points: 153,600
 :::

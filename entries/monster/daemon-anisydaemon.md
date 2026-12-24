@@ -36,13 +36,12 @@ eyeless face._
 ::: statblock
 Challenge rating: 13
 aura: worry (30 ft., DC 22)
-blindsight: 60
 Initiative: +8
 Size: large
 Alignment: Neutral evil
 Type: outsider
 Perception: +21
-Senses: Arcane sight, Detect good
+Senses: Arcane sight, Blindsight 60 ft., Detect good
 Subtype: Daemon, Evil, Extraplanar
 Experience points: 25,600
 :::

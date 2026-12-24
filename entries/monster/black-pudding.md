@@ -33,13 +33,13 @@ darkly before surging forward._
 
 ::: statblock
 Challenge rating: 7
-blindsight: 60
 Size: huge
 Initiative: -5
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Experience points: 3,200
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

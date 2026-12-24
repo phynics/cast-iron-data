@@ -34,13 +34,12 @@ tentacles surrounding its octopus-like beak._
 
 ::: statblock
 Challenge rating: 14
-blindsense: 60
 Type: construct
 Size: huge
 Initiative: +9
 Alignment: Neutral
 Perception: +8
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 60 ft., Darkvision 60 ft., Low-light vision
 Subtype: Clockwork
 Experience points: 38,400
 :::

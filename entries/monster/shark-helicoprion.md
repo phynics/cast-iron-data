@@ -34,7 +34,6 @@ brutal farther out._
 ::: statblock
 Challenge rating: 6
 Type: animal
-blindsense: 30
 Initiative: +8
 Senses: Blindsense 30 ft., Keen scent
 Size: large

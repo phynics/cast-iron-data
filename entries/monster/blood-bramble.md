@@ -37,9 +37,8 @@ Initiative: +13
 Size: large
 Alignment: Neutral
 Perception: +14
-Senses: Low-light vision
+Senses: Low-light vision, Tremorsense 30 ft.
 Type: plant
-tremorsense: 30
 Experience points: 9,600
 :::
 

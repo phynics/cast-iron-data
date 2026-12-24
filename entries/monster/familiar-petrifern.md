@@ -33,13 +33,13 @@ feet._
 
 ::: statblock
 Challenge rating: 1/6
-blindsight: 30
 Size: diminutive
 Initiative: -1
 Alignment: Neutral
 Perception: -2
 Type: plant
 Experience points: 65
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense

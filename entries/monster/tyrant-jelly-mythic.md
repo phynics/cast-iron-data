@@ -36,7 +36,6 @@ brain._
 ::: statblock
 Challenge rating: 9
 Mythic rank: 3
-blindsight: 60
 Initiative: +2, Mythic Improved Initiative
 Size: large
 Alignment: Neutral
@@ -44,6 +43,7 @@ Type: ooze
 Perception: +11
 Subtype: Mythic
 Experience points: 6,400
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

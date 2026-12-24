@@ -36,9 +36,8 @@ Initiative: +3
 Size: large
 Alignment: Neutral evil
 Perception: +26
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 100 ft.
 Subtype: Earth
-tremorsense: 100
 Type: undead
 Experience points: 19,200
 :::

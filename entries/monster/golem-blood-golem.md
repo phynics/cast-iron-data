@@ -33,13 +33,12 @@ form._
 
 ::: statblock
 Challenge rating: 6
-blindsight: 60
 Type: construct
 Initiative: +4
 Size: medium
 Alignment: Neutral
 Perception: +2
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsight 60 ft., Darkvision 60 ft., Low-light vision
 Experience points: 2,400
 :::
 

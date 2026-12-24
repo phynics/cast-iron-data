@@ -38,8 +38,7 @@ Size: large
 Type: Magical beast
 Alignment: Neutral
 Perception: +16
-Senses: Darkvision 60 ft., Low-light vision
-tremorsense: 60
+Senses: Darkvision 60 ft., Low-light vision, Tremorsense 60 ft.
 Experience points: 12,800
 :::
 

@@ -38,13 +38,12 @@ its razor-sharp teeth._
 
 ::: statblock
 Challenge rating: 3
-blindsense: 30
 Initiative: +3
 Size: medium
 Type: Monstrous humanoid
 Alignment: Neutral evil
 Perception: +8
-Senses: Darkvision 60 ft., Low-light vision
+Senses: Blindsense 30 ft., Darkvision 60 ft., Low-light vision
 Subtype: Aquatic
 Experience points: 800
 :::

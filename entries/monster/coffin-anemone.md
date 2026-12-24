@@ -33,7 +33,6 @@ surrounding a soft, pale blue center._
 
 ::: statblock
 Challenge rating: 1
-blindsight: 30
 Initiative: +2
 Size: medium
 Alignment: Neutral
@@ -41,6 +40,7 @@ Perception: +0
 Subtype: Aquatic
 Type: vermin
 Experience points: 400
+Senses: Blindsight 30 ft.
 :::
 
 ### Defense

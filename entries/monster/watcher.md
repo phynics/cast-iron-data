@@ -32,13 +32,12 @@ single red eye._
 
 ::: statblock
 Challenge rating: 22
-blindsight: 120
 Size: gargantuan
 Initiative: +12
 Alignment: Lawful neutral
 Type: outsider
 Perception: +51
-Senses: See in darkness, True seeing
+Senses: Blindsight 120 ft., See in darkness, True seeing
 Experience points: 614,400
 :::
 

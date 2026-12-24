@@ -33,7 +33,6 @@ by a rapidly lashing tendril._
 
 ::: statblock
 Challenge rating: 5
-blindsense: 60
 Size: fine
 Initiative: +1
 Alignment: Neutral
@@ -41,6 +40,7 @@ Perception: +0
 Type: plant
 Subtype: Swarm
 Experience points: 1,600
+Senses: Blindsense 60 ft.
 :::
 
 ### Defense

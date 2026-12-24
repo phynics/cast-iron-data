@@ -32,13 +32,12 @@ _This two-headed monstrosity has vast wings and a long tail covered in a forest 
 
 ::: statblock
 Challenge rating: 27
-blindsense: 30
 Alignment: Chaotic neutral
 Size: colossal
 Initiative: +11
 Type: Magical beast
 Perception: +38
-Senses: Darkvision 600 ft., Low-light vision
+Senses: Blindsense 30 ft., Darkvision 600 ft., Low-light vision
 Subtype: Air, Kaiju
 Experience points: 3,276,800
 :::

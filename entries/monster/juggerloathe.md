@@ -37,8 +37,7 @@ Size: gargantuan
 Initiative: +5
 Type: Magical beast
 Perception: +16
-Senses: Darkvision 120 ft., Low-light vision, Scent
-tremorsense: 120
+Senses: Darkvision 120 ft., Low-light vision, Scent, Tremorsense 120 ft.
 Experience points: 76,800
 :::
 

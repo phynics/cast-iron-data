@@ -40,8 +40,7 @@ Initiative: +7
 Size: large
 Type: Monstrous humanoid
 Perception: +18
-Senses: Darkvision 60 ft.
-tremorsense: 30
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Experience points: 6,400
 :::
 

@@ -33,12 +33,11 @@ filled with sharp teeth._
 ::: statblock
 Challenge rating: 12
 Type: animal
-blindsense: 60
 Size: gargantuan
 Initiative: +5
 Alignment: Neutral
 Perception: +25
-Senses: Low-light vision
+Senses: Blindsense 60 ft., Low-light vision
 Experience points: 19,200
 :::
 

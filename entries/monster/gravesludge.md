@@ -32,7 +32,6 @@ soil._
 
 ::: statblock
 Challenge rating: 12
-blindsight: 60
 Initiative: +10
 Senses: Blindsight 60 ft., Lifesense
 Size: medium

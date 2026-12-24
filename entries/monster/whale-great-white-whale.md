@@ -34,12 +34,11 @@ hide is laced with scars._
 ::: statblock
 Challenge rating: 14
 Type: animal
-blindsight: 120
 Size: colossal
 Initiative: -2
 Alignment: Neutral
 Perception: +13
-Senses: Low-light vision
+Senses: Blindsight 120 ft., Low-light vision
 Experience points: 38,400
 :::
 

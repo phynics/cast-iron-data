@@ -34,7 +34,6 @@ icy stingers._
 
 ::: statblock
 Challenge rating: 16
-blindsight: 120
 Initiative: +14
 Size: medium
 Alignment: Neutral evil
@@ -42,6 +41,7 @@ Type: ooze
 Perception: +24
 Subtype: Blight, Cold
 Experience points: 76,800
+Senses: Blindsight 120 ft.
 :::
 
 ### Defense

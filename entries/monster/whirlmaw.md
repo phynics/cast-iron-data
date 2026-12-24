@@ -38,8 +38,7 @@ Initiative: +10
 Size: medium
 Alignment: Neutral
 Perception: +8
-Senses: Darkvision 60 ft., Keen sight
-tremorsense: 30
+Senses: Darkvision 60 ft., Keen sight, Tremorsense 30 ft.
 Experience points: 4,800
 :::
 

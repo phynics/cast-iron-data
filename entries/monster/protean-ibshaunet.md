@@ -34,13 +34,12 @@ insubstantial fire._
 ::: statblock
 Challenge rating: 11
 aura: corrosive aura (30 ft., DC 19)
-blindsense: 30
 Alignment: Chaotic neutral
 Size: huge
 Initiative: +7
 Type: outsider
 Perception: +19
-Senses: Darkvision 60 ft., Detect law
+Senses: Blindsense 30 ft., Darkvision 60 ft., Detect law
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Experience points: 12,800
 :::

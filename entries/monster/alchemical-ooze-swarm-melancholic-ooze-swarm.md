@@ -29,7 +29,6 @@ abilities = ["14", "1", "18", "-", "1", "1"]
 
 ::: statblock
 Challenge rating: 1
-blindsight: 60
 Initiative: -5
 Alignment: Neutral
 Type: ooze
@@ -37,6 +36,7 @@ Perception: -5
 Subtype: Swarm
 Size: tiny
 Experience points: 400
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

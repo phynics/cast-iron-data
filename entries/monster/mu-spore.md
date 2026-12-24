@@ -32,12 +32,11 @@ cavern._
 
 ::: statblock
 Challenge rating: 21
-blindsight: 240
 Alignment: Chaotic neutral
 Size: colossal
 Initiative: +3
 Perception: +43
-Senses: Low-light vision
+Senses: Blindsight 240 ft., Low-light vision
 Type: plant
 Experience points: 409,600
 :::

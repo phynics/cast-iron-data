@@ -37,9 +37,8 @@ Alignment: Chaotic evil
 Initiative: +8
 Size: medium
 Perception: +18
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Tremorsense 60 ft.
 Subtype: Earth
-tremorsense: 60
 Type: undead
 Experience points: 4,800
 :::

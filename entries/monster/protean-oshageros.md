@@ -33,13 +33,12 @@ its back._
 
 ::: statblock
 Challenge rating: 13
-blindsense: 30
 Alignment: Chaotic neutral
 Initiative: +11
 Size: medium
 Type: outsider
 Perception: +24
-Senses: Darkvision 60 ft., Detect law
+Senses: Blindsense 30 ft., Darkvision 60 ft., Detect law
 Subtype: Chaotic, Extraplanar, Protean, Shapechanger
 Experience points: 25,600
 :::

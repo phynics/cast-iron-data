@@ -39,12 +39,11 @@ welcoming._
 Challenge rating: 20
 Type: aberration
 aura: [frightful presence](ref/umr/frightful-presence) (30 ft., DC 27)
-blindsight: 30
 Alignment: Chaotic evil
 Size: huge
 Initiative: +14
 Perception: +34
-Senses: All-around vision, Darkvision 60 ft., Low-light vision, See invisibility
+Senses: All-around vision, Blindsight 30 ft., Darkvision 60 ft., Low-light vision, See invisibility
 Subtype: Aquatic
 Experience points: 307,200
 :::

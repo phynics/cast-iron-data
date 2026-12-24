@@ -33,13 +33,12 @@ _This beautiful, woman moves with impossible grace, a knowing smile on her lips.
 
 ::: statblock
 Challenge rating: 16
-blindsight: 120
 Alignment: Chaotic good
 Type: fey
 Initiative: +12
 Size: medium
 Perception: +22
-Senses: Low-light vision
+Senses: Blindsight 120 ft., Low-light vision
 Experience points: 76,800
 :::
 

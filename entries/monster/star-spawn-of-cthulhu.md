@@ -38,12 +38,11 @@ writhing mass of tentacles._
 Challenge rating: 20
 Type: aberration
 aura: [frightful presence](ref/umr/frightful-presence) (150 ft., DC 29)
-blindsight: 30
 Alignment: Chaotic evil
 Size: huge
 Initiative: +5
 Perception: +37
-Senses: Darkvision 60 ft.
+Senses: Blindsight 30 ft., Darkvision 60 ft.
 Experience points: 307,200
 :::
 

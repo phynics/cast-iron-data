@@ -34,7 +34,6 @@ darts from the center._
 
 ::: statblock
 Challenge rating: 9
-blindsight: 60
 Size: gargantuan
 Initiative: +4
 Alignment: Neutral
@@ -42,6 +41,7 @@ Perception: +1
 Subtype: Aquatic
 Type: vermin
 Experience points: 6,400
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

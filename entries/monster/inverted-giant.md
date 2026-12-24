@@ -31,7 +31,6 @@ abilities = ["29", "14", "20", "9", "11", "16"]
 ::: statblock
 Challenge rating: 11
 aura: fear aura (60 ft., DC 21)
-blindsight: 60
 Alignment: Chaotic evil
 Size: huge
 Type: humanoid
@@ -39,6 +38,7 @@ Initiative: +6
 Perception: +9
 Subtype: Giant
 Experience points: 12,800
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense

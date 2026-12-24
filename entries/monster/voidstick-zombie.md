@@ -36,10 +36,9 @@ Challenge rating: 12
 aura: sacrilegious aura
 Alignment: Chaotic evil
 Initiative: +4
-lifesense: 60
 Size: medium
 Perception: +10
-Senses: Darkvision 60 ft.
+Senses: Darkvision 60 ft., Lifesense 60 ft.
 Type: undead
 Experience points: 19,200
 :::

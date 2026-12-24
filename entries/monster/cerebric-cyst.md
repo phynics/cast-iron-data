@@ -37,9 +37,9 @@ Initiative: +6
 Alignment: Neutral evil
 Type: ooze
 Perception: +16
-thoughtsense: 30
 Size: tiny
 Experience points: 3,200
+Senses: Thoughtsense 30 ft.
 :::
 
 ### Defense

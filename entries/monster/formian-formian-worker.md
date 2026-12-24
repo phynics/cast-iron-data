@@ -31,12 +31,11 @@ _This small, centaur-like ant creature bears a huge, bulging sack on its armored
 
 ::: statblock
 Challenge rating: 1/2
-blindsense: 30
 Initiative: +0 (+4 with hive mind)
 Alignment: Lawful neutral
 Type: Monstrous humanoid
 Perception: +4 (+8 with hive mind)
-Senses: Darkvision 60 ft., Hive mind
+Senses: Blindsense 30 ft., Darkvision 60 ft., Hive mind
 Size: small
 Experience points: 200
 :::

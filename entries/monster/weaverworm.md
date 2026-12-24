@@ -39,8 +39,7 @@ Size: huge
 Initiative: +18
 Alignment: Neutral evil
 Perception: +10
-Senses: Darkvision 60 ft.
-tremorsense: 30
+Senses: Darkvision 60 ft., Tremorsense 30 ft.
 Experience points: 4,800
 :::
 

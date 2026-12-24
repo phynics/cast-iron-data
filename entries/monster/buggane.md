@@ -38,8 +38,7 @@ Initiative: +3
 Size: large
 Type: Monstrous humanoid
 Perception: +9
-Senses: Scent
-tremorsense: 60
+Senses: Scent, Tremorsense 60 ft.
 Experience points: 1,600
 :::
 

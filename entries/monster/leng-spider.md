@@ -39,9 +39,8 @@ Size: huge
 Initiative: +13
 Type: Magical beast
 Perception: +21
-Senses: Arcane sight, Darkvision 60 ft., Low-light vision
+Senses: Arcane sight, Darkvision 60 ft., Low-light vision, Tremorsense 60 ft.
 Subtype: Extraplanar
-tremorsense: 60
 Experience points: 38,400
 :::
 

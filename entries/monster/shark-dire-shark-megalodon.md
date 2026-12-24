@@ -34,7 +34,6 @@ swallowing a horse whole._
 ::: statblock
 Challenge rating: 9
 Type: animal
-blindsense: 30
 Size: gargantuan
 Initiative: +6
 Senses: Blindsense 30 ft., Keen scent

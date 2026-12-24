@@ -33,13 +33,12 @@ _Blue-gray wings extend over the jeweled bangles and gossamer veils of this andr
 ::: statblock
 Challenge rating: 29
 aura: primal aura (30 ft.), protective aura (20 ft.)
-blindsense: 60
 Initiative: +16
 Size: medium
 Alignment: Neutral good
 Type: outsider
 Perception: +49
-Senses: Darkvision 60 ft., Detect evil, Low-light vision, True seeing
+Senses: Blindsense 60 ft., Darkvision 60 ft., Detect evil, Low-light vision, True seeing
 Subtype: Angel, Extraplanar, Good
 Experience points: 6,553,600
 :::

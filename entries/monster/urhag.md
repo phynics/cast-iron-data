@@ -33,12 +33,11 @@ whip-thin tail ends in a slender stinger._
 ::: statblock
 Challenge rating: 3
 Type: aberration
-blindsense: 30
 Initiative: +5
 Size: medium
 Alignment: Neutral evil
 Perception: +10
-Senses: See in darkness
+Senses: Blindsense 30 ft., See in darkness
 Experience points: 800
 :::
 

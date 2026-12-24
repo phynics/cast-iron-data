@@ -33,13 +33,13 @@ attack._
 
 ::: statblock
 Challenge rating: 4
-blindsense: 60
 Initiative: +4
 Alignment: Neutral
 Type: ooze
 Perception: +7
 Size: small
 Experience points: 1,200
+Senses: Blindsense 60 ft.
 :::
 
 ### Defense

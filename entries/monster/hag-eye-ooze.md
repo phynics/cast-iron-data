@@ -36,13 +36,13 @@ mass, ready to strike._
 
 ::: statblock
 Challenge rating: 3
-blindsight: 60
 Initiative: -5
 Alignment: Neutral
 Type: ooze
 Perception: -5
 Size: small
 Experience points: 800
+Senses: Blindsight 60 ft.
 :::
 
 ### Defense
