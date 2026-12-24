@@ -30,7 +30,7 @@ slithering tail._
 - [Greater ice elemental](ref/carried/bestiary-2/monsters/elemental/ice/greater) (CR 9)
 - [Elder ice elemental](ref/carried/bestiary-2/monsters/elemental/ice/elder) (CR 11)
 
-### Ecology
+## Ecology
 
 ::: statblock
 Environment: any land or water ([Plane of Water](ref/rule/plane-of-water))
@@ -38,7 +38,7 @@ Organization: solitary, pair, or gang (3-8)
 Treasure: None
 :::
 
-### Special Abilities
+## Special Abilities
 
 **Ice Glide (Su)** A burrowing ice elemental can pass through nonmagical ice and snow as easily as a
 fish swims through water. Its burrowing leaves behind no tunnel or hole, nor does it create any
@@ -57,7 +57,7 @@ in the elemental's stat block and is Constitution-based.
 **Snow Vision (Ex)** An ice elemental can see perfectly well in snowy conditions and does not take
 any penalties on [Perception](ref/skill/perception) checks while in snow.
 
-### Description
+## Description
 
 Ice elementals are creatures made of animated snow and ice. They form in especially cold parts of
 the [Plane of Water](ref/rule/plane-of-water) and along its border with the

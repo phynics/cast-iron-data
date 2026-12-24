@@ -54,7 +54,7 @@ Ability Scores: Str 10, Dex 15, Con 10, Int 4, Wis 11, Cha 11
 Base Atk: +2
 CMB: +1
 CMD: 13
-Feats: Improved Initiative, Weapon Finesse
+Feats: Improved Initiative, Weapon FinesseB
 Skills: Acrobatics +7, Escape Artist +6, Fly +12, Knowledge (planes) +1, Perception +5
 :::
 

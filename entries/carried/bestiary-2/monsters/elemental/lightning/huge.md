@@ -57,7 +57,7 @@ Ability Scores: Str 20, Dex 27, Con 16, Int 6, Wis 11, Cha 11
 Base Atk: +10
 CMB: +17
 CMD: 36
-Feats: Dodge, Flyby Attack, Improved Initiative, Iron Will, Mobility, Weapon Finesse
+Feats: Dodge, Flyby Attack, Improved Initiative, Iron Will, Mobility, Weapon FinesseB
 Skills: Acrobatics +21, Escape Artist +21, Fly +12, Knowledge (planes) +11, Perception +13
 :::
 

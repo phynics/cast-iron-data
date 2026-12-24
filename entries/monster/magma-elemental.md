@@ -30,7 +30,7 @@ as fractures in its outer surface._
 - [Greater magma elemental](ref/carried/bestiary-2/monsters/elemental/magma/greater) (CR 9)
 - [Elder magma elemental](ref/carried/bestiary-2/monsters/elemental/magma/elder) (CR 11)
 
-### Ecology
+## Ecology
 
 ::: statblock
 Environment: any ([Plane of Fire](ref/rule/plane-of-fire))
@@ -38,7 +38,7 @@ Organization: solitary, pair, or gang (3-8)
 Treasure: None
 :::
 
-### Special Abilities
+## Special Abilities
 
 **Burn (Ex)** A magma elemental's [burn](ref/umr/burn) DC includes a -2 racial penalty, as their
 fires don't burn quite as hot as true elemental flames.
@@ -59,7 +59,7 @@ the lava pool, although then it only inflicts 1d6 points of fire damage per roun
 solidifies and is safe to touch after a number of rounds equal to the elemental's Hit Dice. At the
 GM's discretion, this puddle of lava could start secondary fires.
 
-### Description
+## Description
 
 In the border areas between the [Plane of Earth](ref/rule/plane-of-earth) and
 [Plane of Fire](ref/rule/plane-of-fire), volcanoes and continent-sized lava flows are commonplace.

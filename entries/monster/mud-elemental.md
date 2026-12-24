@@ -29,7 +29,7 @@ dripping sludge._
 - [Greater mud elemental](ref/carried/bestiary-2/monsters/elemental/mud/greater) (CR 9)
 - [Elder mud elemental](ref/carried/bestiary-2/monsters/elemental/mud/elder) (CR 11)
 
-### Ecology
+## Ecology
 
 ::: statblock
 Environment: any land or water ([Plane of Earth](ref/rule/plane-of-earth))
@@ -37,7 +37,7 @@ Organization: solitary, pair, or gang (3-8)
 Treasure: None
 :::
 
-### Special Abilities
+## Special Abilities
 
 **Earth Glide (Ex)** A burrowing mud elemental can pass through dirt, gravel, or other loose or
 porous solid matter as easily as a fish swims through water. It cannot use this ability to pass
@@ -50,7 +50,7 @@ on a DC 15 Fortitude save.
 **Entrap (Ex)** The mud from an elemental's [entrap](ref/umr/entrap) ability can be washed away in
 1d3 rounds of immersion in water.
 
-### Description
+## Description
 
 Where the [Plane of Earth](ref/rule/plane-of-earth) borders the
 [Plane of Water](ref/rule/plane-of-water), a mixing of the fundamental elements occurs - it is in

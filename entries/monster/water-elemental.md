@@ -28,7 +28,7 @@ _This translucent creature's shape shifts between a spinning column of water and
 - [Greater water elemental](ref/carried/bestiary/monsters/elemental/water/greater) (CR 9)
 - [Elder water elemental](ref/carried/bestiary/monsters/elemental/water/elder) (CR 11)
 
-### Ecology
+## Ecology
 
 ::: statblock
 Environment: any ([Plane of Water](ref/rule/plane-of-water))
@@ -36,7 +36,7 @@ Organization: solitary, pair, or gang (3-8)
 Treasure: None
 :::
 
-### Special Abilities
+## Special Abilities
 
 **Drench (Ex)** The elemental's touch puts out nonmagical flames of Large size or smaller. The
 creature can dispel magical fire it touches as [dispel magic](ref/spell/dispel-magic) (caster level
@@ -52,7 +52,7 @@ elemental takes a -4 penalty on attack and damage rolls. These modifiers apply t
 [bull rush](ref/rule/bull-rush) and [overrun](ref/rule/overrun) maneuvers, whether the elemental is
 initiating or resisting these kinds of attacks.
 
-### Description
+## Description
 
 Water elementals are patient, relentless creatures made of living fresh or salt water. They prefer
 to hide or drag their opponents into the water to gain an advantage.

@@ -29,7 +29,7 @@ for two glowing gemstone eyes._
 - [Greater earth elemental](ref/carried/bestiary/monsters/elemental/earth/greater) (CR 9)
 - [Elder earth elemental](ref/carried/bestiary/monsters/elemental/earth/elder) (CR 11)
 
-### Ecology
+## Ecology
 
 ::: statblock
 Environment: any ([Plane of Earth](ref/rule/plane-of-earth))
@@ -37,7 +37,7 @@ Organization: solitary, pair, or gang (3-8)
 Treasure: None
 :::
 
-### Special Abilities
+## Special Abilities
 
 **Earth Glide (Ex)** A burrowing earth elemental can pass through stone, dirt, or almost any other
 sort of earth except metal as easily as a fish swims through water. If protected against fire
@@ -52,7 +52,7 @@ penalty on attack and damage rolls. These modifiers apply to bull rush and overr
 whether the elemental is initiating or resisting these kinds of attacks. (These modifiers are not
 included in the statistics block.)
 
-### Description
+## Description
 
 Earth elementals are plodding, stubborn creatures made of living stone or earth. When utterly still,
 they resemble a heap of stone or a small hill.

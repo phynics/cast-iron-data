@@ -29,7 +29,7 @@ things to burn._
 - [Greater fire elemental](ref/carried/bestiary/monsters/elemental/fire/greater) (CR 9)
 - [Elder fire elemental](ref/carried/bestiary/monsters/elemental/fire/elder) (CR 11)
 
-### Ecology
+## Ecology
 
 ::: statblock
 Environment: any ([Plane of Fire](ref/rule/plane-of-fire))
@@ -37,7 +37,7 @@ Organization: solitary, pair, or gang (3-8)
 Treasure: None
 :::
 
-### Description
+## Description
 
 Fire elementals are quick, cruel creatures of living flame. They enjoy frightening beings weaker
 than themselves, and terrorizing any creature they can set on fire.

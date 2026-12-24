@@ -29,7 +29,7 @@ it into ominous shapes._
 - [Greater air elemental](ref/carried/bestiary/monsters/elemental/air/greater) (CR 9)
 - [Elder air elemental](ref/carried/bestiary/monsters/elemental/air/elder) (CR 11)
 
-### Ecology
+## Ecology
 
 ::: statblock
 Environment: [Plane of Air](ref/rule/plane-of-air)
@@ -37,12 +37,12 @@ Organization: solitary, pair, or gang (3-8)
 Treasure: None
 :::
 
-### Special Abilities
+## Special Abilities
 
 **Air Mastery (Ex)** Airborne creatures take a -1 penalty on attack and damage rolls against an air
 elemental.
 
-### Description
+## Description
 
 Air elementals are fast, flying creatures made of living air. Primitive and territorial, they resent
 being summoned or doing the bidding of mortals, and much prefer to spend their time on the

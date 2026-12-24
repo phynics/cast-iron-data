@@ -29,7 +29,7 @@ charged with bolts of lightning._
 - [Greater lightning elemental](ref/carried/bestiary-2/monsters/elemental/lightning/greater) (CR 9)
 - [Elder lightning elemental](ref/carried/bestiary-2/monsters/elemental/lightning/elder) (CR 11)
 
-### Ecology
+## Ecology
 
 ::: statblock
 Environment: any ([Plane of Air](ref/rule/plane-of-air))
@@ -37,7 +37,7 @@ Organization: solitary, pair, or gang (3-8)
 Treasure: None
 :::
 
-### Special Abilities
+## Special Abilities
 
 **Metal Mastery (Ex)** A lightning elemental gains a +3 bonus on attack rolls if its opponent is
 wearing metal armor, is wielding a metal weapon, or is made of metal (such as an
@@ -47,7 +47,7 @@ wearing metal armor, is wielding a metal weapon, or is made of metal (such as an
 [disarm](ref/rule/disarm), [overrun](ref/rule/overrun), and [trip](ref/rule/trip) attacks when it
 charges a creature against whom its metal mastery ability applies.
 
-### Description
+## Description
 
 Though most think of the [Plane of Air](ref/rule/plane-of-air) as a vast expanse of clear sky, that
 plane also holds the power of the storm, including monstrous hurricanes larger than entire worlds
