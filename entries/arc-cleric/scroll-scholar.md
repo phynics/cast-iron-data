@@ -24,7 +24,7 @@ features = [
 trades = [
   { replaces = "One of the 1st-level granted powers from her domains - the character gets to choose which of her two 1st-level granted powers it replaces", feature = "domains", levels = [1], power = "domain power", by = ["diligent-student"] },
   { replaces = "Channel energy damage boost at 5th level", feature = "channel-energy", levels = [5], by = ["secrets-revealed"] },
-  { replaces = "The normal addition of a new 4th-level spell slot to the character's spells per day—from this point on, the cleric or wizard has one fewer 4th-level spell slot than other clerics or wizards", by = ["flash-of-insight"] },
+  { replaces = "The normal addition of a new 4th-level spell slot to the character's spells per day—from this point on, the cleric or wizard has one fewer 4th-level spell slot than other clerics or wizards", feature = "spells", power = "4th-level spell slot", by = ["flash-of-insight"] },
   { alters = "Class skills", feature = "class-skills", by = ["diligent-student"] },
 ]
 +++

@@ -34,7 +34,7 @@ trades = [
   { replaces = "The bonus feat at 1st level", feature = "bonus-feats", levels = [1], by = ["unarmed-style"] },
   { replaces = "Bravery", feature = "bravery", by = ["harsh-training"] },
   { replaces = "Armor training 1", feature = "armor-training", levels = [3], by = ["tough-guy"] },
-  { replaces = "Weapon training 1, 2, 3, and 4", by = ["weapon-training"] },
+  { replaces = "Weapon training 1, 2, 3, and 4", feature = "weapon-training", by = ["weapon-training"] },
   { replaces = "Armor training 2", feature = "armor-training", levels = [7], by = ["clever-wrestler"] },
   { replaces = "The 8th-level bonus feat", feature = "bonus-feats", levels = [8], by = ["trick-throw"] },
   { replaces = "The 12th-level bonus feat", feature = "bonus-feats", levels = [12], by = ["takedown"] },

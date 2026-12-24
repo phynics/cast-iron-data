@@ -28,8 +28,8 @@ features = [
 ]
 trades = [
   { replaces = "6th-level phantom recall", feature = "phantom-recall", levels = [6], by = ["merged-phantom"] },
-  { replaces = "Ability to manifest his phantom", by = ["rapture"] },
-  { replaces = "Use emotional focus abilities that require a manifested phantom", by = ["rapture"] },
+  { replaces = "Ability to manifest his phantom", feature = "phantom", power = "manifestation", by = ["rapture"] },
+  { replaces = "Use emotional focus abilities that require a manifested phantom", feature = "phantom", power = "emotional focus", by = ["rapture"] },
   { replaces = "Etheric tether", feature = "etheric-tether", by = ["fast-movement"] },
   { replaces = "Bonded senses", feature = "bonded-senses", by = ["excitation"] },
   { replaces = "10th-, 14th-, and 18th-level phantom recall", feature = "phantom-recall", levels = [10, 14, 18], by = ["rapturous-rage"] },

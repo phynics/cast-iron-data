@@ -26,7 +26,7 @@ features = [
 trades = [
   { replaces = "Aura of good", feature = "aura-of-good", by = ["weakened-grace"] },
   { replaces = "divine grace", feature = "divine-grace", by = ["weakened-grace"] },
-  { replaces = "Paladin's code of conduct and associated abilities", by = ["code-of-conduct"] },
+  { replaces = "Paladin's code of conduct and associated abilities", feature = "code-of-conduct", by = ["code-of-conduct"] },
   { replaces = "Divine health", feature = "divine-health", by = ["enhanced-health"] },
   { replaces = "Channel positive energy", feature = "channel-positive-energy", by = ["smite-foe"] },
   { replaces = "Aura of justice", feature = "aura-of-justice", by = ["aura-of-subtlety"] },

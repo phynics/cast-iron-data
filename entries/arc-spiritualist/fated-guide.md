@@ -25,7 +25,7 @@ features = [
   { anchor = "undeniable-bond", level = 16 },
 ]
 trades = [
-  { replaces = "Phantom's antagonistic ability", by = ["divine-purpose"] },
+  { replaces = "Phantom's antagonistic ability", feature = "phantom", power = "antagonistic", by = ["divine-purpose"] },
   { replaces = "See invisibility", feature = "see-invisibility", by = ["iron-bond"] },
   { replaces = "Call spirit", feature = "call-spirit", by = ["undeniable-bond"] },
   { alters = "Bonded manifestation", feature = "bonded-manifestation", by = ["thanatopic-bonded-manifestation"] },

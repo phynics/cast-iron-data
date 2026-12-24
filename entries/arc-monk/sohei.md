@@ -27,7 +27,7 @@ trades = [
   { alters = "Class skills", feature = "class-skills" },
   { replaces = "Stunning fist", feature = "stunning-fist", by = ["devoted-guardian"] },
   { replaces = "Fast movement", feature = "fast-movement", by = ["monastic-mount"] },
-  { replaces = "increased unarmed damage", by = ["monastic-mount"] },
+  { replaces = "increased unarmed damage", feature = "unarmed-strike", levels = [4, 8, 12, 16, 20], by = ["monastic-mount"] },
   { replaces = "Slow fall", feature = "slow-fall", by = ["ki-weapon"] },
   { replaces = "abundant step", feature = "abundant-step", by = ["ki-weapon"] },
   { replaces = "Purity of body", feature = "purity-of-body", by = ["weapon-training"] },

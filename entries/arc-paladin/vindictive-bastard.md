@@ -43,7 +43,7 @@ trades = [
   { replaces = "Aura of faith", feature = "aura-of-faith", by = ["stalwart"] },
   { replaces = "Aura of righteousness", feature = "aura-of-righteousness", by = ["aura-of-self-righteousness"] },
   { replaces = "Holy champion", feature = "holy-champion", by = ["ultimate-vindication"] },
-  { alters = "Aura", by = ["no-aura"] },
+  { alters = "Aura", feature = "aura-of-good", by = ["no-aura"] },
 ]
 +++
 

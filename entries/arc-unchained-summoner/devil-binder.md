@@ -32,7 +32,7 @@ trades = [
   { replaces = "merge forms", feature = "merge-forms", by = ["infernal-affinity"] },
   { replaces = "twin eidolon", feature = "twin-eidolon", by = ["infernal-affinity"] },
   { replaces = "Maker's call", feature = "maker-s-call", by = ["smite-chaos"] },
-  { replaces = "eidolon's devotion ability", by = ["smite-chaos"] },
+  { replaces = "eidolon's devotion ability", feature = "eidolon", power = "devotion", by = ["smite-chaos"] },
   { alters = "Eidolon", feature = "eidolon", by = ["infernal-binding"] },
 ]
 +++

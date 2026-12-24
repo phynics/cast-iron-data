@@ -24,7 +24,7 @@ features = [
   { anchor = "greater-primal-blessing", level = 12 },
 ]
 trades = [
-  { replaces = "Abilities the spirit animal gains from the shaman's chosen spirit", by = ["spirit-animal"] },
+  { replaces = "Abilities the spirit animal gains from the shaman's chosen spirit", feature = "spirit-animal", power = "spirit abilities", by = ["spirit-animal"] },
   { replaces = "Hex gained at 8th level", feature = "hex", levels = [8], by = ["unstable-spellcasting"] },
   { replaces = "Hexes gained at 4th and 12th levels", feature = "hex", levels = [4, 12], by = ["hexes"] },
   { alters = "Spirit magic", feature = "spirit-magic", by = ["unstable-spellcasting"] },
