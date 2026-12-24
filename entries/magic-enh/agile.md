@@ -40,5 +40,5 @@ ability can be placed only on melee weapons usable with Weapon Finesse.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace)
-Price: -
+Cost: -
 :::

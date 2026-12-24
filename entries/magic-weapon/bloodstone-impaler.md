@@ -43,5 +43,5 @@ bloodstone impaler from a petrified victim instantly changes the creature back t
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [flesh to stone](ref/spell/flesh-to-stone), [keen edge](ref/spell/keen-edge)
-Price: 18,802 gp
+Cost: 18,802 gp
 :::

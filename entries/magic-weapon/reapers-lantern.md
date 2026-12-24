@@ -49,5 +49,5 @@ one.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [continual flame](ref/spell/continual-flame), [death knell](ref/spell/death-knell), [speak with dead](ref/spell/speak-with-dead), [vampiric touch](ref/spell/vampiric-touch)
-Price: 4,915 gp
+Cost: 4,915 gp
 :::

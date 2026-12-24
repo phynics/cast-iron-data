@@ -35,5 +35,5 @@ saving throws against poison.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [neutralize poison](ref/spell/neutralize-poison)
-Price: +1,125 gp
+Cost: +1,125 gp
 :::

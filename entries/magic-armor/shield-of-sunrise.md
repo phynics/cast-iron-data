@@ -45,5 +45,5 @@ creature is vulnerable to light, it is also [dazed](ref/misc/dazed) for 1 round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [daybreak arrow](ref/spell/daybreak-arrow), [tactical acumen](ref/spell/tactical-acumen)
-Price: 3,909 gp
+Cost: 3,909 gp
 :::

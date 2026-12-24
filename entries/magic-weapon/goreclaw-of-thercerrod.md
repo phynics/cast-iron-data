@@ -42,5 +42,5 @@ suppresses the magic of the goreclaw for the duration of the effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [greater magic fang](ref/spell/magic-fang-greater)
-Price: 11,500 gp
+Cost: 11,500 gp
 :::

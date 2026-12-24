@@ -40,5 +40,5 @@ ability works even if the wielder is not one of the characters flanking the crea
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [phantasmal killer](ref/spell/phantasmal-killer)
-Price: -
+Cost: -
 :::

@@ -40,5 +40,5 @@ opportunity.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [force punch](ref/spell/force-punch), [shield](ref/spell/shield), [summon monster I](ref/spell/summon-monster-1)
-Price: 9,805 gp
+Cost: 9,805 gp
 :::

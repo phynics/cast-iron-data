@@ -47,5 +47,5 @@ The steaming armor special ability can be applied only to medium and heavy armor
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [elemental aura](ref/spell/elemental-aura)
-Price: +2 bonus
+Cost: +2 bonus
 :::

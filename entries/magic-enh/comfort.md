@@ -39,5 +39,5 @@ by 1 (to a minimum of 0).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [endure elements](ref/spell/endure-elements), [prestidigitation](ref/spell/prestidigitation)
-Price: +2,500 gp
+Cost: +2,500 gp
 :::

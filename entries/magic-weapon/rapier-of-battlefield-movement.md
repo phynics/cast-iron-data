@@ -38,5 +38,5 @@ provoking attacks of opportunity.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [freedom of movement](ref/spell/freedom-of-movement), creator must have 10 ranks in Craft (weapons)
-Price: 15,350 gp
+Cost: 15,350 gp
 :::

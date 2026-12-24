@@ -44,5 +44,5 @@ and [disintegrate](ref/spell/disintegrate) or [rusting grasp](ref/spell/rusting-
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [greater invisibility](ref/spell/invisibility-greater)
-Price: -
+Cost: -
 :::

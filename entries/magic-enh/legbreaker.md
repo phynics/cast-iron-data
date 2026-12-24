@@ -39,5 +39,5 @@ struck creature. This ability can only be placed on bludgeoning melee weapons.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [touch of gracelessness](ref/spell/touch-of-gracelessness)
-Price: -
+Cost: -
 :::

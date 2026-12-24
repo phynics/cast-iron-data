@@ -41,7 +41,7 @@ dishonesty.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bless weapon](ref/spell/bless-weapon), [greater magic weapon](ref/spell/magic-weapon-greater)
-Price: 4,250 gp
+Cost: 4,250 gp
 :::
 
 ### Statistics

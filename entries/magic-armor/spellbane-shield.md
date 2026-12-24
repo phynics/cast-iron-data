@@ -37,5 +37,5 @@ point damage taken from such sources by 10 points.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spell resistance](ref/spell/spell-resistance)
-Price: 39,680 gp
+Cost: 39,680 gp
 :::

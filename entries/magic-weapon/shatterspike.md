@@ -42,5 +42,5 @@ Shatterspike can damage weapons with an enhancement bonus of +4 or lower.
 
 ::: statblock
 Requirements: Str 13, [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), Improved Sunder, [Power Attack](ref/feat/power-attack), [shatter](ref/spell/shatter)
-Price: 2,315 gp
+Cost: 2,315 gp
 :::

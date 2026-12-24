@@ -43,5 +43,5 @@ one-quarter on a successful save) and are not blinded.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [holy smite](ref/spell/holy-smite), creator must be good
-Price: 16,350 gp
+Cost: 16,350 gp
 :::

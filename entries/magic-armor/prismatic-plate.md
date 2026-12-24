@@ -52,5 +52,5 @@ protection.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dimensional anchor](ref/spell/dimensional-anchor), [mind blank](ref/spell/mind-blank), [neutralize poison](ref/spell/neutralize-poison), [resist energy](ref/spell/resist-energy), [stone to flesh](ref/spell/stone-to-flesh), and [prismatic sphere](ref/spell/prismatic-sphere), [prismatic spray](ref/spell/prismatic-spray), or [prismatic wall](ref/spell/prismatic-wall)
-Price: 81,150 gp
+Cost: 81,150 gp
 :::

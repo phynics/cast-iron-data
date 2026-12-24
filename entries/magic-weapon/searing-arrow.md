@@ -41,5 +41,5 @@ destroys it, and it burns up once the 3 rounds pass.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor); [flame blade](ref/spell/flame-blade), [flame strike](ref/spell/flame-strike), or [fireball](ref/spell/fireball)
-Price: 758 gp
+Cost: 758 gp
 :::

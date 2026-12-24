@@ -42,5 +42,5 @@ target.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [ray of sickening](ref/spell/ray-of-sickening)
-Price: 4,320 gp
+Cost: 4,320 gp
 :::

@@ -36,5 +36,5 @@ additional 2d6 points of damage to inanimate objects, including when it is used 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength)
-Price: -
+Cost: -
 :::

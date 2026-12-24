@@ -42,7 +42,7 @@ armor when it is disguised.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disguise self](ref/spell/disguise-self)
-Price: +1,350 gp
+Cost: +1,350 gp
 :::
 
 > _See also: [glamered weapon enhancement](ref/magic-enh/glamered-weapon)_

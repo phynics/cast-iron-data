@@ -43,5 +43,5 @@ restrained or grappled, the arm flexes to grant her a +4 circumstance bonus on
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [freedom of movement](ref/spell/freedom-of-movement), [touch of the sea](ref/spell/touch-of-the-sea)
-Price: 5,105 gp
+Cost: 5,105 gp
 :::

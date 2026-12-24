@@ -47,5 +47,5 @@ item is put away. The negative level cannot be overcome in any way (including by
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dimensional anchor](ref/spell/dimensional-anchor), [holy smite](ref/spell/holy-smite), creator must be good
-Price: 26,650 gp
+Cost: 26,650 gp
 :::

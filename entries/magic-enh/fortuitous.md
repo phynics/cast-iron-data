@@ -37,5 +37,5 @@ at a -5 penalty.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [haste](ref/spell/haste)
-Price: -
+Cost: -
 :::

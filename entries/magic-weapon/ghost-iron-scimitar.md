@@ -50,5 +50,5 @@ failures to aid in triggering its unstable mind.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects), [keen edge](ref/spell/keen-edge), [plane shift](ref/spell/plane-shift)
-Price: 100,315 gp
+Cost: 100,315 gp
 :::

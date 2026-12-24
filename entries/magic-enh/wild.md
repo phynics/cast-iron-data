@@ -40,5 +40,5 @@ covered in leaf patterns. While the wearer is in a wild shape, the armor cannot 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [baleful polymorph](ref/spell/baleful-polymorph)
-Price: +3 bonus
+Cost: +3 bonus
 :::

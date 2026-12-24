@@ -43,5 +43,5 @@ days.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [locate creature](ref/spell/locate-creature), [summon monster I](ref/spell/summon-monster-1)
-Price: 7,830 gp
+Cost: 7,830 gp
 :::

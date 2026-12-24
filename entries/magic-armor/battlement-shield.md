@@ -46,5 +46,5 @@ cannot appear in a space too small to accommodate it.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [wall of stone](ref/spell/wall-of-stone)
-Price: 8,180 gp
+Cost: 8,180 gp
 :::

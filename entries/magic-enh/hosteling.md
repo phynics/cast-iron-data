@@ -53,5 +53,5 @@ outsiders, oozes, or other exotic companion creatures.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [secret chest](ref/spell/secret-chest)
-Price: +3,750 gp
+Cost: +3,750 gp
 :::

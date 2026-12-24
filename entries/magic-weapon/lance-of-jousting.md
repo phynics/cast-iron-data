@@ -42,5 +42,5 @@ dishonorable form of cheating.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength)
-Price: 2,105 gp
+Cost: 2,105 gp
 :::

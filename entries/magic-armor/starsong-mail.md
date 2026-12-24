@@ -38,5 +38,5 @@ per night on the wearer or the last creature who wore it.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dream feast](ref/spell/dream-feast), [expeditious retreat](ref/spell/expeditious-retreat)
-Price: 1,880 gp
+Cost: 1,880 gp
 :::

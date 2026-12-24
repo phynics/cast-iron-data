@@ -41,5 +41,5 @@ spell-like abilities from the Death and Repose domains. This effect lasts for 1 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death ward](ref/spell/death-ward), [undeath to death](ref/spell/undeath-to-death)
-Price: 12,175 gp
+Cost: 12,175 gp
 :::

@@ -40,5 +40,5 @@ threatened by the foil; those who fail this save end their movement just outside
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [sanctuary](ref/spell/sanctuary), creator must be a Taldan
-Price: 16,320 gp
+Cost: 16,320 gp
 :::

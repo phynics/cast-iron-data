@@ -40,5 +40,5 @@ escaping into the enveloping trees of the dense jungle.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [locate creature](ref/spell/locate-creature), [returning weapon](ref/spell/returning-weapon), creator must be a Mwangi
-Price: 17,804 gp
+Cost: 17,804 gp
 :::

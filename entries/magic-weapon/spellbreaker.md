@@ -42,5 +42,5 @@ spellcasters inside any _[antimagic field](ref/spell/antimagic-field)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [antimagic field](ref/spell/antimagic-field)
-Price: 36,100 gp
+Cost: 36,100 gp
 :::

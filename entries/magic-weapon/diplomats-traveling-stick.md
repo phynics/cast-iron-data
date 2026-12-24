@@ -38,5 +38,5 @@ all foes within 30 feet who can see or hear him.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [eagle's splendor](ref/spell/eagles-splendor)
-Price: 4,845 gp
+Cost: 4,845 gp
 :::

@@ -38,5 +38,5 @@ wielder the use of the [Cleave](ref/feat/cleave) feat and deals an extra 1d6 poi
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [divine power](ref/spell/divine-power) or creator must be a 7th-level druid
-Price: 23,815 gp
+Cost: 23,815 gp
 :::

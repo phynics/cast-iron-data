@@ -48,5 +48,5 @@ never result in actual level loss, but they cannot be overcome in any way (inclu
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [finger of death](ref/spell/finger-of-death)
-Price: 11,528 gp
+Cost: 11,528 gp
 :::

@@ -39,5 +39,5 @@ If two barrels are shot at once, they must both be fired at the same target, and
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Rapid Shot](ref/feat/rapid-shot), [blindness/deafness](ref/spell/blindness-deafness), [haste](ref/spell/haste)
-Price: 11,800 gp
+Cost: 11,800 gp
 :::

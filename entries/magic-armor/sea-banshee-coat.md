@@ -37,5 +37,5 @@ _[purify food and drink](ref/spell/purify-food-and-drink)_ each once per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [abundant ammunition](ref/spell/abundant-ammunition), [purify food and drink](ref/spell/purify-food-and-drink)
-Price: 1,890 gp
+Cost: 1,890 gp
 :::

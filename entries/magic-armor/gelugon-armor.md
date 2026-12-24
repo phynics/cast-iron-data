@@ -41,5 +41,5 @@ round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resist energy](ref/spell/resist-energy), creator must be lawful evil
-Price: 59,650 gp
+Cost: 59,650 gp
 :::

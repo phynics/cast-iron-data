@@ -40,5 +40,5 @@ armor of any sort, but not shields.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death ward](ref/spell/death-ward)
-Price: +1 bonus
+Cost: +1 bonus
 :::

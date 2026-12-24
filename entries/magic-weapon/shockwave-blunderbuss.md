@@ -38,5 +38,5 @@ attacks of opportunity for these trip attempts and doesn't risk knocking herself
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [reverse gravity](ref/spell/reverse-gravity), [shout](ref/spell/shout)
-Price: 44,800 gp
+Cost: 44,800 gp
 :::

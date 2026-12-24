@@ -42,5 +42,5 @@ such bound creatures, and the damage bypasses damage reduction.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cause fear](ref/spell/cause-fear), [death knell](ref/spell/death-knell), [symbol of pain](ref/spell/symbol-of-pain)
-Price: 27,830 gp
+Cost: 27,830 gp
 :::

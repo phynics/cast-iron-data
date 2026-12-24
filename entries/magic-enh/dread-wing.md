@@ -41,5 +41,5 @@ applied only to [full-plate](ref/eq-armor/full-plate) armor or Hellknight armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fly](ref/spell/fly), [iron body](ref/spell/iron-body)
-Price: +5 bonus
+Cost: +5 bonus
 :::

@@ -51,5 +51,5 @@ the effect was expended and failed to dispel an illusion).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [greater dispel magic](ref/spell/dispel-magic-greater), [true strike](ref/spell/true-strike)
-Price: -
+Cost: -
 :::

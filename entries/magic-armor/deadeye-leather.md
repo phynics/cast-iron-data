@@ -39,5 +39,5 @@ attack ignores the target's miss chance and AC bonus from [cover](ref/rule/cover
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [invisibility](ref/spell/invisibility), [silence](ref/spell/silence), [true strike](ref/spell/true-strike)
-Price: 2,800 gp
+Cost: 2,800 gp
 :::

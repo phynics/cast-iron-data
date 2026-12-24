@@ -39,5 +39,5 @@ intersection. An unerring grenade otherwise functions as a normal fuse grenade (
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [true seeing](ref/spell/true-seeing)
-Price: 186 gp
+Cost: 186 gp
 :::

@@ -39,5 +39,5 @@ successful attacks granted by use of the [Cleaving Finish](ref/feat/cleaving-fin
 
 ::: statblock
 Requirements: Cleave, [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [divine favor](ref/spell/divine-favor)
-Price: -
+Cost: -
 :::

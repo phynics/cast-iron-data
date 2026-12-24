@@ -48,7 +48,7 @@ returned to the world intact, albeit in a different body.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), creator must have at least 10 ranks in Knowledge (religion) and a caster level of 11th or higher
-Price: 127,500 gp
+Cost: 127,500 gp
 :::
 
 ### Statistics

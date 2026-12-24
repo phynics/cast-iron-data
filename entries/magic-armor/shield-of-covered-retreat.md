@@ -45,5 +45,5 @@ normally.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shield](ref/spell/shield)
-Price: 4,157 gp
+Cost: 4,157 gp
 :::

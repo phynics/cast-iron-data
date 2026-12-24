@@ -41,5 +41,5 @@ herself). Removing the arrow destroys it. The arrow dissolves once the 3 rounds 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [acid arrow](ref/spell/acid-arrow)
-Price: 758 gp
+Cost: 758 gp
 :::

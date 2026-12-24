@@ -43,5 +43,5 @@ condition or conditions return.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [invigorate](ref/spell/invigorate), [rage](ref/spell/rage), [waves of fatigue](ref/spell/waves-of-fatigue)
-Price: 13,030 gp
+Cost: 13,030 gp
 :::

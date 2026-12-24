@@ -45,5 +45,5 @@ the +1 luck bonus, and still grants its reroll power.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [miracle](ref/spell/miracle) or [wish](ref/spell/wish)
-Price: 11,185 gp (0 wishes), 43,835 gp (1 wish), 76,485 gp (2 wishes), 109,135 gp (3 wishes)
+Cost: 11,185 gp (0 wishes), 43,835 gp (1 wish), 76,485 gp (2 wishes), 109,135 gp (3 wishes)
 :::

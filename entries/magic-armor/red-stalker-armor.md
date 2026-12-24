@@ -40,5 +40,5 @@ formidable environments. The wearer also gains a +5 competence bonus on Bluff ch
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must have 5 ranks in Bluff
-Price: 1,598 gp
+Cost: 1,598 gp
 :::

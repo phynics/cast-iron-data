@@ -50,5 +50,5 @@ or otherwise act without ending the effect. This ability functions once per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blessing of courage and life](ref/spell/blessing-of-courage-and-life), [sanctuary](ref/spell/sanctuary)
-Price: 2,279 gp
+Cost: 2,279 gp
 :::

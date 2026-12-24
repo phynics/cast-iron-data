@@ -37,5 +37,5 @@ day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [acid splash](ref/spell/acid-splash), [dancing lights](ref/spell/dancing-lights), [invisibility](ref/spell/invisibility), [mage hand](ref/spell/mage-hand), [silence](ref/spell/silence)
-Price: 2,940 gp
+Cost: 2,940 gp
 :::

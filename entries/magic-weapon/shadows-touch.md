@@ -44,5 +44,5 @@ closes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [shadow walk](ref/spell/shadow-walk), [shadow weapon](ref/spell/shadow-weapon)
-Price: 51,632 gp
+Cost: 51,632 gp
 :::

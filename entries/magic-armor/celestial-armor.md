@@ -40,5 +40,5 @@ the wearer to use _[fly](ref/spell/fly)_ on command (as the spell) once per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fly](ref/spell/fly), creator must be good
-Price: 11,350 gp
+Cost: 11,350 gp
 :::

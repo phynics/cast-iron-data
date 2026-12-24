@@ -38,5 +38,5 @@ harden for 1 round, gaining a +2 enhancement bonus to its natural armor score.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [barkskin](ref/spell/barkskin)
-Price: 2,310 gp
+Cost: 2,310 gp
 :::

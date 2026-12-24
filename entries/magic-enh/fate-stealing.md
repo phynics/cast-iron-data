@@ -42,5 +42,5 @@ attempt fails.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [vampiric touch](ref/spell/vampiric-touch)
-Price: -
+Cost: -
 :::

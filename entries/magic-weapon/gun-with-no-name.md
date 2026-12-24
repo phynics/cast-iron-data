@@ -43,5 +43,5 @@ attempts to ascertain her location, thoughts, or alignment. The firearm itself i
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [divine favor](ref/spell/divine-favor), [nondetection](ref/spell/nondetection)
-Price: 50,800 gp
+Cost: 50,800 gp
 :::

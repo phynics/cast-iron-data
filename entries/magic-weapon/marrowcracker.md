@@ -38,5 +38,5 @@ choice).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [calcific touch](ref/spell/calcific-touch), [divine power](ref/spell/divine-power), [ray of enfeeblement](ref/spell/ray-of-enfeeblement)
-Price: 14,312 gp
+Cost: 14,312 gp
 :::

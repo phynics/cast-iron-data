@@ -47,5 +47,5 @@ a mind-affecting effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor); [spider climb](ref/spell/spider-climb) (lesser) or [confusion](ref/spell/confusion), [magic stone](ref/spell/magic-stone), _[spider climb](ref/spell/spider-climb)_ (greater)
-Price: 4,315 gp (lesser), 25,315 gp (greater)
+Cost: 4,315 gp (lesser), 25,315 gp (greater)
 :::

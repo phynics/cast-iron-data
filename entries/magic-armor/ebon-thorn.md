@@ -40,5 +40,5 @@ doesn't take the normal -4 penalty on Intimidate checks made against larger oppo
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cause fear](ref/spell/cause-fear), [death knell](ref/spell/death-knell), [heroism](ref/spell/heroism), [keen edge](ref/spell/keen-edge)
-Price: 38,500 gp
+Cost: 38,500 gp
 :::

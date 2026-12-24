@@ -37,5 +37,5 @@ and heavy).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [effortless armor](ref/spell/effortless-armor)
-Price: 2,000 gp
+Cost: 2,000 gp
 :::

@@ -39,5 +39,5 @@ allies.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bleed](ref/spell/bleed), [bless](ref/spell/bless), [chill metal](ref/spell/chill-metal), [death knell](ref/spell/death-knell), [divine favor](ref/spell/divine-favor)
-Price: 20,310 gp
+Cost: 20,310 gp
 :::

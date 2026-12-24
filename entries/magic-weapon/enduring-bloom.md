@@ -38,5 +38,5 @@ of her next turn, so long as it remains in the same square as the wielder.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Quicken Spell](ref/feat/quicken-spell), [bless](ref/spell/bless), [cure light wounds](ref/spell/cure-light-wounds)
-Price: 2,078 gp
+Cost: 2,078 gp
 :::

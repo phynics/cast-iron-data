@@ -38,5 +38,5 @@ weapon. Only melee weapons can have this ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [mythic severance](ref/spell/mythic-severance)
-Price: -
+Cost: -
 :::

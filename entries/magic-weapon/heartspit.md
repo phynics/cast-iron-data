@@ -44,5 +44,5 @@ damage as the spear's barbed head is ripped free.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [hold person](ref/spell/hold-person), [keen edge](ref/spell/keen-edge), [summon monster I](ref/spell/summon-monster-1)
-Price: 5,310 gp
+Cost: 5,310 gp
 :::

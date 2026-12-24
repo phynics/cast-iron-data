@@ -39,5 +39,5 @@ creature, that creature must succeed at a DC 20 Fortitude save or be knocked
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [heal](ref/spell/heal), [plane shift](ref/spell/plane-shift)
-Price: 17,812 gp
+Cost: 17,812 gp
 :::

@@ -45,5 +45,5 @@ lance functions as a normal +2 lance.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animal growth](ref/spell/animal-growth), [bull's strength](ref/spell/bulls-strength)
-Price: 16,310 gp
+Cost: 16,310 gp
 :::

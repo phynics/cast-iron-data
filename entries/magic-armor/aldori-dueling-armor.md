@@ -40,5 +40,5 @@ wearer of Aldori dueling armor parries the attack and takes no damage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace), [symbol of striking](ref/spell/symbol-of-striking)
-Price: 12,200 gp
+Cost: 12,200 gp
 :::

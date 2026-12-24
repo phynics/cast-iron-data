@@ -37,5 +37,5 @@ _[vanish](ref/spell/vanish)_ each once per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disguise self](ref/spell/disguise-self), [vanish](ref/spell/vanish)
-Price: 2,370 gp
+Cost: 2,370 gp
 :::

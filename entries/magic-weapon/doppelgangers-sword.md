@@ -39,5 +39,5 @@ saving throw to disbelieve the illusion.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [alter self](ref/spell/alter-self), [major image](ref/spell/major-image)
-Price: 9,310 gp
+Cost: 9,310 gp
 :::

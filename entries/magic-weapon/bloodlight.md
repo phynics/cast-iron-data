@@ -38,5 +38,5 @@ is active and for 1 round whenever the weapon is used to deal damage to a living
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [rage](ref/spell/rage)
-Price: 2,160 gp
+Cost: 2,160 gp
 :::

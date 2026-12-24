@@ -38,5 +38,5 @@ attempts against foes of up to two size categories larger than you with a lashin
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate rope](ref/spell/animate-rope)
-Price: 2,305 gp
+Cost: 2,305 gp
 :::

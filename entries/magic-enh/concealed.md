@@ -51,5 +51,5 @@ its original form or has been left unattended for 8 hours, whichever comes soone
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [major creation](ref/spell/major-creation)
-Price: 3,750 gp
+Cost: 3,750 gp
 :::

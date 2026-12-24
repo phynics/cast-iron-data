@@ -42,5 +42,5 @@ first creature takes sneak attack damage.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [greater magic weapon](ref/spell/magic-weapon-greater), [mirror strike](ref/spell/mirror-strike)
-Price: 5,302 gp
+Cost: 5,302 gp
 :::

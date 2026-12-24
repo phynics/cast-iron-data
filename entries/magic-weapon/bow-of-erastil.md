@@ -40,5 +40,5 @@ that enemy.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance), [haste](ref/spell/haste)
-Price: 19,500 gp
+Cost: 19,500 gp
 :::

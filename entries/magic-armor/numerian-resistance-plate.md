@@ -43,5 +43,5 @@ to determine whether it hits its new target.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [deflection](ref/spell/deflection), [shield](ref/spell/shield)
-Price: 8,700 gp
+Cost: 8,700 gp
 :::

@@ -42,5 +42,5 @@ strong wind.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [stinking cloud](ref/spell/stinking-cloud)
-Price: +5,000 gp
+Cost: +5,000 gp
 :::

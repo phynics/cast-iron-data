@@ -36,5 +36,5 @@ damage against any creature with the mythic subtype. This ability stacks with th
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [divine favor](ref/spell/divine-favor)
-Price: -
+Cost: -
 :::

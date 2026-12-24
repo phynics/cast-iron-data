@@ -46,5 +46,5 @@ ability. This movement does not provoke attacks of opportunity.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [jump](ref/spell/jump)
-Price: 9,850 gp
+Cost: 9,850 gp
 :::

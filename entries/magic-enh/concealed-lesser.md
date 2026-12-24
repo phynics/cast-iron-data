@@ -35,5 +35,5 @@ creation). A melee weapon cannot have both this special ability and the conceale
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [major creation](ref/spell/major-creation)
-Price: 1,500 gp
+Cost: 1,500 gp
 :::

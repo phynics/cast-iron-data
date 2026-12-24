@@ -41,5 +41,5 @@ to make a [sunder](ref/rule/sunder) attack against a shield, it bypasses the shi
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [keen edge](ref/spell/keen-edge), [shatter](ref/spell/shatter)
-Price: 9,310 gp
+Cost: 9,310 gp
 :::

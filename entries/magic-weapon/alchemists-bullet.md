@@ -39,5 +39,5 @@ destroyed as well without effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shrink item](ref/spell/shrink-item)
-Price: 180 gp
+Cost: 180 gp
 :::

@@ -38,5 +38,5 @@ fear the wielder gains from any other source is increased by half the weapon's e
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [heroism](ref/spell/heroism), [remove fear](ref/spell/remove-fear)
-Price: -
+Cost: -
 :::

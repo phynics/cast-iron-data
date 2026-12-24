@@ -53,7 +53,7 @@ Ninahu's Doll can move under its own power, but only to block a perceived threat
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [shield other](ref/spell/shield-other), [telekinesis](ref/spell/telekinesis)
-Price: 14,250 gp
+Cost: 14,250 gp
 :::
 
 ### Statistics

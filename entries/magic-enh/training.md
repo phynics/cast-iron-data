@@ -38,5 +38,5 @@ weapon cannot be changed.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [magic weapon](ref/spell/magic-weapon), creator must have the chosen combat feat and its prerequisites
-Price: -
+Cost: -
 :::

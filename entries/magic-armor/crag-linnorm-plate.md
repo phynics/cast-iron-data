@@ -45,5 +45,5 @@ minutes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [form of the dragon I](ref/spell/form-of-the-dragon-1), [freedom of movement](ref/spell/freedom-of-movement), [major curse](ref/spell/curse-major)
-Price: 22,300 gp
+Cost: 22,300 gp
 :::

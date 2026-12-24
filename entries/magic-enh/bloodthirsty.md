@@ -37,5 +37,5 @@ enhancement bonus increases by 3 instead.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [rage](ref/spell/rage)
-Price: +2 bonus
+Cost: +2 bonus
 :::

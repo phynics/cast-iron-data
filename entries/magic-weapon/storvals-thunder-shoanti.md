@@ -40,5 +40,5 @@ that target succeeds at a DC 16 Fortitude save.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [lightning bolt](ref/spell/lightning-bolt), [sound burst](ref/spell/sound-burst), creator must be a Shoanti
-Price: 25,340 gp
+Cost: 25,340 gp
 :::

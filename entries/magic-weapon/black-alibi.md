@@ -40,5 +40,5 @@ _[modify memory](ref/spell/modify-memory)_).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disguise self](ref/spell/disguise-self), either [false alibi](ref/spell/false-alibi) or [modify memory](ref/spell/modify-memory)
-Price: 2,360 gp
+Cost: 2,360 gp
 :::

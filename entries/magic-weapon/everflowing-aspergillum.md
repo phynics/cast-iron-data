@@ -39,5 +39,5 @@ weapon for purposes of overcoming [damage reduction](ref/rule/damage-reduction).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bless water](ref/spell/bless-water), [create water](ref/spell/create-water)
-Price: 3,905 gp
+Cost: 3,905 gp
 :::

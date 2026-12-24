@@ -40,5 +40,5 @@ creature, reducing all of the target's speeds by half (to a minimum of 5 feet) f
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dimensional anchor](ref/spell/dimensional-anchor), [plane shift](ref/spell/plane-shift)
-Price: 6,700 gp
+Cost: 6,700 gp
 :::

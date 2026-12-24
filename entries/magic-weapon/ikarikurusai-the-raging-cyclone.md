@@ -46,5 +46,5 @@ many critical hits are made by the weapon that round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [call lightning](ref/spell/call-lightning) or [lightning bolt](ref/spell/lightning-bolt), [chain lightning](ref/spell/chain-lightning), [resist energy](ref/spell/resist-energy)
-Price: 45,308 gp
+Cost: 45,308 gp
 :::

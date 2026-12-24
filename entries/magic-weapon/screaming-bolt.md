@@ -39,5 +39,5 @@ within 20 feet of the path of the bolt to make a successful DC 14 Will save or b
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [doom](ref/spell/doom)
-Price: 137 gp
+Cost: 137 gp
 :::

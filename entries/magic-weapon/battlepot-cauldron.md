@@ -43,5 +43,5 @@ with each blow.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor); [cauldron](ref/hex/cauldron) hex or [touch injection](ref/spell/touch-injection); creator must have 8 ranks in Craft (alchemy)
-Price: 4,656 gp
+Cost: 4,656 gp
 :::

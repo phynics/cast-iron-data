@@ -41,5 +41,5 @@ effect created by someone other than himself, he gains a +2 bonus on Will saves 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fear](ref/spell/fear)
-Price: 10,275 gp
+Cost: 10,275 gp
 :::

@@ -40,5 +40,5 @@ on Will saves against the [frightful presence](ref/umr/frightful-presence) abili
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [remove fear](ref/spell/remove-fear), [shield of faith](ref/spell/shield-of-faith)
-Price: 3,670 gp
+Cost: 3,670 gp
 :::

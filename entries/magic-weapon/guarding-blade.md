@@ -44,5 +44,5 @@ wielder, it tends to select a random target each round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects), [mage's faithful hound](ref/spell/mages-faithful-hound)
-Price: 32,810 gp
+Cost: 32,810 gp
 :::

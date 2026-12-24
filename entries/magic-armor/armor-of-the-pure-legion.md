@@ -43,5 +43,5 @@ the following round to end the spell.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [endure elements](ref/spell/endure-elements), [mind blank](ref/spell/mind-blank)
-Price: 9,300 gp
+Cost: 9,300 gp
 :::

@@ -36,5 +36,5 @@ property only once.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [accelerate poison](ref/spell/accelerate-poison), [pernicious poison](ref/spell/pernicious-poison)
-Price: -
+Cost: -
 :::

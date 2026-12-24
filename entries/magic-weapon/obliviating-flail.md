@@ -42,5 +42,5 @@ slain.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death knell](ref/spell/death-knell), [lesser confusion](ref/spell/confusion-lesser)
-Price: 2,565 gp
+Cost: 2,565 gp
 :::

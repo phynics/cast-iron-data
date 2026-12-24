@@ -38,5 +38,5 @@ On any other plane, or against attacks made by any outsider, its enhancement bon
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [plane shift](ref/spell/plane-shift)
-Price: 5,580 gp
+Cost: 5,580 gp
 :::

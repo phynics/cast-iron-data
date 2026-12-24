@@ -55,5 +55,5 @@ to the ground upon transforming back.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [gaseous form](ref/spell/gaseous-form), [gust of wind](ref/spell/gust-of-wind)
-Price: 4,100 gp
+Cost: 4,100 gp
 :::

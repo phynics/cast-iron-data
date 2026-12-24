@@ -44,5 +44,5 @@ attack roll also results in a misfire.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [heroism](ref/spell/heroism), creator must be a grit user
-Price: -
+Cost: -
 :::

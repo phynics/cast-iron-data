@@ -42,5 +42,5 @@ misfire value of a firearm. A firearm with the greater reliable special ability 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [make whole](ref/spell/make-whole)
-Price: -
+Cost: -
 :::

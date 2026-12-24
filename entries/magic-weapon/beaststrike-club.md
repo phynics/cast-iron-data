@@ -49,5 +49,5 @@ damage is always increased in this fashion. If unattended, the club reverts to i
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shillelagh](ref/spell/shillelagh)
-Price: 3,800 gp
+Cost: 3,800 gp
 :::

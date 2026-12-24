@@ -43,5 +43,5 @@ will.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blindness/deafness](ref/spell/blindness-deafness)
-Price: 6,808 gp
+Cost: 6,808 gp
 :::

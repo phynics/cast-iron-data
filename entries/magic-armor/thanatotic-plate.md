@@ -48,5 +48,5 @@ or ignored, but they disappear when the armor is removed.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [air walk](ref/spell/air-walk), [break enchantment](ref/spell/break-enchantment), [breath of life](ref/spell/breath-of-life), [greater planar ally](ref/spell/planar-ally-greater), [heal](ref/spell/heal), [spell turning](ref/spell/spell-turning), [unholy aura](ref/spell/unholy-aura)
-Price: 71,445 gp
+Cost: 71,445 gp
 :::

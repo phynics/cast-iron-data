@@ -38,5 +38,5 @@ through the weapon. The attacker must succeed at a DC 16 Fortitude saving throw 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shatter](ref/spell/shatter)
-Price: +2 bonus
+Cost: +2 bonus
 :::

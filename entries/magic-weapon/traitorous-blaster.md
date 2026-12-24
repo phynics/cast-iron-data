@@ -40,5 +40,5 @@ normally associated with firing both barrels of a double-barreled pistol as a si
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mirror strike](ref/spell/mirror-strike)
-Price: 4,550 gp
+Cost: 4,550 gp
 :::

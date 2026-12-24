@@ -42,5 +42,5 @@ found in Tanglebriar and the Worldwound, or even in the Abyss and the Maelstrom.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dismissal](ref/spell/dismissal), [magic circle against chaos](ref/spell/magic-circle-against-chaos), creator must be an elf
-Price: 18,500 gp
+Cost: 18,500 gp
 :::

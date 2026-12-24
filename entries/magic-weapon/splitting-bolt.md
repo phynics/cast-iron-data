@@ -39,5 +39,5 @@ the damage of the smaller bolts can be affected by any special abilities of the 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [chain lightning](ref/spell/chain-lightning)
-Price: 176 gp
+Cost: 176 gp
 :::

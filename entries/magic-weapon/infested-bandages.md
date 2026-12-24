@@ -45,5 +45,5 @@ Fortitude saving throw or be [nauseated](ref/misc/nauseated) for 1 round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cause fear](ref/spell/cause-fear), [repel vermin](ref/spell/repel-vermin), [summon swarm](ref/spell/summon-swarm)
-Price: 6,750 gp
+Cost: 6,750 gp
 :::

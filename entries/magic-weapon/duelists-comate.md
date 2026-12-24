@@ -38,5 +38,5 @@ points of bludgeoning damage, and the critical multiplier is 20/×2.
 
 ::: statblock
 Requirements: [Combat Reflexes](ref/feat/combat-reflexes), [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace), [daze](ref/spell/daze)
-Price: 17,820 gp
+Cost: 17,820 gp
 :::

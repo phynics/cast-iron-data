@@ -44,5 +44,5 @@ weapon special ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [daylight](ref/spell/daylight), [shatter](ref/spell/shatter)
-Price: 10,324 gp
+Cost: 10,324 gp
 :::

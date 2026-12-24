@@ -37,5 +37,5 @@ dazzled for 1d4 rounds.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [color spray](ref/spell/color-spray)
-Price: -
+Cost: -
 :::

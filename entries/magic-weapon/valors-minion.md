@@ -39,5 +39,5 @@ smite or challenge as if she were three class levels higher.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [holy smite](ref/spell/holy-smite)
-Price: 20,168 gp
+Cost: 20,168 gp
 :::

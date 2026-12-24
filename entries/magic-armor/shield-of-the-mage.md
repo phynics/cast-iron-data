@@ -39,7 +39,7 @@ most devastating course of action, but does what the wielder commands.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Scribe Scroll](ref/feat/scribe-scroll), creator must be an arcane spellcaster of at least 14th level
-Price: 7,250 gp
+Cost: 7,250 gp
 :::
 
 ### Statistics

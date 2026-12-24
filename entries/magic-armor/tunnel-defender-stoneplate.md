@@ -48,5 +48,5 @@ by the stone. In this case, the wearer can be restored to life only by a
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [meld into stone](ref/spell/meld-into-stone), [wall of stone](ref/spell/wall-of-stone), creator must be a dwarf
-Price: 14,325 gp
+Cost: 14,325 gp
 :::

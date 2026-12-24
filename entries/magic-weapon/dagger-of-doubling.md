@@ -45,5 +45,5 @@ when it doubles.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shadow weapon](ref/spell/shadow-weapon)
-Price: 5,302 gp
+Cost: 5,302 gp
 :::

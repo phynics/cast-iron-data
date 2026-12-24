@@ -40,5 +40,5 @@ its true beliefs, feelings, or motives.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [owl's wisdom](ref/spell/owls-wisdom), creator must be an [elf](ref/race/elf)
-Price: 2,265 gp
+Cost: 2,265 gp
 :::

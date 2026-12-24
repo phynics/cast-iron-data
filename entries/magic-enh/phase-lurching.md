@@ -41,5 +41,5 @@ ability can be applied only to light armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [phase door](ref/spell/phase-door)
-Price: 4,550 gp
+Cost: 4,550 gp
 :::

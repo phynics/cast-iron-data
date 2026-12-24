@@ -39,5 +39,5 @@ has had a full night's rest.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bear's endurance](ref/spell/bears-endurance)
-Price: 5,665 gp
+Cost: 5,665 gp
 :::

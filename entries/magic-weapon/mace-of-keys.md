@@ -44,5 +44,5 @@ In addition, when attempting to destroy a lock, the mace ignores up to 20 points
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [knock](ref/spell/knock), [passwall](ref/spell/passwall)
-Price: 25,312 gp
+Cost: 25,312 gp
 :::

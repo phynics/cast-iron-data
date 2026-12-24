@@ -41,5 +41,5 @@ rolls with her slithering weapon.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fluid form](ref/spell/fluid-form)
-Price: -
+Cost: -
 :::

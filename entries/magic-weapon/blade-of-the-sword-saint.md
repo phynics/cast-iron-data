@@ -43,5 +43,5 @@ monk weapon for use in his flurry of blows.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must be a monk
-Price: 37,850 gp
+Cost: 37,850 gp
 :::

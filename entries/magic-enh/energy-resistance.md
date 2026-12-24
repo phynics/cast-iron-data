@@ -40,5 +40,5 @@ normally take (similar to the _[resist energy](ref/spell/resist-energy)_ spell).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resist energy](ref/spell/resist-energy)
-Price: +9,000 gp
+Cost: +9,000 gp
 :::

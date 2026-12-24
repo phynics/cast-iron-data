@@ -37,5 +37,5 @@ words of the _[suggestion](ref/spell/suggestion)_ as if they were whispered in h
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [modify memory](ref/spell/modify-memory), [suggestion](ref/spell/suggestion)
-Price: 736 gp
+Cost: 736 gp
 :::

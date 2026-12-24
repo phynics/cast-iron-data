@@ -37,5 +37,5 @@ no penalties on [attack rolls underwater](ref/rule/physical-attacks-underwater).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [freedom of movement](ref/spell/freedom-of-movement), [telekinesis](ref/spell/telekinesis)
-Price: 5,305 gp
+Cost: 5,305 gp
 :::

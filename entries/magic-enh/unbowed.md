@@ -40,5 +40,5 @@ heavy armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [breath of life](ref/spell/breath-of-life), [shatter](ref/spell/shatter)
-Price: +5 bonus
+Cost: +5 bonus
 :::

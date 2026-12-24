@@ -45,5 +45,5 @@ are harder to remove (DC 20 Heal check as a standard action).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [symbol of pain](ref/spell/symbol-of-pain) (burrowing bullet) or [symbol of stunning](ref/spell/symbol-of-stunning) (greater burrowing bullet)
-Price: 861 gp (normal), 1,723 gp (greater)
+Cost: 861 gp (normal), 1,723 gp (greater)
 :::

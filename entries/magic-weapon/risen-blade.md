@@ -49,5 +49,5 @@ A risen blade can store up to 5 charges. Each charge dissipates if not used with
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [flame strike](ref/spell/flame-strike), creator must be a 9th-level cleric capable of channeling positive energy
-Price: 11,820 gp
+Cost: 11,820 gp
 :::

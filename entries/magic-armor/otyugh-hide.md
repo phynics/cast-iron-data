@@ -50,5 +50,5 @@ cause her to become [nauseated](ref/misc/nauseated) or sickened.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [contagion](ref/spell/contagion), [stinking cloud](ref/spell/stinking-cloud)
-Price: 1,365 gp
+Cost: 1,365 gp
 :::

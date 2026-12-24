@@ -38,5 +38,5 @@ this special trip combat maneuver check.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [greater thunderstomp](ref/spell/thunderstomp-greater)
-Price: -
+Cost: -
 :::

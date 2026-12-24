@@ -48,5 +48,5 @@ works only with magical abilities of the same type as the weapon (melee or range
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spectral hand](ref/spell/spectral-hand)
-Price: -
+Cost: -
 :::

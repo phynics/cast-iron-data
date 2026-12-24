@@ -44,5 +44,5 @@ maneuver check has been attempted.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects), [chain of perdition](ref/spell/chain-of-perdition)
-Price: 3,250 gp
+Cost: 3,250 gp
 :::

@@ -37,5 +37,5 @@ is spoken again, the weapon returns to its original state.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shrink item](ref/spell/shrink-item)
-Price: +500 gp
+Cost: +500 gp
 :::

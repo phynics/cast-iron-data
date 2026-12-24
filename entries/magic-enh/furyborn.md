@@ -42,5 +42,5 @@ hour passes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [rage](ref/spell/rage)
-Price: -
+Cost: -
 :::

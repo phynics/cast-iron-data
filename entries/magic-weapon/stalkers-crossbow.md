@@ -40,5 +40,5 @@ against that target.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [locate creature](ref/spell/locate-creature), [summon monster I](ref/spell/summon-monster-1), [true seeing](ref/spell/true-seeing)
-Price: 27,535 gp
+Cost: 27,535 gp
 :::

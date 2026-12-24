@@ -40,5 +40,5 @@ ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [greater heroism](ref/spell/heroism-greater), creator must be a grit user
-Price: -
+Cost: -
 :::

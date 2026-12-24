@@ -39,5 +39,5 @@ armor bonuses higher than +3.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [chill metal](ref/spell/chill-metal) or [ice storm](ref/spell/ice-storm); [horrid wilting](ref/spell/horrid-wilting), [keen edge](ref/spell/keen-edge)
-Price: 64,300 gp
+Cost: 64,300 gp
 :::

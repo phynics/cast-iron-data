@@ -42,5 +42,5 @@ damage from any of these energy types.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fabricate](ref/spell/fabricate), [make whole](ref/spell/make-whole), [resist energy](ref/spell/resist-energy), and [limited wish](ref/spell/limited-wish) or [miracle](ref/spell/miracle)
-Price: 69,650 gp
+Cost: 69,650 gp
 :::

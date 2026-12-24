@@ -48,5 +48,5 @@ Constitution damage and the stun effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [harm](ref/spell/harm), [unholy blight](ref/spell/unholy-blight), creator must be evil
-Price: 11,375 gp
+Cost: 11,375 gp
 :::

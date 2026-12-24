@@ -40,5 +40,5 @@ addition to the weapon's normal damage.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [consecrate](ref/spell/consecrate), [disrupting weapon](ref/spell/disrupting-weapon)
-Price: 3,665 gp
+Cost: 3,665 gp
 :::

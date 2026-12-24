@@ -48,7 +48,7 @@ and giving its wearer and its allies martial advice. It has the following other 
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), the item's performance and teamwork feat, [bless](ref/spell/bless), [eagle's splendor](ref/spell/eagles-splendor), [prayer](ref/spell/prayer), [scare](ref/spell/scare), [true strike](ref/spell/true-strike)
-Price: 31,000 gp
+Cost: 31,000 gp
 :::
 
 ### Statistics

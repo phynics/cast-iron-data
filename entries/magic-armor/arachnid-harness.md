@@ -39,5 +39,5 @@ takes damage while climbing.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spider climb](ref/spell/spider-climb)
-Price: 3,160 gp
+Cost: 3,160 gp
 :::

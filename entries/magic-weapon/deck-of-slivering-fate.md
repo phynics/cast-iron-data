@@ -39,5 +39,5 @@ slashing damage instead of piercing, and the bonus damage from the
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Craft Wondrous Item](ref/feat/craft-wondrous-item), Deadly Dealer, [magic missile](ref/spell/magic-missile)
-Price: 6,500 gp
+Cost: 6,500 gp
 :::

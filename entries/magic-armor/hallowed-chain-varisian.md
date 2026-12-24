@@ -49,5 +49,5 @@ If multiple effects charge the armor, only the strongest effect applies. Fixed a
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cure moderate wounds](ref/spell/cure-moderate-wounds), creator must be a Varisian
-Price: 6,550 gp
+Cost: 6,550 gp
 :::

@@ -53,5 +53,5 @@ other benefits of the _[spirit-bound blade](ref/spell/spirit-bound-blade)_ spell
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [greater magic weapon](ref/spell/magic-weapon-greater), [spirit-bound blade](ref/spell/spirit-bound-blade), phantom class feature, creator must worship [Ashava](ref/faith/ashava)
-Price: -
+Cost: -
 :::

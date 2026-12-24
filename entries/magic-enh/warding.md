@@ -38,5 +38,5 @@ these attacks.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [atonement](ref/spell/atonement)
-Price: +1 bonus
+Cost: +1 bonus
 :::

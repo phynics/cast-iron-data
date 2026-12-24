@@ -41,5 +41,5 @@ reagents.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [confess](ref/spell/confess), [heroism](ref/spell/heroism)
-Price: 7,810 gp
+Cost: 7,810 gp
 :::

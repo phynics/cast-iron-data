@@ -39,5 +39,5 @@ the item automatically provides a _[breath of life](ref/spell/breath-of-life)_ s
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [breath of life](ref/spell/breath-of-life)
-Price: +15,000 gp
+Cost: +15,000 gp
 :::

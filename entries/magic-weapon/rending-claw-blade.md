@@ -39,5 +39,5 @@ other abilities that grant rend attacks.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength), [keen edge](ref/spell/keen-edge)
-Price: 5,305 gp
+Cost: 5,305 gp
 :::

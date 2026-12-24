@@ -39,5 +39,5 @@ repelling can also be extended in this way to draw vessels closer together for b
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [wood shape](ref/spell/wood-shape)
-Price: 2,308 gp
+Cost: 2,308 gp
 :::

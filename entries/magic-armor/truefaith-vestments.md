@@ -42,5 +42,5 @@ and can see the armor's true form with a successful DC 16 Will save.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [disguise self](ref/spell/disguise-self)
-Price: 3,600 gp
+Cost: 3,600 gp
 :::

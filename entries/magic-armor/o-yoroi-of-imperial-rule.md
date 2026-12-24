@@ -44,5 +44,5 @@ released.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [clenched fist](ref/spell/clenched-fist), [disguise self](ref/spell/disguise-self)
-Price: 42,550 gp
+Cost: 42,550 gp
 :::

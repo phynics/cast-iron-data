@@ -56,5 +56,5 @@ cost and price of a hide of grim triumph by 185 gp and the weight by 10 pounds.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fear](ref/spell/fear), [gentle repose](ref/spell/gentle-repose), creator must be an orc
-Price: 7,500 gp
+Cost: 7,500 gp
 :::

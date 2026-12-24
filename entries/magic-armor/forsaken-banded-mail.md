@@ -43,5 +43,5 @@ as +2 higher against creatures with these abilities.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator cannot be a divine spellcaster
-Price: 12,900 gp
+Cost: 12,900 gp
 :::

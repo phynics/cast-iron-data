@@ -66,7 +66,7 @@ find a way to free its mind from the object or destroy the item so its mind can 
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), the four metamagic feats the rod is to know
-Price: 47,105 gp
+Cost: 47,105 gp
 :::
 
 ### Statistics

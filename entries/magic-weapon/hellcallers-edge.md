@@ -44,5 +44,5 @@ resistance or immunity.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [flame strike](ref/spell/flame-strike), caster level 6th
-Price: 10,350 gp
+Cost: 10,350 gp
 :::

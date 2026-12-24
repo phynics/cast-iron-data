@@ -38,5 +38,5 @@ attack in this way, it cannot use its arrow deflection special ability for 1 rou
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shield](ref/spell/shield)
-Price: 18,155 gp
+Cost: 18,155 gp
 :::

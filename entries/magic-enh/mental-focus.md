@@ -38,5 +38,5 @@ if the armor is removed. The mental focus special ability can be applied only to
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [talismanic implement](ref/spell/talismanic-implement)
-Price: 1,500 gp
+Cost: 1,500 gp
 :::

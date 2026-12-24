@@ -57,5 +57,5 @@ be [shaken](ref/misc/shaken) on a failed save. Dismissing this effect now grants
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [archon's aura](ref/spell/archons-aura), [veil of positive energy](ref/spell/veil-of-positive-energy), creator must worship Iomedae
-Price: 7,100 gp
+Cost: 7,100 gp
 :::

@@ -47,5 +47,5 @@ This special ability can only be placed on melee weapons.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Channel Smite](ref/feat/channel-smite), [align weapon](ref/spell/align-weapon)
-Price: -
+Cost: -
 :::

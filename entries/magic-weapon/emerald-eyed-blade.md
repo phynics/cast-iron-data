@@ -40,5 +40,5 @@ potions, or other magic items with the word "cure" in their names until the curs
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bestow curse](ref/spell/bestow-curse)
-Price: 21,315 gp
+Cost: 21,315 gp
 :::

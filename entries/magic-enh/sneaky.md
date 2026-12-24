@@ -41,5 +41,5 @@ additional time per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [doom](ref/spell/doom)
-Price: 2,500 gp
+Cost: 2,500 gp
 :::

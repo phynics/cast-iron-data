@@ -46,5 +46,5 @@ no unusual effect if used on anyone other than the target whose blood is imprint
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [break enchantment](ref/spell/break-enchantment)
-Price: 7,502 gp
+Cost: 7,502 gp
 :::

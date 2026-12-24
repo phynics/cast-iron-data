@@ -43,5 +43,5 @@ brings the wielder back to the exact spot it previously left.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [consecrate](ref/spell/consecrate), [holy smite](ref/spell/holy-smite), [plane shift](ref/spell/plane-shift), creator must be good
-Price: 33,533 gp
+Cost: 33,533 gp
 :::

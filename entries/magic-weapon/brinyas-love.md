@@ -41,5 +41,5 @@ wielder gains a +3 sacred bonus to his CMD against [disarm](ref/rule/disarm) and
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blade of bright victory](ref/spell/blade-of-bright-victory), [daylight](ref/spell/daylight)
-Price: 2,677 gp
+Cost: 2,677 gp
 :::

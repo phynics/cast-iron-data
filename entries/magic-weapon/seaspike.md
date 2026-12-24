@@ -48,5 +48,5 @@ Third, Seaspike is treated as a light weapon for purposes of the
 
 ::: statblock
 Requirements: Craft Weapon, [fire shield](ref/spell/fire-shield), [magic weapon](ref/spell/magic-weapon), creator must have the Weapon Finesse feat, creator must have 5 ranks in Swim
-Price: 35,169 gp
+Cost: 35,169 gp
 :::

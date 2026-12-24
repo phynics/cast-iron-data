@@ -38,5 +38,5 @@ transform the folding shield.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [instant summons](ref/spell/instant-summons), [masterwork transformation](ref/spell/masterwork-transformation)
-Price: +1 bonus
+Cost: +1 bonus
 :::

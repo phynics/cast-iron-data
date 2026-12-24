@@ -48,5 +48,5 @@ case the cestus absorbs the weapon cord into itself and the leather strap mends 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate rope](ref/spell/animate-rope)
-Price: 2,805 gp
+Cost: 2,805 gp
 :::

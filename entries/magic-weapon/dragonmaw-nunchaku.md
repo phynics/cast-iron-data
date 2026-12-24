@@ -49,5 +49,5 @@ successful disarm attack.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blade barrier](ref/spell/blade-barrier), [confusion](ref/spell/confusion)
-Price: 15,102 gp
+Cost: 15,102 gp
 :::

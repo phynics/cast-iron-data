@@ -40,5 +40,5 @@ instead grants a +3 competence bonus on Diplomacy checks against people of that 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disguise self](ref/spell/disguise-self), [expeditious retreat](ref/spell/expeditious-retreat)
-Price: 4,450 gp
+Cost: 4,450 gp
 :::

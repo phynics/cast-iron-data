@@ -42,5 +42,5 @@ wielder takes a -2 penalty on its saving throw.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [retribution](ref/spell/retribution), [summon monster I](ref/spell/summon-monster-1), [true seeing](ref/spell/true-seeing)
-Price: 16,700 gp
+Cost: 16,700 gp
 :::

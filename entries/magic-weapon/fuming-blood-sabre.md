@@ -39,5 +39,5 @@ scene of an assassination.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [acid arrow](ref/spell/acid-arrow), [vanish](ref/spell/vanish)
-Price: 5,685 gp
+Cost: 5,685 gp
 :::

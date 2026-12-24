@@ -40,5 +40,5 @@ hits are immune to the Constitution damage dealt by this weapon.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [harm](ref/spell/harm)
-Price: 25,320 gp
+Cost: 25,320 gp
 :::

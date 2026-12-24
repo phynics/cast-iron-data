@@ -45,5 +45,5 @@ any way (including [restoration](ref/spell/restoration) spells) while the weapon
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance), [finger of death](ref/spell/finger-of-death), [enervation](ref/spell/enervation), [mending](ref/spell/mending)
-Price: 26,300 gp
+Cost: 26,300 gp
 :::

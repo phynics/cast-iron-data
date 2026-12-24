@@ -42,5 +42,5 @@ weapon shrunken by a shrivelblade to its proper size.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shrink item](ref/spell/shrink-item)
-Price: 5,060 gp
+Cost: 5,060 gp
 :::

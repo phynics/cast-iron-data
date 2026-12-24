@@ -40,5 +40,5 @@ _[dimensional anchor](ref/spell/dimensional-anchor)_ spell (no saving throw).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dimensional anchor](ref/spell/dimensional-anchor), [holy smite](ref/spell/holy-smite), [summon monster I](ref/spell/summon-monster-1)
-Price: 46,460 gp
+Cost: 46,460 gp
 :::

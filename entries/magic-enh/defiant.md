@@ -42,7 +42,7 @@ designated foe, use the table for the _[bane](ref/spell/bane)_ weapon special ab
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [summon monster I](ref/spell/summon-monster-1)
-Price: +1 bonus
+Cost: +1 bonus
 :::
 
 > _See also: [defiant weapon enhancement](ref/magic-enh/defiant-weapon)_

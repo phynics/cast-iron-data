@@ -41,5 +41,5 @@ each day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [magic missile](ref/spell/magic-missile)
-Price: 2,875 gp
+Cost: 2,875 gp
 :::

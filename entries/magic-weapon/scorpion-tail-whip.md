@@ -40,5 +40,5 @@ whip, he does not gain the initiative bonus.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [anticipate peril](ref/spell/anticipate-peril)
-Price: 6,305 gp
+Cost: 6,305 gp
 :::

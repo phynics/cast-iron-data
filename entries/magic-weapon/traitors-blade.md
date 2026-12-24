@@ -42,5 +42,5 @@ for 1d4 rounds, but are immediately freed from the charm effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [charm monster](ref/spell/charm-monster), [inflict moderate wounds](ref/spell/inflict-moderate-wounds)
-Price: 25,302 gp
+Cost: 25,302 gp
 :::

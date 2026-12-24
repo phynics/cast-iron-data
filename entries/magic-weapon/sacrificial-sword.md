@@ -40,5 +40,5 @@ longer transfer life energy, but it can still be used as a +2 bastard sword.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Reach Spell](ref/feat/reach-spell), [breath of life](ref/spell/breath-of-life)
-Price: 14,215 gp
+Cost: 14,215 gp
 :::

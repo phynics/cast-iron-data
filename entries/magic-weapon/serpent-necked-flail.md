@@ -38,5 +38,5 @@ the command word again makes the weapon revert to its mace form.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [haste](ref/spell/haste)
-Price: 16,165 gp
+Cost: 16,165 gp
 :::

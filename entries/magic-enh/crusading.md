@@ -39,5 +39,5 @@ AC. This bonus increases to +3 against evil dragons, evil outsiders, and undead.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [protection from evil](ref/spell/protection-from-evil)
-Price: +1 bonus
+Cost: +1 bonus
 :::

@@ -43,5 +43,5 @@ per day on command, the open mouth of the face can emit one of the two following
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fear](ref/spell/fear), [tongues](ref/spell/tongues)
-Price: 10,713 gp
+Cost: 10,713 gp
 :::

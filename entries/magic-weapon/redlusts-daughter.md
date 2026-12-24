@@ -41,5 +41,5 @@ the same properties as this weapon.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death knell](ref/spell/death-knell), [flame strike](ref/spell/flame-strike), [shrink item](ref/spell/shrink-item)
-Price: 5,125 gp
+Cost: 5,125 gp
 :::

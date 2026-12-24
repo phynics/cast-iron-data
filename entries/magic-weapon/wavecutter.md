@@ -37,5 +37,5 @@ penalty on attack rolls.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [freedom of movement](ref/spell/freedom-of-movement), [keen edge](ref/spell/keen-edge)
-Price: 5,320 gp
+Cost: 5,320 gp
 :::

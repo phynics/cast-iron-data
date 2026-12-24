@@ -35,5 +35,5 @@ competence bonus on Stealth checks to remain hidden after sniping with the weapo
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [invisibility](ref/spell/invisibility), [silence](ref/spell/silence)
-Price: 3,750 gp
+Cost: 3,750 gp
 :::

@@ -47,5 +47,5 @@ insight bonus on [Perception](ref/skill/perception) checks.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [timely inspiration](ref/spell/timely-inspiration), [versatile weapon](ref/spell/versatile-weapon)
-Price: 4,382 gp
+Cost: 4,382 gp
 :::

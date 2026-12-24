@@ -44,5 +44,5 @@ become useless. The arrow-collecting special ability can be applied only to medi
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [entropic shield](ref/spell/entropic-shield), [telekinesis](ref/spell/telekinesis)
-Price: +3 bonus
+Cost: +3 bonus
 :::

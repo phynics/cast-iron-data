@@ -46,5 +46,5 @@ Armor Class (such as an attack from a trap triggered by the shield failing its c
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects)
-Price: 3,659 gp
+Cost: 3,659 gp
 :::

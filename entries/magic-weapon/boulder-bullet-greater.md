@@ -53,5 +53,5 @@ the size of heavy catapult ammunition, increasing its base damage to 8d6.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shrink item](ref/spell/shrink-item)
-Price: 406 gp (lesser), 986 gp (normal), 2,006 gp (greater)
+Cost: 406 gp (lesser), 986 gp (normal), 2,006 gp (greater)
 :::

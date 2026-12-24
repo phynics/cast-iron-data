@@ -44,5 +44,5 @@ or counterspell versions of _[greater dispel magic](ref/spell/dispel-magic-great
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [holy aura](ref/spell/holy-aura), creator must be good
-Price: 60,630 gp
+Cost: 60,630 gp
 :::

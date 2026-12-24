@@ -43,5 +43,5 @@ make an attack against the target at his highest base attack bonus as an immedia
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Combat Expertise](ref/feat/combat-expertise), [Improved Drag](ref/feat/improved-drag), [Improved Reposition](ref/feat/improved-reposition), [haste](ref/spell/haste)
-Price: 11,325 gp
+Cost: 11,325 gp
 :::

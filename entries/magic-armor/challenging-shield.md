@@ -38,5 +38,5 @@ Charisma bonus to her shield bonus to AC against a target of her challenge for 1
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [nereid's grace](ref/spell/nereids-grace)
-Price: 3,670 gp
+Cost: 3,670 gp
 :::

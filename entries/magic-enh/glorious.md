@@ -41,5 +41,5 @@ multiple over ×2. Only a melee weapon can have the glorious ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blindness/deafness](ref/spell/blindness-deafness), [daylight](ref/spell/daylight), [flare](ref/spell/flare)
-Price: -
+Cost: -
 :::

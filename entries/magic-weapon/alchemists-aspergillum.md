@@ -44,5 +44,5 @@ refilled.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resist energy](ref/spell/resist-energy)
-Price: 1,402 gp
+Cost: 1,402 gp
 :::

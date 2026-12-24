@@ -42,5 +42,5 @@ blade reappears in its owner's hands.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [flame blade](ref/spell/flame-blade), [greater magic weapon](ref/spell/magic-weapon-greater)
-Price: 16,815 gp
+Cost: 16,815 gp
 :::

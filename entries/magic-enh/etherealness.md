@@ -39,5 +39,5 @@ for as long as desired, but once he returns to normal, he cannot become ethereal
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [ethereal jaunt](ref/spell/ethereal-jaunt)
-Price: +24,500 gp
+Cost: +24,500 gp
 :::

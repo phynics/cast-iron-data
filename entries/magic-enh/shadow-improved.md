@@ -37,5 +37,5 @@ As [shadow](ref/magic-enh/shadow), except it grants a +10 competence bonus on St
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [invisibility](ref/spell/invisibility), [silence](ref/spell/silence)
-Price: +7,500 gp
+Cost: +7,500 gp
 :::

@@ -46,5 +46,5 @@ poison effect becomes 10 + 1/2 the creature's Hit Dice + its Constitution modifi
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [beast shape III](ref/spell/beast-shape-3), [poison](ref/spell/poison)
-Price: 9,505 gp
+Cost: 9,505 gp
 :::

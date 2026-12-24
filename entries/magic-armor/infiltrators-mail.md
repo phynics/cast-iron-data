@@ -38,5 +38,5 @@ unless the viewer uses [identify](ref/spell/identify) or a similar effect while 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace), [magic aura](ref/spell/magic-aura)
-Price: 13,650 gp
+Cost: 13,650 gp
 :::

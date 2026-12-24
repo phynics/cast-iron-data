@@ -38,5 +38,5 @@ Fortitude save forced by the death attack of an [assassin](ref/pclass/assassin).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [slay living](ref/spell/slay-living)
-Price: 5,302 gp
+Cost: 5,302 gp
 :::

@@ -41,5 +41,5 @@ does not affect the miss chance resulting from total concealment or any other so
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [darkness](ref/spell/darkness), [darkvision](ref/spell/darkvision), creator must be an elf
-Price: 4,310 gp
+Cost: 4,310 gp
 :::

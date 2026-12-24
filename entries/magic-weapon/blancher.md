@@ -40,5 +40,5 @@ flesh, hair, and eyes are blanched and whitened.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bestow curse](ref/spell/bestow-curse), [bleed](ref/spell/bleed)
-Price: 33,312 gp
+Cost: 33,312 gp
 :::

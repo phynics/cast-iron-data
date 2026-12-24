@@ -45,5 +45,5 @@ Molvënn two-handed. Additionally, while Molvënn's wielder is raging, she canno
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blindness/deafness](ref/spell/blindness-deafness), [rage](ref/spell/rage)
-Price: 31,812 gp
+Cost: 31,812 gp
 :::

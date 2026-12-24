@@ -45,5 +45,5 @@ as a standard action. This is a poison effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [stinking cloud](ref/spell/stinking-cloud)
-Price: +1 bonus
+Cost: +1 bonus
 :::

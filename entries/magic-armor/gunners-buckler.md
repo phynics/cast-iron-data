@@ -37,5 +37,5 @@ attack rolls in any round in which he makes a ranged attack while threatened in 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace), [shield](ref/spell/shield)
-Price: 5,155 gp
+Cost: 5,155 gp
 :::

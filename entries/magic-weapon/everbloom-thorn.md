@@ -41,5 +41,5 @@ morningstar form. When she does so, the wielder of the everbloom thorn adds her 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [magic aura](ref/spell/magic-aura), [shrink item](ref/spell/shrink-item)
-Price: 3,160 gp
+Cost: 3,160 gp
 :::

@@ -44,5 +44,5 @@ first.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [confess](ref/spell/confess)
-Price: 2,780 gp
+Cost: 2,780 gp
 :::

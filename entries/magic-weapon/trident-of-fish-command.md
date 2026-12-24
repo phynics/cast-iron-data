@@ -44,5 +44,5 @@ trident.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [charm animal](ref/spell/charm-animal), [speak with animals](ref/spell/speak-with-animals)
-Price: 9,482 gp
+Cost: 9,482 gp
 :::

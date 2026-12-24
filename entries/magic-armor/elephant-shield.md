@@ -41,5 +41,5 @@ of opportunity.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [beast shape I](ref/spell/beast-shape-1), [force punch](ref/spell/force-punch)
-Price: 10,840 gp
+Cost: 10,840 gp
 :::

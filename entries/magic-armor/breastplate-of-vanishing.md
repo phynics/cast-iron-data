@@ -45,5 +45,5 @@ wearer, though in this case still wearing the armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [rope trick](ref/spell/rope-trick)
-Price: 9,700 gp
+Cost: 9,700 gp
 :::

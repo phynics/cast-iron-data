@@ -43,5 +43,5 @@ evolving armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [evolution surge](ref/spell/evolution-surge)
-Price: +1 bonus
+Cost: +1 bonus
 :::

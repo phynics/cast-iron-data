@@ -46,5 +46,5 @@ wearing the armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [aid](ref/spell/aid), [regenerate](ref/spell/regenerate)
-Price: 8,157 gp
+Cost: 8,157 gp
 :::

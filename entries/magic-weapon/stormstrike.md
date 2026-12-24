@@ -38,5 +38,5 @@ Activating one of these abilities deactivates the other.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [chill metal](ref/spell/chill-metal) or [ice storm](ref/spell/ice-storm), [call lightning](ref/spell/call-lightning) or [lightning bolt](ref/spell/lightning-bolt)
-Price: 4,815 gp
+Cost: 4,815 gp
 :::

@@ -67,5 +67,5 @@ appearance it was commanded to assume until its wielder commands it to assume a 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [major creation](ref/spell/major-creation), [shadow weapon](ref/spell/shadow-weapon)
-Price: 6,250 gp
+Cost: 6,250 gp
 :::

@@ -58,5 +58,5 @@ distant.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blindness/deafness](ref/spell/blindness-deafness), [daylight](ref/spell/daylight), [flare](ref/spell/flare), [miracle](ref/spell/miracle), [sunburst](ref/spell/sunburst)
-Price: 28,100 gp
+Cost: 28,100 gp
 :::

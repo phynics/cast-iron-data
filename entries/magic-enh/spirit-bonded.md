@@ -37,5 +37,5 @@ increases by 1. The spirit-bonded special ability can be applied only to medium 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [call spirit](ref/spell/call-spirit)
-Price: 3,000 gp
+Cost: 3,000 gp
 :::

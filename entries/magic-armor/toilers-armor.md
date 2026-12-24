@@ -39,5 +39,5 @@ hours. Once per day, the wearer can use _[magic weapon](ref/spell/magic-weapon).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [crafter's curse](ref/spell/crafters-curse), [crafter's fortune](ref/spell/crafters-fortune), [magic weapon](ref/spell/magic-weapon)
-Price: 2,110 gp
+Cost: 2,110 gp
 :::

@@ -40,5 +40,5 @@ well. Activating this is a free action - the target must succeed at a DC 19 Will
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bestow curse](ref/spell/bestow-curse) and [fireball](ref/spell/fireball), [flame blade](ref/spell/flame-blade), or [flame strike](ref/spell/flame-strike)
-Price: 60,302 gp
+Cost: 60,302 gp
 :::

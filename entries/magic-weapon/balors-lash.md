@@ -38,5 +38,5 @@ resolved, the target takes 2d6 points of fire damage. Objects moved by the whip 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Whip Mastery](ref/feat/whip-mastery), [fireball](ref/spell/fireball)
-Price: 5,301 gp
+Cost: 5,301 gp
 :::

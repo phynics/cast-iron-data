@@ -38,5 +38,5 @@ energy damage per attack.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resist energy](ref/spell/resist-energy)
-Price: +21,000 gp
+Cost: +21,000 gp
 :::

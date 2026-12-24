@@ -40,5 +40,5 @@ must be made primarily of leather, fabric, or another flexible, organic material
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fluid form](ref/spell/fluid-form)
-Price: 2,250 gp
+Cost: 2,250 gp
 :::

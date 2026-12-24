@@ -43,5 +43,5 @@ of 4). Attempts to cure the poisoned target with a skill or magic take a -4 pena
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death knell](ref/spell/death-knell), [pernicious poison](ref/spell/pernicious-poison)
-Price: 13,380 gp
+Cost: 13,380 gp
 :::

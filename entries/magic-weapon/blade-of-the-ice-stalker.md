@@ -42,5 +42,5 @@ the fire subtype. A blade of the ice stalker can implant an ice shard once per m
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [chill metal](ref/spell/chill-metal), [keen edge](ref/spell/keen-edge)
-Price: 16,310 gp
+Cost: 16,310 gp
 :::

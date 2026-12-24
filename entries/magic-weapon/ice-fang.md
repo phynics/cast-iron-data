@@ -48,5 +48,5 @@ action to reform the blade of the ice fang, at any size, before it can be used a
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [endure elements](ref/spell/endure-elements), [ice storm](ref/spell/ice-storm), [shrink item](ref/spell/shrink-item)
-Price: 19,915 gp
+Cost: 19,915 gp
 :::

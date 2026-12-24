@@ -37,5 +37,5 @@ disrupt undead,_ and _[light](ref/spell/light)_ each once per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death ward](ref/spell/death-ward), [detect undead](ref/spell/detect-undead), [disrupt undead](ref/spell/disrupt-undead), [light](ref/spell/light)
-Price: 2,840 gp
+Cost: 2,840 gp
 :::

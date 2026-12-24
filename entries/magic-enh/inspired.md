@@ -43,5 +43,5 @@ investigator adds twice the result of the inspiration roll to the weapon's damag
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [good hope](ref/spell/good-hope)
-Price: -
+Cost: -
 :::

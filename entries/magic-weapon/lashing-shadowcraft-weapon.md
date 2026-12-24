@@ -38,5 +38,5 @@ creatures up to 10 feet away if the weapon already has [reach](ref/misc/reach).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [long arm](ref/spell/long-arm), [major creation](ref/spell/major-creation), [shadow weapon](ref/spell/shadow-weapon)
-Price: 7,250 gp
+Cost: 7,250 gp
 :::

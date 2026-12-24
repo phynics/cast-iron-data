@@ -43,5 +43,5 @@ the wielder to use this ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [burning hands](ref/spell/burning-hands), [searing light](ref/spell/searing-light)
-Price: 2,815 gp
+Cost: 2,815 gp
 :::

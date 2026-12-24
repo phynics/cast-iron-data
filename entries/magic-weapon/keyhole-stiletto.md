@@ -45,5 +45,5 @@ foot.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disintegrate](ref/spell/disintegrate), [plane shift](ref/spell/plane-shift)
-Price: 13,002 gp
+Cost: 13,002 gp
 :::

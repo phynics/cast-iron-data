@@ -36,5 +36,5 @@ applied to any kind of armor, but not shields.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [expeditious retreat](ref/spell/expeditious-retreat)
-Price: +2,000 gp
+Cost: +2,000 gp
 :::

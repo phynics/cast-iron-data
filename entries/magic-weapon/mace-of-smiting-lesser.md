@@ -46,5 +46,5 @@ throw). A critical hit dealt to an outsider deals ×4 damage rather than ×2.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disintegrate](ref/spell/disintegrate)
-Price: 9,512 gp (lesser), 39,312 gp (normal)
+Cost: 9,512 gp (lesser), 39,312 gp (normal)
 :::

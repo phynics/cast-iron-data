@@ -41,5 +41,5 @@ on her. This bonus lasts for 1 minute or until the smite evil ends, whichever co
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [magic circle against evil](ref/spell/magic-circle-against-evil), [remove fear](ref/spell/remove-fear), [sanctify armor](ref/spell/sanctify-armor)
-Price: 11,170 gp
+Cost: 11,170 gp
 :::

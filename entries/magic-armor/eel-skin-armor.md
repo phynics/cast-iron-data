@@ -42,5 +42,5 @@ and negates the staggering effect. The aura persists for 5 rounds.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [elemental aura](ref/spell/elemental-aura), [grease](ref/spell/grease), [resist energy](ref/spell/resist-energy)
-Price: 16,985 gp
+Cost: 16,985 gp
 :::

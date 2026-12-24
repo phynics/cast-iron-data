@@ -40,5 +40,5 @@ wielder is not knocked [prone](ref/rule/prone).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [keen edge](ref/spell/keen-edge), [righteous might](ref/spell/righteous-might)
-Price: 6,350 gp
+Cost: 6,350 gp
 :::

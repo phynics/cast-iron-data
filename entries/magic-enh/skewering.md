@@ -39,5 +39,5 @@ critical hit, though she can regain panache normally if the attack is a killing 
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [true strike](ref/spell/true-strike)
-Price: -
+Cost: -
 :::

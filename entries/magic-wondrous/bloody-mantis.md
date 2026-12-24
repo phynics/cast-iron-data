@@ -55,7 +55,7 @@ resists its will.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [darkvision](ref/spell/darkvision), [deathwatch](ref/spell/deathwatch), [disguise self](ref/spell/disguise-self), [geas/quest](ref/spell/geas-quest), [see invisibility](ref/spell/see-invisibility)
-Price: 26,250 gp
+Cost: 26,250 gp
 :::
 
 ### Statistics

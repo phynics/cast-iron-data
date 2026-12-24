@@ -52,5 +52,5 @@ bludgeoning weapon. When unattended, the weapon reverts to its true shape.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [major creation](ref/spell/major-creation)
-Price: +5,000 gp
+Cost: +5,000 gp
 :::

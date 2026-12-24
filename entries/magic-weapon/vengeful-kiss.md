@@ -38,5 +38,5 @@ creature wielding the whip can use _[invigorate](ref/spell/invigorate)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate rope](ref/spell/animate-rope), [inflict light wounds](ref/spell/inflict-light-wounds), [invigorate](ref/spell/invigorate)
-Price: 5,901 gp
+Cost: 5,901 gp
 :::

@@ -41,5 +41,5 @@ this armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [incendiary cloud](ref/spell/incendiary-cloud)
-Price: +2 bonus
+Cost: +2 bonus
 :::

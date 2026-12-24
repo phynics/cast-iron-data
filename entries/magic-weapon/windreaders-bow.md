@@ -40,5 +40,5 @@ standard action.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [locate creature](ref/spell/locate-creature), [warp wood](ref/spell/warp-wood)
-Price: 27,400 gp
+Cost: 27,400 gp
 :::

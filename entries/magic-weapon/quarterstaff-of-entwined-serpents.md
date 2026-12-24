@@ -39,5 +39,5 @@ cast spells as if he had the Eschew Materials feat.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Eschew Materials](ref/feat/eschew-materials), [magic missile](ref/spell/magic-missile)
-Price: 2,825 gp
+Cost: 2,825 gp
 :::

@@ -40,5 +40,5 @@ with the same effect as _[color spray](ref/spell/color-spray)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [color spray](ref/spell/color-spray), [jump](ref/spell/jump)
-Price: 4,024 gp
+Cost: 4,024 gp
 :::

@@ -52,5 +52,5 @@ destroyed, but must be retrieved manually.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects), [returning weapon](ref/spell/returning-weapon)
-Price: 4,400 gp
+Cost: 4,400 gp
 :::

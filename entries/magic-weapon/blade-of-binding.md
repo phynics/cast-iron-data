@@ -51,5 +51,5 @@ sword form and the weapon gains the [broken](ref/misc/broken) condition.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate rope](ref/spell/animate-rope)
-Price: 6,350 gp
+Cost: 6,350 gp
 :::

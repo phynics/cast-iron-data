@@ -41,5 +41,5 @@ realizes something is amiss with the attack.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [nondetection](ref/spell/nondetection), [unholy blight](ref/spell/unholy-blight)
-Price: +2,500 gp
+Cost: +2,500 gp
 :::

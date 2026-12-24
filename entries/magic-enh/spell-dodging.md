@@ -38,5 +38,5 @@ attacks of summoned creatures.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mage armor](ref/spell/mage-armor)
-Price: +2 bonus
+Cost: +2 bonus
 :::

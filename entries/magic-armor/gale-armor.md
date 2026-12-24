@@ -40,5 +40,5 @@ by one category.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [air walk](ref/spell/air-walk), [glide](ref/spell/glide)
-Price: 7,680 gp
+Cost: 7,680 gp
 :::

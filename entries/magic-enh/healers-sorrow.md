@@ -39,5 +39,5 @@ negative energy for healing.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death knell](ref/spell/death-knell)
-Price: -
+Cost: -
 :::

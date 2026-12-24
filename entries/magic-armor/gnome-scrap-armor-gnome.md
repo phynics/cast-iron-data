@@ -63,5 +63,5 @@ items sized for Small creatures.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shrink item](ref/spell/shrink-item), creator must be a gnome
-Price: 5,675 gp
+Cost: 5,675 gp
 :::

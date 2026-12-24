@@ -47,5 +47,5 @@ the same kind of giant as the attacker.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [giant form I](ref/spell/giant-form-1) (ogre, hill giant, stone giant, fire giant, frost giant, or troll) or [giant form II](ref/spell/giant-form-2) (cloud giant or storm giant)
-Price: 19,600 gp (ogre), 23,415 gp (hill giant), 27,165 gp (stone, fire, or frost giant), 29,665 gp (troll), 34,665 gp (cloud giant), 38,415 gp (storm giant)
+Cost: 19,600 gp (ogre), 23,415 gp (hill giant), 27,165 gp (stone, fire, or frost giant), 29,665 gp (troll), 34,665 gp (cloud giant), 38,415 gp (storm giant)
 :::

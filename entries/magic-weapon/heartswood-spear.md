@@ -38,5 +38,5 @@ also possesses the [disruption](ref/magic-enh/disruption) property.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [heal](ref/spell/heal), [summon monster I](ref/spell/summon-monster-1)
-Price: 25,302 gp
+Cost: 25,302 gp
 :::

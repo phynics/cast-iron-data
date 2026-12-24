@@ -36,5 +36,5 @@ to conceal it and doesn't take longer to draw when concealed.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [invisibility](ref/spell/invisibility)
-Price: 2,400 gp
+Cost: 2,400 gp
 :::

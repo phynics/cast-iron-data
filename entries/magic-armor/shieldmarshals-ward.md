@@ -50,5 +50,5 @@ bear a shieldmarshal's ward without penalty, even if she isn't proficient with i
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [protection from arrows](ref/spell/protection-from-arrows), [shield](ref/spell/shield), [telekinesis](ref/spell/telekinesis)
-Price: 8,655 gp
+Cost: 8,655 gp
 :::

@@ -36,5 +36,5 @@ had the [Improved Steal](ref/feat/improved-steal) feat.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mage hand](ref/spell/mage-hand)
-Price: 2,655 gp
+Cost: 2,655 gp
 :::

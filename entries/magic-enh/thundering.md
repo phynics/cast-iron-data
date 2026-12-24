@@ -42,5 +42,5 @@ successful DC 14 Fortitude save or be [deafened](ref/misc/deafened) permanently.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blindness/deafness](ref/spell/blindness-deafness)
-Price: -
+Cost: -
 :::

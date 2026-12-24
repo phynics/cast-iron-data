@@ -34,5 +34,5 @@ the weapon, the target becomes [fatigued](ref/misc/fatigued) for 5 rounds.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [pain strike](ref/spell/pain-strike), [touch of fatigue](ref/spell/touch-of-fatigue)
-Price: -
+Cost: -
 :::

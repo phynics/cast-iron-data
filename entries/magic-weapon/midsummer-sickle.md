@@ -38,5 +38,5 @@ store spells on the druid spell list or from the Air, Earth, Fire, or Water doma
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must be a druid of at least 12th level
-Price: 4,306 gp
+Cost: 4,306 gp
 :::

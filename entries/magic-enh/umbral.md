@@ -50,5 +50,5 @@ the weapon is dropped, disarmed, sheathed, or otherwise stowed.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [darkness](ref/spell/darkness), [darkvision](ref/spell/darkvision)
-Price: -
+Cost: -
 :::

@@ -42,5 +42,5 @@ detection, and the magical auras revealed are clearly visible to all.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death knell](ref/spell/death-knell), [greater arcane sight](ref/spell/arcane-sight-greater), [keen edge](ref/spell/keen-edge), [limited wish](ref/spell/limited-wish)
-Price: 37,815 gp
+Cost: 37,815 gp
 :::

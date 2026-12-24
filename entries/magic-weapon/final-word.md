@@ -49,5 +49,5 @@ _[speak with dead](ref/spell/speak-with-dead)_ spells.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [speak with dead](ref/spell/speak-with-dead)
-Price: 4,808 gp
+Cost: 4,808 gp
 :::

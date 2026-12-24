@@ -44,5 +44,5 @@ immune to flaying strikes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [inflict critical wounds](ref/spell/inflict-critical-wounds)
-Price: 12,310 gp
+Cost: 12,310 gp
 :::

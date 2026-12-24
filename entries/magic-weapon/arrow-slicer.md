@@ -45,5 +45,5 @@ deflected or cut in half.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [faerie fire](ref/spell/faerie-fire), [wind wall](ref/spell/wind-wall)
-Price: 10,810 gp
+Cost: 10,810 gp
 :::

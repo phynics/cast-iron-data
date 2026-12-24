@@ -38,5 +38,5 @@ points or killed, the wearer may activate this as an immediate action instead of
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [compel hostility](ref/spell/compel-hostility), [stabilize](ref/spell/stabilize), either [cure critical wounds](ref/spell/cure-critical-wounds) or [lesser restoration](ref/spell/restoration-lesser)
-Price: 2,620 gp
+Cost: 2,620 gp
 :::

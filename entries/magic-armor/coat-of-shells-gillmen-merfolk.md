@@ -46,5 +46,5 @@ None of these benefits apply in water.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [create water](ref/spell/create-water), [endure elements](ref/spell/endure-elements), [freedom of movement](ref/spell/freedom-of-movement), creator must be either a gillman or a merfolk
-Price: 7,850 gp
+Cost: 7,850 gp
 :::

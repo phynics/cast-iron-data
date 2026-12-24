@@ -39,5 +39,5 @@ location as the crossbow sound.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [ghost sound](ref/spell/ghost-sound), [misdirection](ref/spell/misdirection)
-Price: 5,550 gp
+Cost: 5,550 gp
 :::

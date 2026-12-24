@@ -43,5 +43,5 @@ shield bashing attacks, they apply to attacks made by the belligerent shield.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength), [animate objects](ref/spell/animate-objects)
-Price: 18,170 gp
+Cost: 18,170 gp
 :::

@@ -43,5 +43,5 @@ to light armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [shadow projection](ref/spell/shadow-projection)
-Price: +2 bonus
+Cost: +2 bonus
 :::

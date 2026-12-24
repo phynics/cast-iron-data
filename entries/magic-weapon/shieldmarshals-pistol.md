@@ -39,5 +39,5 @@ benefit. The wielder can't use the pistol's feat to meet prerequisites.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), chosen grit feat, [share memory](ref/spell/share-memory)
-Price: 11,050 gp
+Cost: 11,050 gp
 :::

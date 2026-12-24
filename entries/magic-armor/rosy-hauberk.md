@@ -38,5 +38,5 @@ _[summon instrument](ref/spell/summon-instrument)_ each once per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [aspect of the nightingale](ref/spell/aspect-of-the-nightingale), [summon instrument](ref/spell/summon-instrument)
-Price: 1,965 gp
+Cost: 1,965 gp
 :::

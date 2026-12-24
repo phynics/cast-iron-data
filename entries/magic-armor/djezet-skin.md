@@ -40,5 +40,5 @@ Diplomacy checks to make requests of creatures with an attitude of friendly or h
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [charm person](ref/spell/charm-person)
-Price: 1,785 gp
+Cost: 1,785 gp
 :::

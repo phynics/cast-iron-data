@@ -41,5 +41,5 @@ either of those planes. On any other plane, or against any outsider, it function
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [plane shift](ref/spell/plane-shift)
-Price: 11,315 gp
+Cost: 11,315 gp
 :::

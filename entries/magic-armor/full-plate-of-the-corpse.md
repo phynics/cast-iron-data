@@ -39,5 +39,5 @@ undead behave as if the wearer simply isn't there.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [hide from undead](ref/spell/hide-from-undead)
-Price: 18,650 gp
+Cost: 18,650 gp
 :::

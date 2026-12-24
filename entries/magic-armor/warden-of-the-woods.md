@@ -53,5 +53,5 @@ its full enhancement bonus), and any weapons still detached from the armor crumb
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [ironwood](ref/spell/ironwood), [shillelagh](ref/spell/shillelagh), [wood shape](ref/spell/wood-shape)
-Price: 14,850 gp
+Cost: 14,850 gp
 :::

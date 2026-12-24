@@ -40,5 +40,5 @@ form around the wound.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [horrid wilting](ref/spell/horrid-wilting)
-Price: 5,320 gp
+Cost: 5,320 gp
 :::

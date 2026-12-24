@@ -40,5 +40,5 @@ attack.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [burning hands](ref/spell/burning-hands), [fireball](ref/spell/fireball)
-Price: 10,800 gp
+Cost: 10,800 gp
 :::

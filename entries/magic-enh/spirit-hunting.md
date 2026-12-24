@@ -58,5 +58,5 @@ with the following mysteries or spirits.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [summon nature's ally I](ref/spell/summon-natures-ally-1)
-Price: -
+Cost: -
 :::

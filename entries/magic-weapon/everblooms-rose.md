@@ -39,5 +39,5 @@ subject is immune to fear effects, she gains no bonuses from this effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bless](ref/spell/bless), [remove fear](ref/spell/remove-fear)
-Price: 1,654 gp
+Cost: 1,654 gp
 :::

@@ -43,5 +43,5 @@ while the mistmail is in fog form, it reforms at the character's feet.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [obscuring mist](ref/spell/obscuring-mist)
-Price: 1,250 gp
+Cost: 1,250 gp
 :::

@@ -44,5 +44,5 @@ weapon's haft over the next 24 hours, and it is unusable as a weapon until the h
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [wall of stone](ref/spell/wall-of-stone)
-Price: 3,652 gp
+Cost: 3,652 gp
 :::

@@ -37,5 +37,5 @@ condition lasts a number of rounds equal to the weapon's enhancement bonus.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [flare burst](ref/spell/flare-burst)
-Price: -
+Cost: -
 :::

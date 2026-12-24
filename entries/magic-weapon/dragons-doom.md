@@ -38,5 +38,5 @@ dragon, the wielder can have that attack ignore the dragon's DR as a free action
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [discern location](ref/spell/discern-location), [light](ref/spell/light), [summon monster I](ref/spell/summon-monster-1)
-Price: 20,310 gp
+Cost: 20,310 gp
 :::

@@ -40,5 +40,5 @@ within 30 feet a +10 foot enhancement bonus to base speed for 1 round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [expeditious retreat](ref/spell/expeditious-retreat), [keen edge](ref/spell/keen-edge)
-Price: 5,802 gp
+Cost: 5,802 gp
 :::

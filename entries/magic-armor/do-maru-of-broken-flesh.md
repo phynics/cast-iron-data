@@ -46,5 +46,5 @@ weighs 30 lbs.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cleanse](ref/spell/cleanse)
-Price: 10,450 gp
+Cost: 10,450 gp
 :::

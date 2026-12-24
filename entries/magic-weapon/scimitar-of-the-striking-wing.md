@@ -39,5 +39,5 @@ _[feather fall](ref/spell/feather-fall)_ at will.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [feather fall](ref/spell/feather-fall), [fly](ref/spell/fly)
-Price: 13,500 gp
+Cost: 13,500 gp
 :::

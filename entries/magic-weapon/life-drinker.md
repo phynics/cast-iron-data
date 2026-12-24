@@ -45,5 +45,5 @@ Any negative levels gained by the wielder in this fashion lasts for 1 hour.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [enervation](ref/spell/enervation)
-Price: 20,320 gp
+Cost: 20,320 gp
 :::

@@ -36,5 +36,5 @@ enhancement bonus increases by 4 (to a maximum of +5).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [good hope](ref/spell/good-hope), creator must have the opportune parry and riposte deed
-Price: -
+Cost: -
 :::

@@ -41,5 +41,5 @@ once per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [deathwatch](ref/spell/deathwatch), [etherealness](ref/spell/etherealness), [protection from evil](ref/spell/protection-from-evil)
-Price: 11,435 gp
+Cost: 11,435 gp
 :::

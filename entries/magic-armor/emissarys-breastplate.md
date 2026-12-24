@@ -41,5 +41,5 @@ _[tongues](ref/spell/tongues)_ (as per the spell) and issue a single _[command](
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [arcane mark](ref/spell/arcane-mark), [command](ref/spell/command), [tongues](ref/spell/tongues), creator must have 5 ranks in Knowledge (nobility)
-Price: 5,850 gp
+Cost: 5,850 gp
 :::

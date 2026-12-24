@@ -45,5 +45,5 @@ fails such a saving throw is also pushed back 10 feet and knocked [prone](ref/ru
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [lightning bolt](ref/spell/lightning-bolt), [resist energy](ref/spell/resist-energy), [sound burst](ref/spell/sound-burst), creator must be of Shoanti descent
-Price: 19,312 gp
+Cost: 19,312 gp
 :::

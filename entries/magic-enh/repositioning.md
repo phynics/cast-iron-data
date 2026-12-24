@@ -38,5 +38,5 @@ have both the [anchoring](ref/magic-enh/anchoring) and repositioning special abi
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [telekinesis](ref/spell/telekinesis)
-Price: -
+Cost: -
 :::

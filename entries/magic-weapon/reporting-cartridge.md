@@ -38,5 +38,5 @@ from the square in which the bullet landed, regardless of whether it hit its mar
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance)
-Price: 286 gp
+Cost: 286 gp
 :::

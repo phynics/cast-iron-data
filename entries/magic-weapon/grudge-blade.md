@@ -44,5 +44,5 @@ the damage bonus to +0.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death knell](ref/spell/death-knell), [magic weapon](ref/spell/magic-weapon)
-Price: 5,320 gp
+Cost: 5,320 gp
 :::

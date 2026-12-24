@@ -40,7 +40,7 @@ wielder.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [holy smite](ref/spell/holy-smite), [remove fear](ref/spell/remove-fear)
-Price: 10,665 gp
+Cost: 10,665 gp
 :::
 
 ### Statistics

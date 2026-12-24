@@ -39,5 +39,5 @@ exclude the target she has been excluding for the longest amount of time.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Selective Channeling](ref/feat/selective-channeling), [sanctuary](ref/spell/sanctuary)
-Price: 1,875 gp
+Cost: 1,875 gp
 :::

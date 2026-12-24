@@ -39,5 +39,5 @@ points.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cure](ref/spell/cure-moderate-wounds)/[inflict moderate wounds](ref/spell/inflict-moderate-wounds), creator must be able to channel energy
-Price: +9,000 gp
+Cost: +9,000 gp
 :::

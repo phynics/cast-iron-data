@@ -42,7 +42,7 @@ perform a feint against the wielder.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace)
-Price: +7,000 gp
+Cost: +7,000 gp
 :::
 
 > _See also: [dueling (PSFG) enhancement](ref/magic-enh/dueling-psfg)_

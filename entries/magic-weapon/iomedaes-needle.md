@@ -41,5 +41,5 @@ _[true strike](ref/spell/true-strike)_ on the attack roll.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [true strike](ref/spell/true-strike), [undeath to death](ref/spell/undeath-to-death)
-Price: 4,016 gp
+Cost: 4,016 gp
 :::

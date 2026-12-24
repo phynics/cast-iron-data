@@ -46,5 +46,5 @@ result, the shield has no arcane spell failure chance.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [summon nature's ally I](ref/spell/summon-natures-ally-1)
-Price: 4,158 gp
+Cost: 4,158 gp
 :::

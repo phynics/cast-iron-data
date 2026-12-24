@@ -58,5 +58,5 @@ creature it's set to imitate again.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [misdirection](ref/spell/misdirection), [project image](ref/spell/project-image)
-Price: 15,660 gp
+Cost: 15,660 gp
 :::

@@ -38,5 +38,5 @@ When the rage ends, the wearer reverts to her own form.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [beast shape II](ref/spell/beast-shape-2)
-Price: 10,165 gp
+Cost: 10,165 gp
 :::

@@ -40,5 +40,5 @@ negative level gained or any such levels become permanent.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [enervation](ref/spell/enervation), [major creation](ref/spell/major-creation), [shadow weapon](ref/spell/shadow-weapon)
-Price: 18,000 gp
+Cost: 18,000 gp
 :::

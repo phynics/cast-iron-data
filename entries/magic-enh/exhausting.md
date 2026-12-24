@@ -38,5 +38,5 @@ effects, and creatures immune to the effects of exhaustion or to critical hits a
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [ray of exhaustion](ref/spell/ray-of-exhaustion)
-Price: -
+Cost: -
 :::

@@ -40,5 +40,5 @@ into weak beer that is safe to drink.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [purify food and drink](ref/spell/purify-food-and-drink), [remove fear](ref/spell/remove-fear)
-Price: 1,690 gp
+Cost: 1,690 gp
 :::

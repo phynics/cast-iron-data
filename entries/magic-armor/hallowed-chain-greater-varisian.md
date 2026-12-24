@@ -39,5 +39,5 @@ and can absorb up to 10 points of positive energy.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mass cure moderate wounds](ref/spell/cure-moderate-wounds-mass), creator must be a Varisian
-Price: 21,800 gp
+Cost: 21,800 gp
 :::

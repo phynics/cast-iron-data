@@ -37,5 +37,5 @@ the virulent weapon's enhancement bonus.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [pernicious poison](ref/spell/pernicious-poison)
-Price: -
+Cost: -
 :::

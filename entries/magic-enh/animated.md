@@ -50,5 +50,5 @@ animated again for at least 4 rounds. This special ability cannot be added to a
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects)
-Price: +2 bonus
+Cost: +2 bonus
 :::

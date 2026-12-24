@@ -37,5 +37,5 @@ virulent toxin, which functions as the _poison_ spell.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [poison](ref/spell/poison), [true seeing](ref/spell/true-seeing)
-Price: 19,302 gp
+Cost: 19,302 gp
 :::

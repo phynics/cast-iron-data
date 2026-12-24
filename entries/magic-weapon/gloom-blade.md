@@ -44,5 +44,5 @@ no longer in the bright light.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [deeper darkness](ref/spell/deeper-darkness)
-Price: 4,560 gp
+Cost: 4,560 gp
 :::

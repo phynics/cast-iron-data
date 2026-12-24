@@ -40,5 +40,5 @@ takes 1 round. The weapon is otherwise a +2 [trident](ref/eq-weapon/trident).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [locate creature](ref/spell/locate-creature)
-Price: 5,215 gp
+Cost: 5,215 gp
 :::

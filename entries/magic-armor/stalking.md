@@ -40,5 +40,5 @@ on Stealth and Perception checks attempted while in that specific terrain.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [chameleon stride](ref/spell/chameleon-stride), [perceive cues](ref/spell/perceive-cues)
-Price: 4,375 gp
+Cost: 4,375 gp
 :::

@@ -39,5 +39,5 @@ or spell-like ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace), [spell resistance](ref/spell/spell-resistance)
-Price: 12,680 gp
+Cost: 12,680 gp
 :::

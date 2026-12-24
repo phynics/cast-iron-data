@@ -43,5 +43,5 @@ the armor as a move action to ignore the command.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [charm person](ref/spell/charm-person), [heroism](ref/spell/heroism)
-Price: 14,450 gp
+Cost: 14,450 gp
 :::

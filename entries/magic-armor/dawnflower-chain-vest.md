@@ -39,5 +39,5 @@ to strike an undead creature with positive energy or heal an ally.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [light](ref/spell/light), [stabilize](ref/spell/stabilize), creator must be a caster of at least 12th level
-Price: 3,600 gp
+Cost: 3,600 gp
 :::

@@ -42,7 +42,7 @@ arcane spell failure.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [grease](ref/spell/grease), [invisibility](ref/spell/invisibility), [silence](ref/spell/silence), creator must have the sneak attack class feature
-Price: 58,660 gp
+Cost: 58,660 gp
 :::
 
 ### Statistics

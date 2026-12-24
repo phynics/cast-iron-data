@@ -45,5 +45,5 @@ the item's wielder or other items.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [bull's strength](ref/spell/bulls-strength), [ironwood](ref/spell/ironwood)
-Price: 12,320 gp
+Cost: 12,320 gp
 :::

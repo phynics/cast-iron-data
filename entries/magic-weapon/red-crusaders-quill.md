@@ -42,5 +42,5 @@ inscribes another _[mark of justice](ref/spell/mark-of-justice)_ with the Red Cr
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [arcane mark](ref/spell/arcane-mark), [mark of justice](ref/spell/mark-of-justice), creator must worship [Arazni](ref/faith/arazni)
-Price: 12,820 gp
+Cost: 12,820 gp
 :::

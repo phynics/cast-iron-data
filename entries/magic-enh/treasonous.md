@@ -37,5 +37,5 @@ designated nationality. This extra damage is not multiplied on a critical hit.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [summon monster I](ref/spell/summon-monster-1), [weapon of awe](ref/spell/weapon-of-awe), creator must be a member of the attuned nationality
-Price: -
+Cost: -
 :::

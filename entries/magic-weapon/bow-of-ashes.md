@@ -41,5 +41,5 @@ with total concealment). The ash arrow crumbles to nothing 1 round after leaving
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fireball](ref/spell/fireball) or [flame blade](ref/spell/flame-blade), [warp wood](ref/spell/warp-wood)
-Price: 5,900 gp
+Cost: 5,900 gp
 :::

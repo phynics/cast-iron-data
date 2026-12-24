@@ -55,5 +55,5 @@ action.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [control water](ref/spell/control-water), [elemental body I](ref/spell/elemental-body-1)
-Price: 15,350 gp
+Cost: 15,350 gp
 :::

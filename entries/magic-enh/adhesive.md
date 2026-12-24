@@ -41,5 +41,5 @@ is a free action. Adhesive cannot be placed on armor with any version of the
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength), [spider climb](ref/spell/spider-climb)
-Price: +3,500 gp
+Cost: +3,500 gp
 :::

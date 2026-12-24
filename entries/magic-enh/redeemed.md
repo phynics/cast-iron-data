@@ -42,5 +42,5 @@ weapon.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [consecrate](ref/spell/consecrate), [holy smite](ref/spell/holy-smite), creator must be good
-Price: -
+Cost: -
 :::

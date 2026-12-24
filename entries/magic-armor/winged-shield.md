@@ -40,5 +40,5 @@ and move at 60 feet per round, or up to 266 pounds and move at 40 feet per round
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fly](ref/spell/fly)
-Price: 8,707 gp
+Cost: 8,707 gp
 :::

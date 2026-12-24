@@ -40,5 +40,5 @@ through an enemy's threatened area without provoking an attack of opportunity.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [keen edge](ref/spell/keen-edge), [ray of enfeeblement](ref/spell/ray-of-enfeeblement)
-Price: 39,702 gp
+Cost: 39,702 gp
 :::

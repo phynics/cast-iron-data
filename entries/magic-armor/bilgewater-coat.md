@@ -42,5 +42,5 @@ requires.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [grease](ref/spell/grease), [stinking cloud](ref/spell/stinking-cloud)
-Price: 6,405 gp
+Cost: 6,405 gp
 :::

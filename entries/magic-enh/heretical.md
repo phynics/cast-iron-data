@@ -37,5 +37,5 @@ religion. This extra damage is not multiplied on a critical hit.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [align weapon](ref/spell/align-weapon), [weapon of awe](ref/spell/weapon-of-awe), creator must be a member of the attuned religion
-Price: -
+Cost: -
 :::

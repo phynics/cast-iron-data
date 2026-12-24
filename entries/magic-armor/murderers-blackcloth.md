@@ -40,5 +40,5 @@ sneak attacks by +1.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bleed](ref/spell/bleed), [invisibility](ref/spell/invisibility), [silence](ref/spell/silence)
-Price: 6,280 gp
+Cost: 6,280 gp
 :::

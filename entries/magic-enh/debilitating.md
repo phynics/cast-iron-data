@@ -41,5 +41,5 @@ applied by the bewildered or disoriented effects by 1.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bestow curse](ref/spell/bestow-curse), creator must have 5 ranks in Heal
-Price: -
+Cost: -
 :::

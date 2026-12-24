@@ -41,5 +41,5 @@ _[hold animal](ref/spell/hold-animal)_ (Will DC 13 negates).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [charm animal](ref/spell/charm-animal), [hold animal](ref/spell/hold-animal)
-Price: 5,908 gp
+Cost: 5,908 gp
 :::

@@ -47,5 +47,5 @@ to effects that target or deal additional damage to undead (such as
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [undead anatomy II](ref/spell/undead-anatomy-2)
-Price: 12,500 gp
+Cost: 12,500 gp
 :::

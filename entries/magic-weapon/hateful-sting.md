@@ -40,5 +40,5 @@ manually takes a full-round action.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects), [summon swarm](ref/spell/summon-swarm)
-Price: 30,302 gp
+Cost: 30,302 gp
 :::

@@ -39,5 +39,5 @@ maneuver check against the wearer takes damage equal to the armor or shield's en
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [keen edge](ref/spell/keen-edge)
-Price: +1 bonus
+Cost: +1 bonus
 :::

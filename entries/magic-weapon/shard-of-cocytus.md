@@ -43,5 +43,5 @@ for the day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [unholy ice](ref/spell/unholy-ice)
-Price: 8,302 gp
+Cost: 8,302 gp
 :::

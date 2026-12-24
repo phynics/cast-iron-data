@@ -42,5 +42,5 @@ attacks of opportunity and does not count as a 5-foot step.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [abjuring step](ref/spell/abjuring-step)
-Price: 7,185 gp
+Cost: 7,185 gp
 :::

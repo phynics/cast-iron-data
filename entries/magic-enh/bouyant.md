@@ -35,5 +35,5 @@ other armor check penalties apply as normal.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [water walk](ref/spell/water-walk)
-Price: 500 gp (light armor or shield), 1,000 gp (medium or heavy armor)
+Cost: 500 gp (light armor or shield), 1,000 gp (medium or heavy armor)
 :::

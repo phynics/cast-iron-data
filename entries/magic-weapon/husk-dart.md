@@ -41,5 +41,5 @@ point.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [feast of ashes](ref/spell/feast-of-ashes), [lesser restoration](ref/spell/restoration-lesser)
-Price: 9,801 gp
+Cost: 9,801 gp
 :::

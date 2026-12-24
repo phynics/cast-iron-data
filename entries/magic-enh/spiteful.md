@@ -38,5 +38,5 @@ wearer falling unconscious or dead.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [haste](ref/spell/haste)
-Price: 3,500 gp
+Cost: 3,500 gp
 :::

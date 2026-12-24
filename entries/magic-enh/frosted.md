@@ -38,5 +38,5 @@ damage every round to opponents that [constrict](ref/umr/constrict) or
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [chill metal](ref/spell/chill-metal)
-Price: +2 bonus
+Cost: +2 bonus
 :::

@@ -42,5 +42,5 @@ must be 4 levels higher than the target in order to sneak attack.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [guidance](ref/spell/guidance), [instant enemy](ref/spell/instant-enemy)
-Price: 4,302 gp
+Cost: 4,302 gp
 :::

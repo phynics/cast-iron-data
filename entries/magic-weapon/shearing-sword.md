@@ -40,5 +40,5 @@ actual hardness.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [wall of force](ref/spell/wall-of-force)
-Price: 4,350 gp
+Cost: 4,350 gp
 :::

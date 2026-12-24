@@ -36,5 +36,5 @@ enhancement bonus.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [find traps](ref/spell/find-traps)
-Price: +1 bonus
+Cost: +1 bonus
 :::

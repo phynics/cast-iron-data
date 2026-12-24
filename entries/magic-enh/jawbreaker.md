@@ -50,5 +50,5 @@ shields.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [inflict critical wounds](ref/spell/inflict-critical-wounds)
-Price: +2 bonus
+Cost: +2 bonus
 :::

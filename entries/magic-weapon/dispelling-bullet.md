@@ -36,5 +36,5 @@ wizard. If the target has multiple magical effects active, the lowest-level effe
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dispel magic](ref/spell/dispel-magic)
-Price: 125 gp
+Cost: 125 gp
 :::

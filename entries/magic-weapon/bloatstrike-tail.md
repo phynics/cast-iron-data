@@ -44,5 +44,5 @@ large that it would be unable to squeeze.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [enlarge person](ref/spell/enlarge-person)
-Price: 3,101 gp
+Cost: 3,101 gp
 :::

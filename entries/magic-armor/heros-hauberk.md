@@ -45,5 +45,5 @@ penalties, the total of the penalties is reduced by 1, not each individual penal
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [limited wish](ref/spell/limited-wish) or [miracle](ref/spell/miracle), creator must have the raging song class feature
-Price: 11,850 gp
+Cost: 11,850 gp
 :::

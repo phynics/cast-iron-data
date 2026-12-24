@@ -40,5 +40,5 @@ senses end. The wearer can't gain these abilities by closing her eyes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [true seeing](ref/spell/true-seeing)
-Price: +3 bonus
+Cost: +3 bonus
 :::

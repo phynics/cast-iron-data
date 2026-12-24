@@ -39,5 +39,5 @@ feet from the maiden's aegis that granted the bonus.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [magic vestment](ref/spell/magic-vestment)
-Price: 4,670 gp
+Cost: 4,670 gp
 :::

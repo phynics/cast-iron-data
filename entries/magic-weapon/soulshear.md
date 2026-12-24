@@ -48,7 +48,7 @@ selecting an unaligned magic item carried by its wielder to hide its evil. Once 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [major creation](ref/spell/major-creation), [planar binding](ref/spell/planar-binding)
-Price: 22,908 gp
+Cost: 22,908 gp
 :::
 
 ### Statistics

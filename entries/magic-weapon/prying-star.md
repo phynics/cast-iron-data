@@ -45,5 +45,5 @@ after which the prying star vanishes without a trace.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [invisibility](ref/spell/invisibility), [magic aura](ref/spell/magic-aura), [silence](ref/spell/silence), [vicarious view](ref/spell/vicarious-view)
-Price: 326 gp
+Cost: 326 gp
 :::

@@ -39,7 +39,7 @@ bonus of the weapon.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Improved Trip](ref/feat/improved-trip), [guidance](ref/spell/guidance)
-Price: -
+Cost: -
 :::
 
 > _See also: [brawling armor enhancement](ref/magic-enh/brawling)_

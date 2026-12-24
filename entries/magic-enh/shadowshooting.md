@@ -45,5 +45,5 @@ deals damage normally, while success means the weapon deals minimum damage again
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [reloading hands](ref/spell/reloading-hands), [shadow weapon](ref/spell/shadow-weapon)
-Price: -
+Cost: -
 :::

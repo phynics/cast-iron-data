@@ -39,5 +39,5 @@ her allies, fading away after 1 minute.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [versatile weapon](ref/spell/versatile-weapon)
-Price: 19,800 gp
+Cost: 19,800 gp
 :::

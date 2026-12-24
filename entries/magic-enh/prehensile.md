@@ -39,5 +39,5 @@ weapon.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [rope trick](ref/spell/rope-trick)
-Price: 1,250 gp
+Cost: 1,250 gp
 :::

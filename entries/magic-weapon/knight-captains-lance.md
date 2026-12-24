@@ -40,5 +40,5 @@ on the next attack roll they make against the same target. The bonus lasts for 1
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [divine favor](ref/spell/divine-favor)
-Price: 11,510 gp
+Cost: 11,510 gp
 :::

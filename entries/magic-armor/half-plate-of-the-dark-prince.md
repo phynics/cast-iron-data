@@ -37,5 +37,5 @@ _[infernal healing](ref/spell/infernal-healing)_ each once per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [charm person](ref/spell/charm-person), [infernal healing](ref/spell/infernal-healing)
-Price: 2,330 gp
+Cost: 2,330 gp
 :::

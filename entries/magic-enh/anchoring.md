@@ -45,5 +45,5 @@ special ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [levitate](ref/spell/levitate)
-Price: -
+Cost: -
 :::

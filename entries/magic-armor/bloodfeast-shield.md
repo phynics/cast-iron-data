@@ -46,5 +46,5 @@ regains hit points from blood drain in a similar manner), she also heals 5 hit p
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [vampiric touch](ref/spell/vampiric-touch)
-Price: 9,545 gp
+Cost: 9,545 gp
 :::

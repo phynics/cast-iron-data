@@ -45,5 +45,5 @@ them.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [levitate](ref/spell/levitate), [true seeing](ref/spell/true-seeing)
-Price: 10,835 gp
+Cost: 10,835 gp
 :::

@@ -40,5 +40,5 @@ special ability can have the spellrending special ability.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spell absorption](ref/spell/spell-absorption)
-Price: +1 bonus
+Cost: +1 bonus
 :::

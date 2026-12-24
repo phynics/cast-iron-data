@@ -42,5 +42,5 @@ reaction with a natural weapon or unarmed strike takes 1d6 points of acid damage
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [acid arrow](ref/spell/acid-arrow)
-Price: -
+Cost: -
 :::

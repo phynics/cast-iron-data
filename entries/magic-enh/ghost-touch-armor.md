@@ -43,7 +43,7 @@ through solid objects.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [etherealness](ref/spell/etherealness)
-Price: +3 bonus
+Cost: +3 bonus
 :::
 
 > _See also: [ghost touch weapon enhancement](ref/magic-enh/ghost-touch-weapon)_

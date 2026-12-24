@@ -34,5 +34,5 @@ special ability can be placed on only heavy armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mage armor](ref/spell/mage-armor), [major creation](ref/spell/major-creation)
-Price: +2 bonus
+Cost: +2 bonus
 :::

@@ -40,5 +40,5 @@ immune, though the attacker receives a +5 bonus if it is normally immune to its 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [lock gaze](ref/spell/lock-gaze), [mirror polish](ref/spell/mirror-polish)
-Price: +1 bonus
+Cost: +1 bonus
 :::

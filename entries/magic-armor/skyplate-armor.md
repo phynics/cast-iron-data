@@ -38,5 +38,5 @@ and all effects associated with magical or mundane weather.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resist energy](ref/spell/resist-energy), [wind walk](ref/spell/wind-walk)
-Price: 15,300 gp
+Cost: 15,300 gp
 :::

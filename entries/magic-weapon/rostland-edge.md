@@ -38,5 +38,5 @@ explodes with tremendous force, dealing 10d6 points of fire damage to every crea
 
 ::: statblock
 Requirements: [Combat Reflexes](ref/feat/combat-reflexes), [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace), [fabricate](ref/spell/fabricate), [fireball](ref/spell/fireball), [make whole](ref/spell/make-whole)
-Price: 11,070 gp
+Cost: 11,070 gp
 :::

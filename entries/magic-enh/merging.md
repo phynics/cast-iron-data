@@ -42,5 +42,5 @@ the shield's bonus to AC until the start of her next turn. A merged shield can't
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [versatile weapon](ref/spell/versatile-weapon)
-Price: +2 bonus
+Cost: +2 bonus
 :::

@@ -41,7 +41,7 @@ further aid, grumbles constantly in Orc about treachery, and seeks a new owner.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death ward](ref/spell/death-ward), [heal](ref/spell/heal), [remove paralysis](ref/spell/remove-paralysis)
-Price: 52,408 gp
+Cost: 52,408 gp
 :::
 
 ### Statistics

@@ -46,5 +46,5 @@ succeeds.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [giant form I](ref/spell/giant-form-1)
-Price: 15,160 gp
+Cost: 15,160 gp
 :::

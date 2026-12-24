@@ -41,5 +41,5 @@ creature or weapon as it strikes the shield.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disintegrate](ref/spell/disintegrate)
-Price: 25,170 gp
+Cost: 25,170 gp
 :::

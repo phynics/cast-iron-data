@@ -41,5 +41,5 @@ natural 1. When the wielder does so, she must take the second result, even if it
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [heroism](ref/spell/heroism), creator must be a panache user
-Price: -
+Cost: -
 :::

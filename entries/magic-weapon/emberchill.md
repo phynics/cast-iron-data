@@ -48,5 +48,5 @@ Emberchill.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Improved Counterspell](ref/feat/improved-counterspell), [dispel magic](ref/spell/dispel-magic), [ice storm](ref/spell/ice-storm), creator must be a caster of at least 10th level
-Price: 6,556 gp
+Cost: 6,556 gp
 :::

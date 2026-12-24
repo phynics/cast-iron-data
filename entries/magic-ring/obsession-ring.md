@@ -54,7 +54,7 @@ communicate with their wielder to encourage pursuit of this goal.
 
 ::: statblock
 Requirements: [Forge Ring](ref/feat/forge-ring), [shield of faith](ref/spell/shield-of-faith), creator must be 15th level (or 9th level if the creator is a gnome)
-Price: 58,250 gp
+Cost: 58,250 gp
 :::
 
 ### Statistics

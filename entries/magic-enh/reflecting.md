@@ -39,5 +39,5 @@ _[spell turning](ref/spell/spell-turning)_ spell.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spell turning](ref/spell/spell-turning)
-Price: +5 bonus
+Cost: +5 bonus
 :::

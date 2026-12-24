@@ -38,5 +38,5 @@ wielder is a humanoid with the dwarf subtype, this bonus increases to +10.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fabricate](ref/spell/fabricate)
-Price: 16,506 gp
+Cost: 16,506 gp
 :::

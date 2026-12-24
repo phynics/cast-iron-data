@@ -44,5 +44,5 @@ than two arms.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [alter self](ref/spell/alter-self), [limited wish](ref/spell/limited-wish)
-Price: 11,165 gp
+Cost: 11,165 gp
 :::

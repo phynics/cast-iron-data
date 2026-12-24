@@ -43,5 +43,5 @@ immediately once the victim is completely healed of all damage).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bestow curse](ref/spell/bestow-curse), [circle of death](ref/spell/circle-of-death), [keen edge](ref/spell/keen-edge)
-Price: 91,308 gp
+Cost: 91,308 gp
 :::

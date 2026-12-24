@@ -39,5 +39,5 @@ _[inheritor's smite](ref/spell/inheritors-smite)._
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cure light wounds](ref/spell/cure-light-wounds), [inheritor's smite](ref/spell/inheritors-smite)
-Price: 3,435 gp
+Cost: 3,435 gp
 :::

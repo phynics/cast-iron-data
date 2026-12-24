@@ -41,5 +41,5 @@ a +2 profane bonus to AC against attacks from the chosen opponent.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [protection from good](ref/spell/protection-from-good)
-Price: +1 bonus
+Cost: +1 bonus
 :::

@@ -43,5 +43,5 @@ cannot use the trident's other abilities while shapechanged.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [call lightning](ref/spell/call-lightning), [control weather](ref/spell/control-weather), [greater magic fang](ref/spell/magic-fang-greater), [vortex](ref/spell/vortex)
-Price: 54,990 gp
+Cost: 54,990 gp
 :::

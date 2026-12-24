@@ -42,5 +42,5 @@ sized for Small creatures.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [expeditious retreat](ref/spell/expeditious-retreat), creator must be a halfling
-Price: 13,400 gp
+Cost: 13,400 gp
 :::

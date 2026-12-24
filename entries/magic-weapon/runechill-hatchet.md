@@ -47,5 +47,5 @@ flee as if [panicked](ref/misc/panicked) for 1d4+5 rounds.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [chill touch](ref/spell/chill-touch)
-Price: 2,812 gp
+Cost: 2,812 gp
 :::

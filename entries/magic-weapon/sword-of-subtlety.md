@@ -39,5 +39,5 @@ A +1 [short sword](ref/eq-weapon/short-sword) with a thin, dull gray blade, this
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blur](ref/spell/blur)
-Price: 11,310 gp
+Cost: 11,310 gp
 :::

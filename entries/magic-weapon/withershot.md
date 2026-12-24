@@ -41,5 +41,5 @@ but each bullet must be removed before the target can be cured of its disease.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [call lightning](ref/spell/call-lightning), [contagion](ref/spell/contagion)
-Price: 17,400 gp
+Cost: 17,400 gp
 :::

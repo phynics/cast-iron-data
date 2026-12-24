@@ -41,5 +41,5 @@ applied only to heavy armors.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [limited wish](ref/spell/limited-wish) or [miracle](ref/spell/miracle)
-Price: +4 bonus
+Cost: +4 bonus
 :::

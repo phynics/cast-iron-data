@@ -45,5 +45,5 @@ as the compulsion doesn't prevent it.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [break enchantment](ref/spell/break-enchantment), [shatter](ref/spell/shatter)
-Price: 7,812 gp
+Cost: 7,812 gp
 :::

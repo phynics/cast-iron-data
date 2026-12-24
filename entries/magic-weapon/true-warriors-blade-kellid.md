@@ -40,5 +40,5 @@ a dragon's ability to cast as a sorcerer does, for example).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [antimagic field](ref/spell/antimagic-field), creator must be a Kellid
-Price: 25,350 gp
+Cost: 25,350 gp
 :::

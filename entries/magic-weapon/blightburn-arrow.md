@@ -41,5 +41,5 @@ recovered as normal, but an arrow removed after hitting a target is destroyed.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [fester](ref/spell/fester), [fireball](ref/spell/fireball)
-Price: 1,500 gp
+Cost: 1,500 gp
 :::

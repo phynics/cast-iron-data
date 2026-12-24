@@ -48,7 +48,7 @@ following powers.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [keen edge](ref/spell/keen-edge), [animate objects](ref/spell/animate-objects), the soul of a willing [bard](ref/class/bard) of at least 8th level
-Price: 500 gp
+Cost: 500 gp
 :::
 
 ### Statistics

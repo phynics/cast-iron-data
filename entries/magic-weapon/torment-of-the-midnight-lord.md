@@ -46,5 +46,5 @@ A torment of the Midnight Lord can be used as an unholy symbol divine focus of Z
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Create Reliquary Arms and Shields](ref/feat/create-reliquary-arms-and-shields), [major creation](ref/spell/major-creation), [shadow weapon](ref/spell/shadow-weapon), [symbol of pain](ref/spell/symbol-of-pain)
-Price: 30,000 gp
+Cost: 30,000 gp
 :::

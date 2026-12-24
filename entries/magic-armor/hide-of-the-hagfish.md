@@ -41,5 +41,5 @@ Fortitude saving throw to avoid being [nauseated](ref/misc/nauseated) by the sli
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [grease](ref/spell/grease), [water breathing](ref/spell/water-breathing)
-Price: 9,165 gp
+Cost: 9,165 gp
 :::

@@ -45,5 +45,5 @@ do not affect the pit's spikes.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spiked pit](ref/spell/spiked-pit)
-Price: 4,805 gp
+Cost: 4,805 gp
 :::

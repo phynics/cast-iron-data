@@ -49,5 +49,5 @@ used as a +1 whip and repairs itself after 1 hour.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate rope](ref/spell/animate-rope), [suffocation](ref/spell/suffocation)
-Price: 9,301 gp
+Cost: 9,301 gp
 :::

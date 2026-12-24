@@ -39,5 +39,5 @@ wearer if the armor is worn - to float as per the _[buoyancy](ref/spell/buoyancy
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [buoyancy](ref/spell/buoyancy), [water walk](ref/spell/water-walk)
-Price: 2,500 gp
+Cost: 2,500 gp
 :::

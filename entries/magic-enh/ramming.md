@@ -40,5 +40,5 @@ maneuver check. Only shields that can make a shield bash attack can have the ram
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [force punch](ref/spell/force-punch)
-Price: +1 bonus
+Cost: +1 bonus
 :::

@@ -50,5 +50,5 @@ Reflex saving throw or no damage if successful.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [glyph of warding](ref/spell/glyph-of-warding), [secret page](ref/spell/secret-page), creator must possess the Rune domain
-Price: 10,175 gp
+Cost: 10,175 gp
 :::

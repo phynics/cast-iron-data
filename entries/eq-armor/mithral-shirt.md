@@ -20,7 +20,7 @@ weight = "10 lbs."
 +++
 
 ::: statblock
-Cost: 1,100 gp
+Price: 1,100 gp
 Weight: 10 lbs.
 Armor Bonus: +4
 Max Dex Bonus: +6

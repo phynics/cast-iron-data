@@ -39,5 +39,5 @@ normally.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [invisibility](ref/spell/invisibility), [silence](ref/spell/silence)
-Price: +1,875 gp
+Cost: +1,875 gp
 :::

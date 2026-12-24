@@ -59,5 +59,5 @@ for 3 rounds.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [elemental touch](ref/spell/elemental-touch)
-Price: 100 gp
+Cost: 100 gp
 :::

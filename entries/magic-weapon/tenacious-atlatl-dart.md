@@ -40,5 +40,5 @@ _[dispel magic](ref/spell/dispel-magic),_ before returning to the wielder as nor
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dispel magic](ref/spell/dispel-magic), [telekinesis](ref/spell/telekinesis)
-Price: 14,701 gp
+Cost: 14,701 gp
 :::

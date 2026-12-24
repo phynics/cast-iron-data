@@ -41,5 +41,5 @@ addition to any actions performed by the wielder.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [summon nature's ally IV](ref/spell/summon-natures-ally-4)
-Price: 4,670 gp
+Cost: 4,670 gp
 :::

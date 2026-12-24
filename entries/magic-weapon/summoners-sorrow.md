@@ -46,5 +46,5 @@ save DC of 17. The wielder cannot both dispel and dismiss in the same round.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [dismissal](ref/spell/dismissal), [dispel magic](ref/spell/dispel-magic)
-Price: 21,566 gp
+Cost: 21,566 gp
 :::

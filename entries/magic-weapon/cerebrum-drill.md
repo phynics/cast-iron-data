@@ -51,5 +51,5 @@ save to remove the effect. If the brain-boring shot was a confirmed critical hit
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [break enchantment](ref/spell/break-enchantment), [calm emotions](ref/spell/calm-emotions), [mind fog](ref/spell/mind-fog)
-Price: 41,175 gp
+Cost: 41,175 gp
 :::

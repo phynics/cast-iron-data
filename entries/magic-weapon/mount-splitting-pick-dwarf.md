@@ -40,5 +40,5 @@ creatures with the earth subtype (even non-outsiders such as [gargoyles](ref/mon
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [soften earth and stone](ref/spell/soften-earth-and-stone), creator must be a [dwarf](ref/race/dwarf)
-Price: 15,508 gp
+Cost: 15,508 gp
 :::

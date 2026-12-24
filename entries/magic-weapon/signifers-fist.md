@@ -46,5 +46,5 @@ to [bleed](ref/rule/bleed), though the attack still deals damage normally.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [haste](ref/spell/haste), [summon monster I](ref/spell/summon-monster-1)
-Price: 5,305 gp
+Cost: 5,305 gp
 :::

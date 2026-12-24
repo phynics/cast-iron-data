@@ -41,7 +41,7 @@ brawling ability can be applied only to light armor.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength)
-Price: +3 bonus
+Cost: +3 bonus
 :::
 
 > _See also: [brawling weapon enhancement](ref/magic-enh/brawling-weapon)_

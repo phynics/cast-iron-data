@@ -44,5 +44,5 @@ throws.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Mythic Crafter](ref/feat/mythic-crafter), [flame strike](ref/spell/flame-strike), [gaseous form](ref/spell/gaseous-form), [instant summons](ref/spell/instant-summons), [shield of faith](ref/spell/shield-of-faith)
-Price: 75,815 gp
+Cost: 75,815 gp
 :::

@@ -41,5 +41,5 @@ rounds or until destroyed.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [summon swarm](ref/spell/summon-swarm)
-Price: 6,075 gp
+Cost: 6,075 gp
 :::

@@ -46,5 +46,5 @@ The second ability causes a bolt fired from the crossbow to function as a
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance), [doom](ref/spell/doom), [flare burst](ref/spell/flare-burst)
-Price: 5,400 gp
+Cost: 5,400 gp
 :::

@@ -39,5 +39,5 @@ for other talents or feats she has.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disguise self](ref/spell/disguise-self), [fox's cunning](ref/spell/foxs-cunning)
-Price: 3,065 gp
+Cost: 3,065 gp
 :::

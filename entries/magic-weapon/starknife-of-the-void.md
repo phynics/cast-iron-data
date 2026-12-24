@@ -46,5 +46,5 @@ deaf.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [blindness/deafness](ref/spell/blindness-deafness), [telekinesis](ref/spell/telekinesis)
-Price: 10,824 gp
+Cost: 10,824 gp
 :::

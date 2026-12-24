@@ -51,7 +51,7 @@ creatures.
 
 ::: statblock
 Requirements: [Craft Rod](ref/feat/craft-rod), [dimension door](ref/spell/dimension-door), [knock](ref/spell/knock), [explosive runes](ref/spell/explosive-runes), creator must be lawful good
-Price: 22,100 gp
+Cost: 22,100 gp
 :::
 
 ### Statistics

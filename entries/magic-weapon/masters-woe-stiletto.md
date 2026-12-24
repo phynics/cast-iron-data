@@ -47,5 +47,5 @@ or similar effects. Any uncontrolled undead remain uncontrolled when the effect 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [necromantic burden](ref/spell/necromantic-burden)
-Price: 5,402 gp
+Cost: 5,402 gp
 :::

@@ -38,5 +38,5 @@ to activate this ability without using up its daily use.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Mythic Crafter](ref/feat/mythic-crafter), [align weapon](ref/spell/align-weapon), [chaos hammer](ref/spell/chaos-hammer), creator must be chaotic
-Price: 19,312 gp
+Cost: 19,312 gp
 :::

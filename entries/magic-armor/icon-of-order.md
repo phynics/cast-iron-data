@@ -38,5 +38,5 @@ _[protection from chaos](ref/spell/protection-from-chaos)_ as a swift action.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [Quicken Spell](ref/feat/quicken-spell), [protection from chaos](ref/spell/protection-from-chaos)
-Price: 13,170 gp
+Cost: 13,170 gp
 :::

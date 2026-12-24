@@ -43,5 +43,5 @@ end.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [bull's strength](ref/spell/bulls-strength), [earthquake](ref/spell/earthquake), [giant form I](ref/spell/giant-form-1), [lead blades](ref/spell/lead-blades), [shrink item](ref/spell/shrink-item)
-Price: 49,320 gp
+Cost: 49,320 gp
 :::

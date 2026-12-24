@@ -38,5 +38,5 @@ on its wearer's Escape Artist checks. The armor's armor check penalty still appl
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [grease](ref/spell/grease)
-Price: +1,875 gp
+Cost: +1,875 gp
 :::

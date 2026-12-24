@@ -37,5 +37,5 @@ the giant subtype.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), creator must be a dwarf of at least 7th level
-Price: 12,812 gp
+Cost: 12,812 gp
 :::

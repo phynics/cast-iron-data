@@ -47,5 +47,5 @@ under it or leap over it, thus avoiding detection. The bolts last for 6 hours be
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [alarm](ref/spell/alarm), [minor creation](ref/spell/minor-creation), [silence](ref/spell/silence)
-Price: 19,335 gp
+Cost: 19,335 gp
 :::

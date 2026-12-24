@@ -43,5 +43,5 @@ cannot be wielded as one.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cure light wounds](ref/spell/cure-light-wounds), [plane shift](ref/spell/plane-shift), [summon monster I](ref/spell/summon-monster-1), creator must be a worshiper of Pharasma
-Price: 12,621 gp
+Cost: 12,621 gp
 :::

@@ -38,5 +38,5 @@ ability cannot be placed on spiked armor or on a shield.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [spiritual weapon](ref/spell/spiritual-weapon)
-Price: +2 bonus
+Cost: +2 bonus
 :::

@@ -37,5 +37,5 @@ and _[unnatural lust](ref/spell/unnatural-lust)_ each once per day.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [disguise self](ref/spell/disguise-self), [unnatural lust](ref/spell/unnatural-lust)
-Price: 1,745 gp
+Cost: 1,745 gp
 :::

@@ -49,5 +49,5 @@ against attacks and maneuvers targeting the neck or throat.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [death ward](ref/spell/death-ward), [shield of faith](ref/spell/shield-of-faith)
-Price: 9,200 gp
+Cost: 9,200 gp
 :::

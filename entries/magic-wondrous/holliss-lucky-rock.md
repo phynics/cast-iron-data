@@ -39,7 +39,7 @@ stone is instead silent and shudders slightly.
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [divine favor](ref/spell/divine-favor), [good hope](ref/spell/good-hope)
-Price: 17,500 gp
+Cost: 17,500 gp
 :::
 
 ### Statistics

@@ -41,5 +41,5 @@ can lick the bloodstains on the blade as a standard action to gain the benefits 
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cruel jaunt](ref/spell/cruel-jaunt), [keen edge](ref/spell/keen-edge), creator must sacrifice a sentient living creature
-Price: 16,590 gp
+Cost: 16,590 gp
 :::

@@ -43,5 +43,5 @@ for heavy fortification.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [limited wish](ref/spell/limited-wish) or [miracle](ref/spell/miracle)
-Price: varies
+Cost: varies
 :::

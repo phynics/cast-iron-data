@@ -40,5 +40,5 @@ including the attack of a [rust monster](ref/monster/rust-monster).
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [rusting grasp](ref/spell/rusting-grasp)
-Price: -
+Cost: -
 :::

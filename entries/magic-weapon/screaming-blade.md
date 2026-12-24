@@ -49,5 +49,5 @@ its enhancement bonus.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [sound burst](ref/spell/sound-burst), creator must be evil and torture a sentient creature during creation
-Price: 12,815 gp
+Cost: 12,815 gp
 :::

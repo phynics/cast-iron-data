@@ -50,5 +50,5 @@ creatures of a larger size category or for determining what creatures can be tar
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [enlarge person](ref/spell/enlarge-person), [scare](ref/spell/scare)
-Price: 11,705 gp
+Cost: 11,705 gp
 :::

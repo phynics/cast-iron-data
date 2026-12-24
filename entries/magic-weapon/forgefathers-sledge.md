@@ -41,5 +41,5 @@ fire damage to creatures struck in addition to the regular damage dealt.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resist energy](ref/spell/resist-energy) (fire), [shrink item](ref/spell/shrink-item)
-Price: 2,312 gp
+Cost: 2,312 gp
 :::

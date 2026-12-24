@@ -42,5 +42,5 @@ last creature attacked.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [animate objects](ref/spell/animate-objects), [unwitting ally](ref/spell/unwitting-ally)
-Price: 17,110 gp
+Cost: 17,110 gp
 :::

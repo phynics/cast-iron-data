@@ -39,5 +39,5 @@ instead of human-bane, giving the wielder a better opportunity to capture a flee
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [longstrider](ref/spell/longstrider), [summon monster I](ref/spell/summon-monster-1)
-Price: 6,495 gp
+Cost: 6,495 gp
 :::

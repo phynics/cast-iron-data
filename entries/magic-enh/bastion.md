@@ -39,5 +39,5 @@ special ability can be applied only to heavy shields and [tower shields](ref/eq-
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [mind blank](ref/spell/mind-blank)
-Price: +4 bonus
+Cost: +4 bonus
 :::
