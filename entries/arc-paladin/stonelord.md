@@ -90,9 +90,10 @@ level as her effective cleric level. This ability replaces channel positive ener
 
 ## Stone Servant (Su) {#stone-servant}
 
-At 5th level, a stonelord may call a [Small earth elemental](ref/monster/earth-elemental) to her
-side, as a paladin calls her mount. This earth elemental is Lawful Good in alignment and possesses
-the [celestial](ref/template/celestial) template, and it increases in size as the stonelord gains
+At 5th level, a stonelord may call a
+[Small earth elemental](ref/carried/bestiary/monsters/elemental/earth/small) to her side, as a
+paladin calls her mount. This earth elemental is Lawful Good in alignment and possesses the
+[celestial](ref/template/celestial) template, and it increases in size as the stonelord gains
 levels, becoming Medium at 8th level, Large at 11th level, Huge at 14th level, Greater at 17th
 level, and Elder at 20th level. This ability replaces divine bond.
 

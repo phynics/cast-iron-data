@@ -52,7 +52,8 @@ Planes. Rules for alternative druid domains are on page 33 of Pathfinder RPG Ult
 
 A druid who has any of the following domains can use her [wild empathy](ref/ability/wild-empathy) to
 influence a creature with the respective subtype if its Intelligence score is 1 or 2. Furthermore,
-she can choose to replace the 8th-level power with a [Small elemental](ref/monster/water-elemental)
+she can choose to replace the 8th-level power with a
+[Small elemental](ref/carried/bestiary/monsters/elemental/water/small)
 [familiar](ref/sidekick/familiar) that corresponds to her element, as if she possessed the
 [Improved Familiar](ref/feat/improved-familiar) feat. Her effective wizard level for this ability is
 equal to her druid level and stacks with other classes that grant a

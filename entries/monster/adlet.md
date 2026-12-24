@@ -122,7 +122,7 @@ Deeply religious, adlets worship the power and cruelty of nature, seeing divinit
 blizzard's wind, the ferocity of the polar bear, and the immensity of the towering iceberg. Many
 become oracles or druids, but all adlets know their place in the natural world. One in every dozen
 adlets is a shaman: an adlet with the [advanced](ref/template/advanced) creature template and the
-ability to summon a [greater ice elemental](ref/monster/ice-elemental) or 1d4+1
-[large ice elementals](ref/monster/ice-elemental) and
+ability to summon a [greater ice elemental](ref/carried/bestiary-2/monsters/elemental/ice/greater)
+or 1d4+1 [large ice elementals](ref/carried/bestiary-2/monsters/elemental/ice/large) and
 [commune with nature](ref/spell/commune-with-nature) once per day each as
 [spell-like abilities](ref/umr/spell-like-abilities). An adlet is 6 feet tall and weighs 250 pounds.

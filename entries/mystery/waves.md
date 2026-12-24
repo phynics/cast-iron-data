@@ -104,7 +104,7 @@ level before selecting this revelation.
 ## Water Form (Su) {#water-form}
 
 As a standard action, you can assume the form of a
-[Small water elemental](ref/monster/water-elemental), as
+[Small water elemental](ref/carried/bestiary/monsters/elemental/water/small), as
 _[elemental body I](ref/spell/elemental-body-1)_. At 9th level, you can assume the form of a Medium
 water elemental, as _[elemental body II](ref/spell/elemental-body-2)_. At 11th level, you can assume
 the form of a Large water elemental, as _[elemental body III](ref/spell/elemental-body-3)_. At 13th

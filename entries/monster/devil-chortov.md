@@ -113,8 +113,8 @@ of normal fire.
 hellfire. All creatures within 25 feet take 6d6 points of damage from hellfire (see above; DC 22
 Reflex save for half). The save DC is Constitution-based. Upon exploding, the chortov's waning yet
 still raging soul lingers on as a creature of pure living hellfire. This creature has the same
-statistics as a [Huge fire elemental](ref/monster/fire-elemental), except that damage caused by its
-[burn](ref/umr/burn) ability results from hellfire and it is not
+statistics as a [Huge fire elemental](ref/carried/bestiary/monsters/elemental/fire/huge), except
+that damage caused by its [burn](ref/umr/burn) ability results from hellfire and it is not
 [vulnerable](ref/umr/vulnerabilities) to cold. Every round that this hellfire elemental exists, it
 loses 10 hit points until it dissipates completely.
 

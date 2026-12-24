@@ -54,18 +54,21 @@ This ability alters eidolon.
 A storm caller can summon creatures infused with the power of the storm to help him. This functions
 as the summoner's summon monster I–IX abilities, except the storm caller can summon only the
 following creatures at the indicated spell levels: I—[eagle](ref/monster/eagle);
-II—[small air elemental](ref/monster/air-elemental),
-[small lightning elemental](ref/monster/lightning-elemental);
-III—[dire bat](ref/monster/bat-dire-bat); IV—[medium air elemental](ref/monster/air-elemental),
-[medium lightning elemental](ref/monster/lightning-elemental),
-[pteranodon](ref/monster/dinosaur-pteranodon); V—[large air elemental](ref/monster/air-elemental),
-[large lightning elemental](ref/monster/lightning-elemental);
-VI—[huge air elemental](ref/monster/air-elemental),
-[huge lightning elemental](ref/monster/lightning-elemental); VII—[roc](ref/monster/roc);
-VIII—[elder air elemental](ref/monster/air-elemental),
-[elder lightning elemental](ref/monster/lightning-elemental); IX—[advanced](ref/template/advanced)
-elder air elemental, advanced elder lightning elemental. Any creatures summoned with this ability
-gain immunity to electricity.
+II—[small air elemental](ref/carried/bestiary/monsters/elemental/air/small),
+[small lightning elemental](ref/carried/bestiary-2/monsters/elemental/lightning/small);
+III—[dire bat](ref/monster/bat-dire-bat);
+IV—[medium air elemental](ref/carried/bestiary/monsters/elemental/air/medium),
+[medium lightning elemental](ref/carried/bestiary-2/monsters/elemental/lightning/medium),
+[pteranodon](ref/monster/dinosaur-pteranodon);
+V—[large air elemental](ref/carried/bestiary/monsters/elemental/air/large),
+[large lightning elemental](ref/carried/bestiary-2/monsters/elemental/lightning/large);
+VI—[huge air elemental](ref/carried/bestiary/monsters/elemental/air/huge),
+[huge lightning elemental](ref/carried/bestiary-2/monsters/elemental/lightning/huge);
+VII—[roc](ref/monster/roc);
+VIII—[elder air elemental](ref/carried/bestiary/monsters/elemental/air/elder),
+[elder lightning elemental](ref/carried/bestiary-2/monsters/elemental/lightning/elder);
+IX—[advanced](ref/template/advanced) elder air elemental, advanced elder lightning elemental. Any
+creatures summoned with this ability gain immunity to electricity.
 
 Alternatively, whenever his eidolon is not summoned, a storm caller can expend a daily use of this
 ability to summon a magical storm as a standard action.

@@ -64,8 +64,8 @@ damage and are drawn 60 feet off shore and deposited 20 feet under the surface o
 the wave hits.
 
 **Vortex (Ex)** Once per day, an ancient or older bronze dragon can create a vortex as a standard
-action, just like an [elder water elemental](ref/monster/water-elemental). A bronze dragon can
-maintain this vortex for 1 round per age category.
+action, just like an [elder water elemental](ref/carried/bestiary/monsters/elemental/water/elder). A
+bronze dragon can maintain this vortex for 1 round per age category.
 
 **Water Breathing (Ex)** A bronze dragon breathes water and can use its breath weapon, spells, and
 abilities underwater.

@@ -42,8 +42,9 @@ within the debris field and grants [concealment](ref/rule/concealment) to those 
 forest dragon can see normally within and through the debris field.
 
 **Elemental Breath (Su)** Once per day, when an ancient or older forest dragon uses its breath
-weapon, it can summon a [greater earth elemental](ref/monster/earth-elemental) within the cone. The
-caster level for these effects is the same as the dragon's caster level.
+weapon, it can summon a
+[greater earth elemental](ref/carried/bestiary/monsters/elemental/earth/greater) within the cone.
+The caster level for these effects is the same as the dragon's caster level.
 
 **Sound Imitation (Ex)** A very young or older forest dragon can mimic any voice or sound it has
 heard by making a successful [Bluff](ref/skill/bluff) check against the listener's

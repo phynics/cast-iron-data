@@ -11,13 +11,12 @@ provenance = [
 
 [fields]
 kind = "creature"
-cr = "6"
 size = "small"
 abilities = ["13", "14", "13", "14", "15", "14"]
 +++
 
 ::: statblock
-CR: 6
+Base CR: 6
 Size: small
 Race: lg dragon (cold)
 Hit Dice: 7d12

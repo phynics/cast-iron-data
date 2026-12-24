@@ -94,9 +94,9 @@ CE. Cards can be randomly selected by rolling 1d6 for the suit, then 1d10 for th
 - **The Beating:** While in combat, the character is always considered to be flanked. Attackers gain
   a +2 [flanking](ref/rule/flanking) bonus on attacks made against the character and may
   [sneak attack](ref/ability/sneak-attack) him at will.
-- **The Cyclone:** An [elder air elemental](ref/monster/air-elemental) appears, and the character
-  must fight it alone. If the character cannot defeat the elemental in 1d6+1 rounds, he is
-  transported to the [Plane of Air](ref/rule/plane-of-air).
+- **The Cyclone:** An [elder air elemental](ref/carried/bestiary/monsters/elemental/air/elder)
+  appears, and the character must fight it alone. If the character cannot defeat the elemental in
+  1d6+1 rounds, he is transported to the [Plane of Air](ref/rule/plane-of-air).
 
 **Keys (Dexterity):**
 

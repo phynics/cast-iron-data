@@ -112,7 +112,7 @@ revelation.
 ## Magma Form (Su) {#magma-form}
 
 As a standard action, you can assume the form of a
-[Small magma elemental](ref/monster/magma-elemental), as
+[Small magma elemental](ref/carried/bestiary-2/monsters/elemental/magma/small), as
 _[elemental body I](ref/spell/elemental-body-1)_. You gain the same abilities as if you had chosen
 an earth elemental's form, except your _[earth glide](ref/spell/earth-glide)_ functions as the
 _[earth glide](ref/spell/earth-glide)_ ability of a magma elemental. At 9th level, you can assume

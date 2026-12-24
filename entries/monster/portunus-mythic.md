@@ -105,7 +105,7 @@ Special qualities: alter luck, bonded harbor, boon, liquid form
 
 ::: statblock
 Environment: any aquatic ([Plane of Water](ref/rule/plane-of-water))
-Organization: solitary or court (1 plus 2-5 [elder water elementals](ref/monster/water-elemental)
+Organization: solitary or court (1 plus 2-5 [elder water elementals](ref/carried/bestiary/monsters/elemental/water/elder)
 Treasure: Standard
 :::
 

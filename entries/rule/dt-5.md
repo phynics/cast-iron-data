@@ -79,7 +79,7 @@ kind = "none"
 |04-08|1d4 [octopi](ref/monster/octopus)|3|
 |09-12|1d4 [electric eels](ref/monster/eel-electric-eel)|4|
 |13-17|1d6 [giant crabs](ref/monster/crab-giant-crab)|5|
-|18-21|1d6 [medium water elementals](ref/monster/water-elemental)|6|
+|18-21|1d6 [medium water elementals](ref/carried/bestiary/monsters/elemental/water/medium)|6|
 |22-24|1d4 [sea hags](ref/monster/hag-sea-hag)|6|
 |25-28|2d6 [lacedons](ref/monster/ghoul)|6|
 |29-33|2d4 [skums](ref/monster/skum)|6|
@@ -88,11 +88,11 @@ kind = "none"
 |44-47|1d4 [giant moray eels](ref/monster/eel-giant-moray-eel)|7|
 |48-55|2d6 [sharks](ref/monster/shark)|7|
 |56-58|1 [aboleth](ref/monster/alghollthu-aboleth)|7|
-|59-62|1d6 [Large water elementals](ref/monster/water-elemental)|8|
+|59-62|1d6 [Large water elementals](ref/carried/bestiary/monsters/elemental/water/large)|8|
 |63-66|1d6 [scrags](ref/monster/troll)|8|
 |67-72|1d8 [orcas](ref/monster/dolphin-orca)|9|
 |73-76|1d4 [elasmosauruses](ref/monster/dinosaur-elasmosaurus)|9|
-|77-80|1 [greater water elemental](ref/monster/water-elemental)|9|
+|77-80|1 [greater water elemental](ref/carried/bestiary/monsters/elemental/water/greater)|9|
 |81-85|1d4 [dire sharks](ref/monster/shark-dire-shark-megalodon)|11|
 |86-89|1d4 [giant squids](ref/monster/squid-giant-squid)|11|
 |90-91|1 [hezrou](ref/monster/demon-hezrou)|11|

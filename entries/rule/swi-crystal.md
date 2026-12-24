@@ -25,7 +25,8 @@ and 10 hit points. Its wearer gains the constant effects of
 [endure elements](ref/spell/endure-elements) against cold conditions only.
 
 **5th Level:** Once per day, the wearer can summon a
-[Small ice elemental](ref/monster/ice-elemental) as [summon monster II](ref/spell/summon-monster-2).
+[Small ice elemental](ref/carried/bestiary-2/monsters/elemental/ice/small) as
+[summon monster II](ref/spell/summon-monster-2).
 
 **7th Level:** As a standard action, the wearer can launch an icicle at a foe within 30 feet as a
 ranged attack. On a hit, the icicle deals 1d6 points of piercing damage and 1d6 points of cold
@@ -40,13 +41,14 @@ intervals.
 
 **12th Level:** Once per day, the wearer can call forth an [ice storm](ref/spell/ice-storm). When
 she uses the tiara to summon ice elementals, she can summon either 1d4 Small ice elementals or one
-[Medium ice elemental](ref/monster/ice-elemental) as
+[Medium ice elemental](ref/carried/bestiary-2/monsters/elemental/ice/medium) as
 [summon monster IV](ref/spell/summon-monster-4).
 
 **14th Level:** Once per day, the wearer can travel to a safe, very familiar location, as if she had
 cast [ice crystal teleport](ref/spell/ice-crystal-teleport) on herself. When she uses the tiara to
 summon ice elementals, she can choose to summon 1d3 Medium ice elementals or one
-[Large ice elemental](ref/monster/ice-elemental) as [summon monster V](ref/spell/summon-monster-5).
+[Large ice elemental](ref/carried/bestiary-2/monsters/elemental/ice/large) as
+[summon monster V](ref/spell/summon-monster-5).
 
 **16th Level:** The wearer can use the tiara to call up a tower of ice, as an
 [instant fortress](ref/magic-wondrous/instant-fortress) (except that the tiara does not transform
@@ -62,13 +64,14 @@ into a flurry of snowflakes that can move at incredible speed. Treat this as
 to transform back into her normal shape. However, she can revert to her original form early as a
 standard action. If she does so, she cannot transform into snowflakes again for 24 hours. When she
 uses the tiara to summon ice elementals, she can choose to summon 1d4+1 Medium ice elementals, 1d3
-Large ice elementals, or one [Huge ice elemental](ref/monster/ice-elemental) as
+Large ice elementals, or one
+[Huge ice elemental](ref/carried/bestiary-2/monsters/elemental/ice/huge) as
 [summon monster VI](ref/spell/summon-monster-6).
 
 **20th Level:** The wearer gains cold resistance 30. When she uses the tiara to summon ice
 elementals, she can also choose to summon 1d4+1 Huge ice elementals, 1d3
-[greater ice elementals](ref/monster/ice-elemental), or one
-[elder ice elemental](ref/monster/ice-elemental) as
+[greater ice elementals](ref/carried/bestiary-2/monsters/elemental/ice/greater), or one
+[elder ice elemental](ref/carried/bestiary-2/monsters/elemental/ice/elder) as
 [summon monster VIII](ref/spell/summon-monster-8). She can create ice stairs without a daily limit,
 and if she wishes, they last for 1 minute before melting, even if another creature tries to climb
 them. If she chooses to make them last longer, she can dismiss the stairs behind her as a swift

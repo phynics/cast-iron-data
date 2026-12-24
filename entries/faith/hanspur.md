@@ -63,7 +63,7 @@ kind = "none"
 >   increments.
 > 1. **River's Embodiment (Sp)** The river is a part of you, and you are a part of it. Once per day
 >   as a standard action, you can transform yourself into a
->   [Huge water elemental](ref/monster/water-elemental), as per
+>   [Huge water elemental](ref/carried/bestiary/monsters/elemental/water/huge), as per
 >   [elemental body IV](ref/spell/elemental-body-4). You can stay in this form for 1 minute per Hit
 >   Die you possess, and can dismiss this effect as a free action.
 >

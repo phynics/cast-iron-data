@@ -96,7 +96,7 @@ Special qualities: stonecunning, track, [wild empathy](ref/ability/wild-empathy)
 
 ::: statblock
 Environment: any underground
-Organization: solitary, company (2-4), squad (5-20 plus 1 leader of 3rd-6th level and 2 sergeants of 3rd level), or band (30-50 plus 1 sergeant of 3rd level per 20 adults, 5 lieutenants of 5th level, 3 captains of 7th level, and 2-5 [Medium earth elementals](ref/monster/earth-elemental))
+Organization: solitary, company (2-4), squad (5-20 plus 1 leader of 3rd-6th level and 2 sergeants of 3rd level), or band (30-50 plus 1 sergeant of 3rd level per 20 adults, 5 lieutenants of 5th level, 3 captains of 7th level, and 2-5 [Medium earth elementals](ref/carried/bestiary/monsters/elemental/earth/medium))
 Treasure: NPC gear (heavy pick, light crossbow with 10 bolts); other treasure
 :::
 

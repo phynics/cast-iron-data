@@ -78,11 +78,11 @@ kind = "none"
 > 1. **Faithful's Fortune (Sp)** [bless](ref/spell/bless) 3/day,
 >   [misdirection](ref/spell/misdirection) 2/day, or [heroism](ref/spell/heroism) 1/day
 > 1. **Gemstone Guardian (Sp)** Once per day as a standard action, you can summon a
->   [Huge earth elemental](ref/monster/earth-elemental). You gain telepathy with the earth elemental
->   to a range of 100 feet. The earth elemental follows your commands perfectly for 1 minute for
->   every Hit Die you have before vanishing back to the Plane of Earth. The earth elemental won't
->   follow any commands that cause it to bring direct harm to a gnome or svirfneblin, though it can
->   be commanded to grapple or restrain such a creature.
+>   [Huge earth elemental](ref/carried/bestiary/monsters/elemental/earth/huge). You gain telepathy
+>   with the earth elemental to a range of 100 feet. The earth elemental follows your commands
+>   perfectly for 1 minute for every Hit Die you have before vanishing back to the Plane of Earth.
+>   The earth elemental won't follow any commands that cause it to bring direct harm to a gnome or
+>   svirfneblin, though it can be commanded to grapple or restrain such a creature.
 > 1. **Seven-Pipped Gem (Su)** As an immediate action, you can gain a luck bonus on a single d20 roll
 >   equal to half your total Hit Dice (minimum 1). You can use this ability after you have rolled,
 >   but must declare the use of this ability before you know the result of the check. If this roll

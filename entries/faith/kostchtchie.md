@@ -162,18 +162,18 @@ kind = "none"
 > **Sources:** Pathfinder \#69: Maiden, Mother, Crone pg 66
 >
 > - [Summon Monster III:](ref/spell/summon-monster-3) [Fiendish](ref/template/fiendish)
->   [Ice Elemental (Small)](ref/monster/ice-elemental)
+>   [Ice Elemental (Small)](ref/carried/bestiary-2/monsters/elemental/ice/small)
 > - [Summon Monster V:](ref/spell/summon-monster-5) Fiendish
->   [Ice Elemental (Medium)](ref/monster/ice-elemental), [Half-Fiend](ref/template/half-fiend)
->   [Yeti](ref/monster/yeti)
+>   [Ice Elemental (Medium)](ref/carried/bestiary-2/monsters/elemental/ice/medium),
+>   [Half-Fiend](ref/template/half-fiend) [Yeti](ref/monster/yeti)
 > - [Summon Monster VI:](ref/spell/summon-monster-6) Fiendish
->   [Ice Elemental (Large)](ref/monster/ice-elemental)
+>   [Ice Elemental (Large)](ref/carried/bestiary-2/monsters/elemental/ice/large)
 > - [Summon Monster VII:](ref/spell/summon-monster-7) Fiendish
->   [Ice Elemental (Huge)](ref/monster/ice-elemental)
+>   [Ice Elemental (Huge)](ref/carried/bestiary-2/monsters/elemental/ice/huge)
 > - [Summon Monster VIII:](ref/spell/summon-monster-8) Fiendish
->   [Ice Elemental (Greater)](ref/monster/ice-elemental)
+>   [Ice Elemental (Greater)](ref/carried/bestiary-2/monsters/elemental/ice/greater)
 > - [Summon Monster IX:](ref/spell/summon-monster-9) Fiendish
->   [Ice Elemental (Elder)](ref/monster/ice-elemental)
+>   [Ice Elemental (Elder)](ref/carried/bestiary-2/monsters/elemental/ice/elder)
 
 ## Description
 

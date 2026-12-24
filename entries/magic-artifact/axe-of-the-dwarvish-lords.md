@@ -40,7 +40,7 @@ holds it doubles the range of his or her [darkvision](ref/rule/darkvision). Any 
 the Axe takes 4 points of temporary [Charisma damage](ref/rule/ability-damage-drain); these points
 cannot be healed or restored in any way while the Axe is held. The current owner of the Axe gains a
 +10 bonus on Craft (armor, jewelry, stonemasonry, traps, and weapons) checks. The wielder of the Axe
-can summon an [elder earth elemental](ref/monster/earth-elemental) (as
+can summon an [elder earth elemental](ref/carried/bestiary/monsters/elemental/earth/elder) (as
 [summon monster IX](ref/spell/summon-monster-9); duration 20 rounds) once per week.
 
 ### Destruction

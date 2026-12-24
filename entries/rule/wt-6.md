@@ -35,8 +35,8 @@ kind = "none"
 |61-63|1 [tyrannosaurus](ref/monster/dinosaur-tyrannosaurus)|9|
 |64-68|1 [roc](ref/monster/roc)|9|
 |69-75|1 [red dragon (young)](ref/carried/bestiary/monsters/dragon/chromatic/red/young)|10|
-|76-80|1 [elder fire elemental](ref/monster/fire-elemental)|11|
-|81-84|1d4 [greater earth elementals](ref/monster/earth-elemental)|11|
+|76-80|1 [elder fire elemental](ref/carried/bestiary/monsters/elemental/fire/elder)|11|
+|81-84|1d4 [greater earth elementals](ref/carried/bestiary/monsters/elemental/earth/greater)|11|
 |85-90|1d6 [fire giants](ref/monster/giant-fire-fire-giant)|13|
 |91|1 [storm giant](ref/monster/giant-storm-giant)|13|
 |92-96|1 [red dragon (adult)](ref/carried/bestiary/monsters/dragon/chromatic/red/adult)|14|
