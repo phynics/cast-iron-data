@@ -70,7 +70,7 @@ Spec Att: beckoning dance, elemental veil
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +14
-At will: hydraulic push, resist energy, cold only
+At will: hydraulic push, resist energy (cold only)
 Per day: 3/day: cure serious wounds, suggestion (DC 18)\
 1/day: cone of cold (DC 20), dispel magic
 :::

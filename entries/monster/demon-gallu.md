@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 19
 Concentration: +26
 Constant: cloak of chaos (DC 25), true seeing
-At will: confusion (DC 21), fear (DC 21), geas/quest, greater teleport, self plus 50 lbs. of objects only, telekinesis (DC 22)
+At will: confusion (DC 21), fear (DC 21), geas/quest, greater teleport (self plus 50 lbs. of objects only), telekinesis (DC 22)
 Per day: 3/day: dimensional lock, quickened hold monster (DC 22), song of discord (DC 22)\
 1/day: mass hold monster (DC 26), summon (level 7, 1 gallu 20%, 1 marilith 35%, or 1d4 nalfeshnees 60%), symbol of insanity (DC 25), word of chaos (DC 24)
 :::
@@ -87,7 +87,7 @@ Ability scores: Str 33, Dex 18, Con 34, Int 18, Wis 23, Cha 25
 Base attack bonus: +19
 Combat maneuver bonus: +30 (+32 bull rush)
 Combat maneuver defense: 48 (50 vs. bull rush)
-Feats: Critical Focus, Improved Bull Rush, Improved Critical (falchion), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (hold monster), Staggering Critical, Vital Strike
+Feats: Critical Focus, Improved Bull Rush, Improved Critical (falchion), Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (hold monster), Staggering Critical, Vital Strike
 Skills: Bluff +29, Disguise +29, Fly +30, Intimidate +37, Knowledge (engineering) +26, Knowledge (history) +26, Knowledge (planes) +26, Perception +36, Ride +26, Sense Motive +28
 Racial Modifiers: +8 Intimidate, +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft.

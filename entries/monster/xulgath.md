@@ -72,7 +72,7 @@ title = "Psychic Magic"
 Caster level: 6
 Concentration: +7
 Power points: 5
-Psychoactive powers: mindlink, 1 PE, DC 12, silent image, 1 PE, DC 12, suggestion, 2 PE, DC 13
+Psychoactive powers: mindlink (1 PE, DC 12), silent image (1 PE, DC 12), suggestion (2 PE, DC 13)
 :::
 
 ### Statistics

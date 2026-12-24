@@ -164,7 +164,7 @@ Despite their gaseous nature, smoke sentinels are capable of coalescing the smok
 their bodies into claw-like tendrils to protect themselves. A smoke sentinel often reveals its
 presence with whirring, almost mechanical noises that permeate the air as it approaches.
 
-### Habitat
+### Habitat & Society
 
 Smoke sentinels are most often depicted in ancient Azlanti texts as benign creatures that warded off
 invaders and helped their culture flourish in times of great struggle. While many in the modern day

@@ -73,7 +73,7 @@ Spec Att: constrict (2d8+19), devil shaping
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 18
-At will: blasphemy (DC 25), create undead, fireball (DC 21), greater dispel magic, greater teleport, self plus 50 lbs. of objects only, greater scrying (DC 25), invisibility, magic circle against good, mass hold monster (DC 27), persistent image (DC 23), power word stun, scorching ray, trap the soul (DC 26), unholy aura (DC 26), wall of fire
+At will: blasphemy (DC 25), create undead, fireball (DC 21), greater dispel magic, greater teleport (self plus 50 lbs. of objects only), greater scrying (DC 25), invisibility, magic circle against good, mass hold monster (DC 27), persistent image (DC 23), power word stun, scorching ray, trap the soul (DC 26), unholy aura (DC 26), wall of fire
 Per day: 3/day: quickened fireball (DC 21)\
 1/day: meteor swarm, summon (level 9, any 1 CR 19 or lower devil, 100%)
 Per year: wish
@@ -86,7 +86,7 @@ Ability scores: Str 37, Dex 29, Con 35, Int 26, Wis 30, Cha 26
 Base attack bonus: +20
 Combat maneuver bonus: +34 (+38 grapple)
 Combat maneuver defense: 53
-Feats: Cleave, Great Cleave, Improved Initiative, Improved Iron Will, Improved Vital Strike, Iron Will, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (fireball), Vital Strike
+Feats: Cleave, Great Cleave, Improved Initiative, Improved Iron Will, Improved Vital Strike, Iron Will, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (fireball), Vital Strike
 Skills: Appraise +17, Bluff +31, Diplomacy +31, Disguise +27, Fly +30, Intimidate +31, Knowledge (arcana) +28, Knowledge (planes) +31, Knowledge (religion) +31, Perception +33, Sense Motive +33, Spellcraft +31, Stealth +28, Survival +22, Use Magic Device +28
 Languages: Celestial, Common, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::

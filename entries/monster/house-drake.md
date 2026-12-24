@@ -73,7 +73,7 @@ Caster level: 3
 Concentration: +5
 Constant: see invisibility
 Per day: 3/day: cure light wounds\
-1/day: alarm, CL 12th, obscuring mist
+1/day: alarm (CL 12th), obscuring mist
 :::
 
 ### Statistics

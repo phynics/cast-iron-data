@@ -72,7 +72,7 @@ Caster level: 12
 Concentration: +17
 At will: arcane mark, discern lies (DC 19), dispel magic
 Per day: 3/day: dimension door, hold monster (DC 20), invisibility, magic missile, mark of justice\
-1/day: plane shift, willing targets only, true seeing
+1/day: plane shift (willing targets only), true seeing
 :::
 
 ### Statistics
@@ -147,7 +147,7 @@ impariut's appearance, knowledge, and morality is standardized, infused into its
 creation. This knowledge includes an encyclopedic expertise on mortal history, law, methods of civic
 administration, and social welfare.
 
-### Habitat
+### Habitat & Society
 
 Impariuts engage in extended assignments beyond Axis, often infiltrating a royal court for several
 weeks to learn about a disreputable ruler. After assembling a proper profile of the target, the

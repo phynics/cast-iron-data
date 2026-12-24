@@ -74,7 +74,7 @@ Melee: +1 adamantine scythe +14/+9 (2d4+7/×4) or 2 claws +13 (1d6+4)
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +13
-At will: deathwatch, greater teleport, self plus 50 lbs. of objects only, invisibility, self only
+At will: deathwatch, greater teleport (self plus 50 lbs. of objects only), invisibility (self only)
 Per day: 3/day: bestow curse (DC 17), locate creature, searing light
 :::
 

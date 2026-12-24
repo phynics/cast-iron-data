@@ -87,7 +87,7 @@ Caster level: 7
 Concentration: +11
 3rd-level spells: dispel magic, haste
 2nd-level spells: glitterdust (DC 16), scorching ray, shatter (DC 16), spider climb
-1st-level spells: shield, shocking grasp, 2, true strike, vanish (DC 15)
+1st-level spells: shield, shocking grasp (2), true strike, vanish (DC 15)
 Cantrips: daze (DC 14), detect magic, ghost sound (DC 14), mage hand, read magic
 :::
 

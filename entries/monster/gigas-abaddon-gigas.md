@@ -153,7 +153,7 @@ will one day reform once all its offspring have perished.
 
 **Family:** Gigas
 
-### Habitat
+### Habitat & Society
 
 While some Abaddon gigas serve the Four Horsemen-sensing in these demigods some missing piece of
 their original selves lost long ago-most instead wander the decrepit wastes of Abaddon in a

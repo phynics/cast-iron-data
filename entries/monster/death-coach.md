@@ -84,7 +84,7 @@ Ability scores: Str -, Dex 30, Con -, Int 15, Wis 18, Cha 27
 Base attack bonus: +12
 Combat maneuver bonus: +24
 Combat maneuver defense: 43 (can't be tripped)
-Feats: Combat Reflexes, Dodge, Improved Initiative, Lightning Stance, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (fear), Skill Focus (Intimidate), Skill Focus (Perception), Wind Stance
+Feats: Combat Reflexes, Dodge, Improved Initiative, Lightning Stance, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (fear), Skill Focus (Intimidate), Skill Focus (Perception), Wind Stance
 Skills: Fly +26, Intimidate +34, Knowledge (geography, history, local, nobility) +9, Perception +30, Sense Motive +13, Survival +21
 Languages: Abyssal (can't speak), Common (can't speak), Infernal (can't speak)
 :::

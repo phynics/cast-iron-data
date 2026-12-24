@@ -73,7 +73,7 @@ Caster level: 6
 Concentration: +6
 At will: alter winds, know direction, shocking grasp
 Per day: 3/day: chill metal (DC 13), cure light wounds, faerie fire, obscuring mist\
-1/day: dimension door, self plus 50 lbs. of objects only, hydraulic torrent (DC 13)
+1/day: dimension door (self plus 50 lbs. of objects only), hydraulic torrent (DC 13)
 :::
 
 ### Statistics

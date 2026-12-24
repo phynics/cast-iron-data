@@ -76,7 +76,7 @@ title = "Psychic Magic"
 Caster level: 3
 Concentration: +3
 Power points: 5
-Psychoactive powers: ironskin, 2 PE, mind thrust I, 1 PE
+Psychoactive powers: ironskin (2 PE), mind thrust I (1 PE)
 :::
 
 ::: statblock

@@ -159,7 +159,7 @@ process the raw ore. As of yet, that goal has not been achieved, as the complexi
 hot smelter among all the delicate gears has proven difficult, and the failures have been explosive
 and fiery.
 
-### Habitat
+### Habitat & Society
 
 Being constructs, clockwork excavators have no society of their own, and they can be found wherever
 their skills are needed, usually owned by someone with both deep pockets and an engineer on staff to

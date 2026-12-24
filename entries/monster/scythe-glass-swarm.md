@@ -187,7 +187,7 @@ Venom glass swarms have the following ability instead of serrated wings.
 
 - [Affliction: Poison (Su)](ref/affliction/scythe-glass-swarm/poison-su)
 
-### Habitat
+### Habitat & Society
 
 Scythe glass swarms and their variants can be found across Golarion, but they are most prevalent in
 Cheliax, which is famous for the glass products it exports across the seas. The rise of House Thrune

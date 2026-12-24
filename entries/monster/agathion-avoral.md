@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +12
 Constant: detect magic, see invisibility, speak with animals
-At will: aid, blur, self only, command (DC 14), detect magic, dimension door, dispel magic, gust of wind (DC 15), hold person (DC 16), light, magic circle against evil, self only
+At will: aid, blur (self only), command (DC 14), detect magic, dimension door, dispel magic, gust of wind (DC 15), hold person (DC 16), light, magic circle against evil (self only)
 Per day: 3/day: lightning bolt (DC 16), empowered magic missile
 :::
 
@@ -86,7 +86,7 @@ Ability scores: Str 17, Dex 23, Con 20, Int 15, Wis 16, Cha 16
 Base attack bonus: +9
 Combat maneuver bonus: +12
 Combat maneuver defense: 29
-Feats: Dodge, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (magic missile), Flyby Attack, Weapon Finesse, Weapon Focus (claw)
+Feats: Dodge, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (magic missile), Flyby Attack, Weapon Finesse, Weapon Focus (claw)
 Skills: Bluff +10, Diplomacy +7, Fly +22, Handle Animal +9, Intimidate +15, Knowledge (any one) +14, Perception +23, Ride +7, Sense Motive +15, Spellcraft +11, Stealth +18
 Racial Modifiers: +8 Perception
 Languages: Celestial, Draconic, Infernal; _speak with animals, truespeech_

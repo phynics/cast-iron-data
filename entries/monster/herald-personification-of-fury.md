@@ -77,9 +77,9 @@ Spec Att: drench, vortex (10-60 ft. high, DC 27), water mastery, whirlwind (10-6
 title = "Spell-Like Abilities"
 Caster level: 17
 Concentration: +21
-At will: create water, invisibility, self only, summon monster II, air or water elemental only
-Per day: 5/day: !_[air breathing](ref/spell/air-breathing)_, as _[water breathing](ref/spell/water-breathing)_ but allows water-breathing creatures to breathe air or water, control water, control weather, as a druid, water breathing\
-1/day: beast shape IV, possess object, summon monster IX, air or water elementals only
+At will: create water, invisibility (self only), summon monster II (air or water elemental only)
+Per day: 5/day: _[air breathing](ref/spell/air-breathing)_ (as _[water breathing](ref/spell/water-breathing)_ but allows water-breathing creatures to breathe air or water), control water, control weather (as a druid), water breathing\
+1/day: beast shape IV, possess object, summon monster IX (air or water elementals only)
 :::
 
 ### Statistics

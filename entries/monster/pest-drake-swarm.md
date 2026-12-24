@@ -155,7 +155,7 @@ waiting for a dropped scrap or the opportunity to steal an untended meal. Some p
 learned that chirping, dancing, and other displays often delight the local populace, leading to the
 drakes getting more scraps of food.
 
-### Habitat
+### Habitat & Society
 
 Pest drakes are social, communal creatures that exist almost entirely within cities. Flocks within
 cities tend to claim sections of the city as their territories and defend these territories from

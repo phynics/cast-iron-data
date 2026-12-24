@@ -74,7 +74,7 @@ Caster level: 6
 Concentration: +4
 Constant: detect law, detect magic, fly
 Per day: 1/day: soften earth and stone, warp wood
-Per week: commune, six questions
+Per week: commune (six questions)
 :::
 
 ### Statistics

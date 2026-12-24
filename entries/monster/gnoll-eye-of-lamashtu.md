@@ -68,7 +68,7 @@ Ranged: javelin +5 (1d6+3)
 title = "Spell-Like Abilities"
 Caster level: 4
 Concentration: +7
-Per day: 6/day: copycat, 4 rounds, strength surge, +2
+Per day: 6/day: copycat (4 rounds), strength surge (+2)
 :::
 
 ::: statblock

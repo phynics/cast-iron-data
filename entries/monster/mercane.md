@@ -70,7 +70,7 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +11
-Per day: 3/day: dimension door, invisibility, self only\
+Per day: 3/day: dimension door, invisibility (self only)\
 1/day: plane shift (DC 17)
 :::
 

@@ -74,9 +74,9 @@ Spec Att: crystal burst (DC 25), crystallization (DC 25), rend (2 claws, 2d4+9)
 title = "Spell-Like Abilities"
 Caster level: 16
 Concentration: +23
-At will: dispel magic, greater teleport, self plus 50 lbs. of objects only, shatter (DC 19), statue (DC 24), stone shape, stone tell
+At will: dispel magic, greater teleport (self plus 50 lbs. of objects only), shatter (DC 19), statue (DC 24), stone shape, stone tell
 Per day: 3/day: command stone (DC 26), flesh to stone (DC 23), spike stones (DC 21), wall of stone\
-1/day: summon monster VII, earth elementals only, symbol of scrying
+1/day: summon monster VII (earth elementals only), symbol of scrying
 :::
 
 ### Statistics

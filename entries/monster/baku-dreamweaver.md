@@ -79,7 +79,7 @@ title = "Psychic Magic"
 Caster level: 18
 Concentration: +26
 Power points: 30
-Psychoactive powers: deep slumber, 3 PE, DC 21, dream scan, 5 PE, DC 23, dream voyage, 9 PE, incorporeal chains, 6 PE, modify memory, 5 PE, DC 23
+Psychoactive powers: deep slumber (3 PE, DC 21), dream scan (5 PE, DC 23), dream voyage (9 PE), incorporeal chains (6 PE), modify memory (5 PE, DC 23)
 :::
 
 ### Statistics

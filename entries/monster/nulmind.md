@@ -78,7 +78,7 @@ title = "Psychic Magic"
 Caster level: 11
 Concentration: +17
 Power points: 10
-Psychoactive powers: ego whip I, 3 PE, DC 19, id insinuation I, 2 PE, DC 18, mental barrier I, 1 PE, mind thrust IV, 4 PE, DC 20
+Psychoactive powers: ego whip I (3 PE, DC 19), id insinuation I (2 PE, DC 18), mental barrier I (1 PE), mind thrust IV (4 PE, DC 20)
 :::
 
 ### Statistics

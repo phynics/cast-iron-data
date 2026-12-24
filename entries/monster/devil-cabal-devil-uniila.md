@@ -76,7 +76,7 @@ Spec Att: dread magic
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 8
-At will: augury, greater teleport, self plus 50 lbs. of objects only, true seeing, unseen servant
+At will: augury, greater teleport (self plus 50 lbs. of objects only), true seeing, unseen servant
 Per day: 3/day: bestow curse (DC 19), blink, detect thoughts (DC 17), dispel magic, invisibility\
 1/day: blasphemy (DC 22), mark of justice, summon devils
 :::

@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +19
 Constant: detect good, detect magic
-At will: charm monster (DC 21), dimension door, self plus 50 lbs. of objects only, misdirection (DC 19)
+At will: charm monster (DC 21), dimension door (self plus 50 lbs. of objects only), misdirection (DC 19)
 Per day: 1/day: insect plague, summon (level 3, 1d4 [dorus](ref/monster/div-doru) 50%)
 :::
 

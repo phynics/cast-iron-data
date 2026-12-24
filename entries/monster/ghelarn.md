@@ -152,7 +152,7 @@ tools and crafting weapons and armor. As a result, ghelarn habitats frequently d
 harvest them as a resource. Unfortunately for the scavengers, these shells also attract young
 ghelarns who haven't yet formed their own and seek to use the abandoned ones as temporary homes.
 
-### Habitat
+### Habitat & Society
 
 Ghelarns typically live solitary lives. The extreme nature of their native habitat causes them to
 separate and spread out to avoid overhunting an area. They sometimes cooperate in pairs or packs

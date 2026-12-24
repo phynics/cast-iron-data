@@ -72,7 +72,7 @@ Spec Att: sneak attack +1d6
 title = "Spell-Like Abilities"
 Caster level: 1
 Concentration: +3
-Per day: 1/day: disguise self, humanoid only
+Per day: 1/day: disguise self (humanoid only)
 :::
 
 ### Statistics

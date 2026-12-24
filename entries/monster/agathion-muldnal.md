@@ -161,7 +161,7 @@ returning to the dust that formed its existence and purpose.
 
 **Family:** [Agathion](ref/family/agathion)
 
-### Habitat
+### Habitat & Society
 
 For the most part, muldnals lead solitary lives, content to repair passageways, enrich soil for
 farmers, and cast out evil where they find it. Self-appointed as Nirvana's gardeners and caretakers,

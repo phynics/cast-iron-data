@@ -69,7 +69,7 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 9
 Constant: detect chaos, detect evil, detect good, detect law
-At will: detect thoughts (DC 15), ethereal jaunt, CL 16th, invisibility, plane shift (DC 20)
+At will: detect thoughts (DC 15), ethereal jaunt (CL 16th), invisibility, plane shift (DC 20)
 :::
 
 ::: statblock

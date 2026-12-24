@@ -76,9 +76,9 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +17
 Constant: detect good, detect magic
-At will: acid arrow, contagion (DC 18), dispel magic, greater teleport, self plus 50 lbs. of gear only, rage
+At will: acid arrow, contagion (DC 18), dispel magic, greater teleport (self plus 50 lbs. of gear only), rage
 Per day: 3/day: fireball (DC 18), magic missile, vampiric touch\
-1/day: cleanse, mass inflict moderate wounds (DC 21), plane shift, self plus 50 lbs. of gear only, wall of thorns
+1/day: cleanse, mass inflict moderate wounds (DC 21), plane shift (self plus 50 lbs. of gear only), wall of thorns
 :::
 
 ### Statistics
@@ -153,7 +153,7 @@ Pallid angels take great pleasure in tormenting hostages and prisoners of war, a
 spare unconscious foes for this purpose. A pallid angel denied such victims eventually sates her
 violent urges upon her companions and servants.
 
-### Habitat
+### Habitat & Society
 
 If the daughters of Urgathoa are the goddess's most favored servants in life and unlife, pallid
 angels are her most favored in what comes after both. Pallid angels are created by Urgathoa from the

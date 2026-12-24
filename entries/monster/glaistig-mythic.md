@@ -94,7 +94,7 @@ Ability scores: Str 28, Dex 35, Con 30, Int 27, Wis 28, Cha 31
 Base attack bonus: +12
 Combat maneuver bonus: +21
 Combat maneuver defense: 69
-Feats: Combat Casting, Mythic Combat Reflexes, Mythic Defensive Combat Training, Mythic Improved Critical (kinetic blast), Mythic Improved Initiative, Improved Precise Shot, Point-Blank Shot, Precise Shot, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (confusion), Skill Focus (Bluff), Skill Focus (Sense Motive), Weapon Finesse, Mythic Weapon Focus (kinetic blast)
+Feats: Combat Casting, Mythic Combat Reflexes, Mythic Defensive Combat Training, Mythic Improved Critical (kinetic blast), Mythic Improved Initiative, Improved Precise Shot, Point-Blank Shot, Precise Shot, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (confusion), Skill Focus (Bluff), Skill Focus (Sense Motive), Weapon Finesse, Mythic Weapon Focus (kinetic blast)
 Skills: Acrobatics +40, Bluff +44, Climb +17, Diplomacy +38, Disguise +28, Escape Artist +40, Intimidate +28, Knowledge (geography) +21, Knowledge (local) +37, Knowledge (nature) +37, Perception +37, Perform (dance) +38, Sense Motive +43, Sleight of Hand +40, Stealth +40, Use Magic Device +38
 Languages: Common, Elven, Sylvan, Terran
 Special qualities: divine source, sylvan grace

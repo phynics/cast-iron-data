@@ -142,7 +142,7 @@ souls to form the ravenous cordulegasters within the dark and sinister laborator
 Tower and released them into the Bile Sluice. Whatever their origins, cordulegasters have since
 spread throughout the Styx river system and into adjoining Outer Planes.
 
-### Habitat
+### Habitat & Society
 
 Cordulegasters primarily inhabit the River Styx and its connected bodies of water, which extend
 through Abaddon, Axis, Hell, and the borderlands of the Maelstrom. While not true daemons, they are

@@ -72,7 +72,7 @@ Spec Att: constrict (1d6+4), poison (DC 24), scout's charge, skirmisher, sneak a
 title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +19
-Per day: 1/day: summon nature's ally V, 1d3 giant scorpions
+Per day: 1/day: summon nature's ally V (1d3 giant scorpions)
 :::
 
 ### Statistics

@@ -76,7 +76,7 @@ Spec Att: bleed (2d4+2), blood drain (1d2 Con), drain soul
 title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +14
-At will: greater teleport, self plus 50 lbs. of objects only
+At will: greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: quickened death knell (DC 14), invisibility, summon swarm\
 1/day: hold monster (DC 17), summon (level 6, 1 sangudaemon 40%)
 :::
@@ -88,7 +88,7 @@ Ability scores: Str 24, Dex 21, Con 19, Int 10, Wis 16, Cha 15
 Base attack bonus: +12
 Combat maneuver bonus: +19
 Combat maneuver defense: 35 (47 vs. trip)
-Feats: Combat Reflexes, Dodge, Flyby Attack, Improved Initiative, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (death knell)
+Feats: Combat Reflexes, Dodge, Flyby Attack, Improved Initiative, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (death knell)
 Skills: Fly +24, Intimidate +17, Knowledge (arcana) +15, Perception +18, Sense Motive +18, Spellcraft +15
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: augmented critical, contagious gore

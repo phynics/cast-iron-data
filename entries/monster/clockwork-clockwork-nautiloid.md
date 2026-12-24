@@ -161,7 +161,7 @@ greased gears and pumps are fully contained.
 
 **Family:** [Clockwork](ref/family/clockwork)
 
-### Habitat
+### Habitat & Society
 
 As they are specifically created to withstand marine depths, clockwork nautiloids are only rarely
 found outside of the deep ocean. Because of the expense of creating these constructs, they are

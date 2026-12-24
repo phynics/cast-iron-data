@@ -172,7 +172,7 @@ skeltercats will attack any humanoid, they appear to prefer Chelish flesh to any
 to some ancestral memory of the original skeltercats' conflicts with Chelish invaders. Skeltercats
 live slightly longer than normal cougars, having an average lifespan of 30 to 40 years.
 
-### Habitat
+### Habitat & Society
 
 Although skeltercats live throughout the Mindspin Mountains, they are especially concentrated in the
 Bloodsworn Vale. Outside of the vale, skeltercats are most often found in and around hill giant

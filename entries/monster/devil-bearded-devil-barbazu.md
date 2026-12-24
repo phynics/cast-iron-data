@@ -74,7 +74,7 @@ Spec Att: beard
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 12
-At will: greater teleport, self plus 50 lbs. of objects only
+At will: greater teleport (self plus 50 lbs. of objects only)
 Per day: 1/day: summon (level 3, 1 bearded devil or 6 [lemures](ref/monster/devil-lemure), 50%)
 :::
 

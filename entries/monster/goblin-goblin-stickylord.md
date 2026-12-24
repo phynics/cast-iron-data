@@ -70,9 +70,9 @@ Spec Att: bomb 10/day (4d6+3 fire, DC 16)
 ::: statblock
 title = "Spellcasting"
 Caster level: 7
-3rd-level spells: heroism, resinous skin, DC 16
-2nd-level spells: alchemical allocation, 2, barkskin, see invisibility
-1st-level spells: disguise self, expeditious retreat, reduce person, DC 14, shield, targeted bomb admixture
+3rd-level spells: heroism, resinous skin (DC 16)
+2nd-level spells: alchemical allocation (2), barkskin, see invisibility
+1st-level spells: disguise self, expeditious retreat, reduce person (DC 14), shield, targeted bomb admixture
 :::
 
 ### Tactics

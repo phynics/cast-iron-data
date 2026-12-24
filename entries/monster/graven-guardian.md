@@ -71,7 +71,7 @@ Spec Att: bleed 2, magic weapon, rest eternal
 title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +0
-Per day: 1/day: haste, self only
+Per day: 1/day: haste (self only)
 :::
 
 ### Statistics

@@ -80,7 +80,7 @@ title = "Spell-Like Abilities"
 Caster level: 17
 Concentration: +24
 Constant: detect law, tongues
-At will: chaos hammer (DC 21), greater dispel magic, greater teleport, self plus 50 lbs. of objects only, major creation, move earth, shatter (DC 19)
+At will: chaos hammer (DC 21), greater dispel magic, greater teleport (self plus 50 lbs. of objects only), major creation, move earth, shatter (DC 19)
 Per day: 3/day: quickened confusion (DC 21), dispel law (DC 22), empowered chaos hammer (DC 21), polymorph any object (DC 25)\
 1/day: disintegrate (DC 23), prismatic spray (DC 24), prismatic sphere (DC 26), reshape reality
 :::

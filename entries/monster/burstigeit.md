@@ -72,7 +72,7 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +2
-Per day: 1/day: ant haul, self only
+Per day: 1/day: ant haul (self only)
 :::
 
 ### Statistics
@@ -152,7 +152,7 @@ heat of forges and deep tunnels and the harsh cold of the high mountains and fro
 these hardy workers to help them, the dwarves could at last carry raw ore from the deepest regions
 of the Darklands and transport materials and crafted goods all over the world.
 
-### Habitat
+### Habitat & Society
 
 Burstigeits are similar to the herd animals from which they were bred. Because they are
 domesticated, their organization is heavily controlled by their breeders, but they generally follow

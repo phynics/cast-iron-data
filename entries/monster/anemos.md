@@ -79,7 +79,7 @@ Caster level: 20
 Concentration: +30
 Constant: fickle winds, freedom of movement
 At will: control weather, control winds
-Per day: 1/day: storm of vengeance (DC 29), summon monster IX, 1d3 elder air elementals only
+Per day: 1/day: storm of vengeance (DC 29), summon monster IX (1d3 elder air elementals only)
 :::
 
 ### Statistics

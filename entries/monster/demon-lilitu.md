@@ -78,7 +78,7 @@ title = "Spell-Like Abilities"
 Caster level: 17
 Concentration: +25
 Constant: fly, tongues, true seeing, unholy aura (DC 26)
-At will: charm monster (DC 22), detect thoughts (DC 20), greater teleport, self plus 50 lbs. of objects only, suggestion (DC 21), telekinesis (DC 23)
+At will: charm monster (DC 22), detect thoughts (DC 20), greater teleport (self plus 50 lbs. of objects only), suggestion (DC 21), telekinesis (DC 23)
 Per day: 3/day: quickened charm monster (DC 22), persistent image (DC 23), seeming (DC 23)\
 1/day: demand (DC 26), dominate monster (DC 27), project image (DC 25), summon (level 5, 1 lilitu 20%, 1d2 glabrezus 40%, or 1d6 vrocks 50%)
 Per week: binding (DC 26), wish, granted to a mortal humanoid only
@@ -91,7 +91,7 @@ Ability scores: Str 27, Dex 20, Con 30, Int 21, Wis 23, Cha 26
 Base attack bonus: +17
 Combat maneuver bonus: +25
 Combat maneuver defense: 49
-Feats: Critical Focus, Deceitful, Dodge, Improved Critical (claw), Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (charm monster), Spring Attack, Staggering Critical
+Feats: Critical Focus, Deceitful, Dodge, Improved Critical (claw), Mobility, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (charm monster), Spring Attack, Staggering Critical
 Skills: Acrobatics +25, Bluff +40, Diplomacy +28, Disguise +29, Fly +37, Intimidate +25, Knowledge (local, nobility) +25, Knowledge (religion) +22, Perception +34, Sense Motive +26
 Racial Modifiers: +8 Bluff, +8 Perception
 Languages: Abyssal, Celestial, Draconic; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_

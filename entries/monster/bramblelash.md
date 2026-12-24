@@ -145,7 +145,7 @@ can safely uproot the plant with a successful DC 20 Knowledge (nature) or Surviv
 understands a bramblelash's attack radius can safely avoid being caught in it, and a bramblelash
 will stay put as long as it's well fed.
 
-### Habitat
+### Habitat & Society
 
 Research indicates that bramblelashes are natural plants, not crafted by magic. The plants grow in
 temperate forests. They can withstand temperatures down to freezing and even survive light

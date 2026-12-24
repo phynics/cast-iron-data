@@ -156,7 +156,7 @@ draws upon the last of the celestial energy that sustains it. The final state of
 essence has yet to be observed; it may ultimately break down into inert slime, or disintegrate in a
 final burst of dying holy power.
 
-### Habitat
+### Habitat & Society
 
 Because radiant essences are formed from the spiritual residue of good outsiders, they are a source
 of awe and fascination for many religious scholars. Many sages study the appearance and formation of

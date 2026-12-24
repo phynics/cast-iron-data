@@ -86,7 +86,7 @@ Per day: 2/day: control weather, levitate\
 title = "Prepared Spells"
 Caster level: 13
 Concentration: +23
-7th-level spells: elemental body IV^D^, water only, holy word (DC 27), waves of ecstasy (DC 27)
+7th-level spells: elemental body IV^D^ (water only), holy word (DC 27), waves of ecstasy (DC 27)
 6th-level spells: antilife shell, banishment (DC 26), cold ice strike (DC 26), heal, sirocco^D^ (DC 26)
 5th-level spells: call lightning storm^D^ (DC 25), cleanse, greater forbid action (DC 25), holy ice (DC 25), righteous might, true seeing
 4th-level spells: air walk, aura of doom (DC 24), blessing of fervor (DC 24), control water^D^, death ward, dismissal (DC 24), divination

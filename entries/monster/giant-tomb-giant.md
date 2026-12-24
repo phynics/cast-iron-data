@@ -178,7 +178,7 @@ execution followed by the offender's transformation into a mindless undead. Such
 often turned into an eternal servant, and are sometimes passed down from generation to generation
 within families.
 
-### Habitat
+### Habitat & Society
 
 Tomb giants prefer enclosed spaces and underground lairs. While tombs and crypts can serve as lairs,
 tomb giants are more commonly found in renovated cave systems near the surface and in scattered

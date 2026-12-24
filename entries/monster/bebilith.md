@@ -70,7 +70,7 @@ Spec Att: dismantle armor, penetrating strike, web (+11 ranged, DC 23, 12 hp)
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 12
-At will: plane shift, bebilith only
+At will: plane shift (bebilith only)
 :::
 
 ### Statistics

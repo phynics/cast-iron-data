@@ -72,7 +72,7 @@ Spec Att: dance of ruin, spores, stunning screech
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 12
-At will: greater teleport, self plus 50 lbs. of objects only, telekinesis (DC 18)
+At will: greater teleport (self plus 50 lbs. of objects only), telekinesis (DC 18)
 Per day: 1/day: heroism, mirror image, summon (level 3, 1 vrock 35%)
 :::
 

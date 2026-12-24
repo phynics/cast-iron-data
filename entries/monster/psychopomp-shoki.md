@@ -76,8 +76,8 @@ title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +12
 Constant: detect chaos, detect evil, detect good, detect law, detect magic
-At will: etherealness, invisibility, self only, mass cure moderate wounds (DC 19, harm undead only), protection from evil, protection from good, searing light
-Per day: 1/day: plane shift, self only
+At will: etherealness, invisibility (self only), mass cure moderate wounds (DC 19, harm undead only), protection from evil, protection from good, searing light
+Per day: 1/day: plane shift (self only)
 :::
 
 ### Statistics

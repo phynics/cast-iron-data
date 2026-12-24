@@ -68,7 +68,7 @@ Caster level: 3
 Concentration: +5
 Constant: comprehend languages
 Per day: 3/day: augury, vanish\
-1/day: detect thoughts (DC 14), divination, greater invisibility, self only
+1/day: detect thoughts (DC 14), divination, greater invisibility (self only)
 :::
 
 ### Statistics

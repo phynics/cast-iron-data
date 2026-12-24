@@ -153,7 +153,7 @@ meat fresh and raw.
 
 **Family:** [Mortic](ref/family/mortic)
 
-### Habitat
+### Habitat & Society
 
 Lifeleecher mortics enjoy an almost celebrity status in orc settlements, both feared and revered for
 their strange ability to shrug off death blows. In a society where might makes right, death-defying

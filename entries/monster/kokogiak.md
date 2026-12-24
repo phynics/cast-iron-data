@@ -162,7 +162,7 @@ vantage points, they observe passers-by; then, calling upon supernatural blindin
 descend upon their prey from above, snatching a target and dragging it to their elevated lairs, or
 burrow underneath and burst up from below, hauling prey into their frigid dens.
 
-### Habitat
+### Habitat & Society
 
 Kokogiaks live in cold arctic regions, though in winter they sometimes wander into the subarctic
 tundra and occasionally even into the colder latitudes of temperate climes. Those venturing so far

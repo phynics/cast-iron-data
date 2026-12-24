@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +22
 At will: cure serious wounds, dream, freedom of movement, hypnotic pattern (DC 19)
-Per day: 3/day: break enchantment, greater dispel magic, plane shift, self and willing targets only, remove curse, remove fear, remove paralysis\
+Per day: 3/day: break enchantment, greater dispel magic, plane shift (self and willing targets only), remove curse, remove fear, remove paralysis\
 1/day: hallow, regenerate
 :::
 

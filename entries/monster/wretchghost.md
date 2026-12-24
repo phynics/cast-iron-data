@@ -188,7 +188,7 @@ unsated desire, only to quickly retreat back into its shelter. An enigmatic comb
 can awaken an inactive wretchghost, including the concentrated presence of living souls, magical
 energies, the use of its drug of choice in close proximity, or other less discernible causes.
 
-### Habitat
+### Habitat & Society
 
 Wretchghosts are most commonly found in small groups - those encountered alone are almost always
 sole survivors of a once-larger gang of wretchghosts. It is rare but not unheard of for a pack of

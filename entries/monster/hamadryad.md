@@ -69,8 +69,8 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +26
 Constant: speak with animals, speak with plants
-At will: entangle (DC 17), hold animal (DC 18), rusting grasp, tree shape, wood shape, 10 lbs. only
-Per day: 5/day: charm monster (DC 20), charm person (DC 17), confusion (DC 19), deep slumber (DC 19), neutralize poison, sending, dryads only, suggestion (DC 19), tree stride\
+At will: entangle (DC 17), hold animal (DC 18), rusting grasp, tree shape, wood shape (10 lbs. only)
+Per day: 5/day: charm monster (DC 20), charm person (DC 17), confusion (DC 19), deep slumber (DC 19), neutralize poison, sending (dryads only), suggestion (DC 19), tree stride\
 1/day: call lightning storm (DC 21), changestaff, greater heroism, heal, liveoak, summon nature's ally VIII
 :::
 

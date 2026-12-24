@@ -75,9 +75,9 @@ Spec Att: water telekinesis
 title = "Spell-Like Abilities"
 Caster level: 9
 Concentration: +14
-Constant: speak with animals, sea creatures only
-At will: control water, create water, purify food and drink, water only, water breathing, up to 9 creatures at a time
-Per day: 3/day: control winds, summon nature's ally V, sea creatures or water elementals only\
+Constant: speak with animals (sea creatures only)
+At will: control water, create water, purify food and drink (water only), water breathing (up to 9 creatures at a time)
+Per day: 3/day: control winds, summon nature's ally V (sea creatures or water elementals only)\
 1/day: control weather
 :::
 

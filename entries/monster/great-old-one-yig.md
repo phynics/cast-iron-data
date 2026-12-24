@@ -77,8 +77,8 @@ Spec Att: constrict (4d10+21), curse of Yig, mythic power (10/day, surge +1d12),
 title = "Spell-Like Abilities"
 Caster level: 27
 Concentration: +37
-Constant: air walk, freedom of movement, speak with animals, reptiles only
-At will: awaken, snakes only, baleful polymorph^M^ (DC 25, into harmless snakes only), commune with nature, dimension door^M^, dream^M^, greater dispel magic, nightmare^M^ (DC 25), transport via plants
+Constant: air walk, freedom of movement, speak with animals (reptiles only)
+At will: awaken (snakes only), baleful polymorph^M^ (DC 25, into harmless snakes only), commune with nature, dimension door^M^, dream^M^, greater dispel magic, nightmare^M^ (DC 25), transport via plants
 Per day: 3/day: demand, quickened feeblemind (DC 25)\
 1/day: control weather^M^, symbol of persuasion (DC 26), true resurrection
 :::
@@ -94,7 +94,7 @@ Ability scores: Str 38, Dex 33, Con 41, Int 30, Wis 33, Cha 30
 Base attack bonus: +31
 Combat maneuver bonus: +46 (+50 sunder)
 Combat maneuver defense: 77 (79 vs. sunder)
-Feats: Bleeding Critical, Combat Reflexes, Critical Focus, Great Fortitude, Greater Sunder, Greater Vital Strike, Improved Critical (bite, claw, tail slap), Improved Initiative, Improved Sunder, Improved Vital Strike, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind, poison), Vital Strike
+Feats: Bleeding Critical, Combat Reflexes, Critical Focus, Great Fortitude, Greater Sunder, Greater Vital Strike, Improved Critical (bite, claw, tail slap), Improved Initiative, Improved Sunder, Improved Vital Strike, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (feeblemind, poison), Vital Strike
 Skills: Acrobatics +42, Climb +56, Handle Animal +41, Heal +42, Intimidate +44, Knowledge (nature, religion) +41, Perception +45, Sense Motive +42, Spellcraft +41, Stealth +41, Survival +45, Swim +56, Use Magic Device +41
 Languages: Aklo, Common, Draconic, Undercommon; _[speak with animals](ref/spell/speak-with-animals)_ (reptiles only), [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [change shape](ref/umr/change-shape) (any serpentine form; [shapechange](ref/spell/shapechange)), devastating, otherworldly insight

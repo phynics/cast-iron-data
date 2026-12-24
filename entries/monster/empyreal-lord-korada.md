@@ -93,7 +93,7 @@ Ability scores: Str 26, Dex 30, Con 33, Int 25, Wis 35, Cha 38
 Base attack bonus: +32
 Combat maneuver bonus: +41 (+43 disarm or grapple, +45 trip)
 Combat maneuver defense: 84 (86 vs. disarm, grapple, or trip)
-Feats: Combat Expertise, Combat Reflexes, Dodge, Greater Trip, Improved Disarm, Improved Grapple, Improved Initiative, Improved Trip, Improved Unarmed Strike^B^, Lunge, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mirror image), Scorpion Style, Snatch Arrows, Spring Attack, Step Up, Stunning Fist^B^, Weapon Finesse
+Feats: Combat Expertise, Combat Reflexes, Dodge, Greater Trip, Improved Disarm, Improved Grapple, Improved Initiative, Improved Trip, Improved Unarmed Strike^B^, Lunge, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (mirror image), Scorpion Style, Snatch Arrows, Spring Attack, Step Up, Stunning Fist^B^, Weapon Finesse
 Skills: Acrobatics +44 (+68 when jumping), Bluff +32, Climb +50, Diplomacy +45, Disguise +32, Escape Artist +26, Fly +8, Heal +27, Knowledge (arcana, geography, history, nature) +23, Knowledge (local) +22, Knowledge (planes, religion) +41, Perception +46, Sense Motive +46, Spellcraft +22, Stealth +40
 Racial Modifiers: +24 Acrobatics when jumping
 Languages: Celestial, Infernal; _speak with animals, truespeech_

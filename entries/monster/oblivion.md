@@ -88,7 +88,7 @@ Ability scores: Str 43, Dex 36, Con 31, Int 7, Wis 28, Cha 21
 Base attack bonus: +19
 Combat maneuver bonus: +43
 Combat maneuver defense: 66
-Feats: Blinding Critical, Combat Reflexes, Critical Focus, Flyby Attack, Great Fortitude, Improved Critical (slam), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (disintegrate), Vital Strike
+Feats: Blinding Critical, Combat Reflexes, Critical Focus, Flyby Attack, Great Fortitude, Improved Critical (slam), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Reflexes, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (disintegrate), Vital Strike
 Skills: Fly +21, Knowledge (planes) +3, Perception +17, Stealth +21
 Racial Modifiers: +16 Stealth
 Languages: Common (can't speak); [telepathy](ref/umr/telepathy) 100 ft.

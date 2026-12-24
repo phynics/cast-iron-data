@@ -71,7 +71,7 @@ Spec Att: telepathic feedback
 title = "Spell-Like Abilities"
 Caster level: 17
 Concentration: +24
-At will: magic jar, other formians only, magic missile
+At will: magic jar (other formians only), magic missile
 Per day: 1/day: invisibility, feeblemind (DC 21)\
 3/day: commune with nature, empowered cone of cold (DC 22), permanent image, quickened magic missile, repulsion (DC 23), teleport
 :::
@@ -83,7 +83,7 @@ Ability scores: Str 6, Dex 5, Con 20, Int 19, Wis 18, Cha 25
 Base attack bonus: +24
 Combat maneuver bonus: +35
 Combat maneuver defense: 42 (50 vs. trip)
-Feats: Alertness, Blind-Fight, Combat Casting, Craft Wondrous Item, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (cone of cold), Great Fortitude, Improved Initiative, Iron Will, Lightning Reflexes, Quicken Spell-Like Ability (magic missile), Spell Penetration, Toughness
+Feats: Alertness, Blind-Fight, Combat Casting, Craft Wondrous Item, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (cone of cold), Great Fortitude, Improved Initiative, Iron Will, Lightning Reflexes, Quicken Spell-Like Ability (magic missile), Spell Penetration, Toughness
 Skills: Diplomacy +31, Intimidate +34, Knowledge (arcana, nature) +28, Knowledge (dungeoneering, engineering, geography, local, planes) +12, Perception +35 (+39 with hive mind), Sense Motive +12, Spellcraft +28
 Languages: Common, Dwarven, Terran, Undercommon; [telepathy](ref/umr/telepathy) 200 ft.
 Special qualities: formian traits, hive frenzy

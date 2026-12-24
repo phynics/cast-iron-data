@@ -75,7 +75,7 @@ Spec Att: constrict (6d6+4 plus 1d6 acid plus grab and poison), mythic power (3/
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +11
-Per day: 3/day: charm monster, vermin only, giant vermin, hold monster, vermin only, dominate monster, vermin only
+Per day: 3/day: charm monster (vermin only), giant vermin, hold monster (vermin only), dominate monster (vermin only)
 :::
 
 ### Statistics

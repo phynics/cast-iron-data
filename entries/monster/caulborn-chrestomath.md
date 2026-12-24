@@ -181,7 +181,7 @@ confronted with dangerous creatures can establish a psychic link through which i
 amounts of information. The recipients of this attack find their brains overloaded by the tidal wave
 of knowledge, rendering them catatonic or violently insane.
 
-### Habitat
+### Habitat & Society
 
 While most chrestomaths have very little personality, any traces of identity being consumed by
 oceans of information, some eventually grow to control the data stored inside them and reestablish

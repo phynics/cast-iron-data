@@ -78,7 +78,7 @@ Caster level: 20
 Concentration: +29
 At will: animate plants, arboreal hammer, control water, control weather, dominate animal (DC 22), dream, etherealness, greater dispel magic, nightmare (DC 24), telekinesis (DC 24), transport via plants, triggered suggestion (DC 23), wind walk
 Per day: 3/day: commune with nature, quickened confusion (DC 23), quickened greater dispel magic, green caress (DC 25)\
-1/day: earthquake, reverse gravity, whirlwind (DC 27), wish, to duplicate druid spells of 7th or lower level only
+1/day: earthquake, reverse gravity, whirlwind (DC 27), wish (to duplicate druid spells of 7th or lower level only)
 :::
 
 ### Statistics
@@ -88,7 +88,7 @@ Ability scores: Str -, Dex 31, Con 36, Int 24, Wis 23, Cha 29
 Base attack bonus: +11
 Combat maneuver bonus: +22
 Combat maneuver defense: 48 (can't be tripped)
-Feats: Combat Casting, Combat Reflexes, Dodge, Flyby Attack, Improved Critical (touch), Improved Initiative, Iron Will, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (confusion, greater dispel magic), Skill Focus (Perception)
+Feats: Combat Casting, Combat Reflexes, Dodge, Flyby Attack, Improved Critical (touch), Improved Initiative, Iron Will, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (confusion, greater dispel magic), Skill Focus (Perception)
 Skills: Bluff +34, Disable Device +32, Fly +41, Knowledge (arcana, planes, religion) +29, Knowledge (geography, nature) +32, Perception +37, Sense Motive +31, Spellcraft +29, Stealth +31, Survival +28
 Languages: Aklo, Sylvan; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: primeval landscape, unsuspected

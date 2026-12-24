@@ -164,7 +164,7 @@ Irradiated dead are carnivorous, greatly preferring fresh meat, but they aren't 
 carrion. Cunning, patient and careful hunters, irradiated dead can prey on a nomad tribe over
 months, ambushing small bands of warriors and feeding upon them one by one.
 
-### Habitat
+### Habitat & Society
 
 Most irradiated dead are natives of the broken Numerian wastes, and they continue haunting these
 regions in their new forms just as they inhabited the wastes in life. They generally search for new

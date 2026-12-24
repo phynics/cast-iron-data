@@ -72,7 +72,7 @@ Spec Att: enraged warrior
 title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +18
-At will: greater teleport, self plus 50 lbs. of objects only, scorching ray
+At will: greater teleport (self plus 50 lbs. of objects only), scorching ray
 Per day: 1/day: summon (level 4, 3 [erinyes](ref/monster/devil-erinyes) 60%)
 :::
 

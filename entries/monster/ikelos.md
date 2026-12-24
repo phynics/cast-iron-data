@@ -166,7 +166,7 @@ diviners can grant themselves and others the ability to see them, and target the
 of spite. Magic that pierces invisibility reveals ikeloses but, as with fatigue, makes the viewer
 more susceptible to ikeloses's malignancies.
 
-### Habitat
+### Habitat & Society
 
 Ikeloses exist wherever sentient creatures dream, especially poor urban areas where hopes die and
 anxieties run high. Though they don't need to sleep, ikeloses become torpid during the day,

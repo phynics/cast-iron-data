@@ -73,7 +73,7 @@ title = "Psychic Magic"
 Caster level: 6
 Concentration: +9
 Power points: 3
-Psychoactive powers: forbid action, 1 PE, DC 14, mending, 0 PE
+Psychoactive powers: forbid action (1 PE, DC 14), mending (0 PE)
 :::
 
 ::: statblock

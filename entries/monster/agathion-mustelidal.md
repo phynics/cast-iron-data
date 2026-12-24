@@ -75,7 +75,7 @@ Concentration: +20
 Constant: speak with animals
 At will: soften earth and stone, thunderstomp
 Per day: 3/day: meld into stone, stone call, stone shape\
-1/day: summon monster V, Large earth elemental only
+1/day: summon monster V (Large earth elemental only)
 :::
 
 ### Statistics
@@ -163,7 +163,7 @@ attempt to finish the job.
 
 **Family:** [Agathion](ref/family/agathion)
 
-### Habitat
+### Habitat & Society
 
 Because of mustelidals' unwillingness to back down from a fight, other types of agathions often use
 them as personal bodyguards, especially when traveling to other planes. Those with crucial missions

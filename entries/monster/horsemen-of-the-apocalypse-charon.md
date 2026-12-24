@@ -95,7 +95,7 @@ Ability scores: Str 40, Dex 27, Con 42, Int 35, Wis 32, Cha 35
 Base attack bonus: +36
 Combat maneuver bonus: +51 (+55 bull rush)
 Combat maneuver defense: 89 (91 vs. bull rush)
-Feats: Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Double Slice, Greater Bull Rush, Greater Two-Weapon Fighting, Improved Bull Rush, Improved Critical (quarterstaff), Improved Initiative, Improved Two-Weapon Fighting, Mounted Combat, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (circle of death, telekinesis), Ride-By Attack, Spirited Charge, Two-Weapon Fighting
+Feats: Blinding Critical, Combat Expertise, Combat Reflexes, Critical Focus, Double Slice, Greater Bull Rush, Greater Two-Weapon Fighting, Improved Bull Rush, Improved Critical (quarterstaff), Improved Initiative, Improved Two-Weapon Fighting, Mounted Combat, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (circle of death, telekinesis), Ride-By Attack, Spirited Charge, Two-Weapon Fighting
 Skills: Acrobatics +44, Bluff +51, Diplomacy +48, Intimidate +48, Knowledge (arcana, engineering, geography, history, religion) +48, Knowledge (planes) +51, Perception +50, Profession (sailor) +50, Ride +47, Sense Motive +50, Spellcraft +51, Stealth +47, Swim +59, Use Magic Device +51
 Languages: Abyssal, Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: craft item, Horseman traits, reach of the Styx, transform mount

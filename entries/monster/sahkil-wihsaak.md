@@ -72,7 +72,7 @@ Spec Att: droning madness, look of fear (30 ft., DC 18), spirit touch
 title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +10
-At will: blur, detect magic, greater teleport, self plus 50 lbs. of objects only, vomit swarm
+At will: blur, detect magic, greater teleport (self plus 50 lbs. of objects only), vomit swarm
 Per day: 1/day: see invisibility, suggestion (DC 15), unholy blight (DC 16)
 :::
 

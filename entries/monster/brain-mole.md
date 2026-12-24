@@ -70,7 +70,7 @@ title = "Psychic Magic"
 Caster level: 2
 Concentration: +2
 Power points: 12
-Psychoactive powers: expeditious retreat, 1 PE, mind thrust I, 1 PE, DC 11, silent image, 1 PE, DC 11
+Psychoactive powers: expeditious retreat (1 PE), mind thrust I (1 PE, DC 11), silent image (1 PE, DC 11)
 :::
 
 ### Statistics

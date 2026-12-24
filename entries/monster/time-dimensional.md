@@ -76,7 +76,7 @@ Spec Att: dilating strike
 title = "Spell-Like Abilities"
 Caster level: 19
 Concentration: +22
-At will: dimension door, greater teleport, self plus 50 lbs. of objects only, haste, memory lapse (DC 14), modify memory (DC 17), plane shift, self only
+At will: dimension door, greater teleport (self plus 50 lbs. of objects only), haste, memory lapse (DC 14), modify memory (DC 17), plane shift (self only)
 Per day: 3/day: disintegrate (DC 19), sands of time (DC 16)\
 1/day: temporal stasis (DC 21), time stop
 :::
@@ -185,7 +185,7 @@ and likely punish - the conjurer. Those who persist in attempting to summon or b
 dimensionals often earn their ire, or else draw the attention of dangerous creatures such as
 [hounds of Tindalos](ref/monster/hound-of-tindalos).
 
-### Habitat
+### Habitat & Society
 
 As time dimensionals exist only at the will of the Dimension of Time, they have no definite society
 and do not congregate in groups outside of the Dimension of Time unless dispatched on a specific

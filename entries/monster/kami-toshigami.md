@@ -71,7 +71,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +27
 Constant: deathwatch, fly, foresight, haste, speak with plants, true seeing
-At will: cure moderate wounds, tree shape, cherry tree only, tree stride, self plus 50 lbs. of objects only
+At will: cure moderate wounds, tree shape (cherry tree only), tree stride (self plus 50 lbs. of objects only)
 Per day: 3/day: greater restoration, slow (DC 20)\
 1/day: finger of death (DC 24), time stop, waves of exhaustion
 :::

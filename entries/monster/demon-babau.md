@@ -75,7 +75,7 @@ Space: 5
 title = "Spell-Like Abilities"
 Caster level: 7
 Constant: see invisibility
-At will: darkness, dispel magic, greater teleport, self plus 50 lbs. of objects only
+At will: darkness, dispel magic, greater teleport (self plus 50 lbs. of objects only)
 Per day: 1/day: summon (level 3, 1 babau at 40%)
 :::
 

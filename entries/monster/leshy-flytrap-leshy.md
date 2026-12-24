@@ -73,7 +73,7 @@ Spec Att: digest, sneak attack +1d6
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +12
-Constant: pass without trace, CL 12th
+Constant: pass without trace (CL 12th)
 :::
 
 ### Statistics

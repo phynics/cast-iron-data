@@ -146,7 +146,7 @@ enormous quantities of raw beef, pork, or wild game.
 
 **Family:** [Mortic](ref/family/mortic)
 
-### Habitat
+### Habitat & Society
 
 Few gurgists can pass for long in mortal society. Their unceasing rot marks them, and their dietary
 needs limit them. Instead, most live in small villages out on the outskirts of civilization, in wild

@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 16
 Concentration: +18
 Constant: fly
-At will: darkness, invisibility, self only, passwall, stone only
+At will: darkness, invisibility (self only), passwall (stone only)
 Per day: 3/day: spike stones (DC 16), stone shape, stone tell\
 1/day: earthquake, repel metal or stone, transmute mud to rock (DC 17), transmute rock to mud (DC 17)
 :::
@@ -142,7 +142,7 @@ supports.
 
 **Family:** [Oni](ref/family/oni)
 
-### Habitat
+### Habitat & Society
 
 Earth yai dream of conquest like many other oni, but how they pursue victory tends to vary from
 individual to individual. While all would agree that victory is only attained when one's foes are

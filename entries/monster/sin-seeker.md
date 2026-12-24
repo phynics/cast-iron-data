@@ -156,7 +156,7 @@ except during mating season, during which time they utter grotesque, mewling cri
 seekers are finicky creatures who require more upkeep than most animals, though their unique skill
 set makes them worth the extra effort.
 
-### Habitat
+### Habitat & Society
 
 Sin seekers are wholly domestic creatures incapable of surviving long in the wild. Like any domestic
 animal, sin seekers are acclimated to humanoid contact, and integrate well into humanoid cultures.

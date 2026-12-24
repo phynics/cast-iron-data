@@ -71,7 +71,7 @@ title = "Psychic Magic"
 Caster level: 12
 Concentration: +15
 Power points: 0
-Psychoactive powers: id insinuation II, 3 PE, DC 16, mind thrust III, 3 PE, DC 16, thought shield II, 3 PE
+Psychoactive powers: id insinuation II (3 PE, DC 16), mind thrust III (3 PE, DC 16), thought shield II (3 PE)
 :::
 
 ### Statistics

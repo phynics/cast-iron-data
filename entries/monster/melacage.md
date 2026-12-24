@@ -156,7 +156,7 @@ the vitality from other creatures. Despite being brought to the ground, melacage
 the speed they had in their incorporeal forms, and they are able to quickly roll after any victims
 who try to escape.
 
-### Habitat
+### Habitat & Society
 
 Melacages are only as common as the events that create them, which means they tend to be fairly
 rare. Melacages can show up anywhere, but they form mostly in urban environments. Due to their

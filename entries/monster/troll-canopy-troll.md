@@ -161,7 +161,7 @@ regenerating morsels.
 
 **Family:** Troll
 
-### Habitat
+### Habitat & Society
 
 Canopy trolls are strictly arboreal, living in the thick branches high above the forest floor. Like
 the similar moss troll, they rarely set foot on solid ground; many canopy trolls exhibit a mild

@@ -76,8 +76,8 @@ title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +17
 Constant: fly
-At will: darkness, invisibility, self only, scorching ray
-Per day: 3/day: charm monster (DC 16), deep slumber (DC 15), fireball (DC 15), fire shield, warm shield only, wall of fire\
+At will: darkness, invisibility (self only), scorching ray
+Per day: 3/day: charm monster (DC 16), deep slumber (DC 15), fireball (DC 15), fire shield (warm shield only), wall of fire\
 1/day: incendiary cloud (DC 20)
 :::
 

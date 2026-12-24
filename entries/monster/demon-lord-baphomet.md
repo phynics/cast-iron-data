@@ -89,7 +89,7 @@ Ability scores: Str 36, Dex 32, Con 38, Int 37, Wis 29, Cha 35
 Base attack bonus: +33
 Combat maneuver bonus: +47 (+51 bull rush)
 Combat maneuver defense: 82 (84 vs. bull rush)
-Feats: Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Greater Bull Rush, Greater Weapon Focus (glaive), Greater Weapon Specialization (glaive), Improved Bull Rush, Improved Critical (glaive), Improved Initiative, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (greater dispel magic), Scribe Scroll, Staggering Critical, Weapon Focus (glaive), Weapon Specialization (glaive)
+Feats: Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Greater Bull Rush, Greater Weapon Focus (glaive), Greater Weapon Specialization (glaive), Improved Bull Rush, Improved Critical (glaive), Improved Initiative, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (greater dispel magic), Scribe Scroll, Staggering Critical, Weapon Focus (glaive), Weapon Specialization (glaive)
 Skills: Acrobatics +44, Bluff +48, Diplomacy +48, Fly +49, Handle Animal +45, Intimidate +45, Knowledge (arcana) +49, Knowledge (dungeoneering) +46, Knowledge (geography) +46, Knowledge (history) +46, Knowledge (nobility) +46, Knowledge (planes) +49, Knowledge (religion) +49, Linguistics +46, Perception +53, Sense Motive +45, Spellcraft +49, Stealth +43, Use Magic Device +45
 Racial Modifiers: +8 Perception
 Languages: all (language mastery); _[speak with animals](ref/spell/speak-with-animals),_ [telepathy](ref/umr/telepathy) 300 ft.

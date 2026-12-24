@@ -160,7 +160,7 @@ Kaichareks are an autogamous species and self-fertilize, laying their eggs in po
 behind by their own attacks or in bloody remnants left by larger predators. When blood is plentiful,
 a single kaicharek can produce dozens of offspring in a few months.
 
-### Habitat
+### Habitat & Society
 
 The parasites of Achaekek can be found anywhere in the Blood Vale, Achaekek's realm in the tunnels
 beneath Pharasma's Boneyard, and their preferred hunting grounds always have plenty of soft soil and

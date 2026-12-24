@@ -74,7 +74,7 @@ title = "Psychic Magic"
 Caster level: 21
 Concentration: +27
 Power points: 16
-Psychoactive powers: dimension door, 4 PE, ghost sound, 0 PE, nightmare, 5 PE, DC 20, true strike, 1 PE
+Psychoactive powers: dimension door (4 PE), ghost sound (0 PE), nightmare (5 PE, DC 20), true strike (1 PE)
 :::
 
 ::: statblock

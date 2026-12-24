@@ -74,7 +74,7 @@ title = "Psychic Magic"
 Caster level: 21
 Concentration: +27
 Power points: 17
-Psychoactive powers: chill metal, 2 PE, DC 17, mage hand, 0 PE, mind thrust I, 1 PE, telekinetic maneuver, 3 PE
+Psychoactive powers: chill metal (2 PE, DC 17), mage hand (0 PE), mind thrust I (1 PE), telekinetic maneuver (3 PE)
 :::
 
 ::: statblock

@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +6
 Constant: detect evil
-At will: aid, animal messenger, dancing lights, greater teleport, self plus 50 lbs. of objects only
+At will: aid, animal messenger, dancing lights, greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: charm animal, true strike
 :::
 

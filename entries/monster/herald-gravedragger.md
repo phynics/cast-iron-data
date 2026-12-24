@@ -78,8 +78,8 @@ Spec Att: bury alive, long arm of the reaper, pull (heavy pick, 5 ft.)
 title = "Spell-Like Abilities"
 Caster level: 17
 Concentration: +21
-At will: dimension door, self only, invisibility, self only
-Per day: 3/day: bestow curse (DC 18), greater invisibility, self only, gust of wind (DC 16), ice storm, slay living (DC 19)\
+At will: dimension door (self only), invisibility (self only)
+Per day: 3/day: bestow curse (DC 18), greater invisibility (self only), gust of wind (DC 16), ice storm, slay living (DC 19)\
 1/day: animate dead, chain lightning (DC 20), telekinesis (DC 19)
 :::
 
@@ -185,7 +185,7 @@ no desire to repeat the experience.
 
 **Family:** [Herald](ref/family/herald)
 
-### Habitat
+### Habitat & Society
 
 Gravedragger spends most of his time in Zyphus' realm in Abaddon, exchanging grisly stories with the
 souls of Zyphus's faithful and other divine servitors. Left unsupervised to perform whatever

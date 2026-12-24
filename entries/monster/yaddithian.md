@@ -76,7 +76,7 @@ Concentration: +13
 4th-level spells: detect scrying, dimension door, scrying (DC 18)
 3rd-level spells: displacement, fly, lightning bolt (DC 17), sleet storm
 2nd-level spells: alter self, blindness/deafness (3, DC 16), mirror image
-1st-level spells: mage armor, magic missile, 2, shield, ventriloquism (DC 15)
+1st-level spells: mage armor, magic missile (2), shield, ventriloquism (DC 15)
 Cantrips: arcane mark, daze (DC 14), detect magic, read magic
 :::
 

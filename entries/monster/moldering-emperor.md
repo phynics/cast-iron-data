@@ -87,7 +87,7 @@ Ability scores: Str 32, Dex 9, Con 28, Int 12, Wis 15, Cha 23
 Base attack bonus: +15
 Combat maneuver bonus: +30 (+34 grapple)
 Combat maneuver defense: 39 (can't be tripped)
-Feats: Cleave, Great Cleave, Great Fortitude, Improved Bull Rush, Improved Critical (tongue), Improved Initiative, Improved Overrun, Iron Will, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (suggestion)
+Feats: Cleave, Great Cleave, Great Fortitude, Improved Bull Rush, Improved Critical (tongue), Improved Initiative, Improved Overrun, Iron Will, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (suggestion)
 Languages: Aklo, Terran, Undercommon; [telepathy](ref/umr/telepathy) 100 ft.
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

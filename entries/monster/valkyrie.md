@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +18
 Constant: deathwatch, tongues
-At will: aid, death ward, gentle repose, plane shift, self and mount only
+At will: aid, death ward, gentle repose, plane shift (self and mount only)
 Per day: 3/day: call lightning storm (DC 21), divine power, geas/quest\
 1/day: breath of life, heal, summon (level 8, 1 sleipnir 100%)
 :::

@@ -83,7 +83,7 @@ title = "Psychic Magic"
 Caster level: 14
 Concentration: +16
 Power points: 15
-Psychoactive powers: explode head, 5 PE, DC 18, greater synaptic pulse, 5 PE, DC 18, lightning bolt, 3 PE, DC 19, mental barrier III, 4 PE, mind probe, 4 PE, DC 16, mind thrust IV, 4 PE, DC 16, synapse overload, 5 PE, DC 17, synaptic scramble, 4 PE, DC 17, thought shield IV, 5 PE
+Psychoactive powers: explode head (5 PE, DC 18), greater synaptic pulse (5 PE, DC 18), lightning bolt (3 PE, DC 19), mental barrier III (4 PE), mind probe (4 PE, DC 16), mind thrust IV (4 PE, DC 16), synapse overload (5 PE, DC 17), synaptic scramble (4 PE, DC 17), thought shield IV (5 PE)
 :::
 
 ### Statistics

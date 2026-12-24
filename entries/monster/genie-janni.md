@@ -70,8 +70,8 @@ Spec Att: change size
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 8
-Per day: 3/day: invisibility, self only, plane shift, willing targets to elemental planes, Astral Plane, or Material Plane only, speak with animals\
-1/day: create food and water, ethereal jaunt, for 1 hour
+Per day: 3/day: invisibility (self only), plane shift (willing targets to elemental planes, Astral Plane, or Material Plane only), speak with animals\
+1/day: create food and water, ethereal jaunt (for 1 hour)
 :::
 
 ### Statistics

@@ -76,7 +76,7 @@ Concentration: +3
 Constant: detect evil, speak with animals
 At will: create water, dancing lights, stabilize
 Per day: 3/day: bless, discern lies, remove disease
-Per week: commune, 6 questions; CL 12th
+Per week: commune (6 questions; CL 12th)
 :::
 
 ### Statistics
@@ -154,7 +154,7 @@ acquainted with bishops' complex ways.
 
 **Family:** [Agathion](ref/family/agathion)
 
-### Habitat
+### Habitat & Society
 
 Bishops typically conduct their diplomatic work alone. However, planar experts believe that on
 Nirvana bishops more commonly work in pairs when dealing with simple matters of diplomacy or while

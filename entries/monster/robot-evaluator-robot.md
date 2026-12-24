@@ -181,7 +181,7 @@ use this information to plan a landing expedition to make direct contact.
 
 **Family:** [Robot](ref/family/robot)
 
-### Habitat
+### Habitat & Society
 
 As robots, evaluators have no society outside of their programming, and their habitat is wherever
 they happen to be deployed. In the Inner Sea region, nearly all evaluator robots encountered to date

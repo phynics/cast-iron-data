@@ -80,7 +80,7 @@ title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +13
 Constant: deathwatch, detect good
-At will: contagion (DC 17), dispel magic, greater teleport, self plus 50 lbs. of objects only
+At will: contagion (DC 17), dispel magic, greater teleport (self plus 50 lbs. of objects only)
 Per day: 1/day: harm (DC 19), summon (level 3, 1 leukodaemon only, 35%)
 :::
 

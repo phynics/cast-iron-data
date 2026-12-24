@@ -179,7 +179,7 @@ eat, and they are known to feed on large wildlife such as bison, deer, or wild h
 they consume larger creatures that pose threats to local civilizations or environments, such as rocs
 or young dragons.
 
-### Habitat
+### Habitat & Society
 
 Unlike their more common cousins, xiuh couatls are seen only during the gravest of times. When not
 actively seeking foul creatures to redeem, they nest in dangerous, remote places where they are

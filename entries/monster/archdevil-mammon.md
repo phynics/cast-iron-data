@@ -89,7 +89,7 @@ Ability scores: Str 38, Dex 35, Con 40, Int 31, Wis 30, Cha 33
 Base attack bonus: +33
 Combat maneuver bonus: +47 (+51 steal)
 Combat maneuver defense: 86 (88 vs. steal)
-Feats: Ability Focus (greater object possession), Combat Expertise, Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Dodge, Greater Steal, Improved Critical (claw, talon), Improved Initiative, Improved Steal, Iron Will, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (possession), Staggering Critical
+Feats: Ability Focus (greater object possession), Combat Expertise, Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Dodge, Greater Steal, Improved Critical (claw, talon), Improved Initiative, Improved Steal, Iron Will, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (possession), Staggering Critical
 Skills: Appraise +46, Bluff +47, Diplomacy +44, Disable Device +45, Intimidate +47, Knowledge (arcana, history, nobility, religion) +43, Knowledge (planes) +46, Linguistics +46, Perception +46, Sense Motive +46, Spellcraft +46, Stealth +48, Use Magic Device +47
 Languages: all (language mastery); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: Argent Prince, Mammon's mark, plunderer

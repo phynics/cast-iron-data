@@ -159,7 +159,7 @@ described below) as proof that the faceless hulks of today are simply the descen
 exceptionally large strain of faceless stalkers. Despite their disagreements, sages recognize that
 faceless hulks and faceless stalkers now form two distinct species.
 
-### Habitat
+### Habitat & Society
 
 Faceless hulks were originally created to sow discord and animosity between giants and other
 surface-dwelling races, to further weaken both during the war with the aboleths. Toward that end,

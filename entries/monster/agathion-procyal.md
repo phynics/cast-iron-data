@@ -70,7 +70,7 @@ Caster level: 10
 Concentration: +13
 Constant: speak with animals
 At will: calm emotions (DC 15), magic aura (DC 14), suggestion (DC 16)
-Per day: 3/day: charm monster (DC 17), dispel magic, dimension door, self plus 50 lbs. of objects only, heroism, invisibility, shadow conjuration (DC 17)\
+Per day: 3/day: charm monster (DC 17), dispel magic, dimension door (self plus 50 lbs. of objects only), heroism, invisibility, shadow conjuration (DC 17)\
 1/day: blood biography (DC 16), dominate person (DC 18), spiritual ally
 :::
 
@@ -169,7 +169,7 @@ have enough.
 
 **Family:** [Agathion](ref/family/agathion)
 
-### Habitat
+### Habitat & Society
 
 Procyals are one of the only types of agathions that build entire cities in
 [Nirvana](ref/rule/nirvana), and they take great pains to ensure that their home settlements are

@@ -77,7 +77,7 @@ Spec Att: smothering
 title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +16
-At will: create water, greater teleport, self plus 50 lbs. of objects only, liquid leap, telekinesis (DC 19)
+At will: create water, greater teleport (self plus 50 lbs. of objects only), liquid leap, telekinesis (DC 19)
 Per day: 3/day: gaseous form, control water, poison (DC 18), stinking cloud (DC 17)\
 1/day: acid fog, summon (level 4, 1 omox 30% or 1d4 babaus 60%)
 :::

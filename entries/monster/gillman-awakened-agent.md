@@ -71,7 +71,7 @@ Spec Att: long limbs (+10 ft.)
 title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +17
-Per day: 8/day: acidic ray, 1d6+6 acid
+Per day: 8/day: acidic ray (1d6+6 acid)
 :::
 
 ::: statblock

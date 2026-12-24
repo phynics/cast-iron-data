@@ -77,7 +77,7 @@ Per day: 1/day: blur, dominate person (DC 20), major image (DC 18), mass suggest
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +16
-Per day: 9/day: battle rage, +5, touch of evil, 5 rounds
+Per day: 9/day: battle rage (+5), touch of evil (5 rounds)
 :::
 
 ::: statblock
@@ -88,7 +88,7 @@ Concentration: +16
 4th-level spells: cure critical wounds, divine power, freedom of movement, spit venom (DC 20), unholy blight^D^ (DC 20)
 3rd-level spells: cure serious wounds, dispel magic, invisibility purge, magic circle against good^D^, protection from energy
 2nd-level spells: bear's endurance, calm emotions (DC 18), darkness, dread bolt (DC 18), hold person (2, DC 18), spiritual weapon^D^
-1st-level spells: bane (DC 17), forbid action (DC 17), murderous command (2, DC 17), protection from good^D^, shield of faith, 2
+1st-level spells: bane (DC 17), forbid action (DC 17), murderous command (2, DC 17), protection from good^D^, shield of faith (2)
 Cantrips: bleed (DC 16), detect magic, resistance, stabilize
 Domains: Evil, [War](ref/domain/war)
 :::

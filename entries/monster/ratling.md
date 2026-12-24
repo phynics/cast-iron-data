@@ -74,10 +74,10 @@ Space: 2-1/2
 title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +7
-Constant: detect magic, read magic, speak with animals, rodents only, spider climb, tongues
-Per day: 3/day: cause fear (DC 12), dimension door, invisibility, self only\
-1/day: summon swarm, rat swarm only
-Per week: commune, only when serving as a familiar; 6 questions; CL 12th
+Constant: detect magic, read magic, speak with animals (rodents only), spider climb, tongues
+Per day: 3/day: cause fear (DC 12), dimension door, invisibility (self only)\
+1/day: summon swarm (rat swarm only)
+Per week: commune (only when serving as a familiar; 6 questions; CL 12th)
 :::
 
 ### Statistics

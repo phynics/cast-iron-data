@@ -145,7 +145,7 @@ postponing future encounters with new drocha swarms. This theory is telling, for
 were indeed destroyed, there would be fewer and fewer of them every year. However, encounters with
 these deadly swarms have shown no hint of letting up.
 
-### Habitat
+### Habitat & Society
 
 Drocha swarms typically stay in the area in which they died, repeatedly going over the same
 territory in an ostensible attempt to understand why the villages and cities in which they lived are

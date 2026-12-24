@@ -138,7 +138,7 @@ snow and reawaken in moments to pounce upon unsuspecting prey, while females of 
 ghostback marax possess a resin-producing gland that grants them an ability similar to the web
 special ability.
 
-### Habitat
+### Habitat & Society
 
 Maraxes are found all across Castrovel, but exist primarily in its primeval forests and vast
 savannas. Dozens of subspecies fill the planet's various ecological niches, and maraxes range from

@@ -74,7 +74,7 @@ Concentration: +11
 Constant: pass without trace
 At will: ray of frost
 Per day: 3/day: fog cloud, sleet storm\
-1/day: ice storm, wind walk, self only
+1/day: ice storm, wind walk (self only)
 :::
 
 ### Statistics

@@ -78,7 +78,7 @@ title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +18
 Constant: detect good, fly, true seeing
-At will: greater teleport, self plus 50 lbs. of objects only, invisibility, telekinesis (DC 18)
+At will: greater teleport (self plus 50 lbs. of objects only), invisibility, telekinesis (DC 18)
 Per day: 3/day: clairaudience/clairvoyance, mass inflict serious wounds (DC 20), prying eyes\
 1/day: blasphemy (DC 20), summon (level 5, 1 shemhazian 30% or 1d4 vrocks 60%)
 :::

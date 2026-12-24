@@ -166,7 +166,7 @@ As the creations of ancient beings, kasthezvis cannot procreate. They frequently
 small cabals and rarely feud with one another. Learning the process to create more kasthezvis may be
 their greatest desire, beyond harnessing the primordial power they contain.
 
-### Habitat
+### Habitat & Society
 
 Kasthezvis have complete contempt for all living things and show only the barest respect for those
 more powerful than themselves. Yet theirs is a patient, meticulous evil. Kasthezvis are extremely

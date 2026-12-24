@@ -84,7 +84,7 @@ Ability scores: Str 20, Dex 7, Con -, Int 13, Wis 16, Cha 17
 Base attack bonus: +10
 Combat maneuver bonus: +17
 Combat maneuver defense: 25 (can't be tripped)
-Feats: Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (sound burst), Hover, Improved Critical (slam), Skill Focus (Intimidate), Skill Focus (Perception)
+Feats: [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (sound burst), Hover, Improved Critical (slam), Skill Focus (Intimidate), Skill Focus (Perception)
 Skills: Fly +2, Intimidate +12, Knowledge (history) +10, Knowledge (religion) +10, Perception +19, Sense Motive +8, Spellcraft +6
 Racial Modifiers: +4 Knowledge (history), +4 Knowledge (religion)
 Languages: Common, Giant
@@ -164,7 +164,7 @@ use these abilities to intrude on the sleeping minds of leaders to influence the
 settlements. In situations where approval or rejection is necessary, the effigy uses its stone shape
 spell-like ability to alter its facial expression to an appropriate emotion.
 
-### Habitat
+### Habitat & Society
 
 Transferring from a body of flesh to a monument of stone is a trauma that takes a spirit some time
 to recover from. It takes a living effigy a full week to learn its various abilities, and even after

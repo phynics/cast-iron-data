@@ -92,7 +92,7 @@ Ability scores: Str 36, Dex 30, Con 41, Int 35, Wis 32, Cha 35
 Base attack bonus: +35
 Combat maneuver bonus: +49
 Combat maneuver defense: 90 (can't be tripped)
-Feats: Critical Focus, Dazzling Display, Dodge, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (cone of cold), Flyby Attack, Improved Critical (longsword), Improved Initiative, Improved Iron Will, Iron Will, Lightning Stance, Mobility, Power Attack, Quicken Spell-Like Ability (freezing sphere), Shatter Defenses, Sickening Critical, Skill Focus (Bluff), Weapon Focus (longsword), Wind Stance
+Feats: Critical Focus, Dazzling Display, Dodge, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (cone of cold), Flyby Attack, Improved Critical (longsword), Improved Initiative, Improved Iron Will, Iron Will, Lightning Stance, Mobility, Power Attack, Quicken Spell-Like Ability (freezing sphere), Shatter Defenses, Sickening Critical, Skill Focus (Bluff), Weapon Focus (longsword), Wind Stance
 Skills: Acrobatics +48, Bluff +56, Diplomacy +50, Disguise +50, Fly +54, Intimidate +50, Knowledge (arcana, history, local, nobility, religion) +47, Knowledge (planes) +50, Linguistics +50, Perception +49, Sense Motive +49, Spellcraft +47, Stealth +44, Use Magic Device +47
 Languages: all (language mastery); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: lord of the flies, swarm master

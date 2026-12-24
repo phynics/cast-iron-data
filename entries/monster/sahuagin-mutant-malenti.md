@@ -68,7 +68,7 @@ Spec Att: blood frenzy
 title = "Spell-Like Abilities"
 Caster level: 5
 Concentration: +6
-Per day: 3/day: command, only works on creatures with the aquatic subtype; DC 13
+Per day: 3/day: command (only works on creatures with the aquatic subtype; DC 13)
 :::
 
 ### Statistics

@@ -68,7 +68,7 @@ title = "Psychic Magic"
 Caster level: 6
 Concentration: +8
 Power points: 5
-Psychoactive powers: babble, 2 PE, DC 14, id insinuation I, 2 PE, DC 14, mental block, 1 PE, DC 13, mind thrust I, 1 PE, DC 13, telekinetic projectile, 1 PE
+Psychoactive powers: babble (2 PE, DC 14), id insinuation I (2 PE, DC 14), mental block (1 PE, DC 13), mind thrust I (1 PE, DC 13), telekinetic projectile (1 PE)
 :::
 
 ### Statistics
@@ -148,7 +148,7 @@ it seeks or grows bored with the arrangement. The unfortunate master returns to 
 only to fall into the traps that once kept his secrets safe. The drexin then either kills or
 disables its former employer before stealing anything valuable and retreating to the sewers.
 
-### Habitat
+### Habitat & Society
 
 Among gremlinkind, drexins are feared for their mastery of mental magic. Different varieties of
 gremlins grudgingly cooperate with drexins to terrorize other creatures, but regard the psychic

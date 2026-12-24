@@ -121,7 +121,7 @@ for a rust-risen ally. Far from mindless, rust-risen possess limited memories of
 undeath, though these recollections are more like misshapen shadows flickering on the walls of their
 minds, and are often distorted and highly inaccurate.
 
-### Habitat
+### Habitat & Society
 
 Rust-risen possess the unnatural hunger for the living shared by other undead, but they also
 maintain a strange obsession with technological artifacts. It's not uncommon when breaching a

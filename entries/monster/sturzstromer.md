@@ -152,7 +152,7 @@ creature lives. A sturzstromer that has lost stones (often due to damage) can re
 stones from its environment, infusing them with the same elemental spirit that animates the
 sturzstromer.
 
-### Habitat
+### Habitat & Society
 
 Sturzstromers dwell in only the largest caverns of the Elemental Plane of Earth. Here they can spend
 decades, even centuries, raising mountains of earth and stone, only to bring them crashing to the

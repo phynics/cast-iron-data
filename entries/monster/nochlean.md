@@ -67,7 +67,7 @@ title = "Spell-Like Abilities"
 Caster level: 5
 Concentration: +7
 At will: mage hand, open/close
-Per day: 3/day: sleep (DC 13), spider climb, self only, ventriloquism (DC 13)\
+Per day: 3/day: sleep (DC 13), spider climb (self only), ventriloquism (DC 13)\
 1/day: dimension door
 :::
 
@@ -167,7 +167,7 @@ hunting areas. Most nochleans die at the hands of angry parents or forest guardi
 old age, but a nochlean surviving more than 500 years finds its black claws slowly whitening: the
 only indication of its advanced age.
 
-### Habitat
+### Habitat & Society
 
 Nochleans can be found in any lush forest with plenty of undergrowth, particularly where humanoid
 settlements are near. Several nochleans live around the gnome community of Whistledown, although the

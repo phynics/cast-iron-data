@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +15
 Constant: detect good, detect magic, see invisibility
-At will: cause fear (DC 15), deeper darkness, greater teleport, self plus 50 lbs. of objects only
+At will: cause fear (DC 15), deeper darkness, greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: blight (DC 19), diminish plants, quickened magic missile\
 1/day: horrid wilting (DC 22), waves of fatigue
 :::
@@ -87,7 +87,7 @@ Ability scores: Str 22, Dex 22, Con 21, Int 21, Wis 17, Cha 18
 Base attack bonus: +14
 Combat maneuver bonus: +21
 Combat maneuver defense: 37
-Feats: Blind-Fight, Combat Reflexes, Great Fortitude, Improved Critical (bite), Iron Will, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (magic missile), Weapon Focus (bite)
+Feats: Blind-Fight, Combat Reflexes, Great Fortitude, Improved Critical (bite), Iron Will, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (magic missile), Weapon Focus (bite)
 Skills: Bluff +21, Fly +17, Heal +11, Intimidate +21, Knowledge (planes) +22, Knowledge (religion) +22, Perception +20, Sense Motive +20, Spellcraft +22, Stealth +19, Survival +20, Use Magic Device +14
 Languages: Abyssal, Draconic, Infernal; [telepathy](ref/umr/telepathy) 100 ft.
 :::

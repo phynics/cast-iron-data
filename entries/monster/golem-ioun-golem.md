@@ -161,7 +161,7 @@ ioun stone, even for a moment, extends the active cycle of an ioun golem into mi
 siphoning the innate power of a socketed ioun stone, the golem can unleash the stored energy as a
 blast of magical force.
 
-### Habitat
+### Habitat & Society
 
 The cataclysm that consumed Azlant also destroyed most of the Empire's ioun golems. Those that
 survived are now scattered across the shattered continent, either long inactive without access to

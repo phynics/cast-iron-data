@@ -186,7 +186,7 @@ Herecites never take levels in cleric, for the ritual of their creation results 
 awareness and an inability to profess such powerful faith in a deity ever again. Those who do train
 after their creation typically become sorcerers or witches.
 
-### Habitat
+### Habitat & Society
 
 Herecites, once created, typically remain as guardians by the temple responsible for their forced
 conversion. In some cases, a lone herecite may wander from the site of its creation, especially if

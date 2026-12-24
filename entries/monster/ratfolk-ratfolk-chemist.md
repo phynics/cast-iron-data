@@ -74,7 +74,7 @@ title = "Spellcasting"
 Caster level: 8
 3rd-level spells: cure serious wounds, fly, heroism
 2nd-level spells: barkskin, bull's strength, invisibility, resist energy, see invisibility
-1st-level spells: comprehend languages, crafter's fortune, negate aroma, DC 15, reduce person, DC 15, shield
+1st-level spells: comprehend languages, crafter's fortune, negate aroma (DC 15), reduce person (DC 15), shield
 :::
 
 ### Tactics

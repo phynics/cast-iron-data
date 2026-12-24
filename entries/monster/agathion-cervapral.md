@@ -74,7 +74,7 @@ Caster level: 6
 Concentration: +8
 Constant: freedom of movement, speak with animals
 At will: animal trance (DC 13), liberating command, message, remove paralysis
-Per day: 3/day: knock, protection from evil, summon nature's ally III, 1 aurochs or 1d3 stags only\
+Per day: 3/day: knock, protection from evil, summon nature's ally III (1 aurochs or 1d3 stags only)\
 1/day: break enchantment, seeming
 :::
 

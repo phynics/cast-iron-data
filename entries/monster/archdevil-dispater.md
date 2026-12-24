@@ -93,7 +93,7 @@ Ability scores: Str 34, Dex 29, Con 38, Int 33, Wis 30, Cha 33
 Base attack bonus: +33
 Combat maneuver bonus: +46
 Combat maneuver defense: 82
-Feats: Combat Expertise, Combat Reflexes, Critical Focus, Dazzling Display, Dodge, Greater Feint, Improved Critical (heavy mace), Improved Feint, Improved Initiative, Improved Iron Will, Iron Will, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (blade barrier), Shatter Defenses, Staggering Critical, Weapon Focus (heavy mace)
+Feats: Combat Expertise, Combat Reflexes, Critical Focus, Dazzling Display, Dodge, Greater Feint, Improved Critical (heavy mace), Improved Feint, Improved Initiative, Improved Iron Will, Iron Will, Mobility, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (blade barrier), Shatter Defenses, Staggering Critical, Weapon Focus (heavy mace)
 Skills: Acrobatics +42, Bluff +47, Diplomacy +47, Fly +60, Intimidate +47, Knowledge (arcana, engineering, history, nobility, religion) +44, Knowledge (planes) +47, Linguistics +44, Perception +46, Sense Motive +46, Spellcraft +44, Stealth +41, Use Magic Device +44
 Languages: all (language mastery); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [change shape](ref/umr/change-shape) (any humanoid; [alter self](ref/spell/alter-self)), lord of iron, voice of command

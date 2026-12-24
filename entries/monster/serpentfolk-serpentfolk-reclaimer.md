@@ -70,7 +70,7 @@ title = "Psychic Magic"
 Caster level: 9
 Concentration: +14
 Power points: 12
-Psychoactive powers: anticipate thoughts, 2 PE, DC 17, call spirit, 5 PE, DC 20, command, 1 PE, DC 16, disguise self, 1 PE, DC 16, hypnotism, 1 PE, DC 16, instigate psychic duel, 2 PE, DC 17, suggestion, 2 PE, DC 17, synesthesia, 3 PE, DC 18
+Psychoactive powers: anticipate thoughts (2 PE, DC 17), call spirit (5 PE, DC 20), command (1 PE, DC 16), disguise self (1 PE, DC 16), hypnotism (1 PE, DC 16), instigate psychic duel (2 PE, DC 17), suggestion (2 PE, DC 17), synesthesia (3 PE, DC 18)
 :::
 
 ### Statistics

@@ -84,7 +84,7 @@ Ability scores: Str 6, Dex 17, Con -, Int 10, Wis 15, Cha 18
 Base attack bonus: +7
 Combat maneuver bonus: +14
 Combat maneuver defense: 17
-Feats: Dodge, Improved Initiative, Lightning Reflexes, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (fireball), Toughness, Weapon Finesse
+Feats: Dodge, Improved Initiative, Lightning Reflexes, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (fireball), Toughness, Weapon Finesse
 Skills: Escape Artist +18, Intimidate +19, Perception +17, Sense Motive +17
 Languages: Common
 Special qualities: binary state

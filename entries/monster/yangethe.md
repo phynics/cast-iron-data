@@ -77,7 +77,7 @@ Caster level: 10
 Concentration: +13
 Constant: air walk
 At will: darkness, telekinesis (DC 18), tree shape
-Per year: interplanetary teleport, self plus 50 lbs. of objects only
+Per year: interplanetary teleport (self plus 50 lbs. of objects only)
 :::
 
 ::: statblock
@@ -85,7 +85,7 @@ title = "Psychic Magic"
 Caster level: 10
 Concentration: +13
 Power points: 20
-Psychoactive powers: control summoned creature, 4 PE, DC 17, demand, 8 PE, DC 21, fear, 4 PE, DC 17, quickened true strike, 1 PE
+Psychoactive powers: control summoned creature (4 PE, DC 17), demand (8 PE, DC 21), fear (4 PE, DC 17), quickened true strike (1 PE)
 :::
 
 ### Statistics
@@ -95,7 +95,7 @@ Ability scores: Str 24, Dex 18, Con 22, Int 17, Wis 21, Cha 17
 Base attack bonus: +8
 Combat maneuver bonus: +16 (+20 grapple)
 Combat maneuver defense: 30 (can't be tripped)
-Feats: Combat Casting, Combat Expertise, Lightning Reflexes, Multiattack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (true strike), Weapon Focus (tentacles)
+Feats: Combat Casting, Combat Expertise, Lightning Reflexes, Multiattack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (true strike), Weapon Focus (tentacles)
 Skills: Knowledge (arcana, geography) +14, Knowledge (engineering) +17, Perception +19, Sense Motive +16, Spellcraft +17, Use Magic Device +14
 Languages: Aklo; [telepathy](ref/umr/telepathy) 60 ft.
 Special qualities: [no breath](ref/umr/no-breath)

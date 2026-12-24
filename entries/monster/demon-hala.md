@@ -159,7 +159,7 @@ immediately. This includes a particular appetite for children and other Small hu
 
 **Family:** [Demon](ref/family/demon)
 
-### Habitat
+### Habitat & Society
 
 Halas can be seen throughout the Abyss, roaming the skies in servitude to Pazuzu as his dedicated
 scout force. Their heaviest concentration, however, exists in High M-Vania, as all hala demons are

@@ -74,7 +74,7 @@ Concentration: +13
 Constant: greater magic fang
 At will: deep slumber (DC 16), prestidigitation
 Per day: 3/day: nightmare (DC 18), putrefy food and drink\
-1/day: greater invisibility, self only
+1/day: greater invisibility (self only)
 :::
 
 ### Statistics

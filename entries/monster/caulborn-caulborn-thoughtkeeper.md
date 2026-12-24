@@ -73,7 +73,7 @@ Caster level: 9
 Concentration: +15
 Constant: detect magic, detect thoughts (DC 18), read magic
 Per day: 3/day: charm monster (DC 19), daze monster (DC 17), hold monster (DC 20), hypnotic pattern (DC 18), vampiric touch
-Per week: plane shift, willing targets only
+Per week: plane shift (willing targets only)
 :::
 
 ::: statblock
@@ -81,7 +81,7 @@ title = "Psychic Magic"
 Caster level: 9
 Concentration: +15
 Power points: 10
-Psychoactive powers: burst of insight, 1 PE, emotive block, 3 PE, DC 19, greater oneiric horror, 4 PE, DC 20, mind thrust III, 3 PE, DC 19, mindscape door, 3 PE, DC 19, mindwipe, 4 PE, DC 20, telekinetic maneuver, 3 PE
+Psychoactive powers: burst of insight (1 PE), emotive block (3 PE, DC 19), greater oneiric horror (4 PE, DC 20), mind thrust III (3 PE, DC 19), mindscape door (3 PE, DC 19), mindwipe (4 PE, DC 20), telekinetic maneuver (3 PE)
 :::
 
 ### Statistics

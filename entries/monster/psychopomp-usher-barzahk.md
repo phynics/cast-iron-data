@@ -86,7 +86,7 @@ Ability scores: Str 30, Dex 31, Con 40, Int 31, Wis 32, Cha 33
 Base attack bonus: +33
 Combat maneuver bonus: +43 (+47 disarm)
 Combat maneuver defense: 69 (71 vs. disarm)
-Feats: Combat Expertise, Combat Reflexes, Dodge, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (circle of death), Empower Spell-Like Ability (undeath to death), Greater Disarm, Improved Disarm, Improved Iron Will, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Mobility, Quicken Spell-Like Ability (maze), Spring Attack, Stand Still, Wind Stance, Sidestep
+Feats: Combat Expertise, Combat Reflexes, Dodge, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (circle of death), Empower Spell-Like Ability (undeath to death), Greater Disarm, Improved Disarm, Improved Iron Will, Improved Lightning Reflexes, Iron Will, Lightning Reflexes, Mobility, Quicken Spell-Like Ability (maze), Spring Attack, Stand Still, Wind Stance, Sidestep
 Skills: Craft (mapmaking) +46, Diplomacy +47, Fly +54, Knowledge (arcana) +46, Knowledge (dungeoneering) +46, Knowledge (geography) +46, Knowledge (history) +43, Knowledge (local) +43, Knowledge (planes) +46, Linguistics +43, Perception +47, Sense Motive +57, Spellcraft +43, Stealth +46, Survival +44, Use Magic Device +44
 Languages: all; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [change shape](ref/umr/change-shape) (humanoid or bird; [polymorph](ref/spell/polymorph)), entreating entrance, spirit touch

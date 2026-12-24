@@ -78,7 +78,7 @@ Spec Att: blight mastery, wild shape 6/day
 title = "Spell-Like Abilities"
 Caster level: 14
 Concentration: +21
-Per day: 10/day: acid dart, 1d6+7 acid
+Per day: 10/day: acid dart (1d6+7 acid)
 :::
 
 ::: statblock
@@ -87,7 +87,7 @@ Caster level: 14
 Concentration: +21
 7th-level spells: quickened contagion (DC 20), transmute rock to mud, wall of stone^D^
 4th-level spells: blight (DC 21), dispel magic, freedom of movement, extended greater magic fang, call lightning (DC 20), contagion (DC 20), meld into stone, poison (DC 20), extended spider climb, soften earth and stone^D^, tree shape
-1st-level spells: entangle (2, DC 18), faerie fire, magic stone^D^, obscuring mist, produce flame, 2
+1st-level spells: entangle (2, DC 18), faerie fire, magic stone^D^, obscuring mist, produce flame (2)
 Cantrips: detect magic, flare (DC 17), guidance, light
 Domain: [Earth](ref/domain/earth)
 :::

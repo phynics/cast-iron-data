@@ -159,7 +159,7 @@ by moral concerns such as honor, fear, or mercy. Indarugants are capable of comm
 matter how taboo, so long as it furthers the interests of the tribe and its people. They treat their
 foes with such brutality that even the most wicked of giants cringe at the sight.
 
-### Habitat
+### Habitat & Society
 
 Indarugants reside high in the mountains of Varisia, in places where the snow never melts. They hide
 themselves away in glacial caves, deep foreboding crevasses, and other secluded chasms where only

@@ -129,7 +129,7 @@ While similar in shape to the psychopomps who serve Pharasma and ferry souls to 
 planes, reapers care little for mortal souls, reveling in the moment of death and dissolution of the
 impermanent, regardless of the elaborate bureaucracy that oversees the doomed.
 
-### Habitat
+### Habitat & Society
 
 While grim reapers stalk the planes, spreading death and despair for their own sakes, they are not
 alone in their endeavors. Among their many powers, grim reapers can summon lesser versions of

@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +15
 Constant: freedom of movement
-At will: repel vermin (DC 16), vomit swarm, must wait 1d4 rounds before using this ability again
+At will: repel vermin (DC 16), vomit swarm (must wait 1d4 rounds before using this ability again)
 Per day: 3/day: entangle (DC 13)\
 1/day: creeping doom (DC 19), insect plague
 :::

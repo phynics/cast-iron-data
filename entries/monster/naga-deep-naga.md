@@ -153,7 +153,7 @@ anywhere from one to three large eggs every few years.
 
 **Family:** Naga
 
-### Habitat
+### Habitat & Society
 
 Deep nagas can be found throughout the Darklands, from the deepest Vaults of Orv to the uppermost
 reaches of Nar-Voth. Wherever magical energy runs strongest along ancient ley lines, deep nagas make

@@ -150,7 +150,7 @@ Beyond this, Ib shades are content to remain hidden in the shallow waters of the
 which they once dwelt, coexisting in relative peace with animals but taking great and violent
 offense against intelligent intruders into their domains.
 
-### Habitat
+### Habitat & Society
 
 If the Ib shades had a name for their race back in the days they lived, such a word has long been
 lost to the gulfs of time. Today, when scholars speak of these creatures, they refer to them as the

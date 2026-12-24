@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +11
 Constant: see invisibility
-At will: darkness, greater teleport, self plus 50 lbs. of objects only
+At will: darkness, greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: hold person (DC 16), vampiric touch\
 1/day: summon (level 3, 1 yaenit 40%)
 :::

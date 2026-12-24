@@ -157,7 +157,7 @@ valuables or trinkets from the body but otherwise leaves it to drift away on the
 litanu does not value this plunder for its own sake, but it collects items, such as shiny necklaces
 or colorful baubles, that might be useful in luring away future victims.
 
-### Habitat
+### Habitat & Society
 
 Litanus live underwater and prefer the seclusion of dark ocean waters. Unaffected by cold or water
 pressure, they can be found in deep ocean trenches. From there, they range into brighter, shallower

@@ -69,7 +69,7 @@ Caster level: 12
 Constant: comprehend languages, detect magic, read magic, see invisibility
 Per day: 3/day: clairaudience/clairvoyance\
 1/day: dispel magic, locate object, remove curse, legend lore
-Per week: \^any one of the following:, symbol of fear (DC 20), symbol of pain (DC 19), symbol of persuasion (DC 20), symbol of sleep (DC 19), symbol of stunning (DC 21), $; all symbols last for 1 week maximum
+Per week: any one of the following: symbol of fear (DC 20), symbol of pain (DC 19), symbol of persuasion (DC 20), symbol of sleep (DC 19), symbol of stunning (DC 21); all symbols last for 1 week maximum
 :::
 
 ### Statistics

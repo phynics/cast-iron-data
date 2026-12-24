@@ -70,7 +70,7 @@ title = "Psychic Magic"
 Caster level: 2
 Concentration: +4
 Power points: 15
-Psychoactive powers: deja vu, 1 PE, ghost sound, 0 PE, disguise self, 1 PE, mage hand, 0 PE, mindlink, 1 PE, DC 13, open/close, 0 PE, teleport, self only, 5 PE
+Psychoactive powers: deja vu (1 PE), ghost sound (0 PE), disguise self (1 PE), mage hand (0 PE), mindlink (1 PE, DC 13), open/close (0 PE), teleport (self only, 5 PE)
 :::
 
 ### Statistics

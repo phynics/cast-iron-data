@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +24
 Constant: see invisibility
-At will: enter image, greater teleport, self plus 50 lbs. of objects only, meld into stone, possess object, ventriloquism (DC 17)
+At will: enter image, greater teleport (self plus 50 lbs. of objects only), meld into stone, possess object, ventriloquism (DC 17)
 Per day: 3/day: charm monster (DC 20), quickened dominate person (DC 21), stone shape, vengeful outrage (DC 22)\
 1/day: mass suggestion (DC 22), statue, summon (level 7, 1 shachath or 1d3 succubi 50%), symbol of persuasion (DC 22)
 :::
@@ -85,7 +85,7 @@ Ability scores: Str 22, Dex 19, Con 24, Int 23, Wis 16, Cha 23
 Base attack bonus: +18
 Combat maneuver bonus: +24
 Combat maneuver defense: 38
-Feats: Alertness, Combat Casting, Deceitful, Greater Vital Strike, Improved Initiative, Improved Vital Strike, Persuasive, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (dominate person), Vital Strike
+Feats: Alertness, Combat Casting, Deceitful, Greater Vital Strike, Improved Initiative, Improved Vital Strike, Persuasive, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (dominate person), Vital Strike
 Skills: Bluff +31, Craft (sculpture, stonemasonry) +18, Diplomacy +31, Disguise +31, Intimidate +31, Knowledge (engineering, history, local, nobility, religion) +15, Perception +36, Perform (oratory) +15, Sense Motive +28, Spellcraft +16, Stealth +25, Use Magic Device +14
 Racial Modifiers: +8 Perception
 Languages: Abyssal (can't speak), Celestial (can't speak), Draconic (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
@@ -174,7 +174,7 @@ might understand. Their communication is purely telepathic, from a subtle whispe
 scream, echoing down the corridors of the minds of those to whom they "speak" and pushing them,
 whether gently or urgently, toward acts of sabotage, sedition, and sin of every kind.
 
-### Habitat
+### Habitat & Society
 
 Corruption demons are often solitary creatures who work independently on their schemes, though they
 sometimes summon lesser demons of like talents to further their pernicious agendas of subversion.

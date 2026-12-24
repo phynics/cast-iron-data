@@ -76,7 +76,7 @@ Per day: 1/day: fog cloud, jump, summon swarm
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +15
-Per day: 8/day: icicle, 1d6+5 cold, touch of evil, 5 rounds
+Per day: 8/day: icicle (1d6+5 cold), touch of evil (5 rounds)
 :::
 
 ::: statblock

@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +12
 Constant: see invisibility
-At will: detect thoughts (DC 16), greater teleport, self plus 50 lbs. of objects only
+At will: detect thoughts (DC 16), greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: protection from good\
 1/day: greater magic fang, summon (level 3, 1 [bearded devil](ref/monster/devil-bearded-devil-barbazu) 50%)
 :::

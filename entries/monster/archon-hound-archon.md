@@ -71,7 +71,7 @@ Melee: bite +8 (1d8+3), slam +8 (1d4+1) or mwk greatsword +9/+4 (2d6+3), bite +3
 title = "Spell-Like Abilities"
 Caster level: 6
 Constant: detect evil, magic circle against evil
-At will: aid, continual flame, greater teleport, self plus 50 lbs. of objects only, message
+At will: aid, continual flame, greater teleport (self plus 50 lbs. of objects only), message
 :::
 
 ### Statistics

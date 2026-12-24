@@ -82,10 +82,10 @@ Per day: 1/day: daze (DC 12), sound burst (DC 14)
 ::: statblock
 title = "Spellcasting"
 Caster level: 11
-4th-level spells: discern lies, DC 18, stoneskin, universal formula
+4th-level spells: discern lies (DC 18), stoneskin, universal formula
 3rd-level spells: draconic reservoir, fly, gaseous form, haste, remove blindness/deafness
-2nd-level spells: blur, cure moderate wounds, detect thoughts, DC 16, eagle's splendor, vomit swarm
-1st-level spells: cure light wounds, disguise self, enlarge person, DC 15, expeditious retreat, shield, true strike
+2nd-level spells: blur, cure moderate wounds, detect thoughts (DC 16), eagle's splendor, vomit swarm
+1st-level spells: cure light wounds, disguise self, enlarge person (DC 15), expeditious retreat, shield, true strike
 :::
 
 ### Statistics

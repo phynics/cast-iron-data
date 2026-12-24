@@ -172,7 +172,7 @@ obtain the substance of their alluring reflections. Reflections are always drama
 benevolent heroics or nightmarish tortures, for example - which bolsters a theory that warpglass
 oozes somehow show glimpses of the infinite variations a victim's life might have taken.
 
-### Habitat
+### Habitat & Society
 
 Though warpglass oozes thrive in nearly any environment, they frequently drift toward rural, stony
 areas where standing water is common. They are not unheard of in urban areas, but they rarely

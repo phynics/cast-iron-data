@@ -101,23 +101,23 @@ become chieftains of their people.
 > N Large animal\
 > **Init** +2; **Senses** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent);
 > Perception +12
-
-### Defense
-
+>
+> ### Defense
+>
 > **AC** 20, touch 11, flat-footed 18 (+2 Dex, +9 natural, -1 size)\
 > **hp** 44 (8d8+8)\
 > **Fort** +7, **Ref** +8, **Will** +3\
 > **Defensive Abilities** [evasion](ref/ability/evasion)
-
-### Offense
-
+>
+> ### Offense
+>
 > **Speed** 30 ft.\
 > **Melee** gore +10 (2d8+7)\
 > **Special Attacks** [ferocity](ref/umr/ferocity), reflexive strike\
 > **Space** 10 ft.; **Reach** 10 ft.
-
-### Statistics
-
+>
+> ### Statistics
+>
 > **Str** 21, **Dex** 14, **Con** 13, **Int** 2, **Wis** 12, **Cha** 7\
 > **Base Atk** +6; **CMB** +12 (+14 bull rush or overrun); **CMD** 24 (26 vs. bull rush or overrun)\
 > **Feats** [Improved Bull Rush](ref/feat/improved-bull-rush), Improved Natural Attack (gore),

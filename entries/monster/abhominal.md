@@ -151,7 +151,7 @@ reach are telepathically notified of it as well. When the need arises, their alg
 take a more direct role, commanding its abhominals to utilize more advanced tactics to combat
 intruders or abduct new captives.
 
-### Habitat
+### Habitat & Society
 
 When the number of abhominals reaches a large enough number, their nesting habits tend to fall into
 a particular pattern. Abhominals nest high above ground, writhing together in a clump that spreads

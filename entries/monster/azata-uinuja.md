@@ -89,7 +89,7 @@ title = "Psychic Magic"
 Caster level: 18
 Concentration: +23
 Power points: 24
-Psychoactive powers: cure serious wounds, 3 PE, dancing lights, 0 PE, detect mindscape, 2 PE, dream council, 5 PE, etheric shards, 5 PE, DC 20, greater create mindscape, 6 PE, lesser restoration, 2 PE, message, 0 PE, mindscape door, 3 PE, mindwipe, 4 PE, DC 19, symbol of sleep, 5 PE, DC 20, thought shield IV, 5 PE
+Psychoactive powers: cure serious wounds (3 PE), dancing lights (0 PE), detect mindscape (2 PE), dream council (5 PE), etheric shards (5 PE, DC 20), greater create mindscape (6 PE), lesser restoration (2 PE), message (0 PE), mindscape door (3 PE), mindwipe (4 PE, DC 19), symbol of sleep (5 PE, DC 20), thought shield IV (5 PE)
 :::
 
 ### Statistics

@@ -162,7 +162,7 @@ Heal check) and must be properly stored in water after removal. Appropriately di
 transported, the glands fetch 25 gp apiece on the right market. Alchemists employ this putrid
 substance in various formulae to augment their effectiveness.
 
-### Habitat
+### Habitat & Society
 
 Though great numbers of bogwids take up residence in temperate, swampy, coastal regions and the damp
 caves that are sometimes found in such places, plenty of the creatures inhabit inland marshes as

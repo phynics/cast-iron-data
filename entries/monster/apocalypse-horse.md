@@ -77,8 +77,8 @@ title = "Spell-Like Abilities"
 Caster level: 25
 Concentration: +32
 Constant: air walk, unholy aura (DC 25)
-At will: greater teleport, self plus rider only
-Per day: 3/day: plane shift, self plus rider only
+At will: greater teleport (self plus rider only)
+Per day: 3/day: plane shift (self plus rider only)
 :::
 
 ### Statistics

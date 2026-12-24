@@ -72,7 +72,7 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +11
 Constant: speak with plants
-At will: entangle (DC 16), tree shape, wood shape, 1 lb. only
+At will: entangle (DC 16), tree shape, wood shape (1 lb. only)
 Per day: 3/day: charm person (DC 16), deep slumber (DC 18), tree stride\
 1/day: suggestion (DC 18)
 :::

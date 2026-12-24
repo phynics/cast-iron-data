@@ -80,7 +80,7 @@ title = "Spell-Like Abilities"
 Caster level: 19
 Concentration: +28
 Constant: detect chaos, freedom of movement, true seeing
-At will: control water, greater teleport, self plus 50 lbs. of objects only, major creation, order's wrath^M^ (DC 23), plane shift (DC 24)
+At will: control water, greater teleport (self plus 50 lbs. of objects only), major creation, order's wrath^M^ (DC 23), plane shift (DC 24)
 Per day: 3/day: quickened order's wrath^M^ (DC 23)\
 1/day: commune
 :::
@@ -90,7 +90,7 @@ title = "Psychic Magic"
 Caster level: 19
 Concentration: +28
 Power points: 24
-Psychoactive powers: detect mindscape, 2 PE, DC 21, divide mind, 9 PE, enshroud thoughts, 2 PE, greater create mindscape, 6 PE, DC 25, hypercognition, 2 PE, intellect fortress III, 6 PE, mind probe, 4 PE, DC 23, mindlink, 1 PE, mindscape door, 3 PE, DC 22, psychic asylum, 5 PE, psychic reading, 1 PE, thought shield V, 6 PE, tower of iron will V, 9 PE
+Psychoactive powers: detect mindscape (2 PE, DC 21), divide mind (9 PE), enshroud thoughts (2 PE), greater create mindscape (6 PE, DC 25), hypercognition (2 PE), intellect fortress III (6 PE), mind probe (4 PE, DC 23), mindlink (1 PE), mindscape door (3 PE, DC 22), psychic asylum (5 PE), psychic reading (1 PE), thought shield V (6 PE), tower of iron will V (9 PE)
 :::
 
 ::: statblock
@@ -120,7 +120,7 @@ Ability scores: Str 30, Dex 26, Con 33, Int 26, Wis 27, Cha 29
 Base attack bonus: +23
 Combat maneuver bonus: +34
 Combat maneuver defense: 52
-Feats: Combat Casting, Combat Reflexes, Craft Wondrous Item, Mythic Divine Interference, Eschew Materials, Flyby Attack, Mythic Improved Initiative, Mythic Lightning Reflexes, Maximize Spell, Mythic Crafter, Mythic Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (order's wrath), Silent Spell
+Feats: Combat Casting, Combat Reflexes, Craft Wondrous Item, Mythic Divine Interference, Eschew Materials, Flyby Attack, Mythic Improved Initiative, Mythic Lightning Reflexes, Maximize Spell, Mythic Crafter, Mythic Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (order's wrath), Silent Spell
 Skills: Craft (any three) +31, Diplomacy +34, Fly +29, Heal +31, Intimidate +32, Knowledge (engineering, geography, history, planes, religion) +28, Perception +38, Sense Motive +31, Spellcraft +31, Swim +38
 Racial Modifiers: +4 Perception
 Languages: Aquan, Auran, Celestial; [telepathy](ref/umr/telepathy) 100 ft.

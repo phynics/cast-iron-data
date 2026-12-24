@@ -84,7 +84,7 @@ Ability scores: Str 19, Dex 28, Con 20, Int 17, Wis 18, Cha 23
 Base attack bonus: +16
 Combat maneuver bonus: +25
 Combat maneuver defense: 39
-Feats: Agile Maneuvers, Combat Reflexes, Deceitful, Flyby Attack, Hover, Improved Initiative, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (invisibility), Weapon Finesse
+Feats: Agile Maneuvers, Combat Reflexes, Deceitful, Flyby Attack, Hover, Improved Initiative, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (invisibility), Weapon Finesse
 Skills: Acrobatics +28, Appraise +14, Bluff +29, Diplomacy +14, Disguise +19, Fly +26, Knowledge (arcana, history, planes, religion) +14, Perception +31, Sleight of Hand +17, Stealth +28
 Racial Modifiers: +8 Perception
 Languages: Abyssal, Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 100 ft., _[tongues](ref/spell/tongues)_

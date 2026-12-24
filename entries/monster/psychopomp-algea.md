@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +19
 Constant: greater arcane sight
-At will: mass invisibility, self only, speak with dead (DC 21)
+At will: mass invisibility (self only), speak with dead (DC 21)
 Per day: 3/day: call spirit (DC 23), confusion (DC 22)\
 1/day: plane shift (swarm counts as one creature; DC 27)
 :::

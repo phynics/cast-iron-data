@@ -176,7 +176,7 @@ Knowledge (engineering) check can spend 8 hours deciphering an overseer's mechan
 order to decode the stored combat feat, using this new knowledge as the basis to learn the feat or
 teach it to others.
 
-### Habitat
+### Habitat & Society
 
 Since they are artificial constructs, clockwork overseers almost always exist because either a
 skilled artificer or a machinist created them. The creator typically already owns several other

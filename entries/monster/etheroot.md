@@ -71,7 +71,7 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +10
-Constant: analyze aura, emotion only, see invisibility
+Constant: analyze aura (emotion only), see invisibility
 :::
 
 ### Statistics

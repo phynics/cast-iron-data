@@ -19,7 +19,7 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar"]
 size = "large"
 alignment = "chaotic evil"
 ac = "34/11/32"
-hp = "371~9d10+15d8+255~24"
+hp = "371 (24 HD; 9d10+15d8+255)"
 fortitude = "+21"
 reflex = "+20"
 will = "+18"
@@ -54,7 +54,7 @@ Armor class: 34
 Touch: 11
 Flat-footed: 32
 AC modifiers: +10 armor, +2 Dex, +13 natural, -1 size
-Hit points: 371 (9d10+15d8+255\~24)
+Hit points: 371 (24 HD; 9d10+15d8+255)
 Fort: +21
 Ref: +20
 Will: +18
@@ -78,8 +78,8 @@ Spec Att: command avian, dance of ruin, spores, stunning screech
 title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +19
-At will: greater teleport, self plus 50 lbs. of objects only, telekinesis (DC 22)
-Per day: 3/day: dominate monster, creatures with wings only\
+At will: greater teleport (self plus 50 lbs. of objects only), telekinesis (DC 22)
+Per day: 3/day: dominate monster (creatures with wings only)\
 1/day: heroism, mirror image, summon (level 3, 1 vrock 35%)
 :::
 

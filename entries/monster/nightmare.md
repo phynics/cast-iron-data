@@ -69,7 +69,7 @@ Spec Att: smoke
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 6
-Per day: 1/day: plane shift, self plus 1 rider only
+Per day: 1/day: plane shift (self plus 1 rider only)
 :::
 
 ### Statistics

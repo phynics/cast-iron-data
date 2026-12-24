@@ -89,7 +89,7 @@ Ability scores: Str 32, Dex 35, Con 42, Int 33, Wis 29, Cha 36
 Base attack bonus: +31
 Combat maneuver bonus: +42
 Combat maneuver defense: 85 (can't be tripped)
-Feats: Combat Expertise, Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Dodge, Improved Critical (war razor), Improved Critical (claw), Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (dominate person, suggestion), Spring Attack, Staggering Critical, Whirlwind Attack
+Feats: Combat Expertise, Combat Reflexes, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Critical Focus, Dodge, Improved Critical (war razor), Improved Critical (claw), Mobility, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (dominate person, suggestion), Spring Attack, Staggering Critical, Whirlwind Attack
 Skills: Acrobatics +46, Bluff +47, Diplomacy +47, Fly +54, Intimidate +44, Knowledge (arcana) +42, Knowledge (engineering) +42, Knowledge (history) +42, Knowledge (local) +42, Knowledge (nobility) +45, Knowledge (planes) +45, Knowledge (religion) +42, Perception +51, Sense Motive +43, Spellcraft +45, Stealth +46, Use Magic Device +44
 Racial Modifiers: +8 Perception
 Languages: Abyssal (can't speak), Celestial (can't speak), Common (can't speak); [telepathy](ref/umr/telepathy) 300 ft.

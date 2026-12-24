@@ -73,7 +73,7 @@ Spec Att: flurry of blows, stunning fist (12/day, DC 18)
 title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +9
-Per day: 1/day: enlarge person, self only, invisibility, self only, ironskin
+Per day: 1/day: enlarge person (self only), invisibility (self only), ironskin
 :::
 
 ### Statistics

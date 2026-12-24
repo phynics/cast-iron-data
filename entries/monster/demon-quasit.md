@@ -70,9 +70,9 @@ Space: 2-1/2
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 6
-At will: detect good, detect magic, invisibility, self only
+At will: detect good, detect magic, invisibility (self only)
 Per day: 1/day: cause fear (30-foot radius, DC 11)
-Per week: commune, six questions
+Per week: commune (six questions)
 :::
 
 ### Statistics

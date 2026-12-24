@@ -78,7 +78,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +28
 Constant: discern lies, freedom of movement, true seeing
-At will: chill metal, plane shift, self only, water breathing
+At will: chill metal, plane shift (self only), water breathing
 Per day: 7/day: dimension door\
 5/day: cone of cold (DC 23), freezing sphere (DC 24), ice storm, wall of ice (DC 22)\
 3/day: imprisonment (DC 27), polar ray, soul bind (DC 27), summon (level 5, 3 [evangelist kytons](ref/monster/kyton) 85%)

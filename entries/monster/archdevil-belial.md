@@ -91,7 +91,7 @@ Ability scores: Str 34, Dex 26, Con 41, Int 31, Wis 28, Cha 37
 Base attack bonus: +33
 Combat maneuver bonus: +45 (+49 disarm)
 Combat maneuver defense: 80 (82 vs. disarm)
-Feats: Combat Expertise, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Dodge, Flyby Attack, Greater Disarm, Greater Weapon Focus (ranseur), Greater Weapon Specialization (ranseur), Improved Critical (ranseur), Improved Disarm, Improved Initiative, Mobility, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (mass suggestion), Weapon Focus (ranseur), Weapon Specialization (ranseur)
+Feats: Combat Expertise, Craft Construct, Craft Magic Arms and Armor, Craft Wondrous Item, Dodge, Flyby Attack, Greater Disarm, Greater Weapon Focus (ranseur), Greater Weapon Specialization (ranseur), Improved Critical (ranseur), Improved Disarm, Improved Initiative, Mobility, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (mass suggestion), Weapon Focus (ranseur), Weapon Specialization (ranseur)
 Skills: Acrobatics +41, Bluff +49, Craft (weapons) +46, Diplomacy +49, Disguise +49, Fly +48, Intimidate +46, Knowledge (arcana, local, religion) +43, Knowledge (planes) +46, Linguistics +46, Perception +45, Sense Motive +45, Spellcraft +46, Use Magic Device +49
 Languages: all (language mastery); [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: change shape (see below)

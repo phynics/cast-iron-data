@@ -75,7 +75,7 @@ At will: bane (DC 13), command (DC 13), forbid action (DC 13), litany of sloth (
 Per day: 5/day: litany of weakness (DC 13)\
 3/day: divine favor, enthrall (DC 14), litany of entanglement (DC 15), protection from chaos (DC 13), zone of truth (DC 14)\
 1/day: bestow curse (DC 15), litany of vengeance (DC 17), terrible remorse (DC 16)
-Per week: plane shift, self only
+Per week: plane shift (self only)
 :::
 
 ### Statistics
@@ -165,7 +165,7 @@ explanation behind it.
 
 **Family:** [Inevitable](ref/family/inevitable)
 
-### Habitat
+### Habitat & Society
 
 Kastamuts are constructs crafted from the pure essence of law, so their culture is strictly defined
 by the laws of Axis. No kastamut has rank or authority above any another kastamut. Each is subject

@@ -91,7 +91,7 @@ Ability scores: Str 38, Dex 29, Con 40, Int 31, Wis 32, Cha 31
 Base attack bonus: +32
 Combat maneuver bonus: +46 (+48 trip)
 Combat maneuver defense: 81 (83 vs. trip)
-Feats: Combat Expertise, Combat Reflexes, Critical Focus, Greater Vital Strike, Improved Critical (bite, claw), Improved Initiative, Improved Trip, Improved Vital Strike, Mounted Combat, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (hunger for flesh), Ride-By Attack, Spirited Charge, Tiring Critical, Vital Strike
+Feats: Combat Expertise, Combat Reflexes, Critical Focus, Greater Vital Strike, Improved Critical (bite, claw), Improved Initiative, Improved Trip, Improved Vital Strike, Mounted Combat, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (hunger for flesh), Ride-By Attack, Spirited Charge, Tiring Critical, Vital Strike
 Skills: Acrobatics +41, Bluff +45, Fly +44, Intimidate +45, Knowledge (arcana, dungeoneering, engineering, history, religion) +42, Knowledge (planes) +45, Perception +46, Ride +44, Sense Motive +46, Spellcraft +45, Stealth +44, Use Magic Device +45
 Languages: Abyssal, Celestial, Common, Infernal; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: Horseman traits

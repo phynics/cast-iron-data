@@ -177,7 +177,7 @@ sight among other implements of torture.
 
 **Family:** [Kyton](ref/family/kyton)
 
-### Habitat
+### Habitat & Society
 
 Although the creatures mortals call kytons are properly known as "velstracs," most don't mind the
 term "kyton" as it denotes a flattering appreciation for their skills. Phylacators are an exception;

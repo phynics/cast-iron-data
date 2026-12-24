@@ -73,7 +73,7 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 16
 Constant: detect evil, detect snares and pits, discern lies (DC 20), true seeing
-At will: continual flame, dispel magic, holy smite (DC 21), invisibility, self only, lesser restoration, remove curse, remove disease, remove fear (DC 18), speak with dead (DC 20)
+At will: continual flame, dispel magic, holy smite (DC 21), invisibility (self only), lesser restoration, remove curse, remove disease, remove fear (DC 18), speak with dead (DC 20)
 Per day: 3/day: blade barrier (DC 21), flame strike (DC 22), power word stun, raise dead, waves of fatigue\
 1/day: earthquake (DC 25), greater restoration, mass charm monster (DC 25), waves of exhaustion
 :::
@@ -82,13 +82,13 @@ Per day: 3/day: blade barrier (DC 21), flame strike (DC 22), power word stun, ra
 title = "Prepared Spells"
 Caster level: 16
 8th-level spells: earthquake (DC 25), fire storm (DC 25)
-7th-level spells: holy word (DC 24), regenerate, 2
+7th-level spells: holy word (DC 24), regenerate (2)
 6th-level spells: banishment (DC 23), greater dispel magic, heal, mass cure moderate wounds (DC 23)
 5th-level spells: break enchantment, dispel evil (2, DC 22), plane shift (DC 22), righteous might
 4th-level spells: death ward, dismissal (DC 21), neutralize poison (DC 21), summon monster IV
-3rd-level spells: cure serious wounds, 2, daylight, invisibility purge, summon monster III, wind wall
-2nd-level spells: align weapon, 2, bear's endurance, 2, cure moderate wounds, 2, eagle's splendor
-1st-level spells: bless, 2, cure light wounds, 4, shield of faith
+3rd-level spells: cure serious wounds (2), daylight, invisibility purge, summon monster III, wind wall
+2nd-level spells: align weapon (2), bear's endurance (2), cure moderate wounds (2), eagle's splendor
+1st-level spells: bless (2), cure light wounds (4), shield of faith
 Cantrips: detect magic, purify food and drink, stabilize, virtue
 :::
 

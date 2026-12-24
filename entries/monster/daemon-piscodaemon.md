@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +14
 Constant: detect good, detect magic, see invisibility
-At will: dispel magic, greater teleport, self plus 50 lbs. of objects only
+At will: dispel magic, greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: fly, stinking cloud (DC 16)\
 1/day: summon (level 4, 1d3 [hydrodaemons](ref/monster/daemon-hydrodaemon) 35%)
 :::

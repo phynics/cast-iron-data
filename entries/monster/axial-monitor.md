@@ -172,7 +172,7 @@ to chambers near a station's arched entrance. No one, except perhaps the Godmind
 precisely how many Axial monitors there are, which lends some credence to the theory that they are
 generated directly by the Godmind or the city itself as need dictates.
 
-### Habitat
+### Habitat & Society
 
 Inevitables served both as the original law enforcement in the city of Axis and as its shock troops
 in the first war between law and chaos when the Outer Planes were young. However, as inevitables

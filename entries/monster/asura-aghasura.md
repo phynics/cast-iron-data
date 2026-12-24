@@ -74,7 +74,7 @@ Spec Att: dual wielder, infused weapons, swallow whole (2d6+12 acid damage, AC 1
 title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +15
-At will: greater teleport, self plus 50 lbs. of objects only
+At will: greater teleport (self plus 50 lbs. of objects only)
 Per day: 3/day: deeper darkness\
 1/day: cloudkill (DC 19), summon (level 4, 1d4+1 [adhukaits](ref/monster/asura-adhukait), 45%, or 1 aghasura, 20%)
 :::

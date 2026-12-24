@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +21
 Constant: arcane sight, freedom of movement, tongues
-At will: dispel magic, fabricate, webs only
+At will: dispel magic, fabricate (webs only)
 Per day: 3/day: air walk, invisibility, major image (DC 19)\
 1/day: charm monster (DC 20), insanity (DC 23), mirage arcana (DC 21), veil (DC 22)
 :::

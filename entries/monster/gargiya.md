@@ -152,7 +152,7 @@ sometimes sponsor teams of adventurers to quest for these cores. Most of these e
 bloody and burning tragedy, but to some hardy sea-goers, the potential rewards of glory and riches
 are too alluring to resist.
 
-### Habitat
+### Habitat & Society
 
 Gargiyas mostly live alone near major archipelagos with abundant volcanic activity. They are most
 numerous in the isolated waters surrounding the Shackles, though scattered sightings have been

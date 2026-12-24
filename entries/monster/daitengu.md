@@ -73,7 +73,7 @@ Spec Att: stunning fist (12/day, DC 16)
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +14
-Constant: speak with animals, birds only, true seeing
+Constant: speak with animals (birds only), true seeing
 Per day: 3/day: bestow curse (DC 18), gust of wind, remove curse, stone shape\
 1/day: wind walk
 :::

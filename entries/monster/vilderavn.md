@@ -77,7 +77,7 @@ Concentration: +24
 Constant: deathwatch, freedom of movement, haste, tongues, true seeing
 At will: bestow curse (DC 20), crushing despair (DC 19), detect thoughts (DC 18), dispel magic, fear (DC 20), scrying (DC 20), suggestion (DC 19)
 Per day: 1/day: circle of death (DC 22), ethereal jaunt, geas/quest, mass suggestion (DC 22), modify memory (DC 20)
-Per month: limited wish, to non-fey only
+Per month: limited wish (to non-fey only)
 :::
 
 ### Statistics

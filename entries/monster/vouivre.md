@@ -77,7 +77,7 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +17
-At will: charm person (DC 15), comprehend languages, ghost sound (DC 14), speak with animals, snakes only
+At will: charm person (DC 15), comprehend languages, ghost sound (DC 14), speak with animals (snakes only)
 Per day: 1/day: charm animal (DC 15, snakes only), shout (DC 18), song of discord (DC 19)
 :::
 

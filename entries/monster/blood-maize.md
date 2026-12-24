@@ -171,7 +171,7 @@ settlements prize this corn as a delicacy and mount regular, if perilous, missio
 Blood maize plants typically live for 4 or 5 years, but there are reports of some in remote
 locations that reproduce each year and live for a decade or more.
 
-### Habitat
+### Habitat & Society
 
 Blood maize plants are found in temperate climates. They are wild plants, but they tend to grow most
 robustly in rural areas, likely due to the abundance of prey that surrounds them there. Blood maize

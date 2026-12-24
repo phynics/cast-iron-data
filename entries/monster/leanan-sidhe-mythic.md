@@ -72,7 +72,7 @@ Spec Att: life drain, mythic power (3/day, surge +1d6)
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +12
-At will: calm emotions (DC 18), crushing despair (DC 20), dimension door, self plus 50 lbs. of objects only
+At will: calm emotions (DC 18), crushing despair (DC 20), dimension door (self plus 50 lbs. of objects only)
 Per day: 3/day: animal trance (DC 18), quickened charm person (DC 17)
 :::
 
@@ -83,7 +83,7 @@ Ability scores: Str 10, Dex 17, Con 18, Int 13, Wis 12, Cha 21
 Base attack bonus: +5
 Combat maneuver bonus: +5
 Combat maneuver defense: 24
-Feats: Alertness, Combat Casting, Dodge, Mythic Improved Initiative, Mythic Persuasive, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (charm person), Spell Focus (enchantment)
+Feats: Alertness, Combat Casting, Dodge, Mythic Improved Initiative, Mythic Persuasive, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (charm person), Spell Focus (enchantment)
 Skills: Bluff +19, Diplomacy +25, Fly +7, Intimidate +22, Knowledge (arcana) +12, Knowledge (nobility) +7, Perception +19, Sense Motive +19, Spellcraft +6
 Languages: Sylvan; _[tongues](ref/spell/tongues)_
 Special qualities: [change shape](ref/umr/change-shape) (any female humanoid), skill blessing, spell blessing, unearthly grace

@@ -19,7 +19,7 @@ subtypes = ["giant"]
 size = "huge"
 alignment = "chaotic neutral"
 ac = "32/17/27"
-hp = "312~15d8+10d8+200~25"
+hp = "312 (25 HD; 15d8+10d8+200)"
 fortitude = "+26"
 reflex = "+16"
 will = "+19; +4 vs. movement effects"
@@ -54,7 +54,7 @@ Armor class: 32
 Touch: 17
 Flat-footed: 27
 AC modifiers: +5 armor, +4 deflection, +4 Dex, +1 dodge, +10 natural, -2 size
-Hit points: 312 (15d8+10d8+200\~25)
+Hit points: 312 (25 HD; 15d8+10d8+200)
 Fort: +26
 Ref: +16
 Will: +19; +4 vs. movement effects

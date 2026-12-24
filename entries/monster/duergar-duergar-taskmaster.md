@@ -73,7 +73,7 @@ Spec Att: sneak attack +3d6
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +7
-Per day: 1/day: invisibility, self only, ironskin
+Per day: 1/day: invisibility (self only), ironskin
 :::
 
 ::: statblock

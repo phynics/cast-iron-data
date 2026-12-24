@@ -81,7 +81,7 @@ Per day: 1/day: dispel magic, divine favor, suggestion (DC 15)
 title = "Spell-Like Abilities"
 Caster level: 5
 Concentration: +9
-Per day: 7/day: touch of evil, 2 rounds
+Per day: 7/day: touch of evil (2 rounds)
 :::
 
 ::: statblock

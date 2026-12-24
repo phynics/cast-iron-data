@@ -157,7 +157,7 @@ originally inspired human adventurers to name the beasts flood trolls.
 
 **Family:** Troll
 
-### Habitat
+### Habitat & Society
 
 Flood trolls are monstrous nomads-wandering hunters who follow the herds of game and pay close
 attention to humanoids' travel patterns as they journey between the distant settlements of northern

@@ -69,7 +69,7 @@ title = "Spells Known"
 Caster level: 5
 Concentration: +8
 2nd-level spells: 5/day: invisibility, mirror image
-1st-level spells: 7/day: charm person (DC 14), mage armor, 1 already cast, silent image (DC 14), sleep (DC 14)
+1st-level spells: 7/day: charm person (DC 14), mage armor (1 already cast), silent image (DC 14), sleep (DC 14)
 Cantrips: At will: daze (DC 13), detect magic, ghost sound (DC 13), light, mage hand, resistance
 :::
 

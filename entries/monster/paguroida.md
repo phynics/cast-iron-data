@@ -83,7 +83,7 @@ title = "Psychic Magic"
 Caster level: 9
 Concentration: +12
 Power points: 22
-Psychoactive powers: detect psychic significance, 1 PE, hallucinatory terrain, DC 17, 4 PE, identify, 1 PE, locate object, 2 PE, make whole, 2 PE, mirage arcana, DC 18, 5 PE, object reading, 1 PE, shatter, DC 15, 2 PE, sound burst, DC 15, 2 PE
+Psychoactive powers: detect psychic significance (1 PE), hallucinatory terrain (DC 17, 4 PE), identify (1 PE), locate object (2 PE), make whole (2 PE), mirage arcana (DC 18, 5 PE), object reading (1 PE), shatter (DC 15, 2 PE), sound burst (DC 15, 2 PE)
 :::
 
 ### Statistics
@@ -171,7 +171,7 @@ fathers often give their offspring one or more magical items from their own shel
 the offspring in embedding them and the items from their mothers' cache-nests into their soft shells
 to bolster their defenses in their first year.
 
-### Habitat
+### Habitat & Society
 
 Paguroidas live almost entirely alone, only rarely congregating in groups, generally for purposes of
 defense or to consolidate resources. Even then, these groups almost never exceed 10 members, as

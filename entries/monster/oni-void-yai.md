@@ -74,8 +74,8 @@ Spec Att: commanding voice, energy drain (2 levels, DC 28), void trap
 title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +27
-Constant: fire shield, chill shield, fly, true seeing
-At will: deeper darkness, gaseous form, self only, greater dispel magic, greater teleport, self plus 50 lbs. of objects only, invisibility, self only, minor creation, vision
+Constant: fire shield (chill shield), fly, true seeing
+At will: deeper darkness, gaseous form (self only), greater dispel magic, greater teleport (self plus 50 lbs. of objects only), invisibility (self only), minor creation, vision
 Per day: 3/day: cone of cold (DC 22), demand (DC 25), dominate person (DC 22), major creation, mass charm monster (DC 25), polar ray, teleport object (DC 24)\
 1/day: implosion (DC 26), plane shift (DC 24)
 :::

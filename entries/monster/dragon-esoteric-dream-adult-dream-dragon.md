@@ -75,7 +75,7 @@ title = "Psychic Magic"
 Caster level: 17
 Concentration: +23
 Power points: 11
-Psychoactive powers: euphoric cloud, 2 PE, DC 18, invisibility, 2 PE, lullaby, 0 PE, DC 16, mirror strike, 1 PE, thought shield II
+Psychoactive powers: euphoric cloud (2 PE, DC 18), invisibility (2 PE), lullaby (0 PE, DC 16), mirror strike (1 PE), thought shield II
 :::
 
 ::: statblock

@@ -74,9 +74,9 @@ title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +16
 Constant: fly
-At will: deeper darkness, plane shift, between the Material Plane, Shadow Plane, and evil-aligned planes only; lawful creatures only, speak with dead (DC 18)
+At will: deeper darkness, plane shift (between the Material Plane, Shadow Plane, and evil-aligned planes only; lawful creatures only), speak with dead (DC 18)
 Per day: 3/day: charm monster (DC 19), dimensional anchor, fabricate, shadow walk\
-1/day: eyebite (DC 21), summon monster V, evil creatures only
+1/day: eyebite (DC 21), summon monster V (evil creatures only)
 :::
 
 ### Statistics

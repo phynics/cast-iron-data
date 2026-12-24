@@ -79,7 +79,7 @@ title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +25
 At will: wind walk (DC 23; see below)
-Per day: 1/day: control weather, as druid, nightmare (DC 22)
+Per day: 1/day: control weather (as druid), nightmare (DC 22)
 :::
 
 ### Statistics

@@ -70,7 +70,7 @@ title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +12
 Constant: pass without trace
-Per day: 3/day: entangle, underground only; DC 13
+Per day: 3/day: entangle (underground only; DC 13)
 :::
 
 ### Statistics
@@ -169,7 +169,7 @@ almost always hunt alone or in pairs, even in territories where half a dozen or 
 creatures dwell. It is only in the most inhospitable environments that infestations of fuldrexes
 typically work together to kill any living creature unlucky enough to wander by.
 
-### Habitat
+### Habitat & Society
 
 As fiercely territorial creatures, fuldrexes are most concerned with maintaining a home that
 provides a steady stream of prey upon which to feed. They are cruel but rather cowardly, and thus

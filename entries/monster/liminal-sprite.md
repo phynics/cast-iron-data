@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +8
 At will: daze (DC 12), prestidigitation
-Per day: 3/day: fumbletongue (DC 13), invisibility, self only, memory lapse (DC 13)
+Per day: 3/day: fumbletongue (DC 13), invisibility (self only), memory lapse (DC 13)
 :::
 
 ### Statistics

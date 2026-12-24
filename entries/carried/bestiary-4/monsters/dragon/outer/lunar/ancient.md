@@ -65,7 +65,7 @@ Ability Scores: Str 35, Dex 7, Con 24, Int 24, Wis 26, Cha 25
 Base Atk: +24
 CMB: +40
 CMD: 48 (52 vs. trip)
-Feats: Arcane Strike, Combat Casting, Dazing Assault, Flyby Attack, Improved Initiative, Improved Vital Strike, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (moonstruck), Toughness, Vital Strike, Wingover
+Feats: Arcane Strike, Combat Casting, Dazing Assault, Flyby Attack, Improved Initiative, Improved Vital Strike, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (moonstruck), Toughness, Vital Strike, Wingover
 Skills: Bluff +34, Diplomacy +34, Fly +11, Intimidate +34, Knowledge (arcana, geography, history, local, nature, planes) +30, Perception +35, Sense Motive +35, Spellcraft +34, Use Magic Device +34
 Languages: Aklo, Aquan, Auran, Common, Draconic, Ignan, Terran
 SQ: absolute cold, no breath, starflight

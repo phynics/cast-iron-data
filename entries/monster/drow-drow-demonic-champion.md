@@ -83,7 +83,7 @@ Per day: 1/day: dancing lights, darkness, faerie fire
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +13
-At will: !_[detect good](ref/spell/detect-good)_
+At will: _[detect good](ref/spell/detect-good)_
 :::
 
 ::: statblock

@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 24
 Concentration: +30
 Constant: speak with animals
-At will: beast shape II, command (DC 17), detect thoughts, elemental body III, air or water elementals only, greater teleport, self plus 50 lbs. of objects only, gust of wind, hold monster (DC 20), identify, light, lightning bolt (DC 19), mage hand, message
+At will: beast shape II, command (DC 17), detect thoughts, elemental body III (air or water elementals only), greater teleport (self plus 50 lbs. of objects only), gust of wind, hold monster (DC 20), identify, light, lightning bolt (DC 19), mage hand, message
 Per day: 7/day: break enchantment, cure serious wounds, neutralize poison, remove disease\
 3/day: control water, control weather, control winds, heal, plane shift (DC 23)
 :::
@@ -88,9 +88,9 @@ Concentration: +23
 9th-level spells: implosion (DC 26), storm of vengeance^D^ (DC 26)
 8th-level spells: demand^D^, earthquake, quickened holy smite (DC 21), holy word (DC 24), quickened invisibility purge
 5th-level spells: breath of life, dispel evil^D^, flame strike (DC 22), greater command (DC 22), [spell resistance](ref/rule/spell-resistance), true seeing
-4th-level spells: cure critical wounds, 3, freedom of movement, holy smite^D^ (DC 21), repel vermin (DC 21)
+4th-level spells: cure critical wounds (3), freedom of movement, holy smite^D^ (DC 21), repel vermin (DC 21)
 3rd-level spells: bestow curse (DC 20), daylight, dispel magic, helping hand, magic vestment^D^, prayer, protection from energy
-2nd-level spells: align weapon^D^, good only, calm emotions (DC 19), enthrall, hold person (DC 19), lesser restoration, 2, shield other
+2nd-level spells: align weapon^D^ (good only), calm emotions (DC 19), enthrall, hold person (DC 19), lesser restoration (2), shield other
 1st-level spells: bless, detect undead, divine favor^D^, obscuring mist, remove fear, sanctuary (DC 18), shield of faith
 Cantrips: detect poison, guidance, purify food and drink, stabilize
 Domains: Good, Nobility

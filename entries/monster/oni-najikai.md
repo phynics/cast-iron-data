@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +11
 Constant: fly
-At will: command (DC 14), darkness, invisibility, self only
+At will: command (DC 14), darkness, invisibility (self only)
 Per day: 3/day: charm monster (DC 17)\
 1/day: cloudkill (DC 18)
 :::

@@ -75,9 +75,9 @@ Spec Att: contract killer, sneak attack +3d6, suicide, vengeance
 title = "Spell-Like Abilities"
 Caster level: 9
 Constant: spider climb
-At will: greater teleport, self plus 50 pounds of objects only, locate creature, knock
-Per day: 3/day: blur, self only, darkness, dimension door, dispel magic, silence (DC 16), suggestion (DC 17)\
-1/day: mislead (DC 20), passwall, statue, self only, summon (level 3, 4 [imps](ref/monster/devil-imp), 35%)
+At will: greater teleport (self plus 50 pounds of objects only), locate creature, knock
+Per day: 3/day: blur (self only), darkness, dimension door, dispel magic, silence (DC 16), suggestion (DC 17)\
+1/day: mislead (DC 20), passwall, statue (self only), summon (level 3, 4 [imps](ref/monster/devil-imp), 35%)
 :::
 
 ### Statistics

@@ -76,7 +76,7 @@ Spec Att: soul steal
 title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +24
-Constant: !_[unhallow](ref/spell/unhallow)_
+Constant: _[unhallow](ref/spell/unhallow)_
 Per day: 1/day: soul slave
 :::
 
@@ -179,7 +179,7 @@ weeks. He reemerged crucified upon the breast of a serpent-winged akaruzug beari
 thing laid waste to Ganholm, and hovered soundlessly above the ruins for 13 years before finally
 being felled by the adventurers known as the Order of Vermilion.
 
-### Habitat
+### Habitat & Society
 
 Even though they have intellects, akaruzugs have no society of their own. They are used to spread
 the dark works of [devils](ref/family/devil) and further diabolical agendas. Due to the cruelty

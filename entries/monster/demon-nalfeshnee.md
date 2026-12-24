@@ -74,7 +74,7 @@ Spec Att: unholy nimbus
 title = "Spell-Like Abilities"
 Caster level: 12
 Constant: true seeing, unholy aura (DC 23)
-At will: call lightning (DC 18), feeblemind (DC 20), greater dispel magic, slow (DC 18), greater teleport, self plus 50 lbs. of objects only
+At will: call lightning (DC 18), feeblemind (DC 20), greater dispel magic, slow (DC 18), greater teleport (self plus 50 lbs. of objects only)
 Per day: 1/day: summon (level 5, 1 nalfeshnee 20%, 1d4 hezrous 40%, or 1d4 vrocks 50%)
 :::
 

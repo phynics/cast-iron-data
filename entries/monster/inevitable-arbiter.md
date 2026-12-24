@@ -74,7 +74,7 @@ Caster level: 2
 Concentration: +4
 Constant: detect chaos
 Per day: 3/day: command (DC 13), make whole, protection from chaos
-Per week: commune, CL 12th; 6 questions
+Per week: commune (CL 12th; 6 questions)
 :::
 
 ### Statistics

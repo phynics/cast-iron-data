@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 2
 Concentration: +3
 At will: open/close, prestidigitation
-Per day: 1/day: make whole, ahkhat's bonded structure and permanent fixtures only
+Per day: 1/day: make whole (ahkhat's bonded structure and permanent fixtures only)
 :::
 
 ### Statistics

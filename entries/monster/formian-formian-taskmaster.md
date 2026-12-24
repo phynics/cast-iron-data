@@ -69,7 +69,7 @@ Spec Att: poison
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +14
-Per day: 3/day: detect thoughts (DC 16), sending, to the hive queen only
+Per day: 3/day: detect thoughts (DC 16), sending (to the hive queen only)
 :::
 
 ::: statblock

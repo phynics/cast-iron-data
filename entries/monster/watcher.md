@@ -84,7 +84,7 @@ Ability scores: Str 30, Dex 27, Con 32, Int 29, Wis 34, Cha 21
 Base attack bonus: +26
 Combat maneuver bonus: +40
 Combat maneuver defense: 70 (can't be tripped)
-Feats: Alertness, Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Improved Critical (talons), Improved Initiative, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (teleport), Skill Focus (Perception), Spring Attack, Staggering Critical, Whirlwind Attack
+Feats: Alertness, Combat Expertise, Combat Reflexes, Critical Focus, Dodge, Improved Critical (talons), Improved Initiative, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (teleport), Skill Focus (Perception), Spring Attack, Staggering Critical, Whirlwind Attack
 Skills: Acrobatics +37, Craft (any one) +38, Knowledge (arcana) +35, Knowledge (dungeoneering) +35, Knowledge (engineering) +35, Knowledge (geography) +35, Knowledge (history) +35, Knowledge (planes) +38, Knowledge (religion) +35, Perception +51, Sense Motive +45, Spellcraft +38, Stealth +25, Survival +41, Use Magic Device +34
 Languages: telepathy 200 ft., _truespeech_
 Special qualities: beacon of Jandelay, inconspicuous, perfect observation, phase shift

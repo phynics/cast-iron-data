@@ -70,7 +70,7 @@ Spec Att: lashing chains, malicious mischief
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +5
-At will: alter self, Small humanoid child only, ghost sound (DC 12)
+At will: alter self (Small humanoid child only), ghost sound (DC 12)
 Per day: 1/day: lesser confusion (DC 13), murderous command (DC 13), rage
 :::
 

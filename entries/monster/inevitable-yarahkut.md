@@ -167,7 +167,7 @@ thorough memory wipe or simple execution.
 
 **Family:** [Inevitable](ref/family/inevitable)
 
-### Habitat
+### Habitat & Society
 
 Yarahkuts are mostly solitary outsiders, each with its own "jurisdiction" consisting of a
 meticulously assembled base of power and network of contacts from across the planes. Whenever

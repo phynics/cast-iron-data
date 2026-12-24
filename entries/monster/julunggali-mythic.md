@@ -79,9 +79,9 @@ Spec Att: amazing initiative, constrict (4d8+21), fast swallow, mythic power (8/
 title = "Spell-Like Abilities"
 Caster level: 24
 Concentration: +29
-Constant: foresight, self only
+Constant: foresight (self only)
 At will: bestow curse (DC 18), bless, control water, create water, move earth, neutralize poison, prayer, water breathing
-Per day: 3/day: antipathy (DC 24), baleful polymorph (DC 20), control weather, rain only, greater teleport, self only, haste, heal, polymorph, prismatic wall (DC 23), raise dead, slow (DC 18)
+Per day: 3/day: antipathy (DC 24), baleful polymorph (DC 20), control weather (rain only), greater teleport (self only), haste, heal, polymorph, prismatic wall (DC 23), raise dead, slow (DC 18)
 :::
 
 ### Statistics

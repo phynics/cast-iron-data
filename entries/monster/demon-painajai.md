@@ -86,7 +86,7 @@ title = "Psychic Magic"
 Caster level: 14
 Concentration: +18
 Power points: 25
-Psychoactive powers: cognitive block, 3 PE, DC 17, confusion, 4 PE, DC 18, fear, 4 PE, DC 18, greater oneiric horror, 4 PE, DC 18, hungry pit, 5 PE, DC 19, mental barrier II, 3 PE, mirage arcana, 5 PE, DC 19, nightmare, 5 PE, DC 19, phantasmal killer, 4 PE, DC 18, synaptic pulse, 3 PE, DC 17
+Psychoactive powers: cognitive block (3 PE, DC 17), confusion (4 PE, DC 18), fear (4 PE, DC 18), greater oneiric horror (4 PE, DC 18), hungry pit (5 PE, DC 19), mental barrier II (3 PE), mirage arcana (5 PE, DC 19), nightmare (5 PE, DC 19), phantasmal killer (4 PE, DC 18), synaptic pulse (3 PE, DC 17)
 :::
 
 ### Statistics

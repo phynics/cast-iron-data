@@ -73,7 +73,7 @@ Concentration: +23
 Constant: comprehend languages, detect magic, read magic, see invisibility
 At will: clairaudience/clairvoyance, statue
 Per day: 1/day: commune, contact other plane, dispel magic, legend lore, locate object, remove curse
-Per week: \^any three of the following:, symbol of fear (DC 21), symbol of pain (DC 20), symbol of persuasion (DC 21), symbol of sleep (DC 20), symbol of stunning (DC 22), $; all symbols last for 1 week maximum
+Per week: any three of the following: symbol of fear (DC 21), symbol of pain (DC 20), symbol of persuasion (DC 21), symbol of sleep (DC 20), symbol of stunning (DC 22); all symbols last for 1 week maximum
 :::
 
 ### Statistics

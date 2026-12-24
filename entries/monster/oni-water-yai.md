@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +24
 Constant: fly, freedom of movement, water walk
-At will: invisibility, self only, liquid form, water breathing
+At will: invisibility (self only), liquid form, water breathing
 Per day: 3/day: charm monster (DC 20), cone of cold (DC 21), control water, polar ray
 :::
 

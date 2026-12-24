@@ -159,7 +159,7 @@ discorporating to slip through portcullises.
 
 **Family:** [Asura](ref/family/asura)
 
-### Habitat
+### Habitat & Society
 
 Of all asuras, hishanduras are among the most likely to lash out at strangers or purposefully prey
 on mortals. Despite this violence, they harbor a remarkable sympathy for divine avengers and

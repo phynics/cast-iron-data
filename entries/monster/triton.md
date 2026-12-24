@@ -68,7 +68,7 @@ Ranged: heavy crossbow +3 (1d10/19-20)
 title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +7
-Per day: 1/day: summon nature's ally II, Small water elemental or 1d3 dolphins only
+Per day: 1/day: summon nature's ally II (Small water elemental or 1d3 dolphins only)
 :::
 
 ### Statistics

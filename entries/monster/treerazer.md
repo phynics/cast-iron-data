@@ -81,7 +81,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +27
 Constant: detect good, detect law, freedom of movement, true seeing, unholy aura, water breathing
-At will: antiplant shell, contagion (DC 21), desecrate, greater dispel magic, greater teleport, within Tanglebriar only, telekinesis (DC 22), unholy blight (DC 21)
+At will: antiplant shell, contagion (DC 21), desecrate, greater dispel magic, greater teleport (within Tanglebriar only), telekinesis (DC 22), unholy blight (DC 21)
 Per day: 3/day: control plants (DC 25), quickened greater dispel magic, wall of thorns\
 1/day: horrid wilting (DC 25), summon demons, symbol of death (DC 25), time stop
 :::
@@ -93,7 +93,7 @@ Ability scores: Str 36, Dex 30, Con 40, Int 21, Wis 24, Cha 25
 Base attack bonus: +28
 Combat maneuver bonus: +43
 Combat maneuver defense: 67
-Feats: Awesome Blow, Combat Reflexes, Critical Focus, Flyby Attack, Greater Vital Strike, Improved Bull Rush, Improved Critical (greataxe), Improved Initiative, Improved Vital Strike, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (greater dispel magic), Staggering Critical, Vital Strike
+Feats: Awesome Blow, Combat Reflexes, Critical Focus, Flyby Attack, Greater Vital Strike, Improved Bull Rush, Improved Critical (greataxe), Improved Initiative, Improved Vital Strike, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (greater dispel magic), Staggering Critical, Vital Strike
 Skills: Acrobatics +41, Fly +38, Intimidate +38, Knowledge (arcana) +36, Knowledge (nature) +36, Knowledge (planes) +36, Perception +38, Sense Motive +38, Spellcraft +33, Stealth +33, Swim +49
 Languages: Abyssal, Common, Elven, Sylvan; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: nascent demon lord traits

@@ -89,7 +89,7 @@ Ability scores: Str 26, Dex 18, Con 24, Int 13, Wis 17, Cha 19
 Base attack bonus: +12
 Combat maneuver bonus: +21
 Combat maneuver defense: 35 (39 vs. trip)
-Feats: Blind-Fight, Improved Critical (slam), Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (darkness), Vital Strike
+Feats: Blind-Fight, Improved Critical (slam), Lightning Reflexes, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (darkness), Vital Strike
 Skills: Acrobatics +19 (+23 jump), Escape Artist +19, Intimidate +19, Knowledge (planes) +16, Perception +18, Sense Motive +18, Stealth +15
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 100 ft.
 :::

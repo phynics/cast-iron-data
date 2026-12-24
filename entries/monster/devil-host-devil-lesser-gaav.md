@@ -74,7 +74,7 @@ Spec Att: noxious breath, summon devil
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 4
-At will: dancing lights, detect magic, greater teleport, self plus 50 lbs. of objects only, mage hand, ventriloquism (DC 10)
+At will: dancing lights, detect magic, greater teleport (self plus 50 lbs. of objects only), mage hand, ventriloquism (DC 10)
 :::
 
 ### Statistics

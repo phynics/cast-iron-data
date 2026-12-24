@@ -80,7 +80,7 @@ Concentration: +20
 Constant: arcane sight
 At will: crushing despair, fog cloud^M^, good hope, hydraulic torrent^M^, water walk
 Per day: 3/day: control water (DC 21), dispel magic^M^, quickened rusting grasp, warp wood (DC 19)\
-1/day: control weather, as druid, vortex (DC 24)
+1/day: control weather (as druid), vortex (DC 24)
 :::
 
 ###### M {#footnote-m}
@@ -94,7 +94,7 @@ Ability scores: Str 28, Dex 23, Con 20, Int 19, Wis 22, Cha 25
 Base attack bonus: +17
 Combat maneuver bonus: +28
 Combat maneuver defense: 44
-Feats: Mythic Combat Reflexes, Great Fortitude, Greater Vital Strike, Improved Vital Strike, Mythic Iron Will, Lightning Reflexes, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (rusting grasp), Stand Still, Mythic Vital Strike
+Feats: Mythic Combat Reflexes, Great Fortitude, Greater Vital Strike, Improved Vital Strike, Mythic Iron Will, Lightning Reflexes, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (rusting grasp), Stand Still, Mythic Vital Strike
 Skills: Diplomacy +27, Intimidate +24, Knowledge (local, nature, planes) +24, Perception +26, Sense Motive +26, Spellcraft +24, Stealth +18, Swim +37
 Languages: Aquan, Common
 Special qualities: alter luck, bonded harbor, boon, liquid form
@@ -185,7 +185,7 @@ elemental. Yet, a portunus is sometimes willing to give some of its treasure to 
 recipients may never know who their benefactor is, as these gifts appear to be merely washed up on
 the beach.
 
-### Habitat
+### Habitat & Society
 
 On their native plane, portunuses are most often found where the Plane of Water borders other
 planes, playing among the storms where it meets the Plane of Air or hiding within the chasms where

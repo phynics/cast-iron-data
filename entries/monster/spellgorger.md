@@ -177,7 +177,7 @@ combines in just the right way to nourish these curious creatures.
 
 When they grow too large, spellgorgers reproduce through spontaneous fission.
 
-### Habitat
+### Habitat & Society
 
 Spellgorgers are remarkably intelligent and have an uncannily strong sense of self and personality.
 Scholars suspect that much of this is a side effect of the nature of their feeding-that when

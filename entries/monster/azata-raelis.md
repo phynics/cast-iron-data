@@ -77,7 +77,7 @@ Concentration: +16
 Constant: freedom of movement, nondetection
 At will: alter self
 Per day: 3/day: dimension door, modify memory (DC 17)\
-1/day: greater teleport, self plus 50 lbs. of objects only, plane shift (DC 21)
+1/day: greater teleport (self plus 50 lbs. of objects only), plane shift (DC 21)
 :::
 
 ::: statblock

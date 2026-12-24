@@ -156,7 +156,7 @@ over time, as long as the robot continues to function.
 
 **Family:** [Robot](ref/family/robot)
 
-### Habitat
+### Habitat & Society
 
 Wardens, like many robots found in Numeria, follow strict internal programming that guides their
 actions. Their special programming, however, is somewhat more flexible than that of other robots.

@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 1
 Concentration: +3
 At will: prestidigitation
-Per hour: dimension door, self plus 5 lbs. only
+Per hour: dimension door (self plus 5 lbs. only)
 :::
 
 ### Statistics

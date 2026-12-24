@@ -161,7 +161,7 @@ innocent man commit a brutal crime that was really the oni's own handiwork.
 
 **Family:** [Oni](ref/family/oni)
 
-### Habitat
+### Habitat & Society
 
 Nogitsune inhabit large urban areas, where they can have their pick of a nearly endless stream of
 victims. Occasionally they will inhabit a town or village in the countryside, but such locales are

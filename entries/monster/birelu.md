@@ -161,7 +161,7 @@ possessed body of a humanoid, though typically this is done to honor the humanoi
 they delight in such behavior, birelus never over-hunt an area, and they seem to have an innate
 sense about the state of the local ecology.
 
-### Habitat
+### Habitat & Society
 
 Birelus have no set habitat, nor do they hold territory, preferring instead to wander the wild
 places of the world. Birelus don't often intrude upon inhabited areas, though when they do, the

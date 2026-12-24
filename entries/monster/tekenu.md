@@ -154,7 +154,7 @@ help break down their victims. Of these organs, the tekenu shows particular affi
 the lungs first, as most adventurers discover a tekenu after being deceived by desiccated viscera
 they assume to be harmless.
 
-### Habitat
+### Habitat & Society
 
 Created in ritual chambers and tombs, most tekenus have no choice of where they are found. Only the
 most perverse of ancient nobility would have tekenu present in their final resting places. In the

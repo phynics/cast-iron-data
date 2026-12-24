@@ -73,7 +73,7 @@ Spec Att: constrict (3d6 plus withering), gnaw, pull (tentacles, 5 feet)
 title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +17
-At will: calm emotions (DC 16), charm monster (DC 18), clairaudience/clairvoyance, clairvoyance only, daze monster (DC 16), feather fall
+At will: calm emotions (DC 16), charm monster (DC 18), clairaudience/clairvoyance (clairvoyance only), daze monster (DC 16), feather fall
 Per day: 3/day: dispel magic, lightning bolt (DC 17)\
 1/day: dominate monster (DC 23)
 Per month: interplanetary teleport

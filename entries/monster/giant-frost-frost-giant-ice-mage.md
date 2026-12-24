@@ -75,7 +75,7 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +9
-Per day: 7/day: !_cold steel_, grant weapon or 50 ammunition [frost](ref/magic-enh/frost) weapon special ability for 3 rounds
+Per day: 7/day: _cold steel_ (grant weapon or 50 ammunition [frost](ref/magic-enh/frost) weapon special ability for 3 rounds)
 :::
 
 ::: statblock

@@ -141,7 +141,7 @@ required to stand in place for more than a few minutes. A labyrinth minotaur pre
 throughout the narrow, turning corridors of its maze-like hunting grounds, even into dead ends and
 back, searching for hints of intruders upon which it can vent its bestial fury.
 
-### Habitat
+### Habitat & Society
 
 The first minotaurs were created by Lamashtu, and the first and greatest of these creations was none
 other than Baphomet. These minotaurs came into existence on Golarion in the vast mazes beneath

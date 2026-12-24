@@ -140,7 +140,7 @@ A skapraun is not identical to the one from which it was born, but its psyche an
 always shaped in some way by the decisions its precursor made - and particularly by how the
 precursor met its end.
 
-### Habitat
+### Habitat & Society
 
 Skaprauns make their homes in rocky, mountainous areas where their physique gives them a distinct
 advantage over less agile beings. They live almost exclusively above the treeline, where their

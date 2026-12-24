@@ -79,9 +79,9 @@ Spec Att: crystal burst, crystallization, mythic magic (3/day), mythic power (10
 title = "Spell-Like Abilities"
 Caster level: 19
 Concentration: +27
-At will: dispel magic, greater teleport, self plus 50 lbs. of objects only, shatter (DC 20), statue (DC 25), stone shape, stone tell
+At will: dispel magic, greater teleport (self plus 50 lbs. of objects only), shatter (DC 20), statue (DC 25), stone shape, stone tell
 Per day: 3/day: command stone (DC 27), flesh to stone (DC 24), spike stones (DC 22), wall of stone\
-1/day: permanency, summon monster VII, earth elementals only, symbol of scrying
+1/day: permanency, summon monster VII (earth elementals only), symbol of scrying
 :::
 
 ::: statblock

@@ -76,7 +76,7 @@ At will: plant growth, speak with plants, thorny entanglement (DC 16), transport
 title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +17
-Per day: 9/day: rebuke death, 1d4+5
+Per day: 9/day: rebuke death (1d4+5)
 :::
 
 ::: statblock

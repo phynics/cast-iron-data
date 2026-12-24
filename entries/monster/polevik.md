@@ -70,7 +70,7 @@ Ranged: puffballs +9 (1d6 plus disease)
 title = "Spell-Like Abilities"
 Caster level: 7
 Concentration: +9
-Constant: speak with plants, fungi and mold only
+Constant: speak with plants (fungi and mold only)
 :::
 
 ### Statistics
@@ -153,7 +153,7 @@ the world beyond his immediate surroundings, and his paranoid nature gives him l
 learn more. Instead, he begins to enthusiastically cultivate the corpse-grown fungal colony that
 gave birth to him, adding it to the fungal garden of his long-decomposed predecessor.
 
-### Habitat
+### Habitat & Society
 
 Poleviks are solitary and reclusive creatures who consider fungi and molds to be both their closest
 friends and their most treasured possessions. Though they are able to communicate with all types of

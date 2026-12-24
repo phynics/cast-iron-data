@@ -75,9 +75,9 @@ Spec Att: pounce, rake (2 claws +7, 1d6+2), stunning claw (4/day, DC 15)
 title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +6
-At will: feather fall, self only, guidance, light
+At will: feather fall (self only), guidance, light
 Per day: 3/day: channel vigor, cure light wounds, true strike\
-1/day: bull's strength, dimension door, self plus 50 lbs. of objects only
+1/day: bull's strength, dimension door (self plus 50 lbs. of objects only)
 :::
 
 ### Statistics

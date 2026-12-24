@@ -86,7 +86,7 @@ Ability scores: Str 25, Dex 16, Con 22, Int 16, Wis 25, Cha 22
 Base attack bonus: +19
 Combat maneuver bonus: +27
 Combat maneuver defense: 40
-Feats: Combat Reflexes, Critical Focus, Hover, Improved Critical (claw), Intimidating Prowess, Lightning Reflexes, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (fireball), Staggering Critical, Wingover
+Feats: Combat Reflexes, Critical Focus, Hover, Improved Critical (claw), Intimidating Prowess, Lightning Reflexes, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (fireball), Staggering Critical, Wingover
 Skills: Bluff +28, Fly +19, Intimidate +35, Knowledge (arcana, planes) +25, Perception +37, Sense Motive +29, Spellcraft +25, Stealth +21
 Racial Modifiers: +8 Perception
 Languages: Abyssal; [telepathy](ref/umr/telepathy) 100 ft., _truespeech_

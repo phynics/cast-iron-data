@@ -78,7 +78,7 @@ title = "Spell-Like Abilities"
 Caster level: 29
 Concentration: +39
 Constant: air walk, freedom of movement, true seeing
-At will: black tentacles, control weather, create undead, mummies only, dream, greater dispel magic, insanity (DC 27), nightmare (DC 25), project image (DC 27), sending
+At will: black tentacles, control weather, create undead (mummies only), dream, greater dispel magic, insanity (DC 27), nightmare (DC 25), project image (DC 27), sending
 Per day: 3/day: demand (DC 28), earthquake, quickened feeblemind (DC 25), vortex (DC 27), weird (DC 29)\
 1/day: imprisonment (DC 29), storm of vengeance (DC 29), symbol of insanity (DC 28), tsunami (DC 29)
 :::
@@ -90,7 +90,7 @@ Ability scores: Str 52, Dex 33, Con 43, Int 29, Wis 32, Cha 30
 Base attack bonus: +26
 Combat maneuver bonus: +55 (+57 bull rush, +57 sunder)
 Combat maneuver defense: 87 (89 vs. bull rush, 89 vs. sunder, can't be tripped)
-Feats: Ability Focus (unspeakable presence), Awesome Blow, Combat Reflexes, Critical Focus, Dodge, Great Fortitude, Improved Bull Rush, Improved Critical (bite), Improved Critical (tentacle), Improved Initiative, Improved Sunder, Lightning Reflexes, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (feeblemind), Staggering Critical, Weapon Focus (bite), Weapon Focus (tentacle)
+Feats: Ability Focus (unspeakable presence), Awesome Blow, Combat Reflexes, Critical Focus, Dodge, Great Fortitude, Improved Bull Rush, Improved Critical (bite), Improved Critical (tentacle), Improved Initiative, Improved Sunder, Lightning Reflexes, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (feeblemind), Staggering Critical, Weapon Focus (bite), Weapon Focus (tentacle)
 Skills: Climb +59, Intimidate +48, Knowledge (arcana) +47, Knowledge (dungeoneering, geography, nature, planes, religion) +44, Perception +49, Sense Motive +46, Spellcraft +47, Swim +67, Use Magic Device +45
 Languages: Aklo, Aquan, Undercommon; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: [compression](ref/umr/compression), Great Old One traits, otherworldly insight

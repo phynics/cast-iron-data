@@ -72,7 +72,7 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 13
 Constant: fly
-At will: cone of cold (DC 20), ice storm, greater teleport, self plus 50 lbs. of objects only, persistent image (DC 20), wall of ice (DC 19)
+At will: cone of cold (DC 20), ice storm, greater teleport (self plus 50 lbs. of objects only), persistent image (DC 20), wall of ice (DC 19)
 Per day: 1/day: summon (level 4, 2 [bone devils](ref/monster/devil-bone-devil-osyluth), 50%)
 :::
 

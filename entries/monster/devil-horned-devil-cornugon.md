@@ -72,7 +72,7 @@ Space: 10
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 16
-At will: dispel chaos (DC 21), dispel good (DC 21), magic circle against good, greater teleport, self plus 50 lbs. of objects only, persistent image (DC 21)
+At will: dispel chaos (DC 21), dispel good (DC 21), magic circle against good, greater teleport (self plus 50 lbs. of objects only), persistent image (DC 21)
 Per day: 3/day: fireball (DC 19), lightning bolt (DC 19)\
 1/day: summon (level 6, 3 [barbed devils](ref/monster/devil-barbed-devil-hamatula), 35%)
 :::

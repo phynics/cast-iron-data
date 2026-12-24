@@ -162,7 +162,7 @@ sense of urgency and time than any particular affinity for animals.
 
 **Family:** [Angel](ref/family/angel)
 
-### Habitat
+### Habitat & Society
 
 As kuribus protect sacred areas, they are witness to, but rarely interact with, many different types
 of good-aligned outsiders. Unless these outsiders seek to cause harm, the kuribus see no reason to

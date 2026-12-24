@@ -19,7 +19,7 @@ subtypes = ["chaotic", "demon", "evil", "extraplanar", "incorporeal"]
 size = "medium"
 alignment = "chaotic evil"
 ac = "33/25/27"
-hp = "274~7d10+15d8+169~22"
+hp = "274 (22 HD; 7d10+15d8+169)"
 fortitude = "+17"
 reflex = "+16"
 will = "+19; +4 vs. blindness and charm"
@@ -53,7 +53,7 @@ Armor class: 33
 Touch: 25
 Flat-footed: 27
 AC modifiers: +8 armor, +8 deflection, +5 Dex, +1 dodge, +1 insight
-Hit points: 274 (7d10+15d8+169\~22)
+Hit points: 274 (22 HD; 7d10+15d8+169)
 Fort: +17
 Ref: +16
 Will: +19; +4 vs. blindness and charm
@@ -77,7 +77,7 @@ title = "Spell-Like Abilities"
 Caster level: 22
 Concentration: +30
 Per day: 3/day: quickened blindness/deafness (DC 20), charm person (DC 19)\
-1/day: !_dominate thrall_
+1/day: _dominate thrall_
 :::
 
 ::: statblock
@@ -85,14 +85,14 @@ title = "Spell-Like Abilities"
 Caster level: 15
 Concentration: +20
 At will: (15 rounds, DC 17)
-Per day: 8/day: !dazing touch, touch of darkness (7 rounds)
+Per day: 8/day: dazing touch, touch of darkness (7 rounds)
 :::
 
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +18
-At will: deeper darkness, fear (DC 22), greater teleport, self only, telekinesis (DC 23)
+At will: deeper darkness, fear (DC 22), greater teleport (self only), telekinesis (DC 23)
 Per day: 3/day: shadow conjuration (DC 22), shadow evocation (DC 23)\
 1/day: magic jar (DC 23), summon (level 3, 1 [shadow demon](ref/monster/demon-shadow-demon) 50%)
 :::
@@ -101,14 +101,14 @@ Per day: 3/day: shadow conjuration (DC 22), shadow evocation (DC 23)\
 title = "Prepared Spells"
 Caster level: 15
 Concentration: +20
-8th-level spells: demand^D^, 23, rift of ruin (DC 23)
+8th-level spells: demand^D^ (23), rift of ruin (DC 23)
 7th-level spells: quickened cure critical wounds, desctruction (DC 22), power word blind^D^
 6th-level spells: blade barrier (DC 21), quickened death knell (DC 17), geas/quest^D^, heal
-5th-level spells: breath of life, quickened command (DC 16), flame strike (DC 20), greater command (DC 20), slay living (DC 20), summon monster V^D^, summons 1d3 shadows
+5th-level spells: breath of life, quickened command (DC 16), flame strike (DC 20), greater command (DC 20), slay living (DC 20), summon monster V^D^ (summons 1d3 shadows)
 4th-level spells: cure critical wounds, discern lies (DC 19), poison (DC 19), sending, shadow conjuration^D^ (DC 19), unholy blight (DC 19)
-3rd-level spells: bestow curse (DC 18), cure serious wounds, 2, dispel magic, speak with dead (DC 18), suggestion^D^ (DC 18)
-2nd-level spells: blindness/deafness^D^ (DC 17, only to cause blindness), cure moderate wounds, 2, hold person (DC 17), silence (DC 17), undetectable alignment
-1st-level spells: charm person^D^ (DC 16), command (DC 16), cure light wounds, 5, divine favor
+3rd-level spells: bestow curse (DC 18), cure serious wounds (2), dispel magic, speak with dead (DC 18), suggestion^D^ (DC 18)
+2nd-level spells: blindness/deafness^D^ (DC 17, only to cause blindness), cure moderate wounds (2), hold person (DC 17), silence (DC 17), undetectable alignment
+1st-level spells: charm person^D^ (DC 16), command (DC 16), cure light wounds (5), divine favor
 Cantrips: bleed (DC 15), detect magic, guidance, read magic
 Domains: [Charm](ref/domain/charm), Darkness
 :::

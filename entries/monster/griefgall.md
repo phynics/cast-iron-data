@@ -73,7 +73,7 @@ title = "Psychic Magic"
 Caster level: 9
 Concentration: +11
 Power points: 12
-Psychoactive powers: crushing despair, 4 PE, DC 16, feast on fear, 5 PE, DC 17, miserable pity, affects host and self; 2 PE, DC 14, overwhelming grief, 4 PE, DC 16, terrible remorse, 4 PE, DC 16
+Psychoactive powers: crushing despair (4 PE, DC 16), feast on fear (5 PE, DC 17), miserable pity (affects host and self; 2 PE, DC 14), overwhelming grief (4 PE, DC 16), terrible remorse (4 PE, DC 16)
 :::
 
 ### Statistics

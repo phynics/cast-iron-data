@@ -73,7 +73,7 @@ Space: 10
 title = "Spell-Like Abilities"
 Caster level: 14
 Concentration: +17
-At will: control water, obscuring mist, speak with animals, fish only, water breathing
+At will: control water, obscuring mist, speak with animals (fish only), water breathing
 :::
 
 ::: statblock

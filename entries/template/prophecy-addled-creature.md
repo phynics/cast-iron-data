@@ -32,4 +32,4 @@ not, the creature gains the following special quality.
 
 > **Prophetic Insight (Su):** Three times per day as an immediate action, the prophecy-addled
 > creature can reroll any one d20 roll that it has just made before the results of the roll are
-> revealed. It must take the result of the reroll, even if it's worse than the original rol
+> revealed. It must take the result of the reroll, even if it's worse than the original roll.

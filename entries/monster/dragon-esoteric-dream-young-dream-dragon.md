@@ -73,7 +73,7 @@ title = "Psychic Magic"
 Caster level: 1
 Concentration: +5
 Power points: 5
-Psychoactive powers: lullaby, 0 PE, DC 14, mirror strike, 1 PE
+Psychoactive powers: lullaby (0 PE, DC 14), mirror strike (1 PE)
 :::
 
 ::: statblock

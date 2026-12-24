@@ -162,7 +162,7 @@ spontaneously, especially when diseased trees die within an area contaminated by
 A cleric of 20th level who serves a deity with the Death, Destruction, or Plant domain can use the
 create greater undead spell to create copsewights from trees killed by blight or disease.
 
-### Habitat
+### Habitat & Society
 
 Copsewights are usually found in large forests. Even there, they are blessedly rare. With its
 ability to spread contagion and create more of its kind from the trees it kills, even one copsewight

@@ -78,7 +78,7 @@ Spec Att: anatomical undoing, lunar rays, stunning fist (6/day, DC 18)
 title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +26; Wisdom-based
-At will: greater teleport, self only, plane shift, self only
+At will: greater teleport (self only), plane shift (self only)
 :::
 
 ::: statblock
@@ -86,7 +86,7 @@ title = "Psychic Magic"
 Caster level: 18
 Concentration: +26; Wisdom-based
 Power points: 45
-Psychoactive powers: aversion, 2 PE, DC 20, awaken, 5 PE, awaken construct, 6 PE, babble, 3 PE, DC 21, ego whip V, 7 PE, DC 25, greater synaptic pulse, 5 PE, DC 23, mind thrust VI, 6 PE, DC 24, mindwipe, 4 PE, DC 22, psychic image, 9 PE, psychic surgery, 6 PE, synapse overload, 5 PE, DC 23
+Psychoactive powers: aversion (2 PE, DC 20), awaken (5 PE), awaken construct (6 PE), babble (3 PE, DC 21), ego whip V (7 PE, DC 25), greater synaptic pulse (5 PE, DC 23), mind thrust VI (6 PE, DC 24), mindwipe (4 PE, DC 22), psychic image (9 PE), psychic surgery (6 PE), synapse overload (5 PE, DC 23)
 :::
 
 ### Statistics

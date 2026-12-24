@@ -83,7 +83,7 @@ Ability scores: Str -, Dex 28, Con -, Int 18, Wis 20, Cha 23
 Base attack bonus: +19
 Combat maneuver bonus: +28
 Combat maneuver defense: 45
-Feats: Ability Focus (time shift), Alertness, Combat Casting, Combat Expertise, Combat Reflexes, Dodge, Flyby Attack, Hover, Improved Initiative, Lunge, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (deja vu), Stand Still
+Feats: Ability Focus (time shift), Alertness, Combat Casting, Combat Expertise, Combat Reflexes, Dodge, Flyby Attack, Hover, Improved Initiative, Lunge, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (deja vu), Stand Still
 Skills: Acrobatics +25, Diplomacy +25, Fly +36, Intimidate +28, Knowledge (arcana) +23, Knowledge (dungeoneering, planes) +18, Knowledge (history) +24, Perception +37, Sense Motive +37, Spellcraft +23, Stealth +20
 Languages: Ancient Osiriani, Azlanti, Common, Cyclops, Thassilonian
 :::
@@ -167,7 +167,7 @@ power for her own use. In such cases, the sleeper is usually tricked into enteri
 promises of immortality, after which its malice and fury are only increased by the betrayal. A
 fluxwraith does not remain subservient to any master, and it invariably overpowers its creator.
 
-### Habitat
+### Habitat & Society
 
 Though no one knows why, fluxwraiths rarely drift far from the damaged sleeping chambers that
 spawned them. Some might harbor an unconscious hope that their pods might be repaired, enabling them

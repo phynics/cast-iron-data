@@ -162,7 +162,7 @@ tradition prevents an outlander from learning the spell. A mirror man can't atte
 unwanted connection, and its only recourse when used as an ambulatory sensor for someone
 unauthorized is to cover its face and send a warning to the witch who governs it.
 
-### Habitat
+### Habitat & Society
 
 For centuries, the Iron Guard observed and recorded events in Whitethrone; its members nominally
 served the Jadwiga but their true allegiance was to Baba Yaga - a fact that did not go unnoticed by

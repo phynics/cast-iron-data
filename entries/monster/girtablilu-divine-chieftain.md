@@ -72,7 +72,7 @@ Spec Att: constrict (1d6+5), poison (DC 27), wild shape 4/day
 title = "Spell-Like Abilities"
 Caster level: 10
 Concentration: +13
-Per day: 1/day: summon nature's ally V, 1d3 giant scorpions
+Per day: 1/day: summon nature's ally V (1d3 giant scorpions)
 :::
 
 ::: statblock

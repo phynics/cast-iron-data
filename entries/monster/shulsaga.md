@@ -71,7 +71,7 @@ Spec Att: astral recoil
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +1
-Per day: 3/day: floating disk, see below, shield, spiritual weapon
+Per day: 3/day: floating disk (see below), shield, spiritual weapon
 :::
 
 ### Statistics

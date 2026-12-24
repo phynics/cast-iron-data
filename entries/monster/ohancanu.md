@@ -140,7 +140,7 @@ hair regrows.
 Ohancanus are surprisingly nimble, given their great size, and are naturally athletic. They are
 agile climbers, can swim well, and can walk at a constant, plodding pace for days without tiring.
 
-### Habitat
+### Habitat & Society
 
 Ohancanus inhabit old-growth forests such as the Verduran Forest and the Fangwood. They wander the
 forest throughout their lives, searching for civilized structures to destroy, creatures to

@@ -74,7 +74,7 @@ title = "Spellcasting"
 Caster level: 8
 3rd-level spells: fly, haste
 2nd-level spells: barkskin, cat's grace, false life, invisibility, resist energy
-1st-level spells: bomber's eye, expeditious retreat, shield, true strike, 2
+1st-level spells: bomber's eye, expeditious retreat, shield, true strike (2)
 :::
 
 ### Tactics

@@ -170,7 +170,7 @@ relictners to stalk prey within their domiciles, as they can usually find surviv
 
 **Family:** [Mortic](ref/family/mortic)
 
-### Habitat
+### Habitat & Society
 
 A few relictners try to hide in larger dwarven society, though their destructive aura makes it
 difficult: people tend to notice when fine dwarven workmanship falls to pieces in a matter of weeks.

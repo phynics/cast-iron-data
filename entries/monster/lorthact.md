@@ -88,7 +88,7 @@ Ability scores: Str 22, Dex 33, Con 35, Int 30, Wis 26, Cha 37
 Base attack bonus: +32
 Combat maneuver bonus: +38
 Combat maneuver defense: 65
-Feats: Deflect Arrows, Destructive Dispel, Dispel Synergy, Dodge, Empower [Spell-Like Ability](ref/umr/spell-like-abilities) (horrid wilting), Flyby Attack, Great Fortitude, Greater Spell Penetration, Improved Great Fortitude, Improved Unarmed Strike, Iron Will, Power Attack, Quicken Spell-Like Ability (greater dispel magic), Spell Penetration, Weapon Finesse, Weapon Focus (claw)
+Feats: Deflect Arrows, Destructive Dispel, Dispel Synergy, Dodge, [Empower Spell-Like Ability](ref/feat/empower-spell-like-ability) (horrid wilting), Flyby Attack, Great Fortitude, Greater Spell Penetration, Improved Great Fortitude, Improved Unarmed Strike, Iron Will, Power Attack, Quicken Spell-Like Ability (greater dispel magic), Spell Penetration, Weapon Finesse, Weapon Focus (claw)
 Skills: Acrobatics +36, Bluff +48, Craft (alchemy) +30, Diplomacy +48, Disguise +48, Fly +23, Intimidate +45, Knowledge (arcana) +45, Knowledge (planes) +45, Knowledge (dungeoneering) +20, Knowledge (engineering) +20, Knowledge (geography) +20, Knowledge (nobility) +20, Knowledge (religion) +20, Knowledge (history) +30, Knowledge (local) +30, Perception +43, Perform (act) +23, Sense Motive +30, Sleight of Hand +30, Spellcraft +45, Stealth +46, Use Magic Device +45
 Languages: Abyssal, Aklo, Azlanti, Celestial, Common, Draconic, Dwarven, Elven, Giant, Ignan, Infernal, Undercommon; [telepathy](ref/umr/telepathy) 300 ft.
 Special qualities: infernal duke traits, temporal anomaly

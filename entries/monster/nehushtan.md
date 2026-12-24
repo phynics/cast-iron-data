@@ -70,7 +70,7 @@ Spec Att: poison
 title = "Spell-Like Abilities"
 Caster level: 3
 Concentration: +4
-At will: diagnose disease, speak with animals, snakes only
+At will: diagnose disease, speak with animals (snakes only)
 Per day: 3/day: hypnotism (DC 12), remove sickness, sanctuary (DC 12)\
 1/day: neutralize poison, remove disease
 :::
@@ -165,7 +165,7 @@ individuals shedding at different times. Nonetheless, many hunters intensify the
 during the weeks preceding and following Sarenrae's holy days, hoping to gain favor from the goddess
 in the form of nehushtan skin.
 
-### Habitat
+### Habitat & Society
 
 The temperaments of nehushtans vary. Some congregate in large extended families, while others
 associate with other nehushtans only long enough to breed and raise young. A nehushtan mother lays a

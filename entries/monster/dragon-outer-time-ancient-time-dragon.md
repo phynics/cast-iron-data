@@ -86,7 +86,7 @@ Concentration: +21
 3rd-level spells: 7/day: blink, dispel magic, slow (DC 19), tongues
 2nd-level spells: 8/day: arcane lock, blindness/deafness (DC 18), blur, detect thoughts (DC 18), memory lapse (DC 18)
 1st-level spells: 8/day: erase, feather fall, identify, mage armor, magic missile
-Cantrips: At will: light, mage hand, message, read magic, =5 more
+Cantrips: At will: light, mage hand, message, read magic, 5 more
 :::
 
 ### Statistics

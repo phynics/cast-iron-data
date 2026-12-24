@@ -146,7 +146,7 @@ being. Zanas tend to be tall and athletically built with slightly pointed ears a
 eyes. They are usually clad in light clothing or wear no clothing at all. When threatened or moved
 to defend others, they can conjure forth armor and weapons with but a simple thought.
 
-### Habitat
+### Habitat & Society
 
 A zana calls a single mountain home, though not all mountains host one. Why one mountain hosts one
 of these fey and another will not is a mystery. Those mountains that do are known as places of

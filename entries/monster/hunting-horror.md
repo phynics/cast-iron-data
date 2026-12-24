@@ -76,7 +76,7 @@ Caster level: 14
 Concentration: +19
 Constant: detect scrying, freedom of movement
 At will: gaseous form, locate creature, locate object, telekinesis (DC 20)
-Per day: 3/day: demand (DC 23), limited wish, to duplicate sorcerer/wizard spells of 6th level or lower only\
+Per day: 3/day: demand (DC 23), limited wish (to duplicate sorcerer/wizard spells of 6th level or lower only)\
 1/day: discern location, ethereal jaunt, scrying (DC 19), vision
 Per year: interplanetary teleport
 :::
@@ -186,7 +186,7 @@ slithers with great speed through the air. The material that composes their bodi
 supernatural, for although they burn like straw when exposed to sunlight, their hide is thick and
 difficult to damage with most weapons; only magical blades have a chance of fully penetrating it.
 
-### Habitat
+### Habitat & Society
 
 Hunting horrors are often called on to perform tasks for wizards or priests, but they are themselves
 notable scholars of magic. While very few ever bother to become actual spellcasters, their ability

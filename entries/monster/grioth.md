@@ -72,7 +72,7 @@ title = "Psychic Magic"
 Caster level: 1
 Concentration: +2
 Power points: 6
-Psychoactive powers: daze monster, 2 PE, DC 13, detect magic, 0 PE, id insinuation I, 2 PE, DC 13, mage hand, 0 PE, open/close, 0 PE
+Psychoactive powers: daze monster (2 PE, DC 13), detect magic (0 PE), id insinuation I (2 PE, DC 13), mage hand (0 PE), open/close (0 PE)
 :::
 
 ### Statistics

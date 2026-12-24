@@ -90,7 +90,7 @@ Ability scores: Str 38, Dex 35, Con 38, Int 35, Wis 34, Cha 27
 Base attack bonus: +29
 Combat maneuver bonus: +44 (+52 grapple, +48 trip)
 Combat maneuver defense: 84 (86 vs. trip)
-Feats: Combat Expertise, Combat Reflexes, Critical Focus, Flyby Attack, Greater Trip, Greater Vital Strike, Improved Critical (slam), Improved Initiative, Improved Trip, Improved Vital Strike, Multiattack, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (heal), Staggering Critical, Vital Strike
+Feats: Combat Expertise, Combat Reflexes, Critical Focus, Flyby Attack, Greater Trip, Greater Vital Strike, Improved Critical (slam), Improved Initiative, Improved Trip, Improved Vital Strike, Multiattack, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (heal), Staggering Critical, Vital Strike
 Skills: Acrobatics +41 (+53 when jumping), Bluff +40, Diplomacy +40, Disguise +37, Fly +50, Intimidate +40, Knowledge (arcana, planes) +44, Knowledge (dungeoneering, history, local, nobility, religion) +41, Perception +44, Sense Motive +44, Spellcraft +44, Stealth +40, Use Magic Device +37
 Languages: Abyssal, Aklo, Celestial, Draconic, Infernal; [telepathy](ref/umr/telepathy) 300 ft., _[tongues](ref/spell/tongues)_
 Special qualities: discorporate, master of symbols, tenacious

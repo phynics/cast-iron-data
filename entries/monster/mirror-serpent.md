@@ -161,7 +161,7 @@ order to hide their movements and strike from a new vantage point. They use thei
 separate their foes and attempt to fling them into water, where the serpents can take advantage of
 their superior mobility.
 
-### Habitat
+### Habitat & Society
 
 Most mirror serpents lair near or within ancient Azlanti ruins so they can seek out and collect
 treasures and trinkets that lie forgotten among Earthfall's devastation. Each lair is usually

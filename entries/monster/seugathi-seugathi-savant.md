@@ -74,7 +74,7 @@ title = "Psychic Magic"
 Caster level: 15
 Concentration: +19
 Power points: 12
-Psychoactive powers: anticipate thoughts, 2 PE, DC 16, detect thoughts, 2 PE, DC 16, levitate, 2 PE, mental barrier IV, 5 PE, mind fog, 5 PE, DC 19, psychic crush I, 5 PE, DC 19, suggestion, 2 PE, DC 17
+Psychoactive powers: anticipate thoughts (2 PE, DC 16), detect thoughts (2 PE, DC 16), levitate (2 PE), mental barrier IV (5 PE), mind fog (5 PE, DC 19), psychic crush I (5 PE, DC 19), suggestion (2 PE, DC 17)
 :::
 
 ### Statistics

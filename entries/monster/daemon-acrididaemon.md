@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 14
 Concentration: +19
 Constant: detect good, detect magic, see invisibility
-At will: feast of ashes (DC 17), greater teleport, self plus 50 lbs. of objects only, putrefy food and drink
+At will: feast of ashes (DC 17), greater teleport (self plus 50 lbs. of objects only), putrefy food and drink
 Per day: 3/day: sirocco (DC 21), summon swarm\
 1/day: horrid wilting (DC 23)
 :::

@@ -76,7 +76,7 @@ Caster level: 14
 Concentration: +13
 At will: stone shape
 Per day: 3/day: spike stones (DC 13), stone tell\
-1/day: earthquake (DC 17), flesh to stone (DC 15), summon monster VIII, earth elemental only
+1/day: earthquake (DC 17), flesh to stone (DC 15), summon monster VIII (earth elemental only)
 :::
 
 ### Statistics

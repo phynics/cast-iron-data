@@ -73,7 +73,7 @@ Spec Att: bleed (1d6), favored enemy (all humanoids +10), ironwood mastery
 title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +25
-Constant: blur, haste, self only, protection from evil, protection from law, speak with animals, speak with plants
+Constant: blur, haste (self only), protection from evil, protection from law, speak with animals, speak with plants
 At will: whispering wind
 Per day: 3/day: animate plants, black tentacles, cure critical wounds, haste, ironwood, move earth, plant growth, summon nature's ally VI, summon (level 6, 1d4+1 centaurs or 1 treant 100%), tree stride\
 1/day: finger of death (DC 23), repel metal or stone, summon nature's ally IX

@@ -173,7 +173,7 @@ reproduce by a strange sort of mitosis, where two creatures merge to create comp
 structures and concepts before splitting a portion off each of their malleable bodies to create a
 new unique rune that contains the knowledge of both parent runes.
 
-### Habitat
+### Habitat & Society
 
 Most commonly found in deserted ruins - in particular old alchemical labs, forgotten temples, and
 musty libraries - living runes prefer to live isolated existences, feeding on lost knowledge,

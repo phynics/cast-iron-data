@@ -77,7 +77,7 @@ Caster level: 11
 Concentration: +15
 At will: ghost sound (DC 14), grave tell, greater invisibility, hide from undead (DC 15), minor image (DC 16), searing light, whispering wind
 Per day: 3/day: fog cloud, mage's faithful hound, mirage arcana (DC 19), speak with dead (DC 17), waves of fatigue\
-1/day: gate, to the Boneyard or Material Plane only; planar travel only
+1/day: gate (to the Boneyard or Material Plane only; planar travel only)
 :::
 
 ### Statistics
@@ -185,7 +185,7 @@ children, whispering plants, shuddering gravestones, living statuary, pale doppe
 weather, and other eerie phenomena are typically more than enough to give a graveyard a haunted
 reputation.
 
-### Habitat
+### Habitat & Society
 
 A kere's exact methods usually matter little, as they tend to keep to more vulnerable, remote
 cemeteries, and prove most active when night cloaks the dark deeds of trespassers. But,

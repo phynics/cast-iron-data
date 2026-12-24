@@ -72,7 +72,7 @@ title = "Spell-Like Abilities"
 Caster level: 5
 Concentration: +8
 Per day: 6/day: touch of chaos\
-6/day: touch of evil, 2 rounds
+6/day: touch of evil (2 rounds)
 :::
 
 ::: statblock
@@ -81,7 +81,7 @@ Caster level: 5
 Concentration: +8
 3rd-level spells: bestow curse (DC 16), blindness/deafness (DC 16), magic circle against good^D^
 2nd-level spells: aid, align weapon^D^, desecrate, silence (DC 15)
-1st-level spells: bane (DC 14), cure light wounds, 2, magic stone, protection from good^D^
+1st-level spells: bane (DC 14), cure light wounds (2), magic stone, protection from good^D^
 Cantrips: bleed (DC 13), detect magic, detect poison, purify food and drink
 Domains: Chaos, Evil
 :::

@@ -87,7 +87,7 @@ Ability scores: Str 46, Dex 11, Con 27, Int 13, Wis 24, Cha 18
 Base attack bonus: +18
 Combat maneuver bonus: +40 (+44 bull rush)
 Combat maneuver defense: 50 (52 vs. bull rush)
-Feats: Awesome Blow, Combat Casting, Greater Bull Rush, Greater Vital Strike, Improved Bull Rush, Improved Vital Strike, Martial Weapon Proficiency (longsword), Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (harm, heal), Skill Focus (Perception), Vital Strike, Weapon Focus (longsword)
+Feats: Awesome Blow, Combat Casting, Greater Bull Rush, Greater Vital Strike, Improved Bull Rush, Improved Vital Strike, Martial Weapon Proficiency (longsword), Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (harm, heal), Skill Focus (Perception), Vital Strike, Weapon Focus (longsword)
 Skills: Intimidate +32, Knowledge (arcana) +16, Knowledge (geography) +11, Perception +41
 Languages: Aklo, Common, Giant
 Special qualities: eclipse empowered

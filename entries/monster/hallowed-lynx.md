@@ -82,7 +82,7 @@ Ability scores: Str 12, Dex 21, Con 19, Int 4, Wis 10, Cha 21
 Base attack bonus: +23
 Combat maneuver bonus: +23
 Combat maneuver defense: 39 (43 vs. trip)
-Feats: Dodge, Following Step, Iron Will, Lightning Reflexes, Mobility, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (dispel magic), Skill Focus (Acrobatics), Spring Attack, Step Up, Step Up And Strike, Toughness, Weapon Finesse
+Feats: Dodge, Following Step, Iron Will, Lightning Reflexes, Mobility, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (dispel magic), Skill Focus (Acrobatics), Spring Attack, Step Up, Step Up And Strike, Toughness, Weapon Finesse
 Skills: Acrobatics +37 (+41 when jumping), Climb +9
 Languages: Azlanti, Thassilonian (can't speak)
 :::
@@ -166,7 +166,7 @@ scholars conclude that hallowed lynxes met their end along with the empire that 
 the creatures are known from only a handful of surviving mosaics, engravings, and other artwork, and
 occasional references in written documents that have connected the image with their name.
 
-### Habitat
+### Habitat & Society
 
 Much like other lynxes, the hallowed lynx is a solitary creature. Some form bonds with their
 keepers, with records suggesting that Sorshen had a particularly powerful hallowed lynx that

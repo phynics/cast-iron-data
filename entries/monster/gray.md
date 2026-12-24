@@ -75,7 +75,7 @@ title = "Psychic Magic"
 Caster level: 5
 Concentration: +9
 Power points: 7
-Psychoactive powers: anticipate thoughts, 2 PE, DC 16, mind thrust II, 2 PE, DC 16, sleep, 1 PE, DC 15
+Psychoactive powers: anticipate thoughts (2 PE, DC 16), mind thrust II (2 PE, DC 16), sleep (1 PE, DC 15)
 :::
 
 ### Statistics

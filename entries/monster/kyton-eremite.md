@@ -72,8 +72,8 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +31
 Constant: true seeing
-At will: greater teleport, self plus 50 lbs. of objects only, inflict critical wounds (DC 25), shadow walk, telekinesis (DC 26)
-Per day: 3/day: blade barrier (DC 27), dimensional lock, forcecage (DC 28), greater shadow evocation (DC 29), heal, self only, insanity (DC 28), mass inflict critical wounds (DC 29), plane shift (DC 28), shades (DC 30), symbol of pain (DC 26), wall of force\
+At will: greater teleport (self plus 50 lbs. of objects only), inflict critical wounds (DC 25), shadow walk, telekinesis (DC 26)
+Per day: 3/day: blade barrier (DC 27), dimensional lock, forcecage (DC 28), greater shadow evocation (DC 29), heal (self only), insanity (DC 28), mass inflict critical wounds (DC 29), plane shift (DC 28), shades (DC 30), symbol of pain (DC 26), wall of force\
 1/day: binding (DC 29), trap the soul (DC 29)
 :::
 

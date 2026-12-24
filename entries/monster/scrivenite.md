@@ -188,7 +188,7 @@ worlds deeply upsetting. But keeping to their routines also breeds ignorance, an
 scrivenite to vast swathes of unrecorded experience that it can eagerly absorb. They answer summons
 and make forays into other worlds because they need (and secretly relish) these unexplored places.
 
-### Habitat
+### Habitat & Society
 
 Less a society of their own and more a client race of axiomites, scrivenites work to support the
 infrastructure of the Eternal City of Axis. Left to their own devices, the awkward outsiders form

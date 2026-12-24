@@ -73,7 +73,7 @@ Spec Att: bardic performance, show stopper
 title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +15
-At will: deathwatch, greater teleport, self plus 50 lbs. of objects only, invisibility, self only
+At will: deathwatch, greater teleport (self plus 50 lbs. of objects only), invisibility (self only)
 Per day: 3/day: good hope, heroes' feast\
 1/day: irresistible dance (DC 20), modify memory (DC 18)
 :::
@@ -168,7 +168,7 @@ resort.
 
 **Family:** [Psychopomp](ref/family/psychopomp)
 
-### Habitat
+### Habitat & Society
 
 A calaca's prime directive is to discreetly dissuade any survivors who might consider necromancy or
 other unnatural means of reviving the dead. Calacas accomplish this through tact and persuasion, not

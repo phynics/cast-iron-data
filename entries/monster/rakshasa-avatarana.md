@@ -72,7 +72,7 @@ title = "Psychic Magic"
 Caster level: 12
 Concentration: +16
 Power points: 20
-Psychoactive powers: detect magic, 0 PE, dimension door, 4 PE, dispel magic, 3 PE, displacement, 3 PE, dominate person, 5 PE, DC 19, ego whip III, 5 PE, DC 19, expeditious retreat, 1 PE, greater invisibility, 4 PE, mage hand, 0 PE, mind thrust V, 5 PE, DC 19, misdirection, 2 PE, DC 16, psychic crush I, 5 PE, DC 19, ray of enfeeblement, 1 PE, DC 15, see invisibility, 2 PE, spider climb, 2 PE, telekinesis, 5 PE, DC 19
+Psychoactive powers: detect magic (0 PE), dimension door (4 PE), dispel magic (3 PE), displacement (3 PE), dominate person (5 PE, DC 19), ego whip III (5 PE, DC 19), expeditious retreat (1 PE), greater invisibility (4 PE), mage hand (0 PE), mind thrust V (5 PE, DC 19), misdirection (2 PE, DC 16), psychic crush I (5 PE, DC 19), ray of enfeeblement (1 PE, DC 15), see invisibility (2 PE), spider climb (2 PE), telekinesis (5 PE, DC 19)
 :::
 
 ### Statistics

@@ -72,7 +72,7 @@ Ranged: light crossbow +0 (1d8/19-20)
 ::: statblock
 title = "Spell-Like Abilities"
 Caster level: 3
-Per day: 1/day: enlarge person, self only, invisibility, self only
+Per day: 1/day: enlarge person (self only), invisibility (self only)
 :::
 
 ### Statistics

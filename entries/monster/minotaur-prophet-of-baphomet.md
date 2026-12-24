@@ -72,8 +72,8 @@ Spec Att: channel negative energy (3/day, DC 15, 6d6), scythe of evil (5 rounds,
 title = "Spell-Like Abilities"
 Caster level: 11
 Concentration: +15
-Per day: 7/day: touch of evil, 5 rounds\
-7/day: strength surge, +5
+Per day: 7/day: touch of evil (5 rounds)\
+7/day: strength surge (+5)
 :::
 
 ::: statblock

@@ -88,10 +88,10 @@ Caster level: 20
 Concentration: +30
 9th-level spells: gate, mass heal (DC 29), miracle, overwhelming presence (DC 29), quickened righteous might
 8th-level spells: antimagic field, discern location, quickened divine power, fickle winds, greater command (DC 25), plane shift (DC 25), serenity (DC 25)
-4th-level spells: death ward, dismissal (DC 24), divine power, freedom of movement, greater magic weapon, 2
+4th-level spells: death ward, dismissal (DC 24), divine power, freedom of movement, greater magic weapon (2)
 3rd-level spells: daylight, invisibility purge, locate object, prayer, stone shape, wind wall
-2nd-level spells: consecrate, find traps, grace, 2, make whole, remove paralysis, silence (DC 22)
-1st-level spells: bless, divine favor, endure elements, obscuring mist, 2, remove sickness, shield of faith
+2nd-level spells: consecrate, find traps, grace (2), make whole, remove paralysis, silence (DC 22)
+1st-level spells: bless, divine favor, endure elements, obscuring mist (2), remove sickness, shield of faith
 Cantrips: create water, detect magic, guidance, purify food and drink
 :::
 

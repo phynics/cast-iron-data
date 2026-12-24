@@ -79,7 +79,7 @@ Spec Att: infernal wound
 title = "Spell-Like Abilities"
 Caster level: 16
 Concentration: +23
-At will: gaseous form, greater invisibility (DC 21), greater teleport, self plus 50 lbs. of objects only, scorching ray, whispering wind
+At will: gaseous form, greater invisibility (DC 21), greater teleport (self plus 50 lbs. of objects only), scorching ray, whispering wind
 Per day: 3/day: blasphemy (DC 24), dispel magic, ethereal jaunt, harm (DC 23), heal (DC 23), hold monster (DC 22), wall of stone\
 1/day: greater scrying (DC 21), summon (level 7, [horned devil](ref/monster/devil-horned-devil-cornugon) 60%), unhallow
 :::

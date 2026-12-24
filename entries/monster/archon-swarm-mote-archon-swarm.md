@@ -78,7 +78,7 @@ title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +22
 Constant: deathwatch, magic circle against evil
-At will: detect evil, greater teleport, self only
+At will: detect evil, greater teleport (self only)
 Per day: 7/day: lesser restoration\
 5/day: mass cure light wounds, neutralize poison\
 3/day: greater restoration, heal
@@ -163,7 +163,7 @@ edges, a darting swarm of the creatures can shred skin; however, the swarm has s
 over its component motes for it to flay enemies but leave allies unharmed. When infuriated, the
 individual components of the swarm oscillate rapidly until their rage ignites them.
 
-### Habitat
+### Habitat & Society
 
 Mote archon swarms are rarely found outside of Heaven, where they tend to injured angels and archons
 in the wide pavilions that celestials use as hospitals. Celestial armies commission mote archon

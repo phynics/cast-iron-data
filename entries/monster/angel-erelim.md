@@ -158,7 +158,7 @@ to covet anything, it is the title of deva.
 
 **Family:** [Angel](ref/family/angel)
 
-### Habitat
+### Habitat & Society
 
 Erelims are best suited for combat on the open fields of battle in large-scale conflicts between the
 forces of good and evil. They depend heavily on their shining mounts' projections of their own

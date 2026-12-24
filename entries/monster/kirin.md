@@ -74,7 +74,7 @@ Caster level: 9
 Concentration: +15
 Constant: detect evil, water walk
 At will: gaseous form, gust of wind
-Per day: 1/day: break enchantment, create food and water, major creation, wind walk, self only
+Per day: 1/day: break enchantment, create food and water, major creation, wind walk (self only)
 :::
 
 ::: statblock

@@ -163,7 +163,7 @@ Galluvixes in a region with plenty of action and intrigue can become a valuable 
 information to adventurers who know where to look and don't dismiss the intelligence of these
 creatures.
 
-### Habitat
+### Habitat & Society
 
 Galluvixes tend to live on the outskirts of farming communities or in lightly wooded areas with
 plenty of game. However, they are adaptable creatures that can make do in wild or urban settings on

@@ -88,12 +88,12 @@ Concentration: +25
 9th-level spells: foresight
 8th-level spells: finger of death (DC 26), mass cure serious wounds, word of recall
 7th-level spells: control weather, fire storm (DC 25), heal, sunbeam (DC 25)
-6th-level spells: greater dispel magic, 2, move earth, transport via plants, 2
+6th-level spells: greater dispel magic (2), move earth, transport via plants (2)
 5th-level spells: baleful polymorph (DC 23), call lightning storm (DC 23), death ward, tree stride, wall of thorns
-4th-level spells: air walk, cure serious wounds, 2, dispel magic, flame strike (DC 22), freedom of movement
-3rd-level spells: cure moderate wounds, 2, daylight, snare, spike growth, wind wall
+4th-level spells: air walk, cure serious wounds (2), dispel magic, flame strike (DC 22), freedom of movement
+3rd-level spells: cure moderate wounds (2), daylight, snare, spike growth, wind wall
 2nd-level spells: barkskin, hold animal (DC 20), lesser restoration, resist energy, stone call, tree shape
-1st-level spells: cure light wounds, 2, entangle (DC 19), faerie fire, obscuring mist, produce flame
+1st-level spells: cure light wounds (2), entangle (DC 19), faerie fire, obscuring mist, produce flame
 Cantrips: detect magic, guidance, mending, stabilize
 :::
 
@@ -104,7 +104,7 @@ Ability scores: Str 33, Dex 25, Con 28, Int 22, Wis 26, Cha 27
 Base attack bonus: +13
 Combat maneuver bonus: +24
 Combat maneuver defense: 50
-Feats: Blind-Fight, Combat Reflexes, Critical Focus, Dodge, Furious Focus, Great Fortitude, Improved Critical (glaive), Improved Initiative, Power Attack, Quicken [Spell-Like Ability](ref/umr/spell-like-abilities) (charm monster), Step Up, Tiring Critical, Weapon Focus (glaive)
+Feats: Blind-Fight, Combat Reflexes, Critical Focus, Dodge, Furious Focus, Great Fortitude, Improved Critical (glaive), Improved Initiative, Power Attack, [Quicken Spell-Like Ability](ref/feat/quicken-spell-like-ability) (charm monster), Step Up, Tiring Critical, Weapon Focus (glaive)
 Skills: Acrobatics +36, Diplomacy +37, Intimidate +34, Knowledge (geography, nature) +35, Perception +37, Perform (wind) +37, Ride +33, Sense Motive +37, Stealth +36, Survival +34, Use Magic Device +37
 Languages: Aklo, Common, Draconic, Sylvan; _speak with animals, speak with plants_
 Special qualities: planar acclimation, wild hunt link

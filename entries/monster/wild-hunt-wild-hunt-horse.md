@@ -76,7 +76,7 @@ title = "Spell-Like Abilities"
 Caster level: 13
 Concentration: +16
 Constant: air walk, freedom of movement, know direction, speak with animals, speak with plants
-At will: transport via plants, self and rider only
+At will: transport via plants (self and rider only)
 Per day: 3/day: stone tell
 :::
 

@@ -74,7 +74,7 @@ title = "Spell-Like Abilities"
 Caster level: 14
 Concentration: +18
 Constant: freedom of movement
-Per day: 3/day: aqueous orb (DC 17), control winds (DC 19), shout (DC 18), summon nature's ally VII, swimming creatures only, water breathing\
+Per day: 3/day: aqueous orb (DC 17), control winds (DC 19), shout (DC 18), summon nature's ally VII (swimming creatures only), water breathing\
 1/day: vortex (DC 20)
 :::
 

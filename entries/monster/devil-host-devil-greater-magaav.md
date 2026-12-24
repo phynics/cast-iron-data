@@ -79,7 +79,7 @@ title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +12
 Constant: detect magic
-At will: greater teleport, self plus 50 lbs. of objects only
+At will: greater teleport (self plus 50 lbs. of objects only)
 Per day: 1/day: summon (CL 3rd, 1 magaav 40%)
 :::
 

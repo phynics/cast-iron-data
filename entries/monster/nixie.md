@@ -75,7 +75,7 @@ title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +10
 Per day: 3/day: charm person (DC 15)\
-1/day: water breathing, CL 12th
+1/day: water breathing (CL 12th)
 :::
 
 ### Statistics

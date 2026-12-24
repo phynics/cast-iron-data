@@ -113,25 +113,25 @@ as the feast after.
 > N Small undead\
 > **Init** +6; **Senses** [darkvision](ref/rule/darkvision) 60 ft.,
 > [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent); Perception +5
-
-### Defense
-
+>
+> ### Defense
+>
 > **AC** 20, touch 17, flat-footed 14 (+6 Dex, +3 natural, +1 size)\
 > **hp** 16 (3d8+3)\
 > **Fort** +4, **Ref** +9, **Will** +2\
 > **Immune** undead traits
-
-### Offense
-
+>
+> ### Offense
+>
 > **Speed** 50 ft. **Melee** +1 bite +10 (1d4+2 plus [trip](ref/umr/trip)), 2 +1 claws +11 (1d2+2)
-
-### Tactics
-
+>
+> ### Tactics
+>
 > **Base Statistics** Without _[greater magic fang](ref/spell/magic-fang-greater),_ the cat's
 > statistics are **Melee** bite +9 (1d4+1 plus trip), 2 claws +10 (1d2+1).
-
-### Statistics
-
+>
+> ### Statistics
+>
 > **Str** 13, **Dex** 22, **Con** -, **Int** 2, **Wis** 12, **Cha** 12\
 > **Base Atk** +2; **CMB** +2; **CMD** 18 (22 vs. trip)\
 > **Feats** Weapon Finesse, Weapon Focus (claw)\

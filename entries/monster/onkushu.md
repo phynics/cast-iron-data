@@ -76,7 +76,7 @@ Spec Att: burn (2d6 fire, DC 22), wing buffet
 title = "Spell-Like Abilities"
 Caster level: 12
 Concentration: +17
-At will: detect evil, discern lies (DC 19), invisibility, self only, remove curse, remove disease, remove fear
+At will: detect evil, discern lies (DC 19), invisibility (self only), remove curse, remove disease, remove fear
 Per day: 3/day: fire breath (DC 17), burning gaze (DC 17)\
 1/day: fire snake (DC 20)
 :::

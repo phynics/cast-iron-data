@@ -73,7 +73,7 @@ title = "Spell-Like Abilities"
 Caster level: 8
 Concentration: +13
 Constant: tongues
-At will: charm person (DC 16), detect thoughts (DC 17), greater teleport, self plus 50 lbs. of objects only, suggestion (DC 18)
+At will: charm person (DC 16), detect thoughts (DC 17), greater teleport (self plus 50 lbs. of objects only), suggestion (DC 18)
 Per day: 1/day: crushing despair (DC 19), summon (level 3, 2 schirs 40%)
 :::
 

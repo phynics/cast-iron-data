@@ -160,7 +160,7 @@ Lythiriums survive by absorbing sunlight through their leaves and by scavenging 
 that died naturally. However, despite their canine appearances, lythiriums don't hunt creatures for
 food, and kill only if they are attacked first.
 
-### Habitat
+### Habitat & Society
 
 Considering their immense size, lythiriums are able to move swiftly through the underbrush and
 foliage of the forested regions they inhabit. Though their native habitats are full of thick, dense

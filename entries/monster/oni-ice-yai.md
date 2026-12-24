@@ -76,8 +76,8 @@ title = "Spell-Like Abilities"
 Caster level: 18
 Concentration: +22
 Constant: fly, mage armor
-At will: darkness, invisibility, self only
-Per day: 3/day: charm monster (DC 18), cone of cold (DC 19), deep slumber (DC 17), gaseous form, self only\
+At will: darkness, invisibility (self only)
+Per day: 3/day: charm monster (DC 18), cone of cold (DC 19), deep slumber (DC 17), gaseous form (self only)\
 1/day: polar ray, solid fog
 :::
 

@@ -75,7 +75,7 @@ Spec Att: dance of disaster
 title = "Spell-Like Abilities"
 Caster level: 6
 Concentration: +9
-At will: feather fall, greater teleport, self plus 50 lbs. of objects only, spider climb
+At will: feather fall, greater teleport (self plus 50 lbs. of objects only), spider climb
 Per day: 3/day: blink, blur, mirror image, spike growth\
 1/day: summon (level 4, 1 adhukait 35%)
 :::

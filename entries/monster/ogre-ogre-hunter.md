@@ -109,23 +109,23 @@ kicked around like a toy and finally roasted on a spit.
 > N Medium animal\
 > **Init** +4; **Senses** [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent);
 > Perception +8
-
-### Defense
-
+>
+> ### Defense
+>
 > **AC** 17, touch 13, flat-footed 14 (+3 Dex, +4 natural)\
 > **hp** 19 (3d8+6)\
 > **Fort** +5, **Ref** +6, **Will** +2\
 > **Defensive Abilities** [evasion](ref/ability/evasion)
-
-### Offense
-
+>
+> ### Offense
+>
 > **Speed** 50 ft.\
 > **Melee** bite +5 (1d6+3 plus [trip](ref/umr/trip))
-
-### Statistics
-
+>
+> ### Statistics
+>
 > **Str** 14, **Dex** 16, **Con** 15, **Int** 2, **Wis** 12, **Cha** 6\
-> **Base Atk** +2; **MB** +3; **CMD** 16 (20 vs. trip)\
+> **Base Atk** +2; **CMB** +3; **CMD** 16 (20 vs. trip)\
 > **Feats** [Skill Focus](ref/feat/skill-focus) (Perception), Weapon Focus (bite)\
 > **Skills** Perception +8, Survival +3\
 > **SQ** tricks (attack, come, defend, fetch, guard, heel, stay, track)

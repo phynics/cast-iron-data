@@ -79,7 +79,7 @@ title = "Psychic Magic"
 Caster level: 16
 Concentration: +20
 Power points: 30
-Psychoactive powers: dominate person, 5 PE, DC 19, greater command, 5 PE, DC 19, paranoia, 2 PE, DC 16
+Psychoactive powers: dominate person (5 PE, DC 19), greater command (5 PE, DC 19), paranoia (2 PE, DC 16)
 :::
 
 ### Statistics
@@ -180,7 +180,7 @@ found far from it. Instead of migrating, most hungry bramble thrones instead ent
 appearing as a dead tree: a bramble throne can remain dormant for centuries, arousing itself when
 prey returns.
 
-### Habitat
+### Habitat & Society
 
 Since bramble thrones develop only from rulers who are both vain and ambitious, they are almost
 exclusively solitary plants. Where multiple power-hungry rulers share a gravesite - such as a king

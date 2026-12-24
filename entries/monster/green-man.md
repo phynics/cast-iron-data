@@ -90,11 +90,11 @@ title = "Prepared Spells"
 Caster level: 20
 Concentration: +31
 9th-level spells: antipathy (DC 30), quickened cure serious wounds
-8th-level spells: control plants (DC 29), quickened dispel magic, heal, 2, greater scrying, quickened quench (DC 24), death ward, tree stride, wall of thorns
+8th-level spells: control plants (DC 29), quickened dispel magic, heal (2), greater scrying, quickened quench (DC 24), death ward, tree stride, wall of thorns
 4th-level spells: arboreal hammer, command plants (2, DC 25), dispel magic, freedom of movement, grove of respite
-3rd-level spells: call lightning (DC 24), cure moderate wounds, 3, quench (2, DC 24), spike growth (DC 24)
-2nd-level spells: barkskin, fog cloud, 2, resist energy, 2, warp wood, wilderness soldiers
-1st-level spells: cure light wounds, 3, entangle (3, DC 22), faerie fire
+3rd-level spells: call lightning (DC 24), cure moderate wounds (3), quench (2, DC 24), spike growth (DC 24)
+2nd-level spells: barkskin, fog cloud (2), resist energy (2), warp wood, wilderness soldiers
+1st-level spells: cure light wounds (3), entangle (3, DC 22), faerie fire
 Cantrips: create water, detect magic, guidance, stabilize
 :::
 
