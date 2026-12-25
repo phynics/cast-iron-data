@@ -16,7 +16,7 @@ page = "301"
 [fields]
 kind = "list_row"
 list = "universal_monster_rule"
-summary = { text = "Sees 20 ft. through solid matter, like x-ray ring. After 10 min. a day, 1 Con damage a minute.", written = true }
+summary = { text = "X-ray sight out to 20 ft., through 1 ft. of stone. After 10 min. a day, 1 Con damage a minute.", written = true }
 +++
 
 ## X-Ray Vision (Su) \[Mythic\]
