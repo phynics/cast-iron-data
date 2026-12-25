@@ -36,7 +36,7 @@ bonus_languages = ["Aklo", "Aquan", "Draconic", "Elven"]
 traits = [
   { key = "ability-scores" },
   { key = "medium", title = "Medium" },
-  { key = "humanoid", title = "Humanoid" },
+  { key = "aquatic", title = "Aquatic" },
   { key = "normal-speed", title = "Normal Speed" },
   { key = "swim-speed", title = "Swim Speed" },
   { key = "amphibious", title = "Amphibious" },
@@ -91,7 +91,7 @@ domination by the aboleths has made them weak-willed.
 
 **Medium:** Gillmen are Medium creatures and have no bonuses or penalties due to their size.
 
-**Humanoid:** Gillmen are humanoids with the aquatic subtype.
+**Aquatic:** Gillmen are humanoids with the aquatic subtype.
 
 **Normal Speed:** Gillmen have a base speed of 30 feet on land.
 
