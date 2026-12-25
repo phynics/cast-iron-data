@@ -30,7 +30,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
-summary = { text = "+10 ft. speed, dodge AC; 5-ft. step in rough ground. Doesn't stack with haste.", written = true }
+summary = { text = "+10 ft. speed, +1 dodge AC; 5-ft. step in rough ground. Doesn't stack with haste.", written = true }
 +++
 
 ::: statblock

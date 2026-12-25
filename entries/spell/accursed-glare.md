@@ -31,7 +31,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
-summary = { text = "Target rolls attacks and saves twice, takes worse. Allies can help you beat SR.", written = true }
+summary = { text = "Target rolls attacks and saves twice, takes the worse. Allies can help you beat SR.", written = true }
 +++
 
 ::: statblock

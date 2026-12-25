@@ -33,7 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
-summary = { text = "Blend in with a culture: +2 Diplomacy and Disguise. Charm DCs rise by 1 against its natives.", written = true }
+summary = { text = "Blend in with a culture: +2 Diplomacy and Disguise. Your charm DCs +1 against its natives.", written = true }
 +++
 
 ::: statblock
