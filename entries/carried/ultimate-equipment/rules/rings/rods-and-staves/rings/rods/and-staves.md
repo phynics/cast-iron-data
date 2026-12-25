@@ -13,11 +13,11 @@ provenance = [
 kind = "none"
 +++
 
-Discover and array of specific magic rings, rods, and staves, organized by type and presented
-alongside handy tables organizing them by monetary value, allowing you to find gear in your price
-range at a glance. Whether you're a monk looking for a magic ring to protect you as you charge
-unarmored into battle, or a spellcaster eager to dominate the battlefield with a mighty _staff of
-power_, this section is for you.
+This chapter presents nearly 50 pages of specific magic rings, rods, and staves, organized by type
+and presented alongside handy tables organizing them by monetary value, allowing you to find gear in
+your price range at a glance. Whether you're a monk looking for a magic ring to protect you as you
+charge unarmored into battle, or a spellcaster eager to dominate the battlefield with a mighty
+_staff of power_, this section is for you.
 
 ::: entry-link
 target = "ref/carried/ultimate-equipment/rules/rings/rods-and-staves"

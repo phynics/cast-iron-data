@@ -106,3 +106,45 @@ direction of the Catafalque is often referred to as "Pitward" by the denizens of
 Plane standards of north, south, east, and west are used also, in large part due to an obscure
 proviso in an ancient contract that no devil has yet felt the need or had the time to seek out and
 revise.
+
+#### Hellfire
+
+The iconic flames of Hell take many forms, but typically burn with either crimson or sickly green
+flames, sulfuric and flaring on any terrain or substance and needing no fuel. Hellfire's damage is
+half fire damage and half damage from unholy energy; evil-aligned creatures and creatures with the
+evil subtype take no damage from the unholy energy, but good-aligned beings and those with the good
+subtype take double the normal damage from it. Creatures under the effects of spells such as
+[protection from evil](ref/spell/protection-from-evil) are unaffected by this unholy energy, though
+they are still subject to the fire damage.
+
+At times, sheets of hellfire rain down upon the surface of Hell. Raining hellfire functions as
+precipitation, but also inflicts 1d6 points of hellfire damage per round. Hellfire rain doesn't harm
+objects native to Hell, but flammable objects that are left unattended can quickly be consumed by
+hellfire rain. An instance of hellfire rain typically lasts for 3d6 rounds, but in some cases can
+last much longer.
+
+#### Hellmouth
+
+Enormous amphisbaenic, semiliving entities that function as portals between different points in
+Hell—or even connecting to other planes—hellmouths are typically activated by a magical item (such
+as a [melancholic talisman](ref/magic-talisman/melancholic-talisman); Pathfinder RPG Book of the
+Damned 194) or at the command of a powerful devil, though certain occult rituals can open a
+hellmouth as well. A hellmouth cannot move or be moved save via a divinity whose realm is associated
+with one of the hellmouth's destinations. A hellmouth opening onto a plane other than Hell can be
+forced out of the plane with a successful [banishment](ref/spell/banishment) spell. Though they
+rarely speak, hellmouths are skilled liars, manipulators, and outright bullies.
+
+If it finds itself in peril, a hellmouth also has the ability to summon a guardian (typically a
+devil or group of devils, the CR of which can vary according to the importance of the hellmouth's
+destination, but should never be less than a challenging encounter of a CR equal to the Average
+Party Level +1), but it can only do so once per day. The hellmouth's portal functions as a
+[gate](ref/spell/gate) spell used to travel between planes.
+
+Each hellmouth is treated as an intelligent minor artifact, yet unlike typical artifacts, a
+hellmouth can be destroyed via damage. A typical hellmouth has hardness 20 and 180 hit points. If
+banished or destroyed, a hellmouth reforms in its original location after the passage of 9 weeks and
+9 days. Permanently cleansing a site outside of Hell from a hellmouth's presence should require a
+complex and dangerous quest. A hellmouth radiates overwhelming conjuration \[law and evil\] magic,
+and it can sense its surroundings to a radius of 60 feet via sight with the see in darkness ability.
+Hellmouths speak Infernal and have an Intelligence of 18, a Wisdom of 16, a Charisma of 18, and an
+Ego of 18. They function at CL 20th.

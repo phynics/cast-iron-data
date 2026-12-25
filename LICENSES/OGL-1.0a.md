@@ -241,6 +241,7 @@ license text above.
 - **Rot Grub from The Tome of Horrors Revised** © 2002, Necromancer Games, Inc.; Authors: Scott Greene and Clark Peterson, based on original material by Gary Gygax.
 - **Shadow Demon from The Tome of Horrors** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Neville White.
 - **Soul Eater from The Tome of Horrors Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by David Cook.
+- **Spriggan from the Tome of Horrors** Spriggan from the Tome of Horrors. © 2002, Necromancer Games, Inc.; Authors Scott Greene and Erica Balsley, based on original material by Roger Moore and Gary Gygax.
 - **Spriggan from The Tome of Horrors Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene and Erica Balsley, based on original material by Roger Moore and Gary Gygax.
 - **Tentamort from The Tome of Horrors Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Mike Roberts.
 - **Troll, Ice from The Tome of Horrors Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Russell Cole.
@@ -794,6 +795,7 @@ license text above.
 - **Pathfinder Chronicles: Faction Guide** Pathfinder Chronicles: Faction Guide. Copyright 2010, Paizo Publishing, LLC; Authors: Joshua J. Frost, Jason Nelson, and Sean K Reynolds.
 - **Pathfinder Player Companion: Faiths of Balance** Pathfinder Player Companion: Faiths of Balance. © 2011, Paizo Publishing, LLC; Author: Colin McComb.
 - **Pathfinder Player Companion: Faiths of Corruption** Pathfinder Player Companion: Faiths of Corruption © 2011, Paizo Publishing, LLC; Author: Colin McComb.
+- **Pathfinder Player Companion: Faiths of Purity** Pathfinder Player Companion: Faiths of Purity. © 2011, Paizo Publishing, LLC; Author: Colin McComb.
 - **Pathfinder Module: Feast of Ravenmoor** Pathfinder Module: Feast of Ravenmoor. © 2011, Paizo Publishing, LLC; Author: Brandon Hodge.
 - **Pathfinder Module: From Shore to Sea** Pathfinder Module: From Shore to Sea. © 2010, Paizo Publishing, LLC; Author: Brandon Hodge.
 - **GameMastery Module U1: Gallery of Evil** GameMastery Module U1: Gallery of Evil. Copyright 2007 Paizo Publishing, LLC. Author: Stephen S. Greer.
@@ -828,6 +830,7 @@ license text above.
 - **Into the Darklands** Into the Darklands. Copyright 2008, Paizo Publishing, LLC; Authors: James Jacobs and Greg A. Vaughan.
 - **Pathfinder Campaign Setting: Isles of the Shackles** Pathfinder Campaign Setting: Isles of the Shackles © 2012, Paizo Publishing, LLC; Author: Mike Shel.
 - **Jade Regent Player’s Guide** Jade Regent Player’s Guide © 2011, Paizo Publishing, LL C; Authors: James Jacobs and Patrick Renie.
+- **Kingmaker Player’s Guide** Kingmaker Player’s Guide. Copyright 2010, Paizo Publishing, LLC; Authors: James Jacobs, Mark Moreland, and F. Wesley Schneider.
 - **Pathfinder Player Companion: Knights of the Inner Sea** Pathfinder Player Companion: Knights of the Inner Sea © 2012, Paizo Publishing, LLC; Authors: Gareth Hanrahan, Steve Kenson, Patrick Renie, Tork Shaw, and Jerome Virnich.
 - **Pathfinder Campaign Setting: Lands of the Linnorm Kings** Pathfinder Campaign Setting: Lands of the Linnorm Kings © 2011, Paizo Publishing, LLC; Authors: Matthew Goodall, Jonathan Keith, Colin McComb, and Rob McCreary.
 - **Pathfinder Player Companion: Legacy of Dragons** Pathfinder Player Companion: Legacy of Dragons © 2016, Paizo Inc.; Authors: Alexander Augunas, Robert Brookes, Thurston Hillman, Michelle Jones, Mikko Kallio, and Mark Seifter.
@@ -975,6 +978,7 @@ license text above.
 - **Pathfinder Companion: Sargava, the Lost Colony** Pathfinder Companion: Sargava, the Lost Colony. Copyright 2010, Paizo Publishing, LLC; Author: JD Wiker.
 - **Pathfinder Companion: Second Darkness Player’s Guide** Pathfinder Companion: Second Darkness Player’s Guide. Copyright 2008, Paizo Publishing, LLC; Authors: James Jacobs, F. Wesley Schneider, Amber Scott, Greg A. Vaughan.
 - **Pathfinder Chronicles: Seekers of Secrets** Pathfinder Chronicles: Seekers of Secrets. Copyright 2009, Paizo Publishing, LLC; Authors: Tim Hitchcock, Erik Mona, Sean K Reynolds, James L. Sutter, and Russ Taylor.
+- **Serpent’s Skull Player’s Guide** Serpent’s Skull Player’s Guide. © 2010, Paizo Publishing, LLC; Author: Mark Moreland.
 - **GameMastery Module D2: Seven Swords of Sin** GameMastery Module D2: Seven Swords of Sin. Copyright 2007 Paizo Publishing, LLC. Author: James Lafond Sutter.
 - **Pathfinder Campaign Setting: Ships of the Inner Sea** Pathfinder Campaign Setting: Ships of the Inner Sea © 2014, Paizo Inc.; Authors: Benjamin Bruck, Paris Crenshaw, Chris A. Jackson, Amanda Hamon Kunz, Philip A. Lee, and John Mangrum.
 - **Skull & Shackles Player's Guide** Skull & Shackles Player's Guide © , Paizo Publishing, LLC; Author: Rob McCreary.

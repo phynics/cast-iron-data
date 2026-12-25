@@ -1566,7 +1566,7 @@ Natural armor 2 RP
 #### Feat and Skill Racial Traits {#feat-and-skill-racial-traits-17}
 
 ::: paragraph indented
-Skill bonus (craft \[trapmaking\]) 2 RP
+Skill bonus (Craft \[traps\]) 2 RP
 :::
 
 ::: paragraph indented
@@ -1574,7 +1574,7 @@ Skill bonus (Profession \[miner\]) 2 RP
 :::
 
 ::: paragraph indented
-Skill training (craft \[trapmaking\] and 1 RPProfession \[miner\])
+Skill training (Craft \[traps\] and Stealth) 1 RP
 :::
 
 #### Senses Racial Traits {#senses-racial-traits-17}
@@ -3285,7 +3285,7 @@ Grabbing appendages 6 RP
 The original wyrwoods were created centuries ago to serve a wizard as spies and emotionless
 apprentices. The wizard's downfall came about when he granted them free will, which in addition to
 their cold, calculating intelligence heralded the birth of a strange new race. The wyrwoods murdered
-their former master and stole the serpets of their own creation, which they jealously guard and
+their former master and stole the secrets of their own creation, which they jealously guard and
 rigorously control.
 
 ::: paragraph statline

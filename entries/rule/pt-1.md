@@ -43,26 +43,26 @@ kind = "none"
 
 |d%|Demiplane|
 | --- | --- |
-|01-05|Demiplane of spiritual journeys|
-|06-10|Demiplane of intelligent cats|
-|11-15|Demiplane of natural alchemy|
-|16-20|Demiplane of guilt made manifest|
-|21-25|Demiplane of pleasant memories|
-|26-30|Demiplane of insect collective intelligence|
-|31-35|Demiplane of unwritten books|
-|36-40|Demiplane of lost of misplaced objects|
-|41-45|Demiplane of living diseases|
-|46-50|Demiplane of hungry zombies|
-|51-55|Demiplane of living crystal|
-|56-60|Demiplane of minor prophecies|
-|61-65|Demiplane of forgotten words|
-|66-70|Demiplane of sentient magical tumors|
-|71-75|Demiplane of regret and injustice|
-|76-80|Demiplane of innate teleportation|
-|81-85|Demiplane of hunting spiders|
-|86-90|Demiplane of inherent minor magic|
-|91-95|Demiplane of lost children|
-|96-100|Demiplane of false pleasures|
+|01-05|**Utamuck:** Demiplane of spiritual journeys|
+|06-10|**Cathus:** Demiplane of intelligent cats|
+|11-15|**Kenrin:** Demiplane of natural alchemy|
+|16-20|**Morto:** Demiplane of guilt made manifest|
+|21-25|**Grasbin:** Demiplane of pleasant memories|
+|26-30|**Caglin:** Demiplane of insect collective intelligence|
+|31-35|**Dispan:** Demiplane of unwritten books|
+|36-40|**Sackon:** Demiplane of lost of misplaced objects|
+|41-45|**Stais:** Demiplane of living diseases|
+|46-50|**Oremo:** Demiplane of hungry zombies|
+|51-55|**Octlamber:** Demiplane of living crystal|
+|56-60|**Belnatil:** Demiplane of minor prophecies|
+|61-65|**Marrowmal:** Demiplane of forgotten words|
+|66-70|**Kinara:** Demiplane of sentient magical tumors|
+|71-75|**Nallen:** Demiplane of regret and injustice|
+|76-80|**Destor:** Demiplane of innate teleportation|
+|81-85|**Carticus:** Demiplane of hunting spiders|
+|86-90|**Marsus:** Demiplane of inherent minor magic|
+|91-95|**Thache:** Demiplane of lost children|
+|96-100|**Hastovan:** Demiplane of false pleasures|
 
 ### Table 7-19: Portal Descriptions
 

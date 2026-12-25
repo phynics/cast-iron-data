@@ -23,5 +23,5 @@ Perception: DC 28
 Disable Device: DC 20
 Trigger: genetic, proximity
 Reset: none
-Effect: one grenade worth 1,000 gp or less, multiple targets and saves
+Effect: one [grenade](ref/tech-weapon/grenade) worth 1,000 gp or less, multiple targets and saves (see grenade rules)
 :::

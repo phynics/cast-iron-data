@@ -17,7 +17,7 @@ kind = "none"
 Mundane and magical traps can incorporate technological elements in their construction. Computers
 and AIs can also be connected to traps, allowing them to selectively trigger the traps remotely.
 Traps that incorporate technology gain the technological type, in addition to their normal type (see
-the following examples). The following technological triggers are available to traps
+the following examples). The following technological triggers are available to traps.
 
 **Electric Eyes:** Similar to a visual trigger, the trap incorporates a camera or other visual and
 audio recording device. Electric eyes typically have [darkvision](ref/rule/darkvision) to a range of
@@ -45,11 +45,11 @@ genetic samples and conditions. This trigger adds +1 to the trap's CR and +5 to 
 
 #### CR 5
 
-**Type** genetic, proximity **Perception DC** 28; **Disable Device** DC 20
+**Type** mechanical and technological; **Perception DC** 28; **Disable Device** DC 20
 
-**Trigger** camera (Perception +15); **Reset** none\
-**Effect** one [bang grenade](ref/tech-weapon/bang-grenade) worth 1,000 gp or less, multiple targets
-and saves (see grenade for rules)
+**Trigger** genetic, proximity; **Reset** none\
+**Effect** one [grenade](ref/tech-weapon/grenade) worth 1,000 gp or less, multiple targets and saves
+(see grenade rules)
 
 ### Electrified Door
 
