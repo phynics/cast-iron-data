@@ -7,7 +7,7 @@ provenance = [
   { dataset = "pathfinder-data-1-e", record = "western_star", path = "json/magic_ioun_stones.json" },
 ]
 access = [
-  { name = "Knights of the Ioun Star", strength = "typical" },
+  { name = "Knights of the Ioun Star", strength = "required" },
 ]
 [[sources]]
 publication = "occult-mysteries"

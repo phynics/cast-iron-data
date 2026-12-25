@@ -6,6 +6,10 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "falcon", path = "json/class_ability_aspects.json" },
 ]
+access = [
+  { name = "Osirion", strength = "common" },
+  { name = "Thuvia", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "29"

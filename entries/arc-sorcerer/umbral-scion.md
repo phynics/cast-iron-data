@@ -11,7 +11,7 @@ relations = [
   { kind = "archetype", target = "ref/class/sorcerer" },
 ]
 access = [
-  { who = "ref/race/drow", strength = "common" },
+  { name = "Darklands", strength = "common" },
 ]
 [[sources]]
 publication = "blood-of-shadows"

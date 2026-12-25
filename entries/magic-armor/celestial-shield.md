@@ -7,7 +7,7 @@ provenance = [
   { dataset = "pathfinder-data-1-e", record = "celestial_shield", path = "json/magic_armor.json" },
 ]
 access = [
-  { who = "ref/race/aasimar", strength = "typical" },
+  { who = "ref/race/aasimar", strength = "common" },
 ]
 [[sources]]
 publication = "ultimate-equipment"
