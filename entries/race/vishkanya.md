@@ -91,6 +91,10 @@ when using or applying poison.
 can envenom a weapon that he wields with his toxic saliva or blood (using blood requires the
 vishkanya to be injured when he uses this ability). Applying venom in this way is a swift action.
 
+_[Vishkanya Venom](ref/affliction/vishkanya/vishkanya-venom):_ Injury; _save_ Fort DC 10 + 1/2 the
+vishkanya's Hit Dice + the vishkanya's Constitution modifier; _frequency_ 1/round for 6 rounds;
+_effect_ 1d2 Dex; _cure_ 1 save.
+
 **Weapon Familiarity:** Vishkanyas are always proficient with blowguns, kukri, and shuriken.
 
 **Languages:** Vishkanyas begin play speaking Common and Vishkanya. Vishkanyas with high

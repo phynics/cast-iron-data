@@ -97,7 +97,7 @@ detriments from being on land for extended periods of time.
 
 ### Aquatic Elf Racial Traits
 
-**+2 Dexterity, +2 Intelligence, -2 Constitution:** Aquatic Elves are nimble in body and mind, but
+**+2 Dexterity, +2 Intelligence, -2 Constitution:** Aquatic elves are nimble in body and mind, but
 their forms are frail.
 
 **Medium:** Aquatic elves are Medium creatures and have no bonuses or penalties due to their size.
