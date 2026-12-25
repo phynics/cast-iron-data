@@ -18,6 +18,9 @@ page = "163"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tengu", replaces = ["swordtrained"] },
+]
 +++
 
 Instead of swords, some tengus are trained in exotic weaponry. Such tengus choose a number of

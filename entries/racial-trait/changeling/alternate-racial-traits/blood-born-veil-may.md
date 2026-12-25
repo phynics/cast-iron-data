@@ -15,6 +15,9 @@ page = "6"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/changeling", changes = ["ability-scores", "hag-racial-trait"], gives = { ability_modifiers = { intelligence = -2, wisdom = 2, charisma = 2 } } },
+]
 +++
 
 Gifted with a face for every occasion, veil mays can adjust to any social situation, showing those

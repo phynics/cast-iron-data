@@ -42,6 +42,7 @@ traits = [
   { key = "past-life-knowledge", title = "Past-Life Knowledge" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 The first ghorans came into being thousands of years ago during a great war between two nations

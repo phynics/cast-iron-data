@@ -15,6 +15,9 @@ page = "214"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", replaces = ["skilled", "spell-like-ability"] },
+]
 +++
 
 Many aasimars feel obligated to train to defend the world against fiends such as the invaders from

@@ -15,6 +15,9 @@ page = "212"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["adaptability"] },
+]
 +++
 
 Half-elves raised among elves often feel pitied and mistrusted by their longer-lived kin, and yet

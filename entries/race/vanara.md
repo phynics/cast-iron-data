@@ -45,6 +45,7 @@ traits = [
   { key = "prehensile-tail", title = "Prehensile Tail" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Vanaras are intelligent, monkey-like humanoids that live in deep, warm forests and lush jungles. A

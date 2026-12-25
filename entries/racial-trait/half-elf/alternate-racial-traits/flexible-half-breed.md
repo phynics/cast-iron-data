@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["multitalented"] },
+]
 +++
 
 Once per day, half-elves with this trait can use _[alter self](ref/spell/alter-self)_ as a

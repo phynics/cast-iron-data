@@ -18,6 +18,9 @@ page = "19"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["orc-ferocity"] },
+]
 +++
 
 Some half-orcs' vestigial tusks are massive and sharp, granting a bite attack. This is a primary

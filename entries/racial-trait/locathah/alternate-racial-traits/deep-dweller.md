@@ -15,6 +15,10 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/locathah", replaces = ["low-light-vision"] },
+]
+gives = { senses = [{ sense = "darkvision", range = 60 }] }
 +++
 
 Locathahs living in deeper waters than coastal shallows have adapted to operating in darkness.

@@ -15,6 +15,9 @@ page = "7"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kobold", replaces = ["crafty"] },
+]
 +++
 
 Your horns have grown to the extent that they appear similar to those of a dragon who shares your

@@ -18,6 +18,9 @@ page = "144"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/oread", replaces = ["earth-affinity"] },
+]
 +++
 
 Oread spellcasters sometimes find that their elemental heritage makes creatures of earth more

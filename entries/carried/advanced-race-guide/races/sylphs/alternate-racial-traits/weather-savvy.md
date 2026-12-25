@@ -18,6 +18,9 @@ page = "157"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/sylph", replaces = ["spell-like-ability"] },
+]
 +++
 
 Some sylphs are so in tune with the air and sky that they can sense the slightest change in

@@ -15,6 +15,9 @@ page = "6"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/changeling", changes = ["ability-scores", "hag-racial-trait"], gives = { ability_modifiers = { strength = 2, wisdom = -2, charisma = 2 } } },
+]
 +++
 
 Rare beyond measure, waker mays exist only as the result of horrific rituals and bear stained souls.

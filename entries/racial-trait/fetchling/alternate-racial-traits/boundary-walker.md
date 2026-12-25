@@ -15,6 +15,9 @@ page = "6"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/fetchling", replaces = ["shadow-blending", "shadowy-resistance"] },
+]
 +++
 
 Fetchlings of Absalom and Shadow Absalom deftly navigate between the worlds of shadow and light. A

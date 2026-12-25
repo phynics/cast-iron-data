@@ -18,6 +18,9 @@ page = "115"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/goblin", replaces = ["skilled"] },
+]
 +++
 
 Goblins' traditional weapons are the dogslicer and the horsechopper, weapons designed specifically

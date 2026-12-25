@@ -18,6 +18,10 @@ page = "52"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["orc-ferocity"] },
+]
+gives = { senses = [{ sense = "darkvision", range = 90 }] }
 +++
 
 Some half-orcs have exceptionally sharp [darkvision](ref/rule/darkvision), gaining darkvision 90

@@ -18,6 +18,9 @@ page = "126"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ifrit", replaces = ["spell-like-ability"] },
+]
 +++
 
 Not all ifrits are descended from efreet—some instead descend from azers or even salamanders. Such

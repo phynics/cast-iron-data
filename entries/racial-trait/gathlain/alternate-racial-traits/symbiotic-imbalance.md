@@ -15,6 +15,9 @@ page = "8"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", changes = ["normal-speed", "flight"], gives = { speeds = { land = 20, fly = 40 }, fly_maneuverability = "average" } },
+]
 +++
 
 Occasionally the conditions for a gathlain seed's growth heavily favor the plant portion of its

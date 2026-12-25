@@ -18,6 +18,9 @@ page = "239"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", changes = ["ability-scores", "skilled", "spell-like-ability"], gives = { ability_modifiers = { dexterity = 2, wisdom = 2 } } },
+]
 +++
 
 Their shimmering avian features make plumekith instantly recognizable. Though they can act rashly,

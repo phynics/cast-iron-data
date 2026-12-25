@@ -31,6 +31,7 @@ traits = [
   { key = "natural-weapon", title = "Natural Weapon" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Rougarous are wolf-headed humanoids who can transform into wolves. While this sometimes confuses

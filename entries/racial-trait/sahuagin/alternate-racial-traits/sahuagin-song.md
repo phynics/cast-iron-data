@@ -15,6 +15,9 @@ page = "31"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/sahuagin", replaces = ["speak-with-sharks"] },
+]
 +++
 
 While Outsear sahuagin typically don't have a history of music, over the years the merfolk of the

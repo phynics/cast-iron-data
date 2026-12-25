@@ -15,6 +15,9 @@ page = "8"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", replaces = ["spell-like-abilities"] },
+]
 +++
 
 Gathlains that mature in particularly hostile environments develop thorns on their vines to protect

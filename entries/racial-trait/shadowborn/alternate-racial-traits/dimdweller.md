@@ -21,6 +21,15 @@ page = "4"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["greed", "stonecunning"] },
+  { race = "ref/race/elf", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/gnome", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/half-elf", replaces = ["adaptability"] },
+  { race = "ref/race/half-orc", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/halfling", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/human", replaces = ["skilled"], gives = { senses = [{ sense = "darkvision", range = 60 }] } },
+]
 +++
 
 **Race Point (RP) cost:** 2 RP

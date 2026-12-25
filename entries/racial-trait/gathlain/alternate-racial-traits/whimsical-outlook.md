@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", replaces = ["spell-like-abilities"] },
+]
 +++
 
 Some gathlains can use their unusual mentality as a defense against efforts to control their minds.

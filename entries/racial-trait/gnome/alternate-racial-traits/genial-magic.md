@@ -15,6 +15,9 @@ page = "15"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["gnome-magic"] },
+]
 +++
 
 Gnomes with this racial trait add 1 to the DC of saving throws against enchantment spells that they

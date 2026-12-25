@@ -18,6 +18,9 @@ page = "252"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", changes = ["ability-scores", "skilled", "spell-like-ability"], gives = { ability_modifiers = { strength = 2, intelligence = -2, charisma = 2 } } },
+]
 +++
 
 Pitborn delight in destruction, especially while unleashing their havoc on what others consider

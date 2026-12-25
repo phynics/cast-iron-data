@@ -15,6 +15,9 @@ page = "210"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["defensive-training", "hatred"] },
+]
 +++
 
 Dwarves are notorious for their long-lasting grudges. Those who live up to this racial reputation

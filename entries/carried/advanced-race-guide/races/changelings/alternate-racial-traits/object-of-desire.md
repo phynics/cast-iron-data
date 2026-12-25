@@ -18,6 +18,9 @@ page = "184"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/changeling", replaces = ["hag-racial-trait"], note = "Replaces the green widow trait." },
+]
 +++
 
 The changeling adds +1 to her caster level when casting _[charm person](ref/spell/charm-person)_ and

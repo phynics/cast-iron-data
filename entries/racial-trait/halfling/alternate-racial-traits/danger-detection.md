@@ -15,6 +15,9 @@ page = "28"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["keen-senses"] },
+]
 +++
 
 Song'o halflings have learned to hone in on any indication of danger. Halflings with this racial

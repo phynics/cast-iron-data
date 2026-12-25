@@ -18,6 +18,10 @@ page = "194"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/merfolk", replaces = ["low-light-vision"] },
+]
+gives = { senses = [{ sense = "darkvision", range = 60 }] }
 +++
 
 Some merfolk favor the lightless depths over shallower waters. Merfolk with this racial trait gain

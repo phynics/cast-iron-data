@@ -15,6 +15,9 @@ page = "216"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/merfolk", replaces = ["armor"], changes = ["slow-speed"], gives = { speeds = { swim = 40 } } },
+]
 +++
 
 Merfolk sometimes manifest magical powers they are unwilling to explain to non-merfolk, leading

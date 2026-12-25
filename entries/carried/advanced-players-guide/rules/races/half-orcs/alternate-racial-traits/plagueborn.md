@@ -18,6 +18,9 @@ page = "19"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["intimidating", "orc-ferocity"] },
+]
 +++
 
 Half-orcs are sometimes forced to live on the rancid and unsanitary margins of society, becoming

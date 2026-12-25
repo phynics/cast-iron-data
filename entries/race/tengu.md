@@ -49,6 +49,7 @@ traits = [
   { key = "natural-weapon", title = "Natural Weapon" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Tengus are a race of wingless avian humanoids with humanoid hands, clawed feet, and a beak that

@@ -15,6 +15,9 @@ page = "215"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/fetchling", replaces = ["skilled"] },
+]
 +++
 
 Families of fetchlings in Shadow Absalom and Nidal make their livings serving as agents, diplomats,

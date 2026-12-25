@@ -15,6 +15,9 @@ page = "31"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/sahuagin", replaces = ["blood-frenzy"] },
+]
 +++
 
 Outsear sahuagin have learned to control their aggression, standing as reliable guards of the city

@@ -48,6 +48,7 @@ traits = [
   { key = "serpents-sense", title = "Serpent's Sense" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 The nagaji are a race of ophidian humanoids with scaled skin that mimics the dramatic appearance of

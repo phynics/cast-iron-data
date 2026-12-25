@@ -15,6 +15,9 @@ page = "15"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["sure-footed"] },
+]
 +++
 
 Halflings skilled in eavesdropping on suspicious visitors are highly prized in human courts. These

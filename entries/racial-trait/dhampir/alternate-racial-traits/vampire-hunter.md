@@ -15,6 +15,9 @@ page = "215"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dhampir", replaces = ["manipulative"] },
+]
 +++
 
 Some dhampirs bear a deep hatred for their undead progenitors and their kin that can never be fully

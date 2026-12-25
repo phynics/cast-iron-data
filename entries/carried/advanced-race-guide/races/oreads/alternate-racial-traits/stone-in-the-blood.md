@@ -18,6 +18,9 @@ page = "145"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/oread", replaces = ["earth-affinity"] },
+]
 +++
 
 Oreads with this racial trait mimic the healing abilities of the mephits, gaining

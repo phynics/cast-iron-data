@@ -18,6 +18,10 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["languages"], note = "The dwarf gains no bonus languages from a high Intelligence score." },
+]
+gives = { languages = ["Dwarven"] }
 +++
 
 Isolationist dwarves despise non-dwarven humanoids. They speak only Dwarven and do not gain any

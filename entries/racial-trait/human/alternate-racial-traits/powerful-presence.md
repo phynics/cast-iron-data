@@ -15,6 +15,9 @@ page = "15"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["bonus-feat"] },
+]
 +++
 
 Humans with a regal bearing and strong personal magnetism can apply their presence more forcefully

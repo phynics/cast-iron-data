@@ -18,6 +18,10 @@ page = "13"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic", "weapon-familiarity"] },
+]
+gives = { bonus_languages = ["Aquan", "Celestial", "Draconic", "Gnoll", "Gnome", "Goblin", "Orc", "Sylvan"] }
 +++
 
 Some elves have adapted to life in tune with the sea or along the reedy depths of wild rivers and

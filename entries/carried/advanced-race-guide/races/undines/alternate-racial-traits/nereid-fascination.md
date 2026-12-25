@@ -18,6 +18,9 @@ page = "175"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/undine", replaces = ["spell-like-ability"] },
+]
 +++
 
 Some undines can trace their ancestry to nereids as well as to outsiders. Once per day as a standard

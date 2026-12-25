@@ -18,6 +18,9 @@ page = "156"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/sylph", replaces = ["spell-like-ability"] },
+]
 +++
 
 Sylphs with this racial trait feel kinship toward the creatures of the air, and can use

@@ -27,6 +27,7 @@ traits = [
   { key = "light-sensitivity", title = "Light Sensitivity" },
   { key = "death-throes", title = "Death Throes" },
 ]
+relations_checked = true
 +++
 
 The name "caligni" is an ancient term for the races now collectively known as dark folk, sometimes

@@ -18,6 +18,9 @@ page = "42"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["keen-senses"] },
+]
 +++
 
 Many half-elves have spent their long lives moving from place to place, often driven out by the

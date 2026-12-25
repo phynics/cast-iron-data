@@ -15,6 +15,9 @@ page = "212"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["darkvision", "orc-ferocity"] },
+]
 +++
 
 Some orcs seek out human mates in hopes of birthing intelligent leaders for their interminable war

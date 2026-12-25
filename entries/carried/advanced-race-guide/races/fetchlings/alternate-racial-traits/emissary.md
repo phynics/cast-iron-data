@@ -18,6 +18,9 @@ page = "108"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/fetchling", replaces = ["shadow-blending"] },
+]
 +++
 
 Rare fetchlings excel in the role of emissary between the Shadow Plane and the Material Plane. Once

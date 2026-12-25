@@ -15,6 +15,9 @@ page = "28"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vanara", replaces = ["nimble"], changes = ["humanoid"], note = "The vanara gains the shapeshifter subtype." },
+]
 +++
 
 One vanara in every 500 is gifted with limited shapeshifting ability. Such a creature can adjust her

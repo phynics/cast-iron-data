@@ -50,6 +50,7 @@ traits = [
   { key = "skilled", title = "Skilled", entry = "ref/racial-trait/human/skilled" },
   { key = "languages", title = "Languages", entry = "ref/racial-trait/human/languages" },
 ]
+relations_checked = true
 +++
 
 Humans possess exceptional drive and a great capacity to endure and expand, and as such are

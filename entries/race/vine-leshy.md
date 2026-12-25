@@ -40,6 +40,7 @@ traits = [
   { key = "climber", title = "Climber" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Vine leshys are born by ritual, called forth when a druid channels a nature spirit into a plant's

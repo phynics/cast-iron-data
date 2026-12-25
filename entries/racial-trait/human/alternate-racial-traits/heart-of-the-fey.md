@@ -15,6 +15,10 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["skilled"] },
+]
+gives = { senses = [{ sense = "low-light vision" }] }
 +++
 
 Fey-touched humans enjoy senses and reactions superior to those of their kin. These humans receive

@@ -18,6 +18,9 @@ page = "22"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["keen-senses"] },
+]
 +++
 
 Elves who live in cities for more than a century can grow to know the ebb and flow of social

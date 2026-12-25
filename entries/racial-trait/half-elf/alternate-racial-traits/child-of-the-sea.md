@@ -18,6 +18,9 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["low-light-vision", "keen-senses"] },
+]
 +++
 
 Shoreborn characters may select the following racial trait.

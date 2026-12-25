@@ -18,6 +18,9 @@ page = "157"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/sylph", replaces = ["spell-like-ability"] },
+]
 +++
 
 Some sylphs are especially thin and wispy, as though they were made more of air than flesh. Sylphs

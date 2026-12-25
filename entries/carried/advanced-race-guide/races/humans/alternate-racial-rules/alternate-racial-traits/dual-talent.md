@@ -18,6 +18,9 @@ page = "72"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["ability-scores", "bonus-feat", "skilled"], note = "The human picks two ability scores and gains +2 in each." },
+]
 +++
 
 Some humans are uniquely skilled at maximizing their natural gifts. These humans pick two ability

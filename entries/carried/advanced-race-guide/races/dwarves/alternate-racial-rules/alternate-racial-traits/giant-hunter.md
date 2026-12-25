@@ -18,6 +18,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["hatred"] },
+]
 +++
 
 Dwarves with this racial trait gain a +1 bonus on attack rolls against humanoids with the giant

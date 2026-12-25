@@ -18,6 +18,9 @@ page = "32"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["defensive-training", "hatred"] },
+]
 +++
 
 Some gnomes have strong ties to specific kinds of terrain, as a holdover from their fey origins.

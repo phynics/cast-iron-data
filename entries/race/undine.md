@@ -43,6 +43,10 @@ traits = [
   { key = "water-affinity", title = "Water Affinity" },
   { key = "languages", title = "Languages" },
 ]
+alternates = [
+  { title = "Flesh Chameleon", replaces = ["energy-resistance"] },
+]
+relations_checked = true
 +++
 
 Undines are humans who trace their ancestry to creatures from the Plane of Water. Even at first

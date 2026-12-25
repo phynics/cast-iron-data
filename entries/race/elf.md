@@ -54,6 +54,7 @@ traits = [
   { key = "weapon-familiarity", title = "Weapon Familiarity", entry = "ref/racial-trait/elf/weapon-familiarity" },
   { key = "languages", title = "Languages", entry = "ref/racial-trait/elf/languages" },
 ]
+relations_checked = true
 +++
 
 The long-lived elves are children of the natural world, similar in many superficial ways to fey

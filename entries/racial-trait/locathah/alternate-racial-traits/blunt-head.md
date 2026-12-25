@@ -15,6 +15,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/locathah", changes = ["fast-swimmer"], gives = { speeds = { swim = 40 } } },
+]
 +++
 
 Some locathahs develop blunt, flat heads with sharp, needlelike teeth and well-muscled jaws. This

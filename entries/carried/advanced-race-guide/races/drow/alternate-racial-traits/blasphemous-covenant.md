@@ -18,6 +18,9 @@ page = "102"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/drow", replaces = ["keen-senses", "poison-use"] },
+]
 +++
 
 Since their twisted beginnings, the drow have consorted with demons. Some drow have strong ties with

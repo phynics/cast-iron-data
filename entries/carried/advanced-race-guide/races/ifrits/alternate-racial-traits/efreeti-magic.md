@@ -18,6 +18,9 @@ page = "126"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ifrit", replaces = ["spell-like-ability"] },
+]
 +++
 
 Some ifrits inherit an efreeti ancestor's ability to magically change a creature's size. They can

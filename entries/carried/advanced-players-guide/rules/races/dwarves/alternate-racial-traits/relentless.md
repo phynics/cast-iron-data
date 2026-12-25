@@ -18,6 +18,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["stability"] },
+]
 +++
 
 Dwarves are skilled at pushing their way through a battlefield, tossing aside lesser foes with ease.

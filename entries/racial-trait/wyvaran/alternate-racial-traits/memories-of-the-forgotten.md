@@ -15,6 +15,9 @@ page = "18"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/wyvaran", replaces = ["flight"] },
+]
 +++
 
 Generations of wyvaran elders pass down tales that predate written history. While many ignore these

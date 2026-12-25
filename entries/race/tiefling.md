@@ -46,6 +46,7 @@ traits = [
   { key = "fiendish-sorcery", title = "Fiendish Sorcery" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Simultaneously more and less than mortal, tieflings are the offspring of humans and fiends. With

@@ -37,6 +37,7 @@ traits = [
   { key = "sneaky", title = "Sneaky" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 A grindylow looks like a wide-mouthed goblin from the waist up and a writhing, slimy octopus from

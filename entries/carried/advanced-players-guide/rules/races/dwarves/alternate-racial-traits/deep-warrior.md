@@ -18,6 +18,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["defensive-training"] },
+]
 +++
 
 Dwarves with this racial trait grew up facing the abominations that live deep beneath the surface.

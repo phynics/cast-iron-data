@@ -18,6 +18,9 @@ page = "32"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["defensive-training", "hatred"] },
+]
 +++
 
 Gnomes experiment with all manner of mechanical devices. Gnomes with this racial trait gain a +1

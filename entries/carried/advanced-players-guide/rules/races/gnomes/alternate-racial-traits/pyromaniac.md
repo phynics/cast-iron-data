@@ -18,6 +18,9 @@ page = "15"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["gnome-magic", "illusion-resistance"] },
+]
 +++
 
 Gnomes with this racial trait are treated as one level higher when casting spells with the fire

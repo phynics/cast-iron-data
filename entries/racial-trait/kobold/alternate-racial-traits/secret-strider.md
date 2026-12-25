@@ -15,6 +15,9 @@ page = "7"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kobold", replaces = ["crafty"] },
+]
 +++
 
 You have the ability to traverse the wilderness without a trace. Twice per day, you can move through

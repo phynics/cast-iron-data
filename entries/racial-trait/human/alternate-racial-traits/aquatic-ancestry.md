@@ -15,6 +15,9 @@ page = "41"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["skilled"] },
+]
 +++
 
 Humans with deep one or [skum](ref/monster/skum) ancestry may exhibit prominent round eyes or webbed

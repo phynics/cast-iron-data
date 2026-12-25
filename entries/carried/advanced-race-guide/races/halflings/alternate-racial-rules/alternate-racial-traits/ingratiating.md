@@ -18,6 +18,9 @@ page = "62"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["keen-senses", "sure-footed"] },
+]
 +++
 
 Halflings often survive at the whims of larger, more aggressive races. Because of this, they go out

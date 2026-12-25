@@ -45,6 +45,7 @@ traits = [
   { key = "shards-of-the-past", title = "Shards of the Past" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Mysterious humanoids with pale blue flesh and transparent blood like the waters of a trickling

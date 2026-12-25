@@ -18,6 +18,9 @@ page = "241"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dhampir", replaces = ["light-sensitivity"], changes = ["ability-scores", "manipulative", "spell-like-ability"], gives = { ability_modifiers = { strength = 2, constitution = -2, wisdom = 2 } } },
+]
 +++
 
 Cursed from birth with a remnant of their forebears' wasting illness, the ancient-born instinctively

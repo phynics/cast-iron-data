@@ -15,6 +15,9 @@ page = "6"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/fetchling", changes = ["native-outsider", "skilled"], note = "Counts as humanoid (human) as well as outsider (native)." },
+]
 +++
 
 Some Nidalese fetchlings are from families that have fearfully avoided the Shadow Plane, living on

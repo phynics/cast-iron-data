@@ -18,6 +18,9 @@ page = "120"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/hobgoblin", replaces = ["sneaky"] },
+]
 +++
 
 Incessant drills make defense second nature to some hobgoblins. Hobgoblins with this racial trait

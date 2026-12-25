@@ -15,6 +15,9 @@ page = "39"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["low-light-vision", "keen-senses"] },
+]
 +++
 
 Rather than having bodily and facial features that are a blend of elven and human, or tending

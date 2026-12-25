@@ -18,6 +18,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["defensive-training", "hatred"] },
+]
 +++
 
 Gnomes rarely lose hope and are always confident that even hopeless situations will work out. Gnomes

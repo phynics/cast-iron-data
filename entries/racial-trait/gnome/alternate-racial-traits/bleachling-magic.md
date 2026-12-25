@@ -15,6 +15,9 @@ page = "16"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["gnome-magic"] },
+]
 +++
 
 Gnomes with this racial trait treat their caster level as 1 higher for the purposes of divination

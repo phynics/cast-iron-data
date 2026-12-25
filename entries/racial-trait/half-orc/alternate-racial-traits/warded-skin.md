@@ -18,6 +18,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["orc-ferocity"] },
+]
 +++
 
 Rainkin characters may select the following racial trait.

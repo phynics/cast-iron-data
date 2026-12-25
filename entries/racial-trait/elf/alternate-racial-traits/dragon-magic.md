@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", note = "The book names no trait that it replaces." },
+]
 +++
 
 **Race Point (RP) cost:** 3 RP

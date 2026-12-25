@@ -15,6 +15,9 @@ page = "213"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["bonus-feat"] },
+]
 +++
 
 Humans raised within monastic traditions or communities that encourage mindfulness seem to shrug off

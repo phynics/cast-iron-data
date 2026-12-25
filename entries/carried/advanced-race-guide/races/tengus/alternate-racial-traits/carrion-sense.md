@@ -18,6 +18,9 @@ page = "163"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tengu", replaces = ["gifted-linguist"], note = "Scent only for corpses and badly wounded creatures." },
+]
 +++
 
 Many tengus have a natural ability to sniff out carrion. While their sense of smell isn't as keen as

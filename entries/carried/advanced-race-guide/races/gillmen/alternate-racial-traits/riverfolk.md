@@ -18,6 +18,9 @@ page = "188"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gillman", replaces = ["water-dependent"] },
+]
 +++
 
 Some gillmen groups live in colonies along vast riverways, and have adapted to living on land for

@@ -18,6 +18,9 @@ page = "241"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dhampir", replaces = ["light-sensitivity"], changes = ["ability-scores", "manipulative", "spell-like-ability"], gives = { ability_modifiers = { strength = 2, constitution = -2, charisma = 2 } } },
+]
 +++
 
 Brought forth by the haughty and brutal moroi, svetochers are renowned and feared for their silver

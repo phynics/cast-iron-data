@@ -45,6 +45,7 @@ traits = [
   { key = "light-sensitivity", title = "Light Sensitivity" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Because kobolds identify so passionately with dragons, they strive to reinforce their connection

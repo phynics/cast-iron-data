@@ -15,6 +15,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["adaptability"] },
+]
 +++
 
 Some half-elves' skepticism of apparent allies makes them cynical and stubborn. These half-elves

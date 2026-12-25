@@ -15,6 +15,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic", "weapon-familiarity"] },
+]
 +++
 
 While some Forlorn quickly become inured to the loss and tragedy all too common in their lives, some

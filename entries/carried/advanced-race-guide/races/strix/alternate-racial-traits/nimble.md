@@ -18,6 +18,9 @@ page = "200"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/strix", replaces = ["suspicious"] },
+]
 +++
 
 The strix receives a +1 racial bonus on Reflex saves. This replaces the suspicious racial trait.

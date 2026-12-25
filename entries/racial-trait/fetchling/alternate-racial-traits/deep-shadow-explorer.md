@@ -15,6 +15,9 @@ page = "6"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/fetchling", replaces = ["skilled"] },
+]
 +++
 
 Fetchlings who widely explore the Shadow Plane learn to confront fearsome things best left

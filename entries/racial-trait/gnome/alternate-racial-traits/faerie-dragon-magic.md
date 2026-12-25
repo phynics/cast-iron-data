@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["gnome-magic"] },
+]
 +++
 
 **Race Point (RP) cost:** 2 RP

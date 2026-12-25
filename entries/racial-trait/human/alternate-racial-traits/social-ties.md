@@ -15,6 +15,9 @@ page = "214"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["skilled"] },
+]
 +++
 
 Some human societies run on complex webs of favors and loyalties that canny members can intuitively

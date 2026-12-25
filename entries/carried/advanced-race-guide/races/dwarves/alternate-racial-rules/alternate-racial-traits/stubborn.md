@@ -18,6 +18,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["hardy"] },
+]
 +++
 
 Dwarves are renowned for their stubbornness. Dwarves with this racial trait receive a +2 racial

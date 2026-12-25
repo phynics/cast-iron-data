@@ -15,6 +15,10 @@ page = "39"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["low-light-vision", "adaptability", "keen-senses"] },
+]
+gives = { traits = ["ref/racial-trait/human/skilled"] }
 +++
 
 Sometimes half-elves are born with no obvious elven features. Their parents may even be humans with

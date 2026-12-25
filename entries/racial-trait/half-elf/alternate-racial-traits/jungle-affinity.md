@@ -18,6 +18,9 @@ page = "6"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["multitalented"] },
+]
 +++
 
 Wildborn characters may select the following racial trait.

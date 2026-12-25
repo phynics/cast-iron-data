@@ -57,6 +57,10 @@ traits = [
   { key = "weapon-familiarity", title = "Weapon Familiarity", entry = "ref/racial-trait/dwarf/weapon-familiarity" },
   { key = "languages", title = "Languages", entry = "ref/racial-trait/dwarf/languages" },
 ]
+alternates = [
+  { title = "Mountaineer", replaces = ["stability"] },
+]
+relations_checked = true
 +++
 
 Dwarves are a stoic but stern race, ensconced in cities carved from the hearts of mountains and

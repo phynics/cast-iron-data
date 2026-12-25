@@ -15,6 +15,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kitsune", replaces = ["kitsune-magic"] },
+]
 +++
 
 Some talented kitsune take more naturally to shapeshifting than magic, and develop that gift. They

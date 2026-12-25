@@ -47,6 +47,7 @@ traits = [
   { key = "suspicious", title = "Suspicious" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Human neighbors tell horrific tales of slaughter woven with frightened suspicion when speaking of

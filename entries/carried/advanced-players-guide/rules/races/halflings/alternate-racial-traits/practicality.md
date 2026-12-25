@@ -18,6 +18,9 @@ page = "21"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["fearless", "sure-footed"] },
+]
 +++
 
 Halflings are grounded in hard work and common sense. Halflings with this racial trait gain a +2

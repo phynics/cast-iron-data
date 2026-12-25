@@ -15,6 +15,9 @@ page = "8"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", replaces = ["flight"], note = "The wings only allow the gathlain to glide." },
+]
 +++
 
 When a gathlain seed finds itself taking root in an environment that warps and changes erratically,

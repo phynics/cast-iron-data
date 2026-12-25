@@ -15,6 +15,9 @@ page = "16"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ghoran", replaces = ["natural-magic", "past-life-knowledge"] },
+]
 +++
 
 Ghorans were originally created to survive and thrive in a magic-blasted wasteland, and over the

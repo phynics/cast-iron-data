@@ -15,6 +15,9 @@ page = "23"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/shabti", replaces = ["immune-to-undeath"], changes = ["native-outsider"], note = "Counts as humanoid (human) as well as outsider (native)." },
+]
 +++
 
 A few shabti are made with such skill they are nearly perfect copies of a mortal. Shabti with this

@@ -15,6 +15,9 @@ page = "41"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["bonus-feat"] },
+]
 +++
 
 Humans with reptoid or serpentfolk ancestry sometimes have nictitating membranes or patches of scaly

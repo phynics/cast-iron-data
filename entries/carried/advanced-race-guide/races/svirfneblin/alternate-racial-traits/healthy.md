@@ -18,6 +18,9 @@ page = "204"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/svirfneblin", replaces = ["fortunate"] },
+]
 +++
 
 Svirfneblin gain a +4 bonus on Fortitude saves against disease and poison, including magical

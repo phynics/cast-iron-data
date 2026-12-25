@@ -18,6 +18,9 @@ page = "186"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/duergar", replaces = ["spell-like-abilities"] },
+]
 +++
 
 Duergar spellcasters labor long to overcome the inborn [spell resistance](ref/rule/spell-resistance)

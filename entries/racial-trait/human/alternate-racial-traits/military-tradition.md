@@ -15,6 +15,9 @@ page = "214"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["bonus-feat"] },
+]
 +++
 
 Several human cultures raise all children (or all children of a certain social class) to serve in

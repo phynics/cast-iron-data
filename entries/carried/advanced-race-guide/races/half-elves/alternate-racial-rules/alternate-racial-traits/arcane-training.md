@@ -18,6 +18,9 @@ page = "42"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["multitalented"] },
+]
 +++
 
 Half-elves occasionally seek tutoring to help them master the magic in their blood. Half-elves with

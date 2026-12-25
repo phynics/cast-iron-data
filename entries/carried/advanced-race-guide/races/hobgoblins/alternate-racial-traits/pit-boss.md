@@ -18,6 +18,9 @@ page = "121"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/hobgoblin", replaces = ["sneaky"] },
+]
 +++
 
 Slave blood fuels the hobgoblin war machine. Pit bosses extract the last breath of labor from their

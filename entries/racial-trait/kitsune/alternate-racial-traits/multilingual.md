@@ -15,6 +15,10 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kitsune", replaces = ["agile", "languages"] },
+]
+gives = { languages = ["Common", "Senzar", "the racial language of their human form's ethnicity"], bonus_languages_any = true }
 +++
 
 Although most kitsune speak only Common, some quickly learn other human languages in order to give

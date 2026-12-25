@@ -18,6 +18,9 @@ page = "85"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", replaces = ["skilled", "spell-like-ability"] },
+]
 +++
 
 Born in the celestial realms, aasimars with this racial trait gain a +2 bonus on Knowledge (planes)

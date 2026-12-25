@@ -18,6 +18,9 @@ page = "204"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/svirfneblin", replaces = ["svirfneblin-magic"] },
+]
 +++
 
 Svirfneblin add +1 to the caster level of any spells with the earth descriptor they cast.

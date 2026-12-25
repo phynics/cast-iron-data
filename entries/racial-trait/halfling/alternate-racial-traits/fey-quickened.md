@@ -15,6 +15,9 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["fearless", "keen-senses"] },
+]
 +++
 
 Some fey-blooded halflings are faster than their kin, yet retain a sharp eye for danger. These

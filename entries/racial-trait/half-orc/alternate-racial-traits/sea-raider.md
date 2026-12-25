@@ -15,6 +15,9 @@ page = "212"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["darkvision"] },
+]
 +++
 
 In the Lands of the Linnorm Kings and the Shackles, half-orcs frequently take up sailing as pirates,

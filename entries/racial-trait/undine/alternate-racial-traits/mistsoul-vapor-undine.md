@@ -15,6 +15,9 @@ page = "21"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/undine", changes = ["ability-scores", "spell-like-ability", "water-affinity"], gives = { ability_modifiers = { constitution = 2, intelligence = -2, wisdom = 2 } } },
+]
 +++
 
 Soothing and insightful, mistsoul undines move through the world with airy resilience and earnest

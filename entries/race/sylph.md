@@ -39,6 +39,7 @@ traits = [
   { key = "air-affinity", title = "Air Affinity" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Born from the descendants of humans and beings of elemental air such as djinn, sylphs are a shy and

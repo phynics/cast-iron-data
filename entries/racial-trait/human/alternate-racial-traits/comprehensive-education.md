@@ -15,6 +15,9 @@ page = "213"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["skilled"] },
+]
 +++
 
 Humans raised with skilled teachers draw upon vast swathes of knowledge gained over centuries of

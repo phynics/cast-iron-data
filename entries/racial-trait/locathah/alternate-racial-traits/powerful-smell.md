@@ -15,6 +15,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/locathah", replaces = ["natural-armor"] },
+]
 +++
 
 Although all locathahs have a distinctly fishy odor out of the water, some locathahs have slimier

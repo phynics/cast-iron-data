@@ -18,6 +18,9 @@ page = "13"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic"] },
+]
 +++
 
 Elves are renowned for their subtlety and skill. Elves with this racial trait reduce the penalty for

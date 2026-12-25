@@ -15,6 +15,9 @@ page = "216"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ratfolk", replaces = ["tinker"] },
+]
 +++
 
 Some ratfolk, especially those of Deepmarket, are practiced at taking advantage of foes. They gain a

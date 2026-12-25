@@ -40,6 +40,7 @@ traits = [
   { key = "prehensile-tail", title = "Prehensile Tail" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Monkey goblins are an offshoot of the goblin race adapted for life in the high leafy canopies of

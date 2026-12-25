@@ -15,6 +15,9 @@ page = "24"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/changeling", replaces = ["claws", "natural-armor"] },
+]
 +++
 
 Some changelings develop a gift for spellcasting instead of their mothers' overtly fearsome traits.

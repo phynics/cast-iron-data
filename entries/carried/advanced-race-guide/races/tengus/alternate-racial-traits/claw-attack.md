@@ -18,6 +18,9 @@ page = "163"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tengu", replaces = ["swordtrained"] },
+]
 +++
 
 Tengus with this racial trait have learned to use their claws as natural weapons. They gain two claw

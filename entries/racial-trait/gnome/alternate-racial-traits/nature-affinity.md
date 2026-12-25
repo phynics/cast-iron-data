@@ -15,6 +15,9 @@ page = "16"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["keen-senses"] },
+]
 +++
 
 Gnomes with this racial trait gain a +2 racial bonus on Fortitude saves against diseases and poisons

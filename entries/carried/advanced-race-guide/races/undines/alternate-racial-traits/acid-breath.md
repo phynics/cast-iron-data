@@ -18,6 +18,9 @@ page = "174"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/undine", replaces = ["spell-like-ability"] },
+]
 +++
 
 Undines whose outsider heritage can be traced to a water mephit can wield acid as a weapon. Such an

@@ -18,6 +18,9 @@ page = "144"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/oread", replaces = ["spell-like-ability"] },
+]
 +++
 
 Oreads with this racial trait learn how to mimic the magic of their shaitan ancestors. Once per day,

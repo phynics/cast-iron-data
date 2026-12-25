@@ -18,6 +18,9 @@ page = "241"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dhampir", replaces = ["light-sensitivity"], changes = ["ability-scores", "manipulative", "spell-like-ability"], note = "Inner Sea Races prints +2 Dex, +2 Int, -2 Wis.", gives = { ability_modifiers = { dexterity = 2, intelligence = -2, wisdom = 2 } } },
+]
 +++
 
 With skin like faded brass, ajibachanas reveal their undead taint through their unnatural agility

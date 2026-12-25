@@ -19,6 +19,13 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/drow", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/dwarf", replaces = ["stonecunning"] },
+  { race = "ref/race/elf", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/half-elf", replaces = ["adaptability"] },
+  { race = "ref/race/half-orc", replaces = ["intimidating"] },
+]
 +++
 
 **Race Point (RP) cost:** 2 RP

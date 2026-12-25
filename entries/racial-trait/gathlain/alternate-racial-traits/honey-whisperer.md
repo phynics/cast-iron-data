@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", replaces = ["natural-armor"] },
+]
 +++
 
 Some gathlains keep bees of all sizes, collecting their honey and sometimes even riding the largest

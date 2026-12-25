@@ -18,6 +18,9 @@ page = "19"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["intimidating"] },
+]
 +++
 
 Some half-orcs eke out a leaving picking over the garbage heaps of society, and must learn to

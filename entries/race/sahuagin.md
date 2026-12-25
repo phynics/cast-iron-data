@@ -38,6 +38,7 @@ traits = [
   { key = "speak-with-sharks", title = "Speak with Sharks" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Sahuagin are well known and feared among aquatic races. These piscine predators are cruel and

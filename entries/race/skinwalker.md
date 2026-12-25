@@ -42,6 +42,19 @@ traits = [
   { key = "change-shape", title = "Change Shape" },
   { key = "languages", title = "Languages" },
 ]
+alternates = [
+  { title = "Werebat-Kin (Bloodmarked)", changes = ["ability-scores", "spell-like-ability", "animal-minded", "change-shape"], gives = { ability_modifiers = { intelligence = 2, wisdom = -2 }, ability_note = "+2 Dexterity while shapechanged." } },
+  { title = "Werebear-Kin (Coldborn)", changes = ["ability-scores", "spell-like-ability", "animal-minded", "change-shape"], gives = { ability_modifiers = { constitution = 2, charisma = -2 }, ability_note = "+2 Wisdom while shapechanged." } },
+  { title = "Wereboar-Kin (Ragebred)", changes = ["ability-scores", "spell-like-ability", "animal-minded", "change-shape"], gives = { ability_modifiers = { strength = 2, charisma = -2 }, ability_note = "+2 Constitution while shapechanged." } },
+  { title = "Werecrocodile-Kin (Scaleheart)", changes = ["ability-scores", "spell-like-ability", "animal-minded", "change-shape"], gives = { ability_modifiers = { constitution = 2, wisdom = -2 }, ability_note = "+2 Strength while shapechanged." } },
+  { title = "Wereraptor-Kin (Aerieborn)", changes = ["ability-scores", "spell-like-ability", "animal-minded", "change-shape"], gives = { ability_modifiers = { wisdom = 2, charisma = -2 }, ability_note = "+2 Dexterity while shapechanged." } },
+  { title = "Wererat-Kin (Nightskulk)", changes = ["ability-scores", "spell-like-ability", "animal-minded", "change-shape"], gives = { ability_modifiers = { strength = -2, intelligence = 2 }, ability_note = "+2 Dexterity while shapechanged." } },
+  { title = "Wereshark-Kin (Seascarred)", changes = ["ability-scores", "spell-like-ability", "animal-minded", "change-shape"], gives = { ability_modifiers = { intelligence = -2, wisdom = 2 }, ability_note = "+2 Constitution while shapechanged." } },
+  { title = "Weretiger-Kin (Fanglord)", changes = ["ability-scores", "spell-like-ability", "animal-minded", "change-shape"], gives = { ability_modifiers = { dexterity = 2, wisdom = -2 }, ability_note = "+2 Charisma while shapechanged." } },
+  { title = "Werewolf-Kin (Witchwolf)", changes = ["ability-scores", "spell-like-ability", "animal-minded", "change-shape"], gives = { ability_modifiers = { constitution = 2, intelligence = -2 }, ability_note = "+2 Wisdom while shapechanged." } },
+  { title = "Beast Talker", changes = ["spell-like-ability", "change-shape"] },
+]
+relations_checked = true
 +++
 
 Most people believe skinwalkers are half-breeds of lycanthropes, or that they share some slight

@@ -18,6 +18,9 @@ page = "132"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kobold", replaces = ["armor"] },
+]
 +++
 
 Some kobolds are hatched with scales of such vivid color that their connection to a particular sort

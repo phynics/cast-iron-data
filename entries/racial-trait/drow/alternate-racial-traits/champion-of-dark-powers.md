@@ -15,6 +15,9 @@ page = "24"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/drow", changes = ["spell-resistance"] },
+]
 +++
 
 Some drow offer themselves to dark patrons, particularly demon lords. Drow with this racial trait

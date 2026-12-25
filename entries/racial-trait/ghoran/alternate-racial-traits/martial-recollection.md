@@ -15,6 +15,9 @@ page = "16"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ghoran", replaces = ["natural-magic"], changes = ["seed"] },
+]
 +++
 
 The personal history of many ghorans is scarred with desperate struggles for survival, and memories

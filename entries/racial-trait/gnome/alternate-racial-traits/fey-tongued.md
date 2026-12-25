@@ -15,6 +15,9 @@ page = "4"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", changes = ["gnome-magic"] },
+]
 +++
 
 Gnomes with this trait gain _[haunted fey aspect](ref/spell/haunted-fey-aspect)_ and

@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", changes = ["spell-like-abilities"], note = "Replaces only feather step." },
+]
 +++
 
 Certain gathlains play at the games of courtly intrigue that dominate much of First World culture,

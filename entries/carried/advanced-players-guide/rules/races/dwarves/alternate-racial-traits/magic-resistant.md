@@ -18,6 +18,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["hardy"] },
+]
 +++
 
 Some of the older dwarven clans are particularly resistant to magic. Dwarves with this racial trait

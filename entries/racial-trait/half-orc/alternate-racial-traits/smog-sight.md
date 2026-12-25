@@ -15,6 +15,9 @@ page = "40"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["darkvision"] },
+]
 +++
 
 Half-orcs with this racial trait can see double the normal range in dense fog and smoke (including

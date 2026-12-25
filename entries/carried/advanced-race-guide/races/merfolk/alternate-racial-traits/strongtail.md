@@ -18,6 +18,9 @@ page = "194"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/merfolk", changes = ["slow-speed"], gives = { speeds = { land = 15, swim = 30 } } },
+]
 +++
 
 A few merfolk have broad, strong tails that are more suited for land travel than the typical merfolk

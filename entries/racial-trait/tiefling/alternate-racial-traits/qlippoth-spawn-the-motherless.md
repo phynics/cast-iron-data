@@ -18,6 +18,9 @@ page = "252"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", changes = ["ability-scores", "skilled", "spell-like-ability"], gives = { ability_modifiers = { strength = 2, intelligence = -2, wisdom = 2 } } },
+]
 +++
 
 No woman survives the birth of a babe whose qlippoth ancestry has emerged. At best, qlippoth-spawn

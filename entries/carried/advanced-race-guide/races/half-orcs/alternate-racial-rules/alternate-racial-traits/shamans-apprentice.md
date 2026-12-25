@@ -18,6 +18,9 @@ page = "52"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["intimidating"] },
+]
 +++
 
 Only the most stalwart survive the years of harsh treatment that an apprenticeship to an orc shaman

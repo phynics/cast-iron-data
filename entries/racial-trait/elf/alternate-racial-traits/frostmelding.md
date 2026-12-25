@@ -15,6 +15,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic"] },
+]
 +++
 
 A few rare Snowcaster elves are able to supernaturally blend with their surroundings to avoid the

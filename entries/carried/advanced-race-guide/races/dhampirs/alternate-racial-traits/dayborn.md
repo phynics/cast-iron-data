@@ -18,6 +18,9 @@ page = "97"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dhampir", replaces = ["light-sensitivity", "spell-like-ability"] },
+]
 +++
 
 A few fortunate dhampirs were born during the day under the blessings of priests, and their blood

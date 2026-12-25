@@ -18,6 +18,9 @@ page = "150"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ratfolk", replaces = ["tinker"] },
+]
 +++
 
 Some ratfolk can blend easily into their environments, and move with surprising grace. Ratfolk gain

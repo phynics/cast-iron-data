@@ -15,6 +15,9 @@ page = "214"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/catfolk", replaces = ["cats-luck", "sprinter"] },
+]
 +++
 
 Catfolk often live in deeply forested terrain, such as the Valashmai Jungle, and they have become

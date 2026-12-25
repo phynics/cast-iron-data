@@ -15,6 +15,9 @@ page = "215"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/grippli", replaces = ["swamp-stride", "weapon-familiarity"] },
+]
 +++
 
 Gripplis of Golarion, common in the Valashmai Jungle, often live in close proximity to very large

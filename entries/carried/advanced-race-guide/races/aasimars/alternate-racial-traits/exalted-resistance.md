@@ -18,6 +18,9 @@ page = "85"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", replaces = ["celestial-resistance"] },
+]
 +++
 
 An aasimar with this racial trait gains [spell resistance](ref/rule/spell-resistance) equal to 5 +

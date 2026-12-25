@@ -15,6 +15,9 @@ page = "39"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["defensive-training", "hatred", "obsessive"] },
+]
 +++
 
 Some gnomes become obsessed with specific individuals. Once per day, such a gnome can observe a

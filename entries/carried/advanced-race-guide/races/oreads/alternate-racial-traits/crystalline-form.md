@@ -18,6 +18,9 @@ page = "144"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/oread", replaces = ["earth-affinity"] },
+]
 +++
 
 Oreads with this trait gain a +2 racial bonus to AC against rays thanks to their reflective

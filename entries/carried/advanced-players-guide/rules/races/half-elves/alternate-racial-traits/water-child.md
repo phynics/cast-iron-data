@@ -18,6 +18,9 @@ page = "17"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["adaptability", "multitalented"] },
+]
 +++
 
 Some half-elves are born of elves adapted to life on or near the water. These half-elves gain a +4

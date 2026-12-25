@@ -18,6 +18,9 @@ page = "91"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/catfolk", replaces = ["natural-hunter"] },
+]
 +++
 
 Catfolk's generally friendly disposition doesn't preclude craftiness. Some of them see social

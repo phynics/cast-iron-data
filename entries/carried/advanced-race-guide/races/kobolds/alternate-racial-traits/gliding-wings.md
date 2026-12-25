@@ -18,6 +18,9 @@ page = "133"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kobold", replaces = ["crafty"] },
+]
 +++
 
 Some kobolds are born with wings that, while too weak for actual flying, do allow them to fall at a

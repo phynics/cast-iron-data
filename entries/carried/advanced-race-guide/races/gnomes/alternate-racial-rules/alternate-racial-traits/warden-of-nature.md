@@ -18,6 +18,9 @@ page = "33"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["defensive-training", "hatred"] },
+]
 +++
 
 Gnomes must often protect their homes against unnatural or pestilential infestations. Gnomes with

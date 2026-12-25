@@ -15,6 +15,9 @@ page = "8"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", note = "The book says that it replaces skilled, a trait that half-elves do not have." },
+]
 +++
 
 Whenever a half-elf succeeds at a skill check, she can inspire imitators as a swift action. Any ally

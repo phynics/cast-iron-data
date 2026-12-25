@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", replaces = ["spell-like-abilities"] },
+]
 +++
 
 Some gathlains habitually fixate on someone or something nearby and examine its every detail. When

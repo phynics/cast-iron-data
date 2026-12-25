@@ -15,6 +15,9 @@ page = "213"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["skilled"] },
+]
 +++
 
 Humans are known in the Inner Sea for their drive and work ethic. Humans with this racial trait gain

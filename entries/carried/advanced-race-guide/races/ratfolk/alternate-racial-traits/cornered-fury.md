@@ -18,6 +18,9 @@ page = "150"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ratfolk", replaces = ["swarming"] },
+]
 +++
 
 Ratfolk can fight viciously when cut off from friends and allies. Whenever a ratfolk with this

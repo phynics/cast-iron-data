@@ -15,6 +15,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ghoran", replaces = ["natural-armor"] },
+]
 +++
 
 Some ghorans evolve by reseeding themselves in different locations. With each new seed, these

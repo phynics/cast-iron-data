@@ -42,6 +42,10 @@ traits = [
   { key = "nanite-surge", title = "Nanite Surge" },
   { key = "languages", title = "Languages" },
 ]
+alternates = [
+  { title = "Repairing Nanites", replaces = ["nanite-surge"] },
+]
+relations_checked = true
 +++
 
 The artificially constructed humanoids known as androids are as much a miracle of technological

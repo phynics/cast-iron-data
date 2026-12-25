@@ -18,6 +18,10 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["darkvision"] },
+]
+gives = { senses = [{ sense = "darkvision", range = 90 }] }
 +++
 
 Dwarves with this racial trait increase the range of their [darkvision](ref/rule/darkvision) to 90

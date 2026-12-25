@@ -18,6 +18,9 @@ page = "52"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["orc-ferocity"] },
+]
 +++
 
 Some half-orcs' tusks are large and sharp, granting a bite attack. This is a primary natural attack

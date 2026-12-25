@@ -18,6 +18,9 @@ page = "22"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["keen-senses", "weapon-familiarity"] },
+]
 +++
 
 While all elves are naturally lithe and agile, some also are naturally speedy and have a strong

@@ -15,6 +15,9 @@ page = "23"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/shabti", replaces = ["past-life-knowledge"] },
+]
 +++
 
 Some shabti are bereft of memories of their past lives but can accomplish great improvisations.

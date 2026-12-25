@@ -18,6 +18,9 @@ page = "169"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", replaces = ["skilled"] },
+]
 +++
 
 Some tieflings possess a pair of undersized, withered, or stunted wings like a mockery of those of

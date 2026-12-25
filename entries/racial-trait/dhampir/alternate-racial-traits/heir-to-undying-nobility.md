@@ -15,6 +15,9 @@ page = "215"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dhampir", replaces = ["spell-like-ability"] },
+]
 +++
 
 Descended from undead nobility, perhaps from Geb, Nidal, or Ustalav, some dhampirs inherit a bit of

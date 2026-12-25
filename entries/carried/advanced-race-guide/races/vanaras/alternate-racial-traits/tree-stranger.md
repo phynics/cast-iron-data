@@ -18,6 +18,9 @@ page = "206"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vanara", replaces = ["natural-climber"] },
+]
 +++
 
 Some vanaras have spent their lives among humans in centers of learning instead of traditional

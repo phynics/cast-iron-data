@@ -18,6 +18,9 @@ page = "126"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ifrit", replaces = ["fire-affinity"] },
+]
 +++
 
 Ifrits with this racial trait mimic the healing abilities of the mephits, gaining

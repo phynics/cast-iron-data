@@ -15,6 +15,9 @@ page = "7"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kobold", replaces = ["crafty"] },
+]
 +++
 
 Having lived and worked in close quarters with your tribe-mates, you've learned how to maneuver

@@ -18,6 +18,9 @@ page = "15"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["gnome-magic", "illusion-resistance"] },
+]
 +++
 
 Gnomes study languages in both their mundane and supernatural manifestations. Gnomes with this

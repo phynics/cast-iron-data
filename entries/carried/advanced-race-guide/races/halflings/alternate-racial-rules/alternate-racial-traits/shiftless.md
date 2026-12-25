@@ -18,6 +18,9 @@ page = "62"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["sure-footed"] },
+]
 +++
 
 Halflings have a reputation for larceny and guile—and sometimes it's well deserved. Halflings with

@@ -18,6 +18,9 @@ page = "103"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/drow", replaces = ["spell-like-abilities"] },
+]
 +++
 
 The lands outside of drow cities, from rough-hewn tunnels to rocky caverns, are treacherous to

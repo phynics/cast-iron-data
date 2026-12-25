@@ -18,6 +18,9 @@ page = "62"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["halfling-luck"] },
+]
 +++
 
 Some halflings have greater control over their innate luck. This ability gives them more options for

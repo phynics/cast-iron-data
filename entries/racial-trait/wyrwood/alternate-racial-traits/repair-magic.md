@@ -15,6 +15,9 @@ page = "217"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/wyrwood", replaces = ["darkvision"] },
+]
 +++
 
 Some wyrwoods have developed magic to keep them more self-sufficient. They can use

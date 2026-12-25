@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", replaces = ["natural-armor"] },
+]
 +++
 
 A gathlain whose seed spends a long time drifting through the air before coming to rest grows with a

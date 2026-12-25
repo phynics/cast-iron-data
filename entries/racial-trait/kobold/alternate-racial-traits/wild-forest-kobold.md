@@ -15,6 +15,9 @@ page = "7"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kobold", replaces = ["crafty"] },
+]
 +++
 
 You're one of the barbaric kobolds dwelling in the forests of the surface world. Your culture shuns

@@ -18,6 +18,9 @@ page = "21"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["keen-senses"] },
+]
 +++
 
 Some halflings train extensively in how to attack larger creatures. Halflings with this racial trait

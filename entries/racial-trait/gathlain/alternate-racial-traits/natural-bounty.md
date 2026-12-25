@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", replaces = ["natural-armor", "spell-like-abilities"] },
+]
 +++
 
 Some gathlains command natural plants in a different way, with their control increasing as they grow

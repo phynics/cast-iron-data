@@ -42,6 +42,7 @@ traits = [
   { key = "weapon-familiarity", title = "Weapon Familiarity" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Orcs are aggressive, callous, and domineering. Bullies by nature, they respect strength and power as

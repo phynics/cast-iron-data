@@ -18,6 +18,9 @@ page = "21"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["halfling-luck"] },
+]
 +++
 
 Halflings must train hard to effectively fight bigger opponents. Halflings with this racial trait

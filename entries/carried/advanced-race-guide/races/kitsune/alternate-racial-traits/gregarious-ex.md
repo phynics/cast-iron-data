@@ -18,6 +18,9 @@ page = "192"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kitsune", replaces = ["agile"] },
+]
 +++
 
 Even among your own kind, your gift for making friends stands out. Whenever you successfully use

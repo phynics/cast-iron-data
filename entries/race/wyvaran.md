@@ -39,6 +39,7 @@ traits = [
   { key = "low-light-vision", title = "Low-Light Vision" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 This dragon-like humanoid brandishes its spear, spreads its wings, and shows its fangs in an angry

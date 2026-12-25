@@ -15,6 +15,9 @@ page = "217"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vanara", replaces = ["prehensile-tail"] },
+]
 +++
 
 Vanara families who seek to emulate the Monkey King teach their members that unexpected

@@ -18,6 +18,9 @@ page = "138"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/orc", replaces = ["weapon-familiarity", "languages"], note = "Without other languages the orc can only communicate with grunts and gestures." },
+]
 +++
 
 Orcs have the ability to fend for themselves long before they master the rudiments of their language

@@ -19,6 +19,13 @@ page = "215"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ifrit", changes = ["native-outsider", "languages"], note = "Counts as humanoid (human) as well as outsider (native).", gives = { languages = ["Common"], bonus_languages = ["Aquan", "Auran", "Dwarven", "Elven", "Gnome", "Halfling", "Ignan", "Terran"] } },
+  { race = "ref/race/oread", changes = ["native-outsider", "languages"], note = "Counts as humanoid (human) as well as outsider (native).", gives = { languages = ["Common"], bonus_languages = ["Aquan", "Auran", "Dwarven", "Elven", "Gnome", "Halfling", "Ignan", "Terran", "Undercommon"] } },
+  { race = "ref/race/suli", changes = ["native-outsider", "languages"], note = "Counts as humanoid (human) as well as outsider (native).", gives = { languages = ["Common"] } },
+  { race = "ref/race/sylph", changes = ["native-outsider", "languages"], note = "Counts as humanoid (human) as well as outsider (native).", gives = { languages = ["Common"], bonus_languages = ["Aquan", "Auran", "Dwarven", "Elven", "Gnome", "Halfling", "Ignan", "Terran"] } },
+  { race = "ref/race/undine", changes = ["native-outsider", "languages"], note = "Counts as humanoid (human) as well as outsider (native).", gives = { languages = ["Common"], bonus_languages = ["Aquan", "Auran", "Dwarven", "Elven", "Gnome", "Halfling", "Ignan", "Terran"] } },
+]
 +++
 
 A few ifrits, oreads, sulis, sylphs, and undines have appearances much closer to those of their

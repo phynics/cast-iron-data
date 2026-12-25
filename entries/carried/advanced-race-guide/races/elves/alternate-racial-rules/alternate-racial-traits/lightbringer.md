@@ -18,6 +18,9 @@ page = "22"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-immunities", "elven-magic"] },
+]
 +++
 
 Many elves revere the sun, moon, and stars, but some are literally infused with the radiant power of

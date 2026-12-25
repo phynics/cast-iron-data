@@ -15,6 +15,9 @@ page = "23"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/shabti", replaces = ["resist-level-drain"] },
+]
 +++
 
 Crafted to suffer punishments intended for their masters, some shabti can use this mortal connection

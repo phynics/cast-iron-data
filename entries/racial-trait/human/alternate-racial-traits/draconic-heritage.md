@@ -15,6 +15,10 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["skilled"] },
+]
+gives = { senses = [{ sense = "darkvision", range = 10 }, { sense = "low-light vision" }] }
 +++
 
 **Race Point (RP) cost:** 4 RP

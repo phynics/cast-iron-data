@@ -15,6 +15,9 @@ page = "212"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["ability-scores", "intimidating", "orc-blood", "orc-ferocity"], note = "A -2 penalty applies to one mental ability score of the choice of the player.", gives = { ability_modifiers = { strength = 2 }, subtypes = ["orc"] } },
+]
 +++
 
 Some half-orcs have much stronger orc blood than human blood. Such half-orcs count as only half-orcs

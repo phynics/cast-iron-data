@@ -18,6 +18,9 @@ page = "144"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/oread", replaces = ["earth-affinity"] },
+]
 +++
 
 Oread sorcerers with the verdant bloodline treat their Charisma score as 2 points higher for all

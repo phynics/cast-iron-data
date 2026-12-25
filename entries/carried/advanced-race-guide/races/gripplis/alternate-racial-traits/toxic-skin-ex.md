@@ -18,6 +18,9 @@ page = "190"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/grippli", replaces = ["camouflage", "swamp-stride"] },
+]
 +++
 
 Once per day as a swift action, a grippli can create a poison that can be applied to a weapon or

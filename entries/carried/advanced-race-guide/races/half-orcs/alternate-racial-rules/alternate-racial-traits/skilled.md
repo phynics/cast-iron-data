@@ -18,6 +18,9 @@ page = "52"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["darkvision"] },
+]
 +++
 
 Second- and third-generation half-orcs often favor their human heritage more than their orc

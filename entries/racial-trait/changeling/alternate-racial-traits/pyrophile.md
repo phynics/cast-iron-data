@@ -15,6 +15,9 @@ page = "57"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/changeling", replaces = ["hag-racial-trait"], note = "Only for the daughter of an ash hag." },
+]
 +++
 
 The daughter of an ash hag can take the following as her hag racial trait.

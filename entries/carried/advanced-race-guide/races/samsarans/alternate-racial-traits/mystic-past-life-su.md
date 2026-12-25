@@ -18,6 +18,9 @@ page = "198"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/samsaran", replaces = ["shards-of-the-past"] },
+]
 +++
 
 You can add spells from another spellcasting class to the spell list of your current spellcasting

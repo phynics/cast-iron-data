@@ -15,6 +15,9 @@ page = "211"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic", "keen-senses"] },
+]
 +++
 
 Elves who come from the ancient elven civilization of Sovyrian are steeped in lore older than most

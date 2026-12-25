@@ -18,6 +18,9 @@ page = "42"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["adaptability"] },
+]
 +++
 
 Some half-elves receive training in an unusual weapon. Half-elves with this racial trait receive

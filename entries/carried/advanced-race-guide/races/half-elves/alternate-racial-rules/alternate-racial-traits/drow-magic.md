@@ -18,6 +18,9 @@ page = "42"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["adaptability", "multitalented"] },
+]
 +++
 
 A few half-elves with drow ancestry exhibit the innate magic of that race. Half-elves with this

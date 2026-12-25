@@ -49,6 +49,7 @@ traits = [
   { key = "weapon-familiarity", title = "Weapon Familiarity" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Cruel and cunning, drow are a dark reflection of the elven race. Also called dark elves, they dwell

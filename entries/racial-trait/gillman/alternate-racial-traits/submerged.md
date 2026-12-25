@@ -15,6 +15,10 @@ page = "9"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gillman", changes = ["water-dependent"] },
+]
+gives = { senses = [{ sense = "low-light vision" }] }
 +++
 
 Gillmen who live in deep water are accustomed to the gloom of the depths. Though these gillmen can

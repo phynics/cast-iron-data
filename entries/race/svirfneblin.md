@@ -44,6 +44,7 @@ traits = [
   { key = "svirfneblin-magic", title = "Svirfneblin Magic" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 In the dark below earth, svirfneblin protect their enclaves, keeping their small communities safe

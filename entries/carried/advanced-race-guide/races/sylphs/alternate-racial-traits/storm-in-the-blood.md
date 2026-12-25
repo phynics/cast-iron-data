@@ -18,6 +18,9 @@ page = "157"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/sylph", replaces = ["air-affinity"] },
+]
 +++
 
 A sylph with this racial trait gains [fast healing](ref/umr/fast-healing) 2 for 1 round anytime she

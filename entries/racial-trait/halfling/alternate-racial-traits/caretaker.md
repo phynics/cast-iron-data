@@ -15,6 +15,9 @@ page = "212"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["halfling-luck", "sure-footed", "weapon-familiarity"] },
+]
 +++
 
 Humans often entrust halfling families with the care of children and animals, a task that has helped

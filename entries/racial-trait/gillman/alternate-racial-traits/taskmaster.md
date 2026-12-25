@@ -15,6 +15,9 @@ page = "9"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gillman", replaces = ["enchantment-resistance"] },
+]
 +++
 
 The aboleth fleshcrafters created some gillmen as overseers among their kin, allowing them to exude

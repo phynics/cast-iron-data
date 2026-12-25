@@ -15,6 +15,9 @@ page = "9"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gillman", replaces = ["enchantment-resistance"] },
+]
 +++
 
 Gillmen with this racial trait gain a +2 racial bonus on saving throws against non-aboleth illusion

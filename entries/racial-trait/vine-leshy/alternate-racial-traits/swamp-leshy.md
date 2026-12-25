@@ -15,6 +15,9 @@ page = "21"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vine-leshy", replaces = ["climber"], changes = ["unassuming-foliage"] },
+]
 +++
 
 Some vine leshys are made from plants that naturally grow in swamps. These leshys gain a +2 racial

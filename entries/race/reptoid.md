@@ -35,6 +35,7 @@ traits = [
   { key = "mental-potency", title = "Mental Potency" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Reptoids are bipedal reptiles from another planet, or perhaps even another plane - they refuse to

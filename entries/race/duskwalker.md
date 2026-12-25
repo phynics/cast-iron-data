@@ -36,6 +36,7 @@ traits = [
   { key = "ward-against-corruption", title = "Ward against Corruption" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Duskwalkers are tall, bipedal, gray-skinned beings with a connection to Pharasma's Boneyard. They

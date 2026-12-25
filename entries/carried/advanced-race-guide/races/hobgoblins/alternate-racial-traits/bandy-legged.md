@@ -18,6 +18,9 @@ page = "120"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/hobgoblin", changes = ["normal-speed"], gives = { speeds = { land = 20 } } },
+]
 +++
 
 Bandy-legged hobgoblins have an even more exaggerated stature than other hobgoblins, with bowed legs

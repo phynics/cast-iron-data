@@ -15,6 +15,10 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aquatic-elf", replaces = ["low-light-vision", "elven-immunities"] },
+]
+gives = { senses = [{ sense = "darkvision", range = 60 }] }
 +++
 
 Aquatic elves who live far beneath the surface have adapted to the inhospitable conditions of the

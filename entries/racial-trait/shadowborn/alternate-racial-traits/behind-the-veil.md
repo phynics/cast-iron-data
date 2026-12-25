@@ -20,6 +20,14 @@ page = "4"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["stonecunning"] },
+  { race = "ref/race/elf", replaces = ["low-light-vision"] },
+  { race = "ref/race/gnome", replaces = ["low-light-vision"] },
+  { race = "ref/race/half-elf", replaces = ["low-light-vision"] },
+  { race = "ref/race/half-orc", replaces = ["intimidating"], note = "The half-orc also gains the shadow blending racial trait of fetchlings." },
+  { race = "ref/race/halfling", replaces = ["weapon-familiarity"] },
+]
 +++
 
 **Race Point (RP) cost:** 1 RP

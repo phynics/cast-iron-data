@@ -18,6 +18,9 @@ page = "163"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tengu", replaces = ["gifted-linguist"] },
+]
 +++
 
 Some tengus can use their feathered arms and legs to glide. Tengus with this racial trait can make a

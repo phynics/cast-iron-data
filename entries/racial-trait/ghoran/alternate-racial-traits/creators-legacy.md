@@ -15,6 +15,9 @@ page = "16"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ghoran", replaces = ["past-life-knowledge"] },
+]
 +++
 
 Infused with the druidic magic of their creator, ghorans quickly take to nature-based spells and

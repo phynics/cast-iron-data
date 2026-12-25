@@ -15,6 +15,9 @@ page = "21"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vine-leshy", changes = ["ability-scores"], gives = { ability_modifiers = { dexterity = 2, intelligence = -2, wisdom = 2 } } },
+]
 +++
 
 Agile vine leshys are quicker but less tough than a typical vine leshy. Replace the leshy's +2

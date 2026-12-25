@@ -18,6 +18,10 @@ page = "175"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/undine", replaces = ["spell-like-ability"] },
+]
+gives = { subtypes = ["aquatic", "native"] }
 +++
 
 Some undines are born with a permanent bond to water. Undines with this racial trait gain the

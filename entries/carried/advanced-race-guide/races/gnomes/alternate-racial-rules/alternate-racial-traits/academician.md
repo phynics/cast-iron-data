@@ -18,6 +18,9 @@ page = "32"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["obsessive"] },
+]
 +++
 
 Some gnomes are more academically inclined than their kin. Gnomes with this racial trait gain a +2

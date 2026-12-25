@@ -52,6 +52,7 @@ traits = [
   { key = "natural-weapons", title = "Natural Weapons" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Kitsune, or fox folk, are vulpine shapeshifters known for their love of both trickery and art.

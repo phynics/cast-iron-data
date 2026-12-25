@@ -15,6 +15,9 @@ page = "211"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["hatred", "obsessive"] },
+]
 +++
 
 Some gnomes prefer to use their natural talents with mechanisms to drive machines. These gnomes gain

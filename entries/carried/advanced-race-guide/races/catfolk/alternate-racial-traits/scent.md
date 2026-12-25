@@ -18,6 +18,10 @@ page = "91"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/catfolk", replaces = ["low-light-vision"] },
+]
+gives = { senses = [{ sense = "scent" }] }
 +++
 
 Some catfolk favor a keen sense of smell over sensitive sight. Catfolk with this racial trait gain

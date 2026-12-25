@@ -18,6 +18,9 @@ page = "13"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["orc-ferocity", "weapon-familiarity"] },
+]
 +++
 
 Cragkin characters may select the following racial trait.

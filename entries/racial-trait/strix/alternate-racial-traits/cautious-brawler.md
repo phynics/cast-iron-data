@@ -15,6 +15,9 @@ page = "216"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/strix", replaces = ["hatred", "suspicious"] },
+]
 +++
 
 Because strix are careful to avoid injuring other strix even when they fight with each other, they

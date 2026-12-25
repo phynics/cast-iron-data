@@ -15,6 +15,9 @@ page = "16"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/duskwalker", replaces = ["ward-against-corruption"] },
+]
 +++
 
 A few duskwalkers take on more of their patrons' aspects than others. A duskwalker blessed by an

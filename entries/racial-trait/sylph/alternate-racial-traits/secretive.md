@@ -15,6 +15,9 @@ page = "216"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/sylph", replaces = ["spell-like-ability", "energy-resistance"] },
+]
 +++
 
 Sylphs gain a +2 racial bonus on saving throws against enchantment and divination spells and

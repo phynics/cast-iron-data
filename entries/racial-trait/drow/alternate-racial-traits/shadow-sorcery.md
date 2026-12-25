@@ -15,6 +15,9 @@ page = "15"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/drow", replaces = ["poison-use"] },
+]
 +++
 
 Drow with this trait have a supernatural affinity for shadow. A drow sorcerer with the shadow

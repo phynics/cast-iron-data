@@ -18,6 +18,9 @@ page = "145"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/oread", replaces = ["spell-like-ability"] },
+]
 +++
 
 Once per day, an oread with this racial trait can will the earth to rumble and shift, transforming a

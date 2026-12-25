@@ -15,6 +15,9 @@ page = "215"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/drow", replaces = ["drow-immunities", "keen-senses", "poison-use"] },
+]
 +++
 
 Many drow cities are frequently beset by attacks from aberrations, prompting the residents train

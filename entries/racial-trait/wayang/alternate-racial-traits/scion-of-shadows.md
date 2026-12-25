@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/wayang", replaces = ["light-and-dark", "shadow-resistance"] },
+]
 +++
 
 Some wayangs retain an uncommonly powerful connection to the Plane of Shadow. A wayang with this

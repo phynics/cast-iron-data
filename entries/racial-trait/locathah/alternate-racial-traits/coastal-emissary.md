@@ -15,6 +15,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/locathah", replaces = ["low-light-vision"] },
+]
 +++
 
 Locathahs who dwell in sunlit coastal waters develop close ties with surface dwellers and become

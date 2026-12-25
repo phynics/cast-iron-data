@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aphorite", replaces = ["spell-like-ability"] },
+]
 +++
 
 Some aphorites retain knowledge of the techniques axiomites used to create arms to defend Axis.

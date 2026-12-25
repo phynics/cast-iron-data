@@ -18,6 +18,9 @@ page = "200"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/strix", replaces = ["nocturnal"] },
+]
 +++
 
 Familiar with watching over its tribe during the day, the strix gains a +2 racial bonus on

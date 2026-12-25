@@ -18,6 +18,9 @@ page = "115"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/goblin", replaces = ["skilled"] },
+]
 +++
 
 While goblins' ears are never dainty, these goblins have freakishly large ears capable of picking up

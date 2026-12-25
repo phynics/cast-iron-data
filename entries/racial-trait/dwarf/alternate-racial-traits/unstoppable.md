@@ -15,6 +15,9 @@ page = "210"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["hardy"] },
+]
 +++
 
 Some dwarves train from a young age to outlast orcs on the battlefield. They gain

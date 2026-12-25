@@ -18,6 +18,9 @@ page = "186"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/duergar", changes = ["spell-like-abilities"], note = "Replaces only invisibility." },
+]
 +++
 
 Duergar have long warred against their dwarven cousins and the hated drow. Duergar with this racial

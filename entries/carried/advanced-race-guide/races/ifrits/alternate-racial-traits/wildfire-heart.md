@@ -18,6 +18,9 @@ page = "127"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ifrit", replaces = ["energy-resistance"] },
+]
 +++
 
 Ifrits with this trait are as swift and dangerous as a blazing wildfire. They gain a +4 racial bonus

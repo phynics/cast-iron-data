@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", replaces = ["natural-armor"] },
+]
 +++
 
 Some gathlains are too easily distracted to miss anything going on around them. They gain Perception

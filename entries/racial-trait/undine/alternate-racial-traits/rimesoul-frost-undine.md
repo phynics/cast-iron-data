@@ -15,6 +15,9 @@ page = "21"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/undine", changes = ["ability-scores", "spell-like-ability", "water-affinity"], gives = { ability_modifiers = { dexterity = 2, intelligence = 2, charisma = -2 } } },
+]
 +++
 
 Rimesoul undines are distant and imperious, aloof in their intellect and hesitant to change their

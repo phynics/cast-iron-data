@@ -15,6 +15,9 @@ page = "213"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["sure-footed"] },
+]
 +++
 
 Halflings from poor and desperate communities, most often in big cities, must take what they need

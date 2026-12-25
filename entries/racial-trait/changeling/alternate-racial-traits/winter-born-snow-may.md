@@ -15,6 +15,9 @@ page = "9"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/changeling", changes = ["ability-scores", "hag-racial-trait"], gives = { ability_modifiers = { constitution = -2, intelligence = 2, charisma = 2 } } },
+]
 +++
 
 Playful and easily amused, snow mays are lighthearted but terribly creative once their anger is

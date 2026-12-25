@@ -18,6 +18,9 @@ page = "115"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/goblin", replaces = ["skilled"] },
+]
 +++
 
 Raised with little or no proper food, many goblins have learned to survive by eating whatever they

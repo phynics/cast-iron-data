@@ -18,6 +18,9 @@ page = "188"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gillman", replaces = ["enchantment-resistance"] },
+]
 +++
 
 Gillmen with this trait are from lineages that have fought against aboleths since the aberrations

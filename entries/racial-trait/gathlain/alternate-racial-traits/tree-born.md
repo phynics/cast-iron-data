@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", changes = ["ability-scores", "normal-speed", "flight"], gives = { ability_modifiers = { dexterity = 2, charisma = 2 }, speeds = { land = 20, fly = 30 }, fly_maneuverability = "clumsy" } },
+]
 +++
 
 Some gathlains take after their tree ancestors, standing more firmly but moving more slowly. They

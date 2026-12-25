@@ -37,6 +37,7 @@ traits = [
   { key = "crystalline-dust", title = "Crystalline Dust" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 The primary inhabitants of the perfect city of Axis are the race known as axiomites, outsiders born

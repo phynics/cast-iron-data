@@ -18,6 +18,9 @@ page = "144"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/oread", replaces = ["energy-resistance"] },
+]
 +++
 
 Rocky growths cover the skin of oreads with this racial trait. They gain a +1 racial bonus to

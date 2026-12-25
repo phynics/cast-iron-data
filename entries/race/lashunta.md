@@ -35,6 +35,10 @@ traits = [
   { key = "limited-telepathy", title = "Limited Telepathy" },
   { key = "languages", title = "Languages" },
 ]
+alternates = [
+  { title = "Insidious Telepathy", replaces = ["lashunta-magic"] },
+]
+relations_checked = true
 +++
 
 The lashunta are race of humanoids native to Castrovel that exhibit a curious sexual dimorphism. The

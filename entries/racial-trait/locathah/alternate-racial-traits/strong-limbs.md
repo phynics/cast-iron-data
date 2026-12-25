@@ -15,6 +15,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/locathah", changes = ["slow-speed", "fast-swimmer"], gives = { speeds = { land = 20, swim = 40 } } },
+]
 +++
 
 Some locathahs have powerful legs that are very useful on land but limit their mobility underwater.

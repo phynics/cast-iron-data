@@ -15,6 +15,9 @@ page = "211"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["gnome-magic"] },
+]
 +++
 
 Some gnomes develop practical magic to assist them with their obsessive projects. These gnomes add 1

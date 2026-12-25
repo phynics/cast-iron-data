@@ -18,6 +18,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["greed"] },
+]
 +++
 
 Dwarves are known for their superior craftsmanship when it comes to metallurgy and stonework.

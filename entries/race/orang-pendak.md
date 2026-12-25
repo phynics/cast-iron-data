@@ -33,6 +33,7 @@ traits = [
   { key = "tear-apart", title = "Tear Apart" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Orang-pendaks are a rare offshoot of the sasquatch species that dwells in remote mountainous

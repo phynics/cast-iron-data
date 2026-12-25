@@ -18,6 +18,9 @@ page = "206"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vanara", replaces = ["prehensile-tail"] },
+]
 +++
 
 The rare whitecape vanara clans have more in common with savanna-dwelling baboons than the

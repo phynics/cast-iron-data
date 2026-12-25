@@ -18,6 +18,9 @@ page = "109"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/fetchling", changes = ["skilled"] },
+]
 +++
 
 Fetchlings who have spent most of their lives on the Material Plane can become more acclimated to

@@ -15,6 +15,9 @@ page = "27"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["halfling-luck"] },
+]
 +++
 
 You lose the halfling luck racial trait (and its +1 racial bonus on saving throws) and instead gain

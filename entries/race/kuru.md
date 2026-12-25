@@ -29,6 +29,7 @@ traits = [
   { key = "natural-weapon", title = "Natural Weapon" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Kuru are savage natives of the Shackles, dreadfully transformed by their loathsome "goddess," the

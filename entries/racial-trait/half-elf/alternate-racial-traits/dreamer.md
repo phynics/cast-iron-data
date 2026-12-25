@@ -15,6 +15,9 @@ page = "39"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["elven-immunities"] },
+]
 +++
 
 Half-elves with this trait gain a +2 racial saving throw bonus against illusion spells and effects.

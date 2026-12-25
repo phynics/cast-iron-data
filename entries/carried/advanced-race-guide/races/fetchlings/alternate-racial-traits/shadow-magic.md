@@ -18,6 +18,9 @@ page = "109"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/fetchling", replaces = ["skilled"] },
+]
 +++
 
 Fetchlings who spend their time studying the subtle magic of their adopted plane gain arcane

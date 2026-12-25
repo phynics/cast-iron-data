@@ -15,6 +15,9 @@ page = "20"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ifrit", changes = ["ability-scores", "spell-like-ability", "fire-affinity"], gives = { ability_modifiers = { dexterity = -2, constitution = 2, intelligence = 2 } } },
+]
 +++
 
 Like the primal fires of creation, lavasoul ifrits are both fluid and fixed, alternating between

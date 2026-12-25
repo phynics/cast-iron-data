@@ -18,6 +18,9 @@ page = "103"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/drow", replaces = ["superior-darkvision", "light-blindness"], gives = { senses = [{ sense = "low-light vision" }] } },
+]
 +++
 
 Some drow dwell close to the surface lands, either because they serve drow causes or they were

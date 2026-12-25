@@ -18,6 +18,9 @@ page = "114"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/goblin", replaces = ["normal-speed"], note = "The book prints \"fast movement\".", gives = { speeds = { land = 20, climb = 10 } } },
+]
 +++
 
 Some goblins are born and raised in caves and rarely see the light of day. Goblins with this trait

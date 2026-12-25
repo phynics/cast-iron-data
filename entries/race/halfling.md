@@ -56,6 +56,7 @@ traits = [
   { key = "weapon-familiarity", title = "Weapon Familiarity", entry = "ref/racial-trait/halfling/weapon-familiarity" },
   { key = "languages", title = "Languages", entry = "ref/racial-trait/halfling/languages" },
 ]
+relations_checked = true
 +++
 
 Optimistic and cheerful by nature, blessed with uncanny luck, and driven by a powerful wanderlust,

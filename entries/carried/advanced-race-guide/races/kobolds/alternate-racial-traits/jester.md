@@ -18,6 +18,9 @@ page = "133"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kobold", replaces = ["crafty"] },
+]
 +++
 
 Some kobolds swallow their pride and survive by groveling, placating, and amusing the powerful.

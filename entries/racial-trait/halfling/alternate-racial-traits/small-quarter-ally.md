@@ -15,6 +15,9 @@ page = "28"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["fearless"] },
+]
 +++
 
 Segadan halflings most often live in the Small Quarter alongside other people of similar stature,

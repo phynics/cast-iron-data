@@ -18,6 +18,9 @@ page = "121"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/hobgoblin", replaces = ["sneaky"] },
+]
 +++
 
 Hobgoblin engineers tinker endlessly with fire, explosives, and the engines of war. Hobgoblins with

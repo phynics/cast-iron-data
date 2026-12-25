@@ -15,6 +15,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kitsune", changes = ["ability-scores"], gives = { ability_modifiers = { strength = -2, dexterity = 2, intelligence = 2 } } },
+]
 +++
 
 Although amiable, kitsune are notoriously clever and cunning, often far more than they seem. Such

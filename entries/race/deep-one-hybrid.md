@@ -32,6 +32,7 @@ traits = [
   { key = "take-to-the-water", title = "Take to the Water" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Deep one hybrids are the spawn of humans and [deep ones](ref/subtype/deep-one). They are most

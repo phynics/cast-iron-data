@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", replaces = ["spell-like-abilities"] },
+]
 +++
 
 A rare few gathlains are born with the knowledge of an ancient way of speech that allows them to

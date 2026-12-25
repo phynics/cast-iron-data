@@ -15,6 +15,9 @@ page = "216"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/suli", replaces = ["low-light-vision", "energy-resistance"] },
+]
 +++
 
 Sulis are renowned in Thuvia and beyond as impartial mediators, and they learn to shroud their minds

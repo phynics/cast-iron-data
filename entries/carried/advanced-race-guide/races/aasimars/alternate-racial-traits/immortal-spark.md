@@ -18,6 +18,9 @@ page = "85"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", replaces = ["skilled", "spell-like-ability"] },
+]
 +++
 
 Aasimars with this racial trait defy the powers of death. They gain a +2 bonus on Knowledge

@@ -18,6 +18,9 @@ page = "121"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/hobgoblin", replaces = ["darkvision"] },
+]
 +++
 
 A hobgoblin can scar himself with both blade and fire to toughen his hide into a mass of horny

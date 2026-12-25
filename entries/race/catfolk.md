@@ -45,6 +45,7 @@ traits = [
   { key = "sprinter", title = "Sprinter" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Catfolk are a race of natural explorers who rarely tire of trailblazing, but such trailblazing is

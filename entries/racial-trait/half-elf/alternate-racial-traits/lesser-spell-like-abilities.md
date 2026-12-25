@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["adaptability", "multitalented"] },
+]
 +++
 
 Half-elves with this trait can cast _[dancing lights](ref/spell/dancing-lights)_,

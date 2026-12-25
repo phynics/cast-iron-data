@@ -15,6 +15,9 @@ page = "40"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["fearless"] },
+]
 +++
 
 Halflings with this trait receive a +2 racial bonus on saving throws against curse effects and

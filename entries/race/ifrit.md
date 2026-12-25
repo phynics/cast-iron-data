@@ -39,6 +39,7 @@ traits = [
   { key = "fire-affinity", title = "Fire Affinity" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Humans whose ancestry includes beings of elemental fire such as efreet, ifrits are a passionate and

@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vine-leshy", replaces = ["darkvision", "low-light-vision"] },
+]
 +++
 
 Some vine leshys can grow thin vines that serve as sensory organs. Growing or controlling the vine

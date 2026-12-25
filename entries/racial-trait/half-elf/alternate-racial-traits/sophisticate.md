@@ -15,6 +15,9 @@ page = "212"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["elven-immunities"] },
+]
 +++
 
 Half-elves who strive to embody the culture in which they live develop a keen instinct for the ebb

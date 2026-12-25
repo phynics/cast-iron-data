@@ -40,6 +40,7 @@ traits = [
   { key = "speak-with-sharks", title = "Speak with Sharks" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Adaros are frightful creatures with the upper bodies of muscular humanoids, the lower bodies of
