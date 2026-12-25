@@ -23,9 +23,9 @@ treated as untrained in the skill in question when using it on technology.
 Those who wish to construct or repair technological items use the Craft (mechanical) skill in
 conjunction with the technological item crafting feats. Without the Technologist feat, Craft
 (mechanical) can still be used to craft less advanced forms of technology such as gears, hinges, and
-pulleys. Note that in the campaign setting, NPCs with the means of crafting technological items are
-extremely rare, and it is not assumed that PCs have access to such resources. GMs are encouraged to
-discuss such considerations with their players before allowing technological crafting into the game.
+pulleys. Note that on Golarion, NPCs with the means of crafting technological items are extremely
+rare, and it is not assumed that PCs have access to such resources. GMs are encouraged to discuss
+such considerations with their players before allowing technological crafting into the game.
 
 ## Disable Device (Dex; AC Penalty; Trained Only) {#disable-device}
 
@@ -66,15 +66,16 @@ explosive is treated as if the explosive were a complex trap, and takes 2d4 roun
 ## Linguistics (Int; Trained Only) {#linguistics}
 
 A character with the Technologist feat can attempt a Linguistics check to decipher certain complex
-messages that appear in ruins. Note that many of these messages are written in Androffan. This
-language is spoken outside only rarely, and even within its borders, some have tried (quite
-unsuccessfully) to keep it a secret language.
+messages that appear in Numerian ruins. Note that many of these messages are written in Androffan.
+This language is spoken outside of Numeria only rarely, and even within its borders, the Technic
+League has tried (quite unsuccessfully) to keep it a secret language.
 
 ### Androffan {#androffan}
 
-Some robots may also know it (either in addition to Common and Hallit or replacing these languages),
-depending on the robots' nature. Androffan cannot be chosen as a bonus language for high
-Intelligence without GM permission.
+This is the language spoken by the crashed ship's original human crew. Some robots in Numeria may
+also know it (either in addition to Common and Hallit or replacing these languages), depending on
+the robots' nature. Androffan cannot be chosen as a bonus language for high Intelligence without GM
+permission.
 
 ## Researching Technology {#researching-technology}
 

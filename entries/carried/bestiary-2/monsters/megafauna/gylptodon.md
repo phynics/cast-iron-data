@@ -1,7 +1,7 @@
 +++
 id = "ref/carried/bestiary-2/monsters/megafauna/gylptodon"
 kind = "creature"
-title = "Megafauna, Gylptodon"
+title = "Megafauna, Glyptodon"
 source_ids = ["bestiary-2"]
 section = ["Monsters", "Megafauna"]
 tags = ["animal", "large"]
@@ -59,7 +59,7 @@ The gylptodon is often hunted for the value of its outer armor, made up of bony 
 composed of many smaller, knobby “scales.” The creature is quite capable of defending itself with
 swipes from its deadly claws, as its ill-tempered nature often urges it to do.
 
-## Gylptodon {#gylptodon}
+## Glyptodon {#gylptodon}
 
 ::: statblock
 Ac: +5 natural armor

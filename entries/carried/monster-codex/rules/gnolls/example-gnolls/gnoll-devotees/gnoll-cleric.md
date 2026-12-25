@@ -27,6 +27,8 @@ special_attacks = "channel negative energy 7/day (DC 17, 6d6), might of the gods
 abilities = ["18", "8", "14", "8", "16", "14"]
 +++
 
+**Gnoll [cleric](ref/class/cleric) of [Lamashtu](ref/faith/lamashtu) 11**
+
 ::: statblock
 CR: 12
 XP: 19,200
@@ -79,11 +81,12 @@ herself.
 spells to empower her allies as they head into combat.
 :::
 
-In many cases, these powerful clerics are alphas, though even when they're not, they still hold
-prominent positions, typically as second-in-command.
+The chosen of Lamashtu are seen as the living representatives of the Mother of Monsters, and are
+both feared and revered by their packmates. In many cases, these powerful clerics are alphas, though
+even when they're not, they still hold prominent positions, typically as second-in-command.
 
-Gnoll clerics, who are almost always female, oversee gory rituals and sacrifices in the goddess's
-name. They believe unholy magic should not be wasted on everyday things, but that warfare is worthy
-of such blessings. Clerics attend the births of litters and other momentous events, as well as
-passing down stories to the young, though a cleric of high position might force lesser clerics to
-perform such duties.
+Gnoll religion focuses on Lamashtu. Gnoll clerics, who are almost always female, oversee gory
+rituals and sacrifices in the goddess's name. They believe unholy magic should not be wasted on
+everyday things, but that warfare is worthy of such blessings. Clerics attend the births of litters
+and other momentous events, as well as passing down stories to the young, though a cleric of high
+position might force lesser clerics to perform such duties.

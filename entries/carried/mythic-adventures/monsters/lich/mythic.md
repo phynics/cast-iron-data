@@ -27,6 +27,8 @@ special_qualities = "mythic phylactery, rejuvenation"
 abilities = ["8", "14", "-", "15", "26", "20"]
 +++
 
+**Human lich [cleric](ref/class/cleric) of [Asmodeus](ref/faith/asmodeus) 13**
+
 ::: statblock
 CR: 17
 XP: 102,400

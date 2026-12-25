@@ -1,7 +1,7 @@
 +++
 id = "ref/monster/kamaitachie"
 kind = "creature"
-title = "Kamaitachie"
+title = "Kamaitachi"
 source_ids = ["bestiary-6"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "kamaitachie", path = "json/monsters34.json" },

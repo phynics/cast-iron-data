@@ -29,7 +29,7 @@ title = "Spells"
 
 ::: entry-link
 target = "ref/carried/technology-guide/rules/technology-in-the-world/archtypes"
-title = "Archtypes"
+title = "Archetypes"
 :::
 
 ::: entry-link

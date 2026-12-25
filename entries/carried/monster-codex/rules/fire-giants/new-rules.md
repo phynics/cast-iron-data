@@ -23,6 +23,8 @@ divine.
 
 ### Apocalypse {#apocalypse}
 
+**Deities:** [Gorum](ref/faith/gorum), [Rovagug](ref/faith/rovagug)
+
 #### Class Skills {#class-skills}
 
 An oracle with the apocalypse mystery adds Bluff, Disguise, Survival, and Stealth to her list of

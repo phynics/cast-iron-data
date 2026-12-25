@@ -1,7 +1,7 @@
 +++
 id = "ref/subtype/tengu"
 kind = "rule"
-title = "Temgu"
+title = "Tengu"
 source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tengu", path = "json/monster_subtypes.json" },

@@ -30,7 +30,7 @@ This section collects dozens of new items in the following categories.
 ### Weapons {#weapons}
 
 The majority of technological weapons are ranged weapons, although some high-tech melee weapons can
-be found in dungeons as well.
+be found in Numerian dungeons as well.
 
 ### Armor {#armor}
 
@@ -114,6 +114,6 @@ as any charges drained from a battery in excess of the number of charges an item
 
 The equipment presented in this section is described in full working condition and priced as such.
 While a high-technology setting may have many fully functional technological devices in it, that
-isn't the case in the campaign setting. Equipment that has been damaged or degraded over time works
-less consistently and is worth less money than new technological items. Such equipment is called
+isn't the case in Numeria. Equipment that has been damaged or degraded over time works less
+consistently and is worth less money than new technological items. Such equipment is called
 "timeworn."

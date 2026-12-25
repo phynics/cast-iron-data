@@ -1,7 +1,7 @@
 +++
 id = "ref/carried/technology-guide/rules/technology-in-the-world/archtypes"
 kind = "rule"
-title = "Archtypes"
+title = "Archetypes"
 source_ids = ["technology-guide"]
 section = ["Rules", "Technology in the world"]
 parent = "ref/carried/technology-guide/rules/technology-in-the-world"
@@ -16,7 +16,8 @@ kind = "none"
 ## Technology-Themed Archetypes {#technology-themed-archetypes}
 
 With an archetype, you can further adjust and specialize a character to fill a more focused role by
-replacing some of your class abilities with others that fall into specific themes.
+replacing some of your class abilities with others that fall into specific themes. The archetypes
+detailed below all have strong ties to Numeria and the technology presented throughout this book.
 
 ::: entry-link
 target = "ref/arc-fighter/cyber-soldier"

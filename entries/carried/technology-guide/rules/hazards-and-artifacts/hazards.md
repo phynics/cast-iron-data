@@ -243,9 +243,10 @@ Weapons used to make more than one attack in a turn might glitch multiple times 
 
 ### Radiation {#radiation}
 
-Radiation is a very real threat to those who explore technological ruins. Radiation is a poison
-effect whose initial effect causes Constitution drain and secondary effect causes Strength damage.
-Radiation dangers are organized into four categories: low, medium, high, and severe.
+Radiation is a very real threat to those who explore the technological ruins of Numeria. Radiation
+is a poison effect whose initial effect causes Constitution drain and secondary effect causes
+Strength damage. Radiation dangers are organized into four categories: low, medium, high, and
+severe.
 
 #### Area of Effect {#area-of-effect}
 
@@ -492,5 +493,6 @@ Both ancient and modern metallurgists have devised numerous alloys that mix skym
 materials. Many of these are highly specialized, but one deserves special mention: glaucite. This
 dull gray metal is an alloy of adamantine and iron. Though it has [hardness](ref/umr/hardness) 15
 and 30 hit points per inch of thickness, glaucite is half again as heavy as iron and difficult to
-work with. The material of choice for ship hulls and robot frames, but is generally sought after
-only by collectors and eccentrics as a material for new items or other projects.
+work with. The material of choice for ship hulls and robot frames, glaucite is known as "Numerian
+steel" but is generally sought after only by collectors and eccentrics as a material for new items
+or other projects.

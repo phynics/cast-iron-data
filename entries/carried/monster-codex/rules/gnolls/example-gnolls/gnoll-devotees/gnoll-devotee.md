@@ -27,6 +27,8 @@ special_attacks = "channel negative energy 6/day (DC 15, 2d6)"
 abilities = ["17", "12", "10", "8", "16", "12"]
 +++
 
+**Gnoll [cleric](ref/class/cleric) of [Lamashtu](ref/faith/lamashtu) 4**
+
 ::: statblock
 CR: 5
 XP: 1,600
