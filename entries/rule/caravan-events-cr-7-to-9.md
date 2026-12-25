@@ -8,11 +8,18 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-51-the-hungry-storm"
-page = "11-17"
+page = "9, 11-17"
 
 [fields]
 kind = "none"
 +++
+
+**Auroral Flight (CR 9):** **Creature:** The caravan sees a strange, blue-green light on the
+northern horizon, sometimes streaking at high speed in straight lines, and at other times soaring in
+broad circles. This is a [boreal yrthak](ref/monster/boreal-yrthak), a flying reptile that has
+adapted to life in the cold skies above the frozen wastes of the Crown of the World. The caravan can
+make a DC 24 Security check to avoid the boreal yrthak; otherwise, the creature notices the caravan
+and swoops in to attack, targeting individual creatures rather than the caravan itself.
 
 **Black Monolith (CR varies):** The caravan approaches a monolith of black stone that rises out of
 the ice to a height of 20 feet. This is one of the monoliths Katiyana has been placing across the
