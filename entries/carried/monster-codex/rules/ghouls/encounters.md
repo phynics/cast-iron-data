@@ -13,11 +13,18 @@ provenance = [
 kind = "none"
 +++
 
+Ghouls are cunning and versatile enemies, and can be used in many scenarios for an undead-focused
+campaign.
+
 ## Second-Story Killers {#second-story-killers}
 
 ::: statblock
 CR: 5
 :::
+
+These stealthy serial killers might live near the edge of a village or large city and terrorize the
+locals by breaking in and slaughtering entire families. After a few weeks of terror, they move on to
+another village and start the carnage anew.
 
 ### Ghoul Creeper {#ghoul-creeper}
 
@@ -52,6 +59,10 @@ CR: 5
 ::: statblock
 CR: 10
 :::
+
+This hunting party could be searching for someone in particular, or might just be out trying to fill
+the larders. A hunting party might attack a small caravan near a less traveled road or even a small
+village.
 
 ### Corpse Cat {#corpse-cat}
 
@@ -115,8 +126,10 @@ CR: 10
 CR: 10
 :::
 
-This encounter works best as part of a series of encounters, and could be paired with the
-Second-Story Killers encounter or a selection of rogue stat blocks from _Pathfinder RPG NPC Codex_ .
+A thieves' guild has a dark secret at its heart. The cost for crossing this guild is high, and
+apprentices who wash out are never seen again. This encounter works best as part of a series of
+encounters, and could be paired with the Second-Story Killers encounter or a selection of rogue stat
+blocks from _Pathfinder RPG NPC Codex_ .
 
 ### Ghoul Stalkers (2) {#ghoul-stalkers}
 
@@ -152,7 +165,10 @@ Second-Story Killers encounter or a selection of rogue stat blocks from _Pathfin
 CR: 12
 :::
 
-This encounter works well following the ghoul hunting party detailed above.
+This pair of ghoul spellcasters and their bodyguards are much more than casual thugs. They are
+likely to be at the heart of a larger plot or traveling to secure a source of fresh meat for
+themselves and their kin. This encounter works well following the ghoul hunting party detailed
+above.
 
 ### Ancient GraveDigger {#ancient-gravedigger}
 

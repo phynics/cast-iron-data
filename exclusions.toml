@@ -52220,8 +52220,8 @@ reason = "The corpus leaves out the descriptive sentences in the Ecology paragra
 
 [[excluded]]
 path = "descriptive-text/monster-codex"
-records = 70
-reason = "The corpus leaves out the background text of the Monster Codex chapters: the essay about each kind of monster, the descriptions of the encounter groups, and the introductions to example creatures and new rules that only describe. Creature descriptions, encounter tables, advice on how to use or play an encounter, and all rules stay. Owner decision of 2026-12-25. Refs phynics/cast-iron-data#658."
+records = 68
+reason = "The corpus leaves out the background text of the Monster Codex chapters: the essay about each kind of monster, and the introductions to encounter groups, example creatures and new rules that only describe. Rules, encounter tables, what an encounter is for, how its creatures fight, and the sidebar about the serpentfolk skin ritual stay. The rules in the troll and ghoul essays stay. Owner decision of 2026-12-25. Refs phynics/cast-iron-data#658."
 
 [[rejected]]
 path = "json/archetypes_barbarian.json#totem_warrior"

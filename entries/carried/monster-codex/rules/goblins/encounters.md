@@ -13,11 +13,15 @@ provenance = [
 kind = "none"
 +++
 
+Rarely, a group might be open to trade or negotiation.
+
 ## Foraging Party {#foraging-party}
 
 ::: statblock
 CR: 3
 :::
+
+These goblins are hunting for food—probably by laying an ambush on the open road.
 
 ### Goblin Outrider {#goblin-outrider}
 
@@ -53,6 +57,8 @@ CR: 3
 CR: 7
 :::
 
+These scouts act as escorts or bodyguards for a frog-talker.
+
 ### Goblin Frog-Talker {#goblin-frog-talker}
 
 ::: paragraph statline
@@ -87,6 +93,10 @@ CR: 7
 CR: 7
 :::
 
+These goblins are planning something that requires stealth. They're just as likely to use fire to
+distract others from their true purpose as they are to use it to cover up evidence of what they've
+done.
+
 ### Goblin Firestarters (2) {#goblin-firestarters}
 
 ::: paragraph statline
@@ -120,6 +130,9 @@ CR: 7
 ::: statblock
 CR: 8
 :::
+
+This group of mounted goblins can be an elite scout force, a goblin chief with bodyguards, or scouts
+in advance of a goblin army.
 
 ### Grizzled Rider {#grizzled-rider}
 

@@ -56,6 +56,10 @@ CR: 15
 CR: 17
 :::
 
+Rarely seen but surely felt, fire giant artillery squads hang back on the battlefield, throwing
+flaming boulders and launching assaults from afar. But these warriors are just as effective in
+closer combat as well.
+
 ### Fire Giant Strongarms (3) {#fire-giant-strongarms}
 
 ::: paragraph statline

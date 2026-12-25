@@ -19,6 +19,9 @@ kind = "none"
 CR: 5
 :::
 
+This small band of low-ranking soldiers travels ahead of a larger force looking for any resources
+that the army can use, weaknesses in the enemy's defenses, and advantageous terrain.
+
 ### Hobgoblin Lieutenant {#hobgoblin-lieutenant}
 
 ::: paragraph statline

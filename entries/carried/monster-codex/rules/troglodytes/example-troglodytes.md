@@ -15,6 +15,9 @@ kind = "none"
 
 ## Troglodyte Sneaks {#troglodyte-sneaks}
 
+Using their natural stealth or magical invisibility, these troglodytes sneak up on enemies, then
+either slip away to report what they've seen to the tribe or attack enemies that look weak.
+
 ::: entry-link
 target = "ref/monster/troglodyte-troglodyte-skulker"
 title = "Troglodyte Skulker"

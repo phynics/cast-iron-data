@@ -19,6 +19,10 @@ kind = "none"
 CR: 8
 :::
 
+An experienced tracker always leads the group, usually aided by an equally sinister lieutenant.
+Together, they silently command the more brutish members of their force, giving telepathic orders to
+direct them in battle.
+
 ### Advanced Serpentfolk {#advanced-serpentfolk}
 
 ::: paragraph statline
@@ -67,6 +71,12 @@ CR: 8
 CR: 9
 :::
 
+A cabal of serpentfolk spies usually comprises no more than five members operating under the
+direction of two leaders. The rest of the cell includes agents who rely heavily on
+_[disguise self](ref/spell/disguise-self)_ or the reskinning ritual (see the sidebar on page 201) to
+hide their presence. Together, they work to sabotage the plans of their enemies and to steal any
+magical lore that could enhance the might of the serpentfolk empire.
+
 ### Advanced Serpentfolk (3) {#advanced-serpentfolk-2}
 
 ::: paragraph statline
@@ -100,6 +110,9 @@ CR: 9
 ::: statblock
 CR: 12
 :::
+
+A bone prophet typically leads these sojourns, accompanied by a handful of priests and degenerate
+serpentfolk to act as bodyguards and enforcers.
 
 ### Serpentfolk Bone Prophet {#serpentfolk-bone-prophet}
 

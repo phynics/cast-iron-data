@@ -53,6 +53,9 @@ CR: 8
 CR: 11
 :::
 
+A troll elder matron has established a lair with several female followers hoping to be trained in
+witchcraft.
+
 ### Troll Elder Matron {#troll-elder-matron}
 
 ::: paragraph statline
@@ -86,6 +89,9 @@ CR: 11
 ::: statblock
 CR: 12
 :::
+
+These troll furies have banded together to deal with a major threat to the region's troll
+population.
 
 ### Troll Furies (3) {#troll-furies}
 
@@ -168,6 +174,9 @@ CR: 13
 ::: statblock
 CR: 16
 :::
+
+Too important for all but the biggest raids, the troll monarch lives in his secluded lair,
+surrounded by his inner circle of bodyguards and advisors.
 
 ### Troll Elder Matron {#troll-elder-matron-2}
 

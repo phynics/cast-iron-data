@@ -83,6 +83,9 @@ title = "Orc Chieftain"
 
 ## Orc Witch Doctor {#orc-witch-doctor}
 
+Arcane spellcasters among orc tribes are frequently called witch doctors. Though many witch doctors
+are witches, some are sorcerers or magi.
+
 ::: entry-link
 target = "ref/monster/orc-orc-witch-doctor"
 title = "Orc Witch Doctor"

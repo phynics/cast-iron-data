@@ -55,6 +55,9 @@ CR: 5
 CR: 7
 :::
 
+Sahuagin guard a small outpost near a human port or subterranean city. A deep racer serves alongside
+them as a scout or courier for important messages.
+
 ### Sahuagin (4) {#sahuagin-2}
 
 ::: paragraph statline
@@ -88,6 +91,10 @@ CR: 7
 ::: statblock
 CR: 8
 :::
+
+A sahuagin underpriestess attends a profane sacrificial ritual with her retinue, and a scout to keep
+watch while she conducts her ceremony. She seeks to placate her god, influence the weather, or see
+portents of the future.
 
 ### Sahuagin (4) {#sahuagin-3}
 
@@ -136,6 +143,10 @@ CR: 8
 ::: statblock
 CR: 11
 :::
+
+Mounted on sharks, a sahuagin baron and his retinue hunt the dangerous game of the deeps. The prey
+they pursue might be a dangerous beast as well, and could be encountered before the hunting party is
+seen.
 
 ### Hammerhead Sharks (4) {#hammerhead-sharks}
 

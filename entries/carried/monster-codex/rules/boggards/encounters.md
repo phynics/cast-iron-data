@@ -67,6 +67,9 @@ CR: 7
 CR: 8
 :::
 
+Scouting parties use farcroakers to communicate as they patrol tribal borders, traveling quickly and
+stealthily.
+
 ### Boggard Farcroakers (2) {#boggard-farcroakers}
 
 ::: paragraph statline

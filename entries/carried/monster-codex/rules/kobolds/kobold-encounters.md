@@ -21,8 +21,10 @@ The following are some examples of kobold encounters.
 CR: 2
 :::
 
-Should the group encounter resistance, the miners hold off the attackers while the sniper gives what
-support it can before retreating to warn the tribe.
+When a group of kobolds digs its way into a dwarven cavern or a gnomish village or a human dungeon,
+the group typically consists of miners and a sniper. Should the group encounter resistance, the
+miners hold off the attackers while the sniper gives what support it can before retreating to warn
+the tribe.
 
 ### Kobold Sniper {#kobold-sniper}
 
@@ -58,8 +60,9 @@ support it can before retreating to warn the tribe.
 CR: 5
 :::
 
-A pair of bombers set bombs, while a spellcaster or cultist compels the lower-ranked kobolds to set
-them off.
+When kobolds discover a new tunnel (or dig into a castle dungeon), they send in a scouting party to
+test its stability. A pair of bombers set bombs, while a spellcaster or cultist compels the
+lower-ranked kobolds to set them off.
 
 ### Kobold Bombers (2) {#kobold-bombers}
 
@@ -108,6 +111,10 @@ them off.
 ::: statblock
 CR: 11
 :::
+
+If enemies do break through into the heart of a tribe's lair, even the chief fights to defend the
+eggs and protect the next generation of kobolds, and other kobolds find themselves fighting more
+fiercely in his presence.
 
 ### Kobold Battle Master {#kobold-battle-master}
 

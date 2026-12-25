@@ -21,6 +21,8 @@ The following entries show common types of orc raiding parties and warbands.
 CR: 6
 :::
 
+Led by two orc sergeants, a squad of orcs goes on raids against villages, caravans, or outposts.
+
 ### Orc Sergeants (2) {#orc-sergeants}
 
 ::: paragraph statline
@@ -54,6 +56,9 @@ CR: 6
 ::: statblock
 CR: 8
 :::
+
+Gorthek riders charge foes and smash down structures—delighting in watching their opponents run
+screaming.
 
 ::: entry-link
 target = "ref/carried/monster-codex/rules/orcs/orc-encounters/demolition-crew/gorthek-mounts"

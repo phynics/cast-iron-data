@@ -19,6 +19,11 @@ kind = "none"
 CR: 5
 :::
 
+Many times, a true vampire sends mortal and undead minions to scout out an area, with a spawn
+pretending to be full vampire. If the group prospers, the vampire might visit. If the group is
+destroyed, the vampire knows it should proceed with caution. A vampire might also use this sort of
+team to claim a newly risen spawn from its coffin or crypt.
+
 ### Shady Minions (5) {#shady-minions}
 
 ::: paragraph statline
@@ -166,6 +171,10 @@ CR: 12
 ::: statblock
 CR: 16
 :::
+
+A mockery of a mortal family, a vampire "family" consists of a powerful vampire lord along with
+several lesser vampires, spawn, and mortal minions. This family, all of whom are either dominated or
+enslaved by the vampire lord, follow their leader's directives without fail.
 
 ### Coffin Guards (5) {#coffin-guards}
 

@@ -19,6 +19,9 @@ kind = "none"
 CR: 5
 :::
 
+An experienced stalker leads this hungry group of his tribemates. They search for food and danger
+along the perimeter of their swampland.
+
 ### Lizardfolk (2) {#lizardfolk}
 
 ::: paragraph statline
@@ -53,7 +56,8 @@ CR: 5
 CR: 8
 :::
 
-A keen-eyed stalker supports their frontline vanguards, while a rattler supplies support.
+This shock unit acts with breathtaking speed and ferocity, moving through cover to flank enemy
+forces. A keen-eyed stalker supports their frontline vanguards, while a rattler supplies support.
 
 ### Lizardfolk Rattler {#lizardfolk-rattler}
 
@@ -165,7 +169,8 @@ CR: 9
 CR: 12
 :::
 
-The champion and berserkers typically lead a forward assault while the swamp lurkers sneak around to
+A lizardfolk champion leads some of the tribe's most trusted warriors to engage the enemy. The
+champion and berserkers typically lead a forward assault while the swamp lurkers sneak around to
 encircle their foes.
 
 ### Lizardfolk Berserkers (4) {#lizardfolk-berserkers}

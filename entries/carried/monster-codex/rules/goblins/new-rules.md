@@ -15,6 +15,9 @@ kind = "none"
 
 ## Goblin Variants {#goblin-variants}
 
+Goblins evolve quickly—within a few generations—in response to environmental pressures such as
+complete darkness or an abundance of food, creating variant specimens of the race.
+
 ### Oversized Goblins {#oversized-goblins}
 
 A few goblins attain a much larger size than their kin. No one is exactly sure why they grow to be

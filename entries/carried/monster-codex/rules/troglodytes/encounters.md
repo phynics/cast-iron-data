@@ -23,6 +23,9 @@ might prove fatal to the troglodyte itself.
 CR: 5
 :::
 
+This type of small hunting party scouts the subterranean wilderness, typically venturing several
+days' travel from the troglodyte lair.
+
 ### Troglodyte Beast-Speaker {#troglodyte-beast-speaker}
 
 ::: paragraph statline
@@ -56,6 +59,10 @@ CR: 5
 ::: statblock
 CR: 8
 :::
+
+This group of troglodytes represents a larger raiding party or a typical small clan or individual
+family unit, encountered on its own in the wilderness or in an isolated cave within a larger
+troglodyte lair.
 
 ### Monitor Lizards (2) {#monitor-lizards}
 
@@ -105,6 +112,9 @@ CR: 8
 CR: 10
 :::
 
+This encounter can represent the occupants of a troglodyte chieftain's audience cave or a chieftain
+and his bodyguards found traveling between troglodyte settlements in the subterranean wilds.
+
 ### Troglodyte Chieftain {#troglodyte-chieftain}
 
 ::: paragraph statline
@@ -152,6 +162,9 @@ CR: 10
 ::: statblock
 CR: 11
 :::
+
+Found patrolling the fringes of troglodyte territory or leading the charge of a troglodyte attack,
+these outriders represent the devastating heavy cavalry of a troglodyte tribe.
 
 ### Giant Monitor Lizards (4) {#giant-monitor-lizards}
 

@@ -19,6 +19,9 @@ kind = "none"
 CR: 8
 :::
 
+This group might be guarding a temple or they could be encountered while searching for enemies who
+have affronted their demonic patron.
+
 ### Drow House Guards (3) {#drow-house-guards}
 
 ::: paragraph statline
@@ -101,6 +104,9 @@ CR: 10
 CR: 12
 :::
 
+This group represents a distinguished poison crafter, her guards, and creatures from which she draws
+ingredients.
+
 ### Drow House Captains (2) {#drow-house-captains}
 
 ::: paragraph statline
@@ -148,6 +154,8 @@ CR: 12
 ::: statblock
 CR: 16
 :::
+
+This group contains a matron, her cadre of advisors and spies, and bodyguards.
 
 ### Drow Demonic Champion {#drow-demonic-champion}
 

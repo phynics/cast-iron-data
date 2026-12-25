@@ -19,6 +19,9 @@ kind = "none"
 CR: 6
 :::
 
+This raiding party is out to find victims who've fallen behind caravans or strayed too far from
+villages or farms.
+
 ### Bugbear Gnasher {#bugbear-gnasher}
 
 ::: paragraph statline
@@ -52,6 +55,9 @@ CR: 6
 ::: statblock
 CR: 9
 :::
+
+Either working for hobgoblins or some other master, these scouts are silent and lethal, working in
+concert to eliminate their master's foes.
 
 ### Bugbear Flesh Glutton {#bugbear-flesh-glutton}
 
@@ -87,6 +93,9 @@ CR: 9
 CR: 11
 :::
 
+This group of bugbears wishes to demoralize a town prior to a larger invasion, and is sneaking in to
+kill a respected council member.
+
 ### Bugbear Cultist {#bugbear-cultist}
 
 ::: paragraph statline
@@ -120,6 +129,11 @@ CR: 11
 ::: statblock
 CR: 15
 :::
+
+Clustered around the terrifying power of the bugbear tyrant, this group might represent the brutal
+core of a bugbear clan or another monstrous infestation. While these individuals likely squabble
+among themselves, and prefer to let their underlings do all the work, when faced with an opponent
+that actually threatens their rule, they operate as a team to viciously put down the interloper.
 
 ### Bugbear Ambusher {#bugbear-ambusher}
 

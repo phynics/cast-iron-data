@@ -19,6 +19,9 @@ kind = "none"
 CR: 7
 :::
 
+This encounter could be a priestess and a small group of followers could be on a pilgrimage, or a
+small family group led by an ogre cleric, following a vision.
+
 ### Ogre Priestess {#ogre-priestess}
 
 ::: paragraph statline
@@ -52,6 +55,10 @@ CR: 7
 ::: statblock
 CR: 10
 :::
+
+These savagely efficient teams stalk and kill both animals and two-legged prey. Adventurers are
+likely to encounter them taking down a large prey animal, preying on a small village to capture
+humans, or tearing apart a poorly defended caravan.
 
 ### Ogre Hunter {#ogre-hunter}
 
