@@ -89,10 +89,12 @@ that a generated archive stays byte-identical. Tags are never moved. A fix ships
 The maintainer declared the data set v1 on 2026-12-25; `v1.0.0` is its first tag. From there on, the
 number says what a new tag changes:
 
-- `v1.0.N`: corrections of entries.
-- `v1.N.0`: new entries or books, retired entries (a retired id stays an alias), and new kinds of
-  facts that the current `format` allows.
-- `vN.0.0`: a new corpus format (`format` in `corpus.toml`).
+- The last number goes up for corrections of entries (`v1.0.1`).
+- The middle number goes up for new entries or books, retired entries (a retired id stays an alias),
+  and new kinds of facts that the current `format` allows (`v1.1.0`).
+- The first number goes up for a new corpus format, `format` in `corpus.toml` (`v2.0.0`).
+
+When a number goes up, the numbers after it start again at 0.
 
 The number is not linked to the version of the app. The tag message says what changed, and Cast
 Iron's pin reads the format from `corpus.toml`. Before v1, every tag was the next `v0.1.N`, whatever
