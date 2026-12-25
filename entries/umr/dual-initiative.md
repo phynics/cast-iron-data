@@ -26,6 +26,6 @@ beginning of the creature's round or the start of its turn (such as saving throw
 effects or taking bleed damage), only the monster's first turn each round counts toward such
 durations.
 
-**Format:** 21
+**Format:** +21/+1
 
-**Location:** Init
+**Location:** Initiative

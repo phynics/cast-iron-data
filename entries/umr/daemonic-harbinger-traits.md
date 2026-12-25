@@ -25,7 +25,7 @@ transition from unique daemon to a horseman. It possesses several traits, as sum
 - The harbinger's natural weapons, as well as any weapon it wields, are treated as evil and lawful
   for the purpose of overcoming [damage reduction](ref/rule/damage-reduction).
 - The harbinger can grant spells to its worshipers. Granting spells does not require any specific
-  action on its behalf. The specific domains and favored weapon and listed in the monster's entry.
+  action on its behalf. The specific domains and favored weapon are listed in the monster's entry.
 
 **Format:** daemonic harbinger traits
 

@@ -28,8 +28,7 @@ but at a -4 penalty. If a target forgoes an attack of opportunity, it can attemp
 avoid the trampling creature and take half damage. The save DC against a creature's trample attack
 is 10 + 1/2 the creature's HD + the creature's Strength modifier (the exact DC is given in the
 creature's descriptive text). A trampling creature can only deal its trampling damage to each target
-once per round, no matter how many times its movement takes it over a target creature. A trampling
-creature can move up to twice its land speed as part of the trample.
+once per round, no matter how many times its movement takes it over a target creature.
 
 **Format:** trample (2d6+9, DC 20)
 
