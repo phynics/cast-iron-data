@@ -85,4 +85,5 @@ kind = "none"
 >
 > #### Cleric
 >
+> - [Temporal Divergence](ref/spell/temporal-divergence) can be prepared as a 8th-level spell
 > - [Temporal Regression](ref/spell/temporal-regression) can be prepared as a 8th-level spell

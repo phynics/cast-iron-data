@@ -36,3 +36,13 @@ kind = "none"
 > ### Magic Items - Wondrous Items
 >
 > - [Sacrificial Dagger of the Blood Mother](ref/magic-wondrous/sacrificial-dagger-of-the-blood-mother)
+>
+> ### Unique Spell Rules
+>
+> **Sources:** Gods and Magic pg 49
+>
+> #### Cleric, Druid, Warpriest
+>
+> - [Enlarge Person](ref/spell/enlarge-person) can be prepared as a 3rd-level spell \[variant,
+>   affects only giants; a stone giant increases from Large to Huge size and increases space and
+>   reach to 15 feet\]

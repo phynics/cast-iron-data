@@ -2,10 +2,13 @@
 id = "ref/faith/iomedae"
 kind = "deity"
 title = "Iomedae"
-source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-26-the-sixfold-trial"]
+source_ids = ["inner-sea-gods", "planar-adventures", "pathfinder-26-the-sixfold-trial", "arcane-anthology"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "iomedae", path = "json/faiths4.json" },
 ]
+[[sources]]
+publication = "arcane-anthology"
+page = "7"
 [[sources]]
 publication = "inner-sea-gods"
 page = "76"
@@ -266,14 +269,17 @@ Sargava\
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Inner Sea Gods pg 83
+> **Sources:** Inner Sea Gods pg 83, Arcane Anthology pg 7
 >
 > #### Cleric
 >
+> - [Aroden's Magic Army](ref/spell/arodens-magic-army) can be prepared as a 8th-level spell
 > - [Holy Sword](ref/spell/holy-sword) can be prepared as a 8th-level spell
 >
 > #### Cleric, Warpriest
 >
+> - [Aroden's Spellsword](ref/spell/arodens-spellsword) can be prepared as a 3rd-level spell
+> - [Banishing Blade](ref/spell/banishing-blade) can be prepared as a 5th-level spell
 > - [Good Hope](ref/spell/good-hope) can be prepared as a 4th-level spell
 > - [Mark of Justice](ref/spell/mark-of-justice) can be prepared as a 4th-level spell
 >

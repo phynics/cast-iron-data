@@ -2,13 +2,16 @@
 id = "ref/faith/brigh"
 kind = "deity"
 title = "Brigh"
-source_ids = ["inner-sea-faiths", "pathfinder-86-lords-of-rust"]
+source_ids = ["inner-sea-faiths", "pathfinder-86-lords-of-rust", "inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "brigh", path = "json/faiths2.json" },
 ]
 [[sources]]
 publication = "inner-sea-faiths"
 page = "29"
+[[sources]]
+publication = "inner-sea-gods"
+page = "176"
 [[sources]]
 publication = "pathfinder-86-lords-of-rust"
 page = "74"
@@ -139,7 +142,7 @@ kind = "none"
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Pathfinder \#86: Lords of Rust pg 74
+> **Sources:** Pathfinder \#86: Lords of Rust pg 74, Inner Sea Gods pg 176
 >
 > #### Cleric, Warpriest
 >

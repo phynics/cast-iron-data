@@ -149,7 +149,7 @@ Trickery\
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Legacy of Dragons pg 28
+> **Sources:** Legacy of Dragons pg 28-31
 >
 > #### Antipaladin, Bloodrager
 >

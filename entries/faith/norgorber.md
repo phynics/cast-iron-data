@@ -161,6 +161,33 @@ worshiped on the winter solstice)\
 
 ## Follower Options
 
+> ### Unique Spell Rules
+>
+> **Sources:** Inner Sea Gods pg 115, Pathfinder \#59: The Price of Infamy pg 75
+>
+> #### Antipaladin
+>
+> - [Clairaudience/Clairvoyance](ref/spell/clairaudience-clairvoyance) can be prepared as a
+>   2nd-level spell ^[2](ref/faith/norgorber#footnote-m)^
+>
+> #### Cleric, Druid, Warpriest
+>
+> - [Poison](ref/spell/poison) can be spontaneously cast as a 3rd-level spell
+>   ^[3](ref/faith/norgorber#footnote-b)^
+>
+> #### Cleric, Warpriest
+>
+> - [Pernicious Poison](ref/spell/pernicious-poison) can be prepared as a 2nd-level spell
+>   ^[3](ref/faith/norgorber#footnote-b)^
+> - [Nondetection](ref/spell/nondetection) can be prepared as a 3rd-level spell
+>   ^[4](ref/faith/norgorber#footnote-r)^
+> - _[Clairaudience/Clairvoyance](ref/spell/clairaudience-clairvoyance)_ can be prepared as a
+>   3rd-level spell ^[2](ref/faith/norgorber#footnote-m)^
+> - [Slay Living](ref/spell/slay-living) can be spontaneously cast as a 5th-level spell
+>   ^[5](ref/faith/norgorber#footnote-f)^
+> - [Circle of Death](ref/spell/circle-of-death) can be prepared as a 6th-level spell
+>   ^[5](ref/faith/norgorber#footnote-f)^
+>
 > ### Unique Summon Rules
 >
 > **Sources:** Pathfinder \#59: The Price of Infamy pg 75
@@ -173,3 +200,19 @@ worshiped on the winter solstice)\
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.
+
+###### ^2^ {#footnote-m}
+
+Only for those who serve the Gray Master.
+
+###### ^3^ {#footnote-b}
+
+Only for those who serve Blackfingers.
+
+###### ^4^ {#footnote-r}
+
+Only for those who serve the Reaper of Reputation.
+
+###### ^5^ {#footnote-f}
+
+Only for those who serve Father Skinsaw.

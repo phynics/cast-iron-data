@@ -129,7 +129,7 @@ kind = "none"
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Pathfinder \#78: City of Locusts pg 70
+> **Sources:** Pathfinder \#78: City of Locusts pg 75
 >
 > #### Antipaladin
 >
