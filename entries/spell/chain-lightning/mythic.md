@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "87"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "d10 damage; secondary targets keep the full save DC. Arcs within 30 ft. of any target.", written = true }
 +++
 
 This spell deals 1d10 points of damage per caster level (maximum 20d10) and the save DC isn't

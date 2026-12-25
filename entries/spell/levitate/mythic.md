@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "99"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Levitate one target per level, all moving as one. Augmented: permanent floating rock.", written = true }
 +++
 
 Instead of affecting one creature, you can affect a number of targets up to your caster level, but

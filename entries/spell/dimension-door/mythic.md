@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "91"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "A one-way portal lets chosen creatures follow you. Lasts 1 round per 2 levels.", written = true }
 +++
 
 The duration of this spell changes to 1 round per 2 caster levels, and it creates a temporary,

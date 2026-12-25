@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "298"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Can make a full attack at the end of a charge. Includes rakes if it has rake.", written = true }
 +++
 
 ## Pounce (Ex)

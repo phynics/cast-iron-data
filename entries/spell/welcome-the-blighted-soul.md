@@ -11,7 +11,9 @@ publication = "bestiary-6"
 page = "250"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: sacrifice yourself to rise as a siabrae. Needs 18 sacrificed victims.", written = true }
 +++
 
 **School** necromancy \[evil\]; **Level** 9\

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "100"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Also adds a weapon ability such as flaming or keen. Augmented: can add two abilities.", written = true }
 +++
 
 You can add one of the following weapon special abilities to the weapon: flaming, frost, keen,

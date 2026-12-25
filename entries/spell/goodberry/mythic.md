@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "96"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Each berry is a day's food and an hour of rest. Augmented: store a druid spell.", written = true }
 +++
 
 Each berry provides a full day's nourishment and counts as 1 hour of complete rest for the purpose

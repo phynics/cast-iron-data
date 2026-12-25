@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "12"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Spikes deal 1d4 to melee foes; more if you bleed. The spikes also cause bleeding then.", written = true }
 +++
 
 The damage to attackers increases to 1d4 points of piercing damage and affects creatures that attack

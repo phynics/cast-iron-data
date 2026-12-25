@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "100"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Target forgets one more round of recent events. Augmented: implant a false memory.", written = true }
 +++
 
 The target forgets an additional round, back to the beginning of the turn before its last turn.

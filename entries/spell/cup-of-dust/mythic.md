@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "89"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Failed save: 1d6 nonlethal per tier at once. Potions and drinks give no benefit.", written = true }
 +++
 
 On a failed save, the target immediately takes 1d6 points of nonlethal damage per tier. Add your

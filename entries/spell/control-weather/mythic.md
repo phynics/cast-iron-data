@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "89"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Faster casting, double duration, quicker change. Change takes 11 - tier rounds.", written = true }
 +++
 
 The casting time changes to 1 standard action, and the duration doubles. The weather changes after a

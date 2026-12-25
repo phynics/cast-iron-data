@@ -11,7 +11,9 @@ publication = "horror-adventures"
 page = "132"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: strip a foe of every class level but one. Destroying the urn restores them.", written = true }
 +++
 
 **School** enchantment (compulsion); **Level** 6\

@@ -11,7 +11,9 @@ publication = "inner-sea-gods"
 page = "242"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Call a chosen Spawn of Rovagug with mythic power. Cost rises with the spawn's CR.", written = true }
 +++
 
 When casting this spell, you can specify a particular Spawn of Rovagug - including the Tarrasque,

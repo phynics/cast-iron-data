@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "98"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Laughter deals 1d6 nonlethal a round; harder to end. Augmented: sickens the foe's allies.", written = true }
 +++
 
 A creature of a type different than your own doesn't gain a bonus on its saving throws against this

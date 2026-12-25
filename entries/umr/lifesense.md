@@ -23,7 +23,9 @@ publication = "bestiary-4"
 page = "296"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Locates living creatures within 60 feet by sense. Works like blindsight.", written = true }
 +++
 
 ## Lifesense (Su)

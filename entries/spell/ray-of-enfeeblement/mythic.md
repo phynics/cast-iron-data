@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "105"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Strength penalty 1d8 +1/2 levels (max +10). A failed save also fatigues.", written = true }
 +++
 
 The Strength penalty increases to 1d8 + 1 per 2 caster levels (maximum +10). If the target fails its

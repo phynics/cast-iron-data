@@ -11,7 +11,9 @@ publication = "occult-realms"
 page = "58"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "A wendo speaks through you and can be questioned. It may refuse to answer, or lie.", written = true }
 +++
 
 **School** conjuration (calling); **Level** 6\

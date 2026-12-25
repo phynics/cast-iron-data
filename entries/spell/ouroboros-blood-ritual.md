@@ -11,7 +11,9 @@ publication = "bestiary-6"
 page = "207"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual revives a creature whose soul is unjudged. Works once per creature ever.", written = true }
 +++
 
 **School** conjuration (healing); **Level** 9\

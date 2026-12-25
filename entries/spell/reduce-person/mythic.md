@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "105"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Shrink the target up to two sizes, down to Tiny. Two sizes: +4 Dex and -4 Str.", written = true }
 +++
 
 You can decrease the target's size by up to two categories, to a minimum of Tiny. If the target

@@ -11,7 +11,9 @@ publication = "pathfinder-136-temple-of-the-peacock-spirit"
 page = "76"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: possess a rune giant you know, from afar. You keep all your own abilities.", written = true }
 +++
 
 **School** necromancy; **Level** 6\

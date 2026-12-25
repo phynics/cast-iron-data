@@ -20,7 +20,9 @@ publication = "bestiary-5"
 page = "293"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Moves over foes to pin and trap them; Reflex avoids. A foe's AoO against it forfeits the save.", written = true }
 +++
 
 ## Engulf (Ex)

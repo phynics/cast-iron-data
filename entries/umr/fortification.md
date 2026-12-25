@@ -20,7 +20,9 @@ publication = "bestiary-5"
 page = "293"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "50% chance a crit or sneak attack is a normal hit. Works like moderate fortification armor.", written = true }
 +++
 
 ## Fortification (Ex)

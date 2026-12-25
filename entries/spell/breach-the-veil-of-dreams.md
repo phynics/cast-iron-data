@@ -11,7 +11,9 @@ publication = "occult-adventures"
 page = "209"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual takes casters to the Dimension of Dreams. DC 35 concentration to return.", written = true }
 +++
 
 **School** conjuration (creation); **Level** 6\

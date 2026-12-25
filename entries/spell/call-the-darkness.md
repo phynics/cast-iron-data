@@ -11,7 +11,9 @@ publication = "inner-sea-temples"
 page = "12"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "An area exists on the Material and Shadow planes. You control who may cross between.", written = true }
 +++
 
 **School** conjuration (creation or calling); **Level** 9\

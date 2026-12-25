@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "90"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Darkness hampers darkvision; -2 on fear saves. Non-mythic light cannot brighten it.", written = true }
 +++
 
 The illumination level in the area drops to darkness regardless of the existing lighting conditions.

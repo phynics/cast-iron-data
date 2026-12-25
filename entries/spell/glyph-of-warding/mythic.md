@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "96"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Harder to find or disable; blast up to 20d6. Stores higher-level spells too.", written = true }
 +++
 
 Add your tier to the DC to detect or disable the glyph. Blast glyph damage increases to 1d6 points

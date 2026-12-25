@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "104"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Modifiers reach 2; heals allies and harms foes. Both amounts are twice your tier.", written = true }
 +++
 
 The spell's luck bonus increases to +2, and the penalty for enemies changes to -2. When you cast the

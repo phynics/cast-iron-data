@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "298"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Ignores the listed amount of an energy damage type. Applies each time it takes that damage.", written = true }
 +++
 
 ## Resistance (Ex)

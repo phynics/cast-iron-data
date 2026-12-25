@@ -11,7 +11,9 @@ publication = "ultimate-wilderness"
 page = "239"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual severs a kami's ward or a companion bond. A failed ritual curses the caster.", written = true }
 +++
 
 **School** abjuration \[curse, evil\]; **Level** 6\

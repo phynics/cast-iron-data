@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "107"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Adds tier to tether CMD; escapes can go astray. Failed save: lands on Shadow Plane.", written = true }
 +++
 
 Add your tier to the CMD of the shadow tether. A creature attempting to escape the shadow tether

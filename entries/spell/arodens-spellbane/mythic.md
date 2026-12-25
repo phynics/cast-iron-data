@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "12"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Block 1/2 tier more spells; swap with mythic power. The swap is a full-round action.", written = true }
 +++
 
 Add half your tier to the number of spells you can select to not function in the area. As a

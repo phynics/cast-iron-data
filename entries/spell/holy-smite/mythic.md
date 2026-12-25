@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "98"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "More damage to evil, blinding even on a save. Evil outsiders take up to 10d10.", written = true }
 +++
 
 The damage dealt to evil outsiders increases to 1d10 points of damage per caster level (maximum

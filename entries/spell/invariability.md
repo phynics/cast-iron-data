@@ -11,7 +11,9 @@ publication = "concordance-of-rivals"
 page = "46"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: target's first d20 each round counts as 11. Backlash: casters take 4d6.", written = true }
 +++
 
 **School** transmutation; **Level** 6\

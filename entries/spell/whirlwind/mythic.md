@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "112"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Bigger cyclone: 3d8 damage; takes bigger creatures. Augmented: far bigger, 8d8 damage.", written = true }
 +++
 
 The cyclone becomes 15 feet wide at the base, 40 feet wide at the top, and 40 feet tall. The

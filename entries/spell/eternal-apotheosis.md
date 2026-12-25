@@ -11,7 +11,9 @@ publication = "occult-realms"
 page = "55"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual turns the primary caster into a lich. Secondary casters take 20d6 damage.", written = true }
 +++
 
 **School** necromancy \[evil\]; **Level** 9\

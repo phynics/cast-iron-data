@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "99"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Unseen even to detect magic and 2nd-level spells. True seeing still reveals it.", written = true }
 +++
 
 The invisible target can't be detected with [detect magic](ref/spell/detect-magic) or other spells

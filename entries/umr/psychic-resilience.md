@@ -11,7 +11,9 @@ publication = "bestiary-5"
 page = "297"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Gets +4 on saving throws against all psychic spells. Applies to every save type.", written = true }
 +++
 
 ## Psychic Resilience (Ex)

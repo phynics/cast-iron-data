@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "90"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Longer range; gain 2d8 temp hp, +4 Str and +4 Dex. Augmented: immediate action cast.", written = true }
 +++
 
 Increase the spell's range to close (25 feet + 5 feet per 2 caster levels). Increase the temporary

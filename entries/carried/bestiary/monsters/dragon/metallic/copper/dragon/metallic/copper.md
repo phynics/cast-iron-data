@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "tiny"
 abilities = ["11", "16", "13", "12", "13", "12"]
+family_page = true
 +++
 
 _Bright, shining copper scales run from the horn-crowned head to the ridged tail of this long-winged

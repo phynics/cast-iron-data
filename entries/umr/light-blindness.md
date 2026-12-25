@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "296"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Bright light: blinded 1 round; dazzled while in it. Includes sunlight and daylight spells.", written = true }
 +++
 
 ## Light Blindness (Ex)

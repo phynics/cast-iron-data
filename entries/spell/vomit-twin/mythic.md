@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "111"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Cast spells from the twin, which can also fight. 2 mythic power: two twins.", written = true }
 +++
 
 Any spell you cast that has a range of touch, close, medium, or long can originate from the twin

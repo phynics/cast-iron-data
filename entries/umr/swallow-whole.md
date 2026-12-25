@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "300"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "At turn start, swallows a smaller foe in its mouth. Needs a new check; cut out or grapple free.", written = true }
 +++
 
 ## Swallow Whole (Ex)

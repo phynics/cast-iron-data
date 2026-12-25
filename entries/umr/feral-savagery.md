@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "227"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Gets an extra attack at full BAB when triggered. Trigger is listed; no stacking with haste.", written = true }
 +++
 
 ## Feral Savagery (Su) \[Mythic\]

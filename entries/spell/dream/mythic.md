@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "92"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Also question the dreamer; a Will save resists. Works like speaking with the dead.", written = true }
 +++
 
 You or the messenger may gain information from the dreamer you contact by asking questions as if

@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "small"
 abilities = ["13", "13", "12", "14", "16", "15"]
+family_page = true
 +++
 
 _A shimmering halo surrounds this regal dragon's spine-crowned head, and its vast wings ripple like

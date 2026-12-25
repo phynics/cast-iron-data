@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "102"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Move earth faster; creatures there fall prone. A Reflex save keeps them standing.", written = true }
 +++
 
 This spell can move earth much more quickly, with each full round of casting allowing you to reshape

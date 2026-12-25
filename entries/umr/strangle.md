@@ -17,7 +17,9 @@ publication = "bestiary-2"
 page = "302"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Foes it grapples cannot speak or cast verbal spells. Lasts while the grapple holds.", written = true }
 +++
 
 ## Strangle (Ex)

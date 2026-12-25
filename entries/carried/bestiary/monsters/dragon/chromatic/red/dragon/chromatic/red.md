@@ -16,6 +16,7 @@ subtypes = ["fire"]
 size = "small"
 alignment = "chaotic evil"
 abilities = ["17", "14", "15", "10", "11", "10"]
+family_page = true
 +++
 
 _A crown of cruel horns surrounds the head of this mighty dragon. Thick scales the color of molten

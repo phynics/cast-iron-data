@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "92"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Harder to notice; gets past defenses vs. control. You can force a reroll of its save.", written = true }
 +++
 
 The Sense Motive DC to notice your target is dominated increases by double your tier. You can give

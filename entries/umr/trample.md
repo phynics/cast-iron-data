@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "301"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Overruns smaller foes for slam + 1-1/2 Str damage. Full-round; Reflex half if no AoO.", written = true }
 +++
 
 ## Trample (Ex)

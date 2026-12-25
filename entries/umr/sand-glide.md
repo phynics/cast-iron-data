@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "228"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Burrows through sand and dirt as if swimming. Speed is its base speed; leaves no tunnel.", written = true }
 +++
 
 ## Sand Glide (Ex) \[Mythic\]

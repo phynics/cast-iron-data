@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "small"
 abilities = ["13", "16", "13", "14", "13", "14"]
+family_page = true
 +++
 
 _This dragon twists and whips with near untraceable speed. Its horns, crests along its neck, and

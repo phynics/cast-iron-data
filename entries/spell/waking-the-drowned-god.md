@@ -11,7 +11,9 @@ publication = "occult-realms"
 page = "59"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Destroy an 11+ HD creature to free the Drowned God. Target must be willing or helpless.", written = true }
 +++
 
 **School** conjuration (calling); **Level** 9\

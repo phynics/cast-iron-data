@@ -20,7 +20,9 @@ publication = "bestiary-5"
 page = "296"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Has mythic power uses per day equal to mythic rank. Fuels surge and other mythic abilities.", written = true }
 +++
 
 ## Mythic Power (Su) \[Mythic\]

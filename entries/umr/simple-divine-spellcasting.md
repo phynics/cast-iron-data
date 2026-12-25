@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "228"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Casts cleric or druid spells, each once per day. Total levels 2 x CR; CL equals HD.", written = true }
 +++
 
 ## Simple Divine Spellcasting \[Mythic\]

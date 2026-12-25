@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "tiny"
 abilities = ["13", "14", "13", "10", "11", "10"]
+family_page = true
 +++
 
 _This serpentine dragon has skin the color of deep volcanic rock, enormous claws, and jagged,

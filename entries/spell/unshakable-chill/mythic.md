@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "110"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "1d6 nonlethal cold per tier and -4 vs. cold effects. Augmented: vulnerability to fire.", written = true }
 +++
 
 On a failed save, the target immediately takes 1d6 points of nonlethal cold damage per tier. Add

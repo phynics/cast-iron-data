@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "94"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "2d10 fire; ignites on a fail; difficult terrain. Augment for a second line.", written = true }
 +++
 
 The damage dealt increases to 2d10 points of fire damage. Any creature that fails its saving throw

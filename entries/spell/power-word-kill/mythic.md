@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "103"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Target's hit points count as 5 x your tier lower. Higher hp targets are exhausted.", written = true }
 +++
 
 Treat the target's current hit point total as though it were lowered by 5 times your tier. For

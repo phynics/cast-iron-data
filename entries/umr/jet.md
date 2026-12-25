@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "295"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Swims backward at listed speed as a full round. Straight line; provokes no attacks.", written = true }
 +++
 
 ## Jet (Ex)

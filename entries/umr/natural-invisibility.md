@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "296"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Always invisible, even while it is attacking. Invisibility purge does not affect it.", written = true }
 +++
 
 ## Natural Invisibility (Ex or Su)

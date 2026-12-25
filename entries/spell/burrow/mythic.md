@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "87"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Target breathes while burrowing and may dig faster. Faster burrowing starts at 3rd tier.", written = true }
 +++
 
 The target can breathe underground while burrowing. If you're 3rd tier, the burrow speed increases

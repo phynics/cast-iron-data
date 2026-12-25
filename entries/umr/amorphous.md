@@ -23,7 +23,9 @@ publication = "bestiary-4"
 page = "290"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Immune to critical hits and all precision damage. Sneak attacks deal no extra damage.", written = true }
 +++
 
 ## Amorphous (Ex)

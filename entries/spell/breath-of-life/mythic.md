@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "87"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Heal 5d12+1/level; revive the dead within 2 rounds. Augment: more targets or rounds.", written = true }
 +++
 
 The spell heals 5d12 points of damage + 1 point per caster level (maximum +25). It can revive a

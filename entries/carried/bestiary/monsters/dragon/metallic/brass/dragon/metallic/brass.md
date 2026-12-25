@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "tiny"
 abilities = ["11", "16", "13", "10", "11", "10"]
+family_page = true
 +++
 
 _A crest of horns sweeps back from the head of this dragon, leading to a long neck and serpentine

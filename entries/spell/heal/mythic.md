@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "97"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Healing rises to 15 hp/level (maximum 225). Augmented: adds restoration.", written = true }
 +++
 
 The damage cured increases to 15 points of damage per caster level (maximum 225 points).

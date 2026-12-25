@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "84"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Plants: max hp, +4 Str, 1.5x construction points.", written = true }
 +++
 
 Animated plants you create with this spell get the maximum number of hit points per level, gain a +4

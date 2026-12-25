@@ -23,7 +23,9 @@ publication = "bestiary-4"
 page = "291"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Fits through spaces 1/4 its own without squeezing. Down to 1/8 its space when squeezing.", written = true }
 +++
 
 ## Compression (Ex)

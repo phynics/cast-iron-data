@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "85"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Copy path abilities your ally uses on a creature. Works both ways; owner pays.", written = true }
 +++
 
 When you cast this spell, if your linked ally uses a mythic path ability against a creature, you can

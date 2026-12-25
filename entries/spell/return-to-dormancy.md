@@ -11,7 +11,9 @@ publication = "ultimate-wilderness"
 page = "239"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Lull a Colossal creature to retreat for a year. The target must have 20 HD or more.", written = true }
 +++
 
 **School** enchantment (compulsion) \[mind-affecting\]; **Level** 8\

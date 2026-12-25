@@ -11,7 +11,9 @@ publication = "haunted-heroes-handbook"
 page = "16"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual wards an area against certain creatures. They can't cross or teleport past.", written = true }
 +++
 
 **School** abjuration; **Level** 5\

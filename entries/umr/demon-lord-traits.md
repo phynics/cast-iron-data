@@ -11,7 +11,9 @@ publication = "bestiary-4"
 page = "292"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Demon lord: regenerates; resists acid/cold/fire 30. Immune: charm, death, drain; revives 1/year.", written = true }
 +++
 
 ## Demon Lord Traits (Ex, Sp, or Su)

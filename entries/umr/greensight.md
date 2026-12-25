@@ -20,7 +20,9 @@ publication = "bestiary-5"
 page = "294"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Sees through thick plants, usually out to 60 feet. Solid wood still blocks sight.", written = true }
 +++
 
 ## Greensight (Su)

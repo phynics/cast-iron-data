@@ -16,6 +16,7 @@ creature_type = "outsider"
 subtypes = ["earth", "elemental", "extraplanar", "fire"]
 alignment = "neutral"
 special_qualities = "earth glide"
+family_page = true
 +++
 
 _This rocky monster glows with an internal heat. Red light spills from its eyes and mouth, as well

@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "15"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Imbue heavier or larger objects with flight. Casters can share the power cost.", written = true }
 +++
 
 If you expend one use of mythic power, you double the maximum weight of the object you can imbue

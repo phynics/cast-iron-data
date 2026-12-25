@@ -15,6 +15,7 @@ kind = "creature"
 creature_type = "outsider"
 subtypes = ["air", "elemental", "extraplanar"]
 alignment = "neutral"
+family_page = true
 +++
 
 _This creature looks like a dark storm cloud, with sparks suggesting eyes and long sweeping arms

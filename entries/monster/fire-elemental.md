@@ -15,6 +15,7 @@ kind = "creature"
 creature_type = "outsider"
 subtypes = ["elemental", "extraplanar", "fire"]
 alignment = "neutral"
+family_page = true
 +++
 
 _This creature looks like a living, mobile bonfire, tongues of flame reaching out in search of

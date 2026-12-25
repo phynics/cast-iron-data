@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "89"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Its penalties also hit opposed-alignment outsiders. Pick one of your alignments.", written = true }
 +++
 
 Select one alignment component that you have (chaotic, good, or lawful). The spell's penalty on

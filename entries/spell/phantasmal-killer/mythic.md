@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "103"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "A made Fort save dazes; the killer strikes again. Augment to beat fear immunity.", written = true }
 +++
 
 If the target fails its Will save but succeeds at its Fortitude save, the phantasmal killer persists

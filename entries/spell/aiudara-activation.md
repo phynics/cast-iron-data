@@ -11,7 +11,9 @@ publication = "occult-realms"
 page = "54"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Reactivates a dormant aiudara gate to its twin. Failure can bring a hostile monster.", written = true }
 +++
 
 **School** conjuration (calling); **Level** 6\

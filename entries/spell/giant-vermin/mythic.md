@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "96"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Vermin gain DR 5/magic and are advanced or giant. Augment to add agile or savage.", written = true }
 +++
 
 The vermin you transform with this spell gain DR 5/magic and either the advanced creature template

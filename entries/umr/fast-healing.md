@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "294"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Regains the listed hit points, usually each round. Stops at death; no lost limbs regrown.", written = true }
 +++
 
 ## Fast Healing (Ex)

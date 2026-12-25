@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "102"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Mist grows to 50-ft. radius, height and range. Augmented, it spreads much farther.", written = true }
 +++
 
 The range increases to 50 feet, and the cloud's radius and height both increase to 50 feet.

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "106"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "A second hit can ricochet to a third target. The third must be within 20 ft.", written = true }
 +++
 
 If the attack hits the secondary target, the wielder can select a tertiary target within 20 feet of

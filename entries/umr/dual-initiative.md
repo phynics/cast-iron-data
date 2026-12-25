@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "292"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Two turns a round: at initiative and initiative -20. Durations, saves, bleed use only the first.", written = true }
 +++
 
 ## Dual Initiative (Ex) \[Mythic\]

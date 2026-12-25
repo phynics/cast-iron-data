@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "301"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Animals will not willingly come near the creature. A master's DC 25 check overrides.", written = true }
 +++
 
 ## Unnatural Aura (Su)

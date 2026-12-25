@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "86"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Target can be both blinded and deafened at once. It saves against each separately.", written = true }
 +++
 
 You can cause the target to be both blinded and deafened at the same time. The target must attempt a

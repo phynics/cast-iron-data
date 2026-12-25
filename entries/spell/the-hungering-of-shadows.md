@@ -11,7 +11,9 @@ publication = "horror-adventures"
 page = "132"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: cast a vast area into lasting darkness. Light there is never above dim.", written = true }
 +++
 
 **School** evocation; **Level** 9\

@@ -14,7 +14,9 @@ publication = "bestiary-6"
 page = "296"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Casts listed psychic spells from a daily PE pool. DC 10 + PE spent + higher Cha or Int mod.", written = true }
 +++
 
 ## Psychic Magic (Sp)

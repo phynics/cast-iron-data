@@ -20,7 +20,9 @@ publication = "bestiary-5"
 page = "300"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "In sunlight, it cannot attack and is staggered. Daylight spells do not count.", written = true }
 +++
 
 ## Sunlight Powerlessness (Ex)

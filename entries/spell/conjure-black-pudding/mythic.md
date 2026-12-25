@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "89"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Pudding gets fast healing and never attacks you. Fast healing equals your tier.", written = true }
 +++
 
 The black pudding has [fast healing](ref/umr/fast-healing) equal to your tier, as do any puddings

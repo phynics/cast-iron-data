@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "94"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "1d8/level (max 15d8) in a 20-ft.-radius area. Divine half may hit one creature type.", written = true }
 +++
 
 The damage dealt increases to 1d8 per caster level (maximum 15d8). The area increases to a

@@ -11,7 +11,9 @@ publication = "villain-codex"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: sacrifice the young to regain youth. Also aids your illusion disguises.", written = true }
 +++
 
 **School** necromancy \[evil\]; **Level** 7\

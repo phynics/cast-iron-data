@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "291"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Immune to mind effects, poison, death, and sleep. No ability damage or most Fort effects.", written = true }
 +++
 
 ## Construct Traits (Ex)

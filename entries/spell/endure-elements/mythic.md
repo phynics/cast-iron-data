@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "93"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "1 creature/level gains cold and fire resistance 5. Weather hampers them far less.", written = true }
 +++
 
 The target changes to one creature touched per level. Affected creatures gain cold resistance 5 and

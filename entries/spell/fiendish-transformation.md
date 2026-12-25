@@ -11,7 +11,9 @@ publication = "occult-realms"
 page = "56"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Become a half-fiend for 1 week, damning your soul. Needs a good outsider's head.", written = true }
 +++
 
 **School** transmutation \[evil\]; **Level** 6\

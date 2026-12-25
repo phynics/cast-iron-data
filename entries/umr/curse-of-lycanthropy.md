@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "291"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Natural lycanthrope bite infects humanoids. DC 15 Fort; animal/hybrid form; within 1 size.", written = true }
 +++
 
 ## Curse of Lycanthropy (Su)

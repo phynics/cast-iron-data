@@ -23,7 +23,9 @@ publication = "bestiary-4"
 page = "290"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "A hit latches on; it is grappled, the target is not. Break free by grapple or Escape Artist.", written = true }
 +++
 
 ## Attach (Ex)

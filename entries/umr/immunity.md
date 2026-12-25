@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "295"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Takes no damage or effect from the listed sources. Also ignores their secondary effects.", written = true }
 +++
 
 ## Immunity (Ex or Su)

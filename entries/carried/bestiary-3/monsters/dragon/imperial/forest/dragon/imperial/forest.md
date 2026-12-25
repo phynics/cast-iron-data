@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "small"
 abilities = ["15", "14", "14", "10", "11", "10"]
+family_page = true
 +++
 
 _This massive serpentine and wingless creature has jade scales and antlers, and sounds like grinding

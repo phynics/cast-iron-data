@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "104"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "DR 15/magic; a fully stopped shot flies back. Stops 15 per level (max 150).", written = true }
 +++
 
 The [damage reduction](ref/rule/damage-reduction) increases to 15/magic. The maximum damage

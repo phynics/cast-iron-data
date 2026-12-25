@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "109"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Climb speed of at least 30 ft.; move freely in webs. Can run while climbing.", written = true }
 +++
 
 The target gains a climb speed equal to its base land speed or 30 feet, whichever is higher. The

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "97"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Wind rises to windstorm and blocks ranged attacks. Also affects one size larger.", written = true }
 +++
 
 The force of the wind increases to [windstorm](ref/rule/winds) (approximately 70 mph). All effects

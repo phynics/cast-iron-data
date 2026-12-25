@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "104"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Also fires a prismatic spray directly away from you.", written = true }
 +++
 
 When you cast the spell, you simultaneously create a prismatic spray that originates from one point

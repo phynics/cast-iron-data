@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "112"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "May duplicate mythic spells or alter a d20 roll. Some options cost a second use.", written = true }
 +++
 
 When using mythic wish to duplicate another spell, you can duplicate a mythic spell you know (if

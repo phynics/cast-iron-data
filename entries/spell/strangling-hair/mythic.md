@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "109"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Hair can trip, disarm and more; add tier to checks. Add tier to grapple damage too.", written = true }
 +++
 
 You may use your hair to attempt dirty trick, disarm, steal, or trip combat maneuvers instead of

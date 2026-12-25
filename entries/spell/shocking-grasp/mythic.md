@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "108"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Damage up to 5d8; free grapple or disarm vs. metal. Grapple metal armor, disarm weapons.", written = true }
 +++
 
 The spell's damage increases to 1d8 points of electricity damage per caster level (maximum 5d8). If

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "107"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Affects heavier objects; shards act as caltrops. Can damage one magic item.", written = true }
 +++
 
 Add your tier to your caster level when determining the maximum object weight you can affect. When

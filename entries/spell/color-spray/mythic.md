@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "88"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "30-ft. cone; creatures that save are still dazzled. Adds half your tier to HD limits.", written = true }
 +++
 
 The range increases to 30 feet. Add half your tier to the spell's Hit Dice categories to determine

@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "12"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "1d10/level; a failed save knocks prone, may stun. Augmented: a much longer line.", written = true }
 +++
 
 The damage increases to 1d10 points of damage per caster level (maximum 20d10). Any creature that

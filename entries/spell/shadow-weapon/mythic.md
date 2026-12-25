@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "107"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Stronger weapon; can turn into a ring and back. Disbelievers take half damage.", written = true }
 +++
 
 Add your tier to your caster level when determining what enhancement bonus or weapon special

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "94"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Seeds hit harder and can set creatures alight. Burning deals 2d6 a round.", written = true }
 +++
 
 Each acorn's damage increases to 1d6 points of fire damage per caster level (maximum 20d6 for all

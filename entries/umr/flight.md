@@ -23,7 +23,9 @@ publication = "bestiary-3"
 page = "295"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Can stop or resume flying as a free action. Supernatural flight fails in antimagic.", written = true }
 +++
 
 ## Flight (Ex or Su)

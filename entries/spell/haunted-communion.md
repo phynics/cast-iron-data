@@ -11,7 +11,9 @@ publication = "occult-adventures"
 page = "212"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "A haunt speaks through a caster to answer questions. A caster must eat a haunted pastry.", written = true }
 +++
 
 **School** necromancy; **Level** 7\

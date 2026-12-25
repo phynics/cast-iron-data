@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "91"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Your own teleports still work in the area. 2 mythic power: redirect arrivals.", written = true }
 +++
 
 The spell doesn't interfere with your extradimensional travel spells and effects.

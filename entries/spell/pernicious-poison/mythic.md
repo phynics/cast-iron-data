@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "103"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "One more save to cure poison; +1 ability damage. Augmented, the save penalty is -8.", written = true }
 +++
 
 The number of successful saving throws needed to cure a poison increases by one. If the poison deals

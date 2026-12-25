@@ -11,7 +11,9 @@ publication = "occult-realms"
 page = "56"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: repair a broken altar to a deity. All casters must worship that deity.", written = true }
 +++
 
 **School** evocation \[chaotic, evil, good, or lawful; see text\]; **Level** 5\

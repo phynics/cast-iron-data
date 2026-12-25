@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "107"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Message reaches extra creatures equal to your tier. Augmented: reach unknown creatures.", written = true }
 +++
 
 You can contact a number of additional creatures equal to your tier. Each creature must receive the

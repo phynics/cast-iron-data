@@ -14,7 +14,9 @@ publication = "bestiary-5"
 page = "301"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "X-ray sight out to 20 ft., through 1 ft. of stone. After 10 min. a day, 1 Con damage a minute.", written = true }
 +++
 
 ## X-Ray Vision (Su) \[Mythic\]

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "88"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Tree creature is mythic, DR 10/epic and slashing. 2 mythic power: savage template.", written = true }
 +++
 
 The treant-like creature created with this spell is considered a mythic creature, and it gains DR

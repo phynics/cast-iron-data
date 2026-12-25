@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "small"
 abilities = ["17", "14", "15", "14", "15", "14"]
+family_page = true
 +++
 
 _This magnificent dragon is covered in splendid gold scales, and horns jut from its head like a

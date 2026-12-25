@@ -11,7 +11,9 @@ publication = "distant-shores"
 page = "53"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: your touch grants bonuses on later saves. Rain doubles the number of saves.", written = true }
 +++
 
 **School** divination; **Level** 8\

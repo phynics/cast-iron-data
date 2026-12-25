@@ -11,7 +11,9 @@ publication = "pathfinder-136-temple-of-the-peacock-spirit"
 page = "77"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Scry through a giant image of yourself that talks. The image cannot be dispelled.", written = true }
 +++
 
 **School** divination (scrying); **Level** 8\

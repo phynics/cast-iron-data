@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "86"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Demoralized foes take 2d8 fire damage and ignite. No save against the flames.", written = true }
 +++
 
 Enemies that are demoralized by your Intimidate check take 2d8 points of fire damage and catch fire

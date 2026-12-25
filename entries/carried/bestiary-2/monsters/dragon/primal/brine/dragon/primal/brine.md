@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "tiny"
 abilities = ["16", "15", "11", "13", "10", "11"]
+family_page = true
 +++
 
 _A blue-green neck frill sweeps back from the head of this dragon, leading to a body of shiny scales

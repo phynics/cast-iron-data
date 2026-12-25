@@ -11,7 +11,9 @@ publication = "occult-origins"
 page = "27"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: a sealed elemental animates an object. Bound for a year and a day.", written = true }
 +++
 
 **School** conjuration; **Level** 6\

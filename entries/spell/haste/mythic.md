@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "97"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Adds a move action and raises speed by 50 ft. Augmented: 70 ft. and cross liquids.", written = true }
 +++
 
 Affected creatures gain an additional move action each round. The movement speed increase changes to

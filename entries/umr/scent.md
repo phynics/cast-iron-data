@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "299"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Smells foes within 30 feet; move action for direction. 60 upwind, 15 downwind; can track.", written = true }
 +++
 
 ## Scent (Ex)

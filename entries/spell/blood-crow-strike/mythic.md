@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "87"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Better crits and damage; ignores fire resistance. Uses tier + monk level for damage.", written = true }
 +++
 
 Unarmed strikes attempted with this spell are treated as if you had the

@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "290"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Attacks lower ability scores; drain is permanent. Damage heals naturally; drain needs magic.", written = true }
 +++
 
 ## Ability Damage and Drain (Ex or Su)

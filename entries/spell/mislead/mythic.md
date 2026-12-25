@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "101"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "One double per 5 levels, each following orders. You can change a double's task.", written = true }
 +++
 
 You create one illusory double per 5 caster levels, each of which appears in your square or in an

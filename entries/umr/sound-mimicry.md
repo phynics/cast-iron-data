@@ -20,7 +20,9 @@ publication = "bestiary-5"
 page = "299"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Imitates sounds or voices; Bluff opposes Sense Motive. +8 Bluff after 10 minutes of hearing.", written = true }
 +++
 
 ## Sound Mimicry (Ex)

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "112"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Wall hurts more and grapples creatures next to it. Augmented: grabs others in 10 ft.", written = true }
 +++
 
 The damage dealt increases to 30 minus the creature's AC. Any creature adjacent to the wall is

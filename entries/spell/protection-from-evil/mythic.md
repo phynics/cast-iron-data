@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "105"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "AC, saves vs evil rise to +4; control backfires. Mental feedback deals up to 5d6.", written = true }
 +++
 
 The bonuses to AC and on saves increase to +4. Any evil creature attempting to possess or exercise

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "89"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Target passes on the disease by touch or blows. Those saves are at DC - 4.", written = true }
 +++
 
 The affected target is highly contagious. Any creature it touches or that touches it with natural

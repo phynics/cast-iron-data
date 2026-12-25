@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "300"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Living creatures within 30 feet: Fort or be sickened. A save grants 24 hours of immunity.", written = true }
 +++
 
 ## Stench (Ex)

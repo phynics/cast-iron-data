@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "100"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Lasts 10 min./level; 2%/level to end antimagic.", written = true }
 +++
 
 The duration increases to 10 minutes per caster level. The chance to destroy an antimagic field

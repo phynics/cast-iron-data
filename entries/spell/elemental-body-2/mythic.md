@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "92"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Stronger form bonuses; may negate critical hits. 2 mythic power: more bonuses.", written = true }
 +++
 
 Each mythic elemental body spell must be learned individually, and you must know the respective

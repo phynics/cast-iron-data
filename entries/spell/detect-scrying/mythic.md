@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "90"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "See and locate scryers; cast mind spells at them. Those spells cost mythic power.", written = true }
 +++
 
 This spell automatically gives you a visual image of the creature scrying you. If it's using a

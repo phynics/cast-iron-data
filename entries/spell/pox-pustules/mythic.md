@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "104"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Dex penalty becomes -6; the itching target bleeds. Scratching worsens the bleeding.", written = true }
 +++
 
 The Dexterity penalty increases to -6. The target takes 1 point of bleed damage each round. If the

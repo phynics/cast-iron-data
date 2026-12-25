@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "297"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Sprays poison on a foe who crits it in melee. Piercing or slashing; reach is safe.", written = true }
 +++
 
 ## Poisonous Blood (Ex) \[Mythic\]

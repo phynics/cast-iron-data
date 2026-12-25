@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "111"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "The wall is thicker and easier to topple as aimed. Augmented: one side is magnetic.", written = true }
 +++
 
 The wall is 1 inch thick per 2 caster levels. If you create an unattached wall, you can weight it so

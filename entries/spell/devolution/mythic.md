@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "91"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Eidolon loses a random evolution even if it saves.", written = true }
 +++
 
 The saving throw changes to Will (partial). If it succeeds at its save, the eidolon loses one

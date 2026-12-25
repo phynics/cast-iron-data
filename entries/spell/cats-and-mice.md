@@ -11,7 +11,9 @@ publication = "villain-codex"
 page = "200"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: give helpless creatures the heads of mice. They lose speech and fear cats.", written = true }
 +++
 
 **School** transmutation (polymorph); **Level** 5\

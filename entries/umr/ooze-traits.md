@@ -11,7 +11,9 @@ publication = "bestiary-5"
 page = "296"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Immune to crits, flanking, precision, mind effects. Also poison, paralysis, sleep, stun, visual.", written = true }
 +++
 
 ## Ooze Traits (Ex)

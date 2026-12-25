@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "296, 297"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Primary: full BAB and Str; secondary: -5, half Str. A sole natural attack adds 1-1/2 Str.", written = true }
 +++
 
 Most creatures have natural attacks (attacks made without a weapon). These attacks can be primary or

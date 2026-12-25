@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "93"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "One more target per level, at any spacing. Augmented: landing bursts of force.", written = true }
 +++
 
 The spell affects one additional target per level. The targets don't have to be within 20 feet of

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "102"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Lasts 1 round per tier; new save each round. 2 mythic power: deadlier attacks.", written = true }
 +++
 
 This spell lasts for a number of rounds equal to your tier. Each round after the first, the target

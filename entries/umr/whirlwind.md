@@ -20,7 +20,9 @@ publication = "bestiary-4"
 page = "301"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Whirlwind form damages and lifts smaller foes. Two Reflex saves; lasts 1 round per 2 HD.", written = true }
 +++
 
 ## Whirlwind (Su)

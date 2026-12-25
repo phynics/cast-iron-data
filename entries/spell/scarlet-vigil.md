@@ -11,7 +11,9 @@ publication = "occult-realms"
 page = "57"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Secondary casters learn if a victim is revived. Needs a Red Mantis primary caster.", written = true }
 +++
 
 **School** necromancy; **Level** 7\

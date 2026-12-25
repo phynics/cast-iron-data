@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "95"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "The fog cloud spreads to a radius of 50 feet. Augmented: a far larger fog cloud.", written = true }
 +++
 
 The radius of the fog increases to 50 feet.

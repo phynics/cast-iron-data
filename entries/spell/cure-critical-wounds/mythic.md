@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "89"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Cures 8d8 + 2/level (max +40) and 4 ability damage. The target picks the ability damage.", written = true }
 +++
 
 The damage cured increases to 8d8 points of damage + 2 points per caster level (maximum +40). The

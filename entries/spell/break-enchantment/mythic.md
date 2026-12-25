@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "87"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Non-mythic effects end with no caster level check. Removes up to level 5 + half tier.", written = true }
 +++
 
 Against non-mythic effects, the spell automatically succeeds without requiring a caster level check.

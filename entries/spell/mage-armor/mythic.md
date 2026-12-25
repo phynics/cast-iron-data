@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "100"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "+6 armor; 50% to negate crits and sneak attacks.", written = true }
 +++
 
 The armor bonus increases to +6. There is a 50% chance that any critical hit or sneak attack made

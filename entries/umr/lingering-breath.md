@@ -14,7 +14,9 @@ publication = "bestiary-5"
 page = "295"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "1 mythic power: breath area keeps dealing damage. 1 round per rank; energy breath only.", written = true }
 +++
 
 ## Lingering Breath (Su) \[Mythic\]

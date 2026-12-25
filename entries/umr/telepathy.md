@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "300"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Speaks mind to mind with any creature with a language. Listed range, usually 100 feet.", written = true }
 +++
 
 ## Telepathy (Su)

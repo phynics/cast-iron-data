@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "109"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Keep shaping 5 cu. ft. more stone each round. The shaped stone does not revert.", written = true }
 +++
 
 The duration changes to 1 round/level and instantaneous (see text). Each round after the round you

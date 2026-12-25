@@ -11,7 +11,9 @@ publication = "book-of-the-damned"
 page = "193"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: learn the true name of a fiend you seek. Failure may expose your true name.", written = true }
 +++
 
 **School** divination; **Level** 9\

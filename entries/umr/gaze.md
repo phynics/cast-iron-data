@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "294"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Foes in range save each turn unless not looking. Averting: 50% no save, but it has concealment.", written = true }
 +++
 
 ## Gaze (Su)

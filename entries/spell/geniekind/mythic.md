@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "12"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Resist 20, +2 Str and Dex and one genie ability. The ability is usable only once.", written = true }
 +++
 
 The energy resistance granted by your genie form increases to 20. You gain a +2 enhancement bonus to

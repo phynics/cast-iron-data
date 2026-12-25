@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "109"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "+4 vs. disease, poison, stun; may negate crits. 50% to negate crits, sneak attacks.", written = true }
 +++
 
 The target gains a +4 bonus on saving throws against disease, poison, and stun effects. There is a

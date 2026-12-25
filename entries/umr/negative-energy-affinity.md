@@ -23,7 +23,9 @@ publication = "bestiary-4"
 page = "297"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Living, but positive harms it and negative heals. Reacts to both as undead do.", written = true }
 +++
 
 ## Negative Energy Affinity (Ex)

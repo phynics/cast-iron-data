@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "98"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Morale bonus rises to +4, also on weapon damage. Augmented: can add extra attacks.", written = true }
 +++
 
 The morale bonus increases to +4 and applies on all checks, attack rolls, saves, and weapon damage

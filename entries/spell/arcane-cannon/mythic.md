@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "84"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Cannon deals 6d10, gets tougher, can take energy. Add tier x 5 to its hit points.", written = true }
 +++
 
 The cannon deals 6d10 points of damage on a successful hit. Add your tier to the cannon's

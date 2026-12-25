@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "85"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "The penalty also hits damage and all saves. Next attack or save: worse of two.", written = true }
 +++
 
 The -1 penalty applies on attack rolls, weapon damage rolls, and all saving throws. Each affected

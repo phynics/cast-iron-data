@@ -23,7 +23,9 @@ publication = "bestiary-4"
 page = "290"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Sees in all directions at once, even behind. It cannot be flanked.", written = true }
 +++
 
 ## All-Around Vision (Ex)

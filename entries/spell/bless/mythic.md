@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "85"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Bonus also aids damage and every saving throw. Once, best of two on attack or save.", written = true }
 +++
 
 The +1 morale bonus applies on attack rolls, weapon damage rolls, and all saving throws. Once during

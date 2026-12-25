@@ -11,7 +11,9 @@ publication = "pathfinder-136-temple-of-the-peacock-spirit"
 page = "79"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual teleports a natural resource to the caster. The caster must know the area.", written = true }
 +++
 
 **School** conjuration (teleportation); **Level** 7\

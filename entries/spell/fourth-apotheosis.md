@@ -11,7 +11,9 @@ publication = "book-of-the-damned"
 page = "191"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: a sacrifice turns you into a true fiend. Needs the third apotheosis first.", written = true }
 +++
 
 **School** transmutation \[evil\]; **Level** 9\

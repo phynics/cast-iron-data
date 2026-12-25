@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "tiny"
 abilities = ["11", "16", "13", "6", "9", "6"]
+family_page = true
 +++
 
 _This dragon's scales are a frosty white. Its head is crowned with slender horns, with a thin

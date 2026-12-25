@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "103"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Failed save gives 2 negative levels; success 1. Augmented: orb does not stop.", written = true }
 +++
 
 A creature that fails its save against the orb gains 2 negative levels rather than 1. A successful

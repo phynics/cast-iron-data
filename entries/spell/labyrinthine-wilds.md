@@ -11,7 +11,9 @@ publication = "ultimate-wilderness"
 page = "238"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual makes a region a confusing illusory maze. Travelers may loop back lost.", written = true }
 +++
 
 **School** illusion (glamer); **Level** 5\

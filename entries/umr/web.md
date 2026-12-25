@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "301"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Webs entangle; Escape Artist or Strength frees. 8 a day, 50 feet; DC 10 + half HD + Con.", written = true }
 +++
 
 ## Web (Ex)

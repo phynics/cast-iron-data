@@ -11,7 +11,9 @@ publication = "occult-adventures"
 page = "214"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual permanently hides a building from view. Casters can still see its outline.", written = true }
 +++
 
 **School** illusion (glamer); **Level** 8\

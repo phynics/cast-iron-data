@@ -23,7 +23,9 @@ publication = "bestiary-4"
 page = "301"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Wields weapons as if it were one size smaller. Applies to manufactured weapons.", written = true }
 +++
 
 ## Undersized Weapons (Ex)

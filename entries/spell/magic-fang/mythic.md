@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "100"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Affects extra natural weapons equal to your tier.", written = true }
 +++
 
 The spell affects an additional number of the target's natural weapons equal to your tier. For

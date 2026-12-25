@@ -11,7 +11,9 @@ publication = "concordance-of-rivals"
 page = "47"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual grants the power to inflict warpwaves. Warpwaves reach 100 ft.", written = true }
 +++
 
 **School** transmutation; **Level** 5\

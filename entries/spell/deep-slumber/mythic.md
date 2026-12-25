@@ -11,7 +11,8 @@ publication = "mythic-adventures"
 page = "90"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
 +++
 
 This spell works like [mythic sleep](ref/spell/sleep/mythic), except that it affects up to 20 Hit

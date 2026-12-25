@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "294"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Its touch and metal melee weapons add fire damage. Amount is listed by creature.", written = true }
 +++
 
 ## Heat (Ex)

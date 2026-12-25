@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "102"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "4d6 damage and the target is shaken for 24 hours. Augmented: deliver another spell.", written = true }
 +++
 
 The spell's damage increases to 4d6 points of damage, and the target is also shaken for 24 hours.

@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "small"
 abilities = ["17", "14", "15", "14", "15", "14"]
+family_page = true
 +++
 
 _Golden scales cover the body of this majestic dragon, and a regal crest of horns arches backward

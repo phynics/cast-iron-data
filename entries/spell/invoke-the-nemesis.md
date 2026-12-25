@@ -11,7 +11,9 @@ publication = "blood-of-the-coven"
 page = "25"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Conjure a creature to harass and sabotage a target. It never tries to kill its target.", written = true }
 +++
 
 **School** conjuration (calling) \[curse\]; **Level** 7\

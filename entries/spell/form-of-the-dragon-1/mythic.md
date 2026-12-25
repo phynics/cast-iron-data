@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "96"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "+2 to ability bonuses, +2d8 breath damage. Augmented: +2 more to those scores.", written = true }
 +++
 
 Each mythic form of the dragon spell must be learned individually, and you must know the respective

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "92"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Absorbs 10 energy damage per level, max 100. The released energy also bursts on crits.", written = true }
 +++
 
 The amount of energy damage the spell absorbs increases to 10 points per caster level (maximum 100

@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "290"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "If hurt, may rage: +2 Str and Con, -2 AC. Starts next turn; 1 minute at most.", written = true }
 +++
 
 ## Blood Rage (Ex)

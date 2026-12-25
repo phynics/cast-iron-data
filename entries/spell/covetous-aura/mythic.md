@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "12"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Copies two spells up to 5th level, then ends. Lasts 1 minute per level.", written = true }
 +++
 
 The duration of the covetous aura increases to 1 minute per level or until discharged. You may gain

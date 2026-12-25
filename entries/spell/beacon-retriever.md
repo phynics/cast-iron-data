@@ -11,7 +11,9 @@ publication = "pathfinder-136-temple-of-the-peacock-spirit"
 page = "75"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Conjure a retriever that performs one service. If the ritual fails, it attacks you.", written = true }
 +++
 
 **School** conjuration (calling) \[chaotic, evil\]; **Level** 8\

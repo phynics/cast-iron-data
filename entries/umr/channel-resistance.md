@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "291"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Adds the listed bonus on saves vs. channel energy. Also covers feats like Command Undead.", written = true }
 +++
 
 ## Channel Resistance (Ex)

@@ -11,7 +11,9 @@ publication = "haunted-heroes-handbook"
 page = "17"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Harvest components from a haunt or incorporeal foe. The source survives the harvest.", written = true }
 +++
 
 **School** necromancy \[evil\]; **Level** 5\

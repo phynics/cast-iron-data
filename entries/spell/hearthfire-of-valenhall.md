@@ -11,7 +11,9 @@ publication = "occult-origins"
 page = "26"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "A lantern shields a ship from harsh weather. Also +2 Survival to keep your way.", written = true }
 +++
 
 **School** abjuration; **Level** 4\

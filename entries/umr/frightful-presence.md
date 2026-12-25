@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "294"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Weaker foes in range: Will save or become shaken. Panicked if 4 HD or less; often 30 feet.", written = true }
 +++
 
 ## Frightful Presence (Ex)

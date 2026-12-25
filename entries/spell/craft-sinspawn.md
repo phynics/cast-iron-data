@@ -11,7 +11,9 @@ publication = "pathfinder-136-temple-of-the-peacock-spirit"
 page = "75"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual turns fresh corpses into friendly sinspawn. Caster gains a negative level.", written = true }
 +++
 
 **School** transmutation; **Level** 9\

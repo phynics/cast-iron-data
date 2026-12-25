@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "100"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Missiles deal 2d4+1 each and get past shield spells. Two mythic uses double missiles.", written = true }
 +++
 
 The damage dealt by each missile increases to 2d4+1. The missiles bypass the shield spell and

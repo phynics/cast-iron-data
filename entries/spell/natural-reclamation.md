@@ -11,7 +11,9 @@ publication = "villain-codex"
 page = "140"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual makes plants overrun and wreck a settlement. Cast only at the vernal equinox.", written = true }
 +++
 
 **School** conjuration; **Level** 5\

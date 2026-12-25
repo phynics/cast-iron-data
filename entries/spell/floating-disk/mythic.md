@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "95"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Longer-lasting, stronger disk that always keeps up. Holds 200 lb. per caster level.", written = true }
 +++
 
 The disk created by this spell lasts for 2 hours per caster level and can carry up to 200 pounds of

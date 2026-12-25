@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "109"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Swarm is advanced and leaves a slick trail. Rat and spider trails also afflict.", written = true }
 +++
 
 The swarm has the advanced simple template. A swarm of rats or spiders leaves behind a trail of

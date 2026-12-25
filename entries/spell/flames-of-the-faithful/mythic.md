@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "94"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Fire ignores resistance and immunity; crits ignite.", written = true }
 +++
 
 The fire damage dealt by this spell bypasses fire resistance and fire immunity. On a successful

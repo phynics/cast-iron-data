@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "227"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Natural weapon crits add its dragon blood damage. Energy type matches its breath weapon.", written = true }
 +++
 
 ## Dragon Fury (Su) \[Mythic\]

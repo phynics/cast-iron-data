@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "small"
 abilities = ["13", "16", "13", "14", "11", "14"]
+family_page = true
 +++
 
 _This dragon's ebony scales and horns are flecked with a substance that glows an eerie green. The

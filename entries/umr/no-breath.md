@@ -23,7 +23,9 @@ publication = "bestiary-4"
 page = "297"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Does not breathe; immune to breathing effects. Clouds or gas not needing breath still work.", written = true }
 +++
 
 ## No Breath (Ex)

@@ -20,7 +20,9 @@ publication = "bestiary-4"
 page = "291"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Charge rams a ship; CMB DC 25 can capsize it. -10 per size larger; captain may raise DC.", written = true }
 +++
 
 ## Capsize (Ex)

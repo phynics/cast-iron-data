@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "300"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Certain attacks split it into two, each with half hp. No split below the listed hit points.", written = true }
 +++
 
 ## Split (Ex)

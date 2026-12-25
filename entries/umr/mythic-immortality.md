@@ -14,7 +14,9 @@ publication = "bestiary-5"
 page = "296"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "If killed, it returns to life 24 hours later. Except mythic/epic crit or coup de grace.", written = true }
 +++
 
 ## Mythic Immortality (Su) \[Mythic\]

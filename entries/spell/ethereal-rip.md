@@ -11,7 +11,9 @@ publication = "occult-adventures"
 page = "211"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "A planar rift drags nearby creatures through. Only those under 200 lb. get pulled.", written = true }
 +++
 
 **School** evocation; **Level** 5\

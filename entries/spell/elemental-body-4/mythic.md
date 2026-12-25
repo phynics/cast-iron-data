@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "92"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "+2 ability bonuses, +1 natural AC, may negate crits. Ability penalties also shrink by 2.", written = true }
 +++
 
 Each mythic elemental body spell must be learned individually, and you must know the respective

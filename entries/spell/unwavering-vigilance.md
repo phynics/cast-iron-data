@@ -11,7 +11,9 @@ publication = "villain-codex"
 page = "9"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual bonds casters: status and rescue teleports. Each caster can teleport once a day.", written = true }
 +++
 
 **School** conjuration (teleportation) and divination; **Level** 8\

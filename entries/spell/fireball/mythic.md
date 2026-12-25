@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "94"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Deals d10s, and can set creatures on fire. Burning deals 2d6 a round.", written = true }
 +++
 
 The damage dealt increases to 1d10 points of fire damage per caster level (maximum 10d10). Any

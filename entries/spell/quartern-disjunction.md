@@ -11,7 +11,9 @@ publication = "book-of-the-damned"
 page = "187"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Split the Book of the Damned into its four parts. Parts rejoin if kept within 30 ft.", written = true }
 +++
 
 **School** transmutation; **Level** 9\

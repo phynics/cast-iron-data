@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "293"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "A hit bestows negative levels; crits bestow double. Fort after 24 hours or they are permanent.", written = true }
 +++
 
 ## Energy Drain (Su)

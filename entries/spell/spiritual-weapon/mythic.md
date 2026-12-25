@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "109"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Weapon gains a magic ability and redirects faster. Flaming, frost, keen and others.", written = true }
 +++
 
 The weapon gains your choice of one of the following magic weapon special abilities: flaming, frost,

@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "13"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Sun disk acts as a buckler and can ignite foes. Up to +5 enhancement as a buckler.", written = true }
 +++
 
 The disk of sunlight protects you as a buckler with a +1 enhancement bonus per 4 caster levels

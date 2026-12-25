@@ -11,7 +11,8 @@ publication = "mythic-adventures"
 page = "105"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
 +++
 
 As [mythic protection from evil](ref/spell/protection-from-evil/mythic), except against good

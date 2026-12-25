@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "106"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Longer range; healing your partner also heals you. Augmented: lay on hands works.", written = true }
 +++
 
 The range at which you and the target can cast conjuration (healing) spells on each other increases

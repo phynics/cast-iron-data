@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "109"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Sickness lingers longer, even for those who save. A failed save sickens for 1 hour.", written = true }
 +++
 
 Creatures that succeed at their saves are sickened while they remain in the cloud and for 1d4+1

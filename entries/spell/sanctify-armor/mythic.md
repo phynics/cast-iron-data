@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "106"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "DR 5/evil, or 10/evil during judgment or smite. 3rd tier can add an AC bonus.", written = true }
 +++
 
 You gain DR 5/evil while wearing the target armor. While you're using your judgment or smite

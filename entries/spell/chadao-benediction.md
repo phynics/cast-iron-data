@@ -11,7 +11,9 @@ publication = "heroes-of-the-high-court"
 page = "19"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "+4 vs. fear for a day, or trade it for a boon. Boons include temporary hit points.", written = true }
 +++
 
 **School** transmutation; **Level** 4\

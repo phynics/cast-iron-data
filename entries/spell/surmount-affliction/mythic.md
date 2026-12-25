@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "110"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Needs no words or gestures; beats more conditions. Works even while you are helpless.", written = true }
 +++
 
 You can cast this spell with no verbal or somatic component, and even if you're helpless (but not

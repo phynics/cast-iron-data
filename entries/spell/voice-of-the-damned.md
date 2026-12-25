@@ -11,7 +11,9 @@ publication = "haunted-heroes-handbook"
 page = "17"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "A neutralized haunt writes a clue to end it. The message is 25 words or less.", written = true }
 +++
 
 **School** necromancy; **Level** 4\

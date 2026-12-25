@@ -11,7 +11,9 @@ publication = "occult-adventures"
 page = "211"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual circle traps outsiders of one alignment. 1 day per level of the lead caster.", written = true }
 +++
 
 **School** abjuration \[variable; see text\]; **Level** 4\

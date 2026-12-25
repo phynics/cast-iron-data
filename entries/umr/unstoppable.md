@@ -11,7 +11,9 @@ publication = "bestiary-4"
 page = "301"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "1 mythic power: ends a condition like stun or fear. Free, at turn start even if unable to act.", written = true }
 +++
 
 ## Unstoppable (Ex) \[Mythic\]

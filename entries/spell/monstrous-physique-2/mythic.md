@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "102"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Form bonuses rise, or cast it on another. Ability bonuses +2, natural armor +1.", written = true }
 +++
 
 Each mythic monstrous physique spell must be learned individually, and you must know the respective
