@@ -130,8 +130,9 @@ level. He can cast any spell he knows without preparing it ahead of time. The sa
 against a medium's spell is equal to 10 + the spell level + the medium's Charisma modifier.
 
 A medium can cast only a certain number of spells of each level per day. His base daily spell
-allotment is given on Table 1–2: Medium. In addition, he receives bonus spells per day if he has a
-high Charisma score (see Table 1–3 on page 17 of the _Pathfinder RPG Core Rulebook_).
+allotment is given on Table 1–2: Medium. In addition, he receives
+[bonus spells per day](ref/rule/determine-bonuses) if he has a high Charisma score (see Table 1–3 on
+page 17 of the _Pathfinder RPG Core Rulebook_).
 
 The medium's selection of spells is limited. At 1st level, a medium knows two 0-level spells of his
 choice. At each new level, the medium learns one or more new spells, as indicated on Table 1–3:

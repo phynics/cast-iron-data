@@ -128,8 +128,9 @@ throw against a psychic's spell is equal to 10 + the spell's level + the psychic
 modifier.
 
 A psychic can cast only a certain number of spells of each spell level per day. Her base daily spell
-allotment is given on Table 1–7: Psychic. In addition, she receives bonus spells per day if she has
-a high Intelligence score (see Table 1–3 on page 17 of the _Pathfinder RPG Core Rulebook_).
+allotment is given on Table 1–7: Psychic. In addition, she receives
+[bonus spells per day](ref/rule/determine-bonuses) if she has a high Intelligence score (see Table
+1–3 on page 17 of the _Pathfinder RPG Core Rulebook_).
 
 The psychic's selection of spells is limited. A psychic begins play knowing four 0-level spells and
 two 1st-level spells of the psychic's choice. At each new psychic level, she learns one or more new

@@ -137,8 +137,8 @@ spell is 10 + the spell's level + the mesmerist's Charisma modifier.
 
 Like other spellcasters, a mesmerist can cast only a certain number of spells of each spell level
 per day. His base daily spell allotment is given on Table 1–4: Mesmerist on page 39. In addition, he
-receives bonus spells per day if he has a high Charisma score (see Table 1–3 on page 17 of the
-_Pathfinder RPG Core Rulebook_).
+receives [bonus spells per day](ref/rule/determine-bonuses) if he has a high Charisma score (see
+Table 1–3 on page 17 of the _Pathfinder RPG Core Rulebook_).
 
 The mesmerist's selection of spells is limited. A mesmerist begins play knowing four 0-level spells
 and two 1st-level spells of the mesmerist's choice. At each new mesmerist level, he learns one or

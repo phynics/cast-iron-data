@@ -114,8 +114,9 @@ Intelligence score equal to at least 10 + the spell level. The Difficulty Class 
 against an occultist's spell equals 10 + the spell level + the occultist's Intelligence modifier.
 
 An occultist can cast only a certain number of spells of each spell level per day. His base daily
-spell allotment is given on Table 1–6: Occultist. In addition, he gains bonus spells per day if he
-has a high Intelligence score (see Table 1–3 on page 17 of the _Pathfinder RPG Core Rulebook_).
+spell allotment is given on Table 1–6: Occultist. In addition, he gains
+[bonus spells per day](ref/rule/determine-bonuses) if he has a high Intelligence score (see Table
+1–3 on page 17 of the _Pathfinder RPG Core Rulebook_).
 
 The occultist's selection of spells is limited. For each implement school he learns to use, he can
 add one spell of each level he can cast to his list of spells known, chosen from that school's spell

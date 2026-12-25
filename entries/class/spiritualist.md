@@ -139,8 +139,9 @@ have a Wisdom score equal to at least 10 + the spell level. The Difficulty Class
 against a spiritualist's spell equals 10 + the spell level + the spiritualist's Wisdom modifier.
 
 A spiritualist can cast only a certain number of spells of each spell level per day. Her base daily
-spell allotment is given on Table 1–9: Spiritualist. In addition, she receives bonus spells per day
-if she has a high Wisdom score (see Table 1–3 on page 17 of the _Pathfinder RPG Core Rulebook_).
+spell allotment is given on Table 1–9: Spiritualist. In addition, she receives
+[bonus spells per day](ref/rule/determine-bonuses) if she has a high Wisdom score (see Table 1–3 on
+page 17 of the _Pathfinder RPG Core Rulebook_).
 
 A spiritualist's selection of spells is limited. A spiritualist begins play knowing four 0-level
 spells and two 1st-level spells of the spiritualist's choice. At each new spiritualist level, she

@@ -222,10 +222,11 @@ them ahead of time. The saving throw DC against a bloodrager's spell is 10 + the
 bloodrager's Charisma modifier.
 
 Like other spellcasters, a bloodrager can cast only a certain number of spells of each level per
-day. His base daily spell allotment is given on Table 1–3. In addition, he receives bonus spells per
-day if he has a high Charisma score (_Pathfinder RPG Core Rulebook_ 17, Table 1–3). The bloodrager
-does not need to prepare these spells in advance; he can cast any spell he knows at any time,
-assuming he hasn't yet used up his allotment of spells per day for the spell's level.
+day. His base daily spell allotment is given on Table 1–3. In addition, he receives
+[bonus spells per day](ref/rule/determine-bonuses) if he has a high Charisma score (_Pathfinder RPG
+Core Rulebook_ 17, Table 1–3). The bloodrager does not need to prepare these spells in advance; he
+can cast any spell he knows at any time, assuming he hasn't yet used up his allotment of spells per
+day for the spell's level.
 
 The bloodrager's selection of spells is limited. At 4th level, a bloodrager knows two 1st-level
 spells of his choice. A bloodrager gains more spells as he increases in level, as indicated on Table

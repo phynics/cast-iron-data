@@ -130,8 +130,8 @@ level. The Difficulty Class for a saving throw against a druid's spell is 10 + t
 druid's Wisdom modifier.
 
 Like other spellcasters, a druid can cast only a certain number of spells of each spell level per
-day. Her base daily spell allotment is given on Table 3–7. In addition, she receives bonus spells
-per day if she has a high Wisdom score (see Table 1–3).
+day. Her base daily spell allotment is given on Table 3–7. In addition, she receives
+[bonus spells per day](ref/rule/determine-bonuses) if she has a high Wisdom score (see Table 1–3).
 
 A druid must spend 1 hour each day in a trance-like meditation on the mysteries of nature to regain
 her daily allotment of spells. A druid may prepare and cast any spell on the druid spell list,

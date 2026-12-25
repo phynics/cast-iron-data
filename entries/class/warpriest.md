@@ -120,8 +120,9 @@ level. The saving throw DC against a warpriest's spell is 10 + the spell's level
 Wisdom modifier.
 
 Like other spellcasters, a warpriest can cast only a certain number of spells of each spell level
-per day. His base daily spell allotment is given on Table 1–14. In addition, he receives bonus
-spells per day if he had a high Wisdom score (see Table 1–3 on page 17 of the _Core Rulebook_).
+per day. His base daily spell allotment is given on Table 1–14. In addition, he receives
+[bonus spells per day](ref/rule/determine-bonuses) if he had a high Wisdom score (see Table 1–3 on
+page 17 of the _Core Rulebook_).
 
 Warpriests meditate or pray for their spells. Each warpriest must choose a time when he must spend 1
 hour each day in quiet contemplation or supplication to regain his daily allotment of spells. A
