@@ -1566,7 +1566,7 @@ Natural armor 2 RP
 #### Feat and Skill Racial Traits {#feat-and-skill-racial-traits-17}
 
 ::: paragraph indented
-Skill bonus (craft \[trapmaking\]) 2 RP
+Skill bonus (Craft \[traps\]) 2 RP
 :::
 
 ::: paragraph indented
@@ -1574,7 +1574,7 @@ Skill bonus (Profession \[miner\]) 2 RP
 :::
 
 ::: paragraph indented
-Skill training (craft \[trapmaking\] and Stealth) 1 RP
+Skill training (Craft \[traps\] and Stealth) 1 RP
 :::
 
 #### Senses Racial Traits {#senses-racial-traits-17}

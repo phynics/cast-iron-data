@@ -64,10 +64,10 @@ new horse train.
 **XP Award:** Award the PCs 3,200 XP for defeating a bulette or remorhaz, or 12,800 XP for defeating
 a frost worm.
 
-**Dragon Sighting:** The caravan sees the white dragon Vegsundvaag flying through the sky some
-distance away. Fortunately, the dragon is far enough away that it poses no physical threat to the
-caravan at this point, but the sighting unnerves the caravan, which must succeed at a DC 17 Resolve
-check or it makes no progress for the rest of the day and gains 1 point of Unrest.
+**Dragon Sighting:** The caravan sees the white dragon Vegsundvaag (see page 58) flying through the
+sky some distance away. Fortunately, the dragon is far enough away that it poses no physical threat
+to the caravan at this point, but the sighting unnerves the caravan, which must succeed at a DC 17
+Resolve check or it makes no progress for the rest of the day and gains 1 point of Unrest.
 
 **Erutaki Encampment:** The caravan comes across a small, semi-permanent encampment or village of
 nomadic Erutaki. Alternatively, this encounter could be with an isolated village of Snowcaster
@@ -130,6 +130,10 @@ dead with the frostfallen template (AC 21; hp 100; Attack +15; Damage 10d6). Eac
 [channel energy](ref/ability/channel-energy) ability grants the caravan a +1 bonus on Attack checks
 made against these undead foes.
 
+In the tundra or the Outer Rim, frozen dead, whether corpses or undead, have a 10% chance of being
+marked with the three-fingered icy claw symbol of Sithhud. This chance increases to 50% in the High
+Ice and 100% in the Boreal Expanse. Hoarfrost spirits are always marked with Sithhud's symbol.
+
 **Development:** Anytime the caravan encounters frozen dead, the caravan must make a Resolve check
 (DC 15 for normal remains, DC 20 for undead). If the caravan fails this check, it takes a -2 penalty
 on Resolve checks for 1 week.
@@ -169,9 +173,9 @@ this check.
 **XP Award:** Award the PCs 3,200 XP for defeating animal predators or 4,800 XP for defeating
 magical beast predators.
 
-**Pleasant Weather:** Temperatures are one category warmer for 1d4 days. Thanks to the good
-visibility and milder conditions, the caravan gains a +2 bonus on Security and Resolve checks. In
-addition, the caravan's speed increases by 25% for the duration of the good weather.
+**Pleasant Weather:** Temperatures are one category warmer (see page 63) for 1d4 days. Thanks to the
+good visibility and milder conditions, the caravan gains a +2 bonus on Security and Resolve checks.
+In addition, the caravan's speed increases by 25% for the duration of the good weather.
 
 **Polar Mirage (CR 8):** The caravan drivers and guides become obsessed with a mirage of a landmark
 and diverge from their course. The caravan must make a DC 23 Resolve check to realize they are
