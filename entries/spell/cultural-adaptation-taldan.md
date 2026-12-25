@@ -33,7 +33,6 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
-summary = { text = "Adapt to fit the local culture.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

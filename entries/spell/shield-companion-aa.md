@@ -37,7 +37,6 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
-summary = { text = "As shield other, but affecting your companion creature.", publication = "advanced-class-guide", page = "167" }
 +++
 
 ::: statblock

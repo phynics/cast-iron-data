@@ -27,7 +27,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
-summary = { text = "Change into a huge, otherworldly creature.", publication = "advanced-players-guide", page = "192" }
+summary = { text = "(Oracle only.) Change into a huge, otherworldly creature.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock
