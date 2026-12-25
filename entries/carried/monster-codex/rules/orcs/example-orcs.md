@@ -32,10 +32,6 @@ title = "Orc Lieutenant"
 
 ## Orc Mystic {#orc-mystic}
 
-Feared for their ability to commune with the brutal gods of the orc pantheon, orc mystics are far
-more religious than common orcs. A mystic's relationship to the gods, however, is far from reverent
-or scholarly—a god is only as good as the blood one can shed through the god's unholy gifts.
-
 ::: entry-link
 target = "ref/monster/orc-orc-mystic"
 title = "Orc Mystic"
@@ -86,9 +82,6 @@ title = "Orc Chieftain"
 :::
 
 ## Orc Witch Doctor {#orc-witch-doctor}
-
-Arcane spellcasters among orc tribes are frequently called witch doctors. Though many witch doctors
-are witches, some are sorcerers or magi.
 
 ::: entry-link
 target = "ref/monster/orc-orc-witch-doctor"

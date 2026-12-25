@@ -13,9 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-The methods, materials, and magic of the gnolls focus on their pack mentality and their brutal,
-savage nature.
-
 ## Gnoll Archetypes {#gnoll-archetypes}
 
 The following archetypes are common among gnolls.

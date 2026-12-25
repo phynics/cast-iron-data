@@ -13,9 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-Centuries of research, demonic influence, and exposure to bizarre materials have inspired many drow
-innovations.
-
 ## Drow Alchemist Discoveries {#drow-alchemist-discoveries}
 
 The following discoveries are available to drow alchemists. These discoveries modify bombs and are

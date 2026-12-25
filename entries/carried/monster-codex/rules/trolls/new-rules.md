@@ -13,9 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-Trolls are known primarily for their dangerous natural attacks and regenerative abilities. Most of
-the new troll options presented here complement these racial abilities.
-
 ## Troll Archetype {#troll-archetype}
 
 The following archetype is available to trolls.
@@ -223,9 +220,6 @@ title = "Trial of Fire and Acid"
 :::
 
 ## Troll Magic Items {#troll-magic-items}
-
-Rarely does a troll spellcaster take an interest in crafting magic items, but when it does, it
-usually creates an item that enhances trolls' natural attacks.
 
 ::: entry-link
 target = "ref/magic-wondrous/cloak-of-the-troll-king"

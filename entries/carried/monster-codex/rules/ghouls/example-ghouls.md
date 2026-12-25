@@ -46,9 +46,6 @@ title = "Corpse Cat"
 
 ## Ghoul Commander {#ghoul-commander}
 
-Ghoul commanders have stoked a burning hatred for the living. A ghoul commander might lead a pack of
-ghouls or may serve as a guardian or lieutenant for a more powerful ghoul monarch.
-
 ::: entry-link
 target = "ref/monster/ghoul-ghoul-commander"
 title = "Ghoul Commander"
@@ -77,9 +74,6 @@ enjoy great autonomy on the battlefield—so long as their strategies succeed, a
 
 ## Masked Murderer {#masked-murderer}
 
-Some ghouls walk in villages and cities, using disguises and magic to hide their nature. The masked
-murderer strikes from the shadows against the living.
-
 ::: entry-link
 target = "ref/monster/ghoul-masked-murderer"
 title = "Masked Murderer"
@@ -107,9 +101,6 @@ title = "Ghoul Monarch"
 :::
 
 ## Ghoul Beasts {#ghoul-beasts}
-
-Ghouls often raise creatures on a special diet, then turn them into undead. These include the
-skaveling, the sootwing bat, and the ghoul hound.
 
 ::: entry-link
 target = "ref/monster/bat-sootwing-bat"

@@ -30,17 +30,12 @@ title = "Weird Butler"
 
 ## Vampire Seducer {#vampire-seducer}
 
-Vampires trained in the bardic arts couple those skills with their vampiric abilities of domination
-and persuasion to freely mingle with mortal society.
-
 ::: entry-link
 target = "ref/monster/vampire-vampire-seducer"
 title = "Vampire Seducer"
 :::
 
 ## Vampire Warrior {#vampire-warrior}
-
-Some vampires learn the arts of war while alive, then carry on those traditions into undeath.
 
 ::: entry-link
 target = "ref/monster/vampire-vampire-warrior"
@@ -49,18 +44,12 @@ title = "Vampire Warrior"
 
 ## Vampire Savage {#vampire-savage}
 
-Not all vampires clothe themselves in the trappings of civilization. Some embrace their bestial
-natures.
-
 ::: entry-link
 target = "ref/monster/vampire-vampire-savage"
 title = "Vampire Savage"
 :::
 
 ## Enlightened Vampire {#enlightened-vampire}
-
-An enlightened vampire tries to live in peace with his surroundings, drinking the blood of the
-living only when he must do so to survive and trying not to kill his victims when he does.
 
 ::: entry-link
 target = "ref/monster/vampire-enlightened-vampire"

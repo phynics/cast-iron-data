@@ -13,8 +13,7 @@ provenance = [
 kind = "none"
 +++
 
-Kobolds use a wide variety of tricks and techniques to repel invaders. Below are some new rules
-displaying the height of kobold defensive tactics and technology.
+Below are some new rules displaying the height of kobold defensive tactics and technology.
 
 ## Kobold Archetypes {#kobold-archetypes}
 

@@ -13,19 +13,11 @@ provenance = [
 kind = "none"
 +++
 
-Encounters with lizardfolk typically occur near or within remote enclaves in swamps and jungles.
-Lizardfolk shun territory controlled by the more "civilized" races unless on a mission for their
-priests, on a scouting mission to keep tabs on the movement of encroaching neighbors, led by an
-aggressive lizard scion, or pushed to desperation.
-
 ## Scouting Party {#scouting-party}
 
 ::: statblock
 CR: 5
 :::
-
-An experienced stalker leads this hungry group of his tribemates. They search for food and danger
-along the perimeter of their swampland.
 
 ### Lizardfolk (2) {#lizardfolk}
 
@@ -61,8 +53,7 @@ along the perimeter of their swampland.
 CR: 8
 :::
 
-This shock unit acts with breathtaking speed and ferocity, moving through cover to flank enemy
-forces. A keen-eyed stalker supports their frontline vanguards, while a rattler supplies support.
+A keen-eyed stalker supports their frontline vanguards, while a rattler supplies support.
 
 ### Lizardfolk Rattler {#lizardfolk-rattler}
 
@@ -111,9 +102,6 @@ forces. A keen-eyed stalker supports their frontline vanguards, while a rattler 
 ::: statblock
 CR: 9
 :::
-
-An aggressive lizard scion often ventures out with his band, determined to crush all who stand in
-their way.
 
 ### Lizard Scion {#lizard-scion}
 
@@ -177,8 +165,7 @@ their way.
 CR: 12
 :::
 
-A lizardfolk champion leads some of the tribe's most trusted warriors to engage the enemy. The
-champion and berserkers typically lead a forward assault while the swamp lurkers sneak around to
+The champion and berserkers typically lead a forward assault while the swamp lurkers sneak around to
 encircle their foes.
 
 ### Lizardfolk Berserkers (4) {#lizardfolk-berserkers}

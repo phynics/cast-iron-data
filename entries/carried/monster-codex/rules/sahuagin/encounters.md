@@ -13,19 +13,13 @@ provenance = [
 kind = "none"
 +++
 
-Despite their penchant for brutal competitions, sahuagin are communal creatures that live and hunt
-in groups for their mutual good; these groups range from small raiding parties to massive underwater
-cities. Here are some example encounters using the various types of sahuagin presented in this
-section.
+Here are some example encounters using the various types of sahuagin presented in this section.
 
 ## Boarding Party {#boarding-party}
 
 ::: statblock
 CR: 5
 :::
-
-In the dead of night, sahuagin clamber up the sides of ships to spread fear and bring back a bounty
-for their lord.
 
 ### Sahuagin (2) {#sahuagin}
 
@@ -61,9 +55,6 @@ for their lord.
 CR: 7
 :::
 
-Sahuagin guard a small outpost near a human port or subterranean city. A deep racer serves alongside
-them as a scout or courier for important messages.
-
 ### Sahuagin (4) {#sahuagin-2}
 
 ::: paragraph statline
@@ -97,10 +88,6 @@ them as a scout or courier for important messages.
 ::: statblock
 CR: 8
 :::
-
-A sahuagin underpriestess attends a profane sacrificial ritual with her retinue, and a scout to keep
-watch while she conducts her ceremony. She seeks to placate her god, influence the weather, or see
-portents of the future.
 
 ### Sahuagin (4) {#sahuagin-3}
 
@@ -149,10 +136,6 @@ portents of the future.
 ::: statblock
 CR: 11
 :::
-
-Mounted on sharks, a sahuagin baron and his retinue hunt the dangerous game of the deeps. The prey
-they pursue might be a dangerous beast as well, and could be encountered before the hunting party is
-seen.
 
 ### Hammerhead Sharks (4) {#hammerhead-sharks}
 

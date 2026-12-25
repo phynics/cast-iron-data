@@ -13,17 +13,11 @@ provenance = [
 kind = "none"
 +++
 
-While bugbears are sometimes encountered alone, they often band together to raid, scout, murder, or
-terrorize.
-
 ## Bugbear Raiding Party {#bugbear-raiding-party}
 
 ::: statblock
 CR: 6
 :::
-
-This raiding party is out to find victims who've fallen behind caravans or strayed too far from
-villages or farms.
 
 ### Bugbear Gnasher {#bugbear-gnasher}
 
@@ -59,9 +53,6 @@ villages or farms.
 CR: 9
 :::
 
-Either working for hobgoblins or some other master, these scouts are silent and lethal, working in
-concert to eliminate their master's foes.
-
 ### Bugbear Flesh Glutton {#bugbear-flesh-glutton}
 
 ::: paragraph statline
@@ -96,10 +87,6 @@ concert to eliminate their master's foes.
 CR: 11
 :::
 
-Often the best way to spread fear and misery is to kill a beloved member of a community. This group
-of bugbears wishes to demoralize a town prior to a larger invasion, and is sneaking in to kill a
-respected council member.
-
 ### Bugbear Cultist {#bugbear-cultist}
 
 ::: paragraph statline
@@ -133,11 +120,6 @@ respected council member.
 ::: statblock
 CR: 15
 :::
-
-Clustered around the terrifying power of the bugbear tyrant, this group might represent the brutal
-core of a bugbear clan or another monstrous infestation. While these individuals likely squabble
-among themselves, and prefer to let their underlings do all the work, when faced with an opponent
-that actually threatens their rule, they operate as a team to viciously put down the interloper.
 
 ### Bugbear Ambusher {#bugbear-ambusher}
 

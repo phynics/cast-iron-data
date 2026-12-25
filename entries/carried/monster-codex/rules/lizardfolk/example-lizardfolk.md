@@ -44,18 +44,12 @@ title = "Lizardfolk Swamp Lurker"
 
 ## Lizardfolk Rattler {#lizardfolk-rattler}
 
-Lizardfolk bards are the keepers of tribal lore, guiding their tribes in difficult times and
-enhancing their abilities in battle.
-
 ::: entry-link
 target = "ref/monster/lizardfolk-lizardfolk-rattler"
 title = "Lizardfolk rattler"
 :::
 
 ## Lizardfolk Champion {#lizardfolk-champion}
-
-Among most lizardfolk tribes, the greatest mark of status a warrior can achieve is a mighty dinosaur
-steed, allowing her to thunder terrifyingly into enemy lines.
 
 ::: entry-link
 target = "ref/monster/lizardfolk-lizardfolk-champion"
@@ -69,17 +63,12 @@ title = "Styracosaurus"
 
 ## LizardFolk Sorcerer {#lizardfolk-sorcerer}
 
-Lizardfolk sorcerers are surrounded by tribal superstition.
-
 ::: entry-link
 target = "ref/monster/lizardfolk-lizardfolk-sorcerer"
 title = "Lizardfolk Sorcerer"
 :::
 
 ## Lizardfolk Clutch Mother {#lizardfolk-clutch-mother}
-
-Since lizardfolk breed so slowly, their eggs are incredibly precious, and most tribes assign their
-most powerful combatants and spellcasters to watch over the nests.
 
 ::: entry-link
 target = "ref/monster/lizardfolk-lizardfolk-clutch-mother"

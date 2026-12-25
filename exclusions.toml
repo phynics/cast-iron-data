@@ -52218,6 +52218,11 @@ path = "descriptive-text/phantom-armor"
 records = 5
 reason = "The corpus leaves out the descriptive sentences in the Ecology paragraph of the phantom armor family and its four creatures; what reveals the spirit stays. Owner decision of 2026-12-25. Refs phynics/cast-iron-data#658."
 
+[[excluded]]
+path = "descriptive-text/monster-codex"
+records = 70
+reason = "The corpus leaves out the background text of the Monster Codex chapters: the essay about each kind of monster, the descriptions of the encounter groups, and the introductions to example creatures and new rules that only describe. Creature descriptions, encounter tables, advice on how to use or play an encounter, and all rules stay. Owner decision of 2026-12-25. Refs phynics/cast-iron-data#658."
+
 [[rejected]]
 path = "json/archetypes_barbarian.json#totem_warrior"
 reason = "converter native exclusion (ref/arc-barbarian/totem-warrior): json/archetypes_barbarian.json#totem_warrior uses compileFrom; recipe expansion is not implemented"

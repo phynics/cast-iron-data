@@ -15,8 +15,6 @@ kind = "none"
 
 ## Goblin Riders {#goblin-riders}
 
-Goblins love riding ferocious mounts into battle.
-
 ::: entry-link
 target = "ref/monster/goblin-goblin-outrider"
 title = "Goblin Outrider"
@@ -45,8 +43,6 @@ title = "Goblin Firestarter"
 
 ## Goblins Warriors {#goblins-warriors}
 
-Goblin warriors are the backbone of every goblin tribe, serving as hunters, raiders, and warlords.
-
 ::: entry-link
 target = "ref/monster/goblin-goblin-commando"
 title = "Goblin Commando"
@@ -58,9 +54,6 @@ title = "Goblin Chief"
 :::
 
 ## Goblin Vulture Pilot {#goblin-vulture-pilot}
-
-A goblin who controls the sky commands the respect of the tribe, due to her ability to drop
-beehives, bombs, and other unpleasant items onto enemies.
 
 ::: entry-link
 target = "ref/monster/goblin-goblin-vulture-pilot"
@@ -74,18 +67,12 @@ title = "Giant Vulture"
 
 ## Goblin Frog-Talker {#goblin-frog-talker}
 
-The terrors of the swamp, frog-talkers frighten even the bravest goblin warriors with their eerie
-powers.
-
 ::: entry-link
 target = "ref/monster/goblin-goblin-frog-talker"
 title = "Goblin Frog-Talker"
 :::
 
 ## Goblin Stickylord {#goblin-stickylord}
-
-Even crazier than normal goblins, goblin stickylords love to glue victims in place before igniting
-them.
 
 ::: entry-link
 target = "ref/monster/goblin-goblin-stickylord"

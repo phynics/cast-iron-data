@@ -13,17 +13,11 @@ provenance = [
 kind = "none"
 +++
 
-Drow are typically encountered in or around their subterranean strongholds, though they occasionally
-send raiding parties to the surface.
-
 ## Temple Protectors {#temple-protectors}
 
 ::: statblock
 CR: 8
 :::
-
-This group might be guarding a temple or they could be encountered while searching for enemies who
-have affronted their demonic patron.
 
 ### Drow House Guards (3) {#drow-house-guards}
 
@@ -58,9 +52,6 @@ have affronted their demonic patron.
 ::: statblock
 CR: 10
 :::
-
-When the drow set out to destroy a foe, they do so with an efficient brutality that makes their own
-vicious infighting look like an exchange of social pleasantries.
 
 ### Drow House Guards (6) {#drow-house-guards-2}
 
@@ -110,9 +101,6 @@ vicious infighting look like an exchange of social pleasantries.
 CR: 12
 :::
 
-This group represents a distinguished poison crafter, her guards, and creatures from which she draws
-ingredients.
-
 ### Drow House Captains (2) {#drow-house-captains}
 
 ::: paragraph statline
@@ -160,9 +148,6 @@ ingredients.
 ::: statblock
 CR: 16
 :::
-
-Nothing in drow society commands as much power nor wields as much influence as the matron of a
-ruling house. This group contains a matron, her cadre of advisors and spies, and bodyguards.
 
 ### Drow Demonic Champion {#drow-demonic-champion}
 

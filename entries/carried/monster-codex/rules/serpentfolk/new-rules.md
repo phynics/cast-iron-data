@@ -13,10 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-The serpentfolk have developed many special abilities and unique magic that allows them to take
-advantage of their unusual anatomy, further their goals of conquest, and avenge themselves on humans
-and other surface dwellers.
-
 ## Serpentfolk Feats {#serpentfolk-feats}
 
 Serpentfolk have access to the following feats.

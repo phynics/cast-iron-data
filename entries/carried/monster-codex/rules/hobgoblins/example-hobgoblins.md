@@ -15,9 +15,6 @@ kind = "none"
 
 ## Hobgoblin Overseers {#hobgoblin-overseers}
 
-Trusted with a small amount of authority, each sergeant or battlefield zealot commands and keeps
-tabs on fewer than a dozen warriors.
-
 ::: entry-link
 target = "ref/monster/hobgoblin-hobgoblin-battlefield-zealot"
 title = "Hobgoblin Battlefield Zealot"
@@ -29,9 +26,6 @@ title = "Hobgoblin Sergeant"
 :::
 
 ## Hobgoblin Leaders {#hobgoblin-leaders}
-
-Veteran soldiers become leaders of hobgoblin warbands. Some inspire their troops, but most lead by
-the lash.
 
 ::: entry-link
 target = "ref/monster/hobgoblin-hobgoblin-lieutenant"
@@ -45,9 +39,6 @@ title = "Hobgoblin Forerunner"
 
 ## Hobgoblin Bombardier {#hobgoblin-bombardier}
 
-Hobgoblins who have high intelligence or find themselves drawn to destruction, flames, and
-experimentation often take on the role of bombardiers in the military.
-
 ::: entry-link
 target = "ref/monster/hobgoblin-hobgoblin-bombardier"
 title = "Hobgoblin Bombardier"
@@ -55,22 +46,12 @@ title = "Hobgoblin Bombardier"
 
 ## Hobgoblin Battle Priest {#hobgoblin-battle-priest}
 
-Serving as spiritual leaders and sources of inspiration to the corps of a hobgoblin army, battle
-priests factor prominently in the hobgoblin arts of war. They tend to devote less effort toward
-healing and curing their allies' ailments than they do to imparting powerful effects to soldiers in
-preparation for battle.
-
 ::: entry-link
 target = "ref/monster/hobgoblin-hobgoblin-battle-priest"
 title = "Hobgoblin Battle Priest"
 :::
 
 ## Hobgoblin Paragon {#hobgoblin-paragon}
-
-Though hobgoblins are innately drawn to combat and conflict, not all find a place as faceless
-members among the ranks of a military unit. Some seek to perfect their own bodies to become a
-one-person squadron, the pinnacle of martial mastery, and a temple to perfected technique and
-dedicated skill. These hobgoblins are austere, cruel, and completely confident in their ability.
 
 ::: entry-link
 target = "ref/monster/hobgoblin-hobgoblin-paragon"

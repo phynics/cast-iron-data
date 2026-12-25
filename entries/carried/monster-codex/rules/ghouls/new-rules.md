@@ -17,9 +17,6 @@ The following section details a sorcerer bloodline and new feats and spells favo
 
 ## Ghoul Sorcerer Bloodline {#ghoul-sorcerer-bloodline}
 
-Sorcerers whose ancestors were afflicted by ghoul fever but somehow survived often end up with this
-bloodline.
-
 ### Ghoul {#ghoul}
 
 Your connection to the hungering undead shapes your magic.

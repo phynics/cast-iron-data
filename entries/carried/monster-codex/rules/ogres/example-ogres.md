@@ -44,8 +44,6 @@ title = "Ogre Boss"
 
 ## Ogre Devourers {#ogre-devourers}
 
-Ogres who specialize in catching delicious humanoid morsels are popular among the clans.
-
 ::: entry-link
 target = "ref/monster/ogre-ogre-mancatcher"
 title = "Ogre Mancatcher"
@@ -58,9 +56,6 @@ title = "Ogre Glutton"
 
 ## Ogre Hunter {#ogre-hunter}
 
-Ogre hunters love to track, stalk, terrorize, and torture their prey for as long as their prey can
-endure it.
-
 ::: entry-link
 target = "ref/monster/ogre-ogre-hunter"
 title = "Ogre Hunter"
@@ -72,9 +67,6 @@ title = "Wolf Companion"
 :::
 
 ## Ogre Destroyer {#ogre-destroyer}
-
-Ogre destroyers are chosen by the powers of chaos and evil to walk the world on a dark quest to
-break, maim, eat, torture, and kill everything beautiful, peaceful, or pure.
 
 ::: entry-link
 target = "ref/monster/ogre-ogre-destroyer"

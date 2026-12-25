@@ -13,17 +13,11 @@ provenance = [
 kind = "none"
 +++
 
-Ratfolk travel far and wide in search of new discoveries and economic opportunities. As a result,
-adventurers might encounter them in a wide variety of circumstances and group compositions.
-
 ## Ratfolk Advance Scouts {#ratfolk-advance-scouts}
 
 ::: statblock
 CR: 6
 :::
-
-Traveling groups of ratfolk often send a small team of scouts several miles ahead to survey the lay
-of the land and check for dangerous creatures before risking the entire caravan.
 
 ### Ratfolk Caravan Guards (3) {#ratfolk-caravan-guards}
 
@@ -49,10 +43,6 @@ title = "Riding Rats"
 ::: statblock
 CR: 9
 :::
-
-Ratfolk tend to form large caravans when traveling from one trading hub to another. A typical
-caravan consists of a dozen ratfolk tradesmen driving wagons drawn by riding rats, led and guarded
-by experienced explorers.
 
 ### Ratfolk (12) {#ratfolk}
 
@@ -115,9 +105,6 @@ by experienced explorers.
 ::: statblock
 CR: 10
 :::
-
-When a warren becomes too crowded, several dozen ratfolk band together to found a new one. A sage
-usually leads this band, bringing with him any useful texts and knowledge.
 
 ### Ratfolk (18) {#ratfolk-2}
 

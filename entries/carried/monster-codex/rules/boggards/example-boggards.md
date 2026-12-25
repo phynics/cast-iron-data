@@ -15,8 +15,6 @@ kind = "none"
 
 ## Boggard Fighters {#boggard-fighters}
 
-Boggard fighters make up the majority of war parties.
-
 ::: entry-link
 target = "ref/monster/boggard-boggard-brute"
 title = "Boggard Brute"
@@ -84,9 +82,6 @@ title = "Boggard Stalker"
 :::
 
 ## Boggard Priest-King {#boggard-priest-king}
-
-The leaders of boggard tribes rarely involve themselves personally in combat, but once they wade in,
-they are terrifyingly effective.
 
 ::: entry-link
 target = "ref/monster/boggard-boggard-priest-king"

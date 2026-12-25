@@ -13,8 +13,7 @@ provenance = [
 kind = "none"
 +++
 
-Kobolds rarely march out with large bands of warriors, preferring small bands with diverse talents
-and many tricks up their sleeves. The following are some examples of kobold encounters.
+The following are some examples of kobold encounters.
 
 ## Miners {#miners}
 
@@ -22,10 +21,8 @@ and many tricks up their sleeves. The following are some examples of kobold enco
 CR: 2
 :::
 
-When a group of kobolds digs its way into a dwarven cavern or a gnomish village or a human dungeon,
-the group typically consists of miners and a sniper. Should the group encounter resistance, the
-miners hold off the attackers while the sniper gives what support it can before retreating to warn
-the tribe.
+Should the group encounter resistance, the miners hold off the attackers while the sniper gives what
+support it can before retreating to warn the tribe.
 
 ### Kobold Sniper {#kobold-sniper}
 
@@ -61,9 +58,8 @@ the tribe.
 CR: 5
 :::
 
-When kobolds discover a new tunnel (or dig into a castle dungeon), they send in a scouting party to
-test its stability. A pair of bombers set bombs, while a spellcaster or cultist compels the
-lower-ranked kobolds to set them off.
+A pair of bombers set bombs, while a spellcaster or cultist compels the lower-ranked kobolds to set
+them off.
 
 ### Kobold Bombers (2) {#kobold-bombers}
 
@@ -112,10 +108,6 @@ lower-ranked kobolds to set them off.
 ::: statblock
 CR: 11
 :::
-
-Kobolds prefer to let their slaves and traps do the fighting. If enemies do break through into the
-heart of a tribe's lair, even the chief fights to defend the eggs and protect the next generation of
-kobolds, and other kobolds find themselves fighting more fiercely in his presence.
 
 ### Kobold Battle Master {#kobold-battle-master}
 

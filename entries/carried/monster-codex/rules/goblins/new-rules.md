@@ -13,14 +13,7 @@ provenance = [
 kind = "none"
 +++
 
-Most goblin innovations and advancements stem from their adaptability to new environments,
-willingness to experiment on themselves by trying to consume anything that might possibly be edible,
-and tolerance for disgusting living conditions.
-
 ## Goblin Variants {#goblin-variants}
-
-Goblins evolve quickly—within a few generations—in response to environmental pressures such as
-complete darkness or an abundance of food, creating variant specimens of the race.
 
 ### Oversized Goblins {#oversized-goblins}
 
