@@ -63,5 +63,3 @@ have hands.
 If the form you assume has any of the following abilities, you gain the listed ability: climb 60
 feet, fly 60 feet (good maneuverability), swim 60 feet, [darkvision](ref/rule/darkvision) 60 feet,
 [low-light vision](ref/rule/low-light-vision), and scent.
-
-This spell is only availaable to Nagaji and characters who have the naga bloodline.

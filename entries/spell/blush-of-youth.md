@@ -15,7 +15,7 @@ kind = "none"
 +++
 
 **School** necromancy \[evil\]; **Level** 7\
-**Casting Time** 7hours\
+**Casting Time** 7 hours\
 **Components** V, S, M (a fist-sized onyx worth at least 5,000 gp, one creature of younger than
 adult age of the same race as the primary caster per level of the primary caster), SC (see text)\
 **Skill Checks** Knowledge (arcana) DC 33, 4 successes; Disguise DC 33, 2 successes; Heal DC 33, 1

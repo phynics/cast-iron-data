@@ -26,6 +26,7 @@ casting_time = "1 standard action"
 components = "V, S"
 range = "personal"
 effects = [
+  { label = "Target", value = "you" },
   { label = "Area", value = "5-ft.-radius burst/2 levels (maximum 25-ft.-radius burst) centered on you" },
 ]
 duration = "1 round"
@@ -44,6 +45,7 @@ Range: personal
 Duration: 1 round
 Saving throw: Reflex negates
 Spell resistance: no
+Target: you
 Area: 5-ft.-radius burst/2 levels (maximum 25-ft.-radius burst) centered on you
 Descriptors: air
 :::

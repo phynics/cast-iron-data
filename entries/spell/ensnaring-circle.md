@@ -21,7 +21,7 @@ SC (up to 8)\
 **Skill Checks** Knowledge (planes) DC 30, 2 successes; Knowledge (religion) DC 30, 1 success;
 Linguistics DC 30, 1 success\
 **Range** 10 ft.\
-**Effect** a 20-foot-raidus magic circle\
+**Effect** a 20-foot-radius magic circle\
 **Duration** 1 day/character level of the primary caster\
 **Saving Throw** Will negates (harmless); **SR** no, see text\
 **Backlash** The primary caster takes 2d6 points of damage.\

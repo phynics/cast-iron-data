@@ -27,14 +27,14 @@ levels = [
   { class = "Wizard", level = 2 },
 ]
 casting_time = "1 standard action"
-components = "V, S"
-range = "60 ft."
+components = "V, S, M (a wine-stained pearl)"
+range = "touch"
 effects = [
-  { label = "Area", value = "cone-shaped emanation" },
+  { label = "Target", value = "creature touched" },
 ]
-duration = "concentration, up to 1 min./level (D)"
-saving_throw = "none"
-spell_resistance = "no"
+duration = "3 rounds + 1 round/level (D)"
+saving_throw = "Will negates (harmless)"
+spell_resistance = "yes (harmless)"
 +++
 
 ::: statblock
@@ -42,12 +42,12 @@ title = "Spell statistics"
 School: divination
 Level: 2: Alchemist, Arcanist, Bard, Investigator, Skald, Sorcerer, Summoner, Unchained Summoner, Witch, Wizard
 Casting time: 1 standard action
-Components: V, S
-Range: 60 ft.
-Duration: concentration, up to 1 min./level (D)
-Saving throw: none
-Spell resistance: no
-Area: cone-shaped emanation
+Components: V, S, M (a wine-stained pearl)
+Range: touch
+Duration: 3 rounds + 1 round/level (D)
+Saving throw: Will negates (harmless)
+Spell resistance: yes (harmless)
+Target: creature touched
 :::
 
 ### Identifier's Eye

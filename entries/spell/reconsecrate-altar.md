@@ -20,7 +20,7 @@ kind = "none"
 300 gp), SC (up to 4)\
 **Skill Checks** Knowledge (planes) DC 27, 2 successes; Knowledge (religion) DC 27, 3 successes\
 **Range** touch\
-**Target** broken alter\
+**Target** broken altar\
 **Duration** instantaneous\
 **Saving Throw** none; **SR** no\
 **Backlash** The primary caster is exhausted.\

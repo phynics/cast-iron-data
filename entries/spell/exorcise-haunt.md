@@ -23,7 +23,7 @@ DC 31, 1 success\
 **Range** touch\
 **Target** one persistent vaporous haunt\
 **Duration** 1 minute/character level of the primary caster\
-**Saving Throw** Will negates; **SR** yess\
+**Saving Throw** Will negates; **SR** yes\
 **Backlash** The primary caster becomes helpless for the ritual's duration and the target haunt's
 hit points are fully healed to its total maximum. If the target haunt has been neutralized, it
 immediately reactivates.\

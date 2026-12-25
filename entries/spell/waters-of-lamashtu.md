@@ -61,9 +61,6 @@ Effect: up to 1 flask of the waters of Lamashtu per 2 levels
 Subschool: creation
 :::
 
-**Sources:** Book of the Damned pg 186, Pathfinder \#5: Sins of the Saviors pg 71, Gods and Magic pg
-25, Inner Sea World Guide pg 297, Pathfinder Comics \#5 pg 28
-
 This spell generates what appears to be clear, pure water, but it is in fact a foul secretion known
 as the waters of Lamashtu. The liquid functions in all the same ways as unholy water (see
 [curse water](ref/spell/curse-water)). In addition, any creature that is anointed with or drinks
