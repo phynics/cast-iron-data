@@ -16,12 +16,12 @@ category = "Wondrous Items"
 price = "8,500 gp"
 weight = "-"
 slot = "wrists"
-aura = "faint abjurationa and transmutation"
+aura = "faint abjuration and transmutation"
 caster_level = "5th"
 +++
 
 ::: statblock
-Aura: faint abjurationa and transmutation
+Aura: faint abjuration and transmutation
 CL: 5th
 Slot: wrists
 Price: 8,500 gp

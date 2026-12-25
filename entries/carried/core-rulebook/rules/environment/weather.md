@@ -39,8 +39,8 @@ body = [
   [
     { text = "71–80" },
     { text = "Abnormal weather" },
-    { text = "Heat wave (01–30) orcold snap (31–100)" },
-    { text = "Heat wave (01–50) orcold snap (51–100)" },
+    { text = "Heat wave (01–30) or cold snap (31–100)" },
+    { text = "Heat wave (01–50) or cold snap (51–100)" },
     { text = "Hot, windy" },
   ],
   [

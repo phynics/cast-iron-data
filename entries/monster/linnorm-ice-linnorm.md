@@ -100,7 +100,7 @@ the ice (this takes 1d4 rounds) or dealing at least 20 points of fire damage to 
 Left unattended, the ice crumbles away in 2d4 rounds on its own. Creatures with the fire subtype
 cannot be frozen in place by this breath weapon. Flying creatures that don't have supernatural
 flight fall if frozen, and swimming creatures that are frozen rise toward the surface of the water
-at a speed of 60 feetper round. The save DC is Constitution-based.
+at a speed of 60 feet per round. The save DC is Constitution-based.
 
 **Death Curse (Su)** When a creature slays an ice linnorm, the slayer is affected by the curse of
 frost.

@@ -28,7 +28,7 @@ predates the Age of Enthronement. A common theory holds that it was originally a
 methodology, and that both the Varisians who commonly practice it today and the Lirgeni who followed
 a similar system were working from the same ancient source material.
 
-While beliefin the Cosmic Caravan is extremely popular, it's far from universal. The Dragon Empires
+While belief in the Cosmic Caravan is extremely popular, it's far from universal. The Dragon Empires
 zodiac, for instance, features 12 signs, and the sign which is important and influential in a given
 year, month, day, or even hour is determined not by the position of the stars, but by a complex
 cycle closely tied to the phases of the moon. Each sign in the Dragon Empires zodiac is drawn from

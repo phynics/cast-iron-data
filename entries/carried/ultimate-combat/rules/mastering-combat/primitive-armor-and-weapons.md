@@ -398,7 +398,7 @@ body = [
     { text = "—" },
     { text = "10 lbs." },
     { text = "P or S" },
-    { text = "brace, fragile,reach" },
+    { text = "brace, fragile, reach" },
   ],
   [
     { text = "Exotic Weapons", header = true },

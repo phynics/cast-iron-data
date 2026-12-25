@@ -15,7 +15,7 @@ price = "15 gp"
 weight = "10 lbs."
 attributes = [
   { label = "Weapon: Weapon Class", value = "Two-Handed Melee Weapons" },
-  { label = "Weapon: Special", value = "brace, fragile,reach" },
+  { label = "Weapon: Special", value = "brace, fragile, reach" },
   { label = "Weapon: Dmg (S)", value = "1d6" },
   { label = "Weapon: Proficiency", value = "Martial Weapons" },
   { label = "Weapon: Critical", value = "×3" },
@@ -30,7 +30,7 @@ attributes = [
 Price: 15 gp
 Weight: 10 lbs.
 Weapon\: Weapon Class: Two-Handed Melee Weapons
-Weapon\: Special: brace, fragile,reach
+Weapon\: Special: brace, fragile, reach
 Weapon\: Dmg (S): 1d6
 Weapon\: Proficiency: Martial Weapons
 Weapon\: Critical: ×3

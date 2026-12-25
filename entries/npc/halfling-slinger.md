@@ -50,7 +50,7 @@ Special Attacks: weapon training (thrown +2, light blades +1)
 **Before Combat** The fighter drinks his potions of bull's strength and heroism.\
 **During Combat** If fighting elves, the fighter stays back from the fight, wielding his sling staff
 until he's out of elf-bane bullets. Otherwise, he rides into the fray, bashing foes and hurling
-bulletswith his sling staff while using Deadly Aim and Vital Strike.\
+bullets with his sling staff while using Deadly Aim and Vital Strike.\
 **Base Statistics** Without bull's strength and heroism, the fighter's statistics are **Senses**
 Perception +3; **Fort** +9, **Ref** +9, **Will** +7; **Melee** +1 halfling sling staff +14/+9
 (1d4+6/19-20) or short sword +12/+7 (1d4+2/19-20); **Ranged** +1 halfling sling staff +20

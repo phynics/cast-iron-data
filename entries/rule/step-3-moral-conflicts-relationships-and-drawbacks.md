@@ -64,14 +64,14 @@ done, proceed to Conflict Subject table and to the tables and sections subsequen
 
 |d20|Result|CP|
 | --- | --- | --- |
-|1|**Minor Failure:** You failed a friend, family member, or loved one who depended on youto fulfill an important task.|1|
+|1|**Minor Failure:** You failed a friend, family member, or loved one who depended on you to fulfill an important task.|1|
 |2|**Petty Crime:** You committed a minor crime, like vandalism, trespassing, or mischief.|1|
 |3|**Told a Lie:** You deliberately made someone believe something that was not true to further your own goals.|1|
 |4|**Broke a Promise:** You swore an oath or vow that was important to someone else, but you did not keep your promise.|1|
-|5|**Humiliation:** You publicly humiliated or scandalized someone with either true orslanderous information.|2|
-|6|**Negligence:** You caused someone else to suffer by your own inaction, disregard, orexcessive recklessness.|2|
-|7|**Minor Theft:** You stole several small or inexpensive items that belonged tosomeone else.|2|
-|8|**Seducer:** You tempted or manipulated someone to act in accordance with yourwhim, careless of whether it was in theirown best interests.|3|
+|5|**Humiliation:** You publicly humiliated or scandalized someone with either true or slanderous information.|2|
+|6|**Negligence:** You caused someone else to suffer by your own inaction, disregard, or excessive recklessness.|2|
+|7|**Minor Theft:** You stole several small or inexpensive items that belonged to someone else.|2|
+|8|**Seducer:** You tempted or manipulated someone to act in accordance with your whim, careless of whether it was in their own best interests.|3|
 |9|**Cheater:** You broke a rule, law, contract, or agreement for your own gain.|3|
 |10|**Betrayal:** You betrayed someone who trusted you.|4|
 |11|**Malign Associates:** You allied with a destructive creature, organization, or individual.|4|

@@ -45,7 +45,7 @@ Ability Type: Supernatural
 At 2nd level, a grenadier can infuse a weapon or piece of ammunition with a single harmful
 alchemical liquid or powder, such as alchemist's fire or sneezing powder, as a move action. This
 action consumes the alchemical item, but transfers its effect to the weapon in question. The
-alchemical item takes full effect on the next creature struck by theweapon, but does not splash,
+alchemical item takes full effect on the next creature struck by the weapon, but does not splash,
 spread, affect additional targets, or benefit from any other effects that specifically affect splash
 weapons. Any extra damage added is not doubled on a critical hit. The alchemical treatment causes no
 harm to the weapon treated, and wears off 1 minute after being applied if no blow is struck.

@@ -101,7 +101,7 @@ Treasure: None
 The save DC is Constitution-based.
 
 **Poison Stream (Ex)** As a standard action usable every 1d4 rounds, an assassin bug can spray
-poison from its mouthin a 15-foot line. Any creature caught in this area must succeed at a DC 14
+poison from its mouth in a 15-foot line. Any creature caught in this area must succeed at a DC 14
 Reflex save or be exposed to the assassin bug's poison. The save DC is Dexterity-based.
 
 ### Description

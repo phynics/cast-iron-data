@@ -42,7 +42,7 @@ creating a suit of chainmail using easily worked steel, your base progress per d
 than 2 gp.
 
 **Flawless Raw Materials:** This material is so flawless that it can be used to create high-quality
-items with ease. When using flawless raw materials to create either masterwork or specialmaterial
+items with ease. When using flawless raw materials to create either masterwork or special material
 items, the crafting difficulty doesn't increase. For example, if you craft a suit of masterwork
 chainmail using flawless steel, the difficulty of the check remains normal (DC 15) rather than
 becoming complex (DC 20).

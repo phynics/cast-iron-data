@@ -92,7 +92,7 @@ Other Gear: masterwork [javelins](ref/eq-weapon/javelin) (2), masterwork [mornin
 
 ### Description
 
-An azure bolt sorcererbelieves she is smarter than she actually is, and spins wild schemes to make
+An azure bolt sorcerer believes she is smarter than she actually is, and spins wild schemes to make
 herself feel important.
 
 ### Sesserand

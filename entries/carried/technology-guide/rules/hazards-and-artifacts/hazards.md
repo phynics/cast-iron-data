@@ -69,7 +69,7 @@ under the following conditions.
 - When an item is first used after a month or more of inactivity.
 - Anytime a single-use consumable is used.
 - When using an item in a way that would drain its last charge.
-- Whenan item requires a d20 roll (such as a skill check or an attack roll) to activate or use, and
+- When an item requires a d20 roll (such as a skill check or an attack roll) to activate or use, and
   that roll results in a natural 1.
 - When a critical hit is confirmed against the wearer of an active defensive item, such as armor or
   a force field.
