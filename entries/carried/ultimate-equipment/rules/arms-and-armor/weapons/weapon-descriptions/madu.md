@@ -25,13 +25,13 @@ price = "40 GP/50 gp"
 weight = "5 lbs./6 lbs."
 attributes = [
   { label = "Shield: Leather: Price", value = "40 gp" },
-  { label = "Shield: Armor/ShieldBonus", value = "+1" },
+  { label = "Shield: Armor/Shield Bonus", value = "+1" },
   { label = "Shield: Arcane Spell Failure Chance", value = "5%" },
   { label = "Shield: Armor Type", value = "Shields" },
   { label = "Shield: Armor Check Penalty", value = "–2" },
   { label = "Shield: Speed (20 ft.)", value = "—" },
   { label = "Shield: Speed (30 ft.)", value = "—" },
-  { label = "Shield: MaxDex Bonus", value = "—" },
+  { label = "Shield: Max Dex Bonus", value = "—" },
   { label = "Shield: Steel: Price", value = "50 gp" },
   { label = "Weapon: Special", value = "Performance" },
   { label = "Weapon: Price", value = "40 gp/50 gp" },
@@ -51,13 +51,13 @@ title = "Shield statistics"
 Type: shield
 Weight: 5 lbs./6 lbs.
 Leather\: Price: 40 gp
-Armor/ShieldBonus: +1
+Armor/Shield Bonus: +1
 Arcane Spell Failure Chance: 5%
 Armor Type: Shields
 Armor Check Penalty: –2
 Speed (20 ft.): —
 Speed (30 ft.): —
-MaxDex Bonus: —
+Max Dex Bonus: —
 Steel\: Price: 50 gp
 :::
 
