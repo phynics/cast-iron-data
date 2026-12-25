@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "disciples-doctrine"
-page = "13"
+page = "19"
 
 [fields]
 kind = "spell"
