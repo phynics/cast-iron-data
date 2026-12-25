@@ -56,4 +56,4 @@ and gains the confused condition for the duration of the fear effect.
 
 > _This spell is associated with [Gorum](ref/faith/gorum)._
 
-> _Priests of [Gorum](ref/faith/gorum) have access to the following spell._
+> _Priests of [Gorum](ref/faith/gorum) have access to this spell._

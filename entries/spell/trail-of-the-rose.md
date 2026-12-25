@@ -60,5 +60,5 @@ out of mazes or labyrinthine cave complexes without leaving behind an obvious tr
 
 > _This spell is associated with [Shelyn](ref/faith/shelyn)._
 
-> _The following spells are available to other faiths, but are most common among the followers of
-> the gods noted next to their names._
+> _This spell is available to other faiths, but is most common among the followers of
+> [Shelyn](ref/faith/shelyn)._

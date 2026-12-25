@@ -55,5 +55,4 @@ except as noted above. The effect is barely visible and does not obscure vision.
 resembles that of an extreme hangover. This is a poison effect. Cayden Cailean's church uses this
 spell to disperse angry crowds, such as when celebrations get out of hand.
 
-> _[Cayden Cailean](ref/faith/cayden-cailean)'s followers also have an additional spell only
-> available to those of the faith._
+> _This spell is only available to followers of [Cayden Cailean](ref/faith/cayden-cailean)._

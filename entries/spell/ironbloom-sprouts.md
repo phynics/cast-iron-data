@@ -55,4 +55,4 @@ nourishment ability of a goodberry and not the healing properties.
 
 > _This spell is associated with [Torag](ref/faith/torag)._
 
-> _Priests of [Torag](ref/faith/torag) have access to the following spells._
+> _Priests of [Torag](ref/faith/torag) have access to this spell._
