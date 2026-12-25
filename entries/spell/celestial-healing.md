@@ -7,6 +7,9 @@ source_ids = ["arcane-anthology"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "celestial_healing", path = "json/spells2.json" },
 ]
+access = [
+  { who = "ref/rule/aff-i-school", strength = "common" },
+]
 [[sources]]
 publication = "arcane-anthology"
 page = "13"

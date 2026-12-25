@@ -7,6 +7,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "grand_duchy_familiarity", path = "json/feat07.json" },
 ]
+access = [
+  { name = "Alkenstar", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "17"

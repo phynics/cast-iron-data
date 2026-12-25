@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "eagle_knight_dress_uniform", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/rule/aff-vangard", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "76"

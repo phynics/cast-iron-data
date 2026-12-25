@@ -6,6 +6,9 @@ source_ids = ["humans-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "burning_arc", path = "json/spells2.json" },
 ]
+access = [
+  { name = "Keleshite", strength = "common" },
+]
 [[sources]]
 publication = "humans-of-golarion"
 page = "28"

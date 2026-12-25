@@ -7,6 +7,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "murderous_crow", path = "json/spells7.json" },
 ]
+access = [
+  { who = "ref/race/orc", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "221"

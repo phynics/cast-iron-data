@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/bite-the-hand" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-society-field-guide"
 page = "57"

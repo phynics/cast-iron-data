@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/slayer" },
 ]
+access = [
+  { who = "ref/faith/cixyron", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-wastes"
 page = "27"

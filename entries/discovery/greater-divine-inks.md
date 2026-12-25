@@ -6,6 +6,9 @@ source_ids = ["heroes-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "greater_divine_inks", path = "json/class_ability_discoveries.json" },
 ]
+access = [
+  { name = "Tian Xia", strength = "typical" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "25"

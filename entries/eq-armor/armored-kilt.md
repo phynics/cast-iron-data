@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory", "pathfinder-campaign-setting"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "armored_kilt", path = "json/equipment_armor.json" },
 ]
+access = [
+  { name = "Qadira", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory"
 page = "18"

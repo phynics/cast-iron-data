@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/modify-memory" },
 ]
+access = [
+  { who = "ref/faith/norgorber", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "234"

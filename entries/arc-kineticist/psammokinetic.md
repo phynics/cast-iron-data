@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/kineticist" },
 ]
+access = [
+  { name = "Pahmet", strength = "common" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "6"

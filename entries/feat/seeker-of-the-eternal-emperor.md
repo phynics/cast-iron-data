@@ -11,6 +11,9 @@ relations = [
   { kind = "prerequisite", target = "ref/feat/enlarge-spell", label = "or" },
   { kind = "prerequisite", target = "ref/feat/extend-spell", label = "or" },
 ]
+access = [
+  { name = "Oracular Council of Po Li", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-high-court"
 page = "18"

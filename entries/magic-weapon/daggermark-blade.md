@@ -6,6 +6,9 @@ source_ids = ["advanced-class-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "daggermark_blade", path = "json/magic_weapon.json" },
 ]
+access = [
+  { name = "Daggermark Assassins' Guild", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-class-origins"
 page = "28"

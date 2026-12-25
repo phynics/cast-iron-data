@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "unwelcome_halo", path = "json/spells11.json" },
 ]
+access = [
+  { who = "ref/faith/sarenrae", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "244"

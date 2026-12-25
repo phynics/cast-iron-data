@@ -7,6 +7,9 @@ source_ids = ["ultimate-wilderness", "heroes-of-the-wild", "adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tribal_hunter", path = "json/feat16.json" },
 ]
+access = [
+  { who = "ref/rule/aff-beast-riders", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "119"

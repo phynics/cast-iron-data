@@ -6,6 +6,9 @@ source_ids = ["belkzen-hold-of-the-orc-hordes"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rockwasp_bomb", path = "json/equipment_siege_engines.json" },
 ]
+access = [
+  { name = "Belkzen", strength = "common" },
+]
 [[sources]]
 publication = "belkzen-hold-of-the-orc-hordes"
 page = "39"

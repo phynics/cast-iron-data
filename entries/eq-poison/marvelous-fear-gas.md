@@ -6,6 +6,9 @@ source_ids = ["inner-sea-intrigue"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "marvelous_fear_gas", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { name = "Guild of Wonders", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "51"

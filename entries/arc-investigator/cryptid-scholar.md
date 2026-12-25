@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/investigator" },
 ]
+access = [
+  { name = "University of Lepidstadt", strength = "common" },
+]
 [[sources]]
 publication = "magic-tactics-toolbox"
 page = "18"

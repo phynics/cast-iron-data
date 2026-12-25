@@ -6,6 +6,10 @@ source_ids = ["ultimate-wilderness", "heroes-of-the-wild"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "jackalroot_essence", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { who = "ref/faith/lamashtu", strength = "common" },
+  { who = "ref/monster/gnoll", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "144"

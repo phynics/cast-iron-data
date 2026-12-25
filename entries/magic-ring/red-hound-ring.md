@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "red_hound_ring", path = "json/magic_ring.json" },
 ]
+access = [
+  { who = "ref/faith/cayden-cailean", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "259"

@@ -7,6 +7,9 @@ source_ids = ["people-of-the-sands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "undermine", path = "json/feat16.json" },
 ]
+access = [
+  { name = "Garundi", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-sands"
 page = "9"

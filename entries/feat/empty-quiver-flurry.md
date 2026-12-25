@@ -7,6 +7,10 @@ source_ids = ["weapon-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "empty_quiver_flurry", path = "json/feat05.json" },
 ]
+access = [
+  { who = "ref/race/elf", strength = "common" },
+  { name = "Mendevian crusaders", strength = "common" },
+]
 [[sources]]
 publication = "weapon-masters-handbook"
 page = "14"

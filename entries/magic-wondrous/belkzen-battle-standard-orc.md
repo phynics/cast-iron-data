@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "belkzen_battle_standard_orc", path = "json/magic_wondrous_slotless01.json" },
 ]
+access = [
+  { who = "ref/race/orc", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "229"

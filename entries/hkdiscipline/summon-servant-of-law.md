@@ -6,6 +6,9 @@ source_ids = ["path-of-the-hellknight"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "summon_servant_of_law", path = "json/class_ability_hellknight_disciplines.json" },
 ]
+access = [
+  { who = "ref/rule/aff-lawknights", strength = "typical" },
+]
 [[sources]]
 publication = "path-of-the-hellknight"
 page = "59"

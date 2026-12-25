@@ -7,6 +7,9 @@ source_ids = ["distant-shores"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "special_delivery", path = "json/feat14.json" },
 ]
+access = [
+  { name = "Iridian Fold", strength = "common" },
+]
 [[sources]]
 publication = "distant-shores"
 page = "63"

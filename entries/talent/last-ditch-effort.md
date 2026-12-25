@@ -6,6 +6,9 @@ source_ids = ["people-of-the-sands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "last_ditch_effort", path = "json/class_ability_rogue_talents.json" },
 ]
+access = [
+  { name = "Osirion", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-sands"
 page = "19"

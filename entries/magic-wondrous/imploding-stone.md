@@ -6,6 +6,9 @@ source_ids = ["kobolds-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "imploding_stone", path = "json/magic_wondrous_slotless03.json" },
 ]
+access = [
+  { who = "ref/race/kobold", strength = "common" },
+]
 [[sources]]
 publication = "kobolds-of-golarion"
 page = "30"

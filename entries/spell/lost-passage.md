@@ -7,6 +7,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lost_passage", path = "json/spells6.json" },
 ]
+access = [
+  { who = "ref/race/samsaran", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "220"

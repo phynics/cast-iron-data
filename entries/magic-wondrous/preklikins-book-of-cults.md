@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "preklikins_book_of_cults", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { name = "Old Cults", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "268"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/sorcerer" },
 ]
+access = [
+  { name = "Worshipers of Razmir", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-magic"
 page = "38"

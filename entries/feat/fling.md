@@ -7,6 +7,9 @@ source_ids = ["inner-sea-monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fling", path = "json/feat07.json" },
 ]
+access = [
+  { who = "ref/race/strix", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-monster-codex"
 page = "53"

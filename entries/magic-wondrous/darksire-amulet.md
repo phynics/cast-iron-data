@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "darksire_amulet", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { who = "ref/race/tiefling", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "173"

@@ -7,6 +7,9 @@ source_ids = ["dragon-empires-primer"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sleeper_hold", path = "json/feat14.json" },
 ]
+access = [
+  { name = "Tian Xia", strength = "common" },
+]
 [[sources]]
 publication = "dragon-empires-primer"
 page = "25"

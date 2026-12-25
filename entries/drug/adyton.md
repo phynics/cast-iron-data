@@ -7,6 +7,9 @@ tags = ["addiction"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "adyton", path = "json/drugs.json" },
 ]
+access = [
+  { who = "ref/faith/mahathallah", strength = "typical" },
+]
 [[sources]]
 publication = "book-of-the-damned"
 page = "183"

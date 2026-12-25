@@ -6,6 +6,9 @@ source_ids = ["faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "drowscourge", path = "json/magic_enhancements.json" },
 ]
+access = [
+  { who = "ref/rule/aff-lights", strength = "common" },
+]
 [[sources]]
 publication = "faction-guide"
 page = "59"

@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "starfaring_robes", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { who = "ref/faith/desna", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "270"

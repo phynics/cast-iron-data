@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/paladin" },
 ]
+access = [
+  { name = "Worldwound", strength = "common" },
+]
 [[sources]]
 publication = "occult-origins"
 page = "20"

@@ -6,6 +6,9 @@ source_ids = ["halflings-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "halfling_spongestones", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { who = "ref/race/halfling", strength = "typical" },
+]
 [[sources]]
 publication = "halflings-of-golarion"
 page = "23"

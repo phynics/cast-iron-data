@@ -6,6 +6,9 @@ source_ids = ["people-of-the-sands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sandstone_solution", path = "json/class_ability_discoveries.json" },
 ]
+access = [
+  { name = "Thuvia", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-sands"
 page = "23"

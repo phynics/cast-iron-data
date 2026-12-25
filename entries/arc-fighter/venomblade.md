@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/fighter" },
 ]
+access = [
+  { who = "ref/race/nagaji", strength = "typical" },
+]
 [[sources]]
 publication = "potions-and-poisons"
 page = "5"

@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hallowed_chain_greater_varisian", path = "json/magic_armor.json" },
 ]
+access = [
+  { name = "Varisian", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "225"

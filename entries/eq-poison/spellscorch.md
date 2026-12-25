@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spellscorch", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { who = "ref/race/duergar", strength = "common" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "187"

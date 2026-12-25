@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/protection-from-energy" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "common" },
+]
 [[sources]]
 publication = "seekers-of-secrets"
 page = "17"

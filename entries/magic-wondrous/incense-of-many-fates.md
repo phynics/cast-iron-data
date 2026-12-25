@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "incense_of_many_fates", path = "json/magic_wondrous_slotless03.json" },
 ]
+access = [
+  { who = "ref/race/samsaran", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "199"

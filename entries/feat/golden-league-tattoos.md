@@ -7,6 +7,9 @@ source_ids = ["spymasters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "golden_league_tattoos", path = "json/feat07.json" },
 ]
+access = [
+  { name = "Golden League", strength = "typical" },
+]
 [[sources]]
 publication = "spymasters-handbook"
 page = "21"

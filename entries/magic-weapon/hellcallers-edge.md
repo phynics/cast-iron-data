@@ -6,6 +6,9 @@ source_ids = ["cheliax-empire-of-devils"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hellcallers_edge", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/rule/aff-lawknights", strength = "common" },
+]
 [[sources]]
 publication = "cheliax-empire-of-devils"
 page = "21"

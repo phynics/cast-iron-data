@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "scabbard_of_pain", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { who = "ref/faith/zon-kuthon", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "269"

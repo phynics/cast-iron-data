@@ -6,6 +6,9 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spirit_offerings", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { name = "Tian Xia", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "23"

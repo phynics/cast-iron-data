@@ -6,6 +6,9 @@ source_ids = ["blood-of-the-elements"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "planar_alchemical_catalyst", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { name = "Plane of Earth", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-elements"
 page = "21"

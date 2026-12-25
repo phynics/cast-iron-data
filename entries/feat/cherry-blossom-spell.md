@@ -7,6 +7,9 @@ source_ids = ["wilderness-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cherry_blossom_spell", path = "json/feat03.json" },
 ]
+access = [
+  { who = "ref/race/gathlain", strength = "typical" },
+]
 [[sources]]
 publication = "wilderness-origins"
 page = "10"

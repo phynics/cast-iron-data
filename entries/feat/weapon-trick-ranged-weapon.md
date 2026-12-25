@@ -6,6 +6,10 @@ source_ids = ["martial-arts-handbook", "weapon-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "weapon_trick_ranged_weapon", path = "json/feat17.json" },
 ]
+access = [
+  { name = "Chernasardo Rangers", strength = "common" },
+  { name = "House Narikopolus", strength = "common" },
+]
 [[sources]]
 publication = "martial-arts-handbook"
 page = "12"

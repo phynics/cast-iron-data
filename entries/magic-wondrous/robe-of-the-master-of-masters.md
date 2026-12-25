@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "robe_of_the_master_of_masters", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { who = "ref/faith/irori", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "268"

@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory-2", "seekers-of-secrets"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "beast_scent", path = "json/equipment_misc.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory-2"
 page = "24"

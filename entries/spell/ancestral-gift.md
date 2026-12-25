@@ -7,6 +7,9 @@ source_ids = ["dwarves-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ancestral_gift", path = "json/spells.json" },
 ]
+access = [
+  { who = "ref/race/dwarf", strength = "typical" },
+]
 [[sources]]
 publication = "dwarves-of-golarion"
 page = "24"

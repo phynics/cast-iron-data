@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "diabolical_masquerade_mask", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/faith/asmodeus", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "263"

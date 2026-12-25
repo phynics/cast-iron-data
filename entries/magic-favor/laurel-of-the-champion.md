@@ -6,6 +6,9 @@ source_ids = ["heroes-of-the-high-court"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "laurel_of_the_champion", path = "json/magic_favor.json" },
 ]
+access = [
+  { who = "ref/race/halfling", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-high-court"
 page = "13"

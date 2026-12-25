@@ -7,6 +7,10 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "isolate", path = "json/spells6.json" },
 ]
+access = [
+  { who = "ref/monster/bugbear", strength = "common" },
+  { name = "Wikkawaks", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "21"

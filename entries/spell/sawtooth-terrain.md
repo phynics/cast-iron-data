@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sawtooth_terrain", path = "json/spells8.json" },
 ]
+access = [
+  { who = "ref/rule/aff-assassins", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "161"

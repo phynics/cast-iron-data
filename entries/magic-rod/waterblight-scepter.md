@@ -6,6 +6,9 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "waterblight_scepter", path = "json/magic_rod.json" },
 ]
+access = [
+  { name = "Cassomir", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "9"

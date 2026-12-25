@@ -7,6 +7,9 @@ source_ids = ["paths-of-prestige"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sleepless_detective", path = "json/prestige_classes3.json" },
 ]
+access = [
+  { name = "Sleepless Agency", strength = "typical" },
+]
 [[sources]]
 publication = "paths-of-prestige"
 page = "52"

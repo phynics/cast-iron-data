@@ -6,6 +6,9 @@ source_ids = ["varisia-birthplace-of-legends", "pathfinder-10-a-history-of-ashes
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "totem_spear", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { name = "Sklar-Quah", strength = "common" },
+]
 [[sources]]
 publication = "varisia-birthplace-of-legends"
 page = "14"

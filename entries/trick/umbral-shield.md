@@ -6,6 +6,9 @@ source_ids = ["occult-realms"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "umbral_shield", path = "json/class_ability_tricks.json" },
 ]
+access = [
+  { name = "Nidal", strength = "common" },
+]
 [[sources]]
 publication = "occult-realms"
 page = "16"

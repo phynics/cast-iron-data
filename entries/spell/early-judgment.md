@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "faiths-of-balance"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "early_judgment", path = "json/spells13.json" },
 ]
+access = [
+  { who = "ref/faith/pharasma", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "233"
@@ -57,6 +60,8 @@ for it when it dies by showing it a mental image of its destined plane in the Gr
 target is good-aligned, it is fascinated for 1d4 rounds on a failed save. If the target is
 neutral-aligned, it is confused for 1d4 rounds on a failed save. If the target is evil-aligned, it
 is shaken for 1d4 rounds on a failed save.
+
+> _This spell is associated with [Pharasma](ref/faith/pharasma)._
 
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This

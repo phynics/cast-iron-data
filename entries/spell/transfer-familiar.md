@@ -7,6 +7,9 @@ source_ids = ["familiar-folio"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "transfer_familiar", path = "json/spells10.json" },
 ]
+access = [
+  { who = "ref/faith/nethys", strength = "common" },
+]
 [[sources]]
 publication = "familiar-folio"
 page = "23"

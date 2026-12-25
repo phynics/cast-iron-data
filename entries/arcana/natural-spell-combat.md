@@ -6,6 +6,10 @@ source_ids = ["blood-of-the-moon"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "natural_spell_combat", path = "json/class_ability_magus_arcana.json" },
 ]
+access = [
+  { name = "Weresharks", strength = "typical" },
+  { name = "Wereshark-kin", strength = "typical" },
+]
 [[sources]]
 publication = "blood-of-the-moon"
 page = "21"

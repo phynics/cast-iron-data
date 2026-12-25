@@ -6,6 +6,9 @@ source_ids = ["humans-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "snow_shape", path = "json/spells9.json" },
 ]
+access = [
+  { name = "Ulfen", strength = "common" },
+]
 [[sources]]
 publication = "humans-of-golarion"
 page = "29"

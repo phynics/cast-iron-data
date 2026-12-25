@@ -7,6 +7,9 @@ source_ids = ["occult-mysteries", "osirion-land-of-the-pharaohs"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spectral_saluqi", path = "json/spells9.json" },
 ]
+access = [
+  { name = "Osirion", strength = "common" },
+]
 [[sources]]
 publication = "occult-mysteries"
 page = "58"

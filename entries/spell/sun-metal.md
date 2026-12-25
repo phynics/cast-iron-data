@@ -7,6 +7,9 @@ source_ids = ["ultimate-combat", "faiths-of-purity"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sun_metal", path = "json/spells16.json" },
 ]
+access = [
+  { who = "ref/faith/sarenrae", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-combat"
 page = "245"

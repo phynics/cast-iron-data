@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/summon-natures-ally-6" },
 ]
+access = [
+  { name = "Kellid", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "223"

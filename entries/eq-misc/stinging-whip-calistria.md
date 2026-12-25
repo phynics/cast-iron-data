@@ -6,6 +6,9 @@ source_ids = ["faiths-of-balance"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stinging_whip_calistria", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { who = "ref/faith/calistria", strength = "common" },
+]
 [[sources]]
 publication = "faiths-of-balance"
 page = "25"

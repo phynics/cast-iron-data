@@ -6,6 +6,9 @@ source_ids = ["inner-sea-temples"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dance_of_the_dawnflower_dervish", path = "json/occult_rituals.json" },
 ]
+access = [
+  { who = "ref/faith/sarenrae", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-temples"
 page = "53"

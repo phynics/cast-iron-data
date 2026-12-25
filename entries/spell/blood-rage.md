@@ -7,6 +7,9 @@ source_ids = ["orcs-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blood_rage", path = "json/spells2.json" },
 ]
+access = [
+  { who = "ref/race/orc", strength = "typical" },
+]
 [[sources]]
 publication = "orcs-of-golarion"
 page = "28"

@@ -7,6 +7,9 @@ source_ids = ["armor-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "vanguard_ward", path = "json/feat17.json" },
 ]
+access = [
+  { who = "ref/rule/aff-vangard", strength = "common" },
+]
 [[sources]]
 publication = "armor-masters-handbook"
 page = "13"

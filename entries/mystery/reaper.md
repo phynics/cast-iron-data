@@ -6,6 +6,9 @@ source_ids = ["pathfinder-139-the-dead-road"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "reaper", path = "json/class_ability_mysteries.json" },
 ]
+access = [
+  { name = "Those who deal with the Boneyard", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-139-the-dead-road"
 page = "66"

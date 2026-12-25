@@ -6,6 +6,9 @@ source_ids = ["people-of-the-wastes"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bore_brush", path = "json/equipment_misc.json" },
 ]
+access = [
+  { name = "Mana Wastes", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-wastes"
 page = "14"

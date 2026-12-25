@@ -6,6 +6,10 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "coat_of_shells_gillmen_merfolk", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/race/gillman", strength = "typical" },
+  { who = "ref/race/merfolk", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "224"

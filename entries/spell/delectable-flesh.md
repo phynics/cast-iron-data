@@ -7,6 +7,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "delectable_flesh", path = "json/spells3.json" },
 ]
+access = [
+  { who = "ref/race/ghoran", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "19"

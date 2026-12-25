@@ -7,6 +7,9 @@ source_ids = ["goblins-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fire_sneeze", path = "json/spells4.json" },
 ]
+access = [
+  { who = "ref/race/goblin", strength = "common" },
+]
 [[sources]]
 publication = "goblins-of-golarion"
 page = "28"

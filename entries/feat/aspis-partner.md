@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "agents-of-evil"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aspis_partner", path = "json/feat01.json" },
 ]
+access = [
+  { who = "ref/rule/aff-profiteers", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "35"

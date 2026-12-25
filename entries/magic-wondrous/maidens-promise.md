@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "maidens_promise", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scarred-ladies", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "87"

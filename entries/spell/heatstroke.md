@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/ray-of-exhaustion" },
 ]
+access = [
+  { name = "Sargava", strength = "common" },
+]
 [[sources]]
 publication = "sargava-the-lost-colony"
 page = "28"

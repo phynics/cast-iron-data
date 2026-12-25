@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/druid" },
 ]
+access = [
+  { who = "ref/faith/lamashtu", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-5-sins-of-the-saviors"
 page = "71"

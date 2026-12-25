@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods", "pathfinder-55-the-wormwood-mutiny"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "besmaras_tricorne", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/faith/besmara", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "261"

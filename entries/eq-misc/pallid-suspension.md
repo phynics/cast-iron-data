@@ -6,6 +6,9 @@ source_ids = ["villain-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pallid_suspension", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { who = "ref/faith/urgathoa", strength = "common" },
+]
 [[sources]]
 publication = "villain-codex"
 page = "69"

@@ -6,6 +6,9 @@ source_ids = ["inner-sea-intrigue"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "vessel_between", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { name = "Daggermark Poisoners' Guild", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "51"

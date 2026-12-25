@@ -6,6 +6,9 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "crackling_tassel", path = "json/magic_wondrous_slotless02.json" },
 ]
+access = [
+  { who = "ref/faith/hei-feng", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "10"

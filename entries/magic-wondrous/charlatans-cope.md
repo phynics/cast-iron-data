@@ -6,6 +6,9 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "charlatans_cope", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { name = "Worshipers of Razmir", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "28"

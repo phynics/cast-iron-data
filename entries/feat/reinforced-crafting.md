@@ -7,6 +7,10 @@ source_ids = ["people-of-the-wastes"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "reinforced_crafting", path = "json/feat13.json" },
 ]
+access = [
+  { who = "ref/faith/angradd", strength = "common" },
+  { who = "ref/faith/brigh", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-wastes"
 page = "27"

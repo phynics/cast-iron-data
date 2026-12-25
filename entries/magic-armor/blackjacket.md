@@ -6,6 +6,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blackjacket", path = "json/magic_armor.json" },
 ]
+access = [
+  { name = "Druma", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "50"

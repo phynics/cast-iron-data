@@ -7,6 +7,9 @@ source_ids = ["pathfinder-68-the-shackled-hut"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "martyrs_last_blessing", path = "json/spells6.json" },
 ]
+access = [
+  { who = "ref/faith/milani", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-68-the-shackled-hut"
 page = "69"

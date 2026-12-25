@@ -7,6 +7,9 @@ source_ids = ["pathfinder-89-palace-of-fallen-stars"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "curse_of_unexpected_death", path = "json/spells3.json" },
 ]
+access = [
+  { who = "ref/faith/zyphus", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-89-palace-of-fallen-stars"
 page = "74"

@@ -7,6 +7,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shadow_shroud", path = "json/feat14.json" },
 ]
+access = [
+  { who = "ref/race/drow", strength = "typical" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "32"

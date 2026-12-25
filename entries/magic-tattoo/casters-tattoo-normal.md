@@ -6,6 +6,9 @@ source_ids = ["inner-sea-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "casters_tattoo_normal", path = "json/magic_tattoo.json" },
 ]
+access = [
+  { name = "Varisian", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-magic"
 page = "16"

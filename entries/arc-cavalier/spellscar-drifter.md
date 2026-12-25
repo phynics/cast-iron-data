@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/cavalier" },
 ]
+access = [
+  { name = "Spellscar Desert", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "45"

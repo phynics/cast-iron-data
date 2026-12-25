@@ -6,6 +6,9 @@ source_ids = ["guide-to-the-river-kingdoms"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shamweed", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { name = "Daggermark", strength = "common" },
+]
 [[sources]]
 publication = "guide-to-the-river-kingdoms"
 page = "14"

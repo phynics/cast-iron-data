@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/alchemist" },
 ]
+access = [
+  { name = "Nidal", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-shadows"
 page = "18"

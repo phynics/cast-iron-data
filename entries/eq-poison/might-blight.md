@@ -6,6 +6,9 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "might_blight", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { who = "ref/race/ratfolk", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "11"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/stinking-cloud" },
 ]
+access = [
+  { who = "ref/faith/cayden-cailean", strength = "required" },
+]
 [[sources]]
 publication = "pathfinder-14-children-of-the-void"
 page = "61"
@@ -55,7 +58,4 @@ except as noted above. The effect is barely visible and does not obscure vision.
 resembles that of an extreme hangover. This is a poison effect. Cayden Cailean's church uses this
 spell to disperse angry crowds, such as when celebrations get out of hand.
 
-Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
-always treat the spell as common, and need not research it in order to prepare or learn it. This
-spell is available to members of other faiths, though some temples or religious organizations may
-proscribe the use of specific spells.
+> _This spell is only available to followers of [Cayden Cailean](ref/faith/cayden-cailean)._

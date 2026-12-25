@@ -7,6 +7,10 @@ source_ids = ["rival-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "summon_accuser", path = "json/spells16.json" },
 ]
+access = [
+  { name = "Cheliax", strength = "common" },
+  { name = "Queen's Hands", strength = "common" },
+]
 [[sources]]
 publication = "rival-guide"
 page = "59"

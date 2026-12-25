@@ -6,6 +6,9 @@ source_ids = ["people-of-the-sands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "order_of_the_first_law", path = "json/class_ability_orders.json" },
 ]
+access = [
+  { name = "Rahadoum", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-sands"
 page = "21"

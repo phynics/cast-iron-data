@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/swashbuckler" },
 ]
+access = [
+  { name = "Tian Xia", strength = "common" },
+  { name = "Shackles", strength = "common" },
+]
 [[sources]]
 publication = "martial-arts-handbook"
 page = "11"

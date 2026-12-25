@@ -6,6 +6,9 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lantern_of_the_four_elements_greater", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { name = "Concordance of Elements", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "29"

@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "deadeye_leather", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/faith/erastil", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "251"

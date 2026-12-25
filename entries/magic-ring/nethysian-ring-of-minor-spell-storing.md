@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "nethysian_ring_of_minor_spell_storing", path = "json/magic_ring.json" },
 ]
+access = [
+  { who = "ref/faith/nethys", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "259"

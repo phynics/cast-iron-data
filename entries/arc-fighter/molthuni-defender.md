@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/fighter" },
 ]
+access = [
+  { name = "Molthune", strength = "common" },
+]
 [[sources]]
 publication = "armor-masters-handbook"
 page = "6"

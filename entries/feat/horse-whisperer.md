@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "horse_whisperer", path = "json/feat08.json" },
 ]
+access = [
+  { who = "ref/rule/aff-deserts", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "15"

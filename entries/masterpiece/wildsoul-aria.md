@@ -6,6 +6,9 @@ source_ids = ["heroes-from-the-fringe"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wildsoul_aria", path = "json/class_ability_bardic_masterpieces.json" },
 ]
+access = [
+  { name = "Snowcaster elves", strength = "common" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 

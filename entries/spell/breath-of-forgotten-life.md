@@ -6,6 +6,10 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "breath_of_forgotten_life", path = "json/occult_rituals.json" },
 ]
+access = [
+  { name = "Adherents of Sangpotshi", strength = "common" },
+  { name = "Adherents of Tamashigo", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "31"

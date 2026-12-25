@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "elixir_of_forceful_exhalation", path = "json/magic_wondrous_slotless02.json" },
 ]
+access = [
+  { who = "ref/race/sylph", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "160"

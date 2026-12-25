@@ -6,6 +6,9 @@ source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "travelers_hookah", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { name = "Katapesh", strength = "common" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "18"

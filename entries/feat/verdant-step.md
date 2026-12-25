@@ -7,6 +7,9 @@ source_ids = ["wilderness-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "verdant_step", path = "json/feat17.json" },
 ]
+access = [
+  { who = "ref/race/vine-leshy", strength = "common" },
+]
 [[sources]]
 publication = "wilderness-origins"
 page = "15"

@@ -6,6 +6,9 @@ source_ids = ["pathfinder-42-sanctum-of-the-serpent-god"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "snakescale_armor", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/monster/serpentfolk", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-42-sanctum-of-the-serpent-god"
 page = "39"

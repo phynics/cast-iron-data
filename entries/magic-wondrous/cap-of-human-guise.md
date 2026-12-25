@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cap_of_human_guise", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/race/ratfolk", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "240"

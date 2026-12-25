@@ -6,6 +6,9 @@ source_ids = ["faiths-of-balance"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "razored_ropes", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { who = "ref/faith/gorum", strength = "common" },
+]
 [[sources]]
 publication = "faiths-of-balance"
 page = "27"

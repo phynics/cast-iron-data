@@ -6,6 +6,9 @@ source_ids = ["inner-sea-world-guide", "adventurers-armory", "gallery-of-evil", 
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "leaf_armor", path = "json/equipment_armor.json" },
 ]
+access = [
+  { name = "Druidic elves", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "291"

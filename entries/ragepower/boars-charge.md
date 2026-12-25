@@ -6,6 +6,9 @@ source_ids = ["blood-of-the-moon"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "boars_charge", path = "json/class_ability_rage_powers.json" },
 ]
+access = [
+  { name = "Wereboar-kin", strength = "typical" },
+]
 [[sources]]
 publication = "blood-of-the-moon"
 page = "13"

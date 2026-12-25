@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stench_spray_amulet", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { who = "ref/monster/troglodyte", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "213"

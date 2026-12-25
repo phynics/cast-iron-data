@@ -6,6 +6,10 @@ source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "smell_of_fear", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { who = "ref/race/orc", strength = "common" },
+  { who = "ref/race/half-orc", strength = "common" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "7"

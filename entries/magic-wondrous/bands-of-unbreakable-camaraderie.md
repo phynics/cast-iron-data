@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bands_of_unbreakable_camaraderie", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "147"

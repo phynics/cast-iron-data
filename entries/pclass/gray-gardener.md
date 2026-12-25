@@ -7,6 +7,9 @@ source_ids = ["paths-of-prestige"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gray_gardener", path = "json/prestige_classes2.json" },
 ]
+access = [
+  { name = "Gray Gardeners", strength = "typical" },
+]
 [[sources]]
 publication = "paths-of-prestige"
 page = "24"

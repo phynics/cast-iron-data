@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "crown_of_swords", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/race/human", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "242"

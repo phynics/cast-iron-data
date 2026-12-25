@@ -6,6 +6,9 @@ source_ids = ["people-of-the-sands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sun_cream", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { name = "Northern Garund", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-sands"
 page = "28"

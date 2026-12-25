@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fanged_crown_massacre", path = "json/feat06.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scarred-ladies", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "84"

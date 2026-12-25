@@ -6,6 +6,9 @@ source_ids = ["faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ki_crystal", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { who = "ref/rule/f-clans", strength = "common" },
+]
 [[sources]]
 publication = "faction-guide"
 page = "59"

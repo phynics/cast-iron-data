@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/nondetection" },
 ]
+access = [
+  { who = "ref/faith/mephistopheles", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-102-breaking-the-bones-of-hell"
 page = "75"

@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory", "pathfinder-campaign-setting"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "thistle_arrow", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { name = "Ekujae", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory"
 page = "18"

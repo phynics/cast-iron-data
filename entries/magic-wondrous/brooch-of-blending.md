@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "brooch_of_blending", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { who = "ref/race/half-elf", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "47"

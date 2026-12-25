@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "junkblade_goblin", path = "json/magic_weapon.json" },
 ]
+access = [
+  { who = "ref/race/goblin", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "226"

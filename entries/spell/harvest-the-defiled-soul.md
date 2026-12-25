@@ -6,6 +6,9 @@ source_ids = ["haunted-heroes-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "harvest_the_defiled_soul", path = "json/occult_rituals.json" },
 ]
+access = [
+  { who = "ref/rule/f-gravepath", strength = "common" },
+]
 [[sources]]
 publication = "haunted-heroes-handbook"
 page = "17"

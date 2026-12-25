@@ -6,6 +6,9 @@ source_ids = ["legacy-of-the-first-world"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shapechanger", path = "json/class_ability_bloodrager_bloodlines.json" },
 ]
+access = [
+  { who = "ref/faith/the-lantern-king", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-the-first-world"
 page = "20"

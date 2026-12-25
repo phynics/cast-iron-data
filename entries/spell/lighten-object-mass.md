@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/lighten-object" },
 ]
+access = [
+  { who = "ref/faith/gorum", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "236"

@@ -7,6 +7,9 @@ source_ids = ["haunted-heroes-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rahadoumi_exorcist", path = "json/feat13.json" },
 ]
+access = [
+  { name = "Pure Legion", strength = "common" },
+]
 [[sources]]
 publication = "haunted-heroes-handbook"
 page = "7"

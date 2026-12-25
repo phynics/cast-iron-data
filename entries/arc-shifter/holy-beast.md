@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/shifter" },
 ]
+access = [
+  { name = "Vudra", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "12"

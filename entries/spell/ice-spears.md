@@ -7,6 +7,9 @@ source_ids = ["pathfinder-67-the-snows-of-summer", "inner-sea-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ice_spears", path = "json/spells5.json" },
 ]
+access = [
+  { name = "Irrisen", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-67-the-snows-of-summer"
 page = "72"

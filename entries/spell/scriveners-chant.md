@@ -7,6 +7,9 @@ source_ids = ["seekers-of-secrets"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "scriveners_chant", path = "json/spells15.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "common" },
+]
 [[sources]]
 publication = "seekers-of-secrets"
 page = "17"

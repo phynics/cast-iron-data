@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/cleric" },
 ]
+access = [
+  { who = "ref/rule/aff-lights", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "112"

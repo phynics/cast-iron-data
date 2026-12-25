@@ -6,6 +6,9 @@ source_ids = ["heroes-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "psomeira", path = "json/class_ability_spirits.json" },
 ]
+access = [
+  { name = "Iblydos", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "14"

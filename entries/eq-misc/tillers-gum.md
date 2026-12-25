@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "pathfinder-106-for-queen-and-empire"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tillers_gum", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { who = "ref/rule/aff-antislavery", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "45"

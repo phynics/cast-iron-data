@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "prerequisite", target = "ref/feat/endurance", label = "or" },
 ]
+access = [
+  { who = "ref/rule/aff-scarred-ladies", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "84"

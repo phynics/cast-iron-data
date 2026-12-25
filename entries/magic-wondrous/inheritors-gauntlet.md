@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "inheritors_gauntlet", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/faith/iomedae", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "265"

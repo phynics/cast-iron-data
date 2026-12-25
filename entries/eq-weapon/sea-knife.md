@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sea_knife", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { who = "ref/race/gillman", strength = "common" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "189"

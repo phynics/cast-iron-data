@@ -7,6 +7,9 @@ source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "poison_focus", path = "json/feat12.json" },
 ]
+access = [
+  { name = "Daggermark Poisoners' Guild", strength = "typical" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "8"

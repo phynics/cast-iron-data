@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "defending_bone", path = "json/spells3.json" },
 ]
+access = [
+  { who = "ref/faith/pharasma", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "232"

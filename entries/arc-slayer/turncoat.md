@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/slayer" },
 ]
+access = [
+  { name = "Sekamina", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-darklands"
 page = "17"

@@ -6,6 +6,9 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "foresight_quill", path = "json/magic_wondrous_slotless03.json" },
 ]
+access = [
+  { name = "Harbingers of Fate", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "29"

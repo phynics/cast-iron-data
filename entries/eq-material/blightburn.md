@@ -6,6 +6,9 @@ source_ids = ["heroes-of-the-darklands", "kobolds-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blightburn", path = "json/equipment_special_materials.json" },
 ]
+access = [
+  { who = "ref/race/kobold", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-darklands"
 page = "24"

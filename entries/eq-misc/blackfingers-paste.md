@@ -6,6 +6,9 @@ source_ids = ["rival-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blackfingers_paste", path = "json/equipment_misc.json" },
 ]
+access = [
+  { who = "ref/faith/norgorber", strength = "common" },
+]
 [[sources]]
 publication = "rival-guide"
 page = "53"

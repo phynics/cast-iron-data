@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/samurai" },
 ]
+access = [
+  { name = "Minkai", strength = "common" },
+]
 [[sources]]
 publication = "armor-masters-handbook"
 page = "7"

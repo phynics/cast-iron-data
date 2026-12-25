@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "pathfinder-41-the-thousand-fangs-below"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fractions_of_heal_and_harm", path = "json/spells13.json" },
 ]
+access = [
+  { who = "ref/faith/nethys", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "234"

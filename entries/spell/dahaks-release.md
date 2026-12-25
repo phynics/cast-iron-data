@@ -7,6 +7,10 @@ source_ids = ["legacy-of-dragons"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dahaks_release", path = "json/spells3.json" },
 ]
+access = [
+  { name = "Dragons", strength = "common" },
+  { name = "Dragon worshipers", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-dragons"
 page = "28"

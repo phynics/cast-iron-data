@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "faiths-of-corruption"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shared_sacrifice", path = "json/spells9.json" },
 ]
+access = [
+  { who = "ref/faith/asmodeus", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "240"

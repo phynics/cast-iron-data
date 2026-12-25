@@ -6,6 +6,9 @@ source_ids = ["curse-of-the-crimson-throne", "pathfinder-10-a-history-of-ashes"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shoanti_war_paint_white", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { name = "Shoanti", strength = "common" },
+]
 [[sources]]
 publication = "curse-of-the-crimson-throne"
 page = "436"

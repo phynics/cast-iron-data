@@ -6,6 +6,9 @@ source_ids = ["pathfinder-124-city-in-the-deep"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wavecutters_figurine", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { name = "Mordant Spire elves", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-124-city-in-the-deep"
 page = "81"

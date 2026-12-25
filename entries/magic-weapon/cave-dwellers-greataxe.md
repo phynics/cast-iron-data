@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cave_dwellers_greataxe", path = "json/magic_weapon.json" },
 ]
+access = [
+  { who = "ref/monster/troglodyte", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "213"

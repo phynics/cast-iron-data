@@ -7,6 +7,9 @@ source_ids = ["heroes-from-the-fringe"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "redcaps_touch", path = "json/spells8.json" },
 ]
+access = [
+  { who = "ref/race/gnome", strength = "common" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "18"

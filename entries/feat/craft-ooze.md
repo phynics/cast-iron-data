@@ -7,6 +7,9 @@ source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "craft_ooze", path = "json/feat03.json" },
 ]
+access = [
+  { name = "Nex", strength = "common" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "22"

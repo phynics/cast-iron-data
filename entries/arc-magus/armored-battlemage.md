@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/magus" },
 ]
+access = [
+  { name = "Nex", strength = "common" },
+]
 [[sources]]
 publication = "armor-masters-handbook"
 page = "4"

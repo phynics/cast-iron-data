@@ -11,6 +11,12 @@ relations = [
   { kind = "prerequisite", target = "ref/feat/great-fortitude", label = "or" },
   { kind = "prerequisite", target = "ref/feat/iron-will", label = "or" },
 ]
+access = [
+  { name = "Irrisen", strength = "common" },
+  { name = "Nidal", strength = "common" },
+  { name = "Shenmen", strength = "common" },
+  { name = "Ustalav", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-coven"
 page = "20"

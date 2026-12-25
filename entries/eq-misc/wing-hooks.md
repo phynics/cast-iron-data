@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wing_hooks", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { who = "ref/race/gathlain", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "13"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/monk" },
 ]
+access = [
+  { name = "Sisterhood of the Golden Erinyes", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "38"

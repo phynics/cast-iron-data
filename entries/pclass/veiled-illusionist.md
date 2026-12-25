@@ -7,6 +7,9 @@ source_ids = ["paths-of-prestige"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "veiled_illusionist", path = "json/prestige_classes4.json" },
 ]
+access = [
+  { who = "ref/faith/sivanah", strength = "typical" },
+]
 [[sources]]
 publication = "paths-of-prestige"
 page = "60"

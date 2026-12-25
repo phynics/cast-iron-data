@@ -6,6 +6,9 @@ source_ids = ["gnomes-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "flailpole", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/race/gnome", strength = "common" },
+]
 [[sources]]
 publication = "gnomes-of-golarion"
 page = "22"

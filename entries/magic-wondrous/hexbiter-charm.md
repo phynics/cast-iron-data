@@ -6,6 +6,10 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hexbiter_charm", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { name = "Ulfen", strength = "common" },
+  { name = "Varki", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "13"

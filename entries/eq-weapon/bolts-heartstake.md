@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bolts_heartstake", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { who = "ref/race/dhampir", strength = "common" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "99"

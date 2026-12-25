@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tengu_drinking_jug", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { who = "ref/race/tengu", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "167"

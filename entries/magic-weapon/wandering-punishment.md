@@ -6,6 +6,9 @@ source_ids = ["martial-arts-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wandering_punishment", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { name = "Chu Ye", strength = "typical" },
+]
 [[sources]]
 publication = "martial-arts-handbook"
 page = "31"

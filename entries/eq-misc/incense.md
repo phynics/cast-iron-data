@@ -6,6 +6,9 @@ source_ids = ["occult-adventures", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "incense", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { who = "ref/race/aasimar", strength = "common" },
+]
 [[sources]]
 publication = "occult-adventures"
 page = "249"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/spiritualist" },
 ]
+access = [
+  { name = "Iblydos", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "17"

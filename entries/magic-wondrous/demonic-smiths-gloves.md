@@ -6,6 +6,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "demonic_smiths_gloves", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/race/drow", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "58"

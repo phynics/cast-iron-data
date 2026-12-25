@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pickle_extractor", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { who = "ref/race/goblin", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory"
 page = "19"

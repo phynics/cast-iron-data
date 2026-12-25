@@ -6,6 +6,9 @@ source_ids = ["sargava-the-lost-colony"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "jungle_boots", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { name = "Sargava", strength = "common" },
+]
 [[sources]]
 publication = "sargava-the-lost-colony"
 page = "29"

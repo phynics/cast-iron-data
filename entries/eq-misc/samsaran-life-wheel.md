@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "samsaran_life_wheel", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { who = "ref/race/samsaran", strength = "common" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "199"

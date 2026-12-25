@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "inner-sea-world-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "zoic_fetish", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { who = "ref/rule/aff-beast-riders", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "134"

@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stagger_proof_boots", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/faith/cayden-cailean", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "270"

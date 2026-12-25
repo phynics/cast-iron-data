@@ -7,6 +7,10 @@ source_ids = ["occult-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mind_over_matter", path = "json/spells14.json" },
 ]
+access = [
+  { name = "Nex", strength = "typical" },
+  { name = "Niswan", strength = "typical" },
+]
 [[sources]]
 publication = "occult-origins"
 page = "30"

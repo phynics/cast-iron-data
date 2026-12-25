@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/fighter" },
 ]
+access = [
+  { name = "Students of the Analects of Aroden", strength = "common" },
+]
 [[sources]]
 publication = "arcane-anthology"
 page = "10"

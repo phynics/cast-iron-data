@@ -6,6 +6,9 @@ source_ids = ["pathfinder-81-shifting-sands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "swarmbow", path = "json/magic_weapon.json" },
 ]
+access = [
+  { name = "Thriae", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-81-shifting-sands"
 page = "59"

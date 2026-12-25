@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "silent_blade_vest", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { who = "ref/faith/thamir-gixx", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "269"

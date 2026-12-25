@@ -6,6 +6,10 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "harborwing_cloak", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { name = "Varisian", strength = "common" },
+  { who = "ref/faith/ylimancha", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "22"

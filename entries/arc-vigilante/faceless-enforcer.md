@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/vigilante" },
 ]
+access = [
+  { name = "Order of the Scourge", strength = "common" },
+]
 [[sources]]
 publication = "path-of-the-hellknight"
 page = "50"

@@ -6,6 +6,9 @@ source_ids = ["varisia-birthplace-of-legends", "rise-of-the-runelords-players-gu
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "varisian_idol", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { name = "Varisian", strength = "common" },
+]
 [[sources]]
 publication = "varisia-birthplace-of-legends"
 page = "15"

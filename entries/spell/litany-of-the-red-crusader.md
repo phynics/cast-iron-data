@@ -7,6 +7,9 @@ source_ids = ["pathfinder-140-eulogy-for-roslars-coffer"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "litany_of_the_red_crusader", path = "json/spells6.json" },
 ]
+access = [
+  { who = "ref/faith/arazni", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-140-eulogy-for-roslars-coffer"
 page = "72"

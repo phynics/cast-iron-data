@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "undine_weaponshaft", path = "json/equipment_weapon_enhancements.json" },
 ]
+access = [
+  { who = "ref/race/undine", strength = "common" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "177"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/fighter" },
 ]
+access = [
+  { name = "Vudrani", strength = "common" },
+]
 [[sources]]
 publication = "martial-arts-handbook"
 page = "11"

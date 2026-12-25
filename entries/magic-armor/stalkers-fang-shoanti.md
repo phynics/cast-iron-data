@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stalkers_fang_shoanti", path = "json/magic_armor.json" },
 ]
+access = [
+  { name = "Shoanti", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "225"

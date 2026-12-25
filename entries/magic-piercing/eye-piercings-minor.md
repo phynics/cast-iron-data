@@ -6,6 +6,9 @@ source_ids = ["champions-of-corruption"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "eye_piercings_minor", path = "json/magic_shadow_piercings.json" },
 ]
+access = [
+  { name = "Nidal", strength = "common" },
+]
 [[sources]]
 publication = "champions-of-corruption"
 page = "29"

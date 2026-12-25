@@ -7,6 +7,9 @@ source_ids = ["heroes-of-the-high-court"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "legalistic_reading", path = "json/feat10.json" },
 ]
+access = [
+  { name = "Druma", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-high-court"
 page = "20"

@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dream_candle", path = "json/magic_wondrous_slotless02.json" },
 ]
+access = [
+  { who = "ref/faith/desna", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "263"

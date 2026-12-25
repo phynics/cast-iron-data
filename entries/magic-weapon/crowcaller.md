@@ -6,6 +6,9 @@ source_ids = ["faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "crowcaller", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/rule/f-imperial", strength = "typical" },
+]
 [[sources]]
 publication = "faction-guide"
 page = "58"

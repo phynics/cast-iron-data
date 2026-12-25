@@ -7,6 +7,9 @@ tags = ["addiction"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "keleshite_coffee", path = "json/drugs.json" },
 ]
+access = [
+  { name = "Keleshite", strength = "common" },
+]
 [[sources]]
 publication = "potions-and-poisons"
 page = "27"

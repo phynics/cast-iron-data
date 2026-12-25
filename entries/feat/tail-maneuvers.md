@@ -7,6 +7,9 @@ source_ids = ["legacy-of-dragons"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tail_maneuvers", path = "json/feat15.json" },
 ]
+access = [
+  { who = "ref/race/wyvaran", strength = "typical" },
+]
 [[sources]]
 publication = "legacy-of-dragons"
 page = "19"

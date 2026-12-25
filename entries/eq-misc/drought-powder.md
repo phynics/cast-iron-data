@@ -6,6 +6,9 @@ source_ids = ["heroes-of-the-darklands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "drought_powder", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { name = "Darklands", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-darklands"
 page = "28"

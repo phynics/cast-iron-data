@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "pathfinder-23-the-impossible-eye", "gods-and-ma
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rovagugs_fury", path = "json/spells8.json" },
 ]
+access = [
+  { who = "ref/faith/rovagug", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "239"
@@ -67,6 +70,8 @@ ground, regardless of size. [Improved Trip](ref/feat/improved-trip) does not aff
 any way. Though the earthquake is small and focused on the ground, if the area is particularly
 unstable, the spell might cause items to topple, stones to shake loose from the walls or ceiling,
 and so on at the GM's discretion.
+
+> _This spell is associated with [Rovagug](ref/faith/rovagug)._
 
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This

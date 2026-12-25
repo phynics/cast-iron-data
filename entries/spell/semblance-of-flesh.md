@@ -7,6 +7,9 @@ source_ids = ["pathfinder-86-lords-of-rust"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "semblance_of_flesh", path = "json/spells15.json" },
 ]
+access = [
+  { who = "ref/faith/brigh", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-86-lords-of-rust"
 page = "75"

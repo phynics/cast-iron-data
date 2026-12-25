@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bracelet_of_good_luck_charms_halfling", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { who = "ref/race/halfling", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "229"

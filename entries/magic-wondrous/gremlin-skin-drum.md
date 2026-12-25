@@ -6,6 +6,9 @@ source_ids = ["pathfinder-87-the-choking-tower"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gremlin_skin_drum", path = "json/magic_wondrous_slotless03.json" },
 ]
+access = [
+  { who = "ref/faith/zyphus", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-87-the-choking-tower"
 page = "60"

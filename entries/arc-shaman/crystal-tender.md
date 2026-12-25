@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/shaman" },
 ]
+access = [
+  { name = "Orv", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-darklands"
 page = "22"

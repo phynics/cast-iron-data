@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "deceptive_redundancy", path = "json/spells3.json" },
 ]
+access = [
+  { who = "ref/rule/aff-profiteers", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "37"

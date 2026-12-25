@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "irongrip_gauntlets", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/monster/giant-frost-frost-giant", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "69"

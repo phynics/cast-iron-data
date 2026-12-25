@@ -7,6 +7,9 @@ source_ids = ["dwarves-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stance_of_the_xorn", path = "json/feat15.json" },
 ]
+access = [
+  { who = "ref/race/dwarf", strength = "typical" },
+]
 [[sources]]
 publication = "dwarves-of-golarion"
 page = "21"

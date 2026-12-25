@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "alchemical_blood", path = "json/equipment_misc.json" },
 ]
+access = [
+  { name = "Vampires", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "237"

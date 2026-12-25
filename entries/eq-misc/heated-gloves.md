@@ -6,6 +6,10 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "heated_gloves", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { name = "Ulfen", strength = "common" },
+  { name = "Varki", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "13"

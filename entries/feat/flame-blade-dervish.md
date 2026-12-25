@@ -7,6 +7,9 @@ source_ids = ["paths-of-the-righteous"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "flame_blade_dervish", path = "json/feat07.json" },
 ]
+access = [
+  { who = "ref/faith/sarenrae", strength = "common" },
+]
 [[sources]]
 publication = "paths-of-the-righteous"
 page = "13"

@@ -7,6 +7,9 @@ source_ids = ["dwarves-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tactical_formation", path = "json/spells10.json" },
 ]
+access = [
+  { who = "ref/faith/torag", strength = "typical" },
+]
 [[sources]]
 publication = "dwarves-of-golarion"
 page = "23"

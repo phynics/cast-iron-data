@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "boots_of_escape", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/race/gnome", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "228"

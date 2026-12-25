@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "careful_stab", path = "json/class_ability_rogue_talents.json" },
 ]
+access = [
+  { who = "ref/rule/aff-thieves", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "53"

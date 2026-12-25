@@ -7,6 +7,9 @@ source_ids = ["haunted-heroes-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "studied_expertise", path = "json/feat15.json" },
 ]
+access = [
+  { name = "Esoteric Order of the Palatine Eye", strength = "common" },
+]
 [[sources]]
 publication = "haunted-heroes-handbook"
 page = "6"

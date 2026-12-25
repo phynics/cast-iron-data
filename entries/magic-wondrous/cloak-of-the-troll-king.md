@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cloak_of_the_troll_king", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { who = "ref/monster/troll", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "225"

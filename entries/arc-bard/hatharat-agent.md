@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/bard" },
 ]
+access = [
+  { name = "Hatharat", strength = "typical" },
+]
 [[sources]]
 publication = "qadira-jewel-of-the-east"
 page = "47"

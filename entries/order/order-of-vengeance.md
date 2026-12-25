@@ -6,6 +6,10 @@ source_ids = ["people-of-the-river"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "order_of_vengeance", path = "json/class_ability_orders.json" },
 ]
+access = [
+  { name = "Galt", strength = "common" },
+  { who = "ref/faith/calistria", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-river"
 page = "10"

@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory", "pathfinder-campaign-setting", "conquest-of-
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "thorn_bow", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { name = "Roseblood sprites", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory"
 page = "18"

@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hyena_shawl", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/monster/gnoll", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "93"

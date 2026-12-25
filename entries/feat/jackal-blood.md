@@ -7,6 +7,9 @@ source_ids = ["dark-markets-a-guide-to-katapesh"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "jackal_blood", path = "json/feat09.json" },
 ]
+access = [
+  { name = "Katapesh", strength = "common" },
+]
 [[sources]]
 publication = "dark-markets-a-guide-to-katapesh"
 page = "13"

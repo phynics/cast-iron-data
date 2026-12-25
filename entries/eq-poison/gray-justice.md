@@ -6,6 +6,10 @@ source_ids = ["agents-of-evil"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gray_justice", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { name = "Galt", strength = "common" },
+  { name = "Gray Gardeners", strength = "common" },
+]
 [[sources]]
 publication = "agents-of-evil"
 page = "22"

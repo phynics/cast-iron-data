@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "meridian_belt", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { who = "ref/race/vanara", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "212"

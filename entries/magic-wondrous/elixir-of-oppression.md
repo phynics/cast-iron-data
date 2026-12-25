@@ -6,6 +6,10 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "elixir_of_oppression", path = "json/magic_wondrous_slotless02.json" },
 ]
+access = [
+  { who = "ref/monster/bugbear", strength = "common" },
+  { name = "Wikkawaks", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "21"

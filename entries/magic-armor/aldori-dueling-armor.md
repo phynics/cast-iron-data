@@ -6,6 +6,9 @@ source_ids = ["armor-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aldori_dueling_armor", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/rule/aff-swordmasters", strength = "common" },
+]
 [[sources]]
 publication = "armor-masters-handbook"
 page = "27"

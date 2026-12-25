@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "winter_wolf_runetooth", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { who = "ref/monster/giant-frost-frost-giant", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "69"

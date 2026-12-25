@@ -7,6 +7,9 @@ source_ids = ["heroes-of-the-wild"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "diversion_shot", path = "json/feat04.json" },
 ]
+access = [
+  { name = "Chernasardo Rangers", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-wild"
 page = "19"

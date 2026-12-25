@@ -7,6 +7,12 @@ source_ids = ["blood-of-the-coven"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sin_sharing_critical", path = "json/feat14.json" },
 ]
+access = [
+  { name = "Irrisen", strength = "common" },
+  { name = "Nidal", strength = "common" },
+  { name = "Shenmen", strength = "common" },
+  { name = "Ustalav", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-coven"
 page = "20"

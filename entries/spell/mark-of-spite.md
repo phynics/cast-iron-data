@@ -7,6 +7,9 @@ source_ids = ["heroes-from-the-fringe"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mark_of_spite", path = "json/spells6.json" },
 ]
+access = [
+  { who = "ref/race/half-elf", strength = "typical" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "23"

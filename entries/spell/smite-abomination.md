@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "pathfinder-44-trial-of-the-beast"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "smite_abomination", path = "json/spells9.json" },
 ]
+access = [
+  { who = "ref/faith/pharasma", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "241"

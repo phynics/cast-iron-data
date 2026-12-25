@@ -6,6 +6,9 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "malleable_monument", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { name = "Worshipers of empyreal lords", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "29"

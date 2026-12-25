@@ -6,6 +6,9 @@ source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "homunculus_clay", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { name = "University of Lepidstadt", strength = "common" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "15"

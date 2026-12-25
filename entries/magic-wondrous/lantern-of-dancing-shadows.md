@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lantern_of_dancing_shadows", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { who = "ref/race/fetchling", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "113"

@@ -7,6 +7,9 @@ source_ids = ["pathfinder-91-battle-of-bloodmarch-hills"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "frosty_aura", path = "json/spells13.json" },
 ]
+access = [
+  { name = "Giants", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-91-battle-of-bloodmarch-hills"
 page = "71"

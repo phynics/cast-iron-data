@@ -6,6 +6,11 @@ source_ids = ["people-of-the-north"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "winter", path = "json/class_ability_mysteries.json" },
 ]
+access = [
+  { name = "Irrisen", strength = "common" },
+  { name = "Linnorm Kingdoms", strength = "common" },
+  { name = "Realm of the Mammoth Lords", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-north"
 page = "26"

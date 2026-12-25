@@ -6,6 +6,9 @@ source_ids = ["heroes-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ardril_the_would_be_king", path = "json/class_ability_spirits.json" },
 ]
+access = [
+  { name = "Valenhall", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "4"

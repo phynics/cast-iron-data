@@ -6,6 +6,9 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "anulite_paprika", path = "json/equipment_misc.json" },
 ]
+access = [
+  { name = "Anuli", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "7"

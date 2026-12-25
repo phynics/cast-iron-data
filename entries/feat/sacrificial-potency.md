@@ -7,6 +7,10 @@ source_ids = ["book-of-the-damned"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sacrificial_potency", path = "json/feat13.json" },
 ]
+access = [
+  { name = "Fiends", strength = "common" },
+  { name = "Fiend worshipers", strength = "common" },
+]
 [[sources]]
 publication = "book-of-the-damned"
 page = "179"

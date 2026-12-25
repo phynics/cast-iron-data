@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pelt_of_the_demon_mother", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/faith/lamashtu", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "253"

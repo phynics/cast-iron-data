@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bronze_skinning_knife", path = "json/magic_wondrous_slotless01.json" },
 ]
+access = [
+  { who = "ref/faith/erastil", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "262"

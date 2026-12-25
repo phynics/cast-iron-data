@@ -7,6 +7,11 @@ source_ids = ["armor-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bulette_rampage", path = "json/feat02.json" },
 ]
+access = [
+  { name = "Varisia", strength = "common" },
+  { who = "ref/rule/aff-lawknights", strength = "common" },
+  { name = "Gray Maidens", strength = "common" },
+]
 [[sources]]
 publication = "armor-masters-handbook"
 page = "10"

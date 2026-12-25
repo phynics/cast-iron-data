@@ -6,6 +6,10 @@ source_ids = ["haunted-heroes-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "haunted", path = "json/class_ability_disciplines.json" },
 ]
+access = [
+  { name = "Ustalav", strength = "common" },
+  { name = "Shenmen", strength = "common" },
+]
 [[sources]]
 publication = "haunted-heroes-handbook"
 page = "18-19"

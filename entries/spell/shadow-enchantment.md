@@ -7,6 +7,10 @@ source_ids = ["occult-realms"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shadow_enchantment", path = "json/spells15.json" },
 ]
+access = [
+  { name = "Nidal", strength = "common" },
+  { who = "ref/faith/zon-kuthon", strength = "common" },
+]
 [[sources]]
 publication = "occult-realms"
 page = "17"

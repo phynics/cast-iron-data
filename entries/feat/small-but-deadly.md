@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "prerequisite", target = "ref/feat/weapon-focus", label = "or" },
 ]
+access = [
+  { who = "ref/race/kobold", strength = "common" },
+]
 [[sources]]
 publication = "kobolds-of-golarion"
 page = "25"

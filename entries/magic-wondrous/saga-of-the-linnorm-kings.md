@@ -6,6 +6,9 @@ source_ids = ["people-of-the-north"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "saga_of_the_linnorm_kings", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { name = "Northerners", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-north"
 page = "29"

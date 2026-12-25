@@ -6,6 +6,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "infernal_cord_greater", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { who = "ref/faith/asmodeus", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "60"

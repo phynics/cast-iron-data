@@ -14,7 +14,7 @@ page = "14"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Dex 13, base attack bonus +6 or monk level 6th, Greater Grapple, Improved Grapple, Improved Unarmed Strike, Kudzu Grappler, Kudzu Invasion."
+prerequisites = "Dex 13, base attack bonus +6 or monk level 6th, Greater Grapple, Improved Grapple, Improved Unarmed Strike, Kudzu Grappler, Kudzu Invasion, vine leshy."
 prerequisite_feats = ["ref/feat/greater-grapple", "ref/feat/improved-grapple", "ref/feat/improved-unarmed-strike", "ref/feat/kudzu-grappler", "ref/feat/kudzu-invasion"]
 benefit = "Opponents blinded by your Kudzu Grappler feat increase their miss chance against creatures they attack by 20%. If the opponent has means of ignoring blindness, such as blindsight, they instead treat other creatures as if these creatures had normal concealment (20% miss chance)."
 normal = "All opponents are considered to have total concealment (50% miss chance) against blinded creatures."
@@ -25,7 +25,8 @@ with enhanced senses.\
 **Prerequisites:** Dex 13, base attack bonus +6 or monk level 6th,
 [Greater Grapple](ref/feat/greater-grapple), [Improved Grapple](ref/feat/improved-grapple),
 [Improved Unarmed Strike](ref/feat/improved-unarmed-strike),
-[Kudzu Grappler](ref/feat/kudzu-grappler), [Kudzu Invasion](ref/feat/kudzu-invasion).\
+[Kudzu Grappler](ref/feat/kudzu-grappler), [Kudzu Invasion](ref/feat/kudzu-invasion),
+[vine leshy](ref/race/vine-leshy).\
 **Benefit:** Opponents [blinded](ref/misc/blinded) by your Kudzu Grappler feat increase their miss
 chance against creatures they attack by 20%. If the opponent has means of ignoring blindness, such
 as [blindsight](ref/umr/blindsight), they instead treat other creatures as if these creatures had

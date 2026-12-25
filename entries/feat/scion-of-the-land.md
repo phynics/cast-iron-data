@@ -7,6 +7,9 @@ source_ids = ["ultimate-wilderness", "heroes-of-the-wild"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "scion_of_the_land", path = "json/feat13.json" },
 ]
+access = [
+  { name = "Wildwood Lodge", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "117"

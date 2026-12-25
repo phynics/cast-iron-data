@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/skald" },
 ]
+access = [
+  { who = "ref/race/elf", strength = "required" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "12"

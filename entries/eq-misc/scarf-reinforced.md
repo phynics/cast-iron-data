@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "varisia-birthplace-of-legends", "adventurer
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "scarf_reinforced", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { name = "Varisian", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "89"

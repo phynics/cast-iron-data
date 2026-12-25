@@ -7,6 +7,9 @@ source_ids = ["heroes-of-the-wild"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mystical_reverberation", path = "json/feat11.json" },
 ]
+access = [
+  { name = "Brimstone Haruspex", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-wild"
 page = "18"

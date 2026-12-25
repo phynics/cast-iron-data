@@ -11,6 +11,9 @@ relations = [
   { kind = "prerequisite", target = "ref/feat/precise-shot", label = "or" },
   { kind = "prerequisite", target = "ref/feat/throw-anything", label = "or" },
 ]
+access = [
+  { name = "Garundi", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-sands"
 page = "9"

@@ -10,6 +10,12 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/fighter" },
 ]
+access = [
+  { name = "Taldor", strength = "common" },
+  { name = "Linnorm Kingdoms", strength = "common" },
+  { name = "Molthune", strength = "common" },
+  { name = "Lastwall", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-high-court"
 page = "8"

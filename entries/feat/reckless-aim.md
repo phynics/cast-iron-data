@@ -7,6 +7,9 @@ source_ids = ["blood-of-fiends"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "reckless_aim", path = "json/feat13.json" },
 ]
+access = [
+  { who = "ref/race/tiefling", strength = "typical" },
+]
 [[sources]]
 publication = "blood-of-fiends"
 page = "25"

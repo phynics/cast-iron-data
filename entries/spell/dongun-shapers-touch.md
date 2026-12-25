@@ -7,6 +7,9 @@ source_ids = ["inner-sea-intrigue"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dongun_shapers_touch", path = "json/spells13.json" },
 ]
+access = [
+  { name = "Dongun Hold", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "59"

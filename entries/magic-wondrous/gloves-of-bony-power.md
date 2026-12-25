@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gloves_of_bony_power", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/faith/urgathoa", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "264"

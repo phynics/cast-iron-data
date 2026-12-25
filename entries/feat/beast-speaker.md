@@ -7,6 +7,9 @@ source_ids = ["heroes-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "beast_speaker", path = "json/feat02.json" },
 ]
+access = [
+  { name = "Tekritanin", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "21"

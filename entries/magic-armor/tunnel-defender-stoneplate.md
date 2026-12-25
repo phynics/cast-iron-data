@@ -6,6 +6,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tunnel_defender_stoneplate", path = "json/magic_armor.json" },
 ]
+access = [
+  { name = "Ninth Battalion", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "53"

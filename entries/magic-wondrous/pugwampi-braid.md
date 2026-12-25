@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pugwampi_braid", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { who = "ref/monster/gnoll", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "93"

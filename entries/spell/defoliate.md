@@ -7,6 +7,9 @@ source_ids = ["sargava-the-lost-colony"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "defoliate", path = "json/spells3.json" },
 ]
+access = [
+  { name = "Sargava", strength = "common" },
+]
 [[sources]]
 publication = "sargava-the-lost-colony"
 page = "28"

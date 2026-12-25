@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "pathfinder-society-primer"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "first_aid_gloves", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "147"

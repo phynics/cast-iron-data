@@ -7,6 +7,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aboleths_lung", path = "json/spells.json" },
 ]
+access = [
+  { who = "ref/race/gillman", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "189"

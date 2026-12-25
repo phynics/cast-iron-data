@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/entangle" },
 ]
+access = [
+  { name = "Nature's Scourge", strength = "common" },
+]
 [[sources]]
 publication = "villain-codex"
 page = "140"

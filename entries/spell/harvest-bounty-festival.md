@@ -6,6 +6,9 @@ source_ids = ["distant-shores"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "harvest_bounty_festival", path = "json/occult_rituals.json" },
 ]
+access = [
+  { name = "Segada", strength = "common" },
+]
 [[sources]]
 publication = "distant-shores"
 page = "52"

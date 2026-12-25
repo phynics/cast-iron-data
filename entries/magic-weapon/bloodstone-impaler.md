@@ -6,6 +6,9 @@ source_ids = ["giants-revisited"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bloodstone_impaler", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/monster/giant-taiga-giant", strength = "common" },
+]
 [[sources]]
 publication = "giants-revisited"
 page = "61"

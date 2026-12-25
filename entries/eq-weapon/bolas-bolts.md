@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bolas_bolts", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { who = "ref/race/duergar", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "44"

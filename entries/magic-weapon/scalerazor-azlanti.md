@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "scalerazor_azlanti", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { name = "Azlanti", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "227"

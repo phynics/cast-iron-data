@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory-2"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fear_killer_concoction", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { name = "Ustalav", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory-2"
 page = "27"

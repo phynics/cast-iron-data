@@ -6,6 +6,9 @@ source_ids = ["inner-sea-intrigue"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "masterful_gray_gloves", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/faith/norgorber", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "55"

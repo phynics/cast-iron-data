@@ -7,6 +7,9 @@ source_ids = ["plane-hoppers-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fiendish_wrath", path = "json/spells4.json" },
 ]
+access = [
+  { who = "ref/race/tiefling", strength = "typical" },
+]
 [[sources]]
 publication = "plane-hoppers-handbook"
 page = "13"

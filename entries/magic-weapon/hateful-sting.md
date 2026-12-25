@@ -6,6 +6,9 @@ source_ids = ["inner-sea-temples"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hateful_sting", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/faith/calistria", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-temples"
 page = "62"

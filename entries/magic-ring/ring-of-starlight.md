@@ -7,6 +7,9 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ring_of_starlight", path = "json/magic_ring.json" },
 ]
+access = [
+  { name = "Kyonin", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "12"

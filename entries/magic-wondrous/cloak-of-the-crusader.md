@@ -6,6 +6,9 @@ source_ids = ["pathfinder-103-the-hellfire-compact", "gods-and-magic", "inner-se
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cloak_of_the_crusader", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { who = "ref/faith/iomedae", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-103-the-hellfire-compact"
 page = "73"

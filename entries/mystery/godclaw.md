@@ -6,6 +6,9 @@ source_ids = ["path-of-the-hellknight"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "godclaw", path = "json/class_ability_mysteries.json" },
 ]
+access = [
+  { name = "Order of the Godclaw", strength = "common" },
+]
 [[sources]]
 publication = "path-of-the-hellknight"
 page = "26"

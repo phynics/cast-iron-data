@@ -6,6 +6,9 @@ source_ids = ["people-of-the-north", "ultimate-equipment"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "helm_of_the_mammoth_lord", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { name = "Northerners", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-north"
 page = "29"

@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory-2", "dwarves-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dorn_dergar_dwarven", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/race/dwarf", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory-2"
 page = "8"

@@ -6,6 +6,9 @@ source_ids = ["inner-sea-temples"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "raiment_of_chains", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/faith/zon-kuthon", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-temples"
 page = "12"

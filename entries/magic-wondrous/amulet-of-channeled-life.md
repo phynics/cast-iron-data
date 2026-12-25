@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "amulet_of_channeled_life", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { who = "ref/race/dhampir", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "100"

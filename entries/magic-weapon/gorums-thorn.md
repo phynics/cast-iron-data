@@ -6,6 +6,10 @@ source_ids = ["pathfinder-92-the-hill-giants-pledge"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gorums_thorn", path = "json/magic_weapon.json" },
 ]
+access = [
+  { who = "ref/race/orc", strength = "common" },
+  { who = "ref/faith/gorum", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-92-the-hill-giants-pledge"
 page = "33"

@@ -7,6 +7,9 @@ source_ids = ["andoran-spirit-of-liberty"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "devils_foe", path = "json/feat04.json" },
 ]
+access = [
+  { name = "Andoran", strength = "typical" },
+]
 [[sources]]
 publication = "andoran-spirit-of-liberty"
 page = "13"

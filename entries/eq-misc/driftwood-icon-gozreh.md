@@ -6,6 +6,9 @@ source_ids = ["faiths-of-balance"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "driftwood_icon_gozreh", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { who = "ref/faith/gozreh", strength = "common" },
+]
 [[sources]]
 publication = "faiths-of-balance"
 page = "25"

@@ -7,6 +7,9 @@ source_ids = ["inner-sea-intrigue"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "enchanting_courtesan", path = "json/prestige_classes4.json" },
 ]
+access = [
+  { who = "ref/faith/calistria", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "34"

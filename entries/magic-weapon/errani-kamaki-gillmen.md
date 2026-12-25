@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "errani_kamaki_gillmen", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/race/gillman", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "226"

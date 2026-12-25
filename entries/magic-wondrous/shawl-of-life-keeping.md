@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shawl_of_life_keeping", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { who = "ref/race/undine", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "268"

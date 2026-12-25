@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "prerequisite", target = "ref/feat/improved-feint", label = "or" },
 ]
+access = [
+  { who = "ref/race/kitsune", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-beast"
 page = "13"

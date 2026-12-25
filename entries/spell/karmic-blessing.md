@@ -7,6 +7,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "karmic_blessing", path = "json/spells6.json" },
 ]
+access = [
+  { who = "ref/race/samsaran", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "199"

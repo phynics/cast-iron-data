@@ -7,6 +7,10 @@ source_ids = ["armor-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "swift_sprint", path = "json/feat15.json" },
 ]
+access = [
+  { name = "Casmaron", strength = "common" },
+  { name = "Tian Xia", strength = "common" },
+]
 [[sources]]
 publication = "armor-masters-handbook"
 page = "11"

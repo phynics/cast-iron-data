@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gloves_of_unfolding_wind", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/rule/aff-monasteries", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "107"

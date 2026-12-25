@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/spiritualist" },
 ]
+access = [
+  { name = "Sarkorians", strength = "common" },
+]
 [[sources]]
 publication = "psychic-anthology"
 page = "6"

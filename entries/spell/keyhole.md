@@ -7,6 +7,9 @@ source_ids = ["pathfinder-143-borne-by-the-suns-grace"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "keyhole", path = "json/spells6.json" },
 ]
+access = [
+  { who = "ref/faith/barzahk", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-143-borne-by-the-suns-grace"
 page = "78"

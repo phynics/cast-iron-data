@@ -10,6 +10,13 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/warpriest" },
 ]
+access = [
+  { name = "Dwarves of the Five Kings Mountains", strength = "common" },
+  { name = "Linnorm Kingdoms", strength = "common" },
+  { name = "Realm of the Mammoth Lords", strength = "common" },
+  { name = "Shoanti", strength = "common" },
+  { name = "Mwangi", strength = "common" },
+]
 [[sources]]
 publication = "armor-masters-handbook"
 page = "7"

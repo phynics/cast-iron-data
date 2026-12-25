@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "elven_still_elf", path = "json/magic_wondrous_slotless02.json" },
 ]
+access = [
+  { who = "ref/race/elf", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "231"

@@ -6,6 +6,9 @@ source_ids = ["blood-of-the-sea"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dirge_of_the_torn_sail", path = "json/class_ability_bardic_masterpieces.json" },
 ]
+access = [
+  { who = "ref/race/merfolk", strength = "typical" },
+]
 [[sources]]
 publication = "blood-of-the-sea"
 

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/ninja" },
 ]
+access = [
+  { name = "Worshipers of Razmir", strength = "typical" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "20"

@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cap_of_enervation", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/monster/boggard", strength = "typical" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "9"

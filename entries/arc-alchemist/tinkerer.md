@@ -10,6 +10,11 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/alchemist" },
 ]
+access = [
+  { who = "ref/faith/brigh", strength = "common" },
+  { who = "ref/race/dwarf", strength = "common" },
+  { who = "ref/race/gnome", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "46"

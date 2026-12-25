@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "artifacts-and-legends", "pathfinder-39-the-c
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mantis_blade", path = "json/magic_artifact.json" },
 ]
+access = [
+  { who = "ref/rule/aff-assassins", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "159"

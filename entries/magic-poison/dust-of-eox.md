@@ -6,6 +6,9 @@ source_ids = ["black-markets"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dust_of_eox", path = "json/magic_infused_poisons.json" },
 ]
+access = [
+  { who = "ref/rule/aff-assassins", strength = "common" },
+]
 [[sources]]
 publication = "black-markets"
 page = "13"

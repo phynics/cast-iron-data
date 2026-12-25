@@ -7,6 +7,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sow_thought", path = "json/spells9.json" },
 ]
+access = [
+  { who = "ref/race/changeling", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "185"

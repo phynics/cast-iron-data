@@ -6,6 +6,9 @@ source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "essence_of_independence", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { name = "University of Lepidstadt", strength = "common" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "15"

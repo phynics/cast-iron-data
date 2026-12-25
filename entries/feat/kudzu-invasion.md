@@ -14,7 +14,7 @@ page = "14"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Dex 13, Greater Grapple, Improved Grapple, Improved Unarmed Strike, Kudzu Grappler."
+prerequisites = "Dex 13, Greater Grapple, Improved Grapple, Improved Unarmed Strike, Kudzu Grappler, base attack bonus +6 or monk level 6th, vine leshy."
 prerequisite_feats = ["ref/feat/greater-grapple", "ref/feat/improved-grapple", "ref/feat/improved-unarmed-strike", "ref/feat/kudzu-grappler"]
 benefit = "When you blind a creature using your Kudzu Grappler feat, you can also deal your unarmed strike damage to it."
 +++
@@ -23,6 +23,7 @@ In addition to obscuring creatures' vision, your vines crush their bodies.\
 **Prerequisites:** Dex 13, [Greater Grapple](ref/feat/greater-grapple),
 [Improved Grapple](ref/feat/improved-grapple),
 [Improved Unarmed Strike](ref/feat/improved-unarmed-strike),
-[Kudzu Grappler](ref/feat/kudzu-grappler).\
+[Kudzu Grappler](ref/feat/kudzu-grappler), base attack bonus +6 or monk level 6th,
+[vine leshy](ref/race/vine-leshy).\
 **Benefit:** When you [blind](ref/misc/blinded) a creature using your Kudzu Grappler feat, you can
 also deal your unarmed strike damage to it.

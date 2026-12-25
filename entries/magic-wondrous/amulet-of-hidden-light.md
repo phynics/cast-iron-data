@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "amulet_of_hidden_light", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { who = "ref/race/fetchling", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "112"

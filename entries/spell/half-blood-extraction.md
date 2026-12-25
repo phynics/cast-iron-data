@@ -7,6 +7,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "half_blood_extraction", path = "json/spells5.json" },
 ]
+access = [
+  { who = "ref/race/half-orc", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "59"

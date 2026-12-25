@@ -6,6 +6,9 @@ source_ids = ["spymasters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "breath_of_the_ancestors", path = "json/class_ability_ninja_tricks.json" },
 ]
+access = [
+  { name = "Dragonshadow", strength = "common" },
+]
 [[sources]]
 publication = "spymasters-handbook"
 page = "22"

@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "pathfinder-campaign-setting", "inner-sea-wor
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aldori_dueling_sword", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/rule/aff-swordmasters", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "24"

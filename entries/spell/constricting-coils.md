@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/hold-monster" },
 ]
+access = [
+  { who = "ref/faith/ydersius", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-42-sanctum-of-the-serpent-god"
 page = "71"

@@ -7,6 +7,9 @@ source_ids = ["blood-of-the-beast"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "curse_of_befouled_fortune", path = "json/spells3.json" },
 ]
+access = [
+  { who = "ref/race/catfolk", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-beast"
 page = "7"

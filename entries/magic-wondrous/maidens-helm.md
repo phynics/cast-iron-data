@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "pathfinder-62-curse-of-the-ladys-light"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "maidens_helm", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scarred-ladies", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "87"

@@ -6,6 +6,9 @@ source_ids = ["pathfinder-115-trail-of-the-hunted"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "loping_ointment", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { name = "Ironfang Legion", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-115-trail-of-the-hunted"
 page = "74"

@@ -11,7 +11,9 @@ publication = "core-rulebook"
 page = "198"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "CMB is added to maneuver rolls, such as trip or grapple. CMD is the DC against maneuvers.", written = true }
 +++
 
 During combat, you can attempt to perform a number of maneuvers that can hinder or even cripple your

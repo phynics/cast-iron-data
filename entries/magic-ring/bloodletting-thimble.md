@@ -7,6 +7,9 @@ source_ids = ["monster-codex", "blood-of-the-night"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bloodletting_thimble", path = "json/magic_ring.json" },
 ]
+access = [
+  { name = "Vampires", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "237"

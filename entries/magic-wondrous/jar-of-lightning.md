@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "jar_of_lightning", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { who = "ref/rule/aff-storms", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "185"

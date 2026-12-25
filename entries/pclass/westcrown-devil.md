@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "westcrown_devil", path = "json/prestige_classes4.json" },
 ]
+access = [
+  { who = "ref/rule/aff-thieves", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "48"

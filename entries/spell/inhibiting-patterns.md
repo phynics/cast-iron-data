@@ -7,6 +7,9 @@ source_ids = ["distant-realms"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "inhibiting_patterns", path = "json/spells14.json" },
 ]
+access = [
+  { name = "LightWeavers' Guild", strength = "common" },
+]
 [[sources]]
 publication = "distant-realms"
 page = "42"

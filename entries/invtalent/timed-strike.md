@@ -6,6 +6,11 @@ source_ids = ["advanced-class-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "timed_strike", path = "json/class_ability_investigator_talents.json" },
 ]
+access = [
+  { name = "Cheliax", strength = "common" },
+  { name = "Thuvia", strength = "common" },
+  { name = "Ustalav", strength = "common" },
+]
 [[sources]]
 publication = "advanced-class-origins"
 page = "15"

@@ -6,6 +6,9 @@ source_ids = ["armor-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "armor_of_the_pure_legion", path = "json/magic_armor.json" },
 ]
+access = [
+  { name = "Pure Legion", strength = "typical" },
+]
 [[sources]]
 publication = "armor-masters-handbook"
 page = "27"

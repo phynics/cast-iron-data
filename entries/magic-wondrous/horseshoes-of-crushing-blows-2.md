@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "horseshoes_of_crushing_blows_2", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/race/hobgoblin", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "231"

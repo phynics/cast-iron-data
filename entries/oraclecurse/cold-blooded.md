@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cold_blooded", path = "json/class_ability_curses.json" },
 ]
+access = [
+  { who = "ref/monster/lizardfolk", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "140"

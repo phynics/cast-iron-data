@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "inner-sea-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cyphermage", path = "json/prestige_classes.json" },
 ]
+access = [
+  { who = "ref/rule/aff-i-tradition", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "57"

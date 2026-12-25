@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "faiths-of-corruption"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lose_the_trail", path = "json/spells6.json" },
 ]
+access = [
+  { who = "ref/faith/norgorber", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "236"

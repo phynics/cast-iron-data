@@ -7,6 +7,10 @@ source_ids = ["ultimate-intrigue", "taldor-echoes-of-glory"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "detect_the_faithful", path = "json/spells3.json" },
 ]
+access = [
+  { who = "ref/faith/sarenrae", strength = "common" },
+  { name = "Taldor", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-intrigue"
 page = "212"

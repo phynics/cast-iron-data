@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/message" },
 ]
+access = [
+  { who = "ref/faith/sarenrae", strength = "common" },
+  { name = "Taldor", strength = "common" },
+]
 [[sources]]
 publication = "taldor-echoes-of-glory"
 page = "25"
@@ -55,7 +59,5 @@ As [message](ref/spell/message), except the only information you can transmit is
 worshiper of Sarenrae. Once notified, the target can reply that he understands your sign. The spell
 transmits meaning, not sound, and transcends language barriers.
 
-Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
-always treat the spell as common, and need not research it in order to prepare or learn it. This
-spell is available to members of other faiths, though some temples or religious organizations may
-proscribe the use of specific spells.
+> _The clerics of [Sarenrae](ref/faith/sarenrae) in Taldor created this spell in order to deal with
+> the unique challenges presented by the Taldan Empire._

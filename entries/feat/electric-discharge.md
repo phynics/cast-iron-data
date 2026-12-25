@@ -7,6 +7,9 @@ source_ids = ["heroes-of-the-wild"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "electric_discharge", path = "json/feat05.json" },
 ]
+access = [
+  { who = "ref/rule/aff-storms", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-wild"
 page = "19"

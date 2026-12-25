@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "deivons_parry", path = "json/spells3.json" },
 ]
+access = [
+  { who = "ref/rule/aff-swordmasters", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "27"

@@ -11,7 +11,9 @@ publication = "core-rulebook"
 page = "179"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Touch AC: without armor, shield and natural armor. Flat-footed AC: without Dexterity and dodge.", written = true }
 +++
 
 Your Armor Class (AC) represents how hard it is for opponents to land a solid, damaging blow on you.

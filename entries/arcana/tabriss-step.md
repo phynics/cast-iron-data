@@ -6,6 +6,9 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tabriss_step", path = "json/class_ability_magus_arcana.json" },
 ]
+access = [
+  { name = "Esoteric Order of the Palatine Eye", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "9"

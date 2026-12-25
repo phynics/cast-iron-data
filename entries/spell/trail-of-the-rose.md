@@ -7,6 +7,9 @@ source_ids = ["faiths-of-purity"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "trail_of_the_rose", path = "json/spells10.json" },
 ]
+access = [
+  { who = "ref/faith/shelyn", strength = "common" },
+]
 [[sources]]
 publication = "faiths-of-purity"
 page = "29"
@@ -60,7 +63,5 @@ out of mazes or labyrinthine cave complexes without leaving behind an obvious tr
 
 > _This spell is associated with [Shelyn](ref/faith/shelyn)._
 
-Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
-always treat the spell as common, and need not research it in order to prepare or learn it. This
-spell is available to members of other faiths, though some temples or religious organizations may
-proscribe the use of specific spells.
+> _This spell is available to other faiths, but is most common among the followers of
+> [Shelyn](ref/faith/shelyn)._

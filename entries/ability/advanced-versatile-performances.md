@@ -6,6 +6,9 @@ source_ids = ["blood-of-the-beast"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "advanced_versatile_performances", path = "json/class_abilities.json" },
 ]
+access = [
+  { who = "ref/race/kitsune", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-beast"
 page = "12-13"

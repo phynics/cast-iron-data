@@ -6,6 +6,9 @@ source_ids = ["people-of-the-north"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mammoth_common", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { name = "Kellid", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-north"
 page = "28"

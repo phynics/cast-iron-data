@@ -6,6 +6,9 @@ source_ids = ["occult-realms"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "utterings_of_the_wendo", path = "json/occult_rituals.json" },
 ]
+access = [
+  { name = "Mwangi", strength = "common" },
+]
 [[sources]]
 publication = "occult-realms"
 page = "58"

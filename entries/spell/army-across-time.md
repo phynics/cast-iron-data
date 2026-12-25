@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/ally-across-time" },
 ]
+access = [
+  { who = "ref/faith/shyka", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-the-first-world"
 page = "30"

@@ -7,6 +7,9 @@ source_ids = ["paths-of-the-righteous"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shield_of_wings", path = "json/spells9.json" },
 ]
+access = [
+  { who = "ref/faith/ragathiel", strength = "typical" },
+]
 [[sources]]
 publication = "paths-of-the-righteous"
 page = "9"

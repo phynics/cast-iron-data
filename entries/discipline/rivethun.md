@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rivethun", path = "json/class_ability_disciplines.json" },
 ]
+access = [
+  { who = "ref/rule/aff-animists", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "168"

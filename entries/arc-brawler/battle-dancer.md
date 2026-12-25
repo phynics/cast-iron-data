@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/brawler" },
 ]
+access = [
+  { name = "Mwangi", strength = "common" },
+  { name = "Sargava", strength = "common" },
+]
 [[sources]]
 publication = "martial-arts-handbook"
 page = "4"

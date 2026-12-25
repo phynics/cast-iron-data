@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/shambler" },
 ]
+access = [
+  { who = "ref/rule/f-gravepath", strength = "common" },
+  { name = "Osirion", strength = "common" },
+]
 [[sources]]
 publication = "faction-guide"
 page = "61"

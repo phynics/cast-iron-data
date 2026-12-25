@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "guarding_greater", path = "json/magic_enhancements.json" },
 ]
+access = [
+  { who = "ref/race/oread", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "148"

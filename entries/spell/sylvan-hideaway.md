@@ -7,6 +7,9 @@ source_ids = ["pathfinder-116-fangs-of-war"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sylvan_hideaway", path = "json/spells10.json" },
 ]
+access = [
+  { name = "Chernasardo Rangers", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-116-fangs-of-war"
 page = "67"

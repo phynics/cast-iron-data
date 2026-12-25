@@ -6,6 +6,9 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "numerology_cylinder", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { name = "Oracular Council of Po Li", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "30"

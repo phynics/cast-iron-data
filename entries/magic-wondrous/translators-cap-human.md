@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "translators_cap_human", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/race/human", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "235"

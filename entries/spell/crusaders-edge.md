@@ -7,6 +7,9 @@ source_ids = ["inner-sea-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "crusaders_edge", path = "json/spells3.json" },
 ]
+access = [
+  { name = "Mendev", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-magic"
 page = "53"

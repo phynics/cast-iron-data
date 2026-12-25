@@ -6,6 +6,9 @@ source_ids = ["ranged-tactics-toolbox", "advanced-race-guide", "ultimate-equipme
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "underwater_heavy_crossbow", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { who = "ref/race/merfolk", strength = "common" },
+]
 [[sources]]
 publication = "ranged-tactics-toolbox"
 page = "0"

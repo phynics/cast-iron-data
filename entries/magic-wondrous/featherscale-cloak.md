@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "featherscale_cloak", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { who = "ref/faith/gozreh", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "264"

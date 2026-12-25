@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/sorcerer" },
 ]
+access = [
+  { name = "Darklands", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-shadows"
 page = "19"

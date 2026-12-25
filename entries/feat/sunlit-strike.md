@@ -7,6 +7,9 @@ source_ids = ["blood-of-angels"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sunlit_strike", path = "json/feat15.json" },
 ]
+access = [
+  { who = "ref/race/aasimar", strength = "typical" },
+]
 [[sources]]
 publication = "blood-of-angels"
 page = "25"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/magus" },
 ]
+access = [
+  { who = "ref/race/suli", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "203"

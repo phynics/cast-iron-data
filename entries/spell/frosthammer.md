@@ -7,6 +7,9 @@ source_ids = ["pathfinder-69-maiden-mother-crone"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "frosthammer", path = "json/spells13.json" },
 ]
+access = [
+  { who = "ref/faith/kostchtchie", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-69-maiden-mother-crone"
 page = "66"

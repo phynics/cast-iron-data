@@ -6,6 +6,9 @@ source_ids = ["varisia-birthplace-of-legends", "mythical-monsters-revisited", "r
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "harpy_musk", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { name = "Varisian", strength = "common" },
+]
 [[sources]]
 publication = "varisia-birthplace-of-legends"
 page = "15"

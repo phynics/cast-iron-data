@@ -7,6 +7,9 @@ source_ids = ["distant-realms"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "passing_grace", path = "json/feat11.json" },
 ]
+access = [
+  { who = "ref/faith/ragathiel", strength = "common" },
+]
 [[sources]]
 publication = "distant-realms"
 page = "33"

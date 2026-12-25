@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/unchained-summoner" },
 ]
+access = [
+  { who = "ref/faith/imbrex", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-the-first-world"
 page = "18"

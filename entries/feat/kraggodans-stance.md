@@ -7,6 +7,9 @@ source_ids = ["elemental-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "kraggodans_stance", path = "json/feat09.json" },
 ]
+access = [
+  { name = "Kraggodan", strength = "common" },
+]
 [[sources]]
 publication = "elemental-masters-handbook"
 page = "11"

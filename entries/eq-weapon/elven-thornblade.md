@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "elven_thornblade", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/rule/aff-lights", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "114"

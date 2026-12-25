@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mask_of_stolen_identities_gillman", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/race/gillman", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "233"

@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "pathfinder-53-tide-of-honor"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "replenish_ki", path = "json/spells8.json" },
 ]
+access = [
+  { who = "ref/faith/irori", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "238"

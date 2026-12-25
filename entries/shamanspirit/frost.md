@@ -6,6 +6,9 @@ source_ids = ["heroes-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "frost", path = "json/class_ability_shaman_spirits.json" },
 ]
+access = [
+  { name = "Erutaki", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "10"

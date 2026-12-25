@@ -6,6 +6,9 @@ source_ids = ["merchants-manifest", "inner-sea-world-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "heatstone", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { name = "Qadira", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "16"

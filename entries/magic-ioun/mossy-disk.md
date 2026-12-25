@@ -6,6 +6,9 @@ source_ids = ["pathfinder-122-into-the-shattered-continent", "seekers-of-secrets
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mossy_disk", path = "json/magic_ioun_stones.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-122-into-the-shattered-continent"
 page = "20"

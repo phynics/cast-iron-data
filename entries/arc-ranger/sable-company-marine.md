@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/ranger" },
 ]
+access = [
+  { name = "Korvosa", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "43"

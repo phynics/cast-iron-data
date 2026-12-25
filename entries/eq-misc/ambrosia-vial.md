@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ambrosia_vial", path = "json/equipment_misc.json" },
 ]
+access = [
+  { who = "ref/race/aasimar", strength = "common" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "87"

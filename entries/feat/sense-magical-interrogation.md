@@ -7,6 +7,9 @@ source_ids = ["heroes-of-the-high-court"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sense_magical_interrogation", path = "json/feat13.json" },
 ]
+access = [
+  { name = "Worshipers of Razmir", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-high-court"
 page = "21"

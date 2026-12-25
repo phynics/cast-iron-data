@@ -6,6 +6,9 @@ source_ids = ["horror-adventures", "pathfinder-16-endless-night"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blinding_spittle_glands", path = "json/magic_fleshcrafting.json" },
 ]
+access = [
+  { who = "ref/race/drow", strength = "common" },
+]
 [[sources]]
 publication = "horror-adventures"
 page = "167"

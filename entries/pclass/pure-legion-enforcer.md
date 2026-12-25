@@ -7,6 +7,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pure_legion_enforcer", path = "json/prestige_classes4.json" },
 ]
+access = [
+  { name = "Rahadoum", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "32"

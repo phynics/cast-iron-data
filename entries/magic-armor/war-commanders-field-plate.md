@@ -6,6 +6,11 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "war_commanders_field_plate", path = "json/magic_armor.json" },
 ]
+access = [
+  { name = "Lastwall", strength = "common" },
+  { name = "Mendev", strength = "common" },
+  { name = "Taldor", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "53"

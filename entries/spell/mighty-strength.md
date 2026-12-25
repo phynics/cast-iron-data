@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/bulls-strength" },
 ]
+access = [
+  { who = "ref/faith/trudd", strength = "typical" },
+]
 [[sources]]
 publication = "dwarves-of-golarion"
 page = "22"

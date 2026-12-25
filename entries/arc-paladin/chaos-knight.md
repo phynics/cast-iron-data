@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/paladin" },
 ]
+access = [
+  { who = "ref/race/ganzi", strength = "typical" },
+]
 [[sources]]
 publication = "plane-hoppers-handbook"
 page = "18"

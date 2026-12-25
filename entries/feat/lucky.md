@@ -11,6 +11,9 @@ relations = [
   { kind = "prerequisite", target = "ref/feat/black-cat", label = "or" },
   { kind = "prerequisite", target = "ref/feat/lucky-halfling", label = "or" },
 ]
+access = [
+  { who = "ref/race/catfolk", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-beast"
 page = "6"

@@ -6,6 +6,9 @@ source_ids = ["heroes-from-the-fringe"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "elven_prosthetics", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { who = "ref/race/half-elf", strength = "required" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "22"

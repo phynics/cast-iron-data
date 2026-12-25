@@ -11,7 +11,9 @@ publication = "core-rulebook"
 page = "184"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Natural rolls in the range threaten a critical. A second hit confirms it and multiplies damage.", written = true }
 +++
 
 When you make an attack roll and get a natural 20 (the d20 shows 20), you hit regardless of your

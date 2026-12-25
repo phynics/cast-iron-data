@@ -6,6 +6,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lyrune_quah_klar", path = "json/magic_armor.json" },
 ]
+access = [
+  { name = "Lyrune-Quah", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "52"

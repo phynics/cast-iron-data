@@ -6,6 +6,9 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "channelers_scarf", path = "json/magic_weapon.json" },
 ]
+access = [
+  { who = "ref/faith/ashava", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "22"

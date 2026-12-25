@@ -7,6 +7,9 @@ source_ids = ["kobolds-of-golarion", "ultimate-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "learn_ranger_trap", path = "json/feat10.json" },
 ]
+access = [
+  { who = "ref/race/kobold", strength = "common" },
+]
 [[sources]]
 publication = "kobolds-of-golarion"
 page = "24"

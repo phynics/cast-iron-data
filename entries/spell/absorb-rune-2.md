@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/absorb-rune-1" },
 ]
+access = [
+  { who = "ref/rule/aff-i-tradition", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "60"

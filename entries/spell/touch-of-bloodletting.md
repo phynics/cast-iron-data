@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "faiths-of-corruption"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "touch_of_bloodletting", path = "json/spells10.json" },
 ]
+access = [
+  { who = "ref/faith/zon-kuthon", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "243"

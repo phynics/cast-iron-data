@@ -7,6 +7,9 @@ source_ids = ["ultimate-wilderness", "people-of-the-sands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "out_of_the_sun", path = "json/feat11.json" },
 ]
+access = [
+  { name = "Garundi", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "117"

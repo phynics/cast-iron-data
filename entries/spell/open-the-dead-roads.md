@@ -7,6 +7,9 @@ source_ids = ["pathfinder-143-borne-by-the-suns-grace"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "open_the_dead_roads", path = "json/spells7.json" },
 ]
+access = [
+  { who = "ref/faith/barzahk", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-143-borne-by-the-suns-grace"
 page = "78"

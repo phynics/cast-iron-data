@@ -6,6 +6,9 @@ source_ids = ["pathfinder-91-battle-of-bloodmarch-hills", "bastards-of-golarion"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "kins_face_tattoo", path = "json/magic_tattoo.json" },
 ]
+access = [
+  { who = "ref/race/half-orc", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-91-battle-of-bloodmarch-hills"
 page = "61"

@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "masters_brand_hobgoblin", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { who = "ref/race/hobgoblin", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "233"

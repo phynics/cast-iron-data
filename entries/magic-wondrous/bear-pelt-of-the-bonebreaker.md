@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bear_pelt_of_the_bonebreaker", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { who = "ref/faith/urazra", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "260"

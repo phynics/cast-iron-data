@@ -7,6 +7,9 @@ source_ids = ["pathfinder-75-demons-heresy"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spherewalkers_staff", path = "json/magic_staff.json" },
 ]
+access = [
+  { who = "ref/faith/desna", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-75-demons-heresy"
 page = "63"

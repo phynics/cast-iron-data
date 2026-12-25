@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "eye_of_the_mantis", path = "json/magic_wondrous_slotless02.json" },
 ]
+access = [
+  { who = "ref/rule/aff-assassins", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "159"

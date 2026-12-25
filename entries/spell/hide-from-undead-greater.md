@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/hide-from-undead" },
 ]
+access = [
+  { name = "Arclords of Nex", strength = "common" },
+  { name = "Blood Lords of Geb", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-wastes"
 page = "29"

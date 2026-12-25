@@ -6,6 +6,11 @@ source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cytillesh_spores", path = "json/equipment_alchemical_reagents.json" },
 ]
+access = [
+  { who = "ref/monster/derro", strength = "common" },
+  { who = "ref/race/duergar", strength = "common" },
+  { name = "Dark folk", strength = "common" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "11"

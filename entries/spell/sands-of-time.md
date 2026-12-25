@@ -7,6 +7,9 @@ source_ids = ["ultimate-magic", "osirion-land-of-the-pharaohs"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sands_of_time", path = "json/spells8.json" },
 ]
+access = [
+  { name = "Osirion", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-magic"
 page = "236"

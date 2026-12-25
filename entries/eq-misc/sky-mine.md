@@ -6,6 +6,9 @@ source_ids = ["castles-of-the-inner-sea"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sky_mine", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { who = "ref/race/dwarf", strength = "common" },
+]
 [[sources]]
 publication = "castles-of-the-inner-sea"
 page = "40"

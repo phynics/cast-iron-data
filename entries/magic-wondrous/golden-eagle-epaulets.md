@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "andoran-spirit-of-liberty"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "golden_eagle_epaulets", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { who = "ref/rule/aff-vangard", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "77"

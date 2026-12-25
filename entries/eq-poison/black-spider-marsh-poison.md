@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "black_spider_marsh_poison", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { who = "ref/race/grippli", strength = "common" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "191"

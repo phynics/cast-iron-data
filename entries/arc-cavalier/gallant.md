@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/cavalier" },
 ]
+access = [
+  { name = "Lastwall", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-high-court"
 page = "12"

@@ -7,6 +7,9 @@ source_ids = ["wilderness-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pinecone_bomb", path = "json/spells7.json" },
 ]
+access = [
+  { who = "ref/race/ghoran", strength = "typical" },
+]
 [[sources]]
 publication = "wilderness-origins"
 page = "13"

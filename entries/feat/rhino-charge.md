@@ -7,6 +7,10 @@ source_ids = ["sargava-the-lost-colony"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rhino_charge", path = "json/feat13.json" },
 ]
+access = [
+  { name = "Mwangi", strength = "common" },
+  { name = "Sargava", strength = "common" },
+]
 [[sources]]
 publication = "sargava-the-lost-colony"
 page = "24"

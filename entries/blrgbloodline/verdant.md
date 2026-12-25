@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "verdant", path = "json/class_ability_bloodrager_bloodlines.json" },
 ]
+access = [
+  { who = "ref/race/ghoran", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "17"

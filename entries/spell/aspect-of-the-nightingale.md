@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "pathfinder-50-night-of-frozen-shadows"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aspect_of_the_nightingale", path = "json/spells.json" },
 ]
+access = [
+  { who = "ref/faith/shelyn", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "228"

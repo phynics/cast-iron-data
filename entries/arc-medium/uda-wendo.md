@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/medium" },
 ]
+access = [
+  { name = "Mwangi", strength = "common" },
+]
 [[sources]]
 publication = "haunted-heroes-handbook"
 page = "23"

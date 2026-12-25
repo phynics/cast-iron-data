@@ -6,6 +6,9 @@ source_ids = ["heroes-of-the-high-court", "people-of-the-sands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "veil", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { name = "Northern Garund", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-high-court"
 page = "28"

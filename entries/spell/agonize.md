@@ -7,6 +7,9 @@ source_ids = ["ultimate-magic", "book-of-the-damned-volume-1-princes-of-darkness
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "agonize", path = "json/spells.json" },
 ]
+access = [
+  { name = "Diabolists", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-magic"
 page = "205"

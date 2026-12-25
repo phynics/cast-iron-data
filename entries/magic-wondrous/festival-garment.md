@@ -6,6 +6,9 @@ source_ids = ["heroes-from-the-fringe"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "festival_garment", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { who = "ref/race/halfling", strength = "common" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "29"

@@ -14,13 +14,14 @@ page = "7"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Deft Hands."
+prerequisites = "Deft Hands, base attack bonus +7, wyrwood."
 prerequisite_feats = ["ref/feat/deft-hands"]
 benefit = "When you successfully damage an enemy with the first attack of a full attack, you can attempt a Sleight of Hand check against that enemy's CMD as an immediate action. If you succeed, you can treat that enemy as flat-footed for the next attack you make as part of the full attack action."
 +++
 
 You attack with a second strike before your opponent can recover from the first.\
-**Prerequisites:** [Deft Hands](ref/feat/deft-hands).\
+**Prerequisites:** [Deft Hands](ref/feat/deft-hands), base attack bonus +7,
+[wyrwood](ref/race/wyrwood).\
 **Benefit:** When you successfully damage an enemy with the first attack of a full attack, you can
 attempt a Sleight of Hand check against that enemy's CMD as an immediate action. If you succeed, you
 can treat that enemy as [flat-footed](ref/rule/flat-footed) for the next attack you make as part of

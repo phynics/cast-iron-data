@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "deadeyes_arrow", path = "json/spells3.json" },
 ]
+access = [
+  { who = "ref/faith/erastil", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "232"
@@ -67,6 +70,8 @@ _Beacon:_ You throw or fire the arrow straight up. When it reaches maximum range
 (such as the roof of a cave) it explodes in a peal of thunder and forms a forked bolt of electricity
 resembling Erastil's holy symbol, which lingers for 1 round. The thunder and lightning are as loud
 and bright as natural thunder and lightning, but they do not harm any nearby creatures.
+
+> _This spell is associated with [Erastil](ref/faith/erastil)._
 
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This

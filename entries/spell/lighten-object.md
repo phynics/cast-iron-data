@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "faiths-of-balance"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lighten_object", path = "json/spells6.json" },
 ]
+access = [
+  { who = "ref/faith/gorum", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "236"
@@ -58,3 +61,10 @@ Target: 1 object of up to 1 cubic ft./level
 
 The target's weight decreases by half. If this spell is cast on armor, the armor's armor check
 penalty decreases by 1, though its categorization as light, medium, or heavy does not change.
+
+> _This spell is associated with [Gorum](ref/faith/gorum)._
+
+Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
+always treat the spell as common, and need not research it in order to prepare or learn it. This
+spell is available to members of other faiths, though some temples or religious organizations may
+proscribe the use of specific spells.

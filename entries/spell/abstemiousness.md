@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "faiths-of-balance"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "abstemiousness", path = "json/spells.json" },
 ]
+access = [
+  { who = "ref/faith/irori", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "228"
@@ -56,6 +59,8 @@ Sometimes Irori smiles on his worshipers, granting them a reprieve from physical
 magically enhances a handful of simple food, imbuing it with enough nutrition to satisfy a Medium or
 smaller creature for a full day. The spell does not create food, and thus will not alone prevent
 someone from starving, but it can extend even limited reserves for lengthy periods.
+
+> _This spell is associated with [Irori](ref/faith/irori)._
 
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This

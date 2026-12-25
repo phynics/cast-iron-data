@@ -7,6 +7,9 @@ source_ids = ["inner-sea-monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ring_of_refusal", path = "json/magic_ring.json" },
 ]
+access = [
+  { who = "ref/race/gillman", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-monster-codex"
 page = "29"

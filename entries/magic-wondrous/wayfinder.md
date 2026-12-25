@@ -7,6 +7,9 @@ source_ids = ["ruins-of-azlant-players-guide", "pathfinder-2-the-skinsaw-murders
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wayfinder", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "typical" },
+]
 [[sources]]
 publication = "ruins-of-azlant-players-guide"
 page = "11"

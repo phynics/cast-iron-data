@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gozrehs_trident", path = "json/spells5.json" },
 ]
+access = [
+  { who = "ref/faith/gozreh", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "235"
@@ -59,6 +62,8 @@ Gozreh's trident are melee touch attacks. The bolt deals 1d8 points of electrici
 per 2 caster levels (maximum +10). Since the bolt is immaterial, your Strength modifier does not
 apply to the damage. The bolt can ignite combustible materials such as parchment, straw, dry sticks,
 and cloth.
+
+> _This spell is associated with [Gozreh](ref/faith/gozreh)._
 
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This

@@ -6,6 +6,9 @@ source_ids = ["pathfinder-30-the-twice-damned-prince"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "nightskin", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/faith/mammon", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-30-the-twice-damned-prince"
 page = "68"

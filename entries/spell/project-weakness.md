@@ -7,6 +7,9 @@ source_ids = ["blood-of-the-night"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "project_weakness", path = "json/spells15.json" },
 ]
+access = [
+  { name = "Vampires", strength = "typical" },
+]
 [[sources]]
 publication = "blood-of-the-night"
 page = "30"

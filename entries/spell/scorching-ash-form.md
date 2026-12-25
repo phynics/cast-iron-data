@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/gaseous-form" },
 ]
+access = [
+  { who = "ref/race/ifrit", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "131"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/rope-trick" },
 ]
+access = [
+  { who = "ref/race/fetchling", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "113"

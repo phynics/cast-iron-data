@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "nagaji_scale_polish", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { who = "ref/race/nagaji", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "197"

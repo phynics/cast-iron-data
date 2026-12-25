@@ -6,6 +6,10 @@ source_ids = ["sargava-the-lost-colony"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "equipment_trick_kaava_musk", path = "json/feat06.json" },
 ]
+access = [
+  { name = "Mwangi", strength = "common" },
+  { name = "Sargava", strength = "common" },
+]
 [[sources]]
 publication = "sargava-the-lost-colony"
 page = "25"

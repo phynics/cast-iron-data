@@ -7,6 +7,9 @@ source_ids = ["reign-of-winter-players-guide", "paths-of-prestige"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "winter_witch", path = "json/prestige_classes4.json" },
 ]
+access = [
+  { name = "Irrisen", strength = "common" },
+]
 [[sources]]
 publication = "reign-of-winter-players-guide"
 page = "12"

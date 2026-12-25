@@ -6,6 +6,9 @@ source_ids = ["legacy-of-the-first-world"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "charm_of_the_thriceborn", path = "json/magic_wondrous_slotless01.json" },
 ]
+access = [
+  { who = "ref/faith/magdh", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-the-first-world"
 page = "25"

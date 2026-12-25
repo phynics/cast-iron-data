@@ -6,6 +6,9 @@ source_ids = ["giant-hunters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "trollbane_blanch", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { who = "ref/monster/huldra", strength = "common" },
+]
 [[sources]]
 publication = "giant-hunters-handbook"
 page = "29"

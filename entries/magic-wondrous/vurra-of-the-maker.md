@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "vurra_of_the_maker", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { who = "ref/faith/minderhal", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "271"

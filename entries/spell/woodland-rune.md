@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/symbol-of-death" },
 ]
+access = [
+  { who = "ref/race/ghoran", strength = "typical" },
+]
 [[sources]]
 publication = "wilderness-origins"
 page = "13"

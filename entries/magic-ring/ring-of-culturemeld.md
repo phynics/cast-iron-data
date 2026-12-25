@@ -7,6 +7,9 @@ source_ids = ["bastards-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ring_of_culturemeld", path = "json/magic_ring.json" },
 ]
+access = [
+  { who = "ref/race/half-elf", strength = "common" },
+]
 [[sources]]
 publication = "bastards-of-golarion"
 page = "5"

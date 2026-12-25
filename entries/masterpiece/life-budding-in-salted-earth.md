@@ -6,6 +6,9 @@ source_ids = ["champions-of-purity"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "life_budding_in_salted_earth", path = "json/class_ability_bardic_masterpieces.json" },
 ]
+access = [
+  { name = "Rahadoum", strength = "common" },
+]
 [[sources]]
 publication = "champions-of-purity"
 

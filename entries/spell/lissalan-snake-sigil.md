@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/sepia-snake-sigil" },
 ]
+access = [
+  { who = "ref/faith/lissala", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-65-into-the-nightmare-rift"
 page = "75"

@@ -7,6 +7,10 @@ source_ids = ["people-of-the-river"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "riversight", path = "json/spells8.json" },
 ]
+access = [
+  { name = "River Kingdoms", strength = "typical" },
+  { name = "Numeria", strength = "typical" },
+]
 [[sources]]
 publication = "people-of-the-river"
 page = "27"

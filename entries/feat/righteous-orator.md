@@ -7,6 +7,9 @@ source_ids = ["heroes-of-the-high-court"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "righteous_orator", path = "json/feat13.json" },
 ]
+access = [
+  { name = "Mendev", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-high-court"
 page = "20"

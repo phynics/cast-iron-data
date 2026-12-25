@@ -6,6 +6,11 @@ source_ids = ["alchemy-manual", "classic-horrors-revisited", "pathfinder-61-shar
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cytillesh_extract", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { who = "ref/monster/derro", strength = "common" },
+  { who = "ref/race/duergar", strength = "common" },
+  { name = "Dark folk", strength = "common" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "11"

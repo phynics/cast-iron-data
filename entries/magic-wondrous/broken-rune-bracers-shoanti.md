@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "broken_rune_bracers_shoanti", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { name = "Shoanti", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "229"

@@ -7,6 +7,10 @@ source_ids = ["weapon-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "startoss_shower", path = "json/feat15.json" },
 ]
+access = [
+  { name = "Varisian", strength = "common" },
+  { who = "ref/faith/desna", strength = "common" },
+]
 [[sources]]
 publication = "weapon-masters-handbook"
 page = "15"

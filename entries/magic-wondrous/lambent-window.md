@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lambent_window", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { who = "ref/race/fetchling", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "112"

@@ -6,6 +6,9 @@ source_ids = ["faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tears_of_perfection", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { name = "Worshipers of Razmir", strength = "common" },
+]
 [[sources]]
 publication = "faction-guide"
 page = "55"

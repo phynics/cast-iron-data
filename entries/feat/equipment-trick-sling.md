@@ -6,6 +6,9 @@ source_ids = ["heroes-from-the-fringe"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "equipment_trick_sling", path = "json/feat06.json" },
 ]
+access = [
+  { who = "ref/race/halfling", strength = "common" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "29"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/cleric" },
 ]
+access = [
+  { name = "Mendev", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-magic"
 page = "36"

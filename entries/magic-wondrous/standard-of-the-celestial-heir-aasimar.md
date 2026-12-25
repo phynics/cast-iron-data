@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "standard_of_the_celestial_heir_aasimar", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { who = "ref/race/aasimar", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "235"

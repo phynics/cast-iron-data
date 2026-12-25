@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/rogue" },
 ]
+access = [
+  { name = "Sczarni", strength = "common" },
+]
 [[sources]]
 publication = "the-harrow-handbook"
 page = "13"

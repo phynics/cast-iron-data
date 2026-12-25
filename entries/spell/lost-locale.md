@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/lost-passage" },
 ]
+access = [
+  { who = "ref/race/samsaran", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "220"

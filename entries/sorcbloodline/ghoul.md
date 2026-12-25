@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ghoul", path = "json/class_ability_sorcerer_bloodlines.json" },
 ]
+access = [
+  { who = "ref/monster/ghoul", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "80"

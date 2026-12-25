@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "veil_of_veils", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/faith/sivanah", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "271"

@@ -10,6 +10,12 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/mesmerist" },
 ]
+access = [
+  { name = "Nidal", strength = "common" },
+  { who = "ref/faith/zon-kuthon", strength = "common" },
+  { who = "ref/race/fetchling", strength = "common" },
+  { name = "Midnight Guard", strength = "common" },
+]
 [[sources]]
 publication = "occult-realms"
 page = "16"

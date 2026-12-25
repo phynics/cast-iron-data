@@ -7,6 +7,9 @@ source_ids = ["the-harrow-handbook", "varisia-birthplace-of-legends"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "deadly_dealer", path = "json/feat04.json" },
 ]
+access = [
+  { name = "Varisian", strength = "common" },
+]
 [[sources]]
 publication = "the-harrow-handbook"
 page = "15"

@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "pathfinder-9-escape-from-old-korvosa", "path
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mask_of_the_mantis", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/rule/aff-assassins", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "159"

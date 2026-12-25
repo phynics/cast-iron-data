@@ -7,6 +7,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "respectful_quiet", path = "json/spells8.json" },
 ]
+access = [
+  { name = "Chelaxian", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "222"

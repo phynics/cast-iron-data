@@ -6,6 +6,9 @@ source_ids = ["pathfinder-103-the-hellfire-compact", "inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "inheritors_breastplate", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/faith/iomedae", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-103-the-hellfire-compact"
 page = "73"

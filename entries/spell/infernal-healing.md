@@ -7,6 +7,9 @@ source_ids = ["hells-vengeance-players-guide", "pathfinder-29-mother-of-flies", 
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "infernal_healing", path = "json/spells14.json" },
 ]
+access = [
+  { who = "ref/faith/asmodeus", strength = "common" },
+]
 [[sources]]
 publication = "hells-vengeance-players-guide"
 page = "11"

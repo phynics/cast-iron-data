@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/alchemist" },
 ]
+access = [
+  { name = "Daggermark", strength = "common" },
+  { name = "Katapesh", strength = "common" },
+]
 [[sources]]
 publication = "dirty-tactics-toolbox"
 page = "7"

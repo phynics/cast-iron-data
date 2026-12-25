@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "faiths-of-balance"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fairness", path = "json/spells4.json" },
 ]
+access = [
+  { who = "ref/faith/abadar", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "233"
@@ -60,6 +63,8 @@ cannot participate in a trade if it would benefit one side unfairly, and must at
 trades from occurring, preventing them from cheating another while under the influence of this
 spell. The symbol of Abadar appears above the heads of those affected by this spell, making those
 affected and unaffected by the spell immediately apparent.
+
+> _This spell is associated with [Abadar](ref/faith/abadar)._
 
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This

@@ -7,6 +7,10 @@ source_ids = ["blood-of-the-moon"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "violent_display", path = "json/feat17.json" },
 ]
+access = [
+  { name = "Weretiger-kin", strength = "typical" },
+  { name = "Weretigers", strength = "typical" },
+]
 [[sources]]
 publication = "blood-of-the-moon"
 page = "23"

@@ -6,6 +6,9 @@ source_ids = ["heroes-from-the-fringe"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "northern_star", path = "json/magic_ioun_stones.json" },
 ]
+access = [
+  { name = "Spiresworn", strength = "common" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "15"

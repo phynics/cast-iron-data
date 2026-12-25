@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "varisia-birthplace-of-legends", "pathfinder
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "klar", path = "json/equipment_armor.json" },
 ]
+access = [
+  { name = "Shoanti", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "9"

@@ -10,6 +10,11 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/cleric" },
 ]
+access = [
+  { who = "ref/faith/abadar", strength = "common" },
+  { who = "ref/faith/calistria", strength = "common" },
+  { who = "ref/faith/zon-kuthon", strength = "common" },
+]
 [[sources]]
 publication = "magic-tactics-toolbox"
 page = "23"

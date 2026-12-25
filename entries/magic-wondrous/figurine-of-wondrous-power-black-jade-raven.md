@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "figurine_of_wondrous_power_black_jade_raven", path = "json/magic_wondrous_slotless03.json" },
 ]
+access = [
+  { who = "ref/race/tengu", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "297-298"

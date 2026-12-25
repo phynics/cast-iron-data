@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "serpent_necked_flail", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/monster/serpentfolk", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "201"

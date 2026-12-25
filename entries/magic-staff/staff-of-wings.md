@@ -7,6 +7,9 @@ source_ids = ["chronicle-of-the-righteous"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "staff_of_wings", path = "json/magic_staff.json" },
 ]
+access = [
+  { name = "Worshipers of empyreal lords", strength = "common" },
+]
 [[sources]]
 publication = "chronicle-of-the-righteous"
 page = "53"

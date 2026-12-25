@@ -11,7 +11,9 @@ publication = "core-rulebook"
 page = "194"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Space is the width a creature fills. Reach is how far away it can hit and threaten.", written = true }
 +++
 
 Creatures smaller than Small or larger than Medium have special rules relating to position.

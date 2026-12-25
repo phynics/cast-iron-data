@@ -7,6 +7,9 @@ source_ids = ["cities-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "endure_pain_zon_kuthons_kiss", path = "json/feat05.json" },
 ]
+access = [
+  { who = "ref/faith/zon-kuthon", strength = "common" },
+]
 [[sources]]
 publication = "cities-of-golarion"
 page = "42"

@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "curse-of-the-crimson-throne-players-guide", 
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sawtooth_sabre", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/rule/aff-assassins", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "158"

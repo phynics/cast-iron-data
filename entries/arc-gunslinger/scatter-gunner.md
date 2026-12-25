@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/gunslinger" },
 ]
+access = [
+  { name = "Dongun Hold", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-wastes"
 page = "12"

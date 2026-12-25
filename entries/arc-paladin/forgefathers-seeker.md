@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/paladin" },
 ]
+access = [
+  { who = "ref/faith/torag", strength = "required" },
+]
 [[sources]]
 publication = "construct-handbook"
 page = "13"

@@ -7,6 +7,9 @@ source_ids = ["inner-sea-world-guide", "pathfinder-17-a-memory-of-darkness", "go
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lovers_vengeance", path = "json/spells6.json" },
 ]
+access = [
+  { who = "ref/faith/calistria", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "296"

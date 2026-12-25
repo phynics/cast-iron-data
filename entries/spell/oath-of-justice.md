@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/mark-of-justice" },
 ]
+access = [
+  { who = "ref/faith/kols", strength = "typical" },
+]
 [[sources]]
 publication = "dwarves-of-golarion"
 page = "22"

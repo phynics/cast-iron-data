@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bag_of_shadow_clouds", path = "json/magic_wondrous_slotless01.json" },
 ]
+access = [
+  { who = "ref/race/wayang", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "211"

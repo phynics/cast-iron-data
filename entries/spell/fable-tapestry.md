@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/shadow-conjuration" },
 ]
+access = [
+  { name = "Varisian", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "219"

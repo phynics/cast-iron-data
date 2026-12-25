@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/unchained-summoner" },
 ]
+access = [
+  { name = "Sarkorians", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "40"

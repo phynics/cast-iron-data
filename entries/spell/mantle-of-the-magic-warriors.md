@@ -7,6 +7,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mantle_of_the_magic_warriors", path = "json/spells6.json" },
 ]
+access = [
+  { name = "Mwangi", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "220"

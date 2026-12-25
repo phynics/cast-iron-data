@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "core-rulebook", "andoran-spirit-of-liberty"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "feather_token_sky_hook", path = "json/magic_wondrous_slotless02.json" },
 ]
+access = [
+  { name = "Andoran", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "297"

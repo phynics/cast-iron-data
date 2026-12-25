@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/occultist" },
 ]
+access = [
+  { name = "Esoteric Order of the Palatine Eye", strength = "typical" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "8"

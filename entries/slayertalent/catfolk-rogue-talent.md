@@ -6,6 +6,9 @@ source_ids = ["dirty-tactics-toolbox"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "catfolk_rogue_talent", path = "json/class_ability_slayer_talents.json" },
 ]
+access = [
+  { who = "ref/race/catfolk", strength = "typical" },
+]
 [[sources]]
 publication = "dirty-tactics-toolbox"
 page = "22"

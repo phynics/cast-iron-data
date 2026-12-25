@@ -3,6 +3,9 @@ id = "ref/druiddomain/vermin-ismc"
 kind = "class_option"
 title = "Vermin (ISMC)"
 source_ids = ["inner-sea-monster-codex"]
+access = [
+  { who = "ref/monster/girtablilu", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-monster-codex"
 page = "35"

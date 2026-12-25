@@ -6,6 +6,11 @@ source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mimic_fibers", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { who = "ref/monster/derro", strength = "common" },
+  { who = "ref/race/duergar", strength = "common" },
+  { name = "Dark folk", strength = "common" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "11"

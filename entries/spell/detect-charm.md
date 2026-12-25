@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/detect-magic" },
 ]
+access = [
+  { who = "ref/rule/aff-vangard", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "77"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/black-tentacles" },
 ]
+access = [
+  { who = "ref/monster/serpentfolk", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "200"

@@ -7,6 +7,10 @@ source_ids = ["blood-of-the-moon"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "swarm_scatter", path = "json/feat15.json" },
 ]
+access = [
+  { name = "Wererats", strength = "common" },
+  { name = "Wererat-kin", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-moon"
 page = "19"

@@ -6,6 +6,9 @@ source_ids = ["people-of-the-wastes"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "thunderclap_charge", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { name = "Dongun Hold", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-wastes"
 page = "14"

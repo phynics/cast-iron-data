@@ -7,6 +7,9 @@ source_ids = ["faiths-of-corruption"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "vampiric_hunger", path = "json/spells11.json" },
 ]
+access = [
+  { who = "ref/faith/urgathoa", strength = "common" },
+]
 [[sources]]
 publication = "faiths-of-corruption"
 page = "29"

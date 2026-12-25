@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "inner-sea-combat", "melee-tactics-toolbox"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mammoth_hide", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/rule/aff-beast-riders", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "134"

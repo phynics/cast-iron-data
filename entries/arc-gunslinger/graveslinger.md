@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/gunslinger" },
 ]
+access = [
+  { name = "Those who deal with the Boneyard", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-139-the-dead-road"
 page = "65"

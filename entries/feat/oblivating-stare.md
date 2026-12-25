@@ -7,6 +7,9 @@ source_ids = ["spymasters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "oblivating_stare", path = "json/feat11.json" },
 ]
+access = [
+  { name = "Conservatory", strength = "common" },
+]
 [[sources]]
 publication = "spymasters-handbook"
 page = "21"

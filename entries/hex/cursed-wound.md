@@ -6,6 +6,10 @@ source_ids = ["blood-of-the-moon"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cursed_wound", path = "json/class_ability_hexes.json" },
 ]
+access = [
+  { who = "ref/race/skinwalker", strength = "common" },
+  { name = "Werecrocodile-kin", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-moon"
 page = "15"

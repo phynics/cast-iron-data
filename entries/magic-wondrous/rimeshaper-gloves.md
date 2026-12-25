@@ -6,6 +6,10 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rimeshaper_gloves", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { name = "Ulfen", strength = "common" },
+  { name = "Varki", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "13"

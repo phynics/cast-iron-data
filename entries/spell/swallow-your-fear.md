@@ -7,6 +7,9 @@ source_ids = ["pathfinder-35-war-of-the-river-kings"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "swallow_your_fear", path = "json/spells10.json" },
 ]
+access = [
+  { who = "ref/faith/gorum", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-35-war-of-the-river-kings"
 page = "73"
@@ -56,7 +59,4 @@ and gains the confused condition for the duration of the fear effect.
 
 > _This spell is associated with [Gorum](ref/faith/gorum)._
 
-Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
-always treat the spell as common, and need not research it in order to prepare or learn it. This
-spell is available to members of other faiths, though some temples or religious organizations may
-proscribe the use of specific spells.
+> _Priests of [Gorum](ref/faith/gorum) have access to this spell._

@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "headband_of_vermin_control", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/race/duergar", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "45"

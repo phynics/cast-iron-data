@@ -7,6 +7,9 @@ source_ids = ["pathfinder-55-the-wormwood-mutiny"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "advanced_scurvy", path = "json/spells.json" },
 ]
+access = [
+  { who = "ref/faith/besmara", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-55-the-wormwood-mutiny"
 page = "73"
