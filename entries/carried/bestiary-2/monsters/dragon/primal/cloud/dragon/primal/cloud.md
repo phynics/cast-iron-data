@@ -94,6 +94,8 @@ head = [
     { text = "Special Abilities", header = true },
     { text = "Caster Level", header = true },
   ],
+]
+body = [
   [
     { text = "Wyrmling" },
     { text = "Immune to electricity, mist vision" },
@@ -126,7 +128,7 @@ head = [
   ],
   [
     { text = "Mature adult" },
-    { text = "DR 10/magicv" },
+    { text = "DR 10/magic" },
     { text = "7th" },
   ],
   [

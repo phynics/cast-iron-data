@@ -86,6 +86,8 @@ head = [
     { text = "Special Abilities", header = true },
     { text = "Caster Level", header = true },
   ],
+]
+body = [
   [
     { text = "Wyrmling" },
     { text = "Immunity to acid, water breathing" },
