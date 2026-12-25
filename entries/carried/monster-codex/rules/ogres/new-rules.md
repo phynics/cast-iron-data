@@ -13,11 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-Ogres are known for their stupidity, violence, and filthy habits; their talents lie not in
-innovation or research, but in perversion, strength, and survival. As a result, the new ogre options
-presented here emphasize the race's degenerate ancestry, odd mutations, and ability to adapt to new
-environments.
-
 ## Ogre Simple Templates {#ogre-simple-templates}
 
 Whether it's due to inbreeding, magical or alchemical experimentation, or strange environs, ogres

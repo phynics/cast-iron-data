@@ -22,9 +22,6 @@ have a run-in with fire giants, or common military groupings when fire giants ar
 CR: 15
 :::
 
-Before launching a full-scale assault, fire giants often determine the best means of attack by
-sending out a small group to perform reconnaissance.
-
 ### Fire Giant Glaives (2) {#fire-giant-glaives}
 
 ::: paragraph statline
@@ -97,9 +94,6 @@ closer combat as well.
 CR: 19
 :::
 
-Settlements that find themselves in the path of fire giants' territorial expansion have much to fear
-from the prospect of a fire giant raiding party.
-
 ### Fire Giant Strongarms (4) {#fire-giant-strongarms-2}
 
 ::: paragraph statline
@@ -161,11 +155,6 @@ from the prospect of a fire giant raiding party.
 ::: statblock
 CR: 23
 :::
-
-Some fire giant nobles deem it necessary to descend from their thrones to dally among the common
-laborers and soldiers of the clan, or to survey their newly conquered holdings. They're escorted by
-a small group of loyal lieutenants to ensure their safety from would-be assassins. When not
-traveling, these lieutenants serve as royal guards in fire giant throne rooms.
 
 ### Fire Giant King {#fire-giant-king}
 

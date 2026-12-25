@@ -13,12 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-The bugbear tyrant is a mad agent of fear and murder. Once a solo marauder, he has gained such great
-power that cults have begun to grow around him as the chosen agent of a demon lord, and a crude
-bugbear nation is assembling to serve the tyrant. This is all beneath the tyrant's notice. He does
-not care who serves him, or what hopes or plans they make for themselves. His only mission is to
-spread terror and mayhem.
-
 ::: entry-link
 target = "ref/monster/bugbear-bugbear-tyrant"
 title = "Bugbear Tyrant"

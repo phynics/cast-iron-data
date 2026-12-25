@@ -13,19 +13,11 @@ provenance = [
 kind = "none"
 +++
 
-Most duergar are encountered deep under the earth, patrolling their territory, hunting for fresh
-slaves, or bringing back riches from veins of ore and precious stones. Duergar rarely venture to the
-surface; they typically do so only when they have an opportunity to capture powerful slaves or to
-attack dwarves who settle above a duergar stronghold.
-
 ## Duergar Slave Hunters {#duergar-slave-hunters}
 
 ::: statblock
 CR: 11
 :::
-
-Searching on the surface after twilight or hidden away from the accursed sky, these slavers move
-through the shadows quickly and with relative stealth until they find their prey.
 
 ### Dark Spitter Beetles (2) {#dark-spitter-beetles}
 
@@ -74,9 +66,6 @@ through the shadows quickly and with relative stealth until they find their prey
 ::: statblock
 CR: 13
 :::
-
-Duergar are very protective of their mineral resources, and they travel in force when journeying to
-or from a remote mine.
 
 ### Dark Spitter Beetles (14) {#dark-spitter-beetles-2}
 
@@ -153,10 +142,6 @@ or from a remote mine.
 ::: statblock
 CR: 16
 :::
-
-Duergar religious pilgrimages are usually provided with a juggernaut beetle to help defend the
-faithful and to carry large reliquaries. High priests often lead pilgrimages to rich caverns and
-bring back precious gems and ingots.
 
 ### Duergar (6) {#duergar-2}
 

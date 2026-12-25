@@ -60,9 +60,6 @@ title = "Troglodyte Champion"
 
 ## Troglodyte Chieftain {#troglodyte-chieftain}
 
-One chieftain usually leads each troglodyte tribe, ruling over the lesser members of the tribe with
-a strong and vengeful hand.
-
 ::: entry-link
 target = "ref/monster/troglodyte-troglodyte-chieftain"
 title = "Troglodyte Chieftain"
@@ -70,18 +67,12 @@ title = "Troglodyte Chieftain"
 
 ## Troglodyte Warren Guard {#troglodyte-warren-guard}
 
-The largest and most aggressive troglodytes are chosen to supervise the tribes' egg clutches and
-keep them safe from intruders.
-
 ::: entry-link
 target = "ref/monster/troglodyte-troglodyte-warren-guard"
 title = "Troglodyte Warren Guard"
 :::
 
 ## Troglodyte Tyrant {#troglodyte-tyrant}
-
-Troglodyte tyrants are sovereigns of advanced troglodyte societies found in the lowest depths of the
-world's subterranean wilderness.
 
 ::: entry-link
 target = "ref/monster/troglodyte-troglodyte-tyrant"

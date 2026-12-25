@@ -13,19 +13,11 @@ provenance = [
 kind = "none"
 +++
 
-Despite boggards' generalized training, natural divergences in ability mean adventurers traveling
-through marshes and neighboring environments might encounter groups of boggards with wildly
-different compositions.
-
 ## Exiles {#exiles}
 
 ::: statblock
 CR: 7
 :::
-
-Those boggards the tribe doesn't accept are devoured by their betters or cast out. Frequently,
-exiles are those with strange powers or markings whom their superstitious kin stubbornly refused to
-allow in the village, but considered too powerful to challenge directly.
 
 ### Boggard Farcroaker {#boggard-farcroaker}
 
@@ -112,10 +104,6 @@ stealthily.
 CR: 11
 :::
 
-Boggards crave meat—from beasts and sapient creatures alike—and even when a priest-king doesn't
-dispatch formal hunting parties, boggards form small bands to track down, slaughter, and bring back
-flesh.
-
 ### Boggard Hunters (2) {#boggard-hunters-2}
 
 ::: paragraph statline
@@ -163,8 +151,6 @@ flesh.
 ::: statblock
 CR: 13
 :::
-
-A priest-king and his royal advisors make for formidable foes.
 
 ### Boggard Abyssal Warrior {#boggard-abyssal-warrior}
 

@@ -13,9 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-Hobgoblins' regimented society, ambitious bloodlust, and ruthless obsession with war make them
-challenging foes.
-
 ## Scouting Party {#scouting-party}
 
 ::: statblock
@@ -58,9 +55,6 @@ that the army can use, weaknesses in the enemy's defenses, and advantageous terr
 ::: statblock
 CR: 6
 :::
-
-This military unit is the building block of a hobgoblin army. Several companies make up a battalion,
-several battalions make a legion, and several legions form a corps.
 
 ### Hobgoblin Battlefield Zealot {#hobgoblin-battlefield-zealot}
 
@@ -110,9 +104,6 @@ several battalions make a legion, and several legions form a corps.
 CR: 10
 :::
 
-While diplomacy is rarely attributed to hobgoblins, they nevertheless send forth small units to
-parley with enemies before battle—or to instigate wars.
-
 ### Hobgoblin Battle Priest {#hobgoblin-battle-priest}
 
 ::: paragraph statline
@@ -160,11 +151,6 @@ parley with enemies before battle—or to instigate wars.
 ::: statblock
 CR: 11
 :::
-
-Typically sent on the most sensitive missions, elite forces of hobgoblin soldiers can
-single-handedly turn the tides of deadlocked conflicts. Their military precision is renowned, and
-their ability to succeed at assassinations, sabotage, and reconnaissance deep behind enemy lines
-makes them as important as entire battalions of foot soldiers.
 
 ### Hobgoblin Bombardier {#hobgoblin-bombardier}
 

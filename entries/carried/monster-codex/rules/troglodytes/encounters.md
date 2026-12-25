@@ -13,10 +13,9 @@ provenance = [
 kind = "none"
 +++
 
-Part of an intensely tribal structure, troglodytes rarely fight alone. If a single troglodyte sees
-enemies coming, it alerts its tribe. However, if it believes it's being followed, it attempts to
-lead pursuers into dangerous areas away from the tribe, even if doing so might prove fatal to the
-troglodyte itself.
+If a single troglodyte sees enemies coming, it alerts its tribe. However, if it believes it's being
+followed, it attempts to lead pursuers into dangerous areas away from the tribe, even if doing so
+might prove fatal to the troglodyte itself.
 
 ## Hunting Party {#hunting-party}
 

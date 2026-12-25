@@ -85,9 +85,6 @@ title = "Gorthek Mounts"
 CR: 9
 :::
 
-An orc warband lives for bloodshed and larceny. Its leaders find it difficult to hold their warriors
-back while waiting for an opportune time to charge into the battle.
-
 ### Orc Lieutenant {#orc-lieutenant}
 
 ::: paragraph statline

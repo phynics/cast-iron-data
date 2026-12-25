@@ -13,9 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-While bugbears are sometimes encountered alone, they often band together to raid, scout, murder, or
-terrorize.
-
 ## Bugbear Raiding Party {#bugbear-raiding-party}
 
 ::: statblock
@@ -96,9 +93,8 @@ concert to eliminate their master's foes.
 CR: 11
 :::
 
-Often the best way to spread fear and misery is to kill a beloved member of a community. This group
-of bugbears wishes to demoralize a town prior to a larger invasion, and is sneaking in to kill a
-respected council member.
+This group of bugbears wishes to demoralize a town prior to a larger invasion, and is sneaking in to
+kill a respected council member.
 
 ### Bugbear Cultist {#bugbear-cultist}
 

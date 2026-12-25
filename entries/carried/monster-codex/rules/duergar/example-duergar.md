@@ -43,9 +43,6 @@ title = "Duergar Taskmaster"
 
 ## Duergar Bombardier {#duergar-bombardier}
 
-These eccentric duergar enjoy nothing more than concocting new alchemical methods to kill and
-torture their enemies.
-
 ::: entry-link
 target = "ref/monster/duergar-duergar-bombardier"
 title = "Duergar Bombardier"
@@ -81,9 +78,6 @@ title = "Duergar Captain"
 :::
 
 ## Duergar High Priest {#duergar-high-priest}
-
-Imbued with the divine might of the dark god who saved the duergar from destruction, high priests
-are often seen as the true authorities in duergar society.
 
 ::: entry-link
 target = "ref/monster/duergar-duergar-high-priest"

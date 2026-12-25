@@ -13,9 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-Ogres are prolific and can be found in nearly any environment in search of food, fun distractions,
-or a place to settle down for awhile—much to the dismay of neighboring races.
-
 ## Dark Celebration {#dark-celebration}
 
 ::: statblock
@@ -111,10 +108,6 @@ humans, or tearing apart a poorly defended caravan.
 CR: 11
 :::
 
-When times are lean, multiple ogre clans gather together to utterly destroy a village—or even a
-small town. The villagers and their livestock fill the larders of these impromptu armies, which
-often devolve into internal conflict over the spoils.
-
 ### Ogre Boss {#ogre-boss}
 
 ::: paragraph statline
@@ -162,8 +155,6 @@ often devolve into internal conflict over the spoils.
 ::: statblock
 CR: 13
 :::
-
-This ogre band kills not just for food, but also for the sheer pleasure of destruction.
 
 ### Fiendish Rhinoceros Companion {#fiendish-rhinoceros-companion}
 

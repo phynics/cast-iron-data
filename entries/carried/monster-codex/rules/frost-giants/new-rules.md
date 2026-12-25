@@ -13,10 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-Many of frost giants' abilities are inspired by their adaptations to the severe cold of their
-homelands. Others have created versions of existing spells and tactics that take advantage of their
-incredible size.
-
 ## Frost Giant Feats {#frost-giant-feats}
 
 Frost giants have access to the following feats.
@@ -167,11 +163,6 @@ title = "Magic Boulder"
 :::
 
 ## Frost Giant Magic Items {#frost-giant-magic-items}
-
-Frost giants are reputed to have created the first of these magic items, and most specimens still
-remain in the hands of their kind. Many a bold hero has sought to infiltrate frost giant strongholds
-in pursuit of such magical treasures, making dangerous climbs into crag-top castles and glacial
-palaces. Some of the most successful ones even manage to return home with all of their limbs.
 
 ::: entry-link
 target = "ref/magic-wondrous/fog-cutting-lenses"

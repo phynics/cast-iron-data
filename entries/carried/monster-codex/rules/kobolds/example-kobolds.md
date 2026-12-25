@@ -74,9 +74,6 @@ title = "Kobold Master Trapper"
 
 ## Kobold Devilspeaker {#kobold-devilspeaker}
 
-Kobold devilspeakers are highly respected; some advise tribal chieftains, while others lead tribes
-outright.
-
 ::: entry-link
 target = "ref/monster/kobold-kobold-devilspeaker"
 title = "Kobold Devilspeaker"

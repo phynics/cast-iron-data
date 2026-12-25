@@ -15,9 +15,6 @@ kind = "none"
 
 ## Troll Defenders {#troll-defenders}
 
-In small troll groups, one member is singled out to safeguard the tribe members and the wilderness
-they call home. Such a troll might have magical power or simply knowledge of the natural world.
-
 ::: entry-link
 target = "ref/monster/troll-troll-acolyte"
 title = "Troll Acolyte"
@@ -61,9 +58,6 @@ title = "Troll Render"
 
 ## Troll fury {#troll-fury}
 
-The troll fury is an experienced steward of nature, watching over nearby troll individuals and
-tribes to make sure they don't consume too much game.
-
 ::: entry-link
 target = "ref/monster/troll-troll-fury"
 title = "Troll fury"
@@ -71,19 +65,12 @@ title = "Troll fury"
 
 ## Troll Elder Matron {#troll-elder-matron}
 
-Mysterious and learned, the elder matron examines all troll younglings for the potential to learn
-magic.
-
 ::: entry-link
 target = "ref/monster/troll-troll-elder-matron"
 title = "Troll Elder Matron"
 :::
 
 ## Troll Monarch {#troll-monarch}
-
-Only the mightiest of trolls hope to become kings or queens among their kind. Becoming a monarch
-requires a combination of luck, skill, brute strength, intelligence (at least compared to other
-trolls), and perhaps a helpful magic item to give an advantage compared to others.
 
 ::: entry-link
 target = "ref/monster/troll-troll-monarch"

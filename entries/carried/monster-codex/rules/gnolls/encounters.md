@@ -13,9 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-Most encounters with gnolls occur when a traveling band stumbles into their territory, with the most
-terrifying encounters occurring at night.
-
 ## Hunting Party {#hunting-party}
 
 ::: statblock

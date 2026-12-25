@@ -29,8 +29,6 @@ title = "Gnoll Packlord"
 
 ## Gnoll Skirmishers {#gnoll-skirmishers}
 
-Employing a mix of cunning and brute force, skirmishers thrive in a pack hierarchy.
-
 ::: entry-link
 target = "ref/monster/gnoll-gnoll-bruiser"
 title = "Gnoll Bruiser"
@@ -42,8 +40,6 @@ title = "Gnoll Warden"
 :::
 
 ## Gnoll War Leaders {#gnoll-war-leaders}
-
-The alpha of a pack assigns leadership roles as she sees fit.
 
 ::: entry-link
 target = "ref/monster/gnoll-gnoll-sergeant"
@@ -75,9 +71,6 @@ title = "Chosen of Lamashtu"
 :::
 
 ## Gnoll Bouda {#gnoll-bouda}
-
-Within gnoll society, a bouda is a source of power and mystery. Though she serves as the pack's
-advisor, a bouda often prepares her magic in secret.
 
 ::: entry-link
 target = "ref/monster/gnoll-gnoll-bouda"

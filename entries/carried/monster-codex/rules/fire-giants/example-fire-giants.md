@@ -29,9 +29,6 @@ title = "Fire Giant Strongarm"
 
 ## Fire Giant Lieutenant {#fire-giant-lieutenant}
 
-After the vanguard does its work, elite fire giant lieutenants lead the ranks of common fire giants
-into the fray, hammering the targets of their lords' ire into twisted, burning wreckage.
-
 ::: entry-link
 target = "ref/monster/giant-fire-fire-giant-lieutenant"
 title = "Fire Giant Lieutenant"
@@ -80,18 +77,12 @@ title = "Fire Giant Doombringer"
 
 ## Fire Giant Queen {#fire-giant-queen}
 
-Strong, regal, and deadly, a queen among the fire giants takes her place in battle, and like the
-namesake chess piece moves decisively and with ruthless malice.
-
 ::: entry-link
 target = "ref/monster/giant-fire-fire-giant-queen"
 title = "Fire Giant Queen"
 :::
 
 ## Fire Giant King {#fire-giant-king}
-
-A fire giant king is not content to loiter on his throne. He searches for his enemies and expands
-his territory with resourceful vigor.
 
 ::: entry-link
 target = "ref/monster/giant-fire-fire-giant-king"

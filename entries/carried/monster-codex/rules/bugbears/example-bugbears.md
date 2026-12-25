@@ -47,12 +47,6 @@ title = "Bugbear Ambusher"
 
 ## Bugbear Cultist {#bugbear-cultist}
 
-Bugbear cults are often small and short-lived, driven by strident cultists who hail themselves as
-prophets. The cultists consider themselves specially blessed with the power (and authority) to
-terrorize the world, and use their spells and curses as evidence of their special status. Most
-bugbear prophets rule over a small group of lesser creatures, often gullible goblins or kobolds,
-though sometimes they have a more unusual flock, such as dire apes, ettercaps, or howlers.
-
 ::: entry-link
 target = "ref/monster/bugbear-bugbear-cultist"
 title = "Bugbear Cultist"

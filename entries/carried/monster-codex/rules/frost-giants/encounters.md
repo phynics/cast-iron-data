@@ -13,9 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-Given frost giants' love of raiding, most frost giant encounters are with giants seeking food, loot,
-or slaves.
-
 ## Raiding Party {#raiding-party}
 
 ::: statblock

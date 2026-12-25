@@ -13,17 +13,11 @@ provenance = [
 kind = "none"
 +++
 
-Encounters with trolls are usually with hungry creatures in search of food, ready to snack on
-livestock or people.
-
 ## Troll Shrine {#troll-shrine}
 
 ::: statblock
 CR: 8
 :::
-
-A typical troll shrine consists of a pyramid of bones topped by a metal symbol of the trolls'
-demon-god.
 
 ### Troll Acolyte {#troll-acolyte}
 
@@ -132,8 +126,6 @@ population.
 ::: statblock
 CR: 13
 :::
-
-Troll raiding parties come in many sizes and compositions, but are always vicious.
 
 ### Troll Brutes (2) {#troll-brutes}
 

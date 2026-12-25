@@ -13,11 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-Encounters with lizardfolk typically occur near or within remote enclaves in swamps and jungles.
-Lizardfolk shun territory controlled by the more "civilized" races unless on a mission for their
-priests, on a scouting mission to keep tabs on the movement of encroaching neighbors, led by an
-aggressive lizard scion, or pushed to desperation.
-
 ## Scouting Party {#scouting-party}
 
 ::: statblock
@@ -111,9 +106,6 @@ forces. A keen-eyed stalker supports their frontline vanguards, while a rattler 
 ::: statblock
 CR: 9
 :::
-
-An aggressive lizard scion often ventures out with his band, determined to crush all who stand in
-their way.
 
 ### Lizard Scion {#lizard-scion}
 

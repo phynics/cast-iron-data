@@ -183,8 +183,6 @@ in advance of a goblin army.
 CR: 11
 :::
 
-A goblin chief is rarely encountered without his advisors.
-
 ### Goblin Chief {#goblin-chief}
 
 ::: paragraph statline

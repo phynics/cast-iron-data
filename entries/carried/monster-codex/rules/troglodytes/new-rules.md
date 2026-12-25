@@ -103,9 +103,6 @@ title = "Swarm of Fangs"
 
 ## Troglodyte Magic Items {#troglodyte-magic-items}
 
-Though troglodytes possess only primitive technology, their magical traditions do include crafting
-magic items.
-
 ::: entry-link
 target = "ref/magic-weapon/cave-dwellers-greataxe"
 title = "Cave dweller's Greataxe"

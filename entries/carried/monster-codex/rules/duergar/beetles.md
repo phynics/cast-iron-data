@@ -13,8 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-Duergar capture and keep these glistening black beetles.
-
 ## Dark Spitter Beetle {#dark-spitter-beetle}
 
 This large beetle's black, shiny exoskeleton clicks and grinds as it opens its dripping mandibles.

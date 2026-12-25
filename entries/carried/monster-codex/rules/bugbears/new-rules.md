@@ -18,9 +18,6 @@ favored by bugbears and wikkawaks.
 
 ## Bugbear Archetype {#bugbear-archetype}
 
-Only the most vicious and bloodthirsty bugbears take on the mantle of the antipaladin; those who do
-so usually focus their vile power on causing as much fear as possible.
-
 ### Fearmonger (Antipaladin) {#fearmonger}
 
 The fearmonger wants to do more than cause pain, misery, and confusion. He wishes to spread fear

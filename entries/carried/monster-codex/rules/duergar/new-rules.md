@@ -13,19 +13,9 @@ provenance = [
 kind = "none"
 +++
 
-When the duergar made deals with their dark god to turn the tide against their hated enemies, they
-were fundamentally changed, both physically and psychologically. After a period of adjustment to
-their new circumstances, their artisans developed innovations to better cope with their harsh
-environment, and their spellcasters mastered magical secrets gifted to them by the dark powers that
-granted them succor during the race's time of direst need.
-
 ## Alternate Racial Traits {#alternate-racial-traits}
 
-Since the calamity that drove the duergar from their original homes under the earth, the duergar
-have faced many adversaries. While the duergar may be fiercely traditional and as inflexible as
-adamantine, their trials, the strange rites of their priests, and the bizarre energies of the remote
-chambers buried beneath the world have changed them in essential ways. Some duergar have the
-following racial traits.
+Some duergar have the following racial traits.
 
 ### Ironskinned {#ironskinned}
 

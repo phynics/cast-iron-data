@@ -13,8 +13,7 @@ provenance = [
 kind = "none"
 +++
 
-Kobolds rarely march out with large bands of warriors, preferring small bands with diverse talents
-and many tricks up their sleeves. The following are some examples of kobold encounters.
+The following are some examples of kobold encounters.
 
 ## Miners {#miners}
 
@@ -113,9 +112,9 @@ lower-ranked kobolds to set them off.
 CR: 11
 :::
 
-Kobolds prefer to let their slaves and traps do the fighting. If enemies do break through into the
-heart of a tribe's lair, even the chief fights to defend the eggs and protect the next generation of
-kobolds, and other kobolds find themselves fighting more fiercely in his presence.
+If enemies do break through into the heart of a tribe's lair, even the chief fights to defend the
+eggs and protect the next generation of kobolds, and other kobolds find themselves fighting more
+fiercely in his presence.
 
 ### Kobold Battle Master {#kobold-battle-master}
 

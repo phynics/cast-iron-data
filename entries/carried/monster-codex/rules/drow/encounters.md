@@ -13,9 +13,6 @@ provenance = [
 kind = "none"
 +++
 
-Drow are typically encountered in or around their subterranean strongholds, though they occasionally
-send raiding parties to the surface.
-
 ## Temple Protectors {#temple-protectors}
 
 ::: statblock
@@ -58,9 +55,6 @@ have affronted their demonic patron.
 ::: statblock
 CR: 10
 :::
-
-When the drow set out to destroy a foe, they do so with an efficient brutality that makes their own
-vicious infighting look like an exchange of social pleasantries.
 
 ### Drow House Guards (6) {#drow-house-guards-2}
 
@@ -161,8 +155,7 @@ ingredients.
 CR: 16
 :::
 
-Nothing in drow society commands as much power nor wields as much influence as the matron of a
-ruling house. This group contains a matron, her cadre of advisors and spies, and bodyguards.
+This group contains a matron, her cadre of advisors and spies, and bodyguards.
 
 ### Drow Demonic Champion {#drow-demonic-champion}
 

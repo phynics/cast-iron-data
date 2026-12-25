@@ -44,17 +44,12 @@ title = "Drow House Captain"
 
 ## Drow Priest {#drow-priest}
 
-The drow priest enjoys many blessings granted to her by the demon prince of forbidden magic.
-
 ::: entry-link
 target = "ref/monster/drow-drow-priest"
 title = "Drow Priest"
 :::
 
 ## Drow Demonic Champion {#drow-demonic-champion}
-
-Chosen by the most powerful nobles to serve as generals and bodyguards, demonic champions embody all
-of the brutal, cruel, and murderous impulses instilled in the drow race and valued by their society.
 
 ::: entry-link
 target = "ref/monster/drow-drow-demonic-champion"
