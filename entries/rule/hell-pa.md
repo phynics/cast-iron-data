@@ -106,3 +106,19 @@ direction of the Catafalque is often referred to as "Pitward" by the denizens of
 Plane standards of north, south, east, and west are used also, in large part due to an obscure
 proviso in an ancient contract that no devil has yet felt the need or had the time to seek out and
 revise.
+
+#### Hellfire
+
+The iconic flames of Hell take many forms, but typically burn with either crimson or sickly green
+flames, sulfuric and flaring on any terrain or substance and needing no fuel. Hellfire's damage is
+half fire damage and half damage from unholy energy; evil-aligned creatures and creatures with the
+evil subtype take no damage from the unholy energy, but good-aligned beings and those with the good
+subtype take double the normal damage from it. Creatures under the effects of spells such as
+[protection from evil](ref/spell/protection-from-evil) are unaffected by this unholy energy, though
+they are still subject to the fire damage.
+
+At times, sheets of hellfire rain down upon the surface of Hell. Raining hellfire functions as
+precipitation, but also inflicts 1d6 points of hellfire damage per round. Hellfire rain doesn't harm
+objects native to Hell, but flammable objects that are left unattended can quickly be consumed by
+hellfire rain. An instance of hellfire rain typically lasts for 3d6 rounds, but in some cases can
+last much longer.
