@@ -111,9 +111,16 @@ undead creatures. Determine the exact type of dead encountered on the following 
 | --- | --- |
 |01-25|Dead animal remains|
 |26-50|Dead human remains|
-|51-60|Gang of skeletons|
-|61-70|Gang of zombies|
-|71-00|More powerful undead appropriate to the terrain|
+|51-60|Gang of frostfallen skeletons|
+|61-70|Gang of frostfallen zombies or 2d4 hoarfrost spirits\*|
+|71-75|1d4 frostfallen bison|
+|76-80|2d4 frost wights|
+|81-85|2d4 hoarfrost spirits|
+|86-90|1 frostfallen mastodon|
+|91-00|1 frostfallen mastodon and 4 hoarfrost spirits|
+
+\* In the High Ice, there is a 50% chance of encountering 2d4 hoarfrost spirits rather than
+frostfallen zombies; in the Boreal Expanse or at a Black Monolith, this chance is 100%.
 
 Most dead attack the PCs and ignore the caravan. The exceptions are the gangs of skeletons or
 zombies, which attack the caravan in CR 8 armies of two dozen human walking dead (AC 21; hp 100;
