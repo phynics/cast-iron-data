@@ -2,13 +2,22 @@
 id = "ref/umr/earth-glide"
 kind = "rule"
 title = "Earth Glide"
-source_ids = ["bestiary-5"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary-2", "bestiary-3"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "earth_glide", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-5"
 page = "292"
+[[sources]]
+publication = "bestiary-6"
+page = "292"
+[[sources]]
+publication = "bestiary-2"
+page = "296"
+[[sources]]
+publication = "bestiary-3"
+page = "294"
 
 [fields]
 kind = "none"

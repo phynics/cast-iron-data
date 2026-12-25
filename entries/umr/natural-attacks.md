@@ -2,13 +2,28 @@
 id = "ref/umr/natural-attacks"
 kind = "rule"
 title = "Natural Attacks"
-source_ids = ["bestiary-5"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary", "bestiary-2", "bestiary-3", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "natural_attacks", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-5"
 page = "296"
+[[sources]]
+publication = "bestiary-6"
+page = "295, 297"
+[[sources]]
+publication = "bestiary"
+page = "301, 302"
+[[sources]]
+publication = "bestiary-2"
+page = "299"
+[[sources]]
+publication = "bestiary-3"
+page = "297"
+[[sources]]
+publication = "bestiary-4"
+page = "296, 297"
 
 [fields]
 kind = "none"
@@ -59,7 +74,7 @@ _(Individual creatures vary from values below as appropriate.)_
 |Slam|-|1|1d2|1d3|1d4|1d6|1d8|2d6|2d8|B|Primary|
 |Sting|-|1|1d2|1d3|1d4|1d6|1d8|2d6|2d8|P|Primary|
 |Talons|-|1|1d2|1d3|1d4|1d6|1d8|2d6|2d8|S|Primary|
-|Other|-|1|1d2|1d3|1d4|1d6|1d8|2d6|2d8|B, S, and/or P|Secondary|
+|Other|-|1|1d2|1d3|1d4|1d6|1d8|2d6|2d8|B, P, or S|Secondary|
 
 **Format:** bite +5 (1d6+1), 2 claws +5 (1d4+2), 4 tentacles +0 (1d4+1)
 

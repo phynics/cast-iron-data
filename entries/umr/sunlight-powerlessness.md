@@ -2,12 +2,21 @@
 id = "ref/umr/sunlight-powerlessness"
 kind = "rule"
 title = "Sunlight Powerlessness"
-source_ids = ["bestiary-4"]
+source_ids = ["bestiary-4", "bestiary-2", "bestiary-3", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sunlight_powerlessness", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-4"
+page = "300"
+[[sources]]
+publication = "bestiary-2"
+page = "302"
+[[sources]]
+publication = "bestiary-3"
+page = "300"
+[[sources]]
+publication = "bestiary-5"
 page = "300"
 
 [fields]

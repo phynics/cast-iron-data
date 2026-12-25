@@ -2,13 +2,28 @@
 id = "ref/umr/rock-throwing"
 kind = "rule"
 title = "Rock Throwing"
-source_ids = ["bestiary-5"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary", "bestiary-2", "bestiary-3", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rock_throwing", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-5"
 page = "298"
+[[sources]]
+publication = "bestiary-6"
+page = "298"
+[[sources]]
+publication = "bestiary"
+page = "303"
+[[sources]]
+publication = "bestiary-2"
+page = "301"
+[[sources]]
+publication = "bestiary-3"
+page = "298"
+[[sources]]
+publication = "bestiary-4"
+page = "299"
 
 [fields]
 kind = "none"

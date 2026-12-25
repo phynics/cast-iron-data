@@ -2,12 +2,27 @@
 id = "ref/umr/change-shape"
 kind = "rule"
 title = "Change Shape"
-source_ids = ["bestiary-5"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary", "bestiary-2", "bestiary-3", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "change_shape", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-5"
+page = "291"
+[[sources]]
+publication = "bestiary-6"
+page = "291"
+[[sources]]
+publication = "bestiary"
+page = "298"
+[[sources]]
+publication = "bestiary-2"
+page = "295"
+[[sources]]
+publication = "bestiary-3"
+page = "293"
+[[sources]]
+publication = "bestiary-4"
 page = "291"
 
 [fields]

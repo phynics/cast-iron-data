@@ -2,12 +2,18 @@
 id = "ref/umr/water-dependency"
 kind = "rule"
 title = "Water Dependency"
-source_ids = ["bestiary-4"]
+source_ids = ["bestiary-4", "bestiary-3", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "water_dependency", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-4"
+page = "301"
+[[sources]]
+publication = "bestiary-3"
+page = "301"
+[[sources]]
+publication = "bestiary-5"
 page = "301"
 
 [fields]

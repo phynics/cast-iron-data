@@ -2,13 +2,19 @@
 id = "ref/umr/split"
 kind = "rule"
 title = "Split"
-source_ids = ["bestiary-3"]
+source_ids = ["bestiary-3", "bestiary-2", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "split", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-3"
 page = "299"
+[[sources]]
+publication = "bestiary-2"
+page = "302"
+[[sources]]
+publication = "bestiary-5"
+page = "300"
 
 [fields]
 kind = "none"

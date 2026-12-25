@@ -2,13 +2,19 @@
 id = "ref/umr/entrap"
 kind = "rule"
 title = "Entrap"
-source_ids = ["bestiary-3"]
+source_ids = ["bestiary-3", "bestiary-2", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "entrap", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-3"
 page = "294"
+[[sources]]
+publication = "bestiary-2"
+page = "296"
+[[sources]]
+publication = "bestiary-5"
+page = "293"
 
 [fields]
 kind = "none"

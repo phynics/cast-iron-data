@@ -2,13 +2,22 @@
 id = "ref/umr/surge"
 kind = "rule"
 title = "Surge"
-source_ids = ["mythic-adventures"]
+source_ids = ["mythic-adventures", "bestiary-6", "bestiary-4", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "surge", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "mythic-adventures"
 page = "228"
+[[sources]]
+publication = "bestiary-6"
+page = "299"
+[[sources]]
+publication = "bestiary-4"
+page = "300"
+[[sources]]
+publication = "bestiary-5"
+page = "300"
 
 [fields]
 kind = "none"

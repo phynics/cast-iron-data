@@ -2,13 +2,19 @@
 id = "ref/umr/dual-initiative"
 kind = "rule"
 title = "Dual Initiative"
-source_ids = ["mythic-adventures"]
+source_ids = ["mythic-adventures", "bestiary-4", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dual_initiative", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "mythic-adventures"
 page = "227"
+[[sources]]
+publication = "bestiary-4"
+page = "293"
+[[sources]]
+publication = "bestiary-5"
+page = "292"
 
 [fields]
 kind = "none"
@@ -26,6 +32,6 @@ beginning of the creature's round or the start of its turn (such as saving throw
 effects or taking bleed damage), only the monster's first turn each round counts toward such
 durations.
 
-**Format:** 21
+**Format:** +21/+1
 
-**Location:** Init
+**Location:** Initiative

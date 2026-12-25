@@ -2,12 +2,18 @@
 id = "ref/umr/unnatural-aura"
 kind = "rule"
 title = "Unnatural Aura"
-source_ids = ["bestiary-4"]
+source_ids = ["bestiary-4", "bestiary-2", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "unnatural_aura", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-4"
+page = "301"
+[[sources]]
+publication = "bestiary-2"
+page = "303"
+[[sources]]
+publication = "bestiary-5"
 page = "301"
 
 [fields]

@@ -2,12 +2,18 @@
 id = "ref/umr/curse-of-lycanthropy"
 kind = "rule"
 title = "Curse of Lycanthropy"
-source_ids = ["bestiary-4"]
+source_ids = ["bestiary-4", "bestiary-2", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "curse_of_lycanthropy", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-4"
+page = "291"
+[[sources]]
+publication = "bestiary-2"
+page = "295"
+[[sources]]
+publication = "bestiary-5"
 page = "291"
 
 [fields]

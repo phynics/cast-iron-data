@@ -2,13 +2,19 @@
 id = "ref/umr/spells"
 kind = "rule"
 title = "Spells"
-source_ids = ["bestiary-5"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spells", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-5"
 page = "299"
+[[sources]]
+publication = "bestiary-6"
+page = "299"
+[[sources]]
+publication = "bestiary-4"
+page = "300"
 
 [fields]
 kind = "none"

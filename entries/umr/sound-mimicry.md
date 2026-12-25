@@ -2,12 +2,21 @@
 id = "ref/umr/sound-mimicry"
 kind = "rule"
 title = "Sound Mimicry"
-source_ids = ["bestiary-4"]
+source_ids = ["bestiary-4", "bestiary-2", "bestiary-3", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sound_mimicry", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-4"
+page = "299"
+[[sources]]
+publication = "bestiary-2"
+page = "301"
+[[sources]]
+publication = "bestiary-3"
+page = "299"
+[[sources]]
+publication = "bestiary-5"
 page = "299"
 
 [fields]

@@ -2,13 +2,19 @@
 id = "ref/umr/smother"
 kind = "rule"
 title = "Smother"
-source_ids = ["mythic-adventures"]
+source_ids = ["mythic-adventures", "bestiary-4", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "smother", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "mythic-adventures"
 page = "228"
+[[sources]]
+publication = "bestiary-4"
+page = "299"
+[[sources]]
+publication = "bestiary-5"
+page = "299"
 
 [fields]
 kind = "none"

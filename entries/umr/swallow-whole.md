@@ -2,12 +2,27 @@
 id = "ref/umr/swallow-whole"
 kind = "rule"
 title = "Swallow Whole"
-source_ids = ["bestiary-5"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary", "bestiary-2", "bestiary-3", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "swallow_whole", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-5"
+page = "300"
+[[sources]]
+publication = "bestiary-6"
+page = "299"
+[[sources]]
+publication = "bestiary"
+page = "305"
+[[sources]]
+publication = "bestiary-2"
+page = "302"
+[[sources]]
+publication = "bestiary-3"
+page = "300"
+[[sources]]
+publication = "bestiary-4"
 page = "300"
 
 [fields]
