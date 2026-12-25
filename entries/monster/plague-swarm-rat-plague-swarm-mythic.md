@@ -47,7 +47,7 @@ Perception: +23
 Senses: Darkvision 60 ft., Low-light vision, Scent
 Subtype: Mythic, Swarm
 Size: tiny
-Experience points: 25,600
+Experience points: 12,800
 :::
 
 ### Defense
