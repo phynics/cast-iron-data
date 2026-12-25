@@ -2,10 +2,13 @@
 id = "ref/faith/milani"
 kind = "deity"
 title = "Milani"
-source_ids = ["inner-sea-faiths", "pathfinder-68-the-shackled-hut"]
+source_ids = ["inner-sea-faiths", "pathfinder-68-the-shackled-hut", "arcane-anthology"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "milani", path = "json/faiths6.json" },
 ]
+[[sources]]
+publication = "arcane-anthology"
+page = "7"
 [[sources]]
 publication = "inner-sea-faiths"
 page = "71"
@@ -159,10 +162,16 @@ kind = "none"
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Inner Sea Faiths pg 74
+> **Sources:** Inner Sea Faiths pg 74, Arcane Anthology pg 7
+>
+> #### Cleric
+>
+> - [Aroden's Magic Army](ref/spell/arodens-magic-army) can be prepared as a 8th-level spell
 >
 > #### Cleric, Warpriest
 >
+> - [Aroden's Spellsword](ref/spell/arodens-spellsword) can be prepared as a 3rd-level spell
+> - [Banishing Blade](ref/spell/banishing-blade) can be prepared as a 5th-level spell
 > - [Coordinated Effort](ref/spell/coordinated-effort) can be prepared as a 3rd-level spell
 > - [Good Hope](ref/spell/good-hope) can be prepared as a 3rd-level spell
 >

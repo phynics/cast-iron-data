@@ -135,6 +135,15 @@ kind = "none"
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
 >
+> ### Unique Spell Rules
+>
+> **Sources:** Pathfinder \#119: Prisoners of the Blight pg 70
+>
+> #### Cleric, Warpriest
+>
+> - [Absorb Toxicity](ref/spell/absorb-toxicity) can be prepared as a 4th-level spell
+> - [Withdraw Affliction](ref/spell/withdraw-affliction) can be prepared as a 6th-level spell
+>
 > ### Unique Summon Rules
 >
 > **Sources:** Pathfinder \#119: Prisoners of the Blight pg 71

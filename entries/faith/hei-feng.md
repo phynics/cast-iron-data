@@ -146,7 +146,7 @@ Protean, [Storms](ref/domain/weather), [Wind](ref/domain/air)\
 >
 > - [Gust of Wind](ref/spell/gust-of-wind) can be prepared as a 2nd-level spell
 > - [Lightning Bolt](ref/spell/lightning-bolt) can be prepared as a 3rd-level spell
-> - [Hydraulic Push](ref/spell/hydraulic-push) can be prepared as a 3rd-level spell
+> - [Hydraulic Torrent](ref/spell/hydraulic-torrent) can be prepared as a 3rd-level spell
 
 ###### ^1^ {#footnote-a}
 

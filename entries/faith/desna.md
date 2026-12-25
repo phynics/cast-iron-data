@@ -238,6 +238,10 @@ Varisia\
 >
 > - [Dream](ref/spell/dream) can be prepared as a 5th-level spell
 >
+> #### Ranger
+>
+> - _[Dream](ref/spell/dream)_ can be prepared as a 4th-level spell
+>
 > ### Unique Summon Rules
 >
 > **Sources:** Pathfinder \#2: The Skinsaw Murders pg 72

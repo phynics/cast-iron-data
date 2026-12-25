@@ -229,12 +229,16 @@ Merrymead (sharing of stories and drinks around a fire or during pub crawls, Feb
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Inner Sea Gods pg 43
+> **Sources:** Inner Sea Gods pg 43, Pathfinder \#14: Children of the Void pg 61
 >
 > #### Bard
 >
 > - [Knock](ref/spell/knock) can be prepared as a 1st-level spell
 >   ^[1](ref/faith/cayden-cailean#footnote-k)^
+>
+> #### Cleric, Warpriest
+>
+> - [Neutralize Poison](ref/spell/neutralize-poison) can be prepared as a 3rd-level spell
 >
 > #### Cleric, Inquisitor, Warpriest
 >

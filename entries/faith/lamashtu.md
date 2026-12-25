@@ -305,6 +305,7 @@ kind = "none"
 > #### Cleric, Warpriest
 >
 > - [Nightmare](ref/spell/nightmare) can be prepared as a 6th-level spell
+>   ^[2](ref/faith/lamashtu#footnote-m)^
 > - [Baleful Polymorph](ref/spell/baleful-polymorph) can be prepared as a 5th-level spell
 >
 > #### Druid
@@ -330,3 +331,7 @@ kind = "none"
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.
+
+###### ^2^ {#footnote-m}
+
+Note that those with the Madness domain gain access to this spell earlier.

@@ -231,7 +231,11 @@ Taldan Pantheon\
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Inner Sea Gods pg 147
+> **Sources:** Inner Sea Gods pg 147, Pathfinder \#50: Night of Frozen Shadows pg 75
+>
+> #### Bard
+>
+> - [Eagle's Splendor](ref/spell/eagles-splendor) can be prepared as a 1st-level spell
 >
 > #### Cleric, Warpriest
 >

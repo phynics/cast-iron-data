@@ -147,8 +147,10 @@ Night, [Stars](ref/domain/void), [Truth](ref/domain/madness)^[1](ref/faith/groet
 >
 > - [Fear](ref/spell/fear) can be prepared as a 4th-level spell
 > - [Confusion, Lesser](ref/spell/confusion-lesser) can be prepared as a 2nd-level spell
+>   ^[2](ref/faith/groetus#footnote-d)^
 >
 > - [Confusion](ref/spell/confusion) can be prepared as a 4th-level spell
+>   ^[2](ref/faith/groetus#footnote-d)^
 >
 > ### Unique Summon Rules
 >
@@ -170,3 +172,7 @@ Night, [Stars](ref/domain/void), [Truth](ref/domain/madness)^[1](ref/faith/groet
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.
+
+###### ^2^ {#footnote-d}
+
+Only for those with the Madness or Void domain.
