@@ -39,7 +39,7 @@ body = [
   ],
   [
     { text = "51–100" },
-    { text = "Masterwork armor or nonmagicalarmor made with special material" },
+    { text = "Masterwork armor or nonmagical armor made with special material" },
     { text = "varies" },
   ],
   [

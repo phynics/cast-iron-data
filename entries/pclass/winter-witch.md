@@ -56,7 +56,7 @@ and [Use Magic Device](ref/skill/use-magic-device) (Cha).
 
 |Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|Spells Per Day|
 | --- | --- | --- | --- | --- | --- | --- |
-|1st|+0|+0|+0|+1|Hyperboreal patronage, winter withcraft|—|
+|1st|+0|+0|+0|+1|Hyperboreal patronage, winter witchcraft|—|
 |2nd|+1|+1|+1|+1|Freeze and thaw|+1 level of witch class|
 |3rd|+1|+1|+1|+2|Unnatural cold|+1 level of witch class|
 |4th|+2|+1|+1|+2|Sculpt ice and snow|+1 level of witch class|

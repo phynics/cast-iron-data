@@ -36,10 +36,10 @@ head = [
   [
     { text = "Armor", header = true },
     { text = "Cost", header = true },
-    { text = "ArmorBonus", header = true },
-    { text = "MaximumDex Bonus", header = true },
-    { text = "ArmorCheck Penalty", header = true },
-    { text = "Arcane SpellFailure", header = true },
+    { text = "Armor Bonus", header = true },
+    { text = "Maximum Dex Bonus", header = true },
+    { text = "Armor Check Penalty", header = true },
+    { text = "Arcane Spell Failure", header = true },
     { text = "Speed\\n30ft\\n20ft", header = true, colspan = 2 },
     { text = "Weight", header = true },
   ],
@@ -719,7 +719,7 @@ body = [
     { text = "—" },
     { text = "3 lbs." },
     { text = "B" },
-    { text = "blocking, distracting, monk,trip" },
+    { text = "blocking, distracting, monk, trip" },
   ],
   [
     { text = "Urumi" },
@@ -755,7 +755,7 @@ body = [
     { text = "—" },
     { text = "4 lbs." },
     { text = "S" },
-    { text = "double, monk, reach,trip" },
+    { text = "double, monk, reach, trip" },
   ],
   [
     { text = "Katana, double walking stick" },
@@ -777,7 +777,7 @@ body = [
     { text = "—" },
     { text = "3 lbs." },
     { text = "S or B" },
-    { text = "double, monk, reach,trip, grapple" },
+    { text = "double, monk, reach, trip, grapple" },
   ],
   [
     { text = "Kyoketsu shoge" },
@@ -788,7 +788,7 @@ body = [
     { text = "20 ft." },
     { text = "1 lb." },
     { text = "S or P" },
-    { text = "disarm, grapple, monk,reach" },
+    { text = "disarm, grapple, monk, reach" },
   ],
   [
     { text = "Meteor hammer" },

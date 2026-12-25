@@ -56,7 +56,7 @@ Self-Realization (Strength)^[1](ref/faith/kurgess#footnote-a)^, [Trade](ref/doma
 >   greater strength for your everyday activities. You gain a +2 sacred bonus on all Strength-based
 >   skill checks.
 > 1. **Farmer's Brawn (Su)** Great strength finds those who need it most, granting even the weakest
->   individuals nearsupernatural abilities in moments of panic or to rescue loved ones, and
+>   individuals near supernatural abilities in moments of panic or to rescue loved ones, and
 >   Kurgess's evangelists are especially prone to such instantaneous bursts of brawn. Treat your
 >   carrying capacity as though your Strength ability score were 3 points higher than it actually
 >   is. Once per day, as long as you are wearing light, medium, or no armor, you can lift up to two

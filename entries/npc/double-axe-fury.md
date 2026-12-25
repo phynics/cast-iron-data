@@ -32,7 +32,7 @@ AC: 17, touch 12, flat-footed 13 (+5 armor, +4 Dex, -2 rage)
 hp: 142 (11d12+65)
 Fort: +14
 Ref: +9
-Will: +9; +4 vs. spells and spell-like orsupernatural abilities
+Will: +9; +4 vs. spells and spell-like or supernatural abilities
 Defensive Abilities: [improved uncanny dodge](ref/ability/improved-uncanny-dodge), orc ferocity, [trap sense](ref/ability/trap-sense) +3
 DR: 3/-
 :::

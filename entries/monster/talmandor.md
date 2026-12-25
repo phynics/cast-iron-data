@@ -151,12 +151,12 @@ priesthoods and the immortal servants of Erastil, Iomedae, and Shelyn.
 Like most agathions, Talmandor takes an interest in influencing mortals and bringing them to a place
 of enlightenment. He is convinced that the greatest enlightenment for mortals can be achieved
 through social interaction. He has observed that mortals respond best to a full, robust engagement
-with their fellow citizens, and that it's important to have a voice in the decisionmaking process of
-one's society. Talmandor sees hereditary aristocracy and primogeniture as shackles slowing society's
-ascent into a place of justice and peace where all citizens work together for the common good.
-Talmandor does not want the rights and importance of individuals to be sacrificed for the greater
-good, and advocates a balance between collective needs and communitarian works on the one hand and
-the individual's personal responsibilities and liberties on the other.
+with their fellow citizens, and that it's important to have a voice in the decision-making process
+of one's society. Talmandor sees hereditary aristocracy and primogeniture as shackles slowing
+society's ascent into a place of justice and peace where all citizens work together for the common
+good. Talmandor does not want the rights and importance of individuals to be sacrificed for the
+greater good, and advocates a balance between collective needs and communitarian works on the one
+hand and the individual's personal responsibilities and liberties on the other.
 
 According to popular legend, Talmandor developed his democratic theories and shared them with the
 mortal poet Darl Jubannich, who transcribed them in his now-famous treatise, On Government. However,

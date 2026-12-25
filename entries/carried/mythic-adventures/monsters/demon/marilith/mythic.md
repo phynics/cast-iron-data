@@ -58,7 +58,7 @@ At will—_[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of
 Ability Scores: Str 31, Dex 19, Con 32, Int 18, Wis 18, Cha 27
 Base Atk: +16
 CMB: +27 (+29 disarm, +31 grapple)
-CMD: 45 (47 vs. disarm, can'tbe tripped)
+CMD: 45 (47 vs. disarm, can't be tripped)
 Feats: Bleeding CriticalM, Combat ExpertiseM, Combat Reflexes, Critical FocusM, Improved Critical (longsword)M, Improved Disarm, Power Attack, Weapon Focus (longsword)
 Skills: Acrobatics +23, Bluff +27, Diplomacy +27, Fly +18, Intimidate +27, Knowledge (engineering) +20, Perception +31, Sense Motive +23, Stealth +19, Use Magic Device +27
 Racial Modifiers: +8 Perception

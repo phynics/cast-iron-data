@@ -136,7 +136,7 @@ seen from its viewpoint reads like a mix of mythology and a child's bathtime sto
 
 The spirit inhabiting this construct determines the nature of the crew and replicates tiny sailors
 on deck. These are solely to unnerve onlookers, as the spirit operates the ship in a bottle's sails
-and weaponry hydraulically. A water spirit magically bound to a ship in a bottle agains its will
+and weaponry hydraulically. A water spirit magically bound to a ship in a bottle against its will
 often crews the vessel with manifested sailors based on the bottle's owner, or his descriptions of
 the original ship's crew.
 

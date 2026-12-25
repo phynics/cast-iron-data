@@ -192,13 +192,13 @@ humanoid figure, beneath which is written the ahkhat's name in Ancient Osiriani.
 Anyone who speaks the ahkhat's name while touching its keystone can attempt to charm the elemental
 (as [charm monster](ref/spell/charm-monster), CL 15th, Will DC 17 negates), and may even do so while
 the ahkhat is elsewhere in the structure. If an ahkhat is under the control of two or more creatures
-at the same time, it tries to obey both to the best ofits ability. If it receives conflicting orders
-simultaneously, the competing controllers must make opposed Charisma checks to determine which one
-the ahkhat obeys. An ahkhat cannot approach within 10 feet of its keystone unless granted permission
-by someone who has successfully used the keystone. Once tamed by use of the keystone, the ahkhat
-typically assumes a passive or subservient attitude toward the creature that activated it, even
-after the duration of the charm effect has expired. The ahkhat perceives this creature as the master
-of the house.
+at the same time, it tries to obey both to the best of its ability. If it receives conflicting
+orders simultaneously, the competing controllers must make opposed Charisma checks to determine
+which one the ahkhat obeys. An ahkhat cannot approach within 10 feet of its keystone unless granted
+permission by someone who has successfully used the keystone. Once tamed by use of the keystone, the
+ahkhat typically assumes a passive or subservient attitude toward the creature that activated it,
+even after the duration of the charm effect has expired. The ahkhat perceives this creature as the
+master of the house.
 
 By use of its keystone, an ahkhat can be ordered to enter its keystone and remain there. The stone
 can then be removed and built into a different building as part of a major construction undertaking

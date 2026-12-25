@@ -76,5 +76,5 @@ Special qualities: psychic servitude, shattered psyche (DC 13)
 ::: statblock
 Environment: any
 Organization: any
-Treasure: NPC gear (leather armor, light wooden shield, 3 javelins,morningstar, other treasure)
+Treasure: NPC gear (leather armor, light wooden shield, 3 javelins, morningstar, other treasure)
 :::

@@ -57,7 +57,7 @@ come to the fore. An affected target becomes a ravening monster-savage, bloodthi
 Until the spell ends, the targets have all of the following benefits and drawbacks.
 
 - Targets' Intelligence and Charisma scores drop to 3 (if the scores were higher), and they are
-  unable to use Intelligenceor Charisma-based skills, cast spells, understand language, or
+  unable to use Intelligence or Charisma-based skills, cast spells, understand language, or
   communicate coherently.
 - Targets take a -4 penalty on Will saves.
 - Targets gain a +6 enhancement bonus to Strength, a +2 natural armor bonus to AC, and 2d8 temporary

@@ -289,13 +289,13 @@ Osirion, Sargava, Taldor, Varisia\
 ## Description
 
 Abadar is a patient, calculating, and far-seeing deity who wishes to bring civilization to the
-frontiers, order to the wilds, and wealth to all who support the rule oflaw. His primary desire is
+frontiers, order to the wilds, and wealth to all who support the rule of law. His primary desire is
 to see the purifying spread of civilization, enlightening the dark corners of the world and
 revealing the clockwork perfection of the cosmos. His nature is not hasty, for the pace of society's
 reach is slow but relentless. He strikes a careful balance between good and evil, seeing benefits on
 both sides and refusing to endorse one or the other. His followers believe he is responsible for
 elevating the various humanoid races from simple tribes to beings capable of creating huge cities.
-He puts words of diplomacy in the mouths ofleaders, guides the pens of those who write laws, and
+He puts words of diplomacy in the mouths of leaders, guides the pens of those who write laws, and
 steers coins into the hands of those who practice fair commerce.
 
 Abadar is the master and guardian of the First Vault, a magical trove in his realm where a perfect

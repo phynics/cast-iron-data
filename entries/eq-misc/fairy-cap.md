@@ -31,7 +31,7 @@ natural ingredients for 1 hour; this requires a successful DC 20 Craft (alchemy)
 of this preparation time, the yellow spots' color changes to bright orange or dark brown - there's a
 50% chance of either development.\
 **Use** When eaten without proper preparation, a fairy cap is mildly poisonous (see below), but when
-properly prepared, it takes on a notunpleasant tangy flavor. The final color of a properly prepared
+properly prepared, it takes on a not unpleasant tangy flavor. The final color of a properly prepared
 fairy cap's spots determines its effect when consumed. A cap with orange spots causes a Large or
 smaller creature to grow one size category, while one with brown spots causes the eater to shrink
 one size category. These effects function as per enlarge person or reduce person, except they can

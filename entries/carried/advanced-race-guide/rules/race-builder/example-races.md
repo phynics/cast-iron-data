@@ -3025,10 +3025,10 @@ Reach 1 RP
 
 ### Gathlain {#gathlain}
 
-These strange fey creatures have a symbiotic relationshipwith an ivy-like plant that serves as their
-wings. Therelationship is so close, it is impossible to separate fey fromplant. Gathlains are
-sometimes helpful, often mischievous,and native to deep primeval forests and jungles, but arealso
-prone to wanderlust and adventuring.
+These strange fey creatures have a symbiotic relationship with an ivy-like plant that serves as
+their wings. The relationship is so close, it is impossible to separate fey from plant. Gathlains
+are sometimes helpful, often mischievous, and native to deep primeval forests and jungles, but are
+also prone to wanderlust and adventuring.
 
 ::: paragraph statline
 Type
@@ -3107,10 +3107,10 @@ Flight (40 ft. poor) 6 RP
 
 ### Kasatha {#kasatha}
 
-Hunters and raiders of the wasteland, the clannish,four-armed kasatha guard their territories by way
-oflightning-fast raids and terrifying assaults. As young adults,some members of this race roam the
-world for a full yearlooking for adventure and treasure to bring back to theirclans. A renegade few
-decide to forsake their clan and spendtheir life adventuring.
+Hunters and raiders of the wasteland, the clannish, four-armed kasatha guard their territories by
+way of lightning-fast raids and terrifying assaults. As young adults, some members of this race roam
+the world for a full year looking for adventure and treasure to bring back to their clans. A
+renegade few decide to forsake their clan and spend their life adventuring.
 
 ::: paragraph statline
 Type
@@ -3196,9 +3196,9 @@ Multi-armed (4 arms) 8 RP
 
 ### Trox {#trox}
 
-These large and horrid burrowers are native to mountainsand highlands, but are often enslaved to
-serve as terrifyingshock troops in marauding armies or as gladiatorialspectacles. Some trox earn
-their freedom and findemployment as bodyguards, thugs, or even adventurers.
+These large and horrid burrowers are native to mountains and highlands, but are often enslaved to
+serve as terrifying shock troops in marauding armies or as gladiatorial spectacles. Some trox earn
+their freedom and find employment as bodyguards, thugs, or even adventurers.
 
 ::: paragraph statline
 Type
@@ -3282,10 +3282,10 @@ Grabbing appendages 6 RP
 
 ### Wyrwood {#wyrwood}
 
-The original wyrwoods were created centuries ago toserve a wizard as spies and emotionless
-apprentices. The wizard's downfall came about when he granted them free will,which in addition to
-their cold, calculating intelligenceheralded the birth of a strange new race. The wyrwoodsmurdered
-their former master and stole the serpets of theirown creation, which they jealously guard and
+The original wyrwoods were created centuries ago to serve a wizard as spies and emotionless
+apprentices. The wizard's downfall came about when he granted them free will, which in addition to
+their cold, calculating intelligence heralded the birth of a strange new race. The wyrwoods murdered
+their former master and stole the serpets of their own creation, which they jealously guard and
 rigorously control.
 
 ::: paragraph statline
@@ -3350,10 +3350,10 @@ Racial Traits
 
 ### Wyvaran {#wyvaran}
 
-Thought to be a fusion of kobolds and wyverns, wyvaransare often found leading kobold tribes,
-serving wyverns, or even dwelling among true dragons. Like wyverns, they areterritorial creatures,
-but also have an acute sense of honor.Depending on how they are treated, wyvarans can becomepowerful
-allies or deadly enemies.
+Thought to be a fusion of kobolds and wyverns, wyvarans are often found leading kobold tribes,
+serving wyverns, or even dwelling among true dragons. Like wyverns, they are territorial creatures,
+but also have an acute sense of honor. Depending on how they are treated, wyvarans can become
+powerful allies or deadly enemies.
 
 ::: paragraph statline
 Type

@@ -954,13 +954,13 @@ body = [
   ],
   [
     { text = "Deft Shootist" },
-    { text = "Grit class feature or Amateur Gunslinger,Mobility" },
+    { text = "Grit class feature or Amateur Gunslinger, Mobility" },
     { text = "Do not provoke attacks of opportunity while shooting or reloading firearms as long as you have 1 grit point" },
   ],
   [
     { text = "Extra Grit" },
     { text = "Grit class feature or Amateur Gunslinger" },
-    { text = "Gain 2 extra grit points per day, and maximum gritincreases by 2" },
+    { text = "Gain 2 extra grit points per day, and maximum grit increases by 2" },
   ],
   [
     { text = "Leaping Shot" },
@@ -969,18 +969,18 @@ body = [
   ],
   [
     { text = "No Name" },
-    { text = "Grit class feature or Amateur Gunslinger,Bluff 4 ranks" },
+    { text = "Grit class feature or Amateur Gunslinger, Bluff 4 ranks" },
     { text = "Gain +2 on Bluff checks, and spend grit to gain +10 on Disguise checks" },
   ],
   [
     { text = "Ricochet Shot Deed" },
-    { text = "Grit class feature or Amateur Gunslinger,Blind-Fight" },
+    { text = "Grit class feature or Amateur Gunslinger, Blind-Fight" },
     { text = "Ricochet your shots off of a wall or other solid terrain" },
   ],
   [
     { text = "Secret Stash Deed" },
     { text = "Grit class feature or Amateur Gunslinger, Sleight of Hand 1 rank" },
-    { text = "Spend 1 grit point to recover powder or ammunitionfrom your person" },
+    { text = "Spend 1 grit point to recover powder or ammunition from your person" },
   ],
   [
     { text = "Signature Deed" },
@@ -1020,7 +1020,7 @@ body = [
   [
     { text = "Savage Display\\*" },
     { text = "Dazzling Display" },
-    { text = "Gain +2 on Performance checks and +1d6 ondamage rolls" },
+    { text = "Gain +2 on Performance checks and +1d6 on damage rolls" },
   ],
   [
     { text = "Style Feat", header = true },
@@ -1059,13 +1059,13 @@ body = [
   ],
   [
     { text = "Djinni Style\\*" },
-    { text = "Con 13, Wis 15, Elemental Fist, baseattack bonus +9 or monk level 5th" },
+    { text = "Con 13, Wis 15, Elemental Fist, base attack bonus +9 or monk level 5th" },
     { text = "Gain 1 additional use of Elemental Fist per day and bonus to electricity damage" },
   ],
   [
     { text = "Djinni Spirit\\*" },
     { text = "Con 15, Djinni Style, base attack bonus +11 or monk level 9th" },
-    { text = "Gain 1 additional use of Elemental Fistper day, and electricity resistance" },
+    { text = "Gain 1 additional use of Elemental Fist per day, and electricity resistance" },
   ],
   [
     { text = "Djinni Spin\\*" },
@@ -1350,7 +1350,7 @@ body = [
   [
     { text = "Target of Opportunity" },
     { text = "Point-Blank Shot, base attack bonus +6" },
-    { text = "When an ally hits with a ranged attack, youmay make an attack as an immediate action" },
+    { text = "When an ally hits with a ranged attack, you may make an attack as an immediate action" },
   ],
   [
     { text = "Team Pickpocketing" },

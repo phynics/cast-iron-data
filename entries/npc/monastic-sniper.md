@@ -89,7 +89,7 @@ lands, Tourindall is sent to spy on them and possibly warn them away.
 
 **Combat Encounters:** Tourindall negotiates his way out of a fight if he can. If battle breaks out
 but negotiation still seems feasible, he disarms a single foe then offers to parley, or gets away to
-drink his potion of glibnessbefore returning to talk.
+drink his potion of glibness before returning to talk.
 
 **Roleplaying Suggestions:** Tourindall is proud of his knowledge of both history and religion, and
 comes off as overly academic. He often weaves into his negotiations proverbs and myths from a

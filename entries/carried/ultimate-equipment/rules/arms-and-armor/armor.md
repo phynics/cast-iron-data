@@ -314,7 +314,7 @@ body = [
 ]
 foot = [
   [
-    { text = "^1^ If the character has some help, cut this time in half. A single character doing nothing else can help one or two adjacent characters.Two characters can't help each other don armor at the same time.^2^ The wearer must have help to don this armor. Without help, it can only be donned hastily.", colspan = 4 },
+    { text = "^1^ If the character has some help, cut this time in half. A single character doing nothing else can help one or two adjacent characters. Two characters can't help each other don armor at the same time.^2^ The wearer must have help to don this armor. Without help, it can only be donned hastily.", colspan = 4 },
   ],
 ]
 :::
@@ -329,10 +329,10 @@ head = [
   [
     { text = "Light Armor", header = true },
     { text = "Price", header = true },
-    { text = "Armor/ShieldBonus", header = true },
-    { text = "MaxDex Bonus", header = true },
-    { text = "ArmorCheck Penalty", header = true },
-    { text = "Arcane SpellFailure Chance", header = true },
+    { text = "Armor/Shield Bonus", header = true },
+    { text = "Max Dex Bonus", header = true },
+    { text = "Armor Check Penalty", header = true },
+    { text = "Arcane Spell Failure Chance", header = true },
     { text = "Speed30 ft. 20 ft.", header = true, colspan = 2 },
     { text = "Weight^1^", header = true },
   ],
@@ -462,10 +462,10 @@ body = [
   [
     { text = "Medium Armor", header = true },
     { text = "Price", header = true },
-    { text = "Armor/ShieldBonus", header = true },
-    { text = "MaxDex Bonus", header = true },
-    { text = "ArmorCheck Penalty", header = true },
-    { text = "Arcane SpellFailure Chance", header = true },
+    { text = "Armor/Shield Bonus", header = true },
+    { text = "Max Dex Bonus", header = true },
+    { text = "Armor Check Penalty", header = true },
+    { text = "Arcane Spell Failure Chance", header = true },
     { text = "Speed30 ft. 20 ft.", header = true, colspan = 2 },
     { text = "Weight^1^", header = true },
   ],
@@ -604,10 +604,10 @@ body = [
   [
     { text = "Heavy Armor", header = true },
     { text = "Price", header = true },
-    { text = "Armor/ShieldBonus", header = true },
-    { text = "MaxDex Bonus", header = true },
-    { text = "ArmorCheck Penalty", header = true },
-    { text = "Arcane SpellFailure Chance", header = true },
+    { text = "Armor/Shield Bonus", header = true },
+    { text = "Max Dex Bonus", header = true },
+    { text = "Armor Check Penalty", header = true },
+    { text = "Arcane Spell Failure Chance", header = true },
     { text = "Speed30 ft. 20 ft.", header = true, colspan = 2 },
     { text = "Weight^1^", header = true },
   ],
@@ -735,10 +735,10 @@ body = [
   [
     { text = "Shields", header = true },
     { text = "Price", header = true },
-    { text = "Armor/ShieldBonus", header = true },
-    { text = "MaxDex Bonus", header = true },
-    { text = "ArmorCheck Penalty", header = true },
-    { text = "Arcane SpellFailure Chance", header = true },
+    { text = "Armor/Shield Bonus", header = true },
+    { text = "Max Dex Bonus", header = true },
+    { text = "Armor Check Penalty", header = true },
+    { text = "Arcane Spell Failure Chance", header = true },
     { text = "Speed30 ft. 20 ft.", header = true, colspan = 2 },
     { text = "Weight^1^", header = true },
   ],
@@ -866,10 +866,10 @@ body = [
   [
     { text = "Extras", header = true },
     { text = "Price", header = true },
-    { text = "Armor/ShieldBonus", header = true },
-    { text = "MaxDex Bonus", header = true },
-    { text = "ArmorCheck Penalty", header = true },
-    { text = "Arcane SpellFailure Chance", header = true },
+    { text = "Armor/Shield Bonus", header = true },
+    { text = "Max Dex Bonus", header = true },
+    { text = "Armor Check Penalty", header = true },
+    { text = "Arcane Spell Failure Chance", header = true },
     { text = "Speed30 ft. 20 ft.", header = true, colspan = 2 },
     { text = "Weight^1^", header = true },
   ],
