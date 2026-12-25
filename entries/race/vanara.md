@@ -25,7 +25,26 @@ publication = "wilderness-origins"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, wisdom = 2, charisma = -2 }
+size = "medium"
+speeds = { land = 30, climb = 20 }
+creature_type = "humanoid"
+subtypes = ["vanara"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Vanaran"]
+bonus_languages = ["Aklo", "Celestial", "Elven", "Gnome", "Goblin", "Sylvan"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "natural-climber", title = "Natural Climber" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "nimble", title = "Nimble" },
+  { key = "prehensile-tail", title = "Prehensile Tail" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Vanaras are intelligent, monkey-like humanoids that live in deep, warm forests and lush jungles. A

@@ -22,7 +22,26 @@ publication = "pathfinder-115-trail-of-the-hunted"
 page = "89"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { intelligence = -2, wisdom = 2 }
+ability_note = "+2 to one physical ability score while shapechanged."
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["shapechanger", "skinwalker"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "spell-like-ability", title = "Spell-Like Ability" },
+  { key = "animal-minded", title = "Animal-Minded" },
+  { key = "change-shape", title = "Change Shape" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Most people believe skinwalkers are half-breeds of lycanthropes, or that they share some slight
@@ -237,7 +256,7 @@ serve aboard pirate ships, where their traits are well appreciated.
 
 _Ability Modifiers_ +2 Wisdom, -2 Intelligence (+2 Constitution while shapechanged)\
 _Alternate Skill Modifiers_ Perception, Swim\
-_Alternate Spell-Like Ability_ [charm animal](ref/spell/charm-animal) (aquatic animals only) 3/day
+_Alternate Spell-Like Ability_ [charm animal](ref/spell/charm-animal) (aquatic animals only) 1/day
 
 ##### Bestial Features
 

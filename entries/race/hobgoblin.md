@@ -19,7 +19,24 @@ publication = "advanced-race-guide"
 page = "120"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, constitution = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["goblinoid"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "Goblin"]
+bonus_languages = ["Draconic", "Dwarven", "Infernal", "Giant", "Orc"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "sneaky", title = "Sneaky" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Fierce and militaristic, hobgoblins survive by conquest. The raw materials to fuel their war

@@ -13,7 +13,26 @@ publication = "pathfinder-111-dreams-of-the-yellow-king"
 page = "87"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -4, constitution = -2, wisdom = 4 }
+size = "medium"
+speeds = { land = 20, swim = 30 }
+creature_type = "aberration"
+subtypes = ["aquatic"]
+senses = [{ sense = "darkvision", range = 60 }, { sense = "low-light vision" }]
+languages = ["Ib"]
+traits = [
+  { key = "ability-scores" },
+  { key = "aquatic", title = "Aquatic" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "amphibious", title = "Amphibious" },
+  { key = "slow-speed", title = "Slow Speed" },
+  { key = "swim-speed", title = "Swim Speed" },
+  { key = "amorphous", title = "Amorphous" },
+  { key = "voiceless", title = "Voiceless" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Living examples of this time-forgotten race may yet exist on distant worlds, or they could be
@@ -53,6 +72,3 @@ required by its spells with thought components.
 
 **Languages:** A being of Ib cannot speak, but is entirely capable of learning and understanding
 languages. The creatures' language, Ib, is a combination of hand gestures and facial expressions.
-
-The curious ears and flabby lips of this sickly green human-shaped ghostly creature frame its
-frog-like face, yet only empty sockets stare from where its eyes should be.

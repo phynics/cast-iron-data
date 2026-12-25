@@ -13,7 +13,33 @@ publication = "blood-of-the-sea"
 page = "16"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = 2, dexterity = 2, constitution = 2, intelligence = -2 }
+size = "medium"
+speeds = { land = 10, swim = 50 }
+creature_type = "monstrous humanoid"
+subtypes = ["aquatic"]
+senses = [{ sense = "blindsense", range = 30 }, { sense = "darkvision", range = 60 }, { sense = "low-light vision" }]
+languages = ["Aquan", "Common"]
+bonus_languages = ["Abyssal", "Aklo", "Draconic", "Giant", "Infernal", "Undercommon"]
+traits = [
+  { key = "ability-scores" },
+  { key = "monstrous-humanoid", title = "Monstrous Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "blindsense", title = "Blindsense" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "keen-scent", title = "Keen Scent" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "natural-armor", title = "Natural Armor" },
+  { key = "slow-speed", title = "Slow Speed" },
+  { key = "swim-speed", title = "Swim Speed" },
+  { key = "powerful-bite", title = "Powerful Bite" },
+  { key = "rain-frenzy", title = "Rain Frenzy" },
+  { key = "amphibious", title = "Amphibious" },
+  { key = "poison-use", title = "Poison Use" },
+  { key = "speak-with-sharks", title = "Speak with Sharks" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Adaros are frightful creatures with the upper bodies of muscular humanoids, the lower bodies of
@@ -66,7 +92,7 @@ remains within its swim speed of the water's surface.
 applying poison to weapons.
 
 **Speak with Sharks:** Adaros can communicate telepathically with sharks to a distance of 100 feet.
-This communication is limited to simple concepts, such as "attack," "come," and "attack,"
+This communication is limited to simple concepts, such as "attack," "come," and "defend."
 
 **Languages:** Adaros begin play speaking Aquan and Common. Adaros with high Intelligence scores can
 choose from the following bonus languages: Abyssal, Aklo, Draconic, Giant, Infernal, and

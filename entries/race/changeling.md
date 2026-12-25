@@ -25,7 +25,26 @@ publication = "blood-of-the-coven"
 page = "13"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = -2, wisdom = 2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["changeling"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "the primary language of their host societies"]
+bonus_languages = ["Aklo", "Draconic", "Dwarven", "Elven", "Giant", "Gnoll", "Goblin", "Orc"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "hag-racial-trait", title = "Hag Racial Trait" },
+  { key = "claws", title = "Claws" },
+  { key = "natural-armor", title = "Natural Armor" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Born of mysterious origins and raised by unknowing foster parents, changelings are the children of
@@ -79,8 +98,21 @@ day, regardless of the spell level.
 
 **Normal Speed:** Changelings have a base speed of 30 feet.
 
-**Hag Racial Trait:** Each changeling inherits a racial trait, depending on her mother's hag type
-(see below).
+**Hag Racial Trait:** Each changeling inherits one of the following racial traits, depending on her
+mother's hag type. (As outsiders, night hags produce half-fiend children, not changelings.)
+
+- _Crawling Skin (Blood Hag):_ The changeling gains a +2 bonus on Disguise checks made to look like
+  specific individuals.
+- _Dead Eyes (Mute Hag):_ One of the changeling's eyes is a solid, dead black (with no whites even
+  at its edges); this gives her a +2 bonus on all saves against gaze attacks and visual illusions.
+- _Frostlaced Flesh (Winter Hag):_ The changeling leaves no tracks in snow, and gains a +2 racial
+  bonus on all saves versus cold effects.
+- _Green Widow (Green Hag):_ The changeling gains a +2 racial bonus on Bluff checks against
+  creatures that are sexually attracted to her.
+- _Hulking Changeling (Annis Hag):_ The changeling gains a +1 racial bonus on melee damage rolls.
+- _Into the Wind (Storm Hag):_ The changeling gains a +1 racial bonus on ranged damage rolls.
+- _Sea Lungs (Sea Hag):_ The changeling can hold her breath for a number of rounds equal to 3 × her
+  Constitution before she risks drowning.
 
 **Claws:** Changelings' fingernails are hard and sharp, granting them two claw attacks (1d4 points
 of damage each).

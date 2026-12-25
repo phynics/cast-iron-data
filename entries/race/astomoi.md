@@ -13,7 +13,25 @@ publication = "bestiary-5"
 page = "37"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = -2, intelligence = 2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["astomoi"]
+senses = [{ sense = "darkvision", range = 60 }, { sense = "scent" }]
+languages = ["Common"]
+bonus_languages = ["Abyssal", "Aklo", "Celestial", "Elven", "Gnome", "Infernal", "Sylvan"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "scent", title = "Scent" },
+  { key = "telepathic-senses", title = "Telepathic Senses" },
+  { key = "sensitive-breath", title = "Sensitive Breath" },
+  { key = "mouthless", title = "Mouthless" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 These mysterious humanoids require no food - indeed, they have no mouths - and they have no eyes
@@ -51,7 +69,8 @@ food and drink; this consumes the nutrients of the meal as though it had been ea
 food useless to others. Astomoi consume potions and other ingested materials in the same fashion.
 Since they never actually ingest anything, they can't normally be exposed to ingested poisons.
 
-**Languages:** Astomoi can choose from the following bonus languages. Astomoi with high Intelligence
-scores can choose from the following bonus languages: .
+**Languages:** Astomoi begin play knowing Common, but as they have no mouths, they cannot speak.
+They have telepathy with a range of 100 feet. Astomoi with high Intelligence scores can choose any
+of the following languages: Abyssal, Aklo, Celestial, Elven, Gnome, Infernal, and Sylvan.
 
 This humanoid appears to be made of darkness, and has no discernible ears, eyes, mouth, or nose.

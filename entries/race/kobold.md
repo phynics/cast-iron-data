@@ -25,7 +25,26 @@ publication = "wilderness-origins"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -4, dexterity = 2, constitution = -2 }
+size = "small"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["reptilian"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Draconic"]
+bonus_languages = ["Common", "Dwarven", "Gnome", "Undercommon"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "small", title = "Small" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "armor", title = "Armor" },
+  { key = "crafty", title = "Crafty" },
+  { key = "light-sensitivity", title = "Light Sensitivity" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Because kobolds identify so passionately with dragons, they strive to reinforce their connection

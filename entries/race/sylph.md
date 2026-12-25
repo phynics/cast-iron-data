@@ -19,7 +19,26 @@ publication = "advanced-race-guide"
 page = "156"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, constitution = -2, intelligence = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "outsider"
+subtypes = ["native"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "Auran"]
+bonus_languages = ["Aquan", "Dwarven", "Elven", "Gnome", "Halfling", "Ignan", "Terran"]
+traits = [
+  { key = "ability-scores" },
+  { key = "native-outsider", title = "Native Outsider" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "spell-like-ability", title = "Spell-Like Ability" },
+  { key = "energy-resistance", title = "Energy Resistance" },
+  { key = "air-affinity", title = "Air Affinity" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Born from the descendants of humans and beings of elemental air such as djinn, sylphs are a shy and

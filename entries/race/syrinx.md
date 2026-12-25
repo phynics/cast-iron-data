@@ -16,7 +16,26 @@ publication = "inner-sea-bestiary"
 page = "51"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = -2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30, fly = 60 }
+fly_maneuverability = "average"
+creature_type = "humanoid"
+senses = [{ sense = "low-light vision" }, { sense = "darkvision", range = 60 }]
+languages = ["Syrinx"]
+bonus_languages = ["Auran", "Azlant", "Celestial", "Strix", "Infernal"]
+traits = [
+  { key = "ability-scores" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "flight", title = "Flight" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "nocturnal", title = "Nocturnal" },
+  { key = "pride", title = "Pride" },
+  { key = "speak-with-avians", title = "Speak with Avians" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 From lofty monastery-cities entrenched in soaring cliff sides and high mountain valleys, the syrinx

@@ -13,7 +13,20 @@ publication = "bestiary-5"
 page = "66"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, constitution = 2, intelligence = -2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["dark folk"]
+senses = [{ sense = "see in darkness" }]
+traits = [
+  { key = "ability-scores" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "see-in-darkness", title = "See in Darkness" },
+  { key = "light-sensitivity", title = "Light Sensitivity" },
+  { key = "death-throes", title = "Death Throes" },
+]
 +++
 
 The name "caligni" is an ancient term for the races now collectively known as dark folk, sometimes

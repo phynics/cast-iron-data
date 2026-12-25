@@ -28,7 +28,27 @@ publication = "blood-of-the-beast"
 page = "24"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, constitution = -2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["tengu"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Tengu"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "senses", title = "Senses" },
+  { key = "sneaky", title = "Sneaky" },
+  { key = "gifted-linguist", title = "Gifted Linguist" },
+  { key = "swordtrained", title = "Swordtrained" },
+  { key = "natural-weapon", title = "Natural Weapon" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Tengus are a race of wingless avian humanoids with humanoid hands, clawed feet, and a beak that

@@ -19,7 +19,24 @@ publication = "people-of-the-stars"
 page = "12"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -2, constitution = 2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+senses = [{ sense = "low-light vision" }]
+languages = ["Triaxian"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "keen-senses", title = "Keen Senses" },
+  { key = "bonus-feat", title = "Bonus Feat" },
+  { key = "seasoned", title = "Seasoned" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Triaxians, the race of humanoids native to Triaxus, have developed an amazing physiological
@@ -48,6 +65,10 @@ for the most part they must understand each other through history.
 ### Triaxian Racial Traits
 
 **+2 Constitution, +2 Wisdom, -2 Strength:** Triaxians are a hardy and wily, but also somewhat weak.
+
+**Medium:** Triaxians are Medium creatures and have no bonuses or penalties due to their size.
+
+**Normal Speed:** Triaxians have a base speed of 30 feet.
 
 **Low-Light Vision:** Triaxians can see twice as far as humans in conditions of dim light.
 

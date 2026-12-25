@@ -19,7 +19,27 @@ publication = "inner-sea-races"
 page = "244"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 4, wisdom = -2, charisma = -2 }
+size = "small"
+speeds = { land = 20, climb = 30 }
+creature_type = "humanoid"
+subtypes = ["goblinoid"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Goblin"]
+bonus_languages = ["Common", "Draconic", "Dwarven", "Gnoll", "Gnome", "Halfling", "Orc"]
+traits = [
+  { key = "ability-scores" },
+  { key = "small", title = "Small" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "slow-speed", title = "Slow Speed" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "acrobatic", title = "Acrobatic" },
+  { key = "fearless", title = "Fearless" },
+  { key = "natural-climber", title = "Natural Climber" },
+  { key = "prehensile-tail", title = "Prehensile Tail" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Monkey goblins are an offshoot of the goblin race adapted for life in the high leafy canopies of

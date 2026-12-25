@@ -25,7 +25,26 @@ publication = "wilderness-origins"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, constitution = -2, charisma = 2 }
+size = "small"
+speeds = { land = 30, fly = 40 }
+fly_maneuverability = "poor"
+creature_type = "fey"
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Sylvan"]
+bonus_languages = ["Draconic", "Elven", "Goblin", "Halfling", "Orc"]
+traits = [
+  { key = "ability-scores" },
+  { key = "fey", title = "Fey" },
+  { key = "small", title = "Small" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "flight", title = "Flight" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "natural-armor", title = "Natural Armor" },
+  { key = "spell-like-abilities", title = "Spell-Like Abilities" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 According to some fey ballads, gathlains were one of the first peoples awakened in the First World,

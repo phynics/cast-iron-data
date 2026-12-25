@@ -16,7 +16,27 @@ publication = "plane-hoppers-handbook"
 page = "15"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = 2, dexterity = -2, intelligence = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "outsider"
+subtypes = ["native"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "either Celestial or Infernal"]
+bonus_languages = ["Abyssal", "Aquan", "Auran", "Celestial", "Ignan", "Infernal", "Terran"]
+traits = [
+  { key = "ability-scores" },
+  { key = "native-outsider", title = "Native Outsider" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "skilled", title = "Skilled" },
+  { key = "spell-like-ability", title = "Spell-Like Ability" },
+  { key = "aphorite-resistances", title = "Aphorite Resistances" },
+  { key = "crystalline-dust", title = "Crystalline Dust" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 The primary inhabitants of the perfect city of Axis are the race known as axiomites, outsiders born

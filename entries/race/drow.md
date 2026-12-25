@@ -25,7 +25,30 @@ publication = "wilderness-origins"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, constitution = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["elf"]
+senses = [{ sense = "darkvision", range = 120 }]
+languages = ["Elven", "Undercommon"]
+bonus_languages = ["Abyssal", "Aklo", "Aquan", "Common", "Draconic", "Gnome", "Goblin", "Sakvroth"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "superior-darkvision", title = "Superior Darkvision" },
+  { key = "drow-immunities", title = "Drow Immunities" },
+  { key = "keen-senses", title = "Keen Senses" },
+  { key = "poison-use", title = "Poison Use" },
+  { key = "spell-resistance", title = "Spell Resistance" },
+  { key = "spell-like-abilities", title = "Spell-Like Abilities" },
+  { key = "light-blindness", title = "Light Blindness" },
+  { key = "weapon-familiarity", title = "Weapon Familiarity" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Cruel and cunning, drow are a dark reflection of the elven race. Also called dark elves, they dwell

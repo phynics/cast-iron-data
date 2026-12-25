@@ -13,7 +13,25 @@ publication = "bestiary-5"
 page = "70"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = -2, constitution = 2, wisdom = 2 }
+size = "medium"
+speeds = { land = 20, swim = 30 }
+creature_type = "humanoid"
+subtypes = ["deep one", "human"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Aklo", "Common"]
+bonus_languages = ["Abyssal", "Aquan", "Dwarven", "Elven", "Giant", "Gnome", "Goblin", "Halfling", "Orc", "Undercommon"]
+traits = [
+  { key = "ability-scores" },
+  { key = "slow", title = "Slow" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "natural-armor", title = "Natural Armor" },
+  { key = "final-change", title = "Final Change" },
+  { key = "sea-longing", title = "Sea Longing" },
+  { key = "take-to-the-water", title = "Take to the Water" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Deep one hybrids are the spawn of humans and [deep ones](ref/subtype/deep-one). They are most

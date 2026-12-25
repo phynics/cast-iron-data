@@ -25,7 +25,23 @@ publication = "inner-sea-bestiary"
 page = "3"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, intelligence = 2, charisma = -2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["android"]
+senses = [{ sense = "darkvision", range = 60 }, { sense = "low-light vision" }]
+languages = ["Common"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores" },
+  { key = "exceptional-senses", title = "Exceptional Senses" },
+  { key = "constructed", title = "Constructed" },
+  { key = "emotionless", title = "Emotionless" },
+  { key = "nanite-surge", title = "Nanite Surge" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 The artificially constructed humanoids known as androids are as much a miracle of technological

@@ -16,7 +16,30 @@ publication = "wilderness-origins"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = 2, intelligence = -2, wisdom = 2 }
+size = "small"
+speeds = { land = 20 }
+creature_type = "plant"
+subtypes = ["leshy"]
+senses = [{ sense = "darkvision", range = 60 }, { sense = "low-light vision" }]
+languages = ["Common", "Sylvan"]
+bonus_languages = ["Aquan", "Auran", "Aklo", "Elven", "Gnome", "Goblin", "Terran", "Undercommon"]
+traits = [
+  { key = "ability-scores" },
+  { key = "leshy", title = "Leshy" },
+  { key = "small", title = "Small" },
+  { key = "slow-speed", title = "Slow Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "pass-without-trace", title = "Pass without Trace" },
+  { key = "change-shape", title = "Change Shape" },
+  { key = "plantspeech", title = "Plantspeech" },
+  { key = "verdant-burst", title = "Verdant Burst" },
+  { key = "unassuming-foliage", title = "Unassuming Foliage" },
+  { key = "climber", title = "Climber" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Vine leshys are born by ritual, called forth when a druid channels a nature spirit into a plant's
@@ -138,9 +161,9 @@ this plant life has no significant effect on movement and withers and dies withi
 
 **Climber:** Vine leshys gain a +2 racial bonus on Climb checks.
 
-**Languages:** Vine Leshys begin play speaking Common and Sylvan. Vine Leshys with high Intelligence
-scores can choose from the following bonus languages: Aquan, Auran, Aklo, Elven, Gnome, Goblin,
-Terran, and or Undercommon.
+**Languages:** Vine leshys begin play speaking Common and Sylvan. Vine leshys with high Intelligence
+scores can choose from the following: Aquan, Auran, Aklo, Elven, Gnome, Goblin, Terran, or
+Undercommon.
 
 ## Favored Class Options {#favored-class-options}
 

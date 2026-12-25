@@ -13,7 +13,24 @@ publication = "bestiary-6"
 page = "242"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = 2, intelligence = -2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["shapechanger"]
+senses = [{ sense = "low-light vision" }, { sense = "scent" }]
+languages = ["Common", "Rougarou"]
+bonus_languages = ["Aklo", "Elven", "Gnoll", "Gnome", "Goblin", "Sylvan"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "senses", title = "Senses" },
+  { key = "change-shape", title = "Change Shape" },
+  { key = "natural-weapon", title = "Natural Weapon" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Rougarous are wolf-headed humanoids who can transform into wolves. While this sometimes confuses
@@ -49,6 +66,6 @@ ability.
 **Natural Weapon:** Rougarous have a bite attack that deals 1d4 points of damage. This is a
 secondary attack if a rougarou wields a manufactured weapon.
 
-**Languages:** Rougarous begin play speaking Common and Rougarou. Rougarous with high Intelligence
-scores can choose from the following bonus languages: Aklo, Elven, Gnoll, Gnome, Goblin, and or
+**Languages:** Rougarous speak Common and their own racial language of Rougarou. Rougarous with high
+Intelligence scores can choose from these bonus languages: Aklo, Elven, Gnoll, Gnome, Goblin, or
 Sylvan.

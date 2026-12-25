@@ -34,7 +34,22 @@ publication = "ultimate-wilderness"
 page = "31"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_choice = 2
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["human"]
+languages = ["Common", "their ethnic language"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores", title = "Attributes", entry = "ref/racial-trait/human/attributes" },
+  { key = "medium", title = "Medium", entry = "ref/racial-trait/human/medium" },
+  { key = "normal-speed", title = "Normal Speed", entry = "ref/racial-trait/human/normal-speed" },
+  { key = "bonus-feat", title = "Bonus Feat", entry = "ref/racial-trait/human/bonus-feat" },
+  { key = "skilled", title = "Skilled", entry = "ref/racial-trait/human/skilled" },
+  { key = "languages", title = "Languages", entry = "ref/racial-trait/human/languages" },
+]
 +++
 
 Humans possess exceptional drive and a great capacity to endure and expand, and as such are

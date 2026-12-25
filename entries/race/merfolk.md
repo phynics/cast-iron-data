@@ -22,7 +22,26 @@ publication = "bestiary"
 page = "204"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, constitution = 2, charisma = 2 }
+size = "medium"
+speeds = { land = 5, swim = 50 }
+creature_type = "humanoid"
+subtypes = ["aquatic"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Aquan"]
+bonus_languages = ["Aboleth", "Aklo", "Draconic", "Elven", "Sylvan"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "slow-speed", title = "Slow Speed" },
+  { key = "aquatic", title = "Aquatic" },
+  { key = "amphibious", title = "Amphibious" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "armor", title = "Armor" },
+  { key = "legless", title = "Legless" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Merfolk are among the best known and yet the least understood of the aquatic races. Folklore is

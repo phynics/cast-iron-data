@@ -13,7 +13,26 @@ publication = "blood-of-the-sea"
 page = "14"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = 2, dexterity = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 5, swim = 40 }
+creature_type = "outsider"
+senses = [{ sense = "darkvision", range = 60 }, { sense = "low-light vision" }]
+languages = ["Aquan", "Common"]
+bonus_languages = ["Aboleth", "Aklo", "Celestial", "Draconic", "Elven", "Gnome", "Sylvan"]
+traits = [
+  { key = "ability-scores" },
+  { key = "outsider", title = "Outsider" },
+  { key = "medium", title = "Medium" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "natural-armor", title = "Natural Armor" },
+  { key = "slow-speed", title = "Slow Speed" },
+  { key = "swim-speed", title = "Swim Speed" },
+  { key = "spell-like-ability", title = "Spell-Like Ability" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Tritons first came to Golarion centuries ago from the Plane of Water, but most of them now consider

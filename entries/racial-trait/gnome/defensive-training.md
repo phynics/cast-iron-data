@@ -25,4 +25,4 @@ kind = "racial_trait"
 alternate = false
 +++
 
-Gnomes get a +4 dodge bonus to their AC against monsters of the giant type.
+Gnomes get a +4 dodge bonus to their AC against monsters of the giant subtype.

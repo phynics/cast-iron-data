@@ -13,7 +13,22 @@ publication = "isles-of-the-shackles"
 page = "51"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, constitution = 2, intelligence = -2 }
+size = "medium"
+creature_type = "humanoid"
+senses = [{ sense = "low-light vision" }]
+languages = ["Kuru"]
+bonus_languages = ["Abyssal", "Common", "Polyglot", "Undercommon"]
+traits = [
+  { key = "ability-scores" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "blood-courage", title = "Blood Courage" },
+  { key = "cannibalistic-vitality", title = "Cannibalistic Vitality" },
+  { key = "light-sensitivity", title = "Light Sensitivity" },
+  { key = "natural-weapon", title = "Natural Weapon" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Kuru are savage natives of the Shackles, dreadfully transformed by their loathsome "goddess," the

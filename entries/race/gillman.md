@@ -25,7 +25,26 @@ publication = "inner-sea-races"
 page = "243"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = 2, wisdom = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 30, swim = 30 }
+creature_type = "humanoid"
+subtypes = ["aquatic"]
+languages = ["Common", "Aboleth"]
+bonus_languages = ["Aklo", "Aquan", "Draconic", "Elven"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "aquatic", title = "Aquatic" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "swim-speed", title = "Swim Speed" },
+  { key = "amphibious", title = "Amphibious" },
+  { key = "enchantment-resistance", title = "Enchantment Resistance" },
+  { key = "servitor", title = "Servitor" },
+  { key = "water-dependent", title = "Water Dependent" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Gillmen descended from humans hurled into the sea when Earthfall shattered Azlant. Aboleths captured
@@ -72,7 +91,7 @@ domination by the aboleths has made them weak-willed.
 
 **Medium:** Gillmen are Medium creatures and have no bonuses or penalties due to their size.
 
-**Humanoid:** Gillmen are humanoids with the aquatic subtype.
+**Aquatic:** Gillmen are humanoids with the aquatic subtype.
 
 **Normal Speed:** Gillmen have a base speed of 30 feet on land.
 
@@ -83,6 +102,12 @@ and always treat Swim as a class skill.
 
 **Enchantment Resistance:** Gillmen gain a +2 racial saving throw bonus against non-aboleth
 enchantment spells and effects, but take a -2 penalty on such saving throws against aboleth sources.
+
+**Servitor:** Gillmen serve the dark, unfathomable schemes of the reclusive aboleths, but unless the
+gillmen go against the orders of their aboleth masters (which are often unknown to them, masked in
+the form of hidden memories triggered by key events), they are free to act as they wish. In a
+campaign, these orders are wholly up to the GM, meaning the player of a gillman character cedes some
+elements of self-control when it best serves the story of the campaign.
 
 **Water Dependent:** A gillman's body requires constant submersion in fresh or salt water. Gillmen
 who spend more than 1 day without fully submerging themselves in water risk internal organ failure,

@@ -13,7 +13,30 @@ publication = "blood-of-the-sea"
 page = "17"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 4, intelligence = -2, wisdom = -2, charisma = -2 }
+size = "small"
+speeds = { land = 15, swim = 30 }
+creature_type = "aberration"
+subtypes = ["aquatic"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Aquan"]
+bonus_languages = ["Aklo", "Common", "Goblin"]
+traits = [
+  { key = "ability-scores" },
+  { key = "aberration", title = "Aberration" },
+  { key = "small", title = "Small" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "natural-armor", title = "Natural Armor" },
+  { key = "slow-speed", title = "Slow Speed" },
+  { key = "swim-speed", title = "Swim Speed" },
+  { key = "jet", title = "Jet" },
+  { key = "bite", title = "Bite" },
+  { key = "tangling-tentacles", title = "Tangling Tentacles" },
+  { key = "amphibious", title = "Amphibious" },
+  { key = "sneaky", title = "Sneaky" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 A grindylow looks like a wide-mouthed goblin from the waist up and a writhing, slimy octopus from

@@ -22,7 +22,26 @@ publication = "inner-sea-bestiary"
 page = "14"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = 2, intelligence = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "plant"
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Sylvan"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "natural-armor", title = "Natural Armor" },
+  { key = "plant", title = "Plant" },
+  { key = "delicious", title = "Delicious" },
+  { key = "natural-magic", title = "Natural Magic" },
+  { key = "seed", title = "Seed" },
+  { key = "light-dependent", title = "Light Dependent" },
+  { key = "past-life-knowledge", title = "Past-Life Knowledge" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 The first ghorans came into being thousands of years ago during a great war between two nations

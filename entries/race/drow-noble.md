@@ -13,7 +13,14 @@ publication = "bestiary"
 page = "115"
 
 [fields]
-kind = "none"
+kind = "race"
+base_race = "ref/race/drow"
+ability_modifiers = { dexterity = 4, constitution = -2, intelligence = 2, wisdom = 2, charisma = 2 }
+traits = [
+  { key = "ability-scores" },
+  { key = "spell-resistance", title = "Spell Resistance" },
+  { key = "spell-like-abilities", title = "Spell-Like Abilities" },
+]
 +++
 
 About one out of every 20 [drow](ref/race/drow) is gifted with special powers from birth - the

@@ -19,7 +19,22 @@ publication = "inner-sea-bestiary"
 page = "25"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { intelligence = 2 }
+ability_note = "Male lashunta also have +2 Strength and -2 Wisdom, female lashunta +2 Charisma and -2 Constitution."
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+languages = ["Lashunta", "Elven"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores" },
+  { key = "sexual-dimorphism", title = "Sexual Dimorphism" },
+  { key = "lashunta-magic", title = "Lashunta Magic" },
+  { key = "knowledgeable", title = "Knowledgeable" },
+  { key = "limited-telepathy", title = "Limited Telepathy" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 The lashunta are race of humanoids native to Castrovel that exhibit a curious sexual dimorphism. The

@@ -34,7 +34,27 @@ publication = "ultimate-wilderness"
 page = "31"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_choice = 2
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["elf", "human"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Elven"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores", title = "Attributes", entry = "ref/racial-trait/half-elf/attributes" },
+  { key = "medium", title = "Medium", entry = "ref/racial-trait/half-elf/medium" },
+  { key = "normal-speed", title = "Normal Speed", entry = "ref/racial-trait/half-elf/normal-speed" },
+  { key = "low-light-vision", title = "Low-Light Vision", entry = "ref/racial-trait/half-elf/low-light-vision" },
+  { key = "adaptability", title = "Adaptability", entry = "ref/racial-trait/half-elf/adaptability" },
+  { key = "elf-blood", title = "Elf Blood", entry = "ref/racial-trait/half-elf/elf-blood" },
+  { key = "elven-immunities", title = "Elven Immunities", entry = "ref/racial-trait/half-elf/elven-immunities" },
+  { key = "keen-senses", title = "Keen Senses", entry = "ref/racial-trait/half-elf/keen-senses" },
+  { key = "multitalented", title = "Multitalented", entry = "ref/racial-trait/half-elf/multitalented" },
+  { key = "languages", title = "Languages", entry = "ref/racial-trait/half-elf/languages" },
+]
 +++
 
 Elves have long drawn the covetous gazes of other races. Their generous lifespans, magical affinity,

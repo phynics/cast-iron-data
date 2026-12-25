@@ -25,7 +25,26 @@ publication = "dragon-empires-primer"
 page = "5"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = -2, intelligence = 2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["samsaran"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Samsaran"]
+bonus_languages = ["any human language", "Abyssal", "Aquan", "Auran", "Celestial", "Draconic", "Giant", "Ignan", "Infernal", "Nagaji", "Tengu", "Terran"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "lifebound", title = "Lifebound" },
+  { key = "samsaran-magic", title = "Samsaran Magic" },
+  { key = "shards-of-the-past", title = "Shards of the Past" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Mysterious humanoids with pale blue flesh and transparent blood like the waters of a trickling

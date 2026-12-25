@@ -13,7 +13,26 @@ publication = "blood-of-the-sea"
 page = "10-11"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, intelligence = -2, wisdom = 2 }
+size = "medium"
+speeds = { land = 10, swim = 60 }
+creature_type = "humanoid"
+subtypes = ["aquatic"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Aquan", "Common"]
+bonus_languages = ["Aklo", "Draconic", "Elven", "Giant", "Gnome", "Goblin", "Halfling"]
+traits = [
+  { key = "ability-scores" },
+  { key = "aquatic", title = "Aquatic" },
+  { key = "medium", title = "Medium" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "natural-armor", title = "Natural Armor" },
+  { key = "slow-speed", title = "Slow Speed" },
+  { key = "fast-swimmer", title = "Fast Swimmer" },
+  { key = "amphibious", title = "Amphibious" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Though unsettling in appearance - at least to most surface races - locathahs are friendly and
@@ -63,7 +82,7 @@ exactly. PC locathahs have the following racial traits.
 **+2 Dexterity, +2 Wisdom, -2 Intelligence:** Locathahs are agile and intuitive, but they are more
 interested in travel and experiences than in academia.
 
-**Humanoid:** Locathahs are humanoids with the aquatic subtype.
+**Aquatic:** Locathahs are humanoids with the aquatic subtype.
 
 **Medium:** Locathahs are Medium creatures and have no bonuses or penalties due to their size.
 
