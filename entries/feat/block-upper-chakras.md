@@ -13,14 +13,15 @@ page = "28"
 
 [fields]
 kind = "feat"
-prerequisites = "Block Chakras, Psychic Sensitivity, ki pool, character level 8th."
+prerequisites = "Block Chakras, Psychic Sensitivity or levels in an occult class, brawler's flurry or flurry of blows class feature, ki pool, character level 8th."
 prerequisite_feats = ["ref/feat/block-chakras", "ref/feat/psychic-sensitivity"]
 benefit = "When you use Block Chakras, you can also select from the heart, throat, brow, and crown chakras, as long as you can open the chosen chakra yourself, with the following effects."
 +++
 
 You can block additional chakras.\
 **Prerequisites:** [Block Chakras](ref/feat/block-chakras),
-[Psychic Sensitivity](ref/feat/psychic-sensitivity), ki pool, character level 8th.\
+[Psychic Sensitivity](ref/feat/psychic-sensitivity) or levels in an occult class, brawler's flurry
+or flurry of blows class feature, ki pool, character level 8th.\
 **Benefit:** When you use Block Chakras, you can also select from the heart, throat, brow, and crown
 [chakras](ref/rule/activating-chakras), as long as you can open the chosen chakra yourself, with the
 following effects.

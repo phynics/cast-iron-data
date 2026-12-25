@@ -14,12 +14,12 @@ page = "8"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Arcing Weapon."
+prerequisites = "Arcing Weapon, diverse training class feature."
 prerequisite_feats = ["ref/feat/arcing-weapon"]
 +++
 
 You can channel magical power through your weapon to devastating effect.\
-**Prerequisites:** [Arcing Weapon](ref/feat/arcing-weapon).
+**Prerequisites:** [Arcing Weapon](ref/feat/arcing-weapon), diverse training class feature.
 
 As a standard action, you can cast a spell with an area of effect and a duration of instantaneous,
 such as [fireball](ref/spell/fireball), and release it through your melee weapon as part of a melee

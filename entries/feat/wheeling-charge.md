@@ -14,14 +14,15 @@ page = "50"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Mounted Combat, Ride 5 ranks, Lastwall affinity."
-prerequisite_feats = ["ref/feat/mounted-combat"]
+prerequisites = "Mounted Combat, Ride-By Attack, Ride 5 ranks, Lastwall affinity."
+prerequisite_feats = ["ref/feat/mounted-combat", "ref/feat/ride-by-attack"]
 benefit = "When you are mounted and use the charge action, your mount can make one turn of up to 90 degrees as part of the move, as long as each part of the move is at least 10 feet. You may make an attack during any part of this move. Your total movement for the round can't exceed double your mounted speed. Allied creatures do not impede your charge, though you cannot attack from or end your move in an ally's space."
 normal = "You cannot turn when making a charge."
 +++
 
 Your mount moves with ease across battlefields.\
-**Prerequisites:** [Mounted Combat](ref/feat/mounted-combat), Ride 5 ranks, Lastwall affinity.\
+**Prerequisites:** [Mounted Combat](ref/feat/mounted-combat),
+[Ride-By Attack](ref/feat/ride-by-attack), Ride 5 ranks, Lastwall affinity.\
 **Benefit:** When you are mounted and use the [charge](ref/rule/charge) action, your mount can make
 one turn of up to 90 degrees as part of the move, as long as each part of the move is at least 10
 feet. You may make an attack during any part of this move. Your total movement for the round can't
