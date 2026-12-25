@@ -165,28 +165,3 @@ Trickery\
 >
 > - _[Draconic Ally](ref/spell/draconic-ally)_ can be prepared as a 3rd-level spell
 > - _[Tail Strike](ref/spell/tail-strike)_ can be prepared as a 4th-level spell
-
-## Description
-
-Left to fend for himself after his birth, Dahak roamed the fields of primeval Hell. He eventually
-emerged and came into contact with his siblings - the numerous draconic divinities living under
-[Apsu's](ref/faith/apsu) guiding talons. Irrational rage filled Dahak at the prosperity and
-friendship those deities shared, and so he shattered each of them in turn. He then ensured that they
-returned as mortals to be tormented again. Each of the broken deities filled the Material Plane with
-countless draconic progeny, which became the first metallic dragons.
-
-Apsu eventually confronted his wayward son and found that Dahak hunted the metallic dragons for
-sport. Father and son warred in a terrifying aerial battle, flying between worlds, with Dahak slowly
-gaining the upper hand. Only the metallic dragons' intervention turned the tide, and Apsu wrestled
-Dahak to the surface of the Material Plane and irrevocably scarred the raging dragon. But before
-Apsu could strike the final blow, his mother intervened, saving her son and betraying the noble
-Apsu. Dahak escaped, along with the first chromatic dragons.
-
-Few willingly serve in what constitutes Dahak's church, as most who learn of the Endless Destruction
-are revolted by what he represents. The dictates of Dahak require the application of overwhelming
-force to defeat one's enemies. These beliefs differ from [Rovagug's](ref/faith/rovagug) uncontrolled
-raging, as Dahak is capable of periods of civility and discussion. He often broods during such
-times - right up until he undertakes a violent rampage. The church of Dahak is similar, especially
-on Golarion where it is currently engaged in a "civil" phase. Dahak's Golarion-based clergy will
-turn on others only when their enemies have sufficiently aggravated them, or Dahak's own divine
-messages shift fully toward destruction.

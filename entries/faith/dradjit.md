@@ -48,9 +48,3 @@ kind = "none"
 > 1. [spiritual weapon](ref/spell/spiritual-weapon)
 > 1. [extended](ref/feat/extend-spell) [greater magic fang](ref/spell/magic-fang-greater)
 > 1. [form of the dragon I](ref/spell/form-of-the-dragon-1)
-
-## Description
-
-Dradjit the Godslayer was once a sycophantic servant of a now-dead rakshasa immortal who boasted
-three crimson draconic heads. She betrayed her master, then ripped out his teeth to craft a
-necklace, which is said to fuel her immortality.

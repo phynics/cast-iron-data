@@ -36,16 +36,6 @@ kind = "none"
 **Centers of Worship** Hongal, Hwanggot, Tianjing\
 **Nationality** Tian-Hwan
 
-## Description
-
-Kofusachi, the Laughing God, is the deity of happiness, prosperity, and abundance. His blessing is
-invoked when a child is born, at weddings, before business deals, and at the beginning of long
-journeys. He is depicted as a plump, bald man, always smiling, with bare, calloused feet, a walking
-stick in hand, and a dog at his heels. An incurable wanderer and inveterate libertine, Kofusachi has
-taken numerous gods and goddesses as lovers. Though his wanderlust always keeps such relationships
-from becoming too serious, Kofusachi is fast friends with [Daikitsu](ref/faith/daikitsu),
-[Desna](ref/faith/desna), and [Shelyn](ref/faith/shelyn).
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

@@ -42,9 +42,3 @@ kind = "none"
 > 1. [bloodbath](ref/spell/bloodbath)
 > 1. [fear](ref/spell/fear)
 > 1. [blade barrier](ref/spell/blade-barrier)
-
-## Description
-
-Ananshea is rash when initially provoked, but calculated when it comes to planning the demise of a
-foe. Ananshea rules a walled portion of Xibalba filled with obscene traps and violent creatures
-utterly dedicated to The Skin That Walks on Teeth.

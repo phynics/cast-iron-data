@@ -48,8 +48,3 @@ kind = "none"
 > 1. [hideous laughter](ref/spell/hideous-laughter)
 > 1. [unholy blight](ref/spell/unholy-blight)
 > 1. [foster hatred](ref/spell/foster-hatred)
-
-## Description
-
-The foul-smelling Desecrator claims to have committed blasphemy against every good and neutral god
-in existence, and to have danced on the graves of the 10,000 saints.

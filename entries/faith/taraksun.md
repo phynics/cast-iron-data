@@ -45,10 +45,3 @@ kind = "none"
 > 1. [deep slumber](ref/spell/deep-slumber)
 > 1. [night terrors](ref/spell/night-terrors)
 > 1. [dream voyage](ref/spell/dream-voyage)
-
-## Description
-
-The Awakener of Wrath is born in the dreaming minds of those whose anger has no outlet, particularly
-those who have been imprisoned or oppressed to the point of losing all hope. He appears as a
-headless, four-armed man; countless screaming faces swirl in the roiling cloud of black smoke
-spewing from the ragged stump of his neck.

@@ -72,27 +72,6 @@ kind = "none"
 >
 > - [Shaper of Reality](ref/trait/shaper-of-reality)
 
-## Description
-
-From the elegant flower that draws in the bee to the bioluminescent lures that call deep-sea fish to
-the slaughter, seduction is an integral part of the natural world, bringing both pleasure and pain.
-No creature embodies this idea better than the Green Mother.
-
-The Green Mother resembles a beautiful humanoid woman with bark-like skin and green hair, her
-features a constantly shifting mix of elf, dryad, and nymph. As befits the Eldest most associated
-with simplistic human ideas of nature, her body regularly changes to incorporate natural features:
-hands becoming gnarled roots, hair becoming a literal waterfall, or skin suddenly becoming a
-mirror-smooth pond capable of sucking in and drowning an unfortunate lover.
-
-Travelers from beyond the First World are often quick to cast the Green Mother in one of two lights:
-either as the villainous temptress of morality plays or as the equally deadly seductress of bawdy
-tales (contributing to such thinly veiled sobriquets as "the Feasting Flower" and "the Hungry
-Blossom"). Yet the Green Mother is not merely a creature of lust. Rather, she is the seduction of
-nature incarnate, the caution to the unwary. She is the rolling landscape that calls to the
-wanderer, the primal need that leads salmon to spawn and die, the mantis gnawing on the corpse of
-her mate. She is both the flower's bloom and the inevitable death that follows. To attempt to define
-her via mortal concepts of morality is to miss the point entirely.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

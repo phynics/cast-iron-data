@@ -63,25 +63,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 20\
-The eternal prankster, Picoperi finds delight in the simplest of jokes and finds existence a
-never-ending series of surprises. He can take any form that best suits his capers, but when he
-appears to mortals, he typically does so as a young boy with brown skin and wildly curling black
-hair. His delicate features, graceful limbs, and pointed ears suggest elven ancestry, and he is
-never seen without his telltale woven wool vest dyed bright green and yellow and worked with images
-of llamas, tree frogs, and snakes.
-
-Good folk who look at the world with wonder and delight often pay homage to Picoperi. Inventors,
-particularly alchemists who use ingredients derived from jungle plants, sometimes let Picoperi's
-love of surprises guide them to new discoveries.
-
-Picoperi takes great delight in taunting the forces of evil. In battle, he prefers ambushes and
-traps over forward charges, and he poisons his victims with darts that cause uncontrollable laughter
-and dreamy euphoria. Legend tells that thousands of years ago, [Urxehl](ref/faith/urxehl) smiled at
-one of Picoperi's jokes, and the demon lord has sought to destroy the merry trickster ever since.
-
-Picoperi lives in the heart of a kapok tree on Elysium. Though the tree looks small from the
-outside, the inside holds a network of comfortable rooms carved into the tree's trunk.

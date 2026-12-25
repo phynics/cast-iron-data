@@ -63,10 +63,3 @@ kind = "none"
 > All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they
 > grant are less complex than those granted by demon lords, manifesting as
 > [spell-like abilities](ref/umr/spell-like-abilities) usable twice per day each.
-
-## Description
-
-The prolific killer known as Nightripper claimed to have murdered 953 innocents, and it took 13
-attempts to finally execute him. He retains his living memories still in his role as
-[Lamashtu's](ref/faith/lamashtu) favored torturer and assassin. He appears as a hideously burned and
-mutilated sword-wielding human wrapped in blood-soaked strips of black cloth.

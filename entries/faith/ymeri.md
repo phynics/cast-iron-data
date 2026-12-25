@@ -44,9 +44,3 @@ kind = "none"
 > ### Traits
 >
 > - [Affinity for the Elements](ref/trait/affinity-for-the-elements)
-
-## Description
-
-**Sources:** Inner Sea World Guide pg 233\
-Ymeri is constantly at war with the other denizens of the plane of fire. Her wrath is as terrible as
-the greatest of volcanoes.

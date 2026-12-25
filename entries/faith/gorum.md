@@ -240,42 +240,6 @@ the Mammoth Lords, River Kingdoms\
 >   with them when they use wild shape; druids interested in metal armor acquire a set for a
 >   specific beast form and have allies or slaves put it on them when it is time to fight.
 
-## Description
-
-**Sources:** Inner Sea Gods pg 61\
-Said to have been born from the first battles between humans and orcs, Gorum appears as a suit of
-spiked plate armor with blazing red eyes. Though claimed by half-orcs, humans, and orcs as one of
-their own, the god cares nothing for these divisions except insofar as they relate to battle and
-strife. He believes in strength and power, the verdict of the sword, and the music of clashing iron.
-He does not favor good or evil, and the only right he confers upon mortals is the right to fight for
-their next breath. As long as people struggle against themselves and each other, Gorum's teachings
-live on. The greatest moments in a Gorumite's life are those spent locked in close combat, with
-every moment threatening annihilation; all else is dull and dreary.
-
-When the dwarves drove the orcs upward out of the Darklands and onto the surface world in their
-legendary Quest for Sky, the savage hordes fought with primitive human tribes that were all that
-remained of the broken human empires. In an era of conflict and bloodshed, new pains and passions
-unknown in all the centuries before broke forth in mortal souls and carved themselves in broken
-flesh. Before this conflict, his name was not known, but as human clashed with orc, Gorum rose into
-prominence as the divine personification of horrible, exhilarating war. Wherever was has risen
-throughout the world ever since, Gorum has been there to inspire mortals to greatness on the
-battlefield. Under his iron gaze, the worthy find glory - and those who fall are forgotten.
-
-Gorum's priests believe that if the world ever became free of war, his spirit would abandon Golarion
-in disgust, but he would eagerly return should mortals ever take up arms again. Despite advances in
-magic, technology, and the tools of war, Our Lord in Iron is remarkably constant, for his focus is
-on battle itself, not the reasons for it or the types of weapons used. Whether a battle is between
-orcs and humans, goblins and dwarves, or elves and creatures from beyond the stars, Gorum is there
-to glory in the vital energy of conflict.
-
-Artistic depictions of Gorum are uncommon, as his followers prefer mighty deeds and boastful words
-to quieter, more permanent works of art. Of the depictions that are created, however, his image,
-shape, or shadow is often drawn in blood or hammered together out of scraps of metal. A few temples
-with forges have molds for casting weapons, and the spillover channels in the molds lead to
-hand-sized receptacles shaped like spiked, armored men with Gorum's symbol on their chests. These
-heavy, inadvertently created icons of the faith are used both as holy symbols and for focusing group
-prayers before battle.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

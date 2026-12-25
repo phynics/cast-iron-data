@@ -46,9 +46,3 @@ kind = "none"
 > 1. [find traps](ref/spell/find-traps)
 > 1. [greater invisibility](ref/spell/invisibility-greater)
 > 1. [blade barrier](ref/spell/blade-barrier)
-
-## Description
-
-The Hunter of Blood is a cunning stalker of prey, master of ambushes, and skilled trapper. He stalks
-the vast expanse of the Forest of Spirits, appearing as a flensed
-[ogre mage](ref/monster/oni-ogre-mage) whose arrow-perforated body constantly weeps blood.

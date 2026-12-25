@@ -54,8 +54,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Hunter of Souls races across mortal worlds, slaughtering those who oppose his and Hell's plans
-of bloody conquest.

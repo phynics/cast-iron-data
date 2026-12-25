@@ -40,9 +40,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 54\
-The Stalwart Stair teaches mortals to rise above temptation and to strive for previously unknown
-heights of personal strength and morality.

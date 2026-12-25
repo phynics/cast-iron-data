@@ -18,9 +18,6 @@ kind = "none"
 
 **Cat:** Inner Plane
 
-**Desc:** A realm of perpetual conflagration, the Plane of Fire is a brilliant vortex of light and
-flames.
-
 **Sub:** The Everlasting Flame, The Inferno, The Eternal Furnace
 
 ### Traits
@@ -56,26 +53,6 @@ effects.\
 [spell-like ability](ref/umr/spell-like-abilities).\
 **Greater** You can use [delayed blast fireball](ref/spell/delayed-blast-fireball) once per day as a
 [spell-like ability](ref/umr/spell-like-abilities).
-
-### Description
-
-Like the brilliant, fiery colors that dance within an all-consuming blaze, the Plane of Fire is both
-astonishingly beautiful and eminently hostile to most forms of life. Visitors able to safely
-traverse the Inferno are few and far between, as the plane quickly engulfs those without proper
-protection. Those who can endure its smoldering terrain - and the domains of its mercurial and often
-terribly cruel inhabitants - earn serious bragging rights back on their home planes, not to mention
-the wealth of treasure and adventure they might find here. For some elite explorers, the Plane of
-Fire's scintillating beauty is reward enough for visiting, though the dangers here are as unrivaled
-as they are alluring.
-
-Immense swaths of the Plane of Fire consist of rolling seas of fire, rivers of lava, volcanic
-mountains, and burning plains, and with skies filled with flame, smoke, and rains of cinders, the
-landscapes here are strange indeed. In some areas, searing, sulfurous fumes supplant all breathable
-air, but even those places with a breathable atmosphere are often so hot that organic materials
-instantly sear to a crisp. In other cases, massive columns of fire engulf whole regions and contain
-their own unique ecosystems. Much of the plane's solid and semisolid surfaces are seas of liquid
-fire, molten metal, flowing lava, or other hazardous materials. Rains of melted metal, incendiary
-mists, and volcanic eruptions occur throughout the plane, often randomly and without warning.
 
 ### Exploration
 

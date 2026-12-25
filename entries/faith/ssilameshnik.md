@@ -56,26 +56,3 @@ kind = "none"
 > ### Prestige Classes
 >
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-The most prominent protean lord, Ssila'meshnik manifests as a leucistic
-[keketar](ref/monster/protean-keketar) ranging in size, or as a [ganzi](ref/monster/ganzi) of
-varying gender with a triune halo of interwoven keketar crowns. Shadowed by afterimages, their form
-periodically breaks into a flurry of superimposed possibilities as they manipulate reality moment by
-moment, choosing the most opportune course of future actions - the only true constant in a creature
-of inconsistency.
-
-Ssila'meshnik occasionally frequents [Pharasma's](ref/faith/pharasma) court to argue in favor of or
-against the fate of particular souls. The chosen souls seem arbitrary at times, and this mind-set
-seems to be the focus of most of the Colorless Lord's followers. These worshippers tend to live as
-contradictions, choosing a path to follow in life while simultaneously taking actions that work
-against their chosen path. In addition, these worshippers spontaneously change their life paths at a
-whim, insistence upon the freedom to seek new fates being the only consistent thread in their lives.
-
-Ssila'meshnik has no known divine domain, but ancient texts record them as "Warden of Galisemni."
-The city of Galisemni rests within the Maelstrom, containing a set of seven towering statues of
-keketars known as the Watching Seven. It's unclear what Ssila'meshnik's connection to the city or
-the Watching Seven may be. Whatever the case, Ssila'meshnik's largest temple, an iridescent
-crystalline edifice riddled with pockets of flowing time and wild magic, resides in the metropolis
-and serves as the primary place of worship for the paradoxical protean lord.

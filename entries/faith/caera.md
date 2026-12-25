@@ -48,9 +48,3 @@ kind = "none"
 > 1. [bloodbath](ref/spell/bloodbath)
 > 1. [phantasmal killer](ref/spell/phantasmal-killer)
 > 1. [harm](ref/spell/harm)
-
-## Description
-
-Caera the Blood Bather has the head of a skinless, black-eyed wolf. According to legend, she lost
-her fur and skin in the same great battle in which she ultimately earned her immortality, but she
-must bathe in the blood of the innocent to keep her body from withering.

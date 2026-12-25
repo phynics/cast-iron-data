@@ -46,9 +46,3 @@ kind = "none"
 > 1. [fireball](ref/spell/fireball)
 > 1. [delayed blast fireball](ref/spell/delayed-blast-fireball)
 > 1. [meteor swarm](ref/spell/meteor-swarm)
-
-## Description
-
-The feline Beast Who Waits in Smoke, Zurapadyn revels in any act of fiery purification performed for
-misguided reasons. He occasionally leaves the immense hellfire volcano he calls home in order to
-leap out from pyres and set fire to temples run by self-important acolytes.

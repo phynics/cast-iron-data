@@ -127,25 +127,3 @@ kind = "none"
 >
 > - [Blessing of the Feast](ref/trait/blessing-of-the-feast)
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 108\
-> Zura rose from the corpse of an Azlanti queen who had succumbed to a lust for eternal life and the
-> flesh of her own kind. Scholars point to Zura's acts as the start of Azlant's fall into
-> decadence - and perhaps even one of the catalysts for the Age of Darkness that followed. Even
-> today, thousands of years later, tales of her baths of blood and hideous banquets persist as
-> legends. While many tried to assassinate her, it was her own exuberance for blood that sent her
-> soul spiraling into the Abyss after an accidental suicide tryst with several consorts. Yet such
-> was the weight of her sin that when her soul arrived, she rose immediately as a powerful
-> creature - a [succubus](ref/monster/demon-succubus) [vampire](ref/template/vampire) who swiftly
-> went on to gain incredible power. She became a demon lord long before Earthfall, and by the time
-> that event shattered Azlant, her growing cult in many of Azlant's cities was already well on its
-> way toward undermining that nation.
-
-Zura often assumes the form of a voluptuous maiden, but in her true form, she is an emaciated woman
-with bat-like wings instead of arms, blood-red eyes, crimson hair, immense fangs, and taloned feet.
-Her worshipers are vampires or hope to someday become vampires, and her cults are strong in places
-where these undead are common, such as Cheliax, Ustalav, and the underground cities of the drow.
-Ancient Azlanti ruins dedicated to her worship have been found in several remote locations, and in
-some cases, powerful Azlanti vampires still tend these forgotten shrines.

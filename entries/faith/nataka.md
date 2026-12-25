@@ -48,9 +48,3 @@ kind = "none"
 > 1. [flame blade](ref/spell/flame-blade)
 > 1. [extended](ref/feat/extend-spell) [cup of dust](ref/spell/cup-of-dust)
 > 1. [maximized](ref/feat/maximize-spell) [fireball](ref/spell/fireball)
-
-## Description
-
-To the Red King, there is no perfume sweeter than smoke. He appears as a towering, handsome
-[fire yai](ref/monster/oni-fire-yai) with two mouths and four eyes, and he dwells in a scorched
-valley that lies in the mountainous border region between Dtang Ma and Xa Hoi.

@@ -56,8 +56,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Vulture King descends upon the long-suffering, not waiting for their deaths before picking their
-bones clean.

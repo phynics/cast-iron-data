@@ -48,9 +48,3 @@ kind = "none"
 > 1. [bull's strength](ref/spell/bulls-strength)
 > 1. [inflict critical wounds](ref/spell/inflict-critical-wounds)
 > 1. [blade barrier](ref/spell/blade-barrier)
-
-## Description
-
-The Singing Butcher is an obscenely rotund, boar-headed rakshasa immortal with six tusks and four
-ears. Every day he eats nearly his weight in the raw meat of his enemies, preferring to butcher his
-victims alive while singing in his rich, unnerving baritone.

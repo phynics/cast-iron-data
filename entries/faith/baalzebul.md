@@ -118,34 +118,3 @@ kind = "none"
 > ### Traits
 >
 > - [Flames of Hell](ref/trait/flames-of-hell)
-
-## Description
-
-> **Sources:** Book of the Damned pg 29\
-> Few in Hell's armies loathe Heaven more than Baalzebul. A being of tarnished glory and wounded
-> pride, the Lord of the Seventh was once a creature of luminous form and
-> [Asmodeus's](ref/faith/asmodeus) undisputed favorite. Though he is still among the most powerful
-> figures in Hell, millennia of violence and disappointment have warped him into a creature of
-> vicious jealousy and absolute arrogance. Also known as the Lord of Flies, Hell's Angel, and the
-> White Son, Baalzebul revels in hollow victories, enviously eyeing the gifts of others as he seeks
-> a birthright that was never his.
-
-One of the first beings created by the earliest gods, Baalzebul was once held as the son of Asmodeus
-and called Lord of That Which Flies - he was possibly the first creature to have an angelic form.
-When war came to the gods, Baalzebul's allegiance was unquestioned, and it was he who led his
-master's legions and trained the newly made generals [Belial](ref/faith/belial),
-[Dispater](ref/faith/dispater), [Moloch](ref/faith/moloch), and Nybbas. As Asmodeus's champion, he
-won his lord countless victories and, when the time came for Exodus, he led those who followed in
-the Prince of Darkness's path. In Hell, he expected to rule at his creator's side, but such was not
-to be. The creation of [Mephistopheles](ref/faith/mephistopheles) and the distribution of Hell's
-rule among the archdevils infuriated Baalzebul, who had expected a far greater reward for his
-service. Forgetting himself, the Lord of That Which Flies railed against his maker, demanding a
-realm far greater than those granted to fiends created after him. Bemused, Asmodeus asked why
-Baalzebul deserved these things, whereupon the great warrior recounted the innumerable feats he had
-performed in his lord's name.
-
-Unstirred, the Prince of Darkness responded, "You are as I made you and have done only as I have
-willed. Yet, if you imagine yourself lord of the multitudes, so be it." With that, Asmodeus stripped
-Baalzebul of his magnificent form, fusing him instead with millions of biting flies. Horrified but
-cowed, Baalzebul fled back to Cocytus, the realm newly granted to him, taking his throne as the Lord
-of Flies.

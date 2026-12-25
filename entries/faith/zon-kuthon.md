@@ -249,38 +249,3 @@ several days, first new moon of the year)\
 >
 > - A Kuthite priest's inflict spells always cause visible open wounds that look as though they were
 >   caused by slashing damage, though the actual cause of the damage is still negative energy.
-
-## Description
-
-Zon-Kuthon is a twisted, cruel, jealous god who defiles flesh to bring pain and misery. He
-represents ever-present pain, emotional darkness, consuming envy, and debilitating loss.
-Unrepentantly evil, he finds only brief joy in the pain he causes others. His very existence is a
-corruption and parasite upon the world. His alien mind constantly seeks new ways to oppress,
-humiliate, demoralize, and destroy others. While his true goals are incomprehensible, his stated
-desire is to flay every living thing until the entire world is an intertwined mass of bleeding flesh
-writhing in pain-wracked ecstasy. He whips the minds of serial killers, guides the hands of
-torturers, and plays the nerves of the suffering like a master bard.
-
-Zon-Kuthon offers no great wisdoms, no promises of universal truth, no guarantee of rewards in the
-afterlife. His strange mind sees little difference between this life and the next, and he tortures
-living flesh and dead souls alike with hideous pleasure and delicious pain. It's possible that this
-bleak nihilism may be part of some more elaborate master plan incomprehensible to even his greatest
-priests, but so far the method and message is that existence itself is pain. His faith is lawful,
-following the natural hierarchy of the strong preying upon the weak, whether for food,
-entertainment, sex, or proof of dominance.
-
-Zon-Kuthon's true appearance varies, and there is no consistent depiction of him, but the overall
-image is easily recognizable. His flesh is pale and bloodless and usually hairless, though he
-sometimes has wispy blond hair on his scalp. Contrasting with the pale skin are bloody red wounds,
-many of which are held open with hooks, straps, or splints, some appearing partially healed and
-reopened. Sometimes his skin is completely gone in places, revealing bare muscle or even bone. He
-frequently has piercings, sometimes through muscle and bone, with bits of jewelry or remnants of his
-victims dangling from them. Even his face doesn't escape this attention, with spikes and hooked
-straps pulling it into strange configurations, his lips removed to show bloody teeth, one eye
-removed and replaced with a strange crystal, or the entire back of his head gone, revealing skull
-and brains. He is usually shown wearing a vertical metal crown that pulls his flesh back into an
-obscene sunburst halo. Parts of his body that lack wounds are usually covered in blood-soaked black
-leather, often sexualized or used to manipulate the wounds in an obscene manner. Absent this
-orchestra of mutilation, Zon-Kuthon might appear human, but brief glimpses of his unaltered parts
-set the maimings into sharp, horrifying contrast. Mortal representations of him are usually
-simplified to a pale man in black with one significant wound.

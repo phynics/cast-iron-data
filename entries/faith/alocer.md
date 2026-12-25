@@ -55,8 +55,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-Alocer spent centuries in the forges of Malebolge, where he eventually became Hell's most obedient
-hunter.

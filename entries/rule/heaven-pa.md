@@ -16,10 +16,6 @@ kind = "none"
 
 **Cat:** Outer Plane (lawful good)
 
-**Desc:** Heaven is a plane of goodness and purity as expressed through law and order, from which
-the souls of the righteous strive to battle evil and spread justice far and wide across the
-multiverse.
-
 **Sub:** The Holy Mountain, Paradise, Realm of the Righteous
 
 ### Traits
@@ -59,27 +55,6 @@ Twice per day, you can use [breath of life](ref/spell/breath-of-life) as a
 [spell-like ability](ref/umr/spell-like-abilities). If the target is lawful good, you can use this
 ability as a move action. If the target is evil, it becomes [staggered](ref/misc/staggered) for 10
 minutes unless it vows to repent for its evil ways.
-
-### Description
-
-Heaven is a realm of perfect goodness and exquisite order, and its residents see the two as
-inextricably linked - righteousness requires structure, but structure is pointless without a just
-and noble goal. It is a realm of crusaders striving to help others, by word or by sword, as well as
-those of pure heart who simply seek to follow the rules and foster harmony through love and service.
-
-Most creatures perceive Heaven as an enormous mountain with an inaccessibly distant peak, yet this
-description is deceptively simple, as the mountain's slopes can simultaneously contain seemingly
-endless plains, vast lakes, yawning canyons, or whatever else it might need to accommodate
-petitioners from millions of different environments. Distances shift depending on the needs of the
-traveler, and even the same specific locations can be perceived differently according to the
-conceptual frameworks of the viewer.
-
-Regardless of its appearance, Heaven always consists of seven tiers, each immeasurably vast in its
-own right and organized by metaphysical purpose and philosophy rather than by any sort of relative
-value. All but the topmost tier are overseen by powerful entities called stewards, each with a title
-specific to the role they fill. While these entities are never the most powerful on their tier, such
-is Heaven's regard for proper governance that even deities acknowledge the rights and
-responsibilities of these officials.
 
 ### Heaven's Tiers
 

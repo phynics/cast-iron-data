@@ -50,9 +50,3 @@ kind = "none"
 > 1. [alter self](ref/spell/alter-self)
 > 1. [fear](ref/spell/fear)
 > 1. [lash of the astradaemon](ref/spell/lash-of-the-astradaemon)
-
-## Description
-
-Llamolaek, the Ascended, appears as a massive golden one-eyed fiend. He wages a lengthy conflict
-against the divs, and hopes someday to have used resources gained from this war to advance his own
-power.

@@ -50,7 +50,3 @@ kind = "none"
 > 1. [blood armor](ref/spell/blood-armor)
 > 1. [hunger for flesh](ref/spell/hunger-for-flesh)
 > 1. [decapitate](ref/spell/decapitate)
-
-## Description
-
-Ajids, or Father Flense, resembles a fleshless giant impaled by dozens of razor-edged blades.

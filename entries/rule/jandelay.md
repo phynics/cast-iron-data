@@ -18,8 +18,6 @@ kind = "none"
 
 **Cat:** demiplane
 
-**Desc:** When worlds die, a fragment is claimed and preserved in mysterious Jandelay.
-
 **Sub:** The Apocalypse Archive
 
 ### Traits
@@ -54,38 +52,6 @@ against confusion effects and spells with the chaos descriptor.\
 [spell-like ability](ref/umr/spell-like-abilities).
 
 ### Description
-
-Jandelay is one of the Great Beyond's most enduring mysteries, perplexing even the great scholars
-aware of its most infamous and immense resident, the
-[Oliphaunt of Jandelay](ref/monster/oliphaunt-of-jandelay). Alderpash, the first Thassilonian
-Runelord of Wrath, may have come the closest to unlocking this enigmatic demiplane's secrets, but
-this was thousands of years ago and none have since come close to matching the now-imprisoned
-runelord's discoveries.
-
-Jandelay is a study in contradictions, a demiplane of stoic beauty and tranquil order adrift in the
-chaotic depths of the [Maelstrom](ref/rule/limbo). Lodged in this plane of entropy, Jandelay
-represents the antithesis of the Maelstrom, which inevitably restores reality to homogeneous chaos.
-Jandelay is a living monument to apocalypses, curated by a towering race of mysterious beings called
-watchers. Whenever a world comes to an end on the Material Plane, a fragment of that world merges
-into Jandelay. To a human observer, Jandelay might seem an incomprehensible and architectural
-chimera, a macabre patchwork of countless disparate biomes and edifices surrounded by verdant fields
-and punctuated with elegant alabaster spires positioned regularly throughout. But to the watchers,
-Jandelay's organization is perfectly orderly and logical. Fragments of dead worlds are absorbed into
-Jandelay in rows ordered by each world's time of death, not by whether the nearby fragments share
-any distinguishable similarities. Unless a major apocalypse, like a dying star, claims several
-nearby worlds at once, this generally means that there's no relationship between adjacent fragments
-other than their time of destruction.
-
-While the watchers stride Jandelay's streets and tend to its needs, the even larger Oliphaunt is
-Jandelay's greatest champion. Itself a being of utter chaos and destruction, the Oliphaunt might
-seem an unlikely guardian for a law-infused museum of forgotten worlds, and it might be tempting to
-theorize that the watchers have trapped it on the demiplane, or even created it and forced it to act
-as sentinel. But in truth, and despite their considerable powers, the watchers are nowhere near
-potent enough to achieve such a feat. The true creator of the Oliphaunt, the true warden forcing it
-to remain Jandelay's guardian and prisoner, is none other than the Oliphaunt itself. The Oliphaunt
-is a physical, living embodiment of the apocalypses that left the remnants from which Jandelay is
-made; much as morbid fascination causes onlookers to stare at the aftermath of a horrific accident,
-the Oliphaunt is compulsively drawn to these remnants of utter annihilation.
 
 Jandelay's petitioners, called the collected, do not serve a deity. They typically number one per
 destroyed world, each taken from among the last casualties in that world's apocalypse. While they

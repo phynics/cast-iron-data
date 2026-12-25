@@ -48,8 +48,3 @@ kind = "none"
 > ### Traits
 >
 > - [Burst of Speed](ref/trait/burst-of-speed)
-
-## Description
-
-The Typhon Wheel is a conglomeration of swirling heads, organs, and limbs both humanoid and
-monstrous.

@@ -55,7 +55,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Faceless Truth lives in an annex of Idolisque, tormenting mortals who were once beautiful.

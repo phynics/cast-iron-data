@@ -18,9 +18,6 @@ kind = "none"
 
 **Cat:** Outer Plane (neutral)
 
-**Desc:** The Boneyard is a sprawling graveyard where all mortal souls, no matter who or what they
-were in life, come to stand before Pharasma and be judged.
-
 **Sub:** The House of Dust, Purgatory, the Spirelands
 
 ### Traits
@@ -54,24 +51,6 @@ checks to stabilize yourself when your hit points are reduced below 0.\
 creature's animation. This [spell-like ability](ref/umr/spell-like-abilities) functions as
 [destruction](ref/spell/destruction), save that it is not a death effect and can target only undead
 creatures. As a spell-like ability, it does not require an expensive focus to function.
-
-### Description
-
-The Boneyard sits atop an impossibly tall and constantly growing spire of quintessence that extends
-from the edge of Axis and stretches up into the depths of the Astral Plane. Home to the goddess
-Pharasma and her court, the Boneyard serves as a beacon and destination for the River of Souls, from
-which the souls of the recently deceased arrive at the plane's edge and join enormous lines that
-wind through the realm, awaiting their final judgment to determine their place within the Great
-Beyond. For all its size and prominence, Pharasma's Court makes up only a small portion of the
-Spirelands; the majority of the plane consists of vast territories reminiscent of environments on
-the Material Plane. Determined travelers who overcome the Boneyard's systems for preventing
-accidental egress can also traverse the length of the Spire itself, a massive rock face riddled with
-yawning archways that lead into spiraling tunnels and staircases. Explorers have found truly bizarre
-relics in these shattered passageways, leading some to believe the Spire is what remains of a
-previous reality that has since ended. The origins of the Spire are shrouded in mystery - some
-legends speak of Pharasma creating the Boneyard and its Spire herself, while others claim that the
-Spire's existence predates the goddess. Pharasma does not answer questions regarding the Spire, but
-if anyone knows the truth, it is her.
 
 ### Exploration
 

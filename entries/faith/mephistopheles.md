@@ -189,30 +189,3 @@ kind = "none"
 >   [Contract Devil (Phistophilus)](ref/monster/devil-contract-devil-phistophilus)
 > - [Summon Monster IX:](ref/spell/summon-monster-9)
 >   [Heresy Devil (Ayngavhaul)](ref/monster/devil-heresy-devil-ayngavhaul)
-
-## Description
-
-> **Sources:** Book of the Damned pg 74\
-> Mephistopheles offers the world to those willing to pay his price. The Seneschal of Hell and
-> manipulator of humanity, the Lord of the Eighth has the magic and resources to grant nearly
-> anything a mortal might imagine. However, Mephistopheles signs each of his contracts in mortal
-> blood and ends every deal richer in souls. Few can deny the deadly temptations and fiery rhetoric
-> of Hell's most fervent apostle, who is also known as the Crimson Son, the Devil King, and the
-> Merchant of Souls.
-
-When Asmodeus arrived in what would become Hell, he began to survey his newly claimed land. In
-creating Hell's layers, he stripped the scorched skin off the land, molded it into a being of ashes
-and hellfire, and called it Mephistopheles. The primogenial devil, Mephistopheles knew the will of
-the Pit and that it welcomed the hordes of fallen angels, and so he revealed to Asmodeus the secrets
-that would make his empire the ordered and unconquerable dominion he envisioned. Countless ages
-later, the Crimson Son continues to serve his creator obediently, his insight into Hell's domains
-allowing him to foresee changes in the planar terrain, the genesis of new diabolical breeds, and the
-shifting whims of the infernal realm.
-
-Forceful and proud, Mephistopheles exudes charisma and can charm a creature with but a gesture. He
-has skin the color of embers over Hell's scarred plains and elaborate horns and wings in triplicate
-like some infernal solar. Having stripped the belongings from mortals unable to fulfill their
-bargains, Mephistopheles wears fantastic jewels and the robes of an exotic prince. He looks like an
-emissary of some decadent and darkly fantastic empire, which is, after a fashion, true. Never far
-from the Crimson Son's hand is his adamantine quill, Visineir, said to have been scratched from the
-pit of Nessus by the dragon god Dahak.

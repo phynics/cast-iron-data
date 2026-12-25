@@ -54,8 +54,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Despoiler of Horizons is known to have conquered eight worlds and has devotees among the most
-politically powerful individuals on Golarion.

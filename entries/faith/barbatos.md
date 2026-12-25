@@ -127,25 +127,6 @@ kind = "none"
 >
 > - [Flames of Hell](ref/trait/flames-of-hell)
 
-## Description
-
-**Sources:** Book of the Damned pg 33\
-Few dare speak Barbatos's name, as legend says he is the most likely of Hell's archdevils to hear.
-Of [Asmodeus's](ref/faith/asmodeus) lieutenants, the mysterious lord of Avernus has held his station
-for the shortest time - a term measured in millennia, but still a tenure too short for Hell's elite
-to embrace the newcomer. The aloofness of the other archdevils stems not entirely from Barbatos's
-relatively short reign but rather from his fundamental nature, as he is not a
-[devil](ref/family/devil) at all. In fact, Barbatos's true nature remains one of Hell's greatest
-mysteries: a secret supposedly known by Asmodeus alone, and some say not even by him.
-
-Barbatos appears as a strange humanoid wrapped in robes. From the sleeves of his rags stretch
-withered hands whose total number of fingers seems strangely fluid. Although a veil of gloom often
-hides his features, points of bilious light pierce the shadows of his hood, forming a pyramid of
-luminous, alien eyes. From beneath these strange orbs spills the archdevil's most recognizable
-feature: a beard of thin, greasy tendrils that fall in a squirming cascade. In one hand, he clutches
-a tall staff made from yew, studded with blinking, animalistic eyes, while in the other he sometimes
-carries a black orb that reveals the location, crimes, and deepest secrets of every soul in Avernus.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

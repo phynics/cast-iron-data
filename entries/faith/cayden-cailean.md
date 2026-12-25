@@ -257,38 +257,6 @@ Merrymead (sharing of stories and drinks around a fire or during pub crawls, Feb
 > - [Summon Monster V:](ref/spell/summon-monster-5) [Rust Monster](ref/monster/rust-monster) - N,
 >   Satyr - CG (with pipes)
 
-## Description
-
-**Sources:** Inner Sea Gods pg 37\
-Cayden Cailean is one of the Ascended, a mortal man who became a god after passing the grueling
-tests of the magical _Starstone._ Three days after entering the Cathedral of the Starstone on a
-drunken dare, the good-natured sellsword emerged a living god, baffled and amused. His behavior
-changed little after his ascension: he continued to fight for just causes, sample various drinks,
-and avoid things he didn't want to do. Thus, Cayden Cailean became the patron of brave souls,
-alcoholic spirits, and the freedom to choose your own path in life. He expects his followers to be
-brave in the face of danger, though there is no shame in necessary retreat - he's the god of
-bravery, not reckless stupidity. Although many assume his faithful will accept any dare, the god's
-focus on freedom keeps his heroes from being manipulated so easily, and even the dullest hero of
-Cayden Cailean has the sense not to accept an impossible or suicidal challenge - though it is not
-uncommon to accept a risky one after a swig or two of "liquid courage."
-
-When Cayden Cailean appears to his followers, he usually looks much as he did in life: an
-average-looking bronze-skinned human with a tankard in one hand, often wearing chainmail. In grander
-art, he is sometimes shown fending off a swarm of devils with his well-worn rapier, all while
-holding his tankard high. Some artists portray the Drunken Hero with broken shackles hanging loosely
-from his wrists or fallen at his feet, representing breaking free of mortal concerns - though in
-areas where his faith has brought freedom from oppression or slavery, the shackles have a more
-literal interpretation.
-
-Cayden Cailean is the only major god who uses a surname. In his early years as a god, he insisted
-that his last name be included in all forms of address, an unusual habit for someone normally so
-relaxed about formalities. The prevalent opinions on the matter are that he wished to distance
-himself from another mortal named Cayden (perhaps someone of evil intent) or to honor his parents,
-said to have died when he was young. This second theory is corroborated by his interest in
-sponsoring orphanages, perhaps as a thank-you to the long-gone orphanage that raised him. He ignores
-questions about the matter, insisting that it was decided long ago and there are more important
-things to talk about.
-
 ###### ^1^ {#footnote-k}
 
 Can only be used to open welds, shackles, or chains used to imprison or hobble someone.

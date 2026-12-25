@@ -252,27 +252,3 @@ Varisia\
 > **Sources:** Monster Summoner's Handbook pg 30
 >
 > - [Summon Monster II:](ref/spell/summon-monster-2) [Pseudodragon](ref/monster/pseudodragon) - CG
-
-## Description
-
-Desna is an impulsive and aloof goddess who delights in freedom, discovery, and mystery. Her
-aloofness stems not from arrogance, but from confidence in her own abilities and her desire to be
-unburdened by troubles. She is a collection of contrasts: an ancient goddess who dislikes predicting
-the future, a traveler who cares nothing for her destination, a carefree creature of instinct
-haunted by a past stretching back eons, and a peaceful deity forced to battle with old enemies,
-eternally young despite the weight of ages and stars upon her.
-
-Some believe Desna is flighty, frivolous, and easily distracted, but she has a cold side born of
-loss, tragedy, and battle. As a luck goddess, she always believes there is a chance for success, but
-knows that dreams can turn to nightmares and bright destinies can become dark fates; these opposites
-in her own nature define her and give her things to strive against. She challenges those who would
-corrupt her domain or who have wronged her friends or followers, striking at them with burning
-starlight, bad luck, and energies alien to Golarion.
-
-Desna usually appears to her followers as a beautiful but remote elven acolyte of her faith. In this
-guise, she aids people in need or suggests relevant excerpts from her holy writings, The Eight
-Scrolls, as a way to lead the faithful on the correct path. She is not above singing to lighten dour
-moods or dancing with those whose confidence is in need of reinvigoration. When Desna wishes to
-reveal her true nature, she transforms her common clothing into a billowing silken gown and grows
-brightly colored butterfly wings on her back, although in somber situations her wing colors are pale
-and moth-like.

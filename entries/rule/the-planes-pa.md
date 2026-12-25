@@ -143,9 +143,6 @@ title = "Demiplanes and Dimensions"
 
 **Cat:** Inner Plane
 
-**Desc:** The Material Plane hosts countless mortal worlds in countless solar systems spread
-throughout galaxies across the universe.
-
 **Sub:** The Universe
 
 ### Traits

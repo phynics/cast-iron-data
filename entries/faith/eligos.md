@@ -56,8 +56,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-A terrifying fiend whose body is formed from the fused skeletons of three rival pit fiends, Eligos
-spends his days patrolling Malebolge for signs of surprise incursions.

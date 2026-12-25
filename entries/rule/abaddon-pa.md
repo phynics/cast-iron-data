@@ -16,9 +16,6 @@ kind = "none"
 
 **Cat:** Outer Plane (neutral evil)
 
-**Desc:** Abaddon is a bleak realm - the source of the legendary River Styx and the realm of the
-Four Horsemen of the Apocalypse.
-
 **Sub:** The Eternal Eclipse, Gehenna, Hades
 
 ### Traits
@@ -61,14 +58,6 @@ number of rounds equal to your Hit Dice, you are treated as an evil outsider and
 otherwise alter your memory, including the effect of the Styx itself. Your touch can affect the
 memories of others as well. Three times per day, you can use [mindwipe](ref/spell/mindwipe) as a
 [spell-like ability](ref/umr/spell-like-abilities).
-
-### Description
-
-Abaddon embodies the concept of oblivion of the mortal soul. Here the Four Horseman and their courts
-of harbingers rule over a population of daemons epitomizing every iteration of mortal death. The
-bleak and forbidding wastes are laced through by the glittering, toxic ribbon of black water known
-as the River Styx, while overhead the sky hangs in perpetual eclipse, a single shrouded star looking
-down like the lidded eye of a slumbering, malevolent god.
 
 ### Exploration
 

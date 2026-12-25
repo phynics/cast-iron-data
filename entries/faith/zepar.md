@@ -56,8 +56,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-Infernally talented in the arts of abduction and bodily transformation, the Forever Sire is so named
-because of the fiends he has made anew with his strange, tortuous experimentations.

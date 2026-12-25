@@ -40,17 +40,3 @@ kind = "none"
 > 1. **First Boon (Sp)** [burning hands](ref/spell/burning-hands) 1/day
 > 1. **Second Boon (Sp)** [invisibility](ref/spell/invisibility) 1/day
 > 1. **Third Boon (Sp)** [sepia snake sigil](ref/spell/sepia-snake-sigil) 1/day
-
-## Description
-
-Kro'akoth is a relatively obscure nascent demon lord, but a successful DC 20 Knowledge (religion)
-check reveals the following. For millennia Kro'akoth the Fire Serpent was a general in the armies of
-the Abyss. He was a fierce leader and won many victories, but when he watched a legion of gnolls
-charge to certain death screaming Lamashtu's name, he realized true power lies in the worship of
-lesser beings.
-
-Kro'akoth started with legions of troglodytes already under his command, but he needed to find more
-followers not claimed by other demons. Over the centuries, he sought out forgotten mortal cults and
-those who never had gods at all. He now reigns over a network of cults, though few realize they
-serve the same master. Each cult has a slightly different agenda, but all worship Kro'akoth, even if
-their lower-level cultists don't realize it.

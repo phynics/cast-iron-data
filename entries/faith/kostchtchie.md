@@ -174,28 +174,3 @@ kind = "none"
 >   [Ice Elemental (Greater)](ref/carried/bestiary-2/monsters/elemental/ice/greater)
 > - [Summon Monster IX:](ref/spell/summon-monster-9) Fiendish
 >   [Ice Elemental (Elder)](ref/carried/bestiary-2/monsters/elemental/ice/elder)
-
-## Description
-
-> **Sources:** Book of the Damned pg 65\
-> Kostchtchie was born of Ulfen parents, and he became a murderer when his father forced him to kill
-> his mother and sisters. Unsatisfied with the fleeting rush of energy and excitement afforded by
-> these slayings, Kostchtchie proceeded to murder his father as well. After this, the man's taste
-> for bloodshed only grew. But with each murder he committed, Kostchtchie grew more and more
-> concerned that some day, he would himself be slain. Later in life, after he had become a ferocious
-> warlord, Kostchtchie confronted the Witch Queen [Baba Yaga](ref/monster/baba-yaga) and tried to
-> force her to grant him immortality. The witch agreed, but she twisted his form, turning him into a
-> hideous giant and hiding the last fragment of his mortal soul in a magical torc. Kostchtchie fled
-> to the Abyss to hide his shame and nurture his hatred, eventually finding a new purpose as a
-> patron of those [frost giants](ref/monster/giant-frost-frost-giant) who turned away from the god
-> [Thremyr](ref/faith/thremyr) in search of an even more warlike deity. His worship is common not
-> only in the Realm of the Mammoth Lords, but also in distant Iobaria and the frozen wastes of the
-> Crown of the World far to the north.
-
-Kostchtchie appears as an immense, deformed frost giant with twisted legs, tiny white eyes, and a
-thick, matted beard into which he has woven dozens of skulls: trophies of slain kings and priests of
-rival faiths. He is never seen without his warhammer, an [adamantine](ref/eq-material/adamantine)
-maul of such prodigious size that even the strongest frost giant would have trouble wielding it, but
-which appears almost weightless in Kostchtchie's grizzled hands. This nefarious weapon can destroy
-nearly any object it strikes, and it stuns all but the largest creatures to suffer its crushing
-blows.

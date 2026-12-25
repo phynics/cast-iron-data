@@ -55,8 +55,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-Known as the Keeper of the Pyrite Vault, Vapula oversees that mighty treasure house. He employs a
-legion of white-gauntleted heresy devils to help him protect and manage the priceless loot within.

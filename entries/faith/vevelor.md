@@ -48,11 +48,3 @@ kind = "none"
 > 1. [hold person](ref/spell/hold-person)
 > 1. [plundered power](ref/spell/plundered-power)
 > 1. [freedom](ref/spell/freedom)
-
-## Description
-
-The Broken Dream was shown the path. He did not begin as a kyton, but he became one of his own
-volition and rose to the summit of perfection. A beauteous calamity, Vevelor is a winged nightmare
-of semi-shadows, a dark spectrum of possibilities and daring. He rails against predestination and
-seeks to guide others to his unique vision of potential. Should such lead to ruin or triumph is for
-the individual to decide, but the most worthy - a singular few - might join him in exaltation.

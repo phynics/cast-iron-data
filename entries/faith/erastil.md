@@ -268,38 +268,3 @@ Molthune, Nirmathas, River Kingdoms, Varisia\
 > **Sources:** Inner Sea Gods pg 55
 >
 > - Clerics and druids of Erastil are proficient with the shortbow
-
-## Description
-
-**Sources:** Inner Sea Gods pg 53\
-Erastil, also known as Old Deadeye, is an ancient deity who first became known on Golarion when
-early humanoids began to domesticate and dominate their natural surroundings. Pastoral legends claim
-that Old Deadeye crafted the first bow as a gift to mortals so that they might learn to hunt and
-survive in the dangerous world. Though civilization has continued to advance beyond simple villages,
-Erastil remains popular in tradition and in the frontiers of the world, a transitional figure
-between the worship of the Green Faith and the religions of cities.
-
-Erastil is primarily a nature deity focusing on the plants and animals that farmers, hunters, and
-ranchers deal with in their challenging lives. He is also a god of close-knit communities and
-families, and has a protector aspect that only surfaces when such things are threatened. Erastil
-eschews crusades and brazen heroism, and he has no grand plans to eradicate chaos and evil from the
-world; he simply wants people to be able to live their lives in peace without the threat of being
-devoured by monsters, conscripted into an army, or destroyed by world-ending magic. He is a stern
-patriarch whose spirit is as hard as wood. He isn't afraid to face down a bully, nor is he too proud
-to calm a frightened child. He teaches how to read the turning of the seasons, how to know when to
-sow and reap, how to tell when livestock are sick or gravid, how to poultice a wound and set a
-broken leg, how to spot a straggling sheep or the signs that a dog has gone rabid. He believes that
-cooperation leads to friendship and safety, and that if mortals respect the gifts of nature, it will
-sustain them. He loves customs that encourage strong family bonds - no matter how quaint they are by
-modern standards - and enjoys hunting for sustenance but not for sport. Happy weddings and new
-babies make him smile. He is not one to spout philosophy, and instead gives practical advice and
-hands-on teaching.
-
-Erastil's avatar is an upright hunter with the head of an elk, clad in well-used leathers and
-carrying a simple bow. Old legends say that halflings and humans each see him as a member of their
-own race, even when members of both races are looking at him at the same time. Some representations
-show him as fully human - usually of Ulfen or Kellid heritage - depicting how he sometimes appears
-to children, lost travelers, or those he simply doesn't wish to reveal his divine nature to. In most
-stories, Old Deadeye's arrows never miss, and a few communities still own a spent arrow supposedly
-once fired by Erastil, passed down through the generations and treasured for its connection to the
-god.

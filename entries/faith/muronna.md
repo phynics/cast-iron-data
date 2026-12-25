@@ -47,8 +47,3 @@ kind = "none"
 > 1. [blindness/deafness](ref/spell/blindness-deafness)
 > 1. [greater invisibility](ref/spell/invisibility-greater)
 > 1. [mislead](ref/spell/mislead)
-
-## Description
-
-The Dark Mother appears as a lithe [ogre mage](ref/monster/oni-ogre-mage) with gray skin. Rumor
-holds that she dwells in an underground complex somewhere below Minkai's capital of Kasai.

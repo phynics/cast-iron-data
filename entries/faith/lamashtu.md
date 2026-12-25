@@ -327,22 +327,6 @@ kind = "none"
 > - Druids and Rangers can use [summon nature's ally](ref/spell/summon-natures-ally) spells to
 >   summon fiendish animals from the same level summon monster list.
 
-## Description
-
-> **Sources:** Book of the Damned pg 66, Book of the Damned - Volume 2: Lords of Chaos pg 6\
-> Lamashtu appears as a heavily pregnant human woman with the head of a three-eyed jackal, a raven's
-> wings, a snake's tail, and a vulture's feet. Her distended belly is crisscrossed with ragged
-> scars, and she wields twin blades - Chillheart (a blade made of sentient ice) and Redlust (a blade
-> made of sentient fire). The length of these blades can vary from [kukri](ref/eq-weapon/kukri) to
-> [falchion](ref/eq-weapon/falchion); in art, she is often depicted with kukris, but in battle, she
-> prefers to wield both as falchions with horrific skill.
-
-Lamashtu revels in destroying the most innocent, whether by defiling their flesh or tainting their
-minds. To her, a nursery is a banquet. Although she is a fertility goddess and mothers who pray to
-her are in fact more likely to survive childbirth, their offspring are inevitably tainted. She is
-called the Demon Mother, the Demon Queen, and the Mother of Monsters, though despite her titles, she
-is not the creator of the demon race, merely the first of their kind to achieve true godhood.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

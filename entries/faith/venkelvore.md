@@ -41,15 +41,3 @@ Undead\
 > ### Traits
 >
 > - [Restless Hunger](ref/trait/restless-hunger)
-
-## Description
-
-**Sources:** Inner Sea Gods pg 189\
-Venkelvore's ceaseless hunger leads her to constantly steal food from the lairs of the other
-hero-gods, putting her in conflict with [Zogmugot](ref/faith/zogmugot). Only sentient humanoid flesh
-satisfies her hunger for even a short time. She is the fattest and most beautiful of the barghest
-hero-gods.
-
-**Sources:** Gods and Magic pg 51\
-Consort to [Hadregash](ref/faith/hadregash), she is the fattest and most beautiful of the demigods.
-She is so obsessed with feeding herself that her minions sometimes suffer for it.

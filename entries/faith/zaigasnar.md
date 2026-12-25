@@ -50,8 +50,3 @@ kind = "none"
 > 1. [alter self](ref/spell/alter-self)
 > 1. [extended](ref/feat/extend-spell) [keen edge](ref/spell/keen-edge)
 > 1. [blade barrier](ref/spell/blade-barrier)
-
-## Description
-
-Zaigasnar, the Bladebride, appears as a woman dressed in bridal finery, pierced with dozens of
-bladed weapons.

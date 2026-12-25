@@ -69,15 +69,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 15\
-Irez emerged from the reeds along the coast of the Sea of No Shadows in Nirvana. She understands the
-mystical symbolism behind runes, particularly how runes can empower arcane magic. Harrow readers and
-gamblers pay homage to the Lady of Inscribed Wonder, and her agents teach the exacting art of
-calligraphy to favored mortals.
-
-Irez still makes her home among the reeds where she first appeared. Her palace is a fantastical
-amalgamation of woven reed floors, paper walls, and bamboo roofs, and while it looks fragile enough
-to blow away in a stiff breeze, it has stood undamaged for thousands of years.

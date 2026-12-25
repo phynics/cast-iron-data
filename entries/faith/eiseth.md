@@ -98,23 +98,3 @@ kind = "none"
 >   [spell-like ability](ref/umr/spell-like-abilities). Instead of a lightning bolt, though, you
 >   transform into a streak of lava, so this ability deals fire damage instead of electricity
 >   damage.
-
-## Description
-
-> **Sources:** Book of the Damned pg 48\
-> A demigoddess of terrible infernal wrath, Eiseth is a fallen angel now known as the Erinyes Queen,
-> Hell's Valkyrie, and She Who Defies Limitation. Eiseth perpetually found herself frustrated - held
-> back, even - by the failings she saw in her empyrean angel commander and in the hosts of less
-> dedicated angels around her.
-
-Envy and impatience continued to fester in Eiseth's heart until, one day, after her commander made a
-decision she considered particularly foolish, the deva rammed her halberd into the chests of the
-commander and the leader's most trusted advisors.
-
-Eiseth now builds her armies in Dis, laughing each time infernal denizens tell her she's reached the
-pinnacle of power to which a woman might climb in Hell. Though Eiseth keeps the true name of her
-home closely guarded, the damned call it Widow's Cry, and it echoes with the screams of the
-suffering. Most believe these are the cries of wronged mothers and maidens, but the truth is much
-darker: they are the howls of fiends undergoing transformation. Eiseth's forces grow stronger daily
-as she prepares to invade Malebolge and unseat Moloch. Once she takes that iron throne, Eiseth
-intends to marshal all of Hell's armies and finally defeat Heaven for good.

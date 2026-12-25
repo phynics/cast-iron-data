@@ -18,8 +18,6 @@ kind = "none"
 
 **Cat:** dimension (Transitive)/demiplane
 
-**Desc:** When we sleep, we all visit the Dimension of Dreams.
-
 **Sub:** The Dreamlands
 
 ### Traits
@@ -72,17 +70,6 @@ been cast, or conjuring a magic item. This requires a successful Charisma check 
 of the spell being cast, level of the spell effect replicated, or half the caster level of the item
 conjured; nonmagical items are caster level 0). Other fantastic feats are also possible with GM
 approval.
-
-Hidden within the sea of dreamscapes lies a stable realm created by the dreaming minds of powerfully
-imaginative mortals and ancient entities who may well have been the first to dream. The Dreamlands
-exists as a demiplane within the Dimension of Dreams but remains separate from it. Travel to and
-from this demiplane is easier than traveling to individual dreamscapes but more difficult than
-traveling to planes such as [Heaven](ref/rule/heaven) or [Hell](ref/rule/hell). Certain occult
-rituals can allow a person to enter the Dreamlands. Typically, the first time a dreaming mortal
-enters the Dreamlands, she does so by descending a spiral staircase that emerges from the side of a
-great tree into the majestic Enchanted Forest. Entire nations exist within the Dreamlands - some
-ruled by people and others by nightmare creatures of the Elder Mythos, such as the Great Old One
-[Bokrug](ref/faith/bokrug).
 
 > _Also see: [Dimension of Dreams (Occult Adventures)](ref/rule/dimension-of-dreams-oa)_
 

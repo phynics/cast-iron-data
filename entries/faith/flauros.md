@@ -127,26 +127,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 50\
-> Flauros appears as an immense reptilian monster with a humanoid torso and skin of red-hot lava. In
-> places, his flesh cools to the sheen of volcanic glass only to crack open and melt anew as his
-> liquid interior spills over the surface. His face is dominated by a fanged mouth from which clouds
-> of smoke, thick rivulets of magma, and tongues of fire emerge. Flauros has the ability to spew out
-> gouts of supernaturally hot molten rock that can scorch and burn even those normally immune to
-> fire. He can also command the viscosity of lava, causing it to run like water, thicken into a
-> mud-like consistency, or harden instantly into rock. He uses the latter ability not only to trap
-> foes immersed in lava, but also to swiftly shape weapons of volcanic glass that burn with fire.
-> Yet it is Flauros's command over volcanoes that is most devastating; legends tell of the demon
-> lord causing new volcanoes to emerge from the ground to raze entire regions that have slighted
-> him.
-
-As a demon of fire and lava, Flauros is favored by the [salamander](ref/monster/salamander) race.
-The Mistress of Fire, a jealous and vindictive elemental lord named [Ymeri](ref/faith/ymeri), has
-long waged war against Flauros for the salamanders' worship, but Flauros has traditionally emerged
-the victor. The demon lord has even been known to work portals into the hearts of volcanoes in his
-domain, burning through reality to connect to the equally violent volcanoes that line the borders
-between the Elemental Planes of Earth and Fire - all for the sole purpose of tormenting Ymeri by
-leading armies of demons on periodic assaults against her domains.

@@ -42,11 +42,3 @@ kind = "none"
 > 1. [bull's strength](ref/spell/bulls-strength)
 > 1. [confusion](ref/spell/confusion)
 > 1. [move earth](ref/spell/move-earth)
-
-## Description
-
-The Mountain Below is a lazy but violent fiend who spends his time abusing those around him and
-demanding they attend to his every whim. Zipacna spends nearly all his time indulging in any delight
-he can lay claim to, forcing his servants to cater to his desires. Among the largest of the sahkil
-tormentors, Zipacna manifests in the rough shape of a lumbering caiman - albeit one with four eyes
-and hands that look a little too human in shape.

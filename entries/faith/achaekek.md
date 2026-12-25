@@ -152,28 +152,6 @@ Thievery\
 >
 > - [Murderous Command](ref/spell/murderous-command) can be prepared as a 1st-level spell
 
-## Description
-
-Many theologians, including those who worship the Mantis God, agree that another god, or perhaps a
-group of them, created Achaekek - yet who exactly is responsible for his genesis is unclear.
-Certainly, the churches of Asmodeus, Calistria, Lamashtu, Pharasma, Rovagug, and Zon-Kuthon have
-compelling arguments that point to their patrons as the source of the Mantis God. Even the faiths of
-Norgorber and Gorum have legends that He Who Walks in Blood was born of their deities, despite
-legends of Achaekek originating far before either of them came to be. The most cogent belief may
-well be the one that the church of Achaekek espouses: that the creator of their god is long dead,
-murdered by the Mantis God for daring to create something so monstrous as himself.
-
-Although known to his worshipers as He Who Walks in Blood, and commonly attributed by the faithful
-to be a masculine entity, Achaekek exists beyond conceits of gender, race, or politics. This means
-his followers come from enormously diverse backgrounds - united only in their common exaltation of
-the act of murder.
-
-In art, Achaekek is universally depicted as a towering crimson mantis with four killing arms and a
-savage spike at the end of his long, slender abdomen. His eyes are endless pools of night, and he
-leaves a trail of blood wherever he walks, said to be from those countless victims the god and his
-cult have slaughtered over the eons. Achaekek is said to possess the power to rend reality itself in
-order to instantly travel to any time or plane to carry out missions of murder.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

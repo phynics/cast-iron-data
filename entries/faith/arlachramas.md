@@ -50,8 +50,3 @@ kind = "none"
 > 1. [death knell](ref/spell/death-knell)
 > 1. [crushing despair](ref/spell/crushing-despair)
 > 1. [harm](ref/spell/harm)
-
-## Description
-
-Arlachramas, the Silent Breath, rules a domain surrounded by the River Styx. She takes the form of a
-humanoid composed of slowly condensing and evaporating blood and acid.

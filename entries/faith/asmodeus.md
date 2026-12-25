@@ -235,34 +235,6 @@ intended to blaspheme)\
 > - [Summon Monster V:](ref/spell/summon-monster-5)
 >   [Bearded Devil](ref/monster/devil-bearded-devil-barbazu) - LE
 
-## Description
-
-> **Sources:** Book of the Damned pg 26\
-> Asmodeus reigns as the unquestioned lord of Hell, the emperor and god of the damned. He is the
-> most powerful entity to reside within the infernal realm, and even the other deities who make
-> their home within the Pit do so at the Prince of Darkness's leave. All of Hell is his fortress,
-> each layer serving as a nefarious rampart between Nessus, his sinister keep, and a multiverse that
-> screams in want of order. He is the most dreaded enemy to the freedom and spirit of the
-> multiverse's mortal inhabitants, yet the surest route to a grim but eternal peace.
-
-Asmodeus can take any form he chooses, yet in the depictions of his faith and visions of his
-worshipers, he appears as a tall, muscular man with red skin, dark hair, short black horns, arrogant
-features, and hoofed feet. Whether this is the Archfiend's true form or merely a guise he adopts so
-his mortal servants can conceive of him, none can say. Some legends tell that he has another form -
-one that bears a great, endlessly bleeding wound he received during his final battle with his
-brother Ihys - but if any souls have ever witnessed this shape, they have never been allowed to
-leave Nessus. He is rarely seen without his symbol of rule, the Archstar, an artifact forged before
-the diabolic Exodus from Heaven that bears his symbol and often takes the form of a burning ruby
-mace, rod, or staff.
-
-Asmodeus is beyond arrogant, beyond confident, and beyond patient. He knows that, eventually, the
-tide of the multiverse will turn, the young deities that hold such appeal to the souls of the mortal
-world will perish or move on, and moralities will shift, elevating him to a place of righteousness.
-So it was, and so it will be once more. He is known for his devastating bouts of wrath, yet his ire
-is but a tool to inspire fear, for few events in the last millennia have truly enraged him. None
-know the face of the Prince of Darkness's true fury - his disciplined facade being impenetrable -
-but those who cross him come to know suffering in their lives and beyond like nothing imaginable.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

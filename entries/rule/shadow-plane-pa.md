@@ -18,9 +18,6 @@ kind = "none"
 
 **Cat:** Inner Plane (Transitive)
 
-**Desc:** The Shadow Plane is a dimly lit, murky mirror of the Material Plane, warped by proximity
-to the Negative Energy Plane and inhabited by sinister beings and undead.
-
 **Sub:** The Netherworld, the Plane of Death
 
 ### Traits
@@ -56,23 +53,6 @@ would be injured into quasi-real shadowstuff to gain a 50% chance to ignore all 
 effect. You can successfully ignore damage in this way up to three times per day - if you activate
 this ability and it fails to prevent damage, it does not count against your limited daily uses of
 the ability.
-
-### Description
-
-A disorienting expanse cloaked in never-ending night, the Shadow Plane is a dark, twisted mirror of
-the Material Plane. It exists as an insulating layer between the Material Plane and the Negative
-Energy Plane, and it overlaps the Material Plane much as the Ethereal Plane does, though its actual
-reaches are warped and distorted. Darkness covers the plane, yet shadows cannot exist without light.
-There is no day-night cycle in this world; the ambient light remains constantly at dim illumination,
-indoors or out, but the source of this illumination is never apparent. Shadows shift and move on
-their own as if the source of this mysterious light were constantly and randomly changing. While the
-perpetual gloom mutes most traces of color from the plane, it doesn't draw away heat, and thus the
-Shadow Plane remains relatively comfortable to most creatures.
-
-As a distorted reflection of the Material Plane, the Shadow Plane features many locations similar to
-those found on Golarion and elsewhere, but these counterparts are altered, sinister, and strange by
-comparison. Overhead is an endless expanse of perpetual night, devoid of any moon, stars, or even
-clouds; a sooty gloominess so endless it becomes claustrophobic.
 
 ### Exploration
 

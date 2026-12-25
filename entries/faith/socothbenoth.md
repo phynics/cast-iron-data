@@ -124,17 +124,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-**Sources:** Book of the Damned pg 94, Book of the Damned - Volume 2: Lords of Chaos pg 26\
-If [Nocticula](ref/faith/nocticula) is the demonic embodiment of seduction and lust, then her
-brother and lover Socothbenoth is the embodiment of the unpleasant methods by which such hungers are
-satiated. Paragon to deviants and lecherous maniacs of all types, Socothbenoth views all of creation
-as his personal arena of pleasure. His tastes, and those of his faithful, tend to run to the violent
-and destructive. He is fond of changing his form on a whim to aid in whatever pleasures he currently
-seeks, but his true form is that of a lithe, handsome man with black eyes, long black hair, pointed
-ears, and numerous body piercings of metal and bone. Of all the demon lords, Socothbenoth is the
-least demonic in appearance, and he can pass as an incredibly attractive half-elf or elf in most
-societies without resorting to his mastery of changing shape. He is often seen in the company of
-albino serpents of all sizes, and it is said that they follow the commands he whispers without fail.

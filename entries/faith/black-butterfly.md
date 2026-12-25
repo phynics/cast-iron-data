@@ -67,30 +67,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-> **Sources:** Chronicle of the Righteous pg 9\
-> Legend tells that at the dawn of creation, Desna placed the stars in the sky. As the goddess
-> worked, she realized she had created a pattern of spaces between the stars. When Desna placed the
-> final star, a shadowy butterfly formed in the spaces between and sprang into existence. This is
-> the Black Butterfly, Desna's Shadow.
-
-The Black Butterfly appears as the living silhouette of a graceful woman with white hair and eyes.
-Her expansive black butterfly wings hold reflections of all the stars, planets, and galaxies in
-creation. One of the stars on the Black Butterfly's wings is actually her magical starknife,
-Voidsedge, which can disappear from her wing and appear in her hand with a thought.
-
-The Silence Between knows the value of stillness. She has seen the great expanse of space, and its
-vast and awful silence is reflected in her ancient eyes. Those who live lives of silence, happily or
-unhappily, turn to the Black Butterfly as one who understands their solemn existence. Explorers
-venturing into strange territories offer prayers to the Black Butterfly as well. Desna's Shadow
-teaches that in the silences between breaths and thoughts, one can see one's true nature.
-
-Discordant noises and grotesque colors disorient the Black Butterfly. While she despises all the
-forces of evil, she holds particular enmity for the entities of the Dark Tapestry, and it is said
-she possesses great knowledge about the Dark Tapestry to which she refuses to give voice.
-
-Few can say with any certainty where the Black Butterfly resides in the multiverse. Desna's own
-palace, Cynosure, is said to be found by following the Stair of Stars, and the realm of the Silence
-Between is thought to hide somewhere in the dark spaces between this constellation.

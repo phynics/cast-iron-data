@@ -124,32 +124,6 @@ kind = "none"
 >
 > - [Flames of Hell](ref/trait/flames-of-hell)
 
-## Description
-
-**Sources:** Book of the Damned pg 44\
-The outcast, the forlorn, and the forsaken all need only to call upon Dispater to have their path
-home revealed. Known as the Iron Lord, Dispater welcomes all to his perfect city. One of the most
-active and cunning of Hell's rulers, he directly oversees the administration and constant expansion
-of his vast metropolis, entertains dispossessed souls and the envoys of powerful lords from
-throughout the planes, and judges those who flout infernal law. Dispater holds a favored place in
-the hierarchy of Hell as one of [Asmodeus's](ref/faith/asmodeus) oldest and most loyal allies, and
-serves his lord by creating a city of such dark perfection as to surpass all godly imagining.
-
-An ancient being, Dispater takes the form of a muscular humanoid with rust-colored skin and an
-elaborate crown of iron horns. As a symbol of his rule and devotion, he bears the _Eclipsing Eye,_ a
-staff of black metal that bears a glowing ruby inside its sunburst-shaped top, through which
-Asmodeus can witness whatever Dispater sees. He often wears treasures drawn from Dis's vast vaults,
-lordly regalia eclipsing the wealth of whole worlds. A master of illusions and a being of malleable
-form, he regularly alters his appearance to intimidate or put at ease those in his presence,
-depending on his current mood and plots.
-
-Though he's calm, creative, and wise, Dispater is also arrogant, manipulative, and unforgiving,
-blending the traits of the perfect ruler with those of the archdevil he is. He places great value on
-rank and station, as well as on the intricacies of courtly manners and lordly right. Despite his
-interest in proper conduct and the enjoyment he takes in deriding the uncouth, the Lord of the
-Second quickly dismisses such decorum to further his schemes, often confessing his boredom with
-Hell's formalities to those he seeks to influence.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

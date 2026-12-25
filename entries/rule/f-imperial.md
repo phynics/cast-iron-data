@@ -32,9 +32,6 @@ The Guards respect strength, skill in battle, and acts that protect the life of 
 
 ### Resources
 
-The primary benefits of allying with the Ulfen Guard are peaceful access to the Grand Prince, combat
-training with elite warriors, and proximity to the treasures of the Linnorm Kings and Taldor.
-
 **10 TPA, 1 CPA:** Arrange a minor, public, courteous, second-hand interaction with the Grand
 Prince, such as carrying his cloak, presenting a ceremonial document, or standing closest to him in
 a public theater. While the Ulfen Guard is outside of Taldan politics, members understand the value

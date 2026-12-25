@@ -18,11 +18,6 @@ kind = "none"
 
 **Cat:** Inner Plane
 
-**Desc:** This rough draft of the Material Plane was abandoned by the gods and set aside from the
-ebb and flow of the Cycle of Souls. Today, it is a place where fey rule and the laws of nature
-itself constantly change - a realm of nature run amok and ruled by the fey and the demigods known as
-the Eldest.
-
 **Sub:** Realm of the Fey
 
 ### Traits
@@ -60,31 +55,6 @@ long as the summoned huldra persists), 1 [satyr](ref/monster/satyr), 1d3
 [mockingfeys](ref/monster/mockingfey).\
 **Greater** You can use [fey form III](ref/spell/fey-form-3) as a
 [spell-like ability](ref/umr/spell-like-abilities) once per day.
-
-### Description
-
-The Material Plane was not the first of its kind. In the earliest days of existence, before the
-creation of mortals and their realm, divinities created a rough draft - a prototype where they could
-test out different laws of physics and magic. Working through powerful proxies known as the elohim,
-the gods and goddesses populated this infinitely mutable landscape with countless forms of life.
-Every creature that could come to be was shaped and refined, every natural process examined. In the
-end, the goddesses and gods hit upon a configuration they enjoyed - yet they didn't simply declare
-their rough draft finished. Instead, they started over from scratch, abandoning their old ideas and
-painting the final version of the Material Plane over the top of their rough sketches. Thus, the
-First World was abandoned by its makers and the elohim proxies were freed to continue their own
-designs in the Astral Plane.
-
-Today, the First World occupies a unique position in the Great Beyond. Set somewhat aside from
-deific interests and the Cycle of Souls in what residents dub the "Great Abandonment," the First
-World is a closed system, its soul energy constantly recycling. Bolstered by its proximity to the
-Positive Energy Plane and the souls of the few mortal worshipers of the First World's demigods, the
-Eldest, the realm has become unnaturally verdant, bursting with growth. However, the First World is
-not simply a pastoral wonderland. It is a realm of infinite possibility and unbridled evolution,
-with natural laws changing from place to place to reflect the variety of half-finished versions
-tested out by their makers - the landscape constantly reinventing itself to suit the whims of
-powerful individuals or its own inscrutable desires. Its residents are equally mysterious, at once
-familiar and alien, with most living in harmony with a landscape of savage, primeval beauty. Thus,
-the First World is the realm of fairy tales, where anything is possible - if you can pay the price.
 
 ### Exploration
 

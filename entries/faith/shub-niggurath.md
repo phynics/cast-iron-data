@@ -41,20 +41,6 @@ kind = "none"
 >
 > - [Unspeakable Bond](ref/trait/unspeakable-bond)
 
-## Description
-
-Whereas Nyarlathotep is said to have a thousand forms, the monstrous fertility deity Shub-Niggurath
-is said to have spawned a thousand young. Her cult is particularly strong in rural areas where
-vegetation is thick, such as forests, jungles, and swamps, and many of the creatures associated with
-her dwell in these verdant realms. Of all the cults of the Dark Tapestry, Shub-Niggurath's seems to
-be the most widespread throughout the Inner Sea region, particularly in areas surrounding Lake
-Encarthan. Many of the Great Old Ones and even other Outer Gods are believed to have mated with
-ShubNiggurath, with the resulting spawn being among the most powerful of her children.
-
-Shub-Niggurath appears as a roiling cloud of flesh and mist that constantly forms and absorbs
-hooves, mouths, eyes, tentacles, and other portions of anatomy. She often gives birth to monstrous
-young, spawning beasts or depositing eggs with hideous fecundity upon the lands she blights.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

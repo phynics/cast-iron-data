@@ -41,11 +41,3 @@ kind = "none"
 > 1. [sickening entanglement](ref/spell/sickening-entanglement)
 > 1. [curse terrain](ref/spell/curse-terrain)
 > 1. [green caress](ref/spell/green-caress)
-
-## Description
-
-Weeds, molds, and creeping vines invite the attention of the Vermilion Mother, who also watches the
-verdant curtain that shields the wild from the civilized. A strange patron, the Vermilion mother
-manifests to her followers in terrible dreams and frightening hallucinations. When she does, she
-appears as a horrific amalgamation of crone and carnivorous plant, her blossoms studded with bloody
-fangs.

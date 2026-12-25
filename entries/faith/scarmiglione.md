@@ -56,8 +56,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The sibling of the monstrous malebranche [Draghignazzo](ref/faith/draghignazzo), the Pale Promise
-also inhabits his brother's realm and lures travelers and mortals into the devil-dragon's clutches.

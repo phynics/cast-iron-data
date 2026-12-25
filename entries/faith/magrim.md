@@ -160,31 +160,3 @@ kind = "none"
 > - [Symbol of Mirroring](ref/spell/symbol-of-mirroring) can be prepared as a 2nd-level spell
 > - [Brand, Greater](ref/spell/brand-greater) can be prepared as a 4th-level spell
 > - [Firebrand](ref/spell/firebrand) can be prepared as a 7th-level spell
-
-## Description
-
-**Sources:** Faiths of Golarion pg 42\
-Known as the Taskmaster, Magrim oversees ensuring that dwarven souls have appropriate, fulfilling
-tasks in life and are prepared for the next step of their existence after death. When dwarves fall
-short of this state of readiness, Magrim seeks to reshape them through whatever means are necessary
-to allow them to fulfill their roles. In life, the purpose of these tasks is to build something
-great and feel satisfaction in having done so, while the labors Magrim provides in the afterlife are
-meant to give the souls of departed dwarves eternal purpose and contentment.
-
-Magrim is not a divinity who revels in complex plans or obscure destinies, instead preferring to act
-as straightforwardly as possible. As a lawgiver and overseer of the dead, Magrim believes in
-ensuring that all creatures have the tools needed to do all the things asked of them. While Torag
-created the dwarven race at his forge and sends them riddles and omens to help guide them, it was
-the more staid Magrim who taught the first dwarves how to properly commune with their gods.
-
-Magrim is also the keeper of a series of named runes, which he uses to judge the qualities and
-temper of a dwarven soul before bringing it before [Pharasma](ref/faith/pharasma). Each rune has its
-own power related to a specific concept and, on rare occasions, Magrim loans such runes out to his
-most faithful followers to aid them in accomplishing specific tasks. However, most runes in the
-possession of his church are holy runeplates, infused with the power of runes as taught to his
-followers, but not the true runes Magrim carries for his own use.
-
-Magrim is depicted as an ancient dwarf with black iron skin and molten orange eyes. His head is
-bald, and the white hair of his beard is woven into multiple braids of varying thickness. He wears a
-thick blacksmith's apron made of stone and holds a red-hot blacksmith's hammer in his rune-carved
-stone blacksmith's gloves.

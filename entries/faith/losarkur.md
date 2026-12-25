@@ -56,7 +56,3 @@ Slavery\
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Beastlord of Avernus breeds packs of hell hounds and other beasts for Hell's armies and hunts.

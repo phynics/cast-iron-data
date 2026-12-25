@@ -56,8 +56,3 @@ Devil (Evil), Devil (Law)\
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-Three-headed Haborym resides in his 8-mile-long prison-fortress along with the imprisoned souls of
-some of the most dangerous beings to have ever lived.

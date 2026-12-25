@@ -49,11 +49,3 @@ kind = "none"
 > 1. [vampiric touch](ref/spell/vampiric-touch)
 > 1. [destruction](ref/spell/destruction)
 > 1. [energy drain](ref/spell/energy-drain)
-
-## Description
-
-As the history of a world is written in stone, the history of life is written in bone. Raetorgash
-reads the trajectory of perfection in the slow evolution of countless beings. In mutations, in
-ages-long changes, in the story of bones, the Skull-Hoarder sees the past and predicts futures. She
-searches for bloodlines, species, and worlds that may be perfected. What she finds, she keeps,
-anticipating greatness - but those she finds lacking she ends.

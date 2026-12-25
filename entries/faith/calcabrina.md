@@ -55,8 +55,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Mistress of Twilight leads her armies in acts of manipulation rather than physical aggression.
-She has great power over dreams.

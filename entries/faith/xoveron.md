@@ -157,29 +157,6 @@ kind = "none"
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
 
-## Description
-
-> **Sources:** Book of the Damned pg 103\
-> Some believe that the Horned Prince can look out of the stone eyes of any gargoyle perched atop a
-> ruined building to watch the world below, and that it is from these vantage points he selects
-> those he wishes to torment. Whether or not this is true, the monstrous
-> [gargoyles](ref/monster/gargoyle) of the world certainly venerate horned Xoveron as their lord. He
-> appears as a four-armed, four-headed gargoyle; when he moves, the sound of stone grinding on stone
-> fills the air, as if the demon lord were composed not of mere flesh but of some unholy stone come
-> to demonic life. His goal is nothing less than the emptying of the cities of the world so that he
-> may reign over the resulting desolation.
-
-Xoveron is the patron not only of gargoyles but also of the dreaded
-[nabasu](ref/monster/demon-nabasu) demons, and he often sends the latter into the Material Plane to
-spread his cruelties. Xoveron's association with these demons sometimes drives cultists to seek out
-newly "born" nabasus, so that the cultist can offer itself to the demon as tribute. Usually, the
-demon takes a few cultists to feed upon, but it always takes care to spare some, urging them to find
-more victims to bring to it to aid its growth. A nabasu will often honor a cultist who has been
-particularly productive and helpful in this regard by saving the worshiper to be eaten last. Being
-the life consumed that finally enables a nabasu to ascend into the role of a fully grown
-[vrolikai](ref/monster/demon-vrolikai) demon is among the highest honors a worshiper in Xoveron's
-faith can hope for.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

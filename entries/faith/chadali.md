@@ -65,25 +65,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-> **Sources:** Chronicle of the Righteous pg 10\
-> Chadali gently nudges events and individuals to create fortunate detours, harmonious meetings, and
-> unexpected revelations. Her followers claim that a confluence of singular events - a yellow
-> aurora, a lunar eclipse, and a meteor shower - occurred simultaneously on Elysium, and that from
-> that confluence Chadali was born.
-
-Chadali appears as a beautiful, middle-aged Vudrani woman who stands firmly on the ground but whose
-dark eyes often lift to the sky. Fresh water lilies peep out from the coiled masses of her shining
-black hair, and she wears silken robes of pale yellow that fall to her bare feet. In her hands she
-holds a net woven of red threads; tiny rubies glimmer within the folds of the net.
-
-The Serendipitous Path teaches that fate is beautiful in its unpredictability. Seemingly
-insignificant events can determine the course of an entire life. Her agents visit those who are
-afraid to take chances and encourage them to step out into the world and trust fate. The greatest
-evil, in Chadali's eyes, is rigidly structuring one's life to prevent unexpected events from
-happening.
-
-Chadali lives in the Pavilion of Serendipity, a structure of glimmering light on the coast of the
-Boundless Azure Ocean in Elysium.

@@ -40,9 +40,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 54\
-The Voiceless Tragedy and her celestial agents watch over and console the frightened spirits of the
-prematurely deceased.

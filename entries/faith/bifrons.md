@@ -55,8 +55,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The so-called Second Fate is said to have been one of the archdevils who originally entombed
-[Mammon](ref/faith/mammon). Through the millennia, Bifrons has fed off his liege's power.

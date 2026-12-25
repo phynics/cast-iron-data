@@ -16,10 +16,6 @@ kind = "none"
 
 **Cat:** Outer Plane (lawful evil)
 
-**Desc:** The regimented realm of Asmodeus and devilkind, Hell is formed of nine layers, each
-tailored to the whim of its ruling archdevil, where the souls of evil mortals and victims of the
-devils' machinations endure unending torments.
-
 **Sub:** The Pit
 
 ### Traits
@@ -58,12 +54,6 @@ such damage occurs).\
 **Greater** You can inflict the agonizing pain of eternal damnation on the masses for a brief
 instant. You can use [mass inflict pain](ref/spell/inflict-pain-mass) once per day as a
 [spell-like ability](ref/umr/spell-like-abilities).
-
-### Description
-
-Hell is not the oldest plane of the Great Beyond, yet it may well be the most notorious, for here
-Asmodeus and his legions of devils have worked since the dawn of mortality to tempt, corrupt, and
-lure those who have the gift (or curse) of free will into eternal damnation.
 
 ### Hell's Layers
 

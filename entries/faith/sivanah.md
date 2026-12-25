@@ -146,31 +146,6 @@ Rites^[1](ref/faith/sivanah#footnote-a)^, Thought,
 > - [Hypnotic Pattern](ref/spell/hypnotic-pattern) can be prepared as a 2nd-level spell
 > - [Veil](ref/spell/veil) can be prepared as a 6th-level spell
 
-## Description
-
-No living being - mortal or immortal - remembers Sivanah's birth, creation, or ascension to godhood,
-or can even identify when she first appeared, yet all mortal records of her are relatively recent.
-None predate Earthfall, suggesting that she was unknown to the Azlanti, though a number of
-outsiders, when questioned, claim they remember her presence at events before the disaster.
-
-Sivanah is most often recognized by mortals as a goddess of magic: specifically illusion magic. She
-appears as a veiled figure who takes on a different form as each veil is removed. Under the first
-shimmering veil appears a human face; yet, when the veil is removed, a gauzy drapery appears to
-cover an elven woman. Under the third veil is a halfling, and under the fourth, a gnome. For many
-centuries, the fifth was believed to conceal a [cyclops](ref/monster/cyclops), but in recent
-centuries, as the power of the cyclopes waned, it has become popular to claim the fifth veil covers
-an [aranea](ref/monster/aranea). The sixth veil drapes the form of a naga. No mortal knows what lies
-behind the seventh.
-
-Visitors to the Maelstrom who have attempted to locate Sivanah's ever-moving realm speculate the
-goddess is hiding from a number of protean choruses, either because she possesses something that
-belongs to them or because her true nature provokes their enmity. Others believe she was once a
-[keketar](ref/monster/protean-keketar), a risen [demon](ref/family/demon), or a fallen
-[azata](ref/family/azata). In recent years, because of the high number of
-[fetchling](ref/race/fetchling) worshipers in Sivanah's church, theologians have begun to claim the
-Seventh Veil originally hailed from the Shadow Plane. The only truth people can agree on is that she
-appears to be female, though even that may be an illusion.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

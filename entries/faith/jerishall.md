@@ -53,23 +53,3 @@ kind = "none"
 > ### Prestige Classes
 >
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-The conquest of nature and advent of cities is ultimately a late step in the rise of civilization.
-For millions of years before that, the planets on which they form must maintain predictable orbits
-and respect the laws of cosmic physics. Jerishall monitors the multiverse from their powerful
-observatory floating above Axis to ensure that its stars, solar systems, and even galaxies flow in
-an orderly fashion, not deviating beyond predictable models.
-
-Jerishall recognizes that asteroids, meteors, and other planets can crash into a species' home
-world, yet they do not condone the utter destruction of such threats. Instead, Jerishall encourages
-the development of astronomy, astrophysics, and technology to redirect such missiles or allow large
-populations to escape their planet entirely. As a result, the Turning Sphere is an indirect patron
-of space travel, earning them the respect of spacefaring creatures such as witchwyrds and even elder
-things.
-
-Jerishall is especially wary of the ways in which the Outer Planes and Inner Planes interact,
-preferring each plane's isolated physics to prevail rather than for an encroaching realm's influence
-to alter the other's orbits and processes. Jerishall's faithful often frequent planar portals and
-breaches to ensure they do not unduly expand or impede upon other regions.

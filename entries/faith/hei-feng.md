@@ -148,33 +148,6 @@ Protean, [Storms](ref/domain/weather), [Wind](ref/domain/air)\
 > - [Lightning Bolt](ref/spell/lightning-bolt) can be prepared as a 3rd-level spell
 > - [Hydraulic Push](ref/spell/hydraulic-push) can be prepared as a 3rd-level spell
 
-## Description
-
-Hei Feng is the patron deity of the [tengu](ref/race/tengu) race, commonly depicted as a tengu with
-smoldering black feathers, glowing eyes, and a nine-ring broadsword that crackles with lightning.
-His manners are rude and his speech uncouth, and although he is capable of conducting himself with a
-courtier's polish when required, Hei Feng views such pretensions as ridiculous. When summoned to the
-Heavenly Court for official functions, he frequently interrupts his own flowery speeches with a
-belch or eruption of laughter. Yet the Duke of Thunder is no mere buffoon. He is a terrifying
-adversary, capable of unleashing massive destruction through the wind and waves. Whether his answer
-comes swiftly or slowly, Hei Feng answers provocations with overwhelming retaliation, and for this
-he is widely feared.
-
-On occasion, Hei Feng regrets his excesses, particularly when they catch unintended victims.
-Sometimes the morning tide carries a lustrous pearl to the foundation stones of a home torn down by
-the past night's storms, or a child who loses her parents to the sea finds her nets filled with fish
-for the rest of her life. In such instances, people say, the Duke of Thunder is making amends.
-
-Hei Feng is also known to be overcome with emotion when listening to music, gazing upon a painting
-or fireworks display, or watching the whirl and spectacle of costumed dancers. His taste in arts
-runs toward popular, less refined forms; he likes lion and dragon dancers, acrobats, and bawdy
-theater, but he has little patience for contemplating calligraphy scrolls or composing meditative
-poems. The one exception is that Hei Feng can be moved to tears by flower arrangements, particularly
-if they incorporate white lotuses or mirrors. These remind him of his much-adored wife, Lady Jingxi,
-the Poet of Dawn and Dusk, who left him centuries ago. Hei Feng misses his wife greatly and often
-weeps over her when deep in his cups, but in truth he was a neglectful husband, and his drunken
-protestations of love are directed more toward an idealized image than the real lady.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

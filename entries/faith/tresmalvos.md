@@ -50,9 +50,3 @@ kind = "none"
 > 1. [summon swarm](ref/spell/summon-swarm) (rats only)
 > 1. [vermin shape II](ref/spell/vermin-shape-2)
 > 1. [swarm skin](ref/spell/swarm-skin)
-
-## Description
-
-Tresmalvos, the Cistern Queen, appears as a drowned androgynous elf wearing a rusted iron crown,
-with piercing yellow eyes, a monstrous rat's tail, and other ever-shifting features. Her realm is a
-sprawling warren of sewer tunnels filled with the befouled trappings of royalty.

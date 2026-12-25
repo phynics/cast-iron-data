@@ -56,9 +56,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-Nergal - also known as the Slow Death - is the lesser half of a bisected god of war. Nergal
-maintains a seething jealousy for his more powerful counterpart, the demon lord
-[Nurgal](ref/faith/nurgal).

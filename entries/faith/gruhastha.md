@@ -139,26 +139,3 @@ kind = "none"
 > - [Object Reading](ref/spell/object-reading) can be prepared as a 2nd-level spell
 > - [Clairaudience/Clairvoyance](ref/spell/clairaudience-clairvoyance) can be prepared as a
 >   3rd-level spell
-
-## Description
-
-The Keeper was born a mortal human, and in fact was [Irori's](ref/faith/irori) nephew. He followed
-his uncle's teachings toward divinity, but broke away from Irori's path in the search for
-transcendent knowledge. Legend claims that Gruhastha created such a profound sacrament when he wrote
-the _Azvadeva Pujila_ - not only in its divine wisdom, but in the understanding that a book is the
-truest vessel of knowledge - that he became one with the text, and the perfection of his feat
-elevated him to godhood.
-
-Gruhastha's faith seeks to spread enlightenment, which is defined as knowledge guided by wisdom and
-tempered by empathy. Ignorance and small-minded cruelty are anathema to Gruhasthans, who attempt to
-respond first with education and teaching by example, but will, if necessary, use force to defend
-against threats that cannot be reasoned with. The Keeper teaches that those who fail to achieve
-transcendence in this life will have another opportunity in the next, and sometimes the greatest
-mercy is to hasten the cycle by a turn.
-
-In his human guise, Gruhastha is depicted as a beautiful young man with dark, burnished skin and
-wavy black hair that falls just past his shoulders. His wings are plumed in red and green, and a
-mandala of countless deities haloes his head. The mandala represents all the collected wisdom of the
-gods recorded in the _Azvadeva Pujila._ Gruhasthans do not attempt to artistically depict their god
-in the form of the text itself, for any such depiction would be incomplete and therefore imperfect,
-and no greater insult to the Keeper exists than to associate him with imperfect understanding.

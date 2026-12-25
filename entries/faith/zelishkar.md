@@ -50,8 +50,3 @@ kind = "none"
 > 1. [flaming sphere](ref/spell/flaming-sphere)
 > 1. [wall of fire](ref/spell/wall-of-fire)
 > 1. [contagious flame](ref/spell/contagious-flame)
-
-## Description
-
-Zelishkar of the Bitter Flame appears as a tiger-shaped figure of living crimson flame dressed in
-black, glassy armor.

@@ -140,22 +140,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 88\
-> Cruel and sadistic, Shax revels in the acts of torture and murder, especially if the victim
-> retains hope of survival up to the very instant of death. The act of murder, in Shax's debased
-> mind, is hardly worth performing if the process can't be stretched out. Slayings that take hours
-> to finish are fine, but when you can keep victims alive for days or even weeks, constantly
-> allowing them to clutch at near escapes or moments of hope only to snatch them away and ultimately
-> ending their lives, the murders are so much more rewarding. Shax is particularly fond of eating
-> the eyes of his living victims, but not until he is certain they have seen the filthy tools and
-> bloodstained devices he intends to use upon their bodies.
-
-Shax appears as a humanoid man with a bird's head, wings, and legs, carrying an immense collection
-of knives and other gruesome weaponry on his body. Wounds have a way of bleeding profusely in Shax's
-presence, and Shax can command blood to blind or even choke those whose bodies it flows from, to
-spread out in a crimson pool to make reaching a bleeding victim difficult, or even to lash out with
-stinging tendrils at those nearby, which makes combat with the demon lord a grisly, gory mess.
-Bleeding wounds bolster Shax, making such encounters even more dangerous.

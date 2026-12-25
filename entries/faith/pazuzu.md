@@ -142,34 +142,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 86\
-> Pazuzu appears as a humanoid with eagle's feet and talons, a demonic avian head, two pairs of bird
-> wings, a scorpion tail, and a writhing snake in place of his genitals. Pazuzu is an aggressive
-> demon fond of possessing mortals and using them to work his evils upon the world. It is said that
-> Pazuzu can hear his name when anyone speaks it - and that this may be all that is needed to invite
-> possession by the demon lord. He is the patron of all evil things that fly, particularly
-> [harpies](ref/monster/harpy) and [vrocks](ref/monster/demon-vrock). His breath is a cloud of
-> locusts, and legend tells that at the dawn of civilization his first breath of air upon the
-> Material Plane spawned the demon that, in time, would become [Deskari](ref/faith/deskari).
-
-Although Pazuzu can indeed hear his name whenever it is spoken, locate a creature if his name is
-spoken three times in the same breath, and possess those he so pinpoints when he and the speaker are
-on the same plane, it is in fact relatively rare for Pazuzu to act upon these opportunities.
-Typically, he takes advantage of this ability when the speaker is in a region where he feels his
-reputation needs bolstering, but in most cases he only does so when the speaker does so innocently
-or out of ignorance. One of Pazuzu's great joys is possessing and destroying the life of an
-innocent, be it a holy warrior, a naive prince, or a very young person. When he takes control of
-such a victim, Pazuzu takes his time in taking apart all that victim holds dear. Friends, family,
-and loved ones bear the brunt of Pazuzu's wrath, and it is only when, often several months or even
-years later, the victim's life has been reduced to shambles that Pazuzu relinquishes his spiritual
-hold over the victim. In most cases, the victim has been driven to despair or has even grown to see
-Pazuzu as her only ally, and gratefully continues to serve even after release from possession.
-
-The demon lord can hear his name spoken by his cultists as well but rarely comes to their aid or
-answers their call - cultists who cannot fend for themselves or bolster Pazuzu's reputation on their
-own, after all, hardly deserve aid. More often than not, when a cultist begs for help or attempts to
-attract Pazuzu's attention in this way, the demon lord becomes enraged and sends an agent to smite
-the speaker - or at least to look on and mock as the desperate cultist fails.

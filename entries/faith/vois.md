@@ -56,8 +56,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Croaking Count is an enormous, six-legged, crimson-skinned toad who delights in drowning his
-enemies.

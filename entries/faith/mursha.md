@@ -48,9 +48,3 @@ kind = "none"
 > 1. [extended](ref/feat/extend-spell) [speak with animals](ref/spell/speak-with-animals)
 > 1. [charm monster](ref/spell/charm-monster)
 > 1. [beast shape IV](ref/spell/beast-shape-4)
-
-## Description
-
-An enormous rakshasa who dwarfs all but the largest fiends, Mursha the Beastmaster has four heads:
-one bear, one panther, one shark, and one jackal. It's said that with a command he can bring droves
-of one or all of those beasts to do his bidding.

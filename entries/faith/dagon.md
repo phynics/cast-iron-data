@@ -128,24 +128,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 40, Book of the Damned - Volume 2: Lords of Chaos pg 14\
-> Dagon dwells within the Abyssal sea of Ishiar, in a sunken city called Ugothanok. The surface of
-> this Abyssal sea is dotted with countless islands, some inhabited by fiendish and half-fiend
-> humans known as Ishians. The Ishians wage constant nautical warfare against each other, fighting
-> to claim new islands and impress Dagon with their cruelties.
-
-Not quite fish or octopus or eel, Dagon is a monstrous combination of all manner of aquatic horrors,
-his undulating body an ever-shifting tangle of feelers, fins, serpentine limbs, tendrils, and
-tentacles. Like some other demon lords, Dagon predates the advent of mortal life and, before the
-rise of demonkind in the Abyss, existed as a potent qlippoth lord. In those early days, Dagon had no
-name and no real intellect or personality of his own; he was only an immense, ravenous sea monster
-that swam through the depths of Ishiar, feeding on anything unfortunate enough to cross his path. It
-was through the consumption of countless demons and once-mortal petitioners that Dagon gained
-sentience and in so doing infused his terrible form with the influence of mortal sin. He is aware of
-his origin as a nearly mindless qlippoth and does not seek to return to this state; on the contrary,
-reveling in the awareness he earned, the demon lord has spent eons building up his presence on
-countless Material Plane worlds. Although he bears the qlippoth no ill will, he does not suffer
-their intrusions into his realm.

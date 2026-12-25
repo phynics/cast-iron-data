@@ -56,8 +56,3 @@ kind = "none"
 > ### Archetypes
 >
 > - [Planar Rifter (Gunslinger)](ref/arc-gunslinger/planar-rifter)
-
-## Description
-
-Cixyron, the Furious Thunder, appears as a metallic, raven-headed skeleton crackling with electrical
-discharge.

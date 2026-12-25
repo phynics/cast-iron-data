@@ -70,30 +70,6 @@ kind = "none"
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
 
-## Description
-
-**Sources:** Chronicle of the Righteous pg 19\
-It is said that Olheon knows the lineage of every noble soul in existence. She tracks the passage of
-power - and the responsibilities such power brings with it - from parent to child, ruler to heir,
-and dynasty to dynasty. Whether power transfers legitimately through inheritance or election or
-forcibly through coup or rebellion, Olheon sees the change and judges accordingly.
-
-The Just Arbiter is among the most magnificent empyreal lords to behold. Olheon stands over 16 feet
-tall, towering over most mortals, and her blue eyes blaze in a face of burnished gold. She wears a
-heavy silver breastplate and greaves, but her gauntleted hands and forearms are stained crimson, as
-if she had plunged her armored fists into pools of fresh blood. In one hand she carries a
-ruby-bladed halberd even taller than herself; in the other hand, she bears a heavy golden seal of
-office affirming her charge.
-
-Olheon despises tyrants and boils at the sight of legitimate rulers who, through weakness or
-ignorance, cause hardship and unjust living conditions for those under their dominion. She works
-through her subjects and divine minions to teach those who can be taught and to punish those who
-cannot. Officials, noble rulers, and even parents all look to Olheon for guidance, and they are in
-turn judged according to their actions.
-
-Olheon occupies the northern wing of the Courts of Accord, where the magical scrying mirrors hung in
-her vast Hall of Thrones display scenes of accession and rulership throughout the multiverse.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

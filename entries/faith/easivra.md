@@ -28,11 +28,3 @@ kind = "none"
 **Symbol** Eagle head in profile\
 **Sacred Animal(s)** Golden eagle\
 **Sacred Color(s)** Blue, gold
-
-## Description
-
-Easivra once enjoyed a large following millennia ago in the Mwangi Expanse. He represented the glory
-and power of the sun, the freedom of flight, and the fierceness of birds of prey. Legends tell that
-Easivra had a longstanding rivalry with the demon lord Vyriavaxus, and numerous artifacts dating
-from Easivra's heyday feature images of a bright bird of prey facing off against a ferocious dark
-bat.

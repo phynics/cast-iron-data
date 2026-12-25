@@ -61,16 +61,3 @@ kind = "none"
 >
 > - [Mortal Usher](ref/pclass/mortal-usher)
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-The Court of Ancestors washed ashore in the Boneyard, borne on the first wave in the River of Souls
-by the collective weight of mortal cultures and the influence they impose on living hearts. Vale
-serves the Boneyard as chief prosecutor, in that they champion the cause of judging souls based only
-upon external criteria and impact, without regard for individual intentions. As a gatherer of
-knowledge and advocate for agnostics, Vale also finds themself the Boneyard's authority on matters
-of faith unrelated to gods, such as superstitions.
-
-Vale manifests as several naked, androgynous figures merged into a single being, crowned with a
-floating circle of white crystal. Their domain is the Mall of Jurisprudence, a winding network of
-libraries and offices.

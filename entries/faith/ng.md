@@ -62,22 +62,3 @@ kind = "none"
 > ### Traits
 >
 > - [Shaper of Reality](ref/trait/shaper-of-reality)
-
-## Description
-
-Taciturn and mysterious, Ng the Hooded is the patron of those wanderers who - unlike happy-go-lucky
-[Desnans](ref/faith/desna) - understand the seriousness of what they do, cognizant of the physical
-dangers of the open road as well as the larger metaphysical dangers such freedom represents. As with
-every traveler met on a lonely road far from civilization, the Lord of the Crossroads is an enigma.
-While many Eldest and gods like [Norgorber](ref/faith/norgorber) concern themselves with secrets,
-Ng's are perhaps the greatest, as even his most steadfast worshipers have no idea what he truly is,
-nor what ends he might be pursuing. Indeed, the Hooded rarely acknowledges his worshipers at all,
-leading some to question whether he's actually responsible for granting spells to those who pray to
-him.
-
-Ng always appears as a humanoid figure draped in flowing silver robes that cover his entire body
-save for his hands, and whose cowl shields his face in perpetual darkness. Though generally thought
-of as male, the Eldest is similar to [the Lantern King](ref/faith/the-lantern-king) in that the only
-marker of gender is his voice, which always sounds detached and dispassionate. The only visible part
-of his body is his hands, always garbed in delicate silver gloves, and those who have noted signs of
-his passing find just the swishing trail of robes, with no sign of footprints.

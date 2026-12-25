@@ -48,9 +48,3 @@ kind = "none"
 > 1. [keen edge](ref/spell/keen-edge)
 > 1. [vision](ref/spell/vision)
 > 1. [foresight](ref/spell/foresight)
-
-## Description
-
-As one might read a tree's years in the exposed rings of its stump, followers of the Seer in Skin
-divine all a mortal's days by scrutinizing the whorls and layers within its flesh. Some even teach
-that, if a destined bond exists, a killer's life is reflected in a victim's fateful meat.

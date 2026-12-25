@@ -30,10 +30,3 @@ kind = "none"
 ## Other Rules
 
 - Aerekostes can grant 9th-level spells
-
-## Description
-
-Believed to be either the hero-god Ximakter trapped in his own weapon or a blade that spontaneously
-manifested sapience and mythic power, this agender [falcata](ref/eq-weapon/falcata) and hero-god of
-contingencies and intelligent items resides in its own temple and occasionally lends itself to
-aspiring heroes.

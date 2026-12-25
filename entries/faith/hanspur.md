@@ -147,30 +147,3 @@ kind = "none"
 > #### Ranger
 >
 > - [Water Breathing](ref/spell/water-breathing) can be prepared as a 2nd-level spell
-
-## Description
-
-Clerics of Hanspur, who are indoctrinated in the deeper mysteries of his faith, know that their god
-was not merely murdered by a traveling companion. The companion was a priest of the daemonic
-harbinger [Corosbel](ref/faith/corosbel), and the murder was a sacrificial ritual intended to
-consign Hanspur's soul to the Horseman of Death, [Charon](ref/faith/charon), with whom Corosbel
-wished to gain favor. However, the ritual sacrifice did not proceed as planned. Though the details
-of what went awry are unclear, Hanspur's clerics believe [Gozreh](ref/faith/gozreh) subtly
-interceded, preventing Corosbel from claiming the entirety of Hanspur's soul for Abaddon. The
-remainder was bound within Hanspur's dire rat companion, Ashkaelae. Hanspur returned from death a
-week after the attempted sacrifice, rising from the Sellen River as a demigod with his latent mortal
-soul fractured. This transformation left him callous and cold. It is unclear whether Gozreh intended
-for Hanspur to emerge from the waters as a divine being or merely as a divine servitor; the
-inscrutable nature deity's lukewarm support of Hanspur suggests either that she did not intend for
-the Water Rat to ascend or that she is not entirely pleased with Hanspur's subsequent actions and
-attitudes.
-
-Hanspur's mortal identity is a matter of contention among his priests, with different sects of his
-faithful claiming he was born to their people. Most notably, among Hanspur's Kellid followers, he is
-depicted as a legendary and ancient Kellid king whose death and attempted sacrifice signaled the
-fall of the Kellid people and the coming encroachment of southerners. Such followers of Hanspur
-believe that he ruled the region of the world now known as the River Kingdoms, and that by
-conquering the rivers in his name, they can reclaim their lost lands for themselves.
-
-Whatever his true origin, Hanspur and his faithful haunt the Sellen River as vengeful guardians,
-hunting down followers of Corosbel and protecting river travelers from hazards of the waterways.

@@ -55,9 +55,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-It is said that the Prideful Lady of the Winds was once part of an ancient alliance of four
-malebranche dedicated to conquering entire planets on the Material Plane. She broke with her
-now-slain allies to pursue the utter destruction of all that's good.

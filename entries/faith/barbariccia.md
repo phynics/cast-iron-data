@@ -54,8 +54,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-An ancient and unpredictable fiend, the Fearsome Father is said to be the sire of an entire army of
-evil creatures with their sights set on conquering various natural places.

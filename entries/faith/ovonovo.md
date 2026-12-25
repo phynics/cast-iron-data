@@ -62,10 +62,3 @@ kind = "none"
 > All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they
 > grant are less complex than those granted by demon lords, manifesting as
 > [spell-like abilities](ref/umr/spell-like-abilities) usable twice per day each.
-
-## Description
-
-A vast, pale shark the size of the largest ships, Ovonovo can appear as a human when she wills. She
-often does so to take command of a ship, only to deliberately drive it aground. She then enjoys the
-panic of sailors aboard the sinking ship before she slips into the sea to assume her true form and
-feed on the unfortunate crew.

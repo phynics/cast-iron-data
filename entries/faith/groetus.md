@@ -158,39 +158,6 @@ Night, [Stars](ref/domain/void), [Truth](ref/domain/madness)^[1](ref/faith/groet
 > - [Summon Monster VI:](ref/spell/summon-monster-6) [Chaos Beast](ref/monster/chaos-beast),
 >   [Mothman](ref/monster/mothman) (extraplanar)
 
-## Description
-
-**Sources:** Inner Sea Faiths pg 48\
-Groetus presides over the end times - the demise of the world, or perhaps the destruction of the
-multiverse itself. Having silently witnessed billions of souls from countless worlds filter through
-the Boneyard, he is unconcerned with the fates of individual heroes, villages, or even
-civilizations. Despite his chaotic alignment, he is an agent of inevitable fate, ensuring that all
-things pass. He chose this role for himself, the dispassionate observer in balance against the
-dispassionate judge.
-
-Groetus's role is to close the book on this reality when the final page of its story is told. He
-knows only how the story ends, and uses that knowledge to piece together what is yet to come - a
-conflict occurs, this entity survives until the end of the story, this other entity does not, and so
-on - and what to do next once the tale is finished. His attention is on the final goal and the
-cosmic dynamics that may enable or delay that goal: the subtle movement of planes against each
-other, the brooding thoughts of rising gods, and the births and deaths of stars in the remote
-expanse of space.
-
-Groetus rarely appears in human form, but a few records from ancient Azlant describe him as a tall,
-slender man wearing a gray, cowled robe that hangs heavily to the floor. He is slightly bent at the
-neck, as if bearing a great weight on his head, with ashen skin, hollow eyes, and long, smooth
-hands. His voice is the dry whisper of old paper, his laughter low and breathy, and his inflection
-archaic or foreign. His feet are bare and covered in soot, as if he had walked through an
-extinguished fire.
-
-Most of Groetus's priests bear some kind of [insanity](ref/rule/sanity-and-madness) (e.g. amnesia,
-mania, and paranoia). They can still function in society, but their broken minds hear whispers of
-the god's will, and they hold beliefs that no sane being would embrace. Note that Groetus's priests
-are insane even though none of their mental ability scores have been reduced to 0. Also, followers
-of the god do not see this insanity as an affliction; rather, they see this connection to Groetus as
-a gift worth celebrating. A priest's insanity can be cured, but unless she immediately rejects
-Groetus as a patron deity, she relapses in a matter of hours or days.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

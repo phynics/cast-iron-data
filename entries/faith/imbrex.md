@@ -59,36 +59,3 @@ kind = "none"
 > ### Traits
 >
 > - [Shaper of Reality](ref/trait/shaper-of-reality)
-
-## Description
-
-Standing hundreds of feet high, the twin statues known collectively as Imbrex are simultaneously the
-most and least accessible of the Eldest. True, the Statue Lords can be found and approached easily
-enough, yet even those who live in the city sprawling over and around the Eldest's feet have no idea
-when or how the unmoving demigod might answer their prayers and questions.
-
-The entity called Imbrex takes the form of two immense statues of identical androgynous humanoids,
-their abbreviated features and smooth skin suggesting a vaguely reptilian nature. Whether these
-statues are in fact the Eldest's bodies or simply monuments in which their consciousness resides
-remains an enigma, as does the question of whether the Twins are siblings sharing some sort of hive
-mind or a single creature split into two bodies. Regardless, for as long as the Twins have stood,
-they have never been seen to move or change expression. To most observers, the only signs of their
-sentience are the booming telepathic commands capable of shattering minds or elevating them, as well
-as the strange, addictive dreams that leak out into the area around the statues, sometimes taking on
-physical substance. Though Imbrex has remained silent on the subject, many First World residents -
-including other Eldest - believe that when the Statue Lords finally deign to walk, it will be to
-bring about the end of both the First World and the Material Plane, unmaking them both in order to
-usher in the next phase of creation.
-
-Despite the teeming city of Anophaeus at the statues' feet, Imbrex appears to care little for their
-worshipers, often rewarding or punishing seemingly random actions with equally mysterious magical
-effects. On those occasions when invaders or revolutionaries have sought to take the city, the
-statues have alternated between doing nothing and savaging the attackers with reality-altering
-dreams or bursts of psychic energy. Many seek or claim to interpret the dreams of the Twins, yet
-even those few adherents consistently granted magical boons are rarely given tasks outright, and
-Imbrex seems content to let their disciples pursue their own ends. Of the other Eldest, Imbrex
-confers most frequently with [Ragadahn](ref/faith/ragadahn) and [Magdh](ref/faith/magdh), as their
-attention to prophecy and lost cultures ties in well with the Statue Lords' only apparent interest:
-the endings of things both great and small. If there's any truth to the rumor that Imbrex once wore
-a different shape and was trapped in its current motionless form by another Eldest or an outside
-god, the Twins either do not seek vengeance, or else already took it long ago.

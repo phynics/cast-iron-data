@@ -30,9 +30,3 @@ kind = "none"
 ## Other Rules
 
 - Upion and Warrik can grant up to 4th-level spells.
-
-## Description
-
-Comrades turned lovers, these two warriors (male half-orc and human) have grown so close that their
-mythic power manifests only when they are together. The two are joint hero-gods of promises and
-shield-bearers.

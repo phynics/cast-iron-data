@@ -55,8 +55,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-From his fortress-tower, Malthus the Five-Beaked oversees arms trade between Erebus and Phlegethon
-and obsesses over magical artillery and similar siege weaponry.

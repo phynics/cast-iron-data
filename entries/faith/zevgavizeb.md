@@ -132,30 +132,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 107\
-> Bestial Zevgavizeb rules the horror-filled Abyssal caves of Gluttondark, a vast network of caverns
-> connected by subterranean rivers and great chasms. Many of the caverns of Gluttondark are the size
-> of small planets. Such vaults are rife with jungles, mountains, seas, and swamps, with gravity
-> pulling away from the center of the roughly spherical chambers. Strangely colored suns pulse from
-> light to dark at the heart of these vast inverted worlds, simulating the ebb and flow of day and
-> night. Dinosaurs, sea monsters, strange bat-like monstrosities, and worse rule these realms
-> alongside nations of fiendish [troglodytes](ref/monster/troglodyte). Often, the inhabitants of one
-> world wage war against those in neighboring caverns, for unlike the vast distances that separate
-> planets on the Material Plane, the tangles of tunnels that weave between the worlds of Gluttondark
-> make for relatively short journeys that can be made on foot in a matter of weeks or even days.
-> Zevgavizeb encourages these conflicts, for the winnowing of the weak and the culling of the
-> cowardly are the demon lord's favored methods of ensuring his minions are as powerful as they can
-> be. When a world is finally defeated, Zevgavizeb appears within the realm to feed, devouring all
-> life within the stony sphere before its central sun explodes, scorching what remains to ash and
-> powder. In time, the Abyss heals these wounds and new worlds spring up within to eventually add
-> new armies to the endless wars of Gluttondark.
-
-Zevgavizeb, a hideous beast the size of a dragon, is part dinosaur, part tentacled worm, and part
-bat. His personal lair is the largest of his cavern worlds - a place at the center of Gluttondark
-with a jungle moon floating at its core rather than a miniature pulsing sun. It is on this moon that
-the God of the Troglodytes slumbers and gnaws when he is not feasting on defeated realms. When no
-such regions lure him forth, he is content to remain in his moon den and to let events play out in
-the caves beyond as they will.

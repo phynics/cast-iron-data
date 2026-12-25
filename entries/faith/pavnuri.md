@@ -50,8 +50,3 @@ kind = "none"
 > 1. [augury](ref/spell/augury)
 > 1. [hunger for flesh](ref/spell/hunger-for-flesh)
 > 1. [legend lore](ref/spell/legend-lore)
-
-## Description
-
-Pavnuri, the Lord of Nothing, takes the form of a massive cacodaemon. Abaddon's foremost information
-dealer, Pavnuri claims to be able to obtain reports from any world or plane within a single hour.

@@ -30,21 +30,3 @@ kind = "none"
 **Symbol** Rat with gold coin\
 **Sacred Animal(s)** Dire rat\
 **Sacred Color(s)** Gold, green
-
-## Description
-
-**Sources:** Belkzen, Hold of the Orc Hordes pg 31\
-In other cultures, the gods of avarice might lurk in shadows, and their worshipers would do the
-same, practicing their faith in secret, but not among orcs, for whom greed and lust are practically
-virtues. Verex is a brazen thief who encourages orcs to take whatever or whomever they desire. He is
-the patron of plunderers and usurpers who take by force. Yet duplicity and stealth are not beneath
-Verex, so he is also the god of grifters and thieves. Orcs praise the Despoiler when their raids
-yield valuable treasures, but they may curse his name when they become the victims of theft or
-simply misplace an item.
-
-Verex is depicted as an orc rogue wearing studded leather armor, in contrast to the heavy hide and
-metal favored by his brothers. The Despoiler's irises are the color of gold coins, and it's said he
-can see the deepest desire of any creature that looks him in the eyes. In his time, Verex has allied
-with and stolen from all the other orc gods, though he has the least contact with
-[Zagresh](ref/faith/zagresh), who rarely possesses anything of value and is thus not worth the
-Despoiler's time.

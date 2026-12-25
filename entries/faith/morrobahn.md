@@ -49,9 +49,3 @@ kind = "none"
 > 1. [summon nature's ally III](ref/spell/summon-natures-ally-3)
 > 1. [greater teleport](ref/spell/teleport-greater)
 > 1. [summon monster IX](ref/spell/summon-monster-9)
-
-## Description
-
-The Parasite Seed knows that redundancy is the only insurance. Across countless expanses, it has
-cultivated perfect beings - perfect singers, perfect reproducers, perfect killers. Now it seeks to
-propagate them to new homes, assuring that no one calamity can wipe out said perfection.

@@ -118,36 +118,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 84\
-> While Orcus is served by many undead, and becoming an undead creature is a goal that nearly all of
-> his living cultists obsess over, very few [vampires](ref/template/vampire) or
-> [ghouls](ref/monster/ghoul) are counted among these undead servitors, since
-> [Kabriri](ref/faith/kabriri) has domain over ghouls and [Zura](ref/faith/zura) over vampires. This
-> isn't so much a metaphysical barrier as it is a philosophical one; the conflict between Orcus and
-> other gods and demigods associated with undeath is legendary, with Orcus's wrath as powerful and
-> immediate against these competitors as it is against faiths that actively seek to destroy undead.
-> To the priesthood of Orcus, the [lich](ref/template/lich) is generally held as the height of power
-> and the most glorious method of transcending life, not only due to the power a lich wields but
-> also due to the simple fact that one must actually work to become a lich. Transforming into a lich
-> requires patience, power, skill, and talent, and worshipers of Orcus often regard those undead
-> spawned merely from being transformed by another undead creature via disease or otherwise as
-> lesser incarnations of the undead state of being. To the worshipers of Orcus, there is no
-> difference between a vampire and a leper. Vampirism is a disease, and like all diseases, it
-> spreads most quickly among the weak - as a result, Orcus cultists maintain that vampires represent
-> the weakest form of undeath. Accidental undeath ranks only slightly higher, but even then the lich
-> who spent the majority of his living existence working toward a singular transformation feels
-> jealousy and frustration over those who become [ghosts](ref/template/ghost) simply by chance after
-> death. To Orcus cultists, even mindless undead like [skeletons](ref/template/skeleton) and
-> [zombies](ref/template/zombie) are "purer" forms of undeath than ghosts, ghouls, and vampires, for
-> as mindless as skeletons and zombies are, they exist only as a result of a necromancer's skill at
-> magic. They are not creations of mere chance or misfortune but calculated additions to the world,
-> and as such their place in the church is much more valued.
-
-Orcus appears as an immense humanoid with a ram's head, bat-like wings, cloven feet, and a long tail
-ending in a stinger. In combat he is a true terror, capable of injecting lethal toxins via his tail,
-breaking bones with his hooves, and even inhaling the soul from a living creature's body, yet all
-these tools of pain and misery quail before what he wields in one festering hand - the legendary
-_Wand of Orcus._ This weapon slays with but a touch, and yet this is only one of its many powers.

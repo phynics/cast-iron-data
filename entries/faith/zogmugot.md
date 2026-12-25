@@ -38,9 +38,3 @@ Thievery\
 > ### Traits
 >
 > - [Flounderer](ref/trait/flounderer)
-
-## Description
-
-Zogmugot's insatiable greed leads her to scavenge wealth from even the most inhospitable places. She
-frequently scavenges shipwrecks, which increases her wealth but costs the lives of any minions who
-are not as adept at swimming as the immortal barghest.

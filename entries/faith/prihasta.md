@@ -48,8 +48,3 @@ kind = "none"
 > 1. [misdirection](ref/spell/misdirection)
 > 1. [greater invisibility](ref/spell/invisibility-greater)
 > 1. [mislead](ref/spell/mislead)
-
-## Description
-
-The General Between Heaven and Hell can change her face's appearance from that of a hell hound to
-that of a blink dog depending on her locale.

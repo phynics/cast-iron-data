@@ -50,8 +50,3 @@ kind = "none"
 > 1. [false life](ref/spell/false-life)
 > 1. [modify memory](ref/spell/modify-memory)
 > 1. [age resistance](ref/spell/age-resistance)
-
-## Description
-
-Mneoc, Grandfather Scab, looks like an elderly frost giant whose flensed flesh and exposed bones are
-carved with runes.

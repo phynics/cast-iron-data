@@ -18,9 +18,6 @@ kind = "none"
 
 **Cat:** Inner Plane
 
-**Desc:** The Plane of Water is a seemingly endless ocean with neither surface nor floor, a sunken
-realm that lies between the Planes of Air and Earth.
-
 **Sub:** The Boundless Sea, The Deep
 
 ### Traits
@@ -54,41 +51,6 @@ effects.\
 [spell-like ability](ref/umr/spell-like-abilities).\
 **Greater** You can use [vortex](ref/spell/vortex) once per day as a
 [spell-like ability](ref/umr/spell-like-abilities).
-
-### Description
-
-With the Plane of Air serving as a vast sky and the Plane of Earth forming its floor, the Plane of
-Water is a breathtaking, endless ocean of salt and fresh water alike. Generally growing more saline
-with increased proximity to the Plane of Earth, the Boundless Sea nonetheless contains within its
-primeval tides vast pockets of pristine fresh water, salt-choked dead seas, freshwater rivers
-flowing in tandem with ocean currents, and even enormous bubbles of floating air, all of which
-contain their own unique and vibrant ecosystems.
-
-Sprinkled throughout the plane are even stranger features, such as enchanted springs that bubble
-into underwater pools, warping whatever wildlife lives within them, and pockets of acid and poison
-that form roiling lagoons and refuse to dilute into the surrounding ocean. Enormous, whirling
-torrents of blood and chum, too large to have formed through organic means, sustain environments
-incomprehensibly alien to all but the most savvy natives of this plane. Although the Boundless Sea's
-temperature is largely tepid, strong currents of ice-cold and boiling-hot water thread throughout
-it, imperiling those unfamiliar with the terrain.
-
-Most of the plane is liquid, but foreign elements can be found here as well, having fallen into the
-plane over the eons. For instance, hunks of rock from the Plane of Earth form vast floating reefs
-alongside fragments of lost cities and forgotten worlds. Enormous chunks of ice have also meandered
-into the Boundless Sea from the Plane of Air; on many such solid escarpments natives have
-constructed bustling cities, often alongside small populations of
-[ice elementals](ref/monster/ice-elemental). Jagged spires of solidified magma reach straight into
-the Endless Sky, while a handful of sunken spheres from the Plane of Fire light some portions of the
-seas, burning like underwater stars. The Boundless Sea's other light sources include gently filtered
-light from the Plane of Air and, near where it meets the Plane of Earth, massive, roving schools of
-luminescent fish.
-
-Water pressure remains even throughout the plane, allowing disparate life forms to travel throughout
-without much difficulty, and kingdoms and creatures alike can and often do grow to unfathomable
-sizes. Near the border with the Plane of Air, enormous storms occasionally descend into the
-turbulent waves, forming mountain-sized whirlpools and waterspouts. At the border with the Plane of
-Earth, the waters are clogged with iron and silt, and thermal vents shoot out jets of nutrients and
-superheated blasts of brine.
 
 ### Exploration
 

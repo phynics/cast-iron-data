@@ -65,18 +65,6 @@ Self-Realization (Liberation)^[1](ref/faith/arshea#footnote-a)^, Self-Realizatio
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
 
-## Description
-
-Arshea inspires passion and comforts the repressed, and perhaps no empyreal lord is rendered in art
-as often as the Spirit of Abandon.
-
-Arshea's form suggests the best traits of both the masculine and the feminine. The empyreal lord's
-lithe body is physically ideal with a flawless combination of lean muscles and soft curves. The
-Spirit of Abandon's face is a study in perfection, and some claim that those who look directly on
-the being's countenance can never be satisfied with mortal beauty again. Gossamer clothes constantly
-swirl around Arshea's form, alternately hiding and revealing the empyreal lord's androgynous form,
-and Arshea's gray and blue wings flutter gracefully as though part of an eternal dance.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

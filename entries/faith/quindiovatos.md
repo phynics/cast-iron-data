@@ -56,9 +56,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-In a circle of Hell where many fiends spend millennia in the same darkly glittering vaults, the
-Vicious Guest roams in his mobile sepulcher, claiming the lands he passes and the riches upon them
-as his own.

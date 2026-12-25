@@ -121,24 +121,3 @@ kind = "none"
 > - [Ventriloquism](ref/spell/ventriloquism) can be prepared as a 1st-level spell
 > - [Spider Climb](ref/spell/spider-climb) can be prepared as a 2nd-level spell
 > - [Web](ref/spell/web) can be prepared as a 2nd-level spell
-
-## Description
-
-Also known as Nana Anadi, Grandmother Spider began her life as a divine servant. She antagonized
-many other gods when the world was young, nipping at heels, stealing ambrosia, and making deities
-look like fools: she stole and copied Asmodeus's keys, leading to chaos, and swiped a portion of
-Sarenrae's fire to lead travelers astray. Eventually, she wove her own freedom and left behind
-divine control. Time tempered her antics; by the time she reached the Material Plane, she saw more
-value in teaching lessons and evening the odds than in spreading confusion.
-
-Grandmother Spider delights in games, schemes, and misfortunes that upset expectations, insisting
-life is not a dance to be rehearsed, but a spiraling tumble down a hill, trying desperately to right
-oneself before hitting the bottom: thrilling, messy, and dangerous. The Weaver embraces this
-philosophy fully, sometimes taking advantage of others and sometimes being tricked herself,
-considering her failures to be just as important as her successes. She encourages pranks to teach
-valuable life lessons and loves laying the mighty low, though cruelty and predation draw her
-outrage.
-
-Because life is so dangerous, Grandmother Spider is also a goddess of family, encouraging faith in
-friends and community. She is a protector of the downtrodden, and she is credited with guiding her
-children, the anadi and all spiders, out of darkness and into freedom.

@@ -46,15 +46,3 @@ kind = "none"
 >
 > - [Alluring](ref/trait/alluring)
 > - [Wedded Bliss](ref/trait/wedded-bliss)
-
-## Description
-
-**Sources:** Dwarves of Golarion pg 29\
-Daughter of [Torag](ref/faith/torag) and [Folgrit](ref/faith/folgrit), this happy goddess has long
-blonde hair and a figure that would make even the most reserved dwarf catch his breath. She makes
-arranged marriages blossom into love and inspires confirmed bachelors to decide to seek a wife.
-
-**Sources:** Inner Sea Gods pg 182\
-Bolka bestows love on arranged unions and encourages the unwed to seek companionship. Newlyweds
-place gold under their pillows to invoke her blessing, and miners who uncover perfectly symmetrical
-gemstones are said to have her favor.

@@ -125,33 +125,3 @@ kind = "none"
 > ### Traits
 >
 > - [Flames of Hell](ref/trait/flames-of-hell)
-
-## Description
-
-> **Sources:** Book of the Damned pg 71\
-> In all greed rings Mammon's voice. For centuries after the Exodus, the battles between Hell and
-> the celestial realm raged. Countless scores were annihilated in battles throughout the multiverse,
-> but noteworthy among these conflicts was the Battle of the Triune Star.
-> [Asmodeus's](ref/faith/asmodeus) emissary, the beautiful fallen angel Mammon, strove to turn the
-> newly discovered proteans against the Prince of Darkness's foes. But the hosts of
-> [Sarenrae](ref/faith/sarenrae) surprised proud Mammon, and although he and his hordes fought
-> fiercely, in the end the archdevil was cut down. Falling upon the vast treasure he had brought to
-> coerce the proteans' aid, Mammon died that day, and his body was left to drift in the primal
-> chaos.
-
-Centuries passed before Mammon's body and lost treasure were recovered by agents of
-[Mephistopheles](ref/faith/mephistopheles) and returned to Hell. At Asmodeus's order, Mammon was
-carried to the vaults beneath the city of Dis, where the archdevils laid their comrade's striking
-corpse to rest amid vast riches. Yet as the infernal lords departed, a voice from within the tomb
-stopped them. Somehow, the magical trove he floated upon for ages, the fury of the Maelstrom, and
-the power of Hell combined to remake Mammon as an animating spirit. Mammon collected the gems and
-riches of his burial treasures, creating from them a gleaming and infinitely changeable new form to
-serve as his body. Intrigued by this strange resurrection, Asmodeus supplied Mammon with vast wealth
-from the depths of Nessus and remade Mammon's crypt into a new realm, the Hellish vault of Erebus.
-
-After millennia, Mammon adapted to his current state; he now delights in taking any form composed of
-riches. The vaults of Erebus have grown vast: every type of treasure imaginable fills the realm and
-contributes to his body. At the heart of Erebus hangs the Argent Prince, a fiendishly beautiful,
-silvery representation of Mammon's former angelic form. When attending councils with his peers,
-Mammon instructs a contingent of servants to carry an ark filled with specially chosen riches to
-Nessus, allowing the archdevil to assume exceptionally majestic forms before his peers.

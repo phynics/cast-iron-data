@@ -50,8 +50,3 @@ kind = "none"
 > 1. [bull's strength](ref/spell/bulls-strength)
 > 1. [confusion](ref/spell/confusion)
 > 1. [beast shape IV](ref/spell/beast-shape-4)
-
-## Description
-
-Ealdeez, the Beast Behind the Dream, appears as an amalgamation of bestial limbs and rules a
-subterranean realm lit by phosphorescent fungus.

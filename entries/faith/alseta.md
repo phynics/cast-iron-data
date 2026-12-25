@@ -165,22 +165,6 @@ kind = "none"
 > - _[Arcane Lock](ref/spell/arcane-lock)_ can be prepared as a 2nd-level spell
 > - _[Knock](ref/spell/knock)_ can be prepared as a 2nd-level spell
 
-## Description
-
-Alseta acts as a guardian of boundaries. She strengthens city gates, shields guards from invaders'
-arrows, and turns away unwelcome visitors. Alseta is also a guardian of metaphorical boundaries,
-particularly those related to time and life. Those celebrating birthdays or marriages or embarking
-on new ventures often invoke Alseta's name. Expectant mothers and mourners of the dead alike often
-pray to Alseta in the same breath as [Pharasma](ref/faith/pharasma), and indeed, some consider the
-Welcomer and the Lady of Graves' faiths intrinsically linked.
-
-Alseta appears as a kindly human woman dressed in simple gray clothing, and she wears a smiling mask
-on the back of her head. She is even-tempered and considers her words carefully; when she speaks,
-she does so with an authority and poise that soaks into the very bones of listeners. Alseta is,
-above all, courteous and treats all beings, from the humblest peasant to the mightiest of the gods,
-with respect and civility. In return, she expects the same from any who deal with her, and has
-little patience for those who do not practice such courtesies.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

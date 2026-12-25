@@ -48,9 +48,3 @@ kind = "none"
 > 1. [mirror image](ref/spell/mirror-image)
 > 1. [glibness](ref/spell/glibness)
 > 1. [twin form](ref/spell/twin-form)
-
-## Description
-
-The Kinslayer was once conjoined to her twin. After making a deal with an infernal duke, she lured
-her sister into a torpid sleep and murdered her, which enabled her to step out of her old body and
-into a new immortal form.

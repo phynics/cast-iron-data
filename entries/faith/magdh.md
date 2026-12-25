@@ -93,24 +93,3 @@ kind = "none"
 > #### Cleric
 >
 > - [Moment of Prescience](ref/spell/moment-of-prescience) can be prepared as a 8th-level spell
-
-## Description
-
-If Pharasma is the goddess of fate, then Magdh is the patron of foreknowledge - and the
-complications that arise from it. While other Eldest focus on gathering or controlling secrets,
-time, or forbidden information, Magdh watches the endless tangled lines and interplay between
-rippling realities, following chains of events back to their origins and into strange culminations
-on distant planes. She is a seer among seers, the mother of paradox, and even the other Eldest
-sometimes beseech her for interpretations of her maddeningly opaque visions, for it's said that in
-her forest pools Magdh has glimpsed the ends of all things, including the Eldest themselves.
-
-Magdh, often known simply as the Three, takes the form of a robed humanoid woman with three faces
-set equidistantly around her head, the hair framing those faces by turns black, red, and blonde.
-These faces swivel to address the object of her attention at seemingly random intervals, sometimes
-mid-sentence, spinning her head in complete circles without apparent ill effect. Though not actually
-a collective consciousness like [Shyka](ref/faith/shyka), Madgh's faces appear to represent
-different aspects of her personality, though not always the same one; a supplicant who notices the
-red-haired face radiating maternal affection in one interaction might attempt to curry favor with it
-the next time, only to find it personifying rage or humor. When necessary, Magdh has even been known
-to split into three separate women in order to accomplish some task, yet the Eldest often seems
-reserved or less lucid for a time following such separations.

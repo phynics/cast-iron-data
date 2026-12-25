@@ -43,9 +43,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 54\
-An unpredictable and elusive lord of the wild, Cernunnos travels the forested paths of the
-multiverse, setting natural balances to right and indulging his fiery passions.

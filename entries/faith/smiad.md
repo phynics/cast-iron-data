@@ -40,9 +40,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 54\
-The Pitiless Dragonslayer and his followers declare war on evil dragonkind. They teach others to
-hunt and kill evil dragons while aiding benevolent ones.

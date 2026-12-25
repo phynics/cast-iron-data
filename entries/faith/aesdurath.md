@@ -50,8 +50,3 @@ kind = "none"
 > 1. [death knell](ref/spell/death-knell)
 > 1. [animate dead](ref/spell/animate-dead)
 > 1. [circle of death](ref/spell/circle-of-death)
-
-## Description
-
-Aesdurath, the Pale Dowager, is a gaunt, almost skeletal figure covered in spontaneously manifesting
-bite marks.

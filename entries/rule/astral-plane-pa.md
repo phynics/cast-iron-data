@@ -18,9 +18,6 @@ kind = "none"
 
 **Cat:** Outer Plane (Transitive)
 
-**Desc:** A seemingly endless expanse of silver mist, the Astral Plane connects all realities and
-provides the souls of the dead a route to the afterlife.
-
 **Sub:** The Silver Sea
 
 ### Traits
@@ -59,29 +56,6 @@ number of years you must [age](ref/rule/age) to reach each age category by an ad
 total when combined with the improved infusion above), and you do not retroactively age or hunger
 when departing a plane with the timeless [planar trait](ref/rule/planar-traits). You gain a fly
 speed of 60 feet (perfect) on the [Astral Plane](ref/rule/astral-plane).
-
-### Description
-
-The Outer Sphere revolves around the Inner Sphere, gliding upon a matrix of metaphysical material
-known as the Astral Plane, much as tectonic plates coast upon a planet's liquid mantle. This plane
-may seem to be an empty expanse of faint, shimmering, silvery clouds, yet astral space is a diffuse
-realm of colliding philosophies, eternally echoing thoughts, quintessential detritus, and undreamt
-ideas. Dispersed, these particles are barely perceptible. However, the Plane of Fire at the Astral
-Plane's heart churns this silvery sea with its physical and metaphysical heat, sending roiling
-currents coiling outward to eventually brush against the Outer Planes in a form of cosmic
-convection. As these currents collide, so too do concepts, legends, and raw quintessence, drawing in
-more and more material to form new islands of solidity or even entire demiplanes. Those new locales
-birthed near an Outer Plane often absorb that realm's ideals, whereas those spawned far from other
-planes can manifest the unspoken principles of nearby creatures.
-
-Cosmic convection by the Plane of Fire is not the only force to stir the Astral Plane. The River of
-Souls courses through this sea in a spiraling whorl imperceptible to most, yet the movement of souls
-is as powerful as any oceanic current for those with the tools to harness it. Likewise, the
-Antipodal Flow cascades back to the Inner Sphere in an opposing spiral, carrying the pulverized
-quintessence of the Outer Planes back to the Positive Energy Plane to fuel the cycle of souls. Both
-metaphysical waterways attract the attention of opportunists, be they [daemons](ref/family/daemon)
-and night hags hoping to snatch stray souls or enterprising wizards and cosmic filter feeders
-harvesting the Antipode's limitless potential - ultimately consuming mere drops from a deluge.
 
 ### Exploration
 

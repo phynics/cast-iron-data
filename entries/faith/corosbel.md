@@ -50,8 +50,3 @@ kind = "none"
 > 1. [death knell](ref/spell/death-knell)
 > 1. [phantasmal killer](ref/spell/phantasmal-killer)
 > 1. [mass suggestion](ref/spell/suggestion-mass)
-
-## Description
-
-Corosbel, the Silent Saint, rules over a realm of debased temples. He takes the form of an athletic,
-six-armed man.

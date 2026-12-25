@@ -156,37 +156,6 @@ Self-Realization (Strength)^[1](ref/faith/kurgess#footnote-a)^, [Trade](ref/doma
 > - [Expeditious Retreat](ref/spell/expeditious-retreat) can be prepared as a 1st-level spell
 > - [Jump](ref/spell/jump) can be prepared as a 1st-level spell
 
-## Description
-
-About 300 years ago, Kurgess was merely a strapping farm boy from Taldor, and his mortal life is
-well-documented. Born to unknown parents, Kurgess was abandoned as an infant upon the doorstep of a
-Taldan couple who took him in. His extraordinary strength manifested before he even reached
-puberty - by the age of eight, he could pull a sleigh loaded with his brothers and sisters back and
-forth across a field all afternoon. One day, Kurgess spotted a traveling merchant on the road who
-had gotten his carriage stuck in a ditch. The selfless youth shook hands with the stranger before
-disconnecting the carriage from its train and heaving the entire vehicle out of the ditch unaided.
-Impressed by the boy's wondrous brawn, the merchant extended an offer: Kurgess could join him in his
-travels, and together they would roam Taldor, with Kurgess competing in contests of strength and
-speed. By the time Kurgess turned 20, he was packing stadiums with peasants as well as aristocrats
-eager to see the so-called Strong Man best time-honored champions at their own games. Unfortunately,
-Kurgess's vast talent and good-natured sportsmanship earned him the jealousy and bitterness of many
-of his more unscrupulous rivals.
-
-Kurgess's final act as a mortal took place at the third annual Raptor Run in Taldor's capital of
-Oppara. Before the competition, Kurgess's enemies laid down a vicious trap for the Strong Man and
-any competitors unfortunate enough to be riding alongside him. Kurgess caught wind of the scheme and
-sacrificed himself, crashing his chariot onto the trap and saving the other athletes. When the
-clerics pronounced the gladiator dead, the entire city mourned for the champion, and Kurgess became
-a martyr.
-
-As legends of his sporting victories and his noble death spread across the Inner Sea region - and
-even other planes - athletes began looking to Kurgess as a role model, and competitions were often
-dedicated to him as the embodiment of honor and athleticism. Shortly thereafter,
-[Cayden Cailean](ref/faith/cayden-cailean) and [Desna](ref/faith/desna) raised Kurgess to godhood,
-crowning him with deific powers. Why they did this remains up for debate, but more than a few
-scholars whisper that Kurgess might actually be the two deities' half-mortal son. He stands as
-patron of and inspiration for all who engage in physical challenges.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

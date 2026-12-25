@@ -50,20 +50,3 @@ kind = "none"
 > - [Extended Toil](ref/trait/extended-toil)
 > - [Resigned](ref/trait/resigned)
 > - [Toilcrafter](ref/trait/toilcrafter)
-
-## Description
-
-**Sources:** Inner Sea Gods pg 182\
-The evil [duergar](ref/monster/duergar) who live in the lightless depths of the earth still worship
-Droskar, the Dark Smith. His faithful believe incessant toil will lead them to glory.
-
-**Sources:** Dwarves of Golarion pg 29\
-Though many Golarion scholars would like to believe him dead, Droskar's church is the primary faith
-of the duergar, and in his name they churn out arms and armor for various conflicts deep under the
-surface. He teaches that repetitive work leads to improved skill, and that if you push yourself far
-enough, you will achieve greatness. Those who toil and still fail in this endeavor are either not
-working hard enough or aren't putting their hearts into their work. He believes in using slave labor
-to allow craftsmen to focus on the creative aspects of work without worrying about minor details;
-slaves also provide convenient scapegoats when output doesn't measure up to the expected standards.
-Among the faithful there is strong competition, as one who manages to create something exceptional
-or innovative must beware a rival or superior stealing it or taking credit for the achievement.

@@ -16,8 +16,6 @@ kind = "none"
 
 **Cat:** Outer Plane (neutral good)
 
-**Desc:** Nirvana is a realm of pure good - an idyllic wilderness of enlightenment and redemption.
-
 **Sub:** The Great Wilderness, Sanctuary of Enlightenment
 
 ### Traits
@@ -58,14 +56,6 @@ diamond dust as if you had cast the spell normally.\
 were using the [tongues](ref/spell/tongues) spell. You gain a +4 bonus on all saving throws against
 language-dependent effects, and any language-dependent effect you create that allows a saving throw
 has its save DC increased by 1.
-
-### Description
-
-Nirvana is a realm of rolling fields, lush forests, deep blue seas, tall mountains, and hidden
-valleys. Its pastoral wilds are home to intelligent animal petitioners, animalistic agathions,
-shining angels, and other creatures of pure good. Nirvana holds mysterious secrets to higher states
-of existence, and pilgrims and inhabitants alike seek to explore and unearth those mysteries through
-their interactions on the plane.
 
 ### Exploration
 

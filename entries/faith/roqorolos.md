@@ -52,8 +52,3 @@ kind = "none"
 > 1. [slipstream](ref/spell/slipstream)
 > 1. [ride the waves](ref/spell/ride-the-waves)
 > 1. [fluid form](ref/spell/fluid-form)
-
-## Description
-
-Roqorolos, Prince of the Wracked, appears as a giant partially-rotted elven man drained of all
-color, wreathed in corroded iron chains, with tentacles rather than arms.

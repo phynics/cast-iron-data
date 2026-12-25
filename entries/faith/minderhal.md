@@ -110,28 +110,6 @@ star, respectively, at the corners\
 > - [Summon Monster VII:](ref/spell/summon-monster-7) [Stone Giant](ref/monster/giant-stone-giant)
 >   ([fiendish](ref/template/fiendish) or [resolute](ref/template/resolute))
 
-## Description
-
-> **Sources:** Pathfinder \#93: Forge of the Giant God pg 71\
-> Also known as the Lord of Giants, the Maker, or (more formally) He Who Makes and Unmakes,
-> Minderhal treasures his worshipers as if he had crafted them out of raw stone with his own hands.
-> He is filled with contempt toward those who have turned their backs on him, like a master sculptor
-> condemning a journeyman who dared strike out on her own without his explicit blessing.
-> Communications with his faithful are slow and ponderous; each word is assigned great weight and
-> laden with context about the past and the future.
-
-Minderhal instructs his followers with well-worn adages, wise parables, and poignant philosophical
-questions that can be answered only after long introspection. Faith, history, knowledge, and works
-of skilled craftsmanship are respected. Superiors and existing practices should not be challenged;
-if there is a conflict, it is better to exile yourself with dignity than to shame yourself and your
-tribe by violating a taboo or disputing a tradition.
-
-Minderhal's stone giant worshipers prefer to portray him as a bearded, strong, and wise elder giant,
-carving his image in soft stone to capture his strength and the nuances of his power. At the height
-of his popularity, he was depicted either as a powerful crafter and builder or as a raging, rocky
-colossus. Evil tribes tend to show him with narrowed eyes, clenched hands, and a frowning mouth,
-representing his scrutiny, swift discipline, and admonishments.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

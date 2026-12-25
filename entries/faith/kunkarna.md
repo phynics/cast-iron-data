@@ -48,9 +48,3 @@ kind = "none"
 > 1. [detect thoughts](ref/spell/detect-thoughts)
 > 1. [mind probe](ref/spell/mind-probe)
 > 1. [dream scan](ref/spell/dream-scan)
-
-## Description
-
-Kunkarna the Dream Warrior is a bizarre immortal with incredible powers of mind reading and psychic
-magic. Oddly, no one has seen his true body in 99 lifetimes; he appears merely as a translucent,
-multi-headed spirit.

@@ -118,25 +118,3 @@ kind = "none"
 > ### Traits
 >
 > - [Covenant of Abaddon](ref/trait/covenant-of-abaddon)
-
-## Description
-
-> **Sources:** Book of the Damned pg 37\
-> Charon, the Horseman of Death and Boatman of the Styx, is ancient even in comparison to the other
-> Horsemen. Mortals whisper that, of all the Four, he alone is one of the original Horsemen: the
-> first - and only - Lord of Death. Yet Charon's title obfuscates his true focus. Charon holds
-> dominion not simply over death as a whole, which is the purview of all daemons, but specifically
-> over death by old age. Even the heartiest mortals eventually succumb to that looming specter, and
-> so it's not surprising that many consider the Boatman the most powerful of the Four. The legendary
-> force of Charon's patience echoes the certainty of mortality's inevitable end, and he is more
-> willing than any other Horseman to sacrifice immediate gains for a guaranteed eventual victory.
-> Charon is also the most secretive of his kind, holding knowledge of many things forgotten before
-> his kindred were even living mortals. Despite his age, Charon has not been challenged since he
-> rose to power in Abaddon's earliest days; or if he has, no one speaks of it.
-
-Daemons in Charon's service rove far and wide across Abaddon, often riding the Styx to other reaches
-of the cosmos, hunting souls in his name. Unlike servitors of the other Horsemen, his own often act
-in understated and subtle ways, yet they harvest just as many souls. It is said Charon operates
-alongside his servitors, fishing for souls in the exact same way, and that any daemon looking upon
-one of the thanadaemons might in fact be looking into the face of Charon himself. True or not, the
-rumor hangs over other daemons' every interaction with Charon's chosen.

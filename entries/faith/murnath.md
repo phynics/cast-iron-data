@@ -62,10 +62,3 @@ kind = "none"
 > All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they
 > grant are less complex than those granted by demon lords, manifesting as
 > [spell-like abilities](ref/umr/spell-like-abilities) usable twice per day each.
-
-## Description
-
-Lumbering Murnath, the Horned Rat, dwells in the foul sewers below the Abyssal city of Yanaron.
-Served by rats, chaotic evil wererats, and sewer-dwelling beasts, Murnath himself appears as a
-muscular horned rat the size of a horse, with a series of thin venomous spines at the tip of his
-tail and paws that bear a hideous resemblance to human hands.

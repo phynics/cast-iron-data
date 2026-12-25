@@ -56,23 +56,3 @@ kind = "none"
 >
 > - [Mortal Usher](ref/pclass/mortal-usher)
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-In life, Phlegyas was an arrogant but gifted man. He was cast out from [Shelyn's](ref/faith/shelyn)
-church for his blasphemy and pride, but the clergy's attempt to wipe away Phlegyas's legacy was
-undone, as the mortal's name survived among admirers and detractors alike. Pharasma saw this form of
-immortality as fundamental to mortal experience and raised Phlegyas up to be a patron both of art
-outlasting its creator and of those who spurned the gods. As a symbol of creations outliving their
-creators, she is also the usher of new parents, especially those who die in childbirth. Unlike
-Shelyn's domain of beauty, the Consoler of Atheists embodies resonance, and the works Phlegyas
-inspires are as often painful or horrifying as they are beautiful.
-
-Time and perspective cooled Phlegyas's resentment of the divine, and now she and her servants offer
-respite to atheists who arrive at the Boneyard. Those godless souls who show potential she reserves
-to train as psychopomps.
-
-Phlegyas is the most human of the ushers: a tall, broad-shouldered woman wearing a simple, plaster
-domino mask and carrying an oar she uses to ferry those who spurn the call of their gods. Her realm
-is the Anonymous Loggia, a museum of works by long-forgotten creators that still remain linchpins in
-mortal cultures.

@@ -129,22 +129,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 91, Book of the Damned - Volume 2: Lords of Chaos pg 24\
-> Shivaska's realm on the Abyss is a gloomy, temperate wilderness known as the Winding Wood. Her
-> palace, the Ticking House, is an immense workhouse with a huge clock tower, the face of which
-> accounts for 13 hours rather than 12. This clock is kept running by the constant toil of a small
-> army of abducted children. Legend among the Chained Maiden's worshipers holds that a second,
-> secret clock can be found within this larger clock: one that runs backward instead of forward and
-> that resets only at the start of extinction events.
-
-Shivaska appears as a female [choker](ref/monster/choker) with four arms and four legs. Her mouth is
-unnaturally large, but she has no eyes in her head - her red eyes glare instead from the palms of
-her four hands. A dozen long, thin, animated chains that end in cruel hooks writhe from her back,
-capable of wrapping around victims to entrap them. A creature that remains trapped in Shivaska's
-chains too long eventually succumbs to their power and is transported, across planes if necessary,
-to a small cell deep inside Shivaska's clockwork lair in the Abyss. These chains are said to be
-Shivaska's true form, and the choker body from which they grow is merely the latest of her favored
-"shells."

@@ -42,9 +42,3 @@ kind = "none"
 > 1. [death knell](ref/spell/death-knell)
 > 1. [fear](ref/spell/fear)
 > 1. [harm](ref/spell/harm)
-
-## Description
-
-Never content with a simple dose of fright or dread, Ozranvial enjoys the long game. Despair's Smile
-especially likes befriending her victims and sabotaging the relationship repeatedly, slowly breaking
-down her opponents' sense of self-worth.

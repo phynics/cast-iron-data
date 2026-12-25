@@ -46,8 +46,3 @@ kind = "none"
 > 1. [slipstream](ref/spell/slipstream)
 > 1. [control water](ref/spell/control-water)
 > 1. [heroes' feast](ref/spell/heroes-feast)
-
-## Description
-
-The Sea Devil dwells in an underwater grotto amid the deadly isles of southern Minata and appears as
-a blue-skinned, one-eyed woman with the lower body of an eel.

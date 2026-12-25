@@ -18,9 +18,6 @@ kind = "none"
 
 **Cat:** Inner Plane
 
-**Desc:** The Positive Energy Plane is a luminous, burning void and the origin of pre-incarnate
-souls - the source of all life.
-
 **Sub:** Creation's Forge, The Furnace
 
 ### Traits
@@ -63,20 +60,6 @@ any negative levels and does not lose its prepared spells or spell slots, nor do
 require an expensive material component. If you use this ability on a creature that has been dead
 longer than 1 minute per Hit Die you have, you must supply the material component as usual, and the
 target is subject to the normal side effects for raise dead.
-
-### Description
-
-The Positive Energy Plane is the source of pre-incarnate mortal souls and the wellspring of life's
-animating force, but despite this, it may well be the single most hostile plane of existence.
-Blinding, brilliant, and burning, Creation's Forge resembles the heart of a blazing star. There is
-precious little solid ground except for outcroppings of iridescent crystal composed of solid
-positive energy, and despite the popular but incorrect association of positive energy with goodness,
-the force of unrestrained life is relentlessly destructive to mortal flesh.
-
-The bright twin of the Negative Energy Plane's entropic force, the Positive Energy Plane receives
-raw quintessence devoured by the Maelstrom, forming one pole of the cosmic cycle of souls. It is
-here that souls originate and begin their journey, in this place paradoxically inimical to most
-life, often comparatively barren and sterile, but nevertheless having an overwhelming alien beauty.
 
 ### Exploration
 

@@ -57,28 +57,3 @@ kind = "none"
 > ### Prestige Classes
 >
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-By nature of their supernatural genesis, most outsiders easily command magic to do their bidding.
-However, the aligned essence of these beings guides their actions, ensuring they use magic in a
-manner that befits their nature and the multiverse's needs. Mortals, on the other hand, greedily
-seek out and exploit magic, possessing neither the underlying instincts to use it responsibly nor
-the eternity of practice to do so perfectly. But whether mortal spellcasters are cognizant of it or
-not, magic is a fundamental force guided by principles, and whenever simple creatures would
-trivialize or abuse magic, Valmallos presides.
-
-Valmallos considers mortals unpredictable and reckless, and seeks to keep them from treating magic
-as a toy. In part, he is responsible for the array of complex material, somatic, and verbal
-components so prevalent in magic, many of which act as gatekeepers to ensure an amateur cannot wield
-magic without putting in the requisite training and practice to use the power responsibly. As a
-result, Valmallos typically approves of wizards' methodologies, and his faithful handle sorcerers
-and other innate spellcasters with extreme caution - and sometimes even with prejudice. Valmallos
-regards most other mortal spellcasters on a case-by-case basis, and the way in which one has used
-magic in the past matters far more to him than the esoteric tradition that granted the power in the
-first place.
-
-Valmallos sees his faithful less as worshippers than as students and advocates who can learn from
-him and further complicate magical practices to protect them from fools. His priests often accept
-and teach apprentices for far longer than is necessary, even hunting down former students if there's
-any hint of arcane misconduct.

@@ -122,27 +122,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 16, Book of the Damned - Volume 2: Lords of Chaos pg 10\
-> Andirifkhu is the favored patron of debased illusionists, cruel torturers, and sadistic inventors.
-> Her cultists are fond of building trap-ridden dungeons and sending sacrifices inside to die on
-> spikes, swinging blades, and spear tips within. In most cases, solving one of these trap-filled
-> gauntlets only results in the victim being hobbled or otherwise crippled before being returned to
-> the start of the maze and forced through again, so that death is often the only way to escape the
-> ordeal. Typically, these dungeons include well-hidden networks of secret passages that allow the
-> cultist or visiting allies to navigate the death trap-filled dungeon in relative safety so they
-> may observe the effects of the traps and watch the progress of those placed within the murderous
-> labyrinth.
-
-Andirifkhu herself appears as a towering, beautiful woman with green, scaled skin and long, crimson
-hair. She has ophidian eyes and six arms that all wield different blades, although her favorite
-weapons are kukris. She strikes in battle with astonishing speed, and is capable of making multiple
-attacks with all her weapons in a whirlwind of slashing fury that leaves all around her bleeding and
-staggered from the onslaught. Even her hair can flense flesh when she makes such whirling assaults.
-It is said that she can pluck strands of her hair to swiftly craft complex traps, often utilizing
-bladed weapons in the surrounding area (including those wielded by friend and foe alike). Some
-believe that in her temples, she can whisper and influence through the traps that fill those places
-of worship, and that those who fall prey to such fates have their souls cursed to wander her realm
-for an eternity.

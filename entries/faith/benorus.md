@@ -40,9 +40,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 54\
-The Angel of Lightless Chambers watches over good subterranean creatures. His servants explore
-underground areas in search of lost knowledge and hidden wonders.

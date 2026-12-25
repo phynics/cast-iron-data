@@ -18,10 +18,6 @@ kind = "none"
 
 **Cat:** Inner Plane
 
-**Desc:** The Plane of Air exists at the edge of the universe - a 'skin' of wind and clouds where
-down seems to be in every direction at once. Here, the sky is everything there is, and only those
-who can fly can ever truly call this reality home.
-
 **Sub:** The Endless Sky, The Firmament
 
 ### Traits
@@ -58,24 +54,6 @@ electricity effects.\
 [spell-like ability](ref/umr/spell-like-abilities).\
 **Greater** You can use [wind walk](ref/spell/wind-walk) once per day as a
 [spell-like ability](ref/umr/spell-like-abilities).
-
-### Description
-
-Just beyond the Material Plane floats the immense, seemingly peaceful blue firmament of the Plane of
-Air. Known to many as the Endless Sky, this plane is shot through with enormous clouds, floating
-cities of fantastic design, meandering sheets of ice and crystal, strange spheres of brass and iron,
-and even more astounding features. Towering cloud walls mark the borders it shares with the edge of
-the Material Plane's universe, and gigantic water bubbles - oceanic ecosystems in their own right -
-pepper the areas abutting the Plane of Water. Although its population is scant in comparison to
-those of the other Elemental Planes, the Plane of Air is home to a grand djinni society, dozens of
-mephit kingdoms, and a plentitude of diverse creatures.
-
-Breathable air is the plane's most dominant substance, making the Plane of Air the most hospitable
-of all the Elemental Planes for visitors from the Material Plane. Flying creatures have great
-advantages here, though nonnatives of all sorts might find themselves constrained by the lack of
-solid ground. Such material does exist, in the form of great chunks of drifting ice originating from
-the adjacent Plane of Water and magically suspended hunks of earth and crystal - but such places are
-few and far between.
 
 ### Exploration
 

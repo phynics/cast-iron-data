@@ -54,16 +54,3 @@ kind = "none"
 > - [Blessed Orphan](ref/trait/blessed-orphan)
 > - [Folgrit's Bounty](ref/trait/folgrits-bounty)
 > - [Folgrit's Mercy](ref/trait/folgrits-mercy)
-
-## Description
-
-**Sources:** Inner Sea Gods pg 182\
-Torag's wife is revered as the goddess of wives, mothers, and widows alike. She's beseeched by
-childless couples, though dwarven women unable to conceive sometimes turn to worship of Dranngvit
-instead.
-
-**Sources:** Dwarves of Golarion pg 29\
-Torag's wife is a patient goddess used to her husband planning and worrying too much. She is the
-goddess of motherhood, wives, and children, especially those whose husbands and fathers are at war.
-She is also the goddess of widows and orphans and does her best to keep Torag's mind fresh so he can
-minimize dwarven casualties.

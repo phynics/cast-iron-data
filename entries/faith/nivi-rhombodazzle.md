@@ -131,32 +131,3 @@ kind = "none"
 >
 > - [Expeditious Excavation](ref/spell/expeditious-excavation) can be prepared as a 1st-level spell
 > - [Invisibility, Greater](ref/spell/invisibility-greater) can be prepared as a 4th-level spell
-
-## Description
-
-According to legend, Nivi Rhombodazzle was a gnome who loved the thrill of high-stakes gambling.
-While she was successful more often than not, she discovered, as most gamblers do, that luck
-inevitably runs out. Nivi's love of gambling was born not from the rush of victory, but from the
-excitement of the bet itself, an attitude that ultimately brought her into a situation where her
-debts outweighed her charms. Keeping one step ahead of her creditors, Nivi fled beneath the earth
-and into the Darklands. While the exact details of her early adventures underground are shrouded in
-mystery (mystery that some say is perpetuated by Nivi herself), what is known is that she ultimately
-became the first member of the [svirfneblin](ref/race/svirfneblin) race. Whether her transformation
-into a svirfneblin was a result of strange eldritch energies in the Darklands, or was part of the
-blessing she received when she was granted divinity by [Torag](ref/faith/torag) in exchange for a
-special gemstone, is unknown.
-
-Some of Nivi's most fervent, if desperate, worshippers include those unfortunate
-[gnomes](ref/race/gnome) who have begun to succumb to the Bleaching due to a lack of novelty and
-excitement in their lives. These unfortunate souls often turn to the Gray Polychrome in the hope
-that a divinity whose faith and existence are founded upon chance can provide them with new and
-exciting experiences. Some of Nivi's worshippers who have suffered the Bleaching repeat second-hand
-legends passed down by gnome storytellers that Nivi suffered the Bleaching during her time in the
-Darklands before becoming a svirfneblin; these stories often allude to the idea that even if a gnome
-cannot come back from the Bleaching, she might achieve new life as a svirfneblin with Nivi's
-blessing.
-
-Nivi Rhombodazzle appears as a svirfneblin with gray hair, dressed in gray and red, and covered in
-precious jewelry made from gems. Her favor and disfavor take the form of wild strings of fortune or
-misfortune, though most followers accept that sometimes Nivi might cause failure without malice,
-just to make life more interesting.

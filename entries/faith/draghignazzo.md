@@ -55,8 +55,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Devil-Dragon of Devastation inhabits a mighty infernal castle with
-[Scarmiglione](ref/faith/scarmiglione), his sibling and fellow malebranche.

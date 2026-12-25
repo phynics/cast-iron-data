@@ -295,38 +295,6 @@ Sargava\
 > - [Summon Monster VI:](ref/spell/summon-monster-6) Celestial [Griffon](ref/monster/griffon) - NG
 > - [Summon Nature's Ally VI:](ref/spell/summon-natures-ally-6) Celestial Griffon - NG
 
-## Description
-
-**Sources:** Inner Sea Gods pg 77\
-At just over 900 years old, Iomedae is the youngest of the major deities of Golarion, and has only
-begun to reach her full potential as an independent deity in the last century. She is a righteous
-knight, fearless in fighting for her beliefs, and a missionary and crusader on behalf of the benign
-sovereignty of good and merciful justice for evil. She would rather convince evildoers to lay down
-their arms in honorable surrender than cut them down, but she will wield her mighty sword against
-those who persist in serving evil. She loathes incorrigible evil, fiend-spawn, traitors, and those
-who abuse good in the name of "greater" good. Now out from under the shadow of her patron, the slain
-human culture deity [Aroden](ref/faith/aroden), she has proven she needs no mentor to guide her -
-she is valor, glory, honor, justice, and strength, and is unafraid to point her sword at the
-greatest evils facing the world.
-
-Despite her youth and comparative late start, she has been instrumental in fighting evil in the
-world, even during her mortal lifetime as a paladin of [Arazni](ref/monster/arazni) (and, after that
-demigod's death, Aroden himself). Born a mortal in Cheliax, she led the Knights of Ozem in a series
-of victories over the Whispering Tyrant, and participated in his imprisonment. Success in the Test
-of the Starstone a short time later granted the valiant swordswoman a spark of divinity and brought
-her to the attention of Aroden, who elevated her to the position of his herald, vacated by the
-fallen Arazni. When the Last Azlanti died, Iomedae inherited most of his remaining followers. Though
-born in Cheliax, she is worshiped by many people outside that land, and most recently has taken up
-patronage of the Mendevian Crusades. Once the crusaders have succeeded in ending the expanding
-threat of the Worldwound, she plans to inspire them to wipe her homeland free of its diabolical
-taint.
-
-Iomedae's avatar appears as a fierce Chelish swordswoman, resplendent in gleaming battle armor with
-heraldic markings, and brandishing a longsword and shield. When she is roused to battle, her white
-cloak turns red and her white-and-gold armor turns the silver-gray of
-[adamantine](ref/eq-material/adamantine). The light from her shield blinds all evil, the force of
-her aura causing the corrupt to weaken and collapse.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

@@ -54,8 +54,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-Circiatto is an exceptionally gluttonous and ruthless fiend who consumes all enemies who stand in
-his way. Worse, the Glutton Slaver then vomits them back up as undead servants.

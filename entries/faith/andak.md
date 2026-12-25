@@ -44,9 +44,3 @@ kind = "none"
 > 1. [keen edge](ref/spell/keen-edge)
 > 1. [quickened](ref/feat/quicken-spell) [inflict serious wounds](ref/spell/inflict-serious-wounds)
 > 1. [massacre](ref/spell/massacre)
-
-## Description
-
-Andak the Dismembered is a grisly sight - a tortured soul whose limbs have been hewn into multiple
-pieces and reattached awkwardly and randomly. His priests practice self-mutilation and seek to
-improve upon the physical form via surgery and magical but hideous regeneration.

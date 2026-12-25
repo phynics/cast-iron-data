@@ -40,9 +40,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 55\
-The Blithe Spirit is the empyreal lord of holidays, celebrations, and great feasts. Her followers
-spread merriment and worship wherever they go.

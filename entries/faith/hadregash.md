@@ -130,13 +130,3 @@ kind = "none"
 > - [Summon Monster V:](ref/spell/summon-monster-5) [Barghest](ref/monster/barghest)
 > - [Summon Monster VI:](ref/spell/summon-monster-6)
 >   [Greater Barghest](ref/monster/barghest-greater-barghest)
-
-## Description
-
-**Sources:** Pathfinder \#117: Assault on Longshadow pg 73\
-The Greatest Supreme Chieftain Boss is the strongest of the barghest hero-gods, with muscles
-rippling under his smoke-colored fur. His face is often twisted into a foul sneer and his eyes glint
-with cruel guile. While Hadregash's worshipers depict him as this powerful barghest, hobgoblin sects
-often depict him as one of their own kind, though with a similar expression. The hobgoblin version
-of Hadregash wears dark iron armor, wields a flail stained with blood, and often holds a chain lead
-attached to a human or elven slave or prisoner of war.

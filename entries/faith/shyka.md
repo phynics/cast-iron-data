@@ -86,26 +86,3 @@ kind = "none"
 > #### Cleric
 >
 > - [Temporal Regression](ref/spell/temporal-regression) can be prepared as a 8th-level spell
-
-## Description
-
-Shyka the Many is not just a name but a title, one granted to the Eldest with mastery over time in
-all its forms. Over the millennia, many different entities have held it - and continue to do so.
-
-Long ago, the original Shyka called a convocation stretching across time, contacting all those who
-would eventually bear the title. There, in a place beyond time's boundaries, they made a deal:
-rather than restrict themselves to given eras, with one replacing the next in chronological fashion,
-they would instead share their reign in fits and flickers, that each might experience a
-representative sampling of eternity. As part of this arrangement - necessary to keep the fabric of
-time and causality from unraveling - there is never more than one Shyka present at a given time, yet
-that specific Shyka can change without warning. A single incarnation might remain present for days,
-only to give way to a dozen others in the space of a single conversation. While the various
-incarnations retain slight differences in personality, all of them pool their knowledge with the
-others, and have spent enough millennia living each other's lives that they see little point in
-maintaining any individuality. They are Shyka, and when they speak, it is with the blessing and
-insight of all of them, past and future.
-
-Though they seem mostly humanoid and default to wearing similar blue and gray gowns and robes,
-Shyka's incarnations range from ordinary-seeming humans of various ages, genders, and ethnicities to
-creatures without known analogues, such as a green-skinned woman with mandibles or a rarely seen
-entity made entirely of light.

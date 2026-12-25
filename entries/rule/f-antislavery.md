@@ -35,10 +35,6 @@ freeing the slaves.
 
 ### Resources
 
-Freeing slaves and slowly moving them across the countryside by night requires a lot of resources.
-For members with sufficient prestige, the Bellflower Network has certain goods and services
-available. These items or services are nearly always based out of a barn or hidden along a row.
-
 **1 TPA:** Find a hidden location along a known row marked by a bellflower that contains enough
 trail rations and water for up to 10 people for a week. Finding this cache requires a DC 10 Survival
 check.

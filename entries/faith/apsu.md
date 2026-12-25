@@ -166,36 +166,3 @@ kind = "none"
 >
 > - Apsu has no oracles, for he believes inflicting a curse on a living creature is a terrible crime
 >   against that being, even in exchange for divine power.
-
-## Description
-
-**Sources:** Inner Sea Faiths pg 18\
-According to draconic lore, in the beginning of time there flowed two waters, fresh and salt, which
-became Apsu and his mate. The couple spawned the dragon-gods who created all the mortal world, but
-their first child, the destructive [Dahak](ref/faith/dahak), traveled to Hell to revel and rampage,
-turning it into a place of darkness and ever-burning fire. Dahak then struck out at his siblings,
-destroying each in turn; the shattered remains of these draconic gods formed the first metallic
-dragons, who were cast onto the Material Plane as mortals. This enraged the fresh water, who
-realized that he must take a name so he could descend upon the Material Plane to confront his son.
-The fresh water then declared the immortal words: "I shall then be Apsu, for I am the first."
-
-Aiding Apsu in his quest against Dahak were the god's metallic dragon children. The ensuing battle
-eventually saw Dahak laid low, but at a terrible price, for many of the dragons had sustained dire
-injuries. Just as Apsu prepared to strike the killing blow against his son, Dahak called out to his
-mother, the great salt sea. Unwilling to see her first son perish, the still-nameless sea offered to
-heal the battle's brutalized survivors in exchange for their efforts to save Dahak's life. Weakened
-and suffering, some accepted, exchanging goodness for evil, and battle raged between the metallic
-and chromatic dragons.
-
-Dahak escaped his father's claws, and though the metallic dragons were poised to pursue, Apsu bade
-them to save their rage for another day. He then asked his mate why she aided their treacherous son,
-but she merely named herself \[redacted\], mother of all - a name that still brings pain to all
-dragons - and held Apsu responsible for the deaths of her children. She then expelled him from their
-primordial realm, and Apsu vowed that, one day, he would make his stand against Dahak.
-
-Apsu and Dahak's bitter enmity has since been the source of discord among the dragons of the cosmos.
-Apsu has accepted the inevitability of a final conflict with his son, choosing, for unknown reasons,
-the world of Golarion on which to make his last stand. Apsu's avatar is a dragon dwarfing the
-largest of the great wyrms, a regal and magnificent sight to behold. His silver scales sparkle with
-a pearlescent glow. When in this form, Apsu guides dragons and mortals alike, preparing all for the
-day his final battle with Dahak will commence.

@@ -50,9 +50,3 @@ kind = "none"
 > 1. [unnatural lust](ref/spell/unnatural-lust)
 > 1. [scrying](ref/spell/scrying)
 > 1. [quickened](ref/feat/quicken-spell) [invisibility](ref/spell/invisibility)
-
-## Description
-
-Slandrais, the Watcher in the Walls, resembles a great scarlet wasp of ashes and bloodstained ice
-with a pair of long, trailing scorpion tails. He enjoys warping souls into the forms of their own
-obsessions and unrequited loves.

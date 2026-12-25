@@ -45,9 +45,3 @@ kind = "none"
 > 1. [extended](ref/feat/extend-spell) [feast of ashes](ref/spell/feast-of-ashes)
 > 1. [insanity](ref/spell/insanity)
 > 1. [maze of madness and suffering](ref/spell/maze-of-madness-and-suffering)
-
-## Description
-
-Hydim appears as an emaciated man with a face on the front and the back of his head. Each of his
-arms ends in a pair of hands with separate wrists that bend in opposite directions. He was born from
-the ravenous hunger of a nation where a fickle god accidentally created a devastating famine.

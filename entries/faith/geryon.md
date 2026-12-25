@@ -208,25 +208,6 @@ kind = "none"
 > - [Summon Monster VIII:](ref/spell/summon-monster-8)
 >   [Aghasura (Asura)](ref/monster/asura-aghasura)
 
-## Description
-
-> **Sources:** Book of the Damned pg 52\
-> All lies spill from Geryon's three mouths.
-
-As it is among the most physically dominating of the archdevils, those ignorant of the Lord of the
-Fifth's cunning might easily mistake the archdevil for some terrible guardian or Hell-spawned giant
-of Stygia's endless morass. However, physical force is but one facet of the menace posed by Geryon
-who is known as the Serpent, the Source of Lies, and the Wild Beast. Its mere existence profanes the
-will of the multiverse, and it reigns as lord of all heresies and forbidden knowledge.
-
-A titan of living blasphemy, Geryon rises taller than any other archdevil - a mountain of bestial
-muscle and chimerical features. From the waist down undulate the coils of tremendous pythons, their
-envenomed scales capable of crushing legions within their lethal embrace. Above, the torsos of a
-trio of indomitable warriors rise forth. One warrior wields a deadly infernal weapon, one an archaic
-shield, and one the Horn of Lies, the instrument by which Geryon spreads new heresies throughout the
-multiverse. While it often wears elaborate helms, at least one of Geryon's heads always remains
-unarmored, revealing angular, ophidian features, reptilian eyes, and a maw full of venomous fangs.
-
 ###### ^1^ {#footnote-r}
 
 This spell affects only reptiles.

@@ -55,9 +55,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-One of Hell's best and most notorious record keepers, the Scrivening Count maintains meticulous
-notes on all the creatures - mortal and immortal alike - who owe or have made promises to
-[Mephistopheles](ref/faith/mephistopheles), his liege.

@@ -52,14 +52,3 @@ kind = "none"
 > ### Traits
 >
 > - [Strict Judgment](ref/trait/strict-judgment)
-
-## Description
-
-**Sources:** Inner Sea Gods pg 182\
-[Torag's](ref/faith/torag) son Kols helps dwarves fulfill all their duties and obligations. Dwarven
-contracts traditionally bear a stamped seal of his holy symbol.
-
-**Sources:** Dwarves of Golarion pg 29\
-This tight-lipped god splits his time between following his father Torag and keeping his brother
-[Grundinnar](ref/faith/grundinnar) out of danger. He punishes those who shirk their obligations or
-break oaths.
