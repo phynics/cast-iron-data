@@ -132,8 +132,9 @@ the caster level. Unlike potions, though, extracts can have powerful effects and
 that a potion normally could not.
 
 An alchemist can create only a certain number of extracts of each level per day. His base daily
-allotment of extracts is given on Table 2–1. In addition, he receives bonus extracts per day if he
-has a high Intelligence score, in the same way a wizard receives bonus spells per day.
+allotment of extracts is given on Table 2–1. In addition, he receives
+[bonus extracts per day](ref/rule/determine-bonuses) if he has a high Intelligence score, in the
+same way a wizard receives bonus spells per day.
 
 When an alchemist mixes an extract, he infuses the chemicals and reagents in the extract with magic
 siphoned from his own magical aura. An extract immediately becomes inert if it leaves the

@@ -128,8 +128,9 @@ spell level. The Difficulty Class for a saving throw against an oracle's spell i
 level + the oracle's Charisma modifier.
 
 Like other spellcasters, an oracle can cast only a certain number of spells per day of each spell
-level. Her base daily spell allotment is given on Table 2–5. In addition, she receives bonus spells
-per day if she has a high Charisma score (see Table 1–3 of the _Pathfinder RPG Core Rulebook_).
+level. Her base daily spell allotment is given on Table 2–5. In addition, she receives
+[bonus spells per day](ref/rule/determine-bonuses) if she has a high Charisma score (see Table 1–3
+of the _Pathfinder RPG Core Rulebook_).
 
 Unlike other divine spellcasters, an oracle's selection of spells is extremely limited. An oracle
 begins play knowing four 0-level spells and two 1st-level spells of her choice. At each new oracle

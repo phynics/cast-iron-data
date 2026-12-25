@@ -129,8 +129,8 @@ level. The Difficulty Class for a saving throw against a cleric's spell is 10 + 
 the cleric's Wisdom modifier.
 
 Like other spellcasters, a cleric can cast only a certain number of spells of each spell level per
-day. Her base daily spell allotment is given on Table 3–5. In addition, she receives bonus spells
-per day if she has a high Wisdom score (see Table 1–3).
+day. Her base daily spell allotment is given on Table 3–5. In addition, she receives
+[bonus spells per day](ref/rule/determine-bonuses) if she has a high Wisdom score (see Table 1–3).
 
 Clerics meditate or pray for their spells. Each cleric must choose a time when she must spend 1 hour
 each day in quiet contemplation or supplication to regain her daily allotment of spells. A cleric

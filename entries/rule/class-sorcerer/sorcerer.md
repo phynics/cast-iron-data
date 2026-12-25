@@ -127,8 +127,8 @@ Class for a saving throw against a sorcerer's spell is 10 + the spell level + th
 Charisma modifier.
 
 Like other spellcasters, a sorcerer can cast only a certain number of spells of each spell level per
-day. Her base daily spell allotment is given on Table 3–14. In addition, she receives bonus spells
-per day if she has a high Charisma score (see Table 1–3).
+day. Her base daily spell allotment is given on Table 3–14. In addition, she receives
+[bonus spells per day](ref/rule/determine-bonuses) if she has a high Charisma score (see Table 1–3).
 
 A sorcerer's selection of spells is extremely limited. A sorcerer begins play knowing four 0-level
 spells and two 1st-level spells of her choice. At each new sorcerer level, she gains one or more new

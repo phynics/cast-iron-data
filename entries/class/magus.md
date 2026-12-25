@@ -122,8 +122,9 @@ the spell level. The Difficulty Class for a saving throw against a magus's spell
 level + the magus's Intelligence modifier.
 
 A magus can cast only a certain number of spells of each spell level per day. His base daily spell
-allotment is given on Table 1–1. In addition, he receives bonus spells per day if he has a high
-Intelligence score (see Table 1–3 on page 17 of the _Pathfinder RPG Core Rulebook_).
+allotment is given on Table 1–1. In addition, he receives
+[bonus spells per day](ref/rule/determine-bonuses) if he has a high Intelligence score (see Table
+1–3 on page 17 of the _Pathfinder RPG Core Rulebook_).
 
 A magus may know any number of spells. He must choose and prepare his spells ahead of time by
 getting 8 hours of sleep and spending 1 hour studying his spellbook. While studying, the magus

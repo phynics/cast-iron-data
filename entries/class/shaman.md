@@ -104,8 +104,9 @@ level. The saving throw DC against a shaman's spell is 10 + the spell's level + 
 modifier.
 
 Like other spellcasters, a shaman can cast only a certain number of spells of each spell level per
-day. Her base daily spell allotment is given on Table 1–9. In addition, she receives bonus spells
-per day if she has a high Wisdom score (see Table 1–3 in the _Pathfinder RPG Core Rulebook_).
+day. Her base daily spell allotment is given on Table 1–9. In addition, she receives
+[bonus spells per day](ref/rule/determine-bonuses) if she has a high Wisdom score (see Table 1–3 in
+the _Pathfinder RPG Core Rulebook_).
 
 Shamans commune with their spirit animals to prepare their spells. Each shaman must choose a time
 when she must spend 1 hour each day in quiet contemplation with her spirit animal to regain her

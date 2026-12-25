@@ -142,8 +142,8 @@ recitation, or music). To learn or cast a spell, a bard must have a Charisma sco
 spell level + the bard's Charisma modifier.
 
 Like other spellcasters, a bard can cast only a certain number of spells of each spell level per
-day. His base daily spell allotment is given on Table 3–3. In addition, he receives bonus spells per
-day if he has a high Charisma score (see Table 1–3).
+day. His base daily spell allotment is given on Table 3–3. In addition, he receives
+[bonus spells per day](ref/rule/determine-bonuses) if he has a high Charisma score (see Table 1–3).
 
 The bard's selection of spells is extremely limited. A bard begins play knowing four 0-level spells
 and two 1st-level spells of the bard's choice. At each new bard level, he gains one or more new

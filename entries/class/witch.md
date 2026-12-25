@@ -106,8 +106,9 @@ level. The Difficulty Class for a saving throw against a witch's spell is 10 + t
 witch's Intelligence modifier.
 
 A witch can cast only a certain number of spells of each spell level per day. Her base daily spell
-allotment is given on Table 2–10. In addition, she receives bonus spells per day if she has a high
-Intelligence score (see Table 1–3 of the _Pathfinder RPG Core Rulebook_).
+allotment is given on Table 2–10. In addition, she receives
+[bonus spells per day](ref/rule/determine-bonuses) if she has a high Intelligence score (see Table
+1–3 of the _Pathfinder RPG Core Rulebook_).
 
 A witch may know any number of spells. She must choose and prepare her spells ahead of time by
 getting 8 hours of sleep and spending 1 hour communing with her familiar. While communing, the witch

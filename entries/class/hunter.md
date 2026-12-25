@@ -154,8 +154,9 @@ casting certain spells opposed to her moral or ethical beliefs; see Chaotic, Evi
 Spells below.
 
 Like other spellcasters, a hunter can cast only a certain number of spells of each spell level per
-day. Her base daily spell allotment is given on Table 1–6: Hunter. In addition, she receives bonus
-spells per day if she has a high Wisdom score (see Table 1–3 of the _Core Rulebook_).
+day. Her base daily spell allotment is given on Table 1–6: Hunter. In addition, she receives
+[bonus spells per day](ref/rule/determine-bonuses) if she has a high Wisdom score (see Table 1–3 of
+the _Core Rulebook_).
 
 Unlike druids and rangers, a hunter's selection of spells is extremely limited. A hunter begins play
 knowing four 0-level spells and two 1st-level spells of her choice. At each new hunter level, she

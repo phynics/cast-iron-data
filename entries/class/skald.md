@@ -153,8 +153,9 @@ to at least 10 + the spell's level. The saving throw DC against a skald's spell 
 level + the skald's Charisma modifier.
 
 Like other spellcasters, a skald can cast only a certain number of spells of each spell level per
-day. His base daily spell allotment is given on Table 1–10. In addition, he receives bonus spells
-per day if he has a high Charisma score (see Table 1–3 of the _Core Rulebook_).
+day. His base daily spell allotment is given on Table 1–10. In addition, he receives
+[bonus spells per day](ref/rule/determine-bonuses) if he has a high Charisma score (see Table 1–3 of
+the _Core Rulebook_).
 
 The skald's selection of spells is limited. A skald begins play knowing four 0-level spells and two
 1st-level spells of the skald's choice. At each new skald level, he gains one or more new spells, as

@@ -145,8 +145,9 @@ level. The Difficulty Class for a saving throw against an inquisitor's spell is 
 level + the inquisitor's Wisdom modifier.
 
 An inquisitor can cast only a certain number of spells of each spell level each day. Her base daily
-spell allotment is given on Table 2–3. In addition, she receives bonus spells per day if she has a
-high Wisdom score (see Table 1–3 of the _Pathfinder RPG Core Rulebook_).
+spell allotment is given on Table 2–3. In addition, she receives
+[bonus spells per day](ref/rule/determine-bonuses) if she has a high Wisdom score (see Table 1–3 of
+the _Pathfinder RPG Core Rulebook_).
 
 An inquisitor's selection of spells is extremely limited. An inquisitor begins play knowing four
 0-level spells and two 1st-level spells of the inquisitor's choice. At each new inquisitor level,

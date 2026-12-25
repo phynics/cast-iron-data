@@ -144,9 +144,9 @@ level. The Difficulty Class for a saving throw against a summoner's spell is 10 
 the summoner's Charisma modifier.
 
 A summoner can cast only a certain number of spells of each spell level each day. His base daily
-spell allotment is given on Table 1–4: Summoner. In addition, he gains bonus spells per day if he
-has a high Charisma score (see Table 1–3: Ability Modifiers and Bonus Spells on page 17 of the _Core
-Rulebook_).
+spell allotment is given on Table 1–4: Summoner. In addition, he gains
+[bonus spells per day](ref/rule/determine-bonuses) if he has a high Charisma score (see Table 1–3:
+Ability Modifiers and Bonus Spells on page 17 of the _Core Rulebook_).
 
 A summoner's selection of spells is limited. A summoner begins play knowing four 0-level spells and
 two 1st-level spells of the summoner's choice. At each new summoner level, he gains one or more new

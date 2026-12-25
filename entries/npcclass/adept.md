@@ -73,7 +73,8 @@ spend an hour in quiet contemplation or supplication to regain her daily allotme
 spent resting has no effect on whether an adept can prepare spells.
 
 Like other spellcasters, an adept can cast only a certain number of spells of each spell level per
-day. In addition, she receives bonus spells per day if she has a high Wisdom score.
+day. In addition, she receives [bonus spells per day](ref/rule/determine-bonuses) if she has a high
+Wisdom score.
 
 Where it is indicated that the adept gets 0 spells per day of a given spell level, she gains only
 the bonus spells she would be entitled to based on her Wisdom score for that spell level.
