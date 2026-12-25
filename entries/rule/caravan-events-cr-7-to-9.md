@@ -14,6 +14,35 @@ page = "11-17"
 kind = "none"
 +++
 
+**Black Monolith (CR varies):** The caravan approaches a monolith of black stone that rises out of
+the ice to a height of 20 feet. This is one of the monoliths Katiyana has been placing across the
+Crown of the World to cement her control over the morozkos.
+
+**Creatures:** A Frozen Dead encounter (see page 13) always accompanies the discovery of a black
+monolith. In addition, there is a 50% chance that it is accompanied by a Blizzard encounter (see the
+next column).
+
+**Black Slush (CR 7 or CR 10):** The caravan encounters a wide area of tainted snow and polluted
+effluent. This acts as an open Crevasse encounter (see page 12), though casting
+[water walk](ref/spell/water-walk) grants a +2 bonus on Security checks to cross the area. In
+addition, the caravan must make a DC 23 Security check once per hour while crossing or become
+poisoned by the toxic slurry, taking a cumulative -1 penalty to AC and on Attack checks for each
+failed check. These penalties can be removed with a successful DC 23 Security check when the caravan
+rests. Each healer in the caravan grants a cumulative +1 bonus on this check, and each casting of
+[neutralize poison](ref/spell/neutralize-poison) grants a +2 bonus on the check.
+
+**Creatures:** In addition, there is a 50% chance that an area of black slush is the hunting ground
+of a mated pair of [chardas](ref/monster/charda), xenophobic monstrous humanoids from the depths of
+the earth, who attack the caravan (AC 23; hp 115; Attack +18; Damage 8d8+4). The chardas can be
+avoided with two successful DC 19 Security checks. The chardas fight to the death.
+
+**Treasure:** The chardas maintain a lair in an ice cave below the black slush, which can be found
+with a DC 25 Survival check. Inside the lair are 34 uncut diamonds (worth 100 gp each), one of which
+is actually an [air elemental gem](ref/magic-wondrous/elemental-gem).
+
+**XP Award:** Award the PCs 3,200 XP for a black slush encounter, and an additional 6,400 XP if they
+defeat the mated pair of chardas.
+
 **Blizzard (CR 7):** A bitter storm of driving wind and snow engulfs the caravan for 1d4 days.
 During this time, the caravan takes a -2 penalty to AC and on Attack and Security checks because of
 poor visibility and hostile weather. The caravan can make a DC 22 Security check each day to move at
@@ -24,6 +53,25 @@ blizzard ends, the deep drifts of snow it leaves behind are considered a Rough T
 (see page 17) for 1d4 days.
 
 **XP Award:** Award the PCs 3,200 XP for a blizzard encounter.
+
+**Cold Gate (CR 9):** The caravan passes near an elemental gate that reduces temperatures in the
+surrounding region by one category (see page 63) for 1d4 days. The caravan must succeed on a DC 23
+Security check every 12 hours (whether moving or resting) or take 1d6 points of damage. The caravan
+takes a -2 penalty to its AC and on Attack checks until these hit points are restored.
+
+**Creatures:** The caravan has a 25% chance of encountering a group of
+[ice elementals](ref/monster/ice-elemental) each day it remains within the reduced temperature zone
+near a cold gate. The caravan can avoid the elementals with two successful DC 19 Security checks.
+The elementals are not immediately hostile, however, and have a starting attitude of indifferent. If
+the PCs can speak Aquan (or use [tongues](ref/spell/tongues)) and succeed at a DC 15 Diplomacy
+check, the ice elementals become friendly and travel with the caravan for a time, granting it a +2
+bonus to AC and on Security checks for as long as the caravan remains within the cold gate's
+temperature zone. If the PCs fail the Diplomacy check by 4 or less, the elementals ignore the
+caravan unless attacked first. If the PCs fails the check by 5 or more, the elementals become
+hostile and attack (AC 23; hp 115; Attack +17; Damage 8d8+4).
+
+**XP Award:** Award the PCs 6,400 XP for dealing with the ice elementals or defeating them in
+combat.
 
 **Crevasse (CR 6 or CR 8):** A rift in the ice blocks the caravan's path. There is a 50% chance that
 the crevasse is open and obvious, and a 50% chance that a crevasse is hidden by unstable ice or
@@ -173,6 +221,42 @@ this check.
 **XP Award:** Award the PCs 3,200 XP for defeating animal predators or 4,800 XP for defeating
 magical beast predators.
 
+**Hunting Party (CR 9):** **Creatures:** Frozen undead servants of Sithhud prowl the pole, preying
+on whatever living creatures they can find. Eight hoarfrost spirits assault the caravan, fighting
+until destroyed (AC 23; hp 115; Attack +17; Damage 8d8+4).
+
+**XP Award:** Award the PCs 6,400 XP for defeating a hunting party.
+
+**Ice Hunters (CR 8):** **Creatures:** The caravan encounters a group of
+[ice trolls](ref/monster/troll-ice-troll) (AC 21; hp 100; Attack +15; Damage 10d6). If encountered
+while the caravan is active, the trolls attempt to follow the caravan and ambush it while the
+caravan camps. If active, the caravan can make a DC 23 Security check to detect the trolls' presence
+before they attack; if camped, a DC 20 Security check is necessary to avoid being surprised. If
+reduced to fewer than 40 hit points, the trolls forfeit their attack and attempt to retreat on their
+next turn. The caravan can prevent their escape with a DC 23 Security check.
+
+**Development:** If the trolls escape, the caravan can easily track them and engage them in combat
+again. However, half of the trolls' damage has been regenerated. If the caravan chooses not to track
+them, the trolls escape, regenerate their full hit points, and attack 1d4 hours later, attempting to
+ambush the caravan again. If the trolls are reduced to fewer than 40 hit points a second time, they
+retreat but do not return again if they escape.
+
+The Erutaki hate ice trolls, and anyone bearing the head of an ice troll (burned with fire or acid
+to ensure it cannot regenerate) gains a +2 circumstance bonus on Charisma-based skill checks or on
+caravan Resolve checks when dealing with Erutaki.
+
+**Treasure:** A band of ice hunters carries 1 cargo unit worth of treasure (typically fur pelts,
+gold or silver nuggets, crude bracelets, scrimshaw, or polished semiprecious stones) worth 1,200 gp.
+
+**XP Award:** Award the PCs 4,800 XP for defeating the ice trolls.
+
+**The Lonely Maiden (CR 8):** **Creature:** The caravan encounters a
+[yuki-onna](ref/monster/yuki-onna) - the restless spirit of a woman frozen to death in the snow and
+never given a proper burial - known as the Lonely Maiden. Appearing as a beautiful but sad ghostly
+woman surrounded by swirling mists of snow and ice, the Lonely Maiden seeks to impose her own cruel
+fate upon the PCs, attempting to lure them away from the caravan to an icy death with her
+fascinating gaze. Once her victims are away from the caravan, she attacks.
+
 **Pleasant Weather:** Temperatures are one category warmer (see page 63) for 1d4 days. Thanks to the
 good visibility and milder conditions, the caravan gains a +2 bonus on Security and Resolve checks.
 In addition, the caravan's speed increases by 25% for the duration of the good weather.
@@ -186,6 +270,18 @@ failed Resolve check). On a failed Security check, the caravan becomes further l
 1d4 hours.
 
 **XP Award:** Award the PCs 4,800 XP for encountering a polar mirage.
+
+**Polar Pudding (CR 7):** **Creature:** Amorphous scavengers of the North, white puddings look like
+harmless patches of snow and ice, but these variant [black puddings](ref/monster/black-pudding)
+consume organic and inorganic material alike. The caravan must make a DC 22 Security check to avoid
+blundering into a hidden white pudding (AC 20; hp 85; Attack +13; Damage 6d8+3). If the caravan
+fails the Security check, it is considered surprised, and takes a -2 penalty to its AC and on Attack
+checks for the first round of combat. If the pudding makes a successful attack, the caravan must
+succeed at a DC 22 Security check or become mired in the pudding, unable to move and taking a -2
+penalty to its AC and on Attack checks. If the caravan does not become mired, it can forfeit its
+attack to attempt to escape the encounter with two DC 17 Security checks.
+
+**XP Award:** Award the PCs 3,200 XP for defeating the white pudding.
 
 **Wanderers (CR varies):** **Creatures:** The caravan encounters a lone guide or trapper, or a small
 group of trappers, traders, or Snowcaster elves. Roll on the following table to determine the nature
