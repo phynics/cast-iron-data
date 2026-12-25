@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "people-of-the-stars"
-page = "28"
+page = "18, 28"
 
 [fields]
 kind = "spell"
