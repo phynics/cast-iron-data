@@ -58,12 +58,13 @@ afflict timeworn technological items.
 
 Although there is a wide range of technological items, the types of laboratories needed to craft
 objects are relatively limited. Crafting laboratories are, unfortunately, incredibly rare, and those
-whose locations are currently known and found in relatively safe regions are firmly controlled. A
-crafting laboratory is similar to a technological artifact, in that it cannot be assembled or built
-with current resources. In order to craft a technological item, one must secure a laboratory for
-use. (This allows GMs to limit the role high-tech crafting plays in any one game—make sure to inform
-your players of the limited availability of crafting laboratories at the start of your game so they
-know whether selecting high-tech crafting feats is a useful option for their PCs!)
+whose locations are currently known and found in relatively safe regions are firmly controlled by
+the Technic League. A crafting laboratory is similar to a technological artifact, in that it cannot
+be assembled or built with current resources on Golarion. In order to craft a technological item,
+one must secure a laboratory for use. (This allows GMs to limit the role high-tech crafting plays in
+any one game—make sure to inform your players of the limited availability of crafting laboratories
+at the start of your game so they know whether selecting high-tech crafting feats is a useful option
+for their PCs!)
 
 The six types of laboratories are listed below. Each lab also lists the number of charges required
 for a day's work on a single project—these numbers are generally rather high, and laboratories that

@@ -1,7 +1,7 @@
 +++
 id = "ref/monster/spark-nettle"
 kind = "creature"
-title = "Spark Nettle"
+title = "Skrik Nettle"
 source_ids = ["pathfinder-36-sound-of-a-thousand-screams"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spark_nettle", path = "json/monsters22.json" },

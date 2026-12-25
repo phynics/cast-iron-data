@@ -3,7 +3,7 @@ id = "ref/carried/technology-guide/rules/hazards-and-artifacts/artifical-intelli
 kind = "creature"
 title = "Security Mannequin"
 source_ids = ["technology-guide"]
-section = ["Rules", "Hazards and Artifacts", "Artifical Intelligence", "Artificial Intelligences", "Example Aggregate"]
+section = ["Rules", "Hazards and Artifacts", "Artificial Intelligences", "Example Aggregate"]
 tags = ["construct", "robot", "medium"]
 provenance = [
   { dataset = "psrd-data", record = "pfsrd://Technology Guide/Rules/Hazards and Artifacts/Artifical Intelligence/Artificial Intelligences/Example Aggregate/Security Mannequin", path = "technology_guide/creature/security_mannequin.json" },

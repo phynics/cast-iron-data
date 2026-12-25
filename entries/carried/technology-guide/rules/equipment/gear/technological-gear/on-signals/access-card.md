@@ -52,8 +52,8 @@ cards are further decorated with names or titles written in Androffan, or even p
 long-dead crew members. An access card functions as a key—when swiped through an electronic lock (a
 move action), an access card unlocks any lock of its color code or a color code of a lower rating.
 Although access cards do not consume energy themselves, they work in only electronic locks that
-currently have power. Among certain societies, access cards are also used as decorations, worn as
-affectations, and incorporated into ceremonial regalia.
+currently have power. Among certain societies in Numeria, access cards are also used as decorations,
+worn as affectations, and incorporated into ceremonial regalia.
 :::
 
 ::: paragraph statline

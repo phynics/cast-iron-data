@@ -1,7 +1,7 @@
 +++
 id = "ref/carried/technology-guide/rules/hazards-and-artifacts/artifical-intelligence"
 kind = "rule"
-title = "Artifical Intelligence"
+title = "Artificial Intelligences"
 source_ids = ["technology-guide"]
 section = ["Rules", "Hazards and Artifacts"]
 parent = "ref/carried/technology-guide/rules/hazards-and-artifacts"

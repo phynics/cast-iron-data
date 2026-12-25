@@ -51,7 +51,7 @@ title = "The Harrow"
 
 ::: entry-link
 target = "ref/rule/moritification"
-title = "Motification"
+title = "Mortification"
 :::
 
 ::: entry-link

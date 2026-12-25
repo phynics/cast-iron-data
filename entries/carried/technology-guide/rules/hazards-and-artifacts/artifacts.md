@@ -16,9 +16,9 @@ kind = "none"
 ## Technological Artifacts {#technological-artifacts}
 
 In the case of technological items, artifact status refers to an item that is beyond the means of
-anyone within the campaign setting to create or replicate, as well as beyond conventional measures
-of value. Unlike magical artifacts, technological artifacts can be destroyed just as other items
-could, and indeed may be quite fragile.
+anyone on Golarion to create or replicate, as well as beyond conventional measures of value. Unlike
+magical artifacts, technological artifacts can be destroyed just as other items could, and indeed
+may be quite fragile.
 
 ::: entry-link
 target = "ref/tech-artifact/autodoc"
@@ -61,8 +61,8 @@ energy rather than its own stored energy.
 
 Generators are large, cumbersome devices that are difficult, if not impossible, to move. They must
 be built on site or into vehicles large enough to transport their heavy bulks. Most of the
-generators have long since fallen into disrepair, and those few that still function are jealously
-defended. Some wonder if portable generators exist, but no one has found evidence of any.
+generators on Golarion have long since fallen into disrepair, and those few that still function are
+jealously defended. Some wonder if portable generators exist, but no one has found evidence of any.
 
 The total amount of energy a generator can provide is known as it's yield—the number of charges it
 generates per hour. A portion of this yield may be dedicated to devices directly wired into it, such
