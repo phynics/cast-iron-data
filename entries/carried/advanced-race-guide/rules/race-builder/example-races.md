@@ -3352,7 +3352,7 @@ Racial Traits
 
 Thought to be a fusion of kobolds and wyverns, wyvarans are often found leading kobold tribes,
 serving wyverns, or even dwelling among true dragons. Like wyverns, they are territorial creatures,
-but also have an acute sense of honor.Depending on how they are treated, wyvarans can become
+but also have an acute sense of honor. Depending on how they are treated, wyvarans can become
 powerful allies or deadly enemies.
 
 ::: paragraph statline

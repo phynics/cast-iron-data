@@ -954,7 +954,7 @@ body = [
   ],
   [
     { text = "Deft Shootist" },
-    { text = "Grit class feature or Amateur Gunslinger,Mobility" },
+    { text = "Grit class feature or Amateur Gunslinger, Mobility" },
     { text = "Do not provoke attacks of opportunity while shooting or reloading firearms as long as you have 1 grit point" },
   ],
   [
@@ -969,12 +969,12 @@ body = [
   ],
   [
     { text = "No Name" },
-    { text = "Grit class feature or Amateur Gunslinger,Bluff 4 ranks" },
+    { text = "Grit class feature or Amateur Gunslinger, Bluff 4 ranks" },
     { text = "Gain +2 on Bluff checks, and spend grit to gain +10 on Disguise checks" },
   ],
   [
     { text = "Ricochet Shot Deed" },
-    { text = "Grit class feature or Amateur Gunslinger,Blind-Fight" },
+    { text = "Grit class feature or Amateur Gunslinger, Blind-Fight" },
     { text = "Ricochet your shots off of a wall or other solid terrain" },
   ],
   [
