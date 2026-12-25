@@ -2,10 +2,13 @@
 id = "ref/rule/caravan-events-cr-10-to-15"
 kind = "rule"
 title = "Caravan Events CR 10 to 15"
-source_ids = ["pathfinder-52-forest-of-spirits", "pathfinder-53-tide-of-honor", "pathfinder-54-the-empty-throne"]
+source_ids = ["pathfinder-51-the-hungry-storm", "pathfinder-52-forest-of-spirits", "pathfinder-53-tide-of-honor", "pathfinder-54-the-empty-throne"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "caravan_events_cr_10_to_15", path = "json/rules_campaign_types01.json" },
 ]
+[[sources]]
+publication = "pathfinder-51-the-hungry-storm"
+page = "16"
 [[sources]]
 publication = "pathfinder-52-forest-of-spirits"
 page = "81"
@@ -159,3 +162,27 @@ or religion) check, she can explain the benefit of the caravan to the dragon's s
 Otherwise, the dragon demands reparations for potential damage the caravan may cause (2,000 gp, or 1
 wagon, or 2 horses, or 10 cargo units), or insists the caravan takes a new route (costing 3d6 days
 of travel). Failure results in the dragon attacking for 2d4 rounds, after which time it flies away.
+
+**Sources:** Pathfinder \#51: The Hungry Storm
+
+**Northern Lights (CR 10):** This encounter begins as an Aurora encounter (see page 9), but the
+caravan soon sees a pair of glowing orbs slowly descending from the aurora.
+
+**Creatures:** The balls of light are actually [will-o'-wisps](ref/monster/will-o-wisp) masquerading
+as helpful spirits. They offer to guide the caravan safely past several local hazards, but actually
+attempt to lead it into danger. The caravan can make a DC 23 Resolve check to see through the
+will-o'-wisps' deception. Each character able to [detect evil](ref/spell/detect-evil) grants a +1
+bonus on this check. The Erutaki are familiar with the treacherous "spirits," so any Erutaki with
+the caravan grant a +2 bonus on the check. If the Resolve check fails, the will-o'-wisps lead the
+caravan into a hidden Crevasse encounter (see page 12) and then attack (AC 21; hp 100; Attack +15;
+Damage 7d8+4).
+
+**Treasure:** At the bottom of the crevasse is a broken supply wagon. The wagon can be salvaged,
+looted, or repaired as a Wrecked Caravan encounter (see page 17), but with no chance of a Frozen
+Dead encounter. In addition, among the shattered and useless junk at the bottom of the crevasse is 1
+cargo unit of treasure, consisting of 1,397 cp, 3,224 sp, 697 gp, 47 pieces of unpolished amber
+(worth 10 gp each), and a
+[minor ring of cold resistance](ref/magic-ring/ring-of-energy-resistance-minor).
+
+**XP Award:** Award the PCs 4,800 XP for defeating the will-o'-wisps, and an additional 4,800 XP if
+they encounter the crevasse.
