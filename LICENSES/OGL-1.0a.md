@@ -241,6 +241,7 @@ license text above.
 - **Rot Grub from The Tome of Horrors Revised** © 2002, Necromancer Games, Inc.; Authors: Scott Greene and Clark Peterson, based on original material by Gary Gygax.
 - **Shadow Demon from The Tome of Horrors** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Neville White.
 - **Soul Eater from The Tome of Horrors Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by David Cook.
+- **Spriggan from the Tome of Horrors** Spriggan from the Tome of Horrors. © 2002, Necromancer Games, Inc.; Authors Scott Greene and Erica Balsley, based on original material by Roger Moore and Gary Gygax.
 - **Spriggan from The Tome of Horrors Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene and Erica Balsley, based on original material by Roger Moore and Gary Gygax.
 - **Tentamort from The Tome of Horrors Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Mike Roberts.
 - **Troll, Ice from The Tome of Horrors Revised** © 2002, Necromancer Games, Inc.; Author: Scott Greene, based on original material by Russell Cole.
