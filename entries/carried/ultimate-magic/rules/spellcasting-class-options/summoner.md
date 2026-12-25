@@ -164,8 +164,8 @@ Evolutions** [damage reduction](ref/rule/damage-reduction) (good), flight, immun
 magic (_invisibility_, _[minor image](ref/spell/minor-image)_, or
 _[scorching ray](ref/spell/scorching-ray)_), minor magic (_[burning hands](ref/spell/burning-hands)_
 or _[detect good](ref/spell/detect-good)_), see in darkness,
-[spell resistance](ref/rule/spell-resistance), ultimate magic (_[fireball](ref/spell/fireball)_,_
-[lightning bolt](ref/spell/lightning-bolt)_, or _[major image](ref/spell/major-image)_) or
+[spell resistance](ref/rule/spell-resistance), ultimate magic (_[fireball](ref/spell/fireball)_,
+_[lightning bolt](ref/spell/lightning-bolt)_, or _[major image](ref/spell/major-image)_) or
 _[dimension door](ref/spell/dimension-door)_.
 
 ### Dragon {#dragon}
@@ -224,8 +224,8 @@ and immunity to electricity.
 
 **Base Form** biped; **Primary Evolutions** basic magic (_[detect magic](ref/spell/detect-magic)_),
 weapon training; **Secondary Evolutions** burrow, flight, or swim; energy attacks; immunity; large;
-major magic (_[acid arrow](ref/spell/acid-arrow)_, _invisibility_, or_
-[scorching ray](ref/spell/scorching-ray)_); minor magic (_[burning hands](ref/spell/burning-hands)_
+major magic (_[acid arrow](ref/spell/acid-arrow)_, _invisibility_, or
+_[scorching ray](ref/spell/scorching-ray)_); minor magic (_[burning hands](ref/spell/burning-hands)_
 or _[obscuring mist](ref/spell/obscuring-mist)_); ultimate magic
 (_[create food and water](ref/spell/create-food-and-water)_,
 _[gaseous form](ref/spell/gaseous-form)_, or _[water breathing](ref/spell/water-breathing)_).

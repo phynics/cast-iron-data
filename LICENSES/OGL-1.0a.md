@@ -741,7 +741,7 @@ license text above.
 - **Pathfinder Player Companion: Blood of Angels** Pathfinder Player Companion: Blood of Angels © 2012, Paizo Publishing, LLC; Author: Amber E. Scott.
 - **Pathfinder Module E2: Blood of Dragonscar** Pathfinder Module E2: Blood of Dragonscar, Copyright 2009, Paizo Publishing, LLC. Author: Keith Baker.
 - **Pathfinder Player Companion: Blood of Fiends** Pathfinder Player Companion: Blood of Fiends © 2012, Paizo Publishing, LLC; Authors: Hal Maclean and Colin McComb.
-- **Pathfinder Player Companion: Blood of Shadows** Pathfinder Player Companion: Blood of Shadows © 2016, Paizo Inc.; Authors: Alexander Augunas, Steven T. Helt, Luis Loza, and Ron Lundeen.
+- **Pathfinder Player Companion: Blood of Shadows** Pathfinder Player Companion: Blood of Shadows © 2016, Paizo Inc.; Authors: Alexander Augunas, Steven T. Helt, Luis Loza, and Ron Lundeen.
 - **Pathfinder Player Companion: Blood of the Ancients** Pathfinder Player Companion: Blood of the Ancients © 2018, Paizo Inc.; Authors: John Compton, Andrew Hoskins, James Jacobs, Mikko Kallo, Alex Riggs, Stephen Rowe, and Jeffrey Swank.
 - **Pathfinder Player Companion: Blood of the Coven** Pathfinder Player Companion: Blood of the Coven © 2017, Paizo Inc.; Authors: John Compton, Eleanor Ferron, Crystal Frasier, Lissa Guillet, Elisa Mader, Adrian Ng, Mark Seifter, and Linda Zayas-Palmer.
 - **Pathfinder Player Companion: Blood of the Elements** Pathfinder Player Companion: Blood of the Elements © 2014, Paizo Inc.; Authors: Tim Akers, Judy Bauer, Jim Groves, Chris Lites, Dale C. McCoy, Jr., and Cassidy Werner.
@@ -1023,9 +1023,4 @@ license text above.
 
 ## Section 15 notice pending
 
-These publications have no Section 15 notice in any pinned source. Their records ship as assumed Open Game Content under the Open Game License; the project tracks their notice coverage as open work.
-
-- **Faiths of Purity**
-- **Hodgepodge from the Grand Lodge!**
-- **Kingmaker Player's Guide**
-- **Serpent's Skull Player's Guide**
+`notice_pending` in [`legal.toml`](../legal.toml) names the publications that have no Section 15 notice in any source the project reviewed. Their records ship as assumed Open Game Content under the Open Game License; the project tracks their notice coverage as open work.

@@ -41,7 +41,7 @@ as the character's glass jaw and the impact it might have on the rest of the gro
 and the player should explore creative solutions to help improve everyone's time around the gaming
 table, modifying the character concept as necessary.
 
-**\[Power Gamers**(rule/power\_gamer) and Glass Jaws:\] As players finish character generation,
+**[Power Gamers](ref/rule/power-gamer) and Glass Jaws:** As players finish character generation,
 level up, or make other choices related to their character's statistics, encourage your players who
 are skilled at using the rules to offer suggestions to those less adept. While the final choices in
 such collaborations lie with the player running the character, having someone else point out

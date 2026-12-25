@@ -29,7 +29,7 @@ to balance things out:
 **Add the Advanced Creature Simple Template:** Use the easy "+2 to everything" version rather than
 rebuilding all the old stat blocks.
 
-**Add \[Improved Initiative**(feat/improved\_initiative) and [Toughness](ref/feat/toughness):\]
+**Add [Improved Initiative](ref/feat/improved-initiative) and [Toughness](ref/feat/toughness):**
 Pathfinder creatures get more feats than 3.0/3.5 creatures (every odd level rather than ever 3
 levels). Adding these two feats for mid-to-high-level creatures helps make up the slight power
 difference between the two systems.

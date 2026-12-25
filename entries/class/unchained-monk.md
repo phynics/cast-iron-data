@@ -521,5 +521,5 @@ lightness of step.
 
 ### Favored Class Bonuses
 
-_The favored class options for unchained\_monk are listed on the
+_The favored class options for the unchained monk are listed on the
 [separate class options page](ref/carried/advanced-race-guide/rules/core-races/alternate-racial-rules#favored-class-options)._

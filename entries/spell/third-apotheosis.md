@@ -40,5 +40,5 @@ Additional burned offerings to the demon, assaults on innocents, and betrayals o
 choices. Once the assigned task is completed, the primary caster can perform the third apotheosis.
 Unlike the first and second rituals, the third apotheosis allows for the use of secondary casters,
 yet it carries a much greater risk for failure. If the primary caster succeeds, she permanently
-gains the [half\_fiend template](ref/template/half-fiend) and becomes eligible to undertake the
+gains the [half-fiend template](ref/template/half-fiend) and becomes eligible to undertake the
 [fourth apotheosis](ref/spell/fourth-apotheosis).

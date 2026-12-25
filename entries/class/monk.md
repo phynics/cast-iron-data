@@ -1000,5 +1000,5 @@ pull of a taut bowstring, the flex of a bow's limbs, and the flight of an arrow 
 
 ### Favored Class Bonuses
 
-_The favored class options for cleric are listed on the
+_The favored class options for monk are listed on the
 [separate class options page](ref/carried/advanced-race-guide/rules/core-races/alternate-racial-rules#favored-class-options)._

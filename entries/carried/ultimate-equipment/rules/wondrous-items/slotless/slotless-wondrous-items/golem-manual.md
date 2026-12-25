@@ -90,7 +90,7 @@ _[limited wish](ref/spell/limited-wish)_, creator must be caster level 8th.
 ## Iron Golem Manual {#iron-golem-manual}
 
 ::: paragraph statline
-The book contains _[cloudkill](ref/spell/cloudkill)_,_ [geas/quest](ref/spell/geas-quest)_,
+The book contains _[cloudkill](ref/spell/cloudkill)_, _[geas/quest](ref/spell/geas-quest)_,
 _[limited wish](ref/spell/limited-wish)_, and
 _[polymorph any object](ref/spell/polymorph-any-object)_. The reader may treat her caster level as
 four levels higher than normal for the purpose of crafting an iron golem. Strong conjuration,
@@ -116,7 +116,7 @@ _[symbol of stunning](ref/spell/symbol-of-stunning)_, creator must be caster lev
 ::: paragraph statline
 The book contains _[antimagic field](ref/spell/antimagic-field)_,
 _[discern location](ref/spell/discern-location)_, _[geas/quest](ref/spell/geas-quest)_,
-_[limited wish](ref/spell/limited-wish)_,_ [shield other](ref/spell/shield-other)_, and
+_[limited wish](ref/spell/limited-wish)_, _[shield other](ref/spell/shield-other)_, and
 _[symbol of stunning](ref/spell/symbol-of-stunning)_. The reader may treat her caster level as three
 levels higher than normal for the purpose of crafting a stone golem guardian. Strong abjuration and
 enchantment; CL 14th; Craft Construct, _[antimagic field](ref/spell/antimagic-field)_,

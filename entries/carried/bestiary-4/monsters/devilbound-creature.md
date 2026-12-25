@@ -180,8 +180,8 @@ _Bone:_ 3/day—_[fly](ref/spell/fly)_, _invisibility_ (self only)
 _Contract:_ 3/day—_[bestow curse](ref/spell/bestow-curse)_,
 _[detect thoughts](ref/spell/detect-thoughts)_, locate creature
 
-_Drowning:_ 3/day—_[hydraulic push](ref/spell/hydraulic-push)_,_
-[water breathing](ref/spell/water-breathing)_
+_Drowning:_ 3/day—_[hydraulic push](ref/spell/hydraulic-push)_,
+_[water breathing](ref/spell/water-breathing)_
 
 _Erinyes:_ 3/day—_fear_ (single target), _[unholy blight](ref/spell/unholy-blight)_
 
@@ -194,7 +194,7 @@ _Host:_ 3/day—_[dimension door](ref/spell/dimension-door)_, _[fly](ref/spell/f
 
 _Ice:_ 3/day—_[cone of cold](ref/spell/cone-of-cold)_, _[ice storm](ref/spell/ice-storm)_
 
-_Immolation:_ 3/day—_[fire shield](ref/spell/fire-shield)_,_ [fireball](ref/spell/fireball)_
+_Immolation:_ 3/day—_[fire shield](ref/spell/fire-shield)_, _[fireball](ref/spell/fireball)_
 
 _Imp:_ 3/day—_invisibility_ (self only), _[polymorph](ref/spell/polymorph)_ (self only, same size as
 base creature)

@@ -684,8 +684,8 @@ for these effects is equal to the user's character level.
 
 _Prerequisites_: None; _Benefit_: Members of this race with an Intelligence score of 11 or higher
 gain the following spell-like abilities:
-1/day—_[comprehend languages](ref/spell/comprehend-languages)_,_
-[detect magic](ref/spell/detect-magic)_,_ [detect poison](ref/spell/detect-poison)_,
+1/day—_[comprehend languages](ref/spell/comprehend-languages)_,
+_[detect magic](ref/spell/detect-magic)_, _[detect poison](ref/spell/detect-poison)_,
 _[read magic](ref/spell/read-magic)_. The caster level for these effects is equal to the user's
 character level.
 
@@ -693,11 +693,11 @@ character level.
 
 _Prerequisites_: None; _Benefit_: Members of this race gain +1 to the DC of any saving throws
 against necromancy spells that they cast. Members of this race with a Wisdom score of 11 or higher
-also gain the following spell-like abilities: 1/day—_bleed_,_
-[chill touch](ref/spell/chill-touch)_,_ [detect poison](ref/spell/detect-poison)_,
-_[touch of fatigue](ref/spell/touch-of-fatigue)_. The caster level for these effects is equal to the
-user's character level. The DC for these [spell-like abilities](ref/umr/spell-like-abilities) is
-equal to 10 + the spell's level + the user's Wisdom modifier.
+also gain the following spell-like abilities: 1/day—_bleed_, _[chill touch](ref/spell/chill-touch)_,
+_[detect poison](ref/spell/detect-poison)_, _[touch of fatigue](ref/spell/touch-of-fatigue)_. The
+caster level for these effects is equal to the user's character level. The DC for these
+[spell-like abilities](ref/umr/spell-like-abilities) is equal to 10 + the spell's level + the user's
+Wisdom modifier.
 
 #### Ferrous Growth (2 RP) {#ferrous-growth}
 
@@ -899,8 +899,8 @@ that might alter the forecast.
 #### Constant Spell-Like Divination (3 RP) {#constant-spell-like-divination}
 
 _Prerequisites_: None; _Benefit_: Choose one of the following spells:
-_[detect magic](ref/spell/detect-magic)_, _[detect poison](ref/spell/detect-poison)_,_
-[detect secret doors](ref/spell/detect-secret-doors)_, _[detect undead](ref/spell/detect-undead)_.
+_[detect magic](ref/spell/detect-magic)_, _[detect poison](ref/spell/detect-poison)_,
+_[detect secret doors](ref/spell/detect-secret-doors)_, _[detect undead](ref/spell/detect-undead)_.
 Members of this race can use this spell as a constant
 [spell-like ability](ref/umr/spell-like-abilities). The caster level of the spell-like ability is
 equal to the user's character level.

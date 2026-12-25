@@ -50,6 +50,6 @@ benefit of the chosen metamagic feat once per day.
 
 **Spontaneous Casting:** The monster can spontaneously replace its normal spells with spells of the
 same level of a particular type. Choose cure spells, inflict spells,
-[summon nature's ally\_1](ref/spell/summon-natures-ally-1) spells, or any type of spell that has one
+[summon nature's ally](ref/spell/summon-natures-ally) spells, or any type of spell that has one
 spell per level in a similar fashion. Spontaneously casting a spell in this way uses up the daily
 use of a spell. A monster must have the spellcaster array to gain this option.

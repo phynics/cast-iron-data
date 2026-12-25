@@ -48,8 +48,8 @@ genetic samples and conditions. This trigger adds +1 to the trap's CR and +5 to 
 **Type** genetic, proximity **Perception DC** 28; **Disable Device** DC 20
 
 **Trigger** camera (Perception +15); **Reset** none\
-**Effect** one [bang\_](ref/tech-weapon/bang-grenade) worth 1,000 gp or less, multiple targets and
-saves (see grenade for rules)
+**Effect** one [bang grenade](ref/tech-weapon/bang-grenade) worth 1,000 gp or less, multiple targets
+and saves (see grenade for rules)
 
 ### Electrified Door
 
