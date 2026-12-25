@@ -2,12 +2,15 @@
 id = "ref/umr/mental-static-aura"
 kind = "rule"
 title = "Mental Static Aura"
-source_ids = ["bestiary-5"]
+source_ids = ["bestiary-5", "bestiary-6"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mental_static_aura", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-5"
+page = "295"
+[[sources]]
+publication = "bestiary-6"
 page = "295"
 
 [fields]

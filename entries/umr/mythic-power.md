@@ -2,13 +2,16 @@
 id = "ref/umr/mythic-power"
 kind = "rule"
 title = "Mythic Power"
-source_ids = ["mythic-adventures"]
+source_ids = ["mythic-adventures", "bestiary-6"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mythic_power", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "mythic-adventures"
 page = "227"
+[[sources]]
+publication = "bestiary-6"
+page = "295"
 
 [fields]
 kind = "none"

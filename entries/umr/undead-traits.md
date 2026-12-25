@@ -2,13 +2,16 @@
 id = "ref/umr/undead-traits"
 kind = "rule"
 title = "Undead Traits"
-source_ids = ["bestiary-5"]
+source_ids = ["bestiary-5", "bestiary-6"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "undead_traits", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-5"
 page = "301"
+[[sources]]
+publication = "bestiary-6"
+page = "300"
 
 [fields]
 kind = "none"

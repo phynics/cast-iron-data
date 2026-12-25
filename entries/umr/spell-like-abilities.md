@@ -2,13 +2,16 @@
 id = "ref/umr/spell-like-abilities"
 kind = "rule"
 title = "Spell-Like Abilities"
-source_ids = ["bestiary-5"]
+source_ids = ["bestiary-5", "bestiary-6"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spell_like_abilities", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-5"
 page = "299"
+[[sources]]
+publication = "bestiary-6"
+page = "298"
 
 [fields]
 kind = "none"

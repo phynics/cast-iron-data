@@ -2,13 +2,16 @@
 id = "ref/umr/powerful-charge"
 kind = "rule"
 title = "Powerful Charge"
-source_ids = ["bestiary-5"]
+source_ids = ["bestiary-5", "bestiary-6"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "powerful_charge", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-5"
 page = "297"
+[[sources]]
+publication = "bestiary-6"
+page = "296"
 
 [fields]
 kind = "none"

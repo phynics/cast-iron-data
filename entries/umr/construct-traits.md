@@ -2,12 +2,15 @@
 id = "ref/umr/construct-traits"
 kind = "rule"
 title = "Construct Traits"
-source_ids = ["bestiary-5"]
+source_ids = ["bestiary-5", "bestiary-6"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "construct_traits", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-5"
+page = "291"
+[[sources]]
+publication = "bestiary-6"
 page = "291"
 
 [fields]

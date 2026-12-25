@@ -2,12 +2,15 @@
 id = "ref/umr/fast-healing"
 kind = "rule"
 title = "Fast Healing"
-source_ids = ["bestiary-5"]
+source_ids = ["bestiary-5", "bestiary-6"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fast_healing", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-5"
+page = "293"
+[[sources]]
+publication = "bestiary-6"
 page = "293"
 
 [fields]

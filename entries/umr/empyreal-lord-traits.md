@@ -2,13 +2,16 @@
 id = "ref/umr/empyreal-lord-traits"
 kind = "rule"
 title = "Empyreal Lord Traits"
-source_ids = ["bestiary-4"]
+source_ids = ["bestiary-4", "bestiary-6"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "empyreal_lord_traits", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-4"
 page = "293"
+[[sources]]
+publication = "bestiary-6"
+page = "292"
 
 [fields]
 kind = "none"

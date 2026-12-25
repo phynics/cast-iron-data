@@ -2,12 +2,15 @@
 id = "ref/umr/blindsense"
 kind = "rule"
 title = "Blindsense"
-source_ids = ["bestiary-5"]
+source_ids = ["bestiary-5", "bestiary-6"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blindsense", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-5"
+page = "290"
+[[sources]]
+publication = "bestiary-6"
 page = "290"
 
 [fields]
