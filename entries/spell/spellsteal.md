@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous and see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Steal a spell of up to 3rd level from a caster. Cast it next turn if on your list.", written = true }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject ignores the effects of its addictions. Drug damage can heal on a full rest.", written = true }
 +++
 
 ::: statblock

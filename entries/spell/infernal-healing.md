@@ -47,6 +47,7 @@ effects = [
 duration = "1 minute"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Creature gains fast healing 1 and detects as evil. Can't heal silver or good damage.", written = true }
 +++
 
 ::: statblock

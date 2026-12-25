@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "A floating bone grants you DR 5/bludgeoning. Ends after 5 damage/level (max 50).", written = true }
 +++
 
 ::: statblock

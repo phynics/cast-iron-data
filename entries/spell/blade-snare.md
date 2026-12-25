@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Melee weapons and limbs that hit you may get stuck. Needs a caster level check vs. CMD.", written = true }
 +++
 
 ::: statblock

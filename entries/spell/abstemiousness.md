@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "A handful of food lasts a Medium creature a day. It creates no food of its own.", written = true }
 +++
 
 ::: statblock

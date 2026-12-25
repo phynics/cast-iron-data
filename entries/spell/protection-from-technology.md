@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless), see text"
 spell_resistance = "no, see text"
+summary = { text = "+2 AC and saves vs technology; blocks its control. New save vs. tech mind control.", written = true }
 +++
 
 ::: statblock

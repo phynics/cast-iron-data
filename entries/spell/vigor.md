@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "+1 competence bonus on one melee damage roll. The target chooses before rolling.", written = true }
 +++
 
 ::: statblock

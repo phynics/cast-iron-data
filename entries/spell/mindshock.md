@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your attacks add 1d4 nonlethal pain; crits confuse. Each foe can be confused only once.", written = true }
 +++
 
 ::: statblock

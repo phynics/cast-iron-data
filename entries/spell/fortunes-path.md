@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "A mirror may foretell an event in the next week. Results are random and can be wrong.", written = true }
 +++
 
 ::: statblock

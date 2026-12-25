@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target can't cast or use spell-like abilities. Divine casters may lose more powers.", written = true }
 +++
 
 ::: statblock

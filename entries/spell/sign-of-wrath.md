@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "1d6/level force burst (max 15d6) pushes all away. A Reflex save halves the damage.", written = true }
 +++
 
 ::: statblock

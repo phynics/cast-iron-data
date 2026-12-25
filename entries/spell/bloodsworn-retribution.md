@@ -31,6 +31,7 @@ effects = [
 duration = "special (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Lose up to 25 hp for a bonus on rolls for an oath. +1 per 5 hp; no healing until done.", written = true }
 +++
 
 ::: statblock

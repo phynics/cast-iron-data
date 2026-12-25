@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes (harmless, object)"
+summary = { text = "Bonus to feint and disarm; can flash to blind. Bonus is +1, rising to +5.", written = true }
 +++
 
 ::: statblock

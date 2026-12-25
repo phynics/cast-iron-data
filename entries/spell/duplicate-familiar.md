@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "no"
+summary = { text = "Create a temporary duplicate of a familiar. No second familiar bonus ability.", written = true }
 +++
 
 ::: statblock

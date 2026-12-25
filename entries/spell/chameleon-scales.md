@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Change the color of your skin, hide, or scales. Aids disguise as a matching race.", written = true }
 +++
 
 ::: statblock

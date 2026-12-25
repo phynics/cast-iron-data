@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "yes (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "A fleshed undead looks alive and is hard to detect. +10 Disguise if intelligent.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "no"
+summary = { text = "Mushrooms' spores sicken adjacent creatures. Releasing spores is a move action.", written = true }
 +++
 
 ::: statblock

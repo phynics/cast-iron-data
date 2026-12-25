@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target is shaken and can't use hero points. Dispel or remove curse ends it.", written = true }
 +++
 
 ::: statblock

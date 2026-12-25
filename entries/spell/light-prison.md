@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Reflex negates"
 spell_resistance = "yes"
+summary = { text = "Cages of light harm and blind those who leave. 1d6 damage and blinded for 1 round.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates see text"
 spell_resistance = "yes"
+summary = { text = "A venomous creature suffers its own poison. The first save uses this spell's DC.", written = true }
 +++
 
 ::: statblock

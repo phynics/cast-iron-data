@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none, see text"
 spell_resistance = "yes (harmless)"
+summary = { text = "Return the dead in a body much like the old one. The death must be within 1 year.", written = true }
 +++
 
 ::: statblock

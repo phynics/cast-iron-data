@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Immune to gazes; reflect one back at its user. Reflecting a gaze ends the spell.", written = true }
 +++
 
 ::: statblock

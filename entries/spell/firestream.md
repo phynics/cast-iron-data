@@ -31,6 +31,7 @@ effects = [
 duration = "concentration, up to 1 round/level; see text"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "20-ft. line of fire deals 2d6; re-aim each round. Needs concentration to keep going.", written = true }
 +++
 
 ::: statblock

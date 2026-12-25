@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Target must save to take standard or full actions. A failed save loses that action.", written = true }
 +++
 
 ::: statblock

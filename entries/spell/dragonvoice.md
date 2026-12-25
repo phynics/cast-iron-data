@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+6 on Charisma checks with dragons; a louder voice. Includes Charisma-based skills.", written = true }
 +++
 
 ::: statblock

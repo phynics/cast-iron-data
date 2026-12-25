@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target saves twice vs. shaken, sickened, tired. Cast as the target makes that save.", written = true }
 +++
 
 ::: statblock

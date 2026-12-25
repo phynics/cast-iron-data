@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Foe concentrates worse and resists your grabs less. Penalty is half your caster level.", written = true }
 +++
 
 ::: statblock

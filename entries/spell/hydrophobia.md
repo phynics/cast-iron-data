@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Fear of drowning; 1d6 nonlethal per round in water. Victims can't drink potions.", written = true }
 +++
 
 ::: statblock

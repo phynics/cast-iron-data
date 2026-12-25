@@ -26,6 +26,7 @@ effects = [
 duration = "1 round/level (d; see below)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You are immune to your own damaging area spells. Dismiss to ignore another's blast.", written = true }
 +++
 
 ::: statblock

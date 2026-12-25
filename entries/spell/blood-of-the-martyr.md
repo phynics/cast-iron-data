@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Target bleeds up to 4d6; drinking its blood heals. Drinkers heal twice the blood lost.", written = true }
 +++
 
 ::: statblock

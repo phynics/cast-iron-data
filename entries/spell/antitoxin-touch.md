@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "No self-poisoning from applying or milking venom.", written = true }
 +++
 
 ::: statblock

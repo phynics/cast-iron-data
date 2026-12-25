@@ -40,6 +40,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Puts a non-hostile creature to sleep for 2d6 hours. First minute, loud noise wakes it.", written = true }
 +++
 
 ::: statblock

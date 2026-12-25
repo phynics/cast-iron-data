@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Stagger an undead; daze it if already staggered. The daze lasts only 1 round.", written = true }
 +++
 
 ::: statblock

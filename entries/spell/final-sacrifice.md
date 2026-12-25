@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates, then Reflex half (see text)"
 spell_resistance = "yes"
+summary = { text = "Summoned creature explodes and harms those nearby. 1d4 damage per summon spell level.", written = true }
 +++
 
 ::: statblock

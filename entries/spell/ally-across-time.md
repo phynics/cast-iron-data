@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon brief duplicates of yourself to aid you. Each lasts until your turn ends.", written = true }
 +++
 
 ::: statblock

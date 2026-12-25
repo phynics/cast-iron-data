@@ -35,6 +35,7 @@ effects = [
 duration = "1 round (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+5 to overcome spell resistance on your next spell. Cast it before next round ends.", written = true }
 +++
 
 ::: statblock

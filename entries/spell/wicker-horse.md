@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Animate plants into a horse only you can ride. It ignores Handle Animal commands.", written = true }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target gains AC vs. larger foes, +1 per size step. Max +1/3 levels; gnomes +1/2.", written = true }
 +++
 
 ::: statblock

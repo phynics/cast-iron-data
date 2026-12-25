@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Ash cloud on a face: 1d6 fire damage and blindness. Save each round; wind disperses it.", written = true }
 +++
 
 ::: statblock

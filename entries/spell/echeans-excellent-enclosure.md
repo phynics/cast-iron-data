@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "see text"
+summary = { text = "10-ft. force sphere holds an antimagic field. No spells pass in or out.", written = true }
 +++
 
 ::: statblock

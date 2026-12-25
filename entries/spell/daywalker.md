@@ -33,6 +33,7 @@ effects = [
 duration = "24 hours (D)"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Willing undead passes for living for 24 hours. Also hides many undead traits.", written = true }
 +++
 
 ::: statblock

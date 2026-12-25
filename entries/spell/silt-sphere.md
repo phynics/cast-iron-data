@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Underwater, a moving silt illusion conceals you. Ends if you attack.", written = true }
 +++
 
 ::: statblock

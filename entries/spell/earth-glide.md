@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target swims through earth and stone at 5 ft. It cannot pass through metal.", written = true }
 +++
 
 ::: statblock

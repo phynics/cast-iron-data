@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Repair a broken object or construct so it works. Missing pieces are not replaced.", written = true }
 +++
 
 ::: statblock

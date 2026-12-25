@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Fortitude negates and Reflex half; see text"
 spell_resistance = "no"
+summary = { text = "A tiny sun lights 60 ft.; burns all within 5 ft. Some creatures are also staggered.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "2 hours/level; see text"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grants non-mythic creatures 1st tier near a focus. Outside 100 ft. of it, tier is lost.", written = true }
 +++
 
 ::: statblock

@@ -40,6 +40,7 @@ effects = [
 duration = "1 hour/level (see text)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Curse: coins the target touches turn into copper. Remove curse can restore the coins.", written = true }
 +++
 
 ::: statblock

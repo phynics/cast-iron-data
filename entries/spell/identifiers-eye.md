@@ -35,6 +35,7 @@ effects = [
 duration = "3 rounds + 1 round/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Detect magic; +5 to identify items, even untrained. It can't identify artifacts.", written = true }
 +++
 
 ::: statblock

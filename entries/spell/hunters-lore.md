@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Take 20 on Knowledge to learn a foe's weaknesses. Takes a full-round action.", written = true }
 +++
 
 ::: statblock

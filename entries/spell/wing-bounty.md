@@ -29,6 +29,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Grow goodberries on your wings; one can be poison. You and 5th+ druids can spot it.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "30-ft. line deals 1d6/level cold (max 15d6).", written = true }
 +++
 
 ::: statblock

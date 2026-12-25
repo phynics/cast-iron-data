@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target seems guilty: -4 to persuade or sway others.", written = true }
 +++
 
 ::: statblock

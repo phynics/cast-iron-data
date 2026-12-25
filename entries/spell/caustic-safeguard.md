@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Reflex half (see text)"
 spell_resistance = "no"
+summary = { text = "Warded object deals 1d6 acid/2 levels when touched. Damage dice halve after each use.", written = true }
 +++
 
 ::: statblock

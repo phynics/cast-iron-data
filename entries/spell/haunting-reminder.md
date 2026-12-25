@@ -34,6 +34,7 @@ effects = [
 duration = "12 hours + 2 hours/level or until triggered, then 1 day/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Coerced target is shaken if it later crosses you. Shaken for 1 day per level.", written = true }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "one week/level or until discharged (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Plants a hidden command triggered by a condition. Target then obeys for up to an hour.", written = true }
 +++
 
 ::: statblock

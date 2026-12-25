@@ -38,6 +38,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Conjure a ship without crew for 1 day/level. Caster level limits the ship's type.", written = true }
 +++
 
 ::: statblock

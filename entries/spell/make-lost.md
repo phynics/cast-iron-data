@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Targets forget the last hour's route and are lost. Encounter details are not lost.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Foe takes 2d6 nonlethal when it acts to harm you. Harmful spells aimed at you count.", written = true }
 +++
 
 ::: statblock

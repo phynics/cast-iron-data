@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Reflex negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Vines slow a target 5 ft. a round, to half speed. Fire or tearing them off helps.", written = true }
 +++
 
 ::: statblock

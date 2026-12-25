@@ -31,6 +31,7 @@ effects = [
 duration = "concentration, up to 1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Fire ring: 2d6 (4d6 undead); dispels evil spells. Concentration, up to 1 round/level.", written = true }
 +++
 
 ::: statblock

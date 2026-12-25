@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Fins or tail become legs on land; revert in water. Grants no ability to breathe air.", written = true }
 +++
 
 ::: statblock

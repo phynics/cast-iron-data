@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "An undead's organ leads you to its controller. Or to its creator, or where it rose.", written = true }
 +++
 
 ::: statblock

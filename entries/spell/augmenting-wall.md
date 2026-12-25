@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/2 levels (see text)"
 saving_throw = "none (object)"
 spell_resistance = "no (object)"
+summary = { text = "Energy wall adds 1d6 energy to shots that cross it. Acid, cold, electricity or fire.", written = true }
 +++
 
 ::: statblock

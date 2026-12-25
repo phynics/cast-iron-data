@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "no"
+summary = { text = "Wield a +2 vicious shadow chain that dims light. Darkens a 10-ft. radius one step.", written = true }
 +++
 
 ::: statblock

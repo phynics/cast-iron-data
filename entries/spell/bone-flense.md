@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Mantis or sawtooth hit: 1d6/level damage and bleed. Also sickened while it bleeds.", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Hide a light or one-handed weapon inside your arm. Draw or retract it as a move action.", written = true }
 +++
 
 ::: statblock

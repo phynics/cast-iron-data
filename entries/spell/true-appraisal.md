@@ -33,6 +33,7 @@ effects = [
 duration = "8 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+5 on Appraise, done as a move action; can take 10. You know when a check fails.", written = true }
 +++
 
 ::: statblock

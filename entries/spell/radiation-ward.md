@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "+4 on saves vs radiation; sense radiation levels. Warns on entering a radiated area.", written = true }
 +++
 
 ::: statblock

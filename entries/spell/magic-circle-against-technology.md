@@ -31,6 +31,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless), see text"
 spell_resistance = "no"
+summary = { text = "10-ft. aura grants protection from technology. Also wards those who enter later.", written = true }
 +++
 
 ::: statblock

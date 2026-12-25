@@ -35,6 +35,7 @@ effects = [
 duration = "8 hours (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Cross wilds as on a road, and roads as highways. Companions can benefit too.", written = true }
 +++
 
 ::: statblock

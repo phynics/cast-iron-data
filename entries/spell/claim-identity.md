@@ -39,6 +39,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Steal a face; +10 Disguise to pose as the target. The target becomes unremarkable.", written = true }
 +++
 
 ::: statblock

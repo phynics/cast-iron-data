@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your fallen summon heals 4d8 + 1/level (max +10). Cannot undo death effects.", written = true }
 +++
 
 ::: statblock

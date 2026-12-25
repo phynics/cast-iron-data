@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You get acid/cold resist 5 and ward off evil. Also grants low-light vision.", written = true }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Next bomb hits one splash target as a direct hit. Only one bomb admixture at a time.", written = true }
 +++
 
 ::: statblock

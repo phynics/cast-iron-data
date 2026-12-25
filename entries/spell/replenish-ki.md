@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Restore 2 ki to yourself, or 1 ki to another. Cannot exceed the ki pool maximum.", written = true }
 +++
 
 ::: statblock

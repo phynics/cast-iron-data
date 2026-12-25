@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless, object)"
 spell_resistance = "yes (harmless, object)"
+summary = { text = "Ammo counts as silver and sears shapechangers. Incorporeal undead also take 1d8.", written = true }
 +++
 
 ::: statblock

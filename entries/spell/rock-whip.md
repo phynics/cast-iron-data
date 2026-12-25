@@ -38,6 +38,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Stone whip: 1d8, ignores armor, can bull rush foes. Passes through natural stone.", written = true }
 +++
 
 ::: statblock

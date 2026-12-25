@@ -33,6 +33,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target suffers the weaknesses of your vampire kind. It can't be killed this way.", written = true }
 +++
 
 ::: statblock

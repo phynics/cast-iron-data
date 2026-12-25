@@ -39,6 +39,7 @@ effects = [
 duration = "1 week"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Keep food and perishables fresh for one week. Works on small bodies too.", written = true }
 +++
 
 ::: statblock

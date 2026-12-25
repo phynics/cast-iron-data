@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "A firearm's next shot misfires, maybe violently. An explosion has double radius.", written = true }
 +++
 
 ::: statblock

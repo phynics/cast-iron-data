@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "A foe and an ally can interact only with each other. The foe gets a new save each turn.", written = true }
 +++
 
 ::: statblock

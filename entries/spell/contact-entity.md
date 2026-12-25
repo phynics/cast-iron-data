@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Contact entities of 6 HD or fewer within 100 miles.", written = true }
 +++
 
 ::: statblock

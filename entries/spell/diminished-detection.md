@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Halves detection spells' area when seeking you. The diviner doesn't notice.", written = true }
 +++
 
 ::: statblock

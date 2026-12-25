@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute and permanent (see text)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Mark a struck creature to sense where it is. Strike within 1 minute of casting.", written = true }
 +++
 
 ::: statblock

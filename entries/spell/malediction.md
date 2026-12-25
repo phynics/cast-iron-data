@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute and instantaneous (see text)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Dying within 1 minute damns the target's soul. The victim is very hard to raise.", written = true }
 +++
 
 ::: statblock

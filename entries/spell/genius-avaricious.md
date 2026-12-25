@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Sacrifice to Mammon to give a coin infernal power. Offerings cost 1,500 to 6,000 gp.", written = true }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Nine escapes from harm, each an immediate action. Reroll saves, end conditions, more.", written = true }
 +++
 
 ::: statblock

@@ -26,6 +26,7 @@ effects = [
 duration = "1 minute (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "+2 to CMD against being moved or tripped. +2 Acrobatics to balance on earth or stone.", written = true }
 +++
 
 ::: statblock

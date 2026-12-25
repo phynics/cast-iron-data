@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "An item animates to bite and poison its handlers. The bite carries snake venom.", written = true }
 +++
 
 ::: statblock

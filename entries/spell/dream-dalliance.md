@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will disbelief, then Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Phantasm can trap a creature in blissful sleep. Damage equal to its HD wakes it.", written = true }
 +++
 
 ::: statblock

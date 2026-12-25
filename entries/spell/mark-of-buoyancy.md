@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Object floats and can bear 10 lbs./level. Rises to twice your level in feet.", written = true }
 +++
 
 ::: statblock

@@ -40,6 +40,7 @@ effects = [
 duration = "1d6 hours, plus 1 hour/level; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Insect scouts grant skill rerolls at one site. Rerolls fade after 1 hour/level.", written = true }
 +++
 
 ::: statblock

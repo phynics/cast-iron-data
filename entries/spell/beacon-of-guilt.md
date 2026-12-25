@@ -33,6 +33,7 @@ effects = [
 duration = "24 hours or until discharged, then instantaneous"
 saving_throw = "Will negates (object); see text"
 spell_resistance = "yes"
+summary = { text = "The next to touch the object is cursed to glow. The glow works like faerie fire.", written = true }
 +++
 
 ::: statblock

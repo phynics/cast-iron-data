@@ -34,6 +34,7 @@ effects = [
 duration = "8 hours (D)"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Turn a companion or familiar into a tame animal. It gains no new attacks or movement.", written = true }
 +++
 
 ::: statblock

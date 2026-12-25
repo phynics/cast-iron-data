@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude half"
 spell_resistance = "yes"
+summary = { text = "1d4 negative levels and 1d6/level acid (max 20d6). Fortitude save for half.", written = true }
 +++
 
 ::: statblock

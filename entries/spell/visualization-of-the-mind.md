@@ -32,6 +32,7 @@ effects = [
 duration = "24 hours or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+5 on checks for one mental score of your choice. End it early for a one-time boost.", written = true }
 +++
 
 ::: statblock

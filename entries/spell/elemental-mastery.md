@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Movement and a situational +1 to hit, by element. Element depends on your race.", written = true }
 +++
 
 ::: statblock

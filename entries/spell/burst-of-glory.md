@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (d; see text)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Allies: +1 attack and fear saves; temp hp (max 20). 1 temporary hp per caster level.", written = true }
 +++
 
 ::: statblock

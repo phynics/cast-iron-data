@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates; see text"
 spell_resistance = "no"
+summary = { text = "Cuts and stabs spray venom blood at the attacker. The blood carries black adder venom.", written = true }
 +++
 
 ::: statblock

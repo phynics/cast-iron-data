@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Split your hit point damage with the target. Ends if you move out of range.", written = true }
 +++
 
 ::: statblock

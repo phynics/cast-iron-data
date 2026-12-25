@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Adjust a creature to its current pressure at once. It does not help with later changes.", written = true }
 +++
 
 ::: statblock

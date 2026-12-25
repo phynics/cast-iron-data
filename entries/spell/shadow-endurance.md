@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level until discharged, then 1 minute/level; see text"
 saving_throw = "Will disbelief (if interacted with), varies, see text"
 spell_resistance = "see text"
+summary = { text = "If dropped, you hide away and leave a shadow double. The double is 1/4 as strong.", written = true }
 +++
 
 ::: statblock

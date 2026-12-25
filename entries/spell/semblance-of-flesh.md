@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Make a construct look like a living creature. +10 on Disguise when disguising it.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Merge into stone inside a hidden 5-ft. air pocket. Air lasts for one Medium creature.", written = true }
 +++
 
 ::: statblock

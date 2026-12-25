@@ -32,6 +32,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Cursed targets kept near take daily Con, Cha damage. No healing while they are close.", written = true }
 +++
 
 ::: statblock

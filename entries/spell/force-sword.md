@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Create a +1 force longsword, up to +3 by level 13. Spell resistance can dispel it.", written = true }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You and companion gain darkvision, +40 ft. speed. An attack by or on either ends it.", written = true }
 +++
 
 ::: statblock

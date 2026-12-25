@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will half; see text"
 spell_resistance = "yes; see text"
+summary = { text = "Drain 9d6+1/level from one to heal or harm another. The drained creature must be alive.", written = true }
 +++
 
 ::: statblock

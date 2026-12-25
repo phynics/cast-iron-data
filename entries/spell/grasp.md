@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Reroll a failed Climb at -2 to avoid falling. Each reuse adds another -2.", written = true }
 +++
 
 ::: statblock

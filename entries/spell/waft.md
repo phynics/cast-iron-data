@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Creatures become light enough to ride the wind. Non-fliers take attack penalties.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "special; see text"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
+summary = { text = "Traps a creature in a mad prison until it saves. The target returns confused.", written = true }
 +++
 
 ::: statblock

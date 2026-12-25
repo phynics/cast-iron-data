@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Immune to mold, slime and fungal toxins up to CR 6. Gives a bonus against stronger ones.", written = true }
 +++
 
 ::: statblock

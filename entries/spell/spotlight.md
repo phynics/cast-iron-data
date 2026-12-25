@@ -42,6 +42,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Reflex partial"
 spell_resistance = "yes"
+summary = { text = "A light follows the target; nearby lights go out. The target takes -20 on Stealth.", written = true }
 +++
 
 ::: statblock

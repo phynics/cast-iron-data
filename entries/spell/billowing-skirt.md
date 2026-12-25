@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your skirt slows your falls and can let you hover. Hover takes a DC 15 Fly check.", written = true }
 +++
 
 ::: statblock

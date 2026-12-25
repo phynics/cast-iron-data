@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/2 levels (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon elementals and hurl them down onto foes. One greater or up to eight Medium.", written = true }
 +++
 
 ::: statblock

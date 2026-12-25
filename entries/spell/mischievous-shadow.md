@@ -38,6 +38,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Haunted shadows disrupt attacks and spellcasting. -8 on one roll, or risk losing a spell.", written = true }
 +++
 
 ::: statblock

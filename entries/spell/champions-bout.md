@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes (see text)"
+summary = { text = "Others must save to meddle in a willing duel. Ends if someone does interfere.", written = true }
 +++
 
 ::: statblock

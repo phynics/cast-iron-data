@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Make a foe drop an item, or disarm or steal afar. Item: nonmagical, up to 1 lb./level.", written = true }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Weapon shines; +2 attack and +1d6 damage vs. undead. Beats DR as a magic, good weapon.", written = true }
 +++
 
 ::: statblock

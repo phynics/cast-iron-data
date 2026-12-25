@@ -39,6 +39,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Stargaze in any weather; +2 to avoid getting lost. No use indoors or in daylight.", written = true }
 +++
 
 ::: statblock

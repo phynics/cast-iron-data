@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Free Diplomacy check to sway unfriendly foes. +2 against those that fail a Will save.", written = true }
 +++
 
 ::: statblock

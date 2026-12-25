@@ -36,6 +36,7 @@ effects = [
 duration = "24 hours or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+5 on Str or Dex skills, or +1 hp per HD. End it early for a one-time boost.", written = true }
 +++
 
 ::: statblock

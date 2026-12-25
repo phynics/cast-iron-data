@@ -40,6 +40,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Wounded target bleeds 1 a round and is exhausted. Cure magic or a Heal check ends it.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none (object)"
 spell_resistance = "no (object)"
+summary = { text = "Calms wind and disperses fog, dust and clouds. Magical wind needs a caster check.", written = true }
 +++
 
 ::: statblock

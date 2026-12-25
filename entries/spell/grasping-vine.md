@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "A 20-ft. vine delivers touch spells or does tasks. It can't wield weapons or threaten.", written = true }
 +++
 
 ::: statblock

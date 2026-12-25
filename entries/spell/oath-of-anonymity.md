@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Hide your identity: +10 on Disguise to conceal it. Only while your face stays hidden.", written = true }
 +++
 
 ::: statblock

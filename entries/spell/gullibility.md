@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target takes -10 Sense Motive and is easy to fool. Bluff against it gains +10.", written = true }
 +++
 
 ::: statblock

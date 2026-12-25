@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target slips through tight spaces more easily. Fits spaces a quarter its width.", written = true }
 +++
 
 ::: statblock

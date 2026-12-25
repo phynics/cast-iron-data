@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "see text"
 spell_resistance = "see text"
+summary = { text = "Rune bearer takes 1d6/level sonic and is stunned. Max 20d6. Or burst other runes.", written = true }
 +++
 
 ::: statblock

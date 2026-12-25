@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Ignore damage and penalties to one ability score. Does not help against ability drain.", written = true }
 +++
 
 ::: statblock

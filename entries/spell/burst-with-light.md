@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/4 levels"
 saving_throw = "see text"
 spell_resistance = "yes"
+summary = { text = "Light bursts from target: 2d6, or 2d8 to undead. Adjacent creatures can be blinded.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous and 1 round/level; see text"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "2d4 Con damage; blood forms a fiendish elemental. You do not control the elemental.", written = true }
 +++
 
 ::: statblock

@@ -41,6 +41,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none (harmless)"
 spell_resistance = "no"
+summary = { text = "Charge a foe, then teleport back to where you were. Damage and conditions remain.", written = true }
 +++
 
 ::: statblock

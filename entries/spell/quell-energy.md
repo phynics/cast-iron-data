@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Target's magic deals 10 less of one energy type. Cuts 20 at CL 13 and 30 at CL 19.", written = true }
 +++
 
 ::: statblock

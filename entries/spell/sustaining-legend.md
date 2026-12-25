@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Allies heal 2d8+1/level on spending mythic power. It can also ease one condition.", written = true }
 +++
 
 ::: statblock

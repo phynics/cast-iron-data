@@ -41,6 +41,7 @@ effects = [
 duration = "2 hours/level; see text"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Touched aquatic creatures can also breathe air. Those touched split the duration.", written = true }
 +++
 
 ::: statblock

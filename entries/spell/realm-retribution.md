@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "no"
+summary = { text = "The target's crits, or harm to it, can banish. The spell ends after a banishment.", written = true }
 +++
 
 ::: statblock

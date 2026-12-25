@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target grows fangs; pinned foes take Con damage. Exhausted if it never drains blood.", written = true }
 +++
 
 ::: statblock

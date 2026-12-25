@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Restore charges to a battery or technological item. Overcharging can damage the item.", written = true }
 +++
 
 ::: statblock

@@ -40,6 +40,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Shrivels arms, legs or wings, weakening their use. Remove curse can end it.", written = true }
 +++
 
 ::: statblock

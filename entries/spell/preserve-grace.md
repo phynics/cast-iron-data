@@ -31,6 +31,7 @@ effects = [
 duration = "1 day"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Target foresees the moral results of its choices. Guidance favors mercy and peace.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain trapfinding, or +5 to disarm mechanical traps. Can reroll a check that springs one.", written = true }
 +++
 
 ::: statblock

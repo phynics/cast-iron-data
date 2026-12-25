@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "30-ft. cone of sound paralyzes for 1d4 rounds.", written = true }
 +++
 
 ::: statblock

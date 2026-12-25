@@ -35,6 +35,7 @@ effects = [
 duration = "24 hours or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "DR 5/magic and fire resist 10 for up to a day. Spend it: DR 10, fire 30, 3 rounds.", written = true }
 +++
 
 ::: statblock

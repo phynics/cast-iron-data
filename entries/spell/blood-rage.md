@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Damaged allies gain Str (max +10) but lose AC. Each 5 damage: +2 Str and -1 AC.", written = true }
 +++
 
 ::: statblock

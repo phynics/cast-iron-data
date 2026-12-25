@@ -39,6 +39,7 @@ effects = [
 duration = "instantaneous or 1 round (see text)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Electric arrow deals 1d6 +1/level (max +5). Or fire it upward as a loud beacon.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Sound a mighty horn at will and speak with a boom. DC to hear the target drops by 15.", written = true }
 +++
 
 ::: statblock

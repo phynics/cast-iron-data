@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "no (harmless)"
+summary = { text = "Large creature's steps knock smaller ones prone. Its land speed is halved.", written = true }
 +++
 
 ::: statblock

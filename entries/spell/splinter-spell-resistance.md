@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "no"
+summary = { text = "Weapon hits lower spell resistance by 5 for 1 round. Only once per round per creature.", written = true }
 +++
 
 ::: statblock

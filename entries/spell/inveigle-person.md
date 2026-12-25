@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Humanoid treats all living creatures as friendly. A hostile act against it ends this.", written = true }
 +++
 
 ::: statblock

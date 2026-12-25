@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+1 to +3 luck vs. effects that move or impede you. End it for a +20 ft. speed burst.", written = true }
 +++
 
 ::: statblock

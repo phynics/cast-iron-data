@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "25%+ chance to ignore crits and sneak attack damage. 50% at CL 7th and 75% at CL 13th.", written = true }
 +++
 
 ::: statblock

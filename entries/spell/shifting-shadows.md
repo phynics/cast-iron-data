@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none, see text"
 spell_resistance = "no"
+summary = { text = "Anyone in the area helps flank; AoOs may be lost. True seeing and scent ignore it.", written = true }
 +++
 
 ::: statblock

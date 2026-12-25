@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+5 insight on Int skills; may recall a useful clue. 70% plus level to recall a clue.", written = true }
 +++
 
 ::: statblock

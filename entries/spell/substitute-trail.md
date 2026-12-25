@@ -28,6 +28,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Make creatures' trails look like another creature's. A tracker may notice the trick.", written = true }
 +++
 
 ::: statblock

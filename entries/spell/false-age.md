@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Shift your age by one category, scores and all. Older or younger; looks change too.", written = true }
 +++
 
 ::: statblock

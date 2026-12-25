@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "see text"
+summary = { text = "Suppresses either arcane or divine magic around you. Your own casting needs a check.", written = true }
 +++
 
 ::: statblock

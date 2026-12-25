@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Weapon ignores 5 points of undead DR and glows. DR/epic is not affected.", written = true }
 +++
 
 ::: statblock

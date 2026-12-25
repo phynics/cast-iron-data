@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Allies get +4 vs. the next enchantment or illusion. Social checks on them get +4 DC.", written = true }
 +++
 
 ::: statblock

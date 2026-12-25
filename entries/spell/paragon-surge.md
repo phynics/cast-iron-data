@@ -40,6 +40,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Half-elf gains +2 Dex and Int and one feat. You pick the feat when casting.", written = true }
 +++
 
 ::: statblock

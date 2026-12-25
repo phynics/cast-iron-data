@@ -28,6 +28,7 @@ effects = [
 duration = "1 round (see text)"
 saving_throw = "none (harmless)"
 spell_resistance = "no (harmless)"
+summary = { text = "+1/2 level deflection bonus to AC for 1 round. Cast it in reaction to an attack.", written = true }
 +++
 
 ::: statblock

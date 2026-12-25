@@ -28,6 +28,7 @@ effects = [
 duration = "concentration, up to 1 round/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "See through 1 foot of solid stone per caster level. Even 1 inch of metal blocks sight.", written = true }
 +++
 
 ::: statblock

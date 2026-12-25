@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will half (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Cure 1d8+1/level, plus the remedy's own effect. Max +10; roll the two separately.", written = true }
 +++
 
 ::: statblock

@@ -40,6 +40,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+4 Stealth, no cover needed, at half speed or less. Ends if you attack.", written = true }
 +++
 
 ::: statblock

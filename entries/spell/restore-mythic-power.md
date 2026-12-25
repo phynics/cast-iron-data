@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Spend 3 uses of mythic power to restore 1 to another.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "10 min./level or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "DR 5/adamantine until it stops 5/level (max 50). Lasts 10 min./level until used up.", written = true }
 +++
 
 ::: statblock

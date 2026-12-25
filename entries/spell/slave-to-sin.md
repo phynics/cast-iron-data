@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (see below)"
 spell_resistance = "yes"
+summary = { text = "An evil creature's sin sickens or staggers it. A new save is made each round.", written = true }
 +++
 
 ::: statblock

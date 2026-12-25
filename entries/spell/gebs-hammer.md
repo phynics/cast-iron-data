@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Corpse hammer deals 1d6/3 levels (max 6d6). Needs three destroyed undead.", written = true }
 +++
 
 ::: statblock

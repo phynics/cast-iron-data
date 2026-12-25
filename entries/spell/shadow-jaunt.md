@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous and 1 round; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Teleport between shadows, leaving a decoy image. Concealment for 1 round after.", written = true }
 +++
 
 ::: statblock

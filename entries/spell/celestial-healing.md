@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/2 levels"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grants fast healing 1 and a good creature's aura. Needs angelic blood or holy water.", written = true }
 +++
 
 ::: statblock

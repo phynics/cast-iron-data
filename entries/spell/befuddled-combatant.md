@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Cursed foe deals minimum damage; its DCs drop by 4.", written = true }
 +++
 
 ::: statblock

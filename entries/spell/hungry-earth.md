@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Ground grapples and buries all in a 20-ft. radius. Buried creatures can suffocate.", written = true }
 +++
 
 ::: statblock

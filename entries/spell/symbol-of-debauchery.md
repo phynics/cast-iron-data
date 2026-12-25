@@ -38,6 +38,7 @@ effects = [
 duration = "see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Rune fills creatures within 60 ft. with lust. They rush to caress the nearest one.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Invisible tiny engineers build a trap for you. You need materials for the trap.", written = true }
 +++
 
 ::: statblock

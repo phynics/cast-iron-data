@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Attacks on your familiar have a 50% miss chance. Can also help your familiar flank.", written = true }
 +++
 
 ::: statblock

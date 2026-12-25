@@ -31,6 +31,7 @@ effects = [
 duration = "permanent until discharged (D)"
 saving_throw = "Reflex half"
 spell_resistance = "no (object) and yes (see text)"
+summary = { text = "Place a visible blast glyph on a door or entryway. Counts as a glyph of warding.", written = true }
 +++
 
 ::: statblock

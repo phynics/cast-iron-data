@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/3 levels"
 saving_throw = "Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Pain stuns the target, or dazes 1 round on a save. Lasts 1 round per 3 levels.", written = true }
 +++
 
 ::: statblock

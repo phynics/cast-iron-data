@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Parry a melee attack as an immediate action. You cannot riposte with it.", written = true }
 +++
 
 ::: statblock

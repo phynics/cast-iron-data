@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Damage to hit points can't kill the target. Death effects and drain still kill.", written = true }
 +++
 
 ::: statblock

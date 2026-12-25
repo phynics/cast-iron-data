@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous and see text"
 saving_throw = "Fortitude half"
 spell_resistance = "yes"
+summary = { text = "A humanoid takes 1d6/level; if slain, a mummy. The mummy is not under your control.", written = true }
 +++
 
 ::: statblock

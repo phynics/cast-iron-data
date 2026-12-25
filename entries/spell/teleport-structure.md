@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Move an empty building within your settlement. It must stay in the same district.", written = true }
 +++
 
 ::: statblock

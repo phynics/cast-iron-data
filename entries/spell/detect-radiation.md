@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "See radioactivity as a green glow within 120 ft. Thin lead or 1 ft. of stone blocks it.", written = true }
 +++
 
 ::: statblock

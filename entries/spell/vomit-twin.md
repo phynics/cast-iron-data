@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Vomit an ooze twin you can swap places with. Its hp equal your caster level.", written = true }
 +++
 
 ::: statblock

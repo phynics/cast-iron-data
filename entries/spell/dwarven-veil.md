@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target gets +2 on checks to influence dwarves. The target is still recognizable.", written = true }
 +++
 
 ::: statblock

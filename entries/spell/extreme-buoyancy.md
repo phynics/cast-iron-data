@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Creature floats; DC 20 Swim checks to submerge. Staying under also takes checks.", written = true }
 +++
 
 ::: statblock

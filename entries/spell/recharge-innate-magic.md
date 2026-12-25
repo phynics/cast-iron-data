@@ -43,6 +43,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Regain racial spell-like ability uses. One use of each 0- and 1st-level one.", written = true }
 +++
 
 ::: statblock

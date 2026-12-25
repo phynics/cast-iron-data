@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Below 1/4 hit points, heal 2d8 +1/level (max +10). Immediate action if below 0 hp.", written = true }
 +++
 
 ::: statblock

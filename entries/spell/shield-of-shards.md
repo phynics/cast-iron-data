@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Break your shield into shards that attack foes. You lose the shield bonus to AC.", written = true }
 +++
 
 ::: statblock

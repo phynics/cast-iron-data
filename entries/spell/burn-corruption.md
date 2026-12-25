@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "1d8 fire per 2 levels; more vs demonic creatures. Max 7d8, or 15d6 against demons.", written = true }
 +++
 
 ::: statblock

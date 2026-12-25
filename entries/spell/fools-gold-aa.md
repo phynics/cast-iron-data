@@ -38,6 +38,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (object, see text)"
 spell_resistance = "yes"
+summary = { text = "Marked coins can give holders -2 vs. your magic. Harmful effects last twice as long.", written = true }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level or 1 day/level (see text)"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "A rite grants sacred boons to those taking part. Needs alignment near your deity's.", written = true }
 +++
 
 ::: statblock

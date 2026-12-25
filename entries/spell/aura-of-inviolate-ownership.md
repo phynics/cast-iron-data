@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "+20 CMD vs disarm and steal; pickpocket DC +20. Protects only attended items.", written = true }
 +++
 
 ::: statblock

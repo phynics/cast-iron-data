@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Ward a sleeping mind against intrusion and control. While awake, only +4 vs. sleep.", written = true }
 +++
 
 ::: statblock

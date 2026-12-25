@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "+1 AC and saves if it does not close with foes. Also takes -2 on saves against fear.", written = true }
 +++
 
 ::: statblock

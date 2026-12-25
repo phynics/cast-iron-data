@@ -30,6 +30,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "A starving creature's next check gets no harder. Needs one starvation check already.", written = true }
 +++
 
 ::: statblock

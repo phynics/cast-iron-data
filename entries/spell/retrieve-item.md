@@ -31,6 +31,7 @@ effects = [
 duration = "permanent until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Call a marked small item to your hand, once. Fails if another creature holds it.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level or until triggered, then 1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Try to defeat a dispel and hide your spell's aura. Uses an opposed caster level check.", written = true }
 +++
 
 ::: statblock

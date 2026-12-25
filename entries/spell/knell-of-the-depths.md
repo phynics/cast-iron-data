@@ -35,6 +35,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Cursed target sinks in liquid; -10 on Swim. It sinks 15 feet per round.", written = true }
 +++
 
 ::: statblock

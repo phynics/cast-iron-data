@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Willing target is paralyzed and seems dead. Delays poison; half damage is nonlethal.", written = true }
 +++
 
 ::: statblock

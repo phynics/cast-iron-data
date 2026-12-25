@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Give your summoned creature up to two new abilities. Or swap one kind of natural attack.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Send out your ear as a flying spy you hear through. The ear is a Fine flying construct.", written = true }
 +++
 
 ::: statblock

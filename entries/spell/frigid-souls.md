@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Haunt resists and dispels protections against cold. Dispel tries come every 30 minutes.", written = true }
 +++
 
 ::: statblock

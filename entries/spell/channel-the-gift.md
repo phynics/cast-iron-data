@@ -40,6 +40,7 @@ effects = [
 duration = "1 round or see text"
 saving_throw = "Will negates (harmless) or none"
 spell_resistance = "yes (harmless) or no"
+summary = { text = "Ally's next spell (3rd or lower) costs no slot. Ally must start it before your next turn.", written = true }
 +++
 
 ::: statblock

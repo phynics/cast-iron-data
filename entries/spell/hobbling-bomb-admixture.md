@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your bombs hit up to 3 and slow them by 20 ft. A save avoids the speed loss.", written = true }
 +++
 
 ::: statblock

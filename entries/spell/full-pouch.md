@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "no"
+summary = { text = "Copy an alchemical item at slightly lower quality. Not for potions or poisons.", written = true }
 +++
 
 ::: statblock

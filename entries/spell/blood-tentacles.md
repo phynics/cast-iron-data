@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "1 blood tentacle/level hits for 2d6, grants temp hp. Can't exceed your max hit points.", written = true }
 +++
 
 ::: statblock

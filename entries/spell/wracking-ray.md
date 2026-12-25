@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude half"
 spell_resistance = "yes"
+summary = { text = "Ray deals 1d4 Str and Dex damage/3 levels (max 5d4). A save halves it; no score below 1.", written = true }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Block a creature from telepathic communication. Does not stop detect thoughts.", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/ level"
 saving_throw = "none (see below)"
 spell_resistance = "yes"
+summary = { text = "Melee hits on you store points for a later bonus. 1 per hit; max your CL, up to 20.", written = true }
 +++
 
 ::: statblock

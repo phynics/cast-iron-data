@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level (see text)"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "+4 Intimidate, -4 Diplomacy; unveil a harmful face. Each use costs 10 minutes.", written = true }
 +++
 
 ::: statblock

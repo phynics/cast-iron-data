@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level or until discharged; see text"
 saving_throw = "Reflex half, see text"
 spell_resistance = "yes"
+summary = { text = "Three 15-ft. fire cones: 4d6, 2d6, then 1d6. The spell ends after the third cone.", written = true }
 +++
 
 ::: statblock

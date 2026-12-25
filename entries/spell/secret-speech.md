@@ -38,6 +38,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no (harmless)"
+summary = { text = "Hide messages in speech for intended listeners. One message at a time.", written = true }
 +++
 
 ::: statblock

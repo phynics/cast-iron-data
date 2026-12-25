@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Turn invisible, but one creature still sees you. Attacking anyone else ends it.", written = true }
 +++
 
 ::: statblock

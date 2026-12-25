@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your summoned creatures gain +1 to +4 deflection AC. An eidolon can also benefit.", written = true }
 +++
 
 ::: statblock

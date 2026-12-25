@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none (see text)"
 spell_resistance = "yes"
+summary = { text = "Rays deal 1d6/level (max 15d6), half unholy. Those slain may be damned to Hell.", written = true }
 +++
 
 ::: statblock

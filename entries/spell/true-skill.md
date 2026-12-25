@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Insight +1/2 level on your next check of one skill. The bonus is at least +1.", written = true }
 +++
 
 ::: statblock

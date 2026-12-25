@@ -30,6 +30,7 @@ effects = [
 duration = "10 minutes; see text"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Scared allies gain +2 Str and Con, +1 Will; -2 AC. If frightened or panicked: confused.", written = true }
 +++
 
 ::: statblock

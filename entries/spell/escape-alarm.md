@@ -41,6 +41,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Warns you when a creature leaves the warded area. Attuned creatures can pass freely.", written = true }
 +++
 
 ::: statblock

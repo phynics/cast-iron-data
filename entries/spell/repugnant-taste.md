@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Biting or swallowing the target can nauseate foes. Later failed saves only sicken.", written = true }
 +++
 
 ::: statblock

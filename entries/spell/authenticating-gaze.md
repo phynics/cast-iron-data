@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Judge books and forgeries; sense magic on writing. Bonus equals caster level (max +10).", written = true }
 +++
 
 ::: statblock

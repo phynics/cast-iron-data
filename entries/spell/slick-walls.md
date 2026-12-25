@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Slick walls raise Climb DCs by 2/level (max 20). Climbers cannot take 10.", written = true }
 +++
 
 ::: statblock

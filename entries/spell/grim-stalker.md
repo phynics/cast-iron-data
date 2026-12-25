@@ -36,6 +36,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Will negates (object); see text"
 spell_resistance = "yes (object)"
+summary = { text = "An object's next victim is haunted by a hound. It brings nightmares and fear.", written = true }
 +++
 
 ::: statblock

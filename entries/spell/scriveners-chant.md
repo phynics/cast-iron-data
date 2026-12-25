@@ -33,6 +33,7 @@ effects = [
 duration = "concentration, up to 1 minute/level"
 saving_throw = "Will (harmless, object)"
 spell_resistance = "yes (object)"
+summary = { text = "A quill copies a page a minute as you concentrate. It cannot copy magical writing.", written = true }
 +++
 
 ::: statblock

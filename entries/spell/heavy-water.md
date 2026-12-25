@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none (see text)"
 spell_resistance = "no"
+summary = { text = "Water gets heavy: hard to swim; ships go half speed. Perception through it takes -10.", written = true }
 +++
 
 ::: statblock

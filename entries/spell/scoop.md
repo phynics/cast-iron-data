@@ -26,6 +26,7 @@ effects = [
 duration = "concentration"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "A tiny force vessel fetches liquid or small items. Holds up to a pint or 5 pounds.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Sense the way home; +5 on Craft; items get +2 saves. Also +10 Survival to get back there.", written = true }
 +++
 
 ::: statblock

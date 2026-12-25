@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "see text"
 spell_resistance = "yes"
+summary = { text = "All diseased within 40 ft. must save now, at -2. Success doesn't count toward a cure.", written = true }
 +++
 
 ::: statblock

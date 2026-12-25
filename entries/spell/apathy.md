@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target stops caring about a goal; -5 to pursue it. Ends if you engage the target.", written = true }
 +++
 
 ::: statblock

@@ -40,6 +40,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "1d6/level cold and negative (max 20d6); blinds. Saving halves and stops blindness.", written = true }
 +++
 
 ::: statblock

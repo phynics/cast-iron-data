@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+level to Disguise and Stealth; hazy in dim light. Bright light reveals the face.", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "24 hours or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+1 vs. mind effects, and one reroll of a failure. +2 against emotion and fear.", written = true }
 +++
 
 ::: statblock

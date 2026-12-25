@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Reflex negates"
 spell_resistance = "yes (object)"
+summary = { text = "Metal weapons, tools and armor hamper users. -1 penalty, growing with caster level.", written = true }
 +++
 
 ::: statblock

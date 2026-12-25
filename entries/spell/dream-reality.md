@@ -40,6 +40,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will disbelief"
 spell_resistance = "yes"
+summary = { text = "Target forgets details of events during the spell. Modify memory in time prevents it.", written = true }
 +++
 
 ::: statblock

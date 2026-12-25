@@ -34,6 +34,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Turns writing in a 10-ft. burst into smears. Acts as dispel on magic writing.", written = true }
 +++
 
 ::: statblock

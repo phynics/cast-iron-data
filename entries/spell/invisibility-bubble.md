@@ -43,6 +43,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Hide a creature underwater in an invisible bubble. Works on Medium or smaller only.", written = true }
 +++
 
 ::: statblock

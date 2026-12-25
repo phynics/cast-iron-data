@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Up to four moving motes shed light or darkness. They move up to 100 ft. a round.", written = true }
 +++
 
 ::: statblock

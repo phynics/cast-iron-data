@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Damages only a creature not unfriendly to you. 1d8 per 2 levels; Will partial.", written = true }
 +++
 
 ::: statblock

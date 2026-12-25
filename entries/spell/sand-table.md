@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Model the battlefield within 1 mile on a table. A snapshot; it does not update.", written = true }
 +++
 
 ::: statblock

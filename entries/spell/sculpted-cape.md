@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your cape holds its shape; unworn, it gives cover. Holds 1 lb. per caster level.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "A living memory attacks and unsettles the target. You don't control the memory.", written = true }
 +++
 
 ::: statblock

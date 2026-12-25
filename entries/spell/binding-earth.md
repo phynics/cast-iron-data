@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Earth and stone hinder and damage the target. Creatures take 1d6 per 5 ft. moved.", written = true }
 +++
 
 ::: statblock

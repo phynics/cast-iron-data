@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will disbelief"
 spell_resistance = "yes"
+summary = { text = "Summon 40% real shadow heroes of Varisian folktales. One copy of each hero at a time.", written = true }
 +++
 
 ::: statblock

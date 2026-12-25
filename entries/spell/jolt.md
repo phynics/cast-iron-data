@@ -26,6 +26,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Ranged touch spark deals 1d3 electricity damage. A rare cantrip, not gained freely.", written = true }
 +++
 
 ::: statblock

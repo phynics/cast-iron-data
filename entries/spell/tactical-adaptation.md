@@ -26,6 +26,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain one combat feat whose prerequisites you meet. Your choice is locked for the day.", written = true }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Unarmed and natural attacks deal +1d4 force damage.", written = true }
 +++
 
 ::: statblock

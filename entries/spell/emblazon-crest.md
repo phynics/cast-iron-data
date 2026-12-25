@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Tabard and shield show the target's coat of arms. A new shield shows it too.", written = true }
 +++
 
 ::: statblock

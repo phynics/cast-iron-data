@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target's weapon attacks deal only nonlethal damage. Not vs. things immune to nonlethal.", written = true }
 +++
 
 ::: statblock

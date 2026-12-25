@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "The next attack on you takes -10 and can't crit.", written = true }
 +++
 
 ::: statblock

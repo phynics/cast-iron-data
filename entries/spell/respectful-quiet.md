@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Silence targets (they still hear); +10 Stealth. Any number in a 30-ft. burst.", written = true }
 +++
 
 ::: statblock

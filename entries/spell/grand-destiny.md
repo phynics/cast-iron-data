@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level or until discharged"
 saving_throw = "none (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "+4 on two or more rolls of the target's choice. Two rolls; more at levels 12 and 15.", written = true }
 +++
 
 ::: statblock

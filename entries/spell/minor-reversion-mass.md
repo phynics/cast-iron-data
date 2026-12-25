@@ -36,6 +36,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "A target below half hp may end it to heal 1d8+level. Max +25; cast at half hp or more.", written = true }
 +++
 
 ::: statblock

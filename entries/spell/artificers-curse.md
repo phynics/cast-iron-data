@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes"
+summary = { text = "Lower a magic item's caster level by your own. At level 0 all its magic stops.", written = true }
 +++
 
 ::: statblock

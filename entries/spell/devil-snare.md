@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes, see text"
+summary = { text = "10-ft. circle traps outsiders that fail a Will save. Dismiss it to send them home.", written = true }
 +++
 
 ::: statblock

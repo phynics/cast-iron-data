@@ -35,6 +35,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Hide a message or image on a surface for later. Revealing it takes a second casting.", written = true }
 +++
 
 ::: statblock

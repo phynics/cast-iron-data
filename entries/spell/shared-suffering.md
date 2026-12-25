@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Stab yourself; a foe takes the damage plus your mod. Shield other can't split it.", written = true }
 +++
 
 ::: statblock

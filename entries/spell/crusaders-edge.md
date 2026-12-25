@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "no"
+summary = { text = "Melee weapon gains bane vs. evil outsiders. Crits on them nauseate 1d3 rounds.", written = true }
 +++
 
 ::: statblock

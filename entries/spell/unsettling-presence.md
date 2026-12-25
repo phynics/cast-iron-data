@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Victims unsettle animals and sour first meetings. Affected ones distrust others.", written = true }
 +++
 
 ::: statblock

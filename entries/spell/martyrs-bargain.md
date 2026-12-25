@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Delay spell damage to you, but it is maximized. Delayed 1 round per caster level.", written = true }
 +++
 
 ::: statblock

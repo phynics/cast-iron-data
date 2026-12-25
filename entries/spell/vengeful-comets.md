@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level or until completely discharged (see below)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Comets fire back at casters who target you. A hit: 1d6 bludgeoning, 3d6 cold.", written = true }
 +++
 
 ::: statblock

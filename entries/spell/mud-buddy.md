@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level (d) (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a Small mud minion that obeys your commands. A trip command ends the spell.", written = true }
 +++
 
 ::: statblock

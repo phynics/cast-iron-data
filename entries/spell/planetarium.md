@@ -39,6 +39,7 @@ effects = [
 duration = "concentration + 3 rounds"
 saving_throw = "Will disbelief (harmless)"
 spell_resistance = "no"
+summary = { text = "Project the current night sky in a 15-ft. sphere. Works indoors and underground.", written = true }
 +++
 
 ::: statblock

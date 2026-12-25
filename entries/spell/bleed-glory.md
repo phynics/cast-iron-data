@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Mythic target pays 1 more mythic power per use.", written = true }
 +++
 
 ::: statblock

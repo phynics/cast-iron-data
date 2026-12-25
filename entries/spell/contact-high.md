@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Touch creatures to pass on the effects of your drug. No drug damage or addiction risk.", written = true }
 +++
 
 ::: statblock

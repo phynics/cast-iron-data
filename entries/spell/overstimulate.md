@@ -41,6 +41,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target stays conscious and fighting below 0 hp. Still staggered and losing hp.", written = true }
 +++
 
 ::: statblock

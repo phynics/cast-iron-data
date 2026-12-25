@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Listeners outside hear a false conversation. Sense Motive DC 15 spots the trick.", written = true }
 +++
 
 ::: statblock

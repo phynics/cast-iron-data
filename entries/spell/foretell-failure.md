@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Learn if an action would succeed on a roll of 10. If it would succeed, you must act.", written = true }
 +++
 
 ::: statblock

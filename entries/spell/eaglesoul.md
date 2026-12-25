@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level (see below)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain +2 to spot evil and initiative; detect evil. Once, surge for holy combat power.", written = true }
 +++
 
 ::: statblock

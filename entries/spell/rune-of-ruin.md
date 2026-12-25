@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "no"
+summary = { text = "Curse breaks a magic item and weakens its powers. Artifacts are not affected.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 day/level or until fulfilled"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Harrow reading grants luck bonuses and penalties. Nine cards; each bonus works once.", written = true }
 +++
 
 ::: statblock

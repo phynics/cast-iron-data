@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
+summary = { text = "Illusory crowd hinders movement and gives cover. Disbelievers pass through freely.", written = true }
 +++
 
 ::: statblock

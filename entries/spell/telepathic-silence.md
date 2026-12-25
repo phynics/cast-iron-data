@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "60-ft. area blocks telepathy and mind reading. Casting thought spells needs a check.", written = true }
 +++
 
 ::: statblock

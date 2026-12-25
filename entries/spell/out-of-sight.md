@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level (d); see text"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
+summary = { text = "Those who stop seeing you may forget your actions. Modify memory can undo it.", written = true }
 +++
 
 ::: statblock

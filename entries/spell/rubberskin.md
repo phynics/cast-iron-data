@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Bludgeoning and falls deal you nonlethal damage. Useless if immune to nonlethal.", written = true }
 +++
 
 ::: statblock

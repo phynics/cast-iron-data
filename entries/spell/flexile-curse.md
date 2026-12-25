@@ -36,6 +36,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Worn armor and shield lose 1 AC, more each hour. They recover after being taken off.", written = true }
 +++
 
 ::: statblock

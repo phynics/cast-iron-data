@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
+summary = { text = "Send out a larger, menacing illusory double of you. It vanishes if hit or out of range.", written = true }
 +++
 
 ::: statblock

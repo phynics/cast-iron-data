@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "see text"
 spell_resistance = "yes"
+summary = { text = "Target may fail to make attacks of opportunity. Each chance calls for a Will save.", written = true }
 +++
 
 ::: statblock

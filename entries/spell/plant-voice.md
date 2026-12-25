@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Plant creature can speak languages that you know. Ordinary plants are unaffected.", written = true }
 +++
 
 ::: statblock

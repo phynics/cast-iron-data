@@ -30,6 +30,7 @@ effects = [
 duration = "8 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+5 Perception for surprise; stay alert in sleep. You may wake on noticing a threat.", written = true }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Flaming weapon; foes who claw or grab you burn. Fire subtype makes both stronger.", written = true }
 +++
 
 ::: statblock

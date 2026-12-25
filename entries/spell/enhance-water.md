@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (harmless, object)"
 spell_resistance = "yes (harmless, object)"
+summary = { text = "Turn water into ale or wine, purging its toxins. Affects 1 pint per level.", written = true }
 +++
 
 ::: statblock

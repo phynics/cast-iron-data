@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Medium or smaller creatures stop drowning briefly. They resume when the spell ends.", written = true }
 +++
 
 ::: statblock

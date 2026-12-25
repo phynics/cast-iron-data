@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Balls of force deal damage and bull rush foes. Each ball does up to 5d6 damage.", written = true }
 +++
 
 ::: statblock

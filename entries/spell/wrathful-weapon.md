@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will (harmless, object)"
 spell_resistance = "yes (object)"
+summary = { text = "Weapon gains holy, unholy, anarchic, or axiomatic. Melee weapons only.", written = true }
 +++
 
 ::: statblock

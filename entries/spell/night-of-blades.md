@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Wall of whirling blades: 1d4/level (max 10d4). The wall does not move.", written = true }
 +++
 
 ::: statblock

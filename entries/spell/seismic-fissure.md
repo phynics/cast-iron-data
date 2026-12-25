@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex negates"
 spell_resistance = "no"
+summary = { text = "Open a 40-ft.-deep fissure creatures can fall into. Creatures beside it may fall prone.", written = true }
 +++
 
 ::: statblock

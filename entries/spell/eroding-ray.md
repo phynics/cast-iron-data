@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Rays deal 2d6 to constructs or objects only. Up to 3 rays; ignores hardness and DR.", written = true }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Bend and ruin metal objects such as weapons. Can also restore warped metal.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Grant 1 hero point that lasts 1 round per level. It is spent before other points.", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Bloodlust: target attacks whom a roll picks. +2 morale on attacks and damage.", written = true }
 +++
 
 ::: statblock

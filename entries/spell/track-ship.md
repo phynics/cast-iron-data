@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "A ship's icon moves on your chart as it sails. Needs a piece of it and a chart.", written = true }
 +++
 
 ::: statblock

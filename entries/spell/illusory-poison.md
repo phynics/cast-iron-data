@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level or until discharged (see text)"
 saving_throw = "Will disbelief, then Fortitude (see text)"
 spell_resistance = "yes"
+summary = { text = "Weapon carries illusory poison: 1d3 Str damage. Damage fades after 1 hour.", written = true }
 +++
 
 ::: statblock

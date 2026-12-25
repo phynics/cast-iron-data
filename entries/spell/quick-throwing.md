@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Targets draw thrown weapons fast for full attacks.", written = true }
 +++
 
 ::: statblock

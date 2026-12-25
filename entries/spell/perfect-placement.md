@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "+1 insight to AC and Reflex; AC +3 against AoOs. One creature per level.", written = true }
 +++
 
 ::: statblock

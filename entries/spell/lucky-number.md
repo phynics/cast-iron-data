@@ -41,6 +41,7 @@ effects = [
 duration = "24 hours or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Once, reroll or +2 when a die shows a lucky number. Choose before the outcome is known.", written = true }
 +++
 
 ::: statblock

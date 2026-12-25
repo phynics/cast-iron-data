@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute"
 saving_throw = "none (see below)"
 spell_resistance = "no"
+summary = { text = "Conjure drug doses that spoil if unused in 1 minute. Choice includes opium and pesh.", written = true }
 +++
 
 ::: statblock

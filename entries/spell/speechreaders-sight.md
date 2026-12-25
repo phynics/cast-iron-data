@@ -42,6 +42,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Read lips within 100 feet in languages you know. -4 on other Perception checks.", written = true }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous or 1d4 rounds; see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Strip a foe of helpful spells, or confuse it. Confused 1d4 rounds if it had none.", written = true }
 +++
 
 ::: statblock

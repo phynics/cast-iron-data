@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "20-ft. hot sand: difficult terrain and 1d4 fire. Burns those who end a turn there.", written = true }
 +++
 
 ::: statblock

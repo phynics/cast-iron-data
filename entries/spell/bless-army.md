@@ -30,6 +30,7 @@ effects = [
 duration = "1 battle"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Army gains +1 on OM and Morale checks for a battle.", written = true }
 +++
 
 ::: statblock

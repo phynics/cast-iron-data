@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Creature is invisible while in direct sunlight. Only concealment in normal light.", written = true }
 +++
 
 ::: statblock

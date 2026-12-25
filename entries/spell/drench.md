@@ -27,6 +27,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Reflex negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Soak one target, dousing its flames and small fires. Large size or smaller only.", written = true }
 +++
 
 ::: statblock

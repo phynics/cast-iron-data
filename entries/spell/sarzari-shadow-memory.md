@@ -36,6 +36,7 @@ effects = [
 duration = "1 month"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no (harmless)"
+summary = { text = "Learn secrets that help you assassinate a target. Ends in a month or if the foe dies.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Learn a rune's age, language and purpose by touch. +5 to disable or dispel it if magical.", written = true }
 +++
 
 ::: statblock

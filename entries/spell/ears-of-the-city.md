@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Learn local rumors from a flood of past voices. Concentrating blinds and deafens.", written = true }
 +++
 
 ::: statblock

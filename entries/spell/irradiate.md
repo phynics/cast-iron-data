@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial (see below)"
 spell_resistance = "no"
+summary = { text = "10-ft. burst of radiation; stronger with level. Low up to 6th level, severe at 17th.", written = true }
 +++
 
 ::: statblock

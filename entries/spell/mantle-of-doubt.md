@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Foes who harm you may be shaken and can't flank. The effect lasts 1d4+1 rounds.", written = true }
 +++
 
 ::: statblock

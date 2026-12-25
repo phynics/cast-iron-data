@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Spores give -1 or -2 on saves vs your enchantments. Affects a 20-ft.-radius spread.", written = true }
 +++
 
 ::: statblock

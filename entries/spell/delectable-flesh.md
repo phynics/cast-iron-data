@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Creatures near the target attack to eat its flesh. They gain bite and claw attacks.", written = true }
 +++
 
 ::: statblock

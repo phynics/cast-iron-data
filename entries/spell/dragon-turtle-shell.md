@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Natural attacks hit you as if from smaller foes. 1 size per 5 levels, up to 4 sizes.", written = true }
 +++
 
 ::: statblock

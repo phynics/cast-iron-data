@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Humans near the touched object gain DR 2/magic. A monument widens it to 60 ft.", written = true }
 +++
 
 ::: statblock

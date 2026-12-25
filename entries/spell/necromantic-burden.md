@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Doubles undead's HD for purposes of control. Can free it from its controller.", written = true }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "see text"
+summary = { text = "10-ft. area where spells you chose don't work. One spell per five caster levels.", written = true }
 +++
 
 ::: statblock

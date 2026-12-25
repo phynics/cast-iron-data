@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "no"
+summary = { text = "Target weighs double and is slowed; fliers may fall. Freedom of movement negates it.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Reflex negates, see text"
 spell_resistance = "no"
+summary = { text = "A web ball traps one creature near a solid surface. Breaking free dissolves the web.", written = true }
 +++
 
 ::: statblock

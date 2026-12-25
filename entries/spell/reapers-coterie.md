@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Weapon: +1 damage per foe dropped (max 1/2 level). Counts living creatures only.", written = true }
 +++
 
 ::: statblock

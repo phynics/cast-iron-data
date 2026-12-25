@@ -33,6 +33,7 @@ effects = [
 duration = "concentration + 1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Color pillars block movement, dazzle, foil shots. Shots through them have 50% miss.", written = true }
 +++
 
 ::: statblock

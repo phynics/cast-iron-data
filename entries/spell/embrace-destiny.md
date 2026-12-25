@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Roll a d20 now and use the result for a later roll. Can't replace a roll already made.", written = true }
 +++
 
 ::: statblock

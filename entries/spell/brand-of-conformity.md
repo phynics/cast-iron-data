@@ -30,6 +30,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Brand suppresses racial and homeland languages. Never Common or Undercommon.", written = true }
 +++
 
 ::: statblock

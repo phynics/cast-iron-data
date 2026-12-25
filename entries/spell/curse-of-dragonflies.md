@@ -35,6 +35,7 @@ effects = [
 duration = "permanent (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Permanent curse: insects hamper the target's flight. -1 maneuverability step/3 levels.", written = true }
 +++
 
 ::: statblock

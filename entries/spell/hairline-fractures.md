@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Weaken stone, or give an earth creature -2 AC. Stone drops to hardness 5.", written = true }
 +++
 
 ::: statblock

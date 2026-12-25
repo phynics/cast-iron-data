@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Cut chosen melee attack penalties by 1 or more. 1 more for every 5 caster levels.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Smite an undead: Cha or Wis to hit, level to damage. Melee only; ignores its DR.", written = true }
 +++
 
 ::: statblock

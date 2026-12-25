@@ -40,6 +40,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "+4 vs. negative emotions and urges to harm allies. Active ones are suppressed.", written = true }
 +++
 
 ::: statblock

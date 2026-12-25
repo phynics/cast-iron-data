@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Allies gain +30 ft. speed and ignore rough ground. The bonus also applies to flying.", written = true }
 +++
 
 ::: statblock

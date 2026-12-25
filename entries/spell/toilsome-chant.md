@@ -29,6 +29,7 @@ effects = [
 duration = "see text"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Inspire competence lasts until the next check. Lasts up to 1 hour per caster level.", written = true }
 +++
 
 ::: statblock

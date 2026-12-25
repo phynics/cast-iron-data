@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Waking dreams slow one enemy to half speed. Does not stack with slow.", written = true }
 +++
 
 ::: statblock

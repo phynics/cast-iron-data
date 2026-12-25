@@ -38,6 +38,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "+5 Perception to spot disguises (+10 at CL 7).", written = true }
 +++
 
 ::: statblock

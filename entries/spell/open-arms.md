@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Weapon grants +5 AC and CMD against a challenger. Only after a challenge or smite.", written = true }
 +++
 
 ::: statblock

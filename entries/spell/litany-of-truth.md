@@ -28,6 +28,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Suppress illusions on a foe and deny it concealment. Other litanies can't target it.", written = true }
 +++
 
 ::: statblock

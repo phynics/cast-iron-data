@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your stench gets +2 DC and now nauseates. If it already did, radius doubles.", written = true }
 +++
 
 ::: statblock

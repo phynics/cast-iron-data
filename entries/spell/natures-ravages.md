@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Rot a corpse, aging it up to 1 day per 2 levels. This may prevent raise dead.", written = true }
 +++
 
 ::: statblock

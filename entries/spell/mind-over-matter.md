@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Move ability damage between body and mind scores. Can't drop a score to 0.", written = true }
 +++
 
 ::: statblock

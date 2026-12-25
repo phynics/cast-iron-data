@@ -35,6 +35,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Plant an idea that the target believes is its own. The target need not act on it.", written = true }
 +++
 
 ::: statblock

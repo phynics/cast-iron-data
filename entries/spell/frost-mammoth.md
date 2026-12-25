@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Conjure a rideable snow mammoth that obeys you. Gains 1d6 cold damage at CL 17th.", written = true }
 +++
 
 ::: statblock

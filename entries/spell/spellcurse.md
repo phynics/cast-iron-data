@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will half"
 spell_resistance = "yes"
+summary = { text = "1d6 damage per ongoing spell affecting the target. The spells are not dispelled.", written = true }
 +++
 
 ::: statblock

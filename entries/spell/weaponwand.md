@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Hide a wand in a weapon and wield both at once. The wand drops out when it ends.", written = true }
 +++
 
 ::: statblock

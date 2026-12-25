@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "A flash deals 1 damage and can daze the living. Metal armor gives -2 on the save.", written = true }
 +++
 
 ::: statblock

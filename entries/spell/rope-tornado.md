@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex negates"
 spell_resistance = "yes"
+summary = { text = "Line of wind knocks creatures prone or drops fliers. Fliers need a DC 25 Fly check.", written = true }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Teleport straight upward to a spot within range. You can't act again until next turn.", written = true }
 +++
 
 ::: statblock

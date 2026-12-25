@@ -40,6 +40,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will disbelief, then Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Foe thinks it is an animal or person; may become it. Daily Will save can end it.", written = true }
 +++
 
 ::: statblock

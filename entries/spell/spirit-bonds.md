@@ -33,6 +33,7 @@ effects = [
 duration = "24 hours or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Sense linked allies or objects and send one message. Learn their direction and condition.", written = true }
 +++
 
 ::: statblock

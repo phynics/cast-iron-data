@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Leave a trail only you and six chosen ones can see. It does not show your direction.", written = true }
 +++
 
 ::: statblock

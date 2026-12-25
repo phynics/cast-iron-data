@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "no"
+summary = { text = "Turn an object (1 lb./level) into a thin liquid. Magic items go inert while liquid.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Treat one target as an illusion; pass through it. Your attacks do it no damage.", written = true }
 +++
 
 ::: statblock

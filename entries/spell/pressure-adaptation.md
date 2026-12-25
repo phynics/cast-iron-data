@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Adapt to new pressure with one save, not five.", written = true }
 +++
 
 ::: statblock

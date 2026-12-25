@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Arcane and spell-like powers need concentration. DC is 10 + half the target's CL.", written = true }
 +++
 
 ::: statblock

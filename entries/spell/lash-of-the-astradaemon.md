@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Claw deals 1d6 slashing; can give negative levels. Each gives you 5 temporary hp.", written = true }
 +++
 
 ::: statblock

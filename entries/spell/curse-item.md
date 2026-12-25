@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Cursed object becomes unreliable or prone to break. Artifacts are not affected.", written = true }
 +++
 
 ::: statblock

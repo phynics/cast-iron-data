@@ -31,6 +31,7 @@ effects = [
 duration = "8 hours"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Sleep in medium or heavy armor without fatigue. Affects one creature per level.", written = true }
 +++
 
 ::: statblock

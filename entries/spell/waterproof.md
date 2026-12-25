@@ -43,6 +43,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Waterproof an object or gear for 24 hours. Magic liquids still get through.", written = true }
 +++
 
 ::: statblock

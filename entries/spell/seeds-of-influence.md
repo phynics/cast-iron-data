@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Neutral or friendly mind: -2 vs your divinations. A made save can end the spell.", written = true }
 +++
 
 ::: statblock

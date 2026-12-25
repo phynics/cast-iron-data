@@ -40,6 +40,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Halve an object's weight; armor penalty drops 1. Works on 1 cubic foot per level.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level or until discharged"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Slashing weapon can deal 1 bleed, hard to stop. Your modifier raises the DC to stop.", written = true }
 +++
 
 ::: statblock

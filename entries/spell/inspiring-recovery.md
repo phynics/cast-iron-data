@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous and 1 minute"
 saving_throw = "Will half (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Heal 1d8/2 levels (max 10d8), even the just slain. It damages undead instead.", written = true }
 +++
 
 ::: statblock

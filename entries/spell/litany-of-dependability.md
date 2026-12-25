@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Foe's next attack, save or check gets the average. Blocks other litany spells on it.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level or until discharged (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Hits on you burst blisters of harmful spores. The spores deal 1d6+1 per 2 levels.", written = true }
 +++
 
 ::: statblock

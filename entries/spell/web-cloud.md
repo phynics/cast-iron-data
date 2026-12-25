@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Reflex partial, see text"
 spell_resistance = "no"
+summary = { text = "A rolling 20-ft. cloud of webbing traps creatures. It moves away 10 feet each round.", written = true }
 +++
 
 ::: statblock

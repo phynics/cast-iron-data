@@ -38,6 +38,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Targets see light as two steps darker than it is. Dim areas defeat even darkvision.", written = true }
 +++
 
 ::: statblock

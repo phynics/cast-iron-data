@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object) or none, see text"
 spell_resistance = "yes (object)"
+summary = { text = "Telekinetic combat maneuver or unarmed strike. Strike damage uses casting mod, not Str.", written = true }
 +++
 
 ::: statblock

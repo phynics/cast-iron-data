@@ -30,6 +30,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "10-ft. sphere hinders incorporeals and possessors. Incorporeal ones inside take damage.", written = true }
 +++
 
 ::: statblock

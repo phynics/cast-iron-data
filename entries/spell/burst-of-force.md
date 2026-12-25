@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude half (see text)"
 spell_resistance = "yes"
+summary = { text = "20-ft. burst: 1d6/level force (max 15d6); may trip. Reflex save avoids being tripped.", written = true }
 +++
 
 ::: statblock

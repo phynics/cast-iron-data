@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none (object)"
 spell_resistance = "no"
+summary = { text = "Holy water deals up to +10 damage to undead. Splash damage gains half as much.", written = true }
 +++
 
 ::: statblock

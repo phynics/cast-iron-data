@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Cone of diamond shards: 1d6/level (max 10d6). Counts as adamantine and cold iron.", written = true }
 +++
 
 ::: statblock

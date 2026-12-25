@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Hair falls out: -2 Diplomacy, Intimidate, Perform. Hair starts to regrow in 1 week.", written = true }
 +++
 
 ::: statblock

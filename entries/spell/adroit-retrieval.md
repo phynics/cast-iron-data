@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Draw stored items: safe move, or risky swift. Items under 1 lb./level, max 15 lb.", written = true }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "One +10 Knowledge check per 3 levels on an event. You can reroll a failed check.", written = true }
 +++
 
 ::: statblock

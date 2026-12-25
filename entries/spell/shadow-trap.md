@@ -41,6 +41,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Pin a shadow: target is entangled and can't stray. A new save takes a full round.", written = true }
 +++
 
 ::: statblock

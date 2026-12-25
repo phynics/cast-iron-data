@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Weapon damage stops regeneration like fire or acid. At 8th level also silver, cold iron.", written = true }
 +++
 
 ::: statblock

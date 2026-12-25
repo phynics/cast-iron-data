@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous (see text)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Up to three rays of sunlight blind those they hit. Light-sensitive foes also get hurt.", written = true }
 +++
 
 ::: statblock

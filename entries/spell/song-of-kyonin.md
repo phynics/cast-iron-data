@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level or until performance ends or changes (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "While you perform, 3 creatures get fast healing 2. Ending heals 1d8+level (max +15).", written = true }
 +++
 
 ::: statblock

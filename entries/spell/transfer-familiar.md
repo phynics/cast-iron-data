@@ -29,6 +29,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Give control of your familiar to a willing creature. You lose its benefits meanwhile.", written = true }
 +++
 
 ::: statblock

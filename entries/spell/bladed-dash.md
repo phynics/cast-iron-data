@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Dash 30 ft. and make one melee attack on the way. Attack adds Int or Cha modifier.", written = true }
 +++
 
 ::: statblock

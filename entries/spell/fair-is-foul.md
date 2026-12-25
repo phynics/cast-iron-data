@@ -36,6 +36,7 @@ effects = [
 duration = "permanent (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Curse the creature touched with a random deformity. Dispel magic cannot remove it.", written = true }
 +++
 
 ::: statblock

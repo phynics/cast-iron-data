@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (harmless, object)"
 spell_resistance = "yes (harmless, object)"
+summary = { text = "Weapons ignore evil creatures' DR of 5 or lower. DR/epic is not ignored.", written = true }
 +++
 
 ::: statblock

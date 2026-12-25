@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous and 1 minute/level (see text)"
 saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "1d6/level (max 15d6) and exhaustion; Fort halves. Objects of bone take 50% more.", written = true }
 +++
 
 ::: statblock

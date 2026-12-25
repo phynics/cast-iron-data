@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Undead get +1 with unarmed or one natural attack. Adds to attack and damage rolls.", written = true }
 +++
 
 ::: statblock

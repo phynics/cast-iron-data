@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your domain/spirit spells cast nearby gain +1 CL. +4 on their concentration checks.", written = true }
 +++
 
 ::: statblock

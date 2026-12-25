@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Palm any one-handed item as if it were a coin. One item per caster level.", written = true }
 +++
 
 ::: statblock

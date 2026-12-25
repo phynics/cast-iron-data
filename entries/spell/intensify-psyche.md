@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "+2 on four social skills; -2 vs. emotion and pain. Its emotion and pain DCs rise by 1.", written = true }
 +++
 
 ::: statblock

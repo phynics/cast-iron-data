@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+4 saves vs. one monster kind's special attack. +6 with a trophy of that kind.", written = true }
 +++
 
 ::: statblock

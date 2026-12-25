@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Blue light exposes undead: -20 on Stealth checks. A failed save ends channel resist.", written = true }
 +++
 
 ::: statblock

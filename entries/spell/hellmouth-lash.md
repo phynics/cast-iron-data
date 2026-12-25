@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Tongue whip: 1d8 energy per 2 levels (max 5d8). You can't speak while it lasts.", written = true }
 +++
 
 ::: statblock

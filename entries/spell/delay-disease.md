@@ -38,6 +38,7 @@ effects = [
 duration = "1 day"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Holds off disease for 1 day; heals no damage. An existing disease needs a check.", written = true }
 +++
 
 ::: statblock

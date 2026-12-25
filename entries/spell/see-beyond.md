@@ -33,6 +33,7 @@ effects = [
 duration = "24 hours or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+5 Perception, +10 to see the invisible or ethereal. Can end it to see through solids.", written = true }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "no"
+summary = { text = "Arrows deal 1d6/level (max 20d6) in a 15-ft. radius. Arrows match the material used.", written = true }
 +++
 
 ::: statblock

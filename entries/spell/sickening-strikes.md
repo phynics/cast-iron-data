@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates, see text"
 spell_resistance = "yes"
+summary = { text = "Your melee hits sicken foes for 1 minute. Disease-immune foes are unaffected.", written = true }
 +++
 
 ::: statblock

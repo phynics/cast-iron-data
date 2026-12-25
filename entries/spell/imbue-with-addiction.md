@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Target becomes addicted to the drug used in casting. -4 save if addicted to it before.", written = true }
 +++
 
 ::: statblock

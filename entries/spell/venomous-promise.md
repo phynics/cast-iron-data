@@ -32,6 +32,7 @@ effects = [
 duration = "permanent or until triggered"
 saving_throw = "yes"
 spell_resistance = "yes"
+summary = { text = "Poisons the target if it reveals your words. Neutralize poison can remove it.", written = true }
 +++
 
 ::: statblock

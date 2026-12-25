@@ -39,6 +39,7 @@ effects = [
 duration = "concentration + 2 rounds"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Animate rubble into a swarm that deals 1d6 damage. Also distracts creatures inside.", written = true }
 +++
 
 ::: statblock

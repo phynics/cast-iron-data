@@ -26,6 +26,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Shadow spares the target bright-light penalties. Only one at a time.", written = true }
 +++
 
 ::: statblock

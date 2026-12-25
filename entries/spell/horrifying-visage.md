@@ -40,6 +40,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Creatures gain a phobia of a thing you choose. You must name a specific trigger.", written = true }
 +++
 
 ::: statblock

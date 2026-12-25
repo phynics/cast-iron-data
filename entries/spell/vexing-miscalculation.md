@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level or until discharged"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target's next critical threat is foiled. A natural 20 still hits.", written = true }
 +++
 
 ::: statblock

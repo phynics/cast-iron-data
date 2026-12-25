@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "See the layout and secret doors within 60 ft. Does not show creatures or contents.", written = true }
 +++
 
 ::: statblock

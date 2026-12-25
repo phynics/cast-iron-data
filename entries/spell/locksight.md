@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target sees if a lock within 60 ft. is open or shut. Trained users judge its quality too.", written = true }
 +++
 
 ::: statblock

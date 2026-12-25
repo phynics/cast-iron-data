@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Thrown pinecone bursts: 1d6 per 2 levels (max 5d6).", written = true }
 +++
 
 ::: statblock

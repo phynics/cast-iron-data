@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Poison's ability damage becomes a +4 bonus instead. Works once, against one poison.", written = true }
 +++
 
 ::: statblock

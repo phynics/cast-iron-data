@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Target forgets all that happens while it lasts. The target forgets you cast it.", written = true }
 +++
 
 ::: statblock

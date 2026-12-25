@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level or until discharged"
 saving_throw = "none and Will partial (see text)"
 spell_resistance = "yes (see text)"
+summary = { text = "Weapon bull rushes and can banish extraplanar foes. First hit each round bull rushes.", written = true }
 +++
 
 ::: statblock

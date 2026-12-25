@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target looks like another; attacks may hit either. 50% swap if adjacent and same size.", written = true }
 +++
 
 ::: statblock

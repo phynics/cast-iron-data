@@ -31,6 +31,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Buries an area and its creatures in a deep vault. A tunnel to the surface is optional.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Make an underwater stone shelter with fresh air. Strangers need DC 28 Str to enter.", written = true }
 +++
 
 ::: statblock

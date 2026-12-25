@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Reflex negates (see text)"
 spell_resistance = "no"
+summary = { text = "Packed earth hinders burrowing and tremorsense. Earth mastery bonuses are doubled.", written = true }
 +++
 
 ::: statblock

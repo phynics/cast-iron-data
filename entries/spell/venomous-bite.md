@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "A vial of poison envenoms the target's bite. One dose per 5 levels, at most 4.", written = true }
 +++
 
 ::: statblock

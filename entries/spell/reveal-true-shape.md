@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Reveal a magically disguised creature's true form. It does not reveal the invisible.", written = true }
 +++
 
 ::: statblock

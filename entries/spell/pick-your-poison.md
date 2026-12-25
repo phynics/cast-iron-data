@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "A new poison only intoxicates until the spell ends. The poison takes effect afterward.", written = true }
 +++
 
 ::: statblock

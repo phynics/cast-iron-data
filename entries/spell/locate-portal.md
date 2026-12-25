@@ -41,6 +41,7 @@ effects = [
 duration = "concentration, up to 1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Feel a pull toward the nearest planar portal. Range is 1 mile per level.", written = true }
 +++
 
 ::: statblock

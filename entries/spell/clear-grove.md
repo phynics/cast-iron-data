@@ -30,6 +30,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Clear thick vegetation in a 20-ft. radius. Plants move back when it ends.", written = true }
 +++
 
 ::: statblock

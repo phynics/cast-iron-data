@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Teleport as lightning, shocking those in the path. 1d8 per 2 levels, up to 5d8.", written = true }
 +++
 
 ::: statblock

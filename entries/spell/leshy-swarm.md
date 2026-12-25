@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Tiny leshy swarm attacks all but you and plants. You can direct where it moves.", written = true }
 +++
 
 ::: statblock

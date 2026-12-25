@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
+summary = { text = "Attackers hit you harder but may be demoralized. You hit demoralized foes harder too.", written = true }
 +++
 
 ::: statblock

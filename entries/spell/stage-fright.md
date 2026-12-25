@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Foes take -4 on ability and skill checks. Concentration checks too.", written = true }
 +++
 
 ::: statblock

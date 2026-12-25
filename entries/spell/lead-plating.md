@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Lead sheath blocks radiation and many divinations. Does not coat carried equipment.", written = true }
 +++
 
 ::: statblock

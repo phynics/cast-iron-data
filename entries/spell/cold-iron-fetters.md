@@ -40,6 +40,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Reflex negates"
 spell_resistance = "no"
+summary = { text = "Shackles halve speeds and hamper flight. Cold iron DR foes can't teleport.", written = true }
 +++
 
 ::: statblock

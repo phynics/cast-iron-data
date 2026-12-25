@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Resist 10 damage from good deities' holy powers. Ends after 10 points per level.", written = true }
 +++
 
 ::: statblock

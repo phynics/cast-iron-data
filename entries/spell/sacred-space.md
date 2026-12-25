@@ -30,6 +30,7 @@ effects = [
 duration = "2 hours/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+2 DC for good spells; hampers evil outsiders. Doubled by your deity's altar there.", written = true }
 +++
 
 ::: statblock

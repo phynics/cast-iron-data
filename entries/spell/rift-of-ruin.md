@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (see text)"
 saving_throw = "Reflex partial"
 spell_resistance = "no"
+summary = { text = "Open an Abyssal pit that batters those who fall in. Can close it to call demons.", written = true }
 +++
 
 ::: statblock

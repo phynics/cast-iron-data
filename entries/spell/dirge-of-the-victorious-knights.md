@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Ghost knights charge a 120-ft. line: 1d6/level. Half of the damage is cold.", written = true }
 +++
 
 ::: statblock

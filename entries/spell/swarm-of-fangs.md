@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon a swarm of flying teeth that deals 2d6. If unmoved, it can turn on you.", written = true }
 +++
 
 ::: statblock

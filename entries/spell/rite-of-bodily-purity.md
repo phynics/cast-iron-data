@@ -34,6 +34,7 @@ effects = [
 duration = "24 hours or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+2 vs. disease, drugs, and poison; one reroll. Using the reroll ends the spell.", written = true }
 +++
 
 ::: statblock

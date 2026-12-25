@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target rolls each d20 twice and takes the worse. A luck bonus suppresses it.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Talk with a nearby creature without being heard. The other must stay within 10 ft.", written = true }
 +++
 
 ::: statblock

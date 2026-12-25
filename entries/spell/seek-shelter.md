@@ -41,6 +41,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Non-hostile creatures of up to 4 HD hurry to safety. You may name the place to go.", written = true }
 +++
 
 ::: statblock

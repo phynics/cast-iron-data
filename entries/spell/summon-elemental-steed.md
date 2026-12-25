@@ -27,6 +27,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon an elemental chariot for up to nine riders. The elemental can also trample.", written = true }
 +++
 
 ::: statblock

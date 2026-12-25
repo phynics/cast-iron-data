@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target swims through the air using Swim checks. Cannot swim through very high winds.", written = true }
 +++
 
 ::: statblock

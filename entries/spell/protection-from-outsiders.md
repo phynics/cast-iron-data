@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "+4 AC and saves against one kind of outsider. Also guards against mind control.", written = true }
 +++
 
 ::: statblock

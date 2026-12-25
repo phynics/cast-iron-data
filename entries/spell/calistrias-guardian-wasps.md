@@ -33,6 +33,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summoned wasp swarm nests and attacks intruders. A password keeps friends safe.", written = true }
 +++
 
 ::: statblock

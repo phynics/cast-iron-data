@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Instantly clad willing creatures in chosen armor. They must be able to wear it.", written = true }
 +++
 
 ::: statblock

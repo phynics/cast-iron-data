@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute/level (d; see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+4 or more natural armor; end it to negate a crit. Bonus rises to +7 at 15th level.", written = true }
 +++
 
 ::: statblock

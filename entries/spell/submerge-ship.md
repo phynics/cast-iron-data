@@ -30,6 +30,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "A ship sails underwater inside a bubble of air. All aboard are safe from drowning.", written = true }
 +++
 
 ::: statblock

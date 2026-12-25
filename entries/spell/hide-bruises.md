@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none and Will disbelief (see text)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Wounds seem gone; -10 on Heal checks to judge them. A touch allows a Will save.", written = true }
 +++
 
 ::: statblock

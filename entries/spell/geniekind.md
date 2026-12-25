@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Become part genie of one type and gain its powers. +4 natural armor and +2 Con.", written = true }
 +++
 
 ::: statblock

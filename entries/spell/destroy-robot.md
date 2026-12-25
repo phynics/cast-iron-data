@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Robot takes 12d6 + 1/level; save: 3d6 + 1/level. Androids and cyborgs take half.", written = true }
 +++
 
 ::: statblock

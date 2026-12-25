@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex negates (object, see text)"
 spell_resistance = "yes (object)"
+summary = { text = "Hot metal deals 1d4/level (max 5d4) unless dropped. A save drops it without damage.", written = true }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Melee attackers take 1d6 + level fire (max +15). Reach weapons avoid the burn.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none (harmless, object)"
 spell_resistance = "no"
+summary = { text = "Fly a glove that can disable devices or steal. Skill DCs rise by 5 at a distance.", written = true }
 +++
 
 ::: statblock

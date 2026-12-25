@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex negates, see text"
 spell_resistance = "no"
+summary = { text = "Ball of mud blinds a foe until shaken or wiped off. A Reflex save each turn ends it.", written = true }
 +++
 
 ::: statblock

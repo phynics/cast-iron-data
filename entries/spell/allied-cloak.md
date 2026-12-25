@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your cloak gives +2 shield AC and aids you. Aid covers attacks, AC or skills.", written = true }
 +++
 
 ::: statblock

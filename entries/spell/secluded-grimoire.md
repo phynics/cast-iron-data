@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Stores a spellbook on the Ethereal Plane for recall. Recall it as a standard action.", written = true }
 +++
 
 ::: statblock

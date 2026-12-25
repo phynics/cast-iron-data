@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target wanders a maze and can't attack or cast. It must move each round at random.", written = true }
 +++
 
 ::: statblock

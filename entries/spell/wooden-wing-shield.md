@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level or until you move"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your wings form a shield that gives +4 AC. The spell ends if you move.", written = true }
 +++
 
 ::: statblock

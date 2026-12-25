@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Turn an item to gold; weapons and armor get worse. Armor penalty up 2, bonus down 2.", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "A hemisphere shows the true sky above, even indoors. Its light harms creatures weak to light.", written = true }
 +++
 
 ::: statblock

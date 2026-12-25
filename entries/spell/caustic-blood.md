@@ -40,6 +40,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Reflex half or negates, see text"
 spell_resistance = "no"
+summary = { text = "Piercing or slashing hits on you spray acid back. The acid keeps burning for 1 round.", written = true }
 +++
 
 ::: statblock

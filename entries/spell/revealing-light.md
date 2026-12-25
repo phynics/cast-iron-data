@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Light foils racial and camouflage Stealth bonuses. +2 saves against pattern effects.", written = true }
 +++
 
 ::: statblock

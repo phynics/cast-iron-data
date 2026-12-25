@@ -39,6 +39,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Reflex negates; see text"
 spell_resistance = "no"
+summary = { text = "Conjure manacles or fetters, even onto a creature. Larger sizes and mithral with level.", written = true }
 +++
 
 ::: statblock

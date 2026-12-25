@@ -35,6 +35,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Make a 50-ft. safe wild haven on another plane. Edible plants grow there.", written = true }
 +++
 
 ::: statblock

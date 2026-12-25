@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Study a book for +1 per round on a Knowledge check. Bonus maxes out at +10.", written = true }
 +++
 
 ::: statblock

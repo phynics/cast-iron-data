@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Force sword gives +4 shield AC, then strikes a foe. Attacking ends the shield bonus.", written = true }
 +++
 
 ::: statblock

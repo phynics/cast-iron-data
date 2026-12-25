@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Revive a destroyed construct at 1 hp to serve you. Up to 2 HD per level.", written = true }
 +++
 
 ::: statblock

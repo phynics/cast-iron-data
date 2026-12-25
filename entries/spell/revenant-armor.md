@@ -39,6 +39,7 @@ effects = [
 duration = "1 day/level or 1 hour/level; see below"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Downed wearer's armor animates and stays standing. It shambles at speed 20 ft.", written = true }
 +++
 
 ::: statblock

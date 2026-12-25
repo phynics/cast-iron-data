@@ -32,6 +32,7 @@ effects = [
 duration = "concentration, up to 1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Learn how thick a stone or wooden wall is. Up to 10 ft./level, max 200 ft.", written = true }
 +++
 
 ::: statblock

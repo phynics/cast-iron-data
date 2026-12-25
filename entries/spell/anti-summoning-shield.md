@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "50-ft. area: summoning fails 5%/level (max 75%). Eidolon summoning is not affected.", written = true }
 +++
 
 ::: statblock

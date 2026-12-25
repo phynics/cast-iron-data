@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Invisible to darkvision in dark; concealed in dim. Bright light or hostility ends it.", written = true }
 +++
 
 ::: statblock

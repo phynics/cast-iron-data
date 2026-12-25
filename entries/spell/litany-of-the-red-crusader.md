@@ -28,6 +28,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Cuts and stabs give the target 1 stacking bleed. Blocks other litany spells on it.", written = true }
 +++
 
 ::: statblock

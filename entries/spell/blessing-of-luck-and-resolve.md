@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (d), special see below"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "+2 vs. fear; reroll a failed fear save at +4 once. Fearless targets are immune to fear.", written = true }
 +++
 
 ::: statblock

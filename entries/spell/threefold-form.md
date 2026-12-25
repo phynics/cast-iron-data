@@ -31,6 +31,7 @@ effects = [
 duration = "9 rounds"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Split into three of yourself at different ages. Like bilocation, but three bodies.", written = true }
 +++
 
 ::: statblock

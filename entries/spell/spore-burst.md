@@ -31,6 +31,7 @@ effects = [
 duration = "see text"
 saving_throw = "special, see text"
 spell_resistance = "no"
+summary = { text = "A plant creature grows spore puffs that can sicken. The spores sicken for 1d6 rounds.", written = true }
 +++
 
 ::: statblock

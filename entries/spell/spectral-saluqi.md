@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Call an undead hound that can attack ethereal foes. It talks with you by telepathy.", written = true }
 +++
 
 ::: statblock

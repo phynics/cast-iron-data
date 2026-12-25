@@ -36,6 +36,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Ignore the Bleaching's drain on your ability mods. Other Bleaching harm still applies.", written = true }
 +++
 
 ::: statblock

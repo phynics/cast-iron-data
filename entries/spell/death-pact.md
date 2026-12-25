@@ -34,6 +34,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
+summary = { text = "Dominate a creature and plant a deadly mind burst. Burst deals 1d8 damage per level.", written = true }
 +++
 
 ::: statblock

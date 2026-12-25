@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Foe takes 1d6 and is sickened whenever it moves. No effect without skeleton or shell.", written = true }
 +++
 
 ::: statblock

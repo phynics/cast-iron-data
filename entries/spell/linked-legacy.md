@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Allies share what their Knowledge checks reveal. Spreading apart suspends it.", written = true }
 +++
 
 ::: statblock

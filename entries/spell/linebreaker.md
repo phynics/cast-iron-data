@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+20 ft. charging; +2 to bull rush and overrun.", written = true }
 +++
 
 ::: statblock

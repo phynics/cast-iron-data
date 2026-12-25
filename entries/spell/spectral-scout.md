@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon a ghostly Tiny animal to scout and report. It can't attack and has 1 hp.", written = true }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous, 1 hour, or 1 day (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Offerings help conjure or command a called being. Costlier ones give bigger bonuses.", written = true }
 +++
 
 ::: statblock

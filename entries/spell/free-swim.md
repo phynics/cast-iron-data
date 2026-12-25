@@ -41,6 +41,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target moves and attacks underwater without penalty. No protection from grapple or slow.", written = true }
 +++
 
 ::: statblock

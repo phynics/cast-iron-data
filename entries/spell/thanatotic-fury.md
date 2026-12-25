@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Giants only: your hits can block divine casting. Attacks also count as epic and evil.", written = true }
 +++
 
 ::: statblock

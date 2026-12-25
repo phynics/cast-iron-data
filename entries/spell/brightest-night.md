@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Grant or boost low-light vision for 1 hour/level. Dim light hides no one within 10 ft.", written = true }
 +++
 
 ::: statblock

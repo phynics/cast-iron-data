@@ -40,6 +40,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+2 on singing and Diplomacy; roll twice vs. a charm. Reroll once per minute.", written = true }
 +++
 
 ::: statblock

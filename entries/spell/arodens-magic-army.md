@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Allies' weapons get +1 per 5 caster levels (max +4). Manufactured weapons only.", written = true }
 +++
 
 ::: statblock

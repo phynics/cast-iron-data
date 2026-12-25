@@ -35,6 +35,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will half"
 spell_resistance = "yes"
+summary = { text = "Water current heals the living and harms undead. Up to 6d6, by the current's speed.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Melee weapon gains the throwing special ability. Lasts 10 minutes per level.", written = true }
 +++
 
 ::: statblock

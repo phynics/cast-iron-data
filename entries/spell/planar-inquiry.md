@@ -45,6 +45,7 @@ effects = [
 duration = "instantaneous; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Call an outsider to answer or gather information. It reports back, then goes home.", written = true }
 +++
 
 ::: statblock

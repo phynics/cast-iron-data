@@ -30,6 +30,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Creatures in an area glow with their emotions. The glow lingers 1d4 rounds outside.", written = true }
 +++
 
 ::: statblock

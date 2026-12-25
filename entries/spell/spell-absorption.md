@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Counter a spell of 3rd or lower to regain a spell. It can't exceed the countered level.", written = true }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level or until discharged (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain up to +5 on saves against mind effects. Burn the stone to suppress one.", written = true }
 +++
 
 ::: statblock

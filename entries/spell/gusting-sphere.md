@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (object) or Reflex negates, see text"
 spell_resistance = "yes"
+summary = { text = "Rolling wind ball bull rushes and bruises foes. A failed rush still deals 1d6.", written = true }
 +++
 
 ::: statblock

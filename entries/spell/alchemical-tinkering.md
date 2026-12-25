@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes"
+summary = { text = "Turn a gun or alchemical item into one no pricier. Magic items are not affected.", written = true }
 +++
 
 ::: statblock

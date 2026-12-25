@@ -45,6 +45,7 @@ effects = [
 duration = "1 round/level; see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "+2 Str, can rise at the cost of nonlethal damage. The subject is fatigued afterward.", written = true }
 +++
 
 ::: statblock

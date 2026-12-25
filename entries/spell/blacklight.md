@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates or none (object)"
 spell_resistance = "yes or no (object)"
+summary = { text = "20-ft.-radius darkness that only you can see in. Even darkvision cannot pierce it.", written = true }
 +++
 
 ::: statblock

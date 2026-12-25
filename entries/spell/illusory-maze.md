@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "yes"
+summary = { text = "Glass maze illusion forces roundabout movement. No diagonal moves for believers.", written = true }
 +++
 
 ::: statblock

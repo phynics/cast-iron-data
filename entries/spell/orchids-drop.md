@@ -27,6 +27,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Mutagen heals 2d10; +2 alchemical bonus on saves. Lasts 1 hour per level.", written = true }
 +++
 
 ::: statblock

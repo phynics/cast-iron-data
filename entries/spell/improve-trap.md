@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Raise one trap DC by 5, or its attack or save by 2. The trap's CR rises by 1.", written = true }
 +++
 
 ::: statblock

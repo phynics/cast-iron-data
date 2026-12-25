@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates; see text"
 spell_resistance = "no"
+summary = { text = "Toxic fog deals 1d2 Con damage each round. Save again each round spent inside.", written = true }
 +++
 
 ::: statblock

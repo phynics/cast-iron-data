@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Sour a creature: -2 attacks, saves, mental checks. Attitude worsens by one step.", written = true }
 +++
 
 ::: statblock

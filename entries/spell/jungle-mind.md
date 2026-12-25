@@ -30,6 +30,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "no"
+summary = { text = "Sense one kind of animal; link to one of them. Their starting attitude improves.", written = true }
 +++
 
 ::: statblock

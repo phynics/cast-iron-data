@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "+2 bonus on one Diplomacy or Intimidate check. Choose to use it before rolling.", written = true }
 +++
 
 ::: statblock

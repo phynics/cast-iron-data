@@ -38,6 +38,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Haunt gives -5 on crafting and Profession checks. Bad failures also deal 1d6 damage.", written = true }
 +++
 
 ::: statblock

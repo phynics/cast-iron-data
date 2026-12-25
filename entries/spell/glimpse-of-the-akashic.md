@@ -26,6 +26,7 @@ effects = [
 duration = "1 day or until discharged (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Add caster level to rolls briefly, then be stunned. Stunned 2 rounds, then sickened.", written = true }
 +++
 
 ::: statblock

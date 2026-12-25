@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Reflex partial, see text"
 spell_resistance = "yes"
+summary = { text = "Stagger or entangle a foe in metal armor. Heavy armor suffers the most.", written = true }
 +++
 
 ::: statblock

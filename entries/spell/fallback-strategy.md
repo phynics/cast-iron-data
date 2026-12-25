@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level or until discharged; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Reroll one attack, maneuver or skill check. Decide before you know the result.", written = true }
 +++
 
 ::: statblock

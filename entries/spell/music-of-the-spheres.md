@@ -32,6 +32,7 @@ effects = [
 duration = "concentration, up to 1 round per level"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "All in 20 ft. gain fast healing 5 and resistances. Resist 10 to energy; +3 vs. poison.", written = true }
 +++
 
 ::: statblock

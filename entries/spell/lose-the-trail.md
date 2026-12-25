@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Tracking the targets gets harder: DC +2 per level. Covers one creature per level.", written = true }
 +++
 
 ::: statblock

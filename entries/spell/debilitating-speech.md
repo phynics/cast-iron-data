@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Insults leave foes panicked, cowering or shaken. The effect depends on Hit Dice.", written = true }
 +++
 
 ::: statblock

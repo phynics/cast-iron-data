@@ -45,6 +45,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Point the way to the seat of the plane's ruling god. Doesn't work on the Material Plane.", written = true }
 +++
 
 ::: statblock

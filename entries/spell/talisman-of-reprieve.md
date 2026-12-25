@@ -31,6 +31,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Negates aligned-plane penalties; +4 to one skill. The skill uses Int, Wis or Cha.", written = true }
 +++
 
 ::: statblock

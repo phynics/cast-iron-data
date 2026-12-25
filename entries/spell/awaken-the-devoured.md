@@ -40,6 +40,7 @@ effects = [
 duration = "instantaneous and 1 round/level"
 saving_throw = "Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Daemons take 1d8/level (max 15d8) and are confused. A save halves and avoids confusion.", written = true }
 +++
 
 ::: statblock

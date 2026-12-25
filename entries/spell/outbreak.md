@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Diseased creatures cough and infect those nearby. A save means only 1 round fatigued.", written = true }
 +++
 
 ::: statblock

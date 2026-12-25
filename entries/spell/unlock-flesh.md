@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (living target) or instantaneous (undead target); see below"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Stagger the living; undead take 1d6/level (max 5d6). The living may retry the save.", written = true }
 +++
 
 ::: statblock

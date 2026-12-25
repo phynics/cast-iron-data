@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Turn fine wine into a pint of animal blood. Feeds creatures with blood drain.", written = true }
 +++
 
 ::: statblock

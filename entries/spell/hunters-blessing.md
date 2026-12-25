@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Allies get +2 vs. a foe type and in one terrain. Terrain adds no attack or damage bonus.", written = true }
 +++
 
 ::: statblock

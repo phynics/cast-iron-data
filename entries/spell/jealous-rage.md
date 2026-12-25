@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Target rages when allies get help that skips it. That rage ends once it deals lethal damage.", written = true }
 +++
 
 ::: statblock

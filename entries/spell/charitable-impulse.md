@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Humanoid stops fighting to heal and give gifts. Ends if the target is attacked.", written = true }
 +++
 
 ::: statblock

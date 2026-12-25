@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless), see text"
 spell_resistance = "no"
+summary = { text = "Turn invisible while seeming to teleport away. One more creature per 3 levels.", written = true }
 +++
 
 ::: statblock

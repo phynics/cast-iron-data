@@ -28,6 +28,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Copy a book into a blank one, wiping the original. Magic writing can't be moved.", written = true }
 +++
 
 ::: statblock

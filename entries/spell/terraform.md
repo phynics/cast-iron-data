@@ -34,6 +34,7 @@ effects = [
 duration = "1 day/level (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Change the terrain and climate in a 100-ft. radius. Costs 10 uses of mythic power.", written = true }
 +++
 
 ::: statblock

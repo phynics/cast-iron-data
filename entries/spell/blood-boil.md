@@ -30,6 +30,7 @@ effects = [
 duration = "3 rounds"
 saving_throw = "Fortitude negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Fatigue, then 1d6 Con, then 1d6/level (max 15d6). A save stops only that round.", written = true }
 +++
 
 ::: statblock

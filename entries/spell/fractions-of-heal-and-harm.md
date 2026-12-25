@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Next area damage spell heals you with 1/4 of it. Spell must be 3rd level or lower.", written = true }
 +++
 
 ::: statblock

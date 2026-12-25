@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Reflex for half, see text"
 spell_resistance = "yes"
+summary = { text = "Creatures next to you take 2d6 and can't breathe. A Reflex save halves the damage.", written = true }
 +++
 
 ::: statblock

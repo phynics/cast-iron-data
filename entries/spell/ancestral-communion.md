@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Consult ancestors: +4 to +8 on Knowledge checks. Can also retry a failed check.", written = true }
 +++
 
 ::: statblock

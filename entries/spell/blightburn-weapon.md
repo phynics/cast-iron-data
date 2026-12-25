@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Weapon deals 2d6 fire and causes radiation sickness. Also harms anyone who touches it.", written = true }
 +++
 
 ::: statblock

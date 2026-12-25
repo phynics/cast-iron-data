@@ -37,6 +37,7 @@ effects = [
 duration = "1 round (see text)"
 saving_throw = "Will disbelief, then Fortitude partial; see text"
 spell_resistance = "yes"
+summary = { text = "A recently hurt foe takes 1d6/level damage. Max 10d6; may rebound off telepaths.", written = true }
 +++
 
 ::: statblock

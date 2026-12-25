@@ -33,6 +33,7 @@ effects = [
 duration = "concentration, up to 10 minutes/level (D)"
 saving_throw = "none (see text)"
 spell_resistance = "no"
+summary = { text = "60-ft. cone detects demons and their taint. More study reveals auras and power.", written = true }
 +++
 
 ::: statblock

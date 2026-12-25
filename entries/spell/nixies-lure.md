@@ -39,6 +39,7 @@ effects = [
 duration = "concentration + 1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Song lures up to 24 HD of creatures toward you. Those within 5 ft. stay fascinated.", written = true }
 +++
 
 ::: statblock

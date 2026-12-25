@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "no"
+summary = { text = "Spit a dose of mantis god poison at one creature. Needs a ranged touch attack.", written = true }
 +++
 
 ::: statblock

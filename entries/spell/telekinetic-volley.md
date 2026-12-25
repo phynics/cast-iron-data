@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level or until discharged (D)"
 saving_throw = "none (object)"
 spell_resistance = "no (object)"
+summary = { text = "Levitate small items and launch one each round. Items up to 5 lbs., one per level.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Become a Large naga: +4 Str and +4 natural armor. Also gain naga movement and senses.", written = true }
 +++
 
 ::: statblock

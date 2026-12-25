@@ -32,6 +32,7 @@ effects = [
 duration = "permanent (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Bind two to an oath; breaking it leaves a mark. Oath-breaker has -4 with dwarves.", written = true }
 +++
 
 ::: statblock

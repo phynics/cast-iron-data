@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Your movement leaves fire: 1d6 + 1/level (max +10). Each trail burns for 1 round.", written = true }
 +++
 
 ::: statblock

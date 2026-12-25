@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Make a pocket into a small, weaker bag of holding. Holds 10 lb./level; weighs 3 lb.", written = true }
 +++
 
 ::: statblock

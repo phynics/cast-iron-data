@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "no"
+summary = { text = "A 30-ft. cone of snowballs deals 4d6 cold damage.", written = true }
 +++
 
 ::: statblock

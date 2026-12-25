@@ -40,6 +40,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Target is shaken; damage makes its fear worse. It can end up helpless with terror.", written = true }
 +++
 
 ::: statblock

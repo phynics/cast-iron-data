@@ -41,6 +41,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Make wine that gives +2 or more on Int/Wis skills. The bonus reaches +10 at 15th level.", written = true }
 +++
 
 ::: statblock

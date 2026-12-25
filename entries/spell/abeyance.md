@@ -30,6 +30,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Suppress one curse on a creature for 24 hours. Each curse only once per creature.", written = true }
 +++
 
 ::: statblock

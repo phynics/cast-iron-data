@@ -42,6 +42,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "One check trips all on the ground in a 30-ft. cone. Any size of creature can be tripped.", written = true }
 +++
 
 ::: statblock

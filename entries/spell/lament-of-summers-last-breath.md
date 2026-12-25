@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Summer air burns cold creatures, hampers cold magic. Cold spells there need a Will save.", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 day"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "+10 Perception to notice theft of one object. Only an object you possess.", written = true }
 +++
 
 ::: statblock

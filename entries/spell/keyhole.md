@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "special (see text)"
 spell_resistance = "no"
+summary = { text = "Make or widen a keyhole in a door and peer through. -10 on Perception through it.", written = true }
 +++
 
 ::: statblock

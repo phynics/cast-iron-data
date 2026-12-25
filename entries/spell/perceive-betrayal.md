@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Sense plots against your liege within 200 ft. You learn how far the plot has gone.", written = true }
 +++
 
 ::: statblock

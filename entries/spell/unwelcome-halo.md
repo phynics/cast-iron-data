@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Nongood foe glows; plain darkness can't hide it. Sheds light in a 20-ft. radius.", written = true }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Targets barely see or hear and move at half speed. They still hear your speech clearly.", written = true }
 +++
 
 ::: statblock

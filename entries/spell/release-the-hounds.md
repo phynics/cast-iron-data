@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon a dog pack that swarms and trips foes. The swarm attack deals 3d6 damage.", written = true }
 +++
 
 ::: statblock

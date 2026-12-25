@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Freedom of movement, +4 vs. fear, but you are drunk. Drunk: -2 on attacks and checks.", written = true }
 +++
 
 ::: statblock

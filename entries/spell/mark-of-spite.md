@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Wound yourself to deal twice that to a marked foe. Ignores DR, immunity and resistance.", written = true }
 +++
 
 ::: statblock

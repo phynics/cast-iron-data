@@ -35,6 +35,7 @@ effects = [
 duration = "4d4 rounds (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target becomes obsessed with a topic you choose. Onlookers can hardly tell.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will disbelief (if interacted with), see text"
 spell_resistance = "yes, see text"
+summary = { text = "Gain shadowy claws, bite, and wings to fly. Disbelievers take half damage.", written = true }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Turn a weapon invisible; +20 to conceal it. Also +5 on Bluff to feint with it.", written = true }
 +++
 
 ::: statblock

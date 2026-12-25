@@ -40,6 +40,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon 1d4+1 giant eagles as fighters or mounts. They last 10 minutes per level.", written = true }
 +++
 
 ::: statblock

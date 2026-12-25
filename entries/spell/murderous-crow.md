@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Conjure a vicious crow that steals and blinds. Its blinding lasts 1d4 days.", written = true }
 +++
 
 ::: statblock

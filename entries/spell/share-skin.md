@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level or until you return to your body"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Possess an animal; your body vanishes meanwhile. You need no receptacle.", written = true }
 +++
 
 ::: statblock

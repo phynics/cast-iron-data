@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Foes of your size or less can't move or trip you. +10 CMD when larger foes try it.", written = true }
 +++
 
 ::: statblock

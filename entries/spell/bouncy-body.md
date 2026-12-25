@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+2 vs grapples; falls count as 20 ft. shorter. Acrobatics can bounce you up.", written = true }
 +++
 
 ::: statblock

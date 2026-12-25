@@ -30,6 +30,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Brand a creature to sense where it is twice a day. Range 1 mile/level; mark deals 1d6.", written = true }
 +++
 
 ::: statblock

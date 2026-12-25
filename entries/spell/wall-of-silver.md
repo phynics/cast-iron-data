@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "see text"
 spell_resistance = "yes"
+summary = { text = "Silver wall harms and blinds evil passing through. 3d6+level damage; blocks evil spells.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "24 hours or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Learn who next calls you by a chosen name. Gives looks and location; 1-mile range.", written = true }
 +++
 
 ::: statblock

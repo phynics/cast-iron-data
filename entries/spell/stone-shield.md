@@ -40,6 +40,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Stone slab gives cover: +4 AC, +2 Reflex, 1 round. Needs adjacent earth or stone.", written = true }
 +++
 
 ::: statblock

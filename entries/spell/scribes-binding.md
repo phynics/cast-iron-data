@@ -31,6 +31,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Binds a creature into a book in suspended animation. Destroying the book kills them.", written = true }
 +++
 
 ::: statblock
