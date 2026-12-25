@@ -24,7 +24,7 @@ reflex = "+12"
 will = "+16"
 melee = "+1 vicious rhoka sword +20/+15/+10 (1d10+7/18-20 plus 2d6), bite +13 (1d6+3), claw +13 (1d4+3) or mwk silver light mace +19/+14/+9 (1d6+6), bite +13 (1d6+3), claw +13 (1d4+3)"
 special_attacks = "blessings 9/day~blood drain (1 Con)~channel negative energy (6/day, DC 23, 4d6)~fervor 13/day (4d6)~sacred weapon (+3 1d10, 12 rounds/day)~smite good~Strength damage"
-special_qualities = "blessings (evil: battle companion, unholy strike; war: battle lust,_war_mind), daemonic pact"
+special_qualities = "blessings (evil: battle companion, unholy strike; war: battle lust, war mind), daemonic pact"
 abilities = ["23", "16", "19", "14", "24", "22"]
 +++
 
@@ -101,7 +101,7 @@ Combat maneuver defense: 31
 Feats: Augment Summoning, Combat Casting, Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Siphoning Blade, Spell Focus (conjuration), Step Up, Toughness, Vital Strike, Voracious Blade, Weapon Focus (rhoka sword)
 Skills: Acrobatics -1 (-5 when jumping), Bluff +14, Fly +7, Intimidate +19, Knowledge (dungeoneering) +7, Knowledge (planes) +17, Knowledge (religion) +17, Perception +20, Sense Motive +16, Spellcraft +16
 Languages: Aklo, Elven, Infernal, Orvian, Undercommon
-Special qualities: blessings (evil: battle companion, unholy strike; war: battle lust,\_war\_mind), daemonic pact
+Special qualities: blessings (evil: battle companion, unholy strike; war: battle lust, war mind), daemonic pact
 Combat gear: potion of barkskin (CL 9th), potion of bear's endurance, potion of cat's grace, potion of haste
 Other gear: +2 glamered chainmail, +1 vicious rhoka sword, mwk silver light mace, belt of giant strength +2, cloak of resistance +3, headband of inspired wisdom +2, incense of meditation, ring of protection +2, [iron unholy symbol](ref/eq-misc/holy-symbol-iron)
 :::

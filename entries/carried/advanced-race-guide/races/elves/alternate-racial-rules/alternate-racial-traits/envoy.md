@@ -24,6 +24,6 @@ Elves often have trouble relating to neighbors of other races, especially those 
 lifespans. As a result, some are trained in minor magics that are particularly useful when dealing
 with non-elves. Elves with this racial trait and an Intelligence score of 11 or higher gain the
 following [spell-like abilities](ref/umr/spell-like-abilities) once per day:
-_[comprehend languages](ref/spell/comprehend-languages)_,_ [detect magic](ref/spell/detect-magic)_,_
-[detect poison](ref/spell/detect-poison)_, and_ [read magic](ref/spell/read-magic)_. The caster
+_[comprehend languages](ref/spell/comprehend-languages)_, _[detect magic](ref/spell/detect-magic)_,
+_[detect poison](ref/spell/detect-poison)_, and _[read magic](ref/spell/read-magic)_. The caster
 level for these effects is equal to the elf's level. This racial trait replaces elven magic.

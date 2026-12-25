@@ -93,7 +93,7 @@ than normal.
 |Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|5th|
 |Adult|_[Cup of dust](ref/spell/cup-of-dust)_|7th|
 |Mature adult|DR 10/magic|9th|
-|Old|_[Blight](ref/spell/blight)_,_ _channel radiation|11th|
+|Old|_[Blight](ref/spell/blight)_, channel radiation|11th|
 |Very old|DR 15/magic|13th|
 |Ancient|_Animate plants, major creation_|15th|
 |Wyrm|DR 20/magic|17th|

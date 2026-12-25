@@ -470,7 +470,7 @@ desire.
 
 **Construct Caller**
 
-**Class:** unchained\_summoner
+**Class:** unchained summoner
 
 **Modifies or Replaces:** Subtype; Summon Monster
 
@@ -479,7 +479,7 @@ energies as a tinkerer works parts
 
 **Devil Binder**
 
-**Class:** unchained\_summoner
+**Class:** unchained summoner
 
 **Modifies or Replaces:** Alignment; Summon Monster I; Bond Senses; Shield Ally; Maker's Call;
 Transposition; Greater Shield Ally; Merge Forms; Twin Eidolon; Devotion
@@ -489,7 +489,7 @@ abilities for herself and evolving her eidolon's magical powers.
 
 **Devil Impostor**
 
-**Class:** unchained\_summoner
+**Class:** unchained summoner
 
 **Modifies or Replaces:** Class Skills; Bond Senses; Eidolon; Summon Monster; Shield Ally; Greater
 Shield Ally; Transposition
@@ -500,7 +500,7 @@ Rather than risk binding true devils, they reshape their eidolons into deceptive
 
 **Fey Caller**
 
-**Class:** unchained\_summoner
+**Class:** unchained summoner
 
 **Modifies or Replaces:** Class Skills; Summon Monster; Eidolon Subtype
 
@@ -509,7 +509,7 @@ and call forth the fey who dwell there.
 
 **God Caller**
 
-**Class:** unchained\_summoner
+**Class:** unchained summoner
 
 **Modifies or Replaces:** Class Skills; Life Link; Transposition; Aspect; Greater Aspect; Twin
 Eidolon
@@ -520,7 +520,7 @@ sometimes stir up reformations in faiths with ideals similar to their personal c
 
 **Leshy Caller**
 
-**Class:** unchained\_summoner
+**Class:** unchained summoner
 
 **Modifies or Replaces:** Eidolon; Summon Monster
 
@@ -538,7 +538,7 @@ the Maelstrom to fulfill whatever goals strike his fancy.
 
 **Soulbound Summoner**
 
-**Class:** unchained\_summoner
+**Class:** unchained summoner
 
 **Modifies or Replaces:** Eidolon; Life Link; Summon Monster
 
@@ -548,7 +548,7 @@ incredible circumstances.
 
 **Storm Caller**
 
-**Class:** unchained\_summoner
+**Class:** unchained summoner
 
 **Modifies or Replaces:** Eidolon; Summon Monster; Shield Ally; Greater Shield Ally; Maker's Call;
 Transposition
@@ -558,7 +558,7 @@ specialized as storm callers, who channel the elemental energies of the Plane of
 
 **Twinned Summoner**
 
-**Class:** unchained\_summoner
+**Class:** unchained summoner
 
 **Modifies or Replaces:** Shield Ally; Greater Shield Ally; Maker's Call; Transposition; Merge Forms
 
@@ -582,5 +582,5 @@ appear identical save for any obvious differences, such as evolutions or equipme
 
 ### Favored Class Bonuses
 
-_The favored class options for unchained\_summoner are listed on the
+_The favored class options for the unchained summoner are listed on the
 [separate class options page](ref/carried/advanced-race-guide/rules/core-races/alternate-racial-rules#favored-class-options)._

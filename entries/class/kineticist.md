@@ -585,5 +585,5 @@ into the ambient elemental nature of the land surrounding them.
 
 ### Favored Class Bonuses
 
-_The favored class options for alchemist are listed on the
+_The favored class options for kineticist are listed on the
 [separate class options page](ref/carried/advanced-race-guide/rules/core-races/alternate-racial-rules#favored-class-options)._

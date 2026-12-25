@@ -38,7 +38,7 @@ quantities); used for lawful, evil, devil-summoning, and fire-resistance items.
 
 **Dire Animal Brain:** Used in animal-influencing and physical enhancement items.
 
-**\[Doppelganger**(monster/doppelganger) Ichor:\] Used for disguise and polymorph items.
+**[Doppelganger](ref/monster/doppelganger) Ichor:** Used for disguise and polymorph items.
 
 **Dragon Bone:** Flawless, smooth bones are suitable for rods, staves, wands, and dragon-controlling
 items. Dragon bones can also be used for items with abilities or energy types appropriate to the
@@ -52,7 +52,7 @@ the source's element or associated energy type.
 **Ethereal Essence:** Dusted from creatures located deep within the Ethereal Plane; used for
 plane-traveling and dream items.
 
-**\[Giant Squid**(monster/giant\_squid) Ink:\] Used in scrolls and water items.
+**[Giant Squid](ref/monster/squid-giant-squid) Ink:** Used in scrolls and water items.
 
 **Hand of a Murderer:** Must be taken shortly after the murderer's demise; used for death, evil, and
 undead-creating items, as well as items that specifically involve a preserved hand (such as a
@@ -70,7 +70,7 @@ spellcasters of that religion (such as a
 **Mithral Crystal:** A rare crystallized form of mithral ore; used for defensive, light, and
 lycanthrope-repelling items.
 
-**\[Naga**(family/naga) Brain:\] Used in metamagic and poison items.
+**Naga Brain:** Used in metamagic and poison items.
 
 **Rare Herbs:** A broad category with individual uses depending on the nature of the particular
 herb. Nox mushrooms are used for shadow items, bloodvine for bleeding and healing items, wolfsbane
@@ -79,9 +79,9 @@ for lycanthrope-repelling items, and so on.
 **Stardust:** Collected from long-dead stars, meteorites, and strange beasts native to the dark
 void; used for cold, darkness, light, and shadow items.
 
-**\[Troll**(family/troll) Blood:\] Used in healing and regenerative items.
+**[Troll](ref/monster/troll) Blood:** Used in healing and regenerative items.
 
-**\[Unicorn**(monster/unicorn) Horn:\] Used intact for healing and poison-resisting wands and
+**[Unicorn](ref/monster/unicorn) Horn:** Used intact for healing and poison-resisting wands and
 staves, or powdered for evil-repelling, healing, and teleportation items.
 
 **Vampire Dust/Ichor:** Dust is taken from a destroyed [vampire](ref/template/vampire), ichor from
@@ -90,4 +90,4 @@ an active one; used for blood, life-draining, mind-controlling, and necromantic 
 **Virgin's Blood:** Typically acquired in quantities of a pint or more; used in blood,
 fiend-summoning, and purity items.
 
-**\[Wyvern**(monster/wyvern) Poison:\] Used in corruption and poison items.
+**[Wyvern](ref/monster/wyvern) Poison:** Used in corruption and poison items.

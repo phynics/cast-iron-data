@@ -57,14 +57,9 @@ stay free to use and access.
 
 ## Section 15 notice pending
 
-These publications have no Section 15 notice in any source the project reviewed. Their records are
-kept as assumed Open Game Content under the Open Game License, and `notice_pending` in
-`legal.toml` records them:
-
-- Faiths of Purity
-- Hodgepodge from the Grand Lodge!
-- Kingmaker Player's Guide
-- Serpent's Skull Player's Guide
+`notice_pending` in `legal.toml` names the publications that have no Section 15 notice in any source
+the project reviewed. Their records are kept as assumed Open Game Content under the Open Game
+License. No other file repeats the list.
 
 ## Where the content came from
 

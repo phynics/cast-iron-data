@@ -338,5 +338,5 @@ assassin, and a dozen more things besides. The rogue gains a +4 bonus on all of 
 
 ### Favored Class Bonuses
 
-_The favored class options for unchained\_rogue are listed on the
+_The favored class options for the unchained rogue are listed on the
 [separate class options page](ref/carried/advanced-race-guide/rules/core-races/alternate-racial-rules#favored-class-options)._

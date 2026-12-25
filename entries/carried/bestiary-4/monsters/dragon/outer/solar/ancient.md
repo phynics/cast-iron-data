@@ -51,14 +51,14 @@ Space: 20 ft.
 Reach: 15 ft. (20 ft. with bite)
 Special Attacks: breath weapon (120-ft. line, 20d10 fire, DC 29), channel life (10/day), channel radiation (DC 29), crush, primal fire, tail sweep
 Spell-like abilities: (CL 25th; concentration +32)\
-At will—_[animate plants](ref/spell/animate-plants)_, _[blight](ref/spell/blight)_, _[cup of dust](ref/spell/cup-of-dust)_,_ [detect magic](ref/spell/detect-magic)_, _[major creation](ref/spell/major-creation),_ _[searing light](ref/spell/searing-light)_
+At will—_[animate plants](ref/spell/animate-plants)_, _[blight](ref/spell/blight)_, _[cup of dust](ref/spell/cup-of-dust)_, _[detect magic](ref/spell/detect-magic)_, _[major creation](ref/spell/major-creation),_ _[searing light](ref/spell/searing-light)_
 Sorcerer spells known: (CL 15th; concentration +22)\
 7th (5/day)—_[control weather](ref/spell/control-weather)_, _[plane shift](ref/spell/plane-shift)_ (DC 24)\
 6th (7/day)—_[chain lightning](ref/spell/chain-lightning)_ (DC 23), _[greater dispel magic](ref/spell/dispel-magic-greater)_, _[mislead](ref/spell/mislead)_\
-5th (7/day)—_[break enchantment](ref/spell/break-enchantment)_,_ [dismissal](ref/spell/dismissal)_ (DC 22), _[dominate person](ref/spell/dominate-person)_ (DC 23), _[wall of force](ref/spell/wall-of-force)_\
+5th (7/day)—_[break enchantment](ref/spell/break-enchantment)_, _[dismissal](ref/spell/dismissal)_ (DC 22), _[dominate person](ref/spell/dominate-person)_ (DC 23), _[wall of force](ref/spell/wall-of-force)_\
 4th (7/day)—_[charm monster](ref/spell/charm-monster)_ (DC 22), _[dimension door](ref/spell/dimension-door)_, _fear _(DC 21), _[greater invisibility](ref/spell/invisibility-greater)_\
 3rd (8/day)—_[dispel magic](ref/spell/dispel-magic)_, _[lightning bolt](ref/spell/lightning-bolt)_ (DC 20), _[protection from energy](ref/spell/protection-from-energy)_, _[tongues](ref/spell/tongues)_\
-2nd (8/day)—_[continual flame](ref/spell/continual-flame)_, _invisibility_, _[resist energy](ref/spell/resist-energy)_,_ [scorching ray](ref/spell/scorching-ray)_, _[see invisibility](ref/spell/see-invisibility)_\
+2nd (8/day)—_[continual flame](ref/spell/continual-flame)_, _invisibility_, _[resist energy](ref/spell/resist-energy)_, _[scorching ray](ref/spell/scorching-ray)_, _[see invisibility](ref/spell/see-invisibility)_\
 1st (8/day)—_[charm person](ref/spell/charm-person)_ (DC 19), _[color spray](ref/spell/color-spray)_ (DC 18), _[mage armor](ref/spell/mage-armor)_, _[magic missile](ref/spell/magic-missile)_, _[shield](ref/spell/shield)_\
 0 (at will)—_[detect poison](ref/spell/detect-poison)_, _[mage hand](ref/spell/mage-hand)_, _[read magic](ref/spell/read-magic)_, 6 more
 Ability Scores: Str 36, Dex 11, Con 24, Int 23, Wis 20, Cha 25

@@ -31,7 +31,7 @@ crystalline orb magically bonded to the eyes, which serves as her focus for the
 _[scrying](ref/spell/scrying)_ or _[greater scrying](ref/spell/scrying-greater)_ spell. The cost of
 creating that focus is included in the cost of modifying the construct.
 
-Unlike normal _[scrying](ref/spell/scrying)_ or_ [greater scrying](ref/spell/scrying-greater)_,
+Unlike normal _[scrying](ref/spell/scrying)_ or _[greater scrying](ref/spell/scrying-greater)_,
 there is no chance of failure for viewing creatures though the sensor; the creator simply sees what
 the construct sees for the duration of the spell. Spells cast through the sensor still have the
 normal chance of operating through the construct's eyes.

@@ -21,8 +21,8 @@ alternate = true
 +++
 
 Gnomes add +1 to the DC of any saving throws against necromancy spells that they cast. Gnomes with
-Wisdom scores of 11 or higher also gain the following spell-like abilities: 1/day—_bleed_,_
-[chill touch](ref/spell/chill-touch)_,_ [detect poison](ref/spell/detect-poison)_, and_
-[touch of fatigue](ref/spell/touch-of-fatigue)_. The caster level for these effects is equal to the
+Wisdom scores of 11 or higher also gain the following spell-like abilities: 1/day—_bleed_,
+_[chill touch](ref/spell/chill-touch)_, _[detect poison](ref/spell/detect-poison)_, and
+_[touch of fatigue](ref/spell/touch-of-fatigue)_. The caster level for these effects is equal to the
 gnome's level. The DC for these spells is equal to 10 + the spell's level + the gnome's Wisdom
 modifier. This racial trait replaces gnome magic.
