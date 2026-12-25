@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "martial-arts-handbook"
-page = "24"
+page = "25"
 
 [fields]
 kind = "feat"
