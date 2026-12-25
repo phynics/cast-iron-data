@@ -19,7 +19,7 @@ page = "72"
 kind = "racial_trait"
 alternate = true
 alternate_for = [
-  { race = "ref/race/human", replaces = ["bonus-feat"] },
+  { race = "ref/race/human", replaces = ["bonus-feat"], changes = ["languages"], note = "The human starts with the languages of the chosen race and gains its weapon familiarity." },
 ]
 +++
 

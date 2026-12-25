@@ -16,7 +16,7 @@ page = "217"
 kind = "racial_trait"
 alternate = true
 alternate_for = [
-  { race = "ref/race/tiefling", replaces = ["spell-like-ability"] },
+  { race = "ref/race/tiefling", replaces = ["spell-like-ability"], note = "Also gives the incorruptible racial trait of aasimars while the character is good." },
 ]
 +++
 

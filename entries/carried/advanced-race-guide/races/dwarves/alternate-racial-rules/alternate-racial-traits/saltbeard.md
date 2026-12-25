@@ -19,7 +19,7 @@ page = "12"
 kind = "racial_trait"
 alternate = true
 alternate_for = [
-  { race = "ref/race/dwarf", replaces = ["defensive-training", "hatred", "stonecunning"] },
+  { race = "ref/race/dwarf", replaces = ["defensive-training", "hatred", "stonecunning"], changes = ["greed"] },
 ]
 +++
 
