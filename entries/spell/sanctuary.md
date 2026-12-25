@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Opponents can't attack you, and you can't attack.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

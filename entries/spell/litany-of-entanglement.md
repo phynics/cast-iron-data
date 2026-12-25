@@ -30,6 +30,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Entangles a creature for 1 round.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Subject cannot be tracked by scent.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1d3 days"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Target takes bleed from attacks.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

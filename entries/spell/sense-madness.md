@@ -33,6 +33,7 @@ effects = [
 duration = "concentration, up to 1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Determine mental disturbances in nearby creatures.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

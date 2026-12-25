@@ -30,6 +30,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Make a trap extremely difficult to find.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

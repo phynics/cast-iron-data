@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes (see text)"
+summary = { text = "Winds block vision and deal 3d6 damage per round.", publication = "ultimate-magic", page = "202" }
 +++
 
 ::: statblock

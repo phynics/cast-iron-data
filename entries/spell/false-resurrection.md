@@ -34,6 +34,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Appear to resurrect someone but instead allow a shadow demon to possess the corpse.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

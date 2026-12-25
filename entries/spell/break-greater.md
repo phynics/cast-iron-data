@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes (object)"
+summary = { text = "Break all nearby objects.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

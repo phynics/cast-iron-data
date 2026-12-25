@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gives a +4 bonus on Stealth checks and concealment.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

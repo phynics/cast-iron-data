@@ -36,6 +36,7 @@ effects = [
 duration = "no more than 1 hour/level or until discharged (destination is reached)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Sends a short message 1 mile/level.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

@@ -41,6 +41,7 @@ effects = [
 duration = "concentration + 1 round/level (D)"
 saving_throw = "Will negates (harmless) and Will disbelief (if interacted with); see text"
 spell_resistance = "no"
+summary = { text = "Make a target sound as if elsewhere.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

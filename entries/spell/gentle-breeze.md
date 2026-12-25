@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Light wind protects one target from clouds, gases, heat, and vapors.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

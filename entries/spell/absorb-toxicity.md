@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level or until discharged"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "You become immune to diseases and toxins, absorb one, and then spread it to others.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

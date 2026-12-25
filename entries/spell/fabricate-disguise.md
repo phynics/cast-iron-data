@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a disguise in an instant.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

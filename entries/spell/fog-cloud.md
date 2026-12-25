@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Fog obscures vision.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

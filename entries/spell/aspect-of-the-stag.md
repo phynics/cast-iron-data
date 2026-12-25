@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+2 AC against attacks of opportunity and increases speed.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

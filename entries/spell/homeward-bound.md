@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Return a creature to its home plane.", publication = "planar-adventures", page = "34" }
 +++
 
 ::: statblock

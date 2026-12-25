@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Invisible floating eye moves 30 ft./round.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates and Reflex negates, see text"
 spell_resistance = "no"
+summary = { text = "Fire bursts upward, dealing 2d6 fire damage.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

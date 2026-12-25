@@ -29,6 +29,7 @@ effects = [
 duration = "concentration"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Confuses enemies who come within a magical emanation centered on you.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

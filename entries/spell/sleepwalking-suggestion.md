@@ -34,6 +34,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "Will negates or none, see text"
 spell_resistance = "yes"
+summary = { text = "Cause a creature to perform a suggested action while asleep.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

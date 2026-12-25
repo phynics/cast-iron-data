@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Gives you a dragon's breath weapon.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

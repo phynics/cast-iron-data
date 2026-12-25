@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Subject gains +4 to Int for 1 min./level.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

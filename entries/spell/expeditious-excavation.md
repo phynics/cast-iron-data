@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Moves 5-ft. cubes of earth.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

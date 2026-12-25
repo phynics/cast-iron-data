@@ -34,6 +34,7 @@ effects = [
 duration = "permanent (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Makes item seem trapped.", publication = "core-rulebook", page = "234" }
 +++
 
 ::: statblock

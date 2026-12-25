@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Learn about local planar terrain.", publication = "planar-adventures", page = "34" }
 +++
 
 ::: statblock

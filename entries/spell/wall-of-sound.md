@@ -35,6 +35,7 @@ effects = [
 duration = "concentration + 1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Sonic wall deflects and damages creatures.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

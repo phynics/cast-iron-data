@@ -31,6 +31,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none or Will negates (object)"
 spell_resistance = "no or yes (object)"
+summary = { text = "Subject is invisible to sight and scrying; renders creature comatose.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

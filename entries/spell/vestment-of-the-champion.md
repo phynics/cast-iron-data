@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Armor or shield gains a +1 enhancement per four levels.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

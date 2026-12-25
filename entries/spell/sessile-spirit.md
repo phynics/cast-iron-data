@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Cause a spirit inhabiting a creature or an object to go dormant.", publication = "occult-adventures", page = "146" }
 +++
 
 ::: statblock

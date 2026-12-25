@@ -33,6 +33,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Marked target is shunned by your religion.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

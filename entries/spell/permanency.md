@@ -29,6 +29,7 @@ effects = [
 duration = "permanent; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Makes certain spells permanent.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

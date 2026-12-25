@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You take the form of a Diminutive or Huge animal, or Small or Medium magical beast.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

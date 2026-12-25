@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous or 1d6 rounds; see text"
 saving_throw = "Will partial, see text"
 spell_resistance = "yes"
+summary = { text = "The power of conviction assaults neutral foes.", publication = "planar-adventures", page = "34" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level or until broken (see text)"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Target loses its next action.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

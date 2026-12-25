@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex negates"
 spell_resistance = "no"
+summary = { text = "Performance deals 2d6 piercing damage.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

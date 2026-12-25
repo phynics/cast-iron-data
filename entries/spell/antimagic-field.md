@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "see text"
+summary = { text = "Negates magic within 10 ft.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

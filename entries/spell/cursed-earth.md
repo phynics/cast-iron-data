@@ -32,6 +32,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none (see text)"
 spell_resistance = "no"
+summary = { text = "Plants die, living creatures catch diseases, or dead creatures rise as zombies.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

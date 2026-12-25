@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level or until discharged"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Doubles a morale bonus.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Limited astral travel.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

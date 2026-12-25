@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level or until discharged (see text)"
 saving_throw = "Reflex partial"
 spell_resistance = "no"
+summary = { text = "Spit a tanglefoot bag at a creature.", publication = "advanced-class-guide", page = "162" }
 +++
 
 ::: statblock

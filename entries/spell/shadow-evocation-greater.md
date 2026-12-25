@@ -33,6 +33,7 @@ effects = [
 duration = "see text"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "yes"
+summary = { text = "As shadow evocation, but up to 7th level and 60% real.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

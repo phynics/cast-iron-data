@@ -29,6 +29,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Sways the actions of plant creatures.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

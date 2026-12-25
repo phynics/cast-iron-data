@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates; see text"
 spell_resistance = "no"
+summary = { text = "Hold an extended conversation with a soul.", publication = "planar-adventures", page = "34" }
 +++
 
 ::: statblock

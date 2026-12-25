@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Reflex negates"
 spell_resistance = "yes"
+summary = { text = "Flying lightning spheres deal 3d6 electricity damage each.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

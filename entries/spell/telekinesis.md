@@ -32,6 +32,7 @@ effects = [
 duration = "concentration (up to 1 round/level) or instantaneous; see text"
 saving_throw = "Will negates (object) or none; see text"
 spell_resistance = "yes (object); see text"
+summary = { text = "Moves object, attacks creature, or hurls object or creature.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

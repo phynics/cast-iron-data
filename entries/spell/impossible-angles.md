@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Distort geometry in an area.", publication = "horror-adventures", page = "102" }
 +++
 
 ::: statblock

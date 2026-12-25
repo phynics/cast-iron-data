@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Siege engine gains +1 on targeting and damage rolls.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level or until discharged (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Force bands protect against crushing.", publication = "ultimate-magic", page = "201" }
 +++
 
 ::: statblock

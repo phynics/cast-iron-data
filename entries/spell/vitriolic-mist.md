@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As fire shield, except acid damage.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

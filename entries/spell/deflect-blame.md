@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Blame someone else for your action.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

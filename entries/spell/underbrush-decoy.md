@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Create a rustling distraction to hide.", publication = "ultimate-intrigue", page = "195" }
 +++
 
 ::: statblock

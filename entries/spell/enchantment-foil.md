@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Trick opponents who try to cast enchantments on you.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Forces target to move toward you and fight you.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

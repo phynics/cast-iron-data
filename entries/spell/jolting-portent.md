@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level (d) see text"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "You inflict a vengeful fate on a creature, dealing electricity damage each time it attacks or casts a spell.", publication = "ultimate-combat", page = "213" }
 +++
 
 ::: statblock

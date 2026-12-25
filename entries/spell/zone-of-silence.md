@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Keeps eavesdroppers from overhearing you.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

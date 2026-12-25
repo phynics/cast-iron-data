@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Protect a target from being blown away by wind of less than windstorm force.", publication = "ultimate-wilderness", page = "222" }
 +++
 
 ::: statblock

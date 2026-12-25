@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Discover a temporary spring of fresh, flowing water.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

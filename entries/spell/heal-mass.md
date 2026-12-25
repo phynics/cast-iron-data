@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "As heal, but affects 1 subject/level.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

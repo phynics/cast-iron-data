@@ -26,6 +26,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject gains bonus on saving throws equal to Cha modifier.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

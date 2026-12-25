@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Use magic beetles as spies.", publication = "ultimate-intrigue", page = "195" }
 +++
 
 ::: statblock

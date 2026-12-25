@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "+20 on Perception checks to locate a target.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous (1 round)"
 saving_throw = "Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Harm and possibly blind evil creatures.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

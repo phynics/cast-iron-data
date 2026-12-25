@@ -27,6 +27,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Creates new sounds or changes existing ones into new sounds.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

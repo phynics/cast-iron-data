@@ -44,6 +44,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Hides subject from divination, scrying.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

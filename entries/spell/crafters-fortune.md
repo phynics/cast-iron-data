@@ -32,6 +32,7 @@ effects = [
 duration = "1 day/level or until discharged (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject gains +5 on next Craft check.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

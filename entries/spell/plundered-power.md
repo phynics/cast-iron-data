@@ -37,6 +37,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Kill a creature and steal its strongest spell-like ability.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

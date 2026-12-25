@@ -31,6 +31,7 @@ effects = [
 duration = "1d6+2 rounds"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Paralyzes one subject, which exudes stench that makes those nearby sickened.", publication = "core-rulebook", page = "234" }
 +++
 
 ::: statblock

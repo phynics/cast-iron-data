@@ -26,6 +26,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Creatures of same faith gain bonuses to AC and on saving throws.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

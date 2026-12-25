@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Foes take 1d8 damage/two caster levels (max 5d8).", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

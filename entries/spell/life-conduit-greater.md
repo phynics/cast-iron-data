@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You transfer 3d6 hit points to your eidolon as a swift action.", publication = "ultimate-combat", page = "220" }
 +++
 
 ::: statblock

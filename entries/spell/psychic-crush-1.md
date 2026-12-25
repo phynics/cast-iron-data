@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will partial and Fortitude partial, see text"
 spell_resistance = "yes"
+summary = { text = "Sicken a target and cause it to start dying, or deal 3d6 + 1 points of damage per level on a save.", publication = "occult-adventures", page = "151" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target moves at half speed, takes penalties, and has trouble casting spells.", publication = "occult-adventures", page = "148" }
 +++
 
 ::: statblock

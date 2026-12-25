@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes /level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grants a number of creatures bonuses on attacks and damage, temporary hit points, and immunity to fear and charm effects.", publication = "ultimate-combat", page = "219" }
 +++
 
 ::: statblock

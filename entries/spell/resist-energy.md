@@ -46,6 +46,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Ignores 10 (or more) points of damage/attack from specified energy type.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

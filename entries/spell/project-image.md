@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
+summary = { text = "Illusory double can talk and cast spells.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

@@ -26,6 +26,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "As an immediate action, gives creatures in a 10-ft. radius spell resistance against psychic magic and mind-affecting effects.", publication = "occult-adventures", page = "151" }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates, Fortitude negates, see text"
 spell_resistance = "yes"
+summary = { text = "As oneiric horror, plus Str damage.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Sound sickens 1d4 creatures.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

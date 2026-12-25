@@ -39,6 +39,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As disguise self, but affects you or another.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

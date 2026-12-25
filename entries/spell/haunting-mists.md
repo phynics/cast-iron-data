@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will partial (see text)"
 spell_resistance = "no"
+summary = { text = "Creatures are shaken and take Wis damage.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

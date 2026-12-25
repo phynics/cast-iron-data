@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates; see text"
 spell_resistance = "no"
+summary = { text = "Corpse answers one question/two levels.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

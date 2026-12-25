@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Add an emotion component to all of the target's spells.", publication = "occult-adventures", page = "148" }
 +++
 
 ::: statblock

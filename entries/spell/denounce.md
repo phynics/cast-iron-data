@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Worsens attitudes toward target creature.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

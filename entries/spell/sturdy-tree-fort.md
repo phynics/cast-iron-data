@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a tree with a defensive fort within it.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

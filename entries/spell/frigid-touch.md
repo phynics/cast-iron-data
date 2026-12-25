@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Target takes cold damage and is staggered.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

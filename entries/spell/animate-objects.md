@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Objects attack your foes.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

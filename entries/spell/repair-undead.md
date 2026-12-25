@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will half (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Heals one undead of 1d8 hp + 1/level (max +5).", publication = "advanced-class-guide", page = "168" }
 +++
 
 ::: statblock

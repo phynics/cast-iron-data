@@ -35,6 +35,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none; see text"
 spell_resistance = "no"
+summary = { text = "Alters object's magic aura.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

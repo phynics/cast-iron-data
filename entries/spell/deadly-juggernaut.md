@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your might increases with every kill you make.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

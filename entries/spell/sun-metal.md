@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (see text)"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Weapon touched bursts into flames.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

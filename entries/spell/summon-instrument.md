@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summons one musical instrument.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

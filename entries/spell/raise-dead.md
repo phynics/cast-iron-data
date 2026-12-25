@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none, see text"
 spell_resistance = "yes (harmless)"
+summary = { text = "Restores life to subject who died as long as one day/level ago.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

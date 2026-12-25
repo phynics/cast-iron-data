@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Holds door shut.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

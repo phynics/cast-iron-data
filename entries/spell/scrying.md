@@ -43,6 +43,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Spies on subject from a distance.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

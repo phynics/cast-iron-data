@@ -30,6 +30,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Force a corpse to babble.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

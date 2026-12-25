@@ -34,6 +34,7 @@ effects = [
 duration = "permanent (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Target gains the croaking spellblight.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

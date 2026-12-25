@@ -36,6 +36,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Lets you learn tales about a person, place, or thing.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

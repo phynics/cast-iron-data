@@ -30,6 +30,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates passage through wood or stone wall.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

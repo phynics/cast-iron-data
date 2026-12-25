@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As mental barrier I, but +6 to AC.", publication = "occult-adventures", page = "150" }
 +++
 
 ::: statblock

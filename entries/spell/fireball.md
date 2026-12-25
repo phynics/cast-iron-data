@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "1d6 fire damage per level, 20-ft. radius.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

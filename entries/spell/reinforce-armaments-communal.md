@@ -38,6 +38,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "As reinforce armaments, but you may divide the duration among objects touched.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Wards an area for 2 hours/level.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

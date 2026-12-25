@@ -41,6 +41,7 @@ effects = [
 duration = "permanent (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Makes subject blind or deaf.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

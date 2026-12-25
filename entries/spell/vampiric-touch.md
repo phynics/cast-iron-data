@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous/1 hour; see text"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Touch deals 1d6 damage/2 levels; caster gains damage as temporary hp.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

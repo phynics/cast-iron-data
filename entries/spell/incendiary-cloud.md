@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Reflex half, see text"
 spell_resistance = "no"
+summary = { text = "Deals 6d6 fire damage/round.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

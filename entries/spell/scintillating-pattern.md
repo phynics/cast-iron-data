@@ -31,6 +31,7 @@ effects = [
 duration = "concentration + 2 rounds"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Twisting colors confuse, stun, or render unconscious.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

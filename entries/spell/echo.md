@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "yes"
+summary = { text = "Cause a sound to repeat itself.", publication = "ultimate-wilderness", page = "222" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Perform a lengthy mental task in a private mindscape.", publication = "occult-adventures", page = "149" }
 +++
 
 ::: statblock

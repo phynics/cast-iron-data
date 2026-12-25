@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "See through low-level magical disguises.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

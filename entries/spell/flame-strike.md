@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Smites foes with divine fire (1d6/level damage).", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

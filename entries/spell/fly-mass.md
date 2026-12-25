@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "One creature/level gains ability to fly.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will disbelief, see text"
 spell_resistance = "yes"
+summary = { text = "Form an immersive mindscape.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

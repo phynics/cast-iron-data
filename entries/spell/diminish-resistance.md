@@ -41,6 +41,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Weaken a creature's energy resistance.", publication = "planar-adventures", page = "34" }
 +++
 
 ::: statblock

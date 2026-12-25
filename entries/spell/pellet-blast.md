@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "no"
+summary = { text = "Creates an explosion of conjured metal pellets.", publication = "ultimate-combat", page = "216" }
 +++
 
 ::: statblock

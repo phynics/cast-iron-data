@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target can breathe water and swim.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

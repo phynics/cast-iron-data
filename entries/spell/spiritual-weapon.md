@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Magic weapon attacks on its own.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

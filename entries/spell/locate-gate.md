@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Find a nearby magical portal.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

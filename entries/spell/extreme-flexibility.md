@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain a bonus to AC, on Escape Artist checks, and when grappling.", publication = "advanced-class-guide", page = "162" }
 +++
 
 ::: statblock

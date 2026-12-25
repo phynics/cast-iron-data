@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Automatically detect nearby conscious creatures.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

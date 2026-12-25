@@ -30,6 +30,7 @@ effects = [
 duration = "2 hours/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Fills area with positive energy, weakening undead.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

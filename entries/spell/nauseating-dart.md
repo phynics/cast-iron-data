@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial (see text)"
 spell_resistance = "no"
+summary = { text = "Poisonous stinger deals 1d2 damage and sickens target.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

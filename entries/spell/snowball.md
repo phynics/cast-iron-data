@@ -42,6 +42,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Throw a conjured ball of snow at a target.", publication = "ultimate-wilderness", page = "222" }
 +++
 
 ::: statblock

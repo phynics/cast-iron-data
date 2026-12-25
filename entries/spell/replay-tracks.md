@@ -32,6 +32,7 @@ effects = [
 duration = "concentration, up to 1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Reconstruct past events from a set of tracks.", publication = "ultimate-wilderness", page = "224" }
 +++
 
 ::: statblock

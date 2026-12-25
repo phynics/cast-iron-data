@@ -36,6 +36,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target is compelled to avoid another creature.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

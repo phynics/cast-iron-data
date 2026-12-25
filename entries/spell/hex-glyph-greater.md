@@ -30,6 +30,7 @@ effects = [
 duration = "permanent until discharged (D)"
 saving_throw = "see text"
 spell_resistance = "no (object) and yes (see text)"
+summary = { text = "Inscription casts your hex or major hex on those who pass it.", publication = "advanced-class-guide", page = "168" }
 +++
 
 ::: statblock

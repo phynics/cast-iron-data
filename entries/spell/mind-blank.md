@@ -30,6 +30,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject is protected from mental/emotional magic and scrying.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

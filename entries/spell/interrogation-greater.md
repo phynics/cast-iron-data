@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "As interrogation, except with more pain and more questions.", publication = "ultimate-magic", page = "200" }
 +++
 
 ::: statblock

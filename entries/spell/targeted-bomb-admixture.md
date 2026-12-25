@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Empowers bombs you throw to deal more damage to a single creature.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

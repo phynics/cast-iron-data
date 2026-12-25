@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "1d6 damage + 1/level, touch or thrown.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

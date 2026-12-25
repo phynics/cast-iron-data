@@ -26,6 +26,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain bonuses on identifying and resisting spells associated with your spirits.", publication = "advanced-class-guide", page = "167" }
 +++
 
 ::: statblock

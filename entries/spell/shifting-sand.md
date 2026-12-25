@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Reflex negates, see text"
 spell_resistance = "no"
+summary = { text = "Creates difficult terrain, erases tracks.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

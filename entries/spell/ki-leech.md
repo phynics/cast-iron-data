@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Add to your ki pool when you critically hit.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

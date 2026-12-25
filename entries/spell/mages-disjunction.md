@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "no"
+summary = { text = "Dispels magic, disenchants magic items.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

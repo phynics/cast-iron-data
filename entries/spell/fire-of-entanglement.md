@@ -26,6 +26,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Reflex partial"
 spell_resistance = "yes"
+summary = { text = "Your ability to smite evil also entangles your foe.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

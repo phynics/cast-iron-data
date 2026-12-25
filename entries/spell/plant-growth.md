@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Grows vegetation, improves crops.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

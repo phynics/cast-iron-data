@@ -32,6 +32,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Changes 5 minutes of subject's memories.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

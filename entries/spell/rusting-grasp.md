@@ -28,6 +28,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your touch corrodes iron and alloys.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

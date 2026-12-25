@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Performs minor tricks.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

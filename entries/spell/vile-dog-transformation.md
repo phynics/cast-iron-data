@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "no"
+summary = { text = "Transform ordinary dogs into fiendish minions.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

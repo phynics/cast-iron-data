@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Gain increasing bonuses to AC and on attack rolls and damage rolls against one creature.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

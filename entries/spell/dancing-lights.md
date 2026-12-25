@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates torches or other lights.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

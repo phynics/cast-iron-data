@@ -33,6 +33,7 @@ effects = [
 duration = "1 round, then instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "1d8/level energy damage to nearby creatures.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

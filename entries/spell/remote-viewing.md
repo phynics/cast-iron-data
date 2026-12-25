@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain psychic impressions from a distant location.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

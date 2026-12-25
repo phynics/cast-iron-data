@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Banishes 2 HD/level of extraplanar creatures.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

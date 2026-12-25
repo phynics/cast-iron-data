@@ -36,6 +36,7 @@ effects = [
 duration = "1 day/level or until discharged (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Commands subject of 7 HD or less.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

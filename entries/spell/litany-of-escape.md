@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Teleports a friend out of a grapple.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

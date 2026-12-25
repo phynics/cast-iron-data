@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Assembles a siege engine using 1 fewer worker for every two caster levels.", publication = "ultimate-combat", page = "215" }
 +++
 
 ::: statblock

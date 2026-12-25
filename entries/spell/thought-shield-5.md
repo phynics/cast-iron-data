@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As thought shield IV, but lasts 1 round per level.", publication = "occult-adventures", page = "152" }
 +++
 
 ::: statblock

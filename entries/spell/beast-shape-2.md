@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You take the form and some of the powers of a Tiny or Large animal.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

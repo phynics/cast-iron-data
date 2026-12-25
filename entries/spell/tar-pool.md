@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Reflex partial, see text"
 spell_resistance = "no"
+summary = { text = "Converts the top layer of the ground into hot tar.", publication = "ultimate-combat", page = "214" }
 +++
 
 ::: statblock

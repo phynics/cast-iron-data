@@ -31,6 +31,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Subject is considered ally for 1 round.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

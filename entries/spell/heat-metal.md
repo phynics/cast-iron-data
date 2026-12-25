@@ -30,6 +30,7 @@ effects = [
 duration = "7 rounds"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Makes metal so hot it damages those who touch it.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Restores a petitioner to its mortal life.", publication = "planar-adventures", page = "35" }
 +++
 
 ::: statblock

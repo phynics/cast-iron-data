@@ -27,6 +27,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Remove distance restriction on eidolon.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

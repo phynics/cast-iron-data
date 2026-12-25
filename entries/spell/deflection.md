@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Attacks that miss are redirected back to the source of the attack.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

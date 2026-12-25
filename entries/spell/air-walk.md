@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject treads on air as if solid (climb or descend at 45-degree angle).", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

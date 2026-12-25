@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates; see text"
 spell_resistance = "no"
+summary = { text = "Nauseating vapors, 1 round/level.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

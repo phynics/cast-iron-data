@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level or 1 round; see text"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Gives subject SR 12 + your level vs. healing effects.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

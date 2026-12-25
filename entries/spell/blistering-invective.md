@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex partial, see text"
 spell_resistance = "special, see below"
+summary = { text = "Make an Intimidate check against all foes within 30 feet; those demoralized also take fire damage.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

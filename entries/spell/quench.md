@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none or Will negates (object)"
 spell_resistance = "no or yes (object)"
+summary = { text = "Extinguishes fires.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

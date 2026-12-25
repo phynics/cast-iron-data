@@ -38,6 +38,7 @@ effects = [
 duration = "concentration + 1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "2d4 fire damage to 10 ft. and 1d4 to 20 ft.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

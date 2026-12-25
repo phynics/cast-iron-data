@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Learn up to three details about the surrounding territory.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

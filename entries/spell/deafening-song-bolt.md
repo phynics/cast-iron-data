@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Blast of song deals 3d10 damage and deafens targets.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

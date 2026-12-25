@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Opens locked or magically sealed door.", publication = "core-rulebook", page = "234" }
 +++
 
 ::: statblock

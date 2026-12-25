@@ -31,6 +31,7 @@ effects = [
 duration = "2 days/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "A target starves with an insatiable hunger.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

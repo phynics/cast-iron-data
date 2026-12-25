@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Levitates the targeted creature up off the ground.", publication = "ultimate-combat", page = "218" }
 +++
 
 ::: statblock

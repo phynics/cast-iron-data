@@ -30,6 +30,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless, object)"
 spell_resistance = "yes (harmless, object)"
+summary = { text = "A Large siege engine deals energy damage that you designate with other effects depending on the type of energy you choose.", publication = "ultimate-combat", page = "219" }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Infuse yourself with the powers of your deity's planar realm.", publication = "planar-adventures", page = "34" }
 +++
 
 ::: statblock

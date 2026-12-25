@@ -30,6 +30,7 @@ effects = [
 duration = "permanent"
 saving_throw = "see text"
 spell_resistance = "yes"
+summary = { text = "Blocks planar travel, damages creatures of different alignment.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

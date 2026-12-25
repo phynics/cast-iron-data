@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none (harmless)"
 spell_resistance = "no"
+summary = { text = "Swap places with your animal companion, familiar, or spirit animal via teleportation.", publication = "ultimate-wilderness", page = "222" }
 +++
 
 ::: statblock

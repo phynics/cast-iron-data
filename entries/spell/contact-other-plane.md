@@ -36,6 +36,7 @@ effects = [
 duration = "concentration"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Lets you ask question of extraplanar entity.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

@@ -40,6 +40,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates or Will disbelief (see text)"
 spell_resistance = "yes"
+summary = { text = "Cause divinations of the future to reveal the result you choose.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

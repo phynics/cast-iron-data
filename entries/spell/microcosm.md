@@ -28,6 +28,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Trap creatures in a veiled mindscape permanently, causing their bodies to waste away in the real world.", publication = "occult-adventures", page = "152" }
 +++
 
 ::: statblock

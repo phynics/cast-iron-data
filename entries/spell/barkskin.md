@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grants +2 (or higher) enhancement to natural armor.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Link lets allies communicate.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

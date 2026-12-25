@@ -38,6 +38,7 @@ effects = [
 duration = "permanent until discharged"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Object speaks once when triggered.", publication = "core-rulebook", page = "234" }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create an expanding glow that heals allies within it of 1 hp of damage.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

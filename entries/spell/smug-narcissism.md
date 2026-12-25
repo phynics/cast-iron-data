@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target is distracted by its sense of self.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Determine if two things are identical.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "2 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Become insubstantial and fly slowly.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

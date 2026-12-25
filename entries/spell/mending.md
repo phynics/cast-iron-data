@@ -43,6 +43,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Makes minor repairs on an object.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

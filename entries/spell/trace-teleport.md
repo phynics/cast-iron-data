@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Determine where and when teleportation occurred, and glimpse the origin or destination.", publication = "ultimate-intrigue", page = "199" }
 +++
 
 ::: statblock

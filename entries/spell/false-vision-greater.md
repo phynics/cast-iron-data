@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "As false vision, but moves with the target.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

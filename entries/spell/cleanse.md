@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Cures 4d8 damage +1/level (max +25) and also removes several afflictions.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

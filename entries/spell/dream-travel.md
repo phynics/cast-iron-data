@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Venture into the Dimension of Dreams to enter the dreams of a designated creature, then exit near that creature's body on the plane where it lies sleeping.", publication = "occult-adventures", page = "149" }
 +++
 
 ::: statblock

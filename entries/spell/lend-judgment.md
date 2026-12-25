@@ -26,6 +26,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Ally gains the benefit of one judgment.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

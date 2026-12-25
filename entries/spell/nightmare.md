@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Sends vision dealing 1d10 damage, fatigue.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

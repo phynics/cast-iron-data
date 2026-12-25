@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Plants in a forested area become helpful instead of hindering you and your allies.", publication = "ultimate-combat", page = "213" }
 +++
 
 ::: statblock

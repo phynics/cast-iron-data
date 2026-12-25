@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Creates a divine ally to aid you.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

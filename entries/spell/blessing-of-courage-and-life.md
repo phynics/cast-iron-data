@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (see below)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "+2 on saves vs. fear and death.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

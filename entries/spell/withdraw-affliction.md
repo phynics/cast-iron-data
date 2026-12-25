@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Remove an affliction and inflict it on another creature.", publication = "occult-adventures", page = "152" }
 +++
 
 ::: statblock

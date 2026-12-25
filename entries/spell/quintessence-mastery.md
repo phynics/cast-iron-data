@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level or 1 day/level; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Exercise limited control over the quintessence of an Outer Plane, creating or shaping terrain.", publication = "planar-adventures", page = "35" }
 +++
 
 ::: statblock

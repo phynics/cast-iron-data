@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour plus 12 hours; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Food for one creature/level cures and grants combat bonuses.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

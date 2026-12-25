@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Melee weapons damage as if one size bigger.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

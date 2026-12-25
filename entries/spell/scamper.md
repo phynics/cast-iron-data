@@ -31,6 +31,7 @@ effects = [
 duration = "1 round; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Grant your animal companion astonishing agility.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

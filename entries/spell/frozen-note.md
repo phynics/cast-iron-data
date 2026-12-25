@@ -30,6 +30,7 @@ effects = [
 duration = "concentration (up to 1 round/level); see text"
 saving_throw = "Will partial, see text"
 spell_resistance = "yes"
+summary = { text = "Paralyzes creatures listening to your song.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a beanstalk that is easy to climb.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

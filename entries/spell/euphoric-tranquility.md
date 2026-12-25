@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none and Will partial (see below)"
 spell_resistance = "yes"
+summary = { text = "Makes a single creature peaceful and friendly.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Ranged attacks against you have 20% miss chance.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

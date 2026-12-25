@@ -35,6 +35,7 @@ effects = [
 duration = "5 minute/level (maximum 1 hour)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target takes penalties to mental actions.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

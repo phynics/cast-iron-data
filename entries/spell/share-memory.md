@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Share one memory with the target.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

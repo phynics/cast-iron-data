@@ -32,6 +32,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none, see text"
 spell_resistance = "no"
+summary = { text = "As mask dweomer, but you may divide the duration among creatures touched.", publication = "ultimate-combat", page = "220" }
 +++
 
 ::: statblock

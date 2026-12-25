@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Creates duplicates of an arrow used to kill a creature in the previous round.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

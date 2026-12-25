@@ -40,6 +40,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none and Will negates (object)"
 spell_resistance = "no and yes (object)"
+summary = { text = "As teleport, except you choose some creatures to suffer a mishap or go elsewhere.", publication = "ultimate-intrigue", page = "196" }
 +++
 
 ::: statblock

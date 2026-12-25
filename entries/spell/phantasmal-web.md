@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will disbelief, then Fortitude partial, see text"
 spell_resistance = "yes"
+summary = { text = "Catches subjects in illusory web.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

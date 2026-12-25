@@ -28,6 +28,7 @@ effects = [
 duration = "concentration + 1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Confuse one creature for the duration of your concentration + 1 round.", publication = "occult-adventures", page = "150" }
 +++
 
 ::: statblock

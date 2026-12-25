@@ -40,6 +40,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 duration = "1 round/level; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a portal that allows travel to the First World.", publication = "ultimate-wilderness", page = "222" }
 +++
 
 ::: statblock

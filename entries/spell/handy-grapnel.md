@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "no"
+summary = { text = "Transform a ropelike object into a retracting grapple.", publication = "ultimate-intrigue", page = "195" }
 +++
 
 ::: statblock

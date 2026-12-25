@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Make a normal item into a masterwork one.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

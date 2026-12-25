@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a fine carriage.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

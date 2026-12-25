@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You become an incorporeal creature of dust for a short period of time.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

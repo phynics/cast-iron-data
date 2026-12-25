@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Deals 10 damage/level to one subject.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

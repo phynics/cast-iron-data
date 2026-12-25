@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "+1 AC/four levels (max +5).", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

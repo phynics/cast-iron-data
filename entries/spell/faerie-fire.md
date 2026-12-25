@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Outlines subjects with light, canceling blur, concealment, and the like.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

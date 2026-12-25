@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Make a poison more difficult to resist.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

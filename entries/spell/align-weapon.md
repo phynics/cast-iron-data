@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Weapon becomes good, evil, lawful, or chaotic.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

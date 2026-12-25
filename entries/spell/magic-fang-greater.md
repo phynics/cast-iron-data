@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "One natural weapon gets + 1/four levels (max +5).", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

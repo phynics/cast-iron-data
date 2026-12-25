@@ -28,6 +28,7 @@ effects = [
 duration = "concentration (up to 1 round per 2 levels)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Inflict 10 damage/level to one creature/round.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Cause a corpse to grab or trip a foe.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

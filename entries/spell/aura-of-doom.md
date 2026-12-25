@@ -31,6 +31,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Creatures in your aura become shaken.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

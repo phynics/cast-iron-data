@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Target emulates your cleric aura.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

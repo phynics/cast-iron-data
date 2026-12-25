@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Touch attack makes a construct helpless for 1 round/level.", publication = "advanced-class-guide", page = "162" }
 +++
 
 ::: statblock

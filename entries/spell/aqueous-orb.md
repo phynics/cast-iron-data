@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Reflex negates"
 spell_resistance = "no"
+summary = { text = "Creates rolling sphere of water.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

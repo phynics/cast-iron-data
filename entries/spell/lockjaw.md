@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Creature gains grab ability with natural attack.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

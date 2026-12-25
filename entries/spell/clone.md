@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Duplicate awakens when original dies.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

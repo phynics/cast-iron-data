@@ -36,6 +36,7 @@ effects = [
 duration = "concentration plus 1 round/level, up to 1 hour/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "no"
+summary = { text = "People believe your ridiculous speech as long as you keep talking.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

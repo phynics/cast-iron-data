@@ -26,6 +26,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain a +4 shield bonus to AC and resist mind thrust for 1 round as an immediate action.", publication = "occult-adventures", page = "150" }
 +++
 
 ::: statblock

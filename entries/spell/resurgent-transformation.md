@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level or until triggered, then 1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain second wind when close to death.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

@@ -42,6 +42,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As scrying, but faster and longer.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

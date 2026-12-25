@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Tentacles grapple all creatures within a 20-ft. spread.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

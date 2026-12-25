@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Allies get +1 bonus on most rolls, enemies -1 penalty.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

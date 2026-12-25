@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As thought shield I, but +8 on Will saves and stun creatures that read your thoughts for 1 round.", publication = "occult-adventures", page = "151" }
 +++
 
 ::: statblock

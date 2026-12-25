@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Kills one creature with 100 hp or less.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

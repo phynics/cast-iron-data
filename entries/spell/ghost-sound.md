@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will disbelief"
 spell_resistance = "no"
+summary = { text = "Figment sounds.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

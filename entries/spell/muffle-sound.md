@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Allies gain a bonus on Stealth checks but risk verbal spell failure.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

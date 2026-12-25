@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Calms 2d4 + level HD of animals.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

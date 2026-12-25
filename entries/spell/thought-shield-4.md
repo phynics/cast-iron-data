@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As thought shield III, but stun for 1d4 rounds and resist psychic crush spells.", publication = "occult-adventures", page = "151" }
 +++
 
 ::: statblock

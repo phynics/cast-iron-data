@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (see text)"
 saving_throw = "yes (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target gains paladin abilities for 1 round/level.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

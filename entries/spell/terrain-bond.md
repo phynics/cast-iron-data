@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/2 levels (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Treat the terrain you are in as a favored terrain for the spell's duration.", publication = "ultimate-combat", page = "217" }
 +++
 
 ::: statblock

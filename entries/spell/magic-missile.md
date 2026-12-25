@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "1d4+1 damage; +1 missile per two levels above 1st (max 5).", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

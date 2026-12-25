@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Prevent the target from communicating and cause it to act randomly.", publication = "occult-adventures", page = "151" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 round or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Water blunts one incoming attack or fire effect.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

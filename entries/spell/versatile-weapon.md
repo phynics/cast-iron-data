@@ -40,6 +40,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Weapon bypasses some DR.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

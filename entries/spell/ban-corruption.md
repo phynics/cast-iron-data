@@ -34,6 +34,7 @@ effects = [
 duration = "concentration plus 1 round/level, up to 1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Eliminate the gifts of nearby corrupted creatures.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

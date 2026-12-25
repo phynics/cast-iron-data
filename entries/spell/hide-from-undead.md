@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless); see text"
 spell_resistance = "yes"
+summary = { text = "Undead can't perceive one subject/level.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

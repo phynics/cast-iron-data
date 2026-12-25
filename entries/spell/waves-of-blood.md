@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous and 1 round; see text"
 saving_throw = "Reflex negates, Fortitude negates (see text)"
 spell_resistance = "no"
+summary = { text = "A cone of blood pushes creatures, sickens them, and makes the ground slick.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

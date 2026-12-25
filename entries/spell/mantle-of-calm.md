@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none and Will negates (see text)"
 spell_resistance = "no and yes (see text)"
+summary = { text = "Neutralize the rage effects of those who have attacked you.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

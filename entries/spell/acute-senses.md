@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Subject gains a bonus on Perception checks.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "concentration"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Grapple incorporeal creatures and deal damage equal to 1d8 + Wis modifier.", publication = "occult-adventures", page = "155" }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Creates permanent brand on target creature.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

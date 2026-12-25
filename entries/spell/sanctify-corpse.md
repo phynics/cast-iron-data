@@ -33,6 +33,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Prevent a corpse from becoming an undead creature.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

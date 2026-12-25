@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Change your eidolon's evolutions.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

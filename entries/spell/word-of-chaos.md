@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none or Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Kills, confuses, stuns, or deafens nonchaotic subjects.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

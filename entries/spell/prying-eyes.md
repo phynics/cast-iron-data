@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level; see text (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "1d4 + 1/level floating eyes scout for you.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

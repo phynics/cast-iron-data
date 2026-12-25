@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous plus 1 round (see text)"
 saving_throw = "Will negates or Will negates (harmless); see text"
 spell_resistance = "yes"
+summary = { text = "Energy harms undead or bolsters the living.", publication = "planar-adventures", page = "34" }
 +++
 
 ::: statblock

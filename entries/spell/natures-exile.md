@@ -29,6 +29,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Gives subject -10 on Survival checks.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

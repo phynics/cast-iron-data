@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless, object)"
 spell_resistance = "yes (harmless, object)"
+summary = { text = "Targeted ammunition exudes radiant energy.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

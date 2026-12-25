@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Burst deals 3d6 damage and 1d6 acid.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

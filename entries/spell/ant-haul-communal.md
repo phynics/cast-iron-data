@@ -44,6 +44,7 @@ effects = [
 duration = "2 hours/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "As ant haul, but you may divide the duration among creatures touched.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

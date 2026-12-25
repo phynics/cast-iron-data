@@ -27,6 +27,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Permanently drive water out of a region to create a desert.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

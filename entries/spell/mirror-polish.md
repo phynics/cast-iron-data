@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "yes (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Polish a metal item until it's usable as a mirror.", publication = "advanced-class-guide", page = "168" }
 +++
 
 ::: statblock

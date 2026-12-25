@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target falls prone and confesses sins.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

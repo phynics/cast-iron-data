@@ -30,6 +30,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes"
+summary = { text = "Masks a creature's or an object's alignment, emotion, health, and magic auras.", publication = "occult-adventures", page = "148" }
 +++
 
 ::: statblock

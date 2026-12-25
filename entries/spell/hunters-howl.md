@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Treat enemies as favored for 1 round/level.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

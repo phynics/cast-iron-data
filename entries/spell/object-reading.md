@@ -30,6 +30,7 @@ effects = [
 duration = "concentration, up to 1 round per level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Read psychic impressions left on an object.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

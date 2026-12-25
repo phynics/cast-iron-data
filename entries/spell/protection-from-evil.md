@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no; see text"
+summary = { text = "+2 to AC and saves, plus additional protection against selected alignment.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

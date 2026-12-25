@@ -32,6 +32,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You may strike multiple opponents with a single attack.", publication = "ultimate-combat", page = "215" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Know approximate distance from where you cast this spell.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

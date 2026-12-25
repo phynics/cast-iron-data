@@ -36,6 +36,7 @@ effects = [
 duration = "one day/level (D)"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Only select creatures can read text.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

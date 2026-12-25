@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude half and Reflex (see description)"
 spell_resistance = "yes"
+summary = { text = "Target takes 3d6 points of fire damage and catches on fire.", publication = "ultimate-combat", page = "218" }
 +++
 
 ::: statblock

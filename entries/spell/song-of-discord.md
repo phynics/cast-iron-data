@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Forces targets to attack each other.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Sickens creature if it refuses to fight you.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

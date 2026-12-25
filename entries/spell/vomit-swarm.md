@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Produces a spider swarm that fights for you.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

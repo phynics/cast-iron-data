@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude partial; see text"
 spell_resistance = "no"
+summary = { text = "Kills 3 HD or less; 4-6 HD save or die; 6+ HD take Con damage.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

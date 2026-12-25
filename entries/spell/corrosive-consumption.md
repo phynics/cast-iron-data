@@ -31,6 +31,7 @@ effects = [
 duration = "3 rounds"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Acidic patch damages an opponent.", publication = "ultimate-magic", page = "200" }
 +++
 
 ::: statblock

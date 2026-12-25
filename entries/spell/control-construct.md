@@ -29,6 +29,7 @@ effects = [
 duration = "concentration"
 saving_throw = "none (see text)"
 spell_resistance = "no"
+summary = { text = "Take control of a construct.", publication = "ultimate-magic", page = "202" }
 +++
 
 ::: statblock

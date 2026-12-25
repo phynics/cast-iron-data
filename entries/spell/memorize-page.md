@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target perfectly memorizes one page of information.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

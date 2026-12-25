@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Vines beneath your feet stabilize you but slow you down.", publication = "advanced-class-guide", page = "162" }
 +++
 
 ::: statblock

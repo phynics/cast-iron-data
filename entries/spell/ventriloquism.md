@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
+summary = { text = "Throws voice for 1 min./level.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

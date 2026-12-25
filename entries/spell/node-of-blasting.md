@@ -30,6 +30,7 @@ effects = [
 duration = "permanent until discharged (D)"
 saving_throw = "Will partial, see text"
 spell_resistance = "no"
+summary = { text = "Place a trap on an object to mentally damage a creature that touches it.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

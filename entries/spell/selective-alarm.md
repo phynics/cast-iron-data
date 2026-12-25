@@ -41,6 +41,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As alarm, but only against selected creatures.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

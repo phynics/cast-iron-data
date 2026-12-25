@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Subject suffers continuous confusion.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "As tireless pursuit, but affects multiple creatures.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

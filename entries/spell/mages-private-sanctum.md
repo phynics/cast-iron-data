@@ -32,6 +32,7 @@ effects = [
 duration = "24 hours (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Prevents anyone from viewing or scrying an area for 24 hours.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

@@ -44,6 +44,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target makes an Escape Artist check as an immediate action and gains a bonus on it.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject flies at a speed of 60 ft.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

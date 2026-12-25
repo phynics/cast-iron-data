@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Does 2d8 damage +1/level (max +15) to creature and dispels an effect.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

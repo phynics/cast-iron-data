@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turns stone to clay, or dirt to sand or mud.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

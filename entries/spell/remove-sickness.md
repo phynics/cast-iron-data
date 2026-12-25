@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level; see text"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Suppress disease, nausea, and the sickened condition.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

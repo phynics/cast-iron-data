@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Immobilizes undead for 1 round/level.", publication = "core-rulebook", page = "234" }
 +++
 
 ::: statblock

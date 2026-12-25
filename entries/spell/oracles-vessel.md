@@ -26,6 +26,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Oracle only. Target gains the benefits of your oracle's curse.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

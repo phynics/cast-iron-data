@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Seal a creature away inside the spell's focus.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

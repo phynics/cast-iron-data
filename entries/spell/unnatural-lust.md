@@ -35,6 +35,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target is compelled to kiss or caress another creature.", publication = "ultimate-magic", page = "201" }
 +++
 
 ::: statblock

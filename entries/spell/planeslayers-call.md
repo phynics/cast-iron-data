@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Allies gain benefits against outsiders of an alignment you choose.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

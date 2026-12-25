@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Cold darkness paralyzes and deals damage.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

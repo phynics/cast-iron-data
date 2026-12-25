@@ -42,6 +42,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "see text"
 spell_resistance = "see text"
+summary = { text = "Compels opponents to attack you instead of your allies.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Increase the range of auras bestowed by your class.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

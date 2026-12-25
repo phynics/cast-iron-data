@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none, and Will negates, see text"
 spell_resistance = "yes"
+summary = { text = "Wall of spirits blocks movement on the Material Plane and Ethereal Plane and causes fear.", publication = "occult-adventures", page = "146" }
 +++
 
 ::: statblock

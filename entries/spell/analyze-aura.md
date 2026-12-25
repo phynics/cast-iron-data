@@ -30,6 +30,7 @@ effects = [
 duration = "concentration, up to 1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Read a creature's or object's alignment, emotion, health, and magic auras.", publication = "occult-adventures", page = "148" }
 +++
 
 ::: statblock

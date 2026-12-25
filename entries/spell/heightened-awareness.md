@@ -41,6 +41,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your recall and ability to process information improve.", publication = "advanced-class-guide", page = "162" }
 +++
 
 ::: statblock

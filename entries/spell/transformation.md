@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You gain combat bonuses.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

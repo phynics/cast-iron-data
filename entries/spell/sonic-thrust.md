@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object) or none (see text)"
 spell_resistance = "yes (object) (see text)"
+summary = { text = "Sound moves targets away from you.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

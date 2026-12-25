@@ -40,6 +40,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As charm person, but affects multiple creatures within 30 ft.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Animal gains advanced creature simple template.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Read surface thoughts to learn information about a subject.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

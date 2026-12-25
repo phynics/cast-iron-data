@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Cause creatures to hate one type of creature.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

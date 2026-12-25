@@ -35,6 +35,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Step into one doorway and out another.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

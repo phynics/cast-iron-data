@@ -32,6 +32,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Stuns creature with 150 hp or less.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

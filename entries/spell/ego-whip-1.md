@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Cause a creature to take a -2 penalty to Int, Wis, or Cha and be staggered for 1 round.", publication = "occult-adventures", page = "150" }
 +++
 
 ::: statblock

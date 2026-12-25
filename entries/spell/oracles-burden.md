@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "(Oracle only.) Creature is affected by negative oracle's curse effects.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

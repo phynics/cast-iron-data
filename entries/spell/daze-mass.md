@@ -43,6 +43,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As daze, but affecting multiple creatures.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

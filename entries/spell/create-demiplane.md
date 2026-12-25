@@ -38,6 +38,7 @@ effects = [
 duration = "1 day/level or instantaneous (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As lesser create demiplane, but larger and with planar traits.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "60 days or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Hides expensive chest on Ethereal Plane; you retrieve it at will.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

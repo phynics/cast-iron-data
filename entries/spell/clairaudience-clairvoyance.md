@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Hear or see at a distance for 1 min./level.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

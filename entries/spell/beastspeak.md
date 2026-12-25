@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Speak normally while in animal form.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

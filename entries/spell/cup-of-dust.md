@@ -32,6 +32,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Causes a creature to become dehydrated.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

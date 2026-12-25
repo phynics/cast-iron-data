@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no; see text"
+summary = { text = "As protection from evil, but you may divide the duration among creatures touched.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

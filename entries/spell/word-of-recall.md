@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none or Will negates (harmless, object)"
 spell_resistance = "no or yes (harmless, object)"
+summary = { text = "Teleports you back to designated place.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

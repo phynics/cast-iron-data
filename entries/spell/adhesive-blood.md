@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Reflex negates (see text)"
 spell_resistance = "no"
+summary = { text = "Attackers' weapons stick to your blood.", publication = "advanced-class-guide", page = "170" }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turns you into a Small or Medium plant.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

@@ -40,6 +40,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Perceive nearby creatures that are experiencing fear.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

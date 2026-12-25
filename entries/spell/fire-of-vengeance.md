@@ -27,6 +27,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Smited creature takes 3d8 damage.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

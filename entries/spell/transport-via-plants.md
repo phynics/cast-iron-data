@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Move instantly from one plant to another of the same kind.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

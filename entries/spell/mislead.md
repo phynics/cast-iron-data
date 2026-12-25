@@ -38,6 +38,7 @@ effects = [
 duration = "1 round/level (d) and concentration + 3 rounds; see text"
 saving_throw = "none or Will disbelief (if interacted with); see text"
 spell_resistance = "no"
+summary = { text = "Turns you invisible and creates illusory double.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

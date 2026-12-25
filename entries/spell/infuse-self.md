@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Assume the form of a native outsider.", publication = "planar-adventures", page = "34" }
 +++
 
 ::: statblock

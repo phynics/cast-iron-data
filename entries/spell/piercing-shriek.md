@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Target is staggered by a painful sound.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

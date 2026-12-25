@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "+2d4 bonus on failed attack roll or skill check.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

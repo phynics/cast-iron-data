@@ -34,6 +34,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target obeys your command to not do something.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

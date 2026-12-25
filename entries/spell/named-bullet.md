@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level or until discharged"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Imbues ammunition with accuracy against a specific creature type.", publication = "ultimate-combat", page = "215" }
 +++
 
 ::: statblock

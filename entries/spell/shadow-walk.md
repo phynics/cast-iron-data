@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Step into shadow to travel rapidly.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

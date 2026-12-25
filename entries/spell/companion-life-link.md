@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (see below)"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Sense whenever your companion is wounded and call out to it in a time of need.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

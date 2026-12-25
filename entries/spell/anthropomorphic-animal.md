@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Animal becomes bipedal.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

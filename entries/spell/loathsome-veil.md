@@ -34,6 +34,7 @@ effects = [
 duration = "concentration + 1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Nauseate and/or sicken weak creatures.", publication = "ultimate-magic", page = "201" }
 +++
 
 ::: statblock

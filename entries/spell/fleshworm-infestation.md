@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Worms deal hp and Dex damage.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

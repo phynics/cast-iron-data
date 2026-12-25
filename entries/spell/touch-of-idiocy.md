@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Subject takes 1d6 penalty to Int, Wis, and Cha.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

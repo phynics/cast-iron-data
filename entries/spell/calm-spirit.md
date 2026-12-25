@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute or 1 round/level; see text"
 saving_throw = "Will negates or none, see text"
 spell_resistance = "yes"
+summary = { text = "Postpone hostile action by a haunt or incorporeal undead.", publication = "occult-adventures", page = "146" }
 +++
 
 ::: statblock

@@ -43,6 +43,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will half (harmless)"
 spell_resistance = "yes (harmless); see text"
+summary = { text = "Cures 1d8 damage + 1/level (max +5).", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

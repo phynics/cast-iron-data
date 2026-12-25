@@ -39,6 +39,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Ignore pain for 1 hour/level.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

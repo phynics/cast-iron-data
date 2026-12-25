@@ -31,6 +31,7 @@ effects = [
 duration = "until expended or 10 min./level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Reflect 1d4+6 spell levels back at caster.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Digs trenches and builds hills.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

@@ -45,6 +45,7 @@ effects = [
 duration = "1 minute"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject gains +1 on saving throws.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

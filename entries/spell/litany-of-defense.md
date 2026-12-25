@@ -28,6 +28,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Doubles armor's enhancement bonus.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

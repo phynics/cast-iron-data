@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Creatures can't approach you.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

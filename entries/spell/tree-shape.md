@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You look exactly like a tree for 1 hour/level.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

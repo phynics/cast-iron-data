@@ -31,6 +31,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Subject takes -5 on Craft skill checks.", publication = "advanced-players-guide", page = "198" }
 +++
 
 ::: statblock

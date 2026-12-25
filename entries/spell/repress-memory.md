@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Remove a piece of knowledge from your mind.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

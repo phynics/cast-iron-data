@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "1 ally/level gains darkvision and a +2 Stealth bonus.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

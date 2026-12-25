@@ -36,6 +36,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Will negates (see text)"
 spell_resistance = "no"
+summary = { text = "When a target is harmed, so is the target's relative.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

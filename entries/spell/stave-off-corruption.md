@@ -29,6 +29,7 @@ effects = [
 duration = "1 day/2 caster levels"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Protect against a corruption's progression.", publication = "horror-adventures", page = "103" }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Target becomes panicked, sickened, and/or comatose.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

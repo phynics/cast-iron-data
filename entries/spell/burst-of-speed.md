@@ -36,6 +36,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You gain increased speed, and your movement ignores attacks of opportunity and allows you to move through the space of creatures larger than you are.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

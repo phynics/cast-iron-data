@@ -27,6 +27,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Increases strength of a paladin's aura of courage.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

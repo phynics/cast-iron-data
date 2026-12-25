@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "special, see text"
 spell_resistance = "yes"
+summary = { text = "Explode the head of a creature with 20 hp or fewer and deal damage in a 10-ft. radius around it.", publication = "occult-adventures", page = "146" }
 +++
 
 ::: statblock

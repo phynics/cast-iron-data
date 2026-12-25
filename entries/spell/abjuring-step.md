@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You can move slowly and safely and still cast spells, until you move quickly, make an attack, or cast a harmful spell.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

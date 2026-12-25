@@ -36,6 +36,7 @@ effects = [
 duration = "2d4 rounds (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Fascinates 2d4 HD of creatures.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

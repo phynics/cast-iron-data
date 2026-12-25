@@ -34,6 +34,7 @@ effects = [
 duration = "permanent until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As instant summons, but for multiple objects and creatures.", publication = "ultimate-intrigue", page = "199" }
 +++
 
 ::: statblock

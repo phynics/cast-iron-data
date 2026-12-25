@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Gain energy damage touch attack.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

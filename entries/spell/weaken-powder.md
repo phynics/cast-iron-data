@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Targeted firearm's ammunition halves the firearm's range and imposes a -2 penalty on damage rolls.", publication = "ultimate-combat", page = "213" }
 +++
 
 ::: statblock

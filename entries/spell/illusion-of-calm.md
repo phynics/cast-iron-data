@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will disbelieve (on hit, see below)"
 spell_resistance = "no"
+summary = { text = "You appear to be standing still, even when you take some actions.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

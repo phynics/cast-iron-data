@@ -32,6 +32,7 @@ effects = [
 duration = "permanent (see text)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Creatures forget details about you and conversations with you.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

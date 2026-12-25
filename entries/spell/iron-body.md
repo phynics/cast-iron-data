@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your body becomes living iron.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

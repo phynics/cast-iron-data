@@ -40,6 +40,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Senses direction toward object (specific or type).", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Reduce the berserk chance of a construct.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

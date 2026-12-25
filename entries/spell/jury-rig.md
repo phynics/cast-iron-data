@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless, object)"
 spell_resistance = "yes (harmless, object)"
+summary = { text = "Removes the broken condition from the targeted object.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

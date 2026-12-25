@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level or until discharged (see text)"
 saving_throw = "Reflex half (see text)"
 spell_resistance = "yes"
+summary = { text = "Create a cone of damaging sound at will.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

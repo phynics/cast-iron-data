@@ -43,6 +43,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Frees subjects from enchantments, transmutations, and curses.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

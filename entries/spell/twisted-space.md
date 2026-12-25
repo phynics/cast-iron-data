@@ -33,6 +33,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Targeted creature's attacks target a random square instead of the intended target.", publication = "ultimate-combat", page = "215" }
 +++
 
 ::: statblock

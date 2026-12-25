@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your bombs create a cage of force that traps creatures inside the bomb's splash radius.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level (d (see text)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Create a whip made of poisonous centipedes.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 day/level; see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Gain various bonuses when interacting with the target.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Ray deals 1d8/two levels damage (more against undead).", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

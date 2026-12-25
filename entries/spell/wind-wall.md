@@ -42,6 +42,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none; see text"
 spell_resistance = "yes"
+summary = { text = "Deflects arrows, smaller creatures, and gases.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

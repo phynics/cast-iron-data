@@ -46,6 +46,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Gain true seeing for 1 round.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

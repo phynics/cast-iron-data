@@ -33,6 +33,7 @@ effects = [
 duration = "permanent until discharged (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Delay a poison's onset and hide its presence.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

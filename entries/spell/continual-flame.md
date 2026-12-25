@@ -37,6 +37,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Makes a permanent, heatless light.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

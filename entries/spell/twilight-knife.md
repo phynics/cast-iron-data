@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Floating knife attacks with you.", publication = "advanced-players-guide", page = "198" }
 +++
 
 ::: statblock

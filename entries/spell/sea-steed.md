@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Your mount adapts to an aquatic environment.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

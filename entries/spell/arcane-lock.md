@@ -29,6 +29,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Magically locks a portal or chest.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

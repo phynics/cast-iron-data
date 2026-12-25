@@ -38,6 +38,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will disbelief or Will negates (see text)"
 spell_resistance = "no"
+summary = { text = "Undead appear to be alive.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

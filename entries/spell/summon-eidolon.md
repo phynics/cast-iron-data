@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Instantly summons your eidolon for duration of spell.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

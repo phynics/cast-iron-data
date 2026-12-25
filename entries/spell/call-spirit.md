@@ -34,6 +34,7 @@ effects = [
 duration = "concentration"
 saving_throw = "Will negates, see text"
 spell_resistance = "no"
+summary = { text = "Make the spirit of one creature manifest.", publication = "occult-adventures", page = "146" }
 +++
 
 ::: statblock

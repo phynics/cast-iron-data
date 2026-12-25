@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Assume the form of a Tiny or Large fey creature.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

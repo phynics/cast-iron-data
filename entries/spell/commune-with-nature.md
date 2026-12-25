@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Learn about terrain for 1 mile/level.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

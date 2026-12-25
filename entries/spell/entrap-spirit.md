@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Trap an incorporeal creature or a haunt in a mirror.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

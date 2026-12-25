@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates disembodied glowing hand to deliver touch attacks.", publication = "core-rulebook", page = "234" }
 +++
 
 ::: statblock

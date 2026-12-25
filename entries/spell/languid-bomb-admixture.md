@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (special, see below)"
 spell_resistance = "yes"
+summary = { text = "Empowers bombs you throw to cause fatigue in those directly hit or splashed by the bomb.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "concentration, up to 1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Reveals deliberate falsehoods.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

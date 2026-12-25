@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Transform improvised weapon into a masterwork simple or martial weapon.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

@@ -40,6 +40,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Create a current of wind to enhance or impede flight.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

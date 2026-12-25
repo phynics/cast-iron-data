@@ -28,6 +28,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Single target is fatigued for 1 round.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

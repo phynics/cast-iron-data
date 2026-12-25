@@ -49,6 +49,7 @@ effects = [
 duration = "concentration, up to 1 min./level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As detect magic, but learn more information.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Eidolon summoned is fully healed.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

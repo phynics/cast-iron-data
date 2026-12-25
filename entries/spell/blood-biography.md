@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (see text)"
 spell_resistance = "no"
+summary = { text = "Learn about a creature with its blood.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Learn answers from a subject's memories.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

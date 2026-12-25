@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object), see text"
 spell_resistance = "yes (object), see text"
+summary = { text = "Ammunition in the targeted firearm deafens opponents.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

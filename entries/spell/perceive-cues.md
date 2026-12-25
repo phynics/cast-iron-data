@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+5 Perception and Sense Motive 10 min./level.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

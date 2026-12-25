@@ -34,6 +34,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Blast of wind blows away or knocks down creatures.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

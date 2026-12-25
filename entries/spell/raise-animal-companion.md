@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none, see text"
 spell_resistance = "yes (harmless)"
+summary = { text = "As raise dead, but on an animal.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

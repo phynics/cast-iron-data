@@ -31,6 +31,7 @@ effects = [
 duration = "1 day/level or until triggered (D)"
 saving_throw = "Reflex half (see below)"
 spell_resistance = "no"
+summary = { text = "Create a trap from stalactites and stalagmites.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

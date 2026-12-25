@@ -40,6 +40,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Stain the hand of a creature's killer red.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

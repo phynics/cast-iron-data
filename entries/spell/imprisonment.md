@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Entombs subject beneath the earth.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "8 hours (D)"
 saving_throw = "Will (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Cause a sleeping creature to retain some perception of its surroundings.", publication = "ultimate-wilderness", page = "222" }
 +++
 
 ::: statblock

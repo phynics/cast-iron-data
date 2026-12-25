@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates a double of a weak creature.", publication = "ultimate-magic", page = "202" }
 +++
 
 ::: statblock

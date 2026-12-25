@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grant benefits on future attempts after failed checks, and protect against fear and emotion effects.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

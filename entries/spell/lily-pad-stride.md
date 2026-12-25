@@ -27,6 +27,7 @@ effects = [
 duration = "10 minutes/level (d); see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Walk across water on moving lily pads.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

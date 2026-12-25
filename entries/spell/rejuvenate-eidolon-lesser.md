@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Eidolon cured 1d10 damage +1/level (max +5).", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

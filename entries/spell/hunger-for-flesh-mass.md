@@ -38,6 +38,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Give creatures bite attacks and a hunger for their own kind's flesh.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your speed increases by 10 ft.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

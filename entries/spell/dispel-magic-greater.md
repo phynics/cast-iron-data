@@ -47,6 +47,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As dispel magic, but with multiple targets.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

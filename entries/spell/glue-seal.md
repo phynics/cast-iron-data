@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Makes one 5-ft. square or one object sticky.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

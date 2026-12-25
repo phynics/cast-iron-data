@@ -41,6 +41,7 @@ effects = [
 duration = "instantaneous plus 1 round (see text)"
 saving_throw = "Will negates or Will negates (harmless); see text"
 spell_resistance = "yes"
+summary = { text = "A large pulse of positive energy damages undead and bolsters living creatures.", publication = "planar-adventures", page = "34" }
 +++
 
 ::: statblock

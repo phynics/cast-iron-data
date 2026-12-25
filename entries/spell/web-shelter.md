@@ -39,6 +39,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a comfortable shelter made of webbing.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

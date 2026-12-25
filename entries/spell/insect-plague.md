@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Wasp swarms attack creatures.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

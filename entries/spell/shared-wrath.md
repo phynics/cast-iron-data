@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "As wrath, but affects multiple creatures.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

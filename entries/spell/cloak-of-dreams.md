@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Living creatures within 5 ft. fall asleep.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "1d6/level cold damage.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

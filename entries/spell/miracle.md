@@ -27,6 +27,7 @@ effects = [
 duration = "see text"
 saving_throw = "see text"
 spell_resistance = "yes"
+summary = { text = "Requests a deity's intercession.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

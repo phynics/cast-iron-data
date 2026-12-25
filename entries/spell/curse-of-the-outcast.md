@@ -36,6 +36,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Curse someone to rub people the wrong way.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

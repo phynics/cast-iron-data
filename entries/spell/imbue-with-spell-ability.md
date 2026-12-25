@@ -30,6 +30,7 @@ effects = [
 duration = "permanent until discharged (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Transfer spells to subject.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

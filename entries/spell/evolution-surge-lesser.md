@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Grants eidolon an evolution with 2 evolution points.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

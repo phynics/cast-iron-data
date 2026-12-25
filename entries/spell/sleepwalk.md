@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
+summary = { text = "Causes creature to move while asleep.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

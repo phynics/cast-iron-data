@@ -31,6 +31,7 @@ effects = [
 duration = "concentration + 1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Makes subject drowsy: -5 on Perception checks, -2 on Will saves against sleep.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

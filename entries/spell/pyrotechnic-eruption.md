@@ -32,6 +32,7 @@ effects = [
 duration = "see text"
 saving_throw = "Reflex half (see text)"
 spell_resistance = "yes"
+summary = { text = "Erupting flames burn a target several times.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

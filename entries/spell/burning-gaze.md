@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (see text)"
 spell_resistance = "yes"
+summary = { text = "1d6 fire damage to target by looking at it.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

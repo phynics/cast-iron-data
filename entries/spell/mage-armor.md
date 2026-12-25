@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Gives subject +4 armor bonus.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

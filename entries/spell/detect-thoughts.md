@@ -41,6 +41,7 @@ effects = [
 duration = "concentration, up to 1 min./level (D)"
 saving_throw = "Will negates; see text"
 spell_resistance = "no"
+summary = { text = "Allows \"listening\" to surface thoughts.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

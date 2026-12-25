@@ -33,6 +33,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Changes one page to hide its real content.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

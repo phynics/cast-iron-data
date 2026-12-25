@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Reflex negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Sheet of ice slowly spreads outward on a horizontal surface.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

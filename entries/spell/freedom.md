@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Releases creature from imprisonment.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

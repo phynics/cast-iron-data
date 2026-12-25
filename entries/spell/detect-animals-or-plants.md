@@ -30,6 +30,7 @@ effects = [
 duration = "concentration, up to 10 min./level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Detects kinds of animals or plants.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

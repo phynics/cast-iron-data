@@ -44,6 +44,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude partial, see text"
 spell_resistance = "yes"
+summary = { text = "Ray makes the subject sickened.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As monstrous physique III, with more abilities.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

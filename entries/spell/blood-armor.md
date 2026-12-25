@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your blood hardens when you are wounded, increasing your AC.", publication = "advanced-class-guide", page = "162" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Gives allies a choice of benefits.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

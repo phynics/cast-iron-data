@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You become a Medium elemental.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

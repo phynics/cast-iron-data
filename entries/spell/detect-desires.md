@@ -45,6 +45,7 @@ effects = [
 duration = "concentration, up to 1 minute/level (D)"
 saving_throw = "Will negates (see text)"
 spell_resistance = "no"
+summary = { text = "Learn what creatures desire.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

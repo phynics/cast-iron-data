@@ -34,6 +34,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Objects on cloth become embroidered.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

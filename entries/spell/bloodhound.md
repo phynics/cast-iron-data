@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gives caster the scent special ability.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

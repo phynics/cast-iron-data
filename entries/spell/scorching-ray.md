@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Ranged touch attack deals 4d6 fire damage, +1 ray/four levels (max 3).", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

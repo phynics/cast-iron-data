@@ -39,6 +39,7 @@ effects = [
 duration = "permanent until triggered, then 1 minute/level"
 saving_throw = "Will disbelief"
 spell_resistance = "yes"
+summary = { text = "As scripted hallucination, but it only appears when triggered.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

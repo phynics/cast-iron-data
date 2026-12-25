@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create an empathic bond with allies.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

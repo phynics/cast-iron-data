@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous; see text"
 saving_throw = "Fortitude partial"
 spell_resistance = "no"
+summary = { text = "Spit blinding black adder venom.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

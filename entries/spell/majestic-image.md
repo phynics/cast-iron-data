@@ -37,6 +37,7 @@ effects = [
 duration = "concentration"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "As enter image, but also gain bonuses on social skills while in the image.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

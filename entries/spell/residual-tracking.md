@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Tell creature's appearance by footprint.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

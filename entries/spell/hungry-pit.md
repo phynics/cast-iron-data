@@ -34,6 +34,7 @@ effects = [
 duration = "1 round + 1 round/level"
 saving_throw = "Reflex negates, Reflex half, see text"
 spell_resistance = "no"
+summary = { text = "As create pit, but dealing 4d6 damage to those in it as it closes.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

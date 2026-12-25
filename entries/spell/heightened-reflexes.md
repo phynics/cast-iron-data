@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Each ally in area gains a +10 bonus on one Reflex save.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Transforms raw materials into finished items.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

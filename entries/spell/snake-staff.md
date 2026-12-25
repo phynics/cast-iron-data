@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Transforms wood into snakes to fight for you.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

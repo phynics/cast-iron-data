@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "A shortbow may double as a club, or a longbow as a quarterstaff.", publication = "ultimate-combat", page = "214" }
 +++
 
 ::: statblock

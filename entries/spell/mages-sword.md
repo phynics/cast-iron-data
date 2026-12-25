@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Floating magic blade strikes opponents.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Weapon becomes +5, deals +2d6 damage against evil.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

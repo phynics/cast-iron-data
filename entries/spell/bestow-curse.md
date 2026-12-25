@@ -44,6 +44,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "-6 to an ability score; -4 on attack rolls, saves, and checks; or 50% chance of losing each action.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

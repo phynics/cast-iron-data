@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level and special (see below)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Take best of two d20 rolls.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

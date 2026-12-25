@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Magic horse appears for 1 hour/level.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

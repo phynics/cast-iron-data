@@ -40,6 +40,7 @@ effects = [
 duration = "concentration + 3 rounds (D)"
 saving_throw = "Will disbelief"
 spell_resistance = "yes"
+summary = { text = "Create a phantasm with auditory and visual effects.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

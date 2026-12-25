@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Trip one creature within range.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

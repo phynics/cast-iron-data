@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless) and Will disbelief, see text"
 spell_resistance = "see text"
+summary = { text = "Mask any flaws of or damage to a creature or object.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

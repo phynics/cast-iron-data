@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Cone of silver darts deals 1d6 piercing damage/level, less against armored targets.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

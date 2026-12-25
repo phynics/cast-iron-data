@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Magical auras become visible to you.", publication = "core-rulebook", page = "234" }
 +++
 
 ::: statblock

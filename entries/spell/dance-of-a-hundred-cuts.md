@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain +1 combat bonus/3 levels.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

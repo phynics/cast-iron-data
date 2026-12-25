@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a slippery sheet of ice on the ground.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Make one of the target's limbs useless.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

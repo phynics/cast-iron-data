@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Slough off a target's skin.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

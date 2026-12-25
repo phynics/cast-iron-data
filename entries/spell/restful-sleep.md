@@ -27,6 +27,7 @@ effects = [
 duration = "8 hours or 24 hours; see text"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Gain more hit points while sleeping.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

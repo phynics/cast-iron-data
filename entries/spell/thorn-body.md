@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your attackers take 1d6 +1 damage/level.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

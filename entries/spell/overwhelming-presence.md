@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
+summary = { text = "Creatures bow before you as if you were divine.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

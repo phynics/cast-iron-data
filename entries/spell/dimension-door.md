@@ -40,6 +40,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none and Will negates (object)"
 spell_resistance = "no and yes (object)"
+summary = { text = "Teleports you a short distance.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

@@ -42,6 +42,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Detects poison in a creature or object.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

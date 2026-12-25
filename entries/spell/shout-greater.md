@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial or Reflex negates (object); see text"
 spell_resistance = "yes (object)"
+summary = { text = "Devastating yell deals 10d6 sonic damage; stuns creatures.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

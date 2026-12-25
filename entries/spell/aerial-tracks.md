@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Track flying creatures through the air.", publication = "ultimate-intrigue", page = "195" }
 +++
 
 ::: statblock

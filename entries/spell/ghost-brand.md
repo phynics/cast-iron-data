@@ -31,6 +31,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Allow an item to transform into a brand and back.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

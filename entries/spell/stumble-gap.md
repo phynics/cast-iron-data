@@ -29,6 +29,7 @@ effects = [
 duration = "1 round + 1 round/level"
 saving_throw = "Reflex partial"
 spell_resistance = "no"
+summary = { text = "Small hole trips creatures.", publication = "advanced-players-guide", page = "198" }
 +++
 
 ::: statblock

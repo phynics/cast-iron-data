@@ -41,6 +41,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Weapons make no sound and quiet their victims.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

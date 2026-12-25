@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Acid boils burst when you are attacked.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

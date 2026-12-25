@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Subject gains 1d4 negative levels.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Trade natural armor bonus for a bonus on attacks with natural weapons.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

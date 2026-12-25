@@ -37,6 +37,7 @@ effects = [
 duration = "concentration + 1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a wall of zombies.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

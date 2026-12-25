@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level or until all beams are exhausted"
 saving_throw = "Reflex negates and Reflex half; see text"
 spell_resistance = "yes"
+summary = { text = "Beam blinds and deals 4d6 damage.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

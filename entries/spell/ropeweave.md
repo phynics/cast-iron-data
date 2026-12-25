@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create useful tools from a coil of rope.", publication = "ultimate-wilderness", page = "224" }
 +++
 
 ::: statblock

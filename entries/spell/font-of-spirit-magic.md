@@ -27,6 +27,7 @@ effects = [
 duration = "concentration + 1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "When allies cast your spirit's spells, they gain other bonuses.", publication = "advanced-class-guide", page = "168" }
 +++
 
 ::: statblock

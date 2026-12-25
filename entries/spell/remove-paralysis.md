@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Frees one or more creatures from paralysis or slow effect.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

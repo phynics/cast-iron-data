@@ -32,6 +32,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Learn a spell from the target's blood.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

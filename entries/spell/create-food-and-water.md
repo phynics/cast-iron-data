@@ -31,6 +31,7 @@ effects = [
 duration = "24 hours; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Feeds three humans (or one horse)/level.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

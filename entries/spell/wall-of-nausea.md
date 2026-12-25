@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Creatures that pass through the wall are nauseated and might fall prone.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

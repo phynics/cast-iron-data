@@ -38,6 +38,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will partial (see text)"
 spell_resistance = "yes (object)"
+summary = { text = "Interfere with nearby teleportation effects.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

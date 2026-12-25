@@ -28,6 +28,7 @@ effects = [
 duration = "up to 1 round/level"
 saving_throw = "none; see text"
 spell_resistance = "yes"
+summary = { text = "Deals 2d10 damage/round to freestanding structure.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Wall damages foes that try to enter, periodically launches lava at nearby targets.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

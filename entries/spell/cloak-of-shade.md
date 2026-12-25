@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Reduces effects of sun exposure and heat.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

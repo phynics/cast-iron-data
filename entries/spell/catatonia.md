@@ -40,6 +40,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Make a willing target appear to be dead.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

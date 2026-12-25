@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "See through the target's eyes and ears.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

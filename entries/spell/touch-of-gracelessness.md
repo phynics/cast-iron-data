@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Subject loses 1d6 + 1 Dex/two levels and is prone to falling down.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

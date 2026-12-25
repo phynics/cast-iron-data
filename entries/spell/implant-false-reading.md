@@ -29,6 +29,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none, see text"
 spell_resistance = "no"
+summary = { text = "Instill false psychic impressions into an object.", publication = "occult-adventures", page = "148" }
 +++
 
 ::: statblock

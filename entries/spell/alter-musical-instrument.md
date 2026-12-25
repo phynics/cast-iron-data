@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Make one instrument sound like a different kind of instrument.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

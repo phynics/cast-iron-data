@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous (1d4 rounds)"
 saving_throw = "Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Harm and possibly sicken good creatures.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

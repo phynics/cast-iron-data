@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Humanoid creature doubles in size.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

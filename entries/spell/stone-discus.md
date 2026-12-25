@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Flying discus deals bludgeoning or slashing damage.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

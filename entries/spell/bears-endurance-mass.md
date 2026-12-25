@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "As bear's endurance, affects one subject/level.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

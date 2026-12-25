@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Swap a focus object with a target object.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will half"
 spell_resistance = "yes"
+summary = { text = "Mentally deal 1d6 points of damage per level.", publication = "occult-adventures", page = "150" }
 +++
 
 ::: statblock

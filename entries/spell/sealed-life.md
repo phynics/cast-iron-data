@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Prevent a creature from transferring life force to or from others.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

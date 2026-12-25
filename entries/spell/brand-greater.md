@@ -30,6 +30,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "As brand, but brand glows when near your holy symbol.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

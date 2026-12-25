@@ -34,6 +34,7 @@ effects = [
 duration = "permanent; see text"
 saving_throw = "see text"
 spell_resistance = "yes; see text"
+summary = { text = "Imprisons subject within gem.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

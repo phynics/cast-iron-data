@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Subject forgets events back to last turn.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Predatory animals must successfully save or attack the target.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

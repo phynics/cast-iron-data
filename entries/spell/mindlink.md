@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Communicate a great deal of information in an instant.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

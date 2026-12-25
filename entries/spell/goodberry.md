@@ -28,6 +28,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "2d4 berries each cure 1 hp (max 8 hp/24 hours).", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

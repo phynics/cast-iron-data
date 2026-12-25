@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Kills subject and destroys remains.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

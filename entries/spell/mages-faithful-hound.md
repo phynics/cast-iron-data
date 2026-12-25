@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/caster level or until discharged, then 1 round/caster level; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Phantom dog can guard a location and attack intruders.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

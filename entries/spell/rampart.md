@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates 5-ft. thick earthen barrier.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none, see text"
 spell_resistance = "no"
+summary = { text = "Hides presence of a spell from detect magic.", publication = "advanced-players-guide", page = "200" }
 +++
 
 ::: statblock

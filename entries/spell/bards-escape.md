@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You and allies escape an emergency by teleporting to safety.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

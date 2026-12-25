@@ -40,6 +40,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Speak, read, and write a new code language.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

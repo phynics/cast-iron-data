@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous and 1 round/level (see text)"
 saving_throw = "Reflex half and Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Cone deals 1d4 per level and panics creatures.", publication = "advanced-class-guide", page = "170" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Molten metal splash weapon deals 2d6 fire damage plus ongoing damage.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

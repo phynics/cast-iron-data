@@ -28,6 +28,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Undead creature obeys your commands.", publication = "core-rulebook", page = "234" }
 +++
 
 ::: statblock

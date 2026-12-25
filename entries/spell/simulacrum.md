@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates partially real double of a creature.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

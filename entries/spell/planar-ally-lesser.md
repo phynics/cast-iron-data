@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Exchange services with a 6 HD extraplanar creature.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

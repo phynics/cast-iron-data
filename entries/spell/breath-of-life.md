@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless) or Will half, see text"
 spell_resistance = "yes (harmless) or yes, see text"
+summary = { text = "Cures 5d8 damage + 1/level and restores life to recently slain creatures.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

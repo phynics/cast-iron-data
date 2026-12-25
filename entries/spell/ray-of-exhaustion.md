@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude partial; see text"
 spell_resistance = "yes"
+summary = { text = "Ray makes subject exhausted.", publication = "core-rulebook", page = "234" }
 +++
 
 ::: statblock

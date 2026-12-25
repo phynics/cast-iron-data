@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As lesser object possession, but with a larger object.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

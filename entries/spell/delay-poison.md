@@ -43,6 +43,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Stops poison from harming subject for 1 hour/level.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

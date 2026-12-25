@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates undead skeletons and zombies.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

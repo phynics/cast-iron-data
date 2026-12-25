@@ -26,6 +26,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Wizard only. Recalls spell of 5th level or lower.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

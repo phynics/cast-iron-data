@@ -45,6 +45,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless) or Will negates (harmless, object)"
 spell_resistance = "yes (harmless) or yes (harmless, object)"
+summary = { text = "Subject is invisible for 1 min./level or until it attacks.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

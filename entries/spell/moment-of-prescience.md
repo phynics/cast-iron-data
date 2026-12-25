@@ -30,6 +30,7 @@ effects = [
 duration = "1 hour/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You gain +1/level insight bonus on single attack roll, check, or save.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "up to 1 round/level (see description)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Make a skill check using another's ranks.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

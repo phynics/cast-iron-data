@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates a planar conjunction that slows movement, penalizes AC and Reflex saves, and imposes a miss chance on ranged attacks.", publication = "occult-adventures", page = "151" }
 +++
 
 ::: statblock

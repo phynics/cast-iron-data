@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Turns centipedes, scorpions, or spiders into giant vermin.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

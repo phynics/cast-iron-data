@@ -35,6 +35,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+20 on your next attack roll.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

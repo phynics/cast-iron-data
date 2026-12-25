@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will disbelief, then Fortitude partial; see text"
 spell_resistance = "yes"
+summary = { text = "Fearsome illusion kills subject or deals 3d6 damage.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

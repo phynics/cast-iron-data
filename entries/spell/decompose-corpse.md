@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous or 1 minute; see text"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Turn corpse into clean skeleton.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

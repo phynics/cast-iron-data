@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "no"
+summary = { text = "Haunt answers one question/2 levels.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

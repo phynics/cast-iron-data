@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Gives one willing subject a new form.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

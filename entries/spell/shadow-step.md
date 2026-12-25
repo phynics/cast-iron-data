@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Teleport from one shadow to another.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

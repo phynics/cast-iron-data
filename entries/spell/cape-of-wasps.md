@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Wasp swarm defends or carries you.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

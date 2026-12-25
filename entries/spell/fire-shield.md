@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creatures attacking you take fire damage; you're protected from heat or cold.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

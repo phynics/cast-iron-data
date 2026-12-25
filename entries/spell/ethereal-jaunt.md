@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You become ethereal for 1 round/level.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

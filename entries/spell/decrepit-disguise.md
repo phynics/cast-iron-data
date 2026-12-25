@@ -35,6 +35,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none (object) or Will disbelief (if interacted with)"
 spell_resistance = "no"
+summary = { text = "Make an object seem worthless.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

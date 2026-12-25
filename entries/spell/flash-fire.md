@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object), see text"
 spell_resistance = "yes (object)"
+summary = { text = "Ammunition in the targeted firearm creates a tremendous flash capable of blinding the weapon's bearer and those around him.", publication = "ultimate-combat", page = "218" }
 +++
 
 ::: statblock

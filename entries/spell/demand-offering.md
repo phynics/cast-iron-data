@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous or 1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Make a creature give you an object it's holding.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain DR 10/slashing, increases reach 10 ft., and breathe water.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

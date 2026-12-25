@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Reflex negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Wave boosts creature's speed.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

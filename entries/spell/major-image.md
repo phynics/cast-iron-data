@@ -40,6 +40,7 @@ effects = [
 duration = "concentration + 3 rounds"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
+summary = { text = "As silent image, plus sound, smell, and thermal effects.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "special, see below"
 spell_resistance = "special, see below"
+summary = { text = "Empowers bombs you throw with a ward that deals lightning damage each time those damaged by the bomb move more than 5 feet.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

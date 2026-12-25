@@ -28,6 +28,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "You can see invisible creatures and objects within 30 feet of you.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

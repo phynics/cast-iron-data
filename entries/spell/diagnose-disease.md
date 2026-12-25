@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Detect and identify diseases.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "see text"
 spell_resistance = "see text"
+summary = { text = "Array of magic effects protect area.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

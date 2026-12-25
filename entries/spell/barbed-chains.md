@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will partial (see text)"
 spell_resistance = "no"
+summary = { text = "Hellish chains attack and cause a target to become shaken.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

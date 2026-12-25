@@ -47,6 +47,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "As invisibility, but subject can attack and stay invisible.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

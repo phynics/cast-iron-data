@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Subject is sickened and has -4 Dex.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

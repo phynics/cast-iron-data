@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level and instantaneous (see text)"
 saving_throw = "Fortitude negates"
 spell_resistance = "no"
+summary = { text = "Cloud infects creatures like contagion.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

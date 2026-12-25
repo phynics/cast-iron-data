@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "no and yes; see text"
+summary = { text = "As lesser planar binding, but up to 18 HD.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

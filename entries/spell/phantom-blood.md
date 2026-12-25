@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain temporary hp if Con loss would knock you out or kill you.", publication = "advanced-class-guide", page = "162" }
 +++
 
 ::: statblock

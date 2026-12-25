@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Tree branches attack opponents.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

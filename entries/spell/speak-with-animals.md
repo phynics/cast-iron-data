@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You can communicate with animals.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

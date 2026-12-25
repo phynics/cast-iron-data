@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Target takes Dex and Con damage.", publication = "ultimate-magic", page = "201" }
 +++
 
 ::: statblock

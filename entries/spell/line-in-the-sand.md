@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Increase your attacks of opportunity per round.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Targets are panicked, and you gain temporary hit points.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude half"
 spell_resistance = "yes"
+summary = { text = "Deals 1d6/level damage within 30 ft.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

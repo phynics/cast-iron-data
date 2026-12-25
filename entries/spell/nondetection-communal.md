@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "As nondetection, but you may divide the duration among creatures touched.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

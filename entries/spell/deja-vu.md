@@ -34,6 +34,7 @@ effects = [
 duration = "2 rounds"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Make a creature repeat its actions.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

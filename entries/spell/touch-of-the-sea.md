@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Swim speed becomes 30 ft.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

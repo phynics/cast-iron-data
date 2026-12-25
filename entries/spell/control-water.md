@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none; see text"
 spell_resistance = "no"
+summary = { text = "Raises or lowers bodies of water.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

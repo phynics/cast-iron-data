@@ -34,6 +34,7 @@ effects = [
 duration = "see text"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "yes"
+summary = { text = "Mimics evocation below 5th level, but only 20% real.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

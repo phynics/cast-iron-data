@@ -26,6 +26,7 @@ effects = [
 duration = "1 round/level (d); see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Bonus damage for moving on mount.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

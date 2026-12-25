@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Allows the use of lay on hands while falling unconscious.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

@@ -40,6 +40,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target uses your Knowledge (nobility) ranks.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

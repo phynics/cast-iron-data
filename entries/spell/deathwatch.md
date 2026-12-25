@@ -30,6 +30,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Reveals how near death subjects within 30 ft. are.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

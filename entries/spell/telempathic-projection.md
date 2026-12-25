@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Alter the target's attitude or give bonuses to those interacting with the target.", publication = "occult-adventures", page = "148" }
 +++
 
 ::: statblock

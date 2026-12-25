@@ -38,6 +38,7 @@ effects = [
 duration = "up to 1 hour/level plus 1d6 rounds (D); see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Set one of a list of contingencies for your demise.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

@@ -48,6 +48,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Cancels one magical spell or effect.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

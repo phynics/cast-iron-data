@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Touch slows target, 1d4 Dex damage.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

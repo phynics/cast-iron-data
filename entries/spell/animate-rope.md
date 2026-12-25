@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Makes a rope move at your command.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

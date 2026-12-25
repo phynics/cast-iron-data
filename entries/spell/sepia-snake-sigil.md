@@ -34,6 +34,7 @@ effects = [
 duration = "permanent or until discharged; until released or 1d4 days + 1 day/level; see text"
 saving_throw = "Reflex negates"
 spell_resistance = "no"
+summary = { text = "Creates a snake-shaped text symbol that immobilizes reader.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

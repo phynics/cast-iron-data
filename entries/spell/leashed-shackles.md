@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Reflex negates"
 spell_resistance = "yes"
+summary = { text = "Target is restricted to a specific location.", publication = "ultimate-magic", page = "200" }
 +++
 
 ::: statblock

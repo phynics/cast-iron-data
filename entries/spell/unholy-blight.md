@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous (1d4 rounds); see text"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Harms and sickens good creatures (1d8 damage/2 levels).", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

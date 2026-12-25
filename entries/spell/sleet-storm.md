@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Hampers vision and movement.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

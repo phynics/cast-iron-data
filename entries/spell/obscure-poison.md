@@ -41,6 +41,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Make it harder to detect a poison or a venomous creature.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

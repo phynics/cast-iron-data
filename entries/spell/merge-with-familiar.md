@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Merge the body of your familiar or spirit animal into your own.", publication = "ultimate-wilderness", page = "225" }
 +++
 
 ::: statblock

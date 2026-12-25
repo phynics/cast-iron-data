@@ -44,6 +44,7 @@ effects = [
 duration = "10 min./level or until discharged"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Absorbs 12 points/level of damage from one kind of energy.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

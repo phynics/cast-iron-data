@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Attempt to weaken a corruption's effect at risk to yourself.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

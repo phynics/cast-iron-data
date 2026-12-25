@@ -40,6 +40,7 @@ effects = [
 duration = "1 min./level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Gives +4 bonus on attack rolls, saves, skill checks; immunity to fear; temporary hp.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

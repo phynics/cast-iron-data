@@ -42,6 +42,7 @@ effects = [
 duration = "2 hours/level; see text"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subjects can breathe underwater.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

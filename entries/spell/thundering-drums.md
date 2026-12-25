@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "1d8 damage/level and knocked prone.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

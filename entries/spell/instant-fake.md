@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
+summary = { text = "Provide a short-term replica of an object.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+2 AC, +2 on saves vs. undead.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

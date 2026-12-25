@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Provides useful advice for specific proposed actions.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

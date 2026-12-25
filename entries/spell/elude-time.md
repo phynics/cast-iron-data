@@ -28,6 +28,7 @@ effects = [
 duration = "up to 1 minute/level; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Puts you in temporary suspended animation.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

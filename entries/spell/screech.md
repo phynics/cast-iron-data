@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Foes provoke attacks of opportunity.", publication = "advanced-players-guide", page = "200" }
 +++
 
 ::: statblock

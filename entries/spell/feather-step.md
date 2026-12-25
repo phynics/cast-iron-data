@@ -31,6 +31,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Ignore movement penalty in difficult terrain.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

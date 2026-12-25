@@ -31,6 +31,7 @@ effects = [
 duration = "permanent until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Prepared object appears in your hand.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

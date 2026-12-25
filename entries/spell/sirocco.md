@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude partial, see text"
 spell_resistance = "yes"
+summary = { text = "Hot wind does 4d6 damage, fatigues those damaged, and knocks creatures prone.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

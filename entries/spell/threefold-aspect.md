@@ -28,6 +28,7 @@ effects = [
 duration = "24 hours (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Appear older or younger.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Construct gains fast healing 5.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will half"
 spell_resistance = "yes"
+summary = { text = "Deals 1d8 damage + 1/level, affects 1 subject/level.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

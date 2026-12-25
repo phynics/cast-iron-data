@@ -28,6 +28,7 @@ effects = [
 duration = "7 days or 7 months (d); see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates 1d4+2 shambling mounds to fight for you.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

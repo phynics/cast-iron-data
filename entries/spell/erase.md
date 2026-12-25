@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Mundane or magical writing vanishes.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

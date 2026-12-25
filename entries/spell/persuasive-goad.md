@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous and 1 minute"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Target takes 1d6 nonlethal damage; you gain an Intimidate bonus.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

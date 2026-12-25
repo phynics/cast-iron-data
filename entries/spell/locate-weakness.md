@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You roll damage twice when you roll damage for a critical hit and take the best damage.", publication = "ultimate-combat", page = "215" }
 +++
 
 ::: statblock

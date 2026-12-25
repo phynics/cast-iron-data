@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Adamantine bullets intercept firearm attacks.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

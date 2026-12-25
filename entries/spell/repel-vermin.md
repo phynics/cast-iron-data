@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none or Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Insects, spiders, and other vermin stay 10 ft. away.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

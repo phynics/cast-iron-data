@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "One natural weapon of subject creature gets +1 on attack and damage rolls.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

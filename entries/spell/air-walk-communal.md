@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "As air walk, but you may divide the duration among creatures touched.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

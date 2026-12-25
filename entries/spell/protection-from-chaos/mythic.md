@@ -14,4 +14,5 @@ page = "104"
 kind = "none"
 +++
 
-As mythic protection from evil, except against chaotic creatures.
+As [mythic protection from evil](ref/spell/protection-from-evil/mythic), except against chaotic
+creatures.

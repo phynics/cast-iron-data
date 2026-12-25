@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Swap one rage power for another.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

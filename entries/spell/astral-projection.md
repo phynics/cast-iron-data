@@ -32,6 +32,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Projects you and others onto Astral Plane.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

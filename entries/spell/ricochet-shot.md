@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level or until discharged"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Imbues a projectile weapon to give its ammunition the ability to ricochet.", publication = "ultimate-combat", page = "217" }
 +++
 
 ::: statblock

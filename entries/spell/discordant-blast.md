@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "3d6 sonic damage in 10-ft. burst or 30-ft. cone can also bull rush creatures.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

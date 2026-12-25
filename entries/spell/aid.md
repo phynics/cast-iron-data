@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "+1 on attack rolls and saves against fear, 1d8 temporary hp +1/level (max +10).", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As arcane sight, but also reveals magic effects on creatures and objects.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

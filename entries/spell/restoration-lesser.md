@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Dispels magical ability penalty or repairs 1d4 ability damage.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

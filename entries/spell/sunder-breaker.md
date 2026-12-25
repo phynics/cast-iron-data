@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (d) or until discharged"
 saving_throw = "Will negates (harmless) and see text"
 spell_resistance = "yes (harmless) and see text"
+summary = { text = "The next weapon that sunders an item belonging to the target takes damage.", publication = "advanced-class-guide", page = "166" }
 +++
 
 ::: statblock

@@ -47,6 +47,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Use change shape as a swift action and surprise foes.", publication = "horror-adventures", page = "98" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As siege of trees, but can transform Huge and Gargantuan trees into arboreal catapults of the same size.", publication = "ultimate-combat", page = "214" }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous (1 round); see text"
 saving_throw = "Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Harm and possibly daze chaotic creatures.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

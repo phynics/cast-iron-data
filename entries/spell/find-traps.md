@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Notice traps as a rogue does.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

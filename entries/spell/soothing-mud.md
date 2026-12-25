@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create restorative mud that heals hit point and ability damage.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

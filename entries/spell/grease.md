@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Makes 10-ft. square or one object slippery.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

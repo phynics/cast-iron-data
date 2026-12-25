@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none, see text"
 spell_resistance = "yes (harmless)"
+summary = { text = "One ally/level polymorphs into chosen animal.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target becomes nauseated and nearby creatures become fascinated.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject treads on water as if solid.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

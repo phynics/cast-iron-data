@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You surround yourself with disturbing illusions.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

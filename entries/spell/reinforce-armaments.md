@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Temporarily mitigates the fragile quality in targeted weapon or armor.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

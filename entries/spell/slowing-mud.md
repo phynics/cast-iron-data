@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (see text)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Targets are covered in mud that blinds them and acts like slow.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

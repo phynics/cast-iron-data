@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
+summary = { text = "Outlines subject, produces light.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

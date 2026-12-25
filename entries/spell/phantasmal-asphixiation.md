@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will disbelief, then Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Trick a creature into thinking it can't breathe.", publication = "horror-adventures", page = "102" }
 +++
 
 ::: statblock

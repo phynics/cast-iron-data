@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Opens or closes small or light things.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

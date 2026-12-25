@@ -39,6 +39,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Pain encourages an outsider to obey you.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

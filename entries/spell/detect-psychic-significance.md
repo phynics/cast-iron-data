@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Find psychically charged items.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

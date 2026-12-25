@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Increase construct hardness or DR.", publication = "ultimate-magic", page = "202" }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Creates a small pocket of air around your head or an object.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

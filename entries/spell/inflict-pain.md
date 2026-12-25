@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will partial, see text"
 spell_resistance = "yes"
+summary = { text = "Target takes a -4 penalty on attack rolls, skill checks, and ability checks.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

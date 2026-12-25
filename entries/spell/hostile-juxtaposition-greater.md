@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level or until discharged"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "You may target one creature for every four of your caster levels.", publication = "ultimate-combat", page = "219" }
 +++
 
 ::: statblock

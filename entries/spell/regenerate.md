@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject's severed limbs grow back, cures 4d8 damage +1/level (max +35).", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

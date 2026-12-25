@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grants bonuses against death spells and negative energy.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

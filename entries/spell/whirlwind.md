@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Reflex negates; see text"
 spell_resistance = "yes"
+summary = { text = "Cyclone deals damage and can pick up creatures.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

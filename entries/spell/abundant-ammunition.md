@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Replaces nonmagical ammunition every round.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

@@ -26,6 +26,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Take damage for an ally for many rounds.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

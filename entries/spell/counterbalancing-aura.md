@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "see text"
 spell_resistance = "yes"
+summary = { text = "Targets gain +4 to AC and saves; resist attacks and spells from neutral creatures.", publication = "planar-adventures", page = "35" }
 +++
 
 ::: statblock

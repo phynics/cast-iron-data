@@ -29,6 +29,7 @@ effects = [
 duration = "1d4+1 rounds (apparent time); see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You act freely for 1d4+1 rounds.", publication = "core-rulebook", page = "239" }
 +++
 
 ::: statblock

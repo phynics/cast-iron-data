@@ -38,6 +38,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Cause the target to avoid an object or location.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

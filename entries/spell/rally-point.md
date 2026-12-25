@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Square gives good creatures bonuses.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

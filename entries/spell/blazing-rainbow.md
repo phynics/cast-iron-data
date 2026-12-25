@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level or until discharged (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create bow with brilliant energy arrows or a bridge that helps allies and hinders opponents.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Oak becomes treant guardian.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "1 day/level or until completed"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As suggestion, but triggered only and target doesn't remember the suggestion.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

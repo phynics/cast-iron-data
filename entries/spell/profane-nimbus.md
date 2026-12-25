@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Unholy energy damages good creatures that attack you and protects you from good attacks.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

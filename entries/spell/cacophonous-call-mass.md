@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Nauseates multiple targets.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

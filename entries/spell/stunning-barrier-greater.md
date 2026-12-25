@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level or until discharged"
 saving_throw = "none and Will negates (see text)"
 spell_resistance = "no and yes (see text)"
+summary = { text = "Magical field grants a +2 bonus to AC and on saves, and stuns multiple creatures attacking you.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Gives an object the broken condition.", publication = "advanced-players-guide", page = "198" }
 +++
 
 ::: statblock

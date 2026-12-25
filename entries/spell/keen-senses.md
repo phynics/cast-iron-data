@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Gain +2 Perception and low-light vision.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

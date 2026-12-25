@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target gains a 25% chance to treat critical hits and sneak attacks as normal hits.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

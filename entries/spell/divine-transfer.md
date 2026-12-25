@@ -26,6 +26,7 @@ effects = [
 duration = "instantaneous + 1 round/level (see text)"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Transfer hit points and give DR/evil to target creature.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

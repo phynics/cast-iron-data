@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will half"
 spell_resistance = "yes"
+summary = { text = "Punish creatures for evil spells they know or that affect them.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

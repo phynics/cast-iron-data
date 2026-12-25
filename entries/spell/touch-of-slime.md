@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Touch infests a target with green slime.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

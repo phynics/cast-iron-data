@@ -30,6 +30,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Conjure an opulent mansion several stories tall.", publication = "ultimate-intrigue", page = "199" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 round + 1 round/level"
 saving_throw = "Reflex negates, see text"
 spell_resistance = "no"
+summary = { text = "Creates a pit with acid at the bottom.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

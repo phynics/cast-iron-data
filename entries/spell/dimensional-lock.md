@@ -32,6 +32,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Teleportation and interplanar travel blocked for 1 day/level.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

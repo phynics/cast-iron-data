@@ -45,6 +45,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As vermin shape, but Tiny or Large.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

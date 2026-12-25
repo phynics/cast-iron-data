@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Hail deals 5d6 damage in cylinder 40 ft. across.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

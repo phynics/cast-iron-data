@@ -26,6 +26,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Smited creature takes damage when it attacks.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

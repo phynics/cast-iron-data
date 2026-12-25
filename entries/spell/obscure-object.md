@@ -38,6 +38,7 @@ effects = [
 duration = "8 hours (D)"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Masks object against scrying.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Creates a floating chain of force.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

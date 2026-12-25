@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your size increases, and you gain bonuses in combat.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates 1d4+2 temporary wood golems to fight for you.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

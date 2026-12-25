@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Kills 1d4/level HD of creatures.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

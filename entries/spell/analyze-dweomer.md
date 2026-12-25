@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none or Will negates; see text"
 spell_resistance = "no"
+summary = { text = "Reveals magical aspects of subject.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

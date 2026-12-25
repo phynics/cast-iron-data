@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Transfer your paladin or antipaladin auras to another creature.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

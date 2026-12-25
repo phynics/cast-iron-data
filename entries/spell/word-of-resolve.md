@@ -26,6 +26,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Ally rerolls a save against charm or fear.", publication = "ultimate-magic", page = "200" }
 +++
 
 ::: statblock

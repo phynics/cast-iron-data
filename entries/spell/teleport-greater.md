@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none and Will negates (object)"
 spell_resistance = "no and yes (object)"
+summary = { text = "As teleport, but no range limit and no off-target arrival.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As forbid action, but 1 creature/level.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

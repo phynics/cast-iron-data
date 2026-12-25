@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Creates torrent of water that bull rushes any creature in its path.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

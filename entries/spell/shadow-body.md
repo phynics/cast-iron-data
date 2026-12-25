@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turn your body into a living shadow.", publication = "occult-adventures", page = "154" }
 +++
 
 ::: statblock

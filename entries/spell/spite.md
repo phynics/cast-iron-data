@@ -27,6 +27,7 @@ effects = [
 duration = "1 hour/level (d) or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Inflict touch spell upon creature that attacks you.", publication = "advanced-players-guide", page = "200" }
 +++
 
 ::: statblock

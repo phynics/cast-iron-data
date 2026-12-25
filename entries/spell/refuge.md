@@ -33,6 +33,7 @@ effects = [
 duration = "permanent until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Alters item to transport its possessor to your abode.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

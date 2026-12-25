@@ -37,6 +37,7 @@ effects = [
 duration = "permanent until discharged (see text)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target gains a message that can be given only to its intended recipient.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

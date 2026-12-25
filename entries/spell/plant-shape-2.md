@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turns you into a Large plant creature.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

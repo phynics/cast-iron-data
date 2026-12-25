@@ -44,6 +44,7 @@ effects = [
 duration = "10 min./level or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grants DR 10/adamantine.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

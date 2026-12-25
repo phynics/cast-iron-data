@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain a climb speed and a swim speed of 10 ft. for a time.", publication = "advanced-class-guide", page = "162" }
 +++
 
 ::: statblock

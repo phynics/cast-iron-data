@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless, object); see text"
 spell_resistance = "yes (harmless, object)"
+summary = { text = "Melee weapon destroys undead.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

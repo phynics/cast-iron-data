@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates 2 gallons/level of pure water.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

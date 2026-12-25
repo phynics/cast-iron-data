@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous/10 minutes per hd of subject; see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Kills dying creature; you gain 1d8 temporary hp, +2 to Str, and +1 caster level.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

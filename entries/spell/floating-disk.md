@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates 3-ft.-diameter horizontal disk that holds 100 lbs./level.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+4 Str and Dex, +2 bonus on trip attacks.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

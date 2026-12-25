@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Call forth disturbing mirror images.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

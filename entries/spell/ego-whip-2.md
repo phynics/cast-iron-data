@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "As ego whip I, but a -4 penalty and staggered for 1d4 rounds.", publication = "occult-adventures", page = "151" }
 +++
 
 ::: statblock

@@ -40,6 +40,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grants ability to walk on walls and ceilings.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

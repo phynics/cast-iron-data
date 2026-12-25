@@ -37,6 +37,7 @@ effects = [
 duration = "30 minutes and 2d6 rounds; see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Subjects in fog get -10 to Wis and Will checks.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

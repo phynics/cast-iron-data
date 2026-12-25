@@ -37,6 +37,7 @@ effects = [
 duration = "concentration, up to 1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Calms creatures, negating emotion effects.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

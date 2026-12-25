@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Convince target that a nearby creature knows her greatest secret.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

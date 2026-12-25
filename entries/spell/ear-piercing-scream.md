@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous; see text"
 saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Deal sonic damage and daze target.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

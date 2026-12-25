@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Slaughter creatures in a line.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

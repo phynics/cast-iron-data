@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level or until discharged (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Store electricity attacks used against you and release the energy as a touch attack.", publication = "advanced-class-guide", page = "162" }
 +++
 
 ::: statblock

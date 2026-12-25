@@ -28,6 +28,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You gain two additional attacks of opportunity for 1 round.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

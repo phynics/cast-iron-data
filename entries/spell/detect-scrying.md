@@ -38,6 +38,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Alerts you to magical eavesdropping.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

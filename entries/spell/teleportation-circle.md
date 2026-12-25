@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Teleports creatures inside circle.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

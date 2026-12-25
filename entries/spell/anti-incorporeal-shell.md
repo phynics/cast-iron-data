@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Incorporeal creatures stay 10 ft. away from you.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

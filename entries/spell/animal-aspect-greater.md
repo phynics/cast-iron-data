@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "As animal aspect, but you gain two animal qualities.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

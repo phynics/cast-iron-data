@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target gains a burrow speed of 15.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

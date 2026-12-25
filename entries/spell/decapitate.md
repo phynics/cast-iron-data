@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Turn a critical hit into a decapitation.", publication = "horror-adventures", page = "101" }
 +++
 
 ::: statblock

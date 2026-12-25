@@ -38,6 +38,7 @@ effects = [
 duration = "concentration"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "5-pound telekinesis.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock
