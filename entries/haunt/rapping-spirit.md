@@ -2,10 +2,13 @@
 id = "ref/haunt/rapping-spirit"
 kind = "haunt"
 title = "Rapping Spirit"
-source_ids = ["occult-adventures", "occult-mysteries"]
+source_ids = ["pathfinder-43-haunting-of-harrowstone", "occult-adventures", "occult-mysteries"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rapping_spirit", path = "json/haunts.json" },
 ]
+[[sources]]
+publication = "pathfinder-43-haunting-of-harrowstone"
+page = "65"
 [[sources]]
 publication = "occult-adventures"
 page = "230"
