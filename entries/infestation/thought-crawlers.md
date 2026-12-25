@@ -1,8 +1,9 @@
 +++
 id = "ref/infestation/thought-crawlers"
-kind = "rule"
+kind = "affliction"
 title = "Thought Crawlers"
 source_ids = ["numeria-land-of-fallen-stars"]
+tags = ["infestation"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "thought_crawlers", path = "json/infestations.json" },
 ]
@@ -14,17 +15,14 @@ page = "25"
 kind = "none"
 +++
 
-**Type:** Infestation (nanite, injury)
-
-**Save:** Fortitude DC 16
-
-**Onset:** 1 day
-
-**Frequency:** 1/day
-
-**Effect:** Intelligence damage 1d2, Wisdom damage 1d2, and see below
-
-**Cure:** 3 consecutive saves
+::: statblock
+Type: Infestation (nanite, injury)
+Save: Fortitude DC 16
+Onset: 1 day
+Frequency: 1/day
+Effect: Intelligence damage 1d2, Wisdom damage 1d2, and see below
+Cure: 3 consecutive saves
+:::
 
 These parasitic worms live in cerebrospinal fluid. Their microscopic eggs can be carried on the wind
 or coated on a weapon, and enter the body though exposed nerves, such as those in injured skin. Once
