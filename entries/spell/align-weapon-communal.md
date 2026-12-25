@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "As align weapon, but you can divide the duration among weapons touched.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

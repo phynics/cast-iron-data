@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Animate and possess your own skin as if it were a separate creature.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

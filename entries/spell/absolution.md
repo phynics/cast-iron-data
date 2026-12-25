@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Removes enchantments and forgives actions taken under their effects.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

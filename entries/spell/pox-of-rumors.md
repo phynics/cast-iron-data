@@ -38,6 +38,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates, then Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Curse a creature to attract nasty rumors.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

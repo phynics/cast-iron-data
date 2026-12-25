@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Hastens targeted poison's onset.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

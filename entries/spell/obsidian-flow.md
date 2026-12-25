@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex partial, see text"
 spell_resistance = "no"
+summary = { text = "Converts the surface of the ground into molten glass.", publication = "ultimate-combat", page = "213" }
 +++
 
 ::: statblock

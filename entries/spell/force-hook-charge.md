@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Hook of force drags you to the target.", publication = "ultimate-magic", page = "200" }
 +++
 
 ::: statblock

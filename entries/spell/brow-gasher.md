@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level or until discharged"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Slashing weapon deals bleed damage to an opponent's head.", publication = "ultimate-combat", page = "214" }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Reflex partial (see text)"
 spell_resistance = "no"
+summary = { text = "As entangle, plus plants make ranged attacks.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

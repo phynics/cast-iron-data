@@ -28,6 +28,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain ability to follow the trail of the aura of an alignment.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

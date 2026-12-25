@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous and 2 rounds; see text"
 saving_throw = "Reflex half (see text)"
 spell_resistance = "no"
+summary = { text = "Burst deals 1d6 acid/level and lingers.", publication = "ultimate-magic", page = "202" }
 +++
 
 ::: statblock

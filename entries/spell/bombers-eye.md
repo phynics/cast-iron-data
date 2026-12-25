@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Increases thrown weapon range; +1 attack.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

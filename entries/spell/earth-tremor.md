@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half (see text)"
 spell_resistance = "no"
+summary = { text = "Unleash a tremor that creates difficult terrain and can knock foes down and damage them.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

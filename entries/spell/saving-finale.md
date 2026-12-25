@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject rerolls failed saving throw.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

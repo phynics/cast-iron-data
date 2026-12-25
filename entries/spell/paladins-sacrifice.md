@@ -26,6 +26,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Take the damage and effects for another creature.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

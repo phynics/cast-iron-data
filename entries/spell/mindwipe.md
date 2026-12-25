@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous; see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Erase a portion of the target's mind and experiences, inflicting negative levels.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "concentration + 2 rounds"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Spirits cause wracking pain to listeners.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

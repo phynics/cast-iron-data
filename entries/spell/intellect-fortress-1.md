@@ -26,6 +26,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Suppress emotion and fear effects in a 20-ft. radius as an immediate action.", publication = "occult-adventures", page = "151" }
 +++
 
 ::: statblock

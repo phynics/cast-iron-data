@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grant your mount angelic wings.", publication = "ultimate-wilderness", page = "224" }
 +++
 
 ::: statblock

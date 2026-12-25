@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As fire shield, except attackers take negative energy damage and attacks heal you.", publication = "advanced-class-guide", page = "167" }
 +++
 
 ::: statblock

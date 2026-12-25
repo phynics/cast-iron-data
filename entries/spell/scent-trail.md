@@ -27,6 +27,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Leave trail for allies to follow.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

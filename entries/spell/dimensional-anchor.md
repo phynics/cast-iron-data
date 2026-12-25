@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "yes (object)"
+summary = { text = "Bars extradimensional movement.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

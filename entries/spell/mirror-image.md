@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates decoy duplicates of you (1d4 + 1 per three levels, max 8).", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

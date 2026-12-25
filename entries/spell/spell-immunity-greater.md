@@ -31,6 +31,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "As spell immunity, but up to 8th-level spells.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

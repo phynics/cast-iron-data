@@ -39,6 +39,7 @@ effects = [
 duration = "concentration"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Weapons are keen while you concentrate.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

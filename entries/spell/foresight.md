@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none or Will negates (harmless)"
 spell_resistance = "no or yes (harmless)"
+summary = { text = "\"Sixth sense\" warns of impending danger.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

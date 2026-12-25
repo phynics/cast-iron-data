@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Temporarily change a target into an animal, elemental, fey, humanoid, monstrous humanoid, or vermin.", publication = "ultimate-wilderness", page = "226" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (d) (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As undead anatomy III, but with more abilities.", publication = "ultimate-magic", page = "203" }
 +++
 
 ::: statblock

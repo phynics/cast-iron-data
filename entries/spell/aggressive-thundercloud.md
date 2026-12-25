@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Reflex negates"
 spell_resistance = "yes"
+summary = { text = "Flying storm cloud deals 3d6 electricity damage.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

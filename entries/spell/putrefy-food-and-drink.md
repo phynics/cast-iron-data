@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Makes food and water inedible.", publication = "advanced-players-guide", page = "200" }
 +++
 
 ::: statblock

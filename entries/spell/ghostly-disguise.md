@@ -40,6 +40,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You look like a ghost of yourself.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

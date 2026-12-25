@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject gains 1 temporary hp.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

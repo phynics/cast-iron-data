@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Touch delivers 1d6/level electricity damage (max 5d6).", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

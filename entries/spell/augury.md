@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Learns whether an action will be good or bad.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

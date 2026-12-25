@@ -38,6 +38,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target compelled to help injured ally.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

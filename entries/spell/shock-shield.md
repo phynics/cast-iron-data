@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "A shield of force protects you until you dismiss it in an explosion of electricity.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

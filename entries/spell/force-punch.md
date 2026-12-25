@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Target takes 1d4 force damage per level and is pushed away.", publication = "ultimate-magic", page = "200" }
 +++
 
 ::: statblock

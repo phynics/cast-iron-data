@@ -42,6 +42,7 @@ effects = [
 duration = "1 round; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Delivers short message anywhere, instantly.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

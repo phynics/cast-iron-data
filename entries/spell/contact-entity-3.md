@@ -41,6 +41,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Ask very powerful eldritch entities to find and converse with you, or they may reply telepathically.", publication = "horror-adventures", page = "104" }
 +++
 
 ::: statblock

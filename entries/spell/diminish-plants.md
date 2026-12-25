@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Reduces size or blights growth of normal plants.", publication = "core-rulebook", page = "232" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Subject loses actions for 1 round/level.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

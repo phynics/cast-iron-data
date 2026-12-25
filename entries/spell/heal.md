@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Cures 10 points/level damage, all diseases and mental conditions.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

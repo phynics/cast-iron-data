@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Boosts attack bonus with each hit.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

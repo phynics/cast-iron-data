@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level; see text"
 saving_throw = "Reflex partial"
 spell_resistance = "yes"
+summary = { text = "Thick ice holds and damages the target.", publication = "ultimate-magic", page = "202" }
 +++
 
 ::: statblock

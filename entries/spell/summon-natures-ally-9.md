@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summons creature to fight.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous; see text"
 saving_throw = "Fortitude negates; see text"
 spell_resistance = "yes"
+summary = { text = "Touch deals 1d3 Con damage 1/round for 6 rounds.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "10-ft.-radius field hedges out living creatures.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

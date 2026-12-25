@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Reflex partial or Reflex negates (see text)"
 spell_resistance = "no"
+summary = { text = "Fill an area with invisible shards that slow movement and damage creatures.", publication = "occult-adventures", page = "149" }
 +++
 
 ::: statblock

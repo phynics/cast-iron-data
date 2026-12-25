@@ -27,6 +27,7 @@ effects = [
 duration = "1 day/level (d) or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Extract doesn't come into effect until you want it to.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+1 attack and damage against target creature.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

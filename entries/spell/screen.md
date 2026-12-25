@@ -30,6 +30,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none or Will disbelief (if interacted with); see text"
 spell_resistance = "no"
+summary = { text = "Illusion hides area from vision and scrying.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

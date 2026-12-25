@@ -33,6 +33,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
+summary = { text = "Wall, floor, or ceiling looks real, but anything can pass through.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

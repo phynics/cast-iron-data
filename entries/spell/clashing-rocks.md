@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex partial, see text"
 spell_resistance = "no"
+summary = { text = "20d6 damage to target creature.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

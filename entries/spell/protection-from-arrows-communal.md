@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "As protection from arrows, but you may divide the duration among creatures touched.", publication = "ultimate-combat", page = "220" }
 +++
 
 ::: statblock

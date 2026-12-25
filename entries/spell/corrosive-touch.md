@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Touch attack deals 1d4 acid/level.", publication = "ultimate-magic", page = "200" }
 +++
 
 ::: statblock

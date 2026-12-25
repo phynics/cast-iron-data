@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "As fox's cunning, affects 1 subject/level.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

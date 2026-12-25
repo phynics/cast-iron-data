@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As possession, but your body vanishes.", publication = "occult-adventures", page = "150" }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
+summary = { text = "Makes one type of terrain appear like another (field as forest, or the like).", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

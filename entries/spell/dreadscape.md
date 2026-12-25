@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Surroundings and unfamiliar creatures seem like something out of a nightmare.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

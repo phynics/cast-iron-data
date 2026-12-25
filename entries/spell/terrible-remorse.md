@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Creature is compelled to harm itself.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

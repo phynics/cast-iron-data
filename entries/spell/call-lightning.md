@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Calls down lightning bolts (3d6 per bolt) from sky.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

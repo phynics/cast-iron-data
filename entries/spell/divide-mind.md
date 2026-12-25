@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Partition your mind, allowing you to roll twice on Will saves and Int checks, and to take extra mental actions.", publication = "occult-adventures", page = "152" }
 +++
 
 ::: statblock

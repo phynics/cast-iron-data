@@ -32,6 +32,7 @@ effects = [
 duration = "permanent or 1 round/level (see text)"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Target is permanently shaken and sickened, and may gain a spellblight.", publication = "ultimate-magic", page = "202" }
 +++
 
 ::: statblock

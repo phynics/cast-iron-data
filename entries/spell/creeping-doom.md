@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude partial, see text"
 spell_resistance = "no"
+summary = { text = "Swarms of centipedes attack at your command.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

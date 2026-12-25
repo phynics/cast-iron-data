@@ -26,6 +26,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Wizard only. Prepare extra spells or retain one just cast.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

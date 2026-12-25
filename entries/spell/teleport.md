@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none and Will negates (object)"
 spell_resistance = "no and yes (object)"
+summary = { text = "Instantly transports you as far as 100 miles per level.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

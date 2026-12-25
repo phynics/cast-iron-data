@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "One animal doubles in size.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

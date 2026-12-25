@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Reflex negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Rolling ball of fire deals 6d6 fire damage and ignites targets.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

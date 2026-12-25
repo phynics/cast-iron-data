@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Compels the target to look only at you for the duration of the spell.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain +10 on a monster Knowledge check.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

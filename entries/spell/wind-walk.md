@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level (d); see text"
 saving_throw = "no and Will negates (harmless)"
 spell_resistance = "no and yes (harmless)"
+summary = { text = "You and your allies turn vaporous and travel fast.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

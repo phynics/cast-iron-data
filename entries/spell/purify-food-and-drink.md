@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Purifies 1 cu. ft./level of food or water.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

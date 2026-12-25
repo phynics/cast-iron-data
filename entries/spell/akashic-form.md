@@ -26,6 +26,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Store a copy of your body in the Akashic Record, and restore yourself to that form upon your death.", publication = "occult-adventures", page = "152" }
 +++
 
 ::: statblock

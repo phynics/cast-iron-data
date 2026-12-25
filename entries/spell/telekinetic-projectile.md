@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Telekinetically hurl an object, dealing 1d6 points of damage to the target and object.", publication = "occult-adventures", page = "149" }
 +++
 
 ::: statblock

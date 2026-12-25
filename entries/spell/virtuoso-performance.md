@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Start a second bardic performance while maintaining the first.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

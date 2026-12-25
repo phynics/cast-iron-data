@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Floating weapons protect you and make ranged attacks.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Wastes creatures' limited use magical ability.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "no"
+summary = { text = "Caster absorbs an item for 1 day/level.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You randomly vanish and reappear for 1 round/level.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

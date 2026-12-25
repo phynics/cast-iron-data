@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level; see text"
 saving_throw = "Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Pleasure stuns and staggers creatures.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

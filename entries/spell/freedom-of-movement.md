@@ -41,6 +41,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject moves normally despite impediments to movement.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

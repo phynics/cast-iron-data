@@ -29,6 +29,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Puts subject into suspended animation.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Allies attacking the target of the spell gain a +5 bonus on damage rolls for 1 round.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

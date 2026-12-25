@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Restoration for an eidolon.", publication = "ultimate-magic", page = "203" }
 +++
 
 ::: statblock

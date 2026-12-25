@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates, see text"
 spell_resistance = "no"
+summary = { text = "Dispel light and revert lycanthropes.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "Will disbelief (see below)"
 spell_resistance = "yes"
+summary = { text = "Create illusory terrain.", publication = "ultimate-wilderness", page = "222" }
 +++
 
 ::: statblock

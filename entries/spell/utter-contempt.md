@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target's attitude worsens by two categories.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

@@ -39,6 +39,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As many as 8 subjects travel to another plane.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

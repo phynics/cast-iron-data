@@ -35,6 +35,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will disbelief, see text"
 spell_resistance = "yes"
+summary = { text = "As create mindscape, but affecting more creatures, having a longer duration, and allowing magic alteration.", publication = "occult-adventures", page = "149" }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Aura penalizes enemy attacks and AC.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

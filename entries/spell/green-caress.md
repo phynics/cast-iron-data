@@ -30,6 +30,7 @@ effects = [
 duration = "7 days (see text)"
 saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Slowly transform a creature into an inanimate plant.", publication = "horror-adventures", page = "105" }
 +++
 
 ::: statblock

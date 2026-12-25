@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Monitors condition, position of allies.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

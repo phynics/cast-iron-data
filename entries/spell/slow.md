@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "One subject/level takes only one action/round, -1 to AC, Reflex saves, and attack rolls.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

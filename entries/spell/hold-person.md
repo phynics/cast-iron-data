@@ -44,6 +44,7 @@ effects = [
 duration = "1 round/level (d); see text"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Paralyzes one humanoid for 1 round/level.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

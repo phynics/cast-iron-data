@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Disguise target's voice.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

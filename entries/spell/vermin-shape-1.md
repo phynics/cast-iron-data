@@ -43,6 +43,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Take the form and some of the powers of a Small or Medium vermin.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

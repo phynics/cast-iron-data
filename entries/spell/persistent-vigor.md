@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain fast healing 2, immunity to bleed, and faster recovery from diseases and poisons.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

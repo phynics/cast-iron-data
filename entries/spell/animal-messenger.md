@@ -35,6 +35,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none; see text"
 spell_resistance = "yes"
+summary = { text = "Sends a Tiny animal to a specific place.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

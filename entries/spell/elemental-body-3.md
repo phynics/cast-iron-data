@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turns you into a Large elemental.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

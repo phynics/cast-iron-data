@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain bonuses when you're interacting with animals.", publication = "ultimate-wilderness", page = "222" }
 +++
 
 ::: statblock

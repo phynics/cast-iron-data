@@ -32,6 +32,7 @@ effects = [
 duration = "3 rounds"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Target quickly suffocates to death.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Turns item up to 5 lbs./level into food.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

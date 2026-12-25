@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Armor you wear no longer slows your speed.", publication = "ultimate-combat", page = "214" }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous or 1 hour/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Send or receive a small object via teleportation.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Deals 1d6/level fire damage.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

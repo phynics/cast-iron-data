@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Creates wind that causes nonlethal damage and can knock down or push creatures.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

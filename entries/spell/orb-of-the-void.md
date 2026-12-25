@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Sphere inflicts negative levels.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

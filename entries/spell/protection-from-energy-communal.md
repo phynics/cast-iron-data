@@ -41,6 +41,7 @@ effects = [
 duration = "10 min./level or until discharged"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "As protection from energy, but you may divide the duration among creatures touched.", publication = "ultimate-combat", page = "213" }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "As reduce person, but affects 1 humanoid creature/level.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

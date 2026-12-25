@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You can deliver an infusion, elixir, poison, or potion as a touch attack.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

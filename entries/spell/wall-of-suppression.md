@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates wall that disables magic.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

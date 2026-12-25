@@ -29,6 +29,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Movement doesn't provoke attacks of opportunity.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

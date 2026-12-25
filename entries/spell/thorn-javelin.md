@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Wield a javelin that sickens opponents when it strikes.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Ray deals 1d3 cold damage.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

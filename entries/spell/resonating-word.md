@@ -32,6 +32,7 @@ effects = [
 duration = "3 rounds"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Target is damaged, staggered, and stunned.", publication = "ultimate-magic", page = "202" }
 +++
 
 ::: statblock

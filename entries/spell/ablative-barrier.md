@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Surrounds the target with layers of force.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

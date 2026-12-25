@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As phantom steed, but you may divide the duration among creatures touched.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

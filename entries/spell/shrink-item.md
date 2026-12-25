@@ -31,6 +31,7 @@ effects = [
 duration = "1 day/level; see text"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Object shrinks to one-sixteenth size.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

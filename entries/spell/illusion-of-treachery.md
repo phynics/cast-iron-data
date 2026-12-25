@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will disbelief"
 spell_resistance = "yes"
+summary = { text = "Make it seem like another is also responsible for your attacks.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

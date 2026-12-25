@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Entice service from a fey of 18 Hit Dice or fewer.", publication = "ultimate-intrigue", page = "195" }
 +++
 
 ::: statblock

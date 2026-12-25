@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "As call lightning, but 5d6 damage per bolt.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

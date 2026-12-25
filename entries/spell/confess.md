@@ -30,6 +30,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will partial, see text"
 spell_resistance = "yes"
+summary = { text = "Creature answers question truthfully or takes 1d6 damage/two levels (max 5d6).", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

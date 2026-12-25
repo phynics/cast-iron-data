@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "+1 on damage rolls with each hit (max +5).", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

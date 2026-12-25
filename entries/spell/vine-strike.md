@@ -40,6 +40,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Reflex negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Enhance one of your natural or unarmed attacks with thorny vine growth.", publication = "ultimate-wilderness", page = "222" }
 +++
 
 ::: statblock

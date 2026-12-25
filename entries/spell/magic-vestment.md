@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Armor or shield gains +1 enhancement per four levels.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

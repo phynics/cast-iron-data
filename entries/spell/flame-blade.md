@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Touch attack deals 1d8 + 1/two levels damage.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

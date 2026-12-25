@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Shadow protects the target from light.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

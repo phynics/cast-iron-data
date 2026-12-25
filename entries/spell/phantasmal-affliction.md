@@ -33,6 +33,7 @@ effects = [
 duration = "see text"
 saving_throw = "Will disbelief, then Fortitude or Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Convince a target that it contracted an affliction.", publication = "ultimate-intrigue", page = "197" }
 +++
 
 ::: statblock

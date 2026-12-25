@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Switch minds with another creature for 1 hour per level.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

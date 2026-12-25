@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Allows you to telekinetically use a creature as a weapon.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

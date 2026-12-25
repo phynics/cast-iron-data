@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon a black pudding.", publication = "ultimate-magic", page = "202" }
 +++
 
 ::: statblock

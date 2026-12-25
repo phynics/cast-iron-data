@@ -38,6 +38,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "You gain an additional +1 on attack rolls or to AC due to battlefield positioning.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

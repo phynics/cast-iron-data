@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You take the form and some of the powers of a Small or Medium animal.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

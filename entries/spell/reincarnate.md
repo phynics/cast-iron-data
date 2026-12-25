@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none, see text"
 spell_resistance = "yes (harmless)"
+summary = { text = "Brings dead subject back in a random body.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

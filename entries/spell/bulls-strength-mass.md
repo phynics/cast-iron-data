@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "As bull's strength, affects 1 subject/level.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

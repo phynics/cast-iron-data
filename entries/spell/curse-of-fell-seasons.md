@@ -32,6 +32,7 @@ effects = [
 duration = "permanent (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Curse an area's weather.", publication = "horror-adventures", page = "101" }
 +++
 
 ::: statblock

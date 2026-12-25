@@ -40,6 +40,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Invisible force obeys your commands.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

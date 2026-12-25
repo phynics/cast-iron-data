@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level (d) or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Transfer a scroll's power to the target; the scroll is then triggered as contingency.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

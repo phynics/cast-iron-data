@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will partial, see text"
 spell_resistance = "yes"
+summary = { text = "Harms creatures of extreme alignments.", publication = "planar-adventures", page = "35" }
 +++
 
 ::: statblock

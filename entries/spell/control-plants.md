@@ -26,6 +26,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Controls actions of one or more plant creatures.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

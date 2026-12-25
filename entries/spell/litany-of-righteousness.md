@@ -28,6 +28,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "A single evil creature takes more damage from creatures with a good aura.", publication = "ultimate-combat", page = "214" }
 +++
 
 ::: statblock

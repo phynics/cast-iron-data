@@ -36,6 +36,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "One creature is confused for 1 round.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

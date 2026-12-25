@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none and Reflex partial (see text)"
 spell_resistance = "no and yes (see text)"
+summary = { text = "Your glowing body dazzles or blinds others.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will half"
 spell_resistance = "yes"
+summary = { text = "Drain life from local vegetation to launch a blast of positive energy.", publication = "horror-adventures", page = "101" }
 +++
 
 ::: statblock

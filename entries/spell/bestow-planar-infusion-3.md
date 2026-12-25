@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Grant a target the effects of a greater planar infusion.", publication = "planar-adventures", page = "35" }
 +++
 
 ::: statblock

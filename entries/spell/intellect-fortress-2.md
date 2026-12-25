@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "As intellect fortress I, plus reduce the damage of mind-affecting effects.", publication = "occult-adventures", page = "151" }
 +++
 
 ::: statblock

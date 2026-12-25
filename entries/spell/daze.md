@@ -43,6 +43,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Humanoid creature of 4 HD or less loses next action.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

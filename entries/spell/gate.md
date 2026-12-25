@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous or concentration (up to 1 round/level); see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Connects two planes for travel or summoning.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

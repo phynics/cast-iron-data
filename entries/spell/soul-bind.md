@@ -33,6 +33,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Traps newly dead soul to prevent resurrection.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

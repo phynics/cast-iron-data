@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Animal gains the combat training general purpose.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

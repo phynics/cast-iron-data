@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (d) or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Set the condition for triggering a target's readied standard, move, or swift action.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

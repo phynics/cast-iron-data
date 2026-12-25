@@ -27,6 +27,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Play instrument as if you were skilled.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

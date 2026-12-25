@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You can talk with your animal companion, and can handle it with supernatural ease.", publication = "ultimate-combat", page = "213" }
 +++
 
 ::: statblock

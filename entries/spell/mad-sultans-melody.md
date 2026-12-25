@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Bizarre cacophony fascinates eldritch creatures.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Roll 2 dice when using Diplomacy, take higher roll.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

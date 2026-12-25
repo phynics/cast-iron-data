@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will partial, see text"
 spell_resistance = "no"
+summary = { text = "Makes corpse look like another creature.", publication = "advanced-players-guide", page = "198" }
 +++
 
 ::: statblock

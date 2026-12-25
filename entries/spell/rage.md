@@ -40,6 +40,7 @@ effects = [
 duration = "concentration + 1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Gives +2 to Str and Con, +1 on Will saves, -2 to AC.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

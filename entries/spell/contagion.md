@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Infects subject with chosen disease.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

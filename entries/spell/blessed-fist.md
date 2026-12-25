@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Target doesn't provoke attacks of opportunity with unarmed strikes.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

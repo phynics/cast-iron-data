@@ -40,6 +40,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As charm monster, but all within 30 ft.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

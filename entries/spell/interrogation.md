@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Target answers questions or suffers pain.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

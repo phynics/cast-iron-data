@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Deal 1d6 points of damage per level plus daze and stun in a 40-ft. radius.", publication = "occult-adventures", page = "152" }
 +++
 
 ::: statblock

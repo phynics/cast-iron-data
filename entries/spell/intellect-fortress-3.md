@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "As intellect fortress II, plus remove partial effects of fear and emotion effects.", publication = "occult-adventures", page = "152" }
 +++
 
 ::: statblock

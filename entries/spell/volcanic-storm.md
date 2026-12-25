@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Hot rocks deal 5d6 damage.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

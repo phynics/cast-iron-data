@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Fog obscures the vision of others and extends the range of your hexes.", publication = "advanced-class-guide", page = "169" }
 +++
 
 ::: statblock

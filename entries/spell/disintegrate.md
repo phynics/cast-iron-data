@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial (object)"
 spell_resistance = "yes"
+summary = { text = "Reduces one creature or object to dust.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

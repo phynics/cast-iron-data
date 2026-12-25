@@ -41,6 +41,7 @@ effects = [
 duration = "1 hour/level or until discharged; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain 2d10 temporary hp + 1/level.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

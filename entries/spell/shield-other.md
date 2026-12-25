@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "You take half of subject's damage.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

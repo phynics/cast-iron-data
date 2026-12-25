@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no; see text"
+summary = { text = "As protection spells, but 10-ft. radius and 10 min./level.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

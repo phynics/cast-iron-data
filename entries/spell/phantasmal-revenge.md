@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will disbelief then Fortitude partial, see text"
 spell_resistance = "yes"
+summary = { text = "Ghost from corpse hunts killer.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Deals 1d6 damage to one undead.", publication = "core-rulebook", page = "232" }
 +++
 
 ::: statblock

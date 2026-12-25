@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Affected creatures automatically donate hp to stabilize fallen ally.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

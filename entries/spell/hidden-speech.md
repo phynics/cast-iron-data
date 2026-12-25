@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Gain +10 on Bluff to send secret messages.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

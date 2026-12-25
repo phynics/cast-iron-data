@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (d) see text"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Inflicts an ill fate on a creature, halving its damage when it attacks or casts a spell.", publication = "ultimate-combat", page = "213" }
 +++
 
 ::: statblock

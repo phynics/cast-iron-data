@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (object); see text"
 spell_resistance = "yes"
+summary = { text = "Restores petrified creature.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

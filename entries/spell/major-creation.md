@@ -38,6 +38,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As minor creation, plus stone and metal.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

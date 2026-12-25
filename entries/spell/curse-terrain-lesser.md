@@ -36,6 +36,7 @@ effects = [
 duration = "1 day (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Curse an area with three mild hazards.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

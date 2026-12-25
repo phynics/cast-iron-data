@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As chameleon stride, but affecting all nearby creatures.", publication = "advanced-class-guide", page = "167" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You and your gear merge with stone.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Prevent a target from understanding language.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

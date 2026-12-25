@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a luxurious feast for two creatures/level.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "concentration, up to 1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Find others of the same faith.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

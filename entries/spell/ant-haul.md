@@ -42,6 +42,7 @@ effects = [
 duration = "2 hours/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Triples carrying capacity of a creature.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

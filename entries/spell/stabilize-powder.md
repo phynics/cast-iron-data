@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Ammunition in the targeted firearm is less likely to misfire.", publication = "ultimate-combat", page = "218" }
 +++
 
 ::: statblock

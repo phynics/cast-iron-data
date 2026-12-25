@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Create a ghost touch whip that passes through objects.", publication = "occult-adventures", page = "146" }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Puts 4 HD of creatures into magical slumber.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

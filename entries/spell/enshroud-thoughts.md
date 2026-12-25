@@ -41,6 +41,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Ward yourself against thought detection and memory alteration.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

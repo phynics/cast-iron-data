@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "The weapon you use for the focus of this spell defends you, allowing you to cast spells without provoking attacks of opportunity.", publication = "ultimate-combat", page = "215" }
 +++
 
 ::: statblock

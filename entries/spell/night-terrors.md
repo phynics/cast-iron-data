@@ -35,6 +35,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Disturb a creature's rest with dark dreams.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

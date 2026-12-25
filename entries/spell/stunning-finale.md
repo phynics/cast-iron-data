@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Fortitude partial, see text"
 spell_resistance = "yes"
+summary = { text = "Stuns 3 creatures for 1 round.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

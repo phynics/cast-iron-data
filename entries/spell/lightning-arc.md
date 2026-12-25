@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes (see text)"
+summary = { text = "Targets in a line take 1d6 electricity/level.", publication = "ultimate-magic", page = "202" }
 +++
 
 ::: statblock

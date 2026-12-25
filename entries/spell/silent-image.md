@@ -37,6 +37,7 @@ effects = [
 duration = "concentration"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
+summary = { text = "Creates minor illusion of your design.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

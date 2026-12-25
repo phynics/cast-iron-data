@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level or 1 round; see text"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Causes target to be shaken and cower.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

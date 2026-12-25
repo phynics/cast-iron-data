@@ -31,6 +31,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no (harmless)"
+summary = { text = "Animate an animal sculpture to be your temporary familiar.", publication = "advanced-class-guide", page = "162" }
 +++
 
 ::: statblock

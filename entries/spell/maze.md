@@ -32,6 +32,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Traps subject in extradimensional maze.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

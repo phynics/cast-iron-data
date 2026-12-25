@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Target takes a -4 penalty against poison.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

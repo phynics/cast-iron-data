@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Several targets become exhausted.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

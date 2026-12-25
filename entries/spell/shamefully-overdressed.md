@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Force target to remove equipment.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

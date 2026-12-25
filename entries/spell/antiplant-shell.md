@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Keeps animated plants at bay.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

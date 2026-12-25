@@ -31,6 +31,7 @@ effects = [
 duration = "permanent and 1 hour/level (see text)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Touching the marked object or area turns one's skin red.", publication = "advanced-class-guide", page = "169" }
 +++
 
 ::: statblock

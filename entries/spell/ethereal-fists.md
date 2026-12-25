@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your claws, unarmed strikes, and touch spells affect ethereal creatures.", publication = "occult-adventures", page = "146" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "permanent (D)"
 saving_throw = "none (see curse text)"
 spell_resistance = "no"
+summary = { text = "Curse an area with eternal night.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

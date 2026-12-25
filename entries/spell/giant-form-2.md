@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turns you into a Huge giant.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

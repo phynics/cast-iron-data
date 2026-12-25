@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level or 1 round; see text"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "As fester, but affecting multiple targets.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

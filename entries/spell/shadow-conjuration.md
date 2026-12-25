@@ -35,6 +35,7 @@ effects = [
 duration = "see text"
 saving_throw = "Will disbelief (if interacted with); varies; see text"
 spell_resistance = "yes; see text"
+summary = { text = "Mimics conjuration below 4th level, but only 20% real.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

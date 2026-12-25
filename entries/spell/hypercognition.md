@@ -34,6 +34,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Rapidly recall everything you know about a subject.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

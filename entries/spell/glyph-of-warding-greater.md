@@ -32,6 +32,7 @@ effects = [
 duration = "permanent until discharged (D)"
 saving_throw = "see text"
 spell_resistance = "no (object) and yes; see text"
+summary = { text = "As glyph of warding, but up to 10d8 damage or 6th-level spell.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

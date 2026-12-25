@@ -32,6 +32,7 @@ effects = [
 duration = "see text (D)"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Utilizes an array of techniques to imprison a creature.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

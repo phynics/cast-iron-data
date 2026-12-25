@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude half (see text)"
 spell_resistance = "yes"
+summary = { text = "Touched object deals increasing sonic damage each round.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

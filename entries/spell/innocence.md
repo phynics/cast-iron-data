@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain +10 on Bluff checks to seem innocent.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

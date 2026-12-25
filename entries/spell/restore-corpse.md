@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Skeletal corpse grows flesh.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

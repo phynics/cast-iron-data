@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Grant a construct humanlike sentience.", publication = "occult-adventures", page = "146" }
 +++
 
 ::: statblock

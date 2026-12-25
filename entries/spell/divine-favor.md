@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You gain +1 per three levels on attack and damage rolls.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

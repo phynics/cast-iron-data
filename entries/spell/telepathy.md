@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Communicate mentally with creatures within 100 ft.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

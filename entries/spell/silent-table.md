@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none (object)"
 spell_resistance = "no (object)"
+summary = { text = "Give yourself privacy by muffling sound.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

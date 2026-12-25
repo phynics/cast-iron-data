@@ -37,6 +37,7 @@ effects = [
 duration = "up to 1 round/level (see text)"
 saving_throw = "Will negates (harmless) or Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Targets easily float on water.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

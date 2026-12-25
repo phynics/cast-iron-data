@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "no"
+summary = { text = "Create a surge of water to bludgeon foes and extinguish fires.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

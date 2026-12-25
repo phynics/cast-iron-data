@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "As restoration, plus restores all levels and ability scores.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

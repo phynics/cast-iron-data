@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Perceive the world around your familiar.", publication = "advanced-players-guide", page = "200" }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Invisible disc gives +4 to AC, blocks magic missiles.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

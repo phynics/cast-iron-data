@@ -26,6 +26,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Weapon strikes true against evil foes.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

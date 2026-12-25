@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level or until you return to your body"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Possess and animate one object.", publication = "ultimate-magic", page = "202" }
 +++
 
 ::: statblock

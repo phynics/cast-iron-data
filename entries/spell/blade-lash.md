@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Use your weapon like a whip to trip an opponent.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

@@ -45,6 +45,7 @@ effects = [
 duration = "1d4 rounds or 1 round; see text"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "A creature of 5 HD or less flees for 1d4 rounds.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1d4+1 rounds, or 1d4+1 rounds after creatures leave the smoke cloud; see text"
 saving_throw = "Will negates or Fortitude negates; see text"
 spell_resistance = "yes or no; see text"
+summary = { text = "Turns fire into blinding light or choking smoke.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

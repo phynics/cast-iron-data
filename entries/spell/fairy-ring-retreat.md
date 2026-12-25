@@ -29,6 +29,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Toadstool circle leads to an extradimensional meadow.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

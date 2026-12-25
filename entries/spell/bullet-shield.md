@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "You gain a +4 deflection bonus to AC against firearm attacks.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

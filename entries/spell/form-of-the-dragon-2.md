@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "see below"
 spell_resistance = "no"
+summary = { text = "Turns you into a Large dragon.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

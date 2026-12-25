@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will half"
 spell_resistance = "yes"
+summary = { text = "As mind thrust II, but a maximum of 15d8 points of damage and target is fatigued for 1 round.", publication = "occult-adventures", page = "151" }
 +++
 
 ::: statblock

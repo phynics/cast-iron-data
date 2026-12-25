@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Prevent the target from using its skill ranks, spells, feats, and abilities.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

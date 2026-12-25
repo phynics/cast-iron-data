@@ -32,6 +32,7 @@ effects = [
 duration = "permanent until discharged (D)"
 saving_throw = "Reflex half; see text"
 spell_resistance = "yes"
+summary = { text = "Opened object deals 1d4 damage +1/level.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

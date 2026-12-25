@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous, see text"
 saving_throw = "see text"
 spell_resistance = "yes"
+summary = { text = "You gain an additional effect while a judgment is active.", publication = "ultimate-combat", page = "215" }
 +++
 
 ::: statblock

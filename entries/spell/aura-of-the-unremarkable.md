@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level (d) and instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Make actions seem mundane to nearby creatures.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

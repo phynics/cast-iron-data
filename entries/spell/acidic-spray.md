@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex partial (see text)"
 spell_resistance = "yes"
+summary = { text = "1d6/level acid damage plus 1 round of acid.", publication = "ultimate-magic", page = "200" }
 +++
 
 ::: statblock

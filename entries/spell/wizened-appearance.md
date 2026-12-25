@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Make a target appear as an older version of itself.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

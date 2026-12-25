@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Force a creature to see the negative side of things.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Reshapes wooden objects to suit you.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

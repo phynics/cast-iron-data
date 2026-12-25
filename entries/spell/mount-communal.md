@@ -37,6 +37,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As mount, but you may divide the duration among creatures touched.", publication = "ultimate-combat", page = "215" }
 +++
 
 ::: statblock

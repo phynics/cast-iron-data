@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half (see text)"
 spell_resistance = "yes"
+summary = { text = "Call forth a burst of decay that damages and can stagger targets.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

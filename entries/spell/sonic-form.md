@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turn yourself into a creature of semisolid sound.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

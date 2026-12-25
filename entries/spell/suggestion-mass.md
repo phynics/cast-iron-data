@@ -39,6 +39,7 @@ effects = [
 duration = "1 hour/level or until completed"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As suggestion, affects 1 subject/level.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous and 1 minute/level (see text)"
 saving_throw = "Fortitude negates or Reflex half (see text)"
 spell_resistance = "yes"
+summary = { text = "Kill a weak creature and turn its corpse into an explosive trap.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

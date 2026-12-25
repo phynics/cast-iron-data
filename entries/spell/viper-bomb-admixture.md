@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Empowers bombs you throw to summon poisonous biting vipers that bite those hit or splashed by the bomb.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

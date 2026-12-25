@@ -36,6 +36,7 @@ effects = [
 duration = "4d12 hours; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Control weather in a large area that moves with you.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

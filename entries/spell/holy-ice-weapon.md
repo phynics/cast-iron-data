@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a masterwork weapon made of frozen holy water.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

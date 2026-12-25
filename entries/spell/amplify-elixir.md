@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Empowers or extends the effects of any potion or elixir.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

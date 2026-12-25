@@ -30,6 +30,7 @@ effects = [
 duration = "concentration"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Allies can hustle without penalty while you sing or chant.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

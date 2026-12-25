@@ -38,6 +38,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none or Will negates (harmless)"
 spell_resistance = "no or yes (harmless)"
+summary = { text = "Shows most direct way to a location.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

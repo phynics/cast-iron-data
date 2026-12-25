@@ -41,6 +41,7 @@ effects = [
 duration = "concentration + 3 rounds"
 saving_throw = "Will disbelief"
 spell_resistance = "yes"
+summary = { text = "Create a phantasm with effects for all senses.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

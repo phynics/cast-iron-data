@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates a treasure map out of a creature's corpse.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Step briefly into the Ethereal Plane to avoid attacks and dangers that would otherwise harm you.", publication = "planar-adventures", page = "35" }
 +++
 
 ::: statblock

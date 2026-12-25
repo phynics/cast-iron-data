@@ -30,6 +30,7 @@ effects = [
 duration = "10 min./level or until used"
 saving_throw = "none or Reflex half; see text"
 spell_resistance = "no"
+summary = { text = "Acorns and berries become grenades and bombs.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

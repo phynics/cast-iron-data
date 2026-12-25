@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none (see text)"
 spell_resistance = "yes"
+summary = { text = "Wind walls selectively block attacks.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

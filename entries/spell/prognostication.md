@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain cryptic information from further in the future than divination.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

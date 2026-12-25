@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your unarmed strikes are lethal.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

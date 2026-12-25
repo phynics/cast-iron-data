@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Temporarily plant a false memory.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

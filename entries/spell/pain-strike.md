@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Inflicts 1d6 nonlethal damage 1 round/level.", publication = "advanced-players-guide", page = "198" }
 +++
 
 ::: statblock

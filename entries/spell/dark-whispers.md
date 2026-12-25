@@ -39,6 +39,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Whisper through the shadows.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "As pain, but affects multiple creatures.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

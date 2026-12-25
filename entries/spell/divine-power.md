@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You gain attack bonuses and 1 hp/level.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

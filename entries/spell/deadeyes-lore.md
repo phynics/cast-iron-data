@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain a +4 bonus on Survival and move full speed while tracking.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

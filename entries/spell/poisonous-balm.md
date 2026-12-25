@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous, then 1 hour or until triggered plus 6 rounds; see text"
 saving_throw = "Will partial (harmless), then Fortitude negates (see text)"
 spell_resistance = "yes"
+summary = { text = "As cure serious wounds, but leave behind a latent venom.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

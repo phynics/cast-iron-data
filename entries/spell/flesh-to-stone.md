@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Turns subject creature into statue.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

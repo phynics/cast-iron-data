@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level and special; see text"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Subject cannot attack with melee weapon.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

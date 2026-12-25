@@ -39,6 +39,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Ignore penalties from old age.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

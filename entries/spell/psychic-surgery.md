@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Cure all Int, Wis, and Cha damage and drain, plus remove other mental afflictions and conditions.", publication = "occult-adventures", page = "149" }
 +++
 
 ::: statblock

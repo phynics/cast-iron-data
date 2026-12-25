@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Make someone seem like an obvious liar.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

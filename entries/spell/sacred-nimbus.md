@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Holy energy damages evil creatures that attack you and protects you from evil attacks.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "special (see below)"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "You can pass a weaker version of your mutagen to another creature.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

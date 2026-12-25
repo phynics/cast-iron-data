@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none, see text"
 spell_resistance = "no"
+summary = { text = "Objects and creatures fall upward.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

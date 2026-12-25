@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level (d); see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Sense the location of a distant target that is near a plant or fungus.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

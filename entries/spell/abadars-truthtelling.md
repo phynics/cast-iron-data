@@ -55,10 +55,11 @@ Subschool: compulsion
 Descriptors: mind-affecting
 :::
 
-This spell functions identically to the spell zone of truth, except as noted above. The target
-momentarily takes on the semblance of a being of perfect order, like an archon or inevitable, so
-that all who can see the target know it is affected by the spell. This divine guise flickers over
-the target for only an instant and does not allow it to pass as a member of a different race.
+This spell functions identically to the spell [zone of truth](ref/spell/zone-of-truth), except as
+noted above. The target momentarily takes on the semblance of a being of perfect order, like an
+archon or inevitable, so that all who can see the target know it is affected by the spell. This
+divine guise flickers over the target for only an instant and does not allow it to pass as a member
+of a different race.
 
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This

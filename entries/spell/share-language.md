@@ -42,6 +42,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject understands chosen language.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

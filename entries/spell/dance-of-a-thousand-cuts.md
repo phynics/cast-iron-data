@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As dance of a hundred cuts, plus the benefits of haste.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

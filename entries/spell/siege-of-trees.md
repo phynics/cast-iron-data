@@ -26,6 +26,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Transforms Large trees into arboreal catapults of the same size.", publication = "ultimate-combat", page = "214" }
 +++
 
 ::: statblock

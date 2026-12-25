@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As longstrider, plus the speeds of other movement modes increase.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

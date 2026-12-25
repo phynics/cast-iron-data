@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "You gain a +4 competence bonus on Acrobatics and Climb checks and to CMD.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

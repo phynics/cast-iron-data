@@ -30,6 +30,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none, see text"
 spell_resistance = "no"
+summary = { text = "Infuse psychic energy and ownership history into an item.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

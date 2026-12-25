@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Reflex half or Reflex negates; see text"
 spell_resistance = "yes"
+summary = { text = "Wall of blades deals 1d6/level damage.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

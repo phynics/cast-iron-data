@@ -42,6 +42,7 @@ effects = [
 duration = "1 day/level or until discharged (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "As lesser geas, but affects any creature.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

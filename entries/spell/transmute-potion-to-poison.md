@@ -28,6 +28,7 @@ effects = [
 duration = "1 round then 1 minute/level; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Spit poison onto weapon after drinking potion.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

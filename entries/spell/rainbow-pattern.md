@@ -34,6 +34,7 @@ effects = [
 duration = "concentration + 1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Lights fascinate 24 HD of creatures.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

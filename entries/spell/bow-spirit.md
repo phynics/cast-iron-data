@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summons an invisible spirit that fires your arrows for you as a swift action.", publication = "advanced-players-guide", page = "198" }
 +++
 
 ::: statblock

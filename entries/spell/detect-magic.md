@@ -47,6 +47,7 @@ effects = [
 duration = "concentration, up to 1 min./level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Detects spells and magic items within 60 ft.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

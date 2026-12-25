@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half and Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Send forth a wave of flames screaming with the agony of the damned.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

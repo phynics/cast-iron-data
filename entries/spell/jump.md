@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Subject gets bonus on Acrobatics checks.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

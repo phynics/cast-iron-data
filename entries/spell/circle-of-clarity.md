@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Emanation hampers illusions and stealth.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

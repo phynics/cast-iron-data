@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates, see text"
 spell_resistance = "yes"
+summary = { text = "Whisper sickens evil creatures, gives good creatures bonuses.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

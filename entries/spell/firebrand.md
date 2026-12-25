@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless), but see below"
 spell_resistance = "yes (harmless)"
+summary = { text = "Allies gain flaming weapons, immunity to your fire spells, and a one-use ray of fire attack.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

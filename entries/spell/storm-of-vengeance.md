@@ -31,6 +31,7 @@ effects = [
 duration = "concentration (maximum 10 rounds) (D)"
 saving_throw = "see text"
 spell_resistance = "yes"
+summary = { text = "Storm rains acid, lightning, and hail.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

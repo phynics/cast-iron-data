@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Makes holy water.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

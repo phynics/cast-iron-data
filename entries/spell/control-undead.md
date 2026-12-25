@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Undead don't attack you while under your command.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

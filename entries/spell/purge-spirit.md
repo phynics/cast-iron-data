@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Deal 1d6 points of damage per level to one haunt or spirit creature and stagger it.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

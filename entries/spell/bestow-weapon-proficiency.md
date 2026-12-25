@@ -43,6 +43,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grants a creature proficiency in a single weapon for short period of time.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

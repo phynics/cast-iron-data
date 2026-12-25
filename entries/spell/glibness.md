@@ -28,6 +28,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You gain +20 bonus on Bluff checks, and your lies can escape magical discernment.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

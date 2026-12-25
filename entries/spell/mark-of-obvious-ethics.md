@@ -29,6 +29,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Other creatures can determine the target's alignment.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

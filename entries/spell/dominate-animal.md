@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "One animal obeys your silent mental commands and orders.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

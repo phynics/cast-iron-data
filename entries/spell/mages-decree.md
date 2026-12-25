@@ -39,6 +39,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Send a message to creatures within miles.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

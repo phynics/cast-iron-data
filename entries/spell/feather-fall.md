@@ -38,6 +38,7 @@ effects = [
 duration = "until landing or 1 round/level"
 saving_throw = "Will negates (harmless) or Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Objects or creatures fall slowly.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

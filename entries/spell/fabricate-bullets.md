@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Converts 1 pound of metal into ammunition.", publication = "ultimate-combat", page = "217" }
 +++
 
 ::: statblock

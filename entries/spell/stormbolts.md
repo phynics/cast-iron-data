@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "1d8 damage/level (max 20d8) to targets.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

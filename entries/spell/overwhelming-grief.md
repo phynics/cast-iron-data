@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Grieving target can take no actions and is denied its Dex bonus.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

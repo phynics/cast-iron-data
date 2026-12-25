@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Makes an animal come to you.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

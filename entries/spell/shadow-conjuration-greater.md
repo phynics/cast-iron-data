@@ -33,6 +33,7 @@ effects = [
 duration = "see text"
 saving_throw = "Will disbelief (if interacted with); varies; see text"
 spell_resistance = "yes; see text"
+summary = { text = "As shadow conjuration, but up to 6th level and 60% real.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

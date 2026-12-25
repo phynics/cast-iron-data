@@ -28,6 +28,7 @@ effects = [
 duration = "until triggered or broken"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates a magic booby trap.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

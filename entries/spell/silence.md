@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates; see text or none (object)"
 spell_resistance = "yes; see text or no (object)"
+summary = { text = "Negates sound in 20-ft. radius.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

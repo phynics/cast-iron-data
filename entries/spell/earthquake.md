@@ -31,6 +31,7 @@ effects = [
 duration = "1 round"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Intense tremor shakes 80-ft. radius.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

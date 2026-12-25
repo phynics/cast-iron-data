@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You gain various fire-related powers.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

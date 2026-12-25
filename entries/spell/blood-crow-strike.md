@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Unarmed strikes create crows that deal fire and negative energy damage.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

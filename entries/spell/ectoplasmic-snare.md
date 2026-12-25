@@ -32,6 +32,7 @@ effects = [
 duration = "concentration, up to 1 round/level (D)"
 saving_throw = "Reflex partial, see text"
 spell_resistance = "yes"
+summary = { text = "Tendril of ectoplasm grapples a creature and tethers you to it.", publication = "occult-adventures", page = "146" }
 +++
 
 ::: statblock

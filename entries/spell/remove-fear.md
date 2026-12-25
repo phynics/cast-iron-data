@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes; see text"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Suppresses fear or gives +4 on saves against fear for one subject + one per four levels.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

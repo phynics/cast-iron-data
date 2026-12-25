@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Sense creatures suffering from fear, then teleport close to them.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

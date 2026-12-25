@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Doubles normal weapon's threat range.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

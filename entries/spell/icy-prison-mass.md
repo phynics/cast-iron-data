@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level; see text"
 saving_throw = "Reflex partial"
 spell_resistance = "yes"
+summary = { text = "As icy prison, but it affects 1 creature/level.", publication = "ultimate-magic", page = "203" }
 +++
 
 ::: statblock

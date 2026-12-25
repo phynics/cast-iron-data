@@ -27,6 +27,7 @@ effects = [
 duration = "1 round + 1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates a soaring beacon of light.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

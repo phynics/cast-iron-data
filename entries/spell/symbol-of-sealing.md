@@ -34,6 +34,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates triggered wall of force.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Subject's Int and Cha drop to 1.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Reflex negates (object) and Fortitude negates"
 spell_resistance = "yes (object)"
+summary = { text = "Cause smoky fires to spring up to burn foes and set them alight.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

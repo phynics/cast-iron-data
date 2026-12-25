@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level or until discharged; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain 1d10 temporary hp + 1/level (max +10).", publication = "core-rulebook", page = "234" }
 +++
 
 ::: statblock

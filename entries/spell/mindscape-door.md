@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "no"
+summary = { text = "Create a portal allowing entry to and exit from a mindscape.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

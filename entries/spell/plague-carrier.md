@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Target's attacks carry filth fever.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

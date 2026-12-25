@@ -38,6 +38,7 @@ effects = [
 duration = "until landing or 1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "No fall damage, move 60 ft./round while falling.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

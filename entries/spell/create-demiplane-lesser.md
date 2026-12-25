@@ -36,6 +36,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create your own demiplane.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

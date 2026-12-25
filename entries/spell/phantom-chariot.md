@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Conjures a quasi-real heavy chariot pulled by four horses.", publication = "ultimate-combat", page = "219" }
 +++
 
 ::: statblock

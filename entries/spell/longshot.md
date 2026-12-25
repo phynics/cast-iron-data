@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Grants a +10 foot bonus to the range increment for any ranged weapon fired.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Cudgel or quarterstaff becomes +1 weapon (2d6 damage) for 1 min./level.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

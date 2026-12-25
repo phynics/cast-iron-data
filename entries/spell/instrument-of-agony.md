@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless, object), see text"
 spell_resistance = "yes (harmless, object), see text"
+summary = { text = "Weapon exudes divine fury, granting a bonus on Intimidate checks.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

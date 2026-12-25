@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "You gain some of the beneficial qualities of an animal.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

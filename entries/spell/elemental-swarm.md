@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summons multiple elementals.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

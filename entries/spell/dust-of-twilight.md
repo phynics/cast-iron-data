@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (fatigue only)"
 spell_resistance = "no"
+summary = { text = "Black particles extinguish light sources.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

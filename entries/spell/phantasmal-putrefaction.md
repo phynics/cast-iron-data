@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will disbelief, then Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Trick creatures into thinking their flesh is rotting.", publication = "horror-adventures", page = "102" }
 +++
 
 ::: statblock

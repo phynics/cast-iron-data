@@ -31,6 +31,7 @@ effects = [
 duration = "concentration, up to 1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain psychic impressions from past events in a location.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

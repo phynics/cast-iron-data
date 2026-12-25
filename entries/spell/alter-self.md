@@ -42,6 +42,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Assume form of a Small or Medium humanoid.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

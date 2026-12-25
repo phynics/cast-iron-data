@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Deals 1d8 sonic damage and may stun subjects.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

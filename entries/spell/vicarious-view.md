@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Plant a scrying sensor that you can use to spy on a creature, object, or location.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

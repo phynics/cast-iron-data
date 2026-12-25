@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial or Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "One touch/level deals 1d6 damage and possibly 1 Str damage.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

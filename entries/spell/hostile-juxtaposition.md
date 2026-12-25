@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level or until discharged"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "You create a dimensional link with a targeted creature, and switch spots with it.", publication = "ultimate-combat", page = "219" }
 +++
 
 ::: statblock

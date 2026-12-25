@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "30 hp/four levels; can topple onto foes.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

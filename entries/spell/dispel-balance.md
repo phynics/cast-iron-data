@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level or until discharged, whichever comes first"
 saving_throw = "see text"
 spell_resistance = "see text"
+summary = { text = "You are protected from neutral creatures.", publication = "planar-adventures", page = "34" }
 +++
 
 ::: statblock

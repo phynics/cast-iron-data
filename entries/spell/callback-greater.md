@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level or until expended"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Teleport a familiar or spirit animal from miles away to your side when it is injured.", publication = "ultimate-wilderness", page = "226" }
 +++
 
 ::: statblock

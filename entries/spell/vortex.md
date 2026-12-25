@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Reflex negates, see text"
 spell_resistance = "yes"
+summary = { text = "Creates a whirlpool in water.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

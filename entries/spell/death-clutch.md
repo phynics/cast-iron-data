@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Rip out someone's heart.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

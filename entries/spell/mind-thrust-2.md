@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will half"
 spell_resistance = "yes"
+summary = { text = "As mind thrust I, but deal 1d8 points of damage per level (maximum 5d8).", publication = "occult-adventures", page = "150" }
 +++
 
 ::: statblock

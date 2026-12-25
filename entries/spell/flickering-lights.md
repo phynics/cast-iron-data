@@ -38,6 +38,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Create an area of inconsistent lighting.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
+summary = { text = "As ethereal envelope, but able to affect an unwilling creature.", publication = "occult-adventures", page = "152" }
 +++
 
 ::: statblock

@@ -43,6 +43,7 @@ effects = [
 duration = "8 hours (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grant ability to speak, read, and write one or more languages for 8 hours.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As many as eight creatures hide in extradimensional space.", publication = "core-rulebook", page = "234" }
 +++
 
 ::: statblock

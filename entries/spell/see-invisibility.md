@@ -42,6 +42,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Reveals invisible creatures or objects.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

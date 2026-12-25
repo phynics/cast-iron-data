@@ -35,6 +35,7 @@ effects = [
 duration = "concentration + 1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Translucent wall blinds or deafens creatures that pass through it.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

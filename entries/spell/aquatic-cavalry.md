@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon hippocampi to serve as aquatic mounts.", publication = "ultimate-wilderness", page = "222" }
 +++
 
 ::: statblock

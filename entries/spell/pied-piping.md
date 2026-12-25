@@ -29,6 +29,7 @@ effects = [
 duration = "concentration + 1 round/level"
 saving_throw = "Will partial, see text"
 spell_resistance = "yes"
+summary = { text = "Compel similar creatures to follow you.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

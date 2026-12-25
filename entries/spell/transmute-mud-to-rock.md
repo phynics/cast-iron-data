@@ -31,6 +31,7 @@ effects = [
 duration = "permanent"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Transforms two 10-ft. cubes per level.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

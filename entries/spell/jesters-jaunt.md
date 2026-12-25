@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Teleport target within 30 ft. of itself.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

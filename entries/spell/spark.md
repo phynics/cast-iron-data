@@ -39,6 +39,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Ignites flammable objects.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

@@ -43,6 +43,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Frees object or person from curse.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

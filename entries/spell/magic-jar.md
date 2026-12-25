@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level or until you return to your body"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Enables possession of another creature.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Transforms you into certain creatures, and you can change forms once per round.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

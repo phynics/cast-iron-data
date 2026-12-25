@@ -42,6 +42,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Attacks miss subject 20% of the time.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

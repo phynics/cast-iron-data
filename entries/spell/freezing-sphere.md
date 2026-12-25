@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous or 1 round/level; see text"
 saving_throw = "Reflex half; see text"
 spell_resistance = "yes"
+summary = { text = "Freezes water or deals cold damage.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

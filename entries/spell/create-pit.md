@@ -31,6 +31,7 @@ effects = [
 duration = "1 round + 1 round/level"
 saving_throw = "Reflex negates"
 spell_resistance = "no"
+summary = { text = "Creates an extradimensional pit.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

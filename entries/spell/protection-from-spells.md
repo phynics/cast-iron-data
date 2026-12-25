@@ -30,6 +30,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Confers +8 resistance bonus.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

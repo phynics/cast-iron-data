@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "1d4/level fire damage (max 5d4).", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

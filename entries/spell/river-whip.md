@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (d) or until discharged (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a whip of water that you wield as a weapon.", publication = "advanced-class-guide", page = "166" }
 +++
 
 ::: statblock

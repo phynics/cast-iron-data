@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "As feather step, but multiple creatures.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

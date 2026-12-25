@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "no and yes; see text"
+summary = { text = "Traps extraplanar creature of 6 HD or less until it performs a task.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level or until discharged; see text"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject can absorb energy damage and enhance melee attacks with it.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

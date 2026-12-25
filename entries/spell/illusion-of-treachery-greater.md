@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will disbelief"
 spell_resistance = "yes"
+summary = { text = "Make it seem like another is responsible for your attacks while concealing your own actions.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

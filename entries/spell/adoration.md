@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "You gain a bonus on Diplomacy checks and performance combat checks.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

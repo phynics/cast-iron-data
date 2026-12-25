@@ -41,6 +41,7 @@ effects = [
 duration = "1 round/level or 1 round; see text"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Subjects within cone flee for 1 round/level.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

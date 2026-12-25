@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You take on a terrifying, Large-sized form of yourself and emit an aura that causes creatures to become shaken or frightened.", publication = "ultimate-combat", page = "213" }
 +++
 
 ::: statblock

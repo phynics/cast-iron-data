@@ -29,6 +29,7 @@ effects = [
 duration = "see text"
 saving_throw = "none, see text"
 spell_resistance = "yes"
+summary = { text = "Alters reality (within limits).", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

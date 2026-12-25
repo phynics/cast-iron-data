@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Create a whip made of sound that damages foes and can frighten animals.", publication = "ultimate-wilderness", page = "222" }
 +++
 
 ::: statblock

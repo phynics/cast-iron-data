@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Creates a serpentine path of fire 5 ft. long/level that deals 1d6 fire damage/level.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

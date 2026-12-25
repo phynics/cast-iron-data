@@ -39,6 +39,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Cures all diseases affecting subject.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

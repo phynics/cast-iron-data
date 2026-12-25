@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous (1 round); see text"
 saving_throw = "Will partial; see text"
 spell_resistance = "yes"
+summary = { text = "Harms and dazes chaotic creatures (1d8 damage/2 levels).", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

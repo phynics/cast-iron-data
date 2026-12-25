@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Burning tar harms target and penalizes its Dex.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

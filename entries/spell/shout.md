@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial or Reflex negates (object); see text"
 spell_resistance = "yes (object)"
+summary = { text = "Deafens all within cone, 5d6 sonic damage.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

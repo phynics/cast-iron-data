@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "special, see below"
 spell_resistance = "special, see below"
+summary = { text = "Empowers bombs you throw to cover the target with a shadowy substance that grants it concealment and limits its vision.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subjects gain +2 on attack rolls, damage rolls, saves, and checks.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

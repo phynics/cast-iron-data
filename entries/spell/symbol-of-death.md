@@ -33,6 +33,7 @@ effects = [
 duration = "see text"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Triggered rune kills nearby creatures.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

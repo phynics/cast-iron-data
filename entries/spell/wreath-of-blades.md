@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Reflex half (special, see below)"
 spell_resistance = "no (special, see below)"
+summary = { text = "Four mithral daggers speed around you, attacking nearby creatures and protecting your spellcasting from attacks of opportunity.", publication = "ultimate-combat", page = "216" }
 +++
 
 ::: statblock

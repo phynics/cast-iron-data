@@ -40,6 +40,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will disbelief"
 spell_resistance = "yes"
+summary = { text = "As complex hallucination, but without concentration.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

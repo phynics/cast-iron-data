@@ -43,6 +43,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "As tongues, but you may divide the duration among creatures touched.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

@@ -40,6 +40,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "As owl's wisdom, affects 1 subject/level.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

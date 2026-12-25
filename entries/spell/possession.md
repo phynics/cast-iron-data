@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Project your soul into a creature's body.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

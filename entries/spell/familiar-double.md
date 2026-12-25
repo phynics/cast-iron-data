@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
+summary = { text = "As project image, but the image follows your familiar.", publication = "advanced-class-guide", page = "171" }
 +++
 
 ::: statblock

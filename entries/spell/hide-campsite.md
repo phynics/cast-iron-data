@@ -29,6 +29,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
+summary = { text = "Hides all traces of your campsite.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

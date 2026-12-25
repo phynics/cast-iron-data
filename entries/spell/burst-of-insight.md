@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain a +8 bonus to Int, Wis, or Cha for one roll, then be dazed for 1 round.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

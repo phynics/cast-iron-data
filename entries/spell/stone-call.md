@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "2d6 damage to all creatures in area.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level or until discharged"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Target rolls twice for checks and attacks and uses worst roll.", publication = "advanced-players-guide", page = "200" }
 +++
 
 ::: statblock

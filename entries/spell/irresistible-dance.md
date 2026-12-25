@@ -36,6 +36,7 @@ effects = [
 duration = "1d4+1 rounds"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Forces subject to dance.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

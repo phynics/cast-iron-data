@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You can sense whether a particular creature is within 20 miles of your location.", publication = "ultimate-combat", page = "215" }
 +++
 
 ::: statblock

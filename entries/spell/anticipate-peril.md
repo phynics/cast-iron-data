@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute/level or until activated"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target gains a bonus on one initiative check.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

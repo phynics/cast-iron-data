@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level (d) or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain haste while maintaining bardic performance.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

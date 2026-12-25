@@ -41,6 +41,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "One creature/level moves faster, +1 on attack rolls, AC, and Reflex saves.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

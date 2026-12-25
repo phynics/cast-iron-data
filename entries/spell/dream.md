@@ -39,6 +39,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Sends message to anyone sleeping.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

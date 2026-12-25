@@ -42,6 +42,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Weapon gains +1 bonus/four levels (max +5).", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

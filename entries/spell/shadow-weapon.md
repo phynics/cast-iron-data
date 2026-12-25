@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "yes"
+summary = { text = "Create a quasi-real masterwork weapon.", publication = "ultimate-magic", page = "201" }
 +++
 
 ::: statblock

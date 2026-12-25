@@ -27,6 +27,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain potion's benefits without consuming it.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

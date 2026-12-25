@@ -27,6 +27,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Gives bonus on failed check/attack.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

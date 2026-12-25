@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "As peacebond, but on multiple weapons, even if they aren't sheathed.", publication = "ultimate-intrigue", page = "195" }
 +++
 
 ::: statblock

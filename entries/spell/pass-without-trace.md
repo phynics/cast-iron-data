@@ -30,6 +30,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "One subject/level leaves no tracks.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

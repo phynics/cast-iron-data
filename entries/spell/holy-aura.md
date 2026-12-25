@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "see text"
 spell_resistance = "yes (harmless)"
+summary = { text = "+4 to AC, +4 resistance, and SR 25 against evil spells.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

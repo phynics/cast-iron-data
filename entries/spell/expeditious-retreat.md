@@ -43,6 +43,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your base land speed increases by 30 ft.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

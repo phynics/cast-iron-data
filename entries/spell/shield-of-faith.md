@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Aura grants +2 or higher deflection bonus.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

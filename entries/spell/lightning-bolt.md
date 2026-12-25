@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Electricity deals 1d6/level damage.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

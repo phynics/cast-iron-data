@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Erase psychic impressions from an object.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "4d12 hours; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Changes weather in local area.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

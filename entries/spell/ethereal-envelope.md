@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Shroud your unconscious self in a cocoon on the Ethereal Plane.", publication = "occult-adventures", page = "151" }
 +++
 
 ::: statblock

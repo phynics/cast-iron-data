@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Restrain a creature's arms and grant it a second saving throw against certain magic.", publication = "horror-adventures", page = "101" }
 +++
 
 ::: statblock

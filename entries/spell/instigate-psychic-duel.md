@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Start a psychic duel between yourself and another creature.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

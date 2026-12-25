@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Prevent creatures from noticing your presence.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

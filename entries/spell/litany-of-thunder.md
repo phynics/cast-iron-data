@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "A single target is deafened until the condition is removed, and is confused for 1 round.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

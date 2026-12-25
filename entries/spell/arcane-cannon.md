@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your focus becomes a magical cannon that fires on its own.", publication = "ultimate-combat", page = "219" }
 +++
 
 ::: statblock

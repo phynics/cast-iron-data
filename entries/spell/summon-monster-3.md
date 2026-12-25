@@ -45,6 +45,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summons extraplanar creature to fight for you.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

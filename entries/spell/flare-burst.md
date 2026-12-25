@@ -39,6 +39,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "As flare, but on all creatures within 10 ft.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

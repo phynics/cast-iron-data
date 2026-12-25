@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Reflex negates; see text"
 spell_resistance = "yes"
+summary = { text = "Ice plane creates wall or hemisphere creates dome.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

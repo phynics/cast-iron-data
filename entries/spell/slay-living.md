@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Touch attack deals 12d6 + 1 per level.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

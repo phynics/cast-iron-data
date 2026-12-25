@@ -31,6 +31,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Follow a rumor to see where it spreads.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

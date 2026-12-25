@@ -42,6 +42,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Grants a weapon the returning special weapon quality.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

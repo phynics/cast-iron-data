@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Temporarily gain the effects of a corrupted creature's manifestations.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

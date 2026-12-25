@@ -29,6 +29,7 @@ effects = [
 duration = "1 or more rounds (see below)"
 saving_throw = "no, see below"
 spell_resistance = "yes"
+summary = { text = "A single target is confused for at least 1 round.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

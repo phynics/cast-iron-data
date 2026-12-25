@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As object possession, but the object is more powerful and you can possess a construct.", publication = "occult-adventures", page = "155" }
 +++
 
 ::: statblock

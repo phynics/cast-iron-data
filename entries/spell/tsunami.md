@@ -32,6 +32,7 @@ effects = [
 duration = "5 rounds"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Huge wave damages and sweeps up all in its path.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

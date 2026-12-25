@@ -31,6 +31,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Appear to use true resurrection on someone but instead allow a belier devil to possess the corpse.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

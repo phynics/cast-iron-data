@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Target is protected by shield of faith and a protection spell, and can transfer the effects to another creature.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

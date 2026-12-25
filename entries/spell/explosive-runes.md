@@ -30,6 +30,7 @@ effects = [
 duration = "permanent until discharged (D)"
 saving_throw = "see text"
 spell_resistance = "yes"
+summary = { text = "Deals 6d6 damage when read.", publication = "core-rulebook", page = "234" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 round + 1 round per three levels"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Ranged touch attack; 2d4 damage for 1 round + 1 round/3 levels.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

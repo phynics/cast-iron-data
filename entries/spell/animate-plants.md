@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level or 1 hour/level; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "One or more plants animate and fight for you.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

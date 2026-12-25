@@ -42,6 +42,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target becomes disfigured.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

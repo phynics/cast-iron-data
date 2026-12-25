@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level or 1 hour/level; see text (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Earth moves you across distances.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

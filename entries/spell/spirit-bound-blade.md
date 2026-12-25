@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "no"
+summary = { text = "Give a weapon ghost touch and another ability tied to an emotion.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

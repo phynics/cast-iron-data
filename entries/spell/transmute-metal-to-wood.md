@@ -26,6 +26,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes (object; see text)"
+summary = { text = "Metal within 40 ft. becomes wood.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

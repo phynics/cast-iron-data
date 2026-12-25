@@ -35,6 +35,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Permanently turn someone into a crazed criminal.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

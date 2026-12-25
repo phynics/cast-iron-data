@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will disbelief (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Temporarily suppress an affliction or condition.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

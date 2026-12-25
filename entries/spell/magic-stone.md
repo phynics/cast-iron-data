@@ -31,6 +31,7 @@ effects = [
 duration = "30 minutes or until discharged"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Three stones gain +1 on attack rolls, deal 1d6+1 damage.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

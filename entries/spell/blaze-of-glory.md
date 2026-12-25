@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous and 1 round/level; see text"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Last stand cures good creatures, hurts evil.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

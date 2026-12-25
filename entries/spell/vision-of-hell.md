@@ -44,6 +44,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Illusory hellscape makes creatures shaken.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Reflex half and Will partial, see text"
 spell_resistance = "yes"
+summary = { text = "Deal 6d6 points of damage and entangle creatures in a 30-ft. radius, and push ethereal and incorporeal creatures onto the Material Plane.", publication = "occult-adventures", page = "152" }
 +++
 
 ::: statblock

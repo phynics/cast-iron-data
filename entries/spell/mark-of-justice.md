@@ -32,6 +32,7 @@ effects = [
 duration = "permanent; see text"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Designates action that triggers curse on subject.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You can speak with elementals and some creatures.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

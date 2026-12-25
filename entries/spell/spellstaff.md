@@ -27,6 +27,7 @@ effects = [
 duration = "permanent until discharged (D)"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Stores one spell in wooden quarterstaff.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

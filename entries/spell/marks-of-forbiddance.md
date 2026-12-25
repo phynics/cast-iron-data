@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
+summary = { text = "Makes 2 creatures pass Will saves in order to attack each other.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

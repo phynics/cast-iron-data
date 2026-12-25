@@ -37,6 +37,7 @@ effects = [
 duration = "concentration + 1 round/level (D)"
 saving_throw = "Fortitude negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Targets take fire damage; orcs get +2 Strength.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Target gains the negated spellblight.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

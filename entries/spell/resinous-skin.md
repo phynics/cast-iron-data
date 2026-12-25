@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "You gain DR 5/piercing and +4 to CMD against disarm attempts.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

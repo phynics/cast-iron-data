@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object); Will negates (object) or Fortitude half; see text"
 spell_resistance = "yes"
+summary = { text = "Sonic vibration damages objects or crystalline creatures.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

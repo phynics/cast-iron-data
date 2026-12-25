@@ -32,6 +32,7 @@ effects = [
 duration = "concentration + 2 rounds or until triggered"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target takes a -20 penalty on its next attack roll or check.", publication = "ultimate-magic", page = "201" }
 +++
 
 ::: statblock

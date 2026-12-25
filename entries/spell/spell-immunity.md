@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject is immune to one spell per 4 levels.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

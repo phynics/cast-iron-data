@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Construct behaves oddly for 1 round/level.", publication = "ultimate-magic", page = "202" }
 +++
 
 ::: statblock

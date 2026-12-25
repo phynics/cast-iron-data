@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level or until discharged, whichever comes first"
 saving_throw = "see text"
 spell_resistance = "see text"
+summary = { text = "+4 bonus against attacks by evil creatures.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

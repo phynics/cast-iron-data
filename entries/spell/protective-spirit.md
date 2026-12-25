@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Protects from attacks of opportunity.", publication = "advanced-players-guide", page = "198" }
 +++
 
 ::: statblock

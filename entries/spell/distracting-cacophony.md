@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Noise makes it difficult to cast.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

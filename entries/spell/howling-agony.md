@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Screaming pain limits the target's actions.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

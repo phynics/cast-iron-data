@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target takes -4 on initiative and Reflex saves.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

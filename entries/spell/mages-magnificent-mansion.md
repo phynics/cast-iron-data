@@ -30,6 +30,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Door leads to extradimensional mansion.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

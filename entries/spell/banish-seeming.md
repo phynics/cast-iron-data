@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous and 1 round/level; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Dispels touched illusion or a creature's change in form.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none (see below)"
 spell_resistance = "yes"
+summary = { text = "Provide another spell whose effects reverse if the target breaks a restriction.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

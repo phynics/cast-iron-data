@@ -40,6 +40,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "yes (object)"
+summary = { text = "You may seize an object or manipulate it from afar.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

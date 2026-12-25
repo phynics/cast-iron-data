@@ -33,6 +33,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Nearby creatures are affected by haste or slow each round.", publication = "advanced-class-guide", page = "166" }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Partially transform into a swarm.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

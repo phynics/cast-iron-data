@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "+1 on one attack roll, saving throw, or skill check.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

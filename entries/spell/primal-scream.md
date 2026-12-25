@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Free yourself from enchantments and paralysis effects.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

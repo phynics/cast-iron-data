@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Target appears younger.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

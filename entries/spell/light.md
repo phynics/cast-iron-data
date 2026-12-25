@@ -48,6 +48,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Object shines like a torch.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

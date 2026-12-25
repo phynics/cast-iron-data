@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Weapon becomes +5, deals +2d6 damage vs. good.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

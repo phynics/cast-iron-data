@@ -37,6 +37,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none; see text"
 spell_resistance = "no"
+summary = { text = "As magic aura, but also affects creatures and allows more options.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

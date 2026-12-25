@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target is compelled to destroy one enemy.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

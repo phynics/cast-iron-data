@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject gains SR 12 + level.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

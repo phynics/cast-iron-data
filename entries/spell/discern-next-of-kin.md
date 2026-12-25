@@ -38,6 +38,7 @@ effects = [
 duration = "concentration, up to 1 minute/level (D)"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Read the target's mind to learn about its family.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

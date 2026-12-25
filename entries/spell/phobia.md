@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Induce an irrational fear in a creature to the point of madness.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

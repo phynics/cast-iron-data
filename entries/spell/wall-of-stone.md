@@ -41,6 +41,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Creates a stone wall that can be shaped.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

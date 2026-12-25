@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "If subject doesn't attack you it receives a penalty.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

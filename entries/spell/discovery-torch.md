@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Touched object emanates bright light, granting Perception and Sense Motive bonuses.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

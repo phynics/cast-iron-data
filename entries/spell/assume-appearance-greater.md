@@ -45,6 +45,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Use a likeness to adopt a dead creature's form.", publication = "horror-adventures", page = "107" }
 +++
 
 ::: statblock

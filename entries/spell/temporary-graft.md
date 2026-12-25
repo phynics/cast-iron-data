@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Graft a body part onto yourself to gain one of several benefits.", publication = "horror-adventures", page = "98" }
 +++
 
 ::: statblock

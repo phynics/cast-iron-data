@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon a swarm of mischievous monkeys.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

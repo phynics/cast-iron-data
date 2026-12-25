@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Electricity damages your attackers.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

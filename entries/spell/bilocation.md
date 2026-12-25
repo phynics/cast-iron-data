@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Exist in two places at once.", publication = "occult-adventures", page = "152" }
 +++
 
 ::: statblock

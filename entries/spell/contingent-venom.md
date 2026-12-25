@@ -33,6 +33,7 @@ effects = [
 duration = "permanent until discharged (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "As languid venom, but with a triggering condition.", publication = "ultimate-intrigue", page = "200" }
 +++
 
 ::: statblock

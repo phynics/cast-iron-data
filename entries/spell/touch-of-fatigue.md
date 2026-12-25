@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Touch attack fatigues target.", publication = "core-rulebook", page = "232" }
 +++
 
 ::: statblock

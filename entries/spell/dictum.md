@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none or Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Kills, paralyzes, staggers, or deafens nonlawful targets.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

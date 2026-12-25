@@ -30,6 +30,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "no"
+summary = { text = "Changes wind direction and speed.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

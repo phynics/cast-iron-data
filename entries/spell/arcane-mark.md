@@ -34,6 +34,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Inscribes a personal rune on an object or creature (visible or invisible).", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

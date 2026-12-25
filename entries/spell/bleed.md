@@ -39,6 +39,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Cause a stabilized creature to resume dying.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

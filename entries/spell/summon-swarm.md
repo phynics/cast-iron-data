@@ -37,6 +37,7 @@ effects = [
 duration = "concentration + 2 rounds"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summons swarm of bats, rats, or spiders.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

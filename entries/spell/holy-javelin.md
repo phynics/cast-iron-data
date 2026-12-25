@@ -32,6 +32,7 @@ effects = [
 duration = "1 round + 1 round/4 levels"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Deal ongoing damage to evil creatures and apply penalties.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

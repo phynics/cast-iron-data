@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Deals 2d8 damage to multiple targets.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

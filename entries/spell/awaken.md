@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Animal or tree gains human intellect.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

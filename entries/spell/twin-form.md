@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level or until discharged (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates controllable duplicate of you.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

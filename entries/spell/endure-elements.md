@@ -44,6 +44,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Exist comfortably in hot or cold regions.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

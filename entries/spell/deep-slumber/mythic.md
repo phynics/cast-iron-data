@@ -14,9 +14,9 @@ page = "90"
 kind = "none"
 +++
 
-This spell works like mythic sleep, except that it affects up to 20 Hit Dice of creatures.
-Alternatively, you may target one creature rather than an area, increasing the duration to 1 hour
-per level.
+This spell works like [mythic sleep](ref/spell/sleep/mythic), except that it affects up to 20 Hit
+Dice of creatures. Alternatively, you may target one creature rather than an area, increasing the
+duration to 1 hour per level.
 
 _Augmented (5th):_ If you expend two uses of mythic power, creatures affected by the spell can be
 awakened only by mythic effects. If you're 5th tier and expend three uses of mythic power, the

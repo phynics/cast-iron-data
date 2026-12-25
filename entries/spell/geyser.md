@@ -33,6 +33,7 @@ effects = [
 duration = "concentration + 1 round/level"
 saving_throw = "Reflex partial (see below)"
 spell_resistance = "no"
+summary = { text = "Creates a geyser of boiling water.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You can spend a move action to teleport 30 feet or to stand while prone without provoking attacks of opportunity.", publication = "ultimate-combat", page = "211" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "permanent until triggered (see text)"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Creature catches fire the next time it sleeps for an hour.", publication = "advanced-class-guide", page = "168" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "2 hours/level; see below (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Creates a shelter around a campfire.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

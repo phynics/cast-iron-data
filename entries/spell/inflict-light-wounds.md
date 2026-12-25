@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will half"
 spell_resistance = "yes"
+summary = { text = "Touch deals 1d8 damage +1/level (max +5).", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

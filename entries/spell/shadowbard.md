@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Shadowy duplicate starts a bardic performance.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

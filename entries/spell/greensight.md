@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Grant a target the ability to see through plant matter as if it were transparent.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

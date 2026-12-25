@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject within range of your bardic performance can take an action.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

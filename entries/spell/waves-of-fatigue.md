@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Several targets become fatigued.", publication = "core-rulebook", page = "236" }
 +++
 
 ::: statblock

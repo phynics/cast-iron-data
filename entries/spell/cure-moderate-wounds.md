@@ -60,5 +60,5 @@ Target: creature touched
 Subschool: healing
 :::
 
-This spell functions like cure light wounds, except that it cures 2d8 points of damage + 1 point per
-caster level (maximum +10).
+This spell functions like [cure light wounds](ref/spell/cure-light-wounds), except that it cures 2d8
+points of damage + 1 point per caster level (maximum +10).

@@ -37,6 +37,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "A target can safely remove its head.", publication = "horror-adventures", page = "98" }
 +++
 
 ::: statblock

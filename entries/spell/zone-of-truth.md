@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Subjects within range cannot lie.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Sonic sense gives you blindsight 40 ft.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

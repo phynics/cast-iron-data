@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Grants a +2 bonus, +1 per four caster levels, on attack rolls to confirm a critical hit.", publication = "ultimate-combat", page = "214" }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level or until completed"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Compels subject to follow stated course of action.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

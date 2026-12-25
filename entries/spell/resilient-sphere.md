@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Reflex negates"
 spell_resistance = "yes"
+summary = { text = "Force globe protects but traps one subject.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

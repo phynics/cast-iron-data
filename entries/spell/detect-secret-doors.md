@@ -36,6 +36,7 @@ effects = [
 duration = "concentration, up to 1 min./level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Reveals hidden doors within 60 ft.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

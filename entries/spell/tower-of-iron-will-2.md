@@ -29,6 +29,7 @@ effects = [
 duration = "2 rounds"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "As tower of iron will I, but lasts 2 rounds.", publication = "occult-adventures", page = "152" }
 +++
 
 ::: statblock

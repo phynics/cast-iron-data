@@ -31,6 +31,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Follow an entire trail unerringly.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

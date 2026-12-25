@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Conjures a phantom to drive vehicles.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

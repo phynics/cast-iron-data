@@ -32,6 +32,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates sturdy cottage.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

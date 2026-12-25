@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Launches an ally through the air.", publication = "ultimate-combat", page = "219" }
 +++
 
 ::: statblock

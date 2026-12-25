@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (see text)"
 spell_resistance = "no"
+summary = { text = "Fog obscures vision and fascinates living creatures.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Arrows do damage as though one size category bigger.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

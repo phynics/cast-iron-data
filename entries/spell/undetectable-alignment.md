@@ -37,6 +37,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Conceals alignment for 24 hours.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

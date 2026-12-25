@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates or partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Momentarily control a living or undead creature's skeleton.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

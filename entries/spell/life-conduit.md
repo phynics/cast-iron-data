@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "You are bound even tighter to your eidolon than normal, and may share hit points with it through your life link ability.", publication = "ultimate-combat", page = "219" }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 day/level or until message is delivered"
 saving_throw = "none (see text)"
 spell_resistance = "no"
+summary = { text = "Grant an animal messenger sentience to deliver your message.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

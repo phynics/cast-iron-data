@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target becomes hostile to all creatures.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

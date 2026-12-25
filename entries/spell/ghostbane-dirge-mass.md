@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As ghostbane dirge, but affecting multiple creatures.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

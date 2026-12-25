@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Subject moves up and down at your direction.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

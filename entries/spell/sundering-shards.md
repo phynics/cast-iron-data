@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level or until discharged"
 saving_throw = "Reflex negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Sundered item explodes, dealing 1d6 damage to adjacent creatures.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

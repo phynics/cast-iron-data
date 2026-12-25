@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Nearby plants aid you in combat.", publication = "ultimate-combat", page = "213" }
 +++
 
 ::: statblock

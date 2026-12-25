@@ -33,6 +33,7 @@ effects = [
 duration = "1/round per level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Pick an alignment; in your sight, creatures and items with that alignment emit a ghostly radiance.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

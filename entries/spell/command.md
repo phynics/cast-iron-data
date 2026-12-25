@@ -38,6 +38,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "One subject obeys a command for 1 round.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

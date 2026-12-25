@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject can become a statue at will.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

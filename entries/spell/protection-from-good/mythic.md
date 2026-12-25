@@ -14,4 +14,5 @@ page = "105"
 kind = "none"
 +++
 
-As _mythic protection from evil,_ except against good creatures.
+As [mythic protection from evil](ref/spell/protection-from-evil/mythic), except against good
+creatures.

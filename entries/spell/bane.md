@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Enemies take -1 on attack rolls and saves against fear.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

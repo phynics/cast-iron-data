@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level (d); see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create an area of darkness that strengthens shadow spells and attracts kytons.", publication = "planar-adventures", page = "37" }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Grants metamagic to arcane spells.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

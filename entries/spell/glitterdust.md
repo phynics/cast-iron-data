@@ -38,6 +38,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (blinding only)"
 spell_resistance = "no"
+summary = { text = "Blinds targets, outlines invisible things.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

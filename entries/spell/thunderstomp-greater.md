@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Trip multiple creatures within range.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

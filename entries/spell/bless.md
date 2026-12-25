@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Allies gain +1 on attack rolls and saves against fear.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

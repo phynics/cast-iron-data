@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will disbelief"
 spell_resistance = "no"
+summary = { text = "Obfuscate whether a door is open or closed.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

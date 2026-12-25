@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Animal gains a new general purpose.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

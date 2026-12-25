@@ -29,6 +29,7 @@ effects = [
 duration = "see text"
 saving_throw = "none, see text"
 spell_resistance = "yes"
+summary = { text = "As limited wish, but with fewer limits.", publication = "core-rulebook", page = "239" }
 +++
 
 ::: statblock

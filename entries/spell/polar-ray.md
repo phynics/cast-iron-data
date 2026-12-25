@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Ranged touch attack deals 1d6/level cold damage and 1d4 points of Dexterity drain.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

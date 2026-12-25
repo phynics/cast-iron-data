@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As thought shield I, but +6 on Will saves.", publication = "occult-adventures", page = "151" }
 +++
 
 ::: statblock

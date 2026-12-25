@@ -39,6 +39,7 @@ effects = [
 duration = "10 minutes/level, then 1 hour/level or until completed (D); see text"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes; see text"
+summary = { text = "Send messages as per message with one suggestion for each creature.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

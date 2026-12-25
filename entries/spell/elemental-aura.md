@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Reflex half, see text"
 spell_resistance = "yes"
+summary = { text = "Creates an aura of energy around you.", publication = "advanced-players-guide", page = "190" }
 +++
 
 ::: statblock

@@ -39,6 +39,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Whisper conversation at distance.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

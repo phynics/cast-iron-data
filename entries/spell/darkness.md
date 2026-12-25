@@ -40,6 +40,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "20-ft. radius of supernatural shadow.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

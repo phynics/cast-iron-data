@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As lesser rejuvenate eidolon, but cures 3d10 damage +1/level (max +10).", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

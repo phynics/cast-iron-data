@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Ask eldritch entities to find and converse with you.", publication = "horror-adventures", page = "100" }
 +++
 
 ::: statblock

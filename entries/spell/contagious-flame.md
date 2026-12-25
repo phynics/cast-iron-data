@@ -31,6 +31,7 @@ effects = [
 duration = "3 rounds"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Rays do 4d6 fire damage, then move on to new targets.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

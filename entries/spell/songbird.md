@@ -37,6 +37,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Conjure music from a good-aligned plane.", publication = "planar-adventures", page = "34" }
 +++
 
 ::: statblock

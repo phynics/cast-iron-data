@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Compel a companion to take damage for you.", publication = "ultimate-wilderness", page = "222" }
 +++
 
 ::: statblock

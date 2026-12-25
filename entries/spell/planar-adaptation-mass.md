@@ -39,6 +39,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "As planar adaptation, but affects multiple creatures.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

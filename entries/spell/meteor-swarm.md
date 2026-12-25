@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none or Reflex half, see text"
 spell_resistance = "yes"
+summary = { text = "Four exploding spheres each deal 6d6 fire damage.", publication = "core-rulebook", page = "239" }
 +++
 
 ::: statblock

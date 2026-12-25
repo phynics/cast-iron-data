@@ -30,6 +30,7 @@ effects = [
 duration = "1 day/level (d) or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Sets trigger condition for another spell.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

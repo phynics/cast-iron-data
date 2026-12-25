@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Created pillar heals 2d8 + 1/level (max +20).", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

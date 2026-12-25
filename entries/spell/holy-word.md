@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Kills, paralyzes, blinds, or deafens nongood subjects.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

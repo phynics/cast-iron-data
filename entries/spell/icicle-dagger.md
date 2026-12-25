@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Masterwork ice dagger deals +1 cold damage.", publication = "ultimate-magic", page = "201" }
 +++
 
 ::: statblock

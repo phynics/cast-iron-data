@@ -34,6 +34,7 @@ effects = [
 duration = "1 round + 1 round/level"
 saving_throw = "Reflex negates"
 spell_resistance = "no"
+summary = { text = "As create pit, but filled with spikes.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

@@ -39,6 +39,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Resist harmful effects of a plane.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

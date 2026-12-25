@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Dispels invisibility within 5 ft./level.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

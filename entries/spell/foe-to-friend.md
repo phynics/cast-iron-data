@@ -31,6 +31,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Redirect an enemy creature's attack.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

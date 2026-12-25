@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Ignore fatigue while hustling.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

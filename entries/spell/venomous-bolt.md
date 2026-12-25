@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates, see text"
 spell_resistance = "yes"
+summary = { text = "Arrow or bolt poisons target.", publication = "advanced-players-guide", page = "198" }
 +++
 
 ::: statblock

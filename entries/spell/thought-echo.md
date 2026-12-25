@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Replace surface thoughts with a mental echo.", publication = "occult-adventures", page = "148" }
 +++
 
 ::: statblock

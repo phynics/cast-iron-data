@@ -39,6 +39,7 @@ effects = [
 duration = "10 minutes/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Roll twice and take the higher roll when using certain mental skills.", publication = "advanced-class-guide", page = "162" }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject gets +1/four levels on all saves.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

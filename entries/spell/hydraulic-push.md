@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Wave of water bull rushes an enemy.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

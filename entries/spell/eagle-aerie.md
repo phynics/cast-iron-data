@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon 1 giant eagle/3 levels.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

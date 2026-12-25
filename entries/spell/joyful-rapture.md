@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Negate harmful emotions.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

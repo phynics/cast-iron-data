@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Deal 1d6 points of damage per level and stagger target for 1 minute.", publication = "occult-adventures", page = "148" }
 +++
 
 ::: statblock

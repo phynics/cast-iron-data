@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Reflex partial"
 spell_resistance = "yes"
+summary = { text = "Creatures in area take 1d8 damage, may also be slowed.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

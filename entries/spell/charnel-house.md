@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will partial"
 spell_resistance = "no"
+summary = { text = "Create an area of semi-real gore.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

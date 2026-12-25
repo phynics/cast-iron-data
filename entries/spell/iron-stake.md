@@ -40,6 +40,7 @@ effects = [
 duration = "instantaneous or 1 round/level; see text"
 saving_throw = "Fortitude partial"
 spell_resistance = "no"
+summary = { text = "Hurl a spike of cold iron at a foe.", publication = "ultimate-wilderness", page = "223" }
 +++
 
 ::: statblock

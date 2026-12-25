@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "See 60 ft. in darkness, including magical darkness.", publication = "advanced-class-guide", page = "163" }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Reflex partial and Fortitude negates (see text)"
 spell_resistance = "no"
+summary = { text = "As entangle, but plants have sickening sap.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

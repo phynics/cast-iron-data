@@ -36,6 +36,7 @@ effects = [
 duration = "2 hours/level; see text"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Protects from environmental effects.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

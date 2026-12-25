@@ -33,6 +33,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Blinds creature with 200 hp or less.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

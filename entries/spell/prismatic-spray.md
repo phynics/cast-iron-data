@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "see text"
 spell_resistance = "yes"
+summary = { text = "Rays hit subjects with variety of effects.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

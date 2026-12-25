@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Distract and fatigue the target with a creature from its nightmares.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

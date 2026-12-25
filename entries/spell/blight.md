@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude half; see text"
 spell_resistance = "yes"
+summary = { text = "Withers one plant or deals 1d6/level damage to plant creature.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

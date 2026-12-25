@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Target is treated as a favored enemy type of your choice.", publication = "advanced-players-guide", page = "198" }
 +++
 
 ::: statblock

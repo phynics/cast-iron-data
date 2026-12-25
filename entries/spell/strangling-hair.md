@@ -31,6 +31,7 @@ effects = [
 duration = "concentration, up to 1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Your hair animates and grapples.", publication = "ultimate-magic", page = "201" }
 +++
 
 ::: statblock

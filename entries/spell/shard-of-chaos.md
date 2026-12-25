@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous (1d6 rounds)"
 saving_throw = "Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Harm and possibly slow lawful creatures.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

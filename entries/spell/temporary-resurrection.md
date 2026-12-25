@@ -31,6 +31,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Bring a creature to life for 24 hours.", publication = "ultimate-magic", page = "204" }
 +++
 
 ::: statblock

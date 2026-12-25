@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Animals can't perceive one subject/level.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

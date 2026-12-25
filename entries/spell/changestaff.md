@@ -26,6 +26,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your staff becomes a treant on command.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

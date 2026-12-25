@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As mental barrier III, plus 50% chance to prevent critical hits and sneak attacks.", publication = "occult-adventures", page = "152" }
 +++
 
 ::: statblock

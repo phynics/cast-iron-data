@@ -37,6 +37,7 @@ effects = [
 duration = "permanent (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Control a zombie in human guise.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

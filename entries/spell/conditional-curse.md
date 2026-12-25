@@ -44,6 +44,7 @@ effects = [
 duration = "permanent (see text)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Bestow a curse that is difficult to remove without fulfilling a condition.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

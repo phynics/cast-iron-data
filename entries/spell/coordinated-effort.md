@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Grants allies a teamwork feat.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

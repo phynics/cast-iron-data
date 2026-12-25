@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level (d); see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As possession, but you observe instead of control the subject.", publication = "occult-adventures", page = "147" }
 +++
 
 ::: statblock

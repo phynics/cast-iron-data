@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Reflex partial; see text"
 spell_resistance = "no"
+summary = { text = "Plants entangle everyone in 40-ft. radius.", publication = "core-rulebook", page = "229" }
 +++
 
 ::: statblock

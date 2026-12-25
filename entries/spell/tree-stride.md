@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/level or until expended; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Step from one tree to another far away.", publication = "core-rulebook", page = "230" }
 +++
 
 ::: statblock

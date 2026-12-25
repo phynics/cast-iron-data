@@ -30,6 +30,7 @@ effects = [
 duration = "permanent until discharged (D)"
 saving_throw = "see text"
 spell_resistance = "no (object) and yes; see text"
+summary = { text = "Inscription harms those who pass it.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

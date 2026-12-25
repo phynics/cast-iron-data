@@ -33,6 +33,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Dead creature cannot be revived.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

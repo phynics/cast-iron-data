@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Deals 10 damage/level to 1 creature/level.", publication = "core-rulebook", page = "239" }
 +++
 
 ::: statblock

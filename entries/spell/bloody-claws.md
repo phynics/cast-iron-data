@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Causes bleed damage with natural attacks.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

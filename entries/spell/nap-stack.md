@@ -28,6 +28,7 @@ effects = [
 duration = "8 hours"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subjects only need 2 hours for a night's sleep, and can sleep even longer for more benefits.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

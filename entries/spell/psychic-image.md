@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "yes"
+summary = { text = "Create a perfect illusion of yourself that is incorporeal and capable of casting psychic spells, and switch between it and your body at will.", publication = "occult-adventures", page = "152" }
 +++
 
 ::: statblock

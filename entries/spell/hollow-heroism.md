@@ -43,6 +43,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Provide a heroism effect that you can reverse at any time.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

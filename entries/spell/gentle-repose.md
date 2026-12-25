@@ -36,6 +36,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Preserves one corpse.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

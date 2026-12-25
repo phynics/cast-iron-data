@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates a magical sensor high above you.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

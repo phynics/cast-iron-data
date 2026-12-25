@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none and Fortitude negates (see text)"
 spell_resistance = "no"
+summary = { text = "Creature leaves a trail of stinking cloud squares.", publication = "advanced-class-guide", page = "162" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/caster level (D)"
 saving_throw = "Will negates (harmless, object)"
 spell_resistance = "yes (harmless, object)"
+summary = { text = "Loads a single shot into your weapon every round.", publication = "ultimate-combat", page = "215" }
 +++
 
 ::: statblock

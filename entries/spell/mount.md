@@ -35,6 +35,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summons riding horse for 2 hours/level.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

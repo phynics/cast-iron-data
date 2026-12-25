@@ -30,6 +30,7 @@ effects = [
 duration = "concentration (maximum 1 round/5 levels)"
 saving_throw = "Fortitude half"
 spell_resistance = "yes"
+summary = { text = "Target takes acid damage each round, and its attackers take acid damage.", publication = "ultimate-magic", page = "203" }
 +++
 
 ::: statblock

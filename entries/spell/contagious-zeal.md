@@ -38,6 +38,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grant bonuses and temporary hit points that spread from creature to creature.", publication = "occult-adventures", page = "145" }
 +++
 
 ::: statblock

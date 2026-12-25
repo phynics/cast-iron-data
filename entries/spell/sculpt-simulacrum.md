@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Alter a simulacrum's appearance.", publication = "ultimate-magic", page = "201" }
 +++
 
 ::: statblock

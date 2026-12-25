@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Protect yourself from ingested poison, then spit it out in a cone.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "one usage per two levels"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates an invisible passage through a barrier.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Reflex negates"
 spell_resistance = "no"
+summary = { text = "Cube or cage of force imprisons all inside.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

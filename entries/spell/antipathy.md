@@ -35,6 +35,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Object or location affected by spell repels certain creatures.", publication = "core-rulebook", page = "231" }
 +++
 
 ::: statblock

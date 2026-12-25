@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "As invisibility, but affects all in range.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level or until you return to your body"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "As magic jar, but limited to line of sight.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

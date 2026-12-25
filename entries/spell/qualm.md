@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level or until discharged"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target gains penalties on ability checks, skill checks, and concentration checks until it spends an entire round doing nothing.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

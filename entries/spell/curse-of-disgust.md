@@ -36,6 +36,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target is sickened when viewing a trigger.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

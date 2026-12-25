@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Protects creature against damage from alignment-based attacks.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

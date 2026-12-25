@@ -32,6 +32,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Compel a target to take a criminal action.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

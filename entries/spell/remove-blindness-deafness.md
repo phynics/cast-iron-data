@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Cures normal or magical blindness or deafness.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

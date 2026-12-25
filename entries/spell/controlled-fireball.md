@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "As fireball, but secretly deals less damage to your allies.", publication = "ultimate-intrigue", page = "194" }
 +++
 
 ::: statblock

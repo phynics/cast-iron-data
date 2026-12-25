@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Make a creature become bestial and unintelligent.", publication = "occult-adventures", page = "146" }
 +++
 
 ::: statblock

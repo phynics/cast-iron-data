@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Enable weapons to overcome DR like adamantine, cold iron, or silver.", publication = "advanced-class-guide", page = "166" }
 +++
 
 ::: statblock

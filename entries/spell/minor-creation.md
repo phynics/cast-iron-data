@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates one cloth or wood object.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

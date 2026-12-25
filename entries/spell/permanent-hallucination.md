@@ -34,6 +34,7 @@ effects = [
 duration = "permanent (D)"
 saving_throw = "Will disbelief"
 spell_resistance = "yes"
+summary = { text = "As scripted hallucination, but permanent.", publication = "ultimate-intrigue", page = "199" }
 +++
 
 ::: statblock

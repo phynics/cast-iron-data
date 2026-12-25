@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Arrow deals damage as your unarmed strike.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

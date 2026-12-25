@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (d); see text"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "As hold monster, but all within 30 ft.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

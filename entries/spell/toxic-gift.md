@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous; see text"
 saving_throw = "Fortitude negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Target suffers the effect of a poison in you.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

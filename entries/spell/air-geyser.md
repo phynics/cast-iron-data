@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Blast of air deals 2d6 bludgeoning damage and knocks opponent upward.", publication = "advanced-class-guide", page = "164" }
 +++
 
 ::: statblock

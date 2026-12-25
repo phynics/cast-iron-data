@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Infect a subject with a magical disease.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

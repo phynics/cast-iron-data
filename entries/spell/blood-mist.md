@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Mist causes Wisdom damage and rage.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Sculpts stone into any shape.", publication = "advanced-players-guide", page = "195" }
 +++
 
 ::: statblock

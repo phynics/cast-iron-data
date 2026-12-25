@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Reflex negates; see text"
 spell_resistance = "no"
+summary = { text = "Fills 20-ft.-radius spread with sticky spiderwebs that can grapple foes and impair movement.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

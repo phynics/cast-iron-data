@@ -28,6 +28,7 @@ effects = [
 duration = "concentration, up to 10 min./level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Reveals creatures, spells, or objects of selected alignment.", publication = "core-rulebook", page = "226" }
 +++
 
 ::: statblock

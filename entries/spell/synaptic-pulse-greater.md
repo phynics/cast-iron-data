@@ -32,6 +32,7 @@ effects = [
 duration = "1d4 rounds; see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As synaptic pulse, but for 1d4 rounds.", publication = "occult-adventures", page = "148" }
 +++
 
 ::: statblock

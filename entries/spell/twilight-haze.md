@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Illusory fog obscures vision.", publication = "advanced-class-guide", page = "169" }
 +++
 
 ::: statblock

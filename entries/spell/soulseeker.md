@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous or 1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Determine a soul's location.", publication = "planar-adventures", page = "35" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Weapon gets +2 on damage rolls.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

@@ -26,6 +26,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude half (object)"
 spell_resistance = "yes"
+summary = { text = "1d6 damage/level (max 5d6) to restraints.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

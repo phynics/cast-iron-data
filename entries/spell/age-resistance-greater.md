@@ -37,6 +37,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Ignore any penalties from venerable age.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turns your body into a swarm that can attack.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

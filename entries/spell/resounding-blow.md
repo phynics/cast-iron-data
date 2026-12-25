@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude partial, see text"
 spell_resistance = "no"
+summary = { text = "Melee attack deals 1d6 more damage.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

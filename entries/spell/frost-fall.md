@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/2 levels"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "The area is covered in a chilling frost.", publication = "ultimate-combat", page = "213" }
 +++
 
 ::: statblock

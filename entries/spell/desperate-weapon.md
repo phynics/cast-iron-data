@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create an improvised weapon.", publication = "ultimate-intrigue", page = "192" }
 +++
 
 ::: statblock

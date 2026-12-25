@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Extra eyes give all-around vision.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

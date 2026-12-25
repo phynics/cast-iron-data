@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "see text"
 spell_resistance = "see text"
+summary = { text = "Wall's colors have array of effects.", publication = "core-rulebook", page = "238" }
 +++
 
 ::: statblock

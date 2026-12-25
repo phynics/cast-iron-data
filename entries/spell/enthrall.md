@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour or less"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Captivates all within 100 ft. + 10 ft./level.", publication = "core-rulebook", page = "224" }
 +++
 
 ::: statblock

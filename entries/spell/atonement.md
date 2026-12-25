@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Removes burden of misdeeds from subject and reverses magical alignment change.", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

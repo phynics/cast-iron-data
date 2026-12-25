@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none (see text)"
 spell_resistance = "yes"
+summary = { text = "As reincarnate, but creating a body similar to that of a chosen creature, and you secretly keep part of the body.", publication = "ultimate-intrigue", page = "195" }
 +++
 
 ::: statblock

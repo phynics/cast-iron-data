@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Channels the force of an enemy's attack back into its weapon.", publication = "ultimate-combat", page = "210" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "see text"
 spell_resistance = "see text"
+summary = { text = "Designates location as holy.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

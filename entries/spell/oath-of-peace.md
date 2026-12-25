@@ -26,6 +26,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Grants +5 AC and DR 10/evil, can't attack.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

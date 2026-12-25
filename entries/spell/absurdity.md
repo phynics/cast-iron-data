@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Threats seem like a ridiculous farce.", publication = "horror-adventures", page = "99" }
 +++
 
 ::: statblock

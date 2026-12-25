@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subject gains DR 10/magic against ranged attacks.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

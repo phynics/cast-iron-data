@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Target loses a 3rd-level prepared spell or spell slot.", publication = "advanced-class-guide", page = "165" }
 +++
 
 ::: statblock

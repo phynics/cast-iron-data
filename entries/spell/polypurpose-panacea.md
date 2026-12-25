@@ -33,6 +33,7 @@ effects = [
 duration = "see below"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain a relaxing or entertaining effect.", publication = "ultimate-magic", page = "196" }
 +++
 
 ::: statblock

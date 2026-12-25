@@ -31,6 +31,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Temporarily relieves fatigue or exhaustion.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

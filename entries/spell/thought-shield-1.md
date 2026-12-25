@@ -26,6 +26,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "As an immediate action, gain a +4 bonus on Will saves against mind-affecting effects.", publication = "occult-adventures", page = "150" }
 +++
 
 ::: statblock

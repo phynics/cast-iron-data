@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Imbues a projectile with holy energy.", publication = "ultimate-combat", page = "216" }
 +++
 
 ::: statblock

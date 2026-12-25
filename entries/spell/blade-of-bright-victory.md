@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Bonded weapon gains ghost touch.", publication = "ultimate-magic", page = "200" }
 +++
 
 ::: statblock

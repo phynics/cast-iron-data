@@ -39,6 +39,7 @@ effects = [
 duration = "10 minutes/level or instantaneous (see text)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Target temporarily ages.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

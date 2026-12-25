@@ -44,6 +44,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "As returning weapon, but you may divide the duration among weapons touched.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous (1d6 rounds); see text"
 saving_throw = "Will partial; see text"
 spell_resistance = "yes"
+summary = { text = "Harms and slows lawful creatures (1d8 damage/2 levels).", publication = "core-rulebook", page = "227" }
 +++
 
 ::: statblock

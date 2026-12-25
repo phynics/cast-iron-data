@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (and Will special, see text)"
 spell_resistance = "yes"
+summary = { text = "Transforms a single animal or magical beast into a younger and cuter version of itself for a short time.", publication = "ultimate-combat", page = "213" }
 +++
 
 ::: statblock

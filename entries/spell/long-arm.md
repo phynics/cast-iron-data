@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your arms lengthen, giving you extra reach.", publication = "advanced-class-guide", page = "162" }
 +++
 
 ::: statblock

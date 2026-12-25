@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Ammunition in the targeted firearm is prone to misfire.", publication = "ultimate-combat", page = "218" }
 +++
 
 ::: statblock

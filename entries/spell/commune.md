@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Deity answers one yes-or-no question/level.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

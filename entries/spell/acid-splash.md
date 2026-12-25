@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Orb deals 1d3 acid damage.", publication = "advanced-players-guide", page = "194" }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Removes one negative effect.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

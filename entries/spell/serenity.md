@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Peaceful feelings harm those attempting violence.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

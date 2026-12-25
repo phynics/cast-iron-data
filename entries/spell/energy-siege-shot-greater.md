@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless, object)"
 spell_resistance = "yes (harmless/object)"
+summary = { text = "As energy siege shot, but you can affect any size siege engine.", publication = "ultimate-combat", page = "219" }
 +++
 
 ::: statblock

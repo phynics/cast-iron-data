@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Targeted creature may not positively influence anyone.", publication = "ultimate-combat", page = "212" }
 +++
 
 ::: statblock

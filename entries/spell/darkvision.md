@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "See 60 ft. in total darkness.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Make a full attack with your claws after a charge.", publication = "ultimate-wilderness", page = "222" }
 +++
 
 ::: statblock

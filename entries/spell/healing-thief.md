@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level or until discharged"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "You siphon half of all magical healing that the targeted creature receives.", publication = "ultimate-combat", page = "218" }
 +++
 
 ::: statblock

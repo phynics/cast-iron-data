@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will half (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Allies cured 2d6 damage.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

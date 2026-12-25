@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level or until discharged"
 saving_throw = "none and Will negates (object)"
 spell_resistance = "no and yes (object)"
+summary = { text = "Teleport multiple times between two designated locations.", publication = "advanced-class-guide", page = "170" }
 +++
 
 ::: statblock

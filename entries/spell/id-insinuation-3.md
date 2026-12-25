@@ -31,6 +31,7 @@ effects = [
 duration = "concentration + 1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As id insinuation I, but affects three creatures and has a stronger confusion effect.", publication = "occult-adventures", page = "151" }
 +++
 
 ::: statblock

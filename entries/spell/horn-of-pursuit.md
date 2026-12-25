@@ -32,6 +32,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create three notes heard miles away.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

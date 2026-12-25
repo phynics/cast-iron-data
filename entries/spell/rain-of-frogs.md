@@ -41,6 +41,7 @@ effects = [
 duration = "concentration + 2 rounds"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon a swarm of poisonous frogs.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

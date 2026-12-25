@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "As synesthesia, but affecting multiple creatures.", publication = "occult-adventures", page = "149" }
 +++
 
 ::: statblock

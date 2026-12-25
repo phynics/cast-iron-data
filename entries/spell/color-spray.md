@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous; see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Knocks unconscious, blinds, and/or stuns weak creatures.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

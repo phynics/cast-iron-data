@@ -32,6 +32,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Subject immediately accepts an offered item and uses it.", publication = "advanced-players-guide", page = "191" }
 +++
 
 ::: statblock

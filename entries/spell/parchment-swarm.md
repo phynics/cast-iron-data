@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half, see text"
 spell_resistance = "yes"
+summary = { text = "Shredded parchment deals 1d6 points of damage per level, and has a spell effect if you shred a scroll.", publication = "occult-adventures", page = "146" }
 +++
 
 ::: statblock

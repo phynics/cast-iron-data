@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Locks a weapon in place on the target's body.", publication = "ultimate-combat", page = "214" }
 +++
 
 ::: statblock

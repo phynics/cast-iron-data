@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Increase/decrease strength of natural winds.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

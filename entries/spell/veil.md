@@ -33,6 +33,7 @@ effects = [
 duration = "concentration + 1 hour/level (D)"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes; see text"
+summary = { text = "Changes appearance of a group of creatures.", publication = "core-rulebook", page = "237" }
 +++
 
 ::: statblock

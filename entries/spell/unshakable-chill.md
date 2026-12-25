@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level; see text"
 saving_throw = "Fortitude negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Target is afflicted with severe cold.", publication = "ultimate-magic", page = "199" }
 +++
 
 ::: statblock

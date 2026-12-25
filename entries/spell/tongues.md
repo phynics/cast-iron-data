@@ -45,6 +45,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Speak and understand any language.", publication = "core-rulebook", page = "225" }
 +++
 
 ::: statblock

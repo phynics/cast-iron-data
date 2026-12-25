@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Target takes 1d6 sonic/level and is stunned.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock

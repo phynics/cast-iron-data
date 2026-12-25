@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain a +8 bonus to Str, Dex, or Con for one roll, then be fatigued for 1 round.", publication = "occult-adventures", page = "148" }
 +++
 
 ::: statblock

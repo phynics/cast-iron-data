@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level or until discharged"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "As named bullet, but deals 2 points of damage per caster level.", publication = "ultimate-combat", page = "215" }
 +++
 
 ::: statblock

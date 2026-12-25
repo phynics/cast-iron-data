@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level or until discharged (D)"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "no"
+summary = { text = "Ward a container with summoned vipers.", publication = "ultimate-intrigue", page = "195" }
 +++
 
 ::: statblock

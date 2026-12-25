@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Magical trail aids good creatures, hinders evil ones.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

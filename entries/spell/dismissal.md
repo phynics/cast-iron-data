@@ -39,6 +39,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Forces a creature to return to its native plane.", publication = "core-rulebook", page = "235" }
 +++
 
 ::: statblock

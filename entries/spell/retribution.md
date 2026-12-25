@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Recent attacker is afflicted with penalties.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

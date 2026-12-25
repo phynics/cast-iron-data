@@ -42,6 +42,7 @@ effects = [
 duration = "concentration, up to 1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Detects creatures in the area thinking about something.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Teleports you and select creatures to predetermined location.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

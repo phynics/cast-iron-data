@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (object, harmless)"
 spell_resistance = "yes (object, harmless)"
+summary = { text = "Gives weapon flaming property.", publication = "advanced-players-guide", page = "196" }
 +++
 
 ::: statblock

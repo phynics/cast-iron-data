@@ -30,6 +30,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creates trees and a small spring.", publication = "advanced-players-guide", page = "193" }
 +++
 
 ::: statblock

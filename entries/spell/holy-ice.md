@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level, instantaneous, or until expended (see text)"
 saving_throw = "Reflex negates or none (see text)"
 spell_resistance = "yes"
+summary = { text = "Create wall or javelins of frozen holy water.", publication = "ultimate-magic", page = "198" }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude half"
 spell_resistance = "yes"
+summary = { text = "Ray causes 1d6 Str penalty + 1 per 2 levels.", publication = "core-rulebook", page = "233" }
 +++
 
 ::: statblock

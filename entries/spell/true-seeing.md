@@ -46,6 +46,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Lets you see all things as they really are.", publication = "core-rulebook", page = "228" }
 +++
 
 ::: statblock

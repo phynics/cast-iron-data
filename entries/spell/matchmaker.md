@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will partial, see text"
 spell_resistance = "yes"
+summary = { text = "Cause two creatures to fall in love.", publication = "ultimate-intrigue", page = "193" }
 +++
 
 ::: statblock

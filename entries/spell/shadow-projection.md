@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Temporarily become a shadow.", publication = "advanced-players-guide", page = "199" }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gives bonuses on Perception and ranged attacks.", publication = "advanced-players-guide", page = "197" }
 +++
 
 ::: statblock

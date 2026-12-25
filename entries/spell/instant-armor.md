@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon armor temporarily replacing your current attire.", publication = "advanced-players-guide", page = "192" }
 +++
 
 ::: statblock

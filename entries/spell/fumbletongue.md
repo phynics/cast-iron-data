@@ -32,6 +32,7 @@ effects = [
 duration = "1d4 rounds"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target cannot speak intelligently.", publication = "ultimate-magic", page = "197" }
 +++
 
 ::: statblock
