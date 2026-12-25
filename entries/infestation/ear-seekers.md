@@ -1,8 +1,9 @@
 +++
 id = "ref/infestation/ear-seekers"
-kind = "rule"
+kind = "affliction"
 title = "Ear Seekers"
 source_ids = ["game-mastery-guide"]
+tags = ["infestation"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ear_seekers", path = "json/infestations.json" },
 ]
@@ -14,15 +15,13 @@ page = "244"
 kind = "none"
 +++
 
-**Type:** Infestation
-
-**Save:** Fortitude DC 15
-
-**Onset:** 4d6 hours
-
-**Frequency:** 1/hour
-
-**Effect:** Constitution damage 1d6
+::: statblock
+Type: Infestation
+Save: Fortitude DC 15
+Onset: 4d6 hours
+Frequency: 1/hour
+Effect: Constitution damage 1d6
+:::
 
 Ear seekers are tiny, pale-colored worms that dwell in rotting wood or other organic detritus. They
 can be noticed with a DC 15 Perception check. Otherwise, a living creature poking about their lair

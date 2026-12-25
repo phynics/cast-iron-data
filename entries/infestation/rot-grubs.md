@@ -1,8 +1,9 @@
 +++
 id = "ref/infestation/rot-grubs"
-kind = "rule"
+kind = "affliction"
 title = "Rot Grubs"
 source_ids = ["game-mastery-guide"]
+tags = ["infestation"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rot_grubs", path = "json/infestations.json" },
 ]
@@ -14,15 +15,13 @@ page = "244"
 kind = "none"
 +++
 
-**Type:** Infestation
-
-**Save:** Fortitude DC 17
-
-**Onset:** immediate
-
-**Frequency:** 1/round
-
-**Effect:** Constitution damage 1d2 per grub
+::: statblock
+Type: Infestation
+Save: Fortitude DC 17
+Onset: immediate
+Frequency: 1/round
+Effect: Constitution damage 1d2 per grub
+:::
 
 Rot grubs are nauseating parasites that feed on flesh and nest in corpses. Generally, a handful of
 the grubs infest a single corpse at a time, and a DC 15 Perception check is enough to notice and
