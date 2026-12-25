@@ -208,8 +208,8 @@ be used to randomly determine what form of ganzi oddity a particular Ganzi might
 option, but the quibble ability is the most common.
 
 **Languages:** Ganzis begin play speaking Common and one of the following: Abyssal, Celestial, or
-Protean. Ganzis with high Intelligence scores can choose from the following bonus languages:
-Abyssal, Aklo, Aquan, Auran, Celestial, Ignan, Protean, Sylvan, and or Terran.
+Protean. Ganzis with high Intelligence scores can select any of those languages as bonus languages,
+along with Aklo, Aquan, Auran, Ignan, Sylvan, or Terran.
 
 ## Favored Class Options {#favored-class-options}
 

@@ -66,6 +66,6 @@ ability.
 **Natural Weapon:** Rougarous have a bite attack that deals 1d4 points of damage. This is a
 secondary attack if a rougarou wields a manufactured weapon.
 
-**Languages:** Rougarous begin play speaking Common and Rougarou. Rougarous with high Intelligence
-scores can choose from the following bonus languages: Aklo, Elven, Gnoll, Gnome, Goblin, and or
+**Languages:** Rougarous speak Common and their own racial language of Rougarou. Rougarous with high
+Intelligence scores can choose from these bonus languages: Aklo, Elven, Gnoll, Gnome, Goblin, or
 Sylvan.

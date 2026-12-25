@@ -161,9 +161,9 @@ this plant life has no significant effect on movement and withers and dies withi
 
 **Climber:** Vine leshys gain a +2 racial bonus on Climb checks.
 
-**Languages:** Vine Leshys begin play speaking Common and Sylvan. Vine Leshys with high Intelligence
-scores can choose from the following bonus languages: Aquan, Auran, Aklo, Elven, Gnome, Goblin,
-Terran, and or Undercommon.
+**Languages:** Vine leshys begin play speaking Common and Sylvan. Vine leshys with high Intelligence
+scores can choose from the following: Aquan, Auran, Aklo, Elven, Gnome, Goblin, Terran, or
+Undercommon.
 
 ## Favored Class Options {#favored-class-options}
 

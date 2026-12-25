@@ -21,18 +21,18 @@ ability_modifiers = { dexterity = 2, constitution = -2, intelligence = 2 }
 size = "medium"
 speeds = { land = 30, swim = 30 }
 creature_type = "humanoid"
-subtypes = ["aquatic"]
+subtypes = ["aquatic", "elf"]
 senses = [{ sense = "low-light vision" }]
 languages = ["Common", "Elven"]
-bonus_languages = ["Celestial", "Draconic", "Gnoll", "Gnome", "Goblin", "Orc", "Sylvan"]
+bonus_languages = ["Aboleth", "Aklo", "Aquan", "Azlanti", "Celestial", "Draconic", "Sylvan"]
 traits = [
   { key = "ability-scores" },
   { key = "medium", title = "Medium" },
   { key = "normal-speed", title = "Normal Speed" },
   { key = "swim-speed", title = "Swim Speed" },
-  { key = "humanoid", title = "Humanoid" },
-  { key = "amphibious", title = "Amphibious" },
+  { key = "aquatic", title = "Aquatic" },
   { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "amphibious", title = "Amphibious" },
   { key = "elven-immunities", title = "Elven Immunities" },
   { key = "elven-magic", title = "Elven Magic" },
   { key = "keen-senses", title = "Keen Senses" },
@@ -97,37 +97,37 @@ detriments from being on land for extended periods of time.
 
 ### Aquatic Elf Racial Traits
 
-**+2 Dexterity, +2 Intelligence, -2 Constitution:** Aquatic elves are nimble, both in body and mind,
-but their form is frail.
+**+2 Dexterity, +2 Intelligence, -2 Constitution:** Aquatic Elves are nimble in body and mind, but
+their forms are frail.
 
-**Medium:** Aquatic Elves are Medium creatures and have no bonuses or penalties due to their size.
+**Medium:** Aquatic elves are Medium creatures and have no bonuses or penalties due to their size.
 
-**Normal Speed:** Aquatic Elves have a base speed of 30 feet.
+**Normal Speed:** Aquatic elves have a base speed of 30 feet.
 
-**Swim Speed:** Aquatic Elves have a swim speed of 30 feet, can move in water without making Swim
-checks, and always treat Swim as a class skill.
+**Swim Speed:** Aquatic elves have a swim speed of 30 feet, can move in water without needing to
+attempt Swim checks, and always treat Swim as a class skill.
 
-**Humanoid:** Aquatic Elves are humanoids with the aquatic subtype.
+**Aquatic:** Aquatic elves are humanoids with the aquatic and elf subtypes. They can breathe water.
 
-**Amphibious:** Aquatic elves are amphibious and can breathe both air and water.
+**Low-Light Vision:** Aquatic elves can see twice as far as humans in conditions of dim light.
 
-**Low-Light Vision:** Aquatic Elves can see twice as far as humans in conditions of dim light.
+**Amphibious:** Aquatic elves can breathe air and can survive indefinitely on land.
 
-**Elven Immunities:** Aquatic elves are immune to magic sleep effects and gain a +2 racial saving
-throw bonus against enchantment spells and effects.
+**Elven Immunities:** Aquatic elves are immune to magic sleep effects and get a +2 racial bonus on
+saving throws against enchantment spells and effects.
 
 **Elven Magic:** Aquatic elves receive a +2 racial bonus on caster level checks made to overcome
 [spell resistance](ref/rule/spell-resistance). In addition, aquatic elves receive a +2 racial bonus
-on Spellcraft skill checks made to identify the properties of magic items.
+on Spellcraft checks to identify the properties of magic items.
 
-**Keen Senses:** Aquatic Elves receive a +2 racial bonus on Perception checks.
+**Keen Senses:** Aquatic elves receive a +2 racial bonus on Perception checks.
 
 **Weapon Familiarity:** Aquatic elves are proficient with rapiers, short swords, and tridents, and
 treat any weapon with the word "elven" in its name as a martial weapon.
 
-**Languages:** Aquatic Elves begin play speaking Common and Elven. Aquatic Elves with high
-Intelligence scores can choose from the following bonus languages: Celestial, Draconic, Gnoll,
-Gnome, Goblin, Orc, and Sylvan.
+**Languages:** Aquatic elves begin play speaking Common and Elven. Aquatic elves with high
+Intelligence scores can choose from the following languages: Aboleth, Aklo, Aquan, Azlanti,
+Celestial, Draconic, and Sylvan.
 
 ## Favored Class Options {#favored-class-options}
 

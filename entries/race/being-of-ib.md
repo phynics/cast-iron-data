@@ -15,8 +15,12 @@ page = "87"
 [fields]
 kind = "race"
 ability_modifiers = { strength = -4, constitution = -2, wisdom = 4 }
+size = "medium"
 speeds = { land = 20, swim = 30 }
+creature_type = "aberration"
+subtypes = ["aquatic"]
 senses = [{ sense = "darkvision", range = 60 }, { sense = "low-light vision" }]
+languages = ["Ib"]
 traits = [
   { key = "ability-scores" },
   { key = "aquatic", title = "Aquatic" },

@@ -27,6 +27,7 @@ ability_modifiers = { constitution = 2, intelligence = -2, charisma = 2 }
 size = "medium"
 speeds = { land = 30 }
 creature_type = "plant"
+senses = [{ sense = "low-light vision" }]
 languages = ["Common", "Sylvan"]
 bonus_languages_any = true
 traits = [
