@@ -17,6 +17,7 @@ kind = "race"
 ability_modifiers = { dexterity = 2, constitution = 2, intelligence = -2 }
 size = "medium"
 creature_type = "humanoid"
+subtypes = ["kuru"]
 senses = [{ sense = "low-light vision" }]
 languages = ["Kuru"]
 bonus_languages = ["Abyssal", "Common", "Polyglot", "Undercommon"]

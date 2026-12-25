@@ -25,6 +25,7 @@ ability_note = "Male lashunta also have +2 Strength and -2 Wisdom, female lashun
 size = "medium"
 speeds = { land = 30 }
 creature_type = "humanoid"
+subtypes = ["lashunta"]
 languages = ["Lashunta", "Elven"]
 bonus_languages_any = true
 traits = [

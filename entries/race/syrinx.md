@@ -22,6 +22,7 @@ size = "medium"
 speeds = { land = 30, fly = 60 }
 fly_maneuverability = "average"
 creature_type = "humanoid"
+subtypes = ["syrinx"]
 senses = [{ sense = "low-light vision" }, { sense = "darkvision", range = 60 }]
 languages = ["Syrinx"]
 bonus_languages = ["Auran", "Azlant", "Celestial", "Strix", "Infernal"]
