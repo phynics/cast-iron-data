@@ -35,6 +35,10 @@ company.
 
 ### Resources
 
+The Swords number around 200 individuals, though at any time 50 to 100 are away on missions. The
+company has small offices in Andoran, Druma, Nirmathas, Lastwall, and Taldor, though on short notice
+these offices normally have access to at most a dozen Swords.
+
 The Swords are experts in mixing fighter, ranger, and rogue fighting styles, and can train members
 in these techniques (see below). This training requires 1 week per technique learned, and a
 character can train in multiple techniques.

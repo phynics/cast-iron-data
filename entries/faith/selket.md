@@ -27,3 +27,8 @@ kind = "none"
 **Favored Weapon** [Scorpion whip](ref/eq-weapon/scorpion-whip)\
 **Symbol** Red scorpion\
 **Sacred Animal(s)** Scorpion
+
+## Other Rules
+
+- Clerics of Selket who choose the Souls subdomain replace the domain spell
+  [animate dead](ref/spell/animate-dead) with [speak with dead](ref/spell/speak-with-dead) instead.

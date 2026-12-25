@@ -51,3 +51,12 @@ on all saving throws against sleep effects.\
 [spell-like ability](ref/umr/spell-like-abilities). When you do so, you roll twice to determine how
 accurate your arrival is at the end of the journey and take the better of the two results as your
 actual result.
+
+### Description
+
+Cynosure basks in eternal night, its sky a wheeling dome of stars that provides plenty of light to
+navigate by (treat this light as normal light rather than dim light, as if the star Cynosure
+manifests as on the Material Plane lit the realm softly while itself being invisible to the eye).
+The majority of Cynosure is a tranquil landscape of forest glades and luminous pools, interspersed
+with delicate dwellings of fluted crystal or many-pillared temples of alabaster and marble. These
+pools allow swift travel for those who know their secrets.

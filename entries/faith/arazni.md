@@ -134,3 +134,11 @@ kind = "none"
 > - [Summon Monster VI:](ref/spell/summon-monster-6) [Fiendish](ref/template/fiendish)
 >   [Giant Scarab](ref/monster/giant-scarab)
 > - [Summon Monster VIII:](ref/spell/summon-monster-8) Interlocutor Kyton
+
+## Other Rules
+
+- She values her privacy above all, however, and any cleric who would use his powers to divine her
+  or her secrets will find himself swiftly and utterly cut off from her power.
+- Likewise, she detests the epithet "Harlot Queen," and use of the appellation is an equally swift
+  path to excommunication; her worshippers instead refer to her as the Red Queen or, especially
+  among those outside of Geb, the Unyielding.

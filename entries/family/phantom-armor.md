@@ -24,6 +24,13 @@ armor, giving rise to eerie servants that combine endless patience with cold bru
 Phantom armors come in many shapes and sizes; some appear to be nothing more than animate helms
 while others resemble armored giants.
 
+### Ecology
+
+The animating spirit of a phantom armor is typically invisible, the armored shell appearing to be
+the entirety of the creature. Casting spells like [see invisibility](ref/spell/see-invisibility) or
+[detect undead](ref/spell/detect-undead) reveals the vague shape of a spirit seemingly wearing the
+armor.
+
 ### Members of This Family:
 
 - [Giant Phantom Armor](ref/monster/phantom-armor-giant)

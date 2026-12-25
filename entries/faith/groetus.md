@@ -158,6 +158,13 @@ Night, [Stars](ref/domain/void), [Truth](ref/domain/madness)^[1](ref/faith/groet
 > - [Summon Monster VI:](ref/spell/summon-monster-6) [Chaos Beast](ref/monster/chaos-beast),
 >   [Mothman](ref/monster/mothman) (extraplanar)
 
+## Other Rules
+
+- Note that Groetus's priests are insane even though none of their mental ability scores have been
+  reduced to 0.
+- A priest's insanity can be cured, but unless she immediately rejects Groetus as a patron deity,
+  she relapses in a matter of hours or days.
+
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

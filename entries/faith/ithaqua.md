@@ -42,3 +42,8 @@ kind = "none"
 > ### Traits
 >
 > - [Unspeakable Bond](ref/trait/unspeakable-bond)
+
+## Other Rules
+
+- Note that while Ithaqua does not grant the domain of Water, his clerics can take the subdomain of
+  Ice.

@@ -71,6 +71,11 @@ of the spell being cast, level of the spell effect replicated, or half the caste
 conjured; nonmagical items are caster level 0). Other fantastic feats are also possible with GM
 approval.
 
+The Dreamlands exists as a demiplane within the Dimension of Dreams but remains separate from it.
+Travel to and from this demiplane is easier than traveling to individual dreamscapes but more
+difficult than traveling to planes such as [Heaven](ref/rule/heaven) or [Hell](ref/rule/hell).
+Certain occult rituals can allow a person to enter the Dreamlands.
+
 > _Also see: [Dimension of Dreams (Occult Adventures)](ref/rule/dimension-of-dreams-oa)_
 
 ###### ^1^ {#footnote-d}

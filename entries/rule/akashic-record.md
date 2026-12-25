@@ -51,4 +51,7 @@ ranks in that skill, you instead gain a +4 bonus on checks using that skill.\
 
 ### Description
 
+No known spell or ritual allows direct travel to the Akashic Record, and divinations about the
+demiplane often grant contradictory results.
+
 > _Also see: [Akashic Record (Occult Adventures)](ref/rule/akashic-record-oa)_

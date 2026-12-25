@@ -21,6 +21,10 @@ kind = "none"
 
 ### Resources
 
+The source of their knowledge lies in the warped minds of powerful undead lords known as lore
+keepers who each dedicate themselves to memorizing and mastering a single aspect of the philosophy
+and its practices. Lore keepers are the primary individuals sought by faction members requiring aid.
+
 **5 TPA, variable CPA:** Purchase a magical service from the following list: animate dead (4 CPA, up
 to 10 HD of uncontrolled skeletons or zombies), clone (24 CPA), desecrate (1 CPA), false life (1
 CPA), inflict critical wounds (2 CPA), inflict serious wounds (1 CPA).

@@ -86,6 +86,13 @@ Organization: solitary or pair
 Treasure: None
 :::
 
+### Ecology
+
+The animating spirit of a phantom armor is typically invisible, the armored shell appearing to be
+the entirety of the creature. Casting spells like [see invisibility](ref/spell/see-invisibility) or
+[detect undead](ref/spell/detect-undead) reveals the vague shape of a spirit seemingly wearing the
+armor.
+
 ### Description
 
 Arising from the armored remains of towering humanoids, these suits are particularly fearsome,

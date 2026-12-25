@@ -241,6 +241,12 @@ November 28)\
 >   use [spell-like abilities](ref/umr/spell-like-abilities); it is considered an unworthy sharring
 >   of blessed magic.
 
+## Other Rules
+
+- Queries made of the All-Seeing Eye via [commune](ref/spell/commune) and similar spells always give
+  accurate information, but his tone might range from amused to cold to disappointed to enraged,
+  seemingly without rhyme or reason.
+
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

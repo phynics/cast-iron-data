@@ -48,3 +48,10 @@ saving throws against fear effects.\
 [spell-like ability](ref/umr/spell-like-abilities) once per day.\
 **Greater** You can use [insanity](ref/spell/insanity) as a
 [spell-like ability](ref/umr/spell-like-abilities) once per day.
+
+### Description
+
+From the outside, it appears to be a seamless part of the [Ethereal Plane](ref/rule/ethereal-plane),
+and unsuspecting ethereal travelers can wander right into it. As an alternative to simply walking in
+from the Ethereal Plane, however, brave and foolhardy souls who wish to journey to Xibalba of their
+own volition can reach it directly using planar travel magic.

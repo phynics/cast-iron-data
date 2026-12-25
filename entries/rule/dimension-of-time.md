@@ -82,3 +82,7 @@ the silver cords of astral travelers. [True seeing](ref/spell/true-seeing) allow
 to observe the time traveler as a shimmering ghostly figure. Those who visit fragments of their own
 pasts can observe and listen safely, but someone who attempt to alter his own history never returns,
 erased from the timeline or trapped forever in an unending temporal loop.
+
+These journeys do not allow a traveler to truly enter the Dimension of Time, nor do they allow for
+the exploration of eras before one's own birth or in the future. For such a legendary feat,
+especially powerful rituals must be utilized.

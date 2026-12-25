@@ -42,3 +42,8 @@ kind = "none"
 > - Life is equally sacred to death and I will defend it whenever possible. Only the gods and the
 >   will of a rightful pharaoh can stay my flail.
 > - Children are precious, and I will help new and expecting parents when they are in need.
+
+## Other Rules
+
+- Clerics of Osiris who choose the Souls subdomain replace the domain spell animate dead with speak
+  with dead instead.

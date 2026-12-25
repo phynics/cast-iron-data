@@ -41,3 +41,8 @@ kind = "none"
 > ### Other Rules
 >
 > - Chinostes can grant up to 6th-level spells
+
+## Other Rules
+
+- Despite his transformation, Chinostes continues to grant spells to both the good-aligned followers
+  of his old teachings as well as the evil disciples of his new religion.

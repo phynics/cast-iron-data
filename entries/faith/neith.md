@@ -28,3 +28,8 @@ kind = "none"
 **Favored Weapon** [Shortbow](ref/eq-weapon/shortbow)\
 **Symbol** A shield and two crossed arrows\
 **Sacred Animal(s)** Bee
+
+## Other Rules
+
+- Clerics of Neith are usually skilled smiths or weavers, or both, and like their goddess, they do
+  not marry.

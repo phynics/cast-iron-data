@@ -50,3 +50,10 @@ an existing grapple.\
 **Greater** You can use [forcecage](ref/spell/forcecage) as a
 [spell-like ability](ref/umr/spell-like-abilities) once per day, but only to create a windowless
 cell.
+
+### Description
+
+It is a massive, hollow shell lit by faint flickers of sickly light and measuring hundreds of miles
+in diameter, where gravity pulls outward from the center with crushing weight, forcing those who
+visit to stagger or crawl upon the inner surface so that Rovagug's imprisoned form, impaled by the
+lengths of crumbling Star Towers, is always visible in the "sky" above.

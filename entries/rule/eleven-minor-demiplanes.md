@@ -17,7 +17,9 @@ kind = "none"
 - [Book of the Damned](ref/magic-artifact/book-of-the-damned)
 - The Circle Between
 - Crypt of the Dying Sun
-- Fleshwarren
+- Fleshwarren: The plane blocks most planar travel magic, forcing many visitors to survive off the
+  plane's flesh. However, those who do so are forever cursed, unable to draw nourishment from any
+  other source.
 - Freehold of the Rogue Angel
 - Immortal Ambulatory
 - Kakishon

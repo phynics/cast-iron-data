@@ -52,6 +52,12 @@ effects.\
 **Greater** You can use [vortex](ref/spell/vortex) once per day as a
 [spell-like ability](ref/umr/spell-like-abilities).
 
+### Description
+
+Water pressure remains even throughout the plane, allowing disparate life forms to travel throughout
+without much difficulty, and kingdoms and creatures alike can and often do grow to unfathomable
+sizes.
+
 ### Exploration
 
 The simplest and most common way to traverse the Plane of Water is to swim, but this method is often

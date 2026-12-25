@@ -57,3 +57,9 @@ kind = "none"
 > ### Prestige Classes
 >
 > - [Proctor](ref/pclass/proctor)
+
+## Other Rules
+
+- It is unclear if the Monad is even cognizant of its worshippers, though as long as a priest
+  remains centered, honors its vague orders, and works to maintain balance, she can draw upon her
+  patron for spellcasting and even greater boons.
