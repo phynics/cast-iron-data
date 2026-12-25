@@ -68,6 +68,8 @@ _Beacon:_ You throw or fire the arrow straight up. When it reaches maximum range
 resembling Erastil's holy symbol, which lingers for 1 round. The thunder and lightning are as loud
 and bright as natural thunder and lightning, but they do not harm any nearby creatures.
 
+> _This spell is associated with [Erastil](ref/faith/erastil)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

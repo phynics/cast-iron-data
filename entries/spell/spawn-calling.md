@@ -79,3 +79,10 @@ immediately tries to destroy the creature that attempted to control it. Because 
 are all magical beasts native to the Material Plane, spells such as
 [banishment](ref/spell/banishment) or [dismissal](ref/spell/dismissal) have no effect on the called
 spawn.
+
+> _This spell is associated with [Rovagug](ref/faith/rovagug)._
+
+Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
+always treat the spell as common, and need not research it in order to prepare or learn it. This
+spell is available to members of other faiths, though some temples or religious organizations may
+proscribe the use of specific spells.

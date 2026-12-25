@@ -60,7 +60,5 @@ out of mazes or labyrinthine cave complexes without leaving behind an obvious tr
 
 > _This spell is associated with [Shelyn](ref/faith/shelyn)._
 
-Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
-always treat the spell as common, and need not research it in order to prepare or learn it. This
-spell is available to members of other faiths, though some temples or religious organizations may
-proscribe the use of specific spells.
+> _The following spells are available to other faiths, but are most common among the followers of
+> the gods noted next to their names._

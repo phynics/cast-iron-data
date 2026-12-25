@@ -55,7 +55,4 @@ nourishment ability of a goodberry and not the healing properties.
 
 > _This spell is associated with [Torag](ref/faith/torag)._
 
-Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
-always treat the spell as common, and need not research it in order to prepare or learn it. This
-spell is available to members of other faiths, though some temples or religious organizations may
-proscribe the use of specific spells.
+> _Priests of [Torag](ref/faith/torag) have access to the following spells._

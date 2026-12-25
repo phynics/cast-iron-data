@@ -61,6 +61,8 @@ trades from occurring, preventing them from cheating another while under the inf
 spell. The symbol of Abadar appears above the heads of those affected by this spell, making those
 affected and unaffected by the spell immediately apparent.
 
+> _This spell is associated with [Abadar](ref/faith/abadar)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

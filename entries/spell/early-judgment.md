@@ -58,6 +58,8 @@ target is good-aligned, it is fascinated for 1d4 rounds on a failed save. If the
 neutral-aligned, it is confused for 1d4 rounds on a failed save. If the target is evil-aligned, it
 is shaken for 1d4 rounds on a failed save.
 
+> _This spell is associated with [Pharasma](ref/faith/pharasma)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may

@@ -61,6 +61,8 @@ archon or inevitable, so that all who can see the target know it is affected by 
 divine guise flickers over the target for only an instant and does not allow it to pass as a member
 of a different race.
 
+> _This spell is associated with [Abadar](ref/faith/abadar)._
+
 Some spells are more common among the worshipers of a god. Worshipers of a spell's associated deity
 always treat the spell as common, and need not research it in order to prepare or learn it. This
 spell is available to members of other faiths, though some temples or religious organizations may
