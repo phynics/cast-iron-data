@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half; see text"
 spell_resistance = "yes"
+summary = { text = "1d8/2 levels (max 5d8): burns evil, heals good. Neutral allies get half the healing.", written = true }
 +++
 
 ::: statblock

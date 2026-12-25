@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex negates, see text"
 spell_resistance = "yes"
+summary = { text = "Bolts: 4d6 to living (heal undead) and may blind. Up to three bolts; ranged touch.", written = true }
 +++
 
 ::: statblock

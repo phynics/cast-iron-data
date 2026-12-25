@@ -34,6 +34,7 @@ effects = [
 duration = "permanent until discharged (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Give an effigy a fear aura and a lasting curse. The curse depends on the effigy.", written = true }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target can throw and catch rocks like a giant. Range increment is 20 ft.", written = true }
 +++
 
 ::: statblock

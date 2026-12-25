@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+20 on Stealth; you can hide while watched. Aggressive acts reveal you.", written = true }
 +++
 
 ::: statblock

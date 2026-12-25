@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Drain 1d4 mythic power from a foe to regain yours. You regain only if mythic yourself.", written = true }
 +++
 
 ::: statblock

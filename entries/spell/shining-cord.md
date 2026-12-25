@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level or instantaneous (see below)"
 saving_throw = "Fortitude partial (see below)"
 spell_resistance = "yes"
+summary = { text = "Cord to a foe: +2 AC vs. it, +5 Sense Motive on it. Over 30 ft. apart: 1d6/2 levels.", written = true }
 +++
 
 ::: statblock

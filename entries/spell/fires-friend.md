@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your cloak of flames burns melee foes for 1d6. Can ignite things where you stop.", written = true }
 +++
 
 ::: statblock

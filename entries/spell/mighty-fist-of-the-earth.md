@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Rock strikes a foe for your unarmed strike damage. Counts as ki strike if you have ki.", written = true }
 +++
 
 ::: statblock

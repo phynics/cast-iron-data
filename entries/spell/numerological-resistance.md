@@ -31,6 +31,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Roll 5d8 to shape energy resistance for allies. Dice also set targets and rounds.", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/caster level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Roll 1d4/level to get luck bonuses for d20 rolls. Uses equal the dice in one set.", written = true }
 +++
 
 ::: statblock

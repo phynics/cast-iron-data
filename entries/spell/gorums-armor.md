@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Armor spikes hurt those using natural weapons. Spikes gain +1 at 5th, +2 at 10th.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Cloak becomes a tent for four that aids healing. Ends fatigue after 1 hour inside.", written = true }
 +++
 
 ::: statblock

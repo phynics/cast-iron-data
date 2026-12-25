@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target sees a Red Mantis in mirrors; may be shaken. Shaken targets take -2 vs. fear.", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Turn a creature into a harmless-seeming form. Others see its acts as harmless.", written = true }
 +++
 
 ::: statblock

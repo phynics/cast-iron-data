@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Small ally adds d6s vs. flanked or Dex-denied foes. Only daggers and slings, in 30 ft.", written = true }
 +++
 
 ::: statblock

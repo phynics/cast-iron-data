@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target is hard to detect and hides without cover. Also leaves no trail.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target feels bugs: -4 on Dex checks, can't ready. Total defense is barred too.", written = true }
 +++
 
 ::: statblock

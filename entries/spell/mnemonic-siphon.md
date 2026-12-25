@@ -31,6 +31,7 @@ effects = [
 duration = "1 day/level or until discharged (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "A rune steals a spell from a caster who holds it. You can use that spell for 24 hours.", written = true }
 +++
 
 ::: statblock

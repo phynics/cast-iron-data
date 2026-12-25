@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+10 to appraise items; reroll vs. some illusions. Can reveal magic item properties.", written = true }
 +++
 
 ::: statblock

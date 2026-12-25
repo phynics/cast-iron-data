@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (d), special (see below)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain a 1d4 bite that causes bleed on a critical. A final roar can demoralize foes.", written = true }
 +++
 
 ::: statblock

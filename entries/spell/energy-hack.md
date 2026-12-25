@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (see below)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Switch your spells to the energy that hurt you. Needs 10+ energy damage from magic.", written = true }
 +++
 
 ::: statblock

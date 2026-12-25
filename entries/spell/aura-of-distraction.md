@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "20-ft. aura gives others -5 on concentration checks. A save protects for that casting.", written = true }
 +++
 
 ::: statblock

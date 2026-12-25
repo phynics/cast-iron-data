@@ -38,6 +38,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Emotion penalties turn into bonuses half as large. +2 on saves against pattern spells.", written = true }
 +++
 
 ::: statblock

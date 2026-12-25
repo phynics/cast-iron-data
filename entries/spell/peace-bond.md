@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Runes shield 5-ft. cubes from your area spells. Spells to 3rd level; up to 5 runes.", written = true }
 +++
 
 ::: statblock

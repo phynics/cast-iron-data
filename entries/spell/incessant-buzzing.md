@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Illusory wasp swarm hampers skills and spellcasting. You can move the swarm 40 ft.", written = true }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Forecast natural weather for the next 48 hours. Magical weather is not foreseen.", written = true }
 +++
 
 ::: statblock

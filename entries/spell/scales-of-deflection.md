@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Touch attacks on you must beat your normal AC. Ends shortly after the first one.", written = true }
 +++
 
 ::: statblock

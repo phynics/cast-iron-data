@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (see text)"
 spell_resistance = "yes"
+summary = { text = "A vermin or swarm gains the fiendish template. Vermin you command cannot resist.", written = true }
 +++
 
 ::: statblock

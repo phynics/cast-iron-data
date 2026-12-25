@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Vast vines grab evil creatures and wreck buildings. Tendrils deal 4d6+13 on a grapple.", written = true }
 +++
 
 ::: statblock

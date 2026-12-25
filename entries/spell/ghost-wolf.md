@@ -39,6 +39,7 @@ effects = [
 duration = "1 hour/level (d) or 1 round/level; see text"
 saving_throw = "none (see description)"
 spell_resistance = "no"
+summary = { text = "Conjure a smoke wolf mount that bites and scares. Its bite is +10 for 1d8+6 damage.", written = true }
 +++
 
 ::: statblock

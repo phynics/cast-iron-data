@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Fire three 4d6 steam rays a round, even underwater. You also fire when casting it.", written = true }
 +++
 
 ::: statblock

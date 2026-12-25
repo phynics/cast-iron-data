@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Turn 1 gallon of water per level into cheap alcohol. Not on potions or holy water.", written = true }
 +++
 
 ::: statblock

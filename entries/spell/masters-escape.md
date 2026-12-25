@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Swap places with your summoned creature. The swap takes a swift action.", written = true }
 +++
 
 ::: statblock

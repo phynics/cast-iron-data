@@ -30,6 +30,7 @@ effects = [
 duration = "concentration, up to 1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Learn which objects in a cone are worth the most. Longer study shows more detail.", written = true }
 +++
 
 ::: statblock

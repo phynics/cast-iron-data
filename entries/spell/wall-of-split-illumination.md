@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Curtain sheds light on one side, dark on the other. The curtain also blocks sight.", written = true }
 +++
 
 ::: statblock

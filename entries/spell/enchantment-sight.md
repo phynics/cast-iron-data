@@ -43,6 +43,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "See which creatures within 60 ft. are enchanted. Spellcraft can gauge the spell level.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 round + 1 round/3 levels (D)"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Gain gills, leaping, a swim speed, or a long tongue. Only one of these at a time.", written = true }
 +++
 
 ::: statblock

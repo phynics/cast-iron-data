@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (see below)"
 saving_throw = "Fortitude partial (see below)"
 spell_resistance = "yes"
+summary = { text = "Falling foe takes 1d6 more and may be staggered. Standing up takes a standard action.", written = true }
 +++
 
 ::: statblock

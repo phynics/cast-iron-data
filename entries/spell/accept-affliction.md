@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Move a curse, disease or poison onto yourself. Also blindness, nausea and more.", written = true }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "A plant bears food for 1 creature per level. The food rots after 24 hours.", written = true }
 +++
 
 ::: statblock

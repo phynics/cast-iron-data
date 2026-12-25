@@ -27,6 +27,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Reroute targets' trail, up to twice as long. It can also be half as long.", written = true }
 +++
 
 ::: statblock

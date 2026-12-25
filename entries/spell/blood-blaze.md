@@ -40,6 +40,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Wounds in 5-ft. aura spray burning blood: 1d6. Needs 5+ piercing, slash or bleed damage.", written = true }
 +++
 
 ::: statblock

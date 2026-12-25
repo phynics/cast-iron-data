@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous and 1 hour or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Heal 3d8 + level and cure physical ailments. Excess healing gives temp hp.", written = true }
 +++
 
 ::: statblock

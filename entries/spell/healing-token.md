@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Holy symbols let their bearers ask you for healing. You can answer as an immediate action.", written = true }
 +++
 
 ::: statblock

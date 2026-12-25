@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none or Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "10-ft. barrier keeps out mindless or weaker undead. Others need a Will save and take 3d6.", written = true }
 +++
 
 ::: statblock

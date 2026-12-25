@@ -33,6 +33,7 @@ effects = [
 duration = "24 hours (D)"
 saving_throw = "none; see text"
 spell_resistance = "no"
+summary = { text = "A text becomes hard for others to read and parse. Also hides magic traps in the text.", written = true }
 +++
 
 ::: statblock

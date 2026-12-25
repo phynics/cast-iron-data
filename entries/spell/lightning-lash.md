@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Lightning whip: 1d6 electricity + 1d6 divine, trips. One touch attack a round, 15 ft.", written = true }
 +++
 
 ::: statblock

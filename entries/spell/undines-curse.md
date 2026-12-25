@@ -30,6 +30,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target stops breathing if asleep or unable to act. No effect on non-breathers.", written = true }
 +++
 
 ::: statblock

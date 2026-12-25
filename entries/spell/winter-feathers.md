@@ -36,6 +36,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Feathers ward off cold weather down to -50 F. Not against cold damage or ice.", written = true }
 +++
 
 ::: statblock

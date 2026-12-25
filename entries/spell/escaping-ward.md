@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "When a larger foe misses you, move up to 5 ft. +5 ft. for every 5 caster levels.", written = true }
 +++
 
 ::: statblock

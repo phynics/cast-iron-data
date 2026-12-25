@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Winged flier gets +10 ft. fly speed, better agility. Maneuverability can't pass good.", written = true }
 +++
 
 ::: statblock

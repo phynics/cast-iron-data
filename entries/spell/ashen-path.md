@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Breathe fouled air; see through smoke to 60 ft. +4 vs. smoke, dust and spore magic.", written = true }
 +++
 
 ::: statblock

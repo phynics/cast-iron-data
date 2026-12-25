@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Creature summoned by a spell attacks its summoner. Acts normally if summoner is absent.", written = true }
 +++
 
 ::: statblock

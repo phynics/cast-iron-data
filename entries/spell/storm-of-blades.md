@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Hurl 1 sword per 2 levels (max 5) at one creature. Each deals normal sword damage.", written = true }
 +++
 
 ::: statblock

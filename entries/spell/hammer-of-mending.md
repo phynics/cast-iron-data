@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Repair objects and constructs in 30 ft.: 1d6/level. Can restore destroyed magic items.", written = true }
 +++
 
 ::: statblock

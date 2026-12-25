@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "no"
+summary = { text = "A Tiny item ceases to exist until the spell ends. Larger items at higher caster level.", written = true }
 +++
 
 ::: statblock

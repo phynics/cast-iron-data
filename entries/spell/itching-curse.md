@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Creature of 5 HD or less itches: -1 on most rolls. Scratching (a move) avoids it.", written = true }
 +++
 
 ::: statblock

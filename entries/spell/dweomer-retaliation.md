@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Counterspelling gives temp hp and hurts the foe. Both amounts grow with spell level.", written = true }
 +++
 
 ::: statblock

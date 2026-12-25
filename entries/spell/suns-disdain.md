@@ -36,6 +36,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Curse a creature to be blinded and dazzled by sun. Sun spells treat it as vulnerable.", written = true }
 +++
 
 ::: statblock

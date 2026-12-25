@@ -33,6 +33,7 @@ effects = [
 duration = "permanent until discharged (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Rune sprouts roots that hinder movement nearby. Plant creatures are not affected.", written = true }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Dice set a roll penalty and how long it lasts. A new casting replaces the old one.", written = true }
 +++
 
 ::: statblock

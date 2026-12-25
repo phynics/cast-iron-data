@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Others nearby: +5 Perception, but take more harm. +2d6 on first damage each round.", written = true }
 +++
 
 ::: statblock

@@ -40,6 +40,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Grant allies a teamwork feat that you have. Up to four feats at high level.", written = true }
 +++
 
 ::: statblock

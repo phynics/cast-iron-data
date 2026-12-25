@@ -29,6 +29,7 @@ effects = [
 duration = "concentration (up to 8 hours)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Add Spellcraft ranks to Craft checks on one item. Concentrate for up to 8 hours.", written = true }
 +++
 
 ::: statblock

@@ -40,6 +40,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Swap a summon for one of the same level or lower. Eidolons can't be targeted.", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude partial, see text"
 spell_resistance = "yes"
+summary = { text = "Ray deals 1d4 nonlethal and exhausts the target. Heavy clothing gives -4 on the save.", written = true }
 +++
 
 ::: statblock

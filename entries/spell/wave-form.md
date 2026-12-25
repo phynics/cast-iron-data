@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Surge in a line as a wave: 4d6 damage, knock prone. You move up to twice your speed.", written = true }
 +++
 
 ::: statblock

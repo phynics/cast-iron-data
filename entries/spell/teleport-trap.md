@@ -31,6 +31,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Teleporting in or out lands at your spot inside. A Will save stops the teleport.", written = true }
 +++
 
 ::: statblock

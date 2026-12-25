@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Fire harms a creature far from your god's alignment. 1d6 per 2 levels (max 5d6).", written = true }
 +++
 
 ::: statblock

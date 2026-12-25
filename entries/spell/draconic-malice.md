@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Aura strips fear immunity against your fear powers. Your demoralize checks too.", written = true }
 +++
 
 ::: statblock

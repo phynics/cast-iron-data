@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Return later to your marked place and condition. Return costs negative levels.", written = true }
 +++
 
 ::: statblock

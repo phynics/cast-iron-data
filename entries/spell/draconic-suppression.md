@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Dragon loses its breath weapon and some age powers. Physical abilities are unchanged.", written = true }
 +++
 
 ::: statblock

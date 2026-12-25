@@ -26,6 +26,7 @@ range = "see text"
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "See and hear through spheres that ate your flesh. You perceive 20 ft. around each sphere.", written = true }
 +++
 
 ::: statblock

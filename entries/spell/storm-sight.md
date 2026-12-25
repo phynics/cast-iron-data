@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "In a storm, sense intelligent creatures in 400 ft. Focus adds distance and direction.", written = true }
 +++
 
 ::: statblock

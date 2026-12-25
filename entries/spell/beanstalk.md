@@ -32,6 +32,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Grow a climbable beanstalk 50 ft. tall per level. Holds Huge or smaller creatures.", written = true }
 +++
 
 ::: statblock

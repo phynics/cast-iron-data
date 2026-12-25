@@ -30,6 +30,7 @@ effects = [
 duration = "see text"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Rebuild a shipwreck into a ship that resurfaces. Large ships take hours to rebuild.", written = true }
 +++
 
 ::: statblock

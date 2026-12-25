@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "20-ft. bubble blocks rain and fog and calms water. The bubble moves with you.", written = true }
 +++
 
 ::: statblock

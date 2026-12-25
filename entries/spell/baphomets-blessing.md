@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Target gets a bull's head, a gore attack and Int 2. Undead are immune.", written = true }
 +++
 
 ::: statblock

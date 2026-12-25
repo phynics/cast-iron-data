@@ -27,6 +27,7 @@ effects = [
 duration = "permanent or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Give a creature one of your hexes to use once. It uses your level for its effects.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Take the form of a Medium esoteric or outer dragon. Its breath weapon works only once.", written = true }
 +++
 
 ::: statblock

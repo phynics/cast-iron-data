@@ -27,6 +27,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Large+ animal wild shape: +4 Con, +2 nat. armor. Adds a power; more at CL 13th, 17th.", written = true }
 +++
 
 ::: statblock

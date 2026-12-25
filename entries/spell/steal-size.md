@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Shrink a larger humanoid one size; grow one size. Ends for both if dispelled.", written = true }
 +++
 
 ::: statblock

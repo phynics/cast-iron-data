@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Turn a robot into a construct that obeys you. It is staggered when the spell ends.", written = true }
 +++
 
 ::: statblock

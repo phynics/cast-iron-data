@@ -32,6 +32,7 @@ effects = [
 duration = "concentration (maximum 1 round/level)"
 saving_throw = "see text"
 spell_resistance = "yes"
+summary = { text = "Chaos rift drags creatures in: 1d6 damage per level. Also redirects nearby teleportation.", written = true }
 +++
 
 ::: statblock

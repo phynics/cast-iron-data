@@ -31,6 +31,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Acid mark aids your attacks and saps Charisma. The victim may end up a lizard.", written = true }
 +++
 
 ::: statblock

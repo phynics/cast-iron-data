@@ -34,6 +34,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Raise skeletons that can only crew a ship. Up to 2 HD of them per caster level.", written = true }
 +++
 
 ::: statblock

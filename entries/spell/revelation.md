@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Up to +10 insight on one puzzle, device or trap. It may give a clue instead.", written = true }
 +++
 
 ::: statblock

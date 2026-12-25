@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Raise a 20-ft.-radius, 10-ft.-high water cylinder. Unconscious creatures inside drown.", written = true }
 +++
 
 ::: statblock

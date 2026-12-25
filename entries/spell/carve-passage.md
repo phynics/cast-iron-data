@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Excavate a 5-ft. cube of earth or loose rock/level. No effect on solid rock or ice.", written = true }
 +++
 
 ::: statblock

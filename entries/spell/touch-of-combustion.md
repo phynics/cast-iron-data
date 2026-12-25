@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex negates, see text"
 spell_resistance = "yes"
+summary = { text = "Touch deals 1d6 fire and can set the target ablaze. A burning target can harm neighbors.", written = true }
 +++
 
 ::: statblock

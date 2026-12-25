@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none (harmless)"
 spell_resistance = "no"
+summary = { text = "Cast your spells without showing a divine focus.", written = true }
 +++
 
 ::: statblock

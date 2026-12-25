@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Call a Spawn of Rovagug that you can't control. Needs a humanoid sacrifice.", written = true }
 +++
 
 ::: statblock

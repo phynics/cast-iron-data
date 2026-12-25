@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Reflex half or Reflex negates, see text"
 spell_resistance = "yes"
+summary = { text = "Gear wall: 1d6 per 2 levels (max 10d6) to cross. A Reflex save halves the damage.", written = true }
 +++
 
 ::: statblock

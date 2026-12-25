@@ -32,6 +32,7 @@ effects = [
 duration = "permanent or 1 minute/level (see text)"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Store an image in a gem and show it later. The gem must be worth 500 gp.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Move a spell on the touched creature onto yourself. You get its remaining duration.", written = true }
 +++
 
 ::: statblock

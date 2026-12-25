@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none (harmless, see text)"
 spell_resistance = "no (harmless, see text)"
+summary = { text = "Gain the cold subtype; if you have it, a cold aura. The aura deals 1d8 cold damage.", written = true }
 +++
 
 ::: statblock

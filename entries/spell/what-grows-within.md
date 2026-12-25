@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "+3 on Will saves; your mind spells can infest foes. Each infection cuts 1 round off it.", written = true }
 +++
 
 ::: statblock

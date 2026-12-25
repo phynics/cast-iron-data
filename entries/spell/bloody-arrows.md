@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none (harmless)"
 spell_resistance = "no (harmless)"
+summary = { text = "Sharp ranged hits bleed 1, stacking to 1/2 level. Maximum total bleed is 5.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous and 1 round per level; see text"
 saving_throw = "Reflex partial, see text"
 spell_resistance = "no"
+summary = { text = "Wave deals 1d6/2 levels (max 10d6), bull rushes. Area stays flooded 1 round/level.", written = true }
 +++
 
 ::: statblock

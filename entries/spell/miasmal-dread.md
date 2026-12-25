@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Intimidate to demoralize foes in a 30-ft. cone.", written = true }
 +++
 
 ::: statblock

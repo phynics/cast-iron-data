@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Targets see dimmer light and may be staggered. Good creatures save at -4.", written = true }
 +++
 
 ::: statblock

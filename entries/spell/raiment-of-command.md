@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will"
 spell_resistance = "no"
+summary = { text = "Seem an authority: +5 Diplomacy and Intimidate. Others get -2 on checks against you.", written = true }
 +++
 
 ::: statblock

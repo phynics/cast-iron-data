@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex partial; see text"
 spell_resistance = "yes"
+summary = { text = "80-ft. burst blinds and burns; deadlier to undead. Reflex save: half, and not blinded.", written = true }
 +++
 
 ::: statblock

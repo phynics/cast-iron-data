@@ -35,6 +35,7 @@ effects = [
 duration = "24 hours or until discharged"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "+1 spear vs one foe type; discharge: 18-20/x3. Discharging it destroys the spear.", written = true }
 +++
 
 ::: statblock

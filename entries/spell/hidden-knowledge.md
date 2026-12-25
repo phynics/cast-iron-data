@@ -37,6 +37,7 @@ effects = [
 duration = "up to 1 day/level (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Hide a secret from your mind in a tattoo. Lasts up to 1 day per level.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Next melee attack gets +5 to hit and can push. Use it by the end of your next turn.", written = true }
 +++
 
 ::: statblock

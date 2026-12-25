@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Spiked block falls: up to 1d6/level (max 15d6). Only edge creatures can dodge it.", written = true }
 +++
 
 ::: statblock

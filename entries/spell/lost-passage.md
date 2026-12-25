@@ -34,6 +34,7 @@ effects = [
 duration = "2 hours/level (D)"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Confused directions get intruders lost and slowed. They also take -4 to Dexterity.", written = true }
 +++
 
 ::: statblock

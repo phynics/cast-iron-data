@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Cuts a creature off from its familiar or companion. Shared link abilities stop working.", written = true }
 +++
 
 ::: statblock

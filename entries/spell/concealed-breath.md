@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level; see text"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Touched creatures don't need to breathe. Those touched split the duration.", written = true }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target's verbal spells may fail and cast slowly. Talking in combat costs a move.", written = true }
 +++
 
 ::: statblock

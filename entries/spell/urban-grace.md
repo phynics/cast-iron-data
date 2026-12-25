@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+10 ft. speed and easier movement through a city. Crowds cost no extra movement.", written = true }
 +++
 
 ::: statblock

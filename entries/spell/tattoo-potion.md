@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turn a potion into a chest tattoo to use later. Drink it within 1 minute of casting.", written = true }
 +++
 
 ::: statblock

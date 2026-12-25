@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Remove radiation; restore 1d4 Con and Str drain. Needs a caster level check.", written = true }
 +++
 
 ::: statblock

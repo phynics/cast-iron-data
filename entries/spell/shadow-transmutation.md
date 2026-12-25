@@ -37,6 +37,7 @@ effects = [
 duration = "see text"
 saving_throw = "Will disbelief (if interacted with), varies, see text"
 spell_resistance = "yes, see text"
+summary = { text = "Partly real shadow mimics body-altering spells. Disbelievers take only 20% damage.", written = true }
 +++
 
 ::: statblock

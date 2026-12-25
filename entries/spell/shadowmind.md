@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Targets see everything one light level darker. Darkvision does not help them.", written = true }
 +++
 
 ::: statblock

@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Globe grants improved cover that damage wears down. Extra damage passes on to you.", written = true }
 +++
 
 ::: statblock

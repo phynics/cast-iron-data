@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your tail gains 5 ft. reach, +1 to hit, +2 damage.", written = true }
 +++
 
 ::: statblock

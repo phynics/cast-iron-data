@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Shut down a tech object or knock out a robot. A creature can save again later.", written = true }
 +++
 
 ::: statblock

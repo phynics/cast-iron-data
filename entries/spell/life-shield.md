@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Undead hitting you in melee take half the damage. Ends after 5/level damage (max 50).", written = true }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Track underwater trails up to a week old. The area moves with you.", written = true }
 +++
 
 ::: statblock

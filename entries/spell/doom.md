@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Dread leaves one living creature shaken.", written = true }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Roll a d6 pool to shape damaging elemental rays. Secondary targets take half.", written = true }
 +++
 
 ::: statblock

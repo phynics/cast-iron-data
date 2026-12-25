@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D; see below)"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Turn red; gain fast healing 3 and a Will reroll. The reroll ends the spell.", written = true }
 +++
 
 ::: statblock

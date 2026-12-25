@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target can hit only those of opposite alignment. Effects without attack rolls work.", written = true }
 +++
 
 ::: statblock

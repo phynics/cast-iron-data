@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Next mind effect on you deals 1d6/level back. Max 10d6; it also staggers.", written = true }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Electric trident: touch for 1d8 + CL/2 (max +10). No Str to damage; it can set fires.", written = true }
 +++
 
 ::: statblock

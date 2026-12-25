@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Fatigue a creature; gain +2 Str and Dex near it. Successful save: 1d4 rounds, no bonus.", written = true }
 +++
 
 ::: statblock

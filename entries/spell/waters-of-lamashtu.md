@@ -44,6 +44,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "no"
+summary = { text = "Make foul unholy water that can sap Int and Dex. Drinking it makes resisting harder.", written = true }
 +++
 
 ::: statblock

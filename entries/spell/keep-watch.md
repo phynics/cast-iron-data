@@ -33,6 +33,7 @@ effects = [
 duration = "8 hours or less; see text"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Subjects stand watch all night without fatigue. Fighting ends the effect.", written = true }
 +++
 
 ::: statblock

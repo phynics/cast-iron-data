@@ -28,6 +28,7 @@ effects = [
 duration = "24 hours (D)"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Resize magic armor or weapons up to two sizes. A permanency spell can fix the size.", written = true }
 +++
 
 ::: statblock

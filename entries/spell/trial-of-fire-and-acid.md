@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude half (see text)"
 spell_resistance = "no"
+summary = { text = "1d6 acid and 1d6 fire each round; Fort halves. Water ends it; rolling doesn't.", written = true }
 +++
 
 ::: statblock

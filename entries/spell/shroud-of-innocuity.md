@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none (harmless); see text"
 spell_resistance = "no"
+summary = { text = "Allies look ordinary and get +2 on Diplomacy. Foes can try to disbelieve it.", written = true }
 +++
 
 ::: statblock

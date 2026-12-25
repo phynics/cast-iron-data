@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex partial"
 spell_resistance = "yes"
+summary = { text = "Blinds or dazzles; evil takes 1d4/level (max 5d4). A save means dazzled, not blinded.", written = true }
 +++
 
 ::: statblock

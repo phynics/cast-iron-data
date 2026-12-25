@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain sneak attack +1d6 per 3 levels (max 5d6). Works within 30 ft. of you.", written = true }
 +++
 
 ::: statblock

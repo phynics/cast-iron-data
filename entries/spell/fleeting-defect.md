@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Fortitude negates (harmless, object), see text"
 spell_resistance = "no"
+summary = { text = "Break an object for a while, or weaken a construct. A construct takes -2 on d20 rolls.", written = true }
 +++
 
 ::: statblock

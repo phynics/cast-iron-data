@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude half"
 spell_resistance = "yes"
+summary = { text = "Sap a foe's Strength and pass it to an ally. 1d6 + 1 per 2 levels (max 1d6+5).", written = true }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "+4 against soul trapping and being made undead. Also grants a save when none exists.", written = true }
 +++
 
 ::: statblock

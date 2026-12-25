@@ -31,6 +31,7 @@ effects = [
 duration = "concentration + 1 round"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Windstorm clears a 100-ft. path, then walls it. Blows Small or smaller things aside.", written = true }
 +++
 
 ::: statblock

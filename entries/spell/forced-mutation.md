@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "-4 Con and Cha plus a deformity on a living target. You choose the deformity.", written = true }
 +++
 
 ::: statblock

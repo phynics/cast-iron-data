@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Companion's bite deals +1d4 acid that lingers. Burns up to 6 rounds at high level.", written = true }
 +++
 
 ::: statblock

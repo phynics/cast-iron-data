@@ -27,6 +27,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Zone where magic fire also burns its own user. +4 saves vs. fire, but not vs. one's own magic.", written = true }
 +++
 
 ::: statblock

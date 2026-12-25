@@ -32,6 +32,7 @@ effects = [
 duration = "concentration"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Question a nalfeshnee at the risk of ability drain. You are helpless while you focus.", written = true }
 +++
 
 ::: statblock

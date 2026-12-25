@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Weapon deals bleed equal to 1/2 level (max 5). Piercing or slashing weapons only.", written = true }
 +++
 
 ::: statblock

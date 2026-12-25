@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Learn if a sample came from the touched creature. Sample may be 1 week old per level.", written = true }
 +++
 
 ::: statblock

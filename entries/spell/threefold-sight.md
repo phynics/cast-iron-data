@@ -34,6 +34,7 @@ effects = [
 duration = "3 minutes"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Roll three d20s and usually keep the middle one. Reroll abilities end the spell.", written = true }
 +++
 
 ::: statblock

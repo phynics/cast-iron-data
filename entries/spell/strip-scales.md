@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude"
 spell_resistance = "yes"
+summary = { text = "Cut racial natural armor by 1 per 3 levels. Fortitude save applies.", written = true }
 +++
 
 ::: statblock

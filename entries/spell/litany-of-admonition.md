@@ -29,6 +29,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Staggers a foe for 1 round; no other litany on it.", written = true }
 +++
 
 ::: statblock

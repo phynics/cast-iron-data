@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Targets move at half speed; new save each round. Targets can still take 5-ft. steps.", written = true }
 +++
 
 ::: statblock

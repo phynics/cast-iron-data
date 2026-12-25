@@ -30,6 +30,7 @@ effects = [
 duration = "concentration"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Allies ignore minor conditions, lessen bad ones. Lasts while you concentrate.", written = true }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "no"
+summary = { text = "Item becomes masterwork and gains further bonuses. One item per 5 caster levels.", written = true }
 +++
 
 ::: statblock

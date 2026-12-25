@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none (harmless)"
 spell_resistance = "no"
+summary = { text = "Allies get fast healing; immune to crits and bleed. Ending it early restores 5d6 hp.", written = true }
 +++
 
 ::: statblock

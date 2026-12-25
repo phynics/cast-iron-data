@@ -29,6 +29,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "A permanent rune doubles a weapon's hit points. A second rune adds nothing.", written = true }
 +++
 
 ::: statblock

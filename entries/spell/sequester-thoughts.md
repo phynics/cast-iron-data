@@ -32,6 +32,7 @@ effects = [
 duration = "permanent until discharged (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Move an event or topic from a memory into a gem. Breaking the gem can return it.", written = true }
 +++
 
 ::: statblock

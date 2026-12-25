@@ -34,6 +34,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "A whisper makes a humanoid shaken for 1 round. 4 HD or less.", written = true }
 +++
 
 ::: statblock

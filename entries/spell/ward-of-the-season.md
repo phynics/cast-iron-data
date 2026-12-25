@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Grants one of four season boons to a creature. Switching costs 1 hour of duration.", written = true }
 +++
 
 ::: statblock

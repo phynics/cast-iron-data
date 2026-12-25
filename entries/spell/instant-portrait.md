@@ -41,6 +41,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Touch a surface to paint a likeness of a creature. One color, up to 1 square foot.", written = true }
 +++
 
 ::: statblock

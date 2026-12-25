@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Travel the Dead Roads with others at 50 mph. Some other planes take 10 hours.", written = true }
 +++
 
 ::: statblock

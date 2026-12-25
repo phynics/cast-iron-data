@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+2 on your saves; allies can roll one save twice. Each ally can benefit once a day.", written = true }
 +++
 
 ::: statblock

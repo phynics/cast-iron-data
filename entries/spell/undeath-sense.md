@@ -39,6 +39,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creature senses undead auras within 60 ft. Concentrating reads them a round faster.", written = true }
 +++
 
 ::: statblock

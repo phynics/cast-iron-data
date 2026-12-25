@@ -40,6 +40,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Touch to deliver a drink or potion into an ally. Not poisons or harmful liquids.", written = true }
 +++
 
 ::: statblock

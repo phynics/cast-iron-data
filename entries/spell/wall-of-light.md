@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Fortitude partial, see text"
 spell_resistance = "yes"
+summary = { text = "Light wall blocks sight and blinds those beside it. Also harms Shadow Plane creatures.", written = true }
 +++
 
 ::: statblock

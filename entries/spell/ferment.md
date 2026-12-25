@@ -38,6 +38,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Spike a drink: -2 to attacks, saves and checks. Magic liquids need a CL check.", written = true }
 +++
 
 ::: statblock

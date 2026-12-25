@@ -35,6 +35,7 @@ effects = [
 duration = "concentration/1 minute per hd of the subject; see text"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Eat a slain foe's heart for temp hp and Str bonus. Needs a coup de grace on a foe.", written = true }
 +++
 
 ::: statblock

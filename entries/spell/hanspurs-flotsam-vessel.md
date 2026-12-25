@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Make a raft that travels as if going downstream. Rapids and shallows don't harm it.", written = true }
 +++
 
 ::: statblock

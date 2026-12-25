@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turn a willing half-orc into a full-blooded orc. Permanently swaps the racial traits.", written = true }
 +++
 
 ::: statblock

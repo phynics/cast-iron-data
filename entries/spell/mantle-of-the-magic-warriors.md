@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Good creatures each gain one beast shape I ability. One good creature per 3 levels.", written = true }
 +++
 
 ::: statblock

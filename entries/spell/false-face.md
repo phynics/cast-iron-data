@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Alter your looks so no one recognizes you. The new face stays within your race.", written = true }
 +++
 
 ::: statblock

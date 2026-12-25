@@ -39,6 +39,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless) or Will disbelieves (if interacted with)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Still creature looks like an object; +20 Stealth. Ends if the creature moves.", written = true }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "3 rounds/level or until discharged; see text"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Exhale a 30-ft. cone of smoke that nauseates. Unused smoke affects you instead.", written = true }
 +++
 
 ::: statblock

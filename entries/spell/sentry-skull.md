@@ -34,6 +34,7 @@ effects = [
 duration = "permanent (d); see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Severed head stands watch as your eyes and ears. You can set one alarm trigger.", written = true }
 +++
 
 ::: statblock

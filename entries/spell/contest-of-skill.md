@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "The target's critical threats all fail to confirm. Automatic confirms still apply.", written = true }
 +++
 
 ::: statblock

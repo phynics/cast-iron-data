@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Wings grow thorns that strike and can sicken. The thorns work as armor spikes.", written = true }
 +++
 
 ::: statblock

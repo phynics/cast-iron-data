@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Teleport 1 willing ally per 5 levels to your side. Each ally may accept or refuse.", written = true }
 +++
 
 ::: statblock

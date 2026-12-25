@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates, then Reflex partial, see text"
 spell_resistance = "yes"
+summary = { text = "Target's shadow deals it 1d4 Str damage a round. A Reflex save cuts it to 1 damage.", written = true }
 +++
 
 ::: statblock

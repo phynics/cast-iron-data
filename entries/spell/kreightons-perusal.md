@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Learn a book's contents as if skimmed for an hour. Gain any 1-hour reading bonus too.", written = true }
 +++
 
 ::: statblock

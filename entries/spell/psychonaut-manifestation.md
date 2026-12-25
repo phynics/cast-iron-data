@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "+4 to a random ability score, -2 to its paired one. You can try to reroll it each round.", written = true }
 +++
 
 ::: statblock

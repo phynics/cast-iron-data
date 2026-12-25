@@ -31,6 +31,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Gain a bite, deathwatch and +4 to instill fear. The bite deals 1d4, or 1d3 if Small.", written = true }
 +++
 
 ::: statblock

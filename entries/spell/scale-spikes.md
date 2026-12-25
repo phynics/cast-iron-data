@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Reptiles' and dragons' scales grow +1 armor spikes. Targets need natural armor already.", written = true }
 +++
 
 ::: statblock

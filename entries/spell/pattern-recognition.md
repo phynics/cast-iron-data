@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+1/2 level insight on Perception and tracking. Maximum bonus is +10.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Blinds or dazzles all but the light-sensitive. Lasts 1 round per level.", written = true }
 +++
 
 ::: statblock

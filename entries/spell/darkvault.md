@@ -38,6 +38,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Nonmagical light can't brighten a 30-ft. radius. Magic light needs a caster check.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Humanoids must trade fairly and stop unfair deals. Abadar's symbol marks those affected.", written = true }
 +++
 
 ::: statblock

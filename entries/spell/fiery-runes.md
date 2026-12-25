@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level or until discharged (see text)"
 saving_throw = "none"
 spell_resistance = "yes (see text)"
+summary = { text = "Weapon rune can be set off on a hit to deal fire. 1d4+1, rising to 5d4+5 fire damage.", written = true }
 +++
 
 ::: statblock

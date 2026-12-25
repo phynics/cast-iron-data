@@ -44,6 +44,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Target sees light one step dimmer; no darkvision. +4 on saves vs. blinding light.", written = true }
 +++
 
 ::: statblock

@@ -41,6 +41,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Lend a mythic path ability to another creature. You can't use it while it is lent.", written = true }
 +++
 
 ::: statblock

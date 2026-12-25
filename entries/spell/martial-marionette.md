@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target gets -2 to hit you and can't flank you. If adjacent, you can use it as cover.", written = true }
 +++
 
 ::: statblock

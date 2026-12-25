@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes or until discharged"
 saving_throw = "none"
 spell_resistance = "yes (harmless, object)"
+summary = { text = "Up to 3 coins become bullet-like thrown weapons. The metal sets the damage die.", written = true }
 +++
 
 ::: statblock

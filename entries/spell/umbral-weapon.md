@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Once a round, a miss may still deal cold damage. 1d8 + 1 per 2 levels (max +10).", written = true }
 +++
 
 ::: statblock

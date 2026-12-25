@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Foe may miss and swing at its own side instead. 25% miss chance; a curse effect.", written = true }
 +++
 
 ::: statblock

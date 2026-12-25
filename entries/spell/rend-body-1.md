@@ -26,6 +26,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Deals 1d6/level (max 10d6) and may rip off a limb. The lost limb also causes bleeding.", written = true }
 +++
 
 ::: statblock

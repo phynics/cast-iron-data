@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target dotes on you and rages if you are harmed. The rage gives +2 Str and Con.", written = true }
 +++
 
 ::: statblock

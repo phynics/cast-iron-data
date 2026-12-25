@@ -42,6 +42,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none (object)"
 spell_resistance = "no (object)"
+summary = { text = "Turn an egg into one dose of small centipede poison. No risk of poisoning yourself.", written = true }
 +++
 
 ::: statblock

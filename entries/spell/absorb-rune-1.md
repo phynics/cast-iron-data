@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous plus 1 minute/level (see text)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Lift a magic rune of up to 3rd level onto a glove. Holds it up to 1 minute per level.", written = true }
 +++
 
 ::: statblock

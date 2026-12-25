@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Touch deals 2d6 negative energy and staggers. A crit staggers for 1 minute.", written = true }
 +++
 
 ::: statblock

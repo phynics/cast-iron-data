@@ -34,6 +34,7 @@ effects = [
 duration = "permanent; see text"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Turn a helpful animal or beast into a figurine. Set it down and speak to restore it.", written = true }
 +++
 
 ::: statblock

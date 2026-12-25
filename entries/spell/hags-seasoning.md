@@ -32,6 +32,7 @@ effects = [
 duration = "permanent (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Biters of the target gain temp hp of 1/2 your level. Each biter gains them once a day.", written = true }
 +++
 
 ::: statblock

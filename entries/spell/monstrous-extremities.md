@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Turn an arm or leg into a tentacle, hoof or wing. The limb adds a secondary attack.", written = true }
 +++
 
 ::: statblock

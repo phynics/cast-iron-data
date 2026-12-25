@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude half (see text)"
 spell_resistance = "no"
+summary = { text = "Raise 1d4+1 ghouls and a ghast that obey you. Slain ones burst in negative energy.", written = true }
 +++
 
 ::: statblock

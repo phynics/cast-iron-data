@@ -39,6 +39,7 @@ effects = [
 duration = "1 hour (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon a totem creature of your Shoanti clan. Only for those raised by Shoanti.", written = true }
 +++
 
 ::: statblock

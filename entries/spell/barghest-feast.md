@@ -28,6 +28,7 @@ effects = [
 duration = "10 minutes/level; see text"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Eating a nonevil humanoid gives up to +5 to rolls. Attacks, saves and skill checks.", written = true }
 +++
 
 ::: statblock

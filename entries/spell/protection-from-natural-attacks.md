@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "DR 5/- against one chosen type of natural attack. Bite, claw, slam, sting and so on.", written = true }
 +++
 
 ::: statblock

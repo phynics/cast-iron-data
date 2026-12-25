@@ -28,6 +28,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "yes (object)"
+summary = { text = "Raise an item's hardness by 1 per 2 caster levels. Metal or mineral: 1 cu. ft./level.", written = true }
 +++
 
 ::: statblock

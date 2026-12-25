@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude half"
 spell_resistance = "yes"
+summary = { text = "Deals 1d6/level (max 20d6) to living creatures. A Fortitude save halves it.", written = true }
 +++
 
 ::: statblock

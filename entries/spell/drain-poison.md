@@ -36,6 +36,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Draw a dose of poison from a fang onto your weapon. A natural 1 can still poison you.", written = true }
 +++
 
 ::: statblock

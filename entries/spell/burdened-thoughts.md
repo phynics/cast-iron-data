@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target counts as heavily encumbered and can't fly. Much larger targets are staggered.", written = true }
 +++
 
 ::: statblock

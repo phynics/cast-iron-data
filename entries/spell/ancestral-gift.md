@@ -31,6 +31,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Conjure a +1 weapon with one +1 special ability. It vanishes if it leaves your grasp.", written = true }
 +++
 
 ::: statblock

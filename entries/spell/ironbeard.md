@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Beard grants +1 armor AC and acts as armor spikes. Verbal spells have 20% failure.", written = true }
 +++
 
 ::: statblock

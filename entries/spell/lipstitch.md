@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Sew lips shut: 1d6 damage, no speech or spells. DC 20 Strength bursts the thread.", written = true }
 +++
 
 ::: statblock

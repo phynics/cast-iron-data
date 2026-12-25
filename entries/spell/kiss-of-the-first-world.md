@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "+20 ft. speed and fast healing 2; staggers undead. Constructs are immune.", written = true }
 +++
 
 ::: statblock

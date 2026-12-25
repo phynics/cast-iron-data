@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Change a river's current speed or divert its course. Diverting it can cause a flood.", written = true }
 +++
 
 ::: statblock

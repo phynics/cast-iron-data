@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "yes; see text"
+summary = { text = "Bone wall grapples anyone adjacent for 1d6 damage. Hands use your caster level as CMB.", written = true }
 +++
 
 ::: statblock

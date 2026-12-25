@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Curse: a creature (7 HD max) must steal valuables. Targets items worth 100 gp or more.", written = true }
 +++
 
 ::: statblock

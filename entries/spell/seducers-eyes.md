@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Up to +5 on Charisma skills with potential admirers. +1, plus 1 per 4 caster levels.", written = true }
 +++
 
 ::: statblock

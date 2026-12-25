@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Hideous face grants a bite and +4 on Intimidate. The bite deals 1d6 if Medium.", written = true }
 +++
 
 ::: statblock

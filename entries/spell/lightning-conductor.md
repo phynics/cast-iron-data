@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Store electricity damage, then unleash it on foes. Deals 1d6 per 6 points stored.", written = true }
 +++
 
 ::: statblock

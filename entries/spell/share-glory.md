@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Targets count as mythic for effects used on them. Grants no tiers or mythic power.", written = true }
 +++
 
 ::: statblock

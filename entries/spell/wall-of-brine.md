@@ -35,6 +35,7 @@ effects = [
 duration = "concentration + 1 round/level"
 saving_throw = "none, see text"
 spell_resistance = "yes"
+summary = { text = "Seawater wall with a current that ejects creatures. It also deflects ranged attacks.", written = true }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Negative-energy creature turns healing to temp hp. Temp hp equal half of the healing.", written = true }
 +++
 
 ::: statblock

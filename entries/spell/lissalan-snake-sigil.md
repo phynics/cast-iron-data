@@ -34,6 +34,7 @@ effects = [
 duration = "permanent until discharged; 1 day/level; see text"
 saving_throw = "Reflex negates"
 spell_resistance = "no"
+summary = { text = "Trapped book curses its reader; effect by school. Remove curse ends the effect.", written = true }
 +++
 
 ::: statblock

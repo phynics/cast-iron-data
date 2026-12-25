@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+4 insight on the Knowledge skill for the terrain. It changes as the terrain does.", written = true }
 +++
 
 ::: statblock

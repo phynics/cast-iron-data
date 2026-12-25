@@ -39,6 +39,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Wear a dead creature's face for +10 on Disguise. Permanent and leaves no magic aura.", written = true }
 +++
 
 ::: statblock

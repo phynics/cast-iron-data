@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level or until discharged (see text)"
 saving_throw = "none (see text)"
 spell_resistance = "yes"
+summary = { text = "Foe takes -1 Reflex, Acrobatics; trip it once. Tripping uses up the spell.", written = true }
 +++
 
 ::: statblock

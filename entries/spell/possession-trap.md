@@ -29,6 +29,7 @@ effects = [
 duration = "24 hours or until activated (see text); 1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Ward can trap a would-be possessor in a gem. You must carry the focus gem.", written = true }
 +++
 
 ::: statblock

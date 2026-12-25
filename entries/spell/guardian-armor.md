@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Teleport your worn armor onto a same-size ally. Their old armor drops beside them.", written = true }
 +++
 
 ::: statblock

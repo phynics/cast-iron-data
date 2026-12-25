@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "no"
+summary = { text = "Drain a tech item's charges or stagger a robot. A robot can save again each round.", written = true }
 +++
 
 ::: statblock

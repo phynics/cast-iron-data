@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Raise a low wall of earth or stone that gives cover. Can form a steep berm instead.", written = true }
 +++
 
 ::: statblock

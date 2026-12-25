@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Reflex halves (see text)"
 spell_resistance = "no"
+summary = { text = "Summon a stampeding herd that deals 4d6+9 damage. The herd has a 20-ft. radius.", written = true }
 +++
 
 ::: statblock

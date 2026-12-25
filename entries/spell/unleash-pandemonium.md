@@ -32,6 +32,7 @@ effects = [
 duration = "concentration (maximum 1 round/level) +1 round (D)"
 saving_throw = "Will partial, see text"
 spell_resistance = "no"
+summary = { text = "Windstorm deafens those inside; some are shaken. A Will save avoids being shaken.", written = true }
 +++
 
 ::: statblock

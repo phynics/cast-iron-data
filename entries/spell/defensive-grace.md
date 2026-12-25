@@ -26,6 +26,7 @@ effects = [
 duration = "1 round/level (d; see below)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Free die to AC each round; immune to sneak attack. End the spell to negate a critical hit.", written = true }
 +++
 
 ::: statblock

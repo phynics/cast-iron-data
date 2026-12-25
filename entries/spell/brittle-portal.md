@@ -40,6 +40,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Cut a nonmagical surface's hardness by 2 per level. Affects a 5-ft.-radius spread.", written = true }
 +++
 
 ::: statblock

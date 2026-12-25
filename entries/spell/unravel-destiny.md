@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target takes -2 on rolls per hero point it has. Spending one costs it 2d6 damage.", written = true }
 +++
 
 ::: statblock

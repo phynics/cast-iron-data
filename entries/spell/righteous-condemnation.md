@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Non-LG casters targeting you risk check penalties. -4 or -8 on Int, Wis, Cha checks.", written = true }
 +++
 
 ::: statblock

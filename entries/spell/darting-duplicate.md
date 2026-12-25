@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Illusory double draws foes' attacks of opportunity. Attacks cannot harm the image.", written = true }
 +++
 
 ::: statblock

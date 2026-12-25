@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Melee attackers take 3d6+level energy (max +20). You take half from that energy.", written = true }
 +++
 
 ::: statblock

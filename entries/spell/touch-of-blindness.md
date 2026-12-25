@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level (see text)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Touch blinds for 1 round; one touch per level. Unused touches fade in time.", written = true }
 +++
 
 ::: statblock

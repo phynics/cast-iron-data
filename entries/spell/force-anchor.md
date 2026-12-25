@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "1d4 force/2 levels (max 5d4); anchor hinders. Ranged touch attack to hit.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Guards a tribal banner and makes it harder to break. Adds +2 hardness and +10 hit points.", written = true }
 +++
 
 ::: statblock

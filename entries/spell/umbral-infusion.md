@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Boosts mindless undead, but it may ignore commands. Uncontrolled, it attacks the living.", written = true }
 +++
 
 ::: statblock

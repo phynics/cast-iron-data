@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Fog wall grants concealment; dense fog entangles. Dense walls are half as long.", written = true }
 +++
 
 ::: statblock

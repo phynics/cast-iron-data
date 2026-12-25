@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes; see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Ask a question and learn what local birds know. Birds answer over 10 minutes.", written = true }
 +++
 
 ::: statblock

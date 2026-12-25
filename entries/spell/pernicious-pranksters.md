@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Fey pranksters trip, disarm or steal from your foes. Each round, one maneuver on one foe.", written = true }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (see below)"
 spell_resistance = "yes"
+summary = { text = "Target's DR and natural armor wear away each round. A later successful save stops it.", written = true }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Magic used in the area triggers primal magic events. A concentration check can avoid it.", written = true }
 +++
 
 ::: statblock

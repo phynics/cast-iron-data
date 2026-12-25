@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "10-ft. field keeps out and suppresses technology. Robots must save to act.", written = true }
 +++
 
 ::: statblock

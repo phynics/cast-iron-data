@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no; see text"
+summary = { text = "10-ft. ward against one opposed alignment. Good, evil, law, or chaos versions.", written = true }
 +++
 
 ::: statblock

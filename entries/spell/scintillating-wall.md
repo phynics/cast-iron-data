@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Wall of color fascinates those who pass through. Creating it on creatures may blind.", written = true }
 +++
 
 ::: statblock

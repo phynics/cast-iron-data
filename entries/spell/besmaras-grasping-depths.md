@@ -32,6 +32,7 @@ effects = [
 duration = "see text"
 saving_throw = "Will partial; see text"
 spell_resistance = "yes"
+summary = { text = "Haunt in deep water drags creatures down to drown. A DC 15 Swim check slows the drag.", written = true }
 +++
 
 ::: statblock

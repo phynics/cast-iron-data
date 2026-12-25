@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/2 levels (D)"
 saving_throw = "Reflex negates (object, see text)"
 spell_resistance = "yes (object)"
+summary = { text = "Pulls loose metal and creatures with metal to you. Loose items over 500 lbs. stay put.", written = true }
 +++
 
 ::: statblock

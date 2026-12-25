@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Foul slime sickens the target and all within 20 ft. Biters may also be nauseated.", written = true }
 +++
 
 ::: statblock

@@ -41,6 +41,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Read four times faster; +8 on hard reading checks. Bonus also aids library research.", written = true }
 +++
 
 ::: statblock

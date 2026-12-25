@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "5d6 bludgeoning, then dust hinders sight and travel. Stone giants see through the dust.", written = true }
 +++
 
 ::: statblock

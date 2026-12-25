@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a masterwork melee weapon of pure force. Can strike incorporeal creatures.", written = true }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Weapons in area bypass one evil outsider type's DR. Such as demon, devil, or daemon.", written = true }
 +++
 
 ::: statblock

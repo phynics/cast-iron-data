@@ -40,6 +40,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "A stuck-on mask shields the target from divination. DCs to learn about them rise by 4.", written = true }
 +++
 
 ::: statblock

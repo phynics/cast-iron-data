@@ -39,6 +39,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grants +2 to +6 insight on a skill you know. A one-time double roll ends it.", written = true }
 +++
 
 ::: statblock

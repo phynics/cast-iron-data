@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Search a set of texts at once and know its lore. Also Knowledge checks as if trained.", written = true }
 +++
 
 ::: statblock

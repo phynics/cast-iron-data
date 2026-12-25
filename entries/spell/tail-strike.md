@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (see text)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Grow a dragon tail that makes a slam attack. A roar can end it to demoralize.", written = true }
 +++
 
 ::: statblock

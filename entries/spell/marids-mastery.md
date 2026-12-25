@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "+1 attack and damage when both touch water. -4 if either touches the ground.", written = true }
 +++
 
 ::: statblock

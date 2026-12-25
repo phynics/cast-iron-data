@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Strengthens your next raise dead or breath of life. Casting either one discharges it.", written = true }
 +++
 
 ::: statblock

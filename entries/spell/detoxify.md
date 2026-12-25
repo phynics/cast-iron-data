@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Neutralizes any poison the target tries to inflict. Grants no resistance to poison.", written = true }
 +++
 
 ::: statblock

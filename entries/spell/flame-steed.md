@@ -38,6 +38,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none, see text"
 spell_resistance = "no"
+summary = { text = "Conjure a fiery mount that smokes when attacked. Its smoke can sicken creatures.", written = true }
 +++
 
 ::: statblock

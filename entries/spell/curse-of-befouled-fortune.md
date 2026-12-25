@@ -37,6 +37,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "First success each turn takes the worse of 2 rolls. Luck bonuses don't work either.", written = true }
 +++
 
 ::: statblock

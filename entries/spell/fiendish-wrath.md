@@ -40,6 +40,7 @@ effects = [
 duration = "concentration + 1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Allies get +2 Str and Con, +1 Will, and can rend. Rend needs two claw or unarmed hits.", written = true }
 +++
 
 ::: statblock

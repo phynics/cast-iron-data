@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none (harmless)"
 spell_resistance = "no"
+summary = { text = "+1 natural armor, +2 damage with natural weapons. Also armor spikes. One creature per level.", written = true }
 +++
 
 ::: statblock

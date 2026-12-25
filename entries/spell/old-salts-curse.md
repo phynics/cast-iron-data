@@ -30,6 +30,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target is permanently sickened; staggered at sea. Dispel magic can't end it.", written = true }
 +++
 
 ::: statblock

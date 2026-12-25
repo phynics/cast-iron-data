@@ -32,6 +32,7 @@ effects = [
 duration = "8 hours (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon petitioners who aid your downtime work. They do not fight.", written = true }
 +++
 
 ::: statblock

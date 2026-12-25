@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Moving cuts the target: 1d6, more per 10 extra ft. Strong wind cuts a still target too.", written = true }
 +++
 
 ::: statblock

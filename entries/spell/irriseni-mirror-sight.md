@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Look into a mirror to see what another reflects. Sight only, on your own plane.", written = true }
 +++
 
 ::: statblock

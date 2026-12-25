@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Area marks passersby for undead to hunt. +4 for them to notice those marked.", written = true }
 +++
 
 ::: statblock

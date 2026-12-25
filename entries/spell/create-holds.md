@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Make handholds up a stone, wood or plaster wall. The path grows with caster level.", written = true }
 +++
 
 ::: statblock

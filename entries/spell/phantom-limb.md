@@ -27,6 +27,7 @@ effects = [
 duration = "24 hours; see text"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Replace a lost limb, or grow arms, legs, or wings. Extra parts last 10 minutes/level.", written = true }
 +++
 
 ::: statblock

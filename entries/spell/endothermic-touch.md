@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Staggers and slows a dragon or reptilian creature. It holds its breath twice as long.", written = true }
 +++
 
 ::: statblock

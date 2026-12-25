@@ -34,6 +34,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Make one invisible sailor per level to crew a ship. They can't fight or speak.", written = true }
 +++
 
 ::: statblock

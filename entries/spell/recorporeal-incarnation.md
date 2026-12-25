@@ -32,6 +32,7 @@ effects = [
 duration = "1 week/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Wear a corpse's body as a hard-to-detect disguise. Needs a fresh humanoid corpse.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Sahuagin gain a mutant form of your choice. One form for all targets.", written = true }
 +++
 
 ::: statblock

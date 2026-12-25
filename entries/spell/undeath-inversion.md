@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level (d); see text"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
+summary = { text = "Positive energy heals an undead; negative harms it. A new save takes a full round.", written = true }
 +++
 
 ::: statblock

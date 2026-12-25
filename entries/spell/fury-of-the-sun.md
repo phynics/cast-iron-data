@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Curse a creature with severe heat and heatstroke. Shade and Survival don't help.", written = true }
 +++
 
 ::: statblock

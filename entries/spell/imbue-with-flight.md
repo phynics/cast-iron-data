@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Large or smaller object flies where you direct it. Max 500 lb./level, 10,000 lb. total.", written = true }
 +++
 
 ::: statblock

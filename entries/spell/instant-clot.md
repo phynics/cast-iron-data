@@ -40,6 +40,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
+summary = { text = "Ends bleeding; cuts and punctures shed no blood. A new bleed effect ends the spell.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Living creature grows: +6 Str, DR 10/adamantine. No outsiders or summoned creatures.", written = true }
 +++
 
 ::: statblock

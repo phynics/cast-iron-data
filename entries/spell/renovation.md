@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none (object; see text)"
 spell_resistance = "no"
+summary = { text = "Rearrange and resize rooms of a building you built. Room costs and benefits are kept.", written = true }
 +++
 
 ::: statblock

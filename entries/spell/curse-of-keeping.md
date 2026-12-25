@@ -31,6 +31,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target cannot sell, drop, or give away its items. Dispel magic cannot remove it.", written = true }
 +++
 
 ::: statblock

@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Cast one area spell from the target's position. Cone, line, cylinder or sphere only.", written = true }
 +++
 
 ::: statblock

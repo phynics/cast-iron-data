@@ -27,6 +27,7 @@ effects = [
 duration = "1 battle"
 saving_throw = "none or Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "Give an army one special ability of its commander. Lasts for one battle.", written = true }
 +++
 
 ::: statblock

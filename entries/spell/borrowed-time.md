@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Extra swift action on your turn costs 1 Con. Ends with 1d4+1 rounds staggered.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "permanent"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Item turns to dust if the wrong creature keeps it. After 1 hour carried, or if studied.", written = true }
 +++
 
 ::: statblock

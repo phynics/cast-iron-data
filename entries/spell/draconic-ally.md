@@ -38,6 +38,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a loyal draconic servant for 1 day/level. Its breath weapon works once a day.", written = true }
 +++
 
 ::: statblock

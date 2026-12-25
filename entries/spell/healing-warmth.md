@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Block fire damage; trade protection to heal 1d8. Each heal costs 12 points of absorption.", written = true }
 +++
 
 ::: statblock

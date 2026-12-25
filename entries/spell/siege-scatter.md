@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Rock blast cuts creatures and may hurl them prone. Standing still gives +4 on saves.", written = true }
 +++
 
 ::: statblock

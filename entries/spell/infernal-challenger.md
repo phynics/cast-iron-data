@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Call a bearded devil to duel one chosen champion. Leaves if anyone else damages it.", written = true }
 +++
 
 ::: statblock

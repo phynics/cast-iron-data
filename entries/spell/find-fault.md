@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Learn a foe's weaknesses; +5 on your next attack. Use the +5 by your next turn's end.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target can raise the ground 5 feet beneath its feet. Lower foes can't flank it there.", written = true }
 +++
 
 ::: statblock

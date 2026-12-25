@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level; see text"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Thrown fireballs deal 1d6/level (max 10d6). Make more balls while you're angry.", written = true }
 +++
 
 ::: statblock

@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will (harmless)"
 spell_resistance = "no"
+summary = { text = "+8 Str and Con, +4 Will saves, immune to fear. Doubles threat range on dragons.", written = true }
 +++
 
 ::: statblock

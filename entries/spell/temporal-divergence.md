@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Resolve two spells, then choose which happened. A second use a day risks confusion.", written = true }
 +++
 
 ::: statblock

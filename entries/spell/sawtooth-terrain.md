@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Reflex negates"
 spell_resistance = "yes"
+summary = { text = "10-ft. blade patch: 3d8 and bleed; slows victims. Later movement in it deals 1d8.", written = true }
 +++
 
 ::: statblock

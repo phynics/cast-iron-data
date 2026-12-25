@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Move a creature up to 15 ft., free of its bonds. A prone target can arrive standing.", written = true }
 +++
 
 ::: statblock

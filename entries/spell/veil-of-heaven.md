@@ -27,6 +27,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will half"
 spell_resistance = "no"
+summary = { text = "+2 to AC and saves against evil outsiders. Dismiss it to damage those within 5 feet.", written = true }
 +++
 
 ::: statblock

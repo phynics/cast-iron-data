@@ -34,6 +34,7 @@ effects = [
 duration = "concentration, up to 1 round/2 levels"
 saving_throw = "Reflex half (see below)"
 spell_resistance = "yes (see below)"
+summary = { text = "Earth wall that bursts for slashing, sonic damage. You must concentrate to keep it up.", written = true }
 +++
 
 ::: statblock

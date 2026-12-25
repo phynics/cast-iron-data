@@ -37,6 +37,7 @@ effects = [
 duration = "permanent until discharged, then permanent (see text)"
 saving_throw = "Fortitude negates (object), then Will negates (see text)"
 spell_resistance = "yes (object), then yes (see text)"
+summary = { text = "Curses the next creature that takes the treasure. Harmless if you take it yourself.", written = true }
 +++
 
 ::: statblock

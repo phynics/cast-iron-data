@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Clear plants, or deal 2d8 to one plant creature. Clearing affects a line or a spread.", written = true }
 +++
 
 ::: statblock

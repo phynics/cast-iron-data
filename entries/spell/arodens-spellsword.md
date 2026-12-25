@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Store a rod or staff in a weapon and wield both. Rod attacks can use weapon bonus.", written = true }
 +++
 
 ::: statblock

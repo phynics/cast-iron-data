@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Foes use their move actions to approach you. A hostile act on one frees it.", written = true }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Reflex half, see text"
 spell_resistance = "yes"
+summary = { text = "Fire resistance 5; breathe a cone for 1d4 fire. Each breath uses 1 min of duration.", written = true }
 +++
 
 ::: statblock

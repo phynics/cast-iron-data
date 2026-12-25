@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Saddle eases mounted shooting and concentration. Penalty and DC each drop by 2.", written = true }
 +++
 
 ::: statblock

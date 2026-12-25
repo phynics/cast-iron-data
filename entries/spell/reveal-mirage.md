@@ -35,6 +35,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Try from afar to see through illusory terrain. Also works on natural mirages.", written = true }
 +++
 
 ::: statblock

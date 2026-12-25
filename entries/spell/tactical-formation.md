@@ -31,6 +31,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Adjacent allies get a +2 deflection bonus to AC. Leaving the line ends it for them.", written = true }
 +++
 
 ::: statblock

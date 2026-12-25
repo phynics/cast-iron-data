@@ -37,6 +37,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Recall a topic via a target's alternate history. +5 on the Knowledge check.", written = true }
 +++
 
 ::: statblock

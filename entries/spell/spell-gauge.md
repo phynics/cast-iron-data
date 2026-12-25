@@ -39,6 +39,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Learn some of a target's spells, up to 3rd level. One spell per caster level.", written = true }
 +++
 
 ::: statblock

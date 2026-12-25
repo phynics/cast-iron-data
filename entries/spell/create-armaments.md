@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a nonmagical weapon, shield or suit of armor. A failed Craft check: it is broken.", written = true }
 +++
 
 ::: statblock

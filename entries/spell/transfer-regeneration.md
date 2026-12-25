@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Give your regeneration to a creature for 1 minute. Your own regeneration stops.", written = true }
 +++
 
 ::: statblock

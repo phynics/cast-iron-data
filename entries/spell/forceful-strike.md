@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Hit adds 1d4/level force (max 10d4) and may push. A save halves force, stops push.", written = true }
 +++
 
 ::: statblock

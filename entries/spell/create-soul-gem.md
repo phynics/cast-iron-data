@@ -39,6 +39,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Trap a dying or just-dead creature's soul in a gem. The gem lasts 1 day per level.", written = true }
 +++
 
 ::: statblock

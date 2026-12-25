@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Shape snow into an object or a weapon of hard ice. Weapons need a Craft check.", written = true }
 +++
 
 ::: statblock

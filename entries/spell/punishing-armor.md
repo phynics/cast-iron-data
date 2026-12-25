@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Fortitude negates, see below"
 spell_resistance = "no"
+summary = { text = "Foes dealing you nonlethal damage take half back. A Fortitude save avoids it.", written = true }
 +++
 
 ::: statblock

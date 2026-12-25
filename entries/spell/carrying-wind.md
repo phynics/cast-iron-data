@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "A wind spirit gives you +10 speed and flight. The bonuses grow with caster level.", written = true }
 +++
 
 ::: statblock

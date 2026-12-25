@@ -36,6 +36,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Your melee weapon makes touch attacks past armor. Bludgeoning deals half damage.", written = true }
 +++
 
 ::: statblock

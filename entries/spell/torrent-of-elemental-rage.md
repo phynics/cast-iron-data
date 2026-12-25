@@ -28,6 +28,7 @@ effects = [
 duration = "concentration, 1 round/3 levels (see below)"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "30-ft. line of elements deals 8d6; concentrate. Lasts 1 round per 3 levels at most.", written = true }
 +++
 
 ::: statblock

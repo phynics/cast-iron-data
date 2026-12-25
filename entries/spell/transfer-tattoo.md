@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Move a magic tattoo from one creature to another. A successful save staggers you.", written = true }
 +++
 
 ::: statblock

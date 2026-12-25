@@ -37,6 +37,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Gain ferocity, 1d6+level temp hp; take 4 Int damage. You can't withdraw or retreat.", written = true }
 +++
 
 ::: statblock

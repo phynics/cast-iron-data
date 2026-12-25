@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Creatures believe you are their direct superior. Each creature may disbelieve it.", written = true }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "15-ft. cone of mist poisons, as the poison spell.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level; see text"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Inhale a cloud, then exhale it as a breath weapon. Held 1 round/level; a 60-ft. cone.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Ice hammer: 1d8 per 2 levels (max 5d8), may trip. Needs a ranged touch attack.", written = true }
 +++
 
 ::: statblock

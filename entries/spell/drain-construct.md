@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Construct loses DR and half speed; -4 or more Str. Also loses fast healing.", written = true }
 +++
 
 ::: statblock

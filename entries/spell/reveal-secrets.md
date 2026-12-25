@@ -36,6 +36,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Learn whether a creature knows a secret on a topic. It does not tell you the secret.", written = true }
 +++
 
 ::: statblock

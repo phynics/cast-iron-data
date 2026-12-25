@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "no and yes; see text"
+summary = { text = "Trap a caulborn and compel it to share knowledge. It won't fight or do other tasks.", written = true }
 +++
 
 ::: statblock

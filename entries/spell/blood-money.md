@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turn your blood into a spell's material component. Costs 1d6 damage, plus Str damage if costly.", written = true }
 +++
 
 ::: statblock

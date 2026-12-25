@@ -36,6 +36,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Track one creature more easily; +5 to spot it. Survival DCs to track it drop by 5.", written = true }
 +++
 
 ::: statblock

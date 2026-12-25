@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Scarf becomes a 100-ft. grappling hook and rope. Throw range increment is 20 ft.", written = true }
 +++
 
 ::: statblock

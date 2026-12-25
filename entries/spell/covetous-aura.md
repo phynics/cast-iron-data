@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Copy nearby harmless spells of 3rd level or lower. Each copy shortens this spell.", written = true }
 +++
 
 ::: statblock

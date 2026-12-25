@@ -34,6 +34,7 @@ effects = [
 duration = "1 day plus 1 day/level (D)"
 saving_throw = "none (object), Fortitude negates; see text"
 spell_resistance = "no (object), yes (creature)"
+summary = { text = "Haunts food; the eater can be tormented from afar. Also helps you scry on the eater.", written = true }
 +++
 
 ::: statblock

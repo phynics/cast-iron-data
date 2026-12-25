@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "View events along a river miles up or downstream. Upriver reach is 1/2 mile per level.", written = true }
 +++
 
 ::: statblock

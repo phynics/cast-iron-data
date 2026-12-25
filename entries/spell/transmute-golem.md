@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turn a willing golem into another kind of golem. Costs 150% of the price difference.", written = true }
 +++
 
 ::: statblock

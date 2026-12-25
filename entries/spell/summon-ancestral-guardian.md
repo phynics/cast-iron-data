@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Summon two dwarf ancestor spirits to fight for you. They deal weapon damage, not force.", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will disbelief (if interacted with)"
 spell_resistance = "no"
+summary = { text = "Change how a building's decor looks and smells. Natural terrain cannot be changed.", written = true }
 +++
 
 ::: statblock

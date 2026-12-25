@@ -26,6 +26,7 @@ effects = [
 duration = "1 hour (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "+2 on saves vs. heat, breath weapons and gases. Does not work underwater.", written = true }
 +++
 
 ::: statblock

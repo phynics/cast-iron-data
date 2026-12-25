@@ -40,6 +40,7 @@ effects = [
 duration = "10 minutes or concentration (up to 1 round/level); see text"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "+4 vs charms and compulsions, or suppress them. Suppression needs concentration.", written = true }
 +++
 
 ::: statblock

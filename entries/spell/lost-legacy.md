@@ -37,6 +37,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Curse: others forget their goodwill to the target. Friendly creatures can turn neutral.", written = true }
 +++
 
 ::: statblock

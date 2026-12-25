@@ -38,6 +38,7 @@ effects = [
 duration = "concentration, up to 1 minute/level"
 saving_throw = "Will negates; see text"
 spell_resistance = "no"
+summary = { text = "Tap a touched mind for answers or Knowledge. Will saves can resist.", written = true }
 +++
 
 ::: statblock

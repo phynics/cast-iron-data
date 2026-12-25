@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Wind shroud: -4 to ranged attacks on the creature. Strong winds can't move the subject.", written = true }
 +++
 
 ::: statblock

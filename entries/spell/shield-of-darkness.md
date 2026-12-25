@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Darkness around you grants total concealment. Seeing in magic darkness beats it.", written = true }
 +++
 
 ::: statblock

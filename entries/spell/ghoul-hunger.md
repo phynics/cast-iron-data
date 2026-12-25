@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level; see text"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
+summary = { text = "Humanoid stops to eat a helpless or dead humanoid. A new save each round ends it.", written = true }
 +++
 
 ::: statblock

@@ -37,6 +37,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Curse: target must save to spend mythic power. Failure loses the action.", written = true }
 +++
 
 ::: statblock

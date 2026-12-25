@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain two claws dealing 1d4 and 1 Str damage. A save stops the Str damage.", written = true }
 +++
 
 ::: statblock

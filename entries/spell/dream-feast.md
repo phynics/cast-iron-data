@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Target's next sleep feeds them like a good meal. It takes at least 1 hour of sleep.", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level or until discharged; see text"
 saving_throw = "see text"
 spell_resistance = "no"
+summary = { text = "Ward can blast a creature that pushes through it. One blast: 1d4 force/level (max 10d4).", written = true }
 +++
 
 ::: statblock

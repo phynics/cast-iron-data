@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Reflex negates"
 spell_resistance = "no"
+summary = { text = "Golden chains paralyze and prevent teleportation. A new save each round may end it.", written = true }
 +++
 
 ::: statblock

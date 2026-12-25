@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates, see text"
 spell_resistance = "no"
+summary = { text = "Grow a tail that stings foes who hit you in melee. The sting can damage Dexterity.", written = true }
 +++
 
 ::: statblock

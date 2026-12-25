@@ -28,6 +28,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Chaotic foe takes double damage from the lawful. Attackers need a lawful aura or subtype.", written = true }
 +++
 
 ::: statblock

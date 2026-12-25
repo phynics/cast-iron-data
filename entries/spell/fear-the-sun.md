@@ -40,6 +40,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Targets gain light blindness: bright light blinds. One creature per level.", written = true }
 +++
 
 ::: statblock

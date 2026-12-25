@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "see text"
 spell_resistance = "yes"
+summary = { text = "Target's recurring afflictions all trigger at once. Extra saves don't count toward cure.", written = true }
 +++
 
 ::: statblock

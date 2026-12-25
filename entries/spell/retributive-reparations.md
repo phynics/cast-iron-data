@@ -31,6 +31,7 @@ effects = [
 duration = "1 day/level or until triggered, and permanent, see text"
 saving_throw = "Will negates (object) and Will negates, see text"
 spell_resistance = "yes"
+summary = { text = "Whoever takes your item tires until returning it. A second failed save exhausts.", written = true }
 +++
 
 ::: statblock

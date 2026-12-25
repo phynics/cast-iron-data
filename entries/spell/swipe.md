@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Snatch a held item and teleport it to you. Takes a CMB check to succeed.", written = true }
 +++
 
 ::: statblock

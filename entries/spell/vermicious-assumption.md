@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Call a vermlek demon to inhabit a humanoid corpse. A Charisma check makes it obey.", written = true }
 +++
 
 ::: statblock

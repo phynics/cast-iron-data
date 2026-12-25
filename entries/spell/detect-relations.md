@@ -32,6 +32,7 @@ effects = [
 duration = "concentration, up to 1 min./level (D)"
 saving_throw = "Will negates, see text"
 spell_resistance = "no"
+summary = { text = "Learn whether and how creatures are blood kin. Longer study reveals more detail.", written = true }
 +++
 
 ::: statblock

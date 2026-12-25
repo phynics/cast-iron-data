@@ -40,6 +40,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Teleport a touched ally to a point you can see. Needs line of sight and effect.", written = true }
 +++
 
 ::: statblock

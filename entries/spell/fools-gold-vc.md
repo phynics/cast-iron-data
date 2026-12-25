@@ -33,6 +33,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none or Will disbelief (see text)"
 spell_resistance = "no"
+summary = { text = "Copper or silver seems to be gold, 1 gp/level. DC 25 Appraise reveals the trick.", written = true }
 +++
 
 ::: statblock

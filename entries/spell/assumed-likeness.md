@@ -37,6 +37,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will disbelief"
 spell_resistance = "yes"
+summary = { text = "Targets see you as one they fear, trust, or respect. Each emotion gives its own bonus.", written = true }
 +++
 
 ::: statblock

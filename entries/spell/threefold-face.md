@@ -30,6 +30,7 @@ effects = [
 duration = "9 minutes"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Grow two faces: see all around, can't be flanked. One blinded face ends that vision.", written = true }
 +++
 
 ::: statblock

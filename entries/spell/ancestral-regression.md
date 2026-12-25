@@ -38,6 +38,7 @@ effects = [
 duration = "24 hours (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Drow becomes a surface elf with low-light vision. +10 on Disguise to pass as an elf.", written = true }
 +++
 
 ::: statblock

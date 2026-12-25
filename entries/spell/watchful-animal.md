@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Companion or familiar becomes your scrying spy. It acts like a greater insect spy.", written = true }
 +++
 
 ::: statblock

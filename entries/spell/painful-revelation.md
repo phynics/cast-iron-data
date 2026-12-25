@@ -34,6 +34,7 @@ effects = [
 duration = "1 hour/level or until discharged"
 saving_throw = "Will partial"
 spell_resistance = "no"
+summary = { text = "Illusion harms and staggers the first disbeliever. Nonlethal 1d6/2 levels (max 10d6).", written = true }
 +++
 
 ::: statblock

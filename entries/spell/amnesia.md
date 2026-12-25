@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target loses memories, class abilities and feats. Heal, wish or miracle can end it.", written = true }
 +++
 
 ::: statblock

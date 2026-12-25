@@ -40,6 +40,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Cursed caster burns: concentrate or lose the spell. A failed check also staggers.", written = true }
 +++
 
 ::: statblock

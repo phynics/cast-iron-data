@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half and see below"
 spell_resistance = "no"
+summary = { text = "Ice spears deal 2d6 piercing, 2d6 cold, and trip. One spear per 4 caster levels.", written = true }
 +++
 
 ::: statblock

@@ -28,6 +28,7 @@ effects = [
 duration = "10 minutes/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Try to dispel a magic trap before it affects you. Caster level check vs. Disable DC.", written = true }
 +++
 
 ::: statblock

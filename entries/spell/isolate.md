@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Target becomes unseen and unheard by its allies. A made save cuts it to 1 round.", written = true }
 +++
 
 ::: statblock

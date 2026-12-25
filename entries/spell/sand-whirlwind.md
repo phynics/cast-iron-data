@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (blinding only)"
 spell_resistance = "no"
+summary = { text = "Sand blinds one creature and hampers its speech. Talking or casting takes a check.", written = true }
 +++
 
 ::: statblock

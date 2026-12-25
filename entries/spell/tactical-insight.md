@@ -28,6 +28,7 @@ effects = [
 duration = "1 battle"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Grant an army mastery of one tactic for one battle. It can exceed the tactic limit.", written = true }
 +++
 
 ::: statblock

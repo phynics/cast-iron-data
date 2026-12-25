@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Planned actions earn +2 or more on AC and checks. Study the situation 1 minute first.", written = true }
 +++
 
 ::: statblock

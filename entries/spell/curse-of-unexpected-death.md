@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level (see text)"
 saving_throw = "Fortitude partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Curse: 5% chance each minute of 8d6+level damage. Strikes once; a save cuts 8d6 to 2d6.", written = true }
 +++
 
 ::: statblock

@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless, object)"
 spell_resistance = "yes (harmless, object)"
+summary = { text = "Repair constructs or destroyed magic items. Constructs: maximum 10d6+10.", written = true }
 +++
 
 ::: statblock

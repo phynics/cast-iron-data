@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Benefit from another caster's spell for allies. Not if its target limit is full.", written = true }
 +++
 
 ::: statblock

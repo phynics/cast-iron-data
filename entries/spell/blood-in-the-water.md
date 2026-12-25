@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Bleed to give nearby sharks +2 Str and Con. They also take -2 AC.", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (harmless, object)"
+summary = { text = "Invisible mark or note only chosen creatures see. Viewers must be within 30 feet.", written = true }
 +++
 
 ::: statblock

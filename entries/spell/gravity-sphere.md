@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none (see text)"
 spell_resistance = "no"
+summary = { text = "Set high, low or no gravity in a 30-ft. sphere. Also changes falling damage inside.", written = true }
 +++
 
 ::: statblock

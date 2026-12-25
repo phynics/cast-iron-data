@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Turns 2d6 + level (max +5) damage into nonlethal. Also stops bleeding.", written = true }
 +++
 
 ::: statblock

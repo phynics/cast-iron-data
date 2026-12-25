@@ -30,6 +30,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Your room yields 1 more of each capital it makes. Rooms making gp earn 25% more.", written = true }
 +++
 
 ::: statblock

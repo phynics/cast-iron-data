@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+5 to persuade by threat of trouble with the law. Bluff, Diplomacy and Intimidate.", written = true }
 +++
 
 ::: statblock

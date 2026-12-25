@@ -39,6 +39,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Add a metamagic feat to an ally's spell for free. Stacked castings allow better feats.", written = true }
 +++
 
 ::: statblock

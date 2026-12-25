@@ -32,6 +32,7 @@ effects = [
 duration = "1 day or until discharged"
 saving_throw = "Reflex half; see text"
 spell_resistance = "yes"
+summary = { text = "Within a day, an accident deals 1d8/level, max 5d8. Only the target is harmed.", written = true }
 +++
 
 ::: statblock

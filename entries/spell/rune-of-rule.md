@@ -32,6 +32,7 @@ effects = [
 duration = "1 day or until activated (see description)"
 saving_throw = "Will (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Paint a rune that an ally can trigger later. Seven runes, one for each virtue.", written = true }
 +++
 
 ::: statblock

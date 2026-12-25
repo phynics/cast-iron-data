@@ -43,6 +43,7 @@ effects = [
 duration = "up to 1 day/level (d) or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Rage when you or a lover next fight a chosen enemy. The rage lasts 1 round per level.", written = true }
 +++
 
 ::: statblock

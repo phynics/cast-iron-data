@@ -31,6 +31,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Erase all memory of one creature's deeds or a topic. Breaking the focus gem undoes it.", written = true }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "instantaneous and 1 round/level (see text)"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
+summary = { text = "Ray deals 1d6/level (max 20d6); may sicken. Sickened targets spread it nearby.", written = true }
 +++
 
 ::: statblock

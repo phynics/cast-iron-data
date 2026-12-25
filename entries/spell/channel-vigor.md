@@ -36,6 +36,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain haste, or +4 or +6 on some checks and saves. Change focus as a move action.", written = true }
 +++
 
 ::: statblock

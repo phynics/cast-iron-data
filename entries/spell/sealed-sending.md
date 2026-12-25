@@ -30,6 +30,7 @@ effects = [
 duration = "1 hour/level or until discharged"
 saving_throw = "none (harmless)"
 spell_resistance = "no (harmless)"
+summary = { text = "Send a 50-word note to any place you have seen. Lower-level spells cannot trace it.", written = true }
 +++
 
 ::: statblock

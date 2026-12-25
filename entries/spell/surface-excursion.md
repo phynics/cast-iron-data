@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Teleport with allies up to the surface, and back. A beacon there takes you back.", written = true }
 +++
 
 ::: statblock

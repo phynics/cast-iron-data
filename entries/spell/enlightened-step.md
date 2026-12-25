@@ -32,6 +32,7 @@ effects = [
 duration = "24 hours or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Gain air walk; end it to fly 120 ft. for 1 minute. Otherwise air walk lasts 24 hours.", written = true }
 +++
 
 ::: statblock

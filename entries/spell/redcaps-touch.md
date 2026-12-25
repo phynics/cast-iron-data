@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Hat gives +2 damage; heals 1d4 hp on killing blows. Only killing living creatures heals.", written = true }
 +++
 
 ::: statblock

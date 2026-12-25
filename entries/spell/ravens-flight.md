@@ -37,6 +37,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Become a Tiny raven shape with fly 50 ft. briefly. Must be your first action on a turn.", written = true }
 +++
 
 ::: statblock

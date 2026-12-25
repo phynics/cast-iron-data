@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Prehensile tail can steal or dirty trick swiftly. Needs a full-attack action.", written = true }
 +++
 
 ::: statblock

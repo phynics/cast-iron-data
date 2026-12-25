@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (see text)"
 saving_throw = "none (see text)"
 spell_resistance = "yes"
+summary = { text = "A parasite twin hampers the target and drains Con. Healing extends it; damage cuts it.", written = true }
 +++
 
 ::: statblock

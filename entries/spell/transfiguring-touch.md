@@ -31,6 +31,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turn a nonmagical object into iron, paper or wood. At high CL, lead or precious metal.", written = true }
 +++
 
 ::: statblock

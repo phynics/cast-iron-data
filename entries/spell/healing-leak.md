@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target regains only half from energy healing. Healing it casts may be halved, too.", written = true }
 +++
 
 ::: statblock

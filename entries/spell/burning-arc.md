@@ -28,6 +28,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "1d6/level fire (10d6 max) arcs to more targets. Each extra target halves the dice.", written = true }
 +++
 
 ::: statblock

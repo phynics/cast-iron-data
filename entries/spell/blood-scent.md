@@ -42,6 +42,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Smell the wounded; orcs and ragers hit them harder. +2 or +4 to attack and damage.", written = true }
 +++
 
 ::: statblock

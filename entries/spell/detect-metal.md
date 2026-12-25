@@ -34,6 +34,7 @@ effects = [
 duration = "concentration, up to 1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Detect metal objects and metal creatures in a cone. Can search for chosen metals.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Wakes allies and shortens fear, stun and more. Also ends fascination among allies.", written = true }
 +++
 
 ::: statblock

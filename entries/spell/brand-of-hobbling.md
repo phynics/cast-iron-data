@@ -30,6 +30,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Brand deals 1d6 and halves all speeds, 1 day/level. Hiding or scraping it does not help.", written = true }
 +++
 
 ::: statblock

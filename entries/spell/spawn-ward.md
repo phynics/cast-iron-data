@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Guards against undead energy drain and blood drain. The target can't rise as a spawn.", written = true }
 +++
 
 ::: statblock

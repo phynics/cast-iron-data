@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Creatures must make Will saves in order to attack. A failed save loses that action.", written = true }
 +++
 
 ::: statblock

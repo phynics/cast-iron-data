@@ -34,6 +34,7 @@ effects = [
 duration = "instantaneous (see text)"
 saving_throw = "Reflex partial (see text)"
 spell_resistance = "see text"
+summary = { text = "Icy burst: 1d6+level cold, prone, leaves slick ice. Ice halves movement, needs checks.", written = true }
 +++
 
 ::: statblock

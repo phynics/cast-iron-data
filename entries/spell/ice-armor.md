@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level or until destroyed"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Ice armor protects like a breastplate, with 30 hp. Fire damage wears its bonus down.", written = true }
 +++
 
 ::: statblock

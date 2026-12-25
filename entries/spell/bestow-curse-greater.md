@@ -35,6 +35,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Permanent curse: -12 to an ability or -8 on rolls. Or 25% chance to act normally.", written = true }
 +++
 
 ::: statblock

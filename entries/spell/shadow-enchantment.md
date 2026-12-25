@@ -34,6 +34,7 @@ effects = [
 duration = "see text"
 saving_throw = "Will disbelief, see text"
 spell_resistance = "yes"
+summary = { text = "Cast a partly real enchantment of 2nd level or less. Disbelieved, it is only 20% real.", written = true }
 +++
 
 ::: statblock

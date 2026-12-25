@@ -38,6 +38,7 @@ effects = [
 duration = "1 day/level"
 saving_throw = "Will disbelief"
 spell_resistance = "no"
+summary = { text = "Area looks ruined by disaster and worthless. Exempt creatures by race or trait.", written = true }
 +++
 
 ::: statblock

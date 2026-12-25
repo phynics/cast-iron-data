@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "yes (see text)"
+summary = { text = "Fanged darkness: 3d6 force and 2 Con damage. Then 1d6 bleed after leaving.", written = true }
 +++
 
 ::: statblock

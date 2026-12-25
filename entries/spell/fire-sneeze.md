@@ -33,6 +33,7 @@ effects = [
 duration = "1 round + 1 round/2 levels"
 saving_throw = "Reflex half"
 spell_resistance = "yes"
+summary = { text = "Sneeze 10-ft. fire cones for 2d6; may knock prone. You must sneeze every round.", written = true }
 +++
 
 ::: statblock

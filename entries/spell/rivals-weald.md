@@ -29,6 +29,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Fortitude negates, Will partial (see text)"
 spell_resistance = "yes"
+summary = { text = "Permanently turn creatures into living trees. A failed Will save dulls the mind.", written = true }
 +++
 
 ::: statblock

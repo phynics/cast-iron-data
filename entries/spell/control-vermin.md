@@ -35,6 +35,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will negates"
 spell_resistance = "no"
+summary = { text = "Guide vermin with Handle Animal and Ride checks. Affects 1 HD of vermin per level.", written = true }
 +++
 
 ::: statblock

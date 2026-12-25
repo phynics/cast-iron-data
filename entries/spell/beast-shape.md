@@ -30,6 +30,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Assume the form of a beast; versions I to IV.", written = true }
 +++
 
 ::: statblock

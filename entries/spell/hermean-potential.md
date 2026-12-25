@@ -31,6 +31,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Target rolls its next d20 twice and takes the best. Covers 1 more roll per 5 levels.", written = true }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none (object)"
 spell_resistance = "no"
+summary = { text = "Turn a masterwork weapon into a flaming +1 glaive. Wield it with caster level as BAB.", written = true }
 +++
 
 ::: statblock

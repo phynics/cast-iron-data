@@ -32,6 +32,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Ranged touch rays deal 4d6 nonlethal force (max 3). More rays at 7th and 11th level.", written = true }
 +++
 
 ::: statblock

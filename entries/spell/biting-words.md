@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Speak to hit a foe within 30 ft. for 1d6 + Str/Cha. Each attack uses 1 minute of it.", written = true }
 +++
 
 ::: statblock

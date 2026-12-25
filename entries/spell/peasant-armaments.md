@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Improvised weapons count as simple or martial ones. The weapons look no different.", written = true }
 +++
 
 ::: statblock

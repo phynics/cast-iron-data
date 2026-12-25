@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Aura deals 1d4 to your own kind; you gain temp hp. 5+ temp hp: +1 attacks and saves.", written = true }
 +++
 
 ::: statblock

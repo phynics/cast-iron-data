@@ -34,6 +34,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "90-mph wind treats creatures as smaller in size. Size drop grows with caster level.", written = true }
 +++
 
 ::: statblock

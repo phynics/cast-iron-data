@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "+5 armor; natural attacks count as good and silver. Can infuse your breath weapon.", written = true }
 +++
 
 ::: statblock

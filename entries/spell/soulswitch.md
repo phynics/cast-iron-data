@@ -42,6 +42,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "You and your familiar swap bodies. Lasts 10 minutes per level.", written = true }
 +++
 
 ::: statblock

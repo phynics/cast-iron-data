@@ -38,6 +38,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turn a poison into another of no higher price. Needs a Craft (alchemy) check.", written = true }
 +++
 
 ::: statblock

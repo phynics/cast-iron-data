@@ -38,6 +38,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Spend luck points to add d8s to attacks and skills. One point per 2 caster levels.", written = true }
 +++
 
 ::: statblock

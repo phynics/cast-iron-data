@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Foes who fail to disbelieve deal only 1/5 damage. Other effects are also weakened.", written = true }
 +++
 
 ::: statblock

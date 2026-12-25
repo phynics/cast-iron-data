@@ -29,6 +29,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "see below"
 spell_resistance = "no"
+summary = { text = "Rune stops magic from damaging or altering land. Chaotic subtype risks negative levels.", written = true }
 +++
 
 ::: statblock

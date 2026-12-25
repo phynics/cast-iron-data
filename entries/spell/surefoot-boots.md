@@ -30,6 +30,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Balance checks count as if you rolled a 20.", written = true }
 +++
 
 ::: statblock

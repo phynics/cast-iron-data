@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Speak with and understand any creature with a mind. Language effects work on them too.", written = true }
 +++
 
 ::: statblock

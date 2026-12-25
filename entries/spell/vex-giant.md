@@ -27,6 +27,7 @@ effects = [
 duration = "1 round per level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Vs. a larger foe: +1d6 melee once a round, +4 CMB. Moving past it provokes no attacks.", written = true }
 +++
 
 ::: statblock

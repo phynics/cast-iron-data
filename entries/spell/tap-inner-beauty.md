@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "+2 insight on Charisma checks and Cha skills.", written = true }
 +++
 
 ::: statblock

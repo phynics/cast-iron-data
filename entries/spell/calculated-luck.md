@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Random +2 luck and +1 CL, but an energy weakness. Roll 3d8 and assign the dice.", written = true }
 +++
 
 ::: statblock

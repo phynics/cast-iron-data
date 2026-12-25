@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Shield grants spell resistance 10 + caster level. Area spells: +5 Reflex instead.", written = true }
 +++
 
 ::: statblock

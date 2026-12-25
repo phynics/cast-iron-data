@@ -34,6 +34,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none or Will negates, see text"
 spell_resistance = "no"
+summary = { text = "Nearby creatures seem lawful good to divinations. Also +2 on Bluff and Diplomacy.", written = true }
 +++
 
 ::: statblock

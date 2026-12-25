@@ -39,6 +39,7 @@ effects = [
 duration = "1 round/level; see text"
 saving_throw = "Fortitude negates, see text"
 spell_resistance = "yes"
+summary = { text = "Target infects those nearby but stays unharmed. Those infected stay diseased.", written = true }
 +++
 
 ::: statblock

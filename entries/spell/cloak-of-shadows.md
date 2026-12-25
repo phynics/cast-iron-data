@@ -35,6 +35,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Shadow grants concealment, +5 Stealth and DR 5/good. Stronger in dim light or darkness.", written = true }
 +++
 
 ::: statblock

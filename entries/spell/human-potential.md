@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes"
+summary = { text = "+2 enhancement bonus to one ability score. No bonus spells or skill ranks.", written = true }
 +++
 
 ::: statblock

@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Targets grow paranoid and count no one as an ally. They can't flank or aid each other.", written = true }
 +++
 
 ::: statblock

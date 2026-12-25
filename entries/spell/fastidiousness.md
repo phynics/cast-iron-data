@@ -37,6 +37,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Stay clean; +2 Fort vs. inhaled, ingested disease. Your gear stays clean and dry too.", written = true }
 +++
 
 ::: statblock

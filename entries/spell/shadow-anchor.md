@@ -37,6 +37,7 @@ effects = [
 duration = "1 round/level (d); see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Target's own shadow tethers it within 5 feet. Moving farther takes a bull rush.", written = true }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "1 round (see text)"
 saving_throw = "Fortitude negates, see text"
 spell_resistance = "yes"
+summary = { text = "2d6 damage, and the target can't breathe or speak. Ends if it leaves your range.", written = true }
 +++
 
 ::: statblock

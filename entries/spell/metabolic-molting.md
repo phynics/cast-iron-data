@@ -32,6 +32,7 @@ effects = [
 duration = "see text"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Jeweled shell heals for 7 days and regrows limbs. 5,000 gp gem revives the newly dead.", written = true }
 +++
 
 ::: statblock

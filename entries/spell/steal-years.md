@@ -35,6 +35,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
+summary = { text = "Age a creature 1d4 years/2 levels and grow younger. Max 5d4. Ends with you fatigued.", written = true }
 +++
 
 ::: statblock

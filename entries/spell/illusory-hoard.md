@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (and see below)"
 spell_resistance = "yes"
+summary = { text = "Target believes nothing is missing from its hoard. Using a fake item allows a new save.", written = true }
 +++
 
 ::: statblock

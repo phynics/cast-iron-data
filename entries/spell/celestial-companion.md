@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Companion gets +1 saves and DR 5/evil or silver. SR 5 + half CL vs. evil creatures.", written = true }
 +++
 
 ::: statblock

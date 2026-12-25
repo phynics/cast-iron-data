@@ -34,6 +34,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "A force servant fetches, carries, and aids others. No attacks; immune to physical harm.", written = true }
 +++
 
 ::: statblock

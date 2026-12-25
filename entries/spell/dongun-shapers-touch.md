@@ -31,6 +31,7 @@ effects = [
 duration = "concentration, up to 1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Reshape a mundane object like clay for 24 hours. Only objects of hardness 19 or less.", written = true }
 +++
 
 ::: statblock

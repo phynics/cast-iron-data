@@ -36,6 +36,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "Will partial"
 spell_resistance = "yes"
+summary = { text = "Target unconsciously craves a goal you set. Diplomacy DC toward it drops by 5.", written = true }
 +++
 
 ::: statblock

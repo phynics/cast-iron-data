@@ -42,6 +42,7 @@ effects = [
 duration = "instantaneous or 10 min./level; see text"
 saving_throw = "Will negates (harmless) (object)"
 spell_resistance = "yes (harmless) (object)"
+summary = { text = "Neutralizes poison in a creature or object. Or makes a venomous one safe, 10 min./level.", written = true }
 +++
 
 ::: statblock

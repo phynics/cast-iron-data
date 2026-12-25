@@ -41,6 +41,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon a creature to fight; versions I to IX.", written = true }
 +++
 
 ::: statblock

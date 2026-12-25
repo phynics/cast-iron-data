@@ -31,6 +31,7 @@ effects = [
 duration = "1 round"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Charge or run up to 10 times your base land speed. Also affects how far you jump.", written = true }
 +++
 
 ::: statblock

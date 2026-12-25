@@ -32,6 +32,7 @@ effects = [
 duration = "concentration"
 saving_throw = "Reflex partial"
 spell_resistance = "yes"
+summary = { text = "Shadows search an area and can grab what they find. They can entangle or disarm.", written = true }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "instant; see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Intimidate a creature; it forgets you threatened it. It is then immune for 24 hours.", written = true }
 +++
 
 ::: statblock

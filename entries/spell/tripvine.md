@@ -33,6 +33,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Reflex negates"
 spell_resistance = "no"
+summary = { text = "An animated rope or vine trips nearby creatures. Aware foes get +4 CMD against it.", written = true }
 +++
 
 ::: statblock

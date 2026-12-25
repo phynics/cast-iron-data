@@ -32,6 +32,7 @@ effects = [
 duration = "1 round"
 saving_throw = "Reflex negates"
 spell_resistance = "no"
+summary = { text = "50-mph gust around you knocks down or blows back. Larger creatures are affected less.", written = true }
 +++
 
 ::: statblock

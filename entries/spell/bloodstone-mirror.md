@@ -29,6 +29,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turn an attempt to control you onto another target. New target within 30 ft. must save.", written = true }
 +++
 
 ::: statblock

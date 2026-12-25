@@ -31,6 +31,7 @@ effects = [
 duration = "1 hour/level or instantaneous (see text)"
 saving_throw = "Will half (harmless, see text)"
 spell_resistance = "yes (harmless)"
+summary = { text = "If you fall, healing erupts from you to your allies. Acts as mass cure light wounds.", written = true }
 +++
 
 ::: statblock

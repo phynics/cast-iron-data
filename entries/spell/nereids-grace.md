@@ -28,6 +28,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Unarmored, add your Cha as deflection to AC and CMD. Max +3, rising to +6 at 18th.", written = true }
 +++
 
 ::: statblock

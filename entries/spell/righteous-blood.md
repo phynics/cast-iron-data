@@ -28,6 +28,7 @@ effects = [
 duration = "10 minutes/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Evil-subtype attackers take 1d6 on cuts or stabs. 2d6 if the target has a good aura.", written = true }
 +++
 
 ::: statblock

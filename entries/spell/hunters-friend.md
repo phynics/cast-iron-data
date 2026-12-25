@@ -28,6 +28,7 @@ effects = [
 duration = "1 hour/level (D)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "no"
+summary = { text = "Share nature class abilities with your companion. One ability per 4 caster levels.", written = true }
 +++
 
 ::: statblock

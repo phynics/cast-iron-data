@@ -39,6 +39,7 @@ effects = [
 duration = "24 hours"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "no"
+summary = { text = "A drow takes half-elf form, losing light blindness. Gains low-light, loses darkvision.", written = true }
 +++
 
 ::: statblock

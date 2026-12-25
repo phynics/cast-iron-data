@@ -36,6 +36,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Turn vaporous: DR 10/magic against one attack. Also immune to its crits and poison.", written = true }
 +++
 
 ::: statblock

@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes"
+summary = { text = "Ask a sentient plane 1 question per 2 levels. Unlike alignments may resist.", written = true }
 +++
 
 ::: statblock

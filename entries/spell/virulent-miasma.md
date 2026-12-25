@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (see text)"
 spell_resistance = "see text"
+summary = { text = "Tainted fog gives -4 on saves against disease. Lingers 1d4+1 rounds after leaving.", written = true }
 +++
 
 ::: statblock

@@ -31,6 +31,7 @@ effects = [
 duration = "permanent"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Mark that turns the sea and its life on the target. Works as mark of justice.", written = true }
 +++
 
 ::: statblock

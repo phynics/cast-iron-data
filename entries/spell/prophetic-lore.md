@@ -28,6 +28,7 @@ effects = [
 duration = "see text"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Recall prophecies on a person, place or thing. A d% roll sets how useful they are.", written = true }
 +++
 
 ::: statblock

@@ -29,6 +29,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Fast healing 5, fire resistance 20 and +2 CMD. The CMD bonus is competence.", written = true }
 +++
 
 ::: statblock

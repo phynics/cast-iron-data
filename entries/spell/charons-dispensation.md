@@ -41,6 +41,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Immune to Styx water; +4 vs. memory effects. No help with breathing water.", written = true }
 +++
 
 ::: statblock

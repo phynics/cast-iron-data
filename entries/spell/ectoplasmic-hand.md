@@ -28,6 +28,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Ghostly hand attacks and delivers touch spells. It can also move unattended objects.", written = true }
 +++
 
 ::: statblock

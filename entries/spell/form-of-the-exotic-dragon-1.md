@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "see below"
 spell_resistance = "no"
+summary = { text = "Become a Medium imperial or primal dragon. Its breath, 6d8 or 6d6, works once.", written = true }
 +++
 
 ::: statblock

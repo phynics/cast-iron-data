@@ -29,6 +29,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Take negative levels to boost a same-gender caster. Ally gains up to +3 caster level.", written = true }
 +++
 
 ::: statblock

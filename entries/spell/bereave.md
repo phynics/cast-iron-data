@@ -35,6 +35,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Targets stop counting as anyone else's allies. Each still counts as its own ally.", written = true }
 +++
 
 ::: statblock

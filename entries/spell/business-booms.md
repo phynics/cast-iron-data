@@ -30,6 +30,7 @@ effects = [
 duration = "see text (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "A building you promote stays busy for days. Up to 5 days; capital still needed.", written = true }
 +++
 
 ::: statblock

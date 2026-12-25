@@ -35,6 +35,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Reduce stun, nausea and the like by one step. Durations stay the same.", written = true }
 +++
 
 ::: statblock

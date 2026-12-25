@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Call an ally's melee weapon to you; +2 with it. Fails if the ally is unwilling.", written = true }
 +++
 
 ::: statblock

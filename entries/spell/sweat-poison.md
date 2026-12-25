@@ -32,6 +32,7 @@ effects = [
 duration = "1 minute/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Exude a Str poison to apply to your weapons. A dose costs 1 minute of duration.", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Nauseate a creature and at times blind it. Anyone can use Stealth against it.", written = true }
 +++
 
 ::: statblock

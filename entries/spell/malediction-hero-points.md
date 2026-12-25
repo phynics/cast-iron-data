@@ -30,6 +30,7 @@ effects = [
 duration = "instantaneous/1 minute per hd of the target; see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Slay a dying creature to gain 1 to 3 hero points. The points fade after a short time.", written = true }
 +++
 
 ::: statblock

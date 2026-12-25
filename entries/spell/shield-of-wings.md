@@ -33,6 +33,7 @@ effects = [
 duration = "1 minute/level (see below)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Five fire wings give flight and absorb fire damage. Each wing lost slows your flight.", written = true }
 +++
 
 ::: statblock

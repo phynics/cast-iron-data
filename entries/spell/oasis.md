@@ -33,6 +33,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Create a permanent spring of drinking water. Deserts need a check and yield less.", written = true }
 +++
 
 ::: statblock

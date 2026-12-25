@@ -33,6 +33,7 @@ effects = [
 duration = "1 round/level or permanent; see text"
 saving_throw = "Will negates or none"
 spell_resistance = "yes"
+summary = { text = "Target forgets how to use weapons and items. Or make one object a lasting puzzle.", written = true }
 +++
 
 ::: statblock

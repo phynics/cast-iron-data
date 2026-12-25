@@ -29,6 +29,7 @@ effects = [
 duration = "special (see below)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Whip: 1d6 Str, Dex, Con penalty each round. A score at 1 means paralysis.", written = true }
 +++
 
 ::: statblock

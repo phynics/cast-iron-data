@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes, see text"
+summary = { text = "A container looks and feels empty (Will negates). Items are still inside.", written = true }
 +++
 
 ::: statblock

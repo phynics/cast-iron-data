@@ -35,6 +35,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Creature neither sinks nor rises in water. Swimming up or down is equally easy.", written = true }
 +++
 
 ::: statblock

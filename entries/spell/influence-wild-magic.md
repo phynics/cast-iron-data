@@ -41,6 +41,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no (harmless)"
+summary = { text = "Wild magic mishaps: the caster picks 1 of 2. Works within 20 ft. of you.", written = true }
 +++
 
 ::: statblock

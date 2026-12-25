@@ -32,6 +32,7 @@ effects = [
 duration = "1 hour/level or until discharged"
 saving_throw = "none"
 spell_resistance = "no (harmless)"
+summary = { text = "40-ft. sphere grants DR 20/magic vs. ranged weapons. Stops up to 20 per level (max 200).", written = true }
 +++
 
 ::: statblock

@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Halves acid and fire damage; burns melee foes. Attackers take 1d6 + CL/2 (max +10).", written = true }
 +++
 
 ::: statblock

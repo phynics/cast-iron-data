@@ -31,6 +31,7 @@ effects = [
 duration = "1 day/level (D)"
 saving_throw = "Will negates (object)"
 spell_resistance = "yes (object)"
+summary = { text = "Use a coin as a target for scrying to eavesdrop. The coin is hard to detect by magic.", written = true }
 +++
 
 ::: statblock

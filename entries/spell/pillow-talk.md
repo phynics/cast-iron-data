@@ -36,6 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
+summary = { text = "Question a sleeper: one question per 2 levels. A made save wakes the sleeper.", written = true }
 +++
 
 ::: statblock

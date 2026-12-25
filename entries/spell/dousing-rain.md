@@ -32,6 +32,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Rain ends nonmagical fires; fire resistance 5. Adds 1 to electricity damage taken.", written = true }
 +++
 
 ::: statblock

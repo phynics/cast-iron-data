@@ -34,6 +34,7 @@ effects = [
 duration = "1 round/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
+summary = { text = "Dying creatures in your aura save or die. You get the benefits of death knell.", written = true }
 +++
 
 ::: statblock

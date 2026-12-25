@@ -38,6 +38,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "none (harmless, see text)"
 spell_resistance = "no (harmless, see text)"
+summary = { text = "Gain the fire subtype; if you have it, a fire aura. The aura deals 1d8 fire damage.", written = true }
 +++
 
 ::: statblock

@@ -38,6 +38,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Summon one accuser devil to serve and spy. It can share visions it has seen.", written = true }
 +++
 
 ::: statblock

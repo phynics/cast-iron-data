@@ -31,6 +31,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "none"
 spell_resistance = "no"
+summary = { text = "Stops primal magic events within 10 ft. of you. May trigger one when the spell ends.", written = true }
 +++
 
 ::: statblock

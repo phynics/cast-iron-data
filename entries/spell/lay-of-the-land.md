@@ -34,6 +34,7 @@ effects = [
 duration = "1 day"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Learn the nearby land; up to +5 to not get lost. Radius: 1 mile per 2 caster levels.", written = true }
 +++
 
 ::: statblock

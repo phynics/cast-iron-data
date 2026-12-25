@@ -37,6 +37,7 @@ effects = [
 duration = "1 hour/level"
 saving_throw = "none (object)"
 spell_resistance = "no (object)"
+summary = { text = "Turn healing potions into a necromancy boost. Undead drinkers heal 1d8.", written = true }
 +++
 
 ::: statblock

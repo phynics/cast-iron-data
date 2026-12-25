@@ -32,6 +32,7 @@ effects = [
 duration = "1d4+1 rounds (see text)"
 saving_throw = "none"
 spell_resistance = "yes"
+summary = { text = "Ray of four energies; the most damaging one lingers. It adds 4d6 a round for 1d4 rounds.", written = true }
 +++
 
 ::: statblock

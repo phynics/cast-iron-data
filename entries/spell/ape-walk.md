@@ -32,6 +32,7 @@ effects = [
 duration = "10 minutes/level"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
+summary = { text = "Grant 30-ft. climb speed and +8 racial on Climb. Running 10-ft. jumps need no check.", written = true }
 +++
 
 ::: statblock
