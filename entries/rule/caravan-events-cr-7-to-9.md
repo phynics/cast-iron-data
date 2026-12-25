@@ -26,8 +26,7 @@ the ice to a height of 20 feet. This is one of the monoliths Katiyana has been p
 Crown of the World to cement her control over the morozkos.
 
 **Creatures:** A Frozen Dead encounter (see page 13) always accompanies the discovery of a black
-monolith. In addition, there is a 50% chance that it is accompanied by a Blizzard encounter (see the
-next column).
+monolith. In addition, there is a 50% chance that it is accompanied by a Blizzard encounter.
 
 **Black Slush (CR 7 or CR 10):** The caravan encounters a wide area of tainted snow and polluted
 effluent. This acts as an open Crevasse encounter (see page 12), though casting
@@ -263,6 +262,15 @@ never given a proper burial - known as the Lonely Maiden. Appearing as a beautif
 woman surrounded by swirling mists of snow and ice, the Lonely Maiden seeks to impose her own cruel
 fate upon the PCs, attempting to lure them away from the caravan to an icy death with her
 fascinating gaze. Once her victims are away from the caravan, she attacks.
+
+**During Combat** The Lonely Maiden casts [ice storm](ref/spell/ice-storm) on massed foes and
+targets individual male opponents with [eyebite](ref/spell/eyebite). In melee combat, she casts
+[cones of cold](ref/spell/cone-of-cold) followed by her freezing touch attacks.
+
+**Morale** The Lonely Maiden fights until destroyed, quickly melting until only a small pool of
+water remains.
+
+**XP:** 4,800
 
 **Pleasant Weather:** Temperatures are one category warmer (see page 63) for 1d4 days. Thanks to the
 good visibility and milder conditions, the caravan gains a +2 bonus on Security and Resolve checks.
