@@ -18,6 +18,7 @@ ability_modifiers = { strength = 2, dexterity = -2, charisma = 2 }
 size = "medium"
 speeds = { land = 5, swim = 40 }
 creature_type = "outsider"
+subtypes = ["native", "water"]
 senses = [{ sense = "darkvision", range = 60 }, { sense = "low-light vision" }]
 languages = ["Aquan", "Common"]
 bonus_languages = ["Aboleth", "Aklo", "Celestial", "Draconic", "Elven", "Gnome", "Sylvan"]

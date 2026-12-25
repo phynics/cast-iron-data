@@ -24,6 +24,7 @@ ability_modifiers = { strength = -2, constitution = 2, wisdom = 2 }
 size = "medium"
 speeds = { land = 30 }
 creature_type = "humanoid"
+subtypes = ["triaxian"]
 senses = [{ sense = "low-light vision" }]
 languages = ["Triaxian"]
 bonus_languages_any = true
