@@ -33,8 +33,8 @@ effects = [
   { label = "Target", value = "one object of up to 5 lb./level" },
 ]
 duration = "instantaneous"
-saving_throw = "Will negates (harmless) (object)"
-spell_resistance = "yes (harmless) (object)"
+saving_throw = "Will negates (harmless, object)"
+spell_resistance = "yes (harmless, object)"
 +++
 
 ::: statblock
@@ -46,8 +46,8 @@ Components: V, S
 Range: 10 ft.
 Target: one object of up to 5 lb./level
 Duration: instantaneous
-Saving throw: Will negates (harmless) (object)
-Spell resistance: yes (harmless) (object)
+Saving throw: Will negates (harmless, object)
+Spell resistance: yes (harmless, object)
 :::
 
 ### Greater Make Whole

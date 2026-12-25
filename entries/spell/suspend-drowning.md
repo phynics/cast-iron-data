@@ -28,7 +28,7 @@ casting_time = "1 immediate action"
 components = "V"
 range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
-  { label = "Targets", value = "one Medium creatures or smaller drowning creature/level, no two of which can be more than 20 ft. apart" },
+  { label = "Targets", value = "one Medium or smaller drowning creature/level, no two of which can be more than 20 ft. apart" },
 ]
 duration = "1 round/level"
 saving_throw = "Will negates (harmless)"
@@ -45,7 +45,7 @@ Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 round/level
 Saving throw: Will negates (harmless)
 Spell resistance: yes (harmless)
-Targets: one Medium creatures or smaller drowning creature/level, no two of which can be more than 20 ft. apart
+Targets: one Medium or smaller drowning creature/level, no two of which can be more than 20 ft. apart
 :::
 
 The affected creatures immediately - though temporarily - stop drowning and cannot suffocate or

@@ -15,7 +15,7 @@ kind = "none"
 +++
 
 **School** necromancy \[evil\]; **Level** 9\
-**Casting Time** 9 hours (only during the new moon)\
+**Casting Time** 9 hours (only during a new moon)\
 **Components** V, S, F (ring of standing stones empowered with necromancy that cost 25,000 gp to
 create via [Craft Wondrous Item](ref/feat/craft-wondrous-item)), sacrifice (18 living intelligent
 beings of the same type as the caster, sacrificed every 30 minutes during the ritual's casting time)\
@@ -23,10 +23,9 @@ beings of the same type as the caster, sacrificed every 30 minutes during the ri
 (religion) DC 31, 4 successes\
 **Range** touch\
 **Target** caster\
-**Effect** NUL\
 **Duration** instantaneous\
 **Saving Throw** none; **SR** no\
-**Backlash** The caster is reduced to -1 hp\
+**Backlash** The caster is reduced to -1 hp.\
 **Failure** The caster is immediately slain.
 
 ### Effect

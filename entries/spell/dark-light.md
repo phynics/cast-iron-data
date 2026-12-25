@@ -29,7 +29,8 @@ casting_time = "1 standard action"
 components = "V, S, M/DF (a pinch of Darklands earth)"
 range = "medium (100 ft. + 10 ft./level)"
 effects = [
-  { label = "Target", value = "all living creatures without light sensitivity in a 20-ft.-radius burst" },
+  { label = "Target", value = "living creatures without light sensitivity" },
+  { label = "Area", value = "20-ft.-radius burst" },
 ]
 duration = "instantaneous"
 saving_throw = "Fortitude partial"
@@ -46,7 +47,8 @@ Range: medium (100 ft. + 10 ft./level)
 Duration: instantaneous
 Saving throw: Fortitude partial
 Spell resistance: yes
-Target: all living creatures without light sensitivity in a 20-ft.-radius burst
+Target: living creatures without light sensitivity
+Area: 20-ft.-radius burst
 Descriptors: light
 :::
 

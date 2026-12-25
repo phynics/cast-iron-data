@@ -15,7 +15,7 @@ kind = "none"
 +++
 
 **School** divination; **Level** 4\
-**Casting Time** 40 minuets\
+**Casting Time** 40 minutes\
 **Components** V, S, M (initiate's blood), F (membership token), SC (at least 1 - the initiate - and
 at most 20)\
 **Skill Checks** Knowledge (local) DC 29, 1 success; Perception DC 29, 1 success; Perform (oratory

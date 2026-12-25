@@ -54,7 +54,7 @@ gravity sphere. See below for rules on the effects of high, low, and no gravity.
 Creatures that fall within the area of a gravity sphere spell take more damage from the fall if the
 gravity within is higher and less damage if the gravity within is lower. However, if the creature
 falls through a gravity sphere and continues to fall in a non-affected area, the rest of the fall
-damage is calculated normally. For instance, if a creature falls through 20 feet of a lowgravity
+damage is calculated normally. For instance, if a creature falls through 20 feet of a low-gravity
 sphere and an additional 30 feet outside the sphere, it would take 1d6 points of damage for the 20
 feet of low gravity plus 3d6 points of damage as normal for the 30 feet outside the sphere (for a
 total of 4d6 points of damage).
@@ -67,8 +67,6 @@ return to the top of the reverse gravity effect's area. If both gravity-altering
 could not feasibly take place simultaneously (at the GM's discretion), the gravity sphere spell
 supersedes the previous effect (if it's higher-level than the previous effect) or simply fails (if
 it's lower-level).
-
-**Sources:** People of the Stars pg 18
 
 **Standard Gravity (×1):** The gravity mimics that of Golarion.
 

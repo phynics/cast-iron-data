@@ -17,7 +17,7 @@ kind = "none"
 **School** transmutation; **Level** 9\
 **Casting Time** 90 minutes\
 **Components** V, S, M (9 doses of holy water), F (the complete
-[Book of the Damned](ref/magic-artifact/book-of-the-damned)\
+[Book of the Damned](ref/magic-artifact/book-of-the-damned))\
 **Skill Checks** Craft (books) DC 35, 3 successes; Knowledge (planes) DC 35, 3 successes; Spellcraft
 DC 35, 3 successes\
 **Range** touch\

@@ -26,7 +26,7 @@ casting_time = "1 standard action"
 components = "V, S, DF"
 range = "touch"
 effects = [
-  { label = "Area", value = "30-ft. rdius emanating from the touched point" },
+  { label = "Area", value = "30-ft. radius emanating from the touched point" },
 ]
 duration = "concentration, up to 1 round/level"
 saving_throw = "none"
@@ -44,7 +44,7 @@ Range: touch
 Duration: concentration, up to 1 round/level
 Saving throw: none
 Spell resistance: yes
-Area: 30-ft. rdius emanating from the touched point
+Area: 30-ft. radius emanating from the touched point
 Descriptors: fire, good
 :::
 

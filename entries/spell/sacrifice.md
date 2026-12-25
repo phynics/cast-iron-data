@@ -102,7 +102,7 @@ increased benefit from slaying 20 Hit Dice worth of creatures to pay for a 10-HD
 | --- | --- | --- | --- |
 |Treasures|100 gp/HD of target|+1|Equal|
 |Lives^[1](ref/spell/sacrifice#footnote-1)^|One living creature with HD equal to target|+2|200 gp/HD|
-|Body/Mind^[1](ref/spell/sacrifice#footnote-1)^|Reduction of ability scores by 1 reduced|+4|500 gp/point|
+|Body/Mind^[1](ref/spell/sacrifice#footnote-1)^|Reduction of ability score by 1 reduced|+4|500 gp/point|
 |Morals^[2](ref/spell/sacrifice#footnote-2)^|Alignment shifts one step toward target's|+6|1,000 gp/step|
 |Soul^[1](ref/spell/sacrifice#footnote-1)^|One permanent negative level|+8|2,500 gp|
 

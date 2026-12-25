@@ -33,7 +33,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "1 round/level (d; see below)"
+duration = "1 round/level (D; see below)"
 saving_throw = "none"
 spell_resistance = "yes (harmless)"
 +++
@@ -45,7 +45,7 @@ Level: 3: Alchemist, Arcanist, Bloodrager, Druid, Hunter, Investigator, Magus, R
 Casting time: 1 standard action
 Components: V, S, DF
 Range: personal
-Duration: 1 round/level (d; see below)
+Duration: 1 round/level (D; see below)
 Saving throw: none
 Spell resistance: yes (harmless)
 Target: you

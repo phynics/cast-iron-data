@@ -55,7 +55,7 @@ Descriptors: emotion, mind-affecting, pain
 
 > _[Hobgoblins](ref/race/hobgoblin) have access to the following spell._
 
-With a word and a gesture, you instill such apprehension about attacking you in your target that
-doing so causes it mental distress and pain. Each time the target makes an attack against you,
+With a word and a gesture, you instill such apprehension in your target that the thought of
+attacking you causes it mental distress and pain. Each time the target makes an attack against you,
 targets you with a harmful spell, or otherwise takes and action that would harm you, it takes 2d6
 points of nonlethal damage.

@@ -16,15 +16,15 @@ kind = "none"
 
 **School** necromancy; **Level** 8\
 **Casting Time** 80 minutes\
-**Components** V, S, M (a whip made of braided strips of skin flyed from the target), SC (at least 2
-and up to 7)\
+**Components** V, S, M (a whip made of braided strips of skin flayed from the target), SC (at least
+2 and up to 7)\
 **Skill Checks** Intimidate DC 31, 2 successes; Knowledge (planes) DC 31, 2 successes; Knowledge
 (religion) DC 31, 4 successes\
 **Range** close (25 ft. + 5 ft./character level of the primary caster)\
 **Target** one creature\
 **Duration** permanent\
 **Saving Throw** Will negates; **SR** yes\
-**Backlash** casters take 1 permanent negative level.\
+**Backlash** All casters take 1 permanent negative level.\
 **Failure** The casters are immediately shunted to a single place on the Shadow Plane that is
 anywhere from 5 to 500 miles (5d%) from Xovaikain, Zon-Kuthon's deific realm, as plane shift. Within
 1 round of arriving, the casters are attacked by a number of apostle kytons equal to the number of

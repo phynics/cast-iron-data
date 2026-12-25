@@ -32,7 +32,7 @@ casting_time = "1 standard action"
 components = "V, S"
 range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
-  { label = "Target", value = "one living creature/level, no two of which can be more thatn 30 ft. apart" },
+  { label = "Target", value = "one living creature/level, no two of which can be more than 30 ft. apart" },
 ]
 duration = "4d4 rounds (D)"
 saving_throw = "Will negates"
@@ -47,7 +47,7 @@ Level: 4: Bard, Mesmerist, Skald\
 Casting time: 1 standard action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
-Target: one living creature/level, no two of which can be more thatn 30 ft. apart
+Target: one living creature/level, no two of which can be more than 30 ft. apart
 Duration: 4d4 rounds (D)
 Saving throw: Will negates
 Spell resistance: yes
