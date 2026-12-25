@@ -25,9 +25,9 @@ blizzard ends, the deep drifts of snow it leaves behind are considered a Rough T
 
 **XP Award:** Award the PCs 3,200 XP for a blizzard encounter.
 
-**Crevasse (CR 6 or CR 8):** A rift in the terrain the caravan's path. There is a 50% chance that
-the crevasse is open and obvious, and a 50% chance that a crevasse is hidden by unstable ice, snow,
-or other terrain.
+**Crevasse (CR 6 or CR 8):** A rift in the ice blocks the caravan's path. There is a 50% chance that
+the crevasse is open and obvious, and a 50% chance that a crevasse is hidden by unstable ice or
+snow.
 
 If the crevasse is open, a DC 21 Security check is enough to devise a means of bypassing the
 crevasse. Doing so requires 1d6 hours of work + 1 hour per wagon. Casting
@@ -39,7 +39,7 @@ check.
 
 If the crevasse is hidden, the caravan must succeed at a DC 23 Security check to detect the
 hazardous terrain before the caravan blunders into it. If the check is successful, the caravan can
-bypass the crevasse as outlined above. On a failed check, the unstable land collapses under part of
+bypass the crevasse as outlined above. On a failed check, the unstable ice collapses under part of
 the caravan.
 
 If the caravan fails the check by 4 or less, one random wagon falls into the crevasse, and the
@@ -51,22 +51,23 @@ abandon the trapped wagon and continue on at normal speed.
 **XP Award:** Award the PCs 2,400 XP for an open crevasse, or 4,800 XP for a hidden crevasse.
 
 **Death from Below (CR 7 or CR 11):** **Creature:** A burrowing beast erupts from below and attempts
-to devour pack or draft animals. This could be a bulette (AC 20; hp 85; Attack +13; Damage 6d8); a
-remorhaz (AC 20; hp 85; Attack +13; Damage 6d8); or a young frost worm (AC 25; hp 145; Attack +19;
-Damage 10d8+5). Each time the creature makes a successful attack against the caravan, the caravan
-must succeed at a DC 22 Security check or lose a random wagon's draft team (or a random horse
-train). Once it seizes prey in this fashion, the creature retreats. A wagon without a draft team
-cannot move on its own; the draft team must be replaced with a new horse train. Alternatively, the
-wagon can be hitched to another wagon and team, but doing so reduces the entire caravan's speed by
-25% until the wagon receives a new horse train.
+to devour pack or draft animals. In the Outer Rim, the creature is a bulette (AC 20; hp 85; Attack
++13; Damage 6d8); in the High Ice, it is a remorhaz (AC 20; hp 85; Attack +13; Damage 6d8); and in
+the Boreal Expanse it is a young frost worm (AC 25; hp 145; Attack +19; Damage 10d8+5). Each time
+the creature makes a successful attack against the caravan, the caravan must succeed at a DC 22
+Security check or lose a random wagon's draft team (or a random horse train). Once it seizes prey in
+this fashion, the creature retreats. A wagon without a draft team cannot move on its own; the draft
+team must be replaced with a new horse train. Alternatively, the wagon can be hitched to another
+wagon and team, but doing so reduces the entire caravan's speed by 25% until the wagon receives a
+new horse train.
 
 **XP Award:** Award the PCs 3,200 XP for defeating a bulette or remorhaz, or 12,800 XP for defeating
 a frost worm.
 
-**Dragon Sighting:** The caravan sees a chromatic dragon flying through the sky some distance away.
-Fortunately, the dragon is far enough away that it poses no physical threat to the caravan at this
-point, but the sighting unnerves the caravan, which must succeed at a DC 17 Resolve check or it
-makes no progress for the rest of the day and gains 1 point of Unrest.
+**Dragon Sighting:** The caravan sees the white dragon Vegsundvaag flying through the sky some
+distance away. Fortunately, the dragon is far enough away that it poses no physical threat to the
+caravan at this point, but the sighting unnerves the caravan, which must succeed at a DC 17 Resolve
+check or it makes no progress for the rest of the day and gains 1 point of Unrest.
 
 **Erutaki Encampment:** The caravan comes across a small, semi-permanent encampment or village of
 nomadic Erutaki. Alternatively, this encounter could be with an isolated village of Snowcaster
@@ -104,8 +105,9 @@ N hamlet\
 **Base Value** 200 gp; **Purchase Limit** 1,000 gp; **Spellcasting** 2nd\
 **Minor Items** 1d6 (usually potions)
 
-**Dead (CR varies):** **Creatures:** The caravan encounters several bodies - either dead corpses or
-undead creatures. Determine the exact type of dead encountered on the following table.
+**Frozen Dead (CR varies):** **Creatures:** The caravan encounters several frozen bodies - either
+dead corpses or undead creatures. Determine the exact type of frozen dead encountered on the
+following table.
 
 |d% Roll|Frozen Dead|
 | --- | --- |
@@ -122,25 +124,25 @@ undead creatures. Determine the exact type of dead encountered on the following 
 \* In the High Ice, there is a 50% chance of encountering 2d4 hoarfrost spirits rather than
 frostfallen zombies; in the Boreal Expanse or at a Black Monolith, this chance is 100%.
 
-Most dead attack the PCs and ignore the caravan. The exceptions are the gangs of skeletons or
-zombies, which attack the caravan in CR 8 armies of two dozen human walking dead (AC 21; hp 100;
-Attack +15; Damage 10d6). Each character with the [channel energy](ref/ability/channel-energy)
-ability grants the caravan a +1 bonus on Attack checks made against these undead foes.
+Most frozen dead attack the PCs and ignore the caravan. The exceptions are the gangs of frostfallen
+skeletons or frostfallen zombies, which attack the caravan in CR 8 armies of two dozen human walking
+dead with the frostfallen template (AC 21; hp 100; Attack +15; Damage 10d6). Each character with the
+[channel energy](ref/ability/channel-energy) ability grants the caravan a +1 bonus on Attack checks
+made against these undead foes.
 
-**Development:** Anytime the caravan encounters dead bodies, the caravan must make a Resolve check
+**Development:** Anytime the caravan encounters frozen dead, the caravan must make a Resolve check
 (DC 15 for normal remains, DC 20 for undead). If the caravan fails this check, it takes a -2 penalty
 on Resolve checks for 1 week.
 
 **Treasure:** Any group of humanoid corpses, whether dead or undead, has a 50% chance of having 1
-cargo unit of trade goods preserved along with them. Dead animal remains or undead animals have no
-treasure.
+cargo unit of trade goods preserved in the ice along with them. Dead animal remains or undead
+animals have no treasure.
 
-**Herd Animals (CR 8):** **Creatures:** The caravan encounters a herd of elk, musk oxen, or other
-herd animal native to the region. The caravan can peacefully bypass the herd with a succesful DC 18
-Security check. If the caravan fails the check by 4 or less, it can wait 1d4 hours for the herd to
-move on without incident. If the caravan fails the check by 5 or more, the herd becomes aggressive
-and charges it (AC 21; hp 100; Attack +11; Damage 10d6). The herd attacks for 1d3 rounds before
-fleeing.
+**Horned Herd (CR 8):** **Creatures:** The caravan encounters a herd of elk, musk oxen, or woolly
+rhinoceroses. The caravan can peacefully bypass the herd with a succesful DC 18 Security check. If
+the caravan fails the check by 4 or less, it can wait 1d4 hours for the herd to move on without
+incident. If the caravan fails the check by 5 or more, the herd becomes aggressive and charges it
+(AC 21; hp 100; Attack +11; Damage 10d6). The herd attacks for 1d3 rounds before fleeing.
 
 If the caravan succeeds at the Security check by 5 or more, it brings down part of the herd, gaining
 5d6 units of provisions. If the caravan succeeds at the check by 10 or more, it can collect 10d6
@@ -152,42 +154,43 @@ check is successful, the caravan can add a free horse train at the end of 2 week
 
 **Hungry Predators (CR 7 or CR 8):** **Creatures:** A group of hungry animals catches the caravan's
 scent and begins tracking it, hoping to devour the caravan's travelers or draft animals. The
-predators might be a pack of wolves or dire wolves, a family of leopards, or a pair of grizzly bears
-or dire wolverines (AC 20; hp 85; Attack +13; Damage 6d8+3). Whatever their type, the predators flee
-if reduced to fewer than 30 hit points. The caravan can avoid this encounter with a successful DC 22
-Security check. Offering the animals 1d6 units of provisions grants a +2 bonus on this check, and
-each character with [wild empathy](ref/ability/wild-empathy) or the ability to
+predators might be a pack of wolves or dire wolves, a family of snow leopards, or a pair of grizzly
+bears or dire wolverines (AC 20; hp 85; Attack +13; Damage 6d8+3). Whatever their type, the
+predators flee if reduced to fewer than 30 hit points. The caravan can avoid this encounter with a
+successful DC 22 Security check. Offering the animals 1d6 units of provisions grants a +2 bonus on
+this check, and each character with [wild empathy](ref/ability/wild-empathy) or the ability to
 [speak with animals](ref/spell/speak-with-animals) adds an additional +1 bonus on the check.
 
-Alternatively, hungry predators can be magical beasts such as a trio of owlbears, a pair of winter
-wolves, or a single drake (AC 21; hp 100; Attack +15; Damage 10d6). This encounter can be avoided
-with a successful DC 23 Security check, but only characters with wild empathy can modify this check.
+Alternatively, hungry predators can be magical beasts such as a trio of snowy owlbears, a pair of
+winter wolves, or a single frost drake (AC 21; hp 100; Attack +15; Damage 10d6). This encounter can
+be avoided with a successful DC 23 Security check, but only characters with wild empathy can modify
+this check.
 
 **XP Award:** Award the PCs 3,200 XP for defeating animal predators or 4,800 XP for defeating
 magical beast predators.
 
-**Pleasant Weather:** Temperatures are one category warmer or colder, whichever is more beneficial,
-for 1d4 days. Thanks to the good visibility and milder conditions, the caravan gains a +2 bonus on
-Security and Resolve checks. In addition, the caravan's speed increases by 25% for the duration of
-the good weather.
+**Pleasant Weather:** Temperatures are one category warmer for 1d4 days. Thanks to the good
+visibility and milder conditions, the caravan gains a +2 bonus on Security and Resolve checks. In
+addition, the caravan's speed increases by 25% for the duration of the good weather.
 
-**Mirage (CR 8):** The caravan drivers and guides become obsessed with a mirage of a landmark and
-diverge from their course. The caravan must make a DC 23 Resolve check to realize they are chasing a
-mirage. This check can be made multiple times, but the caravan wastes 1d6 hours of travel time going
-the wrong way for each failed check. On a successful check, the caravan realizes the error but must
-make a DC 23 Security check to find the proper course again (+2 to the DC for each failed Resolve
-check). On a failed Security check, the caravan becomes further lost, wasting another 1d4 hours.
+**Polar Mirage (CR 8):** The caravan drivers and guides become obsessed with a mirage of a landmark
+and diverge from their course. The caravan must make a DC 23 Resolve check to realize they are
+chasing a mirage. This check can be made multiple times, but the caravan wastes 1d6 hours of travel
+time going the wrong way for each failed check. On a successful check, the caravan realizes the
+error but must make a DC 23 Security check to find the proper course again (+2 to the DC for each
+failed Resolve check). On a failed Security check, the caravan becomes further lost, wasting another
+1d4 hours.
 
-**XP Award:** Award the PCs 4,800 XP for encountering a mirage.
+**XP Award:** Award the PCs 4,800 XP for encountering a polar mirage.
 
 **Wanderers (CR varies):** **Creatures:** The caravan encounters a lone guide or trapper, or a small
-group of trappers, traders, or elves. Roll on the following table to determine the nature of the
-wanderers.
+group of trappers, traders, or Snowcaster elves. Roll on the following table to determine the nature
+of the wanderers.
 
 |d% Roll|Wanderers|
 | --- | --- |
 |01-50|1 trapper|
-|51-60|1d4 trappers or elves|
+|51-60|1d4 trappers or Snowcaster elves|
 |61-80|1 guide|
 |81-00|1 traveling merchant, 1 guide, and 2 trappers|
 
@@ -218,4 +221,4 @@ wreckage into a functional covered wagon or supply wagon with a DC 20 Security c
 unit of repair materials. If the caravan fails this check, the wreckage cannot be salvaged.
 
 There is a 25% chance that the wrecked caravan also contains 1d6 cargo units of trade goods. There
-is also a 25% chance that a wrecked caravan contains a Dead encounter.
+is also a 25% chance that a wrecked caravan contains a Frozen Dead encounter.
