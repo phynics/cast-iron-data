@@ -191,9 +191,15 @@ and weight for the armor type in question.
 caption = "Armor for Unusual Creatures"
 head = [
   [
-    { text = "Size", header = true },
-    { text = "HumanoidPrice Weight", header = true, colspan = 2 },
-    { text = "Non-HumanoidPrice Weight", header = true, colspan = 2 },
+    { text = "Size", header = true, rowspan = 2 },
+    { text = "Humanoid", header = true, colspan = 2 },
+    { text = "Non-Humanoid", header = true, colspan = 2 },
+  ],
+  [
+    { text = "Price", header = true },
+    { text = "Weight", header = true },
+    { text = "Price", header = true },
+    { text = "Weight", header = true },
   ],
 ]
 body = [
@@ -327,14 +333,18 @@ foot = [
 caption = "Armor and Shields"
 head = [
   [
-    { text = "Light Armor", header = true },
-    { text = "Price", header = true },
-    { text = "Armor/Shield Bonus", header = true },
-    { text = "Max Dex Bonus", header = true },
-    { text = "Armor Check Penalty", header = true },
-    { text = "Arcane Spell Failure Chance", header = true },
-    { text = "Speed30 ft. 20 ft.", header = true, colspan = 2 },
-    { text = "Weight^1^", header = true },
+    { text = "Light Armor", header = true, rowspan = 2 },
+    { text = "Price", header = true, rowspan = 2 },
+    { text = "Armor/Shield Bonus", header = true, rowspan = 2 },
+    { text = "Max Dex Bonus", header = true, rowspan = 2 },
+    { text = "Armor Check Penalty", header = true, rowspan = 2 },
+    { text = "Arcane Spell Failure Chance", header = true, rowspan = 2 },
+    { text = "Speed", header = true, colspan = 2 },
+    { text = "Weight^1^", header = true, rowspan = 2 },
+  ],
+  [
+    { text = "30 ft.", header = true },
+    { text = "20 ft.", header = true },
   ],
 ]
 body = [
@@ -460,14 +470,7 @@ body = [
     { text = "25 lbs." },
   ],
   [
-    { text = "Medium Armor", header = true },
-    { text = "Price", header = true },
-    { text = "Armor/Shield Bonus", header = true },
-    { text = "Max Dex Bonus", header = true },
-    { text = "Armor Check Penalty", header = true },
-    { text = "Arcane Spell Failure Chance", header = true },
-    { text = "Speed30 ft. 20 ft.", header = true, colspan = 2 },
-    { text = "Weight^1^", header = true },
+    { text = "_Medium Armor_", colspan = 9 },
   ],
   [
     { text = "Armored coat" },
@@ -602,14 +605,7 @@ body = [
     { text = "40 lbs." },
   ],
   [
-    { text = "Heavy Armor", header = true },
-    { text = "Price", header = true },
-    { text = "Armor/Shield Bonus", header = true },
-    { text = "Max Dex Bonus", header = true },
-    { text = "Armor Check Penalty", header = true },
-    { text = "Arcane Spell Failure Chance", header = true },
-    { text = "Speed30 ft. 20 ft.", header = true, colspan = 2 },
-    { text = "Weight^1^", header = true },
+    { text = "_Heavy Armor_", colspan = 9 },
   ],
   [
     { text = "Banded mail" },
@@ -733,14 +729,7 @@ body = [
     { text = "75 lbs." },
   ],
   [
-    { text = "Shields", header = true },
-    { text = "Price", header = true },
-    { text = "Armor/Shield Bonus", header = true },
-    { text = "Max Dex Bonus", header = true },
-    { text = "Armor Check Penalty", header = true },
-    { text = "Arcane Spell Failure Chance", header = true },
-    { text = "Speed30 ft. 20 ft.", header = true, colspan = 2 },
-    { text = "Weight^1^", header = true },
+    { text = "_Shields_", colspan = 9 },
   ],
   [
     { text = "Buckler" },
@@ -864,14 +853,7 @@ body = [
     { text = "45 lbs." },
   ],
   [
-    { text = "Extras", header = true },
-    { text = "Price", header = true },
-    { text = "Armor/Shield Bonus", header = true },
-    { text = "Max Dex Bonus", header = true },
-    { text = "Armor Check Penalty", header = true },
-    { text = "Arcane Spell Failure Chance", header = true },
-    { text = "Speed30 ft. 20 ft.", header = true, colspan = 2 },
-    { text = "Weight^1^", header = true },
+    { text = "_Extras_", colspan = 9 },
   ],
   [
     { text = "Armor spikes" },
