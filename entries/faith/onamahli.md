@@ -46,10 +46,3 @@ kind = "none"
 > 1. [extended](ref/feat/extend-spell) [mirror image](ref/spell/mirror-image)
 > 1. [insanity](ref/spell/insanity)
 > 1. [divide mind](ref/spell/divide-mind)
-
-## Description
-
-Once the herald of a departed goddess of beauty, Onamahli tore herself in half in a vain attempt to
-match impossible expectations and fled screaming incoherently. Onamahli is known now as the Twice
-Pure, and her two halves compete with one another to this day, contemplating the paradoxes of
-competing divine truths.

@@ -148,25 +148,6 @@ Plague (Evil), [Rage](ref/domain/destruction), [Wind](ref/domain/air)\
 >   [hide from animals](ref/spell/hide-from-animals)); these spells can no longer be used to affect
 >   animals.
 
-## Description
-
-The Gossamer King rejoices in spreading filth and decay, and his goal is nothing short of an
-incurable plague that infects all living things. Ghlaunder does not seek the world's destruction -
-indeed, without the living, contagion cannot take root, parasites cannot thrive, and diseases cannot
-proliferate. Instead, Ghlaunder revels in the world's sickness, and his followers infest communities
-as surely as any parasite, often in the guise of devout priests of other religions, while working to
-cultivate filth and fever. His cultists are indiscriminate in their targets - young, old, fit, or
-frail, it matters not - so long as they pass their affliction on to the next, then they to another,
-and like the candle held too close to the curtain, the world alights in infection and death.
-
-Ghlaunder takes the form of a bloated mosquito with a barbed proboscis, his engorged abdomen swollen
-with alien parasites. His home is a great swamp in [the Abyss](ref/rule/the-abyss), a quagmire where
-the backwaters of the Styx spread into a great sludge of marsh. The mothers of dying infants or the
-infirm often appeal to Ghlaunder, and the god sometimes grants respite from sickness. But woe are
-the gifts of the Gossamer King, for those who fight off their infections often wake from their
-fevered dreams to find their own lives were spared, while they were responsible for the contagion
-and resulting deaths of their closest loved ones.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

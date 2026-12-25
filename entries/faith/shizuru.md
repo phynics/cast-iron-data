@@ -168,36 +168,6 @@ Honor, Legend^[1](ref/faith/shizuru#footnote-a)^, [Light](ref/domain/sun),
 > - [Heroism](ref/spell/heroism) can be prepared as a 3rd-level spell
 > - [Sunbeam](ref/spell/sunbeam) can be prepared as a 4th-level spell
 
-## Description
-
-**Sources:** Faiths of Golarion pg 54\
-Shizuru is the perfect sovereign and the perfect warrior, encompassing the glory of Tian Xia. In
-ancient times, when dragons ruled the Tian empires, even the mightiest of them paid homage to
-Shizuru; when humans rose to make civilizations of their own, it was Shizuru who taught them her
-code of honor and her flawless swordplay. She rules with immaculate composure born from the
-confidence of an empress who has fought and won her own battles; Shizuru's reign is wise, measured,
-and just, for she has no need to prove herself to others or defend her pride.
-
-Yet for all her golden glory, a shadow lies upon Shizuru's joy. She loves the moon god
-[Tsukiyo](ref/faith/tsukiyo) with such devotion that when he was slain by his envious brother
-[Fumeiyoshi](ref/faith/fumeiyoshi), Shizuru convinced the god [Qi Zhong](ref/faith/qi-zhong) to
-return him to life. Tsukiyo was deeply affected by his death and revival, however, and returned as a
-god of madness as well as the moon. Shizuru found herself unable to fully understand her lover's
-transformation, and struggling to easily accept the changes in his personality and perspective.
-Today, she harbors fears that Tsukiyo might resent her actions, guilt that she might have acted
-against his interests, and grief that she cannot fully comprehend the person he has become. Though
-Shizuru still loves Tsukiyo deeply, she mourns the loss of the uncomplicated love they once shared,
-and castigates herself for her inability to embrace everything that Tsukiyo now represents,
-particularly since she is partially responsible for his transformation.
-
-Shizuru is usually depicted as a beautiful samurai in golden lamellar armor, as a regal gold-scaled
-dragon, or as both simultaneously. Signs of her approval include a golden flash of sunlight on a
-sword's blade, a single translucent carp's scale falling like a feather from the sky, and the
-calligraphic character for "dragon" appearing in spilled liquid or windblown debris. Her disapproval
-is signaled by sudden rust or dullness on a blade, armor cracking apart, or plants and wildflowers
-turning away from the source of disapproval as if the greenery were seeking the sun's warmth
-elsewhere.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

@@ -56,8 +56,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Duke of Claws is said to be using an ancient protean relic to develop a device with the power to
-drive mortals insane the moment they gaze at it.

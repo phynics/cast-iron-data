@@ -50,9 +50,3 @@ kind = "none"
 > 1. [false life](ref/spell/false-life)
 > 1. [lesser age resistance](ref/spell/age-resistance-lesser)
 > 1. [heal](ref/spell/heal)
-
-## Description
-
-Stygidvod, the Charnel Child, takes the form of a young human boy with luminous, jaundiced eyes.
-When viewed peripherally or in reflection, he instead appears as a twisted amalgamation of withered
-and rotting body parts.

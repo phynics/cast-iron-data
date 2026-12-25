@@ -63,24 +63,3 @@ kind = "none"
 > ### Traits
 >
 > - [Shaper of Reality](ref/trait/shaper-of-reality)
-
-## Description
-
-Over eons beyond mortal ken, many Eldest have been forced out of power or vanished into obscurity.
-Yet only one has managed to do both these things and still exert influence over both the First World
-and the planes beyond.
-
-The creature known as Ranalc - or more often Count Ranalc, for reasons long lost to history - first
-rose to power in the early days of the multiverse as a physical embodiment of primal darkness and
-the chaos of creation. Tall and gaunt, constantly wrapped in inky shadow, he was always difficult
-for the other fey lords to work with, his arrogance born from both power and the knowledge that, in
-the end, his domain of darkness would consume all things. Still, the other Eldest respected his
-strength and the necessity of chaos in fueling the fires of existence, which makes it all the more
-surprising that they eventually banded together to exile him from the plane entirely.
-
-What Ranalc did to rouse the ire - or self-preservation - of the other Eldest remains one of the
-First World's greatest mysteries, but it was at that point, millennia ago, that he was first given
-the appellation "the Traitor." Cast out onto the Shadow Plane, Ranalc shocked the others by refusing
-to be beaten, instead creating a stronghold within the darkness and embracing his new role as lord
-of exiles and betrayal. From his darkened realm, he continued to grant power to his followers and
-influence both the First World and Material Plane.

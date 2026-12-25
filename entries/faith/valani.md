@@ -66,20 +66,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 26\
-It is said that trees bend beneath the force of Valani's laugh and his wrathful roar can split the
-ground around him. Valani's hot temper is well known among the empyreal lords, and his peers respect
-him for his mastery over the forces of nature. Fireshaker understands that change cannot be
-forestalled and that growth requires destruction in order for goodness to take root in what was once
-evil soil.
-
-Valani is a massive figure, standing 10 feet tall with the thick arms and legs of a primate and the
-head of a boar. His wavy dark hair falls free under a crown of spiked grass and purple flowers. The
-skin left uncovered by ornate armor crafted from tiles of shell and obsidian is dark brown and
-ruddy, as if the light of a fire were always burning just beneath his flesh. When angered - which is
-often - his majestic features contort into an expression of awful rage. Aside from his wrath, Valani
-is also known for being a proud and wise father countless times over. Dozens of tribes on serene
-islands through the multiverse claim their blessings stem from being favored children of Fireshaker.

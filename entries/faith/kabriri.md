@@ -150,29 +150,3 @@ kind = "none"
 >   Kabriri can also apply the fiendish template to that creature. This requires the caster to
 >   double the normal material component cost or sacrifice a living humanoid as an additional
 >   material component of casting the spell.
-
-## Description
-
-> **Sources:** Book of the Damned pg 62, Book of the Damned - Volume 2: Lords of Chaos pg 18\
-> It is said that when the first humanoid (an elf, it so happened) to feed upon the flesh of his
-> brother died, he was reborn in the Abyss in the reeking bowels of a vast necropolis that the plane
-> created in his honor. This first ghoul abandoned his previous life and embraced his new undeath,
-> becoming the demon lord Kabriri. For his first few centuries of existence, he traveled among the
-> worlds of the Material Plane, sampling like a gourmand the contents of graveyards and spreading
-> the infectious "word" of his condition to any who would listen - in effect, infecting the
-> inhabitants of innumerable worlds with the first and strongest strain of ghoul fever. Yet wherever
-> Kabriri traveled, he took pains to avoid the burial grounds of elves, and did not spread his word
-> among their kind. Whether his restraint was due to a fragment of shame over his first act of
-> cannibalism or fear of confronting even a tiny fragment of the life he'd left behind, Kabriri left
-> the elven people alone. Repercussions of his avoidance continue to this very day, as the touch of
-> ghouls cannot paralyze elves. In contrast, other humanoids who succumb to the disease find their
-> ears growing long and pointed, as if in some cosmic mockery of the elven form.
-
-Kabriri appears as a muscular ghoul with pointed ears, sharp teeth, a long tongue, and pale gray
-flesh. His eyes are beady and red, his hands are talons, and his feet are hooves. (Strangely, the
-ghouls who revere him generally sport humanoid feet, while it is the ghouls of Leng who walk upon
-hooves.) His favored weapon is a two-headed flail of iron and bone, its twin heads made from skulls
-wrapped in strips of spiked iron. This weapon is capable of transforming those it strikes into
-ghouls, and causes the flesh of the living to rot away. Kabriri's breath can also transform the
-living into ghouls, and his gaze can instill an unholy cannibalistic hunger that can drive sane folk
-to go on murderous, gluttonous rampages.

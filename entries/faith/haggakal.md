@@ -30,14 +30,3 @@ kind = "none"
 **Symbol** Leering ogre face\
 **Sacred Animal(s)** Boar\
 **Sacred Color(s)** Tan, white
-
-## Description
-
-**Sources:** Gods and Magic pg 49\
-This disgusting ogre god is a horrible round-faced thing, the offspring of some evil deity and a
-debased giant. Few ogres are intelligent enough to recognize things such as gods, but those who do
-believe him to be a great ogre's face in the sky. When the moon wanes, they believe he has turned
-away from the world to mate with his twin sister (who shares his name, looks, and temperament),
-which the ogres celebrate by raiding, looting, and raping. The waxing moon is his sister's belly
-growing large with another child or Haggakal turning to look upon the world again (or both, as ogres
-keep no records and have trouble remembering how they told the story the last time).

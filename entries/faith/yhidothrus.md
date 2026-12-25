@@ -131,33 +131,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 105, Book of the Damned - Volume 2: Lords of Chaos pg 28\
-> Yhidothrus is a hideous demon lord associated with the negative aspects of time - aging, the
-> destruction of all matter via erosion, and entropy. Among humanity, Yhidothrus's cultists are
-> typically loners obsessed with the encroaching threat of old age; desperate to avoid their fate,
-> these few turn to blasphemy and demon worship as a means of escape. Many become
-> [liches](ref/template/lich) as a result of their obsession - a Yhidothrin lich typically appears
-> worm-eaten and moist compared to the typical specimen of that kind of undead. Others in his cult
-> avoid death by transforming into the monstrosities known as the
-> [worms that walk](ref/template/worm-that-walks) - either as the result of their obedience to the
-> demon lord (see _The Very Worm That Gnaws_ above) or through other fell rituals. Very few of these
-> cultists actively seek to contact Yhidothrus or call upon the worm's powers directly, as they fear
-> the immense demon lord just as their more sane kin would.
-
-Yhidothrus appears as an immense worm with oily, night-black flesh and a mouth that folds back to
-reveal a dozen hook-like ivory jaws surrounding a gullet ringed with countless teeth. None but the
-mad can claim to have seen what lies at the other end of the Ravager Worm's impossibly long body,
-and the accounts of such lunatics are not to be trusted - but nearly all of them seem to contain
-similar elements, suggesting that the farther one travels along Yhidothrus's body, the more ancient
-it grows. These rumors suggest that the far end of Yhidothrus remains rooted in a deep, forgotten
-Abyssal crevice where the qlippoth still rule and the concept of mortal sin, and thus the very idea
-of demonic life, has not yet penetrated. Scholars and philosophers have come to agree that this may
-be the most likely explanation - but if true, this explanation raises more questions than it
-answers. Was Yhidothrus originally a qlippoth lord, and is he, in fact, still a qlippoth lord at the
-far end of his body? If Yhidothrus were to break free from his source, would he be able to climb out
-of the Abyss entirely to encircle the Great Beyond itself? And perhaps most disturbingly, what of
-the mind-numbing rumors that what is believed to be Yhidothrus's body is nothing more than the tip
-of some unimaginably vast leviathan's tongue?

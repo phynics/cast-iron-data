@@ -50,8 +50,3 @@ kind = "none"
 > 1. [death knell](ref/spell/death-knell)
 > 1. [divine power](ref/spell/divine-power)
 > 1. [transformation](ref/spell/transformation)
-
-## Description
-
-Ruapceras, the Scarlet Promise, wears tarnished plate armor. An executioner's hood covers his horned
-head, but holes cut in the fabric expose his bestial, bloody maw and black, empty eye sockets.

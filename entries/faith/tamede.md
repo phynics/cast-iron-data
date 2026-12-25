@@ -52,9 +52,3 @@ kind = "none"
 > 1. [pox pustules](ref/spell/pox-pustules)
 > 1. [contagion](ref/spell/contagion)
 > 1. [harm](ref/spell/harm)
-
-## Description
-
-Tamede the Fungal-Hearted is served by fungus-wreathed daemons and infested petitioners. Her primary
-body is a cadaverous woman in rusted armor seated upon a pile of skulls, her exposed flesh bristling
-with fungal protrusions.

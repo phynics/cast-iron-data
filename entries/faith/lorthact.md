@@ -57,8 +57,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-Exiled from Hell to the Material Plane, Lorthact the Unraveler appears as a handsome devil in his
-true form, but he prefers to hide within the flesh and mind of a mortal host.

@@ -122,35 +122,6 @@ Demon (Evil), Resolve, Self-Realization (Strength)^[1](ref/faith/haagenti#footno
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
 
-## Description
-
-> **Sources:** Book of the Damned pg 56, Book of the Damned - Volume 2: Lords of Chaos pg 16\
-> Many believe that Haagenti, known in some circles as the Whispers Within (a conceit some inventors
-> and alchemists liken to a form of external but mysterious muse that manifests as soft voices in
-> the back of the mind) is among the least destructive and most reasonable of the demon lords. Of
-> course, this impression is largely smoke and mirrors, for Haagenti is as cruel and sadistic as any
-> demon lord. He simply masks his evil through alchemical creations and wondrous inventions that,
-> while seeming beneficial, subtly influence the development of a society toward destruction.
-> Transmuting lead to gold may seem like a financial miracle, but applied too often, it can destroy
-> a nation's or even a world's economy. The power to bring back the dead may seem like the ultimate
-> mercy, but most beings restored to life via Haagenti's gifts end up as sadists or demon-worshiping
-> villains. The greatest secret he has revealed to mortals is the method of transmuting lead into
-> gold using a [philosopher's stone](ref/magic-artifact/philosophers-stone) (a revelation he granted
-> the wizardly rulers of ancient Thassilon - that these rulers went on to become cruel and sadistic
-> tyrants can be no mere coincidence), but he is the author of other secrets as well, such as the
-> method of creating [retrievers](ref/monster/retriever) and the principles underlying drow
-> fleshwarping. Scholars believe Haagenti has been responsible for guiding many of humanity's
-> greatest minds to discover new methods of inflicting destruction and pain on each other.
-
-Haagenti has myriad forms and can change his appearance at will. He often appears as an especially
-attractive member of whatever race he interacts with, particularly in a shape that others will find
-seductive or pleasing to be around. Regardless of his form, he maintains a dark sense of humor and
-irony, incorporating some unsettling feature to reflect his demonic nature and mock the form he
-took. This could be obvious: horns, a hoofed foot, or demonic wings; it could instead be something
-more subtle, such as eyelids that blink sideways, fingernails on the undersides of his fingers, or a
-navel in the small of his back. In such cases, he might take pains to hide his "defect," only to
-reveal the truth after a victim has profited from the nefarious secrets Haagenti revealed.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

@@ -48,19 +48,6 @@ Wards\
 >
 > - [Tail Strike](ref/spell/tail-strike) can be prepared as a 4th-level spell
 
-## Description
-
-**Sources:** Dragon Empires Gazetteer pg 61\
-Nalinivati was the legendary first queen of Nagajor, who gave birth to the varied naga races in ages
-past. A powerful sorceress, Nalinivati used her own sorcery to ascend to godhood. Called the Queen
-of Nagas, Nalinivati is the goddess of sorcery and snakes, and is the patron goddess of the nagaji.
-Also known as the Serpent's Kiss, Nalinivati is a goddess of fertility as well, and has been
-romantically linked with [Daikitsu](ref/faith/daikitsu), though the two goddesses neither confirm
-nor deny the rumors. Her worship is most widespread in Nagajor, but sorcerers, nagas, smitten
-lovers, and snake cults throughout Tian Xia venerate her. Nalinivati appears as an immense naga with
-brilliantly colored hair and scales. She is often depicted in art as emerging from an egg, or as
-guarding a clutch of eggs.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

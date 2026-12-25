@@ -56,9 +56,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-Once a beautiful angel, Iaozrael fell completely to the evil the harbored deep in his heart when he
-reached out to touch [Sarenrae's](ref/faith/sarenrae) brilliant wings and found his own soul
-wanting.

@@ -126,32 +126,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 100\
-> Although he is considered the patron of the troll race, the demon lord greatly despises the
-> twisted giants that share his form. Even so, the trolls remain his strongest worshipers, the most
-> religious of which believe that Father Urxehl gifted them with regeneration so they could survive
-> his terrible rages and depredations. The fact that he despises them so instills within the troll
-> faithful a paradoxical need and drive to earn Urxehl's favor and respect. That he will never give
-> them to a troll matters not to the troll - the concept that one's father (even in such a spiritual
-> sense as this) could so hate his offspring only inspires troll worshipers to redouble their
-> attempts to please their abusive patron. Troll priests often prepare spells that both protect them
-> from fire and allow them to utilize fire as a weapon, primarily as a way for them to maintain
-> control of those they lead through fear.
-
-Urxehl appears as a towering horned troll, nearly 20 feet tall, with rust-red hide, a pale tan
-belly, and a long spiked tongue. He can command storms with ease and direct the flow and power of
-forest fires with a thought. He benefits from incredible regenerative capabilities, and bits of his
-flesh or drops of his blood that fall from his frame have a horrific tendency to grow into
-troll-like demons that serve his will. Urxehl's furious hatred of trolls extends even to his own
-form, and he often claws and tears at his face and body in a futile attempt to shape his visage into
-something other than that which he loathes. Yet his regeneration is more than a match for these
-brutal, self-inflicted wounds. Curiously, flesh shed and blood spilled via this self-harm do not
-grow into monstrous servants; instead, they swiftly rot away, producing a reek of corruption and
-decay powerful enough to cause blindness and extended nausea in those unfortunate enough to come
-near. Urxehl often takes advantage of this trait in battle when not directly facing foes in melee;
-since he and his demonic minions are unaffected by this poisonous miasma, the Trollfather often lops
-off fingers or rips out chunks of flesh deliberately to create areas of unbearable fetor on the
-battlefield that he then uses to his strategic advantage.

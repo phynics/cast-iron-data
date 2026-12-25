@@ -45,9 +45,3 @@ kind = "none"
 > 1. [arcane sight](ref/spell/arcane-sight)
 > 1. [phantasmal revenge](ref/spell/phantasmal-revenge)
 > 1. [weird](ref/spell/weird)
-
-## Description
-
-Rytara appears as a four-headed snake, with three eyes on each face. Through her third eyes, she can
-view the most frightening memory of those she meets - so that she may cause those fears to be
-relived.

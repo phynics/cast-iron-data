@@ -54,8 +54,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Red Reply wages war in the shared Revenant Court for the souls of the vampiric worshipers of
-Malebolge.

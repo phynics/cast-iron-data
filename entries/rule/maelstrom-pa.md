@@ -16,10 +16,6 @@ kind = "none"
 
 **Cat:** Outer Plane (chaotic neutral)
 
-**Desc:** The Maelstrom is a realm of boundless chaos, a churning void of land, sea, and everything
-else that can or could exist between, bordering all of the Outer Planes even as it seeks to devour
-them.
-
 **Sub:** The Borderlands, The Cerulean Void, Limbo
 
 ### Traits
@@ -55,22 +51,6 @@ combat.\
 use _[confusion](ref/spell/confusion)_ as a [spell-like ability](ref/umr/spell-like-abilities).\
 **Greater** You can invoke the pure chaos of the Maelstrom with a word. Once per day, you can use
 [word of chaos](ref/spell/word-of-chaos) as a [spell-like ability](ref/umr/spell-like-abilities).
-
-### Description
-
-The Outer Planes are surrounded by the Maelstrom, a vast, volatile, roiling thing that churns at the
-heart of reality. Conventional wisdom holds that the Maelstrom is the source of all reality, that
-portions of its liquid quintessence coalesced into the Outer Planes, and that it now erodes reality
-and recycles this quintessence back into the Positive Energy Plane. Doomsayers and pessimists
-suggest that this process isn't entirely efficient, and that each time a bit of potentiality is lost
-so that, in time, the ravenous grinding will consume all of reality.
-
-While some believe that the Maelstrom was the original (and only) plane of existence, enough
-evidence exists to suggest that the shell of the Outer Sphere, riddled with the fractures known as
-the Abyss, existed even before the primal chaos of possibility. Although some of the best clues to
-this mystery are found written in the protean language, the fact that the protean language muddles
-the definition between creation and destruction means that the truth of which came first may never
-be known.
 
 ### Exploration
 

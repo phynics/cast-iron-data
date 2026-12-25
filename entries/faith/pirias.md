@@ -56,8 +56,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The infernal duke known as the Whispering Vial is obsessed with weaponizing drugs to bring about
-destruction.

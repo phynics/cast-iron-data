@@ -40,10 +40,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 54\
-It is said that the Abiding Spire designed most of the structures that now stand on the mountain of
-Heaven. He has a special interest in building defensive structures, and is responsible for the
-upkeep of the Prime Vallation.

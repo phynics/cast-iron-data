@@ -45,8 +45,3 @@ kind = "none"
 > 1. [bear's endurance](ref/spell/bears-endurance)
 > 1. [divine power](ref/spell/divine-power)
 > 1. [transformation](ref/spell/transformation)
-
-## Description
-
-The so-called Horned King dwells within the deep forests of northwestern Lingshen in a hidden
-pagoda. He appears as a wiry, three-eyed [ogre mage](ref/monster/oni-ogre-mage) with seven horns.

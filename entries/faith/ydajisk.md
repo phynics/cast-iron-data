@@ -60,18 +60,3 @@ kind = "none"
 > ### Prestige Classes
 >
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-Ydajisk manifests as a skein of iridescent poetry outlining a massive serpent vaguely resembling an
-[izfiitar](ref/monster/protean-izfiitar), surrounded by a cloud of drifting symbols, sounds, and
-other sensory experiences manifesting and dissolving back into nothing. Despite Ydajisk's title,
-they eschew discrete sex or gender, their form shifting from moment to moment to suit their whimsy.
-Ydajisk holds a wealth of lost books, including copies of Tabris's collected works, The Withered
-Footsteps of the Dire Shepherd, and rubbings of the Codex of the Infinite Planes.
-
-Ydajisk's clergy wanders, chronicling the languages of dying civilizations, worlds on the edge of
-ecological collapse, and worlds threatened by divine conflict. Ydajisk's Library of Stolen Words
-occupies an island of stone orbiting the monstrous, star-sized Felikar's Whirlpool, meandering about
-in defiance of the devouring current. The library remotely feeds upon distant sources, transcribing
-knowledge into Ydajisk's collection of books, magically bottled words, and preserved sensations.

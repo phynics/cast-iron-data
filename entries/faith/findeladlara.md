@@ -41,12 +41,3 @@ Whimsy\
 > ### Traits
 >
 > - [Structural Knowledge](ref/trait/structural-knowledge)
-
-## Description
-
-**Sources:** Elves of Golarion pg 10\
-Though she represents art and architecture, she is more a deity of preserving existing traditions
-than inspiring innovation. Well-meaning but aloof, she disdains the work of the younger races and
-never answers the prayers of non-elves. She is always shown dressed in beautiful classically styled
-or archaic clothing, framed in an elaborate archway of mithral or living branches, and illuminated
-in the ruddy glow of a sun just below the horizon.

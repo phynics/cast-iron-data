@@ -168,29 +168,6 @@ Undead\
 > - [Summon Monster IV:](ref/spell/summon-monster-4) [Lacridaemon](ref/monster/daemon-lacridaemon)
 > - [Summon Monster V:](ref/spell/summon-monster-5) [Ceustodaemon](ref/monster/daemon-ceustodaemon)
 
-## Description
-
-**Sources:** Inner Sea Faiths pg 90\
-Unlike [Pharasma](ref/faith/pharasma), who has careful, fated plans for each mortal soul, Zyphus
-represents chance and the unexpected aspects of mortality. It's said that every accidental death
-adds to his strength, and that he may someday grow powerful enough to usurp Pharasma's place. Others
-preach that every soul he claims allows him a brief respite from his rage as he savors its former
-mortality, and that these shallow sips of life motivate him to keep reaching for more.
-
-Also known as the Grim Harvestman, Zyphus both loves and hates his worshipers, known as Zyphens. On
-the one hand, they constantly remind him of his divine nature, feeding his ego and furthering his
-goals in the mortal world. But the petty deity envies his followers' mortal lives, and resents them
-for having what he no longer has. Communication with his followers is brief, terse, and often full
-of bile, encouraging ruthless actions; any apparent kindness in him is merely a lull as he seethes
-with quiet anger before the next outburst. Some among his faithful believe that once he usurps
-Pharasma's place, he will allow all souls to wander the planes unsorted and reincarnate himself as a
-mortal with no memories of his prior existence.
-
-Zyphus appears as a gloomy figure clad in hooded black robes decorated with bones. His face is a
-gaunt, pale nightmare with a distended, screaming mouth and hollow eye sockets grown over by
-translucent membranes of skin. He wields a heavy pick reputed to be made from his mortal body's
-bones. Zyphus's feet are hidden beneath his robes, and he never leaves tracks when he passes.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

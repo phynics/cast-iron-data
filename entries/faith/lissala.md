@@ -65,20 +65,6 @@ Language, Leadership, Legislation (Law), Legislation (Rune), Memory, Sovereignty
 >   [Kyton Evangelist](ref/monster/kyton) - LE (extraplanar),
 >   [Dark Naga](ref/monster/naga-dark-naga) - LE
 
-## Description
-
-**Sources:** Inner Sea World Guide pg 235\
-Lissala was a goddess of runes, fate, and the reward of service, a being of harsh duty and obedience
-who rewarded her followers well. Her faith was strongest in the ancient empire of Thassilon, and
-shrines and temples to her can still be found hidden in remote Thassilonian ruins in Varisia and
-Belkzen. As Thassilon grew more decadent, so did Lissala's faithful - her cult was known for its
-flagellations, mortifications of the flesh, and extravagant "Feasts of Sigils" on high holidays.
-
-**Sources:** Planar Adventures pg 174\
-Lissala is the goddess of harsh duty, fate, obedience, and runes, but her time on Golarion has long
-since passed. With the fall of the empires of Azlant and Thassilon, her worship all but vanished for
-thousands of years, and only recently has it been rekindled in the Inner Sea region.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

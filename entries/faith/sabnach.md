@@ -55,8 +55,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Forgemaster of the Living creates obscene devices from the very souls of the damned. These
-undulating constructs range from vehicles to weapons to entire fortresses.

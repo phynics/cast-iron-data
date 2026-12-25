@@ -41,9 +41,3 @@ Revelry\
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 54\
-Contests, feats of strength, and athletics are the purview of Marishi. Her followers encourage
-boisterous competition and fair bouts.

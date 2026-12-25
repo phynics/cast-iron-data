@@ -67,17 +67,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 28\
-Ylimancha watches over the coastlines of the world and battles with [Pazuzu](ref/faith/pazuzu) for
-dominion over the souls of those beings who call the sky their home. Her conflict with the King of
-the Wind Demons began at the dawn of time when she and Pazuzu fought for the souls of winged beings
-as they sprang into existence. Ylimancha bitterly resents each race lost to Pazuzu's corrupting
-influence.
-
-The empyreal lord of coasts has two forms. One is that of a woman with the head of an osprey. In
-this form she carries a teak longbow strung with gold. Her other form is that of a 4-foot-tall pure
-white seagull with the head of a beautiful Varisian woman with short dark hair. Ylimancha can speak
-in both forms, and her words always carry with them the quiet echo of crashing waves.

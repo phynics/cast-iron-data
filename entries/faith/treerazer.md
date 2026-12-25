@@ -56,12 +56,3 @@ kind = "none"
 > All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they
 > grant are less complex than those granted by demon lords, manifesting as
 > [spell-like abilities](ref/umr/spell-like-abilities) usable twice per day each.
-
-## Description
-
-Treerazer, the self-styled Lord of the Blasted Tarn, was once the favored minion (some even say
-child) of [Cyth-V'sug](ref/faith/cyth-vsug). After a failed attempt to wrest Cyth-V'sug's crown away
-from him, Treerazer fled to the Material Plane. There he appeared in the realm of Kyonin, abandoned
-when the elves fled Golarion, and corrupted that land into a swampy realm more to his liking. When
-the elves retuned to reclaim their ancestral home, Treerazer lost the resulting war, but he retained
-a portion of southern Kyonin as his realm - the swamp now known as Tanglebriar.

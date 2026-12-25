@@ -170,45 +170,6 @@ worshiped on the winter solstice)\
 > - [Summon Monster IV:](ref/spell/summon-monster-4) [Choker](ref/monster/choker) (extraplanar)
 > - [Summon Monster V:](ref/spell/summon-monster-5) [Shadow Mastiff](ref/monster/shadow-mastiff)
 
-## Description
-
-> **Sources:** Inner Sea Gods pg 109\
-> Norgorber is one of the Ascended, a mortal who triumphed in the Test of the _Starstone_ and took
-> the mantle of the god of killers and spies. Little is known of his life as a mortal, for he has
-> concealed this information so others can't use it against him - possibly murdering those who knew
-> him. He has wiped knowledge of his past from even the memories of the other gods, becoming an
-> enigma to all. Only his most favored worshipers know enough about his goals to help bring his
-> plans to fruition in the world, and sometimes he wipes the knowledge from their minds when their
-> tasks are done to better preserve his secrets. Some sages believe that if Norgorber's true nature
-> were discovered, he would be undone - perhaps as a side effect of his passing the Test of the
-> _Starstone,_ or perhaps as fallout from some sacrifice he made for greater power. He is subtle,
-> devious, and cunning, a cold killer who hides in shadows and trades on his power and information.
-> He is a master of secrets, a true gamesman, and he welcomes all into his church - for eventually,
-> all have secrets for which they would kill.
-
-In artwork, Norgorber is most often represented only by his holy symbol: a featureless black mask,
-often polished to a mirror sheen. Some artists evoke his presence with a black mask-like badge or an
-empty black glove, and worshipers have been known to nail a black glove to a door as a warning to
-someone who has offended the cult. He is sometimes shown as an invisible man dressed in the garb of
-a thief, or a hooded, spectre-like figure with an obscured face and sinister black gloves. Those who
-try to paint or sculpt him as a recognizable figure, even if the image is purely from the artist's
-imagination and not based on any knowledge or insight, find their hands fumbling and their work
-increasingly erratic. If they persist, their motor control is often permanently afflicted. Wiser
-priests of his church say this is because if the god blotted out only accurate depictions of him,
-mortals could deduce his true appearance by determining what they are not allowed to paint, so
-instead he hinders all attempts to portray his visage. When he manifests to mortals, he appears to
-be a normal human dressed in brown and black, of average height and build, always with his face
-concealed or entirely invisible, and vaguely threatening even when speaking pleasantly.
-
-Norgorber has four aspects, all of them sinister. He is the Reaper of Reputation, god of secrets;
-the Gray Master, god of thieves; Blackfingers, god of poisons; and Father Skinsaw, god of murder.
-Members of Norgorber's cult usually align themselves with one of his four aspects, though some
-temples venerate all of them. The faithful are all Sons and Daughters of the Mask, and the different
-branches of the church might work together toward some secret plan orchestrated by the god and his
-direct agents, though in many respects they operate like four distinct churches of different
-deities. The faithful mask themselves and hide their identities from their fellow congregants as
-scrupulously as they do from their victims.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

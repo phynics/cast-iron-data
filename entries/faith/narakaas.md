@@ -58,25 +58,3 @@ kind = "none"
 >
 > - [Mortal Usher](ref/pclass/mortal-usher)
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-A composite entity, Narakaas is born from the untold pieces of souls cleaved off as mortals grew and
-discarded parts of themselves. They reflect personal choices, sacrifice of self, and countless
-little deaths that come before a soul finally arrives in the Boneyard. They understand that a broken
-thing - especially one repaired - is not less valuable but simply different, and sometimes even more
-precious for the history it now embodies. In mortals, such personal change is difficult and almost
-always accompanied by physical and emotional pain, and many souls wind up straddling two extremes or
-failing to complete their transformation before they die. The Cleansing Sentence offers such souls
-the option to endure terrible pain or perform onerous tasks to prove their commitment to redemption
-or damnation. They are also the psychopomp who judges good mortals driven to terrible deeds by their
-beliefs and convictions and tests their mettle to see where their souls truly belong.
-
-Narakaas represents the acceptance of pain and the growth it fosters; they don't revel in pain, and
-entities that do - such as [kytons](ref/family/kyton) - are anathema to the Cleansing Sentence.
-Shockingly optimistic given their purview, Narakaas believes in the power of redemption, and they
-have turned a number of kytons to the Boneyard's cause. The Cleansing Sentence manifests as an
-androgynous, humanoid form with stag-like legs, assembled from thousands of smaller pieces held
-together by a golden light. Nothing beyond simple, expressionless eyes and tear-stained streaks mar
-their otherwise featureless face. Their divine realm, Menagerel, is likewise patchwork, assembled
-from a thousand painful memories of home.

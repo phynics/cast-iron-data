@@ -40,9 +40,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 54\
-She of Ebon Wings is the empyreal lord of spies and stealth. Her agents use guile and shadow magic
-to infiltrate bastions of evil and bring back valuable intelligence.

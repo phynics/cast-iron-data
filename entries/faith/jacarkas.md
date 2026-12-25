@@ -50,8 +50,3 @@ kind = "none"
 > 1. [enthrall](ref/spell/enthrall)
 > 1. [charm monster](ref/spell/charm-monster)
 > 1. [wither limb](ref/spell/wither-limb)
-
-## Description
-
-Jacarkas, the Collector, rules the slave city of Awaiting Consumption, the grand marketplace of
-planar soul trade.

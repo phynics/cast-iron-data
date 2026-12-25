@@ -54,9 +54,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-An infernal fiend made of flame-shrouded rust, Rubicante is said to speak words of seeming sense and
-peace to his worshipers. He Who Grows Red was widely venerated in the fallen realm of Thassilon on
-Golarion.

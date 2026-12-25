@@ -56,8 +56,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The highest-ranking judge in Caina, the Unbroken Word condemns souls passing through the spires of
-the Eighth.

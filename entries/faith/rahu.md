@@ -46,9 +46,3 @@ kind = "none"
 > 1. [create food and water](ref/spell/create-food-and-water)
 > 1. [plundered power](ref/spell/plundered-power)
 > 1. [power word kill](ref/spell/power-word-kill)
-
-## Description
-
-Rahu appears as the severed head of an immense serpent, yet he remains capable of supernatural
-flight. His cult sees his work in every execution and every eclipse, viewing both as expressions of
-gluttony for life and light.

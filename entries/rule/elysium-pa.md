@@ -16,9 +16,6 @@ kind = "none"
 
 **Cat:** Outer Plane (chaotic good)
 
-**Desc:** Elysium is a place of bold deeds and fiery passions, where heroes clash and revel, and
-freedom is prized above all.
-
 **Sub:** The Promised Land, Realm of Heroes
 
 ### Traits
@@ -58,16 +55,6 @@ you (such as [dominate person](ref/spell/dominate-person)), at the beginning of 
 you can attempt a new saving throw against that effect as though you were initially exposed to it.
 On a success, the effect immediately ends. You can attempt a number of additional saves this way
 each day equal to 3 + your Charisma modifier (minimum 4/day).
-
-### Description
-
-Elysium is beautiful beyond any landscape of the Material Plane, teeming with rich and vibrant life.
-By day, a golden sun shines brightly down upon the emerald fields and azure seas, while by night,
-the sky is a sea of glittering stars escorting a silver moon on its journey. Nothing in Elysium
-knows much of restraint; its mountains stretch taller and its oceans yawn deeper than on any world
-on the Material Plane, accounting for some of the greatest extremes in elevation in all the Great
-Beyond. Yet these extremes are not limited by Material Plane realities: the tops of Elysium's
-tallest mountains have plenty of breathable air and its deepest oceans receive ample sunlight.
 
 ### Exploration
 

@@ -48,8 +48,3 @@ kind = "none"
 > 1. [calm emotions](ref/spell/calm-emotions)
 > 1. [freedom of movement](ref/spell/freedom-of-movement)
 > 1. [banishment](ref/spell/banishment)
-
-## Description
-
-He Who Walks Among the Gods supposedly traveled to the realms of all deities in Hell, visiting with
-them and learning their ways, before he achieved immortality.

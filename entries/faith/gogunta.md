@@ -118,27 +118,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 55\
-> Gogunta, goddess of the [boggards](ref/monster/boggard), is said to have begun her life as a
-> mighty [mobogo](ref/monster/mobogo). The boggards believe she became a demon lord by spending her
-> life slaughtering just the right creatures and feeding on just the right parts of their bodies.
-> Scholars of the demonic believe it more likely that she was instead a
-> [hezrou](ref/monster/demon-hezrou) in [Dagon's](ref/faith/dagon) service who ascended to the role
-> of demon lord by more traditional means. Certainly she favors the hezrous as guardians and lovers,
-> and she often sends them to guard or even lead boggard tribes on the Material Plane, especially in
-> the River Kingdoms, the Sodden Lands, and Varisia's Mushfens.
-
-Gogunta can appear either as an immense, multiheaded frog with many eyes and even more tongues, or -
-as in some boggard artwork - as an immense boggard queen. In truth, both of these appearances
-constitute her true form; she favors neither one over the other. In the form of a frog, she has the
-ability to unleash a soul-shattering croak that can carry for miles through swamplands, even seeping
-across planar boundaries to lure or drive mad those who hear it. This is the legendary song of the
-swamp, and few that listen to it are left unchanged, their thoughts increasingly obsessed with
-tracking down the source of the song to offer themselves to Gogunta as meals - or as something more
-unspeakable. When confronted by those she simply wishes to kill rather than feed upon or mate with,
-Gogunta can attack with her multiple acid-dripping tongues, her many fanged maws, and her sharp
-talons. Those swallowed by Gogunta spend ages in stasis in one of her many stomachs, and when she
-belches them up, it is as twisted, frog-like mutants who serve as her minions forevermore.

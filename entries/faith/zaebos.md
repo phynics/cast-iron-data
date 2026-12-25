@@ -55,7 +55,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-Eternally restless, Zaebos sees himself as an idle nobleman and delights in taking what he wants.

@@ -50,8 +50,3 @@ kind = "none"
 > 1. [extended](ref/feat/extend-spell) [mount](ref/spell/mount)
 > 1. extended [phantom steed](ref/spell/phantom-steed)
 > 1. [night terrors](ref/spell/night-terrors)
-
-## Description
-
-Geon, the Dancing Fiend, appears as a monstrous centaur with flaming hooves. He trains and rewards
-[Szuriel's](ref/faith/szuriel) mounted forces, and he frequently accompanies her armies.

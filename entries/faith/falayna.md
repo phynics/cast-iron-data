@@ -63,29 +63,6 @@ kind = "none"
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
 
-## Description
-
-**Sources:** Chronicle of the Righteous pg 12\
-Falayna exemplifies strength of arms and the intersection of combat with the bloom of womanhood,
-believing the two to be complementary rather than exclusive. Thousands of years ago, it is thought,
-Falayna represented only beauty and femininity, and was the consort of an empyreal lord who was
-master of weapons and martial training. Her mate, whose name has been lost to history, fell in
-combat against the minions of [Moloch](ref/faith/moloch). Falayna recovered her lover's sword from
-the teeth of Hell, and from then on she shone as Warrior's Ring.
-
-Falayna epitomizes feminine beauty. Though she can take many forms, she often appears as a
-fair-skinned woman with glossy brown hair and intense blue eyes. Her silk robes complement the
-silver breastplate beneath, and the empyreal lord carries her razor-edged longsword, Betrothal, with
-her always. Glittering rings of every imaginable hue bedeck Falayna's fingers; in combat, punishing
-strikes from her ringed fist complement the swings of her blessed longsword.
-
-Both male and female warriors pay homage to Falayna's skill, though most of her followers are women.
-Jewelers often seek to craft rings "worthy of Falayna's little finger," and squires in training look
-to Falayna for guidance. Brides, as well as girls on the threshold of womanhood, ask Falayna for her
-blessings.
-
-Falayna lives in the galena-walled Half-Empty Palace on the slopes of Heaven.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

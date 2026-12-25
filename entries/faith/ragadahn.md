@@ -74,20 +74,3 @@ kind = "none"
 > #### Cleric, Inquisitor, Oracle, Warpriest
 >
 > - [Tail Strike](ref/spell/tail-strike) can be prepared as a 4th-level spell
-
-## Description
-
-Many adjectives can describe Ragadahn, but "humble" is not one of them. Fond of titles, he is also
-called the Serpent King, the Water Lord, and even the Father of Dragons. This last is considered
-heretical by most metallic and chromatic dragons, yet many [linnorms](ref/family/linnorm) pay homage
-to him as their progenitor, and few of the great dragons - or anyone else - would dare enter the
-First World's deep seas and oceans without his permission.
-
-Ragadahn himself resembles an enormous, streamlined linnorm with flippers instead of legs, his
-scales a deep, shimmering blue-green. While his home is the deep trench-city of Karaphas, he claims
-all of the seas and lakes of the First World - and, to some extent, of the Material Plane - as his
-personal realm. All creatures who live in or enter deep waters are thus subject to his authority,
-though in truth he cares little for the dealings of ordinary fey or mortals, and few ever glimpse
-his majesty. That said, any land-dwellers wishing to speak with him are best advised to call his
-name from a sea cliff or peninsula rather than approach his home directly, lest they be accused of
-trespassing.

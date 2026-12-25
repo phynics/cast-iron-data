@@ -157,15 +157,3 @@ kind = "none"
 > - [Summon Monster IV:](ref/spell/summon-monster-4) [Shadow](ref/monster/shadow)
 > - [Summon Monster VII:](ref/spell/summon-monster-7)
 >   [Greater Shadow](ref/monster/shadow-greater-shadow)
-
-## Description
-
-**Sources:** Gods and Magic pg 52\
-Halflings consider Thamir the friend, minion, or slave of [Norgorber](ref/faith/norgorber) depending
-on how a particular tale of their "adventures" is told, though he usually plays the role of the
-overlooked assistant who is just as dangerous as his employer. He represents the darker side of
-[halfling](ref/race/halfling) life that appeals to certain elements - cutpurses, assassins, and
-mistreated halflings who have been pushed too far. Most good-hearted halflings don't like to talk
-about him, although the stories circulate among younger halflings. The fact that he shares his last
-name with the Primarch of Absalom is no coincidence, and the god has changed his name several times
-in the past to match that of the city's leader.

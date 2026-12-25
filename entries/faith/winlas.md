@@ -65,23 +65,3 @@ Loyalty, [Purity](ref/domain/protection)\
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 28\
-In his palatial quarters in the Great Library of Harmonious Scripture, Winlas maintains a massive
-tome detailing every sacred ceremony in existence, knowledge that he uses to counteract the evil
-done by profane observances.
-
-Winlas stands 11 feet tall and has skin the shade of unspoiled parchment. His white silk robe is
-impeccably clean beneath his heavy tunic of blue brocade trimmed in gold. A sweeping tapestry
-depicting countless religious rituals - each one minutely detailed in silver thread - hangs from his
-shoulders, and he wears a four-pointed crown of beaten gold. Depictions of the lord of ceremonies
-show him as an old man with a heavy tome in his arms.
-
-The Elder of Divinity teaches that religious ritual unites the faithful, and there is great power in
-numbers. Religious rituals are not distant prescriptions, but elements of worship passed down from
-the divine and shaped by pious mortals over the years. Winlas does not encourage loose
-interpretations of rituals or careless development of new rites. Instead, he and his agents
-communicate the importance of following religious doctrine to the letter and work to preserve these
-sacred rites in their entirety.

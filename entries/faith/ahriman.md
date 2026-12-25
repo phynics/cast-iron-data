@@ -114,35 +114,3 @@ kind = "none"
 >   and become cursed for a number of hours equal to your Hit Dice. The curse on these items causes
 >   nonevil creatures who carry one of the items to take a -1 penalty on saving throws against fear
 >   and insanity effects; the penalties for carrying multiple items stack.
-
-## Description
-
-> **Sources:** Book of the Damned pg 12\
-> Scholars say that when genies were brought to life, a shadow of destruction followed. This shadow
-> cast itself across the world, countering light and creation where it fell. Over countless
-> millennia, this spirit came to be known as Ahriman.
-
-Ahriman is a ruinous fiend who seeks to corrupt mortals' minds and works by spreading "wrong
-thought." He is a being of destruction, but that destruction does not need to be catastrophe or
-physical devastation alone. He delights in wrecking mortal governments, sowing schisms in religions,
-and breaking the bonds of family or clan by encouraging poor choices and self-destructive behavior.
-
-Ahriman rules the [divs](ref/family/div) from his throne in the realm of Ahermanabad, atop Mount Kaf
-on the edge of Abaddon. At least one permanent extraplanar portal connects this realm to the House
-of Oblivion in central Thuvia on Golarion; other portals may well link to additional monuments to
-Ahriman on other worlds. While Ahermanabad is a small realm, the [daemons](ref/family/daemon) of
-Abaddon leave the divs and their lord to their own devices. However, clashes still sometimes occur
-between daemons and divs, often resulting in the divs' retreat so as not to anger any of the Four
-Horsemen.
-
-Ahriman appears as a bestial fiend, his hands clawed like those of a tiger and feet taloned like
-those of a vulture. Oily snakes worm through his scarred black flesh, riddling their host and all
-near him with deadly venoms. Horns etched with ancient curses crown Ahriman's tigerlike face, and
-beyond a great maw filled with soul-rending fangs lies a gate to a realm of darkness rivaled only by
-oblivion.
-
-Ahriman's ultimate goal is to spread such oblivion. To further his immortal plots, he has spawned
-innumerable blasphemies, but the corrupted genie spirits known as divs are his most numerous slaves.
-Ahriman and his minions delight in influencing mortals to abandon wisdom in favor of destructive
-decisions. As ageless and patient as he is vicious, this force of ancient evil seeks to ease the
-world toward dissolution, one failure at a time.

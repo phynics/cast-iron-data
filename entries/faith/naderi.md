@@ -130,33 +130,3 @@ kind = "none"
 > - [Confusion, Lesser](ref/spell/confusion-lesser) can be prepared as a 1st-level spell
 > - [Crushing Despair](ref/spell/crushing-despair) can be prepared as a 3rd-level spell
 > - [Suffocation](ref/spell/suffocation) can be prepared as a 5th-level spell
-
-## Description
-
-Three centuries ago, as one of [Shelyn's](ref/faith/shelyn) divine servitors, Naderi learned that a
-pair of lovers in Taldor who had long entreated the Eternal Rose for protection were quickly losing
-hope. She appeared in person to them in the mist of a great waterfall, affirming love's
-transcendence over mortal obstacles. Further, to hearten the lovers, she explained that love is one
-of the few bonds that sometimes endures beyond the end of mortal life, drawing souls together in the
-afterlife. To her shock, the young lovers took her words quite literally; they embraced and threw
-themselves into the falls, giving her thanks for showing them a way to truly be together at last.
-
-This sacrifice propelled the dismayed Naderi - who had not intended to drive the lovers to their
-deaths - into godhood as the patron of suicide, especially for the cause of love. Her ascension
-burned away those elements of her nature not connected to this area of concern. Most forms of beauty
-ceased to touch her, though the beauty of love and the allure of tragic romance still called to her.
-Much of her capacity for true happiness was left behind as well, leaving her able to experience only
-bittersweet joy. Terrified of the changes she felt within herself, and believing she had betrayed
-Shelyn by accidentally turning two of her followers to her own worship and simultaneously driving
-them to suicide, Naderi fled Shelyn's realm.
-
-Shelyn pursued, not out of anger, but out of concern, but Naderi eluded her. Over the centuries, the
-Eternal Rose has repeatedly attempted to reach Naderi, for she feels the Lost Maiden's nature
-gradually taking on a darker cast and is determined not to lose another loved one the way she lost
-her brother [Zon-Kuthon](ref/faith/zon-kuthon). Meanwhile, the dark gods
-[Urgathoa](ref/faith/urgathoa) and [Zyphus](ref/faith/zyphus) court Naderi, hoping to encourage the
-flowering of the more nihilistic side of her personality. Naderi herself remains a precariously
-balanced figure, clinging to the memory of the light and love and beauty she experienced as Shelyn's
-servitor, while struggling with a growing conviction that love is only ever consummated in death,
-and a burgeoning fascination with the aesthetics of suicide. She appears as a dark-haired young
-woman with large, haunted eyes, clad in waterlogged white garments and carrying a dagger.

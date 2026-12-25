@@ -18,9 +18,6 @@ kind = "none"
 
 **Cat:** Inner Plane
 
-**Desc:** The Plane of Earth is a vast shell of stone and minerals shot through with tunnels and
-caverns that range from narrow squeezes to vast vaults capable of hosting entire worlds.
-
 **Sub:** The Eternal Delve, The Foundation
 
 ### Traits
@@ -57,39 +54,6 @@ effects.\
 [spell-like ability](ref/umr/spell-like-abilities).\
 **Greater** You can use [statue](ref/spell/statue) once per day as a
 [spell-like ability](ref/umr/spell-like-abilities).
-
-### Description
-
-The most fixed and stable of the Elemental Planes, the Plane of Earth is an effectively limitless
-domain of dirt, stone, and metals, its lightless depths crisscrossed by a network of interconnected
-tunnels and caverns. In primordial times, this plane was a single solid shell that barred all but
-the most acclimated or cunning species from entering. Since the Material Plane came into being,
-though, the essences of the other Elemental Planes - especially the adjacent shells of fire and
-water - have subtly influenced the Plane of Earth. The combination of planar convergences and the
-arrival of new inhabitants turned the Plane of Earth into the vast expanse of interlocking cave
-systems, bottomless crevasses, and bizarre, unique ecologies that it is today.
-
-Along the immeasurable border between the Planes of Earth and Fire, stoic
-[shaitan](ref/monster/genie-shaitan) genies maintain bustling outposts geared toward trade,
-exploration, and general maintenance of the Peerless Empire's borders. These stations' official
-orders from the empire's capital, the Opaline Vault, are to monitor for incursions of
-[efreeti](ref/monster/genie-efreeti) forces from the Plane of Fire, and most maintain at least a
-nominal defensive military force. In practice, the warring between the shaitans and the efreet is
-limited to a specific conflict between the Opaline Vault and the City of Brass, and in general,
-shaitans harbor no enmity for their fiery counterparts, and the two types of genies sometimes even
-work together when their interests align.
-
-Fully beyond the reaches of the Peerless Empire is the Blistering Labyrinth, where the elemental
-lord [Ayrzul](ref/faith/ayrzul) sleeps. The realm's deepest recesses also host cities of primeval
-architecture - experimentation sites that are home to some of the plane's oldest denizens: the
-[xiomorns](ref/monster/xiomorn-vault-builder-mythic). These elementals created such vast underground
-Vaults deep below the surface of many Material Plane worlds; on the world of Golarion, these Vaults
-lie in the realm of Orv, thousands of feet below the surface. Today, most of the xiomorns' enormous
-cities on the Plane of Earth lie abandoned, their inhabitants having moved on to expand their work
-throughout the Material Plane. Between the lands of the elemental lord and the shaitan empire's
-outer reaches, city-states, provinces, and nations rise and fall within the Plane of Earth's
-warrens. Despite the range of inhabitants, however, uncharted domains and untapped resources yet lie
-across much of this territory wedged between the two greater powers of the Plane of Earth.
 
 ### Exploration
 

@@ -75,21 +75,6 @@ kind = "none"
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
 
-## Description
-
-**Sources:** Chronicle of the Righteous pg 24\
-Soralyon's handsome form is formed from living marble. Mortal art depicts Soralyon in numerous
-different shades, from white to rose red, blue, or green, but his true form is of the purest black
-marble, which always glimmers softly as if lit from within.
-
-Those who guard ancient sites, particularly as self-appointed guardians, pray to Soralyon for the
-strength and perseverance to carry out their grave tasks, and Soralyon and his agents are constantly
-on guard against those who would defile sacred monuments. While the Mystic Angel sometimes favors
-researchers who show prudence and strong moral fiber, his agents quickly intercede when a mortal
-seeks to uncover, however unwittingly, a dangerous monument or evil bit of ancient lore - a trait
-that sometimes puts Soralyon at odds with preservationists such as [Bharnarol](ref/faith/bharnarol)
-or the caretakers of the Great Library of Harmonious Scripture.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

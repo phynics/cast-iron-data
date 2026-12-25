@@ -54,8 +54,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Lord of the Forgotten has no corporeal form and is instead an intensely malevolent spirit
-haunting areas where massive slaughters have occurred.

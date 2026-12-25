@@ -50,8 +50,3 @@ kind = "none"
 > 1. [darkness](ref/spell/darkness)
 > 1. [acid pit](ref/spell/acid-pit)
 > 1. [phobia](ref/spell/phobia)
-
-## Description
-
-Nalmungder, He Who Waits Below the Stairs, dwells in a lightless realm snaking below other
-harbingers' domains. He appears as a shapeless mass of darkness and teeth.

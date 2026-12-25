@@ -56,9 +56,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-It is said among infernal scholars that Eaqueo, known as the Finishing Knot, coaxed 6,666 rival
-fiends to commit suicide before wily [Barbatos](ref/faith/barbatos) elevated him to the rank of
-infernal duke.

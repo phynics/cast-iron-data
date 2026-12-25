@@ -94,23 +94,3 @@ kind = "none"
 >
 > - There are no clerics of the Green Faith; domains given are for Druids. The Green Faith is not
 >   headed by a deity, but is an order that worships and gains power from nature.
-
-## Description
-
-**Sources:** Faiths and Philosophies pg 10\
-The Green Faith is a multifaceted set of beliefs centered on the natural world which grew out of an
-ancient conflict between [druids](ref/class/druid) that worshiped different elemental aspects of the
-world. As a druidic belief system, it is shamanistic, but also has elements of the ecclesiastical in
-its strong hierarchy and an underlying current of worship of [Gozreh](ref/faith/gozreh). It teaches
-that all things are connected and that the natural changes of the weather, the world, and
-individuals over time are to be respected and celebrated rather than feared. Even death is just
-another change. The Green Faith is most prominent in Andoran, Nirmathas, Taldor, and Sevenarches in
-the River Kingdoms, but was once strongest in Sarkoris before that nation fell to the Worldwound.
-Though Sarkoris is believed by many to be the birthplace of the Green Faith, much of the Sarkorian
-druid's knowledge now lies hidden in the Worldwound or in isolated troves across the Inner Sea
-region.
-
-Members of the Green Faith typically recognize and accept that all things change in time, show
-impartiality among people, and try to protect the natural world from exploitation by humanoids as
-well as from defilement by the presence of undead, aberrations, and other unnatural forces. In
-addition to druids, barbarians and rangers are common followers of the Green Faith.

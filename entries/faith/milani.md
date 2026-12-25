@@ -205,33 +205,3 @@ kind = "none"
 >   If the result of the roll is 0, the caster can access no memories, either because he is not a
 >   reincarnated follower of Milani or because the goddess has not made his past lives' memories
 >   available.
-
-## Description
-
-Milani is relatively a new god, having ascended to full divinity only in the last century. Born a
-half-elf in a community of Forlorn elves over 2 millennia ago, Milani was raised to believe that the
-elves would one day return to restore true civilization to Golarion. When the demon
-[Treerazer](ref/faith/treerazer) attacked Kyonin and the elves did not return to stop him, she
-embraced her human heritage and used her skills as a ranger to strike at Treerazer's minions. For
-this, the living god [Aroden](ref/faith/aroden) blessed her and tasked her with protecting isolated
-human settlements. As Aroden's champion, she famously defended the common folk against monsters,
-barbarians, oppressive lords, and diabolists for nearly a century. In reward for her service, Aroden
-sainted her and restored her youth. She spent the subsequent centuries crafting visions to inspire
-mortals to greatness. Upon Aroden's death, bearing a tiny portion of the Last Azlanti's power and
-maintaining part of his realm allowed her to gain a foothold on divinity.
-
-Also known as the Everbloom, Milani is an outgoing goddess who still clearly remembers mortal life.
-Her religion is young and small enough for her to take a personal interest in the lives of her
-followers. Milani's ability to directly intervene in the mortal world is constrained, but she offers
-advice flavored with familiarity and jokes whenever she is able. She sees every object as a tool for
-fighting oppression, from a common [scythe](ref/eq-weapon/scythe) that can cut through binding ropes
-to a printing press than can subvert a tyrant's reputation. She also teaches that a common purpose
-makes the whole greater than the sum of the individual parts - whether that purpose is to start a
-revolution, drive out an unscrupulous lender, or just get through a rough spot in a marriage. A
-person must recognize and take advantage of her strengths, acknowledge and compensate for her
-faults, and push past despair to victory.
-
-Milani manifests as a half-elven woman in the prime of life with stark white hair and white swan's
-wings. She is usually dressed as a ranger, clad in homemade light armor made of leather and wood,
-and she carries a morningstar and shield. In art, she is usually shown breaking chains, slaying
-fiends, and leading peasants to overwhelm evil-looking knights.

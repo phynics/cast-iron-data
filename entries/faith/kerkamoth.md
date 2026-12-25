@@ -62,14 +62,3 @@ kind = "none"
 > ### Prestige Classes
 >
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-Although philosophers often confuse decay for the onslaught of entropy, the faithful of Kerkamoth
-understand that natural decay on both a visible and atomic level is key to a healthy multiverse.
-That which is empty has its own order and potential to form great things. Just as a toppling tree
-leaves space for new growth, so too does the deterioration and controlled demolition of civilization
-leave fallow realms just waiting to be filled by fresh innovation. For creation to continue, there
-must be regulated emptiness. Above all, these processes must be silently calculated, predictable,
-and systematic; the wanton destruction inflicted by the likes of [daemons](ref/family/daemon),
-[demons](ref/family/demon), and [proteans](ref/family/protean) threatens the entire process.

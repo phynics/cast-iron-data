@@ -40,9 +40,3 @@ kind = "none"
 > 1. [invisibility](ref/spell/invisibility)
 > 1. [modify memory](ref/spell/modify-memory)
 > 1. [repulsion](ref/spell/repulsion)
-
-## Description
-
-Most of the other tormentors barely notice invisible Shawnari, the One Out of Place, even as she
-works against them in subtle ways. She holds dominion over the anxiety of isolation and feelings of
-being alone.

@@ -154,33 +154,6 @@ kind = "none"
 > - [Summon Monster VI:](ref/spell/summon-monster-6) Fiendish
 >   [Giant Mosquito](ref/monster/mosquito-giant-mosquito)
 
-## Description
-
-**Sources:** Book of the Damned pg 43, Book of the Damned - Volume 2: Lords of Chaos pg 14\
-Despite his monstrously inhuman appearance, Deskari is neither a mere brute nor a mindless insect.
-He is a genius who has lived for thousands of years and understands the nature of mortal fears,
-sins, and souls. Just as a hive is willing to sacrifice drones and soldiers to destroy a dangerous
-invader or expand its territory, Deskari is willing to spend the lives of his minions, even allowing
-territorial losses if doing so helps him achieve victory in the long run. He thinks of himself as
-superior to other demon lords, especially those who began their route to power as mortal souls. As
-the spawn of two powerful demons, Deskari himself was never mortal, and as such he deems his origin
-to be "purer." He was always a demon and never anything else, and is thus superior to any demon lord
-who had a mortal life before becoming a demon.
-
-Cults of Deskari continue to prosper and cause problems in Brevoy, Mendev, and northeastern Numeria,
-but it is in the Worldwound itself that the presence of the Lord of the Locust Host can most
-strongly be felt. There, powerful demons lead armies of bickering fiends, and the land itself shakes
-in pain. Even far beyond the regions directly affected by the Worldwound, Deskari's cult is known
-and abhorred. His worshipers constantly seek to amass power and then use it to further their demonic
-patron's plans for domination over the Material Plane, one small town or realm at a time.
-
-Deskari's Abyssal realm, a horrific maze of chasms known as the Rasping Rifts, features many direct
-portals to the growing rift of the Worldwound. Deskari himself appears as an insectoid creature,
-humanoid above the waist and locust-like below, with wings made of swarming insects. He can breathe
-out a noxious acidic slime, poison those normally immune to toxins, and control swarms. He wields a
-terrible scythe known as the Riftcarver, a powerful weapon that can cause earthquakes and cut chasms
-in the ground.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

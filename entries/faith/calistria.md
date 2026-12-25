@@ -286,48 +286,6 @@ revenge or trickery)\
 > - [Summon Monster VIII:](ref/spell/summon-monster-8)
 >   [Hellwasp Swarm](ref/monster/hellwasp-swarm) - CE
 
-## Description
-
-**Sources:** Inner Sea Gods pg 29\
-Calistria is the most widely worshiped elven goddess on Golarion - an ancient deity with a long
-memory for old slights, at once mysterious, alluring, temperamental, and passionate. Although most
-of her worshipers are [elves](ref/race/elf), she is popular with other races as well, for at some
-point almost everyone has felt the fire of lust, engaged in trickery, or been driven to revenge. She
-is not so much a spiritual guide for the elven people as a cornerstone for their culture, never
-pushing them to act but always ready to assist when the time comes for action.
-
-The Savored Sting is a sultry manifestation of everything in elves that is fascinating to other
-races, attracting men and women alike with her raw sexual magnetism. Her beauty is typically
-characterized as sensual, desirable, and arousing, or described in more vulgar terms. Gazing on
-Calistria's clothed body, viewers wonder what she looks like naked; her nude form drives their
-curiosity to even more intimate places. Although she considers herself female, Calistria has been
-known to take on a male form that is attractive enough to make any mortal flushed and weak in the
-knees.
-
-She is mischievous, perplexing, devious, and silver-tongued, disarming her most powerful rivals with
-pretty words that, upon careful reflection, reveal themselves as humiliating insults. She
-"surrenders" by convincing enemies to hand over their weapons, leads suitors on for decades with
-hints of outrageous rewards, and outwits the most brilliant mortals as an afterthought. Though her
-sense of humor is rich and sharp, she considers silly jokes and crude pranks beneath one who can
-convey an hour's speech in one small gesture and a lifetime of emotion with a careful look. Lies are
-her meat and drink, half-truths are her favorite wine, and double entendres are a luscious dessert.
-
-Some mortals, unable to emulate or understand her shifting interests and allegiances, accuse
-Calistria of being evil, but in truth, she is simply amoral, eschewing right, wrong, and justice
-because she knows that the universe is not a fair place. If others choose to follow her path, so be
-it; if some are hurt by such a decision, she stands as a reminder that every creature has the
-right - and the responsibility - to avenge their injuries.
-
-Calistria is usually depicted as a beautiful elven woman wearing a figure-hugging black dress
-accented with gold, often with a black or golden silk drape falling from her arms or drawn
-seductively across her face. Her eyes are dark and mysterious, but sometimes flash gold with passion
-or anger. She is commonly shown with giant wasps, her favorite creature - for unlike bees, wasps can
-sting again and again without dying. In her male form she usually wears a masculine version of her
-normal shape, with black leggings and a loose golden jerkin and cape, eyes smoldering with barely
-contained passion. Depending on the views of the surrounding society, Calistria's worshipers are
-also not afraid of depicting her in more scandalous attire or situations, and sexually explicit art
-featuring the goddess is common.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

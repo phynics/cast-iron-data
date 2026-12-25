@@ -149,28 +149,3 @@ kind = "none"
 >
 > - [Blessing of Fervor](ref/spell/blessing-of-fervor) can be prepared as a 4th-level spell
 > - [Freedom of Movement](ref/spell/freedom-of-movement) can be prepared as a 4th-level spell
-
-## Description
-
-Kazutal, also known as Lady Jaguar, Mother Jaguar, and She of Grace and Might, was worshipped
-differently thousands of years ago. In ancient times, the Razatlani spread across Arcadia,
-subjugating other peoples and establishing their own rigid and tyrannical empire. The Razatlani
-prayed to Kazutal for strength in battle and protection from injury, much as people do today, but
-few considered her a goddess who cared at all for society or freedom. In this age of chaos and
-warfare, most of Kazutal's worship was focused on military might, until the catastrophe of Earthfall
-disrupted the grasp of the Razatlani Empire.
-
-After Earthfall, Kazutal's surviving clergy used their forces to help other survivors make it
-through the first few centuries of darkness. Since people depended upon their neighbors to survive,
-they called on Kazutal's strength to protect every member of the community, as the loss of one
-person could spell the death of the rest. Through these efforts, a stronger bond of friendship and
-family blossomed in Kazutal's church. She became a guardian among the ashes, a patron of defense
-instead of war. Her church grew during that dark time, as her followers sought to unite Arcadia's
-survivors in the far reaches where the Razatlani Empire had expanded ages ago.
-
-Kazutal recognizes the importance of improving connections and relationships within a community as
-the pinnacle of proper protection, for a society with strong community bonds can withstand the worst
-assaults. Her concept of community revolves around a sense of solidarity and responsibility; actual
-laws are of less importance, and the restraints of any oppressive dogma must be torn down. Kazutal's
-priests teach that only a free and open society can truly be strong: cultures that harbor internal
-hatreds will destroy themselves when placed under pressure.

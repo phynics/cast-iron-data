@@ -40,9 +40,3 @@ kind = "none"
 > 1. [detect thoughts](ref/spell/detect-thoughts)
 > 1. [mindwipe](ref/spell/mindwipe)
 > 1. [mass suggestion](ref/spell/suggestion-mass)
-
-## Description
-
-Considered by many to be the most methodical of the tormentors, Velgaas uses his abilities to sow
-doubt and uncertainty among those he encounters. Minds in the Dark twists good intentions into lies
-and bad behavior. He appears as a scaly human man with a forked tongue.

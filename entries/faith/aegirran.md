@@ -32,16 +32,3 @@ kind = "none"
 **Symbol** Spouting whale\
 **Sacred Animal(s)** Whale\
 **Sacred Color(s)** Blue, gray
-
-## Description
-
-**Sources:** Giants Revisited pg 54\
-The storm giant demigods Aegirran and [Skode](ref/faith/skode) are said to be forever wed but
-forever apart, separated by land and sea. Skode the huntress stalks the land with their three sons,
-seeking trophies but also the destruction of sinister forces that stalk the night. Aegirran is
-sailmaster and seadreamer, leading their nine daughters on endless voyages across and below the sea
-with their shell-encrusted fleet. Only at the turnings of the season may Aegirran and Skode reunite
-upon the shore as their children mark the changing weather. The three sons are the deadly fangs of
-the north wind that bite most keenly the forces of evil, and their daughters the alternately gentle
-and wild east, west, and south winds, bringing sun and rain to nourish the coasts and inland fields
-alike.

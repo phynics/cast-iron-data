@@ -49,19 +49,3 @@ kind = "none"
 > ### Traits
 >
 > - [Magic's Might](ref/trait/magics-might)
-
-## Description
-
-**Sources:** Inner Sea Gods pg 183\
-Yuelral guides her followers in respecting and working with materials of the natural world. Crafters
-who use natural, nonmetallic, non-refined materials pray to her for guidance and skill, and their
-work in such material as wood, bone, and raw gemstones has a primal yet appealing aesthetic. Those
-who wield magic, both druids and wizards alike, also count Yuelral as their patron.
-
-Yuelral is well known as being the member of the elven pantheon who openly welcomes half-elven
-worshipers. Many half-elves appreciate the welcoming nature of her faith and happily worship Yuelral
-both for her wisdom and for the connection they feel to their heritage. Others spurn what they see
-as a patronizing offer from a culture that believes itself so vastly superior to its half-breed kin.
-Even half-elves who vehemently oppose worship of the Wise have occasionally been known to
-mysteriously undergo a profound change of heart, however - typically upon connecting with their
-heritage through some important event or personal experience.

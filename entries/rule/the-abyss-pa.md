@@ -18,9 +18,6 @@ kind = "none"
 
 **Cat:** Outer Plane (chaotic evil)
 
-**Desc:** The Abyss is the realm of demons - a place infused with chaos and evil whose fissures have
-swallowed entire worlds.
-
 **Sub:** The Outer Rifts, Pandemonium
 
 ### Traits
@@ -58,12 +55,6 @@ Horror Adventures 114) as a [spell-like ability](ref/umr/spell-like-abilities) o
 **Greater** You can flood a creature's mind with horrific truths and the overwhelming chaos and evil
 from the Abyss. You can use [insanity](ref/spell/insanity) as a
 [spell-like ability](ref/umr/spell-like-abilities) once per day.
-
-### Description
-
-The Abyss is one of the largest of the Outer Planes, but it consists of numerous distinct ecosystems
-rather than a single roiling expanse. Each portion of the Abyss exists as a plane in its own right.
-The Abyssal reaches ruled by divinities are known collectively as Abyssal realms.
 
 ### Exploration
 

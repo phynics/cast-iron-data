@@ -59,18 +59,3 @@ kind = "none"
 >
 > - [Mortal Usher](ref/pclass/mortal-usher)
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-While most ushers concern themselves with death, Dammar fixates on life. A physical manifestation of
-the first resurrection magic, the Denied acts as monitor for all who would journey back to the
-mortal realm from the Boneyard and ensures that such passages are neither too frequent nor too easy.
-Concerned as they are with walking back from death, Dammar is also the usher of doctors, medicine,
-and, due to its long history of use in medical preparations, alcohol and those who produce it.
-Legends say Dammar created the hangover to grant mortals a peek beyond the veil.
-
-Dammar manifests as a portly, androgynous figure swathed in several layers of silk robes, who hides
-their face behind a veil. Six insectile legs emerge from beneath their robes, and while no arms
-normally emerge from the swirl of fabric encompassing them, Dammar can manifest dozens at a time to
-manage various tasks. This uncanny ability - along with their supposed fondness for cockroaches -
-earns the Denied their unofficial reputation as the usher of insects and creeping things.

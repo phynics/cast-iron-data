@@ -56,8 +56,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The scale-winged fiend called the Soothing Sun collects and studies unique texts written in
-nonexistent languages and artwork depicting mortals' nightmares.

@@ -164,31 +164,3 @@ Souls\
 > - [Faerie Fire](ref/spell/faerie-fire) can be prepared as a 1st-level spell
 > - [Calm Spirit](ref/spell/calm-spirit) can be prepared as a 2nd-level spell
 > - [Darkvision](ref/spell/darkvision) can be prepared as a 2nd-level spell
-
-## Description
-
-Untold millennia ago, the Prince of the Moon spent as much time roistering with the other gods as he
-did flying out to vanquish evil. He and his lover [Shizuru](ref/faith/shizuru) were the epitome of
-romantic love, and Tsukiyo's happiness inspired unquenchable envy in his brother,
-[Fumeiyoshi](ref/faith/fumeiyoshi). In a fit of rage, Fumeiyoshi murdered Tsukiyo, cutting a wound
-so deep that it left the moon forever scarred. Unwilling to accept her lover's death, Shizuru
-convinced [Qi Zhong](ref/faith/qi-zhong) to ply his greatest medicines undo death itself, and three
-nights later, life returned to the fallen god. For Fumeiyoshi's crime of fratricide and deicide, the
-other gods condemned him to live within his brother's grave, from which he would always envy his
-betters.
-
-Tsukiyo's death and rebirth changed him into a god of transformations and transitions, from those of
-the lunar cycle to the shepherding of souls to the afterlife. His personality changes gradually over
-time, ranging from coolly judgmental to brimming with quiet compassion. Despite occasional outbursts
-of passion, Tsukiyo is reclusive and even shy. This predilection shapes his divine undertakings; he
-rarely participates in monumental affairs, but he doesn't hesitate to connect with individual
-mortals to offer silent support in times of need. Despite his reserved demeanor, he is an unshakable
-advocate for the frightened, the lost, and the misunderstood - particularly those maligned by
-society for thinking or perceiving the world differently from their neighbors. Though this often
-takes him away from the light of mainstream civilization and the sun, his lover Shizuru seems to
-understand and provide him space, so that both can combat injustice in their own ways.
-
-Tsukiyo appears in art far less frequently than Shizuru, but when he does, it is as a Tian-Min man
-with long silver hair and a peaceful, understanding smile. His age often changes in symbolic
-reflection of the moon's phases. His green robes seem woven from flexible jade, and he wields a
-spear crafted from spun moonlight.

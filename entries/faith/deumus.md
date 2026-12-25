@@ -54,8 +54,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The empyreal lord [Ragathiel](ref/faith/ragathiel) once led a celestial army against the noble
-Deumus, burning most of his keep to the ground and nearly killing him.

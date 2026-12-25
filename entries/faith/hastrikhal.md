@@ -52,8 +52,3 @@ kind = "none"
 > 1. [flaming sphere](ref/spell/flaming-sphere)
 > 1. [wall of fire](ref/spell/wall-of-fire)
 > 1. [contagious flame](ref/spell/contagious-flame)
-
-## Description
-
-Hastrikhal, the Fires Within, appears as a young woman with a billowing cloud of greasy smoke as
-hair.

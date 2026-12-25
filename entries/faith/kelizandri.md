@@ -43,10 +43,3 @@ kind = "none"
 > ### Traits
 >
 > - [Affinity for the Elements](ref/trait/affinity-for-the-elements)
-
-## Description
-
-**Sources:** Planes of Power pg 6\
-The Brackish Emperor spends much of his time in hibernation before waking to claim territory and
-destroy all he finds. Few stand a chance against this immense draconic demigod composed of metal and
-crystal.

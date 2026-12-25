@@ -80,22 +80,3 @@ Memory, [Purity](ref/domain/protection)\
 > - [Andoletta's Consolation](ref/trait/andolettas-consolation)
 > - [Empyreal Focus](ref/trait/empyreal-focus)
 > - [Enemy of Delusion](ref/trait/enemy-of-delusion)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 6\
-In her mortal form, Andoletta stands 5 feet tall and has a stern, wrinkled face and kindly - but
-sharp - hazel eyes. Her gray hair is tucked into a sleek bun at the back of her head. She leans on a
-willow walking stick and wears a cape of glossy black crow feathers.
-
-Innocence and guilt are always clear in Grandmother Crow's eyes. She offers not a drop of mercy to
-the irredeemably wicked, but at the slightest hint of doubt in an evildoer's soul, Andoletta is
-there to light the hard but worthy path back to virtue. Her image can be found in courts, where her
-stern gaze pierces the souls of even the most hardened criminals, and in morgues, where her kindly
-countenance offers solace to the bereaved. Of all those she watches over, Grandmother Crow
-particularly favors children, seeing in them an unadulterated potential for goodness.
-
-Andoletta's cottage stands in the verdant Field of Opsimathy, near the summit of Heaven; feathers
-protrude from the plaster covering its walls, and it smells of fresh-baked bread. Visitors who show
-proper respect may see a garden of happy families and lost loved ones secreted behind the tidy
-cottage.

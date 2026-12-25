@@ -63,17 +63,3 @@ kind = "none"
 > ### Traits
 >
 > - [Shaper of Reality](ref/trait/shaper-of-reality)
-
-## Description
-
-While no one can claim to know the origins of the Eldest, the Lost Prince is persistently rumored to
-be the only one not from the First World. The nature of his birthplace - some world far distant on
-the Material Plane, a demiplane long since lost to the Maelstrom, or another reality entirely - is a
-subject of much whispered debate, as is the question of why he left, and when and how he might
-someday return.
-
-Whether or not it's his original form, the Lost Prince always appears to his subjects as a pale
-human man dressed all in black, with completely black eyes and a mess of unruly black hair. The only
-bits of color are the glowing red symbols that seem tattooed across his brow in a coronet-like band,
-or the similarly glowing 4-pointed star on the back of each hand. Despite being painfully gaunt, the
-Lost Prince has delicate features that might be handsome, if not for his constant frown.

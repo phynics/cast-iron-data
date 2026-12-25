@@ -267,35 +267,6 @@ Thought\
 > - Monks may use their _wholeness of body_ ability on a willing creature as a standard action. The
 >   monk must touch the target, and the target becomes [fatigued](ref/misc/fatigued) from this aid.
 
-## Description
-
-**Sources:** Inner Sea Gods pg 85\
-Irori was once a mortal man whose intense discipline allowed him to attain enlightenment and
-divinity through physical, mental, and spiritual perfection. He teaches that mastery of the self
-allows one to master the world, but paradoxically also purges one of desire to master the world.
-Countless others seek to follow his path, and he encourages them to challenge their minds, bodies,
-and souls in order to transcend their self-imposed limits. He is also a god of knowledge; his
-followers are keen students of history, for experience is key to understanding and there is much to
-be learned from the experiences of others.
-
-Irori knows that there's no single technique that works for everyone, and that every student must
-experiment and practice to find the best method for her. He is patient, forgiving, and serene,
-welcoming all who seek perfection as brothers and sisters. He is a teacher who leads by example
-rather than issuing reprimands and corrections. Meanwhile, he constantly tests his own limits as a
-deity, expanding his awareness and control without impinging upon the interests of others.
-Originating from distant Vudra, Irori has gained a diverse following across the Inner Sea region as
-those who seek discipline and self-perfection look to him for inspiration.
-
-Irori's followers rarely depict him in art because they believe that no icon can hope to live up to
-his perfect image. They describe him in poetry and prose as a flawless man, clothed in simple robes
-and wooden sandals, hairless save for a long braid. Beyond the Inner Sea region, his race often
-changes to reflect that of the artist; artists of the Inner Sea tend to depict him in ways that
-emphasize his exoticism. Irori sees no need to cloak himself in mystery or augment himself with
-divine power, so on the rare occasions when he manifests to mortals, he appears as a physically fit
-man matching his followers' descriptions, often sitting, kneeling patiently, or resting in a
-meditative pose. He's also been known to project a portion of his awareness into a statue, animating
-its face and speaking through it.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

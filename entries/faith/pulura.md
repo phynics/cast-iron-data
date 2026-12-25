@@ -68,26 +68,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-Pulura appears in the night sky in far northern regions, dancing amid swirls of multicolored light.
-Legend tells that her beauty is so extraordinary that she can appear to mortals only distantly;
-those who come too close are burned in the heat of her glory.
-
-Pulura appears as a lissome Tian woman with the poise of a trained dancer. Multicolored stars gleam
-among the flowing locks of her black hair, and her robes seem crafted from sheets of green and pink
-light rather than fabric, the garments flickering and pulsing with each of the Shimmering Maiden's
-graceful movements. Pulura's face is achingly lovely, her expression alluring but with a certain
-gravity about it. In battle, she wields a sling made from sighs and fires bullets of starlight at
-her enemies.
-
-Those who live in far northern climates often revere the Shimmering Maiden and believe that the
-aurora borealis portends her benevolent deeds. Pulura appears to comfort travelers far from home and
-those who feel alone or are lost in the vast northlands. Her agents often wander the snowy wastes to
-assist those who have become injured or lost during their travels. Pulura's followers tell stories
-of the constellations to help one another learn the night sky and to pass on tales of goodness and
-light.
-
-Pulura prefers the mortal realm to Elysium. She has a number of homes hidden within the
-constellations, and frequently visits [Desna](ref/faith/desna) when she requires counsel.

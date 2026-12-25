@@ -159,26 +159,3 @@ kind = "none"
 > - [Summon Monster IV:](ref/spell/summon-monster-4) [Celestial](ref/template/celestial)
 >   [Pegasus](ref/monster/pegasus)
 > - [Summon Monster V:](ref/spell/summon-monster-5) [Lunar Naga](ref/monster/naga-lunar-naga)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 8\
-Legend tells that benevolent marsh lights, used for guiding lost travelers to safety, danced in
-Elysium for countless millennia before one night coalescing into the graceful form of Ashava. Now
-the empyreal lord known as the True Spark dances in dangerous wilderness and lonely graveyards
-alike, leading lost spirits home.
-
-Ashava's every motion is light and unfettered; she moves like the wild wind across the plains. She
-stands 7 feet tall, and her olive skin holds a perpetual flush, as if she has been dancing outdoors
-for some time. Ashava's form is always obscured by shadows in the light; her features only shine
-clearly beneath the luminous moon. She wears a gown woven of starlight, and a wreath of colorful
-moss encircles her dark brow.
-
-When individuals die violently or unexpectedly, their spirits can become lost. Lonely ghosts and
-confused spectres become hypnotized by Ashava's dance and follow her as she leads them to their
-peaceful graves. Those who watch over dangerous areas where travelers can lose their way pray to
-Ashava for the safety of their guests.
-
-Ashava despises [will-o'-wisps](ref/monster/will-o-wisp) and goes out of her way to destroy the foul
-creatures. When not guiding spirits, Ashava lives in the moonlight of the Sparkling Fens on Elysium,
-at the base of the Mountain of Lingering Soulsong.

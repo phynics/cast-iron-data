@@ -64,10 +64,3 @@ kind = "none"
 > All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they
 > grant are less complex than those granted by demon lords, manifesting as
 > [spell-like abilities](ref/umr/spell-like-abilities) usable twice per day each.
-
-## Description
-
-Shamira specializes in the seduction of pure souls, and she often travels to the Material Plane in
-the guise of a priestess of a good faith to invade the dreams and secret lusts of mortals. She has a
-strange obsession with [Sarenrae](ref/faith/sarenrae) and her faith in particular; whispers that
-Shamira may be that goddess's wayward daughter are not tolerated among Sarenrae's devout.

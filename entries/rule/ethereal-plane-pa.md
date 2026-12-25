@@ -18,11 +18,6 @@ kind = "none"
 
 **Cat:** Inner Plane (Transitive)
 
-**Desc:** The Ethereal Plane is a ghostly place a hair's breadth from the realities of material
-existence - a realm of displaced dreams, nightmare horrors, potent emotion, untold phantoms, and
-wandering souls. It exists behind every other plane in the Inner Sphere, yet is its own unique
-place.
-
 **Sub:** The Ghost World, the In-Between, the Space Between Spaces
 
 ### Traits
@@ -60,13 +55,6 @@ can use [ethereal jaunt](ref/spell/ethereal-jaunt) as a
 
 ### Description
 
-The Ethereal Plane is a misty veil laid over existence - a ghostly world that connects all of the
-Inner Planes on a subconscious level. Those who visit this strange dimension find a realm that
-appears as a vast expanse of pale mist, lit by gently rising and falling waves of green luminosity.
-While rare, matter sometimes accretes in the mists, whether formed intentionally by creatures, shed
-from one of the Elemental Planes, or spontaneously manifested by the plane's roiling tides of
-emotion. Most of the Ethereal Plane is empty.
-
 Of all the Transitive Planes, the Ethereal Plane is the closest to the Material Plane, though still
 unreachable without potent magic. Those with the power to step through find the veiled existence of
 ethereality to be useful indeed. Ethereal creatures can perceive objects, terrain, and creatures on
@@ -75,19 +63,6 @@ Plane save for the supernaturally gifted. The ability to move through solid obje
 Plane gives an ethereal traveler incredible mobility, provided said traveler has a method of
 movement on this plane (see below). While traveling on the Ethereal Plane, a creature is
 insubstantial, invisible, and utterly silent to someone on the Material Plane.
-
-While it is most often used by mortals as a means to move incorporeally and unseen, the Ethereal
-Plane also serves as the launching point for souls, for it is here that they drift to upon death,
-joining the River of Souls to begin their journey to the Boneyard. Not all souls succeed at this
-journey, however; the Ethereal Plane is receptive to potent emotion, and souls that died without
-finding peace may linger in the mists for a time. Souls that become lost or are unable to move on
-due to extreme emotional trauma at the time of death may return to the Material Plane as
-[ghosts](ref/template/ghost), [spectres](ref/monster/spectre), [wraiths](ref/monster/wraith), or
-other bodiless undead, while others are called back to existence by
-[spiritualists](ref/class/spiritualist) to become [phantoms](ref/sidekick/phantom). Folklore
-sometimes claims that incorporeal undead and outsiders somehow straddle the Ethereal Plane and
-Material Plane, existing on both simultaneously, but ghosts and other incorporeal creatures in fact
-have no intrinsic ties to the Ethereal Plane and can exist anywhere in the multiverse.
 
 ### Exploration
 

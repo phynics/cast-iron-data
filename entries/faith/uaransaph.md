@@ -50,9 +50,3 @@ kind = "none"
 > 1. [create pit](ref/spell/create-pit)
 > 1. [extended](ref/feat/extend-spell) [fly](ref/spell/fly)
 > 1. [hungry pit](ref/spell/hungry-pit)
-
-## Description
-
-Uaransaph, the Creeping Pit, appears as an eyeless dragon oozing boiling black tar from his mouth.
-Shorn of his own wings, he has grafted onto his back dozens of others ripped from a wide range of
-flying victims.

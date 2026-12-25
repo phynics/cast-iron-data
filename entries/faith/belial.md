@@ -125,27 +125,3 @@ kind = "none"
 > ### Traits
 >
 > - [Flames of Hell](ref/trait/flames-of-hell)
-
-## Description
-
-**Sources:** Book of the Damned pg 35\
-Do what you will: such is all that impassioned Belial demands of their followers. Along with the
-titles given them by mortals - the Pale Kiss, Thorned Caress, Duke of Many Forms - the Lord of the
-Fourth goes by a number of aliases, most commonly Belhor, Jouvart, and Mechembuchus. Their variety
-of names merely suggests the diversity of their form, as few beings in the multiverse can match
-Belial as a seducer, creator, and deceiver.
-
-[Asmodeus](ref/faith/asmodeus) sought to create a beauteous figure to outshine all others in
-existence. Wisely understanding that no individual could be all things to all creatures, he granted
-his creation complete malleability of form, a body that shifted in response to the deepest desires
-of all who looked upon it. The result was terrible and insane, a thing of golden hair, heaving
-flesh, and luminous eruptions, which Asmodeus locked away for all time. In his second attempt, he
-withheld the boon of subjective transformation, granting his creation control over their shape along
-with a silver tongue so they might learn what those around them found most appealing and so become
-those things. This being he called Belial.
-
-Possessing one of the most incredible imaginations in Hell, Belial commands the respect and envy of
-the infernal elite. Aside from assuring continued excitement through millennia of hedonism, their
-creativity has spawned numerous deadly infernal weapons, perverse magic, and entire new races of
-devils. Although they possess an unrestrained flair for the dramatic, they care little for what they
-create; their attention and interests are as quick to change as their fluid form.

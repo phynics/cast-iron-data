@@ -133,27 +133,3 @@ kind = "none"
 > - [Animal Aspect](ref/spell/animal-aspect) can be prepared as a 2nd-level spell
 > - [Hold Animal](ref/spell/hold-animal) can be prepared as a 2nd-level spell
 > - [Aspect of the Stag](ref/spell/aspect-of-the-stag) can be prepared as a 4th-level spell
-
-## Description
-
-Though commonly worshipped among the elves of Golarion, Ketephys's power is strongest in Sovyrian,
-the secret ancestral home of elves, where they retreated after the Starstone struck in -5293 AR. The
-elves returned to Golarion in 2497 AR out of necessity when the demon
-[Treerazer](ref/monster/treerazer), Lord of the Blasted Tarn, moved into Kyonin after being exiled
-from the Abyss, threatening the sacred elf gate known as the Sovyrian Stone. The normally restrained
-Ketephys was livid to see the corruption of Kyonin's forests, as once-lush, green woods turned to
-poison and decay, and the earth rotted under the demon's influence. Ketephys personally led a team
-of expert archers as part of the battle to save Iadara, restore the forests, and drive Treerazer
-into the Fierani swamps. Though now returned to his normal peaceful state, Ketephys still swears to
-eliminate Treerazer and his influence from Golarion completely.
-
-Ketephys's influence is generally weaker on Golarion than in Sovyrian, but nevertheless many elves
-in Kyonin worship him. Elven rangers and hunters worship him almost exclusively, as do many smaller
-communities. Some non-elven hunters worship Ketephys, and the open-minded god accepts these
-followers so long as they respect nature appropriately.
-
-Ketephys appears as a russet-skinned elf with the eyes of a hawk, with hawk feathers in place of his
-hair. He wears a cloak of gray feathers, a simple hunting jerkin, and fur wraps around his ankles;
-his feet are bare. He is never without his two companions: a hawk named Falling Star and a dog named
-Meycho. He treats these animals as equals, not pets or servants, and when the three hunt together,
-each has equal say in their quarry.

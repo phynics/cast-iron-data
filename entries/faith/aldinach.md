@@ -146,38 +146,6 @@ kind = "none"
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
 
-## Description
-
-> **Sources:** Book of the Damned pg 15, Book of the Damned - Volume 2: Lords of Chaos pg 10\
-> Aldinach appears as a Colossal golden scorpion. Her claws are made of living crimson crystal and
-> have razor-sharp edges, and her face is hideously human, if unwholesomely colored. On her back
-> swarm countless smaller scorpions, members of her endless brood that she can send out to do her
-> bidding with but a thought. Her sting is particularly dangerous, for it injects six different
-> horrific supernatural toxins with each attack and has been said to be able to envenom even those
-> who normally count themselves as being immune to the effects of poison.
-
-Aldinach's cults are strongest in deserts, particularly in Osirion's wastelands and the remote
-reaches of Rahadoum, where her cultists work to seduce and corrupt that realm's godless citizens.
-Certain tribes of particularly violent [girtablilus](ref/monster/girtablilu) venerate her in
-hive-cities in eastern Osirion, where their strange traditions mix worship of Aldinach and
-[Rovagug](ref/faith/rovagug) into an unusual pantheon of arachnoid horror. In these cults, the
-leaders of her faithful are often [half-fiend](ref/template/half-fiend) girtablilu clerics. Those
-who fall prey to one of these desert-dwelling cults can look forward to an agonizing and lingering
-death, for a favored method of living sacrifice involves a painful combination of death by long
-exposure to the elements and periodic torments where the lingering demise is lengthened by
-tantalizing sips of life-giving water. By extending a victim's periods of thirst to agonizing
-length, the suffering soul is made to taste all the sweeter in death. Her worship is relatively
-unknown outside of Garund's desert regions; when she is worshiped elsewhere, it is typically by a
-lone cultist or fanatic.
-
-Just as the demon lord herself carries countless offspring atop her back, Aldinach is in turn one of
-[Lamashtu's](ref/faith/lamashtu) countless daughters, although since Lamashtu's ascension to
-divinity, the two have not associated overmuch. The same cannot be said of her and her sister
-[Areshkagal](ref/faith/areshkagal), with whom Aldinach is locked in an eternal war. Ever since
-Aldinach stole the Abyssal realm known as the Sea of Whispering Sands from her sister, forcing
-Areshkagal into exile in the desolate Blood Clefts, Aldinach has been forced to defend her desert
-realm from her sister's constant, increasingly desperate attempts to reclaim her lost territory.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

@@ -270,40 +270,6 @@ regional holidays\
 >   [Contagion](ref/spell/contagion) spells cast by Urgathoa's priests always use the caster's spell
 >   DC for the disease's secondary saves.
 
-## Description
-
-**Sources:** Inner Sea Gods pg 157\
-Urgathoa is an utterly amoral, hedonistic goddess, concerned only with satiating her own desires
-regardless of the consequences others suffer. Like [Desna](ref/faith/desna), she strives for
-experience and a full appreciation of the world - but her appreciation is utterly selfish. She was
-once a mortal woman with a tremendous appetite for life, one who rebelled against the notion of
-being judged by [Pharasma](ref/faith/pharasma) and losing the joys of living. Somehow in death she
-found the strength to tear herself from Pharasma's endless line of souls and return to Golarion,
-becoming a divine being and the world's first undead creature. Her existence is a corruption of the
-natural order; some say her first divine footprints upon the soil of the Material Plane birthed
-plague and infection, and that the first [shadows](ref/monster/shadow) and
-[wraiths](ref/monster/wraith) were born of her breath.
-
-The goddess's half-rotted form limits the sensations she can experience, so she makes up for this
-lack with gluttonous depravity - she's tasted the brains of human infants to savor their innocence,
-torn the heart from the last living member of a race just to feel the sensation of its hot blood on
-her hands, and inflicted boils and leprosy upon handsome princes just to see the unique patterns
-they form on royal flesh. To her, the dull existence of a dead soul is pointless and tedious
-compared to the vibrant intensity of mortal or undead sensation, and creatures should cram as much
-sensation into existence as possible. Asceticism is repugnant to her, and she particularly loathes
-those who follow the strict taboos of
-[the Prophecies of Kalistrade](ref/eq-misc/the-prophecies-of-kalistrade).
-
-Urgathoa is usually depicted as a beautiful, raven-haired woman from the waist up - much like her
-mortal self, though she's as pale as a hungry vampire. Her lower half is rotted and withered,
-decaying farther down until only blood-covered bones remain at her feet. When she walks, she leaves
-bloody, skeletal footprints. Although she sometimes manifests nude in the faithful's visions, she
-usually appears wearing a sheer red or black gown. From neck to toe, the gown is stained with
-hideous patches of black, brown, and red. On rare occasions, she assumes a monstrous shape similar
-to those of the hideous undead creatures known as
-[daughters of Urgathoa](ref/monster/daughter-of-urgathoa), with one huge arm covered in fanged
-mouths and a tail made of multiple fused spinal columns.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

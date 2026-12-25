@@ -41,9 +41,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 54\
-This wise lord endlessly seeks to improve the ways and works of civilization, whether through
-refining outdated practices or inspiring new generations to ever-greater deeds.

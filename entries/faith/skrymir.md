@@ -30,12 +30,3 @@ kind = "none"
 **Symbol** Coastline pierced by blades\
 **Sacred Animal(s)** Octopus\
 **Sacred Color(s)** Brown, silver
-
-## Description
-
-**Sources:** Giants Revisited pg 54\
-Matronly [Bergelmir](ref/faith/bergelmir) is the venerable and staid goddess of wisdom, history,
-family, and elders, while sly Skrymir is a witty wanderer, god of riddles, trickery, wanderlust,
-cleverness, and magic; the two are usually portrayed as siblings, cousins, or mother and son.
-Together, they represent storm giants' urge for discovery and wandering, yet also their innate roots
-to their families and the hearthstone.

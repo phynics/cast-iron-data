@@ -126,34 +126,6 @@ kind = "none"
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
 
-## Description
-
-> **Sources:** Book of the Damned pg 83, Book of the Damned - Volume 2: Lords of Chaos pg 22\
-> Not all who worship the sun do so with joy and kindness in their hearts. Those who venerate the
-> Shining Scourge do so out of fear or awe, and they view those who revere the sun out of admiration
-> or adoration as fools. Nurgal embodies the destructive aspects of the sun, and his minions walk
-> without fear in the full light of day. His lower body is that of a golden lion with a draconic
-> tail. Nurgal's head is that of a lion as well, and he can use the blinding light that spews from
-> his eyes and mouth to blind his enemies both physically and spiritually. His torso is deeply
-> tanned and masculine, and he is rarely seen without a heavy mace, the head of which appears to be
-> a miniature sun held in one four-fingered, taloned hand. This mace can deal horrific damage,
-> scorching flesh and drawing moisture from the body so that those slain by the weapon instantly
-> rise as sun-blackened undead slaves of the Shining Scourge.
-
-Nurgal's faith was quite strong in ancient Azlant, and in that era, Nurgal was more than a mere
-demon lord - he was a full-fledged deity whose militaristic cult held significant positions of power
-throughout the continent of that ancient empire. His clashes with his ultimate nemesis, the moon
-goddess [Acavna](ref/faith/acavna), were legendary. With Nurgal epitomizing the senseless brutality
-of warfare and Acavna personifying the necessity of defensive tactics against such onslaughts, one
-could not be faulted for assuming the two deities were equally balanced, one existing so the other
-could exist - much as how every coin has two faces, or in the way that darkness cannot exist without
-light. This assumption was shattered during the Eversiege of Aucharan. At its climax Acavna cut
-Nurgal in twain with her sword. The defeated deity howled as his unevenly bisected body tumbled into
-the gulf of the Maelstrom, his position of power among Azlant's gods forever destroyed. The lesser
-of his halves plummeted into Hell and became the infernal duke [Nergal](ref/faith/nergal), while the
-greater half, which retained the name Nurgal in its original spelling, fell into the Abyss and
-became a demon lord.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

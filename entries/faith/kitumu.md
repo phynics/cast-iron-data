@@ -29,11 +29,6 @@ kind = "none"
 **Sacred Animal(s)** Firefly\
 **Sacred Color(s)** Black, yellow
 
-## Description
-
-Kitumu is shaped like a firefly, its beetle wings spanning hundreds of feet. She sends plagues of
-carnivorous fireflies as she awakens, and only a human sacrifice will calm her again.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

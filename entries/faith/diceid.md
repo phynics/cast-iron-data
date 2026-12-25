@@ -51,7 +51,3 @@ kind = "none"
 > 1. [summon swarm](ref/spell/summon-swarm)
 > 1. [volcanic storm](ref/spell/volcanic-storm)
 > 1. [summon monster VI](ref/spell/summon-monster-6)
-
-## Description
-
-Diceid, the Empty Dawn, takes the form of a rotting primordial lizard.

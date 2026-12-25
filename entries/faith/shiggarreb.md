@@ -49,12 +49,3 @@ kind = "none"
 > 1. [aid](ref/spell/aid)
 > 1. [curse terrain](ref/spell/curse-terrain)
 > 1. [greater heroism](ref/spell/heroism-greater)
-
-## Description
-
-A huge drider-like monster with multiple arms and a deformed face that seems to split down the
-middle, Shiggarreb has mastered arcane magic and plays the role of messenger for the qlippoth lords.
-She is often associated with new qlippoth invasions of Material Plane worlds and has long crusaded
-with the qlippoth to reclaim lost Abyssal realms now held by demon lords. Wherever she leads these
-invasions, she pulls the influence of the deep Abyss with her, causing the area she inhabits and
-walks upon to twist and warp.

@@ -56,8 +56,3 @@ Wards\
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-An ancient fiend, the Rai of the Water Devils is an enormous tentacled beast with four eyes, a
-piscine head, and ram's horns.

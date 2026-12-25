@@ -54,8 +54,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-Refined and beetle-like, the Rasping Count attracts flies from countless worlds that transport the
-souls of the unburied.

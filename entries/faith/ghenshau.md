@@ -65,29 +65,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 13\
-Ghenshau once strove to understand every aspect of creation and to create perfect order and
-goodness. As the empyreal lord added more and more elements to his world equation, however, he
-realized that his efforts were futile. Ghenshau abandoned his work and instead learned to appreciate
-the elements of peace and tranquility that come with acceptance.
-
-At first glance, Ghenshau could be mistaken for a Tian peasant boy, often wearing a hat of woven
-rushes and simple linen clothes. The hat shelters his beautiful face and his level, serene gaze. His
-clothes bear elegantly embroidered trim depicting fantastic birds, foo creatures, and runes. He
-carries a pipe in his hand and a workman's axe tucked into his rope belt.
-
-Ghenshau and his followers do not hold civilization in contempt, but they do believe the unnecessary
-complications of society distract people from doing their best. An artisan who maintains a neat shop
-and works on one project at a time is much happier and more pleasing to Ghenshau than a harried
-worker in a disarrayed shop. Of course, Ghenshau realizes that the demands of life can force people
-into lives they are not happy with, simply so they and their families can keep body and soul
-together. He understands that such circumstances are not always avoidable, and sends his agents to
-help such flustered individuals find a way out of their dreary responsibilities.
-
-The pastoral fields and beaten trails of Heaven are home to Ghenshau, but he can be found sleeping
-on the banks of Heaven's crystalline rivers or daydreaming in a wooded thicket as often as he is met
-on the road, where he's always ready to stop and share tales with a stranger over a drink and a
-smoke.

@@ -59,17 +59,3 @@ kind = "none"
 >
 > - [Mortal Usher](ref/pclass/mortal-usher)
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-Vonymos is born from the overwhelming grief mortals experience in the wake of loss, and they embody
-both the positive and negative things that can grow from that mourning. They represent depression,
-isolation, and desperation, but also glorious last stands and renewed vigor, playing a role as a
-muse among the ushers. Vonymos tends to souls fallen to suicide, martyrdom, and catastrophes such as
-natural disasters and plague. Many feel the usher's presence as a churning flood of feelings that
-builds until emotional walls crumble before the tide, but others experience the Mourning Storm's
-touch as lightning and fire driving them to desperate action.
-
-Vonymos dwells near a glass willow overlooking the Storm of Shards - a cascade of broken, floating
-stones that drift at the edge of the Spire. The usher sometimes manifests as a wheel of water and
-wails ringing a single coppery-brown eye, or as a cross between a crow and a knight.

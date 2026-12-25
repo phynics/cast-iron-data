@@ -89,21 +89,3 @@ kind = "none"
 > - [Bloody Vengeance](ref/trait/bloody-vengeance)
 > - [Empyreal Focus](ref/trait/empyreal-focus)
 > - [Resilient Martyr](ref/trait/resilient-martyr)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 27\
-Legend tells that Vildeis despises evil more than any other empyreal lord. Other angels rail
-furiously against the darkness and spend eternity battling its agents. But when Vildeis emerged from
-the ether of Heaven, it is said, she could not cope with the mere idea of evil - what reality allows
-such an abomination to exist? To preserve her sanity, Vildeis blinded herself so she could not see
-the foulness that so often tainted existence and dedicated herself wholly to destroying that which
-pained her so. Now, her zealous championing of rightness leaves her no peace. She cannot rest,
-cannot laugh, cannot pause to appreciate her efforts. Only action and repeated sacrifice keep her
-damaged spirit whole.
-
-The Cardinal Martyr's body is marked with countless scars, each one a celestial rune representing a
-sacrifice she has made. Crimson ribbons cover her useless eyes, and her magnificent red wings carry
-her aloft as she embarks on divine quests. Her curved dagger, _Cicatrix,_ is never far from her
-side. Those who stand in Vildeis's shadow hear a maddening chorus of screams, the voices of all the
-martyred throughout the Great Beyond.

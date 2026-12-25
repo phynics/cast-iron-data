@@ -57,20 +57,3 @@ kind = "none"
 >
 > - [Mortal Usher](ref/pclass/mortal-usher)
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-Few things dwell willingly in the Rasputitase, a realm of muck, massive trees, and jagged islands in
-the Boneyard's Spirelands, save for the most reclusive of Pharasma's ushers and her immediate
-servants. Mother Vulture reflects the duality of rot: the creation and new life that arises from
-destruction. She is a merciless and unrepentant killer, but also a thoughtful mother, embracing
-newborns and blessing midwives with long lives and eager students. With her two heads - masked save
-for her cavernous mouths - Mother Vulture devours the bodies of Pharasma's enemies to birth
-neutral-aligned outsiders to serve the Boneyard. Her gruesome feasts leave fertile soil and renewed
-potential in her wake, and as matron of transformation, she also measures those seeking redemption
-in life.
-
-The Flesheater usually appears as a young, blind mother, but her natural form is barely humanoid and
-repulsive to behold. Her masked heads are barely supported by her two distended necks, their weight
-forcing her to hunch low to the ground. She conceals her body beneath four black-feathered wings,
-which she unfurls when feeding upon new flesh.

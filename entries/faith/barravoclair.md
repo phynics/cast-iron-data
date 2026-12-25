@@ -48,9 +48,3 @@ kind = "none"
 > 1. [speak with dead](ref/spell/speak-with-dead)
 > 1. [resurrection](ref/spell/resurrection)
 > 1. [soul bind](ref/spell/soul-bind)
-
-## Description
-
-The Lady of the Final Gasp has stretched her last breath into an eternity. Stealing years of life
-from countless mortals, Barravoclair seeks triumph in the moment of expiration, merging exaltation
-with the parting of spirit and flesh.

@@ -105,14 +105,8 @@ while others resemble armored giants.
 
 ### Ecology
 
-Phantom armors - being undead and having no need for sleep or sustenance - make perfect guards,
-especially given their single-minded demeanors and their innocuous appearances. While a phantom
-armor's "suit" is hollow, the spirit of a dead warrior still inhabits it, forever caught in the cold
-embrace of steel and forced servitude until it is defeated in battle. Of course, since not all suits
-of armor are alike, neither are all phantom armors. Horrific tales tell of ghastly knights floating
-through haunted corridors, their helmet visors revealing only blackness within. The animating spirit
-of a phantom armor is typically invisible, the armored shell appearing to be the entirety of the
-creature. Casting spells like [see invisibility](ref/spell/see-invisibility) or
+The animating spirit of a phantom armor is typically invisible, the armored shell appearing to be
+the entirety of the creature. Casting spells like [see invisibility](ref/spell/see-invisibility) or
 [detect undead](ref/spell/detect-undead) reveals the vague shape of a spirit seemingly wearing the
 armor.
 

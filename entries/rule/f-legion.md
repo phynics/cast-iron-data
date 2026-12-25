@@ -34,9 +34,6 @@ protective dwarven artifacts.
 
 ### Resources
 
-The military life of the Ninth Battalion provides several benefits of which its members may take
-advantage.
-
 **5 CPA:** Learn the battle song "To the Front, to the Front!" When a bard sings this, he and his
 allies gain a +5 bonus to speed. This bonus increases to +10 at bard level 11.
 

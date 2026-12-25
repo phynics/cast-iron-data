@@ -169,35 +169,6 @@ kind = "none"
 > - [Summon Monster VI:](ref/spell/summon-monster-6)
 >   [Clockwork Soldier](ref/monster/clockwork-clockwork-soldier)
 
-## Description
-
-**Sources:** Inner Sea Faiths pg 29\
-Brigh is a patient, calm inventor willing to learn from mistakes and constantly trying to improve
-her work. Quiet and reserved, she is careful to not offend with casual words or gestures. However,
-she is not without emotion, and treasures the things her followers craft in her name. There is a
-special place in her mechanical heart for intelligent constructs, and she punishes anyone who abuses
-them.
-
-The goddess teaches that people should build upon the work of others and share their own
-achievements to be improved upon. Creations are to be treated like children, as a legacy of which to
-be proud. Paying attention to details is critical; one should identify a problem, plot a course of
-action to correct that problem, and try a different course if the first doesn't work.
-
-Brigh's past is so mysterious that her own priests have several theories regarding her origin. Some
-preach she was originally a created being that moved beyond the faculties of a normal construct and
-gained a spark of life and divinity. Others believe she was once a living person, a talented prodigy
-studying alchemy and clockwork who spent centuries working in isolation. By uniting disparate
-theories of natural life and construct creation, she was able to seamlessly fuse mechanical parts
-with her body to attain incredible powers of strength, agility, and mental calculation, eventually
-perfecting herself into something on the border between mortal and god.
-
-Brigh sometimes manifests as a slender human woman made of bronze clockwork. Other times she appears
-as a humanoid woman with perfectly symmetrical features wearing clockwork armor (parts of which she
-can split off and transform into clockwork weapons) and a bronze skullcap. It is unclear which of
-these is her actual form, or whether both are aspects of her true self. In her clockwork form, Brigh
-can open a cavity in her chest and draw out perfectly crafted mechanisms she then bestows on other
-creatures or releases to operate as independent creatures.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

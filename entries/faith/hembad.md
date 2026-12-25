@@ -41,9 +41,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 54\
-Hembad is the wise grandfather who sees connections between individuals and families. His followers
-teach that the right match can create a whole greater than the sum of its parts.

@@ -123,34 +123,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 61\
-> Of the demon lords whose influence can be felt on Golarion, Jubilex may be the one least concerned
-> with maintaining a cult. His favored [omox](ref/monster/demon-omox) demon minions do more to
-> spread his cults than he does - in fact, it's debatable whether Jubilex even realizes he has
-> worshipers. Only among the drow is his faith particularly pervasive; they regard him as a patron
-> of poison and toxins and often consider him a competitor to [Haagenti](ref/faith/haagenti).
-> However, even those who worship him tend to think of him not as an entity to be venerated so much
-> as a source of power to be tapped. Yet despite the Faceless Lord's lack of interest in his
-> faithful, he enjoys absorbing the bodies of unwilling mortals from the Material Plane into his
-> protoplasmic bulk, and never turns away any of the sacrifices his worshipers render unto him.
-
-Jubilex appears as a shapeless, green mass of ooze marbled with dark ribbons of tar and hundreds of
-glaring red eyes the size of a man's head. In combat, he can lash out with several acidic and
-poisonous tentacles. The nature of these poisons shifts and changes even between strikes, such that
-it is difficult - if not impossible - to prepare for their ravages ahead of time. The fact that
-Jubilex's toxins can affect even creatures that usually can't be poisoned only further secures his
-role as a lord of poison. The acid secreted by his immense body is particularly potent against flesh
-and bone, and is likewise capable of damaging creatures normally immune to acid. But assaulting his
-enemies with irresistible poisons and supernaturally potent acids are only the simplest of the
-horrors Jubilex is said to be able to unleash. Some who have confronted the Faceless Lord and lived
-to tell the tale speak of Jubilex drawing fluids like blood and tears from a living creature's body
-and investing the fluid with the malevolent destructive nature of an ooze before returning the
-stolen fluids to the donor so that it is consumed, painfully, from within. Others speak of the
-Faceless Lord's ability to turn the very air into a thick, cloying suspension that is as unpleasant
-as it is difficult to move through. Even when the air surrounding Jubilex isn't thickened, the
-overwhelming stink of his presence can kill plants and strip flesh from bone. Surely the demon lord
-has other foul methods of attack as well - atrocities that none have yet survived to warn the world
-of.

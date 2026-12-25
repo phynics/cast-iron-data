@@ -62,17 +62,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 24\
-Sinashakti embodies perfect joy. He is an inveterate wanderer and delights in meeting long-lost
-friends along the road. Sinashakti carries missives of great import between empyreal lords; legend
-tells that Sinashakti once descended to Abaddon to bring a declaration of war to the
-[divs](ref/family/div), though he denies such audacious claims.
-
-Sinashakti is typically depicted as a handsome man with deep blue skin and a constant smile. He
-often wears his long black hair in a braided knot and his dark eyes gleam with felicity. Sinashakti
-favors silk trousers and colorful tunics, and it is known among his followers that he adores
-jewelry - bangles bedeck his arms and jeweled ropes hang from his shoulders. In battle, Sinashakti
-produces a shortbow studded with yellow sapphires from which he fires emerald-headed arrows.

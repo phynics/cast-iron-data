@@ -52,8 +52,3 @@ kind = "none"
 > 1. [detect thoughts](ref/spell/detect-thoughts)
 > 1. [charm monster](ref/spell/charm-monster)
 > 1. [geas/quest](ref/spell/geas-quest)
-
-## Description
-
-Braismois, the Silent Quill, rules a domain known as the Silent Nation at the bottom of a glacier in
-Abaddon.

@@ -43,11 +43,3 @@ kind = "none"
 > 1. [create pit](ref/spell/create-pit)
 > 1. [greater oneiric horror](ref/spell/oneiric-horror-greater)
 > 1. [blade barrier](ref/spell/blade-barrier)
-
-## Description
-
-Though all tormentors are devious predators, Xiquiripat, the Flying Scab, strives to frighten and
-kill everything in existence. Trapped in a cavern deep below the Black Pyramid, Xiquiripat's bizarre
-clergy - made up of sahkils and mortals far from their home - wander the depths of Xibalba, fighting
-any who dare engage them. Shapeless and formless, Xiquiripat's body seems at times like a mobile but
-ravenous blood clot and at others a crimson tangle of lampreys and matted hair.

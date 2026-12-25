@@ -62,21 +62,3 @@ kind = "none"
 >
 > - [Mortal Usher](ref/pclass/mortal-usher)
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-Ceyannan first arose from the eddies and foam within the River of Souls created by mortals'
-resistance to death, and a piece of the Shepherd resides in every mortal heart, allowing this
-monitor demigod to sense those who flee death's embrace. Always seeking to recover these lost
-fragments, Ceyannan gathers wayward souls - the lost, the stolen, and the stubborn - and returns
-them to the Boneyard. Rumor holds that when the last mortal dies and the Shepherd is whole, Ceyannan
-will finally embrace death themself. Until that peace comes, Ceyannan relentlessly hunts missing
-souls, reserving a special hatred for those who would destroy souls or pervert them into undeath. As
-the patron of lost souls, they are also responsible for containing those souls that pose an
-existential threat to the cosmos.
-
-Ceyannan's flesh is maggot-white and impossibly beautiful, and their otherwise humanoid frame sports
-a pair of wings covered in the oily, black feathers of a carrion bird. They often appear clutching
-the _Apostasy,_ a simple shepherd's crook capable of dragging out the faith any mortal soul holds
-for a god. They claim no realm, instead wandering the Material Plane and the River of Souls in
-search of their lost portions.

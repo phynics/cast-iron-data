@@ -126,25 +126,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 25\
-> Areshkagal appears as a faceless female sphinx with six legs, blue fur, and pale flesh the color
-> of old ashes. Her wings are draconic and her tail is a hissing viper, from whose mouth she
-> whispers her unfair riddles to those she captures. Rumors hold that her actual face is too hideous
-> for even the Abyss to bear, but that for brief moments she can reveal its true appearance to drive
-> viewers insane, strike them dead, or worse.
-
-Similarities between Areshkagal's form of a faceless sphinx and the appearance of one of the avatars
-of the Outer God [Nyarlathotep](ref/faith/nyarlathotep-faceless-sphinx) have long intrigued
-scholars, and many have tried to discover whether an actual link exists between the demon lord and
-the Outer God. To date, no such connection has been discovered, yet scholars have not been
-dissuaded. The fact that both entities revel in trickery and deception cannot be ignored, and it may
-well be that Areshkagal, in her former mortal life, knew of or even worshiped Nyarlathotep and chose
-her form as a demon lord in a deliberate attempt to sow confusion or as an unusual display (for a
-demon lord) of admiration and reverence to the Outer God. Certainly, the cults of Areshkagal and
-Nyarlathotep seem to get along well when they meet, and trades of secret magical rites or strange
-rituals between the two are not unheard of. Their cults have always taken care to avoid claiming
-territory known to belong to the other - though whether this is out of mutual respect or
-unwillingness to tolerate each other's presence and influence is unclear.

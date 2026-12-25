@@ -55,8 +55,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Metal Wing is said to have the ability to smell weakness and fear - and to appear to mortals
-harboring such feelings and cut them down on the spot.

@@ -110,30 +110,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 58, Book of the Damned - Volume 2: Lords of Chaos pg 17\
-> In certain rural areas, particularly in the region of Darkmoon Vale or within the gloomy woodlands
-> of Lozeri in northern Ustalav, the howls of wolves carry an additional implied threat when they
-> echo across the land on nights of the full moon. Here, stories of werewolves and their bloody
-> predations on rural folk are facts of life.
-
-The original source of lycanthropy has long fascinated scholars and philosophers, for it is an
-affliction that has plagued civilization from the very beginning. Many religious texts point to a
-woman named Jezelda as the first to spread lycanthropy among the mortals of the world, but
-strangely, the texts of Jezelda's own worshipers do not support this claim; instead they remain
-strangely silent upon her history, as if it held a secret the world is not yet meant to know. That
-Jezelda was once a mortal woman seems apparent enough, and that she suffered lycanthropy seems
-logical, but her worshipers are noncommittal when asked about her origins. That she exists to be
-worshiped is enough for the faithful of the Mistress of the Hungry Moon.
-
-Jezelda is a shapechanger and the patron of werewolves. She can appear as a beautiful and
-dark-haired Varisian woman, a feral and slavering wolf with huge fangs and yellow eyes, or her
-favored form - an emaciated amalgamation of the two. Regardless of the form she adopts, she always
-bears a pair of demonic horns atop her head. Despite her association with werewolves and the moon,
-Jezelda is not a deity of lycanthropy itself. Indeed, she despises non-werewolf lycanthropes and
-charges her worshipers with seeking out these "heretics" for particularly grisly sacrifices in which
-all manner of silvered torture implements worshipers use with horrifying creativity. Good-aligned
-lycanthropes in particular provoke Jezelda's ire, and sacrificing them almost always curries her
-favor.

@@ -54,8 +54,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The infamous Jester Prince of the Cage tempts mortals using masterful trickery and disguises. It's
-said that Alichino has a dozen different voices and a hundred different faces.

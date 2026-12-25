@@ -43,26 +43,3 @@ kind = "none"
 > ### Traits
 >
 > - [Unspeakable Bond](ref/trait/unspeakable-bond)
-
-## Description
-
-Some have likened Ghatanothoa to [Cthulhu](ref/faith/cthulhu), and certainly there are superficial
-similarities shared by the two Great Old Ones. Both entities are trapped in immense structures atop
-sunken islands. Both came to the same distant world in ancient times from the dark places between
-the stars. And when they wake, their actions cause great storms or disasters, as if the world itself
-recoiled from their actions.
-
-These similarities may be more than superficial, for evidence exists that Ghatanothoa may be one of
-Cthulhu's spawn. The worshipers of the Eternal Source deny such claims, and fight against the cult
-of Cthulhu when they encounter it. Cthulhu's cult, on the other hand, treats the worshipers of
-Ghatanothoa as insignificant and no more worthy of notice than any other gathering of mortal
-madness.
-
-The Eternal Source's insane worshipers are said to be able to raise islands on distant worlds from
-unknown oceans that serve as portals between the Eternal Source and new vistas to conquer.
-
-Ghatanothoa's form is said to be particularly horrific, and no two accounts are the same; all they
-agree on is that the merest glance is enough to transform the foolish viewer instantly into a
-desiccated, living mummy capable of observing the world and feeling the endless passage of time, but
-incapable of moving or otherwise interacting with the world. This form of immortality is said to be
-among the most horrific fates a mortal mind could endure.

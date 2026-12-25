@@ -40,9 +40,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 54\
-Lady All-Sight can read a person's history with but a glance into his eyes, and teaches that
-instincts are the precursors to truth.

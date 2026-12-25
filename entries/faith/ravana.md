@@ -48,9 +48,3 @@ kind = "none"
 > 1. [detect thoughts](ref/spell/detect-thoughts)
 > 1. [charm monster](ref/spell/charm-monster)
 > 1. [mass suggestion](ref/spell/suggestion-mass)
-
-## Description
-
-By far the oldest rakshasa immortal, Ravana has four arms and a tiger's head with three extra faces.
-Most rakshasas know of the rumor that the First and Last knows the thoughts and intentions of all
-their kind at any given moment and can influence them as he wishes.

@@ -49,8 +49,3 @@ kind = "none"
 > 1. [death knell](ref/spell/death-knell)
 > 1. [inflict critical wounds](ref/spell/inflict-critical-wounds)
 > 1. [harm](ref/spell/harm)
-
-## Description
-
-Surpa the Avenger shed mortality when she retraced the footsteps of her dictatorial progenitor; she
-then slaughtered the descendants of all those responsible for hanging her for heinous war crimes.

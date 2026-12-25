@@ -137,23 +137,3 @@ kind = "none"
 > - [Angradd's Valor](ref/trait/angradds-valor)
 > - [Battlefield Caster](ref/trait/battlefield-caster)
 > - [Well-Prepared](ref/trait/well-prepared)
-
-## Description
-
-**Sources:** Pathfinder \#144: Midwives to Death pg 66\
-Angradd is the Forge-Fire, the righteous crusader of the dwarven deities and the dwarven god most
-likely to proactively seek out threats in order to neutralize them. The younger brother of
-[Torag](ref/faith/torag) and [Magrim](ref/faith/magrim), Angradd is seen as rash by his elder
-brothers but as needlessly prudent by his aunt [Dranngvit](ref/faith/dranngvit) the Debt Minder. All
-the dwarven gods agree, however, that Angradd is an effective and dedicated general in the fight
-against the pantheon's foes. In popular art, Angradd is depicted as a powerfully built dwarf with
-radiant blond hair and beard, armor trimmed in crimson and gold, and a mighty, often flaming
-greataxe.
-
-Angradd's followers are encouraged to seek out and oppose evil wherever they can, and they often
-compare themselves to a purifying flame that moves from foe to foe, gaining strength as it consumes
-evil and serving as an illuminating torch in the night. Whenever a foe would overpower them in
-standard combat, Angradd's faithful study and plan tirelessly to form a strategy to defeat it,
-patiently building strength and alliances until victory is possible. Once a worshipper of Angradd
-can no longer endure the rigors of frontline combat, she turns to training and preparing others to
-carry on the good fight.

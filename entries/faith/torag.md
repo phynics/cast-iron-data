@@ -256,35 +256,3 @@ kind = "none"
 > - [Summon Monster I:](ref/spell/summon-monster-1) [Badger](ref/monster/badger)
 > - [Summon Monster III:](ref/spell/summon-monster-3) [Azer](ref/monster/azer),
 >   [Dire Badger](ref/monster/badger-dire-badger)
-
-## Description
-
-**Sources:** Inner Sea Gods pg 149\
-Torag is an ancient god, and his dwarven followers credit him with the creation of the world at his
-great forge, striking his new work again and again with his hammer to get the shape he desired. As
-the rocks tumbled and the sparks flew, the dwarves were born - beings made of stone and with bellies
-full of fire. Even with setbacks over the millennia, under his stern eye the dwarves found
-prosperity. Torag is a hard and proud patriarch, a distant but loving father. Though every dwarf who
-falls in battle pains his heart, he keeps his eye on the future and the countless dwarven lives
-extending forward into eternity, like golden links in a mighty coat of mail. He is often thought of
-as a purely dwarven god, yet continues to gain traction among humans.
-
-Torag loves the dwarven race, and has come to love his non-dwarven worshipers, but withholds most
-direct aid and affection from both, for he sees life as a hard journey, and if he sheltered his
-children from all hardship, they would not know the value of their own hard work or the satisfaction
-of their achievements. He created the dwarves to be tough, stubborn, wise, and creative - traits
-they would need to persevere and overcome all obstacles - and expects all his worshipers of all
-races and walks of life to seek to embody those traits. He opposes those who act without thinking,
-rebel, or place their community at risk.
-
-As god of the forge, the Father of Creation concerns himself with the art of creating and shaping
-metal. He believes that shoddy workmanship insults not only the crafter and the wielder of a tool or
-weapon, but the item itself, and pushes his followers to continually refine and improve their craft.
-
-When Torag appears to his worshipers, he's an older but hearty dwarf clad in heavy plate armor, with
-eyes glowing like molten gold. His hair and beard may be any common dwarven hair color, often with
-streaks of gray, and his hands are worn and scarred from centuries of hard work. He exudes a
-palpable aura of power, wisdom, and safety. In art, he's always depicted in intricate armor, and
-typically shown busy at his forge hammering out a weapon or shield. Some images depict him as a
-mighty guardian, shielding dwarven children with his body as he clears away orcs and trolls with
-mighty sweeps of his warhammer _Kaglemros._

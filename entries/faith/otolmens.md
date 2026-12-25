@@ -54,23 +54,3 @@ kind = "none"
 > ### Prestige Classes
 >
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-Physics is at the heart of the cosmos, spawning nebulae, destroying stars, maintaining orbits, and
-more. Yet supernatural forces like magic, souls, outsiders, and deities introduce variations that
-both warp a logical universe and even gnaw at the foundation of mathematics itself. Otolmens watches
-the universe from Axis with the help of thousands of [axiomites](ref/monster/axiomite) who
-tirelessly process the vast stream of data and observations she records. Where her predictions
-encounter anomalies, she dispatches teams of outsiders - or, rarely, mortals - to investigate,
-report back, and even correct the disturbance directly. Sites where the cosmic calculus is at risk
-are especially high priorities, and her agents as often clash with [aeons](ref/family/aeon) over how
-to amend disturbances as they cooperate.
-
-Otolmens regularly submits reports to a host of deities, summarizing her findings and the means by
-which she intends to correct the errors. After millions of such dispatches, these reports are
-largely formalities - not only because the divine host has largely grown inured to these messages,
-but also because there's little a divinity might say in response that would discourage her. On a
-cosmic scale, her recalibrations are subtle and ultimately help sustain the multiverse, so she
-continues her calculations virtually uninterrupted, with the assistance of thousands of devoted
-axiomites and visiting mortal mathematicians.

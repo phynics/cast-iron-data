@@ -54,22 +54,3 @@ kind = "none"
 >
 > - [Mortal Usher](ref/pclass/mortal-usher)
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-The ultimate accounting of mortal agency, Saloc revels in the plasticity of the soul and the
-living's endless capacity. The Minder of Immortals provides legal defense for souls at trial,
-arguing that a soul's intentions and recounting of its own experiences must be weighed as heavily as
-the consequences. A poor loser, Saloc has resurrected mortals whose souls' judgments the usher finds
-wholly unfair, giving the creatures an opportunity to demonstrate their truest selves. This
-disregard for etiquette makes Saloc an unpopular usher among psychopomps and especially reviled by
-[Vale](ref/faith/vale), who finds the Minder of Immortals' tactics ironically juvenile. As the
-solicitor of will over context, Saloc is also the ultimate authority over deities and similar beings
-whose existence defines morality rather than caters to it - but they rarely have call to exercise
-this judgment.
-
-Born from the mortal need to defend actions and decisions, Saloc predates most other ushers and even
-many gods. They manifest as a roughly humanoid figure, with a featureless face crowned by stag horns
-and orbited by two eye-lined golden rings. The Minder of Immortals rules a massive domain: the
-twisting planar metropolis of Spire's Edge, where the Boneyard's least-developed souls dwell to
-either find purpose or rot away into cosmic dust.

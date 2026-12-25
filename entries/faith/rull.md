@@ -34,23 +34,6 @@ kind = "none"
 **Sacred Animal(s)** Terror bird\
 **Sacred Color(s)** Green, yellow
 
-## Description
-
-**Sources:** Belkzen, Hold of the Orc Hordes pg 29\
-Rull is not a god the orcs brought with them from the Darklands, but rather one they discovered soon
-after they emerged upon Golarion's surface. Having lived all their lives in the consistent climate
-of caves, the orcs were awed by the turbulence of the open air. The orcs associate the sounds of
-thunder and rain with the din of war, and the flash of lightning with the sparking of blade on
-blade. Orcs are not known for their love of nature, but they find a kindred spirit in the violent
-and unpredictable Thunderer.
-
-Rull is depicted as an orc with skin the color of storm clouds and a voice that resounds like
-thunder. Lightning bolts are his weapon of choice; he throws them down from the sky to impale
-enemies or to revel in random destruction. The Thunderer is happiest in the midst of noise and
-turmoil, whether the raging of a storm or the confusion of battle. Orcs thank Rull for the clouds,
-which block out the painful sun. Clear skies and still air are signs of Rull's disfavor. At these
-times, the orcs attempt to appease the Thunderer by beating drums and clashing weapons.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

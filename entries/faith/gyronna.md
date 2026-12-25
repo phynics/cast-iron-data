@@ -136,23 +136,3 @@ kind = "none"
 > #### Cleric, Warpriest
 >
 > - [Eyebite](ref/spell/eyebite) can be prepared as a 6th-level spell
-
-## Description
-
-Few sources agree on Gyronna's origin, and her cults quietly hunt anyone who investigates it. Many
-place her origins in the First World, as a malicious fey princess who delighted in manipulation for
-her own amusement. After crossing a powerful rival - [Baba Yaga](ref/monster/baba-yaga) or
-[Magdh](ref/faith/magdh), by most accounts - the immortal dilettante was punished with deformities
-and cast into the mortal realm. Other stories describe her as a trio of bickering sisters who befell
-the same fate, and were so mutilated that they were forced to lean on one another to even stand,
-eventually growing together into one loathsome, hateful whole. In the wake of such exile, kindness
-and civility are, to her, dribbles of poisoned honey, and Gyronna would burn all the world to ash to
-eradicate such mockery and deception.
-
-Gyronna's complete figure is rarely depicted; she is more often represented as the same bloodshot
-eye her followers use as their unholy symbol. Her rare manifestations are chaotic, shifting form
-mid-conversation - sometimes decrepit, other times vibrantly young, beautiful, withered and dead,
-jubilant, weeping, or raging. According to ancient tales, the Angry Hag has no true form beyond the
-singular bulging eye through which she sees the shadows cast by even the brightest lights. Only her
-gender remains constant - though she presents vastly differing images of womanhood - as do the
-ragged vestments in which she wraps herself.

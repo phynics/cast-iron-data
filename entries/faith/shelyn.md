@@ -265,37 +265,6 @@ Taldan Pantheon\
 > - [Summon Monster III:](ref/spell/summon-monster-3) [Silvanshee](ref/monster/agathion-silvanshee)
 > - [Summon Monster V:](ref/spell/summon-monster-5) [Vulpinal](ref/monster/agathion-vulpinal)
 
-## Description
-
-**Sources:** Inner Sea Gods pg 141\
-Shelyn has watched over the multiverse with a gentle heart and generous eye since the beginnings of
-sentience, encouraging mortals in peace and love and reveling in even their crudest artistic
-awakenings. A passionate and creative artist in both matters of the heart and works of beauty, she
-teaches that true beauty takes many forms, that kindness is its own form of strength, that no force
-is more powerful than love, and that every person is beautiful in some way. She has experienced
-enough pain herself to recognize the sting of sacrifice, and has soothed enough broken hearts to
-know that love and beauty are not easy things. Yet despite the realities of pain and loss, she
-remains an eternal optimist, helping to mend the deepest pains and turn the coldest hearts toward
-love and light. No mortal, monster, or deity is immune to her power.
-
-Shelyn represents all aspects of love, whether a parent's devotion to his child, companionship with
-a beloved pet, the steady tenderness of an old couple, the chaste adoration of a paladin for a
-deity, or the passion of new lovers. She prefers relationships based on more than just carnal
-desire; while she does not oppose such relationships, she hopes that such physical trysts blossom
-into something deeper. Likewise, she does not consider greed or craving true love, whether directed
-toward riches or an uninterested person.
-
-Shelyn is always shown as a young woman with eyes of blue or silver (or sometimes one eye of each
-color) and ankle-length hair adorned with colorful strands. She is usually depicted as a human,
-though other races often illustrate her as one of their own, from elves to half-orcs. Shelyn always
-wears tasteful clothing and jewelry that accentuate her beauty without revealing too much of it. Her
-physical proportions vary depending on the artist and regional standards for beauty: she is strong
-and sturdy in some depictions, voluptuous in others, and slender in still others. When she chooses
-to appear to mortals, it's usually as a brown-haired Taldan woman of average proportions and
-exceptional beauty, dressed in attractive but comfortable clothing. Her avatar is the embodiment of
-passion, energy, and devotion, and nearby objects and even the air and light themselves bend toward
-her as if in ecstasy.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

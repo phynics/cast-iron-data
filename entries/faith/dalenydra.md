@@ -44,13 +44,12 @@ kind = "none"
 > - [Empyreal Focus](ref/trait/empyreal-focus)
 > - [Scarred by War](ref/trait/scarred-by-war)
 
-## Description
+## Other Rules
 
-**Sources:** Chronicle of the Righteous pg 54\
-The Blessed Attendant is the empyreal lord of battlefield healing. Combat healers, hospital
-attendants, and nurses make up the bulk of her followers, all of whom swear an oath of nonviolence.
-They defend themselves on the fields of war but will not attack, and many soldiers refuse to strike
-those wearing Dalenydra's distinctive tabard.
+- Combat healers, hospital attendants, and nurses make up the bulk of her followers, all of whom
+  swear an oath of nonviolence.
+- They defend themselves on the fields of war but will not attack, and many soldiers refuse to
+  strike those wearing Dalenydra's distinctive tabard.
 
 ###### ^1^ {#footnote-a}
 

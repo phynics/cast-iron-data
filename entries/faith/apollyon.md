@@ -117,20 +117,3 @@ kind = "none"
 > ### Traits
 >
 > - [Covenant of Abaddon](ref/trait/covenant-of-abaddon)
-
-## Description
-
-> **Sources:** Book of the Damned pg 20\
-> Apollyon, the Prince of Plagues, takes the form of a pockmarked man with the head of a diseased,
-> snarling ram. The Horseman of Pestilence wears a cloak tailored from the tanned, stitched-together
-> skins of a dozen angels, each flayed alive after failed attempts to slay the Horseman and recover
-> the souls imprisoned within his domain. Each angelic soul was half devoured by Apollyon, and he
-> used the other portions to empower a series of bows - the Ushers of the Black Rain - granted to
-> his greatest servitors as badges of their position, with the original Usher of the Black Rain kept
-> by the Horseman himself.
-
-The [apocalypse horse](ref/monster/apocalypse-horse) Septisaeus serves as Apollyon's mount, bearing
-a golden crown marked with its master's symbol and a neck punctured by a dozen barbed arrows. With a
-gleaming white coat, Septisaeus seems healthy at first glance but upon closer inspection bears the
-signs of horrific infection: sclera black with ocular bleeding, cracked gums and teeth, a frothing
-mouth, and purpuric blemishes marring its extremities.

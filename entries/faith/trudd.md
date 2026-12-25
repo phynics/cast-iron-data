@@ -59,14 +59,3 @@ kind = "none"
 > - [Guardian Smite](ref/trait/guardian-smite)
 > - [Mighty Protector](ref/trait/mighty-protector)
 > - [Steady Strength](ref/trait/steady-strength)
-
-## Description
-
-**Sources:** Inner Sea Gods pg 182\
-Torag's youngest son is depicted as having an unusually short beard, which belies his reputation as
-the strongest of the gods. Some scholars claim he sold his beard to [Dranngvit](ref/faith/dranngvit)
-for an unknown boon, but most dwarven theologians consider this story heretical.
-
-**Sources:** Dwarves of Golarion pg 29\
-Torag's youngest son, he is the strongest of the dwarven gods despite his short beard. He guards his
-father's hall while its lord is away.

@@ -67,10 +67,3 @@ kind = "none"
 > ### Archetypes
 >
 > - [Iron Tyrant (Antipaladin)](ref/arc-antipaladin/iron-tyrant)
-
-## Description
-
-Known as She of the Sevenfold Swarm, Izyagna has not just one body but seven. These bodies all share
-one mind, and each looks similar: a horrific, ant-like creature. Yet each body is also capable of
-transforming into one of seven different humanoid forms (human, dwarven, elven, gnome, halfling,
-half-elven, and half-orc). Izyagna can command swarms with a thought.

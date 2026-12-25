@@ -135,32 +135,10 @@ kind = "none"
 >   [Giant Scarab](ref/monster/giant-scarab)
 > - [Summon Monster VIII:](ref/spell/summon-monster-8) Interlocutor Kyton
 
-## Description
+## Other Rules
 
-Unlike many divinities, Arazni has a single, fixed form and a finite realm on the Material Plane.
-Due to the transformations Geb wrought upon her corpse, she is bound into the form of a
-[lich](ref/template/lich). She has become a gaunt and emaciated figure due to the torments she
-endured from [Tar-Baphon](ref/monster/the-whispering-tyrant), the theft of her organs - now the
-powerful but lost artifacts known as the
-[bloodstones of Arazni](ref/magic-artifact/bloodstones-of-arazni) - and the decay of her flesh.
-Unlike most liches, she remains ignorant of the nature and location of her phylactery, an
-intentional strategy to keep her trapped under Geb's control. Despite it all, she maintains a
-formidable force of will, and few find themselves able to stand their ground when her wrath is
-kindled. Common rumor tells that Arazni has embraced her role as Geb's Harlot Queen, taking the
-[graveknights](ref/template/graveknight) who stole her body as champions and making an undead harem
-of the reanimated knights sent to liberate her remains. Interestingly enough, those rumors are
-spoken most boldly not in Geb, but in Lastwall and in the remnants of the Taldan empire where she
-was first known as a crusader.
-
-Arazni's realm is the nation of Geb, which she rules as the head of state from the Cinerarium, her
-great obsidian pyramid-palace in Mechitar. She serves as the face of Geb to the outside world and
-manages the political administration of the realm with a steady, dispassionate hand; most in the
-region credit the stability of the nation over the past 800 years to her leadership.
-
-Arazni holds little regard for her worshippers, as she maintains a bitter resentment toward anyone
-who venerates what she has become. At the same time, she finds a spark of vicarious fulfillment in
-having followers, and so she tolerates them. She values her privacy above all, however, and any
-cleric who would use his powers to divine her or her secrets will find himself swiftly and utterly
-cut off from her power. Likewise, she detests the epithet "Harlot Queen," and use of the appellation
-is an equally swift path to excommunication; her worshippers instead refer to her as the Red Queen
-or, especially among those outside of Geb, the Unyielding.
+- She values her privacy above all, however, and any cleric who would use his powers to divine her
+  or her secrets will find himself swiftly and utterly cut off from her power.
+- Likewise, she detests the epithet "Harlot Queen," and use of the appellation is an equally swift
+  path to excommunication; her worshippers instead refer to her as the Red Queen or, especially
+  among those outside of Geb, the Unyielding.

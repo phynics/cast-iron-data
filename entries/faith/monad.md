@@ -58,27 +58,8 @@ kind = "none"
 >
 > - [Proctor](ref/pclass/proctor)
 
-## Description
+## Other Rules
 
-The Monad is less a being than an ancient design that touches upon and is reflected in all corners
-of existence. It is intrinsically without form, operating almost exclusively through the host of
-aeons for which it is the guiding force, originating spirit, and nexus of thought. In fact, due to
-the way the Monad creates, reabsorbs, and reshapes the aeons' quintessence, it behaves as much like
-a plane as a deity, seeming to exist and act outside even the cycle of souls. To aeons, the Monad
-isn't merely an expression of the void that predated the cosmos, creation itself, the future
-infinity, and the truth that binds existence: it actually is all of those things.
-
-The Monad's goals appear fixated on the cosmic status quo. On one hand, the entity seems content so
-long as the planes are in balance with each other. On the other hand, countless aeons seem to police
-the multiverse and sustain it based on some inscrutable model that most other beings describe as
-slightly out of sync with the gods' designs. Some have speculated that the Monad isn't simply
-reality's figurative immune system but rather is from a previous existence that it aims to recreate
-with subtle nudges that interact with the present reality's needs in alien ways.
-
-The Monad is an unlikely divine patron. Without approaching the level of detachment and selflessness
-of an aeon, a mortal worshipper cannot hope to connect with the Monad on anything more than a
-philosophical level. However, a rare few can tap into the Condition of All, experiencing flashes of
-insight and wordless directives as if these contemplatives were fledgling aeons. It is unclear if
-the Monad is even cognizant of its worshippers, though as long as a priest remains centered, honors
-its vague orders, and works to maintain balance, she can draw upon her patron for spellcasting and
-even greater boons.
+- It is unclear if the Monad is even cognizant of its worshippers, though as long as a priest
+  remains centered, honors its vague orders, and works to maintain balance, she can draw upon her
+  patron for spellcasting and even greater boons.

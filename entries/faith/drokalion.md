@@ -30,8 +30,3 @@ kind = "none"
 ## Other Rules
 
 - Drokalion can grant up to 2nd-level spells
-
-## Description
-
-Barely aware of his mythic nature, Drokalion (a mythic dire lion) has nonetheless attracted several
-dozen zealous followers who leave him food and consider it good luck to be chased by him.

@@ -52198,6 +52198,26 @@ path = "json/spells3.json#detect_law"
 records = 0
 reason = '1 footnote that is a copy of a note that belongs to another record, removed (phynics/cast-iron-data#109, #124). Entry ref/spell/detect-law, marker 1, anchor footnote-e: the note is the table note of detect evil (Core Rulebook p. 266), copied from that spell; this entry has no table or text that carries marker 1, and AoN shows no marker or note on this spell. Text: "Excludes undead and outsiders, which have their own entries on the table.". No record is left out.'
 
+[[excluded]]
+path = "descriptive-text/deities"
+records = 463
+reason = "The corpus leaves out the descriptive text about a deity (the former Description section). Names, details, obediences, boons, codes and follower options stay. Rules sentences of 16 deities moved to an Other Rules section. Owner decision of 2026-12-25. Refs phynics/cast-iron-data#658."
+
+[[excluded]]
+path = "descriptive-text/planes"
+records = 32
+reason = "The corpus leaves out the descriptive text about the planes and demiplanes of Planar Adventures: the one-line summary and the descriptive paragraphs. Traits, denizens, infusions, exploration, movement, magic and paragraphs with rules stay. Owner decision of 2026-12-25. Refs phynics/cast-iron-data#658."
+
+[[excluded]]
+path = "descriptive-text/organizations"
+records = 7
+reason = "The corpus leaves out the history or background that opens the Resources section of a faction. Joining, prestige, costs and awards stay. Owner decision of 2026-12-25. Refs phynics/cast-iron-data#658."
+
+[[excluded]]
+path = "descriptive-text/phantom-armor"
+records = 5
+reason = "The corpus leaves out the descriptive sentences in the Ecology paragraph of the phantom armor family and its four creatures; what reveals the spirit stays. Owner decision of 2026-12-25. Refs phynics/cast-iron-data#658."
+
 [[rejected]]
 path = "json/archetypes_barbarian.json#totem_warrior"
 reason = "converter native exclusion (ref/arc-barbarian/totem-warrior): json/archetypes_barbarian.json#totem_warrior uses compileFrom; recipe expansion is not implemented"

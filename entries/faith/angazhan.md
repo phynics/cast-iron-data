@@ -137,25 +137,8 @@ kind = "none"
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
 
-## Description
+## Other Rules
 
-> **Sources:** Book of the Damned pg 18\
-> Angazhan appears as a towering, blood-red ape with six long fingers on each hand, sharp fangs,
-> twisted horns, and relatively small, bloodshot eyes. His worship is strongest in the jungles of
-> the Mwangi Expanse, where his chattering brood, the simian [charau-ka](ref/monster/charau-ka),
-> hold court in jungle-choked ruins and feast on the flesh of human chattel. Angazhan is also served
-> by [nalfeshnee](ref/monster/demon-nalfeshnee) demons, and although most nalfeshnees are too proud
-> and self-absorbed to admit that Angazhan is their lord, he is nonetheless served in his jungle
-> realm of Ahvoth-Kor by hundreds, if not thousands, of their kind.
-
-The Ravenous King's domain of Ahvoth-Kor is an expansive Abyssal realm, a seemingly endless jungle
-that stretches along opposing faces of a vast Abyssal rift. Gravity in Ahvoth-Kor pulls toward the
-walls of this rift, so that someone standing in the jungle realm in an area where the canopy doesn't
-block the view above can "look up" to the opposite rift's jungle, although thick mists and clouds
-usually obscure the view. In places, immense trees and thick vines bridge the gulf between the twin
-jungles, allowing clambering denizens of one jungle to climb across to the opposing one. Both
-jungles are rife with dreadful simian life, [fiendish](ref/template/fiendish) dinosaurs, and
-megalithic nalfeshnee-ruled cities populated by demons and other fiends. The point where the jungles
-meet lies tens of thousands of miles below at the bottom of the rift, and it is here that Angazhan's
-palace squats: an immense ziggurat of black stone straddling deeper rifts that lead into uncharted
-horrors of the Abyss, which often belch forth qlippoth monstrosities or other alien horrors.
+- Gravity in Ahvoth-Kor pulls toward the walls of this rift, so that someone standing in the jungle
+  realm in an area where the canopy doesn't block the view above can "look up" to the opposite
+  rift's jungle, although thick mists and clouds usually obscure the view.

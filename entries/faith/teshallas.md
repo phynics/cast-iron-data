@@ -53,23 +53,3 @@ kind = "none"
 >
 > - [Mortal Usher](ref/pclass/mortal-usher)
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-When [Pharasma](ref/faith/pharasma) saw that mortals loved life too dearly to part with it when
-their time came, she reached down, lifted up an asp, and reshaped it into the usher Teshallas. The
-Primordial Poison's venom - age - would flow through the veins of all mortals and slowly rob them of
-memory, passion, and vitality until they eventually welcomed the embrace of death. Many curse the
-usher's name and regard them as an example of Pharasma's indifference and cruelty, but others
-recognize that poison is in the dose, and that those fluids that kill can also bring life.
-Teshallas's embrace allows mortals to grow and mature, to discover experiences and wisdom that
-eluded them earlier in life. While Dammar serves as the usher of doctors and healers, Teshallas is
-patron of herbalists and others who refine nature's poisons into potent medicines. They are also the
-usher most associated with scaly folk, and they manage the souls of kobolds, lizardfolk,
-serpentfolk, and other cold-blooded sapients.
-
-The Primordial Poison manifests as a serpent devouring their own tail, supported by four feathered
-wings not physically connected to their looping body. Teshallas often wanders the Ethereal Plane but
-resides in the Bower Antimony, a greenhouse brimming with poisonous plants and extreme temperatures.
-Worshippers often maintain their own small gardens of poisonous plants in homage and use their crops
-to distill a variety of medicines.

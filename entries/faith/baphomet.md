@@ -162,29 +162,3 @@ kind = "none"
 >   [Minotaur](ref/monster/minotaur)
 > - [Summon Monster VI:](ref/spell/summon-monster-6) [Fiendish](ref/template/fiendish)
 >   [Chimera](ref/monster/chimera)
-
-## Description
-
-**Sources:** Book of the Damned pg 30, Book of the Damned - Volume 2: Lords of Chaos pg 12\
-Although Baphomet is traditionally the god of the minotaur race, his cult is on the rise among
-humanity. His human worshipers hold secret sermons in his name and hand down his teachings along
-family lines across generations, forming clandestine societies that tend to hold great political
-power in Golarion's larger cities. They remain silent about their allegiance to Baphomet, however,
-patiently awaiting a time when he might call upon them to rise up against their enemies and return
-the world to the dominion of the beast. These secret societies use complex hand gestures, passwords,
-sigils, and signs to identify themselves to one another and pass messages; in these communications,
-worshipers use their "true names" and refer to themselves as Templars of the Ivory Labyrinth in
-honor of Baphomet's labyrinthine Abyssal realm.
-
-Minotaurs themselves worship Baphomet in a different way; they are less secretive about their faith
-and value Baphomet as the epitome of their kind. A minotaur that worships Baphomet typically sets
-aside a portion of its maze lair as sacred to Baphomet, where the walls are carved with prayers and
-only the devout are allowed to tread without fear of triggering magical traps.
-
-Baphomet appears as a lanky humanoid with a demonic goat's head; he is only rarely depicted without
-his cruel glaive in hand (a weapon said to be able to cause particularly horrid and painful wounds
-to good-aligned targets). As the Lord of the Minotaurs, Baphomet can summon powerful members of this
-race to his side with a brief thought. Incredibly intelligent, Baphomet can make use of any language
-and utilize magic from scrolls with utmost skill. He is served by
-[glabrezu](ref/monster/demon-glabrezu) demons, who often act as advisors to his Templars and seed
-new cults in cities not yet tainted by his word.

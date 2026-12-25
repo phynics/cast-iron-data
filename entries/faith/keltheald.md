@@ -41,9 +41,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 54\
-Followers of Keltheald seek out breathtaking vistas and natural wonders, believing that these sights
-reflect the glory of the celestial planes.

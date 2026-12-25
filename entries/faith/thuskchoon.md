@@ -53,10 +53,3 @@ Thought\
 > 1. [shatter](ref/spell/shatter)
 > 1. [hunger for flesh](ref/spell/hunger-for-flesh)
 > 1. [legend lore](ref/spell/legend-lore)
-
-## Description
-
-A towering spire of clattering limbs and mouths that slithers upon a glistening, sluglike body,
-Thuskchoon is a nearly mindless force of relentless devastation and consumption. His worshipers
-expect little from him and seek to lead him from world to world under the belief that the meandering
-swath of destruction he leaves behind will contain secrets to power.

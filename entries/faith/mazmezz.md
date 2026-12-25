@@ -117,27 +117,6 @@ kind = "none"
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
 
-## Description
-
-> **Sources:** Book of the Damned pg 72, Book of the Damned - Volume 2: Lords of Chaos pg 20\
-> Mazmezz appears as a hideous tangle of spidery legs - far more limbs than any worldly spider could
-> command. Some legs end in claws, others in pincers, and still others in spinnerets. At their
-> center, a sickening clot of wriggling hair writhes around a roughly spherical body, with the only
-> concession toward a "front" being an immense spider's mouth surrounded by thrashing pedipalps and
-> filled with fangs.
-
-Mazmezz has the ability to wrap herself in gauzy swaths of webbing that can magically alter her form
-to anything she can imagine. She often chooses the form of a beautiful woman or female drider when
-she deals with victims she wishes to capture and keep as trophies in her horrific harem. Yet when
-punishing foes or in battle, the Creeping Queen reverts to her nauseating true form, in which she is
-capable of making a bewildering number of attacks, lashing out with her multitude of web-tangled
-limbs at every creature within her considerable reach.
-
-She can make only one bite attack per round, but in addition to injecting a paralytic toxin, she can
-use this attack to lay eggs within her victims. When the eggs hatch, the writhing spiders that
-matured within burst from her victims' bodies, causing great agony. The multitudinous offspring
-create swarming hordes capable of consuming flesh and bone with alarming speed.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

@@ -37,12 +37,6 @@ Still others try to find lost fragments of magical writings pertaining to the El
 
 ### Resources
 
-Despite their diversity, each Old Cult possesses similar resources. Though geographical barriers
-have kept many of these cults isolated for centuries, cultists readily acknowledge those who share
-their beliefs and remain devoted to like causes. Faction members gain access to ancient knowledge,
-lore, and artifacts associated with the Great Old Ones, as well as materials and information crucial
-to ushering in their awakening.
-
 **5 TPA, 2 CPA:** Learn Aklo, a strange language commonly used by creatures associated with the
 cults and related to the alien tongues of creatures beyond the stars. This benefit does not require
 the character to spend any skill ranks on the Linguistics skill.

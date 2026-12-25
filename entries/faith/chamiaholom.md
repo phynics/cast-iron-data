@@ -41,9 +41,3 @@ kind = "none"
 > 1. [grasping corpse](ref/spell/grasping-corpse)
 > 1. [animate dead](ref/spell/animate-dead)
 > 1. [create undead](ref/spell/create-undead)
-
-## Description
-
-Chamiaholom lords over the fear of death and sends his wicked minions to remind mortals that their
-day will come. A gaunt, skeletal tormentor, Skull Staff stands twice the height of the tallest human
-and carries a staff made of the skulls of those he's killed.

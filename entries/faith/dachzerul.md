@@ -41,8 +41,3 @@ kind = "none"
 > 1. [summon monster VI](ref/spell/summon-monster-6)
 > 1. [phantasmal killer](ref/spell/phantasmal-killer)
 > 1. [mislead](ref/spell/mislead)
-
-## Description
-
-Dachzerul, the Darkness Behind You, is among the most rambunctious and outwardly pleasant of the
-tormentors, but he can turn murderous and obsessive in a flash.

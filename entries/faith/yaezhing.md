@@ -32,15 +32,3 @@ Undead\
 
 **Centers of Worship** Goka, Kaoling, Lingshen, Nagajor\
 **Nationality** Tian-Shu
-
-## Description
-
-Yaezhing is the god of murder and death. But as the Minister of Blood, he is also the punisher of
-the gods, the enforcer of divine justice. His dual roles sometimes conflict with one another, as
-when Yaezhing had to carry out [Shizuru's](ref/faith/shizuru) punishment against
-[Fumeiyoshi](ref/faith/fumeiyoshi), who had murdered his brother Tsukiyo. This duality is also
-reflected in Yaezhing's temples, where his priests are often contracted to mete out punishments for
-convicted criminals, but are also available for murder for hire. Yaezhing is the patron of ninja and
-assassins, but he is also worshiped by executioners, judges, and those constables for whom
-inflicting punishment is more important than determining guilt. He appears as a shadowy humanoid
-figure swathed in darkness. His head is that of a tiger with human eyes.

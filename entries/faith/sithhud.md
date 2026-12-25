@@ -62,12 +62,3 @@ Undead\
 > All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they
 > grant are less complex than those granted by demon lords, manifesting as
 > [spell-like abilities](ref/umr/spell-like-abilities) usable twice per day each.
-
-## Description
-
-Once the master of the frozen realm of Jhuvumirak, Sithhud lost his realm to
-[Kostchtchie](ref/faith/kostchtchie) eons ago. Sithhud survived by retreating into the frozen,
-labyrinthine valleys of the highest peaks of Jhuvumirak. Sithhud's defeat resulted in that rarest of
-events - an Abyssal "demotion" back to the status of a nascent demon lord. Sithhud appears as an icy
-skeleton of a horrifically deformed, horned humanoid whose lower body consists of three spidery
-legs.

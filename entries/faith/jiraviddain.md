@@ -55,8 +55,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-A hideous fiend whose body consists of rotting meat, the Duke of Fissures is an unfailing sycophant
-of [Baalzebul](ref/faith/baalzebul).

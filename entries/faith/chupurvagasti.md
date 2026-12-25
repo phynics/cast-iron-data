@@ -45,9 +45,3 @@ kind = "none"
 > 1. [displacement](ref/spell/displacement)
 > 1. [quickened](ref/feat/quicken-spell) [stinking cloud](ref/spell/stinking-cloud)
 > 1. quickened [cloudkill](ref/spell/cloudkill)
-
-## Description
-
-The Lady of Poison Mist brings a cloying miasma of lung-scarring toxic fumes wherever she travels.
-She is said to have been born from a spurned deity's wrath that resulted in an entire world being
-shrouded in a poison cloud.

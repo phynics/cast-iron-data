@@ -46,9 +46,3 @@ kind = "none"
 > 1. [deeper darkness](ref/spell/deeper-darkness)
 > 1. [plane shift](ref/spell/plane-shift)
 > 1. [imprisonment](ref/spell/imprisonment)
-
-## Description
-
-Maeha, the Father of False Words, gathers abandoned demiplanes into an astral constellation known as
-the Haven of Lost Hope. He appears as a night-black serpent with a row of 13 whispering faces along
-his upper belly.

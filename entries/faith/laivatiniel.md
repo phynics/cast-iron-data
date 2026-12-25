@@ -50,8 +50,3 @@ kind = "none"
 > 1. [unnatural lust](ref/spell/unnatural-lust)
 > 1. [fear](ref/spell/fear)
 > 1. [unwilling shield](ref/spell/unwilling-shield)
-
-## Description
-
-Laivatiniel, the Chains in the Cradle, appears as a smiling elderly woman with a dozen scorched and
-skeletal arms.

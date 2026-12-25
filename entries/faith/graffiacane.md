@@ -54,8 +54,3 @@ kind = "none"
 > ### Feats
 >
 > - [Hellish Shackles](ref/feat/hellish-shackles)
-
-## Description
-
-The Swarm Lord is said to be able to possess vermin and vermin swarms on the Material Plane, seeing
-through their eyes and enacting his will through their claws and teeth.

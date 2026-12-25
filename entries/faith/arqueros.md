@@ -79,21 +79,3 @@ kind = "none"
 > - [Empyreal Focus](ref/trait/empyreal-focus)
 > - [Eye of Arqueros](ref/trait/eye-of-arqueros)
 > - [Living Bulwark](ref/trait/living-bulwark)
-
-## Description
-
-Arqueros protects his charges against corruption and evil, providing a testament to what the
-stalwart can accomplish. He stands 12 feet tall, and even while completely stationary (as he often
-is while at rest) he is a spectacle to behold; clad in gleaming golden armor, one gauntleted hand
-always gripping a diamond-bladed longspear, the Golden Bulwark is a continual inspiration to the
-shield archons who serve him. The ground trembles where Arqueros treads and legend tells that not
-even [Baphomet's](ref/faith/baphomet) charge could move the mighty empyreal lord.
-
-Many seek the protection of the Golden Bulwark, but only a chosen few earn his measured attention.
-It's not always clear why the Golden Bulwark takes on a particular charge, but when he does, he
-protects this chosen individual with all the power at his disposal, sending legions of his celestial
-minions to the aid of those who cannot stand for themselves. Only rarely does Arqueros himself
-appear to protect these chosen devotees; his sacred duty prevents him from leaving the Prime
-Vallation among the lowest slopes of Heaven except under the direst of circumstances. Bodyguards,
-guards, and children's guardians - as well as soldiers and civic leaders during a time of war -
-frequently pay homage to Arqueros.

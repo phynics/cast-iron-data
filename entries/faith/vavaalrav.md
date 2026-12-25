@@ -57,19 +57,3 @@ overlap
 >
 > - [Mortal Usher](ref/pclass/mortal-usher)
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-The brooding master of the spires and steeples, Vavaalrav is the architect of the Boneyard,
-manifested from the mortal need to leave a legacy for the fallen. He is the patron and protector of
-sacred sites, and his cold, earthy breath flows through the world's mausoleums with eerie reverence.
-He has no patience for those who disturb sacred spaces, and many mortals - both
-[Pharasmins](ref/faith/pharasma) and those who are simply superstitious - carve his holy symbol into
-tombs or fashion headstones in its shape to help protect the site from foul spirits and grave
-robbers. Those gargoyles who take up residence on cathedrals, temples, and tombs also pay at least
-lip service to this usher.
-
-Vavaalrav makes his home in the Wailing Tor, a tall, steepled tower in the heart of the Eight
-Courts. He manifests as a skeletal gray figure garbed in a breastplate, robe, and wings of stone,
-with three eyes upon his right hand. Whether his countenance bears any eyes as well remains unknown,
-as the Steeple's Skull covers the top half of his head with a delicate silk veil.

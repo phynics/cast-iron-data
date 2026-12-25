@@ -51,10 +51,3 @@ kind = "none"
 > 1. [unnatural lust](ref/spell/unnatural-lust)
 > 1. [modify memory](ref/spell/modify-memory)
 > 1. [veil](ref/spell/veil)
-
-## Description
-
-Folca, the Gaunt Stranger, appears as an unnaturally tall, emaciated man dressed in gray clothing
-with golden buttons. His featureless face seems to have dozens of childlike hands pressing from
-within. Folca's realm is a place of bedrooms, hideouts, kitchens, and playrooms where every
-perception of safety or protection harbors a hidden potential for terror.

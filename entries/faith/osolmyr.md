@@ -50,8 +50,3 @@ kind = "none"
 > 1. [inflict moderate wounds](ref/spell/inflict-moderate-wounds)
 > 1. [modify memory](ref/spell/modify-memory)
 > 1. [harm](ref/spell/harm)
-
-## Description
-
-Osolmyr, the One True Dream, appears as a bloody, scourged woman, her mouth stitched shut and hands
-amputated. She walks on a set of tentacles ending in grasping, clawed hands

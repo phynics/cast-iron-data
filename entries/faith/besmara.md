@@ -220,38 +220,6 @@ kind = "none"
 > - [Curse of Disgust](ref/spell/curse-of-disgust) can be prepared as a 5th-level spell
 >   ^[1](ref/faith/besmara#footnote-b)^
 
-## Description
-
-**Sources:** Inner Sea Faiths pg 24\
-Originally, Besmara was a powerful water spirit with an affinity for manipulating sea monsters. She
-gained fame among primitive tribes who bribed her to drive these creatures toward rival coastal
-villages; later, when tribes began boat raids on other settlements, she could be bribed to send her
-monsters to fend off these attacks or arrange for predation-free sailing for the aggressors.
-Sometime before the Age of Enthronement, after long playing both sides, she consumed rival spirits
-of wood, gold, and battle to become a minor goddess. Her influence has since waxed and waned
-alongside the naval powers of coastal empires. Besmara is content with her current level of strength
-and notoriety and knows she cannot unseat a more popular deity (though if she had such an
-opportunity, she just might take it), so she entertains herself by raiding the outposts of
-celestials, fiends, and minor divinities.
-
-The Pirate Queen appears as a brash, raven-haired pirate captain of any race she pleases,
-flamboyantly dressed - typically in colored pantaloons, black boots, a blousy shirt, and a hat (a
-bicorne, tricorne, or bandana). Despite her inhuman origins, she does not take any monstrous forms,
-even when angered, though swarms of sea creatures have been known to crawl out of her clothing to do
-her bidding.
-
-**Sources:** Gods and Magic pg 45\
-Few pirates have the time or interest for zealous devotion to a deity and don't bother praying to
-her until they are face to face with death. Her role as goddess of sea monsters does not endear her
-to intelligent aquatic things such as aboleths, sahuagin, and kraken, as to her sea monsters are
-more like vicious dogs that obey her command to heel than loyal creatures who comply her out of
-respect. The undersea races venerate their own strange gods and give Besmara a wide berth, lest they
-find themselves compelled to obey her orders. She enjoys conflict more than peace, as when two
-nations squabble it gives her more opportunities to plunder both sides and blame her attacks on the
-victim's rival; her followers have been known to stir up trouble by sailing aggressively (or even
-attacking) using temperamental nation's colors or falsely claiming to be "legitimate privateers" as
-they attack in peacetime.
-
 ###### ^1^ {#footnote-b}
 
 This can only be used to cause an aversion to boats, ships, or open bodies of water.

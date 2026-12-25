@@ -244,50 +244,6 @@ all four types of elemental)\
 > - [Summon Monster IX:](ref/spell/summon-monster-9) Cloud Giant ^[3](ref/faith/gozreh#footnote-t)^,
 >   Young [Storm Giant](ref/monster/giant-storm-giant) ^[3](ref/faith/gozreh#footnote-t)^
 
-## Description
-
-**Sources:** Inner Sea Gods pg 69\
-Gozreh is timeless. Born when the first breeze caressed the ocean, she is ever changing,
-tempestuous, and unpredictable, yet also prone to periods of constancy, stillness, and routine. He
-is the storm cloud chased by clear skies, the spring warmth that follows winter, and the fair winds
-that carry seagoing ships. She is the great wave that capsizes those ships, the gentle current that
-deposits sailors on safe shores, and the rising and falling tides. Those who ply the waters or rely
-upon the rains know this better than most, and are sure to placate Gozreh and honor him when the
-wind and waves are favorable.
-
-Gozreh has two aspects, equally depicted in art and sculpture. When at sea or over water, Gozreh is
-a woman with wild, flowing green hair, whose body transforms into endless waves. In the sky and over
-land, Gozreh appears as an aged man with a long white beard, emerging from a mighty storm cloud.
-Gozreh is moody and brooding, able to spend weeks in a glowering quiet only to explode in a fury of
-water, wind, and lightning. He is an elemental force, not fettered by the work of mortals; he may
-turn aside his wrath when appeased with gifts and flattering words, or he may ignore mortal cries
-entirely. Many cargo ships throw a crate or two overboard in the deep ocean to satisfy her, so that
-she does not take more by force. He is the amoral side of nature, that which brings life and takes
-it unexpectedly. Gozreh represents both female and male facets of life, unconstrained by
-civilization's notions of masculinity and femininity. Grandmother, grandfather, brother, sister,
-eternal and ever changing, the Wind and the Waves echo and shape the countless living things on
-Golarion.
-
-Gozreh refers to himself or herself as "I" or "We" interchangeably. He loves to race the wind,
-tearing clouds in two with his passing, or sculpting them into islands and palaces for his pleasure.
-She hides under the waves and plummets to the crushing depths of the ocean, chasing whales and
-building grottoes visible only by the light of the glowing creatures that live there. He hates those
-who defile the sky with smoke, taint the waters with mortal filth, or abuse the bounties of land and
-sea. Her official church is small, but her lay worshipers are countless. He particularly likes
-seabirds, flying fish, and frogs, both as living specimens and as sacrificial offerings. He is known
-to watch the world through the eyes of beasts, whether on the wing or under the sea, flitting from
-the body of a solitary bear to the countless beating hearts of a flock of starlings. He senses the
-day and night through green plants and pale fungi, drinking deeply through the roots of the mighty
-oak or clinging to a stone as the tiniest moss or lichen.
-
-Gozreh is usually depicted as a colossal humanoid whose lower half trails away into a mass of
-roiling elemental matter. In male form, he appears as a storm cloud and always remains flying -
-according to one old legend, he can stretch from one horizon to the other, darkening the entire sky
-with his fury. In female form, Gozreh's body is usually shown blending with the water of a lake or
-sea. She has been known to rise from a waterspout, but sometimes gathers all the nearby water into a
-great wave, emerging from the top as a nymph-like shape, a crone, or a vaguely humanoid construct of
-pure water.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

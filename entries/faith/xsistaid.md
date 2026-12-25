@@ -51,9 +51,3 @@ Undead\
 > 1. [skinsend](ref/spell/skinsend)
 > 1. [fleshworm infestation](ref/spell/fleshworm-infestation)
 > 1. [swarm skin](ref/spell/swarm-skin)
-
-## Description
-
-Xsistaid, the Wriggling Wound, parasitizes the bodies of unwilling outsiders, its current host being
-a planetar. Xsistaid's realm is a nightmare of parasitic fungi, insects, and screaming petitioners
-fused together.

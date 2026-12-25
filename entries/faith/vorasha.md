@@ -49,9 +49,3 @@ kind = "none"
 > 1. [delay poison](ref/spell/delay-poison)
 > 1. [poison](ref/spell/poison)
 > 1. [extended](ref/feat/extend-spell) [cloudkill](ref/spell/cloudkill)
-
-## Description
-
-Vorasha the Ophidian, Lady of Toxicity and Trelmarixian's consort, is perhaps the most powerful
-harbinger. She appears as a meladaemon with draconic scales and a medusan mane of emerald and
-scarlet serpents.

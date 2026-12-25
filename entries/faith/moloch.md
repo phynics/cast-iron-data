@@ -206,14 +206,3 @@ kind = "none"
 > - [Summon Monster VI:](ref/spell/summon-monster-6)
 >   [Warmonger Devil (Levaloch)](ref/monster/devil-warmonger-devil-levaloch)
 > - [Summon Monster VIII:](ref/spell/summon-monster-8) [Tophet](ref/monster/tophet)
-
-## Description
-
-> **Sources:** Book of the Damned pg 78\
-> Moloch is an embodiment of the most devastating, inhuman aspects of war - a creature of fearsome
-> spiked armor encrusted with the blood of countless opponents. His helm is shaped like a powerful
-> bull skull bearing a pair of bladed horns. Upon his chest he wears the severed wings of the angel
-> Imopheil, who once sought to harrow Hell, and upon his mighty arms clawed gauntlets. He exerts the
-> strength of a titan to heft the thorned sword Ramithaine and the wicked battleaxe Goreletch. He
-> never removes his armor, and on the rare occasions when it becomes damaged, nothing can be seen
-> beneath but flames and the suggestion of fire-charred bones.

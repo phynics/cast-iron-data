@@ -61,33 +61,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 25\
-Tanagaar watches from the darkness, always alert for evil working under the cloak of night. His
-great golden eyes never close, and his sharp beak and fierce talons are always ready to tear apart
-those who challenge him.
-
-In his true form, Tanagaar is a giant owl, 14 feet tall, with luminous golden eyes; it is said that
-he can swivel his head in any direction and can see perfectly at any distance. Tanagaar's plumage is
-dusky platinum gray tipped with inky black, perfect for melding into the shadows of the forest. His
-beak and talons shine like platinum as well, but are actually
-[cold iron](ref/eq-material/cold-iron), and never catch the moonlight to betray his position. His
-devout say that Tanagaar's beak is sharp enough to sever the head off a
-[babau](ref/monster/demon-babau), and with his mighty talons he can snatch and crush two
-[dretches](ref/monster/demon-dretch) at a time. His presence is always preceded by a flock of owls
-native to the surrounding region unless he requires discretion.
-
-Tanagaar sometimes takes the form of a humanoid as well, preferring the guise of an 8-foot-tall
-muscular man with shoulder-length black hair and a close-trimmed gray beard. Backwoods foresters and
-lumberers tell tales of encountering Tanagaar in this form - the celestial being's luminous golden
-owl eyes always betray his otherworldly nature.
-
-Tanagaar concerns himself with watching the borders of Heaven from the depths of the Unbent Forest
-on the lowest slopes of the mountain. There he maintains a force of
-[hound archon](ref/monster/archon-hound-archon) scouts who assist him in patrolling and defending
-their divine realm. The Arulent Eye keeps tabs on the rest of the multiverse's borders with the help
-of his elite order of [spyglass archons](ref/monster/archon-spyglass-archon), who all sport the
-heads of owls and can supposedly dive from a mile up to strike at an enemy on the ground in a matter
-of seconds.

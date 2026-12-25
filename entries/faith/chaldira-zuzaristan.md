@@ -86,26 +86,3 @@ kind = "none"
 >
 > - [Mage Hand](ref/spell/mage-hand) can be prepared as a 0-level spell
 > - [Expeditious Retreat](ref/spell/expeditious-retreat) can be prepared as a 1st-level spell
-
-## Description
-
-**Sources:** Faiths of Golarion pg 6\
-The demigoddess of luck and lighthearted mischief, Chaldira Zuzaristan is one of two principal
-[halfling](ref/race/halfling) divinities. She is also widely regarded as a companion or servitor of
-the goddess [Desna](ref/faith/desna). Many theologians consider Chaldira an impulsive firebrand who
-leaps before looking and gets into trouble she can't escape; the wise and calm Desna must then
-extricate her hot-headed friend time and again. Halflings and other followers of Chaldira believe
-this view misrepresents her - she knows the dangers of her actions, but she willingly accepts them
-rather than compromise against evil, knowing that her luck and her friends are among her greatest
-assets and won't fail her when she truly needs them.
-
-Chaldira wanders the planes, looking for opportunities to fight oppression or simply accompany her
-friends on their travels. She takes a very expansive view of friendship, in that anyone who is not
-evil is a friend and will be actively treated as such. Divinities such as Desna accept this attitude
-easily, as they consider Chaldira to be a pleasant and stalwart companion, but more staid divinities
-such as [Irori](ref/faith/irori) and [Pharasma](ref/faith/pharasma) don't look forward to the times
-Chaldira decides to "help" them.
-
-Chaldira's depictions vary, with her taking on the same appearance as the local halfling communities
-that worship her in different regions, but she almost always has dense curly hair, freckles, and a
-patchwork red-and-green coat that is held together with buttons.

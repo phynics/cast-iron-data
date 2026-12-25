@@ -117,32 +117,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 77\
-> Patron of hags, vengeful widows, and witches, Mestama takes great delight in murdering young women
-> on the eve of their wedding day so she can take their forms and wed their husbands-to-be. At the
-> height of such a marriage's consummation, she returns to her true form (that of a fanged crone
-> with sunken black eyes, talons, raven wings, and a donkey's tail), and she castrates the new
-> husband and vanishes. Those who survive often receive visits decades later from twisted and
-> hideous half-fiends - their sons or daughters, sent by Mestama to finish off the job and murder
-> their fathers.
-
-Patron of hags, vengeful widows, and witches, Mestama takes great delight in murdering young women
-on the eve of their wedding day so she can take their forms and wed their husbands-to-be. At the
-height of such a marriage's consummation, she returns to her true form (that of a fanged crone with
-sunken black eyes, talons, raven wings, and a donkey's tail), and she castrates the new husband and
-vanishes. Those who survive often receive visits decades later from twisted and hideous
-half-fiends - their sons or daughters, sent by Mestama to finish off the job and murder their
-fathers.
-
-Mestama prefers to use stealth, subtlety, and unexpected violence in combat, striking from hiding to
-inflict horrific, bleeding mutilations before vanishing once more. Her mere presence complicates
-cooperation and antagonizes those already in pain, so that wounds are difficult to heal, and often
-those who seek to provide aid and comfort to those in agony find themselves in greater peril when
-their own magic or aid turns back on them in horrific ways. Despite Mestama's brutal skill and
-cackling glee in combat, she much prefers to deal with her enemies via subtler methods. Deception is
-her preference, working from within a group to turn its members against each other and manipulating
-events and relationships so that support structures collapse and good intentions inevitably result
-in atrocities that are disturbingly easy to accept as deliberate treacheries.

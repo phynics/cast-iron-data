@@ -150,27 +150,3 @@ kind = "none"
 > - [Summon Monster IV:](ref/spell/summon-monster-4) [Phycomid](ref/monster/phycomid)
 > - [Summon Monster V:](ref/spell/summon-monster-5) [Basidirond](ref/monster/basidirond)
 > - [Summon Monster VI:](ref/spell/summon-monster-6) [Mi-go](ref/monster/mi-go)
-
-## Description
-
-**Sources:** Pathfinder \#109: In Search of Sanity pg 72\
-The sentient infestation known as Xhamen-Dor, first cultivated in the sewers of the alien city of
-Carcosa, infected and transformed countless worlds before some ancient catastrophe or miscalculation
-nearly destroyed it. Reduced to a single blot of fungoid sentience trapped within a comet, the Great
-Old One eventually came to Golarion during Earthfall, accidentally plucked from the sky just as the
-Starstone was in the aboleths' assault upon the doomed nation of Azlant. Where Xhamen-Dor's comet
-came to rest is unknown, but its cult agrees that the fallen star that bears the Great Old One's
-core lies in the depths of a large but remote lake somewhere in the world.
-
-Since that date, Xhamen-Dor has slowly begun wakening, growing and sending filaments of its fungoid
-body throughout the world to rise up here and there to infest and spread. Those
-[infected](ref/template/seeded) by the Inmost Blot first become sickly, then begin to simultaneously
-decay and transform, eventually becoming undead monsters animated by a combination of necromantic
-energy and the alien fungal masses that writhe in their cores. Cultists of Xhamen-Dor often take
-these parasitic creatures into themselves under the belief that they will live on as part of the
-creatures that emerge from their bodies, but just as often use unsuspecting sacrifices to serve as
-hosts.
-
-Foul Xhamen-Dor is said to have once resembled a tangled mass of fungoid tendrils growing from the
-shattered bones of some ancient reptilian life form, though what nightmarish shape the slowly
-growing blight has taken on today is unknown.

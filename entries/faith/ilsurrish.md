@@ -55,21 +55,3 @@ kind = "none"
 > ### Prestige Classes
 >
 > - [Proctor](ref/pclass/proctor)
-
-## Description
-
-Il'surrish the Wanderer seldom manifests physically, but when it does, it usually appears as a
-lesser [protean](ref/family/protean) wrought of furious cerulean light. More commonly the Wanderer
-possesses a [demon](ref/family/demon), [devil](ref/family/devil), or [archon](ref/family/archon)
-who, overwhelmed, burns like a metaphysical candle from the inside out, consumed by the experience.
-Those few who survive recall only a beautiful and horrific sensory avalanche - an experience on par
-with a [keketar's](ref/monster/protean-keketar) description of its first shallow communion with the
-[Speakers of the Depths](ref/faith/speakers-of-the-depths). Il'surrish's largely protean clergy are
-collectively known as the Asomatous Clutch, and many of them are gifted with insubstantiality as
-well.
-
-Il'surrish's mobile realm, the Labyrinth of Light and Loss, is an ever-shifting amalgamation of
-hundreds of castles, a serpentine mating ball of architecture orbited by shattered, petrified
-[qlippoth](ref/family/qlippoth) and the broken remnants of the primal inevitable Argreth the Burning
-Monolith. The realm only rarely ventures beyond the deep Maelstrom, usually during rare conclaves of
-gods and protean lords.

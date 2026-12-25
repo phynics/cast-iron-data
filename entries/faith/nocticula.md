@@ -117,34 +117,3 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
-
-## Description
-
-> **Sources:** Book of the Damned pg 80, Book of the Damned - Volume 2: Lords of Chaos pg 21\
-> The first [succubus](ref/monster/demon-succubus) is a beautiful but deadly creature. Lady
-> Nocticula is fond of wearing her dark hair in complex styles. Her eyes are devoid of pupils, her
-> fingers are tipped with talons, and her legs end in stony hooves that weep molten iron. Bat-like
-> wings covered with glowing runes and three tails ending in stingers complete her demonic
-> appearance. Yet, she typically appears to unsuspecting folk as a particularly beautiful woman or
-> handsome man in order to lure them into her clutches.
-
-Even demon lords aren't safe from her deadly temptations; the number of demon lords she's seduced
-and then assassinated is impressive. Among her greatest triumphs was Vyriavaxus, the demon lord of
-shadows, from whom she won the grudging loyalty of the shadow demons. Other notable victims include
-several of her prior competitors for the position of Queen of the Succubi, including Marah (once a
-demigoddess of shame and scandal) and Alinythia (a demon lord of harpies, music, and seduction, and
-the most powerful demon lord she's slain). Her first such victim, Nahyndri, was a demigod of gems,
-prisons, and slavery; it was his attempt to enslave Nocticula that resulted in his death at her
-hands - an event that opened her eyes to the startling fact that she had the power to murder her
-demonic brothers and sisters. From that first death, Nocticula's lust for slaying rivals has only
-grown. When they die at her hands, something in her nature disrupts what usually happens to dead
-demon lords - rather than their essence merging with the quintessence of the Rift of Repose, her
-victims' energy and lives form islands in her realm of the Midnight Isles.
-
-A cult of heretics preaches that Nocticula is working toward her own redemption, slaying demon lords
-in a bid to ascend to true divinity as a goddess of artists, outcasts, and the glories of midnight.
-Though the Cult of the Redeemer Queen's claims are open to dispute (particularly for those who
-worship Nocticula in her more traditional role as a demon lord of assassins, darkness, and lust),
-the cult's clerics not only continue to gain divine support from their goddess but also seem to be
-thriving. Their good fortune suggests there may be more than blind faith at work, and that Nocticula
-is indeed on the verge of being the next demon lord to attain full divinity.

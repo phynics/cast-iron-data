@@ -240,41 +240,6 @@ Spring)\
 >   [Grick](ref/monster/grick) - NE, [Gibbering Mouther](ref/monster/gibbering-mouther) - CE
 >   (extraplanar)
 
-## Description
-
-**Sources:** Inner Sea Gods pg 125\
-Spawned to destroy worlds, Rovagug tore into existence while the cosmos was still young, devouring
-and destroying everything he touched and laying waste to the careful creations of the gods. Trapped
-by a union of desperate deities, Rovagug shudders in anguish and impotent rage, causing the earth to
-shake and mountains to crumble. He bellows and clouds of toxic gas billow from rents in the ground.
-He births monstrosities that clamber from the rotted depths of the world to ravage and destroy in
-their creator's place. Rovagug does not dream of glory or wonders. He dreams of the end of
-existence, shoveling all that lives into his devouring maw and crushing all that does not beneath
-his terrifying form. His ruin is not slow entropy but rather destructive fire. All rational beings,
-divine and mortal, hate and fear him, for he is the hastener of the end, the Unmaker, enemy of the
-gods and of life itself.
-
-Upon Rovagug's arrival from somewhere beyond the depths of space and time, he launched a vicious war
-that eventually prompted an unprecedented alliance among all the gods as they sought to defend all
-they had created. While wily [Calistria](ref/faith/calistria) distracted the terror and countless
-now-forgotten gods gave their lives to aid her, [Torag](ref/faith/torag) and
-[Gorum](ref/faith/gorum) forged an unbreakable prison in the heart of Golarion, and
-[Asmodeus](ref/faith/asmodeus) and [Pharasma](ref/faith/pharasma) drew upon the power of the planes
-to fit it with potent magical locks and wards. When the sign was given that the work was complete,
-the great angel [Sarenrae](ref/faith/sarenrae) challenged Rovagug directly, taunting him with holy
-fire. His profane howls of rage and anguish shook the void as the Dawnflower lured him close to the
-world that would be his prison, and with her blazing sword, sliced a great rift deep into the land's
-heart. Power beyond mortal comprehension, born of the toil of dozens of gods and paid for with the
-lives of dozens more, lashed out and ensnared the destroyer, drawing him into the god-forged prison.
-As the cell quaked and threatened to buckle around its furious captive, Asmodeus used his
-Hell-forged key to lock the Rough Beast away for all time.
-
-Bound for millennia, the Rough Beast has nursed his rage, believing that one day he will break free
-and feast upon Sarenrae, the fragments of the world, and the cooling flesh of all the other gods. He
-sleeps fitfully for centuries at a time, comforted by dreams of annihilation. Rovagug is the cancer
-at Golarion's heart, straining and struggling against his bonds until the day when he will consume
-all life.
-
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

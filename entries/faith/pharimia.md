@@ -33,9 +33,3 @@ kind = "none"
 
 - Because Pharimia is unaligned, clerics of any alignment can worship her.
 - Pharimia can grant 9th-level spells.
-
-## Description
-
-As the myth-speaking tradition withers and the hero-gods continue to decline, this lady of ports and
-lighthouses has worked tirelessly to unite her colleagues and shield them from harm. Because
-Pharimia (female half-elf) is unaligned, clerics of any alignment can worship her.

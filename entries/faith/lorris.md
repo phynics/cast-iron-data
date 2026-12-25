@@ -40,9 +40,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-**Sources:** Chronicle of the Righteous pg 54\
-Lorris appears as a man with a white dog's head. His agents watch over beggars, the orphaned, and
-the poor, and encourage those with comfort to give to those less fortunate.

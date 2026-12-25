@@ -50,8 +50,3 @@ kind = "none"
 > 1. [animal messenger](ref/spell/animal-messenger)
 > 1. [scrying](ref/spell/scrying)
 > 1. [beast shape IV](ref/spell/beast-shape-4)
-
-## Description
-
-Anogetz, the Fated Fangs, rules over a scarlet jungle atop an isolated plateau in
-[Szuriel's](ref/faith/szuriel) domain.

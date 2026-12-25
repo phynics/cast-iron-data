@@ -61,10 +61,3 @@ kind = "none"
 > All nascent demon lords are chaotic evil and range in power from CR 21 to CR 25. The boons they
 > grant are less complex than those granted by demon lords, manifesting as
 > [spell-like abilities](ref/umr/spell-like-abilities) usable twice per day each.
-
-## Description
-
-The powerful nascent demon lord Daclau-Sar, the Lord of Carrion, is content - for now - to rule over
-the beasts that lurk in the Xorian Mountains in Lamashtu's realm of Kurnugia. Feral and bestial,
-Daclau-Sar has little time or interest in politics or trickery. He appears as a six-legged,
-two-headed hyena with vulture's wings.

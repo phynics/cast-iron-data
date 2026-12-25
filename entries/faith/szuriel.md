@@ -113,21 +113,3 @@ kind = "none"
 >   [urdefhan](ref/monster/urdefhan)
 > - [Summon Monster V:](ref/spell/summon-monster-5) [Genthodaemon](ref/monster/daemon-genthodaemon),
 >   [Nightmare](ref/monster/nightmare)
-
-## Description
-
-More entities have borne the title of Horseman of War than that of any of the other three Horsemen -
-as is only fitting for such a violent role. The current Horseman of War, Szuriel, the Angel of
-Desolation, is reported to have held the title longer than any previous Horseman, though it's
-unclear whether this is a matter of record or a deliberate distortion. Certainly very few can (or
-are willing to) say who the previous Horseman of War was, though it is widely told that Szuriel slew
-him at the summit of the Cinder Furnace, elevating her to her current status and granting her a
-reputation that discourages any rivals within her ranks.
-
-At first glance, Szuriel seems a triumphant angelic figure standing 20 feet tall. With ivory skin,
-flowing golden hair, a flawless and powerful body clothed in a coil of immaculate silk, and the
-wings the blue-black of a raven, she appears as a personification of glory from on high - an
-awe-inspiring goddess of war. Up close, however, this impression quickly fades. Mirrored and black
-as onyx, Szuriel's eyes bleed constantly, with rivulets of blood running down her cheeks and falling
-to the ground, leaving behind the twin trails of crimson. When she deigns to smile, she reveals a
-mouth full of jagged, razor-sharp fangs more fitting for a shark or dragon than anything humanoid.

@@ -34,14 +34,6 @@ key to gaining status in the Consortium.
 
 ### Resources
 
-The Aspis Consortium has money, and given that its members are spread across much of Avistan and
-Garund, it can count on ready assistance from either formal members or locally hired muscle, even in
-remote regions. It has access to raw and manufactured goods from those distant places as well, often
-for much cheaper costs and in more abundant supply than the market typically supports. As Aspis
-agents tap into markets in corners of the globe barely known to most nations and only tentatively
-explored by groups such as the Pathfinders, they often have exclusive access to resources found
-there.
-
 **1 CPA:** Arrange overland or ocean-going transport from Avistan to the Mwangi port of Bloodcove or
 the Sargavan port of Eleder.
 

@@ -64,25 +64,3 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
-
-## Description
-
-Kellid legend says that when caribou, deer, horses, and sheep were first created, they were solitary
-creatures that wandered alone and were thus easy meals for predators. Supposedly, the empyreal lord
-Rowdrosh pitied these animals and taught them the wisdom of traveling together.
-
-Rowdrosh can take the form of any herd animal, and often travels the material world in such a guise.
-In his true form, he has the body of a muscular man with tanned skin and the head of a ram. Curls of
-bronze hair cover his face, shoulders, and chest. Two massive curled ram's horns made of moonstone
-sweep back from his temples, and he carries their incredible weight with ease. In his left hand, he
-wields a straight birch staff that strikes as hard as one of iron.
-
-Those who tend to herds of animals often pay homage to Rowdrosh. His agents counsel benevolent
-shepherds and herders, teaching them how to prevent disease among their animals and how to properly
-care for pregnant animals in lands where such knowledge is still scarce. Rowdrosh has a particular
-hatred for [schirs](ref/monster/demon-schir) and [worgs](ref/monster/worg), and his agents go out of
-their way to eliminate these brutish monsters.
-
-On the plains of Nirvana, Rowdrosh raises celestial steeds to serve as mounts for divine warriors.
-He has no permanent home, and is content to rove the upper planes for all eternity with his divine
-herd.

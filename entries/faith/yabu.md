@@ -48,8 +48,3 @@ kind = "none"
 > 1. [augury](ref/spell/augury)
 > 1. [volcanic storm](ref/spell/volcanic-storm)
 > 1. [major curse](ref/spell/curse-major)
-
-## Description
-
-Yabu, the Lord of the Kazan Caldera, dwells in the throat of a dormant volcano. He appears as a
-muscular fire yai with large tusks and stony skin.

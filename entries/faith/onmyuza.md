@@ -46,11 +46,3 @@ kind = "none"
 > 1. [unnatural lust](ref/spell/unnatural-lust)
 > 1. [spite](ref/spell/spite)
 > 1. [mass suggestion](ref/spell/suggestion-mass)
-
-## Description
-
-Enthralling Onmyuza, the so-called Dancer in Flesh, revels in all things physical; even the most
-jaded, debauched reveler would blush at the extremes she takes for granted. She dwells in a hidden
-underground complex below the metropolis of Goka and appears as a beautiful and heavily tattooed
-three-eyed [ogre mage](ref/monster/oni-ogre-mage) (although her third eye is held shut by three
-golden rings that pierce both eyelids).

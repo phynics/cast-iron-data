@@ -241,39 +241,11 @@ November 28)\
 >   use [spell-like abilities](ref/umr/spell-like-abilities); it is considered an unworthy sharring
 >   of blessed magic.
 
-## Description
+## Other Rules
 
-**Sources:** Inner Sea Gods pg 101\
-Nethys's only concern is magic - its use, creation, and innovation. He is aware of his mortal
-worshipers and rewards their devotion with divine power, but not for their use of magic alone. When
-some mortal tyrant outlaws the use of magic, Nethys expects his followers to intervene, though he
-issues no call to crusade. Likewise, those who perceive new avenues of magic and pursue them gain
-his favor, regardless of the nature or purpose of the magic. His total awareness means he sees every
-success and every failure, from the first cantrip learned by a fledgling hedge wizard to the
-rudiments of star-exploding magic developed on the farthest-flung planet.
-
-Other gods may take parental roles toward their churches, but Nethys acts more like the volatile but
-dispassionate guardian of an estate, unconcerned about individual heirs as long as the vast legacy
-of the family continues. Queries made of the All-Seeing Eye via [commune](ref/spell/commune) and
-similar spells always give accurate information, but his tone might range from amused to cold to
-disappointed to enraged, seemingly without rhyme or reason. Other deities have tried to stabilize or
-cure his shattered mind and violent mood swings, but he inevitably perceives any progress as a
-depletion of his energy and negates their efforts. His allies have learned to tolerate his
-ever-changing nature, keeping him at a respectful arm's length for the sake of his knowledge.
-
-Nethys is a proponent of magic for all purposes, even frivolous or wasteful ones. Magic is an
-infinite resource that permeates all dimensions, and thus he insists there is no need to limit its
-use for fear of its eventual depletion. He sees magic-drained places like the Mana Wastes as
-aberrations, tumors in the world that can be excised, though dealing with them is not a high
-priority unless they begin to grow and threaten the healthy flow of magic elsewhere. Nethys isn't
-averse to technology unless it interferes with or supplants magic; indeed, he relishes the blending
-of technology and magic.
-
-Nethys normally appears as a male human crackling with power, one side of him burned and broken, the
-other half calm and serene. This duality is usually emphasized in artwork, which often depicts the
-god releasing terrible magic from his broken side even as he casts spells from his good side to heal
-the wounds he just caused. Though he is generally depicted as Garundi, some regional temples deviate
-from this by showing him as a member of a prominent local race or as an Azlanti.
+- Queries made of the All-Seeing Eye via [commune](ref/spell/commune) and similar spells always give
+  accurate information, but his tone might range from amused to cold to disappointed to enraged,
+  seemingly without rhyme or reason.
 
 ###### ^1^ {#footnote-a}
 

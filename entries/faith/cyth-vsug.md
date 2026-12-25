@@ -141,38 +141,3 @@ kind = "none"
 >
 > - [Summon Monster IV:](ref/spell/summon-monster-4) [Mandragora](ref/monster/mandragora)
 > - [Summon Monster V:](ref/spell/summon-monster-5) [Tendriculos](ref/monster/tendriculos)
-
-## Description
-
-> **Sources:** Book of the Damned pg 39\
-> When mortal life came into being, so did all of its associated sins, and as sinful souls passed
-> into the afterlife, the Abyss transformed some of them into demons. Thanks to the fertility of
-> mortals and their boundless potential for cruelty, the Abyss over time filled with legions of
-> demons. The belligerent demons clashed with the qlippoth for control over the plane, and though
-> they were relatively young, the demons had the advantage of numbers. They won skirmish after
-> skirmish and, in doing so, increased their strength until some became demon lords to rival the
-> most powerful of the qlippoth.
-
-The qlippoth lord Cyth-V'sug wanted no part in this endless war and so stayed within his realm. He
-slew those demons that attempted to invade his sanctuary, but the constant onslaught soon began to
-wear him down. After careful observation, he realized that his more potent foes were worshiped by
-self-destructive mortals. He sent tendrils of his consciousness onto the Material Plane and, when he
-found desperate creatures longing for someone (or something) to answer their prayers, he responded
-to these pleas. However, while this helped to increase his strength, Cyth-V'sug was still ultimately
-forced into the Abyss's deepest, most remote areas alongside the other qlippoth.
-
-As Cyth-V'sug lurked in these dark domains, he continued to hear the entreaties of his worshipers.
-They constantly wanted more - more divine gifts, and more responses from their deity. This greed had
-a strange effect on the qlippoth lord: he began to experience this mortal emotion of desire himself.
-He wanted his original home back. He wanted to taste more demon blood. He wanted vengeance for being
-driven out. In time, the other qlippoth lords - Oaur-Ooung in particular - noticed this change and
-were not pleased. They threatened Cyth-V'sug with destruction, and so he fled to the upper reaches
-of the Abyss.
-
-Cyth-V'sug soon realized that he had become like the very demons he hated, but this revelation did
-nothing to quell his expanding hunger. He continued to demand sacrifices from his followers, and as
-he did so, he slowly transformed into a full demon lord. Though he is now one of their kind, his
-hatred for demons burns no less hot. His ultimate goal is to consume every world of the Material
-Plane that contains mortal life, thereby cutting demons off from their source of souls and allowing
-the qlippoth to return from exile. That this plan may also result in his own destruction does not
-matter to Cyth-V'sug, as it means his appetite will finally be sated.
