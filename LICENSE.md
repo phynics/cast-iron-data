@@ -59,7 +59,7 @@ stay free to use and access.
 
 `notice_pending` in `legal.toml` names the publications that have no Section 15 notice in any source
 the project reviewed. Their records are kept as assumed Open Game Content under the Open Game
-License. No other file repeats the list.
+License.
 
 ## Where the content came from
 
