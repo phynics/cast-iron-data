@@ -14,7 +14,7 @@ page = "24"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Int 13, Combat Expertise, Improved Reposition."
+prerequisites = "Int 13, Combat Expertise, Improved Reposition, base attack bonus +3 or monk level 1st."
 prerequisite_feats = ["ref/feat/combat-expertise", "ref/feat/improved-reposition"]
 benefit = "When you successfully reposition an opponent, its movement need not remain within your reach, though once the opponent leaves your reach, its remaining movement must be in a straight line. This movement doesn't provoke attacks of opportunity unless you have the Greater Reposition feat."
 normal = "The target of a reposition combat maneuver must remain within your reach at all times during its movement, except for the final 5 feet of movement, which can be to a space adjacent to your reach."
@@ -22,7 +22,7 @@ normal = "The target of a reposition combat maneuver must remain within your rea
 
 You move an opponent and use his momentum to send him reeling across the battlefield.\
 **Prerequisites:** Int 13, [Combat Expertise](ref/feat/combat-expertise),
-[Improved Reposition](ref/feat/improved-reposition).\
+[Improved Reposition](ref/feat/improved-reposition), base attack bonus +3 or monk level 1st.\
 **Benefit:** When you successfully [reposition](ref/rule/reposition) an opponent, its movement need
 not remain within your reach, though once the opponent leaves your reach, its remaining movement
 must be in a straight line. This movement doesn't provoke attacks of opportunity unless you have the

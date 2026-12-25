@@ -14,14 +14,14 @@ page = "26"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-prerequisites = "Improved Unarmed Strike, and either a ki pool or martial flexibility class feature."
+prerequisites = "Improved Unarmed Strike, base attack bonus +6, ki pool or martial flexibility class feature."
 prerequisite_feats = ["ref/feat/improved-unarmed-strike"]
 special = "A monk can substitute his class level for his base attack bonus for this feat's effects."
 +++
 
 You strikes land exactly where you mean them to.\
-**Prerequisites:** [Improved Unarmed Strike](ref/feat/improved-unarmed-strike), and either a ki pool
-or martial flexibility class feature.
+**Prerequisites:** [Improved Unarmed Strike](ref/feat/improved-unarmed-strike), base attack bonus
++6, ki pool or martial flexibility class feature.
 
 As a full-round action, you can expend 1 ki point or one daily use of martial flexibility to use a
 limited version of the targeted strike deed, targeting either hands or legs with an unarmed attack.
