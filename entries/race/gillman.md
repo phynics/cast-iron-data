@@ -41,6 +41,7 @@ traits = [
   { key = "swim-speed", title = "Swim Speed" },
   { key = "amphibious", title = "Amphibious" },
   { key = "enchantment-resistance", title = "Enchantment Resistance" },
+  { key = "servitor", title = "Servitor" },
   { key = "water-dependent", title = "Water Dependent" },
   { key = "languages", title = "Languages" },
 ]
@@ -101,6 +102,12 @@ and always treat Swim as a class skill.
 
 **Enchantment Resistance:** Gillmen gain a +2 racial saving throw bonus against non-aboleth
 enchantment spells and effects, but take a -2 penalty on such saving throws against aboleth sources.
+
+**Servitor:** Gillmen serve the dark, unfathomable schemes of the reclusive aboleths, but unless the
+gillmen go against the orders of their aboleth masters (which are often unknown to them, masked in
+the form of hidden memories triggered by key events), they are free to act as they wish. In a
+campaign, these orders are wholly up to the GM, meaning the player of a gillman character cedes some
+elements of self-control when it best serves the story of the campaign.
 
 **Water Dependent:** A gillman's body requires constant submersion in fresh or salt water. Gillmen
 who spend more than 1 day without fully submerging themselves in water risk internal organ failure,

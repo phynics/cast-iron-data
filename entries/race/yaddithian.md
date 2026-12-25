@@ -61,7 +61,7 @@ in its mind (but must expend the normal resources to learn new spells).
 aging and are immune to magical aging effects.
 
 **Languages:** Yaddithians begin play speaking Yaddithian. Yaddithians with high Intelligence scores
-can choose any languages they want (except secret languages, such as Druidic).
+can choose any language as a bonus language.
 
 This insectile biped has a tapir-like snout and is unmistakably alien in appearance, despite its
 vaguely humanoid shape.

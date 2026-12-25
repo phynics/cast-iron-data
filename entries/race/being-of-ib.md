@@ -72,6 +72,3 @@ required by its spells with thought components.
 
 **Languages:** A being of Ib cannot speak, but is entirely capable of learning and understanding
 languages. The creatures' language, Ib, is a combination of hand gestures and facial expressions.
-
-The curious ears and flabby lips of this sickly green human-shaped ghostly creature frame its
-frog-like face, yet only empty sockets stare from where its eyes should be.

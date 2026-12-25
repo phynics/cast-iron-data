@@ -64,7 +64,7 @@ on attack rolls, a -1 penalty on combat maneuver checks and to their Combat Mane
 **Low-Light Vision:** Orang-Pendaks can see twice as far as humans in conditions of dim light.
 
 **Own Two Feet:** Orang-pendaks are extremely unnerved whenever they are riding another creature or
-on a vehicle, and they take a - 2 penalty on ability checks, attack rolls, damage rolls, saving
+on a vehicle, and they take a -2 penalty on ability checks, attack rolls, damage rolls, saving
 throws, and skill checks when doing so.
 
 **Simian Empathy:** Orang-pendaks gain a +4 racial bonus on Handle Animal and wild empathy checks

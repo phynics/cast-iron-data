@@ -24,7 +24,7 @@ languages = ["Aquan", "Common"]
 bonus_languages = ["Aklo", "Draconic", "Elven", "Giant", "Gnome", "Goblin", "Halfling"]
 traits = [
   { key = "ability-scores" },
-  { key = "humanoid", title = "Humanoid" },
+  { key = "aquatic", title = "Aquatic" },
   { key = "medium", title = "Medium" },
   { key = "low-light-vision", title = "Low-Light Vision" },
   { key = "natural-armor", title = "Natural Armor" },
@@ -82,7 +82,7 @@ exactly. PC locathahs have the following racial traits.
 **+2 Dexterity, +2 Wisdom, -2 Intelligence:** Locathahs are agile and intuitive, but they are more
 interested in travel and experiences than in academia.
 
-**Humanoid:** Locathahs are humanoids with the aquatic subtype.
+**Aquatic:** Locathahs are humanoids with the aquatic subtype.
 
 **Medium:** Locathahs are Medium creatures and have no bonuses or penalties due to their size.
 

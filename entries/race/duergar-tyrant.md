@@ -41,14 +41,15 @@ traits = [
 ]
 +++
 
-Duergar tyrants are defined by their class levels - they do not have racial Hit Dice. Duergar
-tyrants have all of the racial traits of [duergar](ref/race/duergar) characters except
+Duergar tyrants are defined by their class levels - they do not have racial Hit Dice. A duergar
+tyrant's Challenge Rating is equal to her class level. Duergar tyrants have all of the racial traits
+of [duergar](ref/race/duergar) characters except
 [spell-like abilities](ref/umr/spell-like-abilities), in addition to the following.
 
 ### Duergar Racial Traits
 
 **+2 Strength, +4 Constitution, +2 Wisdom, -2 Charisma:** Duergar tyrants are strong, hardy, and
-willful.
+willful. These ability score modifiers replace the standard duergar ability score modifiers.
 
 **Medium:** Duergar Tyrants are Medium creatures and have no bonuses or penalties due to their size.
 

@@ -256,7 +256,7 @@ serve aboard pirate ships, where their traits are well appreciated.
 
 _Ability Modifiers_ +2 Wisdom, -2 Intelligence (+2 Constitution while shapechanged)\
 _Alternate Skill Modifiers_ Perception, Swim\
-_Alternate Spell-Like Ability_ [charm animal](ref/spell/charm-animal) (aquatic animals only) 3/day
+_Alternate Spell-Like Ability_ [charm animal](ref/spell/charm-animal) (aquatic animals only) 1/day
 
 ##### Bestial Features
 
