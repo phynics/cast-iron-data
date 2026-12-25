@@ -2,13 +2,16 @@
 id = "ref/umr/second-save"
 kind = "rule"
 title = "Second Save"
-source_ids = ["mythic-adventures"]
+source_ids = ["mythic-adventures", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "second_save", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "mythic-adventures"
 page = "228"
+[[sources]]
+publication = "bestiary-5"
+page = "299"
 
 [fields]
 kind = "none"

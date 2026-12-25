@@ -2,12 +2,18 @@
 id = "ref/umr/blood-rage"
 kind = "rule"
 title = "Blood Rage"
-source_ids = ["bestiary-4"]
+source_ids = ["bestiary-4", "bestiary-2", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blood_rage", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-4"
+page = "290"
+[[sources]]
+publication = "bestiary-2"
+page = "294"
+[[sources]]
+publication = "bestiary-5"
 page = "290"
 
 [fields]

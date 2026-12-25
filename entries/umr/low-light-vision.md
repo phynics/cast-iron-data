@@ -2,7 +2,7 @@
 id = "ref/umr/low-light-vision"
 kind = "rule"
 title = "Low-Light Vision"
-source_ids = ["bestiary-5", "bestiary-6"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "low_light_vision", path = "json/umr.json" },
 ]
@@ -12,6 +12,12 @@ page = "295"
 [[sources]]
 publication = "bestiary-6"
 page = "295"
+[[sources]]
+publication = "bestiary"
+page = "301"
+[[sources]]
+publication = "bestiary-4"
+page = "296"
 
 [fields]
 kind = "none"

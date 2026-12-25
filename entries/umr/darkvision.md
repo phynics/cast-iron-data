@@ -2,7 +2,7 @@
 id = "ref/umr/darkvision"
 kind = "rule"
 title = "Darkvision"
-source_ids = ["bestiary-5", "bestiary-6"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "darkvision", path = "json/umr.json" },
 ]
@@ -11,6 +11,9 @@ publication = "bestiary-5"
 page = "292"
 [[sources]]
 publication = "bestiary-6"
+page = "292"
+[[sources]]
+publication = "bestiary-4"
 page = "292"
 
 [fields]

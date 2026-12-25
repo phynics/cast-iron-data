@@ -2,7 +2,7 @@
 id = "ref/umr/freeze"
 kind = "rule"
 title = "Freeze"
-source_ids = ["bestiary-5", "bestiary-6"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary-2", "bestiary-3", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "freeze", path = "json/umr.json" },
 ]
@@ -12,6 +12,15 @@ page = "293"
 [[sources]]
 publication = "bestiary-6"
 page = "293"
+[[sources]]
+publication = "bestiary-2"
+page = "297"
+[[sources]]
+publication = "bestiary-3"
+page = "295"
+[[sources]]
+publication = "bestiary-4"
+page = "294"
 
 [fields]
 kind = "none"

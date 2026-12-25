@@ -2,13 +2,16 @@
 id = "ref/umr/lycanthropic-empathy"
 kind = "rule"
 title = "Lycanthropic Empathy"
-source_ids = ["bestiary-2"]
+source_ids = ["bestiary-2", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lycanthropic_empathy", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-2"
 page = "298"
+[[sources]]
+publication = "bestiary-4"
+page = "296"
 
 [fields]
 kind = "none"

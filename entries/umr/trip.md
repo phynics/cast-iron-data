@@ -2,7 +2,7 @@
 id = "ref/umr/trip"
 kind = "rule"
 title = "Trip"
-source_ids = ["bestiary-5", "bestiary-6"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary", "bestiary-2", "bestiary-3"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "trip", path = "json/umr.json" },
 ]
@@ -11,6 +11,15 @@ publication = "bestiary-5"
 page = "301"
 [[sources]]
 publication = "bestiary-6"
+page = "300"
+[[sources]]
+publication = "bestiary"
+page = "305"
+[[sources]]
+publication = "bestiary-2"
+page = "302"
+[[sources]]
+publication = "bestiary-3"
 page = "300"
 
 [fields]

@@ -2,12 +2,21 @@
 id = "ref/umr/whirlwind"
 kind = "rule"
 title = "Whirlwind"
-source_ids = ["bestiary-3"]
+source_ids = ["bestiary-3", "bestiary", "bestiary-2", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "whirlwind", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "bestiary-3"
+page = "301"
+[[sources]]
+publication = "bestiary"
+page = "306"
+[[sources]]
+publication = "bestiary-2"
+page = "303"
+[[sources]]
+publication = "bestiary-4"
 page = "301"
 
 [fields]

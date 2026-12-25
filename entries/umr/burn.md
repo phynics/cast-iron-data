@@ -2,7 +2,7 @@
 id = "ref/umr/burn"
 kind = "rule"
 title = "Burn"
-source_ids = ["bestiary-5", "bestiary-6"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary", "bestiary-2", "bestiary-3", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "burn", path = "json/umr.json" },
 ]
@@ -11,6 +11,18 @@ publication = "bestiary-5"
 page = "291"
 [[sources]]
 publication = "bestiary-6"
+page = "291"
+[[sources]]
+publication = "bestiary"
+page = "298"
+[[sources]]
+publication = "bestiary-2"
+page = "294"
+[[sources]]
+publication = "bestiary-3"
+page = "292"
+[[sources]]
+publication = "bestiary-4"
 page = "291"
 
 [fields]

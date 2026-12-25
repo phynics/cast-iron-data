@@ -2,7 +2,7 @@
 id = "ref/umr/constrict"
 kind = "rule"
 title = "Constrict"
-source_ids = ["bestiary-5", "bestiary-6"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary", "bestiary-2", "bestiary-3", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "constrict", path = "json/umr.json" },
 ]
@@ -11,6 +11,18 @@ publication = "bestiary-5"
 page = "291"
 [[sources]]
 publication = "bestiary-6"
+page = "291"
+[[sources]]
+publication = "bestiary"
+page = "298"
+[[sources]]
+publication = "bestiary-2"
+page = "295"
+[[sources]]
+publication = "bestiary-3"
+page = "293"
+[[sources]]
+publication = "bestiary-4"
 page = "291"
 
 [fields]

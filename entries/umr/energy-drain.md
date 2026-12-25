@@ -2,7 +2,7 @@
 id = "ref/umr/energy-drain"
 kind = "rule"
 title = "Energy Drain"
-source_ids = ["bestiary-5", "bestiary-6"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary", "bestiary-2", "bestiary-3", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "energy_drain", path = "json/umr.json" },
 ]
@@ -11,6 +11,18 @@ publication = "bestiary-5"
 page = "292"
 [[sources]]
 publication = "bestiary-6"
+page = "293"
+[[sources]]
+publication = "bestiary"
+page = "299"
+[[sources]]
+publication = "bestiary-2"
+page = "296"
+[[sources]]
+publication = "bestiary-3"
+page = "294"
+[[sources]]
+publication = "bestiary-4"
 page = "293"
 
 [fields]

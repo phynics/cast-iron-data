@@ -2,13 +2,16 @@
 id = "ref/umr/x-ray-vision"
 kind = "rule"
 title = "X-Ray Vision"
-source_ids = ["mythic-adventures"]
+source_ids = ["mythic-adventures", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "x_ray_vision", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "mythic-adventures"
 page = "228"
+[[sources]]
+publication = "bestiary-5"
+page = "301"
 
 [fields]
 kind = "none"

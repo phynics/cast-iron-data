@@ -2,13 +2,19 @@
 id = "ref/umr/poisonous-blood"
 kind = "rule"
 title = "Poisonous Blood"
-source_ids = ["mythic-adventures"]
+source_ids = ["mythic-adventures", "bestiary-4", "bestiary-5"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "poisonous_blood", path = "json/umr.json" },
 ]
 [[sources]]
 publication = "mythic-adventures"
 page = "227"
+[[sources]]
+publication = "bestiary-4"
+page = "297"
+[[sources]]
+publication = "bestiary-5"
+page = "297"
 
 [fields]
 kind = "none"

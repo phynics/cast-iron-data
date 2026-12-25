@@ -2,7 +2,7 @@
 id = "ref/umr/spell-resistance"
 kind = "rule"
 title = "Spell Resistance"
-source_ids = ["bestiary-5", "bestiary-6"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary", "bestiary-2", "bestiary-3", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spell_resistance", path = "json/umr.json" },
 ]
@@ -12,6 +12,18 @@ page = "299"
 [[sources]]
 publication = "bestiary-6"
 page = "298"
+[[sources]]
+publication = "bestiary"
+page = "304"
+[[sources]]
+publication = "bestiary-2"
+page = "301"
+[[sources]]
+publication = "bestiary-3"
+page = "299"
+[[sources]]
+publication = "bestiary-4"
+page = "299"
 
 [fields]
 kind = "none"

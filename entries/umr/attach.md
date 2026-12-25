@@ -2,7 +2,7 @@
 id = "ref/umr/attach"
 kind = "rule"
 title = "Attach"
-source_ids = ["bestiary-5", "bestiary-6"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary-2", "bestiary-3", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "attach", path = "json/umr.json" },
 ]
@@ -11,6 +11,15 @@ publication = "bestiary-5"
 page = "290"
 [[sources]]
 publication = "bestiary-6"
+page = "290"
+[[sources]]
+publication = "bestiary-2"
+page = "294"
+[[sources]]
+publication = "bestiary-3"
+page = "292"
+[[sources]]
+publication = "bestiary-4"
 page = "290"
 
 [fields]

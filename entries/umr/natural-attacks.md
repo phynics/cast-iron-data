@@ -2,7 +2,7 @@
 id = "ref/umr/natural-attacks"
 kind = "rule"
 title = "Natural Attacks"
-source_ids = ["bestiary-5", "bestiary-6"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary", "bestiary-2", "bestiary-3", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "natural_attacks", path = "json/umr.json" },
 ]
@@ -12,6 +12,18 @@ page = "296"
 [[sources]]
 publication = "bestiary-6"
 page = "295, 297"
+[[sources]]
+publication = "bestiary"
+page = "301, 302"
+[[sources]]
+publication = "bestiary-2"
+page = "299"
+[[sources]]
+publication = "bestiary-3"
+page = "297"
+[[sources]]
+publication = "bestiary-4"
+page = "296, 297"
 
 [fields]
 kind = "none"

@@ -2,7 +2,7 @@
 id = "ref/umr/vulnerabilities"
 kind = "rule"
 title = "Vulnerabilities"
-source_ids = ["bestiary-5", "bestiary-6"]
+source_ids = ["bestiary-5", "bestiary-6", "bestiary", "bestiary-2", "bestiary-3", "bestiary-4"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "vulnerabilities", path = "json/umr.json" },
 ]
@@ -12,6 +12,18 @@ page = "301"
 [[sources]]
 publication = "bestiary-6"
 page = "300"
+[[sources]]
+publication = "bestiary"
+page = "305"
+[[sources]]
+publication = "bestiary-2"
+page = "303"
+[[sources]]
+publication = "bestiary-3"
+page = "301"
+[[sources]]
+publication = "bestiary-4"
+page = "301"
 
 [fields]
 kind = "none"
