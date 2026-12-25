@@ -15,6 +15,9 @@ page = "213"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["keen-senses", "sure-footed"] },
+]
 +++
 
 Halflings seem to pop up wherever humans are found, in part because they actively support and move

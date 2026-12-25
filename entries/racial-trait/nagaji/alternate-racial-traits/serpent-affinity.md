@@ -15,6 +15,9 @@ page = "216"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/nagaji", replaces = ["resistant"] },
+]
 +++
 
 Nagaji clerics with this racial trait and the Scalykind domain use their domain powers and spells at

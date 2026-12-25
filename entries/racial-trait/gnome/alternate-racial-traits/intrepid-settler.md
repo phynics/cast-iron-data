@@ -15,6 +15,9 @@ page = "211"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["illusion-resistance", "keen-senses", "obsessive"] },
+]
 +++
 
 Some gnomes add to the thrill of living by settling in precarious places such as the flotsam of

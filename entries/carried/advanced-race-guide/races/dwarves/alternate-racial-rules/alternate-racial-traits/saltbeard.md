@@ -18,6 +18,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["defensive-training", "hatred", "stonecunning"], changes = ["greed"] },
+]
 +++
 
 Dwarves occasionally found iron cities along rugged seacoasts, and natives of such cities gain a +2

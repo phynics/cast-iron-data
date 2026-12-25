@@ -46,6 +46,7 @@ traits = [
   { key = "resist-level-drain", title = "Resist Level Drain" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 The half-living children of vampires birthed by human females, dhampirs are progenies of both horror

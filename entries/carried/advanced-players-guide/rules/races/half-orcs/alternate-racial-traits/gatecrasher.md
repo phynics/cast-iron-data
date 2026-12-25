@@ -18,6 +18,9 @@ page = "19"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["orc-ferocity"] },
+]
 +++
 
 Many half-orcs revel in acts of wanton destruction. Half-orcs with this racial trait gain a +2 bonus

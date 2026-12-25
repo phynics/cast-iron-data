@@ -15,6 +15,9 @@ page = "40"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["adaptability"] },
+]
 +++
 
 Some half-elves descend from elves who are not from this world, but rather visitors from another

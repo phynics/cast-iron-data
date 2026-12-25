@@ -18,6 +18,9 @@ page = "32"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["illusion-resistance", "obsessive"] },
+]
 +++
 
 Some gnomes have an instinctive understanding of poisons and their uses. Gnomes gain a +2 racial

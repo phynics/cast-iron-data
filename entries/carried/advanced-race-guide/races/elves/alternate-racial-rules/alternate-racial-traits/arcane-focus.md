@@ -18,6 +18,9 @@ page = "22"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["weapon-familiarity"] },
+]
 +++
 
 Some elven families have such long traditions of producing wizards (and other arcane spellcasters)

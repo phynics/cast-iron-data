@@ -15,6 +15,9 @@ page = "210"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic", "weapon-familiarity"] },
+]
 +++
 
 Elves who frequently interact with shorter-lived species, especially members who hail from Varisia,

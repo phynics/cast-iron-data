@@ -15,6 +15,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["skilled"] },
+]
 +++
 
 Humans trained to spot fey masquerading as their kin gain a +2 racial bonus on saving throws against

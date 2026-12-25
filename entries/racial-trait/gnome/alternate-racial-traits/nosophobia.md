@@ -15,6 +15,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["obsessive"] },
+]
 +++
 
 Gnomes are humanoid, rather than fey, and are therefore not particularly susceptible to the

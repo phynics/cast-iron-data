@@ -15,6 +15,9 @@ page = "20"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/oread", changes = ["ability-scores", "spell-like-ability", "earth-affinity"], gives = { ability_modifiers = { dexterity = -2, constitution = 2, wisdom = 2 } } },
+]
 +++
 
 Stolid and indomitable, ironsoul oreads undertake great works, both physical and conceptual, with

@@ -18,6 +18,9 @@ page = "169"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", replaces = ["spell-like-ability"] },
+]
 +++
 
 Some tieflings take on the more bestial aspects of their fiendish ancestors. These tieflings exhibit

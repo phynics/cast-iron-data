@@ -18,6 +18,9 @@ page = "132"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kobold", replaces = ["crafty"] },
+]
 +++
 
 Some kobolds have a talent for training animals and beasts to help them both on and off the

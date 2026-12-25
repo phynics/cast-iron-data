@@ -15,6 +15,9 @@ page = "215"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/goblin", changes = ["skilled"], note = "Replaces only the bonus on Stealth checks." },
+]
 +++
 
 Goblins use ramshackle equipment and vehicles that seem like they should never function. Goblins

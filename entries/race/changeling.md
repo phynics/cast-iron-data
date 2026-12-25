@@ -45,6 +45,7 @@ traits = [
   { key = "darkvision", title = "Darkvision" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Born of mysterious origins and raised by unknowing foster parents, changelings are the children of

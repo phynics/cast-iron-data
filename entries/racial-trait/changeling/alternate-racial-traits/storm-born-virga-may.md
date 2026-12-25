@@ -15,6 +15,9 @@ page = "9"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/changeling", changes = ["hag-racial-trait"] },
+]
 +++
 
 Born with cold temperaments but hot passions, virga mays reject large crowds and open spaces and

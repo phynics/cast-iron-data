@@ -15,6 +15,9 @@ page = "211"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic", "weapon-familiarity"] },
+]
 +++
 
 Some elves obsess over the fundamentals of magic, training for decades to add layers of potent

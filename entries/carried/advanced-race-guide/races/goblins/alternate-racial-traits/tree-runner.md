@@ -18,6 +18,9 @@ page = "115"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/goblin", replaces = ["skilled"] },
+]
 +++
 
 In trackless rain forests and marshes, it can be difficult to find dry ground to build on. Goblin

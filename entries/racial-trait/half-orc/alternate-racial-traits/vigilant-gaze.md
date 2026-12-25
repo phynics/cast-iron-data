@@ -15,6 +15,10 @@ page = "15"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["darkvision"] },
+]
+gives = { senses = [{ sense = "low-light vision" }] }
 +++
 
 Half-orcs trained as bodyguards in foreign courts develop a keen eye for trouble, but their night

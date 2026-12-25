@@ -15,6 +15,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kitsune", replaces = ["agile", "kitsune-magic"] },
+]
 +++
 
 Some kitsune focus on diversifying their skill set in order to better blend in with their human

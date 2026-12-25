@@ -18,6 +18,9 @@ page = "126"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ifrit", replaces = ["fire-affinity"] },
+]
 +++
 
 Ifrits thrive in the deserts of the world, where their keen instincts and resistance to heat give

@@ -18,6 +18,9 @@ page = "169"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", replaces = ["spell-like-ability", "fiendish-sorcery"] },
+]
 +++
 
 Rare tieflings have a peculiar sight that allows them to see the state of a creature's soul. They

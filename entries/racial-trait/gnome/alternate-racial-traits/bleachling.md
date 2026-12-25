@@ -15,6 +15,9 @@ page = "6"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["obsessive"], changes = ["gnome-magic"] },
+]
 +++
 
 Gnomes who have survived the Bleaching are immune to effects of the Bleaching thereafter. These

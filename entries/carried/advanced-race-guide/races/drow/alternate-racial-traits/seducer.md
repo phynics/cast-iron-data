@@ -18,6 +18,9 @@ page = "103"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/drow", replaces = ["drow-immunities"] },
+]
 +++
 
 Certain drow possess an innate understanding of the darkest desires that lurk in every heart. Drow

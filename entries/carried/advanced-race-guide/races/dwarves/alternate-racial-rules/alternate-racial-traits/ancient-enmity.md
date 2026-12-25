@@ -18,6 +18,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["hatred"] },
+]
 +++
 
 Dwarves have long been in conflict with elves, especially the hated drow. Dwarves with this racial

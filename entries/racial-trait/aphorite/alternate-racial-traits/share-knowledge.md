@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aphorite", changes = ["aphorite-resistances"] },
+]
 +++
 
 Certain aphorites have a sliver of their creators' ability to combine their collective intellect and

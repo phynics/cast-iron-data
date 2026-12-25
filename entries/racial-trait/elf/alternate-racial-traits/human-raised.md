@@ -15,6 +15,9 @@ page = "211"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic", "weapon-familiarity"] },
+]
 +++
 
 Forlorn—elves raised outside of elven communities—are accustomed to other races' brevity of life.

@@ -18,6 +18,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["stonecunning"] },
+]
 +++
 
 Dwarves with this racial trait can skillfully negotiate rocky terrain. They can ignore difficult

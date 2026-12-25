@@ -15,6 +15,9 @@ page = "213"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["skilled"] },
+]
 +++
 
 Humans have come to shape the face of Golarion because they are inveterate innovators. Humans with

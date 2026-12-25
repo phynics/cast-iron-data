@@ -15,6 +15,9 @@ page = "16"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/duskwalker", replaces = ["ward-against-corruption"] },
+]
 +++
 
 Duskwalkers tied to the mighty yamarajes can draw upon a fraction of the final judges' sagacity.

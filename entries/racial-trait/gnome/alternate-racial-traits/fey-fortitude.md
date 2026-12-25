@@ -15,6 +15,9 @@ page = "16"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["weapon-familiarity"] },
+]
 +++
 
 Gnomes with this racial trait are infused with a connection to life. They gain a +2 racial bonus on

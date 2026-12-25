@@ -18,6 +18,9 @@ page = "72"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["skilled"] },
+]
 +++
 
 Humans who eke out a life in a city's teeming slums must be quick and clever. They gain a +2 racial

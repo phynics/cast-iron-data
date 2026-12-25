@@ -18,6 +18,9 @@ page = "102"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/drow", replaces = ["poison-use"] },
+]
 +++
 
 The enmity between the drow and elves and dwarves is long-standing and deeply entrenched. Drow with

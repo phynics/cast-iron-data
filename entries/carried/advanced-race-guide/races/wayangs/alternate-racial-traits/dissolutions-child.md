@@ -18,6 +18,9 @@ page = "210"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/wayang", replaces = ["shadow-magic"] },
+]
 +++
 
 Once per day, you may change your appearance to look as if you were little more than a 4-foot-tall

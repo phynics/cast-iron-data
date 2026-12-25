@@ -16,6 +16,10 @@ page = "15"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/drow", replaces = ["drow-immunities", "keen-senses"] },
+  { race = "ref/race/half-elf", replaces = ["elven-immunities", "keen-senses"] },
+]
 +++
 
 The Darklands is full of strange energies, and the drow or half-drow who live there practice bloody

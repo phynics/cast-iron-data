@@ -42,6 +42,7 @@ traits = [
   { key = "weapon-familiarity", title = "Weapon Familiarity" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Vishkanyas are a race of exotic humanoids with poisonous blood. Possessed of an alien beauty, these

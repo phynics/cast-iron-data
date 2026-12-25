@@ -18,6 +18,9 @@ page = "175"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/undine", replaces = ["darkvision"], note = "Darkvision 120 feet only while underwater." },
+]
 +++
 
 The eyes of some undines are especially adapted to the lightless depths of the oceans, but not to

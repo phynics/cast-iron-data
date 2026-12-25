@@ -40,6 +40,10 @@ traits = [
   { key = "stalker", title = "Stalker" },
   { key = "languages", title = "Languages" },
 ]
+alternates = [
+  { title = "Stealthy", replaces = ["jumper", "stalker"] },
+]
+relations_checked = true
 +++
 
 Kasathas are a four-armed nomadic humanoid race from a desert world that orbits a red sun far beyond

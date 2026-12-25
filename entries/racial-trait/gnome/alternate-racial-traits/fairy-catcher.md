@@ -15,6 +15,9 @@ page = "39"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["defensive-training", "hatred", "keen-senses"] },
+]
 +++
 
 Some gnomes are especially sensitive to the presence of fey and receive a +2 racial bonus on

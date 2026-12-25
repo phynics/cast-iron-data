@@ -15,6 +15,9 @@ page = "21"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/sylph", changes = ["ability-scores", "spell-like-ability", "air-affinity"], gives = { ability_modifiers = { dexterity = 2, wisdom = -2, charisma = 2 } } },
+]
 +++
 
 With an abundance of confidence and a shortage of patience, stormsoul sylphs are personalities who

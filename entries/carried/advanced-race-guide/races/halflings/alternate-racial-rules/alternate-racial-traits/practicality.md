@@ -18,6 +18,9 @@ page = "62"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["fearless", "sure-footed"] },
+]
 +++
 
 Halflings value hard work and common sense. Halflings with this racial trait gain a +2 bonus on any

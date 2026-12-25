@@ -15,6 +15,9 @@ page = "214"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/changeling", replaces = ["natural-armor"] },
+]
 +++
 
 Some changelings have an innate talent for magic. They can choose one 1st- or 0-level spell from the

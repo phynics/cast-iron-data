@@ -33,6 +33,7 @@ traits = [
   { key = "psychic-learning", title = "Psychic Learning" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Sometimes a [samsaran](ref/race/samsaran) perishes under especially dramatic emotional

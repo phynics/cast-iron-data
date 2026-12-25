@@ -18,6 +18,9 @@ page = "42"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["adaptability"] },
+]
 +++
 
 Half-elves are skilled at charming others and recovering from faux pas. If half-elves with this

@@ -18,6 +18,9 @@ page = "121"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/hobgoblin", replaces = ["sneaky"] },
+]
 +++
 
 Some hobgoblins scorn caution and subtlety for swagger and bluster. Hobgoblins with this racial

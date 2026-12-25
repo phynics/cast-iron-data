@@ -15,6 +15,9 @@ page = "23"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/shabti", replaces = ["spell-like-ability"] },
+]
 +++
 
 Rather than working to influence others, some shabti focus inward. Once per day as an immediate

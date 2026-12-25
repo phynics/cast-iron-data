@@ -15,6 +15,9 @@ page = "8"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", replaces = ["low-light-vision"] },
+]
 +++
 
 Occasionally the tendrils of a gathlain's symbiotic vines wrap around the gathlain's face like a

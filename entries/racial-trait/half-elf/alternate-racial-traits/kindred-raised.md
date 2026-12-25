@@ -15,6 +15,9 @@ page = "212"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["ability-scores", "adaptability", "elven-immunities", "keen-senses", "multitalented"], gives = { ability_modifiers = { charisma = 2 }, ability_choice = 2, ability_choice_from = ["strength", "dexterity", "constitution", "intelligence", "wisdom"] } },
+]
 +++
 
 While most think of people with one human and one elven parent when they think of half-elves, some

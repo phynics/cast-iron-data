@@ -18,6 +18,9 @@ page = "21"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["sure-footed"] },
+]
 +++
 
 Some halflings specialize in mounted combat. Halflings with this racial trait gain a +2 bonus on

@@ -15,6 +15,9 @@ page = "41"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["bonus-feat"] },
+]
 +++
 
 Humans have the ability to assuage their own fears by convincing themselves that what they saw or

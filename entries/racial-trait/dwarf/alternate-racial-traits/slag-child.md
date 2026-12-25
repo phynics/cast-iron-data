@@ -15,6 +15,9 @@ page = "210"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["defensive-training", "hatred"] },
+]
 +++
 
 Dwarves from dishonored families must append "-slag," "-slagsun," or "-slagdam" to their surnames to

@@ -15,6 +15,9 @@ page = "216"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/samsaran", replaces = ["lifebound"] },
+]
 +++
 
 Samsarans, often from Zi Ha, who live their lives in the mountains are immune to altitude sickness

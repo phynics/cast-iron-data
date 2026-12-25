@@ -15,6 +15,9 @@ page = "211"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["defensive-training", "hatred", "keen-senses"] },
+]
 +++
 
 All gnomes love pranks, but some specialize in those improvised during battle. These gnomes gain a

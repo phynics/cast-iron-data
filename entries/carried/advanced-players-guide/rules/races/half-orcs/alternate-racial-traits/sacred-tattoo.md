@@ -18,6 +18,9 @@ page = "19"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["orc-ferocity"] },
+]
 +++
 
 Tattoos, piercings, and ritual scarification are sacred markings to many half-orcs. Half-orcs with

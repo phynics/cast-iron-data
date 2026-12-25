@@ -44,6 +44,7 @@ traits = [
   { key = "spell-like-abilities", title = "Spell-Like Abilities" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Descended from humans trapped on the Shadow Plane, fetchlings are creatures of darkness and light

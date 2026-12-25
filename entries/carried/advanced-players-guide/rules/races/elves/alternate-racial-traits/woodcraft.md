@@ -18,6 +18,9 @@ page = "13"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic"] },
+]
 +++
 
 Elves know the deep secrets of the wild like no others, especially those of the forests. Elves with

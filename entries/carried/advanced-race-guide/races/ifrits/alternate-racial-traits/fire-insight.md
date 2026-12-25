@@ -18,6 +18,9 @@ page = "126"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ifrit", replaces = ["fire-affinity"] },
+]
 +++
 
 Ifrit spellcasters sometimes find that their elemental heritage makes creatures of fire more willing

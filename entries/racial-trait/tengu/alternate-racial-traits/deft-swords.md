@@ -15,6 +15,9 @@ page = "216"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tengu", replaces = ["sneaky", "natural-weapon"] },
+]
 +++
 
 Some tengu learn dazzling blade techniques that allow them to use their weapons to protect against

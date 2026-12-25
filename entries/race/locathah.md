@@ -33,6 +33,7 @@ traits = [
   { key = "amphibious", title = "Amphibious" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Though unsettling in appearance - at least to most surface races - locathahs are friendly and

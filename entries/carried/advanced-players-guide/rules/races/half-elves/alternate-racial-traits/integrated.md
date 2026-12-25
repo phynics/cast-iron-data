@@ -18,6 +18,9 @@ page = "17"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["adaptability"] },
+]
 +++
 
 Many half-elves are skilled in the art of ingratiating themselves into a community as if they were

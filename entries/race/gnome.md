@@ -57,6 +57,7 @@ traits = [
   { key = "weapon-familiarity", title = "Weapon Familiarity", entry = "ref/racial-trait/gnome/weapon-familiarity" },
   { key = "languages", title = "Languages", entry = "ref/racial-trait/gnome/languages" },
 ]
+relations_checked = true
 +++
 
 Gnomes are distant relatives of the fey, and their history tells of a time when they lived in the

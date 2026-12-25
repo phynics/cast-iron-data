@@ -54,6 +54,7 @@ traits = [
   { key = "weapon-familiarity", title = "Weapon Familiarity", entry = "ref/racial-trait/half-orc/weapon-familiarity" },
   { key = "languages", title = "Languages", entry = "ref/racial-trait/half-orc/languages" },
 ]
+relations_checked = true
 +++
 
 As seen by civilized races, half-orcs are monstrosities, the result of perversion and violence -

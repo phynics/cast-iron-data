@@ -15,6 +15,9 @@ page = "217"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/wayang", replaces = ["lurker"] },
+]
 +++
 
 Many wayangs perform a variety of unusual roles and tasks in wayang society. They gain a +2 racial

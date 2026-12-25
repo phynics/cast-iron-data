@@ -15,6 +15,9 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["intimidating", "weapon-familiarity"] },
+]
 +++
 
 Certain half-orcs know rituals to enhance the strength and brutality of their allies. These

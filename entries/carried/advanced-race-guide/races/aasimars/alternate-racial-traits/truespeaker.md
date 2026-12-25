@@ -18,6 +18,9 @@ page = "85"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", replaces = ["skilled"] },
+]
 +++
 
 There are some aasimars whose language transcends all boundaries. They gain a +2 bonus on

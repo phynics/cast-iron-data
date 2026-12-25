@@ -18,6 +18,9 @@ page = "42"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["adaptability"] },
+]
 +++
 
 The mixed ancestry of some half-elves makes them resistant to mental attacks. Half-elves with this

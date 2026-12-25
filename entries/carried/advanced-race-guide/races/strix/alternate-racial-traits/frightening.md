@@ -18,6 +18,9 @@ page = "200"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/strix", replaces = ["nocturnal"] },
+]
 +++
 
 The strix looks particularly menacing and use this to its advantage, gaining a +2 racial bonus on

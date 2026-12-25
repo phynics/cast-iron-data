@@ -15,6 +15,9 @@ page = "6"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/fetchling", replaces = ["skilled"] },
+]
 +++
 
 Fetchlings from Absalom are known for wheeling and dealing from the city's shadows. A fetchling with

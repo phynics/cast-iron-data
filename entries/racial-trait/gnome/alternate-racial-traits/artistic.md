@@ -15,6 +15,9 @@ page = "16"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["obsessive"] },
+]
 +++
 
 Gnomes with this racial trait gain a +2 racial bonus on a Perform skill of their choice.

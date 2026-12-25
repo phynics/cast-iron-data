@@ -15,6 +15,9 @@ page = "28"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vanara", replaces = ["nimble"] },
+]
 +++
 
 Vanaras are often extraordinarily agile, capable of dancing around slower-moving humans with playful

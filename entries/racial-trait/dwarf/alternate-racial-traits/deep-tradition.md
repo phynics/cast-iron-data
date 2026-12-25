@@ -15,6 +15,9 @@ page = "6"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["defensive-training", "hatred"] },
+]
 +++
 
 While some dwarves focus their early years on training against one specific foe of the dwarven

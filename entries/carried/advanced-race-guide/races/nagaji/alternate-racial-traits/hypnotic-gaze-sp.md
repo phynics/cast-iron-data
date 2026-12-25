@@ -18,6 +18,9 @@ page = "196"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/nagaji", replaces = ["serpents-sense"] },
+]
 +++
 
 The nagaji's gaze is so intense it stops others in their tracks. Once per day, it can attempt to

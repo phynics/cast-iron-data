@@ -21,6 +21,15 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["hatred"] },
+  { race = "ref/race/elf", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/gnome", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/half-elf", replaces = ["multitalented"] },
+  { race = "ref/race/half-orc", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/halfling", replaces = ["fearless"] },
+  { race = "ref/race/human", replaces = ["skilled"], gives = { senses = [{ sense = "low-light vision" }], traits = ["ref/racial-trait/feyborn/alternate-racial-traits/fey-magic", "ref/racial-trait/feyborn/alternate-racial-traits/low-light-vision"] } },
+]
 +++
 
 **Race Point (RP) cost:** 1 RP

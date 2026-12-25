@@ -15,6 +15,9 @@ page = "40"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["keen-senses", "sure-footed"] },
+]
 +++
 
 Glassy eyes and porcelain skin make some halflings look more like dolls than living creatures. If

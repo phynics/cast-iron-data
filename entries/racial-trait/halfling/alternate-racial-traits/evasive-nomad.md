@@ -15,6 +15,9 @@ page = "28"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["fearless"] },
+]
 +++
 
 Song'o halflings rarely grow up in one place, as they are quick to move to a new home whenever they

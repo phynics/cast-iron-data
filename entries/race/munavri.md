@@ -40,6 +40,7 @@ traits = [
   { key = "telepathy", title = "Telepathy" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 These pale humanoids, who hail from the distant shores of strange subterranean oceans, have long

@@ -15,6 +15,9 @@ page = "21"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/sylph", changes = ["ability-scores", "spell-like-ability", "air-affinity"], gives = { ability_modifiers = { dexterity = 2, constitution = -2, charisma = 2 } } },
+]
 +++
 
 Veiled and surreptitious, smokesoul sylphs are natural deceivers, always concealing their true

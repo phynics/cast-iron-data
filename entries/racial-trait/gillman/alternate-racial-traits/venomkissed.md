@@ -15,6 +15,9 @@ page = "9"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gillman", replaces = ["enchantment-resistance"] },
+]
 +++
 
 Some gillmen display an innate resistance to the toxic creatures of the deep. In gillman

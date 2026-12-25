@@ -15,6 +15,9 @@ page = "15"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["adaptability", "keen-senses"] },
+]
 +++
 
 Some drow-blooded half-elves share the drow resistance to magic. A half-elf with this racial trait

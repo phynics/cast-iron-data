@@ -18,6 +18,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic"] },
+]
 +++
 
 Some elves thrive in the deepest deserts, forever roaming across burned and parched lands. Elves

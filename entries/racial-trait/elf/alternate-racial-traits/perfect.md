@@ -15,6 +15,9 @@ page = "38"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-immunities"] },
+]
 +++
 
 The eerie beauty of some elves cannot be denied. Elves with this racial trait receive a +1 racial

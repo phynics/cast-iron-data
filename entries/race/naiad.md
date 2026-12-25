@@ -33,6 +33,7 @@ traits = [
   { key = "water-bond", title = "Water Bond" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Naiads are protectors of freshwater areas such as lakes, ponds, and particularly rivers. While many

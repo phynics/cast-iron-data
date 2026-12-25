@@ -18,6 +18,9 @@ page = "21"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["fearless", "halfling-luck"] },
+]
 +++
 
 Halflings love travel and maps. Halflings with this racial trait receive a +2 bonus on Knowledge

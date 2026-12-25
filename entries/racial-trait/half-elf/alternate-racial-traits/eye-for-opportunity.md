@@ -15,6 +15,9 @@ page = "211"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["adaptability", "keen-senses"] },
+]
 +++
 
 Constantly facing the rough edges of two societies, some half-elves develop a knack for finding

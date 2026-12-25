@@ -18,6 +18,9 @@ page = "175"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/undine", replaces = ["spell-like-ability"] },
+]
 +++
 
 Some undines' outsider heritage can be traced to ooze mephits. These undines have a breath weapon

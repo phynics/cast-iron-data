@@ -15,6 +15,9 @@ page = "39"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["multitalented"] },
+]
 +++
 
 Born to two races, half-elves have a knack for combining different magical traditions. If a half-elf

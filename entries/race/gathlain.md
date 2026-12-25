@@ -45,6 +45,7 @@ traits = [
   { key = "spell-like-abilities", title = "Spell-Like Abilities" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 According to some fey ballads, gathlains were one of the first peoples awakened in the First World,

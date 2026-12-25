@@ -39,6 +39,7 @@ traits = [
   { key = "ganzi-oddity", title = "Ganzi Oddity" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Ganzis are the end result of planar chaos touching living creatures. Where the planes brush against

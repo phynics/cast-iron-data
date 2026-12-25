@@ -15,6 +15,9 @@ page = "216"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/svirfneblin", replaces = ["skilled", "hatred"] },
+]
 +++
 
 Svirfneblin first came to Golarion to thwart the schemes of evil fey. Those who still keep to this

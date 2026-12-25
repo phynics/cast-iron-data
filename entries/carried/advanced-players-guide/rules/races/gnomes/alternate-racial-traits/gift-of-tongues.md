@@ -18,6 +18,9 @@ page = "15"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["defensive-training", "hatred"] },
+]
 +++
 
 Gnomes love languages and learning about those they meet. Gnomes with this racial trait gain a +1

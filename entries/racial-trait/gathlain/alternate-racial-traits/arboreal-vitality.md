@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", changes = ["flight"], gives = { speeds = { fly = 20 }, fly_maneuverability = "poor" } },
+]
 +++
 
 Some gathlains draw exceptional nourishment from any kind of tree through their wings, although

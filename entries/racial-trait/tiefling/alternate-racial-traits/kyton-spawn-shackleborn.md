@@ -18,6 +18,9 @@ page = "252"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", changes = ["ability-scores", "skilled", "spell-like-ability"], gives = { ability_modifiers = { constitution = 2, wisdom = -2, charisma = 2 } } },
+]
 +++
 
 Shackleborn are fascinated by mutilation and torture. Though they prefer to practice their cruel art

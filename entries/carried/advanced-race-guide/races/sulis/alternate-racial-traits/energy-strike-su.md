@@ -18,6 +18,9 @@ page = "202"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/suli", replaces = ["elemental-assault"] },
+]
 +++
 
 A suli with this racial trait has a stronger connection to one energy type than to the other three

@@ -15,6 +15,9 @@ page = "6"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/wyrwood", changes = ["construct"] },
+]
 +++
 
 Through generations of refining the techniques of creation, many young wyrwoods have become closer

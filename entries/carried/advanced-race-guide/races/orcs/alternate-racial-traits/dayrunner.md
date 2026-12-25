@@ -18,6 +18,9 @@ page = "138"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/orc", replaces = ["light-sensitivity"] },
+]
 +++
 
 Orcs refuse to yield to any foe, including the sun. Some spend hour upon hour glaring at the sun

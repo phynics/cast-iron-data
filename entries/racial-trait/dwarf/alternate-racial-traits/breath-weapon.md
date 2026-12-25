@@ -15,6 +15,9 @@ page = "4"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["greed", "hatred", "stonecunning", "weapon-familiarity"] },
+]
 +++
 
 Dwarves with this racial trait can call upon the spirit of a sacred dragon to channel a fraction of

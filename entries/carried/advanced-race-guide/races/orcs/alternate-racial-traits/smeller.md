@@ -18,6 +18,10 @@ page = "139"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/orc", replaces = ["ferocity", "weapon-familiarity"], note = "Half the normal range." },
+]
+gives = { senses = [{ sense = "scent", range = 15 }] }
 +++
 
 Orcs with this racial trait gain a limited scent ability with half the normal range. This racial

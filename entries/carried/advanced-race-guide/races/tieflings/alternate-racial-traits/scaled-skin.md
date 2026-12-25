@@ -18,6 +18,9 @@ page = "169"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", replaces = ["fiendish-resistance"] },
+]
 +++
 
 The skin of these tieflings provides some energy resistance, but is also as hard as armor. Choose

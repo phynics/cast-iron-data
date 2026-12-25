@@ -15,6 +15,9 @@ page = "210"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["greed", "hatred", "hardy"] },
+]
 +++
 
 Dwarves who make their homes in the Sky Citadels are trained to outlast sieges and serve as vigilant

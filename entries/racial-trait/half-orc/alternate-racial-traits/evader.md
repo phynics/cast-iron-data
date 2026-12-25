@@ -18,6 +18,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["intimidating"] },
+]
 +++
 
 Gloomkin characters may select the following racial trait.

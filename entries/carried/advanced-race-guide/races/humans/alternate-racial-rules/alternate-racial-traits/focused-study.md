@@ -18,6 +18,9 @@ page = "72"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["bonus-feat"] },
+]
 +++
 
 All humans are skillful, but some, rather than being generalists, tend to specialize in a handful of

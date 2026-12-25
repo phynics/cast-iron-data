@@ -17,6 +17,12 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["darkvision"] },
+  { race = "ref/race/half-orc", replaces = ["darkvision"] },
+  { race = "ref/race/human", replaces = ["skilled"], gives = { traits = ["ref/racial-trait/feyborn/alternate-racial-traits/fey-magic", "ref/racial-trait/feyborn/alternate-racial-traits/fey-thoughts"] } },
+]
+gives = { senses = [{ sense = "low-light vision" }] }
 +++
 
 **Race Point (RP) cost:** 1 RP

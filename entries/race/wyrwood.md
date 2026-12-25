@@ -36,6 +36,7 @@ traits = [
   { key = "low-light-vision", title = "Low-Light Vision" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Though obviously a wooden construct, this small, nimble creature moves fluidly and purposefully.

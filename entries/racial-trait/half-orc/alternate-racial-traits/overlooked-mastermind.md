@@ -15,6 +15,9 @@ page = "212"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["intimidating", "orc-ferocity", "weapon-familiarity"] },
+]
 +++
 
 Some half-orcs use half-orcs' brutish stereotypes to their advantage, causing others to

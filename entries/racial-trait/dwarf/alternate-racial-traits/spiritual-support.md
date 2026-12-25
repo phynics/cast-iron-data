@@ -15,6 +15,9 @@ page = "210"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["greed", "hardy"] },
+]
 +++
 
 Dwarves greatly value loyalty in faith, and their gods readily reward them for it. They gain a +1

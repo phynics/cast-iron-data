@@ -15,6 +15,9 @@ page = "210"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["defensive-training", "hatred"] },
+]
 +++
 
 Dwarven families who are threatened by hostile magic-users, especially those who face duergar foes,

@@ -15,6 +15,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-immunities", "keen-senses"] },
+]
 +++
 
 Ekujae are so closely attuned to each other and their environment that they seem able to read each

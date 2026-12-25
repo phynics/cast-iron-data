@@ -15,6 +15,9 @@ page = "38"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["stonecunning"] },
+]
 +++
 
 Dwarves with this trait gain a +2 racial bonus on Knowledge (dungeoneering) checks and on Perception

@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["keen-senses"] },
+]
 +++
 
 Elves tend to be too aloof and capricious to make reliable diplomats, but some elves specially train

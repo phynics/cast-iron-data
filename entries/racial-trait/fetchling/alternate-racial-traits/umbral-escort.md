@@ -15,6 +15,9 @@ page = "6"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/fetchling", replaces = ["low-light-vision"], changes = ["spell-like-abilities"] },
+]
 +++
 
 Some fetchlings descend from talented planar travelers who dwelled in the dark places between worlds

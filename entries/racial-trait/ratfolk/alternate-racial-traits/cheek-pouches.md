@@ -1,0 +1,30 @@
++++
+id = "ref/racial-trait/ratfolk/alternate-racial-traits/cheek-pouches"
+kind = "racial_trait"
+title = "Cheek Pouches"
+source_ids = ["monster-codex"]
+section = ["Races", "Ratfolk", "Alternate Racial Traits"]
+tags = ["alternate", "ratfolk"]
+relations = [
+  { kind = "part", target = "ref/race/ratfolk", label = "alternate" },
+]
+[[sources]]
+publication = "monster-codex"
+page = "176"
+
+[fields]
+kind = "racial_trait"
+alternate = true
+alternate_for = [
+  { race = "ref/race/ratfolk", replaces = ["swarming"] },
+]
++++
+
+Some ratfolk have developed stretchy cheek pouches that they can use to hold and carry small loads
+up to 1 cubic foot in volume and 10 pounds in weight, such as light weapons, potions, scrolls, and
+similar objects. Such a ratfolk can transfer a held object to his cheek pouches or extract an object
+from his cheek pouches as a swift action. As a move action that provokes an attack of opportunity,
+the ratfolk can instead massage all of the items held in the cheek pouches onto the ground in the
+square it occupies. As long as the ratfolk has at least one object in its cheek pouches, its speech
+is difficult to understand, and it has a 20% spell failure chance when casting spells with verbal
+components. This racial trait replaces swarming.

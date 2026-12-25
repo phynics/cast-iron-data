@@ -32,6 +32,7 @@ traits = [
   { key = "mouthless", title = "Mouthless" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 These mysterious humanoids require no food - indeed, they have no mouths - and they have no eyes

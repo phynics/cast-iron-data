@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gathlain", replaces = ["spell-like-abilities"] },
+]
 +++
 
 Many gathlains excitedly share every last bit of gossip they can find. These gathlains gain a +2

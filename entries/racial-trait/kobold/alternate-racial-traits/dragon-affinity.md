@@ -15,6 +15,9 @@ page = "216"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kobold", replaces = ["armor"] },
+]
 +++
 
 Kobold sorcerers with the draconic bloodline or kobold bloodline treat their Charisma scores as 2

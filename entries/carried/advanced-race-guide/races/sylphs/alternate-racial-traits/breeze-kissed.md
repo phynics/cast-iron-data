@@ -18,6 +18,9 @@ page = "156"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/sylph", replaces = ["air-affinity"] },
+]
 +++
 
 Breezes seem to follow most sylphs wherever they go, but some sylphs are better able to control

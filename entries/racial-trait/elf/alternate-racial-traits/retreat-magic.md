@@ -15,6 +15,9 @@ page = "211"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic"] },
+]
 +++
 
 Elves raised in the traditions of those who protected elven holdings before, during, and shortly

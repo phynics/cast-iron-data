@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aphorite", replaces = ["spell-like-ability"] },
+]
 +++
 
 With vague memories of the Perfect City resting somewhere deep in their minds, aphorites with this

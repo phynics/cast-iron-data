@@ -15,6 +15,9 @@ page = "21"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vine-leshy", replaces = ["change-shape", "plantspeech"] },
+]
 +++
 
 Vine leshys made from poison ivy vines carry natural poison in their bodies. As a swift action, the

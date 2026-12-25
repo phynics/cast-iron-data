@@ -15,6 +15,9 @@ page = "18"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/wyvaran", replaces = ["slapping-tail"] },
+]
 +++
 
 Most wyvarans crave treasure, but for some, amassing wealth is a compulsion. Wyvarans with this

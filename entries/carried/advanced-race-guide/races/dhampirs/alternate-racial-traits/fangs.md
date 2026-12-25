@@ -18,6 +18,9 @@ page = "97"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dhampir", replaces = ["spell-like-ability"] },
+]
 +++
 
 On occasion, a dhampir may inherit his father's lengthy canines. Whenever the dhampir makes a

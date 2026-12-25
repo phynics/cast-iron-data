@@ -15,6 +15,9 @@ page = "21"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vine-leshy", replaces = ["pass-without-trace"] },
+]
 +++
 
 A vine leshy made from a grapevine can produce magically infused fruit that can heal her allies. She

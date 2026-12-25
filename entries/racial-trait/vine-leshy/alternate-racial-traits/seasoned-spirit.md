@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vine-leshy", replaces = ["unassuming-foliage", "climber"], changes = ["plantspeech"] },
+]
 +++
 
 Long-lived vine leshys are less flexible, but they have established stronger bonds with the natural

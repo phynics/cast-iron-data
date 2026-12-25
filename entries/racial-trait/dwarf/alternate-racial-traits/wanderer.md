@@ -15,6 +15,9 @@ page = "4"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["hardy"] },
+]
 +++
 
 Freed from the confines of duty, certain fey-touched dwarves are stricken with wanderlust. These

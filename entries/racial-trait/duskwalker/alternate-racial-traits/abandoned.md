@@ -15,6 +15,9 @@ page = "16"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/duskwalker", replaces = ["skilled"] },
+]
 +++
 
 Some duskwalker children are shunned and feared by their communities, forced to steal and scavenge

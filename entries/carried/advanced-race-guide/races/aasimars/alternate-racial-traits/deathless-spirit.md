@@ -18,6 +18,9 @@ page = "84"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", replaces = ["celestial-resistance"] },
+]
 +++
 
 Particularly strong-willed aasimars possess celestial spirits capable of resisting the powers of

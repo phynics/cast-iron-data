@@ -15,6 +15,9 @@ page = "40"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["orc-ferocity", "weapon-familiarity"] },
+]
 +++
 
 Some half-orcs channel negative emotions through magic. The DCs of any saving throws against spells

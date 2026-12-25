@@ -18,6 +18,9 @@ page = "109"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/fetchling", changes = ["spell-like-abilities"] },
+]
 +++
 
 Rather than taking on the forms of others, some fetchling are adept at destroying the memories of

@@ -21,6 +21,7 @@ traits = [
   { key = "spell-resistance", title = "Spell Resistance" },
   { key = "spell-like-abilities", title = "Spell-Like Abilities" },
 ]
+relations_checked = true
 +++
 
 About one out of every 20 [drow](ref/race/drow) is gifted with special powers from birth - the

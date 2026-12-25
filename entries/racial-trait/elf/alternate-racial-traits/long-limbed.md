@@ -15,6 +15,10 @@ page = "38"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["weapon-familiarity"] },
+]
+gives = { speeds = { land = 35 } }
 +++
 
 Elves with this racial trait have a base move speed of 35 feet. This racial trait replaces weapon

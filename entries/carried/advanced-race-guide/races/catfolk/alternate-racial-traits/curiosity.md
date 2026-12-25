@@ -18,6 +18,9 @@ page = "91"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/catfolk", replaces = ["natural-hunter"] },
+]
 +++
 
 Catfolk are naturally inquisitive about the world around them, though some are more curious than

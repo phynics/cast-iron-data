@@ -15,6 +15,9 @@ page = "7"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/changeling", changes = ["ability-scores", "hag-racial-trait"], gives = { ability_modifiers = { constitution = -2, intelligence = 2, wisdom = 2 } } },
+]
 +++
 
 Unique among their kind, sorrow mays manifest spontaneously without the need for hag mothers, and

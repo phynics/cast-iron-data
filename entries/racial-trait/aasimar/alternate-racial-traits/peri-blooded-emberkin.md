@@ -18,6 +18,9 @@ page = "239"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", changes = ["ability-scores", "skilled", "spell-like-ability"], gives = { ability_modifiers = { intelligence = 2, charisma = 2 } } },
+]
 +++
 
 Masters of fire magic, emberkin feel the dual pull of their peri forebear as well as that of a

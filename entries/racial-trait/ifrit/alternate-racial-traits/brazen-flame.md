@@ -15,6 +15,9 @@ page = "215"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ifrit", replaces = ["spell-like-ability", "energy-resistance"] },
+]
 +++
 
 An unusual number of ifrits hail from the Brazen Peaks area, home to the remains of Xotani the

@@ -18,6 +18,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["defensive-training", "hatred", "stonecunning"] },
+]
 +++
 
 As creatures with a deep affinity for the ground, dwarves are wary of attacks from above. Enemies on

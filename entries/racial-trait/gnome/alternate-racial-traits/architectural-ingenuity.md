@@ -15,6 +15,9 @@ page = "211"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["keen-senses", "obsessive"] },
+]
 +++
 
 Some gnomes demonstrate incredible talent for building and adjusting structures. These gnomes gain a

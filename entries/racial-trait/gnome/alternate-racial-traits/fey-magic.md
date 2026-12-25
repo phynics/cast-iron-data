@@ -15,6 +15,9 @@ page = "16"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["gnome-magic", "illusion-resistance", "obsessive"] },
+]
 +++
 
 Gnomes with this racial trait increase the DC of spells of the compulsion subschool they cast by 1.

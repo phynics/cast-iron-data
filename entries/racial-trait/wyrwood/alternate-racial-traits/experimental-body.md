@@ -15,6 +15,9 @@ page = "6"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/wyrwood", replaces = ["darkvision", "low-light-vision"] },
+]
 +++
 
 Some wyrwoods have been built from rare materials in an effort to imbue them with special

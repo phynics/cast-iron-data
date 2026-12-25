@@ -18,6 +18,9 @@ page = "168"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", replaces = ["skilled"] },
+]
 +++
 
 Many tieflings find that the best way to get along in the world is to tell others what they want to

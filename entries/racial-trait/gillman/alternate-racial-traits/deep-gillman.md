@@ -15,6 +15,10 @@ page = "215"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gillman", replaces = ["amphibious", "enchantment-resistance"] },
+]
+gives = { senses = [{ sense = "darkvision", range = 60 }] }
 +++
 
 Some gillmen live in the deeper ocean and almost never visit the land above the sea. Such gillmen

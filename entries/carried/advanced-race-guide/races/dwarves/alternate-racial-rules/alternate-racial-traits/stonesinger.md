@@ -18,6 +18,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["stonecunning"] },
+]
 +++
 
 Some dwarves' affinity for the earth grants them greater powers. Dwarves with this racial trait are

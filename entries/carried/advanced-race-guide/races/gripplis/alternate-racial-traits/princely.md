@@ -18,6 +18,9 @@ page = "190"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/grippli", replaces = ["swamp-stride", "weapon-familiarity"] },
+]
 +++
 
 The grippli gains proficiency with rapiers and a +2 racial bonus on Diplomacy and Intimidate checks.

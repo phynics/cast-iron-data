@@ -33,6 +33,7 @@ traits = [
   { key = "voiceless", title = "Voiceless" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Living examples of this time-forgotten race may yet exist on distant worlds, or they could be

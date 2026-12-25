@@ -15,6 +15,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ghoran", replaces = ["natural-magic", "past-life-knowledge"] },
+]
 +++
 
 Ghorans were created to provide nourishment to creatures, but Ghorus also intended for the ghorans

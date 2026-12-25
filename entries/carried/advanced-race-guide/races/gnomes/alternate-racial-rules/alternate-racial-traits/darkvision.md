@@ -18,6 +18,10 @@ page = "32"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["low-light-vision", "keen-senses"] },
+]
+gives = { senses = [{ sense = "darkvision", range = 60 }] }
 +++
 
 Some gnome strains have lived in the underground depths for so long they have given up on light

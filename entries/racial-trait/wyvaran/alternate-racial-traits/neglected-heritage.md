@@ -15,6 +15,9 @@ page = "18"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/wyvaran", changes = ["languages"], note = "Draconic cannot be a bonus language.", gives = { languages = ["Common"] } },
+]
 +++
 
 Because of their dwindling population and cultural stagnation, some wyvarans have given up on their

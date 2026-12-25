@@ -18,6 +18,9 @@ page = "72"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["bonus-feat"], changes = ["languages"], note = "The human starts with the languages of the chosen race and gains its weapon familiarity." },
+]
 +++
 
 Humans are sometimes orphaned and adopted by other races. Choose one humanoid race without the human

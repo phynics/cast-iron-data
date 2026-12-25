@@ -15,6 +15,9 @@ page = "25"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", replaces = ["spell-like-ability", "fiendish-sorcery"] },
+]
 +++
 
 Once per day, a tiefling with this racial trait can smite a good-aligned creature. As a swift

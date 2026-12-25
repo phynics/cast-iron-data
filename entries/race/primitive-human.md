@@ -26,6 +26,7 @@ traits = [
   { key = "savage-surge", title = "Savage Surge" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Primitive humans are less versatile than modern humans, shaped by daily survival in a harsh world.

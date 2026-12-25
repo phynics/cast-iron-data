@@ -18,6 +18,9 @@ page = "85"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", replaces = ["spell-like-ability"] },
+]
 +++
 
 Occasionally, aasimars arise with the ability to further ward away evil. Aasimars with this racial

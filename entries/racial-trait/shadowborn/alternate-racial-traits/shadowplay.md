@@ -19,6 +19,13 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["greed"] },
+  { race = "ref/race/elf", replaces = ["elven-magic"], note = "The elf also gains the spell-like abilities racial trait of fetchlings." },
+  { race = "ref/race/gnome", replaces = ["gnome-magic"] },
+  { race = "ref/race/half-orc", replaces = ["intimidating"], gives = { traits = ["ref/racial-trait/gnome/illusion-resistance"] } },
+  { race = "ref/race/halfling", replaces = ["weapon-familiarity"] },
+]
 +++
 
 **Race Point (RP) cost:** 1 RP

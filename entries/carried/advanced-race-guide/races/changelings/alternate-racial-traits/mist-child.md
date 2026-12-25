@@ -18,6 +18,9 @@ page = "184"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/changeling", replaces = ["hag-racial-trait"], note = "Replaces the hulking changeling trait." },
+]
 +++
 
 When the changeling has concealment or total concealment, the miss chance of attacks against her

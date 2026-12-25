@@ -15,6 +15,9 @@ page = "4"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["defensive-training"] },
+]
 +++
 
 Desert dwarves have adapted to the extremes of cold and heat that can suddenly occur in both the

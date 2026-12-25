@@ -18,6 +18,9 @@ page = "52"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["weapon-familiarity"] },
+]
 +++
 
 Half-orcs with this trait know little of their orc ancestry and were raised among humans and other

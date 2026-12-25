@@ -15,6 +15,9 @@ page = "79"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["weapon-familiarity"] },
+]
 +++
 
 Mordant Spire elves train with weapons that can be used underwater. An elf with this trait can

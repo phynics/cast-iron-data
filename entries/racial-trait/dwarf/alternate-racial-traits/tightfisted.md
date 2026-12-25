@@ -15,6 +15,9 @@ page = "38"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["stability", "stonecunning"] },
+]
 +++
 
 Dwarves with this racial trait gain a +4 racial bonus to their CMD against disarm and

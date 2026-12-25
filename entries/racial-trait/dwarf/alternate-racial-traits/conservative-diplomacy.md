@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["stonecunning"] },
+]
 +++
 
 A dwarf can embrace predictable traditions to avoid social missteps. A dwarf with this racial trait

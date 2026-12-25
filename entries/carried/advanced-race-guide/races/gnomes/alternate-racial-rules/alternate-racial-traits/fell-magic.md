@@ -18,6 +18,9 @@ page = "32"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["gnome-magic"] },
+]
 +++
 
 Gnomes add +1 to the DC of any saving throws against necromancy spells that they cast. Gnomes with

@@ -15,6 +15,9 @@ page = "39"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["keen-senses", "obsessive"] },
+]
 +++
 
 Gnomes have a knack for being in places they shouldn't be. Gnomes with this trait gain a +2 racial

@@ -15,6 +15,9 @@ page = "215"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/duergar", changes = ["spell-like-abilities"], note = "Replaces only invisibility." },
+]
 +++
 
 Some duergar demonstrate magic of a more insidious kind than the rest of their kin, a difference

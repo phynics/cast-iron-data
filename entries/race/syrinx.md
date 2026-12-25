@@ -36,6 +36,10 @@ traits = [
   { key = "speak-with-avians", title = "Speak with Avians" },
   { key = "languages", title = "Languages" },
 ]
+alternates = [
+  { title = "Oppressive", replaces = ["nocturnal", "pride"] },
+]
+relations_checked = true
 +++
 
 From lofty monastery-cities entrenched in soaring cliff sides and high mountain valleys, the syrinx

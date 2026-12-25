@@ -45,6 +45,7 @@ traits = [
   { key = "tinker", title = "Tinker" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Ratfolk are small, rodent-like humanoids; originally native to subterranean areas in dry deserts and

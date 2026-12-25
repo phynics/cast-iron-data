@@ -18,6 +18,9 @@ page = "114"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/goblin", replaces = ["skilled"] },
+]
 +++
 
 Goblins who live within the boundaries of human cities survive by scavenging for refuse and hunting

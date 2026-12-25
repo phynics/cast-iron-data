@@ -18,6 +18,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["darkvision"] },
+]
 +++
 
 Some dwarves have dwelt so long aboveground they have lost their ability to see at night. However,

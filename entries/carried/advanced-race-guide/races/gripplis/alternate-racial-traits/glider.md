@@ -18,6 +18,9 @@ page = "190"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/grippli", replaces = ["swamp-stride"] },
+]
 +++
 
 Gripplis' aerodynamic bodies and thick webbing between the toes enable a falling grippli to treat

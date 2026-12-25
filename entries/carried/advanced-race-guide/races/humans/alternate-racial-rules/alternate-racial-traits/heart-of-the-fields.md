@@ -18,6 +18,9 @@ page = "72"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["skilled"] },
+]
 +++
 
 Humans born in rural areas are used to hard labor. They gain a racial bonus equal to half their

@@ -18,6 +18,10 @@ page = "42"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["low-light-vision"] },
+]
+gives = { senses = [{ sense = "darkvision", range = 60 }] }
 +++
 
 Some half-elves born of drow parents exhibit more drow traits than others—particularly many of the

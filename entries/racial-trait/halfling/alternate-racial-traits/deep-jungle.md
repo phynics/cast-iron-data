@@ -15,6 +15,9 @@ page = "40"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["sure-footed", "weapon-familiarity"], changes = ["languages"], gives = { languages = ["Halfling"] } },
+]
 +++
 
 Some reclusive halfling tribes flourish in tropical locales. These halflings begin play speaking

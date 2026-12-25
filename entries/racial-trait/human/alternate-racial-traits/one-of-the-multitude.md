@@ -15,6 +15,9 @@ page = "9"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["skilled"] },
+]
 +++
 
 City-dwelling humans are skilled at blending in with the busy multitudes of the city. They gain a +1

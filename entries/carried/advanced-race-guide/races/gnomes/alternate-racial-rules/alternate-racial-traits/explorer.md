@@ -18,6 +18,9 @@ page = "32"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["hatred", "obsessive"] },
+]
 +++
 
 Many gnomes are obsessed with seeing as much of the world as possible, rather than perfecting some

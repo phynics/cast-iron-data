@@ -18,6 +18,10 @@ page = "62"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["slow-speed", "sure-footed"] },
+]
+gives = { speeds = { land = 30 } }
 +++
 
 Some halflings are quicker than their kin but less cautious. Halflings with this racial trait move

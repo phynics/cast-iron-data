@@ -15,6 +15,9 @@ page = "9"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["fearless", "weapon-familiarity"] },
+]
 +++
 
 City-dwelling halflings do not treat crowd squares as difficult terrain and they gain a +5 bonus on

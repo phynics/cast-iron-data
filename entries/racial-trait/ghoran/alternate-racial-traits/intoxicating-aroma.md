@@ -15,6 +15,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ghoran", replaces = ["natural-magic"] },
+]
 +++
 
 Some ghorans have an incredibly distracting scent. Once per day, as a spell-like ability, a ghoran

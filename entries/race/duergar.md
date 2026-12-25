@@ -43,6 +43,7 @@ traits = [
   { key = "light-sensitivity", title = "Light Sensitivity" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Duergar dwell in subterranean caverns far from the touch of light. They detest all races living

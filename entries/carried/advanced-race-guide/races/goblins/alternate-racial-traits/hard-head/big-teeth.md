@@ -18,6 +18,9 @@ page = "115"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/goblin", replaces = ["skilled"] },
+]
 +++
 
 Goblins are known for their balloonlike heads and enormous maws, but some have even more

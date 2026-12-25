@@ -18,6 +18,9 @@ page = "85"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", changes = ["native-outsider", "languages"], note = "Counts as humanoid (human) as well as outsider (native).", gives = { languages = ["Common"] } },
+]
 +++
 
 Some aasimars' heavenly ancestry is extremely distant. An aasimar with this racial trait counts as

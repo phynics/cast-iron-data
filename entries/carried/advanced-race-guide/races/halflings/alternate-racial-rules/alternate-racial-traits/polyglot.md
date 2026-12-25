@@ -18,6 +18,9 @@ page = "62"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["keen-senses"], changes = ["languages"], gives = { languages = ["Common", "Halfling", "any one other language"] } },
+]
 +++
 
 Some halflings, especially those who spend a lot of time traveling, develop a talent for learning

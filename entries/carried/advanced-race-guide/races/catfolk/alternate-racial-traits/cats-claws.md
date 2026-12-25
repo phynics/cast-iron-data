@@ -18,6 +18,9 @@ page = "91"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/catfolk", replaces = ["natural-hunter"] },
+]
 +++
 
 Some catfolk have stronger and more developed claws than other members of their race, and can use

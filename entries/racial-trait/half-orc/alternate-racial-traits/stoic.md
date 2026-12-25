@@ -15,6 +15,9 @@ page = "40"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["intimidating", "orc-ferocity"] },
+]
 +++
 
 Some half-orcs learn to suppress their strong emotions. They don't usually gain morale bonuses, but

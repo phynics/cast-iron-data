@@ -15,6 +15,9 @@ page = "210"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic", "keen-senses"] },
+]
 +++
 
 Some families of elves have been strongly influenced by rigidly honorable non-elven cultures, such

@@ -46,6 +46,7 @@ traits = [
   { key = "weapon-familiarity", title = "Weapon Familiarity" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Gripplis stand just over 2 feet tall and have mottled green-and-brown skin. Most gripplis are

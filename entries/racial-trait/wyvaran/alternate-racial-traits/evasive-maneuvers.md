@@ -15,6 +15,10 @@ page = "217"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/wyvaran", replaces = ["slapping-tail", "darkvision"], changes = ["flight"] },
+]
+gives = { fly_maneuverability = "average" }
 +++
 
 Coastal wyvarans often take to the air to defend their territory from intruding ships, and are

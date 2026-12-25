@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/wayang", replaces = ["shadow-magic"] },
+]
 +++
 
 Countless whispers of powerful beings from the Shadow Plane—long since dead or deeply dreaming—echo

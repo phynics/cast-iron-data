@@ -18,6 +18,9 @@ page = "52"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["weapon-familiarity"] },
+]
 +++
 
 Some half-orcs have escaped from slavery and reforged the chains of their imprisonment into deadly

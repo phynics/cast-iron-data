@@ -15,6 +15,9 @@ page = "7"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kobold", replaces = ["armor"] },
+]
 +++
 
 Like the great dragons, you can strike fear in the hearts of your foes with your majestic presence.

@@ -15,6 +15,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-immunities", "keen-senses"] },
+]
 +++
 
 Some Spiresworn, especially those born within the Spire itself, are mystically warded from birth

@@ -49,6 +49,7 @@ traits = [
   { key = "shadow-resistance", title = "Shadow Resistance" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 The wayangs are a race of small supernatural humanoids who trace their ancestry to the Plane of

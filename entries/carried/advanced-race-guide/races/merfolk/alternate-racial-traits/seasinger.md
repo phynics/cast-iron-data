@@ -18,6 +18,9 @@ page = "194"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/merfolk", replaces = ["low-light-vision"] },
+]
 +++
 
 The beautiful voices of the merfolk are legendary. A seasinger gains a +2 racial bonus on Perform

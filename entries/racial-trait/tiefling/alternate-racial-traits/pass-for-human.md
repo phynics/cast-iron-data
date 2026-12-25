@@ -15,6 +15,9 @@ page = "217"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", changes = ["native-outsider", "languages"], note = "Counts as humanoid (human) as well as outsider (native). Excludes racial traits that give obviously fiendish features.", gives = { languages = ["Common"] } },
+]
 +++
 
 Discrimination against tieflings with horrifically fiendish features is so intense that even

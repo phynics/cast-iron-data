@@ -15,6 +15,9 @@ page = "217"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vishkanya", changes = ["limber"], note = "Replaces only the bonus on Escape Artist checks." },
+]
 +++
 
 Vishkanya clans that make their livings robbing or killing humans train to distract targets at

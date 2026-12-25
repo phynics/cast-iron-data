@@ -18,6 +18,9 @@ page = "12"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["greed"] },
+]
 +++
 
 Dwarves keep extensive records about their history and the world around them. Dwarves with this

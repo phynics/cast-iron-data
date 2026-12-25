@@ -15,6 +15,9 @@ page = "4"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic"] },
+]
 +++
 
 To some elves with fey heritage, magic is a visible presence they have known all their lives. These

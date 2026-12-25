@@ -37,6 +37,7 @@ traits = [
   { key = "sneaky", title = "Sneaky" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Fierce and militaristic, hobgoblins survive by conquest. The raw materials to fuel their war

@@ -15,6 +15,9 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["keen-senses"] },
+]
 +++
 
 Half-elves with this trait practice magical techniques to conceal their fey features from casual

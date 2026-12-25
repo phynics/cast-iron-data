@@ -39,6 +39,7 @@ traits = [
   { key = "weapon-familiarity", title = "Weapon Familiarity" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Aquatic elves can live either in or out of the water, but most prefer homes in the watery depths of

@@ -15,6 +15,9 @@ page = "217"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/undine", replaces = ["spell-like-ability"] },
+]
 +++
 
 Some undines—often from Outsea—descend from tritons, rather than genies. Undines with this racial

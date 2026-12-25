@@ -17,6 +17,13 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["keen-senses"] },
+  { race = "ref/race/gnome", replaces = ["keen-senses"] },
+  { race = "ref/race/half-elf", replaces = ["multitalented"] },
+]
+requires = [{ sense = "low-light vision" }]
+gives = { senses = [{ sense = "darkvision", range = 60 }] }
 +++
 
 **Race Point (RP) cost:** 2 RP

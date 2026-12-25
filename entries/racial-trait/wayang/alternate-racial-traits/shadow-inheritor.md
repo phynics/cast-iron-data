@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/wayang", replaces = ["shadow-magic"] },
+]
 +++
 
 Wayangs with exceptional ties to their shadowy heritage have great skill at manipulating shadows. A

@@ -42,6 +42,7 @@ traits = [
   { key = "legless", title = "Legless" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Merfolk are among the best known and yet the least understood of the aquatic races. Folklore is

@@ -15,6 +15,9 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aquatic-elf", replaces = ["keen-senses"] },
+]
 +++
 
 Some aquatic elves appear almost indistinguishable from surface elves. Their coloring, height, and

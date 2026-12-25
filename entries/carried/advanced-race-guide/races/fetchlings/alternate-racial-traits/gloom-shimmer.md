@@ -18,6 +18,9 @@ page = "108"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/fetchling", changes = ["spell-like-abilities"] },
+]
 +++
 
 Some fetchlings can manipulate shadowy energy in order to displace their location instead of

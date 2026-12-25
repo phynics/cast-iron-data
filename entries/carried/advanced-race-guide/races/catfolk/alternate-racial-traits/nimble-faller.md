@@ -18,6 +18,9 @@ page = "91"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/catfolk", replaces = ["sprinter"] },
+]
 +++
 
 Some catfolk have an amazing sense of balance and keen knowledge of their own center of gravity.

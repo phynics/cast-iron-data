@@ -22,6 +22,16 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/drow", replaces = ["drow-immunities", "spell-resistance", "light-blindness", "weapon-familiarity"] },
+  { race = "ref/race/dwarf", replaces = ["defensive-training", "hardy"] },
+  { race = "ref/race/elf", replaces = ["elven-magic", "weapon-familiarity"] },
+  { race = "ref/race/gnome", replaces = ["defensive-training", "gnome-magic", "illusion-resistance"] },
+  { race = "ref/race/half-elf", replaces = ["elven-immunities", "keen-senses"] },
+  { race = "ref/race/half-orc", replaces = ["orc-ferocity", "weapon-familiarity"] },
+  { race = "ref/race/human", replaces = ["skilled"] },
+  { race = "ref/race/wayang", replaces = ["light-and-dark", "lurker", "shadow-resistance"] },
+]
 +++
 
 **Race Point (RP) cost:** 4 RP

@@ -15,6 +15,9 @@ page = "6"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/fetchling", changes = ["spell-like-abilities"] },
+]
 +++
 
 Some fetchlings learn how to deflect unwanted attention. Fetchlings with this racial trait can use

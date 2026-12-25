@@ -15,6 +15,9 @@ page = "213"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["halfling-luck", "keen-senses"] },
+]
 +++
 
 Former slips liberated from slavery train to ensure they will never be slaves again. They gain a +4

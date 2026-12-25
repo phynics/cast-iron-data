@@ -15,6 +15,9 @@ page = "24"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/fetchling", replaces = ["spell-like-abilities"] },
+]
 +++
 
 Some fetchlings gain an upsetting gaze attack that they can activate three times per day as a

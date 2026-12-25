@@ -18,6 +18,9 @@ page = "22"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic"] },
+]
 +++
 
 Some elves grow up in secluded, isolationist communities where generations-old slights and quarrels

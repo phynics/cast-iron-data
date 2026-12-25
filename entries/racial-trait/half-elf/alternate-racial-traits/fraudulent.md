@@ -15,6 +15,9 @@ page = "15"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["keen-senses"] },
+]
 +++
 
 To obtain and keep a position at court, some half-elves aren't shy about exaggerating or fabricating

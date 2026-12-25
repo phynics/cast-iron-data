@@ -18,6 +18,9 @@ page = "85"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", replaces = ["darkvision"] },
+]
 +++
 
 Some aasimars possess the ability to manifest halos. An aasimar with this racial trait can create

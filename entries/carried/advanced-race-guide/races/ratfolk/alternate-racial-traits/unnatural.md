@@ -18,6 +18,9 @@ page = "151"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ratfolk", replaces = ["rodent-empathy"] },
+]
 +++
 
 Some ratfolk unnerve normal animals, and train to defend themselves against the inevitable attacks

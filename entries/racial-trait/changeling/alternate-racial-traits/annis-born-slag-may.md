@@ -15,6 +15,9 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/changeling", changes = ["ability-scores", "hag-racial-trait"], gives = { ability_modifiers = { strength = 2, constitution = -2, charisma = 2 } } },
+]
 +++
 
 Broad-shouldered and athletic, slag mays demonstrate incredible talent for all physical tasks. They

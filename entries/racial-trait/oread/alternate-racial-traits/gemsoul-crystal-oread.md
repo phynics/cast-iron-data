@@ -15,6 +15,9 @@ page = "20"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/oread", changes = ["ability-scores", "spell-like-ability", "earth-affinity"], gives = { ability_modifiers = { strength = 2, wisdom = -2, charisma = 2 } } },
+]
 +++
 
 With scintillating personalities to match their captivating appearances, gemsoul oreads command

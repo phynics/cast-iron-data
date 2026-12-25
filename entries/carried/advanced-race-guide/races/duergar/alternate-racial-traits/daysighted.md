@@ -18,6 +18,9 @@ page = "186"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/duergar", replaces = ["superior-darkvision", "light-sensitivity"], gives = { senses = [{ sense = "darkvision", range = 60 }] } },
+]
 +++
 
 The cruel light of the sun harms some duergar less than others. Such duergar lack the light

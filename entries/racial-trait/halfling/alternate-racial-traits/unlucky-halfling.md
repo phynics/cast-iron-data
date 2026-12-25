@@ -15,6 +15,9 @@ page = "213"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["halfling-luck"] },
+]
 +++
 
 These halflings take a -1 penalty on saving throws but also gain a +1 racial bonus to the caster

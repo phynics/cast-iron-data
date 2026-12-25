@@ -15,6 +15,9 @@ page = "39"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["defensive-training", "illusion-resistance"] },
+]
 +++
 
 Gnomes with this trait gain a +4 dodge bonus to their AC against incorporeal creatures and partially

@@ -18,6 +18,9 @@ page = "157"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/sylph", replaces = ["energy-resistance"] },
+]
 +++
 
 Sylphs with this racial trait gain sonic resistance 5. This racial trait replaces energy resistance.

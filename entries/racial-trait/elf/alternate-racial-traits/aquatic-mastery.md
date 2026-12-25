@@ -15,6 +15,9 @@ page = "10"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["weapon-familiarity"] },
+]
 +++
 
 Some aquatic elves are able to wield the power of the sea with great prowess. Elves with this racial

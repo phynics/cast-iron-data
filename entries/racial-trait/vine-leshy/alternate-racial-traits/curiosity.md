@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vine-leshy", replaces = ["pass-without-trace", "plantspeech"] },
+]
 +++
 
 Vine leshys bearing gregarious spirits are more suited to learn about other cultures. They always

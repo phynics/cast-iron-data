@@ -18,6 +18,9 @@ page = "169"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", replaces = ["skilled"] },
+]
 +++
 
 Some tieflings have feet that are more bestial than human. Whether their feet resemble those of a

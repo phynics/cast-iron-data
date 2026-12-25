@@ -15,6 +15,9 @@ page = "28"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["sure-footed"] },
+]
 +++
 
 Halflings who hail from Segada partake in the City of Keys' many festivals to foster a strong sense

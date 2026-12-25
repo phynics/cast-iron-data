@@ -18,6 +18,9 @@ page = "19"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["intimidating"] },
+]
 +++
 
 Half-orcs from mountainous regions are excellent climbers, and sometimes ambush prey by leaping down

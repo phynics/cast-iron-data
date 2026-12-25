@@ -15,6 +15,9 @@ page = "16"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/duskwalker", replaces = ["skilled"] },
+]
 +++
 
 Those duskwalker children fortunate enough to be taken in by warm-hearted families grow up

@@ -18,6 +18,9 @@ page = "121"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/hobgoblin", replaces = ["sneaky"] },
+]
 +++
 
 Hobgoblins hate and fear arcane casters. A magehunter gains a +2 racial bonus on Spellcraft checks

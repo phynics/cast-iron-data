@@ -18,6 +18,9 @@ page = "252"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", changes = ["ability-scores", "skilled", "spell-like-ability"], gives = { ability_modifiers = { dexterity = 2, wisdom = -2, charisma = 2 } } },
+]
 +++
 
 Beastbrood regard themselves as deserving of appreciation and opulence. Through deceit and sheer

@@ -17,21 +17,15 @@ kind = "none"
 
 Some duergar have the following racial traits.
 
-### Ironskinned {#ironskinned}
+::: entry-link
+target = "ref/racial-trait/duergar/alternate-racial-traits/ironskinned"
+title = "Ironskinned"
+:::
 
-The soul of the earth infuses some duergar, giving them the ability to harden their skin. Duergar
-with this racial trait can use _[ironskin](ref/spell/ironskin)_ once per day as a
-[spell-like ability](ref/umr/spell-like-abilities), using their character level as their caster
-level. This racial trait replaces the _[enlarge person](ref/spell/enlarge-person)_ spell-like
-ability.
-
-### Twilight-Touched {#twilight-touched}
-
-While most duergar have the power to become invisible, a few are instead able to extinguish the
-light around them. Duergar with this racial trait can use
-_[dust of twilight](ref/spell/dust-of-twilight)_ once per day as a
-[spell-like ability](ref/umr/spell-like-abilities), using their character level as their caster
-level. This racial trait replaces the _invisibility_ spell-like ability.
+::: entry-link
+target = "ref/racial-trait/duergar/alternate-racial-traits/twilight-touched"
+title = "Twilight-Touched"
+:::
 
 ## Duergar Feats {#duergar-feats}
 

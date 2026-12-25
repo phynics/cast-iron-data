@@ -18,6 +18,9 @@ page = "252"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", changes = ["ability-scores", "skilled", "spell-like-ability"], gives = { ability_modifiers = { constitution = 2, intelligence = -2, wisdom = 2 } } },
+]
 +++
 
 Crude and boorish, foulspawn take a particular delight in giving offense and scandalizing polite

@@ -18,6 +18,9 @@ page = "139"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/orc", replaces = ["ferocity"] },
+]
 +++
 
 Some orcs exist in surroundings so filthy and pestilent that even other orcs would have difficulty

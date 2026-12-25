@@ -38,6 +38,12 @@ traits = [
   { key = "stable-tentacles", title = "Stable Tentacles" },
   { key = "languages", title = "Languages" },
 ]
+alternates = [
+  { title = "Dexterous Tentacles", replaces = ["ink-cloud"], changes = ["tentacle-sense"] },
+  { title = "Garrulous", replaces = ["ink-cloud"] },
+  { title = "Tripping Tentacles", replaces = ["tentacle-sense"] },
+]
+relations_checked = true
 +++
 
 Cecaelias are curious and social half-octopus creatures with a love of novelty. A short-lived race,

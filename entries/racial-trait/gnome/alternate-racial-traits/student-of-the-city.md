@@ -15,6 +15,9 @@ page = "8"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gnome", replaces = ["obsessive"] },
+]
 +++
 
 Gnomes of the city learn all they can from newcomers and tend to make contacts in all quarters. They

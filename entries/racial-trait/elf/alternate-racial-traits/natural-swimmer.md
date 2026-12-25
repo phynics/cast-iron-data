@@ -15,6 +15,9 @@ page = "79"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["elven-magic", "keen-senses"] },
+]
 +++
 
 Mordant Spire elves learn to dive and swim at an early age. Elves with this trait gain a +2 racial

@@ -18,6 +18,9 @@ page = "97"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dhampir", replaces = ["manipulative"] },
+]
 +++
 
 Though dhampirs often relate poorly to humanoids, some share an affinity with baser creatures. These

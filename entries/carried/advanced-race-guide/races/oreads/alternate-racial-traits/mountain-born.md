@@ -18,6 +18,9 @@ page = "144"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/oread", replaces = ["spell-like-ability"] },
+]
 +++
 
 Oreads are drawn to mountains and other high places, and after many generations they've grown well

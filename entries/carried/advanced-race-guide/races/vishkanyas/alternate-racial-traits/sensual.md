@@ -18,6 +18,9 @@ page = "208"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vishkanya", replaces = ["keen-senses"] },
+]
 +++
 
 You are trained in drawing attention to yourself. You gain a +2 bonus on any one Perform skill. This

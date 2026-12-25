@@ -18,6 +18,9 @@ page = "102"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/drow", replaces = ["keen-senses"], note = "The book prints \"keen sight\"." },
+]
 +++
 
 Seduction and treachery are tools for advancement in drow society, even for the martially inclined.

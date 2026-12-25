@@ -18,6 +18,9 @@ page = "127"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ifrit", replaces = ["fire-affinity"] },
+]
 +++
 
 Ifrits with this racial trait evoke the entrancing nature of flame, adding +1 to the DC for all

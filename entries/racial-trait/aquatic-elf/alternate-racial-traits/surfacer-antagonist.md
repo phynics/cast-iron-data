@@ -15,6 +15,9 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aquatic-elf", replaces = ["elven-magic"] },
+]
 +++
 
 Aquatic elves generally distrust humans, but for some, the suspicion has become festering hatred.

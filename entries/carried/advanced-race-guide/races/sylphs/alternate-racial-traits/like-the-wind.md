@@ -18,6 +18,10 @@ page = "156"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/sylph", replaces = ["energy-resistance"] },
+]
+gives = { speeds = { land = 35 } }
 +++
 
 A sylph with this racial trait gains a +5 foot bonus to her base speed. This racial trait replaces

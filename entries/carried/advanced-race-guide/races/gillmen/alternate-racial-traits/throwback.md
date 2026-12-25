@@ -18,6 +18,9 @@ page = "188"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/gillman", replaces = ["swim-speed", "amphibious", "water-dependent"], changes = ["aquatic"], gives = { subtypes = ["human"] } },
+]
 +++
 
 Some gillmen are throwbacks to their land-dwelling human ancestors. Gillmen with this racial trait

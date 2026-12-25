@@ -21,6 +21,15 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/elf", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/gnome", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/half-elf", replaces = ["elven-immunities"] },
+  { race = "ref/race/half-orc", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/halfling", replaces = ["weapon-familiarity"] },
+  { race = "ref/race/human", replaces = ["bonus-feat"], note = "The human also gains Iron Will as a bonus feat." },
+]
 +++
 
 **Race Point (RP) cost:** 2 RP

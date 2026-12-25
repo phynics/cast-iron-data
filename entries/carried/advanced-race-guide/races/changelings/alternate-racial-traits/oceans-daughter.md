@@ -18,6 +18,9 @@ page = "184"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/changeling", replaces = ["hag-racial-trait"], note = "Replaces the sea lungs trait." },
+]
 +++
 
 The changeling gains a +1 trait bonus on Swim checks. She automatically succeeds at Swim checks made

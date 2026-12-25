@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", changes = ["languages"], gives = { bonus_languages = ["Abyssal", "Aklo", "Aquan", "Common", "Draconic", "Gnome", "Goblin", "Sakvroth"] } },
+]
 +++
 
 Half-elves with this trait count as drow for the purposes of any effect related to race, including

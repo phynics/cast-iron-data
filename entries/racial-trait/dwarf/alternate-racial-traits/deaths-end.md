@@ -15,6 +15,9 @@ page = "5"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["defensive-training", "hatred"] },
+]
 +++
 
 Some Pahmet come from long lines of guardians who train to defeat any undead that enter the tombs

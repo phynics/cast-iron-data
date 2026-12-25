@@ -15,6 +15,9 @@ page = "214"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", replaces = ["spell-like-ability"] },
+]
 +++
 
 While many view aasimars' beauty and celestial powers as a gift, in some communities an aasimar

@@ -37,6 +37,10 @@ traits = [
   { key = "seasoned", title = "Seasoned" },
   { key = "languages", title = "Languages" },
 ]
+alternates = [
+  { title = "Transitional Lore", replaces = ["seasoned"] },
+]
+relations_checked = true
 +++
 
 Triaxians, the race of humanoids native to Triaxus, have developed an amazing physiological

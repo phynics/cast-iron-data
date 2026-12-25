@@ -15,6 +15,9 @@ page = "213"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/halfling", replaces = ["fearless", "weapon-familiarity"] },
+]
 +++
 
 Oppressed halflings train from a young age to take advantage of times when their oppressors ignore

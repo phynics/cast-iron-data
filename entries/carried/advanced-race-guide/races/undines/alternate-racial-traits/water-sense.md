@@ -18,6 +18,9 @@ page = "176"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/undine", replaces = ["energy-resistance"], note = "Blindsense 30 feet against creatures in contact with the same body of water." },
+]
 +++
 
 Undines with this racial trait can sense vibrations in water, granting them

@@ -18,6 +18,10 @@ page = "22"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["low-light-vision"] },
+]
+gives = { senses = [{ sense = "darkvision", range = 60 }] }
 +++
 
 Though uncommon, some groups of elves are born with darkvision, rather than

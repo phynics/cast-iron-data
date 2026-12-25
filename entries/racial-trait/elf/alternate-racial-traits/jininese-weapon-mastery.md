@@ -15,6 +15,9 @@ page = "11"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["weapon-familiarity"] },
+]
 +++
 
 The elves of Jinin are proficient with many of the weapons of the Dragon Empires. Elves with this

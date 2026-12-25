@@ -18,6 +18,10 @@ page = "91"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/catfolk", replaces = ["sprinter"] },
+]
+gives = { speeds = { climb = 20 } }
 +++
 
 Catfolk hunters excel at hunting prey from trees and other high vantage points. Catfolk with this

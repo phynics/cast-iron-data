@@ -18,6 +18,9 @@ page = "241"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dhampir", replaces = ["light-sensitivity"], changes = ["ability-scores", "manipulative", "spell-like-ability"], note = "Inner Sea Races prints +2 Str, +2 Int, -2 Dex.", gives = { ability_modifiers = { dexterity = 2, intelligence = 2, wisdom = -2 } } },
+]
 +++
 
 Ru-shis possess an unsettling, graceless bearing, as well as a fierce determination to accomplish

@@ -15,6 +15,9 @@ page = "215"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ghoran", replaces = ["delicious", "past-life-knowledge"] },
+]
 +++
 
 Some ghorans' link to their past lives becomes corrupted, causing their taste to become particularly

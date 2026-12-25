@@ -18,6 +18,9 @@ page = "175"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/undine", replaces = ["energy-resistance"] },
+]
 +++
 
 Some undines can change their coloration to blend in with underwater terrain, mixing browns, grays,

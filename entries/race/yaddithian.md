@@ -32,6 +32,7 @@ traits = [
   { key = "long-lived", title = "Long-Lived" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Yaddithians are an ancient race of scholarly starfarers. [Bholes](ref/monster/bhole) consumed their

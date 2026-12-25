@@ -39,6 +39,7 @@ traits = [
   { key = "psychic-magic", title = "Psychic Magic" },
   { key = "spell-resistance", title = "Spell Resistance" },
 ]
+relations_checked = true
 +++
 
 Duergar tyrants are defined by their class levels - they do not have racial Hit Dice. A duergar

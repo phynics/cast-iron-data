@@ -15,6 +15,9 @@ page = "211"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", replaces = ["elven-immunities", "multitalented"] },
+]
 +++
 
 Many half-elves, especially half-drow and half-Ekujae, are rejected by their elven parents and feel

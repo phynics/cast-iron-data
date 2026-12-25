@@ -18,6 +18,9 @@ page = "239"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", changes = ["ability-scores", "skilled", "spell-like-ability"], gives = { ability_modifiers = { constitution = 2, wisdom = 2 } } },
+]
 +++
 
 Lawbringers are champions of justice and of doling out punishment to the wicked, and often believe

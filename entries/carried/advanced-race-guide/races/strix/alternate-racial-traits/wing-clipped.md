@@ -18,6 +18,9 @@ page = "200"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/strix", changes = ["flight"], gives = { speeds = { fly = 20 }, fly_maneuverability = "poor" } },
+]
 +++
 
 The flight of wing-clipped strix is weaker than normal, whether from deformity or injury. Their fly

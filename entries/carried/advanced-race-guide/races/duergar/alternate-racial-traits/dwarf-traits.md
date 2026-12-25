@@ -18,6 +18,9 @@ page = "186"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/duergar", note = "The duergar can select dwarf racial traits that replace stability, and those that replace hardy by giving up duergar immunities." },
+]
 +++
 
 Duergar can select any dwarf racial trait that replaces stability. They can select dwarf racial

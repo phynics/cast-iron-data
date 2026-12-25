@@ -18,6 +18,9 @@ page = "84"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aasimar", replaces = ["skilled", "celestial-resistance"] },
+]
 +++
 
 Some aasimars follow their destiny to war against the powers of ultimate evil. These individuals

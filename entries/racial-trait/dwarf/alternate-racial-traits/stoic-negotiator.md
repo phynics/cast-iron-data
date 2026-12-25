@@ -15,6 +15,9 @@ page = "210"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/dwarf", replaces = ["defensive-training", "hatred", "stonecunning"] },
+]
 +++
 
 Some dwarves, especially those who hail from the town of Peddlegate in Druma, use their unwavering

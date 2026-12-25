@@ -18,6 +18,9 @@ page = "169"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/tiefling", replaces = ["fiendish-sorcery"] },
+]
 +++
 
 Many tieflings have tails, but some have long, flexible tails that can be used to carry items. While

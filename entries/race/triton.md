@@ -33,6 +33,7 @@ traits = [
   { key = "spell-like-ability", title = "Spell-Like Ability" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Tritons first came to Golarion centuries ago from the Plane of Water, but most of them now consider

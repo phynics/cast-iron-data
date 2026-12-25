@@ -15,6 +15,9 @@ page = "192"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kitsune", replaces = ["kitsune-magic"] },
+]
 +++
 
 You were born with an innate talent for switching between your natural forms. Using your racial

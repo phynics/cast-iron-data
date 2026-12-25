@@ -42,6 +42,7 @@ traits = [
   { key = "celestial-resistance", title = "Celestial Resistance" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Aasimars are humans with a significant amount of celestial or other good outsider blood in their

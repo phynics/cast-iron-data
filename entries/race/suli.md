@@ -42,6 +42,7 @@ traits = [
   { key = "energy-resistance", title = "Energy Resistance" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Sulis, or suli-jann, are the descendents of mortals and jann. They manifest their otherworldly

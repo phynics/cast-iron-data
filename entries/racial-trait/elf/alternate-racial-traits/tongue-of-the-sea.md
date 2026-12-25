@@ -15,6 +15,10 @@ page = "80"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/elf", replaces = ["languages"] },
+]
+gives = { languages = ["Azlanti", "Elven"], bonus_languages = ["Aboleth", "Abyssal", "Aklo", "Aquan", "Common", "Undercommon"] }
 +++
 
 Mordant Spire elves speak the ancient languages of their ancestors, enemies, and other creatures

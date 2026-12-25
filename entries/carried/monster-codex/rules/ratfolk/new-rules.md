@@ -20,42 +20,25 @@ ratfolk.
 
 The following racial traits may be selected instead of existing ratfolk racial traits.
 
-### Cheek Pouches {#cheek-pouches}
+::: entry-link
+target = "ref/racial-trait/ratfolk/alternate-racial-traits/cheek-pouches"
+title = "Cheek Pouches"
+:::
 
-Some ratfolk have developed stretchy cheek pouches that they can use to hold and carry small loads
-up to 1 cubic foot in volume and 10 pounds in weight, such as light weapons, potions, scrolls, and
-similar objects. Such a ratfolk can transfer a held object to his cheek pouches or extract an object
-from his cheek pouches as a swift action. As a move action that provokes an attack of opportunity,
-the ratfolk can instead massage all of the items held in the cheek pouches onto the ground in the
-square it occupies. As long as the ratfolk has at least one object in its cheek pouches, its speech
-is difficult to understand, and it has a 20% spell failure chance when casting spells with verbal
-components. This racial trait replaces swarming.
+::: entry-link
+target = "ref/racial-trait/ratfolk/alternate-racial-traits/cleanliness"
+title = "Cleanliness"
+:::
 
-### Cleanliness {#cleanliness}
+::: entry-link
+target = "ref/racial-trait/ratfolk/alternate-racial-traits/lab-rat"
+title = "Lab Rat"
+:::
 
-Ratfolk strive to keep themselves and each other immaculately clean, to make it difficult for
-disease to spread. A ratfolk with this racial trait gains a +2 bonus on saving throws against
-disease, and whenever she exceeds the save DC to recover from a disease effect by 5 or more, she is
-treated as though she had succeeded at two consecutive saving throws. This racial trait replaces
-rodent empathy.
-
-### Lab Rat {#lab-rat}
-
-For every ingenious ratfolk inventor, there is another who must inevitably test the invention. Those
-who survive enough experiments sometimes develop strange metabolic quirks that grant them heightened
-resilience and, on occasion, fortunate side effects when consuming alchemical or magical draughts.
-As a result, they gain a +1 racial bonus on saving throws against poison, alchemical weapons, and
-harmful effects from drinking potions or elixirs. In addition, once per day such a ratfolk can
-either increase the caster level of a potion he consumes by 1 or double the duration of an
-alchemical remedy he consumes or applies to himself (to a maximum of 4 hours). This racial trait
-replaces tinker.
-
-### Surface Sprinter {#surface-sprinter}
-
-Some ratfolk spend as much time as they can aboveground and become very fast runners. This comes at
-the cost of their night vision, which becomes less acute after years of sunlight. These ratfolk gain
-[low-light vision](ref/rule/low-light-vision) and have a base speed of 30 feet. This racial trait
-replaces [darkvision](ref/rule/darkvision) and slow speed.
+::: entry-link
+target = "ref/racial-trait/ratfolk/alternate-racial-traits/surface-sprinter"
+title = "Surface Sprinter"
+:::
 
 ## Ratfolk Feats {#ratfolk-feats}
 

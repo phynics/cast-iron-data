@@ -18,6 +18,10 @@ page = "52"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["darkvision"] },
+]
+gives = { senses = [{ sense = "low-light vision" }] }
 +++
 
 More at home in the forests and jungles of the world, these half-orcs are well adapted to their

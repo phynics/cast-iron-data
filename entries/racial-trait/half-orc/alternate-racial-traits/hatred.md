@@ -15,6 +15,9 @@ page = "25"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["intimidating", "orc-ferocity"] },
+]
 +++
 
 Half-orcs raised among orcs must prove themselves against their people's enemies. Half-orcs with

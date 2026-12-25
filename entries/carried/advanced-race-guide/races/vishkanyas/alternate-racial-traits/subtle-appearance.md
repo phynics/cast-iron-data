@@ -18,6 +18,9 @@ page = "208"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vishkanya", replaces = ["low-light-vision"] },
+]
 +++
 
 You have normal (humanlike) eyes, and your beauty is more conventional. You gain a +4 bonus on

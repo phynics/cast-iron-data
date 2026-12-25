@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-elf", changes = ["languages"], gives = { bonus_languages = ["Abyssal", "Aklo", "Aquan", "Common", "Draconic", "Gnome", "Goblin", "Sakvroth"] } },
+]
 +++
 
 In benign communities, half-elves endure assumptions and bigotry based on ignorance and suspicion.

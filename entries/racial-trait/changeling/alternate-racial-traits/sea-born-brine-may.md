@@ -15,6 +15,9 @@ page = "8"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/changeling", changes = ["ability-scores", "hag-racial-trait"], gives = { ability_modifiers = { dexterity = 2, constitution = -2, wisdom = 2 } } },
+]
 +++
 
 Dauntless free spirits, brine mays wander like the wind and water, and just like the elements, they

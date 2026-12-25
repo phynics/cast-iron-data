@@ -39,6 +39,7 @@ traits = [
   { key = "earth-affinity", title = "Earth Affinity" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Oreads are humans whose ancestry includes the touch of an elemental being of earth somewhere along

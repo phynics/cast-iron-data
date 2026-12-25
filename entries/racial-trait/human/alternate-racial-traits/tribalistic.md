@@ -15,6 +15,9 @@ page = "214"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", changes = ["languages"], note = "The human starts with only the language of an ethnicity that has its own language.", gives = { bonus_languages = ["Common", "Giant", "Goblin", "Halfling"] } },
+]
 +++
 
 Many humans naturally form into cliques or tribes, and these humans work exceptionally well with

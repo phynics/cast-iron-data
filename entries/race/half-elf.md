@@ -55,6 +55,7 @@ traits = [
   { key = "multitalented", title = "Multitalented", entry = "ref/racial-trait/half-elf/multitalented" },
   { key = "languages", title = "Languages", entry = "ref/racial-trait/half-elf/languages" },
 ]
+relations_checked = true
 +++
 
 Elves have long drawn the covetous gazes of other races. Their generous lifespans, magical affinity,

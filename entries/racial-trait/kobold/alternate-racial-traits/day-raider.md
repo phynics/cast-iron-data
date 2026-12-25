@@ -15,6 +15,9 @@ page = "7"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kobold", replaces = ["darkvision", "light-sensitivity"], gives = { senses = [{ sense = "low-light vision" }] } },
+]
 +++
 
 You're one of the few kobolds born with a greater tolerance for sunlight. You don't have light

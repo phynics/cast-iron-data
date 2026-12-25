@@ -18,6 +18,9 @@ page = "19"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["intimidating"] },
+]
 +++
 
 Some half-orcs live far from the surface, seeking solace in winding cave complexes. Half-orcs with

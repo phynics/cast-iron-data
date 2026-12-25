@@ -45,6 +45,7 @@ traits = [
   { key = "water-dependent", title = "Water Dependent" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Gillmen descended from humans hurled into the sea when Earthfall shattered Azlant. Aboleths captured

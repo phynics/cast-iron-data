@@ -15,6 +15,9 @@ page = "22"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/ifrit", changes = ["ability-scores", "spell-like-ability", "fire-affinity"], gives = { ability_modifiers = { strength = 2, wisdom = -2, charisma = 2 } } },
+]
 +++
 
 Strong in character and in body, sunsoul ifrits are incurably optimistic agents of positive change.

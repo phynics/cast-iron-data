@@ -18,6 +18,9 @@ page = "175"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/undine", replaces = ["water-affinity"] },
+]
 +++
 
 An undine with this racial trait gains [fast healing](ref/umr/fast-healing) 2 for 1 round anytime

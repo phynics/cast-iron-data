@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/aphorite", replaces = ["skilled"], changes = ["languages"], gives = { languages = ["Common", "either Abyssal, Aquan, Auran, Celestial, Ignan, Infernal, or Terran"], bonus_languages_any = true } },
+]
 +++
 
 Reflecting their original role as translators and intermediaries, some aphorites are especially

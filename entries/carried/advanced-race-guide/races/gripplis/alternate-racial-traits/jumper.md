@@ -18,6 +18,9 @@ page = "190"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/grippli", replaces = ["camouflage"] },
+]
 +++
 
 Gripplis with this trait are always considered to have a running start when making Acrobatics checks

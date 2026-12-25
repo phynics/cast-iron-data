@@ -35,6 +35,10 @@ traits = [
   { key = "grabbing-appendages", title = "Grabbing Appendages" },
   { key = "languages", title = "Languages" },
 ]
+alternates = [
+  { title = "Tremorsense", replaces = ["burrow", "frenzy"], gives = { senses = [{ sense = "tremorsense", range = 30 }] } },
+]
+relations_checked = true
 +++
 
 Trox were once members of a much smaller and more docile race of subterranean burrowers, but were

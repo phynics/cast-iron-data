@@ -15,6 +15,9 @@ page = "8"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/oread", replaces = ["earth-affinity"] },
+]
 +++
 
 **Race Point (RP) cost:** 1 RP

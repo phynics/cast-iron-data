@@ -40,6 +40,7 @@ traits = [
   { key = "skilled", title = "Skilled" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Goblins are a race of childlike creatures with a destructive and voracious nature that makes them

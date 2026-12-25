@@ -18,6 +18,9 @@ page = "23"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/human", replaces = ["skilled"] },
+]
 +++
 
 Humans raised in the wild learn the hard way that only the strong survive. They gain a bonus equal

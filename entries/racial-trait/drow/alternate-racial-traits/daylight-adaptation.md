@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/drow", replaces = ["spell-resistance", "light-blindness"] },
+]
 +++
 
 Some drow with a hint of other racial heritages spend significant time on the surface and maintain

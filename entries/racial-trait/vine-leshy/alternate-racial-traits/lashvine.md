@@ -15,6 +15,9 @@ page = "14"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/vine-leshy", replaces = ["change-shape", "verdant-burst"] },
+]
 +++
 
 Some vine leshys can sprout whip-like appendages. These individuals gain proficiency with whips and

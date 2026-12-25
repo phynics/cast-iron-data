@@ -42,6 +42,7 @@ traits = [
   { key = "spell-like-ability", title = "Spell-Like Ability" },
   { key = "languages", title = "Languages" },
 ]
+relations_checked = true
 +++
 
 Death is more terrifying for those who have the best of life. Many rulers obsess over their

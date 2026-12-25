@@ -15,6 +15,9 @@ page = "212"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/half-orc", replaces = ["intimidating", "orc-ferocity"] },
+]
 +++
 
 Half-orcs must learn to divide their attention among multiple threats to stay alive, since both

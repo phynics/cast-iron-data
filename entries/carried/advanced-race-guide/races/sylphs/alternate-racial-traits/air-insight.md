@@ -18,6 +18,9 @@ page = "156"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/sylph", replaces = ["air-affinity"] },
+]
 +++
 
 Sylph spellcasters sometimes find that their elemental heritage makes creatures of air more willing

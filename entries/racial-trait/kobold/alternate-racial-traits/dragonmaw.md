@@ -15,6 +15,9 @@ page = "7"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/kobold", replaces = ["armor"] },
+]
 +++
 
 Your draconic heritage makes you smile—not just because it makes you happy, but also because your

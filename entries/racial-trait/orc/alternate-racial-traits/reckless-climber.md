@@ -15,6 +15,9 @@ page = "216"
 [fields]
 kind = "racial_trait"
 alternate = true
+alternate_for = [
+  { race = "ref/race/orc", replaces = ["ferocity"] },
+]
 +++
 
 Mountain-dwelling orcs thrive on taking insane risks to defeat foes and show up rivals. They gain a
