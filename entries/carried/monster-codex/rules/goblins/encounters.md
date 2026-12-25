@@ -13,7 +13,8 @@ provenance = [
 kind = "none"
 +++
 
-Rarely, a group might be open to trade or negotiation.
+Most goblins are encountered while they are searching for food and things to burn. Rarely, a group
+might be open to trade or negotiation.
 
 ## Foraging Party {#foraging-party}
 
