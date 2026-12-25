@@ -52201,7 +52201,7 @@ reason = '1 footnote that is a copy of a note that belongs to another record, re
 [[excluded]]
 path = "descriptive-text/deities"
 records = 463
-reason = "The corpus leaves out the descriptive text about a deity (the former Description section). Names, details, obediences, boons, codes and follower options stay. Rules sentences of ten deities moved to an Other Rules section. Owner decision of 2026-12-25. Refs phynics/cast-iron-data#658."
+reason = "The corpus leaves out the descriptive text about a deity (the former Description section). Names, details, obediences, boons, codes and follower options stay. Rules sentences of 16 deities moved to an Other Rules section. Owner decision of 2026-12-25. Refs phynics/cast-iron-data#658."
 
 [[excluded]]
 path = "descriptive-text/planes"

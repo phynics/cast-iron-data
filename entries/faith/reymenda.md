@@ -41,3 +41,8 @@ kind = "none"
 > ### Traits
 >
 > - [Empyreal Focus](ref/trait/empyreal-focus)
+
+## Other Rules
+
+- Her mortal followers take vows to remain childless, believing that the sacrifice of their
+  childbearing ability adds to their righteousness and proves their devotion.

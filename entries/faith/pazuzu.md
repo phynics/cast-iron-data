@@ -142,3 +142,9 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
+
+## Other Rules
+
+- Although Pazuzu can indeed hear his name whenever it is spoken, locate a creature if his name is
+  spoken three times in the same breath, and possess those he so pinpoints when he and the speaker
+  are on the same plane, it is in fact relatively rare for Pazuzu to act upon these opportunities.

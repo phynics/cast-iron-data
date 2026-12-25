@@ -160,6 +160,8 @@ Night, [Stars](ref/domain/void), [Truth](ref/domain/madness)^[1](ref/faith/groet
 
 ## Other Rules
 
+- Most of Groetus's priests bear some kind of [insanity](ref/rule/sanity-and-madness) (e.g. amnesia,
+  mania, and paranoia).
 - Note that Groetus's priests are insane even though none of their mental ability scores have been
   reduced to 0.
 - A priest's insanity can be cured, but unless she immediately rejects Groetus as a patron deity,

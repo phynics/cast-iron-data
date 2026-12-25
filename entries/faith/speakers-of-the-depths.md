@@ -25,3 +25,10 @@ kind = "none"
 [Oceans](ref/domain/water), Protean, Toil\
 **Favored Weapon** [Sickle](ref/eq-weapon/sickle)\
 **Symbol** An eyeless serpent twisted into an infinity symbol to feed upon its own tail
+
+## Other Rules
+
+- Non-protean worshipers of the Speakers of the Depths are even rarer, but with GM permission a
+  player could play a character who worships these deities.
+- The Speakers of the Depths are treated as a single deity for the purpose of worship, as the
+  concept of individuality is one of many concepts that are foreign to these inscrutable forces.

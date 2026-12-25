@@ -132,3 +132,8 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
+
+## Other Rules
+
+- In the vaults of Gluttondark, gravity pulls away from the center of the roughly spherical
+  chambers.

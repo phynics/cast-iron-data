@@ -44,6 +44,13 @@ kind = "none"
 > - [Empyreal Focus](ref/trait/empyreal-focus)
 > - [Scarred by War](ref/trait/scarred-by-war)
 
+## Other Rules
+
+- Combat healers, hospital attendants, and nurses make up the bulk of her followers, all of whom
+  swear an oath of nonviolence.
+- They defend themselves on the fields of war but will not attack, and many soldiers refuse to
+  strike those wearing Dalenydra's distinctive tabard.
+
 ###### ^1^ {#footnote-a}
 
 Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.

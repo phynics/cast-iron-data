@@ -136,3 +136,9 @@ kind = "none"
 > ### Traits
 >
 > - [Demonic Persuasion](ref/trait/demonic-persuasion)
+
+## Other Rules
+
+- Gravity in Ahvoth-Kor pulls toward the walls of this rift, so that someone standing in the jungle
+  realm in an area where the canopy doesn't block the view above can "look up" to the opposite
+  rift's jungle, although thick mists and clouds usually obscure the view.
