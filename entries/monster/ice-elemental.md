@@ -16,6 +16,7 @@ creature_type = "outsider"
 subtypes = ["air", "cold", "elemental", "extraplanar", "water"]
 alignment = "neutral"
 special_qualities = "ice glide, icewalking"
+family_page = true
 +++
 
 _From the waist up, this icy creature's features are humanoid, but below its body is a snake-like,

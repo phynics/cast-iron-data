@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "92"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Lasts 1 min./level and allows three breaths. Wait 1d4 rounds between breaths.", written = true }
 +++
 
 The spell's duration changes to 1 minute/level or until discharged. You can use the breath weapon up

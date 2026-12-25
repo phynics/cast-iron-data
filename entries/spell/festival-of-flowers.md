@@ -11,7 +11,9 @@ publication = "distant-shores"
 page = "52"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Casters get +1 luck on saves and one save reroll. The reroll ends the luck bonus.", written = true }
 +++
 
 **School** divination; **Level** 4\

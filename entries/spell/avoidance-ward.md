@@ -11,7 +11,9 @@ publication = "occult-adventures"
 page = "209"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Bar one favored enemy type from a dungeon door. No save or SR for the barred type.", written = true }
 +++
 
 **School** enchantment (compulsion); **Level** 4\

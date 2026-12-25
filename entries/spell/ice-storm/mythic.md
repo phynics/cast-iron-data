@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "98"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "4d8 bludgeoning, 3d6 cold and slippery ice. Fire damage melts the ice.", written = true }
 +++
 
 The bludgeoning damage increases to 4d8 points of damage and the cold damage increases to 3d6 points

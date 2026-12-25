@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "94"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "2d6 + 1/level fire blade (max +20); crits on 18-20. 2 mythic power: crits on 15-20.", written = true }
 +++
 
 The blade's damage increases to 2d6 points of fire damage + 1 point per caster level (maximum +20).

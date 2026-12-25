@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "297"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Immune to mind effects, poison, sleep, and stun. Also paralysis and polymorph.", written = true }
 +++
 
 ## Plant Traits (Ex)

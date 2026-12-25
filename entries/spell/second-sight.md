@@ -11,7 +11,9 @@ publication = "horror-adventures"
 page = "133"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "See through a humanoid's eyes while yours are shut. Gaze attacks can then affect you.", written = true }
 +++
 
 **School** divination; **Level** 4\

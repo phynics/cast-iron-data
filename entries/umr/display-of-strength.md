@@ -14,7 +14,9 @@ publication = "bestiary-5"
 page = "292"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "1 mythic power: +20 on a Strength check or skill. Or +20 Str for carrying, mythic rank hours.", written = true }
 +++
 
 ## Display of Strength (Su) \[Mythic\]

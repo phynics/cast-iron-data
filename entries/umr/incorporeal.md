@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "295"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Immune to nonmagic; magic deals half, force full. Its attacks ignore armor and shields.", written = true }
 +++
 
 ## Incorporeal (Ex)

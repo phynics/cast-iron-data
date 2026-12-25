@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "14"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Summon two elemental types and sizes together. Augmented: twice as many, advanced.", written = true }
 +++
 
 If you expend one use of mythic power, you can summon a combination of differently sized elementals

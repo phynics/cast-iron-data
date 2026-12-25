@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "301"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Pinpoints anything touching the ground within range. Aquatic ones also sense movement in water.", written = true }
 +++
 
 ## Tremorsense (Ex)

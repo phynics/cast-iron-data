@@ -11,7 +11,9 @@ publication = "ultimate-wilderness"
 page = "238"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ward a camp with an alarm, caltrops and shelter. Also +4 on saves against weather.", written = true }
 +++
 
 **School** abjuration; **Level** 4\

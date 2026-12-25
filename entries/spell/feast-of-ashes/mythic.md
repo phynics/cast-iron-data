@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "93"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "1d6 nonlethal/tier on a failed save; no food aid. Also a higher DC against starving.", written = true }
 +++
 
 On a failed save, the target immediately takes 1d6 points of nonlethal damage per tier. Add your

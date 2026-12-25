@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "12"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Choose two effects, or make one effect stronger. Augmented: two enhanced effects.", written = true }
 +++
 
 You can choose two effects instead of one effect, or may choose to enhance one effect. If you

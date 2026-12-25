@@ -20,7 +20,9 @@ publication = "bestiary-5"
 page = "297"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "The listed attack adds 1-1/2 times Str to damage. Replaces its normal or half Str bonus.", written = true }
 +++
 
 ## Powerful Blows (Ex) \[Mythic\]

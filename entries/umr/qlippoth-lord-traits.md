@@ -11,7 +11,9 @@ publication = "bestiary-6"
 page = "297"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Regenerates; immune to cold, death, mind, poison. Resists acid, electricity, fire 30.", written = true }
 +++
 
 ## Qlippoth Lord Traits (Ex, Sp, or Su)

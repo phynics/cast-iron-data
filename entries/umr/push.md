@@ -23,7 +23,9 @@ publication = "bestiary-5"
 page = "298"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "A hit allows a free CMB check to shove the foe away. Listed distance; own size or smaller.", written = true }
 +++
 
 ## Push (Ex)

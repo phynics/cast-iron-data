@@ -11,7 +11,9 @@ publication = "chronicle-of-legends"
 page = "15"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: animate weapons that fight with your skill. They fly and obey simple commands.", written = true }
 +++
 
 **School** conjuration; **Level** 8\

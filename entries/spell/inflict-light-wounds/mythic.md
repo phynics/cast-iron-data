@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "99"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "2d8 + 2/level damage (max +10); failed save sickens. Sickened 1 round/level (max 5).", written = true }
 +++
 
 The damage dealt increases to 2d8 points of damage + 2 points per caster level (maximum +10). A

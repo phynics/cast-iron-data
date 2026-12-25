@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "94"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Deals 15 damage per level plus 1d8 Con damage. Save: 3d8 + level and staggered.", written = true }
 +++
 
 The damage dealt increases to 15 points of damage per caster level plus 1d8 points of Constitution

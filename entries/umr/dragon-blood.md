@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "226"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Piercing and slashing hits splash energy on foes. 1d4 to 2d8 by size; reach is safe.", written = true }
 +++
 
 ## Dragon Blood (Su) \[Mythic\]

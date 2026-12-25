@@ -11,7 +11,9 @@ publication = "inner-sea-bestiary"
 page = "62"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Immune to acid, charm, death, disease, and poison. Resists cold, electricity, and fire 30.", written = true }
 +++
 
 ## Daemonic Harbinger Traits (Su)

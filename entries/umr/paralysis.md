@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "297"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Victim is helpless and can't move; usually Fort. No new save each round; fliers fall.", written = true }
 +++
 
 ## Paralysis (Ex or Su)

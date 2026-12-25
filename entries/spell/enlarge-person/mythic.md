@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "93"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "The target can grow two sizes, to Huge at most. Counters mythic reduce person.", written = true }
 +++
 
 You can increase the target's size by up to two size categories, to a maximum of Huge. If the target

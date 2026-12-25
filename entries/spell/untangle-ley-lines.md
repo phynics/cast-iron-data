@@ -11,7 +11,9 @@ publication = "pathfinder-142-gardens-of-gallowspire"
 page = "75"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Collapse a witchgate by untangling its ley lines. Casters gain +5 on rituals nearby.", written = true }
 +++
 
 **School** transmutation; **Level** 9\

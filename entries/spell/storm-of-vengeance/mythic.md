@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "109"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "More acid and lightning damage, with extra bolts. Augmented: a 1,000-ft. storm cloud.", written = true }
 +++
 
 The acid damage dealt increases to 1d8 points of acid damage. The lightning damage dealt increases

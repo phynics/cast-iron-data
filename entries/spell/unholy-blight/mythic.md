@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "110"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "More damage; a good creature that saves is slowed. Vs good outsiders: up to 10d10.", written = true }
 +++
 
 The damage dealt to good outsiders increases to 1d10 points of damage per caster level (maximum

@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "290"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Wounds deal listed damage at start of victim's turn. DC 15 Heal or any magic healing stops it.", written = true }
 +++
 
 ## Bleed (Ex)

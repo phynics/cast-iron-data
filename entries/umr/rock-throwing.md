@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "299"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Hurls rocks with +1 on attacks, up to five increments. About twice slam + 1-1/2 Str damage.", written = true }
 +++
 
 ## Rock Throwing (Ex)

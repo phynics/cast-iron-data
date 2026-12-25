@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "small"
 abilities = ["13", "14", "13", "10", "11", "10"]
+family_page = true
 +++
 
 _Scales the color of emeralds armor this ferocious dragon. A single sharp horn protrudes from the

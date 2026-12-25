@@ -20,7 +20,9 @@ publication = "bestiary-5"
 page = "295"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Sees through fog, mist, smoke, and murky water. No miss chance within vision range.", written = true }
 +++
 
 ## Mistsight (Ex)

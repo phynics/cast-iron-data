@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "301"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Takes +50% damage from the listed energy type. Non-energy: -4 on saves against it.", written = true }
 +++
 
 ## Vulnerabilities (Ex or Su)

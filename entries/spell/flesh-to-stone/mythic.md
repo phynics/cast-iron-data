@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "94"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Even on a save, target is slowed for tier rounds. It can end this by hurting itself.", written = true }
 +++
 
 A creature that succeeds at its saving throw is partially petrified, becoming slowed (as the

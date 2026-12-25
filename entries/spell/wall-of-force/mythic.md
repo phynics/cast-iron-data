@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "111"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Hardness 40, 30 hp/level; one side repels. Disintegrate only opens a brief gap.", written = true }
 +++
 
 The wall's [hardness](ref/umr/hardness) increases to 40, and its hit points increase to 30 per

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "103"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "1d8/level cold (max 25d8); ice halves target speed. Also 1d6 Dexterity drain.", written = true }
 +++
 
 The damage dealt increases to 1d8 points of cold damage per caster level (maximum 25d8) and 1d6

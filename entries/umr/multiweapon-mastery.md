@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "296"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "No attack penalties for fighting with many weapons. Applies to all its attack rolls.", written = true }
 +++
 
 ## Multiweapon Mastery (Ex)

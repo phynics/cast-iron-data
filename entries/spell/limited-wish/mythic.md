@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "100"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Also duplicates mythic spells you know or prepared. Augmented: silent and stilled.", written = true }
 +++
 
 When using mythic limited wish to duplicate another spell, you can duplicate a mythic spell you know

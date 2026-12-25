@@ -23,7 +23,9 @@ publication = "bestiary-4"
 page = "296"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Smells creatures underwater within 180 feet. Detects blood in water up to 1 mile.", written = true }
 +++
 
 ## Keen Scent (Ex)

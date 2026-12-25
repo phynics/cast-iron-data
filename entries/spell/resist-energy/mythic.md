@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "105"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "+4 on saves vs that energy; can shield an ally too. Ally gains resistance for 1 round.", written = true }
 +++
 
 The target gains a +4 bonus on saves against effects that deal damage of the selected energy type.

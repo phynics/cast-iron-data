@@ -11,7 +11,9 @@ publication = "concordance-of-rivals"
 page = "46"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Gain aeon envisaging and better Knowledge checks. Knowledge can be used untrained.", written = true }
 +++
 
 **School** divination; **Level** 4\

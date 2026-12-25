@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "92"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "+10/tier damage to structures; higher check DCs. 2 mythic power: wider and longer.", written = true }
 +++
 
 Increase the damage dealt to structures by 10 points of damage per tier. Increase the damage dealt

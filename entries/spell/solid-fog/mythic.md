@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "109"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Melee penalty rises to -4; fog grows to 50 ft.", written = true }
 +++
 
 The penalty on melee attack and damage rolls increases to -4. The cloud's radius and height both

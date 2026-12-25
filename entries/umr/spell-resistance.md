@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "299"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Direct spells need a caster level check vs. its SR. 1d20 + CL must meet SR; saves still apply.", written = true }
 +++
 
 ## Spell Resistance (Ex)

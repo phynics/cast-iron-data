@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "86"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Creatures get two of the bonuses each round.", written = true }
 +++
 
 Affected creatures can choose two of the spell's bonuses each round rather than one.

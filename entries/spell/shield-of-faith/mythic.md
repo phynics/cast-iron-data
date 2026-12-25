@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "108"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Add half your tier to the deflection bonus.", written = true }
 +++
 
 Add half your tier to the spell's deflection bonus.

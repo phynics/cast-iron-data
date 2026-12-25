@@ -11,7 +11,9 @@ publication = "blood-of-the-coven"
 page = "24"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "A coven takes a new member, growing to at most 13. Larger covens gain stronger magic.", written = true }
 +++
 
 **School** enchantment; **Level** 5\

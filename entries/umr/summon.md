@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "300"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Calls its own kind, usually with a percent chance. Summoned creatures leave after 1 hour.", written = true }
 +++
 
 ## Summon (Sp)

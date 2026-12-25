@@ -11,7 +11,9 @@ publication = "pathfinder-136-temple-of-the-peacock-spirit"
 page = "77"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Transform a helpless giant into an inverted giant. Also deals 1d6 damage per level.", written = true }
 +++
 
 **School** transmutation; **Level** 5\

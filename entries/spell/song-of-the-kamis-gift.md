@@ -11,7 +11,9 @@ publication = "disciples-doctrine"
 page = "32"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Summon a kami to fight beside the casters for a day. It stays within 1 mile of its ward.", written = true }
 +++
 
 **School** conjuration (summoning); **Level** 5\

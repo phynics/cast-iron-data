@@ -23,7 +23,9 @@ publication = "bestiary-4"
 page = "294"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Holds still to pass as an object; take 20 on Stealth. Can hide in plain sight this way.", written = true }
 +++
 
 ## Freeze (Ex)

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "107"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Deals 1d6/level (max 10d6), more against undead. Triggers light weakness for 1 round.", written = true }
 +++
 
 The spell's damage increases to 1d6 per caster level (maximum 10d6). The damage dealt to an undead

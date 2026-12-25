@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "91"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Deals 3d6/level (max 60d6) plus 1d4 Con damage. A save still takes 5d8 damage.", written = true }
 +++
 
 The damage dealt increases to 3d6 points of damage per caster level (maximum 60d6) plus 1d4 points

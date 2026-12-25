@@ -11,7 +11,9 @@ publication = "occult-realms"
 page = "58"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Siphon channeled healing into a focus for later. Released as a 30-ft. healing burst.", written = true }
 +++
 
 **School** necromancy \[evil\]; **Level** 6\

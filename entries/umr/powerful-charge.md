@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "298"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Its charge attack deals the listed extra damage. Attack and damage vary by creature.", written = true }
 +++
 
 ## Powerful Charge (Ex)

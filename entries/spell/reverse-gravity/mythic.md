@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "105"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Creatures in the area must save or be nauseated. Augmented: can tear creatures loose.", written = true }
 +++
 
 Creatures in the area or that enter the area must succeed at a Fortitude save or be nauseated.

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "87"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Gaze as a move action; fire damage rises to 1d8. Augmented: gaze at many at once.", written = true }
 +++
 
 You may focus your burning gaze on a creature or object as a move action instead of as a standard

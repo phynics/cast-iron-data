@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "108"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Also blocks telepathy; chosen creatures are immune. You and one creature per tier.", written = true }
 +++
 
 This spell also applies to telepathy, cutting off any mental communication within the area. At the

@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "small"
 abilities = ["13", "14", "13", "10", "11", "10"]
+family_page = true
 +++
 
 _With scales the color of the desert sky, this large, serpentine dragon moves with an unsettling

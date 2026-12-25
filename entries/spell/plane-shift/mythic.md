@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "103"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Arrive on target at a familiar place on the plane. Augmented: grants planar adaptation.", written = true }
 +++
 
 If you've been to the destination plane and are familiar with a location there, you may choose that

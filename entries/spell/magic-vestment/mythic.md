@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "100"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Also adds a +1 armor or shield special ability. Augment for up to +2 in abilities.", written = true }
 +++
 
 You can add one armor special ability to the target if it's armor or one shield special ability if

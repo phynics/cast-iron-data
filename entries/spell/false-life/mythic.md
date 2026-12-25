@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "93"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Temporary hp become 2d8 + 2/level (max +20). Dismiss to block Str, Dex, Con damage.", written = true }
 +++
 
 The temporary hit points gained increase to 2d8 + 2 per caster level (maximum +20). As an immediate

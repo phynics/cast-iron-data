@@ -23,7 +23,9 @@ publication = "bestiary-4"
 page = "299"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Sees perfectly in any darkness, even magical. Includes deeper darkness.", written = true }
 +++
 
 ## See in Darkness (Su)

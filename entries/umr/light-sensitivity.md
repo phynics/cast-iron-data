@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "296"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Dazzled in bright sunlight or a daylight spell. Lasts only while inside that light.", written = true }
 +++
 
 ## Light Sensitivity (Ex)

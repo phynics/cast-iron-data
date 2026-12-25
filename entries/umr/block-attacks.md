@@ -14,7 +14,9 @@ publication = "bestiary-5"
 page = "290"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Once a round, its attack roll can negate a hit. Roll must beat the foe's attack result.", written = true }
 +++
 
 ## Block Attacks (Ex) \[Mythic\]

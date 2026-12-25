@@ -20,7 +20,9 @@ publication = "bestiary-5"
 page = "300"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "1 mythic power: add 1d6 to a d20 roll just made. Immediate; die reaches 1d12 by rank 10.", written = true }
 +++
 
 ## Surge (Su) \[Mythic\]

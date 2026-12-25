@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "89"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Confusion results add penalties and more damage. Augmented: one rolls twice a round.", written = true }
 +++
 
 Roll on the table below instead of the non-mythic version at the start of each subject's turn to see

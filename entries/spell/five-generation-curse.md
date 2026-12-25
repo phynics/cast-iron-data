@@ -11,7 +11,9 @@ publication = "blood-of-the-coven"
 page = "24"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual curses a target and generations of kin. Each target gets a Will save.", written = true }
 +++
 
 **School** necromancy \[curse, evil\]; **Level** 7\

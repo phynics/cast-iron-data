@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "85"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Also grants DR/magic: twice the spell's bonus. Two mythic uses make it DR/epic.", written = true }
 +++
 
 The target also gains DR/magic equal to the double the enhancement bonus the spell provides to the

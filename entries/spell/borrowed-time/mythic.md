@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "14"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Each round, take an extra move or swift action. Each one still damages you.", written = true }
 +++
 
 If you expend one use of mythic power, instead of taking an extra swift action, you can take either

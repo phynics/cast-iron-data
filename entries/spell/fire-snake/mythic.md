@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "94"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "d10 damage/level; a fiery snake grapples on a fail. Augment to pin instead of grapple.", written = true }
 +++
 
 The damage dealt increases to 1d10 points of damage per level (maximum 15d10). Any creature that

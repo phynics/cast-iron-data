@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "84"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Tree slams twice a round; two hits may stagger. Augmented: three slams, bypass DR.", written = true }
 +++
 
 You animate two branches instead of one, allowing the tree to attack twice per round. Add your tier

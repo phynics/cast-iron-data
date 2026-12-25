@@ -14,7 +14,9 @@ publication = "bestiary-6"
 page = "295"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Within 30 ft., thought casting needs concentration. Also to keep concentrating, each turn.", written = true }
 +++
 
 ## Mental Static Aura (Su)

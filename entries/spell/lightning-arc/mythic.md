@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "99"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "1d8/level (max 15d8); can blind and deafen. Two mythic uses beat immunity.", written = true }
 +++
 
 The damage dealt increases to 1d8 points of electricity damage per caster level (maximum 15d8). A

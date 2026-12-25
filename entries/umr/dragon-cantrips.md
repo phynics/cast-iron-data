@@ -14,7 +14,9 @@ publication = "bestiary-5"
 page = "292"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Arcane-casting dragon knows all its class cantrips. Casts them at will.", written = true }
 +++
 
 ## Dragon Cantrips (Su) \[Mythic\]

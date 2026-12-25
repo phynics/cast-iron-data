@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "93"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Deflected shots may fly back at the attacker. 50% chance, with the same roll.", written = true }
 +++
 
 When a ranged attack misses because of this spell, there is a 50% chance that the attack is

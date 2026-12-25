@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "91"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Target takes two penalties; can also fatigue it. Fatigue costs two mythic uses.", written = true }
 +++
 
 The target takes two different penalties (chosen from the same list) instead of one.

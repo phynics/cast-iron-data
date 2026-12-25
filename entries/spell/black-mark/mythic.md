@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "85"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Sea monsters attack the cursed one daily offshore. As from summon nature's ally VII.", written = true }
 +++
 
 Any time the cursed creature travels on or in the water more than 1 mile from shore, each day it (or

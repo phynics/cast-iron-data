@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "110"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "1 creature/2 levels; choose a shapeshifter's form. Augmented: an area around you.", written = true }
 +++
 
 The spell's target changes to up to one creature per 2 caster levels. If a target is a creature that

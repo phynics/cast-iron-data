@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "110"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Some allies also act while time is stopped. Up to half your tier in creatures.", written = true }
 +++
 
 Select a number of creatures equal to half your tier or fewer within close range (25 feet + 5 feet

@@ -11,7 +11,9 @@ publication = "bestiary-5"
 page = "294"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Subtracts its hardness from all damage it takes. Adamantine ignores hardness 20 or less.", written = true }
 +++
 
 ## Hardness (Ex)

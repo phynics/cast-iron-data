@@ -11,7 +11,9 @@ publication = "pathfinder-136-temple-of-the-peacock-spirit"
 page = "78"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual teleports casters or grants a later recall. Backlash damages all the casters.", written = true }
 +++
 
 **School** conjuration (teleportation); **Level** 8\

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "93"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Always entangles; tier boosts its hits as a weapon. Augmented: free bull rush on hits.", written = true }
 +++
 
 The target becomes entangled whether or not it succeeds at its saving throw. When using the target

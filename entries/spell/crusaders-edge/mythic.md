@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "12"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Crit evil outsiders: 2d6 temp hp; +2 saves vs. them. Augmented: the weapon is also holy.", written = true }
 +++
 
 Whenever you confirm a critical hit against an outsider with the evil subtype, you gain 2d6

@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "299"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Magic used like spells but with no components. Usually standard action; provokes.", written = true }
 +++
 
 ## Spell-Like Abilities (Sp)

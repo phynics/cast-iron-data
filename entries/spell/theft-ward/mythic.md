@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "110"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Add your tier to the Perception bonus and your CMD. CMD vs. disarm and steal only.", written = true }
 +++
 
 Add your tier to the Perception check bonus. Add your tier to your CMD against disarm and steal

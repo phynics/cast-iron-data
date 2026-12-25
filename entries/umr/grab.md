@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "295"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Listed hit: free grapple, no attack of opportunity. +4 to grapple; own size or smaller.", written = true }
 +++
 
 ## Grab (Ex)

@@ -11,7 +11,9 @@ publication = "inner-sea-temples"
 page = "53"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: +4 Str, Dex, and Con and +2 dodge to AC. Casters keep only healing spells.", written = true }
 +++
 
 **School** transmutation; **Level** 8\

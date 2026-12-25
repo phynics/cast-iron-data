@@ -20,7 +20,9 @@ publication = "bestiary-4"
 page = "296"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Sees twice as far as a human in dim light. Keeps color and detail.", written = true }
 +++
 
 ## Low-Light Vision (Ex)

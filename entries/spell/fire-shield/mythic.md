@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "94"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Attackers take 1d8 +1/level damage (max +15). Chill stops all fire; warm all cold.", written = true }
 +++
 
 The damage dealt to your attackers increases to 1d8 points of damage + 1 point per caster level

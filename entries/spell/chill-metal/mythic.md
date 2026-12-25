@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "88"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Cold damage rises to d8s and can damage Dex. A Fort save negates the Dex damage.", written = true }
 +++
 
 The damage dealt increases to 1d8 points of cold damage on rounds 2 and 6, and to 2d8 points of cold

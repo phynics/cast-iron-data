@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "101"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Add tier to hit and damage; crit multiplier +1.", written = true }
 +++
 
 Add your tier to the rock's attack roll and damage roll. Increase the critical multiplier of the

@@ -11,7 +11,9 @@ publication = "bestiary-4"
 page = "298"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "8 hours of rest restores all hp unless it is dead. 1 mythic power: 1 hour heals half.", written = true }
 +++
 
 ## Recuperation (Ex) \[Mythic\]

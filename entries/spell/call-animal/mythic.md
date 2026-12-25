@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "87"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Call friendly animals, up to 1 per 2 levels. Add your tier to Handle Animal.", written = true }
 +++
 
 You can call up to one animal per 2 caster levels. Animals that answer your call have a starting

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "95"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Perfect flight at 120 ft., with feather fall after. 80 ft. in medium or heavier gear.", written = true }
 +++
 
 The fly speed changes to 120 feet (or 80 feet if the target is wearing medium or heavy armor, or

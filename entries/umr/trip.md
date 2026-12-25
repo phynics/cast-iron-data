@@ -23,7 +23,9 @@ publication = "bestiary-3"
 page = "300"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "A listed hit grants a free trip attempt, no AoO. A failed try never trips it in return.", written = true }
 +++
 
 ## Trip (Ex)

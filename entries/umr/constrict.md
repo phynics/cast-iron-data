@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "291"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "A successful grapple check also deals crush damage. Bludgeoning; amount listed by creature.", written = true }
 +++
 
 ## Constrict (Ex)

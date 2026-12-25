@@ -14,7 +14,9 @@ publication = "bestiary-4"
 page = "296"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Talks with animals akin to its form; +4 Diplomacy. Afflicted: only in animal or hybrid form.", written = true }
 +++
 
 ## Lycanthropic Empathy (Ex)

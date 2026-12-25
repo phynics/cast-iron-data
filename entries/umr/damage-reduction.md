@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "291"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Subtracts DR from weapon and natural attack damage. Listed weapon bypasses; spells ignore it.", written = true }
 +++
 
 ## Damage Reduction (Ex or Su)

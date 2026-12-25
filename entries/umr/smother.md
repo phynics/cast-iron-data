@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "299"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Grapple success cuts foe's held breath 1d6 rounds. At 0, suffocation DCs rise by 5.", written = true }
 +++
 
 ## Smother (Ex)

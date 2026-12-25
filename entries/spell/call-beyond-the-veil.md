@@ -11,7 +11,9 @@ publication = "occult-adventures"
 page = "210"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Call a spirit to speak through the lead caster. The spirit can lie or refuse.", written = true }
 +++
 
 **School** conjuration (calling); **Level** 6\

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "87"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Add tier to distraction DC; your fly speed is 30 ft. Keeps partial concealment in flight.", written = true }
 +++
 
 The wasp swarm fills a 15-foot-by-15-foot space centered on you (or on 1 of your squares, if your

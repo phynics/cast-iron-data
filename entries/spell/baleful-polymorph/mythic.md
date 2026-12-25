@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "84"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "A Fort save still leaves the target partly animal. Augmented: can affect a 1-mile area.", written = true }
 +++
 
 The saving throw changes to Fortitude (partial) and Will (partial). A creature that fails the

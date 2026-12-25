@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "111"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Deals more fire damage and can set creatures alight. Augmented, you can move the wall.", written = true }
 +++
 
 The wall's damage increases to 2d6 points of fire damage to creatures within 10 feet, 1d6 points of

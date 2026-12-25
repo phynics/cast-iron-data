@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "88"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Bigger dice vs lawful; slow 2d6 rounds, 1 if saved. Lawful outsiders take d10 per level.", written = true }
 +++
 
 The damage dealt to lawful outsiders increases to 1d10 points of damage per caster level (maximum

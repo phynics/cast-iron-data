@@ -15,6 +15,7 @@ kind = "creature"
 creature_type = "outsider"
 subtypes = ["air", "elemental", "extraplanar"]
 alignment = "neutral"
+family_page = true
 +++
 
 _This cloud-like creature has dark hollows reminiscent of eyes and a mouth, and a howling wind whips

@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "13"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Double unholy water damage; 2d4 ability damage. Stops regeneration for 1d4 rounds.", written = true }
 +++
 
 When used as unholy water, mythic waters of Lamashtu deal twice as much damage and prevent the

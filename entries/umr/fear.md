@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "294"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Fear attack by aura, cone, or ray; any save is Will. Mind-affecting; effects and area vary.", written = true }
 +++
 
 ## Fear (Su or Sp)

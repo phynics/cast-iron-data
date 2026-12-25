@@ -11,7 +11,9 @@ publication = "haunted-heroes-handbook"
 page = "16"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: battle a vaporous haunt in a psychic duel. Winning destroys the haunt.", written = true }
 +++
 
 **School** necromancy; **Level** 4\

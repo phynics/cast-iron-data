@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "291"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Melee hits add fire damage; Reflex or catch fire. Burns 1d4 rounds; full-round new save.", written = true }
 +++
 
 ## Burn (Ex)

@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "293"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Target makes a Fort save or is entangled for a time. A second hit can make it helpless.", written = true }
 +++
 
 ## Entrap (Ex or Su)

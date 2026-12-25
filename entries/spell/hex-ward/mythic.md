@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "98"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Target also gains immunity to one witch hex. Augmented: more or stronger hexes.", written = true }
 +++
 
 The target gains immunity to one witch hex (but not a major hex or grand hex) of your choice.

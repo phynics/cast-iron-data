@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "102"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Alter 5 more minutes of memory per tier. Several memories may be changed.", written = true }
 +++
 
 You can modify an additional 5 minutes of the subject's memory per tier. You may affect multiple

@@ -11,7 +11,9 @@ publication = "book-of-the-damned"
 page = "189"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual traps an evil outsider to bargain with. The caster makes it an offering.", written = true }
 +++
 
 **School** conjuration (calling) \[evil\]; **Level** 9\

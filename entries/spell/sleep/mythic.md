@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "108"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Affects 8 HD of creatures in the order you choose. 3 mythic power: 1-mile radius.", written = true }
 +++
 
 The spell affects up to 8 Hit Dice of creatures, and you can choose the order in which creatures are

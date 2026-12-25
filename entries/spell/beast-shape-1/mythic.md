@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "85"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Beast shape: +2 more to abilities, +1 natural armor. Ability penalties shrink by 2.", written = true }
 +++
 
 Each mythic beast shape spell must be learned individually, and you must know the respective

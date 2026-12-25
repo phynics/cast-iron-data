@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "301"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Immune to mind effects, poison, death, disease. No drain, Str/Dex/Con harm, most Fort saves.", written = true }
 +++
 
 ## Undead Traits (Ex)

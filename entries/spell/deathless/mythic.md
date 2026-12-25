@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "113"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Spend mythic power to cover all allies in 30 ft. 3 mythic power: 1-mile radius.", written = true }
 +++
 
 If you expend one use of mythic power when you cast the spell, you become an anchor for the souls of

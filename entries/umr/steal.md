@@ -14,7 +14,9 @@ publication = "bestiary-5"
 page = "300"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "A listed hit grants a free steal maneuver check. Provokes no attacks of opportunity.", written = true }
 +++
 
 ## Steal (Ex) \[Mythic\]

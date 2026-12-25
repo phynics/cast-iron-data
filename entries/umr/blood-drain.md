@@ -23,7 +23,9 @@ publication = "bestiary-4"
 page = "290"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Deals Con damage to a grappled foe as its turn ends. The amount is listed by creature.", written = true }
 +++
 
 ## Blood Drain (Ex)

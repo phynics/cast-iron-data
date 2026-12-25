@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "104"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Blinds creatures of 12 HD or less; bull rushes all. Augmented, it becomes a line.", written = true }
 +++
 
 The spell automatically blinds creatures with up to 12 Hit Dice instead of 8 Hit Dice. Attempt one

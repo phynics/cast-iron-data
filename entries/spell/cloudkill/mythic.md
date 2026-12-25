@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "88"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Move the cloud 10 ft.; tier raises HD thresholds. Moving it takes a move action.", written = true }
 +++
 
 As a move action, you can move the cloud 10 feet in any direction. Add your tier to the spell's

@@ -11,7 +11,9 @@ publication = "occult-adventures"
 page = "212"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "+4 vs. psychic magic, but target can't use it. Also bars psychic duels.", written = true }
 +++
 
 **School** abjuration; **Level** 6\

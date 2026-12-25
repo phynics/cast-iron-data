@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "90"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Burst of flame also acts as a stinking cloud. Augmented: take unwilling creatures.", written = true }
 +++
 
 The burst of fire created reeks of sulfur and brimstone and also acts like stinking cloud (with the

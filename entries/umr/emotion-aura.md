@@ -11,7 +11,9 @@ publication = "bestiary-5"
 page = "292"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Within 30 ft., emotion casting needs concentration. Emotion/fear spells at targets inside, too.", written = true }
 +++
 
 ## Emotion Aura (Su)

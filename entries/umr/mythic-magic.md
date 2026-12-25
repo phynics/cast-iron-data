@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "296"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Up to 3 times a day, casts a spell's mythic version. Still costs mythic power.", written = true }
 +++
 
 ## Mythic Magic (Su) \[Mythic\]

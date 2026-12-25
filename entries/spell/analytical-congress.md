@@ -11,7 +11,9 @@ publication = "occult-realms"
 page = "54"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Casters each pick a research boon for the day. Needs at least 2 secondary casters.", written = true }
 +++
 
 **School** transmutation; **Level** 4\

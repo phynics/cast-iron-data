@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "85"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Tentacles add your tier to BAB and deal +2d6 acid. Two mythic uses double tentacles.", written = true }
 +++
 
 Add your tier to the base attack bonus of the tentacles. The tentacles also deal an additional 2d6

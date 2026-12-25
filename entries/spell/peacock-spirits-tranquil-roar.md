@@ -11,7 +11,9 @@ publication = "occult-origins"
 page = "27"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ward a site: prying magic there may backfire. A failed save costs 1d6+8 damage.", written = true }
 +++
 
 **School** abjuration; **Level** 8\

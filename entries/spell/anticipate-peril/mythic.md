@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "84"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Adds your tier to the initiative bonus and its cap.", written = true }
 +++
 
 Add your tier to the spell's initiative bonus and the maximum initiative bonus the spell can grant.

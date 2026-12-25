@@ -11,7 +11,9 @@ publication = "nidal-land-of-shadows"
 page = "7"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Grants regeneration 5, DR 15 and shadow immunity. Alignment becomes lawful evil.", written = true }
 +++
 
 **School** necromancy; **Level** 8\

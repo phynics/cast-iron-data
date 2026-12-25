@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "88"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Command 1 creature/level; a save still staggers.", written = true }
 +++
 
 You can target up to one creature per level, each of which must receive the same command. Creatures

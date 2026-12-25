@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "110"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "The boosted attack ignores all damage reduction. Augmented: boosts two more attacks.", written = true }
 +++
 
 The affected attack bypasses all [damage reduction](ref/rule/damage-reduction).

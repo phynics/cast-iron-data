@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "105"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Cast instantly; may splinter one wooden object. Augmented: becomes a 60-ft. cone.", written = true }
 +++
 
 The casting time changes to 1 immediate action. You may cause one affected wooden object up to 5

@@ -11,7 +11,9 @@ publication = "horror-adventures"
 page = "132"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: one twin kills the other, trapping its soul. Needs teenage twins in most cases.", written = true }
 +++
 
 **School** necromancy; **Level** 6\

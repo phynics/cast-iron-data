@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "291"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Takes another creature's form, usually humanoid. Keeps own scores; within one size.", written = true }
 +++
 
 ## Change Shape (Su)

@@ -11,7 +11,9 @@ publication = "horror-adventures"
 page = "133"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: taint an artwork to afflict its audience. Copies of the work carry it too.", written = true }
 +++
 
 **School** transmutation \[evil\]; **Level** 8\

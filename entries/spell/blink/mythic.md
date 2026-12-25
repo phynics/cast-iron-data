@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "86"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Move action stops blinking for the rest of the turn. Augmented: swift or move action.", written = true }
 +++
 
 You may spend a move action to remain corporeal or incorporeal until the end of your turn (you

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "89"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Can ward an ally; you hold several contingencies. You hold up to 1 + half tier spells.", written = true }
 +++
 
 You can cast this spell on yourself or another willing creature as if the spell had a range of

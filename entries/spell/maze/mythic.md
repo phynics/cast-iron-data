@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "100"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "A phantom minotaur deals 2d8 + tier each round.", written = true }
 +++
 
 A spectral minotaur hunts the target trapped in the maze. Every round the creature fails to escape

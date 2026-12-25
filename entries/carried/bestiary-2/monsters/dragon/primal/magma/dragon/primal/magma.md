@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "tiny"
 abilities = ["13", "16", "13", "12", "12", "11"]
+family_page = true
 +++
 
 _Between this dragon's jet-black scales run glowing rivulets of lava, and veins aglow with heat

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "84"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Add your tier to caster level for HD you animate. A second use skips material cost.", written = true }
 +++
 
 Add your tier to your caster level when determining how many Hit Dice of undead you can animate with

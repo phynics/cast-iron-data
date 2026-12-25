@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "109"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Sway many in a 10-ft. burst; no language needed.", written = true }
 +++
 
 Mythic suggestion loses the language-dependent descriptor, and can target one or more living

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "92"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "+2 ability bonuses, +1 natural armor, crit defense. 50% to negate crits and sneaks.", written = true }
 +++
 
 Each mythic elemental body spell must be learned individually, and you must know the respective

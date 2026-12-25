@@ -11,7 +11,9 @@ publication = "bestiary-5"
 page = "300"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Locates conscious creatures, usually within 60 feet. Mind blank and nondetection block it.", written = true }
 +++
 
 ## Thoughtsense (Su)

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "92"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Up to 5d8 damage; daze lasts rounds equal to tier. Two mythic uses make a 30-ft. cone.", written = true }
 +++
 
 The damage dealt increases to 1d8 points of sonic damage per 2 caster levels (maximum 5d8) and the

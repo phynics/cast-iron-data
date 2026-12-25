@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "small"
 abilities = ["13", "14", "13", "14", "15", "14"]
+family_page = true
 +++
 
 _The scales of this tall, elegant dragon shine like polished silver, and its tail has a feathered

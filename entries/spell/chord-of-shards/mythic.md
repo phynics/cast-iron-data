@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "88"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Shards deal 2d8, ignore DR, and also deal 1d8 sonic.", written = true }
 +++
 
 The damage dealt increases to 2d8 points of piercing damage and bypasses all

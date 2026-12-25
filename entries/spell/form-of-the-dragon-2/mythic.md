@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "96"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Dragon form: +2 more to abilities, +2d8 breath. Natural attacks grow one step.", written = true }
 +++
 
 Each mythic form of the dragon spell must be learned individually, and you must know the respective

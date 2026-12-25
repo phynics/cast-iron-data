@@ -11,7 +11,9 @@ publication = "concordance-of-rivals"
 page = "46"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual sends a helpless creature's soul to a plane. A helpless target is slain.", written = true }
 +++
 
 **School** necromancy; **Level** 9\

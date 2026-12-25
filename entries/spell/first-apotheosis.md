@@ -11,7 +11,9 @@ publication = "book-of-the-damned"
 page = "190"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "First step of a ritual path to becoming a fiend. Needs a year of vile acts first.", written = true }
 +++
 
 **School** transmutation \[evil\]; **Level** 4\

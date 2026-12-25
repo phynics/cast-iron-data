@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "103"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "More healing and damage; can revive the newly dead. Revival works like breath of life.", written = true }
 +++
 
 The damage healed increases to 3d8 points of damage + 1 point per caster level (maximum +20). The

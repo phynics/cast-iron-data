@@ -15,6 +15,7 @@ kind = "creature"
 creature_type = "outsider"
 subtypes = ["elemental", "extraplanar", "water"]
 alignment = "neutral"
+family_page = true
 +++
 
 _This translucent creature's shape shifts between a spinning column of water and a crashing wave._

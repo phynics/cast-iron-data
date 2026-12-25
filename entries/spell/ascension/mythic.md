@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "113"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Lasts 1 day per level; you can be the focus. If so, your death drains the targets.", written = true }
 +++
 
 If you expend one use of mythic power when casting this spell, the duration increases to 1 day per

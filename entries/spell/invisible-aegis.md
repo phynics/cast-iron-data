@@ -11,7 +11,9 @@ publication = "pathfinder-140-eulogy-for-roslars-coffer"
 page = "52"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Only the key's holder can move or touch the object. Ends after 1 month.", written = true }
 +++
 
 **School** abjuration; **Level** 4\

@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "292"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Infects on contact or attack; usually Fort negates. DC, onset, and effect vary by disease.", written = true }
 +++
 
 ## Disease (Ex or Su)

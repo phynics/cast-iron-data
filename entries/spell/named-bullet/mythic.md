@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "102"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Raise the critical multiplier by 1 (max x4). Augmented, missed ammo returns.", written = true }
 +++
 
 Increase the critical multiplier of the target weapon by 1 (maximum ×4).

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "109"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "-2 penalties, 1/4 speed; one target loses Dex to AC.", written = true }
 +++
 
 The penalty on attack rolls, on Reflex saves, and to AC increases to -2, and affected creatures move

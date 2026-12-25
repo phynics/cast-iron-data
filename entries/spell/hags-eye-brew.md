@@ -11,7 +11,9 @@ publication = "blood-of-the-coven"
 page = "25"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Create a hag eye ooze to serve and spy for a coven. Takes a hag or witch eye.", written = true }
 +++
 
 **School** transmutation (creation); **Level** 4\

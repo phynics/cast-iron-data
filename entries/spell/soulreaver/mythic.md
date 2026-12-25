@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "15"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Spend mythic power to raise the slain as thralls. Up to twice your tier in Hit Dice.", written = true }
 +++
 
 You can expend one use of mythic power to raise creatures killed by this effect as undead thralls.

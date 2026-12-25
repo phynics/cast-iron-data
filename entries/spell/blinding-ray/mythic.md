@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "86"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Dazzles on a save; blinds 1d4 rounds on a failure. Light-sensitive targets suffer more.", written = true }
 +++
 
 On a successful saving throw, the target is dazzled for 1 round. On a failed saving throw, the

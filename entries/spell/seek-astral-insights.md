@@ -11,7 +11,9 @@ publication = "occult-adventures"
 page = "213"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: ask astral spirits one question per hour. Usually a 60% chance of an answer.", written = true }
 +++
 
 **School** divination; **Level** 6\

@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "small"
 abilities = ["13", "14", "13", "14", "15", "14"]
+family_page = true
 +++
 
 ::: statblock

@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "13"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Bigger bonuses and one deadlier natural attack. Also resists mind effects better.", written = true }
 +++
 
 Each mythic vermin shape spell must be learned individually, and you must know the respective

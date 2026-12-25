@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "294"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Keeps fighting below 0 hp, staggered; loses 1 hp/round. Dies at negative hp equal to Con score.", written = true }
 +++
 
 ## Ferocity (Ex)

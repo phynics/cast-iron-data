@@ -17,7 +17,9 @@ publication = "bestiary-5"
 page = "301"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Survives out of water 1 minute per Con point. After that it risks suffocating.", written = true }
 +++
 
 ## Water Dependency (Ex)

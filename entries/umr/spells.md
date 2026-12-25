@@ -17,7 +17,9 @@ publication = "bestiary-4"
 page = "300"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Casts spells as a member of a spellcasting class. Counts as that class for magic items.", written = true }
 +++
 
 The creature is able to cast spells like a member of a spellcasting class. The creature counts as a

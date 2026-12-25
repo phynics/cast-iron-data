@@ -15,6 +15,7 @@ kind = "creature"
 creature_type = "outsider"
 subtypes = ["earth", "elemental", "extraplanar", "water"]
 alignment = "neutral"
+family_page = true
 +++
 
 _This animate pile of mud seems barely able to maintain the semblance of a humanoid form made of

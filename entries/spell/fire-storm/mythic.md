@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "94"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Deals 1d8/level (max 20d8), half of it divine. Animals can be spared too.", written = true }
 +++
 
 The damage dealt increases to 1d8 points of damage per caster level (maximum 20d8). Half of this

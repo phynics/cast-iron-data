@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "97"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Steal all healing, up to 10/level (max 100). Augmented, it works at close range.", written = true }
 +++
 
 Instead of stealing half the target's healing, you steal all of it. The amount of damage you steal

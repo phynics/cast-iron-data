@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "107"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Add your tier to AC against attackers who get by. Augmented: protects more creatures.", written = true }
 +++
 
 If an attacker succeeds at its Will save to attack the protected target, add your tier to the

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "108"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Lasts 1 round/level past concentration; larger area. Augmented: longer, static image.", written = true }
 +++
 
 The duration increases to concentration + 1 round per caster level, and the effect increases to a

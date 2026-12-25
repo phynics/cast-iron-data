@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "107"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Ages by 2 steps; undead take 5d6 + level (max +20). 4 mythic power: age to venerable.", written = true }
 +++
 
 You age the target by two categories instead of one. The damage dealt to objects, constructs, and

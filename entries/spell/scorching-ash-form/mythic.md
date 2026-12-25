@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "107"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "3d6 fire damage, plus mythic gaseous form's gains. Augmented: shift as a move action.", written = true }
 +++
 
 The damage dealt increases to 3d6 points of fire damage. This otherwise makes the same changes as

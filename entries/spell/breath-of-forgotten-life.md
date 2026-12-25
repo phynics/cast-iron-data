@@ -11,7 +11,9 @@ publication = "disciples-doctrine"
 page = "31"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "A past life grants +2 to AC and initiative. Also one legend lore within a week.", written = true }
 +++
 
 **School** divination \[mind-affecting\]; **Level** 6\

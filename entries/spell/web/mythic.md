@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "112"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Spider swarms in the webs attack creatures there. Destroying the web kills the swarms.", written = true }
 +++
 
 The webs are filled with spider swarms (one spider swarm for each 10-foot-by-10-foot area covered in

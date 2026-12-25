@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "297"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Its attacks poison; a Fortitude save usually resists. DC, frequency, and effect vary.", written = true }
 +++
 
 ## Poison (Ex or Su)

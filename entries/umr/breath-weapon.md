@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "290"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Exhales cone, line, or cloud; usually Reflex half. DC 10 + half racial HD + Con; uses vary.", written = true }
 +++
 
 ## Breath Weapon (Su)

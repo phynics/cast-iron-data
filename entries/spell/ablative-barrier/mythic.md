@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "84"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Armor, DR and damage made nonlethal gain tier/2. Also raises the discharge limit.", written = true }
 +++
 
 Add half your tier to the spell's armor bonus. Add half your tier to the amount of lethal damage

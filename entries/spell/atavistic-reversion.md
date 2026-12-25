@@ -11,7 +11,9 @@ publication = "villain-codex"
 page = "140"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Humanoids who fail to save turn into savage brutes. They gain +4 Str but Int drops to 2.", written = true }
 +++
 
 **School** transmutation; **Level** 5\

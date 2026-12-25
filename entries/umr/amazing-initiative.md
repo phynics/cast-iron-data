@@ -11,7 +11,9 @@ publication = "bestiary-4"
 page = "290"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Initiative bonus equal to its mythic rank. 1 mythic power: extra standard, no spells, 1/round.", written = true }
 +++
 
 ## Amazing Initiative (Ex) \[Mythic\]

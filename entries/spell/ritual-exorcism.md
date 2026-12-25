@@ -11,7 +11,9 @@ publication = "occult-adventures"
 page = "212"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual forces a possessing creature from its host. Target must be helpless or bound.", written = true }
 +++
 
 **School** abjuration; **Level** 4\

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "85"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Cast as immediate action; 1d8/level (max 20d8). Augmented: you can move the barrier.", written = true }
 +++
 
 You may cast this spell as an immediate action. The barrier's damage increases to 1d8 per caster

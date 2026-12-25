@@ -11,7 +11,9 @@ publication = "bestiary"
 page = "219, 259"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Underwater, free ink cloud gives total concealment. Once a minute; lasts 1 minute.", written = true }
 +++
 
 ## Ink Cloud (Ex)

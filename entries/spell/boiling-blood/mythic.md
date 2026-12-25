@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "87"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Fire damage rises to 1d3 a round on a failure. Orcs also gain fire resistance 5.", written = true }
 +++
 
 A target that fails its save takes 1d3 points of fire damage per round. If a target has the orc

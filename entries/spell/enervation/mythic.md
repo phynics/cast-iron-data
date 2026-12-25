@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "93"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "1d6 negative levels and sickened for 24 hours. Undead gain temp hp instead.", written = true }
 +++
 
 The number of negative levels inflicted increases to 1d6, and the target is sickened for 24 hours.

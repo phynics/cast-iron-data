@@ -11,7 +11,9 @@ publication = "pathfinder-143-borne-by-the-suns-grace"
 page = "81"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Boneyard ruler: epic ghost touch; immune to drain. Cannot drop below 0 hp in the Boneyard.", written = true }
 +++
 
 An usher rules a domain in the Boneyard. Ushers are neutral outsiders with a minimum CR of 25.

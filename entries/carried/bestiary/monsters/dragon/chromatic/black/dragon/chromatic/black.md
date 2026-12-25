@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "tiny"
 abilities = ["11", "16", "13", "8", "11", "8"]
+family_page = true
 +++
 
 _Hissing green acid drips from the fanged maw of this black-scaled, horned dragon._

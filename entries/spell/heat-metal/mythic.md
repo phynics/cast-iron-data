@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "97"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Fire damage uses d8s; victims can catch fire.", written = true }
 +++
 
 The damage dealt increases to 1d8 points of fire damage on rounds 2 and 6 and to 2d8 points of fire

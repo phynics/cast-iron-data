@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "84"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Low-light vision, +2 physical score, +1 natural AC. Or cast the basic spell on another.", written = true }
 +++
 
 You gain [low-light vision](ref/rule/low-light-vision), a +2 size bonus to the physical ability

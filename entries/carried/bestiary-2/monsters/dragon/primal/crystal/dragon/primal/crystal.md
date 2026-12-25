@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "tiny"
 abilities = ["9", "16", "13", "10", "11", "16"]
+family_page = true
 +++
 
 _This brilliantly colored dragon has scales, teeth, and claws made of multicolored crystal, and its

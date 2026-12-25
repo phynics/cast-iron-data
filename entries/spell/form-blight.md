@@ -11,7 +11,9 @@ publication = "ultimate-wilderness"
 page = "238"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual creates a blight and its cursed domain. The blight may attack the casters.", written = true }
 +++
 
 **School** necromancy; **Level** 9\

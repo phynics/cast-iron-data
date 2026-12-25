@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "91"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "5d6 sonic, +2 bull rush; dispels weaker silence. Also penetrates magical silence.", written = true }
 +++
 
 The damage dealt increases to 5d6 points of sonic damage, and you gain a +2 bonus on combat maneuver

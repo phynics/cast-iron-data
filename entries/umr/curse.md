@@ -23,7 +23,9 @@ publication = "bestiary-3"
 page = "293"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Inflicts a curse; a save, if any, is usually Will. Effects vary; remove curse ends it.", written = true }
 +++
 
 ## Curse (Su)

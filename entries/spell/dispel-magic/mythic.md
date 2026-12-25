@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "92"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "End two spells and heal; counterspell rolls twice. Heals 1d4 per level of one spell.", written = true }
 +++
 
 When used as a targeted dispel, this spell can end two spells affecting the target instead of just

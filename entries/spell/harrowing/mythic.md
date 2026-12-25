@@ -11,7 +11,9 @@ publication = "mythic-origins"
 page = "12"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Bonus and penalty double; each bonus works twice. Second use is at normal value.", written = true }
 +++
 
 The bonuses and penalties associated with your reading are doubled, resulting in a +4 luck bonus if

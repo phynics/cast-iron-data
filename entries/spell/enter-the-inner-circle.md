@@ -11,7 +11,9 @@ publication = "villain-codex"
 page = "200"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual initiates a member and attunes a token. The token aids secret messages.", written = true }
 +++
 
 **School** divination; **Level** 4\

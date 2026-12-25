@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "89"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "d10/level cold; ice halves speed on a failed save. Strength, blows or fire break it.", written = true }
 +++
 
 The damage dealt increases to 1d10 points of cold damage per caster level (maximum 15d10). Any

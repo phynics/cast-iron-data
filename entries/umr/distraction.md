@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "293"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Living creatures it damages are nauseated 1 round. Fort negates (10 + half HD + Con).", written = true }
 +++
 
 ## Distraction (Ex)

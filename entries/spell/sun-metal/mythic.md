@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "109"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Weapon adds 1d6 fire damage and dazzles on a hit. A critical hit can also blind.", written = true }
 +++
 
 The additional damage dealt by the weapon increases to 1d6 points of fire damage. Any creature

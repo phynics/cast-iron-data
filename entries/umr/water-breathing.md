@@ -11,7 +11,9 @@ publication = "bestiary-3"
 page = "301"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Breathes underwater with no time limit at all. Breath weapon and spells work submerged.", written = true }
 +++
 
 ## Water Breathing (Ex)

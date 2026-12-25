@@ -11,7 +11,9 @@ publication = "book-of-the-damned"
 page = "190"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Sacrifice a relative to become partly fiendish. Unlocks the third apotheosis.", written = true }
 +++
 
 **School** transmutation \[evil\]; **Level** 5\

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "96"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Force rises to d6s; the push can bowl over others. Augmented: ranged, pushes farther.", written = true }
 +++
 
 The damage dealt increases to 1d6 points of force damage per caster level (maximum 10d6). If moving

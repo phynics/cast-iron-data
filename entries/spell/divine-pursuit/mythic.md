@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "92"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "The gained movement speed increases by 30 ft. Bonus to spot and track the target.", written = true }
 +++
 
 The speed of the movement form provided by the spell increases by 30 feet. This adjustment is

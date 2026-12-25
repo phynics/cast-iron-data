@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "298"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "A hit allows a free CMB check to drag the foe closer. Listed distance; own size or smaller.", written = true }
 +++
 
 ## Pull (Ex)

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "112"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Nonchaotic who fail: -4 attacks and saves, -5 SR. Add your tier to CL vs. non-mythic.", written = true }
 +++
 
 When determining the spell's effect on non-mythic creatures, add your tier to your caster level.

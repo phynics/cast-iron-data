@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "97"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Deals 15/level (max 225); can also act as poison. Poison costs two mythic uses.", written = true }
 +++
 
 The damage dealt increases to 15 points of damage per caster level (maximum 225 points).

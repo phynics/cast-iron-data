@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "97"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Warns you of intruders; ward holds two effects. Also lets you watch the warded area.", written = true }
 +++
 
 You are alerted whenever any creature enters the warded area as if by a mental alarm spell as long

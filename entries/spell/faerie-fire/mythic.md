@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "93"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Also dazzles the outlined and reveals weak figments. Two mythic uses can blind 1 round.", written = true }
 +++
 
 Outlined creatures are dazzled. The spell outlines figment illusions in the burst, revealing them as

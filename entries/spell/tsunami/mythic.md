@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "110"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "A bigger wave deals 12d6, then 6d8 to the caught. The wave is 20 ft. wide per level.", written = true }
 +++
 
 The wave increases to 20 feet wide per caster level and 3 feet tall per caster level. The damage

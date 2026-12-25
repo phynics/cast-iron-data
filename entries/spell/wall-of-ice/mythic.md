@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "111"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Tougher wall that can stagger those passing through. Augment to add cutting icicles.", written = true }
 +++
 
 The wall's hit points increase to 5 hit points per inch of thickness. Add your tier to the Strength

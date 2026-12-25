@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "100"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Natural attacks gain flaming, keen or the like. Augmented: two abilities, bonus -1.", written = true }
 +++
 
 This functions like mythic magic fang. You can add one of the following weapon special abilities to

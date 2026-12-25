@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "96"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Add your tier to the grease's DCs and bonuses. Augmented: grease can be set alight.", written = true }
 +++
 
 If you cast mythic grease on an area, add your tier to the Acrobatics DC to move within or through

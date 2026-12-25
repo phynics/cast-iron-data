@@ -11,7 +11,9 @@ publication = "distant-shores"
 page = "52"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "One caster gains nature spells for 30 days. All casters get +1 Diplomacy.", written = true }
 +++
 
 **School** transmutation; **Level** 8\

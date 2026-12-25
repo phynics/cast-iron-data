@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "102"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Harmless spells and Heal checks provoke no AoOs. Nor does positive energy healing.", written = true }
 +++
 
 You don't provoke attacks of opportunity when you attempt Heal checks, cast targeted spells with the

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "85"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Ability bonuses +2, natural armor +1, better crit. 2 mythic power: bigger bonuses.", written = true }
 +++
 
 Each mythic beast shape spell must be learned individually, and you must know the respective

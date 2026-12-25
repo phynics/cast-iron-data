@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "112"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Wall is 1 inch thick per 2 levels, with hardness 12. 2 mythic power: blocks passwall.", written = true }
 +++
 
 The wall is 1 inch thick per 2 caster levels. The wall's [hardness](ref/umr/hardness) increases

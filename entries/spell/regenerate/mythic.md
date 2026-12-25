@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "105"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Faster to cast; adds regeneration equal to tier. Can revive the newly decapitated.", written = true }
 +++
 
 The casting time changes to 1 standard action and the target changes to 1 living creature or corpse

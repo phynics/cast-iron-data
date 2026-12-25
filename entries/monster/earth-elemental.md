@@ -15,6 +15,7 @@ kind = "creature"
 creature_type = "outsider"
 subtypes = ["earth", "elemental", "extraplanar"]
 alignment = "neutral"
+family_page = true
 +++
 
 _This hulking, roughly humanoid creature of dirt and stone explodes up from the earth, faceless save

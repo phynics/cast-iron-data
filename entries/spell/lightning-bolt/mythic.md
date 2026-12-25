@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "100"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "d8 damage per level; a failed save staggers. Augment to bend the line and stun.", written = true }
 +++
 
 The damage dealt increases to 1d8 points of electricity damage per caster level (maximum 10d8). Any

@@ -11,7 +11,9 @@ publication = "book-of-the-damned"
 page = "192"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual traps a slain creature's soul in a gem. The gem must break before revival.", written = true }
 +++
 
 **School** necromancy \[evil\]; **Level** 9\

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "103"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Chaotic creatures take more damage; 2-round daze. Dazed 1 round even on a save.", written = true }
 +++
 
 The damage dealt to chaotic outsiders increases to 1d10 points of damage per caster level (maximum

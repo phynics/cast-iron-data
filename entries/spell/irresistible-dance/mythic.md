@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "99"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Dance can last longer or hurt; you steer the dancer. Choose an unending or deadly dance.", written = true }
 +++
 
 When casting the spell, you can choose to make the dance either an unending dance or a dance of

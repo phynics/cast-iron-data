@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "107"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Add your tier as a bonus on the rerolled save.", written = true }
 +++
 
 Add your tier as a bonus on the saving throw reroll.

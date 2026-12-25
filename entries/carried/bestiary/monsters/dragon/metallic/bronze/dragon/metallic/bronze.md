@@ -13,6 +13,7 @@ provenance = [
 kind = "creature"
 size = "small"
 abilities = ["13", "14", "13", "14", "15", "14"]
+family_page = true
 +++
 
 _This sleek dragon is covered in dull metallic scales that range in color from shining bronze to

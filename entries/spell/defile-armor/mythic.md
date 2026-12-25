@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "90"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "DR 5/good in armor; 10/good on judgment or smite. 2 mythic power: also +1/2 tier AC.", written = true }
 +++
 
 You gain DR 5/good while wearing the target armor. While using your judgment or smite ability, this

@@ -17,7 +17,9 @@ publication = "bestiary-4"
 page = "292"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Sees in total darkness, usually out to 60 feet. Black and white only.", written = true }
 +++
 
 ## Darkvision (Ex or Su)

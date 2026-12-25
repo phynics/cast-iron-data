@@ -14,7 +14,9 @@ publication = "bestiary-6"
 page = "292"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Good demigod: regenerates; immune to drain, death. Blindsense 60 ft.; greater teleport at will.", written = true }
 +++
 
 ## Empyreal Lord Traits (Ex, Sp, or Su)

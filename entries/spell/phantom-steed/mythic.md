@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "103"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Faster, tougher steed whose rider can't fall off. Speed is up to 150 feet.", written = true }
 +++
 
 The steed's rider automatically succeeds at Ride checks to remain mounted. The mount's hit points

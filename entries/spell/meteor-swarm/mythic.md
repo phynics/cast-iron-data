@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "101"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Meteors deal more fire and knock down those in line. Augmented: fire ignores immunity.", written = true }
 +++
 
 The meteors created by this spell deal bludgeoning damage in a line extending from you to the target

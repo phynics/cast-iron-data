@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "87"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Affects one object per level; can destroy them. Destroying takes two mythic uses.", written = true }
 +++
 
 You can target up to 1 Medium or smaller object per caster level.

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "88"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Kill 1d6 HD/level (max 20d6); raises the HD limit. Augment to harm those that save.", written = true }
 +++
 
 The number of Hit Dice worth of creatures killed by the spell increases to 1d6 per caster level

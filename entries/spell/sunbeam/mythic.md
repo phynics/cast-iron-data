@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "109"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "More beams, 4d8 damage, up to 20d8 to undead. A save still dazzles 1 minute.", written = true }
 +++
 
 You call forth one beam per 2 caster levels instead of per 3. The damage dealt increases to 4d8

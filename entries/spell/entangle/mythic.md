@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "93"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Grows plants anywhere; thorns deal 1d6 each round. Plants reach 10 ft. into the air.", written = true }
 +++
 
 The spell functions in areas without any vegetation, causing plants to spring up out of the ground.

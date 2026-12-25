@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "107"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Damage rises to 4d8, and the sand can blind. A Reflex save avoids blindness.", written = true }
 +++
 
 The spell's damage increases to 4d8 points of piercing damage. Any creature in the area at the start

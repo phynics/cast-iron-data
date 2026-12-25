@@ -11,7 +11,9 @@ publication = "bestiary-6"
 page = "294"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Horseman: regenerates; immune acid, death, poison. Resists cold, electricity, fire 30; no drain.", written = true }
 +++
 
 ## Horseman Traits (Ex, Sp, or Su)

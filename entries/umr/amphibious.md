@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "290"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Has aquatic subtype but survives on land forever. Never has to return to water.", written = true }
 +++
 
 ## Amphibious (Ex)

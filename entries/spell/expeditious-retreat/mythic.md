@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "93"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Speed bonus 40 ft.; add tier to Acrobatics vs. AoOs. Add tier to AC vs. movement AoOs.", written = true }
 +++
 
 The speed bonus from the spell increases to 40 feet. Add your tier to Acrobatics checks to avoid

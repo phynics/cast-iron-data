@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "98"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Bigger portals; forcing one needs a Will save. 30 square feet per caster level.", written = true }
 +++
 
 The target portal can be as large as 30 square feet per caster level. A creature attempting to force

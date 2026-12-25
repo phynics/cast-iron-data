@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "110"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Add half tier to the DC of what you inject. Skill bonuses gain your tier too.", written = true }
 +++
 
 Add half your tier to the DC of a poison or potion you inject into another creature with this spell.

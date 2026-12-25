@@ -11,7 +11,9 @@ publication = "occult-adventures"
 page = "212"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: casters gain occult knacks or skill unlocks. Occult classes get skill benefits.", written = true }
 +++
 
 **School** transmutation; **Level** 5\

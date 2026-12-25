@@ -14,7 +14,9 @@ publication = "bestiary-5"
 page = "299"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "After failing a save, gets one retry on its next turn. Free; only effects lasting over 1 round.", written = true }
 +++
 
 ## Second Save (Ex) \[Mythic\]

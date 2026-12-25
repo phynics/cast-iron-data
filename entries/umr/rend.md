@@ -26,7 +26,9 @@ publication = "bestiary-4"
 page = "298"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Hitting with 2+ natural attacks deals extra damage. Once a round; attacks and dice listed.", written = true }
 +++
 
 ## Rend (Ex)

@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "96"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "DR 10/epic and magic, fly 30 ft.; can expand. Augmented: change form as a move.", written = true }
 +++
 
 The [damage reduction](ref/rule/damage-reduction) changes to DR 10/epic and magic, and the fly speed

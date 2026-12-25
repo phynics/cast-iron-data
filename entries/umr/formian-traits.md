@@ -11,7 +11,9 @@ publication = "bestiary-4"
 page = "294"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Darkvision, blindsense 30 ft., sonic resistance 10. Near hive mate: +4 initiative, Perception.", written = true }
 +++
 
 ## Formian Traits (Ex or Su)

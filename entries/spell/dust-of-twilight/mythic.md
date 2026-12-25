@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "92"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Failed Fort save also forces a Will save or sleep. Those who save are merely drowsy.", written = true }
 +++
 
 A creature that fails its Fortitude save against the spell must also succeed at a Will save at the

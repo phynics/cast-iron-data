@@ -20,7 +20,9 @@ publication = "bestiary-3"
 page = "294"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Burrows through nonmetal earth like a fish swims. Move earth: back 30 ft.; DC 15 Fort or stun.", written = true }
 +++
 
 ## Earth Glide (Ex)

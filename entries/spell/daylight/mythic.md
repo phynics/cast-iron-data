@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "90"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Bright light gives +2 Perception and saves vs. fear. Penalties from bright light double.", written = true }
 +++
 
 The illumination in the additional 60 foot radius increases to at least normal light regardless of

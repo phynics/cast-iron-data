@@ -11,7 +11,9 @@ publication = "mythic-adventures"
 page = "100"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "mythic_spell"
+summary = { text = "Repairs constructs 2d6/level (max 10d6). Also +2 to one ability for 24 hours.", written = true }
 +++
 
 The damage the spell repairs increases to 2d6 points of damage per caster level when cast on a

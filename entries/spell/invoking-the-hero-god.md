@@ -11,7 +11,9 @@ publication = "occult-origins"
 page = "26"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "ritual"
+summary = { text = "Ritual: a spirit grants allies +2 morale bonuses. Caster must host the spirit inside.", written = true }
 +++
 
 **School** transmutation; **Level** 7\

@@ -23,7 +23,9 @@ publication = "bestiary-4"
 page = "295"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Holds its breath for 6 x Con score in minutes. After that it risks drowning.", written = true }
 +++
 
 ## Hold Breath (Ex)

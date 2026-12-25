@@ -11,7 +11,9 @@ publication = "bestiary-4"
 page = "297"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "universal_monster_rule"
+summary = { text = "Allied plant creatures in 30 ft.: fast healing = rank. Plants within 1 mile grow twice as fast.", written = true }
 +++
 
 ## Plantbringer (Su) \[Mythic\]
