@@ -206,13 +206,15 @@ A version is a Git tag named `vX.Y.Z`. Tags are never moved or deleted. Only a m
 tag.
 
 1. Check that `main` is green: the `corpus` workflow passed on the commit you tag.
-2. Choose the number:
-   - Until the data set is declared v1, every tag is the next `v0.1.N`, whatever it changes: entry
-     corrections, added or retired entries (a retired id stays an alias), and corpus format changes
-     (`corpus.toml` `format`; format 3 shipped in `v0.1.36`, format 4 in `v0.1.45`). The data set
-     becomes v1 when its open issues are closed and the planned checks are done; the maintainer
-     declares it. Its number is not linked to the version of the app. The tag message says what
-     changed, and Cast Iron's pin reads the format from `corpus.toml`.
+2. Choose the number, by the largest change since the last tag:
+   - `vX.Y.Z` with a higher `Z`: corrections of entries only.
+   - A higher `Y`: new entries or books, retired entries (a retired id stays an alias), or new kinds
+     of facts that the current `format` allows. Say in the tag message when the tag needs a newer
+     compiler.
+   - A higher `X`: a new corpus format (`format` in `corpus.toml`).
+
+   The number is not linked to the version of the app. Tags before `v1.0.0` do not follow this
+   rule: each was the next `v0.1.N`.
 3. Create and push an annotated tag on that commit:
 
    ```sh
