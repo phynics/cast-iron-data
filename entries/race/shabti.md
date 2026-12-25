@@ -19,7 +19,29 @@ publication = "plane-hoppers-handbook"
 page = "23"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = 2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "outsider"
+subtypes = ["native"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores" },
+  { key = "native-outsider", title = "Native Outsider" },
+  { key = "medium", title = "Medium" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "immortal", title = "Immortal" },
+  { key = "immune-to-undeath", title = "Immune to Undeath" },
+  { key = "past-life-knowledge", title = "Past Life Knowledge" },
+  { key = "resist-level-drain", title = "Resist Level Drain" },
+  { key = "shattered-soul", title = "Shattered Soul" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "spell-like-ability", title = "Spell-Like Ability" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Death is more terrifying for those who have the best of life. Many rulers obsess over their

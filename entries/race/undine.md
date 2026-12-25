@@ -22,7 +22,27 @@ publication = "wilderness-origins"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -2, dexterity = 2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30, swim = 30 }
+creature_type = "outsider"
+subtypes = ["native"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "Aquan"]
+bonus_languages = ["Auran", "Dwarven", "Elven", "Gnome", "Halfling", "Ignan", "Terran"]
+traits = [
+  { key = "ability-scores" },
+  { key = "native-outsider", title = "Native Outsider" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "swim-speed", title = "Swim Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "spell-like-ability", title = "Spell-Like Ability" },
+  { key = "energy-resistance", title = "Energy Resistance" },
+  { key = "water-affinity", title = "Water Affinity" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Undines are humans who trace their ancestry to creatures from the Plane of Water. Even at first

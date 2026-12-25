@@ -22,7 +22,26 @@ publication = "blood-of-angels"
 page = "31"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { wisdom = 2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "outsider"
+subtypes = ["native"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "Celestial"]
+bonus_languages = ["Draconic", "Dwarven", "Elven", "Gnome", "Halfling", "Sylvan"]
+traits = [
+  { key = "ability-scores" },
+  { key = "native-outsider", title = "Native Outsider" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "skilled", title = "Skilled" },
+  { key = "spell-like-ability", title = "Spell-Like Ability" },
+  { key = "celestial-resistance", title = "Celestial Resistance" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Aasimars are humans with a significant amount of celestial or other good outsider blood in their

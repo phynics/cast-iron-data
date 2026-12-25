@@ -16,7 +16,26 @@ publication = "plane-hoppers-handbook"
 page = "17"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, constitution = -2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "outsider"
+subtypes = ["native"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "one of the following: Abyssal, Celestial or Infernal"]
+bonus_languages = ["Abyssal", "Celestial", "Draconic", "Dwarven", "Elven", "Halfling", "Infernal", "Protean"]
+traits = [
+  { key = "ability-scores" },
+  { key = "native-outsider", title = "Native Outsider" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "skilled", title = "Skilled" },
+  { key = "ghost-hunter", title = "Ghost Hunter" },
+  { key = "ward-against-corruption", title = "Ward against Corruption" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Duskwalkers are tall, bipedal, gray-skinned beings with a connection to Pharasma's Boneyard. They

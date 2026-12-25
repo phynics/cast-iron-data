@@ -19,7 +19,26 @@ publication = "advanced-race-guide"
 page = "144"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = 2, wisdom = 2, charisma = -2 }
+size = "medium"
+speeds = { land = 20 }
+creature_type = "outsider"
+subtypes = ["native"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "Terran"]
+bonus_languages = ["Aquan", "Auran", "Dwarven", "Elven", "Gnome", "Halfling", "Ignan", "Undercommon"]
+traits = [
+  { key = "ability-scores" },
+  { key = "native-outsider", title = "Native Outsider" },
+  { key = "medium", title = "Medium" },
+  { key = "slow-speed", title = "Slow Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "spell-like-ability", title = "Spell-Like Ability" },
+  { key = "energy-resistance", title = "Energy Resistance" },
+  { key = "earth-affinity", title = "Earth Affinity" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Oreads are humans whose ancestry includes the touch of an elemental being of earth somewhere along

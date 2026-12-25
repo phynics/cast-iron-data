@@ -19,7 +19,27 @@ publication = "darklands-revisited"
 page = "37"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -2, dexterity = 4, constitution = 2, intelligence = 2, wisdom = 2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["munavri"]
+senses = [{ sense = "darkvision", range = 120 }]
+languages = ["Munavri"]
+bonus_languages = ["Aklo", "Aboleth", "Aquan", "Dark Folk", "Draconic", "Terran", "Undercommon"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "superior-darkvision", title = "Superior Darkvision" },
+  { key = "light-blindness", title = "Light Blindness" },
+  { key = "advanced-object-reading", title = "Advanced Object Reading" },
+  { key = "spell-resistance", title = "Spell Resistance" },
+  { key = "spell-like-ability", title = "Spell-Like Ability" },
+  { key = "telepathy", title = "Telepathy" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 These pale humanoids, who hail from the distant shores of strange subterranean oceans, have long

@@ -13,7 +13,23 @@ publication = "bestiary-5"
 page = "37"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = -2, intelligence = 2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["astomoi"]
+senses = [{ sense = "darkvision", range = 60 }, { sense = "scent" }]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "scent", title = "Scent" },
+  { key = "telepathic-senses", title = "Telepathic Senses" },
+  { key = "sensitive-breath", title = "Sensitive Breath" },
+  { key = "mouthless", title = "Mouthless" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 These mysterious humanoids require no food - indeed, they have no mouths - and they have no eyes

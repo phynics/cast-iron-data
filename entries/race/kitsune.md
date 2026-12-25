@@ -31,7 +31,27 @@ publication = "wilderness-origins"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -2, dexterity = 2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["kitsune", "shapechanger"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Sylvan"]
+bonus_languages = ["any human language", "Aklo", "Celestial", "Elven", "Gnome", "Tengu"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "change-shape", title = "Change Shape" },
+  { key = "agile", title = "Agile" },
+  { key = "kitsune-magic", title = "Kitsune Magic" },
+  { key = "natural-weapons", title = "Natural Weapons" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Kitsune, or fox folk, are vulpine shapeshifters known for their love of both trickery and art.

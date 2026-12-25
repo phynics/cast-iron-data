@@ -13,7 +13,31 @@ publication = "blood-of-the-sea"
 page = "17"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = 2, wisdom = 2, charisma = -2 }
+size = "medium"
+speeds = { land = 30, swim = 60 }
+creature_type = "monstrous humanoid"
+subtypes = ["aquatic"]
+senses = [{ sense = "blindsense", range = 30 }, { sense = "darkvision", range = 60 }]
+languages = ["Aquan", "Common"]
+bonus_languages = ["Aboleth", "Abyssal", "Aklo", "Draconic", "Giant", "Goblin", "Infernal"]
+traits = [
+  { key = "ability-scores" },
+  { key = "monstrous-humanoid", title = "Monstrous Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "blindsense", title = "Blindsense" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "light-blindness", title = "Light Blindness" },
+  { key = "natural-armor", title = "Natural Armor" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "fast-swimmer", title = "Fast Swimmer" },
+  { key = "bite", title = "Bite" },
+  { key = "claws", title = "Claws" },
+  { key = "blood-frenzy", title = "Blood Frenzy" },
+  { key = "speak-with-sharks", title = "Speak with Sharks" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Sahuagin are well known and feared among aquatic races. These piscine predators are cruel and

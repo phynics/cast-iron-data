@@ -13,7 +13,25 @@ publication = "bestiary-6"
 page = "285"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = 2, intelligence = 2, wisdom = -2 }
+size = "medium"
+speeds = { land = 20 }
+creature_type = "aberration"
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Yaddithian"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores" },
+  { key = "slow", title = "Slow" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "defensive-abilities", title = "Defensive Abilities" },
+  { key = "claws", title = "Claws" },
+  { key = "rugose", title = "Rugose" },
+  { key = "cosmic-mind", title = "Cosmic Mind" },
+  { key = "long-lived", title = "Long-Lived" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Yaddithians are an ancient race of scholarly starfarers. [Bholes](ref/monster/bhole) consumed their

@@ -19,7 +19,26 @@ publication = "advanced-race-guide"
 page = "126"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, wisdom = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "outsider"
+subtypes = ["native"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "Ignan"]
+bonus_languages = ["Aquan", "Auran", "Dwarven", "Elven", "Gnome", "Halfling", "Terran"]
+traits = [
+  { key = "ability-scores" },
+  { key = "native-outsider", title = "Native Outsider" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "spell-like-ability", title = "Spell-Like Ability" },
+  { key = "energy-resistance", title = "Energy Resistance" },
+  { key = "fire-affinity", title = "Fire Affinity" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Humans whose ancestry includes beings of elemental fire such as efreet, ifrits are a passionate and

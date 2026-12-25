@@ -19,7 +19,31 @@ publication = "bestiary"
 page = "261"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -2, dexterity = 2, wisdom = 2, charisma = -4 }
+size = "small"
+speeds = { land = 20 }
+creature_type = "humanoid"
+subtypes = ["gnome"]
+senses = [{ sense = "darkvision", range = 120 }, { sense = "low-light vision" }]
+languages = ["Gnome", "Undercommon"]
+bonus_languages = ["Aklo", "Common", "Draconic", "Dwarven", "Elven", "Giant", "Goblin", "Orc", "Terran"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "small", title = "Small" },
+  { key = "slow-speed", title = "Slow Speed" },
+  { key = "defensive-training", title = "Defensive Training" },
+  { key = "superior-darkvision", title = "Superior Darkvision" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "fortunate", title = "Fortunate" },
+  { key = "skilled", title = "Skilled" },
+  { key = "hatred", title = "Hatred" },
+  { key = "stonecunning", title = "Stonecunning" },
+  { key = "spell-resistance", title = "Spell Resistance" },
+  { key = "svirfneblin-magic", title = "Svirfneblin Magic" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 In the dark below earth, svirfneblin protect their enclaves, keeping their small communities safe

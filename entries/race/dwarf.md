@@ -34,7 +34,29 @@ publication = "ultimate-wilderness"
 page = "31"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = 2, wisdom = 2, charisma = -2 }
+size = "medium"
+speeds = { land = 20 }
+creature_type = "humanoid"
+subtypes = ["dwarf"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "Dwarven"]
+bonus_languages = ["Giant", "Gnome", "Goblin", "Orc", "Terran", "Undercommon"]
+traits = [
+  { key = "ability-scores", title = "Attributes", entry = "ref/racial-trait/dwarf/attributes" },
+  { key = "medium", title = "Medium", entry = "ref/racial-trait/dwarf/medium" },
+  { key = "slow-and-steady", title = "Slow and Steady", entry = "ref/racial-trait/dwarf/slow-and-steady" },
+  { key = "darkvision", title = "Darkvision", entry = "ref/racial-trait/dwarf/darkvision" },
+  { key = "defensive-training", title = "Defensive Training", entry = "ref/racial-trait/dwarf/defensive-training" },
+  { key = "greed", title = "Greed", entry = "ref/racial-trait/dwarf/greed" },
+  { key = "hatred", title = "Hatred", entry = "ref/racial-trait/dwarf/hatred" },
+  { key = "hardy", title = "Hardy", entry = "ref/racial-trait/dwarf/hardy" },
+  { key = "stability", title = "Stability", entry = "ref/racial-trait/dwarf/stability" },
+  { key = "stonecunning", title = "Stonecunning", entry = "ref/racial-trait/dwarf/stonecunning" },
+  { key = "weapon-familiarity", title = "Weapon Familiarity", entry = "ref/racial-trait/dwarf/weapon-familiarity" },
+  { key = "languages", title = "Languages", entry = "ref/racial-trait/dwarf/languages" },
+]
 +++
 
 Dwarves are a stoic but stern race, ensconced in cities carved from the hearts of mountains and

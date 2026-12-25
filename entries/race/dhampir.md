@@ -22,7 +22,30 @@ publication = "wilderness-origins"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, constitution = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["dhampir"]
+senses = [{ sense = "darkvision", range = 60 }, { sense = "low-light vision" }]
+languages = ["Common"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "manipulative", title = "Manipulative" },
+  { key = "undead-resistance", title = "Undead Resistance" },
+  { key = "light-sensitivity", title = "Light Sensitivity" },
+  { key = "negative-energy-affinity", title = "Negative Energy Affinity" },
+  { key = "spell-like-ability", title = "Spell-Like Ability" },
+  { key = "resist-level-drain", title = "Resist Level Drain" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 The half-living children of vampires birthed by human females, dhampirs are progenies of both horror

@@ -25,7 +25,27 @@ publication = "wilderness-origins"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, intelligence = 2, charisma = -2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "outsider"
+subtypes = ["native"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "either Abyssal or Infernal"]
+bonus_languages = ["Abyssal", "Draconic", "Dwarven", "Elven", "Gnome", "Goblin", "Halfling", "Infernal", "Orc"]
+traits = [
+  { key = "ability-scores" },
+  { key = "native-outsider", title = "Native Outsider" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "skilled", title = "Skilled" },
+  { key = "spell-like-ability", title = "Spell-Like Ability" },
+  { key = "fiendish-resistance", title = "Fiendish Resistance" },
+  { key = "fiendish-sorcery", title = "Fiendish Sorcery" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Simultaneously more and less than mortal, tieflings are the offspring of humans and fiends. With

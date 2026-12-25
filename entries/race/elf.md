@@ -34,7 +34,26 @@ publication = "ultimate-wilderness"
 page = "31"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, constitution = -2, intelligence = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["elf"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Elven"]
+bonus_languages = ["Celestial", "Draconic", "Gnoll", "Gnome", "Goblin", "Orc", "Sylvan"]
+traits = [
+  { key = "ability-scores", title = "Attributes", entry = "ref/racial-trait/elf/attributes" },
+  { key = "medium", title = "Medium", entry = "ref/racial-trait/elf/medium" },
+  { key = "normal-speed", title = "Normal Speed", entry = "ref/racial-trait/elf/normal-speed" },
+  { key = "low-light-vision", title = "Low-Light Vision", entry = "ref/racial-trait/elf/low-light-vision" },
+  { key = "elven-immunities", title = "Elven Immunities", entry = "ref/racial-trait/elf/elven-immunities" },
+  { key = "elven-magic", title = "Elven Magic", entry = "ref/racial-trait/elf/elven-magic" },
+  { key = "keen-senses", title = "Keen Senses", entry = "ref/racial-trait/elf/keen-senses" },
+  { key = "weapon-familiarity", title = "Weapon Familiarity", entry = "ref/racial-trait/elf/weapon-familiarity" },
+  { key = "languages", title = "Languages", entry = "ref/racial-trait/elf/languages" },
+]
 +++
 
 The long-lived elves are children of the natural world, similar in many superficial ways to fey

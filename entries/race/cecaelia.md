@@ -13,7 +13,31 @@ publication = "blood-of-the-sea"
 page = "6-7"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, intelligence = -2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30, swim = 40 }
+creature_type = "monstrous humanoid"
+subtypes = ["aquatic"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Aquan", "Common"]
+bonus_languages = ["Aklo", "Celestial", "Draconic", "Elven", "Giant", "Gnome", "Halfling"]
+traits = [
+  { key = "ability-scores" },
+  { key = "monstrous-humanoid", title = "Monstrous Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "tentacle-sense", title = "Tentacle Sense" },
+  { key = "natural-armor", title = "Natural Armor" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "swim-speed", title = "Swim Speed" },
+  { key = "jet", title = "Jet" },
+  { key = "tentacle-attacks", title = "Tentacle Attacks" },
+  { key = "amphibious", title = "Amphibious" },
+  { key = "ink-cloud", title = "Ink Cloud" },
+  { key = "stable-tentacles", title = "Stable Tentacles" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Cecaelias are curious and social half-octopus creatures with a love of novelty. A short-lived race,

@@ -25,7 +25,26 @@ publication = "wilderness-origins"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -2, dexterity = 2, intelligence = 2 }
+size = "small"
+speeds = { land = 20 }
+creature_type = "humanoid"
+subtypes = ["ratfolk"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common"]
+bonus_languages = ["Aklo", "Draconic", "Dwarven", "Gnoll", "Gnome", "Goblin", "Halfling", "Orc", "Undercommon"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "small", title = "Small" },
+  { key = "slow-speed", title = "Slow Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "rodent-empathy", title = "Rodent Empathy" },
+  { key = "swarming", title = "Swarming" },
+  { key = "tinker", title = "Tinker" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Ratfolk are small, rodent-like humanoids; originally native to subterranean areas in dry deserts and

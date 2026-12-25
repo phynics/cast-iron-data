@@ -13,7 +13,24 @@ publication = "bestiary-6"
 page = "242"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = 2, intelligence = -2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["shapechanger"]
+senses = [{ sense = "low-light vision" }, { sense = "scent" }]
+languages = ["Common", "Rougarou"]
+bonus_languages = ["Aklo", "Elven", "Gnoll", "Gnome", "Goblin", "Sylvan"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "senses", title = "Senses" },
+  { key = "change-shape", title = "Change Shape" },
+  { key = "natural-weapon", title = "Natural Weapon" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Rougarous are wolf-headed humanoids who can transform into wolves. While this sometimes confuses

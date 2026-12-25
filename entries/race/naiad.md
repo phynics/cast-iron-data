@@ -13,7 +13,26 @@ publication = "bestiary-6"
 page = "200"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -2, dexterity = 2, charisma = 2 }
+size = "medium"
+speeds = { land = 30, swim = 30 }
+creature_type = "fey"
+subtypes = ["water"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Sylvan"]
+bonus_languages = ["Aklo", "Aquan", "Dwarven", "Elven", "Giant", "Gnome", "Goblin", "Halfling", "Sylvan", "any regional human language"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "swim-speed", title = "Swim Speed" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "fey-nature", title = "Fey Nature" },
+  { key = "inspiration", title = "Inspiration" },
+  { key = "water-bond", title = "Water Bond" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Naiads are protectors of freshwater areas such as lakes, ponds, and particularly rivers. While many

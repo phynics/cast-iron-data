@@ -13,7 +13,22 @@ publication = "pathfinder-111-dreams-of-the-yellow-king"
 page = "87"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -4, constitution = -2, wisdom = 4 }
+speeds = { land = 20, swim = 30 }
+senses = [{ sense = "darkvision", range = 60 }, { sense = "low-light vision" }]
+traits = [
+  { key = "ability-scores" },
+  { key = "aquatic", title = "Aquatic" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "amphibious", title = "Amphibious" },
+  { key = "slow-speed", title = "Slow Speed" },
+  { key = "swim-speed", title = "Swim Speed" },
+  { key = "amorphous", title = "Amorphous" },
+  { key = "voiceless", title = "Voiceless" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Living examples of this time-forgotten race may yet exist on distant worlds, or they could be

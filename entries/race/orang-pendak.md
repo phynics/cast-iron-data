@@ -13,7 +13,26 @@ publication = "bestiary-5"
 page = "186"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = 2, intelligence = -2, wisdom = 2 }
+size = "small"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["sasquatch"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Sasquatch"]
+bonus_languages = ["Aklo", "Common", "Draconic", "Goblin", "Grippli", "Sylvan", "Vanaran", "Vishkanya"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "small", title = "Small" },
+  { key = "forest-walker", title = "Forest Walker" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "own-two-feet", title = "Own Two Feet" },
+  { key = "simian-empathy", title = "Simian Empathy" },
+  { key = "tear-apart", title = "Tear Apart" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Orang-pendaks are a rare offshoot of the sasquatch species that dwells in remote mountainous

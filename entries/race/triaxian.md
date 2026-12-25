@@ -19,7 +19,21 @@ publication = "people-of-the-stars"
 page = "12"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -2, constitution = 2, wisdom = 2 }
+size = "medium"
+creature_type = "humanoid"
+senses = [{ sense = "low-light vision" }]
+languages = ["Triaxian"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "keen-senses", title = "Keen Senses" },
+  { key = "bonus-feat", title = "Bonus Feat" },
+  { key = "seasoned", title = "Seasoned" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Triaxians, the race of humanoids native to Triaxus, have developed an amazing physiological

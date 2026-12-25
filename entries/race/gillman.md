@@ -25,7 +25,25 @@ publication = "inner-sea-races"
 page = "243"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = 2, wisdom = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 30, swim = 30 }
+creature_type = "humanoid"
+subtypes = ["aquatic"]
+languages = ["Common", "Aboleth"]
+bonus_languages = ["Aklo", "Aquan", "Draconic", "Elven"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "swim-speed", title = "Swim Speed" },
+  { key = "amphibious", title = "Amphibious" },
+  { key = "enchantment-resistance", title = "Enchantment Resistance" },
+  { key = "water-dependent", title = "Water Dependent" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Gillmen descended from humans hurled into the sea when Earthfall shattered Azlant. Aboleths captured

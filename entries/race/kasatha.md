@@ -19,7 +19,27 @@ publication = "people-of-the-stars"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["kasatha"]
+languages = ["Common", "Kasatha"]
+bonus_languages = ["Dwarven", "Draconic", "Gnoll", "Orc", "Sphinx"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "defensive-training", title = "Defensive Training" },
+  { key = "desert-runner", title = "Desert Runner" },
+  { key = "desert-stride", title = "Desert Stride" },
+  { key = "jumper", title = "Jumper" },
+  { key = "multi-armed", title = "Multi-Armed" },
+  { key = "stalker", title = "Stalker" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Kasathas are a four-armed nomadic humanoid race from a desert world that orbits a red sun far beyond

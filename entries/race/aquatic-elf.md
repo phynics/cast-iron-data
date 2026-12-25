@@ -16,7 +16,29 @@ publication = "inner-sea-races"
 page = "242"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, constitution = -2, intelligence = 2 }
+size = "medium"
+speeds = { land = 30, swim = 30 }
+creature_type = "humanoid"
+subtypes = ["aquatic"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Elven"]
+bonus_languages = ["Celestial", "Draconic", "Gnoll", "Gnome", "Goblin", "Orc", "Sylvan"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "swim-speed", title = "Swim Speed" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "amphibious", title = "Amphibious" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "elven-immunities", title = "Elven Immunities" },
+  { key = "elven-magic", title = "Elven Magic" },
+  { key = "keen-senses", title = "Keen Senses" },
+  { key = "weapon-familiarity", title = "Weapon Familiarity" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Aquatic elves can live either in or out of the water, but most prefer homes in the watery depths of

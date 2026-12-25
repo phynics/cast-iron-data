@@ -37,7 +37,25 @@ publication = "ultimate-wilderness"
 page = "31"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -2, dexterity = 2, charisma = 2 }
+size = "small"
+speeds = { land = 20 }
+creature_type = "humanoid"
+subtypes = ["halfling"]
+languages = ["Common", "Halfling"]
+bonus_languages = ["Dwarven", "Elven", "Gnome", "Goblin"]
+traits = [
+  { key = "ability-scores", title = "Attributes", entry = "ref/racial-trait/halfling/attributes" },
+  { key = "small", title = "Small", entry = "ref/racial-trait/halfling/small" },
+  { key = "slow-speed", title = "Slow Speed", entry = "ref/racial-trait/halfling/slow-speed" },
+  { key = "fearless", title = "Fearless", entry = "ref/racial-trait/halfling/fearless" },
+  { key = "halfling-luck", title = "Halfling Luck", entry = "ref/racial-trait/halfling/halfling-luck" },
+  { key = "keen-senses", title = "Keen Senses", entry = "ref/racial-trait/halfling/keen-senses" },
+  { key = "sure-footed", title = "Sure-Footed", entry = "ref/racial-trait/halfling/sure-footed" },
+  { key = "weapon-familiarity", title = "Weapon Familiarity", entry = "ref/racial-trait/halfling/weapon-familiarity" },
+  { key = "languages", title = "Languages", entry = "ref/racial-trait/halfling/languages" },
+]
 +++
 
 Optimistic and cheerful by nature, blessed with uncanny luck, and driven by a powerful wanderlust,

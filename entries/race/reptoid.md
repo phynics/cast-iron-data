@@ -13,7 +13,28 @@ publication = "bestiary-5"
 page = "202"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = 2, dexterity = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["reptilian", "shapechanger"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Reptoid"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "scales", title = "Scales" },
+  { key = "cold-blooded", title = "Cold-Blooded" },
+  { key = "natural-weapons", title = "Natural Weapons" },
+  { key = "change-shape", title = "Change Shape" },
+  { key = "mental-potency", title = "Mental Potency" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Reptoids are bipedal reptiles from another planet, or perhaps even another plane - they refuse to

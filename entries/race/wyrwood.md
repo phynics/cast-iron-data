@@ -19,7 +19,23 @@ publication = "heroes-of-golarion"
 page = "6"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, intelligence = 2, charisma = -2 }
+size = "small"
+speeds = { land = 30 }
+creature_type = "construct"
+senses = [{ sense = "darkvision", range = 60 }, { sense = "low-light vision" }]
+languages = ["Common"]
+bonus_languages = ["Draconic", "Dwarven", "Elven", "Gnome", "Goblin", "Orc"]
+traits = [
+  { key = "ability-scores" },
+  { key = "construct", title = "Construct" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "small", title = "Small" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Though obviously a wooden construct, this small, nimble creature moves fluidly and purposefully.

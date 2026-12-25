@@ -13,7 +13,26 @@ publication = "occult-bestiary"
 page = "50"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = -2, intelligence = 2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["samsaran"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Samsaran"]
+bonus_languages = ["any human language", "Abyssal", "Aquan", "Auran", "Celestial", "Draconic", "Giant", "Ignan", "Infernal", "Terran"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "psychic-attunement", title = "Psychic Attunement" },
+  { key = "reborn-magic", title = "Reborn Magic" },
+  { key = "aura-transparency", title = "Aura Transparency" },
+  { key = "psychic-learning", title = "Psychic Learning" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Sometimes a [samsaran](ref/race/samsaran) perishes under especially dramatic emotional

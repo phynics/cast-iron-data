@@ -25,7 +25,26 @@ publication = "blood-of-the-coven"
 page = "13"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = -2, wisdom = 2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["changeling"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "the primary language of their host societies"]
+bonus_languages = ["Aklo", "Draconic", "Dwarven", "Elven", "Giant", "Gnoll", "Goblin", "Orc"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "hag-racial-trait", title = "Hag Racial Trait" },
+  { key = "claws", title = "Claws" },
+  { key = "natural-armor", title = "Natural Armor" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Born of mysterious origins and raised by unknowing foster parents, changelings are the children of

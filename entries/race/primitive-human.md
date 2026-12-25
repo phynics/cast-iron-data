@@ -9,7 +9,23 @@ publication = "paizo-blog-the-gauntlet-will-be-ours"
 page = "1"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_choice = 2
+ability_choice_from = ["strength", "dexterity", "constitution"]
+size = "medium"
+speeds = { land = 30 }
+languages = ["Common"]
+bonus_languages_any = true
+traits = [
+  { key = "ability-scores" },
+  { key = "size", title = "Size" },
+  { key = "speed", title = "Speed" },
+  { key = "frightened-by-magic", title = "Frightened by Magic" },
+  { key = "primitive-feat", title = "Primitive Feat" },
+  { key = "savage-skills", title = "Savage Skills" },
+  { key = "savage-surge", title = "Savage Surge" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Primitive humans are less versatile than modern humans, shaped by daily survival in a harsh world.

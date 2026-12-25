@@ -16,7 +16,25 @@ publication = "bestiary-4"
 page = "264"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = 6, intelligence = -2, wisdom = -2, charisma = -2 }
+size = "large"
+speeds = { land = 30, burrow = 20 }
+creature_type = "monstrous humanoid"
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Terran"]
+bonus_languages = ["Common", "Dwarven", "Giant", "Orc", "Undercommon"]
+traits = [
+  { key = "ability-scores" },
+  { key = "monstrous-humanoid", title = "Monstrous Humanoid" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "large", title = "Large" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "burrow", title = "Burrow" },
+  { key = "frenzy", title = "Frenzy" },
+  { key = "grabbing-appendages", title = "Grabbing Appendages" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Trox were once members of a much smaller and more docile race of subterranean burrowers, but were

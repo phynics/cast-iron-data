@@ -19,7 +19,26 @@ publication = "plane-hoppers-handbook"
 page = "18"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = 2, intelligence = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "outsider"
+subtypes = ["native"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "one of the following: Abyssal, Celestial, or Protean"]
+bonus_languages = ["Abyssal", "Aklo", "Aquan", "Auran", "Celestial", "Ignan", "Protean", "Sylvan", "Terran"]
+traits = [
+  { key = "ability-scores" },
+  { key = "native-outsider", title = "Native Outsider" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "maelstrom-resistance", title = "Maelstrom Resistance" },
+  { key = "skilled", title = "Skilled" },
+  { key = "ganzi-oddity", title = "Ganzi Oddity" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Ganzis are the end result of planar chaos touching living creatures. Where the planes brush against

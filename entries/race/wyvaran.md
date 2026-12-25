@@ -19,7 +19,26 @@ publication = "legacy-of-dragons"
 page = "18"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, intelligence = -2, wisdom = 2 }
+size = "medium"
+speeds = { land = 30, fly = 30 }
+fly_maneuverability = "clumsy"
+creature_type = "dragon"
+senses = [{ sense = "darkvision", range = 60 }, { sense = "low-light vision" }]
+languages = ["Common", "Draconic"]
+bonus_languages = ["Dwarven", "Elven", "Gnome", "Goblin", "Orc"]
+traits = [
+  { key = "ability-scores" },
+  { key = "dragon", title = "Dragon" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "flight", title = "Flight" },
+  { key = "slapping-tail", title = "Slapping Tail" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 This dragon-like humanoid brandishes its spear, spreads its wings, and shows its fangs in an angry

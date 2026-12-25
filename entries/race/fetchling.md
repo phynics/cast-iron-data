@@ -22,7 +22,28 @@ publication = "blood-of-shadows"
 page = "7"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, wisdom = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "outsider"
+subtypes = ["native"]
+senses = [{ sense = "darkvision", range = 60 }, { sense = "low-light vision" }]
+languages = ["Common"]
+bonus_languages = ["Aklo", "Aquan", "Auran", "Draconic", "D'ziriak (understanding only, cannot speak)", "Ignan", "Terran", "any regional human language"]
+traits = [
+  { key = "ability-scores" },
+  { key = "native-outsider", title = "Native Outsider" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "skilled", title = "Skilled" },
+  { key = "shadow-blending", title = "Shadow Blending" },
+  { key = "shadowy-resistance", title = "Shadowy Resistance" },
+  { key = "spell-like-abilities", title = "Spell-Like Abilities" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Descended from humans trapped on the Shadow Plane, fetchlings are creatures of darkness and light

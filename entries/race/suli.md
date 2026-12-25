@@ -22,7 +22,26 @@ publication = "advanced-race-guide"
 page = "202"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = 2, intelligence = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "outsider"
+subtypes = ["native"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "one elemental language (Aquan, Auran, Ignan, or Terran)"]
+bonus_languages = ["Aquan", "Auran", "Draconic", "Ignan", "Terran"]
+traits = [
+  { key = "ability-scores" },
+  { key = "native-outsider", title = "Native Outsider" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "negotiator", title = "Negotiator" },
+  { key = "elemental-assault", title = "Elemental Assault" },
+  { key = "energy-resistance", title = "Energy Resistance" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Sulis, or suli-jann, are the descendents of mortals and jann. They manifest their otherworldly

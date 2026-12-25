@@ -25,7 +25,28 @@ publication = "pathfinder-101-the-kintargo-contract"
 page = "73"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, charisma = -2 }
+size = "medium"
+speeds = { land = 30, fly = 60 }
+fly_maneuverability = "average"
+creature_type = "humanoid"
+subtypes = ["strix"]
+senses = [{ sense = "low-light vision" }, { sense = "darkvision", range = 60 }]
+languages = ["Strix"]
+bonus_languages = ["Auran", "Azlanti", "Common", "Draconic", "Giant", "Gnome", "Goblin", "Infernal"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "flight", title = "Flight" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "hatred", title = "Hatred" },
+  { key = "nocturnal", title = "Nocturnal" },
+  { key = "suspicious", title = "Suspicious" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Human neighbors tell horrific tales of slaughter woven with frightened suspicion when speaking of

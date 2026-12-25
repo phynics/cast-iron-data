@@ -28,7 +28,26 @@ publication = "blood-of-the-beast"
 page = "16"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = 2, intelligence = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["reptilian"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Nagaji"]
+bonus_languages = ["any human language", "Abyssal", "Aklo", "Celestial", "Draconic", "Giant", "Infernal", "Sylvan"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "armored-scales", title = "Armored Scales" },
+  { key = "resistant", title = "Resistant" },
+  { key = "serpents-sense", title = "Serpent's Sense" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 The nagaji are a race of ophidian humanoids with scaled skin that mimics the dramatic appearance of

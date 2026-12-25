@@ -34,7 +34,26 @@ publication = "ultimate-wilderness"
 page = "31"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_choice = 2
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["human", "orc"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "Orc"]
+bonus_languages = ["Abyssal", "Draconic", "Giant", "Gnoll", "Goblin"]
+traits = [
+  { key = "ability-scores", title = "Attributes", entry = "ref/racial-trait/half-orc/attributes" },
+  { key = "medium", title = "Medium", entry = "ref/racial-trait/half-orc/medium" },
+  { key = "normal-speed", title = "Normal Speed", entry = "ref/racial-trait/half-orc/normal-speed" },
+  { key = "darkvision", title = "Darkvision", entry = "ref/racial-trait/half-orc/darkvision" },
+  { key = "intimidating", title = "Intimidating", entry = "ref/racial-trait/half-orc/intimidating" },
+  { key = "orc-blood", title = "Orc Blood", entry = "ref/racial-trait/half-orc/orc-blood" },
+  { key = "orc-ferocity", title = "Orc Ferocity", entry = "ref/racial-trait/half-orc/orc-ferocity" },
+  { key = "weapon-familiarity", title = "Weapon Familiarity", entry = "ref/racial-trait/half-orc/weapon-familiarity" },
+  { key = "languages", title = "Languages", entry = "ref/racial-trait/half-orc/languages" },
+]
 +++
 
 As seen by civilized races, half-orcs are monstrosities, the result of perversion and violence -

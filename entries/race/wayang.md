@@ -28,7 +28,27 @@ publication = "blood-of-shadows"
 page = "10-11"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, intelligence = 2, wisdom = -2 }
+size = "small"
+speeds = { land = 20 }
+creature_type = "humanoid"
+subtypes = ["wayang"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "Wayang"]
+bonus_languages = ["any human language", "Abyssal", "Aklo", "Draconic", "Goblin", "Infernal", "Nagaji", "Samsaran", "Tengu"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "small", title = "Small" },
+  { key = "slow-speed", title = "Slow Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "light-and-dark", title = "Light and Dark" },
+  { key = "lurker", title = "Lurker" },
+  { key = "shadow-magic", title = "Shadow Magic" },
+  { key = "shadow-resistance", title = "Shadow Resistance" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 The wayangs are a race of small supernatural humanoids who trace their ancestry to the Plane of

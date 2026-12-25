@@ -25,7 +25,26 @@ publication = "wilderness-origins"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, wisdom = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["catfolk"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Catfolk"]
+bonus_languages = ["Elven", "Gnoll", "Gnome", "Goblin", "Halfling", "Orc", "Sylvan"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "cats-luck", title = "Cat's Luck" },
+  { key = "natural-hunter", title = "Natural Hunter" },
+  { key = "sprinter", title = "Sprinter" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Catfolk are a race of natural explorers who rarely tire of trailblazing, but such trailblazing is

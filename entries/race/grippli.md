@@ -25,7 +25,27 @@ publication = "wilderness-origins"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -2, dexterity = 2, wisdom = 2 }
+size = "small"
+speeds = { land = 30, climb = 20 }
+creature_type = "humanoid"
+subtypes = ["grippli"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "Grippli"]
+bonus_languages = ["Boggard", "Draconic", "Elven", "Gnome", "Goblin", "Sylvan"]
+traits = [
+  { key = "ability-scores" },
+  { key = "small", title = "Small" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "natural-climber", title = "Natural Climber" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "camouflage", title = "Camouflage" },
+  { key = "swamp-stride", title = "Swamp Stride" },
+  { key = "weapon-familiarity", title = "Weapon Familiarity" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Gripplis stand just over 2 feet tall and have mottled green-and-brown skin. Most gripplis are

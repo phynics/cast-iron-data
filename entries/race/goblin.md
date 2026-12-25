@@ -22,7 +22,24 @@ publication = "goblins-of-golarion"
 page = "inside cover"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -2, dexterity = 4, charisma = -2 }
+size = "small"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["goblinoid"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Goblin"]
+bonus_languages = ["Common", "Draconic", "Dwarven", "Gnoll", "Gnome", "Halfling", "Orc"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "small", title = "Small" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "skilled", title = "Skilled" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Goblins are a race of childlike creatures with a destructive and voracious nature that makes them

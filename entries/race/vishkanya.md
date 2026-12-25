@@ -19,7 +19,29 @@ publication = "bestiary-3"
 page = "281"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { dexterity = 2, wisdom = -2, charisma = 2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["vishkanya"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Vishkanya"]
+bonus_languages = ["Aklo", "Draconic", "Elven", "Goblin", "Sylvan", "Undercommon"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "low-light-vision", title = "Low-Light Vision" },
+  { key = "keen-senses", title = "Keen Senses" },
+  { key = "limber", title = "Limber" },
+  { key = "poison-resistance", title = "Poison Resistance" },
+  { key = "poison-use", title = "Poison Use" },
+  { key = "toxic", title = "Toxic" },
+  { key = "weapon-familiarity", title = "Weapon Familiarity" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Vishkanyas are a race of exotic humanoids with poisonous blood. Possessed of an alien beauty, these

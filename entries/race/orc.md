@@ -22,7 +22,26 @@ publication = "wilderness-origins"
 page = "8"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = 4, intelligence = -2, wisdom = -2, charisma = -2 }
+size = "medium"
+speeds = { land = 30 }
+creature_type = "humanoid"
+subtypes = ["orc"]
+senses = [{ sense = "darkvision", range = 60 }]
+languages = ["Common", "Orc"]
+bonus_languages = ["Dwarven", "Giant", "Gnoll", "Goblin", "Undercommon"]
+traits = [
+  { key = "ability-scores" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "medium", title = "Medium" },
+  { key = "normal-speed", title = "Normal Speed" },
+  { key = "darkvision", title = "Darkvision" },
+  { key = "light-sensitivity", title = "Light Sensitivity" },
+  { key = "ferocity", title = "Ferocity" },
+  { key = "weapon-familiarity", title = "Weapon Familiarity" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Orcs are aggressive, callous, and domineering. Bullies by nature, they respect strength and power as

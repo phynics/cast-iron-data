@@ -22,7 +22,27 @@ publication = "darklands-revisited"
 page = "13"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { constitution = 2, wisdom = 2, charisma = -4 }
+size = "medium"
+speeds = { land = 20 }
+creature_type = "humanoid"
+subtypes = ["dwarf"]
+senses = [{ sense = "darkvision", range = 120 }]
+languages = ["Common", "Dwarven", "Undercommon"]
+bonus_languages = ["Aklo", "Draconic", "Giant", "Goblin", "Orc", "Terran"]
+traits = [
+  { key = "ability-scores" },
+  { key = "medium", title = "Medium" },
+  { key = "humanoid", title = "Humanoid" },
+  { key = "slow-and-steady", title = "Slow and Steady" },
+  { key = "superior-darkvision", title = "Superior Darkvision" },
+  { key = "duergar-immunities", title = "Duergar Immunities" },
+  { key = "stability", title = "Stability" },
+  { key = "spell-like-abilities", title = "Spell-Like Abilities" },
+  { key = "light-sensitivity", title = "Light Sensitivity" },
+  { key = "languages", title = "Languages" },
+]
 +++
 
 Duergar dwell in subterranean caverns far from the touch of light. They detest all races living

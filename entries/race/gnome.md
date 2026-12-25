@@ -34,7 +34,29 @@ publication = "ultimate-wilderness"
 page = "31"
 
 [fields]
-kind = "none"
+kind = "race"
+ability_modifiers = { strength = -2, constitution = 2, charisma = 2 }
+size = "small"
+speeds = { land = 20 }
+creature_type = "humanoid"
+subtypes = ["gnome"]
+senses = [{ sense = "low-light vision" }]
+languages = ["Common", "Gnome", "Sylvan"]
+bonus_languages = ["Draconic", "Dwarven", "Elven", "Giant", "Goblin", "Orc"]
+traits = [
+  { key = "ability-scores", title = "Attributes", entry = "ref/racial-trait/gnome/attributes" },
+  { key = "small", title = "Small", entry = "ref/racial-trait/gnome/small" },
+  { key = "slow-speed", title = "Slow Speed", entry = "ref/racial-trait/gnome/slow-speed" },
+  { key = "low-light-vision", title = "Low-Light Vision", entry = "ref/racial-trait/gnome/low-light-vision" },
+  { key = "defensive-training", title = "Defensive Training", entry = "ref/racial-trait/gnome/defensive-training" },
+  { key = "gnome-magic", title = "Gnome Magic", entry = "ref/racial-trait/gnome/gnome-magic" },
+  { key = "hatred", title = "Hatred", entry = "ref/racial-trait/gnome/hatred" },
+  { key = "illusion-resistance", title = "Illusion Resistance", entry = "ref/racial-trait/gnome/illusion-resistance" },
+  { key = "keen-senses", title = "Keen Senses", entry = "ref/racial-trait/gnome/keen-senses" },
+  { key = "obsessive", title = "Obsessive", entry = "ref/racial-trait/gnome/obsessive" },
+  { key = "weapon-familiarity", title = "Weapon Familiarity", entry = "ref/racial-trait/gnome/weapon-familiarity" },
+  { key = "languages", title = "Languages", entry = "ref/racial-trait/gnome/languages" },
+]
 +++
 
 Gnomes are distant relatives of the fey, and their history tells of a time when they lived in the
