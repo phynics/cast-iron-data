@@ -154,7 +154,7 @@ Honor, Legend^[1](ref/faith/shizuru#footnote-a)^, [Light](ref/domain/sun),
 >
 > #### Cleric, Warpriest
 >
-> - [Color Spray](ref/spell/color-spray) can be spontaneously cast as a 1st-level spell
+> - [Color Spray](ref/spell/color-spray) can be prepared as a 1st-level spell
 > - [Scorching ray](ref/spell/scorching-ray) can be prepared as a 2nd-level spell
 > - [Unbearable Brightness](ref/spell/unbearable-brightness) can be prepared as a 4th-level spell
 >

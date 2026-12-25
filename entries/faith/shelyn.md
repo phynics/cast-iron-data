@@ -256,6 +256,8 @@ Taldan Pantheon\
 >
 > #### Paladin
 >
+> - _[Sympathy](ref/spell/sympathy)_ can be prepared as a 8th-level spell \[may only cast on works
+>   of art\]
 > - _[Charm Person](ref/spell/charm-person)_ can be prepared as a 1st-level spell
 > - [Good Hope](ref/spell/good-hope) can be prepared as a 4th-level spell
 > - [Charm Animal](ref/spell/charm-animal) can be prepared as a 2nd-level spell

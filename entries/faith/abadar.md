@@ -254,7 +254,7 @@ Osirion, Sargava, Taldor, Varisia\
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Inner Sea Temples pg 33
+> **Sources:** Inner Sea Temples pg 33, Inner Sea Gods pg 19
 >
 > #### All Classes
 >

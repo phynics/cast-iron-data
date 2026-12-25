@@ -163,12 +163,17 @@ worshiped on the winter solstice)\
 
 > ### Unique Spell Rules
 >
-> **Sources:** Inner Sea Gods pg 115
+> **Sources:** Inner Sea Gods pg 115, Pathfinder \#59: The Price of Infamy pg 75
 >
 > #### Antipaladin
 >
 > - [Clairaudience/Clairvoyance](ref/spell/clairaudience-clairvoyance) can be prepared as a
 >   2nd-level spell ^[2](ref/faith/norgorber#footnote-m)^
+>
+> #### Cleric, Druid, Warpriest
+>
+> - [Poison](ref/spell/poison) can be spontaneously cast as a 3rd-level spell
+>   ^[3](ref/faith/norgorber#footnote-b)^
 >
 > #### Cleric, Warpriest
 >
@@ -178,6 +183,8 @@ worshiped on the winter solstice)\
 >   ^[4](ref/faith/norgorber#footnote-r)^
 > - _[Clairaudience/Clairvoyance](ref/spell/clairaudience-clairvoyance)_ can be prepared as a
 >   3rd-level spell ^[2](ref/faith/norgorber#footnote-m)^
+> - [Slay Living](ref/spell/slay-living) can be spontaneously cast as a 5th-level spell
+>   ^[5](ref/faith/norgorber#footnote-f)^
 > - [Circle of Death](ref/spell/circle-of-death) can be prepared as a 6th-level spell
 >   ^[5](ref/faith/norgorber#footnote-f)^
 >

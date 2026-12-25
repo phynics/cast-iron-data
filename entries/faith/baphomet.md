@@ -128,7 +128,7 @@ kind = "none"
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Pathfinder \#77: Herald of the Ivory Labyrinth pg 70
+> **Sources:** Pathfinder \#77: Herald of the Ivory Labyrinth pg 75
 >
 > #### Antipaladin, Ranger
 >

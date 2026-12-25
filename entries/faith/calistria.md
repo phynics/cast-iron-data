@@ -240,7 +240,7 @@ revenge or trickery)\
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Inner Sea Temples pg 63
+> **Sources:** Inner Sea Temples pg 63, Inner Sea Gods pg 35
 >
 > #### Antipaladin
 >
