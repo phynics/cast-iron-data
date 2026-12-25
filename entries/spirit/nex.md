@@ -6,6 +6,9 @@ source_ids = ["occult-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "nex", path = "json/class_ability_spirits.json" },
 ]
+access = [
+  { name = "Arclords of Nex", strength = "typical" },
+]
 [[sources]]
 publication = "occult-origins"
 page = "11"

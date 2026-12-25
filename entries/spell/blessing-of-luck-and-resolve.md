@@ -7,6 +7,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blessing_of_luck_and_resolve", path = "json/spells2.json" },
 ]
+access = [
+  { who = "ref/race/halfling", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "68"

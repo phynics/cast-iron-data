@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/spiritualist" },
 ]
+access = [
+  { name = "Devotees of the Four Horsemen", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-144-midwives-to-death"
 page = "72"

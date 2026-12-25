@@ -6,6 +6,9 @@ source_ids = ["pathfinder-106-for-queen-and-empire"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "houndbane_dust", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { who = "ref/rule/aff-antislavery", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-106-for-queen-and-empire"
 page = "75"

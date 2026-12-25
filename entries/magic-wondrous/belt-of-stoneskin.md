@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "belt_of_stoneskin", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { who = "ref/race/oread", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "210"

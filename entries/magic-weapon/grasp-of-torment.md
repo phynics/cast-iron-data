@@ -6,6 +6,9 @@ source_ids = ["book-of-the-damned"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "grasp_of_torment", path = "json/magic_weapon.json" },
 ]
+access = [
+  { name = "Those who associate with kytons", strength = "common" },
+]
 [[sources]]
 publication = "book-of-the-damned"
 page = "196"

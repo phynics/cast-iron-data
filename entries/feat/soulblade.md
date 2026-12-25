@@ -7,6 +7,9 @@ source_ids = ["haunted-heroes-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "soulblade", path = "json/feat14.json" },
 ]
+access = [
+  { name = "Geb", strength = "common" },
+]
 [[sources]]
 publication = "haunted-heroes-handbook"
 page = "4"

@@ -7,6 +7,9 @@ source_ids = ["kobolds-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "kobold_style", path = "json/feat09.json" },
 ]
+access = [
+  { who = "ref/race/kobold", strength = "common" },
+]
 [[sources]]
 publication = "kobolds-of-golarion"
 page = "25"

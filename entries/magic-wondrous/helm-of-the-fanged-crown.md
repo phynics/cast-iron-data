@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "helm_of_the_fanged_crown", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scarred-ladies", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "86"

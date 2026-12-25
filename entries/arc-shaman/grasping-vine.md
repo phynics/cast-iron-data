@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/shaman" },
 ]
+access = [
+  { who = "ref/faith/the-green-mother", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-the-first-world"
 page = "16"

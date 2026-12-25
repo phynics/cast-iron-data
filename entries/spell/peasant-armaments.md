@@ -7,6 +7,9 @@ source_ids = ["pathfinder-68-the-shackled-hut"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "peasant_armaments", path = "json/spells7.json" },
 ]
+access = [
+  { who = "ref/faith/milani", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-68-the-shackled-hut"
 page = "69"

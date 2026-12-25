@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "unfolding_wind_strike", path = "json/feat16.json" },
 ]
+access = [
+  { who = "ref/rule/aff-monasteries", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "106"

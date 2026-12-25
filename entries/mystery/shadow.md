@@ -6,6 +6,9 @@ source_ids = ["blood-of-shadows"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shadow", path = "json/class_ability_mysteries.json" },
 ]
+access = [
+  { who = "ref/race/wayang", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-shadows"
 page = "12"

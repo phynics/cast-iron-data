@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "greathelm_of_the_mammoth_lord", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/rule/aff-beast-riders", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "133"

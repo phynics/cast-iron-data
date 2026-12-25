@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/antipaladin" },
 ]
+access = [
+  { name = "Servants of the Whispering Tyrant", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "43"

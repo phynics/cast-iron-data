@@ -7,6 +7,9 @@ source_ids = ["dwarves-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rune_of_durability", path = "json/spells8.json" },
 ]
+access = [
+  { who = "ref/race/dwarf", strength = "common" },
+]
 [[sources]]
 publication = "dwarves-of-golarion"
 page = "25"

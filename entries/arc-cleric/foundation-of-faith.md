@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/cleric" },
 ]
+access = [
+  { who = "ref/faith/abadar", strength = "common" },
+  { who = "ref/faith/torag", strength = "common" },
+]
 [[sources]]
 publication = "elemental-masters-handbook"
 page = "8"

@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "whispering_shell", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { who = "ref/rule/aff-antislavery", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "45"

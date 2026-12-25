@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "celestial_shield", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/race/aasimar", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "131"

@@ -6,6 +6,9 @@ source_ids = ["pathfinder-112-the-whisper-out-of-time"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pnakotic_record", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { who = "ref/monster/yithian", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-112-the-whisper-out-of-time"
 page = "73"

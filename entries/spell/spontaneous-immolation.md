@@ -7,6 +7,9 @@ source_ids = ["ultimate-combat", "orcs-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spontaneous_immolation", path = "json/spells9.json" },
 ]
+access = [
+  { who = "ref/race/orc", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-combat"
 page = "245"

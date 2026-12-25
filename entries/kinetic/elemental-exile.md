@@ -6,6 +6,9 @@ source_ids = ["wilderness-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "elemental_exile", path = "json/class_ability_kinetic_talents.json" },
 ]
+access = [
+  { name = "Sklar-Quah", strength = "common" },
+]
 [[sources]]
 publication = "wilderness-origins"
 page = "28"

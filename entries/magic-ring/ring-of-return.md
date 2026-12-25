@@ -7,6 +7,9 @@ source_ids = ["qadira-jewel-of-the-east"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ring_of_return", path = "json/magic_ring.json" },
 ]
+access = [
+  { name = "Hatharat", strength = "typical" },
+]
 [[sources]]
 publication = "qadira-jewel-of-the-east"
 page = "9"

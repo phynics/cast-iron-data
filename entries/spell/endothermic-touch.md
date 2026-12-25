@@ -7,6 +7,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "endothermic_touch", path = "json/spells4.json" },
 ]
+access = [
+  { who = "ref/monster/lizardfolk", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "141"

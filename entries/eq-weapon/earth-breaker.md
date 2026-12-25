@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "rise-of-the-runelords-players-guide", "curs
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "earth_breaker", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { name = "Shoanti", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "18"

@@ -11,6 +11,9 @@ relations = [
   { kind = "prerequisite", target = "ref/feat/arcane-strike", label = "or" },
   { kind = "prerequisite", target = "ref/feat/disruptive", label = "or" },
 ]
+access = [
+  { who = "ref/race/aasimar", strength = "typical" },
+]
 [[sources]]
 publication = "monster-summoners-handbook"
 page = "8"

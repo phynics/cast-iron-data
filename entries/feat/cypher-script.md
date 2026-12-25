@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "second-darkness-players-guide", "inner-sea-w
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cypher_script", path = "json/feat04.json" },
 ]
+access = [
+  { who = "ref/rule/aff-i-tradition", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "60"

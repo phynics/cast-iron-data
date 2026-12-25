@@ -7,6 +7,9 @@ source_ids = ["book-of-the-damned", "pathfinder-99-dance-of-the-damned"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "create_drug", path = "json/spells12.json" },
 ]
+access = [
+  { who = "ref/faith/mahathallah", strength = "typical" },
+]
 [[sources]]
 publication = "book-of-the-damned"
 page = "183"

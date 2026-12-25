@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "pathfinder-campaign-setting", "inner-sea-wo
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "horsechopper", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/race/goblin", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "19"

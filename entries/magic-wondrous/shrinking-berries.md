@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shrinking_berries", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { who = "ref/race/vine-leshy", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "25"

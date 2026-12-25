@@ -7,6 +7,9 @@ source_ids = ["planar-adventures", "blood-of-angels"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "archon_style", path = "json/feat01.json" },
 ]
+access = [
+  { who = "ref/race/aasimar", strength = "typical" },
+]
 [[sources]]
 publication = "planar-adventures"
 page = "25"

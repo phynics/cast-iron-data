@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fallback_strategy", path = "json/spells4.json" },
 ]
+access = [
+  { who = "ref/faith/torag", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "233"

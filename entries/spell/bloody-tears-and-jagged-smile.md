@@ -7,6 +7,9 @@ source_ids = ["pathfinder-71-rasputin-must-die"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bloody_tears_and_jagged_smile", path = "json/spells2.json" },
 ]
+access = [
+  { who = "ref/faith/szuriel", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-71-rasputin-must-die"
 page = "75"

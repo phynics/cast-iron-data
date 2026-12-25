@@ -7,6 +7,9 @@ source_ids = ["aquatic-adventures"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "steam_spell", path = "json/feat15.json" },
 ]
+access = [
+  { who = "ref/race/undine", strength = "common" },
+]
 [[sources]]
 publication = "aquatic-adventures"
 page = "59"

@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gelugon_plate", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/rule/aff-lawknights", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "97"

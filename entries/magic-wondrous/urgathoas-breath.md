@@ -6,6 +6,9 @@ source_ids = ["villain-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "urgathoas_breath", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { who = "ref/faith/urgathoa", strength = "common" },
+]
 [[sources]]
 publication = "villain-codex"
 page = "69"

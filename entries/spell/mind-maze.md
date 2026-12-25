@@ -7,6 +7,10 @@ source_ids = ["inner-sea-monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mind_maze", path = "json/spells14.json" },
 ]
+access = [
+  { who = "ref/monster/minotaur", strength = "common" },
+  { who = "ref/faith/baphomet", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-monster-codex"
 page = "41"

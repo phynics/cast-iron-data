@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "advanced-class-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "signifers_fist", path = "json/magic_weapon.json" },
 ]
+access = [
+  { who = "ref/rule/aff-lawknights", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "97"

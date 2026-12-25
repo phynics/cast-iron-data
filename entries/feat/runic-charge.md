@@ -7,6 +7,9 @@ source_ids = ["people-of-the-wastes"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "runic_charge", path = "json/feat13.json" },
 ]
+access = [
+  { name = "Wings of Alkam", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-wastes"
 page = "5"

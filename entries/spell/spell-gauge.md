@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "faiths-of-balance"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spell_gauge", path = "json/spells9.json" },
 ]
+access = [
+  { who = "ref/faith/nethys", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "242"

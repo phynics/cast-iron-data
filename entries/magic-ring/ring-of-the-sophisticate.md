@@ -7,6 +7,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ring_of_the_sophisticate", path = "json/magic_ring.json" },
 ]
+access = [
+  { who = "ref/race/half-elf", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "176"

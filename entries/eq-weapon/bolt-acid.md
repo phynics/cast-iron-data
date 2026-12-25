@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory-2", "pathfinder-15-the-armageddon-echo"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bolt_acid", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { who = "ref/race/drow", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory-2"
 page = "24"

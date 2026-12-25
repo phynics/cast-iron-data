@@ -6,6 +6,9 @@ source_ids = ["pathfinder-79-the-half-dead-city"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "kohl_of_uncanny_discernment", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { name = "Osirion", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-79-the-half-dead-city"
 page = "60"

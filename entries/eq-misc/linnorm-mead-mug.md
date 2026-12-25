@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "linnorm_mead_mug", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { name = "Ulfen", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory"
 page = "19"

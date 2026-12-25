@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/goodberry" },
 ]
+access = [
+  { who = "ref/faith/torag", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-62-curse-of-the-ladys-light"
 page = "75"

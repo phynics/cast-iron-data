@@ -7,6 +7,9 @@ source_ids = ["people-of-the-sands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wings_of_the_androsphinx", path = "json/feat17.json" },
 ]
+access = [
+  { name = "Pahmet", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-sands"
 page = "13"

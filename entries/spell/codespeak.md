@@ -7,6 +7,9 @@ source_ids = ["ultimate-intrigue", "second-darkness-players-guide", "black-marke
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "codespeak", path = "json/spells2.json" },
 ]
+access = [
+  { who = "ref/rule/aff-i-tradition", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-intrigue"
 page = "206"

@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sisterhood_style", path = "json/feat14.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scarred-ladies", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "86"

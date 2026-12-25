@@ -7,6 +7,9 @@ source_ids = ["monster-codex", "giants-revisited"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "smoking_boulder", path = "json/feat14.json" },
 ]
+access = [
+  { who = "ref/monster/giant-fire-fire-giant", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "57"

@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "inner-sea-world-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "goz_mask", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/rule/aff-storms", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "185"

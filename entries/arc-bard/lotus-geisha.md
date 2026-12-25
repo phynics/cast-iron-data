@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/bard" },
 ]
+access = [
+  { name = "Minkai", strength = "common" },
+]
 [[sources]]
 publication = "dragon-empires-primer"
 page = "22"

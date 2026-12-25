@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "paths-of-prestige"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mammoth_rider", path = "json/prestige_classes2.json" },
 ]
+access = [
+  { who = "ref/rule/aff-beast-riders", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "128"

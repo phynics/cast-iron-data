@@ -6,6 +6,9 @@ source_ids = ["giant-hunters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "giant_lair_infiltrators_kit", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { name = "Varisia", strength = "common" },
+]
 [[sources]]
 publication = "giant-hunters-handbook"
 page = "25"

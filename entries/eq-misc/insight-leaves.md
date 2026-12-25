@@ -6,6 +6,9 @@ source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "insight_leaves", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { name = "Tian Xia", strength = "common" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "25"

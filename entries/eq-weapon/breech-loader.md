@@ -6,6 +6,9 @@ source_ids = ["heroes-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "breech_loader", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { name = "Alkenstar", strength = "typical" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "18"

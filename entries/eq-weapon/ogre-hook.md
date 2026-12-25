@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "rise-of-the-runelords-players-guide", "path
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ogre_hook", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/monster/ogre", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "19"

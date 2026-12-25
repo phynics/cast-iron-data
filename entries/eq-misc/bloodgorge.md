@@ -6,6 +6,10 @@ source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bloodgorge", path = "json/equipment_misc.json" },
 ]
+access = [
+  { who = "ref/race/orc", strength = "common" },
+  { who = "ref/race/half-orc", strength = "common" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "6"

@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "horn_of_the_war_leader_half_orc", path = "json/magic_wondrous_slotless03.json" },
 ]
+access = [
+  { who = "ref/race/half-orc", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "232"

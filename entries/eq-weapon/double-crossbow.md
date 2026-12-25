@@ -6,6 +6,10 @@ source_ids = ["ranged-tactics-toolbox", "classic-monsters-revisited", "pathfinde
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "double_crossbow", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { name = "Absalom", strength = "typical" },
+  { who = "ref/faith/abadar", strength = "typical" },
+]
 [[sources]]
 publication = "ranged-tactics-toolbox"
 page = "33"

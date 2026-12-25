@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/unchained-summoner" },
 ]
+access = [
+  { who = "ref/rule/aff-lawknights", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "94"

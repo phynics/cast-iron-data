@@ -7,6 +7,9 @@ source_ids = ["inner-sea-world-guide", "pathfinder-campaign-setting"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wand_dancer", path = "json/feat17.json" },
 ]
+access = [
+  { name = "Garundi", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "289"

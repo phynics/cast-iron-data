@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "perfect_tuning_fork", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { who = "ref/faith/shelyn", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "267"

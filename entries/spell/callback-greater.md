@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/callback" },
 ]
+access = [
+  { who = "ref/faith/nethys", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "228"

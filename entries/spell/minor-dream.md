@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/dream" },
 ]
+access = [
+  { who = "ref/race/gnome", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "39"

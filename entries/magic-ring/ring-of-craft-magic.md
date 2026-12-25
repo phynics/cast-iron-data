@@ -7,6 +7,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ring_of_craft_magic", path = "json/magic_ring.json" },
 ]
+access = [
+  { who = "ref/race/gnome", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "168"

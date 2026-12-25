@@ -6,6 +6,9 @@ source_ids = ["seekers-of-secrets"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "versatile_vest", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "common" },
+]
 [[sources]]
 publication = "seekers-of-secrets"
 page = "56"

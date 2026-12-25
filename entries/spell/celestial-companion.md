@@ -7,6 +7,9 @@ source_ids = ["plane-hoppers-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "celestial_companion", path = "json/spells2.json" },
 ]
+access = [
+  { who = "ref/race/aasimar", strength = "typical" },
+]
 [[sources]]
 publication = "plane-hoppers-handbook"
 page = "12"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/bard" },
 ]
+access = [
+  { who = "ref/faith/the-lantern-king", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-the-first-world"
 page = "20"

@@ -7,6 +7,9 @@ source_ids = ["ultimate-wilderness", "blood-of-the-moon"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wolf_style", path = "json/feat17.json" },
 ]
+access = [
+  { name = "Werewolf-kin", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "121"

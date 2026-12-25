@@ -6,6 +6,9 @@ source_ids = ["book-of-the-damned", "book-of-the-damned-volume-2-lords-of-chaos"
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "amulet_of_the_abyss", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { name = "Demon cultists", strength = "common" },
+]
 [[sources]]
 publication = "book-of-the-damned"
 page = "195"

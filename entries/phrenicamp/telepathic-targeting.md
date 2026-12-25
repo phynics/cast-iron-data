@@ -6,6 +6,9 @@ source_ids = ["occult-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "telepathic_targeting", path = "json/class_ability_phrenic_amplifications.json" },
 ]
+access = [
+  { name = "Castrovel", strength = "common" },
+]
 [[sources]]
 publication = "occult-origins"
 page = "16"

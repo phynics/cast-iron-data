@@ -6,6 +6,9 @@ source_ids = ["inner-sea-temples"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dervish_sikke", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/faith/sarenrae", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-temples"
 page = "52"

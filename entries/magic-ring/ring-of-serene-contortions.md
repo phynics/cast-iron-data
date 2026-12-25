@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ring_of_serene_contortions", path = "json/magic_ring.json" },
 ]
+access = [
+  { who = "ref/faith/irori", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "259"

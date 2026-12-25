@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/summon-monster-5" },
 ]
+access = [
+  { name = "Cheliax", strength = "common" },
+  { name = "Queen's Hands", strength = "common" },
+]
 [[sources]]
 publication = "rival-guide"
 page = "59"

@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stampede_drum_kellid", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { name = "Kellid", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "234"

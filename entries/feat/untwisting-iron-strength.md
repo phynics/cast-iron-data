@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "untwisting_iron_strength", path = "json/feat17.json" },
 ]
+access = [
+  { who = "ref/rule/aff-monasteries", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "107"

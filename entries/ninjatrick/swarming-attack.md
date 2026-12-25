@@ -6,6 +6,9 @@ source_ids = ["heroes-from-the-fringe"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "swarming_attack", path = "json/class_ability_ninja_tricks.json" },
 ]
+access = [
+  { who = "ref/race/ratfolk", strength = "typical" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "30"

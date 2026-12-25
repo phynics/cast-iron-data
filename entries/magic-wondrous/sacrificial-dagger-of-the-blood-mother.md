@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sacrificial_dagger_of_the_blood_mother", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { who = "ref/faith/fandarra", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "268"

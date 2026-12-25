@@ -11,6 +11,11 @@ relations = [
   { kind = "prerequisite", target = "ref/feat/shot-on-the-run", label = "or" },
   { kind = "prerequisite", target = "ref/feat/spring-attack", label = "or" },
 ]
+access = [
+  { name = "Sleepless Agency", strength = "common" },
+  { name = "Bloody Barbers", strength = "common" },
+  { name = "Daggermark Assassins' Guild", strength = "common" },
+]
 [[sources]]
 publication = "armor-masters-handbook"
 page = "11"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/kineticist" },
 ]
+access = [
+  { name = "Sklar-Quah", strength = "common" },
+]
 [[sources]]
 publication = "wilderness-origins"
 page = "28"

@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "living_garments", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { who = "ref/race/drow", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "106"

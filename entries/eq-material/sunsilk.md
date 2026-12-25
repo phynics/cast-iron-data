@@ -6,6 +6,9 @@ source_ids = ["qadira-jewel-of-the-east"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sunsilk", path = "json/equipment_special_materials.json" },
 ]
+access = [
+  { name = "Qadira", strength = "common" },
+]
 [[sources]]
 publication = "qadira-jewel-of-the-east"
 page = "33"

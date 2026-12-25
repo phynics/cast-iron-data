@@ -7,6 +7,9 @@ source_ids = ["kobolds-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blightburn_weapon", path = "json/spells2.json" },
 ]
+access = [
+  { who = "ref/race/kobold", strength = "common" },
+]
 [[sources]]
 publication = "kobolds-of-golarion"
 page = "26"

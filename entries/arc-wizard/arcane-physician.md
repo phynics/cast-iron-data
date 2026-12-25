@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/wizard" },
 ]
+access = [
+  { who = "ref/faith/qi-zhong", strength = "common" },
+]
 [[sources]]
 publication = "healers-handbook"
 page = "6"

@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "altar_of_zon_kuthon", path = "json/magic_altar.json" },
 ]
+access = [
+  { who = "ref/faith/zon-kuthon", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "249"

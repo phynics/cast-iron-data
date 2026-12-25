@@ -6,6 +6,9 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "magnates_miter", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { name = "Kalistocrats", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "18"

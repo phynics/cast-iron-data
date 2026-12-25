@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/halfling-vengeance" },
 ]
+access = [
+  { who = "ref/faith/thamir-gixx", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-131-the-reapers-right-hand"
 page = "72"

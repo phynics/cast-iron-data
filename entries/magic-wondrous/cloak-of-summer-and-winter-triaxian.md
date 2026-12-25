@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cloak_of_summer_and_winter_triaxian", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { who = "ref/race/triaxian", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "230"

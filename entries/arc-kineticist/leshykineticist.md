@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/kineticist" },
 ]
+access = [
+  { who = "ref/race/vine-leshy", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "23"

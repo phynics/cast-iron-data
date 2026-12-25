@@ -6,6 +6,9 @@ source_ids = ["inner-sea-intrigue"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "calistrias_revenge", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { who = "ref/faith/calistria", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "51"

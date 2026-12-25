@@ -6,6 +6,9 @@ source_ids = ["arcane-anthology"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wisdom_of_jatembe_three_warriors_edition", path = "json/equipment_spellbooks.json" },
 ]
+access = [
+  { who = "ref/rule/aff-i-school", strength = "typical" },
+]
 [[sources]]
 publication = "arcane-anthology"
 page = "12"

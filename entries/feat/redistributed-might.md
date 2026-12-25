@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "redistributed_might", path = "json/feat13.json" },
 ]
+access = [
+  { who = "ref/rule/aff-swordmasters", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "26"

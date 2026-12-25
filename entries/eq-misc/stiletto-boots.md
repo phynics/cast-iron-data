@@ -6,6 +6,10 @@ source_ids = ["adventurers-armory-2"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stiletto_boots", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { name = "Cheliax", strength = "common" },
+  { name = "Taldor", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory-2"
 page = "20"

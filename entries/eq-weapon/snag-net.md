@@ -6,6 +6,9 @@ source_ids = ["ranged-tactics-toolbox", "advanced-race-guide", "ultimate-equipme
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "snag_net", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/race/strix", strength = "common" },
+]
 [[sources]]
 publication = "ranged-tactics-toolbox"
 page = "33"

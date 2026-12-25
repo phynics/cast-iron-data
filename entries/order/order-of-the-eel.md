@@ -6,6 +6,9 @@ source_ids = ["blood-of-the-sea"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "order_of_the_eel", path = "json/class_ability_orders.json" },
 ]
+access = [
+  { who = "ref/race/locathah", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-sea"
 page = "24"

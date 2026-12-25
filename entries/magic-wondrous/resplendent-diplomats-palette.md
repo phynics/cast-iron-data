@@ -6,6 +6,9 @@ source_ids = ["down-the-blighted-path"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "resplendent_diplomats_palette", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { name = "Taldor", strength = "common" },
+]
 [[sources]]
 publication = "down-the-blighted-path"
 page = "42"

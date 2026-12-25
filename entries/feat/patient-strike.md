@@ -7,6 +7,9 @@ source_ids = ["pathfinder-society-primer"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "patient_strike", path = "json/feat11.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-society-primer"
 page = "8"

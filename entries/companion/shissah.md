@@ -6,6 +6,9 @@ source_ids = ["qadira-jewel-of-the-east"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shissah", path = "json/class_ability_druid_companions.json" },
 ]
+access = [
+  { name = "Keleshite", strength = "typical" },
+]
 [[sources]]
 publication = "qadira-jewel-of-the-east"
 page = "63"

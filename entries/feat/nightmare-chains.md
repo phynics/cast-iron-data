@@ -7,6 +7,10 @@ source_ids = ["book-of-the-damned"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "nightmare_chains", path = "json/feat11.json" },
 ]
+access = [
+  { name = "Fiends", strength = "common" },
+  { name = "Fiend worshipers", strength = "common" },
+]
 [[sources]]
 publication = "book-of-the-damned"
 page = "179"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/alchemist" },
 ]
+access = [
+  { name = "Spire's Edge", strength = "common" },
+]
 [[sources]]
 publication = "distant-realms"
 page = "52"

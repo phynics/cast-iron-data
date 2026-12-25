@@ -7,6 +7,9 @@ source_ids = ["inner-sea-world-guide", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gorums_armor", path = "json/spells5.json" },
 ]
+access = [
+  { who = "ref/faith/gorum", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "294"

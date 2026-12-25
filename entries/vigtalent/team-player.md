@@ -6,6 +6,9 @@ source_ids = ["spymasters-handbook", "adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "team_player", path = "json/class_ability_vigilante_talents.json" },
 ]
+access = [
+  { who = "ref/rule/aff-antislavery", strength = "typical" },
+]
 [[sources]]
 publication = "spymasters-handbook"
 page = "27"

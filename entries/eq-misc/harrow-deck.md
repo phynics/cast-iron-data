@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "curse-of-the-crimson-throne-players-guide",
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "harrow_deck", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { name = "Varisian", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "57"

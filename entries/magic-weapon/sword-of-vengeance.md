@@ -6,6 +6,9 @@ source_ids = ["chronicle-of-the-righteous"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sword_of_vengeance", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/faith/ragathiel", strength = "common" },
+]
 [[sources]]
 publication = "chronicle-of-the-righteous"
 page = "53"

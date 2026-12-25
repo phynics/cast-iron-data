@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory-2"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "chain_hammer", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/race/dwarf", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory-2"
 page = "8"

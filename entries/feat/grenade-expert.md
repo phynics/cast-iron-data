@@ -7,6 +7,10 @@ source_ids = ["pathfinder-115-trail-of-the-hunted"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "grenade_expert", path = "json/feat08.json" },
 ]
+access = [
+  { who = "ref/race/hobgoblin", strength = "common" },
+  { name = "Ironfang Legion", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-115-trail-of-the-hunted"
 page = "74"

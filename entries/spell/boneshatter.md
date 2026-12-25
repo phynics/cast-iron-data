@@ -7,6 +7,9 @@ source_ids = ["pathfinder-84-pyramid-of-the-sky-pharaoh", "osirion-land-of-the-p
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "boneshatter", path = "json/spells2.json" },
 ]
+access = [
+  { name = "Osirion", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-84-pyramid-of-the-sky-pharaoh"
 page = "15"

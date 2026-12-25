@@ -6,6 +6,9 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spectacles_of_comprehension", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { name = "Kalistocrats", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "30"

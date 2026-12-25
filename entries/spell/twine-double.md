@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/simulacrum" },
 ]
+access = [
+  { name = "Cheliax", strength = "common" },
+]
 [[sources]]
 publication = "cheliax-empire-of-devils"
 page = "23"

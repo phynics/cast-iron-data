@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/cavalier" },
 ]
+access = [
+  { name = "Order of the Pike", strength = "common" },
+]
 [[sources]]
 publication = "monster-hunters-handbook"
 page = "13"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/shield-of-the-dawnflower" },
 ]
+access = [
+  { who = "ref/faith/sarenrae", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "240"

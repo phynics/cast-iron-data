@@ -6,6 +6,9 @@ source_ids = ["varisia-birthplace-of-legends", "curse-of-the-crimson-throne-play
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "barbarian_chew", path = "json/equipment_misc.json" },
 ]
+access = [
+  { name = "Shoanti", strength = "common" },
+]
 [[sources]]
 publication = "varisia-birthplace-of-legends"
 page = "15"

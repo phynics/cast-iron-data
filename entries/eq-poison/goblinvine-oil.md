@@ -6,6 +6,9 @@ source_ids = ["heroes-of-the-wild"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "goblinvine_oil", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { who = "ref/race/goblin", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-wild"
 page = "20"

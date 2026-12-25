@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/summoner" },
 ]
+access = [
+  { name = "Sarkorians", strength = "common" },
+]
 [[sources]]
 publication = "champions-of-corruption"
 page = "24"

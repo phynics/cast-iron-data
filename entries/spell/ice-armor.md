@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "pathfinder-38-racing-to-ruin"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ice_armor", path = "json/spells5.json" },
 ]
+access = [
+  { who = "ref/faith/gozreh", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "236"

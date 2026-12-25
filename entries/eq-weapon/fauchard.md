@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory-2", "classic-horrors-revisited"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fauchard", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/monster/derro", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory-2"
 page = "8"

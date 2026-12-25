@@ -6,6 +6,9 @@ source_ids = ["monster-codex", "classic-monsters-revisited"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "flindbar", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/monster/gnoll", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "93"

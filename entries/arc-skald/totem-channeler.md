@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/skald" },
 ]
+access = [
+  { name = "Shoanti", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "24"

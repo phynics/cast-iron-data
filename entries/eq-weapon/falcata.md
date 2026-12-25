@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "pathfinder-campaign-setting", "adventurers-
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "falcata", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { name = "Taldor", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "20"

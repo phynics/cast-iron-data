@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rose_knights_blade", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scarred-ladies", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "87"

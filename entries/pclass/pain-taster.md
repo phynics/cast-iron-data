@@ -7,6 +7,9 @@ source_ids = ["occult-mysteries", "pathfinder-15-the-armageddon-echo"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pain_taster", path = "json/prestige_classes4.json" },
 ]
+access = [
+  { who = "ref/faith/zon-kuthon", strength = "common" },
+]
 [[sources]]
 publication = "occult-mysteries"
 page = "46"

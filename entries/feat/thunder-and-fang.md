@@ -7,6 +7,9 @@ source_ids = ["varisia-birthplace-of-legends", "pathfinder-10-a-history-of-ashes
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "thunder_and_fang", path = "json/feat16.json" },
 ]
+access = [
+  { name = "Shoanti", strength = "common" },
+]
 [[sources]]
 publication = "varisia-birthplace-of-legends"
 page = "10"

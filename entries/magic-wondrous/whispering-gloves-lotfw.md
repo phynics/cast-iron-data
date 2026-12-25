@@ -6,6 +6,9 @@ source_ids = ["legacy-of-the-first-world"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "whispering_gloves_lotfw", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/faith/ng", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-the-first-world"
 page = "27"

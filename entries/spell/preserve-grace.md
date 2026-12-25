@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "preserve_grace", path = "json/spells14.json" },
 ]
+access = [
+  { who = "ref/rule/aff-lights", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "115"

@@ -6,6 +6,9 @@ source_ids = ["classic-horrors-revisited"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "crystal_chakram", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/monster/derro", strength = "common" },
+]
 [[sources]]
 publication = "classic-horrors-revisited"
 page = "8"

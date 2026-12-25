@@ -7,6 +7,9 @@ source_ids = ["dirty-tactics-toolbox"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "treacherous_toxin", path = "json/feat16.json" },
 ]
+access = [
+  { who = "ref/faith/norgorber", strength = "common" },
+]
 [[sources]]
 publication = "dirty-tactics-toolbox"
 page = "6"

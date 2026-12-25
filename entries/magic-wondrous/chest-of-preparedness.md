@@ -6,6 +6,9 @@ source_ids = ["faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "chest_of_preparedness", path = "json/magic_wondrous_slotless02.json" },
 ]
+access = [
+  { who = "ref/rule/f-profits", strength = "common" },
+]
 [[sources]]
 publication = "faction-guide"
 page = "58"

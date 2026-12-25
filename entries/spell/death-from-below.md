@@ -7,6 +7,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "death_from_below", path = "json/spells3.json" },
 ]
+access = [
+  { who = "ref/race/gnome", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "39"

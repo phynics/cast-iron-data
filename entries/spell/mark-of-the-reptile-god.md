@@ -7,6 +7,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mark_of_the_reptile_god", path = "json/spells6.json" },
 ]
+access = [
+  { who = "ref/monster/troglodyte", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "213"

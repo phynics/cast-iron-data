@@ -7,6 +7,10 @@ source_ids = ["occult-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dream_shield", path = "json/spells13.json" },
 ]
+access = [
+  { name = "Northern Garund", strength = "common" },
+  { name = "Absalom", strength = "common" },
+]
 [[sources]]
 publication = "occult-origins"
 page = "28"

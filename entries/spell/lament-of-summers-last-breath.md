@@ -7,6 +7,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lament_of_summers_last_breath", path = "json/spells6.json" },
 ]
+access = [
+  { name = "Ulfen", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "220"

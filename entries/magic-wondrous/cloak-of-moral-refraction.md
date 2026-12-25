@@ -6,6 +6,9 @@ source_ids = ["champions-of-balance"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cloak_of_moral_refraction", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { name = "Riftwardens", strength = "common" },
+]
 [[sources]]
 publication = "champions-of-balance"
 page = "28"

@@ -7,6 +7,9 @@ source_ids = ["cheliax-empire-of-devils"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hamatula_strike", path = "json/feat08.json" },
 ]
+access = [
+  { name = "Cheliax", strength = "common" },
+]
 [[sources]]
 publication = "cheliax-empire-of-devils"
 page = "27"

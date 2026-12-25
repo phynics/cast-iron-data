@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "pathfinder-34-blood-for-blood"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "figurine_of_wondrous_power_emerald_frog", path = "json/magic_wondrous_slotless03.json" },
 ]
+access = [
+  { who = "ref/monster/boggard", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "297-298"

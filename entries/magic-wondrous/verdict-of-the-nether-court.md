@@ -6,6 +6,9 @@ source_ids = ["cheliax-empire-of-devils"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "verdict_of_the_nether_court", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { name = "Cheliax", strength = "common" },
+]
 [[sources]]
 publication = "cheliax-empire-of-devils"
 page = "21"

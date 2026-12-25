@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "whipwood", path = "json/equipment_special_materials.json" },
 ]
+access = [
+  { who = "ref/race/vanara", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "52"

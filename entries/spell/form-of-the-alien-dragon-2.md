@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/form-of-the-alien-dragon-1" },
 ]
+access = [
+  { name = "Dragons", strength = "common" },
+  { name = "Dragon worshipers", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-dragons"
 page = "30"

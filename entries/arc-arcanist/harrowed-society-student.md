@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/arcanist" },
 ]
+access = [
+  { name = "Harrowed Society", strength = "typical" },
+]
 [[sources]]
 publication = "occult-origins"
 page = "22"

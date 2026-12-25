@@ -7,6 +7,9 @@ source_ids = ["inner-sea-world-guide", "pathfinder-campaign-setting"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "taldan_duelist", path = "json/feat15.json" },
 ]
+access = [
+  { name = "Taldor", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "289"

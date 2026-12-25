@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/shield-other" },
 ]
+access = [
+  { who = "ref/faith/zon-kuthon", strength = "common" },
+]
 [[sources]]
 publication = "gods-and-magic"
 page = "43"

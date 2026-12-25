@@ -6,6 +6,9 @@ source_ids = ["arcane-anthology"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tome_of_stone_wards", path = "json/equipment_spellbooks.json" },
 ]
+access = [
+  { who = "ref/race/dwarf", strength = "common" },
+]
 [[sources]]
 publication = "arcane-anthology"
 page = "28"

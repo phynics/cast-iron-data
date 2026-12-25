@@ -6,6 +6,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "imperial_army_greathelm", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { name = "Molthune", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "60"

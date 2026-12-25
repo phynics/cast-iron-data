@@ -7,6 +7,9 @@ source_ids = ["book-of-the-damned", "pathfinder-5-sins-of-the-saviors", "gods-an
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "waters_of_lamashtu", path = "json/spells11.json" },
 ]
+access = [
+  { who = "ref/faith/lamashtu", strength = "common" },
+]
 [[sources]]
 publication = "book-of-the-damned"
 page = "186"

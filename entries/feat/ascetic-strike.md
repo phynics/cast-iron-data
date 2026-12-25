@@ -7,6 +7,9 @@ source_ids = ["weapon-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ascetic_strike", path = "json/feat01.json" },
 ]
+access = [
+  { who = "ref/faith/irori", strength = "common" },
+]
 [[sources]]
 publication = "weapon-masters-handbook"
 page = "16"

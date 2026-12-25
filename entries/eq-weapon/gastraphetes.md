@@ -6,6 +6,9 @@ source_ids = ["distant-shores"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gastraphetes", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { name = "Iblydos", strength = "common" },
+]
 [[sources]]
 publication = "distant-shores"
 page = "12"

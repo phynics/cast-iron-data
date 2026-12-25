@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "agents-of-evil"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mantis_embrace", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/rule/aff-assassins", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "159"

@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "pathfinder-society-field-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "circlet_of_mindsight", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "240"

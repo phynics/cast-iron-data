@@ -7,6 +7,9 @@ source_ids = ["advanced-players-guide", "dark-markets-a-guide-to-katapesh"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lucky_halfling", path = "json/feat10.json" },
 ]
+access = [
+  { name = "Katapesh", strength = "common" },
+]
 [[sources]]
 publication = "advanced-players-guide"
 page = "165"

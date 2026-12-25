@@ -6,6 +6,9 @@ source_ids = ["pathfinder-124-city-in-the-deep"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hollow_mask", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { name = "Mordant Spire elves", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-124-city-in-the-deep"
 page = "81"

@@ -7,6 +7,9 @@ source_ids = ["second-darkness-players-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "impede_speech", path = "json/spells14.json" },
 ]
+access = [
+  { who = "ref/rule/aff-i-tradition", strength = "common" },
+]
 [[sources]]
 publication = "second-darkness-players-guide"
 page = "27"

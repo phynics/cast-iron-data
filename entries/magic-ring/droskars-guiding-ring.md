@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "droskars_guiding_ring", path = "json/magic_ring.json" },
 ]
+access = [
+  { who = "ref/faith/droskar", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "258"

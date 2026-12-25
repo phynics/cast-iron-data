@@ -6,6 +6,9 @@ source_ids = ["taldor-echoes-of-glory"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pitfall", path = "json/magic_enhancements2.json" },
 ]
+access = [
+  { name = "Taldor", strength = "common" },
+]
 [[sources]]
 publication = "taldor-echoes-of-glory"
 page = "27"

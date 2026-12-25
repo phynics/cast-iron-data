@@ -6,6 +6,9 @@ source_ids = ["pathfinder-91-battle-of-bloodmarch-hills"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "magic_beans", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { name = "Giants", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-91-battle-of-bloodmarch-hills"
 page = "73"

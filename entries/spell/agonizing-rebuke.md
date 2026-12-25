@@ -7,6 +7,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "agonizing_rebuke", path = "json/spells.json" },
 ]
+access = [
+  { who = "ref/race/hobgoblin", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "125"

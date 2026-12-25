@@ -7,6 +7,9 @@ source_ids = ["blood-of-the-ancients"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ashen_path", path = "json/spells.json" },
 ]
+access = [
+  { who = "ref/race/elf", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-ancients"
 page = "15"

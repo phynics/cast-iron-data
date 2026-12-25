@@ -6,6 +6,9 @@ source_ids = ["occult-realms"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "trial_of_the_sixteenth_step", path = "json/occult_rituals.json" },
 ]
+access = [
+  { name = "Worshipers of Razmir", strength = "typical" },
+]
 [[sources]]
 publication = "occult-realms"
 page = "58"

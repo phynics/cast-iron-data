@@ -6,6 +6,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "okeno_madu", path = "json/magic_armor.json" },
 ]
+access = [
+  { name = "Katapesh", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "52"

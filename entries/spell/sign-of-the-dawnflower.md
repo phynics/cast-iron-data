@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/message" },
 ]
+access = [
+  { who = "ref/faith/sarenrae", strength = "common" },
+  { name = "Taldor", strength = "common" },
+]
 [[sources]]
 publication = "taldor-echoes-of-glory"
 page = "25"

@@ -6,6 +6,9 @@ source_ids = ["giant-hunters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "grasping_bolas", path = "json/magic_weapon.json" },
 ]
+access = [
+  { name = "Mwangi Expanse", strength = "common" },
+]
 [[sources]]
 publication = "giant-hunters-handbook"
 page = "28"

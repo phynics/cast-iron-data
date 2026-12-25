@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/inquisitor" },
 ]
+access = [
+  { who = "ref/faith/pharasma", strength = "common" },
+]
 [[sources]]
 publication = "haunted-heroes-handbook"
 page = "14"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/infernal-healing" },
 ]
+access = [
+  { who = "ref/faith/asmodeus", strength = "common" },
+]
 [[sources]]
 publication = "hells-vengeance-players-guide"
 page = "11"

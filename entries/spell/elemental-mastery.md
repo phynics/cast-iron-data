@@ -7,6 +7,13 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "elemental_mastery", path = "json/spells4.json" },
 ]
+access = [
+  { who = "ref/race/ifrit", strength = "typical" },
+  { who = "ref/race/oread", strength = "typical" },
+  { who = "ref/race/suli", strength = "typical" },
+  { who = "ref/race/sylph", strength = "typical" },
+  { who = "ref/race/undine", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "219"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/stinking-cloud" },
 ]
+access = [
+  { who = "ref/faith/cayden-cailean", strength = "required" },
+]
 [[sources]]
 publication = "pathfinder-14-children-of-the-void"
 page = "61"

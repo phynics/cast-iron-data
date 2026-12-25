@@ -6,6 +6,9 @@ source_ids = ["inner-sea-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spellscar", path = "json/class_ability_mysteries.json" },
 ]
+access = [
+  { name = "Mana Wastes", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-magic"
 page = "30"

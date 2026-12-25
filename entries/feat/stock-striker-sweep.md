@@ -7,6 +7,9 @@ source_ids = ["people-of-the-wastes"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stock_striker_sweep", path = "json/feat15.json" },
 ]
+access = [
+  { name = "Alkenstar", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-wastes"
 page = "11"

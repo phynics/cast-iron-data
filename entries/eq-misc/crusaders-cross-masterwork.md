@@ -6,6 +6,9 @@ source_ids = ["demon-hunters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "crusaders_cross_masterwork", path = "json/equipment_misc.json" },
 ]
+access = [
+  { name = "Mendevian crusaders", strength = "common" },
+]
 [[sources]]
 publication = "demon-hunters-handbook"
 page = "18"

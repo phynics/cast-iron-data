@@ -7,6 +7,9 @@ source_ids = ["druma-profit-and-prophecy"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "unspoken_bond", path = "json/feat16.json" },
 ]
+access = [
+  { name = "Mercenary League", strength = "common" },
+]
 [[sources]]
 publication = "druma-profit-and-prophecy"
 page = "19"

@@ -6,6 +6,9 @@ source_ids = ["blood-of-shadows"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "reflexive_shadow_shield", path = "json/class_ability_rogue_talents.json" },
 ]
+access = [
+  { who = "ref/race/fetchling", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-shadows"
 page = "9"

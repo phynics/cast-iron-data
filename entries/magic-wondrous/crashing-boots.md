@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "crashing_boots", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/race/orc", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "165"

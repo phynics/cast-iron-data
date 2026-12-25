@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/druid" },
 ]
+access = [
+  { who = "ref/faith/green-faith", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "141"

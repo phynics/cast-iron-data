@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "belt_of_impossible_action_vudrani", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { name = "Vudrani", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "229"

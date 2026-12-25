@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "apocalypse", path = "json/class_ability_mysteries.json" },
 ]
+access = [
+  { who = "ref/monster/giant-fire-fire-giant", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "56"

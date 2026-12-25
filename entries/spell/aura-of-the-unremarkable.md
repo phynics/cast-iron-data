@@ -7,6 +7,9 @@ source_ids = ["ultimate-intrigue", "cheliax-empire-of-devils"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aura_of_the_unremarkable", path = "json/spells.json" },
 ]
+access = [
+  { name = "Cheliax", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-intrigue"
 page = "204"

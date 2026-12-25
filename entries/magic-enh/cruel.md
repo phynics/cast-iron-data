@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cruel", path = "json/magic_enhancements.json" },
 ]
+access = [
+  { who = "ref/race/hobgoblin", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "138"

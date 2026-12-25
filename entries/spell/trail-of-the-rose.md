@@ -7,6 +7,9 @@ source_ids = ["faiths-of-purity"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "trail_of_the_rose", path = "json/spells10.json" },
 ]
+access = [
+  { who = "ref/faith/shelyn", strength = "common" },
+]
 [[sources]]
 publication = "faiths-of-purity"
 page = "29"

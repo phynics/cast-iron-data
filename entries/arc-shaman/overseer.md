@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/shaman" },
 ]
+access = [
+  { name = "Linnorm Kingdoms", strength = "common" },
+]
 [[sources]]
 publication = "magic-tactics-toolbox"
 page = "23"

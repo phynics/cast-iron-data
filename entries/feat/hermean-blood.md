@@ -7,6 +7,9 @@ source_ids = ["inner-sea-world-guide", "pathfinder-campaign-setting"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hermean_blood", path = "json/feat08.json" },
 ]
+access = [
+  { name = "Hermea", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "287"

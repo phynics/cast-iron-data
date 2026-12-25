@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "prerequisite", target = "ref/feat/amateur-gunslinger", label = "or" },
 ]
+access = [
+  { name = "Cindersnort tribe", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-wastes"
 page = "4"

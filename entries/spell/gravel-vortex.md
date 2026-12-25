@@ -7,6 +7,9 @@ source_ids = ["pathfinder-93-forge-of-the-giant-god"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gravel_vortex", path = "json/spells5.json" },
 ]
+access = [
+  { who = "ref/faith/minderhal", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-93-forge-of-the-giant-god"
 page = "74"

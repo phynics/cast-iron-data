@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/bard" },
 ]
+access = [
+  { who = "ref/race/half-orc", strength = "common" },
+]
 [[sources]]
 publication = "bastards-of-golarion"
 page = "15"

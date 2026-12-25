@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/inquisitor" },
 ]
+access = [
+  { name = "Ustalav", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "45"

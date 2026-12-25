@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gentlemans_foil_taldan", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { name = "Taldan", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "226"

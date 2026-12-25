@@ -7,6 +7,9 @@ source_ids = ["legacy-of-the-first-world"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "temporal_divergence", path = "json/spells10.json" },
 ]
+access = [
+  { who = "ref/faith/shyka", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-the-first-world"
 page = "31"

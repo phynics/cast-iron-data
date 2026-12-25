@@ -6,6 +6,9 @@ source_ids = ["inner-sea-temples"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "meltdown_safe", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { who = "ref/faith/abadar", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-temples"
 page = "32"

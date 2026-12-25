@@ -6,6 +6,9 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "kaminari_drums", path = "json/class_ability_bardic_masterpieces.json" },
 ]
+access = [
+  { name = "Adherents of Tamashigo", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/bloodrager" },
 ]
+access = [
+  { name = "Dongun Hold", strength = "common" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "7"

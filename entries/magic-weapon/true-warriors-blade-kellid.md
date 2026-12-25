@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "true_warriors_blade_kellid", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { name = "Kellid", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "227"

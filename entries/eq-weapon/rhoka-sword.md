@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "into-the-darklands", "adventurers-armory"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rhoka_sword", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/monster/urdefhan", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "20"

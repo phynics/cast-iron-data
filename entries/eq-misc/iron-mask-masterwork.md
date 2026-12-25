@@ -6,6 +6,9 @@ source_ids = ["path-of-the-hellknight"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "iron_mask_masterwork", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { name = "Order of the Chain", strength = "common" },
+]
 [[sources]]
 publication = "path-of-the-hellknight"
 page = "15"

@@ -6,6 +6,9 @@ source_ids = ["pathfinder-34-blood-for-blood"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blackwick_cauldron", path = "json/magic_wondrous_slotless01.json" },
 ]
+access = [
+  { who = "ref/faith/gyronna", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-34-blood-for-blood"
 page = "65"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/telekinesis" },
 ]
+access = [
+  { name = "Vudrani", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "221"

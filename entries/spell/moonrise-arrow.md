@@ -7,6 +7,9 @@ source_ids = ["pathfinder-134-it-came-from-hollow-mountain"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "moonrise_arrow", path = "json/spells7.json" },
 ]
+access = [
+  { who = "ref/faith/ashava", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-134-it-came-from-hollow-mountain"
 page = "72"

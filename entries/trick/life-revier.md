@@ -6,6 +6,9 @@ source_ids = ["blood-of-the-beast"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "life_revier", path = "json/class_ability_tricks.json" },
 ]
+access = [
+  { name = "Nagajor", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-beast"
 page = "19"

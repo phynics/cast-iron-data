@@ -6,6 +6,9 @@ source_ids = ["heroes-of-the-darklands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mu_spore_secretions", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { name = "Orv", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-darklands"
 page = "19"

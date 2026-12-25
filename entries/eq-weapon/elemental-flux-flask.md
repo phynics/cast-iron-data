@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "elemental_flux_flask", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { who = "ref/race/suli", strength = "common" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "203"

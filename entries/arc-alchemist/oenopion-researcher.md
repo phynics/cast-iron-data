@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/alchemist" },
 ]
+access = [
+  { name = "Nex", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-magic"
 page = "37"

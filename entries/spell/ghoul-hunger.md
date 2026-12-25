@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ghoul_hunger", path = "json/spells13.json" },
 ]
+access = [
+  { who = "ref/faith/urgathoa", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "234"

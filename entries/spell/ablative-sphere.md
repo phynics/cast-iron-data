@@ -6,6 +6,9 @@ source_ids = ["humans-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ablative_sphere", path = "json/spells.json" },
 ]
+access = [
+  { name = "Garundi", strength = "common" },
+]
 [[sources]]
 publication = "humans-of-golarion"
 page = "28"

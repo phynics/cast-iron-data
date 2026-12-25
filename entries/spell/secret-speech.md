@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "pathfinder-17-a-memory-of-darkness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "secret_speech", path = "json/spells15.json" },
 ]
+access = [
+  { who = "ref/faith/calistria", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "240"

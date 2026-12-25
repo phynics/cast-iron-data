@@ -7,6 +7,9 @@ source_ids = ["pathfinder-71-rasputin-must-die"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "black_sword_of_war", path = "json/spells12.json" },
 ]
+access = [
+  { who = "ref/faith/szuriel", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-71-rasputin-must-die"
 page = "75"

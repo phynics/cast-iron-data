@@ -6,6 +6,9 @@ source_ids = ["monster-codex", "pathfinder-48-shadows-of-gallowspire"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bloodfeast_shield", path = "json/magic_armor.json" },
 ]
+access = [
+  { name = "Vampires", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "237"

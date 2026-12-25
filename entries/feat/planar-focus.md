@@ -7,6 +7,11 @@ source_ids = ["monster-summoners-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "planar_focus", path = "json/feat12.json" },
 ]
+access = [
+  { name = "Acadamae", strength = "common" },
+  { name = "Cheliax", strength = "common" },
+  { name = "Nidal", strength = "common" },
+]
 [[sources]]
 publication = "monster-summoners-handbook"
 page = "14"

@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "faiths-of-purity"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "enhance_water", path = "json/spells4.json" },
 ]
+access = [
+  { who = "ref/faith/cayden-cailean", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "233"

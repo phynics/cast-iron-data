@@ -6,6 +6,9 @@ source_ids = ["agents-of-evil"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "life_reading_eyes", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { name = "Nidal", strength = "common" },
+]
 [[sources]]
 publication = "agents-of-evil"
 page = "29"

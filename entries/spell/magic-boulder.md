@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/magic-stone" },
 ]
+access = [
+  { who = "ref/monster/giant-frost-frost-giant", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "69"

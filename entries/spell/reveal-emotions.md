@@ -7,6 +7,9 @@ source_ids = ["heroes-of-the-high-court"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "reveal_emotions", path = "json/spells8.json" },
 ]
+access = [
+  { name = "Taldor", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-high-court"
 page = "10"

@@ -6,6 +6,9 @@ source_ids = ["blood-of-the-elements"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stagnant_fog_sack", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { name = "Plane of Air", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-elements"
 page = "19"

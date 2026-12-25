@@ -7,6 +7,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "suppressing_stone", path = "json/spells10.json" },
 ]
+access = [
+  { name = "Azlanti", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "223"

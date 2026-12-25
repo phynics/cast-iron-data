@@ -6,6 +6,9 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wine_of_concordance", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { name = "Ustalav", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "8"

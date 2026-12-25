@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spell_winder_nagaji_2nd_level", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { who = "ref/race/nagaji", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "234"

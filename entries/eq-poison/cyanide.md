@@ -6,6 +6,9 @@ source_ids = ["heroes-of-the-darklands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cyanide", path = "json/equipment_poisons.json" },
 ]
+access = [
+  { name = "Darklands", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-darklands"
 page = "29"

@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "horseshoes_of_desert_fury_keleshite", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { name = "Keleshite", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "232"

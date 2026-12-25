@@ -7,6 +7,9 @@ source_ids = ["blood-of-the-beast"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sensory_control", path = "json/feat13.json" },
 ]
+access = [
+  { who = "ref/race/vanara", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-beast"
 page = "29"

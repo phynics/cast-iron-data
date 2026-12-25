@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/ninja" },
 ]
+access = [
+  { name = "Fang Monastery", strength = "common" },
+]
 [[sources]]
 publication = "villain-codex"
 page = "104"

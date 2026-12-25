@@ -6,6 +6,10 @@ source_ids = ["martial-arts-handbook", "weapon-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "weapon_trick_weapon_and_shield", path = "json/feat17.json" },
 ]
+access = [
+  { name = "Taldor", strength = "common" },
+  { name = "Lastwall", strength = "common" },
+]
 [[sources]]
 publication = "martial-arts-handbook"
 page = "12"

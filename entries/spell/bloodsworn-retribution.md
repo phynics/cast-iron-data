@@ -7,6 +7,9 @@ source_ids = ["dwarves-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bloodsworn_retribution", path = "json/spells2.json" },
 ]
+access = [
+  { who = "ref/faith/dranngvit", strength = "typical" },
+]
 [[sources]]
 publication = "dwarves-of-golarion"
 page = "22"

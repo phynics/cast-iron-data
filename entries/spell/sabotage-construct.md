@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/confusion" },
 ]
+access = [
+  { name = "River Kingdoms", strength = "typical" },
+  { name = "Numeria", strength = "typical" },
+]
 [[sources]]
 publication = "people-of-the-river"
 page = "27"

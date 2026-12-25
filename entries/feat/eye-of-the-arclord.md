@@ -7,6 +7,9 @@ source_ids = ["inner-sea-world-guide", "pathfinder-campaign-setting"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "eye_of_the_arclord", path = "json/feat06.json" },
 ]
+access = [
+  { name = "Arclords of Nex", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "286"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/scrying" },
 ]
+access = [
+  { name = "Irrisen", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-67-the-snows-of-summer"
 page = "73"

@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "andoran-spirit-of-liberty"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "figurine_of_wondrous_power_serpentine_eagle", path = "json/magic_wondrous_slotless03.json" },
 ]
+access = [
+  { who = "ref/rule/aff-vangard", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "297-298"

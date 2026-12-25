@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "riding_rat_common", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { who = "ref/race/ratfolk", strength = "typical" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "177"

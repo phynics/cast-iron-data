@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "altar_of_sarenrae", path = "json/magic_altar.json" },
 ]
+access = [
+  { who = "ref/faith/sarenrae", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "249"

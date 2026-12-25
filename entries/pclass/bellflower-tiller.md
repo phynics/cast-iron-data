@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "paths-of-prestige"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bellflower_tiller", path = "json/prestige_classes.json" },
 ]
+access = [
+  { who = "ref/rule/aff-antislavery", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "40"

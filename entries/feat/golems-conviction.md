@@ -7,6 +7,9 @@ source_ids = ["druma-profit-and-prophecy"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "golems_conviction", path = "json/feat07.json" },
 ]
+access = [
+  { name = "Mercenary League", strength = "common" },
+]
 [[sources]]
 publication = "druma-profit-and-prophecy"
 page = "19"

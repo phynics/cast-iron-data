@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/alchemist" },
 ]
+access = [
+  { name = "Kaer Maga", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-dragons"
 page = "12"

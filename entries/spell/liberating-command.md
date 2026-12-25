@@ -7,6 +7,9 @@ source_ids = ["ultimate-combat", "andoran-spirit-of-liberty"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "liberating_command", path = "json/spells6.json" },
 ]
+access = [
+  { name = "Andoran", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-combat"
 page = "233"

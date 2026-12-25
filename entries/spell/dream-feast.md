@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "pathfinder-2-the-skinsaw-murders"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dream_feast", path = "json/spells13.json" },
 ]
+access = [
+  { who = "ref/faith/desna", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "232"

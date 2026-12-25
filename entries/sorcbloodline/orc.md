@@ -6,6 +6,10 @@ source_ids = ["orcs-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "orc", path = "json/class_ability_sorcerer_bloodlines.json" },
 ]
+access = [
+  { who = "ref/race/orc", strength = "common" },
+  { who = "ref/race/half-orc", strength = "common" },
+]
 [[sources]]
 publication = "orcs-of-golarion"
 page = "14"

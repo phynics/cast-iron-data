@@ -6,6 +6,9 @@ source_ids = ["advanced-class-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "crusading", path = "json/magic_enhancements.json" },
 ]
+access = [
+  { who = "ref/faith/iomedae", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-class-origins"
 page = "28"

@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory-2"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "liquid_breeze", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { name = "Keleshite", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory-2"
 page = "29"

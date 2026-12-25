@@ -7,6 +7,9 @@ source_ids = ["pathfinder-society-field-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stalwart_resolve", path = "json/spells9.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-society-field-guide"
 page = "58"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/barbarian" },
 ]
+access = [
+  { name = "Varisia", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "44"

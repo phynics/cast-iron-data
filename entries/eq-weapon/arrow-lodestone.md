@@ -6,6 +6,10 @@ source_ids = ["alchemy-manual", "elves-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "arrow_lodestone", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { who = "ref/race/elf", strength = "common" },
+  { name = "Kyonin", strength = "common" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "21"

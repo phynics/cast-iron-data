@@ -6,6 +6,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wendifisa_spear", path = "json/magic_weapon.json" },
 ]
+access = [
+  { name = "Mwangi", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "57"

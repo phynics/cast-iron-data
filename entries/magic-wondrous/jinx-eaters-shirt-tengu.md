@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "jinx_eaters_shirt_tengu", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { who = "ref/race/tengu", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "232"

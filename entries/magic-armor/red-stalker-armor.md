@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "red_stalker_armor", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/rule/aff-assassins", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "159"

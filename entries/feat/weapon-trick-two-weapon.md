@@ -6,6 +6,12 @@ source_ids = ["martial-arts-handbook", "weapon-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "weapon_trick_two_weapon", path = "json/feat17.json" },
 ]
+access = [
+  { name = "Shackles", strength = "common" },
+  { name = "Shoanti", strength = "common" },
+  { name = "Northern Casmaron", strength = "common" },
+  { name = "Garund", strength = "common" },
+]
 [[sources]]
 publication = "martial-arts-handbook"
 page = "12"

@@ -7,6 +7,9 @@ source_ids = ["monster-summoners-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "final_sacrifice", path = "json/spells4.json" },
 ]
+access = [
+  { name = "Blackfire Adepts", strength = "common" },
+]
 [[sources]]
 publication = "monster-summoners-handbook"
 page = "22"

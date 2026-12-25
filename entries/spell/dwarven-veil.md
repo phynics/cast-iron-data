@@ -7,6 +7,9 @@ source_ids = ["dwarves-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dwarven_veil", path = "json/spells13.json" },
 ]
+access = [
+  { who = "ref/faith/bolka", strength = "typical" },
+]
 [[sources]]
 publication = "dwarves-of-golarion"
 page = "22"

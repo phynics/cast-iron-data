@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/oracle" },
 ]
+access = [
+  { who = "ref/faith/the-lost-prince", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-the-first-world"
 page = "22"

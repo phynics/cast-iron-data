@@ -7,6 +7,9 @@ source_ids = ["pathfinder-78-city-of-locusts"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "abyssal_vermin", path = "json/spells.json" },
 ]
+access = [
+  { who = "ref/faith/deskari", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-78-city-of-locusts"
 page = "75"

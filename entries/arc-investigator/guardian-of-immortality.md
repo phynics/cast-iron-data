@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/investigator" },
 ]
+access = [
+  { name = "Thuvia", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "41"

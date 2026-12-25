@@ -6,6 +6,9 @@ source_ids = ["pathfinder-61-shards-of-sin", "classic-horrors-revisited"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "injection_spear", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/monster/derro", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-61-shards-of-sin"
 page = "64"

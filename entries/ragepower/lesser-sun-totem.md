@@ -6,6 +6,10 @@ source_ids = ["qadira-jewel-of-the-east"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lesser_sun_totem", path = "json/class_ability_rage_powers.json" },
 ]
+access = [
+  { who = "ref/race/orc", strength = "common" },
+  { who = "ref/race/half-orc", strength = "common" },
+]
 [[sources]]
 publication = "qadira-jewel-of-the-east"
 page = "29"

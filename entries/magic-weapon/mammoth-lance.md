@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "people-of-the-north"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mammoth_lance", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/rule/aff-beast-riders", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "134"

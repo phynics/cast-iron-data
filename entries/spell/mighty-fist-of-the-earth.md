@@ -7,6 +7,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mighty_fist_of_the_earth", path = "json/spells14.json" },
 ]
+access = [
+  { who = "ref/race/oread", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "149"

@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory", "pathfinder-campaign-setting"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dwarven_maulaxe", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/race/dwarf", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory"
 page = "3"

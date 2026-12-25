@@ -6,6 +6,9 @@ source_ids = ["blood-of-angels"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wolfscarred_face", path = "json/class_ability_curses.json" },
 ]
+access = [
+  { who = "ref/race/aasimar", strength = "typical" },
+]
 [[sources]]
 publication = "blood-of-angels"
 page = "26"

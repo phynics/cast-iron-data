@@ -7,6 +7,9 @@ source_ids = ["pathfinder-119-prisoners-of-the-blight"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sebaceous_twin", path = "json/spells15.json" },
 ]
+access = [
+  { who = "ref/faith/cyth-vsug", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-119-prisoners-of-the-blight"
 page = "70"

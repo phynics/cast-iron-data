@@ -7,6 +7,9 @@ source_ids = ["ultimate-wilderness", "people-of-the-north"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "winter_grasp", path = "json/spells16.json" },
 ]
+access = [
+  { name = "Northerners", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "237"

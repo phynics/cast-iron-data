@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/magic-jar" },
 ]
+access = [
+  { name = "Werebears", strength = "common" },
+  { name = "Coldborn", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-moon"
 page = "11"

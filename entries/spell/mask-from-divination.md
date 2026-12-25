@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/nondetection" },
 ]
+access = [
+  { who = "ref/rule/aff-i-school", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "125"

@@ -6,6 +6,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gorthek_saddle", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { who = "ref/race/orc", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "164"

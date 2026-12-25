@@ -7,6 +7,9 @@ source_ids = ["faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tripvine", path = "json/spells10.json" },
 ]
+access = [
+  { who = "ref/faith/green-faith", strength = "common" },
+]
 [[sources]]
 publication = "faction-guide"
 page = "62"

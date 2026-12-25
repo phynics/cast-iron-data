@@ -7,6 +7,10 @@ source_ids = ["spymasters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "passing_fancy", path = "json/spells7.json" },
 ]
+access = [
+  { name = "Lion Blades", strength = "common" },
+  { name = "Minkai", strength = "common" },
+]
 [[sources]]
 publication = "spymasters-handbook"
 page = "29"

@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "nightstone_of_sorrow", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { who = "ref/faith/dahak", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "267"

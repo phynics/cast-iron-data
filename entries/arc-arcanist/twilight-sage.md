@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/arcanist" },
 ]
+access = [
+  { name = "Geb", strength = "common" },
+]
 [[sources]]
 publication = "advanced-class-origins"
 page = "6"

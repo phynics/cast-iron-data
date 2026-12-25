@@ -7,6 +7,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "damnation_of_memory", path = "json/spells3.json" },
 ]
+access = [
+  { name = "Garundi", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "218"

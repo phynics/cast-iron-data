@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "prerequisite", target = "ref/feat/persuasive", label = "or" },
 ]
+access = [
+  { who = "ref/rule/aff-profiteers", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "35"

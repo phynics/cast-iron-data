@@ -6,6 +6,9 @@ source_ids = ["sargava-the-lost-colony"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "machete_of_clearing_animal_or_plant_bane", path = "json/magic_weapon.json" },
 ]
+access = [
+  { name = "Sargava", strength = "common" },
+]
 [[sources]]
 publication = "sargava-the-lost-colony"
 page = "29"

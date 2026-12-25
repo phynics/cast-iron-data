@@ -6,6 +6,10 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "greenblood_scourge", path = "json/magic_weapon.json" },
 ]
+access = [
+  { name = "Sodden Lands", strength = "common" },
+  { name = "Shackles", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "55"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/hunter" },
 ]
+access = [
+  { name = "Kyonin", strength = "common" },
+]
 [[sources]]
 publication = "advanced-class-origins"
 page = "13"

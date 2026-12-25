@@ -7,6 +7,9 @@ source_ids = ["armor-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mobile_stronghold", path = "json/feat11.json" },
 ]
+access = [
+  { name = "Lastwall", strength = "common" },
+]
 [[sources]]
 publication = "armor-masters-handbook"
 page = "12"

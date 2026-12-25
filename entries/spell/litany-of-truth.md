@@ -7,6 +7,9 @@ source_ids = ["qadira-jewel-of-the-east"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "litany_of_truth", path = "json/spells6.json" },
 ]
+access = [
+  { name = "Qadira", strength = "common" },
+]
 [[sources]]
 publication = "qadira-jewel-of-the-east"
 page = "33"

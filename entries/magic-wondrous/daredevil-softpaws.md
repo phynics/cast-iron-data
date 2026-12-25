@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "daredevil_softpaws", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/race/catfolk", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "95"

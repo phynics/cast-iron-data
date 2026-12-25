@@ -6,6 +6,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "risen_blade", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { name = "Risen Guard", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "56"

@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "pathfinder-32-rivers-run-red"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tracking_mark", path = "json/spells10.json" },
 ]
+access = [
+  { who = "ref/faith/erastil", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "243"

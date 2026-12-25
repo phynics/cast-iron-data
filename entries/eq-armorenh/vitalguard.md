@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory-2", "faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "vitalguard", path = "json/equipment_armor_enhancements.json" },
 ]
+access = [
+  { who = "ref/rule/f-legion", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory-2"
 page = "7"

@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness", "heroes-of-the-wild"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "order_of_the_green", path = "json/class_ability_orders.json" },
 ]
+access = [
+  { who = "ref/faith/green-faith", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "44"

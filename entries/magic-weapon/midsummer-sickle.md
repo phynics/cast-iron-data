@@ -6,6 +6,9 @@ source_ids = ["faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "midsummer_sickle", path = "json/magic_weapon.json" },
 ]
+access = [
+  { who = "ref/faith/green-faith", strength = "common" },
+]
 [[sources]]
 publication = "faction-guide"
 page = "60"

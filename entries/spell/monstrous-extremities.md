@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "faiths-of-corruption"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "monstrous_extremities", path = "json/spells14.json" },
 ]
+access = [
+  { who = "ref/faith/lamashtu", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "237"

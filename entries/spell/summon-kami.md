@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/summon-natures-ally-5" },
 ]
+access = [
+  { name = "Tian", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "223"

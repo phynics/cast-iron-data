@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "adventurers-armory"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "kahve_cup", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { name = "Qadira", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "95"

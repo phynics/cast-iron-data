@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/witch" },
 ]
+access = [
+  { name = "Irrisen", strength = "common" },
+]
 [[sources]]
 publication = "reign-of-winter-players-guide"
 page = "11"

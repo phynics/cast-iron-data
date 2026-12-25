@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "purification_talisman", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { who = "ref/faith/irori", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "268"

@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/antipaladin" },
 ]
+access = [
+  { who = "ref/monster/bugbear", strength = "common" },
+  { name = "Wikkawaks", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "20"

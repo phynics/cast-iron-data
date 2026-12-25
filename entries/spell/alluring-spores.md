@@ -7,6 +7,9 @@ source_ids = ["legacy-of-the-first-world"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "alluring_spores", path = "json/spells.json" },
 ]
+access = [
+  { who = "ref/faith/the-green-mother", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-the-first-world"
 page = "17"

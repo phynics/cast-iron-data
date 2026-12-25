@@ -7,6 +7,9 @@ source_ids = ["weapon-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "overwatch_tactician", path = "json/feat11.json" },
 ]
+access = [
+  { name = "Chernasardo Rangers", strength = "common" },
+]
 [[sources]]
 publication = "weapon-masters-handbook"
 page = "15"

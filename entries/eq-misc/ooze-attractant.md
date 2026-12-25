@@ -6,6 +6,10 @@ source_ids = ["heroes-of-the-darklands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ooze_attractant", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { who = "ref/race/drow", strength = "common" },
+  { name = "Darklands", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-darklands"
 page = "29"

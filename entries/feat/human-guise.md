@@ -7,6 +7,9 @@ source_ids = ["blood-of-the-beast"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "human_guise", path = "json/feat08.json" },
 ]
+access = [
+  { who = "ref/race/kitsune", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-beast"
 page = "13"

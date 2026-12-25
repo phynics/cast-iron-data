@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lupine_robe", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { who = "ref/race/kitsune", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "232"

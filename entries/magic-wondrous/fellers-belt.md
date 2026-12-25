@@ -6,6 +6,9 @@ source_ids = ["agents-of-evil"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fellers_belt", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { name = "Lumber Consortium", strength = "typical" },
+]
 [[sources]]
 publication = "agents-of-evil"
 page = "28"

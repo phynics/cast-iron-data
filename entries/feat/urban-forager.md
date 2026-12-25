@@ -7,6 +7,9 @@ source_ids = ["taldor-echoes-of-glory"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "urban_forager", path = "json/feat17.json" },
 ]
+access = [
+  { name = "Taldor", strength = "typical" },
+]
 [[sources]]
 publication = "taldor-echoes-of-glory"
 page = "29"

@@ -6,6 +6,9 @@ source_ids = ["advanced-class-guide", "pathfinder-society-field-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "runestone_of_power_2nd", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "common" },
+]
 [[sources]]
 publication = "advanced-class-guide"
 page = "234"

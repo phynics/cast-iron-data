@@ -6,6 +6,9 @@ source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "congealer_spray", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { name = "Nex", strength = "common" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "23"

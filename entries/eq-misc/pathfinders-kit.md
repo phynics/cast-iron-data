@@ -6,6 +6,9 @@ source_ids = ["pathfinder-society-primer", "pathfinder-society-field-guide", "ul
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pathfinders_kit", path = "json/equipment_misc4.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-society-primer"
 page = "7"

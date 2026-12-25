@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/slayer" },
 ]
+access = [
+  { name = "Numeria", strength = "common" },
+]
 [[sources]]
 publication = "advanced-class-origins"
 page = "20"

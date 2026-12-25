@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/medium" },
 ]
+access = [
+  { name = "Arclords of Nex", strength = "typical" },
+]
 [[sources]]
 publication = "occult-origins"
 page = "10"

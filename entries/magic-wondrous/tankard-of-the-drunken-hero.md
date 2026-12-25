@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tankard_of_the_drunken_hero", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { who = "ref/faith/cayden-cailean", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "270"

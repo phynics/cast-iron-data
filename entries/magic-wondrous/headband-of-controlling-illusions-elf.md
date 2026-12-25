@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "headband_of_controlling_illusions_elf", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/race/elf", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "231"

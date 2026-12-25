@@ -6,6 +6,9 @@ source_ids = ["blood-of-the-moon"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "face_in_the_crowd", path = "json/class_ability_rogue_talents.json" },
 ]
+access = [
+  { name = "Wererats", strength = "typical" },
+]
 [[sources]]
 publication = "blood-of-the-moon"
 page = "19"

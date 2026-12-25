@@ -6,6 +6,9 @@ source_ids = ["occult-realms"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "scarlet_vigil", path = "json/occult_rituals.json" },
 ]
+access = [
+  { who = "ref/rule/aff-assassins", strength = "typical" },
+]
 [[sources]]
 publication = "occult-realms"
 page = "57"

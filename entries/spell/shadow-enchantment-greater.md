@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/shadow-enchantment" },
 ]
+access = [
+  { name = "Nidal", strength = "common" },
+  { who = "ref/faith/zon-kuthon", strength = "common" },
+]
 [[sources]]
 publication = "occult-realms"
 page = "17"

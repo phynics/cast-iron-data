@@ -7,6 +7,9 @@ source_ids = ["people-of-the-river"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "riverclub_ring", path = "json/magic_ring.json" },
 ]
+access = [
+  { name = "River Kingdoms", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-river"
 page = "29"

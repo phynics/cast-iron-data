@@ -7,6 +7,9 @@ source_ids = ["monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "powerful_tongue", path = "json/feat12.json" },
 ]
+access = [
+  { who = "ref/monster/boggard", strength = "typical" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "8"

@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "claw_blades", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/race/catfolk", strength = "common" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "93"

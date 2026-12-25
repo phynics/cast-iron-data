@@ -6,6 +6,9 @@ source_ids = ["faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "disk_of_ghol_gan", path = "json/magic_wondrous_slotless02.json" },
 ]
+access = [
+  { name = "Shackles", strength = "common" },
+]
 [[sources]]
 publication = "faction-guide"
 page = "59"

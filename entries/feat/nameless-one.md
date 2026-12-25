@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "arcane-anthology"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "nameless_one", path = "json/feat11.json" },
 ]
+access = [
+  { who = "ref/rule/aff-i-school", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "124"

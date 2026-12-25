@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/slayer" },
 ]
+access = [
+  { name = "Sczarni", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-class-origins"
 page = "21"

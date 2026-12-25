@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "inheritors_light", path = "json/magic_weapon.json" },
 ]
+access = [
+  { who = "ref/faith/iomedae", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "256"

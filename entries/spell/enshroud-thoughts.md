@@ -7,6 +7,9 @@ source_ids = ["occult-adventures", "blood-of-the-elements"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "enshroud_thoughts", path = "json/spells4.json" },
 ]
+access = [
+  { who = "ref/race/sylph", strength = "common" },
+]
 [[sources]]
 publication = "occult-adventures"
 page = "169"

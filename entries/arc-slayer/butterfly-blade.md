@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/slayer" },
 ]
+access = [
+  { name = "Goka", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-high-court"
 page = "24"

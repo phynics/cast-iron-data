@@ -6,6 +6,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "kalistocrats_gloves", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { name = "Kalistocrats", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "61"

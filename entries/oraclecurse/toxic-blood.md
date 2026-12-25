@@ -6,6 +6,9 @@ source_ids = ["villain-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "toxic_blood", path = "json/class_ability_curses.json" },
 ]
+access = [
+  { name = "Fang Monastery", strength = "common" },
+]
 [[sources]]
 publication = "villain-codex"
 page = "105"

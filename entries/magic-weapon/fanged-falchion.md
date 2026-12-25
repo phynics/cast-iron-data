@@ -6,6 +6,9 @@ source_ids = ["rise-of-the-runelords-anniversary-edition", "pathfinder-5-sins-of
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fanged_falchion", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/faith/lamashtu", strength = "common" },
+]
 [[sources]]
 publication = "rise-of-the-runelords-anniversary-edition"
 page = "421"

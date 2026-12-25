@@ -6,6 +6,9 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "emblem_of_lost_lives", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { name = "Adherents of Sangpotshi", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "29"

@@ -7,6 +7,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "improve_trap", path = "json/spells14.json" },
 ]
+access = [
+  { who = "ref/race/kobold", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "137"

@@ -6,6 +6,9 @@ source_ids = ["faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "utilitarian_rod", path = "json/magic_rod.json" },
 ]
+access = [
+  { name = "Arcanamirium", strength = "common" },
+]
 [[sources]]
 publication = "faction-guide"
 page = "60"

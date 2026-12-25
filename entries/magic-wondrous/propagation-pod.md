@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "propagation_pod", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { who = "ref/race/ghoran", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "19"

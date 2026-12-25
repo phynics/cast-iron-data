@@ -7,6 +7,9 @@ source_ids = ["weapon-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "swordplay_style", path = "json/feat15.json" },
 ]
+access = [
+  { name = "University of Lepidstadt", strength = "common" },
+]
 [[sources]]
 publication = "weapon-masters-handbook"
 page = "17"

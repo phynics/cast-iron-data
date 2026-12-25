@@ -7,6 +7,11 @@ source_ids = ["book-of-the-damned"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fiendish_serpent", path = "json/feat07.json" },
 ]
+access = [
+  { name = "Fiends", strength = "common" },
+  { name = "Fiend worshipers", strength = "common" },
+  { name = "Servants of serpentine demigods", strength = "common" },
+]
 [[sources]]
 publication = "book-of-the-damned"
 page = "178"

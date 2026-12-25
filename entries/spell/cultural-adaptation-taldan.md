@@ -7,6 +7,9 @@ source_ids = ["humans-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cultural_adaptation_taldan", path = "json/spells3.json" },
 ]
+access = [
+  { name = "Taldan", strength = "common" },
+]
 [[sources]]
 publication = "humans-of-golarion"
 page = "28"

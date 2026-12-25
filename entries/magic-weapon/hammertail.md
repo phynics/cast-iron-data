@@ -6,6 +6,9 @@ source_ids = ["pathfinder-39-the-city-of-seven-spears"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hammertail", path = "json/magic_weapon.json" },
 ]
+access = [
+  { who = "ref/monster/charau-ka", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-39-the-city-of-seven-spears"
 page = "55"

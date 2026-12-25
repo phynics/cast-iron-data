@@ -7,6 +7,9 @@ source_ids = ["paths-of-prestige"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "arclord_of_nex", path = "json/prestige_classes.json" },
 ]
+access = [
+  { name = "Arclords of Nex", strength = "typical" },
+]
 [[sources]]
 publication = "paths-of-prestige"
 page = "6"

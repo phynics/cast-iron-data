@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/insect-spies" },
 ]
+access = [
+  { who = "ref/race/gathlain", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "14"

@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "earthbind_rod", path = "json/magic_rod.json" },
 ]
+access = [
+  { who = "ref/race/oread", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "178"

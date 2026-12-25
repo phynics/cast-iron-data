@@ -7,6 +7,9 @@ source_ids = ["pathfinder-135-runeplague"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "qlippoth_appearance", path = "json/spells8.json" },
 ]
+access = [
+  { who = "ref/faith/yamasoth", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-135-runeplague"
 page = "74"

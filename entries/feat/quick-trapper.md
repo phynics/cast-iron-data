@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "prerequisite", target = "ref/feat/learn-ranger-trap", label = "or" },
 ]
+access = [
+  { name = "Chernasardo Rangers", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-116-fangs-of-war"
 page = "67"

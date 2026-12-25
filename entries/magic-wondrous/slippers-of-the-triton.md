@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "slippers_of_the_triton", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/race/undine", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "233"

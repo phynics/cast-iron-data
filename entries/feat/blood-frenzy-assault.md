@@ -7,6 +7,9 @@ source_ids = ["heroes-from-the-fringe"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blood_frenzy_assault", path = "json/feat02.json" },
 ]
+access = [
+  { who = "ref/race/sahuagin", strength = "common" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "31"

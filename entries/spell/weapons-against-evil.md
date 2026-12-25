@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "faiths-of-purity"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "weapons_against_evil", path = "json/spells11.json" },
 ]
+access = [
+  { who = "ref/faith/iomedae", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "245"

@@ -7,6 +7,9 @@ source_ids = ["pathfinder-131-the-reapers-right-hand"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "halfling_vengeance", path = "json/spells5.json" },
 ]
+access = [
+  { who = "ref/faith/thamir-gixx", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-131-the-reapers-right-hand"
 page = "72"

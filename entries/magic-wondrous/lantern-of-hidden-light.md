@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lantern_of_hidden_light", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { who = "ref/rule/aff-lights", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "115"

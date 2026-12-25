@@ -7,6 +7,9 @@ source_ids = ["inner-sea-world-guide", "seekers-of-secrets"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "teleport_trap", path = "json/spells10.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "296"

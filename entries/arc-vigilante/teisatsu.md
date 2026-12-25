@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/vigilante" },
 ]
+access = [
+  { name = "Minkai", strength = "common" },
+]
 [[sources]]
 publication = "spymasters-handbook"
 page = "26"

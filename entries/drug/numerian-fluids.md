@@ -7,6 +7,9 @@ tags = ["addiction"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "numerian_fluids", path = "json/drugs.json" },
 ]
+access = [
+  { name = "Numeria", strength = "common" },
+]
 [[sources]]
 publication = "numeria-land-of-fallen-stars"
 page = "28"

@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "twice_damned_prince", path = "json/class_ability_spirits.json" },
 ]
+access = [
+  { who = "ref/rule/aff-thieves", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "52"

@@ -7,6 +7,9 @@ source_ids = ["inner-sea-temples"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "free_spirit", path = "json/spells13.json" },
 ]
+access = [
+  { who = "ref/faith/cayden-cailean", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-temples"
 page = "23"

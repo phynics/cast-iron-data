@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "pathfinder-62-curse-of-the-ladys-light"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "firebelly", path = "json/spells4.json" },
 ]
+access = [
+  { who = "ref/faith/torag", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "234"

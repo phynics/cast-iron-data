@@ -6,6 +6,9 @@ source_ids = ["spymasters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "scrying_familiarity", path = "json/class_ability_rogue_talents.json" },
 ]
+access = [
+  { name = "Starwatch", strength = "common" },
+]
 [[sources]]
 publication = "spymasters-handbook"
 page = "23"

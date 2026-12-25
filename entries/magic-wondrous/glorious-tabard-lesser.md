@@ -6,6 +6,9 @@ source_ids = ["pathfinder-108-hell-comes-to-westcrown"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "glorious_tabard_lesser", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { name = "Glorious Reclamation", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-108-hell-comes-to-westcrown"
 page = "7"

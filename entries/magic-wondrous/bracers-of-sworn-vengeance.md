@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bracers_of_sworn_vengeance", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { who = "ref/race/elf", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "272"

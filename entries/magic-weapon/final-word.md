@@ -6,6 +6,10 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "final_word", path = "json/magic_weapon.json" },
 ]
+access = [
+  { name = "Bloody Barbers", strength = "common" },
+  { name = "Absalom", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "54"

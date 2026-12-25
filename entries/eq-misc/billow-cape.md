@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "billow_cape", path = "json/equipment_misc.json" },
 ]
+access = [
+  { who = "ref/race/halfling", strength = "common" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "65"

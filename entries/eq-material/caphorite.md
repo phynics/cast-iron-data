@@ -6,6 +6,9 @@ source_ids = ["heroes-of-the-darklands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "caphorite", path = "json/equipment_special_materials.json" },
 ]
+access = [
+  { name = "Drow house guards", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-darklands"
 page = "24"

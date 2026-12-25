@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "pathfinder-26-the-sixfold-trial"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "inheritors_smite", path = "json/spells14.json" },
 ]
+access = [
+  { who = "ref/faith/iomedae", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "236"

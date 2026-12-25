@@ -11,6 +11,11 @@ relations = [
   { kind = "prerequisite", target = "ref/feat/inscribe-magical-tattoo", label = "or" },
   { kind = "prerequisite", target = "ref/feat/varisian-tattoo", label = "or" },
 ]
+access = [
+  { name = "Acadamae", strength = "common" },
+  { name = "Cheliax", strength = "common" },
+  { name = "Nidal", strength = "common" },
+]
 [[sources]]
 publication = "monster-summoners-handbook"
 page = "14"

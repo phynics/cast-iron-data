@@ -7,6 +7,9 @@ source_ids = ["inner-sea-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blast_barrier", path = "json/spells12.json" },
 ]
+access = [
+  { name = "Irrisen", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-magic"
 page = "52"

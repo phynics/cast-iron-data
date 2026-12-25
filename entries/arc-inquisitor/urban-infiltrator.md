@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/inquisitor" },
 ]
+access = [
+  { name = "Cult of the Dawnflower", strength = "common" },
+  { name = "Taldor", strength = "common" },
+]
 [[sources]]
 publication = "magic-tactics-toolbox"
 page = "18"

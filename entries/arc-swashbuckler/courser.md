@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/swashbuckler" },
 ]
+access = [
+  { who = "ref/race/tengu", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-beast"
 page = "24"

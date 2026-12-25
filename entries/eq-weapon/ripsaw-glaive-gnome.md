@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory-2", "gnomes-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ripsaw_glaive_gnome", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/race/gnome", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory-2"
 page = "9"

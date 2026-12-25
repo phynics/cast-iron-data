@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "pathfinder-23-the-impossible-eye", "gods-and-ma
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rovagugs_fury", path = "json/spells8.json" },
 ]
+access = [
+  { who = "ref/faith/rovagug", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "239"

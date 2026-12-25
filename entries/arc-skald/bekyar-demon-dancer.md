@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/skald" },
 ]
+access = [
+  { name = "Bekyar", strength = "common" },
+]
 [[sources]]
 publication = "advanced-class-origins"
 page = "18"

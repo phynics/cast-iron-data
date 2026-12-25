@@ -7,6 +7,9 @@ source_ids = ["inner-sea-world-guide", "pathfinder-campaign-setting"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "andoren_falconry", path = "json/feat01.json" },
 ]
+access = [
+  { name = "Andoran", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "284"

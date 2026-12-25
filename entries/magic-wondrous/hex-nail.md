@@ -6,6 +6,9 @@ source_ids = ["reign-of-winter-players-guide", "people-of-the-north"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hex_nail", path = "json/magic_wondrous_slotless03.json" },
 ]
+access = [
+  { name = "Irrisen", strength = "common" },
+]
 [[sources]]
 publication = "reign-of-winter-players-guide"
 page = "6"

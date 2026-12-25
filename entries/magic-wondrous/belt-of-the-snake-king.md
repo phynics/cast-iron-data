@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods", "pathfinder-42-sanctum-of-the-serpent-god", "god
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "belt_of_the_snake_king", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { who = "ref/faith/ydersius", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "260"

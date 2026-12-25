@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "cities-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mounted_onslaught", path = "json/feat11.json" },
 ]
+access = [
+  { who = "ref/rule/aff-deserts", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "15"

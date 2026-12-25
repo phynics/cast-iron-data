@@ -7,6 +7,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "zephyrs_fleetness", path = "json/spells16.json" },
 ]
+access = [
+  { name = "Keleshite", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "223"

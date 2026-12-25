@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/naga-shape-1" },
 ]
+access = [
+  { who = "ref/race/nagaji", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-beast"
 page = "19"

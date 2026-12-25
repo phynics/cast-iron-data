@@ -6,6 +6,9 @@ source_ids = ["inner-sea-intrigue"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "harrow_deck_of_secret_schemes", path = "json/magic_wondrous_slotless03.json" },
 ]
+access = [
+  { name = "Absalom", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "53"

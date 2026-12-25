@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "breezeblown_dandelion", path = "json/magic_plant.json" },
 ]
+access = [
+  { who = "ref/race/vine-leshy", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "25"

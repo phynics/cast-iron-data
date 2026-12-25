@@ -6,6 +6,9 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gown_of_graceful_petiteness", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { name = "Kyonin", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "12"

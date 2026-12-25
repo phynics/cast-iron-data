@@ -6,6 +6,13 @@ source_ids = ["people-of-the-north"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "reindeer", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { name = "Erutaki", strength = "common" },
+  { name = "Varki", strength = "common" },
+  { name = "Jadwiga", strength = "common" },
+  { name = "Snowcaster elves", strength = "common" },
+  { name = "Linnorm Kingdoms", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-north"
 page = "28"

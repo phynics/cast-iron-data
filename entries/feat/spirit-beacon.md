@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spirit_beacon", path = "json/feat14.json" },
 ]
+access = [
+  { who = "ref/rule/aff-animists", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "169"

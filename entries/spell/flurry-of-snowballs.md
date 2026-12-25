@@ -7,6 +7,10 @@ source_ids = ["pathfinder-67-the-snows-of-summer", "people-of-the-north"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "flurry_of_snowballs", path = "json/spells4.json" },
 ]
+access = [
+  { name = "Northerners", strength = "common" },
+  { name = "Irrisen", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-67-the-snows-of-summer"
 page = "72"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/arcane-eye" },
 ]
+access = [
+  { who = "ref/faith/desna", strength = "common" },
+]
 [[sources]]
 publication = "gods-and-magic"
 page = "13"

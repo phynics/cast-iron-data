@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/mesmerist" },
 ]
+access = [
+  { who = "ref/race/ghoran", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "18"

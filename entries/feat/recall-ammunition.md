@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "prerequisite", target = "ref/feat/amateur-gunslinger", label = "or" },
 ]
+access = [
+  { name = "Arcadia", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "4"

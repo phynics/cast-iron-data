@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "monastic_warden", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/rule/aff-monasteries", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "107"

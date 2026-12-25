@@ -6,6 +6,9 @@ source_ids = ["inner-sea-intrigue"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "kitharodian_pen", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { name = "Kitharodian Academy", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "54"

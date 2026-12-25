@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "animal_repellent", path = "json/equipment_misc.json" },
 ]
+access = [
+  { who = "ref/race/vine-leshy", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "24"

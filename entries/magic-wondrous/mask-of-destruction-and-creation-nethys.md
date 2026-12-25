@@ -6,6 +6,9 @@ source_ids = ["faiths-of-balance"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mask_of_destruction_and_creation_nethys", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/faith/nethys", strength = "common" },
+]
 [[sources]]
 publication = "faiths-of-balance"
 page = "27"

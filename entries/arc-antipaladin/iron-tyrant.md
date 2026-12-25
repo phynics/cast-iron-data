@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/antipaladin" },
 ]
+access = [
+  { who = "ref/race/orc", strength = "common" },
+  { who = "ref/race/half-orc", strength = "common" },
+]
 [[sources]]
 publication = "armor-masters-handbook"
 page = "4"

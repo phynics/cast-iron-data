@@ -6,6 +6,9 @@ source_ids = ["blood-of-the-ancients"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ofuda_of_dimensional_warding", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { who = "ref/race/aasimar", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-ancients"
 page = "23"

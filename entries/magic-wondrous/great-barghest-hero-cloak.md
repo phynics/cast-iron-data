@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "great_barghest_hero_cloak", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { name = "Goblin barghest hero gods", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "265"

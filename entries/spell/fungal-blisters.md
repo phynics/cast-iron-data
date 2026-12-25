@@ -7,6 +7,9 @@ source_ids = ["pathfinder-119-prisoners-of-the-blight"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fungal_blisters", path = "json/spells13.json" },
 ]
+access = [
+  { who = "ref/faith/cyth-vsug", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-119-prisoners-of-the-blight"
 page = "70"

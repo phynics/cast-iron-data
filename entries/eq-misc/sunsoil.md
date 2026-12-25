@@ -6,6 +6,10 @@ source_ids = ["heroes-of-the-darklands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sunsoil", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { who = "ref/race/dwarf", strength = "common" },
+  { name = "Darklands", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-the-darklands"
 page = "29"

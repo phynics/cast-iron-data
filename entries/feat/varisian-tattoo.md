@@ -7,6 +7,9 @@ source_ids = ["inner-sea-world-guide", "rise-of-the-runelords-players-guide", "p
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "varisian_tattoo", path = "json/feat17.json" },
 ]
+access = [
+  { name = "Varisian", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "289"

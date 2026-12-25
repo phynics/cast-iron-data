@@ -6,6 +6,9 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "godstar", path = "json/magic_wondrous_slotless03.json" },
 ]
+access = [
+  { name = "Order of the Godclaw", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "29"

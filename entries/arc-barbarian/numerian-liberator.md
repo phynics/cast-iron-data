@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/barbarian" },
 ]
+access = [
+  { name = "Kellid", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-river"
 page = "6"

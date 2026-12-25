@@ -7,6 +7,9 @@ source_ids = ["spymasters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "trial_by_fire", path = "json/spells10.json" },
 ]
+access = [
+  { name = "Mendevian crusaders", strength = "common" },
+]
 [[sources]]
 publication = "spymasters-handbook"
 page = "22"

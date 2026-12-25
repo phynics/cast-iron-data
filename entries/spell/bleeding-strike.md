@@ -7,6 +7,9 @@ source_ids = ["pathfinder-77-herald-of-the-ivory-labyrinth"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bleeding_strike", path = "json/spells12.json" },
 ]
+access = [
+  { who = "ref/faith/baphomet", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-77-herald-of-the-ivory-labyrinth"
 page = "75"

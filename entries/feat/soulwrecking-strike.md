@@ -7,6 +7,9 @@ source_ids = ["haunted-heroes-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "soulwrecking_strike", path = "json/feat14.json" },
 ]
+access = [
+  { name = "Order of the Pyre", strength = "common" },
+]
 [[sources]]
 publication = "haunted-heroes-handbook"
 page = "7"

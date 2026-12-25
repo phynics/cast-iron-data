@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/kineticist" },
 ]
+access = [
+  { who = "ref/race/changeling", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-coven"
 page = "22"

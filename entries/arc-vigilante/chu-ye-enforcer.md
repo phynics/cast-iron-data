@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/vigilante" },
 ]
+access = [
+  { name = "Chu Ye", strength = "common" },
+]
 [[sources]]
 publication = "martial-arts-handbook"
 page = "18"

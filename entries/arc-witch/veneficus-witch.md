@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/witch" },
 ]
+access = [
+  { name = "River Kingdoms", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-river"
 page = "8"

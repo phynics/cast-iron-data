@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/summon-genie-lesser" },
 ]
+access = [
+  { name = "Keleshite genie binders", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-sands"
 page = "11"

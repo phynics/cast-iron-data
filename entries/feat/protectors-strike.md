@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "faiths-of-purity"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "protectors_strike", path = "json/feat12.json" },
 ]
+access = [
+  { who = "ref/faith/desna", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "215"

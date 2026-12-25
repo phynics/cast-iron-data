@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "harness_of_hovering", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { who = "ref/race/gathlain", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "13"

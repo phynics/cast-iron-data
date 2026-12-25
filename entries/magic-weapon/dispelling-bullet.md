@@ -6,6 +6,9 @@ source_ids = ["heroes-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dispelling_bullet", path = "json/magic_weapon.json" },
 ]
+access = [
+  { name = "Alkenstar", strength = "typical" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "18"

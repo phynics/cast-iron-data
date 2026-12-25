@@ -6,6 +6,9 @@ source_ids = ["spymasters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "untouchable_jacket", path = "json/magic_wondrous_belt_body_chest.json" },
 ]
+access = [
+  { name = "Blackjackets", strength = "typical" },
+]
 [[sources]]
 publication = "spymasters-handbook"
 page = "20"

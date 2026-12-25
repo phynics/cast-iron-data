@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "qadira-gateway-to-the-east", "qadira-jewel-o
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mounted_blade", path = "json/feat11.json" },
 ]
+access = [
+  { who = "ref/rule/aff-deserts", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "15"

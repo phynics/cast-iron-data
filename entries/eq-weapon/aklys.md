@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "classic-horrors-revisited", "adventurers-ar
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aklys", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/monster/derro", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "20"

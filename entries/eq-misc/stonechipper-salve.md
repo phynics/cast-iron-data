@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stonechipper_salve", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { who = "ref/race/oread", strength = "common" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "147"

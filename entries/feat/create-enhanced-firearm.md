@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "prerequisite", target = "ref/feat/gunsmithing", label = "or" },
 ]
+access = [
+  { who = "ref/faith/angradd", strength = "common" },
+  { who = "ref/faith/brigh", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-wastes"
 page = "26"

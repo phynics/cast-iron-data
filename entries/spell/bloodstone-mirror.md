@@ -7,6 +7,9 @@ source_ids = ["pathfinder-140-eulogy-for-roslars-coffer"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bloodstone_mirror", path = "json/spells2.json" },
 ]
+access = [
+  { who = "ref/faith/arazni", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-140-eulogy-for-roslars-coffer"
 page = "72"

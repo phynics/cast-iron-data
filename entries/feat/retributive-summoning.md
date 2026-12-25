@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "prerequisite", target = "ref/feat/spell-focus", label = "or" },
 ]
+access = [
+  { name = "Riftwardens", strength = "common" },
+]
 [[sources]]
 publication = "plane-hoppers-handbook"
 page = "6"

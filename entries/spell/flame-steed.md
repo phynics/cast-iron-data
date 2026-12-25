@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/phantom-steed" },
 ]
+access = [
+  { name = "Sklar-Quah", strength = "common" },
+]
 [[sources]]
 publication = "wilderness-origins"
 page = "28"

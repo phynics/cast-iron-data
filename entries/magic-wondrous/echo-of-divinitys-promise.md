@@ -6,6 +6,9 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "echo_of_divinitys_promise", path = "json/magic_wondrous_slotless02.json" },
 ]
+access = [
+  { name = "Cult of the Failed", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "29"

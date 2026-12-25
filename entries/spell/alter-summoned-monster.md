@@ -7,6 +7,9 @@ source_ids = ["monster-summoners-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "alter_summoned_monster", path = "json/spells.json" },
 ]
+access = [
+  { name = "Riftwardens", strength = "common" },
+]
 [[sources]]
 publication = "monster-summoners-handbook"
 page = "22"

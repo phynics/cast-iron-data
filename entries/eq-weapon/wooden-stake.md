@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "pathfinder-campaign-setting", "adventurers-
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wooden_stake", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { name = "Ustalav", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "17"

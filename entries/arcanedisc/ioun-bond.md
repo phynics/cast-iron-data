@@ -6,6 +6,9 @@ source_ids = ["people-of-the-river"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ioun_bond", path = "json/class_ability_arcane_discoveries.json" },
 ]
+access = [
+  { name = "Thornkeep", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-river"
 page = "9"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/ninja" },
 ]
+access = [
+  { name = "Linnorm Kingdoms", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "38"

@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/druid" },
 ]
+access = [
+  { name = "Mwangi", strength = "common" },
+  { name = "Valashmai Jungle", strength = "common" },
+]
 [[sources]]
 publication = "magic-tactics-toolbox"
 page = "23"

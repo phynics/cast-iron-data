@@ -6,6 +6,9 @@ source_ids = ["heroes-from-the-fringe"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "elusion_cloak", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { who = "ref/race/halfling", strength = "common" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "29"

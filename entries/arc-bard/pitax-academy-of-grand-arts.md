@@ -9,6 +9,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/bard" },
 ]
+access = [
+  { name = "Pitax", strength = "common" },
+]
 [[sources]]
 publication = "guide-to-the-river-kingdoms"
 page = "40"

@@ -6,6 +6,9 @@ source_ids = ["people-of-the-stars"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "kasatha_spinal_sword", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { who = "ref/race/kasatha", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-stars"
 page = "9"

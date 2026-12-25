@@ -7,6 +7,9 @@ source_ids = ["paths-of-the-righteous"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "two_weapon_drunkard", path = "json/feat16.json" },
 ]
+access = [
+  { who = "ref/faith/cayden-cailean", strength = "common" },
+]
 [[sources]]
 publication = "paths-of-the-righteous"
 page = "7"

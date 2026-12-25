@@ -6,6 +6,9 @@ source_ids = ["artifacts-and-legends", "pathfinder-society-field-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "decemvirate_helm", path = "json/magic_artifact.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "typical" },
+]
 [[sources]]
 publication = "artifacts-and-legends"
 page = "58"

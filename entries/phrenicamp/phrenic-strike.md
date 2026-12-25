@@ -6,6 +6,11 @@ source_ids = ["occult-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "phrenic_strike", path = "json/class_ability_phrenic_amplifications.json" },
 ]
+access = [
+  { name = "Jalmeray", strength = "common" },
+  { name = "Vudra", strength = "common" },
+  { name = "Hermea", strength = "common" },
+]
 [[sources]]
 publication = "occult-origins"
 page = "16"

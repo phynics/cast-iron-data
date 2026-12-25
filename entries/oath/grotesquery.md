@@ -6,6 +6,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "grotesquery", path = "json/class_ability_oaths.json" },
 ]
+access = [
+  { who = "ref/faith/shelyn", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "15"

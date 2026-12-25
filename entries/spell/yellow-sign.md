@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/symbol-of-death" },
 ]
+access = [
+  { who = "ref/faith/hastur", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-110-the-thrushmoor-terror"
 page = "72"

@@ -6,6 +6,10 @@ source_ids = ["adventurers-armory-2"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "erutaki_coat", path = "json/equipment_armor.json" },
 ]
+access = [
+  { name = "Erutaki", strength = "common" },
+  { name = "Snowcaster elves", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory-2"
 page = "6"

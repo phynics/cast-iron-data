@@ -6,6 +6,9 @@ source_ids = ["people-of-the-north"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cloak_of_the_saga_keeper", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { name = "Northerners", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-north"
 page = "28"

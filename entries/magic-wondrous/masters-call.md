@@ -6,6 +6,9 @@ source_ids = ["inner-sea-monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "masters_call", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { who = "ref/race/gillman", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-monster-codex"
 page = "29"

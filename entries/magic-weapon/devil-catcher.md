@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "devil_catcher", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/rule/aff-rebels", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "177"

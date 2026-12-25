@@ -6,6 +6,9 @@ source_ids = ["merchants-manifest"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blackwood_figurehead", path = "json/equipment_misc.json" },
 ]
+access = [
+  { name = "Cassomir", strength = "common" },
+]
 [[sources]]
 publication = "merchants-manifest"
 page = "9"

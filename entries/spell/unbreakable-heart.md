@@ -7,6 +7,9 @@ source_ids = ["inner-sea-world-guide", "gods-and-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "unbreakable_heart", path = "json/spells11.json" },
 ]
+access = [
+  { who = "ref/faith/shelyn", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "296"

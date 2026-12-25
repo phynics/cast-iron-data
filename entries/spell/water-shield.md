@@ -7,6 +7,9 @@ source_ids = ["pathfinder-24-the-final-wish"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "water_shield", path = "json/spells11.json" },
 ]
+access = [
+  { name = "Genies", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-24-the-final-wish"
 page = "61"

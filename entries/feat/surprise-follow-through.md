@@ -7,6 +7,10 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "surprise_follow_through", path = "json/feat15.json" },
 ]
+access = [
+  { who = "ref/race/half-orc", strength = "typical" },
+  { who = "ref/race/orc", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "57"

@@ -6,6 +6,9 @@ source_ids = ["agents-of-evil"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "snakebite", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/faith/ydersius", strength = "common" },
+]
 [[sources]]
 publication = "agents-of-evil"
 page = "27"

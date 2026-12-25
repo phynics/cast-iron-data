@@ -6,6 +6,11 @@ source_ids = ["ranged-tactics-toolbox", "pathfinder-campaign-setting", "core-rul
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blowgun", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { name = "Mwangi", strength = "common" },
+  { name = "Vudrani", strength = "common" },
+  { name = "Tian Xia", strength = "common" },
+]
 [[sources]]
 publication = "ranged-tactics-toolbox"
 page = "0"

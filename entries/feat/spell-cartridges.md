@@ -7,6 +7,9 @@ source_ids = ["heroes-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spell_cartridges", path = "json/feat14.json" },
 ]
+access = [
+  { name = "Arcadia", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "4"

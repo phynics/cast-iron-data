@@ -7,6 +7,9 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fastidiousness", path = "json/spells4.json" },
 ]
+access = [
+  { name = "Kalistocrats", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "19"

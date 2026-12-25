@@ -6,6 +6,9 @@ source_ids = ["occult-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hearthfire_of_valenhall", path = "json/occult_rituals.json" },
 ]
+access = [
+  { name = "Linnorm Kingdoms", strength = "typical" },
+]
 [[sources]]
 publication = "occult-origins"
 page = "26"

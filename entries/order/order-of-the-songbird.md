@@ -6,6 +6,11 @@ source_ids = ["heroes-from-the-fringe"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "order_of_the_songbird", path = "json/class_ability_orders.json" },
 ]
+access = [
+  { name = "Hwanggot", strength = "common" },
+  { name = "Jinin", strength = "common" },
+  { name = "Tianjing", strength = "common" },
+]
 [[sources]]
 publication = "heroes-from-the-fringe"
 page = "14"

@@ -7,6 +7,9 @@ source_ids = ["spymasters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "watchful_animal", path = "json/spells11.json" },
 ]
+access = [
+  { who = "ref/rule/aff-i-school", strength = "common" },
+]
 [[sources]]
 publication = "spymasters-handbook"
 page = "22"

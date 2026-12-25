@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mark_of_blood", path = "json/spells6.json" },
 ]
+access = [
+  { who = "ref/rule/aff-assassins", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "160"

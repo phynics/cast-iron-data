@@ -6,6 +6,11 @@ source_ids = ["people-of-the-sands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "inviolate_marker", path = "json/magic_rod.json" },
 ]
+access = [
+  { name = "Rahadoum", strength = "common" },
+  { name = "Thuvia", strength = "common" },
+  { name = "Osirion", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-sands"
 page = "29"

@@ -7,6 +7,9 @@ source_ids = ["pathfinder-113-what-grows-within"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "protection_from_spores", path = "json/spells15.json" },
 ]
+access = [
+  { who = "ref/faith/xhamen-dor", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-113-what-grows-within"
 page = "66"

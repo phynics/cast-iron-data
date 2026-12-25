@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/nondetection" },
 ]
+access = [
+  { name = "Arclords of Nex", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "60"

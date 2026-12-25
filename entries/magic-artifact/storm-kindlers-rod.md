@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "storm_kindlers_rod", path = "json/magic_artifact.json" },
 ]
+access = [
+  { who = "ref/rule/aff-storms", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "185"

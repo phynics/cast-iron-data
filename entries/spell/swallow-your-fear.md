@@ -7,6 +7,9 @@ source_ids = ["pathfinder-35-war-of-the-river-kings"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "swallow_your_fear", path = "json/spells10.json" },
 ]
+access = [
+  { who = "ref/faith/gorum", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-35-war-of-the-river-kings"
 page = "73"

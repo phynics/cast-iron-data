@@ -10,6 +10,11 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/gunslinger" },
 ]
+access = [
+  { name = "Mana Wastes", strength = "common" },
+  { name = "Tian Xia", strength = "common" },
+  { name = "Shackles", strength = "common" },
+]
 [[sources]]
 publication = "martial-arts-handbook"
 page = "10"

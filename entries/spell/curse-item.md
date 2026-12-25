@@ -7,6 +7,9 @@ source_ids = ["pathfinder-64-beyond-the-doomsday-door"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "curse_item", path = "json/spells3.json" },
 ]
+access = [
+  { who = "ref/faith/groetus", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-64-beyond-the-doomsday-door"
 page = "73"

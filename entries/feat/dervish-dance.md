@@ -7,6 +7,10 @@ source_ids = ["inner-sea-world-guide", "qadira-gateway-to-the-east"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dervish_dance", path = "json/feat04.json" },
 ]
+access = [
+  { who = "ref/faith/sarenrae", strength = "common" },
+  { name = "Qadira", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "286"

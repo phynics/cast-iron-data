@@ -7,6 +7,9 @@ source_ids = ["dwarves-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "invigorating_repose", path = "json/spells14.json" },
 ]
+access = [
+  { who = "ref/faith/magrim", strength = "typical" },
+]
 [[sources]]
 publication = "dwarves-of-golarion"
 page = "22"

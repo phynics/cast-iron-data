@@ -6,6 +6,9 @@ source_ids = ["heroes-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "clockwork_heart", path = "json/class_ability_kinetic_talents.json" },
 ]
+access = [
+  { name = "Clicking Caverns", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "27"

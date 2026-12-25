@@ -7,6 +7,10 @@ source_ids = ["faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "arcane_reinforcement", path = "json/spells.json" },
 ]
+access = [
+  { name = "Arcanamirium", strength = "common" },
+  { who = "ref/rule/aff-scholars", strength = "common" },
+]
 [[sources]]
 publication = "faction-guide"
 page = "60"

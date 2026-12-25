@@ -7,6 +7,10 @@ source_ids = ["pathfinder-117-assault-on-longshadow"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "barghest_feast", path = "json/spells12.json" },
 ]
+access = [
+  { who = "ref/race/hobgoblin", strength = "common" },
+  { who = "ref/faith/hadregash", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-117-assault-on-longshadow"
 page = "76"

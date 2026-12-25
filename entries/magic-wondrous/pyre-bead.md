@@ -6,6 +6,9 @@ source_ids = ["path-of-the-hellknight"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pyre_bead", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { name = "Order of the Pyre", strength = "common" },
+]
 [[sources]]
 publication = "path-of-the-hellknight"
 page = "39"

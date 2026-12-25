@@ -6,6 +6,9 @@ source_ids = ["ultimate-intrigue", "taldor-echoes-of-glory"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "raucous_canard", path = "json/magic_wondrous_slotless05.json" },
 ]
+access = [
+  { name = "Taldor", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-intrigue"
 page = "251"

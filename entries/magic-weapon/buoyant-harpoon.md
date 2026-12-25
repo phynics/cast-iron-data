@@ -6,6 +6,9 @@ source_ids = ["people-of-the-north"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "buoyant_harpoon", path = "json/magic_weapon.json" },
 ]
+access = [
+  { name = "Erutaki", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-north"
 page = "28"

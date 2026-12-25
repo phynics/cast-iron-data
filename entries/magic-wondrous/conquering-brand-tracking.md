@@ -6,6 +6,9 @@ source_ids = ["path-of-the-hellknight"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "conquering_brand_tracking", path = "json/magic_wondrous_slotless02.json" },
 ]
+access = [
+  { who = "ref/rule/aff-lawknights", strength = "common" },
+]
 [[sources]]
 publication = "path-of-the-hellknight"
 page = "33"

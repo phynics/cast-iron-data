@@ -6,6 +6,10 @@ source_ids = ["martial-arts-handbook", "weapon-masters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "weapon_trick_one_handed_weapon", path = "json/feat17.json" },
 ]
+access = [
+  { who = "ref/rule/aff-swordmasters", strength = "common" },
+  { name = "Tian Xia", strength = "common" },
+]
 [[sources]]
 publication = "martial-arts-handbook"
 page = "12"

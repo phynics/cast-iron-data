@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/medium" },
 ]
+access = [
+  { name = "Shenmen", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "24"

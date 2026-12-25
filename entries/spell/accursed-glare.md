@@ -7,6 +7,10 @@ source_ids = ["blood-of-the-moon"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "accursed_glare", path = "json/spells.json" },
 ]
+access = [
+  { name = "Werebats", strength = "common" },
+  { name = "Bloodmarked", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-moon"
 page = "9"

@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/cavalier" },
 ]
+access = [
+  { name = "Varisia", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "83"

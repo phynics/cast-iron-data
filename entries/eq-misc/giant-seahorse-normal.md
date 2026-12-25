@@ -6,6 +6,10 @@ source_ids = ["blood-of-the-sea"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "giant_seahorse_normal", path = "json/equipment_misc2.json" },
 ]
+access = [
+  { who = "ref/race/aquatic-elf", strength = "common" },
+  { who = "ref/race/triton", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-sea"
 page = "19"

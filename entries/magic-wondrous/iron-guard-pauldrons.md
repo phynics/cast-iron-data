@@ -6,6 +6,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "iron_guard_pauldrons", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { name = "Irrisen", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "60"

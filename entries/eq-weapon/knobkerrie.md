@@ -6,6 +6,9 @@ source_ids = ["ranged-tactics-toolbox"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "knobkerrie", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { name = "Zenj", strength = "common" },
+]
 [[sources]]
 publication = "ranged-tactics-toolbox"
 page = "18"

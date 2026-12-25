@@ -6,6 +6,9 @@ source_ids = ["giant-hunters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "smugglers_sling", path = "json/magic_weapon.json" },
 ]
+access = [
+  { name = "Chu Ye", strength = "common" },
+]
 [[sources]]
 publication = "giant-hunters-handbook"
 page = "29"

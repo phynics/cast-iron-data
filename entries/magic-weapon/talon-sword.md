@@ -6,6 +6,9 @@ source_ids = ["andoran-spirit-of-liberty"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "talon_sword", path = "json/magic_weapon2.json" },
 ]
+access = [
+  { who = "ref/rule/aff-vangard", strength = "common" },
+]
 [[sources]]
 publication = "andoran-spirit-of-liberty"
 page = "26"

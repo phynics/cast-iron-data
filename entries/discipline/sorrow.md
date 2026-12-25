@@ -6,6 +6,9 @@ source_ids = ["legacy-of-the-first-world"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sorrow", path = "json/class_ability_disciplines.json" },
 ]
+access = [
+  { who = "ref/faith/the-lost-prince", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-the-first-world"
 page = "22"

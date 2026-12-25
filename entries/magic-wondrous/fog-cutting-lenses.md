@@ -6,6 +6,9 @@ source_ids = ["monster-codex", "pathfinder-4-fortress-of-the-stone-giants", "ris
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "fog_cutting_lenses", path = "json/magic_wondrous_head_headband.json" },
 ]
+access = [
+  { who = "ref/monster/giant-frost-frost-giant", strength = "common" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "69"

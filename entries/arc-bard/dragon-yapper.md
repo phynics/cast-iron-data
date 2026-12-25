@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/bard" },
 ]
+access = [
+  { who = "ref/race/kobold", strength = "typical" },
+]
 [[sources]]
 publication = "monster-codex"
 page = "128"

@@ -11,6 +11,10 @@ relations = [
   { kind = "prerequisite", target = "ref/feat/craft-magic-arms-and-armor", label = "or" },
   { kind = "prerequisite", target = "ref/feat/craft-wondrous-item", label = "or" },
 ]
+access = [
+  { who = "ref/faith/angradd", strength = "common" },
+  { who = "ref/faith/brigh", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-wastes"
 page = "26"

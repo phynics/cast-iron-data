@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "deadly_scratch", path = "json/class_ability_rogue_talents.json" },
 ]
+access = [
+  { who = "ref/race/catfolk", strength = "required" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "92"

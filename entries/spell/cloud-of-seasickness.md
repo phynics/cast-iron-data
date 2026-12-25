@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/stinking-cloud" },
 ]
+access = [
+  { who = "ref/faith/besmara", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-55-the-wormwood-mutiny"
 page = "73"

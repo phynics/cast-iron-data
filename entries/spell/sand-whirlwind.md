@@ -7,6 +7,10 @@ source_ids = ["taldor-echoes-of-glory"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sand_whirlwind", path = "json/spells8.json" },
 ]
+access = [
+  { who = "ref/faith/sarenrae", strength = "common" },
+  { name = "Taldor", strength = "common" },
+]
 [[sources]]
 publication = "taldor-echoes-of-glory"
 page = "25"

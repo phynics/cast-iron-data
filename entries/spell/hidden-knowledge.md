@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "second-darkness-players-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hidden_knowledge", path = "json/spells5.json" },
 ]
+access = [
+  { who = "ref/rule/aff-i-tradition", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "60"

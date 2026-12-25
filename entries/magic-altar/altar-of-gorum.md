@@ -6,6 +6,9 @@ source_ids = ["inner-sea-gods"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "altar_of_gorum", path = "json/magic_altar.json" },
 ]
+access = [
+  { who = "ref/faith/gorum", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "247"

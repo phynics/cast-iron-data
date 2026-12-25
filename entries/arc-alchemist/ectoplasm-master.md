@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/alchemist" },
 ]
+access = [
+  { who = "ref/rule/f-gravepath", strength = "common" },
+]
 [[sources]]
 publication = "haunted-heroes-handbook"
 page = "14"

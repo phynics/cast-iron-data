@@ -6,6 +6,10 @@ source_ids = ["occult-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "enlightenment", path = "json/class_ability_disciplines.json" },
 ]
+access = [
+  { who = "ref/race/samsaran", strength = "common" },
+  { name = "Vudra", strength = "common" },
+]
 [[sources]]
 publication = "occult-origins"
 page = "16"

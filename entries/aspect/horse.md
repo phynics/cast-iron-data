@@ -6,6 +6,9 @@ source_ids = ["heroes-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "horse", path = "json/class_ability_aspects.json" },
 ]
+access = [
+  { name = "Northern Garund", strength = "common" },
+]
 [[sources]]
 publication = "heroes-of-golarion"
 page = "22"

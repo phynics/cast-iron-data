@@ -6,6 +6,9 @@ source_ids = ["legacy-of-the-first-world"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rod_of_the_thriceborn_greater", path = "json/magic_rod.json" },
 ]
+access = [
+  { who = "ref/faith/magdh", strength = "common" },
+]
 [[sources]]
 publication = "legacy-of-the-first-world"
 page = "25"

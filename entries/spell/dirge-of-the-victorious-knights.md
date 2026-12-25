@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "inner-sea-world-guide", "cheliax-empire-of-d
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dirge_of_the_victorious_knights", path = "json/spells3.json" },
 ]
+access = [
+  { who = "ref/rule/aff-lawknights", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "98"

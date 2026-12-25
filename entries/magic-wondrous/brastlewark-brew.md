@@ -6,6 +6,9 @@ source_ids = ["inner-sea-intrigue"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "brastlewark_brew", path = "json/magic_wondrous_slotless01.json" },
 ]
+access = [
+  { name = "Brastlewark", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-intrigue"
 page = "52"

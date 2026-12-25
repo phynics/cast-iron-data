@@ -6,6 +6,9 @@ source_ids = ["adventurers-guide", "pathfinder-society-field-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "wayfinder_shining", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { who = "ref/rule/aff-scholars", strength = "typical" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "148"

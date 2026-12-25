@@ -6,6 +6,9 @@ source_ids = ["blood-of-the-coven"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "hag_called", path = "json/class_ability_disciplines.json" },
 ]
+access = [
+  { who = "ref/race/changeling", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-coven"
 page = "23"

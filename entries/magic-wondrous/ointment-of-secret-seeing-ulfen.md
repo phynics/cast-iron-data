@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ointment_of_secret_seeing_ulfen", path = "json/magic_wondrous_slotless04.json" },
 ]
+access = [
+  { name = "Ulfen", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "233"

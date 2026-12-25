@@ -7,6 +7,9 @@ source_ids = ["inner-sea-gods", "pathfinder-8-seven-days-to-the-grave", "gods-an
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "abadars_truthtelling", path = "json/spells.json" },
 ]
+access = [
+  { who = "ref/faith/abadar", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-gods"
 page = "228"

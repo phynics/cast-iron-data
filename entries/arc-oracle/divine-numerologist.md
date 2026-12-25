@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/oracle" },
 ]
+access = [
+  { name = "Oracular Council of Po Li", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "17"

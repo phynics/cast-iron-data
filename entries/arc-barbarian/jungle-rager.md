@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/barbarian" },
 ]
+access = [
+  { name = "Mwangi", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "39"

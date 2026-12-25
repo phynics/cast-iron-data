@@ -7,6 +7,9 @@ source_ids = ["path-of-the-hellknight"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "gate_breaker", path = "json/feat07.json" },
 ]
+access = [
+  { name = "Order of the Pyre", strength = "common" },
+]
 [[sources]]
 publication = "path-of-the-hellknight"
 page = "38"

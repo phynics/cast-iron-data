@@ -7,6 +7,9 @@ source_ids = ["pathfinder-95-anvil-of-fire"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stoke_the_inner_fire", path = "json/spells9.json" },
 ]
+access = [
+  { who = "ref/faith/zursvaater", strength = "typical" },
+]
 [[sources]]
 publication = "pathfinder-95-anvil-of-fire"
 page = "66"

@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/fighter" },
 ]
+access = [
+  { name = "Osirion", strength = "common" },
+  { name = "Qadira", strength = "common" },
+]
 [[sources]]
 publication = "weapon-masters-handbook"
 page = "27"

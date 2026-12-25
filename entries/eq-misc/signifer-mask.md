@@ -6,6 +6,9 @@ source_ids = ["path-of-the-hellknight", "adventurers-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "signifer_mask", path = "json/equipment_misc3.json" },
 ]
+access = [
+  { who = "ref/rule/aff-lawknights", strength = "typical" },
+]
 [[sources]]
 publication = "path-of-the-hellknight"
 page = "63"

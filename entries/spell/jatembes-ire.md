@@ -7,6 +7,9 @@ source_ids = ["arcane-anthology"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "jatembes_ire", path = "json/spells6.json" },
 ]
+access = [
+  { who = "ref/rule/aff-i-school", strength = "common" },
+]
 [[sources]]
 publication = "arcane-anthology"
 page = "13"

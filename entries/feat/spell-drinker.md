@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "prerequisite", target = "ref/feat/lightning-reflexes", label = "or" },
 ]
+access = [
+  { name = "Sixfold Repentance", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-wastes"
 page = "4"

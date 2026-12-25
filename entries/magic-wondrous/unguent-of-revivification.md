@@ -6,6 +6,9 @@ source_ids = ["inner-sea-world-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "unguent_of_revivification", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { name = "Geb", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "299"

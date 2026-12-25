@@ -6,6 +6,10 @@ source_ids = ["inner-sea-monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "waverider_breastplate", path = "json/magic_armor.json" },
 ]
+access = [
+  { who = "ref/race/gillman", strength = "common" },
+  { name = "Wave Riders", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-monster-codex"
 page = "29"

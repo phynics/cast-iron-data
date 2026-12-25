@@ -6,6 +6,9 @@ source_ids = ["blood-of-shadows"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "mesmerizing_tattoo", path = "json/magic_tattoo.json" },
 ]
+access = [
+  { who = "ref/race/wayang", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-shadows"
 page = "12"

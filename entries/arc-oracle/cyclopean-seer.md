@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/oracle" },
 ]
+access = [
+  { who = "ref/monster/cyclops", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-monster-codex"
 page = "17"

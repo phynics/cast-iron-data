@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/suggestion" },
 ]
+access = [
+  { who = "ref/race/kitsune", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-the-beast"
 page = "14"

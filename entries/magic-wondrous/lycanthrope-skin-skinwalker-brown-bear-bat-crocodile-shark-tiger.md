@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "lycanthrope_skin_skinwalker_brown_bear_bat_crocodile_shark_tiger", path = "json/magic_wondrous_shoulders_wrists.json" },
 ]
+access = [
+  { who = "ref/race/skinwalker", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "233"

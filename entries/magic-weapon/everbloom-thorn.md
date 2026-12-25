@@ -6,6 +6,9 @@ source_ids = ["paths-of-the-righteous"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "everbloom_thorn", path = "json/magic_weapon.json" },
 ]
+access = [
+  { who = "ref/faith/milani", strength = "common" },
+]
 [[sources]]
 publication = "paths-of-the-righteous"
 page = "21"

@@ -7,6 +7,9 @@ source_ids = ["pathfinder-115-trail-of-the-hunted"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "opportunistic_loyalty", path = "json/spells7.json" },
 ]
+access = [
+  { name = "Ironfang Legion", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-115-trail-of-the-hunted"
 page = "75"

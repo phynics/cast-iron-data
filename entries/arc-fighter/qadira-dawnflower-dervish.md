@@ -9,6 +9,10 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/fighter" },
 ]
+access = [
+  { who = "ref/faith/sarenrae", strength = "common" },
+  { name = "Qadira", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-primer"
 page = "25"

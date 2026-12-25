@@ -6,6 +6,9 @@ source_ids = ["distant-realms"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "substantiating_bomb", path = "json/class_ability_discoveries.json" },
 ]
+access = [
+  { name = "Spire's Edge", strength = "common" },
+]
 [[sources]]
 publication = "distant-realms"
 page = "52-53"

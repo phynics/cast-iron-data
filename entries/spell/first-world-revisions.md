@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/ancestral-regression" },
 ]
+access = [
+  { who = "ref/race/wayang", strength = "required" },
+]
 [[sources]]
 publication = "blood-of-shadows"
 page = "11"

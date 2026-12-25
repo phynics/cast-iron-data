@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory-2", "gnomes-of-golarion"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "snarlshield_wooden", path = "json/equipment_armor.json" },
 ]
+access = [
+  { who = "ref/race/gnome", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory-2"
 page = "6"

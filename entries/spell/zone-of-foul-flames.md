@@ -7,6 +7,10 @@ source_ids = ["inner-sea-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "zone_of_foul_flames", path = "json/spells16.json" },
 ]
+access = [
+  { name = "Nidal", strength = "common" },
+  { who = "ref/faith/zon-kuthon", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-magic"
 page = "63"

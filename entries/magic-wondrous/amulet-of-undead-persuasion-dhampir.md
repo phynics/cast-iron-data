@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "amulet_of_undead_persuasion_dhampir", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { who = "ref/race/dhampir", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "228"

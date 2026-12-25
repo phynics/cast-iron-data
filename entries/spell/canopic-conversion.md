@@ -7,6 +7,9 @@ source_ids = ["faction-guide", "osirion-land-of-the-pharaohs"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "canopic_conversion", path = "json/spells2.json" },
 ]
+access = [
+  { name = "Osirion", strength = "common" },
+]
 [[sources]]
 publication = "faction-guide"
 page = "60"

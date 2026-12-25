@@ -6,6 +6,9 @@ source_ids = ["adventurers-armory-2", "faction-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "darkflare", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { who = "ref/rule/aff-lights", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-armory-2"
 page = "25"

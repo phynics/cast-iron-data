@@ -7,6 +7,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "prehensile_pilfer", path = "json/spells14.json" },
 ]
+access = [
+  { who = "ref/race/vanara", strength = "typical" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "207"

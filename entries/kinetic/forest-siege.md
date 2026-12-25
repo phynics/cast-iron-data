@@ -6,6 +6,9 @@ source_ids = ["ultimate-wilderness", "occult-origins"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "forest_siege", path = "json/class_ability_kinetic_talents.json" },
 ]
+access = [
+  { name = "Tian Xia", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "58"

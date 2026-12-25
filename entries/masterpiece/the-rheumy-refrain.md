@@ -6,6 +6,9 @@ source_ids = ["blood-of-fiends"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "the_rheumy_refrain", path = "json/class_ability_bardic_masterpieces.json" },
 ]
+access = [
+  { who = "ref/race/tiefling", strength = "common" },
+]
 [[sources]]
 publication = "blood-of-fiends"
 

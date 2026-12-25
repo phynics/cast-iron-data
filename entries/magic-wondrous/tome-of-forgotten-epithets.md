@@ -6,6 +6,9 @@ source_ids = ["disciples-doctrine"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "tome_of_forgotten_epithets", path = "json/magic_wondrous_slotless06.json" },
 ]
+access = [
+  { name = "Esoteric Order of the Palatine Eye", strength = "common" },
+]
 [[sources]]
 publication = "disciples-doctrine"
 page = "30"

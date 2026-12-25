@@ -7,6 +7,9 @@ source_ids = ["ultimate-wilderness", "blood-of-the-beast"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pouncing_fury", path = "json/spells14.json" },
 ]
+access = [
+  { who = "ref/race/catfolk", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "233"

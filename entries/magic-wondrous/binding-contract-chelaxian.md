@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "binding_contract_chelaxian", path = "json/magic_wondrous_slotless01.json" },
 ]
+access = [
+  { name = "Chelaxian", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "229"

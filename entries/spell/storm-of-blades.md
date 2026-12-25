@@ -7,6 +7,9 @@ source_ids = ["people-of-the-sands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "storm_of_blades", path = "json/spells9.json" },
 ]
+access = [
+  { name = "Keleshite genie binders", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-sands"
 page = "11"

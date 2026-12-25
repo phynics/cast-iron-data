@@ -6,6 +6,10 @@ source_ids = ["daughters-of-fury", "elves-of-golarion", "alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "arrow_raining", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { who = "ref/race/elf", strength = "common" },
+  { name = "Kyonin", strength = "common" },
+]
 [[sources]]
 publication = "daughters-of-fury"
 page = "13"

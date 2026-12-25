@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "eyes_of_mind_reading_android", path = "json/magic_wondrous_eyes_feet_hands.json" },
 ]
+access = [
+  { who = "ref/race/android", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "231"

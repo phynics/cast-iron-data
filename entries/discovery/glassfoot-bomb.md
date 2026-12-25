@@ -6,6 +6,9 @@ source_ids = ["advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "glassfoot_bomb", path = "json/class_ability_discoveries.json" },
 ]
+access = [
+  { who = "ref/race/svirfneblin", strength = "common" },
+]
 [[sources]]
 publication = "advanced-race-guide"
 page = "205"

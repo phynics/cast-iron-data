@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "inner-sea-world-guide", "adventurers-armory
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stoneplate", path = "json/equipment_armor.json" },
 ]
+access = [
+  { name = "Dwarven druids", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "9"

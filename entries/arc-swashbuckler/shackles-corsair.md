@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/swashbuckler" },
 ]
+access = [
+  { name = "Shackles", strength = "common" },
+]
 [[sources]]
 publication = "advanced-class-origins"
 page = "22"

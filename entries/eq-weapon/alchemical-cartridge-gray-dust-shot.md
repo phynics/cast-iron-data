@@ -6,6 +6,9 @@ source_ids = ["ultimate-equipment", "ultimate-combat", "heroes-of-golarion", "pe
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "alchemical_cartridge_gray_dust_shot", path = "json/equipment_weapons2.json" },
 ]
+access = [
+  { name = "Alkenstar", strength = "typical" },
+]
 [[sources]]
 publication = "ultimate-equipment"
 page = "41"

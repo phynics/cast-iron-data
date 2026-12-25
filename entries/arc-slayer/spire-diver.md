@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/slayer" },
 ]
+access = [
+  { name = "Mordant Spire elves", strength = "common" },
+]
 [[sources]]
 publication = "pathfinder-124-city-in-the-deep"
 page = "80"

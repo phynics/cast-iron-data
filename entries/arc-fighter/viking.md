@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/fighter" },
 ]
+access = [
+  { name = "Ulfen", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "51"

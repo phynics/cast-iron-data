@@ -6,6 +6,9 @@ source_ids = ["inner-sea-monster-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "powerless_prophecy", path = "json/class_ability_curses.json" },
 ]
+access = [
+  { who = "ref/monster/cyclops", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-monster-codex"
 page = "17"

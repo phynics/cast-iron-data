@@ -6,6 +6,9 @@ source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "steadfast_urumi", path = "json/magic_weapon.json" },
 ]
+access = [
+  { who = "ref/race/tiefling", strength = "common" },
+]
 [[sources]]
 publication = "inner-sea-combat"
 page = "57"

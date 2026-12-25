@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "variant", target = "ref/spell/reincarnate" },
 ]
+access = [
+  { who = "ref/rule/aff-i-school", strength = "common" },
+]
 [[sources]]
 publication = "arcane-anthology"
 page = "13"

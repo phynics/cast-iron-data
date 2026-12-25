@@ -10,6 +10,10 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/bloodrager" },
 ]
+access = [
+  { name = "Shoanti", strength = "common" },
+  { name = "Bonuwat", strength = "common" },
+]
 [[sources]]
 publication = "monster-summoners-handbook"
 page = "6"

@@ -6,6 +6,10 @@ source_ids = ["the-harrow-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "grig_jig", path = "json/class_ability_rogue_talents.json" },
 ]
+access = [
+  { name = "Sczarni", strength = "common" },
+  { name = "Varisian", strength = "common" },
+]
 [[sources]]
 publication = "the-harrow-handbook"
 page = "20"

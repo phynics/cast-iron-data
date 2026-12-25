@@ -6,6 +6,9 @@ source_ids = ["inner-sea-races"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "scarf_of_glorious_histories_varisian", path = "json/magic_wondrous_neck.json" },
 ]
+access = [
+  { name = "Varisian", strength = "typical" },
+]
 [[sources]]
 publication = "inner-sea-races"
 page = "233"

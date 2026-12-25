@@ -7,6 +7,12 @@ source_ids = ["martial-arts-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "stick_fighting_counter", path = "json/feat15.json" },
 ]
+access = [
+  { name = "Tian Xia", strength = "common" },
+  { name = "Mwangi", strength = "common" },
+  { name = "Osirion", strength = "common" },
+  { name = "Vudrani", strength = "common" },
+]
 [[sources]]
 publication = "martial-arts-handbook"
 page = "12"

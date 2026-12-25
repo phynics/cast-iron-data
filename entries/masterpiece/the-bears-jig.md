@@ -6,6 +6,9 @@ source_ids = ["people-of-the-river"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "the_bears_jig", path = "json/class_ability_bardic_masterpieces.json" },
 ]
+access = [
+  { name = "Pitax", strength = "common" },
+]
 [[sources]]
 publication = "people-of-the-river"
 

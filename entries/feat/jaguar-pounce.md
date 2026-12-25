@@ -7,6 +7,10 @@ source_ids = ["ultimate-wilderness", "sargava-the-lost-colony"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "jaguar_pounce", path = "json/feat09.json" },
 ]
+access = [
+  { name = "Mwangi", strength = "common" },
+  { name = "Sargava", strength = "common" },
+]
 [[sources]]
 publication = "ultimate-wilderness"
 page = "115"

@@ -7,6 +7,9 @@ source_ids = ["healers-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "inspiring_recovery", path = "json/spells14.json" },
 ]
+access = [
+  { name = "Priests of healing deities", strength = "common" },
+]
 [[sources]]
 publication = "healers-handbook"
 page = "9"

@@ -7,6 +7,9 @@ source_ids = ["book-of-the-damned", "book-of-the-damned-volume-1-princes-of-dark
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sacrifice", path = "json/spells8.json" },
 ]
+access = [
+  { name = "Diabolists", strength = "common" },
+]
 [[sources]]
 publication = "book-of-the-damned"
 page = "185"

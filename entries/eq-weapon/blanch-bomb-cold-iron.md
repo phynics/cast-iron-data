@@ -6,6 +6,9 @@ source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blanch_bomb_cold_iron", path = "json/equipment_weapons.json" },
 ]
+access = [
+  { name = "Thuvia", strength = "common" },
+]
 [[sources]]
 publication = "alchemy-manual"
 page = "27"

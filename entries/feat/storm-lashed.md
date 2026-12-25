@@ -7,6 +7,9 @@ source_ids = ["adventurers-guide", "pathfinder-campaign-setting", "inner-sea-wor
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "storm_lashed", path = "json/feat15.json" },
 ]
+access = [
+  { who = "ref/rule/aff-storms", strength = "common" },
+]
 [[sources]]
 publication = "adventurers-guide"
 page = "184"
