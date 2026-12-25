@@ -28,7 +28,8 @@ kind = "none"
 
 ## Undersized Weapons (Ex)
 
-The creature uses manufactured weapons as if it were one size category smaller than it is.
+The creature uses manufactured weapons as if it were one size category smaller than the creature's
+actual size.
 
 **Format:** undersized weapons
 
