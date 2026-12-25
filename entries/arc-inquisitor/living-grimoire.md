@@ -66,9 +66,10 @@ his spell DCs, [bonus spells](ref/rule/determine-bonuses) per day, modifier on c
 and so on), and to determine the effects and number of uses of his domain powers.
 
 The living grimoire receives the same number of spell slots per day as a
-[warpriest](ref/class/warpriest) of his inquisitor level, and receives bonus spells per day if he
-has a high Intelligence score. He must choose and prepare his spells ahead of time by choosing a
-time each day for 1 hour of quiet contemplation while he studies his holy book.
+[warpriest](ref/class/warpriest) of his inquisitor level, and receives
+[bonus spells per day](ref/rule/determine-bonuses) if he has a high Intelligence score. He must
+choose and prepare his spells ahead of time by choosing a time each day for 1 hour of quiet
+contemplation while he studies his holy book.
 
 At 1st level, the living grimoire's holy book contains all 0-level inquisitor spells plus three
 1st-level inquisitor spells of his choice. He also selects a number of additional 1st-level
