@@ -91,6 +91,7 @@ Combat maneuver defense: 64 (66 vs. sunder)
 Feats: Ability Focus (water jet), Cleave, Great Cleave, Greater Sunder, Greater Vital Strike, Improved Critical (bite, water jet), Improved Iron Will, Improved Sunder, Improved Vital Strike, Iron Will, Lightning Reflexes, Power Attack, Skill Focus (Perception), Vital Strike
 Skills: Perception +34, Stealth -13, Survival +18, Swim +30
 Racial Modifiers: +10 Perception
+Languages: Aklo (cannot speak)
 Special qualities: [amphibious](ref/umr/amphibious)
 :::
 

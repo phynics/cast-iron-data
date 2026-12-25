@@ -82,7 +82,7 @@ Combat maneuver bonus: +9
 Combat maneuver defense: 22 (can't be tripped)
 Feats: Defensive Combat Training, Dodge, Iron Will, Mobility, Weapon Finesse
 Skills: Bluff +10, Diplomacy +5, Fly +25, Perception +11, Sense Motive +11, Stealth +15
-Languages: Aklo (can't speak); [telepathy](ref/umr/telepathy) 100 ft.
+Languages: Aklo (cannot speak); [telepathy](ref/umr/telepathy) 100 ft.
 :::
 
 ### Ecology
