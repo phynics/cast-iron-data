@@ -3,7 +3,7 @@ id = "ref/carried/technology-guide/rules/hazards-and-artifacts/artifical-intelli
 kind = "creature"
 title = "Analyst AI"
 source_ids = ["technology-guide"]
-section = ["Rules", "Hazards and Artifacts", "Artifical Intelligence", "Artificial Intelligences", "Sample AIs"]
+section = ["Rules", "Hazards and Artifacts", "Artificial Intelligences", "Sample AIs"]
 tags = ["intelligence", "artificial"]
 provenance = [
   { dataset = "psrd-data", record = "pfsrd://Technology Guide/Rules/Hazards and Artifacts/Artifical Intelligence/Artificial Intelligences/Sample AIs/Analyst AI", path = "technology_guide/creature/analyst_ai.json" },

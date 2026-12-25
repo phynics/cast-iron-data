@@ -19,7 +19,7 @@ title = "Hazards"
 
 ::: entry-link
 target = "ref/carried/technology-guide/rules/hazards-and-artifacts/artifical-intelligence"
-title = "Artificial Intelligence"
+title = "Artificial Intelligences"
 :::
 
 ::: entry-link

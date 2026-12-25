@@ -1,7 +1,7 @@
 +++
 id = "ref/eq-misc/artifical-gills"
 kind = "item"
-title = "Artifical gills"
+title = "Artificial gills"
 source_ids = ["blood-of-the-sea"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "artifical_gills", path = "json/equipment_misc.json" },

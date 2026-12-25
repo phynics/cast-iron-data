@@ -66,9 +66,10 @@ explosive is treated as if the explosive were a complex trap, and takes 2d4 roun
 ## Linguistics (Int; Trained Only) {#linguistics}
 
 A character with the Technologist feat can attempt a Linguistics check to decipher certain complex
-messages that appear in Numerian ruins. Note that many of these messages are written in Androffan.
-This language is spoken outside of Numeria only rarely, and even within its borders, the Technic
-League has tried (quite unsuccessfully) to keep it a secret language.
+messages that appear in Numerian ruins. Note that many of these messages are written in the native
+language of the crashed starship's crew, Androffan. This language is spoken outside of Numeria only
+rarely, and even within its borders, the Technic League has tried (quite unsuccessfully) to keep it
+a secret language.
 
 ### Androffan {#androffan}
 

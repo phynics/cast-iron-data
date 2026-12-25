@@ -153,7 +153,7 @@ title = "Technomancy"
 entry = "ref/spell/technomancy"
 
 [[books.chapters.children]]
-title = "Archtypes"
+title = "Archetypes"
 entry = "ref/carried/technology-guide/rules/technology-in-the-world/archtypes"
 
 [[books.chapters.children.children]]
@@ -1293,7 +1293,7 @@ title = "Skymetals"
 entry = "ref/eq-material/skymetal"
 
 [[books.chapters.children]]
-title = "Artifical Intelligence"
+title = "Artificial Intelligences"
 entry = "ref/carried/technology-guide/rules/hazards-and-artifacts/artifical-intelligence"
 
 [[books.chapters.children.children]]
