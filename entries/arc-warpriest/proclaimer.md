@@ -24,6 +24,7 @@ features = [
 trades = [
   { replaces = "Sacred armor", feature = "sacred-armor", by = ["cleanser-of-evil"] },
   { replaces = "Channel energy", feature = "channel-energy", by = ["zone-of-sanctification"] },
+  { alters = "Alignment", feature = "alignment", by = ["righteous-oath"] },
   { alters = "Spellcasting", feature = "spells", by = ["righteous-oath"] },
   { alters = "Fervor", feature = "fervor", by = ["cleanser-of-evil"] },
 ]

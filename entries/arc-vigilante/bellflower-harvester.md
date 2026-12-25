@@ -30,6 +30,7 @@ trades = [
   { replaces = "Vigilante specialization", feature = "vigilante-specialization", by = ["crop-vigilance"] },
   { replaces = "Social talent gained at 1st level", feature = "social-talent", levels = [1], by = ["obsequious"] },
   { replaces = "Vigilante talent gained at 2nd level", feature = "vigilante-talent", levels = [2], by = ["tend-the-garden"] },
+  { alters = "Alignment", feature = "alignment", by = ["rebellious-identity"] },
   { alters = "Dual identity", feature = "dual-identity", by = ["rebellious-identity"] },
 ]
 +++
