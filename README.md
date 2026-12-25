@@ -84,13 +84,25 @@ workflow runs both.
 A frozen version of the corpus is a Git tag named `vX.Y.Z`. Cast Iron pins a tag by its commit and
 by a SHA-256 tree hash over the extracted files (`sources/corpus.toml` in Cast Iron), so a build
 always reads the same content. The archive bytes are not pinned, because GitHub does not promise
-that a generated archive stays byte-identical. Tags are never moved. A fix ships as a new tag. Until
-the data set is declared v1, every tag is the next `v0.1.N`, whatever it changes: entry corrections,
-added or retired entries (a retired id stays an alias), and corpus format changes (`corpus.toml`
-`format`; format 3 shipped in `v0.1.36`, format 4 in `v0.1.45`). The data set becomes v1 when its
-open issues are closed and the planned checks are done; the maintainer declares it. Its number is
-not linked to the version of the app. The tag message says what changed, and Cast Iron's pin reads
-the format from `corpus.toml`.
+that a generated archive stays byte-identical. Tags are never moved. A fix ships as a new tag.
+
+The maintainer declared the data set v1 on 2026-12-25; `v1.0.0` is its first tag. From there on, the
+number says what a new tag changes:
+
+- The last number goes up for corrections of entries (`v1.0.1`).
+- The middle number goes up for new entries or books, retired entries (a retired id stays an alias),
+  and new kinds of facts that the current `format` allows (`v1.1.0`).
+- The first number goes up for a new corpus format, `format` in `corpus.toml` (`v2.0.0`).
+
+When a number goes up, the numbers after it start again at 0.
+
+The number is not linked to the version of the app. The tag message says what changed, and Cast
+Iron's pin reads the format from `corpus.toml`. Before v1, every tag was the next `v0.1.N`, whatever
+it changed; format 3 shipped in `v0.1.36`, format 4 in `v0.1.45`.
+
+v1 does not mean that no mistake is left. A mistake found later is corrected in a new tag. The
+`access` marks in particular come from a search of the books: a missing mark does not prove that
+print has no limit.
 
 The first tag, `v0.1.0`, is the corpus exactly as it was exported from Cast Iron.
 
