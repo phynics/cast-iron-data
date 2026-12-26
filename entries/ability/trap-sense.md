@@ -8,11 +8,14 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "69"
 [[sources]]
 publication = "advanced-class-guide"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Bonus on Reflex saves against traps. Dodge bonus to AC against traps.", written = true }
 +++
 
 This is an intuitive sense that alerts a character to danger from traps, giving her a bonus on

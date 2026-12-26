@@ -8,9 +8,12 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "51"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Can pass through natural areas without a trail.", written = true }
 +++
 
 Starting at 3rd level, a [druid](ref/class/druid) leaves no trail in natural surroundings and cannot

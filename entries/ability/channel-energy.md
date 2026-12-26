@@ -20,7 +20,9 @@ publication = "advanced-class-guide"
 page = "62-63"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Releases a burst that heals or harms. A Will save halves the damage.", written = true }
 +++
 
 ## Cleric (Core Rulebook page 40)

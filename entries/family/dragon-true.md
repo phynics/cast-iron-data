@@ -141,9 +141,9 @@ descriptions. A dragon can use its breath weapon when it is grappling or being g
 
 ### Additional Dragon Rules
 
-**Dragon Senses (Ex):** Dragons have [darkvision](ref/rule/darkvision) 120 ft. and
-[blindsense](ref/umr/blindsense) 60 ft. They see four times as well as a human in dim light and
-twice as well in normal light.
+**[Dragon Senses](ref/ability/dragon-senses) (Ex):** Dragons have [darkvision](ref/rule/darkvision)
+120 ft. and [blindsense](ref/umr/blindsense) 60 ft. They see four times as well as a human in dim
+light and twice as well in normal light.
 
 **Frightful Presence (Ex):** A dragon's [frightful presence](ref/umr/frightful-presence) has a range
 equal to 30 feet × the dragon's age category, but otherwise functions as detailed in the Universal

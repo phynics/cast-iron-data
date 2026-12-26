@@ -31,8 +31,8 @@ Weight: -
 These amulets are fashioned of finely worked silver and depict an overflowing tankard. Once per day,
 when the wearer of an amulet of courage is affected by a magical or supernatural fear effect, the
 amulet casts _[remove fear](ref/spell/remove-fear)_ on the wearer. In addition, if the wearer of the
-amulet has the bravery class feature, she increases the bonus she receives on Will saves against
-fear by 1.
+amulet has the [bravery](ref/ability/bravery) class feature, she increases the bonus she receives on
+Will saves against fear by 1.
 
 ### Construction
 

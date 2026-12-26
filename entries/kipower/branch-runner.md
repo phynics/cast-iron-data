@@ -19,7 +19,8 @@ group = "ki-power"
 ability_type = "Ex, Su"
 +++
 
-A monk with this ability adds half the base speed bonus from his fast movement ability to his racial
-climb speed. In addition, when he uses the [sudden speed](ref/kipower/sudden-speed) ki power, he
-adds the base speed bonus from that ki power to his racial climb speed for 1 round. The monk must
-have the [sudden speed](ref/kipower/sudden-speed) ki power before selecting branch runner.
+A monk with this ability adds half the base speed bonus from his
+[fast movement](ref/ability/fast-movement) ability to his racial climb speed. In addition, when he
+uses the [sudden speed](ref/kipower/sudden-speed) ki power, he adds the base speed bonus from that
+ki power to his racial climb speed for 1 round. The monk must have the
+[sudden speed](ref/kipower/sudden-speed) ki power before selecting branch runner.

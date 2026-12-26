@@ -8,9 +8,12 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "64"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Bonus on weapon attack and damage rolls against chosen foes. Also aids some skill checks.", written = true }
 +++
 
 At 1st level, a [ranger](ref/class/ranger) selects a creature type from the options below. He gains

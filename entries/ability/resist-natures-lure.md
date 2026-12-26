@@ -8,9 +8,12 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "51"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "+4 on saves against fey spell-like and supernatural abilities and some plant effects.", written = true }
 +++
 
 Starting at 4th level, a druid gains a +4 bonus on saving throws against the spell-like and

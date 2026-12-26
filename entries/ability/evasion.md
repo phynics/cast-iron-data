@@ -8,9 +8,12 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "68"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "A successful Reflex save for half damage negates the damage. No benefit while helpless.", written = true }
 +++
 
 A character with evasion can avoid damage from many area-effect attacks. If they succeed at a Reflex

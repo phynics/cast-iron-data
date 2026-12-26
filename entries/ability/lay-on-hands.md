@@ -8,9 +8,12 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "61"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Touch heals wounds or damages undead. Healing oneself is a swift action.", written = true }
 +++
 
 Beginning at 2nd level, a [paladin](ref/class/paladin) can heal wounds (her own or those of others)

@@ -8,9 +8,12 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "65"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Bonus on initiative and some checks in chosen terrain. Can travel without a trail there.", written = true }
 +++
 
 At 3rd level, a [ranger](ref/class/ranger) may select a type of terrain from the Favored Terrains

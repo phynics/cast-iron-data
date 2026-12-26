@@ -8,9 +8,12 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "69"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Prevents flanking except by attackers with enough extra levels in a sneak attack class.", written = true }
 +++
 
 A character with this ability can no longer be flanked. This defense denies rogues (or other classes

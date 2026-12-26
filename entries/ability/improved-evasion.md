@@ -8,9 +8,12 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "59"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "When a Reflex save would halve damage, takes half on a failure and none on a success.", written = true }
 +++
 
 This is an improved version of [evasion](ref/ability/evasion). The character still takes no damage
