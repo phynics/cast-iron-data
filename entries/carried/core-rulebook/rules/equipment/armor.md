@@ -509,84 +509,11 @@ title = "Masterwork Armor"
 
 ## Armor for Unusual Creatures {#armor-for-unusual-creatures}
 
-Armor and shields for unusually big creatures, unusually little creatures, and nonhumanoid creatures
-(such as horses) have different costs and weights from those given on Table: Armor and Shields.
-Refer to the appropriate line on Table: Armor for Unusual Creatures and apply the multipliers to
-cost and weight for the armor type in question.
-
 ### Table: Armor for Unusual Creatures {#table-armor-for-unusual-creatures}
 
-::: table
-caption = "Table: Armor for Unusual Creatures"
-head = [
-  [
-    { text = "Size", header = true, rowspan = 2 },
-    { text = "Humanoid", header = true, colspan = 2 },
-    { text = "Nonhumanoid", header = true, colspan = 2 },
-  ],
-  [
-    { text = "Cost", header = true },
-    { text = "Weight", header = true },
-    { text = "Cost", header = true },
-    { text = "Weight", header = true },
-  ],
-]
-body = [
-  [
-    { text = "Tiny or smaller\\*" },
-    { text = "×1/2" },
-    { text = "×1/10" },
-    { text = "×1" },
-    { text = "×1/10" },
-  ],
-  [
-    { text = "Small" },
-    { text = "×1" },
-    { text = "×1/2" },
-    { text = "×2" },
-    { text = "×1/2" },
-  ],
-  [
-    { text = "Medium" },
-    { text = "×1" },
-    { text = "×1" },
-    { text = "×2" },
-    { text = "×1" },
-  ],
-  [
-    { text = "Large" },
-    { text = "×2" },
-    { text = "×2" },
-    { text = "×4" },
-    { text = "×2" },
-  ],
-  [
-    { text = "Huge" },
-    { text = "×4" },
-    { text = "×5" },
-    { text = "×8" },
-    { text = "×5" },
-  ],
-  [
-    { text = "Gargantuan" },
-    { text = "×8" },
-    { text = "×8" },
-    { text = "×16" },
-    { text = "×8" },
-  ],
-  [
-    { text = "Colossal" },
-    { text = "×16" },
-    { text = "×12" },
-    { text = "×32" },
-    { text = "×12" },
-  ],
-]
-foot = [
-  [
-    { text = "\\*Divide armor bonus by 2.", colspan = 5 },
-  ],
-]
+::: entry-link
+target = "ref/rule/armor-for-unusual-creatures"
+title = "Armor for Unusual Creatures"
 :::
 
 ## Getting Into and Out of Armor {#getting-into-and-out-of-armor}

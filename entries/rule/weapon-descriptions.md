@@ -17,6 +17,9 @@ page = "137"
 kind = "none"
 +++
 
+Here is the format for weapon entries (given as column headings on
+[Table 6-4](ref/rule/weapons-table)).
+
 ### Cost {#cost}
 
 This value is the weapon's cost in gold pieces (gp) or silver pieces (sp). The cost includes

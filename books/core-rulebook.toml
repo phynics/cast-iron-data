@@ -1485,7 +1485,7 @@ title = "Weapons"
 entry = "ref/rule/weapons"
 
 [[books.chapters.children.children]]
-title = "Weapon Tables"
+title = "Weapon Categories and Qualities"
 entry = "ref/carried/core-rulebook/rules/equipment/weapons"
 
 [[books.chapters.children.children.children]]
@@ -1497,6 +1497,10 @@ title = "Weapon Encumbrance and Size"
 entry = "ref/rule/weapon-encumbrance"
 
 [[books.chapters.children.children.children]]
+title = "Table 6-4: Weapons"
+entry = "ref/rule/weapons-table"
+
+[[books.chapters.children.children.children]]
 title = "Weapon Qualities"
 entry = "ref/rule/weapon-descriptions"
 
@@ -1506,6 +1510,7 @@ entry = "ref/rule/weapon-special-features"
 
 [[books.chapters.children.children.children]]
 title = "Weapon Descriptions"
+entry = "ref/rule/core-weapon-descriptions"
 anchor = "weapon-descriptions"
 
 [[books.chapters.children.children.children.children]]
@@ -1935,6 +1940,10 @@ entry = "ref/eq-armor/studded-leather"
 [[books.chapters.children.children.children]]
 title = "Masterwork Armor"
 entry = "ref/rule/masterwork-armor"
+
+[[books.chapters.children.children.children]]
+title = "Armor for Unusual Creatures"
+entry = "ref/rule/armor-for-unusual-creatures"
 
 [[books.chapters.children.children.children]]
 title = "Getting Into and Out of Armor"
