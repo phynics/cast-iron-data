@@ -8,9 +8,12 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "68"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Bonus on Perception checks to locate traps and on Disable Device checks. Can disarm magic traps.", written = true }
 +++
 
 A [rogue](ref/class/rogue) or [investigator](ref/class/investigator) adds 1/2 her level to

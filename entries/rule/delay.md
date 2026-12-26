@@ -23,9 +23,11 @@ and act then, thus fixing your new initiative count at that point.
 You never get back the time you spend waiting to see what's going to happen. You also can't
 interrupt anyone else's action (as you can with a readied action).
 
-**Initiative Consequences of Delaying:** Your initiative result becomes the count on which you took
-the delayed action. If you come to your next action and have not yet performed an action, you don't
-get to take a delayed action (though you can delay again).
+## Initiative Consequences of Delaying
+
+Your initiative result becomes the count on which you took the delayed action. If you come to your
+next action and have not yet performed an action, you don't get to take a delayed action (though you
+can delay again).
 
 If you take a delayed action in the next round, before your regular turn comes up, your initiative
 count rises to that new point in the order of battle, and you do not get your regular action that

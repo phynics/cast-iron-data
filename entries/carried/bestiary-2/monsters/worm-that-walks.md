@@ -60,8 +60,8 @@ Conjurer spells prepared: (CL 13th; concentration +18)\
 3rd-_[dispel magic](ref/spell/dispel-magic)_, _[fly](ref/spell/fly)_, _[protection from energy](ref/spell/protection-from-energy)_, _[slow](ref/spell/slow)_ (DC 18), _[stinking cloud](ref/spell/stinking-cloud)_ (DC 18), _[summon monster III](ref/spell/summon-monster-3)_\
 2nd-_[acid arrow](ref/spell/acid-arrow)_, _[detect thoughts](ref/spell/detect-thoughts)_ (DC 17), _[fog cloud](ref/spell/fog-cloud)_, _[glitterdust](ref/spell/glitterdust)_ (DC 17), _invisibility_, _[summon swarm](ref/spell/summon-swarm)_\
 1st-_[charm person](ref/spell/charm-person)_ (DC 16), _[feather fall](ref/spell/feather-fall)_, _[grease](ref/spell/grease)_ (DC 16), _[obscuring mist](ref/spell/obscuring-mist)_, _[protection from good](ref/spell/protection-from-good)_, _[reduce person](ref/spell/reduce-person)_ (DC 16), _[shield](ref/spell/shield)_\
-0 (at will)—_[detect magic](ref/spell/detect-magic)_, _[mage hand](ref/spell/mage-hand)_, _[prestidigitation](ref/spell/prestidigitation)_, _[read magic](ref/spell/read-magic)_\
-**Opposition Schools** Evocation, Necromancy
+0 (at will)—_[detect magic](ref/spell/detect-magic)_, _[mage hand](ref/spell/mage-hand)_, _[prestidigitation](ref/spell/prestidigitation)_, _[read magic](ref/spell/read-magic)_
+Opposition Schools: Evocation, Necromancy
 Ability Scores: Str 8, Dex 18, Con 17, Int 20, Wis 12, Cha 10
 Base Atk: +6
 CMB: +5 (+13 grapple)

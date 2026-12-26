@@ -8,9 +8,12 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "69"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Cannot be caught flat-footed. Keeps Dex to AC against invisible attackers.", written = true }
 +++
 
 A character with this ability can react to danger before their senses would normally allow them to

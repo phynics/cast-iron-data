@@ -33,7 +33,7 @@ hp: 153 (20d8+60)
 Fort: +18
 Ref: +18
 Will: +23; +2 vs. enchantments
-Defensive Abilities: improved [evasion](ref/ability/evasion)
+Defensive Abilities: [improved evasion](ref/ability/improved-evasion)
 DR: 10/chaotic
 Immune: disease, poison
 SR: 30

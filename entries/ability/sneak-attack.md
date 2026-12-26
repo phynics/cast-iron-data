@@ -8,11 +8,14 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "68"
 [[sources]]
 publication = "ultimate-combat"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Extra damage when flanking or when the target is denied its Dex bonus to AC.", written = true }
 +++
 
 Sneak Attack is a signature ability of the [rogue](ref/class/rogue) (and

@@ -180,6 +180,14 @@ entry = "ref/carried/core-rulebook/rules/getting-started/generating-a-character"
 title = "Ability Scores"
 entry = "ref/rule/ability-scores"
 
+[[books.chapters.children.children]]
+title = "Generating Ability Scores"
+entry = "ref/rule/generating-ability-scores"
+
+[[books.chapters.children.children]]
+title = "Determine Bonuses"
+entry = "ref/rule/determine-bonuses"
+
 [[books.chapters.children]]
 title = "The Abilities"
 entry = "ref/rule/the-abilities"
@@ -546,13 +554,17 @@ entry = "ref/rule/classes"
 title = "Character Advancement"
 entry = "ref/rule/character-advancement"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Advancing Your Character"
 entry = "ref/rule/advancing-your-character"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Multiclassing"
 entry = "ref/rule/multiclassing"
+
+[[books.chapters.children.children]]
+title = "Favored Class"
+entry = "ref/rule/favored-class"
 
 [[books.chapters.children]]
 title = "Barbarian"
@@ -598,6 +610,10 @@ entry = "ref/class/sorcerer"
 title = "Wizard"
 entry = "ref/class/wizard"
 
+[[books.chapters.children]]
+title = "Arcane Spells and Armor"
+entry = "ref/rule/arcane-spells-and-armor"
+
 [[books.chapters]]
 title = "Skills"
 
@@ -606,12 +622,24 @@ title = "Using Skills"
 entry = "ref/carried/core-rulebook/rules/using-skills"
 
 [[books.chapters.children.children]]
+title = "Acquiring Skills"
+entry = "ref/carried/core-rulebook/rules/using-skills/acquiring-skills"
+
+[[books.chapters.children.children.children]]
 title = "Skills"
 entry = "ref/rule/skills"
 
-[[books.chapters.children.children]]
-title = "Acquiring Skills"
-entry = "ref/carried/core-rulebook/rules/using-skills/acquiring-skills"
+[[books.chapters.children.children.children.children]]
+title = "Skill Checks"
+entry = "ref/rule/skill-checks"
+
+[[books.chapters.children.children.children.children]]
+title = "Taking 10 and Taking 20"
+entry = "ref/rule/taking-10-and-taking-20"
+
+[[books.chapters.children.children.children.children]]
+title = "Aid Another"
+entry = "ref/rule/aid-another"
 
 [[books.chapters.children.children]]
 title = "Skill Descriptions"
@@ -733,6 +761,10 @@ title = "Prerequisites"
 entry = "ref/carried/core-rulebook/rules/feats/prerequisites"
 
 [[books.chapters.children.children]]
+title = "Basic Feat Types"
+entry = "ref/rule/feats-basic"
+
+[[books.chapters.children.children.children]]
 title = "Types of Feats"
 entry = "ref/carried/core-rulebook/rules/feats/types-of-feats"
 
@@ -1450,427 +1482,472 @@ entry = "ref/rule/wealth-and-money"
 
 [[books.chapters.children]]
 title = "Weapons"
-entry = "ref/carried/core-rulebook/rules/equipment/weapons"
+entry = "ref/rule/weapons"
 
 [[books.chapters.children.children]]
-title = "Weapon Descriptions"
-anchor = "weapon-descriptions"
+title = "Weapon Categories and Qualities"
+entry = "ref/carried/core-rulebook/rules/equipment/weapons"
 
 [[books.chapters.children.children.children]]
+title = "Weapon Types"
+entry = "ref/rule/weapon-types"
+
+[[books.chapters.children.children.children]]
+title = "Weapon Encumbrance and Size"
+entry = "ref/rule/weapon-encumbrance"
+
+[[books.chapters.children.children.children]]
+title = "Table 6-4: Weapons"
+entry = "ref/rule/weapons-table"
+
+[[books.chapters.children.children.children]]
+title = "Weapon Qualities"
+entry = "ref/rule/weapon-descriptions"
+
+[[books.chapters.children.children.children]]
+title = "Weapon Special Features"
+entry = "ref/rule/weapon-special-features"
+
+[[books.chapters.children.children.children]]
+title = "Weapon Descriptions"
+entry = "ref/rule/core-weapon-descriptions"
+anchor = "weapon-descriptions"
+
+[[books.chapters.children.children.children.children]]
 title = "Arrows"
 entry = "ref/carried/core-rulebook/rules/equipment/weapons/weapon-descriptions/arrows"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Axe, Orc Double"
 entry = "ref/eq-weapon/orc-double-axe"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Battleaxe"
 entry = "ref/eq-weapon/battleaxe"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Blowgun"
 entry = "ref/eq-weapon/blowgun"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Blowgun Darts"
 entry = "ref/eq-weapon/blowgun-darts"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Bolas"
 entry = "ref/eq-weapon/bolas"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Bolts"
 entry = "ref/carried/core-rulebook/rules/equipment/weapons/weapon-descriptions/bolts"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Bullets, Sling"
 entry = "ref/eq-weapon/sling-bullets"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Chain, Spiked"
 entry = "ref/eq-weapon/spiked-chain"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Club"
 entry = "ref/eq-weapon/club"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Crossbow, Hand"
 entry = "ref/eq-weapon/hand-crossbow"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Crossbow, Heavy"
 entry = "ref/eq-weapon/heavy-crossbow"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Crossbow, Light"
 entry = "ref/eq-weapon/light-crossbow"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Crossbow, Repeating Heavy"
 entry = "ref/eq-weapon/repeating-heavy-crossbow"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Crossbow, Repeating Light"
 entry = "ref/eq-weapon/repeating-light-crossbow"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Curve Blade, Elven"
 entry = "ref/eq-weapon/elven-curve-blade"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Dagger"
 entry = "ref/eq-weapon/dagger"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Dagger, Punching"
 entry = "ref/eq-weapon/punching-dagger"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Dart"
 entry = "ref/eq-weapon/dart"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Falchion"
 entry = "ref/eq-weapon/falchion"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Flail"
 entry = "ref/carried/core-rulebook/rules/equipment/weapons/weapon-descriptions/flail"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Flail, Dire"
 entry = "ref/eq-weapon/dire-flail"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Flail, Heavy"
 entry = "ref/eq-weapon/heavy-flail"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Gauntlet"
 entry = "ref/eq-weapon/gauntlet"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Gauntlet, Spiked"
 entry = "ref/eq-weapon/spiked-gauntlet"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Glaive"
 entry = "ref/eq-weapon/glaive"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Greataxe"
 entry = "ref/eq-weapon/greataxe"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Greatclub"
 entry = "ref/eq-weapon/greatclub"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Greatsword"
 entry = "ref/eq-weapon/greatsword"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Guisarme"
 entry = "ref/eq-weapon/guisarme"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Halberd"
 entry = "ref/eq-weapon/halberd"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Hammer, Gnome Hooked"
 entry = "ref/eq-weapon/gnome-hooked-hammer"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Handaxe"
 entry = "ref/eq-weapon/handaxe"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Heavy Pick"
 entry = "ref/eq-weapon/heavy-pick"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Javelin"
 entry = "ref/eq-weapon/javelin"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Kama"
 entry = "ref/eq-weapon/kama"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Kukri"
 entry = "ref/eq-weapon/kukri"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Lance"
 entry = "ref/eq-weapon/lance"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Light Hammer"
 entry = "ref/eq-weapon/light-hammer"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Light Pick"
 entry = "ref/eq-weapon/light-pick"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Longbow"
 entry = "ref/eq-weapon/longbow"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Longbow, Composite"
 entry = "ref/eq-weapon/composite-longbow"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Longspear"
 entry = "ref/eq-weapon/longspear"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Longsword"
 entry = "ref/eq-weapon/longsword"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Mace"
 entry = "ref/carried/core-rulebook/rules/equipment/weapons/weapon-descriptions/mace"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Mace, Heavy"
 entry = "ref/eq-weapon/heavy-mace"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Morningstar"
 entry = "ref/eq-weapon/morningstar"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Net"
 entry = "ref/eq-weapon/net"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Nunchaku"
 entry = "ref/eq-weapon/nunchaku"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Quarterstaff"
 entry = "ref/eq-weapon/quarterstaff"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ranseur"
 entry = "ref/eq-weapon/ranseur"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rapier"
 entry = "ref/eq-weapon/rapier"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Sai"
 entry = "ref/eq-weapon/sai"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Sap"
 entry = "ref/eq-weapon/sap"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Scimitar"
 entry = "ref/eq-weapon/scimitar"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Scythe"
 entry = "ref/eq-weapon/scythe"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Shield, Heavy"
 entry = "ref/carried/core-rulebook/rules/equipment/weapons/weapon-descriptions/shield/heavy"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Shield, Light"
 entry = "ref/carried/core-rulebook/rules/equipment/weapons/weapon-descriptions/shield/light"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Shortbow"
 entry = "ref/eq-weapon/shortbow"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Shortbow, Composite"
 entry = "ref/eq-weapon/composite-shortbow"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Shortspear"
 entry = "ref/eq-weapon/shortspear"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Shortsword"
 entry = "ref/carried/core-rulebook/rules/equipment/weapons/weapon-descriptions/shortsword"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Shuriken"
 entry = "ref/eq-weapon/shuriken"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Siangham"
 entry = "ref/eq-weapon/siangham"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Sickle"
 entry = "ref/eq-weapon/sickle"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Sling"
 entry = "ref/eq-weapon/sling"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Sling Staff, Halfling"
 entry = "ref/eq-weapon/halfling-sling-staff"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Spear"
 entry = "ref/eq-weapon/spear"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Spiked Armor"
 entry = "ref/carried/core-rulebook/rules/equipment/weapons/weapon-descriptions/spiked-armor"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Spiked Shield, Heavy"
 entry = "ref/carried/core-rulebook/rules/equipment/weapons/weapon-descriptions/spiked-shield/heavy"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Spiked Shield, Light"
 entry = "ref/carried/core-rulebook/rules/equipment/weapons/weapon-descriptions/spiked-shield/light"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Starknife"
 entry = "ref/eq-weapon/starknife"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Strike, Unarmed"
 entry = "ref/carried/core-rulebook/rules/equipment/weapons/weapon-descriptions/strike/unarmed"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Sword, Bastard"
 entry = "ref/eq-weapon/bastard-sword"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Sword, Two-Bladed"
 entry = "ref/eq-weapon/two-bladed-sword"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Throwing Axe"
 entry = "ref/eq-weapon/throwing-axe"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Trident"
 entry = "ref/eq-weapon/trident"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Urgrosh, Dwarven"
 entry = "ref/eq-weapon/dwarven-urgrosh"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Waraxe, Dwarven"
 entry = "ref/eq-weapon/dwarven-waraxe"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Warhammer"
 entry = "ref/eq-weapon/warhammer"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Whip"
 entry = "ref/eq-weapon/whip"
 
+[[books.chapters.children.children]]
+title = "Masterwork Weapons"
+entry = "ref/rule/masterwork-weapons"
+
 [[books.chapters.children]]
 title = "Armor"
-entry = "ref/carried/core-rulebook/rules/equipment/armor"
+entry = "ref/rule/armor"
 
 [[books.chapters.children.children]]
+title = "Armor and Shields"
+entry = "ref/carried/core-rulebook/rules/equipment/armor"
+
+[[books.chapters.children.children.children]]
 title = "Armor Descriptions"
 anchor = "armor-descriptions"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Armor Spikes"
 entry = "ref/eq-armorenh/armor-spikes"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Banded Mail"
 entry = "ref/eq-armor/banded-mail"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Breastplate"
 entry = "ref/eq-armor/breastplate"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Buckler"
 entry = "ref/eq-armor/buckler"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Chain Shirt"
 entry = "ref/eq-armor/chain-shirt"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Chainmail"
 entry = "ref/eq-armor/chainmail"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Full Plate"
 entry = "ref/eq-armor/full-plate"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Gauntlet, Locked"
 entry = "ref/eq-armorenh/locked-gauntlet"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Half-Plate"
 entry = "ref/eq-armor/half-plate"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Hide"
 entry = "ref/eq-armor/hide"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Leather"
 entry = "ref/eq-armor/leather"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Padded"
 entry = "ref/eq-armor/padded"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Scale Mail"
 entry = "ref/eq-armor/scale-mail"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Shield, Heavy; Wooden"
 entry = "ref/eq-armor/heavy-wooden-shield"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Shield, Heavy; Steel"
 entry = "ref/eq-armor/heavy-steel-shield"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Shield, Light; Wooden"
 entry = "ref/eq-armor/light-wooden-shield"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Shield, Light; Steel"
 entry = "ref/eq-armor/light-steel-shield"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Shield, Tower"
 entry = "ref/eq-armor/tower-shield"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Shield Spikes"
 entry = "ref/eq-armorenh/shield-spikes"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Splint Mail"
 entry = "ref/eq-armor/splint-mail"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Studded Leather"
 entry = "ref/eq-armor/studded-leather"
+
+[[books.chapters.children.children.children]]
+title = "Masterwork Armor"
+entry = "ref/rule/masterwork-armor"
+
+[[books.chapters.children.children.children]]
+title = "Armor for Unusual Creatures"
+entry = "ref/rule/armor-for-unusual-creatures"
+
+[[books.chapters.children.children.children]]
+title = "Getting Into and Out of Armor"
+entry = "ref/rule/getting-into-and-out-of-armor"
 
 [[books.chapters.children]]
 title = "Special Materials"
@@ -1899,6 +1976,10 @@ entry = "ref/eq-material/mithral"
 [[books.chapters.children.children]]
 title = "Silver, Alchemical"
 entry = "ref/eq-material/alchemical-silver"
+
+[[books.chapters.children]]
+title = "Other Goods and Services"
+entry = "ref/rule/other-goods-and-services"
 
 [[books.chapters.children]]
 title = "Goods And Services"
@@ -2485,26 +2566,34 @@ title = "Alignment"
 entry = "ref/carried/core-rulebook/rules/additional-rules/alignment"
 
 [[books.chapters.children]]
+title = "Changing Alignments"
+entry = "ref/rule/changing-alignments"
+
+[[books.chapters.children]]
 title = "Vital Statistics"
 entry = "ref/carried/core-rulebook/rules/additional-rules/vital-statistics"
 
 [[books.chapters.children]]
-title = "Changing Alignments"
-entry = "ref/rule/changing-alignments"
+title = "Carrying Capacity and Encumbrance"
+entry = "ref/rule/carrying-capacity"
 
 [[books.chapters.children]]
 title = "Movement"
 entry = "ref/rule/movement"
 
-[[books.chapters.children]]
-title = "Local Movement"
-entry = "ref/rule/local-movement"
-
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Tactical Movement"
 entry = "ref/rule/tactical-movement"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
+title = "Local Movement"
+entry = "ref/rule/local-movement"
+
+[[books.chapters.children.children]]
+title = "Overland Movement"
+entry = "ref/rule/overland-movement"
+
+[[books.chapters.children.children]]
 title = "Evasion and Pursuit"
 entry = "ref/rule/evasion-and-pursuit"
 
@@ -2520,29 +2609,49 @@ entry = "ref/carried/core-rulebook/rules/combat"
 title = "How Combat Works"
 entry = "ref/rule/how-combat-works"
 
+[[books.chapters.children.children]]
+title = "The Combat Round"
+entry = "ref/rule/the-combat-round"
+
+[[books.chapters.children.children]]
+title = "Initiative"
+entry = "ref/rule/initiative"
+
+[[books.chapters.children.children]]
+title = "Surprise Round"
+entry = "ref/rule/surprise"
+
 [[books.chapters.children]]
 title = "Combat Statistics"
 entry = "ref/rule/combat-statistics"
 
-[[books.chapters.children]]
-title = "The Combat Round"
-entry = "ref/rule/the-combat-round"
+[[books.chapters.children.children]]
+title = "Attack Roll and Attack Bonus"
+entry = "ref/rule/attack-roll"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
+title = "Armor Class"
+entry = "ref/rule/armor-class"
+
+[[books.chapters.children.children]]
 title = "Damage"
 entry = "ref/rule/damage"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Hit Points"
 entry = "ref/rule/hit-points"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Attacks of Opportunity"
 entry = "ref/rule/attacks-of-opportunity"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Speed"
 entry = "ref/rule/speed"
+
+[[books.chapters.children.children]]
+title = "Saving Throws"
+entry = "ref/rule/saving-throws"
 
 [[books.chapters.children]]
 title = "Actions In Combat"
@@ -2597,52 +2706,160 @@ title = "Swift and Immediate Actions"
 entry = "ref/rule/swift-and-immediate-actions"
 
 [[books.chapters.children]]
-title = "Injury and Death"
-entry = "ref/rule/injury-and-death"
-
-[[books.chapters.children]]
-title = "Dying (Negative Hit Points)"
-entry = "ref/rule/dying-negative-hit-points"
-
-[[books.chapters.children]]
 title = "Miscellaneous Actions"
 entry = "ref/rule/miscellaneous-actions"
 
+[[books.chapters.children.children]]
+title = "Take 5-Foot Step"
+entry = "ref/rule/take-5-foot-step"
+
 [[books.chapters.children]]
+title = "Injury and Death"
+entry = "ref/rule/injury-and-death"
+
+[[books.chapters.children.children]]
+title = "Loss of Hit Points"
+entry = "ref/rule/loss-of-hit-points"
+
+[[books.chapters.children.children]]
+title = "Disabled (0 Hit Points)"
+entry = "ref/rule/disabled-0-hit-points"
+
+[[books.chapters.children.children]]
+title = "Dying (Negative Hit Points)"
+entry = "ref/rule/dying-negative-hit-points"
+
+[[books.chapters.children.children]]
 title = "Dead"
 entry = "ref/rule/dead"
+
+[[books.chapters.children.children]]
+title = "Stable Characters and Recovery"
+entry = "ref/rule/stable-characters-and-recovery"
+
+[[books.chapters.children.children]]
+title = "Healing"
+entry = "ref/rule/healing"
+
+[[books.chapters.children.children]]
+title = "Temporary Hit Points"
+entry = "ref/rule/temporary-hit-points"
+
+[[books.chapters.children.children]]
+title = "Nonlethal Damage"
+entry = "ref/rule/nonlethal-damage"
 
 [[books.chapters.children]]
 title = "Movement, Position, And Distance"
 entry = "ref/rule/movement-position-and-distance"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Measuring Distance"
 entry = "ref/rule/measuring-distance"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Moving Through a Square"
 entry = "ref/rule/moving-through-a-square"
+
+[[books.chapters.children.children]]
+title = "Difficult Terrain and Obstacles"
+entry = "ref/rule/terrain-and-obstacles"
+
+[[books.chapters.children.children]]
+title = "Special Movement Rules"
+entry = "ref/rule/special-movement-rules"
 
 [[books.chapters.children]]
 title = "Big And Little Creatures In Combat"
 entry = "ref/rule/big-and-little-creatures-in-combat"
 
 [[books.chapters.children]]
-title = "Special Movement Rules"
-entry = "ref/rule/special-movement-rules"
-
-[[books.chapters.children]]
 title = "Combat Modifiers"
 entry = "ref/rule/combat-modifiers"
+
+[[books.chapters.children.children]]
+title = "Cover"
+entry = "ref/rule/cover"
+
+[[books.chapters.children.children]]
+title = "Concealment"
+entry = "ref/rule/concealment"
+
+[[books.chapters.children.children]]
+title = "Flanking"
+entry = "ref/rule/flanking"
+
+[[books.chapters.children.children]]
+title = "Helpless Defenders"
+entry = "ref/rule/helpless-defenders"
 
 [[books.chapters.children]]
 title = "Special Attacks"
 entry = "ref/rule/special-attacks"
 
+[[books.chapters.children.children]]
+title = "Aid Another"
+entry = "ref/rule/aid-another-2"
+
+[[books.chapters.children.children]]
+title = "Charge"
+entry = "ref/rule/charge"
+
+[[books.chapters.children.children]]
+title = "Combat Maneuvers"
+entry = "ref/rule/combat-maneuvers"
+
+[[books.chapters.children.children.children]]
+title = "Bull Rush"
+entry = "ref/rule/bull-rush"
+
+[[books.chapters.children.children.children]]
+title = "Disarm"
+entry = "ref/rule/disarm"
+
+[[books.chapters.children.children.children]]
+title = "Grapple"
+entry = "ref/rule/grapple"
+
+[[books.chapters.children.children.children]]
+title = "Overrun"
+entry = "ref/rule/overrun"
+
+[[books.chapters.children.children.children]]
+title = "Sunder"
+entry = "ref/rule/sunder"
+
+[[books.chapters.children.children.children]]
+title = "Trip"
+entry = "ref/rule/trip"
+
+[[books.chapters.children.children]]
+title = "Feint"
+entry = "ref/rule/feint"
+
+[[books.chapters.children.children]]
+title = "Mounted Combat"
+entry = "ref/rule/mounted-combat"
+
+[[books.chapters.children.children]]
+title = "Throw Splash Weapon"
+entry = "ref/rule/throw-splash-weapon"
+
+[[books.chapters.children.children]]
+title = "Two-Weapon Fighting"
+entry = "ref/rule/two-weapon-fighting"
+
 [[books.chapters.children]]
 title = "Special Initiative Actions"
 entry = "ref/carried/core-rulebook/rules/combat/special-initiative-actions"
+
+[[books.chapters.children.children]]
+title = "Delay"
+entry = "ref/rule/delay"
+
+[[books.chapters.children.children]]
+title = "Ready"
+entry = "ref/rule/ready"
 
 [[books.chapters]]
 title = "Magic"
@@ -2656,57 +2873,109 @@ entry = "ref/rule/magic"
 title = "Casting Spells"
 entry = "ref/rule/casting-spells"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Choosing a Spell"
 entry = "ref/rule/choosing-a-spell"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
+title = "Concentration"
+entry = "ref/rule/concentration"
+
+[[books.chapters.children.children]]
+title = "Counterspells"
+entry = "ref/rule/counterspells"
+
+[[books.chapters.children.children]]
 title = "Caster Level"
 entry = "ref/rule/caster-level"
 
-[[books.chapters.children]]
-title = "Combining Magic Effects"
-entry = "ref/rule/combining-magic-effects"
+[[books.chapters.children.children]]
+title = "Spell Failure"
+entry = "ref/rule/spell-failure"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Special Spell Effects"
 entry = "ref/rule/special-spell-effects"
 
-[[books.chapters.children]]
-title = "Spell Failure"
-entry = "ref/rule/spell-failure"
+[[books.chapters.children.children]]
+title = "Combining Magic Effects"
+entry = "ref/rule/combining-magic-effects"
 
 [[books.chapters.children]]
 title = "Spell Descriptions"
 entry = "ref/rule/spell-descriptions"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
+title = "Name, School, Subschool, Descriptor"
+entry = "ref/rule/school-subschool"
+
+[[books.chapters.children.children]]
 title = "Level, Components"
 entry = "ref/rule/level"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Casting Time"
 entry = "ref/rule/casting-time"
+
+[[books.chapters.children.children]]
+title = "Range"
+entry = "ref/rule/range"
+
+[[books.chapters.children.children]]
+title = "Aiming a Spell"
+entry = "ref/rule/aiming-a-spell"
+
+[[books.chapters.children.children]]
+title = "Duration"
+entry = "ref/rule/duration"
+
+[[books.chapters.children.children]]
+title = "Saving Throw"
+entry = "ref/rule/saving-throw"
+
+[[books.chapters.children.children]]
+title = "Spell Resistance"
+entry = "ref/rule/spell-resistance"
+
+[[books.chapters.children.children]]
+title = "Descriptive Text"
+entry = "ref/rule/descriptive-text"
 
 [[books.chapters.children]]
 title = "Arcane Spells"
 entry = "ref/rule/arcane-spells"
 
-[[books.chapters.children]]
-title = "Descriptive Text"
-entry = "ref/rule/descriptive-text"
-
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Preparing Wizard Spells"
 entry = "ref/rule/preparing-wizard-spells"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
+title = "Arcane Magical Writing"
+entry = "ref/rule/arcane-magical-writing"
+
+[[books.chapters.children.children.children]]
+title = "Wizard Spells and Borrowed Spellbooks"
+entry = "ref/rule/wizard-spells-and-borrowed-spellbooks"
+
+[[books.chapters.children.children.children]]
+title = "Adding Spells to a Wizard's Spellbook"
+entry = "ref/rule/adding-spells-to-a-wizards-spellbook"
+
+[[books.chapters.children.children.children]]
+title = "Writing a New Spell into a Spellbook"
+entry = "ref/rule/writing-a-new-spell-into-a-spellbook"
+
+[[books.chapters.children.children.children]]
 title = "Replacing and Copying Spellbooks"
 entry = "ref/rule/replacing-and-copying-spellbooks"
 
-[[books.chapters.children]]
-title = "Wizard Spells and Borrowed Spellbooks"
-entry = "ref/rule/wizard-spells-and-borrowed-spellbooks"
+[[books.chapters.children.children.children]]
+title = "Selling a Spellbook"
+entry = "ref/rule/selling-a-spellbook"
+
+[[books.chapters.children.children]]
+title = "Sorcerers and Bards"
+entry = "ref/rule/sorcerers-and-bards"
 
 [[books.chapters.children]]
 title = "Divine Spells"
@@ -2715,14 +2984,6 @@ entry = "ref/rule/divine-spells"
 [[books.chapters.children]]
 title = "Preparing Divine Spells"
 entry = "ref/rule/preparing-divine-spells"
-
-[[books.chapters.children]]
-title = "Selling a Spellbook"
-entry = "ref/rule/selling-a-spellbook"
-
-[[books.chapters.children]]
-title = "Sorcerers and Bards"
-entry = "ref/rule/sorcerers-and-bards"
 
 [[books.chapters.children]]
 title = "Special Abilities"
@@ -5332,26 +5593,34 @@ title = "Basics from the Core Rulebook"
 entry = "ref/rule/basics-from-the-core-rulebook"
 
 [[books.chapters.children]]
-title = "Building an Adventure"
-entry = "ref/rule/building-an-adventure"
+title = "Starting a Campaign"
+entry = "ref/rule/starting-a-campaign"
 
 [[books.chapters.children]]
 title = "Published Adventures"
 entry = "ref/rule/published-adventures"
 
 [[books.chapters.children]]
-title = "Starting a Campaign"
-entry = "ref/rule/starting-a-campaign"
+title = "Building an Adventure"
+entry = "ref/rule/building-an-adventure"
 
-[[books.chapters.children]]
-title = "Designing Encounters"
-entry = "ref/rule/designing-encounters"
-
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Stat Blocks"
 entry = "ref/rule/stat-blocks"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
+title = "Designing Encounters"
+entry = "ref/rule/designing-encounters"
+
+[[books.chapters.children.children.children]]
+title = "Awarding Experience"
+entry = "ref/rule/awarding-experience"
+
+[[books.chapters.children.children]]
+title = "Placing Treasure"
+entry = "ref/rule/placing-treasure"
+
+[[books.chapters.children.children.children]]
 title = "Building a Treasure Hoard"
 entry = "ref/rule/building-a-treasure-hoard"
 
@@ -5392,202 +5661,230 @@ title = "Dungeons"
 entry = "ref/rule/dungeons"
 
 [[books.chapters.children]]
-title = "Dungeon Terrain"
-entry = "ref/rule/dungeon-terrain"
-
-[[books.chapters.children]]
 title = "Types of Dungeons"
 entry = "ref/rule/types-of-dungeons"
 
 [[books.chapters.children]]
+title = "Dungeon Terrain"
+entry = "ref/rule/dungeon-terrain"
+
+[[books.chapters.children.children]]
 title = "Walls"
 entry = "ref/rule/walls"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
+title = "Floors"
+entry = "ref/rule/floors"
+
+[[books.chapters.children.children]]
+title = "Doors"
+entry = "ref/rule/doors"
+
+[[books.chapters.children.children]]
+title = "Walls, Doors, and Detect Spells"
+entry = "ref/rule/walls-doors-and-detect-spells"
+
+[[books.chapters.children.children]]
 title = "Stairs"
 entry = "ref/rule/stairs"
 
-[[books.chapters.children]]
-title = "Walls, Doors, and Detect Spells"
-entry = "ref/rule/walls-doors-and-detect-spells"
+[[books.chapters.children.children]]
+title = "Cave-Ins and Collapses"
+entry = "ref/rule/cave-ins-and-collapses"
+
+[[books.chapters.children.children]]
+title = "Slimes, Molds, and Fungi"
+entry = "ref/rule/slimes-molds-and-fungi"
 
 [[books.chapters.children]]
 title = "Traps"
 entry = "ref/rule/traps"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Elements of a Trap"
 entry = "ref/rule/elements-of-a-trap"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Type"
 entry = "ref/rule/type"
 
-[[books.chapters.children]]
-title = "Duration"
-entry = "ref/rule/duration-2"
-
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Perception and Disable Device DCs"
 entry = "ref/rule/perception-and-disable-device-dcs"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
+title = "Trigger"
+entry = "ref/rule/trigger"
+
+[[books.chapters.children.children.children]]
+title = "Duration"
+entry = "ref/rule/duration-2"
+
+[[books.chapters.children.children.children]]
+title = "Reset"
+entry = "ref/rule/reset"
+
+[[books.chapters.children.children.children]]
 title = "Bypass (Optional Element)"
 entry = "ref/rule/bypass-optional-element"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Effect"
 entry = "ref/rule/effect"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Miscellaneous Trap Features"
 entry = "ref/rule/miscellaneous-trap-features"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Sample Traps"
 entry = "ref/rule/sample-traps"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Arrow Trap"
 entry = "ref/trap/arrow-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Pit Trap"
 entry = "ref/trap/pit-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Poisoned Dart Trap"
 entry = "ref/trap/poisoned-dart-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Swinging Axe Trap"
 entry = "ref/trap/swinging-axe-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Burning Hands Trap"
 entry = "ref/trap/burning-hands-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Javelin Trap"
 entry = "ref/trap/javelin-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Spiked Pit Trap"
 entry = "ref/trap/spiked-pit-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Acid Arrow Trap"
 entry = "ref/trap/acid-arrow-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Camouflaged Pit Trap"
 entry = "ref/trap/camouflaged-pit-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Electricity Arc Trap"
 entry = "ref/trap/electricity-arc-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Wall Scythe Trap"
 entry = "ref/trap/wall-scythe-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Falling Block Trap"
 entry = "ref/trap/falling-block-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Fireball Trap"
 entry = "ref/trap/fireball-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Flame Strike Trap"
 entry = "ref/trap/flame-strike-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Wyvern Arrow Trap"
 entry = "ref/trap/wyvern-arrow-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Frost Fangs Trap"
 entry = "ref/trap/frost-fangs-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Summon Monster VI Trap"
 entry = "ref/trap/summon-monster-vi-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Camouflaged Spiked Pit Trap"
 entry = "ref/trap/camouflaged-spiked-pit-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Insanity Mist Trap"
 entry = "ref/trap/insanity-mist-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Hail of Arrows Trap"
 entry = "ref/trap/hail-of-arrows-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Shocking Floor Trap"
 entry = "ref/trap/shocking-floor-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Energy Drain Trap"
 entry = "ref/trap/energy-drain-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Chamber of Blades Trap"
 entry = "ref/trap/chamber-of-blades-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Cone of Cold Trap"
 entry = "ref/trap/cone-of-cold-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Poisoned Pit Trap"
 entry = "ref/trap/poisoned-pit-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Maximized Fireball Trap"
 entry = "ref/trap/maximized-fireball-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Harm Trap"
 entry = "ref/trap/harm-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Crushing Stone Trap"
 entry = "ref/trap/crushing-stone-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Empowered Disintegrate Trap"
 entry = "ref/trap/empowered-disintegrate-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Lightning Bolt Gallery Trap"
 entry = "ref/trap/lightning-bolt-gallery-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Deadly Spear Trap"
 entry = "ref/trap/deadly-spear-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Meteor Swarm Trap"
 entry = "ref/trap/meteor-swarm-trap"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Destruction Trap"
 entry = "ref/trap/destruction-trap"
 
-[[books.chapters.children]]
-title = "Mechanical Trap CR, Craft DC, and Cost"
-entry = "ref/rule/mechanical-trap-cost"
+[[books.chapters.children.children]]
+title = "Designing a Trap"
+entry = "ref/rule/designing-a-trap"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Other Modifiers to Trap CR"
 entry = "ref/rule/other-modifiers-to-trap-cr"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
+title = "Mechanical Trap CR, Craft DC, and Cost"
+entry = "ref/rule/mechanical-trap-cost"
+
+[[books.chapters.children.children.children]]
 title = "Spell and Magic Device Trap CR and Cost"
 entry = "ref/rule/magic-device-trap-cost"
 
@@ -5595,33 +5892,97 @@ entry = "ref/rule/magic-device-trap-cost"
 title = "Wilderness"
 entry = "ref/rule/wilderness"
 
+[[books.chapters.children.children]]
+title = "Getting Lost"
+entry = "ref/rule/getting-lost"
+
+[[books.chapters.children.children]]
+title = "Forest Terrain"
+entry = "ref/rule/forest-terrain"
+
+[[books.chapters.children.children.children]]
+title = "Forest Fires"
+entry = "ref/rule/forest-fires"
+
+[[books.chapters.children.children]]
+title = "Marsh Terrain"
+entry = "ref/rule/marsh-terrain"
+
+[[books.chapters.children.children]]
+title = "Hills Terrain"
+entry = "ref/rule/hills-terrain"
+
+[[books.chapters.children.children]]
+title = "Mountain Terrain"
+entry = "ref/rule/mountain-terrain"
+
+[[books.chapters.children.children.children]]
+title = "Avalanches"
+entry = "ref/rule/avalanches"
+
+[[books.chapters.children.children.children]]
+title = "Mountain Travel"
+entry = "ref/rule/mountain-travel"
+
+[[books.chapters.children.children]]
+title = "Desert Terrain"
+entry = "ref/rule/desert-terrain"
+
+[[books.chapters.children.children.children]]
+title = "Sandstorms"
+entry = "ref/rule/sandstorms"
+
+[[books.chapters.children.children]]
+title = "Plains Terrain"
+entry = "ref/rule/plains-terrain"
+
+[[books.chapters.children.children]]
+title = "Aquatic Terrain"
+entry = "ref/rule/aquatic-terrain"
+
+[[books.chapters.children.children.children]]
+title = "Underwater Combat"
+entry = "ref/rule/underwater-combat"
+
+[[books.chapters.children.children.children]]
+title = "Floods"
+entry = "ref/rule/floods"
+
 [[books.chapters.children]]
 title = "Urban Adventures"
 entry = "ref/rule/urban-adventures"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Walls and Gates"
 entry = "ref/rule/walls-and-gates"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Guards and Soldiers"
 entry = "ref/rule/guards-and-soldiers"
+
+[[books.chapters.children.children]]
+title = "Siege Engines"
+entry = "ref/rule/siege-engines"
+
+[[books.chapters.children.children]]
+title = "City Streets"
+entry = "ref/rule/city-streets"
+
+[[books.chapters.children.children]]
+title = "Above and Beneath the Streets"
+entry = "ref/rule/above-and-beneath-the-streets"
+
+[[books.chapters.children.children]]
+title = "City Buildings"
+entry = "ref/rule/city-buildings"
+
+[[books.chapters.children.children]]
+title = "City Lights"
+entry = "ref/rule/city-lights"
 
 [[books.chapters.children]]
 title = "Weather"
 entry = "ref/carried/core-rulebook/rules/environment/weather"
-
-[[books.chapters.children]]
-title = "Above and Beneath the Streets"
-entry = "ref/rule/above-and-beneath-the-streets"
-
-[[books.chapters.children]]
-title = "City Buildings"
-entry = "ref/rule/city-buildings"
-
-[[books.chapters.children]]
-title = "City Lights"
-entry = "ref/rule/city-lights"
 
 [[books.chapters.children]]
 title = "The Planes"
@@ -5639,14 +6000,61 @@ entry = "ref/rule/layered-planes"
 title = "Environmental Rules"
 entry = "ref/rule/environmental-rules"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Acid Effects"
 entry = "ref/rule/acid-effects"
+
+[[books.chapters.children.children]]
+title = "Cold and Ice Dangers"
+entry = "ref/rule/cold-dangers"
+
+[[books.chapters.children.children]]
+title = "Darkness"
+entry = "ref/rule/darkness"
+
+[[books.chapters.children.children]]
+title = "Falling"
+entry = "ref/rule/falling"
+
+[[books.chapters.children.children]]
+title = "Falling Objects"
+entry = "ref/rule/falling-objects"
+
+[[books.chapters.children.children]]
+title = "Heat Dangers"
+entry = "ref/rule/heat-dangers"
+
+[[books.chapters.children.children.children]]
+title = "Catching on Fire"
+entry = "ref/rule/catching-on-fire"
+
+[[books.chapters.children.children.children]]
+title = "Lava Effects"
+entry = "ref/rule/lava-effects"
+
+[[books.chapters.children.children]]
+title = "Smoke Effects"
+entry = "ref/rule/smoke-effects"
+
+[[books.chapters.children.children]]
+title = "Starvation and Thirst"
+entry = "ref/rule/starvation-and-thirst"
+
+[[books.chapters.children.children]]
+title = "Suffocation"
+entry = "ref/rule/suffocation"
+
+[[books.chapters.children.children]]
+title = "Water Dangers"
+entry = "ref/rule/water-dangers"
+
+[[books.chapters.children.children.children]]
+title = "Drowning"
+entry = "ref/rule/drowning"
 
 [[books.chapters]]
 title = "Creating NPCs"
 entry = "ref/rule/creating-npcs"
-review = "NPC classes only; the rest of this printed chapter is a section of the Gamemastering tree."
 
 [[books.chapters.children]]
 title = "Adept"
@@ -5689,6 +6097,10 @@ title = "Warrior"
 entry = "ref/rule/npcclass-warrior/warrior"
 
 [[books.chapters.children]]
+title = "Steps 1 and 2: Basic Info and Determine Ability Scores"
+entry = "ref/rule/step-1-the-basics-step-2-determine-ability-scores"
+
+[[books.chapters.children]]
 title = "Step 3: Skills"
 entry = "ref/rule/step-3-skills"
 
@@ -5701,12 +6113,16 @@ title = "Step 5: Class Features"
 entry = "ref/rule/step-5-class-features"
 
 [[books.chapters.children]]
-title = "Example: Kiramor, the Forest Shadow"
-entry = "ref/rule/example-kiramor-the-forest-shadow"
+title = "Step 6: Gear"
+entry = "ref/rule/step-6-gear"
 
 [[books.chapters.children]]
 title = "Step 7: Details"
 entry = "ref/rule/step-7-details"
+
+[[books.chapters.children]]
+title = "Example: Kiramor, the Forest Shadow"
+entry = "ref/rule/example-kiramor-the-forest-shadow"
 
 [[books.chapters]]
 title = "Magic Items"
@@ -5715,1537 +6131,1625 @@ title = "Magic Items"
 title = "Magic Items"
 entry = "ref/rule/magic-items"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Magic Items and Detect Magic"
 entry = "ref/rule/magic-items-and-detect-magic"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Using Magic Items"
 entry = "ref/rule/using-items"
 
-[[books.chapters.children]]
-title = "Charges, Doses, and Multiple Uses"
-entry = "ref/rule/charges-doses-and-multiple-uses"
-
-[[books.chapters.children]]
-title = "Damaging Magic Items"
-entry = "ref/rule/damaging-magic-items"
-
-[[books.chapters.children]]
-title = "Repairing Magic Items"
-entry = "ref/rule/repairing-magic-items"
-
-[[books.chapters.children]]
-title = "Saving Throws Against Magic Item Powers"
-entry = "ref/rule/saving-throws-against-magic-item-powers"
-
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Size and Magic Items"
 entry = "ref/rule/size-and-magic-items"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
+title = "Magic Items on the Body"
+entry = "ref/rule/magic-items-on-the-body"
+
+[[books.chapters.children.children]]
+title = "Saving Throws Against Magic Item Powers"
+entry = "ref/rule/saving-throws-against-magic-item-powers"
+
+[[books.chapters.children.children]]
+title = "Damaging Magic Items"
+entry = "ref/rule/damaging-magic-items"
+
+[[books.chapters.children.children]]
+title = "Repairing Magic Items"
+entry = "ref/rule/repairing-magic-items"
+
+[[books.chapters.children.children]]
+title = "Charges, Doses, and Multiple Uses"
+entry = "ref/rule/charges-doses-and-multiple-uses"
+
+[[books.chapters.children.children]]
+title = "Purchasing Magic Items"
+entry = "ref/rule/purchasing-magic-items"
+
+[[books.chapters.children.children]]
 title = "Magic Item Descriptions"
 entry = "ref/rule/magic-item-descriptions"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
+title = "Magic Armor"
+entry = "ref/rule/magic-armor"
+
+[[books.chapters.children.children.children.children]]
 title = "Armor"
 entry = "ref/carried/core-rulebook/rules/magic-items/armor"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Specific Armors"
 anchor = "specific-armors"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Adamantine Breastplate"
 entry = "ref/eq-armor/adamantine-breastplate"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Banded Mail of Luck"
 entry = "ref/magic-armor/banded-mail-of-luck"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Breastplate of Command"
 entry = "ref/magic-armor/breastplate-of-command"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Celestial Armor"
 entry = "ref/magic-armor/celestial-armor"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Demon Armor"
 entry = "ref/magic-armor/demon-armor"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Dwarven Plate"
 entry = "ref/eq-armor/dwarven-plate"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Dragonhide Plate"
 entry = "ref/eq-armor/dragonhide-plate"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Elven Chain"
 entry = "ref/eq-armor/elven-chain"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Mithral Full Plate of Speed"
 entry = "ref/magic-armor/mithral-full-plate-of-speed"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Mithral Shirt"
 entry = "ref/eq-armor/mithral-shirt"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Plate Armor of the Deep"
 entry = "ref/magic-armor/plate-armor-of-the-deep"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Rhino Hide"
 entry = "ref/magic-armor/rhino-hide"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Specific Shields"
 anchor = "specific-shields"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Absorbing Shield"
 entry = "ref/magic-armor/absorbing-shield"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Caster's Shield"
 entry = "ref/magic-armor/casters-shield"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Darkwood Buckler"
 entry = "ref/eq-armor/darkwood-buckler"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Darkwood Shield"
 entry = "ref/eq-armor/darkwood-shield"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Lion's Shield"
 entry = "ref/magic-armor/lions-shield"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Mithral Heavy Shield"
 entry = "ref/eq-armor/mithral-heavy-shield"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Spined Shield"
 entry = "ref/magic-armor/spined-shield"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Winged Shield"
 entry = "ref/magic-armor/winged-shield"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
+title = "Magic Weapons"
+entry = "ref/rule/magic-weapons"
+
+[[books.chapters.children.children.children.children]]
 title = "Weapons"
 entry = "ref/carried/core-rulebook/rules/magic-items/weapons"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children.children]]
 title = "Specific Weapons"
 anchor = "specific-weapons"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Adamantine Battleaxe"
 entry = "ref/eq-weapon/adamantine-battleaxe"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Adamantine Dagger"
 entry = "ref/eq-weapon/adamantine-dagger"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Assassin's Dagger"
 entry = "ref/magic-weapon/assassins-dagger"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Dagger of Venom"
 entry = "ref/magic-weapon/dagger-of-venom"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Dwarven Thrower"
 entry = "ref/magic-weapon/dwarven-thrower"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Flame Tongue"
 entry = "ref/magic-weapon/flame-tongue"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Frost Brand"
 entry = "ref/magic-weapon/frost-brand"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Holy Avenger"
 entry = "ref/magic-weapon/holy-avenger"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Javelin of Lightning"
 entry = "ref/magic-weapon/javelin-of-lightning"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Life-Drinker"
 entry = "ref/magic-weapon/life-drinker"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Longsword, Cold Iron Masterwork"
 entry = "ref/eq-weapon/cold-iron-masterwork-longsword"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Luck Blade"
 entry = "ref/magic-weapon/luck-blade"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Mace of Smiting"
 entry = "ref/carried/core-rulebook/rules/magic-items/weapons/specific-weapons/mace-of-smiting"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Mace of Terror"
 entry = "ref/magic-weapon/mace-of-terror"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Nine Lives Stealer"
 entry = "ref/magic-weapon/nine-lives-stealer"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Oathbow"
 entry = "ref/magic-weapon/oathbow"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Rapier of Puncturing"
 entry = "ref/magic-weapon/rapier-of-puncturing"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Screaming Bolt"
 entry = "ref/magic-weapon/screaming-bolt"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Shatterspike"
 entry = "ref/magic-weapon/shatterspike"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Shifter's Sorrow"
 entry = "ref/magic-weapon/shifters-sorrow"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Silver Dagger, Masterwork"
 entry = "ref/eq-weapon/masterwork-silver-dagger"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Slaying Arrow"
 entry = "ref/carried/core-rulebook/rules/magic-items/weapons/specific-weapons/slaying-arrow"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Sleep Arrow"
 entry = "ref/magic-weapon/sleep-arrow"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Sun Blade"
 entry = "ref/magic-weapon/sun-blade"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Sword of Life Stealing"
 entry = "ref/magic-weapon/sword-of-life-stealing"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Sword of the Planes"
 entry = "ref/magic-weapon/sword-of-the-planes"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Sword of Subtlety"
 entry = "ref/magic-weapon/sword-of-subtlety"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Sylvan Scimitar"
 entry = "ref/magic-weapon/sylvan-scimitar"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Trident of Fish Command"
 entry = "ref/magic-weapon/trident-of-fish-command"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children.children.children]]
 title = "Trident of Warning"
 entry = "ref/magic-weapon/trident-of-warning"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Potions"
 entry = "ref/rule/potions"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Rings"
 entry = "ref/rule/rings"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Animal Friendship"
 entry = "ref/magic-ring/ring-of-animal-friendship"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Blinking"
 entry = "ref/magic-ring/ring-of-blinking"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Chameleon Power"
 entry = "ref/magic-ring/ring-of-chameleon-power"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Climbing"
 entry = "ref/magic-ring/ring-of-climbing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Climbing, Improved"
 entry = "ref/magic-ring/ring-of-climbing-improved"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Counterspells"
 entry = "ref/magic-ring/ring-of-counterspells"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Djinni Calling"
 entry = "ref/magic-ring/ring-of-djinni-calling"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Elemental Command"
 entry = "ref/magic-ring/ring-of-elemental-command"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Energy Resistance"
 entry = "ref/magic-ring/ring-of-energy-resistance"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Evasion"
 entry = "ref/magic-ring/ring-of-evasion"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Feather Falling"
 entry = "ref/magic-ring/ring-of-feather-falling"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Force Shield"
 entry = "ref/magic-ring/ring-of-force-shield"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Freedom of Movement"
 entry = "ref/magic-ring/ring-of-freedom-of-movement"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Friend Shield"
 entry = "ref/magic-ring/ring-of-friend-shield"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Invisibility"
 entry = "ref/magic-ring/ring-of-invisibility"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Jumping"
 entry = "ref/magic-ring/ring-of-jumping"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Jumping, Improved"
 entry = "ref/magic-ring/ring-of-jumping-improved"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Mind Shielding"
 entry = "ref/magic-ring/ring-of-mind-shielding"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Protection"
 entry = "ref/magic-ring/ring-of-protection"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of the Ram"
 entry = "ref/magic-ring/ring-of-the-ram"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Regeneration"
 entry = "ref/magic-ring/ring-of-regeneration"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Shooting Stars"
 entry = "ref/magic-ring/ring-of-shooting-stars"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Spell Storing, Minor"
 entry = "ref/magic-ring/ring-of-spell-storing-minor"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Spell Storing"
 entry = "ref/magic-ring/ring-of-spell-storing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Spell Storing, Major"
 entry = "ref/magic-ring/ring-of-spell-storing-major"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Spell Turning"
 entry = "ref/magic-ring/ring-of-spell-turning"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Sustenance"
 entry = "ref/magic-ring/ring-of-sustenance"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Swimming"
 entry = "ref/magic-ring/ring-of-swimming"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Swimming, Improved"
 entry = "ref/magic-ring/ring-of-swimming-improved"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Telekinesis"
 entry = "ref/magic-ring/ring-of-telekinesis"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Three Wishes"
 entry = "ref/magic-ring/ring-of-three-wishes"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Water Walking"
 entry = "ref/magic-ring/ring-of-water-walking"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Wizardry"
 entry = "ref/magic-ring/ring-of-wizardry"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of X-Ray Vision"
 entry = "ref/magic-ring/ring-of-x-ray-vision"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Rods"
 entry = "ref/rule/rods"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Immovable Rod"
 entry = "ref/magic-rod/immovable-rod"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Metamagic, Empower"
 entry = "ref/carried/core-rulebook/rules/magic-items/rods/metamagic/empower"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Metamagic, Enlarge"
 entry = "ref/carried/core-rulebook/rules/magic-items/rods/metamagic/enlarge"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Metamagic, Extend"
 entry = "ref/carried/core-rulebook/rules/magic-items/rods/metamagic/extend"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Metamagic, Maximize"
 entry = "ref/carried/core-rulebook/rules/magic-items/rods/metamagic/maximize"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Metamagic, Quicken"
 entry = "ref/carried/core-rulebook/rules/magic-items/rods/metamagic/quicken"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Metamagic, Silent"
 entry = "ref/carried/core-rulebook/rules/magic-items/rods/metamagic/silent"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Absorption"
 entry = "ref/magic-rod/rod-of-absorption"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Alertness"
 entry = "ref/magic-rod/rod-of-alertness"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Cancellation"
 entry = "ref/magic-rod/rod-of-cancellation"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Enemy Detection"
 entry = "ref/magic-rod/rod-of-enemy-detection"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Flailing"
 entry = "ref/magic-rod/rod-of-flailing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Flame Extinguishing"
 entry = "ref/magic-rod/rod-of-flame-extinguishing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Lordly Might"
 entry = "ref/magic-rod/rod-of-lordly-might"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Metal and Mineral Detection"
 entry = "ref/magic-rod/rod-of-metal-and-mineral-detection"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Negation"
 entry = "ref/magic-rod/rod-of-negation"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of the Python"
 entry = "ref/magic-rod/rod-of-the-python"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Rulership"
 entry = "ref/magic-rod/rod-of-rulership"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Security"
 entry = "ref/magic-rod/rod-of-security"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Splendor"
 entry = "ref/magic-rod/rod-of-splendor"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Thunder and Lightning"
 entry = "ref/magic-rod/rod-of-thunder-and-lightning"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of the Viper"
 entry = "ref/magic-rod/rod-of-the-viper"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Withering"
 entry = "ref/magic-rod/rod-of-withering"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rod of Wonder"
 entry = "ref/magic-rod/rod-of-wonder"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Scrolls"
 entry = "ref/rule/scrolls"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Staves"
 entry = "ref/rule/staves"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Abjuration"
 entry = "ref/magic-staff/staff-of-abjuration"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Charming"
 entry = "ref/magic-staff/staff-of-charming"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Conjuration"
 entry = "ref/magic-staff/staff-of-conjuration"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Defense"
 entry = "ref/magic-staff/staff-of-defense"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Earth and Stone"
 entry = "ref/magic-staff/staff-of-earth-and-stone"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Divination"
 entry = "ref/magic-staff/staff-of-divination"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Enchantment"
 entry = "ref/magic-staff/staff-of-enchantment"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Evocation"
 entry = "ref/magic-staff/staff-of-evocation"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Fire"
 entry = "ref/magic-staff/staff-of-fire"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Frost"
 entry = "ref/magic-staff/staff-of-frost"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Healing"
 entry = "ref/magic-staff/staff-of-healing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Illumination"
 entry = "ref/magic-staff/staff-of-illumination"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Illusion"
 entry = "ref/magic-staff/staff-of-illusion"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Life"
 entry = "ref/magic-staff/staff-of-life"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Necromancy"
 entry = "ref/magic-staff/staff-of-necromancy"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Passage"
 entry = "ref/magic-staff/staff-of-passage"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Power"
 entry = "ref/magic-staff/staff-of-power"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Size Alteration"
 entry = "ref/magic-staff/staff-of-size-alteration"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Swarming Insects"
 entry = "ref/magic-staff/staff-of-swarming-insects"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of Transmutation"
 entry = "ref/magic-staff/staff-of-transmutation"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of the Woodlands"
 entry = "ref/magic-staff/staff-of-the-woodlands"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Wands"
 entry = "ref/rule/wands"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Wondrous Items"
 entry = "ref/rule/wondrous-items"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
+title = "Table 15-18: Minor Wondrous Items"
+entry = "ref/rule/minor-wondrous-items"
+
+[[books.chapters.children.children.children.children]]
+title = "Table 15-19: Medium Wondrous Items"
+entry = "ref/rule/medium-wondrous-items"
+
+[[books.chapters.children.children.children.children]]
+title = "Table 15-20: Major Wondrous Items"
+entry = "ref/rule/major-wondrous-items"
+
+[[books.chapters.children.children.children.children]]
 title = "Amulet of Mighty Fists"
 entry = "ref/magic-wondrous/amulet-of-mighty-fists"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Amulet of Natural Armor"
 entry = "ref/magic-wondrous/amulet-of-natural-armor"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Amulet of the Planes"
 entry = "ref/magic-wondrous/amulet-of-the-planes"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Amulet of Proof against Detection and Location"
 entry = "ref/magic-wondrous/amulet-of-proof-against-detection-and-location"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Apparatus of the Crab"
 entry = "ref/magic-wondrous/apparatus-of-the-crab"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Bag of Holding"
 entry = "ref/magic-wondrous/bag-of-holding"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Bag of Tricks"
 entry = "ref/carried/core-rulebook/rules/magic-items/wondrous-items/bag-of-tricks"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Bead of Force"
 entry = "ref/magic-wondrous/bead-of-force"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Belt of Dwarvenkind"
 entry = "ref/magic-wondrous/belt-of-dwarvenkind"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Belt of Giant Strength"
 entry = "ref/magic-wondrous/belt-of-giant-strength"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Belt of Incredible Dexterity"
 entry = "ref/magic-wondrous/belt-of-incredible-dexterity"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Belt of Mighty Constitution"
 entry = "ref/magic-wondrous/belt-of-mighty-constitution"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Belt of Physical Might"
 entry = "ref/magic-wondrous/belt-of-physical-might"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Belt of Physical Perfection"
 entry = "ref/magic-wondrous/belt-of-physical-perfection"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Blessed Book"
 entry = "ref/magic-wondrous/blessed-book"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Boat, Folding"
 entry = "ref/magic-wondrous/folding-boat"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Boots of Elvenkind"
 entry = "ref/magic-wondrous/boots-of-elvenkind"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Boots of Levitation"
 entry = "ref/magic-wondrous/boots-of-levitation"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Boots of Speed"
 entry = "ref/magic-wondrous/boots-of-speed"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Boots of Striding and Springing"
 entry = "ref/magic-wondrous/boots-of-striding-and-springing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Boots of Teleportation"
 entry = "ref/magic-wondrous/boots-of-teleportation"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Boots of the Winterlands"
 entry = "ref/magic-wondrous/boots-of-the-winterlands"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Boots, Winged"
 entry = "ref/magic-wondrous/winged-boots"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Bottle of Air"
 entry = "ref/magic-wondrous/bottle-of-air"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Bracelet of Friends"
 entry = "ref/magic-wondrous/bracelet-of-friends"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Bracers of Archery, Greater"
 entry = "ref/magic-wondrous/bracers-of-archery-greater"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Bracers of Archery, Lesser"
 entry = "ref/magic-wondrous/bracers-of-archery-lesser"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Bracers of Armor"
 entry = "ref/magic-wondrous/bracers-of-armor"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Brooch of Shielding"
 entry = "ref/magic-wondrous/brooch-of-shielding"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Broom of Flying"
 entry = "ref/magic-wondrous/broom-of-flying"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Candle of Invocation"
 entry = "ref/magic-wondrous/candle-of-invocation"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Candle of Truth"
 entry = "ref/magic-wondrous/candle-of-truth"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Cape of the Mountebank"
 entry = "ref/magic-wondrous/cape-of-the-mountebank"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Carpet of Flying"
 entry = "ref/magic-wondrous/carpet-of-flying"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Chime of Interruption"
 entry = "ref/magic-wondrous/chime-of-interruption"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Chime of Opening"
 entry = "ref/magic-wondrous/chime-of-opening"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Circlet of Persuasion"
 entry = "ref/magic-wondrous/circlet-of-persuasion"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Cloak of Arachnida"
 entry = "ref/magic-wondrous/cloak-of-arachnida"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Cloak of the Bat"
 entry = "ref/magic-wondrous/cloak-of-the-bat"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Cloak of Displacement, Major"
 entry = "ref/magic-wondrous/cloak-of-displacement-major"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Cloak of Displacement, Minor"
 entry = "ref/magic-wondrous/cloak-of-displacement-minor"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Cloak of Elvenkind"
 entry = "ref/magic-wondrous/cloak-of-elvenkind"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Cloak of Etherealness"
 entry = "ref/magic-wondrous/cloak-of-etherealness"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Cloak of the Manta Ray"
 entry = "ref/magic-wondrous/cloak-of-the-manta-ray"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Cloak of Resistance"
 entry = "ref/magic-wondrous/cloak-of-resistance"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Crown of Blasting, Minor"
 entry = "ref/magic-wondrous/crown-of-blasting-minor"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Crown of Blasting, Major"
 entry = "ref/magic-wondrous/crown-of-blasting-major"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Crystal Ball"
 entry = "ref/magic-wondrous/crystal-ball"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Cube of Force"
 entry = "ref/magic-wondrous/cube-of-force"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Cube of Frost Resistance"
 entry = "ref/magic-wondrous/cube-of-frost-resistance"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Cubic Gate"
 entry = "ref/magic-wondrous/cubic-gate"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Darkskull"
 entry = "ref/magic-wondrous/darkskull"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Decanter of Endless Water"
 entry = "ref/magic-wondrous/decanter-of-endless-water"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Deck of Illusions"
 entry = "ref/magic-wondrous/deck-of-illusions"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Dimensional Shackles"
 entry = "ref/magic-wondrous/dimensional-shackles"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Drums of Panic"
 entry = "ref/magic-wondrous/drums-of-panic"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Dust of Appearance"
 entry = "ref/magic-wondrous/dust-of-appearance"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Dust of Disappearance"
 entry = "ref/magic-wondrous/dust-of-disappearance"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Dust of Dryness"
 entry = "ref/magic-wondrous/dust-of-dryness"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Dust of Illusion"
 entry = "ref/magic-wondrous/dust-of-illusion"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Dust of Tracelessness"
 entry = "ref/magic-wondrous/dust-of-tracelessness"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Efficient Quiver"
 entry = "ref/magic-wondrous/efficient-quiver"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Efreeti Bottle"
 entry = "ref/magic-wondrous/efreeti-bottle"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Elemental Gem"
 entry = "ref/magic-wondrous/elemental-gem"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Elixir of Fire Breath"
 entry = "ref/magic-wondrous/elixir-of-fire-breath"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Elixir of Hiding"
 entry = "ref/magic-wondrous/elixir-of-hiding"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Elixir of Love"
 entry = "ref/magic-wondrous/elixir-of-love"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Elixir of Swimming"
 entry = "ref/magic-wondrous/elixir-of-swimming"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Elixir of Truth"
 entry = "ref/magic-wondrous/elixir-of-truth"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Elixir of Tumbling"
 entry = "ref/magic-wondrous/elixir-of-tumbling"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Elixir of Vision"
 entry = "ref/magic-wondrous/elixir-of-vision"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Eversmoking Bottle"
 entry = "ref/magic-wondrous/eversmoking-bottle"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Eyes of Charming"
 entry = "ref/magic-wondrous/eyes-of-charming"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Eyes of Doom"
 entry = "ref/magic-wondrous/eyes-of-doom"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Eyes of the Eagle"
 entry = "ref/magic-wondrous/eyes-of-the-eagle"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Feather Token"
 entry = "ref/magic-wondrous/feather-token"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Figurines of Wondrous Power"
 entry = "ref/magic-wondrous/figurine-of-wondrous-power"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Gauntlet of Rust"
 entry = "ref/magic-wondrous/gauntlet-of-rust"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Gem of Brightness"
 entry = "ref/magic-wondrous/gem-of-brightness"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Gem of Seeing"
 entry = "ref/magic-wondrous/gem-of-seeing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Gloves of Arrow Snaring"
 entry = "ref/magic-wondrous/gloves-of-arrow-snaring"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Glove of Storing"
 entry = "ref/magic-wondrous/glove-of-storing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Gloves of Swimming and Climbing"
 entry = "ref/magic-wondrous/gloves-of-swimming-and-climbing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Goggles of Minute Seeing"
 entry = "ref/magic-wondrous/goggles-of-minute-seeing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Goggles of Night"
 entry = "ref/magic-wondrous/goggles-of-night"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Golem Manual"
 entry = "ref/carried/core-rulebook/rules/magic-items/wondrous-items/golem-manual"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Hand of Glory"
 entry = "ref/magic-wondrous/hand-of-glory"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Hand of the Mage"
 entry = "ref/magic-wondrous/hand-of-the-mage"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Handy Haversack"
 entry = "ref/magic-wondrous/handy-haversack"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Harp of Charming"
 entry = "ref/magic-wondrous/harp-of-charming"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Hat of Disguise"
 entry = "ref/magic-wondrous/hat-of-disguise"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Headband of Alluring Charisma"
 entry = "ref/magic-wondrous/headband-of-alluring-charisma"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Headband of Inspired Wisdom"
 entry = "ref/magic-wondrous/headband-of-inspired-wisdom"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Headband of Mental Prowess"
 entry = "ref/magic-wondrous/headband-of-mental-prowess"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Headband of Mental Superiority"
 entry = "ref/magic-wondrous/headband-of-mental-superiority"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Headband of Vast Intelligence"
 entry = "ref/magic-wondrous/headband-of-vast-intelligence"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Helm of Brilliance"
 entry = "ref/magic-wondrous/helm-of-brilliance"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Helm of Comprehend Languages and Read Magic"
 entry = "ref/magic-wondrous/helm-of-comprehend-languages-and-read-magic"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Helm of Telepathy"
 entry = "ref/magic-wondrous/helm-of-telepathy"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Helm of Teleportation"
 entry = "ref/magic-wondrous/helm-of-teleportation"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Helm of Underwater Action"
 entry = "ref/magic-wondrous/helm-of-underwater-action"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Horn of Blasting"
 entry = "ref/magic-wondrous/horn-of-blasting"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Horn of Blasting, Greater"
 entry = "ref/magic-wondrous/horn-of-blasting-greater"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Horn of Fog"
 entry = "ref/magic-wondrous/horn-of-fog"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Horn of Goodness/Evil"
 entry = "ref/magic-wondrous/horn-of-goodness-evil"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Horn of Valhalla"
 entry = "ref/magic-wondrous/horn-of-valhalla"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Horseshoes of Speed"
 entry = "ref/magic-wondrous/horseshoes-of-speed"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Horseshoes of a Zephyr"
 entry = "ref/magic-wondrous/horseshoes-of-a-zephyr"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Incense of Meditation"
 entry = "ref/magic-wondrous/incense-of-meditation"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Instant Fortress"
 entry = "ref/magic-wondrous/instant-fortress"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ioun Stones"
 entry = "ref/magic-wondrous/ioun-stone"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Iron Bands of Binding"
 entry = "ref/magic-wondrous/iron-bands-of-binding"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Iron Flask"
 entry = "ref/magic-wondrous/iron-flask"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Lantern of Revealing"
 entry = "ref/magic-wondrous/lantern-of-revealing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Lens of Detection"
 entry = "ref/magic-wondrous/lens-of-detection"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Lyre of Building"
 entry = "ref/magic-wondrous/lyre-of-building"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Mantle of Faith"
 entry = "ref/magic-wondrous/mantle-of-faith"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Mantle of Spell Resistance"
 entry = "ref/magic-wondrous/mantle-of-spell-resistance"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Manual of Bodily Health"
 entry = "ref/magic-wondrous/manual-of-bodily-health"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Manual of Gainful Exercise"
 entry = "ref/magic-wondrous/manual-of-gainful-exercise"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Manual of Quickness of Action"
 entry = "ref/magic-wondrous/manual-of-quickness-of-action"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Marvelous Pigments"
 entry = "ref/magic-wondrous/marvelous-pigments"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Mask of the Skull"
 entry = "ref/magic-wondrous/mask-of-the-skull"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Mattock of the Titans"
 entry = "ref/magic-wondrous/mattock-of-the-titans"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Maul of the Titans"
 entry = "ref/magic-wondrous/maul-of-the-titans"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Medallion of Thoughts"
 entry = "ref/magic-wondrous/medallion-of-thoughts"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Mirror of Life Trapping"
 entry = "ref/magic-wondrous/mirror-of-life-trapping"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Mirror of Opposition"
 entry = "ref/magic-wondrous/mirror-of-opposition"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Necklace of Adaptation"
 entry = "ref/magic-wondrous/necklace-of-adaptation"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Necklace of Fireballs"
 entry = "ref/magic-wondrous/necklace-of-fireballs"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Orb of Storms"
 entry = "ref/magic-wondrous/orb-of-storms"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Pearl of Power"
 entry = "ref/magic-wondrous/pearl-of-power"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Pearl of the Sirines"
 entry = "ref/magic-wondrous/pearl-of-the-sirines"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Periapt of Health"
 entry = "ref/magic-wondrous/periapt-of-health"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Periapt of Proof against Poison"
 entry = "ref/magic-wondrous/periapt-of-proof-against-poison"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Periapt of Wound Closure"
 entry = "ref/magic-wondrous/periapt-of-wound-closure"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Phylactery of Faithfulness"
 entry = "ref/magic-wondrous/phylactery-of-faithfulness"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Phylactery of Negative Channeling"
 entry = "ref/magic-wondrous/phylactery-of-negative-channeling"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Phylactery of Positive Channeling"
 entry = "ref/magic-wondrous/phylactery-of-positive-channeling"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Pipes of Haunting"
 entry = "ref/magic-wondrous/pipes-of-haunting"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Pipes of the Sewers"
 entry = "ref/magic-wondrous/pipes-of-the-sewers"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Pipes of Sounding"
 entry = "ref/magic-wondrous/pipes-of-sounding"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Portable Hole"
 entry = "ref/magic-wondrous/portable-hole"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Restorative Ointment"
 entry = "ref/magic-wondrous/restorative-ointment"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring Gates"
 entry = "ref/magic-wondrous/ring-gates"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Robe of the Archmagi"
 entry = "ref/magic-wondrous/robe-of-the-archmagi"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Robe of Blending"
 entry = "ref/magic-wondrous/robe-of-blending"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Robe of Bones"
 entry = "ref/magic-wondrous/robe-of-bones"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Robe of Eyes"
 entry = "ref/magic-wondrous/robe-of-eyes"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Robe, Monk's"
 entry = "ref/magic-wondrous/monks-robe"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Robe of Scintillating Colors"
 entry = "ref/magic-wondrous/robe-of-scintillating-colors"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Robe of Stars"
 entry = "ref/magic-wondrous/robe-of-stars"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Robe of Useful Items"
 entry = "ref/magic-wondrous/robe-of-useful-items"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rope of Climbing"
 entry = "ref/magic-wondrous/rope-of-climbing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Rope of Entanglement"
 entry = "ref/magic-wondrous/rope-of-entanglement"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Salve of Slipperiness"
 entry = "ref/magic-wondrous/salve-of-slipperiness"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Scabbard of Keen Edges"
 entry = "ref/magic-wondrous/scabbard-of-keen-edges"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Scarab of Protection"
 entry = "ref/magic-wondrous/scarab-of-protection"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Scarab, Golembane"
 entry = "ref/magic-wondrous/golembane-scarab"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Silversheen"
 entry = "ref/magic-wondrous/silversheen"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Slippers of Spider Climbing"
 entry = "ref/magic-wondrous/slippers-of-spider-climbing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Sovereign Glue"
 entry = "ref/magic-wondrous/sovereign-glue"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Stone of Alarm"
 entry = "ref/magic-wondrous/stone-of-alarm"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Stone of Good Luck"
 entry = "ref/carried/core-rulebook/rules/magic-items/wondrous-items/stone-of-good-luck"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Stone Salve"
 entry = "ref/magic-wondrous/stone-salve"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Strand of Prayer Beads"
 entry = "ref/carried/core-rulebook/rules/magic-items/wondrous-items/strand-of-prayer-beads"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Sustaining Spoon"
 entry = "ref/magic-wondrous/sustaining-spoon"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Tome of Clear Thought"
 entry = "ref/magic-wondrous/tome-of-clear-thought"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Tome of Leadership and Influence"
 entry = "ref/magic-wondrous/tome-of-leadership-and-influence"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Tome of Understanding"
 entry = "ref/magic-wondrous/tome-of-understanding"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Unguent of Timelessness"
 entry = "ref/magic-wondrous/unguent-of-timelessness"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Universal Solvent"
 entry = "ref/magic-wondrous/universal-solvent"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Vest of Escape"
 entry = "ref/magic-wondrous/vest-of-escape"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Vestment, Druid's"
 entry = "ref/magic-wondrous/druids-vestment"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Well of Many Worlds"
 entry = "ref/magic-wondrous/well-of-many-worlds"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Wind Fan"
 entry = "ref/magic-wondrous/wind-fan"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Wings of Flying"
 entry = "ref/magic-wondrous/wings-of-flying"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Extradimensional Spaces"
 entry = "ref/rule/extradimensional-spaces"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Intelligent Items"
 entry = "ref/rule/intelligent-items"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
+title = "Designing an Intelligent Item"
+entry = "ref/rule/designing-an-intelligent-item"
+
+[[books.chapters.children.children.children]]
+title = "Intelligent Item Alignment"
+entry = "ref/rule/intelligent-item-alignment"
+
+[[books.chapters.children.children.children]]
 title = "Intelligent Item Ability Scores"
 entry = "ref/rule/intelligent-item-ability-scores"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Languages Spoken by Item"
 entry = "ref/rule/languages-spoken-by-item"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
+title = "Senses and Communication"
+entry = "ref/rule/senses-and-communication"
+
+[[books.chapters.children.children.children]]
+title = "Intelligent Item Powers"
+entry = "ref/rule/intelligent-item-powers"
+
+[[books.chapters.children.children.children]]
+title = "Special Purpose Items"
+entry = "ref/rule/special-purpose-items"
+
+[[books.chapters.children.children.children]]
+title = "Dedicated Powers"
+entry = "ref/rule/dedicated-powers"
+
+[[books.chapters.children.children.children]]
+title = "Item Ego"
+entry = "ref/rule/item-ego"
+
+[[books.chapters.children.children.children]]
+title = "Items against Characters"
+entry = "ref/rule/items-against-characters"
+
+[[books.chapters.children.children]]
+title = "Cursed Magic Items"
+entry = "ref/rule/cursed-items"
+
+[[books.chapters.children.children.children]]
+title = "Common Cursed Item Effects"
+entry = "ref/rule/common-cursed-item-effects"
+
+[[books.chapters.children.children.children]]
 title = "Cursed Items"
 entry = "ref/carried/core-rulebook/rules/magic-items/cursed-items"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Specific Cursed Items"
 entry = "ref/carried/core-rulebook/rules/magic-items/specific-cursed-items"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Amulet of Inescapable Location"
 entry = "ref/magic-wondrous/amulet-of-inescapable-location"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Armor of Arrow Attraction"
 entry = "ref/magic-armor/armor-of-arrow-attraction"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Armor of Rage"
 entry = "ref/magic-armor/armor-of-rage"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Bag of Devouring"
 entry = "ref/magic-wondrous/bag-of-devouring"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Boots of Dancing"
 entry = "ref/magic-wondrous/boots-of-dancing"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Bracers of Defenselessness"
 entry = "ref/magic-wondrous/bracers-of-defenselessness"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Broom of Animated Attack"
 entry = "ref/magic-wondrous/broom-of-animated-attack"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Crystal Hypnosis Ball"
 entry = "ref/magic-wondrous/crystal-hypnosis-ball"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Dust of Sneezing and Choking"
 entry = "ref/magic-wondrous/dust-of-sneezing-and-choking"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Flask of Curses"
 entry = "ref/magic-wondrous/flask-of-curses"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Gauntlets of Fumbling"
 entry = "ref/magic-wondrous/gauntlets-of-fumbling"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Helm of Opposite Alignment"
 entry = "ref/magic-wondrous/helm-of-opposite-alignment"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Incense of Obsession"
 entry = "ref/magic-wondrous/incense-of-obsession"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Mace of Blood"
 entry = "ref/magic-weapon/mace-of-blood"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Medallion of Thought Projection"
 entry = "ref/magic-wondrous/medallion-of-thought-projection"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Necklace of Strangulation"
 entry = "ref/magic-wondrous/necklace-of-strangulation"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Net of Snaring"
 entry = "ref/carried/core-rulebook/rules/magic-items/specific-cursed-items/net-of-snaring"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Periapt of Foul Rotting"
 entry = "ref/magic-wondrous/periapt-of-foul-rotting"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Poisonous Cloak"
 entry = "ref/magic-wondrous/poisonous-cloak"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Potion of Poison"
 entry = "ref/magic-wondrous/potion-of-poison"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Robe of Powerlessness"
 entry = "ref/magic-wondrous/robe-of-powerlessness"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Robe of Vermin"
 entry = "ref/magic-wondrous/robe-of-vermin"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Ring of Clumsiness"
 entry = "ref/magic-ring/ring-of-clumsiness"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Scarab of Death"
 entry = "ref/magic-wondrous/scarab-of-death"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Spear, Cursed Backbiter"
 entry = "ref/magic-weapon/cursed-backbiter-spear"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Stone of Weight (Loadstone)"
 entry = "ref/magic-wondrous/stone-of-weight-loadstone"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Sword, -2 Cursed"
 entry = "ref/magic-weapon/cursed-sword"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Sword, Berserking"
 entry = "ref/magic-weapon/berserking-sword"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Vacuous Grimoire"
 entry = "ref/magic-wondrous/vacuous-grimoire"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Artifacts"
 entry = "ref/rule/artifacts"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Minor Artifacts"
 anchor = "minor-artifacts"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Book of Infinite Spells"
 entry = "ref/magic-artifact/book-of-infinite-spells"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Deck of Many Things"
 entry = "ref/magic-artifact/deck-of-many-things"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Philosopher's Stone"
 entry = "ref/magic-artifact/philosophers-stone"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Sphere of Annihilation"
 entry = "ref/magic-artifact/sphere-of-annihilation"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Staff of the Magi"
 entry = "ref/magic-artifact/staff-of-the-magi"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Talisman of Pure Good"
 entry = "ref/magic-artifact/talisman-of-pure-good"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Talisman of the Sphere"
 entry = "ref/magic-artifact/talisman-of-the-sphere"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Talisman of Ultimate Evil"
 entry = "ref/magic-artifact/talisman-of-ultimate-evil"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Major Artifacts"
 anchor = "major-artifacts"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Axe of the Dwarvish Lords"
 entry = "ref/magic-artifact/axe-of-the-dwarvish-lords"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "Codex of the Infinite Planes"
 entry = "ref/magic-artifact/codex-of-the-infinite-planes"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "The Orbs of Dragonkind"
 entry = "ref/carried/core-rulebook/rules/magic-items/artifacts/major-artifacts/the-orbs-of-dragonkind"
 
-[[books.chapters.children.children.children]]
+[[books.chapters.children.children.children.children]]
 title = "The Shadowstaff"
 entry = "ref/carried/core-rulebook/rules/magic-items/artifacts/major-artifacts/the-shadowstaff"
 
-[[books.chapters.children]]
+[[books.chapters.children.children]]
 title = "Magic Item Creation"
 entry = "ref/rule/magic-item-creation"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
+title = "Magic Item Gold Piece Values"
+entry = "ref/rule/magic-item-gold-piece-values"
+
+[[books.chapters.children.children.children]]
 title = "Creating Magic Armor"
 entry = "ref/rule/creating-magic-armor"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Creating Magic Weapons"
 entry = "ref/rule/creating-magic-weapons"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Creating Potions"
 entry = "ref/rule/creating-potions"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Creating Rings"
 entry = "ref/rule/creating-rings"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
 title = "Creating Rods"
 entry = "ref/rule/creating-rods"
 
-[[books.chapters.children]]
+[[books.chapters.children.children.children]]
+title = "Creating Scrolls"
+entry = "ref/rule/creating-scrolls"
+
+[[books.chapters.children.children.children]]
+title = "Creating Staves"
+entry = "ref/rule/creating-staves"
+
+[[books.chapters.children.children.children]]
 title = "Creating Wands"
 entry = "ref/rule/creating-wands"
+
+[[books.chapters.children.children.children]]
+title = "Creating Wondrous Items"
+entry = "ref/rule/creating-wondrous-items"
+
+[[books.chapters.children.children.children]]
+title = "Adding New Abilities"
+entry = "ref/rule/adding-new-abilities"
 
 [[books.chapters]]
 title = "Special Abilities"
@@ -7505,16 +8009,52 @@ title = "Conditions"
 entry = "ref/rule/conditions"
 
 [[books.chapters.children]]
+title = "Bleed"
+entry = "ref/rule/bleed"
+
+[[books.chapters.children]]
+title = "Broken and Fragile"
+entry = "ref/rule/broken-and-fragile"
+
+[[books.chapters.children]]
 title = "Dying Conditions"
 entry = "ref/rule/dying-conditions"
+
+[[books.chapters.children]]
+title = "Energy Drained"
+entry = "ref/rule/energy-drained"
+
+[[books.chapters.children]]
+title = "Entangled"
+entry = "ref/rule/entangled"
 
 [[books.chapters.children]]
 title = "Exhaustion Conditions"
 entry = "ref/rule/exhaustion-conditions"
 
 [[books.chapters.children]]
+title = "Flat-Footed"
+entry = "ref/rule/flat-footed"
+
+[[books.chapters.children]]
 title = "Incorporeal"
 entry = "ref/rule/incorporeal"
+
+[[books.chapters.children]]
+title = "Invisible"
+entry = "ref/rule/invisible"
+
+[[books.chapters.children]]
+title = "Paralyzed"
+entry = "ref/rule/paralyzed"
+
+[[books.chapters.children]]
+title = "Petrified"
+entry = "ref/rule/petrified"
+
+[[books.chapters.children]]
+title = "Prone"
+entry = "ref/rule/prone"
 
 [[books.chapters.children]]
 title = "Sickened Conditions"

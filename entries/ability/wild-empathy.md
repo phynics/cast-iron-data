@@ -8,9 +8,12 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "50"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Can improve an animal's attitude. Usually takes 1 minute.", written = true }
 +++
 
 A character with this ability can improve the initial attitude of an animal. This ability functions

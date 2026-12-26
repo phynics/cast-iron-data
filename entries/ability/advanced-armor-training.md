@@ -16,12 +16,13 @@ kind = "none"
 
 Highly skilled and tenacious fighters can gain
 [advanced armor training](ref/feat/advanced-armor-training), learning techniques and applications of
-the armor training class feature that give them special benefits in exchange for reducing their
-ability to mitigate their armor's armor check penalty and improve its maximum Dexterity bonus.
-Beginning at 7th level, instead of increasing the benefits provided by armor training (reducing his
-armor's check penalty by 1 and increasing its maximum Dexterity bonus by 1), a fighter can choose an
-advanced armor training option. If the fighter does so, he still gains the ability to move at his
-normal speed while wearing medium armor at 3rd level, and while wearing heavy armor at 7th level.
+the [armor training](ref/ability/armor-training) class feature that give them special benefits in
+exchange for reducing their ability to mitigate their armor's armor check penalty and improve its
+maximum Dexterity bonus. Beginning at 7th level, instead of increasing the benefits provided by
+armor training (reducing his armor's check penalty by 1 and increasing its maximum Dexterity bonus
+by 1), a fighter can choose an advanced armor training option. If the fighter does so, he still
+gains the ability to move at his normal speed while wearing medium armor at 3rd level, and while
+wearing heavy armor at 7th level.
 
 Advanced armor training options function only when the fighter is wearing appropriate armor or using
 a shield, unless otherwise noted. A fighter with an archetype that replaces armor training cannot

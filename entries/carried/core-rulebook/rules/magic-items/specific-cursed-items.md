@@ -16,7 +16,7 @@ kind = "none"
 ## Table: Specific Cursed Items {#table-specific-cursed-items}
 
 ::: table
-caption = "Table: Specific Cursed Items"
+caption = "Core Rulebook, Table 15–28: Specific Cursed Items"
 head = [
   [
     { text = "d%", header = true },

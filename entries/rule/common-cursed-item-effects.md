@@ -170,6 +170,8 @@ Cursed suits of armor and weapons can come in many forms, and the examples liste
 the most common. For example, a cursed -2 sword, might appear as a +3 shortsword or a +1 dagger,
 with a similar negative instead of the listed -2.
 
+### Ultimate Equipment, Table 6–3: Specific Cursed Items
+
 |d%|Specific Cursed Item|
 | --- | --- |
 |01-02|[-2 cursed sword](ref/magic-weapon/cursed-sword)|

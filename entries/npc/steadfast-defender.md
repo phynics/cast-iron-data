@@ -33,7 +33,7 @@ hp: 93 (9d8+49)
 Fort: +12
 Ref: +8
 Will: +11; +2 vs. poison, spells, and [spell-like abilities](ref/umr/spell-like-abilities)
-Defensive Abilities: defensive training (+4 dodge bonus to AC vs. giants), improved [evasion](ref/ability/evasion)
+Defensive Abilities: defensive training (+4 dodge bonus to AC vs. giants), [improved evasion](ref/ability/improved-evasion)
 Immune: disease
 :::
 

@@ -56,8 +56,8 @@ Spells prepared: (CL 11th)\
 3rd-_[dispel magic](ref/spell/dispel-magic) _(2), _[fireball](ref/spell/fireball) _(DC 19), _[suggestion](ref/spell/suggestion) _(DC 19), _[vampiric touch](ref/spell/vampiric-touch) _(2)\
 2nd-_[darkness](ref/spell/darkness), _extended _[mage armor](ref/spell/mage-armor) _(already cast)_, false life _(already cast)_, scorching ray _(2), _see invisibility, spectral hand_\
 1st-_[magic missile](ref/spell/magic-missile) _(3), _[ray of enfeeblement](ref/spell/ray-of-enfeeblement) _(2), _[shield](ref/spell/shield)_ (2)\
-0-_bleed _(DC 16), _detect magic, ray of frost, read magic_\
-**Opposition Schools** illusion, transmutation
+0-_bleed _(DC 16), _detect magic, ray of frost, read magic_
+Opposition Schools: illusion, transmutation
 Ability Scores: Str 10, Dex 14, Con -, Int 22, Wis 14, Cha 16
 Base Atk: +5
 CMB: +5

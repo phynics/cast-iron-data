@@ -432,6 +432,18 @@ title = "New Rules"
 entry = "ref/carried/monster-codex/rules/duergar/new-rules"
 
 [[books.chapters.children.children]]
+title = "Alternate Racial Traits"
+anchor = "alternate-racial-traits"
+
+[[books.chapters.children.children.children]]
+title = "Ironskinned"
+entry = "ref/racial-trait/duergar/alternate-racial-traits/ironskinned"
+
+[[books.chapters.children.children.children]]
+title = "Twilight-Touched"
+entry = "ref/racial-trait/duergar/alternate-racial-traits/twilight-touched"
+
+[[books.chapters.children.children]]
 title = "Duergar Feats"
 
 [[books.chapters.children.children.children]]
@@ -2032,6 +2044,26 @@ entry = "ref/carried/monster-codex/rules/ratfolk"
 [[books.chapters.children]]
 title = "New Rules"
 entry = "ref/carried/monster-codex/rules/ratfolk/new-rules"
+
+[[books.chapters.children.children]]
+title = "Alternate Racial Traits"
+anchor = "alternate-racial-traits"
+
+[[books.chapters.children.children.children]]
+title = "Cheek Pouches"
+entry = "ref/racial-trait/ratfolk/alternate-racial-traits/cheek-pouches"
+
+[[books.chapters.children.children.children]]
+title = "Cleanliness"
+entry = "ref/racial-trait/ratfolk/alternate-racial-traits/cleanliness"
+
+[[books.chapters.children.children.children]]
+title = "Lab Rat"
+entry = "ref/racial-trait/ratfolk/alternate-racial-traits/lab-rat"
+
+[[books.chapters.children.children.children]]
+title = "Surface Sprinter"
+entry = "ref/racial-trait/ratfolk/alternate-racial-traits/surface-sprinter"
 
 [[books.chapters.children.children]]
 title = "Ratfolk Feats"

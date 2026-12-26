@@ -8,9 +8,12 @@ provenance = [
 ]
 [[sources]]
 publication = "advanced-players-guide"
+page = "31"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Can apply poison to a weapon without risk of poisoning oneself.", written = true }
 +++
 
 [Alchemists](ref/class/alchemist) are trained in the use of poison and starting at 2nd level, cannot

@@ -8,9 +8,12 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "51"
 
 [fields]
-kind = "none"
+kind = "list_row"
+list = "stat_term"
+summary = { text = "Natural undergrowth neither slows nor harms the creature.", written = true }
 +++
 
 Starting at 2nd level, a [druid](ref/class/druid) may move through any sort of undergrowth (such as
