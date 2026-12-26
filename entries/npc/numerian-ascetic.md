@@ -33,7 +33,7 @@ hp: 94 (14d8+28)
 Fort: +10
 Ref: +13
 Will: +12; +2 vs. enchantments
-Defensive Abilities: constructed, improved [evasion](ref/ability/evasion)
+Defensive Abilities: constructed, [improved evasion](ref/ability/improved-evasion)
 Immune: disease, emotion-based effects, exhaustion, fatigue, fear, poison, sleep
 SR: 24
 :::

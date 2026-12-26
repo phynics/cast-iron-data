@@ -33,7 +33,7 @@ hp: 184 (20d10+70)
 Fort: +20
 Ref: +22
 Will: +13
-Defensive Abilities: improved [evasion](ref/ability/evasion)
+Defensive Abilities: [improved evasion](ref/ability/improved-evasion)
 Immune: fire (120 points), poison
 Resist: cold 30
 :::

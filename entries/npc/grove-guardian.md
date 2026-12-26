@@ -33,7 +33,7 @@ hp: 148 (18d8+64)
 Fort: +16
 Ref: +19
 Will: +18; +4 vs. enchantments
-Defensive Abilities: improved [evasion](ref/ability/evasion)
+Defensive Abilities: [improved evasion](ref/ability/improved-evasion)
 Immune: disease, poison
 SR: 28
 :::

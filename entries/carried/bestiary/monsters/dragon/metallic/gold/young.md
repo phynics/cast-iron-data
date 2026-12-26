@@ -34,7 +34,7 @@ Alignment: lawful good
 Size: large
 Type: Dragon (fire)
 Init: +1
-Senses: dragon senses Perception +22
+Senses: dragon senses; Perception +22
 AC: 23, touch 10, flat-footed 22 (+1 Dex, +13 natural, -1 size)
 hp: 126 (12d12+48)
 Fort: +12

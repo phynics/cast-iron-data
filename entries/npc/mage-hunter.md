@@ -33,7 +33,7 @@ hp: 195 (19d10+86)
 Fort: +19
 Ref: +24
 Will: +14
-Defensive Abilities: improved [evasion](ref/ability/evasion), nondetection
+Defensive Abilities: [improved evasion](ref/ability/improved-evasion), nondetection
 Immune: electricity (120 points), fire (120 points), poison
 Resist: cold 30, electricity 30, fire 30
 :::
@@ -66,8 +66,8 @@ fire), and resist energy (cold, electricity, fire).\
 to hamper spellcasting.\
 **Base Statistics** Without barkskin, bear's endurance, darkvision, longstrider, nondetection,
 protection from energy, and resist energy, the ranger's statistics are **Senses** normal; **hp**
-157; **Fort** +17; **Defensive Abilities** improved [evasion](ref/ability/evasion); **Immune** none;
-**Resist** none; **Speed** 30 ft.; **Con** 14; **Skills** Acrobatics +22.
+157; **Fort** +17; **Defensive Abilities** [improved evasion](ref/ability/improved-evasion);
+**Immune** none; **Resist** none; **Speed** 30 ft.; **Con** 14; **Skills** Acrobatics +22.
 
 ### Statistics
 
