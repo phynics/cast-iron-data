@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
-page = "435"
+page = "436"
 
 [fields]
 kind = "none"

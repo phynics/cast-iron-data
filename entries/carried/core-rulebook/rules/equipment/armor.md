@@ -13,17 +13,15 @@ provenance = [
 kind = "none"
 +++
 
-For most, armor is the simplest way to protect oneself in a world of rampant threats and dangers.
-Many characters can wear only the simplest of armors, and only some can use shields. To wear heavier
-armor effectively, a character can select the Armor Proficiency feats, but most classes are
-automatically proficient with the armors that work best for them.
-
-Here is the format for armor entries (given as column headings on Table: Armor and Shields).
+::: entry-link
+target = "ref/rule/armor"
+title = "Armor"
+:::
 
 ## Cost {#cost}
 
-The cost in gold pieces of the armor for Small or Medium humanoid creatures. See Table: Armor for
-Unusual Creatures for armor prices for other creatures.
+The cost in gold pieces of the armor for Small or Medium humanoid creatures. See
+[Table 6-8](ref/rule/armor-for-unusual-creatures) for armor prices for other creatures.
 
 ## Armor/Shield Bonus {#armor-shield-bonus}
 
@@ -69,7 +67,7 @@ penalty for shields.
 ### Sleeping in Armor {#sleeping-in-armor}
 
 A character who sleeps in medium or heavy armor is automatically fatigued the next day. He takes a
-–2 penalty on Strength and Dexterity and can't charge or run. Sleeping in light armor does not cause
+-2 penalty on Strength and Dexterity and can't charge or run. Sleeping in light armor does not cause
 fatigue.
 
 ## Arcane Spell Failure Chance {#arcane-spell-failure-chance}
@@ -82,9 +80,9 @@ chance for their bard spells.
 ### Casting an Arcane Spell in Armor {#casting-an-arcane-spell-in-armor}
 
 A character who casts an arcane spell while wearing armor must usually make an arcane spell failure
-check. The number in the Arcane Spell Failure Chance column on Table: Armor and Shields is the
-percentage chance that the spell fails and is ruined. If the spell lacks a somatic component,
-however, it can be cast with no chance of arcane spell failure.
+check. The number in the Arcane Spell Failure Chance column is the percentage chance that the spell
+fails and is ruined. If the spell lacks a somatic component, however, it can be cast with no chance
+of arcane spell failure.
 
 ### Shields {#shields-3}
 
@@ -93,11 +91,11 @@ arcane spell failure chance.
 
 ## Speed {#speed}
 
-Medium or heavy armor slows the wearer down. The number on Table: Armor and Shields is the
-character's speed while wearing the armor. Humans, elves, half-elves, and half-orcs have an
-unencumbered speed of 30 feet. They use the first column. Dwarves, gnomes, and halflings have an
-unencumbered speed of 20 feet. They use the second column. Remember, however, that a dwarf's land
-speed remains 20 feet even in medium or heavy armor or when carrying a medium or heavy load.
+Medium or heavy armor slows the wearer down. The number on the chart is the character's speed while
+wearing the armor. Humans, elves, half-elves, and half-orcs have an unencumbered speed of 30 feet.
+They use the first column. Dwarves, gnomes, and halflings have an unencumbered speed of 20 feet.
+They use the second column. Remember, however, that a dwarf's land speed remains 20 feet even in
+medium or heavy armor or when carrying a medium or heavy load.
 
 ### Shields {#shields-4}
 
@@ -504,20 +502,10 @@ title = "Studded Leather"
 
 ## Masterwork Armor {#masterwork-armor}
 
-Just as with weapons, you can purchase or craft masterwork versions of armor or shields. Such a
-well-made item functions like the normal version, except that its armor check penalty is lessened
-by 1.
-
-A masterwork suit of armor or shield costs an extra 150 gp over and above the normal cost for that
-type of armor or shield.
-
-The masterwork quality of a suit of armor or shield never provides a bonus on attack or damage
-rolls, even if the armor or shield is used as a weapon.
-
-All magic armors and shields are automatically considered to be of masterwork quality.
-
-You can't add the masterwork quality to armor or a shield after it is created; it must be crafted as
-a masterwork item.
+::: entry-link
+target = "ref/rule/masterwork-armor"
+title = "Masterwork Armor"
+:::
 
 ## Armor for Unusual Creatures {#armor-for-unusual-creatures}
 
@@ -603,7 +591,7 @@ foot = [
 
 ## Getting Into and Out of Armor {#getting-into-and-out-of-armor}
 
-The time required to don armor depends on its type; see Table: Donning Armor.
+The time required to don armor depends on its type; see Table 6-7.
 
 ### Don {#don}
 
@@ -622,48 +610,7 @@ dropping it is only a move action.
 
 #### Table: Donning Armor {#table-donning-armor}
 
-::: table
-caption = "Table: Donning Armor"
-head = [
-  [
-    { text = "Armor Type", header = true },
-    { text = "Don", header = true },
-    { text = "Don Hastily", header = true },
-    { text = "Remove", header = true },
-  ],
-]
-body = [
-  [
-    { text = "Shield (any)" },
-    { text = "1 move action" },
-    { text = "n/a" },
-    { text = "1 move action" },
-  ],
-  [
-    { text = "Padded, leather, hide, studded leather, or chain shirt" },
-    { text = "1 minute" },
-    { text = "5 rounds" },
-    { text = "1 minute^1^" },
-  ],
-  [
-    { text = "Breastplate, scale mail, chainmail, banded mail, or splint mail" },
-    { text = "4 minutes^1^" },
-    { text = "1 minute" },
-    { text = "1 minute^1^" },
-  ],
-  [
-    { text = "Half-plate or full plate" },
-    { text = "4 minutes^2^" },
-    { text = "4 minutes^1^" },
-    { text = "1d4+1 minutes^1^" },
-  ],
-]
-foot = [
-  [
-    { text = "1 If the character has some help, cut this time in half. A single character doing nothing else can help one or two adjacent characters. Two characters can't help each other don armor at the same time.", colspan = 4 },
-  ],
-  [
-    { text = "2 The wearer must have help to don this armor. Without help, it can be donned only hastily.", colspan = 4 },
-  ],
-]
+::: entry-link
+target = "ref/rule/getting-into-and-out-of-armor"
+title = "Getting Into and Out of Armor"
 :::

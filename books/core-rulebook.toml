@@ -1485,24 +1485,24 @@ title = "Weapons"
 entry = "ref/rule/weapons"
 
 [[books.chapters.children.children]]
+title = "Weapon Tables"
+entry = "ref/carried/core-rulebook/rules/equipment/weapons"
+
+[[books.chapters.children.children.children]]
 title = "Weapon Types"
 entry = "ref/rule/weapon-types"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Weapon Encumbrance and Size"
 entry = "ref/rule/weapon-encumbrance"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Weapon Qualities"
 entry = "ref/rule/weapon-descriptions"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Weapon Special Features"
 entry = "ref/rule/weapon-special-features"
-
-[[books.chapters.children.children]]
-title = "Weapons"
-entry = "ref/carried/core-rulebook/rules/equipment/weapons"
 
 [[books.chapters.children.children.children]]
 title = "Weapon Descriptions"
@@ -1841,7 +1841,7 @@ title = "Armor"
 entry = "ref/rule/armor"
 
 [[books.chapters.children.children]]
-title = "Armor"
+title = "Armor and Shields"
 entry = "ref/carried/core-rulebook/rules/equipment/armor"
 
 [[books.chapters.children.children.children]]
@@ -1932,11 +1932,11 @@ entry = "ref/eq-armor/splint-mail"
 title = "Studded Leather"
 entry = "ref/eq-armor/studded-leather"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Masterwork Armor"
 entry = "ref/rule/masterwork-armor"
 
-[[books.chapters.children.children]]
+[[books.chapters.children.children.children]]
 title = "Getting Into and Out of Armor"
 entry = "ref/rule/getting-into-and-out-of-armor"
 
