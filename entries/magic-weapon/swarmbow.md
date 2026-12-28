@@ -2,6 +2,7 @@
 id = "ref/magic-weapon/swarmbow"
 kind = "item"
 title = "Swarmbow"
+aon = "MagicWeaponsDisplay.aspx?ItemName=Swarmbow"
 source_ids = ["pathfinder-81-shifting-sands"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "swarmbow", path = "json/magic_weapon.json" },
@@ -18,7 +19,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "11,275 gp"
 weight = "2 lbs."
-slot = "weapon"
+slot = "none"
 aura = "moderate conjuration"
 caster_level = "6th"
 +++
@@ -26,7 +27,7 @@ caster_level = "6th"
 ::: statblock
 Aura: moderate conjuration
 CL: 6th
-Slot: weapon
+Slot: none
 Price: 11,275 gp
 Weight: 2 lbs.
 :::

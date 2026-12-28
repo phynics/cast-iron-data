@@ -6,13 +6,35 @@ compared and the result needs a reason (phynics/cast-iron-data#309, owner ruling
 
 ## The rule it records
 
-The corpus follows the owner's printing of each book, plus recorded errata. A difference from print
-is an import error or a paraphrase unless errata is shown. A misprint is recorded and corrected.
+Except for the item comparisons below, the corpus follows the owner's printing of each book, plus
+recorded errata. A difference from print is an import error or a paraphrase unless errata is shown.
+A misprint is recorded and corrected.
 
 An errata marker (in the import record or elsewhere) is evidence only when it is checked against a
 **Paizo errata document** for the book. Cite such a document as "Paizo errata for <book title>":
 never by address, file name or path. The printing is a property of the book, not of the row: write
 "Ultimate Magic (second printing) p. 27" in review text, and the printing in the `printing` column.
+
+### Item values (#696)
+
+Match the item, book, variant and field before comparing values. Keep namesakes separate.
+Compare a purchase price with other purchase prices, a construction cost with other construction
+costs, and the same quantity throughout. Check general rules separately from organized play.
+
+Use the value on which two of the three sources agree (the book, the public reference linked
+by `aon`, and d20PFSRD). If no two agree, use the first available value in this order.
+
+1. The book with a published correction for that field.
+2. The corresponding `aon` entry.
+3. The d20PFSRD entry.
+4. The uncorrected book.
+
+Ignore missing fields. An editorial correction in this file does not count as a fourth
+source. Cite the book and page in the review and distinguish a tie-break from an official erratum.
+
+Keep the slot vocabulary in [the slot table](affliction-slot-vocabulary-171.tsv). For example,
+Pathfinder #81 p. 59 and #83 p. 63 use `rod` as a slot. Cast Iron lists these items under Rods
+and uses `none` for their body slot (#171).
 
 ## Columns
 

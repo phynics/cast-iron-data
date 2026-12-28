@@ -2,6 +2,7 @@
 id = "ref/magic-weapon/cerebrum-drill"
 kind = "item"
 title = "Cerebrum Drill"
+aon = "MagicWeaponsDisplay.aspx?ItemName=Cerebrum%20Drill"
 source_ids = ["pathfinder-126-beyond-the-veiled-past"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "cerebrum_drill", path = "json/magic_weapon2.json" },

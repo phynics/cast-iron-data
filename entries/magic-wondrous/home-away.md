@@ -2,6 +2,7 @@
 id = "ref/magic-wondrous/home-away"
 kind = "item"
 title = "Home Away"
+aon = "MagicWondrousDisplay.aspx?FinalName=Home%20Away"
 source_ids = ["villain-codex"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "home_away", path = "json/magic_wondrous_slotless03.json" },
@@ -17,12 +18,12 @@ price = "18,000 gp"
 weight = "600 lbs."
 slot = "none"
 aura = "strong conjuration"
-caster_level = "12th"
+caster_level = "17th"
 +++
 
 ::: statblock
 Aura: strong conjuration
-CL: 12th
+CL: 17th
 Slot: none
 Price: 18,000 gp
 Weight: 600 lbs.

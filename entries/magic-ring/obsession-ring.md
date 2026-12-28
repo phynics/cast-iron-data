@@ -16,7 +16,7 @@ kind = "item"
 category = "Rings"
 price = "116,500 gp"
 weight = "-"
-slot = "ring"
+slot = "none"
 aura = "moderate abjuration"
 caster_level = "9th"
 +++
@@ -24,7 +24,7 @@ caster_level = "9th"
 ::: statblock
 Aura: moderate abjuration
 CL: 9th
-Slot: ring
+Slot: none
 Price: 116,500 gp
 Weight: -
 :::

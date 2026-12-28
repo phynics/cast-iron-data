@@ -2,6 +2,7 @@
 id = "ref/magic-ring/ring-of-return-dimension-door"
 kind = "item"
 title = "Ring of Return"
+aon = "MagicRingsDisplay.aspx?FinalName=Ring%20of%20Return"
 source_ids = ["ultimate-equipment"]
 [[sources]]
 publication = "ultimate-equipment"

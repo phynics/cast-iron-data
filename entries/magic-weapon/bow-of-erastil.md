@@ -2,6 +2,7 @@
 id = "ref/magic-weapon/bow-of-erastil"
 kind = "item"
 title = "Bow of Erastil"
+aon = "MagicWeaponsDisplay.aspx?ItemName=Bow%20of%20Erastil"
 source_ids = ["mythic-adventures"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bow_of_erastil", path = "json/magic_weapon2.json" },

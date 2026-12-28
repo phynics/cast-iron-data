@@ -2,6 +2,7 @@
 id = "ref/magic-wondrous/vial-of-efficacious-medicine"
 kind = "item"
 title = "Vial of Efficacious Medicine"
+aon = "MagicWondrousDisplay.aspx?FinalName=Vial%20of%20Efficacious%20Medicine"
 source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "vial_of_efficacious_medicine", path = "json/magic_wondrous_slotless06.json" },
@@ -13,7 +14,7 @@ page = "17"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "7,000 gp"
+price = "700 gp"
 weight = "-"
 slot = "none"
 aura = "faint conjuration"
@@ -24,7 +25,7 @@ caster_level = "5th"
 Aura: faint conjuration
 CL: 5th
 Slot: none
-Price: 7,000 gp
+Price: 700 gp
 Weight: -
 :::
 

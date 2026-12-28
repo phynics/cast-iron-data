@@ -2,6 +2,7 @@
 id = "ref/magic-weapon/brutal-axe"
 kind = "item"
 title = "Brutal Axe"
+aon = "MagicWeaponsDisplay.aspx?ItemName=Brutal%20Axe"
 source_ids = ["mythic-adventures"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "brutal_axe", path = "json/magic_weapon2.json" },

@@ -2,6 +2,7 @@
 id = "ref/magic-weapon/dagger-of-repose"
 kind = "item"
 title = "Dagger of Repose"
+aon = "MagicWeaponsDisplay.aspx?ItemName=Dagger%20of%20Repose"
 source_ids = ["feast-of-dust"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "dagger_of_repose", path = "json/magic_weapon.json" },
@@ -15,7 +16,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "8,902 gp"
 weight = "1 lb."
-slot = "weapon"
+slot = "none"
 aura = "moderate conjuration"
 caster_level = "8th"
 +++
@@ -23,7 +24,7 @@ caster_level = "8th"
 ::: statblock
 Aura: moderate conjuration
 CL: 8th
-Slot: weapon
+Slot: none
 Price: 8,902 gp
 Weight: 1 lb.
 :::

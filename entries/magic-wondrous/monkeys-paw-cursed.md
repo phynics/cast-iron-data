@@ -2,6 +2,7 @@
 id = "ref/magic-wondrous/monkeys-paw-cursed"
 kind = "item"
 title = "Monkey's Paw (cursed)"
+aon = "MagicCursedDisplay.aspx?ItemName=Monkey%27s%20Paw"
 source_ids = ["occult-adventures"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "monkeys_paw_cursed", path = "json/magic_wondrous_slotless04.json" },

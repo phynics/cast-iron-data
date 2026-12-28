@@ -2,6 +2,7 @@
 id = "ref/magic-weapon/shadde-quah-spirit-bolas"
 kind = "item"
 title = "Shadde-Quah Spirit Bolas"
+aon = "MagicWeaponsDisplay.aspx?ItemName=Shadde-Quah%20Spirit%20Bolas"
 source_ids = ["inner-sea-combat"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shadde_quah_spirit_bolas", path = "json/magic_weapon.json" },
@@ -18,7 +19,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "13,715 gp"
 weight = "2 lbs."
-slot = "weapon"
+slot = "armor"
 aura = "faint conjuration"
 caster_level = "5th"
 +++
@@ -26,7 +27,7 @@ caster_level = "5th"
 ::: statblock
 Aura: faint conjuration
 CL: 5th
-Slot: weapon
+Slot: armor
 Price: 13,715 gp
 Weight: 2 lbs.
 :::

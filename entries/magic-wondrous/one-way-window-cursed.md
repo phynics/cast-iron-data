@@ -2,6 +2,7 @@
 id = "ref/magic-wondrous/one-way-window-cursed"
 kind = "item"
 title = "One-Way Window (cursed)"
+aon = "MagicCursedDisplay.aspx?ItemName=One-Way%20Window"
 source_ids = ["ultimate-equipment", "advanced-players-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "one_way_window_cursed", path = "json/magic_wondrous_slotless04.json" },

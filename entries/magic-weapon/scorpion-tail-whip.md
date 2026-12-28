@@ -2,6 +2,7 @@
 id = "ref/magic-weapon/scorpion-tail-whip"
 kind = "item"
 title = "Scorpion Tail Whip"
+aon = "MagicWeaponsDisplay.aspx?ItemName=Scorpion%20Tail%20Whip"
 source_ids = ["pathfinder-82-secrets-of-the-sphinx"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "scorpion_tail_whip", path = "json/magic_weapon.json" },
@@ -15,7 +16,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "12,305 gp"
 weight = "3 lbs."
-slot = "weapon"
+slot = "none"
 aura = "moderate divination"
 caster_level = "6th"
 +++
@@ -23,7 +24,7 @@ caster_level = "6th"
 ::: statblock
 Aura: moderate divination
 CL: 6th
-Slot: weapon
+Slot: none
 Price: 12,305 gp
 Weight: 3 lbs.
 :::

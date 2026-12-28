@@ -2,6 +2,7 @@
 id = "ref/magic-weapon/spear-of-the-watchful-guardian"
 kind = "item"
 title = "Spear of the Watchful Guardian"
+aon = "MagicWeaponsDisplay.aspx?ItemName=Spear%20of%20the%20Watchful%20Guardian"
 source_ids = ["pathfinder-79-the-half-dead-city"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "spear_of_the_watchful_guardian", path = "json/magic_weapon.json" },
@@ -18,7 +19,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "8,462 gp"
 weight = "6 lbs."
-slot = "none"
+slot = "weapon"
 aura = "faint transmutation"
 caster_level = "5th"
 +++
@@ -26,7 +27,7 @@ caster_level = "5th"
 ::: statblock
 Aura: faint transmutation
 CL: 5th
-Slot: none
+Slot: weapon
 Price: 8,462 gp
 Weight: 6 lbs.
 :::
