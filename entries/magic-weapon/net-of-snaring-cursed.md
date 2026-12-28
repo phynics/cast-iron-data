@@ -2,6 +2,7 @@
 id = "ref/magic-weapon/net-of-snaring-cursed"
 kind = "item"
 title = "Net of Snaring (cursed)"
+aon = "MagicCursedDisplay.aspx?ItemName=Net%20of%20Snaring"
 source_ids = ["ultimate-equipment", "core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "net_of_snaring_cursed", path = "json/magic_weapon2.json" },

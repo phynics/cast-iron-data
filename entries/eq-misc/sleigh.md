@@ -2,6 +2,7 @@
 id = "ref/eq-misc/sleigh"
 kind = "item"
 title = "Sleigh"
+aon = "EquipmentMiscDisplay.aspx?ItemName=Sleigh"
 source_ids = ["ultimate-equipment"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sleigh", path = "json/equipment_misc3.json" },
@@ -13,11 +14,11 @@ page = "87"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "50 gp"
+price = "100 gp"
 +++
 
 ::: statblock
-Price: 50 gp
+Price: 100 gp
 Price of Passage: (per mile) 2 cp
 Category: Transport, Land
 :::

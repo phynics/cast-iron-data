@@ -2,6 +2,7 @@
 id = "ref/magic-weapon/ghost-iron-scimitar"
 kind = "item"
 title = "Ghost Iron Scimitar"
+aon = "MagicWeaponsDisplay.aspx?ItemName=Ghost%20Iron%20Scimitar"
 source_ids = ["pathfinder-66-the-dead-heart-of-xin"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ghost_iron_scimitar", path = "json/magic_weapon2.json" },
@@ -15,7 +16,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "162,315 gp"
 weight = "8 lbs."
-slot = "weapon"
+slot = "none"
 aura = "strong transmutation"
 caster_level = "20th"
 +++
@@ -23,7 +24,7 @@ caster_level = "20th"
 ::: statblock
 Aura: strong transmutation
 CL: 20th
-Slot: weapon
+Slot: none
 Price: 162,315 gp
 Weight: 8 lbs.
 :::

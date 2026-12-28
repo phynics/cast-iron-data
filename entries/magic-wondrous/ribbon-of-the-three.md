@@ -2,6 +2,7 @@
 id = "ref/magic-wondrous/ribbon-of-the-three"
 kind = "item"
 title = "Ribbon of the Three"
+aon = "MagicWondrousDisplay.aspx?FinalName=Ribbon%20of%20the%20Three"
 source_ids = ["legacy-of-the-first-world"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "ribbon_of_the_three", path = "json/magic_wondrous_slotless05.json" },
@@ -18,7 +19,7 @@ kind = "item"
 category = "Wondrous Items"
 price = "60,000 gp"
 weight = "-"
-slot = "head"
+slot = "none"
 aura = "moderate transmutation"
 caster_level = "9th"
 +++
@@ -26,7 +27,7 @@ caster_level = "9th"
 ::: statblock
 Aura: moderate transmutation
 CL: 9th
-Slot: head
+Slot: none
 Price: 60,000 gp
 Weight: -
 :::

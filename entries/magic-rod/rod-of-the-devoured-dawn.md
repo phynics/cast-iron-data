@@ -2,6 +2,7 @@
 id = "ref/magic-rod/rod-of-the-devoured-dawn"
 kind = "item"
 title = "Rod of the Devoured Dawn"
+aon = "MagicRodsDisplay.aspx?FinalName=Rod%20of%20the%20Devoured%20Dawn"
 source_ids = ["pathfinder-83-the-slave-trenches-of-hakotep"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rod_of_the_devoured_dawn", path = "json/magic_rod.json" },

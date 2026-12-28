@@ -2,6 +2,7 @@
 id = "ref/magic-wondrous/travelers-wet-suit"
 kind = "item"
 title = "Traveler's Wet Suit"
+aon = "MagicWondrousDisplay.aspx?FinalName=Traveler%27s%20Wet%20Suit"
 source_ids = ["aquatic-adventures"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "travelers_wet_suit", path = "json/magic_wondrous_belt_body_chest.json" },
@@ -14,7 +15,7 @@ page = "63"
 kind = "item"
 category = "Wondrous Items"
 price = "2,750 gp"
-weight = "4 lbs."
+weight = "3 lbs."
 slot = "body"
 aura = "faint divination"
 caster_level = "3rd"
@@ -25,7 +26,7 @@ Aura: faint divination
 CL: 3rd
 Slot: body
 Price: 2,750 gp
-Weight: 4 lbs.
+Weight: 3 lbs.
 :::
 
 This wet suit protects against [environmental cold damage and hypothermia](ref/rule/cold-dangers).

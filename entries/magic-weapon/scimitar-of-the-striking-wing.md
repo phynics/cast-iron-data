@@ -2,6 +2,7 @@
 id = "ref/magic-weapon/scimitar-of-the-striking-wing"
 kind = "item"
 title = "Scimitar of the Striking Wing"
+aon = "MagicWeaponsDisplay.aspx?ItemName=Scimitar%20of%20the%20Striking%20Wing"
 source_ids = ["pathfinder-82-secrets-of-the-sphinx"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "scimitar_of_the_striking_wing", path = "json/magic_weapon2.json" },
@@ -15,7 +16,7 @@ kind = "item"
 category = "Magic Weapons"
 price = "27,000 gp"
 weight = "4 lbs."
-slot = "weapon"
+slot = "none"
 aura = "moderate transmutation"
 caster_level = "11th"
 +++
@@ -23,7 +24,7 @@ caster_level = "11th"
 ::: statblock
 Aura: moderate transmutation
 CL: 11th
-Slot: weapon
+Slot: none
 Price: 27,000 gp
 Weight: 4 lbs.
 :::

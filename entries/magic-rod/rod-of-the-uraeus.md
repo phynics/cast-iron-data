@@ -2,6 +2,7 @@
 id = "ref/magic-rod/rod-of-the-uraeus"
 kind = "item"
 title = "Rod of the Uraeus"
+aon = "MagicRodsDisplay.aspx?FinalName=Rod%20of%20the%20Uraeus"
 source_ids = ["pathfinder-81-shifting-sands", "osirion-land-of-the-pharaohs"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rod_of_the_uraeus", path = "json/magic_rod.json" },

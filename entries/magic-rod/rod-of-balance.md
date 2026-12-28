@@ -2,6 +2,7 @@
 id = "ref/magic-rod/rod-of-balance"
 kind = "item"
 title = "Rod of Balance"
+aon = "MagicRodsDisplay.aspx?FinalName=Rod%20of%20Balance"
 source_ids = ["ultimate-equipment"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "rod_of_balance", path = "json/magic_rod.json" },
@@ -16,12 +17,12 @@ category = "Rods"
 price = "15,000 gp"
 weight = "5 lbs."
 slot = "none"
-aura = "faint and transmutation abjuration"
+aura = "faint abjuration"
 caster_level = "5th"
 +++
 
 ::: statblock
-Aura: faint and transmutation abjuration
+Aura: faint abjuration
 CL: 5th
 Slot: none
 Price: 15,000 gp

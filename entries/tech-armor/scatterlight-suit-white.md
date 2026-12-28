@@ -2,6 +2,7 @@
 id = "ref/tech-armor/scatterlight-suit-white"
 kind = "item"
 title = "Scatterlight Suit (white)"
+aon = "EquipmentTechArmorDisplay.aspx?ItemName=Scatterlight%20suit%20%28white%29"
 source_ids = ["technology-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "scatterlight_suit_white", path = "json/equipment_tech_armor.json" },
@@ -19,7 +20,7 @@ weight = "5 lbs."
 ## Scatterlight suit
 
 ::: statblock
-Cost: (see below)
+Cost: 200 gp
 Type: Light
 Weight: 5 lbs.
 Armor Bonus: +1 (and see text)
@@ -35,8 +36,8 @@ Usage: 1 charge/hour
 ### Construction
 
 ::: statblock
-Craft DC: (see below)
-Cost: (see below)
+Craft DC: 26
+Cost: 100 gp
 :::
 
 [Craft Technological Arms and Armor](ref/feat/craft-technological-arms-and-armor),
@@ -53,12 +54,12 @@ by beam weapons and rays - it does not provide additional protection to other to
 
 |Scatterlight Suit Color|Touch AC Bonus|Cost|Craft DC|Craft Cost|
 | --- | --- | --- | --- | --- |
-|brown|+1|100gp|24|50gp|
-|black|+2|150gp|25|75gp|
-|white|+3|200gp|26|100gp|
-|gray|+4|700gp|27|350gp|
-|green|+5|1,000gp|28|500gp|
-|red|+6|1,400gp|29|700gp|
-|blue|+7|3,600gp|30|1,800gp|
-|orange|+8|6,000gp|31|3,000gp|
-|prismatic|+9|12,00gp|32|6,000gp|
+|brown|+1|100 gp|24|50 gp|
+|black|+2|150 gp|25|75 gp|
+|white|+3|200 gp|26|100 gp|
+|gray|+4|700 gp|27|350 gp|
+|green|+5|1,000 gp|28|500 gp|
+|red|+6|1,400 gp|29|700 gp|
+|blue|+7|3,600 gp|30|1,800 gp|
+|orange|+8|6,000 gp|31|3,000 gp|
+|prismatic|+9|12,000 gp|32|6,000 gp|

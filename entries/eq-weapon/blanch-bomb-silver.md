@@ -2,6 +2,7 @@
 id = "ref/eq-weapon/blanch-bomb-silver"
 kind = "item"
 title = "Blanch bomb (silver)"
+aon = "EquipmentMiscDisplay.aspx?ItemName=Blanch%20bomb%20%28silver%29"
 source_ids = ["alchemy-manual"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "blanch_bomb_silver", path = "json/equipment_weapons.json" },
@@ -16,14 +17,14 @@ page = "27"
 [fields]
 kind = "item"
 category = "Weapons"
-price = "100gp"
+price = "100 gp"
 weight = "0.5 lb."
 +++
 
 ## Blanch bomb (silver)
 
 ::: statblock
-Price: 100gp
+Price: 100 gp
 Weight: 0.5 lb.
 Category: Alchemical Weapons
 :::

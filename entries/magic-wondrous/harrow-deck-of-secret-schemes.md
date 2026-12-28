@@ -2,6 +2,7 @@
 id = "ref/magic-wondrous/harrow-deck-of-secret-schemes"
 kind = "item"
 title = "Harrow Deck of Secret Schemes"
+aon = "MagicWondrousDisplay.aspx?FinalName=Harrow%20Deck%20of%20Secret%20Schemes"
 source_ids = ["inner-sea-intrigue"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "harrow_deck_of_secret_schemes", path = "json/magic_wondrous_slotless03.json" },
@@ -16,7 +17,7 @@ page = "53"
 [fields]
 kind = "item"
 category = "Wondrous Items"
-price = "32,400 gp"
+price = "34,400 gp"
 weight = "-"
 slot = "none"
 aura = "moderate divination"
@@ -27,7 +28,7 @@ caster_level = "9th"
 Aura: moderate divination
 CL: 9th
 Slot: none
-Price: 32,400 gp
+Price: 34,400 gp
 Weight: -
 :::
 

@@ -2,6 +2,7 @@
 id = "ref/magic-artifact/icecrown-of-irrisen"
 kind = "item"
 title = "Icecrown of Irrisen"
+aon = "MagicArtifactsDisplay.aspx?ItemName=Icecrown%20of%20Irrisen"
 source_ids = ["pathfinder-72-the-witch-queens-revenge"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "icecrown_of_irrisen", path = "json/magic_artifact2.json" },
@@ -15,7 +16,7 @@ kind = "item"
 category = "Artifacts"
 price = "-"
 weight = "3 lbs."
-slot = "head"
+slot = "none"
 aura = "strong transmutation"
 caster_level = "20th"
 +++
@@ -23,7 +24,7 @@ caster_level = "20th"
 ::: statblock
 Aura: strong transmutation
 CL: 20th
-Slot: head
+Slot: none
 Price: -
 Weight: 3 lbs.
 :::

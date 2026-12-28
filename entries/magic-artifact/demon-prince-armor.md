@@ -2,6 +2,7 @@
 id = "ref/magic-artifact/demon-prince-armor"
 kind = "item"
 title = "Demon Prince Armor"
+aon = "MagicArtifactsDisplay.aspx?ItemName=Demon%20Prince%20Armor"
 source_ids = ["ultimate-equipment"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "demon_prince_armor", path = "json/magic_artifact2.json" },

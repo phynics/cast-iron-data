@@ -2,6 +2,7 @@
 id = "ref/tech-weapon/beam-cannon-emp-cannon"
 kind = "item"
 title = "Beam Cannon (EMP cannon)"
+aon = "EquipmentTechWeaponsDisplay.aspx?ItemName=Beam%20cannon%20%28EMP%20cannon%29"
 source_ids = ["pathfinder-89-palace-of-fallen-stars"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "beam_cannon_emp_cannon", path = "json/equipment_tech_weapons.json" },
@@ -24,7 +25,7 @@ Cost: 58,000 gp
 Type: two-handed ranged
 Proficiency: exotic (heavy weaponry)
 Weight: 18 lbs.
-Damage: 2d6 (small), 3d6 (medium)
+Damage: Special (see EMP cannon below)
 Damage Type: See below
 Critical: ×2
 Range: 300 ft.
