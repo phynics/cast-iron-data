@@ -63,13 +63,14 @@ cast-iron-corpus fmt --check .    # change nothing; name the first line that is 
 ```
 
 To run the app's content build as well (published ids still resolve, every book has a slot, every
-entry is reachable), clone Cast Iron for its two lists and run, from the root of this repository:
+entry is reachable), clone Cast Iron for its published lists and section map and run, from the root of this repository:
 
 ```sh
 git clone --depth 1 https://github.com/phynics/cast-iron ../cast-iron
 cast-iron-compile --corpus . --out /tmp/content --reports /tmp/reports \
   --published ../cast-iron/sources/published-ids.txt \
-  --book-slots ../cast-iron/sources/published-books.txt
+  --book-slots ../cast-iron/sources/published-books.txt \
+  --legacy-sections ../cast-iron/sources/legacy-sections.json
 ```
 
 A new publication needs a line in the app's `sources/published-books.txt` first: in Cast Iron, run
