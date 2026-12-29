@@ -64,11 +64,14 @@ longer resolves, a book has no slot in the app's `sources/published-books.txt`, 
 unreachable. To run it locally, see "Check locally" in the
 [README](README.md).
 
-The workflow then reads every file of the compiled library with the code of the released app
+The workflow then checks the compiled files against the released app
 (`release` branch of Cast Iron, `scripts/released-reader`), because an app that has not updated itself
 yet can still download the newest library. When that step says that the released app cannot read the
 library, the app needs a higher `SCHEMA_VERSION` before the change can go into a tag. Releases before
-the current one are not checked.
+the current one are not checked. The reader checks the catalog references in `printings.json`
+after reading all files. It checks `access.json` against the release schema separately because
+the app does not load that file. An unclassified file means the checker needs updating. Compare
+it with the released app before deciding whether the file affects compatibility.
 
 `check` fails with a message like `entries/rule/ambush.md:14: unknown link target
 `ref/skill/stealh``. The message names the file and line. It also fails when a typed field
