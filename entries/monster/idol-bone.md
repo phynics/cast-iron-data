@@ -80,7 +80,7 @@ Per day: 3/day: bane (DC 12), cause fear (DC 12), deathwatch^S^, hide from undea
 
 ###### S {#footnote-s}
 
-See "Share Abilities" below
+Share Abilities
 
 ### Statistics
 

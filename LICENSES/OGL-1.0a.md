@@ -1025,6 +1025,7 @@ license text above.
 - **Pathfinder Campaign Setting: Inner Sea Taverns** Pathfinder Campaign Setting: Inner Sea Taverns © 2018, Paizo Inc.; Authors: Kate Baker, Eleanor Ferron, Michelle Jones, Jason Keeley, Luis Loza, Jacob W. Michaels, Joe Pasini, and David N. Ross.
 - **Pathfinder Roleplaying Game Primitive Human** Pathfinder Roleplaying Game Primitive Human © 2014, Paizo Inc.; Author: Jason Bulmahn.
 
-## Section 15 notice pending
+## Publication records
 
-`notice_pending` in [`legal.toml`](../legal.toml) names the publications that have no Section 15 notice in any source the project reviewed. Their records ship as assumed Open Game Content under the Open Game License; the project tracks their notice coverage as open work.
+See the [source review](source-review-1345.md) for the separate Community Use basis of
+*Hodgepodge from the Grand Lodge!* and [legal.toml](../legal.toml) for publication records.

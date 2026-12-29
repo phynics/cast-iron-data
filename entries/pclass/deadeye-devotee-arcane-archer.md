@@ -21,9 +21,6 @@ Dedicated followers of [Erastil](ref/faith/erastil) become closer to their god b
 and caring for each other. They can tap into the power of the Elk Father, who guides and empowers
 their arrows.
 
-**This is an archetype of the [Arcane Archer](ref/pclass/arcane-archer).** It shares the same
-abilities and progression of that class, with the following changes:
-
 **Requirements:** To qualify to become a Deadeye devotee, a character must fulfill all the following
 criteria.
 

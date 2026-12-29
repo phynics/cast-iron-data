@@ -82,7 +82,7 @@ Per day: 3/day: create water, goodberry, tree shape^S^\
 
 ###### S {#footnote-s}
 
-See "Share Abilities" below
+Share Abilities
 
 ### Statistics
 
