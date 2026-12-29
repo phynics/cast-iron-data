@@ -37,6 +37,16 @@ struct Checks {
 }
 
 impl Checks {
+    fn check_shards(&self, prefix: &str, read_names: &[&str]) -> Result<(), String> {
+        for shard in &self.shards {
+            let name = shard.strip_prefix(prefix).unwrap_or(shard);
+            if !name.starts_with("entries/") || !read_names.contains(&name) {
+                return Err(format!("{shard}: the catalog names it, and it was not read as entries"));
+            }
+        }
+        Ok(())
+    }
+
     // There is one shard reference per catalog entry. The manifest may list
     // printings first, so check the largest reference only after reading both.
     fn check_printings(&self) -> Result<(), String> {
@@ -56,7 +66,7 @@ fn read(name: &str, bytes: &[u8], checks: &mut Checks) -> Result<bool, String> {
         CATALOG_FILE => checks.shards.extend(Catalog::decode_binary(bytes)?.entries.into_iter().map(|e| e.shard)),
         "printings.json" => {
             // The wasm32 reader decodes triples of usize. Only the first
-            // column is a catalog index.
+            // column is dereferenced by the reader.
             let rows: Vec<[u32; 3]> = json(bytes)?;
             checks.last_printing = rows.iter().map(|row| row[0]).max();
         }
@@ -141,12 +151,7 @@ fn run(content: &Path) -> Result<String, Failure> {
         return Err(NotChecked(format!("Classify these files in scripts/released-reader: {unknown:?}")));
     }
     checks.check_printings().map_err(Refused)?;
-    // The app finds an entry by the path in the catalog.
-    if let Some(shard) = checks.shards.iter().find(|shard| {
-        !read_names.contains(&shard.strip_prefix(&prefix).unwrap_or(shard))
-    }) {
-        return Err(Refused(format!("{shard}: the catalog names it, and it was not read as entries")));
-    }
+    checks.check_shards(&prefix, &read_names).map_err(Refused)?;
     let faults = checks.faults;
     for fault in &faults {
         println!("{fault}");
@@ -199,6 +204,18 @@ mod tests {
             assert!(read(name, input.as_bytes(), &mut checks).unwrap(), "{name}");
             assert!(read(name, b"false", &mut checks).is_err(), "{name}");
         }
+    }
+
+    #[test]
+    fn an_entry_must_resolve_to_a_read_entry_shard() {
+        let mut checks = Checks::default();
+        let names = ["entries/one", "printings.json"];
+        checks.shards.push("v1/entries/one".into());
+        checks.check_shards("v1/", &names).unwrap();
+        checks.shards[0] = "entries/missing".into();
+        assert!(checks.check_shards("v1/", &names).is_err());
+        checks.shards[0] = "v1/printings.json".into();
+        assert!(checks.check_shards("v1/", &names).is_err());
     }
 
     #[test]
