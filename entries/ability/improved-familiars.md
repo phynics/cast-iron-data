@@ -213,14 +213,17 @@ master must be within one step of.
 
 ###### ^4^ {#footnote-c}
 
-A clockwork familiar needs crafting; see monster entry
+A spellcaster can select a [clockwork familiar](ref/monster/clockwork-clockwork-familiar) at 7th
+level with [Improved Familiar](ref/feat/improved-familiar). The creature entry also explains how to
+build one.
 
 ###### ^1^ {#footnote-t}
 
-This may be replaced with any other animal from the standard [familiar](ref/ability/familiars) list,
-with the appropriate template ([celestial](ref/template/celestial),
-[entropic](ref/template/entropic), [fey-touched](ref/template/fey-touched-creature),
-[fiendish](ref/template/fiendish), or [resolute](ref/template/resolute)) applied to it.
+For a [celestial](ref/template/celestial), [entropic](ref/template/entropic),
+[fiendish](ref/template/fiendish), or [resolute](ref/template/resolute) familiar, you can apply
+the same template to another animal on the standard [familiar](ref/ability/familiars) list.
+Spellcasters with ties to the fey can choose a [fey-touched creature](ref/template/fey-touched-creature)
+as an improved familiar at 3rd level. The template requires a living creature.
 
 ###### ^5^ {#footnote-h}
 
@@ -233,10 +236,13 @@ The pyrausta's heart spark glows slightly less brightly, but more steadily. This
 
 ###### ^3^ {#footnote-e}
 
-The spellcaster's alignment **must** match this eactly, instead of being within one step of the
-familiar's alignment.
+Your alignment must fall within the group shown. The usual one-step allowance does not apply
+to these choices.
 
 ###### ^6^ {#footnote-n}
 
-The spellcaster's alignment **must** be True Neutral, or the spellcaster must be a
-[duskwalker](ref/race/duskwalker) with the [Personal Chronicler](ref/feat/personal-chronicler) feat.
+A true neutral spellcaster can select a [nosoi](ref/monster/psychopomp-nosoi) at 7th level with
+[Improved Familiar](ref/feat/improved-familiar).
+A [duskwalker](ref/race/duskwalker) can also gain a fledgling nosoi through
+[Personal Chronicler](ref/feat/personal-chronicler). That feat explains when the bird gains the
+statistics of a nosoi.

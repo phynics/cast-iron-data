@@ -33,7 +33,8 @@ opportunity.
 
 ###### ^2^ {#footnote-2}
 
-Readying does not provoke an attack of opportunity, but the readied action may when it occurs.
+You provoke no attack of opportunity when you ready an action. Performing that action later
+may still provoke one.
 
 ###### ^3^ {#footnote-3}
 

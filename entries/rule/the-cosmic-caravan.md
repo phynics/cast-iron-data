@@ -64,6 +64,5 @@ it with a d% roll.
 
 ###### ^1^ {#footnote-c}
 
-You were born right on the dividing line between two consecutive signs, providing you with a choice
-of which sign to adopt. Reroll d%; then choose between the resulting sign, or either of the signs
-adjacent to it.
+On the cusp, reroll d% and choose one of three signs. Take the sign you just rolled or either
+of its immediate neighbors.

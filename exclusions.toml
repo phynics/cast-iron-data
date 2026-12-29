@@ -52258,6 +52258,11 @@ path = "json/rules_gm03.json#making_basic_treasure_interesting"
 records = 0
 reason = "1 footnote pointing to Wikipedia removed. The source citation retains the target of existing links (phynics/cast-iron#1345)"
 
+[[excluded]]
+path = "json/class_abilities6.json#improved_familiars|section:clockwork-construction"
+records = 0
+reason = "1 footnote requiring a caster to craft a clockwork familiar removed. Bestiary 5 p. 57 gives eligibility and a separate construction recipe. The link retains both (phynics/cast-iron#1345)"
+
 [[rejected]]
 path = "json/archetypes_barbarian.json#totem_warrior"
 reason = "converter native exclusion (ref/arc-barbarian/totem-warrior): json/archetypes_barbarian.json#totem_warrior uses compileFrom; recipe expansion is not implemented"

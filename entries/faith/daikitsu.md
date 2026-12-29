@@ -37,4 +37,4 @@ Industry, [Monsoon](ref/domain/weather)^[1](ref/faith/daikitsu#footnote-a)^,
 
 ###### ^1^ {#footnote-a}
 
-Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.
+[Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) is required.

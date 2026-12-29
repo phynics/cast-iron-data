@@ -66,7 +66,7 @@ _[see invisibility](ref/spell/see-invisibility)_ for 1 round.
 
 ###### ^1^ {#footnote-s}
 
-A spell from the spellbook creator's specialty school.
+This spell belongs to the creator's specialty school.
 
 ###### ^2^ {#footnote-op}
 

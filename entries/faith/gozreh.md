@@ -246,7 +246,7 @@ all four types of elemental)\
 
 ###### ^1^ {#footnote-a}
 
-Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.
+[Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) is required.
 
 ###### ^3^ {#footnote-t}
 
@@ -256,5 +256,4 @@ are neutral.
 
 ###### ^2^ {#footnote-w}
 
-This is an aquatic variant that may also be used to communicate with underwater creatures in
-addition to land.
+When preparing whispering wind, you can change it to carry the message through water.
