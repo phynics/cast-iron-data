@@ -52261,7 +52261,7 @@ reason = "1 footnote pointing to Wikipedia removed. The source citation retains 
 [[excluded]]
 path = "json/class_abilities6.json#improved_familiars|section:clockwork-construction"
 records = 0
-reason = "1 footnote requiring a caster to craft a clockwork familiar removed. Bestiary 5 p. 57 gives eligibility and a separate construction recipe. The link retains both (phynics/cast-iron#1345)"
+reason = "1 footnote requiring crafting for a clockwork familiar removed. Bestiary 5 p. 57 gives eligibility and a separate construction recipe. The link retains both (phynics/cast-iron#1345)"
 
 [[rejected]]
 path = "json/archetypes_barbarian.json#totem_warrior"

@@ -64,5 +64,5 @@ it with a d% roll.
 
 ###### ^1^ {#footnote-c}
 
-On the cusp, reroll d% and choose one of three signs. Take the sign you just rolled or either
-of its immediate neighbors.
+On the cusp, reroll d% and choose one of three signs. Take the sign you just rolled or either of its
+immediate neighbors.

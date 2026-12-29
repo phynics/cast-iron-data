@@ -220,10 +220,11 @@ build one.
 ###### ^1^ {#footnote-t}
 
 For a [celestial](ref/template/celestial), [entropic](ref/template/entropic),
-[fiendish](ref/template/fiendish), or [resolute](ref/template/resolute) familiar, you can apply
-the same template to another animal on the standard [familiar](ref/ability/familiars) list.
-Spellcasters with ties to the fey can choose a [fey-touched creature](ref/template/fey-touched-creature)
-as an improved familiar at 3rd level. The template requires a living creature.
+[fiendish](ref/template/fiendish), or [resolute](ref/template/resolute) familiar, you can apply the
+same template to another animal on the standard [familiar](ref/ability/familiars) list. At 3rd
+level, spellcasters with ties to the fey can select a
+[fey-touched](ref/template/fey-touched-creature) familiar in much the same way as a celestial or
+infernal familiar. Only living creatures can receive this template.
 
 ###### ^5^ {#footnote-h}
 
@@ -236,13 +237,13 @@ The pyrausta's heart spark glows slightly less brightly, but more steadily. This
 
 ###### ^3^ {#footnote-e}
 
-Your alignment must fall within the group shown. The usual one-step allowance does not apply
-to these choices.
+Your alignment must fall within the group shown. The usual one-step allowance does not apply to
+these choices.
 
 ###### ^6^ {#footnote-n}
 
-A true neutral spellcaster can select a [nosoi](ref/monster/psychopomp-nosoi) at 7th level with
-[Improved Familiar](ref/feat/improved-familiar).
-A [duskwalker](ref/race/duskwalker) can also gain a fledgling nosoi through
+To select a [nosoi](ref/monster/psychopomp-nosoi) with
+[Improved Familiar](ref/feat/improved-familiar), the spellcaster must be true neutral and at least
+7th level. A [duskwalker](ref/race/duskwalker) can also gain a fledgling nosoi through
 [Personal Chronicler](ref/feat/personal-chronicler). That feat explains when the bird gains the
 statistics of a nosoi.

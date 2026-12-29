@@ -33,8 +33,8 @@ opportunity.
 
 ###### ^2^ {#footnote-2}
 
-You provoke no attack of opportunity when you ready an action. Performing that action later
-may still provoke one.
+You provoke no attack of opportunity when you ready an action. Performing that action later may
+still provoke one.
 
 ###### ^3^ {#footnote-3}
 

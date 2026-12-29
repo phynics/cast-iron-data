@@ -73,21 +73,22 @@ condition in a combined list. They do not make every book a printing of that lis
 
 - **c** · *Bestiary 5*, p. 57 gives the level and feat for choosing a clockwork familiar.
   Its construction section describes how to make one. Neither the feat rule there nor
-  the creature's construction recipe says the master must personally craft it.
+  the construction section makes crafting a prerequisite for the feat.
   Omit that extra requirement and record the omission in the ledger. Keep the explicit
   self-creation requirement for the homunculus in **h** (*Core Rulebook*, sixth printing,
   p. 127).
 - **t** · *Core Rulebook*, p. 127 permits other celestial and fiendish animals from the
   standard list. *Ultimate Magic*, second printing, p. 251 includes entropic and resolute
   animals in the same provision. *Heroes from the Fringe*, p. 17 gives a separate
-  option for casters with ties to the fey. Preserve the living-creature restriction and
-  distinguish this option from the four substitutions.
+  option for casters with ties to the fey. Keep the comparison with celestial and
+  infernal familiars and the restriction to living creatures.
 - **e** · Apply each marked alignment to the caster. The specific conditions below
   take precedence over the general one-step allowance for these choices.
 - **n** · *Bestiary 4*, p. 220 gives the true neutral, 7th-level Improved Familiar route.
   *Plane-Hopper's Handbook*, p. 16 describes the duskwalker's fledgling and when to
   use nosoi statistics. Link to Personal Chronicler for its own level and repeat-feat
-  conditions. Choosing a fledgling does not immediately confer full nosoi statistics.
+  conditions. A duskwalker with another way to obtain a familiar can qualify at level
+  5. Without one, the feat can be taken a second time from level 7.
 - The separate pyrausta summary in **p** follows *Legacy of Dragons*, p. 27.
   Keep the loss of both fast healing and heart of flame.
 
@@ -98,7 +99,7 @@ condition in a combined list. They do not make every book a printing of that lis
 | Seru | Evil, arcane caster level 7 | *Monster Codex*, p. 208 |
 | Shadow drake | Evil, level 7 | *Bestiary 4*, p. 80 |
 | Pooka | Non-lawful, level 7 | *Bestiary 4*, p. 216 |
-| Nehushtan | Good, level 7 | *Scourge of the Godclaw*, p. 86 |
+| Nehushtan | Good, level 7 | *Scourge of the Godclaw*, pp. 86–87 |
 | Familiar automaton | Lawful, level 7 | *Construct Handbook*, p. 24 |
 
 #### Faith and other rules
@@ -117,7 +118,8 @@ condition in a combined list. They do not make every book a printing of that lis
 #### Repeated legends
 
 The 61 Acolyte of Apocrypha labels keep the trait requirement and link. *Divine
-Anthology*, pp. 22–27 gives the trait and its subdomain conditions. The 17 spellbook
+Anthology*, pp. 22–27 gives the trait and its subdomain conditions. *The Flooded
+Cathedral*, pp. 72–73 marks Portal for Onos and Self-Realization for Scal. The 17 spellbook
 legends identify spells from the creator's specialty school as described in *Ultimate
 Magic*, p. 121. These are checks of the legends. They do not establish that every
 individual deity or spell in the surrounding tables is correct.
