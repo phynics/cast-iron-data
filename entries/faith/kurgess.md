@@ -158,4 +158,4 @@ Self-Realization (Strength)^[1](ref/faith/kurgess#footnote-a)^, [Trade](ref/doma
 
 ###### ^1^ {#footnote-a}
 
-Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.
+[Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) is required.

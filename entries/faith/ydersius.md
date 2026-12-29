@@ -82,11 +82,11 @@ Leadership, Martyr, [Saurian](ref/domain/scalykind), [Tactics](ref/domain/war)\
 
 ###### ^1^ {#footnote-a}
 
-Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.
+[Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) is required.
 
 ###### ^2^ {#footnote-s}
 
-Can only be used to take the form of a snake or serpent.
+Choose a snake or serpent form.
 
 ###### ^3^ {#footnote-f}
 

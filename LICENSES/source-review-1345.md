@@ -62,32 +62,69 @@ These scans do not detect every possible unmarked insertion.
 | Making Basic Treasure Interesting, b | *GameMastery Guide*, p. 110 names the dictionary. [The dataset](https://github.com/jasontankapps/pathfinder-data-1-e/blob/08ea71f24375908d0190c822fd1fd080797667a9/json/rules_gm03.json#L815) adds a Wikipedia pointer. | Keep the book title in the paragraph. Replace the pointer with the printed source citation at the existing anchor. |
 | Bone, Jade, Stone and Wood Idol, s | *What Lies in Dust*, pp. 82–85 describes Share Abilities. [The dataset](https://github.com/jasontankapps/pathfinder-data-1-e/blob/08ea71f24375908d0190c822fd1fd080797667a9/json/monsters14.json#L920) adds navigation instructions. | Retain the ability name, footnote anchors and marked spells. Remove the navigation prose. |
 
-### Twelve paraphrases to resolve before selecting an edition
+### Twelve paraphrases checked against print
 
-The old inventory marked these rows for retention without a text match in the reference
-sites. The actions below concern the words still present. Preserve the mechanics and
-anchors when replacing text. Record any omissions in the ledger.
+The earlier inventory marked these footnotes for retention without a text match in the
+reference sites. The following checks used the printed pages. Keep the original targets
+and the printed limits on each choice. The page references identify the source of each
+condition in a combined list. They do not make every book a printing of that list.
 
-| Entry and footnote | Source | Next action |
+#### Improved Familiars
+
+- **c** · *Bestiary 5*, p. 57 gives the level and feat for choosing a clockwork familiar.
+  Its construction section describes how to make one. Neither the feat rule there nor
+  the construction section makes crafting a prerequisite for the feat.
+  Omit that extra requirement and record the omission in the ledger. Keep the explicit
+  self-creation requirement for the homunculus in **h** (*Core Rulebook*, sixth printing,
+  p. 127).
+- **t** · *Core Rulebook*, p. 127 permits other celestial and fiendish animals from the
+  standard list. *Ultimate Magic*, second printing, p. 251 includes entropic and resolute
+  animals in the same provision. *Heroes from the Fringe*, p. 17 gives a separate
+  option for casters with ties to the fey. Keep the comparison with celestial and
+  infernal familiars and the restriction to living creatures.
+- **e** · Apply each marked alignment to the caster. The specific conditions below
+  take precedence over the general one-step allowance for these choices.
+- **n** · *Bestiary 4*, p. 220 gives the true neutral, 7th-level Improved Familiar route.
+  *Plane-Hopper's Handbook*, p. 16 describes the duskwalker's fledgling and when to
+  use nosoi statistics. Link to Personal Chronicler for its own level and repeat-feat
+  conditions. A duskwalker with another way to obtain a familiar can qualify at level
+  5. Without one, the feat can be taken a second time from level 7.
+- The separate pyrausta summary in **p** follows *Legacy of Dragons*, p. 27.
+  Keep the loss of both fast healing and heart of flame.
+
+| Familiar marked **e** | Caster | Source |
 |---|---|---|
-| Improved Familiars, c | *Bestiary 5*, p. 57 | Verify eligibility separately from the construction recipe. Omit the crafting requirement unless independently supported. |
-| Improved Familiars, t | *Core Rulebook*, p. 127 | Check the five template substitutions individually and credit their sources. Omit any unsupported substitutions. |
-| Improved Familiars, e | Creature entries for sootwing bat, isitoq, seru, shadow drake, pooka, nehushtan and familiar automaton | Verify each alignment restriction before replacing the blanket assertion. |
-| Improved Familiars, n | *Bestiary 4*, p. 220 and *Plane-Hopper's Handbook*, p. 16 | Separate the nosoi qualifications for Improved Familiar and Personal Chronicler. |
-| Gozreh, w | *Inner Sea Gods*, p. 75 | Restate the water transmission condition and retain its targets. |
-| Iapholi, m | *Pathfinder* 144, p. 75 | Retain the magical beast restriction in a short label. |
-| Urgathoa, n | *Inner Sea Gods*, p. 163 | Retain the necromancer restriction in a short label. |
-| Ydersius, s | *Pathfinder* 42, p. 71 | Retain the snake or serpent restriction in a short label. |
-| Miscellaneous Actions, 2 | *Core Rulebook*, p. 203 | Distinguish readying from performing the readied action. |
-| Overland Movement, 1 | *Core Rulebook*, p. 174 | Restore the carrying capacity reference and check the plural. |
-| The Cosmic Caravan, c | *Occult Mysteries*, p. 37 | Verify the reroll and all three sign choices against print. |
-| Detect Evil, e | *Core Rulebook*, p. 266 | Check both exclusions against their rows in the table. |
+| Sootwing bat | Evil, level 5 | *Monster Codex*, p. 88 |
+| Isitoq | Evil, level 5 | *Bestiary 4*, p. 159 |
+| Seru | Evil, arcane caster level 7 | *Monster Codex*, p. 208 |
+| Shadow drake | Evil, level 7 | *Bestiary 4*, p. 80 |
+| Pooka | Non-lawful, level 7 | *Bestiary 4*, p. 216 |
+| Nehushtan | Good, level 7 | *Scourge of the Godclaw*, pp. 86–87 |
+| Familiar automaton | Lawful, level 7 | *Construct Handbook*, p. 24 |
+
+#### Faith and other rules
+
+| Entry and footnote | Printed page | Disposition |
+|---|---|---|
+| Gozreh, w | *Inner Sea Gods*, p. 75 | Choose water transmission when preparing whispering wind. The prior line described recipients instead. |
+| Iapholi, m | *Midwives to Death*, p. 75 | Limit the form to a magical beast. |
+| Urgathoa, n | *Inner Sea Gods*, p. 163 | Preserve the necromancer requirement on the wizard rows. The sorcerer rows are separate. |
+| Ydersius, s | *Sanctum of the Serpent God*, p. 71 | Preserve the snake or serpent limit on all three forms. |
+| Miscellaneous Actions, 2 | *Core Rulebook*, p. 203 | Separate readying from performing the action. Only the latter can provoke. |
+| Overland Movement, 1 | *Core Rulebook*, p. 174 | Correct the plural and supply the p. 171 carrying capacity reference. |
+| The Cosmic Caravan, c | *Occult Mysteries*, p. 37 | Keep the reroll and both neighbors of the new result. |
+| Detect Evil, e | *Core Rulebook*, p. 266 | Direct undead and outsiders to their own rows. |
+
+#### Repeated legends
+
+The 61 Acolyte of Apocrypha labels keep the trait requirement and link. *Divine
+Anthology*, pp. 22–27 gives the trait and its subdomain conditions. *The Flooded
+Cathedral*, pp. 72–73 marks Portal for Onos and Self-Realization for Scal. The 17 spellbook
+legends identify spells from the creator's specialty school as described in *Ultimate
+Magic*, p. 121. These are checks of the legends. They do not establish that every
+individual deity or spell in the surrounding tables is correct.
 
 ### Package review still required
-
-Check the short Acolyte of Apocrypha condition against *Divine Anthology*, pp. 22–27,
-and the 17 spellbook legends against *Ultimate Magic*, p. 121. Use a trait reference
-and a short school label where the wording is editorial.
 
 Verify the actual website and Prepared packages after the next corpus pin. The source
 bundle needs a separate review. The append-only ledger retains 228 historical #109

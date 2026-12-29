@@ -51,4 +51,4 @@ kind = "none"
 
 ###### ^1^ {#footnote-m}
 
-Can only be used to assume the form of a magical beast.
+The chosen form must be a magical beast.

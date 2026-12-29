@@ -66,7 +66,7 @@ all resistance to cold, but does not ignore immunity to cold.
 
 ###### ^1^ {#footnote-s}
 
-A spell from the spellbook creator's specialty school.
+This spell belongs to the creator's specialty school.
 
 ###### ^2^ {#footnote-op}
 

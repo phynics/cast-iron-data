@@ -101,4 +101,4 @@ will indicate whether this applies.
 
 ###### ^1^ {#footnote-e}
 
-Excludes undead and outsiders, which have their own entries on the table.
+For undead and outsiders, use their separate rows instead of the aligned creature row.

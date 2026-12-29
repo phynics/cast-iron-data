@@ -89,7 +89,7 @@ points. If this is enough for you to reach 0 hit points or higher, you do not fa
 
 ###### ^1^ {#footnote-s}
 
-A spell from the spellbook creator's specialty school.
+This spell belongs to the creator's specialty school.
 
 ###### ^2^ {#footnote-op}
 

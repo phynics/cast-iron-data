@@ -74,7 +74,7 @@ on saving throws.
 
 ###### ^1^ {#footnote-s}
 
-A spell from the spellbook creator's specialty school.
+This spell belongs to the creator's specialty school.
 
 ###### ^2^ {#footnote-op}
 

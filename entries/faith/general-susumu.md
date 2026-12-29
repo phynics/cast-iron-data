@@ -50,4 +50,4 @@ Hubris (Glory)^[1](ref/faith/general-susumu#footnote-a)^, Hubris
 
 ###### ^1^ {#footnote-a}
 
-Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.
+[Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) is required.

@@ -272,7 +272,7 @@ regional holidays\
 
 ###### ^1^ {#footnote-a}
 
-Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.
+[Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) is required.
 
 ###### ^2^ {#footnote-w}
 
@@ -280,4 +280,4 @@ Arcane version.
 
 ###### ^3^ {#footnote-n}
 
-Only necromancers gain this benefit.
+For wizards, this benefit is limited to necromancers.

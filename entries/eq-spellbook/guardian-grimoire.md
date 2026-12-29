@@ -78,4 +78,4 @@ attacking creature must reroll the attack, taking the second roll even if it is 
 
 ###### ^1^ {#footnote-s}
 
-A spell from the spellbook creator's specialty school.
+This spell belongs to the creator's specialty school.

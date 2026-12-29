@@ -124,4 +124,4 @@ Demon (Evil), Resolve, Self-Realization (Strength)^[1](ref/faith/haagenti#footno
 
 ###### ^1^ {#footnote-a}
 
-Requires the [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) trait.
+[Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) is required.

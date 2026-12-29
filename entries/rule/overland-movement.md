@@ -93,8 +93,8 @@ animals.
 
 ###### ^1^ {#footnote-1}
 
-Quadrupeds, such as horses, can carry heavier load than characters can. See
-[Carrying Capacity](ref/rule/carrying-capacity) for more information.
+Quadrupeds such as horses can carry heavier loads than characters can. See
+[Carrying Capacity](ref/rule/carrying-capacity) in the Core Rulebook, page 171.
 
 ###### ^2^ {#footnote-2}
 
