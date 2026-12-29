@@ -32,11 +32,11 @@ not contain it.
 
 ## Open Game License v1.0a: Open Game Content
 
-The rules text in the entries is Open Game Content, used under the Open Game License, version 1.0a.
+The corpus uses the Open Game License, version 1.0a, for the Open Game Content in its entries.
+The publication and entry records identify material used under Community Use alone.
 Section 10 of the license requires a copy of it with every copy of the Open Game Content, so
 [LICENSES/OGL-1.0a.md](LICENSES/OGL-1.0a.md) carries the full license text, the Product Identity
-declaration, and the complete Section 15 copyright notice list for every publication in the corpus.
-It also lists the publications whose Section 15 notice is still pending (see below).
+declaration and the Section 15 notices for the Open Game Content.
 
 The OGL covers only Open Game Content. Product Identity is excluded from its grant.
 
@@ -55,11 +55,12 @@ descriptive text about them. Those uses rest on Paizo's Community Use Policy
 The policy allows free, non-commercial use only. This repository and everything built from it must
 stay free to use and access.
 
-## Section 15 notice pending
+## Publication records
 
-`notice_pending` in `legal.toml` names the publications that have no Section 15 notice in any source
-the project reviewed. Their records are kept as assumed Open Game Content under the Open Game
-License.
+The [source review](LICENSES/source-review-1345.md) explains the Community Use basis for
+*Hodgepodge from the Grand Lodge!* and the two prestige archetypes taken from the post.
+The current `notice_pending` list in `legal.toml` is empty. Editorial wording and the contents
+of any permanent distribution still require review.
 
 ## Where the content came from
 
@@ -102,22 +103,11 @@ that only the dataset's editor added (a pointer, a commentary note, a compiled l
 whose origin is unclear, goes, with a row in `exclusions.toml`. The printed "Bonus feat." legends in
 stat blocks stay as printed text.
 
-**What the corpus holds now.** Pull request #115 removed the notes that the audit had confirmed
-absent from both AoN and the PRD, under the earlier test that required an AoN or PRD match. It skipped the stat paragraph of
-*Maniac Hand* to keep its printed stat values, although the audit found it unmatched; the paragraph
-holds two editorial parentheticals ("assumed; consult your GM"). Pull
-request #113 removed the 438 page-citation blocks and converted their citations to structured source
-rows. It excluded 4 book and page pairs it could not check, because the books were not available for
-a print check (*Pathfinder #30: The Twice-Damned Prince* pp. 68 and 69, and *Pathfinder #43: Haunting
-of Harrowstone* pp. 80 and 81, on *Animated Object*). At corpus v0.1.30, about 770 footnote
-blocks in about 530 entries remained. Most are notes that a Paizo book prints, such as notes under tables and the markers on spell
-lists. More than half have a recorded match on an AoN page or in a PRD document. Others stay because
-the printed book carries them, although AoN and the PRD lack or reword them (for example notes on the
-*GameMastery Guide* random tables). Issue #117 applies the 2026-11-20 test to the notes still under
-review: it removes the pointers, commentary notes, compiled lists (for example the class lists in
-*Age*) and editorial prose (for example the plug in *Tavern Toolbox*) that only the dataset's editor
-added, and the unclear notes. At v0.1.30, some of those notes were still in the corpus, and the count falls once that change
-merges. A note in v0.1.30 is therefore not necessarily one that AoN, the PRD or the book carries.
+**Review history.** [Data #115](https://github.com/phynics/cast-iron-data/pull/115)
+removed notes under the earlier test requiring a match on AoN or in the PRD.
+[Data #123](https://github.com/phynics/cast-iron-data/pull/123) applied the print test
+and removed another 60 footnotes and 15 paragraphs. The [source review](LICENSES/source-review-1345.md)
+reconciles these changes with v1.2.0, records later corrections and lists the remaining cases.
 
 **The basis.** A match on AoN, in the PRD or in the printed book is evidence of provenance: it helps
 show that the text is Paizo game text. It is not a separate license. The OGL 1.0a covers wording that is

@@ -82,7 +82,7 @@ Per day: 3/day: pass without trace, summon monster I (viper only)\
 
 ###### S {#footnote-s}
 
-See "Share Abilities" below
+Share Abilities
 
 ### Statistics
 

@@ -52223,6 +52223,41 @@ path = "descriptive-text/monster-codex"
 records = 68
 reason = "The corpus leaves out the background text of the Monster Codex chapters: the essay about each kind of monster, and the introductions to encounter groups, example creatures and new rules that only describe. Rules, encounter tables, most sentences that say how to use or play an encounter, and the sidebar about the serpentfolk skin ritual stay. The rules in the troll and ghoul essays stay. Owner decision of 2026-12-25. Refs phynics/cast-iron-data#658."
 
+[[excluded]]
+path = "json/prestige_classes.json#deadeye_devotee_arcane_archer|section:archetype-introduction"
+records = 0
+reason = "1 paragraph of dataset commentary absent from the Paizo article removed. The class relationship remains in the entry (phynics/cast-iron#1345)"
+
+[[excluded]]
+path = "json/prestige_classes.json#thought_thief_arcane_trickster|section:archetype-introduction"
+records = 0
+reason = "1 paragraph of dataset commentary absent from the Paizo article removed. The class relationship remains in the entry (phynics/cast-iron#1345)"
+
+[[excluded]]
+path = "json/monsters14.json#idol_bone"
+records = 0
+reason = "1 footnote with dataset navigation removed. The spell key retains the printed ability name (phynics/cast-iron#1345)"
+
+[[excluded]]
+path = "json/monsters14.json#idol_jade"
+records = 0
+reason = "1 footnote with dataset navigation removed. The spell key retains the printed ability name (phynics/cast-iron#1345)"
+
+[[excluded]]
+path = "json/monsters14.json#idol_stone"
+records = 0
+reason = "1 footnote with dataset navigation removed. The spell key retains the printed ability name (phynics/cast-iron#1345)"
+
+[[excluded]]
+path = "json/monsters14.json#idol_wood"
+records = 0
+reason = "1 footnote with dataset navigation removed. The spell key retains the printed ability name (phynics/cast-iron#1345)"
+
+[[excluded]]
+path = "json/rules_gm03.json#making_basic_treasure_interesting"
+records = 0
+reason = "1 footnote pointing to Wikipedia removed. The source citation retains the target of existing links (phynics/cast-iron#1345)"
+
 [[rejected]]
 path = "json/archetypes_barbarian.json#totem_warrior"
 reason = "converter native exclusion (ref/arc-barbarian/totem-warrior): json/archetypes_barbarian.json#totem_warrior uses compileFrom; recipe expansion is not implemented"

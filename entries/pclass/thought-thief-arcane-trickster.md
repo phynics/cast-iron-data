@@ -19,9 +19,6 @@ kind = "none"
 
 A thought thief will happily rip ideas from their victim's head and their gold from their purse.
 
-**This is an archetype of the [Arcane Trickster](ref/pclass/arcane-trickster).** It shares the same
-abilities and progression of that class, with the following changes:
-
 **Requirements:** To qualify to become a thought thief, a character must fulfill all the following
 criteria.
 

@@ -89,4 +89,4 @@ of the Red Mantis.
 
 ###### ^1^ {#footnote-b}
 
-Wikipedia: _Brewer's Dictionary of Phrase and Fable_
+_GameMastery Guide_, p. 110

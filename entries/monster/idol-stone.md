@@ -79,7 +79,7 @@ Per day: 3/day: doom (DC 13), hypnotic pattern^S^ (DC 14), reduce person (DC 13)
 
 ###### S {#footnote-s}
 
-See "Share Abilities" below
+Share Abilities
 
 ### Statistics
 
