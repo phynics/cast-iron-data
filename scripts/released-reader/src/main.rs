@@ -37,10 +37,10 @@ struct Checks {
 }
 
 impl Checks {
-    fn check_shards(&self, prefix: &str, read_names: &[&str]) -> Result<(), String> {
+    fn check_shards(&self, read_names: &[&str]) -> Result<(), String> {
         for shard in &self.shards {
-            let name = shard.strip_prefix(prefix).unwrap_or(shard);
-            if !name.starts_with("entries/") || !read_names.contains(&name) {
+            // The client prepends the version directory to this exact relative path.
+            if !shard.starts_with("entries/") || !read_names.contains(&shard.as_str()) {
                 return Err(format!("{shard}: the catalog names it, and it was not read as entries"));
             }
         }
@@ -151,7 +151,7 @@ fn run(content: &Path) -> Result<String, Failure> {
         return Err(NotChecked(format!("Classify these files in scripts/released-reader: {unknown:?}")));
     }
     checks.check_printings().map_err(Refused)?;
-    checks.check_shards(&prefix, &read_names).map_err(Refused)?;
+    checks.check_shards(&read_names).map_err(Refused)?;
     let faults = checks.faults;
     for fault in &faults {
         println!("{fault}");
@@ -210,12 +210,14 @@ mod tests {
     fn an_entry_must_resolve_to_a_read_entry_shard() {
         let mut checks = Checks::default();
         let names = ["entries/one", "printings.json"];
-        checks.shards.push("v1/entries/one".into());
-        checks.check_shards("v1/", &names).unwrap();
+        checks.shards.push("entries/one".into());
+        checks.check_shards(&names).unwrap();
         checks.shards[0] = "entries/missing".into();
-        assert!(checks.check_shards("v1/", &names).is_err());
-        checks.shards[0] = "v1/printings.json".into();
-        assert!(checks.check_shards("v1/", &names).is_err());
+        assert!(checks.check_shards(&names).is_err());
+        checks.shards[0] = "v1/entries/one".into();
+        assert!(checks.check_shards(&names).is_err());
+        checks.shards[0] = "printings.json".into();
+        assert!(checks.check_shards(&names).is_err());
     }
 
     #[test]
