@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-141-last-watch"
+page = "67"
 
 [fields]
 kind = "item"
@@ -19,7 +20,6 @@ caster_level = "13th"
 +++
 
 ::: statblock
-Suitable For: (not given)
 Aura: strong abjuration and necromancy \[lawful\]
 Slot: belt
 CL: 13th

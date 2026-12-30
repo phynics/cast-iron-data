@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-141-last-watch"
+page = "69"
 
 [fields]
 kind = "item"
@@ -19,7 +20,6 @@ caster_level = "5th"
 +++
 
 ::: statblock
-Suitable For: (not given)
 Aura: faint transmutation
 Slot: none
 CL: 5th

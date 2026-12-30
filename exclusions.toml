@@ -52278,6 +52278,46 @@ path = "json/equipment_misc4.json#oar"
 records = 0
 reason = "1 paragraph of website commentary removed. The oar retains its price and weight from Core Rulebook p. 159 (#702)"
 
+[[excluded]]
+path = "json/feat02.json#black_marketeer"
+records = 0
+reason = "1 inline note converting skill ranks removed. Osirion, Land of Pharaohs p. 28 lists the original skill names and ranks (#704)"
+
+[[excluded]]
+path = "json/class_ability_bardic_masterpieces.json#song_of_extinction"
+records = 0
+reason = "1 inline note restricting access to the music box replaced by an artifact link. Artifacts & Legends p. 49 gives a way to learn the song (#704)"
+
+[[excluded]]
+path = "json/magic_weapon2.json#teralindars_honor"
+records = 0
+reason = "1 inline note on unspecified communication removed. Pathfinder #113 p. 35 lists the six languages (#704)"
+
+[[excluded]]
+path = "json/magic_relics.json#belt_of_the_last_wall"
+records = 0
+reason = "1 inline note on suggested level removed. Pathfinder #141 p. 67 gives no suitability field (#704)"
+
+[[excluded]]
+path = "json/magic_relics.json#grace_of_the_last_azlanti"
+records = 0
+reason = "1 inline note on suggested level removed. Pathfinder #141 p. 68 gives no suitability field (#704)"
+
+[[excluded]]
+path = "json/magic_relics.json#jalnesins_broken_bonds"
+records = 0
+reason = "1 inline note on suggested level removed. Pathfinder #141 p. 69 gives no suitability field (#704)"
+
+[[excluded]]
+path = "json/magic_relics.json#lance_of_the_leaping_lion"
+records = 0
+reason = "1 inline note on suggested level removed. Pathfinder #141 p. 70 gives no suitability field (#704)"
+
+[[excluded]]
+path = "json/magic_relics.json#taldariss_bequeathal"
+records = 0
+reason = "1 inline note on suggested level removed. Pathfinder #141 p. 71 gives no suitability field (#704)"
+
 [[rejected]]
 path = "json/archetypes_barbarian.json#totem_warrior"
 reason = "converter native exclusion (ref/arc-barbarian/totem-warrior): json/archetypes_barbarian.json#totem_warrior uses compileFrom; recipe expansion is not implemented"

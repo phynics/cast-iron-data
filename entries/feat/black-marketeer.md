@@ -27,5 +27,4 @@ perfectly acceptable in another) and is centered on Osirion rather than Druma. T
 illicit items are drugs, poisons, evil magic items, slaves, or dead bodies, though intangibles such
 as secret information may also qualify (and for these items, a secret of equal value - at the GM's
 discretion - must be contributed to the pool).\
-**Note:** The skill ranks are those of the 3.5 rules, as printed. In Pathfinder terms they are
-Appraise 1 rank, Diplomacy 1 rank, and Knowledge (local) 1 rank.
+**Edition:** Prerequisites use the 3.5 rules.
