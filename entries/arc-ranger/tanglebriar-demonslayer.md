@@ -74,7 +74,8 @@ A Tanglebriar demonslayer adds the following spells to his spell list: 1st—_pr
 
 At 11th level, when a Tanglebriar demonslayer chooses an evil outsider as his quarry, he can forgo
 the normal +2 attack bonus and instead treat his weapon as if it were good-aligned versus his
-quarry. This ability is otherwise identical to quarry and replaces that ability.
+quarry. This ability is otherwise identical to [quarry](ref/class/ranger#quarry) and replaces that
+ability.
 
 ## Improved Fiendish Quarry (Su) {#improved-fiendish-quarry}
 

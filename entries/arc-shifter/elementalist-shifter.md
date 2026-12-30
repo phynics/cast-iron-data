@@ -52,9 +52,9 @@ This alters the shifter's languages.
 ## Elemental Aspect (Su) {#elemental-aspect}
 
 At 1st level, an elementalist shifter chooses one elemental aspect (see page 79) rather than a
-shifter aspect. This ability otherwise functions as shifter aspect. As the elementalist shifter
-gains levels, she gains more elemental aspects: a second aspect at 5th level, a third at 10th, and a
-fourth at 15th.
+shifter aspect. This ability otherwise functions as [shifter](ref/class/shifter#shifter-aspect)
+aspect. As the elementalist shifter gains levels, she gains more elemental aspects: a second aspect
+at 5th level, a third at 10th, and a fourth at 15th.
 
 This alters shifter aspect.
 
@@ -168,7 +168,8 @@ speed increases to 100 feet (perfect) and you gain the whirlwind special ability
 15th level, you gain Improved Natural Attack with your slam.
 
 **Whirlwind (Su):** You can transform yourself into a whirlwind as a standard action for 1 round per
-2 shifter levels you have. This otherwise functions as per the whirlwind universal monster rule.
+2 shifter levels you have. This otherwise functions as per the [whirlwind](ref/umr/whirlwind)
+universal monster rule.
 
 ### Earth {#earth}
 

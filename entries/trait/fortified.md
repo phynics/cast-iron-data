@@ -19,4 +19,4 @@ category = "Campaign"
 Some members of the Shadow Lodge aren't completely convinced of the Decemvirate's sincerity and fear
 potential reprisals. Through alchemical techniques and endurance training, you gain the ability to
 negate a critical hit or sneak attack scored against you once per day. This ability functions as the
-fortification armor special ability, with a 20% chance of success.
+[fortification](ref/magic-enh/fortification) armor special ability, with a 20% chance of success.

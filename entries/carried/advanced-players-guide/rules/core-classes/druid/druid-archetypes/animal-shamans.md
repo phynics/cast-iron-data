@@ -109,12 +109,12 @@ Ability Type: Supernatural
 :::
 
 At 2nd level, an eagle shaman may adopt an aspect of the eagle while retaining her normal form. This
-ability functions as the bear shaman ability, but the druid may select from the following bonuses:
-movement (fly speed 30 feet \[average\], the druid must be 5th level to select this bonus), senses
-([low-light vision](ref/rule/low-light-vision), +4 racial bonus to Perception), or natural weapons
-(bite \[1d4\], 2 talons \[1d4\] for a Medium shaman). While using totem transformation, the eagle
-shaman may speak normally and can cast _[speak with animals](ref/spell/speak-with-animals)_ (birds
-only) at will.
+ability functions as the [bear shaman](ref/arc-druid/bear-shaman#totem-transformation) ability, but
+the druid may select from the following bonuses: movement (fly speed 30 feet \[average\], the druid
+must be 5th level to select this bonus), senses ([low-light vision](ref/rule/low-light-vision), +4
+racial bonus to Perception), or natural weapons (bite \[1d4\], 2 talons \[1d4\] for a Medium
+shaman). While using totem transformation, the eagle shaman may speak normally and can cast
+_[speak with animals](ref/spell/speak-with-animals)_ (birds only) at will.
 
 ### Totemic Summons {#totemic-summons-2}
 
@@ -125,7 +125,7 @@ Ability Type: Supernatural
 At 5th level, an eagle shaman may cast _[summon nature's ally](ref/spell/summon-natures-ally)_ as a
 standard action when summoning eagles, rocs, and giant eagles (added to the 4th-level list), and
 these summoned creatures gain temporary hit points equal to her druid level. This ability otherwise
-functions as the bear shaman ability.
+functions as the [bear shaman](ref/arc-druid/bear-shaman#totemic-summons) ability.
 
 ### Wild Shape {#wild-shape-2}
 
@@ -167,12 +167,12 @@ Ability Type: Supernatural
 :::
 
 At 2nd level, a lion shaman may adopt an aspect of the lion while retaining her normal form. This
-ability functions as the bear shaman ability, but the druid may select from the following bonuses:
-movement (+20 enhancement bonus to land speed), senses
-([low-light vision](ref/rule/low-light-vision), scent), or natural weapons (bite \[1d4\], 2 claws
-\[1d4\] for a Medium druid, rake, +2 CMB to grapple). While using totem transformation, the lion
-shaman may speak normally and can cast _[speak with animals](ref/spell/speak-with-animals)_ (felines
-only) at will.
+ability functions as the [bear shaman](ref/arc-druid/bear-shaman#totem-transformation) ability, but
+the druid may select from the following bonuses: movement (+20 enhancement bonus to land speed),
+senses ([low-light vision](ref/rule/low-light-vision), scent), or natural weapons (bite \[1d4\], 2
+claws \[1d4\] for a Medium druid, rake, +2 CMB to grapple). While using totem transformation, the
+lion shaman may speak normally and can cast _[speak with animals](ref/spell/speak-with-animals)_
+(felines only) at will.
 
 ### Totemic Summons {#totemic-summons-3}
 
@@ -182,7 +182,8 @@ Ability Type: Supernatural
 
 At 5th level, a lion shaman may cast _[summon nature's ally](ref/spell/summon-natures-ally)_ as a
 standard action when summoning felines, and these summoned creatures gain temporary hit points equal
-to her druid level. This ability otherwise functions as the bear shaman ability.
+to her druid level. This ability otherwise functions as the
+[bear shaman](ref/arc-druid/bear-shaman#totemic-summons) ability.
 
 ### Wild Shape {#wild-shape-3}
 
@@ -225,12 +226,13 @@ Ability Type: Supernatural
 :::
 
 At 2nd level, a serpent shaman may adopt an aspect of the snake while retaining her normal form.
-This ability functions as the bear shaman ability, but the druid may select from the following
-bonuses: movement (climb speed 20 feet, swim speed 20 feet), scales (+2 natural armor bonus to AC),
-senses ([low-light vision](ref/rule/low-light-vision), scent), or natural weapons (bite \[1d4\],
-poison \[_frequency_ 1 round (6), _effect_ 1 Con damage, _Cure_ 1 save, Con-based DC\] for a Medium
-druid, +2 CMB to grapple). While using totem transformation, the serpent shaman may speak normally
-and can cast _[speak with animals](ref/spell/speak-with-animals)_ (reptiles only) at will.
+This ability functions as the [bear shaman](ref/arc-druid/bear-shaman#totem-transformation) ability,
+but the druid may select from the following bonuses: movement (climb speed 20 feet, swim speed 20
+feet), scales (+2 natural armor bonus to AC), senses ([low-light vision](ref/rule/low-light-vision),
+scent), or natural weapons (bite \[1d4\], poison \[_frequency_ 1 round (6), _effect_ 1 Con damage,
+_Cure_ 1 save, Con-based DC\] for a Medium druid, +2 CMB to grapple). While using totem
+transformation, the serpent shaman may speak normally and can cast
+_[speak with animals](ref/spell/speak-with-animals)_ (reptiles only) at will.
 
 ### Totemic Summons {#totemic-summons-4}
 
@@ -240,7 +242,8 @@ Ability Type: Supernatural
 
 At 5th level, a serpent shaman may cast _[summon nature's ally](ref/spell/summon-natures-ally)_ as a
 standard action when summoning snakes, and these summoned creatures gain temporary hit points equal
-to her druid level. This ability otherwise functions as the bear shaman ability.
+to her druid level. This ability otherwise functions as the
+[bear shaman](ref/arc-druid/bear-shaman#totemic-summons) ability.
 
 ### Wild Shape {#wild-shape-4}
 
@@ -282,11 +285,11 @@ Ability Type: Supernatural
 :::
 
 At 2nd level, a wolf shaman may adopt an aspect of the wolf while retaining her normal form. This
-ability functions as the bear shaman ability, but the druid may select from the following bonuses:
-movement (+20 enhancement bonus to land speed), senses
-([low-light vision](ref/rule/low-light-vision), scent, +4 racial bonus to Survival when tracking by
-scent), or natural weapons (bite \[1d4 plus trip\] for a Medium druid, +2 CMB to trip). While using
-totem transformation, the wolf shaman may speak normally and can cast
+ability functions as the [bear shaman](ref/arc-druid/bear-shaman#totem-transformation) ability, but
+the druid may select from the following bonuses: movement (+20 enhancement bonus to land speed),
+senses ([low-light vision](ref/rule/low-light-vision), scent, +4 racial bonus to Survival when
+tracking by scent), or natural weapons (bite \[1d4 plus trip\] for a Medium druid, +2 CMB to trip).
+While using totem transformation, the wolf shaman may speak normally and can cast
 _[speak with animals](ref/spell/speak-with-animals)_ (canines only) at will.
 
 ### Totemic Summons {#totemic-summons-5}
@@ -297,7 +300,8 @@ Ability Type: Supernatural
 
 At 5th level, a wolf shaman may cast _[summon nature's ally](ref/spell/summon-natures-ally)_ as a
 standard action when summoning canines, and these summoned creatures gain temporary hit points equal
-to her druid level. This ability otherwise functions as the bear shaman ability.
+to her druid level. This ability otherwise functions as the
+[bear shaman](ref/arc-druid/bear-shaman#totemic-summons) ability.
 
 ### Wild Shape {#wild-shape-5}
 

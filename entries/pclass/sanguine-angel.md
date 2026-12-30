@@ -113,9 +113,9 @@ and every 2 levels thereafter.
 > **Furious Huntress:** The sanguine angel adds her Strength bonus, rather than her Dexterity bonus,
 > to attack rolls made with bows.
 >
-> **Kinslayer:** The sanguine angel gains favored enemy (humanoids \[humans\] +2), as per the ranger
-> ability. If the sanguine angel already has the same favored enemy bonus from another class, her
-> existing bonus instead increases by 2.
+> **Kinslayer:** The sanguine angel gains favored enemy (humanoids \[humans\] +2), as per the
+> [ranger](ref/class/ranger#favored-enemy) ability. If the sanguine angel already has the same
+> favored enemy bonus from another class, her existing bonus instead increases by 2.
 >
 > **Merciless Massacre:** When the sanguine angel hits a cowering or panicked creature with a melee
 > attack or reduces a creature to negative hit points with a melee attack, as a swift action she can

@@ -102,9 +102,9 @@ kind = "none"
 > 1. **Strangler's Secret (Sp)** [long arm](ref/spell/long-arm) 3/day,
 >   [spider climb](ref/spell/spider-climb) 2/day, or [haste](ref/spell/haste) 1/day
 > 1. **Summon Abyssal Horrors (Sp)** Once per day as a standard action, you can summon two advanced
->   grimslakes, as per summon monster VII. You gain telepathic communication with the summoned
->   aberrations to a range of 100 feet, and they follow your commands perfectly for 1 minute per
->   level before vanishing back to the Abyss.
+>   grimslakes, as per [summon monster VII](ref/spell/summon-monster-7). You gain telepathic
+>   communication with the summoned aberrations to a range of 100 feet, and they follow your
+>   commands perfectly for 1 minute per level before vanishing back to the Abyss.
 > 1. **Maiden's Wretch (Ex)** Your body warps into a hunched and slimy form with rubbery flesh and
 >   tentacles for limbs, and you gain some of the powers of the aberrant creatures known as chokers.
 >   Your arms become boneless and flexible, with sucker-covered, starfish-shaped "hands." While you

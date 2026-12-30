@@ -71,8 +71,8 @@ statistics and special abilities except as noted.
 > increases its existing cold resistance of 10 or greater to immunity to cold. This ability can be
 > selected up to two times.
 >
-> **Evasion (Ex):** The shadow animal gains [evasion](ref/ability/evasion), as per the rogue ability
-> of the same name.
+> **Evasion (Ex):** The shadow animal gains [evasion](ref/ability/evasion), as per the
+> [rogue](ref/class/rogue#evasion) ability of the same name.
 >
 > **Fear Aura (Su):** Any creature within a 60-foot radius of the shadow animal that can see or hear
 > it must succeed at a Will saving throw (DC = 10 + half the shadow animal's HD + the shadow

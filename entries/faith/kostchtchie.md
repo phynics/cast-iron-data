@@ -71,9 +71,9 @@ kind = "none"
 >   [unadulterated loathing](ref/spell/unadulterated-loathing) 1/day
 > 1. **Deathless Vengeance (Sp)** After you are slain, you will not rest until your killer is dragged
 >   shrieking into death with you. One round after your demise, your soul rises from your corpse and
->   instantly seeks out your killer. This acts as per phantasmal revenge, except this is a
->   necromancy effect with the death descriptor instead of the spell's normal school, subschool, and
->   descriptors.
+>   instantly seeks out your killer. This acts as per
+>   [phantasmal revenge](ref/spell/phantasmal-revenge), except this is a necromancy effect with the
+>   death descriptor instead of the spell's normal school, subschool, and descriptors.
 > 1. **Eternal Vengeance (Sp)** While Kostchtchie's centuries of labor have brought him no closer to
 >   discovering the legendary torc that holds his cloven soul, he has learned much about the manner
 >   in which his soul was captured, and he gifts you with a fragment of that knowledge. Once per

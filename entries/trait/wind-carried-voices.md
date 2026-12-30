@@ -28,4 +28,4 @@ Additionally, at will, as long as you are outdoors or in an area where there is 
 movement, you can whisper to any creature from up to 30 feet away. You can only designate one person
 in sight to hear your voice, and nearby creatures can hear these messages with a successful DC 20
 [Perception](ref/skill/perception) check. This is an extraordinary ability that otherwise functions
-as message.
+as [message](ref/spell/message).

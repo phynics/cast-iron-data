@@ -70,9 +70,9 @@ This replaces the warpriest's weapon and armor proficiencies.
 ## Sneak Attack (Ex) {#sneak-attack}
 
 At 4th level, a mantis zealot can make a [sneak attack](ref/ability/sneak-attack). This ability
-functions as the rogue class feature of the same name. At 4th level, his sneak attack damage is
-+1d6. This damage increases by 1d6 at 8th level and every 4 warpriest levels thereafter. If the
-zealot gets a sneak attack bonus from another source, the bonuses stack.
+functions as the [rogue](ref/class/rogue#sneak-attack) class feature of the same name. At 4th level,
+his sneak attack damage is +1d6. This damage increases by 1d6 at 8th level and every 4 warpriest
+levels thereafter. If the zealot gets a sneak attack bonus from another source, the bonuses stack.
 
 This ability replaces sacred weapon.
 

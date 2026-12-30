@@ -147,9 +147,10 @@ her patron has no permanent residence, the room stands alone in a quiet spot on 
 planes). Once per day, the mystery cultist can teleport herself and one willing creature per mystery
 cultist level to this sacred haven as per [plane shift](ref/spell/plane-shift), except she always
 arrives exactly at the threshold of her haven. The room is outfitted with comfortable beds for
-everyone, a small research library, a shrine, and a chest or cupboard that functions as a portable
-hole but that cannot be removed from the room. The mystery cultist can teleport herself and her
-allies out of the sacred haven at will, but can only return to the spot from which they last left.
+everyone, a small research library, a shrine, and a chest or cupboard that functions as a
+[portable hole](ref/magic-wondrous/portable-hole) but that cannot be removed from the room. The
+mystery cultist can teleport herself and her allies out of the sacred haven at will, but can only
+return to the spot from which they last left.
 
 ### Ex-Mystery Cultists
 

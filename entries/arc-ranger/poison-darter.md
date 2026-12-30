@@ -79,7 +79,8 @@ This ability modifies combat style feat.
 ## Precise Dart (Ex) {#precise-dart}
 
 At 4th level, a poison darter gains a [sneak attack](ref/ability/sneak-attack) identical to the
-rogue class feature, but only when attacking with a blowgun. This deals 1d6 extra points of damage,
-and the damage increases by 1d6 at 6th level and every 2 ranger levels thereafter.
+[rogue](ref/class/rogue#sneak-attack) class feature, but only when attacking with a blowgun. This
+deals 1d6 extra points of damage, and the damage increases by 1d6 at 6th level and every 2 ranger
+levels thereafter.
 
 This ability replaces hunter's bond.

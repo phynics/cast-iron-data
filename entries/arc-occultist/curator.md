@@ -56,18 +56,18 @@ Consortium has been forced to admit the wisdom in this way of thinking.
 
 ## Extensive Collection (Su) {#extensive-collection}
 
-At 1st level, a curator acquires a collection of esoteric relics that function as occultist
-implements associated with two schools of magic; he must select these schools and their associated
-spells when he gains this feature. As a move action, the curator can empower a single piece of his
-collection, choosing one of the two selected schools, gaining that school's focus power, and
-accessing the selected spells for 10 minutes. The curator can empower only a single relic at a time
-in this way, and activating this ability a second time ends any other relic's ongoing benefits. A
-curator's relic collection has a number of points of mental focus equal to his Intelligence
-modifier. Empowered relics are automatically invested with these mental focus points; expending a
-relic's mental focus reduces this total for the day. A curator can use this ability once per day. He
-can use it an additional time per day at 2nd level and every 4 levels thereafter. At 6th level and
-again at 14th level, a curator chooses two additional schools of magic—in addition to their
-spells—and adds them to his collection.
+At 1st level, a curator acquires a collection of esoteric relics that function as
+[occultist](ref/class/occultist#implements) implements associated with two schools of magic; he must
+select these schools and their associated spells when he gains this feature. As a move action, the
+curator can empower a single piece of his collection, choosing one of the two selected schools,
+gaining that school's focus power, and accessing the selected spells for 10 minutes. The curator can
+empower only a single relic at a time in this way, and activating this ability a second time ends
+any other relic's ongoing benefits. A curator's relic collection has a number of points of mental
+focus equal to his Intelligence modifier. Empowered relics are automatically invested with these
+mental focus points; expending a relic's mental focus reduces this total for the day. A curator can
+use this ability once per day. He can use it an additional time per day at 2nd level and every 4
+levels thereafter. At 6th level and again at 14th level, a curator chooses two additional schools of
+magic—in addition to their spells—and adds them to his collection.
 
 This ability replaces one of the two occultist implements learned at 1st level as well as the
 implements learned at 6th level and 14th level.

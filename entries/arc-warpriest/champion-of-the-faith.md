@@ -64,10 +64,11 @@ levels. This ability alters sacred weapon.
 
 At 3rd level, a champion of the faith can detect his opposed alignment. As a move action, the
 champion of the faith can focus on a single item or creature within 60 feet and determine whether it
-possesses the opposed alignment, as _[detect chaos/evil/good/law](ref/spell/detect-evil)_, learning
-the strength of the aura as if he had studied it for 3 rounds. The champion of the faith does not
-detect alignment in any other object or creature when using this ability in this way. This ability
-replaces the bonus feat gained at 3rd level.
+possesses the opposed alignment, as
+_[detect chaos/evil/good/law](ref/spell/detect-chaos-evil-good-law)_, learning the strength of the
+aura as if he had studied it for 3 rounds. The champion of the faith does not detect alignment in
+any other object or creature when using this ability in this way. This ability replaces the bonus
+feat gained at 3rd level.
 
 ## Smite (Su) {#smite}
 

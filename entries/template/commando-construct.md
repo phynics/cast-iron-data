@@ -79,8 +79,9 @@ selected only once.
 > construct or an adjacent ally, the enemy provokes an attack of opportunity from the commando
 > construct.
 >
-> **Sneak Attack (Ex):** As per the rogue class feature. The number of additional
-> [sneak attack](ref/ability/sneak-attack) dice is based on the commando creature's Hit Dice.
+> **Sneak Attack (Ex):** As per the [rogue](ref/class/rogue#sneak-attack) class feature. The number
+> of additional [sneak attack](ref/ability/sneak-attack) dice is based on the commando creature's
+> Hit Dice.
 >
 > **Sundering Blows (Ex):** Whenever a commando construct confirms a critical hit with a melee
 > attack, it deals an amount of damage to the target's armor or shield equal to the melee damage as

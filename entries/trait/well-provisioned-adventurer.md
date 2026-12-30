@@ -127,7 +127,7 @@ oil of [bless weapon](ref/spell/bless-weapon), potions of
 Gear [Backpack](ref/eq-misc/backpack), [bedroll](ref/eq-misc/bedroll),
 [belt pouch](ref/eq-misc/belt-pouch), [candles](ref/eq-misc/candle) (5), [chalk](ref/eq-misc/chalk)
 (5 pieces), [crowbar](ref/eq-misc/crowbar), [flint and steel](ref/eq-misc/flint-and-steel),
-[holy symbol (silver)](ref/eq-misc/holy-symbol), [mess kit](ref/eq-misc/mess-kit),
+[holy symbol (silver)](ref/eq-misc/holy-symbol-silver), [mess kit](ref/eq-misc/mess-kit),
 [sack](ref/eq-misc/sack), [silk rope (50 ft.)](ref/eq-misc/silk-rope-50-ft),
 [trail rations](ref/eq-misc/trail-rations) (5 days), [waterskin](ref/eq-misc/waterskin), 7 gp. Total
 Weight 102 lbs. (57-1/4 lbs. for a Small character).
@@ -172,7 +172,7 @@ without the bead of healing), [holy water](ref/eq-weapon/holy-water) (2), scroll
 [endure elements](ref/spell/endure-elements). Other Gear [Backpack](ref/eq-misc/backpack),
 [bedroll](ref/eq-misc/bedroll), [belt pouch](ref/eq-misc/belt-pouch), [candles](ref/eq-misc/candle)
 (5), [chalk](ref/eq-misc/chalk) (5 pieces), [flint and steel](ref/eq-misc/flint-and-steel),
-[healer's kit](ref/eq-misc/healers-kit), [holy symbol (silver)](ref/eq-misc/holy-symbol),
+[healer's kit](ref/eq-misc/healers-kit), [holy symbol (silver)](ref/eq-misc/holy-symbol-silver),
 [ioun torch](ref/magic-wondrous/ioun-torch), [mess kit](ref/eq-misc/mess-kit),
 [mirror](ref/eq-misc/mirror), [sack](ref/eq-misc/sack), [shovel](ref/eq-misc/shovel-common),
 [silk rope (50 ft.)](ref/eq-misc/silk-rope-50-ft), [smelling salts](ref/eq-misc/smelling-salts),

@@ -84,8 +84,9 @@ training 2.
 ## Evasion (Su) {#evasion}
 
 At 11th level, a sensate gains [evasion](ref/ability/evasion) while using centered senses. This
-functions as the rogue ability of the same name, except that it is supernatural in nature and works
-regardless of the sensate's armor and encumbrance. This ability replaces armor training 3.
+functions as the [rogue](ref/class/rogue#evasion) ability of the same name, except that it is
+supernatural in nature and works regardless of the sensate's armor and encumbrance. This ability
+replaces armor training 3.
 
 ## Steady (Su) {#steady}
 

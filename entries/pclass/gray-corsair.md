@@ -115,11 +115,13 @@ he gains spells per day as if he'd gained an additional level of the class chose
 
 If his gray focus class is fighter, gunslinger, or swashbuckler, he gains a bonus combat feat.
 
-If his gray focus class is investigator, he gains a +1d6 studied strike, as per the investigator
-class feature. This extra damage stacks with other sources of studied strike.
+If his gray focus class is investigator, he gains a +1d6 studied strike, as per the
+[investigator](ref/class/investigator#studied-strike) class feature. This extra damage stacks with
+other sources of studied strike.
 
-If his gray focus class is rogue, he gains a +1d6 sneak attack, as per the rogue class feature. This
-extra damage stacks with other sources of sneak attack damage.
+If his gray focus class is rogue, he gains a +1d6 sneak attack, as per the
+[rogue](ref/class/rogue#sneak-attack) class feature. This extra damage stacks with other sources of
+sneak attack damage.
 
 **Know the Ropes (Ex):** Gray Corsairs spend a lot of time in the rigging of their ships, as this
 affords them the best view. At 2nd level, while climbing ropes or rigging, a Gray Corsair gains a +4

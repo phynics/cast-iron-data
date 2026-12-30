@@ -51,9 +51,10 @@ ever learn to read or write, even if she multiclasses into other classes.
 ## Favored Terrain (Ex) {#favored-terrain}
 
 A true primitive has a [favored terrain](ref/ability/favored-terrain) representing her native
-homeland. This ability functions as the ranger class feature, and the true primitive's bonuses in
-that terrain improve by +2 at 5th level and every five levels thereafter. However, she does not gain
-any additional favored terrains. This ability replaces fast movement.
+homeland. This ability functions as the [ranger](ref/class/ranger#favored-terrain) class feature,
+and the true primitive's bonuses in that terrain improve by +2 at 5th level and every five levels
+thereafter. However, she does not gain any additional favored terrains. This ability replaces fast
+movement.
 
 ## Trophy Fetish (Ex) {#trophy-fetish}
 

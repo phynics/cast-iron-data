@@ -75,7 +75,8 @@ This replaces hunter's bond.
 At 8th level, a wilderness explorer attracts the aid of native spirits, which reward his
 appreciation of their home with whispered warnings. The wilderness explorer gains
 [uncanny dodge](ref/ability/uncanny-dodge) as long as he remains within one of his chosen favored
-terrains. This works like the barbarian ability of the same name.
+terrains. This works like the [barbarian](ref/class/barbarian#uncanny-dodge) ability of the same
+name.
 
 This replaces swift tracker and alters favored terrain.
 

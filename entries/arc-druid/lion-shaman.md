@@ -50,9 +50,9 @@ A lion shaman can use wild empathy with felines as a full-round action with a +4
 ## Totem Transformation (Su) {#totem-transformation}
 
 At 2nd level, a lion shaman may adopt an aspect of the lion while retaining her normal form. This
-ability functions as the bear shaman ability, but the druid may select from the following bonuses:
-movement (+20 enhancement bonus to land speed), senses
-([low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)), or
+ability functions as the [bear shaman](ref/arc-druid/bear-shaman#totem-transformation) ability, but
+the druid may select from the following bonuses: movement (+20 enhancement bonus to land speed),
+senses ([low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)), or
 [natural weapons](ref/umr/natural-attacks) (bite \[1d4\], 2 claws \[1d4\] for a Medium druid, rake,
 +2 CMB to grapple). While using totem transformation, the lion shaman may speak normally and can
 cast _[speak with animals](ref/spell/speak-with-animals)_ (felines only) at will.
@@ -62,7 +62,7 @@ cast _[speak with animals](ref/spell/speak-with-animals)_ (felines only) at will
 At 5th level, a lion shaman may cast _[summon nature's ally](ref/spell/summon-natures-ally)_ as a
 standard action when summoning felines, and these summoned creatures gain
 [temporary hit points](ref/rule/temporary-hit-points) equal to her druid level. This ability
-otherwise functions as the bear shaman ability.
+otherwise functions as the [bear shaman](ref/arc-druid/bear-shaman#totemic-summons) ability.
 
 ## Wild Shape (Su) {#wild-shape}
 

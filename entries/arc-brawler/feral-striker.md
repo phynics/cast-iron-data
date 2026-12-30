@@ -29,11 +29,11 @@ animalistic characteristics.
 
 ## Feral Aspect (Su) {#feral-aspect}
 
-This functions as the [shifter aspect](ref/ability/aspects) class feature of the shifter, except the
-feral striker can choose only from the [bear](ref/aspect/bear), [bull](ref/aspect/bull),
-[falcon](ref/aspect/falcon), [snake](ref/aspect/snake), [stag](ref/aspect/stag),
-[tiger](ref/aspect/tiger), and [wolf](ref/aspect/wolf) aspects. She has access to only the minor
-versions all these aspects.
+This functions as the [shifter aspect](ref/ability/aspects) class feature of the
+[shifter](ref/class/shifter#shifter-aspect), except the feral striker can choose only from the
+[bear](ref/aspect/bear), [bull](ref/aspect/bull), [falcon](ref/aspect/falcon),
+[snake](ref/aspect/snake), [stag](ref/aspect/stag), [tiger](ref/aspect/tiger), and
+[wolf](ref/aspect/wolf) aspects. She has access to only the minor versions all these aspects.
 
 At 6th level, the feral striker can take on two minor aspects simultaneously as a move action. Each
 aspect counts toward her total number of minutes (so if a feral striker who normally has 9 total

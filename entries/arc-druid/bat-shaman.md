@@ -51,10 +51,11 @@ A bat shaman can use wild empathy with bats as a full-round action with a +4 bon
 ## Totem Transformation (Su) {#totem-transformation}
 
 At 2nd level, a bat shaman may adopt an aspect of the bat while retaining her normal form. This
-ability functions as the ape shaman ability, but the druid may select from the following sets of
-bonuses and abilities: movement (fly speed 30 ft. \[average\]; the druid must be at least 5th level
-to select this bonus), [natural weapons](ref/umr/natural-attacks) (bite \[1d4 for a Medium
-shaman\]), or senses ([blindsense](ref/umr/blindsense) 20 ft.).
+ability functions as the [ape shaman](ref/arc-druid/ape-shaman#totem-transformation) ability, but
+the druid may select from the following sets of bonuses and abilities: movement (fly speed 30 ft.
+\[average\]; the druid must be at least 5th level to select this bonus),
+[natural weapons](ref/umr/natural-attacks) (bite \[1d4 for a Medium shaman\]), or senses
+([blindsense](ref/umr/blindsense) 20 ft.).
 
 While using totem transformation, the bat shaman may speak normally and can cast
 _[speak with animals](ref/spell/speak-with-animals)_ (bats only) at will. This ability replaces
@@ -65,7 +66,7 @@ woodland stride.
 At 5th level, a bat shaman may cast _[summon nature's ally](ref/spell/summon-natures-ally)_ as a
 standard action when summoning bats, and these summoned creatures gain
 [temporary hit points](ref/rule/temporary-hit-points) equal to her druid level. This ability
-otherwise functions as the ape shaman ability.
+otherwise functions as the [ape shaman](ref/arc-druid/ape-shaman#totemic-summons) ability.
 
 ## Wild Shape (Su) {#wild-shape}
 

@@ -109,11 +109,11 @@ more times per day than his runeguard level overall. Using a virtuous rune is a 
 > to the level of the spell or spell slot sacrificed. All allies to be affected must be within 30
 > feet at the time the rune is used. Until the next time the runeguard prepares spells (at which
 > point he regains the sacrificed spell or spell slot), each ally can sense the general emotional
-> state, health, and direction of any other ally bearing the rune (as per status), as long as they
-> are on the same plane. If a spell slot of 5th level or higher is sacrificed, the link also grants
-> a [telepathic bond](ref/spell/telepathic-bond) (as per the spell) that can't be dispelled. A
-> character with the rune of love active gains a +2 bonus on all saving throws against charm and
-> compulsion effects.
+> state, health, and direction of any other ally bearing the rune (as per
+> [status](ref/spell/status)), as long as they are on the same plane. If a spell slot of 5th level
+> or higher is sacrificed, the link also grants a [telepathic bond](ref/spell/telepathic-bond) (as
+> per the spell) that can't be dispelled. A character with the rune of love active gains a +2 bonus
+> on all saving throws against charm and compulsion effects.
 >
 > **Temperance:** By invoking the rune of temperance, the runeguard becomes immune to the effects of
 > negative energy for 1 round per runeguard level. The runeguard can use this ability as an

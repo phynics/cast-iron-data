@@ -99,11 +99,11 @@ level restrictions. Thuvian alchemist class levels stack with alchemist levels f
 qualifying for and using these discoveries (but not others). Thuvian discoveries cannot be selected
 by characters without Thuvian alchemist levels.
 
-> **Bottled Elemental (Su):** This functions like the bottled ooze discovery, but allows the Thuvian
-> alchemist to instead reconstitute an elemental that bursts forth when the bottle is broken.
-> Creating a bottled elemental requires an extract 1 level lower than the elemental's CR (minimum
-> 1st level). The Thuvian alchemist must have the bottled ooze discovery and be at least 8th level
-> before selecting this Thuvian discovery.
+> **Bottled Elemental (Su):** This functions like the [bottled ooze](ref/discovery/bottled-ooze)
+> discovery, but allows the Thuvian alchemist to instead reconstitute an elemental that bursts forth
+> when the bottle is broken. Creating a bottled elemental requires an extract 1 level lower than the
+> elemental's CR (minimum 1st level). The Thuvian alchemist must have the bottled ooze discovery and
+> be at least 8th level before selecting this Thuvian discovery.
 >
 > **Capture Elemental (Sp):** A Thuvian alchemist can capture an elemental inside a specially
 > prepared bottle, vial, or flask, as if using [trap the soul](ref/spell/trap-the-soul) as a
@@ -154,5 +154,5 @@ Once chosen, a curative enhancement cannot be changed, but the Thuvian alchemist
 enhancements (if any) she incorporates each time she prepares a healing solution.
 
 **Eternal Youth (Su):** At 10th level, a Thuvian alchemist learns how to formulate an imperfect
-duplicate of the sun orchid elixir that affects only her. This functions as the eternal youth grand
-discovery.
+duplicate of the sun orchid elixir that affects only her. This functions as the
+[eternal youth](ref/discovery/eternal-youth) grand discovery.

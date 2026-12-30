@@ -76,7 +76,7 @@ At 5th level, an empyreal knight forms a bond with a mount, as the standard pala
 mount gains the celestial template at 8th level. At 12th level, her mount sprouts wings if it cannot
 already fly, and gains a fly speed of twice its land speed and good maneuverability. If the mount
 could already fly, its fly speed and maneuverability improve to at least this level. This ability
-otherwise functions as the paladin ability of the same name.
+otherwise functions as the [paladin](ref/class/paladin#divine-bond) ability of the same name.
 
 ## Empyreal Champion {#empyreal-champion}
 

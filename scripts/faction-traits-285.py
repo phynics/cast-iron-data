@@ -215,9 +215,24 @@ def faction_phrase(faction):
     return "the " + faction[4:] if faction.startswith("The ") else f"the {faction}"
 
 
+# Keep the transcribed text plain. Both guides name the same spell in Attuned.
+REFERENCES = {
+    "Attuned to the Ancestors": ("hide from undead", "ref/spell/hide-from-undead"),
+    "Fortified": ("fortification", "ref/magic-enh/fortification"),
+}
+
+
 def render(r):
     g = GUIDES[r["guide"]]
     page = r["page"]
+    text = r["text"]
+    if r["name"] in REFERENCES:
+        label, target = REFERENCES[r["name"]]
+        if text.count(label) != 1:
+            sys.exit(f'expected one mention of {label} in {r["id"]}')
+        # Wrap the entire link as one word, as the corpus formatter does.
+        linked = label.replace(" ", "\u00a0")
+        text = text.replace(label, f"[{linked}]({target})")
     return (
         "+++\n"
         f'id = "{r["id"]}"\n'
@@ -238,8 +253,8 @@ def render(r):
         f'**Campaign:** Pathfinder Society\n'
         "\n"
         # the corpus formatter wraps a paragraph at 100 columns
-        + "\n".join(textwrap.wrap(r["text"], width=100, break_long_words=False,
-                                  break_on_hyphens=False))
+        + "\n".join(textwrap.wrap(text, width=100, break_long_words=False,
+                                  break_on_hyphens=False)).replace("\u00a0", " ")
         + "\n"
     )
 

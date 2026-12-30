@@ -119,11 +119,11 @@ This ability replaces slow fall and still mind.
 
 ## Hellcat Ki (Su) {#hellcat-ki}
 
-At 4th level, a hellcat gains a pool of ki points that he can use as per the monk class feature but
-with the following changes. In addition to spending ki to gain an additional attack, increased
-speed, or improved AC, a hellcat can spend 1 ki point as a swift action to enhance his sight
-(gaining 60-foot [darkvision](ref/rule/darkvision)) or his sense of smell (gaining the
-[scent](ref/umr/scent) ability) for 1 minute per level.
+At 4th level, a hellcat gains a pool of ki points that he can use as per the
+[monk](ref/class/monk#ki-pool) class feature but with the following changes. In addition to spending
+ki to gain an additional attack, increased speed, or improved AC, a hellcat can spend 1 ki point as
+a swift action to enhance his sight (gaining 60-foot [darkvision](ref/rule/darkvision)) or his sense
+of smell (gaining the [scent](ref/umr/scent) ability) for 1 minute per level.
 
 At 7th level, a hellcat can spend 1 point of ki as a swift action to gain fire resistance 5 for 1
 round per level. At 10th level, this fire resistance increases to 10, and at 14th level, it

@@ -85,8 +85,8 @@ table.
 > to one additional spell-like ability of the ward's choice from the following list:
 >
 > - **Spell Level 3:** [Chill touch](ref/spell/chill-touch), [ill omen](ref/spell/ill-omen),
->   [protection from chaos/evil/good/law](ref/spell/protection-from-law) (choose one; its alignment
->   descriptor must oppose the guardian spirit's alignment).
+>   [protection from chaos/evil/good/law](ref/spell/protection-from-chaos-evil-good-law) (choose
+>   one; its alignment descriptor must oppose the guardian spirit's alignment).
 > - **Spell Level 4:** [Call lightning](ref/spell/call-lightning),
 >   [detect thoughts](ref/spell/detect-thoughts), [invisibility](ref/spell/invisibility).
 > - **Spell Level 5:** [Cure serious wounds](ref/spell/cure-serious-wounds),

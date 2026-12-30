@@ -47,9 +47,9 @@ At 4th level, the horse lord forms a bond with an animal he can use as a mount, 
 [camel](ref/companion/camel) or a [horse](ref/companion/horse). A small ranger can select a
 [pony](ref/companion/pony) or [wolf](ref/companion/wolf), but can also select a
 [boar](ref/companion/boar) or [dog](ref/companion/dog) if he is at least 7th level. This ability
-functions like the druid animal companion ability except that the ranger's effective druid level is
-equal to his ranger level - 3. The ranger gains a +2 bonus on Handle Animal and Ride checks with his
-animal companion mount. This ability replaces hunter's bond.
+functions like the [druid](ref/class/druid#nature-bond) animal companion ability except that the
+ranger's effective druid level is equal to his ranger level - 3. The ranger gains a +2 bonus on
+Handle Animal and Ride checks with his animal companion mount. This ability replaces hunter's bond.
 
 ## Strong Bond (Ex) {#strong-bond}
 

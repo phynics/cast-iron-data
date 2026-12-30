@@ -81,11 +81,11 @@ damage dealt starts at +1d6 and increases by +1d6 every four additional levels (
 Gardener gets sneak attack bonuses from other sources, the bonuses on damage rolls stack.
 
 **Harsh Judgment (Su):** At 2nd level, a Gray Gardener can pronounce judgment on his enemies. This
-ability functions like the inquisitor judgment ability, except a Gray Gardener can choose only the
-destruction, piercing, purity, and smiting judgments. For the purpose of determining the bonuses
-provided by these judgments, a Gray Gardener's class levels stack with any levels in other classes
-that grant the judgment ability. At 6th level, and again at 10th level, a Gray Gardener can use this
-ability one additional time per day.
+ability functions like the [inquisitor](ref/class/inquisitor#judgment) judgment ability, except a
+Gray Gardener can choose only the destruction, piercing, purity, and smiting judgments. For the
+purpose of determining the bonuses provided by these judgments, a Gray Gardener's class levels stack
+with any levels in other classes that grant the judgment ability. At 6th level, and again at 10th
+level, a Gray Gardener can use this ability one additional time per day.
 
 **Stern Gaze (Ex):** At 2nd level, a Gray Gardener receives a morale bonus equal to 1/2 his class
 level on Intimidate and Sense Motive checks. A Gray Gardener's class levels stack with levels in

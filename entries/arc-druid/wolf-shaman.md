@@ -50,19 +50,20 @@ A wolf shaman can use wild empathy with canines as a full-round action with a +4
 ## Totem Transformation (Su) {#totem-transformation}
 
 At 2nd level, a wolf shaman may adopt an aspect of the wolf while retaining her normal form. This
-ability functions as the bear shaman ability, but the druid may select from the following bonuses:
-movement (+20 enhancement bonus to land speed), senses
-([low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent), +4 racial bonus to Survival
-when tracking by scent), or [natural weapons](ref/umr/natural-attacks) (bite \[1d4 plus trip\] for a
-Medium druid, +2 CMB to trip). While using totem transformation, the wolf shaman may speak normally
-and can cast _[speak with animals](ref/spell/speak-with-animals)_ (canines only) at will.
+ability functions as the [bear shaman](ref/arc-druid/bear-shaman#totem-transformation) ability, but
+the druid may select from the following bonuses: movement (+20 enhancement bonus to land speed),
+senses ([low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent), +4 racial bonus to
+Survival when tracking by scent), or [natural weapons](ref/umr/natural-attacks) (bite \[1d4 plus
+trip\] for a Medium druid, +2 CMB to trip). While using totem transformation, the wolf shaman may
+speak normally and can cast _[speak with animals](ref/spell/speak-with-animals)_ (canines only) at
+will.
 
 ## Totemic Summons (Su) {#totemic-summons}
 
 At 5th level, a wolf shaman may cast _[summon nature's ally](ref/spell/summon-natures-ally)_ as a
 standard action when summoning canines, and these summoned creatures gain
 [temporary hit points](ref/rule/temporary-hit-points) equal to her druid level. This ability
-otherwise functions as the bear shaman ability.
+otherwise functions as the [bear shaman](ref/arc-druid/bear-shaman#totemic-summons) ability.
 
 ## Wild Shape (Su) {#wild-shape}
 

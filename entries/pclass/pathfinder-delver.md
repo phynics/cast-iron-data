@@ -82,9 +82,9 @@ The Pathfinder Delver's class skills are [Acrobatics](ref/skill/acrobatics) (Dex
 
 The following are class features of the Pathfinder delver prestige class.
 
-**Bardic Knowledge (Ex):** This ability is identical to the bard class feature of the same name.
-Levels in this class stack with levels in any other class that grants bardic knowledge or a similar
-ability.
+**Bardic Knowledge (Ex):** This ability is identical to the [bard](ref/class/bard#bardic-knowledge)
+class feature of the same name. Levels in this class stack with levels in any other class that
+grants bardic knowledge or a similar ability.
 
 **Master Explorer (Ex):** A Pathfinder delver adds half his class level (minimum 1) as a bonus on
 all Disable Device and Perception checks. A Pathfinder delver can disable intricate and complex

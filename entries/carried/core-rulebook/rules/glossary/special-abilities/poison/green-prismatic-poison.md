@@ -23,5 +23,5 @@ Save: Fort DC varies by spell
 Frequency: 1/round for 6 rounds
 Initial Effect: death
 Secondary Effect: 1 Con damage
-Cure: 2 consecutive saves. See prismatic sphere, prismatic spray, or prismatic wall for more details.
+Cure: 2 consecutive saves. See [prismatic sphere](ref/spell/prismatic-sphere), [prismatic spray](ref/spell/prismatic-spray), or [prismatic wall](ref/spell/prismatic-wall) for more details.
 :::
