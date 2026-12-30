@@ -44,5 +44,5 @@ _[commune with nature](ref/spell/commune-with-nature)_ once per day and can use 
 _[speak with plants](ref/spell/speak-with-plants)_ ability at will. At 20th level, plant eidolons
 gain a +8 resistance bonus on saving throws against mind-affecting effects. They lose their
 resistance (electricity) and resistance (sonic) evolutions and instead gain the
-[immunity](ref/unchevolution/immunity) (electricity) and
-[immunity](ref/carried/bestiary/rules/universal-monster-rules/immunity) (sonic) evolutions.
+[immunity](ref/unchevolution/immunity) (electricity) and [immunity](ref/unchevolution/immunity)
+(sonic) evolutions.

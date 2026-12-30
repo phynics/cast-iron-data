@@ -40,10 +40,10 @@ for any obvious differences, such as evolutions or equipment.
 ## Twinned Eidolon {#twinned-eidolon}
 
 The twinned summoner's eidolon is restricted to the biped base form. An unchained summoner's eidolon
-is instead restricted to the twinned eidolon subtype (see below). If the summoner's natural size is
-smaller than Medium, the twinned summoner's eidolon must be Small. This ability may require a
-different base form or subtype to match the twinned summoner's natural form, at the GM's discretion,
-if the twinned summoner is not a bipedal creature.
+is instead restricted to the [twinned eidolon subtype](ref/eidolon/twinned). If the summoner's
+natural size is smaller than Medium, the twinned summoner's eidolon must be Small. This ability may
+require a different base form or subtype to match the twinned summoner's natural form, at the GM's
+discretion, if the twinned summoner is not a bipedal creature.
 
 ## Teamwork Feats (Ex) {#teamwork-feats}
 

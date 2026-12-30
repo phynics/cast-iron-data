@@ -31,7 +31,9 @@ features = [
 
 ### Deity {#sec-deities}
 
-Abadar.
+The Core Rulebook lists [Abadar](ref/faith/abadar). Other deities also grant Nobility, including
+[Naderi](ref/faith/naderi) and [Nalinivati](ref/faith/nalinivati). Check each deity's domains and
+the access rules for the individual subdomain or variant power.
 
 **Granted Powers:** You are a great leader, an inspiration to all who follow the teachings of your
 faith.
@@ -106,10 +108,10 @@ increases by 2, and you gain a +2 bonus on caster level checks to overcome spell
 spell. Any creature that succeeds at the saving throw instead avoids the effect entirely. If half or
 more of the targets are unaffected, you become [shaken](ref/misc/shaken) for a number of rounds
 equal to the spell's level. If all of the targets are unaffected, you instead lose the ability to
-cast divine spells, channel energy, and use domain powers for 1d4+1 rounds; you can end this loss as
-a full-round action by loudly apologizing to your patron deity as a full-round action that provokes
-attacks of opportunity. You can use this ability once per day at 6th level, and one additional time
-per day for every 4 levels beyond 6th.
+cast divine spells, channel energy, and use domain powers for 1d4+1 rounds; you can end this loss by
+loudly apologizing to your patron deity as a full-round action that provokes attacks of opportunity.
+You can use this ability once per day at 6th level, and one additional time per day for every 4
+levels beyond 6th.
 
 **Replacement Domain Spells:** 4th—_[hollow heroism](ref/spell/hollow-heroism)_ UI,
 7th—_[greater hollow heroism](ref/spell/hollow-heroism-greater)_ UI,
@@ -145,8 +147,8 @@ power of the Nobility domain.
 **Sacrificial Bond (Su):** At 8th level, when an ally within 30 feet takes damage from an attack,
 you can, as an immediate action, transfer this damage to yourself. This power also transfers any
 effects that accompany the damage. The damage done to you cannot be reduced in any way. You can use
-this ability once per day at 8th level, plus on additional time per day at 14th level and 20th
-level.
+this ability once per day at 8th level, plus one additional use per day at 14th level and another at
+20th level.
 
 **Replacement Domain Spells:** 2nd—_[shield other](ref/spell/shield-other)_,
 6th—_[sacrificial oath](ref/spell/sacrificial-oath)_\*.

@@ -19,6 +19,10 @@ group = "rogue-talent"
 ability_type = "Su"
 +++
 
+Any character who can take rogue talents can select this talent. A [slayer](ref/class/slayer) can
+select it as a slayer talent. If your class offers a talent with the same name, you cannot select
+this one.
+
 When a rogue with this talent successfully demoralizes an opponent using the
 [Intimidate](ref/skill/intimidate) skill or performs a successful [feint](ref/rule/feint) against an
 opponent, the opponent loses any morale bonuses and cannot benefit from any morale bonuses for 1d4+1

@@ -19,6 +19,10 @@ group = "rogue-talent"
 ability_type = "Ex"
 +++
 
+Any character who can take rogue talents can select this talent. A [slayer](ref/class/slayer) can
+select it as a slayer talent. For benefits based on rogue level, use the level in the class that
+granted the talent.
+
 A character cannot take a talent more than once, unless the talent states otherwise. If a
 character’s class offers a talent with the same name as one of these talents (such as slayers and
 the poison use slayer talent), the character cannot take the relevant talent listed here. Talents

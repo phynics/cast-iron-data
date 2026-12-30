@@ -31,7 +31,8 @@ trades = [
 +++
 
 Restorers carefully tend to the health of both the environment and creatures in it. Restorers in the
-most remote places often choose druidic herbalism as their nature bond option (see below).
+most remote places often choose [druidic herbalism](ref/class/druid#herbalism) as their nature bond
+option.
 
 ## Healing Touch (Ex) {#healing-touch}
 

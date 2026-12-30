@@ -39,12 +39,9 @@ abilities, which can vary depending on its element.
 
 At 1st level, all elemental eidolons gain immunity to paralysis and sleep. In addition, air
 elemental eidolons gain the [immunity](ref/unchevolution/immunity) (electricity) evolution. Earth
-elemental eidolons gain the
-_[immunity](ref/carried/bestiary/rules/universal-monster-rules/immunity)_ (acid) evolution. Fire
-elemental eidolons gain the
-_[immunity](ref/carried/bestiary/rules/universal-monster-rules/immunity)_ (fire) evolution. Water
-elemental eidolons gain the
-_[immunity](ref/carried/bestiary/rules/universal-monster-rules/immunity)_ (cold) evolution.
+elemental eidolons gain the _[immunity](ref/unchevolution/immunity)_ (acid) evolution. Fire
+elemental eidolons gain the _[immunity](ref/unchevolution/immunity)_ (fire) evolution. Water
+elemental eidolons gain the _[immunity](ref/unchevolution/immunity)_ (cold) evolution.
 
 At 4th level, all elemental eidolons add 1 point to their evolution pools.
 

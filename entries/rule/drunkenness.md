@@ -23,7 +23,7 @@ modifier. Drinks consumed in excess of this total cause the character to become 
 per drink above this maximum. Particularly exotic or strong forms of alcohol might be treated as
 normal drugs. Those who regularly abuse alcohol might eventually develop a moderate addiction.
 
-### Alternate Drunkenness Rules
+### Alternate Drunkenness Rules {#sec-alternate-drunkenness-rules}
 
 **Sources:** Inner Sea Taverns pg 55\
 Drunkenness is based on your "limit", which is half your Constitution modifier. Moving from one
