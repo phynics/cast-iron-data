@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
+page = "71"
 [[sources]]
 publication = "ultimate-magic"
 page = "70"
@@ -75,7 +76,7 @@ powers,_ except when the mutated bloodline replaces one of those powers.
 |[Shapechanger](ref/sorcbloodline/shapechanger)|Channeling the power of your shapeshifting ancestors that you carry in your blood, you gain powers that allow you to change your shape and alter your appearance and physical abilities.||
 |[Solar](ref/sorcbloodline/solar)|Sorcerers who serve in the sun goddess's court display powers infused with the glory of the sun itself.||
 |[Starsoul](ref/sorcbloodline/starsoul)|You come from a line of stargazers and explorers who delved deeply into the darkness beyond the stars.|Void-Touched|
-|[Stormborn](ref/sorcbloodline/stormborn)|You trace your heritage to fierce and proud spirits of storm and sky, and living lightning sings in your veins.|Arial|
+|[Stormborn](ref/sorcbloodline/stormborn)|You trace your heritage to fierce and proud spirits of storm and sky, and living lightning sings in your veins.|Aerial|
 |[Undead](ref/sorcbloodline/undead)|The taint of the grave runs through your family.|Sanguine|
 |[Unicorn](ref/sorcbloodline/unicorn)|Deeply empathetic and fiercely protective, unicorns on occasion form close bonds with humans, often young and noble-hearted women. When the two have a particularly strong bond, the unicorn's magic can become a part of the bonded human, and sometimes is even passed on to her children. These children, blessed by their parent's connection to that force of true good, grow up to become sorcerers of the unicorn bloodline.||
 |[Verdant](ref/sorcbloodline/verdant)|Your progenitors infused themselves with raw plant life, binding it into their own tissue and passing it down to their literal seed, giving you innate communion with nature.|Groveborn|
