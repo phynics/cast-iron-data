@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "adventurers-armory"
-page = "26"
+page = "26-27"
 
 [fields]
 kind = "none"
@@ -27,6 +27,9 @@ other type can be used on a broad range of spells.
 
 ### Specific Spells
 
+_Adventurer's Armory_ (pp. 26–27) gives the classifications below. For dragon's gut and odor stalk,
+see the notes below the table.
+
 |Component|Material Component|Focus Component|
 | --- | --- | --- |
 |[Acid](ref/eq-reagent/acid)|[Acid arrow](ref/spell/acid-arrow), [acid fog](ref/spell/acid-fog), [acid splash](ref/spell/acid-splash), [dispel magic](ref/spell/dispel-magic), [grease](ref/spell/grease), [wall of ice](ref/spell/wall-of-ice)|_[Acid splash](ref/spell/acid-splash)_|
@@ -35,16 +38,32 @@ other type can be used on a broad range of spells.
 |[Antiplague](ref/eq-reagent/antiplague)|[Heroes' feast](ref/spell/heroes-feast), [remove disease](ref/spell/remove-disease)|-|
 |[Antitoxin](ref/eq-reagent/antitoxin)|[Neutralize poison](ref/spell/neutralize-poison)|-|
 |[Bladeguard](ref/eq-reagent/bladeguard)|[Wall of iron](ref/spell/wall-of-iron)|-|
-|[Dragon's gut](ref/eq-misc/dragons-gut)|[Acid arrow](ref/spell/acid-arrow), [acid fog](ref/spell/acid-fog), [acidic spray](ref/spell/acidic-spray)|(see text)|
+|[Dragon's gut](ref/eq-misc/dragons-gut)|(see text)|(see text)|
 |[Flash Powder](ref/eq-reagent/flash-powder)|[Flare](ref/spell/flare), [pyrotechnics](ref/spell/pyrotechnics)|-|
 |[Itching Powder](ref/eq-reagent/itching-powder)|[Glitterdust](ref/spell/glitterdust), [repel vermin](ref/spell/repel-vermin), [summon swarm](ref/spell/summon-swarm)|-|
 |[Liquid Ice](ref/eq-reagent/liquid-ice)|[Cone of cold](ref/spell/cone-of-cold), [gentle repose](ref/spell/gentle-repose), [ray of frost](ref/spell/ray-of-frost), [protection from energy](ref/spell/protection-from-energy), [resist energy](ref/spell/resist-energy)|_[Ray of frost](ref/spell/ray-of-frost)_|
-|[Odor Stalk](ref/eq-misc/odor-stalk)|[Ghoul touch](ref/spell/ghoul-touch), [repel vermin](ref/spell/repel-vermin), [stinking cloud](ref/spell/stinking-cloud)|(see text)|
+|[Odor Stalk](ref/eq-misc/odor-stalk)|(see text)|(see text)|
 |[Smokestick](ref/eq-reagent/smokestick)|[Fog cloud](ref/spell/fog-cloud), [obscuring mist](ref/spell/obscuring-mist), [pyrotechnics](ref/spell/pyrotechnics)|-|
 |[Tanglefoot Bag](ref/eq-reagent/tanglefoot-bag)|[Black tentacles](ref/spell/black-tentacles), [slow](ref/spell/slow), [web](ref/spell/web)|-|
 |[Thunderstone](ref/eq-reagent/thunderstone)|[Alarm](ref/spell/alarm), [glyph of warding](ref/spell/glyph-of-warding)|-|
 
+Neither of the following books specifies whether the item is consumed as a material component or
+retained as a focus.
+
+- _Dragonslayer's Handbook_ (p. 19) uses dragon's gut in place of acid for
+  [acid arrow](ref/spell/acid-arrow), [acid fog](ref/spell/acid-fog) and
+  [acidic spray](ref/spell/acidic-spray).
+- _Monster Hunter's Handbook_ (p. 27) lists odor stalk as an additional component for
+  [ghoul touch](ref/spell/ghoul-touch), [repel vermin](ref/spell/repel-vermin) and
+  [stinking cloud](ref/spell/stinking-cloud).
+
 ### Wide Range of Spells
+
+_Alchemy Manual_ lists these reagents on the inside front cover (black powder, brimstone, cold iron,
+darkwood, dew of lunary, gold, magnesium, myrrh) and inside back cover (phosphorus, quicksilver,
+realgar, salt, saltpeter, silver, spirit of wine, urea), p. 11 (cytillesh spores), pg 19 (pesh), and
+pg 25 (ginger extract, mugwort extract). _Plane-Hopper's Handbook_ lists the others on p. 10
+(cooperation crystals, fire fragment) and p. 11 (heavenly quartz, void shard, whimsy star).
 
 |Component|Spells|
 | --- | --- |

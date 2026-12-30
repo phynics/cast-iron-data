@@ -30,6 +30,7 @@ trades = [
   { replaces = "Wild empathy", feature = "wild-empathy", by = ["forest-ghost"] },
   { replaces = "Favored enemy", feature = "favored-enemy", by = ["focused-enemy"] },
   { replaces = "Favored terrain", feature = "favored-terrain", by = ["focused-terrain"] },
+  { alters = "Spells", feature = "spells", by = ["spells"] },
 ]
 +++
 

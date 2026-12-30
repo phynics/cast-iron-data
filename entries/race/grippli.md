@@ -136,6 +136,11 @@ Add one spell from the druid spell list that isn't on the shaman spell list to t
 the shaman knows. This spell must be at least 1 level below the highest spell level the shaman can
 cast.
 
+### Shifter {#shifter}
+
+**Sources:** Wilderness Origins pg 8\
+Add a +1 bonus on Survival checks to follow tracks through swamps.
+
 ### Skald {#skald}
 
 **Sources:** Blood of the Beast pg 8\

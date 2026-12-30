@@ -164,6 +164,11 @@ Add one enchantment spell from the sorcerer/wizard spell list that isn't on the 
 the list of spells the shaman knows. This spell must be at least 1 level below the highest spell
 level the shaman can cast.
 
+### Shifter {#shifter}
+
+**Sources:** Wilderness Origins pg 8\
+Add 1/4 to the number of minutes the shifter can assume her minor form each day.
+
 ### Sorcerer {#sorcerer}
 
 **Sources:** Advanced Race Guide pg 192\

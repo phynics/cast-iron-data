@@ -108,6 +108,9 @@ only once per laugh. Those who succeed at their saving throws need not save agai
 terrifying laughter for 24 hours. This is a mind-affecting fear effect. The save DC is
 Charisma-based.
 
+**Cast Iron note.** _Bestiary 4_ (p. 124) gives the bite as “1d4 Con” without specifying whether
+this is Constitution damage or drain.
+
 ### Description
 
 A geist is formed when an exceptionally evil humanoid is killed by a haunt and proves too tenacious

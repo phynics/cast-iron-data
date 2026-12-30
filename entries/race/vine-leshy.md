@@ -217,3 +217,8 @@ Shamans with the nature or wood spirit add one spell from the druid's spell list
 shaman spell list to the shaman's spell list; she still must select this spell as one of her spells
 known in order to cast it. This spell must be at least 1 level lower than the highest spell level
 the shaman can cast.
+
+### Shifter {#shifter}
+
+**Sources:** Wilderness Origins pg 8\
+Add a +1 bonus on Knowledge (nature) checks relating to plants.

@@ -362,7 +362,7 @@ dangers that terrain hides.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Hunter's Bond; 6th-level Combat Style Feat; Camouflage
+**Modifies or Replaces:** Class Skills; Hunter's Bond; 6th-level Combat Style Feat; Camouflage
 
 **Description:** Some rangers, particularly those in primitive lands or who were raised by animals,
 have unusually strong bonds with animals.
@@ -371,7 +371,8 @@ have unusually strong bonds with animals.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Favored Enemy; Wild Empathy; 1st Favored Terrain; Endurance
+**Modifies or Replaces:** Favored Enemy; Wild Empathy; Favored Terrain; 1st Favored Terrain;
+Endurance
 
 **Description:** Some rangers feel so closely connected to their homelands that they stand as
 guardians against pervasive corruptions that pervert those lands beyond the point of recognition.
@@ -381,10 +382,11 @@ guardians against pervasive corruptions that pervert those lands beyond the poin
 **Class:** ranger
 
 **Modifies or Replaces:** Wild Empathy; Combat Style; Endurance; Favored Terrain; 6th-level Combat
-Feat; Camouflage; Hide in Plain Sight
+Style Feat; Camouflage; Hide in Plain Sight
 
-**Description:** (Kasatha Only) Thanks to their four arms, kasathas can master a combat form native
-to their home world and rarely witnessed on Golarion - wielding two bows at once.
+**Description:** (Kasatha or other races with four or more arms, at the GM's discretion) Thanks to
+their four arms, kasathas can master a combat form native to their home world and rarely witnessed
+on Golarion - wielding two bows at once.
 
 **Cinderwalker**
 
@@ -590,7 +592,7 @@ with the forces of law and order.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Hunter's Bond; Camouflage; Hide in Plain Sight
+**Modifies or Replaces:** Combat Style; Hunter's Bond; Camouflage; Hide in Plain Sight
 
 **Description:** Rangers of the plains use horses or other riding beasts to hunt their lands,
 forging a near-mystical relationship with their mounts.
@@ -615,23 +617,12 @@ monarch of Korvosa after the fall of the Chelish Empire.
 **Description:** Some rangers study their favored enemies and learn their ways, applying this
 knowledge to their own abilities and using their foes' strengths against them.
 
-**Jungle Lord**
-
-**Class:** ranger
-
-**Modifies or Replaces:** Class Skills; Weapon and Armor Proficiency; Favored Enemy; Favored
-Terrain; Hunter's Bond; Spells; 5th, 10th, 15th, 18th-level Favored Terrain; Quarry; Improved
-Quarry; Camouflage; Master Hunter
-
-**Description:** Jungle lords are tempered by their harsh and unforgiving environments into
-something more than ordinary men and women.
-
 **Lantern Lighter**
 
 **Class:** ranger
 
-**Modifies or Replaces:** Wild Empathy; Endurance; Favored Terrain; Woodland Stride; Camouflage;
-Hide in Plain Sight
+**Modifies or Replaces:** Spells; Wild Empathy; Endurance; Favored Terrain; Woodland Stride;
+Camouflage; Hide in Plain Sight
 
 **Description:** Lantern lighters were originally entrusted with secretly eliminating the drow and
 quarantining any knowledge of their existence, but in the new Lantern Bearer era, the lantern
@@ -643,8 +634,8 @@ the surface.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Normal Weapon/Armor Proficiencies; Favored Enemy; Favored Terrain; Altered
-Spell List
+**Modifies or Replaces:** Normal Weapon/Armor Proficiencies; Favored Enemy; Wild Empathy; Favored
+Terrain; Altered Spell List
 
 **Description:** An irregular troop from Nirmathas, this ranger chooses to focus on the magic of
 stealth.
@@ -703,8 +694,8 @@ mounts of members of the company.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Wild Empathy; Hunter's Bond; Woodland Stride; 6th-level Combat Style Feat;
-Quarry; Improved Quarry
+**Modifies or Replaces:** Wild Empathy; Hunter's Bond; Woodland Stride; Combat Style Feats;
+6th-level Combat Style Feat; Quarry; Improved Quarry
 
 **Description:** A sentinel specializes in heightening all of her senses to expose spies and those
 who work for opposing factions, rooting out all who attempt to slip past her evervigilant watch.
@@ -713,7 +704,7 @@ who work for opposing factions, rooting out all who attempt to slip past her eve
 
 **Class:** ranger
 
-**Modifies or Replaces:** Favored Terrain; Camouflage; Master Hunter
+**Modifies or Replaces:** Combat Style; Favored Terrain; Camouflage; Master Hunter
 
 **Description:** Most rangers venture into the wilderness, but there are some who let the wilderness
 seep into them.
@@ -749,20 +740,10 @@ themselves and become stormwalkers.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Combat Style; Favored Terrain; Swift Tracker; Hide in Plain Sight
+**Modifies or Replaces:** Combat Style; Favored Terrain; Spells; Swift Tracker; Hide in Plain Sight
 
 **Description:** Some rangers eschew the path of the swift skirmisher and embrace the implacable
 strength of the mountain.
-
-**Sword-Devil**
-
-**Class:** ranger
-
-**Modifies or Replaces:** Class Skills; Favored Enemy; Favored Terrain; Hunter's Bond; Spells;
-Quarry; Improved Quarry; Master Hunter
-
-**Description:** Agile, vengeful, and deadly, a sword-devil fights with precision and grace,
-channeling the difficult lessons of a star-crossed life into unparalleled battle prowess.
 
 **Tanglebriar Demonslayer**
 
@@ -814,7 +795,7 @@ harsh and difficult environments.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Spells
+**Modifies or Replaces:** Class Skills; Spells
 
 **Description:** A trapper is a ranger who focuses exclusively on traps, rather than learning
 conventional magic.
@@ -823,7 +804,7 @@ conventional magic.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Wild Empathy; Combat Feat Style; Hunter's Bond
+**Modifies or Replaces:** Wild Empathy; All Combat Style Feats; Hunter's Bond
 
 **Description:** Some rangers have taken up the mysteries of black powder in order to become big
 game hunters.
@@ -832,8 +813,8 @@ game hunters.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Favored Terrain; Endurance; Woodland Stride; Camouflage; Hide in Plain
-Sight
+**Modifies or Replaces:** Class Skills; Favored Terrain; Endurance; Woodland Stride; Camouflage;
+Hide in Plain Sight
 
 **Description:** For the urban ranger, the streets and sewers of the city are just as dangerous as
 the barren wastelands or the deep forests.
@@ -881,8 +862,7 @@ of isolation amid the wild places of the world.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Code of Conduct; Favored Enemy; Swift Tracker; Quarry; Improved Quarry;
-Master Hunter
+**Modifies or Replaces:** Favored Enemy; Swift Tracker; Quarry; Improved Quarry; Master Hunter
 
 **Description:** Wild souls hail from primitive roots in the wild and venture to more civilized
 lands and learn their ways.
@@ -891,7 +871,8 @@ lands and learn their ways.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Favored Enemy; 2nd-level Combat Style Feat; Hunter's Bond
+**Modifies or Replaces:** Favored Enemy; 2nd-level Combat Style Feat; Hunter's Bond; 2nd, 3rd, 4th,
+and 5th Favored Enemies; 6th, 10th, 14th, and 18th-level Combat Style Feats
 
 **Description:** The wild stalker forsakes the bonds of community and lives in the trackless wilds
 far from others of his kind, or perhaps grew up there, never knowing of civilization as anything
@@ -934,70 +915,72 @@ existence.
 
 ### Archetypes by Feature
 
-|Archetype|Alignment|Camouflage|Class Skills|Combat Style Feats|2nd-level Combat Style Feat|6th-level Combat Style Feat|Endurance|Evasion|Favored Enemy|1st-Level Favored Enemy|5th-Level Favored Enemy|10th-Level Favored Enemy|15th-Level Favored Enemy|20th-Level Favored Enemy|Favored Terrain|3rd-Level Favored Terrain|Hide in Plain Sight|Hunter's Bond|Improved Evasion|Master Hunter|Quarry|Improved Quarry|Spellcasting|Swift Tracker|Track|Weapon/Armor Proficiency|Wild Empathy|Woodland Stride|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Abendego Diver](ref/arc-ranger/abendego-diver)||||||||||||||||X||||X||||X|X|X|X|X|
-|[Battle Scout](ref/arc-ranger/battle-scout)||||||||||||X|X|X|||||X|X|||||||||
-|[Beast Master](ref/arc-ranger/beast-master)||X||||X|||||||||||||X||||||||||
-|[Blightwarden](ref/arc-ranger/blightwarden)|||||||X|||X|||||||X||||||||||X||
-|[Bow Nomad](ref/arc-ranger/bow-nomad)||X||X||X|X|||||||||X||X|||||||||X||
-|[Cinderwalker](ref/arc-ranger/cinderwalker)|||||||||||||||||X||X||||||||X|X|
-|[Code Runner](ref/arc-ranger/code-runner)|||X||||||||||||||||X||||||||X||
-|[Corpse Hunter](ref/arc-ranger/corpse-hunter)|||X|||||||X|||||||||||||X|X||||X|
-|[Dandy](ref/arc-ranger/dandy)|||X|||||||X||||||X|||X||||X||||X|X|
-|[Darklands Sailor](ref/arc-ranger/darklands-sailor)||X||||||||||||||X||X||||||X|X|||X|
-|[Deep Walker](ref/arc-ranger/deep-walker)||X||||||||||||||X||X||||||||||X|
-|[Divine Tracker](ref/arc-ranger/divine-tracker)|X||||||||||||||||||X||||||||X||
-|[Dragon Hunter](ref/arc-ranger/dragon-hunter)|||X|||||||||X|X|X|X||||||||||X||||
-|[Drake Warden](ref/arc-ranger/drake-warden)||||||||||||X|||||||X|||||X|||||
-|[Dungeon Rover](ref/arc-ranger/dungeon-rover)|||X||||||||||||||||X|||||X|X||X|X|
-|[Dusk Stalker](ref/arc-ranger/dusk-stalker)||X|X|||||||||||||X|||X||||||||||
-|[Elemental Envoy](ref/arc-ranger/elemental-envoy)||||X||||||||||||X|||||||||||||
-|[Falconer](ref/arc-ranger/falconer)||||||X|||||||||||||X||||||||X||
-|[Flamewarden](ref/arc-ranger/flamewarden)||X||||||X|X||||||||||X|X|||X||||||
-|[Fortune-Finder](ref/arc-ranger/fortune-finder)|||||||||||||||||||X|X|X|X|||X|||X|
-|[Freebooter](ref/arc-ranger/freebooter)||||||||||X|||||||||X|||||||||X|
-|[Galvanic Saboteur](ref/arc-ranger/galvanic-saboteur)||X|X|||||||X||||||X||X||||||X|||X|X|
-|[Groom](ref/arc-ranger/groom)|||||||X||||||||||X||||||||X||||
-|[Guide](ref/arc-ranger/guide)||||||||X|X|X|||||||||X||X|X|||||||
-|[Guildbreaker](ref/arc-ranger/guildbreaker)|||X|||||||X|||||||||X||||||||X|X|
-|[Hooded Champion](ref/arc-ranger/hooded-champion)||||X|||X|X|X||X||||||||||||||||X||
-|[Horse Lord](ref/arc-ranger/horse-lord)||X||X||||||||||||||X|X||||||||||
-|[Ilsurian Archer](ref/arc-ranger/ilsurian-archer)||||X|||||||||||||||||X|X|X|X|X||X||
-|[Infiltrator](ref/arc-ranger/infiltrator)||||||||||||||||X|||||||||||||
-|Jungle Lord||X|X|||||||X||||||X|||X|X|X|X|X|||X|||
-|[Lantern Lighter](ref/arc-ranger/lantern-lighter)||X|||||X|||||||||X||X|||||||||X|X|
-|[Nirmathi Irregular](ref/arc-ranger/nirmathi-irregular)||||||||||X||||||X|||||||X|||X|||
-|[Planar Scout](ref/arc-ranger/planar-scout)|||X|||||X|X|||||||X|||X||||||||X||
-|[Poison Darter](ref/arc-ranger/poison-darter)||||X||||||X|||||||||X|X|||||||X||
-|[Raven Master](ref/arc-ranger/raven-master)||X|X||||||||||||||||X||||X|X|||X|X|
-|[Realm Wanderer](ref/arc-ranger/realm-wanderer)|||X||||||||||||||||X|X||||X|X||||
-|[Sable Company Marine](ref/arc-ranger/sable-company-marine)|||||||||||||||||||X||||||||||
-|[Sentinel](ref/arc-ranger/sentinel)||||||X|||||||||||||X||X|X|||||X|X|
-|[Shapeshifter](ref/arc-ranger/shapeshifter)||X||||||||||||||X||||X|||||||||
-|[Skirmisher](ref/arc-ranger/skirmisher)|||||||||||||||||||||||X||||||
-|[Spirit Ranger](ref/arc-ranger/spirit-ranger)||X|||||||||||||||||X||||||||||
-|[Stormwalker](ref/arc-ranger/stormwalker)||||X|||||X||||||||||X||X|X||X|||||
-|[Summit Sentinel](ref/arc-ranger/summit-sentinel)||||X||||||||||||X||X||||||X|||||
-|Sword-Devil|||X|||||||X||||||X|||X|X|X|X|X||||||
-|[Tanglebriar Demonslayer](ref/arc-ranger/tanglebriar-demonslayer)|||X||||X|||X|||||||||||X|X|X||||||
-|[Tidal Hunter](ref/arc-ranger/tidal-hunter)||X||||X|||X|||||||X|||||||||X||X|X|
-|[Toxic Herbalist](ref/arc-ranger/toxic-herbalist)|||||||X||||||||||||X||X|X||X|||X||
-|[Toxophilite](ref/arc-ranger/toxophilite)||||X|||X||||||||||||||X|X|||||X||
-|[Transporter](ref/arc-ranger/transporter)||||||||||||||||X|||X||||||||X|X|
-|[Trapper](ref/arc-ranger/trapper)|||||||||||||||||||||||X||||||
-|[Trophy Hunter](ref/arc-ranger/trophy-hunter)||||X|||||||||||||||X||||||||X||
-|[Urban Ranger](ref/arc-ranger/urban-ranger)||X|||||X|||||||||X||X||||||||||X|
-|[Warden](ref/arc-ranger/warden)||||X||||||X|||||||||X|X|||||||||
-|[Wave Warden](ref/arc-ranger/wave-warden)||||X||||||||||||X||||||||X|X|||X|
-|[Wild Hunter](ref/arc-ranger/wild-hunter)||||||||||X||||||||||||||X||||X|
-|[Wild Shadow](ref/arc-ranger/wild-shadow)||X||||||||||||||X|||X||X|X|||X||X|X|
-|[Wild Soul](ref/arc-ranger/wild-soul)||||||||||X||||||||||X|X|X||X|||||
-|[Wild Stalker](ref/arc-ranger/wild-stalker)|||||X|||||X|||||||||X||||||||||
-|[Wilderness Explorer](ref/arc-ranger/wilderness-explorer)|||X|||||||||||||X|||X||X|X||X|||X||
-|[Wilderness Medic](ref/arc-ranger/wilderness-medic)|||||||X|X|X||||||||||X||||||||X||
-|[Witchguard](ref/arc-ranger/witchguard)|||X||||X||||||||||||X||||X|||||X|
-|[Yokai Hunter](ref/arc-ranger/yokai-hunter)||X||||||||X||||||||||||||||||X|
+X marks a feature the archetype alters or replaces. A level in the heading narrows the change to
+that level. Add means the archetype adds spells to the ranger list without replacing spellcasting.
+Follow an archetype's name for its source and the full rule.
+
+|Archetype|Alignment|Camouflage|Class Skills|Combat Style Feats|2nd-level Combat Style Feat|6th-level Combat Style Feat|10th-level Combat Style Feat|14th-level Combat Style Feat|18th-level Combat Style Feat|Endurance|Evasion|Improved Evasion|Favored Enemy|1st-Level Favored Enemy|5th-Level Favored Enemy|10th-Level Favored Enemy|15th-Level Favored Enemy|20th-Level Favored Enemy|Favored Terrain|3rd-Level Favored Terrain|8th-Level Favored Terrain|13th-Level Favored Terrain|18th-Level Favored Terrain|Hide in Plain Sight|Hunter's Bond|Master Hunter|Quarry|Improved Quarry|Spellcasting|Swift Tracker|Track|Weapon/Armor Proficiency|Wild Empathy|Woodland Stride|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Abendego Diver](ref/arc-ranger/abendego-diver)|||||||||||||||||||X|||||||X|||Add|X|X|X|X|X|
+|[Battle Scout](ref/arc-ranger/battle-scout)|||||||||||||||X|X|X||||||||X|X|||||||||
+|[Beast Master](ref/arc-ranger/beast-master)||X|X|||X|||||||||||||||||||X||||||||||
+|[Blightwarden](ref/arc-ranger/blightwarden)||||||||||X|||X||||||X|X|||||||||||||X||
+|[Bow Nomad](ref/arc-ranger/bow-nomad)||X||X||X||||X|||||||||X|||||X|||||||||X||
+|[Cinderwalker](ref/arc-ranger/cinderwalker)||||||||||||||||||||X|||||X||||||||X|X|
+|[Code Runner](ref/arc-ranger/code-runner)|||X||||||||||||||||||||||X||||||||X||
+|[Corpse Hunter](ref/arc-ranger/corpse-hunter)|||X||||||||||X||||||||||||||||Add|X||||X|
+|[Dandy](ref/arc-ranger/dandy)|||X||||||||||X||||||X||||||X||||X||||X|X|
+|[Darklands Sailor](ref/arc-ranger/darklands-sailor)||X|||||||||||||||||X|||||X||||||X|X|||X|
+|[Deep Walker](ref/arc-ranger/deep-walker)||X|||||||||||||||||X|||||X||||||||||X|
+|[Divine Tracker](ref/arc-ranger/divine-tracker)|X||||||||||||||||||||||||X||||||||X||
+|[Dragon Hunter](ref/arc-ranger/dragon-hunter)|||X||||||||||||X|X|X|X|||||||||||||X||||
+|[Drake Warden](ref/arc-ranger/drake-warden)|||||||||||||||X||||||||||X|||||X|||||
+|[Dungeon Rover](ref/arc-ranger/dungeon-rover)|||X||||||||||||||||||||||X|||||X|X||X|X|
+|[Dusk Stalker](ref/arc-ranger/dusk-stalker)||X|X||||||||||||||||X||||||X||||||||||
+|[Elemental Envoy](ref/arc-ranger/elemental-envoy)||||X|||||||||||||||X||||||||||||||||
+|[Falconer](ref/arc-ranger/falconer)||||||X|||||||||||||||||||X||||||||X||
+|[Flamewarden](ref/arc-ranger/flamewarden)||X|||||||||X|X|||||||||||||X|X|||X||||||
+|[Fortune-Finder](ref/arc-ranger/fortune-finder)|||||||||||||||||||||||||X|X|X|X|||X|||X|
+|[Freebooter](ref/arc-ranger/freebooter)|||||||||||||X||||||||||||X|||||||||X|
+|[Galvanic Saboteur](ref/arc-ranger/galvanic-saboteur)||X|X||||||||||X||||||X|||||X||||||X|||X|X|
+|[Groom](ref/arc-ranger/groom)||||||||||X||||||||||X|||||||||||X||||
+|[Guide](ref/arc-ranger/guide)|||||||||||X|X|X||||||||||||X||X|X|||||||
+|[Guildbreaker](ref/arc-ranger/guildbreaker)|||X||||||||||X||||||||||||X||||||||X|X|
+|[Hooded Champion](ref/arc-ranger/hooded-champion)||||X||||||X|X|X||X|||||||||||||||||||X||
+|[Horse Lord](ref/arc-ranger/horse-lord)||X||X||||||||||||||||||||X|X||||||||||
+|[Ilsurian Archer](ref/arc-ranger/ilsurian-archer)||||X|||||||||||||||||||||||X|X|X|X|X||X||
+|[Infiltrator](ref/arc-ranger/infiltrator)|||||||||||||||||||X||||||||||||||||
+|[Lantern Lighter](ref/arc-ranger/lantern-lighter)||X||||||||X|||||||||X||X|X|X|X|||||X||||X|X|
+|[Nirmathi Irregular](ref/arc-ranger/nirmathi-irregular)|||||||||||||X||||||X||||||||||X|||X|X||
+|[Planar Scout](ref/arc-ranger/planar-scout)|||X||||||||X|X|||||||X||||||X||||||||X||
+|[Poison Darter](ref/arc-ranger/poison-darter)||||X|||||||||X||||||||||||X|X|||||||X||
+|[Raven Master](ref/arc-ranger/raven-master)||X|X||||||||||||||||||||||X||||X|X|||X|X|
+|[Realm Wanderer](ref/arc-ranger/realm-wanderer)|||X||||||||||||||||||||||X|X||||X|X||||
+|[Sable Company Marine](ref/arc-ranger/sable-company-marine)|||||||||||||||||||||||||X||||||||||
+|[Sentinel](ref/arc-ranger/sentinel)||||X||X|||||||||||||||||||X||X|X|||||X|X|
+|[Shapeshifter](ref/arc-ranger/shapeshifter)||X||X|||||||||||||||X|||||||X|||||||||
+|[Skirmisher](ref/arc-ranger/skirmisher)|||||||||||||||||||||||||||||X||||||
+|[Spirit Ranger](ref/arc-ranger/spirit-ranger)||X|||||||||||||||||||||||X||||||||||
+|[Stormwalker](ref/arc-ranger/stormwalker)||||X||||||||X|||||||||||||X||X|X||X|||||
+|[Summit Sentinel](ref/arc-ranger/summit-sentinel)||||X|||||||||||||||X|||||X|||||X|X|||||
+|[Tanglebriar Demonslayer](ref/arc-ranger/tanglebriar-demonslayer)|||X|||||||X|||X||||||||||||||X|X|Add||||||
+|[Tidal Hunter](ref/arc-ranger/tidal-hunter)||X||||X||||||X|||||||X||||||||||||X||X|X|
+|[Toxic Herbalist](ref/arc-ranger/toxic-herbalist)||||||||||X|||||||||||||||X||X|X|Add|X|||X||
+|[Toxophilite](ref/arc-ranger/toxophilite)||||X||||||X|||||||||||||||||X|X|||||X||
+|[Transporter](ref/arc-ranger/transporter)|||||||||||||||||||X||||||X||||||||X|X|
+|[Trapper](ref/arc-ranger/trapper)|||X||||||||||||||||||||||||||X||||||
+|[Trophy Hunter](ref/arc-ranger/trophy-hunter)||||X|||||||||||||||||||||X||||||||X||
+|[Urban Ranger](ref/arc-ranger/urban-ranger)||X|X|||||||X|||||||||X|||||X||||||||||X|
+|[Warden](ref/arc-ranger/warden)||||X||||||||||X|X|X|X|X|||||||X|X|||||||||
+|[Wave Warden](ref/arc-ranger/wave-warden)||||X|||||||||||||||X|||||||||||X|X|||X|
+|[Wild Hunter](ref/arc-ranger/wild-hunter)|||||||||||||X|||||||||||||||||X||||X|
+|[Wild Shadow](ref/arc-ranger/wild-shadow)||X|||||||||||||||||X||||||X||X|X|||X||X|X|
+|[Wild Soul](ref/arc-ranger/wild-soul)|||||||||||||X|||||||||||||X|X|X||X|||||
+|[Wild Stalker](ref/arc-ranger/wild-stalker)|||||X|X|X|X|X|||||X|X|X|X|X|||||||X||||||||||
+|[Wilderness Explorer](ref/arc-ranger/wilderness-explorer)|||X||||||||||||||||X||||||X||X|X||X|||X||
+|[Wilderness Medic](ref/arc-ranger/wilderness-medic)||||||||||X|X|X|||||||||||||X||||||||X||
+|[Witchguard](ref/arc-ranger/witchguard)|||X|||||||X|||||||||||||||X||||X|||||X|
+|[Yokai Hunter](ref/arc-ranger/yokai-hunter)||X|||||||||||X|||||||||||||||||||||X|
 
 ### Favored Class Bonuses
 

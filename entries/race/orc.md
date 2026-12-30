@@ -164,6 +164,11 @@ hit points.
 Add +1 hit point to the ranger's animal companion. If the ranger ever replaces his animal companion,
 the new animal companion gains these bonus hit points.
 
+### Shifter {#shifter}
+
+**Sources:** Wilderness Origins pg 8\
+Add 1/5 to the damage dealt when using the shifter claws ability.
+
 ### Witch {#witch}
 
 Add one spell from the witch spell list to the witch's familiar. This spell must be at least one

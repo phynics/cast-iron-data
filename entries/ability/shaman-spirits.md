@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "advanced-class-guide"
-page = "37"
+page = "37-46"
 [[sources]]
 publication = "healers-handbook"
 page = "27"
@@ -24,8 +24,9 @@ Wisdom modifier.
 **Sources:** Healer's Handbook pg 27\
 **Spirit specializations** are more specific focuses for shaman spirits that allow shamans greater
 flexibility in customizing their characters and building character backstories. The
-**[Restoration](ref/spell/restoration)** spirit is listed below, specializing the **Life** spirit,
-but it is far from the only spirit specialization that exists.
+**[Restoration](ref/shamanspirit/restoration)** spirit is listed below, specializing the
+**[Life](ref/shamanspirit/life)** spirit, but it is far from the only spirit specialization that
+exists.
 
 Each spirit specialization replaces one or more hexes that the shaman can gain, as well as one or
 more of the spirit's abilities and a number of the spells in the spirit's spirit magic spell list. A
@@ -40,23 +41,25 @@ restoration spirit specialization.
 If a spirit specialization hex or ability calls for a saving throw, the DC of the save is equal to
 10 + 1/2 the shaman's level + her Wisdom modifier.
 
+Spirits without a separate citation come from the _Advanced Class Guide_ (pp. 37–46).
+
 |Spirit|Description|
 | --- | --- |
-|[Ancestors](ref/shamanspirit/ancestors)|A shaman that selects the ancestors spirit has wise eyes and thick white or silver hair. Fine wrinkles line the shaman's face, becoming more obvious when she smiles or glowers. When she calls upon one of this spirit's abilities, her hair glows as though lit from within, rustling of its own accord.|
+|[Ancestors](ref/shamanspirit/ancestors)|(Cohorts and Companions pg 19) A shaman that selects the ancestors spirit has wise eyes and thick white or silver hair. Fine wrinkles line the shaman's face, becoming more obvious when she smiles or glowers. When she calls upon one of this spirit's abilities, her hair glows as though lit from within, rustling of its own accord.|
 |[Battle](ref/shamanspirit/battle)|A shaman who selects the battle spirit gains scars from every wound she takes, and the grit of battle always seems to cling on her body.|
 |[Bones](ref/shamanspirit/bones)|A shaman who selects the bones spirit is cadaverously thin, with sunken eye sockets and dead eyes that stare off into the distance.|
-|[Dark Tapestry](ref/shamanspirit/dark-tapestry)|A shaman who selects the Dark Tapestry spirit is often a misanthropic loner.|
+|[Dark Tapestry](ref/shamanspirit/dark-tapestry)|(Horror Realms pg 16) A shaman who selects the Dark Tapestry spirit is often a misanthropic loner.|
 |[Flame](ref/shamanspirit/flame)|A shaman who selects the flame spirit has a radiant light behind her eyes and the faint smell of smoke about her.|
-|[Frost](ref/shamanspirit/frost)|A shaman who selects the frost spirit has coarse white hair and always feels cold to the touch.|
+|[Frost](ref/shamanspirit/frost)|(Heroes of Golarion pg 10) A shaman who selects the frost spirit has coarse white hair and always feels cold to the touch.|
 |[Heavens](ref/shamanspirit/heavens)|A shaman who selects the heavens spirit has eyes that sparkle like starlight, exuding an aura of otherworldliness to those she is around.|
 |[Life](ref/shamanspirit/life)|A shaman who selects the life spirit appears more vibrant than most mortals.|
 |[Lore](ref/shamanspirit/lore)|A shaman who selects the lore spirit appears far wiser and knowing that her age would suggest.|
-|[Mammoth](ref/shamanspirit/mammoth)|A shaman who selects the mammoth spirit is abnormally tall and stocky, with thick shaggy hair|
+|[Mammoth](ref/shamanspirit/mammoth)|(Adventurer's Guide pg 132-133, Advanced Class Origins pg 16) A shaman who selects the mammoth spirit is abnormally tall and stocky, with thick shaggy hair|
 |[Nature](ref/shamanspirit/nature)|A shaman who selects the nature spirit takes on an appearance that reflects the aspect of the natural world she has the closest connection to.|
-|[Restoration](ref/shamanspirit/restoration)|The Restoration spirit is a specialization of the Life spirit.|
-|[Slums](ref/shamanspirit/slums)|A shaman who selects the slums spirit gains the city's alleys and avenues as steadfast allies.|
+|[Restoration](ref/shamanspirit/restoration)|(Healer's Handbook pg 27) The Restoration spirit is a specialization of the Life spirit.|
+|[Slums](ref/shamanspirit/slums)|(Heroes of the Streets pg 21) A shaman who selects the slums spirit gains the city's alleys and avenues as steadfast allies.|
 |[Stone](ref/shamanspirit/stone)|The skin of a shaman who selects the stone spirit takes on a rough, stony appearance.|
-|[Tribe](ref/shamanspirit/tribe)|A shaman who selects the tribe spirit strives to protect her allies, whether they be a traditional tribal unit or a chosen group of adventuring companions.|
+|[Tribe](ref/shamanspirit/tribe)|(Wilderness Origins pg 24-25) A shaman who selects the tribe spirit strives to protect her allies, whether they be a traditional tribal unit or a chosen group of adventuring companions.|
 |[Waves](ref/shamanspirit/waves)|A shaman who selects the waves spirit has a fluid grace that exhibits itself whenever she moves.|
 |[Wind](ref/shamanspirit/wind)|A shaman who selects the wind spirit appears windswept, and her movements seem lithe and carefree.|
-|[Wood](ref/shamanspirit/wood)|A shaman who selects the wood spirit has a skin tone similar to the coloration of trees in her home region. Her vibrant hair is fragrant and resembles leaves and blossoms.|
+|[Wood](ref/shamanspirit/wood)|(Ultimate Wilderness pg 93-94, Heroes of the Wild pg 26-27) A shaman who selects the wood spirit has a skin tone similar to the coloration of trees in her home region. Her vibrant hair is fragrant and resembles leaves and blossoms.|

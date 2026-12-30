@@ -29,8 +29,8 @@ kind = "none"
 
 **Alignment** LN\
 **Pantheon** Core Deities\
-**Other Pantheons** Deities of Tian Xia, Halfling Deities, The Godclaw, Sandpoint Pantheon, Taldan
-Pantheon\
+**Other Pantheons** Deities of Tian Xia, Halfling Deities,
+[Order of the Godclaw](ref/hkorder/order-of-the-godclaw), Sandpoint Pantheon, Taldan Pantheon\
 **Areas of Concern** Cities, laws, merchants, wealth\
 **Domains** [Earth](ref/domain/earth), Law, Nobility, [Protection](ref/domain/protection),
 [Travel](ref/domain/travel)\
@@ -59,6 +59,10 @@ by public feast with civic leaders, date varies by city)\
 **Symbol** Golden key\
 **Sacred Animal(s)** Monkey\
 **Sacred Color(s)** Gold, silver
+
+Archives of Nethys lists the five other pantheons above. See also _Dragon Empires Gazetteer_ (p. 58)
+for Tian Xia, _Inner Sea Gods_ (p. 185) for halflings and _Path of the Hellknight_ (p. 22) for the
+Godclaw.
 
 ### On Golarion
 
@@ -181,6 +185,10 @@ Osirion, Sargava, Taldor, Varisia\
 
 ## Follower Options
 
+Archives of Nethys groups these options under Abadar. Check each entry for its source and
+requirements. For example, Divine Dignity requires worship of Abadar. Crossbow Mastery is available
+to anyone who meets its combat prerequisites.
+
 > ### Archetypes
 >
 > - [Crossbowman (Fighter)](ref/arc-fighter/crossbowman)
@@ -232,6 +240,9 @@ Osirion, Sargava, Taldor, Varisia\
 > ### Prestige Classes
 >
 > - [Justicar](ref/pclass/justicar)
+>
+> Archives of Nethys also lists Balanced Scale of Abadar from _Dark Markets_ (p. 54). This library
+> omits the rules for that 3.5 prestige class.
 >
 > ### Spells
 >

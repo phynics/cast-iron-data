@@ -52338,6 +52338,11 @@ path = "json/class_abilities6.json#sorcerer_bloodlines"
 records = 0
 reason = "Replaced the imported Wildblooded instructions and Daemon and Martyred summaries with new wording based on the printed entries. Replaced two imported exclusivity labels whose wording was unverified with the corresponding Advanced Race Guide section references. All bloodlines and mutation pairings remain. (#726)"
 
+[[excluded]]
+path = "PrestigeClassesDisplay.aspx?ItemName=Balanced%20Scale%20of%20Abadar"
+records = 1
+reason = "The Archives of Nethys follower list includes Balanced Scale of Abadar. Dark Markets, page 54, gives the 3.5 prestige class. Keep the source pointer on Abadar and omit the 3.5 class rules from the Pathfinder First Edition library. (#747)"
+
 [[rejected]]
 path = "json/archetypes_barbarian.json#totem_warrior"
 reason = "converter native exclusion (ref/arc-barbarian/totem-warrior): json/archetypes_barbarian.json#totem_warrior uses compileFrom; recipe expansion is not implemented"

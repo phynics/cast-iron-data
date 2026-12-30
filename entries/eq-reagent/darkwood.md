@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "alchemy-manual"
-page = "0"
+page = "inside cover"
 
 [fields]
 kind = "item"

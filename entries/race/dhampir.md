@@ -196,6 +196,11 @@ Add +1/2 point of negative energy damage to spells that deal negative energy dam
 
 Add a +1/2 bonus on Stealth checks and Perception checks made in dim light or darkness.
 
+### Shifter {#shifter}
+
+**Sources:** Wilderness Origins pg 8\
+Add a +1 bonus on wild empathy checks to improve the attitude of bats, rats, and wolves.
+
 ### Wizard {#wizard}
 
 Add +1/4 to the wizard's caster level when casting spells of the necromancy school.

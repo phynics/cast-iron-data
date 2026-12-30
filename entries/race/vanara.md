@@ -159,6 +159,11 @@ The rogue gains 1/6 of a new rogue talent.
 Add one spell from the cleric spell list that isn't on the shaman spell list to the list of spells
 the shaman knows. This spell must be at least 1 level below the highest level the shaman can cast.
 
+### Shifter {#shifter}
+
+**Sources:** Wilderness Origins pg 8\
+Add a +1/2 bonus on Acrobatics checks to jump and a +1/2 bonus on wild empathy checks.
+
 ### Summoner {#summoner}
 
 **Sources:** Blood of the Beast pg 28\
