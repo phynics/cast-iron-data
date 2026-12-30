@@ -25,7 +25,7 @@ fortitude = "+17"
 reflex = "+9"
 will = "+8"
 melee = "tail slap +21 (8d6+24 plus stun)"
-special_attacks = "capsize"
+special_attacks = "capsize~swallow whole (4d6+16 damage, AC 22, 18 hp)"
 special_qualities = "hold breath"
 abilities = ["42", "8", "25", "2", "13", "6"]
 +++
@@ -61,7 +61,7 @@ Will: +8
 
 ::: statblock
 Speed: swim 40 ft.
-Spec Att: capsize
+Spec Att: capsize, swallow whole (4d6+16 damage, AC 22, 18 hp)
 Melee: tail slap +21 (8d6+24 plus stun)
 Reach: 30
 Space: 30
@@ -101,6 +101,9 @@ slap damage.
 attack must succeed at a DC 34 Fortitude save or be dazed for 1 round. If the strike is a critical
 hit and the target fails its save, it is instead stunned for 1d4 rounds. The save DC is
 Strength-based.
+
+**Printings.** The statistics above follow Pathfinder \#59, pp. 86–87. Bestiary 5, p. 276 omits
+swallow whole. On a critical hit and a failed save, that printing adds stun to the daze.
 
 ### Description
 

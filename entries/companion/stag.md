@@ -26,7 +26,6 @@ Majestic and graceful, this powerful animal has branching antlers atop it head.
 
 ::: statblock
 Size: Small
-Speed: 50 ft.
 Attack: gore (1d4)
 Ability Scores: Str 10, Dex 19, Con 14, Int 2, Wis 15, Cha 8
 Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
