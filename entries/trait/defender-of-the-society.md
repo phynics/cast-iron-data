@@ -19,7 +19,8 @@ kind = "trait"
 category = "Combat"
 +++
 
-**Prerequisites:** [Fighter](ref/class/fighter), member of the [Pathfinder Society](ref/rule/aff-scholars)
+**Prerequisites:** [Fighter](ref/class/fighter), member of the
+[Pathfinder Society](ref/rule/aff-scholars)
 
 **Flavor:** Your time spent studying the greatest warriors of the Society taught you new defensive
 skills while wearing armor.

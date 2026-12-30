@@ -7,7 +7,6 @@ section = ["Rules", "Wondrous Items", "Slotless", "Slotless Wondrous Items"]
 provenance = [
   { dataset = "psrd-data", record = "pfsrd://Ultimate Equipment/Rules/Wondrous Items/Slotless/Slotless Wondrous Items/Page of Spell Knowledge", path = "ultimate_equipment/item/page_of_spell_knowledge.json" },
 ]
-
 [[sources]]
 publication = "ultimate-equipment"
 page = "314"
