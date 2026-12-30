@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-campaign"
-page = "221"
+page = "221-223"
 
 [fields]
 kind = "none"
@@ -86,7 +86,7 @@ Loyalty check and a Stability check, each with a penalty equal to the number of 
 and trade routes in the kingdom. If you succeed at both checks, the smugglers are stopped before
 your kingdom takes any penalties from the event. If you fail at one of the checks, Corruption
 increases by 1d2 in each settlement, [Crime](ref/rule/settlement-modifiers) increases by 1 for the
-kingdom, Productivity for the kingdom decreases by 1d3, Treasury decreases by 1d3 BP, and the event
-is not continuous. If you fail at both of the checks, Corruption increases by 1d4, Crime for the
-kingdom increases by 1, Productivity for the kingdom decreases by 1d6, Treasury decreases by 1d6 BP,
-and the event is continuous.
+kingdom ([Optional Kingdom Rules](ref/rule/optional-kingdom-rules)), Productivity for the kingdom
+decreases by 1d3, Treasury decreases by 1d3 BP, and the event is not continuous. If you fail at both
+of the checks, Corruption increases by 1d4, Crime for the kingdom increases by 1, Productivity for
+the kingdom decreases by 1d6, Treasury decreases by 1d6 BP, and the event is continuous.
