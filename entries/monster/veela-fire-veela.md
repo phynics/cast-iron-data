@@ -122,6 +122,10 @@ veela. In addition, as a standard action a veela can wreathe itself in a lumines
 This duplicates the effect of the spell fire shield (caster level 9th) but deals damage of the same
 damage type as the extra melee damage. Ending or resuming this effect is a standard action.
 
+**Cast Iron note.** _Bestiary 5_ gives two values for the same fire damage. The dagger and slam
+attacks on page 265 list 2d6 fire, while Elemental Veil on page 264 gives 1d6. Ask the GM which
+value to use.
+
 ### Description
 
 This lithe, androgynous humanoid has unusually colored skin and an otherworldly grace.

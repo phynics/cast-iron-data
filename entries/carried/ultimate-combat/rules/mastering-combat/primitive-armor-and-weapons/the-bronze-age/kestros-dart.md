@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-combat"
-page = "148, 149"
+page = "148"
 
 [fields]
 kind = "item"
@@ -25,7 +25,11 @@ Weight: 5 lbs.
 
 These darts are ammunition for the
 [kestros](ref/carried/ultimate-combat/rules/mastering-combat/primitive-armor-and-weapons/the-bronze-age/kestros).
-_Ultimate Combat_ groups the darts with the exotic ranged weapon that fires them.
+_Ultimate Combat_ (p. 148) lists the price and weight for ten darts under exotic ranged weapons.
+Page 149 describes the launcher.
+
+_Ultimate Equipment_ (p. 22) lists the [dart](ref/eq-weapon/kestros-dart) as ammunition and gives
+the following description.
 
 Each dart consists of a heavy metal point about 9 inches long attached to a shaft of wood about 12
 inches long, fletched with feathers for stability. If used as a melee weapon, it is a light

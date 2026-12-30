@@ -3,7 +3,7 @@ id = "ref/feat/aldori-dueling-mastery"
 kind = "feat"
 title = "Aldori Dueling Mastery"
 aon = "FeatDisplay.aspx?ItemName=Aldori%20Dueling%20Mastery"
-source_ids = ["adventurers-guide", "pathfinder-campaign-setting", "inner-sea-world-guide"]
+source_ids = ["adventurers-guide", "inner-sea-world-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "aldori_dueling_mastery", path = "json/feat01.json" },
 ]
@@ -13,9 +13,6 @@ access = [
 [[sources]]
 publication = "adventurers-guide"
 page = "24"
-[[sources]]
-publication = "pathfinder-campaign-setting"
-page = "67"
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "284"
@@ -39,3 +36,7 @@ using a shield, an off-hand weapon, armor spikes, unarmed strikes, or natural we
 +2 shield bonus to your AC. If you wield the sword in two hands, this bonus drops to a +1 shield
 bonus to AC. Although the dueling sword deals slashing damage, you treat it as if it were also a
 piercing weapon when determining the effects of weapons used by a duelist or swashbuckler.
+
+**Printings.** This combat feat follows _Adventurer's Guide_ (p. 24). The earlier version in _The
+Inner Sea World Guide_ (p. 284) mentions only the duelist in the last sentence. _Pathfinder Campaign
+Setting_ (p. 67) has a different 3.5 local feat of the same name with different prerequisites.

@@ -30,4 +30,5 @@ Category: Ammunition
 Proficiency: Ammunition
 :::
 
-**Pack of 10.** 5 gp, 5 lb. The cost and weight above are per piece.
+**[Pack of 10](ref/carried/ultimate-combat/rules/mastering-combat/primitive-armor-and-weapons/the-bronze-age/kestros-dart).**
+5 gp, 5 lb. The cost and weight above are per piece.

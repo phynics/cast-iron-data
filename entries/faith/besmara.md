@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "inner-sea-faiths"
-page = "23"
+page = "23, 26"
 [[sources]]
 publication = "gods-and-magic"
 page = "45"
@@ -17,7 +17,7 @@ publication = "inner-sea-gods"
 page = "176"
 [[sources]]
 publication = "pathfinder-55-the-wormwood-mutiny"
-page = "72"
+page = "72, 73"
 
 [fields]
 kind = "none"
@@ -179,9 +179,12 @@ kind = "none"
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Inner Sea Gods pg 176
+> **Sources:** Inner Sea Gods pg 176, Inner Sea Faiths pg 26
 >
-> #### Cleric, Warpriest
+> #### Cleric, Warpriest {#sec-cleric-warpriest}
+>
+> Both books grant these spells to clerics of Besmara. Archives of Nethys also lists warpriests, who
+> use the cleric spell list. Ask the GM whether the special grant extends to them.
 >
 > - [Geas, Lesser](ref/spell/geas-lesser) can be prepared as a 4th-level spell
 >   ^[1](ref/faith/besmara#footnote-b)^
@@ -211,14 +214,10 @@ kind = "none"
 >   select any of the creatures listed above as a familiar instead of choosing an animal companion.
 >   The ranger's effective wizard level for this ability is equal to his ranger level - 3.
 >
-> **Sources:** Inner Sea Faiths pg 26
+> #### Earlier spell rules {#sec-cleric-warpriest-2}
 >
-> #### Cleric, Warpriest
->
-> - [Geas, Lesser](ref/spell/geas-lesser) can be prepared as a 4th-level spell
->   ^[1](ref/faith/besmara#footnote-b)^
-> - [Curse of Disgust](ref/spell/curse-of-disgust) can be prepared as a 5th-level spell
->   ^[1](ref/faith/besmara#footnote-b)^
+> _The Wormwood Mutiny_ (p. 73) listed lesser geas at 3rd level for clerics. Both later books use
+> 4th level. See [the spell levels and restriction](ref/faith/besmara#sec-cleric-warpriest).
 
 ###### ^1^ {#footnote-b}
 
