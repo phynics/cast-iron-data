@@ -32,4 +32,4 @@ Category: Ammunition
 Proficiency: Ammunition
 :::
 
-**Note:** Stats are an extrapolation from the original quantity of 10.
+**Pack of 10.** 5 sp. The cost above is per dart.

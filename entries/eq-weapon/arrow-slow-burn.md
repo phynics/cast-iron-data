@@ -21,12 +21,12 @@ page = "23"
 kind = "item"
 category = "Weapons"
 price = "100 gp"
-weight = "0.15 lbs."
+weight = "-"
 +++
 
 ::: statblock
 Price: 100 gp
-Weight: 0.15 lbs.
+Weight: -
 Category: Alchemical Weapons
 :::
 
@@ -43,5 +43,5 @@ Tools: [alchemist's lab](ref/eq-misc/alchemists-lab)
 Type: alchemical weapon
 :::
 
-**Note:** Weight is based on 20 normal [arrows](ref/eq-weapon/arrow) weighing three pounds. The
-source material lists weight as —.
+**Other printing.** The price above comes from _Alchemy Manual_. _Elves of Golarion_ (p. 23) lists
+150 gp per arrow.

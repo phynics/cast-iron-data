@@ -16,7 +16,7 @@ page = "141"
 [fields]
 kind = "item"
 category = "Weapons"
-weight = "0.0166 lbs."
+weight = "-"
 +++
 
 A handful of pellets, along with 1 dose of [black powder](ref/eq-weapon/black-powder-dose), is
@@ -29,10 +29,7 @@ switching back to standard ammunition). Thirty handfuls of pellets weigh half a 
 
 ::: statblock
 Cost: 1 gp
-Weight: 0.0166 lbs.
+Weight: -
 Category: Ammunition
 Proficiency: Exotic
 :::
-
-**Note:** Weight is approximate, based on 30 handfuls weighing half a pound; 15 handfuls weigh 0.25
-lb, and 3 handfuls weigh 0.05 lb.

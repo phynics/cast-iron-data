@@ -14,12 +14,12 @@ page = "24"
 kind = "item"
 category = "Weapons"
 price = "50 gp"
-weight = "0.2 lbs."
+weight = "-"
 +++
 
 ::: statblock
 Price: 50 gp
-Weight: 0.2 lbs.
+Weight: -
 Category: Alchemical Weapons
 :::
 
@@ -31,6 +31,3 @@ target is particularly flammable.
 ### Construction
 
 Craft (Alchemy) DC 25
-
-**Note:** Weight is based on 10 normal crossbow bolts weighing one pound and assuming these
-liquid-filled bolts weigh double that. The source material lists weight as —.

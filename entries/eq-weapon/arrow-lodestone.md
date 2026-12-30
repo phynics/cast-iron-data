@@ -21,12 +21,12 @@ page = "22"
 kind = "item"
 category = "Weapons"
 price = "10 gp"
-weight = "0.3 lbs."
+weight = "-"
 +++
 
 ::: statblock
 Price: 10 gp
-Weight: 0.3 lbs.
+Weight: -
 Category: Alchemical Weapons
 :::
 
@@ -44,6 +44,3 @@ Time: 1 hour
 Tools: -
 Type: alchemical weapon
 :::
-
-**Note:** Weight is based on 20 normal [arrows](ref/eq-weapon/arrow) weighing three pounds and
-assuming these "heavy iron" arrows weight double that. The source material lists weight as —.

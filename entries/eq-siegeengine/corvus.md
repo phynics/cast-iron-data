@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-combat"
-page = "165"
+page = "165-166"
 
 [fields]
 kind = "item"
@@ -42,5 +42,3 @@ Speed: Special
 Category: Close Assault
 Proficiency: Siege Engine
 :::
-
-**Note:** Marked as 'Large' siege engine based on the description given.

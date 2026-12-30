@@ -39,5 +39,3 @@ eyes or be temporarily [blinded](ref/misc/blinded) for 1 round.
 _4 vials:_ Craft (Alchemy) DC 15\
 _Gloves:_ Craft (Alchemy) DC 20\
 _Diamond dust vial:_ Craft (Alchemy) DC 25
-
-**Note:** Stats are extrapolation from the original quantity of 4.

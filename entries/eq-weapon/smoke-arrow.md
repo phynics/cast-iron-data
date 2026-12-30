@@ -16,7 +16,7 @@ page = "176"
 [fields]
 kind = "item"
 category = "Weapons"
-weight = "0.15 lbs."
+weight = "-"
 +++
 
 This arrow is actually a specially-shaped [smokestick](ref/eq-misc/smokestick) that can be fired
@@ -25,9 +25,7 @@ otherwise functions like a normal arrow in terms of damage, range, and so on.
 
 ::: statblock
 Cost: 10 gp
-Weight: 0.15 lbs.
+Weight: -
 Category: Ammunition
 Proficiency: Ammunition
 :::
-
-**Note:** Weight is based on 20 normal arrows weighing three pounds.

@@ -19,7 +19,7 @@ page = "211"
 [fields]
 kind = "item"
 category = "Weapons"
-weight = "0.15 lbs."
+weight = "-"
 +++
 
 These arrows are a specialty of the Ekujae shamans, who craft the arrowheads out of the thistles of
@@ -33,9 +33,7 @@ dealing any additional damage.
 
 ::: statblock
 Cost: 1 gp
-Weight: 0.15 lbs.
+Weight: -
 Category: Ammunition
 Proficiency: Ammunition
 :::
-
-**Note:** Weight is based on 20 normal arrows weighing three pounds.

@@ -13,7 +13,7 @@ page = "141"
 [fields]
 kind = "item"
 category = "Weapons"
-weight = "0.0166 lbs."
+weight = "-"
 +++
 
 This ammunition is specifically crafted from silver, and though nonmagical, it is particularly
@@ -23,10 +23,7 @@ point of damage).
 
 ::: statblock
 Cost: 25 gp
-Weight: 0.0166 lbs.
+Weight: -
 Category: Ammunition
 Proficiency: Exotic
 :::
-
-**Note:** Weight is based on 30 regular bullets weighing half a pound; 15 bullets weigh 0.25 lb, and
-3 bullets weigh 0.05 lb.
