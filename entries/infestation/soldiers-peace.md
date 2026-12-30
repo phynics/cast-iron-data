@@ -17,7 +17,7 @@ kind = "none"
 
 ::: statblock
 Type: Infestation (nanite, injury)
-Save: Fortitude DC 15
+Save: Will DC 15
 Onset: 1 day
 Frequency: special, maximum once per round
 Effect: If the victim damages or attempts to damage another creature, even by accident, she must succeed at a saving throw or be nauseated with excruciating pain for 1 round, then sickened for 1d4 additional rounds. A successful saving throw eliminates the nausea and reduces the sickened effect to 1 round. Sufficiently violent thoughts (GM's discretion) require a saving throw as well. The nanites make no allowances for harming unintelligent or nonliving creatures, but do allow the destruction of objects. If the victim doesn't notice she hurt a creature (such as stepping on an ant), no ill effects occur.

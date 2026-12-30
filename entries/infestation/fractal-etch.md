@@ -16,8 +16,8 @@ kind = "none"
 +++
 
 ::: statblock
-Type: Infestation (nanite, injury)
-Save: Fortitude DC 15
+Type: Infestation (nanite, contact or inhaled)
+Save: Fortitude DC 18
 Onset: 1 week
 Frequency: 1/day
 Effect: 1 negative level. Such negative levels never become permanent, but as long as the victim remains infested, they cannot be removed. A creature that dies from this sickness cannot rise as undead.

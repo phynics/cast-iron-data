@@ -16,7 +16,7 @@ kind = "none"
 +++
 
 ::: statblock
-Type: Infestation (nanite, injury)
+Type: Infestation (injury)
 Save: Fortitude DC 16
 Onset: 1 day
 Frequency: 1/day

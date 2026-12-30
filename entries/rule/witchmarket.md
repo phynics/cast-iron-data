@@ -19,7 +19,8 @@ kind = "none"
 CN underbelly\
 **Access DC** 22\
 **Corruption** +4; **Crime** +0; **Economy** +2; **Law** +3; **Lore** +1; **Society** -1\
-**Qualities** diverse economy, magically attuned\
+**Qualities** [diverse economy](ref/rule/black-market-qualities-disadvantages-feats), magically
+attuned\
 **Danger** +15
 
 ### Demographics
