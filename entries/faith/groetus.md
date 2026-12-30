@@ -141,8 +141,7 @@ Night, [Stars](ref/domain/void), [Truth](ref/domain/madness)^[1](ref/faith/groet
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Inner Sea Faiths pg 50 (clerics) and Archives of Nethys (warpriests preparing
-> Fear).
+> **Sources:** Inner Sea Faiths pg 50 (clerics) and Archives of Nethys (warpriests preparing Fear).
 >
 > #### Cleric, Warpriest
 >
