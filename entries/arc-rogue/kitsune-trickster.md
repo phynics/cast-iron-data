@@ -49,8 +49,10 @@ this ability. This ability replaces trap sense.
 ## Rogue Talents {#rogue-talents}
 
 The following rogue talents complement the kitsune trickster archetype: major magic, minor magic
-(_Core Rulebook_); false friend, obfuscate story, steal the story (see below); charmer, coax
-information, honeyed words (_Advanced Player's Guide_); convincing lie (_Ultimate Combat_).
+(_Core Rulebook_); [false friend](ref/talent/false-friend),
+[obfuscate story](ref/talent/obfuscate-story), [steal the story](ref/talent/steal-the-story);
+charmer, coax information, honeyed words (_Advanced Player's Guide_); convincing lie (_Ultimate
+Combat_).
 
 ## Advanced Talents {#advanced-talents}
 

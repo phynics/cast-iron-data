@@ -49,7 +49,7 @@ Special Attacks: wild shape 2/day
 title = "Spell-Like Abilities"
 Caster level: 6th
 Concentration: +8
-5/day: [lightning arc](ref/spell/lightning-arc)
+5/day: [lightning arc](ref/domain/air#lightning-arc)
 :::
 
 ::: statblock

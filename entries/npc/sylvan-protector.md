@@ -48,7 +48,7 @@ Special Attacks: +1 on attack rolls against goblinoid and reptilian humanoids
 title = "Spell-Like Abilities"
 Caster level: 3rd
 Concentration: +5
-5/day: [lightning arc](ref/spell/lightning-arc)
+5/day: [lightning arc](ref/domain/air#lightning-arc)
 1/day: [dancing lights](ref/spell/dancing-lights), [ghost sound](ref/spell/ghost-sound), [prestidigitation](ref/spell/prestidigitation), [speak with animals](ref/spell/speak-with-animals)
 :::
 

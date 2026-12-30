@@ -97,4 +97,4 @@ breathe while using this ability.
 At 20th level, you gain a +5 racial bonus on Reflex saving throws and on
 [Acrobatics](ref/skill/acrobatics) checks made to move through a creature's threatened area or
 through its space. You also gain the ability to breathe while passing through earth using your
-[earth glide](ref/spell/earth-glide) ability.
+[earth glide](ref/sorcbloodline/kobold-sorcerer#earth-glide) ability.
