@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "inner-sea-faiths"
-page = "47"
+page = "47, 50"
 [[sources]]
 publication = "pathfinder-64-beyond-the-doomsday-door"
 page = "73"
@@ -141,7 +141,8 @@ Night, [Stars](ref/domain/void), [Truth](ref/domain/madness)^[1](ref/faith/groet
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Inner Sea Faiths pg 50
+> **Sources:** Inner Sea Faiths pg 50 (clerics) and Archives of Nethys (warpriests preparing
+> Fear).
 >
 > #### Cleric, Warpriest
 >
@@ -175,4 +176,4 @@ Night, [Stars](ref/domain/void), [Truth](ref/domain/madness)^[1](ref/faith/groet
 
 ###### ^2^ {#footnote-d}
 
-Only for those with the Madness or Void domain.
+Only for clerics with the Madness or Void domain.

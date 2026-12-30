@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "path-of-the-hellknight"
-page = "10"
+page = "10, 15"
 
 [fields]
 kind = "class_option"

@@ -132,3 +132,32 @@ rows marked `Text:`, plus other import excerpts. Some app research files also pr
 old wording. The compiler replaces ledger descriptions with public labels in the reader.
 That filtering does not extend to the source trees. Keep the rebuild kit private until
 its contents and any proposed host have been reviewed.
+
+## Print checks against v1.2.2
+
+30 December 2026 · [Data #724](https://github.com/phynics/cast-iron-data/issues/724)
+
+* Boarded in Mediogalti begins on p. 9 of *Serpent’s Skull Player’s Guide*. Its poison
+  explanation continues on p. 10. Keep the explanation.
+* *Path of the Hellknight* p. 10 describes the Order of the Chain. The panel on p. 15
+  names different orders in its heading and introduction. Retain the note explaining
+  the discrepancy.
+* *Inner Sea Faiths* p. 50 and *Inner Sea Gods* p. 177 restrict both Groetus confusion
+  spells to clerics with the Madness or Void domain. *Pathfinder* #64 p. 73 agrees.
+  The [Archives of Nethys spell rules](https://aonprd.com/DeityDisplay.aspx?ItemName=Groetus)
+  list warpriests alongside clerics for Fear and give the cleric restriction on the other
+  two spells. The warpriest reading of Fear comes from that listing. The checked print
+  passages describe clerics.
+* The introduction to Sorcerer Bloodlines follows *Core Rulebook* p. 71. *Ultimate Magic*
+  p. 70 and the Stormborn entry spell the mutation name Aerial. Keep the existing
+  Stormborn heading anchor so saved links still work.
+
+The two indexes below combine material from several books. These checks identify sources
+for individual rows. They do not establish that a book prints the assembled index.
+
+* Sorcerer Bloodlines. See *Blood of Fiends* p. 29 for Daemon, *Advanced Race Guide*
+  pp. 75 and 134 for Imperious and Kobold Sorcerer, and *Blood of Angels* for Martyred.
+  *People of the River* pairs Martyred with Retribution. The page numbers for the last
+  two books still need confirmation against printed folios.
+* Hellknight Orders. *Path of the Hellknight* pp. 52–55 describe the seven minor orders
+  from Coil through Wall. The wording of the short summaries still needs a source check.

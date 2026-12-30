@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "serpents-skull-players-guide"
-page = "9"
+page = "9-10"
 
 [fields]
 kind = "trait"
