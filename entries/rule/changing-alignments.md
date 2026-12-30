@@ -40,5 +40,5 @@ arising from involuntary sources or momentary lapses in personality.
 Players who frequently have their characters change alignment should in all likelihood be playing
 chaotic neutral characters.
 
-**Note:** GMs may want to check out [this alternate system](ref/rule/changing-alignment-ucp) for
-keeping track of players' alignments.
+**Related rule.** [Changing Alignment](ref/rule/changing-alignment-ucp) in _Ultimate Campaign_
+describes another way to track alignment.

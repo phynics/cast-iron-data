@@ -50,7 +50,8 @@ for your transgression (as a [cleric](ref/class/cleric) attempting to regain los
 ability on a corpse rather than on a corporeal undead, you receive nourishment as though you had
 eaten a normal meal for a Medium creature.
 
-**Note:** This feat was originally titled _Pantheistic Blessing._
+**Earlier printing.** _Faiths & Philosophies_ (p. 21) calls this feat _Pantheistic Blessing_. _Tombs
+of Golarion_ (p. 63) revises and expands it.
 
 ## Pantheistic Blessing
 

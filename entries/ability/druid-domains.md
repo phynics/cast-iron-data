@@ -28,8 +28,7 @@ If an animal or terrain domain ability calls for a saving throw, the DC of the s
 Other nature-themed classes with access to domains may select an animal or terrain domain in place
 of a regular domain.
 
-> **Note:** In addition to Animal and Terrain domains, this section contains any domain specific for
-> Druid use.
+### Druid domain index
 
 - [Aquatic](ref/druiddomain/aquatic)
 - [Arctic](ref/druiddomain/arctic)

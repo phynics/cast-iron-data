@@ -46,5 +46,6 @@ destitute area, or a worn and spartan tavern, with merely a bench or two to sit 
 part of town. Consider that in some places, a tavern may very well be the only entertainment around,
 meaning that most of its regular patrons might consider it a second home and treat it accordingly.
 
-The [Tavern Toolbox](ref/rule/tavern-toolbox) can be used to give a tavern, inn, or restaurant some
-unusual flavor. Roll 1d3 different traits or simply choose a trait or two from the list.
+The [Unique Tavern Traits table](ref/rule/tavern-toolbox#unique-tavern-traits) can be used to give a
+tavern, inn, or restaurant some unusual flavor. Roll 1d3 different traits or simply choose a trait
+or two from the list.
