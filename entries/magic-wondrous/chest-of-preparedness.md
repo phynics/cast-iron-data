@@ -36,9 +36,9 @@ and 1 foot long. On creation, the maker chooses 10 nonmagical items worth under 
 fit within the chest's dimensions. They can be specially created items for the chest (such as a
 silvered [dagger](ref/eq-weapon/dagger)) or a standard item (such as 50 feet of
 [silk rope](ref/eq-misc/silk-rope-50-ft)). Thereafter, when the box is closed, the owner need only
-speak the name of one of the items, and it appears within the chest, ready to be removed and
-used. A given item only appears once per day, and disappears after 24 hours. Prophets use these
-chests to keep backups of important tools, and to hide weapons in case of emergency.
+speak the name of one of the items, and it appears within the chest, ready to be removed and used. A
+given item only appears once per day, and disappears after 24 hours. Prophets use these chests to
+keep backups of important tools, and to hide weapons in case of emergency.
 
 ### Construction
 
