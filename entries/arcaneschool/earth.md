@@ -63,7 +63,7 @@ sign of your presence (although you can be detected by creatures with
 **Associated Schools:** Earth, fire.
 
 **Replacement Powers:** The following school powers replace the acid cloud and
-_[earth glide](ref/spell/earth-glide)_ powers of the earth school and the fire jet and dancing flame
+[earth glide](ref/arcaneschool/earth#earth-glide) powers of the earth school and the fire jet and dancing flame
 powers of the fire school.
 
 **Magma Furrow (Su):** As a standard action, you can send forth a 20-foot line of magma. Any
@@ -88,7 +88,7 @@ you leave your space. You can use this ability a number of rounds per day equal 
 **Associated Schools:** Earth, water.
 
 **Replacement Powers:** The following school powers replace the acid cloud and
-_[earth glide](ref/spell/earth-glide)_ powers of the earth school and the cold blast and wave powers
+[earth glide](ref/arcaneschool/earth#earth-glide) powers of the earth school and the cold blast and wave powers
 of the water school.
 
 **Hindering Muck (Su):** As a standard action, you can create a 15-foot cone of sticky mud. Any

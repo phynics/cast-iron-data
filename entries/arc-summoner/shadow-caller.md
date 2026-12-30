@@ -49,7 +49,7 @@ When a shadow caller uses his _summon monster_ ability or casts the _summon mons
 typically summons creatures from the Shadow Plane or creatures closely associated with shadow. When
 a creature on the _summon monster_ spell list indicates that it is summoned with either the
 celestial or the fiendish template based on the alignment of the caster, the creature summoned by
-the shadow caller has the shadow creature template instead (see sidebar). Furthermore, the _summon
+the shadow caller has the [shadow creature template](ref/arc-summoner/shadow-caller#shadow-creature) instead. Furthermore, the _summon
 monster_ lists are modified in the following ways (these changes also apply to using a higher-level
 summon spell to summon multiple creatures from a lower-level list).
 
@@ -83,6 +83,23 @@ nightwings (_Bestiary 3_ 203).
 
 This ability otherwise functions as and replaces the summoner's normal _summon monster_ spell-like
 abilities.
+
+### Shadow Creature (CR +1) {#shadow-creature}
+
+_Shadow Caller sidebar, Advanced Race Guide, p. 110._
+
+Increase the creature's CR by 1. Its spell resistance equals its new CR + 6. It gains
+[darkvision](ref/rule/darkvision) out to 60 feet and [low-light vision](ref/rule/low-light-vision).
+Use the same adjustments for the quick and rebuild rules.
+
+|Hit Dice|Cold and electricity resistance (each)|Damage reduction|
+|---|---|---|
+|1–4|5|—|
+|5–10|10|5/magic|
+|11 or more|15|10/magic|
+
+**Shadow Blend (Su):** Outside bright light, the creature has concealment (20% miss chance).
+It can turn this ability off or on as a free action.
 
 ## Shadow Eidolon {#shadow-eidolon}
 

@@ -48,7 +48,7 @@ area. The DCs of all other Handle Animal, Ride, and wild empathy checks to influ
 animals increase by 5 while the animals remain within the domain's border.
 
 **Hazards:** The domain morphs into a dark and twisted reflection of its lord, with dangerous
-landmarks and supernatural hazards (such as the ones on in the Hazards section) mirroring the
+landmarks and supernatural hazards (such as the ones in the Hazards section) mirroring the
 master's temperament and personality infesting the landscape. Forests might become darker and more
 foreboding, full of misleading paths or gnarled oaks that grasp and tear at trespassers. Seemingly
 sentient fogs drift across the crags and crevices of the land, animating undead in their wakes,

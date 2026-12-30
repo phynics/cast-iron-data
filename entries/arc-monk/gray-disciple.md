@@ -80,12 +80,12 @@ At 15th level, a gray disciple can phase a foe into solid rock, killing it insta
 ability, he expends 1 ki point as part of a [bull rush](ref/rule/bull-rush) or
 [reposition](ref/rule/reposition) combat maneuver against a creature adjacent to unworked earth or
 stone. If the attempt succeeds, the gray disciple pushes his foe inside the rock using his
-[earth glide](ref/spell/earth-glide) ability. If the creature succeeds at a Reflex save (DC 10 + 1/2
+[earth glide](ref/arc-monk/gray-disciple#earth-glide) ability. If the creature succeeds at a Reflex save (DC 10 + 1/2
 the gray disciple's monk level + the gray disciple's Wisdom modifier), it is ejected in the nearest
 open space and takes 5d6 points of damage. If it fails, it dies instantly as its body merges with
 the surrounding stone. [Entomb](ref/spell/entomb) is usable once per day, but a failed bull rush or
 reposition attempt does not count as a use of the ability. [Entomb](ref/spell/entomb) has no effect
-on creatures that can [earth glide](ref/spell/earth-glide), are [incorporeal](ref/umr/incorporeal),
+on creatures that can [earth glide](ref/umr/earth-glide), are [incorporeal](ref/umr/incorporeal),
 or can otherwise can survive merging with a solid object. This ability replaces quivering palm.
 
 ## Earthen Thrall (Sp) {#earthen-thrall}

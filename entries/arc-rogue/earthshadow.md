@@ -72,11 +72,10 @@ This ability replaces evasion and the rogue talents gained at 4th, 8th, 12th, an
 
 ## Rogue Talents {#rogue-talents}
 
-The following rogue talents complement the earthshadow archetype: extra earthcraft (see below),
-favored terrain, fortified position (see below), major magic, minor magic, resiliency, and trap
+The following rogue talents complement the earthshadow archetype: [extra earthcraft](ref/talent/extra-earthcraft),
+favored terrain, [fortified position](ref/talent/fortified-position), major magic, minor magic, resiliency, and trap
 spotter.
 
 ## Advanced Talents {#advanced-talents}
 
-The following advanced rogue talents complement the earthshadow archetype: against the wall (see
-below), dispelling attack, hide in plain sight, slippery mind, and stony skin (see below).
+The following advanced rogue talents complement the earthshadow archetype: [against the wall](ref/talent/against-the-wall), dispelling attack, hide in plain sight, slippery mind, and [stony skin](ref/talent/stony-skin).
