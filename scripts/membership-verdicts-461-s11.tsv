@@ -234,7 +234,7 @@ gnomes-of-golarion	ref/eq-weapon/stormshaft-javelin	remove	none	wrong-credit-inv
 faiths-and-philosophies	ref/feat/polytheistic-blessing	keep	21	printed-under-former-title	read printed p. 21 of Faiths and Philosophies: the feat is printed there as Pantheistic Blessing, with the same text							
 inner-sea-gods	ref/faith/chaldira-zuzaristan	keep	324	page-confirmed	read printed p. 324 of Inner Sea Gods: the halfling deities table lists Chaldira Zuzaristan (The Calamitous Turn); the longer entry is on p. 185							
 inner-sea-gods	ref/faith/damerrich	remove	11	whole-book-absent-new-primary-printed	read printed p. 322 (deity table) and a whole-book search: the book prints no Damerrich; Chronicle of the Righteous p. 11 prints the deity	wrong-credit	printed			chronicle-of-the-righteous		
-occult-mysteries	ref/magic-wondrous/trumpet-of-spirit-speaking	keep	56	page-corrected	read printed p. 56 of Occult Mysteries: the item's entry							
+occult-mysteries	ref/magic-wondrous/trumpet-of-spirit-speaking	keep	55	page-confirmed	read printed p. 55 of Occult Mysteries (PDF p. 57), the item and its construction rules							
 pathfinder-society-primer	ref/magic-wondrous/polish-of-inconspicuous-armor	keep	25	page-confirmed	read printed p. 25 of Pathfinder Society Primer: the contents list gives p. 25							
 rival-guide	ref/magic-wondrous/aegis-of-recovery-greater	remove	none	wrong-credit-invalidated	Rival Guide p. 5 prints the ordinary 1,500 gp item at CL 3. Potions and Poisons p. 30 prints the greater item at CL 9.	wrong-credit						keep
 ultimate-wilderness	ref/ability/animal-tricks	remove	none	wrong-credit-invalidated	read printed pp. 214-216: the pages print Companion Tricks, which is its own entry; whole-book search for Animal Tricks: no hit	wrong-credit						

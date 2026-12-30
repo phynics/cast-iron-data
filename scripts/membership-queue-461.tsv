@@ -1981,7 +1981,7 @@ occult-adventures	ref/racial-trait/dwarf/greed	racial_trait	Greed	10	11	weak	wea
 occult-adventures	ref/racial-trait/half-orc/orc-blood	racial_trait	Orc Blood	6	6	weak	weak		none	1	85			yes				remove	85	race-section-read-no-trait	standard-racial-trait	done			yes			
 occult-bestiary	ref/rule/rare-races	rule	Rare Races	8	20	hub-keep	absent	23	row	0								keep	23	page-confirmed	hub-cited	done			yes	yes	no	
 occult-mysteries	ref/rule/types-of-traits	rule	Types of Traits	4	6	hub-keep	absent		none	0								cite	36-37	section-printed	link-only-hub	done			yes			
-occult-mysteries	ref/magic-wondrous/trumpet-of-spirit-speaking	item	Trumpet of Spirit Speaking	1	2	review	absent	55	row	0					primary	pathfinder-71-rasputin-must-die	unscreened	keep	56	page-corrected	single-entry	done			yes		no	
+occult-mysteries	ref/magic-wondrous/trumpet-of-spirit-speaking	item	Trumpet of Spirit Speaking	1	2	review	absent	55	row	0					primary	pathfinder-71-rasputin-must-die	unscreened	keep	55	page-confirmed	single-entry	done			yes		no	
 occult-origins	ref/arc-spiritualist/fractured-mind	archetype	Fractured Mind	3	4	weak	weak		none	1	19							expands	19	expansion-credited-via-remorse	single-entry	done			yes			
 occult-origins	ref/feat/emotional-conduit	feat	Emotional Conduit	3	4	weak	weak		none	1	19							expands	19	expansion-credited-via-remorse	single-entry	done			yes			
 occult-origins	ref/spell/spirit-bound-blade	spell	Spirit-Bound Blade	3	4	weak	weak		none	1	19							expands	19	expansion-credited-via-remorse	single-entry	done			yes			

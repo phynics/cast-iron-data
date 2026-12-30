@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-128-songbird-scion-saboteur"
+page = "79"
 
 [fields]
 kind = "item"

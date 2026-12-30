@@ -8,7 +8,10 @@ compared and the result needs a reason (phynics/cast-iron-data#309, owner ruling
 
 Except for the item comparisons below, the corpus follows the owner's printing of each book, plus
 recorded errata. A difference from print is an import error or a paraphrase unless errata is shown.
-A misprint is recorded and corrected.
+Record a misprint even when the owner’s source agreement rule retains it. For the pickpocket
+in the GameMastery Guide (p. 264), the book, Archives of Nethys and d20PFSRD agree on the
+printed AC values. The stat block keeps those values and an editorial note gives the calculation
+from the listed modifiers (#742).
 
 An errata marker (in the import record or elsewhere) is evidence only when it is checked against a
 **Paizo errata document** for the book. Cite such a document as "Paizo errata for <book title>":
@@ -65,15 +68,15 @@ a field, no leading or trailing white space.
   The same class holds the text of a later printing than the owner's copy that the library has no
   document for, when an owner ruling keeps it (owner ruling 68, the Shifter of Ultimate Wilderness):
   its `evidence` reads "Later printing of <book>; owner ruling <number>".
-- `misprint`: print contradicts itself, a formula or the rest of the book; the corpus keeps the
-  correct value and the row records the misprint.
+- `misprint`: print contradicts itself, a formula or the rest of the book. Correct the value
+  unless source agreement calls for retaining print. In that case document the sources in `note`.
 - `unknown`: a real rule or name difference with no evidence either way.
 
 ## Decisions
 
 | `decision` | The corpus holds | `kept_value` | Allowed `class` |
 |---|---|---|---|
-| `print` | the printed value | empty | `import-error`, `paraphrase`, `unknown` |
+| `print` | the printed value | empty | `import-error`, `paraphrase`, `unknown`, `misprint` with a note |
 | `keep` | a value that differs from print | the kept text | `errata` only, and `evidence` starts with "Paizo errata for " or, when the library has no document for a later printing that the corpus follows (owner ruling 68, the Shifter), "Later printing of <book>; owner ruling <number>" |
 | `misprint-fix` | the corrected value | the corrected text | `misprint` only |
 

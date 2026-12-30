@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "occult-mysteries"
-page = "56"
+page = "55"
 [[sources]]
 publication = "pathfinder-71-rasputin-must-die"
 page = "61"
