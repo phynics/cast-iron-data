@@ -28,7 +28,7 @@ features = [
 
 ### Deities
 
-Gozreh, Shelyn.
+Examples include Gozreh and Shelyn.
 
 **Granted Powers:** You can manipulate lightning, mist, and wind, traffic with air creatures, and
 are resistant to electricity damage.

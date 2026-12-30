@@ -49,7 +49,7 @@ features = [
 
 ### Deities
 
-Abadar, Asmodeus, Erastil, Iomedae, Irori, Torag, Zon-Kuthon.
+Examples include Abadar, Asmodeus, Erastil, Iomedae, Irori, Torag, and Zon-Kuthon.
 
 **Granted Powers:** You follow a strict and ordered code of laws, and in so doing, achieve
 enlightenment.

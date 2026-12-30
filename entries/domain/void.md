@@ -45,7 +45,7 @@ features = [
 
 ### Deities
 
-Great Old Ones, Groetus.
+Examples include Great Old Ones and Groetus.
 
 **Granted Powers:** You can call upon the cold darkness between the stars to gain flight, travel to
 other worlds, or summon monsters from beyond to do your bidding.

@@ -34,7 +34,7 @@ features = [
 
 ### Deity {#sec-deities}
 
-Torag.
+Torag is one example.
 
 **Granted Powers:** You can repair damage to objects, animate objects with life, and create objects
 from nothing.

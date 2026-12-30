@@ -28,7 +28,7 @@ features = [
 
 ### Deities
 
-Gozreh, Rovagug.
+Examples include Gozreh and Rovagug.
 
 **Granted Powers:** With power over storm and sky, you can call down the wrath of the gods upon the
 world below.

@@ -28,7 +28,7 @@ features = [
 
 ### Deities
 
-Erastil, Gozreh.
+Examples include Erastil and Gozreh.
 
 **Granted Powers:** You can speak with and befriend animals with ease. In addition, you treat
 Knowledge (nature) as a class skill.

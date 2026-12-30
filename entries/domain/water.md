@@ -39,7 +39,7 @@ features = [
 
 ### Deities
 
-Gozreh, Pharasma.
+Examples include Gozreh and Pharasma.
 
 **Granted Powers:** You can manipulate water and mist and ice, conjure creatures of water, and
 resist cold.

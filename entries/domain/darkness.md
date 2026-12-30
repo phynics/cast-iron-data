@@ -37,7 +37,7 @@ features = [
 
 ### Deity {#sec-deities}
 
-Zon-Kuthon.
+Zon-Kuthon is one example.
 
 **Granted Power:** You manipulate shadows and darkness. In addition, you receive Blind-Fight as a
 bonus feat.

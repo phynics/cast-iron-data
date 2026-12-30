@@ -33,7 +33,7 @@ features = [
 
 ### Deity {#sec-deities}
 
-Asmodeus, Sarenrae.
+Examples include Asmodeus and Sarenrae.
 
 **Granted Powers:** You can call forth fire, command creatures of the inferno, and your flesh does
 not burn.

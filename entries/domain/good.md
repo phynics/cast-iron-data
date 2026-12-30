@@ -31,7 +31,7 @@ features = [
 
 ### Deities
 
-Cayden Cailean, Desna, Erastil, Iomedae, Sarenrae, Shelyn, Torag.
+Examples include Cayden Cailean, Desna, Erastil, Iomedae, Sarenrae, Shelyn, and Torag.
 
 **Granted Powers:** You have pledged your life and soul to goodness and purity.
 

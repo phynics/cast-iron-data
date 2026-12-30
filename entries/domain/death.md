@@ -37,7 +37,7 @@ features = [
 
 ### Deities
 
-Norgorber, Pharasma, Urgathoa, Zon-Kuthon.
+Examples include Norgorber, Pharasma, Urgathoa, and Zon-Kuthon.
 
 **Granted Powers:** You can cause the living to bleed at a touch, and find comfort in the presence
 of the dead.

@@ -28,7 +28,7 @@ features = [
 
 ### Deities
 
-Calistria, Cayden Cailean, Norgorber, Shelyn.
+Examples include Calistria, Cayden Cailean, Norgorber, and Shelyn.
 
 **Granted Powers:** You can baffle and befuddle foes with a touch or a smile, and your beauty and
 grace are divine.

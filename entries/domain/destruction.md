@@ -36,7 +36,7 @@ features = [
 
 ### Deities
 
-Gorum, Nethys, Rovagug, Zon-Kuthon.
+Examples include Gorum, Nethys, Rovagug, and Zon-Kuthon.
 
 **Granted Powers:** You revel in ruin and devastation, and can deliver particularly destructive
 attacks.

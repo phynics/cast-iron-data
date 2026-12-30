@@ -31,7 +31,7 @@ features = [
 
 ### Deities
 
-Abadar, Nethys, Shelyn, Torag.
+Examples include Abadar, Nethys, Shelyn, and Torag.
 
 **Granted Powers:** Your faith is your greatest source of protection, and you can use that faith to
 defend others. In addition, you receive a +1 resistance bonus on saving throws. This bonus increases

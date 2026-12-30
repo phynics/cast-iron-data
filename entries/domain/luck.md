@@ -30,7 +30,7 @@ features = [
 
 ### Deities
 
-Calistria, Desna, Shelyn.
+Examples include Calistria, Desna, and Shelyn.
 
 **Granted Powers:** You are infused with luck, and your mere presence can spread good fortune.
 

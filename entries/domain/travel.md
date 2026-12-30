@@ -28,7 +28,7 @@ features = [
 
 ### Deities
 
-Abadar, Cayden Cailean, Desna.
+Examples include Abadar, Cayden Cailean, and Desna.
 
 **Granted Powers:** You are an explorer and find enlightenment in the simple joy of travel, be it by
 foot or conveyance or magic. Increase your base speed by 10 feet.

@@ -46,7 +46,7 @@ features = [
 
 ### Deities
 
-Calistria, Cayden Cailean, Desna, Gorum, Lamashtu, Rovagug.
+Examples include Calistria, Cayden Cailean, Desna, Gorum, Lamashtu, and Rovagug.
 
 **Granted Powers:** Your touch infuses life and weapons with chaos, and you revel in all things
 anarchic.

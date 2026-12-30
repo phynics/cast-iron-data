@@ -25,7 +25,7 @@ features = [
 
 ### Deity {#sec-deities}
 
-Desna.
+Desna is one example.
 
 **Granted Powers:** You are a spirit of freedom and a staunch foe against all who would enslave and
 oppress.
