@@ -39,7 +39,7 @@ features = [
 
 ### Deities
 
-Examples include Apsu, Dahak, Ragadahn, and Ydersius.
+Apsu, Dahak, Ragadahn, Ydersius. These are examples.
 
 **Granted Powers:** You are a true lord of reptiles, and your gaze can drive weak creatures into
 unconsciousness.
