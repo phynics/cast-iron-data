@@ -11,19 +11,22 @@ publication = "game-mastery-guide"
 page = "245"
 [[sources]]
 publication = "numeria-land-of-fallen-stars"
-page = "24"
+page = "23-25"
 
 [fields]
 kind = "none"
 +++
 
 Parasites such as ear seekers or rot grubs cause infestations, a type of affliction similar to
-diseases. Infestations can only be cured through specific means; otherwise, no matter how many
-saving throws are made, the infestation continues to afflict the target. While a
+diseases. Saving throws cure an infestation only when its Cure entry says so. Fractal etch and
+thought crawlers each require three consecutive successful saves. While a
 [remove disease](ref/spell/remove-disease) spell (or similar effect) instantly halts an infestation,
 immunity to disease offers no protection, as the infestation itself is caused by parasites.
 Infestations can afflict [androids](ref/race/android) despite their artificial nature and immunity
 to disease, but they can't afflict nonliving creatures such as undead.
+
+Without the [Technologist](ref/feat/technologist) feat, a healer takes a –5 penalty on Heal checks
+and caster level checks to treat fractal etch or soldier's peace.
 
 Infestations use the same stat blocks as other [afflictions](ref/rule/afflictions).
 
