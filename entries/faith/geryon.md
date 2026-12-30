@@ -210,4 +210,4 @@ kind = "none"
 
 ###### ^1^ {#footnote-r}
 
-This spell affects only reptiles.
+Both marked spells affect reptiles only.

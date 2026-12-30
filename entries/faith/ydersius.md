@@ -90,7 +90,8 @@ Choose a snake or serpent form.
 
 ###### ^3^ {#footnote-f}
 
-The arrow or bolt appears to be a rigid viper that bites its target with poisoned fangs.
+The arrow or bolt looks like a rigid viper striking the target with its venomous fangs. This changes
+only the appearance of the spell.
 
 ###### ^4^ {#footnote-t}
 

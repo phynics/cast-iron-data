@@ -115,6 +115,18 @@ condition in a combined list. They do not make every book a printing of that lis
 | The Cosmic Caravan, c | *Occult Mysteries*, p. 37 | Keep the reroll and both neighbors of the new result. |
 | Detect Evil, e | *Core Rulebook*, p. 266 | Direct undead and outsiders to their own rows. |
 
+#### Three short notes traced to print
+
+The earlier review found these rules on Archives of Nethys. The summaries now follow
+the printed passages below. These citations support the footnotes. They do not establish
+all the class listings in the surrounding tables.
+
+| Entry and marker | Printed source | Scope |
+|---|---|---|
+| Geryon, r | *Scourge of the Godclaw* (#107), p. 72 | The reptile restriction applies to both Speak with Animals and Animal Messenger. The passage names clerics. The warpriest listing comes from Archives of Nethys. |
+| Shelyn, p | *Inner Sea Gods*, p. 147 | Charm Animal is a 2nd-level class spell for every priest of Shelyn. |
+| Ydersius, f | *Sanctum of the Serpent God* (#42), p. 71 | Venomous Bolt changes the appearance of the arrow or bolt. The spell otherwise works as usual. |
+
 #### Repeated legends
 
 The 61 Acolyte of Apocrypha labels keep the trait requirement and link. *Divine

@@ -275,4 +275,4 @@ Taldan Pantheon\
 
 ###### ^2^ {#footnote-p}
 
-This spell may be prepared by any priest of Shelyn, not just clerics/paladins.
+For every priest of Shelyn, charm animal is a 2nd-level spell on their class spell list.
