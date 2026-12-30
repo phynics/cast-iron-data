@@ -81,7 +81,8 @@ the lashunta's character level.
 **Knowledgeable:** A lashunta gains a +2 racial bonus to any one Knowledge skill.
 
 **Limited Telepathy:** A lashunta is able to mentally communicate with any creature within 30 feet
-with whom she shares a language. Otherwise this ability is identical to the telepathy ability.
+with whom she shares a language. Otherwise this ability is identical to the
+[telepathy](ref/umr/telepathy) ability.
 
 **Languages:** Lashunta begin play speaking Lashunta and Elven. Lashunta with high Intelligence
 scores can choose any languages they want (except secret languages, such as Druidic).

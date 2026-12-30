@@ -67,8 +67,9 @@ normal. A shaman must be at least 8th level before selecting this hex.
 
 ### Fortune (Ex) {#fortune}
 
-This hex functions as the dual-cursed oracle revelation of the same name (_Ultimate Magic_ 58),
-using the shaman's class level as her effective oracle level.
+This hex functions as the [dual-cursed oracle](ref/arc-oracle/dual-cursed-oracle#fortune) revelation
+of the same name (_Ultimate Magic_ 58), using the shaman's class level as her effective oracle
+level.
 
 #### Fortune (Ultimate Magic page 58) {#fortune-ultimate-magic}
 

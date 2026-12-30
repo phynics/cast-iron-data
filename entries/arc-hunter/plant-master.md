@@ -111,7 +111,8 @@ This replaces animal focus.
 
 A plant master can improve the attitude of a plant creature.
 
-Green empathy functions like a Diplomacy check to improve the attitude of a person.
+Green empathy functions like a [Diplomacy](ref/skill/diplomacy) check to improve the attitude of a
+person.
 
 The plant master rolls 1d20 and adds his hunter level and his Charisma modifier to determine the
 wild empathy check result. The typical wild plant creature has a starting attitude of indifferent.

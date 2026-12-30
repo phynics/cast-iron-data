@@ -86,9 +86,9 @@ druid level by 1 for determining the abilities of her animal companion. If she h
 companion, she instead gains a druid animal companion, treating her effective druid level as 1/2 her
 class level (minimum 1).
 
-**Wild Empathy (Ex):** This ability is identical to the druid class ability. For the purpose of this
-ability, a Green Faith acolyte's class level stacks with levels in any other class that grants the
-[wild empathy](ref/ability/wild-empathy) ability.
+**Wild Empathy (Ex):** This ability is identical to the [druid](ref/class/druid#wild-empathy) class
+ability. For the purpose of this ability, a Green Faith acolyte's class level stacks with levels in
+any other class that grants the [wild empathy](ref/ability/wild-empathy) ability.
 
 **Wild Link (Su):** At the indicated levels, a Green Faith acolyte increases her effective druid
 level by 1 for determining the powers and uses per day of her wild shape ability. If a Green Faith

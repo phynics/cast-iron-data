@@ -51,21 +51,22 @@ A boar shaman can use wild empathy with porcine creatures as a full-round action
 ## Totem Transformation (Su) {#totem-transformation}
 
 At 2nd level, a boar shaman may adopt an aspect of the boar while retaining her normal form. This
-ability functions as the ape shaman ability, but the druid may select from the following sets of
-bonuses and abilities: movement (+10 enhancement bonus to land speed), senses
-([low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)),
-[natural weapons](ref/umr/natural-attacks) (gore \[1d8 for a Medium druid\], +2 on combat maneuver
-checks to overrun), or toughness (+2 natural armor bonus to AC, [Endurance](ref/feat/endurance)
-feat). While using totem transformation, the boar shaman may speak normally and can cast
-_[speak with animals](ref/spell/speak-with-animals)_ (boars and related animals only) at will. This
-ability replaces woodland stride.
+ability functions as the [ape shaman](ref/arc-druid/ape-shaman#totem-transformation) ability, but
+the druid may select from the following sets of bonuses and abilities: movement (+10 enhancement
+bonus to land speed), senses ([low-light vision](ref/rule/low-light-vision),
+[scent](ref/umr/scent)), [natural weapons](ref/umr/natural-attacks) (gore \[1d8 for a Medium
+druid\], +2 on combat maneuver checks to overrun), or toughness (+2 natural armor bonus to AC,
+[Endurance](ref/feat/endurance) feat). While using totem transformation, the boar shaman may speak
+normally and can cast _[speak with animals](ref/spell/speak-with-animals)_ (boars and related
+animals only) at will. This ability replaces woodland stride.
 
 ## Totemic Summons (Su) {#totemic-summons}
 
 At 5th level, a boar shaman may cast _[summon nature's ally](ref/spell/summon-natures-ally)_ as a
 standard action when summoning [boars](ref/monster/boar) or other porcine creatures, and these
 summoned creatures gain [temporary hit points](ref/rule/temporary-hit-points) equal to her druid
-level. This ability otherwise functions as the ape shaman ability.
+level. This ability otherwise functions as the
+[ape shaman](ref/arc-druid/ape-shaman#totemic-summons) ability.
 
 ## Wild Shape (Su) {#wild-shape}
 

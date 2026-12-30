@@ -37,11 +37,11 @@ channels positive or negative energy; once this choice is made, it cannot be rev
 Channeling energy causes a [burst](ref/misc/burst) that affects all creatures of one type (either
 undead or living) in a 30-foot radius centered on the witch. The witch can
 [channel energy](ref/ability/channel-energy) a number of times per day equal to 3 + her Charisma
-modifier (minimum 1). This otherwise functions as a cleric using channel energy, except the witch
-does not require a holy symbol to use this ability. The hex channeler uses her witch level as her
-cleric level for all other effects dependent upon channel energy (except increasing the amount of
-damage healed or dealt). The hex channeler can choose whether or not to include herself or her
-familiar in this effect.
+modifier (minimum 1). This otherwise functions as a [cleric](ref/class/cleric#channel-energy) using
+channel energy, except the witch does not require a holy symbol to use this ability. The hex
+channeler uses her witch level as her cleric level for all other effects dependent upon channel
+energy (except increasing the amount of damage healed or dealt). The hex channeler can choose
+whether or not to include herself or her familiar in this effect.
 
 This burst heals or deals 1d6 points of damage. Every time the hex channeler is able to learn a new
 hex (including major or grand hexes, but not hexes gained through the

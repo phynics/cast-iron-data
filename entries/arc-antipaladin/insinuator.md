@@ -155,7 +155,8 @@ antipaladin spells.
 ## Ambitious Bond (Sp) {#ambitious-bond}
 
 At 5th level, an insinuator gains a divine bond with either a bonded weapon or an outsider servant.
-This functions as the antipaladin's fiendish boon with the following modifications.
+This functions as the antipaladin's [fiendish boon](ref/class/antipaladin#fiendish-boon) with the
+following modifications.
 
 ### Bonded Weapon {#bonded-weapon}
 

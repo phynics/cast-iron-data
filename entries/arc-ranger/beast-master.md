@@ -44,11 +44,11 @@ skills.
 ## Animal Companion (Ex) {#animal-companion}
 
 A beast master forms a close bond with an [animal companion](ref/sidekick/animal-companion). This
-ability functions like the druid animal companion ability except that the ranger's effective druid
-level is equal to his ranger level - 3. The ranger gains a +2 bonus on wild empathy and Handle
-Animal checks made regarding his animal companion. Unlike a normal ranger, a beast master's choice
-of animal companion is not limited to a subset of all possibile animal companion choices—he may
-choose freely among all animal companion choices, just as a druid can.
+ability functions like the [druid](ref/class/druid#nature-bond) animal companion ability except that
+the ranger's effective druid level is equal to his ranger level - 3. The ranger gains a +2 bonus on
+wild empathy and Handle Animal checks made regarding his animal companion. Unlike a normal ranger, a
+beast master's choice of animal companion is not limited to a subset of all possibile animal
+companion choices—he may choose freely among all animal companion choices, just as a druid can.
 
 The beast master may have more than one animal companion, but he must divide up his effective druid
 level between his companions to determine the abilities of each companion. For example, a beast

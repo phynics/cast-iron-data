@@ -73,8 +73,8 @@ At 5th level, a scion of Talmandor forms a bond with an [eagle](ref/companion/bi
 statistics for a bird [animal companion](ref/sidekick/animal-companion). The eagle is a loyal
 companion that accompanies the scion on her adventures. When the scion activates smite evil, she can
 expend an additional use of smite evil to grant her eagle the bonuses granted from smite evil as
-well. This ability functions like the druid animal companion ability, using the scion's paladin
-level as her effective druid level.
+well. This ability functions like the [druid](ref/class/druid#nature-bond) animal companion ability,
+using the scion's paladin level as her effective druid level.
 
 This ability replaces divine bond.
 

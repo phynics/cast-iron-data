@@ -41,8 +41,8 @@ merciful healer must channel positive energy.
 ## Channel Energy (Su) {#channel-energy}
 
 As the cleric ability, save that a merciful healer must channel positive energy, and when she does,
-she cannot choose to target undead. This ability is otherwise identical to the cleric ability of the
-same name.
+she cannot choose to target undead. This ability is otherwise identical to the
+[cleric](ref/class/cleric#channel-energy) ability of the same name.
 
 ## Combat Medic (Ex) {#combat-medic}
 

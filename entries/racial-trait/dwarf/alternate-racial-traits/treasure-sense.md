@@ -23,5 +23,6 @@ alternate_for = [
 **Race Point (RP) cost:** 2 RP
 
 Some dwarves have learned to sense the presence of material wealth with dragonlike precision. This
-ability functions as scent, except it can detect only precious metals (copper, silver, and gold) and
-creatures primarily made of such materials. This trait replaces stability and stonecutting.
+ability functions as [scent](ref/umr/scent), except it can detect only precious metals (copper,
+silver, and gold) and creatures primarily made of such materials. This trait replaces stability and
+stonecutting.

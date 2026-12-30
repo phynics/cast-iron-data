@@ -20,5 +20,5 @@ kind = "none"
 Type: curse
 Contracted: spell
 Save: Fortitude DC 17 negates, Will DC 17 partial
-Effect: transforms target into a lizard; see baleful polymorph description
+Effect: transforms target into a lizard; see [baleful polymorph](ref/spell/baleful-polymorph) description
 :::

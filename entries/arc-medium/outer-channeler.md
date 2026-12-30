@@ -57,8 +57,10 @@ serve as improved familiars and those of CR 20 or higher usually decline the cal
 Each subtype lists six outsiders that, when invoked, provide the outer channeler with the same
 benefits as the outsider's associated spirit. For example, an outer channeler with
 [angel](ref/spirit/angel) as his chosen subtype can invoke the astral deva, balisse, empyrean,
-movanic deva, planetar, and solar outsiders, which function like the trickster, hierophant,
-archmage, champion, marshal, and guardian spirits, respectively.
+movanic deva, planetar, and solar outsiders, which function like the
+[trickster](ref/spirit/trickster), [hierophant](ref/spirit/hierophant),
+[archmage](ref/spirit/archmage), [champion](ref/spirit/champion), [marshal](ref/spirit/marshal), and
+[guardian](ref/spirit/guardian) spirits, respectively.
 
 An outer channeler doesn't gain the intermediate power normally granted by his invoked outsider's
 associated spirit. Instead, he gains the intermediate power noted in his invoked outsider's subtype,

@@ -66,9 +66,9 @@ At 8th level, a skinshaper can imitate humanoid creatures even more accurately. 
 following abilities that the form she assumes has: [darkvision](ref/rule/darkvision) 90 feet,
 [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent), climb 60 feet, fly 60 feet
 (good maneuverability), swim 60 feet, [ferocity](ref/umr/ferocity),
-[orc ferocity](ref/race/half-orc), and [hold breath](ref/umr/hold-breath). If the form she assumes
-has the [aquatic](ref/subtype/aquatic) subtype, she gains the aquatic subtype and the
-[amphibious](ref/umr/amphibious) special quality.
+[orc ferocity](ref/racial-trait/half-orc/orc-ferocity), and [hold breath](ref/umr/hold-breath). If
+the form she assumes has the [aquatic](ref/subtype/aquatic) subtype, she gains the aquatic subtype
+and the [amphibious](ref/umr/amphibious) special quality.
 
 At 12th level, a skinshaper can access the racial memory of the humanoid she is imitating. If the
 form she assumes has any of the following racial abilities, she gains those abilities: defensive

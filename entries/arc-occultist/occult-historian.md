@@ -63,8 +63,8 @@ This replaces object reading and aura sight.
 
 ## Trap Sense (Ex) {#trap-sense}
 
-At 3rd level, an occult historian gains [trap sense](ref/ability/trap-sense) +1, as per the rogue
-class feature of the same name.
+At 3rd level, an occult historian gains [trap sense](ref/ability/trap-sense) +1, as per the
+[rogue](ref/class/rogue#trap-sense) class feature of the same name.
 
 This bonus improves by 1 for every 3 occultist levels gained after 3rd, to a maximum of +6 at 18th
 level.

@@ -63,10 +63,10 @@ An animal speaker gains the following types of bardic performance.
 ## Soothing Performance {#soothing-performance}
 
 At 3rd level, an animal speaker can use bardic performance to influence animals. This works like the
-druid ability [wild empathy](ref/ability/wild-empathy), except he expends 1 round of bardic
-performance and makes a Perform check. If the bard already has wild empathy from another class, he
-adds the class levels that provide wild empathy to the result of his Perform check to influence an
-animal. This ability replaces inspire competence.
+[druid](ref/class/druid#wild-empathy) ability [wild empathy](ref/ability/wild-empathy), except he
+expends 1 round of bardic performance and makes a Perform check. If the bard already has wild
+empathy from another class, he adds the class levels that provide wild empathy to the result of his
+Perform check to influence an animal. This ability replaces inspire competence.
 
 ## Attract Rats {#attract-rats}
 

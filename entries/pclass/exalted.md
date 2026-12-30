@@ -137,10 +137,10 @@ deity's). An exalted who is neutral chooses any of the four alignments. Once the
 choice, it can't be changed.
 
 **Ardent Vision (Sp):** At 8th level, the exalted can always discern the enemies of her faith. She
-gains the ability to cast [detect chaos/evil/good/law](ref/spell/detect-chaos) at will, with a
-caster level equal to her character level. The exalted must choose one alignment to detect that is
-opposed to her alignment (or one of her choice is if she is neutral), and once this choice is made
-it can't be changed.
+gains the ability to cast [detect chaos/evil/good/law](ref/spell/detect-chaos-evil-good-law) at
+will, with a caster level equal to her character level. The exalted must choose one alignment to
+detect that is opposed to her alignment (or one of her choice is if she is neutral), and once this
+choice is made it can't be changed.
 
 **Perform Miracle (Su):** The exalted at the pinnacle of her abilities can create effects that are
 nothing short of miraculous. At 10th level, once per day the exalted can do one of the following

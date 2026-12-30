@@ -51,9 +51,9 @@ Unlike most hunters, a feral hunter does not gain an animal companion.
 ## Feral Focus (Su) {#feral-focus}
 
 At 1st level, a feral hunter gains a limited ability to change her shape into hybrid animal forms.
-This functions as the animal focus class feature, except that the hunter always applies the animal
-aspect to herself, and there is no limit to this ability's duration. She can end this ability as a
-free action.
+This functions as the [animal focus](ref/ability/animal-foci) class feature, except that the hunter
+always applies the animal aspect to herself, and there is no limit to this ability's duration. She
+can end this ability as a free action.
 
 When a feral hunter uses this ability, her body takes on cosmetic aspects of an animal, such as
 furry skin, longer nails, elongated teeth, and oddly colored eyes; these changes do not grant her

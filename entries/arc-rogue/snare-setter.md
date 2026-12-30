@@ -62,8 +62,8 @@ beyond 3rd (7th, 11th, 15th, and 19th).
 ## Sneak Attack (Su) {#sneak-attack}
 
 At 5th level, the snare setter gains [sneak attack](ref/ability/sneak-attack) +1d6. This functions
-as the rogue ability of the same name, but the damage increases by 1d6 every 4 levels after 5th
-(9th, 13th, and 17th).
+as the [rogue](ref/class/rogue#sneak-attack) ability of the same name, but the damage increases by
+1d6 every 4 levels after 5th (9th, 13th, and 17th).
 
 ## Master Snare Setter (Ex) {#master-snare-setter}
 

@@ -37,9 +37,9 @@ neutral, or neutral good. A sacred servant has the following class features.
 
 ## Smite Evil (Su) {#smite-evil}
 
-This functions as the paladin ability, but the sacred servant can smite evil one additional time per
-day at 7th level, and every six levels thereafter (instead of 4th level and every three levels
-thereafter). This replaces smite evil.
+This functions as the [paladin](ref/class/paladin#smite-evil) ability, but the sacred servant can
+smite evil one additional time per day at 7th level, and every six levels thereafter (instead of 4th
+level and every three levels thereafter). This replaces smite evil.
 
 ## Spells {#spells}
 

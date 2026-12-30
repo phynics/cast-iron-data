@@ -63,9 +63,9 @@ seven objects at 18th level.
 If the juggler is affected by any action or condition that would require a
 [concentration](ref/rule/concentration) check while he is juggling, he must attempt a Sleight of
 Hand check to continue juggling and avoid losing concentration. The check's DC is the same as a
-concentration check, treating the spell level as twice the number of objects being juggled. If the
-juggler fails his Sleight of Hand check, he drops all juggled objects but one, determined randomly.
-This ability replaces versatile performance.
+[concentration check](ref/rule/concentration), treating the spell level as twice the number of
+objects being juggled. If the juggler fails his Sleight of Hand check, he drops all juggled objects
+but one, determined randomly. This ability replaces versatile performance.
 
 ## Evasion (Ex) {#evasion}
 

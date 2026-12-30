@@ -53,8 +53,8 @@ This alters the shifter's alignment.
 
 A fiendflesh shifter's claws are infused with the unholy power of the evil Outer Planes. At 1st
 level, a fiendflesh shifter's claws are treated as evil weapons for the purpose of overcoming
-[damage reduction](ref/rule/damage-reduction). This ability otherwise functions as the shifter claws
-class feature.
+[damage reduction](ref/rule/damage-reduction). This ability otherwise functions as the
+[shifter](ref/class/shifter#shifter-claws) claws class feature.
 
 This alters shifter claws.
 

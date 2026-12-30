@@ -83,7 +83,7 @@ the [falchion](ref/eq-weapon/falchion), [scimitar](ref/eq-weapon/scimitar), and
 armor and shields (except tower shields).
 
 **Aura Sense (Sp):** A Pure Legion enforcer can cast
-[detect chaos/evil/good/law](ref/spell/detect-chaos) at will as a
+[detect chaos/evil/good/law](ref/spell/detect-chaos-evil-good-law) at will as a
 [spell-like ability](ref/umr/spell-like-abilities), though he can detect only auras of moderate or
 higher power. He can detect only one type of aura at any given time.
 

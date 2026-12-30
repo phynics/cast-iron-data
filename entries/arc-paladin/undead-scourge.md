@@ -33,9 +33,10 @@ following are the class features of the undead scourge.
 
 ## Smite Evil (Su) {#smite-evil}
 
-This functions as the paladin ability of the same name, but the undead scourge does not deal 2
-points of damage per level on the first successful attack against evil dragons and evil outsiders.
-She does deal 2 points of damage per level on all smite attacks made against evil undead creatures.
+This functions as the [paladin](ref/class/paladin#smite-evil) ability of the same name, but the
+undead scourge does not deal 2 points of damage per level on the first successful attack against
+evil dragons and evil outsiders. She does deal 2 points of damage per level on all smite attacks
+made against evil undead creatures.
 
 ## Aura of Life (Su) {#aura-of-life}
 

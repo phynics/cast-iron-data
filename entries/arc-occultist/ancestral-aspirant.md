@@ -65,14 +65,14 @@ Ancestral aspirants have contacts among courtly circles rather than otherworldly
 similarly to outside contact except for the following differences: First, he doesn't need to use a
 [magic circle](ref/spell/magic-circle) or make a payment (though he still expends 1 point of mental
 focus from his enchantment implement). Second, he can use those contacts to gather information for
-him (as per the Diplomacy skill to gather information) without spending the time himself, rather
-than asking a question and receiving a result similar to a _divination_. He can ask more questions
-over the same time period at 12th level and every 4 levels thereafter, as normal with outside
-contact. At 16th level, instead of delivering messages and objects, the courtly contacts can spread
-vicious rumors and gossip about a target throughout a settlement, causing any creatures in the
-settlement whose attitude toward the target wasn't helpful to have its attitude toward the target
-worsened by one step. These baseless rumors last 1 week or until the target spends 8 hours refuting
-them and succeeds at a Diplomacy check (DC = 10 + the ancestral aspirant's occultist level + his
-Intelligence modifier).
+him (as per the [Diplomacy](ref/skill/diplomacy) skill to gather information) without spending the
+time himself, rather than asking a question and receiving a result similar to a _divination_. He can
+ask more questions over the same time period at 12th level and every 4 levels thereafter, as normal
+with outside contact. At 16th level, instead of delivering messages and objects, the courtly
+contacts can spread vicious rumors and gossip about a target throughout a settlement, causing any
+creatures in the settlement whose attitude toward the target wasn't helpful to have its attitude
+toward the target worsened by one step. These baseless rumors last 1 week or until the target spends
+8 hours refuting them and succeeds at a Diplomacy check (DC = 10 + the ancestral aspirant's
+occultist level + his Intelligence modifier).
 
 This ability replaces outside contact.

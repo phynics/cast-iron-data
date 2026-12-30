@@ -67,7 +67,7 @@ not soft cover). This ability replaces improved uncanny dodge.
 A jungle rager gains this ability at 8th level, except her effective barbarian level for the ability
 is equal to her barbarian level - 1. In addition, this [damage reduction](ref/rule/damage-reduction)
 is doubled against damage dealt by creatures with the swarm subtype. This ability otherwise
-functions as the barbarian ability of the same name.
+functions as the [barbarian](ref/class/barbarian#damage-reduction) ability of the same name.
 
 ## Rage Powers {#rage-powers}
 

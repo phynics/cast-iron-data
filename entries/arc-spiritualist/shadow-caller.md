@@ -53,9 +53,10 @@ This ability alters the spiritualist's spellcasting.
 
 ## Shade {#shade}
 
-A shadow caller gains a special kind of phantom known as a shade. A shade functions as a phantom,
-except as noted below. A shade is from the Shadow Plane instead of the Ethereal Plane. A shade is
-not confined to the shadow caller's consciousness, but instead inhabits her shadow.
+A shadow caller gains a special kind of phantom known as a shade. A shade functions as a
+[phantom](ref/sidekick/phantom), except as noted below. A shade is from the Shadow Plane instead of
+the Ethereal Plane. A shade is not confined to the shadow caller's consciousness, but instead
+inhabits her shadow.
 
 This ability alters phantom.
 

@@ -112,9 +112,10 @@ This replaces raise animal companion.
 
 ## Improved Evasion (Ex) {#improved-evasion}
 
-At 11th level, a forester's evasion improves. Improved evasion works like evasion, except while the
-forester still takes no damage on a successful Reflex saving throw against attacks, she takes only
-half damage on a failed save. A helpless forester does not gain the benefit of improved evasion.
+At 11th level, a forester's evasion improves. Improved evasion works like
+[evasion](ref/arc-hunter/forester#evasion), except while the forester still takes no damage on a
+successful Reflex saving throw against attacks, she takes only half damage on a failed save. A
+helpless forester does not gain the benefit of improved evasion.
 
 This replaces speak with master.
 

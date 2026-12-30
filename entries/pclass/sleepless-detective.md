@@ -87,10 +87,10 @@ name. The extra damage dealt increases by +1d6 for every three levels beyond the
 Sleepless detective gets a sneak attack bonus from another source, the bonuses on damage stack.
 
 **Follow Clues (Ex):** At 2nd level, a Sleepless detective can use Perception to follow tracks as
-per the Survival skill, as though she possessed the [follow clues](ref/talent/follow-clues) rogue
-talent. If the detective already has this ability from another class, she can move at her normal
-speed while tracking with the Perception skill without taking the usual -5 penalty on her Perception
-checks.
+per the [Survival](ref/skill/survival) skill, as though she possessed the
+[follow clues](ref/talent/follow-clues) rogue talent. If the detective already has this ability from
+another class, she can move at her normal speed while tracking with the Perception skill without
+taking the usual -5 penalty on her Perception checks.
 
 **Deductive Examination (Sp):** At 3rd level, the Sleepless detective can use the spell
 [residual tracking](ref/spell/residual-tracking) three times per day as a

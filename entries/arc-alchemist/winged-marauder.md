@@ -42,11 +42,11 @@ Device, Sleight of Hand, and Use Magic Device as class skills.
 ## Flying Beast Tamer (Ex) {#flying-beast-tamer}
 
 At 1st level, a winged marauder acquires a flying mount as an
-[animal companion](ref/sidekick/animal-companion). This works as the druid animal companion class
-feature, except the marauder must select a [dire bat](ref/companion/dire-bat) or
-[giant vulture](ref/companion/vulture-giant). The marauder's effective druid level is equal to his
-alchemist level. A marauder and his companion don't gain the share spells ability. This ability
-replaces the mutagen and persistent mutagen class features.
+[animal companion](ref/sidekick/animal-companion). This works as the
+[druid](ref/class/druid#nature-bond) animal companion class feature, except the marauder must select
+a [dire bat](ref/companion/dire-bat) or [giant vulture](ref/companion/vulture-giant). The marauder's
+effective druid level is equal to his alchemist level. A marauder and his companion don't gain the
+share spells ability. This ability replaces the mutagen and persistent mutagen class features.
 
 ## Discovery {#discovery}
 

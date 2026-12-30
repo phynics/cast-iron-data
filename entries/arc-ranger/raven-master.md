@@ -67,7 +67,7 @@ A raven master's wild empathy affects only birds. This alters wild empathy.
 ## Raven Companion (Ex) {#raven-companion}
 
 At 4th level, a raven master earns the trust and companionship of a particularly large, powerful,
-and intelligent raven. This ability functions like the druid
+and intelligent raven. This ability functions like the [druid](ref/class/druid#nature-bond)
 [animal companion](ref/sidekick/animal-companion) ability, except that the raven master's effective
 druid level is equal to her ranger level - 3. The raven master must select a
 [bird](ref/companion/bird) as her animal companion. The raven companion starts with an Intelligence
@@ -110,8 +110,8 @@ This ability replaces camouflage.
 A raven master casts spells as do most rangers, but her spell list is somewhat expanded from the
 normal options most rangers can choose from, for her association with the bards and other talented
 performers among the Silver Ravens allows her to add a limited number of bard spells to her spell
-list. These spells function as divine spells, and are cast and prepared in the same manner as her
-other ranger spells.
+list. These spells function as [divine spells](ref/rule/divine-spells), and are cast and prepared in
+the same manner as her other ranger spells.
 
 At 6th level, the raven master selects one 1st-level bard spell of her choice and adds it to her
 spell list as a 1st-level ranger spell. At 9th level she does the same but for a 2nd-level bard

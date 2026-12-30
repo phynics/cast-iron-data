@@ -57,7 +57,8 @@ This replaces aura of courage.
 ## Woodland Stride (Ex) {#woodland-stride}
 
 At 3rd level, a forest preserver (as well as her divine bond creature, if she has one) gains
-[woodland stride](ref/ability/woodland-stride), as per the druid class feature.
+[woodland stride](ref/ability/woodland-stride), as per the [druid](ref/class/druid#woodland-stride)
+class feature.
 
 This replaces divine health.
 

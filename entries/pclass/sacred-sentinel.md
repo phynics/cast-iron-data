@@ -130,9 +130,9 @@ deflection bonus to AC and a +1 sacred bonus on saving throws. These bonuses inc
 level and to +3 at 9th level.
 
 **Uncanny Dodge (Ex):** At 5th level, a sacred sentinel gains the ability to react to danger before
-her senses would normally allow her to do so. She gains uncanny dodge, as per the rogue class
-feature. If the character gains uncanny dodge from another class, she automatically gains improved
-uncanny dodge (as per the rogue talent).
+her senses would normally allow her to do so. She gains uncanny dodge, as per the
+[rogue](ref/class/rogue#uncanny-dodge) class feature. If the character gains uncanny dodge from
+another class, she automatically gains improved uncanny dodge (as per the rogue talent).
 
 **Swift Shield Other (Sp):** At 8th level, a sacred sentinel can use
 [shield other](ref/spell/shield-other) as a [quickened](ref/feat/quicken-spell)

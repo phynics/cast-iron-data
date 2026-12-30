@@ -50,12 +50,12 @@ An eagle shaman can use wild empathy with birds as a full-round action with a +4
 ## Totem Transformation (Su) {#totem-transformation}
 
 At 2nd level, an eagle shaman may adopt an aspect of the eagle while retaining her normal form. This
-ability functions as the bear shaman ability, but the druid may select from the following bonuses:
-movement (fly speed 30 feet \[average\], the druid must be 5th level to select this bonus), senses
-([low-light vision](ref/rule/low-light-vision), +4 racial bonus to Perception), or
-[natural weapons](ref/umr/natural-attacks) (bite \[1d4\], 2 talons \[1d4\] for a Medium shaman).
-While using totem transformation, the eagle shaman may speak normally and can cast
-_[speak with animals](ref/spell/speak-with-animals)_ (birds only) at will.
+ability functions as the [bear shaman](ref/arc-druid/bear-shaman#totem-transformation) ability, but
+the druid may select from the following bonuses: movement (fly speed 30 feet \[average\], the druid
+must be 5th level to select this bonus), senses ([low-light vision](ref/rule/low-light-vision), +4
+racial bonus to Perception), or [natural weapons](ref/umr/natural-attacks) (bite \[1d4\], 2 talons
+\[1d4\] for a Medium shaman). While using totem transformation, the eagle shaman may speak normally
+and can cast _[speak with animals](ref/spell/speak-with-animals)_ (birds only) at will.
 
 ## Totemic Summons (Su) {#totemic-summons}
 
@@ -63,7 +63,7 @@ At 5th level, an eagle shaman may cast _[summon nature's ally](ref/spell/summon-
 standard action when summoning [eagles](ref/monster/eagle), [rocs](ref/monster/roc), and
 [giant eagles](ref/monster/eagle-giant-eagle) (added to the 4th-level list), and these summoned
 creatures gain [temporary hit points](ref/rule/temporary-hit-points) equal to her druid level. This
-ability otherwise functions as the bear shaman ability.
+ability otherwise functions as the [bear shaman](ref/arc-druid/bear-shaman#totemic-summons) ability.
 
 ## Wild Shape (Su) {#wild-shape}
 

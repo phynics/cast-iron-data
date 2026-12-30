@@ -145,9 +145,9 @@ size bonus on Stealth checks.
 **Pass without Trace:** Vine leshys have [pass without trace](ref/spell/pass-without-trace) as a
 constant [spell-like ability](ref/umr/spell-like-abilities) (caster level 2nd).
 
-**Change Shape:** Vine leshys can transform into vines, with results similar to tree shape. In this
-form, the leshy appears as a particularly healthy Small vine. The leshy can assume plant form or
-revert to its true form as a swift action.
+**Change Shape:** Vine leshys can transform into vines, with results similar to
+[tree shape](ref/spell/tree-shape). In this form, the leshy appears as a particularly healthy Small
+vine. The leshy can assume plant form or revert to its true form as a swift action.
 
 **Plantspeech:** Vine leshys can speak with vines as if subject to a continual
 [speak with plants](ref/spell/speak-with-plants) spell.

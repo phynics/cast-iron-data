@@ -107,7 +107,7 @@ following agency secrets. An Aspis agent can't select an individual agency secre
 >
 > **Hidden Stash (Ex/Sp):** The Aspis agent gains a bonus equal to her class level on Sleight of
 > Hand checks to hide small objects on her person. In addition, once per day she can hide the
-> magical properties of one item as per magic aura.
+> magical properties of one item as per [magic aura](ref/spell/magic-aura).
 >
 > **Master Caster:** The Aspis agent who can cast spells as a bard, inquisitor, or mesmerist
 > increases her caster level for that class by 1. She does not gain other benefits of that class

@@ -76,8 +76,9 @@ swim 15 ft.
 
 ### Humanoid (dwarf) {#humanoid-dwarf}
 
-[darkvision](ref/rule/darkvision) 60 ft., [defensive training](ref/race/dwarf), greed, hatred,
-hardy, slow and steady, stability, stonecunning, weapon familiarity.
+[darkvision](ref/rule/darkvision) 60 ft.,
+[defensive training](ref/racial-trait/dwarf/defensive-training), greed, hatred, hardy, slow and
+steady, stability, stonecunning, weapon familiarity.
 
 ### Humanoid (elf) {#humanoid-elf}
 
@@ -115,7 +116,7 @@ Great Fortitude, Iron Will, Lightning Reflexes, Skill Focus (choose one skill).
 ### Humanoid (orc) {#humanoid-orc}
 
 [darkvision](ref/rule/darkvision) 60 ft., [ferocity](ref/umr/ferocity),
-[intimidating](ref/race/half-orc), orc blood, weapon familiarity.
+[intimidating](ref/racial-trait/half-orc/intimidating), orc blood, weapon familiarity.
 
 ### Humanoid (reptilian) {#humanoid-reptilian}
 

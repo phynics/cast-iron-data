@@ -43,10 +43,11 @@ kind = "none"
 > 1. **Fruitful Dreams (Sp)** [sleep](ref/spell/sleep) 3/day, [augury](ref/spell/augury) 2/day, or
 >   [catatonia](ref/spell/catatonia) 1/day
 > 1. **Childlike Grace (Su)** Once per day as a full-round action, you can revert to a childlike
->   form, which grants you fresh insight and new perspective. This functions as a reduce person
->   spell with a range of personal and a duration of 1 hour per Hit Die. In this form, you gain a +2
->   insight bonus on Perception and Sense Motive checks and Will saving throws, but you take a -2
->   penalty on Intelligence-based skill checks and Fortitude saving throws.
+>   form, which grants you fresh insight and new perspective. This functions as a
+>   [reduce person](ref/spell/reduce-person) spell with a range of personal and a duration of 1 hour
+>   per Hit Die. In this form, you gain a +2 insight bonus on Perception and Sense Motive checks and
+>   Will saving throws, but you take a -2 penalty on Intelligence-based skill checks and Fortitude
+>   saving throws.
 > 1. **Insight into Fate (Sp)** You can cast [moment of prescience](ref/spell/moment-of-prescience)
 >   1/day.
 

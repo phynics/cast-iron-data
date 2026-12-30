@@ -34,9 +34,9 @@ those in need. The hospitaler has the following class features.
 
 ## Smite Evil (Su) {#smite-evil}
 
-This functions as the paladin ability, but the hospitaler can smite evil one additional time per day
-at 7th level, and every six levels thereafter (instead of 4th level and every three levels
-thereafter).
+This functions as the [paladin](ref/class/paladin#smite-evil) ability, but the hospitaler can smite
+evil one additional time per day at 7th level, and every six levels thereafter (instead of 4th level
+and every three levels thereafter).
 
 ## Channel Positive Energy (Su) {#channel-positive-energy}
 

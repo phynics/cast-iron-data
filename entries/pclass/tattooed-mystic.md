@@ -97,7 +97,8 @@ their descriptions.
 > effect created by one of his spells, he gains concealment (20% miss chance) until the beginning of
 > his next turn. Effects that negate invisibility negate this miss chance. When this tattoo is
 > chosen a second time, the miss chance increases to 50%. When it's chosen a third time, the mystic
-> instead becomes invisible, as per the spell invisibility, until the beginning of his next turn.
+> instead becomes invisible, as per the spell [invisibility](ref/spell/invisibility), until the
+> beginning of his next turn.
 >
 > **Pouncing Beasts:** These bestial pictographs seem poised to leap off the mystic's skin. The
 > mystic can cast [summon monster](ref/spell/summon-monster) and

@@ -130,7 +130,8 @@ shadow. This ability functions as [shadow conjuration](ref/spell/shadow-conjurat
 shadowdancer's level as the caster level. A shadowdancer can use this ability once per day at 4th
 level, plus one additional time per day for every two levels attained beyond 4th (2/day at 6th
 level, 3/day at 8th level, and 4/day at 10th level). Upon reaching 10th level, this ability
-functions as greater shadow conjuration. The DC for this ability is Charisma-based.
+functions as [greater shadow conjuration](ref/spell/shadow-conjuration-greater). The DC for this
+ability is Charisma-based.
 
 **Shadow Jump (Su):** At 4th level, a shadowdancer gains the ability to travel between shadows as if
 by means of a [dimension door](ref/spell/dimension-door) spell. The limitation is that the magical

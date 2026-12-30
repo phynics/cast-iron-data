@@ -49,13 +49,13 @@ A shark shaman can use wild empathy with fish as a full-round action with a +4 b
 ## Totem Transformation (Su) {#totem-transformation}
 
 At 2nd level, a shark shaman may adopt an aspect of the shark while retaining her normal form. This
-ability functions as the dragon shaman's totem transformation ability, but the druid may select from
-the following bonuses: movement (can breathe water, swim speed 30 feet), senses
-([scent](ref/umr/scent) 30 feet, scent 90 feet in water), [natural weapons](ref/umr/natural-attacks)
-(bite 1d6 for a Medium shaman), or shark skin (+2 natural armor, creatures grappling the shaman take
-1 point of slashing damage per round of grapple). While using totem transformation, the shark shaman
-may speak normally and can cast _[speak with animals](ref/spell/speak-with-animals)_ (fish only) at
-will.
+ability functions as the [dragon shaman](ref/arc-druid/dragon-shaman#totem-transformation)'s totem
+transformation ability, but the druid may select from the following bonuses: movement (can breathe
+water, swim speed 30 feet), senses ([scent](ref/umr/scent) 30 feet, scent 90 feet in water),
+[natural weapons](ref/umr/natural-attacks) (bite 1d6 for a Medium shaman), or shark skin (+2 natural
+armor, creatures grappling the shaman take 1 point of slashing damage per round of grapple). While
+using totem transformation, the shark shaman may speak normally and can cast
+_[speak with animals](ref/spell/speak-with-animals)_ (fish only) at will.
 
 ## Totemic Summons (Su) {#totemic-summons}
 
@@ -65,7 +65,8 @@ _[summon nature's ally II](ref/spell/summon-natures-ally-2)_ to summon a
 [manta ray](ref/monster/ray-manta-ray) (_Bestiary 2_). She may cast _summon nature's ally_ as a
 standard action when summoning rays and sharks, and summoned rays and sharks gain a number of
 [temporary hit points](ref/rule/temporary-hit-points) equal to her druid level. This ability
-otherwise functions as the dragon shaman's totemic summons ability.
+otherwise functions as the [dragon shaman](ref/arc-druid/dragon-shaman#totemic-summons)'s totemic
+summons ability.
 
 ## Wild Shape (Su) {#wild-shape}
 

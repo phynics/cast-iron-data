@@ -55,7 +55,7 @@ attacks. The claw attacks deal 1d4 points of damage (1d3 if he is Small) and the
 bonus on Intimidate checks. At 12th level, the dragonblood mutagen grants a +4 natural armor bonus
 and a +4 alchemical bonus to his Strength. At 16th level, the dragonblood mutagen grants a +6
 natural armor bonus and a +6 alchemical bonus to his Strength. This ability otherwise functions as
-mutagen.
+[mutagen](ref/class/alchemist#mutagen).
 
 This ability modifies the mutagen class feature; replaces the discoveries gained at 2nd, 12th, and
 16th levels; and precludes the dragonblood chymist from taking any other mutagen discoveries.

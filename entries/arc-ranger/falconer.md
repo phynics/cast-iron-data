@@ -36,9 +36,10 @@ ability to teach their companions special tricks.
 
 At 1st level, a falconer earns the trust and companionship of a [bird](ref/companion/bird) of prey.
 The bird can be of any type of large hunting or scavenging bird (even a vulture). This ability
-functions like the druid [animal companion](ref/sidekick/animal-companion) ability (which is part of
-the nature bond class feature), but the falconer must take the bird animal companion, and that
-companion has only half the normal hit points.
+functions like the [druid](ref/class/druid#nature-bond)
+[animal companion](ref/sidekick/animal-companion) ability (which is part of the nature bond class
+feature), but the falconer must take the bird animal companion, and that companion has only half the
+normal hit points.
 
 The falconer cannot teach the bird of prey the work trick, but can teach it either the roam or
 distract trick for free. Whichever trick the falconer does not pick then can be picked as a trick

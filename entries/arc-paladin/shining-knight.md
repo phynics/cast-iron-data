@@ -41,7 +41,7 @@ adding her Charisma bonus (if any) to its saving throws. This ability replaces d
 ## Divine Bond (Su) {#divine-bond}
 
 Upon reaching 5th level, a shining knight must form a bond with a mount. This ability otherwise
-functions as the paladin ability.
+functions as the [paladin](ref/class/paladin#divine-bond) ability.
 
 ## Knight's Charge (Su) {#knight-s-charge}
 

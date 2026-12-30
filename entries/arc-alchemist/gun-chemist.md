@@ -115,13 +115,14 @@ discovery.
 ## Cartridge Savant (Ex) {#cartridge-savant}
 
 At 2nd level, a gun chemist can make optimal and highly efficient use of
-[alchemical cartridges](ref/eq-weapon/alchemical-cartridge-flare), such as [flare](ref/spell/flare)
-cartridges. If the gun chemist fires such an alchemical cartridge and it allows a saving throw to
-negate or reduce the cartridge's effect, the saving throw's DC increases by 1 (to a maximum DC of
-22). The DC increases by an additional 1 at 5th level and every 3 levels thereafter (to a maximum of
-7 higher at 20th level). When a gun chemist fires an alchemical cartridge that deals a type of
-damage in place of a firearm's normal damage (such as a [dragon's breath](ref/spell/dragons-breath)
-cartridge), he can increase the damage dealt by an amount equal to his Intelligence modifier.
+[alchemical cartridges](ref/eq-weapon/alchemical-cartridge), such as
+[flare](ref/eq-weapon/alchemical-cartridge-flare) cartridges. If the gun chemist fires such an
+alchemical cartridge and it allows a saving throw to negate or reduce the cartridge's effect, the
+saving throw's DC increases by 1 (to a maximum DC of 22). The DC increases by an additional 1 at 5th
+level and every 3 levels thereafter (to a maximum of 7 higher at 20th level). When a gun chemist
+fires an alchemical cartridge that deals a type of damage in place of a firearm's normal damage
+(such as a [dragon's breath](ref/eq-weapon/alchemical-cartridge-dragons-breath) cartridge), he can
+increase the damage dealt by an amount equal to his Intelligence modifier.
 
 This replaces poison resistance.
 

@@ -36,9 +36,10 @@ timelessness of plant life. (The shifter class can be found on page 26.)
 
 ## Shifter's Slam (Ex) {#shifter-s-slam}
 
-This ability functions as the shifter claws class feature, except the leafshifter gains two slam
-attacks instead of two claw attacks. These slam attacks are made with her arms, which are covered in
-jagged bark and thorns, so these attacks deal bludgeoning and piercing damage.
+This ability functions as the [shifter](ref/class/shifter#shifter-claws) claws class feature, except
+the leafshifter gains two slam attacks instead of two claw attacks. These slam attacks are made with
+her arms, which are covered in jagged bark and thorns, so these attacks deal bludgeoning and
+piercing damage.
 
 This alters shifter claws.
 
