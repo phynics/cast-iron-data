@@ -34,7 +34,7 @@ effects = [
 duration = "1 round/level"
 saving_throw = "Fortitude partial"
 spell_resistance = "yes"
-summary = { text = "One creature/level suffocates.", publication = "advanced-players-guide", page = "196" }
+summary = { text = "Suffocates one living creature per two levels. Targets must be within 30 ft. of each other.", written = true }
 +++
 
 ::: statblock

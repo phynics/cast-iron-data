@@ -30,7 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will partial and Fortitude partial, see text"
 spell_resistance = "yes"
-summary = { text = "As psychic crush IV, but deal 11d6 + 1 points of damage per level on a save.", publication = "occult-adventures", page = "152" }
+summary = { text = "As psychic crush IV, with 11d6 + 1/level on a save. Below half hp, the target takes -2 on Will.", written = true }
 +++
 
 ::: statblock

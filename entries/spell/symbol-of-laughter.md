@@ -28,7 +28,7 @@ levels = [
   { class = "Wizard", level = 4 },
 ]
 casting_time = "10 minutes"
-components = "V, S, M (mercury and phosphorus, plus powdered diamond and opal worth 1,000 gp each)"
+components = "V, S, M (mercury and phosphorus, plus powdered diamond and opal worth a total of 1,000 gp)"
 range = "0 ft.; see text"
 effects = [
   { label = "Effect", value = "one symbol" },
@@ -44,7 +44,7 @@ School: enchantment
 Level: 3: Mesmerist, Occultist\
 4: Arcanist, Sorcerer, Witch, Wizard
 Casting time: 10 minutes
-Components: V, S, M (mercury and phosphorus, plus powdered diamond and opal worth 1,000 gp each)
+Components: V, S, M (mercury and phosphorus, plus powdered diamond and opal worth a total of 1,000 gp)
 Range: 0 ft.; see text
 Duration: see text
 Saving throw: Will negates

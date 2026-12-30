@@ -30,7 +30,7 @@ effects = [
 duration = "instantaneous"
 saving_throw = "Will partial and Fortitude partial, see text"
 spell_resistance = "yes"
-summary = { text = "As psychic crush I, but deal 9d6 + 1 points of damage per level on a save and no Fort save at 1/2 hp or fewer.", publication = "occult-adventures", page = "152" }
+summary = { text = "Below half hp, no Fortitude save. Even on a successful save, the target takes 9d6 + 1/level.", written = true }
 +++
 
 ::: statblock

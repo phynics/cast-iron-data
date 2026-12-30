@@ -3,7 +3,7 @@ id = "ref/spell/curse-major"
 kind = "spell"
 title = "Major Curse"
 aon = "SpellDisplay.aspx?ItemName=Curse%2C%20Major"
-source_ids = ["core-rulebook", "pathfinder-82-secrets-of-the-sphinx", "ultimate-magic"]
+source_ids = ["ultimate-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "curse_major", path = "json/spells12.json" },
 ]
@@ -13,9 +13,6 @@ relations = [
 [[sources]]
 publication = "ultimate-magic"
 page = "215"
-[[sources]]
-publication = "pathfinder-82-secrets-of-the-sphinx"
-page = "75"
 
 [fields]
 kind = "spell"

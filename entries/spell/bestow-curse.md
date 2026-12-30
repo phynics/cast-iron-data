@@ -3,16 +3,13 @@ id = "ref/spell/bestow-curse"
 kind = "spell"
 title = "Bestow Curse"
 aon = "SpellDisplay.aspx?ItemName=Bestow%20Curse"
-source_ids = ["core-rulebook", "pathfinder-82-secrets-of-the-sphinx"]
+source_ids = ["core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "bestow_curse", path = "json/spells12.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "247"
-[[sources]]
-publication = "pathfinder-82-secrets-of-the-sphinx"
-page = "75"
 
 [fields]
 kind = "spell"

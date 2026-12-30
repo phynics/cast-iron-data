@@ -13,7 +13,7 @@ page = "15"
 
 [fields]
 kind = "trait"
-category = "Faith"
+category = "Magic"
 +++
 
 **Prerequisite:** [Gnome](ref/race/gnome) with the _gnome magic_ racial trait
