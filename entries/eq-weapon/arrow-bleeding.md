@@ -15,18 +15,18 @@ publication = "alchemy-manual"
 page = "20"
 [[sources]]
 publication = "elves-of-golarion"
-page = "22"
+page = "22-23"
 
 [fields]
 kind = "item"
 category = "Weapons"
 price = "160 gp"
-weight = "0.15 lbs."
+weight = "-"
 +++
 
 ::: statblock
 Price: 160 gp
-Weight: 0.15 lbs.
+Weight: -
 Category: Alchemical Weapons
 :::
 
@@ -42,5 +42,5 @@ Tools: -
 Type: alchemical weapon
 :::
 
-**Note:** Weight is based on 20 normal arrows weighing three pounds. The source material lists
-weight as —.
+**Other printing.** The price above comes from _Alchemy Manual_. _Elves of Golarion_ (p. 23) lists
+360 gp per arrow.

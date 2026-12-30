@@ -13,13 +13,13 @@ page = "209"
 [fields]
 kind = "item"
 category = "Weapons"
-price = "1.25 gp, 25 gp (diamond dust vial), 25 gp (gloves)"
-weight = "- (1 vial), - (diamond dust vial), 0.5 lb. (gloves)"
+price = "5 gp (4 vials), 25 gp (diamond dust vial), 25 gp (gloves)"
+weight = "- (4 vials), - (diamond dust vial), 0.5 lb. (gloves)"
 +++
 
 ::: statblock
-Price: 1.25 gp, 25 gp (diamond dust vial), 25 gp (gloves)
-Weight: - (1 vial), - (diamond dust vial), 0.5 lb. (gloves)
+Price: 5 gp (4 vials), 25 gp (diamond dust vial), 25 gp (gloves)
+Weight: - (4 vials), - (diamond dust vial), 0.5 lb. (gloves)
 :::
 
 This fingerless leather glove includes four small pouches along the knuckle line into which you can
@@ -37,5 +37,3 @@ eyes or be temporarily [blinded](ref/misc/blinded) for 1 round.
 _4 vials:_ Craft (Alchemy) DC 15\
 _Gloves:_ Craft (Alchemy) DC 20\
 _Diamond dust vial:_ Craft (Alchemy) DC 25
-
-**Note:** Stats are extrapolation from the original quantity of 4.

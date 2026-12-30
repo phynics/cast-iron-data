@@ -20,12 +20,12 @@ page = "18"
 kind = "item"
 category = "Weapons"
 price = "40 gp"
-weight = "0.2 lbs."
+weight = "-"
 +++
 
 ::: statblock
 Price: 40 gp
-Weight: 0.2 lbs.
+Weight: -
 Category: Alchemical Weapons
 :::
 
@@ -36,6 +36,3 @@ splash damage.
 ### Construction
 
 Craft (Alchemy) DC 25
-
-**Note:** Weight is based on 10 normal crossbow bolts weighing one pound and assuming these
-acid-filled bolts weigh double that. The source material lists weight as —.

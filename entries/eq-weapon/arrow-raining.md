@@ -24,12 +24,12 @@ page = "21"
 kind = "item"
 category = "Weapons"
 price = "30 gp"
-weight = "0.3 lbs."
+weight = "-"
 +++
 
 ::: statblock
 Price: 30 gp
-Weight: 0.3 lbs.
+Weight: -
 Category: Alchemical Weapons
 :::
 
@@ -43,7 +43,3 @@ because of its weight. A raining arrow costs 30 gp, and can be crafted with a su
 ### Construction
 
 Craft (Alchemy) DC 25
-
-**Note:** Weight is based on 20 normal [arrows](ref/eq-weapon/arrow) weighing three pounds and
-assuming these arrows (that have a -2 penalty to attack) weigh double. The source material lists
-weight as —.

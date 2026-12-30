@@ -19,7 +19,7 @@ page = "141"
 [fields]
 kind = "item"
 category = "Weapons"
-weight = "0.0166 lbs."
+weight = "-"
 +++
 
 The ammunition of most one-handed and two-handed firearms, firearm bullets typically take the form
@@ -27,10 +27,7 @@ of small balls of lead or some other metal. Thirty bullets weigh half a pound.
 
 ::: statblock
 Cost: 1 gp
-Weight: 0.0166 lbs.
+Weight: -
 Category: Ammunition
 Proficiency: Exotic
 :::
-
-**Note:** Weight is approximate, based on 30 bullets weighing half a pound; 15 bullets weigh 0.25
-lb, and 3 bullets weigh 0.05 lb.

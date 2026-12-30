@@ -14,12 +14,12 @@ page = "25"
 kind = "item"
 category = "Weapons"
 price = "25 gp"
-weight = "0.1 lbs."
+weight = "-"
 +++
 
 ::: statblock
 Price: 25 gp
-Weight: 0.1 lbs.
+Weight: -
 Category: Alchemical Weapons
 :::
 
@@ -33,6 +33,3 @@ creation.
 ### Construction
 
 Craft (Alchemy) DC 20
-
-**Note:** Weight is based on 10 normal crossbow bolts weighing one pound. The source material lists
-weight as —.

@@ -33,4 +33,4 @@ Category: Ammunition
 Proficiency: Ammunition
 :::
 
-**Note:** Stats are an extrapolation from the original quantity of 10.
+**Pack of 10.** 10 gp, 2 lb. The cost and weight above are per piece.

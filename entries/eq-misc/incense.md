@@ -20,17 +20,17 @@ page = "87"
 kind = "item"
 category = "Miscellaneous Equipment"
 price = "7 sp"
-weight = "0.1 lb."
+weight = "-"
 +++
 
 ::: statblock
 Price: 7 sp
-Weight: 0.1 lb.
+Weight: -
 Category: Adventuring Gear
 :::
 
 This aromatic resin is imbued with fragrant oils and formed into sticks, cones, or balls. It's often
 burned in religious ceremonies or during meditation. A piece of incense burns for 1 hour.
 
-**Note:** The weight is based on 10 incense sticks weighing 1 pound in the ARG. That book also lists
-10 sticks as 10 gold, instead of the 7sp cost in the OA incense entry.
+**Other printing.** The single price above comes from _Occult Adventures_. _Advanced Race Guide_
+lists 10 sticks for 10 gp, weighing 1 lb. together.

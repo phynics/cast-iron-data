@@ -21,12 +21,12 @@ page = "22"
 kind = "item"
 category = "Weapons"
 price = "15 gp"
-weight = "0.15 lbs."
+weight = "-"
 +++
 
 ::: statblock
 Price: 15 gp
-Weight: 0.15 lbs.
+Weight: -
 Category: Alchemical Weapons
 :::
 
@@ -43,6 +43,3 @@ Time: 10 minutes
 Tools: [alchemist's lab](ref/eq-misc/alchemists-lab)
 Type: alchemical weapon
 :::
-
-**Note:** Weight is based on 20 normal [arrows](ref/eq-weapon/arrow) weighing three pounds. The
-source material lists weight as —.
