@@ -34,6 +34,8 @@ The wielder can cast up to three spells with the cold descriptor per day that en
 that take cold damage from that spell for a number of rounds equal to the spell's actual level as
 though using the Rime Spell feat.
 
+This [lesser metamagic rod](ref/rule/rods) works with spells of 3rd level or lower.
+
 ### Construction
 
 ::: statblock

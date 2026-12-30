@@ -33,6 +33,8 @@ Weight: 1 lb.
 The wielder of this rod can cast up to three spells per day that weaken her target's will as though
 using the Scarring Spell feat.
 
+This [normal metamagic rod](ref/rule/rods) works with spells of 6th level or lower.
+
 ### Construction
 
 ::: statblock

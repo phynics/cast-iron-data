@@ -33,6 +33,8 @@ Weight: 5 lbs.
 The wielder of this metamagic rod can cast up to three spells per day that constrain the targets as
 though using the Authoritative Spell feat
 
+This [greater metamagic rod](ref/rule/rods) works with spells of 9th level or lower.
+
 ### Construction
 
 ::: statblock

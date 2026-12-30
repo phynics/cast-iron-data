@@ -33,6 +33,8 @@ Weight: 1 lb.
 The wielder of this rod can cast up to three spells per day without emotion components as though
 using the Logical Spell feat.
 
+This [greater metamagic rod](ref/rule/rods) works with spells of 9th level or lower.
+
 ### Construction
 
 ::: statblock

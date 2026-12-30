@@ -29,3 +29,5 @@ Category: Food/Drink
 The listed price is for a day's worth of food. This bland food is usually some kind of hard tack,
 jerky, and dried fruit, though the contents vary from region to region and the race of those
 creating it. As long as it stays dry, it can go for months without spoiling.
+
+When made for Small characters, this food weighs one-quarter of the listed weight.

@@ -29,3 +29,5 @@ are an [orc](ref/race/orc) or [half-orc](ref/race/half-orc) who subsists on noth
 rations for at least 1 week, you add +2 to the DC to resist any Intimidate checks you make. This
 bonus lasts until you eat a meal other than the rations or go for a full day without eating a day's
 worth.
+
+When made for Small characters, this food weighs one-quarter of the listed weight.

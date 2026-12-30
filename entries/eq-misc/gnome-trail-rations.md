@@ -31,3 +31,5 @@ variable effects based on Hit Dice, such as [color spray](ref/spell/color-spray)
 [sleep](ref/spell/sleep). This does not actually improve your caster level, character level, or Hit
 Dice in any other way. This benefit lasts until you eat a meal other than the rations or go for a
 full day without eating a day's worth.
+
+When made for Small characters, this food weighs one-quarter of the listed weight.

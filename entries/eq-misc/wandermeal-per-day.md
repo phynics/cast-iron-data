@@ -31,3 +31,5 @@ for months without spoiling, travels well, and fills the belly. However, eating 
 without other nutrients requires the eater to make a daily Fortitude saving throw (DC 15 + 1 for
 each additional day) or be [sickened](ref/misc/sickened). The effect ends 1 day after more
 nutritious food is eaten. The listed price is for a day's worth of food.
+
+When made for Small characters, this food weighs one-quarter of the listed weight.

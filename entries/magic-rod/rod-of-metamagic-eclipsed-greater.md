@@ -34,6 +34,8 @@ The wielder can cast up to three spells per day that alter how the spell raises 
 [illumination level](ref/rule/vision-and-light) in their affected areas as though using the Eclipsed
 Spell feat.
 
+This [greater metamagic rod](ref/rule/rods) works with spells of 9th level or lower.
+
 ### Construction
 
 ::: statblock

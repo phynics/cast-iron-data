@@ -33,6 +33,8 @@ Weight: 5 lbs.
 The wielder can cast up to three spells per day that extinguish magical and nonmagical sources of
 light active on the target as though using the Snuffing Spell feat.
 
+This [lesser metamagic rod](ref/rule/rods) works with spells of 3rd level or lower.
+
 ### Construction
 
 ::: statblock

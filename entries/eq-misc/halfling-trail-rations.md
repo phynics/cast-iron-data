@@ -30,3 +30,5 @@ honey cakes, and a mixture of roasted grains, nuts, and molasses. If you are a h
 on nothing but these rations for at least 1 week, you reduce the penalty for the
 [shaken](ref/misc/shaken) condition from -2 to -1. This benefit lasts until you eat a meal other
 than the rations or go for a full day without eating a day's worth.
+
+When made for Small characters, this food weighs one-quarter of the listed weight.

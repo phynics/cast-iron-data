@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "faiths-of-balance"
-page = "25"
+page = "24-25"
 
 [fields]
 kind = "item"
@@ -33,3 +33,8 @@ have any effect. When activated, an iron eye allows its wielder to expend its po
 Intimidate check. This bonus is equal to the number of dice of the activating cleric's
 [channel energy](ref/ability/channel-energy) ability. The amulet remains charged until its magic is
 used or 1 hour passes.
+
+**Channel focus.** This item serves as a divine focus for the listed faith. A character with
+[channel energy](ref/ability/channel-energy) can spend one use solely to activate it. Unless the
+item says otherwise, any member of that faith can use it once activated. The focus is reusable and
+has no magical aura or abilities while inactive.

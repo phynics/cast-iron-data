@@ -33,6 +33,8 @@ Weight: 1 lb.
 The wielder of this rod can cast fire spells effortlessly underwater up to three times per day as
 though using the Steam Spell feat.
 
+This [lesser metamagic rod](ref/rule/rods) works with spells of 3rd level or lower.
+
 ### Construction
 
 ::: statblock

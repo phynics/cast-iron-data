@@ -33,6 +33,8 @@ Weight: 1 lb.
 The wielder of this metamagic rod can cast up to three spells per day that channel her anger as
 though using the Furious Spell feat.
 
+This [normal metamagic rod](ref/rule/rods) works with spells of 6th level or lower.
+
 ### Construction
 
 ::: statblock

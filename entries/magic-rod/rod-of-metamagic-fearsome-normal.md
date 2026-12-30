@@ -33,6 +33,8 @@ Weight: 1 lb.
 The wielder of this rod can cast up to three spells per day that make enemies shaken as though using
 the Fearsome Spell feat.
 
+This [normal metamagic rod](ref/rule/rods) works with spells of 6th level or lower.
+
 ### Construction
 
 ::: statblock

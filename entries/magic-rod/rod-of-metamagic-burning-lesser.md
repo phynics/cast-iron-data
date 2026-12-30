@@ -33,6 +33,8 @@ Weight: 5 lbs.
 The wielder can cast up to three spells per day that deal extra acid or fire damage as though using
 the Burning Spell feat.
 
+This [lesser metamagic rod](ref/rule/rods) works with spells of 3rd level or lower.
+
 ### Construction
 
 ::: statblock
