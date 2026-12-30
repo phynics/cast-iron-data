@@ -236,6 +236,7 @@ ref/spell/shout-greater	Shout, Greater	psychic	8	8	occult-adventures	71	present	
 ref/spell/simulacrum	Simulacrum	unchained summoner	5		pathfinder-unchained	39	reject	not on the unchained summoner spell list
 ref/spell/spell-immunity-greater	Spell Immunity, Greater	psychic	8	8	occult-adventures	71	present	psychic spell list
 ref/spell/spellcasting-contract-greater	Greater Spellcasting Contract	oracle	9	9	pathfinder-29-mother-of-flies	68	add	derived: the oracle casts from the cleric list (Advanced Player's Guide p. 42); the spell's own level line gives cleric 9 (Asmodeus)
+ref/spell/spellcasting-contract-lesser	Lesser Spellcasting Contract	warpriest		5	pathfinder-29-mother-of-flies	67	add	derived: the warpriest prepares cleric spells through 6th level (Advanced Class Guide pp. 60–61). The spell gives cleric 5 (Asmodeus).
 ref/spell/spirit-bonds	Spirit Bonds	oracle	3	3	divine-anthology	13	add	derived: the oracle casts from the cleric list (Advanced Player's Guide p. 42); the spell's own level line gives cleric 3
 ref/spell/stabilize-pressure	Stabilize Pressure	paladin	2	2	aquatic-adventures	61	add	the spell's own level line
 ref/spell/stabilize-pressure	Stabilize Pressure	summoner			aquatic-adventures	61	remove-unprinted	the spell's own level line gives summoner (unchained) 2 only, which the entry holds as Unchained Summoner

@@ -16,6 +16,8 @@ kind = "trait"
 category = "Social"
 +++
 
+**Availability:** All Chelish characters can take this trait.
+
 **Flavor:** Your family was prominent before the rise of Thrune, but that legacy is now forgotten by
 all but you.
 

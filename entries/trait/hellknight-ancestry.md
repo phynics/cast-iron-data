@@ -16,6 +16,8 @@ kind = "trait"
 category = "Social"
 +++
 
+**Availability:** All Chelish characters can take this trait.
+
 **Flavor:** At least one of your parents was a [Hellknight](ref/rule/aff-lawknights), and you see
 the orders as the embodiment of civic virtue.
 
