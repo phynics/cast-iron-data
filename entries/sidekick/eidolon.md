@@ -229,9 +229,6 @@ are a list of recommended evolutions to choose when you start building an eidolo
 **Additional Evolutions** are a list of other evolutions to complete the modeled eidolon's form and
 abilities.
 
-> _**Note:** This was published before the introductions of the Avian and Tauric base forms. They
-> may make for better bases for some of these models._
-
 #### Aboleth
 
 The eidolon looks like an aberrant aquatic creature such as an aboleth.

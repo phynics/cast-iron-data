@@ -25,6 +25,5 @@ Alternatively, you can assign the insanity to match the cause.
 |79-84|[Moral Insanity](ref/madness/moral-insanity)|
 |85-100|[Schizophrenia](ref/madness/schizophrenia)|
 
-**Note:** These rules point to the "original rules version" of some of the madnesses, which can be
-found at the bottom of their entries. _Horror Adventures_ introduced
-[different rules for madness](ref/rule/madness), which you may prefer to use.
+**Related rule.** Use the _GameMastery Guide_ version for this table. _Horror Adventures_ has a
+separate [madness system](ref/rule/madness).

@@ -25,8 +25,7 @@ your Dexterity modifier instead of your Strength modifier on attack rolls. If yo
 its armor check penalty applies to your attack rolls.\
 **Special:** Natural weapons are considered light weapons.
 
-**Note:** Further publications expanded the number of weapons that can be used with Weapon Finesse.
-Sometimes there are restrictions on this behavior: check the weapon entry to be sure.
+**Related weapons.** This list draws on several books. Check each weapon for restrictions.
 
 - [Aldori dueling sword](ref/eq-weapon/aldori-dueling-sword)
 - [Bladed scarf](ref/eq-weapon/bladed-scarf)

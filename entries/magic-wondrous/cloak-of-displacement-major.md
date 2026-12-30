@@ -33,20 +33,16 @@ Price: 50,000 gp
 Weight: 1 lb.
 :::
 
-**Minor:** This item appears to be a normal cloak, with a pattern very similar to a
-[major cloak of displacement](ref/magic-wondrous/cloak-of-displacement-major) nocturnal designs, but
-when worn its magical properties distort and warp light waves. This displacement works similar to
-the _[blur](ref/spell/blur)_ spell, granting a 20% miss chance on attacks against the wearer. It
-functions continually.
-
 **Major:** Embroidered with images of falling stars and pale moons, this item appears to be a normal
 cloak, but on command its magical properties distort and warp light waves. This displacement works
 just like the _[displacement](ref/spell/displacement)_ spell and lasts for a total of 15 rounds per
 day, which the wearer can divide up as she sees fit.
 
+**Other version.** [Cloak of Displacement (Minor)](ref/magic-wondrous/cloak-of-displacement-minor)
+
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Extend Spell](ref/feat/extend-spell) (major only), [blur](ref/spell/blur) (minor only), [displacement](ref/spell/displacement) (major only)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Extend Spell](ref/feat/extend-spell), [displacement](ref/spell/displacement)
 Cost: 25,000 gp
 :::
