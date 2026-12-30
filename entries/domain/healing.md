@@ -31,7 +31,7 @@ features = [
 
 ### Deities
 
-Examples include Irori, Pharasma, and Sarenrae.
+Irori, Pharasma, Sarenrae. These are examples.
 
 **Granted Powers:** Your touch staves off pain and death, and your healing magic is particularly
 vital and potent.

@@ -37,7 +37,7 @@ features = [
 
 ### Deities
 
-Examples include Asmodeus, Calistria, Lamashtu, and Norgorber.
+Asmodeus, Calistria, Lamashtu, Norgorber. These are examples.
 
 **Granted Powers:** You are a master of illusions and deceptions. Bluff, Disguise, and Stealth are
 class skills.

@@ -31,7 +31,7 @@ features = [
 
 ### Deities
 
-Examples include Cayden Cailean, Gorum, Irori, Lamashtu, and Urgathoa.
+Cayden Cailean, Gorum, Irori, Lamashtu, Urgathoa. These are examples.
 
 **Granted Powers:** In strength and brawn there is truth— your faith gives you incredible might and
 power.

@@ -28,7 +28,7 @@ features = [
 
 ### Deities
 
-Examples include Gorum, Iomedae, and Sarenrae.
+Gorum, Iomedae, Sarenrae. These are examples.
 
 **Granted Powers:** You are infused with the glory of the divine, and are a true foe of the undead.
 In addition, when you channel positive energy to harm undead creatures, the save DC to halve the

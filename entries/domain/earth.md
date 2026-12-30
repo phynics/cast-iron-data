@@ -31,7 +31,7 @@ features = [
 
 ### Deities
 
-Examples include Abadar and Torag.
+Abadar, Torag. These are examples.
 
 **Granted Powers:** You have mastery over earth, metal, and stone, can fire darts of acid, and
 command earth creatures.

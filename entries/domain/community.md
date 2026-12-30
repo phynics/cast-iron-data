@@ -31,7 +31,7 @@ features = [
 
 ### Deity {#sec-deities}
 
-Erastil is one example.
+Erastil. Others also grant this domain.
 
 **Granted Powers:** Your touch can heal wounds, and your presence instills unity and strengthens
 emotional bonds.

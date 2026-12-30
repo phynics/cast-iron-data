@@ -31,7 +31,7 @@ features = [
 
 ### Deities
 
-Examples include Erastil and Gozreh.
+Erastil, Gozreh. These are examples.
 
 **Granted Powers:** You find solace in the green, can grow defensive thorns, and can communicate
 with plants.

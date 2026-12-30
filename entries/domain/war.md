@@ -28,7 +28,7 @@ features = [
 
 ### Deities
 
-Examples include Gorum, Iomedae, Rovagug, and Urgathoa.
+Gorum, Iomedae, Rovagug, Urgathoa. These are examples.
 
 **Granted Powers:** You are a crusader for your god, always ready and willing to fight to defend
 your faith.

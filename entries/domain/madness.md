@@ -28,7 +28,7 @@ features = [
 
 ### Deity {#sec-deities}
 
-Lamashtu is one example.
+Lamashtu. Others also grant this domain.
 
 **Granted Powers:** You embrace the madness that lurks deep in your heart, and can unleash it to
 drive your foes insane or to sacrifice certain abilities to hone others.
