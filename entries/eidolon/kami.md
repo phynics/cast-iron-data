@@ -45,6 +45,6 @@ At 16th level, kami eidolons are immune to bleed, mind-affecting, petrification,
 effects.
 
 At 20th level, a kami eidolon increases the [fast healing](ref/umr/fast-healing) from its
-[fast healing](ref/umr/fast-healing) evolution by 2 points whenever it is within 30 feet of its
-ward; while the kami is merged with its ward, the ward gains the same amount of
+[fast healing](ref/unchevolution/fast-healing) evolution by 2 points whenever it is within 30 feet
+of its ward; while the kami is merged with its ward, the ward gains the same amount of
 [fast healing](ref/umr/fast-healing).

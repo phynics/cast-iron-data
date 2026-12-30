@@ -114,10 +114,10 @@ revelation.
 As a standard action, you can assume the form of a
 [Small magma elemental](ref/carried/bestiary-2/monsters/elemental/magma/small), as
 _[elemental body I](ref/spell/elemental-body-1)_. You gain the same abilities as if you had chosen
-an earth elemental's form, except your _[earth glide](ref/spell/earth-glide)_ functions as the
-_[earth glide](ref/spell/earth-glide)_ ability of a magma elemental. At 9th level, you can assume
-the form of a Medium magma elemental, as _[elemental body II](ref/spell/elemental-body-2)_. At 11th
-level, you can assume the form a Large magma elemental, as
+an earth elemental's form, except your _[earth glide](ref/monster/earth-elemental)_ functions as the
+_[earth glide](ref/monster/magma-elemental)_ ability of a magma elemental. At 9th level, you can
+assume the form of a Medium magma elemental, as _[elemental body II](ref/spell/elemental-body-2)_.
+At 11th level, you can assume the form a Large magma elemental, as
 _[elemental body III](ref/spell/elemental-body-3)_. At 13th level, you can assume the form of a Huge
 magma elemental, as _[elemental body IV](ref/spell/elemental-body-4)_. You can use this ability once
 per day, but the duration is 1 hour per oracle level. You must be at least 7th level to choose this
