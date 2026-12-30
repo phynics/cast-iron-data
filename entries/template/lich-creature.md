@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "horror-adventures"
-page = "249"
+page = "248-249"
 
 [fields]
 kind = "none"
@@ -22,7 +22,11 @@ kind = "none"
 
 While it might not have followed the traditional path to lichdom, which requires a strong aptitude
 for magic, a lich creature's connection to an object allows it to survive as an undead indefinitely,
-returning each time its foes destroy it unless they can destroy the lich creature's phylactery.
+returning each time its foes destroy it unless they can destroy the lich creature's
+[phylactery](ref/carried/bestiary/monsters/lich#the-lichs-phylactery).
+
+For rejuvenation, fear aura, and paralyzing touch, use the [lich](ref/template/lich) rules (Bestiary
+188–189) except where this template specifies a change.
 
 **Quick Rules:** Counts as [undead](ref/type/undead); [darkvision](ref/rule/darkvision) 60 ft.;
 rejuvenation; immune to cold and electricity; undead immunities; +1 on rolls based on Int, Wis, and

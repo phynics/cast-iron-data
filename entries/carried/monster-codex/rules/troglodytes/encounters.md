@@ -8,6 +8,9 @@ parent = "ref/carried/monster-codex/rules/troglodytes"
 provenance = [
   { dataset = "psrd-data", record = "pfsrd://Monster Codex/Rules/Troglodytes/Encounters", path = "monster_codex/rules/troglodytes.json" },
 ]
+[[sources]]
+publication = "monster-codex"
+page = "221"
 
 [fields]
 kind = "none"
@@ -37,7 +40,7 @@ days' travel from the troglodyte lair.
 :::
 
 ::: paragraph statline
-**hp** 35
+**hp** 35 · [Troglodyte Beast-Speaker](ref/monster/troglodyte-troglodyte-beast-speaker)
 :::
 
 ### Troglodyte Skulkers (2) {#troglodyte-skulkers}
@@ -51,7 +54,7 @@ days' travel from the troglodyte lair.
 :::
 
 ::: paragraph statline
-**hp** 30 each
+**hp** 30 each · [Troglodyte Skulker](ref/monster/troglodyte-troglodyte-skulker)
 :::
 
 ## Squad {#squad}
@@ -75,7 +78,7 @@ troglodyte lair.
 :::
 
 ::: paragraph statline
-**hp** 22 each
+**hp** 22 each · [Monitor Lizard](ref/monster/lizard-monitor-lizard)
 :::
 
 ### Troglodyte Priest {#troglodyte-priest}
@@ -89,7 +92,7 @@ troglodyte lair.
 :::
 
 ::: paragraph statline
-**hp** 30
+**hp** 30 · [Troglodyte Priest](ref/monster/troglodyte-troglodyte-priest)
 :::
 
 ### Troglodytes (7) {#troglodytes}
@@ -103,7 +106,7 @@ troglodyte lair.
 :::
 
 ::: paragraph statline
-**hp** 13 each
+**hp** 13 each · [Troglodyte](ref/monster/troglodyte)
 :::
 
 ## Chieftain's Entourage {#chieftains-entourage}
@@ -126,7 +129,7 @@ and his bodyguards found traveling between troglodyte settlements in the subterr
 :::
 
 ::: paragraph statline
-**hp** 100
+**hp** 100 · [Troglodyte Chieftain](ref/monster/troglodyte-troglodyte-chieftain)
 :::
 
 ### Troglodyte Priest {#troglodyte-priest-2}
@@ -140,7 +143,7 @@ and his bodyguards found traveling between troglodyte settlements in the subterr
 :::
 
 ::: paragraph statline
-**hp** 30
+**hp** 30 · [Troglodyte Priest](ref/monster/troglodyte-troglodyte-priest)
 :::
 
 ### Troglodytes (10) {#troglodytes-2}
@@ -154,7 +157,7 @@ and his bodyguards found traveling between troglodyte settlements in the subterr
 :::
 
 ::: paragraph statline
-**hp** 13 each
+**hp** 13 each · [Troglodyte](ref/monster/troglodyte)
 :::
 
 ## Outriders {#outriders}
@@ -177,7 +180,8 @@ these outriders represent the devastating heavy cavalry of a troglodyte tribe.
 :::
 
 ::: paragraph statline
-**hp** 28 each
+**hp** 28 each · [Monitor Lizard](ref/monster/lizard-monitor-lizard) with the
+[giant template](ref/template/giant)
 :::
 
 ### Troglodyte Champion {#troglodyte-champion}
@@ -191,7 +195,7 @@ these outriders represent the devastating heavy cavalry of a troglodyte tribe.
 :::
 
 ::: paragraph statline
-**hp** 82
+**hp** 82 · [Troglodyte Champion](ref/monster/troglodyte-troglodyte-champion)
 :::
 
 ### Troglodyte Scale-Riders (3) {#troglodyte-scale-riders}
@@ -205,5 +209,5 @@ these outriders represent the devastating heavy cavalry of a troglodyte tribe.
 :::
 
 ::: paragraph statline
-**hp** 69 each
+**hp** 69 each · [Troglodyte Scale-Rider](ref/monster/troglodyte-troglodyte-scale-rider)
 :::

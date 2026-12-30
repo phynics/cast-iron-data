@@ -27,8 +27,8 @@ kind = "none"
 **Domains** Evil, Glory, Law, Nobility, [War](ref/domain/war)\
 **Subdomains** [Blood](ref/domain/war), Corruption, Devil (Evil), Devil (Law), Heroism, Honor,
 Hubris (Glory)^[1](ref/faith/general-susumu#footnote-a)^, Hubris
-(Nobility)^[1](ref/faith/general-susumu#footnote-a)^, Leadership, Legend,\*
-[Tactics](ref/domain/war)\
+(Nobility)^[1](ref/faith/general-susumu#footnote-a)^, Leadership, Legend
+(Glory)^[1](ref/faith/general-susumu#footnote-a)^, [Tactics](ref/domain/war)\
 **Favored Weapon** [Longbow](ref/eq-weapon/longbow)\
 **Symbol** Black winged horse\
 **Sacred Animal(s)** Horse
@@ -46,7 +46,7 @@ Hubris (Glory)^[1](ref/faith/general-susumu#footnote-a)^, Hubris
 >
 > #### Cleric, Inquisitor, Oracle, Warpriest
 >
-> - [Tail Strike](ref/spell/tail-strike) can be prepared as a 4th-level spell
+> - Add [Tail Strike](ref/spell/tail-strike) to your class spell list as a 4th-level spell.
 
 ###### ^1^ {#footnote-a}
 

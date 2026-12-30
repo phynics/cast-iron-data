@@ -159,9 +159,9 @@ Trickery\
 >
 > - _[Dahak's Release](ref/spell/dahaks-release)_ can be prepared as a 4th-level spell
 > - [Draconic Ally](ref/spell/draconic-ally) can be prepared as a 3rd-level spell
-> - [Tail Strike](ref/spell/tail-strike) can be prepared as a 4th-level spell
+> - Add [Tail Strike](ref/spell/tail-strike) to your class spell list as a 4th-level spell.
 >
 > #### Oracle
 >
 > - _[Draconic Ally](ref/spell/draconic-ally)_ can be prepared as a 3rd-level spell
-> - _[Tail Strike](ref/spell/tail-strike)_ can be prepared as a 4th-level spell
+> - Add _[Tail Strike](ref/spell/tail-strike)_ to your class spell list as a 4th-level spell.

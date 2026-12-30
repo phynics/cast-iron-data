@@ -154,7 +154,7 @@ kind = "none"
 >
 > - [Apsu's Shining Scales](ref/spell/apsus-shining-scales) can be prepared as a 3rd-level spell
 > - [Draconic Ally](ref/spell/draconic-ally) can be prepared as a 3rd-level spell
-> - [Tail Strike](ref/spell/tail-strike) can be prepared as a 4th-level spell
+> - Add [Tail Strike](ref/spell/tail-strike) to your class spell list as a 4th-level spell.
 >
 > #### Paladin
 >

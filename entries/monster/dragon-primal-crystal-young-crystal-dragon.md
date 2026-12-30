@@ -39,7 +39,7 @@ Type: dragon
 Initiative: +2
 Size: medium
 Perception: +11
-Senses: Dragon senses, Tremorsense 30 ft.
+Senses: Dragon senses
 Subtype: Earth, Extraplanar
 Experience points: 2,400
 :::
@@ -108,5 +108,8 @@ even centuries without emerging from their extensive cavern lairs onto the surfa
 Crystal dragons tend to be exacting and even obsessive-compulsive, their personalities mirroring the
 precise and ordered nature of the facets of their scales. A crystal dragon's lair is a well-ordered
 place - these dragons find the very idea of the classic sprawl of a dragon's hoard to be shameful.
+
+**Tremorsense.** The printed table and young example give this sense at young age. The Bestiary 2
+errata for page 98 specify that it begins at juvenile age (30 ft.).
 
 **Family:** [Crystal Dragon](ref/family/dragon-primal-crystal)
