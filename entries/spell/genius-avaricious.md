@@ -12,7 +12,7 @@ access = [
 ]
 [[sources]]
 publication = "pathfinder-30-the-twice-damned-prince"
-page = "68"
+page = "69"
 
 [fields]
 kind = "spell"

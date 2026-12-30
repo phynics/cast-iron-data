@@ -28,7 +28,7 @@ Senses: Perception +3
 ### Defense
 
 ::: statblock
-AC: 14, touch 13, flat-footed 11 (+1 armor, +3 Dex)
+AC: 14, touch 12, flat-footed 12 (+1 armor, +3 Dex)
 hp: 5 (1d8+1)
 Fort: +1
 Ref: +5
@@ -64,6 +64,9 @@ Combat Gear: bag of [caltrops](ref/eq-misc/caltrops)
 Other Gear: [padded armor](ref/eq-armor/padded), [darts](ref/eq-weapon/dart) (4), [sap](ref/eq-weapon/sap), [disguise kit](ref/eq-misc/disguise-kit), [thieves' tools](ref/eq-misc/thieves-tools)
 Boon: A pickpocket can attempt to steal a small item for the PCs or plant a small item on a target.
 :::
+
+**Cast Iron note.** The printed AC values agree with Archives of Nethys and d20PFSRD. Using the
+listed +3 Dexterity and +1 armor instead gives touch 13 and flat-footed 11.
 
 ### Description
 

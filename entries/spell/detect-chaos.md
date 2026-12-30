@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "core-rulebook"
-page = "267"
+page = "266"
 
 [fields]
 kind = "spell"

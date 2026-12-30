@@ -15,7 +15,7 @@ cr = "1/2"
 creature_type = "humanoid"
 size = "medium"
 alignment = "neutral"
-ac = "14, touch 13, flat-footed 11 (+1 armor, +3 Dex)"
+ac = "14, touch 12, flat-footed 12 (+1 armor, +3 Dex)"
 hp = "5 (1d8+1)"
 fortitude = "+1"
 reflex = "+5"
@@ -36,7 +36,7 @@ Type: Humanoid
 Race: human rogue 1
 Init: +3
 Senses: Perception +3
-AC: 14, touch 13, flat-footed 11 (+1 armor, +3 Dex)
+AC: 14, touch 12, flat-footed 12 (+1 armor, +3 Dex)
 hp: 5 (1d8+1)
 Fort: +1
 Ref: +5
@@ -57,6 +57,9 @@ Combat Gear: bag of caltrops
 Other Gear: padded armor, darts (4), sap, disguise kit, thieves' tools
 Boon: A pickpocket can attempt to steal a small item for the PCs or plant a small item on a target.
 :::
+
+**Cast Iron note.** The printed AC values agree with Archives of Nethys and d20PFSRD. Using the
+listed +3 Dexterity and +1 armor instead gives touch 13 and flat-footed 11.
 
 Pickpockets are the bane of the marketplace—innocuous waifs with innocent smiles and deft hands who
 can cut a purse in an eyeblink. Pickpockets could also serve as any of the countless street urchins

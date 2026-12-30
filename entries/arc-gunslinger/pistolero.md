@@ -10,6 +10,9 @@ provenance = [
 relations = [
   { kind = "archetype", target = "ref/class/gunslinger" },
 ]
+[[sources]]
+publication = "ultimate-combat"
+page = "51"
 
 [fields]
 kind = "archetype"

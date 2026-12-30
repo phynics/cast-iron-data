@@ -41,7 +41,7 @@ CLASSES = ("import-error", "paraphrase", "misprint", "errata", "unknown")
 DECISIONS = ("print", "keep", "misprint-fix")
 # Which classes a decision allows, and whether `kept_value` is filled.
 ALLOWED = {
-    "print": ({"import-error", "paraphrase", "unknown"}, False),
+    "print": ({"import-error", "paraphrase", "unknown", "misprint"}, False),
     "keep": ({"errata"}, True),
     "misprint-fix": ({"misprint"}, True),
 }
@@ -128,6 +128,8 @@ def check(corpus: Path, tsv: Path | None = None) -> list[str]:
             classes, has_kept = ALLOWED[r["decision"]]
             if r["class"] in CLASSES and r["class"] not in classes:
                 bad.append(f"{label}: decision `{r['decision']}` needs class {' or '.join(sorted(classes))}")
+            if r["class"] == "misprint" and r["decision"] == "print" and not r["note"].strip():
+                bad.append(f"{label}: explain the source agreement for a retained misprint in `note`")
             if has_kept and not r["kept_value"]:
                 bad.append(f"{label}: decision `{r['decision']}` needs a `kept_value`")
             if not has_kept and r["kept_value"]:
@@ -203,6 +205,9 @@ def self_test() -> int:
         eq(len(run(row(printed_sha256="0" * 64))), 1, "a stale hash")
         eq(len(run(row(book="book-b"))), 1, "an unknown book")
         eq(len(run(row(**{"class": "errata"}))), 1, "errata needs keep")
+        misprint = {"class": "misprint", "evidence": "the printed modifiers disagree"}
+        eq(len(run(row(**misprint))), 1, "a retained misprint needs a note")
+        eq(run(row(**misprint, note="Book and Archives of Nethys agree")), [], "a documented retained misprint")
         eq(len(run(row(kept_value="x"))), 1, "print leaves kept_value empty")
         eq(len(run(row(decision="keep", **{"class": "errata"}, kept_value=value))), 1, "keep cites an errata document")
         eq(run(row(decision="keep", **{"class": "errata"}, kept_value=value, evidence="Paizo errata for Book A")), [], "a valid keep row")
