@@ -26,6 +26,12 @@ marked with an asterisk (\*) add effects to a character’s sneak attack. Only o
 can be applied to an individual attack, and the decision must be made before the roll is made. A
 character lacking the sneak attack class feature cannot select these talents.
 
+This talent is marked with an asterisk and requires sneak attack. Only one starred talent can apply
+to an attack, and you must choose it before the attack roll.
+
+A character who meets the sneak attack requirement and can take rogue talents can select this
+talent. A [slayer](ref/class/slayer) can select it as a slayer talent.
+
 When a rogue selects this talent, she must choose the [confused](ref/misc/confused),
 [shaken](ref/misc/shaken), or [sickened](ref/misc/sickened) condition. When the rogue has the
 selected condition and hits a creature with a melee attack that deals sneak attack damage, the rogue

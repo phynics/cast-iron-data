@@ -18,6 +18,10 @@ kind = "class_option"
 group = "rogue-talent"
 +++
 
+Any character who can take rogue talents can select this talent. A [slayer](ref/class/slayer) can
+select it as a slayer talent. If your class offers a talent with the same name, you cannot select
+this one. For benefits based on rogue level, use the level in the class that granted the talent.
+
 A rogue who selects this talent gains [Improved Dirty Trick](ref/feat/improved-dirty-trick) as a
 bonus feat, even if she does not meet the prerequisites. At 6th level, she is treated as if she
 meets all the prerequisites for [Greater Dirty Trick](ref/feat/greater-dirty-trick) (although she

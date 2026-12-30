@@ -30,6 +30,8 @@ features = [
 ]
 +++
 
+### Faiths and Philosophies {#sec-faiths-and-philosophies}
+
 Oracles with the juju mystery have the following abilities and options. Wendifa usually have the
 haunted, wasting, or tongues curse.
 
@@ -143,6 +145,13 @@ creatures equal to double your Charisma modifier.
 
 ## New Mystery: Juju {#sec-new-mystery-juju}
 
+Earlier printing in Pathfinder \#39, _The City of Seven Spears_, pp. 68–70. Use this printing's
+bonus spells, revelations, and final revelation together as an alternative to the _Faiths and
+Philosophies_ version above.
+
+The Juju Zombies sidebar on p. 69 distinguishes actual undead juju zombies from living or entranced
+creatures that only appear undead. The create undead bonus spell creates the undead kind.
+
 Oracles with the juju mystery have the following abilities and options.
 
 **Deities:** [Wendo](ref/faith/wendo).
@@ -155,9 +164,9 @@ skills.
 **Bonus Spells:** _[speak with animals](ref/spell/speak-with-animals)_ (2nd),
 _[hideous laughter](ref/spell/hideous-laughter)_ (4th), _[fear](ref/spell/fear)_ (6th),
 _[charm monster](ref/spell/charm-monster)_ (8th), _[create undead](ref/spell/create-undead)_ (as a
-5th-level spell; juju zombies only; see sidebar) (10th), _[magic jar](ref/spell/magic-jar)_ (12th),
-_[creeping doom](ref/spell/creeping-doom)_ (14th), _[trap the soul](ref/spell/trap-the-soul)_
-(16th), _[shapechange](ref/spell/shapechange)_ (18th).
+5th-level spell; [juju zombies](ref/template/juju-zombie) only; see sidebar) (10th),
+_[magic jar](ref/spell/magic-jar)_ (12th), _[creeping doom](ref/spell/creeping-doom)_ (14th),
+_[trap the soul](ref/spell/trap-the-soul)_ (16th), _[shapechange](ref/spell/shapechange)_ (18th).
 
 **Revelations:** An oracle with the juju mystery can choose from any of the following revelations.
 

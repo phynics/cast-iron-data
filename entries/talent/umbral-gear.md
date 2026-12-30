@@ -19,6 +19,10 @@ group = "rogue-talent"
 ability_type = "Su"
 +++
 
+Any character who can take rogue talents can select this talent. A [slayer](ref/class/slayer) can
+select it as a slayer talent. If your class offers a talent with the same name, you cannot select
+this one. For benefits based on rogue level, use the level in the class that granted the talent.
+
 As a standard action while in an area of [dim light](ref/rule/vision-and-light) or darkness, a rogue
 with this talent can coalesce wisps of shadow into a quasi-real, functional item. The rogue must
 choose whether to make a [crowbar](ref/eq-misc/crowbar), 50 feet of

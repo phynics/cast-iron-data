@@ -38,7 +38,7 @@ _truespeech_ ability (see the [angel subtype](ref/subtype/angel) on page 310 of 
 
 At 16th level, angel eidolons lose the _resistance_ (acid) and _resistance_ (cold) evolutions, and
 instead gain the [immunity](ref/unchevolution/immunity) (acid) and
-_[immunity](ref/carried/bestiary/rules/universal-monster-rules/immunity)_ (cold) evolutions.
+_[immunity](ref/unchevolution/immunity)_ (cold) evolutions.
 
 At 20th level, angel eidolons gain the _protective aura_ ability (see the angel subtype on page 310
 of the _Bestiary_).

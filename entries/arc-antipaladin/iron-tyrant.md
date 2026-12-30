@@ -16,18 +16,19 @@ access = [
 ]
 [[sources]]
 publication = "armor-masters-handbook"
-page = "4"
+page = "4-5"
 
 [fields]
 kind = "archetype"
 features = [
   { anchor = "iron-fist", level = 2 },
+  { anchor = "bonus-feats", level = 3 },
   { anchor = "unstoppable", level = 4 },
   { anchor = "fiendish-bond", level = 5 },
 ]
 trades = [
   { replaces = "Touch of corruption", feature = "touch-of-corruption", by = ["iron-fist"] },
-  { replaces = "Cruelty", feature = "cruelty" },
+  { replaces = "Cruelty", feature = "cruelty", by = ["bonus-feats"] },
   { replaces = "Channel negative energy", feature = "channel-negative-energy", by = ["unstoppable"] },
   { replaces = "Fiendish boon", feature = "fiendish-boon", by = ["fiendish-bond"] },
 ]
@@ -56,7 +57,7 @@ the [warpriest's](ref/class/warpriest) sacred weapon ability (_Pathfinder RPG Ad
 
 This ability replaces touch of corruption.
 
-## Bonus Feats {#bonus-feats}
+## Bonus Combat Feats {#bonus-feats}
 
 At 3rd level and every 3 antipaladin levels thereafter, an iron tyrant gains a bonus feat in
 addition to those gained from normal advancement. This feat must be a combat feat that relates to

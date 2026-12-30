@@ -28,9 +28,9 @@ slap\], [tail](ref/unchevolution/tail), [tail slap](ref/unchevolution/tail-slap)
 
 **Base Evolutions:** At 1st level, protean eidolons gain the
 [resistance](ref/unchevolution/resistance) (acid) evolution as well as the
-_[grab](ref/carried/bestiary/rules/universal-monster-rules/grab)_ evolution, tied to an attack type
-of the summoner's choice. Whenever the summoner changes the protean eidolon's evolutions, he can
-also change the attack type for _[grab](ref/carried/bestiary/rules/universal-monster-rules/grab)._
+_[grab](ref/unchevolution/grab)_ evolution, tied to an attack type of the summoner's choice.
+Whenever the summoner changes the protean eidolon's evolutions, he can also change the attack type
+for _[grab](ref/unchevolution/grab)._
 
 At 4th level, protean eidolons gain electricity _resistance_ 10 and sonic _resistance_ 10.
 

@@ -49,4 +49,4 @@ evolution, applied to an ability score of the summoner's choice. They also gain 
 
 At 20th level, psychopomp eidolons increase their [damage reduction](ref/rule/damage-reduction) to
 10/adamantine and gain the [immunity](ref/unchevolution/immunity) (cold) and
-_[immunity](ref/carried/bestiary/rules/universal-monster-rules/immunity)_ (electricity) evolutions.
+_[immunity](ref/unchevolution/immunity)_ (electricity) evolutions.

@@ -19,6 +19,10 @@ group = "rogue-talent"
 ability_type = "Su"
 +++
 
+Any character who can take rogue talents can select this talent. A [slayer](ref/class/slayer) can
+select it as a slayer talent. If your class offers a talent with the same name, you cannot select
+this one. For benefits based on rogue level, use the level in the class that granted the talent.
+
 When a rogue with this talent uses _[dimension door](ref/spell/dimension-door)_ as a spell or
 [spell-like ability](ref/umr/spell-like-abilities), including the abundant step or shadow jump class
 feature, then all creatures adjacent to the rogue at the start and end of her teleportation are

@@ -19,6 +19,10 @@ group = "rogue-talent"
 ability_type = "Sp"
 +++
 
+Any character who can take rogue talents can select this talent. A [slayer](ref/class/slayer) can
+select it as a slayer talent. If your class offers a talent with the same name, you cannot select
+this one. For benefits based on rogue level, use the level in the class that granted the talent.
+
 Once per day as an immediate action when the rogue is hit, the rogue can create a single shadow
 duplicate of herself, as per _[mirror image](ref/spell/mirror-image)_. The GM randomly determines
 whether the attack hit the rogue or the shadow duplicate. The shadow duplicate lasts for a number of

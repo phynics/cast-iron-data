@@ -26,6 +26,13 @@ marked with an asterisk (\*) add effects to a character’s sneak attack. Only o
 can be applied to an individual attack, and the decision must be made before the roll is made. A
 character lacking the sneak attack class feature cannot select these talents.
 
+This talent is marked with an asterisk and requires sneak attack. Only one starred talent can apply
+to an attack, and you must choose it before the attack roll.
+
+A character who meets the sneak attack requirement and can take rogue talents can select this
+talent. A [slayer](ref/class/slayer) can select it as a slayer talent. For benefits based on rogue
+level, use the level in the class that granted the talent.
+
 Once per day, the rogue can forgo her potential to deal sneak attack damage to attempt to cloud an
 opponent's vision. She must declare the use of obscuring blow before she makes the attack. If the
 attack hits, it does normal damage but, instead of dealing sneak attack damage (and any effect that
