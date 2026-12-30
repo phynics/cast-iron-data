@@ -20,6 +20,7 @@ school = "evocation"
 levels = [
   { class = "Cleric", level = 5 },
   { class = "Oracle", level = 5 },
+  { class = "Warpriest", level = 5 },
 ]
 casting_time = "10 minutes"
 components = "V, S, F (a written contract)"
@@ -35,7 +36,7 @@ spell_resistance = "yes (harmless)"
 ::: statblock
 title = "Spell statistics"
 School: evocation
-Level: 5: Cleric, Oracle
+Level: 5: Cleric, Oracle, Warpriest
 Casting time: 10 minutes
 Components: V, S, F (a written contract)
 Range: touch
@@ -45,8 +46,7 @@ Saving throw: Will negates (harmless)
 Spell resistance: yes (harmless)
 :::
 
-> _These three spells are associated with [Asmodeus](ref/faith/asmodeus), but there are no
-> restrictions on its use by others._
+> _This spell is associated with [Asmodeus](ref/faith/asmodeus)._
 
 This spell functions exactly like [imbue with spell ability](ref/spell/imbue-with-spell-ability),
 except that you can imbue the target with any spell you have prepared (instead of just abjuration,

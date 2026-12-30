@@ -52323,6 +52323,11 @@ path = "json/class_ability_druid_companions.json#stag"
 records = 0
 reason = "Omit the inferred speed from the Small companion. Bestiary 4 p. 311 gives no speed in the companion statistics. The adult stag has its own entry. (#709)"
 
+[[excluded]]
+path = "json/spells9.json#spellcasting_contract_lesser"
+records = 0
+reason = "Removed the unrestricted-use claim from the imported note. Mother of Flies p. 67 names Asmodeus but does not state that exception. The spell and its deity association remain. (#722)"
+
 [[rejected]]
 path = "json/archetypes_barbarian.json#totem_warrior"
 reason = "converter native exclusion (ref/arc-barbarian/totem-warrior): json/archetypes_barbarian.json#totem_warrior uses compileFrom; recipe expansion is not implemented"
