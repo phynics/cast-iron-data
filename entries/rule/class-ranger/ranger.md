@@ -371,7 +371,8 @@ have unusually strong bonds with animals.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Favored Enemy; Wild Empathy; 1st Favored Terrain; Endurance
+**Modifies or Replaces:** Favored Enemy; Wild Empathy; Favored Terrain; 1st Favored Terrain;
+Endurance
 
 **Description:** Some rangers feel so closely connected to their homelands that they stand as
 guardians against pervasive corruptions that pervert those lands beyond the point of recognition.
@@ -693,8 +694,8 @@ mounts of members of the company.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Wild Empathy; Hunter's Bond; Woodland Stride; 6th-level Combat Style Feat;
-Quarry; Improved Quarry
+**Modifies or Replaces:** Wild Empathy; Hunter's Bond; Woodland Stride; Combat Style Feats;
+6th-level Combat Style Feat; Quarry; Improved Quarry
 
 **Description:** A sentinel specializes in heightening all of her senses to expose spies and those
 who work for opposing factions, rooting out all who attempt to slip past her evervigilant watch.
@@ -803,7 +804,7 @@ conventional magic.
 
 **Class:** ranger
 
-**Modifies or Replaces:** Wild Empathy; Combat Feat Style; Hunter's Bond
+**Modifies or Replaces:** Wild Empathy; All Combat Style Feats; Hunter's Bond
 
 **Description:** Some rangers have taken up the mysteries of black powder in order to become big
 game hunters.
@@ -920,7 +921,7 @@ Follow an archetype's name for its source and the full rule.
 
 |Archetype|Alignment|Camouflage|Class Skills|Combat Style Feats|2nd-level Combat Style Feat|6th-level Combat Style Feat|10th-level Combat Style Feat|14th-level Combat Style Feat|18th-level Combat Style Feat|Endurance|Evasion|Improved Evasion|Favored Enemy|1st-Level Favored Enemy|5th-Level Favored Enemy|10th-Level Favored Enemy|15th-Level Favored Enemy|20th-Level Favored Enemy|Favored Terrain|3rd-Level Favored Terrain|8th-Level Favored Terrain|13th-Level Favored Terrain|18th-Level Favored Terrain|Hide in Plain Sight|Hunter's Bond|Master Hunter|Quarry|Improved Quarry|Spellcasting|Swift Tracker|Track|Weapon/Armor Proficiency|Wild Empathy|Woodland Stride|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Abendego Diver](ref/arc-ranger/abendego-diver)|||||||||||||||||||X|||||||X||||X|X|X|X|X|
+|[Abendego Diver](ref/arc-ranger/abendego-diver)|||||||||||||||||||X|||||||X|||Add|X|X|X|X|X|
 |[Battle Scout](ref/arc-ranger/battle-scout)|||||||||||||||X|X|X||||||||X|X|||||||||
 |[Beast Master](ref/arc-ranger/beast-master)||X|X|||X|||||||||||||||||||X||||||||||
 |[Blightwarden](ref/arc-ranger/blightwarden)||||||||||X|||X||||||X|X|||||||||||||X||
@@ -964,7 +965,7 @@ Follow an archetype's name for its source and the full rule.
 |[Summit Sentinel](ref/arc-ranger/summit-sentinel)||||X|||||||||||||||X|||||X|||||X|X|||||
 |[Tanglebriar Demonslayer](ref/arc-ranger/tanglebriar-demonslayer)|||X|||||||X|||X||||||||||||||X|X|Add||||||
 |[Tidal Hunter](ref/arc-ranger/tidal-hunter)||X||||X||||||X|||||||X||||||||||||X||X|X|
-|[Toxic Herbalist](ref/arc-ranger/toxic-herbalist)||||||||||X|||||||||||||||X||X|X||X|||X||
+|[Toxic Herbalist](ref/arc-ranger/toxic-herbalist)||||||||||X|||||||||||||||X||X|X|Add|X|||X||
 |[Toxophilite](ref/arc-ranger/toxophilite)||||X||||||X|||||||||||||||||X|X|||||X||
 |[Transporter](ref/arc-ranger/transporter)|||||||||||||||||||X||||||X||||||||X|X|
 |[Trapper](ref/arc-ranger/trapper)|||X||||||||||||||||||||||||||X||||||
