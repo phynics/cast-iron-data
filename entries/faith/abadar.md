@@ -61,8 +61,8 @@ by public feast with civic leaders, date varies by city)\
 **Sacred Color(s)** Gold, silver
 
 Archives of Nethys lists the five other pantheons above. See also _Dragon Empires Gazetteer_ (p. 58)
-for Tian Xia, _Inner Sea Gods_ (p. 185) for halflings and _Inner Sea Combat_ (p. 17) for the
-Godclaw.
+for Tian Xia, _Inner Sea Gods_ (p. 185) for halflings and _Path of the Hellknight_ (p. 22)
+for the Godclaw.
 
 ### On Golarion
 
