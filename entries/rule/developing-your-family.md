@@ -30,7 +30,8 @@ house. Once you determine the size of the family, you can use the guidelines in 
 [Non-Player Characters](ref/rule/non-player-characters) to further develop the personalities of
 these relatives. Every family is different, so it's hard to generalize a PC's relationship with his
 relatives. The following guidelines are a good place to start. This assumes a happy, functional
-family. For other family types of dynamics, see Complicated and Dysfunctional Families.
+family. For other family types of dynamics, see
+[Complicated and Dysfunctional Families](ref/rule/complicated-and-dysfunctional-families).
 
 **Immediate Family:** This group includes anyone who played a direct role in raising the character,
 or anyone whom the character is raising (such as a child or younger sibling). Generally this

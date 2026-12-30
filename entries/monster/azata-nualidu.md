@@ -113,8 +113,8 @@ saving throw, the nualidu can ride this cascade of water forward, immediately ap
 nearest unoccupied square adjacent to the target, as if using dimension door.
 
 **Drench (Ex)** The nualidu's touch puts out Large or smaller nonmagical flames. The outsider can
-dispel magical fire they touch as per dispel magic (caster level is equal to the nualidu's Hit
-Dice).
+dispel magical fire they touch as per [dispel magic](ref/spell/dispel-magic) (caster level is equal
+to the nualidu's Hit Dice).
 
 ### Description
 

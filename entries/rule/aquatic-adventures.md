@@ -23,7 +23,7 @@ adventure.
 ### Adapting to Aquatic Adventures
 
 The rules presented in the Pathfinder RPG Core Rulebook for
-[underwater combat](ref/rule/fighting-underwater) apply to creatures not native to this dangerous
+[underwater combat](ref/rule/underwater-combat) apply to creatures not native to this dangerous
 environment, such as most PCs. For extended aquatic adventures or for particularly deep
 explorations, PCs will doubtless need to use magic to continue their adventures.
 [Water breathing](ref/spell/water-breathing) is of obvious use, while

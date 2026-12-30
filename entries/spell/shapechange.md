@@ -49,7 +49,9 @@ Subschool: polymorph
 :::
 
 This spell allows you to take the form of a wide variety of creatures. This spell can function as
-alter self, beast shape IV, elemental body IV, form of the dragon III, giant form II, and plant
-shape III depending on what form you take. You can change form once each round as a free action. The
-change takes place either immediately before your regular action or immediately after it, but not
-during the action.
+[alter self](ref/spell/alter-self), [beast shape IV](ref/spell/beast-shape-4),
+[elemental body IV](ref/spell/elemental-body-4),
+[form of the dragon III](ref/spell/form-of-the-dragon-3), [giant form II](ref/spell/giant-form-2),
+and [plant shape III](ref/spell/plant-shape-3) depending on what form you take. You can change form
+once each round as a free action. The change takes place either immediately before your regular
+action or immediately after it, but not during the action.

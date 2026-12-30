@@ -391,7 +391,7 @@ evolution pool. Points in this pool can be spent on a wide variety of modificati
 that add new abilities, attacks, and powers to the eidolon. Whenever the summoner gains a level, the
 number of points in this pool increases and the summoner can spend these points to change the
 abilities of the eidolon. These choices are not set—the summoner can change them whenever he gains a
-level (and through the _transmogrify_ spell).
+level (and through the _[transmogrify](ref/spell/transmogrify)_ spell).
 
 Max. Attacks: This indicates the maximum number of attacks that the eidolon is allowed to possess at
 the given level. If the eidolon is at its maximum, it cannot take evolutions that grant additional

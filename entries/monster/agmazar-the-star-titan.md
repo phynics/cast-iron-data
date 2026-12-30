@@ -125,18 +125,21 @@ be in effect at a time. Involuntary movement forced by gravitic control doesn't 
 opportunity. Agmazar and its serpent arms are immune to its gravitic control, except for gravitic
 deceleration. The save DCs are Charisma-based.
 
-- Gravitic Acceleration: This ability functions as telekinesis (CMB +35, Will DC 40).
-- Gravitic Attraction: This ability functions as repulsion but in reverse; any creature that fails
-  its saving throw (Will DC 40) can't move away from Agmazar. Each round it doesn't spend a move
-  action resisting the attraction, it is pulled 1d6 × 5 feet toward Agmazar.
+- Gravitic Acceleration: This ability functions as [telekinesis](ref/spell/telekinesis) (CMB +35,
+  Will DC 40).
+- Gravitic Attraction: This ability functions as [repulsion](ref/spell/repulsion) but in reverse;
+  any creature that fails its saving throw (Will DC 40) can't move away from Agmazar. Each round it
+  doesn't spend a move action resisting the attraction, it is pulled 1d6 × 5 feet toward Agmazar.
 - Gravitic Deceleration: All creatures within 30 feet are affected as by feather fall. Flying
   creatures in this radius move at half speed, and a creature making a ranged weapon attack
   targeting a creature in the radius takes a -2 penalty on the attack roll.
-- Gravitic Inversion: This ability functions as reverse gravity (Reflex DC 40), but Agmazar can
-  concentrate on the spell. Each round it continues to do so, the radius of the effect doubles.
-- Gravitic Repulsion: This ability functions as repulsion, but a creature that fails its saving
-  throw (Will DC 40) not only can't move toward Agmazar, but is also pushed 1d6 × 5 feet away from
-  the kaiju each round it doesn't spend a move action resisting the gravitic repulsion.
+- Gravitic Inversion: This ability functions as [reverse gravity](ref/spell/reverse-gravity) (Reflex
+  DC 40), but Agmazar can concentrate on the spell. Each round it continues to do so, the radius of
+  the effect doubles.
+- Gravitic Repulsion: This ability functions as [repulsion](ref/spell/repulsion), but a creature
+  that fails its saving throw (Will DC 40) not only can't move toward Agmazar, but is also pushed
+  1d6 × 5 feet away from the kaiju each round it doesn't spend a move action resisting the gravitic
+  repulsion.
 
 **Powerful Blows (Ex)** Agmazar adds 1-1/2 times its Strength bonus on damage rolls with slam
 attacks.

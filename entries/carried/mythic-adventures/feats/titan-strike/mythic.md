@@ -21,7 +21,8 @@ benefit = "Your unarmed strike deals damage as if you were one size category lar
 +++
 
 Your fists can fell titanic foes.\
-**Prerequisites:** Improved Unarmed Strike (mythic).\
+**Prerequisites:**
+[Improved Unarmed Strike (mythic)](ref/carried/mythic-adventures/feats/improved-unarmed-strike/mythic).\
 **Benefit:** Your unarmed strike deals damage as if you were one size category larger. You also gain
 a +1 bonus for each size category that your target is larger than you on the following: bull rush,
 drag, grapple, overrun, sunder, and trip combat maneuver checks and the DC of your Stunning Fist.

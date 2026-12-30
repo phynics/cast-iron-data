@@ -18,8 +18,8 @@ benefit = "You can use your knowledge to demoralize an enemy. When you use a sta
 +++
 
 You unsettle your enemies by demonstrating that you how to defeat them.\
-**Prerequisites:** Bardic knowledge class ability or Knowledge domain, Knowledge (any two) 3 ranks
-each.\
+**Prerequisites:** Bardic knowledge class ability or [Knowledge](ref/domain/knowledge) domain,
+Knowledge (any two) 3 ranks each.\
 **Benefit:** You can use your knowledge to demoralize an enemy. When you use a standard action to
 [Intimidate](ref/skill/intimidate) a creature with a base CR of 2 or greater, you can use a
 Knowledge skill that could be used to identify the creature's type in place of Intimidate when

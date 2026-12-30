@@ -59,4 +59,4 @@ or memorize text, but it does allow the caster to learn what topics the book dis
 a Pathfinder who must make a snap decision when performing research or deciding whether or not to
 abscond with a volume. In addition, you instantly benefit from any bonuses or effects the book would
 normally grant to anyone who reads it for 1 hour (such as the bonuses gained from reading volumes of
-the [Pathfinder Chronicles](ref/eq-misc/pathfinder-chronicle)).
+the [Pathfinder Chronicles](ref/rule/pathfinder-chronicles)).

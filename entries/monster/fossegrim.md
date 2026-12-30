@@ -109,10 +109,10 @@ DC is Constitution-based.
 
 **Enchanting Music (Su)** As a full-round action, a fossegrim can play a musical stringed instrument
 (usually a harp or violin) and target a single creature within 45 feet that can hear and see the
-fossegrim with an effect identical to the unnatural lust spell (CL 9th; Will DC 19). This action
-provokes an attack of opportunity. If the target touches or kisses the fossegrim, the fey can affect
-the target with its drowning touch ability. This is a sonic mind-affecting compulsion effect. The
-save DC is Charisma-based.
+fossegrim with an effect identical to the [unnatural lust](ref/spell/unnatural-lust) spell (CL 9th;
+Will DC 19). This action provokes an attack of opportunity. If the target touches or kisses the
+fossegrim, the fey can affect the target with its drowning touch ability. This is a sonic
+mind-affecting compulsion effect. The save DC is Charisma-based.
 
 **Transparency (Su)** When underwater, a fossegrim's body becomes transparent, effectively rendering
 it invisible. It can become visible or transparent at will as a free action.

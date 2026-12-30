@@ -67,7 +67,7 @@ benefits provided by the feat.
 > larger settlement, you can take 10 with the chosen skill, even while rushed or threatened.
 >
 > **Scion of Highhelm:** You use your Constitution modifier instead of your Charisma modifier for
-> the purpose of the Leadership feat.
+> the purpose of the [Leadership](ref/feat/leadership) feat.
 >
 > **Scion of Irrisen:** You reduce the amount of nonlethal damage you take from exposure to cold by
 > 4 (minimum 0).

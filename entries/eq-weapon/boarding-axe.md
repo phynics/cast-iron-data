@@ -22,9 +22,9 @@ category = "Weapons"
 weight = "3 lbs."
 +++
 
-A boarding axe is similar to a handaxe, but features a spike that allows the weapon to do either
-slashing or piercing damage. When in hand, a boarding axe grants a +2 circumstance bonus on Climb
-checks to scale wooden or other penetrable surfaces, such as ice.
+A boarding axe is similar to a [handaxe](ref/eq-weapon/handaxe), but features a spike that allows
+the weapon to do either slashing or piercing damage. When in hand, a boarding axe grants a +2
+circumstance bonus on Climb checks to scale wooden or other penetrable surfaces, such as ice.
 
 ::: statblock
 Cost: 6 gp

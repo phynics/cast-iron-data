@@ -124,11 +124,12 @@ challenge a creature that is not evil, that use of challenge is expended for the
 The challenge remains in effect until the target is dead or unconscious or until the combat ends.
 
 **Shining Mount (Su)** As a standard action, an erelim can conjure forth a quasi-real mount made of
-pure light. This functions as per phantom steed (CL 8th), conjuring a mount with an Armor Class of
-18, 15 hit points, a speed of 100 feet, and the ability to run or charge over sandy, muddy, or
-marshy terrain without penalty. The mount glows with a brightness equivalent to a daylight spell.
-Only the erelim who conjured it can ride the mount, and the erelim must be astride the mount to use
-celestial charge and inspiring presence. An erelim can dismiss the mount as a free action.
+pure light. This functions as per [phantom steed](ref/spell/phantom-steed) (CL 8th), conjuring a
+mount with an Armor Class of 18, 15 hit points, a speed of 100 feet, and the ability to run or
+charge over sandy, muddy, or marshy terrain without penalty. The mount glows with a brightness
+equivalent to a daylight spell. Only the erelim who conjured it can ride the mount, and the erelim
+must be astride the mount to use celestial charge and inspiring presence. An erelim can dismiss the
+mount as a free action.
 
 ### Description
 

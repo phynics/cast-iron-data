@@ -35,10 +35,10 @@ powers:
 > **Mind of the Kensai:** You may spend 1 point from your ki pool as a swift action to imbue a
 > single melee weapon in your hands with the ki focus weapon special ability until your next turn.
 >
-> **Wings of the Crane:** If you have the Deflect Arrows feat, you may spend 1 point from your ki
-> pool as an immediate action to use that feat to deflect a second missile weapon that round. If you
-> have the Snatch Arrows feat, you may use this ability to catch a second weapon, but not throw it
-> back.
+> **Wings of the Crane:** If you have the [Deflect Arrows](ref/feat/deflect-arrows) feat, you may
+> spend 1 point from your ki pool as an immediate action to use that feat to deflect a second
+> missile weapon that round. If you have the [Snatch Arrows](ref/feat/snatch-arrows) feat, you may
+> use this ability to catch a second weapon, but not throw it back.
 >
 > **Zen Combatant:** You may spend 1 point from your ki pool as a swift action to substitute your
 > Wisdom score for your Strength or Dexterity for all melee or ranged attacks you make that round.

@@ -30,7 +30,7 @@ of your choosing, each with a specific benefit. Once chosen, this shape cannot b
 > on Intelligence- and Wisdom-based skill checks, but gain a +2 bonus on Charisma checks and
 > Charisma-based skill checks. In addition, once per day, you can extend the duration of a psychic
 > spell you cast by 50% (minimum 0 additional rounds). The increased duration doesn't stack with the
-> increase granted by the Extend Spell feat.
+> increase granted by the [Extend Spell](ref/feat/extend-spell) feat.
 >
 > **Ovoid Compression:** Your head takes on a larger, more bulbous appearance than normal. You take
 > a -1 penalty on Charisma and Wisdom checks and on Wisdom- and Charisma-based skill checks, but

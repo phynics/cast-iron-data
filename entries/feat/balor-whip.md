@@ -28,5 +28,6 @@ You can drag distant foes toward you with your whip.\
 target closer to you. If you do this, you can't drag the target any farther than the distance it
 takes to move it adjacent to you, even if your result was high enough to drag the target farther.
 You gain a +2 bonus on drag combat maneuver checks when using a whip to drag, but this bonus doesn't
-stack with the bonus from Improved Drag.\
-**Special:** Balor Whip counts as Improved Drag for the purpose of qualifying for Quick Drag.
+stack with the bonus from [Improved Drag](ref/feat/improved-drag).\
+**Special:** Balor Whip counts as Improved Drag for the purpose of qualifying for
+[Quick Drag](ref/feat/quick-drag).

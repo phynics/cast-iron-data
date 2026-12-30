@@ -21,7 +21,7 @@ benefit = "Non-mythic creatures can't identify your illusion spells with Spellcr
 +++
 
 Your illusions are astonishingly realistic.\
-**Prerequisites:** Spell Focus (illusion).\
+**Prerequisites:** [Spell Focus](ref/feat/spell-focus) (illusion).\
 **Benefit:** Non-mythic creatures can't identify your illusion spells with Spellcraft, including
 checks attempted as part of _[arcane sight](ref/spell/arcane-sight)_,
 _[detect magic](ref/spell/detect-magic)_, or similar effects. When mythic creatures attempt to
