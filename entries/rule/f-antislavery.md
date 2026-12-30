@@ -65,3 +65,17 @@ shirt, shadow (all), slick (all).
 
 **20 TPA:** Purchase or upgrade magical weapons with abilities from the following list: defending,
 merciful, returning, throwing, sleep arrow, sword of subtlety.
+
+### Network glossary
+
+- **Barn:** A safe house where people hide during daylight.
+- **Crop:** A group being guided to freedom.
+- **Farm:** A place where people are held in slavery.
+- **The Farmer:** The network’s leader.
+- **Grazing:** Watching a farm.
+- **Harvest Moon:** Nighttime, especially the first night of an escape.
+- **Irrigating:** Killing someone who enslaves people or trades in slaves.
+- **Plucking:** Freeing an enslaved person.
+- **Row:** A route linking two safe houses.
+- **Sowing:** Moving people along a row.
+- **Tiller:** A guide who escorts people between safe houses.
