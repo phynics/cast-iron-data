@@ -27,3 +27,6 @@ This kit includes a [backpack](ref/eq-misc/backpack), a [belt pouch](ref/eq-misc
 [blanket](ref/eq-misc/blanket), [rope](ref/eq-misc/rope-50-ft), [soap](ref/eq-misc/soap),
 [torches](ref/eq-misc/torch) (10), [trail rations](ref/eq-misc/trail-rations) (5 days), and a
 [waterskin](ref/eq-misc/waterskin).
+
+A kit made for a Small character weighs about three-quarters as much. Its containers hold
+one-quarter as much.

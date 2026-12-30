@@ -57,7 +57,7 @@ title = "Arcane School Spell-Like Abilities"
 Caster level: 10th
 Concentration: +14
 At will: invisibility field (10 rounds/day)
-7/day: [blinding ray](ref/spell/blinding-ray)
+7/day: [blinding ray](ref/arcaneschool/illusion#blinding-ray)
 :::
 
 ::: statblock

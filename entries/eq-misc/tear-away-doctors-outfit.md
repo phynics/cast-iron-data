@@ -16,14 +16,14 @@ page = "61"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "150 gp"
+price = "155 gp"
 weight = "6 lbs."
 +++
 
 ## Doctor's outfit
 
 ::: statblock
-Price: 150 gp
+Price: 155 gp
 Weight: 6 lbs.
 Category: Tools
 :::
@@ -33,7 +33,7 @@ contact diseases.
 
 ::: statblock
 title = "Tear-away clothing"
-Price: +5 gp
+Breakdown: 150 gp for the outfit plus 5 gp for tear-away seams, included above
 Weight: -
 Category: Clothing
 :::

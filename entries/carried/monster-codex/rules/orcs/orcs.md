@@ -13,4 +13,4 @@ provenance = [
 kind = "none"
 +++
 
-Full statistics for orcs can be found in their _Bestiary_ entry.
+For full statistics, see the [orc](ref/monster/orc) in the _Bestiary_ (p. 222).

@@ -13,14 +13,14 @@ page = "89"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "30 gp"
+price = "35 gp"
 weight = "6 lbs."
 +++
 
 ## Courtier's outfit
 
 ::: statblock
-Price: 30 gp
+Price: 35 gp
 Weight: 6 lbs.
 Category: Clothing
 :::
@@ -33,7 +33,7 @@ commoner.
 
 ::: statblock
 title = "Tear-away clothing"
-Price: +5 gp
+Breakdown: 30 gp for the outfit plus 5 gp for tear-away seams, included above
 Weight: -
 Category: Clothing
 :::

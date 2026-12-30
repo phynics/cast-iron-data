@@ -34,3 +34,6 @@ This kit includes an [alchemy crafting kit](ref/eq-misc/alchemy-crafting-kit), a
 [trail rations](ref/eq-misc/trail-rations) (5 days), and a [waterskin](ref/eq-misc/waterskin). The
 kit does not contain a formula book because an alchemist begins play with a formula book and does
 not need to purchase one.
+
+A kit made for a Small character weighs about three-quarters as much. Its containers hold
+one-quarter as much.

@@ -13,14 +13,14 @@ page = "20"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "5 gp"
+price = "10 gp"
 weight = "5 lbs."
 +++
 
 ## Burglar's outfit
 
 ::: statblock
-Price: 5 gp
+Price: 10 gp
 Weight: 5 lbs.
 Category: Clothing
 :::
@@ -32,7 +32,7 @@ worked into the outfit, providing ample spaces for stashing small tools or weapo
 
 ::: statblock
 title = "Tear-away clothing"
-Price: +5 gp
+Breakdown: 5 gp for the outfit plus 5 gp for tear-away seams, included above
 Weight: -
 Category: Clothing
 :::

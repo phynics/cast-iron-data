@@ -13,14 +13,14 @@ page = "89"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "3 gp"
+price = "8 gp"
 weight = "4 lbs."
 +++
 
 ## Entertainer's outfit
 
 ::: statblock
-Price: 3 gp
+Price: 8 gp
 Weight: 4 lbs.
 Category: Clothing
 :::
@@ -32,7 +32,7 @@ tightrope, or run (if the audience turns ugly).
 
 ::: statblock
 title = "Tear-away clothing"
-Price: +5 gp
+Breakdown: 3 gp for the outfit plus 5 gp for tear-away seams, included above
 Weight: -
 Category: Clothing
 :::

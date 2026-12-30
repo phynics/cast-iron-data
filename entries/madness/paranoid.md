@@ -30,7 +30,7 @@ A paranoid character is convinced that the world and society are conspiring towa
 Typically those afflicted with paranoia are fidgety, argumentative, sullen, or extremely
 introverted.
 
-### Paranoia (original rules version)
+### Paranoia (original rules version) {#sec-paranoia-original-rules-version}
 
 ::: statblock
 Type: insanity

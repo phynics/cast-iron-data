@@ -31,3 +31,6 @@ This includes a [backpack](ref/eq-misc/backpack), a [bedroll](ref/eq-misc/bedrol
 [trail rations](ref/eq-misc/trail-rations) (5 days), and a [waterskin](ref/eq-misc/waterskin). The
 kit does not contain a [spellbook](ref/eq-misc/spellbook) because a magus begins play with a
 spellbook.
+
+A kit made for a Small character weighs about three-quarters as much. Its containers hold
+one-quarter as much.

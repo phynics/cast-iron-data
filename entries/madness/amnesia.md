@@ -41,7 +41,7 @@ gains the abilities of a 1st-level character of that class, even though he is te
 higher level in that class, and then progresses from there. When the amnesia is cured, the character
 regains the full abilities of the class; recalculate his level based on his total XP.
 
-### Amnesia (original rules version)
+### Amnesia (original rules version) {#sec-amnesia-original-rules-version}
 
 ::: statblock
 Type: insanity

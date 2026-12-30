@@ -13,14 +13,14 @@ page = "89"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "10 gp"
+price = "15 gp"
 weight = "8 lbs."
 +++
 
 ## Explorer's outfit
 
 ::: statblock
-Price: 10 gp
+Price: 15 gp
 Weight: 8 lbs.
 Category: Clothing
 :::
@@ -33,7 +33,7 @@ as a scarf or a wide-brimmed hat.
 
 ::: statblock
 title = "Tear-away clothing"
-Price: +5 gp
+Breakdown: 10 gp for the outfit plus 5 gp for tear-away seams, included above
 Weight: -
 Category: Clothing
 :::

@@ -62,7 +62,8 @@ wizard's arcane school.
 **Associated School:** Illusion.
 
 **Replacement Powers:** The following school powers replace the
-[blinding ray](ref/spell/blinding-ray) and extended illusions powers of the illusion school.
+[blinding ray](ref/arcaneschool/illusion#blinding-ray) and extended illusions powers of the illusion
+school.
 
 **Deceptive Flourish (Su):** You gain a +2 enhancement bonus on Bluff and Disguise skill checks.
 This bonus increases by 1 for every 5 wizard levels you have, up to a maximum of +6 at 20th level.
@@ -145,7 +146,8 @@ level.
 **Class Skills:** A mage of the veil gains Bluff, Disguise, and Stealth as class skills.
 
 **Replacement Powers:** The following school powers replace the
-[blinding ray](ref/spell/blinding-ray) and invisibility field powers of the illusion school.
+[blinding ray](ref/arcaneschool/illusion#blinding-ray) and invisibility field powers of the illusion
+school.
 
 **Face in the Crowd (Sp):** At 1st level as a standard action, you can cause yourself to appear so
 normal, mundane, and unexceptional that you blend in to your surroundings. All creatures within 30

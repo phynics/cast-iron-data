@@ -43,7 +43,7 @@ afflicted character's memories, skills, and other abilities are unaffected by th
 but typically the various personalities have no knowledge of each other and will deny, often
 violently, that the other personalities exist.
 
-### Multiple Personality Disorder (original rules version)
+### Multiple Personality Disorder (original rules version) {#sec-multiple-personality-disorder-original-rules-version}
 
 ::: statblock
 Type: insanity

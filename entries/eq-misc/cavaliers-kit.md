@@ -30,3 +30,6 @@ a [bedroll](ref/eq-misc/bedroll), a [belt pouch](ref/eq-misc/belt-pouch), a
 [riding saddle](ref/eq-misc/saddle-riding), [rope](ref/eq-misc/rope-50-ft),
 [saddlebags](ref/eq-misc/saddlebags), [soap](ref/eq-misc/soap), [torches](ref/eq-misc/torch) (10),
 [trail rations](ref/eq-misc/trail-rations) (5 days), and a [waterskin](ref/eq-misc/waterskin).
+
+A kit made for a Small character weighs about three-quarters as much. Its containers hold
+one-quarter as much.

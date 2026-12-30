@@ -29,3 +29,6 @@ This kit includes a backpack, a [bedroll](ref/eq-misc/bedroll), a
 [mess kit](ref/eq-misc/mess-kit), [rope](ref/eq-misc/rope-50-ft), [soap](ref/eq-misc/soap),
 [torches](ref/eq-misc/torch) (10), [trail rations](ref/eq-misc/trail-rations) (5 days), a
 [waterskin](ref/eq-misc/waterskin), and a [wooden holy symbol](ref/eq-misc/wooden-holy-symbol).
+
+A kit made for a Small character weighs about three-quarters as much. Its containers hold
+one-quarter as much.

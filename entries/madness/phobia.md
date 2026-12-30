@@ -33,7 +33,7 @@ water) but could be made relativity safe with magical or mundane precautions. Th
 exact nature of the phobia, but it should have some connection to the madness's impetus and be
 respectful to the narrative sensibilities and maturity of the player and the group.
 
-### Mania/Phobia (original rules version)
+### Mania/Phobia (original rules version) {#sec-mania-phobia-original-rules-version}
 
 ::: statblock
 Type: insanity
