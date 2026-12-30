@@ -31,7 +31,7 @@ equivalent accoutrements in which you can hide the item.
 In combat, you must succeed at a [steal](ref/rule/steal) combat maneuver in order to plant an item
 on a creature while attempting a Sleight of Hand check opposed by the target's Perception check to
 do so without the target noticing. You are automatically unnoticed if you succeed and have the
-Greater Steal feat.
+[Greater Steal](ref/feat/greater-steal) feat.
 
 If you steal an object with a successful Sleight of Hand check or steal combat maneuver check, you
 can use this feat as a swift action to plant it on another creature within reach before the end of

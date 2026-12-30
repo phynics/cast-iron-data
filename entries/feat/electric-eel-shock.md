@@ -30,4 +30,5 @@ You can stagger your opponents with jolts of electricity.\
 **Benefit:** You gain one additional Elemental Fist attempt per day. Creatures that take electricity
 damage from your Elemental Fist attack must succeed at a Fortitude save (DC 10 + half your character
 level + your Wisdom modifier) or be [staggered](ref/misc/staggered) for 1 round. This also applies
-to creatures that take electricity damage from your Electric Eel Conduit feat while grappled.
+to creatures that take electricity damage from your
+[Electric Eel Conduit](ref/feat/electric-eel-conduit) feat while grappled.

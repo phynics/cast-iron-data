@@ -19,8 +19,6 @@ ability_type = "Ex"
 2-Point Evolutions: The following evolutions cost 2 points from the eidolon's evolution pool.
 
 An eidolon gains powerful muscles that allow it to crush those it grapples. Whenever the eidolon
-successfully grapples a foe using the
-[grab](ref/carried/bestiary/rules/universal-monster-rules/grab) evolution, it deals additional
-damage equal to the amount of damage dealt by the attack used by the
-[grab](ref/carried/bestiary/rules/universal-monster-rules/grab) evolution. This evolution is only
-available to eidolons of the serpentine base form.
+successfully grapples a foe using the [grab](ref/evolution/grab) evolution, it deals additional
+damage equal to the amount of damage dealt by the attack used by the [grab](ref/evolution/grab)
+evolution. This evolution is only available to eidolons of the serpentine base form.

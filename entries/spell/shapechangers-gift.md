@@ -49,8 +49,9 @@ Target: willing living creature touched
 Subschool: polymorph
 :::
 
-You change the target into an animal (as per beast shape I), humanoid (as per alter self), or
-monstrous humanoid (as per monstrous physique I). The chosen form can't have a fly speed. The
+You change the target into an animal (as per [beast shape I](ref/spell/beast-shape-1)), humanoid (as
+per [alter self](ref/spell/alter-self)), or monstrous humanoid (as per
+[monstrous physique I](ref/spell/monstrous-physique-1)). The chosen form can't have a fly speed. The
 subject's statistics change as per the appropriate spell except the creature's ability scores and
 natural armor do not change. The creature can change between its natural form and the chosen form at
 will as a standard action.

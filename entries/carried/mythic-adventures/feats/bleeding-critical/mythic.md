@@ -24,7 +24,8 @@ benefit = "The bleed damage dealt with Bleeding Critical increases by your tier.
 +++
 
 Your deadliest blows unleash rivers of blood.\
-**Prerequisites:** Bleeding Critical, Critical Focus (mythic).\
+**Prerequisites:** Bleeding Critical,
+[Critical Focus (mythic)](ref/carried/mythic-adventures/feats/critical-focus/mythic).\
 **Benefit:** The bleed damage dealt with Bleeding Critical increases by your tier. Stopping this
 bleed damage requires a Heal check with a DC equal to 15 + 1/2 your tier. Any magical healing ends
 the bleed damage normally.

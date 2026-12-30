@@ -27,6 +27,6 @@ your character level - 3 from the following list: [badger](ref/companion/badger)
 [cat (small)](ref/companion/cat-small-cheetah-leopard), [dire rat](ref/companion/dire-rat),
 [dog](ref/companion/dog), [horse](ref/companion/horse), [pony](ref/companion/pony),
 [snake (viper)](ref/companion/snake-viper), or [wolf](ref/companion/wolf). If you later gain an
-animal companion through another source (such as the Animal domain, divine bond, hunter's bond,
-mount, or nature bond class features), the effective druid level granted by this feat stacks with
-that granted by other sources.
+animal companion through another source (such as the [Animal](ref/domain/animal) domain, divine
+bond, hunter's bond, mount, or nature bond class features), the effective druid level granted by
+this feat stacks with that granted by other sources.

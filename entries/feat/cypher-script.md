@@ -27,9 +27,10 @@ benefit = "Any spell you scribe in your spellbook costs half as much as normal a
 +++
 
 Through researching lengthy, ancient, arcane scripts salvaged from Thassilonian ruins, you have
-discovered a more efficient method of recording spells. As with the Cypher Magic feat, Cypher Script
-was originally developed by the [Cyphermages](ref/rule/aff-i-tradition) of Riddleport, but recently
-has been spreading through the Inner Sea region.\
+discovered a more efficient method of recording spells. As with the
+[Cypher Magic](ref/feat/cypher-magic) feat, Cypher Script was originally developed by the
+[Cyphermages](ref/rule/aff-i-tradition) of Riddleport, but recently has been spreading through the
+Inner Sea region.\
 **Prerequisites:** Knowledge (arcana) 1 rank, Linguistics 1 rank, Spellcraft 1 rank, spellbook class
 feature.\
 **Benefit:** Any spell you scribe in your spellbook costs half as much as normal and takes up only

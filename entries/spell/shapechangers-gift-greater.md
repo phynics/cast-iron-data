@@ -52,6 +52,8 @@ Subschool: polymorph
 ### Greater Shapechanger's Gift
 
 This spell functions as [shapechanger's gift](ref/spell/shapechangers-gift) except the chosen form
-can be an animal (as per beast shape I), elemental (as per elemental body I), fey (as per fey form
-I), humanoid (as per alter self), monstrous humanoid (as per monstrous physique I), or vermin (as
-per vermin shape I) and the chosen form can have a fly speed.
+can be an animal (as per [beast shape I](ref/spell/beast-shape-1)), elemental (as per
+[elemental body I](ref/spell/elemental-body-1)), fey (as per fey form I), humanoid (as per
+[alter self](ref/spell/alter-self)), monstrous humanoid (as per
+[monstrous physique I](ref/spell/monstrous-physique-1)), or vermin (as per
+[vermin shape I](ref/spell/vermin-shape-1)) and the chosen form can have a fly speed.

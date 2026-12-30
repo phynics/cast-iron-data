@@ -101,9 +101,9 @@ Treasure: Standard
 
 ### Special Abilities
 
-**Icewalking (Ex)** This ability works like the spider climb spell, but the surfaces the demon
-climbs must be icy. The demon can move across icy surfaces without penalty and does not need to
-attempt Acrobatics checks to run or charge on ice.
+**Icewalking (Ex)** This ability works like the [spider climb](ref/spell/spider-climb) spell, but
+the surfaces the demon climbs must be icy. The demon can move across icy surfaces without penalty
+and does not need to attempt Acrobatics checks to run or charge on ice.
 
 **Mutilating Gouge (Ex)** If the andrazku hits with both slams in the same round, its target must
 succeed at a DC 17 Fortitude save or take 1 point of Charisma damage. The DC is Constitution-based.

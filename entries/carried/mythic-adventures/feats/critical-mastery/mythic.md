@@ -24,6 +24,8 @@ benefit = "When using Critical Mastery, increase the number of critical feats yo
 +++
 
 Your critical hits are versatile and devastating.\
-**Prerequisites:** Critical Focus (mythic), Critical Mastery.\
+**Prerequisites:**
+[Critical Focus (mythic)](ref/carried/mythic-adventures/feats/critical-focus/mythic), Critical
+Mastery.\
 **Benefit:** When using Critical Mastery, increase the number of critical feats you may apply by
 every 3 tiers that you possess.

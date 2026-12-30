@@ -28,13 +28,13 @@ Price: 34,000 gp
 Weight: 3 lbs.
 :::
 
-This chisel, made from the tooth of a purple worm, functions as a masterwork tool for
-[Craft](ref/skill/craft-any) and [Profession](ref/skill/profession-any) checks related to working
-stone. Beyond that, it grants its owner a burrow speed of 20 feet for up to 5 minutes per day. These
-minutes need not be consecutive, but they must be spent in 1-minute increments. When a creature
-holds a chisel of excavation and casts a spontaneous spell with both the earth descriptor and one or
-more metamagic feats applied, the total level adjustment to the spell is reduced by 1 (to a minimum
-adjustment of 0).
+This chisel, made from the tooth of a purple worm, functions as a
+[masterwork tool](ref/eq-misc/masterwork-tool) for [Craft](ref/skill/craft-any) and
+[Profession](ref/skill/profession-any) checks related to working stone. Beyond that, it grants its
+owner a burrow speed of 20 feet for up to 5 minutes per day. These minutes need not be consecutive,
+but they must be spent in 1-minute increments. When a creature holds a chisel of excavation and
+casts a spontaneous spell with both the earth descriptor and one or more metamagic feats applied,
+the total level adjustment to the spell is reduced by 1 (to a minimum adjustment of 0).
 
 ### Construction
 

@@ -33,6 +33,6 @@ group = "kineticist-wild-talent"
 
 **Saving throw:** none
 
-Your blast creates supernatural darkness, as per the _[darkness](ref/spell/darkness)_ infusion,
-except it acts as [deeper darkness](ref/spell/deeper-darkness) and counts as a 6th-level darkness
-spell.
+Your blast creates supernatural darkness, as per the _[darkness](ref/kinetic/darkness-infusion)_
+infusion, except it acts as [deeper darkness](ref/spell/deeper-darkness) and counts as a 6th-level
+darkness spell.

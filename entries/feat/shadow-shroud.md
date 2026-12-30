@@ -22,8 +22,8 @@ benefit = "As an immediate action, you can create a shifting haze of darkness ar
 +++
 
 Using a portion of your innate magic, you cloak your body in darkness to evade attacks.\
-**Prerequisites:** [Combat Reflexes](ref/feat/combat-reflexes), darkness racial
-[spell-like ability](ref/umr/spell-like-abilities).\
+**Prerequisites:** [Combat Reflexes](ref/feat/combat-reflexes), [darkness](ref/spell/darkness)
+racial [spell-like ability](ref/umr/spell-like-abilities).\
 **Benefit:** As an immediate action, you can create a shifting haze of darkness around yourself,
 granting you [concealment](ref/rule/concealment) against one attack. The haze dissipates after the
 attack is resolved. You can use this ability once per day, plus one additional time per day when

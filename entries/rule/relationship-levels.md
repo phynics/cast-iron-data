@@ -15,8 +15,8 @@ kind = "none"
 +++
 
 Your **Relationship Level** with an NPC is based on your **Relationship Score,** which can increase
-in play (see Growing Relationships). You gain new benefits when an NPC's relationship with you
-progresses to a new level.
+in play (see [Growing Relationships](ref/rule/growing-relationships)). You gain new benefits when an
+NPC's relationship with you progresses to a new level.
 
 |Relationship Score|Relationship Level|
 | --- | --- |

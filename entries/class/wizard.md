@@ -168,13 +168,13 @@ object cannot be used to cast spells from the wizard's opposition schools (see a
 
 A wizard can add additional magic abilities to his bonded object as if he has the required item
 creation feats and if he meets the level prerequisites of the feat. For example, a wizard with a
-bonded dagger must be at least 5th level to add magic abilities to the dagger (see the Craft Magic
-Arms and Armor feat in Chapter 5). If the bonded object is a wand, it loses its wand abilities when
-its last charge is consumed, but it is not destroyed and it retains all of its bonded object
-properties and can be used to craft a new wand. The magic properties of a bonded object, including
-any magic abilities added to the object, only function for the wizard who owns it. If a bonded
-object's owner dies, or the item is replaced, the object reverts to being an ordinary masterwork
-item of the appropriate type.
+bonded dagger must be at least 5th level to add magic abilities to the dagger (see the
+[Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor) feat in Chapter 5). If the bonded
+object is a wand, it loses its wand abilities when its last charge is consumed, but it is not
+destroyed and it retains all of its bonded object properties and can be used to craft a new wand.
+The magic properties of a bonded object, including any magic abilities added to the object, only
+function for the wizard who owns it. If a bonded object's owner dies, or the item is replaced, the
+object reverts to being an ordinary masterwork item of the appropriate type.
 
 If a bonded object is damaged, it is restored to full hit points the next time the wizard prepares
 his spells. If the object of an arcane bond is lost or destroyed, it can be replaced after 1 week in

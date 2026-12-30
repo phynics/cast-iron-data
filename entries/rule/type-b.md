@@ -16,9 +16,9 @@ kind = "none"
 
 This treasure is made up solely of coins and gemstones, which can generally be traded for their full
 value. The gemstones make up the majority of the value for these rewards. The exact gemstones are
-generated using Table 7-50 (see Generating Gemstones below). Note that you can replace any gemstone
-with a piece of simple jewelry that is one grade lower, or a piece of complex jewelry that is two
-grades lower.
+generated using Table 7-50 (see [Generating Gemstones](ref/rule/generating-gemstones) below). Note
+that you can replace any gemstone with a piece of simple jewelry that is one grade lower, or a piece
+of complex jewelry that is two grades lower.
 
 ### Table 7-4: Type B Treasure, Coins and Gems
 
