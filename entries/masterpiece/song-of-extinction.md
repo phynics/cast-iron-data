@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "artifacts-and-legends"
+page = "49"
 
 [fields]
 kind = "class_option"
@@ -16,8 +17,8 @@ group = "bardic-masterpiece"
 
 ## Song of Extinction (Sing, String, Wind)
 
-**Note:** This masterpiece can only be learned from the
-[Song of Extinction (Music Box)](ref/magic-artifact/song-of-extinction-music-box) artifact.
+**Related artifact:**
+[Song of Extinction (Music Box)](ref/magic-artifact/song-of-extinction-music-box).
 
 The clarion of the end times, this masterpiece is a meticulous cacophony that ends all life.
 

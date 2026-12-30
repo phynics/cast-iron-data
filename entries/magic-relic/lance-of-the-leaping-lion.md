@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-141-last-watch"
+page = "70"
 
 [fields]
 kind = "item"
@@ -19,7 +20,6 @@ caster_level = "15th"
 +++
 
 ::: statblock
-Suitable For: (not given)
 Aura: strong evocation
 Slot: none
 CL: 15th

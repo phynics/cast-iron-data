@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-141-last-watch"
+page = "71"
 
 [fields]
 kind = "item"
@@ -19,7 +20,6 @@ caster_level = "9th"
 +++
 
 ::: statblock
-Suitable For: (not given)
 Aura: moderate evocation
 Slot: armor
 CL: 9th
