@@ -52263,6 +52263,21 @@ path = "json/class_abilities6.json#improved_familiars|section:clockwork-construc
 records = 0
 reason = "1 footnote requiring crafting for a clockwork familiar removed. Bestiary 5 p. 57 gives eligibility and a separate construction recipe. The link retains both (phynics/cast-iron#1345)"
 
+[[excluded]]
+path = "json/magic_artifact3.json#aiudara"
+records = 0
+reason = "1 inline note guessing an aura removed. Elves of Golarion p. 18 describes the gates without assigning an aura (#702)"
+
+[[excluded]]
+path = "json/spells10.json#telekinetic_projectile"
+records = 0
+reason = "1 inline note guessing a target removed. Occult Adventures p. 188 gives the attack in the description without a Target line (#702)"
+
+[[excluded]]
+path = "json/equipment_misc4.json#oar"
+records = 0
+reason = "1 paragraph of website commentary removed. The oar retains its price and weight from Core Rulebook p. 159 (#702)"
+
 [[rejected]]
 path = "json/archetypes_barbarian.json#totem_warrior"
 reason = "converter native exclusion (ref/arc-barbarian/totem-warrior): json/archetypes_barbarian.json#totem_warrior uses compileFrom; recipe expansion is not implemented"

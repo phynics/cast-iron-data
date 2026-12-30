@@ -22,9 +22,6 @@ levels = [
 casting_time = "1 standard action"
 components = "V, S"
 range = "close (25 ft. + 5 ft./2 levels)"
-effects = [
-  { label = "Target", value = "N/A (not listed in spell, assumed one creature or object)" },
-]
 duration = "instantaneous"
 saving_throw = "none"
 spell_resistance = "no"
@@ -41,7 +38,6 @@ Range: close (25 ft. + 5 ft./2 levels)
 Duration: instantaneous
 Saving throw: none
 Spell resistance: no
-Target: N/A (not listed in spell, assumed one creature or object)
 :::
 
 You fling an object weighing up to 5 pounds at the target. You must succeed at a ranged attack (not
