@@ -52318,6 +52318,11 @@ path = "json/magic_relics.json#taldariss_bequeathal"
 records = 0
 reason = "1 inline note on suggested level removed. Pathfinder #141 p. 71 gives no suitability field (#704)"
 
+[[excluded]]
+path = "json/class_ability_druid_companions.json#stag"
+records = 0
+reason = "Omit the inferred speed from the Small companion. Bestiary 4 p. 311 gives no speed in the companion statistics. The adult stag has its own entry. (#709)"
+
 [[rejected]]
 path = "json/archetypes_barbarian.json#totem_warrior"
 reason = "converter native exclusion (ref/arc-barbarian/totem-warrior): json/archetypes_barbarian.json#totem_warrior uses compileFrom; recipe expansion is not implemented"

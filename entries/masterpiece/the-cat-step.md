@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-magic"
+page = "21"
 
 [fields]
 kind = "class_option"
