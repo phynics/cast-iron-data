@@ -58,8 +58,8 @@ Other Gear: padded armor, darts (4), sap, disguise kit, thieves' tools
 Boon: A pickpocket can attempt to steal a small item for the PCs or plant a small item on a target.
 :::
 
-**Cast Iron note.** The printed AC values agree with Archives of Nethys and d20PFSRD.
-Using the listed +3 Dexterity and +1 armor instead gives touch 13 and flat-footed 11.
+**Cast Iron note.** The printed AC values agree with Archives of Nethys and d20PFSRD. Using the
+listed +3 Dexterity and +1 armor instead gives touch 13 and flat-footed 11.
 
 Pickpockets are the bane of the marketplace—innocuous waifs with innocent smiles and deft hands who
 can cut a purse in an eyeblink. Pickpockets could also serve as any of the countless street urchins

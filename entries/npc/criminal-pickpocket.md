@@ -65,8 +65,8 @@ Other Gear: [padded armor](ref/eq-armor/padded), [darts](ref/eq-weapon/dart) (4)
 Boon: A pickpocket can attempt to steal a small item for the PCs or plant a small item on a target.
 :::
 
-**Cast Iron note.** The printed AC values agree with Archives of Nethys and d20PFSRD.
-Using the listed +3 Dexterity and +1 armor instead gives touch 13 and flat-footed 11.
+**Cast Iron note.** The printed AC values agree with Archives of Nethys and d20PFSRD. Using the
+listed +3 Dexterity and +1 armor instead gives touch 13 and flat-footed 11.
 
 ### Description
 
