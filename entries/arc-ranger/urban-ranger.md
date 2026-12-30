@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "advanced-players-guide"
-page = "130"
+page = "129"
 
 [fields]
 kind = "archetype"

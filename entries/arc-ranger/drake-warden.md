@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "legacy-of-dragons"
-page = "24"
+page = "25"
 
 [fields]
 kind = "archetype"

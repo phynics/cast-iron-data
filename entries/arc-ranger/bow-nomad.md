@@ -32,6 +32,7 @@ features = [
 ]
 trades = [
   { replaces = "Wild empathy", feature = "wild-empathy", by = ["twin-bows"] },
+  { alters = "Combat style feat", feature = "combat-style-feat", by = ["combat-style"] },
   { replaces = "Endurance", feature = "endurance", by = ["agile-maneuvers"] },
   { replaces = "Favored terrain", feature = "favored-terrain", by = ["trick-shot"] },
   { replaces = "Camouflage", feature = "camouflage", by = ["focused-fire"] },
