@@ -46,7 +46,7 @@ Wards\
 >
 > #### Cleric, Inquisitor, Oracle, Warpriest
 >
-> - [Tail Strike](ref/spell/tail-strike) can be prepared as a 4th-level spell
+> - Add [Tail Strike](ref/spell/tail-strike) to your class spell list as a 4th-level spell.
 
 ###### ^1^ {#footnote-a}
 

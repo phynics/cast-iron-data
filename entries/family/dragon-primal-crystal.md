@@ -16,12 +16,15 @@ kind = "none"
 
 **Family:** [Primal Dragon](ref/family/dragon-primal)
 
+**Tremorsense.** The printed table and young example give this sense at young age. The Bestiary 2
+errata for page 98 specify that it begins at juvenile age (30 ft.).
+
 |Age Category|Special Abilities|Caster Level|
 | --- | --- | --- |
 |Wyrmling|Immunity to sonic, razor sharp|-|
 |Very young|Color spray|-|
-|Young|[Tremorsense](ref/umr/tremorsense)|-|
-|Juvenile|Glitterdust|-|
+|Young|-|-|
+|Juvenile|Glitterdust, [tremorsense](ref/umr/tremorsense) 30 ft.|-|
 |Young adult|DR 5/magic, [spell resistance](ref/rule/spell-resistance)|-|
 |Adult|Frightful presence, rainbow pattern|1st|
 |Mature adult|DR 10/magic|3rd|

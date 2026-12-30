@@ -103,9 +103,9 @@ feet with an onslaught of telepathic whispering consisting of dark temptations a
 promises that can drive victims mad. If a creature begins its turn within the area of a wisagatcak's
 insidious whispers, it must succeed at a DC 23 Will save or take 1 point of Wisdom damage. Once a
 creature takes 4 points of Wisdom damage from insidious whispers (from one or multiple overlapping
-auras), it becomes afflicted with paranoia. A character suffering from paranoia is immune to further
-Wisdom damage from insidious whispers. This is a mind-affecting insanity effect. The save DC is
-Charisma-based.
+auras), it becomes afflicted with [paranoia](ref/madness/paranoid) (Horror Adventures 185). A
+character suffering from paranoia is immune to further Wisdom damage from insidious whispers. This
+is a mind-affecting insanity effect. The save DC is Charisma-based.
 
 **Ravage Flesh (Su)** If a wisagatcak hits a target with at least three of its attacks, it can
 attempt to rake the foe. Once a wisagatcak has raked a foe, it can automatically attempt to rake

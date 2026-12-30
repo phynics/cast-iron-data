@@ -8,6 +8,9 @@ tags = ["tiny"]
 provenance = [
   { dataset = "psrd-data", record = "pfsrd://Bestiary 2/Monsters/Dragon/Primal/Crystal/Dragon/Primal/Crystal", path = "bestiary_2/creature/dragon_primal_crystal.json" },
 ]
+[[sources]]
+publication = "bestiary-2"
+page = "98"
 
 [fields]
 kind = "creature"
@@ -84,6 +87,14 @@ Ability Type: Extraordinary
 Crystal dragons do not gain [tremorsense](ref/umr/tremorsense) until juvenile age (30 ft.),
 improving at adult (60 ft.) and old (120 ft.).
 
+**Tremorsense.** The printed table and young example give this sense at young age. The Bestiary 2
+errata for page 98 specify that it begins at juvenile age (30 ft.).
+
+Examples from the [crystal dragon family](ref/family/dragon-primal-crystal) include the
+[young](ref/monster/dragon-primal-crystal-young-crystal-dragon),
+[adult](ref/monster/dragon-primal-crystal-adult-crystal-dragon), and
+[ancient](ref/monster/dragon-primal-crystal-ancient-crystal-dragon) dragon.
+
 ## Table: Crystal Special Abilities {#table-crystal-special-abilities}
 
 ::: table
@@ -108,12 +119,12 @@ body = [
   ],
   [
     { text = "Young" },
-    { text = "[Tremorsense](ref/umr/tremorsense)" },
+    { text = "—" },
     { text = "—" },
   ],
   [
     { text = "Juvenile" },
-    { text = "_[Glitterdust](ref/spell/glitterdust)_" },
+    { text = "_[Glitterdust](ref/spell/glitterdust)_, [tremorsense](ref/umr/tremorsense) 30 ft." },
     { text = "—" },
   ],
   [

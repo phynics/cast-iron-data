@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "psychic-anthology"
-page = "12"
+page = "12-15"
 
 [fields]
 kind = "archetype"
@@ -47,6 +47,12 @@ At 1st level, an outer channeler chooses one outsider subtype from among those l
 Outsider Spirits section on pages 13–15. His alignment must be within one step of the outsider's
 alignment in order to choose it, and once chosen it cannot be changed. Instead of channeling
 spirits, an outer channeler invokes outsiders of his chosen subtype during his seance.
+
+Choose from [aeon](ref/spirit/aeon), [agathion](ref/spirit/agathion), [angel](ref/spirit/angel),
+[archon](ref/spirit/archon), [azata](ref/spirit/azata), [daemon](ref/spirit/daemon),
+[demon](ref/spirit/demon), [devil](ref/spirit/devil), or [psychopomp](ref/spirit/psychopomp). The GM
+can change the pairings or substitute another outsider of the chosen subtype. Outsiders that can
+serve as improved familiars and those of CR 20 or higher usually decline the call.
 
 Each subtype lists six outsiders that, when invoked, provide the outer channeler with the same
 benefits as the outsider's associated spirit. For example, an outer channeler with

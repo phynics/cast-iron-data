@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "faction-guide"
-page = "10"
+page = "10-11"
 
 [fields]
 kind = "none"
@@ -34,6 +34,9 @@ mission involves freeing halfling slaves, a PC earns PA for completing the missi
 freeing the slaves.
 
 ### Resources
+
+A barn is a daytime hiding place for people escaping slavery. A row is the route between two such
+hiding places.
 
 **1 TPA:** Find a hidden location along a known row marked by a bellflower that contains enough
 trail rations and water for up to 10 people for a week. Finding this cache requires a DC 10 Survival
