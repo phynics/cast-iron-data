@@ -13,14 +13,14 @@ page = "89"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "200 gp"
+price = "205 gp"
 weight = "15 lbs."
 +++
 
 ## Royal outfit
 
 ::: statblock
-Price: 200 gp
+Price: 205 gp
 Weight: 15 lbs.
 Category: Clothing
 :::
@@ -33,7 +33,7 @@ accoutrements.
 
 ::: statblock
 title = "Tear-away clothing"
-Price: +5 gp
+Breakdown: 200 gp for the outfit plus 5 gp for tear-away seams, included above
 Weight: -
 Category: Clothing
 :::

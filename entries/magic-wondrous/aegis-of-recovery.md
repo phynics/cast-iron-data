@@ -38,13 +38,7 @@ bonus does not help against initial saving throws against such effects. Should t
 below 0 hit points, the _aegis_ heals the wearer for 2d8+3 points of damage and then crumbles to
 dust.
 
-A **greater aegis of recovery** has a thick medallion that is typically carved with the image of
-bared fangs or a poisoned dagger. It functions as an _aegis of recovery,_ except it grants the
-wearer a +5 resistance bonus on all saving throws to recover from a continuing effect, such as
-ongoing poison damage, daily saving throws against a disease, a
-_[hold person](ref/spell/hold-person)_ spell, or lingering damage from an attack. Should the wearer
-drop below 0 hit points, the _greater aegis of recovery_ heals the wearer for 5d8+7 points of damage
-and then crumbles to dust.
+See also [Greater Aegis of Recovery](ref/magic-wondrous/aegis-of-recovery-greater).
 
 ### Construction
 

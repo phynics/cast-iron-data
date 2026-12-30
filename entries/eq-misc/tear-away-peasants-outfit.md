@@ -13,14 +13,14 @@ page = "89"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "1 sp"
+price = "51 sp"
 weight = "2 lbs."
 +++
 
 ## Peasant's outfit
 
 ::: statblock
-Price: 1 sp
+Price: 51 sp
 Weight: 2 lbs.
 Category: Clothing
 :::
@@ -32,7 +32,7 @@ feet.
 
 ::: statblock
 title = "Tear-away clothing"
-Price: +5 gp
+Breakdown: 1 sp for the outfit plus 5 gp for tear-away seams, included above
 Weight: -
 Category: Clothing
 :::

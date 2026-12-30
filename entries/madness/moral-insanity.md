@@ -34,7 +34,7 @@ desires. The impact of moral insanity must be roleplayed, although not all playe
 or interesting to play such a character. In such cases, the GM should assume control of the
 character whenever the madness is dominant. Evil characters can't gain this madness.
 
-### Psychosis (original rules version)
+### Psychosis (original rules version) {#sec-psychosis-original-rules-version}
 
 ::: statblock
 Type: insanity

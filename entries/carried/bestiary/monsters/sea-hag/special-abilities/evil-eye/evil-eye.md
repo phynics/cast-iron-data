@@ -21,5 +21,9 @@ Type: curse
 Contracted: gaze
 Save: Will DC 14.
 Frequency: 1/day
-Effect: staggered (or fall comatose if already under the effects of the evil eye).
+Effect: staggered.
 :::
+
+If the [sea hag](ref/monster/hag-sea-hag) uses its evil eye on a creature already under this curse,
+the creature must succeed at a DC 14 Fortitude save or fall into a coma for 3 days. Each day of the
+coma, the creature must succeed at a DC 14 Fortitude save or die.

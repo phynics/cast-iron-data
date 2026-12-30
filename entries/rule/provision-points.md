@@ -14,11 +14,11 @@ page = "23"
 kind = "none"
 +++
 
-The basic rules for [starvation and thirst](ref/rule/starvation-and-thirst) can be found on in the
-basic rules. The resources the PCs and their followers need to survive are abstracted throughout
-this adventure as **Provision Points.** One Provision Point sustains a person for 1 day and consists
-of a half-gallon of fluid (clean water, or ale, broth, cider, goat's milk, or sheep's milk) and 3 to
-5 pounds of stable food (apples, berries, bread, dried boar, dried venison, hard cheese, mushrooms,
+See [Starvation and Thirst](ref/rule/starvation-and-thirst) in the _Core Rulebook_ (pp. 444–445).
+The resources the PCs and their followers need to survive are abstracted throughout this adventure
+as **Provision Points.** One Provision Point sustains a person for 1 day and consists of a
+half-gallon of fluid (clean water, or ale, broth, cider, goat's milk, or sheep's milk) and 3 to 5
+pounds of stable food (apples, berries, bread, dried boar, dried venison, hard cheese, mushrooms,
 nuts, pickled vegetables, and smoked trout). The PCs' followers carry their resources in a
 hodgepodge of bottles, jars, and satchels stuffed into improvised backpacks. Each Provision Point of
 resources weighs about 10 pounds. Together one trail ration and a waterskin also translate to 1

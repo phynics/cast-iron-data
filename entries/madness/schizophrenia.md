@@ -33,7 +33,7 @@ peak of symptoms including hallucinations and delusions. Each time a character a
 madness finds himself in a stressful situation (such as combat), he must succeed at a Will saving
 throw or become [confused](ref/misc/confused) for 1d6 rounds.
 
-### Schizophrenia (original rules version)
+### Schizophrenia (original rules version) {#sec-schizophrenia-original-rules-version}
 
 ::: statblock
 Type: insanity

@@ -28,3 +28,6 @@ This includes a [backpack](ref/eq-misc/backpack), a [bedroll](ref/eq-misc/bedrol
 [iron pot](ref/eq-misc/pot-iron), [mess kit](ref/eq-misc/mess-kit), [rope](ref/eq-misc/rope-50-ft),
 [torches](ref/eq-misc/torch) (10), [trail rations](ref/eq-misc/trail-rations) (5 days), and a
 [waterskin](ref/eq-misc/waterskin).
+
+A kit made for a Small character weighs about three-quarters as much. Its containers hold
+one-quarter as much.

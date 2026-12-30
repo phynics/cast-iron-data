@@ -20,7 +20,9 @@ kind = "none"
 
 A skilled artificer can revitalize a ruined construct by jury-rigging the pieces left intact. The
 patchwork nature of a recycled construct renders it fragile and leaves key circuitry exposed.
-reducing its bonus hit points by 5.
+
+The [sample gearsman](ref/monster/recycled-gearsman) lost 5 bonus hit points to a glitch during
+construction.
 
 "Recycled construct" is an acquired template that can be added to a [construct](ref/type/construct)
 with 3 or more Hit Dice made predominantly of solid material. A recycled construct uses all the base

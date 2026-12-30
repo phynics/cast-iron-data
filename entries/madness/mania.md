@@ -33,7 +33,7 @@ behavior). The GM determines the exact nature of the mania, but it should have s
 the madness's impetus and be respectful to the narrative sensibilities and maturity of the player
 and the group.
 
-### Mania/Phobia (original rules version)
+### Mania/Phobia (original rules version) {#sec-mania-phobia-original-rules-version}
 
 ::: statblock
 Type: insanity

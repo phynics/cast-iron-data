@@ -8705,10 +8705,6 @@ title = "Amulet of Hidden Strength"
 entry = "ref/magic-wondrous/amulet-of-hidden-strength"
 
 [[books.chapters.children.children.children]]
-title = "Greater Aegis of Recovery"
-entry = "ref/magic-wondrous/aegis-of-recovery-greater"
-
-[[books.chapters.children.children.children]]
 title = "Amulet of Magecraft"
 entry = "ref/magic-wondrous/amulet-of-magecraft"
 

@@ -2196,7 +2196,7 @@ rival-guide	ref/racial-trait/dwarf/languages	racial_trait	Languages	10	17	family
 rival-guide	ref/racial-trait/dwarf/medium	racial_trait	Medium	10	17	family-leak	printed		none	40	6,7,8,9,12	parent	ref/race/dwarf(title)	yes				remove	35-36	race-section-read-no-trait	standard-racial-trait	done			yes			
 rival-guide	ref/racial-trait/dwarf/slow-and-steady	racial_trait	Slow and Steady	10	17	family-leak	absent		none	0		parent	ref/race/dwarf(title)	yes				remove	35	race-section-read-no-trait	standard-racial-trait	done			yes			
 rival-guide	ref/racial-trait/dwarf/stability	racial_trait	Stability	10	17	family-leak	absent		none	0		parent	ref/race/dwarf(title)	yes				remove	35	race-section-read-no-trait	standard-racial-trait	done			yes			
-rival-guide	ref/magic-wondrous/aegis-of-recovery-greater	item	Greater Aegis of Recovery	2	2	review	body	5	row	0								keep	5	page-confirmed	single-entry	done			yes		no	
+rival-guide	ref/magic-wondrous/aegis-of-recovery-greater	item	Greater Aegis of Recovery	2	2	review	body	5	row	0								remove	none	wrong-credit-invalidated	single-entry	done			yes		no	
 rival-guide	ref/racial-trait/dwarf/stonecunning	racial_trait	Stonecunning	9	11	weak	weak		none	1	35	parent	ref/race/dwarf(title)	yes				remove	35-36	race-section-read-no-trait	standard-racial-trait	done			yes			
 rival-guide	ref/racial-trait/dwarf/weapon-familiarity	racial_trait	Weapon Familiarity	10	13	weak	weak		none	1	13	parent	ref/race/dwarf(title)	yes				remove	35-36	race-section-read-no-trait	standard-racial-trait	done			yes			
 second-darkness-players-guide	ref/trait/daring-doomsayer	trait	Daring Doomsayer	2	2	uncited	no-pdf		none	0								remove	14-15	whole-book-absent	single-entry	done			yes			

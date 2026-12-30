@@ -31,3 +31,6 @@ This kit includes a [backpack](ref/eq-misc/backpack), a [bedroll](ref/eq-misc/be
 [spell component pouch](ref/eq-misc/spell-component-pouch), [torches](ref/eq-misc/torch) (10),
 [trail rations](ref/eq-misc/trail-rations) (5 days), a [waterskin](ref/eq-misc/waterskin), and a
 [wooden holy symbol](ref/eq-misc/wooden-holy-symbol).
+
+A kit made for a Small character weighs about three-quarters as much. Its containers hold
+one-quarter as much.

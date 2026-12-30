@@ -16,14 +16,14 @@ page = "67"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "8 gp"
+price = "13 gp"
 weight = "7 lbs."
 +++
 
 ## Cold-weather outfit
 
 ::: statblock
-Price: 8 gp
+Price: 13 gp
 Weight: 7 lbs.
 Category: Clothing
 :::
@@ -36,7 +36,7 @@ to [cold weather](ref/rule/cold-dangers).
 
 ::: statblock
 title = "Tear-away clothing"
-Price: +5 gp
+Breakdown: 8 gp for the outfit plus 5 gp for tear-away seams, included above
 Weight: -
 Category: Clothing
 :::

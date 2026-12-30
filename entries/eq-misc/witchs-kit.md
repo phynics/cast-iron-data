@@ -30,3 +30,6 @@ This kit includes a [backpack](ref/eq-misc/backpack), a [bedroll](ref/eq-misc/be
 [mess kit](ref/eq-misc/mess-kit), [soap](ref/eq-misc/soap), a
 [spell component pouch](ref/eq-misc/spell-component-pouch), [torches](ref/eq-misc/torch) (10),
 [trail rations](ref/eq-misc/trail-rations) (5 days), and a [waterskin](ref/eq-misc/waterskin).
+
+A kit made for a Small character weighs about three-quarters as much. Its containers hold
+one-quarter as much.

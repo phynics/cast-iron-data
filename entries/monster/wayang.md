@@ -74,10 +74,10 @@ Per day: 1/day: ghost sound (DC 11), pass without trace, ventriloquism (DC 12)
 :::
 
 ::: statblock
-title = "Spell-Like Abilities"
+title = "Arcane School Spell-Like Abilities"
 Caster level: 1
 Concentration: +4
-Per day: 6/day: _[blinding ray](ref/spell/blinding-ray)_
+Per day: 6/day: _[blinding ray](ref/arcaneschool/illusion#blinding-ray)_
 :::
 
 ::: statblock

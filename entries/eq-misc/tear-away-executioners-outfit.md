@@ -13,14 +13,14 @@ page = "20"
 [fields]
 kind = "item"
 category = "Miscellaneous Equipment"
-price = "5 gp"
+price = "10 gp"
 weight = "8 lbs."
 +++
 
 ## Executioner's outfit
 
 ::: statblock
-Price: 5 gp
+Price: 10 gp
 Weight: 8 lbs.
 Category: Clothing
 :::
@@ -33,7 +33,7 @@ ragged and stained to appear all the more threatening.
 
 ::: statblock
 title = "Tear-away clothing"
-Price: +5 gp
+Breakdown: 5 gp for the outfit plus 5 gp for tear-away seams, included above
 Weight: -
 Category: Clothing
 :::
