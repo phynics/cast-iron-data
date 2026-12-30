@@ -11,10 +11,10 @@ publication = "demon-hunters-handbook"
 page = "18"
 [[sources]]
 publication = "adventurers-armory"
-page = "19"
+page = "20"
 [[sources]]
 publication = "ultimate-equipment"
-page = "77"
+page = "77, 79"
 
 [fields]
 kind = "item"

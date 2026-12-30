@@ -8,6 +8,9 @@ tags = ["item"]
 provenance = [
   { dataset = "psrd-data", record = "pfsrd://Ultimate Equipment/Rules/Gear/Lodging and Services/Hireling", path = "ultimate_equipment/item/hireling.json" },
 ]
+[[sources]]
+publication = "ultimate-equipment"
+page = "98-99"
 
 [fields]
 kind = "item"
@@ -15,7 +18,7 @@ category = "Lodging and Services"
 price = "1 sp-3 sp per day"
 attributes = [
   { label = "Gear Type", value = "Item" },
-  { label = "Untrainted: Price", value = "1 sp per day" },
+  { label = "Untrained: Price", value = "1 sp per day" },
   { label = "Trained: Price", value = "3 sp per day" },
 ]
 +++
@@ -23,7 +26,7 @@ attributes = [
 ::: statblock
 Price: 1 sp-3 sp per day
 Gear Type: Item
-Untrainted\: Price: 1 sp per day
+Untrained\: Price: 1 sp per day
 Trained\: Price: 3 sp per day
 :::
 

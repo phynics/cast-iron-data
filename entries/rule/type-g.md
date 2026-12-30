@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-equipment"
-page = "366"
+page = "366-367"
 
 [fields]
 kind = "none"
@@ -16,41 +16,40 @@ kind = "none"
 
 Treasure of this type represents the typical gear that might be carried by a spellcasting creature.
 These rewards include coins only if needed to round out the total value to an easily used number.
-The individual items included are determined by referring to other tables in this section. The
-specific table used is specified by the reward.
+Roll each item on the indicated Ultimate Equipment table.
 
 ### Table 7-9: Type G Treasure, Spellcaster Gear
 
 |Value|Reward|
 | --- | --- |
-|50 gp|2d4 × 10 sp, 2d4 gp, lesser minor potion|
-|75 gp|2d4 gp, lesser minor potion, lesser minor scroll|
-|100 gp|Lesser minor potion, two lesser minor scrolls|
-|150 gp|Lesser minor scroll, greater minor scroll|
-|200 gp|Two lesser minor potions, greater minor scroll|
-|250 gp|Two greater minor scrolls|
-|500 gp|Three lesser minor potions, three greater minor scrolls|
-|750 gp|Greater minor potion, lesser minor wand|
-|1,000 gp|7d6 gp, three greater minor scrolls, lesser minor wand|
-|1,500 gp|3d6 × 10 gp, Lesser medium potion, lesser medium scroll, lesser minor wand|
-|2,000 gp|2d4 × 10 gp, masterwork weapon, two lesser medium scrolls, lesser minor wand|
-|2,500 gp|Two greater medium potions, greater minor wand|
-|3,000 gp|Greater medium potion, two lesser medium scrolls, greater minor wand|
-|4,000 gp|Lesser minor wondrous item, greater medium potion, greater minor wand|
-|5,000 gp|Lesser minor ring, lesser minor wondrous item, two lesser medium scrolls|
-|6,000 gp|Lesser minor ring, lesser minor wondrous item, greater medium potion, greater minor wand|
-|7,500 gp|Two greater medium potions, lesser minor scroll, lesser medium wand|
-|10,000 gp|Lesser minor ring, lesser minor wondrous item, lesser medium wand|
-|12,500 gp|Lesser minor ring, greater minor wondrous item, two greater medium scrolls, two greater minor wands|
-|15,000 gp|Lesser minor ring, lesser medium rod, lesser medium wand|
-|20,000 gp|Greater minor ring, greater minor wondrous item, greater medium potion, two greater medium scrolls, lesser medium wand|
-|25,000 gp|Lesser minor ring, lesser medium wand, greater medium wand, greater minor wondrous item|
-|30,000 gp|Greater minor ring, lesser medium wondrous item, lesser major scroll, greater medium wand|
-|40,000 gp|Lesser minor weapon, lesser medium staff, greater medium rod, two lesser minor wondrous items, lesser medium wand|
-|50,000 gp|Greater minor ring, two lesser medium wondrous items, lesser major potion, three greater medium scrolls, lesser major wand|
-|60,000 gp|Lesser medium staff, greater medium rod, greater medium wondrous item, greater medium potion, two lesser major scrolls, lesser medium wand|
-|75,000 gp|Lesser minor weapon, greater medium staff, greater medium wondrous item, three greater major scrolls, greater major wand|
-|100,000 gp|Lesser major ring, greater medium rod, lesser major staff, lesser major scroll, greater medium wand|
+|50 gp|2d4 × 10 sp, 2d4 gp, lesser minor potion (7–14)|
+|75 gp|2d4 gp, lesser minor potion (7–14), lesser minor scroll (7–20)|
+|100 gp|Lesser minor potion (7–14), two lesser minor scrolls (7–20)|
+|150 gp|Lesser minor scroll (7–20), greater minor scroll (7–20)|
+|200 gp|Two lesser minor potions (7–14), greater minor scroll (7–20)|
+|250 gp|Two greater minor scrolls (7–20)|
+|500 gp|Three lesser minor potions (7–14), three greater minor scrolls (7–20)|
+|750 gp|Greater minor potion (7–14), lesser minor wand (7–42)|
+|1,000 gp|7d6 gp, three greater minor scrolls (7–20), lesser minor wand (7–42)|
+|1,500 gp|3d6 × 10 gp, Lesser medium potion (7–14), lesser medium scroll (7–20), lesser minor wand (7–42)|
+|2,000 gp|2d4 × 10 gp, masterwork weapon (7–13), two lesser medium scrolls (7–20), lesser minor wand (7–42)|
+|2,500 gp|Two greater medium potions (7–14), greater minor wand (7–42)|
+|3,000 gp|Greater medium potion (7–14), two lesser medium scrolls (7–20), greater minor wand (7–42)|
+|4,000 gp|Lesser minor wondrous item (5–1), greater medium potion (7–14), greater minor wand (7–42)|
+|5,000 gp|Lesser minor ring (4–1), lesser minor wondrous item (5–1), two lesser medium scrolls (7–20)|
+|6,000 gp|Lesser minor ring (4–1), lesser minor wondrous item (5–1), greater medium potion (7–14), greater minor wand (7–42)|
+|7,500 gp|Two greater medium potions (7–14), lesser minor scroll (7–20), lesser medium wand (7–42)|
+|10,000 gp|Lesser minor ring (4–1), lesser minor wondrous item (5–1), lesser medium wand (7–42)|
+|12,500 gp|Lesser minor ring (4–1), greater minor wondrous item (5–1), two greater medium scrolls (7–20), two greater minor wands (7–42)|
+|15,000 gp|Lesser minor ring (4–1), lesser medium rod (4–2), lesser medium wand (7–42)|
+|20,000 gp|Greater minor ring (4–1), greater minor wondrous item (5–1), greater medium potion (7–14), two greater medium scrolls (7–20), lesser medium wand (7–42)|
+|25,000 gp|Lesser minor ring (4–1), lesser medium wand (7–42), greater medium wand (7–42), greater minor wondrous item (5–1)|
+|30,000 gp|Greater minor ring (4–1), lesser medium wondrous item (5–1), lesser major scroll (7–20), greater medium wand (7–42)|
+|40,000 gp|Lesser minor weapon (3–7), lesser medium staff (4–6), greater medium rod (4–2), two lesser minor wondrous items (5–1), lesser medium wand (7–42)|
+|50,000 gp|Greater minor ring (4–1), two lesser medium wondrous items (5–1), lesser major potion (7–14), three greater medium scrolls (7–20), lesser major wand (7–42)|
+|60,000 gp|Lesser medium staff (4–6), greater medium rod (4–2), greater medium wondrous item (5–1), greater medium potion (7–14), two lesser major scrolls (7–20), lesser medium wand (7–42)|
+|75,000 gp|Lesser minor weapon (3–7), greater medium staff (4–6), greater medium wondrous item (5–1), three greater major scrolls (7–20), greater major wand (7–42)|
+|100,000 gp|Lesser major ring (4–1), greater medium rod (4–2), lesser major staff (4–6), lesser major scroll (7–20), greater medium wand (7–42)|
 
 ::: entry-link
 target = "ref/rule/type-g-rods"
