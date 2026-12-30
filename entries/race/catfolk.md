@@ -229,6 +229,11 @@ Add a +1/2 bonus on Bluff checks to feint and Sleight of Hands checks to pickpoc
 **Sources:** Blood of the Beast pg 4\
 Add 1/6 to the shaman's class level for the purpose of determining the effects of one hex.
 
+### Shifter {#shifter}
+
+**Sources:** Wilderness Origins pg 8\
+Add 1/5 to the damage dealt when using the shifter claws ability.
+
 ### Slayer {#slayer}
 
 **Sources:** Blood of the Beast pg 4\

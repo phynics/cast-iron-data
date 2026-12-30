@@ -214,6 +214,11 @@ Add +1/3 to initiative checks in one of the ranger's favored terrains.
 **Sources:** Advanced Race Guide pg 104\
 Add a +1/2 bonus on Bluff checks to feint and pass secret messages.
 
+### Shifter {#shifter}
+
+**Sources:** Wilderness Origins pg 8\
+Add a +1/2 bonus on Climb checks.
+
 ### Sorcerer {#sorcerer}
 
 **Sources:** Advanced Race Guide pg 104\

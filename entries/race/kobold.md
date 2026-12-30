@@ -164,6 +164,11 @@ to allies. All selected creatures must be of the same type.
 
 Add +1/2 to the rogue's trap sense bonus to AC.
 
+### Shifter {#shifter}
+
+**Sources:** Wilderness Origins pg 8\
+Add a +1/4 bonus on Stealth checks while in the shifter's minor or major form.
+
 ### Sorcerer {#sorcerer}
 
 Choose acid, cold, electricity, or fire damage. Add +1/2 point of the chosen energy damage to spells

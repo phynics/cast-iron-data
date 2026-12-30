@@ -227,6 +227,11 @@ animal companion, the new animal companion gains this bonus.
 **Sources:** Advanced Race Guide pg 151\
 Add a +1/2 bonus on Escape Artist checks.
 
+### Shifter {#shifter}
+
+**Sources:** Wilderness Origins pg 8\
+Add a +1 bonus on wild empathy checks to influence animals and magical beasts that live underground.
+
 ### Spiritualist {#spiritualist}
 
 **Sources:** Blood of the Beast pg 20\

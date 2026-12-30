@@ -317,6 +317,11 @@ that ability on herself.
 
 Add +1/2 to sneak attack damage dealt to creatures with the outsider type.
 
+### Shifter {#shifter}
+
+**Sources:** Wilderness Origins pg 8\
+Add a +1 bonus on wild empathy checks to improve the attitude of fiendish creatures.
+
 ### Sorcerer {#sorcerer}
 
 Add +1/2 to the number of times per day a sorcerer can use the corrupting touch infernal bloodline

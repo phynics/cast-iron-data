@@ -206,6 +206,11 @@ Add a +1/2 bonus on Stealth checks while in forests and swamps.
 Add one spell from the druid spell list to the shaman's spell list. This spell must be at least 1
 level lower than the highest-level spell the shaman can cast.
 
+### Shifter {#shifter}
+
+**Sources:** Wilderness Origins pg 8\
+Add a +1 bonus on Knowledge (nature) checks relating to plants and flying animals.
+
 ### Skald {#skald}
 
 **Sources:** Ultimate Wilderness pg 10\

@@ -172,6 +172,12 @@ subtype.
 Add +1 to the monk's CMD when resisting a grapple and +1/3 to the number of stunning attacks he can
 attempt per day.
 
+### Shifter {#shifter}
+
+**Sources:** Wilderness Origins pg 8\
+Add a +1 bonus on wild empathy checks to influence animals and magical beasts with the aquatic
+subtype.
+
 ### Sorcerer {#sorcerer}
 
 Add a +1 bonus on caster level checks to cast spells underwater.
