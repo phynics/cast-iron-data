@@ -32,7 +32,8 @@ gong is struck softly, it emits a clear and pleasing tone that instantly focuses
 thoughts and mental energy. If the creature striking the gong has a ki pool and worships
 [Irori](ref/faith/irori), she regains 1 ki point. This use expends the power within the gong.
 
-**Channel focus.** This item serves as a divine focus for the listed faith. A character with
-[channel energy](ref/ability/channel-energy) can spend one use solely to activate it. Unless the
-item says otherwise, any member of that faith can use it once activated. The focus is reusable and
-has no magical aura or abilities while inactive.
+**Channel focus.** Access to this focus requires good standing with your deity. This item serves as
+a divine focus for the listed faith. A character with [channel energy](ref/ability/channel-energy)
+can spend one use solely to activate it. Unless the item says otherwise, any member of that faith
+can use it once activated. The focus is reusable and has no magical aura or abilities while
+inactive.

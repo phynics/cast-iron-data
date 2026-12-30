@@ -33,7 +33,8 @@ negative energy) bonus on her next disarm or trip combat maneuver with the whip.
 to the number of dice of the activating cleric's [channel energy](ref/ability/channel-energy)
 ability. The whip remains charged until its magic is used or 1 hour has passed.
 
-**Channel focus.** This item serves as a divine focus for the listed faith. A character with
-[channel energy](ref/ability/channel-energy) can spend one use solely to activate it. Unless the
-item says otherwise, any member of that faith can use it once activated. The focus is reusable and
-has no magical aura or abilities while inactive.
+**Channel focus.** Access to this focus requires good standing with your deity. This item serves as
+a divine focus for the listed faith. A character with [channel energy](ref/ability/channel-energy)
+can spend one use solely to activate it. Unless the item says otherwise, any member of that faith
+can use it once activated. The focus is reusable and has no magical aura or abilities while
+inactive.

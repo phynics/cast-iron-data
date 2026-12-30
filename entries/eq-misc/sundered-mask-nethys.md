@@ -36,7 +36,8 @@ living or undead. This healing does not prevent the wearer from dying because of
 and is mainly used to provide instant healing when a cleric is occupied or can only channel a
 harmful kind of energy. The mask remains charged until it heals someone or 24 hours pass.
 
-**Channel focus.** This item serves as a divine focus for the listed faith. A character with
-[channel energy](ref/ability/channel-energy) can spend one use solely to activate it. Unless the
-item says otherwise, any member of that faith can use it once activated. The focus is reusable and
-has no magical aura or abilities while inactive.
+**Channel focus.** Access to this focus requires good standing with your deity. This item serves as
+a divine focus for the listed faith. A character with [channel energy](ref/ability/channel-energy)
+can spend one use solely to activate it. Unless the item says otherwise, any member of that faith
+can use it once activated. The focus is reusable and has no magical aura or abilities while
+inactive.

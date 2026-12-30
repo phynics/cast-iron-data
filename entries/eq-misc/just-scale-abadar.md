@@ -34,7 +34,8 @@ speak to the intended target as part of the skill check. The item remains activa
 until it has been used to influence a number of creatures equal to 1/2 the effective cleric level of
 the person who activated it.
 
-**Channel focus.** This item serves as a divine focus for the listed faith. A character with
-[channel energy](ref/ability/channel-energy) can spend one use solely to activate it. Unless the
-item says otherwise, any member of that faith can use it once activated. The focus is reusable and
-has no magical aura or abilities while inactive.
+**Channel focus.** Access to this focus requires good standing with your deity. This item serves as
+a divine focus for the listed faith. A character with [channel energy](ref/ability/channel-energy)
+can spend one use solely to activate it. Unless the item says otherwise, any member of that faith
+can use it once activated. The focus is reusable and has no magical aura or abilities while
+inactive.

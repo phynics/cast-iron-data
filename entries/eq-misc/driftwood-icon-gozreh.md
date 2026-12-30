@@ -31,7 +31,8 @@ This is a hand-carved icon of a human figure. When the icon is activated and a f
 the niche, the icon grants the bearer a +1 luck bonus to Armor Class for 1 hour, but only against
 ranged attacks.
 
-**Channel focus.** This item serves as a divine focus for the listed faith. A character with
-[channel energy](ref/ability/channel-energy) can spend one use solely to activate it. Unless the
-item says otherwise, any member of that faith can use it once activated. The focus is reusable and
-has no magical aura or abilities while inactive.
+**Channel focus.** Access to this focus requires good standing with your deity. This item serves as
+a divine focus for the listed faith. A character with [channel energy](ref/ability/channel-energy)
+can spend one use solely to activate it. Unless the item says otherwise, any member of that faith
+can use it once activated. The focus is reusable and has no magical aura or abilities while
+inactive.
