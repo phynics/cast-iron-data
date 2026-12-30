@@ -152,12 +152,74 @@ its contents and any proposed host have been reviewed.
   p. 70 and the Stormborn entry spell the mutation name Aerial. Keep the existing
   Stormborn heading anchor so saved links still work.
 
-The two indexes below combine material from several books. These checks identify sources
-for individual rows. They do not establish that a book prints the assembled index.
+These indexes combine material from several books. The citations identify the passages
+behind each row. They do not establish that a book prints the assembled index.
 
-* Sorcerer Bloodlines. See *Blood of Fiends* p. 29 for Daemon, *Advanced Race Guide*
-  pp. 75 and 134 for Imperious and Kobold Sorcerer, and *Blood of Angels* for Martyred.
-  *People of the River* pairs Martyred with Retribution. The page numbers for the last
-  two books still need confirmation against printed folios.
-* Hellknight Orders. *Path of the Hellknight* pp. 52–55 describe the seven minor orders
-  from Coil through Wall. The wording of the short summaries still needs a source check.
+## Hellknight Orders index
+
+[Data #726](https://github.com/phynics/cast-iron-data/issues/726)
+
+The fourteen descriptions in the earlier index match the
+[Pf Data record](https://github.com/jasontankapps/pathfinder-data-1-e/blob/08ea71f24375908d0190c822fd1fd080797667a9/json/class_abilities2.json)
+and the [Archives of Nethys index](https://aonprd.com/HellknightOrders.aspx) after
+normalizing case and punctuation. Neither index establishes who wrote those summaries.
+The comparison with *Inner Sea World Guide* and *Path of the Hellknight* found no complete
+match for any of them. We replaced the descriptions with short reading aids based on the
+individual orders. The entry keeps the imported record reference, order links and sequence.
+
+* *Inner Sea World Guide* p. 279 provides class context. See *Path of the Hellknight*
+  pp. 6 and 62 for disciplines and the reckoning for Hellknight Obedience.
+* *Path of the Hellknight* describes Chain, Gate, Godclaw, Nail, Pyre, Rack and Scourge
+  on pp. 10, 16, 22, 28, 34, 40 and 46 respectively.
+* The same book covers Coil on p. 52, Crux and Glyph on p. 53, Pike and Scar on p. 54,
+  and Torrent and Wall on p. 55.
+
+## Sorcerer Bloodlines index
+
+[Data #726](https://github.com/phynics/cast-iron-data/issues/726)
+
+The introduction follows *Core Rulebook* p. 71. We summarized the Wildblooded rules
+from *Ultimate Magic* p. 70. The imported index remains credited in the entry.
+
+Of 51 descriptions, 47 match printed passages or extracts after accounting for
+typography and punctuation. The prose for Imperious and Kobold Sorcerer also matches.
+The index now identifies the racial sections where they appear. Placement alone
+does not establish the wording of the imported “Only” labels. The linked entries
+still list Human and Kobold as prerequisites. We rewrote the Daemon and Martyred
+summaries from the cited entries. The martyr died for her own beliefs.
+
+### Bloodline descriptions
+
+* *Advanced Player's Guide* p. 136 for Aquatic, Boreal, p. 137 for Deep Earth, Dreamspun, p. 138 for Protean, Serpentine, p. 140 for Shadow, Starsoul, p. 141 for Stormborn, Verdant.
+* *Advanced Race Guide* p. 75 for Imperious, p. 134 for Kobold Sorcerer.
+* *Blood of Angels* p. 29 for Martyred.
+* *Blood of Fiends* p. 29 for Daemon.
+* *Blood of the Ancients* p. 6 for Vestige.
+* *Blood of the Beast* p. 16 for Naga.
+* *Champions of Balance* p. 21 for Impossible.
+* *Core Rulebook* p. 72 for Aberrant, Abyssal, p. 73 for Arcane, p. 74 for Celestial, Destined, p. 75 for Draconic, Elemental, p. 76 for Fey, Infernal, p. 77 for Undead.
+* *Distant Realms* p. 62 for Astral.
+* *Dragon Empires Primer* p. 28 for Oni.
+* *Elemental Master's Handbook* p. 6 for Salamander.
+* *Haunted Heroes Handbook* p. 19 for Possessed.
+* *Heroes of Golarion* p. 10 for Unicorn, p. 24 for Phoenix.
+* *Legacy of the First World* p. 21 for Shapechanger.
+* *Monster Codex* p. 80 for Ghoul.
+* *Occult Adventures* p. 124 for Ectoplasm, p. 125 for Psychic.
+* *Orcs of Golarion* p. 14 for Orc.
+* *Pathfinder #29: Mother of Flies* p. 29 for Pestilence.
+* *People of the River* p. 19 for Nanite.
+* *People of the Sands* p. 23 for Div.
+* *Potions and Poisons* p. 7 for Scorpion.
+* *Qadira, Jewel of the East* p. 19 for Solar.
+* *The Harrow Handbook* p. 28 for Harrow.
+* *Ultimate Magic* p. 66 for Accursed, Djinni, p. 67 for Efreeti, Maestro, p. 68 for Marid, Rakshasa, p. 69 for Shaitan.
+
+### Wildblooded mutations and their base bloodlines
+
+Each name corresponds to a heading in the linked bloodline. Stormborn retains
+the historical fragment `sec-arial-wildblooded-mutation` for Aerial.
+
+* *Blood of the Elements* p. 15 for Lifewater (Elemental), Shahzada (Marid).
+* *People of the River* p. 11 for Dark Fey (Fey), Retribution (Martyred).
+* *Ultimate Magic* p. 70 for Brutal (Abyssal), Bedrock (Deep Earth), Anarchic (Protean), Aerial (Stormborn), p. 71 for Empyreal (Celestial), Karmic (Destined), Linnorm (Draconic), Pit-Touched (Infernal), Envenomed (Serpentine), Groveborn (Verdant), p. 72 for Seaborn (Aquatic), Sage (Arcane), Rime-Blooded (Boreal), Primal (Elemental), Sanguine (Undead), p. 73 for Warped (Aberrant), Visionary (Dreamspun), Sylvan (Fey), Umbral (Shadow), Void-Touched (Starsoul).

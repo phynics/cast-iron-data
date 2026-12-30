@@ -21,12 +21,10 @@ The following bloodlines represent only some of the possible sources of power th
 draw upon. Unless otherwise noted, most sorcerers are assumed to have the
 [arcane](ref/sorcbloodline/arcane) bloodline.
 
-A **wildblooded** sorcerer has a mutated version of a more common bloodline, with one arcana and at
-least one bloodline power that are different from those of an unmutated bloodline. When creating a
-wildblooded sorcerer, select an existing bloodline, then select one of the mutated bloodlines
-associated with that bloodline. Use the normal bloodline's class skill, bonus spells, and bonus
-feats, and the mutated bloodline's _bloodline arcana._ Use the normal bloodline's _bloodline
-powers,_ except when the mutated bloodline replaces one of those powers.
+To create a **wildblooded** sorcerer, choose a bloodline and then one of its mutations. Keep the
+base bloodline’s class skill, bonus spells, and bonus feats. Use the mutation’s _bloodline arcana_
+in place of the original. Each mutation replaces at least one _bloodline power._ Keep all the powers
+it does not replace.
 
 |Bloodline|Description|Wildblooded Mutation|
 | --- | --- | --- |
@@ -38,7 +36,7 @@ powers,_ except when the mutated bloodline replaces one of those powers.
 |[Astral](ref/sorcbloodline/astral)|Whether you were raised on the Astral Plane, had an ancestor with a strong connection to the Astral, or simply had a freak brush with an astral conduit in your youth, you have an unusual connection to both time and space.||
 |[Boreal](ref/sorcbloodline/boreal)|Descended from inhabitants of the lands of ice and snow, you count among your ancestors giant-kin, troll-born, and frost-rimed spirits.|Rime-Blooded|
 |[Celestial](ref/sorcbloodline/celestial)|Your bloodline is blessed by a celestial power, either from a celestial ancestor or through divine intervention.|Empyreal|
-|[Daemon](ref/sorcbloodline/daemon)|Your powers derive from daemons, who take pleasure and gain power from manipulating mortal frailties like aging, pestilence, famine, and the horrors of war.||
+|[Daemon](ref/sorcbloodline/daemon)|A daemon in your ancestry is the source of your magic. These fiends exploit mortal frailties such as aging and disease.||
 |[Deep Earth](ref/sorcbloodline/deep-earth)|The echoing cave-songs and the rumble and creak of primal spirits deep below the ground thrum in your soul and in all your family line.|Bedrock|
 |[Destined](ref/sorcbloodline/destined)|Your family is destined for greatness in some way.|Karmic|
 |[Div](ref/sorcbloodline/div)|You can trace your ancestry to one of the foul, corrupted genies known as divs.||
@@ -51,13 +49,13 @@ powers,_ except when the mutated bloodline replaces one of those powers.
 |[Fey](ref/sorcbloodline/fey)|The capricious nature of the fey runs in your family due to some intermingling of fey blood or magic.|Dark Fey, Sylvan|
 |[Ghoul](ref/sorcbloodline/ghoul)|Your connection to the hungering undead shapes your magic.||
 |[Harrow](ref/sorcbloodline/harrow)|Just as knowledge of the harrow has passed from generation to generation since time immemorial, so too has a deep spiritual connection to the otherworldly forces bound by the harrow passed through the ages.||
-|[Imperious](ref/sorcbloodline/imperious)|(Human Only) A scion of forgotten kings, with a lineage rich with the dust of ancient empires spanning every golden age of humanity's history, an imperious embodies the apex of human potential, as well as human temerity and uninhibited hubris.||
+|[Imperious](ref/sorcbloodline/imperious)|(Advanced Race Guide, Humans, p. 75) A scion of forgotten kings, with a lineage rich with the dust of ancient empires spanning every golden age of humanity's history, an imperious embodies the apex of human potential, as well as human temerity and uninhibited hubris.||
 |[Impossible](ref/sorcbloodline/impossible)|You can see beyond the mundane, and are capable of visualizing the improbable, and even the impossible.||
 |[Infernal](ref/sorcbloodline/infernal)|Somewhere in your family's history, a relative made a deal with a devil, and that pact has influenced your family line ever since.|Pit-Touched|
-|[Kobold Sorcerer](ref/sorcbloodline/kobold-sorcerer)|(Kobold Only) While many kobold sorcerers tout their purely draconic bloodline, over generations of eldritch training, some such spellcasters have created a bloodline that, while tinged with some draconic magic, is the embodiment of the race's virtue distilled into arcane form.||
+|[Kobold Sorcerer](ref/sorcbloodline/kobold-sorcerer)|(Advanced Race Guide, Kobolds, p. 134) While many kobold sorcerers tout their purely draconic bloodline, over generations of eldritch training, some such spellcasters have created a bloodline that, while tinged with some draconic magic, is the embodiment of the race's virtue distilled into arcane form.||
 |[Maestro](ref/sorcbloodline/maestro)|The spiritual power of art and song runs strongly through your family line.||
 |[Marid](ref/sorcbloodline/marid)|You were born with the power of water genies, and the magic of the marids is strong in you.|Shahzada|
-|[Martyred](ref/sorcbloodline/martyred)|One of your ancestors paid the ultimate price for your beliefs.|Retribution|
+|[Martyred](ref/sorcbloodline/martyred)|An ancestor died for her convictions. Her sacrifice gave her descendants arcane power.|Retribution|
 |[Naga](ref/sorcbloodline/naga)|Naga blood flows within your veins. Perhaps a curious naga experimented upon one of your ancestors in an attempt to create the perfect servant, or maybe one of your ancestors was a shapeshifting naga. Either way, you boast powers similar to those of true nagas.||
 |[Nanite](ref/sorcbloodline/nanite)|Either you were born from one of the forgewombs scattered throughout the wastelands, or you were infected by nanites, which now course through your blood.||
 |[Oni](ref/sorcbloodline/oni)|As slaves of capricious oni lords, your ancestors were forced to yield to their masters' hedonistic desires, inevitably tainting their descendents with oni blood.||

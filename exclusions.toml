@@ -52328,6 +52328,16 @@ path = "json/spells9.json#spellcasting_contract_lesser"
 records = 0
 reason = "Removed the unrestricted-use claim from the imported note. Mother of Flies p. 67 names Asmodeus but does not state that exception. The spell and its deity association remain. (#722)"
 
+[[excluded]]
+path = "json/class_abilities2.json#hellknight_orders"
+records = 0
+reason = "Replaced the index introduction and fourteen imported summaries. The printed order descriptions support the facts but the source of the index wording remains unverified. All order and feat links remain. (#726)"
+
+[[excluded]]
+path = "json/class_abilities6.json#sorcerer_bloodlines"
+records = 0
+reason = "Replaced the imported Wildblooded instructions and Daemon and Martyred summaries with new wording based on the printed entries. Replaced two imported exclusivity labels whose wording was unverified with the corresponding Advanced Race Guide section references. All bloodlines and mutation pairings remain. (#726)"
+
 [[rejected]]
 path = "json/archetypes_barbarian.json#totem_warrior"
 reason = "converter native exclusion (ref/arc-barbarian/totem-warrior): json/archetypes_barbarian.json#totem_warrior uses compileFrom; recipe expansion is not implemented"
