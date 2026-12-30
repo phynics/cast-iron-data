@@ -25,7 +25,7 @@ features = [
 
 ### Deities
 
-Irori, Nethys.
+Irori, Nethys. These are examples.
 
 **Granted Powers:** In strange and eldritch runes you find potent magic. You gain Scribe Scroll as a
 bonus feat.

@@ -31,7 +31,7 @@ features = [
 
 ### Deity {#sec-deities}
 
-Pharasma.
+Pharasma. Others also grant this domain.
 
 **Granted Powers:** You see death not as something to be feared, but as a final rest and reward for
 a life well spent. The taint of undeath is a mockery of what you hold dear.

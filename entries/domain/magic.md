@@ -25,7 +25,7 @@ features = [
 
 ### Deities
 
-Asmodeus, Nethys, Urgathoa.
+Asmodeus, Nethys, Urgathoa. These are examples.
 
 **Granted Powers:** You are a true student of all things mystical, and see divinity in the purity of
 magic.

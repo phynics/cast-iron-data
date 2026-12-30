@@ -31,7 +31,7 @@ features = [
 
 ### Deities
 
-Iomedae, Sarenrae.
+Iomedae, Sarenrae. These are examples.
 
 **Granted Powers:** You see truth in the pure and burning light of the sun, and can call upon its
 blessing or wrath to work great deeds.

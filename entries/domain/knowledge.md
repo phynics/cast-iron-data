@@ -28,7 +28,7 @@ features = [
 
 ### Deities
 
-Calistria, Irori, Nethys, Norgorber, Pharasma.
+Calistria, Irori, Nethys, Norgorber, Pharasma. These are examples.
 
 **Granted Powers:** You are a scholar and a sage of legends. In addition, you treat all Knowledge
 skills as class skills.

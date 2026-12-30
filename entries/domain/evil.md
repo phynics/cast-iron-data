@@ -40,7 +40,7 @@ features = [
 
 ### Deities
 
-Asmodeus, Lamashtu, Norgorber, Rovagug, Urgathoa, Zon-Kuthon.
+Asmodeus, Lamashtu, Norgorber, Rovagug, Urgathoa, Zon-Kuthon. These are examples.
 
 **Granted Powers:** You are sinister and cruel, and have wholly pledged your soul to the cause of
 [evil](ref/spelldef/evil).
