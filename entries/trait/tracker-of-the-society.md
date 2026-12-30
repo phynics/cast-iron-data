@@ -19,7 +19,7 @@ kind = "trait"
 category = "Combat"
 +++
 
-**Prerequisite:** Member of The [Pathfinder Society](ref/rule/aff-scholars)
+**Prerequisites:** [Ranger](ref/class/ranger), member of the [Pathfinder Society](ref/rule/aff-scholars)
 
 **Flavor:** Thanks to your time as a Pathfinder, you've mastered the art of tracking.
 

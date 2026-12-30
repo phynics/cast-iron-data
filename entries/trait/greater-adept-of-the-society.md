@@ -19,7 +19,7 @@ kind = "trait"
 category = "Faith"
 +++
 
-**Prerequisite:** Member of The [Pathfinder Society](ref/rule/aff-scholars)
+**Prerequisites:** [Wizard](ref/class/wizard), member of the [Pathfinder Society](ref/rule/aff-scholars)
 
 **Flavor:** Months of meditation and practice with the greatest spellcasters of the Society have
 given you an increased capacity for arcane knowledge.

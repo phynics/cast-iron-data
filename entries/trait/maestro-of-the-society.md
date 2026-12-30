@@ -19,7 +19,7 @@ kind = "trait"
 category = "Social"
 +++
 
-**Prerequisite:** Member of The [Pathfinder Society](ref/rule/aff-scholars)
+**Prerequisites:** [Bard](ref/class/bard), member of the [Pathfinder Society](ref/rule/aff-scholars)
 
 **Benefit:** The skills of Golarion's greatest musicians are at your fingertips, thanks to the vast
 treasure trove of musical knowledge in the vaults beneath the Grand Lodge in Absalom. Studying this

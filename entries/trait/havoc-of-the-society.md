@@ -19,7 +19,7 @@ kind = "trait"
 category = "Faith"
 +++
 
-**Prerequisite:** Member of The [Pathfinder Society](ref/rule/aff-scholars)
+**Prerequisites:** [Sorcerer](ref/class/sorcerer), member of the [Pathfinder Society](ref/rule/aff-scholars)
 
 **Flavor:** Through countless hours studying vast libraries of arcane power, you have learned how to
 cause greater damage to your foes.

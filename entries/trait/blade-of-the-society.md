@@ -19,7 +19,7 @@ kind = "trait"
 category = "Combat"
 +++
 
-**Prerequisite:** Member of The [Pathfinder Society](ref/rule/aff-scholars)
+**Prerequisites:** [Rogue](ref/class/rogue), member of the [Pathfinder Society](ref/rule/aff-scholars)
 
 **Flavor:** The Society gave you access to charts detailing the weak spots of hundreds of humanoids
 and monsters.
