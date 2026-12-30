@@ -33,6 +33,8 @@ Weight: 5 lbs.
 The wielder of this metamagic rod can cast up to three spells per day that condemn the targets as
 though using the Crypt Spell feat.
 
+This [lesser metamagic rod](ref/rule/rods) works with spells of 3rd level or lower.
+
 ### Construction
 
 ::: statblock

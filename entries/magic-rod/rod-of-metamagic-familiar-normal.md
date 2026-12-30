@@ -33,6 +33,8 @@ Weight: 5 lbs.
 The wielder can cast up to three spells per day that affect his [familiar](ref/sidekick/familiar) as
 though using the Familiar Spell feat.
 
+This [normal metamagic rod](ref/rule/rods) works with spells of 6th level or lower.
+
 ### Construction
 
 ::: statblock

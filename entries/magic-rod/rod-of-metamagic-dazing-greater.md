@@ -36,6 +36,8 @@ Weight: 5 lbs.
 The wielder can cast up to three spells per day that [daze](ref/misc/dazed) affected creatures as
 though using the Dazing Spell feat.
 
+This [greater metamagic rod](ref/rule/rods) works with spells of 9th level or lower.
+
 ### Construction
 
 ::: statblock

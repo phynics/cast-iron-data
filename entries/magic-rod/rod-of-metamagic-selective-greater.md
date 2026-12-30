@@ -36,6 +36,8 @@ Weight: 5 lbs.
 The wielder can cast up to three spells per day as though using the Selective Spell feat. For each
 spell, he can select up to four creatures of his choice within the area that are unaffected.
 
+This [greater metamagic rod](ref/rule/rods) works with spells of 9th level or lower.
+
 ### Construction
 
 ::: statblock

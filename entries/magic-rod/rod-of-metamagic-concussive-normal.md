@@ -35,6 +35,8 @@ who take damage from that spell to take a -2 penalty on attack rolls, saving thr
 and ability checks for a number of rounds equal to the actual spell level of the spell cast as
 though using the Concussive Spell feat.
 
+This [normal metamagic rod](ref/rule/rods) works with spells of 6th level or lower.
+
 ### Construction
 
 ::: statblock

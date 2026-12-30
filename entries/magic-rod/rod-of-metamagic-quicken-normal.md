@@ -36,6 +36,8 @@ Weight: 5 lbs.
 The wielder can cast up to three spells per day that are quickened as though using the Quicken Spell
 feat.
 
+This [normal metamagic rod](ref/rule/rods) works with spells of 6th level or lower.
+
 ### Construction
 
 ::: statblock

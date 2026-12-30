@@ -33,6 +33,8 @@ Weight: -
 The wielder of this rod can transform mist and fog spells into murky sediment underwater up to three
 times per day as though using the Murky Spell feat.
 
+This [normal metamagic rod](ref/rule/rods) works with spells of 6th level or lower.
+
 ### Construction
 
 ::: statblock

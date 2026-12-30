@@ -33,6 +33,8 @@ Weight: 5 lbs.
 Three times per day, the wielder can lower the chance of a spell he casts triggering a
 [primal magic](ref/rule/primal-magic) event, as though using the Stable Spell feat.
 
+This [lesser metamagic rod](ref/rule/rods) works with spells of 3rd level or lower.
+
 ### Construction
 
 ::: statblock

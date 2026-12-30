@@ -36,6 +36,8 @@ Weight: 5 lbs.
 The wielder can cast up to three spells per day without verbal components as though using the Silent
 Spell feat.
 
+This [lesser metamagic rod](ref/rule/rods) works with spells of 3rd level or lower.
+
 ### Construction
 
 ::: statblock

@@ -28,3 +28,5 @@ dried vegetables. If you are a [dwarf](ref/race/dwarf) who subsists on nothing b
 at least 1 week, you can hustle or make a forced march for an additional hour without ill effects,
 but cannot do both in the same day. This benefit lasts until you eat a meal other than the rations
 or go for a full day without eating a day's worth.
+
+When made for Small characters, this food weighs one-quarter of the listed weight.

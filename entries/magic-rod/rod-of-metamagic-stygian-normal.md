@@ -33,6 +33,8 @@ Weight: 5 lbs.
 The wielder of this metamagic rod can cast up to three spells per day that suppress memories as
 though using the Stygian Spell feat.
 
+This [normal metamagic rod](ref/rule/rods) works with spells of 6th level or lower.
+
 ### Construction
 
 ::: statblock

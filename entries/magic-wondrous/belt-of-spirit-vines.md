@@ -37,7 +37,7 @@ spell's effects on the connected creature end if the vine's range is exceeded.
 
 The vine can grow up to a length of 30 feet, and it vanishes if the wearer or connected creature
 moves beyond its maximum range. The vine can remain connected indefinitely, but the connection is
-broken if the wearer [dismisses](ref/misc/dismissible) it or connects the vine to another creature.
+broken if the wearer dismisses it or connects the vine to another creature.
 
 ### Construction
 

@@ -38,6 +38,8 @@ Each elemental metamagic rod is built with the power to control and transform a 
 of the rod's energy type instead of the spell's normal damage type, as though using the Elemental
 Spell feat. For example, an elemental metamagic rod (cold) always makes spells deal cold damage.
 
+This [lesser metamagic rod](ref/rule/rods) works with spells of 3rd level or lower.
+
 ### Construction
 
 ::: statblock

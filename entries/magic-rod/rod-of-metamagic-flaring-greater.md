@@ -34,6 +34,8 @@ The wielder can cast up to three spells per day with the electricity, fire, or l
 dazzle creatures that take damage from that spell for a number of rounds equal to the actual level
 of that spell as though using the Flaring Spell feat.
 
+This [greater metamagic rod](ref/rule/rods) works with spells of 9th level or lower.
+
 ### Construction
 
 ::: statblock
