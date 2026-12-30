@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "the-emerald-spire-superdungeon"
-page = "130"
+page = "129-130"
 
 [fields]
 kind = "item"

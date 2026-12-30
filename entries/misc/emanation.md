@@ -42,6 +42,9 @@ across corners. You must designate the point of origin for such an effect, but y
 
 ### Larger Creatures
 
+The “Centered on Giants” sidebar recommends this optional rule for the Giantslayer Adventure Path
+and gives examples in the same section.
+
 **Sources:** Pathfinder \#91: Battle of Bloodmarch Hills pg 72\
 The rules for many character options in the Pathfinder RPG Core Rulebook and other Pathfinder RPG
 products often assume that creatures are Medium or Small. In the case of a handful of spells with
