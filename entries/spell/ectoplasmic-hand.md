@@ -25,7 +25,7 @@ levels = [
 ]
 casting_time = "1 standard action"
 components = "V, S"
-range = "close (25 ft. + 5 ft./2 levels)"
+range = "close (25 ft. + 5 ft./level)"
 effects = [
   { label = "Effect", value = "one ectoplasmic appendage" },
 ]
@@ -42,7 +42,7 @@ Level: 4: Spiritualist\
 5: Occultist, Psychic
 Casting time: 1 standard action
 Components: V, S
-Range: close (25 ft. + 5 ft./2 levels)
+Range: close (25 ft. + 5 ft./level)
 Duration: 1 minute/level
 Saving throw: none
 Spell resistance: no

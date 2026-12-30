@@ -19,7 +19,8 @@ kind = "trait"
 category = "Magic"
 +++
 
-**Prerequisite:** Member of The [Pathfinder Society](ref/rule/aff-scholars)
+**Prerequisites:** [Druid](ref/class/druid), member of the
+[Pathfinder Society](ref/rule/aff-scholars)
 
 **Flavor:** A druid at the Grand Lodge revealed to you secrets changing your form into that of an
 animal.

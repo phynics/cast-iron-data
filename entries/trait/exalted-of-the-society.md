@@ -19,7 +19,8 @@ kind = "trait"
 category = "Faith"
 +++
 
-**Prerequisite:** Member of The [Pathfinder Society](ref/rule/aff-scholars)
+**Prerequisites:** [Cleric](ref/class/cleric), member of the
+[Pathfinder Society](ref/rule/aff-scholars)
 
 **Flavor:** The vaults of the Grand Lodge in Absalom contain many secrets of the divine powers of
 the gods, and you have studied your deity extensively.

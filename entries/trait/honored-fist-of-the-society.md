@@ -19,7 +19,7 @@ kind = "trait"
 category = "Combat"
 +++
 
-**Prerequisite:** Member of The [Pathfinder Society](ref/rule/aff-scholars)
+**Prerequisites:** [Monk](ref/class/monk), member of the [Pathfinder Society](ref/rule/aff-scholars)
 
 **Flavor:** You have studied dozens of ancient texts on martial arts that only the Society
 possesses, and are more learned in these arts than most.

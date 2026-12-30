@@ -19,7 +19,8 @@ kind = "trait"
 category = "Combat"
 +++
 
-**Prerequisite:** Member of The [Pathfinder Society](ref/rule/aff-scholars)
+**Prerequisites:** [Barbarian](ref/class/barbarian), member of the
+[Pathfinder Society](ref/rule/aff-scholars)
 
 **Flavor:** Your time spent as a Pathfinder has taught you new truths about the origins of the your
 rage ability.

@@ -19,7 +19,8 @@ kind = "trait"
 category = "Faith"
 +++
 
-**Prerequisite:** Member of The [Pathfinder Society](ref/rule/aff-scholars)
+**Prerequisites:** [Paladin](ref/class/paladin), member of the
+[Pathfinder Society](ref/rule/aff-scholars)
 
 **Flavor:** The courageous powers of Golarion's ancient paladin orders are open to you thanks to the
 Society's records of heroic deeds.
