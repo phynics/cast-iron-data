@@ -22,5 +22,3 @@ Price: 2 gp
 Weight: 10 lbs.
 Category: Adventuring Gear
 :::
-
-No description was provided for this entry.

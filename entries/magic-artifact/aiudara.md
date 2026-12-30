@@ -16,12 +16,10 @@ category = "Artifacts"
 price = "-"
 weight = "-"
 slot = "none"
-aura = "not stated, presumably conjuration (teleportation)"
 caster_level = "-"
 +++
 
 ::: statblock
-Aura: not stated, presumably conjuration (teleportation)
 CL: -
 Slot: none
 Price: -
