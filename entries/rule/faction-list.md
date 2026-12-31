@@ -26,6 +26,11 @@ available to faction members, as well as titles, honors, privileges, and opportu
 accessed by gaining prestige in the faction.
 
 ::: entry-link
+target = "ref/rule/f-arcanamirium"
+title = "Arcanamirium"
+:::
+
+::: entry-link
 target = "ref/rule/f-profiteers"
 title = "Aspis Consortium"
 :::
@@ -41,8 +46,18 @@ title = "Bloodstone Swords"
 :::
 
 ::: entry-link
+target = "ref/rule/f-razmir"
+title = "Church of Razmir"
+:::
+
+::: entry-link
 target = "ref/rule/f-vangard"
 title = "Eagle Knights"
+:::
+
+::: entry-link
+target = "ref/rule/f-green-faith"
+title = "Green Faith"
 :::
 
 ::: entry-link
@@ -61,6 +76,21 @@ title = "Kusari-Gama"
 :::
 
 ::: entry-link
+target = "ref/rule/f-lantern-bearers"
+title = "Lantern Bearers"
+:::
+
+::: entry-link
+target = "ref/rule/f-lion-blades"
+title = "Lion Blades"
+:::
+
+::: entry-link
+target = "ref/rule/f-mendev-crusaders"
+title = "Mendev Crusaders"
+:::
+
+::: entry-link
 target = "ref/rule/f-legion"
 title = "Ninth Battalion"
 :::
@@ -71,8 +101,23 @@ title = "Old Cults"
 :::
 
 ::: entry-link
+target = "ref/rule/f-pathfinder-society"
+title = "Pathfinder Society"
+:::
+
+::: entry-link
 target = "ref/rule/f-profits"
 title = "Prophets of Kalistrade"
+:::
+
+::: entry-link
+target = "ref/rule/f-red-mantis"
+title = "Red Mantis Assassins"
+:::
+
+::: entry-link
+target = "ref/rule/f-religious"
+title = "Religious Factions"
 :::
 
 ::: entry-link
@@ -81,8 +126,18 @@ title = "Risen Guard"
 :::
 
 ::: entry-link
+target = "ref/rule/f-shackles-pirates"
+title = "Shackles Pirates"
+:::
+
+::: entry-link
 target = "ref/rule/f-imperial"
 title = "Ulfen Guard"
+:::
+
+::: entry-link
+target = "ref/rule/f-varisian-wanderers"
+title = "Varisian Wanderers"
 :::
 
 ::: entry-link
