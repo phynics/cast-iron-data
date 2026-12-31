@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "bestiary-2"
-page = "21"
+page = "22"
 [[sources]]
 publication = "the-great-beyond-a-guide-to-the-multiverse"
 page = "62"

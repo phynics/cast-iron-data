@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "inner-sea-world-guide"
-page = "300"
+page = "301"
 
 [fields]
 kind = "item"

@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "champions-of-balance"
-page = "28"
+page = "29"
 
 [fields]
 kind = "item"

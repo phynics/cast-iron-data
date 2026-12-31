@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "dungeoneers-handbook"
-page = "24"
+page = "24, 25"
 
 [fields]
 kind = "item"

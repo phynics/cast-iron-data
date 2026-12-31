@@ -11,7 +11,7 @@ publication = "bestiary-6"
 page = "312"
 [[sources]]
 publication = "pathfinder-37-souls-for-smugglers-shiv"
-page = "83"
+page = "82"
 
 [fields]
 kind = "class_option"

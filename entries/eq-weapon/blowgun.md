@@ -13,13 +13,13 @@ access = [
 ]
 [[sources]]
 publication = "ranged-tactics-toolbox"
-page = "0"
+page = "inside cover"
 [[sources]]
 publication = "pathfinder-campaign-setting"
 page = "209"
 [[sources]]
 publication = "core-rulebook"
-page = "142"
+page = "142, 145"
 [[sources]]
 publication = "ultimate-equipment"
 page = "24"

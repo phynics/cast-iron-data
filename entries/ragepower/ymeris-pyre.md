@@ -5,7 +5,7 @@ title = "Ymeri's Pyre"
 source_ids = ["planes-of-power"]
 [[sources]]
 publication = "planes-of-power"
-page = "10"
+page = "8"
 
 [fields]
 kind = "class_option"

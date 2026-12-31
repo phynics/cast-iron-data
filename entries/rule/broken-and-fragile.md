@@ -11,10 +11,10 @@ publication = "core-rulebook"
 page = "565"
 [[sources]]
 publication = "ultimate-combat"
-page = "147"
+page = "146"
 [[sources]]
 publication = "ultimate-equipment"
-page = "23"
+page = "22"
 
 [fields]
 kind = "none"
@@ -44,7 +44,7 @@ one-tenth the item's total cost to repair such damage (more if the item is badly
 
 ### Later books
 
-**Sources:** Ultimate Combat pg 147, Ultimate Equipment pg 23\
+**Sources:** Ultimate Combat pg 146, Ultimate Equipment pg 22\
 Both firearms and _fragile_ weapons (see below) include effects that grant a weapon the broken
 condition without the weapon explicitly taking damage. If a weapon gains the broken condition from
 an effect, that weapon is considered to have taken damage equal to half its hit points +1. This

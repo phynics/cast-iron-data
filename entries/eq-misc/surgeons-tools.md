@@ -14,7 +14,7 @@ publication = "pathfinder-8-seven-days-to-the-grave"
 page = "61"
 [[sources]]
 publication = "adventurers-armory"
-page = "19"
+page = "13, 20"
 
 [fields]
 kind = "item"

@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "people-of-the-stars"
-page = "26"
+page = "26, 27"
 
 [fields]
 kind = "item"

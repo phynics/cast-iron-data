@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "inner-sea-taverns"
-page = "55"
+page = "56"
 
 [fields]
 kind = "none"

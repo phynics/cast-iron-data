@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "dungeon-denizens-revisited"
-page = "19"
+page = "20"
 
 [fields]
 kind = "spell"

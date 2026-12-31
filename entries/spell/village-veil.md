@@ -12,7 +12,7 @@ access = [
 ]
 [[sources]]
 publication = "advanced-race-guide"
-page = "68"
+page = "69"
 
 [fields]
 kind = "spell"

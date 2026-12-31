@@ -19,7 +19,7 @@ publication = "bestiary"
 page = "183"
 [[sources]]
 publication = "kobolds-of-golarion"
-page = "0"
+page = "inside cover"
 [[expanded_in]]
 publication = "wilderness-origins"
 page = "8"

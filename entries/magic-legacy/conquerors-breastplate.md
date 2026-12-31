@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "chronicle-of-legends"
-page = "20"
+page = "21"
 
 [fields]
 kind = "item"

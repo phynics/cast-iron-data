@@ -10,7 +10,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-37-souls-for-smugglers-shiv"
-page = "85"
+page = "84"
 
 [fields]
 kind = "none"

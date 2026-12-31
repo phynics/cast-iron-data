@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "gnomes-of-golarion"
-page = "22"
+page = "22, 23"
 
 [fields]
 kind = "item"

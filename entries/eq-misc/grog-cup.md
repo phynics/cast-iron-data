@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pirates-of-the-inner-sea"
-page = "21"
+page = "20, 21"
 
 [fields]
 kind = "item"

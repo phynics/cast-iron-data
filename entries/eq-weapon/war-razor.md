@@ -14,13 +14,13 @@ publication = "rise-of-the-runelords-players-guide"
 page = "11"
 [[sources]]
 publication = "pathfinder-campaign-setting"
-page = "209"
+page = "209, 211"
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "290"
 [[sources]]
 publication = "adventurers-armory"
-page = "0"
+page = "inside cover"
 
 [fields]
 kind = "item"

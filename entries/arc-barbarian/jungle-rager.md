@@ -15,7 +15,7 @@ access = [
 ]
 [[sources]]
 publication = "inner-sea-combat"
-page = "39"
+page = "40"
 
 [fields]
 kind = "archetype"

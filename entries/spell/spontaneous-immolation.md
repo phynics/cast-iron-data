@@ -15,7 +15,7 @@ publication = "ultimate-combat"
 page = "245"
 [[sources]]
 publication = "orcs-of-golarion"
-page = "28"
+page = "29"
 
 [fields]
 kind = "spell"

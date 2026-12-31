@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "guardians-of-dragonfall"
-page = "32"
+page = "30"
 
 [fields]
 kind = "spell"

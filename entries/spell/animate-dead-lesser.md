@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "ultimate-magic"
-page = "205"
+page = "206"
 
 [fields]
 kind = "spell"

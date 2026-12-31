@@ -12,7 +12,7 @@ publication = "inner-sea-world-guide"
 page = "287"
 [[sources]]
 publication = "pathfinder-campaign-setting"
-page = "122"
+page = "123"
 
 [fields]
 kind = "feat"

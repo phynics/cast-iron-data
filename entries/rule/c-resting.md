@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "jade-regent-players-guide"
-page = "24"
+page = "25"
 
 [fields]
 kind = "none"

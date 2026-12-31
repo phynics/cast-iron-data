@@ -12,7 +12,7 @@ access = [
 ]
 [[sources]]
 publication = "ultimate-combat"
-page = "226"
+page = "227"
 [[sources]]
 publication = "faiths-of-purity"
 page = "28"

@@ -10,7 +10,7 @@ provenance = [
 ]
 [[sources]]
 publication = "fey-revisited"
-page = "33"
+page = "32"
 
 [fields]
 kind = "none"

@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "guardians-of-dragonfall"
-page = "29"
+page = "27"
 
 [fields]
 kind = "item"

@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "bestiary-3"
-page = "21"
+page = "22"
 [[sources]]
 publication = "pathfinder-28-the-infernal-syndrome"
 page = "82"

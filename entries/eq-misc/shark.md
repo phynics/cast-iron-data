@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "animal-archive"
-page = "15"
+page = "14, 15"
 
 [fields]
 kind = "item"

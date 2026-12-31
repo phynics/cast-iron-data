@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
-page = "123"
+page = "124"
 
 [fields]
 kind = "feat"

@@ -17,7 +17,7 @@ publication = "pathfinder-campaign-setting"
 page = "211"
 [[sources]]
 publication = "conquest-of-bloodsworn-vale"
-page = "32"
+page = "31"
 
 [fields]
 kind = "item"

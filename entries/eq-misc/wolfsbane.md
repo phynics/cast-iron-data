@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "adventurers-armory"
-page = "18, 19"
+page = "18, 21"
 
 [fields]
 kind = "item"

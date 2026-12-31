@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "faction-guide"
-page = "3"
+page = "4"
 
 [fields]
 kind = "none"

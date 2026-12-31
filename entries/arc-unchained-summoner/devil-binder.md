@@ -15,7 +15,7 @@ access = [
 ]
 [[sources]]
 publication = "adventurers-guide"
-page = "94"
+page = "95"
 
 [fields]
 kind = "archetype"

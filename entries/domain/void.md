@@ -23,7 +23,7 @@ publication = "horror-adventures"
 page = "49"
 [[sources]]
 publication = "bestiary-4"
-page = "134"
+page = "135"
 [[sources]]
 publication = "inner-sea-gods"
 page = "224"

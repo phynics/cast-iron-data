@@ -11,7 +11,7 @@ publication = "core-rulebook"
 page = "168"
 [[sources]]
 publication = "advanced-race-guide"
-page = "249-250"
+page = "248-249"
 
 [fields]
 kind = "none"

@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-122-into-the-shattered-continent"
-page = "83"
+page = "84"
 
 [fields]
 kind = "creature"

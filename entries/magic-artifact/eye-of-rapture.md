@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "carnival-of-tears"
-page = "17"
+page = "15"
 
 [fields]
 kind = "item"

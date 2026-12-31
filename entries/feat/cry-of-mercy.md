@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-39-the-city-of-seven-spears"
-page = "74"
+page = "75"
 
 [fields]
 kind = "feat"

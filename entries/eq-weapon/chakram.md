@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ranged-tactics-toolbox"
-page = "0"
+page = "inside cover"
 [[sources]]
 publication = "adventurers-armory"
 page = "3"

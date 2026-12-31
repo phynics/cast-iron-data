@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "legacy-of-the-first-world"
-page = "8"
+page = "9"
 
 [fields]
 kind = "feat"

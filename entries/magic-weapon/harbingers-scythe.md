@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-139-the-dead-road"
-page = "63"
+page = "64"
 
 [fields]
 kind = "item"

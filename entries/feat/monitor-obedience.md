@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "concordance-of-rivals"
-page = "3"
+page = "4"
 
 [fields]
 kind = "feat"

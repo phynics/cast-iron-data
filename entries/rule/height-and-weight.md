@@ -2,13 +2,16 @@
 id = "ref/rule/height-and-weight"
 kind = "rule"
 title = "Height and Weight"
-source_ids = ["core-rulebook"]
+source_ids = ["core-rulebook", "advanced-race-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "height_and_weight", path = "json/rules_basics01.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "169"
+[[sources]]
+publication = "advanced-race-guide"
+page = "250"
 
 [fields]
 kind = "none"
@@ -18,6 +21,8 @@ To determine a character's height, roll the modifier dice indicated on Table 7-3
 in inches, to the base height for your character's race and gender. To determine a character's
 weight, multiply the result of the modifier dice by the weight multiplier and add the result to the
 base weight for your character's race and gender.
+
+The rows from aasimar on come from the _Advanced Race Guide_.
 
 ### Table 7-3: Random Height and Weight
 
@@ -35,7 +40,7 @@ base weight for your character's race and gender.
 |Half-elf, female|5 ft. 0 in.|90 lbs.|2d8|× 5 lbs.|
 |Half-orc, male|4 ft. 10 in.|150 lbs.|2d12|× 7 lbs.|
 |Half-orc, female|4 ft. 5 in.|110 lbs.|2d12|× 7 lbs.|
-|Halfling, male,|2 ft. 8 in.|30 lbs.|2d4|× 1 lb.|
+|Halfling, male|2 ft. 8 in.|30 lbs.|2d4|× 1 lb.|
 |Halfling, female|2 ft. 6 in.|25 lbs.|2d4|× 1 lb.|
 |Aasimar, male|5 ft. 2 in.|110 lbs.|2d8|×5 lbs.|
 |Aasimar, female|5 ft. 0 in.|90 lbs.|2d8|×5 lbs.|

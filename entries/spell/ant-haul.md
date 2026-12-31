@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "advanced-players-guide"
-page = "201"
+page = "202"
 
 [fields]
 kind = "spell"

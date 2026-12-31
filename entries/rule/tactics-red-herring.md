@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-intrigue"
-page = "178"
+page = "179"
 
 [fields]
 kind = "none"

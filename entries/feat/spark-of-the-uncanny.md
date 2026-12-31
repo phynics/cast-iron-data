@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "wilderness-origins"
-page = "22"
+page = "23"
 
 [fields]
 kind = "feat"

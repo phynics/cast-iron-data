@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-53-tide-of-honor"
-page = "60"
+page = "61"
 
 [fields]
 kind = "item"

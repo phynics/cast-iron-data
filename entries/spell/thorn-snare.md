@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "conquest-of-bloodsworn-vale"
-page = "29"
+page = "28"
 
 [fields]
 kind = "spell"

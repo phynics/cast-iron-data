@@ -11,7 +11,7 @@ publication = "bestiary-4"
 page = "142"
 [[sources]]
 publication = "fey-revisited"
-page = "15"
+page = "14"
 
 [fields]
 kind = "creature"
