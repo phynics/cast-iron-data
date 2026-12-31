@@ -190,7 +190,7 @@ the stone's curse.
 |[Pale Blue Rhomboid](ref/magic-ioun/pale-blue-rhomboid)|Normal|+2 enhancement bonus to Strength|8000 gp|
 |[Pink Rhomboid](ref/magic-ioun/pink-rhomboid)|Normal|+2 enhancement bonus to Constitution|8000 gp|
 |[Pink and Green Sphere](ref/magic-ioun/pink-and-green-sphere)|Normal|+2 enhancement bonus to Charisma|8000 gp|
-|[Scarlet and Blue Sphere](ref/magic-ioun/scarlet-and-blue-sphere)|Normal|+2 enhancement bonus to Intelligence|8000 gp|
+|[Scarlet and Blue Sphere](ref/magic-ioun/scarlet-and-blue-sphere)|Normal|+2 enhancement bonus to Intelligence^[1](ref/magic-wondrous/ioun-stone#footnote-1)^|8000 gp|
 |[Scarlet and Green Cabochon](ref/magic-ioun/scarlet-and-green-cabochon)|Flawed|Endurance (as the feat), extra penalties for fatigue and exhaustion|8000 gp|
 |[Silver Thorny](ref/magic-ioun/silver-thorny)|Normal|+2 competence bonus on overrun attempts|8000 gp|
 |[Southern Star](ref/magic-ioun/southern-star)|Normal|Swim 30 ft.|8000 gp|
@@ -246,3 +246,7 @@ the stone's curse.
 |[Gamboge Nodule](ref/magic-ioun/gamboge-nodule)|Normal|Immunity to poison|54000 gp|
 |[Sepia Ellipsoid](ref/magic-ioun/sepia-ellipsoid)|Normal|Contains the powers of multiple ioun stones, but also drains powers from nearby ioun stones|68000 gp|
 |[Pale Orange Rhomboid](ref/magic-ioun/pale-orange-rhomboid)|Normal|Store your soul prior to death|200000 gp|
+
+###### ^1^ {#footnote-1}
+
+This stone has one skill associated with it, as a +2 headband of vast intelligence.

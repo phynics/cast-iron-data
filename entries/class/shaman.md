@@ -170,7 +170,7 @@ Using a hex is a standard action that doesn't provoke an attack of opportunity u
 noted. The saving throw DC to resist a hex is equal to 10 + 1/2 the shaman's level + the shaman's
 Wisdom modifier.
 
-- [Chant (Ex)](ref/shamanhex/chant)
+- [Chant (Su)](ref/shamanhex/chant)
 - [Charm (Su)](ref/shamanhex/charm)
 - [Evil Eye (Su)](ref/shamanhex/evil-eye)
 - [Fetish (Ex)](ref/shamanhex/fetish)
