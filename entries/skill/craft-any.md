@@ -112,7 +112,6 @@ first place. The cost of repairing an item is one-fifth of the item's price.
 |Acid|Alchemy|15|
 |Alchemist's fire, smokestick, or tindertwig|Alchemy|20|
 |Antitoxin, sunrod, tanglefoot bag, or thunderstone|Alchemy|25|
-
 |Armor or shield|Armor|10 + AC bonus|
 |Longbow, shortbow, or arrows|Bows|12|
 |Composite longbow or composite shortbow|Bows|15|

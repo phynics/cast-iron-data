@@ -32,7 +32,7 @@ setting to life and to present the characters with challenges that are both fair
 the local merchant prince to the rampaging dragon, you control all of the characters that are not
 being played by the players. Paizo's Pathfinder Adventure Path series, Pathfinder Modules, and
 Pathfinder Chronicles world guides provide everything you need to run a game, or you can invent your
-own, using the rules presented herein as well as the monsters found in the various bestiaries.
+own, using the rules in this book as well as the monsters found in the _Pathfinder RPG Bestiary_.
 
 **What You Need:** In addition to these rules, you will need a number of special dice to play the
 Pathfinder Roleplaying Game. The dice that come with most board games have six sides, but the

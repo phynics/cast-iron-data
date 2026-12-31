@@ -54,7 +54,7 @@ can navigate any battlefield with ease, aiding allies wherever they are needed m
 
 ### Class Features
 
-|Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|Flurry of Blows Attack Bonus|Unarmed Damage|AC Bonus|Fast Movement|
+|Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|Flurry of Blows Attack Bonus|Unarmed Damage\*|AC Bonus|Fast Movement|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |1st|+0|+2|+2|+2|Bonus feat, flurry of blows, stunning fist, unarmed strike|-1/-1|1d6|+0|+0 ft.|
 |2nd|+1|+3|+3|+3|Bonus feat, evasion|+0/+0|1d6|+0|+0 ft.|
@@ -76,6 +76,8 @@ can navigate any battlefield with ease, aiding allies wherever they are needed m
 |18th|+13/+8/+3|+11|+11|+11|Bonus feat, slow fall 90 ft.|+16/+16/+11/+11/+6/+6/+1|2d8|+4|+60 ft.|
 |19th|+14/+9/+4|+11|+11|+11|Empty body|+17/+17/+12/+12/+7/+7/+2|2d8|+4|+60 ft.|
 |20th|+15/+10/+5|+12|+12|+12|Perfect self, slow fall any distance|+18/+18/+13/+13/+8/+8/+3|2d10|+5|+60 ft.|
+
+\* The value shown is for Medium monks. See below for Small or Large monk damage.
 
 All of the following are class features of the monk.
 
