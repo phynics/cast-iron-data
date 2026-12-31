@@ -44,6 +44,5 @@ unaware of her subjugation.
 ### Construction
 
 ::: statblock
-Requirements: [crystal ball](ref/magic-wondrous/crystal-ball)
-Cost: -
+Intended magic item: [crystal ball](ref/magic-wondrous/crystal-ball)
 :::

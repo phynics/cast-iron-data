@@ -44,6 +44,5 @@ with a [remove curse](ref/spell/remove-curse) spell.
 ### Construction
 
 ::: statblock
-Requirements: [robe of stars](ref/magic-wondrous/robe-of-stars)
-Cost: -
+Intended magic item: [robe of stars](ref/magic-wondrous/robe-of-stars)
 :::

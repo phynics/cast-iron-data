@@ -36,6 +36,5 @@ and his words come off as crude and insulting. The wearer takes a -4 penalty to
 ### Construction
 
 ::: statblock
-Requirements: any magical mask or a [headband of alluring charisma](ref/magic-wondrous/headband-of-alluring-charisma)
-Cost: -
+Intended magic item: any magical mask or a [headband of alluring charisma](ref/magic-wondrous/headband-of-alluring-charisma)
 :::

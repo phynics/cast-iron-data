@@ -35,6 +35,5 @@ spell is required before this item can be removed.
 ### Construction
 
 ::: statblock
-Requirements: any pauldrons
-Cost: -
+Intended magic item: any pauldrons
 :::

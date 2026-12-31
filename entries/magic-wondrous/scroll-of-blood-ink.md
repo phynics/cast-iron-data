@@ -37,6 +37,5 @@ save halves the bleed. The bleed can be stopped with any magical healing or a su
 ### Construction
 
 ::: statblock
-Requirements: any scroll
-Cost: -
+Intended magic item: any scroll
 :::

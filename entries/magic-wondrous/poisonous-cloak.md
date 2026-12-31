@@ -44,6 +44,5 @@ victim with a [raise dead](ref/spell/raise-dead) or [resurrection](ref/spell/res
 ### Construction
 
 ::: statblock
-Requirements: [cloak of arachnida](ref/magic-wondrous/cloak-of-arachnida), [cloak of the bat](ref/magic-wondrous/cloak-of-the-bat), [cloak of etherealness](ref/magic-wondrous/cloak-of-etherealness), [cloak of resistance +5](ref/magic-wondrous/cloak-of-resistance-5), [major cloak of displacement](ref/magic-wondrous/cloak-of-displacement-major)
-Cost: -
+Intended magic item: [cloak of arachnida](ref/magic-wondrous/cloak-of-arachnida), [cloak of the bat](ref/magic-wondrous/cloak-of-the-bat), [cloak of etherealness](ref/magic-wondrous/cloak-of-etherealness), [cloak of resistance +5](ref/magic-wondrous/cloak-of-resistance-5), [major cloak of displacement](ref/magic-wondrous/cloak-of-displacement-major)
 :::

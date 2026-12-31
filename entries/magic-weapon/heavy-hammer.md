@@ -35,6 +35,5 @@ primary weapon until subject to a successful [remove curse](ref/spell/remove-cur
 ### Construction
 
 ::: statblock
-Requirements: +2 warhammer
-Cost: -
+Intended magic item: +2 warhammer
 :::

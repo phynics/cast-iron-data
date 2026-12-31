@@ -41,6 +41,5 @@ nor do foes understand the reason for the depth of their enmity.
 ### Construction
 
 ::: statblock
-Requirements: [breastplate of command](ref/magic-armor/breastplate-of-command), +1 breastplate
-Cost: -
+Intended magic item: [breastplate of command](ref/magic-armor/breastplate-of-command), +1 breastplate
 :::

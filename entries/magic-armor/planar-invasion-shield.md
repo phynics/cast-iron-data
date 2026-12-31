@@ -49,6 +49,5 @@ allows its wearer to abandon it.
 ### Construction
 
 ::: statblock
-Requirements: [absorbing shield](ref/magic-armor/absorbing-shield)
-Cost: -
+Intended magic item: [absorbing shield](ref/magic-armor/absorbing-shield)
 :::

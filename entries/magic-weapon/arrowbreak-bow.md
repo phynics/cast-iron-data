@@ -36,6 +36,5 @@ primary ranged weapon and can only be discarded after the owner is subject to a
 ### Construction
 
 ::: statblock
-Requirements: +2 shortbow
-Cost: -
+Intended magic item: +2 shortbow
 :::

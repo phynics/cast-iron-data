@@ -35,6 +35,5 @@ spell or similar effect.
 ### Construction
 
 ::: statblock
-Requirements: [cape of the mountebank](ref/magic-wondrous/cape-of-the-mountebank)
-Cost: -
+Intended magic item: [cape of the mountebank](ref/magic-wondrous/cape-of-the-mountebank)
 :::

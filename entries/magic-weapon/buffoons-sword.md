@@ -40,6 +40,5 @@ curse-ending magic can rid the wielder of the sword once its curse activates.
 ### Construction
 
 ::: statblock
-Requirements: [sword of subtlety](ref/magic-weapon/sword-of-subtlety)
-Cost: -
+Intended magic item: [sword of subtlety](ref/magic-weapon/sword-of-subtlety)
 :::

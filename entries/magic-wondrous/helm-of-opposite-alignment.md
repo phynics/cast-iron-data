@@ -48,6 +48,5 @@ it loses its magical properties.
 ### Construction
 
 ::: statblock
-Requirements: [hat of disguise](ref/magic-wondrous/hat-of-disguise), [helm of comprehend languages and read magic](ref/magic-wondrous/helm-of-comprehend-languages-and-read-magic), [helm of telepathy](ref/magic-wondrous/helm-of-telepathy)
-Cost: -
+Intended magic item: [hat of disguise](ref/magic-wondrous/hat-of-disguise), [helm of comprehend languages and read magic](ref/magic-wondrous/helm-of-comprehend-languages-and-read-magic), [helm of telepathy](ref/magic-wondrous/helm-of-telepathy)
 :::

@@ -35,6 +35,5 @@ save, the belt constricts, dealing 2d8 points of damage.
 ### Construction
 
 ::: statblock
-Requirements: [belt of mighty constitution (any)](ref/magic-wondrous/belt-of-mighty-constitution-4)
-Cost: -
+Intended magic item: [belt of mighty constitution (any)](ref/magic-wondrous/belt-of-mighty-constitution-4)
 :::

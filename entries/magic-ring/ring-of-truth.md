@@ -40,6 +40,5 @@ curse is negated.
 ### Construction
 
 ::: statblock
-Requirements: [ring of mind shielding](ref/magic-ring/ring-of-mind-shielding), [ring of x-ray vision](ref/magic-ring/ring-of-x-ray-vision)
-Cost: -
+Intended magic item: [ring of mind shielding](ref/magic-ring/ring-of-mind-shielding), [ring of x-ray vision](ref/magic-ring/ring-of-x-ray-vision)
 :::

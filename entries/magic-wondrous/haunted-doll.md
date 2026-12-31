@@ -45,6 +45,5 @@ daily abilities.
 ### Construction
 
 ::: statblock
-Requirements: [anatomy doll](ref/magic-wondrous/anatomy-doll), [hexing doll](ref/magic-wondrous/hexing-doll), [ganji doll](ref/magic-fetish/ganji-doll)
-Cost: -
+Intended magic item: [anatomy doll](ref/magic-wondrous/anatomy-doll), [hexing doll](ref/magic-wondrous/hexing-doll), [ganji doll](ref/magic-fetish/ganji-doll)
 :::

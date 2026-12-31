@@ -52,6 +52,5 @@ until the curse is broken.
 ### Construction
 
 ::: statblock
-Requirements: [ring of sustenance](ref/magic-ring/ring-of-sustenance)
-Cost: -
+Intended magic item: [ring of sustenance](ref/magic-ring/ring-of-sustenance)
 :::

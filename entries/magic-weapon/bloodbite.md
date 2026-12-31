@@ -38,6 +38,5 @@ the owner benefits from a [remove curse](ref/spell/remove-curse) spell or simila
 ### Construction
 
 ::: statblock
-Requirements: +2 [wounding](ref/magic-enh/wounding) greatsword
-Cost: -
+Intended magic item: +2 [wounding](ref/magic-enh/wounding) greatsword
 :::

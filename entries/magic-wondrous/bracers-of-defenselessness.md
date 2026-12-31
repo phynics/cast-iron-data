@@ -39,6 +39,5 @@ their curse is activated, bracers of defenselessness can be removed only by mean
 ### Construction
 
 ::: statblock
-Requirements: [bracers of armor +5](ref/magic-wondrous/bracers-of-armor-5)
-Cost: -
+Intended magic item: [bracers of armor +5](ref/magic-wondrous/bracers-of-armor-5)
 :::

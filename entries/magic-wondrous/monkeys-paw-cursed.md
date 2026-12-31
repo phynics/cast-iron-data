@@ -44,6 +44,5 @@ and their acquaintances, but regains its power once passed on to a stranger.
 ### Construction
 
 ::: statblock
-Requirements: none; this is a unique cursed item
-Cost: -
+Intended magic item: none; this is a unique cursed item
 :::

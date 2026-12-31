@@ -37,6 +37,5 @@ percentile chance), but if he is able to cast the spell, the spell has a caster 
 ### Construction
 
 ::: statblock
-Requirements: metamagic rod
-Cost: -
+Intended magic item: metamagic rod
 :::

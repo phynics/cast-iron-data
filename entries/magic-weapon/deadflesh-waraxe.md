@@ -45,6 +45,5 @@ was too late.
 ### Construction
 
 ::: statblock
-Requirements: +1 mithral ghost touch undead bane dwarven waraxe
-Cost: -
+Intended magic item: +1 mithral ghost touch undead bane dwarven waraxe
 :::

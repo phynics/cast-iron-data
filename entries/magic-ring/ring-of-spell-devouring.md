@@ -37,6 +37,5 @@ penalty on [Spellcraft](ref/skill/spellcraft) checks to identify a spell when at
 ### Construction
 
 ::: statblock
-Requirements: [ring of spell storing (any)](ref/magic-ring/ring-of-spell-storing) or a [ring of spell turning](ref/magic-ring/ring-of-spell-turning)
-Cost: -
+Intended magic item: [ring of spell storing (any)](ref/magic-ring/ring-of-spell-storing) or a [ring of spell turning](ref/magic-ring/ring-of-spell-turning)
 :::

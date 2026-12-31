@@ -51,6 +51,5 @@ action of the rod.
 ### Construction
 
 ::: statblock
-Requirements: [rod of flame extinguishing](ref/magic-rod/rod-of-flame-extinguishing)
-Cost: -
+Intended magic item: [rod of flame extinguishing](ref/magic-rod/rod-of-flame-extinguishing)
 :::

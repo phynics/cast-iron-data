@@ -41,6 +41,5 @@ life and allows for long-term storage of the item.
 ### Construction
 
 ::: statblock
-Requirements: [amulet of mighty fists](ref/magic-wondrous/amulet-of-mighty-fists), [amulet of natural armor](ref/magic-wondrous/amulet-of-natural-armor), [amulet of the planes](ref/magic-wondrous/amulet-of-the-planes), [amulet of proof against detection and location](ref/magic-wondrous/amulet-of-proof-against-detection-and-location), [brooch of shielding](ref/magic-wondrous/brooch-of-shielding), [golembane scarab](ref/magic-wondrous/golembane-scarab), [scarab of protection](ref/magic-wondrous/scarab-of-protection)
-Cost: -
+Intended magic item: [amulet of mighty fists](ref/magic-wondrous/amulet-of-mighty-fists), [amulet of natural armor](ref/magic-wondrous/amulet-of-natural-armor), [amulet of the planes](ref/magic-wondrous/amulet-of-the-planes), [amulet of proof against detection and location](ref/magic-wondrous/amulet-of-proof-against-detection-and-location), [brooch of shielding](ref/magic-wondrous/brooch-of-shielding), [golembane scarab](ref/magic-wondrous/golembane-scarab), [scarab of protection](ref/magic-wondrous/scarab-of-protection)
 :::

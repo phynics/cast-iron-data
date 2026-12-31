@@ -59,6 +59,5 @@ it.
 ### Construction
 
 ::: statblock
-Requirements: [mirror of life trapping](ref/magic-wondrous/mirror-of-life-trapping), [mirror of opposition](ref/magic-wondrous/mirror-of-opposition)
-Cost: -
+Intended magic item: [mirror of life trapping](ref/magic-wondrous/mirror-of-life-trapping), [mirror of opposition](ref/magic-wondrous/mirror-of-opposition)
 :::

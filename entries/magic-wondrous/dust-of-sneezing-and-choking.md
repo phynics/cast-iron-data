@@ -39,6 +39,5 @@ succeed on this saving throw are nonetheless disabled by choking (treat as
 ### Construction
 
 ::: statblock
-Requirements: [dust of appearance](ref/magic-wondrous/dust-of-appearance), [dust of tracelessness](ref/magic-wondrous/dust-of-tracelessness)
-Cost: -
+Intended magic item: [dust of appearance](ref/magic-wondrous/dust-of-appearance), [dust of tracelessness](ref/magic-wondrous/dust-of-tracelessness)
 :::

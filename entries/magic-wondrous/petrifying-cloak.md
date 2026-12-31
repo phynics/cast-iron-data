@@ -37,6 +37,5 @@ wearer back, at least long enough for someone to take the cloak off the wearer.
 ### Construction
 
 ::: statblock
-Requirements: any cloak
-Cost: -
+Intended magic item: any cloak
 :::

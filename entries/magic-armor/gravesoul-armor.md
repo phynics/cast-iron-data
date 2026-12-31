@@ -57,6 +57,5 @@ discarded without any magical assistance.
 ### Construction
 
 ::: statblock
-Requirements: +1 undead controlling studded leather
-Cost: -
+Intended magic item: +1 undead controlling studded leather
 :::

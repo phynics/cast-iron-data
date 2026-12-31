@@ -35,6 +35,5 @@ instead of the desired effect, the staff acts like a [rod of wonder](ref/magic-r
 ### Construction
 
 ::: statblock
-Requirements: any staff
-Cost: -
+Intended magic item: any staff
 :::

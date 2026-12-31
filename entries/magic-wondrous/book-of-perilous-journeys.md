@@ -45,6 +45,5 @@ reappears later, however, at a random location.
 ### Construction
 
 ::: statblock
-Requirements: [monster almanac](ref/magic-wondrous/monster-almanac)
-Cost: -
+Intended magic item: [monster almanac](ref/magic-wondrous/monster-almanac)
 :::

@@ -38,6 +38,5 @@ a loadstone, the item may be discarded normally and no longer haunts the individ
 ### Construction
 
 ::: statblock
-Requirements: [ioun stone](ref/magic-wondrous/ioun-stone), [stone of alarm](ref/magic-wondrous/stone-of-alarm), [stone of conjuring earth elementals](ref/magic-wondrous/stone-of-conjuring-earth-elementals), [stone of good luck](ref/magic-wondrous/stone-of-good-luck-luckstone)
-Cost: -
+Intended magic item: [ioun stone](ref/magic-wondrous/ioun-stone), [stone of alarm](ref/magic-wondrous/stone-of-alarm), [stone of conjuring earth elementals](ref/magic-wondrous/stone-of-conjuring-earth-elementals), [stone of good luck](ref/magic-wondrous/stone-of-good-luck-luckstone)
 :::

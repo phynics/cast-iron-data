@@ -42,6 +42,5 @@ ownership has not been transferred through sale, gift, or theft.
 ### Construction
 
 ::: statblock
-Requirements: [darkskull](ref/magic-wondrous/darkskull)
-Cost: -
+Intended magic item: [darkskull](ref/magic-wondrous/darkskull)
 :::

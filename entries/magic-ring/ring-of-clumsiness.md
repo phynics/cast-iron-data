@@ -38,6 +38,5 @@ spell failure chances.)
 ### Construction
 
 ::: statblock
-Requirements: [ring of feather falling](ref/magic-ring/ring-of-feather-falling)
-Cost: -
+Intended magic item: [ring of feather falling](ref/magic-ring/ring-of-feather-falling)
 :::

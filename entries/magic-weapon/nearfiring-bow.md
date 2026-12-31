@@ -37,6 +37,5 @@ effect.
 ### Construction
 
 ::: statblock
-Requirements: +2 _distance_ shortbow
-Cost: -
+Intended magic item: +2 _distance_ shortbow
 :::

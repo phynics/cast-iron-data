@@ -36,6 +36,5 @@ next turn.
 ### Construction
 
 ::: statblock
-Requirements: +2 glaive
-Cost: -
+Intended magic item: +2 glaive
 :::

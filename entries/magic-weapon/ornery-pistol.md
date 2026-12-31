@@ -39,6 +39,5 @@ powder when the action is taken.
 ### Construction
 
 ::: statblock
-Requirements: any pistol
-Cost: -
+Intended magic item: any pistol
 :::

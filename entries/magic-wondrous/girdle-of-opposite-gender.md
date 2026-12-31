@@ -41,6 +41,5 @@ girdle once, though other girdles of this type can cause further transformations
 ### Construction
 
 ::: statblock
-Requirements: any belt
-Cost: -
+Intended magic item: any belt
 :::
