@@ -34,3 +34,5 @@ saving throw (DC = 10 + the bonus that Power Attack would have applied to the at
 damage roll) or be [sickened](ref/misc/sickened) for 1 round.
 
 **Drawback:** Jarring armor reduces your speed by 5 feet.
+
+See also [Armor Modifications](ref/rule/armor-modifications).

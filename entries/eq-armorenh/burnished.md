@@ -28,3 +28,5 @@ throw, a target may only be affected by this armor modification once per day.
 
 **Drawback:** Polished armor imparts a -10 penalty to Stealth checks made in areas of bright or
 normal light.
+
+See also [Armor Modifications](ref/rule/armor-modifications).
