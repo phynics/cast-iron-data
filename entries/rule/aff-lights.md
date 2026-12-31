@@ -46,6 +46,14 @@ Bearers, affiliation is nearly always granted. Of course, affiliation is just as
 if word of cruelty, betrayal of Lantern Bearer ideals, or willing association with demonic agencies
 comes to light.
 
+### Redeemed Drow
+
+Drow raised from childhood in societies outside of the traditional demon-worshiping cruelties in the
+Darklands retain all of the typical [drow](ref/race/drow) abilities (as such, they are more powerful
+characters and can be used as PCs only at the GM's discretion). The fact that they lose none of
+these powers upon shifting alignment is all the proof the Lantern Bearers need that being born a
+drow does not mean one must be evil, and that redemption is possible for all.
+
 ### Associated Concepts
 
 **Prestige Classes:** [Lantern Bearer](ref/pclass/lantern-bearer)

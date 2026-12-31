@@ -90,3 +90,16 @@ attempt a Will save against the effect's DC to resist acting out that order. Suc
 the existing charm or compulsion effect, but does allow the armiger to resist betraying her beliefs.
 
 This replaces bravery.
+
+## Joining the Hellknights {#joining-the-hellknights}
+
+While many fighters who seek to join the [Hellknights](ref/rule/aff-lawknights) opt to take the
+armiger archetype, characters from any class are welcome to petition to join the Hellknights
+(provided the character is lawful). When a character seeks to join, he must either receive the
+patronage of a serving Hellknight or make plain his intentions by petitioning at a Hellknight
+order's citadel. This begins a course of intensive reeducation and physical training that takes as
+long as the armiger's trainer considers necessary, although the basic curriculum takes about 3
+years. At the end of this period of training, the armiger must pass the
+[Hellknight](ref/pclass/hellknight) test - particularly brave or foolhardy armigers can always
+petition to take the test before their training is complete, but in most cases, this merely results
+in the armiger's untimely demise.

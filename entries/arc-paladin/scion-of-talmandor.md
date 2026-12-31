@@ -34,7 +34,6 @@ trades = [
   { alters = "Class skills", feature = "class-skills", by = ["scion-s-faith"] },
 ]
 +++
-
 While all Steel Falcons are peerless proponents of the rights of the downtrodden, those who endeavor
 to make the spread of liberty as peaceful as possible often become scions of Talmandor, honoring the
 powerful avoral agathion who serves as the patron of the Steel Falcons. Talmandor is reluctant to
@@ -42,7 +41,8 @@ act directly on behalf of the [Eagle Knights](ref/rule/aff-vangard) and even mor
 accept their worship, preferring to lend assistance primarily by being a voice of reason and
 dispensing wise counsel when it is most needed. A scion of Talmandor attempts to exemplify this
 selfless altruism, offering assistance to the oppressed and facilitating the peaceful transfer of
-power from the few to the many.
+power from the few to the many. Talmandor does not grant domains or have a favored weapon, and those
+who seek to worship him do not gain special favor.
 
 Scions of Talmandor look to the brutality of the revolution in Galt, Andoran's neighbor, as a
 cautionary tale and an unfortunate blemish on populism's short history. They also reject the
