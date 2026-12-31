@@ -155,7 +155,7 @@ action, or if it casts a psychic magic spell as a standard action, it can do so 
 (minimum 0 PE).
 
 **Spectral Attacks (Su)** An etheric dragon's bite or claw attacks are considered to be [ghost
-touch](ref/magic-enh/ghost-touch-armor) weapons.
+touch](ref/magic-enh/ghost-touch-weapon) weapons.
 
 **Spirit Eater (Su)** A creature devoured by a young or older etheric dragon cannot be raised from
 the dead with any magic less powerful than a mythic [wish](ref/spell/wish).
