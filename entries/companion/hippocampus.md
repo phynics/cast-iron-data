@@ -45,4 +45,4 @@ Ability Scores: Str +2, Dex +4
 ### [Mastery](ref/feat/monstrous-mount-mastery) (7th Level)
 
 The hippocampus's swim speed increases by 20 feet, and it gains a tail slap secondary attack that
-deals id4 points of damage plus half its Strength bonus.
+deals 1d4 points of damage plus half its Strength bonus.

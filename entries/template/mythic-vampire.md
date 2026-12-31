@@ -48,9 +48,9 @@ base vampire's CR.
 > for every 2 mythic ranks the vampire has.
 >
 > **Overcome Weakness:** If a mythic vampire begins its turn in an area of direct sunlight, it is
-> [sickened](ref/misc/sickened) (rather than [staggered](ref/misc/staggered)), takes 10 points of
-> damage, and loses its [fast healing](ref/umr/fast-healing) ability each round it remains in
-> sunlight. At higher ranks, it can overcome or ignore other vampire weaknesses or aversions, as
+> [nauseated](ref/misc/nauseated) (rather than [staggered](ref/misc/staggered)), takes 10 points of
+> damage, and loses its [fast healing](ref/umr/fast-healing) ability for that round. The vampire is
+> still destroyed on the second round. At higher ranks, it can overcome or ignore other vampire weaknesses or aversions, as
 > follows: garlic (4th rank), mirrors and holy symbols (6th rank), invitation (8th rank), running
 > water (10th rank).
 >

@@ -61,7 +61,7 @@ uses the base creature's abilities except as noted below.
 
 **AC:** The base creature's natural armor changes as follows.
 
-|Exoskelton Size|Natural Armor Bonus|
+|Exoskeleton Size|Natural Armor Bonus|
 | --- | --- |
 |Tiny or smaller|+0|
 |Small|+1|
@@ -77,7 +77,7 @@ Hit Dice, it can't be made into an exoskeleton by the [animate dead](ref/spell/a
 An exoskeleton uses its Charisma modifier (instead of its Constitution modifier) to determine bonus
 hit points.
 
-|Exoskelton Size|Bonus Hit Dice|
+|Exoskeleton Size|Bonus Hit Dice|
 | --- | --- |
 |Tiny or smaller|-|
 |Small or Medium|+1|

@@ -373,4 +373,4 @@ tendency to react to any perceived slight with violence is an advantage more oft
 [greater teleport](ref/spell/teleport-greater). Replace _[horrid wilting](ref/spell/horrid-wilting)_
 with [chain lightning](ref/spell/chain-lightning) 3/day.
 
-**Abilities:** A half-vrock gains Str +4, Dex +2, Con +4, Int +2, Wis 4, and Cha +2.
+**Abilities:** A half-vrock gains Str +4, Dex +2, Con +4, Int +2, Wis +4, and Cha +2.
