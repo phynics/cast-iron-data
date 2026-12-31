@@ -36,5 +36,5 @@ though it affects the creation of potions instead of the normal casting of spell
 potions apply to their level after the application of any relevant metamagic feats (if the feat
 affects the component spell's level).
 
-Other versatile bewing feats: [Healing Potion](ref/feat/healing-potion),
+Other versatile brewing feats: [Healing Potion](ref/feat/healing-potion),
 [Lengthy Potion](ref/feat/lengthy-potion), [Vaporous Potion](ref/feat/vaporous-potion).
