@@ -43,7 +43,7 @@ Chapter 2.
 - [Hobgoblin](ref/race/hobgoblin)
 - [Kobold](ref/race/kobold)
 - [Merfolk](ref/race/merfolk)
-- Mite
+- [Mite](ref/monster/mite)
 - [Orc](ref/race/orc)
 - [Tengu](ref/race/tengu)
 - [Tiefling](ref/race/tiefling)
@@ -54,12 +54,12 @@ intended as monstrous foes, not as PC races, and if you allow players to play on
 creatures, you should allow characters who pick from the list above or from the seven core races to
 start play at 2nd level.
 
-- Boggard
-- Bugbear
-- Dark Creeper
+- [Boggard](ref/monster/boggard)
+- [Bugbear](ref/monster/bugbear)
+- [Dark Creeper](ref/monster/dark-folk-dark-creeper)
 - [Drow](ref/race/drow)
 - [Duergar](ref/race/duergar)
-- Gnoll
-- Lizardfolk
-- Morlock
+- [Gnoll](ref/monster/gnoll)
+- [Lizardfolk](ref/monster/lizardfolk)
+- [Morlock](ref/monster/morlock)
 - [Svirfneblin](ref/race/svirfneblin)
