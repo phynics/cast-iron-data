@@ -23,8 +23,6 @@ aura = "moderate transmutation"
 caster_level = "7th"
 +++
 
-## Gauntlet of Rust
-
 ::: statblock
 Aura: moderate transmutation
 CL: 7th
@@ -32,6 +30,8 @@ Slot: hands
 Price: 34,500 gp
 Weight: 1 lb.
 :::
+
+## Gauntlet of Rust
 
 This single metal gauntlet looks rusted and pitted but is actually quite powerful. Once per day, it
 can affect an object as with the _[rusting grasp](ref/spell/rusting-grasp)_ spell. It also

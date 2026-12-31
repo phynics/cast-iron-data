@@ -26,6 +26,8 @@ Weight: 15 lbs.
 Category: Adventuring Gear
 :::
 
+This tent weighs 1/4 this amount when made for Small characters.
+
 A hanging tent is a [small tent](ref/eq-misc/tent-small) (able to comfortably house a single Medium
 creature) with a teardrop shape, which hangs from a sturdy anchor rope. The rope can be tied to a
 tree limb, grappling hook, or even a piton hammered into a cliff side. Hanging tents are used

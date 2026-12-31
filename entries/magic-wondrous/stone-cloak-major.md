@@ -43,6 +43,6 @@ This effect can be dismissed as a free action.
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [stone shape](ref/spell/stone-shape) (minor) or [stoneskin](ref/spell/stoneskin) (major)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [stoneskin](ref/spell/stoneskin)
 Cost: 10,000 gp
 :::

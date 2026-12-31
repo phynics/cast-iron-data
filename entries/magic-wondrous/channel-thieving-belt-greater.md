@@ -20,8 +20,6 @@ aura = "moderate conjuration and necromancy"
 caster_level = "7th"
 +++
 
-## Channel-Thieving Belt
-
 ::: statblock
 Aura: moderate conjuration and necromancy
 CL: 7th
@@ -29,6 +27,8 @@ Slot: belt
 Price: 9,200 gp
 Weight: 2 lbs.
 :::
+
+## Channel-Thieving Belt
 
 This wide black leather belt is inlaid with spiraling copper runes. If the wearer is a living
 creature, she heals each time she is within the area of a [burst](ref/misc/burst) of
@@ -44,6 +44,6 @@ energy.
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [cure light wounds](ref/spell/cure-light-wounds) and [inflict light wounds](ref/spell/inflict-light-wounds) (normal belt), [cure serious wounds](ref/spell/cure-serious-wounds) and [inflict serious wounds](ref/spell/inflict-serious-wounds) (greater belt)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [cure serious wounds](ref/spell/cure-serious-wounds), [inflict serious wounds](ref/spell/inflict-serious-wounds)
 Cost: 4,600 gp
 :::

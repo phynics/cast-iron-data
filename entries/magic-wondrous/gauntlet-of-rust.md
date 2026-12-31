@@ -36,11 +36,6 @@ can affect an object as with the _[rusting grasp](ref/spell/rusting-grasp)_ spel
 completely protects the wearer and her gear from rust (magical or otherwise), including the attack
 of a [rust monster](ref/monster/rust-monster).
 
-### Gauntlet of Rust (Greater)
-
-This item is identical to a gauntlet of rust, except the wearer can use
-_[rusting grasp](ref/spell/rusting-grasp)_ 3 times per day.
-
 ### Construction
 
 ::: statblock

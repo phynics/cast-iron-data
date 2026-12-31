@@ -80,8 +80,14 @@ body = [
     { text = "100" },
     { text = "100" },
     { text = "91–100" },
-    { text = "Roll again twice2" },
+    { text = "Roll again twice^2^" },
     { text = "—" },
+  ],
+  [
+    { text = "^1^Add to enhancement bonus on Table 15–3 in the Pathfinder RPG Core Rulebook to determine total market price.", colspan = 5 },
+  ],
+  [
+    { text = "^2^If you roll a special ability twice, only one counts.", colspan = 5 },
   ],
 ]
 :::

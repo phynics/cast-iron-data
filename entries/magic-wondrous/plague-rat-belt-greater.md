@@ -20,8 +20,6 @@ aura = "moderate transmutation"
 caster_level = "8th"
 +++
 
-## Plague Rat Belt
-
 ::: statblock
 Aura: moderate transmutation
 CL: 8th
@@ -29,6 +27,8 @@ Slot: belt
 Price: 11,200 gp
 Weight: 1 lb.
 :::
+
+## Plague Rat Belt
 
 This belt grants its wearer a +2 enhancement bonus to Constitution. Treat this as a
 [temporary ability bonus](ref/rule/ability-score-bonuses) for the first 24 hours the belt is worn.
@@ -43,6 +43,6 @@ a +2 enhancement bonus to Dexterity and Constitution. Treat this as a
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bear's endurance](ref/spell/bears-endurance), [neutralize poison](ref/spell/neutralize-poison), [remove disease](ref/spell/remove-disease), [cat's grace](ref/spell/cats-grace) (greater plague rat belt only)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bear's endurance](ref/spell/bears-endurance), [cat's grace](ref/spell/cats-grace), [neutralize poison](ref/spell/neutralize-poison), [remove disease](ref/spell/remove-disease)
 Cost: 5,600 gp
 :::

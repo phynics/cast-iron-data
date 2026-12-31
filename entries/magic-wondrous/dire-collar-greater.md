@@ -20,8 +20,6 @@ aura = "moderate transmutation"
 caster_level = "9th"
 +++
 
-## Dire Collar
-
 ::: statblock
 Aura: moderate transmutation
 CL: 9th
@@ -29,6 +27,8 @@ Slot: neck
 Price: 14,000 gp
 Weight: 2 lbs.
 :::
+
+## Dire Collar
 
 This leather collar resizes to fit almost any size of creature. Once per day on command, the
 creature that fastened the dire collar to the animal can cause that animal to grow larger and more

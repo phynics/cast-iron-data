@@ -36,13 +36,9 @@ to spot or locate traps and devices on the floor with 10 feet. This includes pit
 and other mechanical and magical devices located on or attached to the floor. This bonus also
 applies to AC and on any Reflex saving throws against such traps.
 
-**Major:** These boots look and act as the _minor burglar boots,_ but grant a +10 competence bonus
-on Perception checks and to AC and on Reflex saves. Also, once per day on command, these boots grant
-the wearer the ability to use _[find traps](ref/spell/find-traps)_ as the spell.
-
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [find traps](ref/spell/find-traps) (major only), creator must have 4 (minor) or 12 (major) ranks in Perception
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), creator must have 4 ranks in Perception
 Cost: 2,000 gp
 :::

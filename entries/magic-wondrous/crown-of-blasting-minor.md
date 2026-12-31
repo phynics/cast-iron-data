@@ -36,12 +36,9 @@ Weight: 1 lb.
 **Minor:** On command, this simple golden crown projects a blast of
 _[searing light](ref/spell/searing-light)_ (3d8 points of damage) once per day.
 
-**Major**: On command, this elaborate golden crown projects a blast of
-_[searing light](ref/spell/searing-light)_ (5d8 maximized for 40 points of damage) once per day.
-
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [Maximize Spell](ref/feat/maximize-spell) (major only), [searing light](ref/spell/searing-light)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [searing light](ref/spell/searing-light)
 Cost: 3,240 gp
 :::

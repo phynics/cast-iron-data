@@ -43,6 +43,6 @@ the wearer the ability to use _[find traps](ref/spell/find-traps)_ as the spell.
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [find traps](ref/spell/find-traps) (major only), creator must have 4 (minor) or 12 (major) ranks in Perception
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [find traps](ref/spell/find-traps), creator must have at least 12 ranks in Perception
 Cost: 23,000 gp
 :::

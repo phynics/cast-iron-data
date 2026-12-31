@@ -39,12 +39,9 @@ If an activated time bomb is broken, tipped over, or otherwise disturbed before 
 completely and it detonates, the magic is ruined. If it is disarmed in this manner without being
 damaged, the item can thereafter function as a normal hourglass.
 
-A **greater time bomb** functions as a time bomb, but deals 13d6 points of fire damage (Reflex DC 20
-half).
-
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [alarm](ref/spell/alarm), [fireball](ref/spell/fireball) (normal only), [delayed blast fireball](ref/spell/delayed-blast-fireball) (greater only)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [alarm](ref/spell/alarm), [fireball](ref/spell/fireball)
 Cost: 500 gp
 :::

@@ -23,8 +23,6 @@ aura = "moderate divination"
 caster_level = "8th"
 +++
 
-## Sniper Goggles
-
 ::: statblock
 Aura: moderate divination
 CL: 8th
@@ -32,6 +30,8 @@ Slot: eyes
 Price: 50,000 gp
 Weight: —
 :::
+
+## Sniper Goggles
 
 The leather strap attached to these bulbous lenses allows their wearer to fit them to his head. The
 wearer of these goggles can make ranged [sneak attacks](ref/ability/sneak-attack) from any distance

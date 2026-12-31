@@ -39,16 +39,9 @@ manipulate objects about as well as the wearer's normal limbs (though any activi
 is beyond the tail's capabilities). The belt can function as a tail for 5 minutes per day. These
 minutes do not need to be consecutive.
 
-**Monkey Belt (Greater):** This belt functions as a monkey belt, except it grants the wearer a +2
-enhancement bonus to Strength and Dexterity. Treat this as a temporary ability bonus for the first
-24 hours the belt is worn.
-
-When the wearer speaks the command word to transform the belt into a prehensile tail, a greater
-monkey belt also gives the wearer a +5 circumstance bonus on Climb checks.
-
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [beast shape I](ref/spell/beast-shape-1), [cat's grace](ref/spell/cats-grace), [bull's strength](ref/spell/bulls-strength) (greater monkey belt only)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [beast shape I](ref/spell/beast-shape-1), [cat's grace](ref/spell/cats-grace)
 Cost: 4,700 gp
 :::

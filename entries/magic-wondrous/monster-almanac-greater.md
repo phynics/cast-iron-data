@@ -20,8 +20,6 @@ aura = "moderate divination"
 caster_level = "11th"
 +++
 
-## Monster Almanac
-
 ::: statblock
 Aura: moderate divination
 CL: 11th
@@ -29,18 +27,6 @@ Slot: none
 Price: 20,000 gp
 Weight: 4 lbs.
 :::
-
-This sketchbook has up to 100 pages full of scribbled notes and hasty sketches about monsters. When
-the user focuses on a particular page, the text and pictures start moving, revealing more details
-about the creature.
-
-The user must spend 10 minutes researching a particular type of monster to get any benefit from the
-almanac. If the user is trained in the appropriate [Knowledge](ref/skill/knowledge-all) skill to
-identify a monster, he gets a +2 circumstance bonus on his check. He can attempt a Knowledge check
-to identify a creature despite being untrained in the appropriate skill (but without the +2 bonus)
-as long as the check's DC is no higher than 15.
-
-## Greater Monster Almanac
 
 The countless pages of this heavy tome bear detailed illustrations and descriptions of creatures
 from the Material Plane and other planes, including numerous Material Plane planets and the vast
@@ -60,6 +46,6 @@ trained in the relevant Knowledge skill.
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [augury](ref/spell/augury) (normal only), [silent image](ref/spell/silent-image) (normal only), [legend lore](ref/spell/legend-lore) (greater only), [major image](ref/spell/major-image) (greater only)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [legend lore](ref/spell/legend-lore), [major image](ref/spell/major-image)
 Cost: 10,000 gp
 :::

@@ -30,8 +30,8 @@ Price: 42,000 gp
 Weight: 1 lb.
 :::
 
-This thick leather belt is buckled with a bright bronze clasp in the shape of a fist. When worn, it
-grants its wearer an enhancement bonus to Strength and allows him to apply his Strength modifier as
+**Belt of Mighty Hurling (Lesser):** This thick leather belt is buckled with a bright bronze clasp in the shape of a fist. When worn, it
+grants its wearer a +2 enhancement bonus to Strength and allows him to apply his Strength modifier as
 a bonus on attack rolls instead of his Dexterity modifier when making ranged attacks with thrown
 weapons. Also, the range increment of any weapon thrown by the wearer gains a +10-foot bonus. Treat
 this Strength bonus as a [temporary ability bonus](ref/rule/ability-score-bonuses) for the first 24
@@ -46,6 +46,6 @@ bonus to Strength as a temporary ability bonus for the first 24 hours the belt i
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bull's strength](ref/spell/bulls-strength), [longshot](ref/spell/longshot), [returning weapon](ref/spell/returning-weapon) (greater belt of mighty hurling only)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bull's strength](ref/spell/bulls-strength), [longshot](ref/spell/longshot), [returning weapon](ref/spell/returning-weapon)
 Cost: 21,000 gp
 :::

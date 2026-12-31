@@ -34,9 +34,6 @@ bestial. The collar's fastener must be within 30 feet of the animal to do so. Th
 benefits of an [enlarge person](ref/spell/enlarge-person) spell (despite the normal targeting
 restrictions of that spell) for 1 minute.
 
-The **greater dire collar** collar functions as above, except that the animal wearing it gains the
-benefit of an _[animal growth](ref/spell/animal-growth)_ spell for 1 minute.
-
 ### Construction
 
 ::: statblock

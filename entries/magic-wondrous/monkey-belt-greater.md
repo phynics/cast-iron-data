@@ -20,8 +20,6 @@ aura = "moderate transmutation"
 caster_level = "8th"
 +++
 
-## Monkey Belt
-
 ::: statblock
 Aura: moderate transmutation
 CL: 8th
@@ -29,6 +27,8 @@ Slot: belt
 Price: 18,000 gp
 Weight: 1 lb.
 :::
+
+## Monkey Belt
 
 This furry brown belt resembles the tail of a monkey. The belt grants the wearer a +2 enhancement
 bonus to Dexterity. Treat this as a [temporary ability bonus](ref/rule/ability-score-bonuses) for
@@ -51,6 +51,6 @@ monkey belt also gives the wearer a +5 circumstance bonus on Climb checks.
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [beast shape I](ref/spell/beast-shape-1), [cat's grace](ref/spell/cats-grace), [bull's strength](ref/spell/bulls-strength) (greater monkey belt only)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [beast shape I](ref/spell/beast-shape-1), [bull's strength](ref/spell/bulls-strength), [cat's grace](ref/spell/cats-grace)
 Cost: 9,000 gp
 :::

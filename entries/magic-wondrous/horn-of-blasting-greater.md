@@ -23,8 +23,6 @@ aura = "strong evocation"
 caster_level = "16th"
 +++
 
-## Horn of Blasting
-
 ::: statblock
 Aura: strong evocation
 CL: 16th
@@ -32,6 +30,8 @@ Slot: none
 Price: 70,000 gp
 Weight: 1 lb.
 :::
+
+## Horn of Blasting
 
 This spiraling animal horn can be sounded as a normal horn, but if the command word is spoken and
 the instrument is then played, it deals 5d6 points of sonic damage to creatures within a 40-foot
@@ -53,6 +53,6 @@ blasting also has a 20% cumulative chance of exploding for each usage beyond the
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [shout](ref/spell/shout) (normal only), [greater shout](ref/spell/shout-greater) (greater only)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [greater shout](ref/spell/shout-greater)
 Cost: 35,000 gp
 :::

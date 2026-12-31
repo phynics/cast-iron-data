@@ -20,8 +20,6 @@ aura = "strong evocation"
 caster_level = "13th"
 +++
 
-## Time Bomb
-
 ::: statblock
 Aura: strong evocation
 CL: 13th
@@ -29,6 +27,8 @@ Slot: none
 Price: 6,000 gp
 Weight: 1 lb.
 :::
+
+## Time Bomb
 
 A **time bomb** consists of an 6-inch-tall [hourglass](ref/eq-misc/hourglass-1-hour) in an obsidian
 frame etched with tiny runes. To activate it, the user must uncap one end and place an amount of
@@ -47,6 +47,6 @@ half).
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [alarm](ref/spell/alarm), [fireball](ref/spell/fireball) (normal only), [delayed blast fireball](ref/spell/delayed-blast-fireball) (greater only)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [alarm](ref/spell/alarm), [delayed blast fireball](ref/spell/delayed-blast-fireball)
 Cost: 3,000 gp
 :::

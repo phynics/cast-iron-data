@@ -36,10 +36,6 @@ including crossbows) as if she were proficient in its use. If she already has pr
 type of bow, she gains a +2 competence bonus on attack rolls and a +1 competence bonus on damage
 rolls whenever using that type of bow. Both bracers must be worn for the magic to be effective.
 
-**Lesser bracers of archery** are typically constructed of lighter material. They function as
-greater bracers of archery, except they grant a +1 competence bonus on attack rolls and no bonus on
-damage rolls.
-
 ### Construction
 
 ::: statblock
