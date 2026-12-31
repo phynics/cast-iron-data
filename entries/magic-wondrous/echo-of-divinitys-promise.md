@@ -19,12 +19,12 @@ category = "Wondrous Items"
 price = "1,400 gp"
 weight = "8 lbs."
 slot = "none"
-aura = "moderate evocatino"
+aura = "moderate evocation"
 caster_level = "7th"
 +++
 
 ::: statblock
-Aura: moderate evocatino
+Aura: moderate evocation
 CL: 7th
 Slot: none
 Price: 1,400 gp
