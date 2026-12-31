@@ -97,7 +97,7 @@ factors into account and adjust your monster accordingly.
 |Large|-1|+1|-2|-4|
 |Huge|-2|+2|-4|-8|
 |Gargantuan|-4|+4|-6|-12|
-|Colossal|-8|+6|-8|-16|
+|Colossal|-8|+8|-8|-16|
 
 ### Step 3: Ability Scores
 
@@ -142,3 +142,12 @@ original creature deviated from these values, the new one should do so in a simi
 example, if the original creature had higher than normal hit points but a lower than normal CR, the
 creature should maintain that balance at a higher CR (even though its hit points and AC both
 increased).
+
+## Reducing Hit Dice
+
+The rules for increasing a creature's Hit Dice can be used to reduce them as well, creating a weak
+or infant version of the creature. While the process is the same as for increasing a creature's Hit
+Dice, each individual step is reversed, with the creature taking a reduction in Hit Dice, hit
+points, and other statistics based on these values. When using Table 2-1, use the Lower CR column
+when adding up the average reductions to its statistics. As a general rule, if a creature loses 50%
+of its original Hit Dice, it should probably reduce in size as well.

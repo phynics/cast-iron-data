@@ -25,3 +25,6 @@ Effect: 1d2 Strength and 1d2 Constitution damage
 Cure: 1 save
 Cost: 800 gp
 :::
+
+A DC 25 Craft (alchemy) check and 250 gp worth of reagents can preserve the venom somewhat, although
+the procedure dilutes it significantly.
