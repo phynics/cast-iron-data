@@ -28,4 +28,4 @@ penalty on melee attack rolls or to AC while [prone](ref/rule/prone). Further, y
 stand up from lying prone without provoking attacks of opportunity, and you can stand up as a swift
 action if you succeed at a DC 20 Acrobatics check.\
 **Normal:** You take a -4 penalty on attack rolls and AC against melee attacks while prone. Standing
-up is a standard action that provokes attacks of opportunity.
+up is a move action that provokes attacks of opportunity.
