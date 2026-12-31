@@ -32,7 +32,7 @@ Weight: 8 lbs.
 :::
 
 This +3 [frost](ref/magic-enh/frost) [greatsword](ref/eq-weapon/greatsword) sheds light as a
-[torch](ref/eq-misc/torch) when the temperature drops below 0 F. At such times it cannot be
+[torch](ref/eq-misc/torch) when the temperature drops below 0° F. At such times it cannot be
 concealed when drawn, nor can its light be shut off. Its wielder is protected from fire; the sword
 absorbs the first 10 points of fire damage each round that the wielder would otherwise take.
 

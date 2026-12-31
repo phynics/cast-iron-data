@@ -60,7 +60,7 @@ creature would have opposed you in life.
 
 If the dead creature's alignment was different from yours, the corpse gets a Will save to resist the
 spell as if it were alive. If successful, the corpse can refuse to answer your questions or attempt
-to deceive you, using Bluff. The soul can only speak about what it knew in life. It cannot answer
+to deceive you, using Bluff. The corpse can only speak about what it knew in life. It cannot answer
 any questions that pertain to events that occurred after its death.
 
 If the corpse has been subject to [speak with dead](ref/spell/speak-with-dead) within the past week,

@@ -133,7 +133,7 @@ spell remains available to the target for 24 hours. The spell can be any arcane 
 uniila can never use this ability on herself or non-mortal targets.
 
 Once a target chooses to make use of this spell, it is cast at the uniila's caster level (typically
-8th) and is treated as having the [evil](ref/spelldef/evil) subtype. In addition, as the uniila
+8th) and is treated as having the [evil](ref/subtype/evil) subtype. In addition, as the uniila
 chooses, she may spontaneously add the effects of any metamagic feat to the spell (without the spell
 being treated as though it were of an increased spell level). Typically, uniilas use this ability to
 compel magic users to rely on them for more powerful magic, though they might also use effects like

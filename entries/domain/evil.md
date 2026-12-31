@@ -43,7 +43,7 @@ features = [
 Asmodeus, Lamashtu, Norgorber, Rovagug, Urgathoa, Zon-Kuthon. These are examples.
 
 **Granted Powers:** You are sinister and cruel, and have wholly pledged your soul to the cause of
-[evil](ref/spelldef/evil).
+evil.
 
 ## Touch of Evil (Sp) {#touch-of-evil}
 
@@ -69,7 +69,7 @@ at 8th level, and an additional time per day for every four levels beyond 8th.
 
 ## Cannibalism Subdomain {#sec-cannibalism-subdomain}
 
-**Associated Domain:** [Evil](ref/spelldef/evil).
+**Associated Domain:** Evil.
 
 **Associated Deities:** Lamashtu, Rovagug, Urgathoa.
 
@@ -91,7 +91,7 @@ this ability a number of times per day equal to 3 + your Wisdom modifier.
 
 ## Corruption Subdomain {#sec-corruption-subdomain}
 
-**Associated Domain:** [Evil](ref/spelldef/evil).
+**Associated Domain:** Evil.
 
 **Associated Deities:** Asmodeus, Dahak, General Susumu, Gyronna, Lamashtu, Rovagug, Urgathoa.
 
@@ -112,7 +112,7 @@ levels beyond 8th.
 
 ## Daemon Subdomain {#sec-daemon-subdomain}
 
-**Associated Domain:** [Evil](ref/spelldef/evil).
+**Associated Domain:** Evil.
 
 **Replacement Power:** The following granted power replaces the scythe of evil power of the Evil
 domain. [Daemons](ref/family/daemon) are a race of neutral evil outsiders (see Pathfinder RPG
@@ -130,7 +130,7 @@ but these rounds do not need to be consecutive. This is a mind-affecting effect.
 
 ## Demodand Subdomain {#sec-demodand-subdomain}
 
-**Associated Domains:** Chaos, [Evil](ref/spelldef/evil).
+**Associated Domains:** Chaos, Evil.
 
 **Associated Deities:** Rovagug, Yaezhing.
 
@@ -149,7 +149,7 @@ modifier.
 
 ## Demon Subdomain {#sec-demon-subdomain}
 
-**Associated Domains:** Chaos, [Evil](ref/spelldef/evil).
+**Associated Domains:** Chaos, Evil.
 
 **Replacement Power:** The following granted power replaces the touch of chaos power of the Chaos
 domain or the touch of evil power of the Evil domain. [Demons](ref/family/demon) are a race of
@@ -166,7 +166,7 @@ require the _magic circle_ spell.
 
 ## Devil Subdomain {#sec-devil-subdomain}
 
-**Associated Domains:** [Evil](ref/spelldef/evil), Law.
+**Associated Domains:** Evil, Law.
 
 **Replacement Power:** The following granted power replaces the touch of evil power of the Evil
 domain or the touch of law power of the Law domain. [Devils](ref/family/devil) are a race of lawful
@@ -184,7 +184,7 @@ only). This _planar binding_ doesn't require the _magic circle_ spell.
 
 ## Fear Subdomain {#sec-fear-subdomain}
 
-**Associated Domain:** [Evil](ref/spelldef/evil).
+**Associated Domain:** Evil.
 
 **Replacement Power:** The following granted power replaces the scythe of evil power of the Evil
 domain.
@@ -200,7 +200,7 @@ additional time per day for every four levels beyond 8th.
 
 ## Kyton Subdomain {#sec-kyton-subdomain}
 
-**Associated Domains:** [Evil](ref/spelldef/evil), Law.
+**Associated Domains:** Evil, Law.
 
 **Associated Deities:** Zon-Kuthon.
 
@@ -219,7 +219,7 @@ UM, 5th—_[symbol of pain](ref/spell/symbol-of-pain)_.
 
 ## Plague Subdomain {#sec-plague-subdomain}
 
-**Associated Domains:** Death, [Evil](ref/spelldef/evil).
+**Associated Domains:** Death, Evil.
 
 **Associated Deities:** Apollyon, Cyth-V'sug, Ghlaunder, Urgathoa.
 
@@ -240,7 +240,7 @@ level, plus one additional time per day at 14th level and 20th level.
 
 You tap into the fear inherent to the soul of every mortal to further your will.
 
-**Associated Domain:** [Evil](ref/spelldef/evil).
+**Associated Domain:** Evil.
 
 **Associated Deities:** Ah Pook, sahkil tormentors.
 

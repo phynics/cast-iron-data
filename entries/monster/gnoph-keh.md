@@ -113,7 +113,7 @@ being staggered by the numbing cold for 1 round. The save DC is Constitution-bas
 
 **Heat Susceptible (Ex)** A gnoph-keh takes a -4 penalty on all saving throws made to resist the
 effects of [high temperatures](ref/rule/heat-dangers). When a gnoph-keh takes damage from heat in
-this way, and the damage is from temperatures in excess of 90 F, the damage the creature takes is
+this way, and the damage is from temperatures in excess of 90° F, the damage the creature takes is
 always lethal damage. In these conditions, the gnoph-keh's cold aura does not function at all.
 
 **Icewalking (Ex)** This ability works like the spider climb spell, but the surfaces the gnoph-keh
