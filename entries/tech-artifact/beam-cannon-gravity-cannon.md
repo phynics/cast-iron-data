@@ -27,8 +27,8 @@ Capacity: 50
 Usage: 1 charge
 Type: two-handed ranged
 Proficiency: exotic (heavy weaponry)
-Damage: 2d6 (small), 3d6 (medium)
-Damage Type: Force
+Damage: Special (small), Special (medium)
+Damage Type: Special
 Critical: ×2
 Range: 300 ft.
 :::
@@ -50,6 +50,9 @@ energy for 1d4 rounds, as if by a [telekinetic sphere](ref/spell/telekinetic-sph
 gravity cannon to move a sphere so created (at a speed of 30 feet, up to a range of 300 feet away)
 as a move action - every round during which you move a sphere in this way consumes 1 charge from the
 gravity cannon, but also maintains the moved sphere's duration for an additional round.
+
+Sources differ on damage: the book prints 2d6 (Small) or 3d6 (Medium) force damage, the Archives of
+Nethys "Special".
 
 In addition to the typical firing modes for a beam cannon, a gravity cannon can be fired on a
 sustained setting. When used in this mode, the gravity cannon can be used to move and manipulate

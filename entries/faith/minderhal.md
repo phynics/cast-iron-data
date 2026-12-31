@@ -77,14 +77,14 @@ star, respectively, at the corners\
 >
 > 1. **Paragon of Greatness (Sp)** [compel hostility](ref/spell/compel-hostility) 3/day,
 >   [bull's strength](ref/spell/bulls-strength) 2/day, [haste](ref/spell/haste) 1/day
-> 1. **Rewarding Smash (Su)** Whenever you confirm a critical hit with a melee attack, you heal a number of
->   hit points equal to your Hit Dice or the target's Hit Dice, whichever is less.
+> 1. **Rewarding Smash (Su)** Whenever you confirm a critical hit with a melee attack, you heal a
+>   number of hit points equal to your Hit Dice or the target's Hit Dice, whichever is less.
 > 1. **Avalanche of Might (Su)** As a swift action, you can increase your physical might. You gain a
 >   +1 profane bonus on melee attack rolls, melee weapon damage rolls, Strength checks, and
 >   Strength-based skill checks, as well as DR 1/— until the end of your next turn. You can use this
->   ability a number of rounds per day equal to your Hit Dice; these rounds need not be consecutive. If
->   you use this ability on consecutive rounds, the duration resets; the bonuses from consecutive uses
->   stack.
+>   ability a number of rounds per day equal to your Hit Dice; these rounds need not be consecutive.
+>   If you use this ability on consecutive rounds, the duration resets; the bonuses from consecutive
+>   uses stack.
 
 ## Follower Options
 
