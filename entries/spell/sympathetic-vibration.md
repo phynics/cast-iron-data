@@ -47,7 +47,7 @@ Descriptors: sonic
 
 By attuning yourself to a freestanding structure, you can create a damaging vibration within it.
 Once it begins, the vibration deals 2d10 points of damage per round to the target structure,
-bypassing [hardness](ref/umr/hardness). You can choose at the time of casting to limit the duration
+bypassing [hardness](ref/rule/breaking-things#smashing-an-object). You can choose at the time of casting to limit the duration
 of the spell; otherwise it lasts for 1 round per level. If the spell is cast upon a target that is
 not freestanding, the surrounding stone dissipates the effect and no damage occurs.
 

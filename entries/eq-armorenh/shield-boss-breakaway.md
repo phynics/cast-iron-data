@@ -33,7 +33,7 @@ or [heavy steel](ref/eq-armor/heavy-steel-shield) or
 too large for a typical shield boss, though one can be crafted to fit a tower shield for an
 additional 300 gp. Attaching or removing a shield boss requires 10 minutes of work and a successful
 DC 15 Craft (armor) check; on a failure, the shield boss is not successfully attached or removed and
-the shield takes 1d6 points of damage that bypasses any [hardness](ref/umr/hardness).
+the shield takes 1d6 points of damage that bypasses any [hardness](ref/rule/breaking-things#smashing-an-object).
 
 A **reinforcing boss** provides extra protection to a shield, increasing the shield's current and
 maximum hit points by 10. The boss makes the shield 10 pounds heavier and more unwieldy - if the

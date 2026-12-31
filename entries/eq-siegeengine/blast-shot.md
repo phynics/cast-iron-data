@@ -23,7 +23,7 @@ siege engine fires this ammunition, it hits every creature and object within a 3
 [burst](ref/misc/burst). The siege engine makes attack rolls against each creature and unattended
 object in the burst. It must miss every creature or target to misfire, and a misfire generates the
 normal effect. It deals its normal damage on a hit, but does not ignore the
-[hardness](ref/umr/hardness) of objects.
+[hardness](ref/rule/breaking-things#smashing-an-object) of objects.
 
 ::: statblock
 Cost: 30 gp

@@ -23,7 +23,7 @@ kind = "none"
 You must be at least 3rd tier to select these path abilities.
 
 **Destroyer (Ex):** Whenever you attack an object, including a held or worn item, you ignore any
-[Hardness](ref/umr/hardness) the object might possess. This includes spell effects such as wall of
+[Hardness](ref/rule/breaking-things#smashing-an-object) the object might possess. This includes spell effects such as wall of
 force, but not objects that are also creatures, such as animated objects.
 
 **Disabling Strike (Ex):** With your mighty strikes, you can brutally batter the limbs of your foes.

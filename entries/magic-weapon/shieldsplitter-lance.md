@@ -35,7 +35,7 @@ This +1 [keen](ref/magic-enh/keen) [lance](ref/eq-weapon/lance) has the ability 
 destroy shields. Whenever its wielder uses it to successfully strike an opponent who carries a
 shield, the opponent's shield takes the same damage as the opponent. If the wielder uses the lance
 to make a [sunder](ref/rule/sunder) attack against a shield, it bypasses the shield's
-[hardness](ref/umr/hardness).
+[hardness](ref/rule/breaking-things#smashing-an-object).
 
 ### Construction
 

@@ -43,7 +43,7 @@ to two Large creatures, four Medium creatures, or eight Small or smaller creatur
 
 Releasing creatures trapped in a gas-trap cylinder follows the same process as arming the cylinder.
 Arming the device requires a standard action, and the trapped creatures are released 1 round later.
-A gas-trap cylinder can also be perforated ([hardness](ref/umr/hardness) 10, hp 30) to release those
+A gas-trap cylinder can also be perforated ([hardness](ref/rule/breaking-things#smashing-an-object) 10, hp 30) to release those
 trapped within. All of the creatures trapped within the cylinder are released at one time. Freed
 creatures are not under the control of the device's user and are free to act as they wish - often
 violently.

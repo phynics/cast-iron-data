@@ -36,7 +36,7 @@ animal. As long as this soul focus remains intact, it can be used to bind the so
 another familiar, with the same cost and time requirements as replacing a familiar. Once bound into
 the soul focus, the soul continues to learn, and so if it is later put into a new familiar body, the
 soul retains its personality and memories from its previous body or bodies. A soul focus has
-[hardness](ref/umr/hardness) 8, 12 hit points, and a break DC of 20, though it can be attacked only
+[hardness](ref/rule/breaking-things#smashing-an-object) 8, 12 hit points, and a break DC of 20, though it can be attacked only
 when surgically removed from the familiar. If the soul focus is destroyed, creating a new soul focus
 with none of the old one's memories costs as much as replacing a familiar, in addition to the normal
 cost of replacing the familiar itself. Because it is born of another creature's soul, a soulbound

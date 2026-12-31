@@ -57,7 +57,7 @@ time for the inscribed spell, even if the user or creator is of a class that has
 times when using metamagic effects.
 
 Riffle scrolls are somewhat heavier than normal scrolls; a single riffle scroll weighs 1 pound. Each
-riffle scroll has an AC of 9, 5 hit points, [hardness](ref/umr/hardness) 0, and a break DC of 10.
+riffle scroll has an AC of 9, 5 hit points, [hardness](ref/rule/breaking-things#smashing-an-object) 0, and a break DC of 10.
 Riffle scrolls cannot be kept in standard scroll tubes; they are normally transported in flat
 leather cases or boxes similar to containers used to transport books.
 

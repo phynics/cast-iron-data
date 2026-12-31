@@ -66,7 +66,7 @@ Weaknesses: brittle, vulnerable to sonic
 ::: statblock
 Speed: 10 ft., climb 10 ft.
 Melee: slam +18 (7d8+9/18-20 plus entrap)
-Spec Att: crystallize, entrap (DC 22, 1d10 rounds, [hardness](ref/umr/hardness) 10, hp 10), razor sharp
+Spec Att: crystallize, entrap (DC 22, 1d10 rounds, [hardness](ref/rule/breaking-things#smashing-an-object) 10, hp 10), razor sharp
 :::
 
 ### Statistics

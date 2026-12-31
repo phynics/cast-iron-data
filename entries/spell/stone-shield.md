@@ -68,7 +68,7 @@ A 1-inch-thick slab of stone springs up from the ground, interposing itself betw
 opponent of your choice. The stone shield provides you with cover from that enemy until the
 beginning of your next turn, granting you a +4 bonus to Armor Class and a +2 bonus on Reflex saving
 throws. If the opponent's attack misses you by 4 or less, the attack strikes the shield instead. The
-stone shield has [hardness](ref/umr/hardness) 8 and 15 hit points. If the shield is destroyed, the
+stone shield has [hardness](ref/rule/breaking-things#smashing-an-object) 8 and 15 hit points. If the shield is destroyed, the
 spell ends and the shield crumbles away into nothingness. Spells and effects that damage an area
 deal damage to the shield.
 

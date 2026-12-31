@@ -31,7 +31,7 @@ Dexterity of 0 (-5 penalty to AC), but also an additional -2 penalty to its AC. 
 take a full-round action to line up a shot, you get an automatic hit with a melee weapon and a +5
 bonus on attack rolls with a ranged weapon.
 
-**Hardness:** Each object has **[hardness](ref/umr/hardness)** - a number that represents how well
+**Hardness:** Each object has **hardness** - a number that represents how well
 it resists damage. When an object is damaged, subtract its hardness from the damage. Only damage in
 excess of its hardness is deducted from the object's hit points (see Table 7-12, Table 7-13, and
 Table 7-14).
@@ -44,14 +44,14 @@ reach 0, it's ruined.
 Very large objects have separate hit point totals for different sections.
 
 **Energy Attacks:** Energy attacks deal half damage to most objects. Divide the damage by 2 before
-applying the object's [hardness](ref/umr/hardness). Some energy types might be particularly
+applying the object's hardness. Some energy types might be particularly
 effective against certain objects, subject to GM discretion. For example, fire might do full damage
 against parchment, cloth, and other objects that burn easily. Sonic might do full damage against
 glass and crystal objects.
 
 **Ranged Weapon Damage:** Objects take half damage from ranged weapons (unless the weapon is a
 [siege engine](ref/rule/siege-engines) or something similar). Divide the damage dealt by 2 before
-applying the object's [hardness](ref/umr/hardness).
+applying the object's hardness.
 
 **Ineffective Weapons:** Certain weapons just can't effectively deal damage to certain objects.
 Likewise, most melee weapons have little effect on stone walls and doors, unless they are designed
@@ -60,11 +60,11 @@ for breaking up stone, such as a pick or hammer.
 **Immunities:** Objects are immune to nonlethal damage and to critical hits.
 
 **Magic Armor, Shields, and Weapons:** Each +1 of enhancement bonus adds 2 to the
-[hardness](ref/umr/hardness) of armor, a weapon, or a shield, and +10 to the item's hit points.
+hardness of armor, a weapon, or a shield, and +10 to the item's hit points.
 
 **Vulnerability to Certain Attacks:** Certain attacks are especially successful against some
 objects. In such cases, attacks deal double their normal damage and may ignore the object's
-[hardness](ref/umr/hardness).
+hardness.
 
 **Damaged Objects:** A damaged object remains functional with the broken condition until the item's
 hit points are reduced to 0, at which point it is destroyed.
@@ -154,7 +154,7 @@ Class (do not treat them as inanimate objects).
 
 When a character tries to break or burst something with sudden force rather than by dealing damage,
 use a Strength check (rather than an attack roll and damage roll, as with the sunder special attack)
-to determine whether he succeeds. Since [hardness](ref/umr/hardness) doesn't affect an object's
+to determine whether he succeeds. Since hardness doesn't affect an object's
 break DC, this value depends more on the construction of the item than on the material the item is
 made of. Consult Table 7-15 for a list of common break DCs.
 
@@ -202,4 +202,4 @@ hp for each +1 enhancement bonus of magic items.
 
 ###### ^3^ {#footnote-3}
 
-Varies by material; see Table 7-13: Substance [Hardness](ref/umr/hardness) and Hit Points.
+Varies by material; see Table 7-13: Substance Hardness and Hit Points.

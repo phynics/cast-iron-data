@@ -66,7 +66,7 @@ Melee: bite +10 (1d6+5 plus poison), 2 limbs +5 (1d4+2)
 Ranged: spittle +6 (1d6 acid plus entrap)
 Reach: 5
 Space: 10
-Spec Att: entrap (DC 16, 1d4 rounds, [hardness](ref/umr/hardness) 3, hp 6), implant, spittle
+Spec Att: entrap (DC 16, 1d4 rounds, [hardness](ref/rule/breaking-things#smashing-an-object) 3, hp 6), implant, spittle
 :::
 
 ### Statistics

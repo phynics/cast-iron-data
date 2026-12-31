@@ -86,7 +86,7 @@ the Leadership feat, you gain followers from both this ability and the Leadershi
 doubling the number of followers gained).
 
 **Devastating Smash (Su):** Whenever you attack a construct or object, treat its
-[hardness](ref/umr/hardness) (or [damage reduction](ref/rule/damage-reduction) in the case of
+[hardness](ref/rule/breaking-things#smashing-an-object) (or [damage reduction](ref/rule/damage-reduction) in the case of
 constructs) as 10 less than normal. Add your tier to damage rolls against constructs and objects. If
 you expend one use of mythic power as part of an attack against a construct or object, you treat its
 hardness (or damage reduction) as 0 and add double your tier to damage instead.
@@ -220,7 +220,7 @@ one use of mythic power to negate the Stealth check penalty for sniping for 1 ro
 
 **Sunder Storm (Ex):** As a full-round action, you can expend one use of mythic power to attempt a
 sunder combat maneuver against each opponent within reach, selecting one item on each opponent to
-sunder. The damage from these sunder attempts ignores item [hardness](ref/umr/hardness). If you
+sunder. The damage from these sunder attempts ignores item [hardness](ref/rule/breaking-things#smashing-an-object). If you
 destroy an item in this way, you drive the shattered pieces of the item into the flesh of its wearer
 or wielder, dealing 1d6 + a number of points equal to your tier of piercing damage. This damage
 bypasses all [damage reduction](ref/rule/damage-reduction).
@@ -261,5 +261,5 @@ damage from this attack + 1-1/2 × your Strength modifier.
 maneuver, you can smash your opponent against a wall (or suitable large obstacle) within the range
 you could move the target into as a result of the maneuver, dealing unarmed strike damage to your
 opponent and the wall. If you expend one use of mythic power when you use this ability, this damage
-ignores the [hardness](ref/umr/hardness) of the wall. If the damage destroys the wall, you move the
+ignores the [hardness](ref/rule/breaking-things#smashing-an-object) of the wall. If the damage destroys the wall, you move the
 opponent into the space beyond the wall and it immediately falls prone.

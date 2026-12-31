@@ -98,7 +98,7 @@ function, but they also cannot make Perception checks to listen.
 food is scarce. When an akata wishes to enter hibernation, it seeks out a den and surrounds itself
 in a layer of fibrous material excreted from its mouth - these fibers quickly harden into a dense,
 almost metallic cocoon. While hibernating, an akata does not need to drink or eat. The cocoon has
-[hardness](ref/umr/hardness) 10 and 60 hit points, and is immune to fire and bludgeoning (including
+[hardness](ref/rule/breaking-things#smashing-an-object) 10 and 60 hit points, and is immune to fire and bludgeoning (including
 falling) damage. As long as the cocoon remains intact, the akata within remains unharmed. The akata
 remains in a state of hibernation until it senses another living creature within 10 feet or is
 exposed to extreme heat, at which point it claws its way to freedom in 1d4 minutes as its cocoon

@@ -60,7 +60,7 @@ wave size in a storm is not affected). The fan can be used for up to 8 hours. It
 on land.
 
 **Sky Hook:** This token transforms into a huge disembodied eagle's talon
-([hardness](ref/umr/hardness) 5, hp 25) anchored wherever you activate it. The talon can support up
+([hardness](ref/rule/breaking-things#smashing-an-object) 5, hp 25) anchored wherever you activate it. The talon can support up
 to 1,000 pounds and persists for 1 day. The talon can be moved up to 10 feet with a DC 20 Strength
 check.
 

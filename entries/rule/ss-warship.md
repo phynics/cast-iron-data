@@ -19,7 +19,7 @@ Colossal ship\
 
 ### Defense
 
-**AC** 2; **[Hardness](ref/umr/hardness)** 10\
+**AC** 2; **[Hardness](ref/rule/breaking-things#smashing-an-object)** 10\
 **hp** 1,200 (oars 600, sails 320)\
 **Base Save** +7
 

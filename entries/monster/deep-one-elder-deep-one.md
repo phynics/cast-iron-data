@@ -111,7 +111,7 @@ Treasure: Triple
 of instantly adjusting to different water depths or even the surface with ease.
 
 **Devastating Strike (Ex)** An elder deep one ignores the first 10 points of
-[hardness](ref/umr/hardness) when it damages an object with its claws. A creature struck with a
+[hardness](ref/rule/breaking-things#smashing-an-object) when it damages an object with its claws. A creature struck with a
 critical hit from an elder deep one's claw must succeed at a DC 30 Fortitude save or be stunned for
 1 round. The save DC is Strength-based.
 

@@ -41,7 +41,7 @@ live as long as it has food.
 
 **Greater:** The ball continually refreshes itself with clean water and fresh food. In addition, a
 greater replenishing aquarium ball is magically enhanced so that the glass is as hard as stone
-([hardness](ref/umr/hardness) 8, 15 hp) without increasing its weight.
+([hardness](ref/rule/breaking-things#smashing-an-object) 8, 15 hp) without increasing its weight.
 
 ### Construction
 

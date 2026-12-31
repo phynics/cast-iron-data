@@ -39,7 +39,7 @@ The pillar can't be used to crush creatures or objects against the ceiling; if i
 available for the pillar and any creatures or objects on it, the pillar reaches only the maximum
 possible height. You can't create a pillar under a Large or larger creature.
 
-The pillar has AC 4, [hardness](ref/umr/hardness) 0, and 3 hit points per kineticist level. Scaling
+The pillar has AC 4, [hardness](ref/rule/breaking-things#smashing-an-object) 0, and 3 hit points per kineticist level. Scaling
 the pillar's rough edges requires a successful DC 15 [Climb](ref/skill/climb) check. When destroyed,
 when you create a new pillar, or when a number of rounds equal to your Constitution bonus (minimum
 1) have elapsed, the pillar crumbles, melts, or withers away, gently lowering anything on it back to

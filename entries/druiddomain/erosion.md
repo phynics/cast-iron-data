@@ -34,13 +34,13 @@ weapon. If you hit, choose a metal weapon, suit of metal armor, or metal shield 
 that creature. The object takes an amount of hit point damage equal to 1d6 +
 [half](ref/misc/fractions-and-rounding) your druid level. If the item is not magical, or if your
 caster level is greater than the item's caster level, this damage bypasses the item's
-[hardness](ref/umr/hardness). You can use this ability a number of times per day equal to 3 + your
+[hardness](ref/rule/breaking-things#smashing-an-object). You can use this ability a number of times per day equal to 3 + your
 Wisdom modifier.
 
 ### Erosion Aura (Su) {#erosion-aura}
 
 At 8th level, you can project an aura of magically enhanced erosion as a standard action. Objects
-made primarily of metal or stone within this aura lose 10 points of [hardness](ref/umr/hardness).
+made primarily of metal or stone within this aura lose 10 points of [hardness](ref/rule/breaking-things#smashing-an-object).
 Magic items retain a minimum hardness equal to twice their enhancement bonus and can attempt a
 Fortitude saving throw (DC = 10 + half your druid level + your Wisdom modifier) to negate this
 effect.

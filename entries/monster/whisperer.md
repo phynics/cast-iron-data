@@ -118,7 +118,7 @@ its primeval landscape, it can implant a suggestion to perform an act of self-de
 better to love and then walk into the nearest body of water and drown yourself."
 
 **Cursed Wound (Su)** Damage caused by a whisperer's mist tendrils overcomes all
-[damage reduction](ref/rule/damage-reduction) and ignores all [hardness](ref/umr/hardness), but
+[damage reduction](ref/rule/damage-reduction) and ignores all [hardness](ref/rule/breaking-things#smashing-an-object), but
 damage the tendrils deal to objects is halved. Mist tendril damage does not heal naturally. A
 character attempting to use magical healing on a creature damaged in this way must succeed at a DC
 31 caster level check or the healing has no effect on the injured creature. Mist tendrils are

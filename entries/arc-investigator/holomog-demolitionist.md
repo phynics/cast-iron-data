@@ -49,10 +49,10 @@ This replaces poison lore.
 At 2nd level, a Holomog demolitionist gains an insight bonus equal to his investigator level on
 Acrobatics checks to move through [difficult terrain](ref/rule/terrain-and-obstacles). At 5th level,
 when attempting to damage objects and structures, he ignores the first 5 points of
-[hardness](ref/umr/hardness). At 8th level, the Holomog demolitionist gains a +2 insight bonus on
+[hardness](ref/rule/breaking-things#smashing-an-object). At 8th level, the Holomog demolitionist gains a +2 insight bonus on
 attack rolls when attempting to [sunder](ref/rule/sunder) an item. At 11th level, he can attempt a
 sunder combat maneuver check against a wall no more than 5 feet thick. If the damage from the sunder
-combat maneuver exceeds the wall's [hardness](ref/umr/hardness), the Holomog demolitionist creates a
+combat maneuver exceeds the wall's [hardness](ref/rule/breaking-things#smashing-an-object), the Holomog demolitionist creates a
 5-foot opening in the wall, through which a Medium creature can easily pass.
 
 This replaces poison resistance.

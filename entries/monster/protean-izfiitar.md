@@ -142,7 +142,7 @@ except the changes created are quasi-real, like those created by shadow conjurat
 interacts with reshaped reality can attempt a DC 26 Will save to see through the illusion. Terrain
 thus created can provide [concealment](ref/rule/concealment), and against foes who fail the Will
 save to see through it, reshaped reality can provide cover. For disbelievers, quasi-real objects and
-terrain have only 20% of the normal [hardness](ref/umr/hardness) and hit points, and break DCs are
+terrain have only 20% of the normal [hardness](ref/rule/breaking-things#smashing-an-object) and hit points, and break DCs are
 10 lower than normal. Damage caused by dangerous terrain can't exceed 5d6 points of damage per round
 (1d6 per round against disbelievers). This ability can't damage existing structures, nor does it
 function in areas where planar travel is prohibited.

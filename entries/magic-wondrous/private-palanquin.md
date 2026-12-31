@@ -34,7 +34,7 @@ its decorations and appointments but also its physical form, taking the shape of
 two-wheeled cart, four-wheeled light or heavy wagon, carriage, or even a small cabin, though in all
 shapes it retains the dimensions of a Large object occupying a 10-foot cube. When activated, a
 private palanquin moves on its own, following its passengers' directions, and has the following
-statistics: **hp** 150; **[hardness](ref/umr/hardness)** 8; **Speed** 40 ft.; **AC** 18 (-1 size, +9
+statistics: **hp** 150; **[hardness](ref/rule/breaking-things#smashing-an-object)** 8; **Speed** 40 ft.; **AC** 18 (-1 size, +9
 natural); **Attack** none; **CMD** 24; **Fort** +2, **Ref** +2, **Will** +2.
 
 Once per day, a private palanquin can be commanded to create a set of illusory draft animals or

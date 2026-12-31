@@ -30,7 +30,7 @@ Weight: -
 
 This 1-inch steel cube bears a variety of unique, intricate carvings upon each face. On command, the
 cube sprouts wings and arms and becomes a Diminutive-sized, cube-shaped mechanical construct (treat
-as a [thrush](ref/monster/familiar-thrush) with [hardness](ref/umr/hardness) 10). The creature obeys
+as a [thrush](ref/monster/familiar-thrush) with [hardness](ref/rule/breaking-things#smashing-an-object) 10). The creature obeys
 and serves whoever activated the cube. It understands Common but cannot speak. The chirurgeon cube
 is skilled at healing constructs. As a standard action, the cube can use the magnets and small hooks
 embedded on its underside to attach itself to a construct and quickly stitch together any torn and

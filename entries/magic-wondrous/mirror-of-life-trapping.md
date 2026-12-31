@@ -50,7 +50,7 @@ surface and engage his powerless prisoner in conversation. Another command word 
 creature. Each pair of command words is specific to each prisoner.
 
 If the mirror's capacity is exceeded, one victim (determined randomly) is set free in order to
-accommodate the latest one. If the mirror is destroyed ([hardness](ref/umr/hardness) 1, 5 hit
+accommodate the latest one. If the mirror is destroyed ([hardness](ref/rule/breaking-things#smashing-an-object) 1, 5 hit
 points), all victims currently trapped in it are freed.
 
 ### Construction

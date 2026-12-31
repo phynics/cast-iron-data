@@ -107,7 +107,7 @@ destroyed by this explosion, but its other gear is unaffected. The save DC is Co
 the hands of a tooth fairy monarch, the scepter functions as a +1 morningstar. Any loose tooth the
 tooth fairy monarch touches to the scepter remains firmly adhered to it, requiring a successful DC
 25 Strength check to remove, although a tooth fairy monarch can pluck a tooth from its scepter
-automatically with its tooth eater ability. The scepter has [hardness](ref/umr/hardness) 10 and 15
+automatically with its tooth eater ability. The scepter has [hardness](ref/rule/breaking-things#smashing-an-object) 10 and 15
 hit points. If a tooth fairy monarch's scepter is destroyed, all attached teeth fall free and the
 tooth fairy monarch is staggered until it can create another one, which requires 1 hour of work and
 a small amount of junk. Although a scepter can hold dozens of teeth, a tooth fairy monarch usually

@@ -57,7 +57,7 @@ GM's discretion.
 
 A violent, concussive explosion issues from the Synchrony Device when it detonates while attuned to
 the Plane of Air. This burst deals 20d6 points of bludgeoning damage, deals double damage against
-objects, and bypasses objects' [hardness](ref/umr/hardness). For 1d6 weeks after detonation, the
+objects, and bypasses objects' [hardness](ref/rule/breaking-things#smashing-an-object). For 1d6 weeks after detonation, the
 entire area of effect is filled with [powerful winds](ref/rule/winds), ranging in intensity from
 severe to hurricane force, with occasional [tornadoes](ref/rule/severe-events) spinning out from
 this mass, at the GM's discretion.

@@ -100,7 +100,7 @@ differently against the creature, as noted below.
   but negates its [damage reduction](ref/rule/damage-reduction) and immunity to magic for 1 round.
 
 **Shatter Weapons (Ex)** Whenever a character strikes a caryatid column with a weapon (magical or
-nonmagical), the weapon takes 3d6 points of damage. Apply the weapon's [hardness](ref/umr/hardness)
+nonmagical), the weapon takes 3d6 points of damage. Apply the weapon's [hardness](ref/rule/breaking-things#smashing-an-object)
 normally. Weapons that take any amount of damage in excess of their hardness gain the
 [broken](ref/misc/broken) quality.
 

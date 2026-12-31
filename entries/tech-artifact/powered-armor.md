@@ -37,7 +37,7 @@ Powered armor represents the pinnacle of personal armor - a suit crafted of mult
 ways. The armor actually boosts land speed when worn, granting a +10 foot enhancement bonus to the
 wearer's speed. While worn, powered armor also grants a +6 enhancement bonus to Strength and
 Dexterity. Powered armor protects against energy and the environment as if it were a
-[spacesuit](ref/tech-armor/spacesuit). Powered armor has [hardness](ref/umr/hardness) 20 and 300 hit
+[spacesuit](ref/tech-armor/spacesuit). Powered armor has [hardness](ref/rule/breaking-things#smashing-an-object) 20 and 300 hit
 points. Powered armor is fitted with numerous small booster jets that grant the wearer a fly speed
 of 60 feet (with average maneuverability) in areas of no gravity and 20 feet (with poor
 maneuverability) in gravity.

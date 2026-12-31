@@ -33,7 +33,7 @@ Weight: 45 lbs.
 
 The wearer of this +1 [tower shield](ref/eq-armor/tower-shield) may, as a full-round action,
 transform the shield into a 1-inch-thick cube of iron that springs into being around him, completely
-enclosing his space. The cube has [hardness](ref/umr/hardness) 10 and 30 hit points per side. This
+enclosing his space. The cube has [hardness](ref/rule/breaking-things#smashing-an-object) 10 and 30 hit points per side. This
 cube grants the wearer [total cover](ref/rule/cover) against everything outside the cube, including
 (as it is perfectly sealed) swarms and gas attacks. The inside of the cube is dark, and air cannot
 get in or out so the wearer must [hold his breath](ref/misc/hold-your-breath) starting on the third

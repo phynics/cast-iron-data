@@ -73,7 +73,7 @@ At 9th level, once per day you can create a spear of pure light and throw it at 
 feet as a standard action. This is a ranged touch attack that uses your Charisma modifier in place
 of your Dexterity modifier to determine the attack bonus. The spear deals 1d6 points of damage per
 sorcerer level and ignores all [damage reduction](ref/rule/damage-reduction) and
-[hardness](ref/umr/hardness). This damage increases to 1d8 points of damage per sorcerer level
+[hardness](ref/rule/breaking-things#smashing-an-object). This damage increases to 1d8 points of damage per sorcerer level
 against an evil creature. At 13th level, you can use this ability twice per day. At 17th level, you
 can use this ability three times per day.
 

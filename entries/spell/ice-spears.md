@@ -77,4 +77,4 @@ penalty, and the spell effect gains a +4 bonus on the combat maneuver check to t
 
 Ice spears created by this spell remain after they do their damage. They melt as normal depending on
 the surrounding environment. They no longer damage foes in their square, but can provide cover. An
-ice spear has [hardness](ref/umr/hardness) 5 and 30 hit points.
+ice spear has [hardness](ref/rule/breaking-things#smashing-an-object) 5 and 30 hit points.

@@ -228,7 +228,7 @@ bonus equal to your tier on the attack roll and damage roll of the attack of opp
 
 **Sacrificial Shield (Ex):** Once per round when you would normally be hit by a weapon attack, you
 can use your shield to block the attack. You must be using a shield in order to use this ability.
-Subtract your shield's [hardness](ref/umr/hardness) and hit points (see
+Subtract your shield's [hardness](ref/rule/breaking-things#smashing-an-object) and hit points (see
 [Table 7-12](ref/rule/breaking-things)) from the damage of the attack and apply the remaining damage
 to your hit points. If the shield takes enough damage to destroy it, it's destroyed. Otherwise, it
 gains the broken condition, even if the damage was not enough to give it the broken condition under

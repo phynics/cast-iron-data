@@ -114,7 +114,7 @@ are quasi-real, like those created by shadow conjuration. A creature that intera
 reality may make a DC 26 Will save to see through the semi-real illusion. Terrain can provide
 [concealment](ref/rule/concealment), and against foes who do not make the Will save to see through
 the facade, reshaped reality can provide cover. For disbelievers, quasi-real objects and terrain
-have only 20% normal [hardness](ref/umr/hardness) and hit points, and break DCs are 10 lower than
+have only 20% normal [hardness](ref/rule/breaking-things#smashing-an-object) and hit points, and break DCs are 10 lower than
 normal. Dangerous terrain cannot exceed 5d6 points of damage per round (1d6 per round against
 disbelievers). This ability cannot damage existing structures, nor does it function in areas where
 planar travel is prohibited.

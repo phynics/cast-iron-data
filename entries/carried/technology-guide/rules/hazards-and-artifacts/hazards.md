@@ -377,7 +377,7 @@ title = "Electrified Door"
 
 ### Skymetal {#skymetal}
 
-Unless otherwise noted, skymetal has the same [hardness](ref/umr/hardness) and hit points as steel.
+Unless otherwise noted, skymetal has the same [hardness](ref/rule/breaking-things#smashing-an-object) and hit points as steel.
 
 #### Abysium {#abysium}
 
@@ -427,7 +427,7 @@ horacalcum are always of masterwork quality—the masterwork cost is included in
 below.
 
 Weapons and armor made of horacalcum have one-quarter more hit points than normal. Horacalcum has 30
-hit points per inch of thickness and [hardness](ref/umr/hardness) 15. Horacalcum increases a
+hit points per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 15. Horacalcum increases a
 weapon's costs by 6,000 gp, light armor by 10,000 gp, medium armor by 30,000 gp, and heavy armor by
 60,000 gp.
 
@@ -437,7 +437,7 @@ This metal's structure allows it to pass through iron and steel without touching
 shift in and out of phase with reality. Inubrix is the softest of the solid skymetals, being only
 slightly less malleable than lead. As a result, it doesn't function well for crafting armor. Though
 inubrix weapons can penetrate most metal armors with relative ease, the weapons tend to break
-easily. Inubrix has 10 hit points per inch of thickness and [hardness](ref/umr/hardness) 5.
+easily. Inubrix has 10 hit points per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 5.
 
 An inubrix weapon deals damage as if it were one size category smaller than its actual size, and is
 always treated as if it had the broken condition. It ignores all armor or shield bonuses granted by
@@ -462,7 +462,7 @@ the magic's source or the wearer's class abilities. The wearer of a suit of noqu
 resistance bonus on all saving throws against spells and
 [spell-like abilities](ref/umr/spell-like-abilities).
 
-Noqual has 30 hit points per inch of thickness and [hardness](ref/umr/hardness) 10. Noqual ore is
+Noqual has 30 hit points per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 10. Noqual ore is
 worth 50 gp per pound. Noqual increases the cost of light armor by 4,000 gp, medium armor by 8,000
 gp, heavy armor by 12,000 gp, a shield by 2,000 gp, and a weapon or other item by 500 gp. Creating a
 magic item that incorporates any amount of noqual into it increases the price of creation by 5,000
@@ -491,7 +491,7 @@ armor's type).
 
 Both ancient and modern metallurgists have devised numerous alloys that mix skymetals with other
 materials. Many of these are highly specialized, but one deserves special mention: glaucite. This
-dull gray metal is an alloy of adamantine and iron. Though it has [hardness](ref/umr/hardness) 15
+dull gray metal is an alloy of adamantine and iron. Though it has [hardness](ref/rule/breaking-things#smashing-an-object) 15
 and 30 hit points per inch of thickness, glaucite is half again as heavy as iron and difficult to
 work with. The material of choice for ship hulls and robot frames, glaucite is known as "Numerian
 steel" but is generally sought after only by collectors and eccentrics as a material for new items

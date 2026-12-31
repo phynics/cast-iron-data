@@ -26,4 +26,4 @@ Weight: 1 lb.
 Category: Adventuring Gear
 :::
 
-This metal potion bottle has [hardness](ref/umr/hardness) 5, 3 hit points, and a break DC of 14.
+This metal potion bottle has [hardness](ref/rule/breaking-things#smashing-an-object) 5, 3 hit points, and a break DC of 14.

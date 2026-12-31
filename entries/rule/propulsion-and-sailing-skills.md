@@ -81,7 +81,7 @@ methods of propulsion often requires a large crew to get it going and keep it mo
 
 **Sources:** Skull and Shackles Player's Guide pg 11\
 The following are some of the various means of propulsion for ships, plus their base Armor Class,
-hit points, and [hardness](ref/umr/hardness). To calculate the actual AC of a ship's propulsion, add
+hit points, and [hardness](ref/rule/breaking-things#smashing-an-object). To calculate the actual AC of a ship's propulsion, add
 the current pilot's sailing skill modifier (or Wisdom modifier, if she is using that ability to
 drive the ship) to the base AC. When a means of propulsion gains the broken condition, the ship's
 maximum speed is halved, and the ship can no longer

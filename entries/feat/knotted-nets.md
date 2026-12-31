@@ -30,7 +30,7 @@ attack bonus +1.\
 ally of your size who also has this feat attempts to entangle that creature with a net, the two of
 you can entangle the creature as if you were one size category larger. The entangled creature can
 attempt to escape both nets as though they were a single net, using the lower of the nets' hit
-points, [hardness](ref/umr/hardness) (if any), and DCs to break or escape. Only you or your ally can
+points, [hardness](ref/rule/breaking-things#smashing-an-object) (if any), and DCs to break or escape. Only you or your ally can
 attempt to control the entangled creature's movement with an opposed Strength check, but your ally
 grants you a +1 bonus on the check. If you work with three other allies of the same size who have
 this feat, you can entangle a creature as if you were two size categories larger. If you work with

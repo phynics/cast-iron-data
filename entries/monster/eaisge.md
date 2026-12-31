@@ -100,7 +100,7 @@ special ability for the first 24 hours. An eaisge has no ability to control the 
 
 **Embedded Debris (Ex)** Large chunks of flotsam are embedded in an eaisge's body, increasing the
 undead's slam damage. This debris can be [sundered](ref/rule/sunder) as if it were a held weapon
-([hardness](ref/umr/hardness) 5, 10 hp), but not [disarmed](ref/rule/disarm). If an eaisge's debris
+([hardness](ref/rule/breaking-things#smashing-an-object) 5, 10 hp), but not [disarmed](ref/rule/disarm). If an eaisge's debris
 is destroyed, the eaisge's slam damage is reduced to 1d4 + its Strength modifier for 24 hours while
 its body recollects debris.
 

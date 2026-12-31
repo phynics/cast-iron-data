@@ -27,7 +27,7 @@ ship's means of propulsion (such as sails), it is assumed that such attacks affe
 a ship itself.
 
 Once a ship has caught fire, it automatically takes 2d6 points of fire damage per round (ignoring
-[hardness](ref/umr/hardness)) as the fire spreads. The ship's crew can attempt to extinguish the
+[hardness](ref/rule/breaking-things#smashing-an-object)) as the fire spreads. The ship's crew can attempt to extinguish the
 flames as a full-round action for the entire crew, allowing the ship to make a Reflex save (DC 15 +
 the number of rounds the ship has been on fire). A successful saving throw means the fire has been
 put out. A failed saving throw results in the ship taking the normal 2d6 points of fire damage for

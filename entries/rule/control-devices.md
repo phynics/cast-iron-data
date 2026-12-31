@@ -17,7 +17,7 @@ kind = "none"
 Every vehicle has a control device for steering. A control device is typically an object with object
 immunities and resistances and with its own statistics. The following are some of the typical
 control devices for ships, plus their usual Armor Class, hit points, and
-[hardness](ref/umr/hardness). When a control device gains the broken condition, all sailing checks
+[hardness](ref/rule/breaking-things#smashing-an-object). When a control device gains the broken condition, all sailing checks
 take a -10 penalty. When a control device is destroyed, a ship cannot be piloted until the control
 device is repaired.
 

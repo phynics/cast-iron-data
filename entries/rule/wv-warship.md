@@ -19,7 +19,7 @@ Colossal water vehicle\
 
 #### Defense
 
-**AC** 2; **[Hardness](ref/umr/hardness)** 10\
+**AC** 2; **[Hardness](ref/rule/breaking-things#smashing-an-object)** 10\
 **hp** 1,200 (599)\
 **Base Save** +0
 

@@ -30,7 +30,7 @@ Weight: 2 lbs.
 
 This squishy, gel-filled sack is the size of a fist, and its exterior is covered with countless tiny
 metal studs. When set on the ground or somewhere else within line of sight, a poison popcushion can
-be targeted with a melee or ranged attack ([hardness](ref/umr/hardness) 0, AC 7). A successful
+be targeted with a melee or ranged attack ([hardness](ref/rule/breaking-things#smashing-an-object) 0, AC 7). A successful
 attack causes the poison popcushion to explode, sending a spray of needles everywhere within a
 10-foot-radius [burst](ref/misc/burst) and dealing 1d4+1 points of piercing damage to creatures
 caught in the area each round for 1d3 rounds. A successful DC 13 Reflex save halves this damage.

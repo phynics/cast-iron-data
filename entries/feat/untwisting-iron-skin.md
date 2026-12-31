@@ -31,7 +31,7 @@ Your training has tempered your flesh to resist blows as though it were forged i
 attack bonus +13 or monk level 13th.\
 **Benefit:** When using Perfect Style, you gain an amount of DR/adamantine equal to 1/3 your
 character level (maximum 6). Additionally, whenever you break an item with a
-[hardness](ref/umr/hardness) of 10 or more, you gain DR 1/- for a number of rounds equal to half the
+[hardness](ref/rule/breaking-things#smashing-an-object) of 10 or more, you gain DR 1/- for a number of rounds equal to half the
 item's hit points (maximum 10 rounds); the value of this
 [damage reduction](ref/rule/damage-reduction) increases by 1 for every 5 points of hardness above 10
 the broken item had. You can spend 1 ki point as a swift action to double either of the damage

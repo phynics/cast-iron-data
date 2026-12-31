@@ -114,7 +114,7 @@ it to take the appearance of another creature type).
 **Soul Focus (Su)** The soul bound to the mannequin lives within a focus integrated into the doll or
 its apparel, typically a carved mask. As long as this soul focus remains intact, it can be used to
 animate another mannequin, at the same cost as creating a new soulbound mannequin. The new mannequin
-retains its personality and memories. A soul focus has [hardness](ref/umr/hardness) 8, 12 hit
+retains its personality and memories. A soul focus has [hardness](ref/rule/breaking-things#smashing-an-object) 8, 12 hit
 points, and a break DC of 20.
 
 **Susceptible to Mind-Affecting Effects (Ex)** Unlike most constructs, a soulbound mannequin is not

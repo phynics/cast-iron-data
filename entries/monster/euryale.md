@@ -155,7 +155,7 @@ instead.
 **Shattering Shriek (Su)** Whenever a euryale uses one of her sonic
 [spell-like abilities](ref/umr/spell-like-abilities), any sonic damage dealt by the spell increases
 by 1 point per die. In addition, sonic damage from her spell-like abilities bypasses the
-[hardness](ref/umr/hardness) of a petrified creature, and the damage is not halved when applied to
+[hardness](ref/rule/breaking-things#smashing-an-object) of a petrified creature, and the damage is not halved when applied to
 petrified creatures. (A typical Medium petrified creature has 30 hit points.) A petrified creature
 that is destroyed by the effects of a euryale's shattering shriek explodes into a 20-foot burst of
 jagged stone shards, dealing 4d6 points of slashing damage to any creatures in that area (Reflex DC

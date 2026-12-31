@@ -93,7 +93,7 @@ Treasure: None
 **Lava Body (Ex)** The magma ooze is formed of molten rock. Whenever a creature strikes a magma ooze
 with a weapon, that weapon takes 4d6 points of fire damage unless the attacker makes a DC 19
 Fortitude save. Damage caused to weapons in this manner is not halved, but
-[hardness](ref/umr/hardness) does help prevent some of the damage dealt. The save DC is
+[hardness](ref/rule/breaking-things#smashing-an-object) does help prevent some of the damage dealt. The save DC is
 Constitution-based.
 
 **Vulnerability to Water (Ex)** A significant amount of water, such as that created by a create

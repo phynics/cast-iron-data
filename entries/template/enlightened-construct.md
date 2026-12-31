@@ -111,7 +111,7 @@ additional languages that its creator knew equal to the enlightened construct's 
 > another enlightened construct, using the same cost as augmenting a new enlightened construct (see
 > Construction below). When a phrenic stone is used to create a new enlightened construct, the
 > personality and memories of the previous enlightened construct are lost. A phrenic stone has
-> [hardness](ref/umr/hardness) 10, 20 hit points, and a break DC of 30.
+> [hardness](ref/rule/breaking-things#smashing-an-object) 10, 20 hit points, and a break DC of 30.
 
 ### Construction
 

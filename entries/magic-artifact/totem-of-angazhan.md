@@ -69,7 +69,7 @@ has line of sight to its target.
 
 A totem of Angazhan can be destroyed only by a Gorilla King (either acting on his own volition or
 while under the effects of magical control), who can damage the totem as if it were a normal item
-with [hardness](ref/umr/hardness) 8 and 100 hit points (or by succeeding at a DC 30 Strength check
+with [hardness](ref/rule/breaking-things#smashing-an-object) 8 and 100 hit points (or by succeeding at a DC 30 Strength check
 to break the totem in half). Of course, once a Gorilla King makes his first attack upon one of these
 totems, the blasphemy against Angazhan causes that Gorilla King to no longer count as a worshiper of
 Angazhan, and he can now be affected by the totem's panic aura. Worse, the affront allows the totem

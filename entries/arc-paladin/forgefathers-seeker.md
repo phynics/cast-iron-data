@@ -57,7 +57,7 @@ This replaces detect evil.
 ## Smite Construct (Su) {#smite-construct}
 
 This ability functions as the paladin's smite evil ability, but it functions only against
-constructs. Smiting a construct automatically bypasses any DR or [hardness](ref/umr/hardness) a
+constructs. Smiting a construct automatically bypasses any DR or [hardness](ref/rule/breaking-things#smashing-an-object) a
 construct might have. A Forgefather's seeker can still smite evil, but she adds only half her
 Charisma bonus on attack rolls, adds only half of her level on damage rolls, and doesn't increase
 her bonus damage against outsiders with the evil subtype, evil-aligned dragons, or undead. This

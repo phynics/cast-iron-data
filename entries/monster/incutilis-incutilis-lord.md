@@ -93,7 +93,7 @@ Treasure: Standard; giant red pearl worth 500 gp, other treasure
 quickly hardens into a dense, coral-like substance. A single application covers a 5 foot square and
 completely hardens in 1 minute, even when exposed to water. This substance is malleable until
 hardened, allowing an incutilis lord or the lord's minions to shape it into armor, walls, and more.
-Once calcified, it has a [hardness](ref/umr/hardness) of 4 and 8 hit points per inch of thickness.
+Once calcified, it has a [hardness](ref/rule/breaking-things#smashing-an-object) of 4 and 8 hit points per inch of thickness.
 An incutilis lord can produce one application of black coral per Hit Die each day.
 
 **Calcified Minion (Su)** A calcifying stinger imparts a strong psychic connection between a

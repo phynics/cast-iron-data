@@ -35,4 +35,4 @@ wood. The duration of any such effect on a greenwood item is doubled. To determi
 greenwood item, use the original weight but add 50 gp per pound to the price of a masterwork version
 of that item. Items made from darkwood cannot be made into greenwood.
 
-Greenwood has the same hit points and [hardness](ref/umr/hardness) as wood.
+Greenwood has the same hit points and [hardness](ref/rule/breaking-things#smashing-an-object) as wood.

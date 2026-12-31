@@ -38,7 +38,7 @@ and gains a +4 resistance bonus on saving throws against other diseases.
 
 A suit of armor with an infecting spike attached slowly degrades, its joints rusting and seams
 tearing. Beginning 24 hours after the infecting spike is attached, the armor takes 1d4 points of
-damage each day. This damage bypasses the armor's [hardness](ref/umr/hardness), and can be repaired
+damage each day. This damage bypasses the armor's [hardness](ref/rule/breaking-things#smashing-an-object), and can be repaired
 or mended normally.
 
 Removing an infecting spike requires 1 minute of scraping and twisting before it comes free with a

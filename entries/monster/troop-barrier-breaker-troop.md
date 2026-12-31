@@ -103,7 +103,7 @@ troop is engulfed by trench mist when this death burst occurs, the trench mist's
 [fast healing](ref/umr/fast-healing) ability doubles for 2d6 rounds.
 
 **Vandalism (Ex)** A barrier breaker troop ignores the first 5 points of
-[hardness](ref/umr/hardness) when attacking doors, walls, and other barriers. In addition, it deals
+[hardness](ref/rule/breaking-things#smashing-an-object) when attacking doors, walls, and other barriers. In addition, it deals
 double its troop damage (normally 4d6) against such barriers and unattended objects. When a barrier
 is destroyed with this ability, it explodes and deals an amount of bludgeoning, piercing, and
 slashing damage equal to 1d4 points plus 1 point per point of the object's hardness to creatures

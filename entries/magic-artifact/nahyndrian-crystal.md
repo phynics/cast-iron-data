@@ -38,7 +38,7 @@ form remains save for its ichor. This lifeblood fossilizes deep within the islan
 crystals.
 
 The majority of Nahyndrian crystals are flawed, but the most perfect of them retain the mythic power
-of their demonic source. These Nahyndrian crystals have [hardness](ref/umr/hardness) 30 and 120 hit
+of their demonic source. These Nahyndrian crystals have [hardness](ref/rule/breaking-things#smashing-an-object) 30 and 120 hit
 points, and can be used in the creation of various powerful items.
 
 Nahyndrian crystals feel cold to the touch, and contact with one can be debilitating. When a
@@ -67,4 +67,4 @@ to the ground where the teleporter was previously standing.
 ### Destruction
 
 A Nahyndrian crystal can be destroyed by physical damage, provided the source can penetrate the
-crystal's [hardness](ref/umr/hardness).
+crystal's [hardness](ref/rule/breaking-things#smashing-an-object).

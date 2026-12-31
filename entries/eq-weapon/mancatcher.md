@@ -28,7 +28,7 @@ you to bind an opponent. A mancatcher is built to capture a creature of a partic
 hit an opponent and a combat maneuver check to [grapple](ref/rule/grapple) him (without the -4
 penalty for not having two hands free); success means you and the target are grappled. Once the
 target is grappled, you can perform a move or damage grapple action against him. The mancatcher has
-[hardness](ref/umr/hardness) 10 and 5 hit points; breaking it requires a DC 26 Strength check. If
+[hardness](ref/rule/breaking-things#smashing-an-object) 10 and 5 hit points; breaking it requires a DC 26 Strength check. If
 you drop the mancatcher, the target can free himself as a standard action.
 
 ::: statblock

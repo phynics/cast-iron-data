@@ -30,7 +30,7 @@ keeps, raining death down on a valley or strait. Often these firearms come in tw
 by a screw mechanism. The bombard is unscrewed to be loaded, and then the main part of the muzzle is
 screwed back on to the barrel section in order to be fired. Heavy bombards are too large and
 powerful to mount on vehicles. The targeting DC of a heavy bombard is 25. A heavy bombard has a
-misfire range of 1-2 (30 feet). Heavy bombards have a [hardness](ref/umr/hardness) of 10 and 280 hit
+misfire range of 1-2 (30 feet). Heavy bombards have a [hardness](ref/rule/breaking-things#smashing-an-object) of 10 and 280 hit
 points. Heavy bombard balls cost 45 gp each and weigh 50 pounds.
 
 ::: statblock

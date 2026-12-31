@@ -31,7 +31,7 @@ Weight: 1 lb.
 Often crafted by denizens of the First World, this pinecone shaped knot of briars can be
 [thrown as a splash weapon](ref/rule/throw-splash-weapon) with a range increment of 10 feet. The
 area within a 20-foot radius of where the briar bomb lands erupts with thick, thorny brambles
-([hardness](ref/umr/hardness) 5, hp 15) that hinder creatures in the area. The briars extend to 20
+([hardness](ref/rule/breaking-things#smashing-an-object) 5, hp 15) that hinder creatures in the area. The briars extend to 20
 feet high, so long as there is vertical space for this growth. The briars do not block vision, but
 they provide [cover](ref/rule/cover) against attacks made through them.
 

@@ -19,7 +19,7 @@ Gargantuan ship\
 
 ### Defense
 
-**AC** 6; **[Hardness](ref/umr/hardness)** 5\
+**AC** 6; **[Hardness](ref/rule/breaking-things#smashing-an-object)** 5\
 **hp** 600 (oars 80, sails 80)\
 **Base Save** +4
 

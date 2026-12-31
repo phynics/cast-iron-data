@@ -18,7 +18,7 @@ ability_type = "Su"
 
 The witch can animate a hut, small house, covered wagon, tent, or similar construction as an
 [animated object](ref/monster/animated-object). The hut can be of up to Huge size (approximately 15
-feet by 15 feet). The animated hut's [hardness](ref/umr/hardness) increases to 8 and its hit points
+feet by 15 feet). The animated hut's [hardness](ref/rule/breaking-things#smashing-an-object) increases to 8 and its hit points
 double. The witch can give the hut the following commands: guard (the hut watches for trespassers
 within 120 feet using the witch's Perception modifier and screams if it spots any), hide (all
 entrances are hidden by _illusory wall_ spells and locked with

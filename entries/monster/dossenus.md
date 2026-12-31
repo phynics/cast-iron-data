@@ -94,7 +94,7 @@ Treasure: Incidental
 dirt.
 
 **Devastating Maw (Ex)** A dossenus' bite attack counts as adamantine for the purposes of overcoming
-DR and bypassing [hardness](ref/umr/hardness).
+DR and bypassing [hardness](ref/rule/breaking-things#smashing-an-object).
 
 **Hydrophobia (Ex)** A dossenus cannot swim and always fails Swim checks. If a dossenus becomes
 completely submerged in water, it must succeed at a DC 15 Will save on its turn each round or be

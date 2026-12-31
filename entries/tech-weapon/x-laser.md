@@ -34,7 +34,7 @@ Special: [Touch](ref/misc/touch)
 An x-laser is a super-charged laser with devastating effects. It fires a highly focused, incredibly
 powerful beam of high-frequency light. An x-laser's beam functions as a
 [laser rifle's](ref/tech-weapon/laser-rifle) beam, but it bores holes through any creature or object
-it damages. The beam is stopped if it cannot penetrate the [hardness](ref/umr/hardness), fire
+it damages. The beam is stopped if it cannot penetrate the [hardness](ref/rule/breaking-things#smashing-an-object), fire
 resistance, or fire immunity of a barrier or creature. When making an attack with an x-laser, make a
 single attack roll and compare that result to the ACs of all creatures in a line extending out to
 the weapon's maximum range. This weapon damages all targets with an AC equal to or lower than the

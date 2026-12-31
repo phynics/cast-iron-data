@@ -46,7 +46,7 @@ domains once granted by Aroden that are not also granted by Iomedae. The cleric 
 the other abilities of the domain.
 
 While most altars lose their abilities if moved, the dossal regains its power as an altar once it
-has been securely hung for 24 hours. The dossal has [hardness](ref/umr/hardness) 30, 100 hp, and the
+has been securely hung for 24 hours. The dossal has [hardness](ref/rule/breaking-things#smashing-an-object) 30, 100 hp, and the
 ability to regain 5 hit points each round.
 
 ### Construction

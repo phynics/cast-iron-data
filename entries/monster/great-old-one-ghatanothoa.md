@@ -137,7 +137,7 @@ found [here](ref/subtype/great-old-one).
 **Immortality (Ex)** If Ghatanothoa is killed, his form and all perfect images of his likeness lose
 their unspeakable presence ability. Ghatanothoa's body shrivels and compresses in on itself, growing
 hard and leathery as it mummifies and contracts in size to a Huge object with AC 24,
-[hardness](ref/umr/hardness) 30, and 200 hit points. These remains are immune to cold damage, take
+[hardness](ref/rule/breaking-things#smashing-an-object) 30, and 200 hit points. These remains are immune to cold damage, take
 half damage from fire and electricity, and take 150% damage from acid. An earthquake manifests (as
 per the spell at CL 29th) each round thereafter, centered on the location where Ghatanothoa was
 slain (his remains never take damage from the effects of these earthquakes). If Ghatanothoa's
@@ -155,7 +155,7 @@ again functions as detailed below. The save DC is Constitution-based.
 
 **Overwhelming Devastation (Ex)** As a standard action, Ghatanothoa can assault a structure, dealing
 10d6+31 points of damage to the structure in that round. This damage bypasses all
-[hardness](ref/umr/hardness) the structure has.
+[hardness](ref/rule/breaking-things#smashing-an-object) the structure has.
 
 **Unspeakable Presence (Su)** Any creature failing a DC 39 Will save against Ghatanothoa's
 unspeakable presence becomes afflicted with a horrific curse. Ghatanothoa's unspeakable presence is

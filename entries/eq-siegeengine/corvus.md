@@ -17,7 +17,7 @@ category = "Siege Engines"
 
 A corvus is a boarding device that features a hinged counterweight system for mounting a bridge
 vertically on a siege tower or a vehicle, with a hooked end to grab onto a target vehicle or
-structure. A corvus is usually 10 feet wide and 15 feet long. It has a [hardness](ref/umr/hardness)
+structure. A corvus is usually 10 feet wide and 15 feet long. It has a [hardness](ref/rule/breaking-things#smashing-an-object)
 of 5 and 10 hit points per square. Using a corvus requires a DC 10 Profession (siege engineer) check
 as a full-round action; if the check fails, the corvus fails to catch on the target and must be
 reset (a full-round action). A corvus mounted on a vehicle can target another moving vehicle. Doing

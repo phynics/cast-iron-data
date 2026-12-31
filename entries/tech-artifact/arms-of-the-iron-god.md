@@ -46,4 +46,4 @@ unusually expensive divine focuses, such as the focus needed for
 ### Destruction
 
 Once Unity is destroyed, the Arms of the Iron God can be destroyed as a normal item
-([hardness](ref/umr/hardness) 15, hp 120).
+([hardness](ref/rule/breaking-things#smashing-an-object) 15, hp 120).

@@ -23,7 +23,7 @@ A typical staff measures anywhere from 4 feet to 7 feet long and is 2 inches to 
 weighing about 5 pounds. Most staves are wood, but an exotic few are bone, metal, or even glass. A
 staff often has a gem or some device at its tip or is shod in metal at one or both ends. Staves are
 often decorated with carvings or runes. A typical staff also functions as a walking stick,
-quarterstaff, or cudgel. It has AC 7, 10 hit points, [hardness](ref/umr/hardness) 5, and a break DC
+quarterstaff, or cudgel. It has AC 7, 10 hit points, [hardness](ref/rule/breaking-things#smashing-an-object) 5, and a break DC
 of 24.
 
 ## Activation {#activation}

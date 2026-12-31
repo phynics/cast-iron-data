@@ -40,7 +40,7 @@ so automatically kills the poor pixie in a tiny explosion of blood. Once all of 
 pixies are dead or released, the necklace becomes nonmagical.
 
 The magic of a necklace of lovelies can also be released by breaking open one of the tiny pixie
-cages ([hardness](ref/umr/hardness) 10; hp 10; Break DC 20). If the cage contains a living pixie,
+cages ([hardness](ref/rule/breaking-things#smashing-an-object) 10; hp 10; Break DC 20). If the cage contains a living pixie,
 the grateful fey quickly escapes and returns to normal size - in so doing, the wash of energy allows
 the pixie to bestow luck upon the creature who broke that particular cage if the pixie so chooses
 (most pixies are grateful enough to a rescuer to automatically grant this boon). An instant after

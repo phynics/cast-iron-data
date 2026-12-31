@@ -28,7 +28,7 @@ at the top and bottom with strips of leather slightly longer than the sheet is w
 holding more than one spell has the same width (about 8-1/2 inches) but is an extra foot or so long
 for each additional spell. Scrolls that hold three or more spells are usually fitted with
 reinforcing rods at each end rather than simple strips of leather. A scroll has AC 9, 1 hit point,
-[hardness](ref/umr/hardness) 0, and a break DC of 8.
+[hardness](ref/rule/breaking-things#smashing-an-object) 0, and a break DC of 8.
 
 To protect it from wrinkling or tearing, a scroll is rolled up from both ends to form a double
 cylinder. (This also helps the user unroll the scroll quickly.) The scroll is placed in a tube of

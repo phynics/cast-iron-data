@@ -175,7 +175,7 @@ should be no more powerful than those described below.
 > **Cutting Arm:** A rust-risen with this augmentation has one of its forearms replaced with a
 > functional laser torch. The rust-risen deals 1d10 points of fire damage as a touch attack. This
 > damage is not modified further by Strength. When the laser torch is used as a tool or as a weapon
-> to sunder, damage dealt by it bypasses [hardness](ref/umr/hardness) up to 20 points and isn't
+> to sunder, damage dealt by it bypasses [hardness](ref/rule/breaking-things#smashing-an-object) up to 20 points and isn't
 > halved (as is normally the case for energy damage applied to objects) unless the object is fire
 > resistant. A laser torch's cutting beam passes through a force field and force effect without
 > damaging that field. Invisible objects and creatures cannot be harmed by a laser torch.

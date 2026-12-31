@@ -30,4 +30,4 @@ save or be [dazzled](ref/misc/dazzled) for 1 round.
 
 Armor and weapons made of sunsilver are always masterwork. To determine the price of a sunsilver
 item, add 25 gp per pound to the price of a masterwork version of that item. Sunsilver has 10 hit
-points per inch of thickness and [hardness](ref/umr/hardness) 8.
+points per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 8.

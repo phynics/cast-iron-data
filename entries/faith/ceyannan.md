@@ -46,7 +46,7 @@ kind = "none"
 >   for the purposes of detecting all forms of undead.
 > 1. **Soul Lock (Su)** Once per day as a full-round action, you can trap the soul of a sentient
 >   creature that has died in the last minute, creating a soul gem. This is a death effect. A soul
->   gem is a Fine object with 1 hit point and [hardness](ref/umr/hardness) 2. You can destroy a soul
+>   gem is a Fine object with 1 hit point and [hardness](ref/rule/breaking-things#smashing-an-object) 2. You can destroy a soul
 >   gem you created as a standard action to free the soul within, though this doesn't return the
 >   deceased creature to life. Any attempt to resurrect a body whose soul is trapped in a soul gem
 >   requires a caster level check (DC = 10 + half your Hit Dice + your Charisma modifier). Failure

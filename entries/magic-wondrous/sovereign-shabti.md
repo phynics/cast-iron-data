@@ -31,7 +31,7 @@ Weight: 1 lb.
 During its creation, a sovereign shabti is bound to a single member of royalty who willingly donates
 3 drops of her blood and writes her own name upon a strip of parchment. These are placed within a
 hollow figurine typically made of gold, jade, or gemstone that, when completed, has
-[hardness](ref/umr/hardness) 5 and 5 hit points.
+[hardness](ref/rule/breaking-things#smashing-an-object) 5 and 5 hit points.
 
 If the sovereign shabti still exists when the bound individual dies, its magic takes effect. The
 figurine's power speeds the spirit along the River of Souls, assuring it safely reaches the

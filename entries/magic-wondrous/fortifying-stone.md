@@ -32,7 +32,7 @@ Weight: -
 :::
 
 On command, this semiprecious stone adheres to an object weighing not more than 100 pounds. As long
-as it is attached, the stone increases the object's [hardness](ref/umr/hardness) by 5, its break DC
+as it is attached, the stone increases the object's [hardness](ref/rule/breaking-things#smashing-an-object) by 5, its break DC
 by 5, and its hit points by 20. Like [temporary hit points](ref/rule/temporary-hit-points), these
 additional hit points are lost first when the object the stone is protecting is damaged, and once
 they are exhausted, the fortifying stone is destroyed. However, unlike temporary hit points, they

@@ -32,7 +32,7 @@ Tiny white crystals hang suspended in a clear fluid inside this fist-sized glass
 contains a miniature scene of leafless trees in a snow-covered landscape. Shaking the globe (a move
 action) activates it, and causes the crystals inside to fly wildly about the globe, taking on the
 appearance of a mad snowstorm for 1d6 minutes until they settle back down. Shattering an activated
-globe ([hardness](ref/umr/hardness) 1, hp 2) creates raging blizzard conditions in a 2-mile-radius
+globe ([hardness](ref/rule/breaking-things#smashing-an-object) 1, hp 2) creates raging blizzard conditions in a 2-mile-radius
 circle centered on the location where the globe was shattered. In this area, temperatures drop to
 below freezing, winds blow at over 50 miles per hour, and
 [heavy snow falls](ref/rule/rain-snow-sleet-and-hail). It takes 10 minutes for the blizzard to form,

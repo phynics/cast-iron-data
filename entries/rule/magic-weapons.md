@@ -60,7 +60,7 @@ its light be shut off. Some of the specific weapons detailed below always or nev
 in their descriptions.
 
 **Hardness and Hit Points:** Each +1 of a magic weapon's enhancement bonus adds +2 to its
-[hardness](ref/umr/hardness) and +10 to its hit points. See also
+[hardness](ref/rule/breaking-things#smashing-an-object) and +10 to its hit points. See also
 [Table 7-12](ref/rule/breaking-things).
 
 **Activation:** Usually a character benefits from a magic weapon in the same way a character

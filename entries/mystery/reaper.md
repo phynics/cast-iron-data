@@ -92,7 +92,7 @@ must be spent in 1-hour increments. You must be at least 5th level to select thi
 
 You call upon the inexorable ravages of time and entropy to damage an object or undead creature
 within 30 feet, dealing 1d6 points of damage per 2 oracle levels you have, ignoring
-[hardness](ref/umr/hardness) and [damage reduction](ref/rule/damage-reduction). If used against an
+[hardness](ref/rule/breaking-things#smashing-an-object) and [damage reduction](ref/rule/damage-reduction). If used against an
 undead creature or an object in another creature's possession, the undead creature or the creature
 possessing the object can attempt a Reflex saving throw to halve the damage. You can use this
 ability a number of times per day equal to 3 + your Charisma modifier.

@@ -44,7 +44,7 @@ Spell resistance: yes (object)
 Target: one item of a volume no greater than 10 cu. ft./level
 :::
 
-This spell increases the [hardness](ref/umr/hardness) of materials by 1 point per 2 caster levels.
+This spell increases the [hardness](ref/rule/breaking-things#smashing-an-object) of materials by 1 point per 2 caster levels.
 The hardening spell does not in any way affect resistance to other forms of transformation.
 
 This spell affects up to 10 cubic feet per level. If cast upon a metal or mineral, the spell affects

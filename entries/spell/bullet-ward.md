@@ -59,4 +59,4 @@ level (maximum 4). When an opponent takes a shot at you with a firearm, as an im
 can designate a hovering bullet to attempt to block the attack, increasing your AC against that
 attack by 10. Doing this destroys the adamantine bullet whether or not the attack hits. The spell is
 discharged when all affected adamantine bullets are destroyed or taken from you. Each adamantine
-bullet has AC 24, 20 hit points, and [hardness](ref/umr/hardness) 20.
+bullet has AC 24, 20 hit points, and [hardness](ref/rule/breaking-things#smashing-an-object) 20.

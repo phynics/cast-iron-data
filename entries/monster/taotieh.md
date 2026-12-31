@@ -63,7 +63,7 @@ Weaknesses: vulnerable to sonic
 ::: statblock
 Speed: 40 ft.
 Melee: bite +23 (1d8+10 plus [grab](ref/umr/grab)), 2 claws +23 (1d6+10 plus grab)
-Spec Att: pounce, rake (2 claws +23, 1d6+10), swallow whole (suffocation, AC 18, [hardness](ref/umr/hardness) 8, 25 hp)
+Spec Att: pounce, rake (2 claws +23, 1d6+10), swallow whole (suffocation, AC 18, [hardness](ref/rule/breaking-things#smashing-an-object) 8, 25 hp)
 Reach: 5
 Space: 10
 :::

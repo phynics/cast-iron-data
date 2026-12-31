@@ -23,7 +23,7 @@ are destroyed at 0 hit points; creatures are made helpless or killed by bringing
 most nonmagical attacks reduce a target's depletable statistics in some way, eventually defeating
 the target.
 
-However, attack bonuses, saving throw bonuses, Armor Class, [hardness](ref/umr/hardness), CMB, CMD,
+However, attack bonuses, saving throw bonuses, Armor Class, [hardness](ref/rule/breaking-things#smashing-an-object), CMB, CMD,
 initiative, speed, skill modifiers, and most other game statistics are not depletable statistics
 because no matter how low these statistics get, the affected creature or object is still able to
 take actions. For example, a spell that gives a target a -10 attack penalty has little effect on a

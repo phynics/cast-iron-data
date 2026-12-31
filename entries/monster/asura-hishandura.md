@@ -102,7 +102,7 @@ Treasure: Standard; 4 +1 [punching daggers](ref/eq-weapon/punching-dagger), othe
 
 ### Special Abilities
 
-**Destructive Blades (Su)** A hishandura's melee attacks ignore [hardness](ref/umr/hardness) of less
+**Destructive Blades (Su)** A hishandura's melee attacks ignore [hardness](ref/rule/breaking-things#smashing-an-object) of less
 than 20 and [damage reduction](ref/rule/damage-reduction), except for damage reduction bypassed by
 epic weapons and damage reduction without a type (such as DR 10/-). Whenever a hishandura makes a
 full attack against an object or a structure, its attacks deal double damage.

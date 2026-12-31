@@ -97,7 +97,7 @@ following shadow effects (chosen upon creation) to one of them.
 [reposition](ref/rule/reposition) combat maneuver against the creature hit as a swift action. This
 does not provoke attacks of opportunity.
 
-• Attacks made with the weapon ignore [hardness](ref/umr/hardness) equal to or less than the
+• Attacks made with the weapon ignore [hardness](ref/rule/breaking-things#smashing-an-object) equal to or less than the
 gloomblade's fighter level.
 
 For every 4 levels he has beyond 9th, a gloomblade can apply an additional effect to his shadow

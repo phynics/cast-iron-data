@@ -23,6 +23,6 @@ Weight: 1 lb.
 Category: Adventuring Gear
 :::
 
-This 10-foot-long [chain](ref/eq-misc/chain-10-ft) has [hardness](ref/umr/hardness) 15 and 5 hit
+This 10-foot-long [chain](ref/eq-misc/chain-10-ft) has [hardness](ref/rule/breaking-things#smashing-an-object) 15 and 5 hit
 points. A successful DC 28 Strength check is required to burst it, making it strong enough to hold
 most lesser types of giants.

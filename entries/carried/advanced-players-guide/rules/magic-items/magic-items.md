@@ -31,7 +31,7 @@ might be discovered as such items following the same rules detailed in Chapter 1
 ## Magic Item Descriptions {#magic-item-descriptions}
 
 The following descriptions include notes on activation, random generation, and other material. The
-AC, [hardness](ref/umr/hardness), hit points, and break DC are given for typical examples of some
+AC, [hardness](ref/rule/breaking-things#smashing-an-object), hit points, and break DC are given for typical examples of some
 magic items. The AC assumes that the item is unattended and includes a –5 penalty for the item's
 effective Dexterity of 0. If a creature holds the item, use the creature's Dexterity modifier in
 place of the –5 penalty.

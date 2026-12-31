@@ -27,5 +27,5 @@ Category: Adventuring Gear
 :::
 
 This chain is made of interlocking metal links roughly an inch long, and thick enough to bear large
-amounts of weight. It has [hardness](ref/umr/hardness) 10 and 5 hit points. It can be burst with a
+amounts of weight. It has [hardness](ref/rule/breaking-things#smashing-an-object) 10 and 5 hit points. It can be burst with a
 DC 26 Strength check.

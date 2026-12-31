@@ -63,7 +63,7 @@ ability to interact with the world. While without power, an AI becomes dormant -
 something akin to strange dreams, but it cannot be communicated with and is not aware of the passage
 of time.
 
-A compact AI core has [hardness](ref/umr/hardness) 20 and 80 hit points. If a compact AI core
+A compact AI core has [hardness](ref/rule/breaking-things#smashing-an-object) 20 and 80 hit points. If a compact AI core
 becomes broken, the AI it contains takes a -2 penalty on all saving throws and skill checks. If a
 compact AI core is destroyed, any AI housed within is destroyed as well. A compact AI core that is
 destroyed can be repaired via a [wish](ref/spell/wish) or [miracle](ref/spell/miracle), or perhaps

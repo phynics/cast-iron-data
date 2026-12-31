@@ -26,7 +26,7 @@ If the hands successfully grapple a creature, that creature takes 1d6+4 points o
 damage, gains the grappled condition, and is unable to move without breaking the grapple first. The
 grasping claws receive a +5 bonus on grapple checks against creatures they are already grappling,
 but can't move or pin foes. Each round the grasping claws succeed at a grapple check, they deal
-1d6+4 additional points of damage. The skeletal hands have a CMD of 22, [hardness](ref/umr/hardness)
+1d6+4 additional points of damage. The skeletal hands have a CMD of 22, [hardness](ref/rule/breaking-things#smashing-an-object)
 5, and 5 hit points each. The hands take full damage from channeled positive energy (no save).
 However, destroying a particular set of hands doesn't harm the overall hazard, which generates new
 skeletal hands to grasp all creatures freed in this way on the following round. The only way to

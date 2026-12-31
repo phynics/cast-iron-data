@@ -53,7 +53,7 @@ This spell creates a vertical wall of lava that is 1 inch thick for every 4 cast
 composed of up to one 5-foot square per level. A wall of lava's maximum height cannot exceed half of
 its width (with a minimum height of 5 feet). The wall cannot be conjured so that it occupies the
 same space as a creature or object. A section of a wall of lava can be destroyed by damage
-([hardness](ref/umr/hardness) 4, hp 90), but if a section is destroyed, the remaining lava in the
+([hardness](ref/rule/breaking-things#smashing-an-object) 4, hp 90), but if a section is destroyed, the remaining lava in the
 wall immediately fills in any such hole created, reducing the wall's overall size by one 5-foot
 square but remaining a contiguous barrier. Each time a weapon strikes a wall of lava, it takes 2d6
 points of fire damage (or the creature who strikes the wall takes 2d6 fire damage if the attack was

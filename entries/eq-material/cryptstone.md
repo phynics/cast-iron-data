@@ -28,7 +28,7 @@ damage. Weapons made of cryptstone are always considered masterwork, and the mas
 included in the listed prices. Items not primarily made from stone are not meaningfully affected by
 being partially made from cryptstone.
 
-Cryptstone has the same hit points and [hardness](ref/umr/hardness) as
+Cryptstone has the same hit points and [hardness](ref/rule/breaking-things#smashing-an-object) as
 [steel](ref/eq-material/steel).
 
 |Type of Cryptstone Item|Item Price Modifier|

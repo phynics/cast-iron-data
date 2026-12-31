@@ -113,7 +113,7 @@ or those of other sizes.
 **Devastator (Su)** As a full-round action, a danava can make a single attack at its highest base
 attack bonus with its tetsubo or slam attack. This attack counts as a Vital Strike despite not using
 an attack action. On a successful hit, this attack bypasses all
-[damage reduction](ref/rule/damage-reduction) and [hardness](ref/umr/hardness). If used to perform a
+[damage reduction](ref/rule/damage-reduction) and [hardness](ref/rule/breaking-things#smashing-an-object). If used to perform a
 sunder combat maneuver or to damage an object, the attack is capable of critical hits (despite
 objects' usual immunity to critical hits) and is automatically treated as a critical threat.
 

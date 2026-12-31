@@ -108,7 +108,7 @@ slashing damage to a sire devil as part of a melee attack with a natural weapon 
 must succeed at a DC 19 Reflex saving throw or take 2d6 points of acid damage. A creature that deals
 piercing or slashing damage to a sire devil with a melee weapon must succeed at a DC 19 Reflex
 saving throw or the weapon takes 2d6 points of acid damage (objects take full damage from this
-acid); if this damage exceeds the weapon's [hardness](ref/umr/hardness), the weapon gains the
+acid); if this damage exceeds the weapon's [hardness](ref/rule/breaking-things#smashing-an-object), the weapon gains the
 [broken](ref/misc/broken) condition. The save DC is Constitution-based.
 
 **Taint Bloodline (Su)** As a full-round action, a sire devil can touch a willing, living mortal

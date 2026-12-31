@@ -49,7 +49,7 @@ Will: +1
 Immune: acid, elemental traits
 Speed: 20 ft., burrow 10 ft., swim 30 ft.; earth glide
 Melee: slam +7 (1d6+4 plus entrap)
-Special Attacks: entrap (DC 14, 10 minutes, [hardness](ref/umr/hardness) 5, hp 5)
+Special Attacks: entrap (DC 14, 10 minutes, [hardness](ref/rule/breaking-things#smashing-an-object) 5, hp 5)
 Ability Scores: Str 16, Dex 10, Con 15, Int 4, Wis 11, Cha 11
 Base Atk: +4
 CMB: +7

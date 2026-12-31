@@ -63,5 +63,5 @@ This replaces defensive instinct.
 At 6th level, a wild effigy can sacrifice minutes from her aspects' minor forms to turn her claws
 into adamantine. By expending a 1-minute increment of her shifter's minor aspect ability as a swift
 action, she can grant her shifter's claws the ability to ignore an amount of DR or
-[hardness](ref/umr/hardness) equal to her shifter level for 1 minute. The wild effigy can use this
+[hardness](ref/rule/breaking-things#smashing-an-object) equal to her shifter level for 1 minute. The wild effigy can use this
 ability 3 times per day.

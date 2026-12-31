@@ -65,7 +65,7 @@ at a Reflex save or fall); failure by 5 or more means it falls (see the
 [Acrobatics skill](ref/skill/acrobatics) for details). Creatures that do not move on their turn do
 not need to attempt this check.
 
-A 5-foot square of ice has [hardness](ref/umr/hardness) 0 and 3 hit points. The ice is an
+A 5-foot square of ice has [hardness](ref/rule/breaking-things#smashing-an-object) 0 and 3 hit points. The ice is an
 instantaneous effect, but persists as nonmagical ice. Under temperate conditions, the ice lasts 1
 minute per level. In tropical environments, it might last only half as long. In cold environments
 where ice and snow persist without melting, it could last indefinitely.

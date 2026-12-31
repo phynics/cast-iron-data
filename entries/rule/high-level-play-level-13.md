@@ -29,7 +29,7 @@ a potential host of animated plants, _[changestaff](ref/spell/changestaff)_ crea
 powerful [treant](ref/monster/treant)-like ally that, barring misadventure, lasts for hours. The
 treant created by this spell is particularly useful in demolishing objects and structures. The
 transformed treant's innate rock throwing ability, teamed with its ability to ignore the
-[hardness](ref/umr/hardness) of structures, makes it particularly effective in laying siege to
+[hardness](ref/rule/breaking-things#smashing-an-object) of structures, makes it particularly effective in laying siege to
 fortifications in all manner of terrains.
 
 **[Control Plants](ref/spell/control-plants):** As this is a transmutation spell, it bypasses a

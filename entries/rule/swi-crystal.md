@@ -20,7 +20,7 @@ kind = "none"
 ### Description
 
 This elaborate tiara looks as though it's made of intricately carved ice adorned with small,
-crystalline gemstones. Despite the item's fragile appearance, it has [hardness](ref/umr/hardness) 12
+crystalline gemstones. Despite the item's fragile appearance, it has [hardness](ref/rule/breaking-things#smashing-an-object) 12
 and 10 hit points. Its wearer gains the constant effects of
 [endure elements](ref/spell/endure-elements) against cold conditions only.
 
@@ -53,7 +53,7 @@ summon ice elementals, she can choose to summon 1d3 Medium ice elementals or one
 **16th Level:** The wearer can use the tiara to call up a tower of ice, as an
 [instant fortress](ref/magic-wondrous/instant-fortress) (except that the tiara does not transform
 into the tower, the tower takes 1 minute to rise instead of 1 round, the walls of the tower have
-only [hardness](ref/umr/hardness) 12, and damage to the tower does not carry over between multiple
+only [hardness](ref/rule/breaking-things#smashing-an-object) 12, and damage to the tower does not carry over between multiple
 uses of this ability).
 
 **18th Level:** When the wearer calls forth a tower of ice, if there is enough open space, she can

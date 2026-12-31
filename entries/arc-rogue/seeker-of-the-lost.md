@@ -57,7 +57,7 @@ that deal slashing or bludgeoning damage or, if the rogue is
 [off-balance](ref/rule/off-balance-and-prone-underwater), attacks that deal piercing damage (see
 _Pathfinder Campaign Setting: Aquatic Adventures_ for more information about being off-balance). In
 addition, when a seeker of the lost makes a sneak attack with a melee weapon against a construct,
-she ignores any [hardness](ref/umr/hardness) the construct has.
+she ignores any [hardness](ref/rule/breaking-things#smashing-an-object) the construct has.
 
 This ability replaces uncanny dodge.
 

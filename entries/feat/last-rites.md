@@ -23,7 +23,7 @@ You offer a path to the Boneyard for the walking dead and restless spirits.\
 **Benefit:** As a standard action, you can make a melee touch attack against any haunt or against an
 undead creature with the resurrection vulnerability weakness. This touch attack deals 3d6 points of
 positive energy damage to the undead creature or haunt (ignoring
-[damage reduction](ref/rule/damage-reduction) and [hardness](ref/umr/hardness)); a creature damaged
+[damage reduction](ref/rule/damage-reduction) and [hardness](ref/rule/breaking-things#smashing-an-object)); a creature damaged
 this way is [staggered](ref/misc/staggered) for 1 round. You must have detected the haunt with a
 successful skill check or identified the undead creature with a successful Knowledge (religion)
 check to use this ability.

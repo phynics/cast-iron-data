@@ -23,7 +23,7 @@ for use in the sponsons of World War I-era tanks such as the Mark IV. The Hotchk
 direct-fire advanced siege firearm that must be mounted in place on a vehicle to be used. It fires
 high explosive (HE) shells that deal 8d6 points of bludgeoning, piercing, and slashing damage in a
 30-foot radius around the point of impact (Reflex DC 20 for half). A Hotchkiss 6 pounder is a Medium
-weapon and has [hardness](ref/umr/hardness) 10 and 70 hit points. Hotchkiss HE shells cost 25 gp
+weapon and has [hardness](ref/rule/breaking-things#smashing-an-object) 10 and 70 hit points. Hotchkiss HE shells cost 25 gp
 each and weigh 6 pounds each.
 
 ::: statblock

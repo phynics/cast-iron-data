@@ -263,7 +263,7 @@ Increase painful stare's damage by 1/4 point.
 
 ### Monk {#monk}
 
-Reduce the [Hardness](ref/umr/hardness) of any object made of clay, stone, or metal by 1 whenever
+Reduce the [Hardness](ref/rule/breaking-things#smashing-an-object) of any object made of clay, stone, or metal by 1 whenever
 the object is struck by the monk's unarmed strike (minimum of 0).
 
 ### Occultist {#occultist}

@@ -40,7 +40,7 @@ The halfling must succeed at an appropriate [Craft](ref/skill/craft-any) check t
 item. If the halfling stops puffing on her pipe for any reason before she finishes creating the
 object, the figure in the smoke collapses and her pipe is extinguished. Objects created by
 solidsmoke pipeweed last for 24 hours before fading away into vapor. Objects created by the pipeweed
-have the same [hardness](ref/umr/hardness), hit points, and other qualities as manufactured objects
+have the same [hardness](ref/rule/breaking-things#smashing-an-object), hit points, and other qualities as manufactured objects
 of their type, but look smoky and indistinct. Each pinch of solidsmoke pipeweed is sufficient for 3
 full rounds of smoking. A single larger item must be created with a single pinch of solidsmoke
 pipeweed, so any item created with this pipeweed can't be larger than 9 pounds and 3 cubic feet.

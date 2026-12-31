@@ -85,7 +85,7 @@ not need to be consecutive, but they must be spent in 1-minute increments.
 to make unarmed strikes that deal 1d6 points of bludgeoning damage plus your Strength modifier.
 These unarmed strikes do not provoke attacks of opportunity, but attacking with both uses the
 two-weapon fighting rules as normal. In addition, these unarmed strikes ignore the
-[hardness](ref/umr/hardness) of items with a hardness of 10 or less. You can use this ability a
+[hardness](ref/rule/breaking-things#smashing-an-object) of items with a hardness of 10 or less. You can use this ability a
 number of times per day equal to 3 + your Wisdom modifier.
 
 **Replacement Domain Spells:** 2nd—_[heat metal](ref/spell/heat-metal)_,

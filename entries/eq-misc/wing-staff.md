@@ -30,7 +30,7 @@ full-round action, any Small or Medium creature holding the unfurled glider can 
 is a full-round action. The wing staff imposes a -4 penalty on Fly checks because of its poor
 maneuverability and cannot be used to fly at other angles. A character may gain an advantage in an
 appropriate terrain tile during a pursuit, such as taking a shortcut by gliding over a forest. A
-wing staff's sails have AC 9 and [hardness](ref/umr/hardness) 0, and take double damage from acid
+wing staff's sails have AC 9 and [hardness](ref/rule/breaking-things#smashing-an-object) 0, and take double damage from acid
 and fire attacks. The sails have 20 hit points; if they take 9 points of damage, the sails and the
 staff gain the [broken](ref/misc/broken) condition, and the sails don't function until repaired.
 When the sails are furled, a wing staff functions as a normal quarterstaff and can be enhanced as

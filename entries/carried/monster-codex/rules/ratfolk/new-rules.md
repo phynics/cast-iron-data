@@ -58,7 +58,7 @@ Sharptooth\*, ratfolk.
 #### Benefit {#benefit}
 
 ::: paragraph statline
-Damage dealt by your bite attack ignores an amount of [hardness](ref/umr/hardness) equal to 3 plus
+Damage dealt by your bite attack ignores an amount of [hardness](ref/rule/breaking-things#smashing-an-object) equal to 3 plus
 half your character level. You can spend a full-round action to deal double your bite damage to an
 unattended, inanimate object.
 :::

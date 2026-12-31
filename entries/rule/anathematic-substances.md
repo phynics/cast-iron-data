@@ -31,13 +31,13 @@ outsiders, dealing extra damage even if the outsider is not particularly vulnera
 **Alchemical Silver:** While a weapon made of [alchemical silver](ref/eq-material/alchemical-silver)
 reduces damage by 1, with a minimum of 1 point of damage, it may be more effective than other
 weapons against certain outsiders. It has 10 hit points per inch of thickness and
-[hardness](ref/umr/hardness) 8.
+[hardness](ref/rule/breaking-things#smashing-an-object) 8.
 
 **Cold Iron:** Effective against daemons, demons, and fey, [cold iron](ref/eq-material/cold-iron)
 has been drawn from deep beneath forbidding mountains and forged with the least heat possible.
 Because of the delicacy and difficulty of the process, a weapon made of cold iron costs twice as
 much to make, and every magical enhancement increases its price significantly. It has 30 hit points
-per inch of thickness and [hardness](ref/umr/hardness) 10.
+per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 10.
 
 **Holy:** A [holy](ref/magic-enh/holy) weapon is any weapon imbued with holy power, which allows it
 to bypass [damage reduction](ref/rule/damage-reduction) for specific evil creatures and inflict an

@@ -194,7 +194,7 @@ legendary power, the weapon also bypasses any deflection bonus to AC the target 
 
 An item must be a weapon and be a minor or major artifact to have this ability.
 
-**Unyielding:** A legendary item with this ability has double the [hardness](ref/umr/hardness) of a
+**Unyielding:** A legendary item with this ability has double the [hardness](ref/rule/breaking-things#smashing-an-object) of a
 typical item of its type and triple the hit points. Furthermore, it's immune to all attempts to
 sunder it made by non-mythic creatures. This is a persistent ability.
 

@@ -34,7 +34,7 @@ motion to be successful - such as producing an item, making an attack, casting a
 the character must spend 1 minute and succeed at this check.
 
 As for the coffin itself, a normal casket is probably of similar quality to a good wooden door or
-treasure chest, which would mean it has a [hardness](ref/umr/hardness) of 5 and 15 hit points. As
+treasure chest, which would mean it has a [hardness](ref/rule/breaking-things#smashing-an-object) of 5 and 15 hit points. As
 soon as the coffin is broken, though, things get much worse for the character who was buried alive.
 According to the rules on cave-ins and collapses, characters take 1d6 points of nonlethal damage per
 minute while buried. If such a character falls unconscious, he must succeed at a DC 15 Constitution

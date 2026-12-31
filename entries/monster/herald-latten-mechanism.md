@@ -68,7 +68,7 @@ Speed: 40 ft., burrow 20 ft., climb 20 ft.
 Melee: bite +27 (6d8+13 plus [grab](ref/umr/grab) and 6d8 acid or electricity)
 Reach: 10
 Space: 10
-Spec Att: breath weapon (120-ft. line, 12d8 acid or electricity damage, Reflex DC 19 half, usable every 1d4 rounds), constrict (6d8 plus 6d8 acid or electricity), entrap (DC 19, 1d10 rounds, [hardness](ref/umr/hardness) 8, hp 20), lyre of building
+Spec Att: breath weapon (120-ft. line, 12d8 acid or electricity damage, Reflex DC 19 half, usable every 1d4 rounds), constrict (6d8 plus 6d8 acid or electricity), entrap (DC 19, 1d10 rounds, [hardness](ref/rule/breaking-things#smashing-an-object) 8, hp 20), lyre of building
 :::
 
 ::: statblock

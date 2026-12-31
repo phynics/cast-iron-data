@@ -32,11 +32,11 @@ Gold is often too soft to hold a decent edge, but light weapons that do piercing
 can be constructed of gold or some nearly gold alloy. They take a –2 penalty on damage rolls
 (minimum 1 damage).
 
-Gold weapons have a [hardness](ref/umr/hardness) of half their base weapons' and also have the
+Gold weapons have a [hardness](ref/rule/breaking-things#smashing-an-object) of half their base weapons' and also have the
 fragile quality.
 
 ## Armor {#armor}
 
 Gold can be fashioned into light or medium metal armor. The softness and the weight of the metal
 decrease the armor/shield bonus by 2, and increase the armor check penalty by 2. Gold armor has a
-[hardness](ref/umr/hardness) of 5 and the fragile quality.
+[hardness](ref/rule/breaking-things#smashing-an-object) of 5 and the fragile quality.

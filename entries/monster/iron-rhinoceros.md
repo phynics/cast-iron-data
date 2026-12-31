@@ -97,7 +97,7 @@ Additionally, the chains seek to ensnare creatures the rhino tramples. The chain
 creature that fails its saving throw against the rhinoceros's trample attack, or that chooses to
 forgo its save in order to make an attack of opportunity against the rhinoceros. An entangled
 creature can escape from the chains as a standard action by succeeding on a DC 26 Strength check or
-a DC 20 Escape Artist check. Each chain has AC 12, [hardness](ref/umr/hardness) 10, and 15 hit
+a DC 20 Escape Artist check. Each chain has AC 12, [hardness](ref/rule/breaking-things#smashing-an-object) 10, and 15 hit
 points. Creatures entangled in the chains can't move farther than 20 feet away from the rhinoceros.
 If the rhinoceros moves farther than 20 feet from an entangled target, the tethering chain breaks,
 but the target remains entangled.
@@ -122,7 +122,7 @@ rhinoceros is suppressing the flames, the furnace instead fills with smoke, forc
 creatures to succeed at a DC 17 Fortitude save each round or be sickened for as long as they remain
 in the rhinoceros's belly. This save DC is Constitution-based. Creatures attempting to cut their way
 out of the iron rhinoceros's belly must overcome the durability of the thick furnace walls
-([hardness](ref/umr/hardness) 10).
+([hardness](ref/rule/breaking-things#smashing-an-object) 10).
 
 ### Description
 

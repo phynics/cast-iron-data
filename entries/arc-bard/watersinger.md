@@ -55,8 +55,8 @@ shape, and can make it support weight as if it were solid ice. For example, the 
 create a pillar of water (to provide cover), ladder, channel, bridge, stairs, slide, and so on. The
 manipulated water is as slippery as normal ice. This ability cannot create forms more fragile or
 complex than what could be carved in normal ice. While under the bard's control, the water has
-[hardness](ref/umr/hardness) 0 and 3 hit points per inch of thickness. At level 3, the manipulated
-water gains [hardness](ref/umr/hardness) 1, and this increases by +1 for every 3 bard levels beyond
+[hardness](ref/rule/breaking-things#smashing-an-object) 0 and 3 hit points per inch of thickness. At level 3, the manipulated
+water gains [hardness](ref/rule/breaking-things#smashing-an-object) 1, and this increases by +1 for every 3 bard levels beyond
 that. At 5th, 10th, 15th, and 20th level, the volume affected increases by an additional 5-foot cube
 (these cubes must be adjacent to each other). The manipulated water retains its shape for 1 round
 after the bard stops spending bardic performance rounds to maintain it. This ability replaces

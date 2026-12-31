@@ -21,7 +21,7 @@ _Also see [here](ref/rule/siege-engines-uc) for updated rules on siege engines._
 
 Siege engines are treated as difficult devices if someone tries to disable them using Disable
 Device. This takes 2d4 rounds and requires a DC 20 Disable Device check. Siege engines are typically
-made out of wood and have an AC of 3 (-5 Dex, -2 size), a [Hardness](ref/umr/hardness) of 5, and 80
+made out of wood and have an AC of 3 (-5 Dex, -2 size), a [Hardness](ref/rule/breaking-things#smashing-an-object) of 5, and 80
 hit points. Siege engines made up of a different material might have different values. Some siege
 engines are armored as well. Treat the siege engine as a Huge creature to determine the cost of such
 armor. Siege engines can be crafted as masterwork and enchanted as magic weapons, adding bonuses on

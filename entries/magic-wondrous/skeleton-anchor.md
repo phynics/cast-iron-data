@@ -29,7 +29,7 @@ Weight: 100 lbs.
 :::
 
 This ship's anchor is crafted of fused bones and skulls, but it has the strength and
-[hardness](ref/umr/hardness) of iron. When attached to a ship by a rope or chain and dropped into
+[hardness](ref/rule/breaking-things#smashing-an-object) of iron. When attached to a ship by a rope or chain and dropped into
 the water, the anchor increases its weight to properly anchor the ship it is attached to. Once per
 day, the skeleton anchor can hold the ship it is attached to immobile for up to 1 day, or until
 commanded to release.

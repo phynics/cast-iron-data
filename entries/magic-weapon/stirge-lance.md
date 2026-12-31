@@ -31,7 +31,7 @@ Weight: -
 This +1 [returning](ref/magic-enh/returning) [featherweight dart](ref/eq-weapon/featherweight-dart)
 transforms into an insect-sized stirge when fired. As with a normal featherweight dart, a stirge
 lancet deals no damage; it instead administers 1 dose of an applied poison so long as the target
-doesn't have [damage reduction](ref/rule/damage-reduction), [hardness](ref/umr/hardness), or similar
+doesn't have [damage reduction](ref/rule/damage-reduction), [hardness](ref/rule/breaking-things#smashing-an-object), or similar
 abilities. If no poison is applied to the stirge lancet, it instead attaches to the target for 1
 round and draws 1 ounce of blood or an equivalent fluid (if any) from the target. After applying
 poison or drawing blood, the dart flies through the air back to the creature that fired it. Unlike

@@ -28,7 +28,7 @@ conveyances however they please. All ships have the following traits.
 (sailor) modifier to the ship's base AC. Touch attacks against a ship ignore the captain's modifier.
 A ship is never considered flat-footed.
 
-**hp:** The ship's total hit points. In addition, all ships have a [hardness](ref/umr/hardness)
+**hp:** The ship's total hit points. In addition, all ships have a [hardness](ref/rule/breaking-things#smashing-an-object)
 rating based on their construction material (hardness 5 for most wooden ships). At 0 or fewer hit
 points, a ship gains the sinking condition as described before.
 

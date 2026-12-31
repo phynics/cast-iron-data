@@ -32,7 +32,7 @@ same augmentation.
 
 This upgrade can be applied to any room, reinforcing walls, improving doors, and treating or
 replacing flammable materials. Upon buying this upgrade, the room's walls have their
-[hardness](ref/umr/hardness) increased by +2, the doors are improved to strong wooden doors
+[hardness](ref/rule/breaking-things#smashing-an-object) increased by +2, the doors are improved to strong wooden doors
 (hardness 5, hit points 20), and walls and floors gain fire resistance 5. This upgrade doesn't
 affect items within the room (for example, upgrading a Book Repository affects the structure, not
 the books within it).

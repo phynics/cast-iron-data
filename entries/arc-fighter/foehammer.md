@@ -82,7 +82,7 @@ opportunity. This ability replaces armor training 3.
 ## Ground Breaker (Ex) {#ground-breaker}
 
 At 13th level, as a full-round action, a foehammer may strike the ground with his hammer. If the
-attack deals more damage than the floor's [hardness](ref/umr/hardness), the space he occupies and
+attack deals more damage than the floor's [hardness](ref/rule/breaking-things#smashing-an-object), the space he occupies and
 all adjacent squares become [difficult terrain](ref/rule/terrain-and-obstacles). Creatures in those
 squares, except for the foehammer, are knocked prone (DC 15 Reflex negates). This ability replaces
 weapon training 3.

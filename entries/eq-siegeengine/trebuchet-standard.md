@@ -29,7 +29,7 @@ Trebuchets have a minimum range of 150 feet.
 DC 20). A standard trebuchet's ammunition scatters on contact, dealing full damage to the target
 square and half damage to creatures and objects within 15 feet of the target square (creatures can
 make a DC 20 Reflex save to halve the damage again). Standard trebuchets have a
-[hardness](ref/umr/hardness) of 5 and 100 hit points. One use of standard trebuchet stones costs 30
+[hardness](ref/rule/breaking-things#smashing-an-object) of 5 and 100 hit points. One use of standard trebuchet stones costs 30
 gp and weighs 110 pounds.
 
 ::: statblock

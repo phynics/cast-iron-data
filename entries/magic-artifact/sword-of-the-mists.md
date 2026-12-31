@@ -38,7 +38,7 @@ guard is fashioned in the shape of thorny vines. Anyone who wields the weapon ga
 ability to speak and understand Sylvan.
 
 The wielder can expend one use of mythic power to imbue the blade for 1 minute with the ability to
-bypass the [hardness](ref/umr/hardness) of any solid object and cut through even the toughest
+bypass the [hardness](ref/rule/breaking-things#smashing-an-object) of any solid object and cut through even the toughest
 material as if slicing through butter.
 
 Once per week, the wielder can expend one use of mythic power to enter the primal world of fey from

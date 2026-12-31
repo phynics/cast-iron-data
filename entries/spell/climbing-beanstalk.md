@@ -53,7 +53,7 @@ but is stopped by solid obstacles. The beanstalk provides numerous hand- and foo
 DC 5. The beanstalk can support up to 200 pounds plus 50 pounds per caster level, or double that
 amount if anchored on its upper end. If it anchors itself to a sturdy mobile object (such as a ship
 or a siege engine), breaking the object free requires a DC 23 Strength check or cutting through the
-beanstalk ([hardness](ref/umr/hardness) 2, 40 hp).
+beanstalk ([hardness](ref/rule/breaking-things#smashing-an-object) 2, 40 hp).
 
 If the ground is capable of supporting plant life, the beanstalk continues to live as a normal
 plant, and it produces nutritious (if unappetizing) beans. Otherwise, the plant dies after 1d6

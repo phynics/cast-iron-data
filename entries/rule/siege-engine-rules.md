@@ -42,7 +42,7 @@ engines, the enhancement bonus also applies on damage rolls.
 
 **Defense and Hit Points:** All siege engines are objects. A siege engine has a Dexterity of 0 (-5
 penalty) and a further penalty based on its size. Each type of siege engine has its own
-[hardness](ref/umr/hardness) and hit points. Siege engines can be armored - treat the siege engine
+[hardness](ref/rule/breaking-things#smashing-an-object) and hit points. Siege engines can be armored - treat the siege engine
 as a creature of its size to determine the cost of the armor. Masterwork siege engine armor can be
 enchanted for twice the normal cost to enchant armor. Armored siege engines have an armor bonus
 equal to that normally granted by the specific armor (shields have no effect on a siege engine), a

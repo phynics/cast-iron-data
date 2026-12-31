@@ -21,7 +21,7 @@ work together to close a Large gate as a full-round action), and larger gates ty
 least a minute to close or open. Gates have ACs based on their size (a Large gate is AC 4, a Huge
 gate is AC 3, and a Gargantuan or larger gate is AC 0).
 
-Gates can be magically treated. Doing so doubles the [hardness](ref/umr/hardness) and hit points.
+Gates can be magically treated. Doing so doubles the [hardness](ref/rule/breaking-things#smashing-an-object) and hit points.
 Magically treating a gate costs 2,000 gp for a Large gate, 4,000 gp for a Huge gate, 8,000 gp for a
 Gargantuan gate, and 16,000 gp for a Colossal gate. A spellcaster with the
 [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor) feat can magically treat gates.

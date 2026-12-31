@@ -91,7 +91,7 @@ used by the host construct are not added in this way.
 > the soul focus remains intact, a soulbound construct gains the abilities granted by this template,
 > and it retains the base creature's personality, memories, and thoughts, as well as its alignment,
 > mental ability scores, feats, and skills that are based on mental ability scores. It does not
-> retain racial modifiers to those skills (if any). A soul focus has [hardness](ref/umr/hardness) 8,
+> retain racial modifiers to those skills (if any). A soul focus has [hardness](ref/rule/breaking-things#smashing-an-object) 8,
 > 12 hit points, and a break DC of 20.
 
 ### Construction

@@ -23,7 +23,7 @@ can use a rod.
 Rods weigh approximately 5 pounds. They range from 2 feet to 3 feet long and are usually made of
 iron or some other metal. (Many, as noted in their descriptions, can function as light maces or
 clubs because of their hardy construction.) These sturdy items have AC 9, 10 hit points,
-[hardness](ref/umr/hardness) 10, and a break DC of 27.
+[hardness](ref/rule/breaking-things#smashing-an-object) 10, and a break DC of 27.
 
 ### Activation {#activation}
 

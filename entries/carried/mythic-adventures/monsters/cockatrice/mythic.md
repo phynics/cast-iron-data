@@ -98,7 +98,7 @@ Ability Type: Supernatural
 :::
 
 Any weapon that strikes a mythic cockatrice takes 1d6 points of damage that bypasses the weapon's
-[hardness](ref/umr/hardness). Any creature attacking the cockatrice with natural weapons or unarmed
+[hardness](ref/rule/breaking-things#smashing-an-object). Any creature attacking the cockatrice with natural weapons or unarmed
 strikes takes 1d6 points of damage.
 
 A mythic cockatrice is infused with stone, perhaps because of some aspect of its aging process, or

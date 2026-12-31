@@ -28,7 +28,7 @@ Category: Entertainment
 
 This small kite is usually painted with a fierce face and bright colors and is edged with serrated
 wooden blades. Its twine is strengthened by soaking it in glue and sometimes with crushed glass to
-give it a slight cutting edge. The kite has [hardness](ref/umr/hardness) 5 and 3 hit points.
+give it a slight cutting edge. The kite has [hardness](ref/rule/breaking-things#smashing-an-object) 5 and 3 hit points.
 Participants in a kite battle make alternating sunder combat maneuvers against each other's kites;
 each successful maneuver allows a competitor to roll 1d6 points of damage against the opponent's
 kite. When a kite reaches 0 hit points, it is broken or its string is cut, and its player loses the

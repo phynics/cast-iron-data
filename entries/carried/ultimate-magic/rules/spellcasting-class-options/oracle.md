@@ -465,7 +465,7 @@ with it as if it were a weapon making a melee attack. For the purpose of this ab
 proficient with this weapon. You can use the weapon to perform combat maneuvers. Make a melee attack
 roll against a creature within 30 feet; you may use Weapon Finesse with this attack. If you hit, the
 weapon deals 1d8 points of slashing damage + 1 point for every two oracle levels you possess. After
-this attack, the clothing returns to its normal length and [hardness](ref/umr/hardness). You do not
+this attack, the clothing returns to its normal length and [hardness](ref/rule/breaking-things#smashing-an-object). You do not
 threaten an area with this weapon and cannot use it to make attacks of opportunity. You can use this
 ability a number of times per day equal to 3 + your Charisma modifier.
 
@@ -488,7 +488,7 @@ Focus, Greater Weapon Focus, and Improved Critical with any one metal weapon tha
 with. Your armor is like a second skin to you—while wearing metal armor you are proficient with, the
 armor's maximum Dexterity bonus increases by +5 and you take no armor check penalty. In addition,
 any metal you create with your magic (such as _[wall of iron](ref/spell/wall-of-iron)_) has its
-[hardness](ref/umr/hardness) increased by +10.
+[hardness](ref/rule/breaking-things#smashing-an-object) increased by +10.
 
 ### Time {#time}
 

@@ -47,4 +47,4 @@ following traits.
   combat maneuver checks to [overrun](ref/rule/overrun) and Strength checks to break or destroy
   objects, and can make one such check as a free action as part of a charge. In addition, the
   natural weapons of a spawn of Rovagug ignore all forms of
-  [damage reduction](ref/rule/damage-reduction) and [hardness](ref/umr/hardness).
+  [damage reduction](ref/rule/damage-reduction) and [hardness](ref/rule/breaking-things#smashing-an-object).

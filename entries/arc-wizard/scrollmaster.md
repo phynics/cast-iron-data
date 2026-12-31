@@ -42,7 +42,7 @@ short swords (such as [Weapon Focus](ref/feat/weapon-focus)) apply to this weapo
 cannot wield two scrollblades at the same time.
 
 Activating this ability is a free action. A scroll blade only retains its abilities in the hands of
-the scrollmaster. The scroll blade has [hardness](ref/umr/hardness) 0 and hit points equal to the
+the scrollmaster. The scroll blade has [hardness](ref/rule/breaking-things#smashing-an-object) 0 and hit points equal to the
 highest-level wizard spell on the scroll. Each successful hit by the scroll blade reduces its hit
 points by 1; this damage cannot be repaired, but does not affect casting from the scroll. When its
 hit points [reach](ref/misc/reach) 0, the scroll is destroyed.
@@ -79,7 +79,7 @@ in this shield. A scrollmaster can use a scrollblade in one hand and a scroll sh
 hand.
 
 Activating this ability is a free action. A scroll shield only retains its abilities in the hands of
-the scrollmaster. The scroll shield has [hardness](ref/umr/hardness) 0 and hit points equal to the
+the scrollmaster. The scroll shield has [hardness](ref/rule/breaking-things#smashing-an-object) 0 and hit points equal to the
 highest-level wizard spell on the scroll. Each successful attack roll against the wizard reduces the
 scroll shield's hit points by 1; this damage cannot be repaired, but does not affect casting from
 the scroll. When its hit points reach 0, the scroll is destroyed.

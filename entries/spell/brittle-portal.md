@@ -59,7 +59,7 @@ Spell resistance: yes (object)
 Area: 5-ft.-radius spread
 :::
 
-This spell weakens the bonds of existence, and reduces the [hardness](ref/umr/hardness) of any
+This spell weakens the bonds of existence, and reduces the [hardness](ref/rule/breaking-things#smashing-an-object) of any
 nonmagical surface within its area of effect by 2 per caster level. The spell is centered on a flat
 surface chosen by the caster, and the hardness reduction effect persists for the duration of the
 spell.

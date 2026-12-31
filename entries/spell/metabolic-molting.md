@@ -55,7 +55,7 @@ Target: willing creature or dead body touched
 > spellcasters from elsewhere in Tian Xia have begun to learn these techniques and spread them
 > further._
 
-You encase the willing subject in a jeweled shell that has the same [hardness](ref/umr/hardness) and
+You encase the willing subject in a jeweled shell that has the same [hardness](ref/rule/breaking-things#smashing-an-object) and
 hit points as 5 inches of iron (hardness 10, hp 150). For 7 days, the subject enters a state of
 suspended animation (as per temporal stasis), during which it heals from even the most grievous
 wounds. Each day, the subject regains 5 hit points per Hit Die it has as well as recovering from 2

@@ -140,7 +140,7 @@ of [feather fall](ref/spell/feather-fall) at all times. If this effect is dispel
 reactivate it as a move action.
 
 **Chainbreaker (Ex):** At 6th level, a Steel Falcon's attacks against bindings, chains, and manacles
-bypasses up to 10 points of [hardness](ref/umr/hardness). This includes weapons with chains (such as
+bypasses up to 10 points of [hardness](ref/rule/breaking-things#smashing-an-object). This includes weapons with chains (such as
 flails, nunchaku, and spiked chains), a kyton's armor and weapons, chains animated by animate
 objects, and so on. The Steel Falcon also gains a +10 bonus on all checks to escape bindings with
 manacles or ropes.

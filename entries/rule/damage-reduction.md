@@ -78,5 +78,5 @@ used to deal bludgeoning damage).
 
 ###### ^1^ {#footnote-1}
 
-Note that this does not give the ability to ignore [hardness](ref/umr/hardness), like an actual
+Note that this does not give the ability to ignore [hardness](ref/rule/breaking-things#smashing-an-object), like an actual
 [adamantine](ref/eq-material/adamantine) weapon does

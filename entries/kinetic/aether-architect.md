@@ -29,7 +29,7 @@ You can spin a small building, bridge, or other edifice out of aether, and even 
 a building to a flat surface other than the ground.
 
 By concentrating for 10 minutes, you can create an edifice out of scintillating aether (same
-[hardness](ref/umr/hardness) and hit points as a [wall of force](ref/spell/wall-of-force)) as long
+[hardness](ref/rule/breaking-things#smashing-an-object) and hit points as a [wall of force](ref/spell/wall-of-force)) as long
 as the edifice is no larger than one 10-foot cube per kineticist level. Unless the creation is
 extremely simplistic, you must succeed at a [Craft](ref/skill/craft-any) or
 [Knowledge (engineering)](ref/skill/knowledge-engineering) check to add embellishments. This ability

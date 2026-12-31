@@ -32,7 +32,7 @@ This small glass cube bears shallow indents carved into each side. Pressing an i
 standard action creates a thin sheet of hard light that is 5 feet wide. The sheet covers one edge of
 a 5-foot square, chosen at activation. While active, the sheet blocks attacks as if it is a solid
 wall, granting total [cover](ref/rule/cover) against attacks and spells that pass through this edge.
-The sheet has [hardness](ref/umr/hardness) 10 and 30 hp. Force effects bypass this sheet, acting
+The sheet has [hardness](ref/rule/breaking-things#smashing-an-object) 10 and 30 hp. Force effects bypass this sheet, acting
 normally. The edge chosen can even be a horizontal one, creating a platform that can hold 500 pounds
 of weight.
 

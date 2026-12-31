@@ -60,4 +60,4 @@ masterwork quality, the object gains other bonuses. Skill kits and other equipme
 +1 insight bonus for every 4 caster levels you possess to skill checks made with them that already
 receive a bonus from the skill kit. Armor and weapons gain temporary hit points equal to your caster
 level. If the object already has an enhancement bonus, this bonus increases by 1. If the object of
-the spell has [hardness](ref/umr/hardness), that hardness increases by 5.
+the spell has [hardness](ref/rule/breaking-things#smashing-an-object), that hardness increases by 5.

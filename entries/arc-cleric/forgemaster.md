@@ -82,7 +82,7 @@ runes on the weapon. The forgemaster must be at least 4th level before learning 
 
 ### Durability {#durability}
 
-The inscribed item's [hardness](ref/umr/hardness) increases by an amount equal to the forgemaster's
+The inscribed item's [hardness](ref/rule/breaking-things#smashing-an-object) increases by an amount equal to the forgemaster's
 Wisdom modifier, and its hit points increase by an amount equal to twice her level.
 
 ### Featherlight {#featherlight}

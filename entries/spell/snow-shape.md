@@ -67,7 +67,7 @@ spell is cast normally but the weapon created is malformed and useless. This spe
 to craft weapons and not more precise tools or elaborate armors.
 
 Once you create the item with this spell, it solidifies into super-hard ice, gaining a
-[hardness](ref/umr/hardness) of 5 and 10 hit points per inch of thickness. This weapon takes double
+[hardness](ref/rule/breaking-things#smashing-an-object) of 5 and 10 hit points per inch of thickness. This weapon takes double
 damage from fire. Anyone using an ice weapon takes a -2 penalty on attacks due to the slippery,
 unwieldy nature of the weapon, but the weapon deals 1 point of cold damage in addition to its normal
 damage. A weapon created by this spell lasts for 24 hours before melting into uselessness.

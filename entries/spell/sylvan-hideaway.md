@@ -53,7 +53,7 @@ Subschool: creation
 When this spell is cast on a natural, unworked surface, it creates an extradimensional underground
 space large enough to comfortably hold two creatures of any size per caster level (maximum 12). The
 room is sealed by a 5-foot-square camouflaged trap door that can be locked from within. (This trap
-door has [hardness](ref/umr/hardness) 10 and 20 hit points per caster level; the Perception DC to
+door has [hardness](ref/rule/breaking-things#smashing-an-object) 10 and 20 hit points per caster level; the Perception DC to
 see the hidden trap door equals the spell's save DC.) The door and room are made of the same
 material of the material component used to cast the spell. You can choose the shape and
 configuration of the room when you create it; however, any furnishings (tables, beds, etc.) in the

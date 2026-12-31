@@ -27,11 +27,11 @@ Gold is often too soft to hold a decent edge, but light weapons that deal pierci
 damage can be constructed of gold or some nearly gold alloy. They take a -2 penalty on damage rolls
 (minimum 1 damage).
 
-Gold weapons have half the [hardness](ref/umr/hardness) of their base weapons and also have the
+Gold weapons have half the [hardness](ref/rule/breaking-things#smashing-an-object) of their base weapons and also have the
 [fragile](ref/misc/fragile) quality.
 
 Gold can be fashioned into light or medium metal armor. The softness and the weight of the metal
 decrease the armor/shield bonus by 2, and increase the armor check penalty by 2. Gold armor has
-[hardness](ref/umr/hardness) 5 and the fragile quality. Magically strengthened gold is the
+[hardness](ref/rule/breaking-things#smashing-an-object) 5 and the fragile quality. Magically strengthened gold is the
 equivalent of [steel](ref/eq-material/steel) and can be made into any armor or weapon that can be
 made of steel.

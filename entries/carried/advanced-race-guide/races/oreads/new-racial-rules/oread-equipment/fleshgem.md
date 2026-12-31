@@ -44,5 +44,5 @@ spikes to stick out. Implanting a set of fleshgem spikes takes 10 minutes, and t
 takes about a week to grow to full size. Removing a fleshgem takes 1 minute; the person removing the
 gem must make a successful DC 15 Heal check to avoid dealing 1d4 points of damage to the oread. The
 fleshgem spikes can be sundered or destroyed as if the growths were a worn object
-([hardness](ref/umr/hardness) 1, 5 hp), but unless the embedded root of the fleshgem is removed, the
+([hardness](ref/rule/breaking-things#smashing-an-object) 1, 5 hp), but unless the embedded root of the fleshgem is removed, the
 shards grow back 1 week later.

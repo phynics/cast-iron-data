@@ -58,9 +58,9 @@ the creature increases its reach by 5 feet.
 
 ### Charybdis {#charybdis}
 
-The creature's attacks ignore the first 5 points of [hardness](ref/umr/hardness). This improves to
-ignore the first 7 points of [hardness](ref/umr/hardness) at 8th level and the first 10 points of
-[hardness](ref/umr/hardness) at 15th level.
+The creature's attacks ignore the first 5 points of [hardness](ref/rule/breaking-things#smashing-an-object). This improves to
+ignore the first 7 points of [hardness](ref/rule/breaking-things#smashing-an-object) at 8th level and the first 10 points of
+[hardness](ref/rule/breaking-things#smashing-an-object) at 15th level.
 
 ### Deep One {#deep-one}
 

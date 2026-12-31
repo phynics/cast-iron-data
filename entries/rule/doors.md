@@ -41,7 +41,7 @@ the toughest form of nonmagical door. They are usually locked or barred.
 sometimes just stuck. All but the weakest characters can eventually knock down a door with a heavy
 tool such as a sledgehammer, and a number of spells and magic items give characters an easy way
 around a locked door. Attempts to literally chop down a door with a slashing or bludgeoning weapon
-use the [hardness](ref/umr/hardness) and hit points given in Table 13-2. When assigning a DC to an
+use the [hardness](ref/rule/breaking-things#smashing-an-object) and hit points given in Table 13-2. When assigning a DC to an
 attempt to knock a door down, use the following as guidelines.
 
 > **DC 10 or Lower:** a door just about anyone can break open.
@@ -71,7 +71,7 @@ separately. Locks are often trapped, usually with poison needles that extend out
 finger.
 
 Breaking a lock is sometimes quicker than breaking the whole door. If a PC wants to whack at a lock
-with a weapon, treat the typical lock as having [hardness](ref/umr/hardness) 15 and 30 hit points. A
+with a weapon, treat the typical lock as having [hardness](ref/rule/breaking-things#smashing-an-object) 15 and 30 hit points. A
 lock can only be broken if it can be attacked separately from the door, which means that a built-in
 lock is immune to this sort of treatment. In an occupied dungeon, every locked door should have a
 key somewhere.
@@ -102,7 +102,7 @@ Remember that the door swings open toward the side with the hinges. (So, if the 
 PCs' side, the door opens toward them; otherwise it opens away from them.) Adventurers can take the
 hinges apart one at a time with successful Disable Device checks (assuming the hinges are on their
 side of the door, of course). Such a task has a DC of 20 because most hinges are rusted or stuck.
-Breaking a hinge is difficult. Most have [hardness](ref/umr/hardness) 10 and 30 hit points. The
+Breaking a hinge is difficult. Most have [hardness](ref/rule/breaking-things#smashing-an-object) 10 and 30 hit points. The
 break DC for a hinge is the same as for breaking down the door.
 
 **Nested Hinges:** These hinges are much more complex than ordinary hinges, and are found only in
@@ -133,7 +133,7 @@ wall, making it difficult to find or reach. Wizards and sorcerers have a spell, 
 allows them to create a magic secret door that only they can use.
 
 **Magic Doors:** Enchanted by the original builders, a door might speak to explorers, warning them
-away. It might be protected from harm, increasing its [hardness](ref/umr/hardness) or giving it more
+away. It might be protected from harm, increasing its [hardness](ref/rule/breaking-things#smashing-an-object) or giving it more
 hit points as well as an improved saving throw bonus against disintegrate and similar spells. A
 magic door might not lead into the space behind it, but instead might be a portal to a faraway place
 or even another plane of existence. Other magic doors might require passwords or special keys to

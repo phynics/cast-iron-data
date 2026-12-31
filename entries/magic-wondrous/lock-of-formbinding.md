@@ -42,7 +42,7 @@ new forms its wearer might temporarily assume.
 
 Attaching the lock of formbinding is a full-round action that provokes an attack of opportunity.
 Unwilling creatures must be unconscious, pinned, or helpless before the lock can be attached. The
-lock has [hardness](ref/umr/hardness) 20 and 20 hit points, and without the key, it can be removed
+lock has [hardness](ref/rule/breaking-things#smashing-an-object) 20 and 20 hit points, and without the key, it can be removed
 only with a successful DC 30 Strength check, a DC 37 [Escape Artist](ref/skill/escape-artist) check,
 or DC 30 [Disable Device](ref/skill/disable-device) check.
 

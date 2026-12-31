@@ -28,7 +28,7 @@ you wear or wield, you can use each of the abilities granted by these shoes one 
 day.
 
 **[Mask of the Skull:](ref/magic-wondrous/mask-of-the-skull)** For each additional piece of this set
-you wear or wield, the AC and [hardness](ref/umr/hardness) of this mask increase by 1 and it gains 5
+you wear or wield, the AC and [hardness](ref/rule/breaking-things#smashing-an-object) of this mask increase by 1 and it gains 5
 additional hit points.
 
 **[Ring of Rat Fangs:](ref/magic-ring/ring-of-rat-fangs)** For each additional piece of this set you

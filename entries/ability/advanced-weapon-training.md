@@ -138,7 +138,7 @@ prerequisites.
 **Weapon Sacrifice (Ex):** When damage would cause the fighter or an adjacent ally to be knocked
 unconscious or killed, as a swift or immediate action the fighter can instead direct the damage to a
 weapon from the associated weapon group that he is wielding. The original target takes no damage,
-but the weapon receives only half its normal [hardness](ref/umr/hardness). The fighter can use this
+but the weapon receives only half its normal [hardness](ref/rule/breaking-things#smashing-an-object). The fighter can use this
 option a number of times per day equal to the fighter's weapon training bonus with the associated
 weapon group. He cannot use this option with unarmed attacks.
 

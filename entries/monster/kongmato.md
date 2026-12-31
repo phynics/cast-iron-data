@@ -100,7 +100,7 @@ squeezing.
 
 **Piercing Beak (Ex)** A kongamato's beak is extremely hard and adept at breaking objects. When
 attempting to sunder an item, a kongamato's beak attack does double damage and is treated as if it
-were adamantine for the purposes of overcoming the object's [hardness](ref/umr/hardness).
+were adamantine for the purposes of overcoming the object's [hardness](ref/rule/breaking-things#smashing-an-object).
 
 **Wailing Dive (Su)** When a kongamato makes a charge while flying or uses its Flyby Attack feat,
 the creature's body becomes infused with energy, causing its bite to do an extra +1d6 points of

@@ -133,7 +133,7 @@ it must save again or die. The save DC is Constitution-based.
 
 **Cure:** 2 consecutive saves
 
-**Shawl (Ex)** A nereid's shawl ([hardness](ref/umr/hardness) 2, hp 6) contains a portion of her
+**Shawl (Ex)** A nereid's shawl ([hardness](ref/rule/breaking-things#smashing-an-object) 2, hp 6) contains a portion of her
 life force. If the shawl is ever destroyed, the nereid takes 1d6 points of Constitution drain per
 hour until she dies. A nereid can craft a new shawl from water by making a DC 25 Will save, but each
 attempt takes 1d4 hours to complete. Attempts to destroy or steal a nereid's shawl require the

@@ -48,7 +48,7 @@ animated for up to 1 hour each day. This time does not need to be consecutive, b
 in 1-minute increments.
 
 When animated, the tentacle of the Vaults has the statistics of a Medium
-[animated object](ref/monster/animated-object) with a [hardness](ref/umr/hardness) of 20, the
+[animated object](ref/monster/animated-object) with a [hardness](ref/rule/breaking-things#smashing-an-object) of 20, the
 [grab](ref/umr/grab) special attack, and the following special abilities.
 
 > **Aboleth-Bane Aura (Su):** A magical aura extends in a 20-foot radius centered on the construct.

@@ -128,7 +128,7 @@ would expect hands and feet. These wheels are made of a hard, keratin-like subst
 connected to the onyvolans' arms and legs with an axle and fork composed of the same material. This
 substance makes the wheels extremely durable, and they typically withstand the onyvolan's rolling
 locomotion with surprisingly minimal wear and tear; most onyvolans' wheels remain in good shape for
-the creatures' entire lifespans. The [hardness](ref/umr/hardness) of the wheels also makes them
+the creatures' entire lifespans. The [hardness](ref/rule/breaking-things#smashing-an-object) of the wheels also makes them
 useful as bludgeoning weapons in combat. An onyvolan usually rolls on all fours, but it occasionally
 uses just its back wheels when it needs its arms for other tasks. The wheels spin surprisingly
 smoothly, allowing for the onyvolan to move at high speeds on packed dirt and even well-cobbled

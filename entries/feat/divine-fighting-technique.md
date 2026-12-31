@@ -302,7 +302,7 @@ or until the target receives any form of magical healing.\
 worships Rovagug can replace a rage power with the following advanced benefit without meeting its
 prerequisites.\
 **Advanced Benefit:** Anytime you use Power Attack with a great axe or a natural attack, you ignore
-an amount of the target's [hardness](ref/umr/hardness) or
+an amount of the target's [hardness](ref/rule/breaking-things#smashing-an-object) or
 [damage reduction](ref/rule/damage-reduction) equal to the penalty Power Attack imparts to your
 attack roll. This benefit stacks with [Penetrating Strike](ref/feat/penetrating-strike) and
 [Greater Penetrating Strike](ref/feat/greater-penetrating-strike).

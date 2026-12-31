@@ -40,7 +40,7 @@ Common\: Price: 15 gp
 ::: paragraph statline
 Manacles can bind a Medium creature. A manacled creature can use the Escape Artist skill to slip
 free (DC 30, or DC 35 for masterwork manacles). Breaking the manacles requires a Strength check (DC
-26, or DC 28 for masterwork manacles). Manacles have [hardness](ref/umr/hardness) 10 and 10 hit
+26, or DC 28 for masterwork manacles). Manacles have [hardness](ref/rule/breaking-things#smashing-an-object) 10 and 10 hit
 points.
 :::
 
@@ -59,6 +59,6 @@ cost at least 100 times the indicated amount.
 
 ::: paragraph statline
 These bindings are more difficult to break than standard manacles and are particularly useful
-against lycanthropes. They have [hardness](ref/umr/hardness) 15, 30 hit points, and a break DC
+against lycanthropes. They have [hardness](ref/rule/breaking-things#smashing-an-object) 15, 30 hit points, and a break DC
 of 30. They are otherwise treated as masterwork manacles
 :::

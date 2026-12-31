@@ -19,7 +19,7 @@ Large land vehicle\
 
 ### Defense
 
-**AC** 8; **[Hardness](ref/umr/hardness)** 5\
+**AC** 8; **[Hardness](ref/rule/breaking-things#smashing-an-object)** 5\
 **hp** 80 (44)\
 **Base Save** +1
 

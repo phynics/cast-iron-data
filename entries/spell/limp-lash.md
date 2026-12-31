@@ -55,6 +55,6 @@ Dexterity, and Constitution each round. This penalty cannot reduce any attribute
 once any of these attributes reaches 1 the target collapses and his body, except his head, becomes
 paralyzed. While paralyzed in this way, the target retains full use of his senses, including the
 ability to feel pain, and can speak (including casting spells with only verbal components). The whip
-has a maximum length of 20 feet, 15 hit points, and a [hardness](ref/umr/hardness) of 5. The spell
+has a maximum length of 20 feet, 15 hit points, and a [hardness](ref/rule/breaking-things#smashing-an-object) of 5. The spell
 ends immediately if you let go of the whip or it is destroyed. When the spell ends, all penalties
 the target took from this spell also end.

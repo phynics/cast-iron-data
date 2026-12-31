@@ -24,7 +24,7 @@ Your helm protects you from hard hits.\
 [dwarf](ref/race/dwarf).\
 **Benefit:** When wearing a helmet, you add +1 to your AC against critical hit confirmation rolls.
 When a critical hit is confirmed against you, as an immediate action, you can apply half of the
-damage from the attack to your helmet rather than yourself, applying [hardness](ref/umr/hardness) as
+damage from the attack to your helmet rather than yourself, applying [hardness](ref/rule/breaking-things#smashing-an-object) as
 normal. If the damage destroys your helmet, any leftover damage is applied to you. After using this
 feat, you are [staggered](ref/misc/staggered) until the end of your next turn. You may not use this
 feat if your helmet has the [broken](ref/misc/broken) condition or the attack ignores armor bonuses

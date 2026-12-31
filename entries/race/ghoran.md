@@ -97,7 +97,7 @@ communities of cosmopolitan and magic-rich city-states or in the deepest wild pl
 homeland and its neighboring kingdoms.
 
 Ghoran architecture consists of round, multifloor greenhouse towers composed of fibrous plant
-material coated in organic resins that grant it the [hardness](ref/umr/hardness) of stone. The
+material coated in organic resins that grant it the [hardness](ref/rule/breaking-things#smashing-an-object) of stone. The
 towers have no roofs and several wide, stylized windows, granting the colony of ghorans living
 within ample access to the essential life-giving rays of the sun. Within, the air is redolent with
 organic aromas that often induce soporific effects upon non-ghorans, making them pliant to ghoran

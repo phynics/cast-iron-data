@@ -16,7 +16,7 @@ kind = "none"
 
 ### Damaging a Vehicle
 
-Vehicles have hit points and [hardness](ref/umr/hardness) based on their primary components. Most
+Vehicles have hit points and [hardness](ref/rule/breaking-things#smashing-an-object) based on their primary components. Most
 vehicles are made of wood. Heavier construction materials are possible, but they at least double the
 number of squares of propulsion a vehicle requires. Materials like stone or heavy metals quadruple
 the number of squares of propulsion needed.

@@ -30,7 +30,7 @@ length of efreeti cord can be carefully shaped into almost any pattern, draped u
 wrapped around a fixture, and will stay in place until activated. Once activated (using an _efreeti
 switch_), efreeti cord rapidly heats up, and after 1 round becomes a white-hot cord of fire. In the
 first round, the cord deals 3d6 points of fire damage to an object. This damage ignores any
-[hardness](ref/umr/hardness) less than 10, and is not halved for an object. The cord continues to
+[hardness](ref/rule/breaking-things#smashing-an-object) less than 10, and is not halved for an object. The cord continues to
 burn for 2 additional rounds, dealing 2d6 points of fire damage the first additional round and 1d6
 points the second.
 

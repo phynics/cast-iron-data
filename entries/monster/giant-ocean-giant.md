@@ -107,7 +107,7 @@ Treasure: Standard (mwk trident, other treasure)
 
 **Conch Focus (Su)** When holding its conch, an ocean giant can cast great shout (DC 22) instead of
 shout, and gains Augment Summoning as a bonus feat. If the conch is destroyed
-([hardness](ref/umr/hardness) 5, 20 hp), the giant can spend 1 week to craft a replacement.
+([hardness](ref/rule/breaking-things#smashing-an-object) 5, 20 hp), the giant can spend 1 week to craft a replacement.
 
 ### Description
 

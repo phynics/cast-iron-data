@@ -31,7 +31,7 @@ lead.
 
 Oozes, plants, and outsiders are immune to the deadly emanations of viridium.
 
-Viridium weapons have half the [hardness](ref/umr/hardness) of their base weapon and have the
+Viridium weapons have half the [hardness](ref/rule/breaking-things#smashing-an-object) of their base weapon and have the
 [fragile](ref/misc/fragile) quality. Viridium can be magically strengthened at an additional cost of
 +1,000 gp for a weapon or +20 gp for ammunition. This removes the fragile quality from the item but
 does not otherwise affect its abilities.

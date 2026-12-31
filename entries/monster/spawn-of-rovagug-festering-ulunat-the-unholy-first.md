@@ -130,7 +130,7 @@ otherwise transported as a means to save a region from devastation, but a method
 Rovagug like Ulunat has yet to be discovered.
 
 **Terrible Claws (Ex)** Ulunat's natural weapons ignore all forms of
-[damage reduction](ref/rule/damage-reduction) and [hardness](ref/umr/hardness).
+[damage reduction](ref/rule/damage-reduction) and [hardness](ref/rule/breaking-things#smashing-an-object).
 
 **Tremor Step (Ex)** Ulunat's thunderous steps shake the ground as it moves. While moving along the
 ground, any creatures within 100 feet of Ulunat that are also in contact with the ground must

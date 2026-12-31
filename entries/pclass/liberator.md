@@ -108,7 +108,7 @@ attack. Opponents who cannot be caught flat-footed (such as through improved unc
 immune to this effect.
 
 **Greater Sunder (Ex):** Beginning at 6th level, a liberator ignores half of an object's
-[hardness](ref/umr/hardness) when making a sunder attack or attacking an object. He also gains a +2
+[hardness](ref/rule/breaking-things#smashing-an-object) when making a sunder attack or attacking an object. He also gains a +2
 morale bonus on his opposed attack roll when making a sunder attempt (but not when defending against
 a sunder attempt).
 

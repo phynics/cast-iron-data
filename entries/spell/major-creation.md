@@ -60,7 +60,7 @@ Subschool: creation
 
 This spell functions like [minor creation](ref/spell/minor-creation), except that you can also
 create an object of mineral nature: stone, crystal, metal, or the like. The duration of the created
-item varies with its relative [hardness](ref/umr/hardness) and rarity, as indicated on the following
+item varies with its relative [hardness](ref/rule/breaking-things#smashing-an-object) and rarity, as indicated on the following
 table.
 
 |Hardness and Rarity Examples|Duration|

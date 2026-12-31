@@ -52,7 +52,7 @@ barrel is a move action.
 
 An autograpnel strikes with an effective Strength score of 22 for the purposes of determining
 damage. If it strikes a creature, it remains lodged in the target and connected to the rifle and its
-wielder by the metal cord. This cord has AC 12, [hardness](ref/umr/hardness) 10, and 20 hp. A
+wielder by the metal cord. This cord has AC 12, [hardness](ref/rule/breaking-things#smashing-an-object) 10, and 20 hp. A
 successful DC 32 Strength check is required to snap the cord. If the wielder retracts the cord while
 it's attached to a creature, the autograpnel attempts a pull combat maneuver check with a CMB of
 +16. If used against objects, an autograpnel can pull an item that weighs 25 pounds or less back to

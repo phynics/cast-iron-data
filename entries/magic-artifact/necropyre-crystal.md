@@ -62,7 +62,7 @@ semi-sentient and hungry for souls. Over time it corrupts you, turning you chaot
 eventually forcing you to murder others to sate the crystal's craving for life energy (friends,
 family, and innocents are the crystal's favorite targets).
 
-Destroying the crystal requires physical or magical force ([hardness](ref/umr/hardness) 8, hp 100).
+Destroying the crystal requires physical or magical force ([hardness](ref/rule/breaking-things#smashing-an-object) 8, hp 100).
 When the crystal is destroyed, all the spirits trapped within it (as well as any necropyre creatures
 created by it) are freed and escape to their reward in the afterlife (after the crystal's
 destruction, these victims can be raised from the dead normally).

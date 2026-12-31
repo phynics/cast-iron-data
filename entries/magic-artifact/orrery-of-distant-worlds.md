@@ -67,6 +67,6 @@ arcane spellcaster in the same method by which a [staff](ref/rule/staves) is rec
 ### Destruction
 
 Although it is a minor artifact, the orrery of distant worlds may be destroyed by regular damage. It
-has [hardness](ref/umr/hardness) 20 and 300 hit points, but has already taken 180 points of damage
+has [hardness](ref/rule/breaking-things#smashing-an-object) 20 and 300 hit points, but has already taken 180 points of damage
 from the crash. Charges held within spheres remain usable even after the orrery is destroyed, but
 they can no longer be recharged.

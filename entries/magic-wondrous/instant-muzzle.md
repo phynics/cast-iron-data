@@ -39,7 +39,7 @@ which it landed, and it does not return to its thrower.
 A creature muzzled with an instant muzzle cannot speak properly (if it was normally able to do so),
 and gains a 20% spell failure chance for any spell it attempts to cast with verbal components, and a
 20% chance to incorrectly use a command word when activating a magic item. The muzzled creature
-cannot make bite attacks or even drink or eat properly. The muzzle has [hardness](ref/umr/hardness)
+cannot make bite attacks or even drink or eat properly. The muzzle has [hardness](ref/rule/breaking-things#smashing-an-object)
 10 and 25 hit points. An instant muzzle remains attached to a creature for 4 rounds before detaching
 and returning to ball form, immediately teleporting back to the hand of the creature that originally
 threw the item.

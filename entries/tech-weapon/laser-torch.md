@@ -44,7 +44,7 @@ A laser torch is a handheld tool intended to cut through objects with great spee
 laser torch emits a beam of highly focused light, cutting and burning through surfaces up to 6
 inches away. Attacks from a laser torch resolve as touch attacks and deal 1d10 points of fire
 damage. This damage is not modified further by Strength. When the laser torch is used as a tool or
-as a weapon to sunder, its damage bypasses up to 20 points of [hardness](ref/umr/hardness), and
+as a weapon to sunder, its damage bypasses up to 20 points of [hardness](ref/rule/breaking-things#smashing-an-object), and
 damage is not halved (as is normally the case for energy damage applied to objects) unless the
 object is particularly fire-resistant. A laser torch's cutting beam passes through
 [force fields](ref/tech-misc/force-field-brown) and force effects without damaging the field.

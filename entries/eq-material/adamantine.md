@@ -20,7 +20,7 @@ category = "Special Materials"
 
 Mined from rocks that fell from the heavens, this ultrahard metal adds to the quality of a weapon or
 suit of armor. Weapons fashioned from adamantine have a natural ability to bypass
-[hardness](ref/umr/hardness) when sundering weapons or attacking objects, ignoring hardness less
+[hardness](ref/rule/breaking-things#smashing-an-object) when sundering weapons or attacking objects, ignoring hardness less
 than 20. Armor made from adamantine grants its wearer [damage reduction](ref/rule/damage-reduction)
 of 1/- if it's light armor, 2/- if it's medium armor, and 3/- if it's heavy armor. Adamantine is so
 costly that weapons and armor made from it are always of masterwork quality; the masterwork cost is
@@ -30,7 +30,7 @@ ordinary armor of its type. Items without metal parts cannot be made from adaman
 be made of adamantine, but a quarterstaff could not.
 
 Weapons and armor normally made of steel that are made of adamantine have one-third more hit points
-than normal. Adamantine has 40 hit points per inch of thickness and [hardness](ref/umr/hardness) 20.
+than normal. Adamantine has 40 hit points per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 20.
 
 |Type of Adamantine Item|Item Price Modifier|
 | --- | --- |

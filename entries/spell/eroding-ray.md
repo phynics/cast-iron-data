@@ -53,5 +53,5 @@ You channel a fraction of the tumultuous ecosystem of the Hao Jin Tapestry and r
 your hands as a beam of deteriorating energy. You can fire one ray, plus one additional ray for
 every 4 levels beyond 3rd (to a maximum of three rays at 11th level). Each ray requires a ranged
 touch attack to hit and can target only a construct or an object. If a ray hits, the target begins
-to crumble, taking 2d6 points of damage. This damage ignores [hardness](ref/umr/hardness) and
+to crumble, taking 2d6 points of damage. This damage ignores [hardness](ref/rule/breaking-things#smashing-an-object) and
 [damage reduction](ref/rule/damage-reduction).

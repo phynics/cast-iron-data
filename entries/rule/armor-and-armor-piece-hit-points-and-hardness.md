@@ -14,7 +14,7 @@ page = "200"
 kind = "none"
 +++
 
-To determine the hit points and [hardness](ref/umr/hardness) of your armor, use the hardness for the
+To determine the hit points and [hardness](ref/rule/breaking-things#smashing-an-object) of your armor, use the hardness for the
 weakest material, and to determine hit points, add the total armor bonus (including the +1 for
 wearing a complete suit of armor) and multiply that value by 5. If you need to determine the
 hardness and hit points for a single armor piece, it has the hardness of its main material and hit

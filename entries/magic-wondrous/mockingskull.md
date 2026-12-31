@@ -36,7 +36,7 @@ screams invectives, it can attempt an [Intimidate](ref/skill/intimidate) check a
 round against one creature within 30 feet.
 
 Treat a mockingskull as a single Hit Die mindless undead for the purposes of spells and effects that
-control, damage, or hide creatures from undead. A mockingskull has [hardness](ref/umr/hardness) 3
+control, damage, or hide creatures from undead. A mockingskull has [hardness](ref/rule/breaking-things#smashing-an-object) 3
 and 10 hit points; these hit points are automatically restored every midnight. Although largely
 mindless, especially old mockingskulls sometimes develop personality quirks.
 

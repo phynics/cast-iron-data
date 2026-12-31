@@ -28,7 +28,7 @@ benefit = "When using Perfect Style, your attacks ignore an amount of hardness e
 You are a master at breaking even the toughest of objects.\
 **Prerequisites:** Str 15; Wis 13; [Perfect Style](ref/feat/perfect-style); base attack bonus +9 or
 monk level 9th.\
-**Benefit:** When using Perfect Style, your attacks ignore an amount of [hardness](ref/umr/hardness)
+**Benefit:** When using Perfect Style, your attacks ignore an amount of [hardness](ref/rule/breaking-things#smashing-an-object)
 equal to your character level. Additionally, you gain a +4 bonus on Strength checks to break
 objects. If you spend 1 ki point as a swift action, you also gain the benefits of
 [Improved Sunder](ref/feat/improved-sunder) for 1 round.

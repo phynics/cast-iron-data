@@ -52,7 +52,7 @@ them in their defense. An immobile, crystalline, web-like globe surrounds you.
 When the ablative sphere winks into existence, it provides you with improved cover. The barrier does
 not impede a spell's line of sight or effect.
 
-The sphere is 1 inch thick per caster level, has [hardness](ref/umr/hardness) 5, and 3 hit points
+The sphere is 1 inch thick per caster level, has [hardness](ref/rule/breaking-things#smashing-an-object) 5, and 3 hit points
 per inch of thickness. When an ablative sphere loses hit points, the level of cover it provides is
 reduced. When the ablative sphere has lost one-third of its hit points, it provides cover instead of
 improved cover. Once it has lost two-thirds of its hit points, it provides only partial cover.

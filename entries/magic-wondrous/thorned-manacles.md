@@ -34,7 +34,7 @@ extradimensional magic, as _[dimensional anchor](ref/spell/dimensional-anchor)_ 
 the manacles - whether as an escape attempt or by the owner - requires a successful DC 30 Strength
 check or a successful DC 37 [Escape Artist](ref/skill/escape-artist) check; regardless of whether
 such an attempt succeeds, the manacles deal 2d6+7 points of piercing damage to the victim. The
-manacles have [hardness](ref/umr/hardness) 12 and 20 hit points.
+manacles have [hardness](ref/rule/breaking-things#smashing-an-object) 12 and 20 hit points.
 
 ### Construction
 

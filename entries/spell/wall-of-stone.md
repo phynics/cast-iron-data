@@ -74,7 +74,7 @@ requirement reduces the spell's area by half. The wall can be crudely shaped to 
 battlements, and so forth by likewise reducing the area.
 
 Like any other stone wall, this one can be destroyed by a disintegrate spell or by normal means such
-as breaking and chipping. Each 5-foot square of the wall has [hardness](ref/umr/hardness) 8 and 15
+as breaking and chipping. Each 5-foot square of the wall has [hardness](ref/rule/breaking-things#smashing-an-object) 8 and 15
 hit points per inch of thickness. A section of wall whose hit points drop to 0 is breached. If a
 creature tries to break through the wall with a single attack, the DC for the Strength check is 20 +
 2 per inch of thickness.

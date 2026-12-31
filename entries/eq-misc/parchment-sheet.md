@@ -27,4 +27,4 @@ Category: Adventuring Gear
 :::
 
 This sheet of thin, treated animal skin is a durable writing surface and is suitable for making
-magic scrolls. It has [hardness](ref/umr/hardness) 0, 2 hit points, and a break DC of 5.
+magic scrolls. It has [hardness](ref/rule/breaking-things#smashing-an-object) 0, 2 hit points, and a break DC of 5.

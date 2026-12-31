@@ -27,7 +27,7 @@ the target's speed is immediately reduced to 0. Regardless of the result of the 
 check, the ramming ship's speed is reduced to 0.
 
 If a ship collides with another ship or a solid object (an immobile structure with a
-[hardness](ref/umr/hardness) of 5 or more), it also makes a ramming maneuver, regardless of the
+[hardness](ref/rule/breaking-things#smashing-an-object) of 5 or more), it also makes a ramming maneuver, regardless of the
 pilot's intent. There is no combat maneuver check for this ramming maneuver; its effects happen
 automatically. When a ship makes a ramming maneuver against a solid object, to determine how much
 damage both the solid object and the ship take, allow the ship to enter the solid object's space.

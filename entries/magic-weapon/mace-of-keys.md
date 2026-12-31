@@ -41,7 +41,7 @@ target's CMD. On a success, the mace causes an item on the target in the belt, s
 slot to come loose and fall to the ground in the target's space.
 
 In addition, when attempting to destroy a lock, the mace ignores up to 20 points of the lock's
-[hardness](ref/umr/hardness).
+[hardness](ref/rule/breaking-things#smashing-an-object).
 
 ### Construction
 

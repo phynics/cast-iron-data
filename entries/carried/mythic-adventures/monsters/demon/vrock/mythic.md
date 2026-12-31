@@ -78,7 +78,7 @@ Ability Type: Extraordinary
 A mythic vrock can expend one use of mythic power as a swift action to release a cloud of spores
 from its body, affecting all adjacent non-demons. The spores deal 2d8 points of damage on the first
 round as they grow into ugly vines; for the next 10 rounds, they deal 1d6 points of damage and
-entrap the affected creatures (DC 21, 10 rounds, [hardness](ref/umr/hardness) 5, hp 10). The vines
+entrap the affected creatures (DC 21, 10 rounds, [hardness](ref/rule/breaking-things#smashing-an-object) 5, hp 10). The vines
 can be destroyed by casting bless on the creatures or by sprinkling them with holy water. This is a
 disease effect. The save DC is Constitution-based.
 

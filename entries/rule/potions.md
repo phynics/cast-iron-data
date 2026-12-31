@@ -33,7 +33,7 @@ The person applying an oil is the effective caster, but the object is the target
 
 **Physical Description:** A typical potion or oil consists of 1 ounce of liquid held in a ceramic or
 glass vial fitted with a tight stopper. The stoppered container is usually no more than 1 inch wide
-and 2 inches high. The vial has AC 13, 1 hit point, [hardness](ref/umr/hardness) 1, and a break DC
+and 2 inches high. The vial has AC 13, 1 hit point, [hardness](ref/rule/breaking-things#smashing-an-object) 1, and a break DC
 of 12.
 
 **Identifying Potions:** In addition to the standard methods of identification, PCs can sample from

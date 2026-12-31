@@ -36,7 +36,7 @@ rope lashes forward 20 feet or upward 10 feet to entangle a victim. An
 [entangled](ref/rule/entangled) creature can break free with a DC 20 Strength check or a DC 20
 [Escape Artist](ref/skill/escape-artist) check.
 
-A rope of entanglement has AC 22, 12 hit points, [hardness](ref/umr/hardness) 10, and
+A rope of entanglement has AC 22, 12 hit points, [hardness](ref/rule/breaking-things#smashing-an-object) 10, and
 [damage reduction](ref/rule/damage-reduction) 5/slashing. The rope repairs damage to itself at a
 rate of 1 point per 5 minutes, but if a rope of entanglement is severed (all 12 hit points lost to
 damage), it is destroyed.

@@ -14,7 +14,7 @@ page = "16"
 kind = "none"
 +++
 
-Ships have hit points and [hardness](ref/umr/hardness) based on their primary components. Most ships
+Ships have hit points and [hardness](ref/rule/breaking-things#smashing-an-object) based on their primary components. Most ships
 are made of wood (15 hit points per 5-foot-square, hardness 5). When a ship is reduced to below half
 its hit points, it gains the broken condition. When it reaches 0 hit points, it gains the sinking
 condition.

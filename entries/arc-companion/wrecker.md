@@ -35,7 +35,7 @@ In addition to the standard feats available to animal companions, a wrecker can 
 ## Destructive Wrecker (Ex) {#destructive-wrecker}
 
 A wrecker's natural attacks ignore an inanimate object's first 5 points of
-[hardness](ref/umr/hardness). At 9th level, a wrecker's natural attacks count as if they were
+[hardness](ref/rule/breaking-things#smashing-an-object). At 9th level, a wrecker's natural attacks count as if they were
 [adamantine](ref/eq-material/adamantine) for the purpose of overcoming a construct's
 [damage reduction](ref/rule/damage-reduction).
 

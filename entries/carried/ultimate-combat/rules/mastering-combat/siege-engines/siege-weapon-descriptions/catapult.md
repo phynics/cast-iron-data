@@ -73,7 +73,7 @@ of ammunition can be found later in this chapter). They are indirect-fire siege 
 
 ::: paragraph indented
 These catapults are Large and often mounted on wheels. The targeting DC of a light catapult is 15.
-Light catapults have a [hardness](ref/umr/hardness) of 5 and 50 hit points. Light catapult stones
+Light catapults have a [hardness](ref/rule/breaking-things#smashing-an-object) of 5 and 50 hit points. Light catapult stones
 cost 10 gp and weigh 50 pounds each.
 :::
 
@@ -82,7 +82,7 @@ cost 10 gp and weigh 50 pounds each.
 ::: paragraph indented
 These Huge siege engines are too large to be transported to the battlefield in one piece, and
 require assembly. They typically hurl large stones indirectly at a target (targeting DC 20).
-Standard catapults have a [hardness](ref/umr/hardness) of 5 and 100 hit points. Standard catapult
+Standard catapults have a [hardness](ref/rule/breaking-things#smashing-an-object) of 5 and 100 hit points. Standard catapult
 stones cost 15 gp and weigh 75 pounds each.
 :::
 
@@ -91,6 +91,6 @@ stones cost 15 gp and weigh 75 pounds each.
 ::: paragraph indented
 These Gargantuan siege engines are too large to be transported to the battlefield in one piece, and
 require assembly. They typically hurl large stones indirectly at a target (targeting DC 25). Heavy
-catapults have a [hardness](ref/umr/hardness) of 5 and 200 hit points. Heavy catapult stones cost 25
+catapults have a [hardness](ref/rule/breaking-things#smashing-an-object) of 5 and 200 hit points. Heavy catapult stones cost 25
 gp and weigh 90 pounds each.
 :::

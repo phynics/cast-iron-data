@@ -99,7 +99,7 @@ attempt to escape. A creature that hits a ball of sticky wax with a natural atta
 DC 25 Reflex save or become stuck. A stuck creature can't move away from the ball of wax or use the
 stuck limb until it escapes, but can otherwise act normally. If a creature strikes the ball of wax
 with a manufactured weapon, it must succeed at a DC 25 Reflex save or the weapon becomes stuck.
-Sticky wax has [hardness](ref/umr/hardness) 5, has 100 hit points, and is vulnerable to fire. The
+Sticky wax has [hardness](ref/rule/breaking-things#smashing-an-object) 5, has 100 hit points, and is vulnerable to fire. The
 save DCs are Constitution-based.
 
 **Merope Consumption (Su)** Three times per day as a standard action, a thriae constructor can

@@ -58,7 +58,7 @@ normal.
 
 At 11th level, he may also choose from the following combat maneuvers:
 [bull rush](ref/rule/bull-rush), [grapple](ref/rule/grapple), [trip](ref/rule/trip). A target
-grappled by an arrow can break free by destroying the archer's arrow ([hardness](ref/umr/hardness)
+grappled by an arrow can break free by destroying the archer's arrow ([hardness](ref/rule/breaking-things#smashing-an-object)
 5, hit points 1, break DC 13) or with an Escape Artist or CMB check (against the archer's CMD -4).
 This ability replaces armor training 1, 2, 3, and 4.
 

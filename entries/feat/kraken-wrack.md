@@ -29,4 +29,4 @@ modifier + 4. While using this style, you can crush your opponent when you succe
 grapple instead of choking, damaging, moving, pinning, or tying up your opponent. When you do, you
 deal an amount of damage equal to that of your unarmed strike or one of your natural attacks to your
 foe's armor or an item held in your foe's hand. This crushing damage bypasses half of the
-[hardness](ref/umr/hardness) of the armor or item.
+[hardness](ref/rule/breaking-things#smashing-an-object) of the armor or item.

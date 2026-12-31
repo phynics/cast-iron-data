@@ -37,7 +37,7 @@ Sacrifices are typically in the form of fine goods and deeply intoxicated, lucid
 humanoids.
 
 Despite its imposing petrified bulk, the fossil is relatively brittle for a stone object of its
-size, with [hardness](ref/umr/hardness) 8, 78 hp, and break DC 35.
+size, with [hardness](ref/rule/breaking-things#smashing-an-object) 8, 78 hp, and break DC 35.
 
 The Huge idol can animate at will, as the spell [animate objects](ref/spell/animate-objects), and
 can grant divine spells to worshipers up to 5th level with access to the Chaos, Evil, and Trickery

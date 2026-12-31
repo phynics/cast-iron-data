@@ -30,7 +30,7 @@ Weight: 1/2 lb.
 
 This small clamshell magically contains a 300-square-foot sheet of sea silk, which is an extremely
 fine, valuable, and strong fabric woven from the filaments of pen shells. The sea silk has
-[hardness](ref/umr/hardness) 10 and 15 hit points, and it cannot be ruined by exposure to water or
+[hardness](ref/rule/breaking-things#smashing-an-object) 10 and 15 hit points, and it cannot be ruined by exposure to water or
 other mundane means (though spells that target it still work as normal).
 
 As a standard action the shell's user can speak a command word and pull the silk sheet from the

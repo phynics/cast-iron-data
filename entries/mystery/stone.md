@@ -113,7 +113,7 @@ destroyed. Anytime a melee or ranged weapon strikes you, the weapon takes an amo
 to your oracle level. This ability does not prevent the weapon from harming you unless the damage
 destroys the weapon attacking you. You can use this ability once per day, but the duration is 1
 minute/level. You must be at least 7th level to select this revelation. At 15th level, the damage
-from this ability ignores up to 10 points of [hardness](ref/umr/hardness).
+from this ability ignores up to 10 points of [hardness](ref/rule/breaking-things#smashing-an-object).
 
 ## Stone Stability (Ex) {#stone-stability}
 

@@ -60,7 +60,7 @@ Your blood burns like acid.
 
 **Gift:** If a creature damages you with a slashing or piercing manufactured weapon, it must succeed
 at a Reflex saving throw or its weapon takes 2 points of acid damage per manifestation level; this
-damage is not halved before it is applied to the weapon's [hardness](ref/umr/hardness). If a
+damage is not halved before it is applied to the weapon's [hardness](ref/rule/breaking-things#smashing-an-object). If a
 creature damages you with a slashing or piercing natural weapon, it must succeed at the save or take
 that amount of acid damage itself.
 
@@ -181,7 +181,7 @@ the _useful corruption_ or _vile corruption_ [variants](ref/rule/corruption-vari
 
 **Gift:** As a **standard action**, you can expel spittle that rapidly hardens into a resin. This
 effect is identical to the [web](ref/spell/web) spell with a caster level equal to your
-manifestation level, except it targets a single 5-foot space, has a [hardness](ref/umr/hardness) of
+manifestation level, except it targets a single 5-foot space, has a [hardness](ref/rule/breaking-things#smashing-an-object) of
 1, and has 2 hit points per manifestation level you have. Creatures caught in the spray can attempt
 a Reflex save to avoid the effect. The resin lasts for 1 minute before crumbling to dust.
 

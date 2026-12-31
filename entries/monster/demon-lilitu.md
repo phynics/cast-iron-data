@@ -135,7 +135,7 @@ Medium humanoid within 30 feet, she can instead opt to transform that slain huma
 The targeted creature can attempt a DC 26 Fortitude save to negate this effect, allowing it to die
 normally. A humanoid transformed into a husk withers away into an immobile and desiccated corpse,
 but does not actually die; in this state, the creature remains aware of its surroundings but can
-take no actions at all. A husk is essentially treated as an object with [hardness](ref/umr/hardness)
+take no actions at all. A husk is essentially treated as an object with [hardness](ref/rule/breaking-things#smashing-an-object)
 15 and 60 hit points; it weighs 10% of the original creature's weight. If a husk is destroyed, the
 effect ends and the body dies. This is a curse effect; removing this curse restores the victim to
 life at a number of negative hit points equal to the creature's Constitution - 1; a husk restored to

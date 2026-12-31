@@ -89,7 +89,7 @@ This replaces the rogue talent gained at 2nd level.
 
 ## Dismantling Strikes (Ex) {#dismantling-strikes}
 
-At 3rd level, a construct saboteur ignores the first 2 points of DR or [hardness](ref/umr/hardness)
+At 3rd level, a construct saboteur ignores the first 2 points of DR or [hardness](ref/rule/breaking-things#smashing-an-object)
 when attacking constructs. This value increases by 2 every 3 levels after 3rd, to a total of 12
 points of DR or hardness ignored at level 18.
 

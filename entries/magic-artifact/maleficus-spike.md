@@ -45,7 +45,7 @@ their Will saves, take only 4d6 points of damage on a failed save, and are nause
 minute.
 
 The stone and doors of a structure warded by a maleficus spike are considered to be magically
-treated (+20 to Break DCs, double [hardness](ref/umr/hardness), and double hit points).
+treated (+20 to Break DCs, double [hardness](ref/rule/breaking-things#smashing-an-object), and double hit points).
 Additionally, the structure self-repairs damage at the rate of 5 points of damage per round,
 provided the damage was inflicted while the maleficus spike was functioning; the spike can't repair
 existing damage when it is installed.

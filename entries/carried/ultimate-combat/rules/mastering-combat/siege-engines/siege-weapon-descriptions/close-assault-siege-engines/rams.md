@@ -111,7 +111,7 @@ additional crew members to assist in using the ram.
 ## Hit Points {#hit-points}
 
 ::: paragraph indented
-Rams have a [hardness](ref/umr/hardness) of 5 and hit points based on their size. A Large ram has 30
+Rams have a [hardness](ref/rule/breaking-things#smashing-an-object) of 5 and hit points based on their size. A Large ram has 30
 hit points, a Huge one has 120 hit points, a Gargantuan one has 320 hit points, and a Colossal one
 has 625 hit points. Improvised rams have half the normal hit points.
 :::

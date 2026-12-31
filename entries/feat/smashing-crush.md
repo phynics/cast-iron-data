@@ -27,6 +27,6 @@ Your hammers strike objects with destructive force.\
 [Smashing Style](ref/feat/smashing-style), [Weapon Focus](ref/feat/weapon-focus) with the chosen
 weapon.\
 **Benefit:** While using Smashing Style, if you successfully damage an object with the
-[sunder](ref/rule/sunder) combat maneuver, you reduce its [hardness](ref/umr/hardness) by 1. An
+[sunder](ref/rule/sunder) combat maneuver, you reduce its [hardness](ref/rule/breaking-things#smashing-an-object) by 1. An
 object can't have its hardness reduced to less than 50% of its normal hardness, and its hardness is
 restored when the damage dealt by the sunder attack is repaired.

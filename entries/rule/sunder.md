@@ -20,7 +20,7 @@ similar ability, attempting to sunder an item provokes an attack of opportunity 
 your maneuver.
 
 If your attack is successful, you deal damage to the item normally. Damage that exceeds the object's
-[Hardness](ref/umr/hardness) is subtracted from its hit points. If an object has equal to or less
+[Hardness](ref/rule/breaking-things#smashing-an-object) is subtracted from its hit points. If an object has equal to or less
 than half its total hit points remaining, it gains the [broken condition](ref/misc/broken). If the
 damage you deal would reduce the object to less than 0 hit points, you can choose to destroy it. If
 you do not choose to destroy it, the object is left with only 1 hit point and the broken condition.

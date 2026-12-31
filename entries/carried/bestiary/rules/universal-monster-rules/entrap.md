@@ -31,5 +31,5 @@ DC. Destroying the entrapping material frees the creature.
 
 ## Format {#format}
 
-entrap (DC 13, 1d10 minutes, [hardness](ref/umr/hardness) 5, hp 10); _Location_: special attacks and
+entrap (DC 13, 1d10 minutes, [hardness](ref/rule/breaking-things#smashing-an-object) 5, hp 10); _Location_: special attacks and
 individual attacks.

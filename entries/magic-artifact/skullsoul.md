@@ -33,7 +33,7 @@ This grim, alabaster figurine is the size of a human skull with an elaborately s
 Skullsoul is inert until it is bonded with a living creature. It then becomes a powerful and
 never-questioning companion. The Skullsoul functions as a [demilich](ref/monster/lich-demilich)
 without the _devour soul, rejuvenation, telekinetic storm,_ and _torpor_ abilities, and with a
-[hardness](ref/umr/hardness) of 10. It is under the complete control of whoever bonds with the
+[hardness](ref/rule/breaking-things#smashing-an-object) of 10. It is under the complete control of whoever bonds with the
 skull. Bonding with the Skullsoul is a ritual that takes 24 hours to perform, and doing so is an
 evil act. Paladins and good clerics who do so become ex-paladins and ex-clerics respectively. If
 they wish to [atone](ref/spell/atonement), they must intercede with their deities (expending 2,500

@@ -40,7 +40,7 @@ An emergency shelter is a small, 2-foot-long egg-shaped device that can be activ
 of a button (a standard action). Once activated, the shelter rapidly unfolds and inflates into a
 10-foot-radius hut capable of providing shelter for up to six Medium creatures. This process takes 1
 minute to complete. The shelter includes pneumatic spike anchors that can attach it to any ground
-cover of [hardness](ref/umr/hardness) 8 or less. Several windows allow those inside to see outside.
+cover of [hardness](ref/rule/breaking-things#smashing-an-object) 8 or less. Several windows allow those inside to see outside.
 The interior contains several fluorescent lights. The shelter can withstand winds of up to 120 mph,
 and provides excellent insulation for those inside, maintaining a temperature between 50 and 80
 degrees Fahrenheit. A small combination heater/air scrubber set on the floor near the entrance to

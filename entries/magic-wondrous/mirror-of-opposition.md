@@ -37,7 +37,7 @@ If a creature sees its reflection in the mirror's surface, an exact duplicate of
 into being. This opposite immediately attacks the original. The duplicate has all the possessions
 and powers of its original (including magic). Upon the defeat or destruction of either the duplicate
 or the original, the duplicate and its items disappear completely. The mirror functions up to four
-times per day. Destroying the mirror ([hardness](ref/umr/hardness) 1, 5 hit points) causes all of
+times per day. Destroying the mirror ([hardness](ref/rule/breaking-things#smashing-an-object) 1, 5 hit points) causes all of
 the duplicates to immediately vanish.
 
 ### Construction

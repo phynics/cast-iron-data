@@ -27,7 +27,7 @@ a variety of different types of ammunition (the damage given is for stone projec
 of ammunition can be found later in this chapter). They are indirect-fire siege engines.
 
 **Light:** These catapults are Large and often mounted on wheels. The targeting DC of a light
-catapult is 15. Light catapults have a [hardness](ref/umr/hardness) of 5 and 50 hit points. Light
+catapult is 15. Light catapults have a [hardness](ref/rule/breaking-things#smashing-an-object) of 5 and 50 hit points. Light
 catapult stones cost 10 gp and weigh 50 pounds each.
 
 ::: statblock

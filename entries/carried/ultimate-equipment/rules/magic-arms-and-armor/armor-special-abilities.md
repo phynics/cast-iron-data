@@ -2012,7 +2012,7 @@ Craft Magic Arms and Armor, _[secret chest](ref/spell/secret-chest)_
 
 ::: paragraph statline
 A shield or suit of armor with this special ability is especially hardy. It gains double its
-enhancement bonus to [hardness](ref/umr/hardness) and hit points (instead of just the enhancement
+enhancement bonus to [hardness](ref/rule/breaking-things#smashing-an-object) and hit points (instead of just the enhancement
 bonus), its break DC increases by double its enhancement bonus, and it gains a bonus on saving
 throws against direct attacks (such as a rust monster's rust ability) equal to its enhancement
 bonus.

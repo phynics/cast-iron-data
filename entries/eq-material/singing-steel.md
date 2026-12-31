@@ -41,7 +41,7 @@ in this fashion, the steel must be carefully brushed to remove any lingering vib
 that takes 10 minutes.
 
 Singing steel items are always masterwork; this cost is included in the price. Singing steel has 20
-hp per inch of thickness and [hardness](ref/umr/hardness) 10. Although formed partially from
+hp per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 10. Although formed partially from
 mithral, singing steel items weigh as much as their normal counterparts.
 
 |Type of Singing-Steel Item|Item Price Modifier|

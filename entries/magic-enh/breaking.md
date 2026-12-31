@@ -29,7 +29,7 @@ Weight: -
 :::
 
 Upon command, a breaking weapon deals an extra 2d6 points of damage against inanimate objects and
-crystalline creatures on a successful hit and ignores the [hardness](ref/umr/hardness) of objects
+crystalline creatures on a successful hit and ignores the [hardness](ref/rule/breaking-things#smashing-an-object) of objects
 with a hardness of 5 or lower. When used against a crystalline creature, the damage from this effect
 does not stack with [bane](ref/magic-enh/bane) or similar weapon special abilities. This effect
 remains until another command is given.

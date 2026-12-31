@@ -90,8 +90,8 @@ A rageshaper can deliver blows that demolish his foes. This functions as the
 [shifter](ref/class/shifter#shifter-claws) claws class ability, except his natural weapons are
 treated as slam attacks. Additionally, rather than granting the ability to bypass different kinds of
 [damage reduction](ref/rule/damage-reduction), the rageshaper's terrible slam ignores some of an
-object's [hardness](ref/umr/hardness). At 1st level, terrible slam ignores 5 points of an object's
-[hardness](ref/umr/hardness). This increases to 10 points at 5th level, 15 points at 10th level, and
+object's [hardness](ref/rule/breaking-things#smashing-an-object). At 1st level, terrible slam ignores 5 points of an object's
+[hardness](ref/rule/breaking-things#smashing-an-object). This increases to 10 points at 5th level, 15 points at 10th level, and
 20 points at 15th level.
 
 This alters shifter claws.

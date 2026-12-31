@@ -65,7 +65,7 @@ actions may be necessary as well at the GM's discretion.) If a generator fails t
 by 10 or more, it explodes - the details of this explosion vary by generator type. (Other
 circumstances may cause a generator to explode, with the DC at the GM's discretion.)
 
-All generators have [hardness](ref/umr/hardness) and hit points. An active generator that is reduced
+All generators have [hardness](ref/rule/breaking-things#smashing-an-object) and hit points. An active generator that is reduced
 to 0 hit points must succeed at a DC 20 Fortitude saving throw or explode. All generators are
 Colossal objects, and thus have an AC of -5. Most generators emit a lot of noise, steam, and other
 distracting elements, penalizing Perception checks attempted to perceive anything within 60 feet

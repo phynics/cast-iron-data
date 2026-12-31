@@ -42,7 +42,7 @@ shackles immediately breaks the enchantment. The shackles can be so used once pe
 durance vile can only be activated against a [helpless](ref/misc/helpless), restrained, or willing
 creature; if attached to a creature still able to resist they function only as
 [manacles](ref/eq-misc/manacles-masterwork), albeit superior ones. Shackles of durance vile have
-[hardness](ref/umr/hardness) 15, 20 hit points, and a [superior lock](ref/eq-misc/lock-superior).
+[hardness](ref/rule/breaking-things#smashing-an-object) 15, 20 hit points, and a [superior lock](ref/eq-misc/lock-superior).
 They have a break DC of 30 and an [Escape Artist](ref/skill/escape-artist) DC of 35.
 
 ### Construction

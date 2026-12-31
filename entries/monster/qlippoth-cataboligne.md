@@ -101,7 +101,7 @@ bonuses.
 adjacent structure.
 
 **Devastating Strike (Ex)** A cataboligne's slam attacks ignore the first 10 points of
-[hardness](ref/umr/hardness) of objects and creatures it damages. A creature struck with a critical
+[hardness](ref/rule/breaking-things#smashing-an-object) of objects and creatures it damages. A creature struck with a critical
 hit from a cataboligne's tail slap must succeed at a DC 34 Fortitude save or be stunned for 1 round.
 The save DC is Strength-based.
 

@@ -123,7 +123,7 @@ weapon takes half as much damage as it deals to the creature it hits.
 
 **Crushing Blow (Su)** Once per round, Kostchtchie may designate any attack with his warhammer to be
 a crushing blow. He must designate this attack before making the attack roll. If he hits, the blow
-ignores the target's [hardness](ref/umr/hardness) and [damage reduction](ref/rule/damage-reduction),
+ignores the target's [hardness](ref/rule/breaking-things#smashing-an-object) and [damage reduction](ref/rule/damage-reduction),
 and allows him to make a free trip attempt against the target. This trip attempt does not provoke an
 attack of opportunity, can target a foe of any size, and has no chance of causing Kostchtchie to
 fall prone if he fails. A creature struck by a crushing blow must attempt a DC 44 Fortitude save;

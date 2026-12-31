@@ -51,7 +51,7 @@ Effect: one ectoplasmic appendage
 
 You draw forth a ghostly, animated hand through the ectoplasmic veil to manipulate objects, attack
 creatures, and deliver touch spells at a distance. The hand remains tethered to you by tendrils of
-ectoplasm. The ectoplasmic hand and its tether have [hardness](ref/umr/hardness) 10 and hit points
+ectoplasm. The ectoplasmic hand and its tether have [hardness](ref/rule/breaking-things#smashing-an-object) 10 and hit points
 equal to 10 + your caster level. The tether can be damaged or sundered anywhere along its length,
 ending the spell. The ectoplasmic hand has improved evasion, uses your save bonuses, and has an AC
 of 24 (+6 natural armor, +8 size). The ectoplasmic hand moves up to 30 feet per round, and on each

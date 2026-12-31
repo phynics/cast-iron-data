@@ -26,7 +26,7 @@ Yield: 1d4 doses (5 lbs. per dose)
 Terrain: any forests or mountains
 :::
 
-**Preparation** A living mimameith tree has [hardness](ref/umr/hardness) 7 (rather than the typical
+**Preparation** A living mimameith tree has [hardness](ref/rule/breaking-things#smashing-an-object) 7 (rather than the typical
 hardness 5 for most wooden objects) and fire resistance 5. When a mimameith tree is burned but
 lives, its bark regrows over time with pale gray scarring - such bark bears special properties. Once
 harvested, this bark can be processed alchemically. Doing so requires a 5-pound dose of the bark to

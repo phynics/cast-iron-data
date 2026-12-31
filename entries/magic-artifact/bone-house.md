@@ -41,7 +41,7 @@ spot and preventing it from being tipped over. The fortress has a small door tha
 command of the owner of the fortress - even [knock](ref/spell/knock) spells can't open the door.
 
 The bone walls are magically enhanced to be as hard as stone, and have 100 hit points and
-[hardness](ref/umr/hardness) 10. A bone house can be repaired by casting inflict spells on the
+[hardness](ref/rule/breaking-things#smashing-an-object) 10. A bone house can be repaired by casting inflict spells on the
 walls, with every 10 points of negative energy repairing 1 point of damage. A bone house springs up
 in just 1 round, with the door facing the device's owner. The door opens and closes instantly at his
 command. People and creatures nearby (except the owner) must be careful not to be caught by the
@@ -63,6 +63,6 @@ It cannot be deactivated unless it is empty.
 
 ### Destruction
 
-A bone house has hit points and [hardness](ref/umr/hardness) and can be destroyed largely by mundane
+A bone house has hit points and [hardness](ref/rule/breaking-things#smashing-an-object) and can be destroyed largely by mundane
 means. However, to fully destroy a bone house, its final hit point must be taken by a positive
 energy effect, requiring a _cure_ spell or similar effect to be cast on the nearly ruined structure.

@@ -103,7 +103,7 @@ Treasure: Double
 
 **Adamantine Attacks (Ex)** A turul's talons and beak are as hard as adamantine, and are treated as
 weapons made of that material for the purpose of overcoming
-[damage reduction](ref/rule/damage-reduction) and bypassing [hardness](ref/umr/hardness).
+[damage reduction](ref/rule/damage-reduction) and bypassing [hardness](ref/rule/breaking-things#smashing-an-object).
 
 **Deadly Swoop (Ex)** When a turul flies more than 60 feet before making a talon melee attack, it
 deals an additional 2d10+14 points of damage with that attack. If that attack roll is a confirmed

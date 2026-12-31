@@ -37,7 +37,7 @@ and clouds engraved upon it moving slowly, as if animated by miniature clockwork
 the bearer speaks a command word as a standard action, the sphere quickly unfolds, its many parts
 twisting, turning, and growing to form a ship as large as a small manor in the space of a single
 round, in the same manner as a [folding boat](ref/magic-wondrous/folding-boat). While expanding, the
-ship destroys any nonmagical barriers of [hardness](ref/umr/hardness) 10 or less. If barriers of
+ship destroys any nonmagical barriers of [hardness](ref/rule/breaking-things#smashing-an-object) 10 or less. If barriers of
 greater hardness constrain it, the ship returns to its spherical form.
 
 The ship has the statistics presented below. The bearer of the Spherical Boat of Zutha can mentally
@@ -62,7 +62,7 @@ Colossal water vehicle\
 
 ::: statblock
 AC: 2
-Hardness: [20](ref/umr/hardness)
+Hardness: [20](ref/rule/breaking-things#smashing-an-object)
 hp: 1,200 (599)
 Base Save: +0
 :::

@@ -22,4 +22,4 @@ category = "Regional"
 repairing to destruction instead.
 
 **Benefit:** You gain a +2 trait bonus on damage rolls made against targets with
-[hardness](ref/umr/hardness). This bonus does not apply to attacks that ignore hardness.
+[hardness](ref/rule/breaking-things#smashing-an-object). This bonus does not apply to attacks that ignore hardness.

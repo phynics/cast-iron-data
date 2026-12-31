@@ -99,7 +99,7 @@ Treasure: None
 in order to survive longer periods away from a source of lava. Entering a state of hibernation takes
 1 hour, during which the pyropiscis encases itself in a thick layer of igneous stone. While
 hibernating, a pyropiscis doesn't need to breathe, drink, or eat. The stone casing has
-[hardness](ref/umr/hardness) 8 and 90 hit points. As long as the casing remains intact, the
+[hardness](ref/rule/breaking-things#smashing-an-object) 8 and 90 hit points. As long as the casing remains intact, the
 pyropiscis within remains unharmed. The pyropiscis remains in a state of hibernation until it senses
 lava (or another source of extreme heat) nearby, at which point it breaks out of its case over the
 course of 1d4 minutes.

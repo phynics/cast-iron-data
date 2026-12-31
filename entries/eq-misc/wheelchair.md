@@ -29,4 +29,4 @@ yourself along a reasonably flat surface at your base speed as a move action, so
 least one hand free. Moving twice in a round or taking the run action requires you to have both
 hands free. Moving uphill or over rough terrain halves the speed you move in a wheelchair, and
 certain terrain (such as fallen logs) may be entirely impassable. A wheelchair has
-[hardness](ref/umr/hardness) 5 and 30 hit points.
+[hardness](ref/rule/breaking-things#smashing-an-object) 5 and 30 hit points.

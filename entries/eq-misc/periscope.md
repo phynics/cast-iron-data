@@ -33,6 +33,6 @@ Diminutive object, making it much less likely that an observed creature notices 
 [total concealment](ref/rule/concealment) from the creature except for the end of the periscope, use
 the tube's Diminutive size modifier on your Stealth check instead of your own size modifier.
 Distortion from the mirrors gives you a -4 penalty on Perception checks while looking through the
-periscope. Though the tube is fairly sturdy ([hardness](ref/umr/hardness) 5, 2 hit points), the
+periscope. Though the tube is fairly sturdy ([hardness](ref/rule/breaking-things#smashing-an-object) 5, 2 hit points), the
 mirrors inside are fragile (hardness 1, 1 hit point), and any damage that gets through the tube's
 hardness applies to the tube and the mirrors.

@@ -41,7 +41,7 @@ the skull shatters, immolating the target as described above. If the attacker mi
 breaks upon the floor or another nearby hard surface and the attacker bursts into flame. Touching
 the skull using gloves, gauntlets, or handheld items such as tools or weapons counts as touching the
 skull. It can be safely moved using spells (such as [mage hand](ref/spell/mage-hand) or
-[telekinesis](ref/spell/telekinesis)) or attacked with ranged weapons ([hardness](ref/umr/hardness)
+[telekinesis](ref/spell/telekinesis)) or attacked with ranged weapons ([hardness](ref/rule/breaking-things#smashing-an-object)
 0, 1 hp).
 
 ### Construction

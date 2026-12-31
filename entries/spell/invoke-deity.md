@@ -103,7 +103,7 @@ to energy drain and death effects, and automatically stabilize when reduced belo
 _Destruction:_ The air around you crackles. You gain a +2 bonus on damage rolls with two-handed
 melee weapons. Spells you cast that cause hit point damage have their save DCs (if any) increased
 by 1. You gain a +4 bonus on Strength checks to break objects, and you ignore the first 5 points of
-[hardness](ref/umr/hardness) any object has when you attack it with a melee weapon.
+[hardness](ref/rule/breaking-things#smashing-an-object) any object has when you attack it with a melee weapon.
 
 _Earth:_ Your flesh becomes stony. You gain DR 10/bludgeoning and are immune to petrification
 effects.

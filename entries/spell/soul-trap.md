@@ -46,7 +46,7 @@ minute before the soul trap ritual begins, and in this case, the creature's soul
 Will save to resist the effects as if it were still alive.
 
 If the ritual is a success, the creature's soul is transformed into a glittering soul gem. This gem
-is a fragile Fine object that has [hardness](ref/umr/hardness) 2 and 1 hit point. In this state, the
+is a fragile Fine object that has [hardness](ref/rule/breaking-things#smashing-an-object) 2 and 1 hit point. In this state, the
 soul cannot be returned to life by any means; the soul gem must first be destroyed, at which point
 methods of restoring life to the creature function normally.
 

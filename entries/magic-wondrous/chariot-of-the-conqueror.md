@@ -32,7 +32,7 @@ This fantastic vehicle was fashioned specifically for General Tawaret, who rode 
 throughout her military career. The chariot of the conqueror is a light chariot pulled by a team of
 two ghostly [manticores](ref/monster/manticore) controlled by beaded reigns. The manticores can only
 draw the chariot; they cannot attack or otherwise act. The chariot's statistics are
-**[Hardness](ref/umr/hardness)** 10, **hp** 180, **Base Save** +2, **Maximum Speed** 200 ft., fly
+**[Hardness](ref/rule/breaking-things#smashing-an-object)** 10, **hp** 180, **Base Save** +2, **Maximum Speed** 200 ft., fly
 200 ft. (perfect); **Acceleration** 100 ft., fly 100 ft.; all other statistics conform to those of a
 standard [light chariot](ref/rule/vehicle-light-chariot).
 

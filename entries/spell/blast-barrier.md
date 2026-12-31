@@ -65,7 +65,7 @@ When you cast blast barrier, you cause a rippling wall of loose earth, mud, snow
 spring up in a designated space within the spell's range. This wall provides total cover to all
 Large or smaller creatures and objects. The barrier can only spring up in an area of natural,
 unworked ground. The energy that forms the wall's matrix is unstable, and you must concentrate to
-maintain the wall's shape. A blast barrier has an AC of 9, [hardness](ref/umr/hardness) 0, and 5 hit
+maintain the wall's shape. A blast barrier has an AC of 9, [hardness](ref/rule/breaking-things#smashing-an-object) 0, and 5 hit
 points per caster level. When a blast barrier reaches 0 hit points, or when you cease concentrating
 on maintaining it, the energies that maintain the barrier's shape fail with explosive results,
 sending sharp chunks of the materials comprising the wall and magical energy out along both sides.

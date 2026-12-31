@@ -31,7 +31,7 @@ percentage chance should be rolled again. Permanent magic items such as holy wea
 the wearer as evil. Armor constructed from angelskin is always of masterwork quality; the masterwork
 cost is included in the prices given below.
 
-Angelskin has 5 hit points per inch of thickness and [hardness](ref/umr/hardness) 5.
+Angelskin has 5 hit points per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 5.
 
 |Type of Angelskin Item|Item Price Modifier|
 | --- | --- |

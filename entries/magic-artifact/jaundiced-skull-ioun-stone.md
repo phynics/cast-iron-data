@@ -51,4 +51,4 @@ reducing the time required for rejuvenation to 1d10 hours instead of the normal 
 The jaundiced skull ioun stone can be destroyed only after the destruction of the lich whose soul it
 holds and before the lich has rejuvenated. During this time, the ioun stone must be subjected to a
 [consecrate](ref/spell/consecrate) spell and then be smashed to pieces. The jaundiced skull ioun
-stone has AC 26, 50 hit points, and [hardness](ref/umr/hardness) 10.
+stone has AC 26, 50 hit points, and [hardness](ref/rule/breaking-things#smashing-an-object) 10.

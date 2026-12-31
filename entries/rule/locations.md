@@ -42,7 +42,7 @@ in minutes, rather than rounds, and the caster isn't required to maintain line o
 projected image at all times. A faceless statue can also be affected by
 [enter image](ref/spell/enter-image), causing the faceless surface to transform into an image of the
 caster's face for the duration of the spell, instead of producing the spell's normal effects. The
-statue's [hardness](ref/umr/hardness) is based on the type of material from which it is made.
+statue's [hardness](ref/rule/breaking-things#smashing-an-object) is based on the type of material from which it is made.
 Dealing an amount of damage to the statue equal to double the caster's caster level ends either of
 the special spell effects channeled through the faceless statue.
 

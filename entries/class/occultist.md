@@ -354,7 +354,7 @@ increases by 4 and he treats his occultist level as 4 higher when determining th
 duration of that power. In addition, the occultist gains 4 extra points of mental focus, but these
 points must always be invested in implements of the mastered school. He can't save these points or
 expend them for any ability other than the focus powers of those implements. The
-[hardness](ref/umr/hardness) of each of the occultist's implements of the mastered school increases
+[hardness](ref/rule/breaking-things#smashing-an-object) of each of the occultist's implements of the mastered school increases
 by an additional 20 as long as the item has at least 1 point of mental focus stored within.
 
 ### Implement Schools {#implement-schools}

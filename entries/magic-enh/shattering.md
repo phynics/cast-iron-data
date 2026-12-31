@@ -38,7 +38,7 @@ points instead. When used against a crystalline creature, this damage stacks wit
 ability still doesn't).
 
 Even if the breaking ability is not active, the weapon still deals its extra damage on a successful
-critical hit. A shattering weapon ignores the [hardness](ref/umr/hardness) of objects with a
+critical hit. A shattering weapon ignores the [hardness](ref/rule/breaking-things#smashing-an-object) of objects with a
 hardness of 10 or lower.
 
 ### Construction

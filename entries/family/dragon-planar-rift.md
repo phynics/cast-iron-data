@@ -41,7 +41,7 @@ the first target in its path.
 equal to its age category number.
 
 **Corrosion (Su)** The dragon's breath weapon deals full damage to inanimate objects and ignores the
-first 10 points of [hardness](ref/umr/hardness).
+first 10 points of [hardness](ref/rule/breaking-things#smashing-an-object).
 
 **Corrupt Fortitude (Ex)** A rift dragon is immune to acid, disease, nausea, poison, and stun.
 

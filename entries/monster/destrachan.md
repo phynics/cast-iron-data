@@ -101,7 +101,7 @@ DCs are Constitution-based.
   damage can instead deal nonlethal damage rather than sonic damage. Alternatively, the destrachan
   can target a single crystal, metal, stone, or wooden object within 80 feet with this attack - that
   object takes 8d6 points of damage. This damage is not halved when applied to the object's hit
-  points, but is reduced by the object's [hardness](ref/umr/hardness). A magical or attended object
+  points, but is reduced by the object's [hardness](ref/rule/breaking-things#smashing-an-object). A magical or attended object
   can attempt a DC 19 Reflex save to halve the damage.
 - _Pain:_ Rather than deal damage, the destrachan can cause intense pain and overwhelming sound to
   affect all creatures within the area. Targets in the area must succeed on a DC 19 Fortitude save

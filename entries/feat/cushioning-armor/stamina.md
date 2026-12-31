@@ -14,5 +14,5 @@ page = "20"
 kind = "none"
 +++
 
-You can spend 5 stamina points to utilize your armor's [hardness](ref/umr/hardness) when directing
+You can spend 5 stamina points to utilize your armor's [hardness](ref/rule/breaking-things#smashing-an-object) when directing
 falling damage to it.

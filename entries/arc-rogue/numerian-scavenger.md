@@ -50,5 +50,5 @@ ability replaces uncanny dodge.
 ## Robot Slayer (Ex) {#robot-slayer}
 
 At 8th level, a Numerian scavenger knows just where to strike robots to incapacitate and disable
-them. When she deals sneak attack damage to a robot, she ignores all [hardness](ref/umr/hardness)
+them. When she deals sneak attack damage to a robot, she ignores all [hardness](ref/rule/breaking-things#smashing-an-object)
 that robot possesses. This ability replaces improved uncanny dodge.

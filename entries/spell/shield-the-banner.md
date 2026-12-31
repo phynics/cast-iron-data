@@ -55,5 +55,5 @@ This spell is used to protect one of a tribe's most valuable possessions: its tr
 creature (other than a member of the tribe which the standard represents) attempting to directly
 attack or touch the standard must make a Will save. This spell functions as
 [sanctuary](ref/spell/sanctuary), but only protects a standard or banner. In addition, the spell
-grants a +2 bonus to the standard's [hardness](ref/umr/hardness), and +10 to the standard's hit
+grants a +2 bonus to the standard's [hardness](ref/rule/breaking-things#smashing-an-object), and +10 to the standard's hit
 points for the duration of the spell.

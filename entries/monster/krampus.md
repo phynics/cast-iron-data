@@ -108,7 +108,7 @@ Treasure: Triple
 target into its bag as a swift action that doesn't provoke attacks of opportunity. A creature
 stuffed into this bag is subjected to Krampus's regression ability (see below). A creature in the
 bag can try to cut its way free with any light slashing weapon. The bag has AC 25,
-[hardness](ref/umr/hardness) 20, and 30 hit points. If a creature cuts its way out of the bag,
+[hardness](ref/rule/breaking-things#smashing-an-object) 20, and 30 hit points. If a creature cuts its way out of the bag,
 Krampus can repair the bag as a full-round action that provokes attacks of opportunity. Until then,
 any creature stuffed into the bag is still subjected to the regression ability but can escape with a
 move action that provokes an attack of opportunity from Krampus. The bag has other special qualities

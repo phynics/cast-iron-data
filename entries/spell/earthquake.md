@@ -73,7 +73,7 @@ fissures grind shut. Treat all trapped creatures as if they were in the
 
 _Structure:_ Any structure standing on open ground takes 100 points of damage, enough to collapse a
 typical wooden or masonry building, but not a structure built of stone or reinforced masonry.
-[Hardness](ref/umr/hardness) does not reduce this damage, nor is it halved as damage dealt to
+[Hardness](ref/rule/breaking-things#smashing-an-object) does not reduce this damage, nor is it halved as damage dealt to
 objects normally is. Any creature caught inside a collapsing structure takes 8d6 points of
 bludgeoning damage (Reflex DC 15 half) and is pinned beneath the rubble (see below).
 

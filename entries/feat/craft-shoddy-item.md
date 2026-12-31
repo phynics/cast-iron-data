@@ -43,7 +43,7 @@ their well-made counterparts. Manufacturing a shoddy item requires the
 workmanship. Shoddy items are never masterwork or made of special materials (though they might
 appear to be made of a special material), and single-use items can never be made as shoddy items.
 
-Any shoddy item has its [hardness](ref/umr/hardness) reduced by 2 and its hit points reduced by
+Any shoddy item has its [hardness](ref/rule/breaking-things#smashing-an-object) reduced by 2 and its hit points reduced by
 half. Any weapon or piece of armor constructed in a shoddy manner takes damage each time it is used;
 a weapon takes the same amount of damage it deals in an attack (minus its lower hardness rating),
 and a piece of armor takes damage identical to its wearer's loss in hit points from an enemy's

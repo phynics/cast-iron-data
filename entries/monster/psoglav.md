@@ -104,7 +104,7 @@ the purpose of overcoming [damage reduction](ref/rule/damage-reduction). The dam
 bite doesn't heal naturally and resists magical healing. A character attempting to use magical
 healing on a creature bitten by a psoglav must succeed at a DC 24 caster level check or the healing
 has no effect on the injured creature. When a psoglav bites an object, its bite treats the object as
-having a [hardness](ref/umr/hardness) of 5 less than the object's actual hardness rating.
+having a [hardness](ref/rule/breaking-things#smashing-an-object) of 5 less than the object's actual hardness rating.
 
 ### Description
 

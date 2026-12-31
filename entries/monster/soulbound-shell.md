@@ -105,7 +105,7 @@ Treasure: Standard (mwk dagger, other treasure)
 **Soul Focus (Su)** The soul bound to the shell lives within a gem inside its chest. As long as this
 soul focus remains intact, it can be used to animate another shell, at the same cost as creating a
 new soulbound shell, and retains its personality and memories. A soul focus has
-[hardness](ref/umr/hardness) 8, 12 hit points, and a break DC of 20.
+[hardness](ref/rule/breaking-things#smashing-an-object) 8, 12 hit points, and a break DC of 20.
 
 **Spells (Sp)** A spellbound shell casts spells as a 12th-level cleric, witch, or wizard, but does
 not gain any other class abilities.

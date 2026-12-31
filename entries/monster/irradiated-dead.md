@@ -139,7 +139,7 @@ bay within Silver Mount that were originally intended to aid the crew of the Div
 in strange and hostile environments. Lacking full understanding of what they were working with, the
 lieutenant and her apprentices mixed and distilled these strange chemicals into a viscous, orange
 fluid that augmented physical strength and coordination while also thickening the outer layers of
-skin to a rock-like [hardness](ref/umr/hardness). She believed that replacing the subjects' blood
+skin to a rock-like hardness. She believed that replacing the subjects' blood
 with the orange liquid, along with controlled exposure to a smashed piece of wreckage leaking
 radiation, would yield the obedient soldiers she desired. When the first two test subjects completed
 the regimen, they awoke with a savage hunger for the flesh of their kind and rose up to fight her.

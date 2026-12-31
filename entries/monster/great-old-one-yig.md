@@ -122,7 +122,7 @@ poison effect, and any offspring sired or birthed are deformed in some hideous (
 fashion. This is a curse effect. The save DC is Charisma-based.
 
 **Devastating (Ex)** All of Yig's natural attacks are primary attacks that add 1-1/2 × his Strength
-modifier to their damage. Yig ignores [hardness](ref/umr/hardness) less than 20 for any object he
+modifier to their damage. Yig ignores [hardness](ref/rule/breaking-things#smashing-an-object) less than 20 for any object he
 strikes.
 
 **Immortality (Ex)** If Yig is slain, his body decays as normal, but he does not stay dead for long.

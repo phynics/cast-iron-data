@@ -101,7 +101,7 @@ mind-affecting sonic compulsion. A creature that saves cannot be affected by the
 swarm's gibbering for 24 hours. The save DC is Constitution-based.
 
 **Ravenous (Ex)** Vescavors can devour nearly anything. If the swarm attacks an object or structure,
-the vescavors ignore its [hardness](ref/umr/hardness) if it is made of any substance other than
+the vescavors ignore its [hardness](ref/rule/breaking-things#smashing-an-object) if it is made of any substance other than
 adamantine. Additionally, every round that a creature is in the same space as the swarm, the
 vescavors begin devouring one object on the creature - if the vescavor swarm is not under the
 control of a vescavor queen, refer to [Table 9-2](ref/rule/saving-throw). Once the vescavors choose

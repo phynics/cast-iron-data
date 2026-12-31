@@ -287,7 +287,7 @@ You silently mime building an invisible wall, flattening your hands along linear
 its location and orientation. This “wall” is only real for creatures that see you perform this
 masterpiece (Will negates); you and your allies may automatically fail your saves if you want to
 treat the wall as real (for example, if you want to use the wall as a bridge to cross a chasm). For
-creatures who believe the wall is real, it has [hardness](ref/umr/hardness) 8, 90 hit points, and a
+creatures who believe the wall is real, it has [hardness](ref/rule/breaking-things#smashing-an-object) 8, 90 hit points, and a
 break DC of 30 (multiple believing creatures can attack the walls, breaking through it more quickly
 as if they were all attacking a real wall rather than each attacking separate mental constructs).
 This is an illusion (phantasm) effect. Because the wall is a mental image, it blocks incorporeal

@@ -32,7 +32,7 @@ Weight: 2 lbs.
 This well-worn doll is 18 inches tall, and its floppy limbs and fine clothing are patched in several
 places. Pressing the doll's left button-eye causes it to become preternaturally rigid and affix
 itself in space, as an [immovable rod](ref/magic-rod/immovable-rod). While in this state, the doll
-has [hardness](ref/umr/hardness) 20. The doll can maintain this state for 1 minute before returning
+has [hardness](ref/rule/breaking-things#smashing-an-object) 20. The doll can maintain this state for 1 minute before returning
 to its usual plush composition; pressing the doll's right eye causes it to return to its original
 state immediately. Pressing either eye is a move action. Lady Ninahu's Doll has the protection of
 children as its [special purpose](ref/rule/special-purpose-items) and particularly prioritizes the

@@ -39,7 +39,7 @@ acid, cold, electricity, fire, or sonic until it uses this ability again.
 **Eccentric Infusion (Su)** A tumult dragon's planar infusion also imposes the wild magic trait.
 
 **Entropic Breath (Su)** A tumult dragon's breath weapon permanently reduces the
-[hardness](ref/umr/hardness) of objects in its area by an amount equal to twice the dragon's age
+[hardness](ref/rule/breaking-things#smashing-an-object) of objects in its area by an amount equal to twice the dragon's age
 category.
 
 **Flexible Breath (Su)** The dragon can affect either a cone or a line with its breath weapon, and

@@ -19,7 +19,7 @@ category = "Siege Engines"
 
 A mobile temporary defense, a gallery is similar to a building made of hide or wood. Most are of
 flimsy construction, but rare examples are more stoutly built (use the rules for giving siege
-engines armor, and adjust AC, [hardness](ref/umr/hardness), and hit points accordingly). Galleries
+engines armor, and adjust AC, [hardness](ref/rule/breaking-things#smashing-an-object), and hit points accordingly). Galleries
 are almost always a single section of movable "wall" plus another section that acts as the "roof."
 (Galleries made to house battering rams are an exception, and typically have two joined wall
 sections and roof sections.) Because a gallery is partially open, it does not provide the same cover
@@ -32,7 +32,7 @@ Wooden galleries can be moved on rollers at a speed of 10 feet with their full c
 at least half the required crew. Galleries have a base speed of 15 feet (or 10 feet if protected
 with medium or heavy armor).
 
-Galleries have a [hardness](ref/umr/hardness) of 5, and hit points based on their size. A Large
+Galleries have a [hardness](ref/rule/breaking-things#smashing-an-object) of 5, and hit points based on their size. A Large
 gallery has 30 hit points, a Huge one has 120 hit points, a Gargantuan one has 320 hit points, and a
 colossal one has 625 hit points.
 

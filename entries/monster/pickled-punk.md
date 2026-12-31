@@ -118,7 +118,7 @@ a spectrum between the mildly lopsided to the utterly unfathomable. Though they 
 first - even laughable - pickled punks are hungry creatures that attack without provocation when
 freed from their jars. Some pickled punks rock and wriggle in their jars in hopes of falling off a
 shelf or table and shattering their glass prison (such jars typically have
-[hardness](ref/umr/hardness) 1 and 2 hit points). Once freed, a pickled punk pulls itself across the
+[hardness](ref/rule/breaking-things#smashing-an-object) 1 and 2 hit points). Once freed, a pickled punk pulls itself across the
 ground with its malformed limbs in search of sustenance. Unless weaned from its taste for blood or
 constantly controlled, pickled punks become a danger to their creators.
 

@@ -16,5 +16,5 @@ group = "style-strike"
 +++
 
 The monk delivers a brutal punch that can penetrate defenses. If the attack hits, it bypasses any
-[damage reduction](ref/rule/damage-reduction) or [hardness](ref/umr/hardness) possessed by the
+[damage reduction](ref/rule/damage-reduction) or [hardness](ref/rule/breaking-things#smashing-an-object) possessed by the
 target of that attack. The monk must attack with a fist to use this style strike.

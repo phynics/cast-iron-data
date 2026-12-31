@@ -98,7 +98,7 @@ attacks, including [gaze](ref/umr/gaze) attacks.
 
 **Resonant Song (Su)** As a standard action, a faceless whale can focus a 60-foot ray of sonic
 energy on a single target that deals 8d6 points of damage. This ray deals normal damage to objects,
-but is still subject to [hardness](ref/umr/hardness). Alternatively, a faceless whale can blast this
+but is still subject to [hardness](ref/rule/breaking-things#smashing-an-object). Alternatively, a faceless whale can blast this
 resonant energy in a 60-foot cone. Creatures in this area must succeed at a DC 28 Fortitude or be
 [stunned](ref/misc/stunned) for 1d4 rounds. Any submerged creature
 [holding its breath](ref/misc/hold-your-breath) must succeed at a second Fortitude saving throw at
