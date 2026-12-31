@@ -19,7 +19,7 @@ page = "25"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Style"]
 prerequisites = "Wis 15, Improved Unarmed Strike, Wolf Style, Knowledge (nature) 6 ranks."
 prerequisite_feats = ["ref/feat/improved-unarmed-strike", "ref/feat/wolf-style"]
 benefit = "While using Wolf Style, you gain a +2 bonus when you attempt a trip combat maneuver as part of an attack of opportunity. Whenever you successfully trip a creature, as a free action you can choose an available space that is both adjacent to you and the creature's original space for the tripped creature to land prone in."

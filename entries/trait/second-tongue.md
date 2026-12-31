@@ -13,7 +13,7 @@ page = "63"
 
 [fields]
 kind = "trait"
-category = "Faith"
+category = "Magic"
 +++
 
 **Prerequisite:** [Old Cults](ref/rule/f-old-cults)

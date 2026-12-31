@@ -16,7 +16,7 @@ page = "10"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Style"]
 prerequisites = "Wis 17, Electric Eel Shock, Electric Eel Style, Elemental Fist, Improved Unarmed Strike, base attack bonus +13 or monk level 9th."
 prerequisite_feats = ["ref/feat/electric-eel-shock", "ref/feat/electric-eel-style", "ref/feat/elemental-fist", "ref/feat/improved-unarmed-strike"]
 benefit = "You gain one additional Elemental Fist attempt per day. When you successfully grapple a creature, you may expend two uses of Elemental Fist as a swift action to set up an electric charge between yourself and the creature. If you do, the target takes electricity damage equal to 1d6 plus your Wisdom modifier each round you maintain the grapple. This damage ceases when you are no longer grappling the target."
