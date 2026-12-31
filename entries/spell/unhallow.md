@@ -56,7 +56,7 @@ First, the site or structure is guarded by a
 [magic circle against good](ref/spell/magic-circle-against-good) effect.
 
 Second, the DC to resist negative channeled energy within the spell's area of effect gains a +4
-sacred bonus and the DC to resist positive energy is reduced by 4.
+profane bonus and the DC to resist positive energy is reduced by 4.
 [Spell resistance](ref/rule/spell-resistance) does not apply to this effect. This provision does not
 apply to the druid version of the spell.
 
