@@ -24,6 +24,7 @@ caster_level = "18th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong divination and transmutation \[good\]
 CL: 18th
 Slot: head

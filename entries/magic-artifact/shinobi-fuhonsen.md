@@ -21,6 +21,7 @@ caster_level = "15th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong illusion
 CL: 15th
 Slot: neck

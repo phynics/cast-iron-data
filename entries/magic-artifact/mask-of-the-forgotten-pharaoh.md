@@ -21,6 +21,7 @@ caster_level = "17th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: strong necromancy and transmutation
 CL: 17th
 Slot: head and headband

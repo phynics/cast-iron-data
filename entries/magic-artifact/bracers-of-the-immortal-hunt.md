@@ -21,6 +21,7 @@ caster_level = "30th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: overwhelming (all schools)
 CL: 30th
 Slot: wrists

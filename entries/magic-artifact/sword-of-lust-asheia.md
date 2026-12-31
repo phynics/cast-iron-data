@@ -24,6 +24,7 @@ caster_level = "16th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: strong enchantment
 CL: 16th
 Slot: none

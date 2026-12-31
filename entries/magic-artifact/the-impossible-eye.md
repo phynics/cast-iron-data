@@ -21,6 +21,7 @@ caster_level = "21st"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: overwhelming divination
 CL: 21st
 Slot: none

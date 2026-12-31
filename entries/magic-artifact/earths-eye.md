@@ -21,6 +21,7 @@ caster_level = "18th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong transmutation
 CL: 18th
 Slot: headband

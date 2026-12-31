@@ -21,6 +21,7 @@ caster_level = "18th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: strong enchantment and transmutation
 CL: 18th
 Slot: hands

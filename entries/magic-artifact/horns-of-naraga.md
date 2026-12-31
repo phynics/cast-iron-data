@@ -27,6 +27,7 @@ caster_level = "22nd"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: overwhelming necromancy
 CL: 22nd
 Slot: head

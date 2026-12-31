@@ -21,6 +21,7 @@ caster_level = "20th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: strong abjuration and conjuration
 CL: 20th
 Slot: body

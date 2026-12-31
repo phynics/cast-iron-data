@@ -21,6 +21,7 @@ caster_level = "30th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: overwhelming conjuration and necromancy \[evil\]
 CL: 30th
 Slot: none

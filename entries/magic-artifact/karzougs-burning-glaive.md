@@ -21,6 +21,7 @@ caster_level = "17th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: strong transmutation \[evil\]
 CL: 17th
 Slot: none

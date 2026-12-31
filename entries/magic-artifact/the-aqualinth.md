@@ -21,6 +21,7 @@ caster_level = "18th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: strong (all schools) \[evil\]
 CL: 18th
 Slot: none

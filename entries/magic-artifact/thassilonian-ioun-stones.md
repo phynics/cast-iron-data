@@ -21,6 +21,7 @@ caster_level = "12th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong varied
 CL: 12th
 Slot: none

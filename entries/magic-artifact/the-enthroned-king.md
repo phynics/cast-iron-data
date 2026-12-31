@@ -21,6 +21,7 @@ caster_level = "13th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong evocation and necromancy
 CL: 13th
 Slot: none

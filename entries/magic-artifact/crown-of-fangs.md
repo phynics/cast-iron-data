@@ -24,6 +24,7 @@ caster_level = "20th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: strong enchantment, illusion, and necromancy
 CL: 20th
 Slot: head

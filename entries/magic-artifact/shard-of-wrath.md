@@ -21,6 +21,7 @@ caster_level = "25th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: overwhelming evocation
 CL: 25th
 Slot: none

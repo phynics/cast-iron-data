@@ -24,6 +24,7 @@ caster_level = "10th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: moderate divination
 CL: 10th
 Slot: none

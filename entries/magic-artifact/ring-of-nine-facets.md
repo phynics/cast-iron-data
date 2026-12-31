@@ -21,6 +21,7 @@ caster_level = "19th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: strong abjuration, conjuration, and transmutation
 CL: 19th
 Slot: ring

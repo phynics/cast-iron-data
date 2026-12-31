@@ -24,6 +24,7 @@ caster_level = "17th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong conjuration and necromancy
 CL: 17th
 Slot: none

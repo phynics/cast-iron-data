@@ -22,6 +22,7 @@ caster_level = "20th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: overwhelming necromancy
 CL: 20th
 Slot: held

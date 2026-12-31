@@ -21,6 +21,7 @@ caster_level = "20th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: powerful (all schools)
 CL: 20th
 Slot: none

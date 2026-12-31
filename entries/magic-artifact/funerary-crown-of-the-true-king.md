@@ -21,6 +21,7 @@ caster_level = "16th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong abjuration
 CL: 16th
 Slot: head

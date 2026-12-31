@@ -21,6 +21,7 @@ caster_level = "15th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: moderate enchantment and transmutation
 CL: 15th
 Slot: none

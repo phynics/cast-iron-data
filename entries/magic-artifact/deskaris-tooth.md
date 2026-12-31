@@ -21,6 +21,7 @@ caster_level = "20th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: strong conjuration and necromancy (evil)
 CL: 20th
 Slot: weapon

@@ -21,6 +21,7 @@ caster_level = "11th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong (all schools)
 CL: 11th
 Slot: none

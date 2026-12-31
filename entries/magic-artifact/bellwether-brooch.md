@@ -21,6 +21,7 @@ caster_level = "29th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: overwhelming enchantment and transmutation
 CL: 29th
 Slot: amulet
