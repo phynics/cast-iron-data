@@ -32,9 +32,16 @@ the point of origin the spell's effect extends.
 An **emanation** spell functions like a burst spell, except that the effect continues to radiate
 from the point of origin for the duration of the spell. Most emanations are cones or spheres.
 
-A **spread** spell extends out like a burst but can turn corners. You select the point of origin, and the spell spreads out a given distance in all directions. Figure the area the spell effect fills by taking into account any turns the spell effect takes.
+A **spread** spell extends out like a burst but can turn corners. You select the point of origin,
+and the spell spreads out a given distance in all directions. Figure the area the spell effect fills
+by taking into account any turns the spell effect takes.
 
-**Spread:** Some effects, notably clouds and fogs, spread out from a point of origin, which must be a grid intersection. The effect can extend around corners and into areas that you can't see. Figure distance by actual distance traveled, taking into account turns the spell effect takes. When determining distance for spread effects, count around walls, not through them. As with movement, do not trace diagonals across corners. You must designate the point of origin for such an effect, but you need not have [line of effect](ref/rule/aiming-a-spell) to all portions of the effect.
+**Spread:** Some effects, notably clouds and fogs, spread out from a point of origin, which must be
+a grid intersection. The effect can extend around corners and into areas that you can't see. Figure
+distance by actual distance traveled, taking into account turns the spell effect takes. When
+determining distance for spread effects, count around walls, not through them. As with movement, do
+not trace diagonals across corners. You must designate the point of origin for such an effect, but
+you need not have [line of effect](ref/rule/aiming-a-spell) to all portions of the effect.
 
 ### Larger Creatures
 

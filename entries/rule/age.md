@@ -69,7 +69,9 @@ Races from the _Advanced Race Guide_:
 |Vishkanya|15 years|+1d4|+1d6|+2d6|
 |Wayang|40 years|+4d6|+5d6|+6d6|
 
-The _Advanced Race Guide_ adds these classes: oracles roll with barbarians, rogues, and sorcerers; cavaliers, gunslingers, summoners, and witches roll with bards, fighters, paladins, and rangers; and alchemists, inquisitors, and magi roll with clerics, druids, monks, and wizards.
+The _Advanced Race Guide_ adds these classes: oracles roll with barbarians, rogues, and sorcerers;
+cavaliers, gunslingers, summoners, and witches roll with bards, fighters, paladins, and rangers; and
+alchemists, inquisitors, and magi roll with clerics, druids, monks, and wizards.
 
 With age, a character's physical ability scores decrease and his mental ability scores increase. The
 effects of each aging step are cumulative. However, none of a character's ability scores can be

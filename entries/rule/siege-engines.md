@@ -109,4 +109,3 @@ cover and can fire through arrow slits.
 |[Siege tower](ref/eq-siegeengine/siege-tower-large)|2,000 gp|-|-|-|20|
 
 \* See description for special rules.
-

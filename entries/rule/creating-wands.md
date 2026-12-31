@@ -48,12 +48,15 @@ _Skill Used in Creation:_ Spellcraft, Craft (jewelry), Craft (sculptures), or Pr
 
 **Spontaneous Full Casters:** Sorcerer. From later books: Arcanist, Oracle, Psychic.
 
-**Two-Thirds Casters:** Bard. From later books: Hunter, Inquisitor, Magus, Mesmerist,
-Occultist, Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest. Alchemists and investigators use extracts and are not spellcasters, so they are not in this list.
+**Two-Thirds Casters:** Bard. From later books: Hunter, Inquisitor, Magus, Mesmerist, Occultist,
+Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest. Alchemists and investigators use
+extracts and are not spellcasters, so they are not in this list.
 
-**Delayed Casters:** (Caster level is equal to class level - 3) Paladin, Ranger. From later books: Antipaladin.
+**Delayed Casters:** (Caster level is equal to class level - 3) Paladin, Ranger. From later books:
+Antipaladin.
 
-**Note:** The bloodrager and the medium also gain their first 1st-level spells at 4th level, but their caster level is equal to their class level, so the last column does not hold for them.
+**Note:** The bloodrager and the medium also gain their first 1st-level spells at 4th level, but
+their caster level is equal to their class level, so the last column does not hold for them.
 
 Prices assume that the wand was made at the minimum caster level. The cost to create a wand is half
 the base price

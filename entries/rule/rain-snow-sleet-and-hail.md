@@ -22,7 +22,8 @@ Precipitation of any kind followed by a cold snap in which the temperature dips 
 to 30° F or below might produce ice.
 
 **Rain:** Rain reduces visibility ranges by half, resulting in a -4 penalty on Perception checks. It
-has the same effect on flames, ranged weapon attacks, and Perception checks as [severe wind](ref/rule/winds).
+has the same effect on flames, ranged weapon attacks, and Perception checks as
+[severe wind](ref/rule/winds).
 
 **Snow:** Falling snow has the same effects on visibility, ranged weapon attacks, and skill checks
 as rain, and it costs 2 squares of movement to enter a snow-covered square. A day of snowfall leaves

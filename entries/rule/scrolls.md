@@ -60,10 +60,17 @@ requirements.
 
 - The spell must be of the correct type (arcane, divine, or psychic).
 
-  - Arcane spellcasters (wizards, sorcerers, and bards) can only use scrolls containing arcane spells.
-  - Divine spellcasters (clerics, druids, paladins, and rangers) can only use scrolls containing divine spells.
+  - Arcane spellcasters (wizards, sorcerers, and bards) can only use scrolls containing arcane
+    spells.
+  - Divine spellcasters (clerics, druids, paladins, and rangers) can only use scrolls containing
+    divine spells.
   - The type of scroll a character creates is also determined by his class.
-  - Classes from later books: arcanists, bloodragers, magi, skalds, summoners, and witches are arcane spellcasters. Antipaladins, hunters, inquisitors, oracles, shamans, and warpriests are divine spellcasters. Mediums, mesmerists, occultists, psychics, and spiritualists are psychic spellcasters and can only use scrolls containing psychic spells. Alchemists and investigators cannot use scrolls unless they use the [Use Magic Device](ref/skill/use-magic-device) skill to do so.
+  - Classes from later books: arcanists, bloodragers, magi, skalds, summoners, and witches are
+    arcane spellcasters. Antipaladins, hunters, inquisitors, oracles, shamans, and warpriests are
+    divine spellcasters. Mediums, mesmerists, occultists, psychics, and spiritualists are psychic
+    spellcasters and can only use scrolls containing psychic spells. Alchemists and investigators
+    cannot use scrolls unless they use the [Use Magic Device](ref/skill/use-magic-device) skill to
+    do so.
 - The user must have the spell on her class list.
 - The user must have the requisite ability score.
 
@@ -137,9 +144,12 @@ _Also see: [Random Scrolls (Gamemastery)](ref/rule/random-scrolls)_
 
 **Spontaneous Full Casters:** Sorcerer. From later books: Arcanist, Oracle, Psychic.
 
-**Two-Thirds Casters:** Bard. From later books: Hunter, Inquisitor, Magus, Mesmerist,
-Occultist, Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest. Alchemists and investigators use extracts and are not spellcasters, so they are not in this list.
+**Two-Thirds Casters:** Bard. From later books: Hunter, Inquisitor, Magus, Mesmerist, Occultist,
+Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest. Alchemists and investigators use
+extracts and are not spellcasters, so they are not in this list.
 
-**Delayed Casters:** (Caster level is equal to class level - 3) Paladin, Ranger. From later books: Antipaladin.
+**Delayed Casters:** (Caster level is equal to class level - 3) Paladin, Ranger. From later books:
+Antipaladin.
 
-**Note:** The bloodrager and the medium also gain their first 1st-level spells at 4th level, but their caster level is equal to their class level, so the last column does not hold for them.
+**Note:** The bloodrager and the medium also gain their first 1st-level spells at 4th level, but
+their caster level is equal to their class level, so the last column does not hold for them.

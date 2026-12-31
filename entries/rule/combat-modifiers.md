@@ -50,7 +50,8 @@ bonus or penalty on attack rolls or to a defender's Armor Class.
 
 ###### ^1^ {#footnote-1}
 
-An entangled character also takes a -4 penalty to Dexterity, which may affect his attack roll and his Armor Class.
+An entangled character also takes a -4 penalty to Dexterity, which may affect his attack roll and
+his Armor Class.
 
 ###### ^2^ {#footnote-2}
 

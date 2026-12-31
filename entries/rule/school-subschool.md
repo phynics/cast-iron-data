@@ -39,7 +39,18 @@ spells ([arcane mark](ref/spell/arcane-mark), [limited wish](ref/spell/limited-w
 Appearing on the same line as the school and subschool, when applicable, is a descriptor that
 further categorizes the spell in some way. Some spells have more than one descriptor.
 
-The descriptors are [acid](ref/spelldef/acid), [air](ref/spelldef/air), [chaotic](ref/spelldef/chaotic), [cold](ref/spelldef/cold), [darkness](ref/spelldef/darkness), [death](ref/spelldef/death), [earth](ref/spelldef/earth), [electricity](ref/spelldef/electricity), [evil](ref/spelldef/evil), [fear](ref/spelldef/fear), [fire](ref/spelldef/fire), [force](ref/spelldef/force), [good](ref/spelldef/good), [language-dependent](ref/spelldef/language-dependent), [lawful](ref/spelldef/lawful), [light](ref/spelldef/light), [mind-affecting](ref/spelldef/mind-affecting), [sonic](ref/spelldef/sonic), and [water](ref/spelldef/water). Later books add [curse](ref/spelldef/curse), [disease](ref/spelldef/disease), [draconic](ref/spelldef/draconic), [emotion](ref/spelldef/emotion), [meditative](ref/spelldef/meditative), [pain](ref/spelldef/pain), [poison](ref/spelldef/poison), [ruse](ref/spelldef/ruse), and [shadow](ref/spelldef/shadow-descriptor).
+The descriptors are [acid](ref/spelldef/acid), [air](ref/spelldef/air),
+[chaotic](ref/spelldef/chaotic), [cold](ref/spelldef/cold), [darkness](ref/spelldef/darkness),
+[death](ref/spelldef/death), [earth](ref/spelldef/earth), [electricity](ref/spelldef/electricity),
+[evil](ref/spelldef/evil), [fear](ref/spelldef/fear), [fire](ref/spelldef/fire),
+[force](ref/spelldef/force), [good](ref/spelldef/good),
+[language-dependent](ref/spelldef/language-dependent), [lawful](ref/spelldef/lawful),
+[light](ref/spelldef/light), [mind-affecting](ref/spelldef/mind-affecting),
+[sonic](ref/spelldef/sonic), and [water](ref/spelldef/water). Later books add
+[curse](ref/spelldef/curse), [disease](ref/spelldef/disease), [draconic](ref/spelldef/draconic),
+[emotion](ref/spelldef/emotion), [meditative](ref/spelldef/meditative), [pain](ref/spelldef/pain),
+[poison](ref/spelldef/poison), [ruse](ref/spelldef/ruse), and
+[shadow](ref/spelldef/shadow-descriptor).
 
 Most of these descriptors have no game effect by themselves, but they govern how the spell interacts
 with other spells, with special abilities, with unusual creatures, with alignment, and so on.

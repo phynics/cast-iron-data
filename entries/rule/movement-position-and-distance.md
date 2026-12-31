@@ -14,7 +14,8 @@ page = "192"
 kind = "none"
 +++
 
-Miniatures are on the 30mm scale—a miniature of a 6-foot-tall man is approximately 30mm tall. A square on the battle grid is 1 inch across, representing a 5-foot-by-5-foot area.
+Miniatures are on the 30mm scale—a miniature of a 6-foot-tall man is approximately 30mm tall. A
+square on the battle grid is 1 inch across, representing a 5-foot-by-5-foot area.
 
 Your speed is determined by your race and your armor (see Table 8-3). Your speed while unarmored is
 your base land speed.

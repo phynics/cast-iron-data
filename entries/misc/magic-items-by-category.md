@@ -15,8 +15,8 @@ kind = "none"
 +++
 
 A magic item counts as minor, medium, or major when the random tables list it in the column with
-that name. The books give no other definition. The tables overlap: one item can stand in two columns,
-and a minor item can cost more than a medium item.
+that name. The books give no other definition. The tables overlap: one item can stand in two
+columns, and a minor item can cost more than a medium item.
 
 - [Armor and shields](ref/rule/magic-armor)
 - [Weapons](ref/rule/magic-weapons)

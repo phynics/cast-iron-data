@@ -25,7 +25,8 @@ some curses cause a progressive deterioration, others inflict a static penalty f
 are contracted, neither fading over time nor growing worse. In addition, there are a number of magic
 items that act like curses.
 
-Curses use the same stat blocks as other [afflictions](ref/rule/afflictions). This table lists the curses of all books.
+Curses use the same stat blocks as other [afflictions](ref/rule/afflictions). This table lists the
+curses of all books.
 
 |Curse|Saving Throw|
 | --- | --- |
