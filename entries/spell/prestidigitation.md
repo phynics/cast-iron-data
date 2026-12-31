@@ -29,7 +29,7 @@ casting_time = "1 standard action"
 components = "V, S"
 range = "10 ft."
 effects = [
-  { label = "Effect", value = "see text" },
+  { label = "Target, Effect, or Area", value = "see text" },
 ]
 duration = "1 hour"
 saving_throw = "see text"
@@ -47,7 +47,7 @@ Range: 10 ft.
 Duration: 1 hour
 Saving throw: see text
 Spell resistance: no
-Effect: see text
+Target, Effect, or Area: see text
 :::
 
 Prestidigitations are minor tricks that novice spellcasters use for practice. Once cast, a
