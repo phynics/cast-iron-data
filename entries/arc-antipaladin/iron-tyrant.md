@@ -89,7 +89,7 @@ gains another +1 enhancement bonus, to a maximum of +6 at 20th level. These bonu
 existing armor enhancement bonuses to a maximum of +5, or they can be used to add any of the
 following armor special abilities: _[dastard](ref/magic-enh/dastard)_,
 _[ghost touch](ref/magic-enh/ghost-touch-armor)_, _fortification_ (heavy, light, or medium),
-_[invulnerability](ref/magic-enh/invulnerability)_, _[spell resistance](ref/rule/spell-resistance)_
+_[invulnerability](ref/magic-enh/invulnerability)_, _[spell resistance](ref/magic-enh/spell-resistance)_
 (13, 15, 17, or 19). Adding these special abilities consumes an amount of bonus equal to the special
 ability's base price modifier. In addition, the iron tyrant can grant his armor the
 _[unrighteous](ref/magic-enh/unrighteous)_ special ability at the cost of a +4 bonus. These special

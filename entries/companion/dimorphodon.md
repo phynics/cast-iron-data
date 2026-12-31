@@ -47,6 +47,9 @@ Ability Scores: Str +2, Con +2
 Special Attacks: [poison](ref/umr/poison)
 :::
 
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).
+
 ::: statblock
 Type: Poison
 Save: Fortitude 10 + 1/2 the companion's HD + its Con modifier

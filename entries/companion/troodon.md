@@ -40,3 +40,6 @@ AC: +1 natural armor
 Attack: bite (1d6), 2 claws (1d4)
 Ability Scores: Str +4, Dex +4, Con +4
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

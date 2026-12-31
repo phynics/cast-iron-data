@@ -38,6 +38,9 @@ Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/um
 Ability Scores: Dex +2, Con +2
 :::
 
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).
+
 A Medium [cavalier](ref/class/cavalier) can select a zebra as a mount. A Medium
 [paladin](ref/class/paladin) can select a yak or zebra as a bonded mount. A
 [ranger](ref/class/ranger) can select a bustard, capybara, falcon, marsupial devil, reindeer, snake

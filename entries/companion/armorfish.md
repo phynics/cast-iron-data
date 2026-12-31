@@ -42,6 +42,9 @@ Attack: bite (1d6)
 Ability Scores: Str +2, Dex -2, Con +4
 :::
 
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).
+
 If the campaign takes place in an aquatic environment, the [ranger](ref/class/ranger) can choose an
 armorfish or reef snake.
 

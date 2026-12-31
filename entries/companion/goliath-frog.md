@@ -40,3 +40,6 @@ Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/um
 Ability Scores: Str +2, Dex +2
 Special Attacks: [swallow whole](ref/umr/swallow-whole)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

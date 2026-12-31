@@ -68,7 +68,7 @@ damage.
 
 ## Grasp of the Dead (Sp) {#grasp-of-the-dead}
 
-At 9th level, you can cause a swarm of skeletal arms to [burst](ref/misc/burst) from the ground to
+At 9th level, you can cause a swarm of skeletal arms to burst from the ground to
 rip and tear at your foes. The skeletal arms erupt from the ground in a 20-foot-radius burst. Anyone
 in this area takes 1d6 points of slashing damage per sorcerer level. Those caught in the area
 receive a Reflex save for half damage. Those who fail the save are unable to move for 1 round. The

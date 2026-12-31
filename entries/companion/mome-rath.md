@@ -50,3 +50,6 @@ Size: Medium
 Attack: 2 claws (1d4 plus poison)
 Special Attacks: poison (as above, but the sickened condition lasts for 1d6 rounds)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

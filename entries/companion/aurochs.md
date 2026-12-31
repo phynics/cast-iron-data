@@ -44,4 +44,7 @@ Ability Scores: Str +8, Dex -2, Con +4
 Special Attacks: [stampede, trample](ref/umr/trample)
 :::
 
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).
+
 Bison companions are identical to aurochs animal companions.

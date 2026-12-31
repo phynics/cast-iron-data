@@ -140,6 +140,7 @@ groups):
 - heavy shield, [wood](ref/eq-armor/heavy-wooden-shield) or [steel](ref/eq-armor/heavy-steel-shield)
 - [iron brush](ref/eq-weapon/iron-brush)
 - [katar](ref/eq-weapon/katar)
+- [katar, tri-bladed](ref/eq-weapon/katar-tri-bladed)
 - [klar](ref/eq-armor/klar)
 - light shield, [wood](ref/eq-armor/light-wooden-shield) or [steel](ref/eq-armor/light-steel-shield)
 - madu, [leather](ref/eq-armor/madu-shield-leather) or [steel](ref/eq-armor/madu-shield-steel)
@@ -292,7 +293,7 @@ groups):
 ### Natural {#sec-natural}
 
 - [unarmed strike](ref/rule/melee-and-ranged-attacks)
-- all natural attacks (claw, bite, gore, etc.)
+- all natural weapons, such as bite, claw, gore, tail, and wing
 
 ### Polearms {#sec-polearms}
 

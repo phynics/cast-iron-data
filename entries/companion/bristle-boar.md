@@ -42,3 +42,6 @@ Attack: gore (1d8)
 Ability Scores: Str +4, Dex -2, Con +2
 Special Attacks: spines (Those hit by a bristle boar's gore attack must succeed at a Reflex saving throw to avoid being speared by the dangerously sharp spines around its head and neck. Failure results in 1d4 points of piercing damage.)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

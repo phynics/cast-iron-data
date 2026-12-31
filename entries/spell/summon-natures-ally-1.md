@@ -79,7 +79,7 @@ the summoning spell's type match your alignment.
 |1|Giant centipede|-|
 |1|Fire beetle|-|
 |1|Mite (gremlin)|-|
-|1|Poisonous frog|-|
+|1|Frog, poison|-|
 |1|Pony (horse)|-|
 |1|Stirge|-|
 |1|Viper (snake)|-|
@@ -129,12 +129,12 @@ the summoning spell's type match your alignment.
 |5|Ankylosaurus (dinosaur)|-|
 |5|Cyclops|-|
 |5|Dire lion|-|
-|5|Dolphin (orca)|-|
 |5|Elemental (Large)|Elemental|
 |5|Ettin|-|
 |5|Giant moray eel|-|
 |5|Girallon|-|
 |5|Manticore|-|
+|5|Orca (dolphin)|-|
 |5|Woolly rhinoceros|-|
 |6|Bulette|-|
 |6|Dire bear|-|

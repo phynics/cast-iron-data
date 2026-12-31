@@ -56,6 +56,9 @@ _[elemental body II](ref/spell/elemental-body-2)_.
 **Associated School:** Transmutation.
 
 **Replacement Powers:** The following school powers replace the telekinetic fist and
+[change shape](ref/arcaneschool/transmutation#change-shape) powers of the
+transmutation school.
+
 [change shape](ref/umr/change-shape) powers of the transmutation school.
 
 **Augment (Sp):** As a standard action, you can touch a creature and grant it either a +2

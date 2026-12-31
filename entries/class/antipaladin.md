@@ -133,7 +133,7 @@ object or individual within range.
 #### Smite Good (Su) {#smite-good}
 
 Once per day, an antipaladin can call out to the dark powers to crush the forces of
-[good](ref/subtype/good). As a swift action, the antipaladin chooses one target within sight to
+good. As a swift action, the antipaladin chooses one target within sight to
 smite. If this target is good, the antipaladin adds his Charisma bonus (if any) on his attack rolls
 and adds his antipaladin level on all damage rolls made against the target of his smite. If the
 target of smite good is an [outsider](ref/type/outsider) with the good subtype, a good-aligned

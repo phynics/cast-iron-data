@@ -39,6 +39,9 @@ Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/um
 Ability Scores: Str +2, Dex +2, Con +2
 :::
 
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).
+
 A Small [cavalier](ref/class/cavalier) can select a capybara, reindeer, or wolfdog as a mount. A
 Small [paladin](ref/class/paladin) can select a capybara, eohippus, reindeer, or wolfdog as a bonded
 mount. A [ranger](ref/class/ranger) can select a bustard, capybara, falcon, marsupial devil,

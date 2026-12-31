@@ -57,7 +57,7 @@ from her eidolon, gaining strange abilities for herself and evolving her eidolon
 ## Alignment {#alignment}
 
 The infernal bargains and rituals a devil binder pursues leave an indelible stain upon her soul. A
-devil binder must be lawful [evil](ref/subtype/evil) or lawful neutral in alignment.
+devil binder must be lawful evil or lawful neutral in alignment.
 
 ## Infernal Binding (Ex) {#infernal-binding}
 

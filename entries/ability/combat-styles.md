@@ -40,6 +40,10 @@ At 2nd level, a ranger must select a combat style to pursue. The ranger's expert
 form of bonus feats at 2nd, 6th, 10th, 14th, and 18th level. He can choose feats from his selected
 combat style, even if he does not have the normal prerequisites.
 
+The benefits of the ranger's chosen style feats apply only when he wears light, medium, or no armor.
+He loses all benefits of his combat style feats when wearing heavy armor. Once a ranger selects a
+combat style, it cannot be changed.
+
 A ranger can first choose from the initial options at 2nd level. Each later tier expands that list.
 
 ## General styles

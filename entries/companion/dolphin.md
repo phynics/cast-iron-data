@@ -40,3 +40,6 @@ Special Qualities: [low-light vision](ref/rule/low-light-vision), [hold breath](
 Ability Scores: Str +2, Dex +2, Con +2
 Special Qualities: [blindsight](ref/umr/blindsight) 120 ft.
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).
