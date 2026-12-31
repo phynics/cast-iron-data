@@ -51,8 +51,9 @@ When wielding the holy book as a weapon, he deals base damage as if it were a
 [cold iron](ref/eq-material/cold-iron) [light mace](ref/eq-weapon/light-mace) (but see Sacred Word
 below), is considered proficient with the book, takes no
 [improvised weapon](ref/misc/improvised-weapons) penalty, and gains a +1 bonus on attack rolls with
-the book. The tome serves as his holy symbol and divine focus, and can be enchanted as a magic
-weapon.
+the book. He can take feats such as [Weapon Focus](ref/feat/weapon-focus) with the book, which
+counts as a simple weapon rather than an improvised weapon for all necessary purposes. The tome
+serves as his holy symbol and divine focus, and can be enchanted as a magic weapon.
 
 He can replace his bonded tome with another book at any time, though he must perform a 24-hour
 binding ritual to attune himself to the new book.

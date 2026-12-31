@@ -27,7 +27,7 @@ Construct Armor\: Requirements: : Craft Construct, Craft Magic Arms and Armor, a
 This modification allows the construct to be worn like armor by its creator. So long as the creator
 wears it, the construct performs no independent actions, remaining under the control of the creator,
 and any attacks directed at the wearer damage the construct. When a construct is destroyed while
-serving as armor, the wearer loses all the benefits, but regains all the hindrances until the armor
+serving as armor, the wearer loses all the benefits, but retains all the hindrances until the armor
 is removed, which takes the same amount of time that removing breastplate armor does. If the
 construct is still active, the creator can order the removal of the armor with a swift action, at
 which point the construct leaves the creator's space and enters a space adjacent to the creator.

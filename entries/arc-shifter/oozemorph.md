@@ -63,7 +63,8 @@ base creature type from her race for the purposes of effects targeting creatures
 _[bane](ref/magic-enh/bane)_ weapons and a ranger's [favored enemy](ref/ability/favored-enemy)). In
 this form, the oozemorph is immune to critical hits and precision damage and can't be flanked.
 However, she has no magic item slots and she cannot benefit from armor; cast spells; hold objects;
-speak; or use any magic item that requires activation, is held, or is worn on the body.
+speak; or use any magic item that requires activation, is held, or is worn on the body. This form
+keeps the base senses and land speed of her race, but not abilities that depend on her race's form.
 
 An oozemorph reverts to this formless state whenever she is unconscious or in an area of antimagic.
 This is treated as a [polymorph](ref/spelldef/polymorph) effect.

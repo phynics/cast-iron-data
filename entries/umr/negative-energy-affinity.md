@@ -25,7 +25,7 @@ page = "297"
 [fields]
 kind = "list_row"
 list = "universal_monster_rule"
-summary = { text = "Living, but positive harms it and negative heals. Reacts to both as undead do.", written = true }
+summary = { text = "Living, but positive harms it and negative heals. Affected as undead by such effects.", written = true }
 +++
 
 ## Negative Energy Affinity (Ex)

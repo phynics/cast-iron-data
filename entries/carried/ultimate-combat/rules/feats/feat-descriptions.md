@@ -129,7 +129,7 @@ body = [
   ],
   [
     { text = "Channeling Scourge" },
-    { text = "Inquisitor channel energy class feature" },
+    { text = "Channel energy class feature, inquisitor level 1st" },
     { text = "Inquisitor levels count as cleric levels for channeling damage" },
   ],
   [
@@ -634,7 +634,7 @@ body = [
   ],
   [
     { text = "Prone Shooter\\*" },
-    { text = "Weapon Focus (crossbow or firearm), base attack bonus +1" },
+    { text = "Base attack bonus +1" },
     { text = "Take a reduced penalty to your AC against melee attacks while prone" },
   ],
   [
