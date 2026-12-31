@@ -76,7 +76,7 @@ Per day: 1/day: dust of twilight, ironskin
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 3
 Concentration: +5
 1st-level spells: lead blades, longstrider

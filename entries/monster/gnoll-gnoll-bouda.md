@@ -65,7 +65,7 @@ Spec Att: hexes ([blight](ref/hex/blight) \[120 feet\], bouda's eye, [disguise](
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Witch Spells Prepared"
 Caster level: 12
 Concentration: +16
 6th-level spells: mass suggestion (DC 21), slay living (DC 20)

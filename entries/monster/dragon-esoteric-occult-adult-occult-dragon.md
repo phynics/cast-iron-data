@@ -76,7 +76,7 @@ Psychoactive powers: augury (2 PE), blood biography (3 PE), forbid action (1 PE;
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 7
 Concentration: +12
 3rd-level spells: 5/day: gaseous form, mental barrier II

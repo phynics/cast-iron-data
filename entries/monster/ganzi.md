@@ -69,7 +69,7 @@ Spec Att: bardic performance 7 rounds/day ([countersong](ref/performance/counter
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 2/day: cure light wounds, grease (DC 14)

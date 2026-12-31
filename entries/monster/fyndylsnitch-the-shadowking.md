@@ -74,7 +74,7 @@ Per day: 8/day: shadowstrike (1d4+2 nonlethal and dazed 1 minute)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 5
 Concentration: +10
 2nd-level spells: 5/day: [darkvision](ref/rule/darkvision), dust of twilight (DC 17), haunting mists (DC 17)

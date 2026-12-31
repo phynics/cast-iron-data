@@ -78,7 +78,7 @@ At will: animate plants, blight, cup of dust, detect magic, major creation, sear
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 5/day: control weather, plane shift (DC 24)

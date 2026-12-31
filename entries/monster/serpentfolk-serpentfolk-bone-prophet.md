@@ -71,7 +71,7 @@ Per day: 1/day: blur, dominate person (DC 20), major image (DC 18), mirror image
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 7
 Concentration: +12
 3rd-level spells: 5/day: animate dead, bestow curse (DC 18), chain of perdition, inflict serious wounds

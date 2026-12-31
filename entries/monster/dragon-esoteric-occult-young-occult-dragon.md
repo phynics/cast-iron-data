@@ -77,7 +77,7 @@ Psychoactive powers: forbid action (1 PE, DC 14), mending (0 PE)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 4/day: mage armor, sleep (DC 14)

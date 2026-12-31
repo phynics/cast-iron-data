@@ -79,7 +79,7 @@ Psychoactive powers: euphoric cloud (2 PE, DC 18), invisibility (2 PE), lullaby 
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 7
 Concentration: +12
 3rd-level spells: 5/day: clairaudience/clairvoyance, deep slumber (DC 18)

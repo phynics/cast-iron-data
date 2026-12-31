@@ -85,7 +85,7 @@ Per day: 1/day: summon (level 5, 1 nalfeshnee 20%, 1d4 hezrous 40%, or 1d4 vrock
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Wizard Spells Prepared"
 Caster level: 15
 Concentration: +28
 8th-level spells: quickened confusion (DC 27), demand (DC 31), scintillating pattern

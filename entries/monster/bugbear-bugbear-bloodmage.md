@@ -77,7 +77,7 @@ Per day: 6/day: elemental ray (1d6+5 fire)\
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 10
 Concentration: +13
 5th-level spells: 3/day: fire snake (DC 18)

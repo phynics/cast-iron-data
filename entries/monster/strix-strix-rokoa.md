@@ -80,7 +80,7 @@ Per day: 1/day: virtue
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Shaman Spells Prepared"
 Caster level: 12
 Concentration: +16
 6th-level spells: cone of cold (DC 21), greater dispel magic, sirocco^S^ (DC 21)

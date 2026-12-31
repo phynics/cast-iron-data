@@ -70,7 +70,7 @@ Spec Att: claws (1d3-3, 5 rounds/day)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 1
 Concentration: +3
 1st-level spells: 4/day: burning hands (DC 13), charm person (DC 13)

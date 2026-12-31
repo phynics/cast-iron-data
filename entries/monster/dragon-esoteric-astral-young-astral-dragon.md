@@ -80,7 +80,7 @@ Psychoactive powers: deja vu (1 PE), telekinetic projectile (0 PE)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 4/day: burst of insight, sundering shards (DC 14)

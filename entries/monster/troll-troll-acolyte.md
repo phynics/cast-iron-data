@@ -73,7 +73,7 @@ Per day: 4/day: storm burst (1d6+1 nonlethal)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 2
 Concentration: +3
 1st-level spells: bless, divine favor, obscuring mist^D^, sun metal

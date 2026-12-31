@@ -70,7 +70,7 @@ Spec Att: claws (1d6, 6 rounds/day)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 4
 Concentration: +7
 2nd-level spells: 4/day: acid arrow

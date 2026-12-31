@@ -76,7 +76,7 @@ Per day: 5/day: battle rage (+1), strength surge (+1)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 2
 Concentration: +4
 1st-level spells: cure light wounds, magic weapon^D^, sanctuary (DC 13), shield of faith

@@ -75,7 +75,7 @@ Per day: 1/day: blur, dominate person (DC 18), major image (DC 16), mass suggest
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Magus Spells Prepared"
 Caster level: 9
 Concentration: +14
 3rd-level spells: dispel magic, displacement, vampiric touch (2)

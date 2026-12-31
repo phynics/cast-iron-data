@@ -83,7 +83,7 @@ Per day: 5/day: greater create mindscape, greater possession (DC 25)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 1/day: ethereal envelopment (DC 24), psychic crush III (DC 24)

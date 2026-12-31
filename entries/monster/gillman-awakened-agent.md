@@ -75,7 +75,7 @@ Per day: 8/day: acidic ray (1d6+6 acid)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 12
 Concentration: +17
 6th-level spells: 3/day: mass suggestion (DC 22)

@@ -70,7 +70,7 @@ Spec Att: blood drain, children of the night, create spawn, dominate (DC 22), en
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Magus Spells Prepared"
 Caster level: 14
 Concentration: +18
 5th-level spells: baleful polymorph (DC 19), monstrous physique III

@@ -77,7 +77,7 @@ Per day: 7/day: icicle (1d6+2 cold)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 4
 Concentration: +8
 2nd-level spells: blood in the water, darkness, hold person (DC 16), shatter^D^ (DC 16)

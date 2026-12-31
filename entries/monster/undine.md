@@ -85,7 +85,7 @@ Per day: 6/day: dazing touch, icicle (1d6+1 cold damage)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 1
 Concentration: +4
 1st-level spells: bless, charm person^D^, divine favor

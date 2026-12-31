@@ -28,7 +28,7 @@ abilities = ["-", "-", "-", "14", "16", "14"]
 CR: 8
 XP: 4,800
 Alignment: lawful neutral
-Type: Intelligence
+Type: artificial intelligence
 Init: +6
 Senses: Perception +16
 Fort: +2

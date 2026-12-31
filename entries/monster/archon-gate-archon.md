@@ -77,7 +77,7 @@ Per day: 3/day: calcific touch (DC 19), glyph of warding (DC 18), plane shift (D
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 17
 Concentration: +23
 9th-level spells: mass heal (DC 24)

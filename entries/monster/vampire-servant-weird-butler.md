@@ -64,7 +64,7 @@ Ranged: dagger +7 (1d3-2/19-20)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 5
 Concentration: +9
 2nd-level spells: 5/day: desecrate, false life, hold person (DC 16), inflict moderate wounds (DC 16)

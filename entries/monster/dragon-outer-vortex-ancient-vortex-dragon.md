@@ -78,7 +78,7 @@ At will: anticipate peril, dimension door, entropic shield, greater teleport
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 5/day: forcecage (DC 24), spell turning

@@ -83,7 +83,7 @@ Per day: 3/day: prismatic spray (DC 22), sunbeam (DC 22)\
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 17
 Concentration: +24
 9th-level spells: mass heal

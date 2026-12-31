@@ -73,7 +73,7 @@ Spec Att: channel negative energy (9/day, DC 19, 6d6), disembodied strike (1d8+5
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 11
 Concentration: +16
 6th-level spells: antilife shell, create undead^D^

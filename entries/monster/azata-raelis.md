@@ -81,7 +81,7 @@ Per day: 3/day: dimension door, modify memory (DC 17)\
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 11
 Concentration: +15
 5th-level spells: 4/day: seeming, sending, symbol of pain (DC 20), symbol of sleep (DC 20)

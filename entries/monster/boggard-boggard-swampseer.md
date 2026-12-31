@@ -65,7 +65,7 @@ Spec Att: icicle (1d6+1 cold damage, 5/day), terrifying croak (DC 14)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 3
 Concentration: +5
 2nd-level spells: bull's strength, burst of nettles^D^, summon swarm

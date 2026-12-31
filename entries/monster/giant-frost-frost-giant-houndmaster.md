@@ -72,7 +72,7 @@ Spec Att: rock throwing (120 ft.), snowcaster, wild shape 3/day
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 10
 Concentration: +16
 5th-level spells: animal growth (DC 21), cure critical wounds, transmute rock to mud (DC 21)

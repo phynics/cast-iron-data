@@ -80,7 +80,7 @@ At will: detect good
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Antipaladin Spells Prepared"
 Caster level: 9
 Concentration: +11
 3rd-level spells: isolate (DC 15)

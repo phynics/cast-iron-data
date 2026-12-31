@@ -75,7 +75,7 @@ At will: blur, ray of enfeeblement (DC 16), ray of exhaustion (DC 18)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 7
 Concentration: +12
 3rd-level spells: 5/day: dispel magic, lightning bolt (DC 18)

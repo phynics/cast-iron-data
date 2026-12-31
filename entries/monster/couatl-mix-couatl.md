@@ -76,7 +76,7 @@ Per day: 1/day: modify memory (DC 17)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Spells Known"
 Caster level: 7
 Concentration: +10
 4th-level spells: flame strike (DC 18), summon nature's ally IV

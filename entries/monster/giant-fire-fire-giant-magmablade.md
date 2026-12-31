@@ -73,7 +73,7 @@ Spec Att: greater spell combat, heated rock, improved spell combat, rock throwin
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Magus Spells Prepared"
 Caster level: 14
 Concentration: +19
 5th-level spells: geyser (DC 20), telekinesis (DC 20), wall of stone (DC 20)

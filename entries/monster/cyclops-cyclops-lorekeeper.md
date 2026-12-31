@@ -73,7 +73,7 @@ Spec Att: arcane reservoir (6/14), arcanist exploits ([consume magic items](ref/
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Arcanist Spells Prepared"
 Caster level: 11
 Concentration: +16
 5th-level spells: teleport, wall of force

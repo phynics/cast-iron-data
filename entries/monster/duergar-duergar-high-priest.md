@@ -84,7 +84,7 @@ Per day: 8/day: copycat (13 rounds), dazing touch
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 13
 Concentration: +18
 7th-level spells: blasphemy (DC 22), insanity^D^ (DC 22)

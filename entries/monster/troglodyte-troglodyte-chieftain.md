@@ -74,7 +74,7 @@ Spec Att: fire bolt (1d6+3 fire, 6/day), rage (7 rounds/day), rage powers ([mome
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 6
 Concentration: +9
 3rd-level spells: fireball^D^ (DC 16), greater magic fang (2), swarm of fangs (DC 16)

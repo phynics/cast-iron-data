@@ -80,7 +80,7 @@ Psychoactive powers: analyze aura (3 PE), aversion (2 PE, DC 17), deja vu (1 PE)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 7
 Concentration: +12
 3rd-level spells: 5/day: ego whip I, haste

@@ -78,7 +78,7 @@ Psychoactive powers: mage hand (0 PE), mind thrust I (1 PE)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 5
 Concentration: +9
 2nd-level spells: 5/day: blindness/deafness (DC 15), false life

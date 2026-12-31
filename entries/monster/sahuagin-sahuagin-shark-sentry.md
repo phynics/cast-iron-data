@@ -71,7 +71,7 @@ Spec Att: [blood frenzy](ref/monster/sahuagin), combat style (natural weapon), f
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 1
 Concentration: +2
 1st-level spells: hunter's howl (DC 12)

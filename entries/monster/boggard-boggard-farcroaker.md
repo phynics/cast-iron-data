@@ -67,7 +67,7 @@ Spec Att: bardic performance 8 rounds/day ([countersong](ref/performance/counter
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 2
 Concentration: +4
 1st-level spells: 3/day: alarm, grease (DC 13), ventriloquism (DC 13)

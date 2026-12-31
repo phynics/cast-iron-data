@@ -72,7 +72,7 @@ Per day: 6/day: lightning arc (1d6 electricity)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Inquisitor Spells Known"
 Caster level: 1
 Concentration: +3
 1st-level spells: 2/day: cause fear (DC 15), shield of faith

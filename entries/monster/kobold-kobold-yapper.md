@@ -70,7 +70,7 @@ Spec Att: bardic performance 20 rounds/day (move action; [countersong](ref/perfo
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 8
 Concentration: +10
 3rd-level spells: 2/day: confusion (DC 15), deep slumber (DC 15), haste

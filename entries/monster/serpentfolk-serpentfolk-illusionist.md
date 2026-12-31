@@ -78,7 +78,7 @@ Per day: 9/day: blinding ray
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Illusionist Spells Prepared"
 Caster level: 4
 Concentration: +10
 2nd-level spells: blindness/deafness (DC 18), detect thoughts (DC 18), illusion of calm (DC 19), invisibility, pernicious poison

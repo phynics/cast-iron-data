@@ -78,7 +78,7 @@ Per day: 7/day: resistant touch (+2)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 9
 Concentration: +13
 5th-level spells: teleport^D^, wall of stone (DC 19)

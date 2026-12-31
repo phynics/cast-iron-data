@@ -85,7 +85,7 @@ Per day: 7/day: touch of evil (2 rounds)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 5
 Concentration: +9
 3rd-level spells: chain of perdition, dispel magic^D^, protection from energy

@@ -73,7 +73,7 @@ Per day: 3/day: detect thoughts (DC 16), sending (to the hive queen only)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 7
 Concentration: +11
 3rd-level spells: 2/day: confusion (DC 18), good hope

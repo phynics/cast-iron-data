@@ -77,7 +77,7 @@ Per day: 7/day: touch of evil (5 rounds)\
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 11
 Concentration: +15
 6th-level spells: blade barrier (DC 21), stoneskin^D^

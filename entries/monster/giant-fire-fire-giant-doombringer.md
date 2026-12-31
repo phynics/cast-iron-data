@@ -73,7 +73,7 @@ Spec Att: heated rock, rock throwing (120 ft.)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 16
 Concentration: +22
 8th-level spells: 3/day: fire storm (DC 24), incendiary cloud (DC 24), mass inflict critical wounds (DC 24)

@@ -77,7 +77,7 @@ Psychoactive powers: lullaby (0 PE, DC 14), mirror strike (1 PE)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 1
 Concentration: +5
 1st-level spells: 4/day: shield, sleep (DC 15)

@@ -71,7 +71,7 @@ Spec Att: [blood frenzy](ref/monster/sahuagin), channel negative energy (5/day, 
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 7
 Concentration: +12
 4th-level spells: dimension door^D^, gift of the deep, unholy blight (DC 19)

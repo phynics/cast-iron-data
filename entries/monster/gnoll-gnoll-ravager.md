@@ -74,7 +74,7 @@ At will: detect good
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Antipaladin Spells Prepared"
 Caster level: 7
 Concentration: +8
 2nd-level spells: bull's strength

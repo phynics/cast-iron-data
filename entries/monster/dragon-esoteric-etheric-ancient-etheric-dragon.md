@@ -78,7 +78,7 @@ Psychoactive powers: chill metal (2 PE, DC 17), mage hand (0 PE), mind thrust I 
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 13
 Concentration: +19
 6th-level spells: 5/day: contingency, greater heroism

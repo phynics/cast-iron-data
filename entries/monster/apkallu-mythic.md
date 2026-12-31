@@ -94,7 +94,7 @@ Psychoactive powers: detect mindscape (2 PE, DC 21), divide mind (9 PE), enshrou
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 19
 Concentration: +28
 9th-level spells: 5/day: miracle, overwhelming presence (DC 28)

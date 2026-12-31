@@ -69,7 +69,7 @@ Spec Att: phrenic amplification ([conjured armor](ref/phrenicamp/conjured-armor)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 4/day: expeditious retreat, mind thrust I (DC 14), summon monster I

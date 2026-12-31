@@ -76,7 +76,7 @@ Per day: 6/day: touch of chaos\
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 5
 Concentration: +8
 3rd-level spells: bestow curse (DC 16), blindness/deafness (DC 16), magic circle against good^D^

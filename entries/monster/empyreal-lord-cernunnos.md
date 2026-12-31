@@ -85,7 +85,7 @@ Per day: 3/day: break enchantment^M^, breath of life^M^, dimensional anchor (DC 
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 20
 Concentration: +26
 9th-level spells: elemental swarm, foresight, summon nature's ally IX (2)

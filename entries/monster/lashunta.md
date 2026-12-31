@@ -76,7 +76,7 @@ Per day: 1/day: detect thoughts (DC 15)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Wizard Spells Prepared"
 Caster level: 1
 Concentration: +4
 1st-level spells: charm person (DC 14), mage armor, magic missile

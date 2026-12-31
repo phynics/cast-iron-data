@@ -87,7 +87,7 @@ Per day: 9/day: icicle (1d6+5 cold damage)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 10
 Concentration: +16
 5th-level spells: ice storm^D^, insect plague, snake staff, summon monster V

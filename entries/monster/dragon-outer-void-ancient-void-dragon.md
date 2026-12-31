@@ -76,7 +76,7 @@ Per day: 1/day: nightmare (DC 22)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 5/day: prismatic spray (DC 24), vision

@@ -70,7 +70,7 @@ Spec Att: combat style (archery), favored enemy (humans +2), rock throwing (120 
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 1
 Concentration: +4
 1st-level spells: longstrider

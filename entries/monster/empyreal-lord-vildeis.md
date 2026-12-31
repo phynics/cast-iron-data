@@ -82,7 +82,7 @@ Per day: 3/day: discern location, geas/quest (DC 21), heal, holy word^M^ (DC 22)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Paladin Spells Prepared"
 Caster level: 20
 Concentration: +25
 4th-level spells: blaze of glory (DC 19), break enchantment, death ward, king's castle

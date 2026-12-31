@@ -70,7 +70,7 @@ Spec Att: combat style (two-weapon), favored enemy (elves +2, humans +4)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 2
 Concentration: +3
 1st-level spells: lead blades, longstrider

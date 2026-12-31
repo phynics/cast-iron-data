@@ -69,7 +69,7 @@ Spec Att: archmage arcana (wild arcana), channel power, coupled arcana, energy c
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Witch Spells Prepared"
 Caster level: 20
 Concentration: +38
 9th-level spells: dominate monster (DC 37), foresight, gate, time stop^M^, wail of the banshee (DC 37), weird (DC 37), wish^M^

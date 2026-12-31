@@ -71,7 +71,7 @@ Space: 10
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 8
 Concentration: +11
 4th-level spells: 3/day: arcane sight, inflict critical wounds (DC 17), summon monster IV

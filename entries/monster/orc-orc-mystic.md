@@ -76,7 +76,7 @@ Per day: 4/day: copycat (3 rounds), touch of evil (1 rounds)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 3
 Concentration: +4
 2nd-level spells: bull's strength, invisibility^D^

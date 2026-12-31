@@ -88,7 +88,7 @@ Per day: 9/day: tremor\
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 10
 Concentration: +16
 5th-level spells: 4/day: hungry pit (DC 22)

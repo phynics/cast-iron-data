@@ -68,7 +68,7 @@ Spec Att: chosen prey (humans +2), fire bolt (1d6+3 fire, 6/day), rend (2 claws,
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 6
 Concentration: +9
 3rd-level spells: call lightning (DC 18), fireball (DC 18), poison (2, DC 16)

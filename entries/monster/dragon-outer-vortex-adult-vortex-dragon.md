@@ -78,7 +78,7 @@ At will: anticipate peril, entropic shield
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 7
 Concentration: +12
 3rd-level spells: 5/day: displacement, protection from energy

@@ -93,7 +93,7 @@ Per day: 13/day: grave touch (3 rounds)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 7
 Concentration: +17
 3rd-level spells: 6/day: haste, major image (DC 23), vampiric touch

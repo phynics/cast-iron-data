@@ -81,7 +81,7 @@ Per day: 1/day: fog cloud
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 12
 Concentration: +18
 6th-level spells: 4/day: mass inflict moderate wounds, sirocco, wind walk

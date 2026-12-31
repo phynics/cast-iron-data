@@ -77,7 +77,7 @@ Per day: 5/day: strength surge (+1)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 3
 Concentration: +5
 2nd-level spells: amplify stench, bull's strength^D^, hold person (DC 14)

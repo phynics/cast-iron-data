@@ -76,7 +76,7 @@ Psychoactive powers: augury (2 PE), blood biography (3 PE), cognitive block (3 P
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 5/day: greater teleport, limited wish

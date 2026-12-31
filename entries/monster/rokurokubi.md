@@ -74,7 +74,7 @@ Spec Att: elongate neck, rokurokubi's curse
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 12
 Concentration: +17
 6th-level spells: 3/day: permanent image (DC 21)

@@ -83,7 +83,7 @@ At will: astral gloom, blur, ray of enfeeblement (DC 16), ray of exhaustion (DC 
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 7
 Concentration: +12
 3rd-level spells: 5/day: dispel magic, rage

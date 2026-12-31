@@ -85,7 +85,7 @@ Cantrips: flare, guidance, know direction, light
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 8
 Concentration: +18
 4th-level spells: 5/day: cure critical wounds (DC 24), fear (DC 24), restoration

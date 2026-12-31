@@ -78,7 +78,7 @@ Psychoactive powers: dimension door (4 PE), ghost sound (0 PE), nightmare (5 PE,
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 13
 Concentration: +18
 6th-level spells: 4/day: dream travel, greater dispel magic

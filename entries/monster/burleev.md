@@ -77,7 +77,7 @@ Per day: 3/day: cure light wounds\
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 5
 Concentration: +8
 2nd-level spells: 5/day: acid arrow, daze monster (DC 15)

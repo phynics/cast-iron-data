@@ -81,7 +81,7 @@ Per day: 1/day: meteor swarm (DC 25), polar ray (DC 24), prismatic spray (DC 23)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 19
 Concentration: +26
 9th-level spells: implosion (DC 26), mass heal, miracle

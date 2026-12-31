@@ -67,7 +67,7 @@ Spec Att: hexes ([evil eye](ref/hex/evil-eye) \[-2, 6 rounds\], [misfortune](ref
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Witch Spells Prepared"
 Caster level: 6
 Concentration: +9
 3rd-level spells: blink, lightning bolt (DC 16), spit venom (DC 16)

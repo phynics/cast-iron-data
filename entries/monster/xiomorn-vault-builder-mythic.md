@@ -85,7 +85,7 @@ Per day: 3/day: command stone (DC 27), flesh to stone (DC 24), spike stones (DC 
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Wizard Spells Prepared"
 Caster level: 19
 Concentration: +28
 8th-level spells: earthquake^M^, maze, repel metal or stone

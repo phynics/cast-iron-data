@@ -76,7 +76,7 @@ Per day: 6/day: battle rage (+4), touch of law
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 9
 Concentration: +12
 5th-level spells: flame strike^D^ (DC 18), righteous might

@@ -67,7 +67,7 @@ Spec Att: combat style (archery), disease (DC 15), favored enemy (elves +2, huma
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 3
 Concentration: +6
 1st-level spells: longstrider, magic fang

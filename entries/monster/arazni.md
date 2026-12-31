@@ -75,7 +75,7 @@ Spec Att: abundant casting, arcane metamastery (2 spell slots), archmage arcana 
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Wizard Spells Prepared"
 Caster level: 20
 Concentration: +34
 9th-level spells: gate, overwhelming presence (DC 36), power word kill^M^ (2), time stop^M^, wish

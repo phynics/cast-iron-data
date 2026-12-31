@@ -80,7 +80,7 @@ Per day: 1/day: daze (DC 15), sound burst (DC 17)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 2
 Concentration: +7
 1st-level spells: 4/day: cause fear (DC 16), memory lapse (DC 16), sleep (DC 16)

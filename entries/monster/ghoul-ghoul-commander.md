@@ -75,7 +75,7 @@ At will: detect good
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Antipaladin Spells Prepared"
 Caster level: 4
 Concentration: +8
 2nd-level spells: desecrate

@@ -70,7 +70,7 @@ Spec Att: bardic performance 16 rounds/day ([countersong](ref/performance/counte
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 6
 Concentration: +8
 2nd-level spells: 4/day: eagle's splendor, minor image (DC 14), mirror image, summon monster II

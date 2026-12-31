@@ -82,7 +82,7 @@ Per day: 8/day: touch of darkness (4 rounds), touch of evil (4 rounds)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 9
 Concentration: +14
 5th-level spells: dispel good^D^ (DC 20), greater contagion (DC 21), slay living (DC 21)

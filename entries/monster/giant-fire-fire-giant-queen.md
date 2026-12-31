@@ -73,7 +73,7 @@ Spec Att: heated rock, rock throwing (120 ft.), weapon training (hammers +1)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 8
 Concentration: +13
 4th-level spells: 4/day: dimension door

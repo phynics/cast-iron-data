@@ -70,7 +70,7 @@ Spec Att: abundant casting, archmage arcana (wild arcana), hand of the apprentic
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Wizard Spells Prepared"
 Caster level: 20
 Concentration: +35
 9th-level spells: ascension^M^, gate, mage's disjunction, meteor swarm, time stop^M^, empty slot^F^

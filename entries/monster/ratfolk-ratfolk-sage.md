@@ -77,7 +77,7 @@ Per day: 8/day: diviner's fortune (+3)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Diviner Spells Prepared"
 Caster level: 7
 Concentration: +12
 4th-level spells: arcane eye, dimension door, wall of fire

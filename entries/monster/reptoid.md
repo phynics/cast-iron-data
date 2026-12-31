@@ -68,7 +68,7 @@ Spec Att: hypnotic stare, mesmerist tricks (4/day, [psychosomatic surge](ref/tri
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Mesmerist Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 2/day: hypnotism (DC 14), innocence

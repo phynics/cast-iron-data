@@ -65,7 +65,7 @@ Spec Att: breath weapon (60-foot line, 11d6 acid, DC 19, 1/day), claws (1d4+3 pl
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 11
 Concentration: +15
 5th-level spells: 4/day: acidic spray (DC 19), [spell resistance](ref/rule/spell-resistance), wall of stone (DC 19)

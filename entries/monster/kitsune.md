@@ -79,7 +79,7 @@ Per day: 6/day: laughing touch
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 4/day: charm person (DC 15), sleep (DC 17)

@@ -87,7 +87,7 @@ Per day: 3/day: black tentacles, charm monster (DC 21), insanity (DC 24), mirage
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 8
 Concentration: +17
 4th-level spells: cure critical wounds (DC 23), divine power, inflict critical wounds^D^ (DC 23), tongues, unholy blight (DC 23)

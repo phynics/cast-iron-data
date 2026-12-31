@@ -79,7 +79,7 @@ Per day: 7/day: _cold steel_ (grant weapon or 50 ammunition [frost](ref/magic-en
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 6
 Concentration: +9
 3rd-level spells: 4/day: dispel magic

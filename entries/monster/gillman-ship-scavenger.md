@@ -70,7 +70,7 @@ Spec Att: combat style (two-weapon), favored enemy (animals +2, aquatic humanoid
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 3
 Concentration: +4
 1st-level spells: resist energy, summon nature's ally I

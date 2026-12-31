@@ -67,7 +67,7 @@ Spec Att: dispel hostility, undo artifice, wild shape 5/day
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 12
 Concentration: +17
 6th-level spells: antimagic field^D^, mass cure light wounds, wall of stone (DC 21)

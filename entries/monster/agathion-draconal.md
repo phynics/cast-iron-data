@@ -82,7 +82,7 @@ Per day: 7/day: break enchantment, cure serious wounds, neutralize poison, remov
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 17
 Concentration: +23
 9th-level spells: implosion (DC 26), storm of vengeance^D^ (DC 26)
