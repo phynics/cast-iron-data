@@ -101,3 +101,5 @@ instinctive means of defense, soricos shake themselves violently, which loosens 
 a distracting cloud of dust that allows them to escape from predators. Soricos measure 3 feet long,
 stand 2 feet tall, and weigh 100 pounds. Those who hunt soricos find their meat delicious,
 comparable to that of a farm-raised rabbit.
+
+A kasatha druid can take this animal as an animal companion or use its form for wild shape.

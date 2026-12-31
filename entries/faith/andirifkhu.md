@@ -41,9 +41,11 @@ kind = "none"
 > [Fiendish Obedience](ref/feat/fiendish-obedience) have the same obedience:_\
 > Torture a living creature that is smaller than your size category on a mechanical device that
 > utilizes blades or spikes, or torture a bound creature of any size with a knife. The creature must
-> remain alive for the duration, and must die within 1 minute of the obedience's end. Gain a +4
-> profane bonus on saves against illusions and a +4 profane bonus to AC against traps that inflict
-> slashing damage.
+> remain alive for the duration, and must die within 1 minute of the obedience's end. If no suitable
+> victim is available, you can instead carefully carve labyrinthine patterns into your flesh with a
+> knife while offering prayers to Andirifkhu, taking 1 point of damage per Hit Die you have as part
+> of this variant obedience. Gain a +4 profane bonus on saves against illusions and a +4 profane
+> bonus to AC against traps that inflict slashing damage.
 >
 > ### Boons: Evangelist
 >

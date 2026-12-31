@@ -33,6 +33,8 @@ The Bracers of the Immortal Hunt claim to have been gifted by [Erastil](ref/fait
 favored Ulfen hunter millennia ago. They are stoic and steadfast in their decisions, regarding only
 the noblest of hunters as deserving of their attention.
 
+This is a [transcendent artifact](ref/rule/transcendent-artifacts).
+
 **Transcendent Power:** The Bracers of the Immortal Hunt seek an owner dedicated to the relentless
 pursuit and defeat of mythic beasts that pose a threat to settled lands. A non-mythic wearer deemed
 worthy by the Bracers of the Immortal Hunt can gain great power from this noble item.

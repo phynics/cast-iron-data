@@ -27,3 +27,7 @@ These dreadful devices are large, stylized iron coffins lined with sharp spikes 
 execute unfortunate victims. When a Small or Medium creature is forced within the iron maiden and
 the spiked doors are slammed shut, the creature is impaled on all sides by the iron spikes,
 immediately taking 3d6 points of piercing damage.
+
+Engaging in torture is ultimately nothing more than a sadistic means to control another person. Each
+act of torture shifts the torturer's alignment one step toward evil, and it counts as a willful evil
+act for the purpose of effects like [atonement](ref/spell/atonement).

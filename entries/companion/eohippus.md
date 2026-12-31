@@ -38,3 +38,6 @@ Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/um
 ::: statblock
 Ability Scores: Dex +2, Con +2
 :::
+
+A Small [paladin](ref/class/paladin) can select a capybara, eohippus, reindeer, or wolfdog as a
+bonded mount.

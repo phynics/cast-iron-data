@@ -38,3 +38,6 @@ The putrefying essence of a [violet fungus](ref/monster/violet-fungus) must be h
 care from a living specimen and processed quickly before it loses potency. Numerous kinds of
 subterranean creatures harvest this toxin to help them in their hunts for food, and they coat their
 weapons in the poison to help defend their underground settlements.
+
+A DC 25 Craft (alchemy) check and 250 gp worth of reagents can preserve the venom somewhat, although
+the procedure dilutes it significantly.

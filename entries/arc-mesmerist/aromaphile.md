@@ -34,6 +34,8 @@ trades = [
 ]
 +++
 
+The following racial archetypes are available to [ghorans](ref/race/ghoran).
+
 Rather than employ the baleful glares of the typical mesmerist, aromaphiles hypnotize others using
 an array of sickeningly sweet scents developed from their unique ghoran physiology.
 

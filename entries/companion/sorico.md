@@ -42,3 +42,5 @@ Attack: bite (1d6), 2 claws (1d6)
 Ability Scores: Str +4, Dex +2, Con +2
 Special Attacks: dust cloud
 :::
+
+A kasatha druid can take this animal as an animal companion or use its form for wild shape.

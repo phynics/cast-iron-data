@@ -36,10 +36,17 @@ kind = "none"
 
 ## Deific/Fiendish Obedience
 
+> _[Deific Obedience](ref/feat/deific-obedience):_\
 > Heat an iron bar, tool, or weapon in an open flame while speaking prayers to Moloch. At the end of
 > this time, snuff the fire with your hand or let the fire burn your flesh before extinguishing it
 > (taking 1 point of fire damage). You gain a +4 profane bonus on saving throws against fire
 > effects.
+>
+> _[Fiendish Obedience](ref/feat/fiendish-obedience) (Book of the Damned pg 78):_\
+> Build a small fire, and then alternate between holding your weapon's damaging end into the flames
+> and performing martial drills with its glowing blade. Utter devotions to Moloch - the General of
+> Hell and Lord of the Sixth - and swear your blade to the defense of Hell now and in all lives
+> beyond. Gain a +2 profane bonus to your CMD.
 
 ### Boons - [Deific Obedience](ref/feat/deific-obedience)
 

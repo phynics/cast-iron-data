@@ -27,6 +27,8 @@ is irrelevant to the type and amount of damage it causes. A stitched sling canno
 ammunition unless the thread or cord holding the cup closed is cut open (a full-round action that
 provokes attacks of opportunity).
 
+It counts as a halfling weapon for the weapon familiarity halfling racial trait.
+
 ::: statblock
 Cost: -
 Weight: 1 lb.

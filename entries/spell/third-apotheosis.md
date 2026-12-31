@@ -30,6 +30,10 @@ summary = { text = "Ritual permanently makes the caster a half-fiend. A quest mu
 
 ### Effect
 
+Different rituals exist for all forms of fiends, from demons to devils, kytons to oni, and divs to
+qlippoth. The mechanics for each ritual are similar, but once a character begins the transformation
+into a specific type of fiend, the next three steps must all build upon that fiendish race.
+
 At some point after the primary caster contacts her fiendish patron (typically after she succeeds at
 the [second ritual](ref/spell/second-apotheosis), but sometimes before), the fiend sends the primary
 caster a vision of a task she must complete (such as freeing a bound evil outsider from a Material
