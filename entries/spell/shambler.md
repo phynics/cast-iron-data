@@ -45,7 +45,7 @@ Effect: three or more shambling mounds, no two of which can be more than 30 ft. 
 Subschool: creation
 :::
 
-The shambler spell creates 1d4+2 shambling mounds with the advanced template. The creatures
+The shambler spell creates 1d4+2 [shambling mounds](ref/monster/shambling-mound) with the [advanced template](ref/template/advanced). The creatures
 willingly aid you in combat or battle, perform a specific mission, or serve as bodyguards. The
 creatures remain with you for 7 days unless you dismiss them. If the shamblers are created only for
 guard duty, however, the duration of the spell is 7 months. In this case, the shamblers can only be

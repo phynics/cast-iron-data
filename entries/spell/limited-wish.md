@@ -24,7 +24,7 @@ casting_time = "1 standard action"
 components = "V, S, M (diamond worth 1,500 gp)"
 range = "see text"
 effects = [
-  { label = "Effect", value = "see text" },
+  { label = "Target, Effect, or Area", value = "see text" },
 ]
 duration = "see text"
 saving_throw = "none, see text"
@@ -42,7 +42,7 @@ Range: see text
 Duration: see text
 Saving throw: none, see text
 Spell resistance: yes
-Effect: see text
+Target, Effect, or Area: see text
 :::
 
 A limited wish lets you create nearly any type of effect. For example, a limited wish can do any of

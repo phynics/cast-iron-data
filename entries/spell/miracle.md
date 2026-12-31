@@ -22,7 +22,7 @@ casting_time = "1 standard action"
 components = "V, S; see text"
 range = "see text"
 effects = [
-  { label = "Effect", value = "see text" },
+  { label = "Target, Effect, or Area", value = "see text" },
 ]
 duration = "see text"
 saving_throw = "see text"
@@ -40,7 +40,7 @@ Range: see text
 Duration: see text
 Saving throw: see text
 Spell resistance: yes
-Effect: see text
+Target, Effect, or Area: see text
 :::
 
 You don't so much cast a miracle as request one. You state what you would like to have happen and
