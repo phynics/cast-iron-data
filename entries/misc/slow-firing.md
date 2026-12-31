@@ -14,7 +14,5 @@ page = "20"
 kind = "none"
 +++
 
-Some weapons have special features in addition to those noted in their descriptions.
-
 **Slow-Firing:** A slow-firing weapon requires a full-round action to use, and thus cannot be used
 to make iterative attacks.
