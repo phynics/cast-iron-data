@@ -22,7 +22,8 @@ end of its toothy snout._
 ::: statblock
 Base CR: 4
 Size: small
-Race: le dragon (air)
+Alignment: lawful evil
+Type: dragon (air)
 Hit Dice: 5d12
 Speed: 40 ft., swim 40 ft.
 Ability Scores: Str 13, Dex 14, Con 13, Int 10, Wis 11, Cha 10

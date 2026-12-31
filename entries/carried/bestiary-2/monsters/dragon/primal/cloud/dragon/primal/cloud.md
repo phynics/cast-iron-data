@@ -22,7 +22,8 @@ but filled with sharp teeth._
 ::: statblock
 Base CR: 5
 Size: small
-Race: cn dragon (air, extraplanar)
+Alignment: chaotic neutral
+Type: dragon (air, extraplanar)
 Hit Dice: 6d12
 Speed: 40 ft., swim 40 ft.
 Ability Scores: Str 10, Dex 13, Con 13, Int 10, Wis 14, Cha 13

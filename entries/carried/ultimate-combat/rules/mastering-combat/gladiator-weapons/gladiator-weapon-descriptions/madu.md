@@ -11,7 +11,7 @@ provenance = [
 [fields]
 kind = "item"
 category = "Weapons"
-price = "40 gp"
+price = "40 gp (leather), 50 gp (steel)"
 weight = "5 lbs. (leather), 6 lbs. (steel)"
 attributes = [
   { label = "Weapon Class", value = "Light Melee Weapons" },
@@ -25,7 +25,7 @@ attributes = [
 +++
 
 ::: statblock
-Price: 40 gp
+Price: 40 gp (leather), 50 gp (steel)
 Weight: 5 lbs. (leather), 6 lbs. (steel)
 Weapon Class: Light Melee Weapons
 Special: performance
@@ -42,5 +42,5 @@ defensively with a –2 penalty instead of the normal –4, and your attack pena
 Expertise improves by +1 (minimum –1 penalty). You cannot hold anything else in the hand that bears
 a madu. If you are not proficient with the madu, treat it as a light spiked shield.
 
-_Sources differ on the price of a steel madu: Ultimate Combat prints 40 gp, Ultimate Equipment 50
-gp._
+_Sources differ on the price of a steel madu: Ultimate Combat prints 40 gp, Ultimate Equipment and
+the Archives of Nethys 50 gp._

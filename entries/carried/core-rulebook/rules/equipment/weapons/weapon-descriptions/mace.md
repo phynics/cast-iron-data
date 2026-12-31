@@ -39,3 +39,5 @@ Weapon\: Dmg (T): 1d3 (light), 1d4 (heavy)
 :::
 
 A mace is made up of an ornate metal head attached to a simple wooden or metal shaft.
+
+A heavy mace has a larger head and a longer handle than a normal mace.

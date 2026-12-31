@@ -22,7 +22,8 @@ stones as it stalks forth._
 ::: statblock
 Base CR: 6
 Size: small
-Race: ce dragon (earth)
+Alignment: chaotic evil
+Type: dragon (earth)
 Hit Dice: 7d12
 Speed: 40 ft, burrow 20 ft., climb 30 ft.
 Ability Scores: Str 15, Dex 14, Con 14, Int 10, Wis 11, Cha 10

@@ -162,5 +162,5 @@ CR: 10
 **hp** 42 each
 :::
 
-_Sources differ on the hit points of a ratfolk: the Monster Codex prints 8 for these encounters, the
-Bestiary 3 ratfolk has 4._
+_Sources differ on the hit points of a ratfolk: the Monster Codex prints 8 for the Ratfolk (12) and
+Ratfolk (18) in these encounters, the Bestiary 3 ratfolk has 4._

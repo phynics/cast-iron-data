@@ -87,4 +87,4 @@ Construct, creator must be caster level 16th, _antimagic field, discern location
 limited wish, shield, symbol of stunning._
 
 _Sources differ on the stone golem guardian manual: the Core Rulebook prints shield and caster level
-16th, Ultimate Equipment shield other and caster level 14th._
+16th, Ultimate Equipment and the Archives of Nethys shield other and caster level 14th._

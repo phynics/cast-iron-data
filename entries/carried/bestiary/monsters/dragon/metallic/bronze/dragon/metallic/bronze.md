@@ -22,7 +22,8 @@ mottled blue._
 ::: statblock
 Base CR: 5
 Size: small
-Race: lg dragon (water)
+Alignment: lawful good
+Type: dragon (water)
 Hit Dice: 6d12
 Speed: 40 ft., swim 60 ft.
 Ability Scores: Str 13, Dex 14, Con 13, Int 14, Wis 15, Cha 14
