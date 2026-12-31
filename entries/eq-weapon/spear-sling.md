@@ -42,19 +42,3 @@ Special: see text
 Category: Ranged
 Proficiency: Martial
 :::
-
-### Composite Bows
-
-All composite bows are made with a particular strength rating (that is, each requires a minimum
-Strength modifier to use it with proficiency). If your Strength modifier is less than the strength
-rating of the composite bow, you can't effectively use it, so you take a -2 penalty on attacks with
-it. The default composite bow requires a Strength modifier of +0 or higher to use with proficiency.
-A composite bow can be made with a high strength rating to take advantage of an above-average
-Strength score; this feature allows you to add your Strength modifier on damage rolls, up to the
-maximum bonus indicated for the bow. Each point of Strength bonus granted by the bow adds 100 gp to
-its cost. If you have a negative modifier due to low Strength, apply it to damage rolls when you use
-a composite bow.
-
-::: statblock
-Cost: 150 gp (+1), 250 gp (+2), 350 gp (+3), 450 gp (+4), 550 gp (+5), 650 gp (+6), 750 gp (+7)
-:::

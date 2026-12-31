@@ -33,7 +33,7 @@ Damage: 8d6
 Critical: ×3
 Range: 300 ft.
 Type: B, P, and S
-Misfire: 1-2
+Misfire: 1
 Crew: 2
 Aim: 0
 Load: 2

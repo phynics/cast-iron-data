@@ -124,7 +124,7 @@ An ingenuity facet grants an AI insight into the construction and maintenance of
 and robot maintenance. This facet grants a +4 bonus on Disable Device checks, as well as the
 [Craft Technological Arms and Armor](ref/feat/craft-technological-arms-and-armor) and
 [Craft Technological Item](ref/feat/craft-technological-item) feats. While the AI controls a robot,
-this facet given the AI the ability to repair 3d8+15 points of damage to any robot it can touch
+this facet gives the AI the ability to repair 3d8+15 points of damage to any robot it can touch
 (including itself) as a full-round action at will, but only once per day for any given robot.
 
 ### Instinct Facet
