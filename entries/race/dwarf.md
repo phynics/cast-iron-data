@@ -131,7 +131,7 @@ appetites come closest to matching those of the dwarven ideal.
 **Alignment and Religion:** Dwarves are driven by honor and tradition. While they are often
 stereotyped as standoffish, they have a strong sense of friendship and justice, and those who win
 their trust understand that while they work hard, they play even harder - especially when good ale
-is involved. Most dwarves are lawful good.
+is involved. Most dwarves are lawful good. They prefer to worship deities whose tenets match these traits, and Torag is a favorite among dwarves, though Abadar and Gorum are common choices as well.
 
 **Adventurers:** Although dwarven adventurers are rare compared to humans, they can be found in most
 regions of the world. Dwarves often leave the confines of their redoubts to seek glory for their

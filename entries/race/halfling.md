@@ -138,7 +138,7 @@ in a world dominated by races twice as large as themselves, they have come to gr
 that sometimes they need to scrape and scrounge for survival. Most halflings are neutral as a
 result. Though they usually make a show of respecting the laws and endorsing the prejudices of their
 communities, halflings place an even greater emphasis on the innate common sense of the individual.
-When a halfling disagrees with society at large, he will do what he thinks is best.
+When a halfling disagrees with society at large, he will do what he thinks is best. Halflings favor gods that encourage small, tight-knit communities, be they for good (like Erastil) or evil (like Norgorber).
 
 Always practical, halflings frequently worship the deity most favored by their larger and more
 powerful neighbors. The goddess of both luck and travel seems a natural fit for most halflings and

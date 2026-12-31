@@ -48,7 +48,6 @@ tasks that require Survival checks.
 |15|Gain a +2 bonus on all Fortitude saves against severe weather while moving up to half your overland speed, or gain a +4 bonus if you remain stationary. You may grant the same bonus to one other character for every 1 point by which your Survival check result exceeds 15.|
 |15|Keep from getting lost or avoid natural hazards, such as quicksand.|
 |15|Predict the weather up to 24 hours in advance. For every 5 points by which your Survival check result exceeds 15, you can predict the weather for one additional day in advance.|
-|20|Make a fire even without [flint and steel](ref/eq-misc/flint-and-steel) or other fire-making tools.|
 
 #### Follow Tracks
 
@@ -104,6 +103,7 @@ Apply only the largest modifier from the Poor Visibility category.
 
 ### Obscuring Tracks
 
+**Sources:** Heroes of the Wild pg 8\
 You can use Survival to make your tracks more difficult to follow. A successful DC 15 Survival check
 increases the DC of following your tracks by 4. You can move at only half speed while obscuring your
 tracks unless you increase the Survival check DC to do so by 5. If you're traveling in a group, for
@@ -115,7 +115,6 @@ cannot conceal the tracks of groups traveling with Gargantuan or larger creature
 
 Varies. A single Survival check may represent activity over the course of hours or a full day. A
 Survival check made to find tracks is at least a **full-round action**, and it may take even longer.
-Finding suitable materials to start a fire requires 10 minutes of effort.
 
 ### Try Again
 
@@ -151,6 +150,11 @@ washes away signs of passage. The Survival DC to track in such a situation start
 increases by 1 for every 10 minutes after the target has passed through (or by 1 for every minute in
 areas with a current).
 
+### Making a Fire
+
+**Sources:** Heroes of the Wild pg 8\
+It is possible to make a fire even without [flint and steel](ref/eq-misc/flint-and-steel) or other fire-making tools. Finding suitable materials to start a fire requires 10 minutes of effort and a successful DC 20 Survival check.
+
 ### Building Makeshift Tools and Structures
 
 **Sources:** Heroes of the Wild pg 8\
@@ -183,6 +187,7 @@ quality if used as an [improvised weapon](ref/misc/improvised-weapons).
 
 ### Snares and Simple Traps
 
+**Sources:** Heroes of the Wild pg 8\
 As a normal part of using a Survival check to get along in the wild, a character can make simple
 snares and deadfalls to trap small game. Though not as robust or dangerous as ranger traps or traps
 created using the Craft (traps) skill, simple traps and snares can also be used against prey that is

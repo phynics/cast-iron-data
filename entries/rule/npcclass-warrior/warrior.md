@@ -16,6 +16,8 @@ page = "450"
 kind = "none"
 +++
 
+**Alignment:** Any
+
 **Hit Die:** d10.
 
 ### Class Skills
