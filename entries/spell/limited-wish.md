@@ -56,7 +56,8 @@ the following things.
   opposition schools.
 - Duplicate any non-sorcerer/wizard spell of 4th level or lower, even if it belongs to one of your
   opposition schools.
-- Undo the harmful effects of many spells, such as or insanity.
+- Undo the harmful effects of many spells, such as [geas/quest](ref/spell/geas-quest) or
+  [insanity](ref/spell/insanity).
 - Produce any other effect whose power level is in line with the above effects, such as a single
   creature automatically hitting on its next attack or taking a -7 penalty on its next saving throw.
 

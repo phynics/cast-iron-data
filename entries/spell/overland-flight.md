@@ -39,8 +39,8 @@ effects = [
   { label = "Target", value = "you" },
 ]
 duration = "1 hour/level"
-saving_throw = "Will negates (harmless)"
-spell_resistance = "yes (harmless)"
+saving_throw = "none"
+spell_resistance = "no"
 +++
 
 ::: statblock
@@ -52,8 +52,8 @@ Casting time: 1 standard action
 Components: V, S
 Range: personal
 Duration: 1 hour/level
-Saving throw: Will negates (harmless)
-Spell resistance: yes (harmless)
+Saving throw: none
+Spell resistance: no
 Target: you
 :::
 

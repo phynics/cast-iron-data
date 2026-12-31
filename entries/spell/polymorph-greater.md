@@ -49,7 +49,7 @@ Subschool: polymorph
 :::
 
 This spell functions as [polymorph](ref/spell/polymorph) except that it allows the creature to take
-on the form of a dragon or plant creature. If you use this spell to cause the target to take on the
+on the form of a dragon, magical beast, or plant creature. If you use this spell to cause the target to take on the
 form of an animal or magical beast, it functions as [beast shape IV](ref/spell/beast-shape-4). If
 the form is that of an elemental, the spell functions as
 [elemental body III](ref/spell/elemental-body-3). If the form is that of a humanoid, the spell

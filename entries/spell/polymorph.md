@@ -54,7 +54,7 @@ This spell transforms a willing creature into an animal, humanoid or elemental o
 spell has no effect on unwilling creatures, nor can the creature being targeted by this spell
 influence the new form assumed (apart from conveying its wishes, if any, to you verbally).
 
-If you use this spell to cause the target to take on the form of an animal or magical beast, the
+If you use this spell to cause the target to take on the form of an animal, the
 spell functions as [beast shape II](ref/spell/beast-shape-2). If the form is that of an elemental,
 the spell functions as [elemental body I](ref/spell/elemental-body-1). If the form is that of a
 humanoid, the spell functions as [alter self](ref/spell/alter-self). The subject may choose to

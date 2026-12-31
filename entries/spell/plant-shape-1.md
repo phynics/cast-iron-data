@@ -48,7 +48,7 @@ Target: you
 Subschool: polymorph
 :::
 
-When you cast this spell you can assume the form of any Small or Medium creature of the plant type.
+When you cast this spell you can assume the form of any Small or Medium creature of the [plant type](ref/type/plant).
 If the form you assume has any of the following abilities, you gain the listed ability:
 [darkvision](ref/rule/darkvision) 60 feet, [low-light vision](ref/rule/low-light-vision), constrict,
 grab, and poison. If the form you assume does not possess the ability to move, your speed is reduced
