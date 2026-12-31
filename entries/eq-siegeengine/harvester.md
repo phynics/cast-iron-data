@@ -40,7 +40,7 @@ Type: S
 Crew: 4
 Aim: 0
 Load: 0
-Speed: 0 ft.
+Speed: 15 ft.
 Category: Close Assault
 Proficiency: Siege Engine
 :::
