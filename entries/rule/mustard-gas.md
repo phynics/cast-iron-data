@@ -11,9 +11,9 @@ page = "67"
 kind = "none"
 +++
 
-Mustard gas is normally deployed via [gas cylinders](ref/eq-weapon/gas-cylinder) or [chemical
-grenades](ref/eq-weapon/m1917-chemical-grenade). A cloud of mustard gas obscures vision like _[fog
-cloud](ref/spell/fog-cloud)_ and looks like a bank of fog, except that its vapors are
+Mustard gas is normally deployed via [gas cylinders](ref/eq-weapon/gas-cylinder) or
+[chemical grenades](ref/eq-weapon/m1917-chemical-grenade). A cloud of mustard gas obscures vision
+like _[fog cloud](ref/spell/fog-cloud)_ and looks like a bank of fog, except that its vapors are
 yellowish-brown.
 
 Living creatures within a cloud of mustard gas take 3d6 points of acid damage when first exposed to

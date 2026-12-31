@@ -12,12 +12,12 @@ kind = "none"
 +++
 
 Transcendent artifacts grant mythic power to non-mythic creatures. They are intelligent minor or
-major artifacts and have all the normal qualities of both [intelligent
-items](ref/rule/intelligent-items) and artifacts. At minimum, a transcendent artifact has the
-transcendent power feature. Some have additional powers or a [special
-purpose](ref/rule/special-purpose-items). As with all intelligent items, using a transcendent
-artifact comes with attendant risks: the artifact might assert control over its possessor or deny
-use of its abilities if it is dissatisfied.
+major artifacts and have all the normal qualities of both
+[intelligent items](ref/rule/intelligent-items) and artifacts. At minimum, a transcendent artifact
+has the transcendent power feature. Some have additional powers or a
+[special purpose](ref/rule/special-purpose-items). As with all intelligent items, using a
+transcendent artifact comes with attendant risks: the artifact might assert control over its
+possessor or deny use of its abilities if it is dissatisfied.
 
 **Transcendent Power:** When borne by a creature that meets the item's standard of merit, an
 artifact with this feature grants one or more tiers from a specific mythic path. If the possessor

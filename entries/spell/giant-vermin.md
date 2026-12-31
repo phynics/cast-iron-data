@@ -47,13 +47,12 @@ Spell resistance: yes
 Targets: 1 or more vermin, no two of which can be more than 30 ft. apart
 :::
 
-You turn a number of normal-sized centipedes, scorpions, or spiders into their giant counterparts (see
-[giant centipede](ref/monster/centipede-giant-centipede),
+You turn a number of normal-sized centipedes, scorpions, or spiders into their giant counterparts
+(see [giant centipede](ref/monster/centipede-giant-centipede),
 [giant scorpion](ref/monster/scorpion-giant-scorpion), and
-[giant spider](ref/monster/spider-giant-spider)).
-Only one type of vermin can be transmuted (so a single casting cannot affect both a centipede and a
-spider). The number of vermin which can be affected by this spell depends on your caster level, as
-noted on the table below.
+[giant spider](ref/monster/spider-giant-spider)). Only one type of vermin can be transmuted (so a
+single casting cannot affect both a centipede and a spider). The number of vermin which can be
+affected by this spell depends on your caster level, as noted on the table below.
 
 Giant vermin created by this spell do not attempt to harm you, but your control of such creatures is
 limited to simple commands ("Attack," "Defend," "Stop," and so forth). Orders to attack a certain

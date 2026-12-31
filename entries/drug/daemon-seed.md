@@ -29,8 +29,8 @@ resilience. The one skill that gains a heightened effect is random and varies fr
 there is no way to tell in advance which skill a particular dose will affect most.
 
 Usually the drug has no side effects, but when it does, they are debilitating. Sold openly in
-certain cities on Abaddon - and illicitly in the City of Brass and in Norgorber's domain below Axis -
-the drug is banned on other planes by most authorities due to the defilement and destruction of
-souls it facilitates. Daemons are immune to the negative effects of daemon seed and cannot become
+certain cities on Abaddon - and illicitly in the City of Brass and in Norgorber's domain below
+Axis - the drug is banned on other planes by most authorities due to the defilement and destruction
+of souls it facilitates. Daemons are immune to the negative effects of daemon seed and cannot become
 addicted to it. Further information on [drugs and addiction](ref/rule/drugs-and-addiction) is
 presented in the GameMastery Guide.

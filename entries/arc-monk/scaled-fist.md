@@ -53,10 +53,10 @@ A scaled fist adds [Dragon Style](ref/feat/dragon-style) and
 [Disheartening Display](ref/feat/disheartening-display), [Dragon Roar](ref/feat/dragon-roar) and
 [Shatter Defenses](ref/feat/shatter-defenses).
 
-A scaled fist can also add the [Linnorm Style](ref/feat/linnorm-style), [Tatzlwyrm Claw
-Style](ref/feat/tatzlwyrm-claw-style) and [Wyvern Fury Style](ref/feat/wyvern-fury-style) feats to
-his list of bonus feats, in place of Dragon Style, Dragon Ferocity and Dragon Roar (Legacy of
-Dragons pg 20).
+A scaled fist can also add the [Linnorm Style](ref/feat/linnorm-style),
+[Tatzlwyrm Claw Style](ref/feat/tatzlwyrm-claw-style) and
+[Wyvern Fury Style](ref/feat/wyvern-fury-style) feats to his list of bonus feats, in place of Dragon
+Style, Dragon Ferocity and Dragon Roar (Legacy of Dragons pg 20).
 
 This ability modifies bonus feats.
 

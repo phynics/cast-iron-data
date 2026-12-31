@@ -24,7 +24,8 @@ Weight: —
 
 **Frequency:** 1/round for 4 rounds
 
-**Effect:** 1d2 Dex damage and the target's skin turns bright blue until the Dex damage is completely healed
+**Effect:** 1d2 Dex damage and the target's skin turns bright blue until the Dex damage is
+completely healed
 
 **Cure:** 1 save
 

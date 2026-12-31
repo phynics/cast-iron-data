@@ -17,16 +17,16 @@ weapon_kind = "firearm"
 The device consists of a cumbersome backpack of two tanks and a swivel-mounted, handheld projection
 unit, or lance. When the device is aimed and a small hand lever depressed, a small gas burner
 ignites the oil, which is propelled forth in a blazing stream of intense flame. A flamethrower with
-full tanks can unleash up to 6 charges of ignited oil. It is a [modern
-firearm](ref/rule/modern-firearms).
+full tanks can unleash up to 6 charges of ignited oil. It is a
+[modern firearm](ref/rule/modern-firearms).
 
 When using a flamethrower, the wielder projects a 60-foot-long line of fire, attempting a separate
 attack roll against each creature within the line. Each attack roll takes a -2 penalty, and its
-attack damage cannot be modified by precision damage or damage-increasing feats such as [Vital
-Strike](ref/feat/vital-strike). Effects that grant concealment, such as fog or smoke, or the
-_[blur](ref/spell/blur)_, _[invisibility](ref/spell/invisibility)_, or _[mirror
-image](ref/spell/mirror-image)_ spells, do not foil this line attack. If any of the rolls threatens
-a critical hit, the wielder confirms the critical for that roll alone.
+attack damage cannot be modified by precision damage or damage-increasing feats such as
+[Vital Strike](ref/feat/vital-strike). Effects that grant concealment, such as fog or smoke, or the
+_[blur](ref/spell/blur)_, _[invisibility](ref/spell/invisibility)_, or
+_[mirror image](ref/spell/mirror-image)_ spells, do not foil this line attack. If any of the rolls
+threatens a critical hit, the wielder confirms the critical for that roll alone.
 
 All affected creatures take 4d6 points of damage, and any creature hit by the flaming stream must
 also succeed at a DC 20 Reflex save or catch fire, taking an additional 2d6 points of damage each

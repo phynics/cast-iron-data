@@ -26,8 +26,9 @@ another action to grant the gunner a +2 bonus on his next attack roll. Because o
 weight, a Maxim is often either mounted on a wheeled chassis with a gun shield for trench defensive
 use, or on the back of a horse-drawn wagon called a tachanka. Assuming a user can even lift the
 weapon, firing a Maxim M1910 machine gun that is not mounted imparts a -4 penalty on attack rolls
-and the recoil knocks the wielder prone. The Maxim M1910 is [automatic](ref/rule/modern-firearms#automatic)-fire only. The armored shield
-provides cover when firing the weapon from the prone position.
+and the recoil knocks the wielder prone. The Maxim M1910 is
+[automatic](ref/rule/modern-firearms#automatic)-fire only. The armored shield provides cover when
+firing the weapon from the prone position.
 
 ::: statblock
 Cost: 1,500 gp
