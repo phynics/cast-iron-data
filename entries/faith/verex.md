@@ -25,7 +25,7 @@ kind = "none"
 **Pantheon** Orc Deities\
 **Areas of Concern** Lust, pillage, plunder\
 **Domains** Chaos, [Charm](ref/domain/charm), Evil, Trickery\
-**Subdomains** Deception, [Lust](ref/domain/charm), Thievery\
+**Subdomains** Deception, Demon (Chaos), Demon (Evil), [Lust](ref/domain/charm), Thievery\
 **Favored Weapon** [Battleaxe](ref/eq-weapon/battleaxe)\
 **Symbol** Rat with gold coin\
 **Sacred Animal(s)** Dire rat\
