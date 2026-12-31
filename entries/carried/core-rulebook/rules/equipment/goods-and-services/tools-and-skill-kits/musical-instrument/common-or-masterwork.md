@@ -14,7 +14,7 @@ kind = "item"
 category = "Tools and Skill Kits"
 attributes = [
   { label = "Gear Type", value = "Tools and Skill Kits" },
-  { label = "Weight", value = "3 lbs.1" },
+  { label = "Weight", value = "3 lbs." },
   { label = "Masterwork: Price", value = "100 gp" },
   { label = "Common: Price", value = "5 gp" },
 ]
@@ -22,9 +22,11 @@ attributes = [
 
 ::: statblock
 Gear Type: Tools and Skill Kits
-Weight: 3 lbs.1
+Weight: 3 lbs.
 Masterwork\: Price: 100 gp
 Common\: Price: 5 gp
 :::
 
 A masterwork instrument grants a +2 circumstance bonus on Perform checks involving its use.
+
+A version of this item made for a Small character weighs one-quarter as much.

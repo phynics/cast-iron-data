@@ -19,7 +19,8 @@ family_page = true
 ::: statblock
 Base CR: 6
 Size: small
-Race: ce dragon (extraplanar)
+Alignment: chaotic evil
+Type: dragon (extraplanar)
 Hit Dice: 7d12
 Speed: 40 ft.
 Ability Scores: Str 13, Dex 14, Con 13, Int 14, Wis 15, Cha 14

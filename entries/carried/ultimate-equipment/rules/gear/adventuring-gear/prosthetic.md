@@ -12,17 +12,17 @@ provenance = [
 [fields]
 kind = "item"
 category = "Adventuring Gear"
-weight = "6 lbs.1"
+weight = "3 lbs. (arm), 2 lbs. (foot), 1 lb. (hand), 6 lbs. (leg)"
 attributes = [
   { label = "Gear Type", value = "Item" },
-  { label = "Price", value = "20 gp" },
+  { label = "Price", value = "10 gp (arm), 1 gp (foot), 1 gp (hand), 20 gp (leg)" },
 ]
 +++
 
 ::: statblock
-Weight: 6 lbs.1
+Weight: 3 lbs. (arm), 2 lbs. (foot), 1 lb. (hand), 6 lbs. (leg)
 Gear Type: Item
-Price: 20 gp
+Price: 10 gp (arm), 1 gp (foot), 1 gp (hand), 20 gp (leg)
 :::
 
 ## Type {#type}
@@ -31,7 +31,7 @@ Price: 20 gp
 | --- | --- | --- |
 |Arm|10 gp|3 lbs.|
 |Foot|1 gp|2 lbs.|
-|Hand|1 gp|1 lbs.|
+|Hand|1 gp|1 lb.|
 |Leg|20 gp|6 lbs.|
 
 ::: paragraph statline
@@ -43,3 +43,5 @@ Clever individuals have been known to create small compartments in their prosthe
 enough to hold very small objects. A prosthetic hand or foot can hold an item with negligible
 weight, while a prosthetic limb can hold up to 1 or 2 pounds.
 :::
+
+A version of this item made for a Small character weighs one-quarter as much.

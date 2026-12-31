@@ -10,8 +10,8 @@ provenance = [
 
 [fields]
 kind = "item"
-price = "7 gp"
-weight = "3 lbs."
+price = "15 gp (long lash), 1 gp (pounder), 3 gp (razored), 3 gp (spiked), 7 gp (sweeper)"
+weight = "1 lb. (long lash), 4 lbs. (pounder), 2 lbs. (razored), 2 lbs. (spiked), 3 lbs. (sweeper)"
 attributes = [
   { label = "Sweeper: Dmg (S)", value = "1d4" },
   { label = "Sweeper: Dmg (M)", value = "1d6" },
@@ -61,8 +61,8 @@ attributes = [
 +++
 
 ::: statblock
-Price: 7 gp
-Weight: 3 lbs.
+Price: 15 gp (long lash), 1 gp (pounder), 3 gp (razored), 3 gp (spiked), 7 gp (sweeper)
+Weight: 1 lb. (long lash), 4 lbs. (pounder), 2 lbs. (razored), 2 lbs. (spiked), 3 lbs. (sweeper)
 Sweeper\: Dmg (S): 1d4
 Sweeper\: Dmg (M): 1d6
 Sweeper\: Dmg (L): 1d8

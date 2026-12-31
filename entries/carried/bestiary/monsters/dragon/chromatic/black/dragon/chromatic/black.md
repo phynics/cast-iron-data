@@ -21,7 +21,8 @@ _Hissing green acid drips from the fanged maw of this black-scaled, horned drago
 ::: statblock
 Base CR: 3
 Size: tiny
-Race: ce dragon (water)
+Alignment: chaotic evil
+Type: dragon (water)
 Hit Dice: 4d12
 Speed: 60 ft., swim 60 ft.
 Ability Scores: Str 11, Dex 16, Con 13, Int 8, Wis 11, Cha 8
