@@ -78,7 +78,7 @@ title = "Spell-Like Abilities"
 Caster level: 20
 Concentration: +35
 Constant: freedom of movement
-Per day: 3/day: quickened circle of death (DC 31), waves of exhaustion
+Per day: 3/day: quickened circle of death (DC 31), empowered horrid wilting (DC 33), waves of exhaustion
 :::
 
 ### Statistics

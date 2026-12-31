@@ -103,6 +103,10 @@ Treasure: NPC gear (leather armor, light steel shield, rapier); [hand crossbow](
 themselves. Drow favor an insidious toxin that causes its victims to lapse into unconsciousness -
 this poison allows drow to capture slaves with great ease.
 
+[Drow poison](ref/eq-poison/drow-poison)—injury; save Fort DC 13; frequency 1/minute for 2 minutes;
+initial effect unconsciousness for 1 minute; secondary effect unconsciousness for 2d4 hours; cure 1
+save.
+
 ### Description
 
 Although related to the elves, the [drow](ref/race/drow) are a vile and evil cousin at best.
