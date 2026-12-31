@@ -91,6 +91,8 @@ Feats: [Improved Critical](ref/feat/improved-critical) (lance), [Improved Overru
 Skills: Handle Animal +9, Heal +6, Intimidate +10, Perception +15, Ride +15 (+17 to stay in the saddle), Sense Motive +10
 Languages: Common
 SQ: aura, code of conduct, divine bond (mount), [lay on hands](ref/ability/lay-on-hands) (8d6, 10/day), mercies ([fatigued](ref/mercy/fatigued), [frightened](ref/mercy/frightened), [paralyzed](ref/mercy/paralyzed), [shaken](ref/mercy/shaken), [staggered](ref/mercy/staggered))
+Combat Gear: potion of [haste](ref/spell/haste)
+Other Gear: +2 [full plate](ref/eq-armor/full-plate), +2 [heavy steel shield](ref/eq-armor/heavy-steel-shield), +1 [heavy mace](ref/eq-weapon/heavy-mace), +1 holy [lance](ref/eq-weapon/lance), [amulet of natural armor +1](ref/magic-wondrous/amulet-of-natural-armor-1), [belt of physical might +2](ref/magic-wondrous/belt-of-physical-might-2) (Str, Con), [cloak of resistance +2](ref/magic-wondrous/cloak-of-resistance-2), [ring of protection +1](ref/magic-ring/ring-of-protection-1), full plate barding, [military saddle](ref/eq-misc/military-saddle), 3,288 gp
 :::
 
 ### Description
