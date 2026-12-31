@@ -27,10 +27,27 @@ character begins play with an outfit worth 10 gp or less. For characters above 1
 
 |Class|Starting Wealth|Average|
 | --- | --- | --- |
-|Arcanist, Druid, Psychic, Sorcerer, Spiritualist, Summoner, Wizard|2d6 × 10 gp|70 gp|
-|Alchemist, Barbarian, Bard, Bloodrager, Brawler, Investigator, Mesmerist, Monk, Oracle, Shaman, Shifter, Skald, Witch|3d6 × 10 gp|105 gp|
-|Cleric, Hunter, Inquisitor, Magus, Medium, Ninja, Occultist, Rouge|4d6 × 10 gp|140 gp|
-|Antipaladin, Cavalier, Gunslinger, Fighter, Paladin, Ranger, Samurai, Slayer, Swashbuckler, Vigilante, Warpriest|5d6 × 10 gp|175 gp|
+|Barbarian|3d6 × 10 gp|105 gp|
+|Bard|3d6 × 10 gp|105 gp|
+|Cleric|4d6 × 10 gp|140 gp|
+|Druid|2d6 × 10 gp|70 gp|
+|Fighter|5d6 × 10 gp|175 gp|
+|Monk|1d6 × 10 gp|35 gp|
+|Paladin|5d6 × 10 gp|175 gp|
+|Ranger|5d6 × 10 gp|175 gp|
+|Rogue|4d6 × 10 gp|140 gp|
+|Sorcerer|2d6 × 10 gp|70 gp|
+|Wizard|2d6 × 10 gp|70 gp|
+
+Classes from later books:
+
+|Class|Starting Wealth|Average|
+| --- | --- | --- |
+|Kineticist|1d6 × 10 gp|35 gp|
+|Arcanist, Psychic, Spiritualist, Summoner|2d6 × 10 gp|70 gp|
+|Alchemist, Bloodrager, Brawler, Investigator, Mesmerist, Oracle, Shaman, Shifter, Skald, Witch|3d6 × 10 gp|105 gp|
+|Hunter, Inquisitor, Magus, Medium, Ninja, Occultist|4d6 × 10 gp|140 gp|
+|Antipaladin, Cavalier, Gunslinger, Samurai, Slayer, Swashbuckler, Vigilante, Warpriest|5d6 × 10 gp|175 gp|
 
 ### Coins
 

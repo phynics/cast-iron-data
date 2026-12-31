@@ -58,3 +58,7 @@ spiritual weapon, except they can attack different targets and deal physical dam
 piercing, or slashing, according to the weapon the spirit wields) instead of force damage. Like
 creatures conjured with a summon monster spell, your ancestors are not harmed if these
 manifestations are destroyed.
+
+Normally, only dwarves may learn or prepare this spell, though spellcasters of other races with
+strong ties to their ancestors, or special individuals who greatly honor dwarven ancestors, may
+sometimes be granted the ability to call upon these magics.

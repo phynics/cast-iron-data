@@ -24,7 +24,7 @@ levels = [
   { class = "Wizard", level = 6 },
 ]
 casting_time = "1 standard action"
-components = "V, S, F (a bit of fur, a piece of amber, glass, or a crystal rod; plus one silver pin per caster level)"
+components = "V, S, F (a bit of fur; a piece of amber, glass, or a crystal rod; plus one silver pin per caster level)"
 range = "long (400 ft. + 40 ft./level)"
 effects = [
   { label = "Targets", value = "one primary target, plus one secondary target/level (each of which must be within 30 ft. of the primary target)" },
@@ -41,7 +41,7 @@ School: evocation
 Level: 6: Arcanist, Magus, Occultist, Sorcerer, Wizard\
 7: Witch
 Casting time: 1 standard action
-Components: V, S, F (a bit of fur, a piece of amber, glass, or a crystal rod; plus one silver pin per caster level)
+Components: V, S, F (a bit of fur; a piece of amber, glass, or a crystal rod; plus one silver pin per caster level)
 Range: long (400 ft. + 40 ft./level)
 Duration: instantaneous
 Saving throw: Reflex half

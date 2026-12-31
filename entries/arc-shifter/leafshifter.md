@@ -29,6 +29,8 @@ trades = [
 ]
 +++
 
+The following racial archetypes are available to [ghorans](ref/race/ghoran).
+
 Rather than assume aspects taken from the traits of natural animals, a leafshifter transforms into
 plant-animal hybrids that resemble [living topiaries](ref/monster/living-topiary). This affords the
 leafshifter the savage power of the animal kingdom while also granting her the strength and

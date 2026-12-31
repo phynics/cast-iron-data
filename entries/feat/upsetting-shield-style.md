@@ -28,3 +28,6 @@ shield, and you can use the buckler in conjunction with any feats or abilities t
 to light shields. While using this style, whenever you successfully deal damage to an opponent with
 a shield bash using your buckler, that opponent takes a -2 penalty on all attack rolls made against
 you until the start of your next turn.
+
+These styles can be used only while wielding a shield that satisfies the feat's shield proficiency
+prerequisite.

@@ -32,3 +32,6 @@ you are also considered to have a free hand). This feat acts as the
 [Improved Unarmed Strike](ref/feat/improved-unarmed-strike) feat for the purpose of satisfying the
 prerequisites of the [Deflect Arrows](ref/feat/deflect-arrows) and
 [Snatch Arrows](ref/feat/snatch-arrows) feats.
+
+These styles can be used only while wielding a shield that satisfies the feat's shield proficiency
+prerequisite.

@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "mythic-adventures"
-page = "174"
+page = "176"
 
 [fields]
 kind = "none"

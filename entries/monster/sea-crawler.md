@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-121-the-lost-outpost"
-page = "84"
+page = "83"
 
 [fields]
 kind = "creature"

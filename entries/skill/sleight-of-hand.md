@@ -54,17 +54,14 @@ bonus on the check.
 
 Drawing a hidden weapon is a **standard action** and doesn't provoke an attack of opportunity.
 
-A successful DC 20 Sleight of Hand check allows you to unobtrusively draw a weapon or other object
-no larger or longer than a light weapon (which includes potions, but not wands or alchemist bombs).
-Observers can notice you drawing the item as normal with opposed Perception checks. Creatures
-carefully observing you gain a +4 bonus on this Perception check.
-
 If you try to take something from a creature, you must make a DC 20 Sleight of Hand check. The
 opponent makes a Perception check to detect the attempt, opposed by the Sleight of Hand check result
 you achieved when you tried to grab the item. An opponent who succeeds on this check notices the
 attempt, regardless of whether you got the item. You cannot use this skill to take an object from
-another creature during combat if the creature is aware of your presence. (You can use the
-[steal](ref/rule/steal) combat maneuver for that purpose.)
+another creature during combat if the creature is aware of your presence.
+
+To take an object in combat, use the [steal](ref/rule/steal) combat maneuver (_Advanced Player's
+Guide_).
 
 You can also use Sleight of Hand to entertain an audience as though you were using the
 [Perform](ref/skill/perform-any) skill. In such a case, your "act" encompasses elements of
@@ -95,6 +92,14 @@ body.
 ### Special
 
 If you have the [Deft Hands](ref/feat/deft-hands) feat, you get a bonus on Sleight of Hand checks.
+
+### Palm Weapon
+
+**Sources:** Spymaster's Handbook pg 9\
+A successful DC 20 Sleight of Hand check allows you to unobtrusively draw a weapon or other object
+no larger or longer than a light weapon (which includes potions, but not wands or alchemist bombs).
+Observers can notice you drawing the item as normal with opposed Perception checks. Creatures
+carefully observing you gain a +4 bonus on this Perception check.
 
 ### Unchained Rogue Skill Unlocks
 

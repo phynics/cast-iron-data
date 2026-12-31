@@ -49,9 +49,11 @@ title = "Charisma"
 ### Abilities and Spellcasting
 
 The ability that governs [bonus spells](ref/rule/determine-bonuses) depends on what type of
-spellcaster your character is: **Intelligence** for alchemists, arcanists, investigators, magi,
-occultists, psychics, witches, and wizards; **Wisdom** for clerics, druids, hunters, inquisitors,
-oracles, rangers, shamans, spiritualists, and warpriests; and **Charisma** for bards, bloodragers,
-mediums, mesmerists, paladins, skalds, sorcerers, and summoners. In addition to having a high
-ability score, a spellcaster must be of a high enough class level to be able to cast spells or use
-spell slots of a given spell level.
+spellcaster your character is: Intelligence for wizards; Wisdom for clerics, druids, and rangers;
+and Charisma for bards, paladins, and sorcerers. In addition to having a high ability score, a
+spellcaster must be of a high enough class level to be able to cast spells or use spell slots of a
+given spell level. See the class descriptions for details.
+
+Classes from later books: Intelligence for alchemists, arcanists, investigators, magi, occultists,
+psychics, and witches; Wisdom for hunters, inquisitors, shamans, spiritualists, and warpriests; and
+Charisma for bloodragers, mediums, mesmerists, oracles, skalds, and summoners.

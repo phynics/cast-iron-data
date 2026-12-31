@@ -36,3 +36,5 @@ Cost: 150 gp
 :::
 
 [Fleshwarper](ref/feat/fleshwarper), Craft (alchemy) 8 ranks; Heal DC 16; **Elixir Cost** 150 gp
+
+This fleshcraft is available only in elixir form and cannot be created as a graft.

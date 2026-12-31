@@ -24,7 +24,7 @@ levels = [
   { class = "Warpriest", level = 6 },
 ]
 casting_time = "10 minutes"
-components = "V, S, M (powdered diamond worth 200 gp)"
+components = "V, S, M (incense sprinkled with powdered diamond worth at least 400 gp)"
 range = "touch"
 effects = [
   { label = "Target or Area", value = "object touched or up to 5 sq. ft./level" },
@@ -40,7 +40,7 @@ title = "Spell statistics"
 School: abjuration
 Level: 6: Cleric, Inquisitor, Oracle, Warpriest
 Casting time: 10 minutes
-Components: V, S, M (powdered diamond worth 200 gp)
+Components: V, S, M (incense sprinkled with powdered diamond worth at least 400 gp)
 Range: touch
 Target or Area: object touched or up to 5 sq. ft./level
 Duration: permanent until discharged (D)

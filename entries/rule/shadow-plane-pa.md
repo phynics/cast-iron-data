@@ -93,3 +93,17 @@ The ambient lighting on the Shadow Plane is dim illumination, regardless of whet
 or indoors. The source of this dim light is never apparent and seems to shift and change. Light
 sources from mundane and magical sources alike can brighten this illumination but their ranges are
 halved. Magical darkness effects reduce illumination levels normally.
+
+### Voidboils (CR 2, 5, or 12)
+
+Due to the plane's proximity to the Negative Energy Plane, portions of the Shadow Plane occasionally
+erupt with gouts of what appears to be black lightning and fire that tear through the planar fabric
+itself. Sometimes, a voidboil can be predicted by tumorlike growths that rapidly buckle the land
+around them and vent small sprays of negative energy (a creature that succeeds at a DC 20 Knowledge
+\[planes\] check has 1d4 rounds to prepare for the eruption), but just as often they are sudden
+outbursts with no warning. A typical voidboil sprays negative energy in a 30-foot-radius burst from
+its point of origin. A creature can avoid the spray of energy with a successful DC 16 Reflex save;
+those caught within the burst take 6d6 points of negative energy damage (CR 5). Smaller voidboils
+(CR 2) deal only 2d6 points of damage in a 20-foot-radius burst (Reflex DC 12 negates), while
+particularly large or potent voidboils (CR 8) can deal up to 10d6 points of damage in a
+60-foot-radius burst (Reflex DC 22 half) and persist for 1d6 rounds.

@@ -29,6 +29,15 @@ magic and developing protective measures against these ancient threats\
 agents trafficking black-market Thassilonian artifacts\
 **Rivals:** none
 
+### Earning Affiliation
+
+**Example Affiliation Encounter:** As a result of the Cyphermages' increasing openness, one need
+only visit an established Cypher Lodge or contact one of the organization's members to earn
+affiliation with the group. Of course, whether or not the Cyphermages accept new affiliations
+depends on the nature of the request - a Cyphermage who gets the idea that a candidate is more
+interested in awakening a slumbering runelord than helping to prepare against such an event is
+unlikely to grant access to the society's secrets!
+
 ### Associated Concepts
 
 **Prestige Classes:** [Cyphermage](ref/pclass/cyphermage)

@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "lost-treasures"
+page = "54"
 
 [fields]
 kind = "class_option"

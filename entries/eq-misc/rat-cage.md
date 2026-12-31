@@ -30,3 +30,7 @@ cage, and set the crucible's fuel alight. In 1d10 rounds, the increasing heat ca
 gnaw and dig their way through the victim's abdomen to escape, dealing 1 point of piercing damage
 per rat each round. A victim can wiggle free of a rat cage with a successful DC 20 Escape Artist
 check, though some of the voracious vermin may continue their consumption in subsequent rounds.
+
+Engaging in torture is ultimately nothing more than a sadistic means to control another person. Each
+act of torture shifts the torturer's alignment one step toward evil, and it counts as a willful evil
+act for the purpose of effects like [atonement](ref/spell/atonement).

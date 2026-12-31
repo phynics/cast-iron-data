@@ -11,10 +11,10 @@ publication = "alchemy-manual"
 page = "30"
 [[sources]]
 publication = "ultimate-equipment"
-page = "107"
+page = "106, 107"
 [[sources]]
 publication = "core-rulebook"
-page = "158"
+page = "158, 160"
 
 [fields]
 kind = "item"

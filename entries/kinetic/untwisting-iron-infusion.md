@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "martial-arts-handbook"
-page = "30"
+page = "29"
 
 [fields]
 kind = "class_option"

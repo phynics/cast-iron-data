@@ -114,6 +114,9 @@ times per day equal to 3 + your Wisdom modifier.
 
 ## Leshy Subdomain {#sec-leshy-subdomain}
 
+The leshy subdomain is available to non-leshy druids as well as clerics who worship a deity that
+grants it.
+
 You have a strong connection to these little manifestations of nature spirits.
 
 **Associated Domain:** Plant.

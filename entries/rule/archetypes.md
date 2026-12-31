@@ -75,3 +75,8 @@ given moment. Allowing players to remake characters in light of newly adopted ru
 on occasion, but GMs shouldn't feel like they're being unfair or breaking any rule by not allowing
 players to rebuild characters or by disallowing certain options. While the GM should always strive
 to help players run the characters they want, ultimately she knows what's best for the campaign.
+
+If an alternate class feature replaces a class feature that has a series of improvements but it does
+not mention one individual improvement, that class feature replaces the entire class feature and all
+of its improvements. For example, if a class feature says that it replaces trap sense without
+mentioning a specific bonus, it replaces all the benefits of trap sense.

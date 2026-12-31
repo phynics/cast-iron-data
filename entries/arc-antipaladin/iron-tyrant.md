@@ -34,6 +34,10 @@ trades = [
 ]
 +++
 
+The following archetypes represent members of seven such armor traditions that originate with
+specific groups, but have since become common enough that characters can take them without being
+members of the associated organizations.
+
 Covered from head to toe in blackened armor decorated with grotesque shapes and bristling with
 spikes, iron tyrants make an unmistakable impression on the battlefield. These antipaladins' armor
 is an outward symbol of their inner power, and they are rarely seen without it. Iron tyrants seek
@@ -85,18 +89,18 @@ gains another +1 enhancement bonus, to a maximum of +6 at 20th level. These bonu
 existing armor enhancement bonuses to a maximum of +5, or they can be used to add any of the
 following armor special abilities: _[dastard](ref/magic-enh/dastard)_,
 _[ghost touch](ref/magic-enh/ghost-touch-armor)_, _fortification_ (heavy, light, or medium),
-_[invulnerability](ref/magic-enh/invulnerability)_, _[spell resistance](ref/rule/spell-resistance)_
-(13, 15, 17, or 19). Adding these special abilities consumes an amount of bonus equal to the special
-ability's base price modifier. In addition, the iron tyrant can grant his armor the
-_[unrighteous](ref/magic-enh/unrighteous)_ special ability at the cost of a +4 bonus. These special
-abilities are added to any special abilities the armor already has, but duplicate abilities do not
-stack. If the armor is not magical, at least a +1 enhancement bonus must be added before any other
-special abilities can be added. The bonus and special abilities granted by the spirit are determined
-when the spirit is called and cannot be changed until the spirit is called again. The fiendish
-spirit imparts no bonuses if the armor is worn by anyone other than the iron tyrant, but it resumes
-giving bonuses if the iron tyrant dons the armor again. An iron tyrant can use this ability once per
-day at 5th level, and one additional time per day for every 4 levels beyond 5th, to a total of four
-times per day at 17th level.
+_[invulnerability](ref/magic-enh/invulnerability)_,
+_[spell resistance](ref/magic-enh/spell-resistance)_ (13, 15, 17, or 19). Adding these special
+abilities consumes an amount of bonus equal to the special ability's base price modifier. In
+addition, the iron tyrant can grant his armor the _[unrighteous](ref/magic-enh/unrighteous)_ special
+ability at the cost of a +4 bonus. These special abilities are added to any special abilities the
+armor already has, but duplicate abilities do not stack. If the armor is not magical, at least a +1
+enhancement bonus must be added before any other special abilities can be added. The bonus and
+special abilities granted by the spirit are determined when the spirit is called and cannot be
+changed until the spirit is called again. The fiendish spirit imparts no bonuses if the armor is
+worn by anyone other than the iron tyrant, but it resumes giving bonuses if the iron tyrant dons the
+armor again. An iron tyrant can use this ability once per day at 5th level, and one additional time
+per day for every 4 levels beyond 5th, to a total of four times per day at 17th level.
 
 If a suit of bonded armor with a fiendish spirit is destroyed, the iron tyrant loses the use of this
 ability for 30 days, or until he gains a level, whichever comes first. During this 30-day period,

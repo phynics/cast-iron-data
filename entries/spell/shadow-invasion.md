@@ -29,7 +29,7 @@ range = "30 ft."
 effects = [
   { label = "Area", value = "30-ft. radius emanation centered on you" },
 ]
-duration = "1 round/level (d); see text"
+duration = "1 round/level (D); see text"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "Create an area of darkness that strengthens shadow spells and attracts kytons.", publication = "planar-adventures", page = "37" }
@@ -42,7 +42,7 @@ Level: 4: Arcanist, Magus, Sorcerer, Summoner, Unchained Summoner, Wizard
 Casting time: 1 standard action
 Components: V, S, F (a masterwork piercing or slashing weapon)
 Range: 30 ft.
-Duration: 1 round/level (d); see text
+Duration: 1 round/level (D); see text
 Saving throw: none
 Spell resistance: no
 Area: 30-ft. radius emanation centered on you

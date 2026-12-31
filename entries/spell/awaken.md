@@ -52,10 +52,10 @@ it serves you in specific tasks or endeavors if you communicate your desires to 
 awaken again, any previously awakened creatures remain friendly to you, but they no longer undertake
 tasks for you unless it is in their best interests.
 
-An awakened tree has characteristics as if it were an animated object, except that it gains the
-plant type and its Intelligence, Wisdom, and Charisma scores are each 3d6. An awakened plant gains
-the ability to move its limbs, roots, vines, creepers, and so forth, and it has senses similar to a
-human's.
+An awakened tree has characteristics as if it were an
+[animated object](ref/monster/animated-object), except that it gains the plant type and its
+Intelligence, Wisdom, and Charisma scores are each 3d6. An awakened plant gains the ability to move
+its limbs, roots, vines, creepers, and so forth, and it has senses similar to a human's.
 
 An awakened animal gets 3d6 Intelligence, +1d3 Charisma, and +2 HD. Its type becomes magical beast
 (augmented animal). An awakened animal can't serve as an animal companion, familiar, or special

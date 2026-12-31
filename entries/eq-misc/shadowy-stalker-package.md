@@ -46,3 +46,6 @@ pieces), [disguise kit](ref/eq-misc/disguise-kit), [flint and steel](ref/eq-misc
 [trail rations](ref/eq-misc/trail-rations) (5 days), [waterskin](ref/eq-misc/waterskin), 1 gp.
 
 **Total Weight:** 63 lbs. (33-1/4 lbs. for a Small character).
+
+The items in each equipment package are fixed, with substitutions permitted only at the GM's
+discretion.

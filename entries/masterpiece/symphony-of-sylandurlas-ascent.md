@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "healers-handbook"
+page = "19"
 
 [fields]
 kind = "class_option"

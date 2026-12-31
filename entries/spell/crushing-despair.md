@@ -29,7 +29,7 @@ levels = [
   { class = "Wizard", level = 4 },
 ]
 casting_time = "1 standard action"
-components = "V, S, M"
+components = "V, S, M (a single tear)"
 range = "30 ft."
 effects = [
   { label = "Area", value = "cone-shaped burst" },
@@ -46,7 +46,7 @@ School: enchantment
 Level: 3: Bard, Mesmerist, Skald\
 4: Arcanist, Bloodrager, Psychic, Sorcerer, Spiritualist, Witch, Wizard
 Casting time: 1 standard action
-Components: V, S, M
+Components: V, S, M (a single tear)
 Range: 30 ft.
 Duration: 1 minute/level
 Saving throw: Will negates

@@ -44,3 +44,7 @@ Ability Scores: Str +6, Dex -2, Con +2
 Special Attacks: speedy pincers (can make iterative attacks with one of its pincer attacks)
 Special Qualities: [blindsight](ref/umr/blindsight) 10 ft., sonic resistance 10
 :::
+
+Animal companions that have the aquatic special quality cannot survive on land unless they also have
+the amphibious quality - as such, these animal companions make poor choices for land-based
+campaigns.

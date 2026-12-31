@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-138-rise-of-new-thassilon"
+page = "90"
 
 [fields]
 kind = "none"

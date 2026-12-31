@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "advanced-race-guide"
-page = "96"
+page = "93"
 
 [fields]
 kind = "feat"

@@ -45,3 +45,6 @@ Attack: bite (1d8), 2 hooves (1d4, secondary attack)
 Ability Scores: Str +2, Dex +4, Con +2
 Special Qualities: desert senses
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

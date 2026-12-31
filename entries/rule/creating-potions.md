@@ -44,15 +44,18 @@ _Skill Used in Creation:_ Spellcraft or Craft (alchemy)
 |2nd|300 gp|400 gp|400 gp|400 gp|
 |3rd|750 gp|900 gp|1,050 gp|1,050 gp|
 
-**Full Casters:** Cleric, Druid, Shaman, Witch, Wizard
+**Full Casters:** Cleric, Druid, Wizard. From later books: Shaman, Witch.
 
-**Spontaneous Full Casters:** Arcanist, Sorcerer, Oracle, Psychic
+**Spontaneous Full Casters:** Sorcerer. From later books: Arcanist, Oracle, Psychic.
 
-**Two-Thirds Casters:** Alchemist, Bard, Hunter, Inquisitor, Investigator, Magus, Mesmerist,
-Occultist, Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest
+**Two-Thirds Casters:** Bard. From later books: Alchemist, Hunter, Inquisitor, Investigator, Magus,
+Mesmerist, Occultist, Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest.
 
-**Delayed Casters:** (Caster level is equal to class level - 3) Antipaladin, Bloodrager, Medium,
-Paladin, Ranger
+**Delayed Casters:** (Caster level is equal to class level - 3) Paladin, Ranger. From later books:
+Antipaladin.
+
+**Note:** The bloodrager and the medium also gain their first 1st-level spells at 4th level, but
+their caster level is equal to their class level, so the last column does not hold for them.
 
 Prices assume that the potion was made at the minimum caster level. The cost to create a potion is
 half the base price.

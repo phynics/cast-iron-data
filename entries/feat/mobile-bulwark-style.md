@@ -29,3 +29,6 @@ You are able to swing your tower shield around quickly.\
 (including its enhancement bonus) to your CMD against [bull rush](ref/rule/bull-rush) and
 [overrun](ref/rule/overrun) combat maneuvers. While using this style, you can use a tower shield to
 grant you total [cover](ref/rule/cover) along one edge of your space as a move action.
+
+These styles can be used only while wielding a shield that satisfies the feat's shield proficiency
+prerequisite.

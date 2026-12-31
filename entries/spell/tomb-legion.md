@@ -38,7 +38,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Effect", value = "three or more advanced mummies, no two of which can be more than 30 ft. apart; see text" },
 ]
-duration = "7 days or 7 months (d); see text"
+duration = "7 days or 7 months (D); see text"
 saving_throw = "none"
 spell_resistance = "no"
 +++
@@ -50,7 +50,7 @@ Level: 8: Arcanist, Cleric, Oracle, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S
 Range: medium (100 ft. + 10 ft./level)
-Duration: 7 days or 7 months (d); see text
+Duration: 7 days or 7 months (D); see text
 Saving throw: none
 Spell resistance: no
 Effect: three or more advanced mummies, no two of which can be more than 30 ft. apart; see text

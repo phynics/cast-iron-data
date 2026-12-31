@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "inner-sea-bestiary"
+page = "46"
 
 [fields]
 kind = "none"

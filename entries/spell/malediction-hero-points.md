@@ -27,7 +27,7 @@ range = "touch"
 effects = [
   { label = "Target", value = "living creature touched" },
 ]
-duration = "instantaneous/1 minute per hd of the target; see text"
+duration = "instantaneous/1 minute per HD of the target; see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 summary = { text = "Slay a dying creature to gain 1 to 3 hero points. The points fade after a short time.", written = true }
@@ -40,7 +40,7 @@ Level: 3: Arcanist, Sorcerer, Witch, Wizard
 Casting time: 1 standard action
 Components: V, S, F (onyx dust worth 500 gp)
 Range: touch
-Duration: instantaneous/1 minute per hd of the target; see text
+Duration: instantaneous/1 minute per HD of the target; see text
 Saving throw: Will negates
 Spell resistance: yes
 Target: living creature touched

@@ -23,7 +23,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "1 round/level (d; see below)"
+duration = "1 round/level (D; see below)"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "You are immune to your own damaging area spells. Dismiss to ignore another's blast.", written = true }
@@ -36,7 +36,7 @@ Level: 3: Bloodrager
 Casting time: 1 standard action
 Components: V, S
 Range: personal
-Duration: 1 round/level (d; see below)
+Duration: 1 round/level (D; see below)
 Saving throw: none
 Spell resistance: no
 Target: you

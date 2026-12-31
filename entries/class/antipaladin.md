@@ -132,15 +132,15 @@ object or individual within range.
 
 #### Smite Good (Su) {#smite-good}
 
-Once per day, an antipaladin can call out to the dark powers to crush the forces of
-[good](ref/subtype/good). As a swift action, the antipaladin chooses one target within sight to
-smite. If this target is good, the antipaladin adds his Charisma bonus (if any) on his attack rolls
-and adds his antipaladin level on all damage rolls made against the target of his smite. If the
-target of smite good is an [outsider](ref/type/outsider) with the good subtype, a good-aligned
-[dragon](ref/type/dragon), or a good creature with levels of [cleric](ref/class/cleric) or
-[paladin](ref/class/paladin), the bonus to damage on the first successful attack increases to 2
-points of damage per level the antipaladin possesses. Regardless of the target, smite good attacks
-automatically bypass any DR the creature might possess.
+Once per day, an antipaladin can call out to the dark powers to crush the forces of good. As a swift
+action, the antipaladin chooses one target within sight to smite. If this target is good, the
+antipaladin adds his Charisma bonus (if any) on his attack rolls and adds his antipaladin level on
+all damage rolls made against the target of his smite. If the target of smite good is an
+[outsider](ref/type/outsider) with the good subtype, a good-aligned [dragon](ref/type/dragon), or a
+good creature with levels of [cleric](ref/class/cleric) or [paladin](ref/class/paladin), the bonus
+to damage on the first successful attack increases to 2 points of damage per level the antipaladin
+possesses. Regardless of the target, smite good attacks automatically bypass any DR the creature
+might possess.
 
 In addition, while smite good is in effect, the antipaladin gains a deflection bonus equal to his
 Charisma modifier (if any) to his AC against attacks made by the target of the smite. If the

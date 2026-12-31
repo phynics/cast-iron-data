@@ -35,12 +35,13 @@ has a riposte. Ultimately, he seeks perfection through the fusion of styles.
 
 At 1st level, 2nd level, and every four levels thereafter, a master of many styles may select a
 bonus style feat or the [Elemental Fist](ref/feat/elemental-fist) feat. He does not need to meet the
-prerequisites of that feat, except the Elemental Fist feat. Starting at 6th level, a master of many
-styles can choose to instead gain a wildcard style slot. Whenever he enters one or more styles, he
-can spend his wildcard style slots to gain feats in those styles' feat paths (such as
-[Earth Child Topple](ref/feat/earth-child-topple)) as long as he meets the prerequisites. Each time
-he changes styles, he can also change these wildcard style slots. This ability replaces a monk's
-standard bonus feats.
+prerequisites of that feat, except the Elemental Fist feat. This does not let him ignore the racial
+trait prerequisites of a racial style feat (Weapon Master's Handbook pg 12). Starting at 6th level,
+a master of many styles can choose to instead gain a wildcard style slot. Whenever he enters one or
+more styles, he can spend his wildcard style slots to gain feats in those styles' feat paths (such
+as [Earth Child Topple](ref/feat/earth-child-topple)) as long as he meets the prerequisites. Each
+time he changes styles, he can also change these wildcard style slots. This ability replaces a
+monk's standard bonus feats.
 
 ## Fuse Style (Ex) {#fuse-style}
 

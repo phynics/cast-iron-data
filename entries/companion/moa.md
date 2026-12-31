@@ -42,3 +42,6 @@ AC: +2 natural armor
 Attack: 2 talons (1d4)
 Ability Scores: Str +4, Con +2
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

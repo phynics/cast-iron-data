@@ -59,12 +59,15 @@ _Also see: [Random Wands (Gamemastery)](ref/rule/random-wands)_
 |3rd|11,250 gp|13,500 gp|15,750 gp|15,750 gp|
 |4th|21,000 gp|24,000 gp|30,000 gp|30,000 gp|
 
-**Full Casters:** Cleric, Druid, Shaman, Witch, Wizard
+**Full Casters:** Cleric, Druid, Wizard. From later books: Shaman, Witch.
 
-**Spontaneous Full Casters:** Arcanist, Sorcerer, Oracle, Psychic
+**Spontaneous Full Casters:** Sorcerer. From later books: Arcanist, Oracle, Psychic.
 
-**Two-Thirds Casters:** Alchemist, Bard, Hunter, Inquisitor, Investigator, Magus, Mesmerist,
-Occultist, Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest
+**Two-Thirds Casters:** Bard. From later books: Alchemist, Hunter, Inquisitor, Investigator, Magus,
+Mesmerist, Occultist, Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest.
 
-**Delayed Casters:** (Caster level is equal to class level - 3) Antipaladin, Bloodrager, Medium,
-Paladin, Ranger
+**Delayed Casters:** (Caster level is equal to class level - 3) Paladin, Ranger. From later books:
+Antipaladin.
+
+**Note:** The bloodrager and the medium also gain their first 1st-level spells at 4th level, but
+their caster level is equal to their class level, so the last column does not hold for them.

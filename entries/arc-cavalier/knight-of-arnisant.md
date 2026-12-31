@@ -36,6 +36,10 @@ trades = [
 ]
 +++
 
+The following archetypes represent members of seven such armor traditions that originate with
+specific groups, but have since become common enough that characters can take them without being
+members of the associated organizations.
+
 The cavaliers known as knights of Arnisant revere the famous general who was crucial in the defeat
 of [the Whispering Tyrant](ref/monster/the-whispering-tyrant), the powerful wizard-king. Knights of
 Arnisant call upon Arnisant to grant them protection from evil magic, just as the Shield of Aroden

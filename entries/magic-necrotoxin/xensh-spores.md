@@ -37,6 +37,9 @@ victim regains only half the normal amount of hit points from
 [channeled energy](ref/ability/channel-energy) and conjuration (healing) spells; **Cure** 2
 consecutive saves
 
+The DC of the Craft (alchemy) check to brew a necrotoxin is 5 higher than the poison's Fortitude DC
+due to the temperamental process of its creation.
+
 ### Construction
 
 ::: statblock

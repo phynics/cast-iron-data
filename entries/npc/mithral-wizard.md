@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "npc-codex"
-page = "221"
+page = "223"
 
 [fields]
 kind = "creature"

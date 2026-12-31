@@ -62,8 +62,8 @@ distance or if it encounters a wall or other impassable object. If airborne at t
 it falls but takes no damage regardless of the distance fallen.
 
 **Temperature Regulation (rear facing, smallest hole):** The cubic spiral radiates waves of heat or
-cold to adjust the temperature within 1,000 feet. The user indicates a temperature between -20 F and
-140 F, and the artifact maintains that temperature within the area.
+cold to adjust the temperature within 1,000 feet. The user indicates a temperature between -20° F
+and 140° F, and the artifact maintains that temperature within the area.
 
 **Tornado (rear facing, middle hole):** The cubic spiral spins quickly in place, creating an effect
 like a stationary tornado within 100 feet and creating severe winds within 1,000 feet.

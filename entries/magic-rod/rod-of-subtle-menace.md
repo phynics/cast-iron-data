@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "magic-tactics-toolbox"
-page = "18"
+page = "17"
 
 [fields]
 kind = "item"

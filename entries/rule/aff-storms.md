@@ -29,6 +29,18 @@ recover and reclaim lost lore from previous generations of Storm Kindlers\
 pirates, scavengers of the Sodden Lands\
 **Rivals:** none
 
+### Earning Affiliation
+
+**Example Affiliation Encounter:** Earning affiliation with the Storm Kindlers can be difficult.
+Typically, one must display devout faith in the storm by braving the elements of the Eye of Abendego
+for several days to earn affiliation. Since such a task requires securing a vessel to enter the
+storm, exposure to murderous winds and lightning, and the threat of sea monsters or other dangers,
+very few sailors agree to such a journey, leaving the securing and piloting of such a ship to a
+small crew of devoted (and perhaps foolhardy) risk-takers. In game terms, this should consist of
+1d4+2 days spent in storm-wracked waters, with at least three encounters with dangerous sea
+creatures, each of which should be a significant challenge to the party (CR equal to the average
+party level + 1 to 3).
+
 ### Associated Concepts
 
 **Prestige Classes:** [Storm Kindler](ref/pclass/storm-kindler)

@@ -16,7 +16,7 @@ page = "63"
 
 [fields]
 kind = "trait"
-category = "Faith"
+category = "Magic"
 +++
 
 **Prerequisites:** [Sorcerer](ref/class/sorcerer), member of the

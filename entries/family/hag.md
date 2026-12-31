@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "classic-horrors-revisited"
+page = "35"
 
 [fields]
 kind = "none"

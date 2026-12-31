@@ -31,6 +31,10 @@ trades = [
 ]
 +++
 
+The following archetypes represent members of seven such armor traditions that originate with
+specific groups, but have since become common enough that characters can take them without being
+members of the associated organizations.
+
 Yojimbo are highly trained bodyguards favored by the nobles and warlords of distant Minkai. Yojimbo
 who follow the order of the warrior loyally guard a single master, while ronin serve whoever can pay
 for their protection. Yojimbo often accompany visitors to the Inner Sea region from Tian Xia; a few

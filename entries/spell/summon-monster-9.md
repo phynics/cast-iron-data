@@ -45,7 +45,7 @@ summary = { text = "Summons extraplanar creature to fight for you.", publication
 
 ::: statblock
 title = "Spell statistics"
-School: conjuration \[see text\]
+School: conjuration
 Level: 9: Arcanist, Cleric, Oracle, Psychic, Sorcerer, Witch, Wizard
 Casting time: 1 round
 Components: V, S, F/DF (a tiny bag and a small candle)

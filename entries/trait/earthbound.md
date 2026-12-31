@@ -13,7 +13,7 @@ page = "11"
 
 [fields]
 kind = "trait"
-category = "Faith"
+category = "Magic"
 +++
 
 **Prerequisite:** [Dwarf](ref/race/dwarf)

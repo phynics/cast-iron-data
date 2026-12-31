@@ -28,6 +28,20 @@ holdings\
 indiscriminately and without care to the traditions of the technique\
 **Rivals:** none
 
+### Earning Affiliation
+
+Officially, a character who seeks to join the swordlords must take the name Aldori as her own and
+must swear to the swordpact: to never teach the secrets of the Aldori swordlords to one who has not
+sworn the swordpact. A character who learns these secrets without pledging to the swordpact risks
+someday being confronted by offended swordlords!
+
+**Example Affiliation Encounter:** To earn affiliation, a prospective student must win a duel in
+which she uses a sword as her only weapon. The duel need not be to the death, nor need it be against
+an Aldori swordlord, but a swordlord (or an exile who has the skills to teach Aldori techniques)
+must witness the character's success in the duel. You can use the rules for [duels](ref/rule/duels)
+and performance combat in Chapter 3 of Pathfinder RPG Ultimate Combat to aid in determining the
+level of success.
+
 ### Associated Concepts
 
 **Prestige Classes:** [Aldori Swordlord](ref/pclass/aldori-swordlord)

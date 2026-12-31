@@ -11,7 +11,7 @@ publication = "ultimate-equipment"
 page = "115"
 [[sources]]
 publication = "core-rulebook"
-page = "463"
+page = "462"
 
 [fields]
 kind = "item"

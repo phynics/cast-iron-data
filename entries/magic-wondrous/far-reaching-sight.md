@@ -37,6 +37,8 @@ choose to spend a full-round action to make a single shot with a firearm that ha
 she does, she can resolve the attack against the touch AC of her target regardless of the range
 increment.
 
+A firearm can have only one sight attached to it at a time.
+
 ### Construction
 
 ::: statblock

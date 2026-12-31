@@ -23,7 +23,7 @@ range = "personal"
 effects = [
   { label = "Targets", value = "you and your mount" },
 ]
-duration = "1 round/level (d); see text"
+duration = "1 round/level (D); see text"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "Bonus damage for moving on mount.", publication = "advanced-players-guide", page = "197" }
@@ -36,7 +36,7 @@ Level: 2: Paladin
 Casting time: 1 standard action
 Components: V, S, DF
 Range: personal
-Duration: 1 round/level (d); see text
+Duration: 1 round/level (D); see text
 Saving throw: none
 Spell resistance: no
 Targets: you and your mount

@@ -35,7 +35,7 @@ range = "touch"
 effects = [
   { label = "Target", value = "living creature touched" },
 ]
-duration = "concentration/1 minute per hd of the subject; see text"
+duration = "concentration/1 minute per HD of the subject; see text"
 saving_throw = "none"
 spell_resistance = "yes"
 summary = { text = "Eat a slain foe's heart for temp hp and Str bonus. Needs a coup de grace on a foe.", written = true }
@@ -48,7 +48,7 @@ Level: 2: Adept, Antipaladin, Cleric, Oracle, Warpriest, Witch
 Casting time: 1 full-round action, special see below
 Components: V, S, M (target creature's heart)
 Range: touch
-Duration: concentration/1 minute per hd of the subject; see text
+Duration: concentration/1 minute per HD of the subject; see text
 Saving throw: none
 Spell resistance: yes
 Target: living creature touched

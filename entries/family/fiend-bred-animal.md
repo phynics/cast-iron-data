@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-103-the-hellfire-compact"
+page = "86"
 
 [fields]
 kind = "none"

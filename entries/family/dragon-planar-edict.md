@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-131-the-reapers-right-hand"
+page = "88"
 
 [fields]
 kind = "none"

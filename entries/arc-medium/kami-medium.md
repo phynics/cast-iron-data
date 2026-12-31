@@ -91,9 +91,8 @@ origami animal's type, although it still appears to be made of paper. At 5th lev
 abilities of a shikigami [improved familiar](ref/ability/improved-familiars), even if the kami
 medium doesn't meet the prerequisites for having a shikigami as a familiar. The shikigami treats the
 kami medium as its ward. Additionally, it gains the ability to use
-[change shape](ref/carried/bestiary/rules/universal-monster-rules/change-shape) to change between
-its full shikigami form and its origami form at will (as
-_[beast shape II](ref/spell/beast-shape-2)_).
+[change shape](ref/umr/change-shape) to change between its full shikigami form and its origami form
+at will (as _[beast shape II](ref/spell/beast-shape-2)_).
 
 This ability replaces haunt channeler, location channel, and connection channel.
 

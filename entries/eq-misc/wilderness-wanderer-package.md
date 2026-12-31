@@ -51,3 +51,6 @@ over a masterwork greataxe.
 days), [waterskin](ref/eq-misc/waterskin), 2 sp.
 
 **Total Weight:** 108-1/2 lbs. (63-1/4 lbs. for a Small character).
+
+The items in each equipment package are fixed, with substitutions permitted only at the GM's
+discretion.

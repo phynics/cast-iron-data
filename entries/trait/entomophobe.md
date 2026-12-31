@@ -21,4 +21,4 @@ fear of vermin of all description, especially when they swarm together.
 
 **Benefit:** You take a -2 penalty on attacks against vermin, and you take a -2 penalty on saving
 throws against the [nauseated](ref/misc/nauseated) condition of a swarm's
-_[distraction](ref/carried/bestiary/rules/universal-monster-rules/distraction)_ ability.
+_[distraction](ref/umr/distraction)_ ability.

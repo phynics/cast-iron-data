@@ -15,5 +15,4 @@ kind = "none"
 +++
 
 **Rounding:** Occasionally the rules ask you to round a result or value. Unless otherwise stated,
-**always round down.** For example, if you are asked to take half of 7, the result would be 3.
-One-third of 5 would be 1. One-fifth of 3 would be 0.
+always round down. For example, if you are asked to take half of 7, the result would be 3.

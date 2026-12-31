@@ -159,7 +159,9 @@ themselves entertained during rest periods.
 motives and equally confusing methods, their hearts are generally in the right place. What may seem
 a malicious act to a non-gnome is more likely an effort to introduce new acquaintances to new
 experiences, however unpleasant the experiences may be. Gnomes are prone to powerful fits of
-emotion, and find themselves most at peace within the natural world.
+emotion, and find themselves most at peace within the natural world. Gnomes are usually neutral
+good, and prefer to worship deities who value individuality and nature, such as Shelyn, Gozreh,
+Desna, and increasingly Cayden Cailean.
 
 **Adventurers:** Gnomes' propensity for wanderlust, deep curiosity, and desire to master odd or
 esoteric skills and languages make them natural adventurers. They often become wanderers to

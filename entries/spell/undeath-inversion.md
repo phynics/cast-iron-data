@@ -29,7 +29,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Target", value = "one undead creature" },
 ]
-duration = "1 round/level (d); see text"
+duration = "1 round/level (D); see text"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
 summary = { text = "Positive energy heals an undead; negative harms it. A new save takes a full round.", written = true }
@@ -42,7 +42,7 @@ Level: 4: Arcanist, Cleric, Oracle, Sorcerer, Warpriest, Witch, Wizard
 Casting time: 1 standard action
 Components: V, S, F/DF (a gold piece with one scratched face)
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: 1 round/level (d); see text
+Duration: 1 round/level (D); see text
 Saving throw: Will negates, see text
 Spell resistance: yes
 Target: one undead creature

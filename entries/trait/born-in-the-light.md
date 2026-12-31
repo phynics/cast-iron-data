@@ -24,6 +24,5 @@ hindrances.
 
 **Benefit:** You gain a +2 bonus on checks and saves affected by the [Endurance](ref/feat/endurance)
 feat (this bonus does not stack with the bonus granted by the Endurance feat). When your
-_[light sensitivity](ref/carried/bestiary/rules/universal-monster-rules/light-sensitivity)_ causes
-you to become [dazzled](ref/misc/dazzled), you do not take the -1 penalty on sight-based
-[Perception](ref/skill/perception) checks.
+_[light sensitivity](ref/umr/light-sensitivity)_ causes you to become [dazzled](ref/misc/dazzled),
+you do not take the -1 penalty on sight-based [Perception](ref/skill/perception) checks.

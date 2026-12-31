@@ -33,7 +33,7 @@ your own to determine.
 **Class Skill:** Heal.
 
 **Bonus Spells:** _bless_ (3rd), _resist energy_ (5th), _magic circle against evil_ (7th), _remove
-curse_ (9th), _flame strike_ (11th), _g reater dispel magic_ (13th), _banishment_ (15th), _sunburst_
+curse_ (9th), _flame strike_ (11th), _greater dispel magic_ (13th), _banishment_ (15th), _sunburst_
 (17th), _gate_ (19th).
 
 **Bonus Feats:** [Dodge](ref/feat/dodge), [Extend Spell](ref/feat/extend-spell),

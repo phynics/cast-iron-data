@@ -127,3 +127,5 @@ transition. With the soul unbound from the body and both spirit and corpse expos
 arcane tides, both are slowly eroded. After 1d10 days, the forsaken lich's body and soul are both
 consumed like a lit candle, eventually reduced physically to ashes, and spiritually to nothing-its
 essence utterly annihilated, scoured from existence for all time.
+
+**Template:** [Forsaken Lich](ref/template/forsaken-lich)

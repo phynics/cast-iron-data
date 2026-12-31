@@ -39,3 +39,6 @@ Special Qualities: [low-light vision](ref/rule/low-light-vision), problem solver
 Ability Scores: Dex +4, Con +2, Wis +2
 Bonus Feat(s): [Overwhelm](ref/feat/overwhelm)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

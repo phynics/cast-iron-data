@@ -25,3 +25,7 @@ guard.\
 denying the opponent his Dexterity bonus, you may gain a dodge bonus to your AC against his attacks.
 This bonus is equal to your weapon training bonus for your current weapon. The bonus lasts until
 combat ends, you switch opponents, or you switch to a different weapon, whichever comes first.
+
+Since this feat involves a gnome using their innate flair for conversation, magical effects which
+temporarily improve Bluff checks, such as [glibness](ref/spell/glibness), cannot modify its checks.
+Its effects are mind-affecting and language-dependent.

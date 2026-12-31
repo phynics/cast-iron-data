@@ -27,6 +27,8 @@ Gear Type: Item
 Price: 8 gp
 :::
 
+_\* This item weighs one-quarter this amount when made for Small characters._
+
 ::: paragraph statline
 An elaborate design disguises several small pockets on one side of this scarf. This scarf grants you
 a +4 bonus on Sleight of Hand checks made to hide objects on your body. This bonus does not stack

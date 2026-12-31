@@ -33,6 +33,25 @@ assassination, never fail to fulfill an assassination contract\
 [Sarenites](ref/faith/sarenrae), [Shelynites](ref/faith/shelyn)\
 **Rivals:** none
 
+### Earning Affiliation
+
+**Example Affiliation Encounter:** One must seek out a member of the group and apply for
+affiliation. The Red Mantis accept all such requests if the prospective affiliate is willing to pay
+the price. These prices fall into one of two categories. The most common is the promise of aid in
+the future tailored to the affiliate's capabilities and position in society. This might eventually
+entail building a magic item for an assassin, delivering sensitive political secrets to one of the
+cult's agents, or even accompanying a group of Red Mantis assassins on a mission. An alternative
+price is for the prospective affiliate to provide a portion of her own body preserved with a dose of
+[unguent of timelessness](ref/magic-wondrous/unguent-of-timelessness) (the dose of unguent to be
+paid for and provided by the prospective affiliate). While this body part could well be only a
+fingernail or a hair clipping, most Red Mantis agents instead require a fingertip, an earlobe, a
+tooth, or another minor but painfully significant excision from the affiliate as a cruel token of
+intent. Once harvested, these body parts are placed in storage in the Crimson Citadel, in an
+ever-growing collection of parts that can be used as needed by the Red Mantis for their own needs,
+be it components for spells like clone or simulacrum or something more eldritch and sinister. In
+some cases, the affiliate dies before the body part is used, but in all cases the Red Mantis keep
+their options open for how to eventually utilize the offered flesh.
+
 ### Associated Concepts
 
 **Prestige Classes:** [Death Slayer](ref/pclass/death-slayer),

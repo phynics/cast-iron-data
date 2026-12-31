@@ -10,14 +10,19 @@ provenance = [
 publication = "bestiary-6"
 [[sources]]
 publication = "bestiary"
+page = "312"
 [[sources]]
 publication = "bestiary-2"
+page = "307"
 [[sources]]
 publication = "bestiary-3"
+page = "306"
 [[sources]]
 publication = "bestiary-4"
+page = "306"
 [[sources]]
 publication = "bestiary-5"
+page = "306"
 
 [fields]
 kind = "none"

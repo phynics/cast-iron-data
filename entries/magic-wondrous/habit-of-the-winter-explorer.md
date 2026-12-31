@@ -40,8 +40,8 @@ to see through natural or magical fog, sleet, snow, and other similar weather co
 range of 60 feet.
 
 The habit of the winter explorer also grants its wearer a +4 competence bonus on Stealth checks made
-in cold weather (temperatures below 40 F). In addition, once per day in cold weather, the wearer may
-turn invisible for 3 rounds as the _[vanish](ref/spell/vanish)_ spell.
+in cold weather (temperatures below 40° F). In addition, once per day in cold weather, the wearer
+may turn invisible for 3 rounds as the _[vanish](ref/spell/vanish)_ spell.
 
 All pieces of the habit of the winter explorer must be worn for the item to function.
 

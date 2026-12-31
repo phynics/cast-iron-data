@@ -13,6 +13,7 @@ page = "20"
 
 [fields]
 kind = "feat"
+feat_types = ["Combat"]
 prerequisites = "Base attack bonus +1, darkborn half-elf."
 benefit = "When reduced to half of your maximum hit points or fewer, you gain a +1 morale bonus on attack and damage rolls. This bonus increases to +2 at 8th level and to +3 at 15th level."
 +++

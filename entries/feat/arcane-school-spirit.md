@@ -26,3 +26,7 @@ the target takes a -2 penalty on saving throws made to resist the next spell of 
 cast. If your chosen school is universalist, choose a specific school each time you use this
 ability. If your Bluff check succeeds, however, your lack of true commitment to the school means the
 target takes only a -1 penalty on its saving throw.
+
+Since this feat involves a gnome using their innate flair for conversation, magical effects which
+temporarily improve Bluff checks, such as [glibness](ref/spell/glibness), cannot modify its checks.
+Its effects are mind-affecting and language-dependent.

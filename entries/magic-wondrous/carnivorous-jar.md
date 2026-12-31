@@ -35,6 +35,9 @@ lasts until the victim receives at least 5 points of magical healing or benefits
 [Heal](ref/skill/heal) check. A carnivorous jar functions only once, and can be found alone or in
 sets of four.
 
+Like most [cursed items](ref/rule/cursed-items), this item resists attempts to identify its inimical
+nature.
+
 ### Construction
 
 ::: statblock

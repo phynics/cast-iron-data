@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-27-what-lies-in-dust"
+page = "82"
 
 [fields]
 kind = "none"
@@ -41,6 +42,32 @@ abilities:
 **Skills** In addition to the challenge of detecting a stationary idol, these
 [constructs](ref/type/construct) gain a +4 racial bonus on [Stealth](ref/skill/stealth) checks made
 to hide amid the materials that comprise their bodies.
+
+### Creating an Idol
+
+An idol might come to life spontaneously, usually after decades or centuries of being tied to a
+culture's religious beliefs or due to exposure to some magical event. Idols might also be
+constructed in a manner more typical to constructs. An idol is typically shaped from bone, jade,
+stone, or wood, plus a drop of the creator's blood. Creating the body usually requires a DC 15 Craft
+(sculptures) check, though others might also be appropriate. After the body is sculpted, it is
+animated through an extended magical ritual that includes a drop of the master's blood.
+
+|Idol|Requirement|Price|Cost|
+| --- | --- | --- | --- |
+|Bone|[Animate dead](ref/spell/animate-dead)|3,500 gp|1,750 gp|
+|Jade|[Poison](ref/spell/poison)|6,000 gp|3,000 gp|
+|Stone|[Modify memory](ref/spell/modify-memory)|4,500 gp|2,250 gp|
+|Wood|[Warp wood](ref/spell/warp-wood)|2,000 gp|1,000 gp|
+
+### Construction
+
+::: statblock
+CL: 6th
+Price: varies
+Requirements: [Craft Construct](ref/feat/craft-construct), [animate object](ref/spell/animate-objects), [locate object](ref/spell/locate-object), one additional spell (see above), caster must be at least 6th level
+Skill: Craft (sculptures)
+Cost: varies
+:::
 
 ### Members of This Family:
 

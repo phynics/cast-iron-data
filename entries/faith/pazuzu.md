@@ -39,10 +39,11 @@ kind = "none"
 
 ## Demonic/Fiendish Obedience
 
-> String up the intestines of a freshly killed creature somewhere that will attract the attention of
-> hungry birds (such as the branches of a tree or the crenellations of a tower), then meditate on
-> the offering. Gain a +4 profane bonus on all saving throws against effects from flying creatures
-> and compulsion effects.
+> String up the eyes and tongue of a freshly killed creature somewhere that will attract the
+> attention of hungry birds (such as the branches of a tree or the crenellations of a tower) or atop
+> an altar of Pazuzu older than your grandfather's grandfather, and then meditate on the offering.
+> Gain a +4 profane bonus on saving throws against effects from flying creatures and compulsion
+> effects.
 
 ### Boons: [Demonic Obedience](ref/feat/demonic-obedience)
 

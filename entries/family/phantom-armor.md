@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-47-ashes-at-dawn"
+page = "85"
 
 [fields]
 kind = "none"

@@ -26,3 +26,7 @@ Category: Concoctions
 This minty fluid quickens your feet and improves your balance, granting a +2 alchemical bonus on
 Acrobatics checks and to your CMD against trip attempts. However, you become easily distracted and
 take a -2 penalty on Perception checks.
+
+All [concoctions](ref/rule/concoctions) last for 1 hour, even if their benefits are expended before
+then. Drinking a second concoction before this duration expires causes unpredictable effects: roll
+on the Concoction Miscibility Table. They have a Craft DC of 15.

@@ -50,3 +50,6 @@ days), [traveler's any-tool](ref/magic-wondrous/travelers-any-tool),
 [waterskin](ref/eq-misc/waterskin), 8 gp.
 
 **Total Weight:** 44 lbs. (27-3/4 lbs. for a Small character).
+
+The items in each equipment package are fixed, with substitutions permitted only at the GM's
+discretion.

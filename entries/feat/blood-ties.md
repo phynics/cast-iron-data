@@ -24,3 +24,7 @@ with your bloodline.\
 to your sorcerous bloodline, you may instead make a Bluff check. For example, a gnome sorcerer with
 the [draconic](ref/sorcbloodline/draconic) bloodline may use this feat against dragons and their
 kin, but no other creatures.
+
+Since this feat involves a gnome using their innate flair for conversation, magical effects which
+temporarily improve Bluff checks, such as [glibness](ref/spell/glibness), cannot modify its checks.
+Its effects are mind-affecting and language-dependent.

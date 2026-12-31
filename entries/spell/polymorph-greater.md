@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "core-rulebook"
-page = "324"
+page = "323"
 
 [fields]
 kind = "spell"
@@ -49,10 +49,10 @@ Subschool: polymorph
 :::
 
 This spell functions as [polymorph](ref/spell/polymorph) except that it allows the creature to take
-on the form of a dragon or plant creature. If you use this spell to cause the target to take on the
-form of an animal or magical beast, it functions as [beast shape IV](ref/spell/beast-shape-4). If
-the form is that of an elemental, the spell functions as
-[elemental body III](ref/spell/elemental-body-3). If the form is that of a humanoid, the spell
+on the form of a dragon, magical beast, or plant creature. If you use this spell to cause the target
+to take on the form of an animal or magical beast, it functions as
+[beast shape IV](ref/spell/beast-shape-4). If the form is that of an elemental, the spell functions
+as [elemental body III](ref/spell/elemental-body-3). If the form is that of a humanoid, the spell
 functions as [alter self](ref/spell/alter-self). If the form is that of a plant, the spell functions
 as [plant shape II](ref/spell/plant-shape-2). If the form is that of a dragon, the spell functions
 as [form of the dragon I](ref/spell/form-of-the-dragon-1). The subject may choose to resume its

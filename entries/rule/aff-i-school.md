@@ -29,6 +29,12 @@ as it gains power in the Mwangi Expanse; recover and restore ancient magical rel
 [Rovagug](ref/faith/rovagug), empire of the Gorilla King, Mzali, Usaro\
 **Rivals:** none
 
+### Earning Affiliation
+
+**Example Affiliation Encounter:** The Magaambya values goodness, respect for the natural world, and
+honoring traditions, and any who display these traits are welcome to work with them. Becoming
+affiliated with the Magaambya is a simple task, as opposed to full membership in the school.
+
 ### Associated Concepts
 
 **Prestige Classes:** [Magaambyan Arcanist](ref/pclass/magaambyan-arcanist)

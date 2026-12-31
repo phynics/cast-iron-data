@@ -25,3 +25,6 @@ Sense Alignment\* (Detection), Soothing Touch\* (Healing), Suppress (Dispelling)
 
 **4th-Level Paladin Words:** Alignment Assault (Alignment), Grave Bane (Death), Greater Cure
 (Healing), Purify (Life)
+
+Words marked with an asterisk (\*) are boosted versions of lower level words. A wordcaster only
+needs to learn the base version of a word in order to be able to cast its boosted versions.

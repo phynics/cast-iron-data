@@ -30,6 +30,18 @@ the Shackles, [Magaambya](ref/rule/aff-i-school), [Pathfinder Society](ref/rule/
 **Rivals:** Pathfinder Society\
 **Also See:** [Aspis Consortium (faction)](ref/rule/f-profiteers)
 
+### Earning Affiliation
+
+**Example Affiliation Encounter:** While demonstrations of loyalty to the Consortium and the ability
+to maintain secrecy are important when the Aspis Consortium is determining who might make a good
+candidate, the group is a mercantile concern above all else. As such, agents of the Consortium often
+ask for tithes or "membership dues" from those who seek affiliation. After displaying his
+competence, a would-be affiliate can often expect to pay such dues on a yearly basis to his Aspis
+Consortium contacts, typically at rates of 50 to 100 gp per character level. Of course, should an
+affiliate at a later point choose to cease payment, any secrets and techniques learned or acquired
+during the time of his affiliation remain - but one should keep in mind that the Aspis Consortium
+doesn't always allow affiliates to "retire" without consequences.
+
 ### Associated Concepts
 
 **Prestige Classes:** [Aspis Agent](ref/pclass/aspis-agent)

@@ -54,7 +54,7 @@ more beams, which have additional effects.
 |1|Red|20 points fire damage (Reflex half)|
 |2|Orange|40 points acid damage (Reflex half)|
 |3|Yellow|80 points electricity damage (Reflex half)|
-|4|Green|[Green prismatic poison](ref/eq-poison/green-prismatic-poison)|
+|4|Green|[Poison](ref/eq-poison/green-prismatic-poison) (_frequency_ 1/rd. for 6 rd.; _init. effect_ death; _sec. effect_ 1 Con/rd.; _cure_ 2 consecutive Fort saves)|
 |5|Blue|[Flesh to stone](ref/spell/flesh-to-stone) (Fortitude negates)|
 |6|Indigo|Insane, as [insanity](ref/spell/insanity) spell (Will negates)|
 |7|Violet|Sent to another plane (Will negates)|

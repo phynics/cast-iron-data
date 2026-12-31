@@ -29,3 +29,6 @@ this feat, she can use [lay on hands](ref/ability/lay-on-hands) four additional 
 only to channel positive energy. If a [warpriest](ref/class/warpriest) with the ability to channel
 energy takes this feat, he gains four additional uses of fervor per day, but can use them only to
 channel energy.
+
+If you have levels in multiple classes that have this ability (or abilities that are considered as
+it for feat purposes), the extra uses form a single pool that applies to all of them together.

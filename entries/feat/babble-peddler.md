@@ -40,3 +40,7 @@ target another check with a +2 bonus.
 You cannot use this ability in combat, against a creature whose attitude toward you is hostile or
 unfriendly, against a creature that does not understand you, or against a creature that has an
 Intelligence score of 3 or less.
+
+Since this feat involves a gnome using their innate flair for conversation, magical effects which
+temporarily improve Bluff checks, such as [glibness](ref/spell/glibness), cannot modify its checks.
+Its effects are mind-affecting and language-dependent.

@@ -65,3 +65,8 @@ as per _[gate](ref/spell/gate)._
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [gate](ref/spell/gate)
 Cost: 25,000 gp
 :::
+
+As an additional prerequisite to the creation of any type of devil talisman, the creator must
+herself summon a devil and bargain with it for it to be bound within the talisman. A devil summoned
+via [planar binding](ref/spell/planar-binding) that a summoner attempts to coerce into being bound
+within a devil talisman gains a +10 bonus on its opposed Charisma check.

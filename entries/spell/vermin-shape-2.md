@@ -27,6 +27,7 @@ subschools = ["polymorph"]
 levels = [
   { class = "Alchemist", level = 5 },
   { class = "Arcanist", level = 5 },
+  { class = "Bloodrager", level = 4 },
   { class = "Druid", level = 4 },
   { class = "Hunter", level = 4 },
   { class = "Investigator", level = 5 },
@@ -50,7 +51,7 @@ summary = { text = "As vermin shape, but Tiny or Large.", publication = "ultimat
 ::: statblock
 title = "Spell statistics"
 School: transmutation
-Level: 4: Druid, Hunter, Witch\
+Level: 4: Bloodrager, Druid, Hunter, Witch\
 5: Alchemist, Arcanist, Investigator, Magus, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S, M (a piece of the creature whose form you plan to assume)

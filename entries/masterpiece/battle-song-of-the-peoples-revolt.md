@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "melee-tactics-toolbox"
+page = "11"
 
 [fields]
 kind = "class_option"

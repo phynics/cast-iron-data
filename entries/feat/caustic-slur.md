@@ -30,3 +30,7 @@ and the damage bonus increases by 2. These modifiers end when combat ends.
 This ability does not work on creatures that cannot understand you, though sometimes a simple
 gesture is sufficient for an intelligent opponent to catch your gist regardless of any language
 barrier.
+
+Since this feat involves a gnome using their innate flair for conversation, magical effects which
+temporarily improve Bluff checks, such as [glibness](ref/spell/glibness), cannot modify its checks.
+Its effects are mind-affecting and language-dependent.

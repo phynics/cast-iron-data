@@ -26,3 +26,7 @@ Category: Concoctions
 This coppery-tasting substance causes your adrenaline production to spike, granting you a +2
 alchemical bonus on melee damage rolls with natural and manufactured weapons. The concoction weakens
 your self-preservation urges and imparts a -2 penalty to your AC.
+
+All [concoctions](ref/rule/concoctions) last for 1 hour, even if their benefits are expended before
+then. Drinking a second concoction before this duration expires causes unpredictable effects: roll
+on the Concoction Miscibility Table. They have a Craft DC of 15.

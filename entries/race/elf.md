@@ -138,8 +138,10 @@ suspicion, assuming they possess the worst aspects of orc and human personalitie
 
 **Alignment and Religion:** Elves are emotional and capricious, yet value kindness and beauty. Most
 elves are chaotic good, wishing all creatures to be safe and happy, but unwilling to sacrifice
-personal freedom or choice to accomplish such goals. serving as an example of personal artistry and
-freedom of expressions, rather than seeking some base physical gratification.
+personal freedom or choice to accomplish such goals. They prefer deities that share their love of
+the mystic qualities of the world—Desna and Nethys are particular favorites, the former for her
+wonder and love of the wild places, and the latter for his mastery of magic. Calistria is perhaps
+the most notorious of elven deities, for she represents elven ideals taken to an extreme.
 
 **Adventurers:** Many elves embark on adventures out of a desire to explore the world, leaving their
 secluded realms to reclaim forgotten elven magic or search out lost kingdoms established millennia

@@ -59,7 +59,9 @@ seek your GM's approval before playing a character with any ability score of les
 
 The seven core races have wildly different abilities, personalities, and societies, but at the same
 time, all seven races are quite similar - none of the races here deviate too far from humanity, and
-all of their abilities are roughly equal and balanced.
+all of their abilities are roughly equal and balanced. Other races, more powerful and more exotic,
+exist in the game world as well, but the Pathfinder RPG is built and balanced with the expectation
+that all players start on roughly equal footing.
 
 ::: entry-link
 target = "ref/carried/advanced-race-guide/rules/core-races"

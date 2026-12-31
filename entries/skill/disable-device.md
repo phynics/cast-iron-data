@@ -51,6 +51,8 @@ then fail or fall off some time later (usually after 1d4 rounds or minutes of us
 |Difficult|2d4 rounds|20|Disarm a trap, reset a trap|
 |Extreme|2d4 rounds|25|Disarm a complex trap, cleverly sabotage a clockwork device|
 
+If you attempt to leave behind no trace of your tampering, add 5 to the DC.
+
 ### Action
 
 The amount of time needed to make a Disable Device check depends on the task, as noted above.
@@ -74,13 +76,11 @@ Characters with the _trapfinding_ ability (like rogues) can disarm magic traps. 
 generally has a DC of 25 + the level of the spell used to create it.
 
 The spells [fire trap](ref/spell/fire-trap), [glyph of warding](ref/spell/glyph-of-warding),
-[symbol of death](ref/spell/symbol-of-death), and
-[teleportation circle](ref/spell/teleportation-circle) also create traps that a rogue can disarm
-with a successful Disable Device check. [Spike growth](ref/spell/spike-growth) and
-[spike stones](ref/spell/spike-stones), however, create magic hazards against which Disable Device
-checks do not succeed. See the individual spell descriptions for details.
-
-If you attempt to leave behind no trace of your tampering, add 5 to the DC.
+_symbol_ (any of the symbol spells), and [teleportation circle](ref/spell/teleportation-circle) also
+create traps that a rogue can disarm with a successful Disable Device check.
+[Spike growth](ref/spell/spike-growth) and [spike stones](ref/spell/spike-stones), however, create
+magic hazards against which Disable Device checks do not succeed. See the individual spell
+descriptions for details.
 
 ### Open Locks
 

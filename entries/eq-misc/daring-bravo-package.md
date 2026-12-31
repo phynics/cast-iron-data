@@ -53,3 +53,6 @@ in jewelry, [flask](ref/eq-misc/flask), [flint and steel](ref/eq-misc/flint-and-
 days), [waterskin](ref/eq-misc/waterskin), [whetstone](ref/eq-misc/whetstone), 5 gp.
 
 **Total Weight:** 76-1/2 lbs. (40-1/2 lbs. for a Small character).
+
+The items in each equipment package are fixed, with substitutions permitted only at the GM's
+discretion.

@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "blood-of-angels"
+page = "28"
 
 [fields]
 kind = "class_option"

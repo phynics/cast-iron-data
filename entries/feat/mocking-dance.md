@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-combat"
-page = "110"
+page = "109"
 
 [fields]
 kind = "feat"

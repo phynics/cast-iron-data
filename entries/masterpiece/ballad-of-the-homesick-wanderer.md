@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "monster-summoners-handbook"
+page = "15"
 
 [fields]
 kind = "class_option"

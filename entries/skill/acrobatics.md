@@ -91,7 +91,7 @@ make the jump and fall (or land prone, in the case of a vertical jump).
 
 Creatures with a base land speed above 30 feet receive a +4 racial bonus on Acrobatics checks made
 to jump for every 10 feet of their speed above 30 feet. Creatures with a base land speed below 30
-feet receive a -4 racial bonus on Acrobatics checks made to jump for every 10 feet of their speed
+feet receive a -4 racial penalty on Acrobatics checks made to jump for every 10 feet of their speed
 below 30 feet.
 
 No jump can allow you to exceed your maximum movement for the round. For a running jump, the result

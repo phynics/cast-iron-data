@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-combat"
-page = "174"
+page = "179"
 
 [fields]
 kind = "none"

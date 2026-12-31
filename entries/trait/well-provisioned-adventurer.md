@@ -26,6 +26,9 @@ had everything you needed. Select one of the equipment packages below.
 **Benefit:** If you select this trait during character creation, you do not receive any starting
 gold.
 
+The items in each equipment package are fixed, with substitutions permitted only at the GM's
+discretion.
+
 ## Arcane Adept Package
 
 The arcane adept has collected useful magical gear to ensure her success on her adventures, and she

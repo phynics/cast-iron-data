@@ -52,15 +52,18 @@ _Skill Used in Creation:_ Spellcraft, Craft (calligraphy), or Profession (scribe
 |8th|3,000 gp|3,200 gp|-|-|
 |9th|3,825 gp|4,050 gp|-|-|
 
-**Full Casters:** Cleric, Druid, Shaman, Witch, Wizard
+**Full Casters:** Cleric, Druid, Wizard. From later books: Shaman, Witch.
 
-**Spontaneous Full Casters:** Arcanist, Sorcerer, Oracle, Psychic
+**Spontaneous Full Casters:** Sorcerer. From later books: Arcanist, Oracle, Psychic.
 
-**Two-Thirds Casters:** Alchemist, Bard, Hunter, Inquisitor, Investigator, Magus, Mesmerist,
-Occultist, Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest
+**Two-Thirds Casters:** Bard. From later books: Alchemist, Hunter, Inquisitor, Investigator, Magus,
+Mesmerist, Occultist, Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest.
 
-**Delayed Casters:** (Caster level is equal to class level - 3) Antipaladin, Bloodrager, Medium,
-Paladin, Ranger
+**Delayed Casters:** (Caster level is equal to class level - 3) Paladin, Ranger. From later books:
+Antipaladin.
+
+**Note:** The bloodrager and the medium also gain their first 1st-level spells at 4th level, but
+their caster level is equal to their class level, so the last column does not hold for them.
 
 Prices assume that the scroll was made at the minimum caster level. The cost to create a scroll is
 half the base price.

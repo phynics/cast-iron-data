@@ -85,7 +85,7 @@ _summon monster V_ (5th), _mass bear's endurance_ (6th), _summon monster VII_ (7
 (8th), _shapechange_ (9th).
 
 The Mother: _identify_ (1st), _aid_ (2nd), _invisibility purge_ (3rd), _stoneskin_ (4th),
-_[spell resistance](ref/rule/spell-resistance)_ (5th), _contingency_ (6th), _mind blank_ (7th),
+_[spell resistance](ref/spell/spell-resistance)_ (5th), _contingency_ (6th), _mind blank_ (7th),
 _refuge_ (8th), _wall of suppression_ (9th).
 
 The Stargazer: _know the enemy_ (1st), _augury_ (2nd), _arcane sight_ (3rd), _locate creature_

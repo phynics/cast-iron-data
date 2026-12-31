@@ -12,7 +12,7 @@ access = [
 ]
 [[sources]]
 publication = "adventurers-guide"
-page = "107"
+page = "106"
 [[sources]]
 publication = "inner-sea-combat"
 page = "13"

@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "ultimate-magic"
-page = "81"
+page = "80"
 
 [fields]
 kind = "archetype"

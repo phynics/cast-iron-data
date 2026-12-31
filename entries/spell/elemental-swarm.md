@@ -34,7 +34,7 @@ summary = { text = "Summons multiple elementals.", publication = "core-rulebook"
 
 ::: statblock
 title = "Spell statistics"
-School: conjuration
+School: conjuration \[see text\]
 Level: 9: Druid, Shaman, Witch
 Casting time: 10 minutes
 Components: V, S

@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "bestiary"
+page = "310"
 
 [fields]
 kind = "none"

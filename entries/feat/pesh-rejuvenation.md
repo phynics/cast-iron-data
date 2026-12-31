@@ -31,3 +31,7 @@ can end the drug's initial effect as an immediate action. If you do, you gain a 
 [temporary hit points](ref/rule/temporary-hit-points) equal to your Constitution score. These
 temporary hit points last 1 hour. Upon using this feat, you are [sickened](ref/misc/sickened) for
 1d6 hours.
+
+A character who does not have the [Sahir-Afiyun](ref/feat/sahir-afiyun) feat must be addicted to
+[pesh](ref/drug/pesh) in order to acquire and use this feat. If the character recovers from his
+addiction, he loses access to this feat.

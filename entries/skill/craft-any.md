@@ -32,9 +32,9 @@ You are skilled in the creation of a specific group of items, such as armor or w
 [Knowledge](ref/skill/knowledge-all), [Perform](ref/skill/perform-any), and
 [Profession](ref/skill/profession-any), Craft is actually a number of separate skills. You could
 have several Craft skills, each with its own ranks. The most common Craft skills are alchemy, armor,
-baskets, books, bows, calligraphy, carpentry, cloth, clothing, firearms, glass, jewelry, leather,
-locks, paintings, pottery, sculptures, ships, shoes, siege engines, stonemasonry, traps, and
-weapons.
+baskets, books, bows, calligraphy, carpentry, cloth, clothing, glass, jewelry, leather, locks,
+paintings, pottery, sculptures, ships, shoes, stonemasonry, traps, and weapons. Later books add
+firearms and siege engines.
 
 A Craft skill is specifically focused on creating something. If nothing is created by the endeavor,
 it probably falls under the heading of a Profession skill.
@@ -113,7 +113,6 @@ first place. The cost of repairing an item is one-fifth of the item's price.
 |Acid|Alchemy|15|
 |Alchemist's fire, smokestick, or tindertwig|Alchemy|20|
 |Antitoxin, sunrod, tanglefoot bag, or thunderstone|Alchemy|25|
-|[Spontaneous alchemy](ref/rule/spontaneous-alchemy) use|Alchemy|Varies|
 |Armor or shield|Armor|10 + AC bonus|
 |Longbow, shortbow, or arrows|Bows|12|
 |Composite longbow or composite shortbow|Bows|15|
@@ -127,6 +126,14 @@ first place. The cost of repairing an item is one-fifth of the item's price.
 |Typical item (iron pot)|Varies|10|
 |High-quality item (bell)|Varies|15|
 |Complex or superior item (lock)|Varies|20|
+
+\* [Traps](ref/rule/traps) have their own rules for construction (see Traps).
+
+Later books add these items.
+
+|Item|Craft Skill|Craft DC|
+| --- | --- | --- |
+|[Spontaneous alchemy](ref/rule/spontaneous-alchemy) use|Alchemy|Varies|
 |A weapon with the fragile special quality|Weapon or Bow|Normal DC -5|
 |One-handed firearm|Firearm|20|
 |Two-handed firearm|Firearm|20|
@@ -135,8 +142,6 @@ first place. The cost of repairing an item is one-fifth of the item's price.
 |Siege firearm, light|Firearm|35|
 |Ranged siege engine, heavy|Siege Engine|20|
 |Ranged siege engine, medium|Siege Engine|25|
-
-\* [Traps](ref/rule/traps) have their own rules for construction (see Traps).
 
 ### Action
 

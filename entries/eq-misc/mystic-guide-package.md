@@ -50,3 +50,6 @@ of healing), [holy water](ref/eq-weapon/holy-water) (2), scrolls of
 [trail rations](ref/eq-misc/trail-rations) (5 days), [waterskin](ref/eq-misc/waterskin), 4 sp.
 
 **Total Weight:** 67 lbs. (39-1/4 lbs. for a Small character).
+
+The items in each equipment package are fixed, with substitutions permitted only at the GM's
+discretion.

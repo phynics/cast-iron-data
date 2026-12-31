@@ -48,8 +48,8 @@ Descriptors: light
 
 A pale glow surrounds and outlines the subjects. Outlined subjects shed light as candles. Creatures
 outlined by faerie fire take a -20 penalty on all Stealth checks. Outlined creatures do not benefit
-from the [concealment](ref/rule/concealment) normally provided by [darkness](ref/spell/darkness)
-(though a 2nd-level or higher magical darkness effect functions normally), [blur](ref/spell/blur),
+from the [concealment](ref/rule/concealment) normally provided by darkness (though a 2nd-level or
+higher magical darkness effect functions normally), [blur](ref/spell/blur),
 [displacement](ref/spell/displacement), [invisibility](ref/spell/invisibility), or similar effects.
 The light is too dim to have any special effect on undead or dark-dwelling creatures vulnerable to
 light. The faerie fire can be blue, green, or violet, according to your choice at the time of

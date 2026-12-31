@@ -42,3 +42,6 @@ Attack: bite (1d6 plus allergic reaction)
 Ability Scores: Str +6, Dex -2, Con +2
 Special Qualities: fire resistance 3
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

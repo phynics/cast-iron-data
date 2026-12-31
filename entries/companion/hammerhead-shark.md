@@ -43,3 +43,10 @@ Attack: bite (1d8)
 Ability Scores: Str +2, Dex -2, Con +4
 Special Qualities: [blindsense](ref/umr/blindsense) 30 ft.
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).
+
+Animal companions that have the aquatic special quality cannot survive on land unless they also have
+the amphibious quality - as such, these animal companions make poor choices for land-based
+campaigns.

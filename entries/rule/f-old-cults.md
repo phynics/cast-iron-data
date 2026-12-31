@@ -57,7 +57,10 @@ creatures ([banishment](ref/spell/banishment), [gate](ref/spell/gate),
 writings contain versions of the spells that are 1-3 levels lower than the normal version of the
 spell (such as a level 3 version of contact other plane) or arcane versions of divine spells (or
 vice versa). Such versions are damaging to the mind, however, inflicting permanent Wisdom drain upon
-the reader, though some believe this is a small price to pay for the knowledge.
+the reader, though some believe this is a small price to pay for the knowledge. Authentic copies of
+these books are usually written in Aklo, ancient Osiriani, or Azlanti; inferior translations exist
+in other scholarly languages, but spells learned from these lesser sources may fail or function
+erratically.
 
 **10 CPA:** Change a sorcerer's bloodline to [aberrant](ref/sorcbloodline/aberrant) or
 [destined](ref/sorcbloodline/destined). This change requires an 8-hour ritual.

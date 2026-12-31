@@ -35,6 +35,9 @@ These dark gray flakes induce ravenous hunger.
 rises as an uncontrolled [ghoul](ref/monster/ghoul) at the next midnight, retaining none of the
 abilities it possessed in life; **Cure** 2 consecutive saves
 
+The DC of the Craft (alchemy) check to brew a necrotoxin is 5 higher than the poison's Fortitude DC
+due to the temperamental process of its creation.
+
 ### Construction
 
 ::: statblock

@@ -38,3 +38,9 @@ Special Qualities: [low-light vision](ref/rule/low-light-vision)
 ::: statblock
 Ability Scores: Str +2, Con +2
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).
+
+A [ranger](ref/class/ranger) can select a bustard, capybara, falcon, marsupial devil, reindeer,
+snake (reef snake or spitting cobra), wolfdog, yak, or zebra as an animal companion.

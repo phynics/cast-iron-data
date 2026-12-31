@@ -33,9 +33,9 @@ casting_time = "1 standard action"
 components = "S"
 range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
-  { label = "Effect", value = "one illusory double" },
+  { label = "Target/Effect", value = "you/one illusory double" },
 ]
-duration = "1 round/level (d) and concentration + 3 rounds; see text"
+duration = "1 round/level (D) and concentration + 3 rounds; see text"
 saving_throw = "none or Will disbelief (if interacted with); see text"
 spell_resistance = "no"
 summary = { text = "Turns you invisible and creates illusory double.", publication = "core-rulebook", page = "225" }
@@ -49,10 +49,10 @@ Level: 5: Bard, Mesmerist, Occultist, Skald\
 Casting time: 1 standard action
 Components: S
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: 1 round/level (d) and concentration + 3 rounds; see text
+Duration: 1 round/level (D) and concentration + 3 rounds; see text
 Saving throw: none or Will disbelief (if interacted with); see text
 Spell resistance: no
-Effect: one illusory double
+Target/Effect: you/one illusory double
 Subschool: figment, glamer
 :::
 

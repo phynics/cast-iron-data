@@ -37,6 +37,10 @@ trades = [
 ]
 +++
 
+The following archetypes represent members of seven such armor traditions that originate with
+specific groups, but have since become common enough that characters can take them without being
+members of the associated organizations.
+
 Though it hasn't been at war with its southern neighbor for centuries, Nex continues to train
 battlemages at its arcane schools in Ecanus. Many battlemages focus purely on destructive
 evocations, but some extend their tactical studies to include use of the tried-and-true protection

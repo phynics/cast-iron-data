@@ -53,7 +53,7 @@ level, the resistance against all elements increases to 10. These rounds do not 
 consecutive.
 
 **Domain Spells:** 1st—_sanctuary_, 2nd—_shield other_, 3rd—_protection from energy_, 4th—_spell
-immunity_, 5th—_[spell resistance](ref/rule/spell-resistance)_, 6th—_antimagic field_,
+immunity_, 5th—_[spell resistance](ref/spell/spell-resistance)_, 6th—_antimagic field_,
 7th—_repulsion_, 8th—_mind blank_, 9th—_prismatic sphere_.
 
 ## Defense Subdomain {#sec-defense-subdomain}

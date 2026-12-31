@@ -61,3 +61,7 @@ _[heroism](ref/spell/heroism)_. At 13th level, its caster level increases to its
 level.
 
 This replaces speak with animals of its kind and scry on familiar.
+
+Elemental whisper familiars, shaman spirit animals, witch familiars, and familiars that grant spells
+can't take the figment or soulbound familiar archetypes, because they are attached to patrons or
+spirits.

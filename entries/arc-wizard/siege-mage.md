@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "ultimate-combat"
-page = "75"
+page = "74"
 
 [fields]
 kind = "archetype"

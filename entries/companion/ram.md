@@ -42,3 +42,6 @@ Ability Scores: Str +4, Dex -2, Con +2
 Special Attacks: [powerful charge](ref/umr/powerful-charge) (1d8)
 Bonus Feat(s): [Improved Bull Rush](ref/feat/improved-bull-rush)
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).

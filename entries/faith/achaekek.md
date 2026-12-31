@@ -56,6 +56,25 @@ Thievery\
 > complete the somatic component of any spell you cast, and you treat sawtooth sabres as your divine
 > focus for the casting of divine spells.
 >
+> ### Boons: Evangelist
+>
+> **Sources:** Inner Sea Faiths pg 5
+>
+> 1. **Blessing of the Mantis (Sp)** [disguise self](ref/spell/disguise-self) 3/day,
+>   [invisibility](ref/spell/invisibility) 2/day, or [gaseous form](ref/spell/gaseous-form) 1/day
+> 1. **Walk Unseen (Su)** He Who Walks in Blood cloaks your steps, ensuring that you can move
+>   clandestinely during your hunts. You are constantly under the effects of a
+>   [pass without trace](ref/spell/pass-without-trace) spell, unless you wish to be followed. You
+>   also gain a +2 profane bonus on [Stealth](ref/skill/stealth) checks.
+> 1. **Second Face (Su)** Your deadly equipment is sacred to you. As long as you carry a
+>   [mask of the mantis](ref/magic-wondrous/mask-of-the-mantis) on your person (even if you do so by
+>   carrying it in an extradimensional space), you can instantly don it as a free action or as part
+>   of an attack of opportunity. While you wear a mask of the mantis, you can attempt to demoralize
+>   a creature within 30 feet using [Intimidate](ref/skill/intimidate) as a swift action. You no
+>   longer need to expend charges from a mask of the mantis to gain the effect of
+>   _[deathwatch](ref/spell/deathwatch)_, although you must expend charges as normal to use the
+>   mask's other effects.
+>
 > ### Boons: Exalted
 >
 > **Sources:** Inner Sea Faiths pg 5

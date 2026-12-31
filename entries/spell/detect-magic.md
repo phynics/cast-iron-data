@@ -102,7 +102,7 @@ dirt blocks it.
 
 Detect magic can be made permanent with a [permanency](ref/spell/permanency) spell.
 
-|Item|Faint Aura|Moderate|Strong|Overwhelming|
+|Spell or Object|Faint Aura|Moderate|Strong|Overwhelming|
 | --- | --- | --- | --- | --- |
 |Functioning spell (spell level)|3rd or lower|4th-6th|7th-9th|10th+ (deity-level)|
 |Magic item (caster level)|5th or lower|6th-11th|12th-20th|21st+ (artifact)|

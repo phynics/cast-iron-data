@@ -14,6 +14,10 @@ page = "86"
 kind = "none"
 +++
 
+Skills represent some of the most basic and yet most fundamental abilities your character possesses.
+As your character advances in level, he can gain new skills and improve his existing skills
+dramatically.
+
 Each level, your character gains a number of skill ranks dependent upon your class plus your
 Intelligence modifier. Investing a rank in a skill represents a measure of training in that skill.
 You can never have more ranks in a skill than your total number of Hit Dice.
@@ -26,18 +30,33 @@ number of skill ranks you gain when taking a level in one of the base classes is
 
 Humans gain 1 additional skill rank per class level. Characters who take a level in a favored class
 have the [option](ref/rule/favored-class) of gaining 1 additional skill rank or an additional hit
-point (or another bonus based on their race). If you select a level in a new class, all of its class
-skills are automatically added to your list of class skills, and you gain a +3 bonus on these skills
-if you have ranks in them.
+point. If you select a level in a new class, all of its class skills are automatically added to your
+list of class skills, and you gain a +3 bonus on these skills if you have ranks in them.
 
 ### Table 4-1: Skill Ranks
 
 |Class|Skill Ranks per Level|
 | --- | --- |
-|Antipaladin, Arcanist, Brawler, Cleric, Fighter, Magus, Paladin, Psychic, Sorcerer, Summoner, Warpriest, Witch, Wizard|2 + Int modifier|
-|Alchemist, Barbarian, Bloodrager, Cavalier, Druid, Gunslinger, Kineticist, Medium, Monk, Oracle, Occultist, Samurai, Shaman, Shifter, Skald, Spiritualist, Swashbuckler|4 + Int modifier|
-|Bard, Hunter, Inquisitor, Mesmerist, Ranger, Slayer, Vigilante|6 + Int modifier|
-|Ninja, Rogue|8 + Int modifier|
+|Barbarian|4 + Int modifier|
+|Bard|6 + Int modifier|
+|Cleric|2 + Int modifier|
+|Druid|4 + Int modifier|
+|Fighter|2 + Int modifier|
+|Monk|4 + Int modifier|
+|Paladin|2 + Int modifier|
+|Ranger|6 + Int modifier|
+|Rogue|8 + Int modifier|
+|Sorcerer|2 + Int modifier|
+|Wizard|2 + Int modifier|
+
+Classes from later books:
+
+|Class|Skill Ranks per Level|
+| --- | --- |
+|Antipaladin, Arcanist, Magus, Psychic, Summoner, Warpriest, Witch|2 + Int modifier|
+|Alchemist, Bloodrager, Brawler, Cavalier, Gunslinger, Kineticist, Medium, Occultist, Oracle, Samurai, Shaman, Shifter, Skald, Spiritualist, Swashbuckler|4 + Int modifier|
+|Hunter, Inquisitor, Investigator, Mesmerist, Slayer, Vigilante|6 + Int modifier|
+|Ninja|8 + Int modifier|
 
 ::: entry-link
 target = "ref/rule/skill-checks"

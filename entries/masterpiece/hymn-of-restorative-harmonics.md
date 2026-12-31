@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "divine-anthology"
+page = "8"
 
 [fields]
 kind = "class_option"

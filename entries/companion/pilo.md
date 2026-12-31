@@ -43,3 +43,8 @@ Attack: tail slap (1d4)
 Ability Scores: Str +2, Con +2
 Special Attacks: [poison](ref/umr/poison), quills
 :::
+
+Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
+([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).
+
+A kasatha druid can take this animal as an animal companion or use its form for wild shape.

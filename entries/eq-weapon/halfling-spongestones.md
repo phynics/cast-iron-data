@@ -26,6 +26,8 @@ available), a burning, oil-soaked spongestone deals +1d2 fire damage and can ign
 materials (such as a thatched roof). Allowing a spongestone to burn in a sling's cup for more than
 1d3 rounds gives the [sling](ref/eq-weapon/sling) the broken condition.
 
+It counts as a halfling weapon for the weapon familiarity halfling racial trait.
+
 ::: statblock
 Cost: 1 gp
 Weight: 0.2 lbs.

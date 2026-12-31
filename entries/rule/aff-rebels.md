@@ -31,6 +31,20 @@ Company), [Hellknights](ref/rule/aff-lawknights) (primarily the Order of the Rac
 [Norgorberites](ref/faith/norgorber), slavers\
 **Rivals:** none
 
+### Earning Affiliation
+
+**Example Affiliation Encounter:** In order to earn the trust of the Silver Ravens, a prospective
+affiliate must first arrange a meeting with an agent of the semisecret group. Doing so requires a
+successful DC 20 Bluff check to send a secret message in an area where the Silver Ravens are active;
+this Bluff check takes 1 hour to perform and must be done in a public area. On a successful check,
+the Silver Ravens send an agent to interview the prospective affiliate within 24 hours, and the
+would-be affiliate must agree to imbibe an [elixir of truth](ref/magic-wondrous/elixir-of-truth)
+during the meeting. The Silver Raven agent uses this opportunity to determine the affiliate's actual
+interests in the group and reasons for seeking aid, and the agent also ensures that the prospect is
+not secretly an agent of an opposing group, such as House Thrune, the church of Asmodeus or
+Norgorber, or some other enemy faction. After such an interview, the Silver Ravens generally accept
+all who are not obviously enemies.
+
 ### Associated Concepts
 
 **Prestige Classes:** [Argent Dramaturge](ref/pclass/argent-dramaturge)

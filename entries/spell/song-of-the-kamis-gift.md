@@ -12,7 +12,7 @@ access = [
 ]
 [[sources]]
 publication = "disciples-doctrine"
-page = "32"
+page = "31"
 
 [fields]
 kind = "list_row"

@@ -207,7 +207,36 @@ Animal companions can select from the following feats.
 Animal companions with an Intelligence of 3 or higher can select any feat they are physically
 capable of using. GMs might expand this list to include feats from other sources.
 
+### Animal Choices {#sec-animal-choices}
+
+Each animal companion has different starting sizes, speed, attacks, ability scores, and special
+qualities. All animal attacks are made using the creature's full base attack bonus unless otherwise
+noted. Animal attacks add the animal's Strength modifier to the damage roll, unless it is its only
+attack, in which case it adds 1-1/2 its Strength modifier. Some have special abilities, such as
+[scent](ref/umr/scent). As you gain levels, your animal companion improves as well, usually at 4th
+or 7th level, in addition to the standard bonuses noted on the Base Statistics table. Instead of
+taking the listed benefit at 4th or 7th level, you can instead choose to increase the companion's
+Dexterity and Constitution by 2.
+
 ### Archetypes
+
+You can typically apply these archetypes to animal companions, cavalier mounts, and paladin bonded
+mounts. If a particular animal companion alters, replaces, or simply doesn't have the appropriate
+feature, you can't apply the animal companion archetype to that animal companion. A cavalier or
+samurai mount can take animal companion archetypes that replace share spells by replacing the
+mount's Light Armor Proficiency feat and its master's ability to ignore the armor check penalty on
+Ride checks, but only if the master didn't alter or replace those abilities with an archetype.
+Animal companions with more than one natural attack and only primary natural attacks can't take a
+companion archetype that trades out Multiattack. Where levels are referenced in archetype
+descriptions, they refer to the class level of the companion's master in whichever class grants the
+companion as a class feature.
+
+Animal companions that have the aquatic special quality cannot survive on land unless they also have
+the amphibious quality - as such, these animal companions make poor choices for land-based
+campaigns.
+
+Plant companions are typically suitable only for specific archetypes, such as the treesinger druid
+archetype, but with the GM's permission, any druid could select a plant companion.
 
 **Aberrant Companion**
 

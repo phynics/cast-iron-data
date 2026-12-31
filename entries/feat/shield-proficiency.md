@@ -16,7 +16,7 @@ kind = "feat"
 feat_types = ["Combat"]
 benefit = "When you use a shield (except a tower shield), the shield's armor check penalty only applies to Strength- and Dexterity-based skills."
 normal = "When you are using a shield with which you are not proficient, you take the shield's armor check penalty on attack rolls and on all skill checks that involve moving."
-special = "Antipaladins, aristocrats, barbarians, bards, bloodragers, brawlers, cavaliers, clerics, druids, fighters, hunters, inquisitors, occultists, oracles, paladins, rangers, samurai, shifters, skalds, slayers, vigilantes, warpriests, and warriors all automatically have Shield Proficiency as a bonus feat. They need not select it."
+special = "Barbarians, bards, clerics, druids, fighters, paladins, and rangers all automatically have Shield Proficiency as a bonus feat. They need not select it."
 +++
 
 You are trained in how to properly use a shield.\
@@ -24,7 +24,8 @@ You are trained in how to properly use a shield.\
 applies to Strength- and Dexterity-based skills.\
 **Normal:** When you are using a shield with which you are not proficient, you take the shield's
 armor check penalty on attack rolls and on all skill checks that involve moving.\
-**Special:** Antipaladins, aristocrats, barbarians, bards, bloodragers, brawlers, cavaliers,
-clerics, druids, fighters, hunters, inquisitors, occultists, oracles, paladins, rangers, samurai,
-shifters, skalds, slayers, vigilantes, warpriests, and warriors all automatically have Shield
-Proficiency as a bonus feat. They need not select it.
+**Special:** Barbarians, bards, clerics, druids, fighters, paladins, and rangers all automatically
+have Shield Proficiency as a bonus feat. They need not select it.
+
+**Later classes.** This list names the classes of the _Core Rulebook_. The page of each later class
+states its own proficiencies.

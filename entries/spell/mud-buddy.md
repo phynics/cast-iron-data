@@ -32,7 +32,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Target", value = "5 cubic feet of earth or mud" },
 ]
-duration = "1 hour/level (d) (see text)"
+duration = "1 hour/level (D) (see text)"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "Create a Small mud minion that obeys your commands. A trip command ends the spell.", written = true }
@@ -45,7 +45,7 @@ Level: 2: Arcanist, Druid, Hunter, Sorcerer, Witch, Wizard
 Casting time: 1 standard action
 Components: V, S, M (1 pint of water)
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: 1 hour/level (d) (see text)
+Duration: 1 hour/level (D) (see text)
 Saving throw: none
 Spell resistance: no
 Target: 5 cubic feet of earth or mud

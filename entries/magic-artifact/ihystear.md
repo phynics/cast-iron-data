@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "book-of-the-damned"
-page = "198"
+page = "201"
 
 [fields]
 kind = "item"

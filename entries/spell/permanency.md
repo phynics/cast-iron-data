@@ -163,5 +163,7 @@ Additionally, the following spells can be cast upon objects or areas only and re
 |[Web](ref/spell/web)|10th|5,000 gp|
 |[Yellow sign](ref/spell/yellow-sign)|18th|40,000 gp|
 
+**Later books.** The tables also list spells from later books that can be made permanent.
+
 Spells cast on other targets are vulnerable to [dispel magic](ref/spell/dispel-magic) as normal. The
 GM may allow other spells to be made permanent.

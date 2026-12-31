@@ -38,9 +38,17 @@ tattered. While under this effect, the target takes a -5 penalty on saving throw
 effects and must attempt to save against all spells cast by others, even harmless or beneficial
 spells; **Cure** 2 consecutive saves
 
+The DC of the Craft (alchemy) check to brew a necrotoxin is 5 higher than the poison's Fortitude DC
+due to the temperamental process of its creation.
+
 ### Construction
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [unhallow](ref/spell/unhallow), creator must have 10 ranks in Craft (alchemy)
 Cost: 1,850 gp
 :::
+
+Charging necrotoxins with this power requires special rituals, reagents from undead creatures, and
+the channeling of negative energy during the brewing process. Because of the temperamental nature of
+the creation process, the DCs of Craft (alchemy) checks to brew a necrotoxin are equal to its
+Fortitude DC + 5.

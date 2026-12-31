@@ -63,3 +63,7 @@ else, and if removed from your grasp, it vanishes and the spell ends immediately
 
 If you conjure a weapon with the flaming, frost, shock, or thundering property, this spell has the
 fire, cold, electricity, or sonic descriptor (respectively).
+
+Normally, only dwarves may learn or prepare this spell, though spellcasters of other races with
+strong ties to their ancestors, or special individuals who greatly honor dwarven ancestors, may
+sometimes be granted the ability to call upon these magics.

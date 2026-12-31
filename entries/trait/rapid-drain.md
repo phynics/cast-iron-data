@@ -21,6 +21,5 @@ category = "Race"
 **Flavor:** The ferocity of your hunger grants you the ability to draw life from your victims
 faster.
 
-**Benefit:** When you use your
-_[blood drain](ref/carried/bestiary/rules/universal-monster-rules/blood-drain)_ ability, you gain 7
-temporary hit points instead of 5.
+**Benefit:** When you use your _[blood drain](ref/umr/blood-drain)_ ability, you gain 7 temporary
+hit points instead of 5.

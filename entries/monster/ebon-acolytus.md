@@ -126,6 +126,11 @@ An ebon acolytus is chiseled from a single block of dark stone, often black gran
 or some other lustrous material, and weighing at least 4,000 pounds. The stone must be of
 exceptional quality and costs at least 6,000 gp.
 
+An ebon acolytus is bound to its patron during its creation. It cannot be reconsecrated to a
+different deity, and those it sacrifices always appear in the same extraplanar realm. The being it
+is created to serve must be of at least deity-level power; all attempts to create servants that
+direct souls to a lesser or more vague source fail.
+
 ### Ebon Acolytus
 
 **CL** 11th; **Price** 24,000 gp\

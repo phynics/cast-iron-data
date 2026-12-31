@@ -40,6 +40,24 @@ passenger. During the course of the Adventure Path you will have many opportunit
 from the caravan (such as in towns or when you want to go exploring), and you can choose to leave
 NPCs back at the caravan site to ensure that they don't come to any harm.
 
+### Caravan Jobs
+
+|Traveler|Monthly Wage|
+| --- | --- |
+|Cook|10 gp|
+|Driver|10 gp|
+|Entertainer|50 gp|
+|Fortune-teller|PC or allied NPC only|
+|Guard|100 gp|
+|Guide|50 gp|
+|Healer|50 gp|
+|Hero|PC only|
+|Passenger|none|
+|Scout|100 gp|
+|Spellcaster|PC or allied NPC only|
+|Trader|10 gp|
+|Wainwright|10 gp|
+
 **Cook:** As long as a caravan has at least 1 cargo unit of stores (10 units of provisions, see
 [Caravan Equipment](ref/rule/caravan-equipment)) in storage in the caravan's cargo, a cook reduces
 the caravan's consumption score by 2 (to a minimum consumption equal to your total number of

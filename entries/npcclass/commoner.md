@@ -17,6 +17,8 @@ class_type = "npc"
 hit_die = "d6"
 +++
 
+**Alignment:** Any
+
 **Hit Die:** d6
 
 ### Class Skills

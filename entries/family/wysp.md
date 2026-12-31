@@ -57,6 +57,8 @@ and extraordinary abilities of such creatures (as usual, this does not include c
 elemental form). Kineticists within 30 feet who share the wysp's element gain a +1 competence bonus
 on attack rolls and damage rolls. The wysp's statistics already include these bonuses.
 
+A wysp's resonance doesn't stack with inspire courage.
+
 **Servitor (Ex)** A wysp is a natural servitor. When it uses the
 [aid another](ref/rule/aid-another-2) action to assist a creature benefiting from its resonance, the
 wisp can grant that creature a +4 bonus instead of +2. No other effect can increase this bonus

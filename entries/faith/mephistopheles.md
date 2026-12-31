@@ -35,10 +35,17 @@ kind = "none"
 
 ## Deific/Fiendish Obedience
 
+> _[Deific Obedience](ref/feat/deific-obedience):_\
 > Every day you must lie to someone for your own personal gain (this cannot be the same person more
 > than once a week). Additionally, once per week, you must write down a new secret that you have
 > learned about someone else and burn it as a sacrifice to Mephistopheles. Gain a +4 profane bonus
 > to Diplomacy checks attempted against targets whose attitudes are unfriendly or worse.
+>
+> _[Fiendish Obedience](ref/feat/fiendish-obedience) (Book of the Damned pg 74):_\
+> Using a quill and a vial of blood as ink, draw up a contract on a roll of parchment in which you
+> repledge your soul and your service to Mephistopheles in exchange for the power the Crimson Son
+> grants you this day and during your lifetime. Reroll the parchment and seal it with any symbol of
+> Mephistopheles you see fit. Gain DR 1/good and silver.
 
 ### Boons: [Deific Obedience](ref/feat/deific-obedience)
 

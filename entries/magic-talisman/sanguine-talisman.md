@@ -68,3 +68,8 @@ and might use his Sense Motive skill to aid a master he favors.
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [greater planar binding](ref/spell/planar-binding-greater), [lesser planar binding](ref/spell/planar-binding-lesser), or [planar binding](ref/spell/planar-binding)
 Cost: varies
 :::
+
+As an additional prerequisite to the creation of any type of devil talisman, the creator must
+herself summon a devil and bargain with it for it to be bound within the talisman. A devil summoned
+via [planar binding](ref/spell/planar-binding) that a summoner attempts to coerce into being bound
+within a devil talisman gains a +10 bonus on its opposed Charisma check.

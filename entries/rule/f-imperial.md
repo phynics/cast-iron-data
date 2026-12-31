@@ -16,8 +16,8 @@ kind = "none"
 
 **Goal:** Protect the Emperor\
 **Alignment:** N\
-**Good Class Choices:** Alchemist, Bard, Sorcerer, Wizard\
-**Challenging Class Choices:** Barbarian, Fighter, Rogue
+**Good Class Choices:** Barbarian, Fighter, Ranger, Rogue\
+**Challenging Class Choices:** Monk, Paladin, Wizard
 
 ### Joining
 

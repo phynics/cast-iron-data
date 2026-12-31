@@ -14,7 +14,7 @@ publication = "pathfinder-campaign-setting"
 page = "209"
 [[sources]]
 publication = "core-rulebook"
-page = "143"
+page = "143, 145"
 
 [fields]
 kind = "item"

@@ -14,13 +14,13 @@ publication = "pathfinder-51-the-hungry-storm"
 page = "67"
 [[sources]]
 publication = "pirates-of-the-inner-sea"
-page = "21"
+page = "19, 21"
 [[sources]]
 publication = "advanced-players-guide"
 page = "184"
 [[sources]]
 publication = "adventurers-armory"
-page = "19"
+page = "5, 19"
 
 [fields]
 kind = "item"

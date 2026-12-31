@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-equipment"
-page = "388"
+page = "390"
 
 [fields]
 kind = "none"

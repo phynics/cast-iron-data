@@ -31,26 +31,29 @@ You are educated in a field of study and can answer both simple and complex ques
 specialties. Below are listed typical fields of study.
 
 - [Arcana:](ref/skill/knowledge-arcana) ancient mysteries, magic traditions, arcane symbols;
-  non-robot [constructs](ref/type/construct), [dragons](ref/type/dragon),
-  [magical beasts](ref/type/magical-beast); arcane and psychic spellcasting, metamagic feats
+  [constructs](ref/type/construct), [dragons](ref/type/dragon),
+  [magical beasts](ref/type/magical-beast)
 - [Dungeoneering:](ref/skill/knowledge-dungeoneering) caverns, spelunking;
   [aberrations](ref/type/aberration), [oozes](ref/type/ooze)
-- [Engineering:](ref/skill/knowledge-engineering) buildings, aqueducts, bridges, fortifications;
-  [robots](ref/subtype/robot)
+- [Engineering:](ref/skill/knowledge-engineering) buildings, aqueducts, bridges, fortifications
 - [Geography:](ref/skill/knowledge-geography) lands, terrain, climate, people
 - [History:](ref/skill/knowledge-history) wars, colonies, migrations, founding of cities
 - [Local:](ref/skill/knowledge-local) legends, personalities, inhabitants, laws, customs,
-  traditions; [humanoids](ref/type/humanoid); classes that do not grant spells, feats that are not
-  teamwork or metamagic feats
+  traditions; [humanoids](ref/type/humanoid)
 - [Nature:](ref/skill/knowledge-nature) seasons and cycles, weather; [animals](ref/type/animal),
   [fey](ref/type/fey), [monstrous humanoids](ref/type/monstrous-humanoid), [plants](ref/type/plant),
-  [vermin](ref/type/vermin); classes with access to the druid or ranger spell list
-- [Nobility:](ref/skill/knowledge-nobility) lineages, heraldry, personalities, royalty; teamwork
-  feats
+  [vermin](ref/type/vermin)
+- [Nobility:](ref/skill/knowledge-nobility) lineages, heraldry, personalities, royalty
 - [Planes:](ref/skill/knowledge-planes) planar magic, the Inner Planes, the Outer Planes, the Astral
   Plane, the Ethereal Plane; [outsiders](ref/type/outsider)
 - [Religion:](ref/skill/knowledge-religion) gods and goddesses, mythic history, ecclesiastic
-  tradition, holy symbols; [undead](ref/type/undead); classes that grant divine spells
+  tradition, holy symbols; [undead](ref/type/undead)
+
+Later books add fields: Arcana covers arcane and psychic spellcasting and metamagic feats, Local
+covers classes that do not grant spells and feats that are not teamwork or metamagic feats, Nature
+covers classes with access to the druid or ranger spell list, Nobility covers teamwork feats, and
+Religion covers classes that grant divine spells (_Spymaster's Handbook_, see below). Robots fall
+under Engineering (_Technology Guide_).
 
 ### Check
 

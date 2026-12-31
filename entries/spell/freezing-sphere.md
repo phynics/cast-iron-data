@@ -26,7 +26,7 @@ casting_time = "1 standard action"
 components = "V, S, F (a small crystal sphere)"
 range = "long (400 ft. + 40 ft./level)"
 effects = [
-  { label = "Effect", value = "see text" },
+  { label = "Target, Effect, or Area", value = "see text" },
 ]
 duration = "instantaneous or 1 round/level; see text"
 saving_throw = "Reflex half; see text"
@@ -44,7 +44,7 @@ Range: long (400 ft. + 40 ft./level)
 Duration: instantaneous or 1 round/level; see text
 Saving throw: Reflex half; see text
 Spell resistance: yes
-Effect: see text
+Target, Effect, or Area: see text
 Descriptors: cold
 :::
 

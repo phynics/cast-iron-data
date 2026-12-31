@@ -27,7 +27,7 @@ Your critical hits blind your opponents.\
 for 1d4 rounds. The DC of this Fortitude save is equal to 10 + your base attack bonus. This feat has
 no effect on creatures that do not rely on eyes for sight or creatures with more than two eyes
 (although multiple critical hits might cause blindness, at the GM's discretion). Blindness can be
-cured by [heal](ref/spell/heal), [regeneration](ref/umr/regeneration),
+cured by [heal](ref/spell/heal), [regeneration](ref/spell/regenerate),
 [remove blindness](ref/spell/remove-blindness-deafness), or similar abilities.\
 **Special:** You can only apply the effects of one critical feat to a given critical hit unless you
 possess [Critical Mastery](ref/feat/critical-mastery).

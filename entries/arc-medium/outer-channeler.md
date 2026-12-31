@@ -102,8 +102,8 @@ level, the animal transforms into an outsider, taking the form of an
 subtype (such as a [cassisian](ref/monster/angel-cassisian) for an angel-invoking medium). The outer
 channeler doesn't need to meet the prerequisites to gain this
 [improved familiar](ref/ability/improved-familiars), and the improved familiar gains the ability to
-[change shape](ref/carried/bestiary/rules/universal-monster-rules/change-shape) between its outsider
-form and its animal form at will (as per _[beast shape II](ref/spell/beast-shape-2)_).
+[change shape](ref/umr/change-shape) between its outsider form and its animal form at will (as per
+_[beast shape II](ref/spell/beast-shape-2)_).
 
 This ability replaces a medium's haunt channeler and connection channel.
 
