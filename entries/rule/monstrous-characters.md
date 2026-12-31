@@ -33,26 +33,33 @@ the party.
 
 ### Alternative Races
 
-Only more experienced GMs should consider allowing players to play anything other than the races presented in the _Core Rulebook_, but if you want to start experimenting, the following races from the _Pathfinder RPG Bestiary_ are good choices for races that are close in power to those listed there.
+Only more experienced GMs should consider allowing players to play anything other than the races
+presented in Chapter 2, but if you want to start experimenting, the following races from the
+_Pathfinder RPG Bestiary_ are good choices for races that are close in power to those listed in
+Chapter 2.
 
-- [Aasimar](ref/monster/aasimar)
-- [Goblin](ref/monster/goblin)
-- [Hobgoblin](ref/monster/hobgoblin)
-- [Kobold](ref/monster/kobold)
-- [Merfolk](ref/monster/merfolk)
+- [Aasimar](ref/race/aasimar)
+- [Goblin](ref/race/goblin)
+- [Hobgoblin](ref/race/hobgoblin)
+- [Kobold](ref/race/kobold)
+- [Merfolk](ref/race/merfolk)
 - [Mite](ref/monster/mite)
-- [Orc](ref/monster/orc)
-- [Tengu](ref/monster/tengu)
-- [Tiefling](ref/monster/tiefling)
+- [Orc](ref/race/orc)
+- [Tengu](ref/race/tengu)
+- [Tiefling](ref/race/tiefling)
 
-The following races are somewhat more powerful, due to the fact that they possess racial Hit Dice, exceptional ability score modifiers, natural attacks, or other unusual abilities. These races are intended as monstrous foes, not as PC races, and if you allow players to play one of these creatures, you should allow characters who pick from the list above or from the seven core races to start play at 2nd level.
+The following races are somewhat more powerful, due to the fact that they possess racial Hit Dice,
+exceptional ability score modifiers, natural attacks, or other unusual abilities. These races are
+intended as monstrous foes, not as PC races, and if you allow players to play one of these
+creatures, you should allow characters who pick from the list above or from the seven core races to
+start play at 2nd level.
 
 - [Boggard](ref/monster/boggard)
 - [Bugbear](ref/monster/bugbear)
 - [Dark Creeper](ref/monster/dark-folk-dark-creeper)
-- [Drow](ref/monster/drow)
-- [Duergar](ref/monster/duergar)
+- [Drow](ref/race/drow)
+- [Duergar](ref/race/duergar)
 - [Gnoll](ref/monster/gnoll)
 - [Lizardfolk](ref/monster/lizardfolk)
 - [Morlock](ref/monster/morlock)
-- [Svirfneblin](ref/monster/svirfneblin)
+- [Svirfneblin](ref/race/svirfneblin)
