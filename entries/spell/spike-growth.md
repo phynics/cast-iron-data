@@ -59,6 +59,6 @@ until the injured creature receives a cure spell (which also restores lost hit p
 character can remove the penalty by taking 10 minutes to dress the injuries and succeeding on a Heal
 check against the spell's save DC.
 
-Magic traps are hard to detect. A rogue (only) can use the Perception skill to find a spike growth.
-The DC is 25 + spell level, or DC 28 for spike growth (or DC 27 for spike growth cast by a ranger).
-Spike growth can't be disabled with the Disable Device skill.
+Magic traps are hard to detect. A character with trapfinding can use the Perception skill to find a
+spike growth. The DC is 25 + spell level, or DC 28 for spike growth (or DC 27 for spike growth cast
+by a ranger). Spike growth can't be disabled with the Disable Device skill.

@@ -59,6 +59,6 @@ Unlike symbol of death, symbol of weakness has no hit point limit; once triggere
 weakness simply remains active for 10 minutes per caster level. A creature can only be affected by
 this symbol once.
 
-_Note:_ Magic traps such as symbol of weakness are hard to detect and disable. A rogue (only) can
-use the Perception skill to find a symbol of weakness and Disable Device to thwart it. The DC in
-each case is 25 + spell level, or 32 for symbol of weakness.
+_Note:_ Magic traps such as symbol of weakness are hard to detect and disable. While any character
+can use Perception to find a symbol, only a character with the trapfinding class feature can use
+Disable Device to disarm it. The DC in each case is 25 + spell level, or 32 for symbol of weakness.
