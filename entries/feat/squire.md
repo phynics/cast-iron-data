@@ -41,6 +41,8 @@ If you release your squire from service, you may gain a new one by scouting for 
 in a city or large town where members of your knightly order can typically be found, which requires
 at least 24 hours of uninterrupted scouting. This act can also replace a squire who has perished.
 
+The squire must be a member of the same order as the knight.
+
 **Graduation:** When you reach 7th level, this feat automatically upgrades to the Leadership feat
 (meaning that you effectively lose this feat and replace it with Leadership). You gain all the
 normal benefits of the Leadership feat, except that your squire must remain at least three levels
