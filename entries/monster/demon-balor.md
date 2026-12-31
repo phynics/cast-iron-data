@@ -2,13 +2,16 @@
 id = "ref/monster/demon-balor"
 kind = "creature"
 title = "Balor (Demon)"
-source_ids = ["bestiary"]
+source_ids = ["bestiary", "demons-revisited"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "demon_balor", path = "json/monsters29.json" },
 ]
 [[sources]]
 publication = "bestiary"
 page = "58"
+[[sources]]
+publication = "demons-revisited"
+page = "14"
 
 [fields]
 kind = "creature"
@@ -181,5 +184,25 @@ powers a balor lord might wield.
 > balor lord's Charisma modifier) or die. The body of a humanoid creature killed in this manner
 > immediately transforms into a demon under the balor lord's command (a babau, succubus, or shadow
 > demon, according to the balor lord's whim).
+>
+> _Angelslayer (Su)_ All weapon damage the balor lord inflicts, be it via natural weapons or wielded
+> weapons, is treated as chaotic, evil, and epic for the purposes of overcoming [damage
+> reduction](ref/umr/damage-reduction) and halting regeneration. The balor lord automatically
+> confirms all critical hits against angels, and gains a +4 profane bonus to its AC and on all
+> saving throws against attacks made by angels.
+>
+> _Stormlord (Su)_ The balor's spell-like abilities, death throes, and flaming body abilities can
+> inflict electricity damage instead of fire damage, as appropriate - the balor lord can decide to
+> adjust its fire damage in this way instantaneously. Electricity resistance is halved against this
+> electricity damage, and electricity immunity is treated as resist electricity 20. Up to once per
+> round when the balor lord is targeted by electricity damage, it can choose to heal damage equal to
+> the amount of electricity damage caused rather than simply be immune to the damage.
+>
+> _Swarm-Infested (Su)_ The balor lord is immune to damage and effects caused by swarms, and can
+> elect to exclude swarms from taking any damage from its energy-based attacks. It can direct the
+> actions of any mindless swarm within 90 feet as a free action. Three times per day as a swift
+> action, the balor can expel a fiendish advanced tick swarm from its body; the swarm appears in any
+> four contiguous 10-foot squares adjacent to the balor, has a fly speed of 50 feet (perfect), and
+> lasts until it is slain.
 
 **Family:** [Demon](ref/family/demon)

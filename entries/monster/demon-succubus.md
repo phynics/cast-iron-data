@@ -2,13 +2,16 @@
 id = "ref/monster/demon-succubus"
 kind = "creature"
 title = "Succubus (Demon)"
-source_ids = ["bestiary"]
+source_ids = ["bestiary", "demons-revisited"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "demon_succubus", path = "json/monsters29.json" },
 ]
 [[sources]]
 publication = "bestiary"
 page = "68"
+[[sources]]
+publication = "demons-revisited"
+page = "56"
 
 [fields]
 kind = "creature"
@@ -121,5 +124,29 @@ Among the demon hordes, a succubus can often rise to incredible heights of power
 manipulations and sensual charms, and many a demonic war has raged due to the subtle machinations of
 such creatures. A succubus is formed from the souls of particularly lustful and rapacious evil
 mortals.
+
+### Profane Temptations
+
+The succubus's ability to grant a profane gift to those she encounters is one of her most subtle
+methods of influencing mortal actions. Some succubi have variant profane gifts that grant additional
+boons to the target.
+
+**Gift of Transformation:** The succubus's profane gift also allows the target to use the succubus's
+[change shape](ref/umr/change-shape) ability. While using this ability, the succubus can also use
+_[detect thoughts](ref/spell/detect-thoughts)_ on the target, and the target's saving throws against
+this or the succubus's _[suggestion](ref/spell/suggestion)_ ability take a -4 penalty.
+
+**Gift of Domination:** The target can allow the succubus to use her _[dominate
+person](ref/spell/dominate-person)_ spell-like ability through the link to affect creatures as if
+the target had been the source of the spell-like ability. Whenever the target allows the succubus to
+do so, he gains a +2 profane bonus to a second ability score of his choice (other than the one
+already profanely enhanced) for 24 hours.
+
+**Gift of Recovery:** Once per day as an immediate action when the target fails a Will saving throw
+from a source other than the succubus who granted the profane gift, the character can allow the
+succubus to attempt a second Will saving throw (using her own Will save) to resist the effect. If
+the succubus fails the save the effect affects the character normally, but if she makes the save,
+the character is treated as if he made his initial Will save. The next time the succubus uses
+_suggestion_ on the PC, he automatically fails the saving throw.
 
 **Family:** [Demon](ref/family/demon)
