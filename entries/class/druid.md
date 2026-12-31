@@ -665,7 +665,7 @@ its inhabitants. Instead, like Old-Mage Jatembe, they treat with beings from the
 **Modifies or Replaces:** Woodland Stride; Trackless Step; Resist Nature's Lure; Wild Shape; A
 Thousand Faces
 
-**Description:** The jungle druid waches over the fecund jungles of the equatorial regions, rich in
+**Description:** The jungle druid watches over the fecund jungles of the equatorial regions, rich in
 life and ancient tradition.
 
 **Kraken Caller**

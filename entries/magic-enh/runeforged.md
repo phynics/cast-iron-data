@@ -113,7 +113,7 @@ Before the runeforge pool can enhance a weapon, two runeforge components must be
 pool. If the two objects both share the same opposition school, the pool itself glows golden, and
 wisps of energy writhe up out of the pool to caress any weapons within 30 feet of the pool's
 surface. The first weapon to be immersed in the pool glows brightly as several Thassilonian runes
-etch themselves on the weapon, permanently making it a runeforged weapon. (If the weapon annointed
+etch themselves on the weapon, permanently making it a runeforged weapon. (If the weapon anointed
 was nonmagical, the pool additionally grants it a +1 enhancement bonus.) The runeforge pool
 currently has enough latent energy stored to effectively enhance one weapon per PC (a separate set
 of components is required for each weapon). Once a weapon has been runeforged, it cannot be

@@ -30,4 +30,4 @@ they rely on the attacks hitting to be useful.
 Special senses and resistances to certain energy types are common in creatures of CR 5 and lower.
 [Damage reduction](ref/rule/damage-reduction), energy immunities, and regeneration are more common
 in creatures above CR 5. [Spell resistance](ref/rule/spell-resistance) and immunities become more
-common above CR 10. As a general rule a creature's spell resitance should equal its CR + 11.
+common above CR 10. As a general rule a creature's spell resistance should equal its CR + 11.

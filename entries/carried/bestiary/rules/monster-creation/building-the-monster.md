@@ -1231,7 +1231,7 @@ body = [
 
 ## Step 7: Other Statistics {#step-7-other-statistics}
 
-Using Table: Monster Statitics by CR, Table: Creature Statistics by Type, and Table: Statistics
+Using Table: Monster Statistics by CR, Table: Creature Statistics by Type, and Table: Statistics
 Summary, you can now determine many of the creature's other statistics.
 
 When building a creature's Armor Class, start by adding armor, shield, and natural armor bonuses to
@@ -1395,7 +1395,7 @@ they rely on the attacks hitting to be useful.
 Special senses and resistances to certain energy types are common in creatures of CR 5 and lower.
 [Damage reduction](ref/rule/damage-reduction), energy immunities, and regeneration are more common
 in creatures above CR 5. [Spell resistance](ref/rule/spell-resistance) and immunities become more
-common above CR 10. As a general rule a creature's spell resitance should equal its CR + 11.
+common above CR 10. As a general rule a creature's spell resistance should equal its CR + 11.
 
 ### Table: XP and GP Values by CR {#table-xp-and-gp-values-by-cr}
 

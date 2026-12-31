@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Osirion
+**Region:** Osirion (you must hail from there or have lived there for at least 1 year)
 
 **Benefit:** Whenever a caster level check is required to treat an affliction with magic (such as
 when casting [remove curse](ref/spell/remove-curse) on a cursed creature or object), you gain a +2

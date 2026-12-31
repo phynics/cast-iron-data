@@ -26,7 +26,7 @@ levels = [
   { class = "Wizard", level = 5 },
 ]
 casting_time = "1 standard action"
-components = "V, S, M (a fistful of naturally occuring material from a plane)"
+components = "V, S, M (a fistful of naturally occurring material from a plane)"
 range = "personal"
 effects = [
   { label = "Target", value = "you" },
@@ -44,7 +44,7 @@ Level: 3: Hunter, Ranger\
 4: Occultist, Summoner, Unchained Summoner\
 5: Arcanist, Druid, Sorcerer, Wizard
 Casting time: 1 standard action
-Components: V, S, M (a fistful of naturally occuring material from a plane)
+Components: V, S, M (a fistful of naturally occurring material from a plane)
 Range: personal
 Duration: 1 round/level (D)
 Saving throw: none

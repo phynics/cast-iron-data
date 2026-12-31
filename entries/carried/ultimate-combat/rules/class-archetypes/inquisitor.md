@@ -28,8 +28,8 @@ Inquisitions are like domains. Other classes that use domains can take inquisiti
 are typically weaker than the domains those classes can already choose because they don't grant
 domain spell slots or domain spells. If an inquisition's granted power calls for a saving throw, the
 DC of the save is equal to 10 + 1/2 the inquisitor's level + the inquisitor's Wisdom modifier. The
-inquistor's caster level for granted powers and [spell-like abilities](ref/umr/spell-like-abilities)
-is equal to her inquisitor level.
+inquisitor's caster level for granted powers and
+[spell-like abilities](ref/umr/spell-like-abilities) is equal to her inquisitor level.
 
 ### Black Powder Inquisition {#black-powder-inquisition}
 

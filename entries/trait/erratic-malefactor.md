@@ -35,4 +35,4 @@ You gain a +2 trait bonus on initiative checks. In addition, you are willing to 
 and have learned to use your allies' strengths to reinforce your own skills and abilities. Once per
 day, as long as an ally is within 10 feet of you, you can reroll a single attack roll or skill check
 before success or failure is known. You must take the results of the second roll, even if it is
-worse.
+worse. You must be chaotic evil to take this trait.

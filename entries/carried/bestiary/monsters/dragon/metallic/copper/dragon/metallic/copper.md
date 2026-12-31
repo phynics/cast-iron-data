@@ -101,7 +101,7 @@ earth.
 Ability Type: Extraordinary
 :::
 
-A juvenile or older copper dragon receives a +1 bonus per age categroy on Craft (traps) and
+A juvenile or older copper dragon receives a +1 bonus per age category on Craft (traps) and
 Perception checks made to locate a trap. Upon becoming a mature adult, he can also use Disable
 Device to disarm magic traps as if he had the rogue's Trapfinding class feature.
 

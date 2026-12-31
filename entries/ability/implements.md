@@ -19,8 +19,9 @@ page = "15"
 kind = "none"
 +++
 
-Occultists can chose from the following _implement schools,_ each representing a school of magic. An
-occultist can select an implement school more than once, as noted in the implements class feature.
+Occultists can choose from the following _implement schools,_ each representing a school of magic.
+An occultist can select an implement school more than once, as noted in the implements class
+feature.
 
 ### Panoplies
 

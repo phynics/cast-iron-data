@@ -14,14 +14,13 @@ page = "79"
 [fields]
 kind = "feat"
 feat_types = ["Story"]
-prerequisites = "You must have a familiar, and you must either be a member of House Merrosett or have the Initiated (witch) or Storied Lineage (wizard) background."
+prerequisites = "You must have a familiar, and you must either be a member of House Merrosett or have the Initiated or Storied Lineage background."
 benefit = "When you gain this feat, choose an animal aspect granted by the hunter's animal focus class ability and apply it to your familiar. Your hunter level for this ability is 1st, and you cannot change this ability once you have selected it. If your familiar dies, it loses its aspect and you may choose a new aspect if you take a new familiar. Your familiar's form is altered by superficial changes appropriate to its aspect."
 +++
 
 You have practiced your family's genetic experimentations upon your own familiar.\
 **Prerequisites:** You must have a familiar, and you must either be a member of House Merrosett or
-have the Initiated (witch) or Storied Lineage (wizard)
-[background](ref/rule/class-background-tables).\
+have the Initiated or Storied Lineage [background](ref/rule/class-background-tables).\
 **Benefit:** When you gain this feat, choose an animal aspect granted by the hunter's
 [animal focus](ref/ability/animal-foci) class ability and apply it to your familiar. Your hunter
 level for this ability is 1st, and you cannot change this ability once you have selected it. If your

@@ -153,7 +153,7 @@ slither along the ground for short periods of time.
 
 An average hyaleth is 16 feet long and weighs about 1,300 pounds.
 
-When not exploring the surface, hyaleths inhabit water-flled caverns and lakes deep underground. It
+When not exploring the surface, hyaleths inhabit water-filled caverns and lakes deep underground. It
 is here that the strange creatures are spawned, hatching from soft-shelled eggs laid by hyaleth
 queens. In some ways, these caverns are like the hives of social insects, with numerous hyaleths
 coming and going in a constant stream of activity. Some hyaleths are tasked with caring for the

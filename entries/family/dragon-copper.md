@@ -64,7 +64,7 @@ Juvenile-[hideous laughter](ref/spell/hideous-laughter); Adult-[stone shape](ref
 Old-[transmute rock to mud](ref/spell/transmute-rock-to-mud)/[mud to rock](ref/spell/transmute-mud-to-rock);
 Ancient-[wall of stone](ref/spell/wall-of-stone); Great wyrm-[move earth](ref/spell/move-earth).
 
-**Trap Master (Ex)** A juvenile or older copper dragon receives a +1 bonus per age categroy on
+**Trap Master (Ex)** A juvenile or older copper dragon receives a +1 bonus per age category on
 [Craft (traps)](ref/skill/craft-any) and [Perception](ref/skill/perception) checks made to locate a
 trap. Upon becoming a mature adult, he can also use [Disable Device](ref/skill/disable-device) to
 disarm magic traps as if he had the rogue's [Trapfinding](ref/ability/trapfinding) class feature.

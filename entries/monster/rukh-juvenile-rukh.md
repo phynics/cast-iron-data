@@ -92,6 +92,6 @@ provide a suitable amount of food for them and their young. Horses, camels, and 
 below often attract their attention, though they are careful to avoid creatures of roughly the same
 size or that most likely would be too powerful for them to best.
 
-A typical adult rukh stands nearly 35 feet tall with a wingspawn of over 60 feet. Although often
+A typical adult rukh stands nearly 35 feet tall with a wingspan of over 60 feet. Although often
 starving, they can weigh upward of 800 pounds. Juvenile rukhs usually stand about 10 feet tall, with
 a relatively small wingspan of near 18 feet. Most weigh about 200 pounds.

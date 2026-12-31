@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/transfering-resources"
 kind = "rule"
-title = "Transfering Resources"
+title = "Transferring Resources"
 source_ids = ["ultimate-campaign"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "transfering_resources", path = "json/rules_campaign_types05.json" },

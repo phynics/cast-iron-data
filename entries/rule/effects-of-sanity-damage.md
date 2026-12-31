@@ -48,7 +48,7 @@ to take sanity damage.
 |Situation|DC|Failure|Success|
 | --- | --- | --- | --- |
 |The first time a character encounters a dead body|10|1d3 sanity damage|0 sanity damage|
-|The first time a character encounters a gruesome scene of death|12|1d6 sanity damge|1 sanity damage|
+|The first time a character encounters a gruesome scene of death|12|1d6 sanity damage|1 sanity damage|
 |The first time a character encounters a horrifying creature\*|10 + CR of the creature|Sanity damage equal to 1/2 the creature's CR|Sanity damage equal to 1/4 the creature's CR|
 |Each time a character encounters a [qlippoth](ref/subtype/qlippoth) or other creature with a particularly horrific appearance|10 + CR of the creature|Sanity damage equal to the creature's CR|Sanity damage equal to 1/2 the creature's CR|
 |Each time a character encounters a [Great Old One](ref/family/great-old-one)|15 + CR of the creature|Sanity Damage equal to double the creature's CR|Sanity damage qual to the creature's CR|

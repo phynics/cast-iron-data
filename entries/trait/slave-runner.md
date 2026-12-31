@@ -22,4 +22,4 @@ category = "Social"
 **Benefit:** Once per day when attempting to directly free a slave, you gain a +2 trait bonus on
 your choice of an [Acrobatics](ref/skill/acrobatics) check, an
 [Escape Artist](ref/skill/escape-artist) check, a [Stealth](ref/skill/stealth) check, or a skill
-check attempted as part of a [heist](ref/rule/heists) or [pursuit](ref/rule/pursuit)
+check attempted as part of a [heist](ref/rule/heists) or [pursuit](ref/rule/pursuit).

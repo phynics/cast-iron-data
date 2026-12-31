@@ -19,7 +19,7 @@ category = "Social"
 **Penance:** Knights who follow this code and violate one of its tenets must perform penance based
 on the violation. If they are disgraced for violating the law when it was not acceptable, they must
 voluntarily surrender to the appropriate authority and receive proper punishment. If they allowed a
-criminal to escape, they must assist in the capture and punishment of the criminal. hl
+criminal to escape, they must assist in the capture and punishment of the criminal.
 
 **Code of Vigilance:** Knights who follow the code of vigilance believe that people are prone to
 chaos and society will eventually devolve into anarchy if given the opportunity. In order for
@@ -34,7 +34,7 @@ themselves to enforce it in the absence of other authority figures. Their vows a
 - I shall mete out appropriate punishment for those who violate the law, but only if no acceptable
   authority is readily available.
 - I shall remember that none are above the law, and that law is absolute. There shall be no
-  mitigating circumstances for any individual, regardless of station or position. hl
+  mitigating circumstances for any individual, regardless of station or position.
 
 **Benefit:** If you follow this code, you are always alert to those who transgress against the laws
 of civilization. You receive a +2 bonus on [Sense Motive](ref/skill/sense-motive) checks to gain a

@@ -19,3 +19,4 @@ category = "Social"
 **Flavor:** You've learned to deal amicably with individuals of questionable morals when necessary.
 
 **Benefit:** You gain a +1 trait bonus on Charisma-based skill checks to influence evil creatures.
+You must have a nonevil alignment in order to take this trait.

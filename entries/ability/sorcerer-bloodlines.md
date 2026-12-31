@@ -58,7 +58,7 @@ it does not replace.
 |[Martyred](ref/sorcbloodline/martyred)|An ancestor died for her convictions. Her sacrifice gave her descendants arcane power.|Retribution|
 |[Naga](ref/sorcbloodline/naga)|Naga blood flows within your veins. Perhaps a curious naga experimented upon one of your ancestors in an attempt to create the perfect servant, or maybe one of your ancestors was a shapeshifting naga. Either way, you boast powers similar to those of true nagas.||
 |[Nanite](ref/sorcbloodline/nanite)|Either you were born from one of the forgewombs scattered throughout the wastelands, or you were infected by nanites, which now course through your blood.||
-|[Oni](ref/sorcbloodline/oni)|As slaves of capricious oni lords, your ancestors were forced to yield to their masters' hedonistic desires, inevitably tainting their descendents with oni blood.||
+|[Oni](ref/sorcbloodline/oni)|As slaves of capricious oni lords, your ancestors were forced to yield to their masters' hedonistic desires, inevitably tainting their descendants with oni blood.||
 |[Orc](ref/sorcbloodline/orc)|The rage of your ancestors burns within you, and the taint of savage orc blood flows through your veins.||
 |[Pestilence](ref/sorcbloodline/pestilence)|You were born during the height of a great magical plague, to a mother suffering from an eldritch disease, or you suffered an eldritch pox as a child, such that your very soul now carries a blight of pestilence within it.||
 |[Phoenix](ref/sorcbloodline/phoenix)|One of your ancestors bore witness to a phoenix's resurrection and formed a bond with the magical creature. The resurrecting flames still course through your veins, surging with power.||

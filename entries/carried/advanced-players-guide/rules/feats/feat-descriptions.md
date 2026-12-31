@@ -563,7 +563,7 @@ body = [
   ],
   [
     { text = "Repositioning Strike\\*" },
-    { text = "Improved Repostion, base attack bonus +9" },
+    { text = "Improved Reposition, base attack bonus +9" },
     { text = "Attempt a reposition attack on a successful critical hit" },
   ],
   [

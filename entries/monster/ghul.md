@@ -173,7 +173,7 @@ within 20 feet. This functions like warp wood, but affects only metal objects th
 Fortitude save (attended objects use their wielder's saves). Armor or shields lose half their bonus
 to AC (enhancement bonuses are unaffected), and weapons are rendered useless except as improvised
 clubs. The transformation lasts 1 minute, after which the affected metal reverts to its normal
-state. The save DC is Charisma-based. Only a great ghul that was once a shaitain can have this
+state. The save DC is Charisma-based. Only a great ghul that was once a shaitan can have this
 ability.
 
 **Water's Fury (Su)** As a standard action, a great ghul may fire a jet of water in a 60-foot line.

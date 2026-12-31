@@ -34,7 +34,7 @@ Samurai during his early adventures as a [Pathfinder](ref/rule/aff-scholars). He
 returning with several bottles, and the decision served him well over the next several decades.
 
 Truecolor dye produces vibrant colors, yet the actual color that registers varies according to the
-personality and temperment of the viewer - the viewer's good, neutral, or evil alignment component
+personality and temperament of the viewer - the viewer's good, neutral, or evil alignment component
 determines the color he sees. Good viewers see a pleasing gold, while evil viewers see a rich blood
 red. A neutral viewer sees the dye as its actual color, a dull orange. Centuries ago, truecolor dye
 was used in the miracle courts of Tian Xia as a way to trick emissaries into revealing their

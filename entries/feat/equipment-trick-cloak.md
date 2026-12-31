@@ -18,8 +18,8 @@ benefit = "You can use any Equipment Trick related to the chosen item as long as
 special = "You can gain Equipment Trick multiple times. Each time you take the feat, it applies to a new type of equipment. (These are listed as separate feats for reading convenience.)"
 +++
 
-Choose a piece of equipment, such as an boots, a cloak, rope, a shield, or a heavy blade scabbard.
-You understand how to use that piece of equipment in combat.\
+Choose a piece of equipment, such as boots, a cloak, rope, a shield, or a heavy blade scabbard. You
+understand how to use that piece of equipment in combat.\
 **Prerequisites:** Base attack bonus +1.\
 **Benefit:** You can use any [Equipment Trick](ref/feat/equipment-trick) related to the chosen item
 as long as you meet the trick's prerequisites. If the item would normally be considered an
@@ -32,8 +32,8 @@ At the GM's discretion, you can use these tricks with any cloth object that is r
 and shape as a cloak for a creature of your size (such as a curtain).
 
 > **Dazzling Trail;** _([Dazzling Display](ref/feat/dazzling-display)):_ When you successfully use
-> Intimidate to demoralize an opponent while wearing a cloak, rope, a shield, you can increase the
-> duration of the demoralize effect by 1d4 rounds.
+> Intimidate to demoralize an opponent while wearing a cloak, you can increase the duration of the
+> demoralize effect by 1d4 rounds.
 >
 > **Distracting Cloak;** _(Stealth 3 ranks):_ When you attempt a Bluff check to feint, you can use
 > your cape to create a diversion instead of denying your opponent his Dexterity bonus to AC.
@@ -45,10 +45,10 @@ and shape as a cloak for a creature of your size (such as a curtain).
 > [concealment](ref/rule/concealment) against any of these targets at the start of each of their
 > turns, they automatically spot you at that time.
 >
-> **Parachute Cloak;** _(Acrobatics 5 ranks):_ While wearing a cloak, rope, a shield, you can adjust
-> your grip so that it catches the air as you fall. If you use both of your hands to hold on to your
-> cloak as you fall, you can attempt a DC 20 Acrobatics check to ignore the first 20 feet fallen (as
-> opposed to the usual DC 15 check to ignore only the first 10 feet), and you avoid falling
+> **Parachute Cloak;** _(Acrobatics 5 ranks):_ While wearing a cloak, you can adjust your grip so
+> that it catches the air as you fall. If you use both of your hands to hold on to your cloak as you
+> fall, you can attempt a DC 20 Acrobatics check to ignore the first 20 feet fallen (as opposed to
+> the usual DC 15 check to ignore only the first 10 feet), and you avoid falling
 > [prone](ref/rule/prone) at the end of your jump even if you take damage.
 >
 > **Suerte de Capote;** _([Dueling Cape](ref/feat/dueling-cape)):_ While using the Dueling Cape feat

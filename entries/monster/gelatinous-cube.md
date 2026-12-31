@@ -121,7 +121,7 @@ Sages believe these creatures evolved as a specialized advancement of
 [gray oozes](ref/monster/gray-ooze). Some beings use gelatinous cubes as protectors of dungeons and
 underground fortifications, trapping the immense creatures in massive metal crates and transporting
 them through either slave power or magic to their final guard posts. They make particularly
-efficient waste disposal mechanisims as well - a tribe that can trap a gelatinous cube in a pit or
+efficient waste disposal mechanisms as well - a tribe that can trap a gelatinous cube in a pit or
 other area that it cannot climb out of can use it as a midden or even a deadly trap, depending only
 on the ingenuity of the creatures who caught it.
 

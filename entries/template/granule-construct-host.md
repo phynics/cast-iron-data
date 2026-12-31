@@ -59,7 +59,7 @@ those natural weapons. A granule construct host fighting without weapons uses ei
 or its primary natural weapon (if it has any). A granule construct host armed with a weapon uses its
 claw or a weapon, as it desires.
 
-**Damage:** Granule construct hosts have 2 claw attacks. If the base creatue does not have this
+**Damage:** Granule construct hosts have 2 claw attacks. If the base creature does not have this
 attack form, use the appropriate damage value from the table below according to the granule
 construct host's size. Creatures that have other kinds of natural weapons retain their old damage
 values or use the appropriate value from the table below, whichever is better.
@@ -105,7 +105,7 @@ creature and gains those described below.
 > fleeing from the source of the overwhelming threat.
 
 **Abilities:** Modify from the base creature as follows: +2 Con, -6 Cha (minimum of 1). A granule
-construct host's body twists into a monsterous mockery of its former shape, all bulging veins and
+construct host's body twists into a monstrous mockery of its former shape, all bulging veins and
 dark shadows moving beneath their skin.
 
 **CR:** As base creature.

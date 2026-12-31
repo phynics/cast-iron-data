@@ -22,7 +22,7 @@ casting_time = "1 standard action"
 components = "V, S, DF"
 range = "10 ft."
 effects = [
-  { label = "Area", value = "10-ft.-radius emanantion, centered on you" },
+  { label = "Area", value = "10-ft.-radius emanation, centered on you" },
 ]
 duration = "1 minute/level (D)"
 saving_throw = "none"
@@ -40,7 +40,7 @@ Range: 10 ft.
 Duration: 1 minute/level (D)
 Saving throw: none
 Spell resistance: yes
-Area: 10-ft.-radius emanantion, centered on you
+Area: 10-ft.-radius emanation, centered on you
 :::
 
 The antiplant shell spell creates an invisible, mobile barrier that keeps all creatures within the

@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** underground
+**Region:** any subterranean dungeon
 
 **Flavor:** Not only are you competent while deep underground, you thrive in these perilous
 environs. Whether you were born in one of the labyrinthine tunnels that riddle the islands of the

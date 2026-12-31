@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Tian Xia
+**Region:** Tian Xia (you must hail from there or have lived there for at least 1 year)
 
 **Flavor:** For as long as you can remember, the spirits have always whispered into your ears and
 guided you - provided that you appease them.

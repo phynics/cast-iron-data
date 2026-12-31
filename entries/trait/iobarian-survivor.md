@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Iobaria
+**Region:** Iobaria (you must hail from there or have lived there for at least 1 year)
 
 **Benefit:** Whenever you are exposed to a disease while you are trying to treat an afflicted
 creature, you gain a +4 trait bonus on your Fortitude saving throw to resist contracting the disease

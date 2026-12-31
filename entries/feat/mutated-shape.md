@@ -25,7 +25,7 @@ can be used as part of a full attack using your highest base attack bonus, and i
 described in the table below. This appendage lasts for as long as you stay in the same form with
 this use of wild shape.
 
-|Attack|Fine|Diminutive|Tiny|Small|Medium|Large|Huge|Gargantuan|Collosal|Damage Type|Attack Type|
+|Attack|Fine|Diminutive|Tiny|Small|Medium|Large|Huge|Gargantuan|Colossal|Damage Type|Attack Type|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |Bite|1|1d2|1d3|1d4|1d6|1d8|2d6|2d8|4d6|B/P/S|Primary|
 |Claw|-|1|1d2|1d3|1d4|1d6|1d8|2d6|2d8|B/S|Primary|

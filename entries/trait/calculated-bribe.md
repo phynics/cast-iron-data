@@ -18,7 +18,7 @@ category = "Social"
 
 **Penance:** Knights who violate this code must perform penance by placing money into a fund to
 guard against their order's future poverty. The amount required for a knight to set aside is 100
-gold × the knight's current level. hl
+gold × the knight's current level.
 
 **Code of Perseverance:** Knights who follow the code of perseverance believe that to truly serve a
 purpose, an organization or group of individuals must first look to its own survival. Deeds are
@@ -33,7 +33,7 @@ knights collect power and wealth, always looking to the future. Their vows are a
 - If I have an opportunity to seize power, I will not hesitate to take it if it will strengthen my
   position.
 - I will not take unnecessary risks that place my future or the future of my organization in
-  jeopardy. hl
+  jeopardy.
 
 **Flavor:** If you follow this code, you are keenly aware of the value of actions as well as goods.
 

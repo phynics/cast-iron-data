@@ -113,7 +113,7 @@ in the darkness below, while other theories include all merfolk in this sinister
 that even those merfolk who believe they control their own destinies are, in fact, merely unknowing
 puppets of a sinister and unknown master race deep under the sea.
 
-### Advancment and Variants
+### Advancement and Variants {#sec-advancment-and-variants}
 
 Merfolk advance by character class. Adventuring merfolk are most often bards, kineticists, rangers,
 skalds, sorcerers, and swashbucklers. They explore coastlines and sunken ruins, and they

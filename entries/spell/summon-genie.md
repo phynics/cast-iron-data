@@ -61,4 +61,4 @@ Subschool: summoning
 ### Summon Genie
 
 This spell functions like [lesser summon genie](ref/spell/summon-genie-lesser), except you can
-summon one djnni or 1d3 jann.
+summon one djinni or 1d3 jann.

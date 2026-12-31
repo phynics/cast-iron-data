@@ -69,7 +69,7 @@ permanent.
 |Greater Curse Terrain|15th|17,500 gp|
 |Supreme Curse Terrain|19th|27,500 gp|
 
-#### Minor Perillous Demesne
+#### Minor Perilous Demesne {#sec-minor-perillous-demesne}
 
 **Type** regional curse; **Area** 300-foot-radius emanation; **Save** Will DC 13 to remove\
 **Effect** Up to three hazards (see the [Environments section](ref/rule/horror-environments)), each
