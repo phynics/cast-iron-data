@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "advanced-race-guide"
-page = "100"
+page = "101"
 
 [fields]
 kind = "item"

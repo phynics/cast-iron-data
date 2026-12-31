@@ -5,7 +5,7 @@ title = "Aasen mortar"
 source_ids = ["pathfinder-71-rasputin-must-die"]
 [[sources]]
 publication = "pathfinder-71-rasputin-must-die"
-page = "65"
+page = "65, 66"
 
 [fields]
 kind = "item"

@@ -15,7 +15,7 @@ access = [
 ]
 [[sources]]
 publication = "villain-codex"
-page = "104"
+page = "105"
 
 [fields]
 kind = "archetype"

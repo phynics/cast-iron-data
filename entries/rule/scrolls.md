@@ -60,13 +60,17 @@ requirements.
 
 - The spell must be of the correct type (arcane, divine, or psychic).
 
-  - Arcane spellcasters (alchemists, arcanists, bards, bloodragers, investigators, magi, skalds,
-    sorcerers, summoners, witches, wizards) can only create and use scrolls containing arcane
+  - Arcane spellcasters (wizards, sorcerers, and bards) can only use scrolls containing arcane
     spells.
-  - Divine spellcasters (antipaladins, clerics, druids, hunters, inquisitors, oracles, paladins,
-    rangers, shamans, warpriests) can only create and use scrolls containing divine spells.
-  - Psychic spellcasters (mediums, mesmerists, occultists, psychics, spiritualists) can only create
-    and use scrolls containing psychic spells.
+  - Divine spellcasters (clerics, druids, paladins, and rangers) can only use scrolls containing
+    divine spells.
+  - The type of scroll a character creates is also determined by his class.
+  - Classes from later books: arcanists, bloodragers, magi, skalds, summoners, and witches are
+    arcane spellcasters. Antipaladins, hunters, inquisitors, oracles, shamans, and warpriests are
+    divine spellcasters. Mediums, mesmerists, occultists, psychics, and spiritualists are psychic
+    spellcasters and can only use scrolls containing psychic spells. Alchemists and investigators
+    cannot use scrolls unless they use the [Use Magic Device](ref/skill/use-magic-device) skill to
+    do so.
 - The user must have the spell on her class list.
 - The user must have the requisite ability score.
 
@@ -140,8 +144,9 @@ _Also see: [Random Scrolls (Gamemastery)](ref/rule/random-scrolls)_
 
 **Spontaneous Full Casters:** Sorcerer. From later books: Arcanist, Oracle, Psychic.
 
-**Two-Thirds Casters:** Bard. From later books: Alchemist, Hunter, Inquisitor, Investigator, Magus,
-Mesmerist, Occultist, Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest.
+**Two-Thirds Casters:** Bard. From later books: Hunter, Inquisitor, Magus, Mesmerist, Occultist,
+Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest. Alchemists and investigators use
+extracts and are not spellcasters, so they are not in this list.
 
 **Delayed Casters:** (Caster level is equal to class level - 3) Paladin, Ranger. From later books:
 Antipaladin.

@@ -15,7 +15,7 @@ publication = "ultimate-wilderness"
 page = "68"
 [[sources]]
 publication = "people-of-the-sands"
-page = "15"
+page = "19"
 
 [fields]
 kind = "archetype"

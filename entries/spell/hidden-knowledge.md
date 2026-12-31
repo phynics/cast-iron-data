@@ -12,7 +12,7 @@ access = [
 ]
 [[sources]]
 publication = "adventurers-guide"
-page = "60"
+page = "61"
 [[sources]]
 publication = "second-darkness-players-guide"
 page = "26"

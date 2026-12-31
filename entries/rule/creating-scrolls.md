@@ -56,8 +56,9 @@ _Skill Used in Creation:_ Spellcraft, Craft (calligraphy), or Profession (scribe
 
 **Spontaneous Full Casters:** Sorcerer. From later books: Arcanist, Oracle, Psychic.
 
-**Two-Thirds Casters:** Bard. From later books: Alchemist, Hunter, Inquisitor, Investigator, Magus,
-Mesmerist, Occultist, Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest.
+**Two-Thirds Casters:** Bard. From later books: Hunter, Inquisitor, Magus, Mesmerist, Occultist,
+Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest. Alchemists and investigators use
+extracts and are not spellcasters, so they are not in this list.
 
 **Delayed Casters:** (Caster level is equal to class level - 3) Paladin, Ranger. From later books:
 Antipaladin.

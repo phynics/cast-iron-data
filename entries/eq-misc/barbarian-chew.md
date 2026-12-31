@@ -20,7 +20,7 @@ publication = "rise-of-the-runelords-players-guide"
 page = "11"
 [[sources]]
 publication = "adventurers-armory"
-page = "19"
+page = "18, 21"
 
 [fields]
 kind = "item"

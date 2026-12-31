@@ -22,7 +22,7 @@ publication = "pathfinder-61-shards-of-sin"
 page = "64"
 [[sources]]
 publication = "no-response-from-deepmar"
-page = "21"
+page = "14, 21"
 
 [fields]
 kind = "item"

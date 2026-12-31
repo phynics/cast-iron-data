@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
-page = "293"
+page = "294"
 
 [fields]
 kind = "spell"

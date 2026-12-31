@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "adventurers-armory"
-page = "12, 19"
+page = "12, 20"
 [[sources]]
 publication = "pathfinder-8-seven-days-to-the-grave"
 page = "61"

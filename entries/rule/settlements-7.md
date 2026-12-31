@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "game-mastery-guide"
-page = "208"
+page = "209"
 
 [fields]
 kind = "none"

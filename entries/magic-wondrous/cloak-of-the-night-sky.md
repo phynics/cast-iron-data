@@ -14,7 +14,7 @@ publication = "inner-sea-gods"
 page = "262"
 [[sources]]
 publication = "gods-and-magic"
-page = "55"
+page = "56"
 
 [fields]
 kind = "item"

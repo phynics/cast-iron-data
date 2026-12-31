@@ -99,7 +99,8 @@ feats (all), metamagic feats (all), [Lightning Reflexes](ref/feat/lightning-refl
 [Improved Initiative](ref/feat/improved-initiative),
 [Improved Two-Weapon Fighting](ref/feat/improved-two-weapon-fighting),
 [Improved Vital Strike](ref/feat/improved-vital-strike),
-[Two-Weapon Defense](ref/feat/two-weapon-defense), M, [Two-Weapon Rend](ref/feat/two-weapon-rend),
+[Two-Weapon Defense](ref/feat/two-weapon-defense),
+[Two-Weapon Fighting](ref/feat/two-weapon-fighting), [Two-Weapon Rend](ref/feat/two-weapon-rend),
 [Vital Strike](ref/feat/vital-strike), and [Weapon Focus](ref/feat/weapon-focus).
 
 **Ranged:** [Deadly Aim](ref/feat/deadly-aim), [Far Shot](ref/feat/far-shot),

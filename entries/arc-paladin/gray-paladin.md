@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "ultimate-intrigue"
-page = "69"
+page = "70"
 
 [fields]
 kind = "archetype"

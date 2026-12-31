@@ -38,7 +38,7 @@ bonus or penalty on attack rolls or to a defender's Armor Class.
 |Blinded|-2^[4](ref/rule/combat-modifiers#footnote-4)^|-2^[4](ref/rule/combat-modifiers#footnote-4)^|
 |Concealed or invisible|See Concealment|See Concealment|
 |Cowering|-2^[4](ref/rule/combat-modifiers#footnote-4)^|-2^[4](ref/rule/combat-modifiers#footnote-4)^|
-|Entangled|+0^[2](ref/rule/combat-modifiers#footnote-2)^|+0^[2](ref/rule/combat-modifiers#footnote-2)^|
+|Entangled|+0^[6](ref/rule/combat-modifiers#footnote-6)^|+0^[6](ref/rule/combat-modifiers#footnote-6)^|
 |Flat-footed|+0^[4](ref/rule/combat-modifiers#footnote-4)^|+0^[4](ref/rule/combat-modifiers#footnote-4)^|
 |Grappling (but the attacker is not)|+0|+0|
 |Helpless|-4^[5](ref/rule/combat-modifiers#footnote-5)^|+0^[5](ref/rule/combat-modifiers#footnote-5)^|
@@ -68,6 +68,10 @@ The defender loses any Dexterity bonus to AC.
 ###### ^5^ {#footnote-5}
 
 The defender is denied his Dexterity bonus to his Armor Class.
+
+###### ^6^ {#footnote-6}
+
+An entangled character takes a -4 penalty to Dexterity.
 
 ::: entry-link
 target = "ref/rule/cover"

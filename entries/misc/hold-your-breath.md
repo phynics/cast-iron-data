@@ -20,4 +20,4 @@ full-round action (such as making an attack), the remainder of the duration for 
 your breath is reduced by 1 round. (Effectively, a character in combat can hold his breath only half
 as long as normal.) After that period of time, you must make a DC 10 Constitution check every round
 to continue holding your breath. Each round, the DC for that check increases by 1. If you fail the
-Constitution check, you begin to [suffocate](ref/rule/suffocation).
+Constitution check, you begin to [drown](ref/rule/drowning).

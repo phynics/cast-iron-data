@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "heroes-of-golarion"
-page = "26"
+page = "27"
 
 [fields]
 kind = "class_option"

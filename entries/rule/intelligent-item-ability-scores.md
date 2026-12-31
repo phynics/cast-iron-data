@@ -23,7 +23,7 @@ gp for being an intelligent item).
 
 ### Table 15-22
 
-|Score Base|Price Modifier|Ego Modifier|
+|Score|Base Price Modifier|Ego Modifier|
 | --- | --- | --- |
 |10|-|-|
 |11|+200 gp|-|

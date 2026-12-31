@@ -23,7 +23,7 @@ publication = "inner-sea-world-guide"
 page = "290"
 [[sources]]
 publication = "adventurers-armory"
-page = "0"
+page = "inside cover"
 [[sources]]
 publication = "advanced-race-guide"
 page = "117"

@@ -11,7 +11,7 @@ publication = "ultimate-equipment"
 page = "57, 67"
 [[sources]]
 publication = "core-rulebook"
-page = "158"
+page = "156, 158"
 [[sources]]
 publication = "adventurers-armory"
 page = "19"

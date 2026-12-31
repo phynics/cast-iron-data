@@ -17,7 +17,7 @@ publication = "pirates-of-the-inner-sea"
 page = "19, 21"
 [[sources]]
 publication = "advanced-players-guide"
-page = "184"
+page = "182, 185"
 [[sources]]
 publication = "adventurers-armory"
 page = "5, 19"

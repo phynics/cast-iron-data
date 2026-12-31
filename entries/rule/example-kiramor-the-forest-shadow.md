@@ -68,7 +68,7 @@ in forests)
 **Speed** 30 ft.\
 **Melee** mwk rapier +10 (1d6+1/18-20)\
 **Ranged** +1 longbow +10 (1d8+1/×3)\
-**Ranged** +1 longbow +8+8 (1d8+1/×3)\
+**Ranged** +1 longbow +8/+8 (1d8+1/×3)\
 **Special Attacks** favored enemy (humanoid \[orc\]), favored terrain (forest), rogue talents
 (bleeding attack), sneak attack (1d6)
 

@@ -12,7 +12,7 @@ publication = "advanced-players-guide"
 page = "156"
 [[sources]]
 publication = "pathfinder-campaign-setting"
-page = "86"
+page = "87"
 
 [fields]
 kind = "feat"

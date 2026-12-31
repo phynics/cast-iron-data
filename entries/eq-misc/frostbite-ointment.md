@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-51-the-hungry-storm"
-page = "67"
+page = "67, 68"
 
 [fields]
 kind = "item"

@@ -68,7 +68,7 @@ Diminutive ×1/2, Tiny ×3/4, Small ×1, Medium ×1-1/2, Large ×3, Huge ×6, Ga
 |1|3 lbs. or less|4-6 lbs.|7-10 lbs.|
 |2|6 lbs. or less|7-13 lbs.|14-20 lbs.|
 |3|10 lbs. or less|11-20 lbs.|21-30 lbs.|
-|4|13 lbs. or less|13-26 lbs.|27-40 lbs.|
+|4|13 lbs. or less|14-26 lbs.|27-40 lbs.|
 |5|16 lbs. or less|17-33 lbs.|34-50 lbs.|
 |6|20 lbs. or less|21-40 lbs.|41-60 lbs.|
 |7|23 lbs. or less|24-46 lbs.|47-70 lbs.|
@@ -118,7 +118,7 @@ The table below provides reduced speed figures for all base speeds from 5 feet t
 |5 ft.|5 ft.|
 |10 ft.-15 ft.|10 ft.|
 |20 ft.|15 ft.|
-|25 ft.-30 ft.ft.|20 ft.|
+|25 ft.-30 ft.|20 ft.|
 |35 ft.|25 ft.|
 |40 ft.-45 ft.|30 ft.|
 |50 ft.|35 ft.|

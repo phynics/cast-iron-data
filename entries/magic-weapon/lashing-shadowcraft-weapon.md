@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "blood-of-shadows"
-page = "22"
+page = "23"
 
 [fields]
 kind = "item"

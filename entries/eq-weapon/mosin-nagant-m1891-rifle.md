@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-71-rasputin-must-die"
-page = "64"
+page = "64, 65"
 
 [fields]
 kind = "item"

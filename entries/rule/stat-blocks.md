@@ -25,3 +25,7 @@ adventures, and that's just the beginning: you can use stat blocks from other mo
 adventures just as easily in your game. One good trick is to copy a stat block onto a 3×5 card or
 into a small document you can easily bring up on your computer during the game - you can keep these
 cards and documents forever to reuse them as needed.
+
+Think of stat blocks as shorthand versions of character sheets. For a more detailed description of
+how to read a stat block or additional examples of what a stat block looks like, consult the
+_Pathfinder RPG Bestiary_.

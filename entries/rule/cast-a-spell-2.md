@@ -31,7 +31,7 @@ casting for at least 1 full round. While casting a spell, you don't threaten any
 This action is otherwise identical to the cast a spell action described under Standard Actions.
 
 **Casting a Metamagic Spell:** Sorcerers and bards must take more time to cast a metamagic spell
-(one enhanced by a metamagic feat than a regular spell. If a spell's normal casting time is 1
+(one enhanced by a metamagic feat) than a regular spell. If a spell's normal casting time is 1
 standard action, casting a metamagic version of the spell is a full-round action for a sorcerer or
 bard (except for spells modified by the [Quicken Spell](ref/feat/quicken-spell) feat, which take 1
 swift action to cast). Note that this isn't the same as a spell with a 1-round casting time. Spells

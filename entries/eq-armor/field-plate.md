@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "inner-sea-world-guide"
-page = "291"
+page = "290, 291"
 [[sources]]
 publication = "pathfinder-campaign-setting"
 page = "211"

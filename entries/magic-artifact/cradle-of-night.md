@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "cradle-of-night"
-page = "57"
+page = "55"
 
 [fields]
 kind = "item"

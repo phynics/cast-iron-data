@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "agents-of-evil"
-page = "22"
+page = "22, 23"
 
 [fields]
 kind = "item"

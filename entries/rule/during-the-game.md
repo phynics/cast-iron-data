@@ -14,10 +14,10 @@ page = "402"
 kind = "none"
 +++
 
-The bulk of this section provides the rules you need to adjudicate the game and run things, but
-there are many other problems and events that can come up that require you to think quickly before
-they become disruptive. Listed here are several of the more common speed bumps and problems that
-you'll invariably be called upon to handle during the game.
+The bulk of the _Core Rulebook_ provides the rules you need to adjudicate the game and run things,
+but there are many other problems and events that can come up that require you to think quickly
+before they become disruptive. Listed here are several of the more common speed bumps and problems
+that you'll invariably be called upon to handle during the game.
 
 **Cheating and Fudging:** We all know that cheating is bad. But sometimes, as a GM, you might find
 yourself in a situation where cheating might improve the game. We prefer to call this "fudging"
@@ -35,8 +35,8 @@ werewolves, only to realize too late that none of the PCs have silver weapons an
 hurt them. In this case, it's okay to cheat and say that these werewolves are hurt by normal
 weapons, or to have the town guard (armed with silver arrows) show up at the last minute to save the
 PCs. As long as you can keep such developments to a minimum, these on-the-spot adjustments can even
-enhance the game: since the town guard saved the PCs, it can give you leverage over the PCs to send
-them on their next quest as repayment to the guards!
+enhance the game: so the town guard saved the PCs, but now that they have, it can give you leverage
+over the PCs to send them on their next quest as repayment to the guards!
 
 **Divine Intervention:** The literary term for it is deus ex machina: "god from the machine." This
 is what happens in a story when a plot device manifests in an unexpected (and usually unsatisfying)

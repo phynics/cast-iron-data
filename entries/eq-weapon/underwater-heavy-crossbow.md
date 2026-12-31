@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "ranged-tactics-toolbox"
-page = "0"
+page = "inside cover"
 [[sources]]
 publication = "advanced-race-guide"
 page = "195"

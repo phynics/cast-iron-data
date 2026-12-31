@@ -22,9 +22,11 @@ flanking them, unless the attacker has at least four more rogue levels (or level
 granting sneak attack) than the target has levels in the class that grants improved uncanny dodge.
 
 This ability is gained at 5th level by the [bloodrager](ref/class/bloodrager),
-[barbarian](ref/class/barbarian), and [unchained barbarian](ref/class/unchained-barbarian), and at
-8th level by the [rogue](ref/class/rogue), [unchained rogue](ref/class/unchained-rogue),
-[ninja](ref/class/ninja), and [skald](ref/class/skald).
+[barbarian](ref/class/barbarian), [unchained barbarian](ref/class/unchained-barbarian),
+[assassin](ref/pclass/assassin), and [shadowdancer](ref/pclass/shadowdancer); at 7th level by the
+[stalwart defender](ref/pclass/stalwart-defender); and at 8th level by the [rogue](ref/class/rogue),
+[unchained rogue](ref/class/unchained-rogue), [ninja](ref/class/ninja), and
+[skald](ref/class/skald).
 
 If a character already has uncanny dodge from another class, the levels from the classes that grant
 uncanny dodge stack to determine the minimum sneak attack level required to flank the character.

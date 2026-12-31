@@ -105,15 +105,15 @@ on a trio of Small earth elemental servants (at CR 1, each is worth 400 XP) to f
 giant.
 
 **Adding NPCs:** Creatures whose Hit Dice are solely a factor of their class levels and not a
-feature of their race are factored into combats a little differently than normal monsters or
-monsters with class levels. A creature that possesses class levels, but does not have any racial Hit
-Dice, is factored in as a creature with a CR equal to its class levels -1. A creature that only
-possesses non-player class levels ([Adept](ref/npcclass/adept),
-[Aristocrat](ref/npcclass/aristocrat), [Commoner](ref/npcclass/commoner),
-[Expert](ref/npcclass/expert), or [Warrior](ref/npcclass/warrior)) is factored in as a creature with
-a CR equal to its class levels -2. If this reduction would reduce a creature's CR to below 1, its CR
-drops one step on the following progression for each step below 1 this reduction would make: 1/2,
-1/3, 1/4, 1/6, 1/8.
+feature of their race, such as all of the PC races detailed in the Core Rulebook, are factored into
+combats a little differently than normal monsters or monsters with class levels. A creature that
+possesses class levels, but does not have any racial Hit Dice, is factored in as a creature with a
+CR equal to its class levels -1. A creature that only possesses non-player class levels
+([Adept](ref/npcclass/adept), [Aristocrat](ref/npcclass/aristocrat),
+[Commoner](ref/npcclass/commoner), [Expert](ref/npcclass/expert), or
+[Warrior](ref/npcclass/warrior)) is factored in as a creature with a CR equal to its class levels
+-2. If this reduction would reduce a creature's CR to below 1, its CR drops one step on the
+following progression for each step below 1 this reduction would make: 1/2, 1/3, 1/4, 1/6, 1/8.
 
 **High CR Encounters:** The XP values for high-CR encounters can seem quite daunting. Table 12-3
 provides some simple formulas to help you manage these large numbers. When using a large number of
@@ -135,9 +135,10 @@ XP each) are equivalent to a CR 12 creature (worth 19,200 XP).
 |16 Creatures|CR +8|
 
 **Ad Hoc CR Adjustments:** While you can adjust a specific monster's CR by
-[advancing](ref/template/advanced) it, applying templates, or giving it class levels, you can also
-adjust an encounter's difficulty by applying ad hoc adjustments to the encounter or creature itself.
-Listed here are three additional ways you can alter an encounter's difficulty.
+[advancing](ref/template/advanced) it, applying templates, or giving it class levels (rules for all
+three of these options appear in the _Pathfinder RPG Bestiary_), you can also adjust an encounter's
+difficulty by applying ad hoc adjustments to the encounter or creature itself. Listed here are three
+additional ways you can alter an encounter's difficulty.
 
 **Favorable Terrain for the PCs:** An encounter against a monster that's out of its favored element
 (like a yeti encountered in a sweltering cave with lava, or an enormous dragon encountered in a tiny
@@ -152,7 +153,7 @@ with [blindsight](ref/rule/blindsight-and-blindsense) in an area that suppresses
 can, at your option, increase the effective XP award as if the encounter's CR were one higher.
 
 **NPC Gear Adjustments:** You can significantly increase or decrease the power level of an NPC with
-class levels by adjusting the NPC's gear. The combined value of an NPC's gear is given in on
+class levels by adjusting the NPC's gear. The combined value of an NPC's gear is given on
 [Table 14-9](ref/rule/step-6-gear). A classed NPC encountered with no gear should have his CR
 reduced by 1 (provided that loss of gear actually hampers the NPC), while a classed NPC that instead
 has gear equivalent to that of a PC (as listed on [Table 12-4](ref/rule/placing-treasure)) has a CR

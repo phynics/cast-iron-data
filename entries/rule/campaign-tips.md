@@ -61,10 +61,11 @@ sanity.
 Yet still, the lure of building an entire campaign setting is great. In a lot of ways, creating your
 own world is like an entirely different game in and of itself - a Game Master thus gets to play the
 game more often than his players, since when the actual session isn't going, the GM gets to design
-cities and evil temples and nations and dungeons and monsters to his heart's content. The remainder
-of this section covers a number of different topics to aid you. These topics barely scratch the
-surface of the implications and ideas you'll be facing when creating your own campaign world, but
-they can get you started.
+cities and evil temples and nations and dungeons and monsters to his heart's content. The
+_Pathfinder RPG GameMastery Guide_ provides a wealth of advanced advice and tools you can use to
+build your campaign world, but the remainder of this section covers a number of different topics to
+aid you. These topics barely scratch the surface of the implications and ideas you'll be facing when
+creating your own campaign world, but they can get you started.
 
 ::: entry-link
 target = "ref/rule/cost-of-living"

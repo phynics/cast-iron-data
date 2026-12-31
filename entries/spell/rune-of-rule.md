@@ -12,7 +12,7 @@ access = [
 ]
 [[sources]]
 publication = "adventurers-guide"
-page = "61"
+page = "62"
 
 [fields]
 kind = "spell"

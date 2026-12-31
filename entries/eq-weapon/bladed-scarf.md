@@ -20,7 +20,7 @@ publication = "curse-of-the-crimson-throne-players-guide"
 page = "13"
 [[sources]]
 publication = "pathfinder-campaign-setting"
-page = "209"
+page = "209, 210"
 [[sources]]
 publication = "inner-sea-world-guide"
 page = "290"

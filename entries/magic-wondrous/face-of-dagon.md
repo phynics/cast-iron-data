@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-46-wake-of-the-watcher"
-page = "57"
+page = "58"
 
 [fields]
 kind = "item"

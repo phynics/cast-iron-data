@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "advanced-players-guide"
-page = "162"
+page = "163"
 
 [fields]
 kind = "feat"

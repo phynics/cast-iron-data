@@ -11,10 +11,10 @@ publication = "ultimate-equipment"
 page = "109"
 [[sources]]
 publication = "advanced-players-guide"
-page = "184"
+page = "182, 185"
 [[sources]]
 publication = "adventurers-armory"
-page = "19"
+page = "11, 20"
 
 [fields]
 kind = "item"

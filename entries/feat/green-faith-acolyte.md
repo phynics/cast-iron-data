@@ -12,7 +12,7 @@ publication = "inner-sea-world-guide"
 page = "287"
 [[sources]]
 publication = "guide-to-darkmoon-vale"
-page = "60"
+page = "61"
 [[sources]]
 publication = "pathfinder-campaign-setting"
 page = "218"

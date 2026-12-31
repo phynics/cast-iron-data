@@ -17,7 +17,7 @@ publication = "classic-treasures-revisited"
 page = "13"
 [[sources]]
 publication = "classic-treasures-revisited"
-page = "14"
+page = "11"
 
 [fields]
 kind = "item"

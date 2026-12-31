@@ -25,4 +25,6 @@ is equal to one-third of her class level.
 Trap sense bonuses gained from multiple classes stack.
 
 This ability is gained by [investigators](ref/class/investigator), [rogues](ref/class/rogue), and
-[barbarians](ref/class/barbarian) at 3rd level.
+[barbarians](ref/class/barbarian) at 3rd level. [Aspis agents](ref/pclass/aspis-agent) gain it at
+1st level and [Pathfinder delvers](ref/pclass/pathfinder-delver) at 2nd level, as their class pages
+describe.

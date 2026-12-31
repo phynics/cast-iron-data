@@ -21,7 +21,7 @@ sequence:
 1. Determine which characters are aware of their opponents. These characters can act during a
   surprise round. If all the characters are aware of their opponents, proceed with normal rounds.
   See the surprise section for more information.
-1. After the surprise round (if any), all combatants are ready to being the first normal round of
+1. After the surprise round (if any), all combatants are ready to begin the first normal round of
   combat.
 1. Combatants act in initiative order (highest to lowest).
 1. When everyone has had a turn, the next round begins with the combatant with the highest

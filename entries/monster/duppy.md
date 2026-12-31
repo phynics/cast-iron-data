@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "bestiary-5"
-page = "100"
+page = "101"
 [[sources]]
 publication = "isles-of-the-shackles"
 page = "48"

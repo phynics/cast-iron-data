@@ -15,7 +15,7 @@ access = [
 ]
 [[sources]]
 publication = "advanced-race-guide"
-page = "192"
+page = "193"
 
 [fields]
 kind = "archetype"

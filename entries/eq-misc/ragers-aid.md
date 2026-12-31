@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "advanced-class-guide"
-page = "206"
+page = "206, 207"
 
 [fields]
 kind = "item"

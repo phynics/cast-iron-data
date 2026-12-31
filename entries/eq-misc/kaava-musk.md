@@ -15,7 +15,7 @@ publication = "sargava-the-lost-colony"
 page = "24"
 [[sources]]
 publication = "adventurers-armory"
-page = "19"
+page = "10, 20"
 
 [fields]
 kind = "item"

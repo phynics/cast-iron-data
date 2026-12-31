@@ -46,7 +46,7 @@ target = "ref/rule/charisma"
 title = "Charisma"
 :::
 
-### Abilities and Spellcasting
+### Abilities and Spellcasters
 
 The ability that governs [bonus spells](ref/rule/determine-bonuses) depends on what type of
 spellcaster your character is: Intelligence for wizards; Wisdom for clerics, druids, and rangers;
@@ -56,4 +56,4 @@ given spell level. See the class descriptions for details.
 
 Classes from later books: Intelligence for alchemists, arcanists, investigators, magi, occultists,
 psychics, and witches; Wisdom for hunters, inquisitors, shamans, spiritualists, and warpriests; and
-Charisma for bloodragers, mediums, mesmerists, oracles, skalds, and summoners.
+Charisma for antipaladins, bloodragers, mediums, mesmerists, oracles, skalds, and summoners.

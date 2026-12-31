@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "varisia-birthplace-of-legends"
-page = "14"
+page = "14, 15"
 [[sources]]
 publication = "pathfinder-10-a-history-of-ashes"
 page = "35"

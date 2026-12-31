@@ -12,7 +12,7 @@ publication = "inner-sea-world-guide"
 page = "289"
 [[sources]]
 publication = "rise-of-the-runelords-players-guide"
-page = "15"
+page = "14"
 [[sources]]
 publication = "pathfinder-campaign-setting"
 page = "147"

@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "occult-adventures"
-page = "204"
+page = "205"
 
 [fields]
 kind = "none"
