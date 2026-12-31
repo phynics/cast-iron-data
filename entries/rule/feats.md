@@ -11,7 +11,7 @@ publication = "core-rulebook"
 page = "112"
 [[sources]]
 publication = "advanced-class-guide"
-page = "160"
+page = "159"
 
 [fields]
 kind = "none"
@@ -92,7 +92,7 @@ not having the feat causes no particular drawback, this entry is absent.
 
 ### Feats That Grant Extra Uses
 
-**Sources:** Advanced Class Guide pg 160\
+**Sources:** Advanced Class Guide pg 159\
 Feats that grant extra uses of class abilities, like [Extra Channel](ref/feat/extra-channel) or
 [Extra Rage](ref/feat/extra-rage), effectively grant the affected ability a pool of additional uses
 each day. If you have levels in multiple classes that have the same ability (or abilities that are
