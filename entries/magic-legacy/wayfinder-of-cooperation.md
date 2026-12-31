@@ -55,7 +55,7 @@ is attempting.
 [status](ref/spell/status)) of anyone who has activated an ioun stone attuned to the wayfinder of
 cooperation.
 
-The bearer can use [shadow walk](ref/spell/shadow-walk) once per day as a
+**13th Level:** The bearer can use [shadow walk](ref/spell/shadow-walk) once per day as a
 [spell-like ability](ref/umr/spell-like-abilities).
 
 **16th Level:** Once per day, the bearer of an ioun stone attuned to the wayfinder of cooperation
