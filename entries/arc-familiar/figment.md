@@ -54,3 +54,7 @@ have a base form requirement. At 7th level, he can apply 2 points' worth of eido
 13th level, he can apply 3 points' worth of eidolon evolutions.
 
 This replaces deliver touch spells, speak with animals of its kind, and scry on familiar.
+
+Elemental whisper familiars, shaman spirit animals, witch familiars, and familiars that grant spells
+can't take the figment or soulbound familiar archetypes, because they are attached to patrons or
+spirits.

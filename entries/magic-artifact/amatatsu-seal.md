@@ -50,6 +50,10 @@ remove the seal from its warding box, for as long as the warding box is open, th
 [oni](ref/family/oni) of the Five Storms can track it. The repercussions of this are detailed in
 later adventures in the Jade Regent Adventure Path.
 
+The Amatatsu Seal can never be transported by teleportation magic or dimensional travel. It cannot
+be taken from the Material Plane save via special portals blessed by the gods, and characters who
+carry the seal cannot cast or otherwise use teleportation effects.
+
 ### Destruction
 
 To destroy the Amatatsu Seal, rightful scions of each of the five royal families of Minkai must, of

@@ -43,3 +43,5 @@ Attack: tail slap (1d4)
 Ability Scores: Str +2, Con +2
 Special Attacks: [poison](ref/umr/poison), quills
 :::
+
+A kasatha druid can take this animal as an animal companion or use its form for wild shape.

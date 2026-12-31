@@ -32,3 +32,8 @@ actual alignment. Your alignment is always revealed as being this false alignmen
 **Four Damnation Feats:** You immediately know when someone is attempting to use a spell or special
 ability to learn your alignment. You learn the name and alignment of the creature using the effect.
 Additionally, you can choose any alignment as the result returned by the spell or ability.
+
+As long as a character possesses a damnation feat, she experiences the effects of damnation. Only
+nonevil creatures can retrain damnation feats - they likely do so using the retraining rules. During
+this retraining, the character must follow all the usual rules associated with replacing a feat and
+must be the target of an [atonement](ref/spell/atonement) spell cast by a good character.

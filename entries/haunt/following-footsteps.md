@@ -39,6 +39,12 @@ effect. If it fails three such saving throws, the creature must follow the track
 duration. [Break enchantment](ref/spell/break-enchantment) or a similar effect cast on an affected
 creature removes this compulsion. This is a mind-affecting effect.
 
+### Overcharge
+
+Creatures viewing the tracks and compelled by the echo are not allowed subsequent saves, and must
+follow the tracks for 1 hour instead of 1 minute, unless the compulsion on the creature is removed
+by [break enchantment](ref/spell/break-enchantment) or a similar effect.
+
 ### Destruction
 
 A character who succeeds at her initial saving throw against the compulsion can attempt to deal

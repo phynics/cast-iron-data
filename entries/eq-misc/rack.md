@@ -32,3 +32,7 @@ victim's Strength, Dexterity, and Constitution scores as it dislocates limbs, cr
 breaks bone. Some racks are fitted with spiked wheels that puncture the victim's body, dealing
 lethal damage rather than nonlethal damage. Escaping from a rack requires a successful DC 30 Escape
 Artist check.
+
+Engaging in torture is ultimately nothing more than a sadistic means to control another person. Each
+act of torture shifts the torturer's alignment one step toward evil, and it counts as a willful evil
+act for the purpose of effects like [atonement](ref/spell/atonement).

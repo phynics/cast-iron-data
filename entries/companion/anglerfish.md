@@ -46,3 +46,7 @@ Attack: bite (2d6 plus grab)
 Ability Scores: Str +2, Dex -2, Con +4
 Special Qualities: grab (Large), [swallow whole](ref/umr/swallow-whole) (Medium)
 :::
+
+Animal companions that have the aquatic special quality cannot survive on land unless they also have
+the amphibious quality - as such, these animal companions make poor choices for land-based
+campaigns.

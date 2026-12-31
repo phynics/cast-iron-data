@@ -37,6 +37,10 @@ trades = [
 ]
 +++
 
+The following archetypes represent members of seven such armor traditions that originate with
+specific groups, but have since become common enough that characters can take them without being
+members of the associated organizations.
+
 Shieldbearers are divine warriors who stand on the front lines of battle, shoulder to shoulder with
 the soldiers of their people. The shieldbearer tradition has long been a strong legacy among the
 dwarves of the Five Kings Mountains, while many young women throughout the Lands of the Linnorm

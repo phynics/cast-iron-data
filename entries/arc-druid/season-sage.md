@@ -29,6 +29,9 @@ trades = [
 ]
 +++
 
+These archetypes are typically only taken by [gathlains](ref/race/gathlain), but members of other
+races, with the GM's permission, can take them as well.
+
 Season sages wander as the seasons change, turning the leaves and transforming nature as they pass
 and taking pleasure in the transition between seasons.
 

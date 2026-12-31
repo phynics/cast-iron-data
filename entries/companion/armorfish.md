@@ -41,3 +41,10 @@ AC: +2 natural armor
 Attack: bite (1d6)
 Ability Scores: Str +2, Dex -2, Con +4
 :::
+
+If the campaign takes place in an aquatic environment, the [ranger](ref/class/ranger) can choose an
+armorfish or reef snake.
+
+Animal companions that have the aquatic special quality cannot survive on land unless they also have
+the amphibious quality - as such, these animal companions make poor choices for land-based
+campaigns.

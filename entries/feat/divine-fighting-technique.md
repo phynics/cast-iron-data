@@ -19,7 +19,7 @@ kind = "feat"
 feat_types = ["Combat"]
 prerequisites = "Must worship a single patron deity that has an established divine fighting technique."
 benefit = "You can use your patron deity's fighting technique and receive any benefit associated with that technique for which you qualify, as described in the Divine Fighting Techniques section below."
-special = "A cleric, inquisitor, or warpriest who worships a deity can choose to give up either the first power of one of her domains or a minor blessing benefit to gain access to her god's divine fighting technique without having to meet the technique's prerequisites (including the Divine Fighting Technique feat). In addition, a warpriest can give up a major blessing to gain the advanced benefit without meeting its prerequisites."
+special = "A cleric, inquisitor, or warpriest who worships a deity can choose to give up either the first power of one of her domains or a minor blessing benefit to gain access to her god's divine fighting technique without having to meet the technique's prerequisites (including the Divine Fighting Technique feat). In addition, a warpriest can give up a major blessing to gain the advanced benefit without meeting its prerequisites. In some cases, other classes can gain the benefits by sacrificing class features, as noted in the Optional Prerequisite or Optional Advanced Prerequisite section of the technique."
 +++
 
 You have trained in the divine fighting technique of a specific deity.\
@@ -32,7 +32,9 @@ below.\
 the first power of one of her domains or a minor blessing benefit to gain access to her god's divine
 fighting technique without having to meet the technique's prerequisites (including the Divine
 Fighting Technique feat). In addition, a warpriest can give up a major blessing to gain the advanced
-benefit without meeting its prerequisites.
+benefit without meeting its prerequisites.\
+In some cases, other classes can gain the benefits by sacrificing class features, as noted in the
+Optional Prerequisite or Optional Advanced Prerequisite section of the technique.
 
 ### Abadar's Crossbow {#sec-abadar-s-crossbow}
 

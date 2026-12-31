@@ -37,3 +37,6 @@ Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/um
 ::: statblock
 Ability Scores: Str +4, Con +2
 :::
+
+A [ranger](ref/class/ranger) can select a bustard, capybara, falcon, marsupial devil, reindeer,
+snake (reef snake or spitting cobra), wolfdog, yak, or zebra as an animal companion.

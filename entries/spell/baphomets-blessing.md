@@ -13,6 +13,7 @@ school = "transmutation"
 subschools = ["polymorph"]
 levels = [
   { class = "Arcanist", level = 4 },
+  { class = "Bloodrager", level = 4 },
   { class = "Cleric", level = 4 },
   { class = "Druid", level = 4 },
   { class = "Hunter", level = 4 },

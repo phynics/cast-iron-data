@@ -32,6 +32,9 @@ trades = [
 ]
 +++
 
+The following archetypes and class features are available to [vine leshys](ref/race/vine-leshy), as
+well as to other characters with the leshy subtype.
+
 Plant speakers build upon their racial plantspeech ability and their storytelling tendencies to
 create an art form full of deep metaphors and allegory rather than specific details and facts.
 

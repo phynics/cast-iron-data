@@ -115,3 +115,5 @@ nature means that they often fight until they die or until their opponent perish
 pilos are only 3 feet long, their muscular bodies and spikes - which constantly grow - contribute to
 their 80-pound weight. Like many marsupials, pilos carry their young in a pouch, which they protect
 by remaining rolled up except when hunting.
+
+A kasatha druid can take this animal as an animal companion or use its form for wild shape.

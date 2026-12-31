@@ -73,6 +73,11 @@ wearers of his talisman that they are destined to become great heroes and champi
 whole nations. Optimally, he seeks to release his power at the culmination of a festival or ceremony
 held in his talisman wearer's honor.
 
+As an additional prerequisite to the creation of any type of devil talisman, the creator must
+herself summon a devil and bargain with it for it to be bound within the talisman. A devil summoned
+via [planar binding](ref/spell/planar-binding) that a summoner attempts to coerce into being bound
+within a devil talisman gains a +10 bonus on its opposed Charisma check.
+
 ### Destruction
 
 To destroy a bilious talisman, it must first be immersed in [holy water](ref/eq-weapon/holy-water)

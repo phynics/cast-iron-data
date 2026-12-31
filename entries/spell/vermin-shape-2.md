@@ -27,6 +27,7 @@ subschools = ["polymorph"]
 levels = [
   { class = "Alchemist", level = 5 },
   { class = "Arcanist", level = 5 },
+  { class = "Bloodrager", level = 4 },
   { class = "Druid", level = 4 },
   { class = "Hunter", level = 4 },
   { class = "Investigator", level = 5 },

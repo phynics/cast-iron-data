@@ -48,3 +48,6 @@ Cure: 1 save
 Ability Scores: Str +2, Dex +2
 Special Attacks: poison (same as above, but damage becomes 1d2 Str and cure is now 2 saves)
 :::
+
+A [ranger](ref/class/ranger) can select a reef snake as an animal companion. If the campaign takes
+place in an aquatic environment, the ranger can choose an armorfish or reef snake.

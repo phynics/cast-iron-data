@@ -154,6 +154,10 @@ lord, or who chose to abandon their lord, are [ronin](ref/order/ronin). A samura
 to dedicate himself to one of the orders listed under the cavalier description (see pages 34–37 of
 the _Advanced Player's Guide_), but such samurai are rare.
 
+A samurai can also select the order of the Black Daimyo at 1st level. Samurai of that order function
+exactly like samurai of the [order of the warrior](ref/order/order-of-the-warrior), but pursue war
+and glory instead of honor and heroism (Dragon Empires Primer pg 25).
+
 A samurai who wishes to change his order must undertake a lengthy process to dedicate himself to a
 new cause. When this choice is made, he immediately loses all of the benefits from his old order. He
 must then follow the edicts of his new order for one entire level without gaining any benefits from

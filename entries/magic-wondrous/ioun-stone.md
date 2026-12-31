@@ -49,6 +49,28 @@ Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), creator must 
 Cost: half the market price
 :::
 
+### Implanted Ioun Stones
+
+Binding a stone to a single owner is a lengthy process. To begin the ritual, the owner meditates
+with but a single stone in orbit around him. The body must be cleansed by fasting for a period of at
+least 3 days. If the fast is broken or interrupted, the process must begin anew. At the end of the
+fast, the owner makes a DC 20 Charisma check; taking 10 is not permitted on this check. Success
+indicates the stone has bonded with the owner, and may be implanted. Extending the fasting increases
+the chance of bonding with the stone, but the character may suffer the effects of starvation and
+thirst if he persists after several failures; the character gains a +1 circumstance bonus to the
+Charisma check for each full day past the third spent in fasting, to a maximum of +5. Failing the
+check means the owner must start over.
+
+Once the owner establishes this bond with the stone, he can have it implanted in his body, which
+takes 1 hour. This requires a DC 25 [Heal](ref/skill/heal) check (with a -5 penalty if the owner is
+the one performing the surgery) and a DC 25 Knowledge (arcana) check to succeed. Failure inflicts
+1d6 points of Constitution damage and means the implantation process must start again. Success binds
+the stone on the surface of the owner's skin in a location of his choice (usually the head, arm, or
+hand), where it becomes one with the owner's flesh, deals him 1d2 points of Constitution damage
+(which he can heal naturally or with magic), and gives him the full benefits of the ioun stone. Once
+implanted, an ioun stone may not be sundered or targeted by effects and cannot be removed without
+the owner's consent while he is alive (barring complete removal of the implanted body part).
+
 ### Resonant Powers
 
 When an ioun stone is set within the special indentation in a
@@ -155,7 +177,7 @@ the stone's curse.
 |[Nacreous Gray Sphere](ref/magic-ioun/nacreous-gray-sphere)|Cracked|Protects against one type of ability damage from aging|3400 gp|
 |[Pearly White Spindle](ref/magic-ioun/pearly-white-spindle)|Cracked|Regenerate 1 point of damage per hour|3400 gp|
 |[Clear Spindle](ref/magic-ioun/clear-spindle)|Normal|Sustains creature without food or water|4000 gp|
-|[Dusty Rose Prism](ref/magic-ioun/dusty-rose-prism)|Flawed|+1 insight bonus to AC, -2 penalty to Constitution|4000 gp|
+|[Dusty Rose Prism](ref/magic-ioun/dusty-rose-prism)|Flawed|+1 insight bonus to AC, -2 penalty to Strength|4000 gp|
 |[Pale Green Prism](ref/magic-ioun/pale-green-prism)|Cracked|+1 competence bonus on attack rolls or saving throws|4000 gp|
 |[Western Star](ref/magic-ioun/western-star)|Normal|Grants disguise self|4000 gp|
 |[Dusty Rose Prism](ref/magic-ioun/dusty-rose-prism)|Normal|+1 insight bonus to AC|5000 gp|

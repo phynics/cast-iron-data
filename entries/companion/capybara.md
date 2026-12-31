@@ -39,3 +39,8 @@ Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/um
 ::: statblock
 Ability Scores: Str +2, Con +2
 :::
+
+A Small [cavalier](ref/class/cavalier) can select a capybara, reindeer, or wolfdog as a mount. A
+Small [paladin](ref/class/paladin) can select a capybara, eohippus, reindeer, or wolfdog as a bonded
+mount. A [ranger](ref/class/ranger) can select a bustard, capybara, falcon, marsupial devil,
+reindeer, snake (reef snake or spitting cobra), wolfdog, yak, or zebra as an animal companion.

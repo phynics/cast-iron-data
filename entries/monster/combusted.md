@@ -141,5 +141,10 @@ any location that has a particular affinity for undead, but they have been known
 nearby bodies of water in an attempt to extinguish the flames that took their lives, though they
 never attempt such self destructive acts when affronted by the presence of the living.
 
+Far from the Inner Sea, in Minkai, those exposed to the black flames that consumed the Shojinawa
+manor, as well as their descendants, are vulnerable to a form of spontaneous combustion that leads
+to combusted with the cold subtype instead of the fire subtype, which deal cold damage instead of
+fire damage.
+
 A typical combusted stands the same height as the creature it was in life, but weighs less than half
 as much, since so much of its body and musculature has burned away to ashes.
