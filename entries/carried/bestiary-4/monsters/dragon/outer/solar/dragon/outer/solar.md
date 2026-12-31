@@ -11,7 +11,10 @@ provenance = [
 
 [fields]
 kind = "creature"
+creature_type = "dragon"
+subtypes = ["fire"]
 size = "small"
+alignment = "lawful neutral"
 abilities = ["14", "17", "12", "13", "10", "15"]
 family_page = true
 +++

@@ -11,6 +11,8 @@ page = "22"
 kind = "none"
 +++
 
+**Challenge rating:** +1
+
 **Template:** acquired
 
 "Crystal creature" is an acquired template that can be added to any creature with the earth subtype.

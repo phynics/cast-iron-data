@@ -11,7 +11,10 @@ provenance = [
 
 [fields]
 kind = "creature"
+creature_type = "dragon"
+subtypes = ["water"]
 size = "small"
+alignment = "chaotic good"
 abilities = ["13", "14", "13", "14", "15", "14"]
 family_page = true
 +++
