@@ -32,7 +32,7 @@ Clear water continuously leaks from its wounds to pool on the ground._
 
 ::: statblock
 Challenge rating: 3
-Experience points: 1,200
+Experience points: 800
 Initiative: -2
 Type: undead
 Size: medium

@@ -30,7 +30,7 @@ but without depleting the creature's mass._
 
 ::: statblock
 Challenge rating: 9
-Experience points: 4,800
+Experience points: 6,400
 Initiative: +3
 Type: outsider
 Size: huge

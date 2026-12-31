@@ -81,3 +81,8 @@ Environment: any (Hell)
 Organization: solitary or gang (2-4)
 Treasure: none
 :::
+
+### Description
+
+The sample hell engine above uses an adamantine golem (_Pathfinder RPG Bestiary 2_ 134) as the base
+creature.

@@ -29,6 +29,8 @@ armor covered in limpets and barnacles._
 
 **Male sea-sworn human [expert](ref/npcclass/expert) 3/[fighter](ref/class/fighter) 2**
 
+**Edition:** This stat block uses the 3.5 rules.
+
 ::: statblock
 Challenge rating: 5
 Initiative: +7
