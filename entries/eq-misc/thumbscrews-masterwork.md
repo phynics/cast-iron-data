@@ -35,3 +35,7 @@ by thumbscrews are unable to cast spells with somatic components.
 When using a thumbscrew as a torture device, the user can turn the thumbscrew's bolt to deal 1d6
 points of nonlethal damage. Escaping from a thumbscrew requires a successful DC 28 Escape Artist
 check (DC 30 for a masterwork thumbscrew).
+
+Engaging in torture is ultimately nothing more than a sadistic means to control another person. Each
+act of torture shifts the torturer's alignment one step toward evil, and it counts as a willful evil
+act for the purpose of effects like [atonement](ref/spell/atonement).
