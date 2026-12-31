@@ -25,10 +25,6 @@ obedience. This code extends not only to the samurai's lord and master, but also
 family. Samurai who follow the order of the warrior are among the most trusted and feared warriors
 in the land.
 
-**Order of the Black Daimyo (Dragon Empires Primer pg 25):** A samurai may select this order at 1st
-level. Samurai of the order of the Black Daimyo function exactly like samurai of the order of the
-warrior; they pursue war and glory instead of honor and heroism.
-
 **Edicts:** The [samurai](ref/class/samurai) must protect the life and lands of his lord with his
 life. He must be truthful and courageous, respectful to his elders and his masters, and loyal to his
 friends and liege. He must conduct himself with honor and dignity.
