@@ -119,7 +119,7 @@ per the spell of the same name. This effect cannot be dispelled.
 
 **Frequency:** 1/round for 10 rounds
 
-**Effect:** 2d6 fire damage
+**Effect:** 2d6 fire damage and 1d4 Constitution drain
 
 **Cure:** 2 consecutive saves
 

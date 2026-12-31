@@ -87,7 +87,7 @@ Ability scores: Str 20, Dex 20, Con -, Int 10, Wis 15, Cha 18
 Base attack bonus: +7
 Combat maneuver bonus: +12
 Combat maneuver defense: 28
-Feats: Alertness^B^, Cleave, Combat Reflexes, Dodge^B^, Exotic Weapon Proficiency (katana), Improved Initiative, Mobility^B^, Power Attack, Quick Draw, Skill Focus^B\|Acrobatics^, Spring Attack^B^, Weapon Focus (katana), Weapon Specialization (katana)
+Feats: Alertness^B^, Cleave, Combat Reflexes, Dodge^B^, Exotic Weapon Proficiency (katana), Improved Initiative, Mobility^B^, Power Attack, Quick Draw, Skill Focus^B^ (Acrobatics), Spring Attack^B^, Weapon Focus (katana), Weapon Specialization (katana)
 Skills: Acrobatics +12, Craft (calligraphy) +4, Craft (paintings) +4, Escape Artist +3, Knowledge (local) +2, Knowledge (nobility) +2, Perception +21, Sense Motive +4, Stealth +12
 Racial Modifiers: +8 Acrobatics, +8 Perception, +10 Stealth
 Languages: Common, Vishkanya

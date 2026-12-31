@@ -25,7 +25,8 @@ wings are sheets of flexible glass._
 ::: statblock
 Base CR: 2
 Size: tiny
-Race: cg dragon (earth, extraplanar)
+Alignment: chaotic good
+Type: dragon (earth, extraplanar)
 Hit Dice: 3d12
 Speed: 60 ft., burrow 30 ft., climb 30 ft.
 Ability Scores: Str 9, Dex 16, Con 13, Int 10, Wis 11, Cha 16

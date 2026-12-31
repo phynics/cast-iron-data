@@ -122,7 +122,7 @@ sentinel gains vulnerability to bludgeoning damage.
 
 **Frequency:** 1/round for 6 rounds
 
-**Effect:** staggered
+**Effect:** staggered plus 1d4 Wisdom damage
 
 **Cure:** 1 save
 

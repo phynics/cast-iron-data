@@ -22,7 +22,8 @@ milky gossamer lit by the moon._
 ::: statblock
 Base CR: 5
 Size: small
-Race: cn dragon
+Alignment: chaotic neutral
+Type: dragon
 Hit Dice: 6d12
 Speed: 40 ft., burrow 20 ft.
 Ability Scores: Str 13, Dex 13, Con 12, Int 14, Wis 16, Cha 15

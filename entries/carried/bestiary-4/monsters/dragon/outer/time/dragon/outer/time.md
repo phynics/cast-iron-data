@@ -22,7 +22,8 @@ and brittle, others new and pristine._
 ::: statblock
 Base CR: 7
 Size: small
-Race: n dragon
+Alignment: neutral
+Type: dragon
 Hit Dice: 9d12
 Speed: 50 ft.
 Ability Scores: Str 16, Dex 17, Con 16, Int 13, Wis 12, Cha 13

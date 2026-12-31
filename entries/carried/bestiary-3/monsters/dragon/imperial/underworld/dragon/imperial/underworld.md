@@ -22,7 +22,8 @@ stonelike horns and scales._
 ::: statblock
 Base CR: 3
 Size: tiny
-Race: le dragon (fire)
+Alignment: lawful evil
+Type: dragon (fire)
 Hit Dice: 4d12
 Speed: 40 ft., burrow 30 ft.
 Ability Scores: Str 13, Dex 14, Con 13, Int 10, Wis 11, Cha 10

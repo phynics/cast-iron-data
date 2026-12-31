@@ -22,7 +22,8 @@ above wise and piercing eyes._
 ::: statblock
 Base CR: 7
 Size: small
-Race: lg dragon (fire)
+Alignment: lawful good
+Type: dragon (fire)
 Hit Dice: 8d12
 Speed: 60 ft., swim 60 ft.
 Ability Scores: Str 17, Dex 14, Con 15, Int 14, Wis 15, Cha 14

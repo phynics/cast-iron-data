@@ -120,9 +120,9 @@ cannot be dispelled.
 
 **Save:** Fortitude DC 25
 
-**Frequency:** 1/minute for 10 minutes
+**Frequency:** 1/round for 10 rounds
 
-**Effect:** 3d6 fire damage
+**Effect:** 3d6 fire damage and 1d6 Dexterity drain
 
 **Cure:** 2 consecutive saves
 

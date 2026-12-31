@@ -17,7 +17,7 @@ attributes = [
   { label = "Masterwork: Price", value = "50 gp" },
   { label = "Masterwork: Weight", value = "5 lbs." },
   { label = "Common: Price", value = "5 gp" },
-  { label = "Common: Weight", value = "4 lbs.4" },
+  { label = "Common: Weight", value = "4 lbs." },
 ]
 +++
 
@@ -26,7 +26,7 @@ Gear Type: Item
 Masterwork\: Price: 50 gp
 Masterwork\: Weight: 5 lbs.
 Common\: Price: 5 gp
-Common\: Weight: 4 lbs.4
+Common\: Weight: 4 lbs.
 :::
 
 ## Type {#type}

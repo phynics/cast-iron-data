@@ -11,7 +11,7 @@ provenance = [
 [fields]
 kind = "item"
 category = "Siege Engines"
-price = "6,000 gp"
+price = "1,000 gp (arrow), 6,000 gp (rocket)"
 attributes = [
   { label = "Load", value = "3" },
   { label = "Proficiency", value = "Indirect-Fire Engines" },
@@ -30,7 +30,7 @@ attributes = [
 +++
 
 ::: statblock
-Price: 6,000 gp
+Price: 1,000 gp (arrow), 6,000 gp (rocket)
 Load: 3
 Proficiency: Indirect-Fire Engines
 Weapon Class: Huge Siege Engines

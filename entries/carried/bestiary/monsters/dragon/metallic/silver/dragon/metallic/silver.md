@@ -22,7 +22,8 @@ appearance._
 ::: statblock
 Base CR: 6
 Size: small
-Race: lg dragon (cold)
+Alignment: lawful good
+Type: dragon (cold)
 Hit Dice: 7d12
 Speed: 40 ft.
 Ability Scores: Str 13, Dex 14, Con 13, Int 14, Wis 15, Cha 14

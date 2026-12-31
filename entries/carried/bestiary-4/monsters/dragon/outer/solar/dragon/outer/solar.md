@@ -22,7 +22,8 @@ of horns decorates its head._
 ::: statblock
 Base CR: 5
 Size: small
-Race: ln dragon (fire)
+Alignment: lawful neutral
+Type: dragon (fire)
 Hit Dice: 7d12
 Speed: 50 ft.
 Ability Scores: Str 14, Dex 17, Con 12, Int 13, Wis 10, Cha 15

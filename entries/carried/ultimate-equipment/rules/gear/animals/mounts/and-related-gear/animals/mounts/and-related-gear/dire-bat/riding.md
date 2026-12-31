@@ -36,7 +36,7 @@ Combat Trained\: Weight: 450 lbs.
 |Type|Price|Weight|
 | --- | --- | --- |
 |Common|300 gp|400 lbs.|
-|Combat trained|450 gp|250 lbs.|
+|Combat trained|450 gp|450 lbs.|
 
 ::: paragraph statline
 Considered to be the fastest nonmagical transport in cavernous underground realms, dire bats are
