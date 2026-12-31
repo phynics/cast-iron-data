@@ -38,7 +38,7 @@ summary = { text = "As lesser planar ally, but up to 18 HD.", publication = "cor
 
 ::: statblock
 title = "Spell statistics"
-School: conjuration \[see text\]
+School: conjuration \[see text for lesser planar ally\]
 Level: 8: Cleric, Oracle, Psychic, Shaman
 Casting time: 10 minutes
 Components: V, S, M (offerings worth 2,500 gp plus payment), DF
