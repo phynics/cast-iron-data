@@ -52,10 +52,10 @@ medium or heavy armor and is subject to a critical hit or [sneak attack](ref/abi
 she can spend 1 grit point as an immediate action to attempt to negate the critical hit or sneak
 attack damage. At 1st level, she has a 25% chance of doing so. At 10th level, the chance increases
 to 50%. At 15th level, the chance increases to 75%. While a gun tank's resolve does not stack with
-the _[fortification](ref/magic-enh/fortification-light)_ armor special ability, it does work in
-concert with that armor special ability or similar effects, so a gun tank can use this ability even
-after the _armor of fortification_ has failed to negate the critical hit or sneak attack damage.
-This deed replaces the gunslinger's dodge deed.
+the _[fortification](ref/magic-enh/fortification)_ armor special ability, it does work in concert
+with that armor special ability or similar effects, so a gun tank can use this ability even after
+the _armor of fortification_ has failed to negate the critical hit or sneak attack damage. This deed
+replaces the gunslinger's dodge deed.
 
 ## Gun Tank's Resilience (Ex) {#gun-tank-s-resilience}
 

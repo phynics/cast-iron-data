@@ -45,7 +45,7 @@ leaves and you lose 1 point of Labor but gain 1d2 points of Influence. If you fa
 of the Mercenary Company as if from [business attrition](ref/rule/upkeep-phase).
 
 **Rivalry:** Another mercenary group is stealing jobs from your organization. Treat this as the
-[rivalry event from Generic Building Events](ref/rule/generic-building-events)), except you can also
+[rivalry event from Generic Building Events](ref/rule/generic-building-events), except you can also
 end the rivalry and gain 1d4 points of Influence by beating the leader in a duel (as the
 [duel Military Academy event](ref/rule/military-academy-events), but not necessarily to the death).
 

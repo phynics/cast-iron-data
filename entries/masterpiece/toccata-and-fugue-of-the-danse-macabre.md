@@ -27,7 +27,7 @@ creatures.
 **Effect:** The complex notes and layered repetitions of this masterpiece bring to mind the
 countless dead of ages past and suffuse those who listen to it with a subtle melancholia and grim
 acceptance of the temporary nature of life. Starting with a trio of notes, repeated frequently and
-with evergreater insistence, it becomes a whirling, head-spinning vortex of sound.
+with ever-greater insistence, it becomes a whirling, head-spinning vortex of sound.
 
 Upon completing the performance, you and up to one ally per level within listening range become
 hidden from undead, as if under the effects of a [hide from undead](ref/spell/hide-from-undead)

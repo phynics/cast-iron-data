@@ -2,7 +2,7 @@
 id = "ref/rule/types-of-traits"
 kind = "rule"
 title = "Types of Traits"
-source_ids = ["advanced-players-guide", "adventurers-armory", "wilderness-origins", "occult-mysteries", "cohorts-and-companions", "chronicle-of-legends"]
+source_ids = ["advanced-players-guide", "adventurers-armory", "wilderness-origins", "occult-mysteries", "cohorts-and-companions", "chronicle-of-legends", "ultimate-campaign"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "types_of_traits", path = "json/rules_basics01.json" },
 ]
@@ -24,6 +24,9 @@ page = "18"
 [[sources]]
 publication = "chronicle-of-legends"
 page = "2-3"
+[[sources]]
+publication = "ultimate-campaign"
+page = "64"
 
 [fields]
 kind = "none"
@@ -40,8 +43,7 @@ setting with a minimum of customization.
 
 **Campaign Traits:** These traits are specifically tailored to give new characters an instant hook
 into a new campaign. Campaign traits tailored to a specific Pathfinder Adventure Path can always be
-found in that Adventure Path's Player's Guide. When playing an adventure path, a PC will usually be
-required to take a campaign trait as one of their two traits.
+found in that Adventure Path's Player's Guide.
 
 **Race Traits:** Race traits are keyed to specific races or ethnicities, which your character must
 belong to in order to select the trait. If your race or ethnicity changes at some later point
@@ -63,11 +65,8 @@ abandon your religion, as detailed under
 [Restrictions on Trait Selection](ref/rule/restrictions-on-trait-selection).
 
 **Drawbacks:** Drawbacks are traits in reverse. Instead of granting you a boon, they grant you a
-negative effect, typically in particular circumstances. If you choose to take a drawback, you get to
-offset this penalty by selecting an additional trait (following the same
-[restrictions](ref/rule/restrictions-on-trait-selection) on trait selections). For example, you can
-take a campaign trait and a magic trait, then take a drawback and a combat trait, for a total of
-three traits and one drawback.
+negative effect, typically in particular circumstances. If you choose to take a drawback, you can
+take a third trait that you have access to. You don't have to take a drawback.
 
 ### Other Types of Traits
 

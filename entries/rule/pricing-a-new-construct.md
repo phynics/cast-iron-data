@@ -62,3 +62,36 @@ When designing a new construct, keep in mind that the above pricing formula only
 guideline. As with magic items, construct pricing remains more art than science, and like magic
 items, compare new constructs to existing ones for guidance. If you're not sure, err on the side of
 a higher price.
+
+### Table 2-4: Bestiary and Bestiary 2 Constructs
+
+|Name|CR|Materials|Price|Cost|Special Abilities|
+| --- | --- | --- | --- | --- | --- |
+|Tiny animated object|1/2|-|250 gp|125 gp|Variable|
+|[Homunculus](ref/monster/homunculus)|1|50 gp|2,050 gp|1,050 gp|Poison, telepathic link|
+|Small animated object|2|-|2,000 gp|1,000 gp|Variable|
+|[Iron cobra](ref/monster/iron-cobra)|2|-|4,000 gp|2,000 gp|Find target, poison|
+|Darkwood cobra|2|-|5,000 gp|2,500 gp|Find target, poison|
+|[Soulbound doll](ref/monster/soulbound-doll)|2|300 gp|4,300 gp|2,300 gp|DR, variable, susceptible to mind-affecting effects|
+|Medium animated object|3|-|4,500 gp|2,250 gp|Variable|
+|Mithral cobra|3|-|10,000 gp|5,000 gp|Find target, poison|
+|Adamantine cobra|3|-|20,000 gp|10,000 gp|High DR, find target, poison|
+|[Necrophidius](ref/monster/necrophidius)|3|1,000 gp|7,500 gp|4,425 gp|DR, dance of death, paralysis|
+|[Carrion golem](ref/monster/golem-carrion-golem)|4|500 gp|10,500 gp|5,500 gp|DR/bludgeoning or slashing, stench|
+|[Scarecrow](ref/monster/scarecrow)|4|500 gp|15,500 gp|8,000 gp|Immune to cold, fascinating gaze, fear, vulnerable to fire|
+|Large animated object|5|-|12,500 gp|6,250 gp|Variable|
+|[Ice golem](ref/monster/golem-ice-golem)|5|500 gp|18,500 gp|9,500 gp|Cold, golem, icy destruction|
+|[Wood golem](ref/monster/golem-wood-golem)|6|300 gp|19,300 gp|9,800 gp|Golem, splintering|
+|Huge animated object|7|-|25,000 gp|12,500 gp|Variable|
+|[Flesh golem](ref/monster/golem-flesh-golem)|7|500 gp|20,500 gp|10,500 gp|Berserk, golem|
+|[Glass golem](ref/monster/golem-glass-golem)|8|1,000 gp|33,000 gp|17,000 gp|DR, golem, deflect spells, dazzling brightness|
+|Stained glass golem|8|1,000 gp|39,400 gp|20,200 gp|DR, golem, deflect spells, dazzling brightness|
+|[Alchemical golem](ref/monster/golem-alchemical-golem)|9|3,000 gp|33,000 gp|18,000 gp|High DR, golem, alchemy, bombs, splash|
+|Gargantuan animated object|9|-|40,000 gp|20,000 gp|Variable|
+|[Clay golem](ref/monster/golem-clay-golem)|10|1,500 gp|41,500 gp|21,500 gp|Special DR, golem, berserk, cursed wounds|
+|Colossal animated object|11|-|60,000 gp|30,000 gp|Variable|
+|[Stone golem](ref/monster/golem-stone-golem)|11|5,000 gp|105,000 gp|55,000 gp|Golem, full healing, minor spell vulnerabilities, slow|
+|[Clockwork golem](ref/monster/golem-clockwork-golem)|12|10,000 gp|120,000 gp|65,000 gp|High DR, golem, death burst, grind, wall of gears|
+|[Iron golem](ref/monster/golem-iron-golem)|13|10,000 gp|150,000 gp|80,000 gp|High DR, golem, breath weapon|
+|[Mithral golem](ref/monster/golem-mithral-golem)|16|50,000 gp|250,000 gp|150,000 gp|High DR, golem, fluid form|
+|[Adamantine golem](ref/monster/golem-adamantine-golem)|19|100,000 gp|600,000 gp|350,000 gp|Epic DR, golem, indestructible, destructive strike|

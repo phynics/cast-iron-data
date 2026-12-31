@@ -27,9 +27,9 @@ features = [
 +++
 
 Descended from inhabitants of the lands of ice and snow, you count among your ancestors giant-kin,
-troll-born, and [frost](ref/magic-enh/frost)-rimed spirits. Their savage and raw energies flow down
-through generations to infuse you to the marrow with the chill of the polar wind, crackling auroras,
-and the long winter's night.
+troll-born, and frost-rimed spirits. Their savage and raw energies flow down through generations to
+infuse you to the marrow with the chill of the polar wind, crackling auroras, and the long winter's
+night.
 
 **Class Skill:** [Survival](ref/skill/survival).
 
@@ -45,13 +45,13 @@ of ice_ (9th), _cone of cold_ (11th), _transformation_ (13th), _giant form I_ (1
 
 ## Bloodline Arcana {#bloodline-arcana}
 
-Whenever you cast a spell with the [cold](ref/subtype/cold) descriptor, increase the spell's save DC
-by 1.
+Whenever you cast a spell with the [cold](ref/spelldef/cold) descriptor, increase the spell's save
+DC by 1.
 
 ### Bloodline Powers
 
-Your connection to primeval winters grants you a mastery of [cold](ref/subtype/cold) magic that few
-can match, and a savagery that fewer still can withstand.
+Your connection to primeval winters grants you a mastery of cold magic that few can match, and a
+savagery that fewer still can withstand.
 
 ## Cold Steel (Sp) {#cold-steel}
 
@@ -63,10 +63,9 @@ equal to 3 + your Charisma modifier.
 
 ## Icewalker (Ex) {#icewalker}
 
-At 3rd level, you gain [resist](ref/umr/resistance) [cold](ref/subtype/cold) 5 and can move across
-snow and icy surfaces without penalty and without leaving tracks. At 9th level, you gain resist
-[cold](ref/subtype/cold) 10 and can climb icy surfaces as if using
-_[spider climb](ref/spell/spider-climb)._
+At 3rd level, you gain [resist](ref/umr/resistance) cold 5 and can move across snow and icy surfaces
+without penalty and without leaving tracks. At 9th level, you gain resist cold 10 and can climb icy
+surfaces as if using _[spider climb](ref/spell/spider-climb)._
 
 ## Snow Shroud (Su) {#snow-shroud}
 
@@ -84,8 +83,8 @@ at 20th.
 At 15th level, you can create a savage winter storm centered on you. This power acts as
 [control winds](ref/spell/control-winds), but in addition the entire area (not including the “eye”
 at the center of the storm) is affected as a [sleet storm](ref/spell/sleet-storm) and all in the
-area are exposed to extreme [cold](ref/subtype/cold) (Pathfinder RPG Core Rulebook 442). You may use
-this ability once per day.
+area are exposed to extreme cold (Pathfinder RPG Core Rulebook 442). You may use this ability once
+per day.
 
 ## Child of Ancient Winters (Su) {#child-of-ancient-winters}
 
@@ -99,17 +98,15 @@ The wintry origin of your magic flows like ice water in your veins.
 
 **Associated Bloodline:** Boreal\*\*.
 
-**Bloodline Arcana:** Whenever you cast a spell with the [cold](ref/subtype/cold) descriptor, you
+**Bloodline Arcana:** Whenever you cast a spell with the [cold](ref/spelldef/cold) descriptor, you
 may select one target of the spell to be [slowed](ref/spell/slow) (as the spell) for 1 round. A
-Fortitude save (DC 10 + the level of [cold](ref/subtype/cold) spell + your Charisma modifier)
-negates the effect.
+Fortitude save (DC 10 + the level of cold spell + your Charisma modifier) negates the effect.
 
-**Bloodline Powers:** Sometimes you must bring the [cold](ref/subtype/cold) to your enemies.
+**Bloodline Powers:** Sometimes you must bring the cold to your enemies.
 
 **Freezing Bolt (Sp):** At 9th level, you can cause the air to erupt in freezing sleet. This
-10-foot-radius [burst](ref/misc/burst) does 1d6 points of [cold](ref/subtype/cold) damage per
-sorcerer level (Reflex [half](ref/misc/fractions-and-rounding)). The DC of this save is equal to
-10 + 1/2 your sorcerer level + your Charisma modifier. At 9th level, you can use this ability once
-per day. At 17th level, you can use this ability twice per day. At 20th level, you can use this
-ability three times per day. This power has a range of 60 feet. This bloodline power replaces snow
-shroud.
+10-foot-radius [burst](ref/misc/burst) does 1d6 points of cold damage per sorcerer level (Reflex
+[half](ref/misc/fractions-and-rounding)). The DC of this save is equal to 10 + 1/2 your sorcerer
+level + your Charisma modifier. At 9th level, you can use this ability once per day. At 17th level,
+you can use this ability twice per day. At 20th level, you can use this ability three times per day.
+This power has a range of 60 feet. This bloodline power replaces snow shroud.

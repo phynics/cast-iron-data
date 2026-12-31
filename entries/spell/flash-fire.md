@@ -29,7 +29,7 @@ effects = [
 ]
 duration = "instantaneous"
 saving_throw = "Will negates (object), see text"
-spell_resistance = "yes (object)"
+spell_resistance = "yes (object), see text"
 summary = { text = "Ammunition in the targeted firearm creates a tremendous flash capable of blinding the weapon's bearer and those around him.", publication = "ultimate-combat", page = "218" }
 +++
 
@@ -42,7 +42,7 @@ Components: V, S, M (a pinch of powdered fool's gold)
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: instantaneous
 Saving throw: Will negates (object), see text
-Spell resistance: yes (object)
+Spell resistance: yes (object), see text
 Target: 1 firearm
 :::
 

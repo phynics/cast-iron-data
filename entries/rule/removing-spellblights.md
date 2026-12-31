@@ -23,8 +23,8 @@ spellblight is reduced by 1 with each day that passes (minimum DC 10). Using any
 curse-removing spell to remove a spellblight imposes a -5 penalty on the caster level check. Any
 spellblight can be removed automatically, without a caster level check, with
 [mage's disjunction](ref/spell/mages-disjunction), [miracle](ref/spell/miracle), or
-[wish](ref/spell/wish). When called to randomly determine a spellblight, roll on the appropriate
-table.
+[wish](ref/spell/wish). The following tables list minor and major spellblights. When called to
+randomly determine a spellblight, roll on the appropriate table.
 
 ### Table 2-1: Random Minor Spellblights
 
@@ -54,4 +54,4 @@ table.
 |7|Spell Sap|
 |8|Transference Block|
 |9|Vertigo|
-|10|Roll twice on the minor spellblight chart. The spellcaster is affected with both spellblights.|
+|10|Roll twice on the minor spellblight chart. The spellcaster is afflicted with both spellblights.|

@@ -25,7 +25,8 @@ necromancy spells.
 
 While spell **descriptors** are frequently overlooked, they play an important role in the mechanics
 of a spell. Assigning the correct descriptors is key to finishing the spell. The follows is a list
-of all the descriptors in the Pathfinder Roleplaying Game.
+of all the descriptors in the Pathfinder Roleplaying Game, including several new ones introduced in
+this book.
 
 **Acid:** Acid effects deal damage with chemical reactions rather than cold, electricity, heat, or
 vibration. This descriptor includes both actual acids and their chemical opposites, called bases or

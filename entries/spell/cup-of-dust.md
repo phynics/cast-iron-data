@@ -50,9 +50,10 @@ Descriptors: curse
 :::
 
 You curse the target with a thirst no drink can quench. On a failed saving throw, the target begins
-to dehydrate. The effects of this spell cannot inflict more nonlethal damage than the target has hit
-points. No amount of drinking can counter this effect, although the target still experiences the
-other normal effects of any liquid imbibed (such as poisons or potions). Cup of dust can be removed
-with a [break enchantment](ref/spell/break-enchantment), [limited wish](ref/spell/limited-wish),
+to dehydrate (see [starvation and thirst](ref/rule/starvation-and-thirst)). The effects of this
+spell cannot inflict more nonlethal damage than the target has hit points. No amount of drinking can
+counter this effect, although the target still experiences the other normal effects of any liquid
+imbibed (such as poisons or potions). Cup of dust can be removed with a
+[break enchantment](ref/spell/break-enchantment), [limited wish](ref/spell/limited-wish),
 [miracle](ref/spell/miracle), [remove curse](ref/spell/remove-curse), or [wish](ref/spell/wish)
 spell, but effects suffered as a result of dehydration must be healed by normal means.

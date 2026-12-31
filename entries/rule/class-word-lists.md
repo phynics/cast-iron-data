@@ -71,3 +71,20 @@ title = "Summoner Words"
 target = "ref/rule/witch-words"
 title = "Witch Words"
 :::
+
+### Meta Words
+
+**0-Level:** Boost (Meta), Distant (Meta), Lengthy (Meta).\
+**1st-Level:** Careful (Meta), Quiet (Meta), Simple (Meta).\
+**4th-Level:** Manifestation (Meta), Mind Warp (Meta).\
+**5th-Level:** Irresistible (Meta), Penetrating (Meta).
+
+The [Meta Words](ref/rule/meta-words) page describes them.
+
+### Target Words
+
+**0-Level:** Cone (Target), Personal (Target), Selected (Target).\
+**1st-Level:** Burst (Target), Line (Target).\
+**3rd-Level:** Barrier (Target).
+
+The [Target Words](ref/rule/target-words) page describes them.

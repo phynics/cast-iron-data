@@ -42,7 +42,7 @@ At 1st level, a nature fang gains the [slayer's](ref/class/slayer) studied targe
 5th level and every 5 levels thereafter, the nature fang's bonus against her studied target
 increases by 1. Unlike a slayer, a nature fang does not gain the ability to maintain more than one
 studied target at the same time. This ability replaces nature sense, wild empathy, and
-[woodland stride](ref/slayertalent/woodland-stride).
+[woodland stride](ref/ability/woodland-stride).
 
 ## Slayer Talent {#slayer-talent}
 
@@ -78,5 +78,6 @@ talents, which are also available to slayers, complement the archetype:
 
 The following advanced talents complement the nature fang archetype:
 [assassinate](ref/slayertalent/assassinate),
-[slayer camouflage](ref/slayertalent/slayer-camouflage), woodland stride. The rogue advanced talent
+[slayer camouflage](ref/slayertalent/slayer-camouflage),
+[woodland stride](ref/slayertalent/woodland-stride). The rogue advanced talent
 [master of disguise](ref/talent/master-of-disguise) also fits the archetype.

@@ -47,4 +47,5 @@ Subschool: summoning
 :::
 
 This spell functions as [summon nature's ally VIII](ref/spell/summon-natures-ally-8), except you
-summon a purple worm with the giant creature simple template.
+summon a [purple worm](ref/monster/purple-worm) with the
+[giant creature simple template](ref/template/giant).

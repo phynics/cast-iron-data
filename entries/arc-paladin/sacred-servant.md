@@ -26,6 +26,7 @@ trades = [
   { replaces = "Smite evil", feature = "smite-evil", by = ["smite-evil"] },
   { replaces = "Aura of resolve", feature = "aura-of-resolve", by = ["call-celestial-ally"] },
   { alters = "Divine bond", feature = "divine-bond", by = ["divine-bond"] },
+  { alters = "Spells", feature = "spells", by = ["spells"] },
 ]
 +++
 

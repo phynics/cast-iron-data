@@ -16,7 +16,7 @@ kind = "feat"
 feat_types = ["Combat"]
 prerequisites = "Int 13, Combat Expertise, Improved Reposition, base attack bonus +6."
 prerequisite_feats = ["ref/feat/combat-expertise", "ref/feat/improved-reposition"]
-benefit = "On your turn, you can perform a single reposition combat maneuver in place of one of your melee attacks. You must choose the melee attack with the highest base attack bonus to make the reposition."
+benefit = "On your turn, you can perform a single reposition combat maneuver in place of one of your melee attacks. You must choose the melee attack with the highest base attack bonus to make the reposition combat maneuver."
 normal = "A reposition combat maneuver is a standard action."
 +++
 
@@ -25,5 +25,5 @@ Your opponent becomes an unwitting dance partner, following your lead while you 
 [Improved Reposition](ref/feat/improved-reposition), base attack bonus +6.\
 **Benefit:** On your turn, you can perform a single [reposition](ref/rule/reposition) combat
 maneuver in place of one of your melee attacks. You must choose the melee attack with the highest
-base attack bonus to make the reposition.\
+base attack bonus to make the reposition combat maneuver.\
 **Normal:** A reposition combat maneuver is a standard action.

@@ -59,8 +59,8 @@ senses. When a crypt breaker drinks one of these draughts, he gains a +4 bonus o
 checks and gains one of the following special senses: [darkvision](ref/rule/darkvision) 60 feet,
 [low-light vision](ref/rule/low-light-vision), or [scent](ref/umr/scent). While under the effects of
 a crypt breaker's draught, the alchemist also gains [light blindness](ref/umr/light-blindness). This
-ability replaces the [mutagen](ref/discovery/mutagen) class ability (a crypt breaker cannot create
-mutagens unless he selects the mutagen discovery from _Ultimate Magic_).
+ability replaces the [mutagen](ref/class/alchemist#mutagen) class ability (a crypt breaker cannot
+create mutagens unless he selects the mutagen discovery from _Ultimate Magic_).
 
 ## Trapfinding {#trapfinding}
 

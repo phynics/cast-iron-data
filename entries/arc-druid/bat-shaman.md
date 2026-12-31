@@ -27,7 +27,7 @@ features = [
 trades = [
   { replaces = "Woodland stride", feature = "woodland-stride", by = ["totem-transformation"] },
   { replaces = "A thousand faces", feature = "a-thousand-faces", by = ["totemic-summons"] },
-  { replaces = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
+  { alters = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["bonus-feat"] },
   { alters = "Nature bond", feature = "nature-bond", by = ["nature-bond"] },
   { alters = "Wild empathy", feature = "wild-empathy", by = ["wild-empathy"] },

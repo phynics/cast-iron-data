@@ -53,9 +53,9 @@ CMD changes as appropriate for your new size category. This spell doesn't change
 Determine space and reach as appropriate for your new size.
 
 If insufficient room is available for the desired growth, you attain the maximum possible size and
-may make a Strength check (using your increased Strength) to burst any enclosures in the process. If
-you fail, you are constrained without harm by the materials enclosing you - the spell cannot crush
-you by increasing your size.
+may make a Strength check (using your increased Strength) to [burst](ref/rule/breaking-things) any
+enclosures in the process. If you fail, you are constrained without harm by the materials enclosing
+you - the spell cannot crush you by increasing your size.
 
 All equipment you wear or carry is similarly enlarged by this spell. Melee weapons deal more damage.
 Other magical properties are not affected by this spell. Any enlarged item that leaves your

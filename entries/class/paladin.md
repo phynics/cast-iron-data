@@ -809,7 +809,7 @@ soothing voice of succor in a violent and dangerous world.
 
 **Class:** paladin
 
-**Modifies or Replaces:** Aura of Resolve; Aura of Justice
+**Modifies or Replaces:** Aura of Resolve; Aura of Justice; Smite Evil
 
 **Description:** Undead are an abomination in the eyes of the just and righteous. It is no surprise
 then that there are some paladins that dedicate themselves to wiping these unholy terrors from the
@@ -840,7 +840,7 @@ Champion
 
 **Class:** paladin
 
-**Modifies or Replaces:** Spellcasting; Aura of Faith
+**Modifies or Replaces:** Spellcasting; Aura of Faith; Lay on Hands
 
 **Description:** Some paladins use their gifts to focus on the holy light that shines within their
 souls.
@@ -901,10 +901,10 @@ mountain peaks to tangled thickets.
 |[Temple Champion](ref/arc-paladin/temple-champion)||||||X||||||||X|||||||||||||||X||
 |[Tortured Crusader](ref/arc-paladin/tortured-crusader)|||X|X||X|X|X|X|X|||X|X|X|||X|X|X|||||||X|X|X||
 |[Tranquil Guardian](ref/arc-paladin/tranquil-guardian)|||X|||X|X|||||||X|||X|||||||||||X|||
-|[Undead Scourge](ref/arc-paladin/undead-scourge)||||||X|X||||||||||||||||||||||||
+|[Undead Scourge](ref/arc-paladin/undead-scourge)||||||X|X|||||||||||||||||||||X|||
 |[Vindictive Bastard](ref/arc-paladin/vindictive-bastard)||||X|X|X||X|X||||X|X|X|X|X||X|X||||||||X|||
 |[Virtuous Bravo](ref/arc-paladin/virtuous-bravo)||X||||X|||||||||||X|||X||||||||X|X||
-|[Warrior of the Holy Light](ref/arc-paladin/warrior-of-the-holy-light)||||X|||||||||||||||||||||||||X||
+|[Warrior of the Holy Light](ref/arc-paladin/warrior-of-the-holy-light)||||X|||||||||||||||X||||||||||X||
 |[Wilderness Warden](ref/arc-paladin/wilderness-warden)|||X|||X|X|||X|||||X||||||X||X||X|||X|X||
 
 ### Favored Class Bonuses

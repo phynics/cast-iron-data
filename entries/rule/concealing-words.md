@@ -16,7 +16,7 @@ kind = "none"
 
 Words from this family hide creatures and objects from observation and detection.
 
-### Fade(Concealing)
+### Fade (Concealing)
 
 **School** illusion (glamer); **Level** alchemist 1, bard 1, inquisitor 1, magus 1, sorcerer/wizard
 1, summoner 1, witch 1\

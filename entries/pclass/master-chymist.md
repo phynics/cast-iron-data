@@ -61,7 +61,7 @@ The Master Chymist's class skills are [Acrobatics](ref/skill/acrobatics) (Dex),
 
 ### Class Features
 
-|Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|Spells Per Day|
+|Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|Extracts per Day|
 | --- | --- | --- | --- | --- | --- | --- |
 |1st|+1|+1|+1|+0|Bomb-thrower, mutagenic form, mutate 2/day|—|
 |2nd|+2|+1|+1|+1|Advanced mutagen|+1 level of alchemist|

@@ -59,8 +59,8 @@ diseases: blinding sickness, bubonic plague, cackle fever, demon fever, devil ch
 leprosy, mindfire, red ache, shakes, or slimy doom (the disease is chosen by you when you cast the
 spell and applies to all creatures that fail the save). The disease is contracted immediately (the
 onset period does not apply) and is an instantaneous effect. Use the disease's listed frequency to
-determine further effects, but the disease's save DC increases by +2. For more information see the
-diseases section.
+determine further effects, but the disease's save DC increases by +2. For more information see
+[Diseases](ref/rule/diseases).
 
 Unlike a fog cloud, the plague storm moves away from you at 10 feet per round, rolling along the
 surface of the ground.

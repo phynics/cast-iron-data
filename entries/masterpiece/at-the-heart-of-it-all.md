@@ -19,7 +19,7 @@ group = "bardic-masterpiece"
 
 Your song pierces to the heart of a creature's identity, weakening it against you.
 
-**Prerequisites:** Perform (string) or Preform (wind) 7 ranks
+**Prerequisites:** Perform (string) or Perform (wind) 7 ranks
 
 **Cost:** Feat or 3rd-level bard spell known.
 

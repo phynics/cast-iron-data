@@ -43,8 +43,3 @@ while also exchanging her _bonus feat_ racial trait to gain an _eye for talent._
 
 As with any alternate or optional rule, you must first get the permission of your GM to exchange any
 of your character's normal racial traits.
-
-### Subraces
-
-Some races have "subraces" listed. These are specific to the Pathfinder RPG world and list the
-requisite alternate racial traits you must use to qualify for the subrace.

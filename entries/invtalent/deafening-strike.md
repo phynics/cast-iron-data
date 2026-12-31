@@ -24,6 +24,6 @@ When an investigator deals damage with studied strike, the opponent must succeed
 saving throw or be permanently [deafened](ref/misc/deafened). A successful Fortitude saving throw
 reduces the duration of this effect to 1 round. The DC for this save is equal to 10 + 1/2 the
 investigator's level + his Intelligence modifier. This talent has no effect on deaf creatures.
-Deafness can be cured by _[heal](ref/spell/heal)_, _[regeneration](ref/umr/regeneration)_,
+Deafness can be cured by _[heal](ref/spell/heal)_, _[regeneration](ref/spell/regenerate)_,
 _[remove blindness](ref/spell/remove-blindness-deafness)_, or similar effects. An investigator must
 be at least 15th level to select this talent.

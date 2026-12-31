@@ -22,12 +22,13 @@ and the tales told of their genesis are as varied as the strange forms and capab
 monsters themselves.
 
 A kaiju is a monster of tremendous size - far larger than almost any other creature. Each kaiju is
-unique, but they all share a few traits in common (see the [kaiju subtype](ref/subtype/kaiju). Kaiju
-can be of different types, but most are magical beasts. Although kaiju are semi-intelligent and can
-generally understand a single language, they cannot speak. Some legends tell of certain gifted or
-unique people being able to call kaiju from vast distances to aid them in times of distress. This
-type of bond with a kaiju isn't well understood, but rarely comes to those who already possess great
-power. Rather, it is the helpless, the compassionate, and the meek who can bring forth kaiju.
+unique, but they all share a few traits in common (see the [kaiju subtype](ref/subtype/kaiju)).
+Kaiju can be of different types, but most are magical beasts. Although kaiju are semi-intelligent
+and can generally understand a single language, they cannot speak. Some legends tell of certain
+gifted or unique people being able to call kaiju from vast distances to aid them in times of
+distress. This type of bond with a kaiju isn't well understood, but rarely comes to those who
+already possess great power. Rather, it is the helpless, the compassionate, and the meek who can
+bring forth kaiju.
 
 Kaiju generally dwell in distant, remote wildernesses, often in unusually close proximity to one
 another. There they battle, but never quite seem to finish their constant conflicts before one of

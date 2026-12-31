@@ -1,7 +1,7 @@
 +++
 id = "ref/masterpiece/the-house-of-imaginary-walls"
 kind = "class_option"
-title = "The House of Imaginary Walls"
+title = "The House of the Imaginary Walls"
 source_ids = ["ultimate-magic"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "the_house_of_imaginary_walls", path = "json/class_ability_bardic_masterpieces.json" },
@@ -15,7 +15,7 @@ kind = "class_option"
 group = "bardic-masterpiece"
 +++
 
-## The House of Imaginary Walls (Act)
+## The House of the Imaginary Walls (Act)
 
 You can trap opponents with the power of your acting.
 

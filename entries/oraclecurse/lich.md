@@ -19,7 +19,7 @@ Every living spellcaster hides a secret in their flesh—a unique, personalized 
 that, when all are fulfilled in the correct order, can trigger the transformation into a
 [lich](ref/template/lich). Normally, one must expend years and tens of thousands of gold pieces to
 research this deeply personalized method of attaining immortality. Yet, in a rare few cases, chance
-and ill fortune can conspire against an unsuspecting spellcaster. You have unknowingly) fulfilled
+and ill fortune can conspire against an unsuspecting spellcaster. You have unknowingly fulfilled
 most (but not all) of the ritualistic components to achieve lichdom. You have yet to turn into an
 undead creature, but you are close. You take damage from positive energy and heal from negative
 energy as if you were undead. At 5th level, add _[control undead](ref/spell/control-undead)_ to your

@@ -31,7 +31,7 @@ also suffers the effects of a called shot to the leg for 1d4 minutes.
 **Debilitating Blow:** A debilitating blow to the leg knocks the creature prone. The blow renders
 the leg entirely useless until healed unless the target succeeds at a Fortitude saving throw. If the
 saving throw fails by 5 or more, the leg is severed or otherwise mangled such that only
-[regenerate](ref/spell/regenerate) or similar effects can repair it. If the save succeeds, the
+[regeneration](ref/spell/regenerate) or similar effects can repair it. If the save succeeds, the
 target is instead lamed and moves at half speed until the leg is healed, or until it receives a
 successful DC 20 Heal check. A creature with a useless or severed leg moves at half speed if it
 still has more than half of its legs usable; otherwise, it cannot stand up and must crawl to move.

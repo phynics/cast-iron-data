@@ -49,11 +49,11 @@ Descriptors: curse
 :::
 
 You curse the target with a hunger no food can assuage. On a failed saving throw, the target begins
-to starve. The effects of this spell cannot inflict more nonlethal damage than the target has hit
-points. No amount of eating can counter the effect and, further, even attempting to eat causes the
-target to become nauseated for 1 round unless they make a DC 12 Fortitude save. The target still
-experiences the other normal effects of anything consumed (such as poisons or potions). Feast of
-ashes can be removed with a [break enchantment](ref/spell/break-enchantment),
-[limited wish](ref/spell/limited-wish), [miracle](ref/spell/miracle),
-[remove curse](ref/spell/remove-curse), or [wish](ref/spell/wish) spell, but effects suffered as a
-result of starvation must be healed by normal means.
+to starve (see [starvation and thirst](ref/rule/starvation-and-thirst)). The effects of this spell
+cannot inflict more nonlethal damage than the target has hit points. No amount of eating can counter
+the effect and, further, even attempting to eat causes the target to become nauseated for 1 round
+unless they make a DC 12 Fortitude save. The target still experiences the other normal effects of
+anything consumed (such as poisons or potions). Feast of ashes can be removed with a
+[break enchantment](ref/spell/break-enchantment), [limited wish](ref/spell/limited-wish),
+[miracle](ref/spell/miracle), [remove curse](ref/spell/remove-curse), or [wish](ref/spell/wish)
+spell, but effects suffered as a result of starvation must be healed by normal means.

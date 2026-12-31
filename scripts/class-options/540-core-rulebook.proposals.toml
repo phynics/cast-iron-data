@@ -1529,7 +1529,7 @@ anchor = "petrification-subdomain"
 print = '''
 The general [Acolyte of Apocrypha](ref/trait/acolyte-of-apocrypha) access rule is on Divine Anthology p. 22.
 
-**Example Apocrypha (Soralyon):** Magnimar is famous for its monuments, many of which impart blessings upon the city's citizens. A faction of Soralyon's worshipers engage in (or have already undergone esoteric rituals to transform themselves and any who request the honor into new monuments. Several copies of their recently recorded philosophies entitled _We Stand Unblinking_ have begun circulating the city. The modest folio suggests that some catastrophe in the distant future will threaten all of Golarion, at which point Soralyon's true faithful will awaken from stone to protect Golarion with their lives.
+**Example Apocrypha (Soralyon):** Magnimar is famous for its monuments, many of which impart blessings upon the city's citizens. A faction of Soralyon's worshipers engage in (or have already undergone esoteric rituals to transform themselves) and any who request the honor into new monuments. Several copies of their recently recorded philosophies entitled _We Stand Unblinking_ have begun circulating the city. The modest folio suggests that some catastrophe in the distant future will threaten all of Golarion, at which point Soralyon's true faithful will awaken from stone to protect Golarion with their lives.
 
 **Associated Domain:** Earth.
 
@@ -2751,7 +2751,7 @@ print = '''
 
 **Rune Shift (Su):** At 6th level, as a swift action, you can change the location of one of your blast runes. The rune must be within 30 feet. You can place the blast rune in any square adjacent to you, including one occupied by another creature.
 
-**Replacement Domain Spells:** 1st—_comprehend languages_, 2nd—_share language_, 3rd—_tongues_, 5th_—telepathic bond_.'''
+**Replacement Domain Spells:** 1st—_comprehend languages_, 2nd—_share language_, 3rd—_tongues_, 5th—_telepathic bond_.'''
 
 [[entry]]
 id = "ref/domain/rune"

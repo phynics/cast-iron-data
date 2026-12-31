@@ -1099,7 +1099,7 @@ print = "When using inspiration, the investigator rolls a d8 instead of a d6. At
 [[entry]]
 id = "ref/invtalent/blinding-strike"
 anchor = "blinding-strike"
-print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the decision can be made when the damage is dealt.\n\nWhen the investigator deals damage with studied strike, the opponent must succeed at a Fortitude saving throw or be permanently [blinded](ref/misc/blinded). A successful saving throw reduces this to [dazzled](ref/misc/dazzled) for 1d4 rounds. The DC for this Fortitude save is equal to 10 + 1/2 the investigator's level + his Intelligence modifier. This talent has no effect on creatures that do not rely on eyes for sight or creatures with more than two eyes (although multiple critical hits might cause blindness, at the GM's discretion). Blindness can be cured by _[heal](ref/spell/heal)_, _[regeneration](ref/umr/regeneration)_, _[remove blindness](ref/spell/remove-blindness-deafness)_, __ or similar abilities. An investigator must be at least 17th level to select this talent."
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the decision can be made when the damage is dealt.\n\nWhen the investigator deals damage with studied strike, the opponent must succeed at a Fortitude saving throw or be permanently [blinded](ref/misc/blinded). A successful saving throw reduces this to [dazzled](ref/misc/dazzled) for 1d4 rounds. The DC for this Fortitude save is equal to 10 + 1/2 the investigator's level + his Intelligence modifier. This talent has no effect on creatures that do not rely on eyes for sight or creatures with more than two eyes (although multiple critical hits might cause blindness, at the GM's discretion). Blindness can be cured by _[heal](ref/spell/heal)_, _[regeneration](ref/spell/regenerate)_, _[remove blindness](ref/spell/remove-blindness-deafness)_, or similar abilities. An investigator must be at least 17th level to select this talent."
 
 [[entry]]
 id = "ref/invtalent/combat-inspiration"
@@ -1114,7 +1114,7 @@ print = "Investigator talents marked with an asterisk (\\*) add effects to an in
 [[entry]]
 id = "ref/invtalent/deafening-strike"
 anchor = "deafening-strike"
-print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the decision can be made when the damage is dealt.\n\nWhen an investigator deals damage with studied strike, the opponent must succeed at a Fortitude saving throw or be permanently [deafened](ref/misc/deafened). A successful Fortitude saving throw reduces the duration of this effect to 1 round. The DC for this save is equal to 10 + 1/2 the investigator's level + his Intelligence modifier. This talent has no effect on deaf creatures. Deafness can be cured by _[heal](ref/spell/heal)_, _[regeneration](ref/umr/regeneration)_, _[remove blindness](ref/spell/remove-blindness-deafness)_, or similar effects. An investigator must be at least 15th level to select this talent."
+print = "Investigator talents marked with an asterisk (\\*) add effects to an investigator’s studied combat or studied strike. Only one of these talents can be applied to an individual attack, but the decision can be made when the damage is dealt.\n\nWhen an investigator deals damage with studied strike, the opponent must succeed at a Fortitude saving throw or be permanently [deafened](ref/misc/deafened). A successful Fortitude saving throw reduces the duration of this effect to 1 round. The DC for this save is equal to 10 + 1/2 the investigator's level + his Intelligence modifier. This talent has no effect on deaf creatures. Deafness can be cured by _[heal](ref/spell/heal)_, _[regeneration](ref/spell/regenerate)_, _[remove blindness](ref/spell/remove-blindness-deafness)_, or similar effects. An investigator must be at least 15th level to select this talent."
 
 [[entry]]
 id = "ref/invtalent/device-talent"
@@ -1229,10 +1229,7 @@ print = "An investigator can use his inspiration on Bluff, Disable Device, Disgu
 [[entry]]
 id = "ref/ragepower/abyssal-blood"
 anchor = "abyssal-blood"
-print = '''
-The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.
-
-Once per day when the barbarian enters a rage, she can choose to grow one size category larger than her base size (as _[enlarge person](ref/spell/enlarge-person)_, even if the barbarian isn't humanoid).'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.\n\nOnce per day when the barbarian enters a rage, she can choose to grow one size category larger than her base size (as _[enlarge person](ref/spell/enlarge-person)_, even if the barbarian isn't humanoid)."
 
 [[entry]]
 id = "ref/ragepower/battle-roar"
@@ -1250,10 +1247,7 @@ The character channels the power of a [cairn linnorm](ref/monster/linnorm-cairn-
 [[entry]]
 id = "ref/ragepower/celestial-blood"
 anchor = "celestial-blood"
-print = '''
-The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.
-
-While raging, the barbarian gains [resistance](ref/umr/resistance) 5 to acid and cold.'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.\n\nWhile raging, the barbarian gains [resistance](ref/umr/resistance) 5 to acid and cold."
 
 [[entry]]
 id = "ref/ragepower/crag-linnorm-death-curse"
@@ -1266,26 +1260,17 @@ The character channels the power of a [crag linnorm](ref/monster/linnorm-crag-li
 [[entry]]
 id = "ref/ragepower/draconic-blood"
 anchor = "draconic-blood"
-print = '''
-The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.
-
-Choose an energy type from the following: acid, cold, fire, or electricity. While raging, the barbarian gains [resistance](ref/umr/resistance) 5 against the chosen energy type and a +1 natural armor bonus.'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.\n\nChoose an energy type from the following: acid, cold, fire, or electricity. While raging, the barbarian gains [resistance](ref/umr/resistance) 5 against the chosen energy type and a +1 natural armor bonus."
 
 [[entry]]
 id = "ref/ragepower/elemental-blood"
 anchor = "elemental-blood"
-print = '''
-The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.
-
-While raging the barbarian gains energy [resistance](ref/umr/resistance) 10 against the energy type chosen when she took [lesser elemental blood](ref/ragepower/lesser-elemental-blood).'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.\n\nWhile raging the barbarian gains energy [resistance](ref/umr/resistance) 10 against the energy type chosen when she took [lesser elemental blood](ref/ragepower/lesser-elemental-blood)."
 
 [[entry]]
 id = "ref/ragepower/fey-blood"
 anchor = "fey-blood"
-print = '''
-The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.
-
-While raging, when the barbarian [charges](ref/rule/charge), she ignores [difficult terrain](ref/rule/terrain-and-obstacles) (including magical terrain, but not other creatures).'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.\n\nWhile raging, when the barbarian [charges](ref/rule/charge), she ignores [difficult terrain](ref/rule/terrain-and-obstacles) (including magical terrain, but not other creatures)."
 
 [[entry]]
 id = "ref/ragepower/fierce-fortitude"
@@ -1303,58 +1288,37 @@ The character channels the power of a [fjord linnorm](ref/monster/linnorm-fjord-
 [[entry]]
 id = "ref/ragepower/greater-abyssal-blood"
 anchor = "greater-abyssal-blood"
-print = '''
-A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.
-
-While raging, the barbarian gains [resistance](ref/umr/resistance) 5 to acid, cold, and fire.'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.\n\nWhile raging, the barbarian gains [resistance](ref/umr/resistance) 5 to acid, cold, and fire."
 
 [[entry]]
 id = "ref/ragepower/greater-celestial-blood"
 anchor = "greater-celestial-blood"
-print = '''
-A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.
-
-Once per rage, the barbarian can reroll one ability check, skill check, or saving throw she just made. She must take the second result, even if it's lower. She must decide to use this ability after the die is rolled but before results are revealed.'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.\n\nOnce per rage, the barbarian can reroll one ability check, skill check, or saving throw she just made. She must take the second result, even if it's lower. She must decide to use this ability after the die is rolled but before results are revealed."
 
 [[entry]]
 id = "ref/ragepower/greater-draconic-blood"
 anchor = "greater-draconic-blood"
-print = '''
-A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.
-
-While raging, the barbarian gains a breath weapon that she can use once per day. For every 2 barbarian levels, this breath weapon deals 1d6 points of damage of the energy type she choose for the draconic blood power, either in a 30-foot cone (if cold or fire) or a 60-foot line (if acid or electricity). Those caught in the area of the breath can attempt a Reflex saving throw for half damage. The DC of this save is equal to 10 + 1/2 the barbarian's level + her Constitution modifier.'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.\n\nWhile raging, the barbarian gains a breath weapon that she can use once per day. For every 2 barbarian levels, this breath weapon deals 1d6 points of damage of the energy type she choose for the draconic blood power, either in a 30-foot cone (if cold or fire) or a 60-foot line (if acid or electricity). Those caught in the area of the breath can attempt a Reflex saving throw for half damage. The DC of this save is equal to 10 + 1/2 the barbarian's level + her Constitution modifier."
 
 [[entry]]
 id = "ref/ragepower/greater-elemental-blood"
 anchor = "greater-elemental-blood"
-print = '''
-A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.
-
-While raging, the barbarian gains a special movement type or bonus based on her chosen element: acid grants a burrow speed of 30 feet, cold grants a swim speed of 60 feet, fire grants an increase of 30 feet to her base land speed, and electricity grants a fly speed of 60 feet (good maneuverability).'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.\n\nWhile raging, the barbarian gains a special movement type or bonus based on her chosen element: acid grants a burrow speed of 30 feet, cold grants a swim speed of 60 feet, fire grants an increase of 30 feet to her base land speed, and electricity grants a fly speed of 60 feet (good maneuverability)."
 
 [[entry]]
 id = "ref/ragepower/greater-fey-blood"
 anchor = "greater-fey-blood"
-print = '''
-A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.
-
-While raging, as long as the barbarian moves at least 10 feet, she gain the effects of _[blur](ref/spell/blur)_ for 1 round.'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.\n\nWhile raging, as long as the barbarian moves at least 10 feet, she gain the effects of _[blur](ref/spell/blur)_ for 1 round."
 
 [[entry]]
 id = "ref/ragepower/greater-infernal-blood"
 anchor = "greater-infernal-blood"
-print = '''
-A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.
-
-While raging, the barbarian gains a +4 bonus against enchantment and fear effects.'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.\n\nWhile raging, the barbarian gains a +4 bonus against enchantment and fear effects."
 
 [[entry]]
 id = "ref/ragepower/greater-undead-blood"
 anchor = "greater-undead-blood"
-print = '''
-A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.
-
-While raging, the barbarian gains cold [resistance](ref/umr/resistance) 10, as well as DR 10/— against nonlethal damage.'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A greater blood rage power can only be taken by a 10th level or higher barbarian that already has the middle blood rage power.\n\nWhile raging, the barbarian gains cold [resistance](ref/umr/resistance) 10, as well as DR 10/— against nonlethal damage."
 
 [[entry]]
 id = "ref/ragepower/ice-linnorm-death-curse"
@@ -1367,45 +1331,42 @@ The character channels the power of an [ice linnorm](ref/monster/linnorm-ice-lin
 [[entry]]
 id = "ref/ragepower/infernal-blood"
 anchor = "infernal-blood"
-print = '''
-The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.
-
-While raging, the barbarian gains fire [resistance](ref/umr/resistance) 5, as well as a +2 bonus on saving throws against poison.'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.\n\nWhile raging, the barbarian gains fire [resistance](ref/umr/resistance) 5, as well as a +2 bonus on saving throws against poison."
 
 [[entry]]
 id = "ref/ragepower/lesser-abyssal-blood"
 anchor = "lesser-abyssal-blood"
-print = "While raging, the barbarian gains two [claw attacks](ref/umr/natural-attacks). These attacks are considered primary attacks and are made at the barbarian's full base attack bonus. They deal 1d6 points of slashing damage for Medium creatures (1d4 if Small) plus her Strength modifier."
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A barbarian of any level can take a lesser blood rage power.\n\nWhile raging, the barbarian gains two [claw attacks](ref/umr/natural-attacks). These attacks are considered primary attacks and are made at the barbarian's full base attack bonus. They deal 1d6 points of slashing damage for Medium creatures (1d4 if Small) plus her Strength modifier."
 
 [[entry]]
 id = "ref/ragepower/lesser-celestial-blood"
 anchor = "lesser-celestial-blood"
-print = "While raging, the barbarian's melee attacks are considered good-aligned weapons for the purpose of bypassing [damage reduction](ref/rule/damage-reduction). Furthermore, the barbarian deals an additional 1d6 points of damage when she damages an evil outsider with a melee attack."
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A barbarian of any level can take a lesser blood rage power.\n\nWhile raging, the barbarian's melee attacks are considered good-aligned weapons for the purpose of bypassing [damage reduction](ref/rule/damage-reduction). Furthermore, the barbarian deals an additional 1d6 points of damage when she damages an evil outsider with a melee attack."
 
 [[entry]]
 id = "ref/ragepower/lesser-draconic-blood"
 anchor = "lesser-draconic-blood"
-print = "While raging, the barbarian gains two [claw attacks](ref/umr/natural-attacks). These attacks are considered primary attacks and are made at the barbarian's full base attack bonus. They deal 1d6 points of slashing damage for Medium creatures (1d4 if Small) plus her Strength modifier."
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A barbarian of any level can take a lesser blood rage power.\n\nWhile raging, the barbarian gains two [claw attacks](ref/umr/natural-attacks). These attacks are considered primary attacks and are made at the barbarian's full base attack bonus. They deal 1d6 points of slashing damage for Medium creatures (1d4 if Small) plus her Strength modifier."
 
 [[entry]]
 id = "ref/ragepower/lesser-elemental-blood"
 anchor = "lesser-elemental-blood"
-print = "Choose an energy type: acid, cold, fire, or electricity. While raging, as a swift action up to three times a day, the barbarian can imbue her melee attacks with elemental energy, dealing an additional 1d6 points of damage of the chosen energy type for 1 round."
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A barbarian of any level can take a lesser blood rage power.\n\nChoose an energy type: acid, cold, fire, or electricity. While raging, as a swift action up to three times a day, the barbarian can imbue her melee attacks with elemental energy, dealing an additional 1d6 points of damage of the chosen energy type for 1 round."
 
 [[entry]]
 id = "ref/ragepower/lesser-fey-blood"
 anchor = "lesser-fey-blood"
-print = "While raging, each time the barbarian confirms a critical hit, the target must succeed at a Will saving throw (DC = 10 + 1/2 the barbarian's level + her Constitution modifier) or be [confused](ref/misc/confused) for one round. This is a mind-affecting compulsion effect."
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A barbarian of any level can take a lesser blood rage power.\n\nWhile raging, each time the barbarian confirms a critical hit, the target must succeed at a Will saving throw (DC = 10 + 1/2 the barbarian's level + her Constitution modifier) or be [confused](ref/misc/confused) for one round. This is a mind-affecting compulsion effect."
 
 [[entry]]
 id = "ref/ragepower/lesser-infernal-blood"
 anchor = "lesser-infernal-blood"
-print = "While raging, up to three times a day as a swift action, the barbarian can infuse her attacks with hellfire for 1 round. During this time, all of her melee attacks gain the _[flaming](ref/magic-enh/flaming)_ magic weapon special ability."
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A barbarian of any level can take a lesser blood rage power.\n\nWhile raging, up to three times a day as a swift action, the barbarian can infuse her attacks with hellfire for 1 round. During this time, all of her melee attacks gain the _[flaming](ref/magic-enh/flaming)_ magic weapon special ability."
 
 [[entry]]
 id = "ref/ragepower/lesser-undead-blood"
 anchor = "lesser-undead-blood"
-print = "While raging, when the barbarian hits a creature with a [charge](ref/rule/charge) attack, the creature she hit becomes [shaken](ref/misc/shaken) for a number of rounds equal to 1/2 her barbarian level (minimum 1). This effect does not stack with other fear effects to cause a stronger condition."
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. A barbarian of any level can take a lesser blood rage power.\n\nWhile raging, when the barbarian hits a creature with a [charge](ref/rule/charge) attack, the creature she hit becomes [shaken](ref/misc/shaken) for a number of rounds equal to 1/2 her barbarian level (minimum 1). This effect does not stack with other fear effects to cause a stronger condition."
 
 [[entry]]
 id = "ref/ragepower/raging-flier"
@@ -1444,10 +1405,7 @@ print = "Once per rage, the character can refine her senses, seeing through norm
 [[entry]]
 id = "ref/ragepower/undead-blood"
 anchor = "undead-blood"
-print = '''
-The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.
-
-While raging, all of the barbarian's melee attacks are treated as if they were made with a weapon with the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_ weapon special ability.'''
+print = "Blood rage powers grant powers in a theme. A barbarian cannot select from more than one group of blood rage powers. The middle blood rage power (that without “lesser” or “greater” in the title) can only be taken by a 6th level or higher barbarian that already has the lesser blood rage power of its group.\n\nWhile raging, all of the barbarian's melee attacks are treated as if they were made with a weapon with the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_ weapon special ability."
 
 [[entry]]
 id = "ref/shamanhex/chant"

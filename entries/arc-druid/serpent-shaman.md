@@ -25,9 +25,8 @@ features = [
   { anchor = "bonus-feat", level = 9 },
 ]
 trades = [
-  { replaces = "Woodland stride", feature = "woodland-stride", by = ["totem-transformation"] },
   { replaces = "A thousand faces", feature = "a-thousand-faces", by = ["totemic-summons"] },
-  { replaces = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
+  { alters = "Wild shape", feature = "wild-shape", by = ["wild-shape"] },
   { replaces = "Venom immunity", feature = "venom-immunity", by = ["bonus-feat"] },
   { alters = "Nature bond", feature = "nature-bond", by = ["nature-bond"] },
   { alters = "Wild empathy", feature = "wild-empathy", by = ["wild-empathy"] },
@@ -70,7 +69,7 @@ otherwise functions as the [bear shaman](ref/arc-druid/bear-shaman#totemic-summo
 
 A serpent shaman doesn't gain wild shape until 6th level. At 6th level, her wild shape ability
 functions at her druid level - 2. If she takes on the form of a snake, she instead uses her druid
-level + 2. This ability replaces wild shape.
+level + 2.
 
 ## Bonus Feat {#bonus-feat}
 

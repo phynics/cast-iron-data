@@ -93,6 +93,6 @@ large location (such as a country) or up to four smaller locations (as described
 entry) as his area of control. He gains a +4 bonus on Appraise, Bluff, Diplomacy, Intimidate,
 Knowledge (local), and Knowledge (nobility) checks regarding that area and its trade interactions;
 this bonus stacks with his Silver agent bonus on these skills (if any) for a location and can stack
-with the +4 bonus on one check [listed here](ref/rule/faction-costs)). Alternatively, if the agent
-is already a Silver agent and has four or more bases of operations, he can spend 10 CPA points to
+with the +4 bonus on one check [listed here](ref/rule/faction-costs). Alternatively, if the agent is
+already a Silver agent and has four or more bases of operations, he can spend 10 CPA points to
 upgrade his rank to Gold rather than purchasing that rank all at once.

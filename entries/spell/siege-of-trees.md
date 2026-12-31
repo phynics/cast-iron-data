@@ -50,5 +50,5 @@ your caster level as its targeting bonus. With a free action, you can command on
 trees under your command to stop firing. You do not need to supply ammunition to these tree
 catapults; they will automatically load themselves with rocks and boulders in the area, digging them
 deep from the ground if need be. You can supply the trees ammunition if you desire. The tree will
-not load flaming ammunition, and these catapult trees cannot be affected by energy siege shot if the
-energy selected is fire.
+not load flaming ammunition, and these catapult trees cannot be affected by
+[energy siege shot](ref/spell/energy-siege-shot) if the energy selected is fire.

@@ -43,7 +43,7 @@ A shaman who chooses the nature spirit can select from the following hexes.
 
 #### Entangling Curse (Su) {#entangling-curse}
 
-The shaman [entangles](ref/spell/entangle) a creature within 30 feet for a number of rounds equal to
+The shaman [entangles](ref/rule/entangled) a creature within 30 feet for a number of rounds equal to
 the shaman's Charisma modifier (minimum 1). A successful Reflex saving throw negates this effect.
 Whether or not the save is successful, the creature cannot be the target of this hex again for 24
 hours.

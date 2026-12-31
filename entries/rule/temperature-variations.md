@@ -41,8 +41,8 @@ for tropical climates trend warm but for even shorter periods.
 |41-60|-1d10° F|1d6+2 days|
 |61-80|No variation|1d6+2 days|
 |81-95|+1d10° F|1d6+1 days|
-|96-99|+2d10° F|1d4 days days|
-|100|+3d10° F|1d2 days days|
+|96-99|+2d10° F|1d4 days|
+|100|+3d10° F|1d2 days|
 
 ### Table 4-16: Temperate Region Temperature Variations
 
@@ -53,8 +53,8 @@ for tropical climates trend warm but for even shorter periods.
 |16-35|-1d10° F|1d6+1 days|
 |36-65|No variation|1d6+1 days|
 |66-85|+1d10° F|1d6+1 days|
-|86-95|+2d10° F|1d4 days days|
-|96-100|+3d10° F|1d2 days days|
+|86-95|+2d10° F|1d4 days|
+|96-100|+3d10° F|1d2 days|
 
 ### Table 4-17: Tropical Region Temperature Variations
 
@@ -64,4 +64,4 @@ for tropical climates trend warm but for even shorter periods.
 |11-25|-1d10° F|1d2 days|
 |26-55|No variation|1d4 days|
 |56-85|+1d10° F|1d4 days|
-|86-100|+2d10° F|1d2 days days|
+|86-100|+2d10° F|1d2 days|

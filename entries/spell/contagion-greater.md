@@ -37,7 +37,7 @@ effects = [
 ]
 duration = "instantaneous"
 saving_throw = "Fortitude negates"
-spell_resistance = "yes"
+spell_resistance = "no"
 summary = { text = "Infect a subject with a magical disease.", publication = "ultimate-magic", page = "198" }
 +++
 
@@ -52,7 +52,7 @@ Range: close (25 ft. + 5 ft./2 levels)
 Target: one living creature
 Duration: instantaneous
 Saving throw: Fortitude negates
-Spell resistance: yes
+Spell resistance: no
 Descriptors: disease, evil
 :::
 

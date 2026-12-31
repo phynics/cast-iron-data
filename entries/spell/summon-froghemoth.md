@@ -47,4 +47,4 @@ Subschool: summoning
 :::
 
 This spell functions as [summon nature's ally IX](ref/spell/summon-natures-ally-9), except you
-summon a froghemoth.
+summon a [froghemoth](ref/monster/froghemoth).

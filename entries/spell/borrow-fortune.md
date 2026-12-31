@@ -28,7 +28,7 @@ effects = [
 duration = "instantaneous; see text"
 saving_throw = "none"
 spell_resistance = "no"
-summary = { text = "(Oracle only.) Retry attack or check, but do worse on next two.", publication = "advanced-players-guide", page = "192" }
+summary = { text = "Retry attack or check, but do worse on next two.", written = true }
 +++
 
 ::: statblock

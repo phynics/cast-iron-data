@@ -13,7 +13,7 @@ page = "155"
 
 [fields]
 kind = "feat"
-prerequisites = "Spell Focus (necromancy), ability to cast *summon monster."
+prerequisites = "Spell Focus (necromancy), ability to cast *summon monster*."
 prerequisite_feats = ["ref/feat/spell-focus"]
 benefit = "Add \"human skeleton\" to the list of creatures you can summon with summon monster I and \"human skeletal champion\" to the list of creatures you can summon with summon monster III."
 +++

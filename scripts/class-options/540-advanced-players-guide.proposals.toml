@@ -982,7 +982,7 @@ print = "The witch can [curse](ref/rule/curses) an animal, plant creature, or pl
 [[entry]]
 id = "ref/hex/cackle"
 anchor = "cackle"
-print = '''A witch can cackle madly as a move action. Any creature that is within 30 feet that is under the effects of an [agony](ref/hex/agony) hex, [charm](ref/hex/charm) hex, [discord](ref/hex/discord) hex, [disrupt connection](ref/hex/disrupt-connection) hex, [distraction](ref/hex/distraction) hex, [evil eye](ref/hex/evil-eye) hex, [fortune](ref/hex/fortune) hex, [misfortune](ref/hex/misfortune) hex, [protective luck](ref/hex/protective-luck) hex, or [sink](ref/hex/sink) hex caused by the witch has the duration of that hex extended by 1 round.'''
+print = "A witch can cackle madly as a move action. Any creature that is within 30 feet that is under the effects of an [agony](ref/hex/agony) hex, [charm](ref/hex/charm) hex, [evil eye](ref/hex/evil-eye) hex, [fortune](ref/hex/fortune) hex, or [misfortune](ref/hex/misfortune) hex caused by the witch has the duration of that hex extended by 1 round. The creature must be able to hear the witch to be affected by the cackle. A witch can use cackle only once per round.\n\n**Later hexes.** The [discord](ref/hex/discord), [disrupt connection](ref/hex/disrupt-connection), [distraction](ref/hex/distraction), [protective luck](ref/hex/protective-luck) and [sink](ref/hex/sink) hexes of later books say that cackle also extends their duration."
 
 [[entry]]
 id = "ref/hex/cauldron"
@@ -2137,7 +2137,7 @@ print = "At 15th level, the cavalier can make a knight's challenge once per day.
 [[entry]]
 id = "ref/ragepower/beast-totem"
 anchor = "beast-totem"
-print = "While raging, the barbarian gains a +1 natural armor bonus. This bonus increases by +1 for every four levels the barbarian has attained. A barbarian must have the [lesser beast totem](ref/ragepower/lesser-beast-totem) rage power to select this rage power. A barbarian must be at least 6th level to select this rage power."
+print = "Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose to gain any of the spirit totem rage powers.\n\nWhile raging, the barbarian gains a +1 natural armor bonus. This bonus increases by +1 for every four levels the barbarian has attained. A barbarian must have the [lesser beast totem](ref/ragepower/lesser-beast-totem) rage power to select this rage power. A barbarian must be at least 6th level to select this rage power."
 
 [[entry]]
 id = "ref/ragepower/boasting-taunt"
@@ -2162,11 +2162,7 @@ unarmed strikes deal 1d6 points of damage (1d4 if she is Small).'''
 [[entry]]
 id = "ref/ragepower/chaos-totem"
 anchor = "chaos-totem"
-print = '''
-While raging, the barbarian's form becomes infused with chaos. She gains a +4 bonus on Escape Artist
-checks and has a 25% chance to ignore extra damage from critical hits and sneak attacks. A barbarian
-must have the [lesser chaos totem](ref/ragepower/lesser-chaos-totem) rage power to select this rage
-power. A barbarian must be at least 6th level to select this rage power.'''
+print = "Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose to gain any of the spirit totem rage powers.\n\nWhile raging, the barbarian's form becomes infused with chaos. She gains a +4 bonus on Escape Artist checks and has a 25% chance to ignore extra damage from critical hits and sneak attacks. A barbarian must have the [lesser chaos totem](ref/ragepower/lesser-chaos-totem) rage power to select this rage power. A barbarian must be at least 6th level to select this rage power."
 
 [[entry]]
 id = "ref/ragepower/come-and-get-me"
@@ -2250,11 +2246,7 @@ must be at least 8th level to select this rage power.'''
 [[entry]]
 id = "ref/ragepower/fiend-totem"
 anchor = "fiend-totem"
-print = '''
-While raging, the barbarian sprouts dozens of wicked barbs from her body. Anyone striking the
-barbarian with a melee weapon, an unarmed strike, or a natural weapon takes 1d6 points of piercing
-damage. A barbarian must have the [lesser fiend totem](ref/ragepower/lesser-fiend-totem) rage power
-to select this rage power. A barbarian must be at least 6th level to select this rage power.'''
+print = "Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose to gain any of the spirit totem rage powers.\n\nWhile raging, the barbarian sprouts dozens of wicked barbs from her body. Anyone striking the barbarian with a melee weapon, an unarmed strike, or a natural weapon takes 1d6 points of piercing damage. A barbarian must have the [lesser fiend totem](ref/ragepower/lesser-fiend-totem) rage power to select this rage power. A barbarian must be at least 6th level to select this rage power."
 
 [[entry]]
 id = "ref/ragepower/flesh-wound"
@@ -2281,12 +2273,7 @@ ill effect.'''
 [[entry]]
 id = "ref/ragepower/greater-beast-totem"
 anchor = "greater-beast-totem"
-print = '''
-While raging, the barbarian gains the [pounce](ref/umr/pounce) special ability, allowing her to make
-a full attack at the end of a charge. In addition, the damage from her claws increases to 1d8 (1d6
-if Small) and the claws deal ×3 damage on a critical hit. A barbarian must have the
-[beast totem](ref/ragepower/beast-totem) rage power to select this rage power. A barbarian must be
-at least 10th level to select this rage power.'''
+print = "Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose to gain any of the spirit totem rage powers.\n\nWhile raging, the barbarian gains the [pounce](ref/umr/pounce) special ability, allowing her to make a full attack at the end of a charge. In addition, the damage from her claws increases to 1d8 (1d6 if Small) and the claws deal ×3 damage on a critical hit. A barbarian must have the [beast totem](ref/ragepower/beast-totem) rage power to select this rage power. A barbarian must be at least 10th level to select this rage power."
 
 [[entry]]
 id = "ref/ragepower/greater-brawler"
@@ -2299,12 +2286,7 @@ must have the [brawler](ref/ragepower/brawler) rage power to select this rage po
 [[entry]]
 id = "ref/ragepower/greater-chaos-totem"
 anchor = "greater-chaos-totem"
-print = '''
-While raging, the barbarian gains DR/lawful equal to 1/2 her barbarian level. Her weapons and
-natural weapons are considered chaotic for the purpose of overcoming
-[damage reduction](ref/rule/damage-reduction). A barbarian must have the
-[chaos totem](ref/ragepower/chaos-totem) rage power to select this rage power. A barbarian must be
-at least 10th level to select this rage power.'''
+print = "Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose to gain any of the spirit totem rage powers.\n\nWhile raging, the barbarian gains DR/lawful equal to 1/2 her barbarian level. Her weapons and natural weapons are considered chaotic for the purpose of overcoming [damage reduction](ref/rule/damage-reduction). A barbarian must have the [chaos totem](ref/ragepower/chaos-totem) rage power to select this rage power. A barbarian must be at least 10th level to select this rage power."
 
 [[entry]]
 id = "ref/ragepower/greater-elemental-rage"
@@ -2349,13 +2331,7 @@ be at least 12th level to select this rage power.'''
 [[entry]]
 id = "ref/ragepower/greater-fiend-totem"
 anchor = "greater-fiend-totem"
-print = '''
-While raging, the barbarian is surrounded by an aura of menace. Good creatures adjacent to the
-barbarian are [shaken](ref/misc/shaken) and take 2d6 points of slashing damage at the beginning of
-the barbarian's turn as dozens of small cuts open across their flesh. Neutral creatures that are
-adjacent to the barbarian are shaken, but do not take any damage. Evil creatures are unaffected. A
-barbarian must have the [fiend totem](ref/ragepower/fiend-totem) rage power to select this rage
-power. A barbarian must be at least 10th level to select this rage power.'''
+print = "Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose to gain any of the spirit totem rage powers.\n\nWhile raging, the barbarian is surrounded by an aura of menace. Good creatures adjacent to the barbarian are [shaken](ref/misc/shaken) and take 2d6 points of slashing damage at the beginning of the barbarian's turn as dozens of small cuts open across their flesh. Neutral creatures that are adjacent to the barbarian are shaken, but do not take any damage. Evil creatures are unaffected. A barbarian must have the [fiend totem](ref/ragepower/fiend-totem) rage power to select this rage power. A barbarian must be at least 10th level to select this rage power."
 
 [[entry]]
 id = "ref/ragepower/greater-hurling"
@@ -2428,19 +2404,12 @@ print = "Once per rage, the barbarian can make a [trip](ref/rule/trip) attack ag
 [[entry]]
 id = "ref/ragepower/lesser-beast-totem"
 anchor = "lesser-beast-totem"
-print = '''
-While raging, the barbarian gains two [claw attacks](ref/umr/natural-attacks). These attacks are
-considered primary attacks and are made at the barbarian's full base attack bonus. The claws deal
-1d6 points of slashing damage (1d4 if Small) plus the barbarian's Strength modifier.'''
+print = "Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose to gain any of the spirit totem rage powers.\n\nWhile raging, the barbarian gains two [claw attacks](ref/umr/natural-attacks). These attacks are considered primary attacks and are made at the barbarian's full base attack bonus. The claws deal 1d6 points of slashing damage (1d4 if Small) plus the barbarian's Strength modifier."
 
 [[entry]]
 id = "ref/ragepower/lesser-chaos-totem"
 anchor = "lesser-chaos-totem"
-print = '''
-While raging, the barbarian gains a +1 deflection bonus to AC against the attacks of lawful
-creatures and a +1 resistance bonus on saving throws against confusion, insanity, polymorph, and
-effects with the lawful descriptor. This bonus increases by +1 for each chaos totem rage power she
-possesses.'''
+print = "Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose to gain any of the spirit totem rage powers.\n\nWhile raging, the barbarian gains a +1 deflection bonus to AC against the attacks of lawful creatures and a +1 resistance bonus on saving throws against confusion, insanity, polymorph, and effects with the lawful descriptor. This bonus increases by +1 for each chaos totem rage power she possesses."
 
 [[entry]]
 id = "ref/ragepower/lesser-elemental-rage"
@@ -2450,12 +2419,7 @@ print = "As a swift action, the barbarian can cause her melee attacks to deal an
 [[entry]]
 id = "ref/ragepower/lesser-fiend-totem"
 anchor = "lesser-fiend-totem"
-print = '''
-While raging, the barbarian grows a pair of large horns, gaining a
-[gore attack](ref/umr/natural-attacks). This attack is a primary attack (unless she is also
-attacking with weapons, in which case it is a secondary attack) and is made at the barbarian's full
-base attack bonus (-5 if it is a secondary attack). The gore attack deals 1d8 points of piercing
-damage (1d6 if Small) plus the barbarian's Strength modifier (1/2 if it is a secondary attack).'''
+print = "Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose to gain any of the spirit totem rage powers.\n\nWhile raging, the barbarian grows a pair of large horns, gaining a [gore attack](ref/umr/natural-attacks). This attack is a primary attack (unless she is also attacking with weapons, in which case it is a secondary attack) and is made at the barbarian's full base attack bonus (-5 if it is a secondary attack). The gore attack deals 1d8 points of piercing damage (1d6 if Small) plus the barbarian's Strength modifier (1/2 if it is a secondary attack)."
 
 [[entry]]
 id = "ref/ragepower/lesser-hurling"
@@ -2473,11 +2437,7 @@ barbarian's Strength modifier) for half damage. The barbarian may apply
 [[entry]]
 id = "ref/ragepower/lesser-spirit-totem"
 anchor = "lesser-spirit-totem"
-print = '''
-While raging, the barbarian is surrounded by spirit wisps that harass her foes. These spirits make
-one slam attack each round against a living foe that is adjacent to the barbarian. This slam attack
-is made using the barbarian's full base attack bonus, plus the barbarian's Charisma modifier. The
-slam deals 1d4 points of negative energy damage, plus the barbarian's Charisma modifier.'''
+print = "Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose to gain any of the spirit totem rage powers.\n\nWhile raging, the barbarian is surrounded by spirit wisps that harass her foes. These spirits make one slam attack each round against a living foe that is adjacent to the barbarian. This slam attack is made using the barbarian's full base attack bonus, plus the barbarian's Charisma modifier. The slam deals 1d4 points of negative energy damage, plus the barbarian's Charisma modifier."
 
 [[entry]]
 id = "ref/ragepower/liquid-courage"
@@ -2542,12 +2502,7 @@ must be at least 6th level to select this rage power.'''
 [[entry]]
 id = "ref/ragepower/spirit-totem"
 anchor = "spirit-totem"
-print = '''
-While raging, the spirits that surround the barbarian make it difficult for her enemies to see her.
-The spirits grant the barbarian a 20% miss chance against ranged attacks and melee attacks made by
-creatures that are not adjacent to the barbarian (typically due to reach). A barbarian must have the
-[lesser spirit totem](ref/ragepower/lesser-spirit-totem) rage power to select this rage power. A
-barbarian must be at least 6th level to select this rage power.'''
+print = "Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose to gain any of the spirit totem rage powers.\n\nWhile raging, the spirits that surround the barbarian make it difficult for her enemies to see her. The spirits grant the barbarian a 20% miss chance against ranged attacks and melee attacks made by creatures that are not adjacent to the barbarian (typically due to reach). A barbarian must have the [lesser spirit totem](ref/ragepower/lesser-spirit-totem) rage power to select this rage power. A barbarian must be at least 6th level to select this rage power."
 
 [[entry]]
 id = "ref/ragepower/staggering-drunk"

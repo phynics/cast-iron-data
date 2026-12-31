@@ -127,7 +127,7 @@ on the creature's role.
 Next, adjust the creature's derived statistics, such as its initiative, AC, saving throws, melee and
 ranged attack bonuses, BAB, CMB, and CMD. Adjust any special attacks or qualities that are based on
 the creature's size, Hit Dice, or ability scores. If the creature changed in size, be sure to adjust
-its AC, attack, CMB, and CMD accordingly (as noted on Table 2-3. Table 2-1 also tracks the average
+its AC, attack, CMB, and CMD accordingly (as noted on Table 2-3). Table 2-1 also tracks the average
 change to the creature's AC, attack rolls, and damage rolls. Add up these values for each step of
 change between the creature's original and new CR. If the creature changed size, make sure to make
 changes to its natural armor bonus, as noted on Table 2-2. If the creature does not meet these

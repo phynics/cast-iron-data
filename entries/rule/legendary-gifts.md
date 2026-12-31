@@ -26,7 +26,7 @@ gift multiple times, and it stacks up to +5 in any one ability score.
 to a suit of armor and a shield, you can either increase both bonuses by 1 or increase one bonus
 by 2. The enhancement bonus on a single attuned item can't exceed +5, but you can use the excess to
 add special abilities to the armor or shield (see
-[Magic Weapons and Armor](ref/rule/magic-weapons-and-armor). You can select this legendary gift
+[Magic Weapons and Armor](ref/rule/magic-weapons-and-armor)). You can select this legendary gift
 multiple times; it stacks up to +10 on any one suit of armor or shield.
 
 **Legendary Body:** Increase your bonuses from physical prowess to +6/+6/+4. This counts as two

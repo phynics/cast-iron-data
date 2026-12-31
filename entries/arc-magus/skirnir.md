@@ -113,7 +113,7 @@ replaces counterstrike.
 ## Magus Arcana {#magus-arcana}
 
 The following magus arcana complement the skirnir archetype:
-[arcane redoubt](ref/arcana/arcane-redoubt), arcane redoubt (greater),
+[arcane redoubt](ref/arcana/arcane-redoubt), [arcane redoubt](ref/arcana/arcane-redoubt) (greater),
 [enduring blade](ref/arcana/enduring-blade) (may use on weapon or shield),
-[pool strike](ref/arcana/pool-strike), pool strike (arcing, clinging, thunderous),
-[prescient defense](ref/arcana/prescient-defense), [reflection](ref/arcana/reflection).
+[pool strike](ref/arcana/pool-strike), [pool strike](ref/arcana/pool-strike) (arcing, clinging,
+thunderous), [prescient defense](ref/arcana/prescient-defense), [reflection](ref/arcana/reflection).

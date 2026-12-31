@@ -126,4 +126,8 @@ to pick up the air current.
 
 **Propulsion** current (air; four squares of sail, which serve as the majority of the vehicle, hp
 20)\
-**Driving Check** [Fly](ref/skill/fly) or [Acrobatics](ref/skill/acrobatics) +10 to the DC
+**Driving Check** [Fly](ref/skill/fly) or [Acrobatics](ref/skill/acrobatics) +10 to the DC\
+**Forward Facing** the point of the glider's wings\
+**Driving Device** rigging\
+**Driving Space** any single square directly below the sail part of the glider\
+**Decks** 1

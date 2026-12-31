@@ -45,7 +45,7 @@ Activating this ability is a free action. A scroll blade only retains its abilit
 the scrollmaster. The scroll blade has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 0
 and hit points equal to the highest-level wizard spell on the scroll. Each successful hit by the
 scroll blade reduces its hit points by 1; this damage cannot be repaired, but does not affect
-casting from the scroll. When its hit points [reach](ref/misc/reach) 0, the scroll is destroyed.
+casting from the scroll. When its hit points reach 0, the scroll is destroyed.
 
 If a scroll contains a spell with a metamagic feat, this ability uses the original spell level of
 the spell (a _scroll of empowered fireball_ counts as a 3rd-level spell).

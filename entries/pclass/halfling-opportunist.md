@@ -94,7 +94,7 @@ giant hits or misses with its attack roll.
 
 The GM decides whether the enemy's action can benefit the opportunist in the desired manner.
 Circumstances occurring between the enemy's turn and the halfling's turn may prevent her from
-following through with the desired action); if this occurs, she loses the bonus from aid another but
+following through with the desired action; if this occurs, she loses the bonus from aid another but
 can take her turn normally.
 
 > **Example:** Piria is a halfling opportunist battling an ogre in a walled arena. On the ogre's

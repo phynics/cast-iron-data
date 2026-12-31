@@ -389,7 +389,8 @@ may believe his eidolon is an avatar of that god rather than a mere supernatural
 
 **Class:** summoner
 
-**Modifies or Replaces:** Eidolon; Life Link; Life Bond; Merge Forms
+**Modifies or Replaces:** Eidolon; Life Link; Life Bond; Merge Forms; Bond Senses; Shield Ally;
+Maker's Call; Transposition; Greater Shield Ally
 
 **Description:** Most summoners bond with one eidolon for their entire lives, but the broodmaster
 forges a link with multiple smaller eidolons that make up his brood.
@@ -582,7 +583,7 @@ eidolon with a plant body.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Blood God Disciple](ref/arc-summoner/blood-god-disciple)|||||||||||||||X|||
 |[Blood Summoner](ref/arc-summoner/blood-summoner)|||||X|||||X||X|X|||X||
-|[Broodmaster](ref/arc-summoner/broodmaster)||||||X|X|X||X||||||||
+|[Broodmaster](ref/arc-summoner/broodmaster)||||X||X|X|X|X|X||X|X|||X||
 |[Counter-Summoner](ref/arc-summoner/counter-summoner)||X|X|X|||||||||||X|||
 |[Evolutionist](ref/arc-summoner/evolutionist)|||||||||X||||X|||X||
 |[First Worlder](ref/arc-summoner/first-worlder)||||||X|||||||||X|||

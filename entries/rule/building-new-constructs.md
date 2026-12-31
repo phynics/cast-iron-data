@@ -21,13 +21,13 @@ score.
 
 The monster creation rules in the Bestiary serve as your best guide for designing a new construct.
 New constructs should stick fairly close to the
-[Monster Statistics by CR table](ref/rule/step-2-target-statistics). As they are usually mindless
-combat brutes, most use the "high attack" column, with damage falling in between the High and Low
-average damage columns. Note that all the construct's saving throws are likely to be poor, and they
-have no favored saves. Lacking a Constitution score, a construct's hit points also tend to be low in
-comparison to creatures with similar CRs. Consider giving any construct that doesn't have either
-[damage reduction](ref/rule/damage-reduction) or [hardness](ref/umr/hardness) a higher AC to
-compensate.
+[Monster Statistics by CR table](ref/rule/step-2-target-statistics) or the expanded table in
+_Bestiary 2_. As they are usually mindless combat brutes, most use the "high attack" column, with
+damage falling in between the High and Low average damage columns. Note that all the construct's
+saving throws are likely to be poor, and they have no favored saves. Lacking a Constitution score, a
+construct's hit points also tend to be low in comparison to creatures with similar CRs. Consider
+giving any construct that doesn't have either [damage reduction](ref/rule/damage-reduction) or
+[hardness](ref/umr/hardness) a higher AC to compensate.
 
 ::: entry-link
 target = "ref/rule/pricing-a-new-construct"

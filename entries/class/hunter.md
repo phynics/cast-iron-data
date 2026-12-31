@@ -376,8 +376,7 @@ below.
 
 At 20th level, the hunter learns to control all manner of beasts. The hunter gains a second animal
 companion. Her level is considered four lower for the purposes of her second animal companion. The
-hunter can use her _animal focus_ feature to grant each animal companion a different
-_[animal aspect](ref/spell/animal-aspect)._
+hunter can use her _animal focus_ feature to grant each animal companion a different animal aspect.
 
 **Also available:** Deep Magics, Great Beast
 

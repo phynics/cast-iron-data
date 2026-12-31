@@ -50,13 +50,13 @@ The Soul Warden's class skills are [Fly](ref/skill/fly) (Dex), [Heal](ref/skill/
 |1st|+0|+0|+0|+1|Channel damage 1d6, focus item|+1 level of spellcasting class|
 |2nd|+1|+1|+1|+1|Channel casting, corpse whisperer|+1 level of spellcasting class|
 |3rd|+1|+1|+1|+2|Bonus feat, channel damage 2d6|+1 level of spellcasting class|
-|4th|+2|+1|+1|+2|Channel casting, harvest|+1 level of spellcasting class|
+|4th|+2|+2|+1|+2|Channel casting, harvest|+1 level of spellcasting class|
 |5th|+2|+2|+2|+3|Channel damage 3d6, undead imposition|+1 level of spellcasting class|
-|6th|+3|+2|+2|+3|Bonus feat, channel casting|+1 level of spellcasting class|
-|7th|+3|+2|+2|+4|Channel damage 4d6, negative energy ward|+1 level of spellcasting class|
-|8th|+4|+3|+3|+4|Channel casting, necrotic resistance|+1 level of spellcasting class|
-|9th|+4|+3|+3|+5|Bonus feat, channel damage 5d6|+1 level of spellcasting class|
-|10th|+5|+3|+3|+5|Channel casting, life shell|+1 level of spellcasting class|
+|6th|+3|+3|+2|+3|Bonus feat, channel casting|+1 level of spellcasting class|
+|7th|+3|+3|+2|+4|Channel damage 4d6, negative energy ward|+1 level of spellcasting class|
+|8th|+4|+4|+3|+4|Channel casting, necrotic resistance|+1 level of spellcasting class|
+|9th|+4|+4|+3|+5|Bonus feat, channel damage 5d6|+1 level of spellcasting class|
+|10th|+5|+5|+3|+5|Channel casting, life shell|+1 level of spellcasting class|
 
 The following are class features of the soul warden.
 

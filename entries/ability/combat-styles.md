@@ -101,6 +101,9 @@ option to spend Archery style feats on
 
 **Source:** Disciple's Doctrine p. 5
 
+The character can choose feats from this combat style even if he does not meet the normal
+prerequisites (including racial prerequisites).
+
 **Initial options:** [Aquadynamic Focus](ref/feat/aquadynamic-focus),
 [Scorching Weapons](ref/feat/scorching-weapons), [Stony Step](ref/feat/stony-step), and
 [Wind Stance](ref/feat/wind-stance).
@@ -508,5 +511,5 @@ Tear, but otherwise ignores all other prerequisites.
 
 ###### ^11^ {#footnote-11}
 
-The ranger must have Dolphin Style and Dolphin Dart to select Dolphin Circle, and must have Shark
-Style and Shark Tear to select Shark Leap, but otherwise ignores all other prerequisites.
+The ranger must have Dolphin Style to select Dolphin Circle, and must have Shark Style to select
+Shark Leap, but otherwise ignores all other prerequisites.

@@ -34,5 +34,5 @@ A creature can avoid being pulled out to sea with a DC 25 Swim check; otherwise 
 10 feet away from shore. Waters after a tsunami are always treated as rough or stormy, barring
 magical influence. A creature caught in a collapsing building takes 6d6 points of damage (DC 15
 Reflex save for half), or half that amount if the building is particularly small. There is a 50%
-chance that the creature is buried (as for a [cave-in](ref/rule/cave-ins-and-collapses), or the
+chance that the creature is buried (as for a [cave-in](ref/rule/cave-ins-and-collapses)), or the
 tsunami may tear the building apart, freeing the creature from the rubble.

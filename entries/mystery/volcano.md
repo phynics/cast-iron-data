@@ -85,9 +85,9 @@ additional time per day.
 
 ## Erupt (Su) {#erupt}
 
-As a swift action, you cause [flaming](ref/magic-enh/flaming) shards of rock to erupt from your
-body. These shards deal 1d6 points of damage per 2 oracle levels (minimum 1d6) to all creatures in a
-10-foot-radius [burst](ref/misc/burst) (Reflex [half](ref/misc/fractions-and-rounding)).
+As a swift action, you cause flaming shards of rock to erupt from your body. These shards deal 1d6
+points of damage per 2 oracle levels (minimum 1d6) to all creatures in a 10-foot-radius
+[burst](ref/misc/burst) (Reflex [half](ref/misc/fractions-and-rounding)).
 [Half](ref/misc/fractions-and-rounding) of this damage is fire damage and the other
 [half](ref/misc/fractions-and-rounding) is piercing damage. The shards create
 [difficult terrain](ref/rule/terrain-and-obstacles) for 1 round. You can use this ability once per

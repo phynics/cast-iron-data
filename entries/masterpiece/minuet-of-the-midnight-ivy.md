@@ -29,10 +29,9 @@ performance, whenever you move, you may move through 5 feet of
 allows you to take a 5-foot step into difficult terrain. As long as you move laterally at least 10
 feet, you may climb as if you had a climb speed equal to your base speed.
 
-You may spend the first round of this performance demonstrating the dance to a number of creatures
-up to [half](ref/misc/fractions-and-rounding) your bard level; if these students succeed at a DC 15
-Perform (dance) check, they also gain the benefits of this masterpiece as long as you maintain the
-performance.
+You may spend the first round of this performance demonstrating the dance to up to one creature per
+two bard levels; if these students succeed at a DC 15 Perform (dance) check, they also gain the
+benefits of this masterpiece as long as you maintain the performance.
 
 **Use:** 1 bardic performance round per round.\
 **Action:** 1 full round.

@@ -13,7 +13,7 @@ page = "106"
 
 [fields]
 kind = "feat"
-prerequisites = "Ability to cast *summon monster or *summon nature's ally* spells, drow."
+prerequisites = "Ability to cast *summon monster* or *summon nature's ally* spells, drow."
 benefit = "When casting either a *summon monster* spell or a *summon nature's ally* spell, your options increase. Depending on the level of the spell, you can summon the spiders listed below."
 +++
 

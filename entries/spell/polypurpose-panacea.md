@@ -75,9 +75,9 @@ _Sleep:_ You enter a pleasant and restful sleep for at least 1 hour unless waken
 normally begin sleeping at this time, when the panacea ends you continue sleeping normally.
 
 _Sobriety:_ You become completely sober for 1 hour, negating any penalties to your actions for being
-drunk. Magical and alchemical methods (such as detect poison) still detect you as inebriated. Time
-spent under the effect of this panacea do not count toward the time necessary to sober up (it merely
-delays your intoxication).
+[drunk](ref/rule/drunkenness). Magical and alchemical methods (such as detect poison) still detect
+you as inebriated. Time spent under the effect of this panacea do not count toward the time
+necessary to sober up (it merely delays your intoxication).
 
 _Tenacity:_ You gain 1 temporary hit point for 1 minute.
 

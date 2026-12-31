@@ -21,7 +21,7 @@ ability_type = "Ex"
 An eidolon appears as an undead creature, and mimics some of an undead creature's abilities and
 weaknesses. Negative energy heals the eidolon, and positive energy (including a cleric's
 [channel energy](ref/ability/channel-energy) ability) harms it. Spells and effects that target
-undead or have specific effects against undead (such as [Command Undead](ref/spell/command-undead),
+undead or have specific effects against undead (such as [Command Undead](ref/feat/command-undead),
 _[halt undead](ref/spell/halt-undead)_, and _[searing light](ref/spell/searing-light)_) affect the
 eidolon as if it were undead. The eidolon gains a +2 bonus on saves against disease, exhaustion,
 fatigue, paralysis, poison, sleep effects, and stunning.

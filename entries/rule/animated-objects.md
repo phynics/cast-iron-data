@@ -37,3 +37,11 @@ Construct feat requires the creator to construct or purchase the object he wishe
 must then spend an amount of gold on reagents - to determine the amount, add the animated object's
 HD to its CP, and multiply the total by 1,000. The creator must be of a caster level equal to or
 higher than the animated object's Hit Dice.
+
+### Animated Object
+
+**CL** 11th; **Price** as determined by CR
+
+**Construction Requirements:** [Craft Construct](ref/feat/craft-construct),
+_[animate objects](ref/spell/animate-objects),_ _[permanency](ref/spell/permanency);_ **Skill**
+Spellcraft or appropriate Craft skill; **Cost** 1/2 price

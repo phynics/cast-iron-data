@@ -52,10 +52,10 @@ The Genie Binder's class skills are [Bluff](ref/skill/bluff) (Cha), [Diplomacy](
 |Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|Spells Per Day|
 | --- | --- | --- | --- | --- | --- | --- |
 |1st|+0|+0|+0|+1|Binding pool, elemental seal (seal of air), genie mastery|—|
-|2nd|+1|+1|+1|+1|Elemental seal (seal of earth), genie summoner|+1 level of existing spellcasting class|
+|2nd|+1|+0|+0|+1|Elemental seal (seal of earth), genie summoner|+1 level of existing spellcasting class|
 |3rd|+1|+1|+1|+2|Elemental seal (seal of fire), extra seal 1|—|
 |4th|+2|+1|+1|+2|Elemental seal (seal of water)|+1 level of existing spellcasting class|
-|5th|+2|+2|+2|+3|Extra seal 2, unstoppable seal|+1 level of existing spellcasting class|
+|5th|+2|+1|+1|+3|Extra seal 2, unstoppable seal|+1 level of existing spellcasting class|
 
 The following are class features of the genie binder prestige class.
 

@@ -36,7 +36,7 @@ effects = [
 duration = "1 minute/level"
 saving_throw = "Will negates"
 spell_resistance = "yes"
-summary = { text = "The target eidolon's summoner takes damage whenever the eidolon does.", publication = "ultimate-combat", page = "219" }
+summary = { text = "A spell that deals damage to the target summoned creature also targets its summoner.", written = true }
 +++
 
 ::: statblock

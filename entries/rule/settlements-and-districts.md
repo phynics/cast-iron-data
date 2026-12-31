@@ -31,7 +31,7 @@ Most settlements only have 1 district. If your District Grid is full and you wan
 district (for example, if you run out of available lots in that settlement and want to construct
 additional buildings), you can create an additional district for that settlement by paying the
 preparation cost for the settlement's terrain as listed on
-[Table 4-6: Terrain and Terrain Improvements](ref/rule/terrain-improvements)). Remember that your
+[Table 4-6: Terrain and Terrain Improvements](ref/rule/terrain-improvements). Remember that your
 kingdom's Control DC is based on the number of districts in your settlement.
 
 The placement of buildings in your district is up to you; you can start in the center of the

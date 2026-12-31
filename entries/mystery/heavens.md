@@ -24,7 +24,7 @@ features = [
   { anchor = "moonlight-bridge" },
   { anchor = "spray-of-shooting-stars" },
   { anchor = "star-chart" },
-  { anchor = "sec-final-revelation" },
+  { anchor = "sec-final-revelation", level = 20 },
 ]
 +++
 

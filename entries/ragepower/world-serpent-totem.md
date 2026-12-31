@@ -16,5 +16,8 @@ group = "rage-power"
 ability_type = "Su"
 +++
 
+Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of
+totem rage powers.
+
 While raging, the barbarian gains a +1 insight bonus to AC against outsiders and aberrations. This
 bonus increases by +1 for each world serpent rage power the barbarian possesses, excluding this one.

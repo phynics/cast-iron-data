@@ -68,15 +68,15 @@ to be consecutive.
 
 You can pass through stone, dirt, or almost any other sort of earth except worked stone and metal as
 easily as a fish swims through water. If protected against fire damage, you can even glide through
-lava. You _[glide](ref/spell/glide)_ at your base land speed. While gliding, you breathe stone as if
-it were air (you do not need to hold your breath). Your burrowing leaves behind no tunnel or hole,
-nor does it create any ripple or sign of your presence. A _[move earth](ref/spell/move-earth)_ spell
-cast on an area where you are flings you back 30 feet, [stunning](ref/misc/stunned) you for 1 round
-unless you succeed on a DC 15 Fortitude save. Activating this ability is a free action. You can
-glide for 1 minute per day per oracle level. This duration does not need to be consecutive, but it
-must be spent in 1-minute increments. You must be at least 7th level to select this revelation. You
-can bring other creatures with you when you _[glide](ref/spell/glide)_, but each passenger costs an
-additional minute per minute of travel.
+lava. You _glide_ at your base land speed. While gliding, you breathe stone as if it were air (you
+do not need to hold your breath). Your burrowing leaves behind no tunnel or hole, nor does it create
+any ripple or sign of your presence. A _[move earth](ref/spell/move-earth)_ spell cast on an area
+where you are flings you back 30 feet, [stunning](ref/misc/stunned) you for 1 round unless you
+succeed on a DC 15 Fortitude save. Activating this ability is a free action. You can glide for 1
+minute per day per oracle level. This duration does not need to be consecutive, but it must be spent
+in 1-minute increments. You must be at least 7th level to select this revelation. You can bring
+other creatures with you when you _glide_, but each passenger costs an additional minute per minute
+of travel.
 
 ## Mighty Pebble (Su) {#mighty-pebble}
 

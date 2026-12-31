@@ -18,7 +18,7 @@ page = "243"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["mind-affecting"]
+descriptors = ["emotion", "mind-affecting"]
 levels = [
   { class = "Inquisitor", level = 4 },
 ]
@@ -46,7 +46,7 @@ Subschool: compulsion
 Casting time: 1 standard action
 Components: V, S, M (a thorny vine)
 Duration: 1 minute
-Descriptors: mind-affecting
+Descriptors: emotion, mind-affecting
 :::
 
 ### Shared Wrath

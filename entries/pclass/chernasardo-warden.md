@@ -65,9 +65,9 @@ The Chernasardo Warden's class skills are [Acrobatics](ref/skill/acrobatics) (De
 |5th|+3|+2|+3|+3|Bonus feat, forest magic 3|
 |6th|+4|+2|+3|+3|Advanced tactics, aligned class|
 |7th|+5|+2|+4|+4|Forest magic 4, unchained heart +4|
-|8th|+6|+3|+4|+4|Aligned class, bonus feat|
-|9th|+6|+3|+5|+5|Forest magic 5, second tactic|
-|10th|+7|+3|+5|+5|Aligned class, phantom strike|
+|8th|+6/+1|+3|+4|+4|Aligned class, bonus feat|
+|9th|+6/+1|+3|+5|+5|Forest magic 5, second tactic|
+|10th|+7/+2|+3|+5|+5|Aligned class, phantom strike|
 
 All of the following are class features of the Chernasardo warden prestige class.
 

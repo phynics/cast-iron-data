@@ -34,9 +34,8 @@ Focused blessings are more specific blessings bestowed upon a warpriest by his d
 players greater flexibility for customization. Focused blessings are to blessings what subdomains
 are to domains; each focused blessing corresponds to a specific subdomain, and a warpriest can
 select a focused blessing only if his deity could grant the corresponding subdomain (and associated
-domain) to a cleric. For instance, a warpriest can select the
-_[Resurrection](ref/spell/resurrection)_ focused blessing only if his deity's list of subdomains
-includes the Resurrection subdomain.
+domain) to a cleric. For instance, a warpriest can select the [Resurrection](ref/blessing/healing)
+focused blessing only if his deity's list of subdomains includes the Resurrection subdomain.
 
 Each focused blessing grants either a minor blessing or a major blessing that replaces the
 associated blessing's respective minor blessing or major blessing. If a warpriest selects a focused

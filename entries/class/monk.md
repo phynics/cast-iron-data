@@ -447,7 +447,7 @@ spears.
 **Class:** monk
 
 **Modifies or Replaces:** Stunning Fist; 2nd-level Bonus Feat; Fast Movement; Purity of Body;
-Diamond Body; Quivering Palm
+Diamond Body; Quivering Palm; Bonus Feats
 
 **Description:** The flowing monk is the wind and the river. He knows how the world flows, and
 forces his enemies to flow with it.
@@ -611,7 +611,7 @@ the world.
 **Class:** monk
 
 **Modifies or Replaces:** Monk Weapon Proficiencies; Flurry of Blows; Still Mind; Purity of Body;
-Diamond Body
+Diamond Body; Ki Pool; Bonus Feats
 
 **Description:** The monk of the empty hand eschews normal weapons in favor of whatever is lying
 around - rocks, chair legs, flagons of ale, even a simple quill pen all become deadly weapons in the
@@ -672,7 +672,7 @@ feet.
 **Modifies or Replaces:** Bonus Feats; Stunning Fist; Maneuver Training; Abundant Step; Quivering
 Palm
 
-**Description:** In their place, the monks of the isolated sanctuary now teach a style featuring
+**Description:** The monks of the isolated Monastery of the Seven Forms now teach a style featuring
 lightning-fast strikes that mimic both dervish dances and the searing winds of the arid desert,
 favoring mobility and endurance.
 
@@ -743,11 +743,10 @@ walls to advise secular people about spiritual truths and to seek knowledge of t
 
 **Modifies or Replaces:** Bonus Feats; Still Mind; Maneuver Training; Quivering Palm
 
-**Description:** Scaled fists eschew passive introspection in favor of unshakable confidence.
-Steeped in traditions that trace their origins to the warrior-monks who trained under the tutelage
-of draconic masters in Tian Xia, scaled fists eschew passive introspection in favor of unshakable
-confidence. Scaled fists learn to combine brutal intimidation with the brazen ferocity of an ancient
-wyrm to devastate their foes.
+**Description:** Steeped in traditions that trace their origins to the warrior-monks who trained
+under the tutelage of draconic masters in Tian Xia, scaled fists eschew passive introspection in
+favor of unshakable confidence. Scaled fists learn to combine brutal intimidation with the brazen
+ferocity of an ancient wyrm to devastate their foes.
 
 **Scarred Monk**
 
@@ -953,7 +952,7 @@ pull of a taut bowstring, the flex of a bow's limbs, and the flight of an arrow 
 |[Drunken Master](ref/arc-monk/drunken-master)||||||||||||||X|X|X|||||||||||X|||X|||||||
 |[Elemental Monk](ref/arc-monk/elemental-monk)|||X||X|||||||||X|||X||||||X||||X||||X||||||
 |[Far Strike Monk](ref/arc-monk/far-strike-monk)||||X|X|||||||||X||||||X|||||||X|||X|X||||X||
-|[Flowing Monk](ref/arc-monk/flowing-monk)|||||||X|||||||X|||||X||||||||X|X|||X||||||
+|[Flowing Monk](ref/arc-monk/flowing-monk)|||||X||X|||||||X|||||X||||||||X|X|||X||||||
 |[Gray Disciple](ref/arc-monk/gray-disciple)|X|||||||X||||||||X|||||X|||||||X|X|X|||X|||X|
 |[Hamatulatsu Master](ref/arc-monk/hamatulatsu-master)|||X||X||||||||||||||||||X||||X||||X||||||
 |[Harrow Warden](ref/arc-monk/harrow-warden)||||X||||||||||X||||X||||||||||X|||X||||X||
@@ -969,7 +968,7 @@ pull of a taut bowstring, the flex of a bow's limbs, and the flight of an arrow 
 |[Martial Artist](ref/arc-monk/martial-artist)|X||X|||||||||||X|X|X|||||||X|||X|X|X|X|X||X|X|||X|
 |[Master of Many Styles](ref/arc-monk/master-of-many-styles)|||||X|||||||||||||||X||||||X|||||||||||
 |[Menhir Guardian](ref/arc-monk/menhir-guardian)|||X|X||||||||||||||||X|X||X|||||X|||X|||X|X||
-|[Monk of the Empty Hand](ref/arc-monk/monk-of-the-empty-hand)||||||||||||||X||||||X|||||||X|||X|||||X||
+|[Monk of the Empty Hand](ref/arc-monk/monk-of-the-empty-hand)|||||X|||||||||X||||||X|||X||||X|||X|||||X||
 |[Monk of the Four Winds](ref/arc-monk/monk-of-the-four-winds)|X|||||||||||||||||||||||||X|||||X|X|||||
 |[Monk of the Healing Hand](ref/arc-monk/monk-of-the-healing-hand)||||||||||||||X||||||||||||X||X||||||||X|
 |[Monk of the Lotus](ref/arc-monk/monk-of-the-lotus)|X||||||||||||X|||||||||||||||X|||X||X||||

@@ -3,7 +3,7 @@ id = "ref/spell/thirsting-entanglement"
 kind = "spell"
 title = "Thirsting Entanglement"
 aon = "SpellDisplay.aspx?ItemName=Thirsting%20Entanglement"
-source_ids = ["advanced-class-guide", "legacy-of-the-first-world"]
+source_ids = ["legacy-of-the-first-world"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "thirsting_entanglement", path = "json/spells4.json" },
 ]
@@ -16,9 +16,6 @@ access = [
 [[sources]]
 publication = "legacy-of-the-first-world"
 page = "17"
-[[sources]]
-publication = "advanced-class-guide"
-page = "192"
 
 [fields]
 kind = "spell"

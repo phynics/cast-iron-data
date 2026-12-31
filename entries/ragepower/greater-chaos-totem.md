@@ -16,6 +16,10 @@ group = "rage-power"
 ability_type = "Su"
 +++
 
+Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of
+totem rage powers. For example, a barbarian that selects a beast totem rage power cannot later chose
+to gain any of the spirit totem rage powers.
+
 While raging, the barbarian gains DR/lawful equal to 1/2 her barbarian level. Her weapons and
 natural weapons are considered chaotic for the purpose of overcoming
 [damage reduction](ref/rule/damage-reduction). A barbarian must have the

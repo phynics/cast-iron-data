@@ -63,9 +63,9 @@ your demiplane, you may add to your demiplane (or remove from it) one of the fol
 any of the features described in create demiplane) with each casting of the spell, in which case it
 has an instantaneous duration.
 
-**Energy:** Your plane gains the (minor) negative- or positive-dominant energy trait (see Elemental
-and Energy Traits). A plane cannot have both the negative-dominant and positive-dominant energy
-traits.
+**Energy:** Your plane gains the (minor) negative- or positive-dominant energy trait (see
+[Elemental and Energy Traits](ref/rule/elemental-and-energy-traits)). A plane cannot have both the
+negative-dominant and positive-dominant energy traits.
 
 **Magic:** Your plane gains the dead magic, enhanced magic, impeded magic, or wild magic planar
 trait (see [Magic Traits](ref/rule/magic-traits)). If you selected dead magic, you are trapped

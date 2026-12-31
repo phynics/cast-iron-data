@@ -62,7 +62,7 @@ ability replaces the slayer talent gained at 6th level.
 ## Slayer Talents {#slayer-talents}
 
 The following slayer talents (and rogue talents) complement the cutthroat archetype:
-[fast stealth](ref/talent/fast-stealth), poison use\*, slowing strike\*,
+[fast stealth](ref/talent/fast-stealth), [poison use](ref/talent/poison-use)\*, slowing strike\*,
 [surprise attack](ref/talent/surprise-attack), and [terrain mastery](ref/talent/terrain-mastery).
 (Those with asterisks \[\*\] are detailed in the slayer class, starting on page 53.)
 

@@ -283,7 +283,7 @@ _Brutal Jaws_ A shark lord's bite attack causes bleed (1d6).
 Ability Type: Extraordinary
 :::
 
-Serpent lords tend to have unusual skin colors, often with stripes or other patterns), snakelike
+Serpent lords tend to have unusual skin colors, often with stripes or other patterns, snakelike
 eyes, and forked tongues. Serpent lords gain the following ability.
 
 _Poison Immunity_ Serpent lords are immune to poison.

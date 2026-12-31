@@ -18,7 +18,7 @@ page = "16"
 kind = "archetype"
 features = [
   { anchor = "planar-pact" },
-  { anchor = "planar-familiar", level = 1 },
+  { anchor = "planar-familiar", level = 6 },
 ]
 trades = [
   { alters = "Alignment", feature = "alignment" },

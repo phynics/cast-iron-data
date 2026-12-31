@@ -23,5 +23,5 @@ You put yourself in danger's path to save your allies.\
 **Prerequisites:** [Bodyguard](ref/feat/bodyguard).\
 **Benefit:** While using the [aid another](ref/rule/aid-another-2) action to improve an adjacent
 ally's AC, you can intercept a successful attack against that ally as an immediate action, taking
-full damage from that attack and any associated effects ([bleed](ref/umr/bleed), poison, etc.). A
+full damage from that attack and any associated effects ([bleed](ref/rule/bleed), poison, etc.). A
 creature cannot benefit from this feat more than once per attack.

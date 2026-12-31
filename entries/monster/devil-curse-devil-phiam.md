@@ -119,7 +119,7 @@ the devil are undone as if by a [miracle](ref/spell/miracle) spell.
 **Infernal Bond (Ex)** When a curse devil is created by a lesser or greater devil, its creator
 forges a magical link between the curse devil and a mortal signed to - or implicated in - an
 [infernal contract](ref/rule/infernal-contracts), such as a mortal who sold her soul to a devil or
-the first-born child of a mortal who was promised in an infernal bargain). Thereafter, the curse
+the first-born child of a mortal who was promised in an infernal bargain. Thereafter, the curse
 devil can always find the specified mortal as though guided by a
 [locate creature](ref/spell/locate-creature) spell with no maximum range. The specified mortal takes
 a -2 penalty on saving throws against the curse devil's anathematize ability and its

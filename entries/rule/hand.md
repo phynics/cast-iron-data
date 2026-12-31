@@ -30,7 +30,7 @@ hand. The target also suffers the effects of a called shot to the hand for 1d4 m
 **Debilitating Blow:** A debilitating blow deals 1d6 points of Dexterity damage. The blow renders
 the hand useless until healed unless the target succeeds at a Reflex saving throw. If the saving
 throw fails by 5 or more, the hand is severed or otherwise mangled such that only
-[regenerate](ref/spell/regenerate) or similar effects can repair it. Regardless of the result of the
-saving throw, anything held in the wounded hand is automatically dropped, even items held in two or
-more hands. The target also suffers the effects of a called shot to the hand (if the hand remains
+[regeneration](ref/spell/regenerate) or similar effects can repair it. Regardless of the result of
+the saving throw, anything held in the wounded hand is automatically dropped, even items held in two
+or more hands. The target also suffers the effects of a called shot to the hand (if the hand remains
 usable) for 2d6 minutes.

@@ -42,7 +42,7 @@ those of the schools of Enchantment and Illusion) found in the Core Rulebook, pl
 [blood money](ref/spell/blood-money), [covetous aura](ref/spell/covetous-aura),
 [deathwine](ref/spell/deathwine), [raiment of command](ref/spell/raiment-of-command),
 [sign of wrath](ref/spell/sign-of-wrath), [swipe](ref/spell/swipe), and
-[unconscious agenda](ref/spell/unconscious-agenda)); at the GM's discretion, it can certainly hold
+[unconscious agenda](ref/spell/unconscious-agenda); at the GM's discretion, it can certainly hold
 more spells.
 
 ### Destruction

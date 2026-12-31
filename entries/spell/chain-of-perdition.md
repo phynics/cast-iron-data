@@ -57,8 +57,8 @@ harm the chain of perdition, but [dispel magic](ref/spell/dispel-magic),
 [disintegrate](ref/spell/disintegrate), a
 [sphere of annihilation](ref/magic-artifact/sphere-of-annihilation), or a
 [rod of cancellation](ref/magic-rod/rod-of-cancellation) affects it normally. The chain's AC against
-touch attacks is 10 + your Charisma modifier (sorcerer), Intelligence modifier (wizard), or Wisdom
-modifier (cleric).
+touch attacks is 10 + your Charisma modifier (oracle and sorcerer), Intelligence modifier (wizard),
+or Wisdom modifier (cleric).
 
 The chain can perform the dirty trick (blind or entangle), drag, reposition, and trip combat
 maneuvers, using your caster level in place of your Combat Maneuver Bonus, and your Charisma

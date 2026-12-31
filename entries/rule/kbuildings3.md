@@ -17,7 +17,7 @@ kind = "none"
 ### Foreign Quarter (30 BP, 4 Lots)
 
 **Kingdom** Economy +3, Stability -1\
-**Special** Increase the value of trade routes (see [Trade Edicts](ref/rule/trade-edicts) by 5%
+**Special** Increase the value of trade routes (see [Trade Edicts](ref/rule/trade-edicts)) by 5%
 (maximum 100%)\
 **Settlement** Crime +1, Lore +1, Society +2
 

@@ -110,7 +110,7 @@ discretion) - provided the byakhee knows the way to its destination.
 concentrating, it can locate the nearest active Yellow Sign as per discern location (CL 20th). When
 an active Yellow Sign is visible, a byakhee gains [fast healing](ref/umr/fast-healing) 2 and a +4
 enhancement bonus to its Dexterity. An active Yellow Sign is either one that was created by
-[Hastur](ref/monster/great-old-one-hastur) or by the [Yellow Sign](ref/spell/yellow-sign) spell).
+[Hastur](ref/monster/great-old-one-hastur) or by the [Yellow Sign](ref/spell/yellow-sign) spell.
 Inactive Yellow Signs, such as the unholy symbols carried by cultists of Hastur, do not bolster a
 byakhee, but these creatures generally treat those who openly wear such symbols as allies. A
 character who displays a Yellow Sign in this manner gains a +5 circumstance bonus on all Bluff,

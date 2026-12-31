@@ -16,6 +16,9 @@ group = "rage-power"
 ability_type = "Su"
 +++
 
+Totem rage powers grant powers in a theme. A barbarian cannot select from more than one group of
+totem rage powers.
+
 While raging, the barbarian doubles her fast movement bonus to land speed and cannot be knocked
 [prone](ref/rule/prone). She also doubles her
 [world serpent totem](ref/ragepower/world-serpent-totem) insight bonus to AC against attack rolls

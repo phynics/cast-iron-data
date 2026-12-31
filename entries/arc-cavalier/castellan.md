@@ -46,7 +46,7 @@ when he is on [higher ground](ref/rule/combat-modifiers). He also gains an addit
 Armor Class and on Reflex saves when he has [cover](ref/rule/cover) other than soft cover from other
 creatures. At 6th level, a castellan gains [evasion](ref/ability/evasion) (as a rogue) when he has
 cover (but not soft cover) against the source of the attack. At 11th level, these bonuses increase
-by 1. At 16th level, he gains [improved evasion](ref/talent/improved-evasion) instead of evasion.
+by 1. At 16th level, he gains [improved evasion](ref/ability/improved-evasion) instead of evasion.
 Both the evasion and improved evasion abilities work even when the castellan wears medium or heavy
 armor. This ability replaces mount.
 

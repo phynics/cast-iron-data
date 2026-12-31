@@ -23,6 +23,7 @@ features = [
 trades = [
   { replaces = "Spells", feature = "spells", by = ["power-of-faith"] },
   { replaces = "Aura of faith", feature = "aura-of-faith", by = ["shining-light"] },
+  { alters = "Lay on hands", feature = "lay-on-hands", by = ["power-of-faith"] },
 ]
 +++
 

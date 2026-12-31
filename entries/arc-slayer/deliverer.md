@@ -77,7 +77,7 @@ trapfinding\*. (Those with asterisks \[\*\] are detailed in the slayer class, st
 ## Advanced Slayer Talents {#advanced-slayer-talents}
 
 The following advanced slayer talents (and advanced rogue talents) complement the deliverer
-archetype: assassinate\*, [evasion](ref/ninjatrick/evasion),
+archetype: [assassinate](ref/slayertalent/assassinate)\*, [evasion](ref/ninjatrick/evasion),
 [hunter's surprise](ref/talent/hunters-surprise), and
 [master of disguise](ref/talent/master-of-disguise).
 

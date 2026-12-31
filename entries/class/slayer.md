@@ -171,6 +171,7 @@ talents in place of a slayer talent.
 
 - [Assassinate (Ex)](ref/slayertalent/assassinate)
 - [Rogue Advanced Talents and Ninja Master Tricks](ref/slayertalent/rogue-and-ninja-advanced-talents)
+- [Slayer Camouflage (Ex)](ref/slayertalent/slayer-camouflage)
 - [Woodland Stride (Ex)](ref/slayertalent/woodland-stride)
 
 #### Swift Tracker (Ex) {#swift-tracker}

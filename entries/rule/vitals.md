@@ -33,6 +33,6 @@ nauseates the target for 1d4 rounds, and sickens it for 2d6 minutes. A successfu
 reduces the drain to damage and the nausea to 1 round. If the save fails by 5 or more, the target is
 disemboweled or otherwise horrifically wounded, and takes 1 point of Constitution bleed damage. The
 Constitution bleed damage caused by a debilitating blow to the vitals can only be stopped by
-[regenerate](ref/spell/regenerate) (spell or [special ability](ref/umr/regeneration)), magical
+[regeneration](ref/spell/regenerate) (spell or [special ability](ref/umr/regeneration)), magical
 healing that heals as many points of damage (from one or more sources) as the original blow dealt,
 or a DC 20 Heal check that takes 1d4 rounds to complete.

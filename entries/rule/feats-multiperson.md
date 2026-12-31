@@ -31,7 +31,8 @@ battlefield.
 
 Teamwork feats provide no bonus if the listed conditions are not met. Note that allies who are
 paralyzed, stunned, unconscious, or otherwise unable to act do not count for the purposes of these
-feats.
+feats. Cavaliers, hunters, and inquisitors have special class abilities that allow them to use
+teamwork feats even if their allies don't have those feats (_Advanced Class Guide_ 136).
 
 ### Betrayal Feats
 

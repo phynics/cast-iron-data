@@ -53,4 +53,4 @@ Target: creature touched
 :::
 
 The target sprouts extra eyes all over its body, including on the back of its head. It gains
-all-around vision and cannot be flanked.
+[all-around vision](ref/umr/all-around-vision) and cannot be flanked.

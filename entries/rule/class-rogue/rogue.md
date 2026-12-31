@@ -874,7 +874,7 @@ playing field
 
 **Class:** rogue
 
-**Modifies or Replaces:** Trapfinding; Trap Sense
+**Modifies or Replaces:** Trapfinding; Trap Sense; Weapon Proficiency
 
 **Description:** A paragon of mobile swordplay, the swashbuckler is a rogue who focuses almost
 exclusively on honing her skill at arms and perfecting daring acrobatic moves and elaborate
@@ -1039,7 +1039,7 @@ foe knows it has begun.
 |[Spy](ref/arc-rogue/spy)||||||||||||||||||||X|||||X||||
 |[Survivalist](ref/arc-rogue/survivalist)||||||||||||||||||||X|||||X||||
 |[Swamp Poisoner](ref/arc-rogue/swamp-poisoner)|||||||X|||||||||||||X|||||X||||
-|[Swashbuckler](ref/arc-rogue/swashbuckler)||||||||||||||||||||X|||||X||||
+|[Swashbuckler](ref/arc-rogue/swashbuckler)||||||||||||||||||||X|||||X|||X|
 |[Swordmaster](ref/arc-rogue/swordmaster)||X||||||||||||||||||X|||||||||
 |[Sylvan Trickster](ref/arc-rogue/sylvan-trickster)||X||||X|||||||||||||||||||X|X|X||
 |[Thug](ref/arc-rogue/thug)||||||||||||||||||||X|||||X||||

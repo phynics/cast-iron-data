@@ -83,9 +83,9 @@ abilities they can affect by caster level.
 **Sources:** Plane-Hopper's Handbook pg 16, Pathfinder \#139: The Dead Road pg 73\
 Origin feats are [duskwalker](ref/race/duskwalker) or [shabti](ref/race/shabti) racial feats that
 grant additional powers based on the duskwalker's original cause of death, or the nature of the
-shabti's creators. Generally, a duskwalker or shabti can qualify for only a single origin feat, but
-at the GM's discretion, a duskwalker whose death matches multiple origin feats may be allowed to
-take more than one.
+shabti's creators. Generally, a duskwalker can qualify for only a single origin feat, but at the
+GM's discretion, a duskwalker whose death matches multiple origin feats may be allowed to take more
+than one.
 
 ### Performance Feats
 

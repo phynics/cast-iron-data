@@ -56,7 +56,7 @@ uncanny dodge^†^ (DR 3/— and improved uncanny dodge^†^ if the creature has
 #### Rebuild Rules {#rebuild-rules}
 
 **Defensive Abilities **uncanny dodge^†^ (improved uncanny dodge^†^ if the creature has 10 or more
-HD; **DR** 1/— (3/— if the creature has 10 or more HD); **Special Attacks **rage^†^ (can be used a
+HD); **DR** 1/— (3/— if the creature has 10 or more HD); **Special Attacks **rage^†^ (can be used a
 number of rounds per day equal to 4 + its HD + its Con modifier, functions as the greater rage^†^
 class feature if the creature has 10 or more HD); **Ability Scores** +4 Strength.
 
