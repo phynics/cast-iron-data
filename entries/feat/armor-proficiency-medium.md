@@ -18,14 +18,15 @@ prerequisites = "Light Armor Proficiency."
 prerequisite_feats = ["ref/feat/armor-proficiency-light"]
 benefit = "See Light Armor Proficiency."
 normal = "See Light Armor Proficiency."
-special = "Aristocrats, barbarians, bloodragers, cavaliers, clerics, druids, fighters, hunters, inquisitors, mediums, occultists, oracles, paladins, rangers, shamans, shifters, skalds, slayers, vigilantes, and warriors automatically have Medium Armor Proficiency as a bonus feat. They need not select it."
+special = "Barbarians, clerics, druids, fighters, paladins, and rangers automatically have Medium Armor Proficiency as a bonus feat. They need not select it."
 +++
 
 You are skilled at wearing medium armor.\
 **Prerequisites:** [Light Armor Proficiency](ref/feat/armor-proficiency-light).\
 **Benefit:** See Light Armor Proficiency.\
 **Normal:** See Light Armor Proficiency.\
-**Special:** Aristocrats, barbarians, bloodragers, cavaliers, clerics, druids, fighters, hunters,
-inquisitors, mediums, occultists, oracles, paladins, rangers, shamans, shifters, skalds, slayers,
-vigilantes, and warriors automatically have Medium Armor Proficiency as a bonus feat. They need not
-select it.
+**Special:** Barbarians, clerics, druids, fighters, paladins, and rangers automatically have Medium
+Armor Proficiency as a bonus feat. They need not select it.
+
+**Later classes.** This list names the classes of the _Core Rulebook_. The page of each later class
+states its own proficiencies.

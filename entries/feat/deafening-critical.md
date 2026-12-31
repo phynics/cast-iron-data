@@ -26,7 +26,7 @@ Your critical hits cause enemies to lose their hearing.\
 [deafened](ref/misc/deafened). A successful Fortitude save reduces the deafness to 1 round. The DC
 of this Fortitude save is equal to 10 + your base attack bonus. This feat has no effect on deaf
 creatures. This deafness can be cured by [heal](ref/spell/heal),
-[regeneration](ref/umr/regeneration), [remove deafness](ref/spell/remove-blindness-deafness), or a
+[regeneration](ref/spell/regenerate), [remove deafness](ref/spell/remove-blindness-deafness), or a
 similar ability.\
 **Special:** You can only apply the effects of one critical feat to a given critical hit unless you
 possess [Critical Mastery](ref/feat/critical-mastery).
