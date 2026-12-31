@@ -25,6 +25,8 @@ soaked in oil or strong alcohol, they burn brightly for 1 round, illuminating an
 [candle](ref/eq-misc/candle) and creating brief streaks of light as they fly through the air. They
 generally aren't hot enough and burn out too quickly to ignite combustibles.
 
+It counts as a halfling weapon for the weapon familiarity halfling racial trait.
+
 ::: statblock
 Cost: 0.5 cp
 Weight: 0.2 lbs.

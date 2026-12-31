@@ -23,6 +23,8 @@ A thin layer of baked clay covers the spikes and jagged ridges covering this spe
 bullet. A proficient user knows how to crack the clay (a free action) so that it peels off from
 either the spikes or ridges when fired, dealing either piercing or slashing damage.
 
+It counts as a halfling weapon for the weapon familiarity halfling racial trait.
+
 ::: statblock
 Cost: 0.1 gp
 Weight: 0.5 lbs.
