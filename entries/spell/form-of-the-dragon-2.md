@@ -30,7 +30,7 @@ effects = [
   { label = "Target", value = "you" },
 ]
 duration = "1 minute/level (D)"
-saving_throw = "see below"
+saving_throw = "see text"
 spell_resistance = "no"
 summary = { text = "Turns you into a Large dragon.", publication = "core-rulebook", page = "237" }
 +++
@@ -43,7 +43,7 @@ Casting time: 1 standard action
 Components: V, S, M (a scale of the dragon type you plan to assume)
 Range: personal
 Duration: 1 minute/level (D)
-Saving throw: see below
+Saving throw: see text
 Spell resistance: no
 Target: you
 Subschool: polymorph

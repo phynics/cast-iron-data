@@ -50,7 +50,8 @@ abilities. You gain [damage reduction](ref/rule/damage-reduction) 15/adamantine.
 blindness, critical hits, ability score damage, deafness, disease, drowning, electricity, poison,
 stunning, and all spells or attacks that affect your physiology or respiration, because you have no
 physiology or respiration while this spell is in effect. You take only half damage from acid and
-fire. However, you also become vulnerable to all special attacks that affect iron golems.
+fire. However, you also become vulnerable to all special attacks that affect
+[iron golems](ref/monster/golem-iron-golem).
 
 You gain a +6 enhancement bonus to your Strength score, but you take a -6 penalty to Dexterity as
 well (to a minimum Dexterity score of 1), and your speed is reduced to half normal. You have an
