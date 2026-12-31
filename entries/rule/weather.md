@@ -34,7 +34,7 @@ downpour lasts for 2d4 hours.
 **Moderate:** Between 40° and 60° Fahrenheit during the day, 10 to 20 degrees colder at night.
 
 **Powerful Storm (Windstorm/Blizzard/Hurricane/Tornado):** Wind speeds are over 50 mph (see
-[Table 13-10](ref/rule/winds). In addition, blizzards are accompanied by heavy snow (1d3 feet), and
+[Table 13-10](ref/rule/winds)). In addition, blizzards are accompanied by heavy snow (1d3 feet), and
 hurricanes are accompanied by downpours. Windstorms last for 1d6 hours. Blizzards last for 1d3 days.
 Hurricanes can last for up to a week, but their major impact on characters comes in a 24-to-48-hour
 period when the center of the storm moves through their area. Tornadoes are very short-lived (1d6 ×

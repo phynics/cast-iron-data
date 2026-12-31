@@ -24,7 +24,7 @@ on an unimaginably ancient red dragon. Called shots to the heart are challenging
 **Critical Called Shot:** A critical hit to the heart pierces the organ, causing exhaustion and 1d4
 points of Constitution bleed damage. A successful Fortitude save reduces this to fatigue and 1 point
 of Constitution bleed damage. In either case, stopping the bleeding requires either
-[regenerate](ref/spell/regenerate) (spell or [special ability](ref/umr/regeneration)), magic healing
+[regeneration](ref/spell/regenerate) (spell or [special ability](ref/umr/regeneration)), magic healing
 that heals as many points of damage (from one or more sources) as the original blow dealt, or a
 successful DC 20 heal check that takes 1d4 rounds to complete.
 

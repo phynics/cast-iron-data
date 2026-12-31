@@ -17,7 +17,7 @@ summary = { text = "Opens three closures; picks simple and average locks itself.
 +++
 
 The spell unlocks up to three means of closure instead of two. The spell automatically opens locks
-of simple or average quality, without requiring a caster level check to do so). If used on a door
+of simple or average quality, without requiring a caster level check to do so. If used on a door
 locked with arcane lock, you can attempt a free dispel check against it as if using a targeted
 [dispel magic](ref/spell/dispel-magic), adding your tier to the check.
 

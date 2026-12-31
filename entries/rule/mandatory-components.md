@@ -27,7 +27,7 @@ Under this system, a spell component pouch includes 1 gp worth of each common co
 additional 1 gp worth of a common type of the buyer's choice. Requiring esoteric components
 significantly impacts a spellcaster's treasure acquisition, so the mandatory components variant
 should be used with caution, especially if the campaign already uses variants that make spellcasting
-less powerful (such as [limited magic](ref/rule/limited-magic). Include esoteric components in most
+less powerful (such as [limited magic](ref/rule/limited-magic)). Include esoteric components in most
 treasure hoards and in NPC spellcasters' gear.
 
 ### Lowering Your Caster Level

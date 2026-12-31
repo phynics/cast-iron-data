@@ -94,7 +94,7 @@ Treasure: None
 ### Special Abilities
 
 **Alert (Su)** An ivory sentinel can take simple orders and identify intruders. This functions as
-the [iron sentinel's alert ability](ref/monster/thassilonian-sentinel-iron-sentinel)).
+the [iron sentinel's alert ability](ref/monster/thassilonian-sentinel-iron-sentinel).
 
 **Disorienting Screech (Su)** Three times per day, an ivory sentinel can emit a disorienting screech
 as a standard action. All living creatures within a 30-foot spread must succeed at a DC 15 Will save

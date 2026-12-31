@@ -98,11 +98,11 @@ Anthology p. 22.
 
 **Example Apocrypha (Soralyon):** Magnimar is famous for its monuments, many of which impart
 blessings upon the city's citizens. A faction of Soralyon's worshipers engage in (or have already
-undergone esoteric rituals to transform themselves and any who request the honor into new monuments.
-Several copies of their recently recorded philosophies entitled _We Stand Unblinking_ have begun
-circulating the city. The modest folio suggests that some catastrophe in the distant future will
-threaten all of Golarion, at which point Soralyon's true faithful will awaken from stone to protect
-Golarion with their lives.
+undergone esoteric rituals to transform themselves) and any who request the honor into new
+monuments. Several copies of their recently recorded philosophies entitled _We Stand Unblinking_
+have begun circulating the city. The modest folio suggests that some catastrophe in the distant
+future will threaten all of Golarion, at which point Soralyon's true faithful will awaken from stone
+to protect Golarion with their lives.
 
 **Associated Domain:** Earth.
 

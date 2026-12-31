@@ -19,9 +19,10 @@ months at a time. A manager is authorized to make certain decisions about your p
 away, such as paying tax collectors, banning cultists from your store, and handling emergency
 situations.
 
-Having a manager delays capital attrition [Upkeep phase step 3](ref/rule/upkeep-phase)) from 1 every
-7 days to 1 every 14 days. As long as the manager's pay is up to date, having a manager look after
-your business prevents business attrition [see step 4 of the Upkeep phase](ref/rule/upkeep-phase)).
+Having a manager delays capital attrition ([Upkeep phase step 3](ref/rule/upkeep-phase)) from 1
+every 7 days to 1 every 14 days. As long as the manager's pay is up to date, having a manager look
+after your business prevents business attrition
+([see step 4 of the Upkeep phase](ref/rule/upkeep-phase)).
 
 Unlike a team, a manager requires daily wages paid in gp. It's customary to pay a manager in advance
 when you're going to be absent, or arrange to pay wages through a bank or accountant. If you trust

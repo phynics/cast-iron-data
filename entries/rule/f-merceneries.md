@@ -70,7 +70,7 @@ of the PC's) for 1 week.
 **10 TPA, 5+ CPA:** Gain a contact in a particular city where the Swords operate. The character can
 consult with this contact for local gossip, news, and advice; this action grants the character a +2
 bonus on Diplomacy checks to gather information and on Knowledge (history), Knowledge (local),
-Knowledge (nobility), and Knowledge (religion checks made within that city regarding the contact's
+Knowledge (nobility), and Knowledge (religion) checks made within that city regarding the contact's
 city, but the character must wait 24 hours for the contact to provide the desired information. For
 an additional 10 CPA, the bonus from the contact increases to +4. A character may have contacts in
 multiple cities, but multiple contacts in the same city provide no extra benefit. If the contact

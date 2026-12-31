@@ -60,7 +60,7 @@ Target: one weapon that can be thrown
 Subschool: teleportation
 :::
 
-For the duration of the spell, the target weapon acts as if it had the returning weapon special
-ability.
+For the duration of the spell, the target weapon acts as if it had the
+[returning](ref/magic-enh/returning) weapon special ability.
 
 This spell can be used as the prerequisite for the returning weapon special ability.

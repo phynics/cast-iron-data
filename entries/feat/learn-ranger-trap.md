@@ -24,7 +24,7 @@ benefit = "Select one ranger trap. You may use this trap a number of times per d
 special = "A ranger can use ranger traps a number of times per day equal to half his ranger level + his Wisdom bonus."
 +++
 
-You learn how to create one kind of ranger trap.\
+You learn how to create one kind of [ranger trap](ref/arc-ranger/trapper).\
 **Prerequisites:** Survival 5 ranks.\
 **Benefit:** Select one ranger trap. You may use this trap a number of times per day equal to your
 Wisdom bonus (minimum 1). The DC for your trap is equal to 10 + 1/2 your character's level + your

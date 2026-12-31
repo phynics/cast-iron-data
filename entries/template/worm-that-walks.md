@@ -103,7 +103,7 @@ gains the following additional special attacks.
 > automatic swarm damage with no attack roll needed (see the table below). If a creature takes
 > damage from the swarm, it is also subject to the swarm's distraction ability, and must make a
 > Fortitude save or be [nauseated](ref/misc/nauseated) for 1 round. The save DC equals 10 + 1/2 the
-> worm that walks's HD + its Con modifier).
+> worm that walks's HD + its Con modifier.
 >
 > A worm that walks can only have one embraced target at a time, but it does not have to continue
 > grappling in order to maintain the embrace. If the worm that walks moves more than 5 feet from the

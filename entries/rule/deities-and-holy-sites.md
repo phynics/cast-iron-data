@@ -22,7 +22,7 @@ A Temple increases attributes as follows: Chaotic: Loyalty +2; Evil: Economy +2;
 Lawful: Economy +2; Neutral: Stability +2 (apply this twice if the god's alignment is simply
 Neutral, not Chaotic Neutral or Lawful Neutral). A Cathedral increases these attributes by 4 instead
 of 2. A Shrine increases one attribute, and only by 1; for example, a lawful good Shrine increases
-Economy by 1 or Loyalty by 1).
+Economy by 1 or Loyalty by 1.
 
 Instead of granting alignment-based bonuses, a religious building may grant bonuses based on the
 portfolio of its chosen god. For example, a Temple of the goddess of wine may increase Economy and

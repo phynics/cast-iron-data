@@ -104,7 +104,7 @@ for every 3 points of damage the attack would otherwise deal.
 
 **Wicker Cage (Su)** If a wickerman successfully grapples a creature, as a move action it can shove
 the grabbed creature into the cage built into its chest. This works like swallow whole (4d6 fire
-damage plus the target automatically [catches on fire](ref/rule/catching-on-fire)), AC 17, 15 hp).
+damage plus the target automatically [catches on fire](ref/rule/catching-on-fire), AC 17, 15 hp).
 The DC to put out this fire is 17. If a creature cuts its way free, the wickerman can't use this
 ability again until it is fully healed. The save DC is Constitution-based.
 

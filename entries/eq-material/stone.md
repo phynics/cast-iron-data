@@ -27,5 +27,5 @@ stone.
 
 Weapons made of stone have half the [hardness](ref/rule/breaking-things#sec-smashing-an-object) of
 their base weapons, and have the [fragile](ref/misc/fragile) condition. With a few exceptions (such
-as [stoneplate](ref/eq-armor/stoneplate), armor cannot usually be constructed from stone. Magically
+as [stoneplate](ref/eq-armor/stoneplate)), armor cannot usually be constructed from stone. Magically
 strengthened stone does not have the fragile quality.

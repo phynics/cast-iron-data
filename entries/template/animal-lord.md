@@ -150,6 +150,6 @@ and little to no body hair. They gain the following additional ability.
 > **Brutal Jaws (Ex):** A shark lord's bite attack causes [bleed](ref/rule/bleed) (1d6).
 
 **Serpent Lord **(Snake): Serpent lords tend to have unusual skin colors, often with stripes or
-other patterns), snake-like eyes, and forked tongues. Serpent lords gain the following ability.
+other patterns, snake-like eyes, and forked tongues. Serpent lords gain the following ability.
 
 > **Poison Immunity (Ex):** Serpent lords are immune to poison.

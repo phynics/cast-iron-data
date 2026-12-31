@@ -29,6 +29,6 @@ minutes.
 **Debilitating Blow:** A debilitating blow deals 1d6 points of Dexterity damage and 1d6 points of
 Strength damage. The blow renders the arm useless until healed unless the target succeeds at a
 Fortitude saving throw. If the saving throw fails by 5 or more, the arm is severed or otherwise
-mangled such that only [regenerate](ref/spell/regenerate) or similar effects can repair it. The
+mangled such that only [regeneration](ref/spell/regenerate) or similar effects can repair it. The
 target also suffers the effects of a called shot to the arm (if the arm remains usable) for 2d6
 minutes.

@@ -35,7 +35,7 @@ the effects of a called shot to the neck for 1d4 minutes.
 and deals 1d4 points of Constitution bleed damage. A successful Fortitude saving throw reduces this
 to 2d6 points of regular (hit point) bleed damage, and the target is only unable to speak and
 breathe for 1d4 minutes. The Constitution bleed damage caused by a debilitating blow to the neck can
-only be stopped by [regenerate](ref/spell/regenerate) (spell or
+only be stopped by [regeneration](ref/spell/regenerate) (spell or
 [special ability](ref/umr/regeneration)), magical healing (from one or more sources) that heals as
 many points of damage as the original blow dealt, or a DC 20 Heal check that takes 1d4 rounds to
 complete.
