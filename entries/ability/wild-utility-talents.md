@@ -19,7 +19,7 @@ kind = "none"
 A kineticist can select one of the following wild talents at each even level, provided she meets the
 prerequisites.
 
-|Infusion|Elements|Level|Burn|Prerequisites|
+|Wild Talent|Elements|Level|Burn|Prerequisites|
 | --- | --- | --- | --- | --- |
 |[Absentia (Sp)](ref/kinetic/absentia)|void|4|0|[emptiness](ref/kinetic/emptiness)|
 |[Aerial Adaptation (Sp)](ref/kinetic/aerial-adaptation)|air|1|0|—|
@@ -89,7 +89,7 @@ prerequisites.
 |[Heat Adaptation (Sp)](ref/kinetic/heat-adaptation)|fire, water|1|0|—|
 |[Heat Wave (Sp)](ref/kinetic/heat-wave)|fire|3|1|[heat adaptation](ref/kinetic/heat-adaptation), [searing flesh](ref/kinetic/searing-flesh)|
 |[Herbal Antivenom (Sp)](ref/kinetic/herbal-antivenom)|wood|4|0|—|
-|[Hurricane Queen (Su)](ref/kinetic/hurricane-queen)|air|9|0|—|
+|[Hurricane Queen (Su)](ref/kinetic/hurricane-queen)|air|9|0|[enveloping winds](ref/kinetic/enveloping-winds)|
 |[Ice Path (Su)](ref/kinetic/ice-path)|water|6|0|[icewalker](ref/kinetic/icewalker)|
 |[Ice Sculptor (Sp)](ref/kinetic/ice-sculptor)|water|4|0|—|
 |[Icewalker (Su)](ref/kinetic/icewalker)|water|1|0|—|

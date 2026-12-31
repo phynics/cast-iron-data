@@ -51,6 +51,9 @@ A sohei gains Handle Animal as a class skill.
 A sohei is proficient with all simple and martial weapons and with light armor, instead of a monk's
 usual weapon and armor proficiencies. This ability alters the monk's weapon and armor proficiencies.
 
+A sohei can use flurry of blows while wearing light armor, but not medium or heavy armor. He does
+not gain his monk AC bonus when wearing armor.
+
 ## Bonus Feats {#bonus-feats}
 
 A sohei may select [mounted combat](ref/feat/mounted-combat) feats as bonus feats.

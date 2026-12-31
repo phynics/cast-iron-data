@@ -37,9 +37,10 @@ melee attack. Essentially, you have to wait until the mount gets to your enemy b
 you can't make a full attack. Even at your mount's full speed, you don't take any penalty on melee
 attacks while mounted.
 
-If your mount charges, you also take the AC penalty associated with a charge. If you make an attack
-at the end of the charge, you receive the bonus gained from the charge. When charging on horseback,
-you deal double damage with a lance (see [Charge](ref/rule/charge)).
+A mounted [charge](ref/rule/charge) is a charge made by you and your mount. During a mounted charge,
+you deal double damage with your first melee attack made with a lance or with any weapon if you have
+[Spirited Charge](ref/feat/spirited-charge) (or a similar effect), or you deal triple damage with a
+lance and Spirited Charge.
 
 You can use ranged weapons while your mount is taking a double move, but at a -4 penalty on the
 attack roll. You can use ranged weapons while your mount is running (quadruple speed) at a -8

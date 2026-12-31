@@ -42,7 +42,7 @@ of armor_ than before.
 |4,000-9,999 gp|+2 to one score|+4,000 gp|
 |10,000-15,999 gp|+2 to two scores|+10,000 gp|
 |16,000-35,999 gp|+4 to one score, or +2 to all three|+16,000 gp|
-|36,000-39,999 gp|6 to one score, or +4 to one and +2 to two others|+36,000 gp|
+|36,000-39,999 gp|+6 to one score, or +4 to one and +2 to two others|+36,000 gp|
 |40,000-63,999 gp|Any choice above, or +4 to two scores|+40,000 gp|
 |64,000-89,999 gp|+6 to one score and +4 to another, or +4 to all three|+64,000 gp|
 |90,000-143,999 gp|+6 to two scores, or +6 to one and +4 to two others|+90,000 gp|
@@ -56,7 +56,7 @@ of armor_ than before.
 |4,000-9,999 gp|+2 to one score|+4,000 gp|
 |10,000-15,999 gp|+2 to two scores|+10,000 gp|
 |16,000-35,999 gp|+4 to one score, or +2 to all three|+16,000 gp|
-|36,000-39,999 gp|6 to one score, or +4 to one and +2 to two others|+36,000 gp|
+|36,000-39,999 gp|+6 to one score, or +4 to one and +2 to two others|+36,000 gp|
 |40,000-63,999 gp|Any choice above, or +4 to two scores|+40,000 gp|
 |64,000-89,999 gp|+6 to one score and +4 to another, or +4 to all three|+64,000 gp|
 |90,000-143,999 gp|+6 to two scores, or +6 to one and +4 to two others|+90,000 gp|

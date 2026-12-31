@@ -35,7 +35,7 @@ monster rule.
 
 |CR Band|Primary Spells|Secondary Spells|
 | --- | --- | --- |
-|0-3|[Endure elements](ref/spell/endure-elements), [magic circle against chaos/evil/good/law](ref/spell/magic-circle-against-chaos-evil-good-law)|[Alarm](ref/spell/alarm), [hold portal](ref/spell/hold-portal)|
+|0-3|[Endure elements](ref/spell/endure-elements), [protection from chaos/evil/good/law](ref/spell/protection-from-chaos-evil-good-law)|[Alarm](ref/spell/alarm), [hold portal](ref/spell/hold-portal)|
 |4-7|[Nondetection](ref/spell/nondetection), [protection from energy](ref/spell/protection-from-energy)|[Dispel magic](ref/spell/dispel-magic), [resist energy](ref/spell/resist-energy)|
 |8-11|[Dismissal](ref/spell/dismissal), [stoneskin](ref/spell/stoneskin)|[Dimensional anchor](ref/spell/dimensional-anchor), [lesser globe of invulnerability](ref/spell/globe-of-invulnerability-lesser)|
 |12-15|[Antimagic field](ref/spell/antimagic-field), [banishment](ref/spell/banishment)|[Globe of invulnerability](ref/spell/globe-of-invulnerability), [greater dispel magic](ref/spell/dispel-magic-greater)|

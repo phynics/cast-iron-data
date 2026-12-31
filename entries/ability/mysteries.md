@@ -35,7 +35,7 @@ Spells marked with an asterisk (\*) appear in Chapter 5 of this book.
 |[Heavens](ref/mystery/heavens)|[Desna](ref/faith/desna), [Gozreh](ref/faith/gozreh), [Pharasma](ref/faith/pharasma), [Sarenrae](ref/faith/sarenrae)|
 |[Intrigue](ref/mystery/intrigue)|[Calistria](ref/faith/calistria), [Norgorber](ref/faith/norgorber)|
 |[Juju](ref/mystery/juju)|[Wendo](ref/faith/wendo)|
-|[Life](ref/mystery/life)|[Gozreh](ref/faith/gozreh), [Pharasma](ref/faith/pharasma), [Sarenrae](ref/faith/sarenrae)|
+|[Life](ref/mystery/life)|[Gozreh](ref/faith/gozreh), [Irori](ref/faith/irori), [Pharasma](ref/faith/pharasma), [Sarenrae](ref/faith/sarenrae)|
 |[Lore](ref/mystery/lore)|[Abadar](ref/faith/abadar), [Irori](ref/faith/irori), [Nethys](ref/faith/nethys)|
 |[Lunar](ref/mystery/lunar)|[Ashava](ref/faith/ashava), [Desna](ref/faith/desna), [Groetus](ref/faith/groetus), [Jezelda](ref/faith/jezelda), [Tsukiyo](ref/faith/tsukiyo), [Zon-Kuthon](ref/faith/zon-kuthon)|
 |[Metal](ref/mystery/metal)|[Abadar](ref/faith/abadar), [Gorum](ref/faith/gorum), [Torag](ref/faith/torag)|
@@ -79,7 +79,7 @@ Spells marked with an asterisk (\*) appear in Chapter 5 of this book.
 |[Green Mother, The](ref/faith/the-green-mother)|[Whimsy](ref/mystery/whimsy)|
 |[Groetus](ref/faith/groetus)|[Lunar](ref/mystery/lunar), [Outer Rifts](ref/mystery/outer-rifts), [Reaper](ref/mystery/reaper), [Shadow](ref/mystery/shadow)|
 |[Iomedae](ref/faith/iomedae)|[Battle](ref/mystery/battle), [Godclaw](ref/mystery/godclaw), [Outer Rifts](ref/mystery/outer-rifts), [Solar](ref/mystery/solar)|
-|[Irori](ref/faith/irori)|[Ancestor](ref/mystery/ancestor), [Ascetic](ref/mystery/ascetic), [Godclaw](ref/mystery/godclaw), [Lore](ref/mystery/lore)|
+|[Irori](ref/faith/irori)|[Ancestor](ref/mystery/ancestor), [Ascetic](ref/mystery/ascetic), [Godclaw](ref/mystery/godclaw), [Life](ref/mystery/life), [Lore](ref/mystery/lore)|
 |[Jezelda](ref/faith/jezelda)|[Lunar](ref/mystery/lunar)|
 |[Keltheald](ref/faith/keltheald)|[Solar](ref/mystery/solar)|
 |[Kostchtchie](ref/faith/kostchtchie)|[Winter](ref/mystery/winter)|

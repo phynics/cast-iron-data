@@ -242,7 +242,8 @@ sense ability regarding stone traps.
 ### Kineticist {#kineticist}
 
 **Sources:** Occult Adventures pg 84\
-Add 1/3 point of damage to earth element blasts that deal damage.
+Add 1/3 point of damage to earth element blasts that deal damage, only when the kineticist's
+elemental overflow bonus applies.
 
 ### Magus {#magus}
 

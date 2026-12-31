@@ -70,15 +70,14 @@ and organs, as well as flesh that has sloughed off the creature's body.
 The entire fleshwarping process requires 1 day per Hit Die of the final fleshwarped creature. During
 this time, the fleshwarper must succeed at a Craft (alchemy) check with a DC equal to the creation
 DC of the fleshwarped creature (typically, 15 + the final fleshwarped creature's Hit Dice) each day.
-Creating a fleshwarped creature takes a number of days equal to 1 + the final fleshwarped creature's
-CR. The fleshwarper can't gain the benefit of aid another nor can she take 10 on these checks.
-Failure indicates each subject undergoing the fleshwarping process takes 1d3 points of Constitution
-damage, which can't be healed until the process is complete, and that day's work doesn't count
-toward the creation time. If a fleshwarping subject's Constitution damage (whether from this failure
-or the final Constitution damage at the conclusion) ever equals or exceeds its Constitution score,
-its body collapses into protoplasmic goo. Creatures slain in such a fashion can't be raised from the
-dead except by [true resurrection](ref/spell/true-resurrection) or equally powerful magic, and if
-any of the component creatures breaks down in this way, the final fleshwarp fails.
+The fleshwarper can't gain the benefit of aid another nor can she take 10 on these checks. Failure
+indicates each subject undergoing the fleshwarping process takes 1d3 points of Constitution damage,
+which can't be healed until the process is complete, and that day's work doesn't count toward the
+creation time. If a fleshwarping subject's Constitution damage (whether from this failure or the
+final Constitution damage at the conclusion) ever equals or exceeds its Constitution score, its body
+collapses into protoplasmic goo. Creatures slain in such a fashion can't be raised from the dead
+except by [true resurrection](ref/spell/true-resurrection) or equally powerful magic, and if any of
+the component creatures breaks down in this way, the final fleshwarp fails.
 
 During the entire process, the subject is racked with the agony of the change. At the conclusion of
 the fleshwarping process, the final creation takes 2d6 points of Constitution damage. A successful

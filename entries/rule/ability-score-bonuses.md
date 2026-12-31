@@ -16,7 +16,8 @@ kind = "none"
 
 Some spells and abilities increase your ability scores. Ability score increases with a duration of 1
 day or less give only **temporary bonuses.** For every two points of increase to a single ability,
-apply a +1 bonus to the skills and statistics listed with the relevant ability.
+apply a +1 bonus to the skills and statistics listed with the relevant ability. The bonus also
+applies to anything else based on that ability score, such as the DCs of supernatural abilities.
 
 **Strength:** Temporary increases to your Strength score give you a bonus on Strength-based skill
 checks, melee attack rolls, and weapon damage rolls (if they rely on Strength). The bonus also

@@ -101,6 +101,7 @@ to 1/2 your cleric level (minimum 1). You can use this ability for a number of t
 to 3 + your Wisdom modifier.
 
 **Replacement Domain Spells:** 1st—_command_, 3rd—_suggestion_, 6th—_planar binding_ (devils only).
+This _planar binding_ doesn't require the _magic circle_ spell.
 
 ## Inevitable Subdomain {#sec-inevitable-subdomain}
 
@@ -116,7 +117,7 @@ a creature more than once per day with this ability. You can use this ability a 
 day equal to 3 + your Wisdom modifier.
 
 **Replacement Domain Spells:** 3rd—_command undead_, 5th—_command_ (greater), 6th—_planar binding_
-(inevitables only).
+(inevitables only). This _planar binding_ doesn't require the _magic circle_ spell.
 
 ## Judgment Subdomain {#sec-judgment-subdomain}
 

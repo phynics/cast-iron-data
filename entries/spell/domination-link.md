@@ -65,7 +65,7 @@ _Emotion:_ The controller's emotional state (gloating, sated, frightened, angry,
 _Image:_ A powerful iconic image relevant to the controller or its connection to the target, such as
 a symbol on a door or a name on a gravestone.
 
-_Location:_ The controller's general location, such as "in a large city" or "in a large city"
+_Location:_ The controller's general location, such as "in a large city" or "on a ship."
 
 _Name:_ The name by which the target knows its controller (if any).
 

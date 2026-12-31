@@ -61,4 +61,8 @@ At 5th level, if a tyrant chooses to gain the services of a [fiendish](ref/templ
 servant with his fiendish boon ability, he must choose a fiendish animal or a creature with the
 lawful and evil subtypes.
 
+A tyrant's fiendish boon can make his weapon axiomatic rather than anarchic. His _dispel law_,
+_protection from law_, _communal protection from law_, and _magic circle against law_ spells are all
+against chaos rather than law.
+
 This ability alters fiendish boon.

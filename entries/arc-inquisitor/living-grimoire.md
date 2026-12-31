@@ -31,6 +31,7 @@ trades = [
   { replaces = "greater bane", feature = "greater-bane", by = ["blessed-script"] },
   { replaces = "second judgment", feature = "second-judgment", by = ["blessed-script"] },
   { replaces = "third judgment", feature = "third-judgment", by = ["blessed-script"] },
+  { replaces = "slayer", feature = "slayer", by = ["blessed-script"] },
   { replaces = "True judgment", feature = "true-judgment", by = ["word-of-god"] },
   { alters = "Orisons", feature = "orisons", by = ["spells"] },
   { alters = "spellcasting", feature = "spells", by = ["spells"] },
@@ -50,8 +51,9 @@ When wielding the holy book as a weapon, he deals base damage as if it were a
 [cold iron](ref/eq-material/cold-iron) [light mace](ref/eq-weapon/light-mace) (but see Sacred Word
 below), is considered proficient with the book, takes no
 [improvised weapon](ref/misc/improvised-weapons) penalty, and gains a +1 bonus on attack rolls with
-the book. The tome serves as his holy symbol and divine focus, and can be enchanted as a magic
-weapon.
+the book. He can take feats such as [Weapon Focus](ref/feat/weapon-focus) with the book, which
+counts as a simple weapon rather than an improvised weapon for all necessary purposes. The tome
+serves as his holy symbol and divine focus, and can be enchanted as a magic weapon.
 
 He can replace his bonded tome with another book at any time, though he must perform a 24-hour
 binding ritual to attune himself to the new book.
@@ -119,7 +121,7 @@ When the living grimoire uses these [spell-like abilities](ref/umr/spell-like-ab
 tattooed holy script associated with the spell-like ability glows as per _[light](ref/spell/light)_
 for a number of rounds equal to the spell's level.
 
-This ability replaces bane, greater bane, second judgment, and third judgment.
+This ability replaces bane, greater bane, second judgment, third judgment, and slayer.
 
 ## Word of God (Su) {#word-of-god}
 

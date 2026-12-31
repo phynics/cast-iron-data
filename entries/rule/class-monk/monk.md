@@ -521,7 +521,8 @@ enemies.
 
 **Class:** monk
 
-**Modifies or Replaces:** Still Mind; Purity of Body; Diamond Body; Diamond Soul; Empty Body
+**Modifies or Replaces:** Ki Pool; Still Mind; Purity of Body; Diamond Body; Diamond Soul; Empty
+Body
 
 **Description:** The ki mystic believes that violence is sometimes necessary, but knowing and
 understanding is the true root of perfection.
@@ -933,7 +934,7 @@ pull of a taut bowstring, the flex of a bow's limbs, and the flight of an arrow 
 |[Ironskin Monk](ref/arc-monk/ironskin-monk)||X|||X||||||||||||X|X|X||X||X||X|X|||X||||X||||
 |[Karmic Monk](ref/arc-monk/karmic-monk)|||X||||||||||X|||||X|||||X|||X|||X|X|X||||||
 |[Kata Master](ref/arc-monk/kata-master)|||||||||||||||||||||||X|||||X||X|X|||||X|
-|[Ki Mystic](ref/arc-monk/ki-mystic)||||||||||||||X|X|X|||||||||||X|||X|||||||
+|[Ki Mystic](ref/arc-monk/ki-mystic)||||||||||||||X|X|X|||||||X||||X|||X|||||||
 |[Lifting Hand](ref/arc-monk/lifting-hand)|X||||X||||||||||||||||||||||||||X||||||
 |[Maneuver Master](ref/arc-monk/maneuver-master)||||||||||||||X||||||X|||||||X|X|X|X|||||||
 |[Martial Artist](ref/arc-monk/martial-artist)|X||X|||||||||||X|X|X|||||||X|||X|X|X|X|X||X|X|||X|

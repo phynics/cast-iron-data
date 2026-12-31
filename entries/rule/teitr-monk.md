@@ -14,7 +14,7 @@ kind = "none"
 +++
 
 The bonus feat for the monk's unarmed strike class feature has been changed from Improved Unarmed
-Strike to [Unarmed Combatant](ref/rule/unarmed-combatant). Additional, the monk's bonus feats have
+Strike to [Unarmed Combatant](ref/rule/unarmed-combatant). Additionally, the monk's bonus feats have
 been adjusted to account for changes in the feat tree.
 
 **Bonus Feat**\

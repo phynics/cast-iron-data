@@ -19,6 +19,7 @@ kind = "none"
 ::: statblock
 Type: Disease (Bite-injury)
 Save: Fortitude DC 42
+Onset: immediate
 Frequency: 1/day
 Effect: Constitution drain 1d8 and [nauseated](ref/misc/nauseated) for 24 hours
 :::

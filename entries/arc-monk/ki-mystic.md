@@ -24,6 +24,7 @@ features = [
   { anchor = "mystic-persistence", level = 19 },
 ]
 trades = [
+  { alters = "Ki pool", feature = "ki-pool", by = ["ki-mystic"] },
   { replaces = "Still mind", feature = "still-mind", by = ["ki-mystic"] },
   { replaces = "Purity of body", feature = "purity-of-body", by = ["mystic-insight"] },
   { replaces = "Diamond body", feature = "diamond-body", by = ["mystic-visions"] },
@@ -43,7 +44,9 @@ At 3rd level, a _ki_ mystic gains a pool of _ki_ points equal to his Wisdom modi
 increases to 1/2 his monk level + his Wisdom modifier + 2 at level 4. If the monk has at least 1
 point of _ki_ in his _ki_ pool, he gains a +2 bonus on all Knowledge skill checks. As a swift
 action, the monk can spend 1 _ki_ point immediately before making an ability, or skill check to gain
-a +4 insight bonus on the check. This ability replaces still mind.
+a +4 insight bonus on the check. This is the same _ki_ pool that the monk class grants, not a second
+one, and it can be used in all the usual ways from 4th level. This ability alters _ki_ pool and
+replaces still mind.
 
 ## Mystic Insight (Su) {#mystic-insight}
 

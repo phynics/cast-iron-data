@@ -36,9 +36,10 @@ arcane and divine casters use any listed somatic and verbal components as normal
 **Emotion Components:** Emotion components represent a particular emotional state required to cast
 the spell. A psychic spellcaster marshals her desire in order to focus and release the spell's
 energy. It is impossible to cast a spell with an emotion component while the spellcaster is under
-the influence of a non-harmless effect with the emotion or fear descriptors. Even if the effect's
-emotion matches the necessary emotion to cast the psychic spell, the spellcaster is not in control
-of her own desires and animal impulses, which is a necessary part of providing an emotion component.
+the influence of a non-harmless effect with the emotion descriptor or a non-harmless fear effect.
+Even if the effect's emotion matches the necessary emotion to cast the psychic spell, the
+spellcaster is not in control of her own desires and animal impulses, which is a necessary part of
+providing an emotion component.
 
 **Thought Components:** Thought components represent mental constructs necessary for the spell's
 function, such as picturing a wolf in vivid detail - down to the saliva dripping from its jaws - in
