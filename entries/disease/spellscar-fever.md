@@ -18,6 +18,7 @@ kind = "none"
 ::: statblock
 Type: Disease (Ingested or inhaled)
 Save: Fortitude DC 15 (+1 per previous save)
+Ongoing save: Fortitude DC equal to the save DC of the failed initial saving throw
 Onset: 2d6+1 days
 Frequency: 1/day
 Effect: 1d2 Con damage, 1d2 Cha drain

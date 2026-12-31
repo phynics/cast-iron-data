@@ -87,6 +87,7 @@ Feats: [Cleave](ref/feat/cleave), [Combat Expertise](ref/feat/combat-expertise),
 Skills: Diplomacy +10, Intimidate +7, Knowledge (history, local) +7, Knowledge (nobility, religion) +10, Perception +10, Sense Motive +13, Spellcraft +10
 Languages: Common, Dwarven, Elven
 SQ: aura, code of conduct, divine bond (weapon +2, 2/day), [lay on hands](ref/ability/lay-on-hands) (5d6, 7/day), mercies ([cursed](ref/mercy/cursed), [nauseated](ref/mercy/nauseated), [shaken](ref/mercy/shaken))
+Other Gear: +2 [full plate](ref/eq-armor/full-plate), +1 [ranseur](ref/eq-weapon/ranseur), mwk [longsword](ref/eq-weapon/longsword), [amulet of natural armor +1](ref/magic-wondrous/amulet-of-natural-armor-1), [ring of protection +1](ref/magic-ring/ring-of-protection-1), [silver holy symbol](ref/eq-misc/holy-symbol-silver), 450 gp
 :::
 
 ### Description

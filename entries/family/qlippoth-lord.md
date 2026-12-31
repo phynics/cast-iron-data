@@ -55,26 +55,27 @@ wield as demon lords is formidable. Demon lords who began existence as qlippoth 
 primeval entities like [Dagon](ref/faith/dagon) and [Jubilex](ref/faith/jubilex), but are hardly
 limited to these alone.
 
-**[Qlippoth Lord Traits](ref/umr/qlippoth-lord-traits)** A qlippoth lord is a powerful and unique
-qlippoth that rules a significant portion of an Abyssal realm. Qlippoth lords possess the following
-traits.
+**[Qlippoth Lord Traits](ref/umr/qlippoth-lord-traits)** A qlippoth lord is a powerful, unique
+qlippoth that once ruled a region of the Abyss. Qlippoth lords have the following traits, unless a
+creature's entry says otherwise.
 
-- [Immunity](ref/umr/immunity) to cold, death effects, mind-affecting effects, and poison.
-- [Resistance](ref/umr/resistance) to acid 30, electricity 30, and fire 30.
-- **Horrific Appearance (Su)** This ability functions similarly to the typical
-  [qlippoth](ref/subtype/qlippoth) ability, save that qlippoth lords' horrific appearances often
-  create physical effects and changes in their victims. Despite these physical effects, a qlippoth
-  lord's horrific appearance remains a mind-affecting effect.
-- **Summon Qlippoth (Sp)** Once per day, a qlippoth lord can summon any qlippoth or combination of
-  qlippoth whose total combined CR is 20 or lower. This ability always works, and is equivalent to a
-  9th-level spell.
-- [Telepathy](ref/umr/telepathy) 300 feet.
-- A qlippoth lord's natural weapons, as well as any weapon it wields, are treated as chaotic, epic,
+- A qlippoth lord can grant spells to its worshipers as if it were a deity. A qlippoth lord's
+  domains are Chaotic and Evil, plus two other domains and four subdomains relevant to its theme and
+  interests. Like a deity, a qlippoth lord has a favored weapon.
+- A qlippoth lord's natural weapons, as well as any weapons it wields, are treated as chaotic, epic,
   and evil for the purpose of overcoming [damage reduction](ref/rule/damage-reduction).
-- Qlippoth lords can grant spells to their worshipers. Granting spells does not require any specific
-  action on the qlippoth lord's behalf. All qlippoth lords grant access to the domains of Chaos and
-  Evil; in addition, they grant access to two other domains and a favored weapon that vary according
-  to each qlippoth lord's themes and interests.
+- **Horrific Appearance (Su):** This ability functions similarly to the typical qlippoth ability,
+  save that a qlippoth lord's horrific appearance creates physical effects and changes in its
+  victims. Despite these physical effects, a qlippoth lord's horrific appearance remains a
+  mind-affecting effect.
+- Immunity to cold, death effects, mind-affecting effects, and poison.
+- **Regeneration (Ex):** Lawful damage interrupts a qlippoth lord's regeneration.
+- Resistance to acid 30, electricity 30, and fire 30.
+- **Summon Qlippoth (Sp):** Once per day as a standard action, a qlippoth lord can summon any
+  combination of qlippoth whose total combined CR is 20 or lower. This otherwise works like the
+  [summon](ref/umr/summon) universal monster rule with a 100% chance of success, and it counts as a
+  9th-level spell effect.
+- Telepathy 300 feet.
 
 ### Qlippoth Lord Sanctums
 

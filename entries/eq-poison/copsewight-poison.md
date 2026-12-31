@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-119-prisoners-of-the-blight"
-page = "80"
+page = "80-81"
 
 [fields]
 kind = "item"

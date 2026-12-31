@@ -40,6 +40,11 @@ every level of spells known; **Ability Scores** +4 Charisma.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |1-4|2|1|-|-|-|-|-|
 |5-8|2|2|1|-|-|-|-|
-|9-12|-|2|2|1|-|-|-|
-|13-16|-|-|2|2|1|-|-|
-|17-20|-|-|-|2|2|1|-|
+|9-12|‡|2|2|1|-|-|-|
+|13-16|‡|‡|2|2|1|-|-|
+|17-20|‡|‡|‡|2|2|1|-|
+|21+|‡|‡|‡|‡|2|2|1|
+
+‡ These templates grant spells for only the three highest spell levels the creature has access to.
+If the creature casts all of the spells of its higher levels, you can keep the combat challenging by
+adding lower-level spells, marked ‡, but no more than two for any given spell level.
