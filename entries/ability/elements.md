@@ -236,6 +236,10 @@ resembles the manipulation of aether.
 **Simple Blasts:** [Gravity Blast](ref/kinetic/gravity-blast),
 [Negative Blast](ref/kinetic/negative-blast)
 
+A chaokineticist can select either gravity blast or negative blast as her simple blast. She gains
+one of them when she first selects void, and must select void again with expanded element to gain
+the other. She can use pushing infusion with gravity blast and void blast.
+
 **Composite Blasts:** [Gravitic Boost](ref/kinetic/gravitic-boost),
 [Negative Admixture](ref/kinetic/negative-admixture), [Void Blast](ref/kinetic/void-blast)
 
