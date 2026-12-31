@@ -29,8 +29,10 @@ summary = { text = "A wendo speaks through you and can be questioned. It may ref
 **Saving Throw** Will negates; **SR** no\
 **Backlash** All casters are exhausted and gain 1 temporary negative level (DC = 16 + the primary
 caster's Charisma bonus to remove the condition after the first day).\
-**Failure** The primary caster is immediately afflicted with [possession](ref/spell/possession)).
-This persists for the following 24 hours.
+**Failure** The primary caster is immediately afflicted with malaria with no onset time (disease -
+save DC 18; frequency 1/day; effect 1d3 Str and 1d3 Con/day plus fatigue; cure 2 saves). At the GM's
+discretion, a particularly powerful hostile wendo may possess the primary caster (as per
+[possession](ref/spell/possession)). This persists for the following 24 hours.
 
 ### Effect
 

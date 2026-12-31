@@ -17,6 +17,7 @@ school = "enchantment"
 subschools = ["compulsion"]
 descriptors = ["mind-affecting"]
 levels = [
+  { class = "Arcanist", level = 5 },
   { class = "Bard", level = 4 },
   { class = "Medium", level = 3 },
   { class = "Mesmerist", level = 4 },
@@ -42,7 +43,7 @@ title = "Spell statistics"
 School: enchantment
 Level: 3: Medium\
 4: Bard, Mesmerist\
-5: Psychic, Sorcerer, Witch, Wizard
+5: Arcanist, Psychic, Sorcerer, Witch, Wizard
 Casting time: 1 standard action
 Components: V, S, M (two doses of oil of taggit worth 180 gp total)
 Range: close (25 ft. + 5 ft./2 levels)

@@ -72,5 +72,5 @@ target item is a magic weapon, it retains any magical qualities, and its enhance
 added to both the attack roll and the damage roll.
 
 A creature that takes damage from the bite is affected as if by a
-[venomous snake's poison](ref/eq-poison/black-adder-venom). The poison's save DC is equal to this
-spell's DC.
+[venomous snake's poison](ref/eq-poison/black-adder-venom) (frequency 1/round for 6 rounds; effect
+1d2 Con; cure 1 save). The poison's save DC is equal to this spell's DC.

@@ -15,10 +15,12 @@ page = "25"
 kind = "spell"
 school = "divination"
 levels = [
+  { class = "Arcanist", level = 7 },
   { class = "Cleric", level = 6 },
   { class = "Inquisitor", level = 4 },
   { class = "Oracle", level = 6 },
   { class = "Sorcerer", level = 7 },
+  { class = "Warpriest", level = 6 },
   { class = "Witch", level = 6 },
   { class = "Wizard", level = 7 },
 ]
@@ -38,8 +40,8 @@ summary = { text = "Sense plots against your liege within 200 ft. You learn how 
 title = "Spell statistics"
 School: divination
 Level: 4: Inquisitor\
-6: Cleric, Oracle, Witch\
-7: Sorcerer, Wizard
+6: Cleric, Oracle, Warpriest, Witch\
+7: Arcanist, Sorcerer, Wizard
 Casting time: 1 minute
 Components: V, S, M (12 drops of blood), F (a silver circlet worth 500 gp)
 Range: personal

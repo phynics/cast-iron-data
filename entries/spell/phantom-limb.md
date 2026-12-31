@@ -62,7 +62,7 @@ _Extra Arms:_ The target grows two phantom arms, granting it two extra natural c
 target cannot use the phantom arms for any other purpose.
 
 _Extra Legs:_ The target grows two phantom legs and strong hindquarters like those of a horse,
-granting it a +30 foot enhancement bonus to speed and a bonus to its CMD against overrun and trip
+granting it a +30 foot enhancement bonus to speed and a +4 bonus to its CMD against overrun and trip
 combat maneuvers.
 
 _Mermaid's Tail:_ The target grows a phantom tail, granting it a swim speed of 60 feet.

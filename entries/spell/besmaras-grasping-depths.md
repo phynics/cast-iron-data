@@ -16,9 +16,9 @@ kind = "spell"
 school = "necromancy"
 descriptors = ["emotion", "fear", "haunted", "mind-affecting"]
 levels = [
-  { class = "Cleric", level = 5 },
+  { class = "Cleric", level = 6 },
   { class = "Inquisitor", level = 6 },
-  { class = "Oracle", level = 5 },
+  { class = "Oracle", level = 6 },
   { class = "Shaman", level = 6 },
   { class = "Spiritualist", level = 5 },
   { class = "Witch", level = 6 },
@@ -38,8 +38,8 @@ summary = { text = "Haunt in deep water drags creatures down to drown. A DC 15 S
 ::: statblock
 title = "Spell statistics"
 School: necromancy
-Level: 5: Cleric, Oracle, Spiritualist\
-6: Inquisitor, Shaman, Witch
+Level: 5: Spiritualist\
+6: Cleric, Inquisitor, Oracle, Shaman, Witch
 Casting time: 1 standard action
 Components: V, S, M/DF (a vial of sea water)
 Range: close (25 ft. + 5 ft./2 levels)
@@ -49,6 +49,8 @@ Spell resistance: yes
 Area: one 5-ft. cube/level (S)
 Descriptors: emotion, fear, haunted, mind-affecting
 :::
+
+Sources differ on the level: the book prints cleric 5, the Archives of Nethys 6.
 
 You call upon the restless souls of those who died at sea. This spell can be cast only on an area of
 deep water. When a creature enters the area, the haunt manifests, automatically grabbing the

@@ -17,7 +17,7 @@ school = "abjuration"
 descriptors = ["mind-affecting"]
 levels = [
   { class = "Mesmerist", level = 2 },
-  { class = "Psychic", level = 3 },
+  { class = "Psychic", level = 2 },
 ]
 casting_time = "1 standard action"
 components = "V, S"
@@ -34,8 +34,7 @@ summary = { text = "Next mind effect on you deals 1d6/level back. Max 10d6; it a
 ::: statblock
 title = "Spell statistics"
 School: abjuration
-Level: 2: Mesmerist\
-3: Psychic
+Level: 2: Mesmerist, Psychic
 Casting time: 1 standard action
 Components: V, S
 Range: personal
@@ -45,6 +44,8 @@ Spell resistance: no
 Effect: see text
 Descriptors: mind-affecting
 :::
+
+Sources differ on the level: the book prints psychic 3, the Archives of Nethys 2.
 
 You implant a mental mine within your psyche that triggers against anyone attempting to manipulate
 your thoughts. Any creature that uses a mind-affecting effect against you triggers the mine, causing

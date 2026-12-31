@@ -49,6 +49,9 @@ Target: one willing creature and one object touched
 Descriptors: shadow
 :::
 
+Sources differ on the casting time: the book prints 10 minutes, the Archives of Nethys 1 standard
+action.
+
 You alter the fundamental substance of a single object up to 2 cubic feet per level in size and at
 least one size category smaller than the target creature, causing it to become shadowy and
 intangible, as though made out of quasi-real shadowstuff. You link the intangible item to the

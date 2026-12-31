@@ -21,7 +21,7 @@ levels = [
   { class = "Oracle", level = 6 },
   { class = "Shaman", level = 6 },
   { class = "Sorcerer", level = 6 },
-  { class = "Spiritualist", level = 5 },
+  { class = "Spiritualist", level = 6 },
   { class = "Warpriest", level = 6 },
   { class = "Witch", level = 6 },
   { class = "Wizard", level = 6 },
@@ -41,8 +41,7 @@ summary = { text = "Make one of the target's limbs useless.", publication = "hor
 ::: statblock
 title = "Spell statistics"
 School: necromancy
-Level: 5: Spiritualist\
-6: Arcanist, Cleric, Inquisitor, Oracle, Shaman, Sorcerer, Warpriest, Witch, Wizard
+Level: 6: Arcanist, Cleric, Inquisitor, Oracle, Shaman, Sorcerer, Spiritualist, Warpriest, Witch, Wizard
 Casting time: 1 standard action
 Components: V, S
 Range: touch
@@ -51,6 +50,8 @@ Saving throw: Fortitude negates
 Spell resistance: yes
 Target: living creature touched
 :::
+
+Sources differ on the level: the book prints spiritualist 5, the Archives of Nethys 6.
 
 You cause one limb of the target to shrivel and weaken. The target takes 2d6 points of damage. The
 points are permanently lost until the target's limb is restored by [heal](ref/spell/heal),

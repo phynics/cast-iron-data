@@ -20,8 +20,8 @@ levels = [
   { class = "Bloodrager", level = 4 },
   { class = "Bard", level = 4 },
   { class = "Medium", level = 3 },
-  { class = "Mesmerist", level = 4 },
-  { class = "Psychic", level = 4 },
+  { class = "Mesmerist", level = 3 },
+  { class = "Psychic", level = 3 },
   { class = "Sorcerer", level = 4 },
   { class = "Wizard", level = 4 },
 ]
@@ -40,8 +40,8 @@ summary = { text = "Call forth disturbing mirror images.", publication = "horror
 ::: statblock
 title = "Spell statistics"
 School: illusion
-Level: 3: Medium\
-4: Arcanist, Bloodrager, Bard, Mesmerist, Psychic, Sorcerer, Wizard
+Level: 3: Medium, Mesmerist, Psychic\
+4: Arcanist, Bloodrager, Bard, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S
 Range: personal
@@ -51,6 +51,9 @@ Spell resistance: no
 Target: you
 Subschool: figment
 :::
+
+Sources differ on the level: the book prints mesmerist 4 and psychic 4, the Archives of Nethys 3 for
+both.
 
 You create several illusory doubles of yourself, where you and each image all seem slightly off or
 wrong in appearance. Treat this spell as mirror image, except as noted.

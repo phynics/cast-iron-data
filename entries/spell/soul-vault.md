@@ -25,7 +25,7 @@ levels = [
   { class = "Inquisitor", level = 3 },
   { class = "Oracle", level = 3 },
   { class = "Psychic", level = 5 },
-  { class = "Shaman", level = 3 },
+  { class = "Shaman", level = 4 },
   { class = "Sorcerer", level = 4 },
   { class = "Spiritualist", level = 2 },
   { class = "Warpriest", level = 3 },
@@ -48,8 +48,8 @@ summary = { text = "+4 against soul trapping and being made undead. Also grants 
 title = "Spell statistics"
 School: abjuration
 Level: 2: Spiritualist\
-3: Cleric, Inquisitor, Oracle, Shaman, Warpriest\
-4: Arcanist, Druid, Hunter, Sorcerer, Witch, Wizard\
+3: Cleric, Inquisitor, Oracle, Warpriest\
+4: Arcanist, Druid, Hunter, Shaman, Sorcerer, Witch, Wizard\
 5: Psychic
 Casting time: 1 standard action
 Components: V, S, DF
@@ -59,6 +59,8 @@ Saving throw: Will negates (harmless)
 Spell resistance: yes
 Target: creature touched
 :::
+
+Sources differ on the level: the book prints shaman 3, the Archives of Nethys 4.
 
 This spell protects the target's soul by briefly enveloping the target in an ethereal vault. The
 target gains a +4 bonus on saving throws against spells and effects that would trap or redirect its

@@ -58,8 +58,13 @@ is neutralized or otherwise cured prior to the end of its onset time, it is rend
 Failing saves against multiple doses of languid venom have the normal cumulative effect for poisons.
 
 Languid venom is difficult to detect or identify. Detect poison and similar effects detect languid
-venomobscure poison - those effects don't stack. Use only the caster level check with the higher DC
-and increase the DC of the check to identify the poison by the higher of the two.
+venom only with a successful caster level check against a DC equal to 11 + your caster level (rolled
+secretly by the GM). Even if the poison is detected, the DC of Craft (alchemy) or Wisdom checks to
+identify the poison is increased by 10. If a poison is affected by an additional effect that
+requires a caster level check to detect the poison or increases the DC to identify it - such as
+[obscure poison](ref/spell/obscure-poison) - those effects don't stack. Use only the caster level
+check with the higher DC and increase the DC of the check to identify the poison by the higher of
+the two.
 
 If cast upon a venomous creature, languid venom delays the onset of that creature's poison when the
 creature next delivers its natural poison.
