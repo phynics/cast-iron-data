@@ -38,6 +38,17 @@ demonhide grants the wearer a +1 natural armor bonus to Armor Class and resistan
 In addition, the recipient is immune to contact poison and gains a +4 bonus on saving throws against
 poisons delivered by injury (including those delivered by a touch attacks).
 
+Demonic implants are living tissue grafts that replace part of a creature's natural physiology. They
+are treated as wondrous items for the purposes of their construction and use. All demonic implants
+require a willing host to attach them to; attempts to attach a demonic implant to an unwilling host
+automatically fail. Successfully attached demonic implants impart a negative level to a lawful or
+good recipient, and the number of negative levels imparted stacks with each new implant. These
+negative levels remain as long as the implant remains attached or (in the case of demon blood) until
+the effects wear off. They never become permanent, but cannot be overcome in any way while the
+implant is in effect. Implants must be physically excised to be removed. Removal deals 1d6 points of
+Constitution damage, and could have other effects as well (such as deafness or blindness), as
+determined by the GM.
+
 ### Construction
 
 ::: statblock

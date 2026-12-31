@@ -42,6 +42,17 @@ effects. In addition, if the recipient is suffering a bleed effect, as a full-ro
 cause the demon heart to flood its bloodstream with tainted ichor, ending the bleed effect but
 causing it to become [nauseated](ref/misc/nauseated) for 1 round.
 
+Demonic implants are living tissue grafts that replace part of a creature's natural physiology. They
+are treated as wondrous items for the purposes of their construction and use. All demonic implants
+require a willing host to attach them to; attempts to attach a demonic implant to an unwilling host
+automatically fail. Successfully attached demonic implants impart a negative level to a lawful or
+good recipient, and the number of negative levels imparted stacks with each new implant. These
+negative levels remain as long as the implant remains attached or (in the case of demon blood) until
+the effects wear off. They never become permanent, but cannot be overcome in any way while the
+implant is in effect. Implants must be physically excised to be removed. Removal deals 1d6 points of
+Constitution damage, and could have other effects as well (such as deafness or blindness), as
+determined by the GM.
+
 ### Construction
 
 ::: statblock
