@@ -14,7 +14,10 @@ page = "98"
 
 [fields]
 kind = "creature"
+creature_type = "dragon"
+subtypes = ["earth", "extraplanar"]
 size = "tiny"
+alignment = "chaotic good"
 abilities = ["9", "16", "13", "10", "11", "16"]
 family_page = true
 +++
