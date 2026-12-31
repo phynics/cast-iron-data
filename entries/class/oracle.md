@@ -464,7 +464,8 @@ connections to the spirit world and forms bonds with the entities that inhabit i
 
 **Class:** oracle
 
-**Modifies or Replaces:** Mystery Bonus Spells; 1st-level Revelation; 7th-level Revelation
+**Modifies or Replaces:** Mystery Class Skills; Mystery Bonus Spells; 1st-level Revelation;
+7th-level Revelation
 
 **Description:** Some oracles seek meaning in the pattern of the stars across the night sky, the
 trails of comets, and the eternal orbits of the planets.
@@ -507,7 +508,7 @@ ability to adapt in the midst of a battle with new fighting techniques.
 |[Pei Zin Practitioner](ref/arc-oracle/pei-zin-practitioner)||||||||||||||X|X|||X||||||||
 |[Planar Oracle](ref/arc-oracle/planar-oracle)||X|||||||||||||||X|||||X||||
 |[Possessed Oracle](ref/arc-oracle/possessed-oracle)||X|||||||||||||X||||||||X|||
-|[Psychic Searcher](ref/arc-oracle/psychic-searcher)||X|X||||||||||X||||X|X|X|X|X|||||
+|[Psychic Searcher](ref/arc-oracle/psychic-searcher)||X|X||||||||||||||X|X|X|X|X|||||
 |[Purifier](ref/arc-oracle/purifier)||X|||||||||||||||X|X|X|||||X||
 |[Reincarnated Oracle](ref/arc-oracle/reincarnated-oracle)||X||||||||||||||X|||||||X|||
 |[River Soul](ref/arc-oracle/river-soul)|||X||X|X|X||||X|X||X|X||||X|||X|X|||
@@ -515,7 +516,7 @@ ability to adapt in the midst of a battle with new fighting techniques.
 |[Seer](ref/arc-oracle/seer)||X|||||||||||||X||X|||||||||
 |[Shigenjo](ref/arc-oracle/shigenjo)|X|X||||||||||X||||||X||||X||||
 |[Spirit Guide](ref/arc-oracle/spirit-guide)||||||||||||X||X|||X|X||X||||||
-|[Stargazer](ref/arc-oracle/stargazer)||X|||||||||||X||X|||X||||||||
+|[Stargazer](ref/arc-oracle/stargazer)||X||||||||||X||X|X|||X||||||||
 |[Tree Soul](ref/arc-oracle/tree-soul)|||X||||X|X|X|X|X|X||X|X||||X|||X|X||X|
 |[Warsighted](ref/arc-oracle/warsighted)|||||||||||||||X|||X|X|X||||||
 

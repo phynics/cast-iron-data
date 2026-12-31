@@ -446,7 +446,8 @@ the accumulation of knowledge
 
 **Class:** monk
 
-**Modifies or Replaces:** Class Skills; 1st, 2nd, 6th, 10th-level Bonus Feat; 4th-level Ki Power
+**Modifies or Replaces:** Class Skills; Flurry of Blows; 1st, 2nd, 6th, 10th-level Bonus Feat; Ki
+Pool; 4th-level Ki Power
 
 **Description:** Sage counselors are ascetics and mystics who leave the confines of the monastery
 walls to advise secular people about spiritual truths and to seek knowledge of the outside world.
@@ -486,7 +487,7 @@ of Body; Quivering Palm; Empty Body
 
 **Class:** monk
 
-**Modifies or Replaces:** Stunning Fist; Evasion; Improved Evasion; 12th, 16th-level Bonus Feat
+**Modifies or Replaces:** Stunning Fist; Evasion; Improved Evasion; 12th, 16th-level Ki Power
 
 **Description:** Whether studying at the feet of psychopomps or merely imitating the creatures'
 philosophy and methods, soul shepherds believe in safeguarding the Cycle of Souls.
@@ -502,22 +503,22 @@ lightness of step.
 
 ### Archetypes by Feature
 
-|Archetype|Alignment|Bonus Feats|1st-level Bonus Feat|2nd-level Bonus Feat|6th-level Bonus Feat|10th-level Bonus Feat|12th-level Bonus Feat|14th-level Bonus Feat|16th-level Bonus Feat|18th-level Bonus Feat|Class Skills|Empty Body|Evasion|Improved Evasion|Ki Pool|4th-level Ki Power|6th-level Ki Power|8th-level Ki Power|10th-level Ki Power|12th-level Ki Power|14th-level Ki Power|Perfect Self|Purity of Body|Quivering Palm|Still Mind|Stunning Fist|Tongue of the Sun and Moon|Unarmed Strike|Weapon Proficiency|Wholeness of Body|
+|Archetype|Alignment|Bonus Feats|1st-level Bonus Feat|2nd-level Bonus Feat|6th-level Bonus Feat|10th-level Bonus Feat|14th-level Bonus Feat|18th-level Bonus Feat|Class Skills|Empty Body|Evasion|Improved Evasion|Flurry of Blows|Ki Pool|4th-level Ki Power|6th-level Ki Power|8th-level Ki Power|10th-level Ki Power|12th-level Ki Power|14th-level Ki Power|16th-level Ki Power|Perfect Self|Purity of Body|Quivering Palm|Still Mind|Stunning Fist|Tongue of the Sun and Moon|Unarmed Strike|Weapon Proficiency|Wholeness of Body|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |Black Asp|||||||||||||||||||||||||X|X|||||
-|Brazen Disciple|||X||X||||||X|||||||||X||X|||X||||||
-|Disciple of Wholeness|||||||||||||||X|X||||X|X||X||||||||
-|Elemental Monk|X|X|||||||||||X||X||||X||||X|||X|||||
+|Brazen Disciple|||X||X||||X||||||||||X|||X|||X||||||
+|Disciple of Wholeness||||||||||||||X|X||||X|X|||X||||||||
+|Elemental Monk|X|X|||||||||X|||X||||X|||||X|||X|||||
 |Invested Regent|||X||||||||||||||||||||||||||||
-|Lifting Hand||X||||||||||||||||||X||||||X|||||
-|Monk of the Mantis||||X|X|X||X||X|||||||X||X|X||||X|||||||
-|Perfect Scholar|||||||||||X|||||X||||||X|||X||X||||
-|Sage Counselor|||X|X|X|X|||||X|||||X|||||||||||||||
-|Scaled Fist||X||||||||||||||X||||X|||||X||||||
-|Serpent-Fire Adept|||X|X|X|X||X||X|X|||||X||X||||||||X|||||
-|Softstrike Monk|||||X|X||||||X||||||||||||X||||X|X|X|
-|Soul Shepherd|||||||X||X||||X|X||||||||||||X|||||
-|Windstep Master|||||||||||||||X|X||||||||||X|||||
+|Lifting Hand||X|||||||||||||||||X|||||||X|||||
+|Monk of the Mantis||||X|X|X|X|X||||||||X||X|X|||||X|||||||
+|Perfect Scholar|||||||||X||||||X|||||||X|||X||X||||
+|Sage Counselor|||X|X|X|X|||X||||X|X|X||||||||||||||||
+|Scaled Fist||X|||||||||||||X||||X||||||X||||||
+|Serpent-Fire Adept|||X|X|X|X|X|X|X||||||X||X|||||||||X|||||
+|Softstrike Monk|||||X|X||||X||||||||||||||X||||X|X|X|
+|Soul Shepherd|||||||||||X|X|||||||X||X|||||X|||||
+|Windstep Master||||||||||||||X|X|||||||||||X|||||
 
 ### Favored Class Bonuses
 

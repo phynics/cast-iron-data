@@ -603,8 +603,8 @@ being as homage to the noble creatures of the wild.
 
 **Class:** druid
 
-**Modifies or Replaces:** Spontaneous Casting; Wild Shape; Nature Sense; Base Attack Bonus; Class
-Skills; Skill Ranks; Armor Proficiency
+**Modifies or Replaces:** Spells; Spontaneous Casting; Wild Shape; Nature Sense; Base Attack Bonus;
+Class Skills; Skill Ranks; Armor Proficiency
 
 **Description:** Some druids hear the whispers of the natural world like fey creatures do, and learn
 to mimic those tantalizing murmurs in order to influence the minds of both wild beasts and civilized
@@ -1025,8 +1025,8 @@ whirlpools are among the most powerful forces in the ocean.
 
 **Class:** druid
 
-**Modifies or Replaces:** Spontaneous Casting; Wild Empathy; Woodland Stride; Trackless Step; Resist
-Nature's Lure; Wild Shape
+**Modifies or Replaces:** Spells; Spontaneous Casting; Wild Empathy; Woodland Stride; Trackless
+Step; Resist Nature's Lure; Wild Shape
 
 **Description:** Toxicologists specialize in the stealthy application of insidious poisons to their
 targets, believing word of their foes' horrifying deaths will deter others from attempting similar
@@ -1137,7 +1137,7 @@ themselves to travel the entire world.
 |[Elemental Ally](ref/arc-druid/elemental-ally)|||||||||X||X||||||||X|X||||||
 |[Feral Child](ref/arc-druid/feral-child)|X||X|||X|||X||X||||X|X|X|X||X||||||
 |[Feral Shifter](ref/arc-druid/feral-shifter)|X||||||||X||||||X||X|||||||||
-|[Feyspeaker](ref/arc-druid/feyspeaker)|||X|X||X||||X||X||X||||||X||||||
+|[Feyspeaker](ref/arc-druid/feyspeaker)|||X|X||X||||X||X|X|X||||||X||||||
 |[Fungal Pilgrim](ref/arc-druid/fungal-pilgrim)|||||||||X||||||X|||||X||||||
 |[Goliath Druid](ref/arc-druid/goliath-druid)|X||||X|X|||X|X|X||||||X||X|X||||||
 |[Green Faith Initiate](ref/arc-druid/green-faith-initiate)|X|||||||||||||||X|X||||X||X|||
@@ -1180,7 +1180,7 @@ themselves to travel the entire world.
 |[Swarm Monger](ref/arc-druid/swarm-monger)|||||||||X|X|X|||||||||||||X|X|
 |[Tempest Druid](ref/arc-druid/tempest-druid)||X|X||||||X|X|X|||X||X|X|X||||||||
 |[Tempest Tamer](ref/arc-druid/tempest-tamer)|||||X||||||X|||||||||X||||||
-|[Toxicologist](ref/arc-druid/toxicologist)|||||||||||X|||X||X|||X|X|||||X|
+|[Toxicologist](ref/arc-druid/toxicologist)|||||||||||X||X|X||X|||X|X|||||X|
 |Treesinger|||||||||X||||||||||X|X||||||
 |[Troll Fury](ref/arc-druid/troll-fury)|||||||||||X||||||X||X|||||||
 |[Undine Adept](ref/arc-druid/undine-adept)||||||||X|X||X|||||X|X|||X|||||X|
