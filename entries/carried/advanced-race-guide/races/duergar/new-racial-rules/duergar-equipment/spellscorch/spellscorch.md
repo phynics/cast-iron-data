@@ -25,3 +25,8 @@ Frequency: 1/round for 4 rounds
 Effect: see text
 Cure: 1 save
 :::
+
+Refined from rare underground crystals, this poison causes a burning headache that impedes
+spellcasting. If the target fails its Fortitude save, for the next minute the target must make a
+[concentration](ref/rule/concentration) check with a DC equal to 10 + spell level to cast a spell,
+and all other concentration checks to cast spells take a -5 penalty.
