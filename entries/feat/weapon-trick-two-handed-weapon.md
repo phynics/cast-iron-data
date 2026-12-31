@@ -58,7 +58,7 @@ become [exhausted](ref/misc/exhausted) this way.
 **Two-Handed Menace** (Intimidate 5 ranks): Capitalizing on the fear inspired by massive weapons,
 you can take 10 on [Intimidate](ref/skill/intimidate) checks even when distracted or in combat.
 
-**[Warding Weapon](ref/spell/warding-weapon)** ([Combat Expertise](ref/feat/combat-expertise)):
+**Warding Weapon** ([Combat Expertise](ref/feat/combat-expertise)):
 While you are using the [total defense](ref/misc/total-defense) action,
 [fighting defensively](ref/misc/fighting-defensively), or using Combat Expertise, you gain a +1
 shield bonus to AC.

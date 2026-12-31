@@ -34,7 +34,7 @@ a new type of equipment. (These are listed as separate feats for reading conveni
 In addition to the feat, skill, or other requirement listed for each of these tricks, you must have
 the Equipment Trick (sunrod) feat to use a trick.
 
-> **[Flare](ref/spell/flare);** _(Craft \[alchemy\] 5 ranks or alchemist bomb class feature):_ As a
+> **Flare;** _(Craft \[alchemy\] 5 ranks or alchemist bomb class feature):_ As a
 > standard action, you can expend the remaining life of a [sunrod](ref/eq-misc/sunrod) (lit or
 > unlit) in an instant. Sighted creatures within a 20-foot-radius [burst](ref/misc/burst) of the
 > sunrod must succeed at a DC 15 Fortitude save or be [dazzled](ref/misc/dazzled) for 2d4 rounds.
