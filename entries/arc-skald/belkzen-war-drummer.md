@@ -36,7 +36,7 @@ trades = [
 +++
 
 These fierce drummers are equally adept at tapping out a driving rhythm and rapping enemies upside
-the head with the same massive clubs they use to beat the crude hidecovered drums they carry into
+the head with the same massive clubs they use to beat the crude hide-covered drums they carry into
 battle.
 
 ## Weapon Proficiency {#weapon-proficiency}

@@ -72,7 +72,7 @@ Spec Att: breath weapon (120-ft. line, 20d10 electricity, DC 33), crush, peacema
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 15
 Concentration: +24
 7th-level spells: 5/day: holy word (DC 26), waves of ecstasy (DC 28)

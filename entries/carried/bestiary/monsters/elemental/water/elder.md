@@ -58,6 +58,7 @@ CMB: +28
 CMD: 45
 Feats: Cleave, Dodge, Great Cleave, Improved Bull Rush, Improved Critical (slam), Improved Sunder, Lightning Reflexes, Power Attack
 Skills: Acrobatics +25, Escape Artist +25, Knowledge (planes) +19, Perception +19, Stealth +17, Swim +37
+Languages: Aquan
 :::
 
 ### Ecology

@@ -22,7 +22,7 @@ kind = "none"
 **Pantheon** Other Deities\
 **Areas of Concern** The Matra River\
 **Domains** Community, Law, [Travel](ref/domain/travel), [Water](ref/domain/water)\
-**Subdomains** Cooperation, Loyalty, [Trade](ref/domain/travel)\
+**Subdomains** Cooperation, Loyalty, [River](ref/domain/water), [Trade](ref/domain/travel)\
 **Favored Weapon** [Whip](ref/eq-weapon/whip)\
 **Symbol** Lotus blossom floating on a winding river\
 **Sacred Animal(s)** Fish

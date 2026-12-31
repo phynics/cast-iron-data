@@ -16,7 +16,7 @@ kind = "none"
 
 **Challenge rating:** +2
 
-**Inherited:** present
+**Template:** inherited
 
 Though some scholars may argue about who exactly created the first steam-powered clockwork, the
 secret of their manufacture is now out. Savvy engineers have started to create faster and more

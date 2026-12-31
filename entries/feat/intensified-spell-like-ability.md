@@ -32,7 +32,7 @@ ability are affected, and spell-like abilities that inflict damage that is not m
 level are not affected by this feat.
 
 You can only select a [spell-like ability](ref/umr/spell-like-abilities) duplicating a spell with a
-level less than or equal to 1/2 your caster level (round down) - 1
+level less than or equal to 1/2 your caster level (round down) - 1. For a summary, see Table 3-1.
 
 **Special:** This feat can be taken multiple times. Each time it is taken, you can apply it to a
 different [spell-like ability](ref/umr/spell-like-abilities).

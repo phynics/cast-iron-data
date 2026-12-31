@@ -68,7 +68,7 @@ Spec Att: breath weapon (40-ft. cone, 6d6 cold plus disease, DC 21), constrict (
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 4/day: protection from good, ray of sickening (DC 14)

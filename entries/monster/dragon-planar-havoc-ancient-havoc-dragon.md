@@ -73,7 +73,7 @@ Spec Att: breath weapon (60-ft. cone, 20d10 sonic damage, Reflex DC 31 half), cr
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 15
 Concentration: +23
 7th-level spells: 5/day: greater restoration, word of chaos

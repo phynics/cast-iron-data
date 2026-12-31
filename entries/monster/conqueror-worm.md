@@ -78,7 +78,7 @@ At will: detect thoughts (DC 21)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 19
 Concentration: +29
 9th-level spells: 5/day: dominate monster (DC 29), implosion (DC 29), time stop

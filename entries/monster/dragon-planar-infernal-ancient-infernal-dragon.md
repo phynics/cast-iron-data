@@ -80,7 +80,7 @@ Per day: 1/day: fire storm (DC 25), infernal aide, meteor swarm (DC 26)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 5/day: dictum (DC 26), repulsion (DC 24)

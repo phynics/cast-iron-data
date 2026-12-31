@@ -16,7 +16,7 @@ kind = "none"
 
 **Challenge rating:** +0 or -1
 
-**Inherited:** present
+**Template:** inherited
 
 While most ogrekin are the result of an ogre mating with a Medium humanoid, some ogres breed with
 other giants, especially [ash giants](ref/monster/giant-ash-giant),

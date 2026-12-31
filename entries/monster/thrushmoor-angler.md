@@ -29,7 +29,7 @@ special_qualities = "amphibious, projected victim"
 abilities = ["21", "13", "20", "12", "14", "17"]
 +++
 
-_Razor-sharp teeth line the huge mouth of this bloated, slimecovered amphibian. A glittering,
+_Razor-sharp teeth line the huge mouth of this bloated, slime-covered amphibian. A glittering,
 luminescent organ suspended by a fleshy tether hangs like a lantern above its head._
 
 ::: statblock

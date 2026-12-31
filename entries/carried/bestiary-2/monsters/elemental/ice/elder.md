@@ -61,6 +61,7 @@ CMB: +28
 CMD: 44 (can't be tripped)
 Feats: Cleave, Combat Reflexes, Dodge, Improved Critical (slam), Improved Initiative, Lightning Reflexes, Power Attack, Vital Strike
 Skills: Escape Artist +24, Intimidate +19, Knowledge (planes) +19, Perception +19, Stealth +16, Swim +37
+Languages: Aquan
 SQ: ice glide, icewalking
 :::
 

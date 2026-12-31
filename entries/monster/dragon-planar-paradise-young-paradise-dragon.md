@@ -69,7 +69,7 @@ Spec Att: breath weapon (80-ft. line, 6d8 force damage, Reflex DC 22 half), rebu
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 4/day: cure light wounds, remove fear

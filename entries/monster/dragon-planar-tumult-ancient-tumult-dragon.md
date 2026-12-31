@@ -73,7 +73,7 @@ Spec Att: breath weapon (60-ft. cone, 20d8, DC 34), crush, entropic breath, flex
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 5/day: destruction (DC 24), word of chaos

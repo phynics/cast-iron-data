@@ -42,7 +42,7 @@ kind = "none"
 
 ## Demonic/Fiendish Obedience
 
-> Spill the blood of a living creature onto snowcovered ground; the creature must remain alive
+> Spill the blood of a living creature onto snow-covered ground; the creature must remain alive
 > during the entire obedience, and must die within a minute of the obedience's end. Gain a +4 bonus
 > on all saving throws against cold.
 

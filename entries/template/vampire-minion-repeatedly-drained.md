@@ -16,11 +16,9 @@ kind = "none"
 
 **Repeatedly Drained**
 
-**Acquired:** present
+**Template:** simple
 
 **Challenge rating:** -1
-
-**Simple:** present
 
 [Vampires](ref/template/vampire) can change mortals that they frequently come into contact with.
 This and [Addle-Minded](ref/template/vampire-minion-addle-minded) are indicative of such phenomena,

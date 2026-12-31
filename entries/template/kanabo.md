@@ -16,7 +16,7 @@ kind = "none"
 
 **Challenge rating:** +0 or +1
 
-**Inherited:** present
+**Template:** inherited
 
 Within Kaoling, those [oni](ref/family/oni) that take the form of
 [hobgoblins](ref/monster/hobgoblin) - known as ja noi - are treated as honored champions. While ja

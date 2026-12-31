@@ -41,7 +41,7 @@ Immune: charm, disease, fear
 
 ::: statblock
 Speed: 20 ft.
-Melee: 1 falchion +14/+9 (2d4+7/18-20)
+Melee: +1 falchion +14/+9 (2d4+7/18-20)
 Ranged: mwk starknife +8/+3 (1d4+4/×3)
 Special Attacks: channel positive energy (DC 16, 4d6), smite evil 3/day (+2 attack and AC, +8 damage)
 :::

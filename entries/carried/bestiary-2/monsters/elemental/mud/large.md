@@ -59,6 +59,7 @@ CMB: +14
 CMD: 25
 Feats: Cleave, Great Cleave, Greater Bull Rush, Improved Bull Rush, Power Attack
 Skills: Climb +12, Escape Artist +8, Knowledge (planes) +4, Perception +11, Stealth +4, Swim +13
+Languages: Terran
 :::
 
 ### Ecology

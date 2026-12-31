@@ -60,6 +60,7 @@ CMB: +13
 CMD: 22
 Feats: Cleave, Improved Bull Rush, Improved Initiative, Power Attack
 Skills: Climb +15, Knowledge (dungeoneering) +9, Perception +11, Stealth +6
+Languages: Ignan
 :::
 
 ### Ecology

@@ -118,7 +118,7 @@ another. Each animal head grants a hanshepsu different abilities.
 - **Scarab:** The hanshepsu's [damage reduction](ref/rule/damage-reduction) is not subject to the
   effects of a golembane scarab or any abilities that allow a creature to ignore a construct's
   damage reduction.
-- \*\*Scorpion: The hanshepsu gains a climb speed of 20 feet and its mace gains the
+- **Scorpion:** The hanshepsu gains a climb speed of 20 feet and its mace gains the
   [speed](ref/magic-enh/speed) weapon special ability for 1 minute each day.
 - **Set Beast:** The hanshepsu's mace deals an additional 1d6 points of negative energy damage with
   each successful attack.

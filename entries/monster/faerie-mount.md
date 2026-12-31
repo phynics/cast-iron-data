@@ -99,12 +99,12 @@ Nimble Moves as a bonus feat.
 
 Also called the fey cur and the dwarf dog, the faerie mount is a cousin to the dog and the wolf that
 carries Tiny and Small riders well. The creatures' sturdy legs, low center of gravity, and muscular
-torsos are especially well-suited to navigating the twisting, hilly, greenerychoked landscape of the
-First World, making them the preferred mounts for scouts, messengers, and even knights small enough
-to ride the legendarily loyal creatures. While usually found in fey stables, bedecked in saddles and
-barding, small packs of fey curs sometimes form symbiotic relationships with herds of wild deer and
-goats, protecting the herbivores in exchange for milk and the first opportunity to scavenge fallen
-animals.
+torsos are especially well-suited to navigating the twisting, hilly, greenery-choked landscape of
+the First World, making them the preferred mounts for scouts, messengers, and even knights small
+enough to ride the legendarily loyal creatures. While usually found in fey stables, bedecked in
+saddles and barding, small packs of fey curs sometimes form symbiotic relationships with herds of
+wild deer and goats, protecting the herbivores in exchange for milk and the first opportunity to
+scavenge fallen animals.
 
 Faerie mounts grow up to 5 feet long and 3 feet tall, and weigh around 120 pounds.
 

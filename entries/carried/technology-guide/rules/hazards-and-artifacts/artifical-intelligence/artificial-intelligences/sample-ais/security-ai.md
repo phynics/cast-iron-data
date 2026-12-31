@@ -8,6 +8,9 @@ tags = ["intelligence", "artificial"]
 provenance = [
   { dataset = "psrd-data", record = "pfsrd://Technology Guide/Rules/Hazards and Artifacts/Artifical Intelligence/Artificial Intelligences/Sample AIs/Security AI", path = "technology_guide/creature/security_ai.json" },
 ]
+[[sources]]
+publication = "technology-guide"
+page = "59"
 
 [fields]
 kind = "creature"

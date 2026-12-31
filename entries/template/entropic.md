@@ -14,11 +14,9 @@ page = "292"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template:** acquired, simple
 
 **Challenge rating:** +0 or +1
-
-**Simple:** present
 
 Creatures with the entropic template live in planes where chaos is paramount. They can be summoned
 using spells such as [summon monster](ref/spell/summon-monster) and

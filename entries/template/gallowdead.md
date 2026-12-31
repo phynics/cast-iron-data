@@ -14,8 +14,6 @@ page = "21"
 kind = "none"
 +++
 
-**Acquired:** present
-
 **Challenge rating:** Varies
 
 Although nearly every variety of undead can be found within Gallowspire, a number of unique

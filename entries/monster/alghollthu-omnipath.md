@@ -82,7 +82,7 @@ Per day: 3/day: arcane eye, dominate monster (DC 26), geas/quest (DC 23), mind f
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 5/day: ectoplasmic eruption (DC 24), psychic crush III (DC 24)

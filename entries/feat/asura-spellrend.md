@@ -16,15 +16,16 @@ kind = "feat"
 feat_types = ["Combat"]
 prerequisites = "Asura Sight, Asura Style, base attack bonus +13 or monk level 13th."
 prerequisite_feats = ["ref/feat/asura-sight", "ref/feat/asura-style"]
+benefit = "You can replace one of your attacks at your highest base attack bonus each round with a spellrending strike. If your spellrending strike hits, it deals no damage, but you can attempt to dispel a harmless divine spell affecting this target as per dispel magic, with a caster level equal to your character level. If you succeed at your dispel check, the target is sickened as if you had interrupted the spell with Asura Style and receives no saving throw to reduce the sickened duration."
 +++
 
 Your blasphemies shatter divine magic.\
 **Prerequisites:** [Asura Sight](ref/feat/asura-sight), [Asura Style](ref/feat/asura-style), base
 attack bonus +13 or monk level 13th.
 
-You can replace one of your attacks at your highest base attack bonus each round with a spellrending
-strike. If your spellrending strike hits, it deals no damage, but you can attempt to dispel a
-harmless divine spell affecting this target as per [dispel magic](ref/spell/dispel-magic), with a
-caster level equal to your character level. If you succeed at your dispel check, the target is
-[sickened](ref/misc/sickened) as if you had interrupted the spell with Asura Style and receives no
-saving throw to reduce the sickened duration.
+**Benefit:** You can replace one of your attacks at your highest base attack bonus each round with a
+spellrending strike. If your spellrending strike hits, it deals no damage, but you can attempt to
+dispel a harmless divine spell affecting this target as per [dispel magic](ref/spell/dispel-magic),
+with a caster level equal to your character level. If you succeed at your dispel check, the target
+is [sickened](ref/misc/sickened) as if you had interrupted the spell with Asura Style and receives
+no saving throw to reduce the sickened duration.

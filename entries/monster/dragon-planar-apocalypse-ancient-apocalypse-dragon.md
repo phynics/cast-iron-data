@@ -72,7 +72,7 @@ Spec Att: blight coils, breath weapon (60-ft. cone, 20d6 cold plus disease, DC 3
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 5/day: blasphemy (DC 24), control weather

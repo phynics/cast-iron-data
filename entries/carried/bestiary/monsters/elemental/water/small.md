@@ -55,6 +55,7 @@ CMB: +3
 CMD: 13
 Feats: Power Attack
 Skills: Acrobatics +4, Escape Artist +4, Knowledge (planes) +1, Perception +4, Stealth +8, Swim +14
+Languages: Aquan
 :::
 
 ### Ecology

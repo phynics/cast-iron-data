@@ -28,7 +28,7 @@ special_qualities = "brain collection, strange knowledge"
 abilities = ["32", "18", "26", "23", "25", "21"]
 +++
 
-_A writhing forest of tendrils extends from one end of this chitincovered creature's body, while
+_A writhing forest of tendrils extends from one end of this chitin-covered creature's body, while
 from the other lashes a pincer-tipped tail. Six transparent blisters adorn its back, each containing
 a brain floating in thick green fluid._
 

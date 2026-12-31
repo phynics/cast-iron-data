@@ -110,8 +110,8 @@ Hidden away in deep caverns or under the shade of mangroves in isolated swamps, 
 songs while they dutifully tend to verdant colonies of mushrooms and fungi. Vaguely humanoid in
 form, sump stewards carry old tree trunks, rotting logs, or other large tools to help them tend and
 protect these colonies while they make their rounds. As they work, they sing low, thrumming tunes
-that echo throughout their domain. Sump stewards-who, despite their intelligence, have no name for
-themselves and only indifferently acknowledge the names given by other races-have long, spindly
+that echo throughout their domain. Sump stewards—who, despite their intelligence, have no name for
+themselves and only indifferently acknowledge the names given by other races—have long, spindly
 limbs that possess great strength. Their form consists of mosses and lichens, with vines wrapping
 their bodies and holding them together. Mushrooms sprout all over the sump steward's form, although
 two red mushrooms glow where eyes would be. Some sump stewards grow long beards made of interwoven

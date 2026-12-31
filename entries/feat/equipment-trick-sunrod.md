@@ -34,18 +34,17 @@ a new type of equipment. (These are listed as separate feats for reading conveni
 In addition to the feat, skill, or other requirement listed for each of these tricks, you must have
 the Equipment Trick (sunrod) feat to use a trick.
 
-> **[Flare](ref/spell/flare);** _(Craft \[alchemy\] 5 ranks or alchemist bomb class feature):_ As a
-> standard action, you can expend the remaining life of a [sunrod](ref/eq-misc/sunrod) (lit or
-> unlit) in an instant. Sighted creatures within a 20-foot-radius [burst](ref/misc/burst) of the
-> sunrod must succeed at a DC 15 Fortitude save or be [dazzled](ref/misc/dazzled) for 2d4 rounds.
-> Creatures with [light sensitivity](ref/umr/light-sensitivity) or
-> [light blindness](ref/umr/light-blindness) receive a -2 penalty on their saving throws.
-> Alternatively, as a full-round action, you can strike a creature with the sunrod or throw the
-> sunrod as a ranged attack with a range increment of 10 feet. When it strikes a hard surface, it
-> flares as describe above. Since you don't have to hit a specific target, you can simply aim at the
-> corner of particular 5-foot square. Treat the target corner as AC 5. If a creature is struck by
-> the sunrod and fails its Fortitude save, it is [blinded](ref/misc/blinded) for the first round of
-> its dazzled condition.
+> **Flare;** _(Craft \[alchemy\] 5 ranks or alchemist bomb class feature):_ As a standard action,
+> you can expend the remaining life of a [sunrod](ref/eq-misc/sunrod) (lit or unlit) in an instant.
+> Sighted creatures within a 20-foot-radius [burst](ref/misc/burst) of the sunrod must succeed at a
+> DC 15 Fortitude save or be [dazzled](ref/misc/dazzled) for 2d4 rounds. Creatures with
+> [light sensitivity](ref/umr/light-sensitivity) or [light blindness](ref/umr/light-blindness)
+> receive a -2 penalty on their saving throws. Alternatively, as a full-round action, you can strike
+> a creature with the sunrod or throw the sunrod as a ranged attack with a range increment of 10
+> feet. When it strikes a hard surface, it flares as describe above. Since you don't have to hit a
+> specific target, you can simply aim at the corner of particular 5-foot square. Treat the target
+> corner as AC 5. If a creature is struck by the sunrod and fails its Fortitude save, it is
+> [blinded](ref/misc/blinded) for the first round of its dazzled condition.
 >
 > **Fast Sunrod;** _([Quick Draw](ref/feat/quick-draw)):_ You can draw and light an easily
 > accessible sunrod from a pack as a swift action.

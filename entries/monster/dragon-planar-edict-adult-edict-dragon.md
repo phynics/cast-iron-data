@@ -71,7 +71,7 @@ Spec Att: breath weapon (100-foot line, 12d10 slashing damage, Reflex DC 27 half
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 7
 Concentration: +12
 3rd-level spells: 5/day: bestow curse (DC 18), dispel magic

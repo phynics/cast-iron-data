@@ -60,6 +60,7 @@ CMB: +22
 CMD: 41
 Feats: Blind-Fight, Combat Reflexes, Dodge, Improved InitiativeB, Iron Will, Mobility, Spring Attack, Weapon FinesseB, Wind Stance
 Skills: Acrobatics +23, Climb +20, Escape Artist +21, Intimidate +15, Knowledge (planes) +10, Perception +16
+Languages: Ignan
 :::
 
 ### Ecology

@@ -70,7 +70,7 @@ Spec Att: breath weapon (40-ft. cone, 6d10 negative energy, Reflex DC 21 half), 
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 4/day: sanctuary (DC 14), shield of faith

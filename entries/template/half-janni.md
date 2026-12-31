@@ -14,7 +14,7 @@ page = "27"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template:** inherited
 
 **Challenge rating:** +2
 

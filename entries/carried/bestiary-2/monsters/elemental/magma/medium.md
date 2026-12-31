@@ -57,6 +57,7 @@ CMB: +6
 CMD: 15
 Feats: Improved Initiative, Power Attack
 Skills: Knowledge (dungeoneering) +4, Perception +7, Stealth +6
+Languages: Ignan
 :::
 
 ### Ecology

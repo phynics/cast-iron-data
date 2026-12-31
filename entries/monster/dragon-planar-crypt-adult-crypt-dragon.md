@@ -73,7 +73,7 @@ Spec Att: breath weapon (50-ft. cone, 12d10 negative energy, Reflex DC 26 half),
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 7
 Concentration: +12
 3rd-level spells: 5/day: searing light, speak with dead (DC 18)

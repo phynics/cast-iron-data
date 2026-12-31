@@ -73,7 +73,7 @@ Spec Att: breath weapon (50-ft. cone, 12d10 sonic damage, Reflex DC 25 half), cr
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 7
 Concentration: +13
 3rd-level spells: 5/day: charm monster (DC 18), dispel magic

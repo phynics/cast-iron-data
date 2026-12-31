@@ -14,11 +14,9 @@ page = "288"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template:** acquired, simple
 
 **Challenge rating:** -1
-
-**Simple:** present
 
 Degenerate creatures are weaker than their ordinary cousins.
 

@@ -67,11 +67,11 @@ kind = "none"
 >
 > 1. **Push Toward Peace (Sp)** [know the enemy](ref/spell/know-the-enemy) 3/day,
 >   [enthrall](ref/spell/enthrall) 2/day, or [suggestion](ref/spell/suggestion) 1/day
-> 1. \*\*Restore Lost Learning (Su) \*\* The Keeper is an embodiment of a sacred text, and the
->   written word is of tremendous importance to you. You have a sacred connection to books and other
->   written records that allows you to commune with them, even when they have been irreparably
->   damaged. Given a fragment of a written or etched text, you can divine the missing portion of the
->   text at the rate of 100 words per day. Magical or cursed texts can resist this effect or return
+> 1. **Restore Lost Learning (Su)** The Keeper is an embodiment of a sacred text, and the written
+>   word is of tremendous importance to you. You have a sacred connection to books and other written
+>   records that allows you to commune with them, even when they have been irreparably damaged.
+>   Given a fragment of a written or etched text, you can divine the missing portion of the text at
+>   the rate of 100 words per day. Magical or cursed texts can resist this effect or return
 >   incomplete results at the GM's discretion.
 > 1. **Call the Keeper (Sp)** You both learn from and teach the finest of Gruhastha's scholars. Once
 >   per day as a standard action, you can summon a Keeper of Lore ([advanced](ref/template/advanced)

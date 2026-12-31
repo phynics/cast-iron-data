@@ -69,7 +69,7 @@ Spec Att: breath weapon (80-ft. line, 6d10 hellfire damage, Reflex DC 21 half), 
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 4/day: bane (DC 14), command (DC 14)

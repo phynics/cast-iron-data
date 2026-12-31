@@ -13,6 +13,9 @@ provenance = [
 kind = "none"
 +++
 
+Encounters with vampires can be as varied as a wandering group of hunting vampires or an established
+family that has been in residence for decades.
+
 ## False Family {#false-family}
 
 ::: statblock
@@ -62,6 +65,11 @@ Addle-minded brigand
 CR: 8
 :::
 
+When a vampire seducer throws a party, it is the talk of the town, and everyone hopes to be invited.
+The exotic pleasures are unforgettable. The vampire's herd works the party, ushering individuals
+away from the crowd to spend a few quiet moments with the vampire. Those partygoers return to the
+party feeling light headed, while the vampire feeds well that night.
+
 ### Vampire Seducer {#vampire-seducer}
 
 ::: paragraph statline
@@ -109,6 +117,10 @@ CR: 8
 ::: statblock
 CR: 12
 :::
+
+When several vampires are on the prowl for blood, they collectively call themselves a hunger of
+vampires. This group constantly tries to creatively one up each other in the ways they seduce and
+kill their victims. At least one vampire brings along a butler to ensure any other desires are met.
 
 ### Coffin Guard {#coffin-guard}
 

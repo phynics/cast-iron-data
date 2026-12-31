@@ -57,6 +57,7 @@ CMB: +2
 CMD: 15
 Feats: Flyby Attack, Improved InitiativeB, Weapon FinesseB
 Skills: Acrobatics +7, Escape Artist +7, Fly +17, Knowledge (planes) +1, Perception +4, Stealth +11
+Languages: Auran
 :::
 
 ### Ecology

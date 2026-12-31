@@ -1,7 +1,7 @@
 +++
 id = "ref/feat/unusual-heritage-dhampir"
 kind = "feat"
-title = "Unusual Heritage (Dhampir)"
+title = "Unusual Origin (Dhampir)"
 aon = "FeatDisplay.aspx?ItemName=Unusual%20Heritage%20%28Dhampir%29"
 source_ids = ["bastards-of-golarion"]
 provenance = [

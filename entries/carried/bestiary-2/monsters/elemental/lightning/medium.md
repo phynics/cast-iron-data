@@ -56,6 +56,7 @@ CMB: +6
 CMD: 21
 Feats: Dodge, Improved Initiative, Weapon FinesseB
 Skills: Acrobatics +11, Escape Artist +9, Fly +12, Knowledge (planes) +2, Perception +7
+Languages: Auran
 :::
 
 ### Ecology

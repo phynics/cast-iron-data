@@ -72,7 +72,7 @@ Spec Att: abyssal juggernaut, bleed 10, breath weapon (60-ft. cone, 20d10 acid, 
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 15
 Concentration: +23
 7th-level spells: 5/day: blasphemy (DC 25), destruction (DC 25)
