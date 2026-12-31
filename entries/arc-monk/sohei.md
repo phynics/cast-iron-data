@@ -92,3 +92,6 @@ additional group of weapons for every six levels after 6th, to a maximum of thre
 sohei may use flurry of blows and ki strike with any weapon in which he has weapon training. This
 ability replaces purity of body, diamond body, quivering palm, timeless body, and tongue of the sun
 and moon.
+
+A sohei can use flurry of blows while wearing light armor, but not medium or heavy armor. He does
+not gain his monk AC bonus when wearing armor.

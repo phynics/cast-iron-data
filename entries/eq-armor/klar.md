@@ -67,5 +67,5 @@ Weapon Group: [Blades, Heavy](ref/ability/weapon-groups#sec-heavy-blades); [Clos
 The traditional form of this tribal weapon is a short blade bound to the skull of a large horned
 lizard, but a skilled smith can craft one entirely out of metal. A traditional klar counts as a
 [light wooden shield](ref/eq-armor/light-wooden-shield) with
-[armor spikes](ref/eq-armorenh/armor-spikes); a metal klar counts as a
-[light steel shield](ref/eq-armor/light-steel-shield) with armor spikes.
+[shield spikes](ref/eq-armorenh/shield-spikes); a metal klar counts as a
+[light steel shield](ref/eq-armor/light-steel-shield) with shield spikes.

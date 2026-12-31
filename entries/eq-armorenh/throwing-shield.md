@@ -31,6 +31,6 @@ Weapon Group: [Thrown](ref/ability/weapon-groups#sec-thrown)
 :::
 
 This shield is designed for throwing and comes with specially designed straps allowing you to
-unclasp and throw it as a free action. Tower shields cannot be throwing shields. Neither a shield's
-enhancement bonus to AC nor its [shield spikes](ref/eq-armorenh/shield-spikes) apply to your attack
-or damage rolls.
+unclasp it as a free action in order to throw it; throwing it requires its own action. Tower shields
+cannot be throwing shields. Neither a shield's enhancement bonus to AC nor its
+[shield spikes](ref/eq-armorenh/shield-spikes) apply to your attack or damage rolls.

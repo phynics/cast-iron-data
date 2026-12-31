@@ -42,7 +42,8 @@ who are within 30 feet of the freebooter at the time she activates this ability.
 every 5 levels thereafter (10th, 15th, and 20th level), the bonus increases by 1.
 
 The freebooter's bane lasts until the target dies or the freebooter selects a new target. This
-ability replaces favored enemy.
+ability replaces favored enemy. A freebooter's quarry must be the target of her freebooter's bane,
+rather than a favored enemy.
 
 ## Freebooter's Bond (Ex) {#freebooter-s-bond}
 

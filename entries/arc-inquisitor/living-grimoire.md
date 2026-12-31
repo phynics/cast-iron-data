@@ -31,6 +31,7 @@ trades = [
   { replaces = "greater bane", feature = "greater-bane", by = ["blessed-script"] },
   { replaces = "second judgment", feature = "second-judgment", by = ["blessed-script"] },
   { replaces = "third judgment", feature = "third-judgment", by = ["blessed-script"] },
+  { replaces = "slayer", feature = "slayer", by = ["blessed-script"] },
   { replaces = "True judgment", feature = "true-judgment", by = ["word-of-god"] },
   { alters = "Orisons", feature = "orisons", by = ["spells"] },
   { alters = "spellcasting", feature = "spells", by = ["spells"] },
@@ -119,7 +120,7 @@ When the living grimoire uses these [spell-like abilities](ref/umr/spell-like-ab
 tattooed holy script associated with the spell-like ability glows as per _[light](ref/spell/light)_
 for a number of rounds equal to the spell's level.
 
-This ability replaces bane, greater bane, second judgment, and third judgment.
+This ability replaces bane, greater bane, second judgment, third judgment, and slayer.
 
 ## Word of God (Su) {#word-of-god}
 

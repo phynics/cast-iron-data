@@ -67,8 +67,13 @@ ability otherwise functions as the [bear shaman](ref/arc-druid/bear-shaman#totem
 
 ## Wild Shape (Su) {#wild-shape}
 
-At 6th level, an eagle shaman's wild shape ability functions at her druid level - 2. If she takes on
-the form of an eagle or roc, she instead uses her druid level + 2.
+An eagle shaman doesn't gain wild shape until 6th level. At 6th level, her wild shape ability
+functions at her druid level - 2. If she takes on the form of an eagle or roc, she instead uses her
+druid level + 2. She can use wild shape to take the form of a Medium eagle (as a Small
+[eagle](ref/monster/eagle) with the [giant](ref/template/giant) creature simple template) or a Huge
+roc (as a Gargantuan [roc](ref/monster/roc) with the [young](ref/template/young) creature simple
+template). The abilities of the assumed form are determined by the _beast shape_ spell that her wild
+shape functions as at her effective druid level. This ability replaces wild shape.
 
 ## Bonus Feat {#bonus-feat}
 

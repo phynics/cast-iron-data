@@ -596,7 +596,7 @@ veins.
 **Class:** inquisitor
 
 **Modifies or Replaces:** Monster Lore; Spellcasting; Cunning Initiative; Orisons; Judgment; Bane;
-Greater Bane; Second Judgment; Third Judgment; True Judgment
+Greater Bane; Second Judgment; Third Judgment; Slayer; True Judgment
 
 **Description:** The living grimoire literally wields the sacred word of his deity, using his holy
 tome to smite the foes of his god with divine might.

@@ -18,5 +18,5 @@ ability_type = "Su"
 
 A witch can soothe the wounds of those she touches. This acts as a
 _[cure light wounds](ref/spell/cure-light-wounds)_ spell, using the witch's caster level. Once a
-creature has benefited from the healing hex, it cannot benefit from it again for 24 hours. At 5th
-level, this hex acts like _[cure moderate wounds](ref/spell/cure-moderate-wounds)_.
+creature has been affected by the hex, it cannot be affected by it again for 24 hours. At 5th level,
+this hex acts like _[cure moderate wounds](ref/spell/cure-moderate-wounds)_.
