@@ -36,7 +36,7 @@ To qualify to become a spherewalker, a character must fulfill all of the followi
 
 **Deity:** [Desna](ref/faith/desna).\
 **Base Attack Bonus:** +5\
-**Skills:** 5 ranks in any two of the following skills: Climb, Knowledge (geography), Knowledge
+**Skills:** 2 ranks in any two of the following skills: Climb, Knowledge (geography), Knowledge
 (nature), Knowledge (religion), Perform, Ride, Survival, or Swim.\
 **Feats:** Martial Weapon Proficentcy ([starknife](ref/eq-weapon/starknife)), one of:
 ([Great Fortitude](ref/feat/great-fortitude), [Iron Will](ref/feat/iron-will), or
@@ -45,6 +45,9 @@ To qualify to become a spherewalker, a character must fulfill all of the followi
 [Self-Sufficient](ref/feat/self-sufficient)).\
 **Special:** A spherewalker-to-be must have journeyed far in his lifetime, visiting two locations
 sacred to Desna that are at least 200 miles apart.
+
+_The book was written for the 3.5 rules. Its rank requirements are 3 lower here, to fit the
+Pathfinder skill rules; the book prints 5 ranks._
 
 ### Class Skills
 

@@ -41,6 +41,10 @@ To qualify to become a justiciar, a character must fulfill all of the following 
 **Special:** A justiciar must be appointed by a lawful religious or secular authority, typically a
 governing official of higher rank than the character.
 
+_The book was written for the 3.5 rules. Its rank requirements are 3 lower here, to fit the
+Pathfinder skill rules; the book prints 4 ranks in Diplomacy, 8 in Knowledge (local) and 6 in total
+in the others._
+
 ### Class Skills
 
 The Justicar's class skills are [Appraise](ref/skill/appraise) (Int), [Bluff](ref/skill/bluff)
