@@ -30,5 +30,3 @@ must arrive in an open location on a surface capable of supporting it.
 
 The creature or object must appear within the spell's range, but it does not have to remain within
 the range.
-
-Find all Conjuration spells here (453 spells).

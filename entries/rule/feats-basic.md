@@ -14,28 +14,26 @@ page = "112"
 kind = "none"
 +++
 
-Some feats are general (1,614 feats), meaning that no special rules govern them as a group. Other
-subcategories of feats exist.
+Some feats are general, meaning that no special rules govern them as a group. Other subcategories of
+feats exist.
 
 ### Combat Feats
 
-Any feat designated as a combat feat (1,699 feats) can be selected as a fighter's bonus feat. This
-designation does not restrict characters of other classes from selecting these feats, assuming that
-they meet the prerequisites.
+Any feat designated as a combat feat can be selected as a fighter's bonus feat. This designation
+does not restrict characters of other classes from selecting these feats, assuming that they meet
+the prerequisites.
 
 ### Critical Feats
 
-Critical feats (28 feats) modify the effects of a critical hit by inflicting an additional condition
-on the victim of the critical hit. Characters without the
-[Critical Mastery](ref/feat/critical-mastery) feat can only apply the effects of one critical feat
-to an individual critical hit. Characters with multiple critical feats can decide which feat to
-apply after the critical hit has been confirmed.
+Critical feats modify the effects of a critical hit by inflicting an additional condition on the
+victim of the critical hit. Characters without the [Critical Mastery](ref/feat/critical-mastery)
+feat can only apply the effects of one critical feat to an individual critical hit. Characters with
+multiple critical feats can decide which feat to apply after the critical hit has been confirmed.
 
 ### Item Creation Feats
 
-An item creation feat (26 feats) lets a character create a magic item of a certain type. Regardless
-of the type of item each involves, the various item creation feats all have certain features in
-common.
+An item creation feat lets a character create a magic item of a certain type. Regardless of the type
+of item each involves, the various item creation feats all have certain features in common.
 
 **Raw Materials Cost:** The cost of creating a magic item equals half the base price of the item.
 
@@ -78,10 +76,9 @@ that fails by 5 or more results in a cursed item.
 
 As a spellcaster's knowledge of magic grows, he can learn to cast spells in ways slightly different
 from the norm. Preparing and casting a spell in such a way is harder than normal but, thanks to
-metamagic feats (85 feats), is at least possible. Spells modified by a metamagic feat use a spell
-slot higher than normal. This does not change the level of the spell, so the DC for saving throws
-against it does not go up. Metamagic feats do not affect
-[spell-like abilities](ref/umr/spell-like-abilities).
+metamagic feats, is at least possible. Spells modified by a metamagic feat use a spell slot higher
+than normal. This does not change the level of the spell, so the DC for saving throws against it
+does not go up. Metamagic feats do not affect [spell-like abilities](ref/umr/spell-like-abilities).
 
 **Wizards and Divine Spellcasters:** Wizards and divine spellcasters must prepare their spells in
 advance. During preparation, the character chooses which spells to prepare with metamagic feats (and

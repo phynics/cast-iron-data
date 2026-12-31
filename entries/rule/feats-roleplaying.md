@@ -36,11 +36,11 @@ made progress in the game across a number of sessions.
 
 **Sources:** Legacy of Fire Player's Guide pg 28\
 Inspired by a variety of video games and board games that utilize similar conventions, achievement
-feats (4 feats) require the cooperation of the player and the GM to make the transition into the
-world of pen-and-paper RPGs. Players who seek to qualify for an achievement feat should tell their
-GM early so he can begin noting the PC's progress toward the feat's requirement, or be aware that
-the player is tracking his character's accomplishments with this goal in mind. Although they require
-more bookkeeping to attain than typical feats, these feats are custom-designed to reward players of
+feats require the cooperation of the player and the GM to make the transition into the world of
+pen-and-paper RPGs. Players who seek to qualify for an achievement feat should tell their GM early
+so he can begin noting the PC's progress toward the feat's requirement, or be aware that the player
+is tracking his character's accomplishments with this goal in mind. Although they require more
+bookkeeping to attain than typical feats, these feats are custom-designed to reward players of
 Legacy of Fire and should help PCs feel like they've accomplished something pertinent to the
 campaign's goals. GMs who don't think achievement feats are for their game can ignore this section
 with no detriment to their campaign, but for those who do test them out, we'd love to hear your
@@ -49,27 +49,27 @@ stories and playtest experiences on our messageboards at pazio.com/traits.
 ### Alignment Feats
 
 **Sources:** Pathfinder Unchained pg 98\
-If you have at least 10 Hit Dice, you can take any alignment feat (9 feats) that matches your
-alignment. You cannot have more than one alignment feat at any time, but after changing alignment,
-when you reach a new character level, you can freely switch your alignment feat to your new
-alignment's feat. Most alignment feats have a Residual entry that allows you to benefit from some
-part of the feat even when you no longer meet the alignment prerequisite for the feat, usually
-aiding you in a small way to regain that alignment. Most alignment feats also allow you to store
+If you have at least 10 Hit Dice, you can take any alignment feat that matches your alignment. You
+cannot have more than one alignment feat at any time, but after changing alignment, when you reach a
+new character level, you can freely switch your alignment feat to your new alignment's feat. Most
+alignment feats have a Residual entry that allows you to benefit from some part of the feat even
+when you no longer meet the alignment prerequisite for the feat, usually aiding you in a small way
+to regain that alignment. Most alignment feats also allow you to store
 [affirmations](ref/rule/shifts-and-affirmations) for later use. If you shift alignment and no longer
 have the ability to store affirmations, any affirmations stored by that feat are lost.
 
 ### Faction Feats
 
 **Sources:** Faction Guide pg 55\
-Any character who meets the prerequisites for these feats (17 feats) may select them, though some
-require specialized training only available from certain [factions](ref/rule/factions).
+Any character who meets the prerequisites for these feats may select them, though some require
+specialized training only available from certain [factions](ref/rule/factions).
 
 ### Damnation Feats
 
 **Sources:** Champions of Corruption pg 18\
 Damnation feats represent a bargain the character has made with some dark power, granting the
-character great power at the cost of her eternal soul. Damnation feats (4 feats) are distinct from
-more common feats in three ways.
+character great power at the cost of her eternal soul. Damnation feats are distinct from more common
+feats in three ways.
 
 **Damned:** A character with a damnation feat is damned (see below). This is likely a permanent
 condition, but might be avoided through redemption.
@@ -120,17 +120,17 @@ alignment shifts one more step toward the alignment of whatever creature serves 
 
 **Sources:** Plane-Hopper's Handbook pg 22\
 The courts of the [Eldest](ref/rule/the-eldest) have many fanciful titles, and the strange logic of
-the fey means bearing one of them can grant a creature unusual powers. These feats (4 feats)
-represent the metaphysical weight of gaining a title from a fey patron. Generally, titles are
-available only to creatures with the fey creature type (most frequently
-[gathlains](ref/race/gathlain)), but loyal and particularly impressive servants of the Eldest can
-court the favor of the fey with audacious deeds, and are sometimes rewarded by being made peers.
+the fey means bearing one of them can grant a creature unusual powers. These feats represent the
+metaphysical weight of gaining a title from a fey patron. Generally, titles are available only to
+creatures with the fey creature type (most frequently [gathlains](ref/race/gathlain)), but loyal and
+particularly impressive servants of the Eldest can court the favor of the fey with audacious deeds,
+and are sometimes rewarded by being made peers.
 
 ### Story Feats
 
-A story feat (76 feats) reflects a goal - often an all-consuming one - that shapes your life. Each
-story feat incorporates a trigger event (which comes from either a campaign occurrence or your
-background), an immediate benefit, a goal, and a further benefit for achieving that goal.
+A story feat reflects a goal - often an all-consuming one - that shapes your life. Each story feat
+incorporates a trigger event (which comes from either a campaign occurrence or your background), an
+immediate benefit, a goal, and a further benefit for achieving that goal.
 
 Story feats are marked with the **Story** keyword. Each feat has at least two possible
 prerequisites, representing conditions most likely met during play or a background that fits the

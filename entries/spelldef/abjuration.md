@@ -27,5 +27,3 @@ with the Perception skill drops by 4.
 If an abjuration creates a barrier that keeps certain types of creatures at bay, that barrier cannot
 be used to push away those creatures. If you force the barrier against such a creature, you feel a
 discernible pressure against the barrier. If you continue to apply pressure, you end the spell.
-
-Find all Abjuration spells here (315 spells).
