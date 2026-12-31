@@ -33,8 +33,8 @@ in a number of ways, from searing pain to limbs physically wrenched in agonizing
 delivers this damage in a different way, but the damage done always bypasses any
 [damage reduction](ref/rule/damage-reduction), resistance, or immunity to damage that the host might
 possess. If the host fails to resist this ability, it takes 1d6 points of damage for every 2 Hit
-Dice the fiend possesses. If it makes the Fortitude save, the painful spasms only sicken the host for
-1 round.
+Dice the fiend possesses. If it makes the Fortitude save, the painful spasms only sicken the host
+for 1 round.
 
 ### Elusive Presence (3 Or 1 PP)
 

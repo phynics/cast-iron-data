@@ -167,12 +167,11 @@ Dice, a +4 bonus to three ability scores, and has a CR of 22-24. The akvan princ
 the following sets of abilities, depending on what type of genies it hunts.
 
 > **Crumbling Earth:** A [shaitan](ref/monster/genie-shaitan)-hunting akvan prince shatters the
-> strongest stone. It gains the stone glide ability of a shaitan,
-> [tremorsense](ref/umr/tremorsense) 100 feet, and a burrow speed of 100 feet, and its natural
-> attacks are treated as adamantine for the purposes of overcoming
-> [damage reduction](ref/rule/damage-reduction). It also gains the following spell-like abilities:
-> 3/day—[quickened](ref/feat/quicken-spell-like-ability) [stone shape](ref/spell/stone-shape),
-> [transmute mud to rock](ref/spell/transmute-mud-to-rock),
+> strongest stone. It gains the stone glide ability of a shaitan, [tremorsense](ref/umr/tremorsense)
+> 100 feet, and a burrow speed of 100 feet, and its natural attacks are treated as adamantine for
+> the purposes of overcoming [damage reduction](ref/rule/damage-reduction). It also gains the
+> following spell-like abilities: 3/day—[quickened](ref/feat/quicken-spell-like-ability)
+> [stone shape](ref/spell/stone-shape), [transmute mud to rock](ref/spell/transmute-mud-to-rock),
 > [transmute rock to mud](ref/spell/transmute-rock-to-mud), [wish](ref/spell/wish).
 >
 > **Dying Ember:** An [efreet](ref/monster/genie-efreeti)-hating akvan prince holds dominion over

@@ -47,10 +47,10 @@ stole it; when the owners caught up to the elves, they battled, and in the confu
 was lost. Since that time the hobgoblins have been their own masters and the names of the being or
 beings who thought up their creation have been lost. Over the centuries the staff has appeared,
 usually in the hands of someone wanting to create a new slave race (such as the supposedly-extinct
-zhug, born of halfling stock) or to inflict a particularly cruel punishment on an enemy (such as when
-Bandit King Anfax used it to transform his enemy's army into catfish in the middle of a hot summer
-battle), and the Three Generations War in the River Kingdoms resulted in it changing hands at least
-four times between opposing parties.
+zhug, born of halfling stock) or to inflict a particularly cruel punishment on an enemy (such as
+when Bandit King Anfax used it to transform his enemy's army into catfish in the middle of a hot
+summer battle), and the Three Generations War in the River Kingdoms resulted in it changing hands at
+least four times between opposing parties.
 
 The staff initially appears to be a fully-charged
 [staff of transmutation](ref/magic-staff/staff-of-transmutation). With the proper command word, once
