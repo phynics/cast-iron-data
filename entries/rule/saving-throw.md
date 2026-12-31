@@ -82,3 +82,5 @@ magical, it does not get a saving throw. It simply is dealt the appropriate dama
 |8th|Magic clothing|
 |9th|Magic jewelry (including rings)|
 |10th|Anything else|
+
+\* In order of most likely to least likely to be affected.

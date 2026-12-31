@@ -133,7 +133,7 @@ When you use a sunder weapon, you get a +2 bonus on Combat Maneuver Checks to su
 You can use any weapon to make [trip](ref/rule/trip) attacks, but if you are tripped during your own
 trip attempt, you can drop a trip weapon to avoid being tripped. If the weapon has any other bonuses
 that apply during a trip attempt, those bonuses also apply during [drag](ref/rule/drag) and
-[reposition](ref/rule/reposition) combat maneuvers.
+[reposition](ref/rule/reposition) combat maneuvers (_Paizo Blog_, combat maneuvers with weapons).
 
 ::: entry-link
 target = "ref/rule/improvised-weapon-special-features"

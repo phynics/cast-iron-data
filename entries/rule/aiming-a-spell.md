@@ -63,6 +63,8 @@ If a ray spell deals damage, you can score a critical hit just as if it were a w
 threatens a critical hit on a natural roll of 20 and deals double damage on a successful critical
 hit.
 
+**Spread:** Some effects, notably clouds and fogs, spread out from a point of origin, which must be a grid intersection. The effect can extend around corners and into areas that you can't see. Figure distance by actual distance traveled, taking into account turns the spell effect takes. When determining distance for spread effects, count around walls, not through them. As with movement, do not trace diagonals across corners. You must designate the point of origin for such an effect, but you need not have line of effect (see below) to all portions of the effect.
+
 ### Area
 
 Some spells affect an area. Sometimes a spell description specifies a specially defined area, but
@@ -108,13 +110,7 @@ origin the spell's effect extends.
 An **emanation** spell functions like a burst spell, except that the effect continues to radiate
 from the point of origin for the duration of the spell. Most emanations are cones or spheres.
 
-A **spread** spell, often a cloud or fog spell, extends out like an emanation but can turn corners.
-You select a grid intersection, and the spell spreads out a given distance in all directions. The
-effect can extend around corners and into areas that you can't see. Figure distance by actual
-distance traveled, taking into account turns the spell effect takes. When determining distance for
-spread effects, count around walls, not through them. As with movement, do not trace diagonals
-across corners. You must designate the point of origin for such an effect, but you need not have
-line of effect (see below) to all portions of the effect.
+A **spread** spell extends out like a burst but can turn corners. You select the point of origin, and the spell spreads out a given distance in all directions. Figure the area the spell effect fills by taking into account any turns the spell effect takes.
 
 ### Cone, Cylinder, Line, Sphere
 

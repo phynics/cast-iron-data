@@ -115,11 +115,13 @@ They are usually sold in jars, bottles, or waxed-cloth packets.
 |5 cp|One pound of coffee beans, sugar, or masonry stone; twenty pounds of coal|
 |1 sp|One pound of iron|
 |5 sp|One pound of garlic, mint, mustard, oregano, tobacco, copper; one square yard of thin leather|
-|1 gp|One pound of allspice, basil, cinnamon, cloves, dill, honey, maple syrup, nutmeg, rosemary, or glass; one goat|
+|1 gp|One pound of allspice, basil, cinnamon, dill, honey, maple syrup, nutmeg, rosemary, or glass; one goat|
 |2 gp|One pound of chilies, cardamom, cumin, fennel, ginger, pepper, vanilla; one beaver pelt; one sheep|
 |3 gp|One pig; fox pelt; mink pelt; one square yard of thick leather|
 |4 gp|One square yard of linen; ermine pelt|
 |5 gp|One pound of salt, marble, or silver; seal pelt|
+|6 gp|One pound or one square yard of wool|
+|8 gp|One pound or one square yard of cotton|
 |10 gp|One square yard of silk; one cow; one pound of chocolate or darkwood|
 |15 gp|One pound of saffron or cloves, or one ox|
 |50 gp|One pound of gold or cold iron|

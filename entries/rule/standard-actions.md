@@ -26,7 +26,7 @@ actions.
 |Aid another|Maybe^[2](ref/rule/standard-actions#footnote-2)^|
 |Cast a spell (1 standard action casting time)|Yes|
 |Channel energy|No|
-|Concentration to maintain an active spell|No|
+|Concentrate to maintain an active spell|No|
 |Dismiss a spell|No|
 |Draw a hidden weapon (see [Sleight of Hand](ref/skill/sleight-of-hand))|No|
 |Drink a potion or apply an oil|Yes|

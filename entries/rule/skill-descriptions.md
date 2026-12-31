@@ -75,19 +75,19 @@ this skill (for skills that are designated "Trained Only").
 |[Heal](ref/skill/heal)|Yes|Wis|–|–|C|C|–|–|C|C|–|–|–|C|–|C|C|–|C|–|–|–|C|–|–|–|C|C|C|–|C|–|C|–|–|–|C|C|–|–|–|C|
 |[Intimidate](ref/skill/intimidate)|Yes|Cha|C|C|–|–|C|C|–|C|C|C|–|–|C|C|C|C|–|–|–|C|C|–|C|C|C|C|–|C|C|C|C|C|C|C|C|C|C|–|C|C|
 |[Knowledge (Arcana)](ref/skill/knowledge-arcana)|No|Int|–|C|C|–|–|–|–|–|–|C|C|C|–|–|C|C|–|–|C|–|C|C|C|–|–|C|–|C|–|–|–|–|–|–|–|C|C|C|C|C|
-|[Knowledge (Dungeoneering)](ref/skill/knowledge-dungeoneering)|No|Int|–|C|–|–|C|–|–|C|C|–|C|–|–|–|C|C|–|–|C|C|–|C|–|C|–|C|–|C|C|–|–|–|–|–|–|–|C|–|C|C|
+|[Knowledge (Dungeoneering)](ref/skill/knowledge-dungeoneering)|No|Int|–|C|–|–|C|–|–|C|C|–|C|–|–|–|C|C|–|–|C|C|–|C|–|C|C|C|–|C|C|–|–|–|–|–|–|–|C|–|C|C|
 |[Knowledge (Engineering)](ref/skill/knowledge-engineering)|No|Int|–|C|–|–|C|–|–|–|–|–|C|–|–|C|–|–|–|–|C|C|–|C|–|–|–|C|–|C|–|–|C|–|–|–|–|–|–|C|C|C|
 |[Knowledge (Geography)](ref/skill/knowledge-geography)|No|Int|–|C|–|C|–|–|–|C|–|–|C|–|–|–|–|–|–|–|C|–|–|C|–|–|C|C|–|C|C|–|–|–|–|–|–|–|–|–|C|C|
 |[Knowledge (History)](ref/skill/knowledge-history)|No|Int|–|C|C|–|–|C|–|–|–|–|C|–|–|–|–|–|C|–|C|–|C|C|–|–|–|C|–|C|–|–|–|–|–|–|–|–|C|C|C|C|
 |[Knowledge (Local)](ref/skill/knowledge-local)|No|Int|–|C|–|–|–|–|–|–|C|–|C|–|–|C|–|–|–|–|C|C|–|C|–|C|–|C|–|C|C|C|–|–|C|–|–|–|C|–|C|C|
-|[Knowledge (Nature)](ref/skill/knowledge-nature)|No|Int|C|C|–|C|–|–|–|–|–|–|C|C|–|–|C|–|–|C|C|–|C|C|–|–|C|C|C|C|–|–|–|–|–|–|–|–|–|–|C|C|
+|[Knowledge (Nature)](ref/skill/knowledge-nature)|No|Int|C|C|–|C|–|–|–|C|–|–|C|C|–|–|C|–|–|C|C|–|C|C|–|–|C|C|C|C|–|–|–|–|–|–|–|–|–|–|C|C|
 |[Knowledge (Nobility)](ref/skill/knowledge-nobility)|No|Int|–|C|C|–|–|–|C|–|–|–|C|–|–|–|–|–|–|–|C|C|–|C|–|–|–|C|–|C|–|C|–|–|C|–|–|–|C|–|C|C|
 |[Knowledge (Planes)](ref/skill/knowledge-planes)|No|Int|–|C|C|–|–|–|–|–|–|–|C|–|–|–|C|C|C|–|C|–|C|C|–|–|–|C|C|C|–|–|–|–|–|–|–|C|–|C|C|C|
 |[Knowledge (Religion)](ref/skill/knowledge-religion)|No|Int|–|C|C|–|–|C|C|–|–|–|C|–|–|–|C|–|C|–|C|–|–|C|–|–|–|C|C|C|–|–|C|C|–|–|–|C|C|C|C|C|
 |[Linguistics](ref/skill/linguistics)|No|Int|–|C|C|–|–|–|–|–|C|–|C|–|–|–|–|–|–|–|C|–|–|C|–|–|–|C|–|C|–|–|–|–|C|–|–|C|C|C|C|C|
 |[Perception](ref/skill/perception)|Yes|Wis|C|C|–|C|–|C|–|C|C|–|–|C|–|C|C|–|–|C|–|C|–|–|C|C|C|C|–|C|C|C|–|–|C|–|C|C|C|C|C|–|
-|[Perform (any)](ref/skill/perform-any)|Yes|Cha|–|C|–|–|–|C|–|–|C|–|–|–|–|–|–|–|–|–|–|C|–|–|–|–|–|C|–|–|–|C|–|–|C|–|–|C|C|–|–|–|
-|[Profession (any)](ref/skill/profession-any)|No|Wis|–|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|–|C|C|C|C|–|C|C|C|C|C|C|C|C|C|C|C|C|
+|[Perform (any)](ref/skill/perform-any)|Yes|Cha|–|C|–|–|–|C|–|–|C|–|–|–|–|–|–|–|–|–|–|C|–|–|–|–|–|C|–|C|–|C|–|–|C|–|–|C|C|–|–|–|
+|[Profession (any)](ref/skill/profession-any)|No|Wis|–|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|–|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|C|
 |[Ride](ref/skill/ride)|Yes|Dex\*|C|–|–|C|C|C|C|C|–|–|–|–|C|C|C|C|–|C|C|C|–|–|C|C|C|–|C|C|C|C|C|C|–|C|–|–|–|–|–|–|
 |[Sense Motive](ref/skill/sense-motive)|Yes|Wis|–|C|C|–|–|C|C|–|C|–|–|–|C|–|C|–|C|–|–|C|–|–|–|C|–|C|–|C|C|C|C|C|C|C|–|C|C|C|C|C|
 |[Sleight of Hand](ref/skill/sleight-of-hand)|No|Dex\*|–|C|–|–|–|–|–|–|C|–|–|C|–|C|–|–|–|–|–|C|–|–|–|–|–|C|–|–|–|C|–|–|C|–|–|–|C|C|–|–|
@@ -99,3 +99,5 @@ this skill (for skills that are designated "Trained Only").
 
 **C** indicates that the class treats this skill as a class skill.\
 **\*** indicates that armor check penalties may apply.
+
+The columns after Wiz are classes from later books.
