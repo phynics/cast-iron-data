@@ -39,6 +39,9 @@ restored only through a [limited wish](ref/spell/limited-wish), [miracle](ref/sp
 [remove curse](ref/spell/remove-curse), or [wish](ref/spell/wish) spell; **Cure** 2 consecutive
 saves
 
+The DC of the Craft (alchemy) check to brew a necrotoxin is 5 higher than the poison's Fortitude DC
+due to the temperamental process of its creation.
+
 ### Construction
 
 ::: statblock

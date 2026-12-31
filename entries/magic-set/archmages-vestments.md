@@ -50,3 +50,7 @@ one additional 4th-level spell slot for one arcane spellcasting class you have l
 
 **Five-Item Benefit:** While you are wearing and wielding all five pieces of this set, you gain one
 additional 5th-level spell slot for one arcane spellcasting class you have levels in.
+
+Set bonuses are cumulative; for example, a character who wears four pieces of a set gains the listed
+benefits for having two, three, and four of the items. If a set modifies a class feature or ability,
+the wearer must have this class feature or ability to gain this benefit.

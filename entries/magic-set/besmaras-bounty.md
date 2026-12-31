@@ -50,3 +50,7 @@ a +10-foot enhancement bonus to your swim speed if you have one.
 
 **Five-Item Benefit:** While you are wearing and wielding all five pieces of this set, the
 enhancement bonus to your swim speed (if any) increases to +20.
+
+Set bonuses are cumulative; for example, a character who wears four pieces of a set gains the listed
+benefits for having two, three, and four of the items. If a set modifies a class feature or ability,
+the wearer must have this class feature or ability to gain this benefit.

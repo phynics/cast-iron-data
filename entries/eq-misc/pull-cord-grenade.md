@@ -37,3 +37,7 @@ Type: mechanical; Perception DC 15; Disable Device DC 15
 Trigger: touch; Reset none
 Effect: explosion (2d6 bludgeoning damage and 1d6 fire damage); Reflex DC 15 half; multiple targets (all targets within 10 feet)
 :::
+
+By doubling the price of a mobile trap, the creator can increase its Perception DC, Disable Device
+DC, or attack bonus by 5, or increase its Reflex save DC by 3. Portable traps can be set up in 10
+minutes with a successful DC 15 Craft (traps) or DC 17 Disable Device check.

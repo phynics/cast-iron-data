@@ -45,3 +45,7 @@ level.
 character level - 4. You can only use this ability on yourself in 1-minute increments and not an any
 animal companion you may have. The animal focus class feature you gain from this equipment set is
 separate of that from any other source.
+
+Set bonuses are cumulative; for example, a character who wears four pieces of a set gains the listed
+benefits for having two, three, and four of the items. If a set modifies a class feature or ability,
+the wearer must have this class feature or ability to gain this benefit.
