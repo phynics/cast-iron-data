@@ -44,7 +44,8 @@ Weight: —
 
 #### Description
 
-+2 enhancement bonus to Intelligence.
++2 enhancement bonus to Intelligence. This stone has one skill associated with it, as a +2 headband
+of vast intelligence.
 
 #### Resonance
 

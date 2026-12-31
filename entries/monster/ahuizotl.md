@@ -78,7 +78,7 @@ Ability scores: Str 20, Dex 17, Con 17, Int 9, Wis 14, Cha 16
 Base attack bonus: +8
 Combat maneuver bonus: +14 (+18 grapple)
 Combat maneuver defense: 27 (31 vs. trip)
-Feats: Blinding Critical^B^, Combat Reflexes, Improved Critical^B\|claw^, Improved Initiative, Skill Focus (Stealth), Stand Still
+Feats: Blinding Critical^B^, Combat Reflexes, Improved Critical^B^ (claw), Improved Initiative, Skill Focus (Stealth), Stand Still
 Skills: Bluff +9, Stealth +9, Swim +20
 Racial Modifiers: +6 Bluff
 Languages: Common

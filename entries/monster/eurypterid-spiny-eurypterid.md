@@ -77,7 +77,7 @@ Ability scores: Str 26, Dex 9, Con 20, Int -, Wis 13, Cha 2
 Base attack bonus: +9
 Combat maneuver bonus: +19
 Combat maneuver defense: 28
-Feats: Improved Critical^B\|claw^, Improved Initiative^B^
+Feats: Improved Critical^B^ (claw), Improved Initiative^B^
 Skills: Swim +16
 Special qualities: [amphibious](ref/umr/amphibious)
 :::

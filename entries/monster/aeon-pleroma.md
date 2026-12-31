@@ -89,7 +89,7 @@ Concentration: +30
 7th-level spells: blasphemy (DC 27), destruction (DC 27), dictum (DC 27), holy word (DC 27), word of chaos (DC 27)
 6th-level spells: banishment (DC 26), forbiddance (DC 26), geas, legend lore, repulsion (DC 26), veil (DC 26)
 5th-level spells: contact other plane, dispel chaos (DC 25), dispel evil (DC 25), dispel good (DC 25), dispel law (DC 25), teleport
-4th-level spells: chaos hammer (DC 24), holy smite (DC 24), order's wrath (DC 21), restoration, scrying (DC 24), unholy blight (DC 24)
+4th-level spells: chaos hammer (DC 24), holy smite (DC 24), order's wrath (DC 24), restoration, scrying (DC 24), unholy blight (DC 24)
 3rd-level spells: clairaudience/clairvoyance, magic circle against chaos, magic circle against evil, magic circle against good, magic circle against law, suggestion (DC 23)
 2nd-level spells: align weapon, detect thoughts (DC 22), enthrall (DC 22), make whole, see invisibility, undetectable alignment, zone of truth (DC 22)
 1st-level spells: detect chaos, detect evil, detect good, detect law, identify, magic aura, true strike

@@ -97,7 +97,7 @@ Treasure: None
 
 **Frequency:** 1/round for 6 rounds
 
-**Effect:** visions
+**Effect:** 1d3 Wisdom damage plus visions
 
 **Cure:** 2 consecutive saves
 
