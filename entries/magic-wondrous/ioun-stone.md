@@ -177,7 +177,7 @@ the stone's curse.
 |[Nacreous Gray Sphere](ref/magic-ioun/nacreous-gray-sphere)|Cracked|Protects against one type of ability damage from aging|3400 gp|
 |[Pearly White Spindle](ref/magic-ioun/pearly-white-spindle)|Cracked|Regenerate 1 point of damage per hour|3400 gp|
 |[Clear Spindle](ref/magic-ioun/clear-spindle)|Normal|Sustains creature without food or water|4000 gp|
-|[Dusty Rose Prism](ref/magic-ioun/dusty-rose-prism)|Flawed|+1 insight bonus to AC, -2 penalty to Constitution|4000 gp|
+|[Dusty Rose Prism](ref/magic-ioun/dusty-rose-prism)|Flawed|+1 insight bonus to AC, -2 penalty to Strength|4000 gp|
 |[Pale Green Prism](ref/magic-ioun/pale-green-prism)|Cracked|+1 competence bonus on attack rolls or saving throws|4000 gp|
 |[Western Star](ref/magic-ioun/western-star)|Normal|Grants disguise self|4000 gp|
 |[Dusty Rose Prism](ref/magic-ioun/dusty-rose-prism)|Normal|+1 insight bonus to AC|5000 gp|
