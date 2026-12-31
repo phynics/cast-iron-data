@@ -26,3 +26,6 @@ Construction\: Skill: Craft (pottery) or Craft (sculptures) DC 14
 Construction\: Cost: 10,000 gp
 Construction\: Requirements: Craft Construct, animate objects, cat's grace, geas/quest, keen edge, creator must be caster level 9th
 :::
+
+A terra-cotta soldier's body is made from 600 pounds of clay, fired with rare and magical glazes
+worth 500 gp.

@@ -26,3 +26,5 @@ Construction\: Skill: Craft (stonemasonry) DC 30
 Construction\: Cost: 170,000 gp
 Construction\: Requirements: Craft Construct, Mythic Crafter, mythic rank or tier 8, antimagic field, magnificent mansion, make whole, wall of stone, wish
 :::
+
+The body of a stone colossus costs 40,000 gp.

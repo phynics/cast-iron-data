@@ -26,3 +26,7 @@ Construction\: Skill: Craft (sculptures) DC 20
 Construction\: Cost: 23,500 gp.
 Construction\: Requirements: Craft Construct, bull's strength, endure elements, creator must be CL 12th
 :::
+
+A tophet's hollow body is made of 3,000 pounds of iron or steel forged in heats comparable to those
+found in active volcanoes worth 2,000 gp. Tophets can be made of other metals as well, such as
+bronze or cold iron.

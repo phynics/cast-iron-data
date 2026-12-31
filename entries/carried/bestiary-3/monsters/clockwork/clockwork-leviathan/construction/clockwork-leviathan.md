@@ -21,6 +21,9 @@ Price: 130,000 gp
 
 ## CONSTRUCTION {#construction}
 
+When creating these clockworks, great care must be taken to waterproof their components. The creator
+must start with crafted clockwork pieces worth 10,000 gp.
+
 ::: paragraph statline
 **Requirements** Craft Construct, freedom of movement, geas/quest, heat metal, and limited wish,
 creator must be at least caster level 12th

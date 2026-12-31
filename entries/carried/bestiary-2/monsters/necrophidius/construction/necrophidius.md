@@ -26,3 +26,6 @@ Construction\: Skill: Craft (sculpture) or Heal DC 15
 Construction\: Cost: 4,250 gp
 Construction\: Requirements: Craft Construct, cat's grace, daze monster, geas/quest, ghoul touch, creator must be caster level 7th
 :::
+
+A necrophidius's body consists of a human skull and the skeletal remains of a constrictor snake, all
+treated with rare oils and powders worth 1,000 gp.

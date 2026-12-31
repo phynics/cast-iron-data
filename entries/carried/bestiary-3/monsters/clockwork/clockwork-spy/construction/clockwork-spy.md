@@ -21,6 +21,9 @@ Price: 1,250 gp
 
 ## CONSTRUCTION {#construction}
 
+These delicate constructs are full of small parts and difficult to construct. The creator must start
+with crafted clockwork pieces worth 250 gp.
+
 ::: paragraph statline
 **Requirements** Craft Construct, geas/quest and ghost sound, creator must be at least caster level
 12th

@@ -21,6 +21,8 @@ Price: 7,500 gp (13,500 for an intelligent servant)
 
 ## CONSTRUCTION {#construction}
 
+The creator of a clockwork servant must start with crafted clockwork pieces worth 500 gp.
+
 ::: paragraph statline
 **Requirements** Craft Construct, geas/quest and make whole, creator must be at least caster level
 12th

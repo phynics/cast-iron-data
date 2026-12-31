@@ -26,3 +26,5 @@ Construction\: Skill: Craft (blacksmithing) DC 30
 Construction\: Cost: 300,000 gp
 Construction\: Requirements: Craft Construct, Mythic Crafter, mythic tier or rank 8, antimagic field, cloudkill, meteor swarm, rusting grasp, wall of iron, wish
 :::
+
+The body of an iron colossus is constructed from hundreds of tons of iron, costing 100,000 gp.

@@ -26,3 +26,6 @@ Construction\: Skill: Craft (carpentry) DC 17
 Construction\: Cost: 8,800 gp
 Construction\: Requirements: Craft Construct, alarm, animate objects, cat's grace, geas/quest, limited wish, creator must be caster level 12th
 :::
+
+The pieces of a wood golem are assembled from blocks of fine wood and sprinkled with rare powders
+and crushed herbs worth at least 300 gp.

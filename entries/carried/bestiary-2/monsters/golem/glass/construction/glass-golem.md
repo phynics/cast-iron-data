@@ -26,3 +26,6 @@ Construction\: Skill: Craft (sculptures) DC 17
 Construction\: Cost: 17,000 gp (glass golem); 20,200 gp (stained glass golem)
 Construction\: Requirements: Craft Construct, animate objects, flame strike, geas/quest, spell turning, creator must be caster level 10th
 :::
+
+A glass golem's body is made from 2,500 pounds of glass mixed with special salts and rare minerals
+worth 1,000 gp.

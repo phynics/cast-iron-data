@@ -26,3 +26,6 @@ Construction\: Skill: Craft (sculptures) or Craft (pottery) DC 16
 Construction\: Cost: 21,500 gp
 Construction\: Requirements: Craft Construct, animate objects, bless, commune, prayer, resurrection, creator must be caster level 11th
 :::
+
+A clay golem's body must be sculpted from a single block of clay weighing at least 1,000 pounds,
+treated with rare oils and powders worth 1,500 gp.

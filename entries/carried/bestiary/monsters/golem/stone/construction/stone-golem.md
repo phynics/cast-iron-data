@@ -26,3 +26,6 @@ Construction\: Skill: Craft (sculpture) or Craft (stonemasonry) DC 19
 Construction\: Cost: 55,000 gp
 Construction\: Requirements: Craft Construct, antimagic field, geas/quest, limited wish, symbol of stunning, creator must be caster level 14th
 :::
+
+A stone golem's body is chiseled from a single block of hard stone, such as granite, weighing at
+least 3,000 pounds. The stone must be of exceptional quality, and costs 5,000 gp.

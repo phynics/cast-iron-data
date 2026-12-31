@@ -21,6 +21,9 @@ Price: 300,000 gp
 
 ## CONSTRUCTION {#construction}
 
+The clockwork goliath is one of the most difficult of its kind to create. The creator must start
+with crafted clockwork pieces worth 20,000 gp.
+
 ::: paragraph statline
 **Requirements** Craft Construct, Gunsmithing (Ultimate Combat 103), animate objects, geas/quest,
 and limited wish, creator must be at least caster level 18th

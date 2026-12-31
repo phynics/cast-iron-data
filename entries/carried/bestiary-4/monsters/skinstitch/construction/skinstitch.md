@@ -18,3 +18,5 @@ caster_level = "8th"
 CL: 8th
 Price: 6,500 gp
 :::
+
+A skinstitch's body is made from leather and cloth costing at least 500 gp.

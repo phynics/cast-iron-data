@@ -26,3 +26,6 @@ Construction\: Skill: Craft (clockwork) DC 20
 Construction\: Cost: 162,500 gp
 Construction\: Requirements: Craft Construct, animate objects, geas/quest, and limited wish, creator must be at least CL 18th
 :::
+
+The clockwork dragon is a masterpiece of clockwork construction and is exceptionally difficult to
+create. The creator must begin with crafted clockwork pieces worth 25,000 gp.
