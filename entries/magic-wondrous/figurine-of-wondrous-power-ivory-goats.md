@@ -288,6 +288,6 @@ _[animate objects](ref/spell/animate-objects)_, [invisibility](ref/spell/invisib
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [animate objects](ref/spell/animate-objects), additional spells, see text
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [animate objects](ref/spell/animate-objects)
 Cost: 10,500 gp
 :::

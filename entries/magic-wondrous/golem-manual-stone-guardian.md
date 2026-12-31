@@ -23,14 +23,14 @@ price = "44,000 gp"
 weight = "5 lbs."
 slot = "none"
 aura = "strong abjuration and enchantment"
-caster_level = "varies"
+caster_level = "14th"
 +++
 
 ## Golem Manuals
 
 ::: statblock
 Aura: strong abjuration and enchantment
-CL: varies
+CL: 14th
 Slot: none
 Price: 44,000 gp
 Weight: 5 lbs.
