@@ -124,3 +124,7 @@ feats.
 You can instead retrain your [arcane school](ref/ability/arcane-schools) (including changing to or
 from a universalist). Doing so replaces your school's bonus spell slots and school powers. This
 training takes 5 days for every school power you lose from changing schools.
+
+### Other Classes
+
+Ultimate Campaign gives no retraining rules for classes that were published after it.

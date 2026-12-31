@@ -82,3 +82,7 @@ any other class, the training takes only 3 days. This allows an NPC soldier to b
 warrior and eventually become an officer who is a single-classed fighter, and for a younger
 character to start out with one commoner or expert level and become a 1st-level adventurer with a PC
 class when he reaches adulthood (see [Young Characters](ref/rule/young-characters)).
+
+### Other Classes
+
+Ultimate Campaign lists no retraining synergies for classes that were published after it.
