@@ -65,7 +65,7 @@ Melee: quarterstaff -1 (1d6-1)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Adept Spells Prepared"
 Caster level: 1
 Concentration: +3
 1st-level spells: command (DC 13)

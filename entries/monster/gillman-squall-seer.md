@@ -69,7 +69,7 @@ Spec Att: bardic performance 31 rounds/day (move action; [dirge of doom](ref/per
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 10
 Concentration: +13
 4th-level spells: 1/day: legend lore, shadow conjuration (DC 17)

@@ -82,7 +82,7 @@ Per day: 3/day: align weapon, death knell (DC 12), ray of enfeeblement (DC 12)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Magus Spells Prepared"
 Caster level: 7
 Concentration: +11
 3rd-level spells: dispel magic, haste

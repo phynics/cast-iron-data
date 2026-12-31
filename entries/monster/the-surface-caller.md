@@ -81,7 +81,7 @@ Per day: 1/day: dancing lights, darkness, faerie fire
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 4
 Concentration: +7, spell failure chance 25%
 2nd-level spells: 4/day: alter self

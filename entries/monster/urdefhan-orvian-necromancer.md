@@ -80,7 +80,7 @@ Per day: 3/day: align weapon, death knell (DC 16), ray of enfeeblement (DC 16)\
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Necromancer Spells Prepared"
 Caster level: 11
 Concentration: +16
 6th-level spells: eyebite (DC 23), globe of invulnerability

@@ -79,7 +79,7 @@ Per day: 1/day: enlarge person (self only) (DC 9), invisibility (self only)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Warpriest Spells Prepared"
 Caster level: 11
 Concentration: +14
 4th-level spells: divine power, freedom of movement

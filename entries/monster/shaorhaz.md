@@ -93,7 +93,7 @@ Other: 9 rounds/day: discern lies
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Inquisitor Spells Known"
 Caster level: 9
 Concentration: +18
 3rd-level spells: 5/day: cure serious wounds, dimensional anchor, seek thoughts (DC 22), speak with dead (DC 22)

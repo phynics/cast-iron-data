@@ -98,7 +98,7 @@ Per day: 3/day: shadow conjuration (DC 22), shadow evocation (DC 23)\
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 15
 Concentration: +20
 8th-level spells: demand^D^ (DC 23), rift of ruin (DC 23)

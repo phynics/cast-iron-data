@@ -68,7 +68,7 @@ Spec Att: captivating song, favored enemy (evil outsiders +2, humans +4)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 4
 Concentration: +6
 2nd-level spells: wind wall

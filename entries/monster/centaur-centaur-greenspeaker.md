@@ -70,7 +70,7 @@ Spec Att: channel positive energy (3/day, DC 13, 1d6), hex (ward)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Shaman Spells Prepared"
 Caster level: 2
 Concentration: +6
 1st-level spells: detect undead^S^, entangle (DC 15), goodberry, sleep (DC 15)

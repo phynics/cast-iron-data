@@ -81,7 +81,7 @@ Per day: 3/day: align weapon, darkness, death knell (DC 17), poison, ray of enfe
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Warpriest Spells Prepared"
 Caster level: 12
 Concentration: +19
 4th-level spells: dismissal (DC 21), divine power, inflict critical wounds (DC 21), summon monster IV

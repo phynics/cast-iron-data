@@ -68,7 +68,7 @@ Spec Att: bardic performance 23 rounds/day ([countersong](ref/performance/counte
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 6
 Concentration: +9
 2nd-level spells: 4/day: cure moderate wounds, detect thoughts (DC 15), invisibility, suggestion (DC 15)

@@ -80,7 +80,7 @@ Per day: 1/day: detect thoughts (DC 14)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 2
 Concentration: +3
 1st-level spells: 5/day: charm person (DC 12), mind thrust I (DC 12), true strike

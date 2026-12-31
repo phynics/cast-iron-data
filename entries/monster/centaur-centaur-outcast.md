@@ -68,7 +68,7 @@ Spec Att: hand of the apprentice (7/day)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Wizard Spells Prepared"
 Caster level: 7
 Concentration: +11
 4th-level spells: charm monster (DC 18), summon monster IV

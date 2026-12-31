@@ -78,7 +78,7 @@ Per day: 3/day: charm person (DC 16), deep slumber (DC 18), tree stride\
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 3
 Concentration: +7
 2nd-level spells: barkskin, lesser restoration, summon swarm

@@ -80,7 +80,7 @@ Per day: 3/day: chaos hammer (DC 18)\
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 6
 Concentration: +10
 3rd-level spells: 3/day: lightning bolt (DC 16)

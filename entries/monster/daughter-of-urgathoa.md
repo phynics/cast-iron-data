@@ -76,7 +76,7 @@ Constant: desecrate (centered on self)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 6
 Concentration: +9
 3rd-level spells: bestow curse (DC 16), contagion (DC 16), dispel magic^D^, inflict serious wounds (DC 16)

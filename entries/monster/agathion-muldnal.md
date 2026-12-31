@@ -79,7 +79,7 @@ Per day: 3/day: create pit (DC 13)\
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 4
 Concentration: +9
 2nd-level spells: control vermin (DC 17), soften earth and stone, summon swarm

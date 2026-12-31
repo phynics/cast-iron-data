@@ -84,7 +84,7 @@ Per day: 3/day: dominate monster (creatures with wings only)\
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 5/day: destruction (DC 24), insanity (DC 24), mass cure serious wounds, refuge, reverse gravity

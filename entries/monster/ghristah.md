@@ -71,7 +71,7 @@ Spec Att: wild shape 2/day
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Hunter Spells Known"
 Caster level: 7
 Concentration: +8
 3rd-level spells: 1/day: poison (DC 14), stone shape, summon nature's ally III

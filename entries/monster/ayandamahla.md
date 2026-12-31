@@ -81,7 +81,7 @@ Per day: 1/day: dominate person (DC 29), summon (level 3, 1 babau 50%)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 20
 Concentration: +34
 6th-level spells: 8/day: mass charm monster (DC 30), geas/quest, irresistible dance, project image (DC 30), veil (DC 30)

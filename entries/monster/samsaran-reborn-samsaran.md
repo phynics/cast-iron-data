@@ -66,7 +66,7 @@ Melee: nine-ring broadsword +0 (1d8/×3)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Occultist Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 2/day: disguise self, shocking grasp

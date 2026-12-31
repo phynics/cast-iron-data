@@ -68,7 +68,7 @@ Space: 15
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 11
 Concentration: +14
 5th-level spells: 4/day: commune with nature, telekinesis

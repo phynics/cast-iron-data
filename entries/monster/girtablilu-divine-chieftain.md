@@ -76,7 +76,7 @@ Per day: 1/day: summon nature's ally V (1d3 giant scorpions)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 10
 Concentration: +15
 5th-level spells: baleful polymorph (DC 20), commune with nature^D^, cure critical wounds, stoneskin

@@ -77,7 +77,7 @@ Per day: 2/day: ghoul touch\
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 15
 Concentration: +26
 8th-level spells: fire storm^M^ (DC 29), mind blank^D^ (already cast), unholy aura
@@ -93,7 +93,7 @@ Domains: Undead, Thought
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 15
 Concentration: +25
 7th-level spells: 5/day: finger of death^M^ (DC 29), power word blind, prismatic spray^M^

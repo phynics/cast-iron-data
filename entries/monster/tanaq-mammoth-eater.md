@@ -74,7 +74,7 @@ Spec Att: rock throwing (140 ft.), wild shape 4/day
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 10
 Concentration: +15
 5th-level spells: aspect of the wolf^D^, baleful polymorph (DC 20), control winds (DC 20), snake staff

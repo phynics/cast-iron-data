@@ -66,7 +66,7 @@ Spec Att: corrupting touch
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 10
 Concentration: +17
 4th-level spells: 2/day: dimension door, greater invisibility

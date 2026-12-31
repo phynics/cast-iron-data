@@ -78,7 +78,7 @@ Per week: atonement
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 15
 Concentration: +21
 7th-level spells: 4/day: greater arcane sight, vision

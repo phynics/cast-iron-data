@@ -79,7 +79,7 @@ Constant: diagnose disease, true seeing
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 12
 Concentration: +32
 6th-level spells: 4/day: disintegrate (DC 21)

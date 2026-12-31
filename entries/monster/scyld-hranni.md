@@ -83,7 +83,7 @@ Per day: 2/day: control weather, levitate\
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 13
 Concentration: +23
 7th-level spells: elemental body IV^D^ (water only), holy word (DC 27), waves of ecstasy (DC 27)

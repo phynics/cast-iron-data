@@ -71,7 +71,7 @@ Spec Att: constrict (1d8+1), favored enemy (humans +2, monstrous humanoids +4), 
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 2
 Concentration: +3
 1st-level spells: entangle (DC 12), pass without trace

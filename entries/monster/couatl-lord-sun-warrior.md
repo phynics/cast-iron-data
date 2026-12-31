@@ -77,7 +77,7 @@ Per year: wish (CL 20th)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 12
 Concentration: +18
 6th-level spells: 4/day: chain lightning (DC 22)

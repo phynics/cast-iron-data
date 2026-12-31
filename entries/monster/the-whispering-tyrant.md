@@ -74,7 +74,7 @@ Spec Att: animate touch, channel negative energy (DC 29, 16/day), immediate coun
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Necromancer Spells Prepared"
 Caster level: 20
 Concentration: +39
 9th-level spells: energy drain (DC 36), foresight, mage's disjunction^M^, meteor swarm^M^ (DC 32), time stop^M^, wail of the banshee (DC 36), wish^M^

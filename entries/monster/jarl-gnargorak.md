@@ -74,7 +74,7 @@ Spec Att: favored enemy (animals +4, evil outsiders +2, humans +4), fight on, in
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 9
 Concentration: +13
 3rd-level spells: fickle winds, water walk

@@ -71,7 +71,7 @@ Spec Att: swallow whole (5d6 acid damage, AC 16, 13 hp)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 10
 Concentration: +15
 5th-level spells: greater command (DC 20), mass inflict light wounds (DC 20), scrying (DC 20)

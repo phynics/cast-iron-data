@@ -75,7 +75,7 @@ Per day: 7/day: touch of chaos, vision of madness (+/-2)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 4
 Concentration: +8
 2nd-level spells: align weapon^D^ (chaos only), hold person (DC 16), resist energy, spiritual weapon
