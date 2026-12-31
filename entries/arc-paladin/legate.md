@@ -27,6 +27,10 @@ trades = [
 ]
 +++
 
+The following archetypes represent members of seven such armor traditions that originate with
+specific groups, but have since become common enough that characters can take them without being
+members of the associated organizations.
+
 The first legates in the Inner Sea region were ambassadors from Holomog, a celestial-worshiping
 confederation in southern Garund. Though they hold to the same strict paladin code, legates present
 themselves not as armed crusaders, but as peaceful envoys and advisors, bringing wisdom garnered

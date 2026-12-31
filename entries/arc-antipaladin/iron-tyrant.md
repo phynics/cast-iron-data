@@ -34,6 +34,10 @@ trades = [
 ]
 +++
 
+The following archetypes represent members of seven such armor traditions that originate with
+specific groups, but have since become common enough that characters can take them without being
+members of the associated organizations.
+
 Covered from head to toe in blackened armor decorated with grotesque shapes and bristling with
 spikes, iron tyrants make an unmistakable impression on the battlefield. These antipaladins' armor
 is an outward symbol of their inner power, and they are rarely seen without it. Iron tyrants seek

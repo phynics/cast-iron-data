@@ -29,3 +29,6 @@ proficiency with light or heavy shields.\
 throw, you can expend a use of an attack of opportunity to attempt the aid another action to improve
 your ally's Reflex save. Your ally gains a +2 bonus to all Reflex saves while adjacent to you until
 the beginning of your next turn.
+
+These styles can be used only while wielding a shield that satisfies the feat's shield proficiency
+prerequisite.
