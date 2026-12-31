@@ -132,4 +132,5 @@ this veneration.
 
 A norn stands 14 feet tall and weighs 800 pounds.
 
-_Sources differ on the norn's immunities: Bestiary 3 prints cold, energy drain and negative energy, the Archives of Nethys cold with death ward for the rest._
+_Sources differ on the norn's immunities: Bestiary 3 prints cold, energy drain and negative energy,
+the Archives of Nethys cold with death ward for the rest._
