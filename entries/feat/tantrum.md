@@ -23,3 +23,7 @@ opponents are apt to dismiss you as a threat.\
 **Prerequisites:** Bluff 1 rank, rage class feature, [gnome](ref/race/gnome).\
 **Benefit:** You may use the Bluff skill to [feint](ref/rule/feint) while raging. The effect of the
 feint lasts only until the first time you hit the target.
+
+Since this feat involves a gnome using their innate flair for conversation, magical effects which
+temporarily improve Bluff checks, such as [glibness](ref/spell/glibness), cannot modify its checks.
+Its effects are mind-affecting and language-dependent.

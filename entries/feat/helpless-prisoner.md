@@ -30,3 +30,7 @@ a +5 bonus on your next [Escape Artist](ref/skill/escape-artist) check.\
 Sense Motive check to resist this ability. If it succeeds, it does something to make your bindings
 even more secure and less comfortable, giving you a -5 penalty on all Escape Artist checks made in
 those particular bonds.
+
+Since this feat involves a gnome using their innate flair for conversation, magical effects which
+temporarily improve Bluff checks, such as [glibness](ref/spell/glibness), cannot modify its checks.
+Its effects are mind-affecting and language-dependent.
