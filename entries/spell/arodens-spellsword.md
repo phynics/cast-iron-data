@@ -51,6 +51,8 @@ Spell resistance: yes (harmless) (object)
 Effect: one melee weapon sized appropriately for you
 :::
 
+Clerics and warpriests of [Iomedae](ref/faith/iomedae) and [Milani](ref/faith/milani) can prepare this spell as a 3rd-level spell.
+
 When you cast this spell on a weapon, you cause an extradimensional space to open within the weapon.
 As part of the casting, you can insert a single magic rod or magic staff into the weapon's
 extradimensional space, after which the space closes. For the spell's duration, a character wielding
