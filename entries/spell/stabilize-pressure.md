@@ -26,6 +26,7 @@ levels = [
   { class = "Psychic", level = 2 },
   { class = "Ranger", level = 2 },
   { class = "Shaman", level = 2 },
+  { class = "Summoner", level = 2 },
   { class = "Unchained Summoner", level = 2 },
   { class = "Warpriest", level = 2 },
 ]
@@ -44,7 +45,7 @@ summary = { text = "Adjust a creature to its current pressure at once. It does n
 ::: statblock
 title = "Spell statistics"
 School: abjuration
-Level: 2: Alchemist, Bloodrager, Cleric, Druid, Hunter, Investigator, Oracle, Paladin, Psychic, Ranger, Shaman, Unchained Summoner, Warpriest
+Level: 2: Alchemist, Bloodrager, Cleric, Druid, Hunter, Investigator, Oracle, Paladin, Psychic, Ranger, Shaman, Summoner, Unchained Summoner, Warpriest
 Casting time: 1 standard action
 Components: V, S, M (a piece of shell)
 Range: touch
@@ -56,3 +57,6 @@ Target: creature touched
 
 You instantly stabilize the target's pressure, causing it to adjust to its current pressure all at
 once. This doesn't help it readjust to future pressure changes.
+
+Sources differ on the level: the book lists the paladin and only the unchained summoner, the
+Archives of Nethys both summoners and no paladin.

@@ -24,6 +24,7 @@ levels = [
   { class = "Occultist", level = 3 },
   { class = "Oracle", level = 4 },
   { class = "Psychic", level = 4 },
+  { class = "Ranger", level = 4 },
   { class = "Shaman", level = 4 },
   { class = "Warpriest", level = 4 },
   { class = "Witch", level = 4 },
@@ -45,7 +46,7 @@ title = "Spell statistics"
 School: transmutation
 Level: 2: Antipaladin, Medium\
 3: Occultist\
-4: Cleric, Druid, Hunter, Oracle, Psychic, Shaman, Warpriest, Witch
+4: Cleric, Druid, Hunter, Oracle, Psychic, Ranger, Shaman, Warpriest, Witch
 Casting time: 1 standard action
 Components: V, S, M (a dirty scrap of a good priest's raiment)
 Range: touch
@@ -67,3 +68,5 @@ drain. Only [greater restoration](ref/spell/restoration-greater), [miracle](ref/
 [wish](ref/spell/wish) can remove this decrease. A single casting of greater restoration removes one
 decrease of sanity from casting [borrow corruption](ref/spell/borrow-corruption), while a casting of
 miracle or wish removes them all.
+
+Sources differ on the level: the book gives the ranger no level, the Archives of Nethys 4.

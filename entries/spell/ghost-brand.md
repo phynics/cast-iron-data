@@ -22,7 +22,7 @@ levels = [
   { class = "Spiritualist", level = 4 },
   { class = "Witch", level = 4 },
 ]
-casting_time = "10 minutes"
+casting_time = "1 standard action"
 components = "V, S, M (a branding iron and a strip of white silk worth 10 gp)"
 range = "touch"
 effects = [
@@ -39,7 +39,7 @@ title = "Spell statistics"
 School: transmutation
 Level: 3: Occultist\
 4: Bard, Skald, Spiritualist, Witch
-Casting time: 10 minutes
+Casting time: 1 standard action
 Components: V, S, M (a branding iron and a strip of white silk worth 10 gp)
 Range: touch
 Duration: 1 day/level (D)

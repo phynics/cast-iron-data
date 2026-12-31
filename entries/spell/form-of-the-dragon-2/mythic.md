@@ -30,3 +30,6 @@ breath weapon damage increases by 2d8. All of the dragon form's natural attacks 
 _Augmented (3rd):_ If you expend two uses of mythic power, the ability score bonuses increase by an
 additional 2. During each casting of the spell, you can revert to your normal form or back to your
 dragon form without ending the spell a number of times equal to your tier.
+
+Sources differ on the breath weapon: the book raises its damage to 10d6, the Archives of Nethys by
+2d8.

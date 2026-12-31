@@ -23,6 +23,7 @@ levels = [
   { class = "Psychic", level = 2 },
   { class = "Skald", level = 2 },
   { class = "Sorcerer", level = 3 },
+  { class = "Witch", level = 3 },
   { class = "Wizard", level = 3 },
 ]
 casting_time = "1 immediate action"
@@ -41,7 +42,7 @@ summary = { text = "Blame someone else for your action.", publication = "ultimat
 title = "Spell statistics"
 School: enchantment
 Level: 2: Bard, Mesmerist, Psychic, Skald\
-3: Arcanist, Sorcerer, Wizard
+3: Arcanist, Sorcerer, Witch, Wizard
 Casting time: 1 immediate action
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
@@ -59,3 +60,5 @@ instead cast this spell immediately after a failed Bluff, Diplomacy, or Intimida
 the target of that check to believe that a different creature you designate within spell range was
 responsible for the content of that failed check. Using the spell in these ways doesn't compel the
 target to undertake a specific action in response to its belief of where the blame lies.
+
+Sources differ on the level: the book gives the witch no level, the Archives of Nethys 3.
