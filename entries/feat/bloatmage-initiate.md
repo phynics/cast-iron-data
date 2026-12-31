@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "city-of-strangers"
-page = "41"
+page = "42"
 [[sources]]
 publication = "pathfinder-12-crown-of-fangs"
 page = "32"

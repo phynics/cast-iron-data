@@ -37,10 +37,11 @@ must attempt saving throws against all mind-affecting effects (including benefic
 ones). In addition, before the user makes a melee attack with an unarmed strike or a monk weapon,
 she can spend up to 4 ki points to declare an empty strike. The user gains a profane bonus on the
 attack roll and weapon damage roll equal to twice the number of ki points spent, and the attack
-ignores 2 points of [hardness](ref/umr/hardness) or [damage reduction](ref/rule/damage-reduction)
-for each ki point spent. When used with [Stunning Fist](ref/feat/stunning-fist) or similar feats, an
-empty strike also increases the DC of that effect by the number of ki points spent. A user without a
-ki pool, or one who is not lawful evil, gains no benefit from an asura meditation mat.
+ignores 2 points of [hardness](ref/rule/breaking-things#sec-smashing-an-object) or
+[damage reduction](ref/rule/damage-reduction) for each ki point spent. When used with
+[Stunning Fist](ref/feat/stunning-fist) or similar feats, an empty strike also increases the DC of
+that effect by the number of ki points spent. A user without a ki pool, or one who is not lawful
+evil, gains no benefit from an asura meditation mat.
 
 ### Construction
 

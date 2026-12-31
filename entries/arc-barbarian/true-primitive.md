@@ -68,9 +68,10 @@ granting the true primitive a +1 morale bonus on saving throws. Furthermore, if 
 fragile property, once per day, the true primitive can chose not to have the armor break on the
 confirmation of a critical hit made against her. Every five levels beyond 3rd, a true primitive can
 use an additional trophy fetish. Multiple trophy fetishes can be attached to the same armor or
-weapon; their effects stack. A trophy fetish can be sundered ([hardness](ref/umr/hardness) 5, 1 hit
-point) but is not damaged by area attacks or attacks that do not specifically target it. It has no
-effect if attached to other types of weapons or armor. This ability replaces trap sense.
+weapon; their effects stack. A trophy fetish can be sundered
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, 1 hit point) but is not damaged by
+area attacks or attacks that do not specifically target it. It has no effect if attached to other
+types of weapons or armor. This ability replaces trap sense.
 
 ## Rage Powers {#rage-powers}
 

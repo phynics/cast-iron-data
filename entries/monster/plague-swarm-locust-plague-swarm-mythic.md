@@ -105,7 +105,8 @@ one attended magic item worn or carried by each creature damaged by the swarm. E
 can affect only one magic item per creature, even with its dual initiative. If a creature possesses
 more than one attended magic item, use the table for items affected by magical attacks to Rulebook
 determine which magic item the swarm targets. The locusts' powerful jaws count as adamantine for the
-purpose of bypassing DR and bypass all [hardness](ref/umr/hardness) less than 20.
+purpose of bypassing DR and bypass all [hardness](ref/rule/breaking-things#sec-smashing-an-object)
+less than 20.
 
 **Reform (Su)** A locust plague swarm is truly destroyed only if it devours a good-aligned minor
 artifact or holy relic.

@@ -34,17 +34,18 @@ motion to be successful - such as producing an item, making an attack, casting a
 the character must spend 1 minute and succeed at this check.
 
 As for the coffin itself, a normal casket is probably of similar quality to a good wooden door or
-treasure chest, which would mean it has a [hardness](ref/umr/hardness) of 5 and 15 hit points. As
-soon as the coffin is broken, though, things get much worse for the character who was buried alive.
-According to the rules on cave-ins and collapses, characters take 1d6 points of nonlethal damage per
-minute while buried. If such a character falls unconscious, he must succeed at a DC 15 Constitution
-check each minute. If he fails this check, he takes 1d6 points of lethal damage each minute until
-freed or dead. Thus, a GM might rule that a character can attempt a DC 20 Strength check every
-minute. If the character succeeds, he manages to clear enough dirt to drag himself upward 1 foot. At
-that rate, then, it would require six successful Strength checks for a character to dig himself free
-from a coffin buried 6 feet underground. This, of course, assumes that loose dirt covers the coffin.
-Other substances, like rocks or metal slabs, would make such a dig far more difficult, at the least,
-if not outright impossible.
+treasure chest, which would mean it has a
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 and 15 hit points. As soon as the
+coffin is broken, though, things get much worse for the character who was buried alive. According to
+the rules on cave-ins and collapses, characters take 1d6 points of nonlethal damage per minute while
+buried. If such a character falls unconscious, he must succeed at a DC 15 Constitution check each
+minute. If he fails this check, he takes 1d6 points of lethal damage each minute until freed or
+dead. Thus, a GM might rule that a character can attempt a DC 20 Strength check every minute. If the
+character succeeds, he manages to clear enough dirt to drag himself upward 1 foot. At that rate,
+then, it would require six successful Strength checks for a character to dig himself free from a
+coffin buried 6 feet underground. This, of course, assumes that loose dirt covers the coffin. Other
+substances, like rocks or metal slabs, would make such a dig far more difficult, at the least, if
+not outright impossible.
 
 **Horror Considerations:** The experience of being buried alive can be all the worse if a character
 isn't alone. Tiny or smaller creatures would not have their movement restricted in a coffin

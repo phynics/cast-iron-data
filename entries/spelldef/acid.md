@@ -14,7 +14,7 @@ page = "137"
 kind = "none"
 +++
 
-## Acid (spell discriptor)
+## Acid
 
 Acid effects deal damage with chemical reactions rather than cold, electricity, heat, or vibration.
 This descriptor includes both actual acids and their chemical opposites, called bases or alkalines

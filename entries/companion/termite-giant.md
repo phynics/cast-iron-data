@@ -43,5 +43,5 @@ Size: Medium
 AC: +3 natural armor
 Attack: bite (1d8 plus 1d6 acid)
 Ability Scores: Str +4, Dex -2, Con +2
-Special Attacks: gnaw (bite attack ignores [hardness](ref/umr/hardness) of 5 or less)
+Special Attacks: gnaw (bite attack ignores [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 or less)
 :::

@@ -99,9 +99,9 @@ Languages: Common, Sylvan, Undercommon (can't speak); [telepathy](ref/umr/telepa
 
 **Obliteration Ray (Su)** As a swift action, a mothman elder can fire a ray of devastating energy as
 a ranged touch attack that deals 8d6 points of damage (or 8d8 points of damage against an object,
-automatically bypassing [hardness](ref/umr/hardness)). This attack deals either acid, cold,
-electricity, or fire damage, as chosen by the mothman elder at the start of its turn. This attack
-has a range of 180 feet with no range increment.
+automatically bypassing [hardness](ref/rule/breaking-things#sec-smashing-an-object)). This attack
+deals either acid, cold, electricity, or fire damage, as chosen by the mothman elder at the start of
+its turn. This attack has a range of 180 feet with no range increment.
 
 **Warp Elements (Su)** A mothman elder's presence distorts the perceptions of those around it, to
 the point that they believe it is either suddenly swelteringly hot or numbingly cold. Any creature

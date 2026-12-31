@@ -52,5 +52,6 @@ Target: you
 :::
 
 Your cape, cloak, or shawl stiffens and maintains its shape even if removed. A sculpted cape has
-[hardness](ref/umr/hardness) 2 and a number of hit points equal to your caster level, and it can
-support 1 pound of weight per caster level. An unworn sculpted cape can provide cover.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 2 and a number of hit points equal to
+your caster level, and it can support 1 pound of weight per caster level. An unworn sculpted cape
+can provide cover.

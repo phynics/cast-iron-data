@@ -25,3 +25,9 @@ Cure: 2 consecutive saves
 :::
 
 The save DC is Constitution-based.
+
+If a hypnalis poisons an ethereal creature while on the Ethereal Plane (including creatures under
+the effects of spells or effects that grant etherealness such as
+[ethereal jaunt](ref/spell/ethereal-jaunt)), the creature is immediately forced onto the Material
+Plane and takes the specified Constitution damage. Creatures on the Material Plane are affected by
+this poison as normal.

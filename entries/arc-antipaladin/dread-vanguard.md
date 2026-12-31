@@ -42,8 +42,9 @@ corruption ability per day. As a standard action, he can spend a use of his touc
 ability to manifest the darkness in his soul as an area of flickering shadows with a 30-foot radius
 centered on him. These shadows don't affect visibility. The antipaladin and all allies in the area
 gain a +1 morale bonus to AC and on attack rolls, damage rolls, and saving throws against fear, and
-also ignore the first 5 points of [hardness](ref/umr/hardness) when attacking unattended inanimate
-objects. This lasts for 1 minute, as long as the dread vanguard is conscious.
+also ignore the first 5 points of [hardness](ref/rule/breaking-things#sec-smashing-an-object) when
+attacking unattended inanimate objects. This lasts for 1 minute, as long as the dread vanguard is
+conscious.
 
 At 8th level, the aura grants [fast healing](ref/umr/fast-healing) 3 to the dread vanguard as well
 as to his allies while they remain within it. Additionally, while this aura is active, the

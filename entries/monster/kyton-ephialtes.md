@@ -112,10 +112,10 @@ grappled by the chains become subject to the kyton's pull ability. A kyton canno
 weapon again while it is grappling or pulling creatures with its breath weapon chains. Otherwise, it
 may use the breath weapon once every 1d4 rounds. The save DC is Constitution-based.
 
-An ephialtes kyton's chains ([hardness](ref/umr/hardness) 10, hp 10, Break DC 26) can be broken, or
-attacked by making a sunder attempt. If the chain is currently grappling a target, the attacker
-gains a +4 circumstance bonus on the CMB check to sunder. Severing a chain deals no damage to a
-kyton.
+An ephialtes kyton's chains ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, hp 10,
+Break DC 26) can be broken, or attacked by making a sunder attempt. If the chain is currently
+grappling a target, the attacker gains a +4 circumstance bonus on the CMB check to sunder. Severing
+a chain deals no damage to a kyton.
 
 **Chain Armor (Ex)** The chains that adorn an ephialtes kyton grant it a +8 armor bonus, but are not
 treated as armor for the purpose of arcane spell failure, armor check penalties, maximum Dexterity,
@@ -135,9 +135,9 @@ an adjacent creature grappled by the kyton's breath weapon chains to the chains 
 giving the target the pinned condition while the kyton deals with remaining foes. The kyton does not
 retain the grappled condition while pinning such creatures. Pinned victims can free themselves with
 a combat maneuver check to break the pin or an Escape Artist check. Other creatures can attempt to
-free pinned victims by making a sunder attempt ([hardness](ref/umr/hardness) 10, hp 10). An
-ephialtes kyton may entrap 1 Large, 2 Medium, 8 Small, 32 Tiny, or 128 Diminutive or smaller
-opponents.
+free pinned victims by making a sunder attempt
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, hp 10). An ephialtes kyton may
+entrap 1 Large, 2 Medium, 8 Small, 32 Tiny, or 128 Diminutive or smaller opponents.
 
 **Pull (Ex)** An ephialtes kyton has a +4 racial bonus on CMB checks made using its pull special
 attack.

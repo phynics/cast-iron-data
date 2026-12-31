@@ -133,7 +133,7 @@ At 13th level, as a standard action, a geomancer can expend 3 points of mental f
 terrain to fashion a solid wall of the surrounding terrain, no matter its actual composition. This
 functions as per _[wall of stone](ref/spell/wall-of-stone)_, using the geomancer's occultist level
 as his caster level. By expending an extra point of generic mental focus, he can increase the
-[hardness](ref/umr/hardness) of the wall to 10 and give it an extra 5 hit points per inch of
-thickness.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of the wall to 10 and give it an extra 5
+hit points per inch of thickness.
 
 This replaces the focus power gained at 13th level.

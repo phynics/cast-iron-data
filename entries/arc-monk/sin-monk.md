@@ -64,7 +64,7 @@ The maximum number of hit points he regains increases to 4 at 10th level and 6 a
 The sin monk's attacks count as being either cold iron or silver (sin monk's choice) for the purpose
 of overcoming DR. At 10th level, he adds adamantine to the list of materials he can choose to have
 his attacks count as being for the purpose of overcoming DR. At 16th level, the sin monk's attacks
-also ignore [hardness](ref/umr/hardness).
+also ignore [hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 ### Lust {#lust}
 

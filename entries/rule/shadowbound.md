@@ -167,8 +167,9 @@ creature touched this way takes 1 point of ability drain to the ability score of
 it succeeds at a Fortitude save. Creatures immune to magical aging are immune to this touch attack.
 
 **Stain:** Any clothing or gear you wear or carry seems strangely faded and timeworn as long as you
-wear or carry it. Treat such items' [hardness](ref/umr/hardness) as half the normal amount. You take
-a -4 penalty on saving throws to protect items in your possession from damage or destruction.
+wear or carry it. Treat such items' [hardness](ref/rule/breaking-things#sec-smashing-an-object) as
+half the normal amount. You take a -4 penalty on saving throws to protect items in your possession
+from damage or destruction.
 
 **Weaver of Lies**
 

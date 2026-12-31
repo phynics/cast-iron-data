@@ -79,9 +79,9 @@ use an emerald worth at least 1,000 gp as a material component while casting thi
 standard action once during its duration, you can affect any creature bound by these restraints as
 per dimensional anchor with a duration of 1 minute per caster level. If you are 18th level or higher
 and use an emerald worth at least 1,000 gp as a material component while casting this spell, the
-restraints' [hardness](ref/umr/hardness) increases to 30, they have 60 hit points, and they can't be
-broken with a successful Strength check. (The emerald must be worth at least 2,000 gp if you also
-wish to use the dimensional anchor effect described earlier.)
+restraints' [hardness](ref/rule/breaking-things#sec-smashing-an-object) increases to 30, they have
+60 hit points, and they can't be broken with a successful Strength check. (The emerald must be worth
+at least 2,000 gp if you also wish to use the dimensional anchor effect described earlier.)
 
 If you cast this spell before the duration of a previous casting has lapsed, you can create a new
 set of restraints or reset the previous spell's duration. If you used an expensive material

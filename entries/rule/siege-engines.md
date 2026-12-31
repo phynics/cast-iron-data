@@ -21,14 +21,15 @@ _Also see [here](ref/rule/siege-engines-uc) for updated rules on siege engines._
 
 Siege engines are treated as difficult devices if someone tries to disable them using Disable
 Device. This takes 2d4 rounds and requires a DC 20 Disable Device check. Siege engines are typically
-made out of wood and have an AC of 3 (-5 Dex, -2 size), a [Hardness](ref/umr/hardness) of 5, and 80
-hit points. Siege engines made up of a different material might have different values. Some siege
-engines are armored as well. Treat the siege engine as a Huge creature to determine the cost of such
-armor. Siege engines can be crafted as masterwork and enchanted as magic weapons, adding bonuses on
-attack rolls to the checks made to hit with the siege engine. A masterwork siege engine costs 300 gp
-more than the listed price. Enchanting a siege engine costs twice the normal amount. For example, a
-+1 flaming heavy catapult, armored with full plate, would have an AC of 11 and would cost 23,100 gp
-(800 gp base + 6,000 gp for the armor + 300 gp masterwork + 16,000 gp for the enhancements).
+made out of wood and have an AC of 3 (-5 Dex, -2 size), a
+[Hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5, and 80 hit points. Siege engines
+made up of a different material might have different values. Some siege engines are armored as well.
+Treat the siege engine as a Huge creature to determine the cost of such armor. Siege engines can be
+crafted as masterwork and enchanted as magic weapons, adding bonuses on attack rolls to the checks
+made to hit with the siege engine. A masterwork siege engine costs 300 gp more than the listed
+price. Enchanting a siege engine costs twice the normal amount. For example, a +1 flaming heavy
+catapult, armored with full plate, would have an AC of 11 and would cost 23,100 gp (800 gp base +
+6,000 gp for the armor + 300 gp masterwork + 16,000 gp for the enhancements).
 
 **Catapult, Heavy:** A [heavy catapult](ref/eq-siegeengine/catapult-heavy) is a massive engine
 capable of throwing rocks or heavy objects with great force. Because the catapult throws its payload

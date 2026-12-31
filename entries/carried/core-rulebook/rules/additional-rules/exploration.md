@@ -434,29 +434,29 @@ object has not only a Dexterity of 0 (–5 penalty to AC), but also an additiona
 AC. Furthermore, if you take a full-round action to line up a shot, you get an automatic hit with a
 melee weapon and a +5 bonus on attack rolls with a ranged weapon.
 
-Hardness: Each object has [hardness](ref/umr/hardness)—a number that represents how well it resists
-damage. When an object is damaged, subtract its hardness from the damage. Only damage in excess of
-its hardness is deducted from the object's hit points (see Table: Common Armor, Weapon, and Shield
-Hardness and Hit Points, Table: Substance Hardness and Hit Points, and Table: Object Hardness and
-Hit Points).
+Hardness: Each object has [hardness](ref/rule/breaking-things#sec-smashing-an-object)—a number that
+represents how well it resists damage. When an object is damaged, subtract its hardness from the
+damage. Only damage in excess of its hardness is deducted from the object's hit points (see Table:
+Common Armor, Weapon, and Shield Hardness and Hit Points, Table: Substance Hardness and Hit Points,
+and Table: Object Hardness and Hit Points).
 
 Hit Points: An object's hit point total depends on what it is made of and how big it is (see Table:
-Common Armor, Weapon, and Shield [Hardness](ref/umr/hardness) and Hit Points, Table: Substance
-Hardness and Hit Points, and Table: Object Hardness and Hit Points). Objects that take damage equal
-to or greater than half their total hit points gain the broken condition (see Conditions). When an
-object's hit points reach 0, it's ruined.
+Common Armor, Weapon, and Shield [Hardness](ref/rule/breaking-things#sec-smashing-an-object) and Hit
+Points, Table: Substance Hardness and Hit Points, and Table: Object Hardness and Hit Points).
+Objects that take damage equal to or greater than half their total hit points gain the broken
+condition (see Conditions). When an object's hit points reach 0, it's ruined.
 
 Very large objects have separate hit point totals for different sections.
 
 Energy Attacks: Energy attacks deal half damage to most objects. Divide the damage by 2 before
-applying the object's [hardness](ref/umr/hardness). Some energy types might be particularly
-effective against certain objects, subject to GM discretion. For example, fire might do full damage
-against parchment, cloth, and other objects that burn easily. Sonic might do full damage against
-glass and crystal objects.
+applying the object's [hardness](ref/rule/breaking-things#sec-smashing-an-object). Some energy types
+might be particularly effective against certain objects, subject to GM discretion. For example, fire
+might do full damage against parchment, cloth, and other objects that burn easily. Sonic might do
+full damage against glass and crystal objects.
 
 Ranged Weapon Damage: Objects take half damage from ranged weapons (unless the weapon is a siege
 engine or something similar). Divide the damage dealt by 2 before applying the object's
-[hardness](ref/umr/hardness).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 Ineffective Weapons: Certain weapons just can't effectively deal damage to certain objects. For
 example, a bludgeoning weapon cannot be used to damage a rope. Likewise, most melee weapons have
@@ -466,11 +466,12 @@ pick or hammer.
 Immunities: Objects are immune to nonlethal damage and to critical hits.
 
 Magic Armor, Shields, and Weapons: Each +1 of enhancement bonus adds 2 to the
-[hardness](ref/umr/hardness) of armor, a weapon, or a shield, and +10 to the item's hit points.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of armor, a weapon, or a shield, and +10
+to the item's hit points.
 
 Vulnerability to Certain Attacks: Certain attacks are especially successful against some objects. In
 such cases, attacks deal double their normal damage and may ignore the object's
-[hardness](ref/umr/hardness).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 Damaged Objects: A damaged object remains functional with the broken condition until the item's hit
 points are reduced to 0, at which point it is destroyed.
@@ -493,9 +494,10 @@ Animated Objects: Animated objects count as creatures for purposes of determinin
 
 When a character tries to break or burst something with sudden force rather than by dealing damage,
 use a Strength check (rather than an attack roll and damage roll, as with the sunder special attack)
-to determine whether he succeeds. Since [hardness](ref/umr/hardness) doesn't affect an object's
-break DC, this value depends more on the construction of the item than on the material the item is
-made of. Consult Table: DCs to Break or Burst Items for a list of common break DCs.
+to determine whether he succeeds. Since [hardness](ref/rule/breaking-things#sec-smashing-an-object)
+doesn't affect an object's break DC, this value depends more on the construction of the item than on
+the material the item is made of. Consult Table: DCs to Break or Burst Items for a list of common
+break DCs.
 
 If an item has lost half or more of its hit points, the item gains the broken condition (see
 Conditions) and the DC to break it drops by 2.
@@ -610,7 +612,7 @@ foot = [
     { text = "^3^ Add 10 hp for each +1 enhancement bonus of magic items.", colspan = 3 },
   ],
   [
-    { text = "^4^ Varies by material; see Table: Substance [Hardness](ref/umr/hardness) and Hit Points.", colspan = 3 },
+    { text = "^4^ Varies by material; see Table: Substance [Hardness](ref/rule/breaking-things#sec-smashing-an-object) and Hit Points.", colspan = 3 },
   ],
 ]
 :::

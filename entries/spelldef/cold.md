@@ -14,7 +14,7 @@ page = "137"
 kind = "none"
 +++
 
-## Cold (spell discriptor)
+## Cold
 
 Cold effects deal damage by making the target colder, typically by blasting it with supernaturally
 cooled matter or energy. Cold effects also include those that create ice, sleet, or snow out of

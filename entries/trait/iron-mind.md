@@ -16,6 +16,8 @@ kind = "trait"
 category = "Regional"
 +++
 
+**Prerequisite:** Hellknight
+
 **Region:** Cheliax
 
 **Benefit:** You gain a +2 trait bonus on saving throws against spells and effects that would reduce

@@ -30,8 +30,8 @@ Spiresteel can be used to craft any armor or weapon that is typically made of st
 spiresteel are always considered masterwork, and the masterwork costs are included in the listed
 prices.
 
-Spiresteel has the same hit points and [hardness](ref/umr/hardness) as
-[steel](ref/eq-material/steel).
+Spiresteel has the same hit points and [hardness](ref/rule/breaking-things#sec-smashing-an-object)
+as [steel](ref/eq-material/steel).
 
 |Type of Spiresteel Item|Item Price Modifier|
 | --- | --- |

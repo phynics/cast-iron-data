@@ -67,7 +67,7 @@ Melee: 4 tentacles +23 (2d8+10 plus [grab](ref/umr/grab) and soporific spores)
 Reach: 30
 Reach P: 50 ft. with tentacles
 Space: 30
-Spec Att: constrict (2d8+10), create undead, entrap (DC 29 plus soporific spores, 1d10 rounds, [hardness](ref/umr/hardness) 5, hp 10), seamless reality, soporific spores
+Spec Att: constrict (2d8+10), create undead, entrap (DC 29 plus soporific spores, 1d10 rounds, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, hp 10), seamless reality, soporific spores
 :::
 
 ::: statblock

@@ -97,13 +97,14 @@ communities of cosmopolitan and magic-rich city-states or in the deepest wild pl
 homeland and its neighboring kingdoms.
 
 Ghoran architecture consists of round, multifloor greenhouse towers composed of fibrous plant
-material coated in organic resins that grant it the [hardness](ref/umr/hardness) of stone. The
-towers have no roofs and several wide, stylized windows, granting the colony of ghorans living
-within ample access to the essential life-giving rays of the sun. Within, the air is redolent with
-organic aromas that often induce soporific effects upon non-ghorans, making them pliant to ghoran
-suggestions and uneager to take aggressive action. When unobserved, ghorans belonging to the same
-colony sometimes array themselves around the edges of the tower's internal balconies, swaying in
-unison to some unheard rhythm and basking in the communal warmth of daylight.
+material coated in organic resins that grant it the
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of stone. The towers have no roofs and
+several wide, stylized windows, granting the colony of ghorans living within ample access to the
+essential life-giving rays of the sun. Within, the air is redolent with organic aromas that often
+induce soporific effects upon non-ghorans, making them pliant to ghoran suggestions and uneager to
+take aggressive action. When unobserved, ghorans belonging to the same colony sometimes array
+themselves around the edges of the tower's internal balconies, swaying in unison to some unheard
+rhythm and basking in the communal warmth of daylight.
 
 **Relations:** Ghorans are most comfortable with other intelligent plants (such as treants and vine
 leshys) and wary around plant-eating creatures (including humans, whom ghorans know created them as

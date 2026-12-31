@@ -52,7 +52,7 @@ Speed: 20 ft., burrow 10 ft., swim 30 ft.; earth glide
 Melee: 2 slams +24 (2d10+10/19-20 plus entrap)
 Space: 15 ft.
 Reach: 15 ft.
-Special Attacks: entrap (DC 22, 10 minutes, [hardness](ref/umr/hardness) 10, hp 15)
+Special Attacks: entrap (DC 22, 10 minutes, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, hp 15)
 Ability Scores: Str 30, Dex 20, Con 19, Int 10, Wis 11, Cha 11
 Base Atk: +16
 CMB: +28

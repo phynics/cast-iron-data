@@ -121,7 +121,8 @@ between firing one firebolt, three firebolts, or six firebolts. If he fires one,
 points of damage on a hit. If he fires three bolts, each deals 8d6 points of damage on a hit. If he
 fires six bolts, each deals 5d6 points of damage on a hit. Half of the damage caused by any one
 firebolt is fire damage, the other half is force damage. Firebolts deal full damage against objects,
-and ignore the first 10 points of [hardness](ref/umr/hardness) possessed by an object.
+and ignore the first 10 points of [hardness](ref/rule/breaking-things#sec-smashing-an-object)
+possessed by an object.
 
 **Reflexive Breath (Ex)** The first time in any round that Mogaru can make an attack of opportunity,
 he can choose to use a diminished version of his breath weapon instead of making a physical attack.

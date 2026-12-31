@@ -194,9 +194,10 @@ legendary power, the weapon also bypasses any deflection bonus to AC the target 
 
 An item must be a weapon and be a minor or major artifact to have this ability.
 
-**Unyielding:** A legendary item with this ability has double the [hardness](ref/umr/hardness) of a
-typical item of its type and triple the hit points. Furthermore, it's immune to all attempts to
-sunder it made by non-mythic creatures. This is a persistent ability.
+**Unyielding:** A legendary item with this ability has double the
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of a typical item of its type and triple
+the hit points. Furthermore, it's immune to all attempts to sunder it made by non-mythic creatures.
+This is a persistent ability.
 
 **Upgradable:** This ability grants the bonded creature the ability to more easily increase the
 non-mythic magical power of the legendary item. If the base magic item has a version with a higher

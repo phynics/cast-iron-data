@@ -43,9 +43,10 @@ kind = "none"
 > 1. **Combat Calculus (Ex)** Three times per day as a move action, you can trace a series of
 >   mathematical calculations in the air. The next attack you make before the beginning of your next
 >   turn gains the benefits of [true strike](ref/spell/true-strike), ignores an amount of
->   [hardness](ref/umr/hardness) and [damage reduction](ref/rule/damage-reduction) equal to your Hit
->   Dice, and deals additional damage as though it the weapon had the
->   [axiomatic](ref/magic-enh/axiomatic) weapon special ability.
+>   [hardness](ref/rule/breaking-things#sec-smashing-an-object) and
+>   [damage reduction](ref/rule/damage-reduction) equal to your Hit Dice, and deals additional
+>   damage as though it the weapon had the [axiomatic](ref/magic-enh/axiomatic) weapon special
+>   ability.
 > 1. **Revise Reality (Sp)** You can cast [limited wish](ref/spell/limited-wish) once per day. This
 >   ability is equivalent to a 9th-level spell.
 

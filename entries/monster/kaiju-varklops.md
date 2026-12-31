@@ -119,8 +119,8 @@ creature does not take the cold damage twice, but does need to attempt two savin
 applicable) against the effect, taking the worse of the two results as the actual result.
 
 **Devastating (Ex)** Varklops is particularly devastating, and any attack or special ability he uses
-to deal damage to an object ignores [hardness](ref/umr/hardness) less than 20. Objects take full
-damage from his fire-based attacks.
+to deal damage to an object ignores [hardness](ref/rule/breaking-things#sec-smashing-an-object) less
+than 20. Objects take full damage from his fire-based attacks.
 
 **Distracted When Outnumbered (Ex)** While Varklops is furiously focused on slaying kaiju, his
 rudimentary intellect supports a surprisingly powerful and inflated sense of self-worth that

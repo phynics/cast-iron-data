@@ -14,7 +14,7 @@ page = "138"
 kind = "none"
 +++
 
-## Shadow (spell discriptor)
+## Shadow
 
 Shadow spells manipulate matter or energy from the [Shadow Plane](ref/rule/shadow-plane), or allow
 transport to or from that plane.

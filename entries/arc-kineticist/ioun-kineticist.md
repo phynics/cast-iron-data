@@ -65,13 +65,14 @@ An ioun kineticist forms a powerful bond with three
 _[dull gray ioun stones](ref/magic-ioun/dull-gray-stone)_, referred to as her ioun cloud. She begins
 play with these stones at no cost, and she gains a bond with an additional free _dull gray ioun_
 stone at 6th, 12th, and 18th levels. She also increases the AC of stones in her ioun cloud by an
-amount equal to her class level, and she increases the [hardness](ref/umr/hardness) of these stones
-by an amount equal to half her class level (minimum +0). An ioun kineticist cannot use her gather
-power, ioun buffer, kinetic blast, or personal resonance class abilities unless she has at least one
-bonded _ioun stone_ orbiting her. She takes a cumulative -2 penalty on
-[concentration](ref/rule/concentration) checks for each bonded _ioun stone_ less than her possible
-maximum in her current ioun cloud. When she uses her gather power class ability, her ioun cloud
-buzzes, glows, spins rapidly, and traces eldritch symbols in the air.
+amount equal to her class level, and she increases the
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of these stones by an amount equal to
+half her class level (minimum +0). An ioun kineticist cannot use her gather power, ioun buffer,
+kinetic blast, or personal resonance class abilities unless she has at least one bonded _ioun stone_
+orbiting her. She takes a cumulative -2 penalty on [concentration](ref/rule/concentration) checks
+for each bonded _ioun stone_ less than her possible maximum in her current ioun cloud. When she uses
+her gather power class ability, her ioun cloud buzzes, glows, spins rapidly, and traces eldritch
+symbols in the air.
 
 While the ioun kineticist can own additional _ioun stones_ outside of this bond, only bonded _ioun
 stones_ can be a part of her ioun cloud. An ioun kineticist can spend 1 hour meditating with an

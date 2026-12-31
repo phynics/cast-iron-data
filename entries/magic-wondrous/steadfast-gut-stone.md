@@ -35,13 +35,13 @@ would subject the bearer to precision-based damage (such as a critical hit or
 [sneak attack](ref/ability/sneak-attack)), that damage is instead directed to the gut-stone. All
 other damage from the triggering attack, as well as damage that surpasses the gut-stone's hit
 points, is applied to the character normally. A gut-stone has 10 hit points and
-[hardness](ref/umr/hardness) 0.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 0.
 
 When a gut-stone is damaged by a melee weapon attack, as a free action its owner may sacrifice the
 stone to damage the attacker's weapon. Treat this as the bearer making a free
 [sunder](ref/rule/sunder) combat maneuver against the weapon, except that it does not provoke an
-attack of opportunity, bypasses the weapon's [hardness](ref/umr/hardness), and deals 1d4 points of
-damage.
+attack of opportunity, bypasses the weapon's
+[hardness](ref/rule/breaking-things#sec-smashing-an-object), and deals 1d4 points of damage.
 
 Only one gut-stone may be in a creature's body at a time. Any attempt to swallow a second destroys
 both stones and forces the creature to make a DC 15 Fortitude save or be

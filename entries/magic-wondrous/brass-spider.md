@@ -38,10 +38,11 @@ and crawl like a spider. It has no autonomous motivation.
 Once per day, a character holding the brass spider's chain can use the
 [Disable Device](ref/skill/disable-device) skill from 15 feet away without penalty, though he must
 have line of sight to the device he is attempting to disable. In most cases, this means any mishap
-caused by the skill affects the brass spider (which has [hardness](ref/umr/hardness) 5 and 25 hit
-points) rather than the spider's controller. Additionally, the brass spider can be used without
-limit as [masterwork thieves' tools](ref/eq-misc/thieves-tools-masterwork), without the advantage of
-any additional range.
+caused by the skill affects the brass spider (which has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 5 and 25 hit points) rather than the
+spider's controller. Additionally, the brass spider can be used without limit as
+[masterwork thieves' tools](ref/eq-misc/thieves-tools-masterwork), without the advantage of any
+additional range.
 
 ### Construction
 

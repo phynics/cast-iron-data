@@ -109,7 +109,7 @@ mustelidal's unarmed strike is treated as both a manufactured weapon and a natur
 purpose of spells and effects that modify either manufactured weapons or natural weapons. A
 mustelidal's unarmed strikes are treated as magic, cold iron, silver, and adamantine weapons for the
 purposes of overcoming [damage reduction](ref/rule/damage-reduction) and bypassing
-[hardness](ref/umr/hardness).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 **Poison Purge (Su)** As a full-round action, a mustelidal who has been poisoned can will himself
 into an unconscious state for 10 minutes. During this time, the mustelidal suffers no further

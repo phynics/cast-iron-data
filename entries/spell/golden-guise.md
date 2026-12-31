@@ -49,7 +49,7 @@ Target: one object weighing no more than 5 lbs./level
 :::
 
 You cause an object to briefly transform into gold. Affected items gain the properties of gold until
-the spell expires. Weapons reduce their [hardness](ref/umr/hardness) by half and gain the
-[fragile](ref/misc/fragile) quality, while piercing and slashing weapons take a -2 penalty on damage
-rolls (minimum 1 damage). This spell increases the affected item's armor check penalty by 2 and
-decreases its armor or shield bonus by 2. Gold armor has hardness 5.
+the spell expires. Weapons reduce their [hardness](ref/rule/breaking-things#sec-smashing-an-object)
+by half and gain the [fragile](ref/misc/fragile) quality, while piercing and slashing weapons take a
+-2 penalty on damage rolls (minimum 1 damage). This spell increases the affected item's armor check
+penalty by 2 and decreases its armor or shield bonus by 2. Gold armor has hardness 5.

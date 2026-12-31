@@ -14,7 +14,7 @@ page = "192"
 kind = "none"
 +++
 
-## Ruse (spell discriptor)
+## Ruse
 
 Spells with the ruse descriptor are easily mistaken for other spells and are intended to confuse
 even onlookers trained in Spellcraft or Knowledge (arcana). Attempts to identify a ruse spell by its

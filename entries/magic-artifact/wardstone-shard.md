@@ -48,5 +48,5 @@ A nonmagical suit of armor also gains a +1 enhancement bonus as well.
 
 ### Destruction
 
-A wardstone shard may be destroyed by simply crushing it - a shard has [hardness](ref/umr/hardness)
-16 and 12 hit points.
+A wardstone shard may be destroyed by simply crushing it - a shard has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 16 and 12 hit points.

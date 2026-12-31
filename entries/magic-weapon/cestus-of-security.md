@@ -40,9 +40,10 @@ leather strap attached to the weapon prevents it from moving farther than the wi
 the wielder can recover the weapon as a move action. As a move action, the wearer can issue a mental
 command that causes the strap to detach from the weapon. As with a weapon cord, the wearer cannot
 otherwise switch to a different weapon in that hand unless the strap is detached or cut (a move
-action or an attack, [hardness](ref/umr/hardness) 1, 5 hp). If the strap is damaged or destroyed,
-the cestus's wearer can spend 1 minute wrapping a mundane weapon cord around the cestus, in which
-case the cestus absorbs the weapon cord into itself and the leather strap mends itself completely.
+action or an attack, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 1, 5 hp). If the
+strap is damaged or destroyed, the cestus's wearer can spend 1 minute wrapping a mundane weapon cord
+around the cestus, in which case the cestus absorbs the weapon cord into itself and the leather
+strap mends itself completely.
 
 ### Construction
 

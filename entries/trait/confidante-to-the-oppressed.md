@@ -16,6 +16,8 @@ kind = "trait"
 category = "Regional"
 +++
 
+**Prerequisite:** Eagle Knight
+
 **Region:** Andoran
 
 **Flavor:** Others recognize that you are filled with the Andoren spirit of liberty and equality.

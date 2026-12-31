@@ -14,6 +14,8 @@ page = "64"
 kind = "none"
 +++
 
+Any one party can only ever control a single fleet at a time in a Skull & Shackles campaign.
+
 The PCs should follow the following steps to build their fleet.
 
 **Step 1 - Fleet Name, Home Port, and Flagship:** The name the PCs choose for their fleet and the

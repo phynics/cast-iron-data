@@ -40,8 +40,8 @@ area, excluding invisible creatures. Heavy blast doors drop to bar creatures fro
 (break DC 35). On the second round, one laser activates for each creature detected and fires
 concentrated beams at its targets (+12 touch, 5d6 points of fire damage). The lasers fire each round
 for 5 rounds unless disabled or destroyed. Destroying the lasers without disabling the surge is
-difficult - each laser has 10 [hardness](ref/umr/hardness) and 20 hp. The blast doors reopen if the
-surge is disabled or if all of the laser guns are destroyed.
+difficult - each laser has 10 [hardness](ref/rule/breaking-things#sec-smashing-an-object) and 20 hp.
+The blast doors reopen if the surge is disabled or if all of the laser guns are destroyed.
 
 ### Destruction
 

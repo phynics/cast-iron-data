@@ -41,9 +41,9 @@ solid surface within weapon range, and speaks a command word to launch the bolt 
 surface. The launched bolt trails a ghostly purple chain of force connected to the crossbow. Anyone
 holding the crossbow can speak a command word to retract the chain at a rate of 30 feet per round,
 pulling the user toward the embedded bolt. The force chain can support 500 pounds
-([hardness](ref/umr/hardness) 10, 10 hp, break DC 28). Once the chain is fully retracted, the bolt
-can be used again. If the force chain is severed or broken, the caver's bolt ceases to function for
-24 hours.
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, 10 hp, break DC 28). Once the chain
+is fully retracted, the bolt can be used again. If the force chain is severed or broken, the caver's
+bolt ceases to function for 24 hours.
 
 ### Construction
 

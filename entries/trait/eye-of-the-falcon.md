@@ -16,6 +16,8 @@ kind = "trait"
 category = "Regional"
 +++
 
+**Prerequisite:** Eagle Knight
+
 **Region:** Andoran
 
 **Flavor:** You have a way of seeing right to the heart of things.

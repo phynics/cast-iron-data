@@ -14,7 +14,7 @@ page = "137"
 kind = "none"
 +++
 
-## Emotion (spell discriptor)
+## Emotion
 
 Spells with this descriptor create emotions or manipulate the target's existing emotions. Most
 emotion spells are [enchantments](ref/spelldef/enchantment), except for [fear](ref/spelldef/fear)

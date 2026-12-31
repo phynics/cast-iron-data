@@ -23,7 +23,8 @@ armor is increased by 1. Additionally, wearing eel hide grants the wearer electr
 Armor crafted from eel hide is always considered masterwork, and the masterwork costs are included
 in the listed prices.
 
-Eel hide has the same hit points and [hardness](ref/umr/hardness) as leather.
+Eel hide has the same hit points and [hardness](ref/rule/breaking-things#sec-smashing-an-object) as
+leather.
 
 |Type of Eel Hide Item|Item Price Modifier|
 | --- | --- |

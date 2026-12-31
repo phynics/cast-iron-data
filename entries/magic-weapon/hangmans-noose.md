@@ -42,8 +42,8 @@ out of the victim's lungs. This reduces the amount of time the victim can
 
 A victim can escape the noose with a successful Escape Artist check (DC = the wielder's CMD), or by
 severing the noose with an attack or a successful [sunder](ref/rule/sunder) combat maneuver check.
-The noose has AC 18, [hardness](ref/umr/hardness) 2, and 12 hp. If severed, the noose can still be
-used as a +1 whip and repairs itself after 1 hour.
+The noose has AC 18, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 2, and 12 hp. If
+severed, the noose can still be used as a +1 whip and repairs itself after 1 hour.
 
 ### Construction
 

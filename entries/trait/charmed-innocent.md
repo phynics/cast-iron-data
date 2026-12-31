@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** urban
+**Region:** Any City
 
 **Flavor:** Your apparent good nature or playful charm makes nonevil creatures want to like you.
 

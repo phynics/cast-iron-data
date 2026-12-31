@@ -14,7 +14,7 @@ page = "137"
 kind = "none"
 +++
 
-## Electricity (spell discriptor)
+## Electricity
 
 Electricity effects involve the presence and flow of electrical charge, whether expressed in amperes
 or volts. Electricity deals damage to creatures by disrupting their biological systems. It deals

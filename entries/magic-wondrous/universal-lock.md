@@ -31,8 +31,8 @@ Price: 5,150 gp
 Weight: 1/2 lb.
 :::
 
-This intricate padlock ([hardness](ref/umr/hardness) 10, hp 10, break DC 28,
-[Disable Device](ref/skill/disable-device) DC 35) is crafted from pure gold and etched with
+This intricate padlock ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, hp 10, break
+DC 28, [Disable Device](ref/skill/disable-device) DC 35) is crafted from pure gold and etched with
 depictions of the First Vault along its face. The lock can be placed onto any object that can open
 and close (such as a chest, pouch, door, window, or even a folded napkin, as well as magic items
 such as bags of holding and portable holes). The lock cannot be placed on a creature. Upon command,

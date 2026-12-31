@@ -23,7 +23,8 @@ grants a +2 competence bonus on Fly checks. If an item made of griffon mane is m
 ability to fly, the cost to add that specific magical property is reduced by 10%, though this does
 not reduce the cost of any other abilities the item has.
 
-Griffon mane has twice the number of hit points of normal cloth and [hardness](ref/umr/hardness) 1.
+Griffon mane has twice the number of hit points of normal cloth and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 1.
 
 |Type of Griffon Mane Item|Item Price Modifier|
 | --- | --- |

@@ -68,9 +68,10 @@ Objects struck by a tsunami are swept up if they are Huge or smaller and are car
 wave, deposited in a pile at the end of the wave's journey. Gargantuan or larger objects, as well as
 structures or objects firmly attached to the ground, take 8d6 points of bludgeoning damage when a
 tsunami passes through its space - if this is enough to destroy the object or structure, the remains
-are carried along by the wave. [Hardness](ref/umr/hardness) does not reduce this damage, nor is it
-halved as damage dealt to objects normally is. Freedom of movement prevents a creature from being
-carried along by a tsunami but does not prevent damage caused by it hitting a creature.
+are carried along by the wave. [Hardness](ref/rule/breaking-things#sec-smashing-an-object) does not
+reduce this damage, nor is it halved as damage dealt to objects normally is. Freedom of movement
+prevents a creature from being carried along by a tsunami but does not prevent damage caused by it
+hitting a creature.
 
 A solid barrier that is taller than the tsunami that is not destroyed by the wave stops that portion
 of the wave from continuing onward, leaving a gap in the wave as the rest of it continues forward.

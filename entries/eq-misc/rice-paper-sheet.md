@@ -29,5 +29,5 @@ Weight: -
 Category: Adventuring Gear
 :::
 
-This sheet of paper is made of rice, straw, or tree bark. It has [hardness](ref/umr/hardness) 0, 1
-hit point, and a break DC of 2.
+This sheet of paper is made of rice, straw, or tree bark. It has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 0, 1 hit point, and a break DC of 2.

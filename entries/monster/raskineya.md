@@ -98,7 +98,7 @@ Ability scores: Str 31, Dex 12, Con 23, Int 20, Wis 17, Cha 20
 Base attack bonus: +16
 Combat maneuver bonus: +28 (+32 grapple)
 Combat maneuver defense: 37 (41 vs. grapple or trip)
-Feats: Flyby Attack, Hover, Improved Critical (bite), Improved Initiative, Iron Will, Multiattack, Weapon Focus (bite), Wingover
+Feats: Flyby Attack, Hover, Improved Critical (bite), Improved Initiative^M^, Iron Will^M^, Multiattack, Weapon Focus^M^ (bite), Wingover
 Skills: Acrobatics +17 (+21 when jumping), Bluff +24, Fly +20, Intimidate +24, Knowledge (arcana, planes) +24, Perception +22, Sense Motive +22, Spellcraft +24, Stealth +20, Use Magic Device +24
 Racial Modifiers: +4 Acrobatics when jumping, +8 Stealth
 Languages: Abyssal, Aklo, Celestial, Draconic, Infernal

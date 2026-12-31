@@ -22,8 +22,8 @@ created.
 inches to 3 inches thick, weighing about 5 pounds. Most staves are wood, but an exotic few are bone,
 metal, or even glass. A staff often has a gem or some device at its tip or is shod in metal at one
 or both ends. Staves are often decorated with carvings or runes. A typical staff is like a walking
-stick, quarterstaff, or cudgel. It has AC 7, 10 hit points, [hardness](ref/umr/hardness) 5, and a
-break DC of 24.
+stick, quarterstaff, or cudgel. It has AC 7, 10 hit points,
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, and a break DC of 24.
 
 **Activation:** Staves use the spell trigger activation method, so casting a spell from a staff is
 usually a standard action that doesn't provoke attacks of opportunity. (If the spell being cast has

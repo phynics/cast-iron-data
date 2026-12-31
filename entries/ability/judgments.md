@@ -73,4 +73,5 @@ lawful) for the purpose of bypassing [damage reduction](ref/rule/damage-reductio
 selected must match one of the inquisitor's alignments. If the inquisitor is neutral, she does not
 receive this bonus. At 10th level, the inquisitor's weapons also count as
 [adamantine](ref/eq-material/adamantine) for the purpose of overcoming
-[damage reduction](ref/rule/damage-reduction) (but not for reducing [hardness](ref/umr/hardness)).
+[damage reduction](ref/rule/damage-reduction) (but not for reducing
+[hardness](ref/rule/breaking-things#sec-smashing-an-object)).

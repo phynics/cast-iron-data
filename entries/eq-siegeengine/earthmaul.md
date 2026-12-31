@@ -25,7 +25,7 @@ Although it doesn't use ammunition, the earthmaul must effectively be reloaded b
 torsion. When the earthmaul is activated, creatures on the ground in a 15-foot cone take 6d6 points
 of damage, are knocked 10 feet in the direction of the swing, and fall [prone](ref/rule/prone). A
 successful DC 20 Reflex saving throw halves the damage and negates the additional effects. An
-earthmaul has a [hardness](ref/umr/hardness) of 5 and 100 hit points.
+earthmaul has a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 and 100 hit points.
 
 An earthmaul is a Huge siege engine.
 

@@ -137,25 +137,26 @@ found [here](ref/subtype/great-old-one).
 **Immortality (Ex)** If Ghatanothoa is killed, his form and all perfect images of his likeness lose
 their unspeakable presence ability. Ghatanothoa's body shrivels and compresses in on itself, growing
 hard and leathery as it mummifies and contracts in size to a Huge object with AC 24,
-[hardness](ref/umr/hardness) 30, and 200 hit points. These remains are immune to cold damage, take
-half damage from fire and electricity, and take 150% damage from acid. An earthquake manifests (as
-per the spell at CL 29th) each round thereafter, centered on the location where Ghatanothoa was
-slain (his remains never take damage from the effects of these earthquakes). If Ghatanothoa's
-remains are not destroyed within 1 minute of his death, the remains explode in a blast of negative
-energy with a 600-foot radius that deals 20d6 points of negative energy damage to all creatures
-within that area (Reflex DC 43 half). A creature killed by this damage is immediately transformed
-into a mummified creature. If the remains are destroyed before this occurs, they crumble to dust
-without exploding. In either case, as soon as the remains are destroyed or explode, the earthquake
-effect in the region ends. Once this occurs, Ghatanothoa is reborn from one of the hidden cysts deep
-within his island lair. If his remains were destroyed before they could explode, he stays dormant in
-his lair until outside influences awake him once again (this could be a complex ritual performed by
-cultists, an astronomical event, or any natural disaster that strikes the region). If his remains
-were allowed to explode, Ghatanothoa wakes immediately and his unspeakable presence ability once
-again functions as detailed below. The save DC is Constitution-based.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 30, and 200 hit points. These remains
+are immune to cold damage, take half damage from fire and electricity, and take 150% damage from
+acid. An earthquake manifests (as per the spell at CL 29th) each round thereafter, centered on the
+location where Ghatanothoa was slain (his remains never take damage from the effects of these
+earthquakes). If Ghatanothoa's remains are not destroyed within 1 minute of his death, the remains
+explode in a blast of negative energy with a 600-foot radius that deals 20d6 points of negative
+energy damage to all creatures within that area (Reflex DC 43 half). A creature killed by this
+damage is immediately transformed into a mummified creature. If the remains are destroyed before
+this occurs, they crumble to dust without exploding. In either case, as soon as the remains are
+destroyed or explode, the earthquake effect in the region ends. Once this occurs, Ghatanothoa is
+reborn from one of the hidden cysts deep within his island lair. If his remains were destroyed
+before they could explode, he stays dormant in his lair until outside influences awake him once
+again (this could be a complex ritual performed by cultists, an astronomical event, or any natural
+disaster that strikes the region). If his remains were allowed to explode, Ghatanothoa wakes
+immediately and his unspeakable presence ability once again functions as detailed below. The save DC
+is Constitution-based.
 
 **Overwhelming Devastation (Ex)** As a standard action, Ghatanothoa can assault a structure, dealing
 10d6+31 points of damage to the structure in that round. This damage bypasses all
-[hardness](ref/umr/hardness) the structure has.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) the structure has.
 
 **Unspeakable Presence (Su)** Any creature failing a DC 39 Will save against Ghatanothoa's
 unspeakable presence becomes afflicted with a horrific curse. Ghatanothoa's unspeakable presence is

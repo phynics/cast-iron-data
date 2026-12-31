@@ -23,7 +23,6 @@ levels = [
   { class = "Arcanist", level = 5 },
   { class = "Investigator", level = 5 },
   { class = "Magus", level = 5 },
-  { class = "Red Mantis Assassin", level = 5 },
   { class = "Sorcerer", level = 5 },
   { class = "Spiritualist", level = 5 },
   { class = "Wizard", level = 5 },
@@ -43,7 +42,7 @@ summary = { text = "Take the form and some of the powers of a Tiny or Large unde
 ::: statblock
 title = "Spell statistics"
 School: transmutation
-Level: 5: Alchemist, Arcanist, Investigator, Magus, Red Mantis Assassin, Sorcerer, Spiritualist, Wizard
+Level: 5: Alchemist, Arcanist, Investigator, Magus, Sorcerer, Spiritualist, Wizard
 Casting time: 1 standard action
 Components: V, S, M (a piece of the creature whose form you plan to assume)
 Range: personal

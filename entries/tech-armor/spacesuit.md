@@ -45,7 +45,7 @@ covers the wearer's head. A spacesuit is nearly identical in function to an
 [HEV suit](ref/tech-armor/hev-suit), except that as long as the spacesuit is charged, it provides a
 bit more armor protection as well as complete protection from all radiation and exposure to vacuum.
 A spacesuit repairs damage to itself at the rate of 4d6 points of damage per charge consumed. It has
-[hardness](ref/umr/hardness) 6 and 60 hit points.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 6 and 60 hit points.
 
 A space suit is fitted with numerous small booster jets that grant the wearer a fly speed of 20 ft.
 (poor) in areas of zero gravity while the spacesuit is charged. The boosters impart no benefit in

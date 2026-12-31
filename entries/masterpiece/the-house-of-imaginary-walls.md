@@ -28,10 +28,11 @@ perform this masterpiece (Will negates); you and your allies may automatically f
 you want to treat the wall as real (for example, if you want to use the wall as a bridge to cross a
 chasm).
 
-For creatures who believe the wall is real, it has [hardness](ref/umr/hardness) 8, 90 hit points,
-and a break DC of 30 (multiple believing creatures can attack the walls, breaking through it more
-quickly as if they were all attacking a real wall rather than each attacking separate mental
-constructs). This is an illusion (phantasm) effect.
+For creatures who believe the wall is real, it has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, 90 hit points, and a break DC of 30
+(multiple believing creatures can attack the walls, breaking through it more quickly as if they were
+all attacking a real wall rather than each attacking separate mental constructs). This is an
+illusion (phantasm) effect.
 
 Because the wall is a mental image, it blocks incorporeal creatures that fail their saves (because
 they perceive it as a magical barrier that excludes them), though they can still go around the wall

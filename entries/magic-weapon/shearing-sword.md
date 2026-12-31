@@ -36,8 +36,9 @@ Three times per day as a standard action, the wielder can envelop the blade with
 of force for 1 minute. Thanks to this field, the sword ignores the
 [damage reduction](ref/rule/damage-reduction) of creatures with DR 5 or less (other than DR/epic),
 and when it's used to [attack an object](ref/rule/breaking-things) or [sunder](ref/rule/sunder) a
-weapon, the sword treats the item as having a [hardness](ref/umr/hardness) of 5 less than the item's
-actual hardness.
+weapon, the sword treats the item as having a
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 less than the item's actual
+hardness.
 
 ### Construction
 

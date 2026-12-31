@@ -39,4 +39,4 @@ to determine the effects of the spell or ability score decreases).
 ### Destruction
 
 Although it is a minor artifact, the Azlanti orrery can be destroyed by regular damage. It has
-[hardness](ref/umr/hardness) 20 and 300 hit points.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 20 and 300 hit points.

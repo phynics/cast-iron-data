@@ -21,7 +21,7 @@ iron." Inubrix is associated with necromancy magic, temperance, and gluttony. In
 of the solid [skymetals](ref/eq-material/skymetal), being only slightly less malleable than lead. It
 doesn't function well for crafting armor as a result, and though inubrix weapons can penetrate most
 metal armors with relative ease, the weapons tend to break easily. Inubrix has 10 hit points per
-inch of thickness and [hardness](ref/umr/hardness) 5.
+inch of thickness and [hardness](ref/rule/breaking-things#sec-smashing-an-object) 5.
 
 An inubrix weapon deals damage as if it were
 [one size category smaller](ref/misc/damage-die-adjustments) than its actual size, and is always

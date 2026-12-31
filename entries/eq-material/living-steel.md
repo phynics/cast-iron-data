@@ -29,7 +29,8 @@ steel armor or wielding a living steel shield, the item must make a DC 20 Fortit
 broken condition. If the weapon already has the broken condition, it is instead destroyed. Living
 steel cannot damage [adamantine](ref/eq-material/adamantine) weapons in this way.
 
-Living steel has 35 hit points per inch of thickness and [hardness](ref/umr/hardness) 15.
+Living steel has 35 hit points per inch of thickness and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 15.
 
 |Type of Living Steel Item|Item Price Modifier|
 | --- | --- |

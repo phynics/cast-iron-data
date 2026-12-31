@@ -106,8 +106,8 @@ Treasure: Standard (longspear, other treasure)
 babau with a natural attack or unarmed strike takes 1d8 points of acid damage from this slime if it
 fails a DC 18 Reflex save. A creature that strikes a babau with a melee weapon must make a DC 18
 Reflex save or the weapon takes 1d8 points of acid damage; if this damage penetrates the weapon's
-[hardness](ref/umr/hardness), the weapon gains the broken condition. Ammunition that strikes a babau
-is automatically destroyed after it inflicts its damage.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object), the weapon gains the broken condition.
+Ammunition that strikes a babau is automatically destroyed after it inflicts its damage.
 
 ### Description
 

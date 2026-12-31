@@ -115,7 +115,8 @@ maximum range of 100 feet.
 
 **Weathering (Ex)** A lichen leshy can release a slow-acting acid that dissolves stone and organic
 material. By remaining in contact with a 5-foot-square area for 8 hours, the leshy can deal 3d6
-points of acid damage to the surface, ignoring [hardness](ref/umr/hardness) less than 10.
+points of acid damage to the surface, ignoring
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) less than 10.
 
 ### Description
 

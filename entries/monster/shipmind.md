@@ -107,12 +107,12 @@ Treasure: Standard; mostly gemstones
 
 **Container (Ex)** A shipmind dwells within an immobile container of partially organic material
 grown by its Dominion masters. This container functions somewhat like a suit of armor for the
-shipmind. A shipmind container has [hardness](ref/umr/hardness) 10 and 240 hit points, and can be
-damaged by sunder attempts. A shipmind container that gains the broken quality grants only a +5
-armor bonus to the shipmind within, and does not allow the shipmind to heal negative levels gained
-during a prolonged period outside of the container (see Limited Mobility). The partially crystalline
-nature of a shipmind container makes it vulnerable to shatter spells, and sonic damage bypasses the
-container's hardness and inflicts full damage.
+shipmind. A shipmind container has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10
+and 240 hit points, and can be damaged by sunder attempts. A shipmind container that gains the
+broken quality grants only a +5 armor bonus to the shipmind within, and does not allow the shipmind
+to heal negative levels gained during a prolonged period outside of the container (see Limited
+Mobility). The partially crystalline nature of a shipmind container makes it vulnerable to shatter
+spells, and sonic damage bypasses the container's hardness and inflicts full damage.
 
 **Immerse (Ex)** When a shipmind in its container successfully grabs a Large or smaller target with
 one of its slam attacks, it can attempt to drag that target into its body as a swift action. To

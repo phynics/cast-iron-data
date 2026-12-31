@@ -80,8 +80,8 @@ the table below to determine the strength of a mirror witch's patron mirror.
 |19th–20th|30|15|21|—|
 
 **Hardness:** As the connection between the witch and her patron mirror becomes more powerful, so
-does the [hardness](ref/umr/hardness) of the mirror, making it more difficult to damage. This value
-is the hardness of the patron mirror.
+does the [hardness](ref/rule/breaking-things#sec-smashing-an-object) of the mirror, making it more
+difficult to damage. This value is the hardness of the patron mirror.
 
 **Hit Points:** The base hit points of a mirror witch's patron mirror are based on what kind of
 mirror she chooses. A steel mirror has 4 hit points and a glass mirror has 1 hit point. The patron

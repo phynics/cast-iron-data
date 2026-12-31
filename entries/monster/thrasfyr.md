@@ -108,9 +108,9 @@ were its own limbs. As a standard action, it can cause these chains to snake out
 30 feet. All creatures in this area take 10d6 points of slashing damage and become entangled - a DC
 20 Reflex save halves the damage and negates the entangled condition. An entangled creature can
 escape with a DC 20 Reflex save or a DC 30 Escape Artist check made as a full-round action. The
-chains can also be sundered ([hardness](ref/umr/hardness) 10, hp 20, Break DC 28). The thrasfyr
-creates these chains from its own body-destroyed chains regrow in 24 hours. The save DC is
-Dexterity-based.
+chains can also be sundered ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, hp 20,
+Break DC 28). The thrasfyr creates these chains from its own body-destroyed chains regrow in 24
+hours. The save DC is Dexterity-based.
 
 **Master's Bond (Su)** A thrasfyr can form a bond with a willing creature by touching that creature.
 This allows the thrasfyr to communicate telepathically with the bonded creature with no range

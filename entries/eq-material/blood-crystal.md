@@ -28,7 +28,8 @@ crystal. Unworked blood crystal has a value of 500 gp per pound. Weapons made wi
 have one-half the normal hit points. Armor and shields cannot be made of blood crystal, as they
 would feed on the wearer's own wounds.
 
-Blood crystal has 10 hit points per inch of thickness and [hardness](ref/umr/hardness) 10.
+Blood crystal has 10 hit points per inch of thickness and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10.
 
 |Type of Blood Crystal Item|Item Price Modifier|
 | --- | --- |

@@ -61,9 +61,9 @@ can use [comprehend languages](ref/spell/comprehend-languages) at will.
 ### Composition
 
 Whether they're massive stone statues or golden arks, idols each have an Armor Class,
-[hardness](ref/umr/hardness), and hit points for normal magical objects of their size and
-composition. For every 10 points of the idol's Ego score, add 2 to its hardness and 10 to its hit
-points.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object), and hit points for normal magical
+objects of their size and composition. For every 10 points of the idol's Ego score, add 2 to its
+hardness and 10 to its hit points.
 
 An idol's Fortitude and Reflex saving throw bonuses are equal to 2 + 1/2 its Ego score (rounded
 down); to determine its Will save bonus, add the idol's Wisdom modifier to this amount.

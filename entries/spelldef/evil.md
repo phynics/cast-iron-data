@@ -14,7 +14,7 @@ page = "137"
 kind = "none"
 +++
 
-## Evil (spell discriptor)
+## Evil
 
 Spells that draw upon evil powers or conjure creatures from evil-aligned planes or with the evil
 subtype should have the evil descriptor.

@@ -47,9 +47,9 @@ as it no longer has a body to inhabit.
 
 If the mirror's capacity is exceeded, one victim's soul (determined randomly) is set free and
 immediately reconnects with its duplicate body if available. If the mirror is destroyed
-([hardness](ref/umr/hardness) 1, 5 hit points), all victims currently trapped in it are freed.
-Unless the mirror is destroyed, not even a [miracle](ref/spell/miracle) or [wish](ref/spell/wish)
-can restore the trapped creature's spirit to its body.
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 1, 5 hit points), all victims currently
+trapped in it are freed. Unless the mirror is destroyed, not even a [miracle](ref/spell/miracle) or
+[wish](ref/spell/wish) can restore the trapped creature's spirit to its body.
 
 ### Construction
 

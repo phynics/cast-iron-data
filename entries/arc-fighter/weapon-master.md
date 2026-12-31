@@ -83,4 +83,5 @@ weapon increase by +4. This ability replaces weapon training 4.
 
 At 19th level, a weapon master can take a standard action to make one attack with his chosen weapon
 as a touch attack that ignores [damage reduction](ref/rule/damage-reduction) (or
-[hardness](ref/umr/hardness), if attacking an object). This ability replaces armor mastery.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object), if attacking an object). This ability
+replaces armor mastery.

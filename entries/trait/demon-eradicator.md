@@ -16,6 +16,8 @@ kind = "trait"
 category = "Regional"
 +++
 
+**Prerequisite:** Mendevian crusader
+
 **Region:** Mendev
 
 **Benefit:** Anytime an outsider with the demon subtype must make a Will save against one of your

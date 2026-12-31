@@ -38,4 +38,5 @@ Artificial gills provide no protection against
 [temperature dangers or pressure damage](ref/rule/water-dangers) in the open seas. If artificial
 gills are submerged more than 100 feet below the surface, they take 1d6 points of damage per round
 until they are either brought into shallower water or they rupture from the pressure. Artificial
-gills have a [hardness](ref/umr/hardness) of 0, 10 hit points, and a break DC of 30.
+gills have a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 0, 10 hit points, and a
+break DC of 30.

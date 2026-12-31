@@ -24,4 +24,5 @@ armor.\
 [Power Attack](ref/feat/power-attack), base attack bonus +1, Craft (armor or weapons) 5 ranks,
 [aphorite](ref/race/aphorite).\
 **Benefit:** When performing a [sunder](ref/rule/sunder) combat maneuver, you ignore a number of
-points of [hardness](ref/umr/hardness) equal to your Intelligence modifier.
+points of [hardness](ref/rule/breaking-things#sec-smashing-an-object) equal to your Intelligence
+modifier.

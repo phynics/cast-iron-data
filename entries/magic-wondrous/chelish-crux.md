@@ -51,11 +51,11 @@ on either of these checks causes the crux to flash with fire and deals 2 points 
 to 2 if the activation order is reset.
 
 A Chelish Crux can be forced open with a successful DC 28 Strength check or destroyed through
-physical damage ([hardness](ref/umr/hardness) 10, hp 30). If a crux is forced open in either of
-these ways, it explodes into a 10-foot-radius [burst](ref/misc/burst) of fire, dealing 3d6+6 points
-of fire damage (Reflex DC 15 half) to all creatures and objects within the burst, including any
-objects held within the crux. If forced open or destroyed, the crux crumbles to ashes, and any
-objects it contained fall to the ground at the site of the fiery burst.
+physical damage ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, hp 30). If a crux
+is forced open in either of these ways, it explodes into a 10-foot-radius [burst](ref/misc/burst) of
+fire, dealing 3d6+6 points of fire damage (Reflex DC 15 half) to all creatures and objects within
+the burst, including any objects held within the crux. If forced open or destroyed, the crux
+crumbles to ashes, and any objects it contained fall to the ground at the site of the fiery burst.
 
 When opened properly, the crux unfolds into a 2-foot-square flat sheet of metal and wood. Any
 objects the crux contains sit on the center of the sheet. An unfolded crux automatically folds up

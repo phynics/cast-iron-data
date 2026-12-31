@@ -54,9 +54,9 @@ hands, the DC increases to 20.
 ::: paragraph statline
 Stilts for a Medium creature raise you 2 feet above the ground; stilts for a Small creature raise
 you 1 foot from the ground. You can use taller stilts, but each additional foot of elevation
-increases the Acrobatics DCs of using stilts by +5. A stilt has [hardness](ref/umr/hardness) 5 and
-10 hit points. If you only have one stilt, your speed drops to 5 feet because you can only hop
-rather than walk.
+increases the Acrobatics DCs of using stilts by +5. A stilt has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 5 and 10 hit points. If you only have
+one stilt, your speed drops to 5 feet because you can only hop rather than walk.
 :::
 
 ## Masterwork Stilts {#masterwork-stilts}

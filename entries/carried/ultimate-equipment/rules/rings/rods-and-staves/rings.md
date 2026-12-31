@@ -23,7 +23,8 @@ is already wearing two magic rings.
 
 Rings have no appreciable weight. Although exceptions exist that are crafted from glass or bone, the
 vast majority of rings are forged from metal—usually precious metals such as gold, silver, and
-platinum. A ring has AC 13, 2 hit points, [hardness](ref/umr/hardness) 10, and a break DC of 25.
+platinum. A ring has AC 13, 2 hit points,
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, and a break DC of 25.
 
 ## Activation {#activation}
 

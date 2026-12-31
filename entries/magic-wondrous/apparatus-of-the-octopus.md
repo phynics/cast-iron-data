@@ -61,8 +61,8 @@ They can grasp items, and the apparatus can hold up to a maximum of 600 pounds o
 the occupants and anything that it grasps.
 
 When active, an apparatus of the octopus has the following characteristics: hp 100;
-[hardness](ref/umr/hardness) 5; Speed 5 ft., swim 40 ft.; AC 16 (+7 natural, -1 size); CMB +10;
-CMD 20.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 5; Speed 5 ft., swim 40 ft.; AC 16 (+7
+natural, -1 size); CMB +10; CMD 20.
 
 ### Construction
 

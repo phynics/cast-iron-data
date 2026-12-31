@@ -110,7 +110,7 @@ apparel, typically one of the doll's eyes or a gem embedded into its neck or che
 soul focus remains intact, it can be used to animate another doll, using the same cost as creating a
 new construct. Once bound into the soul focus, the soul continues to learn. If it is put into a new
 doll body, the soul retains its personality and memories from its previous bodies. A soul focus has
-[hardness](ref/umr/hardness) 8, 12 hit points, and a break DC of 20.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, 12 hit points, and a break DC of 20.
 
 **Susceptible to Mind-Affecting Effects (Ex)** Like a soulbound doll, a guardian doll is susceptible
 to mind-affecting effects. However, due to the singular purpose with which it is imbued, its saves

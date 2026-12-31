@@ -127,8 +127,9 @@ as well as the direction and approximate distance of the dead creature.
 
 **Weathering Aura (Su)** A relictner radiates an entropic aura of decay and disrepair. All objects
 within 30 feet of a relictner, including held and worn nonmagical objects, have their
-[hardness](ref/umr/hardness) reduced by 5, to a minimum of 0, as long as they are within the area of
-the weathering aura and for 1 round after leaving the area. This is a curse effect.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) reduced by 5, to a minimum of 0, as long
+as they are within the area of the weathering aura and for 1 round after leaving the area. This is a
+curse effect.
 
 ### Description
 

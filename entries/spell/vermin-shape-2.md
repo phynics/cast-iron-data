@@ -31,7 +31,6 @@ levels = [
   { class = "Hunter", level = 4 },
   { class = "Investigator", level = 5 },
   { class = "Magus", level = 5 },
-  { class = "Red Mantis Assassin", level = 5 },
   { class = "Sorcerer", level = 5 },
   { class = "Witch", level = 4 },
   { class = "Wizard", level = 5 },
@@ -52,7 +51,7 @@ summary = { text = "As vermin shape, but Tiny or Large.", publication = "ultimat
 title = "Spell statistics"
 School: transmutation
 Level: 4: Druid, Hunter, Witch\
-5: Alchemist, Arcanist, Investigator, Magus, Red Mantis Assassin, Sorcerer, Wizard
+5: Alchemist, Arcanist, Investigator, Magus, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S, M (a piece of the creature whose form you plan to assume)
 Range: personal

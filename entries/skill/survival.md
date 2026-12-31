@@ -158,9 +158,9 @@ With a successful DC 15 Survival check and 1 hour of work, you can build the fol
 tools and structures from natural materials using a handaxe, kukri, utility knife, or similar item
 (including anything that can be used as a shovel, if building a snow cave). Without a proper tool,
 you have to use improvised tools (imposing a -2 penalty on the Survival check). Makeshift structures
-and objects have half the normal [hardness](ref/umr/hardness) and hit points of a properly
-constructed version, and have a 10% chance of falling apart for each day of use. GMs may choose to
-allow other primitive tools based on these, at their discretion.
+and objects have half the normal [hardness](ref/rule/breaking-things#sec-smashing-an-object) and hit
+points of a properly constructed version, and have a 10% chance of falling apart for each day of
+use. GMs may choose to allow other primitive tools based on these, at their discretion.
 
 **Cooking Vessel:** Flat rocks can be used as primitive frying pans, and wood can be hollowed out
 and charred to make simple bowls and even pots.

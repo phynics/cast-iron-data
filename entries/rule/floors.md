@@ -54,8 +54,8 @@ section more treacherous. Slippery floors increase the DC of Acrobatics checks b
 from iron, but large ones can also be made from iron-bound timbers. Many grates have hinges to allow
 access to what lies below (such grates can be locked like any door), while others are permanent and
 designed to not move. A typical 1-inch-thick iron grate has 25 hit points,
-[hardness](ref/umr/hardness) 10, and a DC of 27 for Strength checks to break through it or tear it
-loose.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, and a DC of 27 for Strength checks
+to break through it or tear it loose.
 
 **Ledge:** Ledges allow creatures to walk above some lower area. They often circle around pits, run
 along underground streams, form balconies around large rooms, or provide a place for archers to

@@ -34,15 +34,16 @@ Weight: 1 lb.
 
 These sleek gloves bear a faint scaled pattern and shimmer slightly, as if they were covered in ice
 crystals. While in cold or colder weather, rimeshaper gloves allow the wearer to solidify nearby
-snow or ice into a light or one-handed weapon of normal quality with a [hardness](ref/umr/hardness)
-of 2. Creating such a weapon takes the same amount of time that it would take to draw it from a
-sheath - a move action for most, but faster for a wearer with the [Quick Draw](ref/feat/quick-draw)
-feat or a similar ability, for example. These weapons evaporate if left unattended for 1 round;
-otherwise, they last for 1 minute, after which they melt into pure liquid. Alternatively, as a move
-action, the wearer can cause actual ice crystals to form over the gloves, causing them to act as
-[masterwork](ref/rule/masterwork-weapons) [spiked gauntlets](ref/eq-weapon/spiked-gauntlet) that
-also grant a +2 competence bonus on [Climb](ref/skill/climb) checks. This effect lasts until it is
-dismissed as a standard action. Finally, the gloves grant the wearer cold resistance 5.
+snow or ice into a light or one-handed weapon of normal quality with a
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 2. Creating such a weapon takes the
+same amount of time that it would take to draw it from a sheath - a move action for most, but faster
+for a wearer with the [Quick Draw](ref/feat/quick-draw) feat or a similar ability, for example.
+These weapons evaporate if left unattended for 1 round; otherwise, they last for 1 minute, after
+which they melt into pure liquid. Alternatively, as a move action, the wearer can cause actual ice
+crystals to form over the gloves, causing them to act as [masterwork](ref/rule/masterwork-weapons)
+[spiked gauntlets](ref/eq-weapon/spiked-gauntlet) that also grant a +2 competence bonus on
+[Climb](ref/skill/climb) checks. This effect lasts until it is dismissed as a standard action.
+Finally, the gloves grant the wearer cold resistance 5.
 
 ### Construction
 

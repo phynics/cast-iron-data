@@ -98,9 +98,9 @@ are treated as magic and evil weapons for the purpose of overcoming
 > up in this way, it is exposed to the seeded one's seedborne consumption until it is affected. In
 > addition, every full day a victim remains tied up in this way is instead treated as though a month
 > had passed for the purpose of the seedborne consumption disease. The tendrils each have
-> [hardness](ref/umr/hardness) 5 and 10 hit points. If a creature tears free or destroys a tendril,
-> the seeded creature regrows enough of the vines that make up its tendrils to regain its lost
-> tendril attack after 1 minute.
+> [hardness](ref/rule/breaking-things#sec-smashing-an-object) 5 and 10 hit points. If a creature
+> tears free or destroys a tendril, the seeded creature regrows enough of the vines that make up its
+> tendrils to regain its lost tendril attack after 1 minute.
 >
 > **Insidious Mind (Su):** When a seeded one succeeds at a saving throw against a psychic charm, a
 > compulsion, or another mind-affecting spell or [spell-like ability](ref/umr/spell-like-abilities)

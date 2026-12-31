@@ -41,6 +41,6 @@ When activated, a plasma blade's heavy, ornate handle projects a quantum field t
 energized plasma in a 2- to 3-foot-long "blade." Attacks made with a plasma blade resolve as touch
 attacks. Half the damage it deals is electricity and the other half is fire. When the wielder
 attacks an object, damage from a plasma blade ignores the first 20 points of
-[hardness](ref/umr/hardness) and its damage is not halved (even though energy damage is usually
-halved when applied to objects). Thanks to its quantum containment, a plasma blade deals half damage
-against incorporeal creatures, despite not being a magical weapon.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and its damage is not halved (even
+though energy damage is usually halved when applied to objects). Thanks to its quantum containment,
+a plasma blade deals half damage against incorporeal creatures, despite not being a magical weapon.

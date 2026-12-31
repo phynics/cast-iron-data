@@ -35,7 +35,7 @@ feats.
 
 ### Betrayal Feats
 
-**Sources:** Champions of Corruption pg 22\
+**Sources:** Champions of Corruption pg 20\
 "Teamwork" is a relative term. Many villains don't concern themselves with collateral damage and
 make their plans with exceeding ruthlessness. Presented here (6 feats) are several teamwork feats
 with the common theme of reaping a benefit at your allies' expense. All of these feats refer to an

@@ -122,9 +122,10 @@ risks being poisoned on its turn each round.
 an attempt to sever the peluda's tail (including area attacks or attacks that cause piercing or
 bludgeoning damage) affects its body. To sever the tail, an opponent must target the tail and
 attempt a sunder combat maneuver with a slashing weapon. The tail is considered a separate weapon
-with [hardness](ref/umr/hardness) 5 and hit points equal to the peluda's HD. The opponent must deal
-enough damage on a single blow to reduce the tail's hit points to 0 or fewer. If the tail is
-severed, the peluda can no longer attack with it and takes 2d6 points of bleed damage each round.
+with [hardness](ref/rule/breaking-things#sec-smashing-an-object) 5 and hit points equal to the
+peluda's HD. The opponent must deal enough damage on a single blow to reduce the tail's hit points
+to 0 or fewer. If the tail is severed, the peluda can no longer attack with it and takes 2d6 points
+of bleed damage each round.
 
 ### Description
 

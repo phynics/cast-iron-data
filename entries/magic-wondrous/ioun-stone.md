@@ -39,8 +39,8 @@ any use. When a character first acquires a stone, she must hold it and then rele
 takes up a circling orbit 1d3 feet from her head. Thereafter, a stone must be grasped or netted to
 separate it from its owner. The owner may voluntarily seize and stow a stone (to keep it safe while
 she is sleeping, for example), but she loses the benefits of the stone during that time. Ioun stones
-have AC 24, 10 hit points, and [hardness](ref/umr/hardness) 5. The powers of each stone vary
-depending on its color and shape (see the table below).
+have AC 24, 10 hit points, and [hardness](ref/rule/breaking-things#sec-smashing-an-object) 5. The
+powers of each stone vary depending on its color and shape (see the table below).
 
 ### Construction
 

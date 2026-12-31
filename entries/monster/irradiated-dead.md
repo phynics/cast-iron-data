@@ -139,15 +139,15 @@ bay within Silver Mount that were originally intended to aid the crew of the Div
 in strange and hostile environments. Lacking full understanding of what they were working with, the
 lieutenant and her apprentices mixed and distilled these strange chemicals into a viscous, orange
 fluid that augmented physical strength and coordination while also thickening the outer layers of
-skin to a rock-like [hardness](ref/umr/hardness). She believed that replacing the subjects' blood
-with the orange liquid, along with controlled exposure to a smashed piece of wreckage leaking
-radiation, would yield the obedient soldiers she desired. When the first two test subjects completed
-the regimen, they awoke with a savage hunger for the flesh of their kind and rose up to fight her.
-The lieutenant escaped that first trial with only the loss of her right eye and her right hand just
-above the wrist. Her two apprentices were not so lucky. Subsequent refinements and tests yielded no
-better results. Though these latest test subjects retained their free will, their hunger for raw
-flesh was just as potent as the earlier attempts. And as they're generally more powerful than their
-Technic League creators, the irradiated dead saw no reason to serve their creators in any way.
+skin to a rock-like hardness. She believed that replacing the subjects' blood with the orange
+liquid, along with controlled exposure to a smashed piece of wreckage leaking radiation, would yield
+the obedient soldiers she desired. When the first two test subjects completed the regimen, they
+awoke with a savage hunger for the flesh of their kind and rose up to fight her. The lieutenant
+escaped that first trial with only the loss of her right eye and her right hand just above the
+wrist. Her two apprentices were not so lucky. Subsequent refinements and tests yielded no better
+results. Though these latest test subjects retained their free will, their hunger for raw flesh was
+just as potent as the earlier attempts. And as they're generally more powerful than their Technic
+League creators, the irradiated dead saw no reason to serve their creators in any way.
 
 Not long after these experiments, several irradiated dead were turned loose or escaped. Rumors
 persist within the Technic League of study specimens that were kept in secret, and some foolish

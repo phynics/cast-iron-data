@@ -41,8 +41,9 @@ animated vines bursts out from within the bolas. For every 5 by which the combat
 exceeds the target's modified CMD, the duration of this condition increases by 1 round. An entangled
 creature can break free with a successful DC 20 Strength or Escape Artist check.
 
-The animated ropes employed by a grasping bolas have AC 22, [hardness](ref/umr/hardness) 10, and DR
-5/slashing. If a grasping bolas is severed (all 12 hit points are lost to damage), it is destroyed.
+The animated ropes employed by a grasping bolas have AC 22,
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, and DR 5/slashing. If a grasping
+bolas is severed (all 12 hit points are lost to damage), it is destroyed.
 
 ### Construction
 

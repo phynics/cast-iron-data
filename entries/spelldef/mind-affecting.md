@@ -14,7 +14,7 @@ page = "138"
 kind = "none"
 +++
 
-## Mind-Affecting (spell discriptor)
+## Mind-Affecting
 
 A mind-affecting spell works only against creatures with an Intelligence score of 1 or higher.
 Mindless creatures (those with an Intelligence score of ---) and undead are immune to mind-affecting

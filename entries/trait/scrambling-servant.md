@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** mountains
+**Region:** warm mountains
 
 **Flavor:** You were hired or captured by giants and found yourself frequently scrambling up and
 down giant-sized furniture or slave pit walls. As a result, you are an agile climber.

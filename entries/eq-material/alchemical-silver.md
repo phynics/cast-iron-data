@@ -26,7 +26,8 @@ on the damage roll (with a minimum of 1 point of damage). The alchemical silveri
 applied to nonmetal items, and it doesn't work on rare metals such as adamantine, cold iron, and
 mithral.
 
-Alchemical silver has 10 hit points per inch of thickness and [hardness](ref/umr/hardness) 8.
+Alchemical silver has 10 hit points per inch of thickness and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8.
 
 |Type of Alchemical Silver Item|Item Price Modifier|
 | --- | --- |

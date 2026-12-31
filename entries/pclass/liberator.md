@@ -108,9 +108,9 @@ attack. Opponents who cannot be caught flat-footed (such as through improved unc
 immune to this effect.
 
 **Greater Sunder (Ex):** Beginning at 6th level, a liberator ignores half of an object's
-[hardness](ref/umr/hardness) when making a sunder attack or attacking an object. He also gains a +2
-morale bonus on his opposed attack roll when making a sunder attempt (but not when defending against
-a sunder attempt).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) when making a sunder attack or attacking
+an object. He also gains a +2 morale bonus on his opposed attack roll when making a sunder attempt
+(but not when defending against a sunder attempt).
 
 **Steely Resolve (Ex):** A liberator fears magical domination more than anything else, for the
 enslavement of the mind is difficult to detect and remove. At 7th level, whenever a liberator is

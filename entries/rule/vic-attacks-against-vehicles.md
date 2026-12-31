@@ -48,9 +48,9 @@ device, or conveyance (if any).
 >
 > **Attacking Propulsion:** Propulsion often has its own set of statistics, while creatures
 > propelling a vehicle use their own statistics. Other types of propulsion have hit points and
-> [hardness](ref/umr/hardness) determined by multiplying the values listed in
-> [Propulsion Devices](ref/rule/propulsion-devices) by the vehicle's total number of squares of that
-> type. Individual vehicle stat blocks also detail their propulsion.
+> [hardness](ref/rule/breaking-things#sec-smashing-an-object) determined by multiplying the values
+> listed in [Propulsion Devices](ref/rule/propulsion-devices) by the vehicle's total number of
+> squares of that type. Individual vehicle stat blocks also detail their propulsion.
 >
 > If a vehicle is being pulled by creatures, and any of those creatures is killed, dazed, stunned,
 > or becomes unconscious, the vehicle comes to a sudden stop (see

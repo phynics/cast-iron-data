@@ -14,7 +14,7 @@ page = "138"
 kind = "none"
 +++
 
-## Good (spell discriptor)
+## Good
 
 Spells that draw upon the power of true goodness or conjure creatures from good-aligned planes or
 with the good subtype should have the good descriptor.

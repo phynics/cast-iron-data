@@ -74,8 +74,9 @@ swords secret more than once.
 The lore warden adds [one-third](ref/misc/fractions-and-rounding) her class level on attack rolls to
 confirm critical hits. At 11th level, whenever she confirms a critical hit, her weapon attacks
 ignore the first 5 points of [damage reduction](ref/rule/damage-reduction) or
-[hardness](ref/umr/hardness) the target has until the end of her next turn. At 19th level, the lore
-warden can automatically confirm a critical hit once per round when she threatens a critical hit.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) the target has until the end of her next
+turn. At 19th level, the lore warden can automatically confirm a critical hit once per round when
+she threatens a critical hit.
 
 ### Hair's Breadth (Ex) {#hair-s-breadth}
 

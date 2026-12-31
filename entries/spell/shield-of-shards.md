@@ -60,8 +60,8 @@ determines your spell save DCs. The shards deal an amount of slashing and pierci
 1d4 points + 1 point per shard beyond the first, and have a threat range of 19-20. They are
 considered magic weapons for the purpose of bypassing [damage reduction](ref/rule/damage-reduction).
 Additionally, if your shield is made from a special material (such as adamantine), the shards
-penetrate damage reduction and [hardness](ref/umr/hardness) as if they were weapons made from the
-same material.
+penetrate damage reduction and [hardness](ref/rule/breaking-things#sec-smashing-an-object) as if
+they were weapons made from the same material.
 
 At the end of this spell's duration, the shards reform into their original shield form. You regain
 its shield bonus to AC, provided you still have a free hand in which to wield it. Otherwise, the

@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** urban
+**Region:** Any City
 
 **Flavor:** You grew up helping with a family business or were mentored by an expert in some craft
 or profession, who taught you diligence.

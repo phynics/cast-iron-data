@@ -83,8 +83,9 @@ Treasure: None
 ### Special Abilities
 
 **Sawtooth (Ex)** The serrated mandibles of a stalk beetle allow it to ignore
-[hardness](ref/umr/hardness) of 5 or less when attacking objects. In addition, a stalk beetle deals
-1 point of [bleed](ref/rule/bleed) damage upon a successful critical hit with its bite attack.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 or less when attacking objects. In
+addition, a stalk beetle deals 1 point of [bleed](ref/rule/bleed) damage upon a successful critical
+hit with its bite attack.
 
 ### Description
 

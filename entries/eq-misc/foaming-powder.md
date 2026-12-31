@@ -29,8 +29,8 @@ feet of thick green foam. Unless contained, in 1 round the foam fills a 5-foot-s
 round. Ground covered with the foam is treated as
 [difficult terrain](ref/rule/terrain-and-obstacles), but is otherwise harmless. After 1 hour, the
 foam hardens to form a buoyant material roughly the density of honeycomb. The cured foam is easy to
-cut, with [hardness](ref/umr/hardness) 0 and 5 hit points per foot of thickness. The cured foam
-breaks down over a few days, and even faster if exposed to water. Casting
+cut, with [hardness](ref/rule/breaking-things#sec-smashing-an-object) 0 and 5 hit points per foot of
+thickness. The cured foam breaks down over a few days, and even faster if exposed to water. Casting
 [transmute mud to rock](ref/spell/transmute-mud-to-rock) on uncured foam converts it into a soft,
 pumice-like stone (hardness 2, 5 hit points per inch of thickness).
 

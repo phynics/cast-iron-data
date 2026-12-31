@@ -40,7 +40,7 @@ it, producing an _[alter winds](ref/spell/alter-winds)_ effect to decrease the w
 one step. A flying platform can normally carry 800 pounds at a speed of 40 feet, but it can carry up
 to twice this amount with a reduced speed of 30 feet. A flying platform can hover without need for a
 [Fly](ref/skill/fly) check, and grants a +5 bonus on any other Fly checks made to operate it. It has
-[hardness](ref/umr/hardness) 10 and 60 hit points.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and 60 hit points.
 
 ### Construction
 

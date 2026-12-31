@@ -30,5 +30,5 @@ of 15 feet per round for up to 2 minutes. A clockwork prowler cannot move throug
 of movement. If its brake is not released immediately after winding, the prowler loses 1 round of
 movement for every 2 rounds it sits idle. The clockwork prowler can carry up to 20 pounds of weight
 at full speed, or up to 50 pounds at a speed of 10 feet. Higher weights prevent the prowler from
-moving. A clockwork prowler has [hardness](ref/umr/hardness) 5 and 90 hit points, and when in motion
-has AC 12 (a motionless clockwork prowler has AC 5).
+moving. A clockwork prowler has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 5 and 90
+hit points, and when in motion has AC 12 (a motionless clockwork prowler has AC 5).

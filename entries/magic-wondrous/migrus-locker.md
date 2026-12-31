@@ -42,8 +42,9 @@ partially-reconstituted migrus is visible inside, consuming the remnants of its 
 
 The migrus has attributes of a [cat](ref/monster/familiar-cat) [familiar](ref/sidekick/familiar)
 except it has the construct type. The migrus always does its best to return to its master and cannot
-be permanently destroyed by normal means. If the locker is destroyed ([hardness](ref/umr/hardness)
-5, 10 hp), the migrus is destroyed, no matter the distance to the locker.
+be permanently destroyed by normal means. If the locker is destroyed
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, 10 hp), the migrus is destroyed, no
+matter the distance to the locker.
 
 ### Construction
 

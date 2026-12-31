@@ -41,8 +41,9 @@ viscera within the jar start to regenerate into a new undead body for the subjec
 hit points per hour. The subject is [helpless](ref/misc/helpless) until restored to full hit points.
 Once used to regenerate an undead creature, a canopic jar of unlife is destroyed. If the jar is
 opened manually after viscera are secured in it, the contents disintegrate with an ear-piercing
-scream and the jar loses all magical power. Smashing the jar ([hardness](ref/umr/hardness) 8, hp 20)
-also destroys the vessel and the viscera within.
+scream and the jar loses all magical power. Smashing the jar
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, hp 20) also destroys the vessel and
+the viscera within.
 
 A canopic jar of unlife only functions if linked to an undead creature during its creation; existing
 undead creatures or creatures with phylacteries (such as [liches](ref/template/lich)) or with the

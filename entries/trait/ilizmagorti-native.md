@@ -20,7 +20,7 @@ category = "Campaign"
 
 **Flavor:** You grew up in the city of Ilizmagorti on Mediogalti Island, a pirate port infamous for
 both the scoundrels who visit it and the feared Red Mantis assassins who run it. You've been around
-pirates all your life, but You've learned to be wary in your dealings with people, as there's no
+pirates all your life, but you've learned to be wary in your dealings with people, as there's no
 telling who might be a Red Mantis in disguise.
 
 Looking to make your fortune, you hopped aboard a pirate ship in Ilizmagorti, and decided to

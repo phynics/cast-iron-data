@@ -35,9 +35,9 @@ The following weapon is generally available only to members of the indicated rac
 
 This +2 [wounding](ref/magic-enh/wounding) [harpoon](ref/eq-weapon/harpoon) has a head carved from
 whalebone, and has been fitted with a grip akin to that of a calvary lance. It deals double damage
-to and ignores the [hardness](ref/umr/hardness) of wooden objects, including most ships. These
-weapons frequently appear among Absalom's Sea Cavalry, and are responsible for many of the wrecks in
-the Flotsam Graveyard.
+to and ignores the [hardness](ref/rule/breaking-things#sec-smashing-an-object) of wooden objects,
+including most ships. These weapons frequently appear among Absalom's Sea Cavalry, and are
+responsible for many of the wrecks in the Flotsam Graveyard.
 
 ### Construction
 

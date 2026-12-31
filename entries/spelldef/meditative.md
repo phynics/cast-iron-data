@@ -14,7 +14,7 @@ page = "12"
 kind = "none"
 +++
 
-## Meditative (spell discriptor)
+## Meditative
 
 Meditative spells are not cast like other spells - they are cast during the period of the day when a
 spellcaster prepares her spells. A meditative spell must already be prepared at the time when you

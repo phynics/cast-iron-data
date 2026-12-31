@@ -32,9 +32,10 @@ to any unattended organic material or surface (such as wood, paper, hide, or rop
 bone paste undergoes another alchemical reaction and begins to eat away at the material, dealing 1d4
 points of damage each round for 1d6+1 rounds, eating away first at the part of the object to which
 it was applied and spreading briefly to other parts of the object before dissipating and leaving a
-small amount of residual dust. Bone paste ignores an organic object's [hardness](ref/umr/hardness),
-and does not deal damage to inorganic objects or surfaces (such as metal, stone, or ceramic). One
-pouch of bone paste is enough to cover 1 square foot of surface, or (because of waste and spills) up
-to 20 smaller applications of approximately 2 square inches each.
+small amount of residual dust. Bone paste ignores an organic object's
+[hardness](ref/rule/breaking-things#sec-smashing-an-object), and does not deal damage to inorganic
+objects or surfaces (such as metal, stone, or ceramic). One pouch of bone paste is enough to cover 1
+square foot of surface, or (because of waste and spills) up to 20 smaller applications of
+approximately 2 square inches each.
 
 **Construction:** Craft (Alchemy) DC 20

@@ -17,7 +17,7 @@ page = "240"
 [fields]
 kind = "spell"
 school = "abjuration"
-descriptors = ["good"]
+descriptors = ["lawful"]
 levels = [
   { class = "Arcanist", level = 2 },
   { class = "Cleric", level = 2 },
@@ -53,7 +53,7 @@ Duration: 1 minute/level (D)
 Saving throw: Will negates (harmless)
 Spell resistance: no; see text
 Targets: creatures touched
-Descriptors: good
+Descriptors: lawful
 :::
 
 ### Communal Protection from Chaos

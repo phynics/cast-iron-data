@@ -27,9 +27,9 @@ for the region. You've avoided the sleazy, dirty town for most of your life, tra
 when absolutely necessary, and although you don't relish the prospect of going there now, you see
 little other choice (especially if one of your superiors is ordering you to go investigate).
 
-Fortunately, an eccentric friend of yours (pick another PC) is in town, and You've heard this friend
+Fortunately, an eccentric friend of yours (pick another PC) is in town, and you've heard this friend
 will be taking part in some gambling thing at a place called the Gold Goblin. Your friend's always
-had better luck interacting with the cityfolk, so You've decided to accompany your friend to this
+had better luck interacting with the cityfolk, so you've decided to accompany your friend to this
 gambling tournament and plan on letting him find a safe place for you to stay while you're in town.
 Your long life of self-sustenance has toughened you and made you more resistant to hardship, in any
 event.

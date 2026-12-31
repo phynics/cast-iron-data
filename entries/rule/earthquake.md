@@ -64,6 +64,6 @@ but particularly powerful earthquakes and any resulting difficult terrain can in
 
 **Structures:** Most wood or masonry buildings collapse during an earthquake. Structures built of
 stone or reinforced masonry take 100 points of damage that is not reduced by
-[hardness](ref/umr/hardness). Large structures such as castles might not collapse outright, but
-certain features such as towers or entire sections of a wall might. Creatures caught in a structure
-that is destroyed suffer collapse effects.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). Large structures such as castles might
+not collapse outright, but certain features such as towers or entire sections of a wall might.
+Creatures caught in a structure that is destroyed suffer collapse effects.

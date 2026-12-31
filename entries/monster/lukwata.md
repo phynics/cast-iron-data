@@ -109,7 +109,7 @@ deposits of magical energy. These nodes are responsible for the magical feedback
 lukwata, granting it its [spell resistance](ref/rule/spell-resistance),
 [damage reduction](ref/rule/damage-reduction), dispelling bite, and digest magic abilities. Dispel
 magic cast on a lukwata can negate these powers for 1 minute - the CL of the effect is treated as
-the lukwata's Hit Dice (CL 11th for most lukwatas).
+the lukwata's Hit Dice (CL 14th for most lukwatas).
 
 ### Description
 
