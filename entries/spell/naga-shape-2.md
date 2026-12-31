@@ -55,6 +55,8 @@ Target: you
 Subschool: polymorph
 :::
 
+The book gives this spell a bloodrager level of 5, but a bloodrager casts spells of 4th level at most.
+
 ### Naga Shape II
 
 This spell functions as [naga shape I](ref/spell/naga-shape-1). Additionally, if the form you assume

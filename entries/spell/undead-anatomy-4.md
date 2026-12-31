@@ -20,7 +20,6 @@ school = "transmutation"
 subschools = ["polymorph"]
 levels = [
   { class = "Arcanist", level = 8 },
-  { class = "Red Mantis Assassin", level = 8 },
   { class = "Sorcerer", level = 8 },
   { class = "Wizard", level = 8 },
 ]
@@ -39,7 +38,7 @@ summary = { text = "As undead anatomy III, but with more abilities.", publicatio
 ::: statblock
 title = "Spell statistics"
 School: transmutation
-Level: 8: Arcanist, Red Mantis Assassin, Sorcerer, Wizard
+Level: 8: Arcanist, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S, M (a piece of the creature whose form you plan to assume)
 Range: personal

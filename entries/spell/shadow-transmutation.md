@@ -55,6 +55,8 @@ Subschool: shadow
 Descriptors: shadow
 :::
 
+The book gives this spell a medium level of 6, but a medium casts spells of 4th level at most.
+
 You suffuse one subject's body with energy from the Shadow Plane, altering its form to match a
 creature from the Shadow Plane. Shadow transmutation can mimic any of the following spells: animal
 growth, anthropomorphic animal, enlarge person, fins to feet, longarm, polymorph, reduce person, and

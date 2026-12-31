@@ -20,7 +20,6 @@ school = "transmutation"
 subschools = ["polymorph"]
 levels = [
   { class = "Arcanist", level = 7 },
-  { class = "Red Mantis Assassin", level = 7 },
   { class = "Sorcerer", level = 7 },
   { class = "Wizard", level = 7 },
 ]
@@ -39,7 +38,7 @@ summary = { text = "Assume the form of a magical beast.", publication = "ultimat
 ::: statblock
 title = "Spell statistics"
 School: transmutation
-Level: 7: Arcanist, Red Mantis Assassin, Sorcerer, Wizard
+Level: 7: Arcanist, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S, M (a piece of the creature whose form you plan to assume)
 Range: personal

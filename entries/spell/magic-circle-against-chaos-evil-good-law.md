@@ -10,7 +10,6 @@ provenance = [
 [fields]
 kind = "spell"
 school = "abjuration"
-descriptors = ["good"]
 levels = [
   { class = "Arcanist", level = 3 },
   { class = "Cleric", level = 3 },
@@ -18,7 +17,6 @@ levels = [
   { class = "Medium", level = 3 },
   { class = "Occultist", level = 3 },
   { class = "Oracle", level = 3 },
-  { class = "Paladin", level = 3 },
   { class = "Shaman", level = 3 },
   { class = "Sorcerer", level = 3 },
   { class = "Spiritualist", level = 3 },
@@ -42,7 +40,7 @@ summary = { text = "As protection spells, but 10-ft. radius and 10 min./level.",
 ::: statblock
 title = "Spell statistics"
 School: abjuration
-Level: 3: Arcanist, Cleric, Inquisitor, Medium, Occultist, Oracle, Paladin, Shaman, Sorcerer, Spiritualist, Summoner, Unchained Summoner, Warpriest, Wizard
+Level: 3: Arcanist, Cleric, Inquisitor, Medium, Occultist, Oracle, Shaman, Sorcerer, Spiritualist, Summoner, Unchained Summoner, Warpriest, Wizard
 Casting time: 1 standard action
 Components: V, S, M/DF (a 3-ft.-diameter circle of powdered silver)
 Range: touch
@@ -50,8 +48,9 @@ Duration: 10 minutes/level
 Saving throw: Will negates (harmless)
 Spell resistance: no; see text
 Area: 10-ft.-radius emanation from touched creature
-Descriptors: good
 :::
+
+The descriptor and some class levels depend on the version. Magic circle against chaos is a lawful spell and magic circle against evil is a good spell; both are also paladin 3 spells. Magic circle against good is an evil spell and magic circle against law is a chaotic spell; both are also antipaladin 3 spells.
 
 - [Magic Circle Against Evil](ref/spell/magic-circle-against-evil)
 - [Magic Circle Against Chaos](ref/spell/magic-circle-against-chaos)
