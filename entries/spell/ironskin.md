@@ -39,7 +39,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "1 minute/level (d; see text)"
+duration = "1 minute/level (D; see text)"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "+4 or more natural armor; end it to negate a crit. Bonus rises to +7 at 15th level.", written = true }
@@ -52,7 +52,7 @@ Level: 2: Alchemist, Antipaladin, Bloodrager, Cleric, Druid, Hunter, Investigato
 Casting time: 1 standard action
 Components: V, S, M/DF (a pinch of forge soot)
 Range: personal
-Duration: 1 minute/level (d; see text)
+Duration: 1 minute/level (D; see text)
 Saving throw: none
 Spell resistance: no
 Target: you

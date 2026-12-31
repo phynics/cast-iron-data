@@ -23,7 +23,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "1 round/level (d; see below)"
+duration = "1 round/level (D; see below)"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "Free die to AC each round; immune to sneak attack. End the spell to negate a critical hit.", written = true }
@@ -36,7 +36,7 @@ Level: 5: Investigator
 Casting time: 1 standard action
 Components: V, S, M (a living fly)
 Range: personal
-Duration: 1 round/level (d; see below)
+Duration: 1 round/level (D; see below)
 Saving throw: none
 Spell resistance: no
 Target: you
