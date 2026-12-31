@@ -75,7 +75,7 @@ Per day: 6/day: touch of chaos, vision of madness
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 1
 Concentration: +4
 1st-level spells: cause fear (DC 14), cure light wounds, lesser confusion^D^ (DC 14)

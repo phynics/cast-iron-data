@@ -65,7 +65,7 @@ Melee: mwk dagger +17/+12/+7 (1d4+1/19-20)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Wizard Spells Prepared"
 Caster level: 12
 Concentration: +17
 6th-level spells: beast shape IV, disintegrate (DC 21)

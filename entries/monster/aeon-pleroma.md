@@ -81,7 +81,7 @@ Per day: 7/day: fabricate, plant growth, sculpt sound, shout (DC 21)\
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 20
 Concentration: +30
 9th-level spells: astral projection, gate, implosion (3, DC 29)

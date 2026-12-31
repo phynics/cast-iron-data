@@ -80,7 +80,7 @@ Psychoactive powers: analyze aura (3 PE), aversion (2 PE, DC 19), deja vu (1 PE)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 5/day: insanity (DC 24), repulsion (DC 24)

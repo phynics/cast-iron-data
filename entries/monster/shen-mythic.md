@@ -80,7 +80,7 @@ At will: control water, create water, hydraulic push, water walk
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 17
 Concentration: +23
 8th-level spells: 4/day: maze, greater shadow evocation (DC 28)

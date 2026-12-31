@@ -75,7 +75,7 @@ Per day: 1/day: comprehend languages, deathwatch, stabilize
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 1
 Concentration: +3
 1st-level spells: 4/day: command (DC 13), cure light wounds, sanctuary (DC 13)

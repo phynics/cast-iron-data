@@ -81,7 +81,7 @@ Per day: 6/day: _[blinding ray](ref/arcaneschool/illusion#blinding-ray)_
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Illusionist Spells Prepared"
 Caster level: 1
 Concentration: +4
 1st-level spells: hypnotism (DC 14), silent image (DC 14), vanish

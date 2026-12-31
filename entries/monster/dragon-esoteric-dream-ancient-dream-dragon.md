@@ -79,7 +79,7 @@ Psychoactive powers: dream (4 PE), dream travel (5 PE), euphoric cloud (2 PE, DC
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 5/day: limited wish, waves of exhaustion

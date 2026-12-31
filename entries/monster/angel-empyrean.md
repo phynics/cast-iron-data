@@ -83,7 +83,7 @@ Per day: 3/day: blade barrier (DC 23), dispel evil (DC 22), heal (DC 23), mass c
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 20
 Concentration: +30
 9th-level spells: gate, mass heal (DC 29), miracle, overwhelming presence (DC 29), quickened righteous might

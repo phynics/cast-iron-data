@@ -75,7 +75,7 @@ At will: meld into stone, stone tell
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 5
 Concentration: +8
 3rd-level spells: stone shape

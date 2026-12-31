@@ -71,7 +71,7 @@ Spec Att: hexes ([cauldron](ref/hex/cauldron))
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Witch Spells Prepared"
 Caster level: 1
 Concentration: +3
 1st-level spells: hypnotism (DC 14), sleep (DC 14)

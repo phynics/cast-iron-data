@@ -78,7 +78,7 @@ Psychoactive powers: ghost sound (0 PE), true strike (1 PE)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 5
 Concentration: +8
 2nd-level spells: 5/day: mirror image, scare (DC 15)

@@ -76,7 +76,7 @@ At will: clairaudience/clairvoyance, share memory
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 7
 Concentration: +11
 3rd-level spells: 5/day: dispel magic, slow (DC 17)

@@ -68,7 +68,7 @@ Spec Att: bardic performance 49 rounds/day (swift action; as a 16th-level bard)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 16
 Concentration: +25
 6th-level spells: 2/day: brilliant inspiration, irresistible dance (DC 25)

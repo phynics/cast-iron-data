@@ -78,7 +78,7 @@ Per day: 1/day: detect poison, goodberry, purify food and drink
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 2/day: charm person (DC 14), sleep (DC 14)

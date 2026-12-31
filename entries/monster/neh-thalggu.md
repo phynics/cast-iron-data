@@ -69,7 +69,7 @@ Space: 10
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 7
 Concentration: +17
 3rd-level spells: 5/day: lightning bolt (DC 16), hold person (DC 16)

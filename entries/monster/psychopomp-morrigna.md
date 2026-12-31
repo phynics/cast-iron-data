@@ -84,7 +84,7 @@ Per day: 5/day: speak with dead\
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Inquisitor Spells Known"
 Caster level: 12
 Concentration: +15
 4th-level spells: 3/day: cure critical wounds, divination, freedom of movement, spell immunity

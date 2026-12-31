@@ -76,7 +76,7 @@ At will: clairaudience/clairvoyance, legend lore, locate creature, share memory
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 15
 Concentration: +21
 7th-level spells: 4/day: plane shift (DC 23), sequester

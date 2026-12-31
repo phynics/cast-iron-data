@@ -76,7 +76,7 @@ Per day: 1/day: suggestion (DC 16)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 4/day: command (DC 14), cure light wounds, summon monster I

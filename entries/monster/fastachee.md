@@ -80,7 +80,7 @@ Per day: 9/day: rebuke death (1d4+5)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 11
 Concentration: +17
 6th-level spells: greater dispel magic, heal^D^, mass bear's endurance

@@ -71,7 +71,7 @@ Per day: 1/day: entangle, feather step\
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 4/day: color spray (DC 14), magic missile
