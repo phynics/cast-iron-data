@@ -14,8 +14,6 @@ page = "149"
 kind = "none"
 +++
 
-Some weapons have special features in addition to those noted in their descriptions.
-
 **Broken:** Items that have taken damage in excess of half their total hit points gain the
 [broken condition](ref/rule/broken-and-fragile), meaning they are less effective at their designated
 task. Attacks made with a broken weapon suffer a -2 penalty on attack and damage rolls. Such weapons

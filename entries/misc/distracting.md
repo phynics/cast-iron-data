@@ -14,7 +14,5 @@ page = "130"
 kind = "none"
 +++
 
-Some weapons have special features in addition to those noted in their descriptions.
-
 **Distracting:** You gain a +2 bonus on Bluff skill checks to [feint](ref/rule/feint) in combat
 while wielding this weapon.

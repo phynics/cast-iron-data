@@ -14,8 +14,6 @@ page = "137"
 kind = "none"
 +++
 
-Some weapons have special features in addition to those noted in their descriptions.
-
 **Scatter:** A weapon with the scatter weapon quality can shoot two different types of ammunition.
 It can fire normal bullets that target one creature, or it can make a scattering shot, attacking all
 creatures within a cone. Cannons with the scatter weapon quality only fire grapeshot, unless their

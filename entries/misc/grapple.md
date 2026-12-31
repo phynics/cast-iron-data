@@ -14,8 +14,6 @@ page = "130"
 kind = "none"
 +++
 
-Some weapons have special features in addition to those noted in their descriptions.
-
 **Grapple:** On a successful critical hit with a weapon of this type, you can
 [grapple](ref/rule/grapple) the target of the attack. The wielder can then attempt a combat maneuver
 check to grapple his opponent as a free action. This grapple attempt does not provoke an attack of
