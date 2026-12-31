@@ -113,5 +113,5 @@ Gladiators are as varied in their combat styles as are the nations of their birt
 trade blood for gold and glory. Many emphasize quickness and defense over brute strength, sizing up
 their foe before leaping into a blood fury with sword and shield. Gladiators can be used as
 bodyguards, riot police in a city, or elite military skirmishers. Replacing Dodge with Exotic Weapon
-Proficency creates an exotic weapon master. Outside the arena, gladiators are rarely found without a
-pair of drunkards to help celebrate their latest victory (CR 6).
+Proficiency creates an exotic weapon master. Outside the arena, gladiators are rarely found without
+a pair of drunkards to help celebrate their latest victory (CR 6).

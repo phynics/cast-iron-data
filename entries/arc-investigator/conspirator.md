@@ -31,7 +31,7 @@ trades = [
 A conspirator uses his knowledge of investigations to make sure he avoids any investigations that
 his rivals perform, carefully plotting acts of intrigue behind closed doors. Paranoid to a fault, a
 conspirator always seems to know when someone else is watching him, and he takes numerous
-precautions to prevent anyone from observing his most illict actions.
+precautions to prevent anyone from observing his most illicit actions.
 
 ## Underhanded (Ex) {#underhanded}
 
@@ -40,7 +40,7 @@ level, a conspirator can use inspiration on any Bluff, Disable Device, Disguise,
 Sleight of Hand check without expending a use of inspiration, provided he is trained in the skill,
 instead of on any Knowledge, Linguistics, and Spellcraft check. He can later choose to trade an
 investigator talent for the ability to use inspiration on any Knowledge, Linguistics, and Spellcraft
-check without expending a use of inspirtation, provided he is trained in the skill. A conspirator
+check without expending a use of inspiration, provided he is trained in the skill. A conspirator
 adds half his investigator level (minimum 1) on Bluff checks to appear innocent and on Disguise
 checks.
 

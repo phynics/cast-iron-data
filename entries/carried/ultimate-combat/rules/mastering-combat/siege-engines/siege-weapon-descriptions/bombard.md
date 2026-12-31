@@ -11,7 +11,7 @@ provenance = [
 [fields]
 kind = "item"
 category = "Siege Engines"
-price = "16,000 gp"
+price = "6,000 gp (light), 8,000 gp (standard), 16,000 gp (heavy)"
 attributes = [
   { label = "Heavy: Load", value = "5" },
   { label = "Heavy: Weapon Class", value = "Gargantuan Siege Engines" },
@@ -41,7 +41,7 @@ attributes = [
 +++
 
 ::: statblock
-Price: 16,000 gp
+Price: 6,000 gp (light), 8,000 gp (standard), 16,000 gp (heavy)
 Heavy\: Load: 5
 Heavy\: Weapon Class: Gargantuan Siege Engines
 Heavy\: Dmg: 9d6

@@ -200,7 +200,7 @@ every spell level beyond 1st.
 |Task|DC|
 | --- | --- |
 |Read alignment aura|15 + creature's HD or item's caster level|
-|Read emotion aura|20 + creature's HD or item's caster level (intellignt items only)|
+|Read emotion aura|20 + creature's HD or item's caster level (intelligent items only)|
 |Read health aura|15 + creature's HD|
 |Read magic aura|20 + creature's HD or item's caster level|
 

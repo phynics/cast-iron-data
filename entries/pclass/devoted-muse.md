@@ -54,7 +54,7 @@ The Devoted Muse's class skills are [Acrobatics](ref/skill/acrobatics) (Dex),
 |1st|+1|+0|+1|+0|Artful defense, deeds, panache|
 |2nd|+2|+1|+1|+1|Artistic flourish, circling strike, deadly strike, distracted, harmonious strike|
 |3rd|+3|+1|+2|+1|Feinting feat|
-|4th|+4|+1|+2|+1|Deeds (opportune parry and risposte), limitless art +1|
+|4th|+4|+1|+2|+1|Deeds (opportune parry and riposte), limitless art +1|
 |5th|+5|+2|+3|+2|Confused, staggered|
 |6th|+6|+2|+3|+2|Feinting feat, inspirational strike|
 |7th|+7|+2|+4|+2|Limitless art +2|

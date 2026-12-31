@@ -29,7 +29,7 @@ Weight: 100-300 lbs.
 Category: Mounts/Pets
 :::
 
-Domesticated pigs are the descendents of wild boars, and are raised for their meat and hide, being
+Domesticated pigs are the descendants of wild boars, and are raised for their meat and hide, being
 among the most versatile and common farm animals.
 
 ### Specific Mounts

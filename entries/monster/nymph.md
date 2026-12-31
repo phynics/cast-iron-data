@@ -130,7 +130,7 @@ throws, and as a deflection bonus to her Armor Class.
 
 **Wild Empathy (Su)** This works like the druid's [wild empathy](ref/ability/wild-empathy) class
 feature, except the nymph has a +6 racial bonus on the check. The nymph's effective druid level is
-equal to her HD for determining her total modifer to the check.
+equal to her HD for determining her total modifier to the check.
 
 ### Description
 

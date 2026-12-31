@@ -14,27 +14,27 @@ kind = "item"
 category = "Adventuring Gear"
 attributes = [
   { label = "Large: Price", value = "30 gp" },
-  { label = "Large: Weight", value = "40 lbs.1" },
+  { label = "Large: Weight", value = "40 lbs." },
   { label = "Gear Type", value = "Item" },
   { label = "Small: Price", value = "10 gp" },
-  { label = "Small: Weight", value = "20 lbs.1" },
+  { label = "Small: Weight", value = "20 lbs." },
   { label = "Medium: Price", value = "15 gp" },
-  { label = "Medium: Weight", value = "30 lbs.1" },
+  { label = "Medium: Weight", value = "30 lbs." },
   { label = "Pavilion: Price", value = "100 gp" },
-  { label = "Pavilion: Weight", value = "50 lbs.1" },
+  { label = "Pavilion: Weight", value = "50 lbs." },
 ]
 +++
 
 ::: statblock
 Large\: Price: 30 gp
-Large\: Weight: 40 lbs.1
+Large\: Weight: 40 lbs.
 Gear Type: Item
 Small\: Price: 10 gp
-Small\: Weight: 20 lbs.1
+Small\: Weight: 20 lbs.
 Medium\: Price: 15 gp
-Medium\: Weight: 30 lbs.1
+Medium\: Weight: 30 lbs.
 Pavilion\: Price: 100 gp
-Pavilion\: Weight: 50 lbs.1
+Pavilion\: Weight: 50 lbs.
 :::
 
 ## Type {#type}
@@ -54,3 +54,5 @@ and takes 90 minutes (two Small creatures count as a Medium creature, and one La
 as two Medium creatures). Pavilion tents are large enough to accommodate a small fire in the center.
 Packing up a tent takes half as long as assembling it.
 :::
+
+A version of this item made for a Small character weighs one-quarter as much.

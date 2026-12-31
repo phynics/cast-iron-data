@@ -14,7 +14,7 @@ kind = "item"
 category = "Adventuring Gear"
 attributes = [
   { label = "Gear Type", value = "Item" },
-  { label = "Weight", value = "10 lbs.1" },
+  { label = "Weight", value = "10 lbs." },
   { label = "Masterwork: Price", value = "5 gp" },
   { label = "Common: Price", value = "2 sp" },
 ]
@@ -22,7 +22,7 @@ attributes = [
 
 ::: statblock
 Gear Type: Item
-Weight: 10 lbs.1
+Weight: 10 lbs.
 Masterwork\: Price: 5 gp
 Common\: Price: 2 sp
 :::
@@ -66,3 +66,5 @@ These stilts strap to your feet and legs, allowing you to use your hands for oth
 penalty. Walking on masterwork stilts requires a DC 10 Acrobatics check. Attaching or removing a
 masterwork stilt is a full-round action.
 :::
+
+A version of this item made for a Small character weighs one-quarter as much.

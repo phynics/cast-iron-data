@@ -262,7 +262,7 @@ body = [
 
 ::: entry-link
 target = "ref/eq-armor/adamantine-breastplate"
-title = "Adamatine Breastplate"
+title = "Adamantine Breastplate"
 :::
 
 ::: entry-link

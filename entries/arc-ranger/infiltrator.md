@@ -26,7 +26,7 @@ trades = [
 
 Some rangers study their _favored enemies_ and learn their ways, applying this knowledge to their
 own abilities and using their foes' strengths against them. Infiltrators are willing to walk a mile
-in an enemy's shoes so as to learn eveything there is to know about their foes in order to more
+in an enemy's shoes so as to learn everything there is to know about their foes in order to more
 effectively hunt and kill them.
 
 ## Adaptation (Ex) {#adaptation}

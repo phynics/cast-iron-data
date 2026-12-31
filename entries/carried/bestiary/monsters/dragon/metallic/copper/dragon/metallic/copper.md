@@ -22,7 +22,8 @@ dragon._
 ::: statblock
 Base CR: 4
 Size: tiny
-Race: cg dragon (earth)
+Alignment: chaotic good
+Type: dragon (earth)
 Hit Dice: 5d12
 Speed: 40 ft.
 Ability Scores: Str 11, Dex 16, Con 13, Int 12, Wis 13, Cha 12
@@ -101,7 +102,7 @@ earth.
 Ability Type: Extraordinary
 :::
 
-A juvenile or older copper dragon receives a +1 bonus per age categroy on Craft (traps) and
+A juvenile or older copper dragon receives a +1 bonus per age category on Craft (traps) and
 Perception checks made to locate a trap. Upon becoming a mature adult, he can also use Disable
 Device to disarm magic traps as if he had the rogue's Trapfinding class feature.
 

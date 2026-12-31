@@ -48,7 +48,7 @@ outliers, and it is what informs most of the information below.
 - **Potions:** Spell level 1-3, caster level 1-3.
 - **Rings:** No more than 27,000 gp.
 - **Rods:** No more than 19,000 gp, including _merciful_ metamagic rods, lesser metamagic rods up to
-  +3, and normal metmagic rods up to +2.
+  +3, and normal metamagic rods up to +2.
 - **Scrolls:** Spell level 2-5, caster level 3-9.
 - **Staves:** No more than 28,000 gp.
 - **Wands:** Spell level 2 or 3, caster level 3-5.

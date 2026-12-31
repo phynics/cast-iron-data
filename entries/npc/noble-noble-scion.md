@@ -75,6 +75,6 @@ If used as minor court functionaries and sycophants, noble scions can be sources
 and intrigue. They can also be used as experienced squires who have not yet risen to the knighthood,
 or as aristocratic cavalry.
 
-A noble scion might be appointed to lead a lance of cavarly (CR 9). A pair of noble scions might dog
+A noble scion might be appointed to lead a lance of cavalry (CR 9). A pair of noble scions might dog
 the footsteps of a princess (CR 7), three noble scions could make up a knight's entourage (CR 8), or
 eight noble scions can form a gang of rakes with a noble (CR 10).

@@ -90,7 +90,7 @@ Powerful and swift land mammals, elk range through the plains, hills, and forest
 wildernesses, in great herds. Related to deer, elk prove important parts of many ecologies, being
 able to fend off or flee many threats while feeding greater predators. Their size, strength, and
 antlers-reaching up to 10 feet wide on some males-allow them to contend with most of their
-environment's dangers, though herds generally favor flight to combat. Elk also prove exceptionably
+environment's dangers, though herds generally favor flight to combat. Elk also prove exceptionally
 adaptable and remarkable survivors, capable of living through severe changes in weather and in a
 variety of environments without concern. Many humanoid cultures rely on elk herds, using them as
 valued food sources, work animals, and companions.

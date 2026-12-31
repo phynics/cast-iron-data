@@ -14,19 +14,19 @@ kind = "item"
 category = "Mounts and Related Gear"
 attributes = [
   { label = "Gear Type", value = "Mounts and Related Gear" },
-  { label = "Large Creature: Price", value = "×42" },
-  { label = "Large Creature: Weight", value = "×22" },
-  { label = "Medium Creature: Price", value = "×22" },
-  { label = "Medium Creature: Weight", value = "×12" },
+  { label = "Large Creature: Price", value = "×4" },
+  { label = "Large Creature: Weight", value = "×2" },
+  { label = "Medium Creature: Price", value = "×2" },
+  { label = "Medium Creature: Weight", value = "×1" },
 ]
 +++
 
 ::: statblock
 Gear Type: Mounts and Related Gear
-Large Creature\: Price: ×42
-Large Creature\: Weight: ×22
-Medium Creature\: Price: ×22
-Medium Creature\: Weight: ×12
+Large Creature\: Price: ×4
+Large Creature\: Weight: ×2
+Medium Creature\: Price: ×2
+Medium Creature\: Weight: ×1
 :::
 
 Barding is a type of armor that covers the head, neck, chest, body, and possibly legs of a horse or

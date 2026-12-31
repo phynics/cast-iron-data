@@ -165,7 +165,7 @@ are killed.
 Telgrodradts are typically solitary creatures, preferring to keep a herd of zombie thralls as an
 ever-present food source, but otherwise living alone in dark, remote corners. However, sometimes
 these creatures group together to create small civilizations belowground. Instead of a community
-full of trade and entertainment, telgrodradt cities deep beneath the earth are horror-flled places
+full of trade and entertainment, telgrodradt cities deep beneath the earth are horror-filled places
 that resemble massive feedlots, with hundreds of undead creatures corralled in pens awaiting their
 ultimate fates as meals for their masters. Each aberration marks or brands its "herd," and uses its
 limited ability to control the undead it personally animates to dig, build, repair, and otherwise

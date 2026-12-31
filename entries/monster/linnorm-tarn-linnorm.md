@@ -130,7 +130,7 @@ cannot be dispelled.
 
 **Cure:** 3 consecutive saves
 
-The save DC is Constitutuion-based.
+The save DC is Constitution-based.
 
 **True Seeing (Ex)** A tarn linnorm has [true seeing](ref/spell/true-seeing), as the spell of the
 same name. This effect cannot be dispelled.

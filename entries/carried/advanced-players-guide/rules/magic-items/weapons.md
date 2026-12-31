@@ -131,7 +131,7 @@ foot = [
     { text = "^1^Add to the enhancement bonus on Table: Weapons to determine total market price.", colspan = 5 },
   ],
   [
-    { text = "^2^Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivilents can't total more than +10.", colspan = 5 },
+    { text = "^2^Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10.", colspan = 5 },
   ],
 ]
 :::
@@ -215,7 +215,7 @@ foot = [
     { text = "^2^Bows, crossbows, and slings crafted with this ability bestow this power upon their ammunition.", colspan = 5 },
   ],
   [
-    { text = "^3^Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivilents can't total more than +10.", colspan = 5 },
+    { text = "^3^Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10.", colspan = 5 },
   ],
 ]
 :::

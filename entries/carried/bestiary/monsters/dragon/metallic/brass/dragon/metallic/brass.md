@@ -22,7 +22,8 @@ brass body._
 ::: statblock
 Base CR: 3
 Size: tiny
-Race: cg dragon (fire)
+Alignment: chaotic good
+Type: dragon (fire)
 Hit Dice: 4d12
 Speed: 60 ft., burrow 30 ft.
 Ability Scores: Str 11, Dex 16, Con 13, Int 10, Wis 11, Cha 10

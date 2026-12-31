@@ -104,7 +104,7 @@ uncanny dodge instead.
 **Rogue Talent:** At 3rd level, and every three levels thereafter, a shadowdancer gains a special
 ability that allows her to confound her foes. This functions as the rogue talent class feature. A
 shadowdancer cannot select an individual talent more than once. If a shadowdancer has the advanced
-talents rogue class feature, she can chose from the advanced rogue talents list instead.
+talents rogue class feature, she can choose from the advanced rogue talents list instead.
 
 **Shadow Illusion (Sp):** When a shadowdancer reaches 3rd level, she can create visual illusions.
 This ability functions as [silent image](ref/spell/silent-image), using the shadowdancer's level as

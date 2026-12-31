@@ -22,7 +22,8 @@ and fin-like crests._
 ::: statblock
 Base CR: 3
 Size: tiny
-Race: ln dragon (extraplanar, water)
+Alignment: lawful neutral
+Type: dragon (extraplanar, water)
 Hit Dice: 4d12
 Speed: 60 ft., swim 60 ft.
 Ability Scores: Str 16, Dex 15, Con 11, Int 13, Wis 10, Cha 11

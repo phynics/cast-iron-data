@@ -44,7 +44,7 @@ manage is a certain measure of smug satisfaction when they drive others to frust
 Spitespawn often have a noticeable abnormality relating to their skin and, in some rare cases, their
 tongues. Blotches, unusual skin pigmentation, and pelts of thick hair are all subtle signs of div
 ancestry, but the truly deformed can sport even more bizarre traits including mobile bulges that
-lurk beneath the skin like burrowing insects, or unusally dry flesh that constantly sheds layers of
+lurk beneath the skin like burrowing insects, or unusually dry flesh that constantly sheds layers of
 unsightly dust.
 
 Spitespawn are most often encountered in areas where both genies and divs are common, including the

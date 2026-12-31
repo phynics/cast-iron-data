@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/pt-2"
 kind = "rule"
-title = "Encounters: Astral, Etheral, and Shadow Planes"
+title = "Encounters: Astral, Ethereal, and Shadow Planes"
 source_ids = ["game-mastery-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "pt_2", path = "json/rules_gm05.json" },

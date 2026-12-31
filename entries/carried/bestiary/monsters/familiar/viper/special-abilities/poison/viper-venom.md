@@ -21,6 +21,6 @@ Type: poison
 Contracted: injury
 Save: Fortitude DC 9
 Frequency: 1/round for 6 rounds
-Effect: 1d2 Constituton
+Effect: 1d2 Constitution
 Cure: 1 save
 :::

@@ -28,7 +28,7 @@ casting_time = "1 standard action"
 components = "V, S, M/DF (powdered silver)"
 range = "10 ft."
 effects = [
-  { label = "Area", value = "10-ft.-radius emanantion, centered on you" },
+  { label = "Area", value = "10-ft.-radius emanation, centered on you" },
 ]
 duration = "1 minute/level (D)"
 saving_throw = "none or Will negates (see text)"
@@ -48,7 +48,7 @@ Range: 10 ft.
 Duration: 1 minute/level (D)
 Saving throw: none or Will negates (see text)
 Spell resistance: yes
-Area: 10-ft.-radius emanantion, centered on you
+Area: 10-ft.-radius emanation, centered on you
 :::
 
 You create a pale silver barrier that repels undead. Mindless undead and intelligent undead with

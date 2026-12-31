@@ -66,7 +66,7 @@ Cost: 14,335 gp
 ### Statistics
 
 ::: statblock
-Alignment: chatoic evil
+Alignment: chaotic evil
 Ego: 10
 Senses: 30 ft. ([darkvision](ref/rule/darkvision))
 Int: 10

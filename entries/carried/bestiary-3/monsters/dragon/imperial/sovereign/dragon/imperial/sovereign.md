@@ -22,7 +22,8 @@ crown._
 ::: statblock
 Base CR: 7
 Size: small
-Race: n dragon
+Alignment: neutral
+Type: dragon
 Hit Dice: 8d12
 Speed: 50 ft.
 Ability Scores: Str 17, Dex 14, Con 15, Int 14, Wis 15, Cha 14

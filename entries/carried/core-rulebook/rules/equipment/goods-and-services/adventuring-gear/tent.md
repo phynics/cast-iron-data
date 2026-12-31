@@ -13,7 +13,7 @@ provenance = [
 kind = "item"
 category = "Adventuring Gear"
 price = "10 gp"
-weight = "20 lbs.1"
+weight = "20 lbs."
 attributes = [
   { label = "Gear Type", value = "Adventuring Gear" },
 ]
@@ -21,9 +21,11 @@ attributes = [
 
 ::: statblock
 Price: 10 gp
-Weight: 20 lbs.1
+Weight: 20 lbs.
 Gear Type: Adventuring Gear
 :::
 
-A small tents. Holds one Medium creature and takes 20 minutes to assemble. Packing up a tent takes
+A small tent. Holds one Medium creature and takes 20 minutes to assemble. Packing up a tent takes
 half as long as assembling it.
+
+A version of this item made for a Small character weighs one-quarter as much.

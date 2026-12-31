@@ -148,7 +148,7 @@ extracts in the field as needed.
 
 Although the alchemist doesn't actually cast spells, he does have a formulae list that determines
 what extracts he can create (see page 32). An alchemist can utilize spell-trigger items if the spell
-appears on his formuale list, but not spell-completion items (unless he uses Use Magic Device to do
+appears on his formulae list, but not spell-completion items (unless he uses Use Magic Device to do
 so). An extract is "cast" by drinking it, as if imbibing a potion—the effects of an extract exactly
 duplicate the spell upon which its formula is based, save that the spell always affects only the
 drinking alchemist. An alchemist can draw and drink an extract as a standard action. The alchemist
@@ -170,7 +170,7 @@ Intelligence modifier.
 An alchemist may know any number of formulae. He stores his formulae in a special tome called a
 formula book. He must refer to this book whenever he prepares an extract but not when he consumes
 it. An alchemist begins play with two 1st-level formulae of his choice, plus a number of additional
-forumlae equal to his Intelligence modifier. At each new alchemist level, he gains one new formula
+formulae equal to his Intelligence modifier. At each new alchemist level, he gains one new formula
 of any level that he can create. An alchemist can also add formulae to his book just like a wizard
 adds spells to his spellbook, using the same costs, pages, and time requirements. A formulae book
 costs as much as a spellbook. An alchemist can study a wizard's spellbook to learn any formula that
