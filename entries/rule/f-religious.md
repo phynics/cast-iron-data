@@ -30,22 +30,23 @@ character's prestige within that religion.
 As the faithful gain prestige, they earn titles denoting their rank within their church. These names
 vary from faith to faith, and the GM should develop titles customized to each religious faction (see
 the [Green Faith](ref/rule/f-green-faith) and [Hellknights](ref/rule/f-lawknights) entries for
-examples of titles and appropriate CPA costs). Each religion may offer some of the [standard
-services](ref/rule/faction-costs) at a discounted rate once a character achieves a certain amount of
-prestige. For example, the churches of Gozreh and Besmara may offer discounts on boat travel.
-Abadar's and Gorum's temples may offer discounts on warrior bodyguards. Nethys's church may give
-discounts on casting divination spells. Sarenrae's temples may offer discounts on healing,
+examples of titles and appropriate CPA costs). Each religion may offer some of the
+[standard services](ref/rule/faction-costs) at a discounted rate once a character achieves a certain
+amount of prestige. For example, the churches of Gozreh and Besmara may offer discounts on boat
+travel. Abadar's and Gorum's temples may offer discounts on warrior bodyguards. Nethys's church may
+give discounts on casting divination spells. Sarenrae's temples may offer discounts on healing,
 restorative, and resurrection magic.
 
 **5 TPA, variable CPA:** Purchase a magical service from the following list:
 [consecrate](ref/spell/consecrate) (1 CPA, 24 hours duration), [hallow](ref/spell/hallow) (3 CPA
-plus 3 CPA per level of the spell to be included in the area), [heroes'
-feast](ref/spell/heroes-feast) (4 CPA), [imbue with spell
-ability](ref/spell/imbue-with-spell-ability) (1 CPA), [speak with dead](ref/spell/speak-with-dead)
-(1 CPA, members of the faith only, one question per caster level). Note that this list only includes
-long-duration nonevil cleric spells; other religions may instead offer evil versions of these spells
-(such as [desecrate](ref/spell/desecrate) and [unhallow](ref/spell/unhallow)) or druid spells (such
-as [goodberry](ref/spell/goodberry) and [plant growth](ref/spell/plant-growth)).
+plus 3 CPA per level of the spell to be included in the area),
+[heroes' feast](ref/spell/heroes-feast) (4 CPA),
+[imbue with spell ability](ref/spell/imbue-with-spell-ability) (1 CPA),
+[speak with dead](ref/spell/speak-with-dead) (1 CPA, members of the faith only, one question per
+caster level). Note that this list only includes long-duration nonevil cleric spells; other
+religions may instead offer evil versions of these spells (such as [desecrate](ref/spell/desecrate)
+and [unhallow](ref/spell/unhallow)) or druid spells (such as [goodberry](ref/spell/goodberry) and
+[plant growth](ref/spell/plant-growth)).
 
 **10 TPA:** Demand a minor favor from any member of the faith whose level is lower than the
 character's level. Minor favors never put the member in direct danger but may entail the expenditure

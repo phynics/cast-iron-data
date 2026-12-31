@@ -42,11 +42,11 @@ outspoken barkers to spread rumors and lies. The slandered target takes a -5 pen
 Diplomacy, and Intimidate checks in that community for 1 week.
 
 **5 TPA, 5 CPA:** Gain the title "Acolyte of the First Step." Acolytes may purchase tears of Razmir
-(see the Pathfinder Chronicles Campaign Setting) or [tears of
-perfection](ref/eq-poison/tears-of-perfection) at a 10% discount, and they gain a +1 bonus to saving
-throws against drugs and ingested poisons. Acolytes may demand food and shelter from any cult
-member. For this and the other title-based rewards for this faction, a character can "upgrade" his
-rank in the church by paying the CPA difference between his current rank and the desired rank.
+(see the Pathfinder Chronicles Campaign Setting) or
+[tears of perfection](ref/eq-poison/tears-of-perfection) at a 10% discount, and they gain a +1 bonus
+to saving throws against drugs and ingested poisons. Acolytes may demand food and shelter from any
+cult member. For this and the other title-based rewards for this faction, a character can "upgrade"
+his rank in the church by paying the CPA difference between his current rank and the desired rank.
 
 **10 TPA, 1 CPA:** Hire a processional march, consisting of one 1st-level bard acolyte and 10
 1st-level commoner acolytes, all wearing masks and leading a public worship service. The group

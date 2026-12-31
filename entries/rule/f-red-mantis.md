@@ -79,8 +79,8 @@ and chain shirts (both normal and masterwork quality). The Red Mantis do not sel
 armor to anyone who does not worship Achaekek.
 
 **20 TPA:** Purchase magic items from the following list at a 10% discount: belt of incredible
-dexterity, cloak of elvenkind, cloak of etherealness, elixir of hiding, elixir of shadewalking*,
-glove of storing, mask of the mantis*, ring of chameleon power, ring of climbing (normal and
+dexterity, cloak of elvenkind, cloak of etherealness, elixir of hiding, elixir of shadewalking_,
+glove of storing, mask of the mantis_, ring of chameleon power, ring of climbing (normal and
 improved versions), ring of jumping (normal and improved versions).
 
 Items marked with an asterisk are described in the Red Mantis section of the campaign setting book.

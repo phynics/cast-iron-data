@@ -25,8 +25,8 @@ The Green Faith is open to all who respect nature and oppose its exploitation.
 Though the faction sees animals as allies rather than servants, someone who gives them a trained
 animal gains 1 PA (this is a one-time gain). They look favorably on those who use powerful magic to
 heal or save animals, plants, or fey creatures, which earns 1 PA each time. They also reward those
-who destroy members of the [Old Cults](ref/rule/f-old-cults) or the [Whispering
-Way](ref/rule/f-gravepath) and abominations of nature (such as aberrations).
+who destroy members of the [Old Cults](ref/rule/f-old-cults) or the
+[Whispering Way](ref/rule/f-gravepath) and abominations of nature (such as aberrations).
 
 ### Resources
 
@@ -37,11 +37,11 @@ CPA costs increase by 5 within 10 miles of a city of 5,000 or more.
 [atonement](ref/spell/atonement) (8 CPA), [control weather](ref/spell/control-weather) (6 CPA),
 [earthquake](ref/spell/earthquake) (7 CPA), [elemental swarm](ref/spell/elemental-swarm) (20 CPA),
 [hallow](ref/spell/hallow)/[unhallow](ref/spell/unhallow) (16 CPA), [heal](ref/spell/heal) (4 CPA),
-[ironwood](ref/spell/ironwood) (3 CPA), [move earth](ref/spell/move-earth) (3 CPA), [plant
-growth](ref/spell/plant-growth) (1 CPA), [reincarnate](ref/spell/reincarnate) (12 CPA),
-[shambler](ref/spell/shambler) (20 CPA), [stone shape](ref/spell/stone-shape) (1 CPA), [transport
-via plants](ref/spell/transport-via-plants) (5 CPA), [wall of stone](ref/spell/wall-of-stone) (4
-CPA), [wind walk](ref/spell/wind-walk) (5 CPA).
+[ironwood](ref/spell/ironwood) (3 CPA), [move earth](ref/spell/move-earth) (3 CPA),
+[plant growth](ref/spell/plant-growth) (1 CPA), [reincarnate](ref/spell/reincarnate) (12 CPA),
+[shambler](ref/spell/shambler) (20 CPA), [stone shape](ref/spell/stone-shape) (1 CPA),
+[transport via plants](ref/spell/transport-via-plants) (5 CPA),
+[wall of stone](ref/spell/wall-of-stone) (4 CPA), [wind walk](ref/spell/wind-walk) (5 CPA).
 
 **5 CPA:** Add rage to the character's druid spell list as a second-level spell.
 

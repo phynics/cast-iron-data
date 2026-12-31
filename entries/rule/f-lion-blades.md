@@ -18,10 +18,11 @@ kind = "none"
 
 ### Joining
 
-Though most recruits come from training schools (such as the [Kitharodian
-Academy](ref/rule/f-bards)) where talented potential members are observed and appraised, the group
-allows talented individuals with strong Taldan loyalties to join as well. Characters are more likely
-to be approached by a Lion Blade than to find one whom they can ask about joining.
+Though most recruits come from training schools (such as the
+[Kitharodian Academy](ref/rule/f-bards)) where talented potential members are observed and
+appraised, the group allows talented individuals with strong Taldan loyalties to join as well.
+Characters are more likely to be approached by a Lion Blade than to find one whom they can ask about
+joining.
 
 ### Gaining Prestige
 
