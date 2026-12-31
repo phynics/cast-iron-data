@@ -73,8 +73,8 @@ Spec Att: blood drain (1d4 Con), bloodspray
 ::: statblock
 Ability scores: Str 22, Dex 17, Con 26, Int 15, Wis 17, Cha 16
 Base attack bonus: +11
-Combat maneuver bonus: +18
-Combat maneuver defense: 31
+Combat maneuver bonus: +18 (+20 bull rush)
+Combat maneuver defense: 31 (33 vs. bull rush)
 Feats: Bleeding Critical, Critical Focus, Flyby Attack, Great Fortitude, Improved Bull Rush, Lightning Reflexes, Multiattack, Power Attack
 Skills: Bluff +18, Climb +14, Fly +27, Knowledge (dungeoneering) +17, Perception +21, Stealth +17, Survival +21
 Languages: Aklo; chemical communication

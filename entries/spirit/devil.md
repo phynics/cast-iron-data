@@ -22,6 +22,9 @@ features = [
 A [devil](ref/family/devil) is a legalistic fiend from Hell, nothing less than absolute law and
 order incarnate.
 
+Only a medium with the [outer channeler](ref/arc-medium/outer-channeler) archetype can invoke this
+outsider subtype. The medium's alignment must be within one step of the alignment below.
+
 **Alignment:** Lawful evil.
 
 **Spirits:** [Ayngavhaul](ref/monster/devil-heresy-devil-ayngavhaul) (archmage),
@@ -50,6 +53,8 @@ by 1 (to a maximum of summon monster IX at 20th level). You can use this ability
 per day equal to 3 + your Charisma modifier.
 
 ### Gift
+
+The outer channeler gains this gift at 13th level.
 
 #### See in Darkness (Su) {#see-in-darkness}
 

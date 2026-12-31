@@ -87,8 +87,8 @@ Per day: 3/day: greater scrying (DC 24), heal, mass suggestion (DC 23)\
 ::: statblock
 Ability scores: Str 48, Dex 15, Con 43, Int 22, Wis 19, Cha 24
 Base attack bonus: +24
-Combat maneuver bonus: +51
-Combat maneuver defense: 63
+Combat maneuver bonus: +51 (+53 bull rush)
+Combat maneuver defense: 63 (65 vs. bull rush)
 Feats: Alertness, Cleave, Combat Expertise, Critical Focus, Great Cleave, Greater Vital Strike, Improved Bull Rush, Improved Initiative, Improved Vital Strike, Lightning Reflexes, Power Attack, Vital Strike
 Skills: Acrobatics +29 (+41 when jumping), Bluff +34, Climb +46, Craft (any) +33, Diplomacy +31, Escape Artist +29, Intimidate +34, Knowledge (history) +30, Knowledge (planes) +33, Perception +35, Sense Motive +35, Survival +28
 Languages: Abyssal, Celestial, Common; [telepathy](ref/umr/telepathy) 300 ft.

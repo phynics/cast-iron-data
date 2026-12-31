@@ -17,6 +17,8 @@ kind = "none"
 A Watchtower flies your flag, is a safe place for your patrols, and establishes your power on the
 frontier. A Watchtower cannot share a hex with a Fort or another Watchtower.
 
+This improvement can share the same hex as other improvements.
+
 **Terrain:** Any land.
 
 **Effect:** Stability +1, Defense +2; Unrest decreases by 1 when completed. If this hex becomes a

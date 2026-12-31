@@ -20,7 +20,7 @@ kind = "none"
 
 ::: statblock
 Type: lesser madness (fear)
-Save DC: 14
+Save: Will DC 14
 Onset: 1 day
 Effect: Each round an afflicted character is within 30 feet and can see the object of her phobia, she must succeed at a Will saving throw or become _shaken._ The next round, the afflicted character can choose to attempt another saving throw to end the effect, but if she fails, she becomes _scared_ instead. A scared character can choose to attempt another saving throw to become _shaken_ again, but if she fails, she becomes _frightened_ for 1d6 rounds instead. (The terms _shaken, scared,_ and _frightened_ are different than the "standard" fear terms, and are explained under [Lesser Fear and Greater Fear](ref/rule/lesser-fear-and-greater-fear).)
 Dormancy Effect: Each round an afflicted character is within 30 feet and can see the object of her phobia, she must succeed at a Will saving throw or become _shaken_ for 1 round. If the afflicted character succeeds at this saving throw by 5 or more, that particular stimulus can't cause her to become _shaken_ for 24 hours before having to attempt the saving throw again (for instance, if a character has a phobia of spiders and succeeds at her saving throw by 5 or more after seeing the wizard's spider familiar, she doesn't need to attempt another saving throw against the familiar for 24 hours, but she would still need to attempt a saving throw if she saw a different spider).

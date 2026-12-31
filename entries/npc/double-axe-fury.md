@@ -43,7 +43,7 @@ DR: 3/-
 Speed: 40 ft.
 Melee: +1 orc double axe +19/+14/+9 (1d8+10/19-20/×3) or +1 orc double axe +17/+12/+7 (1d8+7/19-20/×3), +1 orc double axe +17/+12 (1d8+7/19-20/×3), bite +12 (1d4+3)
 Ranged: mwk composite longbow +16/+11/+6 (1d8+6/×3)
-Special Attacks: greater rage (26 rounds/day), rage powers (animal fury, increased [damage reduction](ref/rule/damage-reduction) +1, no escape, raging leaper +11, superstition +4)
+Special Attacks: greater rage (26 rounds/day), rage powers (animal fury, [increased damage reduction](ref/ragepower/increased-damage-reduction) +1, no escape, raging leaper +11, superstition +4)
 :::
 
 ### Tactics

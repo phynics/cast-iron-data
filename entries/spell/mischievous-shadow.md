@@ -33,7 +33,7 @@ casting_time = "1 standard action"
 components = "V, S, M (a black candle)"
 range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
-  { label = "Area", value = "one 5-ft. cube/level" },
+  { label = "Area", value = "one 5-ft. cube/level (S)" },
 ]
 duration = "1 day/level (D)"
 saving_throw = "Will negates"
@@ -52,7 +52,7 @@ Range: close (25 ft. + 5 ft./2 levels)
 Duration: 1 day/level (D)
 Saving throw: Will negates
 Spell resistance: yes
-Area: one 5-ft. cube/level
+Area: one 5-ft. cube/level (S)
 Descriptors: emotion, fear, haunted, mind-affecting
 :::
 

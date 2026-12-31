@@ -27,7 +27,7 @@ levels = [
   { class = "Wizard", level = 3 },
 ]
 casting_time = "1 standard action"
-components = "V, S, M (granite and diamond dust worth 250 gp)"
+components = "V, S, M (clay and iron filings)"
 range = "touch"
 effects = [
   { label = "Target", value = "creature touched" },
@@ -43,7 +43,7 @@ title = "Spell statistics"
 School: abjuration
 Level: 3: Alchemist, Arcanist, Bloodrager, Inquisitor, Investigator, Magus, Sorcerer, Summoner, Unchained Summoner, Wizard
 Casting time: 1 standard action
-Components: V, S, M (granite and diamond dust worth 250 gp)
+Components: V, S, M (clay and iron filings)
 Range: touch
 Duration: 10 min./level or until discharged
 Saving throw: Will negates (harmless)

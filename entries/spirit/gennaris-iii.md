@@ -30,6 +30,9 @@ spirit.
 
 **Base Legend:** [Champion](ref/spirit/champion).
 
+**Favored Locations:** Lands belonging to Taldor, including embassies and strongholds in other
+nations.
+
 **Gaining Favor:** To gain the favor of Gennaris, you must gather six weapons, each from defeating a
 significant enemy (a foe whose CR equals at least your character level - 3). Surrounded by the
 assembled weapons, you must recount the tales of the battles in which you obtained them and swear an

@@ -17,7 +17,7 @@ kind = "none"
 
 ::: statblock
 Type: greater madness
-Save DC: 20
+Save: Will DC 20
 Onset: immediate
 Effect: The afflicted character can no longer speak or write and has difficulty concentrating. He can no longer use command word items, spell-trigger items, or spell-completion items. He takes a -10 penalty on [concentration](ref/rule/concentration) checks. He cannot cast spells with a verbal or thought component, and cannot prepare spells from a spellbook.
 Dormancy Effect: The afflicted character takes a -4 penalty on concentration checks.

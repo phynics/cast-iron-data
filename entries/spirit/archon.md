@@ -22,6 +22,9 @@ features = [
 An [archon](ref/family/archon) is a celestial defender of Heaven, righteousness and justice
 personified.
 
+Only a medium with the [outer channeler](ref/arc-medium/outer-channeler) archetype can invoke this
+outsider subtype. The medium's alignment must be within one step of the alignment below.
+
 **Alignment:** Lawful good.
 
 **Spirits:** [Codex archon](ref/monster/archon-codex-archon) (archmage),
@@ -47,6 +50,8 @@ unconscious, or otherwise prevented from participating in the current encounter.
 creature fails its save, it can't be affected by your aura again for 24 hours.
 
 ### Gift
+
+The outer channeler gains this gift at 13th level.
 
 #### Teleportation (Su) {#teleportation}
 

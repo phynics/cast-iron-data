@@ -22,7 +22,7 @@ senses, immunities, and more detailed sets of traits that are defined in the cre
 description. This doesn't include forms of movement; see Speed in
 [Other Calculations](ref/rule/other-calculations).
 
-**Statistics Adjustments:** These modifications change the base numbers from the monster's array.
+**Statistic Adjustments:** These modifications change the base numbers from the monster's array.
 These are adjustments, not replacements; increase or decrease the statistics you recorded from the
 array by the amount indicated. Apply these adjustments to your monster only if it doesn't have a
 class graft.
@@ -41,7 +41,7 @@ three.
 
 **Automatic Traits:** [Darkvision](ref/rule/darkvision) 60 ft.
 
-**Statistics Adjustments:** Increase Will save bonus by 2.
+**Statistic Adjustments:** Increase Will save bonus by 2.
 
 **Elective Adjustments:** Spells from the aberrant list.
 
@@ -53,7 +53,7 @@ for language.
 **Automatic Traits:** [Low-light vision](ref/rule/low-light-vision); set Intelligence modifier to -4
 or -5.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 2.
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 2.
 
 ### Construct
 
@@ -63,7 +63,7 @@ willpower of their own, but are exceptionally hardy.
 **Automatic Traits:** [Darkvision](ref/rule/darkvision) 60 ft.,
 [low-light vision](ref/rule/low-light-vision); construct immunities; set Constitution modifier to -.
 
-**Statistics Adjustments:** Decrease Fortitude, Reflex, and Will saving throw bonuses by 2; increase
+**Statistic Adjustments:** Decrease Fortitude, Reflex, and Will saving throw bonuses by 2; increase
 attack bonus by 2.
 
 **Elective Adjustments:** Mindless; set Intelligence modifier to - for mindless constructs; no
@@ -76,7 +76,7 @@ A dragon is a reptile-like creature, usually winged, with magical or unusual abi
 **Automatic Traits:** [Darkvision](ref/rule/darkvision) 60 ft.,
 [low-light vision](ref/rule/low-light-vision); immune to paralysis and sleep.
 
-**Statistics Adjustments:** Increase low saving throw bonuses by 2; increase attack bonus by 2.
+**Statistic Adjustments:** Increase low saving throw bonuses by 2; increase attack bonus by 2.
 
 **Elective Adjustments:** Breath weapon combat option (monstrous); secondary magic universal option;
 one additional master skill.
@@ -89,8 +89,8 @@ animals exist.
 
 **Automatic Traits:** [Low-light vision](ref/rule/low-light-vision).
 
-**Statistics Adjustments:** Increase Reflex and Will saving throw bonuses by 2; decrease attack
-bonus by 2.
+**Statistic Adjustments:** Increase Reflex and Will saving throw bonuses by 2; decrease attack bonus
+by 2.
 
 **Elective Adjustments:** Spells from the fey list; one additional master skill.
 
@@ -104,7 +104,7 @@ goblinoid, reptilian, or tengu.
 
 **Automatic Traits:** None.
 
-**Statistics Adjustments:** Increase any one saving throw bonus by 2.
+**Statistic Adjustments:** Increase any one saving throw bonus by 2.
 
 ### Magical Beast
 
@@ -115,7 +115,7 @@ beasts usually have supernatural or extraordinary abilities.
 **Automatic Traits:** [Darkvision](ref/rule/darkvision) 60 ft.,
 [low-light vision](ref/rule/low-light-vision).
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 2; increase attack
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 2; increase attack
 bonus by 2.
 
 ### Monstrous Humanoid
@@ -125,8 +125,8 @@ have magical abilities as well.
 
 **Automatic Traits:** [Darkvision](ref/rule/darkvision) 60 ft.
 
-**Statistics Adjustments:** Increase Reflex and Will saving throw bonuses by 2; increase attack
-bonus by 2.
+**Statistic Adjustments:** Increase Reflex and Will saving throw bonuses by 2; increase attack bonus
+by 2.
 
 **Elective Adjustments:** One additional good skill.
 
@@ -138,7 +138,7 @@ typically reflect their diverse physical compositions and innate abilities.
 **Automatic Traits:** Blind, [blindsight](ref/rule/blindsight-and-blindsense); mindless, ooze
 immunities, not subject to critical hits or flanking; set Intelligence modifier to -.
 
-**Statistics Adjustments:** Increase Fortitude saving throw bonus by 2, decrease Reflex and Will
+**Statistic Adjustments:** Increase Fortitude saving throw bonus by 2, decrease Reflex and Will
 saving throw bonuses by 2.
 
 **Elective Adjustments:** No master or good skills.
@@ -151,7 +151,7 @@ Some creatures become outsiders when they attain a higher (or lower) state of sp
 
 **Automatic Traits:** [Darkvision](ref/rule/darkvision) 60 ft.
 
-**Statistics Adjustments:** Increase one saving throw bonus by 2; increase attack bonus by 2.
+**Statistic Adjustments:** Increase one saving throw bonus by 2; increase attack bonus by 2.
 
 **Elective Adjustments:** Spells from the abyssal, celestial, or infernal list; one additional
 master skill.
@@ -164,7 +164,7 @@ they are alive.
 
 **Automatic Traits:** [Low-light vision](ref/rule/low-light-vision); plant immunities.
 
-**Statistics Adjustments:** Increase Fortitude saving throw bonus by 2.
+**Statistic Adjustments:** Increase Fortitude saving throw bonus by 2.
 
 **Elective Adjustments:** No master or good skills.
 
@@ -175,7 +175,7 @@ Undead are once-living creatures that have been reanimated by spiritual or super
 **Automatic Traits:** [Darkvision](ref/rule/darkvision) 60 ft.; undead immunities, set Constitution
 modifier to -.
 
-**Statistics Adjustments:** Increase Will saving throw bonus by 2.
+**Statistic Adjustments:** Increase Will saving throw bonus by 2.
 
 **Elective Adjustments:** Mindless; no master or good skills; set Intelligence modifier to - for
 mindless undead.
@@ -188,6 +188,6 @@ insects, arachnids, other arthropods, worms, and similar invertebrates.
 **Automatic Traits:** [Darkvision](ref/rule/darkvision) 60 ft.; mindless; set Intelligence modifier
 to -.
 
-**Statistics Adjustments:** Increase Fortitude saving throw bonus by 2.
+**Statistic Adjustments:** Increase Fortitude saving throw bonus by 2.
 
 **Elective Adjustments:** No master or good skills.

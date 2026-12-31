@@ -17,7 +17,7 @@ kind = "none"
 
 ::: statblock
 Type: lesser madness
-Save DC: 14
+Save: Will DC 14
 Onset: 2d6 days
 Effect: -4 penalty on any Will saving throw against or to disbelieve illusions, and illusions of things that are not there (see below)
 Dormancy Effect: The afflicted character takes a -2 penalty on Will saving throws against or to disbelieve illusions.

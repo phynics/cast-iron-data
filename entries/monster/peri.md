@@ -81,8 +81,8 @@ Per day: 3/day: fireball (DC 21), flame strike (DC 23), wall of fire
 ::: statblock
 Ability scores: Str 22, Dex 24, Con 19, Int 21, Wis 19, Cha 26
 Base attack bonus: +19
-Combat maneuver bonus: +25
-Combat maneuver defense: 43
+Combat maneuver bonus: +25 (+27 disarm)
+Combat maneuver defense: 43 (45 vs. disarm)
 Feats: Combat Expertise, Combat Reflexes, Dodge, Great Fortitude, Improved Disarm, Iron Will, Mobility, Power Attack, Spring Attack, Whirlwind Attack
 Skills: Acrobatics +29, Diplomacy +30, Fly +33, Heal +23, Knowledge (planes) +27, Knowledge (religion) +24, Perception +26, Perform (any one) +30, Sense Motive +26, Spellcraft +27, Stealth +29
 Languages: Celestial, Common, Draconic, Elven, Ignan; [telepathy](ref/umr/telepathy) 100 ft.

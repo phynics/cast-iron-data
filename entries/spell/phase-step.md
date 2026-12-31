@@ -39,7 +39,7 @@ effects = [
 ]
 duration = "instantaneous"
 saving_throw = "none"
-spell_resistance = "yes"
+spell_resistance = "yes (harmless)"
 summary = { text = "Teleport a touched ally to a point you can see. Needs line of sight and effect.", written = true }
 +++
 
@@ -52,7 +52,7 @@ Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
 Duration: instantaneous
 Saving throw: none
-Spell resistance: yes
+Spell resistance: yes (harmless)
 Target: one willing creature touched
 Subschool: teleportation
 :::

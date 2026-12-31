@@ -21,7 +21,7 @@ ac = "16/16/15"
 hp = "40~9d10-9"
 fortitude = "+4"
 reflex = "+7"
-will = "+9"
+will = "+9; +4 vs. mind-affecting effects"
 melee = "2 claws +9 (1d4) or touch +4 (phrenic disruption)"
 special_attacks = "phrenic disruption (DC 19)"
 special_qualities = "thought form"
@@ -52,7 +52,7 @@ AC modifiers: +5 deflection, +1 Dex
 Hit points: 40 (9d10-9)
 Fort: +4
 Ref: +7
-Will: +9
+Will: +9; +4 vs. mind-affecting effects
 Defensive abilities: psychic buffer
 :::
 

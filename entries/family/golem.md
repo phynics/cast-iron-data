@@ -69,7 +69,7 @@ increases by an additional 50,000 gp if the golem's size increases. Building a g
 - [Iron Golem](ref/monster/golem-iron-golem)
 - [Junk Golem](ref/monster/golem-junk-golem)
 - [Lead Golem](ref/monster/golem-lead-golem)
-- [Magnetitie Golem](ref/monster/golem-magnetitie-golem)
+- [Magnetite Golem](ref/monster/golem-magnetitie-golem)
 - [Marrowstone Golem](ref/monster/golem-marrowstone-golem)
 - [Mask Golem](ref/monster/golem-mask-golem)
 - [Mithral Golem](ref/monster/golem-mithral-golem)

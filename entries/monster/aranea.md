@@ -80,7 +80,7 @@ Ability scores: Str 11, Dex 17, Con 14, Int 14, Wis 13, Cha 16
 Base attack bonus: +5
 Combat maneuver bonus: +5
 Combat maneuver defense: 18
-Feats: Eschew Materials, Improved Initiative, Iron Will, Weapon Finesse
+Feats: Eschew Materials^B^, Improved Initiative, Iron Will, Weapon Finesse
 Skills: Acrobatics +9 (+17 jump), Climb +14, Escape Artist +8, Knowledge (arcana) +7, Perception +9, Stealth +9
 Racial Modifiers: +2 Acrobatics, +2 Perception
 Languages: Common, Sylvan

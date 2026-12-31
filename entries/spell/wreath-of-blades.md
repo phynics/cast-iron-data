@@ -27,7 +27,7 @@ levels = [
   { class = "Wizard", level = 5 },
 ]
 casting_time = "1 standard action"
-components = "V, S, F (four mithral daggers, each worth at least 502 gp each)"
+components = "V, S, F (four mithral daggers, each worth at least 502 gp)"
 range = "personal"
 effects = [
   { label = "Area", value = "5-foot-radius emanation centered on you" },
@@ -44,7 +44,7 @@ School: abjuration
 Level: 4: Bloodrager, Magus, Occultist\
 5: Arcanist, Psychic, Sorcerer, Summoner, Unchained Summoner, Witch, Wizard
 Casting time: 1 standard action
-Components: V, S, F (four mithral daggers, each worth at least 502 gp each)
+Components: V, S, F (four mithral daggers, each worth at least 502 gp)
 Range: personal
 Duration: 1 round/level
 Saving throw: Reflex half (special, see below)

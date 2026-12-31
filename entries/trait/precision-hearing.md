@@ -16,7 +16,7 @@ kind = "trait"
 category = "Race"
 +++
 
-**Prerequisite:** [Skinwalker](ref/race/skinwalker); Werebat-kin
+**Prerequisite:** [Skinwalker](ref/race/skinwalker); werebat-kin or werebat
 
 **Flavor:** You have long relied on your enhanced hearing to warn you of those who would persecute
 you for your nature.

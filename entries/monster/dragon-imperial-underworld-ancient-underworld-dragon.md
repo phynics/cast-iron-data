@@ -95,8 +95,8 @@ Cantrips: At will: acid splash, bleed (DC 15), detect magic, flare (DC 15), ghos
 ::: statblock
 Ability scores: Str 35, Dex 8, Con 25, Int 20, Wis 21, Cha 20
 Base attack bonus: +22
-Combat maneuver bonus: +36
-Combat maneuver defense: 45 (49 vs. trip)
+Combat maneuver bonus: +36 (+38 bull rush)
+Combat maneuver defense: 45 (47 vs. bull rush, 49 vs. trip)
 Feats: Critical Focus, Improved Bull Rush, Improved Critical (bite, claw), Improved Initiative, Improved Natural Armor, Lunge, Power Attack, Skill Focus (Stealth), Weapon Focus (bite, claw)
 Skills: Acrobatics +21 (+25 when jumping), Appraise +30, Bluff +30, Climb +37, Fly +16, Intimidate +30, Knowledge (dungeoneering, geography, planes) +30, Perception +30, Stealth +22
 Languages: Common, Draconic, Dwarven, Giant, Ignan, Terran

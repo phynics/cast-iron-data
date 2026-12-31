@@ -22,7 +22,7 @@ casts count as supernatural effects rather than spells.
 
 **Required Array:** Expert.
 
-**Statistics Adjustments:** Use the combatant array's saving throws; skill-master Craft (alchemy);
+**Statistic Adjustments:** Use the combatant array's saving throws; skill-master Craft (alchemy);
 options-bombs, mutagen, secondary magic.
 
 **CR 1:** Options-energy infusion.

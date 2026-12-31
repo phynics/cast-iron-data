@@ -1,7 +1,7 @@
 +++
 id = "ref/monster/golem-magnetitie-golem"
 kind = "creature"
-title = "Magnetitie Golem"
+title = "Magnetite Golem"
 aon = "MonsterDisplay.aspx?ItemName=Magnetitie%20Golem"
 source_ids = ["pathfinder-95-anvil-of-fire"]
 provenance = [

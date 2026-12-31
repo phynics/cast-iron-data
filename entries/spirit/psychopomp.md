@@ -22,6 +22,9 @@ features = [
 A [psychopomp](ref/family/psychopomp) is a steward of souls from the Boneyard, tasked with bringing
 mortal souls to the afterlife.
 
+Only a medium with the [outer channeler](ref/arc-medium/outer-channeler) archetype can invoke this
+outsider subtype. The medium's alignment must be within one step of the alignment below.
+
 **Alignment:** Neutral.
 
 **Spirits:** [Ahmuuth](ref/monster/psychopomp-ahmuuth) (hierophant),
@@ -47,6 +50,8 @@ the _[ghost touch](ref/magic-enh/ghost-touch-weapon)_ weapon special ability for
 equal to your medium level. These rounds don't need to be consecutive.
 
 ### Gift
+
+The outer channeler gains this gift at 13th level.
 
 #### Spiritsense (Su) {#spiritsense}
 

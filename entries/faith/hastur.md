@@ -46,7 +46,7 @@ kind = "none"
 >
 > ### Boons: Evangelist
 >
-> **Sources:** Pathfinder \#110: The Thrushmoor Terror pg 72
+> **Sources:** Pathfinder \#110: The Thrushmoor Terror pg 73
 >
 > 1. **Words of Disorder (Sp)** [lesser confusion](ref/spell/confusion-lesser) 3/day,
 >   [hideous laughter](ref/spell/hideous-laughter) 2/day, or [rage](ref/spell/rage) 1/day
@@ -58,7 +58,7 @@ kind = "none"
 >
 > ### Boons: Exalted
 >
-> **Sources:** Pathfinder \#110: The Thrushmoor Terror pg 72
+> **Sources:** Pathfinder \#110: The Thrushmoor Terror pg 73
 >
 > 1. **Decadent Grace (Sp)** [disguise self](ref/spell/disguise-self) 3/day,
 >   [eagle's splendor](ref/spell/eagles-splendor) 2/day, or [glibness](ref/spell/glibness) 1/day
@@ -75,7 +75,7 @@ kind = "none"
 >
 > ### Boons: Sentinel
 >
-> **Sources:** Pathfinder \#110: The Thrushmoor Terror pg 72
+> **Sources:** Pathfinder \#110: The Thrushmoor Terror pg 73
 >
 > 1. **All Things Must End (Sp)** [doom](ref/spell/doom) 3/day, [death knell](ref/spell/death-knell)
 >   2/day, or [bestow curse](ref/spell/bestow-curse) 1/day
@@ -106,7 +106,7 @@ kind = "none"
 >
 > ### Unique Spell Rules
 >
-> **Sources:** Pathfinder \#110: The Thrushmoor Terror pg 72
+> **Sources:** Pathfinder \#110: The Thrushmoor Terror pg 73
 >
 > #### Cleric, Warpriest
 >

@@ -30,6 +30,9 @@ Cyricas's identity, superseded perhaps only by an unusual affinity for the numbe
 
 **Base Legend:** [Hierophant](ref/spirit/hierophant).
 
+**Favored Locations:** Lands belonging to Taldor, including embassies and strongholds in other
+nations.
+
 **Gaining Favor:** To gain the Leaping Lion's favor, you must release an animal that has been
 unjustly restrained. You must then swear an oath to never stand idle while an animal is being abused
 and attempt a Wisdom check. If you succeed, Cyricas answers your call.

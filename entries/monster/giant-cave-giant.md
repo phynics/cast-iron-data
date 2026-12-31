@@ -76,8 +76,8 @@ Space: 10
 ::: statblock
 Ability scores: Str 23, Dex 10, Con 17, Int 6, Wis 10, Cha 7
 Base attack bonus: +6
-Combat maneuver bonus: +13
-Combat maneuver defense: 23
+Combat maneuver bonus: +13 (+15 sunder)
+Combat maneuver defense: 23 (25 vs. sunder)
 Feats: Cleave, Improved Sunder, Power Attack, Vital Strike, Weapon Focus (battleaxe)
 Skills: Climb +7, Intimidate +7, Perception +5
 Languages: Giant

@@ -13,7 +13,7 @@ page = "296"
 [fields]
 kind = "list_row"
 list = "universal_monster_rule"
-summary = { text = "Immune to crits, flanking, precision, mind effects. Also poison, paralysis, sleep, stun, visual.", written = true }
+summary = { text = "Immune to crits, flanking, precision, mind, visual, poison, paralysis, polymorph, sleep, stun.", written = true }
 +++
 
 ## Ooze Traits (Ex)

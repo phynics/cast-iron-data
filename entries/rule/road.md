@@ -16,6 +16,8 @@ kind = "none"
 
 A Road speeds travel through your kingdom and promotes trade. You can upgrade a Road to a Highway.
 
+This improvement can share the same hex as other improvements.
+
 **Terrain:** Any land.
 
 **Effect:** Economy +1 for every 4 hexes of Road, Stability +1 for every 8 hexes of Road; improves

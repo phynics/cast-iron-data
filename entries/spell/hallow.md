@@ -24,7 +24,7 @@ levels = [
   { class = "Warpriest", level = 5 },
 ]
 casting_time = "24 hours"
-components = "V, S, DF, M (herbs, oils, and incense worth at least 1,000 gp, plus 1,000 gp per level of he spell to be included in the hallowed area)"
+components = "V, S, DF, M (herbs, oils, and incense worth at least 1,000 gp, plus 1,000 gp per level of the spell to be included in the hallowed area)"
 range = "touch"
 effects = [
   { label = "Area", value = "40-ft. radius emanating from the touched point" },
@@ -40,7 +40,7 @@ title = "Spell statistics"
 School: evocation
 Level: 5: Cleric, Druid, Hunter, Inquisitor, Oracle, Warpriest
 Casting time: 24 hours
-Components: V, S, DF, M (herbs, oils, and incense worth at least 1,000 gp, plus 1,000 gp per level of he spell to be included in the hallowed area)
+Components: V, S, DF, M (herbs, oils, and incense worth at least 1,000 gp, plus 1,000 gp per level of the spell to be included in the hallowed area)
 Range: touch
 Duration: instantaneous
 Saving throw: see text

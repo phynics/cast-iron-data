@@ -69,7 +69,7 @@ Space: 2-1/2
 Ability scores: Str 3, Dex 16, Con 9, Int 2, Wis 12, Cha 5
 Base attack bonus: +0
 Combat maneuver bonus: +1
-Combat maneuver defense: 7
+Combat maneuver defense: 7 (11 vs. trip)
 Feats: Run
 Skills: Acrobatics +0 (+8 when jumping), Stealth +15
 :::

@@ -27,7 +27,7 @@ levels = [
   { class = "Wizard", level = 2 },
 ]
 casting_time = "1 standard action"
-components = "V, S, F (a human-shaped fetish made of bone)"
+components = "V, S, F (a human-shaped fetish made of bones)"
 range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Target", value = "one living creature or undead creature with a skeleton" },
@@ -44,7 +44,7 @@ School: necromancy
 Level: 1: Antipaladin\
 2: Arcanist, Cleric, Inquisitor, Oracle, Sorcerer, Spiritualist, Warpriest, Witch, Wizard
 Casting time: 1 standard action
-Components: V, S, F (a human-shaped fetish made of bone)
+Components: V, S, F (a human-shaped fetish made of bones)
 Range: medium (100 ft. + 10 ft./level)
 Duration: instantaneous
 Saving throw: Fortitude negates or partial (see text)

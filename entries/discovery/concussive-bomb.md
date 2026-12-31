@@ -15,6 +15,9 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
+Discoveries that modify bombs that are marked with an asterisk (\*) do not stack. Only one such
+discovery can be applied to an individual bomb.
+
 When the alchemist creates a bomb, he can choose to have it inflict sonic damage. Concussive bombs
 deal 1d4 points of sonic damage, plus 1d4 points of sonic damage for every odd-numbered level,
 instead of 1d6. Creatures that take a direct hit from a concussive bomb are

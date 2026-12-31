@@ -20,7 +20,7 @@ kind = "none"
 
 ::: statblock
 Type: greater madness
-Save DC: 22
+Save: Will DC 22
 Onset: immediate
 Effect: -4 penalty on Will saving throws and skill checks, and loss of memory (see below)
 Dormancy Effect: Unlike other madnesses, the normal effect and the dormancy effect of amnesia are the same.

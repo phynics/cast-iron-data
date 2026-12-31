@@ -17,7 +17,7 @@ page = "500"
 kind = "item"
 category = "Wondrous Items"
 price = "10,000 gp"
-weight = "15+ lbs."
+weight = "60 lbs."
 slot = "none"
 aura = "moderate conjuration"
 caster_level = "9th"
@@ -30,7 +30,7 @@ Aura: moderate conjuration
 CL: 9th
 Slot: none
 Price: 10,000 gp
-Weight: 15+ lbs.
+Weight: 60 lbs.
 :::
 
 This appears to be a common cloth sack about 2 feet by 4 feet in size. The bag of holding opens into

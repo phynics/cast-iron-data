@@ -14,7 +14,7 @@ page = "27"
 [fields]
 kind = "spell"
 school = "necromancy"
-descriptors = ["emotion", "fear", "haunted", "mind-affecting"]
+descriptors = ["death", "emotion", "fear", "haunted", "mind-affecting"]
 levels = [
   { class = "Arcanist", level = 7 },
   { class = "Cleric", level = 7 },
@@ -51,7 +51,7 @@ Duration: 1 day/level (D)
 Saving throw: Will negates (object); see text
 Spell resistance: yes (object)
 Target: one object touched
-Descriptors: emotion, fear, haunted, mind-affecting
+Descriptors: death, emotion, fear, haunted, mind-affecting
 :::
 
 You bind spirits of ill fate to an object, focusing their wrath onto the next creature that touches

@@ -21,7 +21,7 @@ ac = "27/14/23"
 hp = "147~14d10+70"
 fortitude = "+15"
 reflex = "+13"
-will = "+10; +4 vs. poison"
+will = "+10; +4 vs. poison; +4 resistance vs. evil"
 melee = "+3 morningstar +22/+17/+12 (1d8+10 plus solid blow)"
 special_qualities = "amphibious"
 abilities = ["21", "19", "18", "19", "18", "19"]
@@ -53,7 +53,7 @@ AC modifiers: +4 Dex, +13 natural; +4 deflection vs. evil
 Hit points: 147 (14d10+70)
 Fort: +15
 Ref: +13
-Will: +10; +4 vs. poison
+Will: +10; +4 vs. poison; +4 resistance vs. evil
 Dr: 10/evil
 Immune: acid, cold, electricity, fire, death effects, energy drain, petrification
 Sr: 23

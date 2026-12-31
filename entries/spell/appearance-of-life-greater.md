@@ -21,7 +21,6 @@ page = "108"
 kind = "spell"
 school = "illusion"
 subschools = ["glamer"]
-descriptors = ["evil"]
 levels = [
   { class = "Arcanist", level = 5 },
   { class = "Cleric", level = 5 },
@@ -59,7 +58,6 @@ Duration: 1 hour/level
 Saving throw: Will disbelief or Will negates (see text)
 Spell resistance: no
 Subschool: glamer
-Descriptors: evil
 :::
 
 ### Greater Appearance of Life

@@ -20,7 +20,7 @@ kind = "none"
 
 ::: statblock
 Type: greater madness
-Save DC: 20
+Save: Will DC 20
 Onset: 2d6 days
 Effect: -6 penalty on Will saving throws and Wisdom-based checks, and disassociated identities (see below)
 Dormancy Effect: -2 penalty on Will saving throws and Wisdom-based checks

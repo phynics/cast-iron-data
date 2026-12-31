@@ -74,8 +74,8 @@ Spec Att: wailing dive, breath weapon (50-ft. cone, 14d6 sonic damage, Reflex DC
 ::: statblock
 Ability scores: Str 34, Dex 17, Con 26, Int 9, Wis 14, Cha 17
 Base attack bonus: +18
-Combat maneuver bonus: +32
-Combat maneuver defense: 45 (49 vs. trip)
+Combat maneuver bonus: +32 (+34 sunder)
+Combat maneuver defense: 45 (47 vs. sunder, 49 vs. trip)
 Feats: Flyby Attack, Hover, Improved Initiative, Improved Sunder, Lightning Reflexes, Multiattack, Power Attack, Snatch, Wingover
 Skills: Climb +19, Fly +20, Intimidate +16, Perception +23, Sense Motive +15, Stealth +13, Survival +20
 Languages: Draconic

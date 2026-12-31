@@ -40,7 +40,7 @@ Will: +15; +4 vs. bardic performance, language-dependent, and sonic
 ::: statblock
 Speed: 30 ft.
 Melee: +2 unholy adamantine scythe +21/+16/+11 (2d4+6/19-20/×4)
-Special Attacks: bardic performance 50 rounds/day (swift action; [countersong](ref/performance/countersong), [deadly performance](ref/performance/deadly-performance), [dirge of doom](ref/performance/dirge-of-doom), [distraction](ref/performance/distraction), [fascinate](ref/performance/fascinate), [frightening tune](ref/performance/frightening-tune), [inspire competence](ref/performance/inspire-competence) +6, [inspire courage](ref/performance/inspire-courage) +4, [inspire greatness](ref/performance/inspire-greatness), [inspire heroics](ref/performance/inspire-heroics), mass [suggestion](ref/performance/suggestion), [soothing performance](ref/performance/soothing-performance), [suggestion](ref/performance/suggestion))
+Special Attacks: bardic performance 50 rounds/day (swift action; [countersong](ref/performance/countersong), [deadly performance](ref/performance/deadly-performance), [dirge of doom](ref/performance/dirge-of-doom), [distraction](ref/performance/distraction), [fascinate](ref/performance/fascinate), [frightening tune](ref/performance/frightening-tune), [inspire competence](ref/performance/inspire-competence) +6, [inspire courage](ref/performance/inspire-courage) +4, [inspire greatness](ref/performance/inspire-greatness), [inspire heroics](ref/performance/inspire-heroics), [mass suggestion](ref/performance/mass-suggestion), [soothing performance](ref/performance/soothing-performance), [suggestion](ref/performance/suggestion))
 :::
 
 ::: statblock

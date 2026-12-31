@@ -18,7 +18,7 @@ levels = [
   { class = "Hunter", level = 1 },
   { class = "Shaman", level = 1 },
 ]
-casting_time = "1 full-round action"
+casting_time = "1 full round"
 components = "V, S, DF"
 range = "100 ft."
 effects = [
@@ -34,7 +34,7 @@ summary = { text = "Your domain/spirit spells cast nearby gain +1 CL. +4 on thei
 title = "Spell statistics"
 School: enchantment
 Level: 1: Druid, Hunter, Shaman
-Casting time: 1 full-round action
+Casting time: 1 full round
 Components: V, S, DF
 Range: 100 ft.
 Duration: 1 minute/level

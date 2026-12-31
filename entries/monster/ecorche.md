@@ -74,8 +74,8 @@ Space: 10
 ::: statblock
 Ability scores: Str 32, Dex 20, Con -, Int 9, Wis 11, Cha 21
 Base attack bonus: +16
-Combat maneuver bonus: +28
-Combat maneuver defense: 43
+Combat maneuver bonus: +28 (+30 bull rush)
+Combat maneuver defense: 43 (45 vs. bull rush)
 Feats: Awesome Blow, Blinding Critical, Combat Reflexes, Critical Focus, Improved Bull Rush, Improved Critical (claw), Improved Initiative, Iron Will, Power Attack, Stand Still, Weapon Focus (claw)
 Skills: Disguise +30, Perception +25, Stealth +26
 Languages: Common

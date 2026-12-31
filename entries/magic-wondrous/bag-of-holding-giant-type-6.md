@@ -14,7 +14,7 @@ page = "31"
 kind = "item"
 category = "Wondrous Items"
 price = "15,000 gp"
-weight = "100-150 lbs."
+weight = "150 lbs."
 slot = "none"
 aura = "moderate conjuration"
 caster_level = "9th"
@@ -27,7 +27,7 @@ Aura: moderate conjuration
 CL: 9th
 Slot: none
 Price: 15,000 gp
-Weight: 100-150 lbs.
+Weight: 150 lbs.
 :::
 
 This appears to be a rugged leather sack about 4 feet by 6 feet in size. It functions exactly the

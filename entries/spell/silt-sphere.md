@@ -26,7 +26,7 @@ casting_time = "1 standard action"
 components = "V, S, M (a smooth stone)"
 range = "20 ft."
 effects = [
-  { label = "Effect", value = "20-ft.-radius centered on you" },
+  { label = "Effect", value = "20-ft.-radius sphere centered on you" },
 ]
 duration = "1 minute/level (D)"
 saving_throw = "none"
@@ -44,7 +44,7 @@ Range: 20 ft.
 Duration: 1 minute/level (D)
 Saving throw: none
 Spell resistance: no
-Effect: 20-ft.-radius centered on you
+Effect: 20-ft.-radius sphere centered on you
 Subschool: glamer
 :::
 

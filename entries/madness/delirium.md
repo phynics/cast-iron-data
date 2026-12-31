@@ -17,7 +17,7 @@ kind = "none"
 
 ::: statblock
 Type: lesser madness
-Save DC: 16
+Save: Will DC 16
 Onset: 1d4 days
 Effect: -2 penalty on Wisdom- and Intelligence-based checks; cannot take 10 or 20 on any check
 Dormancy Effect: None

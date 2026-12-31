@@ -90,7 +90,7 @@ Per day: 3/day: arcane eye, break enchantment, greater teleport (self plus 50 lb
 ::: statblock
 Ability scores: Str 17, Dex 25, Con 20, Int 24, Wis 23, Cha 22
 Base attack bonus: +13
-Combat maneuver bonus: +16
+Combat maneuver bonus: +16 (+20 grapple)
 Combat maneuver defense: 34
 Feats: Alertness, Deceitful, Dodge, Improved Initiative, Iron Will, Mobility, Persuasive
 Skills: Bluff +26, Diplomacy +26, Disguise +8, Intimidate +26, Knowledge (arcana) +23, Knowledge (nobility) +20, Knowledge (planes) +23, Knowledge (religion) +23, Linguistics +20, Perception +26, Profession (scribe) +19, Sense Motive +26, Sleight of Hand +20, Spellcraft +20

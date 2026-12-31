@@ -16,6 +16,8 @@ kind = "none"
 
 A Farm helps feed your kingdom.
 
+This improvement can share the same hex as other improvements.
+
 **Terrain:** Desert (requires canal, coastline, or river), hill, or plain.
 
 **Effect:** Consumption decreases by 2 BP.

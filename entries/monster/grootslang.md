@@ -75,8 +75,8 @@ Spec Att: impaling bite, thunderous stomp (DC 28), trample (2d6+19, DC 33)
 ::: statblock
 Ability scores: Str 36, Dex 19, Con 26, Int 15, Wis 20, Cha 15
 Base attack bonus: +21
-Combat maneuver bonus: +38
-Combat maneuver defense: 53 (55 vs. trip)
+Combat maneuver bonus: +38 (+40 bull rush)
+Combat maneuver defense: 53 (55 vs. bull rush or trip)
 Feats: Awesome Blow, Bleeding Critical, Cleave, Critical Focus, Dodge, Improved Bull Rush, Improved Critical (bite), Mobility, Multiattack, Power Attack, Spring Attack
 Skills: Acrobatics +15 (+19 when jumping), Bluff +4, Intimidate +12, Perception +28, Sense Motive +13, Stealth +10, Swim +45
 Languages: Aquan, Common, Draconic

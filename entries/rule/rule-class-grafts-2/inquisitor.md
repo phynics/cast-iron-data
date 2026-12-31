@@ -19,7 +19,7 @@ with the grim determination required to deal with those who oppose their deities
 
 **Required Array:** Expert.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1, increase Will
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1, increase Will
 saving throw bonus by 2; skills-master Intimidate and Sense Motive; options-secondary magic, one
 any.
 

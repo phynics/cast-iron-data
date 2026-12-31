@@ -15,7 +15,7 @@ page = "316"
 kind = "spell"
 school = "illusion"
 subschools = ["phantasm"]
-descriptors = ["mind-affecting"]
+descriptors = ["evil", "mind-affecting"]
 levels = [
   { class = "Alchemist", level = 5 },
   { class = "Arcanist", level = 5 },
@@ -54,7 +54,7 @@ Saving throw: Will negates; see text
 Spell resistance: yes
 Target: one living creature
 Subschool: phantasm
-Descriptors: mind-affecting
+Descriptors: evil, mind-affecting
 :::
 
 You send a hideous and unsettling phantasmal vision to a specific creature that you name or

@@ -259,7 +259,7 @@ print = "The alchemist can combine two doses of the same poison to increase thei
 [[entry]]
 id = "ref/discovery/concussive-bomb"
 anchor = "concussive-bomb"
-print = "When the alchemist creates a bomb, he can choose to have it inflict sonic damage. Concussive bombs deal 1d4 points of sonic damage, plus 1d4 points of sonic damage for every odd-numbered level, instead of 1d6. Creatures that take a direct hit from a concussive bomb are [deafened](ref/misc/deafened) for 1 minute unless they succeed at a Fortitude save. An alchemist must be at least 6th level before selecting this discovery."
+print = "Discoveries that modify bombs that are marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nWhen the alchemist creates a bomb, he can choose to have it inflict sonic damage. Concussive bombs deal 1d4 points of sonic damage, plus 1d4 points of sonic damage for every odd-numbered level, instead of 1d6. Creatures that take a direct hit from a concussive bomb are [deafened](ref/misc/deafened) for 1 minute unless they succeed at a Fortitude save. An alchemist must be at least 6th level before selecting this discovery."
 
 [[entry]]
 id = "ref/discovery/delayed-bomb"
@@ -299,7 +299,7 @@ print = "The alchemist has discovered a cure for aging, and from this point forw
 [[entry]]
 id = "ref/discovery/explosive-bomb"
 anchor = "explosive-bomb"
-print = "The alchemist's bombs now have a splash radius of 10 feet rather than 5 feet. Creatures that take a direct hit from an explosive bomb catch fire, taking 1d6 points of fire damage each round until the fire is extinguished. Extinguishing the flames is a full-round action that requires a Reflex save. Rolling on the ground provides the target with a +2 to the save. Dousing the target with at least 2 gallons of water automatically extinguishes the flames."
+print = "Discoveries that modify bombs that are marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nThe alchemist's bombs now have a splash radius of 10 feet rather than 5 feet. Creatures that take a direct hit from an explosive bomb catch fire, taking 1d6 points of fire damage each round until the fire is extinguished. Extinguishing the flames is a full-round action that requires a Reflex save. Rolling on the ground provides the target with a +2 to the save. Dousing the target with at least 2 gallons of water automatically extinguishes the flames."
 
 [[entry]]
 id = "ref/discovery/extend-potion"
@@ -324,12 +324,12 @@ print = "Whenever the alchemist imbibes a mutagen, he gains two claw attacks and
 [[entry]]
 id = "ref/discovery/force-bomb"
 anchor = "force-bomb"
-print = "When the alchemist creates a bomb, he can choose to have it inflict force damage. Force bombs deal 1d4 points of force damage, plus 1d4 points of force damage for every odd-numbered level, instead of 1d6. Creatures that take a direct hit from a force bomb are knocked [prone](ref/rule/prone) unless they succeed on a Reflex save. An alchemist must be at least 8th level before selecting this discovery."
+print = "Discoveries that modify bombs that are marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nWhen the alchemist creates a bomb, he can choose to have it inflict force damage. Force bombs deal 1d4 points of force damage, plus 1d4 points of force damage for every odd-numbered level, instead of 1d6. Creatures that take a direct hit from a force bomb are knocked [prone](ref/rule/prone) unless they succeed on a Reflex save. An alchemist must be at least 8th level before selecting this discovery."
 
 [[entry]]
 id = "ref/discovery/frost-bomb"
 anchor = "frost-bomb"
-print = "When the alchemist creates a bomb, he can choose to have it inflict cold damage. Creatures that take a direct hit from a frost bomb are [staggered](ref/misc/staggered) on their next turn unless they succeed on a Fortitude save."
+print = "Discoveries that modify bombs that are marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nWhen the alchemist creates a bomb, he can choose to have it inflict cold damage. Creatures that take a direct hit from a frost bomb are [staggered](ref/misc/staggered) on their next turn unless they succeed on a Fortitude save."
 
 [[entry]]
 id = "ref/discovery/grand-mutagen"
@@ -344,7 +344,7 @@ print = "The alchemist's mutagen now grants a +4 natural armor bonus, a +6 alche
 [[entry]]
 id = "ref/discovery/inferno-bomb"
 anchor = "inferno-bomb"
-print = "The effects of the smoke created by an alchemist's bomb duplicate the effects of _[incendiary cloud](ref/spell/incendiary-cloud)_ instead of _[fog cloud](ref/spell/fog-cloud),_ filling an area equal to twice the bomb's splash radius for 1 round per level. An alchemist must be at least 16th level and must possess the [smoke bomb](ref/discovery/smoke-bomb) discovery before selecting this discovery."
+print = "Discoveries that modify bombs that are marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nThe effects of the smoke created by an alchemist's bomb duplicate the effects of _[incendiary cloud](ref/spell/incendiary-cloud)_ instead of _[fog cloud](ref/spell/fog-cloud),_ filling an area equal to twice the bomb's splash radius for 1 round per level. An alchemist must be at least 16th level and must possess the [smoke bomb](ref/discovery/smoke-bomb) discovery before selecting this discovery."
 
 [[entry]]
 id = "ref/discovery/infuse-mutagen"
@@ -369,7 +369,7 @@ print = "The alchemist learns how to create a _[philosopher's stone](ref/magic-a
 [[entry]]
 id = "ref/discovery/poison-bomb"
 anchor = "poison-bomb"
-print = "The effects of the smoke created by an alchemist's bomb duplicates the effects of _[cloudkill](ref/spell/cloudkill)_ instead of _[fog cloud](ref/spell/fog-cloud)_, filling an area equal to twice the bomb's splash radius for 1 round per level. An alchemist must be at least 12th level and must possess the [smoke bomb](ref/discovery/smoke-bomb) discovery before selecting this discovery."
+print = "Discoveries that modify bombs that are marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nThe effects of the smoke created by an alchemist's bomb duplicates the effects of _[cloudkill](ref/spell/cloudkill)_ instead of _[fog cloud](ref/spell/fog-cloud)_, filling an area equal to twice the bomb's splash radius for 1 round per level. An alchemist must be at least 12th level and must possess the [smoke bomb](ref/discovery/smoke-bomb) discovery before selecting this discovery."
 
 [[entry]]
 id = "ref/discovery/poison-touch"
@@ -384,12 +384,12 @@ print = "Whenever the alchemist throws a bomb, he can select a number of squares
 [[entry]]
 id = "ref/discovery/shock-bomb"
 anchor = "shock-bomb"
-print = "When the alchemist creates a bomb, he can choose to have it inflict electricity damage. Creatures that take a direct hit from a shock bomb are [dazzled](ref/misc/dazzled) for 1d4 rounds."
+print = "Discoveries that modify bombs that are marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nWhen the alchemist creates a bomb, he can choose to have it inflict electricity damage. Creatures that take a direct hit from a shock bomb are [dazzled](ref/misc/dazzled) for 1d4 rounds."
 
 [[entry]]
 id = "ref/discovery/smoke-bomb"
 anchor = "smoke-bomb"
-print = "When the alchemist creates a bomb, he can choose to have it create a cloud of thick smoke when it detonates. The cloud functions as _[fog cloud](ref/spell/fog-cloud)_, filling an area equal to twice the bomb's splash radius for 1 round per level."
+print = "Discoveries that modify bombs that are marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nWhen the alchemist creates a bomb, he can choose to have it create a cloud of thick smoke when it detonates. The cloud functions as _[fog cloud](ref/spell/fog-cloud)_, filling an area equal to twice the bomb's splash radius for 1 round per level."
 
 [[entry]]
 id = "ref/discovery/sticky-bomb"
@@ -404,7 +404,7 @@ print = "Any poison the alchemist creates is sticky—when the alchemist applies
 [[entry]]
 id = "ref/discovery/stink-bomb"
 anchor = "stink-bomb"
-print = "The effects of the smoke created by an alchemist's bomb can duplicate the effects of _[stinking cloud](ref/spell/stinking-cloud)_ instead of _[fog cloud](ref/spell/fog-cloud)_, filling an area equal to twice the bomb's splash radius for 1 round. An alchemist must possess the [smoke bomb](ref/discovery/smoke-bomb) discovery before selecting this discovery."
+print = "Discoveries that modify bombs that are marked with an asterisk (\\*) do not stack. Only one such discovery can be applied to an individual bomb.\n\nThe effects of the smoke created by an alchemist's bomb can duplicate the effects of _[stinking cloud](ref/spell/stinking-cloud)_ instead of _[fog cloud](ref/spell/fog-cloud)_, filling an area equal to twice the bomb's splash radius for 1 round. An alchemist must possess the [smoke bomb](ref/discovery/smoke-bomb) discovery before selecting this discovery."
 
 [[entry]]
 id = "ref/discovery/true-mutagen"
@@ -3114,7 +3114,7 @@ print = "Once per day, when the rogue misses with an attack on a flanked opponen
 [[entry]]
 id = "ref/talent/befuddling-strike"
 anchor = "befuddling-strike"
-print = "When the rogue deals sneak attack damage against an opponent, that opponent takes a -2 penalty on attack rolls against the rogue for 1d4 rounds."
+print = "Note that rogue talents marked with a double asterisk (\\*\\*) in this list add effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.\n\nWhen the rogue deals sneak attack damage against an opponent, that opponent takes a -2 penalty on attack rolls against the rogue for 1d4 rounds."
 
 [[entry]]
 id = "ref/talent/camouflage"
@@ -3154,7 +3154,7 @@ print = "A rogue with this talent can apply two doses of poison to a weapon at o
 [[entry]]
 id = "ref/talent/deadly-sneak"
 anchor = "deadly-sneak"
-print = "Whenever a rogue with this talent uses the [powerful sneak](ref/talent/powerful-sneak) rogue talent, she treats all 1s and 2s on the sneak attack damage dice as 3s. A rogue must have the [powerful sneak](ref/talent/powerful-sneak) rogue talent before choosing this talent."
+print = "Note that rogue talents marked with a double asterisk (\\*\\*) in this list add effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.\n\nWhenever a rogue with this talent uses the [powerful sneak](ref/talent/powerful-sneak) rogue talent, she treats all 1s and 2s on the sneak attack damage dice as 3s. A rogue must have the [powerful sneak](ref/talent/powerful-sneak) rogue talent before choosing this talent."
 
 [[entry]]
 id = "ref/talent/distracting-attack"
@@ -3164,7 +3164,7 @@ print = "Note that rogue talents marked with a double asterisk (\\*\\*) in this 
 [[entry]]
 id = "ref/talent/entanglement-of-blades"
 anchor = "entanglement-of-blades"
-print = "When a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, the target cannot take a 5-foot step until the beginning of the rogue's next turn."
+print = "Note that rogue talents marked with a double asterisk (\\*\\*) in this list add effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.\n\nWhen a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, the target cannot take a 5-foot step until the beginning of the rogue's next turn."
 
 [[entry]]
 id = "ref/talent/expert-leaper"
@@ -3239,7 +3239,7 @@ print = "Once per day, a rogue with this talent gains a +10 bonus on a single [D
 [[entry]]
 id = "ref/talent/offensive-defense"
 anchor = "offensive-defense"
-print = "When a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, the rogue gains a +1 dodge bonus to AC for each sneak attack die rolled for 1 round."
+print = "Note that rogue talents marked with a double asterisk (\\*\\*) in this list add effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.\n\nWhen a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, the rogue gains a +1 dodge bonus to AC for each sneak attack die rolled for 1 round."
 
 [[entry]]
 id = "ref/talent/peerless-maneuver"
@@ -3254,7 +3254,7 @@ print = "Once per day, when a rogue with this talent hits a creature with a mele
 [[entry]]
 id = "ref/talent/powerful-sneak"
 anchor = "powerful-sneak"
-print = "Whenever a rogue with this talent takes a full attack action, she can elect to take a -2 penalty on all attack rolls until the start of her next turn. If an attack during this time is a sneak attack, she treats all 1s on the sneak attack damage dice as 2s."
+print = "Note that rogue talents marked with a double asterisk (\\*\\*) in this list add effects to a rogue's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.\n\nWhenever a rogue with this talent takes a full attack action, she can elect to take a -2 penalty on all attack rolls until the start of her next turn. If an attack during this time is a sneak attack, she treats all 1s on the sneak attack damage dice as 2s."
 
 [[entry]]
 id = "ref/talent/quick-disguise"

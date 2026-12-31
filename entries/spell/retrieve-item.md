@@ -22,7 +22,7 @@ levels = [
   { class = "Sorcerer", level = 2 },
   { class = "Wizard", level = 2 },
 ]
-casting_time = "1 full-round action"
+casting_time = "1 full round"
 components = "V, S"
 range = "long (400 ft. + 40 ft./level)"
 effects = [
@@ -38,7 +38,7 @@ summary = { text = "Call a marked small item to your hand, once. Fails if anothe
 title = "Spell statistics"
 School: conjuration
 Level: 2: Arcanist, Bard, Skald, Sorcerer, Wizard
-Casting time: 1 full-round action
+Casting time: 1 full round
 Components: V, S
 Range: long (400 ft. + 40 ft./level)
 Duration: permanent until discharged

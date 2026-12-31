@@ -19,6 +19,8 @@ insufficient for the local populace. A finished series of Aqueduct hexes must co
 mountain hex (with a river or lake) on one end and a settlement on the other end; otherwise, you do
 not gain its benefit.
 
+This improvement can share the same hex as other improvements.
+
 **Terrain:** One end must be hill or mountain hex; can pass through any type of hex.
 
 **Effect:** Loyalty +1, Stability +1, allows settlement to build water-dependent buildings.

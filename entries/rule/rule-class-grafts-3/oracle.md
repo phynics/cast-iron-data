@@ -45,7 +45,7 @@ The traits gained at each CR are cumulative. Choose one of the following.
 
 **Required Array:** Spellcaster.
 
-**Statistics Adjustments:** Increase Reflex and Will saving throw bonuses by 1; options-mystery
+**Statistic Adjustments:** Increase Reflex and Will saving throw bonuses by 1; options-mystery
 (any), one any.
 
 **CR 3:** Options-one magic.

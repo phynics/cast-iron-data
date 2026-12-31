@@ -92,7 +92,7 @@ Feats: [Combat Casting](ref/feat/combat-casting), [Empower Spell](ref/feat/empow
 Skills: Appraise +15 (+17 to assess nonmagical metals or gemstones), Climb +4, Craft (alchemy) +12, Fly +6, Knowledge (arcana, dungeoneering) +16, Knowledge (engineering) +12, Perception +12 (+14 to notice unusual stonework), Sense Motive +4, Spellcraft +16
 Languages: Common, Dwarven, Goblin, Terran, Undercommon
 SQ: arcane bond (bat)
-Combat Gear: potion of [cure moderate wounds](ref/spell/cure-moderate-wounds), scroll of [clairaudienceclairvoyance](ref/spell/clairaudience-clairvoyance), scroll of [solid fog](ref/spell/solid-fog), scroll of [stinking cloud](ref/spell/stinking-cloud), scroll of [stone shape](ref/spell/stone-shape)
+Combat Gear: potion of [cure moderate wounds](ref/spell/cure-moderate-wounds), scroll of [clairaudience/clairvoyance](ref/spell/clairaudience-clairvoyance), scroll of [solid fog](ref/spell/solid-fog), scroll of [stinking cloud](ref/spell/stinking-cloud), scroll of [stone shape](ref/spell/stone-shape)
 Other Gear: [battleaxe](ref/eq-weapon/battleaxe), [amulet of natural armor +1](ref/magic-wondrous/amulet-of-natural-armor-1), [headband of vast intelligence +2](ref/magic-wondrous/headband-of-vast-intelligence-2), [ring of protection +1](ref/magic-ring/ring-of-protection-1), [spellbook](ref/eq-misc/spellbook), 665 gp
 :::
 

@@ -83,7 +83,7 @@ Ability scores: Str 5, Dex 14, Con 9, Int 8, Wis 15, Cha 14
 Base attack bonus: +1
 Combat maneuver bonus: -1 (+3 dirty trick, +7 steal)
 Combat maneuver defense: 6 (8 vs. steal)
-Feats: Weapon Finesse, Improved Steal, Greater Steal
+Feats: Weapon Finesse, Improved Steal^B^, Greater Steal^B^
 Skills: Acrobatics +7 (+3 when jumping), Escape Artist +7, Fly +16, Perception +7, Sense Motive +7, Stealth +19
 Racial Modifiers: -4 Acrobatics when jumping
 Languages: Sylvan

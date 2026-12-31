@@ -22,7 +22,7 @@ section below.
 
 **Required Array:** Combatant.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skills-master
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skills-master
 Perception, one additional master (typically Stealth or Survival); options-favored enemy, one any.
 
 **CR 3:** Options-secondary magic (as if CR 1), one combat.

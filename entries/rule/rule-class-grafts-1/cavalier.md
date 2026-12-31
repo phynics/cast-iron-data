@@ -21,7 +21,7 @@ section below.
 
 **Required Array:** Combatant.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skill-master
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skill-master
 Ride; options-challenge, one any.
 
 **CR 3:** Options-mounted mastery.

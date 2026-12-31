@@ -87,8 +87,8 @@ Per day: 3/day: blasphemy (DC 25), disintegrate (DC 24), dispel magic, forcecage
 ::: statblock
 Ability scores: Str 35, Dex 26, Con 30, Int 19, Wis 24, Cha 27
 Base attack bonus: +24
-Combat maneuver bonus: +40
-Combat maneuver defense: 58
+Combat maneuver bonus: +40 (+42 bull rush)
+Combat maneuver defense: 58 (60 vs. bull rush)
 Feats: Awesome Blow, Cleave, Combat Reflexes, Critical Focus, Great Cleave, Improved Bull Rush, Improved Initiative, Improved Critical (bite), Multiattack, Power Attack, Staggering Critical, Stunning Critical
 Skills: Acrobatics +28 (+36 when jumping), Bluff +43, Diplomacy +31, Fly +27, Intimidate +31, Knowledge (arcana) +31, Knowledge (planes) +31, Knowledge (religion) +19, Perception +34, Sense Motive +30, Spellcraft +19, Use Magic Device +23
 Racial Modifiers: +8 Acrobatics when jumping, +8 Bluff

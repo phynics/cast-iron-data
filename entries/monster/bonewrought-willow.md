@@ -76,7 +76,7 @@ Spec Att: bonerattle, spray of splintered bones
 Ability scores: Str 19, Dex 10, Con 14, Int 5, Wis 12, Cha 17
 Base attack bonus: +3
 Combat maneuver bonus: +8 (+10 bull rush)
-Combat maneuver defense: 18 (20 vs. bull rush)
+Combat maneuver defense: 18 (20 vs. bull rush, can't be tripped)
 Feats: Cleave, Improved Bull Rush, Power Attack
 Skills: Intimidate +12, Perception +8
 Racial Modifiers: +8 Intimidate

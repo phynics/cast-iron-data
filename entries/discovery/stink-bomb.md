@@ -15,6 +15,9 @@ kind = "class_option"
 group = "alchemist-discovery"
 +++
 
+Discoveries that modify bombs that are marked with an asterisk (\*) do not stack. Only one such
+discovery can be applied to an individual bomb.
+
 The effects of the smoke created by an alchemist's bomb can duplicate the effects of
 _[stinking cloud](ref/spell/stinking-cloud)_ instead of _[fog cloud](ref/spell/fog-cloud)_, filling
 an area equal to twice the bomb's splash radius for 1 round. An alchemist must possess the

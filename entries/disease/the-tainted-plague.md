@@ -30,3 +30,8 @@ already suffering ability damage from the disease) must make a DC 15 Fortitude s
 become infected. Those reduced to 0 Wisdom are driven mad by the mind-bending horrors they have
 witnessed. Those reduced to 0 Constitution perish, their bodies rotting from the inside out and
 dissolving within 24 hours into primordial chaos matter.
+
+Creatures that do not need to breathe gain a +2 bonus on saves made to resist the tainted plague.
+Any creature eating or drinking anything from within the Worldwound must save immediately and takes
+a -5 penalty on this save unless _[purify food and drink](ref/spell/purify-food-and-drink)_ is first
+used.

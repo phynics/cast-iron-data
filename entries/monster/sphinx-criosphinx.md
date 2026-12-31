@@ -75,8 +75,8 @@ Constant: speak with animals
 ::: statblock
 Ability scores: Str 23, Dex 10, Con 17, Int 12, Wis 12, Cha 11
 Base attack bonus: +10
-Combat maneuver bonus: +17
-Combat maneuver defense: 27 (31 vs. trip)
+Combat maneuver bonus: +17 (+19 bull rush)
+Combat maneuver defense: 27 (29 vs. bull rush, 31 vs. trip)
 Feats: Improved Bull Rush, Improved Critical (gore), Power Attack, Skill Focus (Intimidate), Weapon Focus (gore)
 Skills: Bluff +10, Fly +1, Intimidate +16, Perception +10
 Languages: Common, Sphinx; _[speak with animals](ref/spell/speak-with-animals)_

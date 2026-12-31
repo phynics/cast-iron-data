@@ -38,7 +38,7 @@ effects = [
   { label = "Target", value = "living creature touched" },
 ]
 duration = "1 round/level (D)"
-saving_throw = "none"
+saving_throw = "none (harmless)"
 spell_resistance = "yes (harmless)"
 summary = { text = "Ends bleeding; cuts and punctures shed no blood. A new bleed effect ends the spell.", written = true }
 +++
@@ -51,7 +51,7 @@ Casting time: 1 standard action
 Components: V, S
 Range: touch
 Duration: 1 round/level (D)
-Saving throw: none
+Saving throw: none (harmless)
 Spell resistance: yes (harmless)
 Target: living creature touched
 Subschool: healing

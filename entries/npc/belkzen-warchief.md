@@ -44,7 +44,7 @@ Weaknesses: [light sensitivity](ref/umr/light-sensitivity)
 Speed: 30 ft.
 Melee: +2 greataxe +22/+17/+12 (1d12+14/×3) or mwk handaxe +20/+15/+10 (1d6+8/×3)
 Ranged: javelin +13/+8/+3 (1d6+8)
-Special Attacks: greater rage (26 rounds/day), rage powers (guarded stance \[+2 dodge vs. melee\], increased [damage reduction](ref/rule/damage-reduction) +1, intimidating glare, superstition +4, terrifying howl \[DC 23\])
+Special Attacks: greater rage (26 rounds/day), rage powers (guarded stance \[+2 dodge vs. melee\], [increased damage reduction](ref/ragepower/increased-damage-reduction) +1, intimidating glare, superstition +4, terrifying howl \[DC 23\])
 :::
 
 ### Tactics

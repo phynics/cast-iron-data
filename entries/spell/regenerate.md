@@ -22,7 +22,7 @@ levels = [
   { class = "Shaman", level = 7 },
   { class = "Witch", level = 7 },
 ]
-casting_time = "3 rounds"
+casting_time = "3 full rounds"
 components = "V, S, DF"
 range = "touch"
 effects = [
@@ -39,7 +39,7 @@ title = "Spell statistics"
 School: conjuration
 Level: 7: Cleric, Oracle, Shaman, Witch\
 9: Druid
-Casting time: 3 rounds
+Casting time: 3 full rounds
 Components: V, S, DF
 Range: touch
 Duration: instantaneous

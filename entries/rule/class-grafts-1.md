@@ -25,7 +25,7 @@ casts count as supernatural effects rather than spells.
 
 **Required Array:** Expert.
 
-**Statistics Adjustments:** Use the combatant array's saving throws; skill-master Craft (alchemy);
+**Statistic Adjustments:** Use the combatant array's saving throws; skill-master Craft (alchemy);
 options-bombs, mutagen, secondary magic.
 
 **CR 1:** Options-energy infusion.
@@ -60,7 +60,7 @@ They revel in the carnage they create and pay no heed to danger.
 
 **Required Array:** Combatant.
 
-**Statistics Adjustments:** Increase speed by 10 feet; increase Fortitude saving throw bonus by 2;
+**Statistic Adjustments:** Increase speed by 10 feet; increase Fortitude saving throw bonus by 2;
 skill-master Intimidate; options-extra hit points, rage.
 
 **CR 1:** Options-uncanny dodge, one combat.
@@ -85,7 +85,7 @@ with spells, typically favoring those that enchant, beguile, and befuddle.
 
 **Required Array:** Expert.
 
-**Statistics Adjustments:** Increase Reflex saving throw bonuses by 2; skills-master Perform, one
+**Statistic Adjustments:** Increase Reflex saving throw bonuses by 2; skills-master Perform, one
 additional master; options-inspire courage, knowledgeable, secondary magic, one social.
 
 **CR 3:** Replace secondary magic with spellcasting (as if CR 2); option-one any.
@@ -120,7 +120,7 @@ section below.
 
 **Required Array:** Combatant.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skill-master
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1; skill-master
 Ride; options-challenge, one any.
 
 **CR 3:** Options-mounted mastery.

@@ -15,7 +15,7 @@ page = "226"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["mind-affecting"]
+descriptors = ["emotion", "mind-affecting"]
 levels = [
   { class = "Bard", level = 1 },
   { class = "Cleric", level = 1 },
@@ -57,7 +57,7 @@ Saving throw: see text
 Spell resistance: see text
 Target: you
 Subschool: compulsion
-Descriptors: mind-affecting
+Descriptors: emotion, mind-affecting
 :::
 
 Whenever a creature you can see that threatens you makes an attack against one of your allies, as an

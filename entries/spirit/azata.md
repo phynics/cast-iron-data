@@ -22,6 +22,9 @@ features = [
 An [azata](ref/family/azata) is a whimsical outsider from Elysium, a living embodiment of freedom
 and goodness.
 
+Only a medium with the [outer channeler](ref/arc-medium/outer-channeler) archetype can invoke this
+outsider subtype. The medium's alignment must be within one step of the alignment below.
+
 **Alignment:** Chaotic good.
 
 **Spirits:** [Bralani](ref/monster/azata-bralani) (champion), [ghaele](ref/monster/azata-ghaele)
@@ -48,6 +51,8 @@ _[liberating command](ref/spell/liberating-command)_ (UC) as a
 modifier, using your medium level as the spell's caster level.
 
 ### Gift
+
+The outer channeler gains this gift at 13th level.
 
 #### Gift of Flight (Ex) {#gift-of-flight}
 

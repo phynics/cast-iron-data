@@ -17,7 +17,7 @@ kind = "none"
 
 ::: statblock
 Type: greater madness
-Save DC: 20
+Save: Will DC 20
 Onset: immediate
 Effect: The afflicted character becomes [blinded](ref/misc/blinded) or [deafened](ref/misc/deafened), loses another special sense (like [scent](ref/umr/scent) or [blindsense](ref/umr/blindsense)), loses the use of limbs, or loses a special movement speed (like a fly or swim speed). The GM chooses how the psychosomatic loss manifests.
 Dormancy Effect: None

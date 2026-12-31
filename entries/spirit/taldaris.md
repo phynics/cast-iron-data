@@ -29,6 +29,9 @@ in the face of adversity.
 
 **Base Legend:** [Marshal](ref/spirit/marshal).
 
+**Favored Locations:** Lands belonging to Taldor, including embassies and strongholds in other
+nations.
+
 **Gaining Favor:** To gain the favor of Taldaris, you must be publicly recognized as the leader of
 an organization of 50 or more individuals and swear an oath to ensure the cohesion of that group.
 This requires a Charisma check; if you succeed, Taldaris answers your call.

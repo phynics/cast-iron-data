@@ -28,7 +28,7 @@ levels = [
   { class = "Witch", level = 3 },
   { class = "Wizard", level = 3 },
 ]
-casting_time = "1 full-round action"
+casting_time = "1 full round"
 components = "V, S, F (an unattended, nonmagical object)"
 range = "touch"
 effects = [
@@ -45,7 +45,7 @@ title = "Spell statistics"
 School: abjuration
 Level: 3: Arcanist, Bard, Inquisitor, Magus, Occultist, Paladin, Psychic, Skald, Sorcerer, Witch, Wizard\
 4: Shaman
-Casting time: 1 full-round action
+Casting time: 1 full round
 Components: V, S, F (an unattended, nonmagical object)
 Range: touch
 Area: 40-ft. radius from touched object or 60-ft. radius from touched object; see text

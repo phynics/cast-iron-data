@@ -3,7 +3,7 @@ id = "ref/feat/banishing-critical"
 kind = "feat"
 title = "Banishing Critical"
 aon = "FeatDisplay.aspx?ItemName=Banishing%20Critical"
-source_ids = ["monster-summoners-handbook", "blood-of-angels"]
+source_ids = ["monster-summoners-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "banishing_critical", path = "json/feat01.json" },
 ]
@@ -11,15 +11,9 @@ relations = [
   { kind = "prerequisite", target = "ref/feat/arcane-strike", label = "or" },
   { kind = "prerequisite", target = "ref/feat/disruptive", label = "or" },
 ]
-access = [
-  { who = "ref/race/aasimar", strength = "typical" },
-]
 [[sources]]
 publication = "monster-summoners-handbook"
 page = "8"
-[[sources]]
-publication = "blood-of-angels"
-page = "24"
 
 [fields]
 kind = "feat"

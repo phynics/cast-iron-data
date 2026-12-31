@@ -22,6 +22,9 @@ features = [
 An [angel](ref/family/angel) is a servant of the good-aligned planes, a voice of unity and
 cooperation among celestial beings.
 
+Only a medium with the [outer channeler](ref/arc-medium/outer-channeler) archetype can invoke this
+outsider subtype. The medium's alignment must be within one step of the alignment below.
+
 **Alignment:** Any good.
 
 **Spirits:** [Astral deva](ref/monster/angel-astral-deva) (trickster),
@@ -47,6 +50,8 @@ benefit to allies within 10 feet as an aura. You may use this ability for a numb
 equal to your medium level. These rounds don't need to be consecutive.
 
 ### Gift
+
+The outer channeler gains this gift at 13th level.
 
 #### Truespeech (Su) {#truespeech}
 

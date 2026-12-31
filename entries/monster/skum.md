@@ -73,7 +73,7 @@ Ability scores: Str 15, Dex 13, Con 17, Int 10, Wis 10, Cha 6
 Base attack bonus: +2
 Combat maneuver bonus: +4
 Combat maneuver defense: 15
-Feats: Multiattack, Toughness
+Feats: Multiattack^B^, Toughness
 Skills: Intimidate +3, Perception +5 (+9 underwater), Stealth +6 (+10 underwater), Swim +15
 Racial Modifiers: +4 Perception and Stealth underwater
 Languages: Aboleth, Undercommon

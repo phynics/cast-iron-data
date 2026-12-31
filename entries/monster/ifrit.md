@@ -95,7 +95,7 @@ Ability scores: Str 10, Dex 16, Con 12, Int 13, Wis 6, Cha 17
 Base attack bonus: +0
 Combat maneuver bonus: +0
 Combat maneuver defense: 13
-Feats: Eschew Materials, Martial Weapon Proficiency (scimitar)
+Feats: Eschew Materials^B^, Martial Weapon Proficiency (scimitar)
 Skills: Bluff +7, Knowledge (arcana) +5, Spellcraft +5
 Languages: Common, Gnome, Ignan
 Special qualities: bloodline arcana, fire affinity

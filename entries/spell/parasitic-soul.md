@@ -20,6 +20,7 @@ page = "39"
 [fields]
 kind = "spell"
 school = "necromancy"
+descriptors = ["death", "evil"]
 levels = [
   { class = "Arcanist", level = 9 },
   { class = "Cleric", level = 9 },
@@ -52,6 +53,7 @@ Target: one creature
 Duration: permanent (D)
 Saving throw: Will negates
 Spell resistance: yes
+Descriptors: death, evil
 :::
 
 ### Parasitic Soul

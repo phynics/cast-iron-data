@@ -27,7 +27,7 @@ group = "kineticist-wild-talent"
 
 **Type:** simple blast (Sp)
 
-**Level:** 0
+**Level:** —
 
 **Burn:** 0
 

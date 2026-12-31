@@ -23,7 +23,7 @@ array.
 
 **Required Array:** Combatant.
 
-**Statistics Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1, increase Will
+**Statistic Adjustments:** Increase Fortitude and Reflex saving throw bonuses by 1, increase Will
 saving throw bonus by 2; skill-master Acrobatics; options-extra attack, stun attack, one combat;
 monk unarmed damage 1d6.
 

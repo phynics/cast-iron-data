@@ -27,7 +27,7 @@ This bipedal dinosaur has a large head and cavernous jaws full of large, sharp t
 Size: Medium
 Speed: 40 ft.
 AC: +4 natural armor
-Attack: bite (1d6),2 claws (1d3)
+Attack: bite (1d6), 2 claws (1d3)
 Ability Scores: Str 14, Dex 16, Con 10, Int 2, Wis 15, Cha 10
 Special Qualities: [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent)
 :::

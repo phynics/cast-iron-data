@@ -32,7 +32,7 @@ casting_time = "1 standard action"
 components = "V, S, M/DF (hairs or dung from a fox)"
 range = "touch"
 effects = [
-  { label = "Target", value = "you" },
+  { label = "Target", value = "creature touched" },
 ]
 duration = "1 minute/level"
 saving_throw = "Will negates (harmless)"
@@ -50,7 +50,7 @@ Range: touch
 Duration: 1 minute/level
 Saving throw: Will negates (harmless)
 Spell resistance: yes
-Target: you
+Target: creature touched
 :::
 
 The target becomes smarter. The spell grants a +4 enhancement bonus to Intelligence, adding the

@@ -67,8 +67,8 @@ Spec Att: clobbering charge
 ::: statblock
 Ability scores: Str 22, Dex 15, Con 17, Int 2, Wis 12, Cha 5
 Base attack bonus: +3
-Combat maneuver bonus: +10
-Combat maneuver defense: 22
+Combat maneuver bonus: +10 (+12 bull rush)
+Combat maneuver defense: 22 (24 vs. bull rush)
 Feats: Improved Bull Rush, Power Attack, Run
 Skills: Perception +8, Stealth +2
 :::

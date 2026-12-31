@@ -25,13 +25,14 @@ features = [
   { anchor = "transposition" },
   { anchor = "larger-brood", level = 8 },
   { anchor = "greater-shield-ally" },
-  { anchor = "hordes-of-summoned-monsters", level = 14 },
+  { anchor = "hordes-of-summoned-monsters" },
+  { anchor = "brood-bond", level = 14 },
   { anchor = "merge-forms", level = 16 },
 ]
 trades = [
   { replaces = "Eidolon", feature = "eidolon", by = ["eidolon-brood"] },
   { replaces = "Life link", feature = "life-link", by = ["brood-link"] },
-  { replaces = "Life bond", feature = "life-bond", by = ["hordes-of-summoned-monsters"] },
+  { replaces = "Life bond", feature = "life-bond", by = ["brood-bond"] },
   { replaces = "Merge forms", feature = "merge-forms", by = ["merge-forms"] },
 ]
 +++
@@ -124,11 +125,14 @@ by one player. However, in the hands of an inexperienced or moderately experienc
 with all of those creatures in combat can take a long time, forcing other players to wait extended
 periods between their turns in the initiative. It is strongly recommended that GMs only allow these
 archetypes for experienced players, or decide on a way to speed up the summoner's turn (such as by
-allowing other players to control some of the summoned monsters). Brood Bond (Su): At 14th level, a
-summoner's life becomes linked to his brood. This functions as the life bond ability, except the
-broodmaster can only transfer damage to one eidolon in the brood at a time. If that eidolon takes
-enough damage to send it back to its home plane, all excess damage remains with the broodmaster,
-killing him. This ability replaces life bond.
+allowing other players to control some of the summoned monsters).
+
+## Brood Bond (Su) {#brood-bond}
+
+At 14th level, a summoner's life becomes linked to his brood. This functions as the life bond
+ability, except the broodmaster can only transfer damage to one eidolon in the brood at a time. If
+that eidolon takes enough damage to send it back to its home plane, all excess damage remains with
+the broodmaster, killing him. This ability replaces life bond.
 
 ## Merge Forms (Su) {#merge-forms}
 

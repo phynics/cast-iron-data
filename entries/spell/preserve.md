@@ -37,7 +37,7 @@ casting_time = "1 standard action"
 components = "V, S, M/DF (a pinch of salt)"
 range = "touch"
 effects = [
-  { label = "Target", value = "one or more objects, up to 1 lb./level" },
+  { label = "Target", value = "one or more objects touched, up to 1 lb./level" },
 ]
 duration = "1 week"
 saving_throw = "Will negates (object)"
@@ -55,7 +55,7 @@ Range: touch
 Duration: 1 week
 Saving throw: Will negates (object)
 Spell resistance: yes (object)
-Target: one or more objects, up to 1 lb./level
+Target: one or more objects touched, up to 1 lb./level
 :::
 
 You imbue one or more objects with magic that dramatically slows down natural processes that lead to

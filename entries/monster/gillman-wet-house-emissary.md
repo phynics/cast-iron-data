@@ -70,12 +70,12 @@ Spec Att: studied combat (+3, 3 rounds), studied strike +2d6
 :::
 
 ::: statblock
-title = "Spellcasting"
+title = "Investigator Extracts Prepared"
 Caster level: 7
 Concentration: +10
-3rd-level spells: nondetection, tongues
-2nd-level spells: barkskin, eagle's splendor, focused scrutiny, investigative mind
-1st-level spells: blurred movement, cure light wounds, disguise self, heightened awareness, shield
+3rd-level: nondetection, tongues
+2nd-level: barkskin, eagle's splendor, focused scrutiny, investigative mind
+1st-level: blurred movement, cure light wounds, disguise self, heightened awareness, shield
 :::
 
 ### Statistics

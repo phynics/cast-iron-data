@@ -14,6 +14,7 @@ page = "232"
 [fields]
 kind = "spell"
 school = "transmutation"
+descriptors = ["pain"]
 levels = [
   { class = "Cleric", level = 2 },
   { class = "Inquisitor", level = 2 },
@@ -43,6 +44,7 @@ Duration: 1 minute/level
 Saving throw: Will negates (harmless, object), see text
 Spell resistance: yes (harmless, object), see text
 Target: weapon touched
+Descriptors: pain
 :::
 
 You cause a weapon to exude a palpable aura of divine fury. While wielding this weapon, a creature

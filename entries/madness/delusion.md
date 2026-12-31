@@ -17,7 +17,7 @@ kind = "none"
 
 ::: statblock
 Type: lesser madness
-Save DC: 16
+Save: Will DC 16
 Onset: 2d6 days
 Effect: The afflicted character believes something that is not true, and no amount of evidence can dissuade him of the belief.
 Dormancy Effect: None

@@ -84,8 +84,8 @@ Per day: 3/day: alter self, bestow curse (DC 18), greater dispel magic\
 ::: statblock
 Ability scores: Str 27, Dex 15, Con 22, Int 12, Wis 17, Cha 18
 Base attack bonus: +17
-Combat maneuver bonus: +27
-Combat maneuver defense: 39
+Combat maneuver bonus: +27 (+29 bull rush)
+Combat maneuver defense: 39 (41 vs. bull rush)
 Feats: Awesome Blow, Combat Reflexes, Flyby Attack, Improved Bull Rush, Iron Will, Lightning Reflexes, Power Attack, Stand Still, Weapon Focus (bite)
 Skills: Bluff +17, Diplomacy +17, Fly +7, Intimidate +17, Knowledge (arcana) +14, Knowledge (nature) +14, Perception +23, Sense Motive +16, Spellcraft +14, Stealth +14, Swim +24
 Languages: Common, Draconic, Sylvan

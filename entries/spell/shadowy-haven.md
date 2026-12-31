@@ -31,7 +31,7 @@ casting_time = "1 standard action"
 components = "V, S, M (a small black silk bag)"
 range = "touch"
 effects = [
-  { label = "Target", value = "one 5-foot square of floor touched" },
+  { label = "Target", value = "one 5-foot square of wall touched" },
 ]
 duration = "2 hours/level (D)"
 saving_throw = "none"
@@ -48,7 +48,7 @@ Range: touch
 Duration: 2 hours/level (D)
 Saving throw: none
 Spell resistance: no
-Target: one 5-foot square of floor touched
+Target: one 5-foot square of wall touched
 :::
 
 > _[Fetchlings](ref/race/fetchling) have access to the following spell._

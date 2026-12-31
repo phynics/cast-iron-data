@@ -18,7 +18,7 @@ page = "216"
 kind = "spell"
 school = "enchantment"
 subschools = ["compulsion"]
-descriptors = ["mind-affecting"]
+descriptors = ["mind-affecting", "ruse"]
 levels = [
   { class = "Arcanist", level = 7 },
   { class = "Bard", level = 6 },
@@ -53,7 +53,7 @@ Duration: 1 minute/level (D)
 Saving throw: Will negates (harmless)
 Spell resistance: yes (harmless)
 Subschool: compulsion
-Descriptors: mind-affecting
+Descriptors: mind-affecting, ruse
 :::
 
 ### Greater Hollow Heroism
