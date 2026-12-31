@@ -30,4 +30,5 @@ and/or scent of the ranger's choosing. A scent mark decreases the DC of tracking
 by [scent](ref/umr/scent) by 4. The mark can be washed off with vigorous scrubbing, but fades on its
 own over several days.
 
-This trap adds to or modifies the effects of another trap: a ranger can add it to any standard ranger trap, at the cost of 1 additional use of the trap ability.
+This trap adds to or modifies the effects of another trap: a ranger can add it to any standard
+ranger trap, at the cost of 1 additional use of the trap ability.

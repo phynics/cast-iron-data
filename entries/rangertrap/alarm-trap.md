@@ -28,4 +28,5 @@ Reset: none
 **Effect:** When the trap is triggered, it also creates a momentary loud noise equivalent to the
 audible alarm version of [alarm](ref/spell/alarm).
 
-This trap adds to or modifies the effects of another trap: a ranger can add it to any standard ranger trap, at the cost of 1 additional use of the trap ability.
+This trap adds to or modifies the effects of another trap: a ranger can add it to any standard
+ranger trap, at the cost of 1 additional use of the trap ability.

@@ -31,4 +31,5 @@ equal to 1d6 + 1/2 the ranger's level (Reflex negates). If it is an extraordinar
 must use an explosive material such as [alchemist's fire](ref/eq-weapon/alchemists-fire) when
 setting the trap.
 
-This trap adds to or modifies the effects of another trap: a ranger can add it to any standard ranger trap, at the cost of 1 additional use of the trap ability.
+This trap adds to or modifies the effects of another trap: a ranger can add it to any standard
+ranger trap, at the cost of 1 additional use of the trap ability.

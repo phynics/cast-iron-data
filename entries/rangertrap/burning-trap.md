@@ -30,4 +30,5 @@ creature fails its Reflex save, it catches on fire, taking 1d6 points of fire da
 its turn for 1d4 rounds. The burning creature can attempt a new save as a full-round action.
 Dropping and rolling on the ground grants a +4 bonus on this save.
 
-This trap adds to or modifies the effects of another trap: a ranger can add it to any standard ranger trap, at the cost of 1 additional use of the trap ability.
+This trap adds to or modifies the effects of another trap: a ranger can add it to any standard
+ranger trap, at the cost of 1 additional use of the trap ability.
