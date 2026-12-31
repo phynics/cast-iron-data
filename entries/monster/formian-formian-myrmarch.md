@@ -111,7 +111,7 @@ range as if they were under the effect of a greater heroism spell (CL 12th).
 
 **Frequency:** 1/round for 6 rounds
 
-**Effect:** sickened
+**Effect:** 1d4 Dexterity damage and sickened
 
 **Cure:** 2 saves
 

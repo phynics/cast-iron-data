@@ -113,7 +113,8 @@ copsewight remains rooted in one spot, it has a 2% cumulative chance to infect a
 feet with its blight. Infected trees wither and die over the course of a week, and mature trees turn
 into new copsewights after the seventh day.
 
-**Poison (Ex)** [Copsewight Poison](ref/eq-poison/copsewight-poison)
+**Poison (Ex)** [Copsewight Poison](ref/eq-poison/copsewight-poison): Fruit bomb—contact; save Fort
+DC 22; frequency 1/round for 2 rounds; effect 1d2 Con damage; cure 1 save.
 
 **Spiked Branches (Ex)** A copsewight's branches are studded with thorns and the sharp ends of
 broken, smaller branches, causing its slam attacks to deal both bludgeoning and piercing damage.
