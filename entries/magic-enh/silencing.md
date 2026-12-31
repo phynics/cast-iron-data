@@ -46,5 +46,5 @@ beyond it.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [silence](ref/spell/silence)
-Cost: -
+Cost: +2 bonus
 :::

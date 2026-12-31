@@ -54,5 +54,5 @@ to - or bestows a negative level on - good creatures.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor) and one of the following: [chaos hammer](ref/spell/chaos-hammer) and the creator must be chaotic (anarchic only), [order's wrath](ref/spell/orders-wrath) and the creator must be lawful (axiomatic only), [holy smite](ref/spell/holy-smite) and the creator must be good (holy only), or [unholy blight](ref/spell/unholy-blight) and the creator must be evil (unholy only)
-Cost: -
+Cost: +2 bonus
 :::

@@ -45,7 +45,6 @@ enhancement bonus, which in and of itself adds to CMB checks normally.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace)
-Cost: -
 :::
 
 > _See also: [dueling enhancement](ref/magic-enh/dueling)_

@@ -51,5 +51,5 @@ crusades against other races.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [elemental touch](ref/spell/elemental-touch)
-Cost: -
+Cost: +2 bonus
 :::
