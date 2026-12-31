@@ -50,7 +50,7 @@ Experience points: 307,200
 Armor class: 36
 Touch: 18
 Flat-footed: 33
-AC modifiers: +2 Dex, +1 dodge, +6 insight, +18 natural, -1 size
+AC modifiers: +2 Dex, +1 dodge, +6 insight, +18 natural, -1 size; +4 deflection vs. evil
 Hit points: 324 (24d10+192); [regeneration](ref/umr/regeneration) 10 (evil weapons and spells)
 Fort: +22
 Ref: +16

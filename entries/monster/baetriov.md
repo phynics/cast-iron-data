@@ -85,7 +85,7 @@ Combat maneuver bonus: +12
 Combat maneuver defense: 26
 Feats: Ability Focus (pain strike), Dazzling Display, Deceitful^B^, Improved Initiative, Persuasive^B^, Shatter Defenses, Weapon Focus (dagger, slam)
 Skills: Bluff +18, Craft (alchemy) +13, Diplomacy +18, Disguise +14 (+24 when appearing to be alive), Intimidate +21, Knowledge (arcana, nobility) +11, Perception +15, Sense Motive +15, Stealth +13
-Languages: Common, Elven, Infernal, Jistka
+Languages: Common, Elven, Infernal, Jistkan
 Special qualities: blood well, bloody bath
 :::
 

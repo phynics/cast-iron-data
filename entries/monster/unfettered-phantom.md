@@ -49,7 +49,7 @@ Experience points: 1,200
 Armor class: 18
 Touch: 14
 Flat-footed: 14
-AC modifiers: +3 Dex, +1 dodge, +4 natural
+AC modifiers: +3 Dex, +1 dodge, +4 natural or AC 18, touch 18, flat-footed 14 (+3 Dex, +4 deflection, +1 dodge) when incorporeal
 Hit points: 42 (5d10+15)
 Fort: +7
 Ref: +4

@@ -92,7 +92,7 @@ Treasure: Standard
 **Aura of Faithlessness (Su)** The huecuva and all undead creatures within 30 feet receive a +2
 profane bonus on Will saves made to resist channeled energy and positive energy effects.
 
-**Disease (Ex)** [Filth fever](ref/disease/filth-fever): Injury; save Fort DC 12; onset 1d3 days;
+**Disease (Ex)** Filth fever: Injury; save Fort DC 12; onset 1d3 days;
 frequency 1/day; effect 1d3 Dex damage and 1d3 Str damage; cure 2 consecutive saves. The save DC is
 Charisma-based.
 
