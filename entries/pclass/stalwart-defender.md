@@ -61,18 +61,18 @@ The Stalwart Defender's class skills are [Acrobatics](ref/skill/acrobatics) (Dex
 
 ### Class Features
 
-|Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|
-| --- | --- | --- | --- | --- | --- |
-|1st|+1|+1|+0|+1|Defensive stance|
-|2nd|+2|+1|+1|+1|Defensive power|
-|3rd|+3|+2|+1|+2|Uncanny dodge|
-|4th|+4|+2|+1|+2|Defensive power|
-|5th|+5|+3|+2|+3|[Damage reduction](ref/rule/damage-reduction) 1/-|
-|6th|+6|+3|+2|+3|Defensive power|
-|7th|+7|+4|+2|+4|[Damage reduction](ref/rule/damage-reduction) 3/-, improved uncanny dodge|
-|8th|+8|+4|+3|+4|Defensive power|
-|9th|+9|+5|+3|+5|Mobile defenses|
-|10th|+10|+5|+3|+5|[Damage reduction](ref/rule/damage-reduction) 5/-, defensive power, last word|
+|Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|AC Bonus|Special|
+| --- | --- | --- | --- | --- | --- | --- |
+|1st|+1|+1|+0|+1|+1|Defensive stance|
+|2nd|+2|+1|+1|+1|+1|Defensive power|
+|3rd|+3|+2|+1|+2|+1|Uncanny dodge|
+|4th|+4|+2|+1|+2|+2|Defensive power|
+|5th|+5|+3|+2|+3|+2|[Damage reduction](ref/rule/damage-reduction) 1/-|
+|6th|+6|+3|+2|+3|+2|Defensive power|
+|7th|+7|+4|+2|+4|+3|[Damage reduction](ref/rule/damage-reduction) 3/-, improved uncanny dodge|
+|8th|+8|+4|+3|+4|+3|Defensive power|
+|9th|+9|+5|+3|+5|+3|Mobile defense|
+|10th|+10|+5|+3|+5|+4|[Damage reduction](ref/rule/damage-reduction) 5/-, defensive power, last word|
 
 The following are class features of the stalwart defender prestige class.
 
