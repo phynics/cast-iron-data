@@ -40,3 +40,5 @@ Category: Ranged
 Proficiency: Exotic
 Weapon Group: [Monk](ref/ability/weapon-groups#sec-monk); [Thrown](ref/ability/weapon-groups#sec-thrown)
 :::
+
+**Pack of 5.** The cost and weight above are for 5 shuriken.
