@@ -20,7 +20,7 @@ school = "necromancy"
 descriptors = ["disease", "evil"]
 levels = [
   { class = "Alchemist", level = 6 },
-  { class = "Antipaladin", level = 6 },
+  { class = "Antipaladin", level = 4 },
   { class = "Arcanist", level = 7 },
   { class = "Cleric", level = 6 },
   { class = "Druid", level = 6 },
@@ -48,7 +48,8 @@ summary = { text = "Target infects those nearby but stays unharmed. Those infect
 ::: statblock
 title = "Spell statistics"
 School: necromancy
-Level: 6: Alchemist, Antipaladin, Cleric, Druid, Hunter, Inquisitor, Investigator, Oracle, Warpriest, Witch\
+Level: 4: Antipaladin\
+6: Alchemist, Cleric, Druid, Hunter, Inquisitor, Investigator, Oracle, Warpriest, Witch\
 7: Arcanist, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S
