@@ -43,8 +43,9 @@ Target: one object or creature restraining you
 :::
 
 You blast your restraints with divine wrath, dealing 1d6 points of damage per caster level to the
-target object (maximum 5d6), ignoring [hardness](ref/umr/hardness) of 10 or less. A Fortitude save
-halves the damage, although only magical restraints receive a saving throw.
+target object (maximum 5d6), ignoring [hardness](ref/rule/breaking-things#sec-smashing-an-object) of
+10 or less. A Fortitude save halves the damage, although only magical restraints receive a saving
+throw.
 
 You can also target a creature that is grappling or otherwise restraining you (such as by adhesive
 or the swallow whole ability) with the spell. You don't need to make a touch attack to use burst

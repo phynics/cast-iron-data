@@ -28,7 +28,8 @@ normal or masterwork quality.
 A set of bulette plate is functionally similar to metal [full plate](ref/eq-armor/full-plate), but
 is prized by wealthy collectors and military commanders the world over, and tends to sell for up to
 10 times more than a normal set. Bulette full plate is slightly heavier (65 pounds) than regular
-steel plate, but is more flexible and durable (max Dex bonus +2, [hardness](ref/umr/hardness) 12).
+steel plate, but is more flexible and durable (max Dex bonus +2,
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 12).
 
 A suit of bulette leather armor weighs 20 pounds, and its appearance matches the coloration of the
 landshark from which it was made. It sells for 50 gp, but has the same statistics as

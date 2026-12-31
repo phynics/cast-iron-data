@@ -78,10 +78,11 @@ equal to 3 + your Intelligence modifier.
 **Icy Shackles (Su):** At 8th level, as a standard action, you can make a melee touch attack against
 a foe to conjure icy restraints around its ankles, reducing its base speed to 5 feet and dealing it
 an amount of cold damage at the beginning of its turn equal to your Intelligence modifier. The
-manacles have AC 10, [hardness](ref/umr/hardness) 0, and 30 hit points, and a creature can destroy
-them with a successful Strength check (DC = 10 + [half](ref/misc/fractions-and-rounding) your wizard
-level + your Intelligence modifier) as a standard action. The icy shackles melt away after 1 minute.
-You can use this ability a number of times per day equal to your Intelligence modifier.
+manacles have AC 10, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 0, and 30 hit
+points, and a creature can destroy them with a successful Strength check (DC = 10 +
+[half](ref/misc/fractions-and-rounding) your wizard level + your Intelligence modifier) as a
+standard action. The icy shackles melt away after 1 minute. You can use this ability a number of
+times per day equal to your Intelligence modifier.
 
 ## Mud School {#sec-mud-school}
 

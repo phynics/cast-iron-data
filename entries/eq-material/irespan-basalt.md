@@ -22,10 +22,10 @@ harvested from underwater rubble or mined from offshore pilings are not only of 
 builders and sculptors, but also of particular interest to those seeking to create stone constructs.
 
 **Physical Properties:** Irespan basalt is as hard as iron, while retaining its other stony features
-for carving and building. It has [hardness](ref/umr/hardness) 10 and typically fetches a price of
-about 5 sp per pound. However, since few buyers are interested in stones of less than 1,000 pounds,
-the Irespan basalt trade is relatively limited to specialists capable of harvesting and transporting
-such heavy blocks.
+for carving and building. It has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and
+typically fetches a price of about 5 sp per pound. However, since few buyers are interested in
+stones of less than 1,000 pounds, the Irespan basalt trade is relatively limited to specialists
+capable of harvesting and transporting such heavy blocks.
 
 **Building Constructs:** When a construct's materials consist entirely of Irespan stone, its Craft
 DC increases by +5, but the required Caster Level decreases by 1. In addition, stone constructs

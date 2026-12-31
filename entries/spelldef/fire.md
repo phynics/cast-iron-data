@@ -14,7 +14,7 @@ page = "138"
 kind = "none"
 +++
 
-## Fire (spell discriptor)
+## Fire
 
 Fire effects make the target hotter by creating fire, directly heating the target with magic or
 friction. Lava, steam, and boiling water all deal fire damage. Fire effects can also cause

@@ -86,8 +86,9 @@ Ability Type: Spell-Like
 A great wyrm can, as a standard action, cause a creature to sink into ice. This works as
 imprisonment, but only while the target is touching an icy surface. A white dragon can use this
 ability once per day (CL equals dragon's HD). Targets entombed by this ability can be freed by
-casting freedom or by physically freeing the creature from the ice ([Hardness](ref/umr/hardness) 0,
-360 hit points). The save DC is Charisma-based.
+casting freedom or by physically freeing the creature from the ice
+([Hardness](ref/rule/breaking-things#sec-smashing-an-object) 0, 360 hit points). The save DC is
+Charisma-based.
 
 ### Icewalking {#icewalking}
 

@@ -39,12 +39,12 @@ Alternatively, the sword's wielder can fit a ring made of a specific metal like
 [adamantine](ref/eq-material/adamantine) or [cold iron](ref/eq-material/cold-iron) into the tenth
 slot. Doing so allows the sword to penetrate [damage reduction](ref/rule/damage-reduction) as if it
 were made of the same metal as the ring. Using this property does not grant the weapon any
-additional properties of that metal (such as bypassing [hardness](ref/umr/hardness), etc.).
-Typically, such metal rings cost one-tenth the cost of a nine-ring broadsword made from that
-material. In the event that a magic ring made from a specific metal, like silver, is affixed to the
-sword's tenth slot, the sword's wielder decides which of the weapon's two properties will be in
-effect when the ring is placed. However, the sword's wielder can use a move action to switch between
-properties.
+additional properties of that metal (such as bypassing
+[hardness](ref/rule/breaking-things#sec-smashing-an-object), etc.). Typically, such metal rings cost
+one-tenth the cost of a nine-ring broadsword made from that material. In the event that a magic ring
+made from a specific metal, like silver, is affixed to the sword's tenth slot, the sword's wielder
+decides which of the weapon's two properties will be in effect when the ring is placed. However, the
+sword's wielder can use a move action to switch between properties.
 
 ### Construction
 

@@ -28,7 +28,7 @@ Colossal air vehicle\
 
 #### Defense
 
-**AC** 2; **[Hardness](ref/umr/hardness)** 5\
+**AC** 2; **[Hardness](ref/rule/breaking-things#sec-smashing-an-object)** 5\
 **hp** 720 (359)\
 **Base Save** +0
 
@@ -65,7 +65,7 @@ Colossal air vehicle\
 
 #### Defense
 
-**AC** 2; **[Hardness](ref/umr/hardness)** 5\
+**AC** 2; **[Hardness](ref/rule/breaking-things#sec-smashing-an-object)** 5\
 **hp** 900 (449)\
 **Base Save** +0
 
@@ -86,7 +86,7 @@ of the alchemical engine. A DC 20 Reflex save halves the damage. An alchemical d
 to 20 tons of cargo or 70 passengers.
 
 **Propulsion** alchemical (6 squares of alchemical engines in the middle of the ship;
-[hardness](ref/umr/hardness) 8, hp 120)\
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, hp 120)\
 **Driving Check** [Craft (alchemy)](ref/skill/craft-any) or
 [Knowledge (arcana)](ref/skill/knowledge-arcana) +10 to the DC\
 **Forward Facing** the ship's forward\
@@ -107,7 +107,8 @@ Large air vehicle\
 
 #### Defense
 
-**AC** 9; **[Hardness](ref/umr/hardness)** 0 (takes double damage from acid and fire attacks)\
+**AC** 9; **[Hardness](ref/rule/breaking-things#sec-smashing-an-object)** 0 (takes double damage
+from acid and fire attacks)\
 **hp** 20 (9)\
 **Base Save** +0
 

@@ -19,7 +19,7 @@ category = "Campaign"
 **Campaign:** Legacy of Fire
 
 **Flavor:** You've spent much of the last several years serving your faith, and the conviction and
-dedication to your church has impressed many. Perhaps You've donated much of your personal wealth or
+dedication to your church has impressed many. Perhaps you've donated much of your personal wealth or
 time to serving the church, or you're the child of a powerful or well-loved member of the church, an
 orphan raised by the church, or a foundling with a strange birthmark that bears more than a passing
 resemblance to your faith's holy symbol. The faith has long supported you, and you are eager to

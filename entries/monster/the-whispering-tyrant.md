@@ -101,7 +101,7 @@ Ability scores: Str 14, Dex 19, Con -, Int 36, Wis 14, Cha 28
 Base attack bonus: +10
 Combat maneuver bonus: +12
 Combat maneuver defense: 19
-Feats: Command Undead, Craft Construct, Craft Wondrous Item, Empower Spell, Eschew Materials, Extend Spell, Extra Mythic Power, Greater Spell Focus (necromancy), Improved Initiative, Improved Iron Will, Iron Will, Mythic Spell Lore, Quicken Spell, Scribe Scroll, Silent Spell, Spell Focus (necromancy), Spell Penetration, Still Spell, Toughness
+Feats: Command Undead, Craft Construct, Craft Wondrous Item, Empower Spell, Eschew Materials^M^, Extend Spell, Extra Mythic Power^M^, Greater Spell Focus (necromancy), Improved Initiative^M^, Improved Iron Will, Iron Will, Mythic Spell Lore, Quicken Spell, Scribe Scroll, Silent Spell, Spell Focus^M^ (necromancy), Spell Penetration, Still Spell, Toughness^M^
 Skills: Acrobatics +25, Bluff +30, Diplomacy +30, Escape Artist +25, Fly +28, Intimidate +33, Knowledge (arcana, dungeoneering, history, planes, religion) +37, Perception +34, Sense Motive +34, Spellcraft +37, Stealth +36, Use Magic Device +30
 Racial Modifiers: +8 Perception, +8 Sense Motive, +8 Stealth
 Languages: Abyssal, Aklo, Celestial, Common, Draconic, Dwarven, Elven, Giant, Infernal, Orc, Undercommon

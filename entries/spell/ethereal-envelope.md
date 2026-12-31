@@ -51,11 +51,12 @@ where your body is cocooned within a folded ripple of misty space, with total co
 on the Ethereal Plane. While inside your ethereal envelope, you are treated as being asleep for most
 purposes. You can choose an amount of time within the duration when casting this spell, and you
 automatically dismiss the spell when that time elapses. Your ethereal envelope counts as an object
-of your size with AC 10, [hardness](ref/umr/hardness) 5, and hit points equal to twice your level,
-and it is immune to bludgeoning damage. An attacker must be on the Ethereal Plane or have a way to
-see ethereal objects in order to detect your ethereal envelope. The envelope can also be broken open
-with a successful Strength check with a DC equal to 15 + your caster level (to a maximum DC of 30).
-If the ethereal envelope is destroyed, the spell ends immediately.
+of your size with AC 10, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, and hit
+points equal to twice your level, and it is immune to bludgeoning damage. An attacker must be on the
+Ethereal Plane or have a way to see ethereal objects in order to detect your ethereal envelope. The
+envelope can also be broken open with a successful Strength check with a DC equal to 15 + your
+caster level (to a maximum DC of 30). If the ethereal envelope is destroyed, the spell ends
+immediately.
 
 When the spell ends, you remain asleep without the protection of the envelope for 1 round. At the
 end of that round, you are shunted back to the Material Plane at the location where you cast the

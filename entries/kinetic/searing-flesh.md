@@ -31,7 +31,8 @@ Whenever a creature hits you with a natural attack or an unarmed strike, that cr
 number of points of fire damage equal to [one-fourth](ref/misc/fractions-and-rounding) of your
 kineticist level (minimum 1). A creature in a [grapple](ref/rule/grapple) with you takes double this
 amount of damage at the end of each of its turns. Weapons that strike you also take this damage,
-though the damage is unlikely to penetrate the weapon's [hardness](ref/umr/hardness).
+though the damage is unlikely to penetrate the weapon's
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 By accepting 1 point of burn, you can increase this damage by one-fourth of your kineticist level
 (minimum 0) until the next time your burn is removed. You can increase the damage in this way up to

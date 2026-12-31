@@ -77,8 +77,8 @@ incorporeal creature as a ranged touch attack. If he hits, the creature receives
 escape the trap (DC = 10 + 1/2 his alchemist level + his Intelligence modifier). If the creature
 fails its save, it is sealed within the vessel until someone breaks or opens that vessel. The ghost
 trap automatically survives being thrown at the incorporeal creature, but otherwise is only as
-durable as the vessel (normally [hardness](ref/umr/hardness) 5, 1 hp for a glass bottle).This
-ability replaces the 8th-level alchemist discovery.
+durable as the vessel (normally [hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, 1 hp
+for a glass bottle).This ability replaces the 8th-level alchemist discovery.
 
 ## Ectochymical Analysis (Sp) {#ectochymical-analysis}
 

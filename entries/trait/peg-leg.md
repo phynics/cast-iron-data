@@ -28,6 +28,6 @@ tavern in Port Peril - was no exception. That must be why you fell to the floor 
 to stand up. What happened next is hazy, but you're pretty sure you were dragged out of the bar and
 onto a ship at the docks. At least they didn't throw you to the sharks...
 
-**Benefit:** You gain a +1 trait bonus on Fortitude saves. Ever since your accident You've hated
+**Benefit:** You gain a +1 trait bonus on Fortitude saves. Ever since your accident you've hated
 sharks, and you also gain a +1 trait bonus on damage rolls against sharks and other animals with the
 aquatic subtype.

@@ -20,7 +20,6 @@ school = "transmutation"
 subschools = ["polymorph"]
 levels = [
   { class = "Arcanist", level = 7 },
-  { class = "Red Mantis Assassin", level = 7 },
   { class = "Sorcerer", level = 7 },
   { class = "Wizard", level = 7 },
 ]
@@ -39,7 +38,7 @@ summary = { text = "Turns you into a Huge elemental.", publication = "advanced-p
 ::: statblock
 title = "Spell statistics"
 School: transmutation
-Level: 7: Arcanist, Red Mantis Assassin, Sorcerer, Wizard
+Level: 7: Arcanist, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S, M (the element you plan to assume)
 Range: personal

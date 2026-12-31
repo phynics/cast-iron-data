@@ -51,7 +51,8 @@ ritual involved is a closely guarded secret known only to the
 ### Destruction
 
 Although the final blades are minor artifacts, they can be destroyed by damage. The exact defenses
-of each vary, but all have [hardness](ref/umr/hardness) 20 and 200 hit points. When one is
-destroyed, the trapped souls explode in a wave of necromantic power; some of these souls manifest as
-incorporeal undead and immediately attack all living creatures in sight. The number and nature of
-these angry souls varies, but should usually consist of at least a CR 12 (or higher) encounter.
+of each vary, but all have [hardness](ref/rule/breaking-things#sec-smashing-an-object) 20 and 200
+hit points. When one is destroyed, the trapped souls explode in a wave of necromantic power; some of
+these souls manifest as incorporeal undead and immediately attack all living creatures in sight. The
+number and nature of these angry souls varies, but should usually consist of at least a CR 12 (or
+higher) encounter.

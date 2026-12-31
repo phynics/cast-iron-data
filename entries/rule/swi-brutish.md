@@ -24,8 +24,9 @@ intimidating appearance. The wearer can use brutish boots to attack as if using 
 iron gauntlet or masterwork cold iron spiked gauntlet, depending on which portion of the boot he
 uses.
 
-These boots also protect the wearer's feet as if they had [hardness](ref/umr/hardness) 8. This
-hardness applies only against effects that directly affect the target's feet, such as caltrops,
+These boots also protect the wearer's feet as if they had
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8. This hardness applies only against
+effects that directly affect the target's feet, such as caltrops,
 [spike growth](ref/spell/spike-growth), [spike stones](ref/spell/spike-stones), or stepping into a
 puddle of acid. It also applies against effects that deal damage to an attacker, such as
 [fire shield](ref/spell/fire-shield), [thorn body](ref/spell/thorn-body), or the barbed defense of a

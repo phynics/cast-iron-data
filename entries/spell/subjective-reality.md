@@ -59,6 +59,8 @@ Subschool: phantasm
 Descriptors: mind-affecting
 :::
 
+The book gives this spell a medium level of 5, but a medium casts spells of 4th level at most.
+
 Choose one object, creature, or force you can see within long range (400 ft. + 40 ft./level). You
 alter your perceptions to become convinced the target is an illusion. For you, the target becomes
 transparent and does not create sound or smell. Until the spell ends, you can move through the

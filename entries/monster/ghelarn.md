@@ -65,7 +65,7 @@ Speed: 30 ft.
 Melee: 2 tentacles +4 (1d6+3)
 Reach: 10
 Space: 10
-Spec Att: entrap (DC 14, 1d8 rounds, [hardness](ref/umr/hardness) 5, hp 8), leeching tendrils
+Spec Att: entrap (DC 14, 1d8 rounds, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, hp 8), leeching tendrils
 :::
 
 ### Statistics
@@ -95,8 +95,9 @@ Treasure: None
 its vital organs. By withdrawing its tentacles and sensory stalks into its shell, the ghelarn gains
 total cover until the beginning of its next turn. The shell doesn't provide cover against targeted
 spells, and the ghelarn's movement is limited to downward burrowing during this time. The benefits
-of the shell can be lost if sundered ([hardness](ref/umr/hardness) 5, 8 hit points, regenerates in
-2d6 days), and a ghelarn caught without its carapace loses its natural armor bonus.
+of the shell can be lost if sundered ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 5,
+8 hit points, regenerates in 2d6 days), and a ghelarn caught without its carapace loses its natural
+armor bonus.
 
 **Entrap (Ex)** A ghelarn secretes a quagmire of sticky fluid a few feet below the sand where it
 lives. This fluid extends in a 10-foot radius around the creature and acts to trap victims, making

@@ -64,8 +64,8 @@ specific weapons detailed below always or never glow, as defined in their descri
 
 ### Hardness and Hit Points {#hardness-and-hit-points}
 
-Each +1 of a magic weapon's enhancement bonus adds +2 to its [hardness](ref/umr/hardness) and +10 to
-its hit points.
+Each +1 of a magic weapon's enhancement bonus adds +2 to its
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and +10 to its hit points.
 
 ### Activation {#activation}
 

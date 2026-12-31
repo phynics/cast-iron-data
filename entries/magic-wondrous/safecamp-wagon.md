@@ -45,8 +45,9 @@ the wagon. A fourth command word returns the wagon to its toy shape; any items o
 are carefully placed on the ground around the toy.
 
 A safecamp wagon cannot transform if there isn't enough open space for it to occupy at full size. In
-any form, the wooden parts of this item have [hardness](ref/umr/hardness) 8, the canvas parts have
-hardness 2, and the entire object has fire resistance 5.
+any form, the wooden parts of this item have
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, the canvas parts have hardness 2, and
+the entire object has fire resistance 5.
 
 ### Construction
 

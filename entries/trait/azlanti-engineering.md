@@ -21,5 +21,6 @@ category = "Race"
 **Flavor:** You were trained in the style of Azlanti architecture and craft.
 
 **Benefit:** You gain a +1 trait bonus on [Knowledge (engineering)](ref/skill/knowledge-engineering)
-checks. In addition, any masterwork item you craft has its [hardness](ref/umr/hardness) and break DC
-increased by 1. This increase is an enhancement bonus.
+checks. In addition, any masterwork item you craft has its
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and break DC increased by 1. This
+increase is an enhancement bonus.

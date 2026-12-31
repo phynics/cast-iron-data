@@ -228,13 +228,13 @@ bonus equal to your tier on the attack roll and damage roll of the attack of opp
 
 **Sacrificial Shield (Ex):** Once per round when you would normally be hit by a weapon attack, you
 can use your shield to block the attack. You must be using a shield in order to use this ability.
-Subtract your shield's [hardness](ref/umr/hardness) and hit points (see
-[Table 7-12](ref/rule/breaking-things)) from the damage of the attack and apply the remaining damage
-to your hit points. If the shield takes enough damage to destroy it, it's destroyed. Otherwise, it
-gains the broken condition, even if the damage was not enough to give it the broken condition under
-other circumstances. You can expend one use of mythic power when using this ability to negate any
-damage dealt to the shield, though you still take any damage that exceeds its hardness and hit
-points. You can choose to negate the damage after the damage is rolled.
+Subtract your shield's [hardness](ref/rule/breaking-things#sec-smashing-an-object) and hit points
+(see [Table 7-12](ref/rule/breaking-things)) from the damage of the attack and apply the remaining
+damage to your hit points. If the shield takes enough damage to destroy it, it's destroyed.
+Otherwise, it gains the broken condition, even if the damage was not enough to give it the broken
+condition under other circumstances. You can expend one use of mythic power when using this ability
+to negate any damage dealt to the shield, though you still take any damage that exceeds its hardness
+and hit points. You can choose to negate the damage after the damage is rolled.
 
 **Supreme Tracker (Su):** If you have something that carries a creature's scent (such as a personal
 item or piece of flesh), you can expend one use of mythic power to create a supernatural bond that

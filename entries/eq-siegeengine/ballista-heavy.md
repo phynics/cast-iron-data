@@ -26,8 +26,8 @@ as torsion springs driving a pair of adjustable arms. A cord attached to both ar
 and a projectile is loaded into a grooved slider for release. Ballistae are direct-fire weapons.
 
 **Heavy:** These Huge-sized siege engines are commonly used as castle defenses, as well as on large
-warships. Heavy ballistae have a [hardness](ref/umr/hardness) of 5 and 100 hit points. Heavy
-ballista bolts cost 30 gp and weigh 20 pounds each.
+warships. Heavy ballistae have a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5
+and 100 hit points. Heavy ballista bolts cost 30 gp and weigh 20 pounds each.
 
 ::: statblock
 title = "Heavy"

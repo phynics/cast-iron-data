@@ -54,6 +54,9 @@ Spell resistance: yes (see text)
 Effect: one melee weapon
 :::
 
+Clerics and warpriests of [Iomedae](ref/faith/iomedae) and [Milani](ref/faith/milani) can prepare
+this spell as a 5th-level spell.
+
 You imbue a weapon with the power to drive foes back. The first time each round the weapon strikes a
 creature, the weapon attempts a free bull rush combat maneuver check against that creature. This
 does not provoke attacks of opportunity. The combat maneuver for the bull rush is equal to 1d20 +

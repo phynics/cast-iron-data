@@ -19,7 +19,7 @@ category = "Campaign"
 **Campaign:** Jade Regent
 
 **Flavor:** You've lived your whole life in the shadow of your older sibling, a person who seems to
-have the adventure-filled lifestyle You've always wanted for yourself. While your sibling always
+have the adventure-filled lifestyle you've always wanted for yourself. While your sibling always
 took care of you, he or she never supported your desire to become an adventurer - your sibling never
 explained why, only saying, "Adventuring can cause a lot of pain just as easily as it can bring
 success and riches." As a younger sibling to one of Sandpoint's more influential citizens, you share

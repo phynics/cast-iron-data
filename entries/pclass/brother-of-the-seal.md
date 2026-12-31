@@ -79,7 +79,7 @@ levels for the purposes of determining his flurry of blows, stunning fist, and u
 features (including determining damage dealt by his unarmed strike attacks).
 
 **Water Splitting Stone (Ex):** When attacking an object, a Brother of the Seal ignores 1 point of
-[hardness](ref/umr/hardness) per class level.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) per class level.
 
 **Gatekeeper (Sp):** At 2nd level, a Brother of the Seal may select either
 [hold portal](ref/spell/hold-portal) or [arcane lock](ref/spell/arcane-lock), and he gains the
@@ -99,9 +99,10 @@ writings.
 **Awesome Blow (Ex):** At 4th level, a Brother of the Seal gains
 [Awesome Blow](ref/feat/awesome-blow) as a bonus feat, even if he does not meet the prerequisites,
 adding his Wisdom modifier on awesome blow combat maneuver checks and dealing damage to his target
-equal to that dealt by his unarmed strike. [Hardness](ref/umr/hardness) ignored by the Brother of
-the Seal's water splitting stone ability applies when determining damage dealt to an obstacle while
-using an awesome blow combat maneuver.
+equal to that dealt by his unarmed strike.
+[Hardness](ref/rule/breaking-things#sec-smashing-an-object) ignored by the Brother of the Seal's
+water splitting stone ability applies when determining damage dealt to an obstacle while using an
+awesome blow combat maneuver.
 
 A Brother of the Seal can expend 1 ki point or one use of Stunning Fist in conjunction with this
 ability to affect a creature of his own size with an awesome blow, or 2 ki points or two uses of

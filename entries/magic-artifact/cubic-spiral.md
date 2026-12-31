@@ -46,11 +46,11 @@ its height; at its smallest size, it weighs 150 pounds.
 **Drill (front facing, middle hole):** This function activates only if the cubic spiral is at its
 smallest size. The cubic spiral spins and pushes its way relentlessly in an indicated direction,
 boring an 18-inch-diameter hole into solid objects at a rate of 10 feet per round. The cubic spiral
-can bore through any material with a [hardness](ref/umr/hardness) of less than 20. Creatures can
-move easily out of the way of the spinning artifact, but those that don't take 20d6 points of
-slashing damage (no save). The user indicates a maximum distance when this function is activated, up
-to 1,000 feet. Once it has reached this distance, or if it cannot proceed to the full distance, the
-cubic spiral returns to the user through the borehole.
+can bore through any material with a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of
+less than 20. Creatures can move easily out of the way of the spinning artifact, but those that
+don't take 20d6 points of slashing damage (no save). The user indicates a maximum distance when this
+function is activated, up to 1,000 feet. Once it has reached this distance, or if it cannot proceed
+to the full distance, the cubic spiral returns to the user through the borehole.
 
 **Slide (front facing, largest hole):** The cubic spiral slides rapidly in an indicated direction at
 a speed of 100 feet per round. This movement need not be along the ground, as the artifact can slide

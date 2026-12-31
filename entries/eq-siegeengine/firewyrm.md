@@ -22,8 +22,8 @@ firewyrm fires its gout of flame in either a 120-foot line or a 60-foot cone (cr
 Targets in the area take 6d6 points of fire damage (DC 20 Reflex save halves). Those who fail their
 saves catch on fire. A firewyrm with the broken condition that suffers a further mishap explodes,
 dealing its damage to all creatures within a 30-foot blast (DC 20 Reflex save halves). Firewyrms
-have a [hardness](ref/umr/hardness) of 10 and 140 hit points. One use of firewyrm ammunition costs
-400 gp and weighs 40 pounds.
+have a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 10 and 140 hit points. One use
+of firewyrm ammunition costs 400 gp and weighs 40 pounds.
 
 ::: statblock
 Cost: 6,000 gp

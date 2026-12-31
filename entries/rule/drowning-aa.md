@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "aquatic-adventures"
+page = "47"
 
 [fields]
 kind = "none"

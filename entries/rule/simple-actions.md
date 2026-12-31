@@ -138,10 +138,10 @@ spell.
 
 **Sunder (Attack):** You try to sunder an item held or worn by your foe. Attempt a sunder combat
 maneuver check. If you succeed, you deal damage to the item normally. Damage that exceeds the item's
-[hardness](ref/umr/hardness) is subtracted from its hit points. If an object has less than or equal
-to half its total hit points remaining, it gains the broken condition. If the damage you deal
-reduces the object to 0 or fewer hit points, you can choose to destroy the object. If you choose not
-to destroy it, the object is left with only 1 hit point.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) is subtracted from its hit points. If an
+object has less than or equal to half its total hit points remaining, it gains the broken condition.
+If the damage you deal reduces the object to 0 or fewer hit points, you can choose to destroy the
+object. If you choose not to destroy it, the object is left with only 1 hit point.
 
 **Trip (Attack):** You try to trip your opponent. Attempt a trip combat maneuver check against a foe
 that is no more than one size category larger than you. If you succeed, you knock the target prone.

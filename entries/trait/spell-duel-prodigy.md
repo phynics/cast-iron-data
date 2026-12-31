@@ -18,7 +18,7 @@ category = "Regional"
 
 **Region:** Erages
 
-**Flavor:** You've participated in many spell duels during your time at Erages Academy, and You've
+**Flavor:** You've participated in many spell duels during your time at Erages Academy, and you've
 developed a keen talent for identifying magical arts.
 
 **Benefit:** You gain a +2 trait bonus on [Spellcraft](ref/skill/spellcraft) checks to identify a

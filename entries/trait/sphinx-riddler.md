@@ -22,8 +22,8 @@ category = "Campaign"
 **Campaign:** Mummy's Mask
 
 **Flavor:** You've always been fascinated with the ancient race of sphinxes, and are inspired by
-them to love puzzles and riddles and enjoy solving difficult dilemmas. Like so many others, You've
-come to Wati to explore its ancient necropolis, but You've also heard that sphinxes occasionally
+them to love puzzles and riddles and enjoy solving difficult dilemmas. Like so many others, you've
+come to Wati to explore its ancient necropolis, but you've also heard that sphinxes occasionally
 visit a sphinx-shaped ruin called Ubet's Folly in the city - perhaps you'll have the chance to meet
 and talk with a sphinx yourself!
 

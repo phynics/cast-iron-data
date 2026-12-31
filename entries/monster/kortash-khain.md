@@ -122,7 +122,7 @@ Ability scores: Str 13, Dex 21, Con -, Int 17, Wis 32, Cha 31
 Base attack bonus: +11
 Combat maneuver bonus: +12
 Combat maneuver defense: 32
-Feats: Accursed Critical, Craft Wondrous Item, Demonic Obedience, Empower Spell, Eschew Materials, Extra Channel, Improved Critical (ray), Mythic Spell Lore, Spell Focus (necromancy), Thanatopic Spell, Toughness, Weapon Focus (ray)
+Feats: Accursed Critical, Craft Wondrous Item, Demonic Obedience, Empower Spell, Eschew Materials, Extra Channel, Improved Critical (ray), Mythic Spell Lore, Spell Focus^M^ (necromancy), Thanatopic Spell, Toughness^M^, Weapon Focus (ray)
 Skills: Intimidate +32, Knowledge (arcana, planes, religion) +28, Spellcraft +28, Use Magic Device +24
 Languages: Common
 Special qualities: amazing initiative, aura, bloodline arcana (+1 caster level with necromancy spells), combined spells (5th), exceptional wealth, ghoulish apotheosis (+4 Charisma), mythic spellcasting, recuperation

@@ -95,10 +95,10 @@ or is grappled by one takes 3d6 points of fire damage each round the grapple per
 that strikes a thoqqua with a manufactured weapon can attempt a DC 13 Reflex save to pull the weapon
 away from the creature's molten body quickly enough to avoid having the weapon take 1d6 points of
 fire damage-damage caused to a weapon in this manner is not halved as is normal for damage caused to
-items, and ignores the first 5 points of [hardness](ref/umr/hardness) possessed by the item. As a
-result, most metal weapons can generally safely strike a thoqqua without taking much damage, but
-wooden weapons have a significant chance of burning away if used against one of these creatures. The
-save DC is Constitution-based.
+items, and ignores the first 5 points of [hardness](ref/rule/breaking-things#sec-smashing-an-object)
+possessed by the item. As a result, most metal weapons can generally safely strike a thoqqua without
+taking much damage, but wooden weapons have a significant chance of burning away if used against one
+of these creatures. The save DC is Constitution-based.
 
 ### Description
 

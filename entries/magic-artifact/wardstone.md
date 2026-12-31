@@ -54,8 +54,9 @@ the west and north work to hamper demonic incursions.
 ### Destruction
 
 If a wardstone misses its yearly maintenance ritual, it becomes vulnerable to damage. At this point,
-a wardstone can be damaged by mortal attacks, but it still has [hardness](ref/umr/hardness) 25 and
-500 hit points. If a wardstone along a series of linked wardstones is destroyed, the resulting
-"hole" in the path of the _[forbiddance](ref/spell/forbiddance)_ effect can be as narrow as a few
-dozen feet or as wide as several miles, depending upon numerous other variables (such as the
-terrain, the strength of the other wardstones, and other factors).
+a wardstone can be damaged by mortal attacks, but it still has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 25 and 500 hit points. If a wardstone
+along a series of linked wardstones is destroyed, the resulting "hole" in the path of the
+_[forbiddance](ref/spell/forbiddance)_ effect can be as narrow as a few dozen feet or as wide as
+several miles, depending upon numerous other variables (such as the terrain, the strength of the
+other wardstones, and other factors).

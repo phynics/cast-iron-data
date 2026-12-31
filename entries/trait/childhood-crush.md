@@ -18,7 +18,7 @@ category = "Campaign"
 
 **Campaign:** Jade Regent
 
-**Flavor:** You've never had the guts to act on it, but for as long as you can remember, You've had
+**Flavor:** You've never had the guts to act on it, but for as long as you can remember, you've had
 a crush on one of the NPCs. Someday, maybe you'll be able to earn the NPC's love, but for now,
 you're content to spend time in the NPC's proximity, or even to do things for the NPC that might
 earn you a word of thanks or a smile.

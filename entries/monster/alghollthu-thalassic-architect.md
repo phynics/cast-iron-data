@@ -109,12 +109,13 @@ ability, it becomes immune to it for 24 hours. The save DC is Charisma-based.
 **Glyph Carver (Su)** A thalassic architect can cause its tentacles to vibrate at an intense
 frequency when it rends through solid matter, such that the tips can engrave inhuman patterns into
 solid stone. When activated, the tentacles count as adamantine for the purpose of bypassing DR and
-[hardness](ref/umr/hardness). Furthermore, the additional sonic damage caused by the tentacles is
-treated as energy damage when used as part of a melee attack (as per normal) but is treated as
-additional normal physical damage when used to perform a sunder combat maneuver. The thalassic
-architect can turn this ability on or off as a free action. While this ability is activated, the
-tentacles can't be used to manipulate physical objects, nor can the thalassic architect attempt
-Stealth checks. While this ability is deactivated, the tentacles cause no sonic damage.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). Furthermore, the additional sonic
+damage caused by the tentacles is treated as energy damage when used as part of a melee attack (as
+per normal) but is treated as additional normal physical damage when used to perform a sunder combat
+maneuver. The thalassic architect can turn this ability on or off as a free action. While this
+ability is activated, the tentacles can't be used to manipulate physical objects, nor can the
+thalassic architect attempt Stealth checks. While this ability is deactivated, the tentacles cause
+no sonic damage.
 
 **Mucus Cloud (Ex)** While underwater, a thalassic architect exudes a cloud of transparent slime in
 a 100-foot-radius spread. All creatures in this area must succeed at a DC 22 Fortitude save each

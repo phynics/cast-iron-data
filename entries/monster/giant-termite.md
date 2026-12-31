@@ -83,7 +83,7 @@ Treasure: None
 ### Special Abilities
 
 **Gnaw (Ex)** Giant termites can burrow through earth and wood but not stone or metal. Their natural
-attacks and acid ignore [hardness](ref/umr/hardness) of 5 or less.
+attacks and acid ignore [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 or less.
 
 **Swarming (Ex)** Two giant termites can share the same space without penalty, and if both attack
 the same creature they are considered to be flanking that foe. Giant termites take no damage from

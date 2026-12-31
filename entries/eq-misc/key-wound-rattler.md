@@ -39,5 +39,5 @@ left before going back the way it came. If it bumps into anything that is neithe
 attacks with its bite (+5 attack, 1d3 nonlethal damage) until the obstacle moves away. While moving,
 a key-wound rattler's AC is 12 and it provokes attacks of opportunity as normal. At the end of the
 turn in which it winds down, it curls up as if to sleep. A key-wound rattler has
-[hardness](ref/umr/hardness) 10 and 10 hit points. It is not a creature, and does not threaten
-spaces or act except as described above.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and 10 hit points. It is not a
+creature, and does not threaten spaces or act except as described above.

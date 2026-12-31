@@ -40,7 +40,7 @@ and beating him with the handle end. The broom gets two attacks per round with e
 with the straw and two with the handle, for a total of four attacks per round). It attacks with a +5
 bonus on each attack roll. The straw end causes a victim to be [blinded](ref/misc/blinded) for 1
 round when it hits. The handle deals 1d6 points of damage when it hits. The broom has AC 13, CMD 17,
-18 hit points, and [hardness](ref/umr/hardness) 4.
+18 hit points, and [hardness](ref/rule/breaking-things#sec-smashing-an-object) 4.
 
 ### Construction
 

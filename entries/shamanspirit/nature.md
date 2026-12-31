@@ -51,7 +51,8 @@ hours.
 #### Erosion Curse (Su) {#erosion-curse}
 
 The shaman summons the powers of nature to erode a construct or object within 30 feet. This erosion
-deals 1d6 points of damage per 2 shaman levels, ignoring [hardness](ref/umr/hardness) and
+deals 1d6 points of damage per 2 shaman levels, ignoring
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and
 [damage reduction](ref/rule/damage-reduction). If used against a construct or an object in another
 creature's possession, the construct or the creature possessing the object can attempt a Reflex
 saving throw to halve the damage. Once an object or a construct is damaged by this erosion, it

@@ -29,5 +29,6 @@ armor made of horacalcum are always of masterwork quality - the masterwork cost 
 prices given below.
 
 Weapons and armor made of horacalcum have one-fourth more hit points than normal. Horacalcum has 30
-hit points per inch of thickness and [hardness](ref/umr/hardness) 15. A weapon made of horacalcum
-costs +6,000 gp. Light armor costs +10,000 gp, medium armor +30,000 gp, and heavy armor +60,000 gp.
+hit points per inch of thickness and [hardness](ref/rule/breaking-things#sec-smashing-an-object) 15.
+A weapon made of horacalcum costs +6,000 gp. Light armor costs +10,000 gp, medium armor +30,000 gp,
+and heavy armor +60,000 gp.

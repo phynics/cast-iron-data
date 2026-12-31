@@ -107,9 +107,9 @@ important and guarantee that the area around the beacon will be incorporated int
 world's destruction. Beacons of Jandelay function properly even when constructed out of phase (see
 phase shift below), so watchers typically place them in such a manner to prevent denizens of the
 doomed world from removing or otherwise tampering with them. A beacon of Jandelay has
-[hardness](ref/umr/hardness) 30 and 440 hit points. A watcher immediately senses if a beacon of
-Jandelay it created takes damage, and when a watcher plane shifts or teleports to a site that
-contains a beacon of Jandelay, it always arrives on target.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 30 and 440 hit points. A watcher
+immediately senses if a beacon of Jandelay it created takes damage, and when a watcher plane shifts
+or teleports to a site that contains a beacon of Jandelay, it always arrives on target.
 
 **Inconspicuous (Su)** Despite their enormous size, watchers have an unnerving ability to fade into
 the background, causing other creatures to overlook or ignore them. When a creature would first

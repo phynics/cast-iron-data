@@ -14,7 +14,7 @@ page = "138"
 kind = "none"
 +++
 
-## Lawful (spell discriptor)
+## Lawful
 
 Spells that draw upon the power of true law or conjure creatures from law-aligned planes or with the
 lawful subtype should have the law descriptor.

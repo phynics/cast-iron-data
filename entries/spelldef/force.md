@@ -14,7 +14,7 @@ page = "138"
 kind = "none"
 +++
 
-## Force (spell discriptor)
+## Force
 
 Spells with the force descriptor create or manipulate magical force. Force spells affect incorporeal
 creatures normally (as if they were corporeal creatures).

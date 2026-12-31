@@ -155,12 +155,12 @@ instead.
 **Shattering Shriek (Su)** Whenever a euryale uses one of her sonic
 [spell-like abilities](ref/umr/spell-like-abilities), any sonic damage dealt by the spell increases
 by 1 point per die. In addition, sonic damage from her spell-like abilities bypasses the
-[hardness](ref/umr/hardness) of a petrified creature, and the damage is not halved when applied to
-petrified creatures. (A typical Medium petrified creature has 30 hit points.) A petrified creature
-that is destroyed by the effects of a euryale's shattering shriek explodes into a 20-foot burst of
-jagged stone shards, dealing 4d6 points of slashing damage to any creatures in that area (Reflex DC
-30 half); this explosion heals the euryale as detailed in absorb essence above. The save DC is
-Charisma-based.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of a petrified creature, and the damage
+is not halved when applied to petrified creatures. (A typical Medium petrified creature has 30 hit
+points.) A petrified creature that is destroyed by the effects of a euryale's shattering shriek
+explodes into a 20-foot burst of jagged stone shards, dealing 4d6 points of slashing damage to any
+creatures in that area (Reflex DC 30 half); this explosion heals the euryale as detailed in absorb
+essence above. The save DC is Charisma-based.
 
 **Snake Independence (Ex)** A euryale's snakes are independently intelligent and can attack even
 when she doesn't. No matter what action the euryale takes, she can still always make all six snake

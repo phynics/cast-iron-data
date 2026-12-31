@@ -69,8 +69,9 @@ opportunity. This deed replaces bleeding wound.
 At 15th level, while the rondelero swashbuckler has at least 1 panache point, he can attempt a
 shattering chop as a full-round action, pooling all of his attack potential into a single melee
 sunder combat maneuver with a light or one-handed slashing weapon. When he does, he gains a +4 bonus
-on her combat maneuver check and ignores half of the [hardness](ref/umr/hardness) of the item he
-sunders. This deed replaces perfect thrust.
+on her combat maneuver check and ignores half of the
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of the item he sunders. This deed
+replaces perfect thrust.
 
 ## Buckler Bash (Ex) {#buckler-bash}
 

@@ -119,9 +119,10 @@ cousin's vibrant shell and becoming almost translucent. A cave mantis shrimp gai
 on Stealth checks and can take a full-round action when it acts on a surprise round.
 
 **Mantis Shrimp Lord:** Found on the seabed in deeper waters than its smaller relatives, mantis
-shrimp lords are Large. Their attacks ignore the first 20 points of [hardness](ref/umr/hardness)
-when attacking objects, which the mantis shrimp lords use to their advantage, scuttling ships and
-devouring the unfortunate cargoes and crews.
+shrimp lords are Large. Their attacks ignore the first 20 points of
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) when attacking objects, which the mantis
+shrimp lords use to their advantage, scuttling ships and devouring the unfortunate cargoes and
+crews.
 
 **Sand Mantis Shrimp:** Sand mantis shrimp bury themselves in deserts, waiting for passers-by to
 approach a little too close to their claws. A sand mantis shrimp loses the aquatic subtype.

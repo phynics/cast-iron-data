@@ -66,7 +66,7 @@ Weaknesses: vulnerable to cold
 
 ::: statblock
 Speed: 40 ft., fly 60 ft. (good)
-Spec Att: entrap (DC 26, instantaneous, [hardness](ref/umr/hardness) 8, hp 30), burn (2d6, DC 26), trample (1d8+7, DC 24)
+Spec Att: entrap (DC 26, instantaneous, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, hp 30), burn (2d6, DC 26), trample (1d8+7, DC 24)
 Melee: +1 [flaming burst](ref/magic-enh/flaming-burst) [keen](ref/magic-enh/keen) longsword +25/+20/+15/+10 (1d8+8/17-20 plus 1d6 fire and burn)
 Ranged: lava blast +24 (16d6 fire plus burn and entrap)
 :::

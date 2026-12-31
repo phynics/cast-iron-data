@@ -14,7 +14,7 @@ page = "137"
 kind = "none"
 +++
 
-## Earth (spell discriptor)
+## Earth
 
 Spells that manipulate earth or conjure creatures from earth-dominant planes or with the earth
 subtype should have the earth descriptor.

@@ -59,6 +59,8 @@ Subschool: shadow
 Descriptors: shadow
 :::
 
+The book gives this spell a medium level of 6, but a medium casts spells of 4th level at most.
+
 You infuse a target's shadow with energies from the Shadow Plane, shaping the shadow into one that
 appears to belong to a different creature, and tricking the target into believing it actually is
 that creature. When you cast this spell, choose one Huge or smaller creature of the animal type or

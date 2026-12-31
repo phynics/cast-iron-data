@@ -130,8 +130,8 @@ its former divine power. This weapon is always a +5 unholy weapon of the type fa
 deceased deity. The weapon functions only for the charnel god and vanishes if it leaves the charnel
 god's possession. Melee weapons created in this way are treated as if they were made of
 [adamantine](ref/eq-material/adamantine) for the purposes of determining their resistance to damage
-and their ability to bypass [hardness](ref/umr/hardness). Ranged weapons created in this way do not
-provoke attacks of opportunity when the charnel god uses them.
+and their ability to bypass [hardness](ref/rule/breaking-things#sec-smashing-an-object). Ranged
+weapons created in this way do not provoke attacks of opportunity when the charnel god uses them.
 
 **Hideous Will (Ex)** A charnel god is suffused with profane divine energy. It gains a profane bonus
 to its AC and Fortitude saving throws equal to its Charisma modifier. Additionally, it uses its

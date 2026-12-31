@@ -23,5 +23,6 @@ Weight: 2 lbs.
 Category: Adventuring Gear
 :::
 
-This 10-foot-long chain has [hardness](ref/umr/hardness) 20 and 6 hit points. A successful DC 30
-Strength check is required to burst it, making it strong enough to hold many types of giants.
+This 10-foot-long chain has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 20 and 6 hit
+points. A successful DC 30 Strength check is required to burst it, making it strong enough to hold
+many types of giants.

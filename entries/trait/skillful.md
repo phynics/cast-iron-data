@@ -18,7 +18,7 @@ category = "Campaign"
 
 **Campaign:** Ruins of Azlant
 
-**Flavor:** You've always been interested in a wide array of things, and growing up You've spent
+**Flavor:** You've always been interested in a wide array of things, and growing up you've spent
 time honing some of these talents, which has helped you in life. Some have attributed your successes
 to luck, but others have recognized what you truly have: skill. This interest in and practice of a
 diverse array of skills and abilities has served you well in a number of different jobs, and

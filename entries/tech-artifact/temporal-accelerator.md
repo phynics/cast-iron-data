@@ -45,6 +45,7 @@ ability damage increases by 1d4 and the save DC increases by 5 for each activati
 in a 24-hour period.
 
 A temporal accelerator can be disarmed or sundered with a [disarm](ref/rule/disarm) or
-[sunder](ref/rule/sunder) combat maneuver. It has [hardness](ref/umr/hardness) 10 and 5 hit points.
-Destroying or ripping away an attached temporal accelerator causes 1d8 points of Intelligence damage
-to the wearer, in additional to ending the effects of the device if active at the time.
+[sunder](ref/rule/sunder) combat maneuver. It has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and 5 hit points. Destroying or
+ripping away an attached temporal accelerator causes 1d8 points of Intelligence damage to the
+wearer, in additional to ending the effects of the device if active at the time.

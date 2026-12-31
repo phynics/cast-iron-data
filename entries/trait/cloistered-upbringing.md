@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** urban
+**Region:** Any City
 
 **Flavor:** Growing up among acolytes or monks, you were exposed to their supernatural power.
 

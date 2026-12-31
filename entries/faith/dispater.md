@@ -64,9 +64,10 @@ kind = "none"
 >   marble and hardened soul flesh as per [flesh to stone](ref/spell/flesh-to-stone). Additionally,
 >   each round on the target's turn for 3 rounds (starting on the round after it is turned to
 >   stone), the target takes 10d6 points of damage as ravenous souls from Dis consume its petrified
->   body (this damage bypasses the statue's [hardness](ref/umr/hardness)). The target can attempt a
->   Fortitude saving throw each round to halve the damage. If this damage kills the target, its
->   petrified body shatters, and only [miracle](ref/spell/miracle),
+>   body (this damage bypasses the statue's
+>   [hardness](ref/rule/breaking-things#sec-smashing-an-object)). The target can attempt a Fortitude
+>   saving throw each round to halve the damage. If this damage kills the target, its petrified body
+>   shatters, and only [miracle](ref/spell/miracle),
 >   [true resurrection](ref/spell/true-resurrection), or [wish](ref/spell/wish) can bring the target
 >   back to life.
 >

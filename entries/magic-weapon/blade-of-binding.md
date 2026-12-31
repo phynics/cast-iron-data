@@ -42,10 +42,11 @@ chain reverts to sword form (with the wielder holding the handle).
 The wielder can also let go of the chain's handle while grappling or pinning the target; if he does
 so, the chain remains in place and the target gains the [entangled](ref/rule/entangled) condition
 ([Escape Artist](ref/skill/escape-artist) DC 20 to slip free, break DC 28,
-[hardness](ref/umr/hardness) 10, 10 hit points, concentration DC 17 to cast spells while entangled).
-Another creature can grab the chain's handle as a standard action and will it to revert to sword
-form as a swift action, which releases the bound creature. If the chain is destroyed, it reverts to
-sword form and the weapon gains the [broken](ref/misc/broken) condition.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, 10 hit points, concentration DC 17
+to cast spells while entangled). Another creature can grab the chain's handle as a standard action
+and will it to revert to sword form as a swift action, which releases the bound creature. If the
+chain is destroyed, it reverts to sword form and the weapon gains the [broken](ref/misc/broken)
+condition.
 
 ### Construction
 

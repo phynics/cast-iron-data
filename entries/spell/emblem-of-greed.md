@@ -54,6 +54,8 @@ Target: 1 masterwork melee weapon touched
 Subschool: polymorph
 :::
 
+The book gives this spell a medium level of 6, but a medium casts spells of 4th level at most.
+
 You transform one melee weapon into a burning [glaive](ref/eq-weapon/glaive) similar to the ones
 wielded by the runelords of old. The target of your spell must be a masterwork or magical melee
 weapon appropriate to your size. The weapon becomes a glaive appropriate to your size and has a +1

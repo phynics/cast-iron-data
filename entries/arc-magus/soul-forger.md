@@ -74,9 +74,10 @@ enchant magical arms and armor. This ability replaces knowledge pool.
 ## Fortify Bond (Su) {#fortify-bond}
 
 At 4th level, a soul forger may spend 1 point from his arcane pool to increase the
-[hardness](ref/umr/hardness) and hit points of his bonded item by an amount equal to his magus
-level. These hit points last until expended or until the soul forger next prepares spells. Multiple
-uses of this ability overlap and do not stack. This ability replaces spell recall.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and hit points of his bonded item by an
+amount equal to his magus level. These hit points last until expended or until the soul forger next
+prepares spells. Multiple uses of this ability overlap and do not stack. This ability replaces spell
+recall.
 
 ## Reforge (Su) {#reforge}
 

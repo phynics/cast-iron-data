@@ -120,11 +120,11 @@ the pit is as hard as rough stone. While the pit is open, a creature inside can 
 successful DC 15 Climb check. A slithering pit can close its extradimensional space as a move
 action, trapping a creature inside. A trapped creature takes 1 point of acid damage each round it
 remains in the extradimensional space. A creature thus trapped can attack the walls of the space to
-damage the slithering pit. The walls have an AC of 10 and [hardness](ref/umr/hardness) 8. A
-slithering pit can forcibly eject the contents of its extradimensional space as a standard action,
-dealing 1d6 points of damage to creatures inside. Ejected creatures end up in a random square
-adjacent to the slithering pit. If a slithering pit is killed, its extradimensional space collapses
-and ejects its contents immediately.
+damage the slithering pit. The walls have an AC of 10 and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8. A slithering pit can forcibly eject
+the contents of its extradimensional space as a standard action, dealing 1d6 points of damage to
+creatures inside. Ejected creatures end up in a random square adjacent to the slithering pit. If a
+slithering pit is killed, its extradimensional space collapses and ejects its contents immediately.
 
 **Transparent (Ex)** A slithering pit is difficult to discern from its surroundings in most
 environments. The slithering pit gains a +8 racial bonus on Stealth checks and can move at full

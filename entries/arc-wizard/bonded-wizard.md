@@ -36,7 +36,8 @@ union.
 ## Arcane Bond (Ex) {#arcane-bond}
 
 A bonded wizard must select an item as her arcane bond. The bonded object's hit point and
-[hardness](ref/umr/hardness) increase by +1 per level the bonded wizard possesses.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) increase by +1 per level the bonded
+wizard possesses.
 
 ## Hidden Bond (Sp) {#hidden-bond}
 

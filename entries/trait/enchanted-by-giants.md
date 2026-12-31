@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** forest, jungle, or taiga
+**Region:** forests
 
 **Flavor:** You are familiar with the primeval magic of forest-dwelling giants and have witnessed
 their close attention to the natural world around them, whether because your tribe engaged in trade

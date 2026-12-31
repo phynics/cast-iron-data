@@ -14,7 +14,7 @@ page = "138"
 kind = "none"
 +++
 
-## Fear (spell discriptor)
+## Fear
 
 Spells with the fear descriptor create, enhance, or manipulate fear. Most fear spells are
 [necromancy](ref/spelldef/necromancy) spells, though some are

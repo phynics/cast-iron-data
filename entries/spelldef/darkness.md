@@ -14,7 +14,7 @@ page = "137"
 kind = "none"
 +++
 
-## Darkness (spell discriptor)
+## Darkness
 
 Spells that create darkness or reduce the amount of light should have the darkness descriptor.
 Giving a spell the darkness descriptor indicates whether a spell like [daylight](ref/spell/daylight)

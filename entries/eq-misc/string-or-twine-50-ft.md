@@ -33,5 +33,5 @@ Category: Adventuring Gear
 :::
 
 Sold in balls or spools of 50 feet, string and twine are useful for rigging traps and alarms and are
-a vital component of grappling bolts and arrows. String or twine has [hardness](ref/umr/hardness) 0,
-1 hit point, and a break DC of 14.
+a vital component of grappling bolts and arrows. String or twine has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 0, 1 hit point, and a break DC of 14.

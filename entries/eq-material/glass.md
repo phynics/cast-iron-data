@@ -23,4 +23,5 @@ weapon is created normally, though the fittings require some specialization.
 Glass weapons cost half of what base items of their type do, and have 75% the weight of base items
 of their type. Glass can be used to craft light and one-handed weapons that deal piercing or
 slashing damage, as well as bullets, spear tips, and arrowheads. Glass weapons have half the
-[hardness](ref/umr/hardness) of their base weapon and have the [fragile](ref/misc/fragile) quality.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of their base weapon and have the
+[fragile](ref/misc/fragile) quality.

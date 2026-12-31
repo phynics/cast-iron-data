@@ -25,7 +25,7 @@ action, its crew can roll the crushing wheel over creatures in front of it. This
 [trample](ref/umr/trample) monster ability except as noted here. Creatures that are overrun fall
 [prone](ref/rule/prone) and take 4d6 points of damage. Targets that succeed at a DC 15 Reflex saving
 throw take only half damage and avoid falling prone. A crushing wheel has a
-[hardness](ref/umr/hardness) of 10 and 100 hit points.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 10 and 100 hit points.
 
 A crushing wheel is a Large siege engine.
 

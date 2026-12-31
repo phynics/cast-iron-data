@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** urban
+**Region:** Any City
 
 **Flavor:** You learned to take care of yourself on the streets and know the warning signs of
 hostile intent.

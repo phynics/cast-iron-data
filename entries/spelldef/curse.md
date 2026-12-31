@@ -14,7 +14,7 @@ page = "137"
 kind = "none"
 +++
 
-## Curse (spell discriptor)
+## Curse
 
 Curses are often permanent effects, and usually cannot be dispelled, but can be removed with a
 [break enchantment](ref/spell/break-enchantment), [limited wish](ref/spell/limited-wish),

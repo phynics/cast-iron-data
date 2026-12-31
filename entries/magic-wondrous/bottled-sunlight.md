@@ -39,8 +39,8 @@ enters the square of an undead creature with a weakness to sunlight, the creatur
 11 Will save; if it succeeds, the vial is instantly extinguished. The creature can attempt this
 saving throw each round the vial remains in its square, but the sunlight isn't strong enough to
 actually damage creatures susceptible to sunlight. Shattering the vial extinguishes its light. A
-vial has [hardness](ref/umr/hardness) 2 and 5 hit points. After the orb has released 50 vials of
-sunlight, it loses its magical properties.
+vial has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 2 and 5 hit points. After the
+orb has released 50 vials of sunlight, it loses its magical properties.
 
 ### Construction
 

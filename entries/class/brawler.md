@@ -247,7 +247,7 @@ also count as this alignment for the purpose of overcoming
 the brawler's actual alignment, such as a good brawler choosing evil strikes.) At 17th level, her
 unarmed attacks are also treated as [adamantine](ref/eq-material/adamantine) weapons for the purpose
 of overcoming [damage reduction](ref/rule/damage-reduction) and bypassing
-[hardness](ref/umr/hardness).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 #### Close Weapon Mastery (Ex) {#close-weapon-mastery}
 

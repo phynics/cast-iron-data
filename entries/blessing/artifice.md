@@ -25,7 +25,8 @@ features = [
 
 At 1st level, you can touch one melee weapon and grant it greater power to harm and destroy crafted
 objects. For 1 minute, whenever this weapon deals damage to constructs or objects, it bypasses
-[hardness](ref/umr/hardness) and [damage reduction](ref/rule/damage-reduction).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and
+[damage reduction](ref/rule/damage-reduction).
 
 ## Transfer Magic (major) {#transfer-magic-major}
 

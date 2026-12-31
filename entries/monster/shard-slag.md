@@ -105,7 +105,8 @@ persists. A creature that strikes a shard slag with a weapon can attempt a DC 22
 fails, it's unable to pull the weapon away from the shard slag's molten body quickly enough, and the
 weapon takes 2d6 points of fire damage. Unattended objects in contact with a shard slag take 2d6
 points of fire damage per round. Damage caused to weapons and unattended objects is not halved, and
-ignores the first 5 points of [hardness](ref/umr/hardness). The save DC is Constitution-based.
+ignores the first 5 points of [hardness](ref/rule/breaking-things#sec-smashing-an-object). The save
+DC is Constitution-based.
 
 **Slag Blades (Ex)** Each round, a shard slag manipulates its molten metal form to create 1d4+2
 blade-like protrusions it can extend to attack prey. The slag blades each strike as Medium

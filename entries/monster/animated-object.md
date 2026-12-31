@@ -179,10 +179,10 @@ object can become animated, most commonly via the spell
 [animate objects](ref/spell/animate-objects). Permanent animated objects can be built using the
 [Craft Construct](ref/feat/craft-construct) feat. Unless an animated object uses a Construction
 Point to be made of another material, all animated objects are made of wood or material of
-equivalent [hardness](ref/umr/hardness). Creating an animated object of a different size than Medium
-can be done simply by adjusting the object's size (and thus adjusting its Strength, Dexterity,
-natural armor bonus, and size modifier to attack and AC as detailed
-[here](ref/rule/adding-racial-hit-dice)) and Hit Dice.
+equivalent [hardness](ref/rule/breaking-things#sec-smashing-an-object). Creating an animated object
+of a different size than Medium can be done simply by adjusting the object's size (and thus
+adjusting its Strength, Dexterity, natural armor bonus, and size modifier to attack and AC as
+detailed [here](ref/rule/adding-racial-hit-dice)) and Hit Dice.
 
 |Size|Sample Object|HD|CP|CR|
 | --- | --- | --- | --- | --- |

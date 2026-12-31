@@ -624,7 +624,7 @@ body = [
   [
     { text = "Smash\\*" },
     { text = "Power Attack, half-orc" },
-    { text = "Ignore 5 points of [hardness](ref/umr/hardness) when breaking an object" },
+    { text = "Ignore 5 points of [hardness](ref/rule/breaking-things#sec-smashing-an-object) when breaking an object" },
   ],
   [
     { text = "Sociable" },

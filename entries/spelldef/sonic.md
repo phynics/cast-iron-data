@@ -14,7 +14,7 @@ page = "138"
 kind = "none"
 +++
 
-## Sonic (spell discriptor)
+## Sonic
 
 Sonic effects transmit energy to the target through frequent oscillations of pressure through the
 air, water, or ground. Sounds that are too high or too low for the humanoid ear to detect can still

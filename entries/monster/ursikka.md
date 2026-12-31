@@ -106,9 +106,9 @@ damages the entangled creature as well. The save DC is Constitution-based.
 
 **Hibernation (Ex)** An ursikka can enter a prolonged state of hibernation by surrounding itself
 with its spittle, which hardens into a cocoon. While hibernating, an ursikka doesn't need to drink
-or eat. The cocoon has [hardness](ref/umr/hardness) 10 and 60 hit points, and is immune to fire
-damage. As long as the cocoon remains intact, the ursikka remains unharmed in its hibernation. An
-ursikka must use its attacks to break free from its cocoon.
+or eat. The cocoon has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and 60 hit
+points, and is immune to fire damage. As long as the cocoon remains intact, the ursikka remains
+unharmed in its hibernation. An ursikka must use its attacks to break free from its cocoon.
 
 **Spit (Ex)** As a standard action, an ursikka can spit a 60-foot line of its saliva. Creatures in
 the area take 8d6 points of cold damage and become entangled. A successful DC 22 Reflex save halves

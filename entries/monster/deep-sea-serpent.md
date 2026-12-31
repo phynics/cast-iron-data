@@ -99,7 +99,7 @@ effects function at caster level 20th and cannot be dispelled.
 
 **Powerful Tail (Ex)** A deep sea serpent's tail slap is always a primary attack. When a deep sea
 serpent deals damage to an object with its tail slap or via constrict damage, it ignores the first
-10 points of [hardness](ref/umr/hardness) that object possesses.
+10 points of [hardness](ref/rule/breaking-things#sec-smashing-an-object) that object possesses.
 
 **Surge (Ex)** A deep sea serpent can surge forward as a full-round action at a speed of 400 feet.
 It must move in a straight line, but does not provoke attacks of opportunity while surging.

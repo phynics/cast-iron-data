@@ -91,7 +91,8 @@ Treasure: Standard
 ### Special Abilities
 
 **Rending Claws (Ex)** A charybdis's claws are particularly devastating when used against objects,
-and ignore the first 10 points of an object's [hardness](ref/umr/hardness) rating.
+and ignore the first 10 points of an object's
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) rating.
 
 **Vortex (Su)** A charybdis can generate a whirlpool as a standard action at will. This ability
 functions identically to the [whirlwind special attack](ref/umr/whirlwind), but the whirlpool can

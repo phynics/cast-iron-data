@@ -45,5 +45,5 @@ her soul is completely consumed.
 
 Shattering a witch ice shard frees a trapped soul, who then must make a DC 15 Fortitude save for
 every level lost (failure results in the level drain being permanent). Unlike most artifacts, a
-witch ice shard is fragile. The crystal has a [Hardness](ref/umr/hardness) of 10, 15 hp and a Break
-DC of 25.
+witch ice shard is fragile. The crystal has a
+[Hardness](ref/rule/breaking-things#sec-smashing-an-object) of 10, 15 hp and a Break DC of 25.

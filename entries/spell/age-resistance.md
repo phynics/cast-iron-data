@@ -25,7 +25,6 @@ levels = [
   { class = "Investigator", level = 4 },
   { class = "Occultist", level = 4 },
   { class = "Psychic", level = 6 },
-  { class = "Red Mantis Assassin", level = 6 },
   { class = "Sorcerer", level = 6 },
   { class = "Witch", level = 6 },
   { class = "Wizard", level = 6 },
@@ -46,7 +45,7 @@ summary = { text = "Ignore penalties from old age.", publication = "ultimate-mag
 title = "Spell statistics"
 School: transmutation
 Level: 4: Alchemist, Investigator, Occultist\
-6: Arcanist, Druid, Hunter, Psychic, Red Mantis Assassin, Sorcerer, Witch, Wizard
+6: Arcanist, Druid, Hunter, Psychic, Sorcerer, Witch, Wizard
 Casting time: 1 standard action
 Components: V, S
 Range: personal

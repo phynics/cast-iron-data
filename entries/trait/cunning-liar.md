@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** urban
+**Region:** Any City
 
 **Flavor:** You were forced into hiding or willingly went on the run at a young age, and learned to
 reading others' interests to inform your lies.

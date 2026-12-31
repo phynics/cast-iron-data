@@ -331,8 +331,8 @@ Break Ground, Hurl Shield, Little Wall, Ricochet Shield, Shield Gag.
 an immediate action you can expand your _[shield](ref/spell/shield)_ into a
 [tower shield](ref/eq-armor/tower-shield) made of force. Choose one edge of your space. That edge is
 treated as a [wall of force](ref/spell/wall-of-force), except for each 2 caster levels it has
-[hardness](ref/umr/hardness) 5 and 5 hit points. At the end of the current creature's turn, the
-_[shield](ref/spell/shield)_ spell immediately ends.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 5 and 5 hit points. At the end of the
+current creature's turn, the _[shield](ref/spell/shield)_ spell immediately ends.
 
 **Reflective Shield** (Spellcraft 9 ranks): While the _[shield](ref/spell/shield)_ spell is active,
 as an immediate action you can reflect [magic missile](ref/spell/magic-missile) spells back on their

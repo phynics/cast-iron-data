@@ -94,8 +94,9 @@ timelessness. Living creatures are held in stasis, unable to move and no longer 
 drink, or breathe. A living creature can survive in this state for 1 day for each point of
 Constitution it has, after which it suffocates but remains preserved indefinitely as if by a gentle
 repose spell. Each day, a preserved creature can attempt a Strength check (DC = 10 + the ambergrim's
-Constitution modifier) to break free of the amber shell. The shell has [hardness](ref/umr/hardness)
-8 and 20 hit points; submerging it in strong alcohol for 1 hour can also dissolve the shell.
+Constitution modifier) to break free of the amber shell. The shell has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8 and 20 hit points; submerging it in
+strong alcohol for 1 hour can also dissolve the shell.
 
 **Swallow Whole (Ex)** An ambergrim can use its swallow whole ability to swallow a creature of its
 own size category (usually Medium) or smaller. A swallowed creature is entangled, but instead of the

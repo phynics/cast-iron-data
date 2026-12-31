@@ -46,5 +46,8 @@ Spell resistance: yes (harmless) (object)
 Targets: weapons carried by allies
 :::
 
+Clerics of [Iomedae](ref/faith/iomedae) and [Milani](ref/faith/milani) can prepare this spell as an
+8th-level spell.
+
 You imbue all manufactured weapons carried by allies within range with magic, granting each weapon a
 +1 enhancement bonus on attack rolls and damage rolls per 5 caster levels (maximum +4).

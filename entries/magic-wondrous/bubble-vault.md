@@ -38,7 +38,7 @@ or other loose material present. If the command word is spoken three times withi
 bubble, it rises to the surface of the water, at which time it can be opened and the items within it
 retrieved. Once opened, the bubble reverts to its pearl form for 24 hours. The bubble is watertight
 but does not otherwise magically protect or preserve its contents. If forced open, it has
-[hardness](ref/umr/hardness) 1 and 5 hit points.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 1 and 5 hit points.
 
 ### Construction
 

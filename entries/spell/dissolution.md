@@ -61,7 +61,7 @@ target object can be one size larger than Tiny for every 5 caster levels above 5
 
 The target item returns to existence when the spell's duration expires. An item returns to existence
 in exactly the same location and condition it left. If the location no longer has room for the item,
-the item takes 1d0 points of damage (bypassing [hardness](ref/umr/hardness)) and is teleported to
-the nearest location that has room for it. If that location is more than 5 feet from the original
-location, there is a 25% chance the item is instead shifted to a randomly determined alternate
-plane.
+the item takes 1d0 points of damage (bypassing
+[hardness](ref/rule/breaking-things#sec-smashing-an-object)) and is teleported to the nearest
+location that has room for it. If that location is more than 5 feet from the original location,
+there is a 25% chance the item is instead shifted to a randomly determined alternate plane.

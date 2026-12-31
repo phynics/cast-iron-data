@@ -36,9 +36,10 @@ and pestle shrink down small enough to fit in a belt pouch and weigh only 3 poun
 be empty to shrink.
 
 The mortar and pestle can be commanded to grind any object placed inside; each round, the object
-takes 3d6 points of damage that bypasses [hardness](ref/umr/hardness). Any object reduced to 0 hit
-points in this manner is ground into powder. Magic items can attempt a DC 19 Fortitude save each
-round to avoid taking damage. Artifacts can't be destroyed in the mortar and pestle.
+takes 3d6 points of damage that bypasses
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). Any object reduced to 0 hit points in
+this manner is ground into powder. Magic items can attempt a DC 19 Fortitude save each round to
+avoid taking damage. Artifacts can't be destroyed in the mortar and pestle.
 
 The mortar is large enough to hold a single Medium creature, but it can enlarge to hold up to four
 Medium creatures or one Large creature. The mortar can be commanded to fly at a speed of 30 feet as

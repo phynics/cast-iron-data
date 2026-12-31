@@ -33,10 +33,11 @@ The ship may support 10% more passengers, but its cargo capacity is decreased by
 **Cost:** 20% of base ship cost
 
 **Armor Plating:** By attaching metal plates to the ship, the hull's hit points are increased by
-+15% and its [hardness](ref/umr/hardness) is increased by +4. This modification reduces a ship's
-cargo capacity by 15%. The armor plating slows the ship, imposing a -1 penalty on all sailing
-checks. The ship's tactical speed in [ship-to-ship combat](ref/rule/ship-to-ship-combat) is not
-affected, but its waterborne speed is reduced by 20%.\
++15% and its [hardness](ref/rule/breaking-things#sec-smashing-an-object) is increased by +4. This
+modification reduces a ship's cargo capacity by 15%. The armor plating slows the ship, imposing a -1
+penalty on all sailing checks. The ship's tactical speed in
+[ship-to-ship combat](ref/rule/ship-to-ship-combat) is not affected, but its waterborne speed is
+reduced by 20%.\
 **Requirements:** Craft (ships) DC 28\
 **Cost:** 30% of base ship cost
 
@@ -67,7 +68,8 @@ figureheads, such as dolphins, mermaids, and other such creatures of myth.\
 
 **Glass Bottom:** The bottom of the ship is inset with wide windows, permitting those inside to gaze
 into the ocean. This has no effect on ship performance, other than making the ship's bottom only as
-strong as thick glass ([hardness](ref/umr/hardness) 1, hp 3, Break DC 8).\
+strong as thick glass ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 1, hp 3, Break DC
+8).\
 **Requirements:** Craft (glass) DC 19\
 **Cost:** 5% of base ship cost
 
@@ -77,26 +79,26 @@ ship's stores. The ship's cargo capacity is increased by 10%.\
 **Cost:** 15% of base ship cost
 
 **Magically Treated Control Device:** The ship's steering wheel or tiller is magically treated,
-doubling its hit points and [hardness](ref/umr/hardness). This improvement can only be added by a
-spellcaster with the Craft Wondrous Item feat.\
+doubling its hit points and [hardness](ref/rule/breaking-things#sec-smashing-an-object). This
+improvement can only be added by a spellcaster with the Craft Wondrous Item feat.\
 **Requirements:** [Craft Wondrous Item](ref/feat/craft-wondrous-item), Craft (ships) DC 15\
 **Cost:** 1,000 gp
 
 **Magically Treated Hull:** The ship's hull is magically treated, doubling the ship's hit points and
-[hardness](ref/umr/hardness). This improvement can only be added by a spellcaster with the Craft
-Wondrous Item feat.\
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). This improvement can only be added by a
+spellcaster with the Craft Wondrous Item feat.\
 **Requirements:** Craft Wondrous Item, Craft (ships) DC 15\
 **Cost:** 4,500 gp per square of ship
 
 **Magically Treated Oars:** The ship's oars are magically treated, doubling their hit points and
-[hardness](ref/umr/hardness). This improvement can only be added by a spellcaster with the Craft
-Wondrous Item feat.\
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). This improvement can only be added by a
+spellcaster with the Craft Wondrous Item feat.\
 **Requirements:** Craft Wondrous Item, Craft (carpentry) or Craft (ships) DC 15\
 **Cost:** 100 gp per oar
 
 **Magically Treated Sails:** The ship's sails are magically treated, doubling their hit points and
-[hardness](ref/umr/hardness). This improvement can only be added by a spellcaster with the Craft
-Wondrous Item feat.\
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). This improvement can only be added by a
+spellcaster with the Craft Wondrous Item feat.\
 **Requirements:** Craft Wondrous Item, Craft (sails) DC 15\
 **Cost:** 500 gp per 5-foot-square of sails
 
@@ -150,15 +152,17 @@ search of the ship.\
 **Cost:** 500 gp per 5-foot-square compartment
 
 **Sturdy Hull:** The ship's body has had additional supports and layers of wood added to it, making
-it thicker and more resilient. The hull's [hardness](ref/umr/hardness) is increased by 2, but the
-ship's cargo capacity is reduced by 10%.\
+it thicker and more resilient. The hull's
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) is increased by 2, but the ship's cargo
+capacity is reduced by 10%.\
 **Requirements:** Craft (ships) DC 16\
 **Cost:** 10% of base ship cost
 
 **Wooden Plating:** For protection during naval combat, this ship has received additional wooden
 planks nailed to its hull. The hull's hit points are increased by 5% and its
-[hardness](ref/umr/hardness) is increased by 2. However, this reduces cargo capacity by 10% as extra
-room must be made inside for beams to support the reinforcements. The ship's tactical speed in
-ship-to-ship combat is not affected, but its waterborne speed is reduced by 10%.\
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) is increased by 2. However, this reduces
+cargo capacity by 10% as extra room must be made inside for beams to support the reinforcements. The
+ship's tactical speed in ship-to-ship combat is not affected, but its waterborne speed is reduced by
+10%.\
 **Requirements:** Craft (ships) DC 25\
 **Cost:** 20% of base ship cost

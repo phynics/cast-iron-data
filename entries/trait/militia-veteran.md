@@ -22,7 +22,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Taldor or any town or village
+**Region:** any town or village
 
 **Flavor:** Your first job was serving in a civilian militia in your hometown. The skills you
 learned through daily drilling and protecting your fellow townsfolk gave you special insight into

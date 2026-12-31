@@ -510,7 +510,7 @@ body = [
   [
     { text = "Improved Unarmed Strike (Mythic)" },
     { text = "Improved Unarmed Strike" },
-    { text = "Gain a bonus to damage based on mythic tier and expend mythic power to overcome [hardness](ref/umr/hardness)" },
+    { text = "Gain a bonus to damage based on mythic tier and expend mythic power to overcome [hardness](ref/rule/breaking-things#sec-smashing-an-object)" },
   ],
   [
     { text = "Intimidating Prowess (Mythic)" },

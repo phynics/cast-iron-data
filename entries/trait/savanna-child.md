@@ -22,7 +22,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Katapesh, plains
+**Region:** plains
 
 **Flavor:** You were born and raised in central Katapesh, among the rolling savannahs that dominate
 the nation's interior. You spent many of your youth exploring these vast reaches, and know much of

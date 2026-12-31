@@ -111,8 +111,8 @@ these advantages. The save DC is Constitution-based.
 
 **Powerful Bite (Ex)** A ghole's bite attack always applies 1-1/2 times its Strength modifier to
 damage rolls and threatens a critical hit on a roll of 19-20. When a ghole bites an object, its bite
-treats the object as having a [hardness](ref/umr/hardness) of 5 less than the object's actual
-hardness rating.
+treats the object as having a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 less
+than the object's actual hardness rating.
 
 **Savage the Sick (Ex)** Gholes are vicious when attacking a diseased foe. Against diseased targets,
 a ghole gains a +2 morale bonus on attack rolls and automatically adds its sneak attack damage to

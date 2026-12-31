@@ -64,9 +64,10 @@ The following new options may be taken as discoveries by a saboteur.
 
 When the saboteur creates a bomb, he may choose to make it a bore bomb. If a bore bomb strikes a
 wall, gate, siege engine, or similar large, solid, inanimate structure, it ignores
-[half](ref/misc/fractions-and-rounding) the target's [hardness](ref/umr/hardness) and deals 1 point
-of damage per saboteur level. If a bore bomb reduces an inanimate target to half its hit points or
-fewer, it blows a hole 5 feet wide and 5 feet deep in the target.
+[half](ref/misc/fractions-and-rounding) the target's
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and deals 1 point of damage per saboteur
+level. If a bore bomb reduces an inanimate target to half its hit points or fewer, it blows a hole 5
+feet wide and 5 feet deep in the target.
 
 ### Complex Bomb {#complex-bomb}
 

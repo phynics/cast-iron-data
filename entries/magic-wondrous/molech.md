@@ -37,9 +37,9 @@ damage, but the other half results directly from unholy power and is therefore n
 reduction by resistance to fire-based attacks. Pipes inside the idol amplify the screams of those
 within, making them sound like the bellows of an enraged bull. A creature inside the idol can break
 out through the locked door by succeeding at a DC 30 Strength check, or by dealing enough damage
-([hardness](ref/umr/hardness) 15; hp 90; immune to fire damage). If a creature dies within the idol,
-all lawful evil creatures within 100 feet gain the benefits of the spell _[bless](ref/spell/bless)_
-for 1 hour.
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 15; hp 90; immune to fire damage). If a
+creature dies within the idol, all lawful evil creatures within 100 feet gain the benefits of the
+spell _[bless](ref/spell/bless)_ for 1 hour.
 
 ### Construction
 

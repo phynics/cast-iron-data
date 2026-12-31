@@ -35,5 +35,5 @@ fall safely from any height without taking falling damage, as if using
 [feather fall](ref/spell/feather-fall). When falling, the wearer may make an additional DC 15 Fly
 check to glide, moving 5 feet laterally for every 20 feet she falls. Readying and using a wing cloak
 requires two hands and provokes an attack of opportunity. A wing cloak has
-[hardness](ref/umr/hardness) 0 and 5 hit points. If the wing cloak is broken, the Fly DCs to use it
-increase by +10.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 0 and 5 hit points. If the wing cloak is
+broken, the Fly DCs to use it increase by +10.

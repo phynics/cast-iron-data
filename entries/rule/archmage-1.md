@@ -245,7 +245,7 @@ it into an intelligent staff of fire as if you possessed the [Craft Staff](ref/f
 feat.) You must still pay for enhancements as normal. As a standard action, the familiar can
 transform into and out of its item form and does so in such a way that you can have it immediately
 equipped when the transformation is complete. While in item form, your familiar retains its original
-hit points, but gains the [hardness](ref/umr/hardness) of the item it transforms into. If your
-familiar takes enough points of damage in item form to become broken, it automatically reverts to
-its familiar form and cannot change to item form again until it is healed to its maximum hit point
-total. You must have a familiar to select this path ability.
+hit points, but gains the [hardness](ref/rule/breaking-things#sec-smashing-an-object) of the item it
+transforms into. If your familiar takes enough points of damage in item form to become broken, it
+automatically reverts to its familiar form and cannot change to item form again until it is healed
+to its maximum hit point total. You must have a familiar to select this path ability.

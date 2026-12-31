@@ -42,4 +42,5 @@ Pinnacle of Avarice.
 ### Destruction
 
 The soul lens to which the anima focus is linked must be destroyed, after which the anima focus can
-be destroyed by physical damage or magic ([hardness](ref/umr/hardness) 20; hp 800; Break DC 50).
+be destroyed by physical damage or magic
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 20; hp 800; Break DC 50).

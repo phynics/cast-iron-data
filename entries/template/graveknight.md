@@ -130,9 +130,10 @@ In death, the graveknight's life force lingers on in its armor, not its corpse, 
 that a [lich's](ref/template/lich) essence is bound within a phylactery. Unless every part of a
 graveknight's armor is ruined along with its body, a graveknight can rejuvenate after it is
 destroyed. A typical suit of [full plate](ref/eq-armor/full-plate) graveknight armor has
-[hardness](ref/umr/hardness) 10 and 45 hit points, though armor with enhancements or made of special
-materials proves more difficult to destroy. Merely breaking a graveknight's armor does not destroy
-it; it must be ruined, such as by being [disintegrated](ref/spell/disintegrate), taken to the
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and 45 hit points, though armor with
+enhancements or made of special materials proves more difficult to destroy. Merely breaking a
+graveknight's armor does not destroy it; it must be ruined, such as by being
+[disintegrated](ref/spell/disintegrate), taken to the
 [Positive Energy Plane](ref/rule/positive-energy-plane), or thrown into the heart of a volcano.
 
 ### Variants

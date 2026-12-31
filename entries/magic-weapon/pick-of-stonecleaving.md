@@ -31,7 +31,8 @@ Weight: 6 lbs.
 When this +1 [adamantine](ref/eq-material/adamantine) [heavy pick](ref/eq-weapon/heavy-pick) is used
 to damage unattended objects, it deals an additional 2d6 points of damage. If the wielder expends
 one use of mythic power when making such an attack, the pick bypasses the object's
-[hardness](ref/umr/hardness) and deals 4d6 additional damage instead of 2d6.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and deals 4d6 additional damage instead
+of 2d6.
 
 ### Construction
 

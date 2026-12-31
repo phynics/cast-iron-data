@@ -64,6 +64,6 @@ This ability alters bombs and replaces the Throw Anything bonus feat.
 
 At 3rd level, a vaultbreaker gains [incendiary charge](ref/discovery/incendiary-charge) (see above)
 as a bonus discovery, and his incendiary charges ignore 10 points of an object's
-[hardness](ref/umr/hardness) instead of 5.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) instead of 5.
 
 This ability alters bombs and replaces the poison use class ability.

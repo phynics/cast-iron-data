@@ -50,11 +50,12 @@ and when one falls into another's hands, they spare no expense in their efforts 
 
 A null blade is a +1 construct-[bane](ref/magic-enh/bane)
 [bastard sword](ref/eq-weapon/bastard-sword); using it in this capacity does not consume any
-charges. The blade's strange alloy penetrates [hardness](ref/umr/hardness) as if it were made of
-adamantine. The blade can be activated as a swift action. While it's active, a shimmering field of
-green energy wraps around the blade, disrupting magic and technology alike, and the weapon's
-enhancement bonus increases to +2. In addition, the first time in a round that an activated null
-blade strikes a creature or object, it consumes an additional charge and targets the creature or
-object struck with _[dispel magic](ref/spell/dispel-magic)_ and _[discharge](ref/spell/discharge)._
-If a technological item damaged by a null blade is used in the same round it took damage, it
-glitches as if it were [timeworn](ref/rule/timeworn-technology).
+charges. The blade's strange alloy penetrates
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) as if it were made of adamantine. The
+blade can be activated as a swift action. While it's active, a shimmering field of green energy
+wraps around the blade, disrupting magic and technology alike, and the weapon's enhancement bonus
+increases to +2. In addition, the first time in a round that an activated null blade strikes a
+creature or object, it consumes an additional charge and targets the creature or object struck with
+_[dispel magic](ref/spell/dispel-magic)_ and _[discharge](ref/spell/discharge)._ If a technological
+item damaged by a null blade is used in the same round it took damage, it glitches as if it were
+[timeworn](ref/rule/timeworn-technology).

@@ -117,7 +117,8 @@ rubble it creates.
 
 **Punch Through (Ex)** An ulkreth can use a full-attack action to make its gore and slam attacks
 against the same opponent. The ulkreth then totals the damage from all hits before applying any
-[damage reduction](ref/rule/damage-reduction) or [hardness](ref/umr/hardness).
+[damage reduction](ref/rule/damage-reduction) or
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 **Wrecker (Su)** An ulkreth's rend special attack deals double damage to objects.
 

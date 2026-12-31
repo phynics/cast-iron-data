@@ -66,5 +66,5 @@ points of damage and count as silver for the purpose of overcoming
 [damage reduction](ref/rule/damage-reduction). Gold coins deal 1d8 points of damage and count as
 masterwork weapons. Platinum coins deal 1d10 points of damage, count as masterwork weapons, and are
 treated as adamantine weapons for the purposes of overcoming damage reduction and bypassing
-[hardness](ref/umr/hardness). All coin bullets deal an additional 1 point of damage per 2 caster
-levels (to a maximum of an extra 10 points of damage at 20th level).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). All coin bullets deal an additional 1
+point of damage per 2 caster levels (to a maximum of an extra 10 points of damage at 20th level).

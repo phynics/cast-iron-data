@@ -19,7 +19,7 @@ benefit = "When you use your terrifying croak ability, instead of it imparting i
 special = "The Throat Pouch feat increases the size of this feat's cone by 5 feet for every 6 HD you have, not every 2 HD."
 +++
 
-Your croak creates powerful sound waves that you can direct at [fragile](ref/misc/fragile) targets.\
+Your croak creates powerful sound waves that you can direct at fragile targets.\
 **Prerequisites:** [Throat Pouch](ref/feat/throat-pouch), [boggard](ref/monster/boggard), terrifying
 croak.\
 **Benefit:** When you use your terrifying croak ability, instead of it imparting its normal effect,

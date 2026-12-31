@@ -118,11 +118,12 @@ its primeval landscape, it can implant a suggestion to perform an act of self-de
 better to love and then walk into the nearest body of water and drown yourself."
 
 **Cursed Wound (Su)** Damage caused by a whisperer's mist tendrils overcomes all
-[damage reduction](ref/rule/damage-reduction) and ignores all [hardness](ref/umr/hardness), but
-damage the tendrils deal to objects is halved. Mist tendril damage does not heal naturally. A
-character attempting to use magical healing on a creature damaged in this way must succeed at a DC
-31 caster level check or the healing has no effect on the injured creature. Mist tendrils are
-primary natural touch attacks that create deep, bloodless, crater-shaped wounds.
+[damage reduction](ref/rule/damage-reduction) and ignores all
+[hardness](ref/rule/breaking-things#sec-smashing-an-object), but damage the tendrils deal to objects
+is halved. Mist tendril damage does not heal naturally. A character attempting to use magical
+healing on a creature damaged in this way must succeed at a DC 31 caster level check or the healing
+has no effect on the injured creature. Mist tendrils are primary natural touch attacks that create
+deep, bloodless, crater-shaped wounds.
 
 **Inescapable Curse (Su)** Once per day, a whisperer can focus its attention on a single sentient
 creature (any living creature with an Intelligence score of 3 or higher) within 120 feet to plant a

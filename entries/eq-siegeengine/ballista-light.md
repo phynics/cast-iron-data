@@ -27,8 +27,8 @@ and a projectile is loaded into a grooved slider for release. Ballistae are dire
 
 **Light:** This common type of ballista, also called an arbalest or scorpion, is size Large,
 maneuverable, and often mounted atop towers or even vehicles. Light ballistae have a
-[hardness](ref/umr/hardness) of 5 and 50 hit points. Light ballista bolts cost 10 gp each and weigh
-10 pounds.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 and 50 hit points. Light ballista
+bolts cost 10 gp each and weigh 10 pounds.
 
 ::: statblock
 title = "Light"

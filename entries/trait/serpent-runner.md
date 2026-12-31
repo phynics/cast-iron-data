@@ -23,7 +23,7 @@ category = "Campaign"
 
 **Flavor:** You've participated in the mock gladiatorial battles and athletic feats at the Serpent's
 Run, Magnimar's grand hippodrome, but the safe nature of those games leaves you bored. Seeking
-greater thrills and tests of your abilities, You've pledged your arms and skill to the local
+greater thrills and tests of your abilities, you've pledged your arms and skill to the local
 Pathfinder lodge.
 
 **Benefit:** Choose one of the following benefits to represent the techniques you learned from your

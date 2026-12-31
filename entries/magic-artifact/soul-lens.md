@@ -45,6 +45,7 @@ as normal.
 ### Destruction
 
 A [dominant weapon](ref/magic-enh/runeforged) must be used to smash the soul lens. The soul lens has
-[hardness](ref/umr/hardness) 20 (this hardness cannot be bypassed) and 200 hit points, but the
-dominant weapon gains the full benefits of its [bane](ref/magic-enh/bane) special abilities when
-damaging the soul lens. The soul lens takes no damage from other attacks.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 20 (this hardness cannot be bypassed)
+and 200 hit points, but the dominant weapon gains the full benefits of its
+[bane](ref/magic-enh/bane) special abilities when damaging the soul lens. The soul lens takes no
+damage from other attacks.

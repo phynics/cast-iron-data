@@ -153,8 +153,9 @@ welcome such spirits, families construct tiny effigies called statuae in the sha
 ancestors, regional heroes, or fanciful creatures, in which the spirits might come and reside. These
 statuae are non-magical effigies, typically composed of stone or fine wood and anointed with fine
 lacquers and oils, requiring 2 days, a successful DC 20 Craft check, and 40 gp to create. Once
-created, these Diminuative figures typically have a [hardness](ref/umr/hardness) of 5 and 10 hit
-points. If destroyed, a statua may be recreated in this same method.
+created, these Diminuative figures typically have a
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 and 10 hit points. If destroyed, a
+statua may be recreated in this same method.
 
 Summoning a lar is a more elaborate affair, requiring nightly prayers and small offerings of fruit,
 incense, flowers, and similar gifts to the statuae. For each night one prays to the figure for their

@@ -44,11 +44,12 @@ tier. You must be at least 6th tier to select this path ability.
 **Perfect Strike (Ex):** You can expend one use of mythic power as a standard action to deliver a
 perfect strike. A perfect strike attack is made using your full base attack bonus. If the attack
 hits, it deals double the normal amount of damage, and this damage bypasses all
-[damage reduction](ref/rule/damage-reduction) and [hardness](ref/umr/hardness). If the perfect
-strike is a critical hit, increase the critical multiplier for the attack by 1 (so a ×2 weapon deals
-×3 damage). Damage that isn't multiplied on a critical hit isn't multiplied on a perfect strike.
-Perfect strike can be used in conjunction with any champion's strike if you expend uses of mythic
-power for each ability separately.
+[damage reduction](ref/rule/damage-reduction) and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). If the perfect strike is a critical
+hit, increase the critical multiplier for the attack by 1 (so a ×2 weapon deals ×3 damage). Damage
+that isn't multiplied on a critical hit isn't multiplied on a perfect strike. Perfect strike can be
+used in conjunction with any champion's strike if you expend uses of mythic power for each ability
+separately.
 
 **Seven-League Leap (Ex):** Your leap is so mighty that you defy gravity. Add your tier to
 Acrobatics checks made to jump. The distance you can jump in a round is not limited by your movement

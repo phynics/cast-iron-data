@@ -37,7 +37,7 @@ _[overland flight](ref/spell/overland-flight)._ The cauldron moves under the dir
 who spoke the activating command word. It can carry up to double its capacity, but doing so reduces
 its speed to 30 feet. It can hover in place without the need for a [Fly](ref/skill/fly) skill check.
 The cauldron provides partial [cover](ref/rule/cover) for anyone standing in it. It has a
-[hardness](ref/umr/hardness) of 10 and 60 hit points.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 10 and 60 hit points.
 
 ### Construction
 

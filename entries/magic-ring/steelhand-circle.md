@@ -30,7 +30,8 @@ Weight: -
 :::
 
 When this ring is worn, the wielder's skin attains a barely perceptible sheen. In practical terms,
-the wearer ignores the first 5 points of an object's [hardness](ref/umr/hardness) when performing a
+the wearer ignores the first 5 points of an object's
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) when performing a
 [sunder](ref/rule/sunder) combat maneuver or when [smashing an object](ref/rule/breaking-things).
 She also does not take the standard -4 penalty for making a combat maneuver check to
 [disarm](ref/rule/disarm) while unarmed.

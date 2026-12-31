@@ -118,19 +118,21 @@ Charisma-based.
 
 **Immovable Object (Su)** When not in the archon's possession, a hammer archon's lucerne hammer can
 be picked up or moved by only another hammer archon or a lawful outsider of at least the same CR as
-the hammer archon. A hammer archon's lucerne hammer has double the [hardness](ref/umr/hardness) and
-50% more hit points than a normal lucerne hammer. This quality persists for 24 hours after the
-hammer archon's death.
+the hammer archon. A hammer archon's lucerne hammer has double the
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and 50% more hit points than a normal
+lucerne hammer. This quality persists for 24 hours after the hammer archon's death.
 
 **Inevitable Sunder (Ex)** When a hammer archon attempts a [sunder](ref/rule/sunder) combat maneuver
 against an item held or wielded by a chaotic- or evil-aligned creature (or a creature with the
-chaotic or evil subtype), the hammer archon ignores the target item's [hardness](ref/umr/hardness).
+chaotic or evil subtype), the hammer archon ignores the target item's
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 **Reverberation (Ex)** A hammer archon's body is harmonically attuned to provide it with
 extraordinary defenses. The archon is immune to bludgeoning damage. Additionally, whenever a
 character strikes a hammer archon with a weapon (magical or nonmagical), the weapon takes 3d6 points
-of damage. Apply the weapon's [hardness](ref/umr/hardness) normally. Weapons that take any amount of
-damage in excess of their hardness gain the [broken](ref/misc/broken) quality.
+of damage. Apply the weapon's [hardness](ref/rule/breaking-things#sec-smashing-an-object) normally.
+Weapons that take any amount of damage in excess of their hardness gain the
+[broken](ref/misc/broken) quality.
 
 ### Description
 

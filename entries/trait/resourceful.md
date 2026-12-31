@@ -22,7 +22,7 @@ category = "Campaign"
 into your parents' tools and tinkered with things around the house. As you got older, you started
 making things not only to entertain yourself but also to take in a little extra money. People have
 noticed your skill and have frequently come to you to make something for them or to repair a pesky
-device or item. Every time You've amazed them at how quickly you do your work and how few resources
+device or item. Every time you've amazed them at how quickly you do your work and how few resources
 you squander in the process. Likewise, the Bountiful Venture Company noticed your skill at not only
 creating wonderful wares, but also how effortlessly and efficiently you work in your trade. You
 always seem to make do with less, often in unexpected ways.

@@ -100,7 +100,8 @@ the creature must succeed at a DC 27 Reflex saving throw or be struck by the cre
 failed save, the creature takes 1d6 points of acid damage each time that round it successfully hits
 the wrackworm with a melee weapon. A slashing or piercing melee weapon automatically takes 1d6
 points of acid damage each time it damages a wrackworm. This acid damage ignores the first 10 points
-of a weapon's [hardness](ref/umr/hardness). The save DC is Dexterity-based.
+of a weapon's [hardness](ref/rule/breaking-things#sec-smashing-an-object). The save DC is
+Dexterity-based.
 
 **Disgorge Wracked Reality (Su)** Once per minute as a standard action, a wrackworm can vomit up the
 partially digested contents of one of its many stomachs. This acts as a breath weapon that deals
@@ -112,7 +113,8 @@ by this breath weapon becomes difficult terrain that deals 2d6 points of acid da
 that end their turns on the ground in the area. The save DC is Constitution-based.
 
 **Penetrating Strikes (Ex)** A wrackworm's natural attacks ignore
-[damage reduction](ref/rule/damage-reduction) and [hardness](ref/umr/hardness).
+[damage reduction](ref/rule/damage-reduction) and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 **Planar Anchor (Ex)** Although a wrackworm is an extraplanar outsider, it cannot be banished from
 or forced to travel to another plane (including temporary extradimensional spaces, such as the one

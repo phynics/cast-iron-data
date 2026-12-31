@@ -54,7 +54,8 @@ Target: creature touched
 :::
 
 The subject gains the rock throwing and rock catching abilities. It can use these abilities with any
-solid, mostly inflexible object with a [hardness](ref/umr/hardness) of at least 5.
+solid, mostly inflexible object with a [hardness](ref/rule/breaking-things#sec-smashing-an-object)
+of at least 5.
 
 The subject can hurl rocks up to two categories smaller than its own size. The range increment for
 this attack is 20 feet, and rocks can be hurled a maximum of 5 range increments. Damage is based on

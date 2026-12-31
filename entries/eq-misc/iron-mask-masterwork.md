@@ -38,8 +38,8 @@ to attack rolls, if applicable. The creature treats all other creatures as if th
 
 A creature wearing an iron mask can use the Escape Artist skill to slip free (DC 35, or DC 40 for a
 masterwork iron mask). Breaking the mask requires a Strength check (DC 30, or DC 32 for a masterwork
-iron mask). An iron mask has [hardness](ref/umr/hardness) 10 and 30 hit points. Half the damage
-dealt to an iron mask applies to the creature wearing it.
+iron mask). An iron mask has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and 30
+hit points. Half the damage dealt to an iron mask applies to the creature wearing it.
 
 Iron masks are typically designed for Medium creatures, but Small ones can be bought for the same
 price, or larger ones can be bought for higher prices (the price is calculated the same way as

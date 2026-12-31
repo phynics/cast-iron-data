@@ -69,10 +69,10 @@ square within 30 feet of himself and instantly create an opaque barrier of plant
 that face, providing total [cover](ref/rule/cover). He can create one barrier as part of starting
 his bardic performance if he starts the performance as a standard action. The side the cultivator
 selects must be supported by the ground, and the growth itself cannot support more than 5 pounds of
-weight. The conjured barrier has [hardness](ref/umr/hardness) 0, AC 5, and 2 hit points per bard
-level. A cultivator can maintain a number of plant growths equal to his Charisma modifier +
-[half](ref/misc/fractions-and-rounding) his bard level. These barriers immediately crumble to dust
-when the cultivator ends his performance.
+weight. The conjured barrier has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 0, AC
+5, and 2 hit points per bard level. A cultivator can maintain a number of plant growths equal to his
+Charisma modifier + [half](ref/misc/fractions-and-rounding) his bard level. These barriers
+immediately crumble to dust when the cultivator ends his performance.
 
 This performance replaces countersong.
 

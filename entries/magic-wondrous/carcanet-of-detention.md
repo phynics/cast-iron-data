@@ -35,7 +35,7 @@ Reflex saving throw to avoid the chain. If the saving throw fails, the target is
 [entangled](ref/rule/entangled) and cannot move from its current location. As a full-round action,
 the target can attempt a new saving throw to end the effect; otherwise it persists for 10 minutes or
 until ended by the wearer as a swift action, at which point it returns to its carcanet form. The
-chain has a [hardness](ref/umr/hardness) of 10 and 15 hit points.
+chain has a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 10 and 15 hit points.
 
 ### Construction
 

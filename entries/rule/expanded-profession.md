@@ -20,7 +20,7 @@ sample additional uses for Profession skills, and GMs are encouraged to create t
 
 |Task|Profession Skill|DC|
 | --- | --- | --- |
-|Determine [hardness](ref/umr/hardness) and hitpoints of a structure|Architect or engineer|20|
+|Determine [hardness](ref/rule/breaking-things#sec-smashing-an-object) and hitpoints of a structure|Architect or engineer|20|
 |Prepare trail rations (takes 1 hour per day's worth of rations)|Baker or cook|10|
 |Obtain a legal permit|Barrister or clerk|15|
 |Get someone released from jail who has been imprisoned for a minor crime^[1](ref/rule/expanded-profession#footnote-1)^|Barrister|20|
@@ -51,10 +51,10 @@ sample additional uses for Profession skills, and GMs are encouraged to create t
 |Recall where a common good fetches a higher price|Merchant|15|
 |Safely deliver a child|Midwife|15|
 |Safely deliver a child despite complications|Midwife|20|
-|Grind a small piece of a nonmagical substance into powder [hardness](ref/umr/hardness)|Miller|10+[hardness](ref/umr/hardness)|
+|Grind a small piece of a nonmagical substance into powder [hardness](ref/rule/breaking-things#sec-smashing-an-object)|Miller|10+[hardness](ref/rule/breaking-things#sec-smashing-an-object)|
 |Identify common metal or semiprecious stone|Miner|5|
 |Identify rare metal or precious gem|Miner|15|
-|Ignore half [hardness](ref/umr/hardness) when attacking a stone or metal object|Miner|20|
+|Ignore half [hardness](ref/rule/breaking-things#sec-smashing-an-object) when attacking a stone or metal object|Miner|20|
 |Increase carrying capacity for 8 hours as if Strength were 2 higher|Porter|15|
 |Unload a vessel in half the normal time|Porter|20|
 |Navigate a ship in fair conditions|Sailor|20|
@@ -73,7 +73,7 @@ sample additional uses for Profession skills, and GMs are encouraged to create t
 |Aid another on an Escape Artist check to get out of a trap or snare|Trapper|5|
 |Reset a trap in half the normal amount of time|Trapper|20|
 |Scavenge wood suitable for campfire or shelter|Woodcutter|5|
-|Ignore half [hardness](ref/umr/hardness) when attacking wooden object|Woodcutter|20|
+|Ignore half [hardness](ref/rule/breaking-things#sec-smashing-an-object) when attacking wooden object|Woodcutter|20|
 
 ###### ^1^ {#footnote-1}
 

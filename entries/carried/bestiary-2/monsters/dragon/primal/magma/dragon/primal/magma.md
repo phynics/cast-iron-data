@@ -44,7 +44,8 @@ Ability Type: Supernatural
 Once per day, a great wyrm magma dragon can spit lava onto a target within 120 feet, dealing damage
 normally for its breath weapon. This magma cools instantly—it does not continue doing damage at this
 point but does entrap the victim (see universal monster rules in appendix; DC equals the dragon's
-breath weapon save DC, 3d6 minutes, [hardness](ref/umr/hardness) 8, hp 45).
+breath weapon save DC, 3d6 minutes, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 8,
+hp 45).
 
 ### Magma Breath {#magma-breath}
 

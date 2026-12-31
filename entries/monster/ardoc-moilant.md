@@ -128,9 +128,10 @@ resistance, it loses its spell resistance for 1d4 rounds.
 
 **Vise-Pincers (Ex)** An Ardoc moilant's vise-pincers are primary natural attacks that deal
 bludgeoning and piercing damage. Attacks that the moilant makes with its vise-pincers ignore the
-[hardness](ref/umr/hardness) of objects with a hardness of 15 or less. When an Ardoc moilant
-successfully establishes or maintains a [pin](ref/rule/grapple-conditions), it applies its constrict
-damage to both the target and the target's armor or shield (Ardoc moilant's choice).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of objects with a hardness of 15 or
+less. When an Ardoc moilant successfully establishes or maintains a
+[pin](ref/rule/grapple-conditions), it applies its constrict damage to both the target and the
+target's armor or shield (Ardoc moilant's choice).
 
 ### Description
 

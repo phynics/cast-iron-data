@@ -36,7 +36,8 @@ kind = "none"
 **Magma Tomb (Su)** Once per day, a great wyrm magma dragon can spit lava onto a target within 120
 feet, dealing damage normally for its breath weapon. This magma cools instantly - it does not
 continue doing damage at this point but does [entrap](ref/umr/entrap) the victim (DC equals the
-dragon's breath weapon save DC, 3d6 minutes, [hardness](ref/umr/hardness) 8, hp 45).
+dragon's breath weapon save DC, 3d6 minutes,
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, hp 45).
 
 **Magma Breath (Su)** Three times per day, an ancient or older magma dragon can breathe a cone of
 lava instead of fire. The damage is unchanged, but the magma clings to those it damages, dealing
