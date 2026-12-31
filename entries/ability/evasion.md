@@ -23,6 +23,7 @@ take no damage. Evasion can be used only if a character is wearing light armor o
 
 This ability is gained at 2nd level by the [rogue](ref/class/rogue), [monk](ref/class/monk),
 [unchained rogue](ref/class/unchained-rogue), [unchained monk](ref/class/unchained-monk),
-[shadowdancer](ref/pclass/shadowdancer), [eidolon](ref/sidekick/eidolon), and [unchained eidolon](ref/sidekick/unchained-eidolon), and at 3rd
-level by [animal companions](ref/sidekick/animal-companion). A [ranger](ref/class/ranger) gains it
-at 9th level, and it applies when wearing medium armor, too.
+[shadowdancer](ref/pclass/shadowdancer), [eidolon](ref/sidekick/eidolon), and
+[unchained eidolon](ref/sidekick/unchained-eidolon), and at 3rd level by
+[animal companions](ref/sidekick/animal-companion). A [ranger](ref/class/ranger) gains it at 9th
+level, and it applies when wearing medium armor, too.
