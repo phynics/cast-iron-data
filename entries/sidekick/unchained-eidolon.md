@@ -60,7 +60,7 @@ made Small whenever the summoner can change the eidolon's evolution pool.
 
 > #### Aberrant
 >
-> Starting Statistics: **Size** Medium; **Speed:** 20f ft., swim 20 ft.; **AC:** +2 natural armor;
+> Starting Statistics: **Size** Medium; **Speed:** 20 ft., swim 20 ft.; **AC:** +2 natural armor;
 > **Saves:** Fort (good), Ref (poor), Will (good); **Attack:** bite (1d6), tentacles (1d6);
 > **Ability Scores:** Str 12, Dex 13, Con 16, Int 7, Wis 10, Cha 11
 >

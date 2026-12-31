@@ -60,7 +60,7 @@ noted in the following table.
 
 |Trompe l'oeil Size|Bonus Hit Points|
 | --- | --- |
-|Tiny of Smaller|—|
+|Tiny or smaller|—|
 |Small|+10|
 |Medium|+20|
 |Large|+30|
@@ -80,6 +80,15 @@ wielding any manufactured weapons, the weapons are [masterwork](ref/rule/masterw
 gain an enhancement bonus (or equivalent weapon special abilities) when wielded by it. The bonus is
 based on its HD, as noted in the following table. A trompe l'oeil's weapons melt into puddles of
 nonmagical paint when the creature is destroyed.
+
+|Trompe l'oeil HD|Weapon Enhancement Bonus|
+| --- | --- |
+|1-3|—|
+|4-6|+1|
+|7-9|+2|
+|10-12|+3|
+|13-15|+4|
+|16+|+5|
 
 **Abilities:** A trompe l'oeil has no Constitution score.
 
@@ -109,6 +118,16 @@ part of a painting.
 
 A trompe l'oeil is created from a masterwork painting of the base creature, with a cost varying on
 the size of the subject.
+
+|Trompe l'oeil Size|Cost of Painting|
+| --- | --- |
+|Tiny or smaller|500 gp|
+|Small|1,000 gp|
+|Medium|2,000 gp|
+|Large|3,000 gp|
+|Huge|4,000 gp|
+|Gargantuan|6,000 gp|
+|Colossal|8,000 gp|
 
 > _Trompe l'Oeil_ **CL** varies (equal to the trompe l'oeil's HD); **Price** varies (100 gp per HD
 > plus cost of painting)

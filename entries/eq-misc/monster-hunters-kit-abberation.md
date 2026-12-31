@@ -1,7 +1,7 @@
 +++
 id = "ref/eq-misc/monster-hunters-kit-abberation"
 kind = "item"
-title = "Monster hunter's kit (abberation)"
+title = "Monster hunter's kit (aberration)"
 source_ids = ["monster-hunters-handbook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "monster_hunters_kit_abberation", path = "json/equipment_misc2.json" },

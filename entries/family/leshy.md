@@ -61,10 +61,13 @@ Growing a leshy body takes 2 weeks per Hit Die, during which the nascent form mu
 fertilized, watered as needed, and kept safe from harm. During this period of growth, certain rare
 nutrients and fertilizer must be used to prime the leshy's transformation from a normal plant into a
 sentient one - the cost of these components varies according to the leshy, but is never less than
-1,000 gp. The cultivator must make a successful Knowledge check at this time (usually a
+500 gp. The cultivator must make a successful Knowledge check at this time (usually a
 [Knowledge (nature)](ref/skill/knowledge-nature) check) in order for the plant body to be properly
 formed - the exact check as well as the required DC varies according to the leshy. If the check
 fails, the plant withers and dies and the cultivator must begin anew.
+
+_Sources differ on the minimum component cost: the book prints 500 gp, the Archives of Nethys 1,000
+gp._
 
 If, on the other hand, the skill check is successful, the cultivator must then step in and perform a
 24-hour ritual within a day of the leshy's cultivation. During this ritual, the cultivator must cast

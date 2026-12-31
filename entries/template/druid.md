@@ -43,10 +43,14 @@ XP for defeating it as if it was not an animal companion.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |1-3|2|1|-|-|-|-|-|-|-|-|
 |4-6|2|2|1|-|-|-|-|-|-|-|
-|7-9|-|2|2|1|-|-|-|-|-|-|
-|10-12|-|-|2|2|1|-|-|-|-|-|
-|13-15|-|-|-|2|2|1|-|-|-|-|
-|16-18|-|-|-|-|2|2|1|-|-|-|
-|19-21|-|-|-|-|-|2|2|1|-|-|
-|22-24|-|-|-|-|-|-|2|2|1|-|
-|25+|-|-|-|-|-|-|-|2|2|1|
+|7-9|‡|2|2|1|-|-|-|-|-|-|
+|10-12|‡|‡|2|2|1|-|-|-|-|-|
+|13-15|‡|‡|‡|2|2|1|-|-|-|-|
+|16-18|‡|‡|‡|‡|2|2|1|-|-|-|
+|19-21|‡|‡|‡|‡|‡|2|2|1|-|-|
+|22-24|‡|‡|‡|‡|‡|‡|2|2|1|-|
+|25+|‡|‡|‡|‡|‡|‡|‡|2|2|1|
+
+‡ These templates grant spells for only the three highest spell levels the creature has access to.
+If the creature casts all of the spells of its higher levels, you can keep the combat challenging by
+adding lower-level spells, marked ‡, but no more than two for any given spell level.

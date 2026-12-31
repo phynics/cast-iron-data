@@ -48,7 +48,7 @@ creator.
 > **Mind Thrust (Sp):** An enlightened construct can use _mind thrust_ as a
 > [spell-like ability](ref/umr/spell-like-abilities) a number of times per day equal to 2 + the
 > enlightened construct's Intelligence modifier. The version of _mind thrust_ available to an
-> enlightened construct is determined by its Hit Dice: HD Spell
+> enlightened construct is determined by its Hit Dice:
 >
 > |HD|Spell|
 > | --- | --- |
