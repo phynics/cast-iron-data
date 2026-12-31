@@ -27,8 +27,8 @@ Capacity: 50
 Usage: 1 charge
 Type: two-handed ranged
 Proficiency: exotic (heavy weaponry)
-Damage: Special (small), Special (medium)
-Damage Type: Special
+Damage: 2d6 (small), 3d6 (medium)
+Damage Type: Force
 Critical: ×2
 Range: 300 ft.
 :::
