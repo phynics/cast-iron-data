@@ -42,9 +42,9 @@ crafters and fight renegade constructs with unrivaled expertise.
 A keeper of constructs' attacks are divinely guided to pierce the defenses of constructs. The keeper
 of constructs treats her weapons as [adamantine](ref/eq-material/adamantine) for the purpose of
 overcoming [damage reduction](ref/rule/damage-reduction) when attacking constructs. At 8th level,
-she ignores the first 5 points of DR or [hardness](ref/rule/breaking-things#sec-smashing-an-object)
-when attacking constructs. At 16th level, she ignores the first 10 points of DR or
-[hardness](ref/rule/breaking-things#sec-smashing-an-object) when attacking constructs.
+she ignores the first 5 points of DR or [hardness](ref/umr/hardness) when attacking constructs. At
+16th level, she ignores the first 10 points of DR or [hardness](ref/umr/hardness) when attacking
+constructs.
 
 This replaces the inquisitor's domain.
 

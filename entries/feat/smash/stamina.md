@@ -15,5 +15,5 @@ kind = "none"
 +++
 
 When attempting a sunder combat maneuver or making an attack against a construct that has a
-[hardness](ref/rule/breaking-things#sec-smashing-an-object), you can spend 5 stamina points to
-ignore the first 10 points of the target's hardness.
+[hardness](ref/umr/hardness), you can spend 5 stamina points to ignore the first 10 points of the
+target's hardness.

@@ -112,12 +112,13 @@ the [wounding](ref/magic-enh/wounding) special ability) and ability damage from
 [blood drain](ref/umr/blood-drain).
 
 **Fortified Flesh (Ex):** At 3rd level, the flesh of a living monolith takes on the
-[hardness](ref/umr/hardness) of stone. A living monolith gains DR 1/- and 10% immunity to critical
-hits and sneak attacks (as if wearing [fortification](ref/magic-enh/fortification) armor). At 5th
-level and again at 8th level, this DR increases by 1 and the immunity to critical hits increases by
-10%. When a living monolith uses his soul stone to increase his size, these defenses temporarily
-increase by an additional 1 and 10%, respectively. At 5th level, a living monolith becomes immune to
-all diseases, including supernatural and magical diseases (such as mummy rot).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of stone. A living monolith gains DR 1/-
+and 10% immunity to critical hits and sneak attacks (as if wearing
+[fortification](ref/magic-enh/fortification) armor). At 5th level and again at 8th level, this DR
+increases by 1 and the immunity to critical hits increases by 10%. When a living monolith uses his
+soul stone to increase his size, these defenses temporarily increase by an additional 1 and 10%,
+respectively. At 5th level, a living monolith becomes immune to all diseases, including supernatural
+and magical diseases (such as mummy rot).
 
 **Stability (Ex):** At 4th level, a living monolith becomes exceptionally stable on his feet,
 gaining a +4 bonus to his CMD when he resists a bull rush or trip attempt while standing on the
