@@ -150,6 +150,13 @@ level) that equals or exceeds the familiar's spell resistance.
 If the master is 13th level or higher, he may scry on his familiar (as if casting the
 _[scrying](ref/spell/scrying)_ spell) once per day.
 
+### Familiar Feats
+
+Feats that are meant for familiars can be switched out for a familiar's default feats (as listed in
+the familiar's statistics) if the familiar meets the prerequisites. Such feat replacements must be
+made when the PC first acquires a new familiar, and - like all new feats from supplemental sources -
+the new feats should be approved by the GM before being integrated into play.
+
 ### Archetypes
 
 Some nonstandard familiars also alter or replace these common features; such familiars can't take

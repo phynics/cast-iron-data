@@ -45,3 +45,8 @@ saves
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [ethereal jaunt](ref/spell/ethereal-jaunt), creator must have 13 ranks in Craft (alchemy)
 Cost: 3,000 gp
 :::
+
+Charging necrotoxins with this power requires special rituals, reagents from undead creatures, and
+the channeling of negative energy during the brewing process. Because of the temperamental nature of
+the creation process, the DCs of Craft (alchemy) checks to brew a necrotoxin are equal to its
+Fortitude DC + 5.
