@@ -212,7 +212,7 @@ having been judged guilty.
 
 ### Determining Alignment
 
-|CPs:|1-2|3-4|5-6|
+|CPs:|1-3|4-6|7-9|
 | --- | --- | --- | --- |
 |**Track 1:**|Good|Neutral|Evil|
 |**Track 2:**|Lawful|Neutral|Chaotic|

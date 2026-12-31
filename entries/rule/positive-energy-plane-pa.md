@@ -22,7 +22,7 @@ kind = "none"
 
 ### Traits
 
-**Gravity** subjective directive\
+**Gravity** subjective directional\
 **Time** normal\
 **Realm** unbounded\
 **Structural** lasting (although there is little on this plane to alter)\

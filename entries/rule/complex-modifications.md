@@ -284,7 +284,7 @@ known and most common runes used by construct crafters.
 
 |Type|Cost|Requirements|CR Increase|
 | --- | --- | --- | --- |
-|Complex|3,570 gp|[Craft Construct](ref/feat/craft-construct), [fireball](ref/spell/fireball)|+1|
+|Complex|3,750 gp|[Craft Construct](ref/feat/craft-construct), [fireball](ref/spell/fireball)|+1|
 
 This modification causes a construct to explode in a shower of razor-sharp scrap and debris when it
 is reduced to 0 or fewer hit points. All creatures within a 10-foot [burst](ref/misc/burst) of the

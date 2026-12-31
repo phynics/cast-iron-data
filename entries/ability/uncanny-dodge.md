@@ -18,7 +18,7 @@ summary = { text = "Cannot be caught flat-footed. Keeps Dex to AC against invisi
 
 A character with this ability can react to danger before their senses would normally allow them to
 do so. They cannot be caught [flat-footed](ref/rule/flat-footed), nor do they lose their Dexterity
-bonus to AC if the attacker is invisible. They still loses their Dexterity bonus to AC if
+bonus to AC if the attacker is invisible. They still lose their Dexterity bonus to AC if
 immobilized, or if an opponent successfully uses the [feint](ref/rule/feint) action against them.
 
 This ability is gained at 2nd level by the [bloodrager](ref/class/bloodrager),

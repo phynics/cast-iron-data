@@ -19,5 +19,3 @@ kind = "none"
 Necromancy spells manipulate the power of death, unlife, and the life force. Spells involving
 [undead](ref/type/undead) creatures make up a large part of this school.
 [Haunted](ref/spelldef/haunted) is a subschool of necromancy.
-
-Find all Necromancy spells here (317 spells).

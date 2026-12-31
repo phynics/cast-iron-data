@@ -24,7 +24,7 @@ kind = "none"
 
 **Gravity** normal\
 **Time** flowing (1 day = 1 hour)\
-**Realm** immeasurable\
+**Realm** finite\
 **Structural** static (1 hour)\
 **Essence** mixed\
 **Alignment** mildly neutral-aligned\

@@ -19,11 +19,12 @@ possible, establish the essence of your personality by thinking of two quirks an
 specific attributes of your personality or psyche: character traits, compulsions, eccentricities, or
 uncommon physical features. These shouldn't be commonplace or mundane. "Tall" is a poor one, but
 "too big for my body" could be great. "Charismatic" is weak, but "flirts with nearly everybody I
-meet" is specific and actionable. "Homebody" is not as good a quirk as "Tall"
+meet" is specific and actionable. "Homebody" is not as good a quirk as "feels tired, uncomfortable,
+and hungry away from home."
 
 Add a flaw the same way. Instead of merely being "arrogant," maybe you "believe I'm smarter than
 anyone I know." Perhaps you're not so much "proud" as "afraid of being wrong and looking stupid."
-Rather than "greedy," you may be "arrogant,"
+Rather than "greedy," you may be "terrified of dying poor and hungry."
 
 When you choose an attribute or trait to use as a quirk or flaw, you can dig deeper into the concept
 by asking yourself how and why. If you're shy, how shy are you? So shy that you can never look

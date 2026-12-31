@@ -30,7 +30,8 @@ minotaurs and medusas), others are completely new creatures that do not have a n
 - Natural armor increase equal to its mythic rank.
 - Additional hit points per mythic rank, based on the type of Hit Dice it has (d6, d8, and so on).
 - DR 5/epic if the creature has at least 5 Hit Dice. If the creature already had DR, it adds epic to
-  the qualities needed to bypass that reduction.
+  the qualities needed to bypass that reduction. Sources differ on Hit Dice: Mythic Adventures gives
+  DR 10/epic to a creature with 11 or more Hit Dice.
 - [Spell resistance](ref/rule/spell-resistance) increase (if it has spell resistance) equal to its
   mythic rank.
 - Ability score increases, depending on its mythic rank.
