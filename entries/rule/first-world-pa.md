@@ -22,7 +22,7 @@ kind = "none"
 
 ### Traits
 
-**Gravity** none\
+**Gravity** normal\
 **Time** erratic\
 **Realm** immeasurable\
 **Structural** morphic (see text)\

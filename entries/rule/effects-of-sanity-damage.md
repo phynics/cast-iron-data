@@ -51,7 +51,7 @@ to take sanity damage.
 |The first time a character encounters a gruesome scene of death|12|1d6 sanity damage|1 sanity damage|
 |The first time a character encounters a horrifying creature\*|10 + CR of the creature|Sanity damage equal to 1/2 the creature's CR|Sanity damage equal to 1/4 the creature's CR|
 |Each time a character encounters a [qlippoth](ref/subtype/qlippoth) or other creature with a particularly horrific appearance|10 + CR of the creature|Sanity damage equal to the creature's CR|Sanity damage equal to 1/2 the creature's CR|
-|Each time a character encounters a [Great Old One](ref/family/great-old-one)|15 + CR of the creature|Sanity Damage equal to double the creature's CR|Sanity damage qual to the creature's CR|
+|Each time a character encounters a [Great Old One](ref/family/great-old-one)|15 + CR of the creature|Sanity Damage equal to double the creature's CR|Sanity damage equal to the creature's CR|
 
 \* Horrifying creatures are typically aberrations, evil or chaotic outsiders, and undead. "Each
 time" could mean the first time for each creature type, or each time a creature encounters a new

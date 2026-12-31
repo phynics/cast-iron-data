@@ -39,10 +39,14 @@ gaining two spell slots for every spell level known; **Ability Scores** +4 Chari
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |1-4|2|1|-|-|-|-|-|-|-|-|
 |5-7|2|2|1|-|-|-|-|-|-|-|
-|8-10|-|2|2|1|-|-|-|-|-|-|
-|11-13|-|-|2|2|1|-|-|-|-|-|
-|14-16|-|-|-|2|2|1|-|-|-|-|
-|17-19|-|-|-|-|2|2|1|-|-|-|
-|20-22|-|-|-|-|-|2|2|1|-|-|
-|23-25|-|-|-|-|-|-|2|2|1|-|
-|26+|-|-|-|-|-|-|-|2|2|1|
+|8-10|‡|2|2|1|-|-|-|-|-|-|
+|11-13|‡|‡|2|2|1|-|-|-|-|-|
+|14-16|‡|‡|‡|2|2|1|-|-|-|-|
+|17-19|‡|‡|‡|‡|2|2|1|-|-|-|
+|20-22|‡|‡|‡|‡|‡|2|2|1|-|-|
+|23-25|‡|‡|‡|‡|‡|‡|2|2|1|-|
+|26+|‡|‡|‡|‡|‡|‡|‡|2|2|1|
+
+‡ These templates grant spells for only the three highest spell levels the creature has access to.
+If the creature casts all of the spells of its higher levels, you can keep the combat challenging by
+adding lower-level spells, marked ‡, but no more than two for any given spell level.

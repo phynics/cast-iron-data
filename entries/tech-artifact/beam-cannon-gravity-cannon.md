@@ -51,6 +51,9 @@ gravity cannon to move a sphere so created (at a speed of 30 feet, up to a range
 as a move action - every round during which you move a sphere in this way consumes 1 charge from the
 gravity cannon, but also maintains the moved sphere's duration for an additional round.
 
+Sources differ on damage: the book prints 2d6 (Small) or 3d6 (Medium) force damage, the Archives of
+Nethys "Special".
+
 In addition to the typical firing modes for a beam cannon, a gravity cannon can be fired on a
 sustained setting. When used in this mode, the gravity cannon can be used to move and manipulate
 objects from a distance, similar to the sustained force or combat maneuver versions of a

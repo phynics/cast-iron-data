@@ -81,7 +81,7 @@ All walls in the room are built with **lesser secrecy runes**, as described belo
 **Benefit:** Prevents eavesdropping and divinations of 5th level or lower from being used to spy on
 the room
 
-**Create:** 60 Goods, 30 Labor, 152 Magic (16800 gp)
+**Create:** 60 Goods, 20 Labor, 152 Magic (16800 gp)
 
 **Time:** 30 days
 

@@ -21,6 +21,7 @@ _The front cover of this tome is as black as night, while the back cover is ivor
 eye-shaped symbol graces both covers._
 
 ::: statblock
+Opposition: Enchantment, necromancy
 Value: 1,940 gp (2,200 gp with the preparation ritual)
 :::
 

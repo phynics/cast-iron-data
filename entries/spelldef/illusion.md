@@ -23,8 +23,6 @@ Illusion has five subschools: [Figment](ref/spelldef/figment), [Glamer](ref/spel
 [Pattern](ref/spelldef/pattern), [Phantasm](ref/spelldef/phantasm), and
 [Shadow](ref/spelldef/shadow-subschool).
 
-Find all Illusion spells here (222 spells).
-
 **Saving Throws and Illusions (Disbelief):** Creatures encountering an illusion usually do not
 receive saving throws to recognize it as illusory until they study it carefully or interact with it
 in some fashion.

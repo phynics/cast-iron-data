@@ -22,7 +22,7 @@ Applying this template to a summoned creature requires the feat
 [Versatile Summon Monster](ref/feat/versatile-summon-monster) or
 [Versatile Summon Nature's Ally](ref/feat/versatile-summon-natures-ally).
 
-Aqueous creatures are native denizens of the Elemental Planes of Water, and they move with a unique
+Aqueous creatures are native denizens of the Elemental Plane of Water, and they move with a unique
 grace underwater. This template can be applied only to a non-outsider that has none of the following
 subtypes: air, cold, earth, fire, or water. An aqueous creature's CR increases by 1 only if the base
 creature has 5 or more HD.

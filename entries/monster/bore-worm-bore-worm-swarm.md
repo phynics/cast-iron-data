@@ -114,7 +114,7 @@ Bore worms, like many other vermin, provide a necessary function of the natural 
 down rotting plants and animals to form rich loam for farmlands. Their fear-inducing bite can cause
 the stouthearted to lose faith, with the mere threat of them sometimes enough to coerce information
 out of a torturer's victim. Bore worms are edible and easily killed with water, though the taste
-varies from "chicken" to "chicken"
+varies from "chicken" to "sweaty feet."
 
 In their juvenile stage, bore worms congregate in an undulating morass of sticky slime. At this
 stage, they can be prevented from growing into their next stage simply by providing them with a

@@ -24,7 +24,7 @@ Type: Disease (Bite-injury)
 Save: Fortitude DC 12
 Onset: 1 hour
 Frequency: 1/day
-Effect: 1d3 Dex and 1d3 Con damage
+Effect: 1d2 Dex and 1d2 Con damage
 Cure: 2 consecutive saves
 :::
 

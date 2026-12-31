@@ -115,7 +115,7 @@ cumulative number of [spell-like abilities](ref/umr/spell-like-abilities) depend
 Unless otherwise noted, an ability is usable once per day. Caster level equals the creature's HD (or
 the caster level of the base creature's spell-like abilities, whichever is higher).
 
-|d20|Spell-Like Abilities|
+|HD|Spell-Like Abilities|
 | --- | --- |
 |1-2|[Dancing lights](ref/spell/dancing-lights) 3/day, [faerie fire](ref/spell/faerie-fire)|
 |3-4|[Entangle](ref/spell/entangle), [glitterdust](ref/spell/glitterdust)|

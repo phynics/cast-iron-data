@@ -18,7 +18,7 @@ kind = "none"
 | --- | --- |
 |01-25|Clueless adventurer|
 |26-30|Roll on the [Shop Events](ref/rule/shop-events) table|
-|31-35|[Magical Academy Events](ref/rule/magical-academy-events) table|
+|31-35|Roll on the [Magical Academy Events](ref/rule/magical-academy-events) table|
 |36-50|Unexpected magic|
 |51-70|Burglary|
 |71-100|Concerned citizens|

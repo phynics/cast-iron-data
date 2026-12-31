@@ -47,11 +47,11 @@ The [Drakerider](ref/arc-cavalier/drakerider) cavalier archetype,
 |8th|6|+6|+5|24|3|-|
 |9th|7|+7|+5|27|4|Natural armor, size increase|
 |10th|8|+8|+6|30|4|Ability score increase|
-|11th|9|+9|+6|34|5|Drake power|
+|11th|9|+9|+6|33|5|Drake power|
 |12th|9|+9|+6|36|5|Natural armor|
 |13th|10|+10|+7|39|5|Size increase|
 |14th|11|+11|+7|42|6|-|
-|15th|12|+12|+8|45|6|Ability score increase, drake power|
+|15th|12|+12|+8|45|6|Ability score increase, drake power, natural armor|
 |16th|12|+12|+8|48|6|-|
 |17th|13|+13|+8|51|7|Size increase|
 |18th|14|+14|+9|54|7|Natural armor|

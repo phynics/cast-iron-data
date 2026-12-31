@@ -54,5 +54,6 @@ or a shield bonus on Knowledge checks.
 |Size|Ability scores, attacks, AC|-|[Enlarge person](ref/spell/enlarge-person)|
 
 \* Spells and magic items should never grant dodge bonuses because dodge bonuses always stack, and
-it would be a simple matter achieving that AC using the armor, deflection, enhancement, and natural
-armor bonuses in the game.
+it would be a simple matter to stack various low-power items or spells with small dodge bonuses and
+get an incredibly high Armor Class more cheaply than by achieving that AC using the armor,
+deflection, enhancement, and natural armor bonuses in the game.

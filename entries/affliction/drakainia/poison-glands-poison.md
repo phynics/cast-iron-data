@@ -19,6 +19,7 @@ kind = "none"
 ::: statblock
 Type: Poison (Contact-injury)
 Save: Fortitude 10 + 1/2 the creature's HD + its Con modifier
+Frequency: 1/round for 6 rounds
 Effect: Constitution damage 1d3
 Cure: 1 save
 :::

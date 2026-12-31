@@ -49,14 +49,14 @@ ranks.
 **Senses:** The creature gains [all-around vision](ref/umr/all-around-vision) and
 [low-light vision](ref/rule/low-light-vision).
 
-**AC:** A child of Yog-Sothoth has either a natural armor bonus for every 2 Hit Dice it has or the
-base creature's natural armor bonus, whichever of the two leads to a higher result.
+**AC:** A child of Yog-Sothoth has either a +1 natural armor bonus for every 2 Hit Dice it has or
+the base creature's natural armor bonus, whichever of the two leads to a higher result.
 
 **Hit Dice:** Change the creature's racial Hit Dice to d8s. All Hit Dice derived from class levels
 remain unchanged.
 
 **Defensive Abilities:** A child of Yog-Sothoth gains cold resistance 10 and fire resistance 10. It
-has [spell resistance](ref/rule/spell-resistance) equal to its CR 11, and has a racial bonus on
+has [spell resistance](ref/rule/spell-resistance) equal to its CR + 11, and has a +4 racial bonus on
 saving throws against mind-affecting effects. A child of Yog-Sothoth is immune to disease and
 poison.
 
@@ -88,7 +88,7 @@ creature of the child's size (1d6 points of damage for a Medium child).
 >
 > **Stench (Su):** A child of Yog-Sothoth always exudes an unpleasant scent. As a swift action, the
 > child can intensify this scent, causing it to become truly nauseating. All living creatures within
-> 30 feet must succeed at a Fortitude saving throw (DC = 10 1/2 the child's HD the child's
+> 30 feet must succeed at a Fortitude saving throw (DC = 10 + 1/2 the child's HD + the child's
 > Constitution modifier) or become [nauseated](ref/misc/nauseated) for 1 round. The child can exude
 > this nauseating stench for a number of rounds per day equal to its total Hit Dice, but these
 > rounds need not be consecutive. Each round the child wishes to maintain the stench, it must use a
@@ -96,7 +96,7 @@ creature of the child's size (1d6 points of damage for a Medium child).
 
 **Special Qualities:** A child of Yog-Sothoth gains the following special qualities.
 
-> **Conceal Features:** A child of Yog-Sothoth gains a racial bonus on checks to
+> **Conceal Features:** A child of Yog-Sothoth gains a +8 racial bonus on checks to
 > [disguise](ref/skill/disguise) itself as a typical member of the base creature's species (although
 > it always appears as a particularly sizable member of that race) if it takes the time to don
 > clothing or armor to hide its monstrous qualities. When it does so, it loses access to all-around
@@ -112,17 +112,17 @@ creature of the child's size (1d6 points of damage for a Medium child).
 **Weaknesses:** A child of Yog-Sothoth gains the following weakness.
 
 > **Loathed:** Children of Yog-Sothoth are loathed by [animals](ref/type/animal) and
-> [psychopomps](ref/family/psychopomp). Both types of creatures gain a bonus on
+> [psychopomps](ref/family/psychopomp). Both types of creatures gain a +4 bonus on
 > [Perception](ref/skill/perception) checks and [Sense Motive](ref/skill/sense-motive) checks
-> against a child of Yog-Sothoth, and receive a morale bonus on attack rolls and weapon damage rolls
-> against such targets.
+> against a child of Yog-Sothoth, and receive a +2 morale bonus on attack rolls and weapon damage
+> rolls against such targets.
 
-**Ability Scores:** Str, Con, Int, Cha -2.
+**Ability Scores:** Str +2, Con +4, Int +4, Cha -2.
 
 **Feats:** A child of Yog-Sothoth gains [Toughness](ref/feat/toughness) as a bonus feat.
 
-**Skills:** A child of Yog-Sothoth gains a racial bonus on Disguise checks to appear as a typical
+**Skills:** A child of Yog-Sothoth gains a +8 racial bonus on Disguise checks to appear as a typical
 specimen of the base creature when it is using its conceal features ability. All
 [Knowledge](ref/skill/knowledge-all) skills and [Spellcraft](ref/skill/spellcraft) are class skills
-for a child of Yog-Sothoth; a child of Yog-Sothoth gains a racial bonus on
+for a child of Yog-Sothoth; a child of Yog-Sothoth gains a +4 racial bonus on
 [Knowledge (arcana)](ref/skill/knowledge-arcana) and Spellcraft checks.

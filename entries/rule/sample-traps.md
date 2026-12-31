@@ -57,7 +57,7 @@ challenge the player characters. Traps marked with an asterisk (\*) are
 |[Chamber of Blades Trap](ref/trap/chamber-of-blades-trap)|10|mechanical|25|20|
 |[Energy Drain Trap](ref/trap/energy-drain-trap)|10|magic|34|34|
 |[Cone of Cold Trap](ref/trap/cone-of-cold-trap)|11|magic|30|30|
-|[Crushing Cage Tarp](ref/trap/crushing-cage-tarp)|11|mechanical|29|30|
+|[Crushing Cage Trap](ref/trap/crushing-cage-tarp)|11|mechanical|29|30|
 |[Poisoned Pit Trap](ref/trap/poisoned-pit-trap)|12|mechanical|25|20|
 |[Maximized Fireball Trap](ref/trap/maximized-fireball-trap)|13|magic|31|31|
 |[Harm Trap](ref/trap/harm-trap)|14|magic|31|31|

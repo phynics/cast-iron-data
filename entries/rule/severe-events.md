@@ -70,7 +70,7 @@ the tornado, dealing 1d6 points of falling damage per 10 feet that the creature 
 and larger creatures take the 8d8 points of damage but are not moved by the tornado. A tornado moves
 at a speed of 40 feet, though the direction it moves is entirely unpredictable - you can determine
 the direction randomly each round. Tornados typically last for 3d6 minutes, but some can swirl for
-up to an hour.z
+up to an hour.
 
 While most tornados are created by thunderstorms, some smaller tornados (typically with a 5- to
 10-foot-burst radius, with no outer radius) can be created in areas of wildfire (firenados), snow

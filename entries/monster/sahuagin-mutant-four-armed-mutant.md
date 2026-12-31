@@ -96,7 +96,7 @@ fighting with multiple weapons, and treats claws as primary attacks even when al
 
 **Speak with Sharks (Su)** A four-armed sahuagin can communicate telepathically with sharks to a
 distance of 150 feet. This communication is limited to simple concepts, such as "come here," "defend
-me," or "come here,"
+me," or "attack this target."
 
 ### Description
 

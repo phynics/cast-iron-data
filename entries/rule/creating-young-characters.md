@@ -51,7 +51,7 @@ more valuable than they originally appeared when the campaign started.
 
 ### Table 3-9: Random Young Starting Ages
 
-|Race|Youth^[1](ref/rule/creating-young-characters#footnote-1)^|Aristocraft, Commoner, Expert|Adept, Warrior|Adulthood^[2](ref/rule/creating-young-characters#footnote-2)^|
+|Race|Youth^[1](ref/rule/creating-young-characters#footnote-1)^|Aristocrat, Commoner, Expert|Adept, Warrior|Adulthood^[2](ref/rule/creating-young-characters#footnote-2)^|
 | --- | --- | --- | --- | --- |
 |Human|8 years|+1d6|+2d3|15 years|
 |Dwarf|20 years|+2d6|+4d4|40 years|

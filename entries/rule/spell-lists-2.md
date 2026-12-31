@@ -117,7 +117,7 @@ the monster gains cold immunity.
 
 |CR Band|Primary Spells|Secondary Spells|
 | --- | --- | --- |
-|0-3|[Alarm](ref/spell/alarm), [magic circle against chaos/evil/good/law](ref/spell/magic-circle-against-chaos-evil-good-law)|[Expeditious retreat](ref/spell/expeditious-retreat), [true strike](ref/spell/true-strike)|
+|0-3|[Alarm](ref/spell/alarm), [protection from chaos/evil/good/law](ref/spell/protection-from-chaos-evil-good-law)|[Expeditious retreat](ref/spell/expeditious-retreat), [true strike](ref/spell/true-strike)|
 |4-7|[Displacement](ref/spell/displacement), [protection from energy](ref/spell/protection-from-energy)|[Blur](ref/spell/blur), [good hope](ref/spell/good-hope)|
 |8-11|[Break enchantment](ref/spell/break-enchantment), [debilitating portent](ref/spell/debilitating-portent)|[Divination](ref/spell/divination), [freedom of movement](ref/spell/freedom-of-movement)|
 |12-15|[Quickened](ref/feat/quicken-spell) _[displacement](ref/spell/displacement),_ [jolting portent](ref/spell/jolting-portent)|[Mislead](ref/spell/mislead), [spell turning](ref/spell/spell-turning)|

@@ -88,7 +88,7 @@ kind = "none"
 > 1. **Dehydrating Strike (Su)** Once per day as a swift action, when you deal damage to a creature,
 >   that creature must attempt a Fortitude save (DC = 10 + half your Hit Dice + your Constitution
 >   modifier) to avoid becoming instantly and painfully dehydrated. If the victim fails this save,
->   it takes 1d10 points of Strength damage, is [stunned](ref/misc/stunned) for 1 round, and is then
+>   it takes 1d10 points of Strength drain, is [stunned](ref/misc/stunned) for 1 round, and is then
 >   [staggered](ref/misc/staggered) for 1d4 rounds. On a successful save, the victim is instead
 >   staggered for 1 round.
 >

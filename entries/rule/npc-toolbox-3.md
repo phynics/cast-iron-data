@@ -19,7 +19,7 @@ kind = "none"
 To pick an option randomly, roll 1d6 to pick a column, then pick a row using 1d4 and 1d12, rerolling
 a 12 if it comes up.
 
-|Row 1d4|Row 1d11|Column 1|Column 2|Column 3|Column 4|Column 5|Column 6|
+|Row 1d4|Row 1d12|Column 1|Column 2|Column 3|Column 4|Column 5|Column 6|
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |1|1|Acrobat|Actor|Alchemist|Almoner|Ambassador|Animal Keeper|
 |1|2|Animal Trainer|Apothecary|Appraiser|Archer|Architect|Armorer|
