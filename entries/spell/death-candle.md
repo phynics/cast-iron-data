@@ -35,7 +35,7 @@ range = "touch"
 effects = [
   { label = "Target", value = "living creature touched" },
 ]
-duration = "instantaneous/1 round per hd of subject; see text"
+duration = "instantaneous/1 round per HD of subject; see text"
 saving_throw = "Fortitude negates"
 spell_resistance = "yes"
 +++
@@ -48,7 +48,7 @@ Level: 1: Antipaladin\
 Casting time: 1 round
 Components: V, S
 Range: touch
-Duration: instantaneous/1 round per hd of subject; see text
+Duration: instantaneous/1 round per HD of subject; see text
 Saving throw: Fortitude negates
 Spell resistance: yes
 Target: living creature touched

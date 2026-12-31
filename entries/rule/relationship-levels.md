@@ -21,7 +21,7 @@ NPC's relationship with you progresses to a new level.
 |Relationship Score|Relationship Level|
 | --- | --- |
 |5 or lower|Association|
-|06-11|Friendship/Competition|
+|6-11|Friendship/Competition|
 |12-30|Fellowship/Rivalry|
 |31 or higher|Devotion/Enmity|
 

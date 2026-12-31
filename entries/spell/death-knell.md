@@ -30,7 +30,7 @@ range = "touch"
 effects = [
   { label = "Target", value = "living creature touched" },
 ]
-duration = "instantaneous/10 minutes per hd of subject; see text"
+duration = "instantaneous/10 minutes per HD of subject; see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 summary = { text = "Kills dying creature; you gain 1d8 temporary hp, +2 to Str, and +1 caster level.", publication = "core-rulebook", page = "226" }
@@ -44,7 +44,7 @@ Level: 1: Antipaladin\
 Casting time: 1 standard action
 Components: V, S
 Range: touch
-Duration: instantaneous/10 minutes per hd of subject; see text
+Duration: instantaneous/10 minutes per HD of subject; see text
 Saving throw: Will negates
 Spell resistance: yes
 Target: living creature touched

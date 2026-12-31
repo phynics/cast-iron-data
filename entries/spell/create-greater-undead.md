@@ -52,7 +52,7 @@ Descriptors: evil
 :::
 
 This spell functions like [create undead](ref/spell/create-undead), except that you can create more
-powerful and intelligent sorts of undead: shadows, wraiths, spectres, and devourers. The type or
+powerful and intelligent sorts of undead: [shadows](ref/monster/shadow), [wraiths](ref/monster/wraith), [spectres](ref/monster/spectre), and [devourers](ref/monster/devourer). The type or
 types of undead created is based on caster level, as shown below.
 
 |Caster Level|Undead Created|

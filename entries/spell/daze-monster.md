@@ -61,5 +61,5 @@ Subschool: compulsion
 Descriptors: mind-affecting
 :::
 
-This spell functions like [daze](ref/spell/daze), but can affect any one living creature of any
+This spell functions like [daze](ref/spell/daze), but it can affect any one living creature of any
 type. Creatures of 7 or more HD are not affected.
