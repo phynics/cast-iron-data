@@ -49,3 +49,25 @@ converts the stolen energy into positive or negative energy, as appropriate for 
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cure moderate wounds](ref/spell/cure-moderate-wounds), [inflict moderate wounds](ref/spell/inflict-moderate-wounds), [vampiric touch](ref/spell/vampiric-touch)
 Cost: +1 bonus
 :::
+
+## Vampiric (Weapon Master's Handbook)
+
+::: statblock
+Aura: moderate conjuration
+CL: 8th
+Price: +2 bonus
+Weight: -
+:::
+
+This special ability can be placed only on melee weapons. Often decorated with the symbol of Nethys,
+a vampiric weapon steals a bit of the life force of any living creature it strikes. Three times per
+day, when the wielder strikes a foe with a vampiric weapon, she can will it to give her a fragment
+of the stolen life force as a swift action. She regains a number of hit points equal to 2d6 or the
+amount of damage dealt by the attack, whichever is less.
+
+### Construction
+
+::: statblock
+Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [vampiric touch](ref/spell/vampiric-touch)
+Cost: +2 bonus
+:::

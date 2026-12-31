@@ -42,3 +42,26 @@ next turn. This ability can be applied only to medium armor.
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [resistance](ref/spell/resistance)
 Cost: +1 bonus
 :::
+
+## Balanced (Ultimate Equipment)
+
+::: statblock
+Aura: faint transmutation
+CL: 5th
+Slot: armor quality
+Price: +1 bonus
+Weight: -
+:::
+
+This armor pushes back against anything that threatens to knock its wearer to the ground. The wearer
+gains a +4 bonus to his Combat Maneuver Defense against combat maneuvers made to overrun or trip and
+on [Acrobatics](ref/skill/acrobatics) check made to maintain balance. Dropping prone while wearing
+balanced armor is a move action instead of a free action. The balanced ability can be applied to
+light or medium armors, but not heavy armors or shields.
+
+### Construction
+
+::: statblock
+Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [cat's grace](ref/spell/cats-grace)
+Cost: +1 bonus
+:::
