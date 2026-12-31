@@ -19,8 +19,8 @@ group = "ranger-trap"
 
 ::: statblock
 Type: mechanical or magical
-Perception: DC 10 + 1/2 Ranger level + Wisdom bonus (-2 if mechanical)
-Disable Device: DC 10 + 1/2 Ranger level + Wisdom bonus (-2 if mechanical)
+Perception: DC 10 + 1/2 character level + Wisdom bonus (-2 if mechanical)
+Disable Device: DC 10 + 1/2 character level + Wisdom bonus (-2 if mechanical)
 Trigger: location
 Reset: none
 :::
@@ -30,3 +30,5 @@ in fire, filling all squares adjacent to the trap and dealing a number of points
 equal to 1d6 + 1/2 the ranger's level (Reflex negates). If it is an extraordinary trap, the ranger
 must use an explosive material such as [alchemist's fire](ref/eq-weapon/alchemists-fire) when
 setting the trap.
+
+This trap adds to or modifies the effects of another trap: a ranger can add it to any standard ranger trap, at the cost of 1 additional use of the trap ability.
