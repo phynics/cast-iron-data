@@ -25,8 +25,8 @@ Weight: -
 Category: Mounts/Pets
 :::
 
-Some may be purchased already combat-trained at the GM's discretion, and typically cost an
-amount equal to 1-1/2 × the price of the standard animal.
+Some may be purchased already combat-trained at the GM's discretion, and typically cost an amount
+equal to 1-1/2 × the price of the standard animal.
 
 |Animal|Price|
 | --- | --- |
