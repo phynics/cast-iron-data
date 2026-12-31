@@ -18,3 +18,8 @@ ability_type = "Ex"
 
 A rogue with this talent is considered to be [flanking](ref/rule/flanking) any opponent adjacent to
 a stone wall (whether the stone is worked or unworked).
+
+Any character who can take rogue talents, including rogues, shadowdancers, and unchained rogues, and
+who meets the prerequisites can select this talent. Investigators and slayers can also take it as an
+investigator talent or slayer talent. A benefit based on the rogue's level uses the character's
+level in the class that granted the talent.

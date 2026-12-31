@@ -20,3 +20,8 @@ The rogue gains [Improved Trip](ref/feat/improved-trip) as a bonus feat, even if
 the prerequisites. At 6th level, she is treated as if she meets all the prerequisites of
 [Greater Trip](ref/feat/greater-trip) (although she must take the feat as normal to gain its
 benefits).
+
+Any character who can take rogue talents, including rogues, shadowdancers, and unchained rogues, and
+who meets the prerequisites can select this talent. Investigators and slayers can also take it as an
+investigator talent or slayer talent. A benefit based on the rogue's level uses the character's
+level in the class that granted the talent.
