@@ -29,7 +29,7 @@ Price: -
 Weight: -
 :::
 
-This tiny, clear crystal is part of a great otherworldy device that shattered long ago. Alone, the
+This tiny, clear crystal is part of a great otherworldly device that shattered long ago. Alone, the
 splinter - hardly longer than a fingernail - has no power. If brought into contact with another
 splinter, however, both turn the same color. Should these slivers then be inserted into the skin of
 sentient individuals, those bearing the shards can telepathically communicate with any other

@@ -197,7 +197,7 @@ cargo unit of trade goods preserved in the ice along with them. Dead animal rema
 animals have no treasure.
 
 **Horned Herd (CR 8):** **Creatures:** The caravan encounters a herd of elk, musk oxen, or woolly
-rhinoceroses. The caravan can peacefully bypass the herd with a succesful DC 18 Security check. If
+rhinoceroses. The caravan can peacefully bypass the herd with a successful DC 18 Security check. If
 the caravan fails the check by 4 or less, it can wait 1d4 hours for the herd to move on without
 incident. If the caravan fails the check by 5 or more, the herd becomes aggressive and charges it
 (AC 21; hp 100; Attack +11; Damage 10d6). The herd attacks for 1d3 rounds before fleeing.

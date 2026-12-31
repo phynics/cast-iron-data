@@ -25,7 +25,7 @@ CR: 9
 XP: 6,400
 Alignment and area: CE persistent haunt (30-ft. radius)
 Caster Level: 9th
-Notice: Perception DC 20 (to hear teeth scraping againt bone)
+Notice: Perception DC 20 (to hear teeth scraping against bone)
 hp: 40
 Trigger: proximity
 Reset: 1 day

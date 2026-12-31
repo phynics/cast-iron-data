@@ -92,7 +92,7 @@ kind = "none"
 |85-91|[Unholy](ref/magic-enh/unholy)|+2 bonus|
 |92-100|[Wounding](ref/magic-enh/wounding)|+2 bonus|
 
-> _\* Can only be used on a buldgeoning weapon_\
+> _\* Can only be used on a bludgeoning weapon_\
 > _\*\* Can only be used on a piercing or slashing weapon_
 
 |d%|+3 Weapon Special Ability|Base Price Modifier^1^|

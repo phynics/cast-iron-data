@@ -113,7 +113,7 @@ that deals 1d6 points of damage and blinds the target struck for 1d6 rounds. A D
 reduces the damage by half and negates the blinding effect. The save DC is Constitution-based.
 
 **Vortex (Su)** A marid can transform into a vortex of swirling, churning water once every 10
-mintues. This ability functions identically to the whirlwind ability, save that it can only be used
+minutes. This ability functions identically to the whirlwind ability, save that it can only be used
 while the marid is underwater; a marid cannot leave a body of water while in vortex form.
 
 ### Description

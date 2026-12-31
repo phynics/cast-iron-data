@@ -97,7 +97,7 @@ and so on. More specific skills can also be used instead of the listed skill, su
 |Lamp|Blacksmithing or glass|
 |Manacles|Blacksmithing or locks|
 |Masterwork tool|Blacksmithing|
-|Musical instrument|Musical instuments|
+|Musical instrument|Musical instruments|
 |Saddle|Leather|
 |Scroll case|Carpentry or leather|
 |Signet ring|Jewelry|

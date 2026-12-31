@@ -37,7 +37,7 @@ granting a +4 enhancement bonus on all vision-based [Perception](ref/skill/perce
 One in every 10 Vudran Ashak helmets is an [intelligent magical item](ref/rule/intelligent-items),
 having spontaneously manifested such properties after the deaths of heroically devoted former
 wearers. Such helms are lawful good, speak Vudran, and have an ego score of 10. These lingering
-personalities prove noble, knowledgable of Vudra's diverse deities, and actively encourage wearers
+personalities prove noble, knowledgeable of Vudra's diverse deities, and actively encourage wearers
 to defend the holy places of such gods and their devout worshipers. Some might even possess goals
 from their lives that they wish their new wearer to fulfill. Despite any of the helmet's desires,
 though, it possesses no way to compel a wearer other than deactivating or reactivating its magical

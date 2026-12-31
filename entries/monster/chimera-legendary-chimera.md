@@ -84,7 +84,7 @@ Languages: Draconic
 ### Description
 
 Legendary [chimeras](ref/monster/chimera) are among the eldest of their race, the long-lived
-descendents of the initial attempts by Lamashtu to create what eventually became the common chimera.
+descendants of the initial attempts by Lamashtu to create what eventually became the common chimera.
 Relatively few legendary chimeras remain on Golarion, many having been killed over the ages either
 by brave heroes or during their own perilous endeavors. Those legendary chimeras still left are
 shunned and feared by their lesser kin, the common chimeras, and so the great beings reside only in

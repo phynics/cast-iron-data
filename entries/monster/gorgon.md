@@ -97,7 +97,7 @@ Fortitude saves to recover naturally. The save DC is Constitution-based.
 ### Description
 
 Gorgons are magical, foul-tempered creatures-while they might appear to be constructs at first
-glance, beneath their artifical-looking armor plates they are made of flesh and bone. Like
+glance, beneath their artificial-looking armor plates they are made of flesh and bone. Like
 aggressive bulls, they challenge any unfamiliar creature they encounter, often trampling their
 opponent's corpse or shattering its stony remnants until the creature is unrecognizable. The females
 are just as dangerous as the males, and the two sexes appear identical. A typical gorgon stands 6

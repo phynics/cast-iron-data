@@ -238,7 +238,7 @@ November 28)\
 >
 > - Forbidden from using [imbue with spell ability](ref/spell/imbue-with-spell-ability) (or similar
 >   spells that grant spellcasting abilities) on living targets that cannot normally use spells or
->   use [spell-like abilities](ref/umr/spell-like-abilities); it is considered an unworthy sharring
+>   use [spell-like abilities](ref/umr/spell-like-abilities); it is considered an unworthy sharing
 >   of blessed magic.
 
 ## Other Rules

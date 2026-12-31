@@ -556,7 +556,7 @@ through the experiences of those who came before them.
 
 **Modifies or Replaces:** Familiar
 
-**Description:** Mirror witches eschew animal familiars and isntead talk to their patrons via mirror
+**Description:** Mirror witches eschew animal familiars and instead talk to their patrons via mirror
 magic
 
 **Mountain Witch**
@@ -713,7 +713,7 @@ melee, using feats of agility and her prehensile hair to deal extreme damage.
 
 **Modifies or Replaces:** Familiar; Patron; 4th-level Hex
 
-**Description:** The descendents of Baba Yaga rule the frozen realm of Irrisen, and possess a unique
+**Description:** The descendants of Baba Yaga rule the frozen realm of Irrisen, and possess a unique
 power stemming from their otherworldly origin and their ties to cold magic.
 
 **Witch-Watcher**

@@ -54,7 +54,7 @@ Ability Type: Supernatural
 :::
 
 At old age, a black dragon's bite deals an additional 2d6 points of acid damage. An ancient dragon's
-damage increases to 4d6, and a great wrym's to 6d6.
+damage increases to 4d6, and a great wyrm's to 6d6.
 
 ### Charm Reptiles {#charm-reptiles}
 

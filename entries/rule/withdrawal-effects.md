@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/withdrawal-effects"
 kind = "rule"
-title = "Withdrawl Effects"
+title = "Withdrawal Effects"
 source_ids = ["blood-of-the-night"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "withdrawal_effects", path = "json/rules_subsystems04.json" },

@@ -61,7 +61,7 @@ Ability Scores: Str 25, Dex 12, Con 21, Int 18, Wis 19, Cha 18
 Base Atk: +15
 CMB: +23
 CMD: 34 (38 vs. trip)
-Feats: Combat Expertise, Greater Trip, Improved Critcal (bite, claw), Improved Initiative, Improved Trip, Power Attack, Vital Strike
+Feats: Combat Expertise, Greater Trip, Improved Critical (bite, claw), Improved Initiative, Improved Trip, Power Attack, Vital Strike
 Skills: Bluff +22, Craft (traps) +28, Diplomacy +22, Fly +13, Perception +22, Perform (comedy) +19, Sense Motive +22, Spellcraft +22, Stealth +15, Use Magic Device +22
 Languages: Common, Draconic, Elven, Gnome, Halfling
 SQ: trap master

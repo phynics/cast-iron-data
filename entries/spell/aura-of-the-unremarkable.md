@@ -36,7 +36,7 @@ casting_time = "1 standard action"
 components = "V, S, M (a white feather)"
 range = "30 ft."
 effects = [
-  { label = "Target", value = "non-allied creatured within a 30-ft. emanation" },
+  { label = "Target", value = "non-allied creatures within a 30-ft. emanation" },
 ]
 duration = "1 minute/level (d) and instantaneous"
 saving_throw = "Will negates"
@@ -56,7 +56,7 @@ Range: 30 ft.
 Duration: 1 minute/level (d) and instantaneous
 Saving throw: Will negates
 Spell resistance: yes
-Target: non-allied creatured within a 30-ft. emanation
+Target: non-allied creatures within a 30-ft. emanation
 Subschool: compulsion
 Descriptors: mind-affecting
 :::

@@ -115,7 +115,7 @@ feet, and headbands. They wear a few pieces of simple but finely crafted jewelry
 (favored by barefoot giants), rings, or circlets being most common. Yet when they outfit themselves
 for battle, they don shimmering breastplates and wield enormous greatswords and bows.
 
-Storm giants tend to be reclusive, prefering to dwell along remote coastlines or on tropical
+Storm giants tend to be reclusive, preferring to dwell along remote coastlines or on tropical
 islands. Yet like their namesakes, they are prone to violent mood swings. Storm giants are quick to
 anger in the face of evil and can be brutal, dangerous foes when insulted. In battle, they prefer to
 send a hail of arrows to rain down on their foes, only drawing their greatswords after opponents get

@@ -24,7 +24,7 @@ title = "Parent"
 
 ::: entry-link
 target = "ref/rule/sibiling"
-title = "Sibiling"
+title = "Sibling"
 :::
 
 ::: entry-link

@@ -24,6 +24,6 @@ select from the following rage powers.
 ## Rage Powers {#rage-powers}
 
 The totem warrior is based entirely upon his totem rage powers. In addition to the totem powers
-themselves, the following rage powers complement the totem warrior archtype (depending on the totem
+themselves, the following rage powers complement the totem warrior archetype (depending on the totem
 chosen): animal fury\*, [low-light vision](ref/rule/low-light-vision)\*, night vision\*, raging
 climber\*, raging leaper\*, raging swimmer\*, and swift foot\*.

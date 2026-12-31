@@ -29,7 +29,7 @@ Weight: -
 :::
 
 These simple goggles, made of two emeralds attached to a twin frame, grant the wearer
-[low-light vision](ref/rule/low-light-vision) and a +5 compentence bonus on
+[low-light vision](ref/rule/low-light-vision) and a +5 competence bonus on
 [Spellcraft](ref/skill/spellcraft) checks to identify magic auras and items. If the wearer already
 has low-light vision, it grants the wearer double the normal range for low-light vision.
 

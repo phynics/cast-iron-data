@@ -31,7 +31,7 @@ Price: 3,600 gp
 Weight: 1 lb.
 :::
 
-Song-o [halflings](ref/race/halfling) often use these cloaks to evade larger creatures in the
+Song'o [halflings](ref/race/halfling) often use these cloaks to evade larger creatures in the
 jungles of the Mwangi Expanse. The wearer of an elusion cloak gains a +5 competence bonus on
 [Stealth](ref/skill/stealth) checks against creatures of at least one size category larger than she
 is. In addition, once per day as a free action when the wearer fails a saving throw against a fear

@@ -73,5 +73,5 @@ whose form you plan to assume speak aloud, you can also copy its voice as vocal 
 spell doesn't grant insight into the dead creature's mannerisms
 
 Additionally, if a likeness used as a focus for the spell is kept on your person or within 30 feet
-at all times, the aura of greater ssume appearance is redirected to the likeness instead of to you,
+at all times, the aura of greater assume appearance is redirected to the likeness instead of to you,
 similar to a reverse application of the misdirection spell.
