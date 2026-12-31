@@ -336,6 +336,9 @@ that form when the Elemental Planes grind against the borders of the First World
 **Class Skills:** A phytokineticist adds [Handle Animal](ref/skill/handle-animal) and
 [Knowledge (nature)](ref/skill/knowledge-nature) to her list of class skills.
 
+A phytokineticist gains her choice of wood blast or positive blast as a simple blast wild talent,
+though most phytokineticists start with wood blast.
+
 **Simple Blasts:** [Positive Blast](ref/kinetic/positive-blast),
 [Wood Blast](ref/kinetic/wood-blast)
 
