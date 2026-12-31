@@ -72,7 +72,7 @@ Spec Att: breath weapon (100-ft. line, 12d8 force damage, Reflex DC 27 half), cr
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 7
 Concentration: +12
 3rd-level spells: 5/day: cure serious wounds, searing light

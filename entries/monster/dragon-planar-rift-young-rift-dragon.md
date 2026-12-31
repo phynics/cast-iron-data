@@ -68,7 +68,7 @@ Spec Att: bleed 3, breath weapon (40-ft. cone, 6d10 acid, Reflex DC 22 half), co
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 1
 Concentration: +5
 1st-level spells: 4/day: bane (DC 15), murderous command (DC 15)

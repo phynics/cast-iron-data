@@ -16,7 +16,7 @@ kind = "none"
 
 **Challenge rating:** +1
 
-**Template:** inherited, simple
+**Template:** inherited
 
 [Ogres](ref/monster/ogre) sometimes interbreed with other giants. The result of such crossbreeding
 is a giantkin ogre, which gains some abilities from its non-ogre parents. In areas where ogre clans

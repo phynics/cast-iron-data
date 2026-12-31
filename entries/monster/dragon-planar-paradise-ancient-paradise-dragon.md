@@ -72,7 +72,7 @@ Spec Att: banishing breath, breath weapon (120-ft. line, 20d8 force damage, Refl
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 5/day: circle of clarity, holy word (DC 24)

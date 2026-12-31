@@ -72,7 +72,7 @@ Spec Att: abyssal juggernaut, bleed 6, breath weapon (50-ft. cone, 12d10 acid, R
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 7
 Concentration: +13
 3rd-level spells: 5/day: contagion (DC 19), deeper darkness

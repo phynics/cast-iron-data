@@ -70,7 +70,7 @@ Spec Att: breath weapon (40-ft. cone, 6d10 sonic damage, Reflex DC 20 half), las
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 1
 Concentration: +5
 1st-level spells: 4/day: entropic shield, grease (DC 15)
