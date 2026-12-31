@@ -21,6 +21,7 @@ caster_level = "17th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong abjuration and transmutation
 CL: 17th
 Slot: none

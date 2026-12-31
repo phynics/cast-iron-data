@@ -24,6 +24,7 @@ caster_level = "25th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: overwhelming conjuration and enchantment \[evil\]
 CL: 25th
 Slot: neck

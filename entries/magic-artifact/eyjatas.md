@@ -21,6 +21,7 @@ caster_level = "26th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: overwhelming all
 CL: 26th
 Slot: none

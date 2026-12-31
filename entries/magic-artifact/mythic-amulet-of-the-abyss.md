@@ -21,6 +21,7 @@ caster_level = "15th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong conjuration \[chaotic, evil\]
 CL: 15th
 Slot: neck

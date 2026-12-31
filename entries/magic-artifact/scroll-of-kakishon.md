@@ -24,6 +24,7 @@ caster_level = "23rd"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: overwhelming conjuration
 CL: 23rd
 Slot: none

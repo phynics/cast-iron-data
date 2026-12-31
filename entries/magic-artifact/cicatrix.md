@@ -21,6 +21,7 @@ caster_level = "30th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: overwhelming necromancy
 CL: 30th
 Slot: none

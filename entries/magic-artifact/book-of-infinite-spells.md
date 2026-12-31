@@ -24,6 +24,7 @@ caster_level = "18th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong (all schools)
 CL: 18th
 Slot: none

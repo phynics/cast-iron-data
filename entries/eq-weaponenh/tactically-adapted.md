@@ -29,3 +29,5 @@ choose a weapon quality from the following list: [blocking](ref/misc/blocking),
 [brace](ref/misc/brace), [disarm](ref/misc/disarm), [distracting](ref/misc/distracting),
 [nonlethal](ref/misc/nonlethal), [performance](ref/misc/performance), or [trip](ref/misc/trip). The
 modified weapon gains that weapon quality.
+
+See also [Weapon Modifications](ref/rule/weapon-modifications).

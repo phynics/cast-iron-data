@@ -82,7 +82,7 @@ Per day: 10/day: acid dart (1d6+7 acid)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 14
 Concentration: +21
 7th-level spells: quickened contagion (DC 20), creeping doom (DC 24), elemental body IV^D^ (earth only), fire storm (DC 24)

@@ -21,6 +21,7 @@ caster_level = "25th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: overwhelming conjuration \[evil, lawful\]
 CL: 25th
 Slot: none

@@ -13,7 +13,7 @@ page = "75"
 [fields]
 kind = "item"
 category = "Artifacts"
-price = "major artifact"
+price = "-"
 weight = "30 lbs."
 slot = "none"
 aura = "overwhelming abjuration and transmutation"
@@ -21,10 +21,11 @@ caster_level = "20th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: overwhelming abjuration and transmutation
 CL: 20th
 Slot: none
-Price: major artifact
+Price: -
 Weight: 30 lbs.
 :::
 

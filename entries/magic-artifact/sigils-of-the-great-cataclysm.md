@@ -21,6 +21,7 @@ caster_level = "18th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong enchantment, evocation, necromancy, and transmutation \[evil\]
 CL: 18th
 Slot: none

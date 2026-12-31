@@ -21,6 +21,7 @@ caster_level = "N/A"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: N/A
 CL: N/A
 Slot: none

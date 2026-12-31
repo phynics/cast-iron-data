@@ -18,6 +18,7 @@ caster_level = "20th."
 +++
 
 ::: statblock
+Rank: major artifact
 Slot: none
 Aura: strong conjuration
 CL: 20th.

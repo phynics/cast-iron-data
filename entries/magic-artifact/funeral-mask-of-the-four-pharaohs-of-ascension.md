@@ -21,6 +21,7 @@ caster_level = "17th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong transmutation \[law\]
 CL: 17th
 Slot: head and eyes

@@ -24,6 +24,7 @@ caster_level = "20th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: strong divination and illusion
 CL: 20th
 Slot: chest

@@ -27,6 +27,7 @@ caster_level = "20th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong abjuration
 CL: 20th
 Slot: head

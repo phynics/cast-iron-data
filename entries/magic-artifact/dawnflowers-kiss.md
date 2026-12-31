@@ -21,6 +21,7 @@ caster_level = "20th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong evocation
 CL: 20th
 Slot: weapon

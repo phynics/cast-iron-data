@@ -21,6 +21,7 @@ caster_level = "28"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: overwhelming varied
 CL: 28
 Slot: none

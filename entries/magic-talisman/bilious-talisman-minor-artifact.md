@@ -23,6 +23,7 @@ caster_level = "21st"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: overwhelming conjuration
 CL: 21st
 Slot: neck

@@ -32,3 +32,5 @@ increases the cost of modification by an additional 1,500 gp. A creature hit wit
 weighted weapon takes a -2 penalty to its CMD against bull rush, reposition, and trip combat
 maneuvers until the end of its next turn or until after it is subject to such a maneuver (whichever
 comes first).
+
+See also [Weapon Modifications](ref/rule/weapon-modifications).

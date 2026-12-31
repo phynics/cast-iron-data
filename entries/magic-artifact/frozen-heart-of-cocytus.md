@@ -21,6 +21,7 @@ caster_level = "15th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: strong divination
 CL: 15th
 Slot: none

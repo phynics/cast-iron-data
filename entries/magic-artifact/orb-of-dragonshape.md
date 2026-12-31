@@ -21,6 +21,7 @@ caster_level = "19th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong transmutation
 CL: 19th
 Slot: none

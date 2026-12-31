@@ -27,3 +27,5 @@ Dual-balanced weapons are balanced to be wielded in tandem. Only melee weapons c
 When wielding two weapons with the dual-balanced modification, reduce any
 [two-weapon fighting](ref/rule/two-weapon-fighting) penalties by 1 for both weapons. The weapons do
 not need to be the same type, but both must have the dual-balanced modification.
+
+See also [Weapon Modifications](ref/rule/weapon-modifications).

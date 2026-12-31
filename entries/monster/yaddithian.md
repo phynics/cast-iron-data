@@ -69,7 +69,7 @@ Spec Att: hand of the apprentice (7/day)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Wizard Spells Prepared"
 Caster level: 9
 Concentration: +13
 5th-level spells: feeblemind (DC 19)

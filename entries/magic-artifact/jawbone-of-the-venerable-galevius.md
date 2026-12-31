@@ -21,6 +21,7 @@ caster_level = "20th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: overwhelming transmutation
 CL: 20th
 Slot: neck

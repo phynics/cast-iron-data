@@ -24,6 +24,7 @@ caster_level = "16th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong transmutation
 CL: 16th
 Slot: none

@@ -28,3 +28,5 @@ weapon groups. When versatile design is added to a weapon, choose a
 [fighter weapon group](ref/ability/weapon-groups). The modified weapon is considered to be a weapon
 of that weapon group (such as for the [fighter's](ref/class/fighter) weapon training class feature).
 A melee weapon cannot be considered part of a weapon group for ranged weapons, and vice versa.
+
+See also [Weapon Modifications](ref/rule/weapon-modifications).

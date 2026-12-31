@@ -21,6 +21,7 @@ caster_level = "20th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: strong divination and necromancy \[evil\]
 CL: 20th
 Slot: ring

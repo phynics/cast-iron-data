@@ -24,6 +24,7 @@ caster_level = "30th"
 +++
 
 ::: statblock
+Rank: major artifact
 Aura: overwhelming conjuration and transmutation
 CL: 30th
 Slot: none

@@ -24,6 +24,7 @@ caster_level = "15th"
 +++
 
 ::: statblock
+Rank: minor artifact
 Aura: strong abjuration
 CL: 15th
 Slot: none

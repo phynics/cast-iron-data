@@ -86,7 +86,7 @@ Per day: 3/day: animate plants, awaken, control plants (DC 27), grove of respite
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 20
 Concentration: +28
 9th-level spells: implosion (DC 27), mass heal, storm of vengeance (DC 27), true resurrection
