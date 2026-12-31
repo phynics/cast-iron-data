@@ -130,6 +130,6 @@ weapon. This quality can be applied only to exotic weapons.
 **Weapon Feature (Varies):** Choose one of the following
 [weapon special features](ref/rule/weapon-special-features) for the weapon: _blocking, brace,
 deadly, disarm, distracting, grapple, monk, nonlethal, performance, reach,_ or
-_[trip](ref/rule/trip)._ This quality can be selected
-twice for martial weapons and three times for exotic weapons. It costs 1 DP the first time it is
-selected, 3 DP the second time, and 4 DP the third time.
+_[trip](ref/rule/trip)._ This quality can be selected twice for martial weapons and three times for
+exotic weapons. It costs 1 DP the first time it is selected, 3 DP the second time, and 4 DP the
+third time.

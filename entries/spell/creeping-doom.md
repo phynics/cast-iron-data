@@ -51,10 +51,10 @@ Subschool: summoning
 
 This spell summons four massive swarms of biting and stinging insects. These swarms appear adjacent
 to one another, but can be directed to move independently. Treat these swarms as
-[centipede swarms](ref/monster/centipede-centipede-swarm)
-with the following adjustments. The swarms have 60 hit points each and deal 4d6 points of damage
-with their swarm attack. The save to resist their poison and distraction effects is equal to the
-save DC of this spell. Creatures caught in multiple swarms only take damage and make saves once.
+[centipede swarms](ref/monster/centipede-centipede-swarm) with the following adjustments. The swarms
+have 60 hit points each and deal 4d6 points of damage with their swarm attack. The save to resist
+their poison and distraction effects is equal to the save DC of this spell. Creatures caught in
+multiple swarms only take damage and make saves once.
 
 You may summon the swarms so that they share the area of other creatures. As a standard action, you
 can command any number of the swarms to move toward any target within 100 feet of you. You cannot

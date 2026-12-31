@@ -43,10 +43,9 @@ A disciple of the forked tongue gains the following bardic performances.
 ## Discordant Spiral (Su) {#discordant-spiral}
 
 The disciple can disrupt the thought processes of enemies who hear his performance, causing them to
-take a -1 penalty on saves against mind-affecting and
-[curse](ref/umr/curse) effects and a -2 penalty on
-[concentration](ref/rule/concentration) checks. These penalties increase by 1 at 5th level and every
-6 levels thereafter.
+take a -1 penalty on saves against mind-affecting and [curse](ref/umr/curse) effects and a -2
+penalty on [concentration](ref/rule/concentration) checks. These penalties increase by 1 at 5th
+level and every 6 levels thereafter.
 
 This replaces inspire courage.
 
@@ -64,8 +63,8 @@ This replaces inspire greatness.
 
 ## Serpent of the Mind (Su) {#serpent-of-the-mind}
 
-A disciple of the forked tongue can add one spell with the
-[curse](ref/umr/curse) descriptor from the spell list of
-any spellcasting class to his list of spells known at 2nd level and every 4 levels thereafter.
+A disciple of the forked tongue can add one spell with the [curse](ref/umr/curse) descriptor from
+the spell list of any spellcasting class to his list of spells known at 2nd level and every 4 levels
+thereafter.
 
 This replaces versatile performance.

@@ -14,10 +14,9 @@ kind = "none"
 **Template:** acquired
 
 "Forsaken lich" is an acquired template that can be added to any living creature (referred to
-hereafter as the base creature), provided it can create the required
-phylactery. Rarely, a creature unable to create a phylactery stumbles upon
-this state through tragic ambition. A forsaken lich retains all the base creature's statistics and
-special abilities except as noted here.
+hereafter as the base creature), provided it can create the required phylactery. Rarely, a creature
+unable to create a phylactery stumbles upon this state through tragic ambition. A forsaken lich
+retains all the base creature's statistics and special abilities except as noted here.
 
 **CR:** Same as the base creature +2.
 

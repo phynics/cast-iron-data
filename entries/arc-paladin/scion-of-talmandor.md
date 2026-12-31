@@ -34,6 +34,7 @@ trades = [
   { alters = "Class skills", feature = "class-skills", by = ["scion-s-faith"] },
 ]
 +++
+
 While all Steel Falcons are peerless proponents of the rights of the downtrodden, those who endeavor
 to make the spread of liberty as peaceful as possible often become scions of Talmandor, honoring the
 powerful avoral agathion who serves as the patron of the Steel Falcons. Talmandor is reluctant to

@@ -137,8 +137,7 @@ CR increases by 1 (minimum of +1) for every 2 additional CP spent.
   of piercing damage and has a ×3 multiplier. Replace all melee attacks for an additional +1 CP.
   Object abilities that specify slam attacks do not work on piercing attacks.
 - **Pull (Ex, 1 CP):** The object gains a [pull](ref/umr/pull) (5 feet) special attack with slam
-  attacks (the object must have _[grab](ref/umr/grab)_
-  before it can take this ability).
+  attacks (the object must have _[grab](ref/umr/grab)_ before it can take this ability).
 - **Ranged Attack (Ex, 2 CP):** Replace one slam attack with a ranged attack. It does the same
   amount of damage, and has a range of 20 feet. Replace all attacks for an additional +2 CP. Object
   abilities that specify slam attacks do not work on ranged attacks.

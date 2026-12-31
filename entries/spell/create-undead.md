@@ -52,9 +52,10 @@ Descriptors: evil
 :::
 
 A much more potent spell than [animate dead](ref/spell/animate-dead), this evil spell allows you to
-infuse a dead body with negative energy to create more powerful sorts of undead: [ghouls](ref/monster/ghoul), [ghasts](ref/monster/ghoul#sec-ghast),
-[mummies](ref/monster/mummy), and [mohrgs](ref/monster/mohrg). The type or types of undead you can create are based on your caster level, as
-shown on the table below.
+infuse a dead body with negative energy to create more powerful sorts of undead:
+[ghouls](ref/monster/ghoul), [ghasts](ref/monster/ghoul#sec-ghast), [mummies](ref/monster/mummy),
+and [mohrgs](ref/monster/mohrg). The type or types of undead you can create are based on your caster
+level, as shown on the table below.
 
 |Caster Level|Undead Created|
 | --- | --- |

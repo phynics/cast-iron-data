@@ -20,5 +20,5 @@ benefit = "Each creature you conjure with any summon spell gains a +4 enhancemen
 
 Your summoned creatures are more powerful and robust.\
 **Prerequisites:** [Spell Focus](ref/feat/spell-focus) (conjuration).\
-**Benefit:** Each creature you conjure with any summon spell gains a +4 enhancement
-bonus to Strength and Constitution for the duration of the spell that summoned it.
+**Benefit:** Each creature you conjure with any summon spell gains a +4 enhancement bonus to
+Strength and Constitution for the duration of the spell that summoned it.

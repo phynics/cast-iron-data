@@ -26,9 +26,9 @@ here.
 **Defensive Abilities:** A crystal creature gains resistance 10 to acid, cold, electricity, and
 fire, and DR 5/— unless the base creature's DR is better. A crystal creature is immune to the
 harmful effects of bright light (including effects that blind with light); effects with the light
-descriptor; and other light-based attacks such as [color spray](ref/spell/color-spray), [prismatic
-spray](ref/spell/prismatic-spray), and [searing light](ref/spell/searing-light). If the creature is
-hit with such an effect, the DC for its dazzling form attack increases by +2.
+descriptor; and other light-based attacks such as [color spray](ref/spell/color-spray),
+[prismatic spray](ref/spell/prismatic-spray), and [searing light](ref/spell/searing-light). If the
+creature is hit with such an effect, the DC for its dazzling form attack increases by +2.
 
 **Weakness:** A crystal creature gains vulnerability to sonic damage.
 

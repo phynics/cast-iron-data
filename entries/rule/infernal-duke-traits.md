@@ -25,9 +25,9 @@ traits (in addition to the traits possessed by all devils).
 - **Hellish Resurrection (Ex):** An infernal duke rules an infernal demesne, a vast territory in or
   fundamentally linked to Hell. If an infernal duke is slain, its body rapidly melts into corruption
   (leaving behind any gear it held or carried), its soul returns to a hidden location within its
-  realm, and it is immediately restored to life (as [true
-  resurrection](ref/spell/true-resurrection)) at that location. Once this occurs, an infernal duke
-  can't use this ability again until a full year has passed. An infernal duke realizes it is
+  realm, and it is immediately restored to life (as
+  [true resurrection](ref/spell/true-resurrection)) at that location. Once this occurs, an infernal
+  duke can't use this ability again until a full year has passed. An infernal duke realizes it is
   vulnerable during this time and usually doesn't risk further battles for the remainder of that
   year, relying on the defenses of its realm and its legions of minions to protect it. An infernal
   duke who is slain again during this year or is killed by unusual methods (such as by a true deity
@@ -54,11 +54,11 @@ utterly subjugated by Hell's diabolical legions. An infernal duke gains the foll
 powers while in its inferno; the statistics presented for infernal dukes do not include these
 abilities, as a duke may be encountered beyond the borders of its demesne.
 
-- Use of the following spell-like abilities at will: [demand](ref/spell/demand), [discern
-  location](ref/spell/discern-location), [fabricate](ref/spell/fabricate), [major
-  creation](ref/spell/major-creation), and [polymorph any object](ref/spell/polymorph-any-object)
-  (when used on objects or creatures that are native to the demesne, the polymorph duration factor
-  increases by 6).
+- Use of the following spell-like abilities at will: [demand](ref/spell/demand),
+  [discern location](ref/spell/discern-location), [fabricate](ref/spell/fabricate),
+  [major creation](ref/spell/major-creation), and
+  [polymorph any object](ref/spell/polymorph-any-object) (when used on objects or creatures that are
+  native to the demesne, the polymorph duration factor increases by 6).
 - Use of the following spell-like abilities once per day: [binding](ref/spell/binding) and
   [miracle](ref/spell/miracle) (limited to physical effects that manipulate the realm or to effects
   that are relevant to the demon lord's areas of concern).

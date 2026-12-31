@@ -32,10 +32,10 @@ a number of hours equal to the number of drinks above her maximum. The following
 into different levels, and characters progress depending on how quickly they consume alcoholic
 beverages.
 
-Spells such as [lesser restoration](ref/spell/restoration-lesser) and [neutralize
-poison](ref/spell/neutralize-poison) and other similar effects that remove the sickened condition
-work automatically (even if the spell requires a caster level check) to render a character sober.
-Simply waiting can also return a character to a lower level of inebriation, as noted.
+Spells such as [lesser restoration](ref/spell/restoration-lesser) and
+[neutralize poison](ref/spell/neutralize-poison) and other similar effects that remove the sickened
+condition work automatically (even if the spell requires a caster level check) to render a character
+sober. Simply waiting can also return a character to a lower level of inebriation, as noted.
 
 **1. Sober:** You are currently unimpaired by alcohol. If you consume a number of alcoholic drinks
 equal to half your Constitution modifier (minimum 1) within an hour or if you consume more than one
@@ -49,10 +49,10 @@ number of alcoholic drinks equal to half your Constitution modifier (minimum 1) 
 you consume more than one alcoholic drink per hour for a number of hours equal to half your Con
 modifier (minimum 1), you become drunk.
 
-Each hour in which you don't consume any alcohol, you can attempt a Fortitude saving throw (DC = 10
-+ the number of alcoholic drinks you consumed since you were last sober). You receive a +1 bonus on
-this save for every additional hour that passes without you consuming alcohol. If you succeed, you
-become sober.
+Each hour in which you don't consume any alcohol, you can attempt a Fortitude saving throw (DC =
+10 + the number of alcoholic drinks you consumed since you were last sober). You receive a +1 bonus
+on this save for every additional hour that passes without you consuming alcohol. If you succeed,
+you become sober.
 
 **3. Drunk:** You are fully intoxicated. You might exhibit an exaggeration of your sober personality
 or a complete reversal thereof. You take a –2 penalty on ability checks, attack rolls, saving
@@ -80,8 +80,8 @@ you become drunk.
 **5. Passed Out:** You have fully succumbed to alcohol's effects. You are
 [unconscious](ref/misc/unconscious) and will wake up naturally in 2d4 hours sober (though you might
 have a hangover; see below). You must also succeed at a DC 20 Fortitude save or forget the previous
-1d6 hours (or until you started drinking, whichever is shorter), as per [modify
-memory](ref/spell/modify-memory).
+1d6 hours (or until you started drinking, whichever is shorter), as per
+[modify memory](ref/spell/modify-memory).
 
 #### Hangovers and Addiction
 

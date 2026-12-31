@@ -75,7 +75,6 @@ successful, the creature instead takes 3d6 points of damage + 1 point per caster
 Furthermore, if you are on your home plane when you cast this spell, nonevil extraplanar creatures
 within the area are instantly banished back to their home planes. Creatures so banished cannot
 return for at least 24 hours. This effect takes place regardless of whether the creatures hear the
-blasphemy or not. The banishment effect allows a Will save (at a -4 penalty)
-to negate.
+blasphemy or not. The banishment effect allows a Will save (at a -4 penalty) to negate.
 
 Creatures whose Hit Dice exceed your caster level are unaffected by blasphemy.

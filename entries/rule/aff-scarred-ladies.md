@@ -38,8 +38,9 @@ of at least 4 points of ability score drain or toils under the effects of any mi
 [geas/quest](ref/spell/geas-quest)) for at least a month certainly has not matched the torment
 actual Gray Maidens suffered during their brutal and extensive indoctrination - but this suffering,
 combined with an interest in pursuing the goals of a Gray Maiden faction, is typically enough to
-allow access to the options in this chapter. Alternately, any character who takes the [Gray Maiden
-Initiate](ref/feat/gray-maiden-initiate) feat is automatically affiliated with the Gray Maidens.
+allow access to the options in this chapter. Alternately, any character who takes the
+[Gray Maiden Initiate](ref/feat/gray-maiden-initiate) feat is automatically affiliated with the Gray
+Maidens.
 
 ### Associated Concepts
 

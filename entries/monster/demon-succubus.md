@@ -136,11 +136,11 @@ boons to the target.
 _[detect thoughts](ref/spell/detect-thoughts)_ on the target, and the target's saving throws against
 this or the succubus's _[suggestion](ref/spell/suggestion)_ ability take a -4 penalty.
 
-**Gift of Domination:** The target can allow the succubus to use her _[dominate
-person](ref/spell/dominate-person)_ spell-like ability through the link to affect creatures as if
-the target had been the source of the spell-like ability. Whenever the target allows the succubus to
-do so, he gains a +2 profane bonus to a second ability score of his choice (other than the one
-already profanely enhanced) for 24 hours.
+**Gift of Domination:** The target can allow the succubus to use her
+_[dominate person](ref/spell/dominate-person)_ spell-like ability through the link to affect
+creatures as if the target had been the source of the spell-like ability. Whenever the target allows
+the succubus to do so, he gains a +2 profane bonus to a second ability score of his choice (other
+than the one already profanely enhanced) for 24 hours.
 
 **Gift of Recovery:** Once per day as an immediate action when the target fails a Will saving throw
 from a source other than the succubus who granted the profane gift, the character can allow the

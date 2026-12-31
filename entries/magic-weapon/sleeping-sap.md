@@ -26,8 +26,8 @@ Price: 10,301 gp
 Weight: 2 lbs.
 :::
 
-On a confirmed critical hit, this +1 [sap](ref/eq-weapon/sap) puts a creature to sleep for 3
-minutes as per _[sleep](ref/spell/sleep),_ with no HD limit (Fort DC 13 negates).
+On a confirmed critical hit, this +1 [sap](ref/eq-weapon/sap) puts a creature to sleep for 3 minutes
+as per _[sleep](ref/spell/sleep),_ with no HD limit (Fort DC 13 negates).
 
 ### Construction
 

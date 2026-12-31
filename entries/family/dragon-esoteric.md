@@ -55,14 +55,15 @@ each type. (This replaces the _Spells_ ability of a True Dragon.)
 day as if using [polymorph](ref/spell/polymorph).
 
 **Psychic Interference (Sp)** Three times per day, an old or older astral dragon can cast either
-[mental barrier](ref/spell/mental-barrier-5) V or [tower of iron
-will](ref/spell/tower-of-iron-will-3) III as a swift action at its normal caster level.
+[mental barrier](ref/spell/mental-barrier-5) V or
+[tower of iron will](ref/spell/tower-of-iron-will-3) III as a swift action at its normal caster
+level.
 
 **Psychic Magic (Sp)** An astral dragon gains the following psychic spells upon reaching the listed
-age category: Young—[deja vu](ref/spell/deja-vu) (1 PE), [telekinetic
-projectile](ref/spell/telekinetic-projectile) (0 PE); young adult—[analyze
-aura](ref/spell/analyze-aura) (3 PE), [aversion](ref/spell/aversion) (2 PE), [id
-insinuation](ref/spell/id-insinuation-1) I (2 PE); mature
+age category: Young—[deja vu](ref/spell/deja-vu) (1 PE),
+[telekinetic projectile](ref/spell/telekinetic-projectile) (0 PE); young
+adult—[analyze aura](ref/spell/analyze-aura) (3 PE), [aversion](ref/spell/aversion) (2 PE),
+[id insinuation](ref/spell/id-insinuation-1) I (2 PE); mature
 adult—[thoughtsense](ref/spell/thoughtsense) (4 PE); very old—[possession](ref/spell/possession) (5
 PE); wyrm—[psychic crush](ref/spell/psychic-crush-4) IV (8 PE).
 
@@ -146,16 +147,16 @@ weapon must each succeed at a Fortitude saving throw or be reduced to –1 hit p
 effect.
 
 **Psychic Magic (Sp)** An etheric dragon gains the following psychic spells upon reaching the listed
-age category: Juvenile—[mage hand](ref/spell/mage-hand) (0 PE), [mind
-thrust](ref/spell/mind-thrust-1) I (1 PE); old—[chill metal](ref/spell/chill-metal) (2 PE),
+age category: Juvenile—[mage hand](ref/spell/mage-hand) (0 PE),
+[mind thrust](ref/spell/mind-thrust-1) I (1 PE); old—[chill metal](ref/spell/chill-metal) (2 PE),
 [telekinetic maneuver](ref/spell/telekinetic-maneuver) (3 PE).
 
 **Psychic Mastery** A great wyrm etheric dragon can cast any of its psychic magic spells as a swift
 action, or if it casts a psychic magic spell as a standard action, it can do so for 1 fewer PE
 (minimum 0 PE).
 
-**Spectral Attacks (Su)** An etheric dragon's bite or claw attacks are considered to be [ghost
-touch](ref/magic-enh/ghost-touch-weapon) weapons.
+**Spectral Attacks (Su)** An etheric dragon's bite or claw attacks are considered to be
+[ghost touch](ref/magic-enh/ghost-touch-weapon) weapons.
 
 **Spirit Eater (Su)** A creature devoured by a young or older etheric dragon cannot be raised from
 the dead with any magic less powerful than a mythic [wish](ref/spell/wish).
@@ -192,8 +193,8 @@ under the great wyrm's control, that creature's material body also dies.
 [keen](ref/magic-enh/keen) weapons.
 
 **Psychic Magic (Sp)** A nightmare dragon gains the following psychic spells upon reaching the
-listed age category: Juvenile—[ghost sound](ref/spell/ghost-sound) (0 PE), [true
-strike](ref/spell/true-strike) (1 PE); old—[dimension door](ref/spell/dimension-door) (4 PE),
+listed age category: Juvenile—[ghost sound](ref/spell/ghost-sound) (0 PE),
+[true strike](ref/spell/true-strike) (1 PE); old—[dimension door](ref/spell/dimension-door) (4 PE),
 [nightmare](ref/spell/nightmare) (5 PE).
 
 **Rising Nightmare (Su)** Three times per day, when an old or older nightmare dragon kills a living
@@ -239,8 +240,9 @@ against evil, law, or chaos as a 20-foot emanation.
 **Psychic Magic (Sp)** An occult dragon gains the following psychic spells upon reaching the listed
 age category: Young—[forbid action](ref/spell/forbid-action) (1 PE), [mending](ref/spell/mending) (0
 PE); young adult—[augury](ref/spell/augury) (2 PE), [blood biography](ref/spell/blood-biography) (3
-PE), [invisibility](ref/spell/invisibility) (2 PE); mature adult—[cognitive
-block](ref/spell/cognitive-block) (3 PE), [speak with dead](ref/spell/speak-with-dead) (3 PE); very
+PE), [invisibility](ref/spell/invisibility) (2 PE); mature
+adult—[cognitive block](ref/spell/cognitive-block) (3 PE),
+[speak with dead](ref/spell/speak-with-dead) (3 PE); very
 old—[debilitating portent](ref/spell/debilitating-portent) (4 PE),
 [divination](ref/spell/divination) (4 PE); wyrm—[dimensional lock](ref/spell/dimensional-lock) (8
 PE).

@@ -186,10 +186,10 @@ powers a balor lord might wield.
 > demon, according to the balor lord's whim).
 >
 > _Angelslayer (Su)_ All weapon damage the balor lord inflicts, be it via natural weapons or wielded
-> weapons, is treated as chaotic, evil, and epic for the purposes of overcoming [damage
-> reduction](ref/umr/damage-reduction) and halting regeneration. The balor lord automatically
-> confirms all critical hits against angels, and gains a +4 profane bonus to its AC and on all
-> saving throws against attacks made by angels.
+> weapons, is treated as chaotic, evil, and epic for the purposes of overcoming
+> [damage reduction](ref/umr/damage-reduction) and halting regeneration. The balor lord
+> automatically confirms all critical hits against angels, and gains a +4 profane bonus to its AC
+> and on all saving throws against attacks made by angels.
 >
 > _Stormlord (Su)_ The balor's spell-like abilities, death throes, and flaming body abilities can
 > inflict electricity damage instead of fire damage, as appropriate - the balor lord can decide to

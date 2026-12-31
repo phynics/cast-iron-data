@@ -37,8 +37,8 @@ At 4th level, div eidolons gain acid _resistance_ 10 and electricity _resistance
 At 8th level, div eidolons add 1 point to their evolution pools and immunity to poison.
 
 At 12th level, div eidolons gain DR 5/good. They also gain
-_[see in darkness](ref/umr/see-in-darkness)_ (see the
-[div subtype](ref/subtype/div) on page 305 of _Pathfinder RPG Bestiary 3_).
+_[see in darkness](ref/umr/see-in-darkness)_ (see the [div subtype](ref/subtype/div) on page 305 of
+_Pathfinder RPG Bestiary 3_).
 
 At 16th level, div eidolons lose the _resistance_ (fire) evolution, and instead gain the
 [immunity](ref/unchevolution/immunity) (fire) evolution. They also gain

@@ -149,8 +149,9 @@ by these spores end.
 
 **Pallid Spores (CR 15):** A vrock can only release pallid spores once every 5 rounds. Each round
 these pale gray spores grow, the victim must make a Will save (same DC as the vrock's dance of ruin
-ability) to avoid becoming dominated by the vrock, as if by _[dominate
-monster](ref/spell/dominate-monster)._ This effect ends once the spores cease growing in 10 rounds.
+ability) to avoid becoming dominated by the vrock, as if by
+_[dominate monster](ref/spell/dominate-monster)._ This effect ends once the spores cease growing in
+10 rounds.
 
 **Scarlet Spores (CR 18):** The vrock can only release its spores once every minute. Scarlet spores
 take root in the victim's pores and leech willpower and personality away, inflicting 1 point of
