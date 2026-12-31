@@ -50,5 +50,5 @@ Spell resistance: yes
 Target: creature touched
 :::
 
-This spell functions like [inflict light wounds](ref/spell/inflict-light-wounds), except that it
-deals 3d8 + 1 point per caster level (maximum +15).
+This spell functions like [inflict light wounds](ref/spell/inflict-light-wounds), except that you
+deal 3d8 points of damage + 1 point per caster level (maximum +15).
