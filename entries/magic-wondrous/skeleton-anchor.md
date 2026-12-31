@@ -29,10 +29,10 @@ Weight: 100 lbs.
 :::
 
 This ship's anchor is crafted of fused bones and skulls, but it has the strength and
-[hardness](ref/rule/breaking-things#smashing-an-object) of iron. When attached to a ship by a rope or chain and dropped into
-the water, the anchor increases its weight to properly anchor the ship it is attached to. Once per
-day, the skeleton anchor can hold the ship it is attached to immobile for up to 1 day, or until
-commanded to release.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of iron. When attached to a ship by a
+rope or chain and dropped into the water, the anchor increases its weight to properly anchor the
+ship it is attached to. Once per day, the skeleton anchor can hold the ship it is attached to
+immobile for up to 1 day, or until commanded to release.
 
 The greatest property of a skeleton anchor, however, is to summon undead
 [skeletons](ref/template/skeleton) from the corpses of drowned mariners, who rise from the depths of

@@ -92,7 +92,7 @@ Treasure: None
 including stone and metal, as easily as a fish swims through water. It leaves behind a
 5-foot-diameter, smooth-sided tunnel coated in acid that deals 1d3 points of acid damage to
 creatures coming into contact with its surface. This acid lasts a number of rounds equal to the
-[hardness](ref/rule/breaking-things#smashing-an-object) of material it burrowed through.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of material it burrowed through.
 
 **Painful Bite (Ex)** Living creatures damaged by a bore worm are racked with panic-inducing pain,
 gaining the [frightened](ref/misc/frightened) condition (Fortitude DC 15 negates) for 1d6 rounds.

@@ -29,8 +29,8 @@ of magical beasts and monstrous humanoids, providing [damage reduction](ref/rule
 as if it were adamantine (1/- for light armor, 2/- for medium armor, or 3/- for heavy armor). It
 does not provide this protection against creatures of other types.
 
-Elysian bronze has the same hit points and [hardness](ref/rule/breaking-things#smashing-an-object) as
-[steel](ref/eq-material/steel).
+Elysian bronze has the same hit points and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) as [steel](ref/eq-material/steel).
 
 |Type of Elysian Bronze Item|Item Price Modifier|
 | --- | --- |

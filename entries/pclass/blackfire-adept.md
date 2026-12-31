@@ -107,9 +107,10 @@ one just selected, if so desired) increases by +1.
 slot of 4th level or higher, calling forth a searing ebon vortex in the spell's stead. A blackfire
 eruption acts as [unholy blight](ref/spell/unholy-blight), but its maximum damage is increased by
 1d8 points (2d6 against good outsiders) per level of the sacrificed spell above 4th. A blackfire
-eruption ignores the [hardness](ref/rule/breaking-things#smashing-an-object) of objects, as it unravels their fundamental
-reality. A creature slain or an object destroyed by a blackfire eruption is reduced to ash, as by
-the [disintegrate](ref/spell/disintegrate) spell. This is a conjuration effect.
+eruption ignores the [hardness](ref/rule/breaking-things#sec-smashing-an-object) of objects, as it
+unravels their fundamental reality. A creature slain or an object destroyed by a blackfire eruption
+is reduced to ash, as by the [disintegrate](ref/spell/disintegrate) spell. This is a conjuration
+effect.
 
 **Breaching (Su):** At 5th level, when a Blackfire Adept attempts to call or summon a creature from
 one of her blackfire pact subtypes into an area where summoning is blocked by a magical effect (such

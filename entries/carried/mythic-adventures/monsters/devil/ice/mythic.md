@@ -49,7 +49,7 @@ Speed: 40 ft., fly 60 ft. (good), ice burrowing 30 ft.
 Melee: +2 frost spear +23/+18/+13 (2d6+12/×3 plus 1d6 cold plus ice shards plus slow), bite +15 (2d6+3), tail slap +15 (1d8+3 plus slow)
 Space: 10 ft.
 Reach: 10 ft.
-Special Attacks: entrap (DC 23, 1d10 rounds, [hardness](ref/rule/breaking-things#smashing-an-object) 5, hp 10), favored enemy +6, mythic power (6/day, surge +1d8), pounce
+Special Attacks: entrap (DC 23, 1d10 rounds, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, hp 10), favored enemy +6, mythic power (6/day, surge +1d8), pounce
 Spell-like abilities: (CL 13th; concentration +20)\
 Constant—_[fly](ref/spell/fly)_\
 At will—_[cone of cold](ref/spell/cone-of-cold)_ (DC 22), _[ice storm](ref/spell/ice-storm)_, _[greater teleport](ref/spell/teleport-greater)_ (self plus 50 lbs. of objects only), _[persistent image](ref/spell/persistent-image)_ (DC 22), _[wall of ice](ref/spell/wall-of-ice)_ (DC 21)\

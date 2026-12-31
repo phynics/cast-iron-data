@@ -23,9 +23,10 @@ completely destroys that building. Creatures inside the building suffer the effe
 All these building statistics assume that the structure's inside is somewhat hollow but sturdily
 built, with enough space for its occupants to walk around inside. Flimsy buildings have half the hit
 points of the buildings detailed in Table 3-18. Buildings can be magically treated, like dungeon
-walls and doors can. Doing so doubles their [hardness](ref/rule/breaking-things#smashing-an-object) and hit points. Magically
-treating a building costs 5,000 gp for a Large building, 10,000 gp for a Huge building, 20,000 gp
-for a Gargantuan building, and 40,000 gp for a Colossal building. A spellcaster with the
+walls and doors can. Doing so doubles their
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and hit points. Magically treating a
+building costs 5,000 gp for a Large building, 10,000 gp for a Huge building, 20,000 gp for a
+Gargantuan building, and 40,000 gp for a Colossal building. A spellcaster with the
 [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor) feat can magically treat
 buildings.
 

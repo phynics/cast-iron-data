@@ -34,8 +34,8 @@ snakes out and knots itself into a rope structure. The rope can tie itself into 
 can be created out of 100 feet of rope. Possible structures include (but are not limited to) a
 sturdy rope bridge up to 25 feet long, a 10-foot-square net or hammock, or a 40-foot-tall rope
 ladder. The rope takes up to 10 rounds to create a complex structure or half that time to return
-itself to a simple coil. The rope has [hardness](ref/rule/breaking-things#smashing-an-object) 1 and 20 hit points. It repairs
-damage to itself at a rate of 2 hit points every 10 minutes.
+itself to a simple coil. The rope has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 1
+and 20 hit points. It repairs damage to itself at a rate of 2 hit points every 10 minutes.
 
 ### Construction
 

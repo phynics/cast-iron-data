@@ -17,7 +17,7 @@ weight = "-"
 +++
 
 These expensive bullets are crafted from [adamantine](ref/eq-material/adamantine). They ignore
-[hardness](ref/rule/breaking-things#smashing-an-object) 20 or less when attacking objects.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 20 or less when attacking objects.
 
 ::: statblock
 Cost: 61 gp

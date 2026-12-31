@@ -94,7 +94,8 @@ favored enemy list.^[1](ref/rule/perks#footnote-3)^
 **Healthful:** The bearer of this item regains 1 additional hit point from any magical effect that
 causes her to regain hit points.
 
-**Impervious:** The item's [hardness](ref/rule/breaking-things#smashing-an-object) is 5 higher than usual.
+**Impervious:** The item's [hardness](ref/rule/breaking-things#sec-smashing-an-object) is 5 higher
+than usual.
 
 **Inscribed:** The item's bearer can spend a full-round action to inscribe a hidden message up to 25
 words long on the item's surface. This message remains invisible until either the next time a

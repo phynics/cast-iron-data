@@ -20,7 +20,7 @@ Anyone can use a rod.
 **Physical Description:** Rods weigh approximately 5 pounds. They range from 2 feet to 3 feet long
 and are usually made of iron or some other metal. (Many, as noted in their descriptions, can
 function as light maces or clubs due to their hardy construction.) These sturdy items have AC 9, 10
-hit points, [hardness](ref/rule/breaking-things#smashing-an-object) 10, and a break DC of 27.
+hit points, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, and a break DC of 27.
 
 **Activation:** Details relating to rod use vary from item to item. Unless noted otherwise, you must
 be holding a rod to use its abilities. See the individual descriptions for specifics.

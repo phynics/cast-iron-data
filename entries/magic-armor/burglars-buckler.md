@@ -36,8 +36,9 @@ perform dirty tricks, and to CMD against dirty tricks.
 
 Once per day on command, the wielder may transform a burglar's buckler into any mundane tool
 weighing 1 to 5 pounds, such as a crowbar, hammer, saw, small shovel, grappling hook, artisan's
-tools, or thieves' tools. The burglar's buckler retains its normal [hardness](ref/rule/breaking-things#smashing-an-object) and
-hit points in this form and can be converted back into shield form on command.
+tools, or thieves' tools. The burglar's buckler retains its normal
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and hit points in this form and can be
+converted back into shield form on command.
 
 ### Construction
 

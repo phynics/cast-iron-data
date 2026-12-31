@@ -25,6 +25,6 @@ that spell thereafter as a psychic spell by spending 1 point of psychic energy. 
 save DC are the same as for [basic psychic magic](ref/unchevolution/basic-psychic-magic). This
 evolution can be selected more than once, selecting a different spell each time. The eidolon's
 amount of psychic energy available to spend each day does not stack—it uses only the highest number
-of points granted by its most powerful psychic magic evolution.
-_Requirements_: [Aberrant](ref/eidolon/aberrant) subtype; basic psychic magic evolution; Charisma
-11; summoner level 5th.
+of points granted by its most powerful psychic magic evolution. _Requirements_:
+[Aberrant](ref/eidolon/aberrant) subtype; basic psychic magic evolution; Charisma 11; summoner level
+5th.

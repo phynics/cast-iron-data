@@ -39,8 +39,9 @@ cauterizes the stump and ends the bleed damage, and the transformation of the le
 Once complete, the recipient can make one hoof attack per round as a secondary
 [natural attack](ref/umr/natural-attacks) that deals 1d4 points of damage if it's a Medium creature
 or 1d3 points of damage if it's a Small creature, plus 1d6 points of fire damage. The brazen hoof
-leaves a scorch mark whenever the recipient walks on any surface with [hardness](ref/rule/breaking-things#smashing-an-object) 5
-or less, but it does not set surfaces on fire.
+leaves a scorch mark whenever the recipient walks on any surface with
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 5 or less, but it does not set surfaces
+on fire.
 
 If a creature has a pair of brazen hooves grafted, it gains the [trample](ref/umr/trample) special
 attack, dealing 1d6 points of fire damage in addition to normal trample damage.

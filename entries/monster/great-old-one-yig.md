@@ -122,8 +122,8 @@ poison effect, and any offspring sired or birthed are deformed in some hideous (
 fashion. This is a curse effect. The save DC is Charisma-based.
 
 **Devastating (Ex)** All of Yig's natural attacks are primary attacks that add 1-1/2 × his Strength
-modifier to their damage. Yig ignores [hardness](ref/rule/breaking-things#smashing-an-object) less than 20 for any object he
-strikes.
+modifier to their damage. Yig ignores [hardness](ref/rule/breaking-things#sec-smashing-an-object)
+less than 20 for any object he strikes.
 
 **Immortality (Ex)** If Yig is slain, his body decays as normal, but he does not stay dead for long.
 He is reborn 3 months after his death, hatching from the egg of a venomous serpent (although not

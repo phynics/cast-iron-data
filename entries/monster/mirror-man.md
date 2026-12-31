@@ -117,9 +117,10 @@ retain 1 minute of images; when its memory is full, old memories are erased so i
 ones. The caster may interact with the mirror man's soul mirror even after the construct body is
 destroyed as long as the face itself remains unbroken. If the construct has not been destroyed, an
 opponent must succeed at a sunder attempt targeting the mirrored face to break the mirror. The
-mirrored face is considered a separate weapon with a [hardness](ref/rule/breaking-things#smashing-an-object) of 1 and hit
-points equal to the mirror man's Hit Dice. If the construct has been destroyed, the mirrored face
-can be smashed as a standard action.
+mirrored face is considered a separate weapon with a
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 1 and hit points equal to the mirror
+man's Hit Dice. If the construct has been destroyed, the mirrored face can be smashed as a standard
+action.
 
 **Soul Mirror (Su)** The soul of a mirror man is bound within its mirrored face. As long as the face
 remains intact, it can be affixed to a new construct body using the same cost to create a new

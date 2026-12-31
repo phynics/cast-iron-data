@@ -111,9 +111,9 @@ Treasure: Triple
 of instantly adjusting to different water depths or even the surface with ease.
 
 **Devastating Strike (Ex)** An elder deep one ignores the first 10 points of
-[hardness](ref/rule/breaking-things#smashing-an-object) when it damages an object with its claws. A creature struck with a
-critical hit from an elder deep one's claw must succeed at a DC 30 Fortitude save or be stunned for
-1 round. The save DC is Strength-based.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) when it damages an object with its
+claws. A creature struck with a critical hit from an elder deep one's claw must succeed at a DC 30
+Fortitude save or be stunned for 1 round. The save DC is Strength-based.
 
 **Deific (Su)** An elder deep one can grant divine spells to its worshipers. Granting spells does
 not require any specific action on the elder deep one's behalf. Elder deep ones grant access to the

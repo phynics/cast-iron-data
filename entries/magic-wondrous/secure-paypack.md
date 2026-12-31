@@ -38,11 +38,12 @@ special properties reveals it to be a handy haversack. A result below 24 does no
 properties, while a result of 34 or higher reveals its additional secret properties. It has two
 hidden compartments ([Perception](ref/skill/perception) DC 35), each able to store up to 1 cubic
 foot of material or 10 pounds in weight. In addition, the entire item is reinforced with thin
-[mithral](ref/eq-material/mithral) fibers, giving it a [hardness](ref/rule/breaking-things#smashing-an-object) of 15 and 5 hit
-points. Each compartment has a concealed [superior lock](ref/eq-misc/lock-superior) (Perception DC
-35, [Disable Device](ref/skill/disable-device) DC 40) built in to prevent unauthorized access. When
-a compartment is locked, an item can still be removed from it as a move action by a character who
-has a key to the lock, like a normal handy haversack. The keys are not magical and can be crafted
+[mithral](ref/eq-material/mithral) fibers, giving it a
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 15 and 5 hit points. Each compartment
+has a concealed [superior lock](ref/eq-misc/lock-superior) (Perception DC 35,
+[Disable Device](ref/skill/disable-device) DC 40) built in to prevent unauthorized access. When a
+compartment is locked, an item can still be removed from it as a move action by a character who has
+a key to the lock, like a normal handy haversack. The keys are not magical and can be crafted
 ([Craft](ref/skill/craft-any) DC 25) by a character able to disable the existing locks and who has
 at least 5 ranks in Craft (locks). Each secure paypack is normally created with two keys.
 

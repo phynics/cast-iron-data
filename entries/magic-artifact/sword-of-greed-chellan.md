@@ -40,11 +40,11 @@ Alara-hai to the Thassilonians, the sword of greed was the most extravagant - fo
 magically hardened gold, tempered to the strength of adamantine yet retaining its luster. Although
 made of gold, Chellan functions as an [adamantine](ref/eq-material/adamantine) weapon for the
 purposes of overcoming [damage reduction](ref/rule/damage-reduction) and bypassing
-[hardness](ref/rule/breaking-things#smashing-an-object). Chellan is a +5 [keen](ref/magic-enh/keen)
-[scimitar](ref/eq-weapon/scimitar), and its density allows it to damage foes as if it were
-[one size category larger](ref/misc/damage-die-adjustments) than its actual size. It can be properly
-wielded only by characters with a Strength of 18 or higher - all other characters must either wield
-it as a two-handed weapon or take a -2 penalty on attack rolls with the weapon.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). Chellan is a +5
+[keen](ref/magic-enh/keen) [scimitar](ref/eq-weapon/scimitar), and its density allows it to damage
+foes as if it were [one size category larger](ref/misc/damage-die-adjustments) than its actual size.
+It can be properly wielded only by characters with a Strength of 18 or higher - all other characters
+must either wield it as a two-handed weapon or take a -2 penalty on attack rolls with the weapon.
 
 Whenever Chellan strikes a foe, the target must succeed at a DC 20 Fortitude save or be slowed as
 per the spell [slow](ref/spell/slow) (CL 16th). If the sword scores a critical hit, the target must

@@ -22,8 +22,8 @@ the battlefield. This apparatus fires gouts of
 (siege crew leader's choice). Targets in the area take 6d6 points of fire damage (DC 15 Reflex save
 halves); those who fail their saves also catch on fire. A firedrake with the broken condition that
 suffers a further mishap explodes, dealing its damage to all creatures within a 20-foot blast (DC 15
-Reflex save halves). Firedrakes have a [hardness](ref/rule/breaking-things#smashing-an-object) of 10 and 70 hit points. One use
-of firedrake ammunition costs 200 gp and weighs 20 pounds.
+Reflex save halves). Firedrakes have a [hardness](ref/rule/breaking-things#sec-smashing-an-object)
+of 10 and 70 hit points. One use of firedrake ammunition costs 200 gp and weighs 20 pounds.
 
 ::: statblock
 Cost: 4,000 gp

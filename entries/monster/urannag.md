@@ -70,7 +70,7 @@ Speed: 10 ft.
 Melee: 3 claws +17 (1d8+7 plus entrap)
 Reach: 15
 Space: 15
-Spec Att: encage, entrap (DC 15, 1d10 rounds, [hardness](ref/rule/breaking-things#smashing-an-object) 10, hp 10)
+Spec Att: encage, entrap (DC 15, 1d10 rounds, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, hp 10)
 :::
 
 ### Statistics
@@ -101,8 +101,8 @@ difficult terrain, and cannot move out of that space unless it succeeds at a DC 
 round a creature remains encaged, it takes 2d6 points of slashing damage. A creature can try to
 escape by attempting a combat maneuver check or Escape Artist check (DC = the urannag's CMD) as a
 full-round action, or it can try to smash through a cage wall. These walls have an Armor Class of
-22, [hardness](ref/rule/breaking-things#smashing-an-object) 10, and 22 hit points. A wall with a hole smashed in it
-automatically repairs itself. The save DC is Strength-based.
+22, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, and 22 hit points. A wall with a
+hole smashed in it automatically repairs itself. The save DC is Strength-based.
 
 **Exposed Mechanisms (Ex)** Although an urannag is a construct, it can be harmed by the methods used
 to disable traps. A successful DC 20 Disable Device check targeting an urannag (a full-round action

@@ -130,9 +130,9 @@ according to its creator's orders. A creature can avoid being ejected with a suc
 through with a Strength check opposed by the construct's Strength check, forcing its way into the
 shelter on a success. Alternatively, a creature seeking entry can attack the shelter. The shelter
 always has an AC of 10, but it retains any [damage reduction](ref/rule/damage-reduction) or
-[hardness](ref/rule/breaking-things#smashing-an-object) the construct has. The attacker must deal damage equal to one-quarter
-the construct's total hit points to gain entry, reducing the construct's hit points by an equivalent
-amount.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) the construct has. The attacker must
+deal damage equal to one-quarter the construct's total hit points to gain entry, reducing the
+construct's hit points by an equivalent amount.
 
 ### Construct Storage
 

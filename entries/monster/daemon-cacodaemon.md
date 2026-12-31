@@ -123,13 +123,13 @@ same plane).
 **Soul Lock (Su)** Once per day as a full-round action, a cacodaemon can ingest the spirit of any
 sentient creature that has died within the last minute. This causes a _soul gem_ to grow inside of
 the cacodaemon's gut, which it can regurgitate as a standard action. A _soul gem_ is a fine-sized
-object with 1 hit point and [hardness](ref/rule/breaking-things#smashing-an-object) 2. Destroying a _soul gem_ frees the soul
-within, though it does not return the deceased creature to life. This is a death effect. Any attempt
-to resurrect a body whose soul is trapped in a _soul gem_ requires a DC 12 caster level check.
-Failure results in the spell having no effect, while success shatters the victim's _soul gem_ and
-returns the creature to life as normal. If the _soul gem_ rests in an unholy location, such as that
-created by the spell [unhallow](ref/spell/unhallow), the DC of this caster level check increases by
-+2. The caster level check DC is Charisma-based.
+object with 1 hit point and [hardness](ref/rule/breaking-things#sec-smashing-an-object) 2.
+Destroying a _soul gem_ frees the soul within, though it does not return the deceased creature to
+life. This is a death effect. Any attempt to resurrect a body whose soul is trapped in a _soul gem_
+requires a DC 12 caster level check. Failure results in the spell having no effect, while success
+shatters the victim's _soul gem_ and returns the creature to life as normal. If the _soul gem_ rests
+in an unholy location, such as that created by the spell [unhallow](ref/spell/unhallow), the DC of
+this caster level check increases by +2. The caster level check DC is Charisma-based.
 
 ### Description
 

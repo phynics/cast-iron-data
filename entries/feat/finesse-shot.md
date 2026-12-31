@@ -28,8 +28,9 @@ gunslinger deed, you gain access to the following utility shots.
 > **Open/Close Object:** You can use a ranged attack to open or close an object as a standard
 > action. You make an attack roll against an unattended and unlocked door, window, or container
 > within the first range increment of your weapon. Such an object has an AC equal to 3 + the
-> object's size modifier (minimum +0) + its [hardness](ref/rule/breaking-things#smashing-an-object). If you hit, the object
-> opens if it is closed or closes if it is open. Otherwise, this ability functions as the
+> object's size modifier (minimum +0) + its
+> [hardness](ref/rule/breaking-things#sec-smashing-an-object). If you hit, the object opens if it is
+> closed or closes if it is open. Otherwise, this ability functions as the
 > [open/close](ref/spell/open-close) spell.
 >
 > **Triggering Shot:** You can use a ranged attack to trigger a trap. You make a ranged attack

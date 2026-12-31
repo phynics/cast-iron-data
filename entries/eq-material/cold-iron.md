@@ -27,4 +27,5 @@ enhanced, not once per ability added.
 Items without metal parts cannot be made from cold iron. An arrow could be made of cold iron, but a
 quarterstaff could not. A double weapon with one cold iron half costs 50% more than normal.
 
-Cold iron has 30 hit points per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 10.
+Cold iron has 30 hit points per inch of thickness and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10.

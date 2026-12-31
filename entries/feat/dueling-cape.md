@@ -29,5 +29,5 @@ if necessary), and treat it as a buckler. If you are using the cape in this way,
 misses you with a melee attack, as an immediate action you can spend 1 panache point to release your
 cape from your arm and [entangle](ref/rule/entangled) your foe in it. The foe can free it by using a
 full-round action to escape or by destroying the cape; a typical cape has
-[hardness](ref/rule/breaking-things#smashing-an-object) 1 and 3 hit points. You can use this feat with items similar in shape
-and weight to a cape, such as a cloak or a curtain.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 1 and 3 hit points. You can use this
+feat with items similar in shape and weight to a cape, such as a cloak or a curtain.

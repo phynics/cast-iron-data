@@ -27,4 +27,4 @@ wielded against creatures with the water subtype, mundane blackwood weapons igno
 creature's DR (if any), and enchanted blackwood weapons ignore a number of DR equal to 2 times the
 weapon's enhancement bonus. To determine the price of a blackwood item, use the original weight but
 add 20 gp per pound to the price of a masterwork version of that item. Blackwood has 10 hit points
-per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 7.
+per inch of thickness and [hardness](ref/rule/breaking-things#sec-smashing-an-object) 7.

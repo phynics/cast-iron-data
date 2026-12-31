@@ -95,10 +95,10 @@ hydra's body.
 attack that is not an attempt to sever a head affects the body, including area attacks or attacks
 that cause piercing or bludgeoning damage. To sever a head, an opponent must make a sunder attempt
 with a slashing weapon targeting a head. A head is considered a separate weapon with
-[hardness](ref/rule/breaking-things#smashing-an-object) 0 and hit points equal to the hydra's HD. To sever a head, an opponent
-must inflict enough damage to reduce the head's hit points to 0 or less. Severing a head deals
-damage to the hydra's body equal to the hydra's current HD. A hydra can't attack with a severed
-head, but takes no other penalties.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 0 and hit points equal to the hydra's
+HD. To sever a head, an opponent must inflict enough damage to reduce the head's hit points to 0 or
+less. Severing a head deals damage to the hydra's body equal to the hydra's current HD. A hydra
+can't attack with a severed head, but takes no other penalties.
 
 **Regenerate Head (Ex)** When a hydra's head is destroyed, two heads regrow in 1d4 rounds. A hydra
 cannot have more than twice its original number of heads at any one time. To prevent new heads from

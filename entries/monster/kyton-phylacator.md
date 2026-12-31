@@ -126,8 +126,8 @@ bond; once selected, it loses any bond it had with a previous location.
 **Iron Chair (Su)** Each phylacator is bound to a specific metal throne covered with a thousand iron
 spikes, in which it must sit, unarmored, for 15 minutes each day. A phylacator that does not perform
 this ritual loses its regeneration and institutionalized abilities until it can do so. The iron
-chair has [hardness](ref/rule/breaking-things#smashing-an-object) 10 and 500 hit points; if destroyed, a phylacator must spend
-1d12 days on the Plane of Shadow to acquire a replacement.
+chair has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and 500 hit points; if
+destroyed, a phylacator must spend 1d12 days on the Plane of Shadow to acquire a replacement.
 
 **Unnerving Gaze (Su)** A creature that fails its saving throw against a phylacator's gaze is
 overcome with submissive hopelessness, taking a -4 penalty to its CMD for 1d4 rounds. This is a

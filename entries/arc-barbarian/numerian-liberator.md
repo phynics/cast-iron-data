@@ -49,8 +49,8 @@ class skills.
 
 At 2nd level, a Numerian liberator can make devastating attacks against objects and foes with
 breakable components. Damage dealt by the barbarian's attacks ignores an amount of an object's or
-creature's [hardness](ref/rule/breaking-things#smashing-an-object) (if any) equal to 1/2 her class level. This ability replaces
-the uncanny dodge.
+creature's [hardness](ref/rule/breaking-things#sec-smashing-an-object) (if any) equal to 1/2 her
+class level. This ability replaces the uncanny dodge.
 
 ## Disruptor {#disruptor}
 

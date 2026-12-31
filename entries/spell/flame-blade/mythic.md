@@ -20,4 +20,5 @@ The blade's damage increases to 2d6 points of fire damage + 1 point per caster l
 The blade threatens a critical hit on a natural 18-20 as if it were an actual scimitar.
 
 _Augmented (3rd):_ If you expend two uses of mythic power, the blade threatens a critical hit on a
-natural 15-20, and bypasses [hardness](ref/rule/breaking-things#smashing-an-object), fire resistance, and fire immunity.
+natural 15-20, and bypasses [hardness](ref/rule/breaking-things#sec-smashing-an-object), fire
+resistance, and fire immunity.

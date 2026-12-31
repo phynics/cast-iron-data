@@ -51,7 +51,9 @@ Spell resistance: no; see text
 Target: creature touched
 :::
 
-The descriptor and some class levels depend on the version. Protection from chaos is a lawful spell and protection from evil is a good spell; both are also paladin 1 spells. Protection from good is an evil spell and protection from law is a chaotic spell; both are also antipaladin 1 spells.
+The descriptor and some class levels depend on the version. Protection from chaos is a lawful spell
+and protection from evil is a good spell; both are also paladin 1 spells. Protection from good is an
+evil spell and protection from law is a chaotic spell; both are also antipaladin 1 spells.
 
 - [Protection from Evil](ref/spell/protection-from-evil)
 - [Communal Protection from Evil](ref/spell/protection-from-evil-communal)

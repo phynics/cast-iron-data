@@ -44,9 +44,9 @@ gemstone as that spell's sensor and gains darkvision when viewing through that s
 is held or carried by a creature, even within a sack or some other container, the creature wearing
 the crown uses the senses of the creature carrying the gemstone as the sensor instead, whether or
 not the creature carrying the gemstone is aware of the stone's true purpose or even its existence.
-Destroying the gem ([hardness](ref/rule/breaking-things#smashing-an-object) 8, hp 5) severs the link, but a new cat's eye
-gemstone worth at least 100 gp can be fashioned and attuned to the crown. The attunement process
-takes 24 hours.
+Destroying the gem ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, hp 5) severs the
+link, but a new cat's eye gemstone worth at least 100 gp can be fashioned and attuned to the crown.
+The attunement process takes 24 hours.
 
 ### Construction
 

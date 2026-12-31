@@ -33,6 +33,6 @@ weight. Water, ice, and telekinetic force are translucent, but earth, metal, mud
 opaque and block line of sight.
 
 A creature who strikes the _cover_ can easily destroy it. Regardless of its composition, the _cover_
-has [hardness](ref/rule/breaking-things#smashing-an-object) 0, AC 5, and 2 hit points per kineticist level you possess. You can
-have a number of _kinetic covers_ in existence equal to your Constitution modifier +
-[half](ref/misc/fractions-and-rounding) of your kineticist level.
+has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 0, AC 5, and 2 hit points per
+kineticist level you possess. You can have a number of _kinetic covers_ in existence equal to your
+Constitution modifier + [half](ref/misc/fractions-and-rounding) of your kineticist level.

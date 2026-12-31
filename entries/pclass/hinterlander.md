@@ -79,7 +79,7 @@ select a new favored enemy and the bonus for one such enemy increases by 2 (rath
 > aberrations.
 >
 > **Constructs:** The hinterlander's ranged attacks ignore the first 10 points of a construct's DR
-> or [hardness](ref/rule/breaking-things#smashing-an-object).
+> or [hardness](ref/rule/breaking-things#sec-smashing-an-object).
 >
 > **Evil Outsiders:** The hinterlander's ranged attacks are treated as good weapons for the purposes
 > of overcoming [damage reduction](ref/rule/damage-reduction).

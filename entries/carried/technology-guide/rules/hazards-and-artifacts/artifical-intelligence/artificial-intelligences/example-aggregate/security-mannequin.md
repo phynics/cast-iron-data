@@ -42,7 +42,7 @@ hp: 31 (2d10+20)
 Fort: +0
 Ref: +2
 Will: +3
-Immune: construct traits, [hardness](ref/rule/breaking-things#smashing-an-object) 5
+Immune: construct traits, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 5
 Resist: electricity 5, fire 5
 Weaknesses: vulnerable to critical hits and electricity
 Speed: 30 ft.

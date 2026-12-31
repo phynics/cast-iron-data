@@ -99,10 +99,10 @@ Treasure: None
 in order to survive longer periods away from a source of lava. Entering a state of hibernation takes
 1 hour, during which the pyropiscis encases itself in a thick layer of igneous stone. While
 hibernating, a pyropiscis doesn't need to breathe, drink, or eat. The stone casing has
-[hardness](ref/rule/breaking-things#smashing-an-object) 8 and 90 hit points. As long as the casing remains intact, the
-pyropiscis within remains unharmed. The pyropiscis remains in a state of hibernation until it senses
-lava (or another source of extreme heat) nearby, at which point it breaks out of its case over the
-course of 1d4 minutes.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8 and 90 hit points. As long as the
+casing remains intact, the pyropiscis within remains unharmed. The pyropiscis remains in a state of
+hibernation until it senses lava (or another source of extreme heat) nearby, at which point it
+breaks out of its case over the course of 1d4 minutes.
 
 **Lava Bomb (Ex)** Like an active volcano, a pyropiscis can spit a lava bomb - a blob of molten
 rock - as a ranged attack (range increment 30 feet). If a lava bomb hits, it deals 3d6 points of

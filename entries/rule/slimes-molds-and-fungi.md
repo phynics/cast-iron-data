@@ -49,7 +49,8 @@ round of contact, the slime can be scraped off a creature (destroying the scrapi
 after that it must be frozen, burned, or cut away (dealing damage to the victim as well). Anything
 that deals cold or fire damage, sunlight, or a [remove disease](ref/spell/remove-disease) spell
 destroys a patch of green slime. Against wood or metal, green slime deals 2d6 points of damage per
-round, ignoring metal's [hardness](ref/rule/breaking-things#smashing-an-object) but not that of wood. It does not harm stone.
+round, ignoring metal's [hardness](ref/rule/breaking-things#sec-smashing-an-object) but not that of
+wood. It does not harm stone.
 
 **Phosphorescent Fungus:** This strange underground fungus gives off a soft violet glow that
 illuminates underground caverns and passages as well as a candle does. Rare patches of fungus

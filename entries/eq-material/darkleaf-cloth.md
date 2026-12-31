@@ -36,7 +36,8 @@ hide might be possible). Because darkleaf cloth remains flexible, it cannot be u
 rigid items such as shields or metal armors. Armors fashioned from darkleaf cloth are always
 masterwork items; the masterwork cost is included in the listed prices.
 
-Darkleaf cloth has 20 hit points per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 10.
+Darkleaf cloth has 20 hit points per inch of thickness and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10.
 
 |Type of Darkleaf Cloth Item|Item Price Modifier|
 | --- | --- |

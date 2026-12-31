@@ -38,8 +38,9 @@ tipped over. The fortress has a small door that opens only at the command of the
 fortress - even [knock](ref/spell/knock) spells can't open the door.
 
 The [adamantine](ref/eq-material/adamantine) walls of an instant fortress have 100 hit points and
-[hardness](ref/rule/breaking-things#smashing-an-object) 20. The fortress cannot be repaired except by a [wish](ref/spell/wish)
-or a [miracle](ref/spell/miracle), which restores 50 points of damage taken.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 20. The fortress cannot be repaired
+except by a [wish](ref/spell/wish) or a [miracle](ref/spell/miracle), which restores 50 points of
+damage taken.
 
 The fortress springs up in just 1 round, with the door facing the device's owner. The door opens and
 closes instantly at his command. People and creatures nearby (except the owner) must be careful not

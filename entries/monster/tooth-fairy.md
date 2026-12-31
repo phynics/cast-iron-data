@@ -106,12 +106,12 @@ save DC is Constitution-based.
 
 **Pliers (Su)** Each tooth fairy owns a pair of pliers it uses to torment its victims. In the hands
 of a tooth fairy, the pliers deal damage as a +1 dagger wielded by a Medium creature. The pliers
-have [hardness](ref/rule/breaking-things#smashing-an-object) 10 and 3 hit points. If its pliers are destroyed, a tooth fairy is
-stunned for 1 round. If the tooth fairy is killed, the pliers rust away into worthless splinters 1d4
-rounds later. A tooth fairy can create a new pair of pliers by spending one hour crafting (no
-materials required), which destroys the previous pair. The pliers grant the tooth fairy the
-[Greater Dirty Trick](ref/feat/greater-dirty-trick) feat and a +4 bonus on dirty trick and steal
-combat maneuvers.
+have [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and 3 hit points. If its pliers
+are destroyed, a tooth fairy is stunned for 1 round. If the tooth fairy is killed, the pliers rust
+away into worthless splinters 1d4 rounds later. A tooth fairy can create a new pair of pliers by
+spending one hour crafting (no materials required), which destroys the previous pair. The pliers
+grant the tooth fairy the [Greater Dirty Trick](ref/feat/greater-dirty-trick) feat and a +4 bonus on
+dirty trick and steal combat maneuvers.
 
 **Tricky Thief (Su)** A tooth fairy can use a dirty trick combat maneuver with its pliers to pinch
 an opponent's fingers, or a steal combat maneuver to steal an opponent's tooth. A finger pinch deals

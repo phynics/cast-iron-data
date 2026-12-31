@@ -30,5 +30,5 @@ creature takes 1d3 points of cold damage + 1/4 the ranger's level and is
 [entangled](ref/rule/entangled) and stuck to the ground, similar to the effect of a
 [tanglefoot bag](ref/eq-weapon/tanglefoot-bag). A successful Reflex save halves the damage and means
 the creature is not stuck to the floor by the ice. The ice is 1 inch thick per 2 Hit Dice of the
-ranger (minimum 1), has [hardness](ref/rule/breaking-things#smashing-an-object) 0 and 3 hit points per inch of thickness, and
-melts in 2d4 rounds.
+ranger (minimum 1), has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 0 and 3 hit
+points per inch of thickness, and melts in 2d4 rounds.

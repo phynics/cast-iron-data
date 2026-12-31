@@ -15,5 +15,5 @@ kind = "item"
 category = "Special Materials"
 +++
 
-Steel has a [Hardness](ref/rule/breaking-things#smashing-an-object) of 10 and 30 hp per inch of thickness. See:
-[Table 7-13](ref/rule/breaking-things).
+Steel has a [Hardness](ref/rule/breaking-things#sec-smashing-an-object) of 10 and 30 hp per inch of
+thickness. See: [Table 7-13](ref/rule/breaking-things).

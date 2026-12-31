@@ -61,13 +61,14 @@ component's cost never exceeds 10 gp × the runesage's caster level. If the spel
 component that surpasses the cost limit, the runesage must have the material component on hand to
 cast the spell, as normal.
 
-A runic focus has an AC of 24, 10 hit points, and [hardness](ref/rule/breaking-things#smashing-an-object) 5, as per an _ioun
-stone_. While the first runic focus a runesage creates is free, replacement runic foci can be
-created using the standard rules for replacing a bonded object for a wizard's arcane bond. When a
-runesage creates a new runic focus, she can focus it on a different school of Thassilonian magic
-than her previous focus as long as the new school is not one that was an oppositional school from
-her previous focus. For example, a runesage with a runic focus on necromancy could abandon that
-focus and replace it with a new focus on any school other than abjuration and enchantment (as these
-two schools are opposition schools to Thassilonian necromancy).
+A runic focus has an AC of 24, 10 hit points, and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, as per an _ioun stone_. While the
+first runic focus a runesage creates is free, replacement runic foci can be created using the
+standard rules for replacing a bonded object for a wizard's arcane bond. When a runesage creates a
+new runic focus, she can focus it on a different school of Thassilonian magic than her previous
+focus as long as the new school is not one that was an oppositional school from her previous focus.
+For example, a runesage with a runic focus on necromancy could abandon that focus and replace it
+with a new focus on any school other than abjuration and enchantment (as these two schools are
+opposition schools to Thassilonian necromancy).
 
 This ability alters arcane bond and replaces arcane school.

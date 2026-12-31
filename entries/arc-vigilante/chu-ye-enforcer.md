@@ -54,11 +54,12 @@ effect related to type, whichever is worse for him.
 ## Oni Mask (Ex) {#oni-mask}
 
 A Chu Ye enforcer gains a grotesque horned mask that he must wear when assuming his vigilante
-identity. The mask has 10 hit points per vigilante level he has and [hardness](ref/rule/breaking-things#smashing-an-object) 5.
-While wearing the mask, the Chu Ye enforcer gains a bonus to Intimidate equal to 1/2 his level
-(minimum +1). Without this mask, a Chu Ye enforcer can't assume his vigilante identity. A Chu Ye
-enforcer who loses his mask can replace it after 1 day through a specialized ritual that takes 8
-hours to complete and costs 200 gp per vigilante level he has.
+identity. The mask has 10 hit points per vigilante level he has and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 5. While wearing the mask, the Chu Ye
+enforcer gains a bonus to Intimidate equal to 1/2 his level (minimum +1). Without this mask, a Chu
+Ye enforcer can't assume his vigilante identity. A Chu Ye enforcer who loses his mask can replace it
+after 1 day through a specialized ritual that takes 8 hours to complete and costs 200 gp per
+vigilante level he has.
 
 This alters dual identity.
 

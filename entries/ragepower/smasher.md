@@ -17,5 +17,6 @@ ability_type = "Ex"
 +++
 
 Once per rage, whenever the barbarian makes an attack against an unattended object or a
-[sunder](ref/rule/sunder) combat maneuver, she can ignore the object's [hardness](ref/rule/breaking-things#smashing-an-object).
-This ability must be used before the attack roll or sunder check is made.
+[sunder](ref/rule/sunder) combat maneuver, she can ignore the object's
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). This ability must be used before the
+attack roll or sunder check is made.

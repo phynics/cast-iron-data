@@ -73,5 +73,5 @@ A target bound by this spell can be freed by only [freedom](ref/spell/freedom),
 [miracle](ref/spell/miracle), or [wish](ref/spell/wish).
 [Polymorph any object](ref/spell/polymorph-any-object) restores the target's normal form for 24
 hours. Scribe's binding makes the imprisoning tome supernaturally durable
-([hardness](ref/rule/breaking-things#smashing-an-object) 20, 10 hp per HD the imprisoned creature had). Destroying the tome
-immediately slays the creature imprisoned within.
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 20, 10 hp per HD the imprisoned
+creature had). Destroying the tome immediately slays the creature imprisoned within.

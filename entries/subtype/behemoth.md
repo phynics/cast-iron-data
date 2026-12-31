@@ -34,10 +34,10 @@ power. Behemoths possess the following traits unless otherwise noted.
 - Behemoths eat, but do not breathe or sleep.
 - **Ruinous (Su):** A behemoth's natural attacks penetrate
   [damage reduction](ref/rule/damage-reduction) as if they were epic and magic, and ignore up to 20
-  points of [hardness](ref/rule/breaking-things#smashing-an-object) on objects struck. As a swift action, whenever it strikes a
-  creature or object with a spell effect in place, it can attempt to dispel one randomly determined
-  spell effect on that creature as if with a [greater dispel magic](ref/spell/dispel-magic-greater)
-  (CL 20th).
+  points of [hardness](ref/rule/breaking-things#sec-smashing-an-object) on objects struck. As a
+  swift action, whenever it strikes a creature or object with a spell effect in place, it can
+  attempt to dispel one randomly determined spell effect on that creature as if with a
+  [greater dispel magic](ref/spell/dispel-magic-greater) (CL 20th).
 - **Unstoppable (Ex):** If a behemoth starts its turn suffering from any or all of the following
   conditions, it recovers from them at the end of its turn: blind, confused, dazed, deafened,
   dazzled, exhausted, fatigued, nauseated, sickened, slowed, staggered, and stunned.

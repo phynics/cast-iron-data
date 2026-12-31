@@ -40,8 +40,9 @@ Because dragonhide armor isn't made of metal, druids can wear it without penalty
 Dragonhide armor costs twice as much as masterwork armor of that type, but it takes no longer to
 make than ordinary armor of that type (double all Craft results).
 
-Dragonhide has 10 hit points per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 10. The hide of
-a dragon is typically between 1/2 inch and 1 inch thick.
+Dragonhide has 10 hit points per inch of thickness and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10. The hide of a dragon is typically
+between 1/2 inch and 1 inch thick.
 
 A classic status symbol for adventurers across Golarion, dragonhide armor is coveted for its
 toughness. Though smiths have been making dragonhide armor for centuries without the benefit of

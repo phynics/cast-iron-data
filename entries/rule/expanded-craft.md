@@ -27,7 +27,7 @@ This entry also includes two useful Craft skills not specifically listed in the 
 |Identify a famous maker's mark^[1](ref/rule/expanded-craft#footnote-1)^|By item type|10|
 |Identify an obscure maker's mark^[1](ref/rule/expanded-craft#footnote-1)^|By item type|20|
 |Identify the creator of an item with no mark^[1](ref/rule/expanded-craft#footnote-1)^|By item type|30|
-|Determine the [hardness](ref/rule/breaking-things#smashing-an-object) and hit points of an item^[1](ref/rule/expanded-craft#footnote-1)^|By item type|20|
+|Determine the [hardness](ref/rule/breaking-things#sec-smashing-an-object) and hit points of an item^[1](ref/rule/expanded-craft#footnote-1)^|By item type|20|
 |Determine the items an alchemist makes with substances from his lab^[1](ref/rule/expanded-craft#footnote-1)^|Alchemy|15|
 |Etch metal armor plates with decorative designs|Armor or paintings|15|
 |Identify a suit of masterwork armor on sight|Armor|15|

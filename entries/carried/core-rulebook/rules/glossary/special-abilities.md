@@ -1123,7 +1123,7 @@ body = [
 ]
 foot = [
   [
-    { text = "\\* Note that this does not give the ability to ignore [hardness](ref/rule/breaking-things#smashing-an-object), like an actual adamantine weapon does", colspan = 2 },
+    { text = "\\* Note that this does not give the ability to ignore [hardness](ref/rule/breaking-things#sec-smashing-an-object), like an actual adamantine weapon does", colspan = 2 },
   ],
 ]
 :::

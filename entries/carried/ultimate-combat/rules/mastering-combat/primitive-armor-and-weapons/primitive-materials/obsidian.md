@@ -30,8 +30,8 @@ their type do.
 Obsidian can be used to craft light and one-handed weapons that do piercing or slashing damage, as
 well as spear tips and arrowheads.
 
-Obsidian weapons have half the [hardness](ref/rule/breaking-things#smashing-an-object) of their base weapon and have the
-fragile quality.
+Obsidian weapons have half the [hardness](ref/rule/breaking-things#sec-smashing-an-object) of their
+base weapon and have the fragile quality.
 
 ## Armor {#armor}
 

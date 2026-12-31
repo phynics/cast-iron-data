@@ -42,7 +42,8 @@ follower of the deity can drive the statue into the ground and spend 10 minutes 
 _[hallow](ref/spell/hallow)_ or _[unhallow](ref/spell/unhallow)_ centered on the statue. This
 functions as the chosen spell except all effects end after 24 hours or when the statue is destroyed.
 The statue loses all abilities after using this effect, but it retains its reshaped image. A
-malleable monument has [hardness](ref/rule/breaking-things#smashing-an-object) 8 and 25 hit points.
+malleable monument has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 8 and 25 hit
+points.
 
 ### Construction
 

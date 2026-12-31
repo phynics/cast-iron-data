@@ -58,8 +58,8 @@ caster level for this effect is equal to its Hit Dice.
 works as [imprisonment](ref/spell/imprisonment), but only while the target is touching an icy
 surface. A white dragon can use this ability once per day (CL equals dragon's HD). Targets entombed
 by this ability can be freed by casting [freedom](ref/spell/freedom) or by physically freeing the
-creature from the ice ([Hardness](ref/rule/breaking-things#smashing-an-object) 0, 360 hit points). The save DC is
-Charisma-based.
+creature from the ice ([Hardness](ref/rule/breaking-things#sec-smashing-an-object) 0, 360 hit
+points). The save DC is Charisma-based.
 
 **Icewalking (Ex)** This ability works like the [spider climb](ref/spell/spider-climb) spell, but
 the surfaces the dragon climbs must be icy. The dragon can move across icy surfaces without penalty

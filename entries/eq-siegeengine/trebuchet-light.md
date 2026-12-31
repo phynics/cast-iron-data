@@ -28,8 +28,9 @@ Trebuchets have a minimum range of 150 feet.
 **Light:** These Large siege engines typically hurl large stones indirectly at a target (targeting
 DC 15). A light trebuchet's ammunition scatters on contact, dealing full damage to the target square
 and half its damage to creatures and objects within 5 feet of the target square (creatures can make
-a DC 15 Reflex save to halve the damage again). Light trebuchets have a [hardness](ref/rule/breaking-things#smashing-an-object)
-of 5 and 50 hit points. One use of light trebuchet stones costs 15 gp and weighs 60 pounds.
+a DC 15 Reflex save to halve the damage again). Light trebuchets have a
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 and 50 hit points. One use of light
+trebuchet stones costs 15 gp and weighs 60 pounds.
 
 ::: statblock
 title = "Light"

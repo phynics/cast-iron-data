@@ -56,8 +56,8 @@ The device can function in water up to 900 feet deep. It holds enough air for a 
 survive 1d4+1 hours (twice as long for a single occupant).
 
 When active, an apparatus of the crab has the following characteristics: **hp** 200;
-**[hardness](ref/rule/breaking-things#smashing-an-object)** 15; **Speed** 20 ft., swim 20 ft.; **AC** 20 (-1 size, +11
-natural); **Melee** 2 pincers +12 (2d8); **CMB** +14; **CMD** 24.
+**[hardness](ref/rule/breaking-things#sec-smashing-an-object)** 15; **Speed** 20 ft., swim 20 ft.;
+**AC** 20 (-1 size, +11 natural); **Melee** 2 pincers +12 (2d8); **CMB** +14; **CMD** 24.
 
 ### Construction
 

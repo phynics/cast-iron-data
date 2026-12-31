@@ -80,16 +80,17 @@ and a projectile is loaded into a grooved slider for release. Ballistae are dire
 
 ::: paragraph indented
 This common type of ballista, also called an arbalest or scorpion, is size Large, maneuverable, and
-often mounted atop towers or even vehicles. Light ballistae have a [hardness](ref/rule/breaking-things#smashing-an-object) of 5
-and 50 hit points. Light ballista bolts cost 10 gp each and weigh 10 pounds.
+often mounted atop towers or even vehicles. Light ballistae have a
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 and 50 hit points. Light ballista
+bolts cost 10 gp each and weigh 10 pounds.
 :::
 
 ## Heavy {#heavy}
 
 ::: paragraph indented
 These Huge-sized siege engines are commonly used as castle defenses, as well as on large warships.
-Heavy ballistae have a [hardness](ref/rule/breaking-things#smashing-an-object) of 5 and 100 hit points. Heavy ballista bolts
-cost 30 gp and weigh 20 pounds each.
+Heavy ballistae have a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 and 100 hit
+points. Heavy ballista bolts cost 30 gp and weigh 20 pounds each.
 :::
 
 ## Gate Breaker {#gate-breaker}
@@ -97,6 +98,7 @@ cost 30 gp and weigh 20 pounds each.
 ::: paragraph indented
 This massive ballista fires specially weighted quarrels with blunt mental tips. These are used as
 long-range battering rams, shot at walls or the gates of castles. When they hit a wooden structure,
-they have a critical range of 19–20/×3. Gate breaker ballistae have a [hardness](ref/rule/breaking-things#smashing-an-object)
-of 5 and 200 hit points. Gate breaker ballista bolts cost 50 gp and weigh 30 pounds each.
+they have a critical range of 19–20/×3. Gate breaker ballistae have a
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 and 200 hit points. Gate breaker
+ballista bolts cost 50 gp and weigh 30 pounds each.
 :::

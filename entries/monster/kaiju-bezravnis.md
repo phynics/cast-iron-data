@@ -101,9 +101,9 @@ the target of its burrowing charge attack, it deals double damage with its attac
 standing in or flying less than 50 feet above the space Bezravnis occupies at the end of this charge
 are immediately subjected to Bezravnis's trample attack. Any buildings entirely within this space
 take double damage from the trample attack (4d8+54 points)-this damage bypasses
-[hardness](ref/rule/breaking-things#smashing-an-object). In addition, Huge or smaller creatures must succeed at a DC 40 Reflex
-save or be buried in earth, as if by a cave-in or collapse. This bury zone extends into all squares
-affected by Bezravnis's reach.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). In addition, Huge or smaller creatures
+must succeed at a DC 40 Reflex save or be buried in earth, as if by a cave-in or collapse. This bury
+zone extends into all squares affected by Bezravnis's reach.
 
 **Heat Beam (Su)** Once every 4 rounds, Bezravnis can fire beams of searing heat and fire from one
 of its three stingers. Each stinger's heat beam is a separate attack with its own 4-round recharge

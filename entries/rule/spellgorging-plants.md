@@ -34,4 +34,5 @@ Most animals avoid eating spellgorging plants because of their bizarre and unple
 creature consuming a spellgorging plant must succeed at a DC 20 Fortitude save or become sickened
 for 1d4 hours. A spellgorging plant loses its ability to consume magic if it is destroyed -
 spellgorging plants have SR 20 for the purposes of resisting magical spell effects, but they
-otherwise have normal hit points and [hardness](ref/rule/breaking-things#smashing-an-object) for plants of their type.
+otherwise have normal hit points and [hardness](ref/rule/breaking-things#sec-smashing-an-object) for
+plants of their type.

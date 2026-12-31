@@ -106,7 +106,8 @@ Treasure: Double (padded armor, dagger, other treasure)
 **Blood Well (Su)** Every baetriov crafts a blood well, a bath or pool of magically fresh blood that
 preserves her false youth and immortality. So long as the well is empowered, a destroyed baetriov
 automatically re-forms in her blood well after 1d10 nights. Only destroying the pool prevents this
-return. A typical blood well has [hardness](ref/rule/breaking-things#smashing-an-object) 8 and 100 hp.
+return. A typical blood well has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 8 and
+100 hp.
 
 The blood well must be refreshed by sacrificing humanoid creatures; a sacrificed humanoid empowers
 the blood well for a number of months equal to the victim's Hit Dice. If not refreshed again before

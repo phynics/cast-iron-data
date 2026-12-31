@@ -83,8 +83,8 @@ This replaces swift tracker.
 
 ## Invincible (Su) {#invincible}
 
-At 17th level, a summit sentinel takes on the unyielding [hardness](ref/rule/breaking-things#smashing-an-object) of the
-mountains. While in her roots of the mountain defensive stance, she is immune to critical hits and
-precision damage.
+At 17th level, a summit sentinel takes on the unyielding
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of the mountains. While in her roots of
+the mountain defensive stance, she is immune to critical hits and precision damage.
 
 This replaces hide in plain sight.

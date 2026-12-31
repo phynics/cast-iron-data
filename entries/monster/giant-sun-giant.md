@@ -115,8 +115,8 @@ must succeed at a DC 24 Fortitude save or be permanently blinded. The save DC is
 the sun darts target touch AC, and the sun darts deal an additional 2d6 points of fire damage. A
 Large or smaller creature damaged by a sun giant's sun dart becomes entangled and immobilized. A
 creature can free itself with a successful DC 24 Escape Artist or Strength check as a standard
-action or by breaking the sun dart ([hardness](ref/rule/breaking-things#smashing-an-object) 5, hp 20). The save DC is
-Dexterity-based.
+action or by breaking the sun dart ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 5,
+hp 20). The save DC is Dexterity-based.
 
 ### Description
 

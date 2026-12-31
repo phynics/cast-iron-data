@@ -50,7 +50,10 @@ Spell resistance: no; see text
 Area: 10-ft.-radius emanation from touched creature
 :::
 
-The descriptor and some class levels depend on the version. Magic circle against chaos is a lawful spell and magic circle against evil is a good spell; both are also paladin 3 spells. Magic circle against good is an evil spell and magic circle against law is a chaotic spell; both are also antipaladin 3 spells.
+The descriptor and some class levels depend on the version. Magic circle against chaos is a lawful
+spell and magic circle against evil is a good spell; both are also paladin 3 spells. Magic circle
+against good is an evil spell and magic circle against law is a chaotic spell; both are also
+antipaladin 3 spells.
 
 - [Magic Circle Against Evil](ref/spell/magic-circle-against-evil)
 - [Magic Circle Against Chaos](ref/spell/magic-circle-against-chaos)

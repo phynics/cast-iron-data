@@ -38,10 +38,11 @@ transforms back to its original form.
 
 While transformed, a concealed weapon doesn't register as magical, as per
 [magic aura](ref/spell/magic-aura), though it retains the weight, hit points, and any
-[hardness](ref/rule/breaking-things#smashing-an-object) of its original form. A concealed weapon cannot assume the form of an
-object made from a special material (such as [adamantine](ref/eq-material/adamantine)) unless it is
-already made of that material. For instance, a wooden club cannot transform into a mithral frying
-pan, but a [mithral](ref/eq-material/mithral) dagger can.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of its original form. A concealed weapon
+cannot assume the form of an object made from a special material (such as
+[adamantine](ref/eq-material/adamantine)) unless it is already made of that material. For instance,
+a wooden club cannot transform into a mithral frying pan, but a [mithral](ref/eq-material/mithral)
+dagger can.
 
 Transforming a concealed weapon into a mundane form requires a standard action, while returning it
 to its weapon form requires a move action. This transformation lasts until it is changed back into

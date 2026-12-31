@@ -103,11 +103,11 @@ detection do not take this penalty.
 **Manifest Gems (Su)** As a swift action, a khardajeen can turn some of its liquid body into a
 hardened, gem-like structure. These gems appear at the ends of its four tentacles. A manifested gem
 lasts indefinitely, or until dismissed as a swift action. Manifested gems have a
-[hardness](ref/rule/breaking-things#smashing-an-object) of 10, 25 hit points, and AC 22. A destroyed gem cannot be reformed for
-1 round. A manifested gem grants the khardajeen an ability based on its coloration. Only one gem of
-each color can be manifested at a time. Manifested gems are otherwise treated as ongoing spell
-effects, counting as 6th-level spells. The khardajeen is considered caster level 14th for the
-purposes of its gem abilities.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 10, 25 hit points, and AC 22. A
+destroyed gem cannot be reformed for 1 round. A manifested gem grants the khardajeen an ability
+based on its coloration. Only one gem of each color can be manifested at a time. Manifested gems are
+otherwise treated as ongoing spell effects, counting as 6th-level spells. The khardajeen is
+considered caster level 14th for the purposes of its gem abilities.
 
 - Blue-While manifested, this gem grants the ability to shoot a ray as a ranged touch attack against
   a creature within 120 feet. A creature struck by the ray takes 6d6 points of cold damage.

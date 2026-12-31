@@ -31,9 +31,9 @@ Covered walls often bear paintings, carved reliefs, or other decoration. Superio
 no more difficult to destroy than regular masonry walls but are more difficult to climb (DC 25).
 
 **Reinforced Masonry Walls:** These are masonry walls with iron bars on one or both sides of the
-wall, or placed within the wall to strengthen it. The [hardness](ref/rule/breaking-things#smashing-an-object) of a reinforced
-wall remains the same, but its hit points are doubled and the Strength check DC to break through it
-is increased by 10.
+wall, or placed within the wall to strengthen it. The
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of a reinforced wall remains the same,
+but its hit points are doubled and the Strength check DC to break through it is increased by 10.
 
 **Hewn Stone Walls:** Such walls usually result when a chamber or passage is tunneled out from solid
 rock. The rough surface of a hewn wall frequently provides minuscule ledges where fungus grows and
@@ -57,12 +57,12 @@ animal pens, storage bins, and temporary structures, or just to make a number of
 of a larger one.
 
 **Magically Treated Walls:** These walls are stronger than average, with a greater
-[hardness](ref/rule/breaking-things#smashing-an-object), more hit points, and a higher break DC. Magic can usually double the
-hardness and hit points of a wall and add up to 20 to the break DC. A magically treated wall also
-gains a saving throw against spells that could affect it, with the save bonus equaling 2 + 1/2 the
-caster level of the magic reinforcing the wall. Creating a magic wall requires the
-[Craft Wondrous Item](ref/feat/craft-wondrous-item) feat and the expenditure of 1,500 gp for each
-10-foot-by-10-foot wall section.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object), more hit points, and a higher break DC.
+Magic can usually double the hardness and hit points of a wall and add up to 20 to the break DC. A
+magically treated wall also gains a saving throw against spells that could affect it, with the save
+bonus equaling 2 + 1/2 the caster level of the magic reinforcing the wall. Creating a magic wall
+requires the [Craft Wondrous Item](ref/feat/craft-wondrous-item) feat and the expenditure of 1,500
+gp for each 10-foot-by-10-foot wall section.
 
 **Walls with Arrow Slits:** Walls with arrow slits can be made of any durable material but are most
 commonly masonry, hewn stone, or wood. Such a wall allows defenders to fire arrows or crossbow bolts

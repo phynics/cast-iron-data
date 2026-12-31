@@ -33,10 +33,11 @@ changes hue in sunlight. A jar of mottled clay can be thrown as a ranged touch a
 increment of 10 feet.
 
 When the jar strikes a creature or a solid object, a mound of earth and clay rises up from where it
-struck. The mound is 5 feet wide and 10 feet tall, and has a [hardness](ref/rule/breaking-things#smashing-an-object) of 2 and
-40 hit points. A creature struck by a direct hit must succeed at a DC 13 Reflex save or be pushed
-back 5 feet and knocked [prone](ref/rule/prone) as the mound erupts where the target was standing.
-Success allows the creature struck to move 5 feet in any direction and avoid being knocked prone.
+struck. The mound is 5 feet wide and 10 feet tall, and has a
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 2 and 40 hit points. A creature
+struck by a direct hit must succeed at a DC 13 Reflex save or be pushed back 5 feet and knocked
+[prone](ref/rule/prone) as the mound erupts where the target was standing. Success allows the
+creature struck to move 5 feet in any direction and avoid being knocked prone.
 
 The mound lasts for 3 rounds before losing its structure and collapsing into a pile of dirt. A
 creature can topple a mound with a successful DC 18 Strength check; creatures within 10 feet on the

@@ -64,6 +64,6 @@ Only Fine creatures with negligible Strength can be caught in the webbing (inclu
 other creatures can pull themselves free without making a Strength check or taking an action. The
 webbing is sticky enough to hold twigs, leaves, dirt, and other light items, allowing you to conceal
 the shelter. The shelter is watertight and insulated when the door is closed. Its surface has a
-[hardness](ref/rule/breaking-things#smashing-an-object) of 0 and 2 hit points for every 5-foot square of web surface area. It
-takes normal damage from fire and burns as easily as wood. When the spell ends, the webbing decays
-rapidly and disappears.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 0 and 2 hit points for every 5-foot
+square of web surface area. It takes normal damage from fire and burns as easily as wood. When the
+spell ends, the webbing decays rapidly and disappears.

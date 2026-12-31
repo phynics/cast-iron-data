@@ -30,8 +30,8 @@ of their type do.
 Light and one-handed bludgeoning weapons, spears, axes, daggers, and arrowheads can all be made of
 stone.
 
-Weapons made of stone have half the [hardness](ref/rule/breaking-things#smashing-an-object) of their base weapons, and have the
-fragile condition.
+Weapons made of stone have half the [hardness](ref/rule/breaking-things#sec-smashing-an-object) of
+their base weapons, and have the fragile condition.
 
 ## Armor {#armor}
 

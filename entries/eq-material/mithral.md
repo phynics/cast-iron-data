@@ -38,7 +38,8 @@ while a quarterstaff cannot.) Mithral weapons count as silver for the purpose of
 Weapons and armors fashioned from mithral are always masterwork items as well; the masterwork cost
 is included in the prices given below.
 
-Mithral has 30 hit points per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 15.
+Mithral has 30 hit points per inch of thickness and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 15.
 
 |Type of Mithral Item|Item Price Modifier|
 | --- | --- |

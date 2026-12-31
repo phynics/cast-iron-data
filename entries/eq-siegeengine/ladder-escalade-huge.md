@@ -18,10 +18,10 @@ category = "Siege Engines"
 ## Ladder, escalade
 
 Escalade ladders have spiked bases for stability, and the upper 5 feet are metal-shod, with
-[hardness](ref/rule/breaking-things#smashing-an-object) 10 and 20 hit points. The remainder of the ladder is wooden and has
-hardness 5 and hit points based on its size. Large escalade ladders have 20 hit points, Huge ones
-have 30 hit points, Gargantuan ones have 80 hit points, and Colossal ones have 120 hit points.
-Escalade ladders cannot be armored.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and 20 hit points. The remainder of
+the ladder is wooden and has hardness 5 and hit points based on its size. Large escalade ladders
+have 20 hit points, Huge ones have 30 hit points, Gargantuan ones have 80 hit points, and Colossal
+ones have 120 hit points. Escalade ladders cannot be armored.
 
 ### Table 3-16: Bridges and Escalade Ladders
 

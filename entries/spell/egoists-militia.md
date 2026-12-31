@@ -47,8 +47,9 @@ and damage rolls, but the weapons function independently from the primary caster
 make attacks on the primary caster's initiative. When moving, egoist weapons have a fly speed of 100
 feet. An egoist weapon uses the statistics of the base weapon and retains its magical enhancements
 and material properties. For every 2 Hit Dice the primary caster has, an egoist weapon has a
-[hardness](ref/rule/breaking-things#smashing-an-object) of 10 and 5 hit points (magical weapons maintain their additional
-bonuses to AC and HP). When an egoist weapon is reduced to 0 hit points, it is destroyed.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 10 and 5 hit points (magical weapons
+maintain their additional bonuses to AC and HP). When an egoist weapon is reduced to 0 hit points,
+it is destroyed.
 
 All casters who were part of the ritual can issue simple commands to the egoist weapons, and the
 weapons follow these commands to the best of their abilities. If an egoist weapon completes its task

@@ -23,8 +23,8 @@ rounds of a fuse being lit if carried). When it explodes, it deals 6d6 points of
 bludgeoning damage to all creatures and objects within 30 feet of the target square. On a siege
 engine mishap, this ammunition explodes before it is launched, dealing its damage to the siege
 engine and all nearby creatures and wooden objects as if one of the spaces of the siege engine (crew
-leader's choice) were the target square. It ignores the [hardness](ref/rule/breaking-things#smashing-an-object) of wood and
-stone.
+leader's choice) were the target square. It ignores the
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of wood and stone.
 
 ::: statblock
 Cost: 600 gp

@@ -42,11 +42,11 @@ This alters the brawler's class skills.
 ## Constructed Limb (Ex) {#constructed-limb}
 
 A constructed pugilist begins play with a special prosthetic limb built for fighting and typically
-made of iron, steel, stone, or wood, with the corresponding [hardness](ref/rule/breaking-things#smashing-an-object) and hit
-points (see page 175 of the _Pathfinder RPG Core Rulebook_). She treats attacks with this limb as
-unarmed strikes that gain all the benefits of the brawler's unarmed strike class feature. She treats
-the limb as a light weapon and is proficient with it. Removing or reattaching the constructed limb
-takes 10 minutes.
+made of iron, steel, stone, or wood, with the corresponding
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and hit points (see page 175 of the
+_Pathfinder RPG Core Rulebook_). She treats attacks with this limb as unarmed strikes that gain all
+the benefits of the brawler's unarmed strike class feature. She treats the limb as a light weapon
+and is proficient with it. Removing or reattaching the constructed limb takes 10 minutes.
 
 The constructed pugilist can improve her constructed limb as if it were a normal melee weapon. For
 the purpose of rebuilding the limb as a masterwork weapon, rebuilding the limb out of a special

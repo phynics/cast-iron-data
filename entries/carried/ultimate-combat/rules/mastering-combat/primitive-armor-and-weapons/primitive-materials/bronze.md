@@ -31,13 +31,13 @@ weak to be used for two-handed weapons made entirely out of metal, and cannot ty
 craft polearms, with the exception of the rhomphaia, which is provided in the section on Bronze Age
 equipment.
 
-Bronze weapons have the [hardness](ref/rule/breaking-things#smashing-an-object) of their base weapons but also have the fragile
-quality. Bronze weapons do the same damage as steel weapons of the same type, and have the same cost
-and weight.
+Bronze weapons have the [hardness](ref/rule/breaking-things#sec-smashing-an-object) of their base
+weapons but also have the fragile quality. Bronze weapons do the same damage as steel weapons of the
+same type, and have the same cost and weight.
 
 ## Armor {#armor}
 
 Bronze can be used to create any medium or light armor made entirely of metal or that has metal
 components. It protects a creature as well as steel armor does, but it has the fragile quality.
 Bronze armor has the same cost and weight as normal steel armor of its type. Bronze armor has a
-[hardness](ref/rule/breaking-things#smashing-an-object) of 9.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 9.

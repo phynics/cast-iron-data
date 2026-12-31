@@ -25,7 +25,7 @@ caster crafting the wand.
 
 **Physical Description:** A wand is 6 to 12 inches long, 1/4 inch thick, and weighs no more than 1
 ounce. Most wands are wood, but some are bone, metal, or even crystal. A typical wand has AC 7, 5
-hit points, [hardness](ref/rule/breaking-things#smashing-an-object) 5, and a break DC of 16.
+hit points, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, and a break DC of 16.
 
 **Activation:** Wands use the spell trigger activation method, so casting a spell from a wand is
 usually a standard action that doesn't provoke attacks of opportunity. (If the spell being cast has

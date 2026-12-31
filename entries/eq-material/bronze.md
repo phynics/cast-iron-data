@@ -25,12 +25,12 @@ heads can be crafted from bronze, even those that are parts of two-handed weapon
 weak to be used for two-handed weapons made entirely out of metal, and cannot typically be used to
 craft polearms, with the exception of the [rhomphaia](ref/eq-weapon/rhomphaia).
 
-Bronze weapons have the [hardness](ref/rule/breaking-things#smashing-an-object) of their base weapons but also have the
-[fragile](ref/misc/fragile) quality. Bronze weapons deal the same damage as steel weapons of the
-same type, and have the same cost and weight.
+Bronze weapons have the [hardness](ref/rule/breaking-things#sec-smashing-an-object) of their base
+weapons but also have the [fragile](ref/misc/fragile) quality. Bronze weapons deal the same damage
+as steel weapons of the same type, and have the same cost and weight.
 
 Bronze can be used to create any medium or light armor that are made entirely of metal or that have
 metal components. Bronze armor protects a creature as well as steel armor does, but it has the
 fragile quality. Bronze armor has the same cost and weight as normal steel armor of its type. Bronze
-armor has [hardness](ref/rule/breaking-things#smashing-an-object) 9. Magically strengthened bronze does not have the fragile
-quality and can be made into heavy armor.
+armor has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 9. Magically strengthened
+bronze does not have the fragile quality and can be made into heavy armor.

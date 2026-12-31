@@ -100,9 +100,9 @@ differently against the creature, as noted below.
   but negates its [damage reduction](ref/rule/damage-reduction) and immunity to magic for 1 round.
 
 **Shatter Weapons (Ex)** Whenever a character strikes a caryatid column with a weapon (magical or
-nonmagical), the weapon takes 3d6 points of damage. Apply the weapon's [hardness](ref/rule/breaking-things#smashing-an-object)
-normally. Weapons that take any amount of damage in excess of their hardness gain the
-[broken](ref/misc/broken) quality.
+nonmagical), the weapon takes 3d6 points of damage. Apply the weapon's
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) normally. Weapons that take any amount
+of damage in excess of their hardness gain the [broken](ref/misc/broken) quality.
 
 **Statue (Ex)** A caryatid column can stand perfectly still, emulating a statue (usually one that is
 holding up the ceiling, like a carved column). An observer must succeed at a DC 20 Perception check

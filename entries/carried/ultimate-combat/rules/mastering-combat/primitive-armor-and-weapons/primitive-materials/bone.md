@@ -28,9 +28,9 @@ Light and one-handed melee weapons, as well as two-handed weapons that deal blud
 can be crafted from bone. Hafted two-handed weapons such as spears can be crafted with bone tips, as
 can arrowheads. Other two-handed weapons cannot be constructed of bone.
 
-Bone weapons have half the [hardness](ref/rule/breaking-things#smashing-an-object) of their base weapons and have the fragile
-weapon quality. Masterwork bone weapons also have the fragile quality, but magic bone weapons do
-not. Bone weapons take a –2 penalty on damage rolls (minimum 1 damage).
+Bone weapons have half the [hardness](ref/rule/breaking-things#sec-smashing-an-object) of their base
+weapons and have the fragile weapon quality. Masterwork bone weapons also have the fragile quality,
+but magic bone weapons do not. Bone weapons take a –2 penalty on damage rolls (minimum 1 damage).
 
 ## Armor {#armor}
 
@@ -38,7 +38,7 @@ Studded leather, scale mail, breastplates, and wooden shields can all be constru
 Bone either replaces the metal components of the armor, or in the case of wooden shields, large
 pieces of bone or shell replace the wood.
 
-Bone armor has a [hardness](ref/rule/breaking-things#smashing-an-object) of 5 and has the fragile armor quality. Masterwork
-bone armor also has the fragile quality, but magic bone armor does not. The armor/shield bonus of
-bone armor is reduced by 1, but in the case of studded leather, the armor check penalty is also
-reduced by 1 (to 0).
+Bone armor has a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 and has the
+fragile armor quality. Masterwork bone armor also has the fragile quality, but magic bone armor does
+not. The armor/shield bonus of bone armor is reduced by 1, but in the case of studded leather, the
+armor check penalty is also reduced by 1 (to 0).

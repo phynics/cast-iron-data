@@ -103,11 +103,11 @@ troop is engulfed by trench mist when this death burst occurs, the trench mist's
 [fast healing](ref/umr/fast-healing) ability doubles for 2d6 rounds.
 
 **Vandalism (Ex)** A barrier breaker troop ignores the first 5 points of
-[hardness](ref/rule/breaking-things#smashing-an-object) when attacking doors, walls, and other barriers. In addition, it deals
-double its troop damage (normally 4d6) against such barriers and unattended objects. When a barrier
-is destroyed with this ability, it explodes and deals an amount of bludgeoning, piercing, and
-slashing damage equal to 1d4 points plus 1 point per point of the object's hardness to creatures
-within 5 feet of the object, including the barrier breaker troop.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) when attacking doors, walls, and other
+barriers. In addition, it deals double its troop damage (normally 4d6) against such barriers and
+unattended objects. When a barrier is destroyed with this ability, it explodes and deals an amount
+of bludgeoning, piercing, and slashing damage equal to 1d4 points plus 1 point per point of the
+object's hardness to creatures within 5 feet of the object, including the barrier breaker troop.
 
 **Volley (Ex)** A barrier breaker troop can hurl a barrage of rocks and debris as a standard action.
 This attack takes the form of up to two lines with a range of 40 feet. These lines can each start

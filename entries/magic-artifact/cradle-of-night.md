@@ -43,9 +43,10 @@ at such times.
 
 A Cradle of Night that is exposed to direct sunlight for 8 consecutive hours becomes relatively
 fragile and can be destroyed by damage, but spending at least a minute in shadow or darkness removes
-this fragility. While fragile, a Cradle of Night has [hardness](ref/rule/breaking-things#smashing-an-object) 15 and 30 hp. If
-the artifact is destroyed, each creature that has willingly accepted a manifestation from the Cradle
-of Night must succeed at a DC 25 Fortitude save or be immediately destroyed, as if by a
+this fragility. While fragile, a Cradle of Night has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 15 and 30 hp. If the artifact is
+destroyed, each creature that has willingly accepted a manifestation from the Cradle of Night must
+succeed at a DC 25 Fortitude save or be immediately destroyed, as if by a
 [sphere of annihilation](ref/magic-artifact/sphere-of-annihilation). Creatures that did not
 willingly gain the Cradle of Night's manifestations instead immediately lose the shadowbound
 corruption (and all manifestations it granted), but suffer no other ill effect.

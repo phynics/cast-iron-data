@@ -19,8 +19,9 @@ demoralize foes and pound their structures to rubble. The following rules give t
 various buildings and barriers that are often the targets of siege engine attacks. They are split up
 into three different categories: buildings, gates, and walls.
 
-When any of these structures gain the broken condition, their [hardness](ref/rule/breaking-things#smashing-an-object) is
-halved, along with any other effects of the broken condition.
+When any of these structures gain the broken condition, their
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) is halved, along with any other effects
+of the broken condition.
 
 ::: entry-link
 target = "ref/rule/buildings-uc"

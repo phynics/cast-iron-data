@@ -33,4 +33,5 @@ Category: Adventuring Gear
 :::
 
 A sheet of ordinary paper typically measures 9 inches by 6 inches and is unsuitable for making
-magical scrolls. It has [hardness](ref/rule/breaking-things#smashing-an-object) 0, 1 hit point, and a break DC of 5.
+magical scrolls. It has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 0, 1 hit point,
+and a break DC of 5.

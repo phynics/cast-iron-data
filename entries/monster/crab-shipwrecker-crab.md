@@ -92,7 +92,7 @@ Treasure: None
 
 **Powerful Claws (Ex)** A shipwrecker crab's claw attacks deal damage equal to 1-1/2 times its
 Strength modifier. In addition, a shipwrecker crab ignores up to 5 points of
-[hardness](ref/rule/breaking-things#smashing-an-object) when damaging objects.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) when damaging objects.
 
 ### Description
 

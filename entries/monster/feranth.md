@@ -97,7 +97,7 @@ burrowing.
 
 **Hardened Body (Ex)** A feranth's natural attacks count as [adamantine](ref/eq-material/adamantine)
 for the purpose of overcoming [damage reduction](ref/rule/damage-reduction) and
-[hardness](ref/rule/breaking-things#smashing-an-object).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 **Quick Strike (Ex)** Whenever a feranth successfully dazes a creature using its skull-splitting
 roar ability, it can make an attack of opportunity against that creature. A feranth can use this

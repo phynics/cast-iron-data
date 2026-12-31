@@ -91,11 +91,12 @@ Treasure: Standard
 
 **Bottle-Bound (Su)** A polong is bound to a bottle as part of the ritual to create it. A polong
 must remain within 1 mile of its bottle, and regains 1d8+5 hit points for each hour it spends inside
-its bottle. If a polong's bottle (AC 11, [hardness](ref/rule/breaking-things#smashing-an-object) 1, hp 1) is destroyed, the
-polong is considered staggered until the bottle reforms in 24 hours. Once per day, a creature that
-possesses a polong's bottle can attempt to take control of the polong for 24 hours as if the polong
-where under the effect of a dominate monster spell. The polong can attempt a DC 20 Will save to
-negate this effect. A creature that's controlling the polong is immune to its murderous intent aura.
+its bottle. If a polong's bottle (AC 11, [hardness](ref/rule/breaking-things#sec-smashing-an-object)
+1, hp 1) is destroyed, the polong is considered staggered until the bottle reforms in 24 hours. Once
+per day, a creature that possesses a polong's bottle can attempt to take control of the polong for
+24 hours as if the polong where under the effect of a dominate monster spell. The polong can attempt
+a DC 20 Will save to negate this effect. A creature that's controlling the polong is immune to its
+murderous intent aura.
 
 **Murderous Intent (Su)** A polong generates a seething aura of unrestrained violence and malicious
 intent. As an immediate action, a polong can attempt an Intimidate check to demoralize any creature

@@ -34,4 +34,4 @@ While in use, a vivacious rose prism ioun stone grants a +2 insight bonus to AC.
 ### Destruction
 
 This stone can be destroyed like any other [ioun stone](ref/magic-wondrous/ioun-stone), except it
-has AC 26, 50 hit points, and [hardness](ref/rule/breaking-things#smashing-an-object) 10.
+has AC 26, 50 hit points, and [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10.

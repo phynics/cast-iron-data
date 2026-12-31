@@ -49,9 +49,9 @@ star, respectively, at the corners\
 >   your slams or a melee weapon you wield with the power of pure law. Your attacks with these
 >   weapons gain the [axiomatic](ref/magic-enh/axiomatic) weapon special ability. Any attacks that
 >   would damage these weapons first have their damage reduced by 5 before you apply DR,
->   [hardness](ref/rule/breaking-things#smashing-an-object), or any resistances. Activating or dismissing this ability is a
->   free action, and the rounds need not be consecutive. Any weapon affected by this ability returns
->   to normal 1 round after it leaves your hands.
+>   [hardness](ref/rule/breaking-things#sec-smashing-an-object), or any resistances. Activating or
+>   dismissing this ability is a free action, and the rounds need not be consecutive. Any weapon
+>   affected by this ability returns to normal 1 round after it leaves your hands.
 > 1. **Maker's Gift (Su)** Once per day as a full-round action, you can grant Minderhal's gift of
 >   power to a willing humanoid creature by touching it. The target gains a +2 profane bonus to
 >   Strength or a +4 profane bonus on Craft checks relating to stone. A creature can have no more

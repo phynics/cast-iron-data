@@ -33,6 +33,6 @@ Weapon cords are 2-foot-long leather straps that attach your weapon to your wris
 weapon or are disarmed, you can recover it as a move action, and it never moves any farther away
 from you than an adjacent square. However, you cannot switch to a different weapon without first
 untying the cord (a full-round action) or cutting it (a move action or an attack,
-[hardness](ref/rule/breaking-things#smashing-an-object) 0, 1 hit point). Unlike with a
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 0, 1 hit point). Unlike with a
 [locked gauntlet](ref/eq-armorenh/locked-gauntlet), you can still use a hand with a weapon cord,
 though a dangling weapon may interfere with finer actions.

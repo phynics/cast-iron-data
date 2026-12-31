@@ -29,7 +29,8 @@ their wielder a +2 circumstance bonus on attack rolls against creatures perceivi
 darkvision. The wielder receives no bonus when attacking creatures using other senses, such as
 [blindsense](ref/rule/blindsight-and-blindsense), or benefitting from true seeing.
 
-Druchite has [hardness](ref/rule/breaking-things#smashing-an-object) 10 and 40 hit points per inch of thickness.
+Druchite has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and 40 hit points per
+inch of thickness.
 
 |Type of Druchite-Veined Item|Item Price Modifier|
 | --- | --- |

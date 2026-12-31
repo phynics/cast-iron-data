@@ -117,9 +117,10 @@ mask has one of two effects.
 
 The mask can be removed with a successful combat maneuver check against the mask golem's CMD. The
 mask can also be destroyed, but half of any damage dealt is made to the target instead of the mask.
-The mask has [Hardness](ref/rule/breaking-things#smashing-an-object) 5 and 5 hit points. A mask golem has a number of masks
-equal to its Hit Dice (usually 4). If removed from a victim, the mask returns to the golem
-immediately and can be used again. Destroyed masks are replenished at the rate of 1 per day.
+The mask has [Hardness](ref/rule/breaking-things#sec-smashing-an-object) 5 and 5 hit points. A mask
+golem has a number of masks equal to its Hit Dice (usually 4). If removed from a victim, the mask
+returns to the golem immediately and can be used again. Destroyed masks are replenished at the rate
+of 1 per day.
 
 **Swarm Form (Ex)** Once per day as a standard action, a mask golem can assume the form of a swarm
 of masks. While in this form, it gains the swarm subtype, a fly speed of 60 feet (average), a swarm

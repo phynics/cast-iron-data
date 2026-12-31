@@ -54,17 +54,17 @@ of the structure must be adjacent to the trunk of the tree (or can have the tree
 through their spaces), but otherwise these cubes need not be contiguous. If you place the cubes so
 that they are contiguous, the buildings merge together, complete with ladders connecting different
 vertical levels. The fort is magically supported, but if the tree it is attached to is destroyed,
-the structure is destroyed as well (the tree has [hardness](ref/rule/breaking-things#smashing-an-object) 5 and 20 hp per caster
-level you have).
+the structure is destroyed as well (the tree has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 5 and 20 hp per caster level you have).
 
 Each building you create has shuttered arrow slits on its walls and in the floor, granting those
 within the structure improved cover against attacks from outside while the arrow slits are open and
 total cover when they are closed. Each cube within the fort is equivalent to a secure shelter, other
-than the size and its wooded construction material ([hardness](ref/rule/breaking-things#smashing-an-object) 5). When you cast
-sturdy tree fort, you can designate a number of creatures equal to your caster level. Designated
-creatures gain a +10 bonus on Climb checks and are not denied their Dexterity bonuses while climbing
-on the fort's structure, as they find handholds and stable footholds easily on the tree and its
-buildings.
+than the size and its wooded construction material
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 5). When you cast sturdy tree fort, you
+can designate a number of creatures equal to your caster level. Designated creatures gain a +10
+bonus on Climb checks and are not denied their Dexterity bonuses while climbing on the fort's
+structure, as they find handholds and stable footholds easily on the tree and its buildings.
 
 You cannot cast this spell in an area of worked stone, though you can cast it in natural
 surroundings that would not normally support the growth of a large tree, such as a cavern, desert,

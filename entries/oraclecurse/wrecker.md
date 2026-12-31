@@ -31,10 +31,10 @@ it becomes broken again the following round. [Disable Device](ref/skill/disable-
 class skill for you and you can make Disable Device checks to destroy nonmagical traps as a move
 action without the need to use tools or take any action beyond simply touching it. At 5th level,
 whenever you attempt to damage an object with a melee attack, reduce its
-[hardness](ref/rule/breaking-things#smashing-an-object) by an amount equal to your oracle level before determining the damage
-you deal with that attack. At 10th level, any attacks you make against objects and constructs
-automatically bypass any [damage reduction](ref/rule/damage-reduction) they may possess except epic.
-At 15th level, whenever you are dealt damage by an attack with a manufactured weapon, you can
-require the weapon's wielder to make a Reflex save (DC 10 + 1/2 your oracle level + your Charisma
-modifier) to avoid having the weapon collapse into dust immediately after striking you (magical
-weapons receive an additional saving throw against this effect).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) by an amount equal to your oracle level
+before determining the damage you deal with that attack. At 10th level, any attacks you make against
+objects and constructs automatically bypass any [damage reduction](ref/rule/damage-reduction) they
+may possess except epic. At 15th level, whenever you are dealt damage by an attack with a
+manufactured weapon, you can require the weapon's wielder to make a Reflex save (DC 10 + 1/2 your
+oracle level + your Charisma modifier) to avoid having the weapon collapse into dust immediately
+after striking you (magical weapons receive an additional saving throw against this effect).

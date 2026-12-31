@@ -58,8 +58,9 @@ Like a [wall of force](ref/spell/wall-of-force), a forcecage resists
 [dispel magic](ref/spell/dispel-magic), although a [mage's disjunction](ref/spell/mages-disjunction)
 still functions. The walls of a forcecage can be damaged by spells as normal, except for
 [disintegrate](ref/spell/disintegrate), which automatically destroys it. The walls of a forcecage
-can be damaged by weapons and supernatural abilities, but they have a [Hardness](ref/rule/breaking-things#smashing-an-object)
-of 30 and a number of hit points equal to 20 per caster level. Contact with a
+can be damaged by weapons and supernatural abilities, but they have a
+[Hardness](ref/rule/breaking-things#sec-smashing-an-object) of 30 and a number of hit points equal
+to 20 per caster level. Contact with a
 [sphere of annihilation](ref/magic-artifact/sphere-of-annihilation) or
 [rod of cancellation](ref/magic-rod/rod-of-cancellation) instantly destroys a forcecage.
 

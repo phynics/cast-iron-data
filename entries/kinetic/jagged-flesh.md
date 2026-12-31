@@ -31,4 +31,4 @@ You painfully push forth jagged chunks of rock from your flesh. Until the next t
 removed, while your _flesh of stone_ is active, any creature that strikes you with an unarmed strike
 or natural weapon or that grapples you takes 1d6 points of piercing damage. Weapons that strike you
 also take this damage, though the damage is unlikely to penetrate the weapon's
-[hardness](ref/rule/breaking-things#smashing-an-object).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).

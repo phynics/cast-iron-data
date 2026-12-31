@@ -43,15 +43,15 @@ retains no other abilities it possessed in life, including purely mental abiliti
 interrogate a creature at a later date, or when they wish to preserve a creature as a resource for
 consultation or research purposes.
 
-A brain cylinder is usually made of dark metal and has [hardness](ref/rule/breaking-things#smashing-an-object) 10 and 30 hit
-points - cylinders made of other materials might have higher or lower hardness scores and hit point
-totals. If a brain cylinder is destroyed, the brain within is lost. Likewise, if the creature from
-which the brain was harvested is restored to life, the brain within the cylinder is destroyed, and
-only powerful effects capable of building entirely new bodies can restore to life a creature that
-has had its brain removed. Note that the gp price to create a brain cylinder only accounts for the
-basic creation; the brain of a particularly knowledgeable creature could be worth far more than
-5,000 gp to some buyers, especially if the information contained in the brain is of a particularly
-sensitive nature.
+A brain cylinder is usually made of dark metal and has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and 30 hit points - cylinders made of
+other materials might have higher or lower hardness scores and hit point totals. If a brain cylinder
+is destroyed, the brain within is lost. Likewise, if the creature from which the brain was harvested
+is restored to life, the brain within the cylinder is destroyed, and only powerful effects capable
+of building entirely new bodies can restore to life a creature that has had its brain removed. Note
+that the gp price to create a brain cylinder only accounts for the basic creation; the brain of a
+particularly knowledgeable creature could be worth far more than 5,000 gp to some buyers, especially
+if the information contained in the brain is of a particularly sensitive nature.
 
 ### Construction
 

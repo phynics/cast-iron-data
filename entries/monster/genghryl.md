@@ -108,11 +108,11 @@ When it uses animals' corpses in this way, it gains a +8 bonus on Disguise check
 its normal racial bonus). Although the genghryl can animate Small humanoids in this manner, it does
 not gain the additional bonus on Disguise checks when doing so. Severing a lure tentacle requires a
 [sunder](ref/rule/sunder) attempt with a slashing weapon targeting the tentacle. A lure tentacle is
-considered a separate weapon with [hardness](ref/rule/breaking-things#smashing-an-object) 0 and hit points equal to the
-genghryl's Hit Dice (typically 16 hp). To sever a tentacle, an opponent must deal enough damage to
-reduce the tentacle's hit points to 0 or fewer. Severing a tentacle deals an amount of damage to the
-genghryl's body equal to its Hit Dice. A genghryl with no remaining lure tentacles can't use its
-disturbing vocalizations.
+considered a separate weapon with [hardness](ref/rule/breaking-things#sec-smashing-an-object) 0 and
+hit points equal to the genghryl's Hit Dice (typically 16 hp). To sever a tentacle, an opponent must
+deal enough damage to reduce the tentacle's hit points to 0 or fewer. Severing a tentacle deals an
+amount of damage to the genghryl's body equal to its Hit Dice. A genghryl with no remaining lure
+tentacles can't use its disturbing vocalizations.
 
 **Sinkhole (Ex)** A genghryl can cause an adjacent area of the ground above it (up to a
 10-foot-by-10-foot square) to collapse, dropping any creatures in the affected squares into a

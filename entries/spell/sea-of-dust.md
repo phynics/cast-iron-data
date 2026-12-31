@@ -50,10 +50,11 @@ rate of 1 foot of depth per hour. Living creatures in the area when the spell is
 with thirst and take a -4 penalty on Constitution checks to resist the effects of a hot climate, and
 their daily water requirement to avoid thirst doubles. Plant creatures and inanimate plants take 1d6
 points of nonlethal damage per hour after the first 24 hours, which bypasses
-[hardness](ref/rule/breaking-things#smashing-an-object) and [damage reduction](ref/rule/damage-reduction). Living creatures
-with the aquatic or water subtype, unless completely immersed in water, must attempt a DC 20
-Constitution check each hour no matter how much water they drink. A creature that fails takes 1d6
-points of nonlethal damage and becomes fatigued until it recovers from the nonlethal damage.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and
+[damage reduction](ref/rule/damage-reduction). Living creatures with the aquatic or water subtype,
+unless completely immersed in water, must attempt a DC 20 Constitution check each hour no matter how
+much water they drink. A creature that fails takes 1d6 points of nonlethal damage and becomes
+fatigued until it recovers from the nonlethal damage.
 
 After 1 week, the soil in the area of sea of dust begins to break down and blow away. Moderate winds
 have a 50% chance each hour to cause sandstorms. This chance increases to 75% in strong winds and

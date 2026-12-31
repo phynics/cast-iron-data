@@ -51,4 +51,5 @@ against high or severe radiation. The suit's self-repairing polymer resin fabric
 secondary punctures or tears created by physical attacks to the wearer and damage dealt specifically
 against the suit. It repairs damage at the rate of 2d6 points of damage per charge consumed. While
 repairing damage in this manner, the suit's other protective functions listed above are any taken
-offline. An HEV suit has [hardness](ref/rule/breaking-things#smashing-an-object) 2 and 30 hit points.
+offline. An HEV suit has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 2 and 30 hit
+points.

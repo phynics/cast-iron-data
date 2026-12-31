@@ -108,9 +108,9 @@ randomly. Spontaneous spellcasters such as sorcerers are unaffected.
 
 Damaging or breaking the crystals causes them to release their absorbed spells in a burst of mental
 energy that does 1d6 points of Wisdom damage to all creatures in a 10-foot radius. Mnemonic crystals
-are exceedingly fragile ([hardness](ref/rule/breaking-things#smashing-an-object) 0, 1 hit point). In areas thick with the
-crystals, creatures passing through must make DC 10 Acrobatics checks to avoid stepping on or
-brushing against the crystals and breaking them.
+are exceedingly fragile ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 0, 1 hit
+point). In areas thick with the crystals, creatures passing through must make DC 10 Acrobatics
+checks to avoid stepping on or brushing against the crystals and breaking them.
 
 ### Poison Oak (CR 1 or 3)
 

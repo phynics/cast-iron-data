@@ -105,8 +105,9 @@ Treasure: Triple
 **Devastating Blow (Su)** As a standard action, Xoveron can bring all four of his claws to bear upon
 a single target. It this attack hits, he deals 8d8+68 points of bludgeoning damage. If the target is
 a creature, it must make a successful DC 43 Fortitude save or be knocked prone and staggered for 1d4
-rounds. If the target is an object, the attack ignores all [hardness](ref/rule/breaking-things#smashing-an-object) possessed by
-the object. The save DC is Strength-based.
+rounds. If the target is an object, the attack ignores all
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) possessed by the object. The save DC is
+Strength-based.
 
 **Feed (Su)** Xoveron can consume the corpse of a Large or smaller creature that has been dead no
 longer than a day as a full-round action. Doing so destroys the creature's body and leaves its gear

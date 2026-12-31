@@ -21,7 +21,8 @@ damage. An item made from liquid glass repairs damage to itself at a rate of 2 h
 even if the weapon is broken or destroyed (but not if the weapon is destroyed in a way that the
 pieces cannot be retrieved, such as via [disintegrate](ref/spell/disintegrate)). If a weapon made
 from liquid glass has full hit points, it grants a +1 bonus on damage rolls. Items made from liquid
-glass have 10 hit points per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 10.
+glass have 10 hit points per inch of thickness and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10.
 
 |Type of Liquid Glass Item|Item Price Modifier|
 | --- | --- |

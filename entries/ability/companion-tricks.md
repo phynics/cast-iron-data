@@ -62,11 +62,11 @@ be cocooned, as outlined on the following table.
 |Large|1 hour|
 |Huge|4 hours|
 
-The cocoon has [hardness](ref/rule/breaking-things#smashing-an-object) 2 and 10 hit points. A creature trapped within the
-cocoon is effectively [pinned](ref/rule/grapple-conditions), and it can attempt an Escape Artist
-check or combat maneuver check as a full-round action to escape (DC = 20 + the companion's CMD).
-Alternatively, a DC 25 Strength check can break the cocoon. The companion must know the spin silk
-trick before it can learn this trick.
+The cocoon has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 2 and 10 hit points. A
+creature trapped within the cocoon is effectively [pinned](ref/rule/grapple-conditions), and it can
+attempt an Escape Artist check or combat maneuver check as a full-round action to escape (DC = 20 +
+the companion's CMD). Alternatively, a DC 25 Strength check can break the cocoon. The companion must
+know the spin silk trick before it can learn this trick.
 
 **Deliver (DC 15):** The animal takes an object (one you or an ally gives it, or one that it
 recovers with the fetch trick) to a place or person you indicate. If you indicate a place, the

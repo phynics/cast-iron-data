@@ -61,9 +61,9 @@ ethereal creatures normally.
 
 You remain tethered to the target for the duration of the spell. You can shrink or extend the snare,
 but if the distance between you and the target exceeds the spell's range, the snare disappears. The
-ectoplasmic tether has [hardness](ref/rule/breaking-things#smashing-an-object) 10 and a number of hit points equal to 10 + your
-caster level + your Constitution modifier, and the tether can be damaged or sundered anywhere along
-its length. You are not considered to have the grappled condition while tethered to the target. You
-can perform the move or damage action on a successfully grappled target, moving it up to half your
-speed or dealing an additional 1d6+4 points of bludgeoning damage to it on a successful grapple
-combat maneuver check. You can't pin your target.
+ectoplasmic tether has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and a number
+of hit points equal to 10 + your caster level + your Constitution modifier, and the tether can be
+damaged or sundered anywhere along its length. You are not considered to have the grappled condition
+while tethered to the target. You can perform the move or damage action on a successfully grappled
+target, moving it up to half your speed or dealing an additional 1d6+4 points of bludgeoning damage
+to it on a successful grapple combat maneuver check. You can't pin your target.

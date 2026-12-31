@@ -44,10 +44,10 @@ gorthek, the wearer gains the benefits of _[speak with animals](ref/spell/speak-
 
 The gorthek's mask depicts fearsome tusks, scales, or other features meant to make the creature look
 more terrifying. A gorthek wearing its mask ignores the first 5 points of
-[hardness](ref/rule/breaking-things#smashing-an-object) of any object it hits with a gore attack when performing a
-[sunder](ref/rule/sunder) combat maneuver or when [smashing an object](ref/rule/breaking-things).
-Any creature other than its handler takes a -10 penalty on Handle Animal checks against a bonded
-gorthek.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of any object it hits with a gore attack
+when performing a [sunder](ref/rule/sunder) combat maneuver or when
+[smashing an object](ref/rule/breaking-things). Any creature other than its handler takes a -10
+penalty on Handle Animal checks against a bonded gorthek.
 
 ### Construction
 

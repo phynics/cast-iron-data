@@ -55,7 +55,7 @@ familiars (F).
 > **Silver Raven (C, F):** The raven is treated as a bird animal companion or a
 > [raven](ref/monster/familiar-raven) familiar. It retains its metallic appearance and animal
 > messenger ability (though this is redundant for an intelligent familiar) but not its
-> [hardness](ref/rule/breaking-things#smashing-an-object) when in animal form.
+> [hardness](ref/rule/breaking-things#sec-smashing-an-object) when in animal form.
 
 While the figurine is active, you and the active figurine gain all the normal benefits of having a
 companion creature; for example, a wizard with a silver raven familiar gains a +3 bonus on Appraise

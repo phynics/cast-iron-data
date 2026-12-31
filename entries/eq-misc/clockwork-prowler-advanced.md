@@ -29,5 +29,5 @@ right-angle turns. Each turn requires 1 round to program along with a DC 15 Disa
 this check is failed, roll d% each time the prowler attempts to turn. On a result of 1-10, it fails
 to turn. On a result of 11-20, it instead turns on the next round. An advanced clockwork prowler can
 carry up to 60 pounds of weight at full speed, or up to 120 pounds at a speed of 10 feet. It has
-[hardness](ref/rule/breaking-things#smashing-an-object) 10, 150 hit points, and when in motion has AC 15 (a motionless advanced
-clockwork prowler has AC 8).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, 150 hit points, and when in motion
+has AC 15 (a motionless advanced clockwork prowler has AC 8).

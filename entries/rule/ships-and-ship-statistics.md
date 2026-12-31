@@ -33,13 +33,14 @@ ship's actual dimensions. A ship's width is always considered to be one square.
 modifications for the ships. These are not included in the cost of the ship, nor are additions like
 rams or [siege engines](ref/rule/siege-engines-uc).
 
-**AC and Hardness:** The ship's base Armor Class and [hardness](ref/rule/breaking-things#smashing-an-object), based on its
-size, defenses, and its construction material (hardness 5 for most wooden ships). To calculate the
-ship's actual AC, add the current pilot's sailing skill modifier (or Wisdom modifier, if she is
-using that ability to drive the ship) to the ship's base AC. Touch attacks against a ship ignore its
-pilot's sailing skill or ability modifier; thus a ship's base AC is its touch AC. A ship is never
-considered flat-footed. If the ship is not in motion, it has an effective Dexterity of 0 (-5 penalty
-to AC), and an additional -2 penalty to its AC.
+**AC and Hardness:** The ship's base Armor Class and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object), based on its size, defenses, and its
+construction material (hardness 5 for most wooden ships). To calculate the ship's actual AC, add the
+current pilot's sailing skill modifier (or Wisdom modifier, if she is using that ability to drive
+the ship) to the ship's base AC. Touch attacks against a ship ignore its pilot's sailing skill or
+ability modifier; thus a ship's base AC is its touch AC. A ship is never considered flat-footed. If
+the ship is not in motion, it has an effective Dexterity of 0 (-5 penalty to AC), and an additional
+-2 penalty to its AC.
 
 **hp:** The ship's total hit points. A ship that takes damage in excess of half its total hit points
 gains the broken condition. At 0 or fewer hit points, a ship gains the sinking condition. A ship

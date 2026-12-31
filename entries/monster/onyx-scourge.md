@@ -104,7 +104,7 @@ is Charisma-based.
 
 **Entropic Strikes (Ex)** An onyx scourge's slam attack deals an additional 3d6 points of negative
 energy damage. When used against an object, its slam attack ignores the first 5 points of
-[hardness](ref/rule/breaking-things#smashing-an-object).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 **Negative Energy Capacitance (Su)** An onyx scourge's body stores negative energy, making it immune
 to death effects, energy drain, and negative energy. Additionally, if an onyx scourge is targeted by

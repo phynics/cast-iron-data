@@ -35,8 +35,8 @@ The shaft of this unassuming [arrow](ref/eq-weapon/arrow) appears tightly wrappe
 twine from arrowhead to fletching. In reality, the twine actually consists of 100 feet of
 [hemp rope](ref/eq-misc/rope-50-ft), reduced to one-sixteenth its size. An arrow of latching
 functions as a mundane arrow when fired at a creature, but when fired at a Medium or larger object,
-it embeds itself if the attack roll hits an AC of 5 + the [hardness](ref/rule/breaking-things#smashing-an-object) of the target
-object.
+it embeds itself if the attack roll hits an AC of 5 + the
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of the target object.
 
 While the arrow is so lodged, anyone within 200 feet of it can speak the appropriate command word to
 unfurl and lower the arrow's hemp rope, causing the rope to return to its true size and extend

@@ -13,7 +13,7 @@ page = "99"
 [fields]
 kind = "list_row"
 list = "mythic_spell"
-summary = { text = "Opens three closures and picks simple and average locks itself. Free dispel check on arcane lock.", written = true }
+summary = { text = "Opens three closures; picks simple and average locks itself. Free dispel check on arcane lock.", written = true }
 +++
 
 The spell unlocks up to three means of closure instead of two. The spell automatically opens locks

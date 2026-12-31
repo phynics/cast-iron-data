@@ -26,8 +26,8 @@ combat brutes, most use the "high attack" column, with damage falling in between
 average damage columns. Note that all the construct's saving throws are likely to be poor, and they
 have no favored saves. Lacking a Constitution score, a construct's hit points also tend to be low in
 comparison to creatures with similar CRs. Consider giving any construct that doesn't have either
-[damage reduction](ref/rule/damage-reduction) or [hardness](ref/rule/breaking-things#smashing-an-object) a higher AC to
-compensate.
+[damage reduction](ref/rule/damage-reduction) or
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) a higher AC to compensate.
 
 ::: entry-link
 target = "ref/rule/pricing-a-new-construct"

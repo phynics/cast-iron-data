@@ -65,7 +65,7 @@ Weaknesses: vulnerable to fire
 ::: statblock
 Speed: 30 ft., fly 60 ft. (perfect)
 Melee: 2 slams +18 (1d6+2 plus 2d6 cold and entrap)
-Spec Att: breath weapon (30-ft. cone, 4d6 cold plus entrap, Reflex DC 18 half, usable every 1d4 rounds), entrap (DC 18, 1d10 rounds, [hardness](ref/rule/breaking-things#smashing-an-object) 5, hp 10), shatter protection
+Spec Att: breath weapon (30-ft. cone, 4d6 cold plus entrap, Reflex DC 18 half, usable every 1d4 rounds), entrap (DC 18, 1d10 rounds, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, hp 10), shatter protection
 :::
 
 ### Statistics

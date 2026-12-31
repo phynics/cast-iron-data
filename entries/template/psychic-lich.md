@@ -30,10 +30,11 @@ liches are humans, or come from other races renowned for their psychic abilities
 To become a psychic lich, one must create and infuse a memoir, which serves a similar function to an
 ordinary lich's phylactery. This memoir projects the lich's personal legend into the
 [Astral Plane](ref/rule/astral-plane), which is tethered through the planes to a physical object,
-typically a magically strengthened book or scroll (10 hit points, [hardness](ref/rule/breaking-things#smashing-an-object) 1,
-break DC 15). The only way to destroy the lich is to destroy his astral legend, which almost always
-requires the memoir as a special focus. Unless the astral legend is erased, the lich can rejuvenate
-after it is killed (see Creating a Psychic Lich, below).
+typically a magically strengthened book or scroll (10 hit points,
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 1, break DC 15). The only way to destroy
+the lich is to destroy his astral legend, which almost always requires the memoir as a special
+focus. Unless the astral legend is erased, the lich can rejuvenate after it is killed (see Creating
+a Psychic Lich, below).
 
 Each psychic lich must create its own memoir by using the
 [Craft Wondrous Item](ref/feat/craft-wondrous-item) feat. The character must be able to cast psychic

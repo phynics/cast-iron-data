@@ -28,4 +28,4 @@ other end of the cord attaches to a belt or belt loop. The cord is 10 feet long 
 you drop your spellbook while it's attached to the lariat, you can recover the spellbook as a
 standard action. While attached to you, the book can never be farther than 10 feet from you.
 Unclasping the book requires a move action, or the cord can be cut to free the book
-([hardness](ref/rule/breaking-things#smashing-an-object) 5, hp 10).
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, hp 10).

@@ -19,8 +19,8 @@ make, and is often required to make, a vehicular bull rush, vehicular overrun, o
 as part of its movement. Unlike creatures, a vehicle can enter the space of creatures or objects
 smaller than it, and when it does, it makes either a vehicular overrun or vehicular bull rush. When
 a vehicle hits a creature or a vehicle that is its size or larger, or it hits a solid object (a wall
-or structure that is immobile and has a [hardness](ref/rule/breaking-things#smashing-an-object) of 5 or more), it makes a
-ramming maneuver.
+or structure that is immobile and has a [hardness](ref/rule/breaking-things#sec-smashing-an-object)
+of 5 or more), it makes a ramming maneuver.
 
 ### Vehicular Overrun
 

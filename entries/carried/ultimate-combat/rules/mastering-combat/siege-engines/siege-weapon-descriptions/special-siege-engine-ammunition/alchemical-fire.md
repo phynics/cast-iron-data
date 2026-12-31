@@ -21,5 +21,5 @@ wooden object within the area between 5 and 30 feet of the target space must mak
 saving throw or take half the fire damage, but they do not catch on fire. On a siege engine mishap,
 this ammunition explodes before it is launched, dealing its damage to the siege engine and all
 nearby creatures and wooden objects as if one of the spaces of the siege engine (crew leader's
-choice) were the target square. This alchemical fire ignores the [hardness](ref/rule/breaking-things#smashing-an-object) of
-wooden objects.
+choice) were the target square. This alchemical fire ignores the
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of wooden objects.

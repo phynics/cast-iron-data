@@ -26,7 +26,8 @@ of the structures buried in the region untouched. It's simply easier to scavenge
 work with normal iron or steel in the long run.
 
 Glaucite has 30 hit points per inch of thickness (the same as steel) and
-[hardness](ref/rule/breaking-things#smashing-an-object) 15. It is half again as heavy as steel, and the difficulty of working
-with the material triples the object's total cost to create. As a result, glaucite armor and weapons
-are generally commissioned only by eccentrics and collectors and rarely see use in the field, given
-that steel weapons and armor work just as well and are less encumbering.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 15. It is half again as heavy as steel,
+and the difficulty of working with the material triples the object's total cost to create. As a
+result, glaucite armor and weapons are generally commissioned only by eccentrics and collectors and
+rarely see use in the field, given that steel weapons and armor work just as well and are less
+encumbering.

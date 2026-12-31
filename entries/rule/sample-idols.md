@@ -41,11 +41,11 @@ Sarenite church's doctrine and claimed origins. Few can question the cult's good
 congregation is quickly growing. Though driven into hiding, the cultists emerge to treat the sick,
 aid the poor, and preach their gospel of selflessness and piety.
 
-The reliquary is fragile ([hardness](ref/rule/breaking-things#smashing-an-object) 3, 20 hp, break DC 15) and is kept carefully
-guarded in an underground catacomb. The Earthbound Reliquary has the
-[channel energy](ref/ability/channel-energy) ability (2d6 positive energy, DC 15) and can channel
-positive energy 5 times per day. Its cult largely uses this ability to heal the injured during
-evangelical work. It also possesses the _deific aura_ idol ability.
+The reliquary is fragile ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 3, 20 hp,
+break DC 15) and is kept carefully guarded in an underground catacomb. The Earthbound Reliquary has
+the [channel energy](ref/ability/channel-energy) ability (2d6 positive energy, DC 15) and can
+channel positive energy 5 times per day. Its cult largely uses this ability to heal the injured
+during evangelical work. It also possesses the _deific aura_ idol ability.
 
 The idol seeks to challenge the authority of Sarenrae's greater church, and these motivations have
 brought it to the attention of powerful inquisitors. Despite the cult's good works, it may be only a
@@ -82,8 +82,9 @@ sacrifices, their hot blood spilling onto the idol's stone facade and their scre
 the island.
 
 The idol's sturdy and immutable construction makes for an imposing, near-indestructible monolith
-([hardness](ref/rule/breaking-things#smashing-an-object) 14, 1,110 hp, break DC 60). The idol has the _conceal, deific aura,
-enthrall, feast or famine, revelry,_ and _supernatural presence_ abilities.
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 14, 1,110 hp, break DC 60). The idol
+has the _conceal, deific aura, enthrall, feast or famine, revelry,_ and _supernatural presence_
+abilities.
 
 The Effigy of the Raven-Mother knows that it has likely reached the peak of its power, and as the
 tales of far-off cities and rich adventure beckon younger generations, it is aware that the tide may

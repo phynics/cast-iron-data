@@ -25,4 +25,5 @@ Category: Adventuring Gear
 
 This wooden box easily holds 10 scrolls and has small clips or bookmarks for easier indexing.
 Retrieving a scroll from a held scroll box is a move action. A scroll box has
-[hardness](ref/rule/breaking-things#smashing-an-object) 5, 5 hit points, a break DC of 20. A scroll box is water-tight.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, 5 hit points, a break DC of 20. A
+scroll box is water-tight.

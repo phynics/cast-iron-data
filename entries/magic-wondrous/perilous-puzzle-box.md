@@ -48,8 +48,8 @@ the box.
 
 Unless the attempt to solve the puzzle succeeds, after 1 minute, the box automatically reverts to
 the configuration it had before the attempt to solve the puzzle and locks itself for 24 hours. If a
-perilous puzzle box is destroyed ([hardness](ref/rule/breaking-things#smashing-an-object) 10, 20 hp), any contents stored in
-the extradimensional space are lost on the Ethereal Plane.
+perilous puzzle box is destroyed ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, 20
+hp), any contents stored in the extradimensional space are lost on the Ethereal Plane.
 
 A found puzzle box has a 75% chance of having a touch spell stored within it, usually
 [bestow curse](ref/spell/bestow-curse), [contagion](ref/spell/contagion), or

@@ -50,10 +50,11 @@ shooting from any side. Creatures inside the blind have improved cover against a
 
 In either form, a hunter's tree fort remains open for up to 12 hours in any 24-hour period; these
 hours of use don't need to be consecutive. If the duration expires while the tree fort is occupied
-or the tree fort takes 50 points of damage ([hardness](ref/rule/breaking-things#smashing-an-object) 5), the fort descends and
-folds itself back up into its puzzle box form, leaving all inhabitants unharmed on the ground at the
-base of the tree. If the tree fort was forced to return to box form due to damage, it can't be
-activated again for 24 hours.
+or the tree fort takes 50 points of damage
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 5), the fort descends and folds itself
+back up into its puzzle box form, leaving all inhabitants unharmed on the ground at the base of the
+tree. If the tree fort was forced to return to box form due to damage, it can't be activated again
+for 24 hours.
 
 ### Construction
 

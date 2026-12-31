@@ -27,7 +27,8 @@ longer when affecting a creature with aszite-veined armor. If the spell affects 
 [darkness](ref/spell/darkness) spell) then targeting a piece of aszite-veined armor instead
 increases the spell's duration by 50%.
 
-Aszite has [hardness](ref/rule/breaking-things#smashing-an-object) 15 and has 20 hit points per inch of thickness.
+Aszite has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 15 and has 20 hit points per
+inch of thickness.
 
 |Type of Aszite-Beined Item|Item Price Modifier|
 | --- | --- |

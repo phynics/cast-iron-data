@@ -18,7 +18,7 @@ category = "Technological Artifacts"
 ::: statblock
 Yield: 800
 Fort: +14
-Hardness: [20](ref/rule/breaking-things#smashing-an-object)
+Hardness: [20](ref/rule/breaking-things#sec-smashing-an-object)
 HP: 2,500
 Explosion: 10d6 bludgeoning, 10d6 electricity, and 20d6 force (50-ft. radius; Reflex DC 20 half; see text)
 Perception Penalty: -2

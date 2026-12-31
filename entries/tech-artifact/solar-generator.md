@@ -18,7 +18,7 @@ category = "Technological Artifacts"
 ::: statblock
 Yield: 50
 Fort: +5
-Hardness: [2](ref/rule/breaking-things#smashing-an-object)
+Hardness: [2](ref/rule/breaking-things#sec-smashing-an-object)
 HP: 100
 Explosion: none
 Perception Penalty: +0

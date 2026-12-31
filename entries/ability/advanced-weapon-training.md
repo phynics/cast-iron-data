@@ -138,9 +138,10 @@ prerequisites.
 **Weapon Sacrifice (Ex):** When damage would cause the fighter or an adjacent ally to be knocked
 unconscious or killed, as a swift or immediate action the fighter can instead direct the damage to a
 weapon from the associated weapon group that he is wielding. The original target takes no damage,
-but the weapon receives only half its normal [hardness](ref/rule/breaking-things#smashing-an-object). The fighter can use this
-option a number of times per day equal to the fighter's weapon training bonus with the associated
-weapon group. He cannot use this option with unarmed attacks.
+but the weapon receives only half its normal
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). The fighter can use this option a
+number of times per day equal to the fighter's weapon training bonus with the associated weapon
+group. He cannot use this option with unarmed attacks.
 
 **Weapon Specialist (Ex):** The fighter selects a number of combat feats that he knows equal to his
 weapon training bonus with the associated weapon group. The selected feats must be ones that require

@@ -82,7 +82,8 @@ occultist level you possess. At 4th level and every 4 levels thereafter, you can
 weapon as part of using this ability to grant that weapon the same benefit (still expending only 1
 point of mental focus). At 11th level, you can cause any weapon affected by this ability to act as
 if it were [adamantine](ref/eq-material/adamantine) instead (but only for the purposes of overcoming
-[damage reduction](ref/rule/damage-reduction), not for overcoming [hardness](ref/rule/breaking-things#smashing-an-object)).
+[damage reduction](ref/rule/damage-reduction), not for overcoming
+[hardness](ref/rule/breaking-things#sec-smashing-an-object)).
 
 ## Quickness (Sp) {#quickness}
 

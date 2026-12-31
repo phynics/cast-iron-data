@@ -20,5 +20,5 @@ Perhaps trained to remove or destroy restraints from slaves and prisoners by the
 [Bellflower Network](ref/rule/aff-antislavery), a vigilante with this talent can choose to make no
 more noise than people talking when he attempts a [sunder](ref/rule/sunder) combat maneuver check or
 attempts a Strength check to break an object. He ignores half an object's
-[hardness](ref/rule/breaking-things#smashing-an-object) when attempting sunder combat maneuver checks and when attacking
-nonmagical objects.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) when attempting sunder combat maneuver
+checks and when attacking nonmagical objects.

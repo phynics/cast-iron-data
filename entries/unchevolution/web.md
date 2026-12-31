@@ -24,8 +24,9 @@ ranged touch attack up to eight times per day, entangling a creature up to one s
 eidolon. The webbing has a range of 50 feet and a 10-foot range increment. Creatures
 [entangled](ref/rule/entangled) by the web can escape with a successful Escape Artist check, or with
 a Strength check at a –4 penalty. The DC of these checks is equal to 10 + 1/2 the eidolon's Hit
-Dice + the eidolon's Constitution modifier. The webs have a [hardness](ref/rule/breaking-things#smashing-an-object) of 0 and a
-number of hits points equal to the eidolon's total Hit Dice. The eidolon can
-[climb](ref/unchevolution/climb) its own webs at its climb speed and can pinpoint the location of
-any creature touching its webs. _Requirements_: Summoner level 7th; [daemon](ref/eidolon/daemon),
-[demon](ref/eidolon/demon), or [protean](ref/eidolon/protean) subtype; climb evolution.
+Dice + the eidolon's Constitution modifier. The webs have a
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 0 and a number of hits points equal
+to the eidolon's total Hit Dice. The eidolon can [climb](ref/unchevolution/climb) its own webs at
+its climb speed and can pinpoint the location of any creature touching its webs. _Requirements_:
+Summoner level 7th; [daemon](ref/eidolon/daemon), [demon](ref/eidolon/demon), or
+[protean](ref/eidolon/protean) subtype; climb evolution.

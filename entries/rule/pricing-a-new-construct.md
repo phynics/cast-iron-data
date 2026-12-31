@@ -30,8 +30,9 @@ by +1/2 CR per ability. Thereafter, any additional special abilities add +1 CR p
 of special abilities include having a higher DR value than a typical construct of its CR (above DR 5
 for CRs 1-8, above DR 10 for CR 9+), monster statistics that exceed those recommended for the
 [construct's CR](ref/rule/step-2-target-statistics), the standard golem immunity to magic, DR or
-[hardness](ref/rule/breaking-things#smashing-an-object) that can't be overcome by all adamantine weapons, ability to be fully
-healed by a single spell, and most special attacks and special qualities.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) that can't be overcome by all adamantine
+weapons, ability to be fully healed by a single spell, and most special attacks and special
+qualities.
 
 Particularly powerful special abilities, such as an [iron golem's](ref/monster/golem-iron-golem)
 exceptionally high attack bonus, count as two lesser abilities. Animated objects are a special

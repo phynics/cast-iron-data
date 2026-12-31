@@ -47,9 +47,10 @@ damage rolls made against earthen structures.
 not require a charge action for full momentum. In addition, adding tethers to the back end of the
 ram allows four additional crew members to assist in using the ram.
 
-**Hit Points:** Rams have a [hardness](ref/rule/breaking-things#smashing-an-object) of 5 and hit points based on their size. A
-Large ram has 30 hit points, a Huge one has 120 hit points, a Gargantuan one has 320 hit points, and
-a Colossal one has 625 hit points. Improvised rams have half the normal hit points.
+**Hit Points:** Rams have a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 and hit
+points based on their size. A Large ram has 30 hit points, a Huge one has 120 hit points, a
+Gargantuan one has 320 hit points, and a Colossal one has 625 hit points. Improvised rams have half
+the normal hit points.
 
 ::: statblock
 title = "Colossal"

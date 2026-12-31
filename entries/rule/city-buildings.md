@@ -28,6 +28,7 @@ buildings, especially if they're in poorer neighborhoods.
 Most city buildings are made of a combination of stone or clay brick (on the lower one or two
 stories) and timbers (for the upper stories, interior walls, and floors). Roofs are a mixture of
 boards, thatch, and slates, sealed with pitch. A typical lower-story wall is 1 foot thick, with AC
-3, [hardness](ref/rule/breaking-things#smashing-an-object) 8, 90 hp, and a Climb DC of 25. Upper-story walls are 6 inches
-thick, with AC 3, hardness 5, 60 hp, and a Climb DC of 21. Exterior doors on most buildings are good
-wooden doors that are usually kept locked, except on public buildings such as shops and taverns.
+3, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, 90 hp, and a Climb DC of 25.
+Upper-story walls are 6 inches thick, with AC 3, hardness 5, 60 hp, and a Climb DC of 21. Exterior
+doors on most buildings are good wooden doors that are usually kept locked, except on public
+buildings such as shops and taverns.

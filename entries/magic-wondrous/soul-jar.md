@@ -46,8 +46,9 @@ _[soul bind](ref/spell/soul-bind)_ as a [spell-like ability](ref/umr/spell-like-
 does not use a focus) can automatically place a captured soul in a held soul jar as the spell-like
 ability is used. A soul in a soul jar cannot travel to the Boneyard to be judged, but can be
 restored to life via [resurrection](ref/spell/resurrection) or more powerful magic. A soul jar can
-contain only one soul at a time. Soul jars are fragile ([hardness](ref/rule/breaking-things#smashing-an-object) 1, hp 10); if a
-soul jar is broken, the soul held within immediately escapes to the Boneyard.
+contain only one soul at a time. Soul jars are fragile
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 1, hp 10); if a soul jar is broken, the
+soul held within immediately escapes to the Boneyard.
 
 ### Construction
 

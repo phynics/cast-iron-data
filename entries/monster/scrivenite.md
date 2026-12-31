@@ -133,9 +133,9 @@ Any creature can spend 30 minutes reading a soul tome in order to learn the secr
 that the target once possessed. A soul tome is always written in the target's native tongue. No
 check is necessary to read the book. The contents of a soul tome can vary wildly. Some may contain
 only minor trivia about the creature's life, while others might contain important secrets. Soul
-tomes have [hardness](ref/rule/breaking-things#smashing-an-object) 0 and 5 hit points. They crumble to dust once the stolen
-knowledge within them has been reclaimed or restored. The soul of a creature whose memories are
-recorded in a soul tome is not prevented from going on to the afterlife.
+tomes have [hardness](ref/rule/breaking-things#sec-smashing-an-object) 0 and 5 hit points. They
+crumble to dust once the stolen knowledge within them has been reclaimed or restored. The soul of a
+creature whose memories are recorded in a soul tome is not prevented from going on to the afterlife.
 
 **Tome Form (Ex)** As a swift action, a scrivenite can retract its body back into its book cover
 mask; it then appears to be a large, sturdily bound, but otherwise mundane tome. In this form, a

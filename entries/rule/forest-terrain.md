@@ -30,10 +30,11 @@ is that a given square has a terrain element in it.
 standing in the same square as a tree gains partial cover, which grants a +2 bonus to Armor Class
 and a +1 bonus on Reflex saves. The presence of a tree doesn't otherwise affect a creature's
 fighting space, because it's assumed that the creature is using the tree to its advantage when it
-can. The trunk of a typical tree has AC 4, [hardness](ref/rule/breaking-things#smashing-an-object) 5, and 150 hp. A DC 15 Climb
-check is sufficient to climb a tree. Medium and dense forests have **massive trees** as well. These
-trees take up an entire square and provide cover to anyone behind them. They have AC 3, hardness 5,
-and 600 hp. Like their smaller counterparts, it takes a DC 15 Climb check to climb them.
+can. The trunk of a typical tree has AC 4,
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, and 150 hp. A DC 15 Climb check is
+sufficient to climb a tree. Medium and dense forests have **massive trees** as well. These trees
+take up an entire square and provide cover to anyone behind them. They have AC 3, hardness 5, and
+600 hp. Like their smaller counterparts, it takes a DC 15 Climb check to climb them.
 
 **Undergrowth:** Vines, roots, and short bushes cover much of the ground in a forest. A space
 covered with **light undergrowth** costs 2 squares of movement to move into, and provides

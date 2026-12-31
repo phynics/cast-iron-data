@@ -81,8 +81,8 @@ misfire chance.
 These bombards resemble cauldrons attached to swivels. Often they are mounted into the ground or
 into the stone of castle walls because of the mighty power of their recoil. The targeting DC of a
 light bombard is 15. A light bombard has a base misfire range of 1–2 (10 feet). Light bombards have
-a [hardness](ref/rule/breaking-things#smashing-an-object) of 10 and 70 hit points. Light bombard balls cost 30 gp each and
-weigh 25 pounds.
+a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 10 and 70 hit points. Light bombard
+balls cost 30 gp each and weigh 25 pounds.
 :::
 
 ## Standard {#standard}
@@ -92,8 +92,8 @@ These bombards feature the greatest diversity of forms. Many take the cauldron s
 bombard, but they may also take the forms of more traditional cannons, albeit featuring stabilizing
 mechanisms that allow them to fire at a much steeper incline. The targeting DC of a standard bombard
 is 20. A standard bombard has a misfire range of 1–2 (20 feet). Standard bombards have a
-[hardness](ref/rule/breaking-things#smashing-an-object) of 10 and 140 hit points. Standard bombard balls cost 35 gp each and
-weigh 30 pounds.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 10 and 140 hit points. Standard
+bombard balls cost 35 gp each and weigh 30 pounds.
 :::
 
 ## Heavy {#heavy}
@@ -104,6 +104,7 @@ raining death down on a valley or strait. Often these firearms come in two piece
 screw mechanism. The bombard is unscrewed to be loaded, and then the main part of the muzzle is
 screwed back on to the barrel section in order to be fired. Heavy bombards are too large and
 powerful to mount on vehicles. The targeting DC of a heavy bombard is 25. A heavy bombard has a
-misfire range of 1–2 (30 feet). Heavy bombards have a [hardness](ref/rule/breaking-things#smashing-an-object) of 10 and 280 hit
-points. Heavy bombard balls cost 45 gp each and weigh 50 pounds.
+misfire range of 1–2 (30 feet). Heavy bombards have a
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 10 and 280 hit points. Heavy bombard
+balls cost 45 gp each and weigh 50 pounds.
 :::

@@ -24,6 +24,9 @@ Effect: Gain one runescar
 Cure: none (but see above)
 :::
 
-Only [limited wish](ref/spell/limited-wish), [miracle](ref/spell/miracle), or [wish](ref/spell/wish) can prevent or cure arcane decay, but doing so removes the entire template, reverting the runeslave back to the base creature. Multiple successful Fortitude saves only delay the decay and do not cure the creature of the disease.
+Only [limited wish](ref/spell/limited-wish), [miracle](ref/spell/miracle), or [wish](ref/spell/wish)
+can prevent or cure arcane decay, but doing so removes the entire template, reverting the runeslave
+back to the base creature. Multiple successful Fortitude saves only delay the decay and do not cure
+the creature of the disease.
 
 When a runeslave's number of runescars equals its Hit Dice, it dies.

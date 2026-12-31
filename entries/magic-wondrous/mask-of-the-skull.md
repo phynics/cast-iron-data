@@ -42,7 +42,7 @@ bonus. If the attack succeeds, the target must make a successful DC 20 Fortitude
 points of damage, as if affected by a _[finger of death](ref/spell/finger-of-death)_ spell. If the
 target succeeds at its saving throw, it nevertheless takes 3d6+13 points of damage. After attacking
 (whether successful or not), the mask flies back to its user. The mask has AC 16, 10 hit points, and
-[hardness](ref/rule/breaking-things#smashing-an-object) 6.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 6.
 
 ### Construction
 

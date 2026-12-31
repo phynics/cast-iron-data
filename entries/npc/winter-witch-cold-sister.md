@@ -123,10 +123,10 @@ snow, doubling the volume affected. At 7th level, this ability functions on ice 
 fabricate spell, increasing the volume manipulated and allowing a higher degree of craftsmanship.
 The winter witch must succeed at appropriate Craft checks to form complex items or ones with fine
 detail. Items created by the fabricate version of this ability solidify into ultra-hard ice
-([hardness](ref/rule/breaking-things#smashing-an-object) 5, 10 hit points per inch of thickness) that resists normal melting
-but takes double damage from fire. The ice remains in this ultra-hard state for 1 hour per class
-level before returning to normal ice. A winter witch can use this ability a number of times per day
-equal to half her class level.
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, 10 hit points per inch of thickness)
+that resists normal melting but takes double damage from fire. The ice remains in this ultra-hard
+state for 1 hour per class level before returning to normal ice. A winter witch can use this ability
+a number of times per day equal to half her class level.
 
 **Unnatural Cold (Su)** At 3rd level, whenever a winter witch's spell,
 [spell-like ability](ref/umr/spell-like-abilities), or supernatural ability deals cold damage, treat

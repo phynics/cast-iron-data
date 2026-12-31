@@ -76,8 +76,10 @@ of opportunity. This ability replaces improved uncanny dodge.
 
 At 10th level, a scroll scoundrel can discover a weakness in his enemy's defenses as a swift action.
 His next successful hit in the same round ignores 5 points of the foe's
-[damage reduction](ref/rule/damage-reduction) or [hardness](ref/rule/breaking-things#smashing-an-object). At 15th level, he
-ignores the first 10 points, and at 20th level, the first 15 points. If the attack deals any sneak
-attack damage, he ignores all of the foe's [damage reduction](ref/rule/damage-reduction) or
-[hardness](ref/rule/breaking-things#smashing-an-object) for that attack. He cannot use this ability on foes that are immune to
-critical hits. This ability replaces the scroll scoundrel's 10th-level rogue talent.
+[damage reduction](ref/rule/damage-reduction) or
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). At 15th level, he ignores the first 10
+points, and at 20th level, the first 15 points. If the attack deals any sneak attack damage, he
+ignores all of the foe's [damage reduction](ref/rule/damage-reduction) or
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) for that attack. He cannot use this
+ability on foes that are immune to critical hits. This ability replaces the scroll scoundrel's
+10th-level rogue talent.

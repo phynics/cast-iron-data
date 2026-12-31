@@ -31,8 +31,8 @@ scenes of great terror, as the psychic residue of tragic events seeps into items
 Once bound to an item, an item-bound haunt uses all of the normal rules for haunts, with the radius
 of its effects centered on the haunted object. Some effects may have special triggers based on the
 item's nature, such as haunted instruments being played or weapons being used. The haunting presence
-adds 5 to the break DC for its possessed item, and doubles the item's [hardness](ref/rule/breaking-things#smashing-an-object)
-and hit points.
+adds 5 to the break DC for its possessed item, and doubles the item's
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and hit points.
 
 ### Possessing Haunts
 

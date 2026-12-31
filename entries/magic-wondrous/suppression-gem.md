@@ -35,7 +35,8 @@ were the original creator until the gem is destroyed. The construct can resist a
 commands with a successful DC 14 Will save. The original owner of the construct can use a standard
 action to attempt to regain control of the construct with a successful Charisma check, opposed by a
 Charisma check attempted by the gem's user. The gem's user can attempt to regain control in the same
-fashion. A suppression gem has 30 hit points and [hardness](ref/rule/breaking-things#smashing-an-object) 10.
+fashion. A suppression gem has 30 hit points and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10.
 
 ### Construction
 

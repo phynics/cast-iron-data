@@ -55,5 +55,5 @@ You reinforce a weapon or armor suit to give it a temporarily upgrade or mitigat
 [fragile](ref/misc/fragile) quality. A suit of armor or weapon touched that has the fragile quality
 is not considered to have the fragile quality for the spell's duration. Normal armor suits or
 weapons subjected to this spell instead gain the masterwork quality for the spell's duration and
-their [hardness](ref/rule/breaking-things#smashing-an-object) is doubled. If this spell is cast on masterwork or magical armor
-or weapons, their hardness is doubled for the duration of the spell.
+their [hardness](ref/rule/breaking-things#sec-smashing-an-object) is doubled. If this spell is cast
+on masterwork or magical armor or weapons, their hardness is doubled for the duration of the spell.

@@ -17,7 +17,7 @@ kind = "none"
 When attempting to break an object, you have two choices: smash it with a weapon or break it with
 sheer strength.
 
-### Smashing an Object
+### Smashing an Object {#sec-smashing-an-object}
 
 Smashing a weapon or shield with a slashing or bludgeoning weapon is accomplished with the
 [sunder](ref/rule/sunder) combat maneuver. Smashing an object is like sundering a weapon or shield,
@@ -31,10 +31,9 @@ Dexterity of 0 (-5 penalty to AC), but also an additional -2 penalty to its AC. 
 take a full-round action to line up a shot, you get an automatic hit with a melee weapon and a +5
 bonus on attack rolls with a ranged weapon.
 
-**Hardness:** Each object has **hardness** - a number that represents how well
-it resists damage. When an object is damaged, subtract its hardness from the damage. Only damage in
-excess of its hardness is deducted from the object's hit points (see Table 7-12, Table 7-13, and
-Table 7-14).
+**Hardness:** Each object has **hardness** - a number that represents how well it resists damage.
+When an object is damaged, subtract its hardness from the damage. Only damage in excess of its
+hardness is deducted from the object's hit points (see Table 7-12, Table 7-13, and Table 7-14).
 
 **Hit Points:** An object's hit point total depends on what it is made of and how big it is (see
 Table 7-12, Table 7-13, and Table 7-14). Objects that take damage equal to or greater than half
@@ -44,10 +43,9 @@ reach 0, it's ruined.
 Very large objects have separate hit point totals for different sections.
 
 **Energy Attacks:** Energy attacks deal half damage to most objects. Divide the damage by 2 before
-applying the object's hardness. Some energy types might be particularly
-effective against certain objects, subject to GM discretion. For example, fire might do full damage
-against parchment, cloth, and other objects that burn easily. Sonic might do full damage against
-glass and crystal objects.
+applying the object's hardness. Some energy types might be particularly effective against certain
+objects, subject to GM discretion. For example, fire might do full damage against parchment, cloth,
+and other objects that burn easily. Sonic might do full damage against glass and crystal objects.
 
 **Ranged Weapon Damage:** Objects take half damage from ranged weapons (unless the weapon is a
 [siege engine](ref/rule/siege-engines) or something similar). Divide the damage dealt by 2 before
@@ -59,8 +57,8 @@ for breaking up stone, such as a pick or hammer.
 
 **Immunities:** Objects are immune to nonlethal damage and to critical hits.
 
-**Magic Armor, Shields, and Weapons:** Each +1 of enhancement bonus adds 2 to the
-hardness of armor, a weapon, or a shield, and +10 to the item's hit points.
+**Magic Armor, Shields, and Weapons:** Each +1 of enhancement bonus adds 2 to the hardness of armor,
+a weapon, or a shield, and +10 to the item's hit points.
 
 **Vulnerability to Certain Attacks:** Certain attacks are especially successful against some
 objects. In such cases, attacks deal double their normal damage and may ignore the object's
@@ -154,9 +152,9 @@ Class (do not treat them as inanimate objects).
 
 When a character tries to break or burst something with sudden force rather than by dealing damage,
 use a Strength check (rather than an attack roll and damage roll, as with the sunder special attack)
-to determine whether he succeeds. Since hardness doesn't affect an object's
-break DC, this value depends more on the construction of the item than on the material the item is
-made of. Consult Table 7-15 for a list of common break DCs.
+to determine whether he succeeds. Since hardness doesn't affect an object's break DC, this value
+depends more on the construction of the item than on the material the item is made of. Consult Table
+7-15 for a list of common break DCs.
 
 If an item has lost half or more of its hit points, the item gains the
 [broken condition](ref/misc/broken) and the DC to break it drops by 2.

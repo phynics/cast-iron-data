@@ -23,5 +23,5 @@ once during the casting of the spell, but not more than once per round.
 
 _Augmented (7th):_ If you expend three uses of mythic power, the storm cloud's radius increases to
 1,000 feet. Structures in the storm take 1d10 points of damage per round (this damage bypasses
-[hardness](ref/rule/breaking-things#smashing-an-object)). You can call down one additional bolt in the 2nd and 4th rounds, and
-three additional bolts in the 3rd round.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object)). You can call down one additional bolt
+in the 2nd and 4th rounds, and three additional bolts in the 3rd round.

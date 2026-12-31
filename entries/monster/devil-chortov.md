@@ -126,7 +126,8 @@ a [break enchantment](ref/spell/break-enchantment), [dispel law](ref/spell/dispe
 chortov of its bondage for 1d6 minutes, during which the baffled creature acts as though under the
 effects of the spell [confusion](ref/spell/confusion). Destroying the armor via
 [sundering](ref/rule/sunder) attacks also frees the devil for 1d6 minutes, after which the armor
-magically reforms. A chortov's armor has [hardness](ref/rule/breaking-things#smashing-an-object) 13 and 45 hit points.
+magically reforms. A chortov's armor has [hardness](ref/rule/breaking-things#sec-smashing-an-object)
+13 and 45 hit points.
 
 **Wrath (Su)** The anger and hatred of chortovs is infectious. Any creature damaged by a weapon
 wielded by a chortov or a chortov's slam attack must make a DC 17 or be thrown into a haze of

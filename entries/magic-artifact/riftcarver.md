@@ -45,7 +45,7 @@ Once per day, the scythe can be swept through the air as a standard action to ri
 worlds that serves as a 20-foot-diameter [gate](ref/spell/gate) - this gate can be used only for
 planar travel, not for calling creatures. Riftcarver is made of the chitin of an Abyssal monster,
 yet it is treated as [adamantine](ref/eq-material/adamantine) for the purposes of damaging objects
-and penetrating [hardness](ref/rule/breaking-things#smashing-an-object).
+and penetrating [hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 Smaller versions of this artifact, built to be used by Medium cultists, also exist. Called
 rotcarvers, the majority of these weapons have been captured and destroyed by the crusaders by the

@@ -139,6 +139,6 @@ additional time per day for every 4 points of bonus you accrue thereafter.
 **Steel-Plated Smasher** ([Power Attack](ref/feat/power-attack)): You gain a bonus equal to 1/4 of
 your armor's armor check penalty (not including any reduction to the armor check penalty from class
 features or feats) on Strength checks to break doors and objects with less
-[hardness](ref/rule/breaking-things#smashing-an-object) than your armor. When your base attack bonus reaches +8, this bonus
-increases to 1/2 your armor's armor check penalty. When your base attack bonus reaches +16, this
-bonus increases to equal your armor's full armor check penalty.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) than your armor. When your base attack
+bonus reaches +8, this bonus increases to 1/2 your armor's armor check penalty. When your base
+attack bonus reaches +16, this bonus increases to equal your armor's full armor check penalty.

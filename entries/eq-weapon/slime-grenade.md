@@ -33,10 +33,11 @@ slime grenade as a [splash weapon](ref/rule/throw-splash-weapon) with a range in
 successful ranged touch attack coats the target with [green slime](ref/rule/slimes-molds-and-fungi),
 dealing 2d6 points of acid damage to the creature. If the target is wearing wooden or metal armor or
 wielding a wooden or metal shield, a slime grenade eats through the material on a hit, dealing 3d6
-points of acid damage to the equipment and ignoring the items' [hardness](ref/rule/breaking-things#smashing-an-object).
-Creatures in the splash radius of a slime grenade take no damage, but any wooden or metal armor or
-shields they are wearing take 1d6 points of acid damage (ignoring hardness). Affected creatures can
-attempt DC 15 Reflex saves to halve the damage dealt to their equipment.
+points of acid damage to the equipment and ignoring the items'
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). Creatures in the splash radius of a
+slime grenade take no damage, but any wooden or metal armor or shields they are wearing take 1d6
+points of acid damage (ignoring hardness). Affected creatures can attempt DC 15 Reflex saves to
+halve the damage dealt to their equipment.
 
 ::: statblock
 Spontaneous Alchemy Recipe: [(50 phosphorus + 75 quicksilver + 50 urea)/congelation](ref/rule/spontaneous-alchemy)

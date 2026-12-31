@@ -52,9 +52,9 @@ field. An immobile sphere of impenetrable force surrounds the field, equivalent 
 spherical wall of force, including its immunity to [dispel magic](ref/spell/dispel-magic) and
 vulnerability to a [sphere of annihilation](ref/magic-artifact/sphere-of-annihilation) or
 [rod of cancellation](ref/magic-rod/rod-of-cancellation). The barrier has
-[hardness](ref/rule/breaking-things#smashing-an-object) 40 and 20 hit points per caster level, and can be damaged by both
-mundane attacks and spells cast from outside the field. If the bubble of force is destroyed, the
-spell's duration ends.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 40 and 20 hit points per caster level,
+and can be damaged by both mundane attacks and spells cast from outside the field. If the bubble of
+force is destroyed, the spell's duration ends.
 
 Spells cannot be cast within, into, or out of the enclosure, and teleportation effects that ignore a
 wall of force (such as dimension door or teleport) are thwarted by the enclosure's field of

@@ -25,6 +25,6 @@ it with enough cold energy to deal bonus damage.
 Armor and weapons made from frost-forged steel are always considered masterwork, and the masterwork
 costs are included in the listed prices.
 
-Frost-forged steel has the same hit points and [hardness](ref/rule/breaking-things#smashing-an-object) as
-[steel](ref/eq-material/steel). Frost-forged steel costs the same as
-[fire-forged steel](ref/eq-material/fire-forged-steel).
+Frost-forged steel has the same hit points and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) as [steel](ref/eq-material/steel).
+Frost-forged steel costs the same as [fire-forged steel](ref/eq-material/fire-forged-steel).

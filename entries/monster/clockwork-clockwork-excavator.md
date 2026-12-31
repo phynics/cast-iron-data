@@ -102,9 +102,9 @@ clearing particularly dense areas of rock. Three times per day, an excavator can
 cylindrical explosive charge as a ranged attack, targeting any grid intersection within 30 feet. A
 thrown charge detonates 1d4-1 rounds after being released (a result of 0 causes it to detonate upon
 impact), creating a 10-foot [burst](ref/misc/burst) that deals 2d6 points of fire damage and 2d6
-points of bludgeoning damage (bypassing objects' [hardness](ref/rule/breaking-things#smashing-an-object)). Creatures in the
-blast radius can attempt a DC 16 Reflex saving throw for half damage. The save DC is
-Constitution-based.
+points of bludgeoning damage (bypassing objects'
+[hardness](ref/rule/breaking-things#sec-smashing-an-object)). Creatures in the blast radius can
+attempt a DC 16 Reflex saving throw for half damage. The save DC is Constitution-based.
 
 **Metal Sense (Su)** When a clockwork excavator is wound, the operator can place 1 pound of one type
 of gem, metal ore, or mineral in the construct's headpiece, keying the clockwork to search for the
@@ -122,8 +122,8 @@ rounds.
 
 **Superior Craftsmanship (Ex)** Clockwork excavators are designed to be able to break apart almost
 any material as part of their mining duties. The drill bits on a clockwork excavator are crafted
-from [adamantine](ref/eq-material/adamantine) and ignore all [hardness](ref/rule/breaking-things#smashing-an-object), and the
-construct does not rust.
+from [adamantine](ref/eq-material/adamantine) and ignore all
+[hardness](ref/rule/breaking-things#sec-smashing-an-object), and the construct does not rust.
 
 ### Description
 

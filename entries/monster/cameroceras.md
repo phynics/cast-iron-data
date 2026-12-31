@@ -105,8 +105,9 @@ except to swim vertically by altering the pressure of internal chambers; it lose
 bonus to AC against outside foes. A creature that escapes a grapple inside the cameroceras's shell
 emerges from the shell, which closes behind it. The shell's lid can be forced open with a grapple
 combat maneuver, attacked from the inside (AC 19), or attacked from the outside with a successful
-[sunder](ref/rule/sunder) combat maneuver. The shell's lid has [hardness](ref/rule/breaking-things#smashing-an-object) 10 and
-15 hit points. The cameroceras can emerge from the shell as a free action.
+[sunder](ref/rule/sunder) combat maneuver. The shell's lid has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and 15 hit points. The cameroceras
+can emerge from the shell as a free action.
 
 **Tentacles (Ex)** A cameroceras's tentacles all strike as a single primary attack.
 

@@ -36,6 +36,7 @@ the magic's source or class abilities possessed by the wearer. The wearer of a s
 gains a +2 resistance bonus on all saving throws against spells and
 [spell-like abilities](ref/umr/spell-like-abilities).
 
-Noqual has 30 hit points per inch of thickness and [hardness](ref/rule/breaking-things#smashing-an-object) 10. Noqual ore is
-worth 50 gp per pound. A suit of noqual light armor costs +4,000 gp, medium armor +8,000 gp, and
-heavy armor +12,000 gp. A shield costs +2,000 gp, and a weapon or other item +500 gp.
+Noqual has 30 hit points per inch of thickness and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10. Noqual ore is worth 50 gp per pound.
+A suit of noqual light armor costs +4,000 gp, medium armor +8,000 gp, and heavy armor +12,000 gp. A
+shield costs +2,000 gp, and a weapon or other item +500 gp.

@@ -31,7 +31,7 @@ themselves as a standard action with a successful Escape Artist or Strength chec
 creature needs to attempt this save against being entangled by brambles only when it enters a square
 of brambles.
 
-A 5-foot square of brambles has AC 5 and [hardness](ref/rule/breaking-things#smashing-an-object) 2. A 5-foot square of light
-brambles has 30 hit points, while a 5-foot square of heavy brambles has 60 hit points. If a square
-of heavy brambles is reduced to 30 or fewer hit points, it functions as a square of light brambles
-instead.
+A 5-foot square of brambles has AC 5 and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 2. A 5-foot square of light brambles has
+30 hit points, while a 5-foot square of heavy brambles has 60 hit points. If a square of heavy
+brambles is reduced to 30 or fewer hit points, it functions as a square of light brambles instead.

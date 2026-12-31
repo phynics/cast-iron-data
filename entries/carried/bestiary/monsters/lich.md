@@ -105,7 +105,7 @@ create and has a caster level equal to that of its creator at the time of creati
 
 The most common form of phylactery is a sealed metal box containing strips of parchment on which
 magical phrases have been transcribed. The box is Tiny and has 40 hit points,
-[hardness](ref/rule/breaking-things#smashing-an-object) 20, and a break DC of 40.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 20, and a break DC of 40.
 
 Other forms of phylacteries can exist, such as rings, amulets, or similar items.
 

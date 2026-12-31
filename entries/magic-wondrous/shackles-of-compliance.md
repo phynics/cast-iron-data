@@ -39,9 +39,9 @@ shackles of compliance gains a +4 bonus on [Intimidate](ref/skill/intimidate) ch
 the holder of the manacles' key can cast _[command](ref/spell/command)_ (DC 25 Will) on the wearer
 of the shackles three times per day.
 
-Shackles of compliance have [hardness](ref/rule/breaking-things#smashing-an-object) 10 and 10 hit points, and a DC 30
-[Disable Device](ref/skill/disable-device) check is required to pick the shackles' lock. A manacled
-creature can break free with a DC 28 Strength check or DC 35
+Shackles of compliance have [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10 and 10
+hit points, and a DC 30 [Disable Device](ref/skill/disable-device) check is required to pick the
+shackles' lock. A manacled creature can break free with a DC 28 Strength check or DC 35
 [Escape Artist](ref/skill/escape-artist) check. The manacles lock can be opened with a DC 30 Disable
 Device check.
 

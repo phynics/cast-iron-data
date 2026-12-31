@@ -96,9 +96,9 @@ Treasure: Standard (+1 greataxe, other treasure)
 makes a full-attack action, a labyrinth minotaur wearing its bronze mask can give up its regular
 attacks and instead make one gore attack or bull rush against each opponent within reach. It must
 make a separate attack roll against each opponent, and it can't choose to move with targets that are
-pushed back. A labyrinth minotaur's bronze mask has 40 hit points, [hardness](ref/rule/breaking-things#smashing-an-object) 20,
-and a break DC of 40. If a labyrinth minotaur's bronze mask is stolen or destroyed, it can create a
-replacement with 1 week of work.
+pushed back. A labyrinth minotaur's bronze mask has 40 hit points,
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 20, and a break DC of 40. If a labyrinth
+minotaur's bronze mask is stolen or destroyed, it can create a replacement with 1 week of work.
 
 **Natural Cunning (Ex)** Like a normal minotaur, a labyrinth minotaur possesses innate cunning and
 logical ability, granting it immunity to maze spells and preventing it from ever becoming lost.

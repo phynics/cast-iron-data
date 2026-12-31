@@ -49,8 +49,9 @@ Target: one rope-like object, length up to 50 ft. + 5 ft./level
 
 You cause the target rope to shrink and reshape itself into an arrow, bolt, or similar piece of
 ammunition, which you can shoot at any Medium or larger object. With a successful attack roll
-against an AC equal to 5 plus the [hardness](ref/rule/breaking-things#smashing-an-object) of the target object, the handy
-grapnel strikes and embeds itself in that object with the strength of an iron grappling hook.
+against an AC equal to 5 plus the [hardness](ref/rule/breaking-things#sec-smashing-an-object) of the
+target object, the handy grapnel strikes and embeds itself in that object with the strength of an
+iron grappling hook.
 
 As a move action, you can command the rope to extend from the arrow. If you are within a distance
 equal to the length of the rope and have a hand free, the end of the rope swings directly into your

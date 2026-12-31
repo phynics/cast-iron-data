@@ -19,7 +19,7 @@ Gargantuan land vehicle\
 
 ### Defense
 
-**AC** 6; **[Hardness](ref/rule/breaking-things#smashing-an-object)** 10\
+**AC** 6; **[Hardness](ref/rule/breaking-things#sec-smashing-an-object)** 10\
 **hp** 320 (159)\
 **Base Save** +3
 
@@ -38,7 +38,8 @@ Creatures inside the steam giant gain either total cover (in the lower decks) or
 the upper viewing and control deck). Only the upper deck has view ports, allowing those inside the
 steam giant to look out.
 
-**Propulsion** alchemical (10 squares of alchemical engines; [hardness](ref/rule/breaking-things#smashing-an-object) 8, hp 200)\
+**Propulsion** alchemical (10 squares of alchemical engines;
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, hp 200)\
 **Driving Check** [Knowledge (arcana)](ref/skill/knowledge-arcana) or
 [Craft (alchemy)](ref/skill/craft-any) +10 to the DC\
 **Forward Facing** one side of the square vehicle space\

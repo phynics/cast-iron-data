@@ -75,12 +75,12 @@ can be ordered to perform very simple tasks it knew in life but can't make attac
 perform complex or difficult tasks requiring constant concentration.
 
 The string connecting you and the zombie is nearly invisible. A DC 30 Perception check is required
-to detect it. It has [hardness](ref/rule/breaking-things#smashing-an-object) 0 and 1 hp. The length of string you can create is
-100 feet + 10 feet per caster level you have. The string snaps if you and the zombie move farther
-apart than this length, though the zombie won't move out of range unless forced to do so or unless
-you command it to do so. If the string to the zombie is severed, the spell immediately ends. The
-ephemeral string can pass through physical barriers, but not barriers of magical force, and it can
-be damaged as though it were a physical object.
+to detect it. It has [hardness](ref/rule/breaking-things#sec-smashing-an-object) 0 and 1 hp. The
+length of string you can create is 100 feet + 10 feet per caster level you have. The string snaps if
+you and the zombie move farther apart than this length, though the zombie won't move out of range
+unless forced to do so or unless you command it to do so. If the string to the zombie is severed,
+the spell immediately ends. The ephemeral string can pass through physical barriers, but not
+barriers of magical force, and it can be damaged as though it were a physical object.
 
 When this spell ends, the zombie immediately reverts back to a normal corpse. The spell ends
 automatically if you cast flesh puppet or flesh puppet horde on a new corpse.

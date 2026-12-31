@@ -62,6 +62,7 @@ cannon's attack bonus is equal to your caster level + your Intelligence bonus or
 20th level). On a hit, the cannon deals 4d10 damage. The arcane cannon attacks have a critical
 modifier of ×4.
 
-The cannon has AC 10, [hardness](ref/rule/breaking-things#smashing-an-object) 10, and 80 hit points. If the cannon is subject
-to a spell or effect that requires a save, it uses your saving throw modifiers. The cannon never
-provokes attacks of opportunity. If the cannon is destroyed, so is your focus.
+The cannon has AC 10, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, and 80 hit
+points. If the cannon is subject to a spell or effect that requires a save, it uses your saving
+throw modifiers. The cannon never provokes attacks of opportunity. If the cannon is destroyed, so is
+your focus.

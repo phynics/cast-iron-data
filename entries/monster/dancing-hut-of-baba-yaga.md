@@ -118,12 +118,12 @@ victim is scooped up by the hut's front door and flung inside. The target appear
 extradimensional space inside the hut - the layout of which depends upon the hut's physical
 location. Being inside the hut is not necessarily dangerous, unless one of Baba Yaga's guardians or
 some other creature is there. A swallowed creature can attempt to escape by breaking open the front
-door, a deceptively sturdy barrier with [hardness](ref/rule/breaking-things#smashing-an-object) 15 and 100 hit points that also
-benefits from the hut's [fast healing](ref/umr/fast-healing) ability. The hut can expel swallowed
-creatures as a full-round action, flinging them from its open door. It must attempt a combat
-maneuver check against creatures that don't wish to leave, with failure meaning the target is able
-to hold on to the pitching and warping interior. The hut may choose which creatures it wishes to
-expel and which to keep inside.
+door, a deceptively sturdy barrier with [hardness](ref/rule/breaking-things#sec-smashing-an-object)
+15 and 100 hit points that also benefits from the hut's [fast healing](ref/umr/fast-healing)
+ability. The hut can expel swallowed creatures as a full-round action, flinging them from its open
+door. It must attempt a combat maneuver check against creatures that don't wish to leave, with
+failure meaning the target is able to hold on to the pitching and warping interior. The hut may
+choose which creatures it wishes to expel and which to keep inside.
 
 ### Description
 

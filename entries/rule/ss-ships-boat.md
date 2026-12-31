@@ -19,7 +19,7 @@ Large ship\
 
 ### Defense
 
-**AC** 9; **[Hardness](ref/rule/breaking-things#smashing-an-object)** 5\
+**AC** 9; **[Hardness](ref/rule/breaking-things#sec-smashing-an-object)** 5\
 **hp** 120 (oars 60, sails 40)\
 **Base Save** +2
 

@@ -28,17 +28,17 @@ creatures of the same type and same size can occupy the same space to pull a veh
 
 **Dirigible:** Lighter-than-air alchemical gases can be harnessed to give a vehicle flight.
 Dirigibles are often easier to destroy than the vehicle they convey. Dirigibles have 5 hit points
-per square and no [hardness](ref/rule/breaking-things#smashing-an-object). They take double the normal damage from acid,
-electricity, and fire attacks (multiply the damage roll by 2).
+per square and no [hardness](ref/rule/breaking-things#sec-smashing-an-object). They take double the
+normal damage from acid, electricity, and fire attacks (multiply the damage roll by 2).
 
 **Magic Item:** Like a creature, a magic item uses its own item statistics.
 
 **Sails:** Used on magically or alchemically powered airships and on any fast-moving water vehicle,
 sails are often weaker than the vessels they propel, though they are relatively easy to repair.
 Taking out the sails is a good way to capture a vessel. Sails have 5 hit points per square and no
-[hardness](ref/rule/breaking-things#smashing-an-object). They take double the normal damage from acid and fire attacks
-(multiply the damage roll by 2). While the sails have rigging, such rigging manipulated by the crew,
-and as such are not considered driving devices.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object). They take double the normal damage from
+acid and fire attacks (multiply the damage roll by 2). While the sails have rigging, such rigging
+manipulated by the crew, and as such are not considered driving devices.
 
 ### Material Hit Points per Square Hardness
 

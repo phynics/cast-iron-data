@@ -74,9 +74,9 @@ from magical energy backlash.
 determine the curse, or choose an appropriate curse.
 
 **Energy Weakened:** The item is particularly vulnerable to one random energy type. That energy type
-ignores the item's [hardness](ref/rule/breaking-things#smashing-an-object) and deals double damage to the item (but not to the
-item's bearer). Determine the energy type randomly, or choose one thematically tied to the challenge
-that caused the item to have the weakness.
+ignores the item's [hardness](ref/rule/breaking-things#sec-smashing-an-object) and deals double
+damage to the item (but not to the item's bearer). Determine the energy type randomly, or choose one
+thematically tied to the challenge that caused the item to have the weakness.
 
 **Enticing:** Others covet the item and seek to possess it. Upon touching or examining the item, any
 creature that does not possess the item must succeed at a DC 20 Will save or covet the item, seeking
@@ -137,8 +137,8 @@ prepare spells or regain spell slots.
 nonlethal damage. If the item can normally deal only nonlethal damage, this flaw overrides that
 restriction.^[1](ref/rule/flaws#footnote-1)^
 
-**Vulnerable:** The item has a [hardness](ref/rule/breaking-things#smashing-an-object) that is 5 lower than usual (to a minimum
-of 0).
+**Vulnerable:** The item has a [hardness](ref/rule/breaking-things#sec-smashing-an-object) that is 5
+lower than usual (to a minimum of 0).
 
 **Wrathful:** In combat, the bearer's mind is clouded by rage, and she must succeed at a DC 20 Will
 save to use any ability that can't be used during a barbarian rage. This doesn't allow a barbarian

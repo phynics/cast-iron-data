@@ -58,7 +58,8 @@ Spell resistance: yes
 Descriptors: curse
 :::
 
-The book gives this spell a bloodrager level of 5, but a bloodrager casts spells of 4th level at most.
+The book gives this spell a bloodrager level of 5, but a bloodrager casts spells of 4th level at
+most.
 
 ### Mass Sun's Disdain
 

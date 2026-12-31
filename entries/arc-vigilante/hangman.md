@@ -80,10 +80,11 @@ This ability replaces unshakable.
 
 At 4th level, a hangman can spend 1 hour preparing his noose, granting it temporary hit points equal
 to his vigilante level, giving it a [hardness](ref/rule/breaking-things) equal to 1/2 his vigilante
-level plus double the weapon's enhancement bonus (or its current [hardness](ref/rule/breaking-things#smashing-an-object),
-whichever is better), and changing its break DC to 23 + 1/2 his vigilante level (or its current
-break DC, whichever is better). These benefits last for 8 hours, but end immediately if the hangman
-prepares another noose. This ability replaces the 4th-level vigilante talent.
+level plus double the weapon's enhancement bonus (or its current
+[hardness](ref/rule/breaking-things#sec-smashing-an-object), whichever is better), and changing its
+break DC to 23 + 1/2 his vigilante level (or its current break DC, whichever is better). These
+benefits last for 8 hours, but end immediately if the hangman prepares another noose. This ability
+replaces the 4th-level vigilante talent.
 
 ## Chokehold {#chokehold}
 

@@ -94,7 +94,7 @@ Treasure: None
 on saves against charm and compulsion effects.
 
 **Destructive Charge (Ex)** A ypotryll's charge attack ignores up to 1 point of a target object's
-[hardness](ref/rule/breaking-things#smashing-an-object) for each 5 feet charged.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) for each 5 feet charged.
 
 **Thundering Path (Ex)** A ypotryll's charge shakes the ground it crosses. The path of its charge is
 considered difficult terrain until the start of the ypotryll's next turn, and creatures with

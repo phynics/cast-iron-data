@@ -97,10 +97,11 @@ Additionally, the chains seek to ensnare creatures the rhino tramples. The chain
 creature that fails its saving throw against the rhinoceros's trample attack, or that chooses to
 forgo its save in order to make an attack of opportunity against the rhinoceros. An entangled
 creature can escape from the chains as a standard action by succeeding on a DC 26 Strength check or
-a DC 20 Escape Artist check. Each chain has AC 12, [hardness](ref/rule/breaking-things#smashing-an-object) 10, and 15 hit
-points. Creatures entangled in the chains can't move farther than 20 feet away from the rhinoceros.
-If the rhinoceros moves farther than 20 feet from an entangled target, the tethering chain breaks,
-but the target remains entangled.
+a DC 20 Escape Artist check. Each chain has AC 12,
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, and 15 hit points. Creatures
+entangled in the chains can't move farther than 20 feet away from the rhinoceros. If the rhinoceros
+moves farther than 20 feet from an entangled target, the tethering chain breaks, but the target
+remains entangled.
 
 **Powerful Drag (Ex)** An iron rhinoceros can use the drag combat maneuver to savagely scrape its
 foes across the ground. As a full-round action, an iron rhinoceros can attempt a single drag combat
@@ -122,7 +123,7 @@ rhinoceros is suppressing the flames, the furnace instead fills with smoke, forc
 creatures to succeed at a DC 17 Fortitude save each round or be sickened for as long as they remain
 in the rhinoceros's belly. This save DC is Constitution-based. Creatures attempting to cut their way
 out of the iron rhinoceros's belly must overcome the durability of the thick furnace walls
-([hardness](ref/rule/breaking-things#smashing-an-object) 10).
+([hardness](ref/rule/breaking-things#sec-smashing-an-object) 10).
 
 ### Description
 

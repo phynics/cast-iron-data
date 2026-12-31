@@ -35,10 +35,10 @@ summary = { text = "Hurls rocks with +1 on attacks, up to five increments. About
 
 This creature has a +1 racial bonus on attack rolls with thrown rocks. It can hurl rocks up to two
 categories smaller than its size. A "rock" is any large, bulky, and relatively regularly shaped
-object made of any material with a [hardness](ref/rule/breaking-things#smashing-an-object) of at least 5. The creature can hurl
-the rock up to five range increments. The size of the range increment varies with the creature.
-Damage from a thrown rock is generally twice the creature's base slam damage plus 1-1/2 times its
-Strength bonus.
+object made of any material with a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of at
+least 5. The creature can hurl the rock up to five range increments. The size of the range increment
+varies with the creature. Damage from a thrown rock is generally twice the creature's base slam
+damage plus 1-1/2 times its Strength bonus.
 
 **Format:** rock throwing (120 ft.)
 

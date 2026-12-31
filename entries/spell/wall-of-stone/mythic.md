@@ -16,8 +16,8 @@ list = "mythic_spell"
 summary = { text = "Wall is 1 inch thick per 2 levels, with hardness 12. 2 mythic power: blocks passwall.", written = true }
 +++
 
-The wall is 1 inch thick per 2 caster levels. The wall's [hardness](ref/rule/breaking-things#smashing-an-object) increases
-to 12.
+The wall is 1 inch thick per 2 caster levels. The wall's
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) increases to 12.
 
 _Augmented (7th):_ If you expend two uses of mythic power, the wall is impassable to ethereal travel
 and spells such as passwall and phase door. The wall is immune to non-mythic disintegrate, shatter,

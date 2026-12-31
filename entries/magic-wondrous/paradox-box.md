@@ -45,8 +45,8 @@ this lid to open, revealing an extradimensional space 1 cubic foot in size. Anyt
 completely within that space (regardless of weight) can be successfully stored within, and the chest
 can be sealed again simply by closing it. The contents of the storage space do not change the weight
 of the chest, since they actually stay in an otherwise inaccessible extradimensional space. If the
-chest is destroyed ([hardness](ref/rule/breaking-things#smashing-an-object) 8, hp 90), the extradimensional space collapses and
-any contents are jettisoned randomly into the Ethereal Plane.
+chest is destroyed ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, hp 90), the
+extradimensional space collapses and any contents are jettisoned randomly into the Ethereal Plane.
 
 Paradox boxes were especially popular in Thassilon for their relative inexpensiveness as well as
 their superior security and durability. Many Thassilonian creators, burdened with arrogance and

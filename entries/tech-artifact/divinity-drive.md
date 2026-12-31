@@ -84,6 +84,6 @@ below.
 ### Destruction
 
 If Unity is destroyed, the aura that protects the Divinity Drive fails. It can then be destroyed as
-a normal item ([hardness](ref/rule/breaking-things#smashing-an-object) 20, hp 1,200), which causes it to explode as if a
-[graviton reactor](ref/tech-artifact/graviton-reactor), but with twice as much damage and double the
-radius.
+a normal item ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 20, hp 1,200), which
+causes it to explode as if a [graviton reactor](ref/tech-artifact/graviton-reactor), but with twice
+as much damage and double the radius.

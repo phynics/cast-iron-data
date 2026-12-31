@@ -1307,9 +1307,10 @@ attack plus 1-1/2 times its Strength bonus.
 _Prerequisite_: Large size; _Benefit_: Members of this race are accomplished rock throwers and gain
 a +1 racial bonus on attack rolls with thrown rocks. A member of this race can hurl rocks up to two
 categories smaller than its size. A "rock" is any large, bulky, and relatively regularly shaped
-object made of any material with a [hardness](ref/rule/breaking-things#smashing-an-object) of at least 5. A thrown rock has a
-range increment of 120 feet. The creature can hurl the rock up to five rage increments. Damage from
-a thrown rock is 2d6 plus 1-1/2 times the throwing creature's Strength bonus.
+object made of any material with a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of at
+least 5. A thrown rock has a range increment of 120 feet. The creature can hurl the rock up to five
+rage increments. Damage from a thrown rock is 2d6 plus 1-1/2 times the throwing creature's Strength
+bonus.
 
 ## Senses Racial Traits {#senses-racial-traits}
 

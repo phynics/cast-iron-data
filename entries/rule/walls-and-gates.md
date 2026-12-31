@@ -18,15 +18,16 @@ Many cities are surrounded by walls. A typical small city wall is a fortified st
 thick and 20 feet high. Such a wall is fairly smooth, requiring a DC 30 Climb check to scale. The
 walls are crenellated on one side to provide a low wall for the guards atop it, and there is just
 barely room for guards to walk along the top of the wall. A typical small city wall has AC 3,
-[hardness](ref/rule/breaking-things#smashing-an-object) 8, and 450 hp per 10-foot section.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, and 450 hp per 10-foot section.
 
 A typical large city wall is 10 feet thick and 30 feet high, with crenellations on both sides for
 the guards on top of the wall. It is likewise smooth, requiring a DC 30 Climb check to scale. Such a
-wall has AC 3, [hardness](ref/rule/breaking-things#smashing-an-object) 8, and 720 hp per 10-foot section.
+wall has AC 3, [hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, and 720 hp per 10-foot
+section.
 
 A typical metropolis wall is 15 feet thick and 40 feet tall. It has crenellations on both sides and
 often has a tunnel and small rooms running through its interior. Metropolis walls have AC 3,
-[hardness](ref/rule/breaking-things#smashing-an-object) 8, and 1,170 hp per 10-foot section.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, and 1,170 hp per 10-foot section.
 
 Unlike smaller cities, metropolises often have interior walls as well as surrounding walls - either
 old walls that the city has outgrown, or walls dividing individual districts from each other.

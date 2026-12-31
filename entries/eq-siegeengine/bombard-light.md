@@ -28,8 +28,8 @@ misfire chance.
 **Light:** These bombards resemble cauldrons attached to swivels. Often they are mounted into the
 ground or into the stone of castle walls because of the mighty power of their recoil. The targeting
 DC of a light bombard is 15. A light bombard has a base misfire range of 1-2 (10 feet). Light
-bombards have a [hardness](ref/rule/breaking-things#smashing-an-object) of 10 and 70 hit points. Light bombard balls cost 30 gp
-each and weigh 25 pounds.
+bombards have a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 10 and 70 hit points.
+Light bombard balls cost 30 gp each and weigh 25 pounds.
 
 ::: statblock
 title = "Light"

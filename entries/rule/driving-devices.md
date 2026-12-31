@@ -15,9 +15,9 @@ kind = "none"
 +++
 
 The following are some of the typical driving devices for vehicles, plus their usual Armor Class,
-hit points, and [hardness](ref/rule/breaking-things#smashing-an-object). A broken driving device increases the driving check of
-the vehicle by 10. When a driving device is destroyed, a vehicle cannot be driven until the driving
-device is repaired.
+hit points, and [hardness](ref/rule/breaking-things#sec-smashing-an-object). A broken driving device
+increases the driving check of the vehicle by 10. When a driving device is destroyed, a vehicle
+cannot be driven until the driving device is repaired.
 
 |Device|AC|hp|Hardness|
 | --- | --- | --- | --- |

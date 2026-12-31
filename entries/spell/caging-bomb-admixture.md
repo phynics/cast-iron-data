@@ -66,9 +66,10 @@ resists [dispel magic](ref/spell/dispel-magic), although a
 [mage's disjunction](ref/spell/mages-disjunction) still functions. The walls of the cage can be
 damaged by spells as normal, except for [disintegrate](ref/spell/disintegrate), which automatically
 destroys the cage. The walls of this cage can be damaged by weapons and supernatural abilities, but
-the cage has a [hardness](ref/rule/breaking-things#smashing-an-object) of 20 and a number of hit points equal to 20 per
-alchemist level. Contact with a [sphere of annihilation](ref/magic-artifact/sphere-of-annihilation)
-or a [rod of cancellation](ref/magic-rod/rod-of-cancellation) instantly destroys this cage.
+the cage has a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 20 and a number of hit
+points equal to 20 per alchemist level. Contact with a
+[sphere of annihilation](ref/magic-artifact/sphere-of-annihilation) or a
+[rod of cancellation](ref/magic-rod/rod-of-cancellation) instantly destroys this cage.
 
 When using caging bomb admixture, an alchemist can only have one cage in effect at a time. If the
 alchemist throws another bomb during the duration of caging bomb admixture, any other cage created

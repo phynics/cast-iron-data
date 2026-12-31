@@ -53,8 +53,8 @@ Descriptors: earth
 You lend the nature of adamantine, cold iron, or silver, depending on which component you used, to
 the targeted weapons, with the following effects:
 
-_Adamantine:_ The weapons overcome DR/adamantine and ignore [hardness](ref/rule/breaking-things#smashing-an-object) less
-than 20.
+_Adamantine:_ The weapons overcome DR/adamantine and ignore
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) less than 20.
 
 _Cold Iron:_ The weapons overcome DR/cold iron.
 

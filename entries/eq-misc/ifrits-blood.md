@@ -32,8 +32,8 @@ ignites upon contact with air, but burns slowly and is unsuitable for use as a s
 creature can apply a flask of ifrit's blood to a weapon as a standard action, wreathing the weapon
 in vibrant red flames for 1 minute. The oil deals 1 point of fire damage on each successful attack
 with the weapon and deals 1 point of fire damage to the weapon itself, bypassing the weapon's
-[hardness](ref/rule/breaking-things#smashing-an-object) if any part of it is made of wood. If the oil is applied to a
-creature's natural weapons or unarmed strikes, the creature takes 1 point of fire damage each round
-(though its fire immunity or resistance still applies).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) if any part of it is made of wood. If
+the oil is applied to a creature's natural weapons or unarmed strikes, the creature takes 1 point of
+fire damage each round (though its fire immunity or resistance still applies).
 
 **Construction:** Craft (Alchemy) DC 20

@@ -109,7 +109,8 @@ Treasure: Standard
 **Bladed Slam (Ex)** The First Blade's slam attacks deal bludgeoning and slashing damage. Its slams
 count as natural weapons or manufactured weapons (whichever is most beneficial to it) for the
 purpose of spells that enhance attacks, and as adamantine, chaotic, and magic for the purpose of
-overcoming [damage reduction](ref/rule/damage-reduction) and bypassing [hardness](ref/rule/breaking-things#smashing-an-object).
+overcoming [damage reduction](ref/rule/damage-reduction) and bypassing
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 **Ironsense (Ex)** The First Blade automatically detects iron objects within 60 feet, just as if it
 possessed the [blindsight](ref/rule/blindsight-and-blindsense) ability.

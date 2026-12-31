@@ -65,13 +65,14 @@ When you cast blast barrier, you cause a rippling wall of loose earth, mud, snow
 spring up in a designated space within the spell's range. This wall provides total cover to all
 Large or smaller creatures and objects. The barrier can only spring up in an area of natural,
 unworked ground. The energy that forms the wall's matrix is unstable, and you must concentrate to
-maintain the wall's shape. A blast barrier has an AC of 9, [hardness](ref/rule/breaking-things#smashing-an-object) 0, and 5 hit
-points per caster level. When a blast barrier reaches 0 hit points, or when you cease concentrating
-on maintaining it, the energies that maintain the barrier's shape fail with explosive results,
-sending sharp chunks of the materials comprising the wall and magical energy out along both sides.
-Any creature that is adjacent to a blast barrier when it explodes takes 2d6 points of slashing
-damage and 1d6 points of sonic damage per 3 caster levels (maximum 6d6). A successful Reflex save
-halves the total damage done. [Spell resistance](ref/rule/spell-resistance) applies as well.
+maintain the wall's shape. A blast barrier has an AC of 9,
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 0, and 5 hit points per caster level.
+When a blast barrier reaches 0 hit points, or when you cease concentrating on maintaining it, the
+energies that maintain the barrier's shape fail with explosive results, sending sharp chunks of the
+materials comprising the wall and magical energy out along both sides. Any creature that is adjacent
+to a blast barrier when it explodes takes 2d6 points of slashing damage and 1d6 points of sonic
+damage per 3 caster levels (maximum 6d6). A successful Reflex save halves the total damage done.
+[Spell resistance](ref/rule/spell-resistance) applies as well.
 
 This instability can make using a blast barrier risky, but many of the spellcasters that pioneered
 the spell became experts at its tactical applications, often using the barriers to cover an escape

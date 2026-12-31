@@ -101,14 +101,14 @@ mind-affecting sonic compulsion. A creature that saves cannot be affected by the
 swarm's gibbering for 24 hours. The save DC is Constitution-based.
 
 **Ravenous (Ex)** Vescavors can devour nearly anything. If the swarm attacks an object or structure,
-the vescavors ignore its [hardness](ref/rule/breaking-things#smashing-an-object) if it is made of any substance other than
-adamantine. Additionally, every round that a creature is in the same space as the swarm, the
-vescavors begin devouring one object on the creature - if the vescavor swarm is not under the
-control of a vescavor queen, refer to [Table 9-2](ref/rule/saving-throw). Once the vescavors choose
-an item in this way, they continue to devour that same item until it is destroyed. The object takes
-half its maximum hit points in damage and gains the broken condition. If the vescavors attack an
-object with the broken condition, it is destroyed. An attended or magic object can make a DC 15
-Reflex save to negate this effect. The save DC is Constitution-based.
+the vescavors ignore its [hardness](ref/rule/breaking-things#sec-smashing-an-object) if it is made
+of any substance other than adamantine. Additionally, every round that a creature is in the same
+space as the swarm, the vescavors begin devouring one object on the creature - if the vescavor swarm
+is not under the control of a vescavor queen, refer to [Table 9-2](ref/rule/saving-throw). Once the
+vescavors choose an item in this way, they continue to devour that same item until it is destroyed.
+The object takes half its maximum hit points in damage and gains the broken condition. If the
+vescavors attack an object with the broken condition, it is destroyed. An attended or magic object
+can make a DC 15 Reflex save to negate this effect. The save DC is Constitution-based.
 
 **Traumatizing (Su)** Enduring the presence of a vescavor swarm is akin to being trapped in the
 Abyss itself. Any creature that spends more than 3 consecutive rounds inside a vescavor swarm must

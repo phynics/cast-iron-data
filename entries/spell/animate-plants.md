@@ -51,7 +51,7 @@ four, and a Colossal plant as eight. You can change the designated target or tar
 action, as if directing an active spell.
 
 Use the statistics for animated objects, except that plants smaller than Large don't have
-[hardness](ref/rule/breaking-things#smashing-an-object).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 Animate plants cannot affect plant creatures, nor does it affect nonliving vegetable material.
 

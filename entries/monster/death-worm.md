@@ -95,11 +95,11 @@ Treasure: None
 death worm with a piercing or slashing weapon made of metal, the creature's blood deals 3d6 points
 of acid damage to the metal weapon (unlike most forms of energy damage, this damage is not halved
 when applied to a metal object, although it does still have to penetrate the metal's
-[hardness](ref/rule/breaking-things#smashing-an-object)). The weapon's wielder can halve the damage the weapon takes by making
-a successful DC 17 Reflex save. Creatures made of metal that deal slashing or piercing damage to a
-death worm with a natural attack take 3d6 points of acid damage (a DC 17 Reflex save halves this
-damage). The corrosive elements of the blood fade 1 round after it leaves the worm's body or the
-worm dies. The save DC is Constitution-based.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object)). The weapon's wielder can halve the
+damage the weapon takes by making a successful DC 17 Reflex save. Creatures made of metal that deal
+slashing or piercing damage to a death worm with a natural attack take 3d6 points of acid damage (a
+DC 17 Reflex save halves this damage). The corrosive elements of the blood fade 1 round after it
+leaves the worm's body or the worm dies. The save DC is Constitution-based.
 
 **Electrical Jolt (Su)** A death worm can fire a jolt of electricity from its mouth as a standard
 action. The range increment for this ranged touch attack is 60 feet.

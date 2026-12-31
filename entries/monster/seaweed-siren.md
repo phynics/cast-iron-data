@@ -116,11 +116,12 @@ action. This is a sonic effect.
 
 **False Heads (Ex)** A seaweed siren's false heads can be severed. To sever a head, an opponent must
 make a sunder attempt with a slashing weapon targeting the head. A head is considered a separate
-weapon with [hardness](ref/rule/breaking-things#smashing-an-object) 0 and hit points equal to the siren's Hit Dice (typically
-16 hp). To sever a head, an opponent must deal enough damage to reduce the head's hit points to 0 or
-fewer. Severing a head deals an amount of damage to the siren's body equal to the siren's Hit Dice.
-A siren can't attack with a severed head. A siren with no remaining heads can't use its cacophony
-ability or its [spell-like abilities](ref/umr/spell-like-abilities).
+weapon with [hardness](ref/rule/breaking-things#sec-smashing-an-object) 0 and hit points equal to
+the siren's Hit Dice (typically 16 hp). To sever a head, an opponent must deal enough damage to
+reduce the head's hit points to 0 or fewer. Severing a head deals an amount of damage to the siren's
+body equal to the siren's Hit Dice. A siren can't attack with a severed head. A siren with no
+remaining heads can't use its cacophony ability or its
+[spell-like abilities](ref/umr/spell-like-abilities).
 
 **Sonic Beams (Su)** Each of the siren's false heads can fire a beam at a range of 60 feet, dealing
 4d6 points of sonic damage.

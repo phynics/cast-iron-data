@@ -54,8 +54,9 @@ destroyed. A wall of force is immune to [dispel magic](ref/spell/dispel-magic), 
 [mage's disjunction](ref/spell/mages-disjunction) can still dispel it. A wall of force can be
 damaged by spells as normal, except for [disintegrate](ref/spell/disintegrate), which automatically
 destroys it. It can be damaged by weapons and supernatural abilities, but a wall of force has
-[hardness](ref/rule/breaking-things#smashing-an-object) 30 and a number of hit points equal to 20 per caster level. Contact
-with a [sphere of annihilation](ref/magic-artifact/sphere-of-annihilation) or
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 30 and a number of hit points equal to
+20 per caster level. Contact with a
+[sphere of annihilation](ref/magic-artifact/sphere-of-annihilation) or
 [rod of cancellation](ref/magic-rod/rod-of-cancellation) instantly destroys a wall of force.
 
 Breath weapons and spells cannot pass through a wall of force in either direction, although

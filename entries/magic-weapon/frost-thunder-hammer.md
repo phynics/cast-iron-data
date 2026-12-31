@@ -38,9 +38,10 @@ against the ground to release a crackling bolt of ice that shoots across the gro
 target up to 100 feet away. On a successful hit, the ice immediately freezes around the target,
 trapping it within a 9-inch-thick solid block of pale blue ice. The ice blocks line of effect to the
 entrapped victim, who is [helpless](ref/misc/helpless) (but can still breathe) and takes 9 points of
-cold damage per round until freed. The ice has [hardness](ref/rule/breaking-things#smashing-an-object) 0 and 27 hit points; if
-the ice is broken, the creature is freed. A creature can break the ice as a full-round action with a
-successful DC 24 Strength check.
+cold damage per round until freed. The ice has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 0 and 27 hit points; if the ice is
+broken, the creature is freed. A creature can break the ice as a full-round action with a successful
+DC 24 Strength check.
 
 ### Construction
 

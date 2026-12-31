@@ -87,7 +87,7 @@ Treasure: None
 **Egg Cracker (Ex)** A skittergoat's horns are able to crack through the tough shells of ankheg
 eggs. When a skittergoat charges, its gore attack is resolved against the target's touch AC. In
 addition, when breaking an object, a skittergoat ignores 1 point of the object's
-[hardness](ref/rule/breaking-things#smashing-an-object).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 ### Description
 

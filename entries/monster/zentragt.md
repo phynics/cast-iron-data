@@ -109,7 +109,7 @@ Treasure: Standard
 
 **Adamantine Attacks (Ex)** A zentragt's bite and claw attacks count as adamantine, chaotic, and
 magic for the purposes of overcoming [damage reduction](ref/rule/damage-reduction) and bypassing
-[hardness](ref/rule/breaking-things#smashing-an-object).
+[hardness](ref/rule/breaking-things#sec-smashing-an-object).
 
 **Eat Metal (Su)** A zentragt can eat metal to heal itself. For every 5 pounds of iron or steel it
 consumes, it heals 5 hit points. Adamantine, cold iron, mithral, or metals with an enhancement bonus

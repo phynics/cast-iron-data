@@ -64,8 +64,9 @@ even without its head.
 
 While detached, the target's head appears to be dead. The target can't see through its eyes or hear
 events around the head. The target's body knows the direction and distance to its head. Without
-additional protection, the severed head has AC 7, [hardness](ref/rule/breaking-things#smashing-an-object) 5, and 10 hit points.
-Destroying the head while the spell is in effect kills the target of the spell. If the spell's
-duration expires normally without the head being reattached, the target dies. If either the target
-or the head are removed to a different plane, or if the spell is dispelled, the head teleports back
-to its owner and reattaches without further harm.
+additional protection, the severed head has AC 7,
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 5, and 10 hit points. Destroying the
+head while the spell is in effect kills the target of the spell. If the spell's duration expires
+normally without the head being reattached, the target dies. If either the target or the head are
+removed to a different plane, or if the spell is dispelled, the head teleports back to its owner and
+reattaches without further harm.

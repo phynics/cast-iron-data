@@ -68,10 +68,11 @@ kind = "none"
 > 1. **Summon Door (Sp)** You have an uncanny knack for acting as a holy gatekeeper against those who
 >   would stand against you. Three times per day, you can use [passwall](ref/spell/passwall) as a
 >   [spell-like ability](ref/umr/spell-like-abilities). When using this ability, you also conjure a
->   strong wooden door ([hardness](ref/rule/breaking-things#smashing-an-object) 10, hp 40, break DC 30) at one end of the
->   passageway produced by the spell. The door has a lock requiring either a plain iron key (which
->   magically appears in your possession) or a successful DC 30 Disable Device check to open. You
->   can also conjure the door so it comes into being already unlocked and open.
+>   strong wooden door ([hardness](ref/rule/breaking-things#sec-smashing-an-object) 10, hp 40, break
+>   DC 30) at one end of the passageway produced by the spell. The door has a lock requiring either
+>   a plain iron key (which magically appears in your possession) or a successful DC 30 Disable
+>   Device check to open. You can also conjure the door so it comes into being already unlocked and
+>   open.
 >
 > ### Boons: Exalted
 >

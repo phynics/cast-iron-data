@@ -33,10 +33,11 @@ fists to transform into red-hot flaming [adamantine](ref/eq-material/adamantine)
 protected from the searing heat and can make savage blows with his hands. Unarmed strikes and
 natural attacks the wearer make with his hands gain the [flaming](ref/magic-enh/flaming) weapon
 special ability and are treated as adamantine for the purpose of bypassing
-[damage reduction](ref/rule/damage-reduction) (but not [hardness](ref/rule/breaking-things#smashing-an-object)). The wearer's
-hands become rigid while using this amulet and cannot be use to hold or manipulate objects (unless
-that manipulation could be accomplished with a club and is not damaged by fire). The transformation
-can be ended as a swift action.
+[damage reduction](ref/rule/damage-reduction) (but not
+[hardness](ref/rule/breaking-things#sec-smashing-an-object)). The wearer's hands become rigid while
+using this amulet and cannot be use to hold or manipulate objects (unless that manipulation could be
+accomplished with a club and is not damaged by fire). The transformation can be ended as a swift
+action.
 
 ### Construction
 

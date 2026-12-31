@@ -61,5 +61,6 @@ You transform the physical makeup of a weapon as you desire. This spell function
 [greater magic weapon](ref/spell/magic-weapon-greater), except that it subtly alters the physical
 properties of a weapon, enabling it to bypass [damage reduction](ref/rule/damage-reduction) of one
 the following types: bludgeoning, cold iron, piercing, silver, or slashing. The affected weapon
-still inflicts damage of its normal type and its [hardness](ref/rule/breaking-things#smashing-an-object) and hit points are
-unchanged. This spell can be cast on a natural weapon or unarmed strike.
+still inflicts damage of its normal type and its
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) and hit points are unchanged. This spell
+can be cast on a natural weapon or unarmed strike.

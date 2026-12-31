@@ -29,8 +29,8 @@ misfire chance.
 of the light bombard, but they may also take the forms of more traditional cannons, albeit featuring
 stabilizing mechanisms that allow them to fire at a much steeper incline. The targeting DC of a
 standard bombard is 20. A standard bombard has a misfire range of 1-2 (20 feet). Standard bombards
-have a [hardness](ref/rule/breaking-things#smashing-an-object) of 10 and 140 hit points. Standard bombard balls cost 35 gp each
-and weigh 30 pounds.
+have a [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 10 and 140 hit points.
+Standard bombard balls cost 35 gp each and weigh 30 pounds.
 
 ::: statblock
 title = "Standard"

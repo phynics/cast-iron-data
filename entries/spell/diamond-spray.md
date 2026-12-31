@@ -53,5 +53,5 @@ A cone of tiny, sparkling slivers as hard and sharp as filed diamonds springs fr
 fingers at tremendous speed. Any creature in the area of the torrent takes 1d6 points of slashing
 damage per caster level (maximum 10d6). These magical slivers are treated as adamantine and cold
 iron for the purpose of overcoming [damage reduction](ref/rule/damage-reduction). In addition, this
-spell bypasses up to 1 point of an object's [hardness](ref/rule/breaking-things#smashing-an-object) per 2 caster levels
-(maximum 10).
+spell bypasses up to 1 point of an object's
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) per 2 caster levels (maximum 10).

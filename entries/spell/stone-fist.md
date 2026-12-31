@@ -55,8 +55,9 @@ Descriptors: earth
 
 This spell transforms your hands into living stone. While this spell is in effect, your unarmed
 strikes do not provoke attacks of opportunity and deal 1d6 points of lethal bludgeoning damage (1d4
-if you are Small). In addition, your unarmed strikes ignore the [hardness](ref/rule/breaking-things#smashing-an-object) of any
-object with a hardness less than 8.
+if you are Small). In addition, your unarmed strikes ignore the
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of any object with a hardness less
+than 8.
 
 [Stone to flesh](ref/spell/stone-to-flesh) immediately dispels stone fist. Should you be the target
 of [transmute rock to mud](ref/spell/transmute-rock-to-mud), this spell immediately ends and you

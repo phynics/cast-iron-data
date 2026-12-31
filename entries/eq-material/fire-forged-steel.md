@@ -33,8 +33,8 @@ enhancements such as flaming.
 Armor or weapons made from fire-forged steel are always considered masterwork, and the masterwork
 costs are included in the listed prices.
 
-Fire-forged steel has the same hit points and [hardness](ref/rule/breaking-things#smashing-an-object) as
-[steel](ref/eq-material/steel).
+Fire-forged steel has the same hit points and
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) as [steel](ref/eq-material/steel).
 
 |Type of Fire-Forged Steel Item|Item Price Modifier|
 | --- | --- |

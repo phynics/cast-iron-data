@@ -25,8 +25,8 @@ and a projectile is loaded into a grooved slider for release. Ballistae are dire
 **Gate Breaker:** This massive ballista fires specially weighted quarrels with blunt metal tips.
 These are used as long-range battering rams, shot at walls or the gates of castles. When they hit a
 wooden structure, they have a critical range of 19-20/×3. Gate breaker ballistae have a
-[hardness](ref/rule/breaking-things#smashing-an-object) of 5 and 200 hit points. Gate breaker ballista bolts cost 50 gp and
-weigh 30 pounds each.
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 and 200 hit points. Gate breaker
+ballista bolts cost 50 gp and weigh 30 pounds each.
 
 ::: statblock
 title = "Gate Breaker"

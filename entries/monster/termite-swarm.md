@@ -89,7 +89,7 @@ Treasure: None
 ### Special Abilities
 
 **Gnaw (Ex)** Termite swarms can burrow through earth and wood but not stone or metal. Their swarm
-attack and acid ignore [hardness](ref/rule/breaking-things#smashing-an-object) of 5 or less.
+attack and acid ignore [hardness](ref/rule/breaking-things#sec-smashing-an-object) of 5 or less.
 
 **Lingering Sting (Ex)** Creatures damaged by a termite swarm's acid are sickened with pain
 (Fortitude DC 17 negates). Creatures can attempt a new save each round at the end of their turn to

@@ -128,7 +128,8 @@ item in some way-choose one of the following improvements or determine one rando
 
 - The item's capacity permanently increases by 50%.
 - If the item is a weapon or armor, it becomes masterwork.
-- The item becomes hardened (increase its [hardness](ref/rule/breaking-things#smashing-an-object) by 2).
+- The item becomes hardened (increase its
+  [hardness](ref/rule/breaking-things#sec-smashing-an-object) by 2).
 - The item becomes fortified (increase its hit points by 50%).
 - The item becomes lightweight (weight is divided in half).
 

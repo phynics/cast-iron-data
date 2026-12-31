@@ -101,8 +101,8 @@ Will save or be dazed for 1 round. Those who save are instead sickened for 1 rou
 mind-affecting fear effect, and the save DC is Wisdom-based.
 
 **Shatter Weapon (Ex)** When a character strikes a cephalophore with a weapon, the weapon takes 3d6
-points of damage (apply its [hardness](ref/rule/breaking-things#smashing-an-object) normally). A weapon that takes damage in
-excess of its hardness gains the broken condition.
+points of damage (apply its [hardness](ref/rule/breaking-things#sec-smashing-an-object) normally). A
+weapon that takes damage in excess of its hardness gains the broken condition.
 
 **Statue Form (Ex)** If a cephalophore stands perfectly still, it is indistinguishable from a normal
 statue. An observer must succeed at a DC 20 Perception check to notice the cephalophore is alive. If

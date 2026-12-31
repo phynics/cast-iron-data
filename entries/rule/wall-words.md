@@ -63,8 +63,9 @@ thickness. The wall blocks line of sight.
 **Target Restrictions** barrier
 
 This effect word creates a vertical wall of solid stone. The wall must be a smooth, uninterrupted
-surface when formed. The wall is 1 inch thick per caster level, has [hardness](ref/rule/breaking-things#smashing-an-object) 8,
-and has 15 hit points per inch of thickness. The wall blocks line of sight.
+surface when formed. The wall is 1 inch thick per caster level, has
+[hardness](ref/rule/breaking-things#sec-smashing-an-object) 8, and has 15 hit points per inch of
+thickness. The wall blocks line of sight.
 
 ### Blade Wall (Wall)
 
