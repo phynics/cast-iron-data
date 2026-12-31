@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "undead-unleashed"
-page = "4"
+page = "27"
 
 [fields]
 kind = "item"

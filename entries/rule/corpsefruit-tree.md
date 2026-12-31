@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "horror-adventures"
+page = "155"
 
 [fields]
 kind = "none"

@@ -11,6 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "legacy-of-the-first-world"
+page = "29"
 
 [fields]
 kind = "class_option"

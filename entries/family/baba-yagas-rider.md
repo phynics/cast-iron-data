@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "irrisen-land-of-eternal-winter"
+page = "52"
 
 [fields]
 kind = "none"

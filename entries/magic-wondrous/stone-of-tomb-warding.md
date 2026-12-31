@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "inner-sea-temples"
-page = "32"
+page = "42"
 
 [fields]
 kind = "item"

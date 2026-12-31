@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "nidal-land-of-shadows"
-page = "64"
+page = "63"
 
 [fields]
 kind = "creature"

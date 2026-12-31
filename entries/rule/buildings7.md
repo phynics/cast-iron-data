@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-campaign"
-page = "107"
+page = "112"
 
 [fields]
 kind = "none"

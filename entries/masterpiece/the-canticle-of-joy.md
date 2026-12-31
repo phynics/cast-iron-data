@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "bastards-of-golarion"
+page = "27"
 
 [fields]
 kind = "class_option"

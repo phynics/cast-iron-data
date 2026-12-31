@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-117-assault-on-longshadow"
+page = "82"
 
 [fields]
 kind = "none"

@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-134-it-came-from-hollow-mountain"
+page = "73"
 
 [fields]
 kind = "class_option"

@@ -8,8 +8,10 @@ provenance = [
 ]
 [[sources]]
 publication = "inner-sea-gods"
+page = "275"
 [[sources]]
 publication = "inner-sea-bestiary"
+page = "46"
 
 [fields]
 kind = "none"

@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "core-rulebook"
-page = "350"
+page = "349"
 [[sources]]
 publication = "potions-and-poisons"
 page = "17"

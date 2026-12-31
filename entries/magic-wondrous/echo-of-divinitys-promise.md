@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "disciples-doctrine"
-page = "29"
+page = "28"
 
 [fields]
 kind = "item"

@@ -17,7 +17,7 @@ publication = "varisia-birthplace-of-legends"
 page = "15"
 [[sources]]
 publication = "adventurers-armory"
-page = "19"
+page = "13, 19"
 [[sources]]
 publication = "pathfinder-campaign-setting"
 page = "213"

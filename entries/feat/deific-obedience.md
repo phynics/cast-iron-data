@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "faiths-of-golarion"
-page = "4"
+page = "3"
 [[sources]]
 publication = "inner-sea-gods"
 page = "210"

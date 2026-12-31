@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "technology-guide"
-page = "30"
+page = "30, 32"
 
 [fields]
 kind = "item"

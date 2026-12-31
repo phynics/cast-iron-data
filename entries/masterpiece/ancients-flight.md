@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "dragonslayers-handbook"
+page = "11"
 
 [fields]
 kind = "class_option"

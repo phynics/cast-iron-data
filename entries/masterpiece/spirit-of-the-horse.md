@@ -11,6 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "disciples-doctrine"
+page = "27"
 
 [fields]
 kind = "class_option"

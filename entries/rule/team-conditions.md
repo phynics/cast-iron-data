@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "lands-of-conflict"
-page = "54"
+page = "53"
 
 [fields]
 kind = "none"

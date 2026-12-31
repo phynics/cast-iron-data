@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "ultimate-equipment"
-page = "9"
+page = "9, 11"
 [[sources]]
 publication = "varisia-birthplace-of-legends"
 page = "14"

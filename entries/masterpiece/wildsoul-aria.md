@@ -11,6 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "heroes-from-the-fringe"
+page = "19"
 
 [fields]
 kind = "class_option"

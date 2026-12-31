@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "heroes-of-the-high-court"
+page = "7"
 
 [fields]
 kind = "class_option"

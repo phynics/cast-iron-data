@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "elves-of-golarion"
-page = "15"
+page = "7"
 
 [fields]
 kind = "trait"

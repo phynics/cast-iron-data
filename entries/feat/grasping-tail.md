@@ -12,7 +12,7 @@ publication = "planar-adventures"
 page = "28"
 [[sources]]
 publication = "advanced-race-guide"
-page = "174"
+page = "173"
 
 [fields]
 kind = "feat"

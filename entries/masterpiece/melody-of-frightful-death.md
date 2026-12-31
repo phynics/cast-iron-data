@@ -11,6 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "blood-of-fiends"
+page = "28"
 
 [fields]
 kind = "class_option"

@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "belkzen-hold-of-the-orc-hordes"
-page = "39"
+page = "38, 39"
 
 [fields]
 kind = "item"

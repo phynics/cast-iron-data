@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-137-the-city-outside-of-time"
+page = "90"
 
 [fields]
 kind = "none"

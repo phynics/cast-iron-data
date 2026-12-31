@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-139-the-dead-road"
+page = "72"
 
 [fields]
 kind = "none"

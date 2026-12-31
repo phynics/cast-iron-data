@@ -11,6 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "blood-of-the-sea"
+page = "13"
 
 [fields]
 kind = "class_option"

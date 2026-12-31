@@ -11,7 +11,7 @@ publication = "ranged-tactics-toolbox"
 page = "0"
 [[sources]]
 publication = "core-rulebook"
-page = "142"
+page = "142, 148"
 [[sources]]
 publication = "ultimate-equipment"
 page = "37"

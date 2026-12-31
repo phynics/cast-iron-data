@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-114-black-stars-beckon"
+page = "63"
 
 [fields]
 kind = "class_option"

@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-magic"
-page = "160"
+page = "162"
 
 [fields]
 kind = "none"

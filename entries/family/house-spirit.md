@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-67-the-snows-of-summer"
+page = "86"
 [[sources]]
 publication = "bestiary-5"
 page = "142"

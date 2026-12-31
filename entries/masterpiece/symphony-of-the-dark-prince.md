@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "distant-realms"
+page = "23"
 
 [fields]
 kind = "class_option"

@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "inner-sea-gods"
-page = "315"
+page = "314"
 
 [fields]
 kind = "creature"

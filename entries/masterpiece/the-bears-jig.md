@@ -11,6 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "people-of-the-river"
+page = "13"
 
 [fields]
 kind = "class_option"

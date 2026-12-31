@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-unchained"
-page = "168"
+page = "179"
 
 [fields]
 kind = "none"

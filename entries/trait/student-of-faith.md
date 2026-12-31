@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "rise-of-the-runelords-anniversary-edition-players-guide"
-page = "4"
+page = "6"
 
 [fields]
 kind = "trait"

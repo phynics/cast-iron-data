@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-25-the-bastards-of-erebus"
+page = "79"
 
 [fields]
 kind = "none"

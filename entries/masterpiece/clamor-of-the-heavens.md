@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "champions-of-purity"
+page = "25"
 
 [fields]
 kind = "class_option"

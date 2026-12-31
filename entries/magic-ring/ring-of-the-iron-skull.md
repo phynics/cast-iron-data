@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-57-tempest-rising"
-page = "59"
+page = "58"
 
 [fields]
 kind = "item"

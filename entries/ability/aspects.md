@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-wilderness"
+page = "28"
 [[sources]]
 publication = "wilderness-origins"
 

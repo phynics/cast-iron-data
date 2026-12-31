@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "arcane-anthology"
+page = "31"
 
 [fields]
 kind = "class_option"

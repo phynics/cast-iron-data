@@ -10,6 +10,7 @@ provenance = [
 publication = "pathfinder-137-the-city-outside-of-time"
 [[sources]]
 publication = "bestiary-3"
+page = "170"
 
 [fields]
 kind = "none"

@@ -8,6 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "pathfinder-27-what-lies-in-dust"
+page = "82"
 
 [fields]
 kind = "none"
