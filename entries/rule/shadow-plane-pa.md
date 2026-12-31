@@ -100,7 +100,7 @@ Due to the plane's proximity to the Negative Energy Plane, portions of the Shado
 erupt with gouts of what appears to be black lightning and fire that tear through the planar fabric
 itself. Sometimes, a voidboil can be predicted by tumorlike growths that rapidly buckle the land
 around them and vent small sprays of negative energy (a creature that succeeds at a DC 20 Knowledge
-[planes] check has 1d4 rounds to prepare for the eruption), but just as often they are sudden
+\[planes\] check has 1d4 rounds to prepare for the eruption), but just as often they are sudden
 outbursts with no warning. A typical voidboil sprays negative energy in a 30-foot-radius burst from
 its point of origin. A creature can avoid the spray of energy with a successful DC 16 Reflex save;
 those caught within the burst take 6d6 points of negative energy damage (CR 5). Smaller voidboils
