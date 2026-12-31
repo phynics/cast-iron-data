@@ -54,7 +54,7 @@ sphere projects above the ground, and the lower hemisphere passes through the gr
 nine other Medium creatures can fit into the field with you; they can freely pass into and out of
 the hut without harming it. However, if you remove yourself from the hut, the spell ends.
 
-The temperature inside the hut is 70 F if the exterior temperature is between 0 and 100 F. An
+The temperature inside the hut is 70° F if the exterior temperature is between 0° and 100° F. An
 exterior temperature below 0 or above 100 lowers or raises the interior temperature on a
 1-degree-for-1 basis. The hut also provides protection against the elements, such as rain, dust, and
 sandstorms. The hut withstands any wind of less than hurricane force, but a hurricane (75+ mph wind

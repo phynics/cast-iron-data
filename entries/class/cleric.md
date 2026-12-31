@@ -97,6 +97,8 @@ law/chaos axis or the good/evil axis.
 |19th|+14/+9/+4|+11|+6|+11|Channel energy 10d6|4|4+1|4+1|4+1|4+1|4+1|4+1|4+1|3+1|3+1|
 |20th|+15/+10/+5|+12|+6|+12|-|4|4+1|4+1|4+1|4+1|4+1|4+1|4+1|4+1|4+1|
 
+**Note:** "+1" represents the domain spell slot.
+
 ### Class Features {#class-features}
 
 The following are class features of the cleric.

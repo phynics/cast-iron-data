@@ -61,6 +61,6 @@ missiles (but not the sort cast by siege engines or giants).
 The shelter contains eight bunks, a trestle table, eight stools, and a writing desk. These
 furnishings disappear if removed from the shelter. The shelter contains fresh, breathable air that
 replenishes within the shelter but does not pass through the membrane of force. The shelter's
-interior maintains a temperature of 70 F regardless of the temperature outside the shelter.
+interior maintains a temperature of 70° F regardless of the temperature outside the shelter.
 
 This spell can be cast only underwater.

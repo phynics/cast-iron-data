@@ -38,7 +38,7 @@ summary = { text = "Summons creature to fight for you.", publication = "core-rul
 
 ::: statblock
 title = "Spell statistics"
-School: conjuration
+School: conjuration \[see text\]
 Level: 4: Druid, Hunter, Ranger, Shaman
 Casting time: 1 round
 Components: V, S, DF
