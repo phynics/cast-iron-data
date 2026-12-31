@@ -57,6 +57,7 @@ CMB: +5
 CMD: 19
 Feats: Dodge, Improved InitiativeB, Mobility, Weapon FinesseB
 Skills: Acrobatics +8, Climb +5, Escape Artist +8, Intimidate +5, Knowledge (planes) +1, Perception +7
+Languages: Ignan
 :::
 
 ### Ecology

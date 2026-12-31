@@ -61,6 +61,7 @@ CMB: +19
 CMD: 33 (can't be tripped)
 Feats: Cleave, Dodge, Great Cleave, Improved Initiative, Power Attack
 Skills: Intimidate +13, Knowledge (planes) +11, Perception +13, Stealth +8, Swim +15
+Languages: Aquan
 SQ: ice glide, icewalking
 :::
 

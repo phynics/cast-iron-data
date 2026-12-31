@@ -56,6 +56,7 @@ CMB: +3
 CMD: 12
 Feats: Improved Bull Rush, Power Attack
 Skills: Climb +6, Escape Artist +3, Knowledge (planes) +1, Perception +5, Stealth +7, Swim +10
+Languages: Terran
 :::
 
 ### Ecology

@@ -58,6 +58,7 @@ CMB: +1
 CMD: 10
 Feats: Improved Initiative
 Skills: Knowledge (dungeoneering) +2, Perception +5, Stealth +8
+Languages: Ignan
 SQ: earth glide
 :::
 

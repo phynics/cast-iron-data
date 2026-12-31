@@ -59,6 +59,7 @@ CMB: +28
 CMD: 44
 Feats: Awesome Blow, Cleave, Dodge, Great Cleave, Greater Bull Rush, Improved Bull Rush, Improved Critical (slams), Lightning Reflexes, Power Attack
 Skills: Climb +29, Escape Artist +24, Intimidate +19, Knowledge (planes) +19, Perception +19, Stealth +16, Swim +18
+Languages: Terran
 :::
 
 ### Ecology

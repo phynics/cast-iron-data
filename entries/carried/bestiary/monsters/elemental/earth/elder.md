@@ -59,6 +59,7 @@ CMB: +30
 CMD: 39
 Feats: Awesome Blow, Cleave, Greater Bull Rush, Greater Overrun, Improved Bull RushB, Improved Critical (slam), Improved Overrun, Improved Sunder, Power Attack
 Skills: Appraise +19, Climb +31, Knowledge (dungeoneering) +19, Knowledge (planes) +19, Perception +19, Stealth +10
+Languages: Terran
 :::
 
 ### Ecology

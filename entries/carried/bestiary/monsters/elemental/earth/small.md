@@ -56,6 +56,7 @@ CMB: +4
 CMD: 13
 Feats: Improved Bull RushB, Power Attack
 Skills: Appraise +1, Climb +7, Knowledge (dungeoneering) +1, Knowledge (planes) +1, Perception +4, Stealth +7
+Languages: Terran
 :::
 
 ### Ecology
