@@ -116,10 +116,11 @@ much filthier than it actually is; their favored illusions are those of scuttlin
 
 Kikimoras are enemies of brownies. While brownies can be mischievous, kikimoras often invite pain
 and frustration on their chosen housemates instead of helping chores along. Some brownies actively
-seek out kikimora-infested homes with the intention of driving out the disruptive fey creatures. When
-homeowners refuse to appease a resident kikimora (or can't rid themselves of her devious presence),
-the kikimora visits upon them a swarm of spiders, rats, or bats. Because of the subtle tricks these
-fey employ, inhabitants in homes plagued by kikimoras often believe they have been beset by ghosts.
+seek out kikimora-infested homes with the intention of driving out the disruptive fey creatures.
+When homeowners refuse to appease a resident kikimora (or can't rid themselves of her devious
+presence), the kikimora visits upon them a swarm of spiders, rats, or bats. Because of the subtle
+tricks these fey employ, inhabitants in homes plagued by kikimoras often believe they have been
+beset by ghosts.
 
 Kikimoras love secretly breaking things or making such destruction seem like an accident. They
 proceed to trick the people in the house into leaving gifts in return for making repairs at night,
