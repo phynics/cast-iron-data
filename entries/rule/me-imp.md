@@ -74,6 +74,6 @@ damage, cure 1 save); **CMB** +2
 only)\
 **Utility Options** change shape (boar, giant spider, rat, or raven, beast shape I), summon allies
 (imp, 35%)\
-**Str** -4, **Dex** +3, **Int** +1, **Cha** +2; Acrobatics +10, Bluff +10, Disguise +12, Fly
-+10, Knowledge (arcana) +7, Knowledge (planes) +7, Stealth +10; telepathy 100 ft.\
+**Str** -4, **Dex** +3, **Int** +1, **Cha** +2; Acrobatics +10, Bluff +10, Disguise +12, Fly +10,
+Knowledge (arcana) +7, Knowledge (planes) +7, Stealth +10; telepathy 100 ft.\
 **XP** 600; LE outsider (devil, evil, extraplanar, lawful)

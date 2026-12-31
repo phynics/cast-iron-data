@@ -39,9 +39,9 @@ to a form more than one size category smaller or larger than its original form u
 otherwise. This ability functions as a [polymorph spell](ref/spelldef/polymorph), the type of which
 is listed in the creature's description, but the creature does not adjust its ability scores
 (although it gains any other abilities of the creature it mimics). Unless otherwise stated, it can
-remain in an alternate form indefinitely. Some creatures, such as
-lycanthropes, can transform into unique forms with special modifiers and abilities. These creatures
-do adjust their ability scores, as noted in their description.
+remain in an alternate form indefinitely. Some creatures, such as lycanthropes, can transform into
+unique forms with special modifiers and abilities. These creatures do adjust their ability scores,
+as noted in their description.
 
 **Format:** change shape (wolf; [beast shape I](ref/spell/beast-shape-1))
 

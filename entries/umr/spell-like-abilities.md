@@ -40,14 +40,13 @@ no verbal, somatic, focus, or material components). They go away in an
 to spell resistance.
 
 A spell-like ability usually has a limit on how often it can be used. A constant spell-like ability
-or one that can be used at will has no use limit; unless otherwise stated, a creature can only use
-a constant spell-like ability on itself. Reactivating a constant spell-like ability is a
-swift action. Using all other spell-like abilities is a standard action unless noted otherwise, and
-doing so provokes attacks of opportunity. It is possible to attempt a
-[concentration](ref/rule/concentration) check to use a spell-like ability defensively and avoid
-provoking attacks of opportunity, just as when casting a spell. A spell-like ability can be
-disrupted just as a spell can be. Spell-like abilities cannot be used to counterspell, nor can they
-be counterspelled.
+or one that can be used at will has no use limit; unless otherwise stated, a creature can only use a
+constant spell-like ability on itself. Reactivating a constant spell-like ability is a swift action.
+Using all other spell-like abilities is a standard action unless noted otherwise, and doing so
+provokes attacks of opportunity. It is possible to attempt a [concentration](ref/rule/concentration)
+check to use a spell-like ability defensively and avoid provoking attacks of opportunity, just as
+when casting a spell. A spell-like ability can be disrupted just as a spell can be. Spell-like
+abilities cannot be used to counterspell, nor can they be counterspelled.
 
 For creatures with spell-like abilities, the designated caster level defines how difficult it is to
 dispel their spell-like effects and to define any level-dependent variables (such as range and

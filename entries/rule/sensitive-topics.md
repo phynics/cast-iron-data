@@ -38,7 +38,9 @@ provide action without gore, so too is there a spectrum in roleplaying. Violence
 graphically violence is portrayed, is one element in determining how appropriate movies and video
 games are for different ages and sensibilities, and a similar determination can be made for
 different styles of roleplaying. Depending on the context, you can describe the same combat with a
-simple "you hit him with your sword," or create a more visceral description of the same action: "Your blade slashes across his stomach; his skin parts like thin lips and vomits his entrails onto the floor."
+simple "you hit him with your sword," or create a more visceral description of the same action:
+"Your blade slashes across his stomach; his skin parts like thin lips and vomits his entrails onto
+the floor."
 
 Adult themes can be an excellent way to get the characters to react to a villain or event. A foul
 villain who uses men and women as sexual playthings before strangling them in the carnal act can
