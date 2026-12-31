@@ -20,7 +20,7 @@ help the verisimilitude of your game, but can sometimes trigger new adventures. 
 herein can help you randomly determine types of additional treasure; suggested values are given for
 many of the objects, but feel free to assign values to the objects as you see fit. It's easiest to
 place the expensive items first - if you wish, you can even randomly roll magic items to determine
-what sort of items are present in the hoard. Once they've consumed a sizable portion of the hoard's
+what sort of items are present in the hoard. Once you've consumed a sizable portion of the hoard's
 value, the remainder can simply be loose coins or nonmagical treasure with values arbitrarily
 assigned as you see fit.
 

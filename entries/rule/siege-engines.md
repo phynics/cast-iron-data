@@ -108,5 +108,5 @@ cover and can fire through arrow slits.
 |[Ram](ref/eq-siegeengine/ram-large)|1,000 gp|3d6\*|-|-|10|
 |[Siege tower](ref/eq-siegeengine/siege-tower-large)|2,000 gp|-|-|-|20|
 
-\* See description for special rules.\
-All siege weapons are listed here.
+\* See description for special rules.
+

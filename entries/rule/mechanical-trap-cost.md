@@ -35,7 +35,23 @@ independent traps.
 
 ### Table 13-3: CR Modifiers for Mechanical Traps
 
-|Perception DC, Disable Device DC, and/or Reflex Save DC (Pit or Other Save-Dependent Trap)|CR Modifier|
+|Perception DC|CR Modifier|
+| --- | --- |
+|15 or lower|-1|
+|16-20|-|
+|21-25|+1|
+|26-29|+2|
+|30 or higher|+3|
+
+|Disable Device DC|CR Modifier|
+| --- | --- |
+|15 or lower|-1|
+|16-20|-|
+|21-25|+1|
+|26-29|+2|
+|30 or higher|+3|
+
+|Reflex Save DC (Pit or Other Save-Dependent Trap)|CR Modifier|
 | --- | --- |
 |15 or lower|-1|
 |16-20|-|

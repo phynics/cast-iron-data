@@ -81,7 +81,7 @@ evasion class feature.
 |Unworked stone|5 ft.|65|8|900 hp|15|
 |Iron|3 in.|30|10|90 hp|25|
 |Paper|Paper-thin|1|-|1 hp|30|
-|Wood|5 in.|20|5|60 hp|21|
+|Wooden|6 in.|20|5|60 hp|21|
 |Magically treated^[2](ref/rule/walls#footnote-2)^|-|+20|×2|×2^[3](ref/rule/walls#footnote-3)^|-|
 
 ###### ^1^ {#footnote-1}

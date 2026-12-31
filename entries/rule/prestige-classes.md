@@ -29,7 +29,7 @@ Prestige classes are listed at the bottom of the list of classes.
 
 Here are definitions of some terms used in prestige classes.
 
-> **Core Class:** One of the standard classes.
+> **Core Class:** One of the standard eleven classes found in the Core Rulebook.
 >
 > **Caster Level:** Generally equal to the number of class levels (see below) in a spellcasting
 > class. Some prestige classes add caster levels to an existing class.

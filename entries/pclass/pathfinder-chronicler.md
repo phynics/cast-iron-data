@@ -80,6 +80,8 @@ The Pathfinder Chronicler's class skills are [Appraise](ref/skill/appraise) (Int
 
 The following are class features of the Pathfinder chronicler prestige class.
 
+**Weapon and Armor Proficiency:** Pathfinder chroniclers gain no proficiency with any weapon or armor.
+
 **Bardic Knowledge (Ex):** This ability is identical to the [bard](ref/class/bard) class feature of
 the same name, and levels in this class stack with levels in any other class that grants a similar
 ability.
@@ -132,7 +134,7 @@ rather than the normal +2.
 moving that it conveys the effects of bardic performance through the written word. To create an epic
 tale requires the pathfinder chronicler to expend a number of rounds of her bardic performance
 ability equal to twice the duration of the epic tale (maximum duration of 10 rounds), and any
-relevant Performance skill check is made with Profession (scribe) instead. An epic tale affects only
+relevant Perform skill check is made with Profession (scribe) instead. An epic tale affects only
 the reader, but it grants all the benefits that would normally apply for hearing a performance. A
 Pathfinder chronicler may apply the effects of any feats that affect bardic performance to her epic
 tales. An epic tale retains its supernatural potency for 1 day per class level. It requires 1 hour
