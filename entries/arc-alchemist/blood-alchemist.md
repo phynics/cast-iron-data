@@ -53,8 +53,10 @@ This ability replaces mutagen.
 
 A blood alchemist gains a blood pool with a number of points equal to his alchemist level + his
 Intelligence modifier. He can spend 1 point from his blood pool to draw a complex alchemical circle
-in blood on the ground or on another permanent fixture in a process that takes 1 minute. Depending
-on his alchemist level, the alchemical circle can have one of several effects.
+in blood on the ground or on another permanent fixture in a process that takes 1 minute. The blood
+pool refreshes whenever the blood alchemist refreshes his extract slots. Circles have a 10-foot
+radius, and last until their form is physically broken or the blood alchemist refreshes his blood
+pool. Depending on his alchemist level, the alchemical circle can have one of several effects.
 
 At 1st level, the blood alchemist can spend an unused extract slot to charge the circle with
 alchemical energy. He chooses one of the spells listed on page 45 of equal or lower level to the

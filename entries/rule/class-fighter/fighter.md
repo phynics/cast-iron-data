@@ -620,7 +620,7 @@ unit tactics.
 **Class:** fighter
 
 **Modifies or Replaces:** Class Skills; Weapon/Armor Proficiencies; Bravery; Armor Training 1-4;
-Weapon Training 2-4; Armor Mastery; Weapon Mastery
+Weapon Training 1-4; Armor Mastery; Weapon Mastery
 
 **Description:** A sensate perceives battle through senses beyond mortal ken, anticipating his
 opponents' movements before they even begin to act.

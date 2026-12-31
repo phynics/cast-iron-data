@@ -93,6 +93,9 @@ after immune to that secret broker's steal secret ability.
 
 This ability replaces magic circles.
 
+A secret broker can still use outside contact, leveraging the outsider's secrets rather than
+creating a circle. It still takes 1 minute to call the outsider and costs 2 points of mental focus.
+
 ## Erase Secret (Sp) {#erase-secret}
 
 At 12th level, a secret broker can expend 1 point of mental focus from her divination implement in

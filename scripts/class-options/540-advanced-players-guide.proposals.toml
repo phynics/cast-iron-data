@@ -623,7 +623,7 @@ anchor = "improved-natural-armor"
 print = '''
 1-Point Evolutions: The following evolutions cost 1 point from the eidolon's evolution pool.
 
-An eidolon's hide grows thick fur, rigid scales, or bony plates, giving it a +2 bonus to its natural armor. This evolution can be taken once for every five levels the summoner possesses.'''
+An eidolon's hide grows thick fur, rigid scales, or bony plates, giving it a +2 bonus to its natural armor. This evolution can be taken once at 1st level, and again at 5th, 10th, 15th, and 20th.'''
 
 [[entry]]
 id = "ref/evolution/large"
@@ -1030,7 +1030,7 @@ for 1 day.'''
 [[entry]]
 id = "ref/hex/disguise"
 anchor = "disguise"
-print = "A witch can change her appearance for a number of hours equal to her class level, as if using _[disguise self](ref/spell/disguise-self)_. These hours do not need to be consecutive, but they must be spent in 1-hour increments."
+print = "A witch can change her appearance for a number of hours per day equal to her class level, as if using _[disguise self](ref/spell/disguise-self)_. These hours do not need to be consecutive, but they must be spent in 1-hour increments."
 
 [[entry]]
 id = "ref/hex/eternal-slumber"
@@ -1089,8 +1089,7 @@ id = "ref/hex/healing"
 anchor = "healing"
 print = '''
 A witch can soothe the wounds of those she touches. This acts as a
-_[cure light wounds](ref/spell/cure-light-wounds)_ spell, using the witch's caster level. Once a
-creature has benefited from the healing hex, it cannot benefit from it again for 24 hours. At 5th
+_[cure light wounds](ref/spell/cure-light-wounds)_ spell, using the witch's caster level. Once a creature has been affected by the hex, it cannot be affected by it again for 24 hours. At 5th
 level, this hex acts like _[cure moderate wounds](ref/spell/cure-moderate-wounds)_.'''
 
 [[entry]]

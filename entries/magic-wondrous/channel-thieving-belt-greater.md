@@ -38,8 +38,7 @@ negative energy used to deal damage to living creatures. The wearer regains 1 hi
 points of energy channeled. The belt has no effect if its wearer is the one channeling energy.
 
 **Greater Channel-Thieving Belt:** This belt functions as a normal channel-thieving belt, except the
-amount of healing is equal to 1/2 the amount of damage healed or dealt by the creature channeling
-energy.
+amount of healing is equal to 1/2 the amount of damage dealt by the creature channeling energy.
 
 ### Construction
 

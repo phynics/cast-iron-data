@@ -24,7 +24,8 @@ features = [
 ]
 trades = [
   { replaces = "Mount", feature = "mount", by = ["iaijutsu-strike"] },
-  { replaces = "Mounted charge", by = ["brutal-slash"] },
+  { replaces = "Mounted archer", feature = "mounted-archer", by = ["brutal-slash"] },
+  { alters = "Weapon expertise", feature = "weapon-expertise", by = ["brutal-slash"] },
   { replaces = "Banner", feature = "banner", by = ["terrifying-iaijutsu"] },
   { replaces = "Greater banner", feature = "greater-banner", by = ["roaring-iaijutsu"] },
 ]
@@ -62,7 +63,9 @@ This ability replaces a samurai's mount.
 
 At 3rd level, a sword saint's iaijutsu strike becomes even more deadly. If a sword saint threatens a
 critical hit with his iaijutsu strike, he adds a bonus equal to 1/2 his class level to the attack
-roll to confirm a critical hit. This ability replaces mounted charge.
+roll to confirm a critical hit. At 3rd level, the sword saint selects either the katana or the
+wakizashi (this takes the place of the second sentence of weapon expertise). This ability alters
+weapon expertise and replaces mounted archer.
 
 ## Terrifying Iaijutsu (Ex) {#terrifying-iaijutsu}
 

@@ -268,7 +268,8 @@ of +5). This bonus does not stack with those gained through Critical Focus and s
 ### Kineticist {#kineticist}
 
 **Sources:** Occult Adventures pg 85\
-Add 1/3 point of fire damage to fire-element blasts that deal fire damage.
+Add 1/3 point of fire damage to fire-element blasts that deal fire damage, only when the
+kineticist's elemental overflow bonus applies.
 
 ### Magus {#magus}
 

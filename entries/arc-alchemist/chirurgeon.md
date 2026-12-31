@@ -49,8 +49,9 @@ performed by a chirurgeon. This ability replaces poison resistance +4.
 ## Power Over Death {#power-over-death}
 
 At 10th level, a chirurgeon adds _[breath of life](ref/spell/breath-of-life)_ to his formula book as
-a 4th-level extract. His infused curative ability applies to this extract. This ability replaces
-poison immunity.
+a 4th-level extract. His infused curative ability applies to this extract. He can draw and
+administer a _breath of life_ infusion to another creature as a full-round action. This ability
+replaces poison immunity.
 
 ## Discoveries {#discoveries}
 

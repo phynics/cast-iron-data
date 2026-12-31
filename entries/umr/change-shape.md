@@ -36,8 +36,9 @@ summary = { text = "Takes another creature's form, usually humanoid. Keeps own s
 The creature has the ability to assume the appearance of a specific creature or type of creature
 (usually a humanoid), but retains most of its own physical qualities. A creature cannot change shape
 to a form more than one size category smaller or larger than its original form unless noted
-otherwise. This ability functions as a [polymorph spell](ref/spelldef/polymorph), the type of which
-is listed in the creature's description, but the creature does not adjust its ability scores
+otherwise. Unless its description says otherwise, a creature can remain in its alternate form
+indefinitely. This ability functions as a [polymorph spell](ref/spelldef/polymorph), the type of
+which is listed in the creature's description, but the creature does not adjust its ability scores
 (although it gains any other abilities of the creature it mimics). Some creatures, such as
 lycanthropes, can transform into unique forms with special modifiers and abilities. These creatures
 do adjust their ability scores, as noted in their description.

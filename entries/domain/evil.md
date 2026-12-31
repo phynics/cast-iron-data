@@ -126,7 +126,7 @@ but these rounds do not need to be consecutive. This is a mind-affecting effect.
 
 **Replacement Domain Spells:** 1st—_[cause fear](ref/spell/cause-fear)_,
 3rd—_[vampiric touch](ref/spell/vampiric-touch)_, 6th—_[planar binding](ref/spell/planar-binding)_
-(daemons only).
+(daemons only). This _planar binding_ doesn't require the _magic circle_ spell.
 
 ## Demodand Subdomain {#sec-demodand-subdomain}
 
@@ -161,7 +161,8 @@ This bonus lasts for 1 round. During this round, you take a –2 penalty to AC. 
 ability for a number of times per day equal to 3 + your Wisdom modifier.
 
 **Replacement Domain Spells:** 1st—_[doom](ref/spell/doom)_, 3rd—_[rage](ref/spell/rage)_,
-6th—_[planar binding](ref/spell/planar-binding)_ (demons only).
+6th—_[planar binding](ref/spell/planar-binding)_ (demons only). This _planar binding_ doesn't
+require the _magic circle_ spell.
 
 ## Devil Subdomain {#sec-devil-subdomain}
 
@@ -179,7 +180,7 @@ to 3 + your Wisdom modifier.
 
 **Replacement Domain Spells:** 1st—_[command](ref/spell/command)_,
 3rd—_[suggestion](ref/spell/suggestion)_, 6th—_[planar binding](ref/spell/planar-binding)_ (devils
-only).
+only). This _planar binding_ doesn't require the _magic circle_ spell.
 
 ## Fear Subdomain {#sec-fear-subdomain}
 

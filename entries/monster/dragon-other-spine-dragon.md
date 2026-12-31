@@ -65,7 +65,7 @@ Sr: 27
 ### Offense
 
 ::: statblock
-Speed: 30 ft.
+Speed: 30 ft., fly 60 ft. (average)
 Melee: bite +23 (2d8+11), claws +23 (2d6+11), tail slap +18 (2d8+16)
 Ranged: 4 spines +14 (2d8+11)
 Reach: 15

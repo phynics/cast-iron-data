@@ -30,7 +30,7 @@ trades = [
   { replaces = "Weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Bravery", feature = "bravery", by = ["guarded-senses"] },
   { replaces = "Armor training 1", feature = "armor-training", levels = [3], by = ["uncanny-dodge"] },
-  { replaces = "Weapon training 2, 3, and 4", feature = "weapon-training", levels = [9, 13, 17], by = ["centered-senses"] },
+  { replaces = "Weapon training 1, 2, 3, and 4", feature = "weapon-training", levels = [5, 9, 13, 17], by = ["centered-senses"] },
   { replaces = "Armor training 2", feature = "armor-training", levels = [7], by = ["improved-uncanny-dodge"] },
   { replaces = "Armor training 3", feature = "armor-training", levels = [11], by = ["evasion"] },
   { replaces = "Armor training 4", feature = "armor-training", levels = [15], by = ["steady"] },
@@ -73,7 +73,7 @@ At 5th level, a sensate can center his senses as a move action. While centered, 
 insight bonus on attack rolls, weapon damage rolls, and Will saves. This bonus increases by 1 at 9th
 level and every 4 levels thereafter. A sensate loses his centered state if he gains the confused,
 dazed, fascinated, staggered, or stunned condition; falls unconscious; or fails a Will save. This
-ability replaces weapon training 2, 3, and 4.
+ability replaces weapon training 1, 2, 3, and 4.
 
 ## Improved Uncanny Dodge (Su) {#improved-uncanny-dodge}
 

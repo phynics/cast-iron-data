@@ -119,7 +119,8 @@ chaotic evil outsiders (see _Pathfinder RPG Bestiary_, page 56).
 This bonus lasts for 1 round. During this round, you take a -2 penalty to AC. You can use this
 ability for a number of times per day equal to 3 + your Wisdom modifier.
 
-**Replacement Domain Spells:** 1st—_doom_, 3rd—_rage_, 6th—_planar binding_ (demons only).
+**Replacement Domain Spells:** 1st—_doom_, 3rd—_rage_, 6th—_planar binding_ (demons only). This
+_planar binding_ doesn't require the _magic circle_ spell.
 
 ## Entropy Subdomain {#sec-entropy-subdomain}
 
@@ -154,7 +155,7 @@ succeed, they must take the declared action. Creatures cannot select actions tha
 perform.
 
 **Replacement Domain Spells:** 1st—_confusion (lesser)_, 3rd—_displacement_, 6th—_planar binding_
-(proteans only).
+(proteans only). This _planar binding_ doesn't require the _magic circle_ spell.
 
 ## Revelry Subdomain {#sec-revelry-subdomain}
 

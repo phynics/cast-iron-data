@@ -18,8 +18,8 @@ Ability Type: Extraordinary
 :::
 
 A creature with the trip special attack can attempt to trip its opponent as a free action without
-provoking an attack of opportunity if it hits with the specified attack. If the attempt fails, the
-creature is not tripped in return.
+provoking an attack of opportunity if it hits with the specified attack. This free action can be
+used off-turn. If the attempt fails, the creature is not tripped in return.
 
 ## Format {#format}
 

@@ -13,7 +13,7 @@ page = "153"
 
 [fields]
 kind = "feat"
-feat_types = ["Teamwork"]
+feat_types = ["Combat", "Teamwork"]
 prerequisites = "Int 13, Combat Expertise, ability to acquire an animal companion."
 prerequisite_feats = ["ref/feat/combat-expertise"]
 benefit = "When you and your companion creature have this feat, your companion creature is adjacent to you or sharing your square, and you both threaten the same opponent, you are both considered to be flanking that opponent, regardless of your actual positioning."

@@ -199,10 +199,10 @@ dismissed or banished (by a spell or any other similar effect) while it resides 
 spiritualist's consciousness, as the phantom is protected from such effects by the power of the
 spiritualist's psyche.
 
-Fully manifested phantoms can wear armor and use items (though not wield weapons) appropriate to
-their forms. Any items worn, carried, or held by a phantom are dropped when the phantom returns to
-the spiritualist's consciousness, and must be retrieved and donned anew if the phantom wishes to use
-them when it fully manifests in the future.
+Fully manifested phantoms can't wear armor, but they can use other magic items (though not wield
+weapons) appropriate to their forms. Any items worn, carried, or held by a phantom are dropped when
+the phantom returns to the spiritualist's consciousness, and must be retrieved and donned anew if
+the phantom wishes to use them when it fully manifests in the future.
 
 Phantoms are self-involved, even jealous, creatures that do not play well with other summoned
 companions. A phantom refuses to manifest (either fully or as part of a bonded manifestation; see
