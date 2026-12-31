@@ -5,7 +5,7 @@ title = "Waist pouch"
 source_ids = ["ultimate-wilderness"]
 [[sources]]
 publication = "ultimate-wilderness"
-page = "244"
+page = "245"
 
 [fields]
 kind = "item"
