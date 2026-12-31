@@ -36,7 +36,7 @@ At 4th level, devil eidolons gain acid _resistance_ 10 and cold _resistance_ 10.
 At 8th level, devil eidolons gain the _skilled_ (Diplomacy) evolution and gain immunity to poison.
 
 At 12th level, devil eidolons gain DR 5/good. They also gain
-_[see in darkness](ref/carried/bestiary/rules/universal-monster-rules/see-in-darkness)_ (see the
+_[see in darkness](ref/umr/see-in-darkness)_ (see the
 [devil subtype](ref/subtype/devil) on page 311 of the _Bestiary_).
 
 At 16th level, devil eidolons lose the _resistance_ (fire) evolution, and instead gain the

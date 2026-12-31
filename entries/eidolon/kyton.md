@@ -40,7 +40,7 @@ At 4th level, a kyton eidolon adds 1 point to its evolution pool.
 At 8th level, a kyton eidolon gains an unnerving gaze that manipulates the perceptions of those who
 look upon it. Unlike typical [gaze](ref/umr/gaze) weapons, a kyton eidolon's unnerving gaze can
 affect only one creature per round when the kyton directs its
-[gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze) at the target on its turn as a free
+[gaze](ref/umr/gaze) at the target on its turn as a free
 action. An unnerving gaze has a range of 30 feet, and can be negated by a successful Will save. Any
 creature that fails the save becomes [sickened](ref/misc/sickened) by the kyton's grisly
 modifications for 1 round. A kyton eidolon is immune to the unnerving gazes of other kytons, and the
@@ -49,13 +49,13 @@ is Charisma-based.
 
 At 12th level, a kyton eidolon gains DR 5/good. The effects of a kyton eidolon's unnerving gaze now
 persist for 1d3 rounds, and as a free action, a kyton can target up to two creatures per round with
-its [gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze) on its turns.
+its [gaze](ref/umr/gaze) on its turns.
 
 At 16th level, a kyton eidolon loses the resistance (cold) evolution, and gains the
 [immunity](ref/unchevolution/immunity) (cold) evolution in its place. The effects of a kyton
 eidolon's unnerving gaze now [stagger](ref/misc/staggered) the target for 1 round, and as a free
 action, a kyton eidolon can target up to three creatures per round with its
-[gaze](ref/carried/bestiary/rules/universal-monster-rules/gaze).
+[gaze](ref/umr/gaze).
 
 At 20th level, a kyton eidolon gains [regeneration](ref/umr/regeneration) 5 (good weapons, good
 spells). It is still banished to the Shadow Plane as normal for an eidolon if it takes enough

@@ -59,7 +59,7 @@ A First World minstrel gains the following types of bardic performance.
 A First World minstrel infuses himself or a single willing ally within 30 feet with the strange
 magic of the First World, granting the target one of the special abilities from the
 [fey creature template](ref/template/fey-creature) (see _Pathfinder RPG Bestiary 3_ 116) other than
-[change shape](ref/carried/bestiary/rules/universal-monster-rules/change-shape) for 1 round. For
+[change shape](ref/umr/change-shape) for 1 round. For
 every 3 levels beyond 1st the First World minstrel has, he can target one additional ally or add an
 additional special ability to one of his targets. This is a polymorph effect that relies on audible
 components.

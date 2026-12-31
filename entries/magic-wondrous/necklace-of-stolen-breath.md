@@ -33,7 +33,7 @@ Weight: 1 lb.
 
 This necklace is a string of intricately carved bones that hold fragments of drowned souls. The
 wearer can mimic the voice of anyone whose spirit is stored in the necklace as if using
-_[sound mimicry](ref/carried/bestiary/rules/universal-monster-rules/sound-mimicry)._ Additionally,
+_[sound mimicry](ref/umr/sound-mimicry)._ Additionally,
 the wearer can destroy a bone as a standard action to summon a
 [drowned shade](ref/monster/choking-shade), which has the stats of a
 [water elemental](ref/monster/water-elemental) with the following changes. A drowned shade gains

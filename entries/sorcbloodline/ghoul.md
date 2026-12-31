@@ -62,7 +62,7 @@ need to be consecutive.
 
 If you're a ghoul with this bloodline, instead of gaining this ability, your levels in sorcerer
 stack with your racial Hit Dice when determining the DC of your [paralysis](ref/rule/paralysis) and
-[disease](ref/carried/bestiary/rules/universal-monster-rules/disease) special abilities.
+[disease](ref/umr/disease) special abilities.
 
 ## Leathery Skin (Ex) {#leathery-skin}
 

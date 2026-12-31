@@ -80,7 +80,7 @@ Add +1 to the DC of the next spell she casts on her turn.
 ### Ki Curse {#ki-curse}
 
 Treat her oracle level as 5 higher for the purpose of determining the effects of her
-[curse](ref/carried/bestiary/rules/universal-monster-rules/curse) for the next round.
+[curse](ref/umr/curse) for the next round.
 
 ### Ki Insight {#ki-insight}
 

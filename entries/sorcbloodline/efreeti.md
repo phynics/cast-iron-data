@@ -66,7 +66,7 @@ increases to 20.
 At 9th level, you gain the ability to assume the form of an efreeti once per day. This acts like the
 spell _[giant form I](ref/spell/giant-form-1)_, except you only use it to become an efreeti and its
 duration is 1 round per level. While in this form, you also gain an efreeti's
-[heat](ref/carried/bestiary/rules/universal-monster-rules/heat) ability.
+[heat](ref/umr/heat) ability.
 
 ## Elemental Movement (Su) {#elemental-movement}
 

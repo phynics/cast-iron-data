@@ -19,6 +19,6 @@ category = "Race"
 **Prerequisite:** [Skinwalker](ref/race/skinwalker); Werebear-kin
 
 **Benefit:** When you use your
-_[change shape](ref/carried/bestiary/rules/universal-monster-rules/change-shape)_ ability, you can
+_[change shape](ref/umr/change-shape)_ ability, you can
 choose to gain the benefits of the [Endurance](ref/feat/endurance) feat rather than gaining a
 special ability.

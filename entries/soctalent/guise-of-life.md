@@ -22,5 +22,5 @@ information about the vigilante as if he were a living creature, and he counts a
 purpose of divination spells and effects. He gains no other benefit from appearing to be a living
 creature, and remains vulnerable to positive energy and spells that effect undead. The vigilante
 must be a corporeal undead creature to select this talent. Humanoid vigilantes with the
-[negative energy affinity](ref/carried/bestiary/rules/universal-monster-rules/negative-energy-affinity)
+[negative energy affinity](ref/umr/negative-energy-affinity)
 racial trait can also select this talent, gaining a human social identity.

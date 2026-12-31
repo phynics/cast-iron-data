@@ -22,5 +22,5 @@ category = "Race"
 faster.
 
 **Benefit:** When you use your
-_[blood drain](ref/carried/bestiary/rules/universal-monster-rules/blood-drain)_ ability, you gain 7
+_[blood drain](ref/umr/blood-drain)_ ability, you gain 7
 temporary hit points instead of 5.

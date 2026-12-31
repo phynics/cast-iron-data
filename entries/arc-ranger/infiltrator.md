@@ -123,7 +123,7 @@ Great Fortitude, Iron Will, Lightning Reflexes, Skill Focus (choose one skill).
 
 [darkvision](ref/rule/darkvision) 60 ft., kobold fast (as goblin fast),
 [lizardfolk](ref/monster/lizardfolk)
-[hold breath](ref/carried/bestiary/rules/universal-monster-rules/hold-breath), natural armor +2,
+[hold breath](ref/umr/hold-breath), natural armor +2,
 Skill Focus (choose Acrobatics, Perception, or Stealth).
 
 ### Magical Beast {#magical-beast}

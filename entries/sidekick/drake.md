@@ -84,9 +84,9 @@ it has HD
   aether drakes gain _magic attacks,_ air drakes gain _[glide](ref/spell/glide),_ earth drakes gain
   _[burrow](ref/spell/burrow),_ and water drakes gain _swim._ When their charges reach 3rd level,
   fire drakes gain
-  _[breath weapon](ref/carried/bestiary/rules/universal-monster-rules/breath-weapon)_ (fire) and
+  _[breath weapon](ref/umr/breath-weapon)_ (fire) and
   cold drakes gain
-  _[breath weapon](ref/carried/bestiary/rules/universal-monster-rules/breath-weapon)_ (cold).
+  _[breath weapon](ref/umr/breath-weapon)_ (cold).
 - _Drake Power:_ The drake gains a power for which it qualifies from the list of drake powers. Each
   power can be chosen only once.
 - _Natural Armor:_ The drake's natural armor bonus to its AC increases by 2 when the charge reaches
