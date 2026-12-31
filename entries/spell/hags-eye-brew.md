@@ -31,4 +31,8 @@ DC 30, 2 successes\
 This ritual is used to create a loyal servant and spy for the coven: a
 [hag eye ooze](ref/monster/hag-eye-ooze). Before the ritual can begin, the primary caster must spend
 2 weeks carefully preparing an alchemical stew of animal organs, poisonous plants, and potent
-liquors.
+liquors. Once the brew is prepared, the casters begin a 4-hour ritual of chanting around the
+bubbling cauldron. At the ritual's end, the eye of a hag or witch - ideally the primary caster - is
+added to the cauldron (using an eye from anyone not participating in the ritual increases all skill
+check DCs by 5). If the ritual is successful, the noxious fluid in the cauldron animates into a hag
+eye ooze loyal to the ritual's primary caster.

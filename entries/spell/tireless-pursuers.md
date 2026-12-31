@@ -18,6 +18,7 @@ page = "249"
 kind = "spell"
 school = "transmutation"
 levels = [
+  { class = "Hunter", level = 3 },
   { class = "Inquisitor", level = 4 },
   { class = "Ranger", level = 3 },
 ]
@@ -36,7 +37,7 @@ summary = { text = "As tireless pursuit, but affects multiple creatures.", publi
 ::: statblock
 title = "Spell statistics"
 School: transmutation
-Level: 3: Ranger\
+Level: 3: Hunter, Ranger\
 4: Inquisitor
 Casting time: 1 standard action
 Components: V, S, M (a hard biscuit broken into pieces)

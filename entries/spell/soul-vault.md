@@ -60,6 +60,8 @@ Spell resistance: yes
 Target: creature touched
 :::
 
+Sources differ on the level: the book prints shaman 3, the Archives of Nethys 4.
+
 This spell protects the target's soul by briefly enveloping the target in an ethereal vault. The
 target gains a +4 bonus on saving throws against spells and effects that would trap or redirect its
 soul (such as magic jar, soul bind, and trap the soul) and effects that would transform the target

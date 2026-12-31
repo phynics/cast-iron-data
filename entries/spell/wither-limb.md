@@ -52,6 +52,8 @@ Spell resistance: yes
 Target: living creature touched
 :::
 
+Sources differ on the level: the book prints spiritualist 5, the Archives of Nethys 6.
+
 You cause one limb of the target to shrivel and weaken. The target takes 2d6 points of damage. The
 points are permanently lost until the target's limb is restored by [heal](ref/spell/heal),
 [limited wish](ref/spell/limited-wish), [miracle](ref/spell/miracle),

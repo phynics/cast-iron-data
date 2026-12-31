@@ -28,7 +28,7 @@ levels = [
 ]
 casting_time = "1 standard action"
 components = "V, S, F (a length of fine golden chain)"
-range = "close (25 ft. + 5 ft./2 levels)"
+range = "short (25 ft. + 5 ft./level)"
 effects = [
   { label = "Target", value = "one creature" },
 ]
@@ -46,7 +46,7 @@ Level: 4: Paladin\
 6: Arcanist, Cleric, Oracle, Sorcerer, Warpriest, Wizard
 Casting time: 1 standard action
 Components: V, S, F (a length of fine golden chain)
-Range: close (25 ft. + 5 ft./2 levels)
+Range: short (25 ft. + 5 ft./level)
 Duration: 1 round/level (D)
 Saving throw: Reflex negates
 Spell resistance: no

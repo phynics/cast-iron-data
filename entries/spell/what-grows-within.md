@@ -86,6 +86,8 @@ infestation.
 
 **Save:** Fortitude DC the spell's save DC
 
+**Onset:** immediate
+
 **Frequency:** 1/day
 
 **Effect:** Constitution drain 1d4

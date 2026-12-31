@@ -34,7 +34,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Target", value = "one creature" },
 ]
-duration = "will negates"
+duration = "1 hour/level (D)"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 +++
@@ -46,7 +46,7 @@ Level: 2: Cleric, Druid, Hunter, Oracle, Warpriest
 Casting time: 1 standard action
 Components: V, S, M (250 gp of powdered amber)
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: will negates
+Duration: 1 hour/level (D)
 Saving throw: Will negates
 Spell resistance: yes
 Target: one creature

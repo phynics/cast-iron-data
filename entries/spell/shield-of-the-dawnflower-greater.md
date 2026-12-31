@@ -33,6 +33,7 @@ levels = [
   { class = "Magus", level = 6 },
   { class = "Oracle", level = 6 },
   { class = "Skald", level = 6 },
+  { class = "Warpriest", level = 6 },
 ]
 casting_time = "1 standard action"
 components = "V, S, DF"
@@ -49,7 +50,7 @@ summary = { text = "Melee attackers take 1d6 + level fire and holy. Reach weapon
 ::: statblock
 title = "Spell statistics"
 School: evocation
-Level: 6: Bard, Cleric, Magus, Oracle, Skald
+Level: 6: Bard, Cleric, Magus, Oracle, Skald, Warpriest
 Casting time: 1 standard action
 Components: V, S, DF
 Range: personal

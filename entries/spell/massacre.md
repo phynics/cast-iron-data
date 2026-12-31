@@ -52,7 +52,7 @@ Descriptors: death
 :::
 
 You unleash a wave of necromantic energy that snuffs out the life force of those in its path. This
-wave pulses out from you in a line 5 feet wide and 30 feet long. The wave visibly rips the souls
+wave pulses out from you in a line 5 feet wide and 60 feet long. The wave visibly rips the souls
 from the bodies of those it passes through, which manifest as screaming, transparent versions of the
 affected creatures. The wave kills every living creature of 17 or fewer HD in the line, starting
 with the creature closest to you, to a maximum of 1d4 HD of creatures per caster level. No creature

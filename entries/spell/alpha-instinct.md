@@ -54,6 +54,8 @@ Subschool: charm
 Descriptors: mind-affecting
 :::
 
+Sources differ on the level: the book prints mesmerist 3, the Archives of Nethys 2.
+
 Animals perceive you as a social superior. The starting attitude of animals you interact with
 improves by one step, and you gain a +2 morale bonus on Handle Animal checks. Helpful animals
 provide simple assistance (such as using the aid another action on skill checks they understand) as

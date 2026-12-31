@@ -52,6 +52,9 @@ Target: you
 Subschool: figment
 :::
 
+Sources differ on the level: the book prints mesmerist 4 and psychic 4, the Archives of Nethys 3 for
+both.
+
 You create several illusory doubles of yourself, where you and each image all seem slightly off or
 wrong in appearance. Treat this spell as mirror image, except as noted.
 
