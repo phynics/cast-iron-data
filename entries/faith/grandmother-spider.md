@@ -22,7 +22,7 @@ kind = "none"
 **Pantheon** Other Deities\
 **Areas of Concern** Twilight, weaving, illusion, and family\
 **Domains** [Charm](ref/domain/charm), Community, Darkness, [Luck](ref/domain/luck), Trickery\
-**Subdomains** N/A\
+**Subdomains** [Curse](ref/domain/luck), Deception, Family, [Fate](ref/domain/luck), Night, Thievery\
 **Favored Weapon** [Net](ref/eq-weapon/net)\
 **Symbol** Diamond made of eight interwoven threads
 

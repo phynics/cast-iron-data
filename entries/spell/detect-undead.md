@@ -81,7 +81,7 @@ on the table below.
 | --- | --- | --- |
 |1 or lower|Faint|1d6 rounds|
 |2-4|Moderate|1d6 minutes|
-|05-10|Strong|1d6 × 10 minutes|
+|5-10|Strong|1d6 × 10 minutes|
 |11 or higher|Overwhelming|1d6 days|
 
 Each round, you can turn to detect undead in a new area. The spell can penetrate barriers, but 1

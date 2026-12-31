@@ -37,3 +37,6 @@ Stone Wall (Wall)
 **6th-Level Summoner Words:** Energy Immunity (Body), Permanent Paralysis (Binding), Repulse
 (Gravity), Resist Arcana (Dispelling), Sense Hidden\* (Detection), Servitor IX (Summoning), Unmake
 (Dispelling)
+
+Words marked with an asterisk (\*) are boosted versions of lower level words. A wordcaster only
+needs to learn the base version of a word in order to be able to cast its boosted versions.

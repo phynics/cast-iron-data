@@ -29,7 +29,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "1 minute/level (d) (see text)"
+duration = "1 minute/level (D) (see text)"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "As undead anatomy III, but with more abilities.", publication = "ultimate-magic", page = "203" }
@@ -42,7 +42,7 @@ Level: 8: Arcanist, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S, M (a piece of the creature whose form you plan to assume)
 Range: personal
-Duration: 1 minute/level (d) (see text)
+Duration: 1 minute/level (D) (see text)
 Saving throw: none
 Spell resistance: no
 Target: you

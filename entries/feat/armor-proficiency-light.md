@@ -16,7 +16,7 @@ kind = "feat"
 feat_types = ["Combat"]
 benefit = "When you wear a type of armor with which you are proficient, the armor check penalty for that armor applies only to Dexterity- and Strength-based skill checks."
 normal = "A character who is wearing armor with which he is not proficient applies its armor check penalty to attack rolls and to all skill checks that involve moving."
-special = "All characters except adepts, arcanists, commoners, monks, psychics, sorcerers, witches and wizards automatically have Light Armor Proficiency as a bonus feat. They need not select it."
+special = "All characters except monks, sorcerers, and wizards automatically have Light Armor Proficiency as a bonus feat. They need not select it."
 +++
 
 You are skilled at wearing light armor.\
@@ -24,5 +24,8 @@ You are skilled at wearing light armor.\
 for that armor applies only to Dexterity- and Strength-based skill checks.\
 **Normal:** A character who is wearing armor with which he is not proficient applies its armor check
 penalty to attack rolls and to all skill checks that involve moving.\
-**Special:** All characters except adepts, arcanists, commoners, monks, psychics, sorcerers, witches
-and wizards automatically have Light Armor Proficiency as a bonus feat. They need not select it.
+**Special:** All characters except monks, sorcerers, and wizards automatically have Light Armor
+Proficiency as a bonus feat. They need not select it.
+
+**Later classes.** This list names the classes of the _Core Rulebook_. The page of each later class
+states its own proficiencies.

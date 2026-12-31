@@ -60,3 +60,6 @@ Hidden\* (Detection), Servitor VI (Summoning), Slay (Death), Unfetter (Gravity),
 
 **9th-Level Sorcerer/Wizard Words:** Control Time (Time), Dimensional Gate (Teleportation), Kill
 (Power), Life Leech\* (Death), Servitor IX (Summoning), True Fire (Fire)
+
+Words marked with an asterisk (\*) are boosted versions of lower level words. A wordcaster only
+needs to learn the base version of a word in order to be able to cast its boosted versions.

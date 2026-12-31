@@ -22,7 +22,7 @@ kind = "none"
 **Pantheon** Other Deities\
 **Areas of Concern** Community, liberty, and safety\
 **Domains** Community, Good, Liberation, [Protection](ref/domain/protection), Strength\
-**Subdomains** N/A\
+**Subdomains** Agathion, [Defense](ref/domain/protection), Freedom, Friendship, Home, Resolve\
 **Favored Weapon** [Machete](ref/eq-weapon/machete)\
 **Symbol** A jaguar's head on a circular green background
 

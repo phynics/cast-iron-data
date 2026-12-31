@@ -41,7 +41,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Target", value = "one humanoid creature" },
 ]
-duration = "1 round/level (d); see text"
+duration = "1 round/level (D); see text"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
 summary = { text = "Paralyzes one humanoid for 1 round/level.", publication = "advanced-players-guide", page = "191" }
@@ -55,7 +55,7 @@ Level: 2: Antipaladin, Bard, Cleric, Inquisitor, Medium, Mesmerist, Oracle, Psyc
 Casting time: 1 standard action
 Components: V, S, F/DF (a small, straight piece of iron)
 Range: medium (100 ft. + 10 ft./level)
-Duration: 1 round/level (d); see text
+Duration: 1 round/level (D); see text
 Saving throw: Will negates; see text
 Spell resistance: yes
 Target: one humanoid creature

@@ -52,7 +52,7 @@ This alters the cavalier's class skills.
 
 A hooded knight's mount has the [feytouched](ref/template/fey-touched-creature) simple template (see
 page 10) when he is riding it, but it cannot use its
-[change shape](ref/carried/bestiary/rules/universal-monster-rules/change-shape) ability while being
+[change shape](ref/umr/change-shape) ability while being
 ridden.
 
 This ability alters the cavalier's mount.

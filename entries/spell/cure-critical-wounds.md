@@ -39,7 +39,7 @@ effects = [
   { label = "Target", value = "creature touched" },
 ]
 duration = "instantaneous"
-saving_throw = "Will half (harmless)"
+saving_throw = "Will half (harmless); see text"
 spell_resistance = "yes (harmless); see text"
 +++
 
@@ -52,7 +52,7 @@ Casting time: 1 standard action
 Components: V, S
 Range: touch
 Duration: instantaneous
-Saving throw: Will half (harmless)
+Saving throw: Will half (harmless); see text
 Spell resistance: yes (harmless); see text
 Target: creature touched
 Subschool: healing

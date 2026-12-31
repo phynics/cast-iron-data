@@ -30,7 +30,7 @@ casting_time = "1 standard action"
 components = "V, S, DF"
 range = "touch"
 effects = [
-  { label = "Target or Targets", value = "you and a touched evil creature from another plane, or you and an enchantment or evil spell on a touched creature or object" },
+  { label = "Target or Targets", value = "you and a touched chaotic creature from another plane, or you and an enchantment or chaotic spell on a touched creature or object" },
 ]
 duration = "1 round/level or until discharged, whichever comes first"
 saving_throw = "see text"
@@ -48,7 +48,7 @@ Range: touch
 Duration: 1 round/level or until discharged, whichever comes first
 Saving throw: see text
 Spell resistance: see text
-Target or Targets: you and a touched evil creature from another plane, or you and an enchantment or evil spell on a touched creature or object
+Target or Targets: you and a touched chaotic creature from another plane, or you and an enchantment or chaotic spell on a touched creature or object
 Descriptors: lawful
 :::
 

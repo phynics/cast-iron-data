@@ -25,7 +25,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Effect", value = "three or more shambling mounds, no two of which can be more than 30 ft. apart; see text" },
 ]
-duration = "7 days or 7 months (d); see text"
+duration = "7 days or 7 months (D); see text"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "Creates 1d4+2 shambling mounds to fight for you.", publication = "core-rulebook", page = "231" }
@@ -38,7 +38,7 @@ Level: 9: Druid, Shaman
 Casting time: 1 standard action
 Components: V, S
 Range: medium (100 ft. + 10 ft./level)
-Duration: 7 days or 7 months (d); see text
+Duration: 7 days or 7 months (D); see text
 Saving throw: none
 Spell resistance: no
 Effect: three or more shambling mounds, no two of which can be more than 30 ft. apart; see text

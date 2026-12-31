@@ -13,7 +13,7 @@ page = "23"
 
 [fields]
 kind = "trait"
-category = "Faith"
+category = "Magic"
 +++
 
 **Region:** Sargava

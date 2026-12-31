@@ -51,7 +51,7 @@ Target: you
 Subschool: polymorph
 :::
 
-When you cast this spell, you can assume the form of a Small air, earth, fire, or water elemental.
+When you cast this spell, you can assume the form of a Small [air](ref/monster/air-elemental), [earth](ref/monster/earth-elemental), [fire](ref/monster/fire-elemental), or [water elemental](ref/monster/water-elemental).
 The abilities you gain depend upon the type of elemental into which you change. Elemental abilities
 based on size, such as burn, vortex, and whirlwind, use the size of the elemental you transform into
 to determine their effect.

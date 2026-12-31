@@ -15,11 +15,11 @@ page = "133"
 kind = "feat"
 feat_types = ["Metamagic"]
 benefit = "A silent spell can be cast with no verbal components. Spells without verbal components are not affected. A silent spell uses up a spell slot one level higher than the spell's actual level."
-special = "Bard and skald spells cannot be enhanced by this feat."
+special = "Bard spells cannot be enhanced by this feat."
 +++
 
 You can cast your spells without making any sound.\
 **Benefit:** A silent spell can be cast with no verbal components. Spells without verbal components
 are not affected. A silent spell uses up a spell slot one level higher than the spell's actual
 level.\
-**Special:** Bard and skald spells cannot be enhanced by this feat.
+**Special:** Bard spells cannot be enhanced by this feat.

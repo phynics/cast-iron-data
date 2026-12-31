@@ -33,7 +33,7 @@ is adorned with feathers and fur, as well as with a bright steel chain that trai
 of its haft.
 
 On a critical hit, Chada's harpoon lodges into the target's flesh or armor, and the wielder can
-choose to _[pull](ref/carried/bestiary/rules/universal-monster-rules/pull)_ the target toward him,
+choose to _[pull](ref/umr/pull)_ the target toward him,
 reeling the victim in by use of the magically extended chain. This functions as the
 [pull](ref/umr/pull) universal monster ability with the following exceptions. Compare the initial
 attack roll (instead of a new CMB check) to the target's CMD to determine success. Success pulls the

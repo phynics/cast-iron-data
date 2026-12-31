@@ -34,7 +34,7 @@ range = "touch"
 effects = [
   { label = "Target", value = "severed head touched" },
 ]
-duration = "permanent (d); see text"
+duration = "permanent (D); see text"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "Severed head stands watch as your eyes and ears. You can set one alarm trigger.", written = true }
@@ -48,7 +48,7 @@ Level: 1: Antipaladin\
 Casting time: 1 hour
 Components: V, S, M (an onyx gem worth at least 10 gp)
 Range: touch
-Duration: permanent (d); see text
+Duration: permanent (D); see text
 Saving throw: none
 Spell resistance: no
 Target: severed head touched

@@ -106,7 +106,7 @@ does not cast a shadow under any circumstances. Creatures that don't normally ca
 vampires) cannot be shadow callers. While the shade inhabits its master's shadow, the shadow caller
 gains a +4 circumstance bonus on Stealth checks against creatures without
 [darkvision](ref/rule/darkvision) or the
-[see in darkness](ref/carried/bestiary/rules/universal-monster-rules/see-in-darkness) ability; at
+[see in darkness](ref/umr/see-in-darkness) ability; at
 12th level, this bonus increases to +8. Additionally, the shadow caller gains darkvision 60 feet
 while her shade inhabits her shadow. If the shadow caller already has darkvision, its range
 increases by 30 feet.
@@ -148,13 +148,13 @@ This ability replaces _see invisibility_.
 At 10th level, a shadow caller is wreathed in an aura of [darkness](ref/spell/darkness) while her
 shade inhabits her shadow, gaining 50% [concealment](ref/rule/concealment) against creatures without
 [darkvision](ref/rule/darkvision) or the
-[see in darkness](ref/carried/bestiary/rules/universal-monster-rules/see-in-darkness) ability.
+[see in darkness](ref/umr/see-in-darkness) ability.
 Additionally, the shadow caller's square and all adjacent squares are treated as areas of dim
 illumination while she benefits from this ability; this second effect counts as a 4th-level
 _darkness_ spell for the purpose of adjudicating light and darkness effects. While her shade
 inhabits her shadow, the shadow caller can hide in plain sight, even if an observing creature has
 [darkvision](ref/rule/darkvision) or
-[see in darkness](ref/carried/bestiary/rules/universal-monster-rules/see-in-darkness).
+[see in darkness](ref/umr/see-in-darkness).
 
 This ability replaces fused consciousness.
 

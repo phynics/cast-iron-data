@@ -13,7 +13,7 @@ page = "63"
 
 [fields]
 kind = "trait"
-category = "Faith"
+category = "Magic"
 +++
 
 **Prerequisite:** Varisian wanderers or Wonderseekers

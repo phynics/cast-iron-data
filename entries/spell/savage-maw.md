@@ -35,7 +35,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "1 minute/level (d), special (see below)"
+duration = "1 minute/level (D), special (see below)"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "Gain a 1d4 bite that causes bleed on a critical. A final roar can demoralize foes.", written = true }
@@ -49,7 +49,7 @@ Level: 1: Antipaladin, Hunter, Ranger\
 Casting time: 1 standard action
 Components: V, S
 Range: personal
-Duration: 1 minute/level (d), special (see below)
+Duration: 1 minute/level (D), special (see below)
 Saving throw: none
 Spell resistance: no
 Target: you

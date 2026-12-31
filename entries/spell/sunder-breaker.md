@@ -28,7 +28,7 @@ range = "touch"
 effects = [
   { label = "Target", value = "creature touched" },
 ]
-duration = "1 minute/level (d) or until discharged"
+duration = "1 minute/level (D) or until discharged"
 saving_throw = "Will negates (harmless) and see text"
 spell_resistance = "yes (harmless) and see text"
 summary = { text = "The next weapon that sunders an item belonging to the target takes damage.", publication = "advanced-class-guide", page = "166" }
@@ -41,7 +41,7 @@ Level: 1: Arcanist, Magus, Psychic, Sorcerer, Wizard
 Casting time: 1 standard action
 Components: V, S
 Range: touch
-Duration: 1 minute/level (d) or until discharged
+Duration: 1 minute/level (D) or until discharged
 Saving throw: Will negates (harmless) and see text
 Spell resistance: yes (harmless) and see text
 Target: creature touched

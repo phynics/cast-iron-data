@@ -18,7 +18,7 @@ prerequisites = "Light Armor Proficiency, Medium Armor Proficiency."
 prerequisite_feats = ["ref/feat/armor-proficiency-light", "ref/feat/armor-proficiency-medium"]
 benefit = "See Light Armor Proficiency."
 normal = "See Light Armor Proficiency."
-special = "Antipaladins, aristocrats, cavaliers, fighters, paladins, samurai, warpriests, and warriors automatically have Heavy Armor Proficiency as a bonus feat. They need not select it."
+special = "Fighters and paladins automatically have Heavy Armor Proficiency as a bonus feat. They need not select it."
 +++
 
 You are skilled at wearing heavy armor.\
@@ -26,5 +26,8 @@ You are skilled at wearing heavy armor.\
 [Medium Armor Proficiency](ref/feat/armor-proficiency-medium).\
 **Benefit:** See Light Armor Proficiency.\
 **Normal:** See Light Armor Proficiency.\
-**Special:** Antipaladins, aristocrats, cavaliers, fighters, paladins, samurai, warpriests, and
-warriors automatically have Heavy Armor Proficiency as a bonus feat. They need not select it.
+**Special:** Fighters and paladins automatically have Heavy Armor Proficiency as a bonus feat. They
+need not select it.
+
+**Later classes.** This list names the classes of the _Core Rulebook_. The page of each later class
+states its own proficiencies.

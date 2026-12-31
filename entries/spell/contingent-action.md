@@ -28,7 +28,7 @@ range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
   { label = "Target", value = "one willing creature" },
 ]
-duration = "1 minute/level (d) or until discharged"
+duration = "1 minute/level (D) or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
 summary = { text = "Set the condition for triggering a target's readied standard, move, or swift action.", publication = "advanced-class-guide", page = "163" }
@@ -41,7 +41,7 @@ Level: 3: Arcanist, Bard, Psychic, Skald, Sorcerer, Wizard
 Casting time: 1 minute
 Components: V, S
 Range: close (25 ft. + 5 ft./2 levels)
-Duration: 1 minute/level (d) or until discharged
+Duration: 1 minute/level (D) or until discharged
 Saving throw: Will negates (harmless)
 Spell resistance: yes (harmless)
 Target: one willing creature

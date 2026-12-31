@@ -48,3 +48,6 @@ Strike (Electricity), Winter's Wrath (Cold)
 
 **9th-Level Druid Words:** Catastrophe (Destruction), Repulse (Gravity), Servitor IX (Summoning),
 True Fire (Fire)
+
+Words marked with an asterisk (\*) are boosted versions of lower level words. A wordcaster only
+needs to learn the base version of a word in order to be able to cast its boosted versions.

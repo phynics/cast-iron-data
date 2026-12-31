@@ -35,7 +35,7 @@ range = "10 ft."
 effects = [
   { label = "Area", value = "10-ft.-radius burst, centered on you" },
 ]
-duration = "1 round/level (d; see text)"
+duration = "1 round/level (D; see text)"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
 summary = { text = "Allies: +1 attack and fear saves; temp hp (max 20). 1 temporary hp per caster level.", written = true }
@@ -49,7 +49,7 @@ Level: 4: Inquisitor, Paladin\
 Casting time: 1 standard action
 Components: V, S, DF
 Range: 10 ft.
-Duration: 1 round/level (d; see text)
+Duration: 1 round/level (D; see text)
 Saving throw: Will negates (harmless)
 Spell resistance: yes (harmless)
 Area: 10-ft.-radius burst, centered on you

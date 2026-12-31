@@ -16,7 +16,7 @@ page = "10"
 
 [fields]
 kind = "feat"
-feat_types = ["Combat"]
+feat_types = ["Combat", "Style"]
 prerequisites = "Wis 15, Electric Eel Style, Elemental Fist, Improved Unarmed Strike, base attack bonus +11 or monk level 7th."
 prerequisite_feats = ["ref/feat/electric-eel-style", "ref/feat/elemental-fist", "ref/feat/improved-unarmed-strike"]
 benefit = "You gain one additional Elemental Fist attempt per day. Creatures that take electricity damage from your Elemental Fist attack must succeed at a Fortitude save (DC 10 + half your character level + your Wisdom modifier) or be staggered for 1 round. This also applies to creatures that take electricity damage from your Electric Eel Conduit feat while grappled."

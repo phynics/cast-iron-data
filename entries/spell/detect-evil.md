@@ -88,10 +88,10 @@ of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dir
 
 |Creature/Object|No Aura|Faint Aura|Moderate|Strong|Overwhelming|
 | --- | --- | --- | --- | --- | --- |
-|Aligned creature^[1](ref/spell/detect-evil#footnote-e)^ (HD)|4 or lower|05-10|11-25|26-50|51 or higher|
-|Aligned undead (HD)|-|2 or lower|3-8|09-20|21 or higher|
-|Aligned outsider (HD)|-|1 or lower|2-4|05-10|11 or higher|
-|Cleric or paladin of an aligned deity^[2](ref/spell/detect-evil#footnote-a)^ (class levels)|-|1|2-4|05-10|11 or higher|
+|Aligned creature^[1](ref/spell/detect-evil#footnote-e)^ (HD)|4 or lower|5-10|11-25|26-50|51 or higher|
+|Aligned undead (HD)|-|2 or lower|3-8|9-20|21 or higher|
+|Aligned outsider (HD)|-|1 or lower|2-4|5-10|11 or higher|
+|Cleric or paladin of an aligned deity^[2](ref/spell/detect-evil#footnote-a)^ (class levels)|-|1|2-4|5-10|11 or higher|
 |Aligned magic item or spell (caster level)|5th or lower|6th-10th|11th-15th|16th-20th|21st or higher|
 
 ###### ^2^ {#footnote-a}
@@ -101,4 +101,4 @@ will indicate whether this applies.
 
 ###### ^1^ {#footnote-e}
 
-For undead and outsiders, use their separate rows instead of the aligned creature row.
+Except for undead and outsiders, which have their own entries on the table.

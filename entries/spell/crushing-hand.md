@@ -28,7 +28,7 @@ casting_time = "1 standard action"
 components = "V, S, F (a soft glove)"
 range = "medium (100 ft. + 10 ft./level)"
 effects = [
-  { label = "Effect", value = "10-ft.-hand" },
+  { label = "Effect", value = "10-ft. hand" },
 ]
 duration = "1 round/level (D)"
 saving_throw = "none"
@@ -45,7 +45,7 @@ Range: medium (100 ft. + 10 ft./level)
 Duration: 1 round/level (D)
 Saving throw: none
 Spell resistance: yes
-Effect: 10-ft.-hand
+Effect: 10-ft. hand
 Descriptors: force
 :::
 

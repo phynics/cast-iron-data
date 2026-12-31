@@ -57,7 +57,7 @@ castings of infuse decay can't exceed this limit.
 |HD of Undead|Touch Spells Infused|
 | --- | --- |
 |5 or lower|One 1st-level spell|
-|06-10|One or two 1st-level spells|
+|6-10|One or two 1st-level spells|
 |11 or higher|One or two 1st-level spells and one 2nd-level spell|
 
 Once you cast infuse decay, you can't prepare a new 4th-level spell to replace it (see

@@ -30,7 +30,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Target", value = "one creature" },
 ]
-duration = "1 round/level (d) see text"
+duration = "1 round/level (D) see text"
 saving_throw = "none"
 spell_resistance = "yes"
 summary = { text = "Inflicts an ill fate on a creature, halving its damage when it attacks or casts a spell.", publication = "ultimate-combat", page = "213" }
@@ -43,7 +43,7 @@ Level: 4: Cleric, Oracle, Psychic, Spiritualist, Warpriest, Witch
 Casting time: 1 standard action
 Components: V, S, DF
 Range: medium (100 ft. + 10 ft./level)
-Duration: 1 round/level (d) see text
+Duration: 1 round/level (D) see text
 Saving throw: none
 Spell resistance: yes
 Target: one creature

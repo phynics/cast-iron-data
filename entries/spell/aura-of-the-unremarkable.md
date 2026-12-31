@@ -38,7 +38,7 @@ range = "30 ft."
 effects = [
   { label = "Target", value = "non-allied creatures within a 30-ft. emanation" },
 ]
-duration = "1 minute/level (d) and instantaneous"
+duration = "1 minute/level (D) and instantaneous"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 summary = { text = "Make actions seem mundane to nearby creatures.", publication = "ultimate-intrigue", page = "193" }
@@ -53,7 +53,7 @@ Level: 2: Medium\
 Casting time: 1 standard action
 Components: V, S, M (a white feather)
 Range: 30 ft.
-Duration: 1 minute/level (d) and instantaneous
+Duration: 1 minute/level (D) and instantaneous
 Saving throw: Will negates
 Spell resistance: yes
 Target: non-allied creatures within a 30-ft. emanation

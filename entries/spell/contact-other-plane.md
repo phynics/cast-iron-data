@@ -93,5 +93,8 @@ _Random Answer:_ The entity tries to lie but doesn't know the answer, so it make
 |Astral Plane|DC 9/1 week|01-44|45-67|68-88|89-100|
 |Outer Plane, demigod|DC 10/2 weeks|01-49|50-70|71-91|92-100|
 |Outer Plane, lesser deity|DC 12/3 weeks|01-60|61-75|76-95|96-100|
-|Outer Plane, intermediate deity|DC 14/4 weeks|01-73|74-81|82-98|99-100|
+|Outer Plane, intermediate deity\*|DC 14/4 weeks|01-73|74-81|82-98|99-100|
 |Outer Plane, greater deity|DC 16/5 weeks|01-88|89-90|91-99|100|
+
+\*When contacting the Outer Planes of the Pathfinder Chronicles setting, refer to the intermediate
+deity line of this table.

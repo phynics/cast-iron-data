@@ -159,7 +159,7 @@ at least 7th level to select this revelation.
 
 Upon reaching 20th level, your draconic destiny unfolds. You gain immunity to paralysis, sleep, and
 damage of your energy type. You count as a dragon for the purposes of spells and magical effects. If
-you have the [breath weapon](ref/carried/bestiary/rules/universal-monster-rules/breath-weapon)
+you have the [breath weapon](ref/umr/breath-weapon)
 revelation, you can use your
-[breath weapon](ref/carried/bestiary/rules/universal-monster-rules/breath-weapon) an unlimited
+[breath weapon](ref/umr/breath-weapon) an unlimited
 number of times per day, though no more often than once every 1d4+1 rounds.

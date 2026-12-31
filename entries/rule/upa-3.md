@@ -169,7 +169,7 @@ purposes of this ability.
 
 **Waters of Contemplation (Su) \[Doorway to the Red Star\]:** You can meditate for 1 hour and expend
 one use of mythic power to transmute any magical potion into an alchemical
-[cognatogen](ref/class/alchemist) that increases your mental faculties at the expense of your
+[cognatogen](ref/discovery/cognatogen) that increases your mental faculties at the expense of your
 physical prowess usable only by you. Your effective alchemist level for this cognatogen is equal to
 your tier plus your alchemist level. If you are at least 6th tier, you can use this ability to
 create a greater cognatogen. If you are at least 9th tier, you can use this ability to create a

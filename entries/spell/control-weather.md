@@ -60,7 +60,7 @@ become calm and normal for the season.
 |Summer|Torrential rain, heat wave, or hailstorm|
 |Autumn|Hot or cold weather, fog, or sleet|
 |Winter|Frigid cold, blizzard, or thaw|
-|Late winter|Hurricane-force winds or early spring|
+|Late winter or early spring|Hurricane-force winds|
 
 You control the general tendencies of the weather, such as the direction and intensity of the wind.
 You cannot control specific applications of the weather-where lightning strikes, for example, or the

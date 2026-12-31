@@ -14,12 +14,13 @@ page = "136"
 [fields]
 kind = "feat"
 feat_types = ["Combat"]
-benefit = "With a light weapon, rapier, whip, or spiked chain made for a creature of your size category, you may use your Dexterity modifier instead of your Strength modifier on attack rolls. If you carry a shield, its armor check penalty applies to your attack rolls."
+benefit = "With a light weapon, elven curve blade, rapier, whip, or spiked chain made for a creature of your size category, you may use your Dexterity modifier instead of your Strength modifier on attack rolls. If you carry a shield, its armor check penalty applies to your attack rolls."
 special = "Natural weapons are considered light weapons."
 +++
 
 You are trained in using your agility in melee combat, as opposed to brute strength.\
-**Benefit:** With a light weapon, [rapier](ref/eq-weapon/rapier), [whip](ref/eq-weapon/whip), or
+**Benefit:** With a light weapon,
+[elven curve blade](ref/eq-weapon/elven-curve-blade), [rapier](ref/eq-weapon/rapier), [whip](ref/eq-weapon/whip), or
 [spiked chain](ref/eq-weapon/spiked-chain) made for a creature of your size category, you may use
 your Dexterity modifier instead of your Strength modifier on attack rolls. If you carry a shield,
 its armor check penalty applies to your attack rolls.\
@@ -30,7 +31,6 @@ its armor check penalty applies to your attack rolls.\
 - [Aldori dueling sword](ref/eq-weapon/aldori-dueling-sword)
 - [Bladed scarf](ref/eq-weapon/bladed-scarf)
 - [Elven branched spear](ref/eq-weapon/elven-branched-spear)
-- [Elven curve blade](ref/eq-weapon/elven-curve-blade)
 - [Elven thornblade](ref/eq-weapon/elven-thornblade)
 - [Estoc](ref/eq-weapon/estoc)
 - [Spiral rapier](ref/eq-weapon/spiral-rapier)
