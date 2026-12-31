@@ -16,6 +16,8 @@ kind = "trait"
 category = "Regional"
 +++
 
+**Prerequisite:** Member of the Bellflower Network
+
 **Region:** Cheliax
 
 **Flavor:** You are a tiller in the secretive [Bellflower Network](ref/rule/aff-antislavery) in

@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** urban
+**Region:** Any City
 
 **Flavor:** You grew up speaking multiple languages.
 
