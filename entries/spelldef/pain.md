@@ -14,7 +14,7 @@ page = "138"
 kind = "none"
 +++
 
-## Pain (spell discriptor)
+## Pain
 
 Pain effects cause unpleasant sensations without any permanent physical damage (though a sensitive
 target may suffer mental repercussions from lengthy exposure to pain). Creatures that are immune to

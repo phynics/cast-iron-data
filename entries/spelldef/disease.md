@@ -14,7 +14,7 @@ page = "137"
 kind = "none"
 +++
 
-## Disease (spell discriptor)
+## Disease
 
 Disease effects give the target a [disease](ref/rule/diseases), which may be an invading organism
 such as a bacteria or virus, an abnormal internal condition (such as a cancer or mental disorder),

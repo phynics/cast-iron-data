@@ -53,7 +53,7 @@ are almost always a single section of movable “wall” plus another section th
 sections and roof sections.) Because a gallery is partially open, it does not provide the same cover
 as a normal building: a creature inside a gallery gains cover if it is the same size as the gallery,
 improved cover if it is one size smaller, and total cover if it is two or more sizes smaller.
-Galleries are sized like creatures—a Larger gallery protects the same space as a Large creature, and
+Galleries are sized like creatures—a Large gallery protects the same space as a Large creature, and
 so on.
 
 Wooden galleries can be moved on rollers at a speed of 10 feet with their full crew, or 5 feet with

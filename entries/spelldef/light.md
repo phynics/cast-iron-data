@@ -14,7 +14,7 @@ page = "138"
 kind = "none"
 +++
 
-## Light (spell discriptor)
+## Light
 
 Spells that create significant amounts of light or attack darkness effects should have the light
 descriptor. Giving a spell the light descriptor indicates whether a spell like

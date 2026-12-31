@@ -65,7 +65,7 @@ Cove)\
 |Kindo Kane|The One Who Stands at the Gate|Longspear|Panther|
 |Sister Liiza|Sweet Sister|Dagger|Chicken|
 |Lo Lulu|Night Lord|Blowgun|Spider|
-|Adamde Baaka|The Jungle Spirit|Short bow|Monkey|
+|Adamde Baaka|The Jungle Spirit|Shortbow|Monkey|
 |The Serpent King|Wise Brother|Quarterstaff|Snake|
 |Omoro|The One Mighty and Strong|Club|Warthog|
 |Mfuello|The Journeyer|Shortspear|Frog|

@@ -14,7 +14,7 @@ page = "138"
 kind = "none"
 +++
 
-## Poison (spell discriptor)
+## Poison
 
 Poison effects use poison, venom, [drugs](ref/rule/drugs), or similar toxic substances to disrupt
 and damage living creatures through chemical reactions. Technically, acids and poisons are both

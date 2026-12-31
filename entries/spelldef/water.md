@@ -14,7 +14,7 @@ page = "138"
 kind = "none"
 +++
 
-## Water (spell discriptor)
+## Water
 
 Spells that manipulate water or conjure creatures from water-dominant planes or with the water
 subtype should have the water descriptor.

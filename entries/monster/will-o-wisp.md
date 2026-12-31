@@ -62,7 +62,7 @@ Immune: magic
 
 ::: statblock
 Speed: fly 50 ft. (perfect)
-Melee: [shock](ref/magic-enh/shock) +16 touch (2d8 electricity)
+Melee: shock +16 touch (2d8 electricity)
 :::
 
 ### Statistics
