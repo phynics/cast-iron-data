@@ -38,3 +38,6 @@ neck, face, and limbs and develops into pox-like blisters; and the lymph glands 
 buboes. At its most advanced stage, the blisters grow to the size of grapes or larger, internal
 bleeding creates black patches on the skin, and the victim expectorates blood. Ultimately, a bloody,
 wheezing death occurs. If left untreated, blood veil kills the average human in 7 days.
+
+_The book prints no cure line for this disease. The 2 consecutive saves shown here are the usual
+value for diseases._
