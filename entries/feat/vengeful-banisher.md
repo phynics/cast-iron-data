@@ -20,7 +20,7 @@ benefit = "You gain a +2 bonus on saving throws against spells or effects origin
 
 You've witnessed demons and their madness firsthand, likely in one of the lands detailed in this
 section, or perhaps some other demon-marked region such as the Worldwound or the Abyss. Since then,
-You've sworn to send these wretched fiends back to whence they came, and You've become an expert at
+you've sworn to send these wretched fiends back to whence they came, and you've become an expert at
 rooting out their kind and their servants.\
 **Prerequisites:** You witnessed at least one family member or a close friend being killed by demons
 or demonic cultists, or you have the Hated Foe (barbarian) or An Eye for an Eye (ranger)

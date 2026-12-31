@@ -40,7 +40,7 @@ fun.
 **Ten Proper Names:** Write down 10 names out of thin air - names that have a "mouth feel"
 appropriate to the setting. You've now got your answer when the PCs ask what the name of the
 bartender is, or the name of the river they just crossed, or the magic words that open the portal.
-Nothing makes you look like You've prepared more than a confident answer to the "What's his name"?
+Nothing makes you look like you've prepared more than a confident answer to the "What's his name"?
 question.
 
 **A Basic Flow Chart:** Take a blank piece of paper and draw roughly 10 bubbles on it, scattered

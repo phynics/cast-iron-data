@@ -22,7 +22,7 @@ category = "Campaign"
 a group of freedom fighters that rose to prominence in Kintargo during the Chelish Civil War.
 There's frustratingly little information today about the group, and you suspect that most of what
 was recorded about the Silver Ravens has long since been redacted or destroyed by government agents,
-but You've managed to pick up a tidbit here and there. Most of your knowledge isn't so much about
+but you've managed to pick up a tidbit here and there. Most of your knowledge isn't so much about
 the Silver Ravens specifically, but more about general histories of rebel groups and freedom
 fighters who have fought against oppressive governments throughout history, both in Cheliax and
 beyond.

@@ -18,7 +18,7 @@ category = "Campaign"
 
 **Campaign:** Skull and Shackles
 
-**Flavor:** You've always had a keen eye for the glitter of gold or silver, and You've robbed enough
+**Flavor:** You've always had a keen eye for the glitter of gold or silver, and you've robbed enough
 rich merchants and raided enough ships to have a feel for where the most valuable plunder is hidden.
 
 You found yourself relatively well off when you got your share of your last voyage's plunder, and

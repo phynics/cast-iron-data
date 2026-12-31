@@ -29,5 +29,5 @@ certainly inherited your relative's talents, and are a larger-than-life figure, 
 attention-hound, or a sly manipulator of emotions.
 
 **Benefit:** You gain a +1 trait bonus on [Perform](ref/skill/perform-any) (act) skill checks, and
-the skill is always considered a class skill for you. Furthermore, You've inherited some of your
+the skill is always considered a class skill for you. Furthermore, you've inherited some of your
 relative's funds, and begin play with a nest egg of 300 gp that you can spend however you wish.
