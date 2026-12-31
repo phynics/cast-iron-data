@@ -82,7 +82,7 @@ bronze griffon once again becomes a tiny statuette. Moderate transmutation; **CL
 Wondrous Item, _[animate objects](ref/spell/animate-objects)._
 
 **Coral Hippocampus:** When animated, this figurine of wondrous power acts in all ways like a normal
-[combat-trained](ref/skill/handle-animal) [hippocampus](ref/eq-misc/hippocampus-common). The item
+[combat-trained](ref/skill/handle-animal) [hippocampus](ref/monster/hippocampus). The item
 can be used three times per week for up to 12 hours per use. When 12 hours have passed or when the
 command word is spoken, the coral hippocampus again becomes a tiny statuette. Strong evocation and
 transmutation; **CL** 19th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
@@ -163,7 +163,7 @@ Aura: moderate transmutation; CL: 11th; Craft Wondrous Item, _[animate objects](
 
 **Lapis Camel:** This palm-sized camel figurine is sculpted of lapis lazuli. When you throw the
 lapis camel to the ground and speak the command word, it turns into a dromedary camel. The camel
-acts as a normal [camel](ref/eq-misc/camel) in all respects, except that it obeys your verbal
+acts as a normal [camel](ref/monster/herd-animal-camel) in all respects, except that it obeys your verbal
 commands to the best of its animal-level intelligence. At your command, the camel returns to its
 figurine form. The lapis camel can be used up to 3 times per week for up 8 hours each use. Moderate
 transmutation; **CL** 11th; Craft Wondrous Item, _[animate objects](ref/spell/animate-objects)._
@@ -197,7 +197,7 @@ communicate in Common, and has exceptional olfactory and visual abilities. It ha
 hours. It obeys only its owner. Moderate transmutation; **CL** 11th; Craft Wondrous Item,
 _[animate objects](ref/spell/animate-objects)._
 
-**Pearl Dolphin:** This 2-inch-long pearl figurine turns into a [dolphin](ref/eq-misc/dolphin) on
+**Pearl Dolphin:** This 2-inch-long pearl figurine turns into a [dolphin](ref/monster/dolphin) on
 command (but it retains its composition, which gives it [hardness](ref/umr/hardness) 10). The
 dolphin follows the verbal commands of the creature who spoke the command word and will follow
 commands as a summoned creature. With a second command word, the dolphin will swim to an indicated
@@ -287,6 +287,6 @@ _[animate objects](ref/spell/animate-objects)_, [invisibility](ref/spell/invisib
 ### Construction
 
 ::: statblock
-Requirements: Craft Wondrous Item, additional spells, see text
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [animate objects](ref/spell/animate-objects), additional spells, see text
 Cost: 4,550 gp
 :::
