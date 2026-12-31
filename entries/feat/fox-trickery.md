@@ -16,6 +16,7 @@ kind = "feat"
 feat_types = ["Combat"]
 prerequisites = "Int 13, Combat Expertise, Fox Insight, Fox Style, Improved Dirty Trick."
 prerequisite_feats = ["ref/feat/combat-expertise", "ref/feat/fox-insight", "ref/feat/fox-style", "ref/feat/improved-dirty-trick"]
+benefit = "While using Fox Style, you can perform dirty trick combat maneuvers as attacks of opportunity. If your Intelligence is at least 19, you gain a +4 bonus on dirty trick combat maneuver checks."
 +++
 
 Whenever a foes drops his guard, you can make him suffer with a dirty trick.\
@@ -23,6 +24,6 @@ Whenever a foes drops his guard, you can make him suffer with a dirty trick.\
 [Fox Insight](ref/feat/fox-insight), [Fox Style](ref/feat/fox-style),
 [Improved Dirty Trick](ref/feat/improved-dirty-trick).
 
-While using Fox Style, you can perform [dirty trick](ref/rule/dirty-trick) combat maneuvers as
+**Benefit:** While using Fox Style, you can perform [dirty trick](ref/rule/dirty-trick) combat maneuvers as
 attacks of opportunity. If your Intelligence is at least 19, you gain a +4 bonus on dirty trick
 combat maneuver checks.

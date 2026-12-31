@@ -19,6 +19,7 @@ kind = "feat"
 feat_types = ["Gathlain Court Title"]
 prerequisites = "Fey creature type or Fey Obedience (Count Ranalc), character level 7th, you must have betrayed or deceived in a major fashion a demon with a CR at least 2 higher than your level when you took the feat."
 prerequisite_feats = ["ref/feat/fey-obedience"]
+benefit = "Once per day you can cast glibness as a spell-like ability with a caster level equal to your Hit Dice."
 +++
 
 You've so impressed [the Traitor](ref/faith/count-ranalc) that he's given you a title in his
@@ -27,5 +28,5 @@ court-in-exile - possibly to keep an eye on you.\
 character level 7th, you must have betrayed or deceived in a major fashion a
 [demon](ref/family/demon) with a CR at least 2 higher than your level when you took the feat.
 
-Once per day you can cast [glibness](ref/spell/glibness) as a
+**Benefit:** Once per day you can cast [glibness](ref/spell/glibness) as a
 [spell-like ability](ref/umr/spell-like-abilities) with a caster level equal to your Hit Dice.

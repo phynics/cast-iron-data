@@ -14,12 +14,13 @@ page = "16"
 [fields]
 kind = "feat"
 prerequisites = "Duskwalker."
+benefit = "You gain a fledgling nosoi familiar as per the arcane bond class feature, using your character level as your wizard level. Treat this as either a raven or a whippoorwill familiar (a whippoorwill uses the statistics for a thrush, but grants a +3 bonus to Intimidate instead of Diplomacy). If you have the ability to gain a familiar through other means and you are at least 5th level, the bird is instead treated as a nosoi as though you had taken the Improved Familiar feat. You can have only one familiar."
 +++
 
 Psychopomps have sent a nosoi scribe to record your actions.\
 **Prerequisites:** [Duskwalker](ref/race/duskwalker).
 
-You gain a fledgling nosoi [familiar](ref/ability/familiars) as per the arcane bond class feature,
+**Benefit:** You gain a fledgling nosoi [familiar](ref/ability/familiars) as per the arcane bond class feature,
 using your character level as your wizard level. Treat this as either a
 [raven](ref/monster/familiar-raven) or a whippoorwill familiar (a whippoorwill uses the statistics
 for a [thrush](ref/monster/familiar-thrush), but grants a +3 bonus to Intimidate instead of
