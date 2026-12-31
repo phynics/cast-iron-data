@@ -28,3 +28,5 @@ weapons can have jagged hooks. Projectile weapons can't have jagged hooks, but t
 A weapon with jagged hooks deals additional damage equal to the weapon's critical hit multiplier on
 a confirmed critical hit; this additional damage is added to the final total, and is not multiplied
 by the critical hit multiplier.
+
+See also [Weapon Modifications](ref/rule/weapon-modifications).

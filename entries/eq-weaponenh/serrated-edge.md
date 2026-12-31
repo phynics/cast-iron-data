@@ -31,3 +31,5 @@ gp. When you make an attack with a weapon with a serrated edge, you can take a -
 attack roll. If you do and the attack deals damage, the weapon also inflicts 1 point of
 [bleed](ref/rule/bleed) damage. This bleed stacks with itself (to a maximum equal to the weapon's
 critical multiplier), but does not stack with bleed from other sources.
+
+See also [Weapon Modifications](ref/rule/weapon-modifications).
