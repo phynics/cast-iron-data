@@ -55,7 +55,7 @@ with nearby beggars. In addition to the distraction this provides, the bard can 
 ability (DC 12) if requested to by the character.
 
 **10 TPA, 3 CPA:** Hire an enforcer (any faction-appropriate NPC with a class level equal to half
-the PC's level, LE alignment, max ranks in Intimidate and Skill Focus [Intimidate]) for 1 week to
+the PC's level, LE alignment, max ranks in Intimidate and Skill Focus \[Intimidate\]) for 1 week to
 assist with interrogations and intimidation. The enforcer defends the character if he is threatened,
 but she does not otherwise fight and does not fight to the death.
 
