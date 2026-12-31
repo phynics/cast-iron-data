@@ -20,7 +20,7 @@ kind = "none"
 
 ### Traits
 
-**Gravity** none\
+**Gravity** normal\
 **Time** normal\
 **Realm** immeasurable\
 **Structural** lasting\

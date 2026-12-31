@@ -31,7 +31,7 @@ creature that currently has 201 hit points or more is unaffected.
 |Hit Points|Duration|
 | --- | --- |
 |50 or less|Permanent|
-|51-100|1d1+1 minutes|
+|51-100|1d4+1 minutes|
 |101-200|1d4+1 rounds|
 
 ### Stun (Power)

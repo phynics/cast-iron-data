@@ -112,4 +112,4 @@ local humans speak. Often, they become leaders of unusually large troops of thei
 kin, inhabit strange ruined cities in the jungle or mountains, and conduct raids on villages for
 food and treasure. Some primitive tribes worship these girallons as the agents of evil gods or
 demons, and a few high girallons have been known to work for or even breed with tribal orcs,
-inspiring legends of four-armed "high girallons,"
+inspiring legends of four-armed "white orcs."

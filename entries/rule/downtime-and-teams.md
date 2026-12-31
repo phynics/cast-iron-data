@@ -32,7 +32,7 @@ the authorities, lose confidence, or go into hiding from angry rivals, becoming 
 days. The character who controls the reported team can spend 1 day of downtime attempting to ease
 feelings with a successful Bluff check (DC = 20 + the settlement or black market's Corruption or Law
 modifier, depending on whether the team is in trouble with other criminals or with the law,
-respectively) to reduce the team's exile to 1d6 days. 10
+respectively) to reduce the team's exile to 1d6 days.
 
 Depending on the circumstances, the GM may allow different skill checks to reduce a team's exile - a
 Profession (barrister) check may be useful in freeing a team detained by the local guard, for

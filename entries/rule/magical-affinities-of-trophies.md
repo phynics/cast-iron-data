@@ -65,7 +65,7 @@ magic items that have spells with specific descriptors, as summarized in the tab
 
 |Elemental Type|Material Harvested|Associated Descriptor|
 | --- | --- | --- |
-|[Aether](ref/monster/aether-elemental)|Crystalized memories|[Force](ref/spelldef/force)|
+|[Aether](ref/monster/aether-elemental)|Crystallized memories|[Force](ref/spelldef/force)|
 |[Air](ref/monster/air-elemental)|Fine dust|[Air](ref/spelldef/air)|
 |[Earth](ref/monster/earth-elemental)|Stone fragments|[Earth](ref/spelldef/earth)|
 |[Fire](ref/monster/fire-elemental)|Warm ash|[Fire](ref/spelldef/fire)|

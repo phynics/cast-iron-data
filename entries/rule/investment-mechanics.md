@@ -58,7 +58,7 @@ and the others, making future investments with that group unlikely.
 |Investments|Normal Return|Failed Year|Normal Year|Breakout Year|Breakout Return|
 | --- | --- | --- | --- | --- | --- |
 |Arts: Creative|4%|01-30|31-95|96-00|2d4+1|
-|Arts: Performing|2%|01-35|36-95|96-00|1d6+1|
+|Arts: Performing|2%|01-35|36-95|96-00|2d6+1|
 |Banking|2%|01-10|11-98|99-00|1d4+1|
 |Crafting: Common|1%|01-05|06-95|96-00|1d3+1|
 |Crafting: Magical|5%|01-30|31-95|96-00|1d8+1|
@@ -78,3 +78,6 @@ and the others, making future investments with that group unlikely.
 |Research: Mundane|3%|01-20|21-85|86-00|1d8+1|
 |Stable|1%|01-05|06-98|99-00|1d3+1|
 |Tavern|2%|01-10|11-98|99-00|1d4+1|
+
+Sources differ on the breakout return of a performing arts investment: the book prints 2d6+1, the
+Archives of Nethys 1d6+1.

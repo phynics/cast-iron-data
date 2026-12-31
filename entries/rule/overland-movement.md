@@ -74,8 +74,8 @@ animals.
 
 |Mount (carrying load)/Vehicle/Ship|Per Hour|Per Day|
 | --- | --- | --- |
-|Light horse|5miles|40 miles|
-|Light horse (175-525 lbs.)^[1](ref/rule/overland-movement#footnote-1)^|3-1/2miles|28 miles|
+|Light horse|5 miles|40 miles|
+|Light horse (175-525 lbs.)^[1](ref/rule/overland-movement#footnote-1)^|3-1/2 miles|28 miles|
 |Heavy horse|5 miles|40 miles|
 |Heavy Horse (229-690 lbs.)^[1](ref/rule/overland-movement#footnote-1)^|3-1/2 miles|28 miles|
 |Pony|4 miles|32 miles|

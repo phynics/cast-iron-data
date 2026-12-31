@@ -55,11 +55,12 @@ additional point of mythic power to grant the same ability to an ally touching y
 limit to the number of allies you can affect with this ability. At 9th tier, you can expend one use
 of mythic power to use overland flight.
 
-**Psychic Healing (Su):** Whenever you use your touch treatment class feature, you can expend one
-use of mythic power to grant the touched creature a new saving throw to resist a single harmful
-effect that initially allowed a Fortitude or Will save to resist. The touched creature gains a bonus
-on this saving throw equal to half your mythic tier. If the saving throw is successful, the effect
-ends immediately. You must be at least 3rd tier to select this path ability.
+**Psychic Healing (Su):** You can transmit healing energy through psychic vibrations. Whenever you
+cast a spell of the healing subschool that targets a single creature, you can target any creature to
+which you are connected by a telepathic bond or similar effect, even if that creature is outside the
+spell's normal range. You cannot use this ability to cast such a spell on a creature that is farther
+away from you than 1 mile per mythic tier. You must be at least 6th tier to select this path
+ability.
 
 **Puppet Master (Su):** As a standard action, you can temporarily raise a dead creature within 60
 feet to serve as your puppet for up to a number of rounds equal to your tier or until you end this

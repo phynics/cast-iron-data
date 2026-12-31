@@ -18,5 +18,3 @@ kind = "none"
 
 Transmutation spells change the properties of some creature, thing, or condition.
 [Polymorph](ref/spelldef/polymorph) is a subschool of Transmutation.
-
-Find all Transmutation spells here (785 spells).

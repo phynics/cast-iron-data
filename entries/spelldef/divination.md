@@ -25,5 +25,3 @@ study the same area for multiple rounds, you can often gain additional informati
 descriptive text for the spell.
 
 [Scrying](ref/spelldef/scrying) is a subschool of Divination.
-
-Find all Divination spells here (264 spells).

@@ -19,6 +19,7 @@ kind = "none"
 ::: statblock
 Type: Infestation
 Save: Fortitude DC 41
+Onset: immediate
 Frequency: 1/day
 Effect: Constitution drain 1d4
 Cure: None

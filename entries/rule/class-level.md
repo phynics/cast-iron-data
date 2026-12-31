@@ -85,16 +85,4 @@ class when he reaches adulthood (see [Young Characters](ref/rule/young-character
 
 ### Other Classes
 
-There are no official guidelines for Shifter or Vigilante, nor the hybrid and Occult classes, as
-they were published after this sourcebook. The following are non-official suggestions:
-
-- Shifter has synergy with druid and ranger.
-- Vigilante has synergy with rogue and fighter.
-- Hybrid classes have synergy with their parent classes, and the classes their parents have synergy
-  with.
-- Kineticist has synergy with monk and the occult classes.
-- Medium has synergy with oracle and the occult classes.
-- Mesmerist has synergy with bard and the occult classes.
-- Occultist has synergy with wizard and the occult classes.
-- Psychic has synergy with sorcerer and the occult classes.
-- Spiritualist has synergy with summoner and the occult classes.
+Ultimate Campaign lists no retraining synergies for classes that were published after it.

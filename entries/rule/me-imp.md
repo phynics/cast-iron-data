@@ -65,21 +65,15 @@ with poison.
 
 **Melee** sting (reach 0 ft.) +6 (1d4+5 plus poison)\
 **Attack Spell-Like Abilities** (DC 13 + spell's level) 1/day—suggestion\
-**Attack Options** (DC 13) poison (see below); **CMB** +2
+**Attack Options** (DC 13) poison (type injury, frequency 1/round for 6 rounds, effect 1d2 Dex
+damage, cure 1 save); **CMB** +2
 
 #### Statistics
 
 **Utility Spell-Like Abilities** constant—detect good, detect magic; at will—invisibility (self
 only)\
 **Utility Options** change shape (boar, giant spider, rat, or raven, beast shape I), summon allies
-(imp, 35%) Str -4, **Dex** +3, **Int** +1, **Cha** +2; Acrobatics +10, Bluff +10, Disguise +12, Fly
-+10, Knowledge (arcana) +7, Knowledge (planes) +7, Stealth +10; telepathy 100 ft.\
+(imp, 35%)\
+**Str** -4, **Dex** +3, **Int** +1, **Cha** +2; Acrobatics +10, Bluff +10, Disguise +12, Fly +10,
+Knowledge (arcana) +7, Knowledge (planes) +7, Stealth +10; telepathy 100 ft.\
 **XP** 600; LE outsider (devil, evil, extraplanar, lawful)
-
-**Type:** Poison (Injury)
-
-**Frequency:** 1/minute for 6 minutes
-
-**Effect:** Dexterity damage 1d2
-
-**Cure:** 1 save

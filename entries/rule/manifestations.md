@@ -17,7 +17,8 @@ kind = "none"
 You gain a manifestation of your curse when you first contract a corruption, and gain more at later
 levels. Each manifestation includes both a gift and a stain (though campaign variants can change how
 you acquire these gifts and stains as described in the Variants section below). Many manifestations
-have prerequisites that limit them to characters farther along in their corruptions.
+have prerequisites that limit them to characters farther along in their corruptions. A prerequisite
+marked with an asterisk (\*) is another manifestation in the same section.
 
 Unless stated otherwise, the DC for gifts that allow a saving throw is equal to 10 + 1/2 your
 level + your **manifestation level.** You can have a maximum of nine manifestations.
