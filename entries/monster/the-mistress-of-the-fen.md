@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "mystery-monsters-revisited"
-page = "57"
+page = "56"
 
 [fields]
 kind = "creature"

@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "elemental-masters-handbook"
-page = "23"
+page = "22"
 
 [fields]
 kind = "class_option"

@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "occult-adventures"
-page = "177"
+page = "176"
 
 [fields]
 kind = "spell"

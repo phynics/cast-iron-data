@@ -9,7 +9,7 @@ provenance = [
 ]
 [[sources]]
 publication = "arcane-anthology"
-page = "9"
+page = "8"
 
 [fields]
 kind = "spell"

@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "ultimate-combat"
-page = "245"
+page = "244"
 
 [fields]
 kind = "spell"

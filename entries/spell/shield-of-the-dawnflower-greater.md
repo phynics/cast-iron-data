@@ -15,7 +15,7 @@ access = [
 ]
 [[sources]]
 publication = "inner-sea-gods"
-page = "241"
+page = "240"
 [[sources]]
 publication = "gods-and-magic"
 page = "35"

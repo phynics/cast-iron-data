@@ -14,7 +14,7 @@ publication = "adventurers-guide"
 page = "148"
 [[sources]]
 publication = "seekers-of-secrets"
-page = "51"
+page = "50"
 
 [fields]
 kind = "item"

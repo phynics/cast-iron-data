@@ -12,7 +12,7 @@ relations = [
 ]
 [[sources]]
 publication = "pathfinder-29-mother-of-flies"
-page = "68"
+page = "67"
 
 [fields]
 kind = "spell"
