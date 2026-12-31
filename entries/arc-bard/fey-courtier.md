@@ -34,6 +34,9 @@ trades = [
 ]
 +++
 
+These archetypes are typically only taken by [gathlains](ref/race/gathlain), but members of other
+races, with the GM's permission, can take them as well.
+
 Fey who associate with courts often become bards skilled at navigating the inhuman societies of the
 trackless wilds.
 

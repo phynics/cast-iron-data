@@ -35,6 +35,9 @@ trades = [
 ]
 +++
 
+The following archetypes and class features are available to [vine leshys](ref/race/vine-leshy), as
+well as to other characters with the leshy subtype.
+
 Vine leshys who study the physical and spiritual composition of their own bodies have discovered a
 strange herbal alchemy all their own.
 
