@@ -110,7 +110,7 @@ Shadow. Infused with the essence of that plane, they are more and less than huma
 as middlemen in planar trade and politics. Other than their yellow eyes, their flesh has no color -
 it is either stark white, midnight black, or a shade of gray. On the Material Plane, they conceal
 themselves with heavy clothing or dim light so they can work without prejudice. The name "fetchling"
-is a human word; their own name for their race is kayal, meaning "fetchling"
+is a human word; their own name for their race is kayal, meaning "shadow people."
 
 A fetchling stands 6 feet tall, but is generally lithe and wiry of frame, weighing only 150 pounds.
 Fetchlings live as long as half-elves.

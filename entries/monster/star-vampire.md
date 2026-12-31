@@ -189,4 +189,4 @@ investigators and hapless heroes. The first star vampire noted in print lacked i
 in Robert Bloch's short story, "The Shambler from the Stars," which the author dedicated to H. P.
 Lovecraft-after receiving written permission to put Lovecraft into the story and have a monster eat
 him. Lovecraft returned the favor by having an equally grisly fate await a Bloch-inspired character
-in the short story, "star vampires"
+in the short story, "The Haunter of the Dark."

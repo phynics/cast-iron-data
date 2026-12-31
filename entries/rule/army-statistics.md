@@ -18,8 +18,7 @@ The description of each army is presented in a standard format. Each category of
 explained and defined on the following pages.
 
 **Name:** This is the name of the army. This could be a mercenary company's name, such as "Thokk's
-Bloodragers," a formal regiment number such as "7th Royal Cavalry," or an informal name such as
-"Thokk's Bloodragers,"
+Bloodragers," a formal regiment number such as "7th Royal Cavalry," or an informal name such as "militia from Redstone."
 
 **XP:** This is the XP awarded to the PCs if their army defeats this army, and is the same as an XP
 award for an encounter with a CR equal to the army's ACR (see below).

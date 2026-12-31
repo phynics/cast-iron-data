@@ -95,8 +95,7 @@ penalty to its AC. The frenzy lasts as long as the battle or 1 minute, whichever
 fighting with multiple weapons, and treats claws as primary attacks even when also wielding weapons.
 
 **Speak with Sharks (Su)** A four-armed sahuagin can communicate telepathically with sharks to a
-distance of 150 feet. This communication is limited to simple concepts, such as "come here," "defend
-me," or "come here,"
+distance of 150 feet. This communication is limited to simple concepts, such as "come here," "defend me," or "attack this target."
 
 ### Description
 
