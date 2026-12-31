@@ -38,6 +38,9 @@ alchemical bonus it grants on saving throws or checks or to AC or CMD increases 
 increase as an enhancement bonus. In addition, the user is healed of 1d8+5 points of damage. A vial
 of efficacious medicine can be used up to three times per day.
 
+The book prints a price of 700 gp and a construction cost of 4,500 gp, which do not fit together.
+Organized play uses a price of 7,000 gp.
+
 ### Construction
 
 ::: statblock

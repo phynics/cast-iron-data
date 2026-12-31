@@ -177,7 +177,7 @@ fundamental truth is often what drives a solar to seek out a mortal lover. Since
 upon a mortal is generally frowned upon by other solars, a solar father rarely interacts directly
 with the fate of his lover or child, so as to avoid bringing shame upon himself or his
 responsibilities. Yet such solars still watch over their progeny from afar, and in times of peril,
-they might even be moved to intercede to aid one of their endangered children, albiet in subtle and
+they might even be moved to intercede to aid one of their endangered children, albeit in subtle and
 mysterious ways.
 
 All angels respect the power and wisdom of solars, and though these mightiest of angels usually work

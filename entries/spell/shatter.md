@@ -33,7 +33,7 @@ casting_time = "1 standard action"
 components = "V, S, M/DF (a chip of mica)"
 range = "close (25 ft. + 5 ft./2 levels)"
 effects = [
-  { label = "Area or Target", value = "5-ft.-radius spread; or one solid object or one crystaline creature" },
+  { label = "Area or Target", value = "5-ft.-radius spread; or one solid object or one crystalline creature" },
 ]
 duration = "instantaneous"
 saving_throw = "Will negates (object); Will negates (object) or Fortitude half; see text"
@@ -51,7 +51,7 @@ Range: close (25 ft. + 5 ft./2 levels)
 Duration: instantaneous
 Saving throw: Will negates (object); Will negates (object) or Fortitude half; see text
 Spell resistance: yes
-Area or Target: 5-ft.-radius spread; or one solid object or one crystaline creature
+Area or Target: 5-ft.-radius spread; or one solid object or one crystalline creature
 Descriptors: sonic
 :::
 

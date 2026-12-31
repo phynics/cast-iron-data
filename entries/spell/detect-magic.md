@@ -73,7 +73,7 @@ _2nd Round:_ Number of different magical auras and the power of the most potent 
 _3rd Round:_ The strength and location of each aura. If the items or creatures bearing the auras are
 in line of sight, you can make Knowledge (arcana) skill checks to determine the school of magic
 involved in each. (Make one check per aura: DC 15 + spell level, or 15 + 1/2 caster level for a
-non-spell effect.) If the aura eminates from a magic item, you can attempt to identify its
+non-spell effect.) If the aura emanates from a magic item, you can attempt to identify its
 properties (see [Spellcraft](ref/skill/spellcraft)).
 
 Magical areas, multiple types of magic, or strong local magical emanations may distort or conceal

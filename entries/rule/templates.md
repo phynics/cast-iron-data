@@ -23,7 +23,7 @@ creature's choice and desire to transform. Others, like the [ghost](ref/template
 are the result of an external force acting upon a creature (for example, when a tormented person
 dies and becomes a ghost). Yet in both cases, the template changed a creature well after its birth
 or creation - these types are called "acquired templates," and can be added to a creature at any
-time during its existance.
+time during its existence.
 
 **Inherited Templates:** Some templates, such as the [half-dragon](ref/template/half-dragon) and
 [half-fiend templates](ref/template/half-fiend), are part of a creature from the beginning of its

@@ -26,7 +26,7 @@ title = "Random Planes, Demiplanes, and Portal Descriptions"
 
 ::: entry-link
 target = "ref/rule/pt-2"
-title = "Encounters: Astral, Etheral, and Shadow Planes"
+title = "Encounters: Astral, Ethereal, and Shadow Planes"
 :::
 
 ::: entry-link

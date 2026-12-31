@@ -25,7 +25,7 @@ kind = "none"
 **Subdomains** [Caves](ref/domain/earth), Ferocity, [Insanity](ref/domain/madness), Night,
 [Nightmare](ref/domain/madness), Resolve\
 **Favored Weapon** [Whip](ref/eq-weapon/whip)\
-**Symbol** Tentacle coiled around a disemboided eye
+**Symbol** Tentacle coiled around a disembodied eye
 
 ## Follower Options
 

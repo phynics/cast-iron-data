@@ -120,7 +120,7 @@ the poison may have already caused. If the mustelidal succumbs to a poison that 
 [unconsciousness](ref/misc/unconscious), this ability triggers automatically.
 
 **Reckless Bravura (Ex)** As a swift action when a mustelidal is [flanked](ref/rule/flanking) or
-within the area threated by a creature whose size is at least Huge, the mustelidal can enter a
+within the area threatened by a creature whose size is at least Huge, the mustelidal can enter a
 frenzy, taking a -2 penalty to his AC and gaining a +2 morale bonus on melee attack and damage
 rolls. The mustelidal can leave this state as a free action only after reducing an enemy to 0 hit
 points or fewer or when there are no enemies in the mustelidal's line of sight.

@@ -127,7 +127,7 @@ chance during the golem's creation seem just as important in retaining the creat
 Certainly most who construct flesh golems prefer mindless slaves over free-willed creations, and as
 a result intelligent flesh golems are rare indeed.
 
-### Varient Flesh Golems
+### Variant Flesh Golems {#sec-varient-flesh-golems}
 
 The exact methods of creating a flesh golem frequently differ as a result of knowledge, geography,
 or culture. These variations in the creation process can sometimes result in flesh golems with

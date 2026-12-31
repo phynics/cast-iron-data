@@ -1,7 +1,7 @@
 +++
 id = "ref/misc/summmoning-chamber"
 kind = "rule"
-title = "Summmoning Chamber"
+title = "Summoning Chamber"
 source_ids = ["ultimate-campaign"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "summmoning_chamber", path = "json/misc.json" },
@@ -14,7 +14,7 @@ page = "103"
 kind = "none"
 +++
 
-**Summmoning Chamber**
+**Summoning Chamber**
 
 **Earnings:** Magic +3
 

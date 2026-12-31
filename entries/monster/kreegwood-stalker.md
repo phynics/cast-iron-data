@@ -93,7 +93,7 @@ hunters, and trappers unfortunate enough to cross the ever-shifting borders of t
 territories.
 
 Kreegwood stalkers are potent warriors-capable of dealing catastrophic damage with a single blow-and
-train their increasingly inbred descendents to be brutally effective with oversized weapons.
+train their increasingly inbred descendants to be brutally effective with oversized weapons.
 Kreegwood stalkers like to fell large trees near paths through their forests to redirect travelers
 into ambushes at dead ends, switchbacks, and briars. When bloodied but not defeated, these ogrekin
 fall back into nearby overgrown woods and stalk their prey unseen. They stay ahead of savvy enemies

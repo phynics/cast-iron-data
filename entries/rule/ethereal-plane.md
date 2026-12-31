@@ -21,7 +21,7 @@ colors blur into each other and edges are fuzzy.
 While it is possible to see into the Material Plane from the Ethereal Plane, the latter is usually
 invisible to those on the Material Plane. Normally, creatures on the Ethereal Plane cannot attack
 creatures on the Material Plane, and vice versa. A traveler on the Ethereal Plane is invisible,
-insubstanial, and utterly silent to someone on the Material Plane.
+insubstantial, and utterly silent to someone on the Material Plane.
 
 The Ethereal Plane has the following traits:
 

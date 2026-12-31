@@ -78,9 +78,8 @@ CE. Cards can be randomly selected by rolling 1d6 for the suit, then 1d10 for th
   another weapon or armor of equal or lesser gp value. For example, should a character choose to
   have a +3 longsword (an 18,315 gp value) reforged, he could have it transformed into any one of
   hundreds of items, like a +1 [axiomatic](ref/magic-enh/axiomatic)
-  [scimitar](ref/eq-weapon/scimitar) (also a 18,315 gp value) or
-  [elemental bulwark](ref/magic-armor/elemental-bulwark) chainmail (12,300 gp). Any gp value not
-  spent is lost.
+  [scimitar](ref/eq-weapon/scimitar) (also a 18,315 gp value) or a suit of +3
+  [full plate](ref/eq-armor/full-plate) of silent moves (12,300 gp). Any gp value not spent is lost.
 - **The Bear:** The character gains the [lycanthrope](ref/template/lycanthrope) template, becoming a
   werebear. He is considered a natural lycanthrope, and as such,
   [remove disease](ref/spell/remove-disease) and [heal](ref/spell/heal) have no affect on this

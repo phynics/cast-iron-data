@@ -65,7 +65,7 @@ primitive gains a +1 morale bonus on damage rolls. Furthermore, if that weapon h
 [fragile](ref/misc/fragile) property, once per day, the true primitive can ignore the effects of a
 single natural 1 roll. A trophy fetish can also be attached to a suit of hide or bone armor,
 granting the true primitive a +1 morale bonus on saving throws. Furthermore, if that armor has the
-fragile property, once per day, the true primitive can chose not to have the armor break on the
+fragile property, once per day, the true primitive can choose not to have the armor break on the
 confirmation of a critical hit made against her. Every five levels beyond 3rd, a true primitive can
 use an additional trophy fetish. Multiple trophy fetishes can be attached to the same armor or
 weapon; their effects stack. A trophy fetish can be sundered

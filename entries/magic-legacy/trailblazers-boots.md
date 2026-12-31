@@ -54,7 +54,7 @@ action.
 
 **Reward:** Each morning the wearer can designate one type of terrain from the
 [ranger's](ref/class/ranger) list of [favored terrain](ref/ability/favored-terrain) as his favored
-terrain for the day. While in that terrain, he gains a bonus on initiative checks and Knowledge
+terrain for the day. While in that terrain, he gains a +2 bonus on initiative checks and Knowledge
 (geography), Perception, Stealth, and Survival checks. If he already has the favored terrain class
 feature for the chosen type of terrain, he instead increases his favored terrain bonuses for that
 terrain by 2.

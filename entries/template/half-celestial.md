@@ -52,7 +52,7 @@ creature's land speed (good maneuverability).
 **Spell-Like Abilities:** A half-celestial with an Int or Wis score of 8 or higher has a cumulative
 number of [spell-like abilities](ref/umr/spell-like-abilities) depending on its Hit Dice. Unless
 otherwise noted, an ability is usable once per day. Caster level equals the creature's HD (or the
-caster evel of the base creature's spell-like abilities, whichever is higher).
+caster level of the base creature's spell-like abilities, whichever is higher).
 
 |HD|Abilities|
 | --- | --- |

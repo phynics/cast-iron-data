@@ -47,5 +47,5 @@ title = "Object Possession"
 
 ::: entry-link
 target = "ref/rule/possesed-locations"
-title = "Possesed Locations"
+title = "Possessed Locations"
 :::

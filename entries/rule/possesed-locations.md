@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/possesed-locations"
 kind = "rule"
-title = "Possesed Locations"
+title = "Possessed Locations"
 source_ids = ["pathfinder-28-the-infernal-syndrome"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "possesed_locations", path = "json/rules_campaign_types08.json" },
@@ -19,7 +19,7 @@ corrupt or assault a number of targets. Fiends possessing places generally choos
 welcoming of evil, or mundane sites with little worry for matters otherworldly. A fiend possess a
 distinct, roughly spherical space based on its Hit Dice. This location might be as simple as a
 single room in a building, or an entire castle. An imp spy might possess the town's well, while a
-maralith might influence an entire demon-tainted grove. While in possession of a location, a fiend
+marilith might influence an entire demon-tainted grove. While in possession of a location, a fiend
 can perform a small number of actions, usually in the interest of finding a suitable creature for
 bodily possession. Some fiends possess their lairs as a way to maintain awareness throughout an area
 and more easily enslave interlopers and minions.

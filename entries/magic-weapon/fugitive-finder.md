@@ -31,7 +31,7 @@ Price: 12,655 gp
 Weight: 4 lbs.
 :::
 
-This human-[bane](ref/magic-enh/bane) [light crossbow](ref/eq-weapon/light-crossbow) has a
+This +1 human-[bane](ref/magic-enh/bane) [light crossbow](ref/eq-weapon/light-crossbow) has a
 gold-colored metal lath and a keyhole-shaped slot for the bolt to rest in. The wielder gains a
 +10-foot enhancement bonus to his base speed. The church of [Abadar](ref/faith/abadar) typically
 commissions fugitive finders to aid officials in chasing down and capturing escaped criminals, but

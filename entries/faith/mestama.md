@@ -37,7 +37,7 @@ kind = "none"
 ## Demonic/Fiendish Obedience
 
 > Perform an act of cruelty upon a nonbeliever of Mestama after spending an hour observing the
-> nonbeliever, preferably from a vantage unknown by the vicitm. This act must, at the very least,
+> nonbeliever, preferably from a vantage unknown by the victim. This act must, at the very least,
 > incite the victim to tears or anger. Gain a +4 profane bonus on saves against illusions.
 
 ### Boons: [Demonic Obedience](ref/feat/demonic-obedience)

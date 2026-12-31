@@ -26,7 +26,7 @@ levels = [
   { class = "Warpriest", level = 3 },
 ]
 casting_time = "1 standard action"
-components = "V, S, M (healing herb, alchemical remady, or potion of a healing spell worth at least 50 gp)"
+components = "V, S, M (healing herb, alchemical remedy, or potion of a healing spell worth at least 50 gp)"
 range = "touch"
 effects = [
   { label = "Target", value = "one living creature touched" },
@@ -43,7 +43,7 @@ School: conjuration
 Level: 2: Alchemist, Investigator\
 3: Cleric, Oracle, Warpriest
 Casting time: 1 standard action
-Components: V, S, M (healing herb, alchemical remady, or potion of a healing spell worth at least 50 gp)
+Components: V, S, M (healing herb, alchemical remedy, or potion of a healing spell worth at least 50 gp)
 Range: touch
 Duration: instantaneous
 Saving throw: Will half (harmless)
