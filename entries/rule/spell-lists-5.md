@@ -115,7 +115,7 @@ kind = "none"
 
 |CR Band|Primary Spells|Secondary Spells|
 | --- | --- | --- |
-|0-3|[Alarm](ref/spell/alarm), [erase](ref/spell/erase)|[Arcane mark](ref/spell/arcane-mark), [magic circle against chaos/evil/good/law](ref/spell/magic-circle-against-chaos-evil-good-law)|
+|0-3|[Alarm](ref/spell/alarm), [erase](ref/spell/erase)|[Arcane mark](ref/spell/arcane-mark), [protection from chaos/evil/good/law](ref/spell/protection-from-chaos-evil-good-law)|
 |4-7|[Arcane lock](ref/spell/arcane-lock), [glyph of warding](ref/spell/glyph-of-warding)|[Dispel magic](ref/spell/dispel-magic), [symbol of mirroring](ref/spell/symbol-of-mirroring)|
 |8-11|[Lesser planar binding](ref/spell/planar-binding-lesser), [symbol of pain](ref/spell/symbol-of-pain)|[Explosive runes](ref/spell/explosive-runes), [symbol of slowing](ref/spell/symbol-of-slowing)|
 |12-15|[Symbol of stunning](ref/spell/symbol-of-stunning), [symbol of weakness](ref/spell/symbol-of-weakness)|[glyph of warding, greater](ref/spell/glyph-of-warding-greater), [symbol of fear](ref/spell/symbol-of-fear)|
