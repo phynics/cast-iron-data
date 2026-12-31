@@ -29,6 +29,14 @@ of the Torrent only), [Irorans](ref/faith/irori)\
 **Enemies:** Duergar\
 **Rivals:** none
 
+### Earning Affiliation
+
+**Example Affiliation Encounter:** Earning affiliation with the Rivethun is simple for those already
+steeped in the spiritual world - shamans and spiritualists, in particular, need only contact an
+agent of the Rivethun and convince the agent of their sincere interest in pursuing the group's
+beliefs and teachings with a successful DC 15 Diplomacy or Knowledge (religion) check. Other
+characters can do the same, but the DC for the check rises to 20.
+
 ### Associated Concepts
 
 **Prestige Classes:** [Rivethun Emissary](ref/pclass/rivethun-emissary)

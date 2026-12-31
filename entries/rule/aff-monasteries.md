@@ -28,6 +28,17 @@ Inner Sea's finest martial artists\
 **Enemies:** Arclords of Nex, asuras, rakshasas\
 **Rivals:** none
 
+### Earning Affiliation
+
+**Example Affiliation Encounter:** Earning affiliation with the Houses of Perfection requires more
+than merely studying their techniques. The houses seek potential rather than established skill, and
+so are less impressed by demonstrations of power than they are by demonstrations of passion for
+learning. A character who takes a level in monk, brawler, or any of the six classes presented in
+Pathfinder RPG Occult Adventures and travels to Jalmeray or seeks out a representative of one of the
+houses is generally granted affiliation automatically - other characters need to impress a
+representative of the Houses of Perfection by performing specific quests (subject to GM
+adjudication).
+
 ### Associated Concepts
 
 **Prestige Classes:** [Student of Perfection](ref/pclass/student-of-perfection)

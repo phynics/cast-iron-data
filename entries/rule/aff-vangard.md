@@ -32,6 +32,26 @@ enemies of Andoran, House Thrune, [Norgorberites](ref/faith/norgorber),
 **Rivals:** none\
 **Also See:** [Eagle Knights (faction)](ref/rule/f-vangard)
 
+### Earning Affiliation
+
+**Example Affiliation Encounter:** Before earning affiliation with a faction of the Eagle Knights, a
+prospective ally must first demonstrate his loyalty and patriotism to Andoran. The prospective
+affiliate must then perform one of the following tasks, depending on the faction he wishes to
+affiliate with.
+
+**Golden Legion:** Protect a number of Andoren citizens equal to your class level in a single
+encounter against an aggressor, be it enemy invaders or a rampaging monster. The protection must be
+provided in a public venue, and you must proclaim your allegiance to the Eagle Knights at the end.
+
+**Gray Corsairs:** Deliver a number of freed slaves equal to your class level to a Gray Corsair ship
+or safe house.
+
+**Steel Falcons:** Provide shelter in hostile territory for a Steel Falcon agent or group for a
+number of days equal to your level.
+
+**Twilight Talons:** Escort a Twilight Talon operative whose mission has been compromised out of
+enemy lands, perhaps including a successful jailbreak or other escape scenario.
+
 ### Associated Concepts
 
 **Prestige Classes:** [Golden Legionnaire](ref/pclass/golden-legionnaire),

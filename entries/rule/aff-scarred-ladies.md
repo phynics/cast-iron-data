@@ -27,6 +27,20 @@ recover from Ileosa's evil (Scarlet Rose)\
 **Enemies:** rival Gray Maidens, Silver Ravens (Erinyes Company); rival Gray Maidens (Scarlet Rose)\
 **Rivals:** rival Gray Maiden factions
 
+### Earning Affiliation
+
+**Example Affiliation Encounter:** While a character could well seek the approval of an established
+Gray Maiden mercenary company to become affiliated with the group, anyone who has undergone personal
+trauma, whether physical or mental, only to have come out the other side stronger and more resolute,
+has the proper mindset to take advantage of Gray Maiden options. A character who endures the effects
+of at least 4 points of ability score drain or toils under the effects of any mind-control effect
+(such as [charm person](ref/spell/charm-person), [dominate person](ref/spell/dominate-person), or
+[geas/quest](ref/spell/geas-quest)) for at least a month certainly has not matched the torment
+actual Gray Maidens suffered during their brutal and extensive indoctrination - but this suffering,
+combined with an interest in pursuing the goals of a Gray Maiden faction, is typically enough to
+allow access to the options in this chapter. Alternately, any character who takes the [Gray Maiden
+Initiate](ref/feat/gray-maiden-initiate) feat is automatically affiliated with the Gray Maidens.
+
 ### Associated Concepts
 
 **Prestige Classes:** [Sanguine Angel](ref/pclass/sanguine-angel) (Sisterhood)

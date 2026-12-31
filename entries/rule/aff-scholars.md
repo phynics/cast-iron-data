@@ -29,6 +29,19 @@ Osirion, and Sargava; [Cyphermages](ref/rule/aff-i-tradition); [Magaambya](ref/r
 [Red Mantis](ref/rule/aff-assassins), Technic League\
 **Rivals:** Aspis Consortium
 
+### Earning Affiliation
+
+**Example Affiliation Encounter:** Most seek affiliation with the Pathfinders via submission of a
+field report. Such a report must be detailed and concise, and it must also feature information of
+interest to the Pathfinders. Any adventure in which a character gains an unusual magic item, learns
+of an ancient secret, or explores an unmapped or deadly region is of interest to the Pathfinders.
+The field report must be well written, and the character submitting the report must succeed at a DC
+20 Craft (writing), Knowledge (any), Linguistics, or Profession (scribe) check to succeed at
+presenting the report in a way that catches the Society's attention enough to earn affiliation. At
+the GM's discretion, a particularly unusual discovery or the donation of an item of interest (such
+as information on a missing or dead Pathfinder, or the donation of an ioun stone) can supersede the
+need for a successful skill check.
+
 ### Associated Concepts
 
 **Prestige Classes:** [Pathfinder Delver](ref/pclass/pathfinder-delver),

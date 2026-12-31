@@ -29,6 +29,23 @@ government, [Sarenites](ref/faith/sarenrae), [Shelynites](ref/faith/shelyn)\
 [Lamashtans](ref/faith/lamashtu)\
 **Rivals:** none
 
+### Earning Affiliation
+
+The Lantern Bearers have little patience for those who are selfish or evil, and are quick to cut
+ties with anyone who betrays their cause by exhibiting such traits.
+
+**Example Affiliation Encounter:** A character who seeks affiliation with the Lantern Bearers must
+first make contact with one of their agents. In Kyonin, locating such an agent is possible with a
+single DC 20 Diplomacy check to gather information, but elsewhere the check's DC may be higher or it
+may even be impossible, at the GM's adjudication. Once contact is made, the hopeful affiliate must
+meet with the Lantern Bearers for an interview. This interview is relatively short, and the
+questions posed are designed to reveal to the Lantern Bearers the personality and history of the
+applicant. All applicants must agree to scrutiny under [detect evil](ref/spell/detect-evil) and
+[zone of truth](ref/spell/zone-of-truth), but as long as they are truly eager to aid the Lantern
+Bearers, affiliation is nearly always granted. Of course, affiliation is just as readily taken away
+if word of cruelty, betrayal of Lantern Bearer ideals, or willing association with demonic agencies
+comes to light.
+
 ### Associated Concepts
 
 **Prestige Classes:** [Lantern Bearer](ref/pclass/lantern-bearer)

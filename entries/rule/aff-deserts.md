@@ -29,6 +29,16 @@ various empyreal lords\
 qlippoth, raiders, Taldor\
 **Rivals:** none
 
+### Earning Affiliation
+
+**Example Affiliation Encounter:** Mastery of horse riding is certain to impress the Al-Zabriti, yet
+simply riding into one of their camps and performing stunts smacks of arrogance. Instead, someone
+eager to earn affiliation with the Al-Zabriti might hear about an upcoming, high-profile horse race.
+The GM can run this race as a [chase](ref/rule/chases) (Pathfinder RPG GameMastery Guide 232),
+focusing on the following checks as chase obstacles: Handle Animal, Knowledge (nature), Ride,
+Survival, ranged attack rolls while mounted, and a mount's Acrobatics check. Whether or not the PC
+needs to win the race or merely take part to earn affiliation with the Al-Zabriti is up to the GM.
+
 ### Associated Concepts
 
 **Prestige Classes:** [Asavir](ref/pclass/asavir)
