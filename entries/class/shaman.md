@@ -323,7 +323,7 @@ means to focus the power of the spirits she venerates.
 
 **Class:** shaman
 
-**Modifies or Replaces:** Spirit; Spirit Animal; Class Skills; Spirit Abilities
+**Modifies or Replaces:** Spirit; Spirit Animal; Class Skills; Spirit Abilities; Hexes
 
 **Description:** Deep shamans are tied to spirits from the depths.
 
@@ -398,7 +398,7 @@ fortune in the name of these spirits.
 
 **Class:** shaman
 
-**Modifies or Replaces:** Spirit Animal; Wandering Spirit; Wandering Hex
+**Modifies or Replaces:** Class Skills; Spirit Animal; Wandering Spirit; Wandering Hex
 
 **Description:** A speaker for the past is a shaman who specifically serves as the voice for spirits
 from her people's history.
@@ -458,7 +458,7 @@ and beyond.
 |[Animist](ref/arc-shaman/animist)|||||X|||X|X|X|X|X|||||X|||||
 |[Benefactor](ref/arc-shaman/benefactor)||||X|||||||||X|||||||||
 |[Crystal Tender](ref/arc-shaman/crystal-tender)||||||||X||||X||||X|||X|||
-|[Deep Shaman](ref/arc-shaman/deep-shaman)||X||||||||||||X|X|X||||||
+|[Deep Shaman](ref/arc-shaman/deep-shaman)||X||X||||||||||X|X|X||||||
 |[Draconic Shaman](ref/arc-shaman/draconic-shaman)||||||X|||X|||||X||X|X|||||
 |[Grasping Vine](ref/arc-shaman/grasping-vine)|||||X|||X||||||||X|X|||||
 |[Name-Keeper](ref/arc-shaman/name-keeper)||X||||||||||||||X|X|X|X|||
@@ -466,7 +466,7 @@ and beyond.
 |[Possessed Shaman](ref/arc-shaman/possessed-shaman)|||||X||X||||||||||X|||||
 |[Primal Warden](ref/arc-shaman/primal-warden)||||||X||X||X||||||X|X|||||
 |[Serendipity Shaman](ref/arc-shaman/serendipity-shaman)|||||||||||||||||X|||||
-|[Speaker for the Past](ref/arc-shaman/speaker-for-the-past)||||||||||||||||X||X|X|||
+|[Speaker for the Past](ref/arc-shaman/speaker-for-the-past)||X||||||||||||||X||X|X|||
 |[Spirit Warden](ref/arc-shaman/spirit-warden)||X|||X||||X||||||||X|||||
 |[True Silvered Throne](ref/arc-shaman/true-silvered-throne)||X||||||X||||||||X||X|X|||
 |[Unsworn Shaman](ref/arc-shaman/unsworn-shaman)||||X||||||||||X||X|X|X|X|||

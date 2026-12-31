@@ -446,7 +446,7 @@ leshy eidolon.
 
 **Class:** summoner
 
-**Modifies or Replaces:** Summon Monster I; Shield Ally; Bond Senses
+**Modifies or Replaces:** Eidolon; Summon Monster I; Shield Ally; Bond Senses
 
 **Description:** The master summoner sacrifices the power of his eidolon in favor of summoning a
 plethora of otherworldly creatures to aid him.
@@ -455,7 +455,7 @@ plethora of otherworldly creatures to aid him.
 
 **Class:** summoner
 
-**Modifies or Replaces:** Eidolon; Summon Monster; Spells
+**Modifies or Replaces:** Alignment; Eidolon; Summon Monster; Spells
 
 **Description:** A morphic savant is an agent of change who draws power from the Abyss, Elysium, or
 the Maelstrom to fulfill whatever goals strike his fancy.
@@ -533,8 +533,8 @@ extraplanar beings they summon, bringing familiar and fateful characters to life
 
 **Class:** summoner
 
-**Modifies or Replaces:** Eidolon; Life Link; Shield Ally; Maker's Call; Transposition; Greater
-Shield Ally; Merge Forms
+**Modifies or Replaces:** Eidolon; Life Link; Bond Senses; Shield Ally; Maker's Call; Transposition;
+Greater Shield Ally; Life Bond; Merge Forms
 
 **Description:** Rather than summon an eidolon to serve by his side, the synthesist fuses his
 eidolon's essence to his own.
@@ -552,7 +552,7 @@ appear identical save for any obvious differences, such as evolutions or equipme
 
 **Class:** summoner
 
-**Modifies or Replaces:** Eidolon; Summon Monster; Spells
+**Modifies or Replaces:** Alignment; Eidolon; Summon Monster; Spells
 
 **Description:** Unwavering conduits work to keep everything ordered and regimented, drawing on
 power from the Eternal City of Axis, Heaven, or Hell to enforce whichever laws the summoner finds
@@ -562,7 +562,7 @@ paramount.
 
 **Class:** summoner
 
-**Modifies or Replaces:** Summon Monster; Eidolon
+**Modifies or Replaces:** Spellcasting; Summon Monster; Eidolon
 
 **Description:** (Half-Elf Only) The wild caller calls eidolons that take more natural and savage
 forms and summons from nature rather than the Great Beyond.
@@ -578,30 +578,30 @@ eidolon with a plant body.
 
 ### Archetypes by Feature
 
-|Archetype|Aspect|Greater Aspect|Bond Senses|Class Skills|Eidolon|Life Bond|Life Link|Maker's Call|Merge Forms|Share Spells|Shield Ally|Greater Shield Ally|Spellcasting|Summon Monster|Transposition|Twin Eidolon|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Blood God Disciple](ref/arc-summoner/blood-god-disciple)||||||||||||||X|||
-|[Blood Summoner](ref/arc-summoner/blood-summoner)||||X|||||X||X|X|||X||
-|[Broodmaster](ref/arc-summoner/broodmaster)|||||X|X|X||X||||||||
-|[Counter-Summoner](ref/arc-summoner/counter-summoner)|X|X|X|||||||||||X|||
-|[Evolutionist](ref/arc-summoner/evolutionist)||||||||X||||X|||X||
-|[First Worlder](ref/arc-summoner/first-worlder)|||||X|||||||||X|||
-|[God Caller](ref/arc-summoner/god-caller)|X|X||X|||X||||||||X|X|
-|[Leshy Caller](ref/arc-summoner/leshy-caller)|||||X|||||||||X|||
-|[Master Summoner](ref/arc-summoner/master-summoner)|||X||||||||X|||X|||
-|[Morphic Savant](ref/arc-summoner/morphic-savant)|||||X||||||||X|X|||
-|[Naturalist](ref/arc-summoner/naturalist)|X|X||||X|||||X|X||X|||
-|[Pyroclast](ref/arc-summoner/pyroclast)|||||X|||X|||||X||X||
-|[Shadow Caller](ref/arc-summoner/shadow-caller)||||X|X|||||||||X|||
-|[Shaitan Binder](ref/arc-summoner/shaitan-binder)|X|X||||||||X|X|X||||X|
-|[Spirit Summoner](ref/arc-summoner/spirit-summoner)|X||||X|||X|X|||||X|X||
-|[Storm Caller](ref/arc-summoner/storm-caller)|||||X|||X|||X|X||X|X||
-|[Story Summoner](ref/arc-summoner/story-summoner)|||X||X||||||||||X||
-|[Synthesist](ref/arc-summoner/synthesist)|||||X||X|X|X||X|X|||X||
-|[Twinned Summoner](ref/arc-summoner/twinned-summoner)||||||||X|X||X|X|||X||
-|[Unwavering Conduit](ref/arc-summoner/unwavering-conduit)|||||X||||||||X|X|||
-|[Wild Caller (ARG)](ref/arc-summoner/wild-caller-arg)|||||X|||||||||X|||
-|[Wild Caller (HotW)](ref/arc-summoner/wild-caller-hotw)|X|X|||X|||||||||X|||
+|Archetype|Alignment|Aspect|Greater Aspect|Bond Senses|Class Skills|Eidolon|Life Bond|Life Link|Maker's Call|Merge Forms|Share Spells|Shield Ally|Greater Shield Ally|Spellcasting|Summon Monster|Transposition|Twin Eidolon|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Blood God Disciple](ref/arc-summoner/blood-god-disciple)|||||||||||||||X|||
+|[Blood Summoner](ref/arc-summoner/blood-summoner)|||||X|||||X||X|X|||X||
+|[Broodmaster](ref/arc-summoner/broodmaster)||||||X|X|X||X||||||||
+|[Counter-Summoner](ref/arc-summoner/counter-summoner)||X|X|X|||||||||||X|||
+|[Evolutionist](ref/arc-summoner/evolutionist)|||||||||X||||X|||X||
+|[First Worlder](ref/arc-summoner/first-worlder)||||||X|||||||||X|||
+|[God Caller](ref/arc-summoner/god-caller)||X|X||X|||X||||||||X|X|
+|[Leshy Caller](ref/arc-summoner/leshy-caller)||||||X|||||||||X|||
+|[Master Summoner](ref/arc-summoner/master-summoner)||||X||X||||||X|||X|||
+|[Morphic Savant](ref/arc-summoner/morphic-savant)|X|||||X||||||||X|X|||
+|[Naturalist](ref/arc-summoner/naturalist)||X|X||||X|||||X|X||X|||
+|[Pyroclast](ref/arc-summoner/pyroclast)||||||X|||X|||||X||X||
+|[Shadow Caller](ref/arc-summoner/shadow-caller)|||||X|X|||||||||X|||
+|[Shaitan Binder](ref/arc-summoner/shaitan-binder)||X|X||||||||X|X|X||||X|
+|[Spirit Summoner](ref/arc-summoner/spirit-summoner)||X||||X|||X|X|||||X|X||
+|[Storm Caller](ref/arc-summoner/storm-caller)||||||X|||X|||X|X||X|X||
+|[Story Summoner](ref/arc-summoner/story-summoner)||||X||X||||||||||X||
+|[Synthesist](ref/arc-summoner/synthesist)||||X||X|X|X|X|X||X|X|||X||
+|[Twinned Summoner](ref/arc-summoner/twinned-summoner)|||||||||X|X||X|X|||X||
+|[Unwavering Conduit](ref/arc-summoner/unwavering-conduit)|X|||||X||||||||X|X|||
+|[Wild Caller (ARG)](ref/arc-summoner/wild-caller-arg)||||||X||||||||X|X|||
+|[Wild Caller (HotW)](ref/arc-summoner/wild-caller-hotw)||X|X|||X|||||||||X|||
 
 ### Favored Class Bonuses
 

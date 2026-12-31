@@ -251,7 +251,7 @@ desire.
 **Class:** swashbuckler
 
 **Modifies or Replaces:** Panache; Opportune Parry and Riposte; Precise Strike; Swashbuckler
-Initiative; Swashbuckler Weapon Training; Swashbuckler Weapon Mastery
+Initiative; Swashbuckler Weapon Training; Swashbuckler Weapon Mastery; Superior Feint Deed
 
 **Description:** Arrow champions combine a swashbuckler's agile style of combat with mastery over
 the bow
@@ -271,7 +271,7 @@ whimsy and capricious goodness across the planes.
 **Class:** swashbuckler
 
 **Modifies or Replaces:** Opportune Parry and Riposte; Nimble; Menacing Swordplay; Superior Feint;
-Bleeding Wound
+Bleeding Wound; 4th-level Bonus Feats
 
 **Description:** Coursers move with grace and ease, racing across rooftops, dashing up walls, and
 clearing vast gaps between buildings.
@@ -280,8 +280,8 @@ clearing vast gaps between buildings.
 
 **Class:** swashbuckler
 
-**Modifies or Replaces:** Class Skills; Bonus Feat; Swashbuckler Initiative; Menacing Swordplay;
-Bleeding Wound
+**Modifies or Replaces:** Class Skills; Charmed Life; Bonus Feat; Swashbuckler Initiative; Menacing
+Swordplay; Bleeding Wound
 
 **Description:** Not known for their flashy entrances or for standing out in a crowd, a daring
 infiltrator uses stealth, disguise, and ruthless guile to pursue her goals.
@@ -310,7 +310,8 @@ from a distance.
 
 **Class:** swashbuckler
 
-**Modifies or Replaces:** Bonus Feats; 1st, 7th, 15th-level Deeds; Charmed Life; Nimble; Kip-up
+**Modifies or Replaces:** Panache; Bonus Feats; 1st, 7th, 15th-level Deeds; Charmed Life; Nimble;
+Kip-up
 
 **Description:** Instead of parrying attacks against her, a guiding blade redirects her enemies' ire
 away from her allies, interfering with enemies who attack her allies, whether that attack comes by
@@ -453,13 +454,13 @@ the comforts of an urban lifestyle.
 
 |Archetype|Alignment|Armor Proficiency|Bleeding Wound|Bonus Feats|4th-level Bonus Feat|Charmed Life|Class Skills|Deadly Stab|1st, 7th, 15th-level Deeds|Derring-Do|Dizzying Defense|Dodging Panache|Kip-Up|Menacing Swordplay|Nimble|Opportune Parry and Riposte|Panache|Perfect Thrust|Precise Strike|Subtle Blade|Superior Feint|Swashbuckler Finesse|Swashbuckler Initiative|Swashbuckler Weapon Training|Swashbuckler Weapon Mastery|Swashbuckler's Edge|Swashbuckler's Grace|Targeted Strike|Weapon Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Arrow Champion](ref/arc-swashbuckler/arrow-champion)||||||||||||||||X|X||X||||X|X|X|||||
+|[Arrow Champion](ref/arc-swashbuckler/arrow-champion)||||||||||||||||X|X||X||X||X|X|X|||||
 |[Azatariel](ref/arc-swashbuckler/azatariel)|X||X|X||X||||||||X|X||||X|||||||||X||
-|[Courser](ref/arc-swashbuckler/courser)|||X|||||||||||X|X|X|||||X|||||||||
-|[Daring Infiltrator](ref/arc-swashbuckler/daring-infiltrator)|||X|X|||X|||||||X|||||||||X|||||||
+|[Courser](ref/arc-swashbuckler/courser)|||X||X|||||||||X|X|X|||||X|||||||||
+|[Daring Infiltrator](ref/arc-swashbuckler/daring-infiltrator)|||X|X||X|X|||||||X|||||||||X|||||||
 |[Dashing Thief](ref/arc-swashbuckler/dashing-thief)||||X|||X|||X|X|||X|||X|||||||||X||||
 |[Flying Blade](ref/arc-swashbuckler/flying-blade)|||X|||||||||X|X|X|||X|X||||||X|X|||X||
-|[Guiding Blade](ref/arc-swashbuckler/guiding-blade)||||X||X|||X||||X||X|||||||||||||||
+|[Guiding Blade](ref/arc-swashbuckler/guiding-blade)||||X||X|||X||||X||X||X|||||||||||||
 |[Inspired Blade](ref/arc-swashbuckler/inspired-blade)|||X||||||||||||||X|||||X||X|X|||||
 |[Mouser](ref/arc-swashbuckler/mouser)|||X|||||||||||X||X||||||||||||X||
 |[Musketeer](ref/arc-swashbuckler/musketeer)||||||||||||X||||||||||X|||||||X|

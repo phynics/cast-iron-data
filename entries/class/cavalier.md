@@ -352,7 +352,7 @@ desire.
 
 **Class:** cavalier
 
-**Modifies or Replaces:** Mount; Expert Trainer
+**Modifies or Replaces:** Weapon and Armor Proficiency; Mount; Expert Trainer
 
 **Description:** Where some cavaliers are simply skilled with horses or well-trained knights, the
 beast rider spends his life in constant pursuit of the most perfect mount, forming bonds with
@@ -438,8 +438,8 @@ using ancient weapon arts combined with modern equipment.
 
 **Class:** cavalier
 
-**Modifies or Replaces:** Mount; Tactician; Expert Trainer; Banner; Greater Tactician; Greater
-Banner; Master Tactician
+**Modifies or Replaces:** Mount; Tactician; Cavalier's Charge; Expert Trainer; Banner; Greater
+Tactician; Greater Banner; Master Tactician
 
 **Description:** While many cavaliers dream of riding a dragon into battle, drakeriders come to
 learn that the reality involves far more effort than they had expected.
@@ -448,7 +448,8 @@ learn that the reality involves far more effort than they had expected.
 
 **Class:** cavalier
 
-**Modifies or Replaces:** Tactician; Banner; Greater Tactician; Greater Banner; Supreme Charge
+**Modifies or Replaces:** Weapon and Armor Proficiency; Tactician; Banner; Greater Tactician;
+Greater Banner; Supreme Charge
 
 **Description:** Some cavaliers focus more on speed and mobility than they do on the raw power of
 the mounted charge.
@@ -486,7 +487,7 @@ tactician in times of war and a noble governor during times of peace.
 
 **Class:** cavalier
 
-**Modifies or Replaces:** Order; Banner; Greater Banner
+**Modifies or Replaces:** Alignment; Order; Banner; Greater Banner
 
 **Description:** Gallants embody the virtues of honor, generosity, and civility. Their personal
 symbol serves as an inspiration to others in a courtly setting as much as on a battlefield.
@@ -495,7 +496,8 @@ symbol serves as an inspiration to others in a courtly setting as much as on a b
 
 **Class:** cavalier
 
-**Modifies or Replaces:** Tactician; Greater Tactician; Master Tactician; Supreme Charge
+**Modifies or Replaces:** Tactician; Bonus Feats; Greater Tactician; Master Tactician; Supreme
+Charge
 
 **Description:** The gendarme cares less for the finer points of tactical precision than he does for
 the exhilaration of the charge: the rush of wind through the visor of his helmet, the feel of his
@@ -552,9 +554,9 @@ First World - protecting travelers and acting as their honor guard.
 
 **Class:** cavalier
 
-**Modifies or Replaces:** Weapon/Armor Proficiency; Challenge; Mount; Tactician; Greater Tactician;
-Master Tactician; Cavalier's Charge; Expert Trainer; Banner; Bonus Feats; Mighty Charge; Greater
-Banner; Supreme Charge
+**Modifies or Replaces:** Class Skills; Weapon/Armor Proficiency; Challenge; Mount; Tactician;
+Greater Tactician; Master Tactician; Cavalier's Charge; Expert Trainer; Banner; Bonus Feats; Mighty
+Charge; Greater Banner; Supreme Charge
 
 **Description:** Huntmasters train the beasts favored by lordly castes into swift and deadly
 trackers.
@@ -573,8 +575,7 @@ with their speed and cunning.
 
 **Class:** cavalier
 
-**Modifies or Replaces:** Tactician; Expert Trainer; Banner; Greater Tactician; Demanding Challenge;
-Greater Tactician
+**Modifies or Replaces:** Tactician; Expert Trainer; Banner; Greater Tactician; Demanding Challenge
 
 **Description:** The cavaliers known as knights of Arnisant revere the famous general who was
 crucial in the defeat of the Whispering Tyrant, the powerful wizard-king. Knights of Arnisant call
@@ -594,7 +595,7 @@ battlefield can grant advantages that only overwhelming numbers of allies can ec
 
 **Class:** cavalier
 
-**Modifies or Replaces:** Mount; Expert Trainer
+**Modifies or Replaces:** Weapon and Armor Proficiency; Mount; Expert Trainer
 
 **Description:** Some cavaliers are entrusted by their masters with the care and use of expensive
 and powerful oddities - firearms.
@@ -673,7 +674,7 @@ brightly over the battlefield, rallying their troops to victory.
 
 **Class:** cavalier
 
-**Modifies or Replaces:** Expert Trainer; Greater Banner; 18th-level Bonus Feat
+**Modifies or Replaces:** Tactician; Expert Trainer; Greater Banner; 18th-level Bonus Feat
 
 **Description:** Some cavaliers make a lifelong mission out of their exceptional ability to direct
 troops on the battlefield, combining tactical insight with a preternatural skill at improving the
@@ -683,8 +684,8 @@ teamwork of their allies in order to win the day.
 
 **Class:** cavalier
 
-**Modifies or Replaces:** Expert Trainer; Tactician; Banner; Greater Tactician; Greater Banner;
-Master Tactician; Bonus Feats; Cavalier's Charge
+**Modifies or Replaces:** Mount; Expert Trainer; Tactician; Banner; Greater Tactician; Greater
+Banner; Master Tactician; Bonus Feats; Cavalier's Charge
 
 **Description:** Some vine leshys' spirits are vibrant enough to project this animus beyond their
 own bodies
@@ -711,45 +712,45 @@ hippocampus-riding Sea Cavalry of Absalom.
 
 ### Archetypes by Feature
 
-|Archetype|Armor Proficiency|Banner|Greater Banner|Bonus Feats|6th-level Bonus Feat|18th-level Bonus Feat|Cavalier's Charge|Mighty Charge|Supreme Charge|Challenge|Demanding Challenge|Class Skills|Expert Trainer|Mount|Order|2nd-level Order Ability|Tactician|Greater Tactician|Master Tactician|Weapon Proficiency|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Beast Rider](ref/arc-cavalier/beast-rider)|||||||||||||X|X|||||||
-|[Castellan](ref/arc-cavalier/castellan)|||||||X|X|X||X||X|X|||||||
-|[Charger](ref/arc-cavalier/charger)|X||||||X|X||||X|X|X||||||X|
-|[Circuit Judge](ref/arc-cavalier/circuit-judge)||||||||||X|X||||||X|X|X||
-|[Constable](ref/arc-cavalier/constable)||X|X||||X|X|X|||X|X|X|||||||
-|[Courtly Knight](ref/arc-cavalier/courtly-knight)|||||||||||||||||X|X|X||
-|[Daring Champion](ref/arc-cavalier/daring-champion)|X||||||X|X|X||||X|X||||||X|
-|[Daring General](ref/arc-cavalier/daring-general)||||X|||||X||X||||||||||
-|[Disciple of the Pike](ref/arc-cavalier/disciple-of-the-pike)||X|X||||X|X|X||||X|X|||||||
-|[Drakerider](ref/arc-cavalier/drakerider)||X|X||||||||||X|X|||X|X|X||
-|[Emissary](ref/arc-cavalier/emissary)||X|X||||||X||||||||X|X|||
-|[Esquire](ref/arc-cavalier/esquire)||X|||||X|X|X||||X|X|||||||
-|[Fell Rider](ref/arc-cavalier/fell-rider)||X|X||||X|X|X||||X|X|||||||
-|[First Mother's Fang](ref/arc-cavalier/first-mothers-fang)||||||||||||X||X|X|||||X|
-|[Gallant](ref/arc-cavalier/gallant)||X|X||||||||||||X||||||
-|[Gendarme](ref/arc-cavalier/gendarme)|||||||||X||||||||X|X|X||
-|[Ghost Rider](ref/arc-cavalier/ghost-rider)||X|X||||X|X|||||X|X|||X|X|X||
-|[Green Knight](ref/arc-cavalier/green-knight)||X|X||||X|X|X||||X|X|X||X|X|X||
-|[Herald Squire](ref/arc-cavalier/herald-squire)|||||||X|||||||||X|X||||
-|[Honor Guard](ref/arc-cavalier/honor-guard)|||||||X|X||X|X||||||||||
-|[Hooded Knight](ref/arc-cavalier/hooded-knight)||||||||||||X||X|||X|X|X||
-|[Huntmaster](ref/arc-cavalier/huntmaster)|X|X|X|X|||X|X|X|X|||X|X|||X|X|X|X|
-|[Hussar](ref/arc-cavalier/hussar)|X|X|X|X||||||||X|||||X|X|X||
-|[Knight of Arnisant](ref/arc-cavalier/knight-of-arnisant)||X|||||||||X||X||||X|X|||
-|[Luring Cavalier](ref/arc-cavalier/luring-cavalier)|||||||X|X|X|X|X||||||||||
-|[Musketeer](ref/arc-cavalier/musketeer)|||||||||||||X|X|||||||
-|[Oceanrider](ref/arc-cavalier/oceanrider)|X||||||||||||X|X|||||||
-|[Qabarat Outrider](ref/arc-cavalier/qabarat-outrider)|X|X|X||||||||||||||X|X|X||
-|[Qadiran Horselord](ref/arc-cavalier/qadiran-horselord)|X||||X||X|||||||X|||X|X|X|X|
-|[Saurian Champion](ref/arc-cavalier/saurian-champion)|X|X|X|||||||X||X||X|X||X|X|X|X|
-|[Sister-in-Arms](ref/arc-cavalier/sister-in-arms)|||||||X|X|X|X|||X|X|X||||||
-|[Spellscar Drifter](ref/arc-cavalier/spellscar-drifter)|X|X||X|||X|X|X||X||||||X|X|X|X|
-|[Standard Bearer](ref/arc-cavalier/standard-bearer)||X||||||X|X|||||X|||||||
-|[Strategist](ref/arc-cavalier/strategist)|||X|||X|||||||X||||||||
-|[Verdivant](ref/arc-cavalier/verdivant)||X|X|X|||X||||||X||||X|X|X||
-|[Vermin Tamer](ref/arc-cavalier/vermin-tamer)|||||||||||X||X|X|||||||
-|[Wave Rider](ref/arc-cavalier/wave-rider)|X|||||||||||||X||||||X|
+|Archetype|Alignment|Armor Proficiency|Banner|Greater Banner|Bonus Feats|6th-level Bonus Feat|18th-level Bonus Feat|Cavalier's Charge|Mighty Charge|Supreme Charge|Challenge|Demanding Challenge|Class Skills|Expert Trainer|Mount|Order|2nd-level Order Ability|Tactician|Greater Tactician|Master Tactician|Weapon Proficiency|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Beast Rider](ref/arc-cavalier/beast-rider)||X||||||||||||X|X||||||X|
+|[Castellan](ref/arc-cavalier/castellan)||||||||X|X|X||X||X|X|||||||
+|[Charger](ref/arc-cavalier/charger)||X||||||X|X||||X|X|X||||||X|
+|[Circuit Judge](ref/arc-cavalier/circuit-judge)|||||||||||X|X||||||X|X|X||
+|[Constable](ref/arc-cavalier/constable)|||X|X||||X|X|X|||X|X|X|||||||
+|[Courtly Knight](ref/arc-cavalier/courtly-knight)||||||||||||||||||X|X|X||
+|[Daring Champion](ref/arc-cavalier/daring-champion)||X||||||X|X|X||||X|X||||||X|
+|[Daring General](ref/arc-cavalier/daring-general)|||||X|||||X||X||||||||||
+|[Disciple of the Pike](ref/arc-cavalier/disciple-of-the-pike)|||X|X||||X|X|X||||X|X|||||||
+|[Drakerider](ref/arc-cavalier/drakerider)|||X|X||||X||||||X|X|||X|X|X||
+|[Emissary](ref/arc-cavalier/emissary)||X|X|X||||||X||||||||X|X||X|
+|[Esquire](ref/arc-cavalier/esquire)|||X|||||X|X|X||||X|X|||||||
+|[Fell Rider](ref/arc-cavalier/fell-rider)|||X|X||||X|X|X||||X|X|||||||
+|[First Mother's Fang](ref/arc-cavalier/first-mothers-fang)|||||||||||||X||X|X|||||X|
+|[Gallant](ref/arc-cavalier/gallant)|X||X|X||||||||||||X||||||
+|[Gendarme](ref/arc-cavalier/gendarme)|||||X|||||X||||||||X|X|X||
+|[Ghost Rider](ref/arc-cavalier/ghost-rider)|||X|X||||X|X|||||X|X|||X|X|X||
+|[Green Knight](ref/arc-cavalier/green-knight)|||X|X||||X|X|X||||X|X|X||X|X|X||
+|[Herald Squire](ref/arc-cavalier/herald-squire)||||||||X|||||||||X|X||||
+|[Honor Guard](ref/arc-cavalier/honor-guard)||||||||X|X||X|X||||||||||
+|[Hooded Knight](ref/arc-cavalier/hooded-knight)|||||||||||||X||X|||X|X|X||
+|[Huntmaster](ref/arc-cavalier/huntmaster)||X|X|X|X|||X|X|X|X||X|X|X|||X|X|X|X|
+|[Hussar](ref/arc-cavalier/hussar)||X|X|X|X||||||||X|||||X|X|X||
+|[Knight of Arnisant](ref/arc-cavalier/knight-of-arnisant)|||X|||||||||X||X||||X|X|||
+|[Luring Cavalier](ref/arc-cavalier/luring-cavalier)||||||||X|X|X|X|X||||||||||
+|[Musketeer](ref/arc-cavalier/musketeer)||X||||||||||||X|X||||||X|
+|[Oceanrider](ref/arc-cavalier/oceanrider)||X||||||||||||X|X|||||||
+|[Qabarat Outrider](ref/arc-cavalier/qabarat-outrider)||X|X|X||||||||||||||X|X|X||
+|[Qadiran Horselord](ref/arc-cavalier/qadiran-horselord)||X||||X||X|||||||X|||X|X|X|X|
+|[Saurian Champion](ref/arc-cavalier/saurian-champion)||X|X|X|||||||X||X||X|X||X|X|X|X|
+|[Sister-in-Arms](ref/arc-cavalier/sister-in-arms)||||||||X|X|X|X|||X|X|X||||||
+|[Spellscar Drifter](ref/arc-cavalier/spellscar-drifter)||X|X||X|||X|X|X||X||||||X|X|X|X|
+|[Standard Bearer](ref/arc-cavalier/standard-bearer)|||X||||||X|X|||||X|||||||
+|[Strategist](ref/arc-cavalier/strategist)||||X|||X|||||||X||||X||||
+|[Verdivant](ref/arc-cavalier/verdivant)|||X|X|X|||X||||||X|X|||X|X|X||
+|[Vermin Tamer](ref/arc-cavalier/vermin-tamer)||||||||||||X||X|X|||||||
+|[Wave Rider](ref/arc-cavalier/wave-rider)||X|||||||||||||X||||||X|
 
 ### Favored Class Bonuses
 

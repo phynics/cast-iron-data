@@ -444,8 +444,9 @@ crimes and uncover evidence.
 
 **Class:** investigator
 
-**Modifies or Replaces:** Weapon and Armor Proficiency; Alchemy; Trapfinding; Trap Sense; Poison
-Resistance; Poison Immunity; Studied Combat; Studied Strike; Swift Alchemy
+**Modifies or Replaces:** Weapon and Armor Proficiency; Alchemy; Trapfinding; Poison Lore;
+Investigator Talents; Trap Sense; Poison Resistance; Poison Immunity; Studied Combat; Studied
+Strike; Swift Alchemy
 
 **Description:** Gravediggers pursue long buried mysteries, figuratively and literally digging up
 the truth and finding answers to secrets only moldering corpses and dry bones can tell.
@@ -595,7 +596,7 @@ mysteries both ordinary and supernatural.
 
 **Class:** investigator
 
-**Modifies or Replaces:** Inspiration; Alchemy; Poison Lore
+**Modifies or Replaces:** Inspiration; Alchemy; Poison Lore; Investigator Talents
 
 **Description:** Dabblers in arcane magic and masters of stealth and guile, questioners are
 investigators who often find themselves mucking about in cases for less-than-savory clientele or
@@ -616,7 +617,7 @@ experimental chemicals and magic.
 
 **Class:** investigator
 
-**Modifies or Replaces:** Alignment; Inspiration; Trapfinding; Trap Sense; Swift Alchemy; 11th,
+**Modifies or Replaces:** Alignment; Inspiration; Trapfinding; Trap Sense; Swift Alchemy; 7th, 11th,
 17th-level Investigator Talents
 
 **Description:** Ruthless agents are often called upon for their skills at extracting information by
@@ -693,8 +694,8 @@ they could become disruptive.
 
 **Class:** investigator
 
-**Modifies or Replaces:** Alchemy; Trapfinding; 3rd-level Investigator Talent; Keen Recollection;
-Trap Sense
+**Modifies or Replaces:** Alchemy; Trapfinding; Poison Lore; 3rd-level Investigator Talent; Keen
+Recollection; Trap Sense
 
 **Description:** A toxin codexer meticulously seeks out new poisons and catalogs their effects, both
 those that are harmful and those that are potentially beneficial.
@@ -714,7 +715,7 @@ those that are harmful and those that are potentially beneficial.
 |[Empiricist](ref/arc-investigator/empiricist)||||||||||||||||X|X|||||X|||X||
 |[Engineer](ref/arc-investigator/engineer)||||||||||||||||X|X||||||X|X|||
 |[Forensic Physician](ref/arc-investigator/forensic-physician)||||X||X|X||||||||||||||||X|X|||
-|[Gravedigger](ref/arc-investigator/gravedigger)|X||||||||||||||||X|X|X|X||X|X|X||X|
+|[Gravedigger](ref/arc-investigator/gravedigger)|X||||X|||||||||||X|X|X|X|X||X|X|X||X|
 |[Guardian of Immortality](ref/arc-investigator/guardian-of-immortality)||||||||X|||X|||||X|X|X|||||||||
 |[Hallucinist](ref/arc-investigator/hallucinist)||||||X|X|X|X|X||X|||X|X|X|X|X||||X|X|||
 |[Holomog Demolitionist](ref/arc-investigator/holomog-demolitionist)||||||X|||X|||||||X|X|||X|||||||
@@ -729,9 +730,9 @@ those that are harmful and those that are potentially beneficial.
 |[Portal Seeker](ref/arc-investigator/portal-seeker)||||||||||||||||X|X|X||X|||X||||
 |[Profiler](ref/arc-investigator/profiler)||||||||X||||||||X|X|X||||X|X|X|||
 |[Psychic Detective](ref/arc-investigator/psychic-detective)|X||X||X|X||||||||||X|X|X||||X|||||
-|[Questioner](ref/arc-investigator/questioner)|X|||X||||||||||||X|||||||||||
+|[Questioner](ref/arc-investigator/questioner)|X|||X|X|||||||||||X|||||||||||
 |[Reckless Epicurean](ref/arc-investigator/reckless-epicurean)|||||||X||||X||||||X|X|||||X||||
-|[Ruthless Agent](ref/arc-investigator/ruthless-agent)||X||X||||||X|||X|||||||||X|X|X|||
+|[Ruthless Agent](ref/arc-investigator/ruthless-agent)||X||X||||X||X|||X|||||||||X|X|X|||
 |[Scavenger](ref/arc-investigator/scavenger)|X|||X||||||||||||X|X|X|||||||||
 |[Skeptic](ref/arc-investigator/skeptic)||||||||X|||||||||X|||||X|X||||
 |[Sleuth](ref/arc-investigator/sleuth)|X|||||||||||||||||||||X|||||
@@ -739,7 +740,7 @@ those that are harmful and those that are potentially beneficial.
 |[Star Watcher](ref/arc-investigator/star-watcher)|X|||||||||||||||||||||X|X|X||X|
 |[Steel Hound](ref/arc-investigator/steel-hound)||||||||||||||||X||||||X||||X|
 |[Tekritanin Arbiter](ref/arc-investigator/tekritanin-arbiter)||||||||||||||||X|X||||||X|X|||
-|[Toxin Codexer](ref/arc-investigator/toxin-codexer)|X|||||X|||||||||X||||||||X|X|||
+|[Toxin Codexer](ref/arc-investigator/toxin-codexer)|X|||||X|||||||||X|X|||||||X|X|||
 
 ### Favored Class Bonuses
 

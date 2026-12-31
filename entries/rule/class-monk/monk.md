@@ -437,7 +437,7 @@ the silent eternity of stone, mastering these dual mysteries and combining them 
 
 **Class:** monk
 
-**Modifies or Replaces:** Bonus Feats; Stunning Fist; Ki Pool; Purity of Body
+**Modifies or Replaces:** Alignment; Bonus Feats; Stunning Fist; Ki Pool; Purity of Body
 
 **Description:** Once part of the Sisterhood of Eiseth, the Sisterhood of the Golden Erinyes is an
 order of female monks dedicated to emulating the painful strikes of the barbed devil, leaving
@@ -490,8 +490,8 @@ influence others, and escape injury.
 
 **Class:** monk
 
-**Modifies or Replaces:** Monk's AC; Bonus Feats; Evasion; Ki Pool; High Jump; Fast Movement; Slow
-Fall; Improved Evasion; Tongue of the Sun and Moon; Perfect Self
+**Modifies or Replaces:** Monk's AC; AC Bonus; Bonus Feats; Evasion; Ki Pool; High Jump; Fast
+Movement; Slow Fall; Improved Evasion; Tongue of the Sun and Moon; Perfect Self
 
 **Description:** (Hobgoblin Only) Through discipline and training, an ironskin monk hardens his body
 to withstand punishing blows.
@@ -549,9 +549,9 @@ damage-dealing strikes.
 
 **Class:** monk
 
-**Modifies or Replaces:** Still Mind; Slow Fall; Ki Pool; Purity of Body; Diamond Body; Perfect
-Self; Wholeness of Body; Timeless Body; Tongue of Sun and Moon; Abundant Step; Diamond Soul; Empty
-Body
+**Modifies or Replaces:** Alignment; Still Mind; Slow Fall; Ki Pool; Purity of Body; Diamond Body;
+Quivering Palm; Perfect Self; Wholeness of Body; Timeless Body; Tongue of Sun and Moon; Abundant
+Step; Diamond Soul; Empty Body
 
 **Description:** The martial artist pursues a mastery of pure martial arts without the monastic
 traditions. He is a master of form, but lacks the ability to harness his ki.
@@ -580,7 +580,8 @@ the world.
 
 **Class:** monk
 
-**Modifies or Replaces:** Monk Weapon Proficiencies; Still Mind; Purity of Body; Diamond Body
+**Modifies or Replaces:** Monk Weapon Proficiencies; Flurry of Blows; Still Mind; Purity of Body;
+Diamond Body
 
 **Description:** The monk of the empty hand eschews normal weapons in favor of whatever is lying
 around - rocks, chair legs, flagons of ale, even a simple quill pen all become deadly weapons in the
@@ -607,8 +608,8 @@ creatures - even other monks - can hope to match.
 
 **Class:** monk
 
-**Modifies or Replaces:** Stunning Fist; Abundant Step; Quivering Palm; Tongue of the Sun and the
-Moon
+**Modifies or Replaces:** Class Skills; Stunning Fist; Abundant Step; Quivering Palm; Tongue of the
+Sun and the Moon
 
 **Description:** While a monk of the lotus realizes that combat cannot always be avoided - and is
 more than capable in a fight - he understands that all creatures are connected, and to harm another
@@ -700,7 +701,8 @@ even blast opponents with supernatural energy.
 
 **Class:** monk
 
-**Modifies or Replaces:** Class Skills; 1st, 2nd, 6th, 10th-level Bonus Feat; Ki Pool
+**Modifies or Replaces:** Class Skills; Flurry of Blows; 1st, 2nd, 6th, 10th-level Bonus Feat; Ki
+Pool
 
 **Description:** Sage counselors are ascetics and mystics who leave the confines of the monastery
 walls to advise secular people about spiritual truths and to seek knowledge of the outside world.
@@ -730,8 +732,8 @@ flesh helps to achieve enlightenment and acquire disturbing powers.
 
 **Class:** monk
 
-**Modifies or Replaces:** Flurry of Blows; Fast Movement; Improved Evasion; Evasion; 2nd, 6th, 12th,
-18th-level Bonus Feats
+**Modifies or Replaces:** Class Skills; Flurry of Blows; Fast Movement; Improved Evasion; Evasion;
+2nd, 6th, 10th, 14th-level Bonus Feats
 
 **Description:** The sensei is a revered teacher who imparts lessons on the oneness of mind, body,
 and spirit, along with occasional correction that is subtle and swift.
@@ -769,9 +771,9 @@ of Body; Quivering Palm; Empty Body
 
 **Class:** monk
 
-**Modifies or Replaces:** Weapon/Armor Proficiency; Stunning Fist; Fast Movement; Increased Unarmed
-Damage; Slow Fall; Abundant Step; Purity of Body; Diamond Body; Quivering Palm; Timeless Body;
-Tongue of Sun and Moon
+**Modifies or Replaces:** Class Skills; Weapon/Armor Proficiency; Stunning Fist; Fast Movement;
+Increased Unarmed Damage; Slow Fall; Abundant Step; Purity of Body; Diamond Body; Quivering Palm;
+Timeless Body; Tongue of Sun and Moon
 
 **Description:** The sohei are masters of the horse and the hunt.
 
@@ -904,72 +906,73 @@ lightness of step.
 
 **Class:** monk
 
-**Modifies or Replaces:** Stunning Fist; Ki Pool; Evasion; Maneuver Training; Still Mind; Purity of
-Body; Improved Evasion; Diamond Body; Tongue of the Sun and the Moon
+**Modifies or Replaces:** Weapon and Armor Proficiency; Flurry of Blows; Bonus Feats; Stunning Fist;
+Ki Pool; Evasion; Maneuver Training; Still Mind; Purity of Body; Improved Evasion; Diamond Body;
+Tongue of the Sun and the Moon
 
 **Description:** The zen archer takes a weapon most other monks eschew and seeks perfection in the
 pull of a taut bowstring, the flex of a bow's limbs, and the flight of an arrow fired true.
 
 ### Archetypes by Feature
 
-|Archetype|Abundant Step|Alignment|Armor Proficiency|Bonus Feats|1st-level Bonus Feat|2nd-level Bonus Feat|6th-level Bonus Feat|10th-level Bonus Feat|12th-level Bonus Feat|14th-level Bonus Feat|18th-level Bonus Feat|Class Skills|Diamond Body|Diamond Soul|Empty Body|Evasion|Improved Evasion|Fast Movement|Flurry of Blows|High Jump|Key Ability Score|Ki Pool|Maneuver Training|Monk's AC|Perfect Self|Purity of Body|Quivering Palm|Slow Fall|Still Mind|Stunning Fist|Timeless Body|Tongue of the Sun and Moon|Unarmed Strike|Weapon Proficiency|Wholeness of Body|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Black Asp](ref/arc-monk/black-asp)|||||||||||||||||||||||||||||X|X||||X||
-|[Brazen Disciple](ref/arc-monk/brazen-disciple)|X||||X||X|||||X|||||||||||||X||||X|||||X||
-|[Disciple of Wholeness](ref/arc-monk/disciple-of-wholeness)|||||||||||||X|X||||||||X||||X||||||||X||
-|[Drunken Master](ref/arc-monk/drunken-master)|||||||||||||X|X|X|||||||||||X|||X|||||X||
-|[Elemental Monk](ref/arc-monk/elemental-monk)||X||X|||||||||X|||X||||||X||||X||||X||||X||
-|[Far Strike Monk](ref/arc-monk/far-strike-monk)|||X|X|||||||||X||||||X|||||||X|||X|X||||X||
-|[Flowing Monk](ref/arc-monk/flowing-monk)||||||X|||||||X|||||X||||||||X|X|||X||||X||
-|[Gray Disciple](ref/arc-monk/gray-disciple)|X||||||X||||||||X|||||X|||||||X|X|X|||X||X|X|
-|[Hamatulatsu Master](ref/arc-monk/hamatulatsu-master)||||X||||||||||||||||||X||||X||||X||||X||
-|[Harrow Warden](ref/arc-monk/harrow-warden)|||X||||||||||X||||X||||||||||X|||X||||X||
-|[Hellcat](ref/arc-monk/hellcat)||X||X||||||||X|X|||X|X|X||||X||||X||X|X|X||||X|X|
-|[Hungry Ghost Monk](ref/arc-monk/hungry-ghost-monk)|||||||||||||X|X||||||||||||X||||X||||X|X|
-|[Invested Regent](ref/arc-monk/invested-regent)|||||X|||||||||||||||||||||||||||||X||
-|[Ironskin Monk](ref/arc-monk/ironskin-monk)||||X||||||||||||X|X|X||X||X||X|X|||X||||X||X||
-|[Karmic Monk](ref/arc-monk/karmic-monk)||X||||||||||X|||||X|||||X|||X|||X|X|X||||X||
-|[Kata Master](ref/arc-monk/kata-master)||||||||||||||||||||||X|||||X||X|X||||X|X|
-|[Ki Mystic](ref/arc-monk/ki-mystic)|||||||||||||X|X|X|||||||||||X|||X|||||X||
-|[Lifting Hand](ref/arc-monk/lifting-hand)|X|||X||||||||||||||||||||||||||X||||X||
-|[Maneuver Master](ref/arc-monk/maneuver-master)|||||||||||||X||||||X|||||||X|X|X|X|||||X||
-|[Martial Artist](ref/arc-monk/martial-artist)|X||||||||||||X|X|X|||||||X|||X|X||X|X||X|X||X|X|
-|[Master of Many Styles](ref/arc-monk/master-of-many-styles)||||X|||||||||||||||X||||||X|||||||||X||
-|[Menhir Guardian](ref/arc-monk/menhir-guardian)||X|X||||||||||||||||X|X||X|||||X|||X|||X|X||
-|[Monk of the Empty Hand](ref/arc-monk/monk-of-the-empty-hand)|||||||||||||X|||||||||||||X|||X|||||X||
-|[Monk of the Four Winds](ref/arc-monk/monk-of-the-four-winds)|X||||||||||||||||||||||||X|||||X|X|||X||
-|[Monk of the Healing Hand](ref/arc-monk/monk-of-the-healing-hand)|||||||||||||X||||||||||||X||X|||||||X|X|
-|[Monk of the Lotus](ref/arc-monk/monk-of-the-lotus)|X||||||||||||||||||||||||||X|||X||X||X||
-|[Monk of the Mantis](ref/arc-monk/monk-of-the-mantis)||||||X|X|X||X|X||X|X|||||||||||||X|||||||X|X|
-|[Monk of the Sacred Mountain](ref/arc-monk/monk-of-the-sacred-mountain)||||||||||||||||X|X|||X||||||||X||||X||X||
-|[Monk of the Seven Forms](ref/arc-monk/monk-of-the-seven-forms)|X|||X|||||||||||||||||||X||||X|||X||||X||
-|[Nimble Guardian](ref/arc-monk/nimble-guardian)||||||||||||||||X|X|||||||||X|||X|||||X|X|
-|[Nornkith](ref/arc-monk/nornkith)|||||X|||X||||||X|X||||||X||||X|X|X|||X||||X||
-|[Ouat](ref/arc-monk/ouat)||||||||||||||||||||||||||||||X||||X|X|
-|[Perfect Scholar](ref/arc-monk/perfect-scholar)||||||||||||X|||||||||||||X|||X|X|||X||X||
-|[Qinggong Monk](ref/arc-monk/qinggong-monk)|X||||||||||||X|X|X|||||X|||||X||X|X|||X|X||X|X|
-|[Sage Counselor](ref/arc-monk/sage-counselor)|||||X|X|X|X||||X||||||||||X||||||||||||X||
-|[Scaled Fist](ref/arc-monk/scaled-fist)||||X|||||||||||||||||||X||||X||X|||||X||
-|[Scarred Monk](ref/arc-monk/scarred-monk)|X||||||||||||||X|||||X||X||||||||||||X|X|
-|[Sensei](ref/arc-monk/sensei)||||||X|X||X||X|||||X|X|X|X|||||||||||||||X||
-|[Serpent-Fire Adept](ref/arc-monk/serpent-fire-adept)|||||X|X|X|X||X|X|X||||||||X||||||||X||X||||X|X|
-|[Sin Monk](ref/arc-monk/sin-monk)|X||||||||||||||X|||||X||X|||X|||||||||X|X|
-|[Softstrike Monk](ref/arc-monk/softstrike-monk)|||||||X|X|||||||X||||||||||||X||||||X|X|X|
-|[Sohei](ref/arc-monk/sohei)|X||X||||||||||X|||||X||||||||X|X|X||X|X|X|X|X||
-|[Soul Shepherd](ref/arc-monk/soul-shepherd)|X|||||||||||||||X|X||||||||||X|||X||||X||
-|[Spirit Master](ref/arc-monk/spirit-master)|||||||||||||||X||||||||X||X|X|X||X|||||X|X|
-|[Student of Stone](ref/arc-monk/student-of-stone)|X|||X||||||||||||X|X|X||X||||||||||||||X||
-|[Terra-Cotta Monk](ref/arc-monk/terra-cotta-monk)|X|||||||||||X|||X|X|X|||X|||||||X|||||||X||
-|[Tetori](ref/arc-monk/tetori)|X|||X||||||||||X|X||X||X|X||||||||X|||X|X||X||
-|[Treetop Monk](ref/arc-monk/treetop-monk)|X|||||||||||||||||||||||||X|||X|||||X||
-|[Underfoot Adept](ref/arc-monk/underfoot-adept)|||||X|||||||||||||||X||||||||||X||||X||
-|[Wanderer](ref/arc-monk/wanderer)|X||||X|||||||X||X||||||X||||||||X|X|||||X|X|
-|[Wasteland Meditant](ref/arc-monk/wasteland-meditant)||||||||||||||||X|X||||||||||X|X||X||||X||
-|[Water Dancer](ref/arc-monk/water-dancer)|X||||X|X|X|X||X|X|||||X|X||X||||||||X|X||X|||X|X||
-|[Weapon Adept](ref/arc-monk/weapon-adept)||||||||||||||||X|X||||||||X|||||X|X|||X||
-|[Wildcat](ref/arc-monk/wildcat)|X|||||||||||||X|X||X|||X||X||||||X|X|||||X||
-|[Windstep Master](ref/arc-monk/windstep-master)||||||||||||||||||||||X||||||X||X||||X||
-|[Zen Archer](ref/arc-monk/zen-archer)|||||||||||||X|||X|X||||||X|||X|||X|X||X||X||
+|Archetype|Abundant Step|AC Bonus|Alignment|Armor Proficiency|Bonus Feats|1st-level Bonus Feat|2nd-level Bonus Feat|6th-level Bonus Feat|10th-level Bonus Feat|12th-level Bonus Feat|14th-level Bonus Feat|18th-level Bonus Feat|Class Skills|Diamond Body|Diamond Soul|Empty Body|Evasion|Improved Evasion|Fast Movement|Flurry of Blows|High Jump|Key Ability Score|Ki Pool|Maneuver Training|Monk's AC|Perfect Self|Purity of Body|Quivering Palm|Slow Fall|Still Mind|Stunning Fist|Timeless Body|Tongue of the Sun and Moon|Unarmed Strike|Weapon Proficiency|Wholeness of Body|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Black Asp](ref/arc-monk/black-asp)||||||||||||||||||||||||||||||X|X||||||
+|[Brazen Disciple](ref/arc-monk/brazen-disciple)|X|||||X||X|||||X|||||||||||||X||||X|||||||
+|[Disciple of Wholeness](ref/arc-monk/disciple-of-wholeness)||||||||||||||X|X||||||||X||||X||||||||||
+|[Drunken Master](ref/arc-monk/drunken-master)||||||||||||||X|X|X|||||||||||X|||X|||||||
+|[Elemental Monk](ref/arc-monk/elemental-monk)|||X||X|||||||||X|||X||||||X||||X||||X||||||
+|[Far Strike Monk](ref/arc-monk/far-strike-monk)||||X|X|||||||||X||||||X|||||||X|||X|X||||X||
+|[Flowing Monk](ref/arc-monk/flowing-monk)|||||||X|||||||X|||||X||||||||X|X|||X||||||
+|[Gray Disciple](ref/arc-monk/gray-disciple)|X|||||||X||||||||X|||||X|||||||X|X|X|||X|||X|
+|[Hamatulatsu Master](ref/arc-monk/hamatulatsu-master)|||X||X||||||||||||||||||X||||X||||X||||||
+|[Harrow Warden](ref/arc-monk/harrow-warden)||||X||||||||||X||||X||||||||||X|||X||||X||
+|[Hellcat](ref/arc-monk/hellcat)|||X||X||||||||X|X|||X|X|X||||X||||X||X|X|X||||X|X|
+|[Hungry Ghost Monk](ref/arc-monk/hungry-ghost-monk)||||||||||||||X|X||||||||||||X||||X|||||X|
+|[Invested Regent](ref/arc-monk/invested-regent)||||||X|||||||||||||||||||||||||||||||
+|[Ironskin Monk](ref/arc-monk/ironskin-monk)||X|||X||||||||||||X|X|X||X||X||X|X|||X||||X||||
+|[Karmic Monk](ref/arc-monk/karmic-monk)|||X||||||||||X|||||X|||||X|||X|||X|X|X||||||
+|[Kata Master](ref/arc-monk/kata-master)|||||||||||||||||||||||X|||||X||X|X|||||X|
+|[Ki Mystic](ref/arc-monk/ki-mystic)||||||||||||||X|X|X|||||||||||X|||X|||||||
+|[Lifting Hand](ref/arc-monk/lifting-hand)|X||||X||||||||||||||||||||||||||X||||||
+|[Maneuver Master](ref/arc-monk/maneuver-master)||||||||||||||X||||||X|||||||X|X|X|X|||||||
+|[Martial Artist](ref/arc-monk/martial-artist)|X||X|||||||||||X|X|X|||||||X|||X|X|X|X|X||X|X|||X|
+|[Master of Many Styles](ref/arc-monk/master-of-many-styles)|||||X|||||||||||||||X||||||X|||||||||||
+|[Menhir Guardian](ref/arc-monk/menhir-guardian)|||X|X||||||||||||||||X|X||X|||||X|||X|||X|X||
+|[Monk of the Empty Hand](ref/arc-monk/monk-of-the-empty-hand)||||||||||||||X||||||X|||||||X|||X|||||X||
+|[Monk of the Four Winds](ref/arc-monk/monk-of-the-four-winds)|X|||||||||||||||||||||||||X|||||X|X|||||
+|[Monk of the Healing Hand](ref/arc-monk/monk-of-the-healing-hand)||||||||||||||X||||||||||||X||X||||||||X|
+|[Monk of the Lotus](ref/arc-monk/monk-of-the-lotus)|X||||||||||||X|||||||||||||||X|||X||X||||
+|[Monk of the Mantis](ref/arc-monk/monk-of-the-mantis)|||||||X|X|X||X|X||X|X|||||||||||||X||||||||X|
+|[Monk of the Sacred Mountain](ref/arc-monk/monk-of-the-sacred-mountain)|||||||||||||||||X|X|||X||||||||X||||X||||
+|[Monk of the Seven Forms](ref/arc-monk/monk-of-the-seven-forms)|X||||X|||||||||||||||||||X||||X|||X||||||
+|[Nimble Guardian](ref/arc-monk/nimble-guardian)|||||||||||||||||X|X|||||||||X|||X||||||X|
+|[Nornkith](ref/arc-monk/nornkith)||||||X|||X||||||X|X||||||X||||X|X|X|||X||||||
+|[Ouat](ref/arc-monk/ouat)|||||||||||||||||||||||||||||||X|||||X|
+|[Perfect Scholar](ref/arc-monk/perfect-scholar)|||||||||||||X|||||||||||||X|||X|X|||X||||
+|[Qinggong Monk](ref/arc-monk/qinggong-monk)|X|||||||||||||X|X|X|||||X|||||X||X|X|||X|X|||X|
+|[Sage Counselor](ref/arc-monk/sage-counselor)||||||X|X|X|X||||X|||||||X|||X||||||||||||||
+|[Scaled Fist](ref/arc-monk/scaled-fist)|||||X|||||||||||||||||||X||||X||X|||||||
+|[Scarred Monk](ref/arc-monk/scarred-monk)|X|||||||||||||||X|||||X||X|||||||||||||X|
+|[Sensei](ref/arc-monk/sensei)|||||||X|X|X||X||X||||X|X|X|X|||||||||||||||||
+|[Serpent-Fire Adept](ref/arc-monk/serpent-fire-adept)||||||X|X|X|X||X|X|X||||||||X||||||||X||X|||||X|
+|[Sin Monk](ref/arc-monk/sin-monk)|X|||||||||||||||X|||||X||X|||X||||||||||X|
+|[Softstrike Monk](ref/arc-monk/softstrike-monk)||||||||X|X|||||||X||||||||||||X||||||X|X|X|
+|[Sohei](ref/arc-monk/sohei)|X|||X|||||||||X|X|||||X||||||||X|X|X||X|X|X|X|X||
+|[Soul Shepherd](ref/arc-monk/soul-shepherd)|X||||||||||||||||X|X||||||||||X|||X||||||
+|[Spirit Master](ref/arc-monk/spirit-master)||||||||||||||||X||||||||X||X|X|X||X||||||X|
+|[Student of Stone](ref/arc-monk/student-of-stone)|X||||X||||||||||||X|X|X||X||||||||||||||||
+|[Terra-Cotta Monk](ref/arc-monk/terra-cotta-monk)|X||||||||||||X|||X|X|X|||X|||||||X|||||||||
+|[Tetori](ref/arc-monk/tetori)|X||||X||||||||||X|X||X||X|X||||||||X|||X|X||||
+|[Treetop Monk](ref/arc-monk/treetop-monk)|X||||||||||||||||||||||||||X|||X|||||||
+|[Underfoot Adept](ref/arc-monk/underfoot-adept)||||||X|||||||||||||||X||||||||||X||||||
+|[Wanderer](ref/arc-monk/wanderer)|X|||||X|||||||X||X||||||X||||||||X|X||||||X|
+|[Wasteland Meditant](ref/arc-monk/wasteland-meditant)|||||||||||||||||X|X||||||||||X|X||X||||||
+|[Water Dancer](ref/arc-monk/water-dancer)|X|||||X|X|X|X||X|X|||||X|X||X||||||||X|X||X|||X|||
+|[Weapon Adept](ref/arc-monk/weapon-adept)|||||||||||||||||X|X||||||||X|||||X|X|||||
+|[Wildcat](ref/arc-monk/wildcat)|X||||||||||||||X|X||X|||X||X||||||X|X|||||||
+|[Windstep Master](ref/arc-monk/windstep-master)|||||||||||||||||||||||X||||||X||X||||||
+|[Zen Archer](ref/arc-monk/zen-archer)|||||X|||||||||X|||X|X||X|||X|X|||X|||X|X||X||X||
 
 ### Favored Class Bonuses
 

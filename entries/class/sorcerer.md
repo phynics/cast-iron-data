@@ -230,7 +230,7 @@ similar instinctive pull toward magical forces.
 
 **Class:** sorcerer
 
-**Modifies or Replaces:** Spells Known
+**Modifies or Replaces:** Spells Known; Bloodline
 
 **Description:** A crossblooded bloodline combines the powers of two distinct heritages.
 
@@ -276,8 +276,8 @@ magical quirk in their blood or have been blessed by their race's deific matron,
 
 **Class:** sorcerer
 
-**Modifies or Replaces:** Eschew Materials; 3rd-level Bloodline Spell; 5th-level Bloodline Spell;
-9th-level Bloodline Power
+**Modifies or Replaces:** Class Skills; Eschew Materials; 3rd-level Bloodline Spell; 5th-level
+Bloodline Spell; 9th-level Bloodline Power
 
 **Description:** The Razmiran priest is a magical charlatan, missionary servant of the Living God.
 
@@ -285,7 +285,8 @@ magical quirk in their blood or have been blessed by their race's deific matron,
 
 **Class:** sorcerer
 
-**Modifies or Replaces:** Eschew Materials, 3rd-level Bloodline Power, 15th-level Bloodline Power
+**Modifies or Replaces:** Eschew Materials, 3rd-level Bloodline Power, 15th-level Bloodline Power;
+Class Skills
 
 **Description:** The seeker is obsessed with learning about their heritage and history, researching
 ancient texts and obscure ruins for clues.
@@ -342,21 +343,21 @@ from their efreeti ancestors.
 
 ### Archetypes by Feature
 
-|Archetype|Bloodline|Bloodline Arcana|7th-level Bloodline Feat|13th-level Bloodline Feat|19th-level Bloodline Feat|Bloodline Powers|1st-level Bloodline Power|3rd-level Bloodline Power|9th-level Bloodline Power|15th-level Bloodline Power|Bloodline Spells|3rd-level Bloodline Spell|5th-level Bloodline Spell|Eschew Materials|Spellcasting|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Bloodline Familiars](ref/arc-sorcerer/bloodline-familiars)|X||||||X||||X|||||
-|[Crossblooded](ref/arc-sorcerer/crossblooded)|||||||||||||||X|
-|[Dragon Drinker](ref/arc-sorcerer/dragon-drinker)|X|X|X|X|X||X|||||||||
-|[Eldritch Scrapper](ref/arc-sorcerer/eldritch-scrapper)|||||||X||X|X||||||
-|[Mongrel Mage](ref/arc-sorcerer/mongrel-mage)|X||X|X|X|X|||||X|||||
-|[Nine-Tailed Heir](ref/arc-sorcerer/nine-tailed-heir)|||||||||||X|||||
-|[Razmiran Priest](ref/arc-sorcerer/razmiran-priest)|||||||||X|||X|X|X||
-|[Seeker](ref/arc-sorcerer/seeker)||||||||X||X||||X||
-|[Sorcerer of Sleep](ref/arc-sorcerer/sorcerer-of-sleep)||X|||||X|||||||X||
-|[Stone Warder](ref/arc-sorcerer/stone-warder)|||X|||||||||X||X||
-|[Tattooed Sorcerer](ref/arc-sorcerer/tattooed-sorcerer)|||X||||X||X|||||X||
-|[Umbral Scion](ref/arc-sorcerer/umbral-scion)|X||X|X|||X||||||||X|
-|[Wishcrafter](ref/arc-sorcerer/wishcrafter)||X|X|X|X||||||X|||||
+|Archetype|Bloodline|Bloodline Arcana|7th-level Bloodline Feat|13th-level Bloodline Feat|19th-level Bloodline Feat|Bloodline Powers|1st-level Bloodline Power|3rd-level Bloodline Power|9th-level Bloodline Power|15th-level Bloodline Power|Bloodline Spells|3rd-level Bloodline Spell|5th-level Bloodline Spell|Class Skills|Eschew Materials|Spellcasting|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Bloodline Familiars](ref/arc-sorcerer/bloodline-familiars)|X||||||X||||X||||||
+|[Crossblooded](ref/arc-sorcerer/crossblooded)|X|||||||||||||||X|
+|[Dragon Drinker](ref/arc-sorcerer/dragon-drinker)|X|X|X|X|X||X||||||||||
+|[Eldritch Scrapper](ref/arc-sorcerer/eldritch-scrapper)|||||||X||X|X|||||||
+|[Mongrel Mage](ref/arc-sorcerer/mongrel-mage)|X||X|X|X|X|||||X||||||
+|[Nine-Tailed Heir](ref/arc-sorcerer/nine-tailed-heir)|||||||||||X||||||
+|[Razmiran Priest](ref/arc-sorcerer/razmiran-priest)|||||||||X|||X|X|X|X||
+|[Seeker](ref/arc-sorcerer/seeker)||||||||X||X||||X|X||
+|[Sorcerer of Sleep](ref/arc-sorcerer/sorcerer-of-sleep)||X|||||X||||||||X||
+|[Stone Warder](ref/arc-sorcerer/stone-warder)|||X|||||||||X|||X||
+|[Tattooed Sorcerer](ref/arc-sorcerer/tattooed-sorcerer)|||X||||X||X||||||X||
+|[Umbral Scion](ref/arc-sorcerer/umbral-scion)|X||X|X|||X|||||||||X|
+|[Wishcrafter](ref/arc-sorcerer/wishcrafter)||X|X|X|X||||||X||||||
 
 ### Favored Class Bonuses
 

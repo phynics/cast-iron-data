@@ -497,7 +497,7 @@ infuses herself with the mysterious substance called ectoplasm.
 **Class:** spiritualist
 
 **Modifies or Replaces:** Phantom; Emotional Focus; Phantom Recall; Etheric Tether; Bonded Senses;
-Spiritual Bond; Spiritual Interference; Fused Consciousness; Spiritual Interference
+Greater Spiritual Interference; Spiritual Bond; Spiritual Interference; Fused Consciousness
 
 **Description:** The phantom that accompanies the exciter fills him with unbridled exultation, as he
 lets feeling and passion rule and sharpen his mind and body into a glorious fusion.
@@ -568,7 +568,7 @@ unpredictable phantoms that leech power from their spiritualists.
 **Class:** spiritualist
 
 **Modifies or Replaces:** Spellcasting; Phantom; Emotional Focus; Bonded Manifestation; Detect
-Undead; 11th, 15th, 17th-level uses of Calm Spirit
+Undead; 11th, 15th, 19th-level uses of Calm Spirit
 
 **Description:** Rather than bond with an existing spirit as most Rivethun eventually do, the
 involutionist creates a spirit from a piece of her own soul.
@@ -660,8 +660,8 @@ spiritualist's consciousness.
 
 **Class:** spiritualist
 
-**Modifies or Replaces:** Phantom; Emotional Focus; Shared Consciousness; Etheric Tether; Phantom
-Recall; See Invisibility; Fused Consciousness; Empowered Consciousness
+**Modifies or Replaces:** Spellcasting; Phantom; Emotional Focus; Shared Consciousness; Etheric
+Tether; Phantom Recall; See Invisibility; Fused Consciousness; Empowered Consciousness
 
 **Description:** While most spiritualists form a bond with the remnants of a creature's soul, some
 explore ways to bind ephemeral shadows to their own souls in exchange for power.
@@ -723,7 +723,7 @@ unique phantom that personifies a community.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Drowned Channeler](ref/arc-spiritualist/drowned-channeler)|||X|X|X|X||||X|X|||||X|||X||X||X|||||
 |[Ectoplasmatist](ref/arc-spiritualist/ectoplasmatist)|||X||||||||||X||X|X|X|X|X|X|||X||X|X||
-|[Exciter](ref/arc-spiritualist/exciter)||||X||||||||||X||X|X||X|X|||||X|X||
+|[Exciter](ref/arc-spiritualist/exciter)||||X||||||||||X||X|X|X|X|X|||||X|X||
 |[Fated Guide](ref/arc-spiritualist/fated-guide)||X|X||X||||||||||||||||X|||||||
 |[Fractured Mind](ref/arc-spiritualist/fractured-mind)|||||X|X|||||X||||||||||X|||X||||
 |[Geist Channeler](ref/arc-spiritualist/geist-channeler)|||X|||||||||||X|||||X|||||||||
@@ -739,7 +739,7 @@ unique phantom that personifies a community.
 |[Quintessentialist](ref/arc-spiritualist/quintessentialist)|||||||||||||||||||X|||||X||||
 |[Scourge](ref/arc-spiritualist/scourge)||||||X||||||X||||||X||||||||X||
 |[Seeker of Enlightenment](ref/arc-spiritualist/seeker-of-enlightenment)|||||X|X|||||X||||||X||||X||X|||||
-|[Shadow Caller](ref/arc-spiritualist/shadow-caller)||||||||||||||X|X|X|X||X|X|X||X|||||
+|[Shadow Caller](ref/arc-spiritualist/shadow-caller)||||||||||||||X|X|X|X||X|X|X||X|X||||
 |[Soul Warden](ref/arc-spiritualist/soul-warden)|||X|X|||||||||X||X|X|X|X|X|X|||X|||X||
 |[Totem Spiritualist](ref/arc-spiritualist/totem-spiritualist)|||||||||||||X||||||X||X||X|||||
 |[Usher of Lost Souls](ref/arc-spiritualist/usher-of-lost-souls)||||X||||||||||||||X|||X||||X|X||

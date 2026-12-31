@@ -288,8 +288,8 @@ their loan sharks, bounty hunters are valued for their ability to capture target
 
 **Class:** slayer
 
-**Modifies or Replaces:** Studied Target; Track; Sneak Attack; Stalker; Swift Tracker; Quarry;
-Improved Quarry
+**Modifies or Replaces:** Studied Target; Track; Slayer Talents; Sneak Attack; Stalker; Swift
+Tracker; Quarry; Improved Quarry
 
 **Description:** Butterfly blades work in the shadows, eliminating threats with their namesake
 weapons and intimidating troublesome nobles.
@@ -308,7 +308,7 @@ a mere disappearance.
 
 **Class:** slayer
 
-**Modifies or Replaces:** Track; 2nd-level Slayer Talent; Stalker; Swift Tracker
+**Modifies or Replaces:** Studied Target; Track; 2nd-level Slayer Talent; Stalker; Swift Tracker
 
 **Description:** Covenbane slayers are scarred by arcane magic at a young age, and that resonance
 gives them supernatural insight into the psychic bonds between others.
@@ -384,8 +384,8 @@ aberrations before the creatures can threaten their lands.
 
 **Class:** slayer
 
-**Modifies or Replaces:** Class Skills; Studied Target; 4th-level Slayer Talent; Swift Tracker;
-Quarry; Improved Quarry
+**Modifies or Replaces:** Alignment; Class Skills; Studied Target; 4th and 10th-level Slayer
+Talents; Swift Tracker; Quarry; Improved Quarry
 
 **Description:** These professional killers are trained and used almost exclusively by the various
 Sczarni crime families.
@@ -422,7 +422,7 @@ using the same weapons and equipment.
 
 **Class:** slayer
 
-**Modifies or Replaces:** 2nd level Slayer Talent; Stalker
+**Modifies or Replaces:** 2nd level Slayer Talent; Sneak Attack; Stalker
 
 **Description:** Slayers that focus in culling ghosts, shadow demons, and other incorporeal
 creatures.
@@ -500,9 +500,9 @@ and hunting bounties and trespassers from the shelter of sturdy branches.
 |[Avalancher](ref/arc-slayer/avalancher)||||X|X|X|||||||||||X|X|X|X||
 |[Bloody Jake](ref/arc-slayer/bloody-jake)|X|X|||||||X|X|X||X|X|X|||X|X||X|
 |[Bounty Hunter](ref/arc-slayer/bounty-hunter)||X||||||X||X||X|||||||||X|
-|[Butterfly Blade](ref/arc-slayer/butterfly-blade)|||||X|X||||||||||X|X|X|X|X||
+|[Butterfly Blade](ref/arc-slayer/butterfly-blade)|||||X|X|X|||||||||X|X|X|X|X||
 |[Cleaner](ref/arc-slayer/cleaner)|||||||||X||||||||X|||X||
-|[Covenbane](ref/arc-slayer/covenbane)||||||||X|||||||||X||X|X||
+|[Covenbane](ref/arc-slayer/covenbane)||||||||X|||||||||X|X|X|X||
 |[Cutthroat](ref/arc-slayer/cutthroat)|||X|||||X||X||||||||||X||
 |[Deliverer](ref/arc-slayer/deliverer)||X||||||X||X||X|||||||||X|
 |[Dune Rider](ref/arc-slayer/dune-rider)||||X|||||X||X||||||X|X|X|X||
@@ -510,11 +510,11 @@ and hunting bounties and trespassers from the shelter of sturdy branches.
 |[Grave Warden](ref/arc-slayer/grave-warden)||||||||X||||X|||||X|||||
 |[Guerrilla](ref/arc-slayer/guerrilla)|||||X|X||||X|||||||||X|X||
 |[Pureblade](ref/arc-slayer/pureblade)||||X||||X|||X||||||X|||X||
-|[Sczarni Executioner](ref/arc-slayer/sczarni-executioner)|||X||X|X|||X|||||||||X|X|||
+|[Sczarni Executioner](ref/arc-slayer/sczarni-executioner)|X||X||X|X|||X|||X||||||X|X|||
 |[Sniper](ref/arc-slayer/sniper)||||||||||||||||||||X||
 |[Spawn Slayer](ref/arc-slayer/spawn-slayer)||||X|||||||||||||X|X||||
 |[Spire Diver](ref/arc-slayer/spire-diver)|||||X|X|||||||||X||X|X|X|X||
-|[Spiritslayer](ref/arc-slayer/spiritslayer)||||||||X|||||||||X|||||
+|[Spiritslayer](ref/arc-slayer/spiritslayer)||||||||X||||||||X|X|||||
 |[Stygian Slayer](ref/arc-slayer/stygian-slayer)||X|||||||X|||X|||||X|||||
 |[Toxic Sniper](ref/arc-slayer/toxic-sniper)||X|||||X|||||||||||X||X|X|
 |[Turncoat](ref/arc-slayer/turncoat)|||||X|X|||||||||||X|||X||

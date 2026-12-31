@@ -244,7 +244,7 @@ desire.
 **Class:** oracle
 
 **Modifies or Replaces:** Mystery Bonus Skills; 4th, 6th, 8th, 10th, 12th, 14th, 16th, and
-18th-level Bonus Spells
+18th-level Bonus Spells; Class Skills
 
 **Description:** (Elf Only) The ancient lorekeeper is a repository for all the beliefs and vast
 knowledge of an elven people.
@@ -264,7 +264,7 @@ Orv.
 **Class:** oracle
 
 **Modifies or Replaces:** Mystery Class Skills; 2nd, 4th, 6th, 10th, 12th level Mystery Bonus
-Spells; 1st, 3rd-level Revelations
+Spells; Alignment; 1st, 3rd-level Revelations
 
 **Description:** (Halfling Only) The community guardian is chosen to protect and succor the weak and
 innocent within her community.
@@ -312,8 +312,8 @@ She can communicate with elemental creatures, and can eventually become an eleme
 
 **Class:** oracle
 
-**Modifies or Replaces:** Mystery Class Skills; Mystery Bonus Spells; 7th-level Revelation; Final
-Revelation
+**Modifies or Replaces:** Mystery Class Skills; Mystery Bonus Spells; Alignment; 7th-level
+Revelation; Final Revelation
 
 **Description:** The enlightened philosopher seeks enlightenment through compassion, moderation, and
 humility.
@@ -340,8 +340,8 @@ desert, on a mountain peak, or in another secluded location.
 
 **Class:** oracle
 
-**Modifies or Replaces:** Mystery Skills; 6th, 10th, 12th, 16th, 18th-level Bonus Spells; 1st-level
-Revelation
+**Modifies or Replaces:** Mystery Skills; 6th, 10th, 12th, 16th, 18th-level Bonus Spells; Class
+Skills; 1st-level Revelation
 
 **Description:** Keleshite prophets help guide and serve the vast Padishah Empire of Kelesh and its
 interests across Golarion.
@@ -360,7 +360,7 @@ rare few merfolk can manipulate the forces of nature and weave them into song.
 
 **Class:** oracle
 
-**Modifies or Replaces:** Mystery Class Skills; 1st-level Revelation
+**Modifies or Replaces:** Mystery Class Skills; 1st and 7th-level Revelations
 
 **Description:** In distant Tian Xia, herbalists practice an obscure alchemical art known as
 [Pei Zin herbalism](ref/rule/pei-zin-herbalism), which involves medicinal and restorative techniques
@@ -386,7 +386,8 @@ that are used throughout much of that continent.
 
 **Class:** oracle
 
-**Modifies or Replaces:** Bonus Spells; 2nd-level Mystery Spell; 3rd-level Revelation
+**Modifies or Replaces:** Bonus Spells; 2nd-level Mystery Spell; 3rd, 7th, 11th, 15th, and
+19th-level Revelations
 
 **Description:** A psychic searcher is devoted to revealing the hidden within the world around her
 by sensing and communing with residual mental energy, haunts, and fragments of living spirits that
@@ -444,7 +445,8 @@ able to see things as they really are, or will be.
 
 **Class:** oracle
 
-**Modifies or Replaces:** Class Skills; Bonus Spells; 7th-level Revelation; Final Revelation
+**Modifies or Replaces:** Alignment; Class Skills; Bonus Spells; 7th-level Revelation; Final
+Revelation
 
 **Description:** (Tengu Only) The shigenjo walks the path of enlightenment and transcendence by
 seeking oneness with the celestial spirits.
@@ -488,34 +490,34 @@ ability to adapt in the midst of a battle with new fighting techniques.
 
 ### Archetypes by Feature
 
-|Archetype|Bonus Spells|2nd-level Bonus Spell|4th-level Bonus Spell|6th-level Bonus Spell|8th-level Bonus Spell|10th-level Bonus Spell|12th-level Bonus Spell|14th-level Bonus Spell|16th-level Bonus Spell|18th-level Bonus Spell|Class Skills|Mystery|Mystery Skills|1st-level Revelation|1st, 3rd, or 7th-level Revelations (must pick two)|3rd-level Revelation|7th-level Revelation|11th-level Revelation|15th-level Revelation|Final Revelation|Oracle's Curse|Spellcasting|Weapon/Armor Proficiency|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Ancient Lorekeeper](ref/arc-oracle/ancient-lorekeeper)|||X|X|X|X|X|X|X|X|||X|||||||||||
-|[Black-Blooded Oracle](ref/arc-oracle/black-blooded-oracle)|||||||||||||||||||||X|||
-|[Community Guardian](ref/arc-oracle/community-guardian)||X|X|X||X|X||||||X|X||X||||||||
-|[Cyclopean Seer](ref/arc-oracle/cyclopean-seer)|X||||||||||||X|X|||X|||X|X|||
-|[Divine Numerologist](ref/arc-oracle/divine-numerologist)||||||X|X|X|X|X||||X|||X|||X||||
-|[Dual-Cursed Oracle](ref/arc-oracle/dual-cursed-oracle)|X||||||||||||X||||||||X|||
-|[Elementalist Oracle](ref/arc-oracle/elementalist-oracle)|||X|X|X|X|X|||X||||X||||X||X||||
-|[Enlightened Philosopher](ref/arc-oracle/enlightened-philosopher)|X||||||||||||X||||X|||X||||
-|[Hermit](ref/arc-oracle/hermit)|||X||X||X||X|||X||X|||X||||X|||
-|[Inerrant Voice](ref/arc-oracle/inerrant-voice)||X|X||X|||X||||||||X||||||||
-|[Keleshite Prophet](ref/arc-oracle/keleshite-prophet)||||X||X|X||X|X|||X|X||||||||||
-|[Ocean's Echo](ref/arc-oracle/oceans-echo)|||X||X|X|X|X|||||X|X||X|||X|||||
-|[Pei Zin Practitioner](ref/arc-oracle/pei-zin-practitioner)|||||||||||||X|X||||||||||
-|[Planar Oracle](ref/arc-oracle/planar-oracle)|X|||||||||||||||X||||X||||
-|[Possessed Oracle](ref/arc-oracle/possessed-oracle)|X|||||||||||||X|||||||X|||
-|[Psychic Searcher](ref/arc-oracle/psychic-searcher)|X|X||||||||||||||X||||||||
-|[Purifier](ref/arc-oracle/purifier)|X|||||||||||||||X|X|X||||X||
-|[Reincarnated Oracle](ref/arc-oracle/reincarnated-oracle)|X||||||||||||||X||||||X|||
-|[River Soul](ref/arc-oracle/river-soul)||X||X|X|X||||X|||X|X||||X||X|X|||
-|[Seeker](ref/arc-oracle/seeker)|||||||||||||X|||X|||X|||||
-|[Seer](ref/arc-oracle/seer)|X|||||||||||||X||X||||||||
-|[Shigenjo](ref/arc-oracle/shigenjo)|X||||||||||X||||||X|||X||||
-|[Spirit Guide](ref/arc-oracle/spirit-guide)|||||||||||||X|||X|X||X|||||
-|[Stargazer](ref/arc-oracle/stargazer)|X|||||||||||||X|||X|||||||
-|[Tree Soul](ref/arc-oracle/tree-soul)||X||||X|X|X|X|X|||X|X||||X||X|X||X|
-|[Warsighted](ref/arc-oracle/warsighted)||||||||||||||X|||X|X|X|||||
+|Archetype|Alignment|Bonus Spells|2nd-level Bonus Spell|4th-level Bonus Spell|6th-level Bonus Spell|8th-level Bonus Spell|10th-level Bonus Spell|12th-level Bonus Spell|14th-level Bonus Spell|16th-level Bonus Spell|18th-level Bonus Spell|Class Skills|Mystery|Mystery Skills|1st-level Revelation|1st, 3rd, or 7th-level Revelations (must pick two)|3rd-level Revelation|7th-level Revelation|11th-level Revelation|15th-level Revelation|19th-level Revelation|Final Revelation|Oracle's Curse|Spellcasting|Weapon/Armor Proficiency|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Ancient Lorekeeper](ref/arc-oracle/ancient-lorekeeper)||||X|X|X|X|X|X|X|X|X||X||||||||||||
+|[Black-Blooded Oracle](ref/arc-oracle/black-blooded-oracle)|||||||||||||||||||||||X|||
+|[Community Guardian](ref/arc-oracle/community-guardian)|X||X|X|X||X|X||||||X|X||X|||||||||
+|[Cyclopean Seer](ref/arc-oracle/cyclopean-seer)||X||||||||||X||X|X|||X||||X|X|||
+|[Divine Numerologist](ref/arc-oracle/divine-numerologist)|||||||X|X|X|X|X||||X|||X||||X||||
+|[Dual-Cursed Oracle](ref/arc-oracle/dual-cursed-oracle)||X||||||||||||X|||||||||X|||
+|[Elementalist Oracle](ref/arc-oracle/elementalist-oracle)||||X|X|X|X|X|||X||||X||||X|||X||||
+|[Enlightened Philosopher](ref/arc-oracle/enlightened-philosopher)|X|X||||||||||||X||||X||||X||||
+|[Hermit](ref/arc-oracle/hermit)||||X||X||X||X|||X||X|||X|||||X|||
+|[Inerrant Voice](ref/arc-oracle/inerrant-voice)|||X|X||X|||X||||||||X|||||||||
+|[Keleshite Prophet](ref/arc-oracle/keleshite-prophet)|||||X||X|X||X|X|X||X|X|||||||||||
+|[Ocean's Echo](ref/arc-oracle/oceans-echo)||||X||X|X|X|X|||||X|X||X|||X||||||
+|[Pei Zin Practitioner](ref/arc-oracle/pei-zin-practitioner)||||||||||||||X|X|||X||||||||
+|[Planar Oracle](ref/arc-oracle/planar-oracle)||X|||||||||||||||X|||||X||||
+|[Possessed Oracle](ref/arc-oracle/possessed-oracle)||X|||||||||||||X||||||||X|||
+|[Psychic Searcher](ref/arc-oracle/psychic-searcher)||X|X||||||||||X||||X|X|X|X|X|||||
+|[Purifier](ref/arc-oracle/purifier)||X|||||||||||||||X|X|X|||||X||
+|[Reincarnated Oracle](ref/arc-oracle/reincarnated-oracle)||X||||||||||||||X|||||||X|||
+|[River Soul](ref/arc-oracle/river-soul)|||X||X|X|X||||X|X||X|X||||X|||X|X|||
+|[Seeker](ref/arc-oracle/seeker)||||||||||||||X|||X|||X||||||
+|[Seer](ref/arc-oracle/seer)||X|||||||||||||X||X|||||||||
+|[Shigenjo](ref/arc-oracle/shigenjo)|X|X||||||||||X||||||X||||X||||
+|[Spirit Guide](ref/arc-oracle/spirit-guide)||||||||||||X||X|||X|X||X||||||
+|[Stargazer](ref/arc-oracle/stargazer)||X|||||||||||X||X|||X||||||||
+|[Tree Soul](ref/arc-oracle/tree-soul)|||X||||X|X|X|X|X|X||X|X||||X|||X|X||X|
+|[Warsighted](ref/arc-oracle/warsighted)|||||||||||||||X|||X|X|X||||||
 
 ### Favored Class Bonuses
 

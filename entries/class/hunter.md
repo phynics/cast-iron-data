@@ -486,8 +486,8 @@ to her environment than to the animals within it.
 
 **Class:** hunter
 
-**Modifies or Replaces:** Animal Companion; Animal Focus; Teamwork Feats; Second Animal Focus;
-Master Hunter
+**Modifies or Replaces:** Animal Companion; Animal Focus; Precise Companion; Teamwork Feats;
+Woodland Stride; Second Animal Focus; Master Hunter
 
 **Description:** Some hunters form bonds with packs of well-trained creatures. Whether such a hunter
 is a northern berserker running with a pack of timber wolves or a savage warrior dashing through the
@@ -594,7 +594,8 @@ children and disaster victims, and protect animals from abuse in the city.
 
 **Class:** hunter
 
-**Modifies or Replaces:** Animal Companion; Wild Empathy; Animal Focus; Woodland Stride
+**Modifies or Replaces:** Animal Companion; Wild Empathy; Animal Focus; Hunter Tactics; Woodland
+Stride
 
 **Description:** A verminous hunter calls on the ceaseless, single-minded dedication of vermin to
 hunt and overwhelm her prey.
@@ -612,7 +613,7 @@ hunt and overwhelm her prey.
 |[Feykiller](ref/arc-hunter/feykiller)|||X||||||X|||||X|||X||||X||
 |[Flood Flourisher](ref/arc-hunter/flood-flourisher)||||||||X||||||||||X|X|||X|
 |[Forester](ref/arc-hunter/forester)||X|X|||X||X|X|X|||||X|X|X||||||
-|[Packmaster](ref/arc-hunter/packmaster)||X|X|X|||||||X||||||||X||||
+|[Packmaster](ref/arc-hunter/packmaster)||X|X|X|||||||X||||X||||X|||X|
 |[Patient Ambusher](ref/arc-hunter/patient-ambusher)|||||||X|X|||||X|||X|||X||X||
 |[Pelagic Hunter](ref/arc-hunter/pelagic-hunter)||X|X|||||||||||||||||||X|
 |[Plant Master](ref/arc-hunter/plant-master)||X|X||||||||X|||X|||||||X||
@@ -623,7 +624,7 @@ hunt and overwhelm her prey.
 |[Treestrider](ref/arc-hunter/treestrider)||X|X|X|||||||||||X|X|||||||
 |[Uprooter Scout](ref/arc-hunter/uprooter-scout)|||||||||X|X||||X||X|X||||||
 |[Urban Hunter](ref/arc-hunter/urban-hunter)||X|||||X|X||||||X|||||X|||X|
-|[Verminous Hunter](ref/arc-hunter/verminous-hunter)||X|X||||||||||||||||||X|X|
+|[Verminous Hunter](ref/arc-hunter/verminous-hunter)||X|X|||||X|||||||||||||X|X|
 
 ### Favored Class Bonuses
 

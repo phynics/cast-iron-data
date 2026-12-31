@@ -293,8 +293,8 @@ ships, the buccaneer is a gunslinger of the high seas.
 
 **Class:** gunslinger
 
-**Modifies or Replaces:** Grit; Utility Shot Deed; Targeting Deed; 4th, 8th, 12th, 16th, 20th-level
-Bonus Feat
+**Modifies or Replaces:** Grit; Utility Shot Deed; Targeting Deed; Deeds; 4th, 8th, 12th, 16th,
+20th-level Bonus Feat
 
 **Description:** (Kobold Only) The bushwhacker specializes in the art of the ambush. For her,
 gunplay works best when it comes from a concealed position and is directed against a target that
@@ -305,7 +305,7 @@ falls with the very first volley and is dead before the smoke clears.
 **Class:** gunslinger
 
 **Modifies or Replaces:** Class Skills; Utility Shot; Expert Loading; Lightning Reload; Slinger's
-Luck; 4th-level Bonus Feat; Gun Training
+Luck; Nimble; 4th-level Bonus Feat; Gun Training
 
 **Description:** Commandos are those rough and ready gunslingers who excel at hit-and-run tactics
 and leveraging their expertise in the wild against their enemies.
@@ -401,7 +401,7 @@ even their pistol-wielding brethren to shame.
 
 **Class:** gunslinger
 
-**Modifies or Replaces:** Grit; Quick Clear Deed; Nimble; Gun Training 1
+**Modifies or Replaces:** Grit; Quick Clear Deed; Nimble; Gun Training 1; Bleeding Wound Deed
 
 **Description:** A few rare gunslingers seem to accomplish their chosen tasks purely through
 willpower and an unwillingness to ever give up.
@@ -410,8 +410,8 @@ willpower and an unwillingness to ever give up.
 
 **Class:** gunslinger
 
-**Modifies or Replaces:** Weapon Proficiency; Gunsmith; Deadeye Deed; Startling Shot Deed; Menacing
-Shot Deed; Gun Training 1-4
+**Modifies or Replaces:** Weapon Proficiency; Gunsmith; Deadeye Deed; Startling Shot Deed; Gun
+Training 1-4; Bleeding Wound Deed
 
 **Description:** While most gunslingers have favorite firearms, there are those rare ones who choose
 to specialize in one-handed firearms exclusively.
@@ -466,39 +466,39 @@ bombards, and firedrakes.
 
 **Class:** gunslinger
 
-**Modifies or Replaces:** Class Skills; Starling Shot Deed; Lightning Reload Deed; Menacing Shot
-Deed
+**Modifies or Replaces:** Class Skills; Startling Shot Deed; Lightning Reload Deed; Menacing Shot
+Deed; Weapon and Armor Proficiency
 
 **Description:** These long-shot artists are masters at taking down dragons with sharp shooting and
 light siege weaponry.
 
 ### Archetypes by Feature
 
-|Archetype|Armor Proficiency|Bleeding Wound|Bonus Feats|Class Skills|Death's Shot|Deed: Dead Shot|Deed: Deadeye|Deed: Evasive|Deed: Gunslinger's Dodge|Deed: Lightning Reload|Deed: Menacing Shot|Deed: Pistol Whip|Deed: Quick Clear|Deed: Startling Shot|Deed: Targeting|Deed: Utility Shot|Expert Loading|Grit|Gun Training|Gun Training 1|Gun Training 2|Gun Training 3|Gun Training 4|Gunslinger Initiative|Gunsmith|Nimble|Nimble +1|Slinger's Luck|Weapon Proficiency|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Black Powder Vaulter](ref/arc-gunslinger/black-powder-vaulter)|||||||X||X|||||X|||X|||||||X||||||
-|[Blatherskite](ref/arc-gunslinger/blatherskite)||||X|||||X|||X||X||||||||||X||||||
-|[Bolt Ace](ref/arc-gunslinger/bolt-ace)|||||||X|||X|X||X|X||X|X|X|X||||||X||||X|
-|[Buccaneer](ref/arc-gunslinger/buccaneer)||||||X||||X||X|X|||||X||X|X||X|||X||||
-|[Bushwhacker](ref/arc-gunslinger/bushwhacker)|||X||||||||||||X|X||X||||||||||||
-|[Commando](ref/arc-gunslinger/commando)|||X|X||||||X||||||X|X||X|||||||||X||
-|[Experimental Gunsmith](ref/arc-gunslinger/experimental-gunsmith)|||||||||||||||||||X||||||X|||||
-|[Firebrand](ref/arc-gunslinger/firebrand)|||X|||X|X|||||||||||X|X||||||X|||||
-|[Graveslinger](ref/arc-gunslinger/graveslinger)||X|X||||X||||X|||X||||||||||||||||
-|[Gulch Gunner](ref/arc-gunslinger/gulch-gunner)||||X|||X||||X|X||||||X|||X|X|X|||||||
-|[Gun Scavenger](ref/arc-gunslinger/gun-scavenger)|||||||||||||X||X||||||||||X|X||||
-|[Gun Tank](ref/arc-gunslinger/gun-tank)|X||X|||||X|X|||||||||||||||||X||||
-|[Gunner Squire](ref/arc-gunslinger/gunner-squire)|||||||||X|||||||||||||||X|||X|||
-|[Maverick](ref/arc-gunslinger/maverick)|||||||||X|||X||||||||||||X||||||
-|[Musket Master](ref/arc-gunslinger/musket-master)|||||||||X|||||||X|||X||||||X||||X|
-|[Mysterious Stranger](ref/arc-gunslinger/mysterious-stranger)|||||||||||||X|||||X||X||||||X||||
-|[Pistolero](ref/arc-gunslinger/pistolero)|||||||X||||X|||X|||||X||||||X||||X|
-|[Planar Rifter](ref/arc-gunslinger/planar-rifter)|||||X|X|X||||X|||||||X|X|||||||X||||
-|[Scatter Gunner](ref/arc-gunslinger/scatter-gunner)||||||X|X||||||||X|X|||||||||X|||||
-|[Siege Gunner](ref/arc-gunslinger/siege-gunner)|||X||||X|||||||||||X||||||X||X||||
-|[Techslinger](ref/arc-gunslinger/techslinger)|||||||X||||||X||||X||X|||||||||||
-|[Thronewarden](ref/arc-gunslinger/thronewarden)||X|X|X||||||||||X||||||||||||X||||
-|[Wyrm Sniper](ref/arc-gunslinger/wyrm-sniper)||||X||||||X|X|||X||||||||||||||||
+|Archetype|Armor Proficiency|Bleeding Wound|Bonus Feats|Class Skills|Death's Shot|Deed: Dead Shot|Deed: Deadeye|Deed: Evasive|Deed: Gunslinger's Dodge|Deed: Lightning Reload|Deed: Menacing Shot|Deed: Pistol Whip|Deed: Quick Clear|Deed: Startling Shot|Deed: Targeting|Deed: Utility Shot|Deeds|Expert Loading|Grit|Gun Training|Gun Training 1|Gun Training 2|Gun Training 3|Gun Training 4|Gunslinger Initiative|Gunsmith|Nimble|Nimble +1|Slinger's Luck|Weapon Proficiency|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Black Powder Vaulter](ref/arc-gunslinger/black-powder-vaulter)|||||||X||X|||||X||||X|||||||X||||||
+|[Blatherskite](ref/arc-gunslinger/blatherskite)||||X|||||X|||X||X|||||||||||X||||||
+|[Bolt Ace](ref/arc-gunslinger/bolt-ace)|||||||X|||X|X||X|X||X||X|X|X||||||X||||X|
+|[Buccaneer](ref/arc-gunslinger/buccaneer)||||||X||||X||X|X||||||X||X|X||X|||X||||
+|[Bushwhacker](ref/arc-gunslinger/bushwhacker)|||X||||||||||||X|X|X||X||||||||||||
+|[Commando](ref/arc-gunslinger/commando)|||X|X||||||X||||||X||X||X|||||||X||X||
+|[Experimental Gunsmith](ref/arc-gunslinger/experimental-gunsmith)||||||||||||||||||||X||||||X|||||
+|[Firebrand](ref/arc-gunslinger/firebrand)|||X|||X|X||||||||||||X|X||||||X|||||
+|[Graveslinger](ref/arc-gunslinger/graveslinger)||X|X||||X||||X|||X|||||||||||||||||
+|[Gulch Gunner](ref/arc-gunslinger/gulch-gunner)||||X|||X||||X|X|||||||X|||X|X|X|||||||
+|[Gun Scavenger](ref/arc-gunslinger/gun-scavenger)|||||||||||||X||X|||||||||||X|X||||
+|[Gun Tank](ref/arc-gunslinger/gun-tank)|X||X|||||X|X||||||||||||||||||X||||
+|[Gunner Squire](ref/arc-gunslinger/gunner-squire)|||||||||X||||||||||||||||X|||X|||
+|[Maverick](ref/arc-gunslinger/maverick)|||||||||X|||X|||||||||||||X||||||
+|[Musket Master](ref/arc-gunslinger/musket-master)|||||||||X|||||||X||||X||||||X||||X|
+|[Mysterious Stranger](ref/arc-gunslinger/mysterious-stranger)||X|||||||||||X||||||X||X||||||X||||
+|[Pistolero](ref/arc-gunslinger/pistolero)||X|||||X|||||||X||||||X||||||X||||X|
+|[Planar Rifter](ref/arc-gunslinger/planar-rifter)|||||X|X|X||||X||||||||X|X|||||||X||||
+|[Scatter Gunner](ref/arc-gunslinger/scatter-gunner)||||||X|X||||||||X|X||||||||||X|||||
+|[Siege Gunner](ref/arc-gunslinger/siege-gunner)|||X||||X||||||||||||X||||||X||X||||
+|[Techslinger](ref/arc-gunslinger/techslinger)|||||||X||||||X|||||X||X|||||||||||
+|[Thronewarden](ref/arc-gunslinger/thronewarden)||X|X|X||||||||||X|||||||||||||X||||
+|[Wyrm Sniper](ref/arc-gunslinger/wyrm-sniper)|X|||X||||||X|X|||X||||||||||||||||X|
 
 ### Favored Class Bonuses
 

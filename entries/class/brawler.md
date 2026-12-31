@@ -418,8 +418,8 @@ attention focused on her, because any one of her feints might be an actual attac
 
 **Class:** brawler
 
-**Modifies or Replaces:** Class Skills; Brawler's Flurry; AC Bonus; Knockout; Awesome Blow; Improved
-Awesome Blow
+**Modifies or Replaces:** Class Skills; Unarmed Strike; Brawler's Flurry; AC Bonus; Knockout;
+Awesome Blow; Improved Awesome Blow
 
 **Description:** A strangler is trained to choke the life out of her victims with her vise-like
 grip.
@@ -502,7 +502,7 @@ masters of the school.
 |[Shield Champion](ref/arc-brawler/shield-champion)||X|||||||||||X||||X|||||||X|
 |[Snakebite Striker](ref/arc-brawler/snakebite-striker)||||||||||||||X||||X|X|X|X|X|||
 |[Steel-Breaker](ref/arc-brawler/steel-breaker)|||||||||||||X|X|||X||||||||
-|[Strangler](ref/arc-brawler/strangler)|X||X|X||||||||X||X||X|||||||||
+|[Strangler](ref/arc-brawler/strangler)|X||X|X||||||||X||X||X|||||||X||
 |[Strong-Side Boxer](ref/arc-brawler/strong-side-boxer)|X||||||||||||||X||X||||||||
 |[Turfer](ref/arc-brawler/turfer)||||||||||||||||X|X||||||||
 |[Ulfen Beast-Wrestler](ref/arc-brawler/ulfen-beast-wrestler)|X||||||||||||||||X||||||||

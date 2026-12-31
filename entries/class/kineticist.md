@@ -378,8 +378,8 @@ desire.
 
 **Class:** kineticist
 
-**Modifies or Replaces:** Elemental Focus; Expanded Element; Basic Hydrokinesis; 2nd, 6th-level
-Utility Wild Talent; Elemental Defense
+**Modifies or Replaces:** Elemental Focus; Kinetic Blast; Expanded Element; Basic Hydrokinesis; 2nd,
+6th-level Utility Wild Talent; Elemental Defense
 
 **Description:** While all hydrokineticists have the ability to control water, aquakineticists'
 powers are tied to their determination to explore the world beneath the waves.
@@ -388,7 +388,7 @@ powers are tied to their determination to explore the world beneath the waves.
 
 **Class:** kineticist
 
-**Modifies or Replaces:** 4th, 6th, 8th, and 13th-level Utility Wild Talents
+**Modifies or Replaces:** 4th, 6th, 8th, and 13th-level Utility Wild Talents; Elemental Focus
 
 **Description:** Those of strong will who live under a dark curse long enough might learn to control
 and channel the corrupt energy afflicting them.
@@ -408,8 +408,8 @@ unusual feat for those connected to the element of earth.
 
 **Class:** kineticist
 
-**Modifies or Replaces:** Alignment; Gather Power; Key Ability Score; Internal Buffer; Elemental
-Defense; Omnikinesis
+**Modifies or Replaces:** Alignment; Gather Power; Key Ability Score; Elemental Overflow; Internal
+Buffer; Elemental Defense; Omnikinesis
 
 **Description:** A few kineticists have developed the ability to steal the life force from the
 surrounding land in order to infuse themselves with unnatural strength beyond their bodies' normal
@@ -419,8 +419,8 @@ capabilities.
 
 **Class:** kineticist
 
-**Modifies or Replaces:** 1st, 5th, 9th, and 11th-level Infusions; 6th and 8th-level Utility Wild
-Talent; Expanded Element; Omnikinesis
+**Modifies or Replaces:** Elemental Focus; 1st, 5th, 9th, and 11th-level Infusions; 6th and
+8th-level Utility Wild Talent; Expanded Element; Omnikinesis
 
 **Description:** To a blood kineticist, the water in a creature's blood is just like any other sort,
 and she uses that knowledge to brutal ends.
@@ -439,7 +439,8 @@ deadly skill.
 
 **Class:** kineticist
 
-**Modifies or Replaces:** Alignment; Key Ability Score; Burn; Elemental Overflow; Internal Buffer
+**Modifies or Replaces:** Alignment; Key Ability Score; Class Skills; Burn; Elemental Overflow;
+Internal Buffer; Saving Throws
 
 **Description:** Dark elementalists are loathe to suffer the consequences of channeling their power
 and study the darkest esoteric energies of the planes to use souls to fuel their occult might.
@@ -448,7 +449,8 @@ and study the darkest esoteric energies of the planes to use souls to fuel their
 
 **Class:** kineticist
 
-**Modifies or Replaces:** 1st, 3rd, 5th, and 9th-level Infusions; all utility wild talents
+**Modifies or Replaces:** 1st, 3rd, 5th, and 9th-level Infusions; all utility wild talents;
+Omnikinesis
 
 **Description:** For some kineticists, nothing in life is as sweet as destruction and pain.
 Elemental annihilators pursue only uses of their powers that harm others.
@@ -476,8 +478,8 @@ can allow one to accomplish even seemingly impossible heroics.
 
 **Class:** kineticist
 
-**Modifies or Replaces:** Elemental Focus; Class Skills; Expanded Element; Basic Phytokinesis,
-1st-level Infusion; Flesh of Wood
+**Modifies or Replaces:** Alignment; Elemental Focus; Class Skills; Expanded Element; Basic
+Phytokinesis, 1st-level Infusion; Flesh of Wood
 
 **Description:** Similar to how phytokineticists draw their power from the First World,
 elysiokineticists trace their abilities to the riotous wilderness of the plane known as Elysium
@@ -486,7 +488,8 @@ elysiokineticists trace their abilities to the riotous wilderness of the plane k
 
 **Class:** kineticist
 
-**Modifies or Replaces:** Elemental Focus; Basic Telekinesis; Internal Buffer; Elemental Overflow
+**Modifies or Replaces:** Elemental Focus; Basic Telekinesis; Internal Buffer; Elemental Overflow;
+Expanded Element
 
 **Description:** Some aetherkineticists dedicate themselves to unlocking ioun stones' cosmic secrets
 and seemingly limitless potential.
@@ -495,7 +498,8 @@ and seemingly limitless potential.
 
 **Class:** kineticist
 
-**Modifies or Replaces:** Infusions; Metakinesis; Infusion Specialization; Internal Buffer
+**Modifies or Replaces:** Elemental Focus; Infusions; Metakinesis; Infusion Specialization; Internal
+Buffer
 
 **Description:** While any hydrokineticist or telekineticist can learn the rudiments of healing,
 some kineticists are virtuosos of the curative arts.
@@ -504,8 +508,8 @@ some kineticists are virtuosos of the curative arts.
 
 **Class:** kineticist
 
-**Modifies or Replaces:** Class Skills; Kinetic Blast; Infusions; Metakinesis; Metakinetic Master;
-3rd-level Infusion; Supercharge
+**Modifies or Replaces:** Class Skills; Kinetic Blast; Infusions; Elemental Defense; Metakinesis;
+Metakinetic Master; 3rd-level Infusion; Supercharge
 
 **Description:** A kinetic knight dons armor and wields a blade of elemental energy.
 
@@ -542,7 +546,7 @@ deserts of Osirion to be a tempering fire that can purify all their imperfection
 
 **Class:** kineticist
 
-**Modifies or Replaces:** Key Ability Score; Burn; Elemental Overflow
+**Modifies or Replaces:** Key Ability Score; Class Skills; Burn; Elemental Overflow
 
 **Description:** Psychokineticists channel elemental power through their minds rather than their
 bodies and while this energy ravages their minds, it unleashes power locked in their ruptured
@@ -561,27 +565,27 @@ into the ambient elemental nature of the land surrounding them.
 
 ### Archetypes by Feature
 
-|Archetype|Alignment|Burn|Class Skills|Elemental Defense|Elemental Focus|Elemental Overflow|Expanded Element|Gather Power|Infusions|1st-level Infusion|3rd-level Infusion|5th-level Infusion|9th-level Infusion|11th-level Infusion|13th-level Infusion|19th-level Infusion|Infusion Specialization|Internal Buffer|Key Ability Score|Kinetic Blast|Metakinesis|Metakinetic Master|Omnikinesis|Supercharge|Wild Talents|Utility Wild Talents|2nd-level Utility Wild Talent|4th-level Utility Wild Talent|6th-level Utility Wild Talent|8th-level Utility Wild Talent|10th-level Utility Wild Talent|12th-level Utility Wild Talent|13th-level Utility Wild Talent|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Aquakineticist](ref/arc-kineticist/aquakinetcist)||||X|X||X||||||||||||||||||||X||X|||||
-|[Arakineticist](ref/arc-kineticist/arakineticist)||||||||||||||||||||||||||||X|X|X|||X|
-|[Blightburner](ref/arc-kineticist/blightburner)||||X|X|X||X||||||||||X|||||||||X|||||||
-|[Blighted Defiler](ref/arc-kineticist/blighted-defiler)|X|||X||||X||||||||||X|X||||X|||||||||||
-|[Blood Kineticist](ref/arc-kineticist/blood-kineticist)|||||||X|||X||X|X|X|||||||||X||||||X|X||||
-|[Cinderlands Adept](ref/arc-kineticist/cinderlands-adept)|||X||X||X|X||X||||||||||||||||||X||X||X||
-|[Dark Elementalist](ref/arc-kineticist/dark-elementalist)|X|X||||X||||||||||||X|X|||||||||||||||
-|[Elemental Annihilator](ref/arc-kineticist/elemental-annihilator)||||||||||X|X|X|X|||||||||||||X||||||||
-|[Elemental Ascetic](ref/arc-kineticist/elemental-ascetic)||||X||X||||||X|X||X|||||X|||||X|||||||||
-|[Elemental Purist](ref/arc-kineticist/elemental-purist)|||||||X|||||||X||X||X|||||X|||||||||||
-|[Elysiokineticist](ref/arc-kineticist/elysiokineticist)|||X|X|X||X|||X||||||||||||||||||||||||
-|[Ioun Kineticist](ref/arc-kineticist/ioun-kineticist)|||||X|X||||||||||||X||||||||||||||||
-|[Kinetic Chirurgeon](ref/arc-kineticist/kinetic-chirurgeon)|||||||||X||||||||X|X|||X|||||||||||||
-|[Kinetic Knight](ref/arc-kineticist/kinetic-knight)|||X||||||X||X|||||||||X|X|X||X||||||||||
-|[Leshykineticist](ref/arc-kineticist/leshykineticist)|||||X||X|||||||||||X|||X||X||||||X||X|||
-|[Overwhelming Soul](ref/arc-kineticist/overwhelming-soul)||X|X|||X||||||||||||X|||||||X|||||||||
-|[Psammokinetic](ref/arc-kineticist/psammokinetic)|X||||X|X|X|||||||||||||||||||||||||||
-|[Psychokineticist](ref/arc-kineticist/psychokineticist)||X||||X|||||||||||||X|||||||||||||||
-|[Terrakineticist](ref/arc-kineticist/terrakineticist)||||X|X||X|||||||||||||X|||X|||||||||||
+|Archetype|Alignment|Burn|Class Skills|Elemental Defense|Elemental Focus|Elemental Overflow|Expanded Element|Gather Power|Infusions|1st-level Infusion|3rd-level Infusion|5th-level Infusion|9th-level Infusion|11th-level Infusion|13th-level Infusion|19th-level Infusion|Infusion Specialization|Internal Buffer|Key Ability Score|Kinetic Blast|Metakinesis|Metakinetic Master|Omnikinesis|Saving Throws|Supercharge|Wild Talents|Utility Wild Talents|2nd-level Utility Wild Talent|4th-level Utility Wild Talent|6th-level Utility Wild Talent|8th-level Utility Wild Talent|10th-level Utility Wild Talent|12th-level Utility Wild Talent|13th-level Utility Wild Talent|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Aquakineticist](ref/arc-kineticist/aquakinetcist)||||X|X||X|||||||||||||X||||||||X||X|||||
+|[Arakineticist](ref/arc-kineticist/arakineticist)|||||X||||||||||||||||||||||||X|X|X|||X|
+|[Blightburner](ref/arc-kineticist/blightburner)||||X|X|X||X||||||||||X||||||||||X|||||||
+|[Blighted Defiler](ref/arc-kineticist/blighted-defiler)|X|||X||X||X||||||||||X|X||||X||||||||||||
+|[Blood Kineticist](ref/arc-kineticist/blood-kineticist)|||||X||X|||X||X|X|X|||||||||X|||||||X|X||||
+|[Cinderlands Adept](ref/arc-kineticist/cinderlands-adept)|||X||X||X|X||X|||||||||||||||||||X||X||X||
+|[Dark Elementalist](ref/arc-kineticist/dark-elementalist)|X|X|X|||X||||||||||||X|X|||||X|||||||||||
+|[Elemental Annihilator](ref/arc-kineticist/elemental-annihilator)||||||||||X|X|X|X||||||||||X||||X||||||||
+|[Elemental Ascetic](ref/arc-kineticist/elemental-ascetic)||||X||X||||||X|X||X|||||X||||||X|||||||||
+|[Elemental Purist](ref/arc-kineticist/elemental-purist)|||||||X|||||||X||X||X|||||X||||||||||||
+|[Elysiokineticist](ref/arc-kineticist/elysiokineticist)|X||X|X|X||X|||X|||||||||||||||||||||||||
+|[Ioun Kineticist](ref/arc-kineticist/ioun-kineticist)|||||X|X|X|||||||||||X|||||||||||||||||
+|[Kinetic Chirurgeon](ref/arc-kineticist/kinetic-chirurgeon)|||||X||||X||||||||X|X|||X||||||||||||||
+|[Kinetic Knight](ref/arc-kineticist/kinetic-knight)|||X|X|||||X||X|||||||||X|X|X|||X||||||||||
+|[Leshykineticist](ref/arc-kineticist/leshykineticist)|||||X||X|||||||||||X|||X||X|||||||X||X|||
+|[Overwhelming Soul](ref/arc-kineticist/overwhelming-soul)||X|X|||X||||||||||||X||||||||X|||||||||
+|[Psammokinetic](ref/arc-kineticist/psammokinetic)|X||||X|X|X||||||||||||||||||||||||||||
+|[Psychokineticist](ref/arc-kineticist/psychokineticist)||X|X|||X|||||||||||||X||||||||||||||||
+|[Terrakineticist](ref/arc-kineticist/terrakineticist)||||X|X||X|||||||||||||X|||X||||||||||||
 
 ### Favored Class Bonuses
 

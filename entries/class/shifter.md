@@ -419,7 +419,7 @@ gain otherworldly powers.
 **Class:** shifter
 
 **Modifies or Replaces:** Alignment; Shifter Claws; Wild Shape; Shifter Aspect; Defensive Instinct;
-Chimeric Aspect; Greater Chimeric Instinct
+Chimeric Aspect; Greater Chimeric Aspect
 
 **Description:** By forging dark pacts with extraplanar forces, fiendflesh shifters invoke sinister
 powers to assume the strengths of daemons, demons, or devils.
@@ -468,8 +468,8 @@ uncontrollable engine of annihilation fueled by wrath.
 
 **Class:** shifter
 
-**Modifies or Replaces:** Armor Proficiencies; Shifter Aspect; Chimeric Aspect; Greater Chimeric
-Aspect; Final Aspect; Wild Shape
+**Modifies or Replaces:** Armor Proficiencies; Shifter Aspect; Shifter Claws; Chimeric Aspect;
+Greater Chimeric Aspect; Final Aspect; Wild Shape
 
 **Description:** Style shifters have been able to perfect their combat techniques to the point where
 they can augment a combat style by partially transforming into the creature that inspired it.
@@ -515,22 +515,22 @@ aspects.
 
 ### Archetypes by Feature
 
-|Archetype|Alignment|Armor Proficiency|Defensive Instinct|Languages|Shifter Aspect|Chimeric Aspect|Greater Chimeric Aspect|Greater Chimeric Instinct|Final Aspect|Shifter Claws|Track|Trackless Step|Weapon Proficiency|Wild Empathy|Wild Shape|Woodland Stride|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Adaptive Shifter](ref/arc-shifter/adaptive-shifter)|||||X|X|X||X|X|X|X||X|X|X|
-|[Dragonblood Shifter](ref/arc-shifter/dragonblood-shifter)|||||X|X|X||X||||||X||
-|[Elementalist Shifter](ref/arc-shifter/elementalist-shifter)||||X|X|X|X|||X||||X|X||
-|[Feyform Shifter](ref/arc-shifter/feyform-shifter)|||||X|X|X||X||||||X||
-|[Fiendflesh Shifter](ref/arc-shifter/fiendflesh-shifter)|X||X||X|X||X||X|||||X||
-|[Holy Beast](ref/arc-shifter/holy-beast)||||||||||X|X|X||X||X|
-|[Leafshifter](ref/arc-shifter/leafshifter)|||||X|||||X|||||||
-|[Oozemorph](ref/arc-shifter/oozemorph)||X|X||X|X|X|||X|||X|X|X|X|
-|[Rageshaper](ref/arc-shifter/rageshaper)|X||X||X|X|X|||X||X|||X|X|
-|[Style Shifter](ref/arc-shifter/style-shifter)||X|||X|X|X||X||||||X||
-|[Swarm Shifter](ref/arc-shifter/swarm-shifter)|||||X|X|X||X||||||X||
-|[Verdant Shifter](ref/arc-shifter/verdant-shifter)|||X||X|X|X|||||||X|X||
-|[Weretouched](ref/arc-shifter/weretouched)|||||X|||||||||X|X||
-|[Wild Effigy](ref/arc-shifter/wild-effigy)|||X||||||||X|X||X||X|
+|Archetype|Alignment|Armor Proficiency|Defensive Instinct|Deity|Languages|Shifter Aspect|Chimeric Aspect|Greater Chimeric Aspect|Greater Chimeric Instinct|Final Aspect|Shifter Claws|Track|Trackless Step|Weapon Proficiency|Wild Empathy|Wild Shape|Woodland Stride|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Adaptive Shifter](ref/arc-shifter/adaptive-shifter)||||||X|X|X||X|X|X|X||X|X|X|
+|[Dragonblood Shifter](ref/arc-shifter/dragonblood-shifter)||||||X|X|X||X||||||X||
+|[Elementalist Shifter](ref/arc-shifter/elementalist-shifter)|||||X|X|X|X|||X||||X|X||
+|[Feyform Shifter](ref/arc-shifter/feyform-shifter)||||||X|X|X||X||||||X||
+|[Fiendflesh Shifter](ref/arc-shifter/fiendflesh-shifter)|X||X|||X|X|X|||X|||||X||
+|[Holy Beast](ref/arc-shifter/holy-beast)||||X|||||||X|X|X||X||X|
+|[Leafshifter](ref/arc-shifter/leafshifter)||||||X|||||X|||||||
+|[Oozemorph](ref/arc-shifter/oozemorph)||X|X|||X|X|X|||X|||X|X|X|X|
+|[Rageshaper](ref/arc-shifter/rageshaper)|X||X|||X|X|X|||X||X|||X|X|
+|[Style Shifter](ref/arc-shifter/style-shifter)||X||||X|X|X||X|X|||||X||
+|[Swarm Shifter](ref/arc-shifter/swarm-shifter)||||||X|X|X||X||||||X||
+|[Verdant Shifter](ref/arc-shifter/verdant-shifter)|||X|||X|X|X|||||||X|X||
+|[Weretouched](ref/arc-shifter/weretouched)||||||X|||||||||X|X||
+|[Wild Effigy](ref/arc-shifter/wild-effigy)|||X|||||||||X|X||X||X|
 
 ### Favored Class Bonuses
 

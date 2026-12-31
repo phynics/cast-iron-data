@@ -481,8 +481,8 @@ energies as a tinkerer works parts
 
 **Class:** unchained summoner
 
-**Modifies or Replaces:** Alignment; Summon Monster I; Bond Senses; Shield Ally; Maker's Call;
-Transposition; Greater Shield Ally; Merge Forms; Twin Eidolon; Devotion
+**Modifies or Replaces:** Alignment; Eidolon; Summon Monster I; Bond Senses; Shield Ally; Maker's
+Call; Transposition; Greater Shield Ally; Merge Forms; Twin Eidolon; Devotion
 
 **Description:** A devil binder borrows extraplanar quintessence from her eidolon, gaining strange
 abilities for herself and evolving her eidolon's magical powers.
@@ -531,7 +531,7 @@ leshy eidolon.
 
 **Class:** summoner
 
-**Modifies or Replaces:** Eidolon; Summon Monster; Spells
+**Modifies or Replaces:** Alignment; Eidolon; Summon Monster; Spells
 
 **Description:** A morphic savant is an agent of change who draws power from the Abyss, Elysium, or
 the Maelstrom to fulfill whatever goals strike his fancy.
@@ -570,12 +570,12 @@ appear identical save for any obvious differences, such as evolutions or equipme
 |Archetype|Alignment|Aspect|Greater Aspect|Bond Senses|Class Skills|Devotion|Eidolon|Life Link|Maker's Call|Merge Forms|Shield Ally|Greater Shield Ally|Summon Monster|Transposition|Twin Eidolon|Spells|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Construct Caller](ref/arc-unchained-summoner/construct-caller)|||||||X||||||X||||
-|[Devil Binder](ref/arc-unchained-summoner/devil-binder)|X|||X||X|||X|X|X|X|X|X|X||
+|[Devil Binder](ref/arc-unchained-summoner/devil-binder)|X|||X||X|X||X|X|X|X|X|X|X||
 |[Devil Impostor](ref/arc-unchained-summoner/devil-impostor)||||X|X||X||||X|X|X|X|||
 |[Fey Caller](ref/arc-unchained-summoner/fey-caller)|||||X||X||||||X||||
 |[God Caller](ref/arc-unchained-summoner/god-caller)||X|X||X|||X||||||X|X||
 |[Leshy Caller](ref/arc-unchained-summoner/leshy-caller)|||||||X||||||X||||
-|[Morphic Savant](ref/arc-summoner/morphic-savant)|||||||X||||||X|||X|
+|[Morphic Savant](ref/arc-unchained-summoner/morphic-savant)|X||||||X||||||X|||X|
 |[Soulbound Summoner](ref/arc-unchained-summoner/soulbound-summoner)|||||||X|X|||||X||||
 |[Storm Caller](ref/arc-unchained-summoner/storm-caller)|||||||X||X||X|X|X|X|||
 |[Twinned Summoner](ref/arc-unchained-summoner/twinned-summoner)|||||||||X|X|X|X||X|||

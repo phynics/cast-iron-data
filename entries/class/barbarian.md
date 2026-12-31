@@ -271,7 +271,8 @@ desire.
 
 **Class:** barbarian
 
-**Modifies or Replaces:** Fast Movement; Uncanny Dodge; Trap Sense; Improved Uncanny Dodge
+**Modifies or Replaces:** Weapon and Armor Proficiency; Fast Movement; Uncanny Dodge; Trap Sense;
+Improved Uncanny Dodge
 
 **Description:** Some barbarians disdain the hides and leather used as armor by most of their kin.
 Instead they master the heaviest of armors, even those created by more civilized people, to gain
@@ -393,7 +394,8 @@ scraping by on their own, and soon learn to fend for themselves.
 
 **Class:** barbarian
 
-**Modifies or Replaces:** Rage; 2nd, 8th, and 14th-level Rage Powers; Greater Rage; Mighty Rage
+**Modifies or Replaces:** Rage; 2nd, 8th, and 14th-level Rage Powers; Uncanny Dodge; Improved
+Uncanny Dodge; Greater Rage; Mighty Rage
 
 **Description:** A flesheater eats flesh to create a spiritual bond between herself and the consumed
 creature, allowing her to take on aspects of the creature that served as the meal.
@@ -421,7 +423,8 @@ to spot and track giants.
 
 **Class:** barbarian
 
-**Modifies or Replaces:** Rage; 2nd, 8th, 14th, 20th-level Rage Powers; Uncanny Dodge; Trap Sense +3
+**Modifies or Replaces:** Rage; 2nd, 8th, 14th, 20th-level Rage Powers; Trap Sense +3; Improved
+Uncanny Dodge
 
 **Description:** (Half-Orc Only) From a young age, many half-orcs are treated cruelly, bullied,
 ridiculed, and made outcasts. While some hide their shame, others foster a deep, burning hatred that
@@ -564,7 +567,8 @@ it.
 
 **Class:** barbarian
 
-**Modifies or Replaces:** Fast Movement; Uncanny Dodge; Trap Sense; Improved Uncanny Dodge
+**Modifies or Replaces:** Weapon and Armor Proficiency; Fast Movement; Uncanny Dodge; Trap Sense;
+Improved Uncanny Dodge
 
 **Description:** Some sea reavers are no more than hunters of the open sea, while others are raiders
 striking fear into coastal settlements within reach of the sea reavers' longships.
@@ -622,7 +626,7 @@ of barbarians hone tactics and traditions with one purpose - to bring low these 
 
 **Class:** barbarian
 
-**Modifies or Replaces:** Fast Movement; Trap Sense
+**Modifies or Replaces:** Weapon and Armor Proficiency; Fast Movement; Trap Sense
 
 **Description:** Isolated and xenophobic tribes that dwell in areas untouched by civilization often
 see anything from cities and organized settlements as strange, dangerous, and decadent.
@@ -641,7 +645,7 @@ mind and do anything in their power to achieve it.
 
 **Class:** barbarian
 
-**Modifies or Replaces:** Fast Movement; Rage
+**Modifies or Replaces:** Class Skills; Weapon and Armor Proficiency; Fast Movement; Rage
 
 **Description:** Every barbarian knows that city life can soften the spirit and the body, but some
 barbarians take on the trappings and ways of their adoptive homes and bend their savage powers to
@@ -672,7 +676,7 @@ when no other option is available.
 
 |Archetype|Alignment|Class Skills|Damage Reduction|Fast Movement|Indomitable Will|Rage|Greater Rage|Tireless Rage|Mighty Rage|Rage Powers|2nd-level Rage Power|4th-level Rage Power|6th-level Rage Power|8th-level Rage Power|10th-level Rage Power|12th-level Rage Power|14th-level Rage Power|16th-level Rage Power|18th-level Rage Power|20th-level Rage Power|Trap Sense|Trap Sense +1|Trap Sense +2|Trap Sense +3|Trap Sense +4|Trap Sense +5|Uncanny Dodge|Improved Uncanny Dodge|Weapon/Armor Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Armored Hulk](ref/arc-barbarian/armored-hulk)||||X|||||||||||||||||X||||||X|X||
+|[Armored Hulk](ref/arc-barbarian/armored-hulk)||||X|||||||||||||||||X||||||X|X|X|
 |[Beastkin Berserker](ref/arc-barbarian/beastkin-berserker)||||X||||||||X||X||X||||||||||||||
 |[Breaker](ref/arc-barbarian/breaker)||||X|||||||||||||||||X|||||||||
 |[Brutal Pugilist](ref/arc-barbarian/brutal-pugilist)|||||||||||||||||||||X||||||X|X||
@@ -685,10 +689,10 @@ when no other option is available.
 |[Elemental Kin](ref/arc-barbarian/elemental-kin)|||||||||||||||||||||X|||||||||
 |[Fearsome Defender](ref/arc-barbarian/fearsome-defender)||||X|||||||||||||||||X||||||X|X||
 |[Feral Gnasher](ref/arc-barbarian/feral-gnasher)||||X|||||||X|||||||||||X|X|X|X|X||X|X|
-|[Flesheater](ref/arc-barbarian/flesheater)||||||X|X||X||X|||X|||X|||||||||||||
+|[Flesheater](ref/arc-barbarian/flesheater)||||||X|X||X||X|||X|||X||||||||||X|X||
 |[Geminate Invoker](ref/arc-barbarian/geminate-invoker)|X|X||||X||||||X||X||X|||||X|||||||||
 |[Giant Stalker](ref/arc-barbarian/giant-stalker)||||||X|||||||||||||||X||||||X|||
-|[Hateful Rager](ref/arc-barbarian/hateful-rager)||||||X|||||X|||X|||X|||X||||X|||X|||
+|[Hateful Rager](ref/arc-barbarian/hateful-rager)||||||X|||||X|||X|||X|||X||||X||||X||
 |[Hurler](ref/arc-barbarian/hurler)||||X||||||||||||||||||||||||||
 |[Invulnerable Rager](ref/arc-barbarian/invulnerable-rager)|||X||||||||||||||||||X||||||X|X||
 |[Jungle Rager](ref/arc-barbarian/jungle-rager)|||X||||||||||||||||||X||||||X|X||
@@ -703,15 +707,15 @@ when no other option is available.
 |[Savage Barbarian](ref/arc-barbarian/savage-barbarian)|||X||||||||||||||||||X|||||||||
 |[Savage Technologist](ref/arc-barbarian/savage-technologist)||X||||X|||||||||||||||||||||X|X|X|
 |[Scarred Rager](ref/arc-barbarian/scarred-rager)||||X|||||||||||||||||X||||||X|X||
-|[Sea Reaver](ref/arc-barbarian/sea-reaver)||||X|||||||||||||||||X||||||X|X||
+|[Sea Reaver](ref/arc-barbarian/sea-reaver)||||X|||||||||||||||||X||||||X|X|X|
 |[Sharptooth](ref/arc-barbarian/sharptooth)||||X|||||||||X|||X|||||X||||||X|X||
 |[Shoanti Burn Rider](ref/arc-barbarian/shoanti-burn-rider)||||X||||||||X||X||X||X|||X||||||X|X||
 |[Superstitious](ref/arc-barbarian/superstitious)|||X||||||||||||||||||X|||||||||
 |[Titan Mauler](ref/arc-barbarian/titan-mauler)||||X|X||||||||||||||||X||||||X|X||
 |Totem Warrior||||||||||||||||||||||||||||||
-|[True Primitive](ref/arc-barbarian/true-primitive)||||X|||||||||||||||||X|||||||||
+|[True Primitive](ref/arc-barbarian/true-primitive)||||X|||||||||||||||||X||||||||X|
 |[Untamed Rager](ref/arc-barbarian/untamed-rager)|||X||||||||||||||||||X||||||X|X||
-|[Urban Barbarian](ref/arc-barbarian/urban-barbarian)||||X||X||||||||||||||||||||||||
+|[Urban Barbarian](ref/arc-barbarian/urban-barbarian)||X||X||X|||||||||||||||||||||||X|
 |[Wild Rager](ref/arc-barbarian/wild-rager)||||||X|||||||||||||||||||||X|X||
 |[Wildborn](ref/arc-barbarian/wildborn)|||X|||||||X|||||||||||X||||||||X|
 

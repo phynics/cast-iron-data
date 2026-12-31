@@ -438,7 +438,7 @@ desire.
 
 **Class:** inquisitor
 
-**Modifies or Replaces:** Domains; Stern Gaze; Detect Alignment; Discern Lies
+**Modifies or Replaces:** Domains; Stern Gaze; Detect Alignment; Bane; Discern Lies
 
 **Description:** Abolishers are incorruptible inquisitors who weed out creatures of alien, unnatural
 origins, finding and exposing aberrations for what they are.
@@ -457,7 +457,7 @@ unassuming facades and take their enemies by surprise.
 
 **Class:** inquisitor
 
-**Modifies or Replaces:** Teamwork Feats; Bane; Discern Lies
+**Modifies or Replaces:** Track; Teamwork Feats; Solo Tactics; Bane; Discern Lies
 
 **Description:** The natural enemies of demoniacs and other cultists of fiendish forces, cold iron
 wardens are inquisitors who dedicate their lives to eradicating the taint of demonkind from
@@ -467,8 +467,8 @@ Golarion.
 
 **Class:** inquisitor
 
-**Modifies or Replaces:** Monster Lore; Detect Alignment; Bane; Second Judgment; Greater Bane; Third
-Judgment
+**Modifies or Replaces:** Spellcasting; Monster Lore; Detect Alignment; Bane; Second Judgment;
+Greater Bane; Third Judgment
 
 **Description:** (Dwarf Only) The gruff traditionalism of most dwarves finds its apex in those who
 adhere to a strict orthodoxy rooted in ancient principles and practices and who are not amenable
@@ -497,7 +497,7 @@ influences of wicked spirits that twist mortals to their own ends.
 
 **Class:** inquisitor
 
-**Modifies or Replaces:** Domain; Justice, Destruction Judgment; Detect Alignment
+**Modifies or Replaces:** Domain; Justice, Destruction Judgment; Detect Alignment; Bane
 
 **Description:** Certain relentless inquisitors burn with special hatred for an enemy of specific
 convictions, and they stop at nothing when obsessively hunting these foes down.
@@ -626,7 +626,7 @@ those who dare to violate them.
 
 **Class:** inquisitor
 
-**Modifies or Replaces:** Solo Tactics
+**Modifies or Replaces:** Teamwork Feat; Solo Tactics
 
 **Description:** Some inquisitors wander the land to spread the true word of their faith.
 
@@ -722,8 +722,8 @@ waves of magic to reach her foes.
 
 **Class:** inquisitor
 
-**Modifies or Replaces:** Class Skills; Domain; Judgment; Second Judgment; Third Judgment; Detect
-Alignment; True Judgment
+**Modifies or Replaces:** Alignment; Class Skills; Domain; Judgment; Second Judgment; Third
+Judgment; Detect Alignment; True Judgment
 
 **Description:** Though surrounded by meaning and tradition revered by most harrowers, the harrow is
 a tool that could be abused. Those inquisitors known as suit seekers take grave offense at the
@@ -761,7 +761,7 @@ accomplish their divine mandates.
 
 **Class:** inquisitor
 
-**Modifies or Replaces:** Class Skills; Domain; Justice Judgment
+**Modifies or Replaces:** Class Skills; Domain; Justice Judgment; Stern Gaze; Exploit Weakness
 
 **Description:** As a consummate lurker in the shadows, an umbral stalker observes the enemies of
 her faith and strikes before the unfortunate victims even know she is skulking nearby.
@@ -805,6 +805,47 @@ witches, wizards, and other practitioners of arcane magic - but especially witch
 devotion to a patron is often seen as suspect by many religions.
 
 ### Archetypes by Feature
+
+|Archetype|Alignment|Bane|Class Skills|Cunning Initiative|Deity|Detect Alignment|Discern Lies|Domain|Exploit Weakness|Greater Bane|Judgment|Monster Lore|Orisons|Second Judgment|Slayer|Solo Tactics|Spellcasting|Stalwart|Stern Gaze|Teamwork Feats|3rd-level Teamwork Feat|6th-level Teamwork Feat|Third Judgment|Track|True Judgment|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Abolisher](ref/arc-inquisitor/abolisher)||X||||X|X|X|||||||||||X|||||||
+|[Cloaked Wolf](ref/arc-inquisitor/cloaked-wolf)|||X|X||||||||X||||X|||X|X||||||
+|[Cold Iron Warden](ref/arc-inquisitor/cold-iron-warden)||X|||||X|||||||||X||||X||||X||
+|[Exarch](ref/arc-inquisitor/exarch)||X||||X||||X||X||X|||X||||||X|||
+|[Exorcist](ref/arc-inquisitor/exorcist)||||||||||||||X|X||||||||X||X|
+|[Expulsionist](ref/arc-inquisitor/expulsionist)|||||||X|X||||X||||||||||||||
+|[Faith Hunter](ref/arc-inquisitor/faith-hunter)||X||||X||X|||X|||||||||||||||
+|[Green Faith Marshal](ref/arc-inquisitor/green-faith-marshal)|||||||X|X||||X||||||X|X|||||||
+|[Heretic](ref/arc-inquisitor/heretic)||||||||||||X||||||||||||||
+|[Hexenhammer](ref/arc-inquisitor/hexenhammer)||||X||||X||||X||||X|X||X|X||||||
+|[Iconoclast](ref/arc-inquisitor/iconoclast)||||||X|X||X|||X|||||||||||||X|
+|[Immolator](ref/arc-inquisitor/immolator)||X||||||||X|X||||||||||||||X|
+|[Infiltrator](ref/arc-inquisitor/infiltrator)|||||||X|||||X|||||||X|||||X||
+|[Keeper of Construct](ref/arc-inquisitor/keeper-of-construct)||||||||X|X|||X|||||||X|||||||
+|[Keeper of the Current](ref/arc-inquisitor/keeper-of-the-current)|||||||X||||||||||X|||||||X||
+|[Kinslayer](ref/arc-inquisitor/kinslayer)||||||X|||||X|||||||||X||||||
+|[Living Grimoire](ref/arc-inquisitor/living-grimoire)||X||X||||||X|X|X|X|X|||X||||||X||X|
+|[Monster Tactician](ref/arc-inquisitor/monster-tactician)|||||||X||||X|||X|X||||||||X||X|
+|[Oathkeeper](ref/arc-inquisitor/oathkeeper)|X||X|||||||||X||||||||||||X||
+|[Preacher](ref/arc-inquisitor/preacher)||||||||||||||||X||||X||||||
+|[Ravener Hunter](ref/arc-inquisitor/ravener-hunter)|X|||||||X|||||||||X||||X|||||
+|[Reaper of Secrets](ref/arc-inquisitor/reaper-of-secrets)||||||||||||X||||X|||X|||||||
+|[Relic Hunter](ref/arc-inquisitor/relic-hunter)||X||||||X||X|X|||X|||X||||||X|||
+|[Royal Accuser](ref/arc-inquisitor/royal-accuser)|||X|||X||||||||||X|||X|X||||||
+|[Sacred Huntsmaster](ref/arc-inquisitor/sacred-huntsmaster)|||||||||||X|||X|X|X|||||||X||X|
+|[Sanctified Slayer](ref/arc-inquisitor/sanctified-slayer)|||||||||||X|||X|X||||||||X||X|
+|[Secret Seeker](ref/arc-inquisitor/secret-seeker)||X|||||||X|X||X||||||||||||||
+|[Sin Eater](ref/arc-inquisitor/sin-eater)||||||||X|X|||||||||||||X||||
+|[Spellbreaker](ref/arc-inquisitor/spellbreaker)||||||||||||X||||X||||X|||||X|
+|[Suit Seeker](ref/arc-inquisitor/suit-seeker)|X||X|||X||X|||X|||X|||||||||X||X|
+|[Sworn of the Eldest](ref/arc-inquisitor/sworn-of-the-eldest)|||||X|||X||||X||||X|||X|X||||||
+|[Tactical Leader](ref/arc-inquisitor/tactical-leader)|||||||||X|||||||X|||X|X||||||
+|[Traceless Operative](ref/arc-inquisitor/traceless-operative)||X||||||||X||X|||||||X|||||X||
+|[Umbral Stalker](ref/arc-inquisitor/umbral-stalker)|||X|||||X|X||X||||||||X|||||||
+|[Urban Infiltrator](ref/arc-inquisitor/urban-infiltrator)|||X|||||||||X||||||X||||||||
+|[Vampire Hunter](ref/arc-inquisitor/vampire-hunter)||X||||X|||||X|||||||||||||||
+|[Vigilant Defender](ref/arc-inquisitor/vigilant-defender)|||||||||X||X||||||||X||||||X|
+|[Witch Hunter](ref/arc-inquisitor/witch-hunter)||||||X|X||X|||X||||||||||||X|X|
 
 ### Favored Class Bonuses
 

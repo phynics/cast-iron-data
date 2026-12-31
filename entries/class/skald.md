@@ -427,7 +427,8 @@ primal instincts of listeners.
 
 **Class:** skald
 
-**Modifies or Replaces:** Bardic Knowledge; Dirge of Doom; Song of the Fallen; Master Skald
+**Modifies or Replaces:** Bardic Knowledge; Dirge of Doom; Song of the Fallen; Rage Powers; Master
+Skald
 
 **Description:** The battle scion possesses a unique mixture of courtly grace alongside martial and
 magical prowess.
@@ -543,7 +544,7 @@ purposes.
 
 **Class:** skald
 
-**Modifies or Replaces:** Bardic Knowledge; 7th, 12th, 17th-level Versatile Performance
+**Modifies or Replaces:** Bardic Knowledge; Raging Song; 7th, 12th, 17th-level Versatile Performance
 
 **Description:** (Tengu) The tengu tendency toward dramatic flourishes and rhetoric creates an
 environment in which political clubs led by hot-blooded firebrands - referred to as red tongues in
@@ -554,7 +555,7 @@ in the shadows.
 
 **Class:** skald
 
-**Modifies or Replaces:** 3rd-level Rage Power; Spell Kenning; must have Inspired Rage
+**Modifies or Replaces:** 3rd-level Rage Power; Spell Kenning
 
 **Description:** Warrior bands devoted to Ragadahn are often led by a serpent herald, whose deep
 roars shake the earth itself.
@@ -662,7 +663,7 @@ and wicked Dahak.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Augur](ref/arc-skald/augur)||||||||||||||||||||||X|||X|||||X|
 |[Bacchanal](ref/arc-skald/bacchanal)|||||||X|||||||||||X|X||||||X||||||
-|[Battle Scion](ref/arc-skald/battle-scion)|||X||||X|||X|||||||||||X||||||||||
+|[Battle Scion](ref/arc-skald/battle-scion)|||X||||X|||X|X||||||||||X||||||||||
 |[Bekyar Demon Dancer](ref/arc-skald/bekyar-demon-dancer)||||X||||||||X|X|X|||||||||||X||||||
 |[Belkzen War Drummer](ref/arc-skald/belkzen-war-drummer)|||X||||||X|||||||||X||||||||X|||X||
 |[Boaster](ref/arc-skald/boaster)|||||||||X||X||X|||||X|X||X||X||||||||
@@ -674,8 +675,8 @@ and wicked Dahak.
 |[Herald of the Horn](ref/arc-skald/herald-of-the-horn)|||||||||X|||||||||X||||X|||||||||
 |[Hunt Caller](ref/arc-skald/hunt-caller)|||||||||||||X|||X||||X|X|X||||||||X|
 |[Instigator](ref/arc-skald/instigator)|||||||X||X|||||||||||||X|||||||||
-|[Red Tongue](ref/arc-skald/red-tongue)|||X|||||||||||||||||||||||X|X|X|||
-|[Serpent Herald](ref/arc-skald/serpent-herald)||||||||X||||X||||||||||X|||||||||
+|[Red Tongue](ref/arc-skald/red-tongue)|||X||||||||||||||X|||||||||X|X|X|||
+|[Serpent Herald](ref/arc-skald/serpent-herald)||||||||||||X||||||||||X|||||||||
 |[Spell Warrior](ref/arc-skald/spell-warrior)|||||||X|X||X||||||||X||||X|||||||||
 |[Sunsinger](ref/arc-skald/sunsinger)|X||||||||||||||||||X|||X|||||||||
 |[Totem Channeler](ref/arc-skald/totem-channeler)|||X||X||||||X|||||||||||X|||||||||

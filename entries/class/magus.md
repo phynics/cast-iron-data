@@ -368,8 +368,8 @@ desire.
 
 **Class:** magus
 
-**Modifies or Replaces:** Spell Combat; Arcane Pool; 3rd, 18th-level Magus Arcana; Improved Spell
-Combat; Greater Spell Combat
+**Modifies or Replaces:** Armor Proficiency; Spell Combat; Arcane Pool; 3rd, 18th-level Magus
+Arcana; Improved Spell Combat; Greater Spell Combat
 
 **Description:** Armored battlemages learn to move and cast spells in even the most restrictive
 armors, and have developed new methods to magically enhance their armor.
@@ -494,8 +494,8 @@ witch hexes.
 
 **Class:** magus
 
-**Modifies or Replaces:** Weapon Proficiency; Arcane Pool; Spellstrike; 5th-level Bonus Feat; Medium
-Armor; Heavy Armor; Knowledge Pool; Counterstrike
+**Modifies or Replaces:** Weapon Proficiency; Spellcasting; Arcane Pool; Spellstrike; 5th-level
+Bonus Feat; Medium Armor; Heavy Armor; Knowledge Pool; Counterstrike
 
 **Description:** Practitioners of this martial art, powered by arcane magic, wear an iron ring on
 the finger of one hand.
@@ -522,7 +522,7 @@ build golems, these magi graft construct parts onto their own arms.
 **Class:** magus
 
 **Modifies or Replaces:** Weapon/Armor Proficiency; Spells; Spell Recall; Knowledge Pool; Medium
-Armor; 9th-level Arcana; Improved Spell Recall; Heavy Armor; True Magus
+Armor; 9th-level Arcana; Improved Spell Recall; Heavy Armor; Greater Spell Access; True Magus
 
 **Description:** A kensai spends his life focusing his training and meditation into a rapturous
 perfection of the use of a single weapon, which is usually but not always a sword, channeling his
@@ -554,8 +554,9 @@ weapons with her mind, she always has the right tool for any situation.
 
 **Class:** magus
 
-**Modifies or Replaces:** Spells; Spell Recall; Improved Spell Recall; 6th, 12th, 18th-level Magus
-Arcana; Knowledge Pool; Improved Spell Combat; Greater Spell Combat; True Magus
+**Modifies or Replaces:** Spells; Spell Recall; 10th-level Fighter Training; Improved Spell Recall;
+6th, 12th, 18th-level Magus Arcana; Knowledge Pool; Improved Spell Combat; Greater Spell Combat;
+True Magus
 
 **Description:** The myrmidarch is a skilled specialist, using magic to supplement and augment his
 martial mastery.
@@ -573,9 +574,9 @@ druids into a deadly synthesis.
 
 **Class:** magus
 
-**Modifies or Replaces:** Skills; Knowledge Pool; Greater Spell Access; Arcane Pool; Spell Combat;
-Improved Spell Combat; Greater Spell Combat; Spellstrike; Fighter Training; Counterstrike; Medium
-Armor; Heavy Armor; True Magus
+**Modifies or Replaces:** Skills; Skill Ranks; Knowledge Pool; Greater Spell Access; Arcane Pool;
+Spell Combat; Improved Spell Combat; Greater Spell Combat; Spellstrike; Fighter Training;
+Counterstrike; Medium Armor; Heavy Armor; True Magus
 
 **Description:** Puppetmasters focus on using charm and illusion spells to control the senses of
 those for whom they perform.
@@ -594,8 +595,8 @@ into different objects for later use.
 
 **Class:** magus
 
-**Modifies or Replaces:** Spells; Spell Combat; Spell Recall; Knowledge Pool; Improved Spell Combat;
-Greater Spell Combat; Greater Spell Access; Counterstrike
+**Modifies or Replaces:** Spells; Spell Combat; Spellstrike; Spell Recall; Knowledge Pool; Improved
+Spell Combat; Greater Spell Combat; Greater Spell Access; Counterstrike
 
 **Description:** Sometimes called a shield-vassal or shieldmaiden, the skirnir has learned to infuse
 his power into his shield.
@@ -613,7 +614,7 @@ that misery into her weapon and inflict it on others.
 
 **Class:** magus
 
-**Modifies or Replaces:** Spells; Knowledge Pool; Spell Recall; Improved Spell Recall;
+**Modifies or Replaces:** Spells; Spellstrike; Knowledge Pool; Spell Recall; Improved Spell Recall;
 Counterstrike; Greater Spell Access
 
 **Description:** The soul forger has learned the skill of infusing the raw magical essence of his
@@ -624,7 +625,7 @@ of steely perfection.
 
 **Class:** magus
 
-**Modifies or Replaces:** Arcane Pool; 5th-level Bonus Feat; Medium Armor; Heavy Armor
+**Modifies or Replaces:** Class Skills; Arcane Pool; 5th-level Bonus Feat; Medium Armor; Heavy Armor
 
 **Description:** (Elf Only) Many elven magi do not consider themselves masters of a blend of martial
 and magical talents, but rather a sub-category of wizards who study the effect of physical movement
@@ -634,7 +635,7 @@ and techniques upon spellcasting ability.
 
 **Class:** magus
 
-**Modifies or Replaces:** Class Skills; Spell Recall; Fighter Training
+**Modifies or Replaces:** Class Skills; Magus Arcana; Spell Recall; Fighter Training
 
 **Description:** Spell trappers forsake much of their arcane skill and martial knowledge in exchange
 for the ability to conjure magical traps to hinder their foes.
@@ -668,39 +669,39 @@ group of magi uses the quarterstaff instead.
 
 ### Archetypes by Feature
 
-|Archetype|Arcane Pool|Armor Proficiency|Medium Armor|Heavy Armor|Bonus Feats|5th-level Bonus Feat|Cantrips|Class Skills|Counterstrike|Fighter Training|Greater Spell Access|Knowledge Pool|3rd-level Magus Arcana|6th-level Magus Arcana|9th-level Magus Arcana|12th-level Magus Arcana|18th-level Magus Arcana|Skills|Speed Weapon Property|Spell Combat|Improved Spell Combat|Greater Spell Combat|Spell Recall|Improved Spell Recall|Spellcasting|Spellstrike|True Magus|Weapon Proficiency|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Armored Battlemage](ref/arc-magus/armored-battlemage)|X||||||||||||X||||X|||X|X|X|||||||
-|[Beastblade](ref/arc-magus/beastblade)||||||||||||X|X||||||||||X|X|||||
-|[Bladebound](ref/arc-magus/bladebound)|X||||||||||||X||||||||||||||||
-|[Card Caster](ref/arc-magus/card-caster)|X||||||||||||X|||||||||||||X|||
-|[Deep Marshal](ref/arc-magus/deep-marshal)|X|X|X|X|||||||||X|||||||X|||||X|X|||
-|[Eldritch Archer](ref/arc-magus/eldritch-archer)|X|||||||X|X|||||||||||X||||||X|||
-|[Eldritch Scion](ref/arc-magus/eldritch-scion)|X|||||||||||X||||||||X|X|X|X||X||||
-|[Elemental Knight](ref/arc-magus/elemental-knight)|||||||||||||||||||||||X||||||
-|[Esoteric](ref/arc-magus/esoteric)|X|X|X|X|X||||||||||||||||||X|X|X|X||X|
-|[Fiend Flayer](ref/arc-magus/fiend-flayer)|||||||||||||||||||||||||||||
-|[Greensting Slayer](ref/arc-magus/greensting-slayer)|X||X|X|||||||||||||||||||||||||
-|[Hexbreaker](ref/arc-magus/hexbreaker)|||||||||||||||||||||||X|X|||||
-|[Hexcrafter](ref/arc-magus/hexcrafter)|||||||||||||||||||||||X||||||
-|[Iron-Ring Striker](ref/arc-magus/iron-ring-striker)|X||X|X||X|||X|||X||||||||||||||X||X|
-|[Jistkan Artificer](ref/arc-magus/jistkan-artificer)|X||||||X||||||X||||||||||||X|X|||
-|[Kapenia Dancer](ref/arc-magus/kapenia-dancer)||X|||||||||||||||||||||||X|||X|
-|[Kensai](ref/arc-magus/kensai)||X|X|X||||||||X|||X||||||||X|X|X||X|X|
-|[Magic Warrior](ref/arc-magus/magic-warrior)||||||||X|||X||X||||||||X|X|||||||
-|[Mindblade](ref/arc-magus/mindblade)|X||X|X|||||||X|X|||||||||X|X|X|X|X||||
-|[Myrmidarch](ref/arc-magus/myrmidarch)||||||||||||X||X||X|X||||X|X|X|X|X||X||
-|[Nature-Bonded Magus](ref/arc-magus/nature-bonded-magus)|X|||||||||||X|||||||||||X|X|||||
-|[Puppetmaster](ref/arc-magus/puppetmaster)|X||X|X|||||X|X|X|X||||||X||X|X|X||||X|X||
-|[Sigilus](ref/arc-magus/sigilus)|||X|X||||||||||||||||||||||X|||
-|[Skirnir](ref/arc-magus/skirnir)|||||||||X||X|X||||||||X|X|X|X||X||||
-|Sorrowblade|||||||||||||X|||X|||X||||||||||
-|[Soul Forger](ref/arc-magus/soul-forger)|||||||||X||X|X|||||||||||X|X|X||||
-|[Spell Dancer](ref/arc-magus/spell-dancer)|X||X|X||X|||||||||||||||||||||||
-|[Spell Trapper](ref/arc-magus/spell-trapper)||||||||X||X|||||||||||||X||||||
-|[Spellblade](ref/arc-magus/spellblade)||||||||||||||||||||||||||X|||
-|[Spire Defender](ref/arc-magus/spire-defender)||X|||||||||||||||||||||X|||||X|
-|[Staff Magus](ref/arc-magus/staff-magus)||X|X|X||||||X||||||||||||||||||X|
+|Archetype|Arcane Pool|Armor Proficiency|Medium Armor|Heavy Armor|Bonus Feats|5th-level Bonus Feat|Cantrips|Class Skills|Counterstrike|Fighter Training|Greater Spell Access|Knowledge Pool|3rd-level Magus Arcana|6th-level Magus Arcana|9th-level Magus Arcana|12th-level Magus Arcana|18th-level Magus Arcana|Magus Arcana|Skill Ranks|Skills|Speed Weapon Property|Spell Combat|Improved Spell Combat|Greater Spell Combat|Spell Recall|Improved Spell Recall|Spellcasting|Spellstrike|True Magus|Weapon Proficiency|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Armored Battlemage](ref/arc-magus/armored-battlemage)|X|X|||||||||||X||||X|||||X|X|X|||||||
+|[Beastblade](ref/arc-magus/beastblade)||||||||||||X|X||||||||||||X|X|||||
+|[Bladebound](ref/arc-magus/bladebound)|X||||||||||||X||||||||||||||||||
+|[Card Caster](ref/arc-magus/card-caster)|X||||||||||||X|||||||||||||||X|||
+|[Deep Marshal](ref/arc-magus/deep-marshal)|X|X|X|X|||||||||X|||||||||X|||||X|X|||
+|[Eldritch Archer](ref/arc-magus/eldritch-archer)|X|||||||X|X|||||||||||||X||||||X|||
+|[Eldritch Scion](ref/arc-magus/eldritch-scion)|X|||||||||||X||||||||||X|X|X|X||X||||
+|[Elemental Knight](ref/arc-magus/elemental-knight)|||||||||||||||||||||||||X||||||
+|[Esoteric](ref/arc-magus/esoteric)|X|X|X|X|X||||||||||||||||||||X|X|X|X||X|
+|[Fiend Flayer](ref/arc-magus/fiend-flayer)|||||||||||||||||||||||||||||||
+|[Greensting Slayer](ref/arc-magus/greensting-slayer)|X||X|X|||||||||||||||||||||||||||
+|[Hexbreaker](ref/arc-magus/hexbreaker)|||||||||||||||||||||||||X|X|||||
+|[Hexcrafter](ref/arc-magus/hexcrafter)|||||||||||||||||||||||||X||||||
+|[Iron-Ring Striker](ref/arc-magus/iron-ring-striker)|X||X|X||X|||X|||X|||||||||||||||X|X||X|
+|[Jistkan Artificer](ref/arc-magus/jistkan-artificer)|X||||||X||||||X||||||||||||||X|X|||
+|[Kapenia Dancer](ref/arc-magus/kapenia-dancer)||X|||||||||||||||||||||||||X|||X|
+|[Kensai](ref/arc-magus/kensai)||X|X|X|||||||X|X|||X||||||||||X|X|X||X|X|
+|[Magic Warrior](ref/arc-magus/magic-warrior)||||||||X|||X||X||||||||||X|X|||||||
+|[Mindblade](ref/arc-magus/mindblade)|X||X|X|||||||X|X|||||||||||X|X|X|X|X||||
+|[Myrmidarch](ref/arc-magus/myrmidarch)||||||||||X||X||X||X|X||||||X|X|X|X|X||X||
+|[Nature-Bonded Magus](ref/arc-magus/nature-bonded-magus)|X|||||||||||X|||||||||||||X|X|||||
+|[Puppetmaster](ref/arc-magus/puppetmaster)|X||X|X|||||X|X|X|X|||||||X|X||X|X|X||||X|X||
+|[Sigilus](ref/arc-magus/sigilus)|||X|X||||||||||||||||||||||||X|||
+|[Skirnir](ref/arc-magus/skirnir)|||||||||X||X|X||||||||||X|X|X|X||X|X|||
+|Sorrowblade|||||||||||||X|||X|||||X||||||||||
+|[Soul Forger](ref/arc-magus/soul-forger)|||||||||X||X|X|||||||||||||X|X|X|X|||
+|[Spell Dancer](ref/arc-magus/spell-dancer)|X||X|X||X||X|||||||||||||||||||||||
+|[Spell Trapper](ref/arc-magus/spell-trapper)||||||||X||X||||||||X|||||||X||||||
+|[Spellblade](ref/arc-magus/spellblade)||||||||||||||||||||||||||||X|||
+|[Spire Defender](ref/arc-magus/spire-defender)||X|||||||||||||||||||||||X|||||X|
+|[Staff Magus](ref/arc-magus/staff-magus)||X|X|X||||||X||||||||||||||||||||X|
 
 ### Favored Class Bonuses
 

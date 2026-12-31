@@ -398,7 +398,7 @@ take this bond further, using their link to call down the wrath of nature upon t
 
 **Class:** warpriest
 
-**Modifies or Replaces:** Sacred Weapon; 3rd-level Bonus Feat; Channel Energy
+**Modifies or Replaces:** Blessings; Sacred Weapon; 3rd-level Bonus Feat; Channel Energy
 
 **Description:** Champions of the faith are crusaders who use the power of their divine patron to
 annihilate the faith's enemies.
@@ -426,7 +426,7 @@ dangers to the mind and the soul.
 
 **Class:** warpriest
 
-**Modifies or Replaces:** 3rd, 6th, 9th, 12th, 18th-level Bonus Feat
+**Modifies or Replaces:** Alignment; 3rd, 6th, 9th, 12th, 18th-level Bonus Feat
 
 **Description:** Divine champions are unswervingly devoted to their causes, and specialize in
 bringing battle to the enemies of their faiths.
@@ -541,7 +541,7 @@ on their fists and whatever protection their deity bestows on them.
 
 **Class:** warpriest
 
-**Modifies or Replaces:** Focus Weapon; Sacred Weapon; Sacred Armor
+**Modifies or Replaces:** Focus Weapon; Sacred Weapon; Channel Energy; Sacred Armor
 
 **Description:** Shieldbearers are divine warriors who stand on the front lines of battle, shoulder
 to shoulder with the soldiers of their people.
@@ -562,10 +562,10 @@ the face of any opposition, no matter how dire.
 |Archetype|Alignment|Armor Proficiency|Aspect of War|Blessings|Blessings (Major)|Bonus Feats|3rd-level Bonus Feat|6th-level Bonus Feat|9th-level Bonus Feat|12th-level Bonus Feat|15th-level Bonus Feat|18th-level Bonus Feat|Bonus Languages|Channel Energy|Class Skills|Deity|Fervor|Focus Weapon|Sacred Armor|Sacred Weapon|Skill Ranks|Spellcasting|Spontaneous Casting|Weapon Proficiency|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |[Calamity Caller](ref/arc-warpriest/calamity-caller)|||X|X||X||||||||||||X||X|||||
-|[Champion of the Faith](ref/arc-warpriest/champion-of-the-faith)|||||||X|||||||X||||||X|||||
+|[Champion of the Faith](ref/arc-warpriest/champion-of-the-faith)||||X|||X|||||||X||||||X|||||
 |[Cult Leader](ref/arc-warpriest/cult-leader)||X|||||X||X|X|X|||X|X|||X|||X|||X|
 |[Disenchanter](ref/arc-warpriest/disenchanter)||||||X||X||||||X|||||||||||
-|[Divine Champion](ref/arc-warpriest/divine-champion)|||||||X|X|X|X||X|||||||||||||
+|[Divine Champion](ref/arc-warpriest/divine-champion)|X||||||X|X|X|X||X|||||||||||||
 |[Divine Commander](ref/arc-warpriest/divine-commander)||||X|||X|X||X|X||||||||||||||
 |[Feral Champion](ref/arc-warpriest/feral-champion)||||X|||||||||||||||X|X|||||
 |[Fist of the Godclaw](ref/arc-warpriest/fist-of-the-godclaw)|X||X|X|||X|X||X||||||X|||||||||
@@ -577,7 +577,7 @@ the face of any opposition, no matter how dire.
 |[Proclaimer](ref/arc-warpriest/proclaimer)|X|||||||||||||X||X|X||X||||X||
 |[Proselytizer](ref/arc-warpriest/proselytizer)||X||X|X||X||||||||||||X|X||||X|
 |[Sacred Fist](ref/arc-warpriest/sacred-fist)||X|||||X|X|X|X||X|||X|||X|X|X||||X|
-|[Shieldbearer](ref/arc-warpriest/shieldbearer)||||||||||||||||||X|X|X|||||
+|[Shieldbearer](ref/arc-warpriest/shieldbearer)||||||||||||||X||||X|X|X|||||
 |[Sixth Wing Bulwark](ref/arc-warpriest/sixth-wing-bulwark)||X||||||X||X||X||||||X|X|X|||||
 
 ### Favored Class Bonuses

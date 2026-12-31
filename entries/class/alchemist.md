@@ -411,7 +411,7 @@ learn to turn bombs into traps.
 
 **Class:** alchemist
 
-**Modifies or Replaces:** Class Skills; Bombs; 2nd-level Discovery
+**Modifies or Replaces:** Class Skills; Alchemy; Bombs; 2nd-level Discovery
 
 **Description:** Aquachymists are those rare few alchemists of land-dwelling and aquatic races alike
 who strive to unlock new and fantastic secrets of alchemy that can be discovered only in the water's
@@ -507,7 +507,7 @@ how to create new life.
 
 **Class:** alchemist
 
-**Modifies or Replaces:** Mutagen
+**Modifies or Replaces:** Mutagen; Discovery
 
 **Description:** Crimson chymists turn to the alchemical arts, infusing their bodies with the
 mutagenic essence of the Mantis God.
@@ -573,7 +573,7 @@ ghosts and other incorporeal creatures.
 
 **Class:** alchemist
 
-**Modifies or Replaces:** Brew Potion
+**Modifies or Replaces:** Extracts; Brew Potion; Bombs
 
 **Description:** Alchemists capable of distilling spectral horrors into alchemical reagents.
 
@@ -601,8 +601,8 @@ negative energy.
 
 **Class:** alchemist
 
-**Modifies or Replaces:** Class Skills; Alchemy; Poison Resistance; Poison Immunity; Poison Use;
-Swift Poisoning
+**Modifies or Replaces:** Class Skills; Alchemy; Brew Potion; Bombs; Poison Resistance; Poison
+Immunity; Poison Use; Swift Poisoning
 
 **Description:** Energy scientists fervently prepare themselves to overcome exposure to specific
 elemental hazards so that they can traverse the Elemental Planes in search of novel discoveries and
@@ -758,8 +758,8 @@ understand her work.
 
 **Class:** alchemist
 
-**Modifies or Replaces:** Class Skills; Bomb; Extracts; Throw Anything; Swift Alchemy; Swift
-Poisoning; Instant Alchemy
+**Modifies or Replaces:** Class Skills; Alchemy; Bomb; Extracts; Throw Anything; Mutagen; Swift
+Alchemy; Swift Poisoning; Instant Alchemy
 
 **Description:** Metamorphs eschew traditional alchemy, focusing on internal chemistry and the
 transfiguration of living forms.
@@ -833,8 +833,8 @@ worked tirelessly to master new diseases and disease-delivery systems.
 
 **Class:** alchemist
 
-**Modifies or Replaces:** Poison Use; Poison Resistance +4; Poison Resistance +6; Poison Immunity;
-Persistent Mutagen; 18th-level Discovery
+**Modifies or Replaces:** Class Skills; Poison Use; Poison Resistance +4; Poison Resistance +6;
+Poison Immunity; Persistent Mutagen; 18th-level Discovery
 
 **Description:** Some alchemists are obsessed with collecting and preserving exotic creatures.
 
@@ -842,7 +842,7 @@ Persistent Mutagen; 18th-level Discovery
 
 **Class:** alchemist
 
-**Modifies or Replaces:** Brew Potion; Throw Anything; Bombs; Mutagen
+**Modifies or Replaces:** Weapon and Armor Proficiency; Brew Potion; Throw Anything; Bombs; Mutagen
 
 **Description:** Obsessed with discovering the origins of life, promethean alchemists build
 constructs they gradually endow with life.
@@ -889,7 +889,7 @@ from both poisons and diseases for the nobles and their guests.
 
 **Class:** alchemist
 
-**Modifies or Replaces:** Mutagen
+**Modifies or Replaces:** Class Skills; Mutagen
 
 **Description:** (Gnome Only) The saboteur is an alchemist who specializes in destroying the plans,
 materials, and allies of his enemies.
@@ -898,7 +898,7 @@ materials, and allies of his enemies.
 
 **Class:** alchemist
 
-**Modifies or Replaces:** Mutagen; Swift Alchemy
+**Modifies or Replaces:** Alignment; Mutagen; Swift Alchemy
 
 **Description:** (Must worship a deity) Sacrament alchemists serve in a great variety of priestly
 roles for their deities.
@@ -937,7 +937,7 @@ knowledge to create devastating land mines.
 
 **Class:** alchemist
 
-**Modifies or Replaces:** Brew Potion; Bombs; Throw Anything; Poison Use
+**Modifies or Replaces:** Class Skills; Brew Potion; Bombs; Throw Anything; Discovery; Poison Use
 
 **Description:** The vaultbreaker combines stealth with his bomb-making talents to construct special
 focused charges that can disable or destroy hinges, locks, and similar mechanisms.
@@ -970,71 +970,71 @@ to manipulate and entice giant vultures or dire bats to do their bidding.
 
 ### Archetypes by Feature
 
-|Archetype|Alchemy|Swift Alchemy|Instant Alchemy|Alignment|Bombs|7th-level Bomb Damage Increase|13th-level Bomb Damage Increase|15th-level Bomb Damage Increase|17th-level Bomb Damage Increase|Brew Potion|Class Skills|2nd-level Discovery|4th-level Discovery|6th-level Discovery|8th-level Discovery|10th-level Discovery|12th-level Discovery|16th-level Discovery|18th-level Discovery|Extracts|Key Ability Score|Mutagen|Persistent Mutagen|Poison Use|Swift Poisoning|Poison Resistance|Poison Resistance +2|Poison Resistance +4|Poison Resistance +6|Poison Immunity|Throw Anything|Weapon/Armor Proficiency|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Aerochemist](ref/arc-alchemist/aerochemist)||X||||||||||||||||||||X|X|X|X|X|||||||
-|[Alchemical Sapper](ref/arc-alchemist/alchemical-sapper)||X|||X||||||X|||X||||||||X||||X||||X|||
-|[Alchemical Trapper](ref/arc-alchemist/alchemical-trapper)||||||||||||X|X||||||||||||||||||||
-|[Aquachymist](ref/arc-alchemist/aquachymist)|||||X||||||X|X|||||||||||||||||||||
-|[Beastmorph](ref/arc-alchemist/beastmorph)||X|||||||||||||||||||||X||X|||||X|||
-|[Blazing Torchbearer](ref/arc-alchemist/blazing-torchbearer)||||||||||X|||X|||||||||||X|||||||||
-|[Blightseeker](ref/arc-alchemist/blightseeker)|||||X|||||||||X|||X||X||||X||||||||||
-|[Blood Alchemist](ref/arc-alchemist/blood-alchemist)||||X|X|||||||||||||||||X|||||||||||
-|[Bogborn Alchemist](ref/arc-alchemist/bogborn-alchemist)|||||||||||X||||||||||||||||||||X||
-|[Bramble Brewer](ref/arc-alchemist/bramble-brewer)||||||||||||X||||||||||X|||||||||||
-|[Chirurgeon](ref/arc-alchemist/chirurgeon)||||||||||||||||||||||||X||||X||X|||
-|[Clone Master](ref/arc-alchemist/clone-master)|||||X||||||||||||||||||||||||X|X|||
-|[Concocter](ref/arc-alchemist/concocter)||||||||||||X|X|X|||||||||||X||||||||
-|[Construct Rider](ref/arc-alchemist/construct-rider)||||||||||X|X||X|||||||X||X|||||||||||
-|[Crimson Chymist](ref/arc-alchemist/crimson-chymist)||||||||||||||||||||||X|||||||||||
-|[Cruorchymist](ref/arc-alchemist/cruorchymist)||||||||||X||||||||||||X||X|X|X||||X|||
-|[Crypt Breaker](ref/arc-alchemist/crypt-breaker)|||||X|||||X||||||||||||X|X||||||||||
-|[Deep Bomber](ref/arc-alchemist/deep-bomber)||X|X|||||||||||||||||||||X|X||||||||
-|[Dimensional Excavator](ref/arc-alchemist/dimensional-excavator)|||||||||||||X||||||||||||||||||||
-|[Dragonblood Chymist](ref/arc-alchemist/dragonblood-chymist)||||||||||||X|||||X|X||||X||X|X|X|||||X||
-|[Ectochymist](ref/arc-alchemist/ectochymist)|||||X||||||X||||X|||||||||X|X|X||||X|||
-|[Ectoplasm Master](ref/arc-alchemist/ectoplasm-master)||||||||||X|||||||||||||||||||||||
-|[Eldritch Poisoner](ref/arc-alchemist/eldritch-poisoner)|||||X||||||||X|||||||||X|X||||||||X||
-|[Energist](ref/arc-alchemist/energist)|||||X|||||||X||||||||X|||||X|X||||X|X||
-|[Energy Scientist](ref/arc-alchemist/energy-scientist)|X||||||||||X|||||||||||||X|X|X||||X|||
-|[Fermenter](ref/arc-alchemist/fermenter)||||||||||||||||X||||||||X|X|X|||||||
-|[Fire Bomber](ref/arc-alchemist/fire-bomber)|||||X||||||||X||||||||||X||||||X|X|X|X|
-|[First World Innovator](ref/arc-alchemist/first-world-innovator)|||||X|||||X||||||||||||||X|X|X||||X|||
-|[Gloom Chymist](ref/arc-alchemist/gloom-chymist)|||||X|||||||||||||||||||X|X|X|||||||
-|[Grenadier](ref/arc-alchemist/grenadier)||||||||||X||||||||||||||X|X|X||||X|||
-|[Grenadier (MC)](ref/arc-alchemist/grenadier-mc)||||||||||X||||||||||||||X|X|X||||X|||
-|[Gun Chemist](ref/arc-alchemist/gun-chemist)|||||X|||||X|||||||||||||||X|X|||||X|X|
-|[Herbalist](ref/arc-alchemist/herbalist)|X||||X||||||||||||||||X|||X||X||||X|X||
-|[Homunculist](ref/arc-alchemist/homunculist)||||||||||||||||||||||X||X|X|X||||X|||
-|[Horticulturist](ref/arc-alchemist/horticulturist)|||||X|||||||X|X|||||||||X|X|X||X||||X|||
-|[Ice Chemist](ref/arc-alchemist/ice-chemist)|||||X|||||||X||||||||||||||X||||X|||
-|[Inspired Chemist](ref/arc-alchemist/inspired-chemist)||||||||||||||||||||||X|||||||||||
-|[Internal Alchemist](ref/arc-alchemist/internal-alchemist)||X|||||||||||||||||||||||X||||||X||
-|[Interrogator](ref/arc-alchemist/interrogator)|||||X||||||X|||||||||||X|X||||||||||
-|[Mad Scientist](ref/arc-alchemist/mad-scientist)|X|||||||||||X|X|||||||||X|||||||||||
-|[Metamorph](ref/arc-alchemist/metamorph)||X|X||X||||||X|||||||||X|||||X||||||X||
-|[Mindchemist](ref/arc-alchemist/mindchemist)||||||||||||||||||||||X||X|||||||||
-|[Mixologist](ref/arc-alchemist/mixologist)|X|||||||||X||X||||||||||X|X|||X|||||||
-|[Mnemostiller](ref/arc-alchemist/mnemostiller)|X||||X||||||||||||||||X|X||X||X|||||X||
-|[Oenopion Researcher](ref/arc-alchemist/oenopion-researcher)||X||||||||||||||||||||||X|||||||||
-|[Oozemaster](ref/arc-alchemist/oozemaster)|||||X|||||X|X|||||||||||||||X||||X|||
-|[Perfumer](ref/arc-alchemist/perfumer)|||||X|||||X||||||||||X||X|X||||||||||
-|[Plague Bringer](ref/arc-alchemist/plague-bringer)||||||||||||||||||||||X||||X||||X|||
-|[Preservationist](ref/arc-alchemist/preservationist)|||||||||||||||||||X||||X|X||||X|X|X|||
-|[Promethean Alchemist](ref/arc-alchemist/promethean-alchemist)|||||X|||||X||||||||||||X|||||||||X||
-|[Psychonaut](ref/arc-alchemist/psychonaut)|||||X|||X|X|||||||||||||||||||X|X|X|||
-|[Ragechemist](ref/arc-alchemist/ragechemist)||||||||||||||||||||||||X|X|||||X|||
-|[Reanimator](ref/arc-alchemist/reanimator)|||||X|X|X|X|||||||||||||||||||||||||
-|[Royal Alchemist](ref/arc-alchemist/royal-alchemist)|||||||||||X|||||||||||||X|X||||||||
-|[Saboteur](ref/arc-alchemist/saboteur)||||||||||||||||||||||X|||||||||||
-|[Sacrament Alchemist](ref/arc-alchemist/sacrament-alchemist)||X||||||||||||||||||||X|||||||||||
-|[Tinkerer](ref/arc-alchemist/tinkerer)||||||||||||||||||||||X|X|X|X|X||||X|||
-|[Toxicant](ref/arc-alchemist/toxicant)||||||||||||||||||||||X|X||||||||||
-|[Trap Breaker](ref/arc-alchemist/trap-breaker)||||||||||||||||||||||||X|X||X|X|X|X|||
-|[Vaultbreaker](ref/arc-alchemist/vaultbreaker)|||||X|||||X||||||||||||||X|||||||X||
-|[Vivisectionist](ref/arc-alchemist/vivisectionist)|||||X||||||||||||||||||||||||||||
-|[Wasteland Blightbreaker](ref/arc-alchemist/wasteland-blightbreaker)|||||||||||||||X||||||||||X||X||X||||
-|[Winged Marauder](ref/arc-alchemist/winged-marauder)|||||||||||X|||||||||||X|X||||||||||
+|Archetype|Alchemy|Swift Alchemy|Instant Alchemy|Alignment|Bombs|7th-level Bomb Damage Increase|13th-level Bomb Damage Increase|15th-level Bomb Damage Increase|17th-level Bomb Damage Increase|Brew Potion|Class Skills|2nd-level Discovery|4th-level Discovery|6th-level Discovery|8th-level Discovery|10th-level Discovery|12th-level Discovery|16th-level Discovery|18th-level Discovery|Discovery|Extracts|Key Ability Score|Mutagen|Persistent Mutagen|Poison Use|Swift Poisoning|Poison Resistance|Poison Resistance +2|Poison Resistance +4|Poison Resistance +6|Poison Immunity|Throw Anything|Weapon/Armor Proficiency|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Aerochemist](ref/arc-alchemist/aerochemist)||X|||||||||||||||||||||X|X|X|X|X|||||||
+|[Alchemical Sapper](ref/arc-alchemist/alchemical-sapper)||X|||X||||||X|||X|||||||X||X||||X||||X|||
+|[Alchemical Trapper](ref/arc-alchemist/alchemical-trapper)||||||||||||X|X|||||||||||||||||||||
+|[Aquachymist](ref/arc-alchemist/aquachymist)|X||||X||||||X|X||||||||||||||||||||||
+|[Beastmorph](ref/arc-alchemist/beastmorph)||X||||||||||||||||||||||X||X|||||X|||
+|[Blazing Torchbearer](ref/arc-alchemist/blazing-torchbearer)||||||||||X|||X||||||||||||X|||||||||
+|[Blightseeker](ref/arc-alchemist/blightseeker)|||||X|||||||||X|||X||X|||||X||||||||||
+|[Blood Alchemist](ref/arc-alchemist/blood-alchemist)||||X|X||||||||||||||||||X|||||||||||
+|[Bogborn Alchemist](ref/arc-alchemist/bogborn-alchemist)|||||||||||X|||||||||||||||||||||X||
+|[Bramble Brewer](ref/arc-alchemist/bramble-brewer)||||||||||||X|||||||||||X|||||||||||
+|[Chirurgeon](ref/arc-alchemist/chirurgeon)|||||||||||||||||||||||||X||||X||X|||
+|[Clone Master](ref/arc-alchemist/clone-master)|||||X|||||||||||||||||||||||||X|X|||
+|[Concocter](ref/arc-alchemist/concocter)||||||||||||X|X|X||||||||||||X||||||||
+|[Construct Rider](ref/arc-alchemist/construct-rider)||||||||||X|X||X||||||||X||X|||||||||||
+|[Crimson Chymist](ref/arc-alchemist/crimson-chymist)||||||||||||||||||||X|||X|||||||||||
+|[Cruorchymist](ref/arc-alchemist/cruorchymist)||||||||||X|||||||||||||X||X|X|X||||X|||
+|[Crypt Breaker](ref/arc-alchemist/crypt-breaker)|||||X|||||X|||||||||||||X|X||||||||||
+|[Deep Bomber](ref/arc-alchemist/deep-bomber)||X|X||||||||||||||||||||||X|X||||||||
+|[Dimensional Excavator](ref/arc-alchemist/dimensional-excavator)|||||||||||||X|||||||||||||||||||||
+|[Dragonblood Chymist](ref/arc-alchemist/dragonblood-chymist)||||||||||||X|||||X|X|||||X||X|X|X|||||X||
+|[Ectochymist](ref/arc-alchemist/ectochymist)|||||X||||||X||||X||||||||||X|X|X||||X|||
+|[Ectoplasm Master](ref/arc-alchemist/ectoplasm-master)|||||X|||||X|||||||||||X|||||||||||||
+|[Eldritch Poisoner](ref/arc-alchemist/eldritch-poisoner)|||||X||||||||X||||||||||X|X||||||||X||
+|[Energist](ref/arc-alchemist/energist)|||||X|||||||X|||||||||X|||||X|X||||X|X||
+|[Energy Scientist](ref/arc-alchemist/energy-scientist)|X||||X|||||X|X||||||||||||||X|X|X||||X|||
+|[Fermenter](ref/arc-alchemist/fermenter)||||||||||||||||X|||||||||X|X|X|||||||
+|[Fire Bomber](ref/arc-alchemist/fire-bomber)|||||X||||||||X|||||||||||X||||||X|X|X|X|
+|[First World Innovator](ref/arc-alchemist/first-world-innovator)|||||X|||||X|||||||||||||||X|X|X||||X|||
+|[Gloom Chymist](ref/arc-alchemist/gloom-chymist)|||||X||||||||||||||||||||X|X|X|||||||
+|[Grenadier](ref/arc-alchemist/grenadier)||||||||||X|||||||||||||||X|X|X||||X|||
+|[Grenadier (MC)](ref/arc-alchemist/grenadier-mc)||||||||||X|||||||||||||||X|X|X||||X|||
+|[Gun Chemist](ref/arc-alchemist/gun-chemist)|||||X|||||X||||||||||||||||X|X|||||X|X|
+|[Herbalist](ref/arc-alchemist/herbalist)|X||||X|||||||||||||||||X|||X||X||||X|X||
+|[Homunculist](ref/arc-alchemist/homunculist)|||||||||||||||||||||||X||X|X|X||||X|||
+|[Horticulturist](ref/arc-alchemist/horticulturist)|||||X|||||||X|X||||||||||X|X|X||X||||X|||
+|[Ice Chemist](ref/arc-alchemist/ice-chemist)|||||X|||||||X|||||||||||||||X||||X|||
+|[Inspired Chemist](ref/arc-alchemist/inspired-chemist)|||||||||||||||||||||||X|||||||||||
+|[Internal Alchemist](ref/arc-alchemist/internal-alchemist)||X||||||||||||||||||||||||X||||||X||
+|[Interrogator](ref/arc-alchemist/interrogator)|||||X||||||X||||||||||||X|X||||||||||
+|[Mad Scientist](ref/arc-alchemist/mad-scientist)|X|||||||||||X|X||||||||||X|||||||||||
+|[Metamorph](ref/arc-alchemist/metamorph)|X|X|X||X||||||X||||||||||X||X|||X||||||X||
+|[Mindchemist](ref/arc-alchemist/mindchemist)|||||||||||||||||||||||X||X|||||||||
+|[Mixologist](ref/arc-alchemist/mixologist)|X|||||||||X||X|||||||||||X|X|||X|||||||
+|[Mnemostiller](ref/arc-alchemist/mnemostiller)|X||||X|||||||||||||||||X|X||X||X|||||X||
+|[Oenopion Researcher](ref/arc-alchemist/oenopion-researcher)||X|||||||||||||||||||||||X|||||||||
+|[Oozemaster](ref/arc-alchemist/oozemaster)|||||X|||||X|X||||||||||||||||X||||X|||
+|[Perfumer](ref/arc-alchemist/perfumer)|||||X|||||X|||||||||||X||X|X||||||||||
+|[Plague Bringer](ref/arc-alchemist/plague-bringer)|||||||||||||||||||||||X||||X||||X|||
+|[Preservationist](ref/arc-alchemist/preservationist)|||||||||||X||||||||X|||||X|X||||X|X|X|||
+|[Promethean Alchemist](ref/arc-alchemist/promethean-alchemist)|||||X|||||X|||||||||||||X|||||||||X|X|
+|[Psychonaut](ref/arc-alchemist/psychonaut)|||||X|||X|X||||||||||||||||||||X|X|X|||
+|[Ragechemist](ref/arc-alchemist/ragechemist)|||||||||||||||||||||||||X|X|||||X|||
+|[Reanimator](ref/arc-alchemist/reanimator)|||||X|X|X|X||||||||||||||||||||||||||
+|[Royal Alchemist](ref/arc-alchemist/royal-alchemist)|||||||||||X||||||||||||||X|X||||||||
+|[Saboteur](ref/arc-alchemist/saboteur)|||||||||||X||||||||||||X|||||||||||
+|[Sacrament Alchemist](ref/arc-alchemist/sacrament-alchemist)||X||X|||||||||||||||||||X|||||||||||
+|[Tinkerer](ref/arc-alchemist/tinkerer)|||||||||||||||||||||||X|X|X|X|X||||X|||
+|[Toxicant](ref/arc-alchemist/toxicant)|||||||||||||||||||||||X|X||||||||||
+|[Trap Breaker](ref/arc-alchemist/trap-breaker)|||||||||||||||||||||||||X|X||X|X|X|X|||
+|[Vaultbreaker](ref/arc-alchemist/vaultbreaker)|||||X|||||X|X|||||||||X|||||X|||||||X||
+|[Vivisectionist](ref/arc-alchemist/vivisectionist)|||||X|||||||||||||||||||||||||||||
+|[Wasteland Blightbreaker](ref/arc-alchemist/wasteland-blightbreaker)|||||||||||||||X|||||||||||X||X||X||||
+|[Winged Marauder](ref/arc-alchemist/winged-marauder)|||||||||||X||||||||||||X|X||||||||||
 
 ### Favored Class Bonuses
 

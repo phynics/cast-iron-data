@@ -456,8 +456,8 @@ to spread fear among his foes and infect entire populations with it.
 
 **Class:** antipaladin
 
-**Modifies or Replaces:** Code of Conduct; Aura of Evil; Detect Good; Smite Good; Touch of
-Corruption; Aura of Cowardice; Plague Bringer; Cruelty; Channel Negative Energy; Spells; Fiendish
+**Modifies or Replaces:** Alignment; Code of Conduct; Aura of Evil; Detect Good; Smite Good; Touch
+of Corruption; Aura of Cowardice; Plague Bringer; Cruelty; Channel Negative Energy; Spells; Fiendish
 Boon; Aura of Despair; Aura of Vengeance; Aura of Sin; Aura of Depravity; Unholy Champion
 
 **Description:** Between the selfless nobility of paladins and the chaotic menace of antipaladins,
@@ -504,24 +504,24 @@ with finding and destroying the seals that bind him within Gallowspire.
 
 **Class:** antipaladin
 
-**Modifies or Replaces:** Code of Conduct; Class Skills; Fiendish Boon
+**Modifies or Replaces:** Alignment; Code of Conduct; Class Skills; Fiendish Boon
 
 **Description:** Tyrants are manipulative and lawful antipaladins, chess masters who arrange things
 behind the scenes to ensure that whatever happens, evil always wins, and the tyrant along with it.
 
 ### Archetypes by Feature
 
-|Archetype|Aura of Cowardice|Aura of Depravity|Aura of Despair|Aura of Evil|Aura of Sin|Aura of Vengeance|Channel Negative Energy|Class Skills|Code of Conduct|Cruelty|15th-level Cruelty|Detect Good|Fiendish Boon|Plague Bringer|Smite Good|10th-level Smite Good use|Spellcasting|Touch of Corruption|Unholy Champion|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|[Blighted Myrmidon](ref/arc-antipaladin/blighted-myrmidon)||||||X|||||X||X||X|X|||X|
-|[Dread Vanguard](ref/arc-antipaladin/dread-vanguard)|||||X||||||||||||X|||
-|[Fearmonger](ref/arc-antipaladin/fearmonger)||||||||||X||||||||X||
-|[Insinuator](ref/arc-antipaladin/insinuator)|X|X|X|X|X|X|X||X|X||X|X|X|X||X|X|X|
-|[Iron Tyrant](ref/arc-antipaladin/iron-tyrant)|||||||X|||X|||X|||||X||
-|[Knight of the Sepulcher](ref/arc-antipaladin/knight-of-the-sepulcher)||X|X||X|X||||X|||X|||X|||X|
-|[Rough Rampager](ref/arc-antipaladin/rough-rampager)|X||X||X|||||||||||||||
-|[Seal-Breaker](ref/arc-antipaladin/seal-breaker)|X||X|||X|||||||X|||||||
-|[Tyrant](ref/arc-antipaladin/tyrant)||||||||X|X||||X|||||||
+|Archetype|Alignment|Aura of Cowardice|Aura of Depravity|Aura of Despair|Aura of Evil|Aura of Sin|Aura of Vengeance|Channel Negative Energy|Class Skills|Code of Conduct|Cruelty|15th-level Cruelty|Detect Good|Fiendish Boon|Plague Bringer|Smite Good|10th-level Smite Good use|Spellcasting|Touch of Corruption|Unholy Champion|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|[Blighted Myrmidon](ref/arc-antipaladin/blighted-myrmidon)|||||||X|||||X||X||X|X|||X|
+|[Dread Vanguard](ref/arc-antipaladin/dread-vanguard)||||||X||||||||||||X|||
+|[Fearmonger](ref/arc-antipaladin/fearmonger)|||||||||||X||||||||X||
+|[Insinuator](ref/arc-antipaladin/insinuator)|X|X|X|X|X|X|X|X||X|X||X|X|X|X||X|X|X|
+|[Iron Tyrant](ref/arc-antipaladin/iron-tyrant)||||||||X|||X|||X|||||X||
+|[Knight of the Sepulcher](ref/arc-antipaladin/knight-of-the-sepulcher)|||X|X||X|X||||X|||X|||X|||X|
+|[Rough Rampager](ref/arc-antipaladin/rough-rampager)||X||X||X|||||||||||||||
+|[Seal-Breaker](ref/arc-antipaladin/seal-breaker)||X||X|||X|||||||X|||||||
+|[Tyrant](ref/arc-antipaladin/tyrant)|X||||||||X|X||||X|||||||
 
 ### Favored Class Bonuses
 
