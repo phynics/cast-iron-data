@@ -120,7 +120,7 @@ body = [
   ],
   [
     { text = "76–100" },
-    { text = "" },
+    { text = "_Gloves of swimming and climbing_" },
     { text = "6,250 gp" },
   ],
   [
@@ -180,7 +180,8 @@ body = [
   ],
   [
     { text = "77–100" },
-    { text = "_Gloves of dueling_15,000 gp" },
+    { text = "_Gloves of dueling_" },
+    { text = "15,000 gp" },
   ],
   [
     { text = "d%", header = true },
