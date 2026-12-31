@@ -86,7 +86,7 @@ Per day: 3/day: summon plants\
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 20
 Concentration: +31
 9th-level spells: antipathy (DC 30), quickened cure serious wounds, foresight, greater siege of trees, quickened wall of thorns

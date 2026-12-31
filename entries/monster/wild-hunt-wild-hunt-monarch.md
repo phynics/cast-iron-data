@@ -82,7 +82,7 @@ Per day: 3/day: quickened charm monster (DC 22), greater command (DC 23), halluc
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 17
 Concentration: +25
 9th-level spells: foresight
