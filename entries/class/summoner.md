@@ -234,7 +234,7 @@ have more than one _[summon monster](ref/spell/summon-monster)_ or _[gate](ref/s
 active in this way at one time. If this ability is used again, any existing
 _[summon monster](ref/spell/summon-monster)_ or _[gate](ref/spell/gate)_ immediately ends. These
 summon spells are considered to be part of his spell list for the purposes of spell trigger and
-spell completion items. In addition, he can expend uses of this ability to fufill the construction
+spell completion items. In addition, he can expend uses of this ability to fulfill the construction
 requirements of any magic item he creates, so long as he can use this ability to cast the required
 spell.
 

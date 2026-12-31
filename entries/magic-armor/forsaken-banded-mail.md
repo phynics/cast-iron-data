@@ -32,7 +32,7 @@ Weight: 35 lbs.
 :::
 
 A massive skull adorns the chest piece of this suit of +1 [banded mail](ref/eq-armor/banded-mail),
-and smaller gilted images of defaced holy symbols cover the other parts of the armor. The wearer of
+and smaller gilded images of defaced holy symbols cover the other parts of the armor. The wearer of
 the armor cannot cast divine spells or use any spell-like supernatural ability gained from a
 connection to a deity. The wearer gains SR 19 against any divine-origin spell,
 [spell-like ability](ref/umr/spell-like-abilities), or supernatural ability (such as a domain

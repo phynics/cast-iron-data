@@ -34,7 +34,7 @@ Alignment: chaotic good
 Size: large
 Type: Outsider (native)
 Init: +4
-Senses: darkvison 60 ft., [low-light vision](ref/rule/low-light-vision), scent; Perception +14
+Senses: darkvision 60 ft., [low-light vision](ref/rule/low-light-vision), scent; Perception +14
 Aura: magic circle against evil\*
 AC: 17, touch 13, flat-footed 13 (+4 Dex, +4 natural, -1 size; +2 deflection vs. evil)
 hp: 42 (4d10+20)
@@ -127,7 +127,7 @@ same level as its Hit Dice. The smite persists until the target is dead or the h
 _Spell-Like Abilities_: A half-celestial with an Int or Wis score of 8 or higher has a cumulative
 number of [spell-like abilities](ref/umr/spell-like-abilities) depending on its Hit Dice. Unless
 otherwise noted, an ability is usable once per day. Caster level equals the creature's HD (or the
-caster evel of the base creature's spell-like abilities, whichever is higher).
+caster level of the base creature's spell-like abilities, whichever is higher).
 
 ##### HD {#hd}
 

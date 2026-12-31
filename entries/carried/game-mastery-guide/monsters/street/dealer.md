@@ -54,7 +54,7 @@ Feats: Deceitful, Quick Draw, Skill Focus (Craft \[alchemy\]), Weapon Finesse
 Skills: Appraise +6, Bluff +11, Craft (alchemy) +12, Disable Device +6, Disguise +12, Escape Artist +9, Intimidate +9, Knowledge (local) +9, Perception +6, Profession (herbalist) +6, Sense Motive +6, Sleight of Hand +9, Stealth +9
 Languages: Common, Halfling, Orc
 SQ: rogue talent (finesse rogue), trapfinding +1
-Combat Gear: bloodroot posion (2 doses), oil of taggit (2 doses), striped toadstool poison (2 doses)
+Combat Gear: bloodroot poison (2 doses), oil of taggit (2 doses), striped toadstool poison (2 doses)
 Other Gear: leather armor, masterwork hand crossbow with 10 bolts, masterwork dagger, sap, alchemy kit, disguise kit, thieves' tools
 Boon: A dealer can provide alchemical substances or poisons costing less than 500 gp at a 10% discount. He can also arrange for PCs to meet a more powerful crime boss or to plant illicit substances on a person or place.
 :::

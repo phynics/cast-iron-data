@@ -78,5 +78,5 @@ a settlement in your kingdom must have an Academy, Foreign Quarter, Military Aca
 
 ::: entry-link
 target = "ref/rule/transfering-resources"
-title = "Transfering Resources"
+title = "Transferring Resources"
 :::

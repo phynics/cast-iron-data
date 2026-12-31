@@ -42,7 +42,7 @@ title = "Hunger Rules"
 
 ::: entry-link
 target = "ref/rule/withdrawal-effects"
-title = "Withdrawl Effects"
+title = "Withdrawal Effects"
 :::
 
 ::: entry-link

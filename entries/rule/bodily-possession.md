@@ -33,7 +33,7 @@ in a number of ways, from searing pain to limbs physically wrenched in agonizing
 delivers this damage in a different way, but the damage done always bypasses any
 [damage reduction](ref/rule/damage-reduction), resistance, or immunity to damage that the host might
 possess. If the host fails to resist this ability, it takes 1d6 points of damage for every 2 Hit
-Dice the fiend possesses. If it makes the Fotitude save, the painful spasms only sicken the host for
+Dice the fiend possesses. If it makes the Fortitude save, the painful spasms only sicken the host for
 1 round.
 
 ### Elusive Presence (3 Or 1 PP)
@@ -50,7 +50,7 @@ the host and in no way hinders or reveals the fiend. If the fiend fails, though,
 the host as if it were the fiend, providing information or barring the host as such.
 
 Alternatively, a fiend may spend an additional possession point as a swift action when activating
-any other possession action to make that action elusive. This supresses that possession action's
+any other possession action to make that action elusive. This suppresses that possession action's
 expression, increasing the DC to notice the effect by +10.
 
 ### Fiendish Manifestation (3 PP)
@@ -142,7 +142,7 @@ per HD of the possessing fiend.
 
 **Expression** physical (Perception DC 10)\
 **Duration** instantaneous\
-**Saving Throw** Fortitue negates
+**Saving Throw** Fortitude negates
 
 The possessing fiend decreases its host's ability scores. If the host fails to resist this ability,
 it takes 1d4 points of ability damage to an ability score chosen by the fiend. A fiend cannot reduce

@@ -160,7 +160,7 @@ stands in its way.
 
 Ikeloses usually prey on insomniacs, those most prone to weariness and paranoia. In a pinch, they
 drift around invisibly during the day, searching for anxious individuals to target. They prefer to
-torment prey with alien whispers and intrusive thoughts - which become increasingly diffficult to
+torment prey with alien whispers and intrusive thoughts - which become increasingly difficult to
 dismiss as days pass into weeks - before revealing their true forms. Many ikeloses dislike that
 diviners can grant themselves and others the ability to see them, and target these spellcasters out
 of spite. Magic that pierces invisibility reveals ikeloses but, as with fatigue, makes the viewer

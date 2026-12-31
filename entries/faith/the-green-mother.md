@@ -44,7 +44,7 @@ kind = "none"
 >
 > 1. **Compelling Presence (Sp)** [charm person](ref/spell/charm-person) 3/day,
 >   [enthrall](ref/spell/enthrall) 2/day, or [suggestion](ref/spell/suggestion) 1/day
-> 1. **Suble Influence (Sp)** You can cast [dominate person](ref/spell/dominate-person) three times
+> 1. **Subtle Influence (Sp)** You can cast [dominate person](ref/spell/dominate-person) three times
 >   per day, though you don't need to share a common language with the target to give it complex
 >   commands.
 > 1. **Beguiling Touch (Sp)** You can cast [dominate monster](ref/spell/dominate-monster) once per

@@ -336,7 +336,7 @@ head = [
   [
     { text = "d%", header = true },
     { text = "Item Power", header = true },
-    { text = "Base Price Modifer", header = true },
+    { text = "Base Price Modifier", header = true },
     { text = "Ego Modifier", header = true },
   ],
 ]

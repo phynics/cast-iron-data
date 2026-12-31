@@ -26,7 +26,7 @@ melee = "bite +7 (1d3+4), 2 hooves +2 (1d6+2)"
 abilities = ["18", "15", "16", "10", "13", "13"]
 +++
 
-_This magnificient horse has great bird-like wings upon its back and moves with a quiet and proud
+_This magnificent horse has great bird-like wings upon its back and moves with a quiet and proud
 grace._
 
 ::: statblock

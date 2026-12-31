@@ -41,7 +41,7 @@ terror-stricken victims race for escape. This article seeks to address such dang
 three environmental threats.
 
 **Collapse:** The system presented herein offers methods of handling falling buildings in a game,
-aimed at giving the GMs the rules they need to handle an adventure when the dungon is literally
+aimed at giving the GMs the rules they need to handle an adventure when the dungeon is literally
 falling down around the PCs. These collapses occur when a building or other construction slowly
 begins to fail. This is not a sudden toppling of an entire structure, but rather what happens when
 the structure becomes unstable and starts to crumble, piece by piece. There are often periods of

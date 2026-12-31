@@ -18,7 +18,7 @@ kind = "none"
 
 **Challenge rating:** +1
 
-Dreamspawn creatures are created when the lucid bodies of dreamers are killed in certain correupted
+Dreamspawn creatures are created when the lucid bodies of dreamers are killed in certain corrupted
 areas of the [Dimension of Dreams](ref/rule/dimension-of-dreams), their nightmarish final moments
 resulting in true death in the waking world. On some rare occasions, the creature or creatures
 responsible for the death of the dreamer are intrinsically bound to that dreamer's death throes,

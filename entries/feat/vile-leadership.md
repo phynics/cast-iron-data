@@ -45,7 +45,7 @@ are trying to attract) raises or lowers your Vile Leadership score.
 
 Other modifiers may apply when you try to attract a cohort with this feat, as listed below.
 
-|Leader's Attributes|Modifer|
+|Leader's Attributes|Modifier|
 | --- | --- |
 |Gained power by eliminating a superior|+1|
 |Fails to punish or kill minions who make costly mistakes|-2^[1](ref/feat/vile-leadership#footnote-c)^|

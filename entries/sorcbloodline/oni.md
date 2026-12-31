@@ -27,7 +27,7 @@ features = [
 +++
 
 As slaves of capricious oni lords, your ancestors were forced to yield to their masters' hedonistic
-desires, inevitably tainting their descendents with oni blood. Now, you wield the powers of the
+desires, inevitably tainting their descendants with oni blood. Now, you wield the powers of the
 [oni](ref/family/oni) thanks to your vile heritage. The oni bloodline is an additional bloodline for
 the sorcerer class.
 

@@ -184,7 +184,7 @@ Reclamation robots, or "reclamators," are masters of salvage and construction. T
 originally designed to build structures and repair all manner of technology with speed and
 precision. Construction of these robots was difficult and time consuming, but they often repaid
 those spent resources swiftly with their ability to rebuild and repair other robots or technological
-items. Their truly remarkable programing surprised even those who originally developed them, as
+items. Their truly remarkable programming surprised even those who originally developed them, as
 these machines can salvage items thought to be far beyond hope of repair.
 
 Over time it's not uncommon for a reclamation robot to develop a unique personality akin to that of

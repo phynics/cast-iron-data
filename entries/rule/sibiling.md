@@ -1,7 +1,7 @@
 +++
 id = "ref/rule/sibiling"
 kind = "rule"
-title = "Sibiling"
+title = "Sibling"
 source_ids = ["ultimate-campaign"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "sibiling", path = "json/rules_subsystems04.json" },

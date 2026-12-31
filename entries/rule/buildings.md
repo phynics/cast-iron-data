@@ -31,7 +31,7 @@ found in the [kingdom-building rules](ref/rule/kingdom-building).
 - [Group 7:](ref/rule/buildings7) _Temple, Tenement, Theater, Town Hall, Trade Shop, University,
   Watchtower, Waterfront_
 
-In addition, the following wilderness "buildings" can be contructed.
+In addition, the following wilderness "buildings" can be constructed.
 
 - [Wilderness Buildings:](ref/rule/wilderness-buildings) _Archery Range, Blind, Grotto, Mystic
   Greenhouse, Rangelands, Reservoir System, Watering Hole_

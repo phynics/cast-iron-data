@@ -782,7 +782,7 @@ infiltrators excel at operating within an unfriendly society or infiltrating an 
 **Modifies or Replaces:** Altered Judgments (Purity, Smiting); Detect Alignment; Altered Bane
 
 **Description:** The vampire hunter believes that the worst of undead are the ones with unnatural
-appetities for flesh and blood.
+appetites for flesh and blood.
 
 **Vigilant Defender**
 

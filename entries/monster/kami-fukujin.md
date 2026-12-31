@@ -194,5 +194,5 @@ are known to remain even more tight-lipped than usual.
 
 Occasionally one might encounter a fukujin in the wild, in lands far from the societies and plants
 where they commonly make their homes. In such cases, these miniature kami often claim shrubs, young
-plants, and even whimiscal-looking mushrooms as their wards, grooming nearby groves and glades into
+plants, and even whimsical-looking mushrooms as their wards, grooming nearby groves and glades into
 quiet meditation gardens or into artistic shapes, inviting visitors to rest and reflect.

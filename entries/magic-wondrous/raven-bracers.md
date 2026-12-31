@@ -45,7 +45,7 @@ Like those items, these ravens obey the wearer, and may each bear a message as i
 _[animal messenger](ref/spell/animal-messenger)_ spell. The ravens can only take this shape once per
 week, retaining the form continuously for up to 24 hours.
 
-Once both of these ravens have delivered their messages (or once the 24-hour limt is reached), they
+Once both of these ravens have delivered their messages (or once the 24-hour limit is reached), they
 both vanish in a cloud of smoke and return unerringly to the owner's hands via teleportation. If the
 item's owner is no longer on the same plane as the bracers when this event occurs, they merely
 revert to bracer form and fall to the ground, awaiting a new owner to find and claim them for their

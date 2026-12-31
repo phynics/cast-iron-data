@@ -13,7 +13,7 @@ publication = "the-elephant-in-the-room-feat-taxes-in-pathfinder"
 kind = "none"
 +++
 
-### New Combat Manuever: Hamstring
+### New Combat Maneuver: Hamstring {#new-combat-manuever-hamstring}
 
 A new combat maneuver called Hamstring has been added to replace the somewhat awkward
 [Stand Still](ref/feat/stand-still) and [Scorpion Style](ref/feat/scorpion-style) feats. These two

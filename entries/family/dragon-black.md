@@ -42,7 +42,7 @@ result would be less than 1d6. The acid pool floats on water, and deals damage t
 surface.
 
 **Acidic Bite (Su)** At old age, a black dragon's bite deals an additional 2d6 points of acid
-damage. An ancient dragon's damage increases to 4d6, and a great wrym's to 6d6.
+damage. An ancient dragon's damage increases to 4d6, and a great wyrm's to 6d6.
 
 **Charm Reptiles (Sp)** A great wyrm black dragon can use this ability three times per day. It works
 as a [mass charm monster](ref/spell/charm-monster-mass) spell that affects only reptilian animals.

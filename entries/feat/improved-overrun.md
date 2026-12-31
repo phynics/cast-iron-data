@@ -16,7 +16,7 @@ kind = "feat"
 feat_types = ["Combat"]
 prerequisites = "Str 13, Power Attack, base attack bonus +1."
 prerequisite_feats = ["ref/feat/power-attack"]
-benefit = "You do not provoke an attack of opportunity when performing an overrun combat maneuver. In addition, you receive a +2 bonus on checks made to overrrun a foe. You also receive a +2 bonus to your Combat Maneuver Defense whenever an opponent tries to overrun you. Targets of your overrun attempt may not chose to avoid you."
+benefit = "You do not provoke an attack of opportunity when performing an overrun combat maneuver. In addition, you receive a +2 bonus on checks made to overrun a foe. You also receive a +2 bonus to your Combat Maneuver Defense whenever an opponent tries to overrun you. Targets of your overrun attempt may not chose to avoid you."
 normal = "You provoke an attack of opportunity when performing an overrun combat maneuver."
 +++
 
@@ -24,6 +24,6 @@ You are skilled at running down your foes.\
 **Prerequisites:** Str 13, [Power Attack](ref/feat/power-attack), base attack bonus +1.\
 **Benefit:** You do not provoke an attack of opportunity when performing an
 [overrun](ref/rule/overrun) combat maneuver. In addition, you receive a +2 bonus on checks made to
-overrrun a foe. You also receive a +2 bonus to your Combat Maneuver Defense whenever an opponent
+overrun a foe. You also receive a +2 bonus to your Combat Maneuver Defense whenever an opponent
 tries to overrun you. Targets of your overrun attempt may not chose to avoid you.\
 **Normal:** You provoke an attack of opportunity when performing an overrun combat maneuver.

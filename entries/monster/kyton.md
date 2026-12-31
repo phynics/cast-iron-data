@@ -124,7 +124,7 @@ holds that different kinds of kytons dwell in their jangling cities in Hell and 
 Shadow. These kytons are invariably more powerful than the one presented here, often having
 [spell-like abilities](ref/umr/spell-like-abilities) or hideous and unsettling special attacks along
 the themes of torture and pain. Rumor holds that the most powerful kytons are completely inhuman,
-and that these monsters are the true progenators of the kyton race - the kyton presented here but
+and that these monsters are the true progenitors of the kyton race - the kyton presented here but
 the result of unholy dalliances with their unfortunate victims.
 
 **Family:** [Kyton](ref/family/kyton)
