@@ -62,7 +62,7 @@ The Sacred Sentinel's class skills are [Acrobatics](ref/skill/acrobatics) (Dex),
 
 |Level|Base Attack Bonus|Fort Save|Ref Save|Will Save|Special|
 | --- | --- | --- | --- | --- | --- |
-|1st|+1|+1|+0|+1|Code of Torag, stragetic protection (+3/30 feet)|
+|1st|+1|+1|+0|+1|Code of Torag, strategic protection (+3/30 feet)|
 |2nd|+2|+1|+1|+1|Renewed bonds|
 |3rd|+3|+2|+1|+2|Healing touch (3d8), tempering touch +1|
 |4th|+4|+2|+1|+2|Strategic protection (+4/40 feet),|
