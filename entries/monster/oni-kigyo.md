@@ -169,8 +169,8 @@ status while victims across both distance and time suffer the same sadistic fate
 
 Kigyos rarely congregate with others of their kind, preferring instead solitary lives in the forms
 of aquatic elves, gillman, locathahs, merfolk, or other aquatic or shore-dwelling humanoids. In
-these forms, kigyos attempt to seduce unsuspecting mortals, and trick them into bringing the oni-who
-usually pretend to be castaways or injured victims-onto their vessels or into their seaside
+these forms, kigyos attempt to seduce unsuspecting mortals, and trick them into bringing the oni—who
+usually pretend to be castaways or injured victims—onto their vessels or into their seaside
 communities. Once in these societies, kigyos bed unsuspecting mortals who take pity on them and then
 abscond with items of value while their partners are sleeping. After amassing particularly valuable
 or numerous prizes, a kigyo reveals itself to its victims and demands a ransom of something far more

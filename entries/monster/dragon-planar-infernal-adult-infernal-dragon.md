@@ -73,7 +73,7 @@ Spec Att: breath weapon (100-ft. line, 12d10 hellfire damage, Reflex DC 26 half)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 7
 Concentration: +12
 3rd-level spells: 5/day: blindness/deafness (DC 18), vision of hell (DC 19)
