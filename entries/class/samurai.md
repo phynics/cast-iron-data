@@ -407,7 +407,7 @@ originate from sovereign dragons and their dedication to safeguarding harmony.
 
 **Class:** samurai
 
-**Modifies or Replaces:** Samurai's Mount; Mounted Charge; Banner; Greater Banner
+**Modifies or Replaces:** Samurai's Mount; Weapon Expertise; Mounted Archer; Banner; Greater Banner
 
 **Description:** Sword saints hail from lands where samurai are prevalent, and are often ronin who
 wander the world seeking new challenges to perfect their intricate style of swordplay called

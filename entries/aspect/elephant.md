@@ -42,3 +42,5 @@ damage. At 15th level, you gain [Improved Bull Rush](ref/feat/improved-bull-rush
 and your racial bonus to Strength and natural armor increases to +4.
 
 **Functions As:** _[Beast Shape II](ref/spell/beast-shape-2)_.
+
+Your base land speed in this form is 30 feet.

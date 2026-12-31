@@ -51,8 +51,8 @@ bonus, as well as range or other level-dependent aspects of the item's powers (i
 determines the level that must be contended with should the item come under the effect of a
 _[dispel magic](ref/spell/dispel-magic)_ spell or similar situation.
 
-The creator's caster level must be as high as the item's caster level (and additional requirements
-may effectively put a higher minimum on the creator's level).
+An item's caster level is not a prerequisite for creating it unless its Requirements line mentions
+it.
 
 ### Slot {#slot}
 

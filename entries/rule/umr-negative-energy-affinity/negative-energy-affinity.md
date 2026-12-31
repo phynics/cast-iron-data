@@ -16,8 +16,8 @@ page = "296"
 kind = "none"
 +++
 
-The creature is alive but reacts to positive and negative energy as if it were undead; positive
-energy harms it, negative energy heals it.
+The creature is alive, but is treated as undead for all effects that affect undead differently than
+living creatures, such as cure spells and channeled energy.
 
 **Format:** negative energy affinity
 

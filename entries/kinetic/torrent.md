@@ -25,7 +25,8 @@ group = "kineticist-wild-talent"
 
 **Associated:** [Air Blast](ref/kinetic/air-blast), [Blizzard Blast](ref/kinetic/blizzard-blast),
 [Blue Flame Blast](ref/kinetic/blue-flame-blast),
-[Charged Water Blast](ref/kinetic/charged-water-blast), [Fire Blast](ref/kinetic/fire-blast),
+[Charged Water Blast](ref/kinetic/charged-water-blast),
+[Electric Blast](ref/kinetic/electric-blast), [Fire Blast](ref/kinetic/fire-blast),
 [Magma Blast](ref/kinetic/magma-blast), [Mud Blast](ref/kinetic/mud-blast),
 [Plasma Blast](ref/kinetic/plasma-blast), [Sandstorm Blast](ref/kinetic/sandstorm-blast),
 [Steam Blast](ref/kinetic/steam-blast), [Thunderstorm Blast](ref/kinetic/thunderstorm-blast),

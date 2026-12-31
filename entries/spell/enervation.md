@@ -54,7 +54,6 @@ gains 1d4 temporary [negative levels](ref/rule/energy-drain-and-negative-levels)
 stack.
 
 Assuming the subject survives, it regains lost levels after a number of hours equal to your caster
-level (maximum 15 hours). Usually, negative levels have a chance of becoming permanent, but the
-negative levels from enervation don't last long enough to do so.
+level (maximum 15 hours).
 
 An undead creature struck by the ray gains 1d4 × 5 temporary hit points for 1 hour.

@@ -29,6 +29,6 @@ would aid you in opposing your chosen enemy cult. You can cast this spell twice 
 level.\
 **Goal:** Thwart the enemy cult, whose leader must be a challenging foe. You must deal that cult
 leader a decisive defeat, and additionally eradicate the cult or drive the cult from the area.\
-**Completion Benefit:** You gain a +2 resistance bonus on saving throws against evil creatures and a
-+2 deflection bonus to AC against evil creatures' attacks. These bonuses double against evil
-summoned creatures.
+**Completion Benefit:** You gain a +2 resistance bonus on saving throws against creatures of the
+chosen alignment and a +2 deflection bonus to AC against their attacks. These bonuses double against
+summoned creatures of that alignment.

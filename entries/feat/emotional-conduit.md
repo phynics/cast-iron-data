@@ -50,7 +50,7 @@ follows:
 
 **Devotion:** 1st-[invisibility alarm](ref/spell/invisibility-alarm),
 2nd-[spiritual weapon](ref/spell/spiritual-weapon),
-3rd-[cure light wounds](ref/spell/cure-light-wounds),
+3rd-[cure serious wounds](ref/spell/cure-serious-wounds),
 4th-[spell immunity](ref/spell/spell-immunity),
 5th-[vampiric shadow shield](ref/spell/vampiric-shadow-shield),
 6th-[greater heroism](ref/spell/heroism-greater).
@@ -93,6 +93,5 @@ from the Fringe pg. 19
 4th-[freedom of movement](ref/spell/freedom-of-movement),
 5th-[joyful rapture](ref/spell/joyful-rapture), 6th-_[greater heroism](ref/spell/heroism-greater)._
 
-**Note:** Sources differ on the 3rd-level spell of the devotion focus: the book prints
-_[cure light wounds](ref/spell/cure-light-wounds)_, the Archives of Nethys
-_[cure serious wounds](ref/spell/cure-serious-wounds)_.
+**Note:** The first printing gives _cure light wounds_ as the 3rd-level spell of the devotion focus.
+Paizo's official FAQ for Occult Adventures corrects it to _cure serious wounds_.

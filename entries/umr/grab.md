@@ -34,16 +34,16 @@ summary = { text = "Listed hit: free grapple, no attack of opportunity. +4 to gr
 ## Grab (Ex)
 
 If the creature hits with the indicated attack, it deals the normal amount of damage and tries to
-start a grapple as a free action without provoking an attack of opportunity. Unless otherwise noted,
-grab works only against opponents the same size category as the creature or smaller. The creature
-has the option to conduct the grapple normally or simply use the part of its body it used in the
-grab to hold the opponent. If it chooses to do the latter, it takes a -20 penalty on its combat
-maneuver check to start and maintain the grapple, but does not gain the grappled condition itself. A
-successful hold does not deal any extra damage unless the creature also has the constrict special
-attack. If the creature does not constrict, each grapple combat maneuver check it succeeds at during
-successive rounds automatically deals the damage indicated for the attack that established the hold.
-Otherwise, it deals constrict and grapple damage (the amount is given in the creature's descriptive
-text).
+start a grapple as a free action without provoking an attack of opportunity. This free action can be
+used off-turn. Unless otherwise noted, grab works only against opponents the same size category as
+the creature or smaller. The creature has the option to conduct the grapple normally or simply use
+the part of its body it used in the grab to hold the opponent. If it chooses to do the latter, it
+takes a -20 penalty on its combat maneuver check to start and maintain the grapple, but does not
+gain the grappled condition itself. A successful hold does not deal any extra damage unless the
+creature also has the constrict special attack. If the creature does not constrict, each grapple
+combat maneuver check it succeeds at during successive rounds automatically deals the damage
+indicated for the attack that established the hold. Otherwise, it deals constrict and grapple damage
+(the amount is given in the creature's descriptive text).
 
 Creatures with the grab special attack receive a +4 bonus on combat maneuver checks to start and
 maintain a grapple.

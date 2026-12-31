@@ -68,8 +68,9 @@ otherwise functions as the [bear shaman](ref/arc-druid/bear-shaman#totemic-summo
 
 ## Wild Shape (Su) {#wild-shape}
 
-At 6th level, a serpent shaman's wild shape ability functions at her druid level - 2. If she takes
-on the form of a snake, she instead uses her druid level + 2.
+A serpent shaman doesn't gain wild shape until 6th level. At 6th level, her wild shape ability
+functions at her druid level - 2. If she takes on the form of a snake, she instead uses her druid
+level + 2. This ability replaces wild shape.
 
 ## Bonus Feat {#bonus-feat}
 

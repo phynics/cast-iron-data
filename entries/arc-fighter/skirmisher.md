@@ -24,7 +24,7 @@ features = [
   { anchor = "mobile-mastery", level = 19 },
 ]
 trades = [
-  { replaces = "The fighter's weapon and armor proficiency", feature = "weapon-and-armor-proficiencies" },
+  { replaces = "The fighter's armor proficiencies", feature = "weapon-and-armor-proficiencies" },
   { replaces = "Bonus feat the fighter normally receives at 2nd level", feature = "bonus-feats", levels = [2], by = ["conditioning"] },
   { replaces = "Bravery", feature = "bravery", by = ["reconnaissance-training"] },
   { replaces = "Armor training", feature = "armor-training", by = ["mobility-training"] },
@@ -48,7 +48,7 @@ to fight on the enemy's terms.
 A skirmisher is proficient with light armor and shields but not with medium armor, heavy armor, or
 tower shields.
 
-This replaces the fighter's weapon and armor proficiency.
+This replaces the fighter's armor proficiencies.
 
 ## Wilderness Training (Ex) {#wilderness-training}
 

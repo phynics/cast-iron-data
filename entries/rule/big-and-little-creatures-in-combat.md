@@ -41,6 +41,9 @@ reach usually gets an attack of opportunity against you if you approach it, beca
 and move within the range of its reach before you can attack it. This attack of opportunity is not
 provoked if you take a 5-foot step.
 
+As an exception to the way that diagonals normally work, a creature with 10 feet of reach threatens
+the second diagonal.
+
 Large or larger creatures using reach weapons can strike up to double their natural reach but can't
 strike at their natural reach or less.
 

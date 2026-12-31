@@ -44,3 +44,5 @@ saves.
 **Functions As:** _[Vermin Shape II](ref/spell/vermin-shape-2)_.
 
 **Alternate Natural Attacks:** Pincers (B), sting (P).
+
+Your base land speed in this form is 30 feet.

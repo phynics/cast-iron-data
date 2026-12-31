@@ -46,8 +46,8 @@ ALLOWED = {
     "misprint-fix": ({"misprint"}, True),
 }
 TSV = Path("scripts") / "errata.tsv"
-# What a `keep` row rests on: a Paizo errata document, or (owner ruling 68, the Shifter of Ultimate Wilderness) a later printing than the owner's copy that the library has no document for.
-KEEP_EVIDENCE = ("Paizo errata for ", "Later printing of ")
+# What a `keep` row rests on: a Paizo errata document, an answer of the official Paizo FAQ for the book, or (owner ruling 68, the Shifter of Ultimate Wilderness) a later printing than the owner's copy that the library has no document for.
+KEEP_EVIDENCE = ("Paizo errata for ", "Paizo FAQ for ", "Later printing of ")
 # A "Later printing of <book>" row names the owner ruling that keeps it ("Later printing of Ultimate Wilderness; owner ruling 68"): the library has no document for it, so the ruling is the evidence.
 LATER_PRINTING = re.compile(r"^Later printing of [^;]+; owner ruling \d+$")
 
@@ -137,7 +137,7 @@ def check(corpus: Path, tsv: Path | None = None) -> list[str]:
             if r["decision"] == "keep" and r["evidence"].startswith("Later printing of ") and not LATER_PRINTING.match(r["evidence"]):
                 bad.append(f"{label}: a `keep` row of a later printing names the owner ruling (`evidence`: \"Later printing of <book>; owner ruling <number>\")")
             if r["decision"] == "keep" and not r["evidence"].startswith(KEEP_EVIDENCE):
-                bad.append(f"{label}: a `keep` row cites a Paizo errata document or a later printing (`evidence` starts with \"Paizo errata for \" or \"Later printing of \")")
+                bad.append(f"{label}: a `keep` row cites a Paizo errata document, the Paizo FAQ or a later printing (`evidence` starts with \"Paizo errata for \", \"Paizo FAQ for \" or \"Later printing of \")")
         key = (r["entry"], r["field"])
         if key in seen:
             bad.append(f"{label}: duplicate (entry, field)")
@@ -211,6 +211,7 @@ def self_test() -> int:
         eq(len(run(row(kept_value="x"))), 1, "print leaves kept_value empty")
         eq(len(run(row(decision="keep", **{"class": "errata"}, kept_value=value))), 1, "keep cites an errata document")
         eq(run(row(decision="keep", **{"class": "errata"}, kept_value=value, evidence="Paizo errata for Book A")), [], "a valid keep row")
+        eq(run(row(decision="keep", **{"class": "errata"}, kept_value=value, evidence="Paizo FAQ for Book A, \"Feat\": the value is wrong")), [], "a keep row may rest on the official FAQ for the book")
         eq(run(row(decision="keep", **{"class": "errata"}, kept_value=value, evidence="Later printing of Book A; owner ruling 68")), [], "a keep row may rest on a later printing that an owner ruling keeps (owner ruling 68)")
         eq(len(run(row(decision="keep", **{"class": "errata"}, kept_value=value, evidence="Later printing of Book A"))), 1, "a later printing without the owner ruling is no evidence")
         eq(len(run(row(decision="keep", **{"class": "errata"}, kept_value=value, evidence="Another printing of Book A; owner ruling 68"))), 1, "only a Paizo errata document or a later printing is evidence")

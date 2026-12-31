@@ -33,8 +33,10 @@ grasped in the user's off hand, she can spend 1 panache point to gain the use of
 associated with the token. Once per day, the bearer can use the token to gain the full benefit of
 the token without spending panache. Non-swashbucklers can use the tokens, but unless they have
 another way of gaining panache, they can use the ability only once per day. A character can benefit
-from only one token at a time; holding a second token provides no additional benefit. There are four
-types of tokens, each offering a different benefit.
+from only one token at a time; holding a second token provides no additional benefit. Carrying a
+swordmaster's flair counts as having that hand free for the purpose of abilities that require a free
+hand, though you still can't hold another object in that hand. There are four types of tokens, each
+offering a different benefit.
 
 > **Blue Scarf:** The user can spend 1 panache point as a swift action to increase her melee reach
 > with light or one-handed piercing weapons by 5 feet for 1 minute.
