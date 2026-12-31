@@ -61,8 +61,8 @@ Weight: -
 
 This special ability can be placed only on melee weapons. Often decorated with the symbol of Nethys,
 a vampiric weapon steals a bit of the life force of any living creature it strikes. Three times per
-day, when the wielder strikes a foe with a vampiric weapon, she can will it to give her a fragment of
-the stolen life force as a swift action. She regains a number of hit points equal to 2d6 or the
+day, when the wielder strikes a foe with a vampiric weapon, she can will it to give her a fragment
+of the stolen life force as a swift action. She regains a number of hit points equal to 2d6 or the
 amount of damage dealt by the attack, whichever is less.
 
 ### Construction
