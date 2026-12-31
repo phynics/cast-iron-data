@@ -14,7 +14,7 @@ page = "51"
 kind = "item"
 category = "Rods"
 price = "73,000 gp"
-weight = "5 lbs."
+weight = "1 lb."
 slot = "none"
 aura = "strong (no school)"
 caster_level = "17th"
@@ -27,7 +27,7 @@ Aura: strong (no school)
 CL: 17th
 Slot: none
 Price: 73,000 gp
-Weight: 5 lbs.
+Weight: 1 lb.
 :::
 
 The wielder of this metamagic rod can cast up to three spells per day that suppress memories as
