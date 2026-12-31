@@ -33,7 +33,8 @@ summary = { text = "A hit bestows negative levels; crits bestow double. Fort aft
 
 ## Energy Drain (Su)
 
-This attack happens automatically when a melee or ranged attack hits. Each successful energy drain
+This attack saps a living opponent's vital energy and happens automatically when a melee or ranged
+attack hits. Each successful energy drain
 bestows one or more [negative levels](ref/rule/energy-drain-and-negative-levels) (the creature's
 description specifies how many). If the creature confirms a critical hit with an attack that
 includes energy drain, it inflicts twice the listed number of negative levels. Unless otherwise

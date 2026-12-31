@@ -40,7 +40,8 @@ no verbal, somatic, focus, or material components). They go away in an
 to spell resistance.
 
 A spell-like ability usually has a limit on how often it can be used. A constant spell-like ability
-or one that can be used at will has no use limit. Reactivating a constant spell-like ability is a
+or one that can be used at will has no use limit; unless otherwise stated, a creature can only use
+a constant spell-like ability on itself. Reactivating a constant spell-like ability is a
 swift action. Using all other spell-like abilities is a standard action unless noted otherwise, and
 doing so provokes attacks of opportunity. It is possible to attempt a
 [concentration](ref/rule/concentration) check to use a spell-like ability defensively and avoid
