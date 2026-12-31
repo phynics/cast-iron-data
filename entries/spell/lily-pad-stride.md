@@ -24,7 +24,7 @@ range = "long (400 ft. + 40 ft./level)"
 effects = [
   { label = "Effect", value = "trail of lily pads behind you" },
 ]
-duration = "10 minutes/level (d); see text"
+duration = "10 minutes/level (D); see text"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "Walk across water on moving lily pads.", publication = "advanced-players-guide", page = "193" }
@@ -37,7 +37,7 @@ Level: 3: Druid, Hunter
 Casting time: 1 standard action
 Components: V, S, M (a frog's leg)
 Range: long (400 ft. + 40 ft./level)
-Duration: 10 minutes/level (d); see text
+Duration: 10 minutes/level (D); see text
 Saving throw: none
 Spell resistance: no
 Effect: trail of lily pads behind you

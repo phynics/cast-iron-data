@@ -33,7 +33,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Targets", value = "one or more humanoid creatures, no two of which can be more than 30 ft. apart" },
 ]
-duration = "1 round/level (d); see text"
+duration = "1 round/level (D); see text"
 saving_throw = "Will negates; see text"
 spell_resistance = "yes"
 summary = { text = "As hold person, but all within 30 ft.", publication = "core-rulebook", page = "237" }
@@ -48,7 +48,7 @@ Casting time: 1 standard action
 Components: V, S, F/DF (a small, straight piece of iron)
 Range: medium (100 ft. + 10 ft./level)
 Targets: one or more humanoid creatures, no two of which can be more than 30 ft. apart
-Duration: 1 round/level (d); see text
+Duration: 1 round/level (D); see text
 Saving throw: Will negates; see text
 Spell resistance: yes
 Subschool: compulsion

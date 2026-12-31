@@ -37,7 +37,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Targets", value = "one creature/level" },
 ]
-duration = "10 minutes/level, then 1 hour/level or until completed (d); see text"
+duration = "10 minutes/level, then 1 hour/level or until completed (D); see text"
 saving_throw = "Will negates (see text)"
 spell_resistance = "yes; see text"
 summary = { text = "Send messages as per message with a suggestion for one creature.", publication = "ultimate-intrigue", page = "193" }
@@ -51,7 +51,7 @@ Level: 3: Bard, Medium, Mesmerist, Psychic, Skald\
 Casting time: 1 standard action
 Components: V, S, F (a piece of copper wire)
 Range: medium (100 ft. + 10 ft./level)
-Duration: 10 minutes/level, then 1 hour/level or until completed (d); see text
+Duration: 10 minutes/level, then 1 hour/level or until completed (D); see text
 Saving throw: Will negates (see text)
 Spell resistance: yes; see text
 Targets: one creature/level

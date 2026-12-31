@@ -26,7 +26,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "1 hour/level (d) or until discharged"
+duration = "1 hour/level (D) or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
 +++
@@ -38,7 +38,7 @@ Level: 3: Occultist
 Casting time: 10 minutes
 Components: V
 Range: personal
-Duration: 1 hour/level (d) or until discharged
+Duration: 1 hour/level (D) or until discharged
 Saving throw: none
 Spell resistance: no
 Target: you

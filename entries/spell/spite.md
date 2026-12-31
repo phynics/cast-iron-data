@@ -24,7 +24,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "1 hour/level (d) or until discharged"
+duration = "1 hour/level (D) or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "Inflict touch spell upon creature that attacks you.", publication = "advanced-players-guide", page = "200" }
@@ -38,7 +38,7 @@ Level: 3: Mesmerist\
 Casting time: 1 round
 Components: V, S, M (rare inks worth 250 gp)
 Range: personal
-Duration: 1 hour/level (d) or until discharged
+Duration: 1 hour/level (D) or until discharged
 Saving throw: none
 Spell resistance: no
 Target: you

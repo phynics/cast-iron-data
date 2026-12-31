@@ -43,7 +43,7 @@ range = "touch"
 effects = [
   { label = "Target", value = "creature touched" },
 ]
-duration = "up to 1 day/level (d) or until discharged"
+duration = "up to 1 day/level (D) or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
 summary = { text = "Rage when you or a lover next fight a chosen enemy. The rage lasts 1 round per level.", written = true }
@@ -56,7 +56,7 @@ Level: 3: Arcanist, Bard, Cleric, Oracle, Shaman, Skald, Sorcerer, Warpriest, Wi
 Casting time: 1 minute
 Components: V, M (a piece of jewelry worth at least 100 gp)
 Range: touch
-Duration: up to 1 day/level (d) or until discharged
+Duration: up to 1 day/level (D) or until discharged
 Saving throw: Will negates (harmless)
 Spell resistance: yes (harmless)
 Target: creature touched

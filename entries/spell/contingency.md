@@ -27,7 +27,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "1 day/level (d) or until discharged"
+duration = "1 day/level (D) or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "Sets trigger condition for another spell.", publication = "core-rulebook", page = "237" }
@@ -40,7 +40,7 @@ Level: 6: Arcanist, Occultist, Psychic, Sorcerer, Wizard
 Casting time: at least 10 minutes; see text
 Components: V, S, M (quicksilver and an eyelash of a spell-using creature), F (ivory statuette of you worth 1,500 gp)
 Range: personal
-Duration: 1 day/level (d) or until discharged
+Duration: 1 day/level (D) or until discharged
 Saving throw: none
 Spell resistance: no
 Target: you

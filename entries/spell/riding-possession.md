@@ -35,7 +35,7 @@ range = "medium (100 ft. + 10 ft./level)"
 effects = [
   { label = "Target", value = "one creature" },
 ]
-duration = "1 hour/level (d); see text"
+duration = "1 hour/level (D); see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 summary = { text = "As possession, but you observe instead of control the subject.", publication = "occult-adventures", page = "147" }
@@ -50,7 +50,7 @@ Level: 2: Medium\
 Casting time: 1 standard action
 Components: V, S
 Range: medium (100 ft. + 10 ft./level)
-Duration: 1 hour/level (d); see text
+Duration: 1 hour/level (D); see text
 Saving throw: Will negates
 Spell resistance: yes
 Target: one creature

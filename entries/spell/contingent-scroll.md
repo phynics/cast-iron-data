@@ -29,7 +29,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "10 minutes/level (d) or until discharged"
+duration = "10 minutes/level (D) or until discharged"
 saving_throw = "Will negates (harmless)"
 spell_resistance = "yes (harmless)"
 summary = { text = "Transfer a scroll's power to the target; the scroll is then triggered as contingency.", publication = "advanced-class-guide", page = "163" }
@@ -42,7 +42,7 @@ Level: 4: Arcanist, Bard, Occultist, Psychic, Skald, Sorcerer, Wizard
 Casting time: 10 minutes
 Components: V, S, M (the scroll to be triggered; see text), F (a platinum quill worth 100 gp)
 Range: personal
-Duration: 10 minutes/level (d) or until discharged
+Duration: 10 minutes/level (D) or until discharged
 Saving throw: Will negates (harmless)
 Spell resistance: yes (harmless)
 Target: you

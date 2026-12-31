@@ -30,7 +30,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "1 minute/level (d); see text"
+duration = "1 minute/level (D); see text"
 saving_throw = "Will negates, see text"
 spell_resistance = "yes"
 summary = { text = "Those who stop seeing you may forget your actions. Modify memory can undo it.", written = true }
@@ -44,7 +44,7 @@ Level: 3: Medium, Mesmerist\
 Casting time: 1 standard action
 Components: V, S, M (a strip of black cloth)
 Range: personal
-Duration: 1 minute/level (d); see text
+Duration: 1 minute/level (D); see text
 Saving throw: Will negates, see text
 Spell resistance: yes
 Target: you

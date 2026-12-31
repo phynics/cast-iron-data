@@ -76,7 +76,7 @@ Prismatic wall can be made permanent with a [permanency](ref/spell/permanency) s
 |1st|Red|Stops nonmagical ranged weapons. Deals 20 points of fire damage (Reflex half).|[Cone of cold](ref/spell/cone-of-cold)|
 |2nd|Orange|Stops magical ranged weapons. Deals 40 points of acid damage (Reflex half).|[Gust of wind](ref/spell/gust-of-wind)|
 |3rd|Yellow|Stops poisons, gases, and petrification. Deals 80 points of electricity damage (Reflex half).|[Disintegrate](ref/spell/disintegrate)|
-|4th|Green|Stops breath weapons. _Poison: (*frequency:* 1/rd for 6 rd.; *init. effect:* death, *sec. effect:* 1 Con/rd.; *cure* 2 consecutive Fort saves)._|[Passwall](ref/spell/passwall)|
+|4th|Green|Stops breath weapons. Poison (_frequency_ 1/rd. for 6 rd.; _init. effect_ death; _sec. effect_ 1 Con/rd.; _cure_ 2 consecutive Fort saves).|[Passwall](ref/spell/passwall)|
 |5th|Blue|Stops divination and mental attacks. Turned to stone (Fortitude negates).|[Magic missile](ref/spell/magic-missile)|
 |6th|Indigo|Stops all spells. Will save or become insane (as insanity spell).|[Daylight](ref/spell/daylight)|
 |7th|Violet|Energy field destroys all objects and effects.^[1](ref/spell/prismatic-wall#footnote-v)^ Creatures sent to another plane (Will negates).|[Dispel magic](ref/spell/dispel-magic) or [greater dispel magic](ref/spell/dispel-magic-greater)|

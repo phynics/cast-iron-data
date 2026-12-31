@@ -42,7 +42,7 @@ Spell resistance: no
 Target: your touched staff
 :::
 
-You change a specially prepared quarterstaff into a Huge treant-like creature, about 24 feet tall.
+You change a specially prepared quarterstaff into a Huge [treant](ref/monster/treant)-like creature, about 24 feet tall.
 When you plant the end of the staff in the ground and speak a special command to conclude the
 casting of the spell, your staff turns into a creature that looks and fights just like a treant. The
 staff-treant defends you and obeys any spoken commands. However, it is by no means a true treant; it

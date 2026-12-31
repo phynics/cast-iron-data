@@ -24,7 +24,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "1 day/level (d) or until discharged"
+duration = "1 day/level (D) or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "Extract doesn't come into effect until you want it to.", publication = "advanced-players-guide", page = "190" }
@@ -37,7 +37,7 @@ Level: 5: Alchemist, Investigator
 Casting time: 1 standard action
 Components: S
 Range: personal
-Duration: 1 day/level (d) or until discharged
+Duration: 1 day/level (D) or until discharged
 Saving throw: none
 Spell resistance: no
 Target: you

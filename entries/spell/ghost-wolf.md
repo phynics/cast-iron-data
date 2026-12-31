@@ -39,7 +39,7 @@ range = "0 ft."
 effects = [
   { label = "Target", value = "one quasi-real wolf-like creature" },
 ]
-duration = "1 hour/level (d) or 1 round/level; see text"
+duration = "1 hour/level (D) or 1 round/level; see text"
 saving_throw = "none (see description)"
 spell_resistance = "no"
 summary = { text = "Conjure a smoke wolf mount that bites and scares. Its bite is +10 for 1d8+6 damage.", written = true }
@@ -53,7 +53,7 @@ Level: 2: Summoner, Unchained Summoner\
 Casting time: 10 minutes
 Components: V, S, F (dire wolf tooth)
 Range: 0 ft.
-Duration: 1 hour/level (d) or 1 round/level; see text
+Duration: 1 hour/level (D) or 1 round/level; see text
 Saving throw: none (see description)
 Spell resistance: no
 Target: one quasi-real wolf-like creature

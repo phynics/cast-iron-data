@@ -27,7 +27,7 @@ range = "1 mile/level"
 effects = [
   { label = "Target", value = "one creature" },
 ]
-duration = "1 minute/level (d); see text"
+duration = "1 minute/level (D); see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 summary = { text = "Sense the location of a distant target that is near a plant or fungus.", publication = "ultimate-wilderness", page = "223" }
@@ -41,7 +41,7 @@ Level: 3: Hunter, Ranger\
 Casting time: 1 standard action
 Components: V, S
 Range: 1 mile/level
-Duration: 1 minute/level (d); see text
+Duration: 1 minute/level (D); see text
 Saving throw: Will negates
 Spell resistance: yes
 Target: one creature

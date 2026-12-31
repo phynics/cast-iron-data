@@ -48,5 +48,5 @@ Target: flask of water touched
 Descriptors: good
 :::
 
-This transmutation imbues a flask (1 pint) of water with positive energy, turning it into holy
-water.
+This transmutation imbues a flask (1 pint) of water with positive energy, turning it into
+[holy water](ref/eq-weapon/holy-water).

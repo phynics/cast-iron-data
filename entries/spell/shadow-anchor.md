@@ -36,7 +36,7 @@ range = "touch"
 effects = [
   { label = "Target", value = "creature touched" },
 ]
-duration = "1 round/level (d); see text"
+duration = "1 round/level (D); see text"
 saving_throw = "Will negates"
 spell_resistance = "yes"
 summary = { text = "Target's own shadow tethers it within 5 feet. Moving farther takes a bull rush.", written = true }
@@ -49,7 +49,7 @@ Level: 2: Arcanist, Bard, Mesmerist, Psychic, Red Mantis Assassin, Skald, Sorcer
 Casting time: 1 standard action
 Components: S
 Range: touch
-Duration: 1 round/level (d); see text
+Duration: 1 round/level (D); see text
 Saving throw: Will negates
 Spell resistance: yes
 Target: creature touched

@@ -56,7 +56,7 @@ An animated object can be of any nonmagical material. You may animate one Small 
 a corresponding number of larger objects as follows: A Medium object counts as two Small or smaller
 objects, a Large object as four, a Huge object as eight, a Gargantuan object as 16, and a Colossal
 object as 32. You can change the designated target or targets as a move action, as if directing an
-active spell.
+active spell. See the statistics of [animated objects](ref/monster/animated-object).
 
 This spell cannot affect objects carried or worn by a creature.
 

@@ -24,7 +24,7 @@ range = "personal"
 effects = [
   { label = "Target", value = "you" },
 ]
-duration = "1 round/level (d) or until discharged"
+duration = "1 round/level (D) or until discharged"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "Gain haste while maintaining bardic performance.", publication = "ultimate-magic", page = "197" }
@@ -37,7 +37,7 @@ Level: 2: Bard, Skald
 Casting time: 1 standard action
 Components: V
 Range: personal
-Duration: 1 round/level (d) or until discharged
+Duration: 1 round/level (D) or until discharged
 Saving throw: none
 Spell resistance: no
 Target: you

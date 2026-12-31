@@ -30,7 +30,7 @@ range = "touch"
 effects = [
   { label = "Targets", value = "you and one touched creature per three levels" },
 ]
-duration = "1 hour/level (d); see text"
+duration = "1 hour/level (D); see text"
 saving_throw = "no and Will negates (harmless)"
 spell_resistance = "no and yes (harmless)"
 summary = { text = "You and your allies turn vaporous and travel fast.", publication = "core-rulebook", page = "228" }
@@ -44,7 +44,7 @@ Level: 6: Alchemist, Cleric, Investigator, Oracle, Warpriest\
 Casting time: 1 standard action
 Components: V, S, DF
 Range: touch
-Duration: 1 hour/level (d); see text
+Duration: 1 hour/level (D); see text
 Saving throw: no and Will negates (harmless)
 Spell resistance: no and yes (harmless)
 Targets: you and one touched creature per three levels

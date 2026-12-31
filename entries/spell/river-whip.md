@@ -29,7 +29,7 @@ range = "0 ft."
 effects = [
   { label = "Effect", value = "whip of water" },
 ]
-duration = "1 minute/level (d) or until discharged (see text)"
+duration = "1 minute/level (D) or until discharged (see text)"
 saving_throw = "none"
 spell_resistance = "no"
 summary = { text = "Create a whip of water that you wield as a weapon.", publication = "advanced-class-guide", page = "166" }
@@ -42,7 +42,7 @@ Level: 2: Arcanist, Magus, Sorcerer, Witch, Wizard
 Casting time: 1 standard action
 Components: V, S
 Range: 0 ft.
-Duration: 1 minute/level (d) or until discharged (see text)
+Duration: 1 minute/level (D) or until discharged (see text)
 Saving throw: none
 Spell resistance: no
 Effect: whip of water
