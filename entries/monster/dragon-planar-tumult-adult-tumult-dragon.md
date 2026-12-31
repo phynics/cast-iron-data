@@ -73,7 +73,7 @@ Spec Att: breath weapon (50-ft. cone, 12d8 damage, DC 28), crush, entropic breat
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 7
 Concentration: +12
 3rd-level spells: 5/day: dispel magic, sands of time

@@ -71,7 +71,7 @@ Spec Att: breath weapon (120-foot line, 20d10 slashing damage, Reflex DC 33 half
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 15
 Concentration: +22
 7th-level spells: 5/day: dictum (DC 24), repulsion (DC 24)

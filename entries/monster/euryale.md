@@ -82,7 +82,7 @@ Per day: 3/day: delayed blast fireball (sonic damage) (DC 27), quickened flesh t
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 18
 Concentration: +28
 9th-level spells: 4/day: clashing rocks (DC 29)

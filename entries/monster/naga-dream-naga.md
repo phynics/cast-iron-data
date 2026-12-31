@@ -68,7 +68,7 @@ Space: 10
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 7
 Concentration: +11
 3rd-level spells: 5/day: synaptic pulse (DC 16), synesthesia (DC 16)

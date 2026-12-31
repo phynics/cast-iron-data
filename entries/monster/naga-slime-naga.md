@@ -71,7 +71,7 @@ Spec Att: ooze master, poison, spit
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 7
 Concentration: +11
 3rd-level spells: 5/day: lightning bolt (DC 17), stinking cloud (DC 17)

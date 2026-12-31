@@ -72,7 +72,7 @@ Spec Att: breath weapon (100-ft. line, 12d10 electricity, DC 27), crush, peacema
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 7
 Concentration: +14
 3rd-level spells: 6/day: dispel magic, wind wall

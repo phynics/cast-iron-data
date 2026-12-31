@@ -81,7 +81,7 @@ Per day: 3/day: dimension door, dispel magic, slow (DC 16)\
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 6
 Concentration: +9
 3rd-level spells: 4/day: hold person (DC 16)

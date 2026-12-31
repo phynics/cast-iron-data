@@ -69,7 +69,7 @@ Spec Att: disease, distraction (DC 16), psychic spellcasting
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Psychic Spells Known"
 Caster level: 6
 Concentration: +9
 3rd-level spells: 4/day: synaptic pulse (DC 16)

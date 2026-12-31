@@ -69,7 +69,7 @@ Spec Att: breath weapon (80-ft. line, 6d10 electricity, DC 22), subduing strikes
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 1
 Concentration: +6
 1st-level spells: 5/day: remove fear, sanctuary (DC 16)

@@ -79,7 +79,7 @@ Per month: miracle
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 20
 Concentration: +27
 9th-level spells: 6/day: dominate monster (DC 26), foresight, time stop

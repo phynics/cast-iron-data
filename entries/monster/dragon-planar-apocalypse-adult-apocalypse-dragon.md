@@ -72,7 +72,7 @@ Spec Att: blight coils, breath weapon (50-ft. cone, 12d6 cold plus disease, DC 2
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 7
 Concentration: +12
 3rd-level spells: 5/day: bestow curse (DC 18), contagion (DC 18)

@@ -79,7 +79,7 @@ At will: object reading
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Mesmerist Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 2/day: demand offering (DC 14), thought echo

@@ -69,7 +69,7 @@ Spec Att: breath weapon (40-ft. cone, 6d8 damage, DC 23), entropic breath, flexi
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 1
 Concentration: +4
 1st-level spells: 4/day: entropic shield, obscuring mist
