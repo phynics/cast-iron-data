@@ -74,7 +74,7 @@ Feats: [Combat Casting](ref/feat/combat-casting), [Craft Wand](ref/feat/craft-wa
 Skills: Appraise +9 (+11 to assess nonmagical metals or gemstones), Knowledge (arcana, planes) +14, Linguistics +14, Perception +6 (+8 to notice unusual stonework), Spellcraft +14, Survival +8
 Languages: Abyssal, Aklo, Ancient Osiriani, Celestial, Common, Draconic, Dwarven, Elven, Giant, Ignan, Infernal, Orc, Terran
 SQ: arcane bond (ring), protective ward (4 rounds, +2 deflection, 7/day)
-Combat Gear: potion of [cure light wounds](ref/spell/cure-light-wounds), scrolls of [dispel magic](ref/spell/dispel-magic) (2, CL 7th), scroll of [haste](ref/spell/haste), scrolls of [mage armor](ref/spell/mage-armor) (2), wand of [magic missile](ref/spell/magic-missile) (CL 7th, 15 charges)
+Combat Gear: potion of [cure moderate wounds](ref/spell/cure-moderate-wounds), scrolls of [dispel magic](ref/spell/dispel-magic) (2, CL 7th), scroll of [haste](ref/spell/haste), scrolls of [mage armor](ref/spell/mage-armor) (2), wand of [magic missile](ref/spell/magic-missile) (CL 7th, 15 charges)
 Other Gear: mwk [dagger](ref/eq-weapon/dagger), [cloak of resistance +1](ref/magic-wondrous/cloak-of-resistance-1), [headband of vast intelligence +2](ref/magic-wondrous/headband-of-vast-intelligence-2), [ring of protection +1](ref/magic-ring/ring-of-protection-1), [spell component pouches](ref/eq-misc/spell-component-pouch) (2), spellbook (contains all 0-level spells and all prepared spells, as well as the following: 3rd-haste; 2nd-[arcane lock](ref/spell/arcane-lock), [scorching ray](ref/spell/scorching-ray); 1st-[comprehend languages](ref/spell/comprehend-languages), [identify](ref/spell/identify), mage armor), diamond dust worth 250gp, 98 gp
 :::
 
