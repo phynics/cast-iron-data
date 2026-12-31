@@ -100,3 +100,13 @@ wisdom and skill of their order (this bonus stacks with the sensei bonus) and a 
 Knowledge skill of his choice.
 
 **40 TPA, 5 CPA, Master:** Learn how to craft [ki crystals](ref/magic-wondrous/ki-crystal).
+
+### Martial Art Stances
+
+Members of Kusari-Gama often study stylized postures from which they can better transition into
+combat. Stances confer a brief combat benefit if the martial artist has correctly positioned his
+feet and assumed the required pose. A martial artist only begins a battle in a stance if he is
+ready; he cannot be surprised or in motion prior to the outbreak of combat. A martial artist may
+still only assume one stance at a time. Assuming a stance in combat is a standard action, and unless
+otherwise noted, its effects persist until the character moves, takes another stance, or is
+helpless.

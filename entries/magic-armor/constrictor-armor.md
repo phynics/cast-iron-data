@@ -38,6 +38,9 @@ wearer can't physically remove the armor once it activates, but others can help 
 it. This armor functions normally (without animating) when worn by unliving creatures such as
 constructs and undead.
 
+Like most [cursed items](ref/rule/cursed-items), this item resists attempts to identify its inimical
+nature.
+
 ### Construction
 
 ::: statblock
