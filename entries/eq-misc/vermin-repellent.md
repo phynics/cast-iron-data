@@ -11,7 +11,7 @@ publication = "ultimate-equipment"
 page = "101"
 [[sources]]
 publication = "adventurers-armory"
-page = "20"
+page = "11, 20"
 
 [fields]
 kind = "item"

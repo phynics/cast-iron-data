@@ -17,7 +17,7 @@ publication = "core-rulebook"
 page = "158"
 [[sources]]
 publication = "adventurers-armory"
-page = "20"
+page = "9, 20"
 
 [fields]
 kind = "item"
