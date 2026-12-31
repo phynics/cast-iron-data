@@ -2,13 +2,16 @@
 id = "ref/rule/feats"
 kind = "rule"
 title = "Feats"
-source_ids = ["core-rulebook"]
+source_ids = ["core-rulebook", "advanced-class-guide"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "feats", path = "json/rules_basics01.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "112"
+[[sources]]
+publication = "advanced-class-guide"
+page = "160"
 
 [fields]
 kind = "none"
