@@ -33,7 +33,7 @@ Weight: 1,000 lbs.
 
 This altar is carved of stone, and holds maps and mementos from distant places visited by Desna's
 worshipers. It is generally found in small roadside shrines or other travelers' resting places that
-provide a clear view of the sky. Praying at the altar grants a resistance bonus against effects that
+provide a clear view of the sky. Praying at the altar grants a +4 resistance bonus against effects that
 restrict movement and grants the worshiper a +10-foot enhancement bonus to his land speed.
 
 ### Construction
