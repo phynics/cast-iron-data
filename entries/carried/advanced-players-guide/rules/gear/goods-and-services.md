@@ -212,6 +212,9 @@ body = [
     { text = "8 sp (9 sp)" },
     { text = "—" },
   ],
+  [
+    { text = "^1^ These items weigh one-quarter this amount when made for Small characters. Containers for Small characters also carry one-quarter the normal amount.", colspan = 3 },
+  ],
 ]
 :::
 

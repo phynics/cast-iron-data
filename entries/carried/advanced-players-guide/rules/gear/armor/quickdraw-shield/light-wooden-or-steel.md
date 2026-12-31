@@ -11,8 +11,8 @@ provenance = [
 [fields]
 kind = "item"
 category = "Armor"
-price = "59 gp"
-weight = "7 lbs."
+price = "53 gp (wooden), 59 gp (steel)"
+weight = "6 lbs. (wooden), 7 lbs. (steel)"
 attributes = [
   { label = "Armor Check Penalty", value = "–2" },
   { label = "Maximum Dex Bonus", value = "—" },
@@ -25,8 +25,8 @@ attributes = [
 +++
 
 ::: statblock
-Price: 59 gp
-Weight: 7 lbs.
+Price: 53 gp (wooden), 59 gp (steel)
+Weight: 6 lbs. (wooden), 7 lbs. (steel)
 Armor Check Penalty: –2
 Maximum Dex Bonus: —
 Shield Bonus: +1

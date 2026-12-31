@@ -12,7 +12,7 @@ provenance = [
 kind = "item"
 category = "Weapons"
 price = "40 gp"
-weight = "6 lbs."
+weight = "5 lbs. (leather), 6 lbs. (steel)"
 attributes = [
   { label = "Weapon Class", value = "Light Melee Weapons" },
   { label = "Special", value = "performance" },
@@ -26,7 +26,7 @@ attributes = [
 
 ::: statblock
 Price: 40 gp
-Weight: 6 lbs.
+Weight: 5 lbs. (leather), 6 lbs. (steel)
 Weapon Class: Light Melee Weapons
 Special: performance
 Dmg (S): 1d3
@@ -41,3 +41,5 @@ opposite sides of the shield. If you are proficient with the madu, you may use i
 defensively with a –2 penalty instead of the normal –4, and your attack penalty for using Combat
 Expertise improves by +1 (minimum –1 penalty). You cannot hold anything else in the hand that bears
 a madu. If you are not proficient with the madu, treat it as a light spiked shield.
+
+_Sources differ on the price of a steel madu: Ultimate Combat prints 40 gp, Ultimate Equipment 50 gp._

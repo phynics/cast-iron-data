@@ -11,31 +11,31 @@ provenance = [
 [fields]
 kind = "item"
 category = "Weapons"
-price = "5 gp"
-weight = "4 lbs."
+price = "5 gp (light), 12 gp (heavy)"
+weight = "4 lbs. (light), 8 lbs. (heavy)"
 attributes = [
-  { label = "Weapon: Weapon Class", value = "Light Melee Weapons" },
-  { label = "Weapon: Dmg (S)", value = "1d4" },
+  { label = "Weapon: Weapon Class", value = "Light Melee Weapons (light), One-Handed Melee Weapons (heavy)" },
+  { label = "Weapon: Dmg (S)", value = "1d4 (light), 1d6 (heavy)" },
   { label = "Weapon: Proficiency", value = "Simple Weapons" },
   { label = "Weapon: Critical", value = "×2" },
-  { label = "Weapon: Dmg (M)", value = "1d6" },
-  { label = "Weapon: Dmg (L)", value = "1d8" },
+  { label = "Weapon: Dmg (M)", value = "1d6 (light), 1d8 (heavy)" },
+  { label = "Weapon: Dmg (L)", value = "1d8 (light), 2d6 (heavy)" },
   { label = "Weapon: Type", value = "B" },
-  { label = "Weapon: Dmg (T)", value = "1d3" },
+  { label = "Weapon: Dmg (T)", value = "1d3 (light), 1d4 (heavy)" },
 ]
 +++
 
 ::: statblock
-Price: 5 gp
-Weight: 4 lbs.
-Weapon\: Weapon Class: Light Melee Weapons
-Weapon\: Dmg (S): 1d4
+Price: 5 gp (light), 12 gp (heavy)
+Weight: 4 lbs. (light), 8 lbs. (heavy)
+Weapon\: Weapon Class: Light Melee Weapons (light), One-Handed Melee Weapons (heavy)
+Weapon\: Dmg (S): 1d4 (light), 1d6 (heavy)
 Weapon\: Proficiency: Simple Weapons
 Weapon\: Critical: ×2
-Weapon\: Dmg (M): 1d6
-Weapon\: Dmg (L): 1d8
+Weapon\: Dmg (M): 1d6 (light), 1d8 (heavy)
+Weapon\: Dmg (L): 1d8 (light), 2d6 (heavy)
 Weapon\: Type: B
-Weapon\: Dmg (T): 1d3
+Weapon\: Dmg (T): 1d3 (light), 1d4 (heavy)
 :::
 
 A mace is made up of an ornate metal head attached to a simple wooden or metal shaft.

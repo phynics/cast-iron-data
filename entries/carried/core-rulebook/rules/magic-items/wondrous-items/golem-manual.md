@@ -73,15 +73,18 @@ cloudkill, geas/quest, limited wish, polymorph any object._
 
 ### Stone Golem Manual {#stone-golem-manual}
 
-The book contains _geas/quest, limited wish, polymorph any object,_ and _[slow](ref/spell/slow)_.
-The reader may treat her caster level as three levels higher than normal for the purpose of crafting
-a stone golem. Strong abjuration and enchantment; CL 14th; Craft Construct, creator must be caster
-level 14th,_ antimagic field, geas/quest, limited wish, symbol of stunning._
+The book contains _antimagic field, geas/quest, limited wish,_ and _symbol of stunning_. The reader
+may treat her caster level as three levels higher than normal for the purpose of crafting a stone
+golem. Strong abjuration and enchantment; CL 14th; Craft Construct, creator must be caster level
+14th, _antimagic field, geas/quest, limited wish, symbol of stunning._
 
 ### Stone Golem Guardian Manual {#stone-golem-guardian-manual}
 
-The book contains_ geas/quest, imbue with spell-like ability, limited wish, polymorph any object,
-shield other, _and_ [slow](ref/spell/slow). _The reader may treat her caster level as three levels
-higher than normal for the purpose of crafting a stone golem guardian. Strong abjuration and
-enchantment; CL 14th; Craft Construct, creator must be caster level 14th,_ antimagic field,
-geas/quest, imbue with spell-like ability, limited wish, polymorph any object, shield other, slow._
+The book contains _antimagic field, discern location, geas/quest, limited wish, shield,_ and _symbol
+of stunning_. The reader may treat her caster level as three levels higher than normal for the
+purpose of crafting a stone golem guardian. Strong abjuration and enchantment; CL 16th; Craft
+Construct, creator must be caster level 16th, _antimagic field, discern location, geas/quest,
+limited wish, shield, symbol of stunning._
+
+_Sources differ on the stone golem guardian manual: the Core Rulebook prints shield and caster level
+16th, Ultimate Equipment shield other and caster level 14th._
