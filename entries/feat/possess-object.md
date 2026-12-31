@@ -22,12 +22,14 @@ A fiend gains the power to bind its malign essence to a single object, corruptin
 undeniable evil.\
 **Prerequisites:** Cha 18, any evil outsider with 9 or more Hit Dice.
 
-**Benefit:** Once per day, as a full-round action, a fiend can possess a Large or smaller object. Unattended, a
-mundane object receives no saving throw against possession, while an attended object uses its
-owner's saving throw to make a Will save equal to 10 + half the fiend's Hit Dice + the fiend's
-Charisma modifier. Magic items save as if they were subject to a spell. Items within the area of
-effect of a [hallow](ref/spell/hallow) spell cannot be possessed. This effect is similar to that
-detailed in the [Possess Creature](ref/feat/possess-creature) feat, except that objects do not receive a daily save to escape the fiend's influence and the fiend's possession points can only be spent on object [possession actions](ref/rule/possession-actions).
+**Benefit:** Once per day, as a full-round action, a fiend can possess a Large or smaller object.
+Unattended, a mundane object receives no saving throw against possession, while an attended object
+uses its owner's saving throw to make a Will save equal to 10 + half the fiend's Hit Dice + the
+fiend's Charisma modifier. Magic items save as if they were subject to a spell. Items within the
+area of effect of a [hallow](ref/spell/hallow) spell cannot be possessed. This effect is similar to
+that detailed in the [Possess Creature](ref/feat/possess-creature) feat, except that objects do not
+receive a daily save to escape the fiend's influence and the fiend's possession points can only be
+spent on object [possession actions](ref/rule/possession-actions).
 
 Should a possessed object be destroyed, the fiend is ejected, retakes its original form in an
 adjacent space, and is stunned for 1 round. [Dispel evil](ref/spell/dispel-evil) (or

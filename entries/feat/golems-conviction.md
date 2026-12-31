@@ -26,8 +26,8 @@ dedication is clear.\
 **Prerequisites:** [Improved Iron Will](ref/feat/improved-iron-will),
 [Iron Will](ref/feat/iron-will), base attack bonus +8.
 
-**Benefit:** When you fail a Will save against a mind-affecting effect that would cause you to lose control of
-your actions (such as [dominate person](ref/spell/dominate-person) or
+**Benefit:** When you fail a Will save against a mind-affecting effect that would cause you to lose
+control of your actions (such as [dominate person](ref/spell/dominate-person) or
 [hideous laughter](ref/spell/hideous-laughter)), you can instead opt to follow a rudimentary
 programming. For a number of rounds equal to half your level (minimum 1) you gain the
 [staggered](ref/misc/staggered) condition and must either attack a designated target within 60 feet
