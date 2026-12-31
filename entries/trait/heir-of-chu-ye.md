@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Tian Xia
+**Region:** Tian Xia (you must hail from there or have lived there for at least 1 year)
 
 **Benefit:** If you would take a penalty for using the [Heal](ref/skill/heal) skill to treat deadly
 wounds without one or more uses of a [healer's kit](ref/eq-misc/healers-kit), that penalty is

@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Belkzen
+**Region:** Belkzen (you must hail from there or have lived there for at least 1 year)
 
 **Flavor:** You had a close brush with death that you survived only thanks to one of the witch
 doctors of Belkzen, and your body has learned to cling to life in dire situations.

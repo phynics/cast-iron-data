@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Mana Wastes
+**Region:** Mana Wastes (you must hail from there or have lived there for at least 1 year)
 
 **Flavor:** After witnessing a terrible disaster result from an attempt at magical healing in the
 Mana Wastes, you are careful and methodical when crafting your own healing tinctures.

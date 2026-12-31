@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Rahadoum
+**Region:** Rahadoum (you must hail from there or have lived there for at least 1 year)
 
 **Flavor:** In your youth, a Rahadoumi witch granted you a boon promoting your continued health and
 long life.

@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** The Shackles
+**Region:** The Shackles (you must hail from there or have lived there for at least 1 year)
 
 **Flavor:** Abandoned by a traditional healer at a critical time, you improvised a tale or jokes to
 keep up the spirits of someone in dire health.

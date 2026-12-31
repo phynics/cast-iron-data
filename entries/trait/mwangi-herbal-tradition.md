@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Mwangi Expanse
+**Region:** Mwangi Expanse (you must hail from there or have lived there for at least 1 year)
 
 **Flavor:** You are trained in a Mwangi tradition of herbalism dating back to the Age of Darkness
 and therefore have great insight into how to use the natural ingredients at your disposal to nurse
