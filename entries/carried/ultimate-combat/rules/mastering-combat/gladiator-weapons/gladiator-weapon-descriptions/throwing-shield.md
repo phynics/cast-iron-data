@@ -43,6 +43,7 @@ Weapon\: Type: B
 Weapon\: Dmg (T): 1d3
 :::
 
-This shield is designed for throwing and has specially designed straps allowing you to unclasp and
-throw it as a free action. Tower shields cannot be throwing shields. Neither a shield's enhancement
-bonus to AC nor its shield spikes apply on your attack or damage rolls.
+This shield is designed for throwing and has specially designed straps allowing you to unclasp it as
+a free action in order to throw it; throwing it requires its own action. Tower shields cannot be
+throwing shields. Neither a shield's enhancement bonus to AC nor its shield spikes apply on your
+attack or damage rolls.

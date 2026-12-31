@@ -75,8 +75,9 @@ giant templates. This ability replaces a thousand faces.
 Ability Type: Supernatural
 :::
 
-At 6th level, a bear shaman's wild shape ability functions at her druid level – 2. If she takes on
-the form of a bear, she instead uses her druid level + 2.
+A bear shaman doesn't gain wild shape until 6th level. At 6th level, her wild shape ability
+functions at her druid level – 2. If she takes on the form of a bear, she instead uses her druid
+level + 2. This ability replaces wild shape.
 
 ### Bonus Feat {#bonus-feat}
 
@@ -133,8 +134,13 @@ functions as the [bear shaman](ref/arc-druid/bear-shaman#totemic-summons) abilit
 Ability Type: Supernatural
 :::
 
-At 6th level, an eagle shaman's wild shape ability functions at her druid level – 2. If she takes on
-the form of an eagle or roc, she instead uses her druid level + 2.
+An eagle shaman doesn't gain wild shape until 6th level. At 6th level, her wild shape ability
+functions at her druid level – 2. If she takes on the form of an eagle or roc, she instead uses her
+druid level + 2. She can use wild shape to take the form of a Medium eagle (as a Small
+[eagle](ref/monster/eagle) with the [giant](ref/template/giant) creature simple template) or a Huge
+roc (as a Gargantuan [roc](ref/monster/roc) with the [young](ref/template/young) creature simple
+template). The abilities of the assumed form are determined by the _beast shape_ spell that her wild
+shape functions as at her effective druid level. This ability replaces wild shape.
 
 ### Bonus Feat {#bonus-feat-2}
 
@@ -191,8 +197,9 @@ to her druid level. This ability otherwise functions as the
 Ability Type: Supernatural
 :::
 
-At 6th level, a lion shaman's wild shape ability functions at her druid level – 2. If she takes on
-the form of a feline, she instead uses her druid level + 2.
+A lion shaman doesn't gain wild shape until 6th level. At 6th level, her wild shape ability
+functions at her druid level – 2. If she takes on the form of a feline, she instead uses her druid
+level + 2. This ability replaces wild shape.
 
 ### Bonus Feat {#bonus-feat-3}
 
@@ -251,8 +258,9 @@ to her druid level. This ability otherwise functions as the
 Ability Type: Supernatural
 :::
 
-At 6th level, a serpent shaman's wild shape ability functions at her druid level – 2. If she takes
-on the form of a snake, she instead uses her druid level + 2.
+A serpent shaman doesn't gain wild shape until 6th level. At 6th level, her wild shape ability
+functions at her druid level – 2. If she takes on the form of a snake, she instead uses her druid
+level + 2. This ability replaces wild shape.
 
 ### Bonus Feat {#bonus-feat-4}
 
@@ -309,8 +317,9 @@ to her druid level. This ability otherwise functions as the
 Ability Type: Supernatural
 :::
 
-At 6th level, a wolf shaman's wild shape ability functions at her druid level – 2. If she takes on
-the form of a canine, she instead uses her druid level + 2.
+A wolf shaman doesn't gain wild shape until 6th level. At 6th level, her wild shape ability
+functions at her druid level – 2. If she takes on the form of a canine, she instead uses her druid
+level + 2. This ability replaces wild shape.
 
 ### Bonus Feat {#bonus-feat-5}
 
