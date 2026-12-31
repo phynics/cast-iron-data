@@ -31,7 +31,13 @@ Price: +2 bonus
 Weight: -
 :::
 
-An unholy weapon is imbued with unholy power. This power makes the weapon evil-aligned and thus bypasses the corresponding [damage reduction](ref/rule/damage-reduction). It deals an extra 2d6 points of damage against all creatures of good alignment. It bestows one permanent [negative level](ref/rule/energy-drain-and-negative-levels) on any good creature attempting to wield it. The negative level remains as long as the weapon is in hand and disappears when the weapon is no longer wielded. This negative level cannot be overcome in any way (including [restoration](ref/spell/restoration) spells) while the weapon is wielded.
+An unholy weapon is imbued with unholy power. This power makes the weapon evil-aligned and thus
+bypasses the corresponding [damage reduction](ref/rule/damage-reduction). It deals an extra 2d6
+points of damage against all creatures of good alignment. It bestows one permanent
+[negative level](ref/rule/energy-drain-and-negative-levels) on any good creature attempting to wield
+it. The negative level remains as long as the weapon is in hand and disappears when the weapon is no
+longer wielded. This negative level cannot be overcome in any way (including
+[restoration](ref/spell/restoration) spells) while the weapon is wielded.
 
 ### Construction
 

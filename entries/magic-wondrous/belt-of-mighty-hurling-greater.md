@@ -30,12 +30,12 @@ Price: 42,000 gp
 Weight: 1 lb.
 :::
 
-**Belt of Mighty Hurling (Lesser):** This thick leather belt is buckled with a bright bronze clasp in the shape of a fist. When worn, it
-grants its wearer a +2 enhancement bonus to Strength and allows him to apply his Strength modifier as
-a bonus on attack rolls instead of his Dexterity modifier when making ranged attacks with thrown
-weapons. Also, the range increment of any weapon thrown by the wearer gains a +10-foot bonus. Treat
-this Strength bonus as a [temporary ability bonus](ref/rule/ability-score-bonuses) for the first 24
-hours the belt is worn.
+**Belt of Mighty Hurling (Lesser):** This thick leather belt is buckled with a bright bronze clasp
+in the shape of a fist. When worn, it grants its wearer a +2 enhancement bonus to Strength and
+allows him to apply his Strength modifier as a bonus on attack rolls instead of his Dexterity
+modifier when making ranged attacks with thrown weapons. Also, the range increment of any weapon
+thrown by the wearer gains a +10-foot bonus. Treat this Strength bonus as a
+[temporary ability bonus](ref/rule/ability-score-bonuses) for the first 24 hours the belt is worn.
 
 **Belt of Mighty Hurling (Greater):** This item functions as the lesser belt of mighty hurling,
 except it grants a +4 enhancement bonus to Strength and any thrown weapons its wearer hurls are

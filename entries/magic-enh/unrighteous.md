@@ -31,7 +31,14 @@ Price: +27,000 gp
 Weight: -
 :::
 
-This armor is often sculpted with unholy symbols. Once per day on command, the wearer can invoke an effect, as per the spell _[righteous might](ref/spell/righteous-might)_, lasting for 10 rounds. Unrighteous armor is always aligned toward evil (negative energy), for the effects of _[righteous might](ref/spell/righteous-might)_. Unrighteous armor bestows one permanent [negative level](ref/rule/energy-drain-and-negative-levels) on any good creature attempting to wear it. The negative level remains as long as the armor is worn and disappears when it is removed. This negative level cannot be overcome in any way (including by [restoration](ref/spell/restoration) spells) while the armor is worn.
+This armor is often sculpted with unholy symbols. Once per day on command, the wearer can invoke an
+effect, as per the spell _[righteous might](ref/spell/righteous-might)_, lasting for 10 rounds.
+Unrighteous armor is always aligned toward evil (negative energy), for the effects of
+_[righteous might](ref/spell/righteous-might)_. Unrighteous armor bestows one permanent
+[negative level](ref/rule/energy-drain-and-negative-levels) on any good creature attempting to wear
+it. The negative level remains as long as the armor is worn and disappears when it is removed. This
+negative level cannot be overcome in any way (including by [restoration](ref/spell/restoration)
+spells) while the armor is worn.
 
 ### Construction
 
