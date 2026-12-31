@@ -80,8 +80,8 @@ frustrated or even contemptuous of ancient and (to their mind) outmoded traditio
 toward other races are thus a curious mix of exoticism and even fetishism, though usually with a
 very superficial level of understanding and appreciation of those cultures, alongside a deeply
 rooted arrogance that means most humans have a hard time regarding themselves as anything other than
-the default standard of society. Human scholars engaged in the study of other races-who might be
-assumed to be the most cosmopolitan and well versed in their nature and culture-have often proved no
+the default standard of society. Human scholars engaged in the study of other races—who might be
+assumed to be the most cosmopolitan and well versed in their nature and culture—have often proved no
 better than the less-learned members of their race when it comes to genuine closing of the social
 distance. Humans are gregarious, often friendly, and willing to mix and interact with others, but
 their sheer obliviousness to their off-handed marginalization of others is what so chagrins other

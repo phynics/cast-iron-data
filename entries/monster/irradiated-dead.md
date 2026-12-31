@@ -111,7 +111,7 @@ radioactive special ability. The save DC is Charisma-based.
 ### Description
 
 Little more than orange-tinted, blistered flesh drawn across skeletons, the irradiated dead were
-once humanoids-mainly Kellid warriors-who have been tainted by the radiation that's strewn across
+once humanoids—mainly Kellid warriors—who have been tainted by the radiation that's strewn across
 Numeria. Created as a result of experiments by members of the Technic League, a handful of
 irradiated dead escaped their restraints and set off across Numeria, creating more of their kind
 with each kill. With the strange chemicals and radiation coursing through their bodies and

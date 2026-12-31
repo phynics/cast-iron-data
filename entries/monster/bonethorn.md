@@ -97,7 +97,7 @@ bonethorn is affected by positive energy, it gains the benefits of [haste](ref/s
 bonethorn is not wounded at the time it is affected by positive energy. The durations from multiple
 exposures to positive energy effects stack.
 
-**Spores (Su)** Each time a bonethorn deals damage with its sporeladen natural attacks, its victim
+**Spores (Su)** Each time a bonethorn deals damage with its spore-laden natural attacks, its victim
 must attempt a DC 23 Fortitude save to avoid becoming infested by the fungus. If the victim fails,
 the fungus swiftly propagates through its body, erupting from wounds and ripping through undamaged
 flesh, dealing 2d6 points of slashing damage per round at the start of the infected creature's turn.
