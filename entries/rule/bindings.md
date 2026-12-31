@@ -13,7 +13,7 @@ kind = "none"
 
 Various materials and items can be used to restrain creatures.
 
-**Manacles:** A creature can slip out of manacles with a successful DC 30
+**Manacles:** A creature can slip out of [manacles](ref/eq-misc/manacles-common) with a successful DC 30
 Escape Artist check (DC 35 for [masterwork manacles](ref/eq-misc/manacles-masterwork)), and they
 require a successful DC 26 Strength check to burst (DC 28 for masterwork manacles). Mithral manacles
 are a bit stronger and can be burst with a successful DC 30 Strength check. Manacles for Large
