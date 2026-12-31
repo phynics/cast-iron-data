@@ -82,7 +82,7 @@ quality. These traits are detailed in Table 5-3.
 |Attacking Creature Type|DR Modifier|
 | --- | --- |
 |Amorphous^[3](ref/rule/armor-as-dr#footnote-3)^|× 1/2|
-|Incorporeal|× 0 (×1 if DR is from force effect or _ghost touch_ armor|
+|Incorporeal|× 0 (×1 if DR is from force effect or _ghost touch_ armor)|
 |Swarm of Tiny creatures|× 1/2|
 |Swarm of Diminutive creatures|× 1/4|
 |Swarm of Fine creatures|× 0|

@@ -40,7 +40,7 @@ or using monsters built using the core system.
 | --- | --- | --- | --- |
 |Acrobatics|Yes|Dex\*|Acrobatics (except jumping), Escape Artist, Fly, Ride|
 |Athletics|Yes|Str\*|Acrobatics (jumping), Climb, Swim|
-|Finesse|No|Dex\*|Disable Device, Sleight of Hands|
+|Finesse|No|Dex\*|Disable Device, Sleight of Hand|
 |Influence|Yes|Cha|Bluff, Diplomacy, Intimidate|
 |Nature|No|Int|Handle Animal, Knowledge (dungeoneering, geography, nature)|
 |Perception|Yes|Wis|Perception, Sense Motive|

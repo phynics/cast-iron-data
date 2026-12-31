@@ -33,6 +33,11 @@ These events apply to a criminal code such as that used by a thieves' guild or n
 |Pay minstrels to sing about your exploits|-2|
 |Willingly work with the authorities to prevent or solve a crime|-2|
 |Party agrees to commit a crime and then reneges|-3|
+|Engage in a long-running feud (1+ years) with a criminal less honorable than you^[3](ref/rule/criminal-code#footnote-3)^|-4|
+|Refuse to punish an associate for becoming a turncoat|-4|
+|Party cooperates with authorities in helping dismantle a criminal enterprise|-5|
+|Violate your specific criminal code|-6|
+|Be toppled as guildmaster|-30|
 
 ###### ^1^ {#footnote-1}
 
