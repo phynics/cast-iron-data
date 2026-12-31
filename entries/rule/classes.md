@@ -51,7 +51,7 @@ core classes of the game.
 > **Wizard:** The [wizard](ref/class/wizard) masters magic through constant study that gives him
 > incredible magical power
 
-Over the years, more classes were developed and published. These include brand new **Base Classes**
+**Classes in later books:** Over the years, more classes were developed and published. These include brand new **Base Classes**
 that fit new niches, **Hybrid Classes** that merge two Core or Base classes together, **Alternate
 Classes** that tweak an existing Core or Base class into something new, **Unchained Classes** that
 sought to fix a broken Core or Base class, and **Occult Classes** that lean heavily into spirits,
