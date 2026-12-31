@@ -108,6 +108,8 @@ by the attack. If the victim has more than 8 Hit Dice, it becomes a spirit ancho
 chained spirit (see below). Even though a chained spirit can use this ability once per day, it can
 create only one spirit anchor per week. In addition, a chained spirit can use this ability only if
 it currently has three or fewer spirit anchors, and it can never have more than four spirit anchors.
+A chained spirit who is reduced from 4 spirit anchors to 3 cannot use its chain spirit ability for
+24 hours. After that time, though, it can attempt to establish a new spirit anchor as normal.
 A creature with more than half the chained spirit's Hit Dice whose Charisma score is drained to 0 by
 this attack and who doesn't become a spirit anchor is merely driven unconscious, as per normal for
 catastrophic Charisma drain. The save DC is Charisma-based. Numerous chains extend from a chained
