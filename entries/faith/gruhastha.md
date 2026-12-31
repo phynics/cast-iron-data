@@ -22,7 +22,8 @@ kind = "none"
 **Pantheon** Other Deities\
 **Areas of Concern** The Vudrani holy book\
 **Domains** [Animal](ref/domain/animal), Good, Knowledge, Law, [Travel](ref/domain/travel)\
-**Subdomains** N/A\
+**Subdomains** Education (Knowledge), [Exploration](ref/domain/travel), Friendship, Memory,
+[Purity](ref/domain/protection), Thought\
 **Favored Weapon** [Shortbow](ref/eq-weapon/shortbow)\
 **Symbol** A mandala with four open books set as the gates of the compass points
 
