@@ -17,3 +17,5 @@ group = "paladin-mercy"
 
 The paladin's lay on hands ability also acts as [stone to flesh](ref/spell/stone-to-flesh), but only
 for the purpose of removing the [petrified](ref/rule/petrified) condition from a creature.
+
+This is a 12th-level mercy: a paladin can choose it at 12th level or later.

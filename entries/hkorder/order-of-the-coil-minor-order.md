@@ -29,7 +29,7 @@ group = "hellknight-order"
 
 **Reckoning:** Bite your own flesh
 
-**Analagous Order:** [Order of the Nail](ref/hkorder/order-of-the-nail)
+**Analogous Order:** [Order of the Nail](ref/hkorder/order-of-the-nail)
 
 Among the smallest Hellknight factions, the Order of the Coil maintains holdings near the Sargavan
 city of Eleder, from where they viciously seek to tame the tribal natives of the country and put an
@@ -37,5 +37,3 @@ end to their backward pollution of the outside world. Seeing the efforts of scho
 adventurers - particularly Pathfinders - as spreading a disease of savagery by carrying curios from
 the jungles into the world beyond, the Coil hunts down and destroys such explorers and artifacts,
 notorious for ending these perceived corruptions with poison and flames.
-
-**Lesser Orders**

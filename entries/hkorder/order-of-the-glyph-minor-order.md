@@ -29,12 +29,10 @@ group = "hellknight-order"
 
 **Reckoning:** Ingest smoldering ashes
 
-**Analagous Order:** [Order of the Pyre](ref/hkorder/order-of-the-pyre)
+**Analogous Order:** [Order of the Pyre](ref/hkorder/order-of-the-pyre)
 
 Unofficial Hellknights unsanctioned by the Council of Lictors, the Order of the Glyph was formed in
 the aftermath of the Chelish civil war by House Thrune. The order was created in order to safeguard
 the true history of Cheliax, unaugmented by propaganda and the manipulation of fact. Originally a
 cult of [Geryon](ref/faith/geryon) worshipers, the Order of the Glyph has served to both protect
 Cheliax's histories and further House Thrune's lies ever since.
-
-**Lesser Orders**

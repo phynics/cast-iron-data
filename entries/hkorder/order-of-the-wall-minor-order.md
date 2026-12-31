@@ -29,12 +29,10 @@ group = "hellknight-order"
 
 **Reckoning:** Repeatedly strike bricks or stone
 
-**Analagous Order:** [Order of the Rack](ref/hkorder/order-of-the-rack)
+**Analogous Order:** [Order of the Rack](ref/hkorder/order-of-the-rack)
 
 During the Chelish civil war, border troops were withdrawn to defend the warring heartlands. Rather
 than let the southern edge of Cheliax fall to Rahadoumi, 300 Hellknights of the Chain took over the
 posts and held the border for 30 years. At the civil wars conclusion, a number of the Hellknights
 stayed on to protect the border, and now the Order of the Wall is charged with defending the
 boundaries of civilization.
-
-**Lesser Orders**

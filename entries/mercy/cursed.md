@@ -17,3 +17,5 @@ group = "paladin-mercy"
 
 The paladin's lay on hands ability also acts as [remove curse](ref/spell/remove-curse), using the
 paladin's level as the caster level.
+
+This is a 9th-level mercy: a paladin can choose it at 9th level or later.

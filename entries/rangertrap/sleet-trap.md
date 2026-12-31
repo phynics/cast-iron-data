@@ -19,8 +19,8 @@ group = "ranger-trap"
 
 ::: statblock
 Type: magical
-Perception: DC 10 + 1/2 Ranger level + Wisdom bonus
-Disable Device: DC 10 + 1/2 Ranger level + Wisdom bonus
+Perception: DC 10 + 1/2 character level + Wisdom bonus
+Disable Device: DC 10 + 1/2 character level + Wisdom bonus
 Trigger: location
 Reset: none
 :::

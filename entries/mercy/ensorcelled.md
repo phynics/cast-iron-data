@@ -17,3 +17,5 @@ group = "paladin-mercy"
 
 The paladin's lay on hands also acts as [dispel magic](ref/spell/dispel-magic), using the paladin's
 level as her caster level (maximum 20).
+
+This is a 12th-level mercy: a paladin can choose it at 12th level or later.

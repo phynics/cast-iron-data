@@ -16,3 +16,5 @@ group = "paladin-mercy"
 +++
 
 The target is no longer staggered, unless the target is at exactly 0 hit points.
+
+This is a 6th-level mercy: a paladin can choose it at 6th level or later.

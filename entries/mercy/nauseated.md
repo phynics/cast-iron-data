@@ -17,3 +17,5 @@ group = "paladin-mercy"
 
 The target is no longer nauseated. The paladin must have the [sickened](ref/mercy/sickened) mercy
 before selecting this mercy.
+
+This is a 9th-level mercy: a paladin can choose it at 9th level or later.

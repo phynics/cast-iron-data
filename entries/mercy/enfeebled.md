@@ -17,3 +17,5 @@ group = "paladin-mercy"
 
 The paladin [dispels](ref/spell/dispel-magic) any magical effects that are reducing one of the
 target's ability scores (paladin's choice).
+
+This is a 6th-level mercy: a paladin can choose it at 6th level or later.

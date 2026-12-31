@@ -19,8 +19,8 @@ group = "ranger-trap"
 
 ::: statblock
 Type: mechanical or magical
-Perception: DC 10 + 1/2 Ranger level + Wisdom bonus (-2 if mechanical)
-Disable Device: DC 10 + 1/2 Ranger level + Wisdom bonus (-2 if mechanical)
+Perception: DC 10 + 1/2 character level + Wisdom bonus (-2 if mechanical)
+Disable Device: DC 10 + 1/2 character level + Wisdom bonus (-2 if mechanical)
 Trigger: location
 Reset: none
 :::
@@ -29,3 +29,5 @@ Reset: none
 creature fails its Reflex save, it catches on fire, taking 1d6 points of fire damage at the start of
 its turn for 1d4 rounds. The burning creature can attempt a new save as a full-round action.
 Dropping and rolling on the ground grants a +4 bonus on this save.
+
+Adding this trap to a fire trap costs 1 additional use of the trap ability.

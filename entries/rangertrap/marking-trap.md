@@ -19,8 +19,8 @@ group = "ranger-trap"
 
 ::: statblock
 Type: mechanical or magical
-Perception: DC 10 + 1/2 Ranger level + Wisdom bonus (-2 if mechanical)
-Disable Device: DC 10 + 1/2 Ranger level + Wisdom bonus (-2 if mechanical)
+Perception: DC 10 + 1/2 character level + Wisdom bonus (-2 if mechanical)
+Disable Device: DC 10 + 1/2 character level + Wisdom bonus (-2 if mechanical)
 Trigger: location
 Reset: none
 :::
@@ -29,3 +29,6 @@ Reset: none
 and/or scent of the ranger's choosing. A scent mark decreases the DC of tracking the marked creature
 by [scent](ref/umr/scent) by 4. The mark can be washed off with vigorous scrubbing, but fades on its
 own over several days.
+
+This trap adds to or modifies the effects of another trap: a ranger can add it to any standard
+ranger trap, at the cost of 1 additional use of the trap ability.

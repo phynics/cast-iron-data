@@ -294,6 +294,9 @@ Should the paladin's mount die, the paladin may not summon another mount for 30 
 gains a paladin level, whichever comes first. During this 30- day period, the paladin takes a -1
 penalty on attack and weapon damage rolls.
 
+The _Healer's Handbook_ offers [variant divine bonds](ref/ability/variant-divine-bonds) that a
+paladin can choose instead of these two.
+
 #### Aura of Resolve (Su) {#aura-of-resolve}
 
 At 8th level, a paladin is immune to charm spells and

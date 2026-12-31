@@ -20,3 +20,5 @@ only for the purpose of allowing a new saving throw against enchantment (charm) 
 (compulsion) effects, making the target immune to any attempts to possess or exercise mental control
 over the target, or preventing a life force from controlling the target (all as described in the
 second effect of protection from evil). Use the paladin's level as the caster level.
+
+This is a 6th-level mercy: a paladin can choose it at 6th level or later.

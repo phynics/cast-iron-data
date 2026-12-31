@@ -39,7 +39,7 @@ throw or become [confused](ref/misc/confused) for 1d6 rounds.
 Type: insanity
 Save: Will DC 16
 Onset: 1d6 days
-Effect: -4 penalty on Wisdom- and Charisma-based skill checks; chance of becoming confused (see below)
+Effect: -4 penalty on Wisdom- and Charisma-based skill checks; cannot take 10 or take 20; chance of becoming confused (see below)
 :::
 
 A schizophrenic character has lost his grip on reality, and can no longer tell the difference
