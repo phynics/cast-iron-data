@@ -53,7 +53,7 @@ recall another piece of useful information.
 |Determine a structure's style or age|15|
 |Determine a structure's weakness|20|
 |Identify a monster's abilities and weaknesses (robots)|10 + monster's CR|
-|Identify the properties of a technological item|15 + item's Craft DC|
+|Identify the properties of a technological item|item's Craft DC|
 
 ### Action
 

@@ -40,7 +40,7 @@ size = "medium"
 speeds = { land = 30 }
 creature_type = "humanoid"
 subtypes = ["human"]
-languages = ["Common", "their ethnic language"]
+languages = ["Common"]
 bonus_languages_any = true
 traits = [
   { key = "ability-scores", title = "Attributes", entry = "ref/racial-trait/human/attributes" },
@@ -139,8 +139,7 @@ often the exception than the rule.
 capacity for both great evil and boundless good. Some humans assemble into vast barbaric hordes,
 while others build sprawling cities that cover miles. Taken as a whole, most humans are neutral, yet
 they generally tend to congregate in nations and civilizations with specific alignments. Humans also
-have the widest range of gods and religions, lacking other races' ties to tradition and eager to
-turn to anyone offering them glory or protection.
+have the widest range of gods and religions, lacking other races' ties to tradition and eager to turn to anyone offering them glory or protection. They have even adopted gods like Torag or Calistria, who for millennia were more identified with older races, and as humanity continues to grow and prosper, new gods have begun emerging from their ever-expanding legends.
 
 **Adventurers:** Ambition alone drives countless humans, and for many, adventuring serves as a means
 to an end, whether it be wealth, acclaim, social status, or arcane knowledge. A few pursue
