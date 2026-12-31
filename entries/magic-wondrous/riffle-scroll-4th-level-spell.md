@@ -81,6 +81,6 @@ as a separate effort, meaning that no more than 1 spell can be scribed in a day.
 ### Construction
 
 ::: statblock
-Requirements: Scibe Scroll, Silent Spell, the spell to be scribed
+Requirements: [Scribe Scroll](ref/feat/scribe-scroll), [Silent Spell](ref/feat/silent-spell), the spell to be scribed
 Cost: 562.5 gp
 :::

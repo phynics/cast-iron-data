@@ -16,12 +16,12 @@ category = "Wondrous Items"
 price = "9,000 gp"
 weight = "5 lbs."
 slot = "none"
-aura = "moderate conjuratino and transmutation"
+aura = "moderate conjuration and transmutation"
 caster_level = "11th"
 +++
 
 ::: statblock
-Aura: moderate conjuratino and transmutation
+Aura: moderate conjuration and transmutation
 CL: 11th
 Slot: none
 Price: 9,000 gp
