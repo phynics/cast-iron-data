@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-equipment"
-page = "77"
+page = "79"
 [[sources]]
 publication = "pathfinder-8-seven-days-to-the-grave"
 page = "61"

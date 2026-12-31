@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "ultimate-equipment"
-page = "19"
+page = "33"
 [[sources]]
 publication = "rise-of-the-runelords-players-guide"
 page = "11"

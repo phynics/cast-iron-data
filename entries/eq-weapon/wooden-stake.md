@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "ultimate-equipment"
-page = "17"
+page = "40"
 [[sources]]
 publication = "pathfinder-campaign-setting"
 page = "209"

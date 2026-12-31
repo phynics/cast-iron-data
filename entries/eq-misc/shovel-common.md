@@ -11,7 +11,7 @@ publication = "core-rulebook"
 page = "158"
 [[sources]]
 publication = "ultimate-equipment"
-page = "57"
+page = "71"
 [[sources]]
 publication = "pathfinder-51-the-hungry-storm"
 page = "67"

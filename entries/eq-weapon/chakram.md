@@ -17,7 +17,7 @@ publication = "advanced-players-guide"
 page = "178"
 [[sources]]
 publication = "ultimate-equipment"
-page = "19"
+page = "25"
 
 [fields]
 kind = "item"

@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-equipment"
-page = "18"
+page = "23"
 [[sources]]
 publication = "adventurers-armory"
 page = "2"

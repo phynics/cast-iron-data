@@ -17,7 +17,7 @@ publication = "pathfinder-society-field-guide"
 page = "47"
 [[sources]]
 publication = "ultimate-equipment"
-page = "57"
+page = "69"
 
 [fields]
 kind = "item"

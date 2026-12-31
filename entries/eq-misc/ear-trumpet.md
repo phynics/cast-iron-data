@@ -11,7 +11,7 @@ publication = "ranged-tactics-toolbox"
 page = "20"
 [[sources]]
 publication = "ultimate-equipment"
-page = "56"
+page = "63"
 
 [fields]
 kind = "item"

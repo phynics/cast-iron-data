@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "ultimate-equipment"
-page = "57"
+page = "66"
 [[sources]]
 publication = "curse-of-the-crimson-throne-players-guide"
 page = "12"
