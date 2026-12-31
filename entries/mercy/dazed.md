@@ -16,3 +16,5 @@ group = "paladin-mercy"
 +++
 
 The target is no longer dazed.
+
+This is a 6th-level mercy: a paladin can choose it at 6th level or later.

@@ -17,3 +17,5 @@ group = "paladin-mercy"
 
 The paladin's lay on hands ability also acts as [remove disease](ref/spell/remove-disease), using
 the paladin's level as the caster level.
+
+This is a 6th-level mercy: a paladin can choose it at 6th level or later.

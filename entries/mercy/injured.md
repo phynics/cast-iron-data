@@ -17,3 +17,5 @@ group = "paladin-mercy"
 
 The target gains [fast healing](ref/umr/fast-healing) 3 for a number of rounds equal to 1/2 the
 paladin's level.
+
+This is a 9th-level mercy: a paladin can choose it at 9th level or later.

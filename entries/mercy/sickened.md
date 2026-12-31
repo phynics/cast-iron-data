@@ -16,3 +16,5 @@ group = "paladin-mercy"
 +++
 
 The target is no longer sickened.
+
+This is a 3rd-level mercy: a paladin can choose it at 3rd level or later.

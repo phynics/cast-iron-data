@@ -16,3 +16,5 @@ group = "paladin-mercy"
 +++
 
 The target is no longer stunned.
+
+This is a 12th-level mercy: a paladin can choose it at 12th level or later.
