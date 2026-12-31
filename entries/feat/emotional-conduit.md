@@ -74,7 +74,7 @@ follows:
 2nd-[blessing of courage and life](ref/spell/blessing-of-courage-and-life),
 3rd-[good hope](ref/spell/good-hope), 4th-[mass charm person](ref/spell/charm-person-mass),
 5th-[waves of ecstasy](ref/spell/waves-of-ecstasy), 6th-[sympathy](ref/spell/sympathy). — Psychic
-Anthology pg. 4
+Anthology pg. 5
 
 **Remorse:** 1st-[inflict light wounds](ref/spell/inflict-light-wounds),
 2nd-_[disfiguring touch](ref/spell/disfiguring-touch),_
@@ -86,7 +86,7 @@ Anthology pg. 4
 2nd-[hideous laughter](ref/spell/hideous-laughter), 3rd-[major image](ref/spell/major-image),
 4th-[hallucinatory terrain](ref/spell/hallucinatory-terrain),
 5th-[baleful polymorph](ref/spell/baleful-polymorph), 6th-[mislead](ref/spell/mislead). — Heroes
-from the Fringe pg. 17
+from the Fringe pg. 19
 
 **Zeal:** 1st-[delusional pride](ref/spell/delusional-pride),
 2nd-[false life](ref/spell/false-life), 3rd-[heroism](ref/spell/heroism),

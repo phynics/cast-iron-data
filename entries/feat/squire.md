@@ -26,9 +26,8 @@ score according to the rules presented in the Leadership feat, but your squire i
 three or more levels lower than yourself.
 
 A squire can only take levels in a class that grants proficiency with all martial weapons as a class
-feature: antipaladin, aristocrat, barbarian, bloodrager, cavalier, fighter, gunslinger, hunter,
-magus, occultist, paladin, ranger, samurai, skald, slayer, swashbuckler, vigilante, warpriest, or
-warrior. She cannot multiclass, though she may take any archetype she qualifies for, including
+feature, such as paladin, gunslinger, cavalier, or fighter. She cannot multiclass, though she may
+take any archetype she qualifies for, including
 [Combat Healer Squire](ref/arc-paladin/combat-healer-squire) (paladin),
 [Gunner Squire](ref/arc-gunslinger/gunner-squire) (gunslinger),
 [Herald Squire](ref/arc-cavalier/herald-squire) (cavalier), and

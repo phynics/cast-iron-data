@@ -290,7 +290,7 @@ a masterwork composite longbow over a masterwork greataxe. (_Adventurer's Armory
 
 **Armor:** [Light wooden quickdraw shield](ref/eq-armor/light-wooden-quickdraw-shield), masterwork
 [studded leather armor](ref/eq-armor/studded-leather).\
-**Weapons:** [Cold iron](ref/eq-material/cold-iron) [flail](ref/eq-weapon/heavy-flail),
+**Weapons:** [Cold iron](ref/eq-material/cold-iron) [flail](ref/eq-weapon/light-flail),
 [composite longbow](ref/eq-weapon/composite-longbow) with 20 [arrows](ref/eq-weapon/arrow),
 masterwork [greataxe](ref/eq-weapon/greataxe), [short sword](ref/eq-weapon/short-sword).\
 **Combat Gear:** [Alchemist's fire](ref/eq-weapon/alchemists-fire) (2),
