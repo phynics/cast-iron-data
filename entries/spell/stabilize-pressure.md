@@ -56,3 +56,6 @@ Target: creature touched
 
 You instantly stabilize the target's pressure, causing it to adjust to its current pressure all at
 once. This doesn't help it readjust to future pressure changes.
+
+Sources differ on the level: the book lists the paladin and only the unchained summoner, the
+Archives of Nethys both summoners and no paladin.

@@ -48,6 +48,8 @@ Spell resistance: yes
 Descriptors: force
 :::
 
+The book contradicts itself: the effect line says one sword per 3 levels, the text one sword per 5.
+
 ### Mass Last Azlanti's Defending Sword
 
 This spell functions as [Last Azlanti's defending sword](ref/spell/last-azlantis-defending-sword),

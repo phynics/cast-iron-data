@@ -46,6 +46,8 @@ Effect: see text
 Descriptors: mind-affecting
 :::
 
+Sources differ on the level: the book prints psychic 3, the Archives of Nethys 2.
+
 You implant a mental mine within your psyche that triggers against anyone attempting to manipulate
 your thoughts. Any creature that uses a mind-affecting effect against you triggers the mine, causing
 psychic backlash against the offending creature. This backlash deals 1d6 points of damage per caster

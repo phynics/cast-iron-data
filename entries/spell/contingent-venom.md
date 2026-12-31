@@ -50,6 +50,9 @@ Target: one dose of poison or one venomous creature
 Descriptors: poison
 :::
 
+Sources differ on the cost of the material component: the book prints 100 gp, the Archives of Nethys
+25 gp.
+
 ### Contingent Venom
 
 This spell functions as [languid venom](ref/spell/languid-venom), but you can stipulate a specific

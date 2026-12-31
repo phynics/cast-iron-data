@@ -67,3 +67,5 @@ drain. Only [greater restoration](ref/spell/restoration-greater), [miracle](ref/
 [wish](ref/spell/wish) can remove this decrease. A single casting of greater restoration removes one
 decrease of sanity from casting [borrow corruption](ref/spell/borrow-corruption), while a casting of
 miracle or wish removes them all.
+
+Sources differ on the level: the book gives the ranger no level, the Archives of Nethys 4.

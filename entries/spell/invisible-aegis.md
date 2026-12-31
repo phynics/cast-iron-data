@@ -25,7 +25,7 @@ Device DC 30, 1 success\
 **Target** one object no larger than 1 cubic foot in size\
 **Duration** 1 month\
 **Saving Throw** Will negates (harmless, object); **SR** yes (harmless, object)\
-**Backlash** yes (harmless, object)\
+**Backlash** The caster takes 4d6 points of damage.\
 **Failure** The caster can't touch or use the target object for 24 hours.
 
 ### Effect

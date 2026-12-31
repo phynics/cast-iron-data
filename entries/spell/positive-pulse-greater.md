@@ -58,6 +58,9 @@ Saving throw: Will negates or Will negates (harmless); see text
 Spell resistance: yes
 :::
 
+Sources differ on the level: the book prints paladin 3 and summoner 3, the Archives of Nethys 4 for
+both.
+
 ### Greater Positive Pulse
 
 This spell functions like [positive pulse](ref/spell/positive-pulse), except that the damage dealt

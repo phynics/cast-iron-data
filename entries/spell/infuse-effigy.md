@@ -32,8 +32,8 @@ effects = [
   { label = "Target", value = "touched effigy" },
 ]
 duration = "permanent until discharged (D)"
-saving_throw = "none"
-spell_resistance = "no"
+saving_throw = "Will partial"
+spell_resistance = "yes"
 summary = { text = "Give an effigy a fear aura and a lasting curse. The curse depends on the effigy.", written = true }
 +++
 
@@ -45,8 +45,8 @@ Casting time: 1 hour
 Components: V, S, F (effigy to be imbued)
 Range: touch
 Duration: permanent until discharged (D)
-Saving throw: none
-Spell resistance: no
+Saving throw: Will partial
+Spell resistance: yes
 Target: touched effigy
 Descriptors: curse
 :::

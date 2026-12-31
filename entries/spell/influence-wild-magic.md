@@ -43,7 +43,7 @@ effects = [
   { label = "Effect", value = "20-foot-radius burst of stabilizing magic centered on you" },
 ]
 duration = "10 minutes/level"
-saving_throw = "none"
+saving_throw = "none (harmless)"
 spell_resistance = "no (harmless)"
 summary = { text = "Wild magic mishaps: the caster picks 1 of 2. Works within 20 ft. of you.", written = true }
 +++
@@ -56,7 +56,7 @@ Casting time: 1 standard action
 Components: V, S
 Range: personal
 Duration: 10 minutes/level
-Saving throw: none
+Saving throw: none (harmless)
 Spell resistance: no (harmless)
 Effect: 20-foot-radius burst of stabilizing magic centered on you
 :::

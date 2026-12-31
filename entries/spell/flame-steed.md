@@ -59,6 +59,8 @@ Effect: one quasi-real creature suitable for a mount
 Subschool: creation
 :::
 
+Sources differ on the level: the book prints paladin 3, the Archives of Nethys 4.
+
 ### Flame Steed
 
 You conjure a Large, quasi-real creature made of flame. It functions like

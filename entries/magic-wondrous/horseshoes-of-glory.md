@@ -38,6 +38,6 @@ are part of a set and require all four to be worn by the same animal to properly
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [beast shape IV](ref/spell/beast-shape-4), [magic circle against chaos/evil/good/law](ref/spell/magic-circle-against-chaos-evil-good-law)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [beast shape IV](ref/spell/beast-shape-4), [protection from chaos/evil/good/law](ref/spell/protection-from-chaos-evil-good-law)
 Cost: 19,800 gp
 :::

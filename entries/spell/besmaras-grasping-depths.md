@@ -50,6 +50,8 @@ Area: one 5-ft. cube/level (S)
 Descriptors: emotion, fear, haunted, mind-affecting
 :::
 
+Sources differ on the level: the book prints cleric 5, the Archives of Nethys 6.
+
 You call upon the restless souls of those who died at sea. This spell can be cast only on an area of
 deep water. When a creature enters the area, the haunt manifests, automatically grabbing the
 creature and dragging it under the water on initiative count 10. Each round, the haunt deals 1d6
