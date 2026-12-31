@@ -8,7 +8,7 @@ provenance = [
 ]
 [[sources]]
 publication = "ultimate-equipment"
-page = "20"
+page = "40"
 [[sources]]
 publication = "pathfinder-9-escape-from-old-korvosa"
 page = "83"

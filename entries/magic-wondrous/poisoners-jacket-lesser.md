@@ -32,14 +32,9 @@ Weight: 3 lbs.
 dose of any poison from the Core Rulebook that costs 300 gp or less. The jacket's poison always
 looks like a murky amber fluid. This poison becomes inert after 1 hour.
 
-**Greater:** This jacket has the abilities of a _lesser poisoner's jacket,_ and once per day the
-wearer can create a vial that reproduces the effect of any poison in the Core Rulebook that costs
-4,000 gp or less. The jacket's poison always looks like a murky lime fluid. This poison becomes
-inert after 1 hour.
-
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [poison](ref/spell/poison), [minor creation](ref/spell/minor-creation) (lesser) or [major creation](ref/spell/major-creation) (greater)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [minor creation](ref/spell/minor-creation), [poison](ref/spell/poison)
 Cost: 6,000 gp
 :::

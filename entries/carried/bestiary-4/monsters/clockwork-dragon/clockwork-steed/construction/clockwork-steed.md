@@ -26,3 +26,6 @@ Construction\: Skill: Craft (clockwork) DC 20
 Construction\: Cost: 16,000 gp (18,750 for a clockwork charger)
 Construction\: Requirements: Craft Construct, bull's strength, geas/quest, creator must be at least caster level 12th
 :::
+
+The creator of a clockwork steed must start with crafted clockwork pieces worth 3,000 gp. When
+building a clockwork charger, the pivot can be built for any size lance, typically Medium.

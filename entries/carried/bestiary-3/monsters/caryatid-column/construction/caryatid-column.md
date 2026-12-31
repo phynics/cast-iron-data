@@ -26,3 +26,6 @@ Construction\: Skill: Craft ( sculpting) or Craft (stonemasonry) DC 15
 Construction\: Cost: 7,000 gp
 Construction\: Requirements: Craft Construct, lesser geas, polymorph, shatter, caster must be at least 9th level
 :::
+
+A caryatid column's body is carved from a single 2,000-pound block of stone, such as granite or
+marble. The stone must be of exceptional quality, and costs 2,000 gp.

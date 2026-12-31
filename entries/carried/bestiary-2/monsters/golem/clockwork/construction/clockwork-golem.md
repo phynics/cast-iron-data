@@ -26,3 +26,6 @@ Construction\: Skill: Craft (clocks) or Craft (locks) DC 20
 Construction\: Cost: 65,000 gp
 Construction\: Requirements: Craft Construct, animate objects, blade barrier, geas/quest, grease, telekinesis, creator must be caster level 15th
 :::
+
+A clockwork golem's body is made up of hundreds of carefully crafted copper, iron, and silver gears,
+weighing almost 1,500 pounds, and worth a total of 10,000 gp.

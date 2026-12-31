@@ -26,3 +26,5 @@ Construction\: Skill: Craft (clockwork) DC 20
 Construction\: Cost: 43,000 gp
 Construction\: Requirements: Craft Construct, geas/quest, and mnemonic enhancer, creator must be at least caster level 12th
 :::
+
+The creator of a clockwork mage must start with crafted clockwork pieces worth 2,000 gp.

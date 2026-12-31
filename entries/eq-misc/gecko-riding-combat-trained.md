@@ -11,7 +11,7 @@ access = [
 ]
 [[sources]]
 publication = "ultimate-equipment"
-page = "81"
+page = "83"
 [[sources]]
 publication = "advanced-race-guide"
 page = "105"

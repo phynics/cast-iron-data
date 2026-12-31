@@ -20,8 +20,6 @@ aura = "moderate divination"
 caster_level = "9th"
 +++
 
-## Assassin's Sight
-
 ::: statblock
 Aura: moderate divination
 CL: 9th
@@ -29,6 +27,8 @@ Slot: none
 Price: 12,250 gp
 Weight: 2 lbs.
 :::
+
+## Assassin's Sight
 
 This black telescopic sight is made of lusterless metal and features a thick glass lens. It can be
 mounted on the stock of a [light](ref/eq-weapon/light-crossbow) or

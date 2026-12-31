@@ -26,6 +26,9 @@ Weight: 3 lbs.
 Category: Adventuring Gear
 :::
 
+This item weighs 1/4 this amount when made for Small characters. A container for Small characters
+also carries 1/4 the normal amount.
+
 These sacks each include a 20-foot-long rope, from which they may be easily suspended from a tree
 limb or similar anchor point. Placing foodstuffs or fragile materials in hanging sacks is often
 considered a basic precaution when camping in the wild, to prevent bears and other predators from

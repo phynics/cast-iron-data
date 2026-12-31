@@ -11,7 +11,7 @@ publication = "alchemy-manual"
 page = "31"
 [[sources]]
 publication = "ultimate-equipment"
-page = "107"
+page = "109"
 [[sources]]
 publication = "core-rulebook"
 page = "158"

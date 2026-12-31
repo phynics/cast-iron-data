@@ -26,3 +26,6 @@ Construction\: Skill: Heal DC 25
 Construction\: Cost: 70,000 gp
 Construction\: Requirements: Craft Construct, Mythic Crafter 6th mythic tier, animate dead, antimagic field, gentle repose, limited wish
 :::
+
+The creation of a flesh colossus requires at least 500 humanoid corpses with a total cost of 10,000
+gp.

@@ -20,8 +20,6 @@ aura = "moderate transmutation"
 caster_level = "9th"
 +++
 
-## Coat of the Undercity
-
 ::: statblock
 Aura: moderate transmutation
 CL: 9th
@@ -29,6 +27,8 @@ Slot: chest
 Price: 37,500 gp
 Weight: 5 lbs.
 :::
+
+## Coat of the Undercity
 
 This dirty, tattered-looking gray coat would not look out of place wrapped around a drifter or
 vagrant. When the wearer speaks the command word, the coat of the undercity shifts into a wave of
@@ -59,6 +59,6 @@ used in 1-minute increments.
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [vermin shape I](ref/spell/vermin-shape-1) (normal) or [vermin shape II](ref/spell/vermin-shape-2) (greater)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [vermin shape II](ref/spell/vermin-shape-2)
 Cost: 18,750 gp
 :::

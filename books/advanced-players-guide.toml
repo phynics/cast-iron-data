@@ -4380,16 +4380,8 @@ title = "Righteous"
 entry = "ref/magic-enh/righteous"
 
 [[books.chapters.children.children.children]]
-title = "Unbound"
-entry = "ref/magic-enh/unbound"
-
-[[books.chapters.children.children.children]]
 title = "Unrighteous"
 entry = "ref/magic-enh/unrighteous"
-
-[[books.chapters.children.children.children]]
-title = "Vigilant"
-entry = "ref/magic-enh/vigilant"
 
 [[books.chapters.children.children]]
 title = "Specific Armors"

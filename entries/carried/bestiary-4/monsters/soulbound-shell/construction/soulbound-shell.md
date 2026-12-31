@@ -26,3 +26,7 @@ Construction\: Skill: Craft (sculpture)
 Construction\: Cost: 60,000 gp
 Construction\: Requirements: Craft Construct, false life, magic jar, make whole, mnemonic enhancer, stoneskin
 :::
+
+A soulbound shell is constructed from marble, a 5,000 gp gem for the soul focus, and the soul of a
+willing spellcaster of at least 12th level who dies at the culmination of the creation process and
+animates the stone shell.

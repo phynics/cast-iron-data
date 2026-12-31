@@ -26,3 +26,6 @@ Construction\: Skill: Craft (alchemy) DC 20
 Construction\: Cost: 18,000 gp
 Construction\: Requirements: Craft Construct, geas/quest, gentle repose, major creation, resist energy, telekinesis, creator must be caster level 10th
 :::
+
+An alchemical golem's body is made of alchemical gear weighing 1,000 pounds and worth a total of
+3,000 gp.

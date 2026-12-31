@@ -26,3 +26,6 @@ Construction\: Skill: Craft (armor) or Craft (weapons) DC 21
 Construction\: Cost: 80,000 gp
 Construction\: Requirements: Craft Construct, cloudkill, geas/quest, limited wish, polymorph any object, creator must be caster level 16th
 :::
+
+An iron golem's body is sculpted from 5,000 pounds of iron, smelted with rare tinctures costing at
+least 10,000 gp.

@@ -20,8 +20,6 @@ aura = "moderate conjuration and transmutation"
 caster_level = "7th"
 +++
 
-## Best Friend Pendant
-
 ::: statblock
 Aura: moderate conjuration and transmutation
 CL: 7th
@@ -29,6 +27,8 @@ Slot: neck
 Price: 9,000 gp
 Weight: -
 :::
+
+## Best Friend Pendant
 
 This silver necklace holds a miniature gilded cage, meant to rest against the wearer's chest. Once
 per day as a full-round action, the wearer can absorb a single willing Tiny or Small animal into the
@@ -57,6 +57,6 @@ but might require other forms of coercion at the GM's discretion.
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [reduce animal](ref/spell/reduce-animal), [apport animal](ref/spell/apport-animal) (normal pendant only), [dimension door](ref/spell/dimension-door) (greater pendant only)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [reduce animal](ref/spell/reduce-animal), [dimension door](ref/spell/dimension-door)
 Cost: 4,500 gp
 :::

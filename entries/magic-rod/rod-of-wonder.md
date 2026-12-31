@@ -11,7 +11,7 @@ publication = "ultimate-equipment"
 page = "185"
 [[sources]]
 publication = "core-rulebook"
-page = "485"
+page = "489"
 
 [fields]
 kind = "item"
@@ -56,7 +56,7 @@ include the following.
 |80-84|[Invisibility](ref/spell/invisibility) covers the rod's wielder.|
 |85-87|Leaves grow from the target if within 60 feet of the rod. These last 24 hours.|
 |88-90|10-40 gems, value 1 gp each, shoot forth in a 30-foot-long stream. Each gem deals 1 point of damage to any creature in its path: roll 5d4 for the number of hits and divide them among the available targets.|
-|91-95|Shimmering colors dance and play over a 40-foot by-30-foot area in front of rod. Creatures therein are [blinded](ref/misc/blinded) for 1d6 rounds (Fortitude DC 15 negates).|
+|91-95|Shimmering colors dance and play over a 40-foot-by-30-foot area in front of rod. Creatures therein are [blinded](ref/misc/blinded) for 1d6 rounds (Fortitude DC 15 negates).|
 |96-97|Wielder (50% chance) or the target (50% chance) turns permanently blue, green, or purple (no save).|
 |98-100|[Flesh to stone](ref/spell/flesh-to-stone) (or [stone to flesh](ref/spell/stone-to-flesh) if the target is stone already) if the target is within 60 feet (Fortitude DC 18 negates).|
 

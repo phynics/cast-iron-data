@@ -44,17 +44,9 @@ pendant is destroyed, any held animal is immediately ejected and is [stunned](re
 1d4+1 rounds. A creature must be wearing the best friend pendant in order to activate the item (for
 either of its uses), but can freely remove or don the item while an animal is stored within.
 
-## Greater Best Friend Pendant
-
-Made of finely wrought platinum, this neckpiece is an improved version of a best friend pendant. In
-addition to the regular abilities of a best friend pendant, this version can absorb Medium and Large
-animals as well as Tiny or Small elementals, magical beasts, and outsiders. Elementals, magical
-beasts, and outsiders don't require Handle Animal checks to be made willing to enter the necklace,
-but might require other forms of coercion at the GM's discretion.
-
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [reduce animal](ref/spell/reduce-animal), [apport animal](ref/spell/apport-animal) (normal pendant only), [dimension door](ref/spell/dimension-door) (greater pendant only)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [reduce animal](ref/spell/reduce-animal), [apport animal](ref/spell/apport-animal)
 Cost: 2,500 gp
 :::

@@ -2,7 +2,7 @@
 id = "ref/magic-wondrous/helm-of-brilliance"
 kind = "item"
 title = "Helm of Brilliance"
-source_ids = ["ultimate-equipment", "core-rulebook", "classic-treasures-revisited"]
+source_ids = ["ultimate-equipment", "core-rulebook"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "helm_of_brilliance", path = "json/magic_wondrous_head_headband.json" },
 ]
@@ -12,9 +12,6 @@ page = "243"
 [[sources]]
 publication = "core-rulebook"
 page = "518"
-[[sources]]
-publication = "classic-treasures-revisited"
-page = "31"
 
 [fields]
 kind = "item"
@@ -75,27 +72,3 @@ wearer. The opals and the helm itself are destroyed.
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [detect undead](ref/spell/detect-undead), [fireball](ref/spell/fireball), [flame blade](ref/spell/flame-blade), [daylight](ref/spell/daylight), [prismatic spray](ref/spell/prismatic-spray), [protection from energy](ref/spell/protection-from-energy), [wall of fire](ref/spell/wall-of-fire)
 Cost: 62,500 gp
 :::
-
-## Helm of Brilliance (Lesser)
-
-**Aura** moderate varied; **CL** 5th\
-**Slot** head; **Price** 36,000 gp; **Weight** 3 lbs.
-
-This helm functions like a helm of brilliance but is lower-powered. Instead of the standard helm's
-allotment of gems, the lesser helm has 10 diamonds (_[fireball](ref/spell/fireball),_ 10d6 damage,
-Reflex DC 20 half), 20 corals (_[flaming sphere](ref/spell/flaming-sphere)_), 30 garnets
-(_[scorching ray](ref/spell/scorching-ray)_), and 40 agates (_[light](ref/spell/light)_). It still
-glows near and harms undead, has the _flaming_ weapon special ability, and provides fire resistance
-(though only 20 instead of 30).
-
-Just like the standard helm, the wearer risks detonation if damaged by magical fire; diamonds become
-_fireballs_ centered on the wearer, corals become _flaming spheres_ in and adjacent to the wearer's
-space, garnets become _scorching rays_ that fire randomly at creatures in range, and the agates and
-the helm itself are destroyed.
-
-### Construction
-
-**Requirements** Craft Wondrous Item, _detect undead, fireball, flame blade,_
-[flaming sphere](ref/spell/flaming-sphere), [light](ref/spell/light),
-_[protection from energy](ref/spell/protection-from-energy),_
-[scorching ray](ref/spell/scorching-ray); **Cost** 18,000 gp

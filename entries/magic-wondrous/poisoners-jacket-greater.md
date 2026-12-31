@@ -42,6 +42,6 @@ inert after 1 hour.
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [poison](ref/spell/poison), [minor creation](ref/spell/minor-creation) (lesser) or [major creation](ref/spell/major-creation) (greater)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [major creation](ref/spell/major-creation), [poison](ref/spell/poison)
 Cost: 29,000 gp
 :::

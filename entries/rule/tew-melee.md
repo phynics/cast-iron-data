@@ -16,7 +16,7 @@ kind = "none"
 
 ### Table 3-8: Melee Weapon Special Abilities
 
-|d%|+1 Weapon Special Ability|Base Price Modifier|
+|d%|+1 Weapon Special Ability|Base Price Modifier^1^|
 | --- | --- | --- |
 |01|[Impervious](ref/magic-enh/impervious)|+3,000 gp|
 |02|[Glamered](ref/magic-enh/glamered-weapon)|+4,000 gp|
@@ -65,7 +65,7 @@ kind = "none"
 
 > _\* Can only be used on a piercing or slashing weapon_
 
-|d%|+2 Weapon Special Ability|Base Price Modifier|
+|d%|+2 Weapon Special Ability|Base Price Modifier^1^|
 | --- | --- | --- |
 |01|[Advancing](ref/magic-enh/advancing)|+2 bonus|
 |02-10|[Anarchic](ref/magic-enh/anarchic)|+2 bonus|
@@ -95,14 +95,14 @@ kind = "none"
 > _\* Can only be used on a buldgeoning weapon_\
 > _\*\* Can only be used on a piercing or slashing weapon_
 
-|d%|+3 Weapon Special Ability|Base Price Modifier|
+|d%|+3 Weapon Special Ability|Base Price Modifier^1^|
 | --- | --- | --- |
 |01-20|[Nullifying](ref/magic-enh/nullifying)|+3 bonus|
 |21-40|[Repositioning](ref/magic-enh/repositioning)|+3 bonus|
 |41-80|[Speed](ref/magic-enh/speed)|+3 bonus|
 |81-100|[Spellstealing](ref/magic-enh/spellstealing)|+3 bonus|
 
-|d%|+4 or +5 Weapon Special Ability|Base Price Modifier|
+|d%|+4 or +5 Weapon Special Ability|Base Price Modifier^1^|
 | --- | --- | --- |
 |01-40|[Brilliant energy](ref/magic-enh/brilliant-energy)|+4 bonus|
 |41-80|[Dancing](ref/magic-enh/dancing)|+4 bonus|
@@ -110,4 +110,5 @@ kind = "none"
 |91-95|[Transformative](ref/magic-enh/transformative)|+10,000 gp|
 |96-100|[Dueling](ref/magic-enh/dueling)|+14,000 gp|
 
-> _\* Can only be used on a slashing weapon_
+> _\* Can only be used on a slashing weapon_\
+> _^1^ Add to enhancement bonus on Table 3-9 to determine total price._

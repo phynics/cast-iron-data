@@ -36,10 +36,6 @@ wearer of these goggles can make ranged [sneak attacks](ref/ability/sneak-attack
 instead of the normal 30 feet. When making ranged sneak attacks within 30 feet, the wearer gains a
 +2 circumstance bonus on each sneak attack damage die.
 
-**Greater Sniper Goggles:** These goggles feature stubby periscope-like lenses that expand and
-retract depending on the needs of the wearer. These goggles function as _sniper goggles,_ but the
-wearer gains the +2 circumstance bonus on each sneak attack when making a sneak attack at any range.
-
 ### Construction
 
 ::: statblock

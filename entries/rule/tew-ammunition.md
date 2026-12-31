@@ -16,7 +16,7 @@ kind = "none"
 
 ### Table 3-11: Ammunition Special Abilities
 
-|d%|+1 Ammunition Special Ability|Base Price Modifier|
+|d%|+1 Ammunition Special Ability|Base Price Modifier^1^|
 | --- | --- | --- |
 |01-05|[Dry load\*](ref/magic-enh/dry-load)|+1,500 gp|
 |06-16|[Bane](ref/magic-enh/bane)|+1 bonus|
@@ -36,7 +36,7 @@ kind = "none"
 
 > _\* Can only be applied to alchemical or metal firearm cartridges_
 
-|d%|+2 Ammunition Special Ability|Base Price Modifier|
+|d%|+2 Ammunition Special Ability|Base Price Modifier^1^|
 | --- | --- | --- |
 |01-10|[Anarchic](ref/magic-enh/anarchic)|+2 bonus|
 |11-20|[Axiomatic](ref/magic-enh/axiomatic)|+2 bonus|
@@ -50,7 +50,9 @@ kind = "none"
 |81-90|[Shocking burst](ref/magic-enh/shocking-burst)|+2 bonus|
 |91-100|[Unholy](ref/magic-enh/unholy)|+2 bonus|
 
-|d%|+4 Ammunition Special Ability|Base Price Modifier|
+|d%|+4 Ammunition Special Ability|Base Price Modifier^1^|
 | --- | --- | --- |
 |01-66|[Brilliant energy](ref/magic-enh/brilliant-energy)|+4 bonus|
 |67-00|[Designating, greater](ref/magic-enh/designating-greater)|+4 bonus|
+
+> _^1^ Add to enhancement bonus on Table 3-9 to determine total price._

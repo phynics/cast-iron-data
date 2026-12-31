@@ -26,3 +26,6 @@ Construction\: Skill: Craft (sculpture) DC 25
 Construction\: Cost: 150,000 gp
 Construction\: Requirements: Craft Construct, animate objects, geas/quest, haste, polymorph any object, wish, creator must be caster level 18th
 :::
+
+A mithral golem's body is made of 3,000 pounds of mithral and other precious metals, worth a total
+of 50,000 gp.

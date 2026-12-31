@@ -26,3 +26,6 @@ Construction\: Skill: Craft (armor) or Craft (blacksmithing) DC 22
 Construction\: Cost: 100,000 gp
 Construction\: Requirements: Craft Construct, geas/quest, incendiary cloud, limited wish, see invisibility, creator must be caster level 17th
 :::
+
+Crafting a brass golem requires 18,000 pounds of brass, cast with several rare mineral solutions and
+ore compounds that cost at least 20,000 gp.

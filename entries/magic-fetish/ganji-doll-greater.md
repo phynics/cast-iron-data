@@ -38,10 +38,6 @@ A greater ganji doll looks similar to and functions as the
 -4 penalty on the target's saving throws against its effects, and has the following altered or
 additional special abilities in addition to all the abilities of a ganji doll.
 
-Once the doll has been created, three times per day, any bearer can employ the doll to create any
-one of the following effects. These effects only target the creature bound to the doll. The target
-takes a -2 penalty on all saving throws against these effects.
-
 **Damage:** Damaging the doll causes the target to take 6d6 points of damage (DC 16 Fortitude save
 for half). This damage ignores all resistances and immunities.
 
@@ -55,6 +51,6 @@ effect. Unlike the spell, the target need not comprehend the user's language.
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bestow curse](ref/spell/bestow-curse), [suggestion](ref/spell/suggestion), and a piece of the body of the humanoid to be affected
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bestow curse](ref/spell/bestow-curse), [locate creature](ref/spell/locate-creature), [suggestion](ref/spell/suggestion), and a piece of the body of the humanoid to be affected
 Cost: 18,000 gp
 :::

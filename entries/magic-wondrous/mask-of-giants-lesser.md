@@ -41,18 +41,6 @@ wearer gains the listed ability: [darkvision](ref/rule/darkvision) 60 feet,
 [low-light vision](ref/rule/low-light-vision), [scent](ref/umr/scent). In giant form, the wearer
 gains a +4 size bonus to Strength, a -2 penalty to Dexterity, and a +1 natural armor bonus.
 
-### Mask of Giants (Greater)
-
-A greater mask of giants has all the powers of a lesser mask of giants, plus it grants additional
-abilities in giant form. If the form has any of the following abilities, the wearer gains the listed
-ability: [rend](ref/umr/rend) (2d6 damage), [regeneration](ref/umr/regeneration) 5 (acid or fire),
-[rock catching](ref/umr/rock-catching), [rock throwing](ref/umr/rock-throwing) (range 60 feet, 2d6
-damage). If the chosen giant form has immunity or resistance to any energy type, the wearer gains
-resistance 20 to that energy type when in giant form. If the giant form has vulnerability to an
-energy type, the wearer gains that vulnerability when in giant form. In giant form, the wearer gains
-a +6 size bonus to Strength, a -2 penalty to Dexterity, a +4 size bonus to Constitution, and a +4
-natural armor bonus.
-
 ### Construction
 
 ::: statblock

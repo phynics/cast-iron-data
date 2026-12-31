@@ -26,3 +26,7 @@ Construction\: Skill: Craft (scrimshaw) DC 20
 Construction\: Cost: 10,875 gp
 Construction\: Requirements: Craft Construct, geas/quest, keen edge, locate creature, creator must be caster level 8th, creation must be done in complete secrecy
 :::
+
+A tupilaq is built from 30 pounds of whale bones, bound together with sinew worth 750 gp. When the
+creature's creation is complete, the sinew falls away and the bones fuse together to create the
+animated creature.

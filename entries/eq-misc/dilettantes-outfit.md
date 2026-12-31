@@ -26,6 +26,8 @@ Weight: 8 lbs.
 Category: Clothing
 :::
 
+This item weighs 1/4 of this amount when made for Small characters.
+
 These clothes are favored by gnome inventors and wanderers, and consist of sturdy boots, a pair of
 stout linen pants or skirt, a cloth shirt, leather gloves, a hat and cloak, and numerous belts,
 straps, and accessories (such as scarves, a vest, bits of rope or twine, and bandoleers). These

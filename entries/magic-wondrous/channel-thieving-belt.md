@@ -35,13 +35,9 @@ the wearer is an undead creature, it heals each time it is within the area of a 
 negative energy used to deal damage to living creatures. The wearer regains 1 hit point for each 1d6
 points of energy channeled. The belt has no effect if its wearer is the one channeling energy.
 
-**Greater Channel-Thieving Belt:** This belt functions as a normal channel-thieving belt, except the
-amount of healing is equal to 1/2 the amount of damage healed or dealt by the creature channeling
-energy.
-
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [cure light wounds](ref/spell/cure-light-wounds) and [inflict light wounds](ref/spell/inflict-light-wounds) (normal belt), [cure serious wounds](ref/spell/cure-serious-wounds) and [inflict serious wounds](ref/spell/inflict-serious-wounds) (greater belt)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [cure light wounds](ref/spell/cure-light-wounds), [inflict light wounds](ref/spell/inflict-light-wounds)
 Cost: 1,000 gp
 :::

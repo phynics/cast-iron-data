@@ -26,3 +26,6 @@ Construction\: Skill: Craft (leather) or Heal DC 13
 Construction\: Cost: 5,500 gp
 Construction\: Requirements: Craft Construct, animate dead, contagion, false life, gentle repose, lesser geas, creator must be caster level 7th
 :::
+
+A carrion golem's body can be constructed using at least two Medium corpses and four smaller
+corpses. Special reagents worth 500 gp are also required.

@@ -34,13 +34,9 @@ Also, as an immediate action three times per day, the wearer can call upon the b
 saving throw made to resist a disease or poison. The wearer must use the second roll, even if it is
 worse.
 
-**Plague Rat Belt (Greater):** This belt functions as a plague rat belt, except it grants the wearer
-a +2 enhancement bonus to Dexterity and Constitution. Treat this as a
-[temporary ability bonus](ref/rule/ability-score-bonuses) for the first 24 hours the belt is worn.
-
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bear's endurance](ref/spell/bears-endurance), [neutralize poison](ref/spell/neutralize-poison), [remove disease](ref/spell/remove-disease), [cat's grace](ref/spell/cats-grace) (greater plague rat belt only)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [bear's endurance](ref/spell/bears-endurance), [neutralize poison](ref/spell/neutralize-poison), [remove disease](ref/spell/remove-disease)
 Cost: 2,600 gp
 :::

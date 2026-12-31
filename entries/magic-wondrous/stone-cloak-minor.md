@@ -37,12 +37,9 @@ other than free actions and is denied her Dexterity bonus to AC but gains DR 5/a
 gains a +5 circumstance bonus to [Stealth](ref/skill/stealth) checks while protected in this manner.
 This effect can be dismissed as a free action.
 
-**Major:** This cloak is identical to the _minor stone cloak,_ save that it provides DR
-10/adamantine when activated.
-
 ### Construction
 
 ::: statblock
-Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [stone shape](ref/spell/stone-shape) (minor) or [stoneskin](ref/spell/stoneskin) (major)
+Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [stone shape](ref/spell/stone-shape)
 Cost: 5,000 gp
 :::

@@ -26,3 +26,9 @@ Construction\: Skill: Craft (carpentry), Craft (sculptures), or Profession (farm
 Construction\: Cost: 8,000 gp
 Construction\: Requirements: Craft Construct, command, fear, geas/quest, hypnotic pattern, creator must be caster level 6th
 :::
+
+Scarecrows are constructed of a variety of materials, but usually include a frame of wood bound by
+rope or twine, covered in cloth or ragged garments, then stuffed with grass or straw. Some have
+simple heads made from bags stuffed with straw, with two holes cut for eyes, while others have more
+elaborate pumpkin or gourd heads carved with grotesque faces. Once the basic body has been
+constructed, unguents and special powders worth 500 gp are also required.

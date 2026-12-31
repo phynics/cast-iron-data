@@ -26,3 +26,7 @@ Construction\: Skill: Craft (sculpture) or Heal DC 20
 Construction\: Cost: 65,000 gp
 Construction\: Requirements: Craft Construct, flesh to stone, geas/quest, limited wish, stone shape, creator must be at least caster level 15th
 :::
+
+A fossil golem must be constructed from the fossilized skeletons of at least two creatures of Huge
+size or greater. The fossilized bone making up the golem requires extensive preservation and
+reassembly with alchemical solutions at a cost of 5,000 gp.

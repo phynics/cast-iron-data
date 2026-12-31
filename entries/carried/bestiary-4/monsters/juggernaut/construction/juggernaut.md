@@ -26,3 +26,6 @@ Construction\: Skill: Craft (carpentry, sculptures, or stonemasonry)
 Construction\: Cost: 80,000 gp
 Construction\: Requirements: Craft Construct, greater magic weapon, imbue with spell ability, make whole, stone shape, creator must be caster level 10th
 :::
+
+A juggernaut's body must be created from 20,000 gp worth of clay, crystal, metal, stone, wood, or
+bone.

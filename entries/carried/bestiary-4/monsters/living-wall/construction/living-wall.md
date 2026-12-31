@@ -26,3 +26,9 @@ Construction\: Skill: Craft (leather) or Heal DC 13
 Construction\: Cost: 9,500 gp
 Construction\: Requirements: Craft Construct, animate dead, geas/quest, limited wish, creator must be caster level 8th
 :::
+
+The pieces of a living wall must come from normal humanoid corpses that have not decayed
+significantly. The wall must also include at least one skull of a Large or larger creature (not
+necessarily a humanoid). Assembly requires at least 20 different full bodies. Special
+flesh-dissolving acids worth 500 gp are also required to cement the pieces together. Note that
+creating a living wall requires casting a spell with the evil descriptor.

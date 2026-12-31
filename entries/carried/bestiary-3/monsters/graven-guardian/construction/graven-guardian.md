@@ -26,3 +26,7 @@ Construction\: Skill: Craft (sculpture) or Craft (pottery) DC 15
 Construction\: Cost: 9,500 gp
 Construction\: Requirements: Craft Construct, greater magic weapon, haste, imbue with spell ability, make whole, stone shape, creator must be caster level 7th
 :::
+
+A graven guardian's body must be sculpted from clay, stone, or wood, and adorned with precious
+stones, rare woods, or metal inlays worth 500 gp. The Hit Dice and size of graven guardians can be
+increased as though they were golems.

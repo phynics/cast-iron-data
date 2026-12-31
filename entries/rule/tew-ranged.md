@@ -16,7 +16,7 @@ kind = "none"
 
 ### Table 3-10: Ranged Weapon Special Abilities
 
-|d%|+1 Weapon Special Ability|Base Price Modifier|
+|d%|+1 Weapon Special Ability|Base Price Modifier^1^|
 | --- | --- | --- |
 |01|[Adaptive\*](ref/magic-enh/adaptive)|+1,000 gp|
 |02|[Impervious](ref/magic-enh/impervious)|+3,000 gp|
@@ -44,7 +44,7 @@ kind = "none"
 |85-92|[Shock\*\*](ref/magic-enh/shock)|+1 bonus|
 |93-100|[Thundering\*\*](ref/magic-enh/thundering)|+1 bonus|
 
-|d%|+2 Weapon Special Ability|Base Price Modifier|
+|d%|+2 Weapon Special Ability|Base Price Modifier^1^|
 | --- | --- | --- |
 |01-10|[Anarchic\*\*](ref/magic-enh/anarchic)|+2 bonus|
 |11-13|[Anchoring††](ref/magic-enh/anchoring)|+2 bonus|
@@ -61,7 +61,7 @@ kind = "none"
 |87-90|[Stalking](ref/magic-enh/stalking)|+2 bonus|
 |91-100|[Unholy\*\*](ref/magic-enh/unholy)|+2 bonus|
 
-|d%|+3 or +4 Weapon Special Ability|Base Price Modifier|
+|d%|+3 or +4 Weapon Special Ability|Base Price Modifier^1^|
 | --- | --- | --- |
 |01-25|[Lucky, greater†](ref/magic-enh/lucky-greater)|+3 bonus|
 |26-45|[Reliable, greater†](ref/magic-enh/reliable-greater)|+3 bonus|
@@ -71,6 +71,7 @@ kind = "none"
 |97-98|[Nimble shot](ref/magic-enh/nimble-shot)|+4 bonus|
 |99-100|[Second chance\*\*](ref/magic-enh/second-chance)|+4 bonus|
 
+> _^1^ Add to enhancement bonus on Table 3-9 to determine total price._\
 > _\* Only composite bows can have this ability._\
 > _\*\* Projectile weapons with this ability bestow this power upon their ammunition._\
 > _\*\*\* Firearms cannot have this special ability._\

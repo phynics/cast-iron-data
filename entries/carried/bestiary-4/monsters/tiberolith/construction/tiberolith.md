@@ -26,3 +26,6 @@ Construction\: Skill: Craft (sculptures) or Craft (stonemasonry) DC 18
 Construction\: Cost: 24,000 gp
 Construction\: Requirements: Craft Construct, acid fog, limited wish, stone shape, creator must be at least caster level 11th
 :::
+
+A tiberolith is created from three stone slabs (2,500 pounds each). They're bound with plant matter
+or sinew treated with unguents costing at least 7,000 gp.

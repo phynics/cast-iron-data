@@ -26,3 +26,6 @@ Construction\: Skill: Craft (sculpture) DC 35
 Construction\: Cost: 350,000 gp
 Construction\: Requirements: Craft Construct, crushing fist, geas/quest, heal, stoneskin, wish, creator must be caster level 20th
 :::
+
+A adamantine golem's body is made of more than 4,000 pounds of adamantine, mithral, gold, platinum,
+and other metals worth a total of 100,000 gp.

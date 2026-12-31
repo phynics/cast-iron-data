@@ -21,6 +21,9 @@ Price: 37,000 gp
 
 ## CONSTRUCTION {#construction}
 
+The creator must start with crafted clockwork pieces worth 1,000 gp; the cost of the soldier's
+weapon is not included in this price.
+
 ::: paragraph statline
 **Requirements** Craft Construct, geas/quest and heroism, creator must be at least caster level 12th
 :::

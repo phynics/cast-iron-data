@@ -26,3 +26,6 @@ Construction\: Skill: Craft (sculpture) DC 20
 Construction\: Cost: 18,500 gp
 Construction\: Requirements: Craft Construct, animate objects, daze monster, geas/quest, resurrection, creator must be caster level 11th
 :::
+
+A cephalophore is constructed from a single block of marble weighing at least 4,000 pounds and
+costing 3,500 gp.

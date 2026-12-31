@@ -26,3 +26,6 @@ Construction\: Skill: Craft (sculpture) or Heal DC 15
 Construction\: Cost: 21,000 gp
 Construction\: Requirements: Craft Construct, geas/quest, limited wish, telekinesis, and either animate dead or animate objects, creator must be at least caster level 9th
 :::
+
+The golem's body consists of bones from at least a dozen Medium or larger skeletons. The bones must
+be treated with oils and shellac worth 1,000 gp.
