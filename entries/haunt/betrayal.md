@@ -24,7 +24,7 @@ CR: 7
 XP: 3,200
 Alignment and area: CE persistent haunt (30-ft. radius)
 Caster Level: 7th
-Notice: Perception or Sense Motive DC 20 (to see the outllines of a dozen cloaked figures begin to form or feel a sudden sense of suspicion)
+Notice: Perception or Sense Motive DC 20 (to see the outlines of a dozen cloaked figures begin to form or feel a sudden sense of suspicion)
 hp: 31
 Trigger: proximity
 Reset: 1 day

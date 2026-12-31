@@ -166,7 +166,7 @@ magical powers. They wield a more powerful version of lesser proteans' warpwave,
 abilities that bend reality and alter probability, focused on the proteans' desire to return all of
 reality to the freedom of pure, unbound chaos.
 
-### Herald of the Speakers {#hearld-of-the-speakers}
+### Herald of the Speakers {#sec-hearld-of-the-speakers}
 
 Among the izfiitars, those termed Heralds of the Speakers wield greater power and authority than
 their kin and take a more direct hand in guiding the choruses than the much more distant protean

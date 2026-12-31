@@ -33,7 +33,7 @@ bonus on saving throws against magical cloud or magical gas attacks. Using a gas
 penalty on hearing- and sight-based Perception checks. A gas mask's filter canister can be used for
 8 hours before needing to be replaced.
 
-### Gas mask canister {#gas-mask-cannister}
+### Gas mask canister {#sec-gas-mask-cannister}
 
 ::: statblock
 Price: 5 gp

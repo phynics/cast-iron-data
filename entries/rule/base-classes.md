@@ -57,8 +57,8 @@ nonplayer characters.
 > together with devastating effect and unbridled savagery
 >
 > **Summoner:** Bonded to a mysterious creature called an eidolon, the
-> [summoner](ref/class/summoner) focuses his power on strengthing that connection and enhancing his
-> strange, otherworldly companion.
+> [summoner](ref/class/summoner) focuses his power on strengthening that connection and enhancing
+> his strange, otherworldly companion.
 >
 > **Vigilante:** There are those who see injustice and do nothing. Then there are those who see
 > inequality and find themselves driven to take action, outside the law if necessary. These

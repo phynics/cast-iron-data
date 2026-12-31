@@ -16,7 +16,7 @@ group = "investigator-talent"
 ability_type = "Ex"
 +++
 
-When an investigator with this talent uses his studied combat ability, he can chose to apply that
+When an investigator with this talent uses his studied combat ability, he can choose to apply that
 ability's insight bonus to his AC against attacks made by the target of his studied combat instead
 of to attack rolls against the target of his studied combat. (The insight bonus on damage rolls
 remains.) He must choose which type of bonus he gains when using studied combat, and it cannot be

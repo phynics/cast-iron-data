@@ -16,7 +16,7 @@ kind = "none"
 
 Dispelling words have the power to unmake magic or suppress its effects.
 
-### Suppress (Dispelling) {#surpress-dispelling}
+### Suppress (Dispelling) {#sec-surpress-dispelling}
 
 **School** abjuration; **Level** bard 2, cleric 2, druid 2, inquisitor 2, magus 2, paladin 2,
 sorcerer/wizard 2, summoner 2, witch 2\
