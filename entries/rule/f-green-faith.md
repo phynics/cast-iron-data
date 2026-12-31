@@ -33,14 +33,15 @@ Way](ref/rule/f-gravepath) and abominations of nature (such as aberrations).
 CPA costs increase by 5 within 10 miles of a city of 5,000 or more.
 
 **5 TPA, variable CPA:** Purchase a magical service from the following list:
-[antipathy](ref/spell/antipathy)/[sympathy](ref/spell/sympathy) (10 CPA), [atonement](ref/spell/atonement) (8 CPA),
-[control weather](ref/spell/control-weather) (6 CPA), [earthquake](ref/spell/earthquake) (7 CPA),
-[elemental swarm](ref/spell/elemental-swarm) (20 CPA), [hallow](ref/spell/hallow)/[unhallow](ref/spell/unhallow) (16 CPA),
-[heal](ref/spell/heal) (4 CPA), [ironwood](ref/spell/ironwood) (3 CPA), [move
-earth](ref/spell/move-earth) (3 CPA), [plant growth](ref/spell/plant-growth) (1 CPA),
-[reincarnate](ref/spell/reincarnate) (12 CPA), [shambler](ref/spell/shambler) (20 CPA), [stone
-shape](ref/spell/stone-shape) (1 CPA), [transport via plants](ref/spell/transport-via-plants) (5
-CPA), [wall of stone](ref/spell/wall-of-stone) (4 CPA), [wind walk](ref/spell/wind-walk) (5 CPA).
+[antipathy](ref/spell/antipathy)/[sympathy](ref/spell/sympathy) (10 CPA),
+[atonement](ref/spell/atonement) (8 CPA), [control weather](ref/spell/control-weather) (6 CPA),
+[earthquake](ref/spell/earthquake) (7 CPA), [elemental swarm](ref/spell/elemental-swarm) (20 CPA),
+[hallow](ref/spell/hallow)/[unhallow](ref/spell/unhallow) (16 CPA), [heal](ref/spell/heal) (4 CPA),
+[ironwood](ref/spell/ironwood) (3 CPA), [move earth](ref/spell/move-earth) (3 CPA), [plant
+growth](ref/spell/plant-growth) (1 CPA), [reincarnate](ref/spell/reincarnate) (12 CPA),
+[shambler](ref/spell/shambler) (20 CPA), [stone shape](ref/spell/stone-shape) (1 CPA), [transport
+via plants](ref/spell/transport-via-plants) (5 CPA), [wall of stone](ref/spell/wall-of-stone) (4
+CPA), [wind walk](ref/spell/wind-walk) (5 CPA).
 
 **5 CPA:** Add rage to the character's druid spell list as a second-level spell.
 
