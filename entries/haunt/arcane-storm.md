@@ -54,7 +54,12 @@ type of energy damage it has dealt.
 
 ### Benefit
 
-A character who fails the save against one of the arcane storm's bolts and does not reduce the damage in any way (such as energy resistance) can attempt a DC 16 Will save to harness a fraction of the storm's power. A character who harnesses the storm's power gains 5 charges. He can spend 1 charge as a free action to add 1d6 points of damage of the same energy type as that of the channeled bolt to either an evocation spell that deals damage matching any of the storm's four energy types or to a natural attack or unarmed strike. A creature can gain charges from the arcane storm only once.
+A character who fails the save against one of the arcane storm's bolts and does not reduce the
+damage in any way (such as energy resistance) can attempt a DC 16 Will save to harness a fraction of
+the storm's power. A character who harnesses the storm's power gains 5 charges. He can spend 1
+charge as a free action to add 1d6 points of damage of the same energy type as that of the channeled
+bolt to either an evocation spell that deals damage matching any of the storm's four energy types or
+to a natural attack or unarmed strike. A creature can gain charges from the arcane storm only once.
 
 ### Destruction
 

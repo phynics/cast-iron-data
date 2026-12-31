@@ -49,8 +49,8 @@ ranks.
 **Senses:** The creature gains [all-around vision](ref/umr/all-around-vision) and
 [low-light vision](ref/rule/low-light-vision).
 
-**AC:** A child of Yog-Sothoth has either a +1 natural armor bonus for every 2 Hit Dice it has or the
-base creature's natural armor bonus, whichever of the two leads to a higher result.
+**AC:** A child of Yog-Sothoth has either a +1 natural armor bonus for every 2 Hit Dice it has or
+the base creature's natural armor bonus, whichever of the two leads to a higher result.
 
 **Hit Dice:** Change the creature's racial Hit Dice to d8s. All Hit Dice derived from class levels
 remain unchanged.
@@ -114,8 +114,8 @@ creature of the child's size (1d6 points of damage for a Medium child).
 > **Loathed:** Children of Yog-Sothoth are loathed by [animals](ref/type/animal) and
 > [psychopomps](ref/family/psychopomp). Both types of creatures gain a +4 bonus on
 > [Perception](ref/skill/perception) checks and [Sense Motive](ref/skill/sense-motive) checks
-> against a child of Yog-Sothoth, and receive a +2 morale bonus on attack rolls and weapon damage rolls
-> against such targets.
+> against a child of Yog-Sothoth, and receive a +2 morale bonus on attack rolls and weapon damage
+> rolls against such targets.
 
 **Ability Scores:** Str +2, Con +4, Int +4, Cha -2.
 

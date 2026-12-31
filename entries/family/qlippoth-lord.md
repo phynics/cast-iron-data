@@ -55,9 +55,9 @@ wield as demon lords is formidable. Demon lords who began existence as qlippoth 
 primeval entities like [Dagon](ref/faith/dagon) and [Jubilex](ref/faith/jubilex), but are hardly
 limited to these alone.
 
-**[Qlippoth Lord Traits](ref/umr/qlippoth-lord-traits)** A qlippoth lord is a powerful, unique qlippoth that once
-ruled a region of the Abyss. Qlippoth lords have the following traits, unless a creature's entry
-says otherwise.
+**[Qlippoth Lord Traits](ref/umr/qlippoth-lord-traits)** A qlippoth lord is a powerful, unique
+qlippoth that once ruled a region of the Abyss. Qlippoth lords have the following traits, unless a
+creature's entry says otherwise.
 
 - A qlippoth lord can grant spells to its worshipers as if it were a deity. A qlippoth lord's
   domains are Chaotic and Evil, plus two other domains and four subdomains relevant to its theme and
