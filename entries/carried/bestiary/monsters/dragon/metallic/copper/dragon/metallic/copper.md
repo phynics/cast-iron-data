@@ -22,7 +22,8 @@ dragon._
 ::: statblock
 Base CR: 4
 Size: tiny
-Race: cg dragon (earth)
+Alignment: chaotic good
+Type: dragon (earth)
 Hit Dice: 5d12
 Speed: 40 ft.
 Ability Scores: Str 11, Dex 16, Con 13, Int 12, Wis 13, Cha 12

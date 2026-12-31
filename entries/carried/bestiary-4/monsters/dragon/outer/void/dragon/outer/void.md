@@ -22,7 +22,8 @@ folds of its wings reflect a starry sky._
 ::: statblock
 Base CR: 5
 Size: small
-Race: ne dragon
+Alignment: neutral evil
+Type: dragon
 Hit Dice: 6d12
 Speed: 40 ft.
 Ability Scores: Str 13, Dex 16, Con 13, Int 14, Wis 11, Cha 14

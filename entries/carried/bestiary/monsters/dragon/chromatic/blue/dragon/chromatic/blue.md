@@ -22,7 +22,8 @@ grace._
 ::: statblock
 Base CR: 5
 Size: small
-Race: le dragon (earth)
+Alignment: lawful evil
+Type: dragon (earth)
 Hit Dice: 6d12
 Speed: 40 ft., burrow 20 ft.
 Ability Scores: Str 13, Dex 14, Con 13, Int 10, Wis 11, Cha 10

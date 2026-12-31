@@ -22,7 +22,8 @@ wings emit a glow like starlight._
 ::: statblock
 Base CR: 6
 Size: small
-Race: ln dragon (fire)
+Alignment: lawful neutral
+Type: dragon (fire)
 Hit Dice: 7d12
 Speed: 60 ft.
 Ability Scores: Str 13, Dex 16, Con 13, Int 14, Wis 13, Cha 14

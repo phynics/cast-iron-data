@@ -54,6 +54,8 @@ cleric level as their inquisitor level, and so on).
 
 ### Anger Inquisition {#anger-inquisition}
 
+**Deities:** [Gorum](ref/faith/gorum), [Rovagug](ref/faith/rovagug).
+
 #### Granted Powers {#granted-powers}
 
 Holy (or unholy) rage, granted by your patron deity, ensures that when you fight, the battle ends
@@ -83,6 +85,8 @@ of rounds per day equal to your Wisdom bonus, plus 1 round for every inquisitor 
 
 ### Conversion Inquisition {#conversion-inquisition}
 
+**Deities:** Any deity.
+
 #### Granted Powers {#granted-powers-2}
 
 You are a powerful persuader. A honeyed tongue empowered by divine argumentation sways the
@@ -109,6 +113,9 @@ you. If he fails his Will save, he is affected by _[dominate person](ref/spell/d
 except the duration is only 1 minute.
 
 ### Fate Inquisition {#fate-inquisition}
+
+**Deities:** [Nethys](ref/faith/nethys), [Norgorber](ref/faith/norgorber),
+[Pharasma](ref/faith/pharasma).
 
 #### Granted Powers {#granted-powers-3}
 
@@ -137,6 +144,9 @@ hit points. If the result was “woe,” your melee attacks deal an additional +
 the result is “weal and woe” or “nothing,” you gain a +2 insight bonus to your Armor Class.
 
 ### Fervor Inquisition {#fervor-inquisition}
+
+**Deities:** [Calistria](ref/faith/calistria), [Cayden Cailean](ref/faith/cayden-cailean),
+[Gozreh](ref/faith/gozreh), [Shelyn](ref/faith/shelyn).
 
 #### Granted Powers {#granted-powers-4}
 
@@ -167,6 +177,14 @@ attack bonus, move up to your speed, or cast a prepared inquisitor spell (of a s
 lower than the highest level spell you can cast) as per Quickened Spell.
 
 ### Heresy Inquisition {#heresy-inquisition}
+
+**Deities:** [Abadar](ref/faith/abadar), [Asmodeus](ref/faith/asmodeus),
+[Calistria](ref/faith/calistria), [Desna](ref/faith/desna), [Erastil](ref/faith/erastil),
+[Gorum](ref/faith/gorum), [Gozreh](ref/faith/gozreh), [Iomedae](ref/faith/iomedae),
+[Lamashtu](ref/faith/lamashtu), [Nethys](ref/faith/nethys), [Norgorber](ref/faith/norgorber),
+[Pharasma](ref/faith/pharasma), [Rovagug](ref/faith/rovagug), [Sarenrae](ref/faith/sarenrae),
+[Shelyn](ref/faith/shelyn), [Torag](ref/faith/torag), [Urgathoa](ref/faith/urgathoa),
+[Zon-Kuthon](ref/faith/zon-kuthon).
 
 #### Granted Powers {#granted-powers-5}
 
@@ -204,6 +222,8 @@ giving the target a –4 penalty on attack rolls, saves, ability checks, and ski
 
 ### Imprisonment Inquisition {#imprisonment-inquisition}
 
+**Deities:** [Abadar](ref/faith/abadar), [Asmodeus](ref/faith/asmodeus), [Torag](ref/faith/torag).
+
 #### Granted Powers {#granted-powers-6}
 
 Sometimes it is better to capture foes than to kill them—whether your intention is to punish them
@@ -226,6 +246,9 @@ At 8th level, once per day upon making a successful melee attack, you can affect
 _[hold monster](ref/spell/hold-monster)_ (Will negates).
 
 ### Illumination Inquisition {#illumination-inquisition}
+
+**Deities:** [Desna](ref/faith/desna), [Erastil](ref/faith/erastil), [Irori](ref/faith/irori),
+[Sarenrae](ref/faith/sarenrae).
 
 #### Granted Powers {#granted-powers-7}
 
@@ -257,6 +280,8 @@ inquisitor level. These rounds do not need to be consecutive.
 
 ### Justice Inquisition {#justice-inquisition}
 
+**Deities:** [Iomedae](ref/faith/iomedae), [Pharasma](ref/faith/pharasma).
+
 #### Granted Powers {#granted-powers-8}
 
 Some must learn that to submit to one's fate often means submitting to your form of justice.
@@ -286,6 +311,9 @@ standard action.
 
 ### Oblivion Inquisition {#oblivion-inquisition}
 
+**Deities:** [Desna](ref/faith/desna), [Lamashtu](ref/faith/lamashtu),
+[Pharasma](ref/faith/pharasma), [Zon-Kuthon](ref/faith/zon-kuthon).
+
 #### Granted Powers {#granted-powers-9}
 
 Some inquisitors believe that without faith there is only oblivion. But there are some divine
@@ -314,6 +342,9 @@ and one additional time per day for every four levels beyond 8th.
 
 ### Order Inquisition {#order-inquisition}
 
+**Deities:** [Abadar](ref/faith/abadar), [Iomedae](ref/faith/iomedae),
+[Sarenrae](ref/faith/sarenrae).
+
 #### Granted Powers {#granted-powers-10}
 
 Most inquisitors fight insane aberrations and demonic creatures as well as the chaos of heresy. They
@@ -340,6 +371,9 @@ At 8th level, you can use _[greater command](ref/spell/command-greater)_, except
 single target. You can use this ability a number of times per day equal to 3 + your Wisdom bonus.
 
 ### Persistence Inquisition {#persistence-inquisition}
+
+**Deities:** [Asmodeus](ref/faith/asmodeus), [Iomedae](ref/faith/iomedae),
+[Urgathoa](ref/faith/urgathoa).
 
 #### Granted Powers {#granted-powers-11}
 
@@ -369,6 +403,8 @@ shaken, sickened, or staggered.
 
 ### Tactics Inquisition {#tactics-inquisition}
 
+**Deities:** [Gorum](ref/faith/gorum), [Irori](ref/faith/irori), [Torag](ref/faith/torag).
+
 #### Granted Powers {#granted-powers-12}
 
 It is the cold and tactical mind that often wins the day. A proper, carefully considered sacrifice
@@ -395,6 +431,9 @@ Ability Type: Extraordinary
 At 8th level, you and all allies within 30 feet may add your Wisdom bonus to your initiative checks.
 
 ### Torture Inquisition {#torture-inquisition}
+
+**Deities:** [Asmodeus](ref/faith/asmodeus), [Calistria](ref/faith/calistria),
+[Norgorber](ref/faith/norgorber), [Zon-Kuthon](ref/faith/zon-kuthon).
 
 #### Granted Powers {#granted-powers-13}
 
@@ -432,6 +471,9 @@ ability to add +4 on your critical confirmation roll. This does not stack with C
 
 ### Truth Inquisition {#truth-inquisition}
 
+**Deities:** [Iomedae](ref/faith/iomedae), [Pharasma](ref/faith/pharasma),
+[Sarenrae](ref/faith/sarenrae).
+
 #### Granted Powers {#granted-powers-14}
 
 To find truth, one has to wring honesty from others—whether in a friendly or hostile manner.
@@ -461,6 +503,9 @@ stop grappling, pinning, or touching the target.
 
 ### Valor Inquisition {#valor-inquisition}
 
+**Deities:** [Cayden Cailean](ref/faith/cayden-cailean), [Erastil](ref/faith/erastil),
+[Iomedae](ref/faith/iomedae), [Sarenrae](ref/faith/sarenrae).
+
 #### Granted Powers {#granted-powers-15}
 
 It takes courage to confront the enemies of your faith.
@@ -483,6 +528,9 @@ Ability Type: Supernatural
 At 8th level, you become immune to fear.
 
 ### Vengeance Inquisition {#vengeance-inquisition}
+
+**Deities:** [Calistria](ref/faith/calistria), [Lamashtu](ref/faith/lamashtu),
+[Norgorber](ref/faith/norgorber), [Rovagug](ref/faith/rovagug), [Urgathoa](ref/faith/urgathoa).
 
 #### Granted Powers {#granted-powers-16}
 
@@ -515,6 +563,8 @@ not reduce you to negative hit points (such as ability damage or drain, negative
 _[disintegrate](ref/spell/disintegrate)_) do not trigger this ability.
 
 ### Zeal Inquisition {#zeal-inquisition}
+
+**Deities:** [Erastil](ref/faith/erastil), [Nethys](ref/faith/nethys).
 
 #### Granted Powers {#granted-powers-17}
 

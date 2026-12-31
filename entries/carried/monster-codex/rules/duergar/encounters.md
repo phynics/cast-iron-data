@@ -196,5 +196,5 @@ CR: 16
 :::
 
 ::: paragraph statline
-**XP** hp 210
+**hp** 210
 :::

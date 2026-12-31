@@ -22,7 +22,8 @@ shine in the membranes of its wings._
 ::: statblock
 Base CR: 4
 Size: tiny
-Race: cn dragon (extraplanar, fire)
+Alignment: chaotic neutral
+Type: dragon (extraplanar, fire)
 Hit Dice: 5d12
 Speed: 40 ft.
 Ability Scores: Str 13, Dex 16, Con 13, Int 12, Wis 12, Cha 11

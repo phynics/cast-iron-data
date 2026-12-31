@@ -115,7 +115,7 @@ body = [
   [
     { text = "Break Guard\\*" },
     { text = "Improved Disarm, Two-Weapon Fighting" },
-    { text = "May attack opponent you attempted to disarm with your second weapon" },
+    { text = "After you disarm a foe, you can make an attack with your off-hand weapon as a swift action" },
   ],
   [
     { text = "Cartwheel Dodge" },
@@ -384,7 +384,7 @@ body = [
   ],
   [
     { text = "Final Embrace Horror\\*" },
-    { text = "Str 15; Ability Focus (constrict); Final Embrace; base attack bonus +6" },
+    { text = "Str 15; Final Embrace; base attack bonus +6" },
     { text = "Creatures that take constriction damage from you are also shaken" },
   ],
   [
@@ -479,7 +479,7 @@ body = [
   ],
   [
     { text = "Improved Two-Weapon Feint\\*" },
-    { text = "Combat Expertise, Improved Two-Weapon Fighting" },
+    { text = "Two-Weapon Feint" },
     { text = "Make a Bluff check instead of your first attack" },
   ],
   [
@@ -690,7 +690,7 @@ body = [
   [
     { text = "Rapid Grappler\\*" },
     { text = "Dex 13, Greater Grapple, Improved Grapple, Improved Unarmed Strike, base attack bonus +9 or monk level 9th" },
-    { text = "Spend a swift action to make a combat maneuver check to grapple while using Greater Grapple." },
+    { text = "Spend a swift action to make a combat maneuver check to grapple at a –5 penalty while using Greater Grapple." },
   ],
   [
     { text = "Rapid Reload\\*" },
@@ -829,7 +829,7 @@ body = [
   ],
   [
     { text = "Sneaking Precision" },
-    { text = "Sneak attack class feature, Critical Focus, any critical feat, base attack bonus +9" },
+    { text = "Sneak attack +6d6, Critical Focus, any critical feat, base attack bonus +9" },
     { text = "On the second sneak attack in a round, you may apply a critical feat" },
   ],
   [
@@ -899,8 +899,8 @@ body = [
   ],
   [
     { text = "Twin Thunders\\*" },
-    { text = "Flurry of blows class feature or Two-Weapon Fighting, Weapon Focus with wielded bludgeoning weapons, defensive training race trait, dwarf or gnome" },
-    { text = "Substitute disarm, sunder, and trip for any of your attacks vs. giants" },
+    { text = "Flurry of blows class feature or Two-Weapon Fighting, Weapon Focus with wielded bludgeoning weapons, defensive training racial trait, dwarf or gnome" },
+    { text = "Deal extra damage with an off-hand attack against giants" },
   ],
   [
     { text = "Twin Thunders Flurry\\*" },
@@ -1050,12 +1050,12 @@ body = [
   [
     { text = "Crane Wing\\*" },
     { text = "Crane Style, base attack bonus +5 or monk level 5" },
-    { text = "May deflect one attack per round while fighting defensively or using total defense" },
+    { text = "Gain +4 bonus to AC when fighting defensively or deflect one attack per round using total defense" },
   ],
   [
     { text = "Crane Riposte\\*" },
     { text = "Crane Wing, base attack bonus +8 or monk level 7" },
-    { text = "When you deflect an attack, you may make an attack of opportunity" },
+    { text = "When you avoid an attack due to Crane Wing, you may make an attack of opportunity" },
   ],
   [
     { text = "Djinni Style\\*" },
@@ -1080,7 +1080,7 @@ body = [
   [
     { text = "Dragon Ferocity\\*" },
     { text = "Dragon Style, Stunning Fist, Acrobatics 5 ranks" },
-    { text = "Gain bonus on unarmed attacks, and you can cause opponents to be shaken" },
+    { text = "Increase Strength bonus on unarmed attacks, and you can cause opponents to be shaken" },
   ],
   [
     { text = "Dragon Roar\\*" },

@@ -13,7 +13,7 @@ provenance = [
 kind = "item"
 category = "Adventuring Gear"
 price = "50 gp"
-weight = "4 lbs.1"
+weight = "4 lbs."
 attributes = [
   { label = "Gear Type", value = "Adventuring Gear" },
 ]
@@ -21,7 +21,7 @@ attributes = [
 
 ::: statblock
 Price: 50 gp
-Weight: 4 lbs.1
+Weight: 4 lbs.
 Gear Type: Adventuring Gear
 :::
 
@@ -31,3 +31,5 @@ has padded bands that strap across the chest and the waist to distribute its wei
 Like a common backpack, it can hold about 2 cubic feet of material in its main container. When
 wearing a masterwork backpack, treat your Strength score as +1 higher than normal when calculating
 your carrying capacity.
+
+A version of this item made for a Small character weighs one-quarter as much.

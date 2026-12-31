@@ -22,7 +22,8 @@ membrane stretched between them._
 ::: statblock
 Base CR: 2
 Size: tiny
-Race: ce dragon (cold)
+Alignment: chaotic evil
+Type: dragon (cold)
 Hit Dice: 3d12
 Speed: 60 ft., burrow 30 ft., swim 60 ft.
 Ability Scores: Str 11, Dex 16, Con 13, Int 6, Wis 9, Cha 6
