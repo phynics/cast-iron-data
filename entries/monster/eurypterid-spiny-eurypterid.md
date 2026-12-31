@@ -26,7 +26,7 @@ hp = "114~12d8+60"
 fortitude = "+13"
 reflex = "+3"
 will = "+5"
-melee = "2 claws +15 (1d8+8/19-20), sting +15 (1d6+8 plus poison)"
+melee = "2 claws +15 (1d8+8/19-20), sting +15 (1d8+8 plus poison)"
 special_attacks = "rend (2 claws, 1d6+12)"
 special_qualities = "amphibious"
 abilities = ["26", "9", "20", "-", "13", "2"]
@@ -63,7 +63,7 @@ Immune: mind-affecting effects
 
 ::: statblock
 Speed: 10 ft., swim 40 ft.
-Melee: 2 claws +15 (1d8+8/19-20), sting +15 (1d6+8 plus poison)
+Melee: 2 claws +15 (1d8+8/19-20), sting +15 (1d8+8 plus poison)
 Reach: 15
 Reach P: 20 ft. with sting
 Spec Att: rend (2 claws, 1d6+12)
@@ -129,3 +129,6 @@ under control. Alas, one can often tell the ships that use this tactic by the un
 of crewmen with missing fingers.
 
 **Family:** Eurypterid
+
+_Sources differ on the sting: Bestiary 6 prints 1d8+8, Pathfinder \#37 and the Archives of Nethys
+1d6+8._

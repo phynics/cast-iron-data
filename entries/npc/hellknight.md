@@ -32,7 +32,7 @@ AC: 28, touch 12, flat-footed 26 (+10 armor, +2 Dex, +6 shield)
 hp: 92 (11d10+27)
 Fort: +9
 Ref: +6
-Will: +5 (+5 vs. fear)
+Will: +5 (+5 vs. fear, +2 vs. charm)
 Defensive Abilities: bravery +1, force of will (+2, +4)
 :::
 

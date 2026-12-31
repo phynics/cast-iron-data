@@ -129,4 +129,4 @@ Constitution damage.
 
 [Zon-Kuthon](ref/faith/zon-kuthon) has stripped the flesh from this spirit-wolf and replaced it with
 haphazard layers of metal, leather, and necrotic tissue to create a terrifying herald. The Prince in
-Chains stands i8 feet tall and weighs nearly 3 tons.
+Chains stands 18 feet tall and weighs nearly 3 tons.
