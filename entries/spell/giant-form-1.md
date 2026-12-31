@@ -55,5 +55,8 @@ Strength, a -2 penalty to Dexterity, a +4 size bonus to Constitution, a +4 natur
 [low-light vision](ref/rule/low-light-vision). If the form you assume has any of the following
 abilities, you gain the listed ability: [darkvision](ref/rule/darkvision) 60 feet, rend (2d6
 damage), regeneration 5, rock catching, and rock throwing (range 60 feet, 2d6 damage). If the
-creature has immunity or resistance to any elements, you gain resistance 20 to those elements. If
-the creature has vulnerability to an element, you gain that vulnerability.
+creature has immunity or resistance to any energy, you gain resistance 20 to that energy. If the
+creature has vulnerability to an energy, you gain that vulnerability.
+
+_Sources differ on what the form passes on: the Core Rulebook prints energy, the Archives of Nethys
+elements._

@@ -67,3 +67,6 @@ attempt caster level checks to dispel each such effect before applying the effec
 protections against the spell. The DC of the caster level check to dispel each effect is equal to
 11 + the effect's caster level. Such spells cast on the target while greater seeds of influence is
 active grant no protection against greater seeds of influence.
+
+_Sources differ on the duration: Inner Sea Intrigue prints 1 day per level, the Archives of Nethys 1
+hour per level._
