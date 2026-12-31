@@ -65,6 +65,8 @@ a field, no leading or trailing white space.
   field, or a wrong page.
 - `paraphrase`: the same rule and values, in other words or another order.
 - `errata`: a Paizo errata document changes the printed text, and the corpus keeps the changed text.
+  An answer of the official Paizo FAQ for the book that corrects a printed value counts the same: its
+  `evidence` reads "Paizo FAQ for <book title>, "<question>": <the answer>".
   The same class holds the text of a later printing than the owner's copy that the library has no
   document for, when an owner ruling keeps it (owner ruling 68, the Shifter of Ultimate Wilderness):
   its `evidence` reads "Later printing of <book>; owner ruling <number>".
