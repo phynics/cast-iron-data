@@ -49,3 +49,6 @@ Life Touch (Life), Negation (Dispelling), Rumble (Destruction), Servitor VIII (S
 
 **9th-Level Cleric/Oracle Words:** Catastrophe (Destruction), Repulse (Gravity), Servitor IX
 (Summoning)
+
+Words marked with an asterisk (\*) are boosted versions of lower level words. A wordcaster only
+needs to learn the base version of a word in order to be able to cast its boosted versions.

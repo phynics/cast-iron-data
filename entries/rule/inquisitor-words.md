@@ -37,3 +37,6 @@ Alignment\* (Detection), Sense Hidden (Detection), Sense Thoughts (Detection), S
 
 **6th-Level Inquisitor Words:** Energy Immunity (Body), Locate (Divination), Sense Hidden\*
 (Detection), Unmake (Dispelling)
+
+Words marked with an asterisk (\*) are boosted versions of lower level words. A wordcaster only
+needs to learn the base version of a word in order to be able to cast its boosted versions.

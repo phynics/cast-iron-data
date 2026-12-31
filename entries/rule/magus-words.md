@@ -38,3 +38,6 @@ Blizzard\* (Weather), Borrow Future (Time), Disappear\* (Concealing), Fire Wall 
 (Wall)
 
 **6th-Level Magus Words:** Force Ward (Armor), Monstrous Form\* (Change), Unmake (Dispelling)
+
+Words marked with an asterisk (\*) are boosted versions of lower level words. A wordcaster only
+needs to learn the base version of a word in order to be able to cast its boosted versions.

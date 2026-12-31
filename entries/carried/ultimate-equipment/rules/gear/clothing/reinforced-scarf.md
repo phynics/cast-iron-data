@@ -27,6 +27,8 @@ Gear Type: Item
 Price: 10 gp
 :::
 
+_\* This item weighs one-quarter this amount when made for Small characters._
+
 ::: paragraph statline
 One side of this 8-foot-long scarf is reinforced with chain links and metal plates. While not enough
 to provide a benefit to Armor Class, these versatile scarves can be used like a length of chain to
