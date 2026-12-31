@@ -1,7 +1,7 @@
 +++
 id = "ref/feat/unusual-heritage-gillman"
 kind = "feat"
-title = "Unusual Heritage (Gillman)"
+title = "Unusual Origin (Gillman)"
 aon = "FeatDisplay.aspx?ItemName=Unusual%20Heritage%20%28Gillman%29"
 source_ids = ["bastards-of-golarion"]
 provenance = [

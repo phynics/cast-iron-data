@@ -1,7 +1,7 @@
 +++
 id = "ref/feat/unusual-heritage-changeling"
 kind = "feat"
-title = "Unusual Heritage (Changeling)"
+title = "Unusual Origin (Changeling)"
 aon = "FeatDisplay.aspx?ItemName=Unusual%20Heritage%20%28Changeling%29"
 source_ids = ["bastards-of-golarion"]
 provenance = [
@@ -16,7 +16,7 @@ kind = "feat"
 feat_types = ["Teamwork"]
 prerequisites = "Changeling."
 benefit = "Your mother was part of a powerful hag coven, and it shows when you are near your kin. As long as you are within 30 feet of at least two other changelings, you gain a +2 bonus on concentration checks and dispel checks. If at least two of these changelings also have this feat, these bonuses increase to +4."
-special = "This version of Unusual Heritage is a teamwork feat."
+special = "This version of Unusual Origin is a teamwork feat."
 +++
 
 Your heritage is strange or difficult to trace, and people fear your otherworldly powers.\
@@ -25,4 +25,4 @@ Your heritage is strange or difficult to trace, and people fear your otherworldl
 As long as you are within 30 feet of at least two other changelings, you gain a +2 bonus on
 [concentration](ref/rule/concentration) checks and dispel checks. If at least two of these
 changelings also have this feat, these bonuses increase to +4.\
-**Special:** This version of Unusual Heritage is a teamwork feat.
+**Special:** This version of Unusual Origin is a teamwork feat.

@@ -1,7 +1,7 @@
 +++
 id = "ref/feat/unusual-heritage-fetchling"
 kind = "feat"
-title = "Unusual Heritage (Fetchling)"
+title = "Unusual Origin (Fetchling)"
 aon = "FeatDisplay.aspx?ItemName=Unusual%20Heritage%20%28Fetchling%29"
 source_ids = ["bastards-of-golarion"]
 provenance = [
