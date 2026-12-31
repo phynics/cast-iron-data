@@ -41,9 +41,15 @@ kind = "none"
 
 > _[Demonic Obedience](ref/feat/demonic-obedience) and
 > [Fiendish Obedience](ref/feat/fiendish-obedience) have the same obedience:_\
-> You must partake of a cannibal feast; the body upon which you feed must either be at least a week
-> old or be eaten while atop a grave. Gain a +4 profane bonus on all saving throws against paralysis
-> and against disease effects from undead.
+> Partake of a grisly feast wherein you eat a dead body, preferably one of your own species; the
+> body upon which you feed must either be at least a week old or be eaten while atop a grave. If no
+> body is available for feasting, you can instead fashion a mock grave for yourself, complete with
+> grave marker. You need not finish the construction of the grave during your hour of meditation and
+> work, but you do need the proper tools to dig and fashion your grave marker. If you're a ghoul,
+> your talons are more than up to the task of digging a hole and scratching decorations into a crude
+> marker made of wood. You cannot perform this alternate obedience on successive days and still
+> qualify for your boons - the carrion feast cannot be put off forever! Gain a +4 profane bonus on
+> saving throws against paralysis and against disease effects from undead.
 >
 > ### Boons: Evangelist
 >
