@@ -42,4 +42,5 @@ defensively with a –2 penalty instead of the normal –4, and your attack pena
 Expertise improves by +1 (minimum –1 penalty). You cannot hold anything else in the hand that bears
 a madu. If you are not proficient with the madu, treat it as a light spiked shield.
 
-_Sources differ on the price of a steel madu: Ultimate Combat prints 40 gp, Ultimate Equipment 50 gp._
+_Sources differ on the price of a steel madu: Ultimate Combat prints 40 gp, Ultimate Equipment 50
+gp._
