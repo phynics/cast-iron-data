@@ -78,7 +78,7 @@ Per day: 4/day: strength surge (+1), vision of madness (+/-1)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 2
 Concentration: +3
 1st-level spells: bless, cure light wounds, divine favor, enlarge person^D^

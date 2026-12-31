@@ -67,7 +67,7 @@ Spec Att: combat style (two-weapon), favored enemy (dragons +2, humans +4), terr
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 4
 Concentration: +5
 1st-level spells: longstrider, resist energy

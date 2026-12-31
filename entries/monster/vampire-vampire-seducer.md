@@ -70,7 +70,7 @@ Spec Att: bardic performance 24 rounds/day ([countersong](ref/performance/counte
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 5
 Concentration: +11
 2nd-level spells: 4/day: darkness, enthrall (DC 20), share memory (DC 18)

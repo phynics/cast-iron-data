@@ -69,7 +69,7 @@ Ranged: javelin +3 (1d6)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Druid Spells Prepared"
 Caster level: 3
 2nd-level spells: hold animal (DC 14), spider climb, summon swarm
 1st-level spells: calm animals (DC 13), charm animal (DC 13), cure light wounds, entangle (DC 13)

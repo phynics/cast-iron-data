@@ -78,7 +78,7 @@ Per day: 8/day: strength surge (+3)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 7
 Concentration: +12
 4th-level spells: divine power, mark of the reptile god (DC 19), unholy blight^D^ (DC 19)

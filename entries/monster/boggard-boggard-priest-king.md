@@ -80,7 +80,7 @@ Per day: 8/day: icicle (1d6+5 cold), touch of evil (5 rounds)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 10
 Concentration: +15
 5th-level spells: dispel good^D^ (DC 20), insect plague, righteous might, slay living (DC 20)

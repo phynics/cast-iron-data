@@ -72,7 +72,7 @@ Spec Att: combat style (two-weapon), favored enemy (giants +2, humans +4), rock 
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 6
 Concentration: +7
 2nd-level spells: communal returning weapon

@@ -73,7 +73,7 @@ Per day: 6/day: strength surge (+5), touch of evil (5 rounds)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 11
 Concentration: +14
 6th-level spells: stoneskin^D^, summon monster VI

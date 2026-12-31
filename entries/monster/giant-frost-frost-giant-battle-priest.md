@@ -80,7 +80,7 @@ Per day: 9/day: strength surge (+4)\
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 8
 Concentration: +14
 4th-level spells: blessing of fervor, communal protection from energy, divine power^D^, unholy blight (DC 20)

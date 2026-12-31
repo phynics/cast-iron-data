@@ -72,7 +72,7 @@ Spec Att: combat style (two-handed weapon), favored enemy (animals +2, dragons +
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 7
 Concentration: +11
 3rd-level spells: cure moderate wounds

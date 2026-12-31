@@ -87,7 +87,7 @@ At will: _[detect good](ref/spell/detect-good)_
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Antipaladin Spells Prepared"
 Caster level: 7
 Concentration: +10
 3rd-level spells: litany of sight

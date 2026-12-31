@@ -87,7 +87,7 @@ Per day: 10/day: touch of evil (7 rounds)\
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 15
 Concentration: +22
 8th-level spells: fire storm (DC 25), unholy aura^D^ (DC 25)

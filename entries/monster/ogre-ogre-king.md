@@ -70,7 +70,7 @@ Space: 10
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 12
 Concentration: +15
 6th-level spells: 3/day: mass bull's strength, mass inflict moderate wounds, summon monster VI

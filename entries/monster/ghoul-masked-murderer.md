@@ -66,7 +66,7 @@ Spec Att: bardic performance 24 rounds/day (move action; [countersong](ref/perfo
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Bard Spells Known"
 Caster level: 8
 Concentration: +14
 3rd-level spells: 3/day: confusion (DC 19), crushing despair (DC 19), glibness

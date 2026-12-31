@@ -66,7 +66,7 @@ Melee: +1 morningstar +10/+5 (1d8+4)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 6
 Concentration: +8
 3rd-level spells: 3/day: bestow curse (DC 16), inflict serious wounds (DC 15), magic vestment

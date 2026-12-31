@@ -69,7 +69,7 @@ Spec Att: combat style (archery), favored enemy (dwarves +4, humans +2)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 3
 Concentration: +4
 1st-level spells: longstrider, pass without trace

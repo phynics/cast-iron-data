@@ -76,7 +76,7 @@ At will: detect good
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Antipaladin Spells Prepared"
 Caster level: 4
 Concentration: +6
 2nd-level spells: invisibility

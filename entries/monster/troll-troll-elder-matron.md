@@ -67,7 +67,7 @@ Spec Att: hexes ([agony](ref/hex/agony) \[10 rounds\], [cackle](ref/hex/cackle),
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Witch Spells Prepared"
 Caster level: 10
 Concentration: +13
 5th-level spells: flame strike (DC 20), mass pain strike (DC 18)

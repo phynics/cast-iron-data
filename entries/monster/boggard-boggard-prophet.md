@@ -68,7 +68,7 @@ Spec Att: claws (1d6+5, 5 rounds/day), terrifying croak (DC 15)
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Sorcerer Spells Known"
 Caster level: 4
 Concentration: +6
 2nd-level spells: 4/day: summon monster II

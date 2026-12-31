@@ -66,7 +66,7 @@ Spec Att: disease (DC 15), paralysis (1d4+1 rounds, DC 15, elves are immune to t
 :::
 
 ::: statblock
-title = "Spells Known"
+title = "Oracle Spells Known"
 Caster level: 10
 Concentration: +14
 5th-level spells: 3/day: flame strike (DC 19), mass inflict light wounds, stoneskin

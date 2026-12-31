@@ -69,7 +69,7 @@ Spec Att: hexes ([blight](ref/hex/blight) \[90 feet\], [cackle](ref/hex/cackle),
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Witch Spells Prepared"
 Caster level: 9
 Concentration: +10
 5th-level spells: cloudkill (DC 16)

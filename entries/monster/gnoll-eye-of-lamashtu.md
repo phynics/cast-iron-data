@@ -72,7 +72,7 @@ Per day: 6/day: copycat (4 rounds), strength surge (+2)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 4
 Concentration: +7
 2nd-level spells: death knell (DC 15), dread bolt (DC 15), hold person (DC 15), invisibility^D^

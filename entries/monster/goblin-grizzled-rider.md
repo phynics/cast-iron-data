@@ -67,7 +67,7 @@ Spec Att: combat style (mounted combat), favored enemy (elves +2, humans +4)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 3
 Concentration: +4
 1st-level spells: longstrider, resist energy

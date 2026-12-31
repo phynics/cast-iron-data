@@ -78,7 +78,7 @@ Per day: 6/day: copycat (8 rounds), touch of law
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 8
 Concentration: +11
 4th-level spells: aura of doom (DC 17), confusion^D^ (DC 17), cure critical wounds

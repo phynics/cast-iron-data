@@ -81,7 +81,7 @@ Per day: 9/day: battle rage (+5), touch of evil (5 rounds)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Cleric Spells Prepared"
 Caster level: 10
 Concentration: +16
 5th-level spells: flame strike^D^ (2, DC 21), righteous might, slay living (DC 21)

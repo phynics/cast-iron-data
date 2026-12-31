@@ -67,7 +67,7 @@ Spec Att: combat style (two-weapon), favored enemy (humans +2)
 :::
 
 ::: statblock
-title = "Prepared Spells"
+title = "Ranger Spells Prepared"
 Caster level: 1
 Concentration: +2
 1st-level spells: entangle (DC 12)
