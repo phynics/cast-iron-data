@@ -39,6 +39,5 @@ target the creature that threw it.
 ### Construction
 
 ::: statblock
-Requirements: +3 [net](ref/eq-weapon/net)
-Cost: -
+Intended magic item: +3 [net](ref/eq-weapon/net)
 :::

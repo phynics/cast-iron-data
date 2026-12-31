@@ -39,6 +39,5 @@ the deadly returns throwing axe always uses it as her primary weapon until subje
 ### Construction
 
 ::: statblock
-Requirements: +2 _returning_ throwing axe
-Cost: -
+Intended magic item: +2 _returning_ throwing axe
 :::

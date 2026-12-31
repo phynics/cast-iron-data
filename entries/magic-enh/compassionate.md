@@ -37,5 +37,5 @@ action.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [stabilize](ref/spell/stabilize)
-Cost: -
+Cost: +1 bonus
 :::

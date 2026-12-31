@@ -41,6 +41,5 @@ other weapon.
 ### Construction
 
 ::: statblock
-Requirements: +2 [longsword](ref/eq-weapon/longsword), any magic weapon
-Cost: -
+Intended magic item: +2 [longsword](ref/eq-weapon/longsword), any magic weapon
 :::

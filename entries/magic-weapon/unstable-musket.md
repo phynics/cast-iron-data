@@ -35,6 +35,5 @@ ranged weapon and can only be discarded after the owner is subject to a
 ### Construction
 
 ::: statblock
-Requirements: +1 musket
-Cost: -
+Intended magic item: +1 musket
 :::

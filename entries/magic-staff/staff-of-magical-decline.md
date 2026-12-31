@@ -42,6 +42,5 @@ curse. The only way for the wielder to be rid of the staff is by [miracle](ref/s
 ### Construction
 
 ::: statblock
-Requirements: any staff
-Cost: -
+Intended magic item: any staff
 :::

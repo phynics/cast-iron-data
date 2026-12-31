@@ -35,5 +35,5 @@ Will saving throw each round to end this effect.
 
 ::: statblock
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [confusion](ref/spell/confusion)
-Cost: -
+Cost: +1 bonus
 :::

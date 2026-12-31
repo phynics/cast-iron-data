@@ -36,6 +36,5 @@ skill checks, ability checks, and saving throws.
 ### Construction
 
 ::: statblock
-Requirements: any figurine of wondrous power
-Cost: -
+Intended magic item: any figurine of wondrous power
 :::

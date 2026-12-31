@@ -38,6 +38,5 @@ benefits from a [remove curse](ref/spell/remove-curse) spell or similar effect.
 ### Construction
 
 ::: statblock
-Requirements: [ring of eloquence](ref/magic-ring/ring-of-eloquence)
-Cost: -
+Intended magic item: [ring of eloquence](ref/magic-ring/ring-of-eloquence)
 :::

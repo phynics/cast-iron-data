@@ -42,6 +42,5 @@ wearer against the cloak's flames while they last.
 ### Construction
 
 ::: statblock
-Requirements: any cloak
-Cost: -
+Intended magic item: any cloak
 :::

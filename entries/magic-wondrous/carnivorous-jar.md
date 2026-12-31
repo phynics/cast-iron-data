@@ -38,6 +38,5 @@ sets of four.
 ### Construction
 
 ::: statblock
-Requirements: [preserving flask](ref/magic-wondrous/preserving-flask), [restorative ointment](ref/magic-wondrous/restorative-ointment), or any item held in a jar or similar container
-Cost: -
+Intended magic item: [preserving flask](ref/magic-wondrous/preserving-flask), [restorative ointment](ref/magic-wondrous/restorative-ointment), or any item held in a jar or similar container
 :::

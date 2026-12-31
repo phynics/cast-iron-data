@@ -121,7 +121,8 @@ body = [
   ],
   [
     { text = "47–60" },
-    { text = "_Boots of striding and springing_5,500 gp" },
+    { text = "_Boots of striding and springing_" },
+    { text = "5,500 gp" },
   ],
   [
     { text = "61–68" },

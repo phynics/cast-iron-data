@@ -39,6 +39,5 @@ damage to the hurler is doubled.
 ### Construction
 
 ::: statblock
-Requirements: +2 shortspear, any magic weapon
-Cost: -
+Intended magic item: +2 shortspear, any magic weapon
 :::

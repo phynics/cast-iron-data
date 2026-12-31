@@ -14,8 +14,6 @@ page = "20"
 kind = "none"
 +++
 
-Some weapons have special features in addition to those noted in their descriptions.
-
 **Automatic:** This weapon can act as a [semi-automatic](ref/misc/semi-automatic) weapon, or it can
 fire a burst of shots with a single pull of the trigger to attack all creatures in a line. This line
 starts from any corner of the wielder's space and extends to the limit of the weapon's range or

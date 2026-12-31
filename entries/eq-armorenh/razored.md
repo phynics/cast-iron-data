@@ -31,3 +31,5 @@ attack bonus) or take an amount of piercing damage equal to 1d6 plus the armor's
 
 **Drawback:** Razored armor reduces your speed by 5 feet. In addition, razored armor takes twice as
 long to don or remove.
+
+See also [Armor Modifications](ref/rule/armor-modifications).

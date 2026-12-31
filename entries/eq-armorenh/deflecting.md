@@ -34,3 +34,5 @@ or fewer, you gain a +1 circumstance bonus on your first melee attack roll again
 during your next turn.
 
 **Drawback:** Deflecting armor reduces your speed by 5 feet.
+
+See also [Armor Modifications](ref/rule/armor-modifications).

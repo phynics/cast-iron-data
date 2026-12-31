@@ -36,6 +36,5 @@ the wearer dies or by way of a [remove curse](ref/spell/remove-curse), [wish](re
 ### Construction
 
 ::: statblock
-Requirements: [ring of regeneration](ref/magic-ring/ring-of-regeneration)
-Cost: -
+Intended magic item: [ring of regeneration](ref/magic-ring/ring-of-regeneration)
 :::

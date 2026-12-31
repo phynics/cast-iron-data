@@ -37,6 +37,5 @@ every day it is within her possession or become chaotic evil.
 ### Construction
 
 ::: statblock
-Requirements: +3 heavy mace
-Cost: -
+Intended magic item: +3 heavy mace
 :::

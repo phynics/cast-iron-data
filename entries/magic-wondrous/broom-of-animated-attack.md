@@ -45,6 +45,5 @@ round when it hits. The handle deals 1d6 points of damage when it hits. The broo
 ### Construction
 
 ::: statblock
-Requirements: [broom of flying](ref/magic-wondrous/broom-of-flying)
-Cost: -
+Intended magic item: [broom of flying](ref/magic-wondrous/broom-of-flying)
 :::

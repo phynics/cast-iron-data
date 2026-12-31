@@ -34,6 +34,5 @@ before these bracers can be removed.
 ### Construction
 
 ::: statblock
-Requirements: [bracers of archery](ref/magic-wondrous/bracers-of-archery-greater), either greater or lesser
-Cost: -
+Intended magic item: [bracers of archery](ref/magic-wondrous/bracers-of-archery-greater), either greater or lesser
 :::

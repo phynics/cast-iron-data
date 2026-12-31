@@ -41,6 +41,5 @@ its appearance instantly alters to conform to the look of those other works.
 ### Construction
 
 ::: statblock
-Requirements: [blessed book](ref/magic-wondrous/blessed-book), [manual of bodily health](ref/magic-wondrous/manual-of-bodily-health), [manual of gainful exercise](ref/magic-wondrous/manual-of-gainful-exercise), [manual of quickness of action](ref/magic-wondrous/manual-of-quickness-of-action), [tome of clear thought](ref/magic-wondrous/tome-of-clear-thought)
-Cost: -
+Intended magic item: [blessed book](ref/magic-wondrous/blessed-book), [manual of bodily health](ref/magic-wondrous/manual-of-bodily-health), [manual of gainful exercise](ref/magic-wondrous/manual-of-gainful-exercise), [manual of quickness of action](ref/magic-wondrous/manual-of-quickness-of-action), [tome of clear thought](ref/magic-wondrous/tome-of-clear-thought)
 :::

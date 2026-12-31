@@ -51,7 +51,7 @@ cost at least 100 times the indicated amount.
 particularly useful against lycanthropes. They have [hardness](ref/umr/hardness) 15, 30 hit points,
 and a break DC of 30. They are otherwise treated as masterwork manacles.
 
-### Expanded Information\*\*
+### Expanded Information
 
 The specifics of their effects are largely left to the GM's discretion, due in large part to
 manacles' versatility. However, for their most common uses, GMs might employ the following effects.

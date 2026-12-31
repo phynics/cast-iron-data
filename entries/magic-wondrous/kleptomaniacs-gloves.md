@@ -39,6 +39,5 @@ Kleptomaniac's gloves can be removed only after the wearer benefits from a
 ### Construction
 
 ::: statblock
-Requirements: [gloves of larceny](ref/magic-wondrous/gloves-of-larceny)
-Cost: -
+Intended magic item: [gloves of larceny](ref/magic-wondrous/gloves-of-larceny)
 :::

@@ -41,6 +41,5 @@ to her presence.
 ### Construction
 
 ::: statblock
-Requirements: [medallion of thoughts](ref/magic-wondrous/medallion-of-thoughts)
-Cost: -
+Intended magic item: [medallion of thoughts](ref/magic-wondrous/medallion-of-thoughts)
 :::

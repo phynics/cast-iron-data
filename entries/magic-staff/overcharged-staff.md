@@ -44,6 +44,5 @@ secondary target, a random ally must be chosen as a secondary target.
 ### Construction
 
 ::: statblock
-Requirements: [staff of electricity](ref/magic-staff/staff-of-electricity)
-Cost: -
+Intended magic item: [staff of electricity](ref/magic-staff/staff-of-electricity)
 :::

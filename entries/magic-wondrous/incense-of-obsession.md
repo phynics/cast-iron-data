@@ -39,6 +39,5 @@ or until 24 hours have elapsed.
 ### Construction
 
 ::: statblock
-Requirements: [incense of meditation](ref/magic-wondrous/incense-of-meditation)
-Cost: -
+Intended magic item: [incense of meditation](ref/magic-wondrous/incense-of-meditation)
 :::

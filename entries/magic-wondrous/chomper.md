@@ -52,8 +52,7 @@ additional powers.
 ### Construction
 
 ::: statblock
-Requirements: [bag of holding type III](ref/magic-wondrous/bag-of-holding)
-Cost: -
+Intended magic item: [bag of holding type III](ref/magic-wondrous/bag-of-holding)
 :::
 
 ### Statistics

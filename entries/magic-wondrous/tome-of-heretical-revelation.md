@@ -39,6 +39,5 @@ minutes.
 ### Construction
 
 ::: statblock
-Requirements: [manual of bodily health](ref/magic-wondrous/manual-of-bodily-health), [manual of gainful exercise](ref/magic-wondrous/manual-of-gainful-exercise), [tome of understanding](ref/magic-wondrous/tome-of-understanding), [tome of leadership and influence](ref/magic-wondrous/tome-of-leadership-and-influence)
-Cost: -
+Intended magic item: [manual of bodily health](ref/magic-wondrous/manual-of-bodily-health), [manual of gainful exercise](ref/magic-wondrous/manual-of-gainful-exercise), [tome of understanding](ref/magic-wondrous/tome-of-understanding), [tome of leadership and influence](ref/magic-wondrous/tome-of-leadership-and-influence)
 :::

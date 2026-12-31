@@ -35,6 +35,5 @@ _[slow](ref/spell/slow)_ spell. A DC 14 Will save negates the effect. No
 ### Construction
 
 ::: statblock
-Requirements: [drums of haste](ref/magic-wondrous/drums-of-haste)
-Cost: -
+Intended magic item: [drums of haste](ref/magic-wondrous/drums-of-haste)
 :::

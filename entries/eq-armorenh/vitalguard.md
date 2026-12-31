@@ -32,3 +32,5 @@ vulnerable locations. Vitalguard armor's bonus to AC is increased by 2 for the p
 critical hits against you.
 
 **Drawback:** Vitalguard armor reduces your speed by 5 feet.
+
+See also [Armor Modifications](ref/rule/armor-modifications).

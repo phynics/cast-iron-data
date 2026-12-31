@@ -54,6 +54,5 @@ can restore the trapped creature's spirit to its body.
 ### Construction
 
 ::: statblock
-Requirements: [mirror of life trapping](ref/magic-wondrous/mirror-of-life-trapping), [mirror of opposition](ref/magic-wondrous/mirror-of-opposition)
-Cost: -
+Intended magic item: [mirror of life trapping](ref/magic-wondrous/mirror-of-life-trapping), [mirror of opposition](ref/magic-wondrous/mirror-of-opposition)
 :::

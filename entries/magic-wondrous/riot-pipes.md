@@ -42,6 +42,5 @@ each subsequent day. The pipes remain with the player until the curse is broken.
 ### Construction
 
 ::: statblock
-Requirements: [pipes of haunting](ref/magic-wondrous/pipes-of-haunting), [pipes of the sewers](ref/magic-wondrous/pipes-of-the-sewers), [pipes of sounding](ref/magic-wondrous/pipes-of-sounding)
-Cost: -
+Intended magic item: [pipes of haunting](ref/magic-wondrous/pipes-of-haunting), [pipes of the sewers](ref/magic-wondrous/pipes-of-the-sewers), [pipes of sounding](ref/magic-wondrous/pipes-of-sounding)
 :::

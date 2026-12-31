@@ -74,6 +74,5 @@ resisting amputation for 1 hour.
 ### Construction
 
 ::: statblock
-Requirements: [hand of glory](ref/magic-wondrous/hand-of-glory), [hand of the mage](ref/magic-wondrous/hand-of-the-mage), [hand of stone](ref/magic-wondrous/hand-of-stone)
-Cost: -
+Intended magic item: [hand of glory](ref/magic-wondrous/hand-of-glory), [hand of the mage](ref/magic-wondrous/hand-of-the-mage), [hand of stone](ref/magic-wondrous/hand-of-stone)
 :::

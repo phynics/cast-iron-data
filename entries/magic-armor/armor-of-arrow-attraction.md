@@ -38,6 +38,5 @@ true nature of the armor does not reveal itself until the character is fired upo
 ### Construction
 
 ::: statblock
-Requirements: +3 full plate
-Cost: -
+Intended magic item: +3 full plate
 :::

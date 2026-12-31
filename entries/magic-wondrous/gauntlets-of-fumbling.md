@@ -40,6 +40,5 @@ gloves can be removed only by means of a [remove curse](ref/spell/remove-curse) 
 ### Construction
 
 ::: statblock
-Requirements: [gauntlet of rust](ref/magic-wondrous/gauntlet-of-rust), [gloves of arrow snaring](ref/magic-wondrous/gloves-of-arrow-snaring), [glove of storing](ref/magic-wondrous/glove-of-storing), [gloves of swimming and climbing](ref/magic-wondrous/gloves-of-swimming-and-climbing)
-Cost: -
+Intended magic item: [gauntlet of rust](ref/magic-wondrous/gauntlet-of-rust), [gloves of arrow snaring](ref/magic-wondrous/gloves-of-arrow-snaring), [glove of storing](ref/magic-wondrous/glove-of-storing), [gloves of swimming and climbing](ref/magic-wondrous/gloves-of-swimming-and-climbing)
 :::

@@ -41,6 +41,5 @@ constructs and undead.
 ### Construction
 
 ::: statblock
-Requirements: +1 breastplate of fire resistance
-Cost: -
+Intended magic item: +1 breastplate of fire resistance
 :::

@@ -39,6 +39,5 @@ true nature is revealed.
 ### Construction
 
 ::: statblock
-Requirements: [boots of elvenkind](ref/magic-wondrous/boots-of-elvenkind), [boots of levitation](ref/magic-wondrous/boots-of-levitation), [boots of speed](ref/magic-wondrous/boots-of-speed), [boots of striding and springing](ref/magic-wondrous/boots-of-striding-and-springing), [boots of teleportation](ref/magic-wondrous/boots-of-teleportation), [boots of the winterlands](ref/magic-wondrous/boots-of-the-winterlands), [winged boots](ref/magic-wondrous/winged-boots)
-Cost: -
+Intended magic item: [boots of elvenkind](ref/magic-wondrous/boots-of-elvenkind), [boots of levitation](ref/magic-wondrous/boots-of-levitation), [boots of speed](ref/magic-wondrous/boots-of-speed), [boots of striding and springing](ref/magic-wondrous/boots-of-striding-and-springing), [boots of teleportation](ref/magic-wondrous/boots-of-teleportation), [boots of the winterlands](ref/magic-wondrous/boots-of-the-winterlands), [winged boots](ref/magic-wondrous/winged-boots)
 :::

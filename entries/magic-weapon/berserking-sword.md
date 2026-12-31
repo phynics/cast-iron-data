@@ -39,6 +39,5 @@ this sword as a cursed object, others see it as a boon.
 ### Construction
 
 ::: statblock
-Requirements: +2 greatsword, any magic weapon
-Cost: -
+Intended magic item: +2 greatsword, any magic weapon
 :::

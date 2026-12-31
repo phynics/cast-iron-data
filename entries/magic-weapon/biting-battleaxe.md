@@ -38,6 +38,5 @@ his primary weapon and must use Great Cleave at every opportunity until subject 
 ### Construction
 
 ::: statblock
-Requirements: +2 battleaxe
-Cost: -
+Intended magic item: +2 battleaxe
 :::

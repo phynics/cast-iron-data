@@ -41,6 +41,5 @@ curse long enough to remove the item.
 ### Construction
 
 ::: statblock
-Requirements: [headband of alluring charisma](ref/magic-wondrous/headband-of-alluring-charisma), [headband of inspired wisdom](ref/magic-wondrous/headband-of-inspired-wisdom), [headband of mental prowess](ref/magic-wondrous/headband-of-mental-prowess), [headband of mental superiority](ref/magic-wondrous/headband-of-mental-superiority), [headband of vast intelligence](ref/magic-wondrous/headband-of-vast-intelligence), [moon circlet](ref/magic-wondrous/moon-circlet)
-Cost: -
+Intended magic item: [headband of alluring charisma](ref/magic-wondrous/headband-of-alluring-charisma), [headband of inspired wisdom](ref/magic-wondrous/headband-of-inspired-wisdom), [headband of mental prowess](ref/magic-wondrous/headband-of-mental-prowess), [headband of mental superiority](ref/magic-wondrous/headband-of-mental-superiority), [headband of vast intelligence](ref/magic-wondrous/headband-of-vast-intelligence), [moon circlet](ref/magic-wondrous/moon-circlet)
 :::

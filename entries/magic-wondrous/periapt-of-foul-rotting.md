@@ -44,6 +44,5 @@ crumbles to dust.
 ### Construction
 
 ::: statblock
-Requirements: [periapt of health](ref/magic-wondrous/periapt-of-health), [periapt of proof against poison](ref/magic-wondrous/periapt-of-proof-against-poison), [periapt of wound closure](ref/magic-wondrous/periapt-of-wound-closure)
-Cost: -
+Intended magic item: [periapt of health](ref/magic-wondrous/periapt-of-health), [periapt of proof against poison](ref/magic-wondrous/periapt-of-proof-against-poison), [periapt of wound closure](ref/magic-wondrous/periapt-of-wound-closure)
 :::

@@ -40,6 +40,5 @@ ready for another victim.
 ### Construction
 
 ::: statblock
-Requirements: [necklace of adaptation](ref/magic-wondrous/necklace-of-adaptation), [necklace of fireballs](ref/magic-wondrous/necklace-of-fireballs), [periapt of health](ref/magic-wondrous/periapt-of-health), [periapt of proof against poison](ref/magic-wondrous/periapt-of-proof-against-poison), [periapt of wound closure](ref/magic-wondrous/periapt-of-wound-closure)
-Cost: -
+Intended magic item: [necklace of adaptation](ref/magic-wondrous/necklace-of-adaptation), [necklace of fireballs](ref/magic-wondrous/necklace-of-fireballs), [periapt of health](ref/magic-wondrous/periapt-of-health), [periapt of proof against poison](ref/magic-wondrous/periapt-of-proof-against-poison), [periapt of wound closure](ref/magic-wondrous/periapt-of-wound-closure)
 :::

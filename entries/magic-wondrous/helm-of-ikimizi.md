@@ -45,6 +45,5 @@ Once it is equipped, the helm of Ikimizi can only be removed by a
 ### Construction
 
 ::: statblock
-Requirements: [helm of comprehend languages and read magic](ref/magic-wondrous/helm-of-comprehend-languages-and-read-magic), [helm of telepathy](ref/magic-wondrous/helm-of-telepathy), [helm of underwater action](ref/magic-wondrous/helm-of-underwater-action)
-Cost: -
+Intended magic item: [helm of comprehend languages and read magic](ref/magic-wondrous/helm-of-comprehend-languages-and-read-magic), [helm of telepathy](ref/magic-wondrous/helm-of-telepathy), [helm of underwater action](ref/magic-wondrous/helm-of-underwater-action)
 :::

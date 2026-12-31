@@ -38,6 +38,5 @@ skill checks until a [remove curse](ref/spell/remove-curse) spell is cast upon t
 ### Construction
 
 ::: statblock
-Requirements: [decanter of endless water](ref/magic-wondrous/decanter-of-endless-water), [efreeti bottle](ref/magic-wondrous/efreeti-bottle), [eversmoking bottle](ref/magic-wondrous/eversmoking-bottle), [iron flask](ref/magic-wondrous/iron-flask)
-Cost: -
+Intended magic item: [decanter of endless water](ref/magic-wondrous/decanter-of-endless-water), [efreeti bottle](ref/magic-wondrous/efreeti-bottle), [eversmoking bottle](ref/magic-wondrous/eversmoking-bottle), [iron flask](ref/magic-wondrous/iron-flask)
 :::

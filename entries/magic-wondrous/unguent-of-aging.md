@@ -38,6 +38,5 @@ objects.
 ### Construction
 
 ::: statblock
-Requirements: [unguent of timelessness](ref/magic-wondrous/unguent-of-timelessness)
-Cost: -
+Intended magic item: [unguent of timelessness](ref/magic-wondrous/unguent-of-timelessness)
 :::

@@ -30,3 +30,5 @@ penalty.
 
 **Drawback:** Slumbering armor's armor check penalty is increased by 1. This increase is applied
 after reductions for armor material and masterwork armor.
+
+See also [Armor Modifications](ref/rule/armor-modifications).

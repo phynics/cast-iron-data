@@ -55,6 +55,5 @@ though if the previous owner returns from the dead before that time, the doll re
 ### Construction
 
 ::: statblock
-Requirements: [anatomy doll](ref/magic-wondrous/anatomy-doll), [ganji doll](ref/magic-fetish/ganji-doll), [hexing doll](ref/magic-wondrous/hexing-doll)
-Cost: -
+Intended magic item: [anatomy doll](ref/magic-wondrous/anatomy-doll), [ganji doll](ref/magic-fetish/ganji-doll), [hexing doll](ref/magic-wondrous/hexing-doll)
 :::

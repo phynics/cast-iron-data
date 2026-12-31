@@ -37,6 +37,5 @@ make a DC 14 Fortitude save each round to negate the damage and end the afflicti
 ### Construction
 
 ::: statblock
-Requirements: any potion
-Cost: -
+Intended magic item: any potion
 :::

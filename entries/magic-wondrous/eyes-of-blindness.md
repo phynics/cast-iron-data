@@ -34,6 +34,5 @@ spell (no saving throw).
 ### Construction
 
 ::: statblock
-Requirements: any glasses or lenses
-Cost: -
+Intended magic item: any glasses or lenses
 :::

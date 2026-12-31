@@ -26,3 +26,5 @@ qualities. Nimble armor's maximum Dexterity bonus is increased by 2, and its arm
 reduced by 1 (minimum 0).
 
 **Drawback:** Nimble armor's armor bonus is reduced by 1.
+
+See also [Armor Modifications](ref/rule/armor-modifications).

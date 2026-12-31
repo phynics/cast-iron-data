@@ -28,4 +28,5 @@ Effect: 1d3 Dex and 1d3 Con damage
 Cure: 2 consecutive saves
 :::
 
-An infected creature who dies rises as a void zombie 2d4 hours later (see below)
+An infected creature who dies rises as a [void zombie](ref/monster/akata) 2d4 hours later (see
+below)

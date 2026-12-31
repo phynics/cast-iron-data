@@ -132,5 +132,4 @@ The runeforge components found in Runeforge are as follows:
 
 ::: statblock
 Requirements: see above
-Cost: -
 :::

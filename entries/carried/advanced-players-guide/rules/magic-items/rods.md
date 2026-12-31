@@ -63,7 +63,7 @@ body = [
     { text = "3,000 gp" },
   ],
   [
-    { text = "24–36" },
+    { text = "34–36" },
     { text = "—" },
     { text = "_Metamagic, intensified, lesser_" },
     { text = "3,000 gp" },

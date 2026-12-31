@@ -54,6 +54,5 @@ creature. If the check fails, the creature cannot be brought back to life by mor
 ### Construction
 
 ::: statblock
-Requirements: [bag of holding (any type)](ref/magic-wondrous/bag-of-holding)
-Cost: -
+Intended magic item: [bag of holding (any type)](ref/magic-wondrous/bag-of-holding)
 :::

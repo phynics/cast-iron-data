@@ -49,6 +49,5 @@ Curse-breaking magic is necessary to remove the hat.
 ### Construction
 
 ::: statblock
-Requirements: [hat of disguise](ref/magic-wondrous/hat-of-disguise)
-Cost: -
+Intended magic item: [hat of disguise](ref/magic-wondrous/hat-of-disguise)
 :::
