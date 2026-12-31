@@ -96,7 +96,7 @@ the summoning spell's type match your alignment.
 |1|Dog\*|-|
 |1|Eagle\*|-|
 |1|Fire beetle\*|-|
-|1|Poisonous frog\*|-|
+|1|Frog, poison\*|-|
 |1|Pony (horse)\*|-|
 |1|Viper (snake)\*|-|
 |2|Ant, giant (worker)\*|-|
