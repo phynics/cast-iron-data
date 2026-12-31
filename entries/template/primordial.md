@@ -14,11 +14,9 @@ page = "19"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template:** acquired, simple
 
 **Challenge rating:** +0 or +1
-
-**Simple:** present
 
 Applying this template to a summoned creature requires the feat
 [Versatile Summon Monster](ref/feat/versatile-summon-monster) or

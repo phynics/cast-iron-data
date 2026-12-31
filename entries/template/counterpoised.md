@@ -14,11 +14,9 @@ page = "33"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template:** acquired, simple
 
 **Challenge rating:** +0 to +1
-
-**Simple:** present
 
 Applying this template to a summoned creature requires the feat
 [Summon Neutral Monster](ref/feat/summon-neutral-monster).

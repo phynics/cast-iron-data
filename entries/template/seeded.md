@@ -16,7 +16,7 @@ kind = "none"
 
 **Challenge rating:** +1
 
-**Inherited:** present
+**Template:** inherited
 
 Though the Great Old One [Xhamen-Dor](ref/monster/great-old-one-xhamen-dor) lies half-dormant where
 its bloated body crashed millennia ago, virtually nothing can prevent it from seeking new hosts to

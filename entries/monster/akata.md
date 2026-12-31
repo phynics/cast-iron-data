@@ -126,7 +126,6 @@ pounds.
 
 ::: statblock
 title = "Void Zombie"
-Acquired: present
 Challenge rating: +1
 :::
 

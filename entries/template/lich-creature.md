@@ -14,11 +14,9 @@ page = "248-249"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template:** acquired, simple
 
 **Challenge rating:** +1
-
-**Simple:** present
 
 While it might not have followed the traditional path to lichdom, which requires a strong aptitude
 for magic, a lich creature's connection to an object allows it to survive as an undead indefinitely,

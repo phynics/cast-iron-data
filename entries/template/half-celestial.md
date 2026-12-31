@@ -14,11 +14,9 @@ page = "169"
 kind = "none"
 +++
 
-**Acquired:** present
+**Template:** acquired or inherited
 
 **Challenge rating:** +1 to +3
-
-**Inherited:** present
 
 Most half-celestials are born of a mortal who loved a good outsider, but powerful holy magic can
 also create one.
