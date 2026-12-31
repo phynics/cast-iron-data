@@ -60,7 +60,9 @@ requirements.
 
 - The spell must be of the correct type (arcane, divine, or psychic).
 
-  - Arcane spellcasters (alchemists, arcanists, bards, bloodragers, investigators, magi, skalds, sorcerers, summoners, witches, wizards) can only create and use scrolls containing arcane spells.
+  - Arcane spellcasters (alchemists, arcanists, bards, bloodragers, investigators, magi, skalds,
+    sorcerers, summoners, witches, wizards) can only create and use scrolls containing arcane
+    spells.
   - Divine spellcasters (antipaladins, clerics, druids, hunters, inquisitors, oracles, paladins,
     rangers, shamans, warpriests) can only create and use scrolls containing divine spells.
   - Psychic spellcasters (mediums, mesmerists, occultists, psychics, spiritualists) can only create
@@ -138,9 +140,11 @@ _Also see: [Random Scrolls (Gamemastery)](ref/rule/random-scrolls)_
 
 **Spontaneous Full Casters:** Sorcerer. From later books: Arcanist, Oracle, Psychic.
 
-**Two-Thirds Casters:** Bard. From later books: Alchemist, Hunter, Inquisitor, Investigator, Magus, Mesmerist,
-Occultist, Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest.
+**Two-Thirds Casters:** Bard. From later books: Alchemist, Hunter, Inquisitor, Investigator, Magus,
+Mesmerist, Occultist, Skald, Spiritualist, Summoner, Unchained Summoner, Warpriest.
 
-**Delayed Casters:** (Caster level is equal to class level - 3) Paladin, Ranger. From later books: Antipaladin.
+**Delayed Casters:** (Caster level is equal to class level - 3) Paladin, Ranger. From later books:
+Antipaladin.
 
-**Note:** The bloodrager and the medium also gain their first 1st-level spells at 4th level, but their caster level is equal to their class level, so the last column does not hold for them.
+**Note:** The bloodrager and the medium also gain their first 1st-level spells at 4th level, but
+their caster level is equal to their class level, so the last column does not hold for them.

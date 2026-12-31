@@ -76,11 +76,11 @@ Characters with the _trapfinding_ ability (like rogues) can disarm magic traps. 
 generally has a DC of 25 + the level of the spell used to create it.
 
 The spells [fire trap](ref/spell/fire-trap), [glyph of warding](ref/spell/glyph-of-warding),
-_symbol_ (any of the symbol spells), and
-[teleportation circle](ref/spell/teleportation-circle) also create traps that a rogue can disarm
-with a successful Disable Device check. [Spike growth](ref/spell/spike-growth) and
-[spike stones](ref/spell/spike-stones), however, create magic hazards against which Disable Device
-checks do not succeed. See the individual spell descriptions for details.
+_symbol_ (any of the symbol spells), and [teleportation circle](ref/spell/teleportation-circle) also
+create traps that a rogue can disarm with a successful Disable Device check.
+[Spike growth](ref/spell/spike-growth) and [spike stones](ref/spell/spike-stones), however, create
+magic hazards against which Disable Device checks do not succeed. See the individual spell
+descriptions for details.
 
 ### Open Locks
 

@@ -134,14 +134,16 @@ fact because they usually are too busy avoiding the large, intimidating half-orc
 **Alignment and Religion:** Forced to live either among brutish orcs or as lonely outcasts in
 civilized lands, most half-orcs are bitter, violent, and reclusive. Evil comes easily to them, but
 they are not evil by nature-rather, most half-orcs are chaotic neutral, having been taught by long
-experience that there's no point doing anything but that which directly benefits themselves. When they bother to worship the gods, they tend to favor deities who promote warfare or individual strength, such as Gorum, Cayden Cailean, Lamashtu, and Rovagug.
-Half-orcs worship the human or orc gods venerated in the area where they were raised. Those who live
-alongside humans most often worship human gods of war, freedom, or destruction. Half-orcs raised in
-orc tribes find themselves most drawn to the gods of blood, fire, and iron-depending more on what
-god the tribe worships rather than the half-orcs' personal preference. Many half-orcs are contrary
-about religion, either ignoring it entirely, or getting deeply involved in it and trying to find
-meaning in a life filled with hate and misunderstanding; even a half-orc divine spellcaster may
-wrestle with doubt and anger about religion and faith.
+experience that there's no point doing anything but that which directly benefits themselves. When
+they bother to worship the gods, they tend to favor deities who promote warfare or individual
+strength, such as Gorum, Cayden Cailean, Lamashtu, and Rovagug. Half-orcs worship the human or orc
+gods venerated in the area where they were raised. Those who live alongside humans most often
+worship human gods of war, freedom, or destruction. Half-orcs raised in orc tribes find themselves
+most drawn to the gods of blood, fire, and iron-depending more on what god the tribe worships rather
+than the half-orcs' personal preference. Many half-orcs are contrary about religion, either ignoring
+it entirely, or getting deeply involved in it and trying to find meaning in a life filled with hate
+and misunderstanding; even a half-orc divine spellcaster may wrestle with doubt and anger about
+religion and faith.
 
 **Adventurers:** Staunchly independent, many half-orcs take to lives of adventure out of necessity,
 seeking to escape their painful pasts or improve their lot through force of arms. Others, more

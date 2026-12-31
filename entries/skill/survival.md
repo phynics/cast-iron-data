@@ -153,7 +153,9 @@ areas with a current).
 ### Making a Fire
 
 **Sources:** Heroes of the Wild pg 8\
-It is possible to make a fire even without [flint and steel](ref/eq-misc/flint-and-steel) or other fire-making tools. Finding suitable materials to start a fire requires 10 minutes of effort and a successful DC 20 Survival check.
+It is possible to make a fire even without [flint and steel](ref/eq-misc/flint-and-steel) or other
+fire-making tools. Finding suitable materials to start a fire requires 10 minutes of effort and a
+successful DC 20 Survival check.
 
 ### Building Makeshift Tools and Structures
 

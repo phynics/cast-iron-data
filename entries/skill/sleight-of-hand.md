@@ -60,7 +60,8 @@ you achieved when you tried to grab the item. An opponent who succeeds on this c
 attempt, regardless of whether you got the item. You cannot use this skill to take an object from
 another creature during combat if the creature is aware of your presence.
 
-To take an object in combat, use the [steal](ref/rule/steal) combat maneuver (_Advanced Player's Guide_).
+To take an object in combat, use the [steal](ref/rule/steal) combat maneuver (_Advanced Player's
+Guide_).
 
 You can also use Sleight of Hand to entertain an audience as though you were using the
 [Perform](ref/skill/perform-any) skill. In such a case, your "act" encompasses elements of
