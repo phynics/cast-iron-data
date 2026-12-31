@@ -17,7 +17,7 @@ category = "Magic"
 +++
 
 **Flavor:** Few understand the medium's willingness to harbor powerful spirits, but even if you
-aren't one of these talented few, you've always identified with their abilities. you've always felt
+aren't one of these talented few, you've always identified with their abilities. You've always felt
 that you were not alone in this world and that a mysterious guiding spirit watches over you with
 singular focus. You may have briefly glimpsed this strange spirit - or maybe you simply feel its
 presence in times of need.
