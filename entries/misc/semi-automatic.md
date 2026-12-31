@@ -14,8 +14,6 @@ page = "20"
 kind = "none"
 +++
 
-Some weapons have special features in addition to those noted in their descriptions.
-
 **Semi-Automatic:** A semi-automatic weapon normally fires one shot as an attack. However, the user
 can take a full-attack action to fire twice, as if using the [Rapid Shot](ref/feat/rapid-shot) feat
 (including taking a -2 penalty on all attacks). If the wielder has the Rapid Shot feat, she can use

@@ -31,7 +31,7 @@ Weight: 12 lbs.
 Alaznist's Hateful Ranseur is a +3 [keen](ref/magic-enh/keen)
 [spell-storing](ref/magic-enh/spell-storing) [wounding](ref/magic-enh/wounding)
 [adamantine](ref/eq-material/adamantine) [ranseur](ref/eq-weapon/ranseur) that bears a charred human
-skull - a representation of Runelord Alderpash - impaled upon its blade, though this does not impede
+skull - a representation of Runelord Alderpash's - impaled upon its blade, though this does not impede
 its use as a weapon. The ranseur grants the wielder a +2 luck bonus on attacks, saves, and ability
 and skill checks. On a critical hit, Alaznist's Hateful Ranseur deals 1d4 points of damage to the
 target's Charisma, Intelligence, or Wisdom - whichever score is the highest. The weapon tirelessly
