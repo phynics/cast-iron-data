@@ -27,4 +27,6 @@ You can create construct creatures like golems.\
 construct takes one day for each 1,000 gp in its market price. To create a construct, you must use
 up raw materials costing half of its base price, plus the full cost of the basic body created for
 the construct. Each construct has a special section that summarizes its costs and other
-prerequisites. A newly created construct has average hit points for its Hit Dice.
+prerequisites. A newly created construct has average hit points for its Hit Dice.\
+A construct with an Intelligence score has the feats and skill ranks its creator chooses when it is
+created; this choice cannot later be changed (_Construct Handbook_ 7).

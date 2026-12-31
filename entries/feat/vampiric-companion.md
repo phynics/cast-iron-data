@@ -43,6 +43,13 @@ vampire you are.
 > transforms with you and follows you; its transformation ends when yours does. The creature can
 > climb as if using the spider climb vampire ability, even if its anatomy is not suitable for
 > climbing (such as a [horse](ref/monster/horse)).
+>
+> **Vetala:** The creature may use malevolence and possession as if it were a vetala, but by touch
+> and only affecting creatures or corpses that are the same type of creature as the animal companion
+> or familiar (such as bear, horse, or snake). If reduced to 0 hit points in combat, the creature is
+> helpless and its fast healing ceases to function for 1 hour (additional damage or desecration has
+> no effect); after 1 hour it regains 1 hit point and is no longer helpless, and its fast healing
+> resumes. It can be permanently destroyed as if it were a vetala.
 
 **Special:** If your animal companion or familiar is destroyed, dismissed, or lost, you can apply
 the effects of this feat to the replacement creature. If you are destroyed, the creature retains its

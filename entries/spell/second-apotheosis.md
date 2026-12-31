@@ -29,6 +29,10 @@ summary = { text = "Sacrifice a relative to become partly fiendish. Unlocks the 
 
 ### Effect
 
+Different rituals exist for all forms of fiends, from demons to devils, kytons to oni, and divs to
+qlippoth. The mechanics for each ritual are similar, but once a character begins the transformation
+into a specific type of fiend, the next three steps must all build upon that fiendish race.
+
 Preparation for the second apotheosis requires many more months of debased acts and vile plots, but
 at some point during this second year, the caster must contact her chosen fiendish patron, via
 either [commune](ref/spell/commune) or [contact other plane](ref/spell/contact-other-plane). A

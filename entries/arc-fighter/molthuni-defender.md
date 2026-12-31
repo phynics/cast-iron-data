@@ -27,6 +27,10 @@ trades = [
 ]
 +++
 
+The following archetypes represent members of seven such armor traditions that originate with
+specific groups, but have since become common enough that characters can take them without being
+members of the associated organizations.
+
 Molthuni defenders occupy and protect contested territory in their war against Nirmathas. These
 heavily armored soldiers don't train for maneuverability, but rather for immovability. Taking
 advantage of their weighty armor, Molthuni defenders can hold back an onslaught of enemies intent on

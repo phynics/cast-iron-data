@@ -41,3 +41,6 @@ Ability Scores: Dex +2, Con +2
 
 Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
 ([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).
+
+A Small [paladin](ref/class/paladin) can select a capybara, eohippus, reindeer, or wolfdog as a
+bonded mount.

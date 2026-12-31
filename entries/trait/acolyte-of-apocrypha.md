@@ -24,6 +24,9 @@ deity despite that deity not offering the associated domain - these exceptions a
 asterisk (\*), and you gain domain powers and domain spells from the associated domain as usual,
 even though your deity normally doesn't grant access to that domain.
 
+An NPC does not need this trait to use one of these subdomains, provided the NPC has a background
+that explains how they came in contact with the apocryphal information.
+
 When selecting a subdomain associated with two domains, a priest can choose only a subdomain that
 modifies a domain to which he has access.
 

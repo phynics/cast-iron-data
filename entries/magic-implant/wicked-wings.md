@@ -38,6 +38,17 @@ until the ability damage heals. The recipient gains a fly speed equal to its nor
 average maneuverability. In addition, when not flying a creature with wicked wings is considered to
 have [Deflect Arrows](ref/feat/deflect-arrows) as a bonus feat.
 
+Demonic implants are living tissue grafts that replace part of a creature's natural physiology. They
+are treated as wondrous items for the purposes of their construction and use. All demonic implants
+require a willing host to attach them to; attempts to attach a demonic implant to an unwilling host
+automatically fail. Successfully attached demonic implants impart a negative level to a lawful or
+good recipient, and the number of negative levels imparted stacks with each new implant. These
+negative levels remain as long as the implant remains attached or (in the case of demon blood) until
+the effects wear off. They never become permanent, but cannot be overcome in any way while the
+implant is in effect. Implants must be physically excised to be removed. Removal deals 1d6 points of
+Constitution damage, and could have other effects as well (such as deafness or blindness), as
+determined by the GM.
+
 ### Construction
 
 ::: statblock

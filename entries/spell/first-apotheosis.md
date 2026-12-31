@@ -30,6 +30,10 @@ the first apotheosis again.
 
 ### Effect
 
+Different rituals exist for all forms of fiends, from demons to devils, kytons to oni, and divs to
+qlippoth. The mechanics for each ritual are similar, but once a character begins the transformation
+into a specific type of fiend, the next three steps must all build upon that fiendish race.
+
 The first ritual is the simplest and requires nothing more than for the caster's alignment to become
 lawful evil, neutral evil, or chaotic evil (depending on the type of fiend the user wishes to
 transform into). To prepare for this ritual, the caster must undertake acts of a vile and

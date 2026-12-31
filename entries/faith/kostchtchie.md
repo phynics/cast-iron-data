@@ -43,8 +43,11 @@ kind = "none"
 ## Demonic/Fiendish Obedience
 
 > Spill the blood of a living creature onto snow-covered ground; the creature must remain alive
-> during the entire obedience, and must die within a minute of the obedience's end. Gain a +4 bonus
-> on all saving throws against cold.
+> during the entire obedience, and must die within a minute of the obedience's end. If no suitable
+> creature is available for this sacred blood spilling, you can instead spend an hour contorting
+> your body into painful forms; over time, this will cause your body to become permanently deformed
+> (and might result in long-lasting penalties at the GM's discretion). Gain a +4 profane bonus on
+> all saving throws against cold.
 
 ### Boons: [Demonic Obedience](ref/feat/demonic-obedience)
 

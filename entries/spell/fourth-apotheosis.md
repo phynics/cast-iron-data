@@ -30,6 +30,10 @@ summary = { text = "Ritual: a sacrifice turns you into a true fiend. Needs the t
 
 ### Effect
 
+Different rituals exist for all forms of fiends, from demons to devils, kytons to oni, and divs to
+qlippoth. The mechanics for each ritual are similar, but once a character begins the transformation
+into a specific type of fiend, the next three steps must all build upon that fiendish race.
+
 For those who wish to go further than merely becoming a half-fiend, a fourth ritual exists. The
 primary caster's fiendish lord grants no vision or advice to begin this ritual - the primary caster
 must take it upon herself to honor her patron in a manner appropriate to that fiend's interests and

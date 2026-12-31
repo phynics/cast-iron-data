@@ -13,6 +13,7 @@ school = "transmutation"
 subschools = ["polymorph"]
 levels = [
   { class = "Arcanist", level = 4 },
+  { class = "Bloodrager", level = 4 },
   { class = "Cleric", level = 4 },
   { class = "Druid", level = 4 },
   { class = "Hunter", level = 4 },
@@ -39,7 +40,7 @@ summary = { text = "Target gets a bull's head, a gore attack and Int 2. Undead a
 ::: statblock
 title = "Spell statistics"
 School: transmutation
-Level: 4: Arcanist, Cleric, Druid, Hunter, Oracle, Red Mantis Assassin, Sorcerer, Summoner, Warpriest, Witch, Wizard
+Level: 4: Arcanist, Bloodrager, Cleric, Druid, Hunter, Oracle, Red Mantis Assassin, Sorcerer, Summoner, Warpriest, Witch, Wizard
 Casting time: 1 standard action
 Components: V, M/DF (powdered bull's horn)
 Range: touch

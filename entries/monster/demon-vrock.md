@@ -2,13 +2,16 @@
 id = "ref/monster/demon-vrock"
 kind = "creature"
 title = "Vrock (Demon)"
-source_ids = ["bestiary"]
+source_ids = ["bestiary", "demons-revisited"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "demon_vrock", path = "json/monsters29.json" },
 ]
 [[sources]]
 publication = "bestiary"
 page = "69"
+[[sources]]
+publication = "demons-revisited"
+page = "62"
 
 [fields]
 kind = "creature"
@@ -129,5 +132,31 @@ husk.
 A typical vrock stands 8 feet tall and weighs 400 pounds. Vrocks generally form from the evil souls
 of hateful and wrathful mortals, particularly those who were career criminals, mercenaries, or
 assassins.
+
+### Demonic Sporulation
+
+As vrocks grow in power by advancing Hit Dice or gaining class levels, the color and nature of the
+spores that infest their bodies can change. Each of the following variant spore attacks replaces the
+vrock's existing spores, but does not otherwise increase the vrock's CR - the CR listed for each
+variant simply lists the minimum CR required before the vrock can gain the variant in question.
+Other variants not listed here could also exist.
+
+**Ebon Spores (CR 11):** These spores quickly slither along the victim's body, seeking out eyes and
+ears and lips in an attempt to grow over these parts of the body. Each round for 10 rounds, the
+victim must make a Fortitude save (same DC as the vrock's dance of ruin ability) or lose the ability
+to speak, go blind, or go deaf (determine effect randomly). After 10 rounds, all conditions caused
+by these spores end.
+
+**Pallid Spores (CR 15):** A vrock can only release pallid spores once every 5 rounds. Each round
+these pale gray spores grow, the victim must make a Will save (same DC as the vrock's dance of ruin
+ability) to avoid becoming dominated by the vrock, as if by
+_[dominate monster](ref/spell/dominate-monster)._ This effect ends once the spores cease growing in
+10 rounds.
+
+**Scarlet Spores (CR 18):** The vrock can only release its spores once every minute. Scarlet spores
+take root in the victim's pores and leech willpower and personality away, inflicting 1 point of
+ability drain from Charisma and Wisdom each round for 10 rounds before sloughing off and causing 1d4
+points of Constitution drain (this final effect can be avoided entirely if the spore effect is ended
+early).
 
 **Family:** [Demon](ref/family/demon)

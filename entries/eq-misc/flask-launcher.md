@@ -46,3 +46,7 @@ Trigger: touch
 Reset: manual
 Effect: Atk +5 ranged touch (effects vary by payload)
 :::
+
+By doubling the price of a mobile trap, the creator can increase its Perception DC, Disable Device
+DC, or attack bonus by 5, or increase its Reflex save DC by 3. Portable traps can be set up in 10
+minutes with a successful DC 15 Craft (traps) or DC 17 Disable Device check.

@@ -24,3 +24,7 @@ their significance.\
 creature one of the impossible questions you ponder when meditating. If the creature fails its
 check, you choose whether it loses its next action or you gain a +2 bonus on all damage rolls you
 make against that creature for 1 round.
+
+Since this feat involves a gnome using their innate flair for conversation, magical effects which
+temporarily improve Bluff checks, such as [glibness](ref/spell/glibness), cannot modify its checks.
+Its effects are mind-affecting and language-dependent.

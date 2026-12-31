@@ -51,3 +51,6 @@ Special Attacks: poison (same as above, but damage becomes 1d2 Str and cure is n
 
 Instead of this benefit, you can choose to increase the companion's Dexterity and Constitution by 2
 ([animal choices](ref/sidekick/animal-companion#sec-animal-choices)).
+
+A [ranger](ref/class/ranger) can select a reef snake as an animal companion. If the campaign takes
+place in an aquatic environment, the ranger can choose an armorfish or reef snake.

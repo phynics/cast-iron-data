@@ -52,3 +52,7 @@ a +4 circumstance bonus on Will saving throws against fear effects.
 **Five-Item Benefit:** When wearing and wielding all five pieces of this set, once per day as an
 immediate action you can maximize the effects of a single healing effect targeting you, treating all
 dice rolled as part of the effect as though they had rolled the maximum possible value.
+
+Set bonuses are cumulative; for example, a character who wears four pieces of a set gains the listed
+benefits for having two, three, and four of the items. If a set modifies a class feature or ability,
+the wearer must have this class feature or ability to gain this benefit.

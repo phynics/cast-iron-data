@@ -30,3 +30,7 @@ checks. A trained crier usually has a +5 bonus on propaganda checks. A skilled c
 checks. If they are available, multiple criers can be hired to spread a single rumor; they attempt a
 single propaganda check together and gain a +1 bonus for every doubling of their numbers (+1 for
 two, +2 for four, +3 for eight, +4 for 16, or a maximum of +5 for 32 criers).
+
+Most hirelings charge double, triple, or even as high as 10 times their normal price to hide the
+identity of their employer or if they feel they are putting themselves at risk socially by working
+for a particular client.

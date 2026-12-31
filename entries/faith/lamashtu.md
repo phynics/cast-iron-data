@@ -148,11 +148,20 @@ kind = "none"
 
 ## Demonic/Fiendish Obedience
 
-> _[Demonic Obedience](ref/feat/demonic-obedience) and
-> [Fiendish Obedience](ref/feat/fiendish-obedience) have the same obedience:_\
+> _[Demonic Obedience](ref/feat/demonic-obedience):_\
 > Engage in a tryst with the sincere intention of being impregnated or impregnating your partner, or
 > sacrifice a creature that has been alive for no more than a week. Gain a +4 profane bonus on saves
 > against insanity, confusion, and polymorph effects.
+>
+> _[Fiendish Obedience](ref/feat/fiendish-obedience) (Book of the Damned pg 66):_\
+> Sacrifice an unwilling living creature in the name of Lamashtu. Draw the process out to inspire
+> maximum terror and suffering in your victim. The death blow you deal should be savage and
+> destructive - do not grant your sacrifice a clean death. Once the creature is dead, remove one of
+> its bones and sharpen it to a point. Use the bone to cut yourself deeply enough to leave a scar.
+> Leave the sacrificed creature's mutilated form in the open where scavengers may devour it or
+> travelers may see it and know of Lamashtu's power. Alternatively, engage in a tryst with the
+> sincere intention of being impregnated or impregnating your partner. Gain a +1 natural armor bonus
+> to your AC.
 >
 > ### Boons: Evangelist or Demonic Obedience
 >

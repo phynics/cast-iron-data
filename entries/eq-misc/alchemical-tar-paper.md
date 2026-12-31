@@ -33,3 +33,7 @@ rounds. A creature that succeeds at a DC 10 Perception check notices the tar pap
 stepping on it. Alchemical tar paper cannot be reused.
 
 This can be crafted with a DC 20 Craft (traps) check.
+
+By doubling the price of a mobile trap, the creator can increase its Perception DC, Disable Device
+DC, or attack bonus by 5, or increase its Reflex save DC by 3. Portable traps can be set up in 10
+minutes with a successful DC 15 Craft (traps) or DC 17 Disable Device check.

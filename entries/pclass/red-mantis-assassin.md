@@ -101,6 +101,14 @@ list. At 8th level, she adds [clairaudience/clairvoyance](ref/spell/clairaudienc
 [dimension door](ref/spell/dimension-door) and [modify memory](ref/spell/modify-memory) to her spell
 list.
 
+The spells that Adventurer's Guide gives for the Red Mantis are also available to Red Mantis
+assassins, being as they are illusion or transmutation spells on the sorcerer/wizard spell lists,
+such as [bone flense](ref/spell/bone-flense), [crimson breath](ref/spell/crimson-breath),
+[mark of blood](ref/spell/mark-of-blood), [mirror mantis](ref/spell/mirror-mantis), and
+[sawtooth terrain](ref/spell/sawtooth-terrain).
+[Sarzari shadow memory](ref/spell/sarzari-shadow-memory) is of too high a level for a Red Mantis
+assassin to learn.
+
 **Sneak Attack (Ex):** This functions as the [rogue](ref/class/rogue) ability of the same name. The
 extra damage dealt is +1d6 at 1st level and increases by 1d6 every 3rd level thereafter. If the Red
 Mantis assassin gets a sneak attack bonus from another source, the damage bonuses stack.

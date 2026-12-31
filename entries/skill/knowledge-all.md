@@ -49,7 +49,11 @@ specialties. Below are listed typical fields of study.
 - [Religion:](ref/skill/knowledge-religion) gods and goddesses, mythic history, ecclesiastic
   tradition, holy symbols; [undead](ref/type/undead)
 
-Later books add fields: Arcana covers arcane and psychic spellcasting and metamagic feats, Local covers classes that do not grant spells and feats that are not teamwork or metamagic feats, Nature covers classes with access to the druid or ranger spell list, Nobility covers teamwork feats, and Religion covers classes that grant divine spells (_Spymaster's Handbook_, see below). Robots fall under Engineering (_Technology Guide_).
+Later books add fields: Arcana covers arcane and psychic spellcasting and metamagic feats, Local
+covers classes that do not grant spells and feats that are not teamwork or metamagic feats, Nature
+covers classes with access to the druid or ranger spell list, Nobility covers teamwork feats, and
+Religion covers classes that grant divine spells (_Spymaster's Handbook_, see below). Robots fall
+under Engineering (_Technology Guide_).
 
 ### Check
 

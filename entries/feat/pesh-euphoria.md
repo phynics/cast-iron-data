@@ -30,3 +30,7 @@ The calming effects of pesh make you difficult to disturb.\
 bonus on saves against emotion and fear effects. Once per day, if you fail a saving throw against an
 emotion or fear effect while you are under the initial effect of pesh, you can attempt another
 saving throw 1 round later at the same DC.
+
+A character who does not have the [Sahir-Afiyun](ref/feat/sahir-afiyun) feat must be addicted to
+[pesh](ref/drug/pesh) in order to acquire and use this feat. If the character recovers from his
+addiction, he loses access to this feat.

@@ -16,4 +16,3 @@ kind = "none"
 
 **Rounding:** Occasionally the rules ask you to round a result or value. Unless otherwise stated,
 always round down. For example, if you are asked to take half of 7, the result would be 3.
-

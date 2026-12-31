@@ -80,3 +80,5 @@ the bird deals 2d4 points of damage instead of 1d4 with its bite and gains a ×4
 when making the attack. If the bird hits, the target is [staggered](ref/misc/staggered) for 1 round.
 
 This ability replaces the combat style feat the ranger gains at 6th level.
+
+A falconer ranger can select a [falcon](ref/companion/falcon) companion instead of a bird companion.

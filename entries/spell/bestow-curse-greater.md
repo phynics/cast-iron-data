@@ -61,7 +61,8 @@ You place a curse on the subject. Choose one of the following.
   of 1).
 - -8 penalty on attack rolls, saves, ability checks, and skill checks.
 - Each turn, the target has a 25% chance to act normally; otherwise, it takes no actions.
-- Bestow one of the curses or variants in this article.
+- Bestow one of the [curses](ref/rule/cruel-curses) or
+  [variants](ref/rule/alternate-bestow-curse-effects) in this article.
 - Bestow [curse of the ages](ref/curse/curse-of-the-ages) or
   [unluck](ref/carried/core-rulebook/rules/glossary/special-abilities/curses/unluck).
 

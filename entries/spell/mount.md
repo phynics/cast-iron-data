@@ -52,5 +52,6 @@ Effect: one mount
 Subschool: summoning
 :::
 
-You summon a [horse](ref/monster/horse) or a [pony](ref/monster/horse-pony) (your choice) to serve you as a mount. The steed serves willingly
-and well. The mount comes with a bit and bridle and a riding saddle.
+You summon a [horse](ref/monster/horse) or a [pony](ref/monster/horse-pony) (your choice) to serve
+you as a mount. The steed serves willingly and well. The mount comes with a bit and bridle and a
+riding saddle.

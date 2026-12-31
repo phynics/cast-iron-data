@@ -34,6 +34,8 @@ a firearm that has this sight can choose to spend a full-round action to either 
 creature within line of sight or make a single shot that ignores the invisibility of a creature that
 she knows is in the area.
 
+A firearm can have only one sight attached to it at a time.
+
 ### Construction
 
 ::: statblock

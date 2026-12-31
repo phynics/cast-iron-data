@@ -22,3 +22,6 @@ You can use your rage ability more than normal.\
 **Prerequisites:** Rage class feature.\
 **Benefit:** You can rage for 6 additional rounds per day.\
 **Special:** You can gain Extra Rage multiple times. Its effects stack.
+
+If you have levels in multiple classes that have this ability (or abilities that are considered as
+it for feat purposes), the extra uses form a single pool that applies to all of them together.

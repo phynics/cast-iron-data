@@ -35,11 +35,19 @@ kind = "none"
 
 ## Deific/Fiendish Obedience
 
+> _[Deific Obedience](ref/feat/deific-obedience):_\
 > Spend an hour meditating on something you've learned and whispering hypotheses and possibilities
 > based upon that fact. Additionally, once per week, you must perform an act you've never done
 > before and that society holds as taboo - usually involving eating or drinking something unsavory.
 > You can attempt a saving throw to disbelieve any illusion you come within 10 feet of, and you gain
 > a +4 bonus on Will saving throws to disbelieve illusions.
+>
+> _[Fiendish Obedience](ref/feat/fiendish-obedience) (Book of the Damned pg 52):_\
+> Wrap each of your bare arms with three dried and preserved snakeskins, representing your
+> submission to the hellish embrace of Geryon's coils. Then, ritually recount the events of the
+> previous day, but interweave them with subtle and profane lies about your actions, a companion's
+> motivation, or your group's goals. Gain a +4 profane bonus on saving throws to disbelieve
+> illusions.
 
 ### Boons: [Deific Obedience](ref/feat/deific-obedience)
 

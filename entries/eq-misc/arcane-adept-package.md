@@ -50,3 +50,6 @@ a masterwork melee weapon.
 [trail rations](ref/eq-misc/trail-rations) (5 days), [waterskin](ref/eq-misc/waterskin), 3 gp.
 
 **Total Weight:** 45 lbs. (28-3/4 lbs. for a Small character).
+
+The items in each equipment package are fixed, with substitutions permitted only at the GM's
+discretion.

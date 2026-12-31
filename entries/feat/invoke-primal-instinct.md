@@ -27,3 +27,7 @@ choice applies to all affected creatures). If you choose fear, the targets are
 [frightened](ref/misc/frightened) for 1 round per druid level. If you choose contempt, the targets
 consider you harmless for 1 minute, ignoring you unless you attack them or take a threatening
 action.
+
+Since this feat involves a gnome using their innate flair for conversation, magical effects which
+temporarily improve Bluff checks, such as [glibness](ref/spell/glibness), cannot modify its checks.
+Its effects are mind-affecting and language-dependent.

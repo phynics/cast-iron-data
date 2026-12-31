@@ -117,10 +117,10 @@ Fortitude save or take 1d6 points of Charisma damage. Whether or not the save is
 creature cannot be affected again by the same hollow serpent's desiccation aura for 24 hours. The
 save DC is Charisma-based.
 
-**Life-Draining Coils (Su)** A hollow serpent seethes with negative energy capable of draining the
-life force of creatures trapped within its coils. While holding such victims, the hollow serpent's
-constrict ability bestows one negative level per round. The hollow serpent also gains 5 temporary
-hit points for each negative level it bestows.
+**Life-Draining Coils (Su)** A hollow serpent seethes with negative energy capable of sapping the
+life force of creatures trapped within its coils. Every time a creature takes constriction damage
+from a hollow serpent, it gains one negative level. The hollow serpent also gains 5 temporary hit
+points for each negative level it bestows.
 
 **Lifesense (Su)** A hollow serpent notices and locates living creatures within 60 feet, just as if
 it possessed the [blindsight](ref/rule/blindsight-and-blindsense) ability.

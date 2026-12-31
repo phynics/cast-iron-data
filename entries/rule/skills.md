@@ -14,7 +14,9 @@ page = "86"
 kind = "none"
 +++
 
-Skills represent some of the most basic and yet most fundamental abilities your character possesses. As your character advances in level, he can gain new skills and improve his existing skills dramatically.
+Skills represent some of the most basic and yet most fundamental abilities your character possesses.
+As your character advances in level, he can gain new skills and improve his existing skills
+dramatically.
 
 Each level, your character gains a number of skill ranks dependent upon your class plus your
 Intelligence modifier. Investing a rank in a skill represents a measure of training in that skill.
@@ -28,9 +30,8 @@ number of skill ranks you gain when taking a level in one of the base classes is
 
 Humans gain 1 additional skill rank per class level. Characters who take a level in a favored class
 have the [option](ref/rule/favored-class) of gaining 1 additional skill rank or an additional hit
-point. If you select a level in a new class, all of its class
-skills are automatically added to your list of class skills, and you gain a +3 bonus on these skills
-if you have ranks in them.
+point. If you select a level in a new class, all of its class skills are automatically added to your
+list of class skills, and you gain a +3 bonus on these skills if you have ranks in them.
 
 ### Table 4-1: Skill Ranks
 

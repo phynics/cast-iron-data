@@ -65,7 +65,7 @@ The Souldrinker's class skills are [Bluff](ref/skill/bluff) (Cha), [Diplomacy](r
 The following are features of this prestige class.
 
 **Weapon and Armor Proficiency:** A souldrinker gains proficiency with the favored weapon of her
-daemonic patron.
+daemonic patron, but with no other weapon or armor.
 
 **Spells per Day/Spells Known:** At the indicated levels, a souldrinker gains new spells per day as
 if she had also gained a level in a spellcasting class she belonged to before adding the prestige

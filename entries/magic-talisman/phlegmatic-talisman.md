@@ -65,3 +65,8 @@ Visperthul to the Inferno Gate (see area Q16).
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [planar binding](ref/spell/planar-binding), [protection from evil](ref/spell/protection-from-evil) or [protection from law](ref/spell/protection-from-law), must know the true name of the devil to be conjured and bound
 Cost: 48,000 gp
 :::
+
+As an additional prerequisite to the creation of any type of devil talisman, the creator must
+herself summon a devil and bargain with it for it to be bound within the talisman. A devil summoned
+via [planar binding](ref/spell/planar-binding) that a summoner attempts to coerce into being bound
+within a devil talisman gains a +10 bonus on its opposed Charisma check.

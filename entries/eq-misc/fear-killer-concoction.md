@@ -30,3 +30,7 @@ A favorite of Ustalavic alchemists, this pale sludge hampers your fear response,
 alchemical bonus on your saves against fear effects. The concoction's necrotic components dull
 healing, however, causing you to regain 2 fewer hit points from healing effects (to a minimum of 1
 point of healing per effect).
+
+All [concoctions](ref/rule/concoctions) last for 1 hour, even if their benefits are expended before
+then. Drinking a second concoction before this duration expires causes unpredictable effects: roll
+on the Concoction Miscibility Table. They have a Craft DC of 15.

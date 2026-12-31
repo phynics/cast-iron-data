@@ -220,6 +220,24 @@ Dexterity and Constitution by 2.
 
 ### Archetypes
 
+You can typically apply these archetypes to animal companions, cavalier mounts, and paladin bonded
+mounts. If a particular animal companion alters, replaces, or simply doesn't have the appropriate
+feature, you can't apply the animal companion archetype to that animal companion. A cavalier or
+samurai mount can take animal companion archetypes that replace share spells by replacing the
+mount's Light Armor Proficiency feat and its master's ability to ignore the armor check penalty on
+Ride checks, but only if the master didn't alter or replace those abilities with an archetype.
+Animal companions with more than one natural attack and only primary natural attacks can't take a
+companion archetype that trades out Multiattack. Where levels are referenced in archetype
+descriptions, they refer to the class level of the companion's master in whichever class grants the
+companion as a class feature.
+
+Animal companions that have the aquatic special quality cannot survive on land unless they also have
+the amphibious quality - as such, these animal companions make poor choices for land-based
+campaigns.
+
+Plant companions are typically suitable only for specific archetypes, such as the treesinger druid
+archetype, but with the GM's permission, any druid could select a plant companion.
+
 **Aberrant Companion**
 
 **Class:** companion

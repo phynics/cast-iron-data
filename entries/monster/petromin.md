@@ -105,3 +105,5 @@ Petromins have control over this natural light, which allows them to attract the
 which they feed. A petromin measures 30 inches in length (including a 6-inch-long tail) and weighs 5
 pounds. A spellcaster can select a petromin as a familiar, and the master gains a +3 bonus on
 Stealth checks as a special ability.
+
+A kasatha druid can take this animal as an animal companion or use its form for wild shape.

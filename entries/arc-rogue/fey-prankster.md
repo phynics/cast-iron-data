@@ -38,6 +38,9 @@ trades = [
 ]
 +++
 
+These archetypes are typically only taken by [gathlains](ref/race/gathlain), but members of other
+races, with the GM's permission, can take them as well.
+
 Fey pranksters specialize in tricking others to teach a lesson or for their own entertainment.
 
 ## Treacherous Plants (Sp) {#treacherous-plants}

@@ -22,3 +22,6 @@ You can use your bardic performance ability more often than normal.\
 **Prerequisites:** Bardic performance class feature.\
 **Benefit:** You can use bardic performance for 6 additional rounds per day.\
 **Special:** You can gain Extra Performance multiple times. Its effects stack.
+
+If you have levels in multiple classes that have this ability (or abilities that are considered as
+it for feat purposes), the extra uses form a single pool that applies to all of them together.

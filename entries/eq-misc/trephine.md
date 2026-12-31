@@ -33,3 +33,7 @@ brain trauma inflicted by the debilitating blow called shot. If the user fails t
 subject still takes 5 points of piercing damage. If the user fails the check by 5 or more, the
 subject instead takes 10 points of piercing damage and 1 point of damage each to its Intelligence,
 Wisdom, and Charisma scores.
+
+Engaging in torture is ultimately nothing more than a sadistic means to control another person. Each
+act of torture shifts the torturer's alignment one step toward evil, and it counts as a willful evil
+act for the purpose of effects like [atonement](ref/spell/atonement).

@@ -118,6 +118,10 @@ is. It can also, as a standard action, cause pain to a mark bearer that deals 6d
 with no saving throw. An advodaza can mark multiple creatures, up to a number equal to its Hit Dice
 (typically 18).
 
+An advodaza's mark cannot be removed physically, but a [dispel magic](ref/spell/dispel-magic) or
+[erase](ref/spell/erase) spell that succeeds on a dispel check or caster level check of DC 30
+removes the effect.
+
 **False Divinity (Su)** Each advodaza chooses one cleric [domain](ref/ability/domains) and gains the
 domain spells (5th level and lower) of that domain as
 [spell-like abilities](ref/umr/spell-like-abilities). Each of these abilities can be used 3 times

@@ -56,3 +56,7 @@ check, you may consult with your ancestors and make another attempt. The insight
 checks increases to +6 at caster level 7th and +8 at caster level 11th. You may consult with the
 spirits for this purpose as often as you like while the spell remains in effect. Only you can hear
 the spirits speak to you.
+
+Normally, only dwarves may learn or prepare this spell, though spellcasters of other races with
+strong ties to their ancestors, or special individuals who greatly honor dwarven ancestors, may
+sometimes be granted the ability to call upon these magics.

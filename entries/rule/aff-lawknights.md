@@ -30,6 +30,22 @@ lawful faiths; lawful governments\
 **Rivals:** varies by order\
 **Also See:** [Hellknights (faction)](ref/rule/f-lawknights)
 
+### Earning Affiliation
+
+Those who revel in chaos, flaunt their lawlessness, or otherwise seek to undermine governments or
+established order often find themselves not only barred from affiliation but actively pursued and
+hunted by Hellknights eager to punish such miscreants.
+
+**Example Affiliation Encounter:** Just as those who seek to become actual Hellknights or signifers
+must pass the Test, in which the initiate defeats a powerful devil before a Hellknight witness, so
+too can those who seek affiliation with a Hellknight order undertake a similar test. It is not
+enough to merely defeat a single devil with more Hit Dice than oneself for a nonmember to earn the
+respect of a Hellknight's order, though. In addition to defeating such a devil while under
+observation, a character must also demonstrate her adherence to that order's virtues. Typically,
+this requirement can be met by handing over a criminal or law-breaker whose crimes are among those
+the order in question seeks to punish. Most Hellknight orders maintain relatively extensive lists of
+bounties, so those who seek affiliation can focus their hunt on known criminals.
+
 ### Associated Concepts
 
 **Prestige Classes:** [Hellknight](ref/pclass/hellknight),

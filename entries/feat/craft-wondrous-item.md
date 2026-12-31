@@ -25,5 +25,5 @@ day for each 1,000 gp in its price. To create a wondrous item, you must use up r
 half of its base price. See the [magic item creation rules](ref/rule/magic-item-creation) for more
 information.
 
-You can also mend a broken or destroyed wondrous item if it is one that you could make. Doing so costs half the
-raw materials and half the time it would take to craft that item.
+You can also mend a broken or destroyed wondrous item if it is one that you could make. Doing so
+costs half the raw materials and half the time it would take to craft that item.

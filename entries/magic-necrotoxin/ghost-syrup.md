@@ -39,9 +39,17 @@ restored only through a [limited wish](ref/spell/limited-wish), [miracle](ref/sp
 [remove curse](ref/spell/remove-curse), or [wish](ref/spell/wish) spell; **Cure** 2 consecutive
 saves
 
+The DC of the Craft (alchemy) check to brew a necrotoxin is 5 higher than the poison's Fortitude DC
+due to the temperamental process of its creation.
+
 ### Construction
 
 ::: statblock
 Requirements: [Craft Wondrous Item](ref/feat/craft-wondrous-item), [ethereal jaunt](ref/spell/ethereal-jaunt), creator must have 13 ranks in Craft (alchemy)
 Cost: 3,000 gp
 :::
+
+Charging necrotoxins with this power requires special rituals, reagents from undead creatures, and
+the channeling of negative energy during the brewing process. Because of the temperamental nature of
+the creation process, the DCs of Craft (alchemy) checks to brew a necrotoxin are equal to its
+Fortitude DC + 5.

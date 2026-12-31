@@ -50,8 +50,8 @@ larger plants as follows: a Huge plant counts as two Large or smaller plants, a 
 four, and a Colossal plant as eight. You can change the designated target or targets as a move
 action, as if directing an active spell.
 
-Use the statistics for [animated objects](ref/monster/animated-object), except that plants smaller than Large don't have
-[hardness](ref/umr/hardness).
+Use the statistics for [animated objects](ref/monster/animated-object), except that plants smaller
+than Large don't have [hardness](ref/umr/hardness).
 
 Animate plants cannot affect plant creatures, nor does it affect nonliving vegetable material.
 

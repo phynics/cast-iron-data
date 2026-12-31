@@ -43,3 +43,6 @@ ability can be applied only to light armor.
 Requirements: [Craft Magic Arms and Armor](ref/feat/craft-magic-arms-and-armor), [phase door](ref/spell/phase-door)
 Cost: 4,550 gp
 :::
+
+Medium armor that acts as light armor as a result of training or the materials from which it's made
+doesn't qualify for this purpose.

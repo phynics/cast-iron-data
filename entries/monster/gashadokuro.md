@@ -97,7 +97,8 @@ Treasure: Standard
 
 **Corpse Consumption (Su)** A gashadokuro that kills creature by using its swallow whole special
 ability automatically consumes its victim's body and regains a number of hit points equal to the
-victim's Constitution score. Consumed creatures cannot be resurrected by any effect short of a
+victim's Constitution score. This ability cannot heal a gashadokuro beyond its maximum number of hit
+points. Consumed creatures cannot be resurrected by any effect short of a
 [miracle](ref/spell/miracle) or [wish](ref/spell/wish) spell until the gashadokuro is destroyed.
 
 **Starvation Aura (Su)** A gashadokuro emits a powerful aura that causes all creatures within range

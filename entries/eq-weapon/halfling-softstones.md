@@ -22,6 +22,8 @@ weight = "0.4 lbs."
 These tight bundles of elastic fibers deal nonlethal damage when fired from a
 [sling](ref/eq-weapon/sling).
 
+It counts as a halfling weapon for the weapon familiarity halfling racial trait.
+
 ::: statblock
 Cost: 0.01 gp
 Weight: 0.4 lbs.

@@ -36,6 +36,9 @@ victim gains the [stench](ref/umr/stench) universal monster ability. The stench 
 poison's DC, and creatures who fail their saves are [sickened](ref/misc/sickened) for 1d6+4 minutes.
 The poisoned creature is not immune to its own stench; **Cure** 1 save
 
+The DC of the Craft (alchemy) check to brew a necrotoxin is 5 higher than the poison's Fortitude DC
+due to the temperamental process of its creation.
+
 ### Construction
 
 ::: statblock

@@ -178,6 +178,14 @@ House Thrune and their closest allies.
 
 ### Creating
 
+The first step in making a shadow golem is crafting its body. This process must be performed on the
+Shadow Plane and requires specially prepared chisels and picks along with rare and volatile reagents
+worth a total of 1,500 gp. The body is made of shadowstone, a form of solidified shadows found in
+quarries on the Shadow Plane and in the walls of a few ancient structures on the Material Plane.
+Before it can accept the magical infusions that grant life, the stone must be anointed with the
+vital essence of creatures native to the Shadow Plane. This extract need not be harvested without
+the donor's consent.
+
 **Shadow Golem**\
 **CL** 14th; **Price** 180,000 gp\
 **Requirements** [Craft Construct](ref/feat/craft-construct), [geas/quest](ref/spell/geas-quest),

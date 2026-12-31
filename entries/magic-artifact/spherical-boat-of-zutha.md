@@ -91,6 +91,10 @@ Decks: 2
 Weapons: _The Spherical Boat of Zutha_ wasn't created with weapons, but it can accommodate up to 20 Large direct-fire siege engines in banks of 10 positioned on the port and starboard sides of the ship, or up to six Huge direct-fire siege engines in banks of three on the port and starboard sides of the ship, as with a normal warship. Although the bearer controls the movement of the ship by thought alone, additional crew members are required to operate any siege engines on the ship.
 :::
 
+Necromancers, followers of gluttony cults, and particularly gluttonous creatures (such as trolls)
+within 100 miles of the artifact are automatically aware of its general whereabouts, although they
+may not understand the artifact's nature.
+
 ### Destruction
 
 If the _Spherical Boat of Zutha_ is filled with ash while in ship form and then commanded to shrink,

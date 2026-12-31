@@ -58,8 +58,7 @@ bonuses increase by 2.
 
 ## Staggering Gaze (Su) {#staggering-gaze}
 
-At 8th level, when a creature is affected by your
-[gaze](ref/umr/gaze) bloodline power, it is
+At 8th level, when a creature is affected by your [gaze](ref/umr/gaze) bloodline power, it is
 [staggered](ref/misc/staggered) in addition to being slowed.
 
 ## Viper's Touch (Su) {#viper-s-touch}
@@ -78,8 +77,7 @@ and the [sickened](ref/misc/sickened) and staggered conditions. You also cannot 
 
 ## True Petrification (Su) {#true-petrification}
 
-At 20th level, you can use your [gaze](ref/umr/gaze)
-bloodline ability to permanently turn a creature to stone, as
-_[flesh to stone](ref/spell/flesh-to-stone)_. You can still use the less powerful versions of your
-[gaze](ref/umr/gaze) if you do not wish to turn the
-target to stone, but you must declare this at the time of the attack.
+At 20th level, you can use your [gaze](ref/umr/gaze) bloodline ability to permanently turn a
+creature to stone, as _[flesh to stone](ref/spell/flesh-to-stone)_. You can still use the less
+powerful versions of your [gaze](ref/umr/gaze) if you do not wish to turn the target to stone, but
+you must declare this at the time of the attack.

@@ -56,3 +56,7 @@ a +1 profane bonus on attack rolls.
 **Five-Item Benefit:** While you are wearing and wielding all five pieces of this set, you are
 imbued with the powers of undeath and react to negative and positive energy as though you were
 undead; you are healed by negative energy and harmed by positive energy.
+
+Set bonuses are cumulative; for example, a character who wears four pieces of a set gains the listed
+benefits for having two, three, and four of the items. If a set modifies a class feature or ability,
+the wearer must have this class feature or ability to gain this benefit.

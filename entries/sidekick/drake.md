@@ -83,9 +83,7 @@ it has HD
   or water, and gains a free drake power based on its subtype. When their charges reach 1st level,
   aether drakes gain _magic attacks,_ air drakes gain _[glide](ref/spell/glide),_ earth drakes gain
   _[burrow](ref/spell/burrow),_ and water drakes gain _swim._ When their charges reach 3rd level,
-  fire drakes gain
-  _[breath weapon](ref/umr/breath-weapon)_ (fire) and
-  cold drakes gain
+  fire drakes gain _[breath weapon](ref/umr/breath-weapon)_ (fire) and cold drakes gain
   _[breath weapon](ref/umr/breath-weapon)_ (cold).
 - _Drake Power:_ The drake gains a power for which it qualifies from the list of drake powers. Each
   power can be chosen only once.

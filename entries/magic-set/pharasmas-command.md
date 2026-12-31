@@ -53,3 +53,7 @@ bonuses on saving throws to resist death effects and energy drain increase to +2
 
 **Five-Item Benefit:** When wearing and wielding all five pieces of this set, you gain immunity to
 death effects.
+
+Set bonuses are cumulative; for example, a character who wears four pieces of a set gains the listed
+benefits for having two, three, and four of the items. If a set modifies a class feature or ability,
+the wearer must have this class feature or ability to gain this benefit.

@@ -27,3 +27,7 @@ Additionally, the vigilante can choose to use the feat as a standard action, in 
 applies to every ally adjacent to the vigilante. At 10th level, he can increase the bonus provided
 to one ally by this feat to +2 by using the [aid another](ref/rule/aid-another-2) action as a move
 action rather than a swift action.
+
+Many [Bellflower harvesters](ref/arc-vigilante/bellflower-harvester) take this option, but any
+vigilante who is affiliated with the [Bellflower Network](ref/rule/aff-antislavery) can do so as
+well.

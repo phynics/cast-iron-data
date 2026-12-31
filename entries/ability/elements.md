@@ -236,6 +236,10 @@ resembles the manipulation of aether.
 **Simple Blasts:** [Gravity Blast](ref/kinetic/gravity-blast),
 [Negative Blast](ref/kinetic/negative-blast)
 
+A chaokineticist can select either gravity blast or negative blast as her simple blast. She gains
+one of them when she first selects void, and must select void again with expanded element to gain
+the other. She can use pushing infusion with gravity blast and void blast.
+
 **Composite Blasts:** [Gravitic Boost](ref/kinetic/gravitic-boost),
 [Negative Admixture](ref/kinetic/negative-admixture), [Void Blast](ref/kinetic/void-blast)
 
@@ -335,6 +339,9 @@ that form when the Elemental Planes grind against the borders of the First World
 
 **Class Skills:** A phytokineticist adds [Handle Animal](ref/skill/handle-animal) and
 [Knowledge (nature)](ref/skill/knowledge-nature) to her list of class skills.
+
+A phytokineticist gains her choice of wood blast or positive blast as a simple blast wild talent,
+though most phytokineticists start with wood blast.
 
 **Simple Blasts:** [Positive Blast](ref/kinetic/positive-blast),
 [Wood Blast](ref/kinetic/wood-blast)

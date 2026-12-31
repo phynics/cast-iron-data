@@ -118,8 +118,8 @@ the creature cannot create spawn. The summoned shadow receives a +4 bonus on Wil
 halve the damage from positive channeled energy and the shadow cannot be turned or commanded. This
 shadow serves as a companion to the shadowdancer and can communicate intelligibly with the
 shadowdancer. This shadow has a number of hit points equal to half the shadowdancer's total. The
-shadow uses the shadowdancer's base attack bonus and base save bonuses. Otherwise, this shadow is identical
-to the shadow found in the _Pathfinder RPG Bestiary_.
+shadow uses the shadowdancer's base attack bonus and base save bonuses. Otherwise, this shadow is
+identical to the shadow found in the _Pathfinder RPG Bestiary_.
 
 If a shadow companion is destroyed, or the shadowdancer chooses to dismiss it, the shadowdancer must
 attempt a DC 15 Fortitude save. If the saving throw fails, the shadowdancer gains one permanent

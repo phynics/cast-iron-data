@@ -32,8 +32,9 @@ You are skilled in the creation of a specific group of items, such as armor or w
 [Knowledge](ref/skill/knowledge-all), [Perform](ref/skill/perform-any), and
 [Profession](ref/skill/profession-any), Craft is actually a number of separate skills. You could
 have several Craft skills, each with its own ranks. The most common Craft skills are alchemy, armor,
-baskets, books, bows, calligraphy, carpentry, cloth, clothing, glass, jewelry, leather,
-locks, paintings, pottery, sculptures, ships, shoes, stonemasonry, traps, and weapons. Later books add firearms and siege engines.
+baskets, books, bows, calligraphy, carpentry, cloth, clothing, glass, jewelry, leather, locks,
+paintings, pottery, sculptures, ships, shoes, stonemasonry, traps, and weapons. Later books add
+firearms and siege engines.
 
 A Craft skill is specifically focused on creating something. If nothing is created by the endeavor,
 it probably falls under the heading of a Profession skill.

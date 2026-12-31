@@ -36,6 +36,8 @@ bullets. Thus, such an attack deals damage as if the weapon were designed for a 
 [one size category smaller](ref/misc/damage-die-adjustments) than you, and you take a -1 penalty on
 attack rolls.
 
+It counts as a halfling weapon for the weapon familiarity halfling racial trait.
+
 ::: statblock
 Cost: 10 gp
 Weight: 1 lb.

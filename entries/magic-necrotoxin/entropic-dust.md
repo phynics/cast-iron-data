@@ -35,6 +35,9 @@ This white grit hinders a victim's divine power.
 victim must succeed at a [concentration](ref/rule/concentration) check vs. the poison's save DC to
 [channel positive energy](ref/ability/channel-energy) or lay on hands; **Cure** 1 save
 
+The DC of the Craft (alchemy) check to brew a necrotoxin is 5 higher than the poison's Fortitude DC
+due to the temperamental process of its creation.
+
 ### Construction
 
 ::: statblock

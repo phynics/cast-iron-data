@@ -28,3 +28,8 @@ condition.\
 **Three Damnation Feats:** You gain a +2 bonus on Intimidate checks (this stacks with the earlier
 benefits of this feat).\
 **Four Damnation Feats:** You can use Intimidate to demoralize opponents as a swift action.
+
+As long as a character possesses a damnation feat, she experiences the effects of damnation. Only
+nonevil creatures can retrain damnation feats - they likely do so using the retraining rules. During
+this retraining, the character must follow all the usual rules associated with replacing a feat and
+must be the target of an [atonement](ref/spell/atonement) spell cast by a good character.

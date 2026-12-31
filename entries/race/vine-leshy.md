@@ -222,3 +222,7 @@ the shaman can cast.
 
 **Sources:** Wilderness Origins pg 8\
 Add a +1 bonus on Knowledge (nature) checks relating to plants.
+
+Leshys can also take the treesinger druid archetype even though they are not elves. The
+[leshy subdomain](ref/domain/plant#sec-leshy-subdomain) is available to non-leshy druids as well as
+clerics who worship a deity that grants it.

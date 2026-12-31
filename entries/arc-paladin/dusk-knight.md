@@ -86,9 +86,8 @@ This ability replaces aura of resolve.
 
 At 11th level, a dusk knight's smite impairs her foe's abilities in the dark. When a dusk knight
 successfully smites a foe, she reduces the target's [darkvision](ref/rule/darkvision) by 60 feet for
-the duration of the smite. If the target has the
-[see in darkness](ref/umr/see-in-darkness) ability, it
-must succeed at a Fortitude save or lose this ability for the duration of the smite. The save DC is
-equal to 10 + 1/2 the dusk knight's paladin level + her Charisma modifier.
+the duration of the smite. If the target has the [see in darkness](ref/umr/see-in-darkness) ability,
+it must succeed at a Fortitude save or lose this ability for the duration of the smite. The save DC
+is equal to 10 + 1/2 the dusk knight's paladin level + her Charisma modifier.
 
 This ability replaces aura of justice.
