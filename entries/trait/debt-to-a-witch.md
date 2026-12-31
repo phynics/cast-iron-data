@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Irrisen
+**Region:** Irrisen (you must hail from there or have lived there for at least 1 year)
 
 **Flavor:** Your life was spared in youth by the magic of a White Witch healer who was using your
 survival to perpetuate her agenda. Her magic was painful, but it made your body stronger.

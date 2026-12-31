@@ -20,4 +20,4 @@ category = "Faith"
 
 **Benefit:** You gain a +2 trait bonus on [Knowledge (religion)](ref/skill/knowledge-religion)
 checks related to lawful deities, their clergy, their mythology, and their tenets. Additionally,
-Knowledge (religion) is a class skill for you.
+Knowledge (religion) is a class skill for you. You must be of a lawful alignment to take this trait.

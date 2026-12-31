@@ -16,7 +16,8 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Bachuan, Rahadoum or Touvette
+**Region:** Bachuan, Rahadoum or Touvette (you must hail from there or have lived there for at least
+1 year)
 
 **Benefit:** Some brilliant and earnest speech or other performance inspired you to take charge of
 your own health rather than begging indifferent or outlawed deities for deliverance.

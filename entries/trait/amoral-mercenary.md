@@ -33,4 +33,4 @@ Motive is a class skill for you. In addition, as an **immediate action** once pe
 your effective alignment so that you are considered neutral instead of evil for the purpose of good
 effects that target evil creatures (such as [holy smite](ref/spell/holy-smite) or a
 [paladin's](ref/class/paladin) smite evil ability). Your alignment does not actually change when you
-use this ability.
+use this ability. You must be neutral evil to take this trait.

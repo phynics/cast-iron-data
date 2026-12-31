@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Qadira or Ustalav
+**Region:** Qadira or Ustalav (you must hail from there or have lived there for at least 1 year)
 
 **Benefit:** Whenever you perform surgery or otherwise must deal damage to remove a condition or
 affliction, you roll the damage but use the minimum result unless you rolled the maximum result.

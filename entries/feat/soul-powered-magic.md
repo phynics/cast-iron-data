@@ -18,7 +18,7 @@ page = "179"
 [fields]
 kind = "feat"
 prerequisites = "Any evil alignment, caster level 5th."
-benefit = "When casting a spell would require an expensive material component, you can substitute a captured soul in its place. The soul can be captured in any way (the spells create soul gem, soul trap, and trap the soul are the most common methods), but you must be able to touch the soul or the object in which it is trapped (usually a crystal or gem) to use it as a material component. Using a soul in this way does not harm the object in which it was trapped. The soul itself must be at least equal in value to the gp cost of the material component you are replacing (any excess gp value is lost). See the section blow for the gp values of various souls."
+benefit = "When casting a spell would require an expensive material component, you can substitute a captured soul in its place. The soul can be captured in any way (the spells create soul gem, soul trap, and trap the soul are the most common methods), but you must be able to touch the soul or the object in which it is trapped (usually a crystal or gem) to use it as a material component. Using a soul in this way does not harm the object in which it was trapped. The soul itself must be at least equal in value to the gp cost of the material component you are replacing (any excess gp value is lost). See the section below for the gp values of various souls."
 +++
 
 You can use captured souls as material components.\
@@ -30,7 +30,7 @@ a captured soul in its place. The soul can be captured in any way (the spells
 the soul or the object in which it is trapped (usually a crystal or gem) to use it as a material
 component. Using a soul in this way does not harm the object in which it was trapped. The soul
 itself must be at least equal in value to the gp cost of the material component you are replacing
-(any excess gp value is lost). See the section blow for the gp values of various souls.
+(any excess gp value is lost). See the section below for the gp values of various souls.
 
 A soul used as a material component is damaged but not destroyed. Once used, such a soul is no
 longer trapped and cannot be used as a material component again. A creature whose soul has been used

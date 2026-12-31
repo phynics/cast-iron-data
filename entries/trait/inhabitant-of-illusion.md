@@ -16,7 +16,7 @@ kind = "trait"
 category = "Faith"
 +++
 
-**Prerequisite:** Ascoiated with the court of Kyonin
+**Prerequisite:** Associated with the court of Kyonin
 
 **Region:** Kyonin
 

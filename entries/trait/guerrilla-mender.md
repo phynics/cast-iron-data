@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Nirmathas
+**Region:** Nirmathas (you must hail from there or have lived there for at least 1 year)
 
 **Flavor:** With the help of a druidic healer, you narrowly escaped death by disease or poisoning
 while on the run from Molthuni militias, whether contracting the ailment was an accident or you were

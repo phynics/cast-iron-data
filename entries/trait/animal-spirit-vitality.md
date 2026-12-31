@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Kyonin
+**Region:** Kyonin (you must hail from there or have lived there for at least 1 year)
 
 **Flavor:** The elven druids of Kyonin taught you to commune with the natural healing powers of
 animals.

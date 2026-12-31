@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Irrisen
+**Region:** Irrisen (you must hail from there or have lived there for at least 1 year)
 
 **Benefit:** Once per day as an **immediate action** when you cast a spell of the healing subschool
 or a hex that produces the effect of such a spell, you can attempt an

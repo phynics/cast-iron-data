@@ -16,7 +16,7 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Cheliax
+**Region:** Cheliax (you must hail from there or have lived there for at least 1 year)
 
 **Benefit:** Once per day as an **immediate action** when you cast a spell of the healing subschool,
 you can attempt a [Diplomacy](ref/skill/diplomacy) check to improve the attitude of your target or

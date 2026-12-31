@@ -16,7 +16,8 @@ kind = "trait"
 category = "Regional"
 +++
 
-**Region:** Osibu, Thuvia, Tian Xia, or Ustalav
+**Region:** Osibu, Thuvia, Tian Xia, or Ustalav (you must hail from there or have lived there for at
+least 1 year)
 
 **Benefit:** Any alchemical remedies you administer that provide an alchemical bonus have that bonus
 increased by 1. These remedies also restore 1 hit point to the target in addition to their usual

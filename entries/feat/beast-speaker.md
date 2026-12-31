@@ -141,6 +141,7 @@ paralysis.
 
 > **Size** Large\
 > **AC** +4 natural armor\
+> **Attack** bite (1d8 plus poison)\
 > **Ability Scores** Str +4, Dex -2, Con +2\
 > **Special Attacks** [breath weapon](ref/umr/breath-weapon) (30-ft. line, 8d6 acid damage, Reflex
 > half, once per day)\
