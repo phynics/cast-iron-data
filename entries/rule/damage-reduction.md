@@ -24,7 +24,7 @@ example, DR 5/magic means that a creature takes 5 less points of damage from all
 not magic. If a dash follows the slash, then the damage reduction is effective against any attack
 that does not ignore damage reduction.
 
-Some DR has multiple parts, separated by an "and" or an "or". An attack must have **all** qualities
+**Note:** Some DR has multiple parts, separated by an "and" or an "or". An attack must have **all** qualities
 of an "and" DR in order to bypass it (e.g. a [lich's](ref/template/lich) DR 15/bludgeoning and
 magic), but needs only **one** quality of an "or" DR to get through (e.g. a
 [dretch's](ref/monster/demon-dretch) DR 5/cold iron or good).
@@ -65,7 +65,7 @@ bonus is needed to overcome some common types of damage reduction.
 |Adamantine^[1](ref/rule/damage-reduction#footnote-1)^|+4|
 |Alignment-based|+5|
 
-[Some weapons](ref/rule/weapon-descriptions) deal damage of multiple types. If a weapon causes two
+**Weapons with two damage types:** [Some weapons](ref/rule/weapon-descriptions) deal damage of multiple types. If a weapon causes two
 types of damage, the type it deals is not half one type and half another; all damage caused is of
 both types. Therefore, a creature would have to be immune to both types of damage to ignore any of
 the damage caused by such a weapon (e.g. a +3 [morningstar](ref/eq-weapon/morningstar) \[B and P

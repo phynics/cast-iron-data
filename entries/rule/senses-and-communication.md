@@ -43,7 +43,7 @@ as a free action.
 
 ### Table 15-23
 
-|Ability Base|Price Modifier|Ego Modifier|
+|Ability|Base Price Modifier|Ego Modifier|
 | --- | --- | --- |
 |Empathy|-|-|
 |Speech|+500 gp|-|

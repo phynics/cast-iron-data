@@ -102,7 +102,7 @@ _Also see: [Random Armor and Shields (Gamemastery)](ref/rule/random-armor-and-sh
 
 ### Table 15-7: Specific Shields
 
-|Minor|Medium|Major|Specific Armor|Market Price|
+|Minor|Medium|Major|Specific Shield|Market Price|
 | --- | --- | --- | --- | --- |
 |01-30|01-20|-|[Darkwood buckler](ref/eq-armor/darkwood-buckler)|203 gp|
 |31-80|21-45|-|[Darkwood shield](ref/eq-armor/darkwood-shield)|257 gp|

@@ -2,13 +2,19 @@
 id = "ref/rule/broken-and-fragile"
 kind = "rule"
 title = "Broken and Fragile"
-source_ids = ["core-rulebook"]
+source_ids = ["core-rulebook", "ultimate-combat", "ultimate-equipment"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "broken_and_fragile", path = "json/rules_combat01.json" },
 ]
 [[sources]]
 publication = "core-rulebook"
 page = "565"
+[[sources]]
+publication = "ultimate-combat"
+page = "147"
+[[sources]]
+publication = "ultimate-equipment"
+page = "23"
 
 [fields]
 kind = "none"
@@ -36,6 +42,9 @@ a similar fashion, or through the Craft skill used to create it. Generally speak
 DC 20 Craft check and 1 hour of work per point of damage to be repaired. Most craftsmen charge
 one-tenth the item's total cost to repair such damage (more if the item is badly damaged or ruined).
 
+### Later books
+
+**Sources:** Ultimate Combat pg 147, Ultimate Equipment pg 23\
 Both firearms and _fragile_ weapons (see below) include effects that grant a weapon the broken
 condition without the weapon explicitly taking damage. If a weapon gains the broken condition from
 an effect, that weapon is considered to have taken damage equal to half its hit points +1. This

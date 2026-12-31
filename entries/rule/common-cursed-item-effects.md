@@ -30,7 +30,7 @@ cursed item effects to fit specific items.
 |46-60|Requirement|
 |61-75|Drawback|
 |76-90|Completely different effect|
-|91-100|Substitute specific cursed item|
+|91-100|Substitute specific cursed item on [Table 15-28](ref/carried/core-rulebook/rules/magic-items/specific-cursed-items)|
 
 **Delusion:** The user believes the item is what it appears to be, yet it actually has no magical
 power other than to deceive. The user is mentally fooled into thinking the item is functioning and

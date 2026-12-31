@@ -24,7 +24,7 @@ weapons can also be used as ranged weapons. In this case, their enhancement bonu
 melee and ranged attacks.
 
 Some magic weapons have special abilities. Special abilities count as additional bonuses for
-determining the market value of the item, but do not modify attack or damage bonuses except where
+determining the market value of the item, but do not modify attack or damage bonuses (except where
 specifically noted). A single weapon cannot have a modified bonus (enhancement bonus plus special
 ability bonus equivalents, including from character abilities and spells) higher than +10. A weapon
 with a special ability must also have at least a +1 enhancement bonus. Weapons cannot possess the
@@ -102,7 +102,7 @@ _Also see: [Random Weapons (Gamemastery)](ref/rule/random-weapons)_
 
 ### Table 15-9: Melee Weapon Special Abilities
 
-|Minor|Medium|Major|Special Ability|\*|Base Price Modifier^[1](ref/rule/magic-weapons#footnote-1)^|
+|Minor|Medium|Major|Special Ability|\*|Base Price Modifier^[6](ref/rule/magic-weapons#footnote-3)^|
 | --- | --- | --- | --- | --- | --- |
 |01-10|01-06|01-03|[Bane](ref/magic-enh/bane)||+1 bonus|
 |11-17|07-12|-|[Defending](ref/magic-enh/defending)||+1 bonus|

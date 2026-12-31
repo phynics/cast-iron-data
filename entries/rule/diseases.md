@@ -19,7 +19,7 @@ adventurers alike. Diseases rarely have a limited frequency, but most have a len
 This onset time can also be variable. Most diseases can be cured by a number of consecutive saving
 throws or by spells such as [remove disease](ref/spell/remove-disease).
 
-Diseases use the same stat blocks as other [afflictions](ref/rule/afflictions).
+Diseases use the same stat blocks as other [afflictions](ref/rule/afflictions). This table lists the diseases of all books.
 
 |Disease|Saving Throw|
 | --- | --- |
