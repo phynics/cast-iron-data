@@ -2,7 +2,7 @@
 id = "ref/curse/shattered-self"
 kind = "affliction"
 title = "Shattered Self"
-source_ids = ["horror-adventures"]
+source_ids = ["horror-adventures", "pathfinder-82-secrets-of-the-sphinx"]
 tags = ["curse"]
 provenance = [
   { dataset = "pathfinder-data-1-e", record = "shattered_self", path = "json/curses.json" },
@@ -10,6 +10,9 @@ provenance = [
 [[sources]]
 publication = "horror-adventures"
 page = "139"
+[[sources]]
+publication = "pathfinder-82-secrets-of-the-sphinx"
+page = "74"
 
 [fields]
 kind = "none"
